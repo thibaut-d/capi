@@ -153,7 +153,7 @@ Conventions : `L` = texte localisé `{ fr: string, en?: string, de?: string, es?
   microphrase obligatoire ; `why` est le niveau détail, facultatif avec avertissement.
 - **`modes`** : `outdoorShortSummer`, `windowsill`, `prunedCompact`, `ledTent` obligatoires ;
   `greenhouse` et `outdoorLongSummer` facultatifs — le prompt de recherche ne les couvre pas, mais
-  les zones utilisateur les contiennent ; en leur absence, la recommandation retombe sur
+  les setups utilisateur les contiennent ; en leur absence, la recommandation retombe sur
   `ratings.ease`. `verdict` obligatoire, 1 à 3 mots.
 - **`facts`** : chaque entrée a soit `value`, soit `range`, jamais les deux. `maturationDays.from`
   vaut `sowing` (défaut) ou `transplant`. `note` facultative, une microphrase.
@@ -201,19 +201,22 @@ recommandation partagent.
 Échelle commune : 1 très mauvais · 2 possible mais très limité · 3 viable avec contraintes ·
 4 bien adapté · 5 excellent.
 
-### 4.4 Lien avec les zones de l'utilisateur
+### 4.4 Lien avec les setups de l'utilisateur
 
-Une zone (`kind`, `light`, `climate`, `shelter`, `compact`) se traduit en un ou deux modes par la
-fonction pure `domain/recommend/modesForZone(zone)` :
+Un setup de culture ([modèle](../superpowers/specs/2026-09-17-growing-setup-model-design.md)) se
+traduit en un ou plusieurs modes par la fonction pure `domain/recommend/modesForSetup(setup)` :
 
-| Zone | Modes |
+| Blocs du setup | Modes |
 | --- | --- |
-| intérieur, lumière naturelle | `windowsill` |
-| intérieur, LED | `ledTent` |
-| extérieur, été court, sans abri | `outdoorShortSummer` |
-| extérieur, été long, sans abri | `outdoorLongSummer` |
-| extérieur, sous serre | `greenhouse` |
-| + contrainte de hauteur (`compact`) | ajoute `prunedCompact` |
+| lumière `window` (et pas de `led`), intérieur | `windowsill` |
+| lumière `led`, intérieur | `ledTent` |
+| extérieur, `environment` sans abri, saison courte (`climate.seasonWeeks` sous 22 ou `summer` autre que `hot`) | `outdoorShortSummer` |
+| extérieur, sans abri, saison longue | `outdoorLongSummer` |
+| `environment.kind` = `greenhouse` | `greenhouse` |
+| + contrainte `maxHeight` ou `environment.usableHeightCm` faible | ajoute `prunedCompact` |
+
+Un setup sans lumière ni environnement renseignés ne donne aucun mode ; la recommandation retombe
+alors sur `ratings.ease`.
 
 ## 5. Le pipeline de rédaction
 

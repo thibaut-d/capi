@@ -18,11 +18,11 @@ contient :
 | 1 | Catalogue des variétés (fiches éditoriales) | une fiche rendue ; le format est fixé |
 | 2 | Guide de culture : 21 chapitres, ~190 sujets ([plan](../../content/guide-outline.md)) | plan chargé et validé ; aucune page rédigée |
 | 3 | Plant doctor : diagnostic par symptômes, recherche | format fixé, aucun contenu |
-| 4 | Zones de culture définies par l'utilisateur | table + formulaire + liste |
+| 4 | Setups de culture composables (mes emplacements) | table `setups` + schéma des blocs + formulaire minimal + liste ; 16 modèles en feature |
 | 5 | Profil de goûts (arômes, piquant, aspect, rapidité) | table définie, pas d'écran |
-| 6 | Recommandations de variétés par zone et goûts | une fonction pure (`modesForZone`) |
+| 6 | Recommandations de variétés par setup, phases et goûts | une fonction pure (`modesForSetup`) |
 | 7 | Short-lists et décisions « je cultive X dans Y » | tables définies |
-| 8 | Cultures : « j'ai semé », setup, timeline d'événements | tables définies |
+| 8 | Plants, phases (changement de setup au fil de l'année), timeline d'événements | tables définies |
 | 9 | Photos de suivi, copie dans la galerie | table définie |
 | 10 | Partage social d'une carte prête (variété, sol, âge…) | rien |
 | 11 | Sauvegarde : export/import d'archive + backup système | format d'archive défini |
@@ -99,7 +99,7 @@ capi/
 │       ├── catalog/          # index.tsx + [slug].tsx
 │       ├── guides/           # index.tsx (chapitres) + [chapter]/index.tsx (sujets) + [chapter]/[topic].tsx
 │       ├── doctor/
-│       └── settings/         # zones, goûts, langue, sauvegarde
+│       └── settings/         # setups, goûts, langue, sauvegarde
 ├── src/
 │   ├── content/              # Contenu éditorial : données, pas de code métier
 │   │   ├── varieties/*.json
@@ -169,7 +169,7 @@ définition des modes de culture, pipeline de rédaction — est dans
   chacune avec une microphrase et une justification.
 - **Modes de culture notés** : `outdoorShortSummer`, `windowsill`, `prunedCompact`, `ledTent`
   obligatoires ; `greenhouse`, `outdoorLongSummer` optionnels. C'est ce bloc que le moteur de
-  recommandation croise avec les zones de l'utilisateur.
+  recommandation croise avec les setups de l'utilisateur (`modesForSetup`).
 - **Données affichées et données de calcul séparées** : `text` (localisé, affiché) à côté de
   `tags` / `range` / `onset` (énumérations, jamais affichées telles quelles). Les énumérations
   (`aromaTag`, `colorTag`, `shapeTag`, `useTag`…) sont partagées avec le profil de goûts.
@@ -264,21 +264,33 @@ uniquement.
 SQLite via expo-sqlite, schéma Drizzle dans `src/db/schema.ts`, migrations générées par
 `drizzle-kit` dans `src/db/migrations/`, appliquées au démarrage par `useMigrations`.
 
+Le modèle des **setups de culture, plants, phases, événements et photos** est défini dans
+[2026-09-17-growing-setup-model-design.md](2026-09-17-growing-setup-model-design.md) : un setup
+est une composition de blocs indépendants et optionnels (emplacement, environnement, lumière,
+contenant, substrat, irrigation, nutrition, climat, ventilation, contraintes, objectifs) stockée en
+document JSON validé par Zod ; un plant traverse des phases, chaque phase utilise un setup. Ce
+document a remplacé la table `zones` du 2026-09-16, qui ne représentait qu'« un pot + du terreau +
+une lampe ».
+
 | Table | Colonnes | Notes |
 | --- | --- | --- |
-| `zones` | `id`, `name`, `kind` (`indoor`/`outdoor`), `light` (`natural`/`led`, intérieur seulement), `climate` (`shortSummer`/`longSummer`, extérieur seulement), `shelter` (`greenhouse`/`none`, extérieur seulement), `compact` (bool : contrainte de hauteur), `maxHeightCm?`, `medium` (`hydro`/`coco`/`livingSoil`/`noTill`/`potting`/`ground`), `notes`, `createdAt` | `domain/recommend/modesForZone` traduit une zone en modes de culture notés sur les fiches (table dans [variety-card-structure §4.4](../../content/variety-card-structure.md)) |
+| `setups` | `id`, `name`, `blocks` (JSON `Setup`, `schemaVersion`), `archived`, `createdAt`, `updatedAt` | `domain/recommend/modesForSetup` traduit un setup en modes de culture notés sur les fiches |
+| `plants` | `id`, `varietyId?`, `customVariety?`, `nickname?`, `count`, `origin`, `startedAt`, `status`, `endedAt?`, `endReason?`, `notes` | un individu ou un lot ; une vivace reste active plusieurs années |
+| `phases` | `id`, `plantId`, `position`, `kind` (ouvert), `setupId`, `startedAt`, `plannedEndAt?`, `endedAt?`, `notes` | la phase courante est celle sans `endedAt` ; déplacer = clore + ouvrir |
+| `events` | `id`, `plantId`, `at`, `kind` (ouvert), `data` (JSON), `note?` | la timeline factuelle |
+| `photos` | `id`, `plantId`, `at`, `localUri`, `galleryAssetId?`, `caption?` | `localUri` = dossier privé ; `galleryAssetId` = copie galerie |
 | `taste_profile` | une ligne : `heatMin`, `heatMax`, `aromas` (json), `appearance` (json), `weightSpeed`, `weightEase`, `weightProductivity` | |
 | `shortlists` | `id`, `name`, `createdAt` | |
-| `shortlist_items` | `id`, `shortlistId`, `varietyId`, `zoneId?`, `note`, `decided` | `decided` = « je le cultive là » |
-| `grows` | `id`, `varietyId`, `zoneId`, `sownAt`, `setup` (json), `status` (`planned`/`sown`/`growing`/`harvested`/`abandoned`) | créé quand l'utilisateur dit « j'ai semé » |
-| `grow_events` | `id`, `growId`, `at`, `type` (`sowing`/`germination`/`transplant`/`flowering`/`fruitSet`/`harvest`/`note`), `note` | la timeline |
-| `photos` | `id`, `growId`, `at`, `localUri`, `galleryAssetId?`, `caption` | `localUri` = dossier privé ; `galleryAssetId` = copie galerie |
+| `shortlist_items` | `id`, `shortlistId`, `varietyId`, `setupId?`, `note`, `decided` | `decided` = « je le cultive là » → crée un plant et sa première phase |
 
 Règles :
 
 - `varietyId` référence l'`id` du contenu, jamais une copie des données de la fiche.
-- Le socle ne crée que `zones` ; les autres tables sont **définies dans cette spec** et créées par
-  la feature qui les utilise, avec leur migration.
+- Le socle ne crée que `setups` ; les autres tables sont **définies** (ici et dans le document des
+  setups) et créées par la feature qui les utilise, avec leur migration.
+- Les blocs d'un setup sont un document JSON validé par Zod (`schemaVersion`) : ajouter un champ à
+  un bloc modifie un schéma, pas une migration SQL. Les `kind` sont des énumérations **ouvertes** :
+  valeur connue proposée et comprise par le moteur, ou chaîne libre acceptée et neutre.
 - Identifiants : chaînes UUID générées côté app (`expo-crypto`).
 
 **Archive de sauvegarde** (`domain/backup`, feature 11) : un ZIP contenant `manifest.json`
@@ -291,8 +303,8 @@ tous leurs sujets en `planned` (sauf les entrées `feature`), et l'écran de nav
 chapitres → sujets. Aucune page rédigée : la fiche « Comprendre l'EC » sera la première, dans la
 feature 2.
 
-**Partage social** (feature 10) : pas de table. Une carte composée à la volée (variété, zone, âge en
-jours, dernier événement, photo) rendue par `ui/` et capturée en image.
+**Partage social** (feature 10) : pas de table. Une carte composée à la volée (variété, setup de la
+phase courante, âge en jours, dernier événement, photo) rendue par `ui/` et capturée en image.
 
 ## 6. Design system
 
@@ -442,14 +454,18 @@ Une fiche, un formulaire, toutes les couches traversées une fois.
    C'est la preuve du design ; validée par capture d'écran. Plus la navigation du guide :
    `guides/index` (chapitres) et `guides/[chapter]` (sujets, grisés si `planned`), dérivées de
    `guides/index.json`.
-5. **Base** : Drizzle + expo-sqlite, table `zones`, migration, repository ; `ZoneForm`
-   (React Hook Form + Zod), liste réactive (`useLiveQuery`) sous `settings/zones`.
-6. **Domaine** : `domain/recommend/modesForZone.ts` — traduit une zone en modes de culture.
-   Première fonction pure, testée, avec le cas qui la fait refuser une zone incohérente (intérieur
-   avec un climat, extérieur avec une lumière).
+5. **Base** : Drizzle + expo-sqlite, table `setups`, migration, repository ; schéma Zod du document
+   `Setup` (`domain/setup/schema.ts`) ; `SetupForm` minimal (nom, `location.kind`,
+   `environment.kind`, une source de lumière, `container.kind` + volume) en React Hook Form + Zod ;
+   liste réactive (`useLiveQuery`) sous `settings/setups` ; un modèle de setup dans
+   `content/setups/` pour prouver le mécanisme.
+6. **Domaine** : `domain/recommend/modesForSetup.ts` — traduit un setup en modes de culture.
+   Première fonction pure, testée : étagère LED + hauteur max → `ledTent` + `prunedCompact` ;
+   fenêtre → `windowsill` ; jardin été court sans abri → `outdoorShortSummer` ; serre →
+   `greenhouse` ; setup vide → `[]`. Plus le schéma qui refuse `volumeL` en pleine terre.
 7. **État** : store Zustand de langue, persisté ; réglage dans `settings`.
-8. **Tests** : validation du contenu (et un fichier volontairement invalide rejeté), `modesForZone`,
-   rendu de `RatingRow`, soumission de `ZoneForm`.
+8. **Tests** : validation du contenu (et un fichier volontairement invalide rejeté), `modesForSetup`,
+   schéma `Setup` (un document invalide rejeté), rendu de `RatingRow`, soumission de `SetupForm`.
 9. **Méthode** : `AGENTS.md`, `CLAUDE.md`, `TODO.md`, `SPEC.md`, `README.md`, cinq ADR, CI, dépôt
    GitHub, premier push.
 
@@ -476,8 +492,9 @@ build iOS.
 
 - Le contenu réel du catalogue, des pages du guide et du diagnostic : produit par feature, fiche
   par fiche. Le plan du guide lui-même est un brouillon et évoluera avec le contenu.
-- L'algorithme de scoring des recommandations au-delà de `modesForZone` : feature 6.
-- Le détail des écrans autres que la fiche variété et le formulaire de zone.
+- L'algorithme de scoring des recommandations au-delà de `modesForSetup` (capacité lumineuse
+  survivre/produire, volume racinaire, fenêtre de saison, facteur limitant) : feature 6.
+- Le détail des écrans autres que la fiche variété et le formulaire minimal de setup.
 - Le thème sombre, les langues au-delà de `fr`/`en`, iOS.
 - **Les entrées de premier niveau de l'app** (quels onglets, quel accueil, dans quel ordre). Le
   propriétaire y réfléchira ; les onglets de la section 3.1 sont un échafaudage provisoire pour
