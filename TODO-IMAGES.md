@@ -1,0 +1,28 @@
+# TODO — Images à produire (pour ChatGPT Codex)
+
+Liste des images à générer ou à trouver. Le pipeline, les formats et le manifeste sont décrits dans
+[docs/content/images.md](docs/content/images.md) ; la charte visuelle dans
+[docs/content/prompts/visual-charter.md](docs/content/prompts/visual-charter.md) ; les fiches de
+référence dans [docs/design/reference/](docs/design/reference/).
+
+Règles : une entrée par image ; le prompt est complet et se suffit ; **jamais de texte dans
+l'image** ; format WebP au chemin indiqué ; ajouter l'entrée au manifeste `src/content/images.json`
+avec le prompt réellement utilisé ; `npm run validate:content` doit passer ; statut `todo` → `done`
+(ou `rejected` avec le commentaire du propriétaire, puis nouveau prompt).
+
+## Format d'une entrée
+
+```
+### <chemin cible>
+- Statut : todo | done | rejected
+- Taille : 1600 px de large, vertical 4:5 | carré | bandeau 3:1
+- Style : photo réaliste premium | illustration simple et colorée | pictogramme plein
+- Référence : docs/design/reference/<fichier>.png (pour l'ambiance, jamais pour le contenu)
+- Prompt : …
+- Commentaire : … (si rejected)
+```
+
+## Socle
+
+_Le socle n'a pas encore été implémenté ; les entrées apparaîtront avec la première fiche
+(Carolina Reaper) : héros, fruit, coupe du fruit, et les coups de pinceau du design system._

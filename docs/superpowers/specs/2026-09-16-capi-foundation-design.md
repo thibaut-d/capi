@@ -48,10 +48,23 @@ Contraintes de produit décidées le 2026-09-16 :
   une seule colonne, jamais deux sections importantes côte à côte, textes surdimensionnés,
   microphrases plutôt que paragraphes, chiffres très grands ; quand c'est trop dense on enlève et on
   allonge, on ne réduit jamais la police. Le détail (justifications, sources) vit derrière un geste.
+  Règle d'écriture : **PICTO + MOT-CLÉ + VALEUR** ; 3 à 5 informations par section ; jamais un bloc
+  de 3 lignes ou plus ; peu d'images mais grandes ([charte](../../content/prompts/visual-charter.md)).
+- **Deux lecteurs** (décidé le 2026-09-17) : un enfant de 11 ans, dyslexique, qui a tout à
+  apprendre ; un adulte qui maîtrise la culture indoor et la science derrière, et veut réviser ou
+  apprendre le reste (produits, dosages…). Conséquences : les fiches sont très visuelles et peu
+  textuelles pour tous ; le contenu porte un **niveau** (`level` 1 débutant · 2 confirmé · 3 expert)
+  sur chaque sujet du guide et chaque page, et le niveau détail des fiches est la couche experte.
+  La façon dont l'app construit une **progression** (parcours, niveau lecteur, ce qui est montré ou
+  replié) n'est pas encore spécifiée (section 11) ; le contenu est prêt pour elle.
 - **Android d'abord, iOS ensuite**, sans Mac (EAS Build). Testé sur Expo Go pendant le socle.
 - **100 % React Native / Expo**, aucun module natif Kotlin ou Swift écrit pour ce projet.
-- Codé par Claude Code ; les images (photos de piments, coups de pinceau) sont générées avec
-  ChatGPT/Codex par le propriétaire.
+- Codé par Claude Code. **ChatGPT Codex est le second agent**, en charge des illustrations et, à
+  l'occasion, de code sur la partie illustration de l'app ; `AGENTS.md` est le contrat commun,
+  `TODO-IMAGES.md` sa liste de travail. Les images de contenu viennent de deux sources seulement :
+  libres de droits (Wikimedia Commons, Creative Commons sans NC/ND, domaine public) ou générées à
+  partir d'un prompt écrit par un agent ; chaque image a une entrée de manifeste (licence, auteur,
+  URL ou prompt, texte alternatif) validée en CI ([docs/content/images.md](../../content/images.md)).
 
 ## 2. Stack
 
@@ -240,22 +253,44 @@ Types de blocs du socle, extraits de la fiche « Comprendre l'EC » :
 | `stageTable` | lignes : image, icône, titre, sous-titre, valeur, couleur de stade, commentaire | `StageTable` |
 | `doDont` | deux colonnes (image, liste ✓ / liste ✗) | `DoDont` |
 | `keyPoints` | liste à icônes + post-it optionnel | `KeyPoints` + `StickyNote` |
+| `materials` | liste de matériel : image, nom (protocole KNO₃) | `MaterialsRow` |
+| `formula` | une formule ou un ratio en très grand (« 0,10 g + 50 mL = 0,20 % ») | `Formula` |
+| `stepGrid` | étapes numérotées, chacune avec image, titre, microphrase, valeur optionnelle | `StepGrid` |
+| `dosageTable` | lignes : image du stade, stade, sous-titre, dose en très grand dans une puce colorée (Plagron Cocos A+B) | `DosageTable` |
+| `examples` | conversions : « pour 1 L → 1,5 mL A + 1,5 mL B » | `ExamplesList` |
+| `important` | encart : liste ✓ et liste ✗ (« eau seule dans les cubes » / « pas de KNO₃ dans le cube ») | `Callout` + `DoDont` |
 
 Un nouveau type de bloc = un schéma + un composant. **Jamais de Markdown libre** dans un guide.
+Chaque page et chaque sujet du plan portent un `level` (1, 2 ou 3) ; une page peut aussi marquer
+un bloc `level: 3` pour le replier par défaut au lecteur débutant. Les pages « produit » (dosages
+d'un produit du commerce, ex. Plagron Cocos A+B) sont des pages du chapitre Nutrition avec un
+en-tête `product` (`brand`, `name`, `kind`) ; un éventuel catalogue de produits est *awaiting
+specification*.
 
 ### 4.4 Diagnostic (plant doctor)
 
 `content/doctor/*.json` : un graphe de nœuds. Nœud `question` : `{ id, type: "question", text,
 answers: [{ label, next }] }`. Nœud `diagnosis` : `{ id, type: "diagnosis", title, causes[],
-remedies[], relatedGuides[] }`. Une liste `symptoms` taggée alimente la recherche texte. La
+remedies[], relatedGuides[], page }`. Une liste `symptoms` taggée alimente la recherche texte. La
 validation vérifie que chaque `next` et chaque `relatedGuides` pointe vers un nœud ou un guide
 existant.
+
+Une `diagnosis` renvoie vers une **page de diagnostic** (`content/doctor/pages/<id>.json`), en
+blocs comme un guide, avec les types propres au diagnostic, extraits de la fiche « Carence en
+magnésium » : `annotatedPhoto` (grande photo de la plante + vignettes zoomées reliées par des
+flèches : « bas d'abord », « jaune entre les nervures », « taches brunes »), `where` (où sur la
+plante : vieilles feuilles / jeunes feuilles / partout, avec image), `compare` (bonne feuille ✓ /
+mauvaise feuille ✗, deux grandes images), `actions` (que faire : 3 à 5 lignes picto + mot-clé),
+`keySign` (le signe clé, deux photos côte à côte — la seule paire autorisée, parce que c'est une
+comparaison — et une microphrase « bas jaune + nervures vertes = manque de Mg »), `lookFirst`
+(la consigne finale : « regarde les vieilles feuilles d'abord »).
 
 ### 4.5 Validation
 
 `npm run validate:content` (script dans `scripts/`) charge tout le contenu, exécute les schémas,
-vérifie les références croisées (guides liés, images présentes, identifiants d'énumération) et
-échoue avec un message qui nomme le fichier et le champ. Il tourne dans le gate et en CI. Le même
+vérifie les références croisées (guides liés, images présentes **et inscrites au manifeste**
+`content/images.json` avec licence ou prompt et texte alternatif, identifiants d'énumération,
+niveaux valides) et échoue avec un message qui nomme le fichier et le champ. Il tourne dans le gate et en CI. Le même
 chargement est exécuté par `content/index.ts` au démarrage de l'app, en mode développement
 uniquement.
 
@@ -369,8 +404,11 @@ Chaque composant éditorial correspond à un motif visible sur les fiches de ré
 - **Icônes** (`src/ui/icons`) : jeu SVG maison, plein et coloré. Pas de police d'icônes Material.
 
 Tous les composants éditoriaux respectent la règle de lisibilité de la section 1 : une colonne,
-tailles de texte au-dessus de ce qui paraît normal, jamais de petit caractère. `ModeCard` et
-`FactCard` (une grande carte par mode / par information clé) rejoignent le vocabulaire.
+tailles de texte au-dessus de ce qui paraît normal, jamais de petit caractère ; chaque information
+suit **PICTO + MOT-CLÉ + VALEUR** (`InfoRow` en est la forme canonique). `ModeCard` et
+`FactCard` (une grande carte par mode / par information clé), `MaterialsRow`, `Formula`,
+`StepGrid`, `DosageTable`, `ExamplesList`, `AnnotatedPhoto`, `Compare`, `KeySign` rejoignent
+le vocabulaire ; ils sont créés par la feature qui rend leur bloc.
 
 Le socle livre : `Screen`, `Text`, `Card`, `Button`, `TextField`, `Select`, `BrushBanner`,
 `InfoRow`, `RatingRow`, `PageHeader`, `Annotation`, `TintedPanel`, et les icônes nécessaires à la
@@ -404,6 +442,7 @@ Modèle repris d'ideashards (`C:/code/ideashards`) et adapté.
 | `CLAUDE.md` | **Spécificités Claude Code.** PowerShell, Expo Go et vérification visuelle par le propriétaire, skills superpowers (brainstorming → spec → plan par feature), sous-agents. |
 | `TODO.md` | **Le plan.** Une case par tâche ; section « Socle », puis une section par feature, mince tant qu'elle n'est pas attaquée. Cocher quand le gate passe. |
 | `docs/decisions/` | **Les raisons.** Un ADR court par décision. |
+| `TODO-IMAGES.md` | **Les images à produire**, pour Codex : une entrée par image avec chemin, taille, style, prompt, statut. |
 
 ADR initiaux :
 
@@ -496,6 +535,9 @@ build iOS.
   survivre/produire, volume racinaire, fenêtre de saison, facteur limitant) : feature 6.
 - Le détail des écrans autres que la fiche variété et le formulaire minimal de setup.
 - Le thème sombre, les langues au-delà de `fr`/`en`, iOS.
+- **La progression** : comment l'app adapte ce qu'elle montre au lecteur (réglage de niveau,
+  parcours d'apprentissage, blocs repliés, quiz ou pas). Décidé : le contenu porte un `level`, le
+  niveau détail des fiches est la couche experte, et rien n'est caché à qui veut voir.
 - **Les entrées de premier niveau de l'app** (quels onglets, quel accueil, dans quel ordre). Le
   propriétaire y réfléchira ; les onglets de la section 3.1 sont un échafaudage provisoire pour
   atteindre les écrans du socle. Ce qui est décidé : le guide est un livre, une entrée parmi
