@@ -89,7 +89,7 @@ sera l'OAuth de la feature 12.
 capi/
 ├── app/                      # Expo Router : uniquement des routes, fines
 │   ├── _layout.tsx           # providers (thème, i18n, base), chargement des polices
-│   └── (tabs)/
+│   └── (tabs)/               # PROVISOIRE : les entrées de l'app ne sont pas décidées (section 11)
 │       ├── index.tsx         # Mes cultures (accueil)
 │       ├── catalog/          # index.tsx + [slug].tsx
 │       ├── guides/           # index.tsx (chapitres) + [chapter]/index.tsx (sujets) + [chapter]/[topic].tsx
@@ -202,7 +202,9 @@ Règles :
 
 ### 4.3 Guide
 
-Le guide est l'ossature éditoriale de l'app. Son plan — 21 chapitres, environ 190 sujets — est un
+Le guide est **un livre à lire** : une entrée de l'app parmi d'autres (plant doctor, mes emplacements
+de culture, choisir mon piment, suivre mes cultures…), pas l'organisation de l'app. Son plan —
+21 chapitres, environ 190 sujets — est un
 brouillon du propriétaire daté du 2026-09-17 ([docs/content/guide-outline.md](../../content/guide-outline.md))
 et **peut évoluer** : il est donc une donnée, pas du code. Réorganiser le guide = éditer un fichier.
 
@@ -491,3 +493,7 @@ build iOS.
 - L'algorithme de scoring des recommandations au-delà de `contextType` : feature 6.
 - Le détail des écrans autres que la fiche variété et le formulaire de zone.
 - Le thème sombre, les langues au-delà de `fr`/`en`, iOS.
+- **Les entrées de premier niveau de l'app** (quels onglets, quel accueil, dans quel ordre). Le
+  propriétaire y réfléchira ; les onglets de la section 3.1 sont un échafaudage provisoire pour
+  atteindre les écrans du socle. Ce qui est décidé : le guide est un livre, une entrée parmi
+  d'autres, et n'organise pas l'app.
