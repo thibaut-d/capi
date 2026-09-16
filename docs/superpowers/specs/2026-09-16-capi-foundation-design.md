@@ -92,13 +92,14 @@ capi/
 │   └── (tabs)/
 │       ├── index.tsx         # Mes cultures (accueil)
 │       ├── catalog/          # index.tsx + [slug].tsx
-│       ├── guides/           # index.tsx + [slug].tsx
+│       ├── guides/           # index.tsx (chapitres) + [chapter]/index.tsx (sujets) + [chapter]/[topic].tsx
 │       ├── doctor/
 │       └── settings/         # zones, goûts, langue, sauvegarde
 ├── src/
 │   ├── content/              # Contenu éditorial : données, pas de code métier
 │   │   ├── varieties/*.json
-│   │   ├── guides/*.json
+│   │   ├── guides/index.json # le plan : chapitres → sujets
+│   │   ├── guides/<chapter>/<topic>.json
 │   │   ├── doctor/*.json
 │   │   ├── schemas/          # Zod : le contrat de chaque type de contenu
 │   │   └── index.ts          # charge + valide tout ; expose des collections typées
