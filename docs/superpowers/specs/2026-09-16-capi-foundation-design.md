@@ -1,0 +1,439 @@
+# Capi — socle de l'application : design
+
+Date : 2026-09-16. Statut : validé par le propriétaire section par section en conversation, en attente
+de relecture du document écrit.
+
+Ce document cadre le **socle** de Capi : le stack, l'architecture, les modèles de données, le design
+system, la méthode de travail et la tranche verticale qui prouve l'ensemble. Il ne spécifie aucune
+feature produit au-delà de cette tranche ; chaque feature aura sa propre spec, son plan et son
+implémentation. Il servira de point de départ à `SPEC.md`.
+
+## 1. Le produit en une page
+
+Capi est une application mobile, hors ligne, sans serveur, pour les cultivateurs de piments. Elle
+contient :
+
+| # | Feature | État après le socle |
+| --- | --- | --- |
+| 1 | Catalogue des variétés (fiches éditoriales) | une fiche rendue ; le format est fixé |
+| 2 | Guide de culture (fiches thématiques, ex. « Comprendre l'EC ») | format fixé, aucune fiche |
+| 3 | Plant doctor : diagnostic par symptômes, recherche | format fixé, aucun contenu |
+| 4 | Zones de culture définies par l'utilisateur | table + formulaire + liste |
+| 5 | Profil de goûts (arômes, piquant, aspect, rapidité) | table définie, pas d'écran |
+| 6 | Recommandations de variétés par zone et goûts | une fonction pure (type de contexte) |
+| 7 | Short-lists et décisions « je cultive X dans Y » | tables définies |
+| 8 | Cultures : « j'ai semé », setup, timeline d'événements | tables définies |
+| 9 | Photos de suivi, copie dans la galerie | table définie |
+| 10 | Partage social d'une carte prête (variété, sol, âge…) | rien |
+| 11 | Sauvegarde : export/import d'archive + backup système | format d'archive défini |
+| 12 | Sauvegarde directe Google Drive / iCloud | rien — feature ultérieure |
+
+Contraintes de produit décidées le 2026-09-16 :
+
+- **Internationalisé dès la première chaîne.** Langues dans l'ordre : `fr`, puis `en`, `de`, `es`,
+  `it`. Le socle livre `fr` complet et `en` partiel pour prouver le mécanisme.
+- **Le contenu éditorial vit dans le repo**, en JSON validé par Zod, embarqué au build. La base
+  locale ne contient que les données utilisateur.
+- **Sauvegarde sans serveur** : export/import manuel d'une archive par les outils de l'OS, plus le
+  backup système (Android Auto Backup, sauvegarde iCloud de l'appareil) pour la base. L'intégration
+  Drive/iCloud directe vient plus tard.
+- **Recommandations et diagnostic 100 % locaux et explicites** : scores calculés à partir des
+  attributs structurés des fiches, arbre de diagnostic écrit dans le contenu. Pas de LLM.
+- **Photos** : dossier privé de l'app (source de vérité) + copie dans un album « Capi » de la galerie,
+  activable dans les réglages, activé par défaut.
+- **Priorité à la qualité du design.** Le rendu de référence est celui des deux fiches fournies par
+  le propriétaire (Carolina Reaper, Comprendre l'EC) : identité éditoriale, pas Material Design.
+- **Android d'abord, iOS ensuite**, sans Mac (EAS Build). Testé sur Expo Go pendant le socle.
+- **100 % React Native / Expo**, aucun module natif Kotlin ou Swift écrit pour ce projet.
+- Codé par Claude Code ; les images (photos de piments, coups de pinceau) sont générées avec
+  ChatGPT/Codex par le propriétaire.
+
+## 2. Stack
+
+Décisions vérifiées contre l'état de l'écosystème au 2026-09-16.
+
+| Rôle | Choix | Pourquoi |
+| --- | --- | --- |
+| Base | **Expo SDK 57** (React Native 0.86, React 19.2, New Architecture obligatoire) | Sorti le 2026-06-30 ; corrige la régression mémoire Hermes V1 du SDK 56 |
+| Navigation | **Expo Router** | Routage par fichiers, tabs + stack sans configuration |
+| UI | **Design system maison** — aucune librairie de composants | Les fiches de référence ne sont pas Material ; une librairie imposerait son look. Voir ADR 0002 |
+| Styles | `StyleSheet` + tokens dans `src/ui/theme` | Une identité visuelle forte, peu de variantes ; pas besoin d'un compilateur de classes |
+| Animations | `react-native-reanimated` (inclus dans Expo) | Micro-interactions |
+| Feuilles | `@gorhom/bottom-sheet` | Feuilles modales natives en sensation, pur JS |
+| SVG | `react-native-svg` | Coups de pinceau, icônes pleines colorées |
+| Polices | `expo-font` + `@expo-google-fonts/*` | Chargement au démarrage |
+| État | **Zustand** (+ middleware `persist` sur AsyncStorage) | Minimal ; ne porte que ce qui n'est ni contenu ni base |
+| Données utilisateur | **expo-sqlite + Drizzle ORM** (`drizzle-kit` pour les migrations, `useLiveQuery`) | Schéma typé, migrations générées, réactivité |
+| Contenu | **JSON + Zod** dans `src/content` | Décision produit ; validé en CI |
+| Formulaires | **React Hook Form + Zod** (`@hookform/resolvers`) | Défaut le plus sûr ; même schéma Zod que le contenu |
+| i18n | **i18next + react-i18next + expo-localization** | Standard, pluriels, interpolation |
+| Photos | `expo-image-picker`, `expo-camera`, `expo-media-library`, `expo-image` | Tous Expo, compatibles Expo Go |
+| Partage | `react-native-view-shot` + `expo-sharing` | Capture d'une carte en image, feuille de partage native |
+| Fichiers / sauvegarde | `expo-file-system`, `expo-document-picker`, `expo-sharing`, `fflate` (ZIP) | Export/import sans compte |
+| Qualité | TypeScript strict, ESLint (`eslint-config-expo` + règles de couches), Prettier, Jest (`jest-expo`) + React Native Testing Library | |
+| CI | GitHub Actions | Même gate que localement |
+| Build | EAS Build | iOS sans Mac |
+
+Écartés : Flutter (ADR 0001), React Native Paper 5.15 / 6.0-alpha, Expo UI, Gluestack, NativeWind,
+`react-native-unistyles` (exige un development build), TanStack Form, WatermelonDB,
+`react-native-cloud-storage` (réservé à la feature 12).
+
+Expo Go suffit pour tout le socle. Le premier besoin d'un development build (`expo-dev-client`)
+sera l'OAuth de la feature 12.
+
+## 3. Architecture
+
+### 3.1 Arborescence
+
+```
+capi/
+├── app/                      # Expo Router : uniquement des routes, fines
+│   ├── _layout.tsx           # providers (thème, i18n, base), chargement des polices
+│   └── (tabs)/
+│       ├── index.tsx         # Mes cultures (accueil)
+│       ├── catalog/          # index.tsx + [slug].tsx
+│       ├── guides/           # index.tsx + [slug].tsx
+│       ├── doctor/
+│       └── settings/         # zones, goûts, langue, sauvegarde
+├── src/
+│   ├── content/              # Contenu éditorial : données, pas de code métier
+│   │   ├── varieties/*.json
+│   │   ├── guides/*.json
+│   │   ├── doctor/*.json
+│   │   ├── schemas/          # Zod : le contrat de chaque type de contenu
+│   │   └── index.ts          # charge + valide tout ; expose des collections typées
+│   ├── domain/               # Logique pure : zéro import React / React Native / Expo
+│   │   ├── recommend/
+│   │   ├── doctor/
+│   │   └── backup/
+│   ├── db/                   # Drizzle : schema.ts, migrations/, repositories
+│   ├── stores/               # Zustand
+│   ├── features/             # Un dossier par feature : écrans composés + hooks
+│   ├── ui/                   # Design system : theme/, components/, icons/
+│   ├── i18n/                 # init + locales/{fr,en,…}.json
+│   └── services/             # wrappers Expo : photos, partage, fichiers, galerie
+├── assets/                   # polices, images de contenu, coups de pinceau
+├── scripts/                  # validate-content, …
+├── docs/
+│   ├── decisions/            # ADR
+│   └── superpowers/{specs,plans}/
+├── AGENTS.md  CLAUDE.md  TODO.md  SPEC.md  README.md
+```
+
+### 3.2 Les quatre règles de dépendance
+
+Vérifiées par ESLint (`import/no-restricted-paths`) ; une violation fait échouer le gate.
+
+1. **`domain/` n'importe rien de `react`, `react-native`, `expo*`.** Tout ce qui se décide (score,
+   diagnostic, format d'archive, dérivation d'un type de contexte) est là, testable en Jest pur.
+2. **`content/` est de la donnée.** Le code n'y lit rien directement : il passe par
+   `content/index.ts`, qui expose des collections déjà validées et typées par inférence Zod.
+3. **`app/` ne contient que des routes** qui rendent un écran de `features/`. Aucune logique, aucun
+   style.
+4. **`ui/` ne connaît ni la base, ni le contenu, ni les features.** `RatingRow` reçoit un entier et
+   un jeu d'icônes ; il ne sait pas ce qu'est une variété.
+
+### 3.3 Flux de données
+
+Contenu (statique, en mémoire) + tables utilisateur (SQLite via Drizzle, `useLiveQuery`) →
+`domain/` calcule → `features/` compose avec `ui/` → `app/` route. Zustand porte uniquement ce qui
+n'est ni contenu ni persistant en base : langue choisie, filtres courants, préférences d'affichage.
+
+## 4. Contenu éditorial
+
+### 4.1 Localisation du contenu
+
+Chaque champ textuel est un objet `{ fr: string, en?: string, de?: string, es?: string, it?: string }`.
+Zod impose `fr` ; l'app retombe sur `fr` si la langue courante manque. Identifiants, nombres, notes
+et énumérations sont indépendants de la langue. Le type `LocalizedText` et son schéma vivent dans
+`content/schemas/common.ts`.
+
+### 4.2 Variété
+
+Un fichier par variété, `content/varieties/<id>.json`. Modèle calqué sur la fiche Carolina Reaper :
+
+```jsonc
+{
+  "id": "carolina-reaper",
+  "species": "chinense",
+  "name": { "fr": "Carolina Reaper" },
+  "tagline": { "fr": "Petit fruit, énorme sensation !" },
+  "identity": {
+    "origin": { "fr": "Caroline du Sud, USA" },
+    "breeder": "Ed Currie",
+    "records": [{ "label": { "fr": "Ancien record du monde" }, "period": "2013 – 2023" }]
+  },
+  "ratings": { "taste": 3, "heat": 5, "speed": 2, "ease": 2, "productivity": 3 },
+  "suitability": {
+    "indoorCompact": 3,
+    "indoorTall": 4,
+    "outdoorShortSummer": 2,
+    "outdoorLongSummer": 4,
+    "greenhouse": 4
+  },
+  "facts": {
+    "heightCm": [150, 180],
+    "maturationDays": [100, 120],
+    "productiveWhenPruned": true,
+    "scovilleShu": 1641183,
+    "reproduction": { "selfFertile": true, "allogamyPossible": true, "selfIncompatible": false }
+  },
+  "aromas": ["fruity", "smoky"],
+  "appearance": ["wrinkled", "scorpionTail"],
+  "strengths": [{ "fr": "Très puissant" }, { "fr": "Arômes fruités" }],
+  "weaknesses": [{ "fr": "Lent au démarrage" }, { "fr": "Aime la chaleur" }],
+  "images": { "hero": "carolina-reaper/hero.jpg", "detail": "carolina-reaper/tail.jpg" },
+  "annotations": [{ "image": "hero", "text": { "fr": "La puissance a une forme unique !" } }]
+}
+```
+
+Règles :
+
+- `species` : énumération `annuum | chinense | baccatum | frutescens | pubescens | other`.
+- `ratings` : cinq entiers de 1 à 5, tous obligatoires.
+- `suitability` : entier de 1 à 5 pour chacun des cinq **types de contexte** `indoorCompact`,
+  `indoorTall`, `outdoorShortSummer`, `outdoorLongSummer`, `greenhouse`. C'est la généralisation
+  des axes « sous étagère 30 cm » et « extérieur Auvergne » de la fiche ; le moteur de
+  recommandation croise ce bloc avec le type de contexte dérivé d'une zone utilisateur.
+- `aromas` et `appearance` : énumérations partagées avec le profil de goûts
+  (`content/schemas/enums.ts`), pour que le scoring compare des identifiants et non du texte.
+- `images.*` : chemins relatifs à `assets/content/varieties/` ; la validation vérifie l'existence.
+
+### 4.3 Guide
+
+Un fichier par guide, `content/guides/<id>.json` : un en-tête (`id`, `title`, `kicker`, `subtitle`,
+`hero`) et une liste de **blocs typés**. Chaque type de bloc correspond à un composant du design
+system ; Zod valide chaque type avec ses champs propres via une union discriminée sur `type`.
+
+Types de blocs du socle, extraits de la fiche « Comprendre l'EC » :
+
+| Bloc | Contenu | Composant |
+| --- | --- | --- |
+| `definition` | icône, titre, texte, encart de puces | `Card` + `KeyPoints` |
+| `steps` | étapes numérotées (image, titre, sous-titre), encart d'alerte optionnel | `StepFlow` + `Callout` |
+| `stageTable` | lignes : image, icône, titre, sous-titre, valeur, couleur de stade, commentaire | `StageTable` |
+| `doDont` | deux colonnes (image, liste ✓ / liste ✗) | `DoDont` |
+| `keyPoints` | liste à icônes + post-it optionnel | `KeyPoints` + `StickyNote` |
+
+Un nouveau type de bloc = un schéma + un composant. **Jamais de Markdown libre** dans un guide.
+
+### 4.4 Diagnostic (plant doctor)
+
+`content/doctor/*.json` : un graphe de nœuds. Nœud `question` : `{ id, type: "question", text,
+answers: [{ label, next }] }`. Nœud `diagnosis` : `{ id, type: "diagnosis", title, causes[],
+remedies[], relatedGuides[] }`. Une liste `symptoms` taggée alimente la recherche texte. La
+validation vérifie que chaque `next` et chaque `relatedGuides` pointe vers un nœud ou un guide
+existant.
+
+### 4.5 Validation
+
+`npm run validate:content` (script dans `scripts/`) charge tout le contenu, exécute les schémas,
+vérifie les références croisées (guides liés, images présentes, identifiants d'énumération) et
+échoue avec un message qui nomme le fichier et le champ. Il tourne dans le gate et en CI. Le même
+chargement est exécuté par `content/index.ts` au démarrage de l'app, en mode développement
+uniquement.
+
+## 5. Données utilisateur
+
+SQLite via expo-sqlite, schéma Drizzle dans `src/db/schema.ts`, migrations générées par
+`drizzle-kit` dans `src/db/migrations/`, appliquées au démarrage par `useMigrations`.
+
+| Table | Colonnes | Notes |
+| --- | --- | --- |
+| `zones` | `id`, `name`, `kind` (`indoor`/`outdoor`), `medium` (`hydro`/`coco`/`livingSoil`/`noTill`/`potting`/`ground`), `climate` (`shortSummer`/`longSummer`/null), `shelter` (`greenhouse`/`none`), `maxHeightCm?`, `notes`, `createdAt` | `kind`+`climate`+`shelter`+`maxHeightCm` → type de contexte (`domain/recommend/contextType`) |
+| `taste_profile` | une ligne : `heatMin`, `heatMax`, `aromas` (json), `appearance` (json), `weightSpeed`, `weightEase`, `weightProductivity` | |
+| `shortlists` | `id`, `name`, `createdAt` | |
+| `shortlist_items` | `id`, `shortlistId`, `varietyId`, `zoneId?`, `note`, `decided` | `decided` = « je le cultive là » |
+| `grows` | `id`, `varietyId`, `zoneId`, `sownAt`, `setup` (json), `status` (`planned`/`sown`/`growing`/`harvested`/`abandoned`) | créé quand l'utilisateur dit « j'ai semé » |
+| `grow_events` | `id`, `growId`, `at`, `type` (`sowing`/`germination`/`transplant`/`flowering`/`fruitSet`/`harvest`/`note`), `note` | la timeline |
+| `photos` | `id`, `growId`, `at`, `localUri`, `galleryAssetId?`, `caption` | `localUri` = dossier privé ; `galleryAssetId` = copie galerie |
+
+Règles :
+
+- `varietyId` référence l'`id` du contenu, jamais une copie des données de la fiche.
+- Le socle ne crée que `zones` ; les autres tables sont **définies dans cette spec** et créées par
+  la feature qui les utilise, avec leur migration.
+- Identifiants : chaînes UUID générées côté app (`expo-crypto`).
+
+**Archive de sauvegarde** (`domain/backup`, feature 11) : un ZIP contenant `manifest.json`
+(`schemaVersion`, `appVersion`, `exportedAt`), `data.json` (dump de toutes les tables) et `photos/`.
+L'import refuse une archive dont `schemaVersion` est plus récent que celui de l'app. Le socle ne
+livre que ce paragraphe ; il fixe le contrat.
+
+**Partage social** (feature 10) : pas de table. Une carte composée à la volée (variété, zone, âge en
+jours, dernier événement, photo) rendue par `ui/` et capturée en image.
+
+## 6. Design system
+
+### 6.1 Référence
+
+Les deux fiches fournies le 2026-09-16 (Carolina Reaper ; Comprendre l'EC) sont la référence
+visuelle. Copies dans `docs/design/reference/`. Leur identité : papier crème texturé, bandeaux rouges
+au pinceau, titres condensés en capitales noires avec un mot en rouge brossé, annotations
+manuscrites fléchées, cartes blanches arrondies à ombre douce, icônes pleines colorées, panneaux
+teintés vert (points forts) et rouge (faiblesses), puces de valeur colorées par stade, post-it.
+
+### 6.2 Tokens (`src/ui/theme`)
+
+Valeurs de départ, à ajuster visuellement pendant la tranche verticale :
+
+| Token | Valeur | Rôle |
+| --- | --- | --- |
+| `color.paper` | `#F4EFE6` + texture légère | fond de tous les écrans |
+| `color.surface` | `#FFFFFF` | cartes |
+| `color.ink` | `#111111` | titres, texte fort |
+| `color.inkMuted` | `#6B6B6B` | sous-titres, commentaires |
+| `color.brushRed` | `#D2261C` | bandeaux, mot display, croix |
+| `color.leafGreen` | `#2E8B3A` | points forts, coches, bandeaux verts |
+| `color.stage.{seedling,growth,flowering,fruiting,production}` | `#4FA3E0`, `#7CC24A`, `#F2B233`, `#F28C28`, `#D2261C` | puces de valeur par stade |
+| `color.accent.{purple,sun,basket}` | `#7B3FA0`, `#F5B800`, `#B23A1E` | icônes de notation |
+| `color.iconOff` | `#C9C9C9` | icône de note non atteinte |
+| `color.stickyNote` | `#FFF3B0` | post-it |
+| `radius.{sm,md,lg}` | 8, 16, 24 | |
+| `space.{xs,sm,md,lg,xl}` | 4, 8, 16, 24, 32 | |
+| `shadow.card` | ombre douce, faible opacité | cartes |
+
+Typographie (Google Fonts via `expo-font`) :
+
+| Rôle | Police | Usage |
+| --- | --- | --- |
+| `display` | Anton | « CAROLINA », capitales condensées grasses |
+| `brush` | Permanent Marker | « REAPER », titres des bandeaux |
+| `hand` | Caveat | annotations, post-its, tagline |
+| `kicker` | Oswald | « CAPSICUM CHINENSE », capitales espacées |
+| `body` | Inter | tout le reste |
+
+Les coups de pinceau sont des assets SVG ou PNG avec alpha dans `assets/brush/`, en quelques
+variantes (rouge, vert, court, long), générés initialement par le propriétaire puis figés.
+
+Mode clair uniquement pour le socle. Les tokens sont structurés (un objet `theme` passé par
+contexte) pour permettre un thème sombre plus tard sans réécrire les composants.
+
+### 6.3 Vocabulaire de composants (`src/ui/components`)
+
+Chaque composant éditorial correspond à un motif visible sur les fiches de référence.
+
+- **Structure** : `Screen` (papier + safe area + scroll), `Card`, `Text` (variantes `display`,
+  `brush`, `hand`, `kicker`, `title`, `body`, `muted`), `Button`, `TextField`, `Select`, `Chip`,
+  `Sheet`, `Dialog`, `Toast`.
+- **Éditorial** : `PageHeader` (kicker + titre noir/rouge + sous-titre + image + `Annotation`),
+  `Annotation` (texte manuscrit + flèche), `BrushBanner` (rouge ou vert), `InfoRow` (icône + libellé
+  + valeur), `RatingRow` (icône, libellé, 5 icônes pleines/éteintes, « 3/5 »), `HeroPhoto`,
+  `TintedPanel` (bandeau + liste ✓ ou ✗), `StepFlow` + `Callout`, `StageTable`, `DoDont`,
+  `KeyPoints`, `StickyNote`, `Tagline`.
+- **Icônes** (`src/ui/icons`) : jeu SVG maison, plein et coloré. Pas de police d'icônes Material.
+
+Le socle livre : `Screen`, `Text`, `Card`, `Button`, `TextField`, `Select`, `BrushBanner`,
+`InfoRow`, `RatingRow`, `PageHeader`, `Annotation`, `TintedPanel`, et les icônes nécessaires à la
+fiche Carolina Reaper. Le reste est créé par la feature qui en a besoin.
+
+### 6.4 Vérification visuelle
+
+L'agent ne voit pas l'écran. La qualité visuelle est vérifiée par le propriétaire sur Expo Go :
+l'agent livre, demande une capture, le propriétaire commente, l'agent itère. Une tâche UI est
+« écrite, non vérifiée » tant que le propriétaire n'a pas validé la capture. La skill
+`frontend-design` est invoquée par l'agent au moment d'implémenter `ui/`.
+
+## 7. Internationalisation
+
+- i18next initialisé dans `src/i18n/index.ts`, langue par défaut celle de l'appareil si supportée,
+  sinon `fr`. Changement de langue dans les réglages, persisté par Zustand.
+- Chaînes d'interface dans `src/i18n/locales/<lang>.json`, organisées par feature. **Aucune chaîne
+  visible en dur dans un composant ou un écran** — c'est la règle la plus facile à casser, une
+  chaîne à la fois ; elle s'applique dès la première ligne de code UI.
+- Le contenu éditorial est localisé par champ (section 4.1), pas par i18next.
+- Formats de date et de nombre via `Intl` avec la locale courante.
+
+## 8. Méthode et documents
+
+Modèle repris d'ideashards (`C:/code/ideashards`) et adapté.
+
+| Fichier | Autorité |
+| --- | --- |
+| `SPEC.md` | **Le produit.** Vision, les douze features avec leur état (*socle* / *spécifiée* / *awaiting specification*), modèle de contenu, design system. Une feature non spécifiée ne se construit pas par inférence. |
+| `AGENTS.md` | **La méthode.** Autorité des documents, règles de dépendance, i18n obligatoire, contenu = données validées, quality gate, git, ADR. Indépendant de l'outil. |
+| `CLAUDE.md` | **Spécificités Claude Code.** PowerShell, Expo Go et vérification visuelle par le propriétaire, skills superpowers (brainstorming → spec → plan par feature), sous-agents. |
+| `TODO.md` | **Le plan.** Une case par tâche ; section « Socle », puis une section par feature, mince tant qu'elle n'est pas attaquée. Cocher quand le gate passe. |
+| `docs/decisions/` | **Les raisons.** Un ADR court par décision. |
+
+ADR initiaux :
+
+1. React Native + Expo plutôt que Flutter — l'argument décisif est le pipeline iOS sans Mac (EAS
+   Build) ; Flutter serait à égalité avec un Mac.
+2. Design system maison plutôt que Material (React Native Paper) — les fiches de référence ne sont
+   pas Material ; posséder chaque pixel.
+3. Contenu éditorial dans le repo, JSON validé par Zod — une fiche = un fichier, relu en diff,
+   validé en CI.
+4. Sauvegarde par export/import + backup système ; Drive direct différé — zéro OAuth, zéro
+   development build pour la première version.
+5. Recommandations et diagnostic locaux par règles explicites — testable, hors ligne, explicable.
+
+### 8.1 Quality gate
+
+Depuis la racine, chaque code de sortie lu séparément :
+
+```powershell
+npm run lint              # eslint : config expo + règles de couches
+npm run typecheck         # tsc --noEmit, strict
+npm run test              # jest-expo + React Native Testing Library
+npm run validate:content  # Zod + références croisées + images
+npx expo-doctor
+```
+
+La même séquence tourne en GitHub Actions (`.github/workflows/ci.yml`) à chaque push.
+
+### 8.2 Git et dépôt
+
+Dépôt **`capi`**, privé, dans l'espace personnel GitHub du propriétaire, créé avec `gh`. Branche
+`main`. Le répertoire local est `C:/code/capsicum`. Commit et push à chaque étape autonome ; pas
+de branches sauf demande. Messages de commit lisibles six mois plus tard : quoi et pourquoi.
+
+## 9. Tranche verticale du socle
+
+Une fiche, un formulaire, toutes les couches traversées une fois.
+
+1. **Scaffold** : `create-expo-app` (template blank TypeScript), Expo Router, nettoyage du template,
+   TypeScript strict, ESLint + Prettier, Jest, `.gitignore`, structure de dossiers de la section 3.
+2. **Design system** : `ui/theme` (tokens, polices), `Screen`, `Text`, `Card`, `Button`,
+   `TextField`, `Select`, `BrushBanner`, `InfoRow`, `RatingRow`, `PageHeader`, `Annotation`,
+   `TintedPanel`, icônes de la fiche.
+3. **Contenu** : schémas Zod (`common`, `enums`, `variety`, `guide`, `doctor`), `content/index.ts`,
+   `carolina-reaper.json` avec ses images, `scripts/validate-content.ts`.
+4. **Fiche** : route `catalog/[slug]`, écran `features/catalog/VarietyScreen` qui rend la fiche
+   Carolina Reaper depuis le JSON validé, en `fr`, avec bascule `en` pour prouver le mécanisme.
+   C'est la preuve du design ; validée par capture d'écran.
+5. **Base** : Drizzle + expo-sqlite, table `zones`, migration, repository ; `ZoneForm`
+   (React Hook Form + Zod), liste réactive (`useLiveQuery`) sous `settings/zones`.
+6. **Domaine** : `domain/recommend/contextType.ts` — dérive le type de contexte d'une zone.
+   Première fonction pure, testée, avec le cas qui la fait refuser une zone incohérente.
+7. **État** : store Zustand de langue, persisté ; réglage dans `settings`.
+8. **Tests** : validation du contenu (et un fichier volontairement invalide rejeté), `contextType`,
+   rendu de `RatingRow`, soumission de `ZoneForm`.
+9. **Méthode** : `AGENTS.md`, `CLAUDE.md`, `TODO.md`, `SPEC.md`, `README.md`, cinq ADR, CI, dépôt
+   GitHub, premier push.
+
+Hors socle, listés dans `TODO.md` comme features à spécifier chacune par brainstorming → spec →
+plan : catalogue complet, guides, plant doctor, goûts, recommandations, short-lists, cultures et
+timeline, photos et galerie, partage, export/import, Drive direct, thème sombre, langues `de`/`es`/`it`,
+build iOS.
+
+## 10. Tests et gestion d'erreur
+
+- **`domain/`** : Jest pur, sans mock React Native. Toute fonction de décision a un test, et un
+  test qui la voit refuser quelque chose.
+- **Contenu** : la validation fait partie de la suite de tests ; un fixture invalide dans
+  `content/__fixtures__/` prouve que le validateur refuse.
+- **`ui/`** : React Native Testing Library pour le rendu et les props ; l'apparence est vérifiée
+  par capture.
+- **`db/`** : tests de repository sur une base en mémoire (`expo-sqlite` en Jest via mock, ou
+  `better-sqlite3` derrière Drizzle pour les tests — à trancher dans le plan, au premier test).
+- **Erreurs** : une fiche invalide au démarrage en développement affiche l'erreur nommée (fichier,
+  champ) ; en production le contenu est validé en CI donc réputé valide. Une migration qui échoue
+  bloque l'app sur un écran d'erreur explicite plutôt que de continuer sur un schéma inconnu.
+
+## 11. Ce que cette spec ne décide pas
+
+- Le contenu réel du catalogue, des guides et du diagnostic : produit par feature, fiche par fiche.
+- L'algorithme de scoring des recommandations au-delà de `contextType` : feature 6.
+- Le détail des écrans autres que la fiche variété et le formulaire de zone.
+- Le thème sombre, les langues au-delà de `fr`/`en`, iOS.
