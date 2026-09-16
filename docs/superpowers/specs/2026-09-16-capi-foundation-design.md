@@ -20,7 +20,7 @@ contient :
 | 3 | Plant doctor : diagnostic par symptômes, recherche | format fixé, aucun contenu |
 | 4 | Zones de culture définies par l'utilisateur | table + formulaire + liste |
 | 5 | Profil de goûts (arômes, piquant, aspect, rapidité) | table définie, pas d'écran |
-| 6 | Recommandations de variétés par zone et goûts | une fonction pure (type de contexte) |
+| 6 | Recommandations de variétés par zone et goûts | une fonction pure (`modesForZone`) |
 | 7 | Short-lists et décisions « je cultive X dans Y » | tables définies |
 | 8 | Cultures : « j'ai semé », setup, timeline d'événements | tables définies |
 | 9 | Photos de suivi, copie dans la galerie | table définie |
@@ -41,8 +41,13 @@ Contraintes de produit décidées le 2026-09-16 :
   attributs structurés des fiches, arbre de diagnostic écrit dans le contenu. Pas de LLM.
 - **Photos** : dossier privé de l'app (source de vérité) + copie dans un album « Capi » de la galerie,
   activable dans les réglages, activé par défaut.
-- **Priorité à la qualité du design.** Le rendu de référence est celui des deux fiches fournies par
-  le propriétaire (Carolina Reaper, Comprendre l'EC) : identité éditoriale, pas Material Design.
+- **Priorité à la qualité du design.** Le rendu de référence est celui des fiches fournies par le
+  propriétaire ([docs/design/reference/](../../design/reference/)) : identité éditoriale, pas
+  Material Design.
+- **Lisibilité d'abord, pour un lecteur dyslexique sur petit téléphone** (décidé le 2026-09-17) :
+  une seule colonne, jamais deux sections importantes côte à côte, textes surdimensionnés,
+  microphrases plutôt que paragraphes, chiffres très grands ; quand c'est trop dense on enlève et on
+  allonge, on ne réduit jamais la police. Le détail (justifications, sources) vit derrière un geste.
 - **Android d'abord, iOS ensuite**, sans Mac (EAS Build). Testé sur Expo Go pendant le socle.
 - **100 % React Native / Expo**, aucun module natif Kotlin ou Swift écrit pour ce projet.
 - Codé par Claude Code ; les images (photos de piments, coups de pinceau) sont générées avec
@@ -151,54 +156,28 @@ et énumérations sont indépendants de la langue. Le type `LocalizedText` et so
 
 ### 4.2 Variété
 
-Un fichier par variété, `content/varieties/<id>.json`. Modèle calqué sur la fiche Carolina Reaper :
+La structure complète — dix sections dans l'ordre d'affichage, modèle JSON, énumérations partagées,
+définition des modes de culture, pipeline de rédaction — est dans
+[docs/content/variety-card-structure.md](../../content/variety-card-structure.md), établie le
+2026-09-17 à partir des prompts du propriétaire ([recherche](../../content/prompts/variety-research.md),
+[fiche visuelle](../../content/prompts/variety-visual-card.md)). Ce qui compte pour l'architecture :
 
-```jsonc
-{
-  "id": "carolina-reaper",
-  "species": "chinense",
-  "name": { "fr": "Carolina Reaper" },
-  "tagline": { "fr": "Petit fruit, énorme sensation !" },
-  "identity": {
-    "origin": { "fr": "Caroline du Sud, USA" },
-    "breeder": "Ed Currie",
-    "records": [{ "label": { "fr": "Ancien record du monde" }, "period": "2013 – 2023" }]
-  },
-  "ratings": { "taste": 3, "heat": 5, "speed": 2, "ease": 2, "productivity": 3 },
-  "suitability": {
-    "indoorCompact": 3,
-    "indoorTall": 4,
-    "outdoorShortSummer": 2,
-    "outdoorLongSummer": 4,
-    "greenhouse": 4
-  },
-  "facts": {
-    "heightCm": [150, 180],
-    "maturationDays": [100, 120],
-    "productiveWhenPruned": true,
-    "scovilleShu": 1641183,
-    "reproduction": { "selfFertile": true, "allogamyPossible": true, "selfIncompatible": false }
-  },
-  "aromas": ["fruity", "smoky"],
-  "appearance": ["wrinkled", "scorpionTail"],
-  "strengths": [{ "fr": "Très puissant" }, { "fr": "Arômes fruités" }],
-  "weaknesses": [{ "fr": "Lent au démarrage" }, { "fr": "Aime la chaleur" }],
-  "images": { "hero": "carolina-reaper/hero.jpg", "detail": "carolina-reaper/tail.jpg" },
-  "annotations": [{ "image": "hero", "text": { "fr": "La puissance a une forme unique !" } }]
-}
-```
-
-Règles :
-
-- `species` : énumération `annuum | chinense | baccatum | frutescens | pubescens | other`.
-- `ratings` : cinq entiers de 1 à 5, tous obligatoires.
-- `suitability` : entier de 1 à 5 pour chacun des cinq **types de contexte** `indoorCompact`,
-  `indoorTall`, `outdoorShortSummer`, `outdoorLongSummer`, `greenhouse`. C'est la généralisation
-  des axes « sous étagère 30 cm » et « extérieur Auvergne » de la fiche ; le moteur de
-  recommandation croise ce bloc avec le type de contexte dérivé d'une zone utilisateur.
-- `aromas` et `appearance` : énumérations partagées avec le profil de goûts
-  (`content/schemas/enums.ts`), pour que le scoring compare des identifiants et non du texte.
-- `images.*` : chemins relatifs à `assets/content/varieties/` ; la validation vérifie l'existence.
+- **Deux niveaux dans une fiche** : le *visuel* (notes, chiffres, microphrases — obligatoire) et le
+  *détail* (justification de chaque note, provenance documenté/estimé, sources — derrière « En savoir
+  plus »). Une seule source de vérité, un seul fichier `content/varieties/<id>.json`.
+- **Cinq évaluations** (goût, force, rapidité, facilité, productivité), notes de 1 à 5 par pas de 0,5,
+  chacune avec une microphrase et une justification.
+- **Modes de culture notés** : `outdoorShortSummer`, `windowsill`, `prunedCompact`, `ledTent`
+  obligatoires ; `greenhouse`, `outdoorLongSummer` optionnels. C'est ce bloc que le moteur de
+  recommandation croise avec les zones de l'utilisateur.
+- **Données affichées et données de calcul séparées** : `text` (localisé, affiché) à côté de
+  `tags` / `range` / `onset` (énumérations, jamais affichées telles quelles). Les énumérations
+  (`aromaTag`, `colorTag`, `shapeTag`, `useTag`…) sont partagées avec le profil de goûts.
+- **Provenance** : `estimated[]` liste les faits qui sont des estimations ; l'écran les préfixe
+  d'un « ~ ».
+- Bornes validées : 4 lignes d'identité, 5 évaluations, 5 informations clés, 3 lignes de
+  reproduction, 4 lignes de fruit visibles, 4 à 6 points forts, 4 à 6 faiblesses, une accroche, une
+  phrase de fin.
 
 ### 4.3 Guide
 
@@ -287,7 +266,7 @@ SQLite via expo-sqlite, schéma Drizzle dans `src/db/schema.ts`, migrations gén
 
 | Table | Colonnes | Notes |
 | --- | --- | --- |
-| `zones` | `id`, `name`, `kind` (`indoor`/`outdoor`), `medium` (`hydro`/`coco`/`livingSoil`/`noTill`/`potting`/`ground`), `climate` (`shortSummer`/`longSummer`/null), `shelter` (`greenhouse`/`none`), `maxHeightCm?`, `notes`, `createdAt` | `kind`+`climate`+`shelter`+`maxHeightCm` → type de contexte (`domain/recommend/contextType`) |
+| `zones` | `id`, `name`, `kind` (`indoor`/`outdoor`), `light` (`natural`/`led`, intérieur seulement), `climate` (`shortSummer`/`longSummer`, extérieur seulement), `shelter` (`greenhouse`/`none`, extérieur seulement), `compact` (bool : contrainte de hauteur), `maxHeightCm?`, `medium` (`hydro`/`coco`/`livingSoil`/`noTill`/`potting`/`ground`), `notes`, `createdAt` | `domain/recommend/modesForZone` traduit une zone en modes de culture notés sur les fiches (table dans [variety-card-structure §4.4](../../content/variety-card-structure.md)) |
 | `taste_profile` | une ligne : `heatMin`, `heatMax`, `aromas` (json), `appearance` (json), `weightSpeed`, `weightEase`, `weightProductivity` | |
 | `shortlists` | `id`, `name`, `createdAt` | |
 | `shortlist_items` | `id`, `shortlistId`, `varietyId`, `zoneId?`, `note`, `decided` | `decided` = « je le cultive là » |
@@ -319,8 +298,10 @@ jours, dernier événement, photo) rendue par `ui/` et capturée en image.
 
 ### 6.1 Référence
 
-Les deux fiches fournies le 2026-09-16 (Carolina Reaper ; Comprendre l'EC) sont la référence
-visuelle. Copies dans `docs/design/reference/`. Leur identité : papier crème texturé, bandeaux rouges
+Les fiches fournies les 2026-09-16 et 2026-09-17 (Carolina Reaper en plusieurs variantes dont une
+série de six écrans, Quickfire F1, Aji Charapita ; Comprendre l'EC) sont la référence visuelle,
+dans `docs/design/reference/`. La série en six écrans est la plus proche de la cible : une
+colonne, une grande carte par information, textes surdimensionnés. Leur identité : papier crème texturé, bandeaux rouges
 au pinceau, titres condensés en capitales noires avec un mot en rouge brossé, annotations
 manuscrites fléchées, cartes blanches arrondies à ombre douce, icônes pleines colorées, panneaux
 teintés vert (points forts) et rouge (faiblesses), puces de valeur colorées par stade, post-it.
@@ -353,7 +334,7 @@ Typographie (Google Fonts via `expo-font`) :
 | `brush` | Permanent Marker | « REAPER », titres des bandeaux |
 | `hand` | Caveat | annotations, post-its, tagline |
 | `kicker` | Oswald | « CAPSICUM CHINENSE », capitales espacées |
-| `body` | Inter | tout le reste |
+| `body` | Inter — à confronter à Lexend ou Atkinson Hyperlegible sur capture, lisibilité dyslexique oblige | tout le reste, en grand |
 
 Les coups de pinceau sont des assets SVG ou PNG avec alpha dans `assets/brush/`, en quelques
 variantes (rouge, vert, court, long), générés initialement par le propriétaire puis figés.
@@ -374,6 +355,10 @@ Chaque composant éditorial correspond à un motif visible sur les fiches de ré
   `TintedPanel` (bandeau + liste ✓ ou ✗), `StepFlow` + `Callout`, `StageTable`, `DoDont`,
   `KeyPoints`, `StickyNote`, `Tagline`.
 - **Icônes** (`src/ui/icons`) : jeu SVG maison, plein et coloré. Pas de police d'icônes Material.
+
+Tous les composants éditoriaux respectent la règle de lisibilité de la section 1 : une colonne,
+tailles de texte au-dessus de ce qui paraît normal, jamais de petit caractère. `ModeCard` et
+`FactCard` (une grande carte par mode / par information clé) rejoignent le vocabulaire.
 
 Le socle livre : `Screen`, `Text`, `Card`, `Button`, `TextField`, `Select`, `BrushBanner`,
 `InfoRow`, `RatingRow`, `PageHeader`, `Annotation`, `TintedPanel`, et les icônes nécessaires à la
@@ -448,7 +433,7 @@ Une fiche, un formulaire, toutes les couches traversées une fois.
    TypeScript strict, ESLint + Prettier, Jest, `.gitignore`, structure de dossiers de la section 3.
 2. **Design system** : `ui/theme` (tokens, polices), `Screen`, `Text`, `Card`, `Button`,
    `TextField`, `Select`, `BrushBanner`, `InfoRow`, `RatingRow`, `PageHeader`, `Annotation`,
-   `TintedPanel`, icônes de la fiche.
+   `TintedPanel`, `ModeCard`, `FactCard`, icônes de la fiche.
 3. **Contenu** : schémas Zod (`common`, `enums`, `variety`, `guideIndex`, `guidePage`, `doctor`),
    `content/index.ts`, `carolina-reaper.json` avec ses images, `guides/index.json` avec les
    21 chapitres et leurs sujets, `scripts/validate-content.ts`.
@@ -459,10 +444,11 @@ Une fiche, un formulaire, toutes les couches traversées une fois.
    `guides/index.json`.
 5. **Base** : Drizzle + expo-sqlite, table `zones`, migration, repository ; `ZoneForm`
    (React Hook Form + Zod), liste réactive (`useLiveQuery`) sous `settings/zones`.
-6. **Domaine** : `domain/recommend/contextType.ts` — dérive le type de contexte d'une zone.
-   Première fonction pure, testée, avec le cas qui la fait refuser une zone incohérente.
+6. **Domaine** : `domain/recommend/modesForZone.ts` — traduit une zone en modes de culture.
+   Première fonction pure, testée, avec le cas qui la fait refuser une zone incohérente (intérieur
+   avec un climat, extérieur avec une lumière).
 7. **État** : store Zustand de langue, persisté ; réglage dans `settings`.
-8. **Tests** : validation du contenu (et un fichier volontairement invalide rejeté), `contextType`,
+8. **Tests** : validation du contenu (et un fichier volontairement invalide rejeté), `modesForZone`,
    rendu de `RatingRow`, soumission de `ZoneForm`.
 9. **Méthode** : `AGENTS.md`, `CLAUDE.md`, `TODO.md`, `SPEC.md`, `README.md`, cinq ADR, CI, dépôt
    GitHub, premier push.
@@ -490,7 +476,7 @@ build iOS.
 
 - Le contenu réel du catalogue, des pages du guide et du diagnostic : produit par feature, fiche
   par fiche. Le plan du guide lui-même est un brouillon et évoluera avec le contenu.
-- L'algorithme de scoring des recommandations au-delà de `contextType` : feature 6.
+- L'algorithme de scoring des recommandations au-delà de `modesForZone` : feature 6.
 - Le détail des écrans autres que la fiche variété et le formulaire de zone.
 - Le thème sombre, les langues au-delà de `fr`/`en`, iOS.
 - **Les entrées de premier niveau de l'app** (quels onglets, quel accueil, dans quel ordre). Le
