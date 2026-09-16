@@ -16,7 +16,7 @@ contient :
 | # | Feature | État après le socle |
 | --- | --- | --- |
 | 1 | Catalogue des variétés (fiches éditoriales) | une fiche rendue ; le format est fixé |
-| 2 | Guide de culture (fiches thématiques, ex. « Comprendre l'EC ») | format fixé, aucune fiche |
+| 2 | Guide de culture : 21 chapitres, ~190 sujets ([plan](../../content/guide-outline.md)) | plan chargé et validé ; aucune page rédigée |
 | 3 | Plant doctor : diagnostic par symptômes, recherche | format fixé, aucun contenu |
 | 4 | Zones de culture définies par l'utilisateur | table + formulaire + liste |
 | 5 | Profil de goûts (arômes, piquant, aspect, rapidité) | table définie, pas d'écran |
@@ -201,8 +201,52 @@ Règles :
 
 ### 4.3 Guide
 
-Un fichier par guide, `content/guides/<id>.json` : un en-tête (`id`, `title`, `kicker`, `subtitle`,
-`hero`) et une liste de **blocs typés**. Chaque type de bloc correspond à un composant du design
+Le guide est l'ossature éditoriale de l'app. Son plan — 21 chapitres, environ 190 sujets — est un
+brouillon du propriétaire daté du 2026-09-17 ([docs/content/guide-outline.md](../../content/guide-outline.md))
+et **peut évoluer** : il est donc une donnée, pas du code. Réorganiser le guide = éditer un fichier.
+
+**Plan** : `content/guides/index.json` liste les chapitres dans l'ordre, chacun avec ses sujets
+dans l'ordre :
+
+```jsonc
+{
+  "chapters": [
+    {
+      "id": "decouvrir-le-piment",
+      "number": 1,
+      "title": { "fr": "Découvrir le piment" },
+      "topics": [
+        { "id": "cycle-de-vie", "title": { "fr": "Cycle de vie" }, "kind": "page", "status": "planned" },
+        { "id": "comprendre-l-ec", "title": { "fr": "EC" }, "kind": "page", "status": "published" }
+      ]
+    },
+    {
+      "id": "diagnostic",
+      "number": 13,
+      "title": { "fr": "Diagnostic / plant doctor" },
+      "topics": [
+        { "id": "feuilles-jaunes", "title": { "fr": "Feuilles jaunes" }, "kind": "feature",
+          "route": "/doctor?symptom=feuilles-jaunes" }
+      ]
+    }
+  ]
+}
+```
+
+- `kind` : `page` (une page de guide en blocs, fichier `content/guides/<chapter-id>/<topic-id>.json`)
+  ou `feature` (une entrée qui ouvre une feature de l'app par sa `route`). Les chapitres
+  13 — Diagnostic et 21 — Encyclopédie sont composés d'entrées `feature` vers le plant doctor et le
+  catalogue.
+- `status` : `planned` (pas de fichier, affiché grisé « à venir »), `draft` (fichier présent,
+  visible en développement seulement), `published`.
+- La navigation du guide (liste des chapitres, liste des sujets, précédent/suivant) est **dérivée du
+  plan**, jamais écrite en dur.
+- Validation : chaque sujet `page` non `planned` a son fichier ; chaque fichier est référencé par le
+  plan ; chaque `route` de `feature` existe dans `app/` ; les numéros de chapitre sont uniques
+  et croissants.
+
+**Page** : un fichier `content/guides/<chapter-id>/<topic-id>.json` : un en-tête (`id`, `title`,
+`kicker`, `subtitle`, `hero`) et une liste de **blocs typés**. Chaque type de bloc correspond à un composant du design
 system ; Zod valide chaque type avec ses champs propres via une union discriminée sur `type`.
 
 Types de blocs du socle, extraits de la fiche « Comprendre l'EC » :
@@ -259,6 +303,11 @@ Règles :
 (`schemaVersion`, `appVersion`, `exportedAt`), `data.json` (dump de toutes les tables) et `photos/`.
 L'import refuse une archive dont `schemaVersion` est plus récent que celui de l'app. Le socle ne
 livre que ce paragraphe ; il fixe le contrat.
+
+Le socle livre pour le guide : le schéma du plan, `index.json` rempli avec les 21 chapitres et
+tous leurs sujets en `planned` (sauf les entrées `feature`), et l'écran de navigation
+chapitres → sujets. Aucune page rédigée : la fiche « Comprendre l'EC » sera la première, dans la
+feature 2.
 
 **Partage social** (feature 10) : pas de table. Une carte composée à la volée (variété, zone, âge en
 jours, dernier événement, photo) rendue par `ui/` et capturée en image.
@@ -397,11 +446,14 @@ Une fiche, un formulaire, toutes les couches traversées une fois.
 2. **Design system** : `ui/theme` (tokens, polices), `Screen`, `Text`, `Card`, `Button`,
    `TextField`, `Select`, `BrushBanner`, `InfoRow`, `RatingRow`, `PageHeader`, `Annotation`,
    `TintedPanel`, icônes de la fiche.
-3. **Contenu** : schémas Zod (`common`, `enums`, `variety`, `guide`, `doctor`), `content/index.ts`,
-   `carolina-reaper.json` avec ses images, `scripts/validate-content.ts`.
+3. **Contenu** : schémas Zod (`common`, `enums`, `variety`, `guideIndex`, `guidePage`, `doctor`),
+   `content/index.ts`, `carolina-reaper.json` avec ses images, `guides/index.json` avec les
+   21 chapitres et leurs sujets, `scripts/validate-content.ts`.
 4. **Fiche** : route `catalog/[slug]`, écran `features/catalog/VarietyScreen` qui rend la fiche
    Carolina Reaper depuis le JSON validé, en `fr`, avec bascule `en` pour prouver le mécanisme.
-   C'est la preuve du design ; validée par capture d'écran.
+   C'est la preuve du design ; validée par capture d'écran. Plus la navigation du guide :
+   `guides/index` (chapitres) et `guides/[chapter]` (sujets, grisés si `planned`), dérivées de
+   `guides/index.json`.
 5. **Base** : Drizzle + expo-sqlite, table `zones`, migration, repository ; `ZoneForm`
    (React Hook Form + Zod), liste réactive (`useLiveQuery`) sous `settings/zones`.
 6. **Domaine** : `domain/recommend/contextType.ts` — dérive le type de contexte d'une zone.
@@ -413,7 +465,7 @@ Une fiche, un formulaire, toutes les couches traversées une fois.
    GitHub, premier push.
 
 Hors socle, listés dans `TODO.md` comme features à spécifier chacune par brainstorming → spec →
-plan : catalogue complet, guides, plant doctor, goûts, recommandations, short-lists, cultures et
+plan : catalogue complet, pages du guide (chapitre par chapitre), plant doctor, goûts, recommandations, short-lists, cultures et
 timeline, photos et galerie, partage, export/import, Drive direct, thème sombre, langues `de`/`es`/`it`,
 build iOS.
 
@@ -433,7 +485,8 @@ build iOS.
 
 ## 11. Ce que cette spec ne décide pas
 
-- Le contenu réel du catalogue, des guides et du diagnostic : produit par feature, fiche par fiche.
+- Le contenu réel du catalogue, des pages du guide et du diagnostic : produit par feature, fiche
+  par fiche. Le plan du guide lui-même est un brouillon et évoluera avec le contenu.
 - L'algorithme de scoring des recommandations au-delà de `contextType` : feature 6.
 - Le détail des écrans autres que la fiche variété et le formulaire de zone.
 - Le thème sombre, les langues au-delà de `fr`/`en`, iOS.
