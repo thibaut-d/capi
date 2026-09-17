@@ -390,6 +390,11 @@ Règles :
   setups) et créées par la feature qui les utilise, avec leur migration.
 - Les short-lists du 2026-09-16 n'existent plus : Mes graines (`seeds`) et les candidats par
   emplacement (`candidates`) les remplacent (vision §8, §13).
+- La saisie d'un setup à précision variable (volume ou dimensions, watts ou PPFD, produit ou
+  mélange, GPS ou département) et les dérivations vers les grandeurs canoniques du moteur sont
+  décrites dans [2026-09-17-setup-input-and-derivation-design.md](2026-09-17-setup-input-and-derivation-design.md) :
+  on stocke ce que l'utilisateur sait, dans ses termes ; rien de dérivé n'est stocké ; chaque
+  grandeur dérivée porte une confiance et nomme ce qui manque pour affiner.
 - Les blocs d'un setup sont un document JSON validé par Zod (`schemaVersion`) : ajouter un champ à
   un bloc modifie un schéma, pas une migration SQL. Les `kind` sont des énumérations **ouvertes** :
   valeur connue proposée et comprise par le moteur, ou chaîne libre acceptée et neutre.
