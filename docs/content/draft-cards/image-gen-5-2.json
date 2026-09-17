@@ -1,0 +1,110 @@
+{
+  "source_file": "A4 image-gen-5(2).png",
+  "format": "A4",
+  "title": "Aji Pineapple",
+  "subtitle": "Fiche variété piment",
+  "charter": "autre",
+  "family": "variete",
+  "plan_page_guess": "",
+  "summary": "Fiche variété de l'Aji Pineapple (piment jaune doré au parfum d'ananas) : badge « Goût #5 », évaluations sur 5, informations générales, saveurs, forces et faiblesses, classement final 5/22.",
+  "sections": [
+    {
+      "heading": "En-tête",
+      "block_type": "hero",
+      "items": [
+        { "icon": "texte", "keyword": "Aji Pineapple", "value": "" },
+        { "icon": "texte", "keyword": "Fiche variété piment", "value": "" },
+        { "icon": "manuscrit", "keyword": "Un parfum d'ananas, un piment d'exception !", "value": "" },
+        { "icon": "badge", "keyword": "Goût #5", "value": "" },
+        { "icon": "manuscrit", "keyword": "Des fruits jaune doré au parfum d'ananas !", "value": "" }
+      ],
+      "notes": "badge jaune avec couronne en haut à droite du titre ; illustration du plant et des fruits jaunes à droite"
+    },
+    {
+      "heading": "Évaluations",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "coeur", "keyword": "Goût", "value": "5/5" },
+        { "icon": "piment", "keyword": "Force Scoville", "value": "3/5" },
+        { "icon": "eclair", "keyword": "Rapidité", "value": "2/5" },
+        { "icon": "pousse", "keyword": "Facilité de culture", "value": "3/5" },
+        { "icon": "pouce", "keyword": "Productivité", "value": "3/5" },
+        { "icon": "pot", "keyword": "Sous étagère (30 cm)", "value": "2/5" },
+        { "icon": "soleil-montagne", "keyword": "Extérieur Auvergne", "value": "2/5" }
+      ],
+      "notes": "pictos colorés répétés 5 fois par ligne, colorés pour la note, gris/contour ensuite"
+    },
+    {
+      "heading": "Informations générales",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "regle", "keyword": "Hauteur", "value": "80-120 cm" },
+        { "icon": "calendrier", "keyword": "Maturation", "value": "130-160 jours" },
+        { "icon": "flamme", "keyword": "Scoville estimé", "value": "20 000-40 000 SHU" }
+      ],
+      "notes": "bandeau vert pâle"
+    },
+    {
+      "heading": "Saveurs",
+      "block_type": "definition",
+      "items": [
+        { "icon": "fourchette", "keyword": "Ananas, tropical, acidulé, fruité exotique très distinctif", "value": "" }
+      ],
+      "notes": "bandeau orange pâle, une phrase, illustration d'un ananas coupé et d'une fleur exotique en dessous"
+    },
+    {
+      "heading": "Forces",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "plus", "keyword": "Très bon goût", "value": "" },
+        { "icon": "plus", "keyword": "Profil exotique marqué", "value": "" },
+        { "icon": "plus", "keyword": "Variété originale", "value": "" }
+      ],
+      "notes": "bandeau vert pâle, puces vertes"
+    },
+    {
+      "heading": "Faiblesses",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "moins", "keyword": "Assez grande", "value": "" },
+        { "icon": "moins", "keyword": "Plutôt tardive", "value": "" },
+        { "icon": "moins", "keyword": "Extérieur limite en saison courte", "value": "" }
+      ],
+      "notes": "bandeau rose pâle, puces rouges"
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "feuille", "keyword": "Classement goût : 5/22", "value": "" }
+      ],
+      "notes": "mention centrée entre deux filets"
+    }
+  ],
+  "images": [
+    { "subject": "plant d'Aji Pineapple avec fruits jaune doré en forme d'habanero, fleurs blanches", "style": "illustration réaliste", "placement": "droite du titre" },
+    { "subject": "deux fruits jaunes entiers et un coupé en deux montrant les graines", "style": "illustration réaliste", "placement": "bas droite de l'illustration du plant" },
+    { "subject": "ananas coupé et fleur tropicale blanche", "style": "illustration réaliste", "placement": "section Saveurs" }
+  ],
+  "text_density": {
+    "word_count_estimate": 120,
+    "longest_text_block_words": 10,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Goût classé #5 (5/22)",
+    "Parfum d'ananas et profil tropical",
+    "Assez grande et plutôt tardive",
+    "Limite en extérieur sur saison courte"
+  ],
+  "keep": [
+    "les évaluations en pictos répétés sur 5",
+    "forces/faiblesses en deux blocs courts avec puces colorées",
+    "le classement chiffré en pied de page"
+  ],
+  "avoid": [],
+  "issues": [
+    "les données (hauteur, maturation, scoville, classement) diffèrent d'une autre fiche 'Aji Pineapple' vue par ailleurs (60-90 cm / 75-90 j / 20 000-30 000 SHU / #4 sur 5, contre 80-120 cm / 130-160 j / 20 000-40 000 SHU / 5/22 ici) : versions à harmoniser."
+  ],
+  "language": "fr"
+}

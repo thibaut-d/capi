@@ -1,0 +1,81 @@
+{
+  "source_file": "A4 image-gen-3(20260916-063437).png",
+  "format": "A4",
+  "title": "Le thermomètre du piment",
+  "subtitle": "Que se passe-t-il selon la température ?",
+  "charter": "autre",
+  "family": "climat",
+  "plan_page_guess": "Température idéale du piment",
+  "summary": "Échelle de température du piment (0°C à 35°C+) avec l'effet de chaque palier, effet du cycle nuit/jour sur la croissance, et quatre bons réflexes. Fiche n°3 d'une série 'Auvergne'.",
+  "sections": [
+    {
+      "heading": "Le thermomètre du piment",
+      "block_type": "hero",
+      "items": [
+        { "icon": "soleil", "keyword": "Quand il fait chaud, ça pousse !", "value": "" },
+        { "icon": "lune", "keyword": "Mais attention au froid !", "value": "" }
+      ],
+      "notes": "photo réaliste d'un plant de piment chargé de fruits, paysage de montagne (Auvergne) en arrière-plan, soleil et lune"
+    },
+    {
+      "heading": "Les températures et leurs effets",
+      "block_type": "scale",
+      "items": [
+        { "icon": "soleil", "keyword": "35 °C+", "value": "Canicule = stress" },
+        { "icon": "soleil", "keyword": "30 °C", "value": "Encore bien si arrosé" },
+        { "icon": "pousse", "keyword": "20-25 °C", "value": "Zone idéale" },
+        { "icon": "pousse", "keyword": "15 °C", "value": "Redémarre doucement" },
+        { "icon": "feuille", "keyword": "10 °C", "value": "Quasi arrêt" },
+        { "icon": "flocon", "keyword": "5 °C", "value": "Très froid = gros stress" },
+        { "icon": "flocon", "keyword": "0 °C", "value": "Gel = gros danger" }
+      ],
+      "notes": "grand thermomètre en dégradé de couleurs (rouge à bleu) avec sept paliers étiquetés"
+    },
+    {
+      "heading": "Nuit / Jour",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "lune", "keyword": "Nuits froides", "value": "croissance lente" },
+        { "icon": "soleil", "keyword": "Jours chauds", "value": "la plante avance" },
+        { "icon": "soleilLune", "keyword": "Chaude journée + nuit douce", "value": "top" }
+      ],
+      "notes": "trois mini-cartes avec pictos soleil/lune et petite illustration de plant"
+    },
+    {
+      "heading": "Les bons réflexes",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Sortir quand les nuits se radoucissent", "value": "" },
+        { "icon": "2", "keyword": "Plein soleil", "value": "" },
+        { "icon": "3", "keyword": "Arroser régulièrement", "value": "" },
+        { "icon": "4", "keyword": "Protéger en cas de gros coup de froid", "value": "" }
+      ],
+      "notes": "quatre cases numérotées avec pictos calendrier, soleil, arrosoir, voile de protection"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment couvert de fruits rouges, verts et oranges, paysage de moyenne montagne au coucher/lever de soleil", "style": "photo réaliste", "placement": "héros en haut" }
+  ],
+  "text_density": {
+    "word_count_estimate": 90,
+    "longest_text_block_words": 5,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Zone idéale de croissance : 20-25 °C",
+    "Au-delà de 35 °C ou en dessous de 5 °C, le piment est en stress",
+    "0 °C = gel, danger réel",
+    "Une nuit douce après une journée chaude est la meilleure combinaison"
+  ],
+  "keep": [
+    "l'échelle du thermomètre en dégradé de couleurs, très lisible d'un coup d'œil",
+    "les quatre bons réflexes en fin de fiche, actionnables"
+  ],
+  "avoid": [
+    "rien à signaler, la densité de texte reste basse"
+  ],
+  "issues": [
+    "mention 'Fiche n°3 | Température' et bandeau 'Auvergne' indiquent une série locale : les autres numéros ne sont pas dans ce lot d'images"
+  ],
+  "language": "fr"
+}

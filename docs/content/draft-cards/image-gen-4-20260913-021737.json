@@ -1,0 +1,98 @@
+{
+  "source_file": "A4 image-gen-4(20260913-021737).png",
+  "format": "A4",
+  "title": "Blocage nutritif",
+  "subtitle": "Accumulation de sels",
+  "charter": "enfant-cadres",
+  "family": "ph-ec",
+  "plan_page_guess": "Accumulation de sels",
+  "summary": "Fiche diagnostic sur le blocage nutritif par accumulation de sels malgré un apport d'engrais correct : symptômes mélangés, comparaison EC entrée/EC drainage pour confirmer le diagnostic, explication du mécanisme, et protocole de correction en 3 étapes pour un système à mèches.",
+  "sections": [
+    {
+      "heading": "Blocage nutritif — Accumulation de sels",
+      "block_type": "hero",
+      "items": [
+        { "icon": "piment", "keyword": "Trop d'engrais peut aussi poser problème !", "value": "" }
+      ],
+      "notes": "mascotte piment souriant qui parle, plant avec feuilles brûlées et coupe de pot montrant des cristaux de sel autour des racines, texte 'Beaucoup d'engrais... mais la plante va mal !'"
+    },
+    {
+      "heading": "1. Ce qu'on voit",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "feuille", "keyword": "Pointes brûlées", "value": "" },
+        { "icon": "feuille", "keyword": "Feuilles jaunes", "value": "" },
+        { "icon": "pousse", "keyword": "Croissance lente", "value": "" },
+        { "icon": "pot", "keyword": "Le plant semble carencé", "value": "" }
+      ],
+      "notes": "quatre illustrations avec légende de 1-2 lignes chacune, chapeau 'Plusieurs symptômes mélangés, typiques d'un blocage'"
+    },
+    {
+      "heading": "2. Le check décisif",
+      "block_type": "dosageTable",
+      "items": [
+        { "icon": "ec", "keyword": "1,5 → 1,7", "value": "Normal" },
+        { "icon": "ec", "keyword": "1,5 → 2,5", "value": "Trop de sels !" }
+      ],
+      "notes": "explication EC entrée (solution du réservoir) vs EC drainage (eau sortant par le dessous), tableau à deux colonnes 'Exemples de mesures' / 'Interprétation'"
+    },
+    {
+      "heading": "3. Pourquoi ?",
+      "block_type": "crossSection",
+      "items": [
+        { "icon": "sel", "keyword": "Sels accumulés dans le substrat", "value": "" },
+        { "icon": "eau", "keyword": "Eau moins disponible pour les racines", "value": "" }
+      ],
+      "notes": "coupe d'un pot montrant les racines entourées de cristaux de sel et des flèches de pression osmotique, encart rouge 'Résultat : la plante a faim et soif, même s'il y a de l'engrais !'"
+    },
+    {
+      "heading": "4. Que faire ?",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Arroser par-dessus avec drainage", "value": "" },
+        { "icon": "2", "keyword": "Baisser temporairement l'EC", "value": "0,8 à 1,0 EC" },
+        { "icon": "3", "keyword": "Reprendre progressivement", "value": "" }
+      ],
+      "notes": "trois étapes numérotées avec sous-puces (spécifique système à mèches)"
+    },
+    {
+      "heading": "Ne fais pas ça !",
+      "block_type": "important",
+      "items": [
+        { "icon": "alerte", "keyword": "Ne pas ajouter Mg + Ca + K + Fe au hasard", "value": "" }
+      ],
+      "notes": "quatre flacons (Mg, Ca, K, Fe) barrés d'une croix rouge"
+    },
+    {
+      "heading": "Règle d'or",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "couronne", "keyword": "L'EC du drainage est un super indice", "value": "dans un système à mèches" }
+      ],
+      "notes": "bandeau doré avec couronne, mascotte piment 'Observer, mesurer, c'est progresser !'"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment aux feuilles jaunes et brûlées, coupe du pot avec cristaux de sel", "style": "illustration semi-réaliste", "placement": "héros en haut" },
+    { "subject": "testeurs EC dans deux verres (entrée/drainage)", "style": "illustration schématique", "placement": "section 2" }
+  ],
+  "text_density": {
+    "word_count_estimate": 240,
+    "longest_text_block_words": 16,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Trop d'engrais peut bloquer la plante par accumulation de sels dans le substrat",
+    "Comparer l'EC d'entrée et l'EC de drainage confirme le diagnostic",
+    "Ne pas ajouter d'éléments au hasard : rincer puis remonter l'EC progressivement"
+  ],
+  "keep": [
+    "le tableau EC entrée/EC drainage avec exemples chiffrés et interprétation immédiate (normal vs trop de sels)",
+    "les 3 étapes numérotées de correction, actionnables"
+  ],
+  "avoid": [
+    "le texte de l'encart 'Ne fais pas ça !' fait deux lignes complètes, à raccourcir en mots-clés"
+  ],
+  "issues": [],
+  "language": "fr"
+}

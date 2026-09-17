@@ -1,0 +1,92 @@
+{
+  "source_file": "A4 image-gen-4(20260913-015010).png",
+  "format": "A4",
+  "title": "Que faire après la récolte ?",
+  "subtitle": "Les aventures du piment cueilli",
+  "charter": "enfant-cadres",
+  "family": "recolte-conservation",
+  "plan_page_guess": "Après la récolte : refroidir et stocker",
+  "summary": "Fiche présentant les quatre destinations possibles d'un piment après la cueillette (le manger frais, le congeler, le sécher, garder les graines), avec un rappel que le fruit récolté reste celui de la plante mère et un avertissement spécifique sur le Carolina Reaper.",
+  "sections": [
+    {
+      "heading": "Que faire après la récolte ?",
+      "block_type": "hero",
+      "items": [
+        { "icon": "piment", "keyword": "Piment récolté sur la plante", "value": "" }
+      ],
+      "notes": "bandeau titre façon panneau de bois, coins 'Récolter c'est le début d'une nouvelle aventure !' et 'Un petit fruit plein de possibilités !'"
+    },
+    {
+      "heading": "Le circuit du piment",
+      "block_type": "steps",
+      "items": [
+        { "icon": "piment", "keyword": "Récolter", "value": "" },
+        { "icon": "loupe", "keyword": "Observer", "value": "" },
+        { "icon": "panneau", "keyword": "Choisir son aventure", "value": "" }
+      ],
+      "notes": "trois personnages-piments souriants reliés par des flèches jaunes"
+    },
+    {
+      "heading": "Les quatre options",
+      "block_type": "stepGrid",
+      "items": [
+        { "icon": "assiette", "keyword": "Le manger frais", "value": "Pour découvrir le vrai goût" },
+        { "icon": "flocon", "keyword": "Le congeler", "value": "Pratique pour plus tard" },
+        { "icon": "sechage", "keyword": "Le sécher", "value": "Pour faire des piments secs" },
+        { "icon": "graine", "keyword": "Garder les graines", "value": "Fruit mûr, prélever, sécher, étiqueter" }
+      ],
+      "notes": "quatre cases numérotées 1 à 4 côte à côte, la case 'Garder les graines' contient une checklist de 4 puces (choisir un fruit mûr, prélever les graines, faire sécher, étiqueter variété + année)"
+    },
+    {
+      "heading": "Petit secret",
+      "block_type": "definition",
+      "items": [
+        { "icon": "coeur", "keyword": "Fruit récolté = plante maman", "value": "" },
+        { "icon": "graine", "keyword": "Graines = parfois deux parents", "value": "" }
+      ],
+      "notes": "illustration plante maman → fruit récolté, et papa/maman → graines ; encart 'Les graines peuvent être différentes !'"
+    },
+    {
+      "heading": "Attention au Carolina Reaper",
+      "block_type": "important",
+      "items": [
+        { "icon": "alerte", "keyword": "Gants obligatoires", "value": "pour couper et récupérer les graines" }
+      ],
+      "notes": "encart rouge avec triangle d'alerte, illustration de gants et piment en colère, bulle 'Mieux vaut se protéger !'"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Manger frais", "value": "" },
+        { "icon": "coche", "keyword": "Congeler", "value": "" },
+        { "icon": "coche", "keyword": "Sécher", "value": "" },
+        { "icon": "coche", "keyword": "Garder les graines", "value": "" }
+      ],
+      "notes": "récapitulatif à coches, bulle 'Chaque piment peut avoir plusieurs vies !'"
+    }
+  ],
+  "images": [
+    { "subject": "personnage-piment souriant à chaque étape (récolter, observer, choisir)", "style": "illustration kawaii", "placement": "section circuit du piment" },
+    { "subject": "piment frais tranché, sachet congélation, piments suspendus à sécher, graines sur assiette", "style": "illustration kawaii colorée", "placement": "quatre cases d'options" }
+  ],
+  "text_density": {
+    "word_count_estimate": 160,
+    "longest_text_block_words": 12,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Quatre destinations pour un piment récolté : frais, congelé, séché, ou graines",
+    "Le fruit récolté appartient toujours à la plante mère",
+    "Le Carolina Reaper demande des gants pour la récolte et l'extraction des graines"
+  ],
+  "keep": [
+    "le tableau à 4 options en parallèle, très lisible pour choisir une destination",
+    "l'avertissement Carolina Reaper isolé dans son propre encart rouge"
+  ],
+  "avoid": [
+    "le bloc 'Petit secret' sur les graines hybrides recoupe presque telle quelle une autre fiche dédiée à la reproduction : risque de redondance de contenu entre fiches"
+  ],
+  "issues": [],
+  "language": "fr"
+}

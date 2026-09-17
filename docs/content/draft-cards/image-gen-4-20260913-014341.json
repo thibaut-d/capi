@@ -1,0 +1,89 @@
+{
+  "source_file": "A4 image-gen-4(20260913-014341).png",
+  "format": "A4",
+  "title": "Les secrets de la reproduction des piments",
+  "subtitle": "Questions de science faciles à comprendre",
+  "charter": "enfant-cadres",
+  "family": "reproduction",
+  "plan_page_guess": "",
+  "summary": "Fiche pédagogique en questions/réponses expliquant l'autopollinisation, le rôle des insectes pollinisateurs, le fait que le fruit récolté reste celui de la plante mère même en cas de pollinisation croisée, et le principe des graines potentiellement hybrides, illustrée avec les quatre piments d'une étagère fictive.",
+  "sections": [
+    {
+      "heading": "Une seule plante peut-elle faire des fruits ?",
+      "block_type": "definition",
+      "items": [
+        { "icon": "fleur", "keyword": "Oui", "value": "Une fleur possède les parties mâles et femelles" }
+      ],
+      "notes": "illustration d'un plant en pot avec fleurs et fruits, pancarte 'Une plante, des fleurs, des piments !', texte 'Un seul plant peut souvent faire des piments tout seul.'"
+    },
+    {
+      "heading": "À quoi servent les insectes ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "abeille", "keyword": "Ils font bouger les fleurs", "value": "" },
+        { "icon": "abeille", "keyword": "Ils transportent le pollen", "value": "" },
+        { "icon": "abeille", "keyword": "Ils peuvent aider la fécondation", "value": "" }
+      ],
+      "notes": "illustration d'une abeille butinant une fleur de piment, texte 'Les insectes, comme les abeilles, rendent souvent visite aux fleurs de piment !'"
+    },
+    {
+      "heading": "Le pollen d'un autre piment change-t-il le fruit actuel ?",
+      "block_type": "steps",
+      "items": [
+        { "icon": "fleur", "keyword": "Charapita (plante maman)", "value": "" },
+        { "icon": "pollen", "keyword": "Pollen Reaper (plante papa)", "value": "" },
+        { "icon": "fleche", "keyword": "Le fruit reste un Charapita", "value": "" },
+        { "icon": "graine", "keyword": "Les graines peuvent être hybrides", "value": "" }
+      ],
+      "notes": "réponse 'Non !' en grand, schéma en 4 étapes fléchées maman + papa → fruit inchangé → graines potentiellement hybrides ; texte 'Le fruit appartient à la plante maman. Les graines peuvent avoir un papa différent.' ; encart 'Une graine peut devenir une plante surprenante !'"
+    },
+    {
+      "heading": "Tes 4 piments de l'étagère",
+      "block_type": "examples",
+      "items": [
+        { "icon": "piment", "keyword": "QuickFire", "value": "fleurit vite" },
+        { "icon": "piment", "keyword": "Aji Fantasy Stripey", "value": "beaucoup de fleurs" },
+        { "icon": "piment", "keyword": "Aji Charapita", "value": "plein de petits fruits" },
+        { "icon": "piment", "keyword": "Carolina Reaper", "value": "plus lent, même principe" }
+      ],
+      "notes": "quatre illustrations de plants nommés en pot, encart 'Différents piments, même magie de la nature !'"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "fleur", "keyword": "Une fleur peut s'autopolliniser", "value": "" },
+        { "icon": "abeille", "keyword": "Le pollen doit bouger", "value": "" },
+        { "icon": "piment", "keyword": "Le fruit actuel ne change pas", "value": "" },
+        { "icon": "graine", "keyword": "Les graines peuvent mélanger les parents", "value": "" }
+      ],
+      "notes": "récapitulatif en 4 pictogrammes, encart 'Observer Planter Apprendre S'émerveiller !'"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment en pot avec fleurs et fruits", "style": "illustration enfantine douce", "placement": "section 1" },
+    { "subject": "abeille butinant une fleur de piment blanche", "style": "illustration enfantine kawaii", "placement": "section 2" },
+    { "subject": "schéma plante maman / pollen papa / fruit / graines", "style": "illustration schématique fléchée", "placement": "section 3" }
+  ],
+  "text_density": {
+    "word_count_estimate": 210,
+    "longest_text_block_words": 14,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Une seule plante de piment peut s'autopolliniser et produire des fruits",
+    "Les insectes aident en transportant le pollen",
+    "Le fruit récolté reste toujours celui de la plante mère",
+    "Les graines issues d'une pollinisation croisée peuvent être hybrides"
+  ],
+  "keep": [
+    "le schéma en 4 étapes fléchées maman/papa/fruit/graines, très clair pour expliquer l'hybridation sans jargon",
+    "la mise en scène avec les quatre piments d'une même étagère, qui ancre la théorie dans du concret"
+  ],
+  "avoid": [
+    "les sections 1 et 3 comportent chacune deux phrases complètes (proche de 2 lignes pleines) plutôt qu'un mot-clé + valeur, à raccourcir pour tenir la charte",
+    "le titre 'reproduction' reste un terme abstrait pour un enfant de 11 ans malgré le sous-titre rassurant"
+  ],
+  "issues": [],
+  "language": "fr"
+}

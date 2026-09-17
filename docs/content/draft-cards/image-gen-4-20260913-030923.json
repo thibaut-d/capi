@@ -1,0 +1,66 @@
+{
+  "source_file": "A4 image-gen-4(20260913-030923).png",
+  "format": "A4",
+  "title": "14. L'incroyable voyage du piment",
+  "subtitle": "Des Amériques au monde entier",
+  "charter": "enfant-cadres",
+  "family": "histoire",
+  "plan_page_guess": "Diffusion mondiale du piment",
+  "summary": "Frise en 5 étapes illustrées de la diffusion du piment depuis les Amériques précolombiennes jusqu'à aujourd'hui, complétée par une carte du monde avec flèches de diffusion vers Europe, Afrique, Asie et Océanie.",
+  "sections": [
+    {
+      "heading": "Frise en 5 étapes",
+      "block_type": "stepGrid",
+      "items": [
+        { "icon": "1", "keyword": "Avant 1492", "value": "peuples américains cultivent déjà les piments" },
+        { "icon": "2", "keyword": "Fin du XVe siècle", "value": "les Européens rencontrent les Capsicum" },
+        { "icon": "3", "keyword": "XVIe siècle", "value": "voyage par les routes commerciales" },
+        { "icon": "4", "keyword": "Ils arrivent en Europe, Afrique, Inde, Asie", "value": "diffusion par marchands et explorateurs" },
+        { "icon": "5", "keyword": "Aujourd'hui", "value": "présents dans les cuisines du monde entier" }
+      ],
+      "notes": "cinq colonnes colorées numérotées avec illustrations (Amérindien, Christophe Colomb, navire, monuments, enfant mangeant un plat pimenté)"
+    },
+    {
+      "heading": "Carte de diffusion",
+      "block_type": "map",
+      "items": [
+        { "icon": "flèche", "keyword": "Amérique → Europe", "value": "" },
+        { "icon": "flèche", "keyword": "Amérique → Afrique", "value": "" },
+        { "icon": "flèche", "keyword": "Amérique → Asie", "value": "" },
+        { "icon": "flèche", "keyword": "Amérique → Océanie", "value": "" }
+      ],
+      "notes": "carte du monde stylisée avec flèches orange partant d'Amérique du Sud, petit voilier et boussole en décor"
+    },
+    {
+      "heading": "Conclusion",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "terre", "keyword": "Le piment est américain, mais le monde entier l'a adopté", "value": "" }
+      ],
+      "notes": "bandeau vert foncé en bas de page avec icône globe"
+    }
+  ],
+  "images": [
+    { "subject": "Amérindien récoltant des piments devant une pyramide", "style": "illustration cartoon enfant", "placement": "étape 1" },
+    { "subject": "carte du monde avec flèches de diffusion", "style": "carte stylisée", "placement": "bas de page" }
+  ],
+  "text_density": {
+    "word_count_estimate": 130,
+    "longest_text_block_words": 20,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Le piment est originaire des Amériques",
+    "Diffusé par les explorateurs et marchands dès le XVIe siècle",
+    "Aujourd'hui présent dans toutes les cuisines du monde"
+  ],
+  "keep": [
+    "la frise en 5 étapes numérotées et colorées",
+    "la carte du monde avec flèches de diffusion"
+  ],
+  "avoid": [
+    "les paragraphes de 2-3 lignes sous chaque étape, à réduire en mots-clés"
+  ],
+  "issues": [],
+  "language": "fr"
+}

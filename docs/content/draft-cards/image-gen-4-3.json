@@ -1,0 +1,103 @@
+{
+  "source_file": "A4 image-gen-4(3).png",
+  "format": "A4",
+  "title": "Bulgarian Carrot",
+  "subtitle": "Une couleur vive et une belle précocité !",
+  "charter": "autre",
+  "family": "variete",
+  "plan_page_guess": "",
+  "summary": "Fiche variété avec badge de classement (Goût #14), tableau d'évaluations en pictos sur 5, informations générales (hauteur, maturation, Scoville), bloc saveurs, forces et faiblesses, et classement goût en pied de page.",
+  "sections": [
+    {
+      "heading": "Titre",
+      "block_type": "hero",
+      "items": [],
+      "notes": "nom de variété, badge doré 'Goût #14', illustration botanique aquarelle du plant avec fruits orange et coupe d'un fruit"
+    },
+    {
+      "heading": "Évaluations",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "coeur", "keyword": "Goût", "value": "3/5" },
+        { "icon": "piment", "keyword": "Force Scoville", "value": "3/5" },
+        { "icon": "éclair", "keyword": "Rapidité", "value": "4/5" },
+        { "icon": "feuille", "keyword": "Facilité de culture", "value": "4/5" },
+        { "icon": "pouce", "keyword": "Productivité", "value": "3/5" },
+        { "icon": "pot", "keyword": "Sous étagère (30 cm)", "value": "3/5" },
+        { "icon": "soleil", "keyword": "Extérieur Auvergne", "value": "4/5" }
+      ],
+      "notes": "sept lignes de pictos remplis/vides sur fond crème"
+    },
+    {
+      "heading": "Informations générales",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "règle", "keyword": "Hauteur", "value": "45-70 cm" },
+        { "icon": "calendrier", "keyword": "Maturation", "value": "95-115 jours" },
+        { "icon": "flamme", "keyword": "Scoville estimé", "value": "5000-30000 SHU" }
+      ],
+      "notes": "trois lignes avec pictos"
+    },
+    {
+      "heading": "Saveurs",
+      "block_type": "tintedPanel",
+      "items": [
+        { "icon": "fourchette", "keyword": "Fruité, vif, parfois sec", "value": "chaleur assez directe" }
+      ],
+      "notes": "illustration d'un agrume coupé, de basilic et d'une fleur"
+    },
+    {
+      "heading": "Forces",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche verte", "keyword": "Rapide", "value": "" },
+        { "icon": "coche verte", "keyword": "Très coloré", "value": "" },
+        { "icon": "coche verte", "keyword": "Bon candidat pour l'extérieur", "value": "" }
+      ],
+      "notes": "liste à puces vertes"
+    },
+    {
+      "heading": "Faiblesses",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "puce rouge", "keyword": "Goût moins fin que les meilleurs", "value": "" },
+        { "icon": "puce rouge", "keyword": "Chaleur parfois assez directe", "value": "" },
+        { "icon": "puce rouge", "keyword": "Profil plus simple", "value": "" }
+      ],
+      "notes": "liste à puces rouges, symétrique du bloc Forces"
+    },
+    {
+      "heading": "Classement",
+      "block_type": "rankingTable",
+      "items": [
+        { "icon": "médaille", "keyword": "Classement goût", "value": "14/22" }
+      ],
+      "notes": "ligne centrée en pied de page, séparée par un filet"
+    }
+  ],
+  "images": [
+    { "subject": "pied de Bulgarian Carrot avec fruits orange et coupe d'un fruit", "style": "illustration botanique aquarelle", "placement": "héros à droite" },
+    { "subject": "agrume coupé, basilic et fleur blanche", "style": "illustration aquarelle", "placement": "section saveurs" }
+  ],
+  "text_density": {
+    "word_count_estimate": 140,
+    "longest_text_block_words": 14,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Bulgarian Carrot : coloré, rapide, bon en extérieur",
+    "Goût classé 14e sur 22 dans la série",
+    "Chaleur assez directe, profil plus simple"
+  ],
+  "keep": [
+    "le tableau d'évaluations en pictos sur 5, une ligne = un critère",
+    "les blocs forces/faiblesses symétriques rouge/vert"
+  ],
+  "avoid": [
+    "l'accumulation de 7 critères d'évaluation en une seule fiche, à limiter à 3-5"
+  ],
+  "issues": [
+    "texte tronqué/fusionné dans le bloc Saveurs : 'che'chaleur' au lieu de 'une chaleur assez directe' (artefact de génération)"
+  ],
+  "language": "fr"
+}

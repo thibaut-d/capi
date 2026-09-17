@@ -1,0 +1,126 @@
+{
+  "source_file": "A4 image-gen-3(20260913-020326).png",
+  "format": "A4",
+  "title": "Les feuilles parlent : nutrition et EC",
+  "subtitle": "Comprendre la nourriture des piments",
+  "charter": "enfant-cadres",
+  "family": "diagnostic",
+  "plan_page_guess": "Lire les feuilles d'un piment",
+  "summary": "Fiche en 8 blocs numérotés pour apprendre à lire les feuilles et l'EC : ce qu'est l'EC, les signes d'un manque général de nutrition, deux symptômes précis (jaune entre les nervures, pointes brûlées), la marche à suivre avant d'ajouter un produit, l'ordre pour préparer une solution, des cibles d'EC par stade, et un rappel final.",
+  "sections": [
+    {
+      "heading": "En-tête",
+      "block_type": "hero",
+      "items": [],
+      "notes": "titre avec piments illustrés ; taglines « Des feuilles heureuses = des piments heureux ! » et « Observer, comprendre, ajuster, faire grandir ! »"
+    },
+    {
+      "heading": "1. Qu'est-ce que l'EC ?",
+      "block_type": "definition",
+      "items": [
+        { "icon": "triste", "keyword": "EC trop basse", "value": "pas assez de nourriture possible" },
+        { "icon": "content", "keyword": "EC correcte", "value": "croissance équilibrée" },
+        { "icon": "triste", "keyword": "EC trop haute", "value": "trop de sels autour des racines" }
+      ],
+      "notes": "illustration d'un testeur EC souriant affichant 1,2 mS/cm dans un verre d'eau"
+    },
+    {
+      "heading": "2. Manque général de nutrition",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "feuille", "keyword": "Plante très claire", "value": "" },
+        { "icon": "feuille", "keyword": "Croissance lente", "value": "" },
+        { "icon": "feuille", "keyword": "Petites nouvelles feuilles", "value": "" },
+        { "icon": "feuille", "keyword": "On vérifie l'EC et le dosage A+B", "value": "" }
+      ],
+      "notes": "illustration d'un jeune plant en pot"
+    },
+    {
+      "heading": "3. Jaune entre les nervures",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "loupe", "keyword": "Peut faire penser à un manque de magnésium", "value": "" },
+        { "icon": "enfant", "keyword": "Tylian montre la feuille", "value": "" },
+        { "icon": "cle", "keyword": "L'adulte vérifie EC, pH et nutrition", "value": "" }
+      ],
+      "notes": "illustration d'une feuille jaunie entre les nervures"
+    },
+    {
+      "heading": "4. Pointes brûlées",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "alerte", "keyword": "L'EC peut être trop élevée", "value": "" },
+        { "icon": "loupe", "keyword": "On regarde l'EC de la solution", "value": "" },
+        { "icon": "loupe", "keyword": "On regarde l'EC du drainage", "value": "" },
+        { "icon": "coche", "keyword": "On peut réduire l'EC et arroser par-dessus", "value": "" }
+      ],
+      "notes": "illustration d'une feuille aux pointes et bords brûlés"
+    },
+    {
+      "heading": "5. Jeunes feuilles bizarres",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "pH", "value": "" },
+        { "icon": "coche", "keyword": "EC", "value": "" },
+        { "icon": "coche", "keyword": "Arrosage", "value": "" },
+        { "icon": "coche", "keyword": "Température", "value": "" }
+      ],
+      "notes": "« Avant d'ajouter un produit, on vérifie » ; on cherche d'abord la cause, pas une solution au hasard"
+    },
+    {
+      "heading": "6. La règle",
+      "block_type": "steps",
+      "items": [
+        { "icon": "goutte", "keyword": "Eau", "value": "" },
+        { "icon": "flacon", "keyword": "A", "value": "mélanger" },
+        { "icon": "flacon", "keyword": "B", "value": "mélanger" },
+        { "icon": "ec", "keyword": "Mesurer l'EC", "value": "1,2" },
+        { "icon": "ph", "keyword": "Régler le pH", "value": "6,0" }
+      ],
+      "notes": "chaîne d'icônes en flèches, « toujours dans le bon ordre »"
+    },
+    {
+      "heading": "7. Les cibles simples",
+      "block_type": "dosageTable",
+      "items": [
+        { "icon": "eprouvette", "keyword": "Jeune plant", "value": "EC ~0,8-1,2" },
+        { "icon": "eprouvette", "keyword": "Croissance", "value": "EC ~1,2-1,5" },
+        { "icon": "eprouvette", "keyword": "Floraison / fruits", "value": "EC ~1,5-1,8" }
+      ],
+      "notes": "3 pots avec éprouvette colorée selon le stade"
+    },
+    {
+      "heading": "8. À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "On mesure avant de corriger", "value": "" },
+        { "icon": "alerte", "keyword": "Une feuille jaune ne veut pas dire plus d'engrais", "value": "" },
+        { "icon": "coche", "keyword": "Elle veut dire : on regarde ce qui se passe", "value": "" }
+      ],
+      "notes": "enfant qui fait un pouce en l'air"
+    }
+  ],
+  "images": [
+    { "subject": "testeur EC souriant, jeune plant, feuilles symptomatiques, flacons A/B, pots par stade, enfant", "style": "illustration cartoon", "placement": "une par bloc numéroté, en grille 2 colonnes" }
+  ],
+  "text_density": {
+    "word_count_estimate": 280,
+    "longest_text_block_words": 9,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "L'EC dit s'il y a assez, trop peu ou trop de nourriture",
+    "Chaque symptôme de feuille a une cause probable (magnésium, EC trop haute...)",
+    "Toujours mesurer avant de corriger, et respecter l'ordre eau → A → B → mesure"
+  ],
+  "keep": [
+    "le découpage en 8 blocs numérotés courts, un symptôme ou une idée par bloc",
+    "la chaîne d'icônes fléchée pour la règle de préparation",
+    "le tableau des cibles d'EC par stade"
+  ],
+  "avoid": [
+    "8 blocs sur une seule page reste beaucoup d'informations à la fois pour une fiche"
+  ],
+  "issues": [],
+  "language": "fr"
+}
