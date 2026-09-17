@@ -50,12 +50,14 @@ seulement pour sa *méthode* (sol vivant, coco, lumière), jamais pour ses chiff
 | --- | --- | --- | --- |
 | **Bac sol vivant en tente** | tente 100 × 100, bac 80 × 80 × 40 cm, recette proche du super soil BuildASoil, vers, paillage ; auxiliaires de lutte biologique ; seul achat récurrent : sulfate de magnésium | temps divisé par dix, coûts aussi, plus d'engrais ; produit depuis cinq ans sans analyse de sol | *Bac sol vivant en tente* · récit « De la tente dans le dressing au bac sol vivant » |
 | **Le chemin pour y arriver** | tente dans un dressing « parce qu'il faut une tente » → petits pots textiles (sèchent par les bords, volume perdu, arrosage énorme) → table à marée copiée de la coco mais avec de la terre et des pots en terre (beaucoup d'arrosage, peu de résultats) → pots plus grands (mieux, mais engrais chers et dosage Biobizz chronophage) → bac sol vivant | les erreurs classiques et pourquoi elles arrivent : copier sans les raisons | pages « Les erreurs classiques de setup », « Copier une technique d'un autre substrat », « Pots textiles : quand oui, quand non », « Table à marée : pour la coco, pas pour la terre » |
+| **Mini-hydro de comptoir (Lilo, Prêt à Pousser)** | appareil de cuisine avec capsules, dont un « mini paprika » ; LED intégrée, réservoir, éponge | ça marche : fleurs et fruits en cuisine sans rien régler ; mais les petits piments compacts qu'exige le format ne sont pas toujours les meilleurs à manger — tout dépend de ce qu'on cherche (le plaisir d'un enfant, une déco vivante, ou du goût) | *Mini-hydro de comptoir* · pages « Mini-hydroponie de comptoir », « Hydroponie dans une bouteille recyclée » |
+| **Le coin négligé du jardin** | un coin de jardin, arrosage rare et irrégulier, aucun suivi | certaines variétés s'en sortent très bien là où d'autres meurent : Black Pearl (annuum d'ornement, coriace) a un avantage net ; c'est un setup à part entière, pas un échec — l'objectif est *autonomie*, et le moteur doit privilégier la robustesse sur le rendement | *Coin négligé* · page « Le coin négligé : cultiver sans s'en occuper » · collection « Piments qui pardonnent la négligence » |
 | **Étagère du salon (fils)** | 150 × 40 × 45 cm, LED, 4 piments taillés à 30 cm, pots plastique plats en Coco Kaya, surélevés au-dessus de soucoupes, alimentation par mèches depuis un réservoir plat (sur le modèle des pots à réservoir, en plus plat) | le sol vivant ne rentre pas → coco + mèches ; points de vigilance : sels sans runoff, contact de la mèche, réservoir plat ; variétés compactes | *Étagère LED, coco et mèches* · récit « Quatre piments sur l'étagère du salon » |
 
 ## 5. Ce qu'il manque encore
 
-Des setups **observés** pour : mini-hydro de comptoir (retours d'utilisateurs Aerogarden / Click &
-Grow avec des piments), balcon urbain nord, cave sous LED, châssis froid, aquaponie domestique avec
+Des setups **observés** pour : mini-hydro de comptoir au-delà du Lilo (Aerogarden, Click & Grow
+avec des piments), balcon urbain nord, cave sous LED, châssis froid, aquaponie domestique avec
 piments, bonchi en France, étagère IKEA + barres LED (les hacks Vittsjö / Milsbo sont documentés
 pour les plantes d'intérieur, pas pour le piment). À chercher sur YouTube et Reddit
 (r/HotPeppers, r/Peppers) avec des mots-clés précis, puis à consigner ici.

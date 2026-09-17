@@ -257,7 +257,9 @@ setup_events  id, setupId, at, kind (open: topDressing|amendment|mulch|coverCrop
 et un **`profile`** (place, coûts, temps, compétence, bio, rendement, autonomie d'arrosage, saison,
 enfant, `needs`, `givesUp`), des `tradeoffs` et des `pitfalls` — ce qui permet de les comparer et
 de les recommander ([assistant de setup](2026-09-17-setup-advisor-design.md)).
-Un modèle par cas typique — les 16 ci-dessous en sont la première liste. Choisir un modèle copie
+Un modèle par cas typique — les 16 ci-dessous en sont la première liste, complétée depuis par
+les [setups observés chez les passionnés](../../content/setups-from-the-field.md) (mini-hydro de
+comptoir type Lilo, coin négligé du jardin, étagère LED coco et mèches, bac sol vivant en tente…). Choisir un modèle copie
 ses blocs dans un nouveau setup utilisateur ; aucun lien n'est conservé, l'utilisateur possède sa
 copie. Les modèles sont validés par le même schéma que les setups utilisateur, en CI.
 

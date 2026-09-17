@@ -422,6 +422,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Aéroponie · 3 · ★
 - Tour hydroponique · 2 · ★
 - Mini-hydroponie de comptoir · 1 · ★
+- Mini-hydro : ce que ça donne vraiment et pour qui (Lilo, Aerogarden) ◇ · 1 · 🌶
 - Hydroponie dans une bouteille recyclée ◇ · 1 · ★
 - Dutch bucket (seau hollandais) ◇ · 2 · ★
 - Drain-to-waste ◇ · 2 · ★
@@ -470,6 +471,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Protéger du vent · 1 · ★
 - Cultiver dans un emplacement très sec · 2 · ★
 - Cultiver avec peu d'arrosage · 2 · ★
+- Le coin négligé : cultiver sans s'en occuper ◇ · 1 · 🌶
 - Plantes compagnes · 2 · ★
 - Biodiversité et auxiliaires au jardin · 2 · ★
 - Culture sur botte de paille ◇ · 2 · ★
@@ -886,6 +888,7 @@ histoire** · **Devenir sélectionneur** (bouturage, hybridation) — composés 
 | **Pleine terre, climat tempéré** | container ground, location outdoor | Cultiver en pleine terre → Contraintes du climat tempéré → Connaître son sol (bocal, boudin, trou d'eau) → Préparer le sol → Quand planter ? → Espacement des plants → Endurcir un plant → Protéger du vent → Pourquoi pailler ? → Arroser en pleine terre → Prolonger la saison → Récolter avant les premières gelées |
 | **Serre** | environment greenhouse / miniGreenhouse | Cultiver sous serre → Cultiver sous mini-serre → Aérer une serre → Serre non chauffée → Serre ouverte en été → Stress dû à la chaleur → Humidité et maladies → Prolonger la saison |
 | **Bac et pot dehors** | container raisedBed / trough / pot, location outdoor | Cultiver en bac potager → Cultiver en pot sur une terrasse → Le pot qui chauffe au soleil → Réserve d'eau, mèches et ollas → Goutte-à-goutte → Protéger du vent → Partir en vacances |
+| **Coin négligé** | objectives autonomy, irrigation reliability none | Le coin négligé : cultiver sans s'en occuper → Cultiver avec peu d'arrosage → Pourquoi pailler ? → Protéger du vent → *(collection : piments qui pardonnent la négligence)* |
 | **Peu d'arrosage** | irrigation none / reliability low | Cultiver dans un emplacement très sec → Cultiver avec peu d'arrosage → Pourquoi pailler ? → Olla → Réserve d'eau, mèches et ollas → *(collection : variétés tolérantes à la sécheresse)* |
 | **Aquaponie** | nutrition aquaponics | Aquaponie : cultiver avec des poissons → Choisir ses poissons → Aquaponie et piment : potassium, calcium, pH → pH en hydroponie → Oxygénation de la solution → Panne de pompe |
 | **Bonchi** | objectives bonchi / ornamental | Former un bonchi → Entretenir un bonchi → Topping → Défoliation → Hiverner un piment |
@@ -904,7 +907,9 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | Piments pour saison courte | `traits.shortSeason ≥ medium`, tri `earliness` |
 | Piments pour gros bacs | `plant.heightCm.max ≥ 100`, `scores.productivity ≥ 4` |
 | Piments pour bonchi | `traits.pruningTolerance = high`, `traits.perennial` |
-| Piments qui supportent la sécheresse | `traits.droughtTolerance ≥ medium` *(trait à ajouter)* |
+| Piments qui supportent la sécheresse | `traits.droughtTolerance ≥ medium` |
+| Piments qui pardonnent la négligence | `traits.droughtTolerance ≥ medium` et `scores.ease ≥ 4` et `traits.heatTolerance ≥ medium` ; intro : « pour le coin du jardin qu'on oublie » — Black Pearl en tête |
+| Piments pour mini-hydro de comptoir | `scores.smallContainer ≥ 4` et `plant.heightCm.max ≤ 40` ; intro : « compacts, pas forcément les meilleurs : tout dépend de ce qu'on cherche » |
 | Piments pour automne tardif | `traits.lateSeason ≥ medium` *(trait à ajouter)* |
 | Les plus précoces · les plus productifs · les plus faciles · les plus compacts · les plus grands · les plus résistants au froid · les plus décoratifs | tri sur l'axe ou le trait |
 | Piments qui résistent à un gel léger | `traits.frostTolerance ∈ {light, moderate}` — flexuosum, certains pubescens, eximium ; intro : « rustique ≠ tropical » *(trait à ajouter)* |
@@ -948,7 +953,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | **4 — Les setups du propriétaire** | parcours Étagère LED, Coco, Baie vitrée, Bac et pot dehors, Pleine terre climat tempéré, Peu d'arrosage — on écrit ce qu'on peut vérifier | 60 |
 | **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 450 |
 
-Total de l'inventaire : **696 pages** et **60 termes**. Le lot 1 conditionne le verdict
+Total de l'inventaire : **698 pages** et **60 termes**. Le lot 1 conditionne le verdict
 expliqué et « ce qui manque pour affiner » ; il précède toute fiche variété au-delà de la première.
 
 ## 7. Outils de l'app (pas des pages)
@@ -977,7 +982,7 @@ recherche, pas ici. Les lignées (`lineage`) sont regroupées.
 **Capsicum annuum** : Bangalore Whippet's Tail · Basket of Fire · Bulgarian Carrot · Canoncito New
 Mexico · Cayenne · Cayennetta F1 · Cherry Bomb · Demon Red · Espelette (Gorria) · Guindilla
 Amarilla · Hot Portugal · Hungarian Hot Wax · Inferno F1 · Jalapeño · Koral (Orange, Red) · Padrón ·
-Pequin · Pot-a-Peño F1 · Prairie Fire · QuickFire F1 ✎ · Serrano · Siberian Indoor Pepper · Super
+Pequin · Black Pearl · Pot-a-Peño F1 · Prairie Fire · QuickFire F1 ✎ · Serrano · Siberian Indoor Pepper · Super
 Chili F1 · Thai Hot · Thai Hot Compact · Omnicolor · Psychedelic Black Pearl · Westlandia ·
 Citron (à vérifier) · San Felipe (à vérifier).
 
