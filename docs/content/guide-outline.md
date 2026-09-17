@@ -1,9 +1,9 @@
-# Plan du guide de la culture du piment
+# Plan du guide de la culture du piment (obsolète)
 
-Premier brouillon posé par le propriétaire le 2026-09-17. **Il peut évoluer** : ce document est la
-référence éditoriale ; la version exécutable est `src/content/guides/index.json`, et c'est elle que
-l'app lit. Quand les deux divergent, mettre à jour les deux dans le même commit.
-
+**Obsolète depuis le 2026-09-17 (soir)** : remplacé par le plan en 32 rubriques de
+[sources/catalogue_organisation_ideas.md](../../sources/catalogue_organisation_ideas.md), analysé dans
+[knowledge-base-organisation.md](knowledge-base-organisation.md). Conservé pour mémoire ; ne pas
+en dériver de contenu.
 Deux chapitres ne sont pas des pages de guide mais des features de l'app :
 **13 — Diagnostic** est le plant doctor, **21 — Encyclopédie** est le catalogue des variétés.
 Leurs entrées pointent vers ces features.

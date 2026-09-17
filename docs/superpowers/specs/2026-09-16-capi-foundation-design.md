@@ -220,6 +220,14 @@ partagées, définition d'une culture, pipeline de rédaction — est dans
 
 ### 4.3 Guide
 
+> **Mise à jour du 2026-09-17 (soir)** : le plan en 21 chapitres est remplacé par le plan en
+> 32 rubriques du propriétaire, analysé dans
+> [docs/content/knowledge-base-organisation.md](../../content/knowledge-base-organisation.md). La
+> structure chapitres → sujets décrite ci-dessous devient **pages à plat + parcours + collections**
+> (section 6 de ce document) ; les blocs typés, les niveaux, `crops`, le statut et la validation
+> restent. Ce paragraphe prime sur le reste de la section jusqu'à sa réécriture, qui attend les
+> décisions de la section 8 du document.
+
 Le guide est **un livre à lire** : une entrée de l'app parmi d'autres (plant doctor, mes emplacements
 de culture, choisir mon piment, suivre mes cultures…), pas l'organisation de l'app, et il reste
 **secondaire par rapport au planificateur** (vision §18) : les premiers contenus seront des
