@@ -10,7 +10,11 @@ est : « est-ce aussi peu textuel que la fiche brouillon ? ». Accessoirement el
 **formats de blocs** et donnent une **structure de départ** par sujet. Elles restent hors git
 (poids) ; ce document est l'index.
 
-Chiffres : ≈ 1 000 fichiers sans titre (`image-gen-*`, `ChatGPT Image…`, `file_…`), **487 titres
+Nettoyage du 2026-09-18 () : 3 328 doublons exacts déplacés dans
+ ; **733 fiches uniques** restent, préfixées par format — 185 « Mobile » (allongées),
+519 « A4 », 26 carrées ou paysage sans préfixe (deux fiches A4 portaient déjà le préfixe).
+
+Chiffres avant nettoyage : ≈ 1 000 fichiers sans titre (`image-gen-*`, `ChatGPT Image…`, `file_…`), **487 titres
 distincts** en 1 à 27 variantes chacun, un sous-dossier `Piments/` (237), un mp3, un zip. Trois
 chartes cohabitent : la charte crème / pinceau (majoritaire, celle du produit), une charte
 « enfant » à cadres colorés (carences, protocoles), et des essais « graffiti / street-art »
