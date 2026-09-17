@@ -1,0 +1,122 @@
+{
+  "source_file": "Mobile Guide pH pour des piments en forme.png",
+  "format": "Mobile",
+  "title": "Comprendre le pH — L'acidité de ta solution",
+  "subtitle": "Des racines heureuses pour des piments en forme !",
+  "charter": "creme-pinceau",
+  "family": "ph-ec",
+  "plan_page_guess": "Comprendre le pH",
+  "summary": "Explique ce qu'est le pH et son rôle dans la disponibilité des nutriments, donne la cible et la zone acceptable pour le piment, l'ordre des opérations (eau, engrais, mesure EC, mesure pH, arrosage), pourquoi mesurer le pH après l'engrais, et comment corriger un pH trop haut ou trop bas.",
+  "sections": [
+    {
+      "heading": "En-tête",
+      "block_type": "hero",
+      "items": [
+        { "icon": "ph-metre", "keyword": "pH 5,9", "value": "lecture d'un pH-mètre électronique" },
+        { "icon": "note", "keyword": "Le bon pH, des piments plus heureux !", "value": "" }
+      ],
+      "notes": "photo réaliste d'un pH-mètre plongé dans un verre d'eau, plant de piment en arrière-plan"
+    },
+    {
+      "heading": "1. C'est quoi le pH ?",
+      "block_type": "definition",
+      "items": [
+        { "icon": "goutte", "keyword": "Le pH = acidité", "value": "Influence la disponibilité des nutriments" }
+      ],
+      "notes": "illustration d'une coupe de racines avec pictos N, P, K, Ca, Mg, Fe autour"
+    },
+    {
+      "heading": "2. Quel pH pour le piment ?",
+      "block_type": "scale",
+      "items": [
+        { "icon": "cible", "keyword": "Cible", "value": "5,8–6,0" },
+        { "icon": "coche", "keyword": "Zone OK", "value": "5,5–6,5" }
+      ],
+      "notes": "échelle colorée dégradée du rouge (trop acide) au violet (trop basique) avec repères 5,5 / 5,8–6,0 / 6,5"
+    },
+    {
+      "heading": "3. Pas besoin d'être parfait",
+      "block_type": "important",
+      "items": [
+        { "icon": "pousse", "keyword": "5,9 → 6,1 ?", "value": "C'est OK" }
+      ],
+      "notes": "post-it jaune : 'Une petite dérive est normale !'"
+    },
+    {
+      "heading": "4. Dans quel ordre ?",
+      "block_type": "progression",
+      "items": [
+        { "icon": "goutte", "keyword": "Eau", "value": "" },
+        { "icon": "flacon", "keyword": "Ajoute A + B", "value": "" },
+        { "icon": "verre", "keyword": "Mélange", "value": "" },
+        { "icon": "ecmetre", "keyword": "Mesure l'EC", "value": "" },
+        { "icon": "ph-metre", "keyword": "Mesure le pH", "value": "" },
+        { "icon": "arrosoir", "keyword": "Arrose", "value": "" }
+      ],
+      "notes": "chaîne de 6 pictos reliés par des flèches"
+    },
+    {
+      "heading": "5. Pourquoi après l'engrais ?",
+      "block_type": "important",
+      "items": [
+        { "icon": "flacon", "keyword": "L'engrais peut modifier le pH", "value": "" },
+        { "icon": "coche", "keyword": "Donc : engrais d'abord, pH ensuite", "value": "" }
+      ],
+      "notes": "photo de deux flacons A et B"
+    },
+    {
+      "heading": "6. Si le pH n'est pas bon",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "fleche-haut", "keyword": "pH trop haut ?", "value": "Ajoute pH-" },
+        { "icon": "fleche-bas", "keyword": "pH trop bas ?", "value": "Ajoute pH+" },
+        { "icon": "goutte", "keyword": "Petit à petit", "value": "Mélange, mesure à nouveau" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "7. À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "pH = acidité", "value": "" },
+        { "icon": "coche", "keyword": "Vise 5,8–6,0", "value": "" },
+        { "icon": "coche", "keyword": "5,5–6,5 : zone OK", "value": "" },
+        { "icon": "coche", "keyword": "Engrais avant pH", "value": "" },
+        { "icon": "coche", "keyword": "Une petite dérive est normale", "value": "" },
+        { "icon": "coche", "keyword": "Corrige progressivement", "value": "" }
+      ],
+      "notes": "deux colonnes de coches vertes"
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "feuille", "keyword": "Un bon pH aujourd'hui, des piments demain !", "value": "" }
+      ],
+      "notes": "signature 'CULTIVER · APPRENDRE · RÉCOLTER'"
+    }
+  ],
+  "images": [
+    { "subject": "pH-mètre électronique plongé dans un verre d'eau, plant de piment en arrière-plan", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "coupe de racines avec pictos de nutriments, flacons A et B", "style": "illustration/photo mixte", "placement": "sections 1 et 5" }
+  ],
+  "text_density": {
+    "word_count_estimate": 170,
+    "longest_text_block_words": 5,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Le pH influence la disponibilité des nutriments pour la plante",
+    "Cible 5,8–6,0, zone acceptable 5,5–6,5",
+    "Toujours ajouter l'engrais avant de mesurer et corriger le pH",
+    "Corriger par petites doses puis remesurer"
+  ],
+  "keep": [
+    "l'échelle colorée de pH avec la zone cible surlignée",
+    "la chaîne d'étapes eau → engrais → mélange → EC → pH → arrosage",
+    "le rappel qu'une petite dérive de pH est normale"
+  ],
+  "avoid": [],
+  "issues": [],
+  "language": "fr"
+}

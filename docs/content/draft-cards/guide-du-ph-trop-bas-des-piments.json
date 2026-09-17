@@ -1,0 +1,103 @@
+{
+  "source_file": "Mobile Guide du pH trop bas des piments.png",
+  "format": "Mobile",
+  "title": "pH trop bas — Trop acide",
+  "subtitle": "Nutrition des piments",
+  "charter": "creme-pinceau",
+  "family": "ph-ec",
+  "plan_page_guess": "pH trop bas",
+  "summary": "Explique les effets d'un pH trop acide (disponibilité modifiée des nutriments, excès de certains métaux, racines perturbées), les symptômes possibles, le piège de fertiliser sans mesurer, et la conduite à tenir selon le mode de culture.",
+  "sections": [
+    {
+      "heading": "Hero",
+      "block_type": "hero",
+      "items": [
+        { "icon": "photo", "keyword": "Racines avec ions Fe/Mn/Zn/Cu et gouttes d'eau", "value": "" },
+        { "icon": "flacon", "keyword": "Nutriments moins disponibles", "value": "" },
+        { "icon": "cadenas", "keyword": "Certains plus disponibles", "value": "" },
+        { "icon": "pousse", "keyword": "Racines en difficulté", "value": "" }
+      ],
+      "notes": "illustration racine avec pastilles colorées Fe/Mn/Zn/Cu et pH au centre"
+    },
+    {
+      "heading": "Trop acide = double problème",
+      "block_type": "tintedPanel",
+      "items": [
+        { "icon": "alerte", "keyword": "Manque + excès possibles", "value": "" }
+      ],
+      "notes": "bandeau jaune avec triangle d'alerte"
+    },
+    {
+      "heading": "Que se passe-t-il ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "1", "keyword": "Disponibilité modifiée", "value": "Mo ↓ moins disponible" },
+        { "icon": "2", "keyword": "Certains métaux augmentent", "value": "Mn ↑, Fe ↑ plus disponibles" },
+        { "icon": "3", "keyword": "Racines", "value": "absorption perturbée" }
+      ],
+      "notes": "3 colonnes numérotées, bandeau final 'pH bas ≠ plus de nutriments'"
+    },
+    {
+      "heading": "À quoi ça ressemble ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "feuille", "keyword": "Jaunissement", "value": "possible" },
+        { "icon": "feuille", "keyword": "Taches / nécroses", "value": "possibles" },
+        { "icon": "pousse", "keyword": "Croissance", "value": "ralentie" },
+        { "icon": "racine", "keyword": "Racines", "value": "à contrôler" }
+      ],
+      "notes": "important : 'Pas de symptôme unique, plusieurs déséquilibres peuvent se produire'"
+    },
+    {
+      "heading": "Le signe qui aide",
+      "block_type": "formula",
+      "items": [
+        { "icon": "photo", "keyword": "pH-mètre affichant 5,0", "value": "" },
+        { "icon": "formule", "keyword": "Plante avec plusieurs symptômes + pH anormalement bas", "value": "= Suspecte le pH d'abord" }
+      ],
+      "notes": "photo d'un pH-mètre planté dans le sol près d'une plantule"
+    },
+    {
+      "heading": "Le piège",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Tu vois du jaune", "value": "" },
+        { "icon": "2", "keyword": "Tu ajoutes de l'engrais", "value": "" },
+        { "icon": "3", "keyword": "Mais le pH est mauvais", "value": "= problème non résolu" }
+      ],
+      "notes": "bandeau final 'Mesure avant de fertiliser'"
+    },
+    {
+      "heading": "Comment gérer ?",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "goutte", "keyword": "Coco / Hydro", "value": "remonter progressivement, solution équilibrée, surveiller pH+EC ; cible pH ≈ 5,5–6,5" },
+        { "icon": "pot", "keyword": "Terre", "value": "confirmer le pH, amendement si besoin, correction progressive ; zone pH ≈ 6–7" },
+        { "icon": "ver", "keyword": "Living soil", "value": "stabilité du milieu, racines actives, éviter corrections brutales ; stabilité > chiffre" }
+      ],
+      "notes": "3 colonnes par mode de culture"
+    }
+  ],
+  "images": [
+    { "subject": "coupe de racine avec ions Fe/Mn/Zn/Cu et pH", "style": "schéma / illustration", "placement": "héros en haut" },
+    { "subject": "pH-mètre planté près d'une jeune plantule, écran affichant 5,0", "style": "photo réaliste", "placement": "section le signe qui aide" }
+  ],
+  "text_density": {
+    "word_count_estimate": 150,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "pH trop bas ≠ plus de nutriments : certains éléments deviennent moins disponibles, d'autres en excès",
+    "Pas de symptôme unique : suspecter le pH quand plusieurs signes se cumulent",
+    "Toujours mesurer le pH avant de fertiliser",
+    "La cible de pH et la stratégie de correction changent selon coco/hydro, terre ou living soil"
+  ],
+  "keep": [
+    "le tableau final 'comment gérer' par mode de culture, directement actionnable",
+    "le piège en 3 étapes qui explique une erreur courante (ajouter de l'engrais sans vérifier le pH)"
+  ],
+  "avoid": [],
+  "issues": [],
+  "language": "fr"
+}

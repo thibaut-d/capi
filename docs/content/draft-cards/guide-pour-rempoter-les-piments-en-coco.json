@@ -1,0 +1,118 @@
+{
+  "source_file": "Mobile Guide pour rempoter les piments en coco.png",
+  "format": "Mobile",
+  "title": "Rempoter en coco",
+  "subtitle": "Plus d'espace pour grandir !",
+  "charter": "creme-pinceau",
+  "family": "coco",
+  "plan_page_guess": "Rempoter sans stresser la plante",
+  "summary": "Guide pas à pas pour rempoter un piment en coco : pourquoi et quand rempoter, comment reconnaître une motte prête, les volumes de pot par stade, les 5 gestes du rempotage, et les précautions (ne pas trop tasser, garder le collet au bon niveau, arroser puis laisser drainer).",
+  "sections": [
+    {
+      "heading": "Pourquoi rempoter ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "racine", "keyword": "Racines", "value": "Plus de place" },
+        { "icon": "goutte", "keyword": "Eau", "value": "Plus de réserve" },
+        { "icon": "croissance", "keyword": "Croissance", "value": "Plante plus forte" }
+      ],
+      "notes": "photo héros en haut : main tenant une motte racinaire sortie de son pot"
+    },
+    {
+      "heading": "Quand rempoter ?",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "Bon moment", "value": "Racines bien présentes, motte se tient, plante en croissance" },
+        { "icon": "croix", "keyword": "Trop tôt", "value": "Peu de racines, plante trop petite" }
+      ],
+      "notes": "deux blocs vert/rose avec petites icônes de racine et de pousse"
+    },
+    {
+      "heading": "N'attends pas trop !",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "coche", "keyword": "Bonne motte", "value": "Prêt à rempoter" },
+        { "icon": "croix", "keyword": "Racines enroulées", "value": "Trop tard" }
+      ],
+      "notes": "deux photos de mottes racinaires côte à côte (main tenant une motte / racines enroulées denses)"
+    },
+    {
+      "heading": "Quel pot ensuite ?",
+      "block_type": "scale",
+      "items": [
+        { "icon": "pot", "keyword": "Jeune plant", "value": "0,5 – 1 L" },
+        { "icon": "pot", "keyword": "Croissance", "value": "3 – 7 L" },
+        { "icon": "pot", "keyword": "Plante adulte", "value": "10 – 15 L" }
+      ],
+      "notes": "trois pots illustrés reliés par des flèches, mention « repères indicatifs »"
+    },
+    {
+      "heading": "Comment faire ?",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Prépare le pot", "value": "" },
+        { "icon": "2", "keyword": "Sors la motte", "value": "" },
+        { "icon": "3", "keyword": "Place au centre", "value": "" },
+        { "icon": "4", "keyword": "Complète en coco", "value": "" },
+        { "icon": "5", "keyword": "Arrose", "value": "" }
+      ],
+      "notes": "cinq pictogrammes numérotés en ligne"
+    },
+    {
+      "heading": "Ne tasse pas trop",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "Tasse légèrement", "value": "La coco reste aérée" },
+        { "icon": "croix", "keyword": "Ne compacte pas", "value": "Comme de la terre" }
+      ],
+      "notes": "photo de mains tassant du substrat autour d'une jeune pousse"
+    },
+    {
+      "heading": "À quelle hauteur ?",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "Collet", "value": "Au même niveau" },
+        { "icon": "croix", "keyword": "N'enterre pas", "value": "La tige" }
+      ],
+      "notes": "photo d'un jeune plant rempoté dans un pot noir"
+    },
+    {
+      "heading": "Juste après",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "goutte", "keyword": "Arrose", "value": "La motte" },
+        { "icon": "pot", "keyword": "Laisse", "value": "Drainer" },
+        { "icon": "plante", "keyword": "Un peu mou ?", "value": "Normal quelques heures" }
+      ],
+      "notes": "tagline manuscrite finale « Rempoter, c'est préparer de belles récoltes ! »"
+    }
+  ],
+  "images": [
+    { "subject": "main tenant une motte racinaire sortie d'un pot", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "comparaison de deux mottes, l'une saine, l'autre aux racines enroulées", "style": "photo réaliste", "placement": "section 3, n'attends pas trop" },
+    { "subject": "mains tassant délicatement du substrat coco autour d'un jeune plant", "style": "photo réaliste", "placement": "section ne tasse pas trop" }
+  ],
+  "text_density": {
+    "word_count_estimate": 130,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Rempoter quand les racines remplissent bien la motte, pas avant",
+    "Adapter le volume du pot au stade de la plante (0,5 L à 10-15 L)",
+    "Tasser légèrement, ne pas compacter comme de la terre",
+    "Garder le collet au même niveau, puis arroser et laisser drainer"
+  ],
+  "keep": [
+    "l'opposition bon moment / trop tôt en deux couleurs",
+    "la progression des volumes de pot par stade de croissance",
+    "les paires do/don't très visuelles (tasser, hauteur du collet)"
+  ],
+  "avoid": [
+    "les deux visuels de racines des sections 1 et 3 sont redondants, à différencier davantage"
+  ],
+  "issues": [
+    "numérotation incohérente des bandeaux : deux bandeaux affichent « 3. » (« N'attends pas trop » et « Comment faire ») alors qu'un bandeau « 4. » (« Quel pot ensuite ? ») s'intercale entre les deux"
+  ],
+  "language": "fr"
+}

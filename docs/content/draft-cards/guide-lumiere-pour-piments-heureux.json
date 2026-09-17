@@ -1,0 +1,152 @@
+{
+  "source_file": "Mobile Guide lumière pour piments heureux.png",
+  "format": "Mobile",
+  "title": "Régler sa lumière — PPFD, durée, DLI",
+  "subtitle": "Des piments en pleine forme !",
+  "charter": "creme-pinceau",
+  "family": "lumiere",
+  "plan_page_guess": "PPFD",
+  "summary": "Guide pratique en 10 points pour mesurer et régler l'éclairage : où mesurer le PPFD, ses repères par stade de croissance, calcul du DLI (intensité × durée), repères de DLI cibles, méthode de mesure sous LED, ajustements possibles et rappel de ne pas se fier qu'au chiffre.",
+  "sections": [
+    {
+      "heading": "En-tête",
+      "block_type": "hero",
+      "items": [
+        { "icon": "luxmetre", "keyword": "PPFD 428 µmol/m²/s", "value": "" },
+        { "icon": "note", "keyword": "Mesure la lumière au niveau des feuilles", "value": "" }
+      ],
+      "notes": "photo réaliste d'un panneau LED horticole et d'un luxmètre affichant 428"
+    },
+    {
+      "heading": "1. Où mesurer ?",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "Au sommet des feuilles", "value": "" },
+        { "icon": "coche", "keyword": "Capteur à plat", "value": "" },
+        { "icon": "coche", "keyword": "Mesure plusieurs endroits", "value": "" },
+        { "icon": "croix", "keyword": "Pas au sol", "value": "" }
+      ],
+      "notes": "photo d'un luxmètre posé au-dessus d'un feuillage"
+    },
+    {
+      "heading": "2. Le PPFD",
+      "block_type": "definition",
+      "items": [
+        { "icon": "ampoule", "keyword": "PPFD", "value": "Intensité à cet instant" },
+        { "icon": "regle", "keyword": "Unité", "value": "µmol/m²/s" },
+        { "icon": "fleche-haut", "keyword": "Plus haut", "value": "= plus intense" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "3. Repères pour le piment",
+      "block_type": "stageTable",
+      "items": [
+        { "icon": "pousse", "keyword": "Jeune plant", "value": "150–250 PPFD" },
+        { "icon": "pousse", "keyword": "Croissance", "value": "250–400 PPFD" },
+        { "icon": "piment", "keyword": "Plante adulte", "value": "350–500 PPFD" }
+      ],
+      "notes": "avertissement jaune : 'Des repères pas des limites'"
+    },
+    {
+      "heading": "4. Le PPFD ne suffit pas",
+      "block_type": "formula",
+      "items": [
+        { "icon": "ampoule", "keyword": "Intensité (PPFD)", "value": "× Durée (heures) = DLI (lumière/jour)" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "5. Le DLI",
+      "block_type": "formula",
+      "items": [
+        { "icon": "soleil", "keyword": "DLI", "value": "Total de lumière par jour, mol/m²/j" },
+        { "icon": "exemple", "keyword": "Exemple", "value": "500 PPFD × 16 h = 28,8 DLI" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "6. Repères de DLI",
+      "block_type": "scale",
+      "items": [
+        { "icon": "croix", "keyword": "< 12", "value": "Lumière limitante" },
+        { "icon": "coche", "keyword": "≈ 20", "value": "Bon objectif" },
+        { "icon": "coche", "keyword": "20–30", "value": "Forte lumière de production" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "7. Sous une LED",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Mesure plusieurs points", "value": "" },
+        { "icon": "coche", "keyword": "Centre + bords", "value": "" },
+        { "icon": "coche", "keyword": "Cherche une zone homogène", "value": "" }
+      ],
+      "notes": "photo d'une rangée de plants sous panneau LED avec points de mesure marqués"
+    },
+    {
+      "heading": "8. Comment ajuster ?",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "croix", "keyword": "Trop faible ?", "value": "Augmente la puissance ou plus d'heures" },
+        { "icon": "croix", "keyword": "Trop fort ?", "value": "Baisse la puissance ou moins d'heures" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "9. Ne regarde pas que le chiffre",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "oeil", "keyword": "Observe la plante", "value": "" },
+        { "icon": "thermometre", "keyword": "Vérifie la température", "value": "" },
+        { "icon": "goutte", "keyword": "Adapte l'arrosage", "value": "" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "10. À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "ampoule", "keyword": "PPFD", "value": "= intensité" },
+        { "icon": "horloge", "keyword": "Heures", "value": "= durée" },
+        { "icon": "soleil", "keyword": "DLI", "value": "= total / jour" },
+        { "icon": "pousse", "keyword": "La plante", "value": "= juge final" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "coche", "keyword": "Une bonne lumière, des piments plus heureux !", "value": "" }
+      ],
+      "notes": "signature 'CULTIVER · APPRENDRE · RÉCOLTER'"
+    }
+  ],
+  "images": [
+    { "subject": "panneau LED horticole et luxmètre affichant une mesure", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "luxmètre au-dessus d'un feuillage, rangée de plants sous LED avec points de mesure", "style": "photo réaliste", "placement": "sections 1 et 7" }
+  ],
+  "text_density": {
+    "word_count_estimate": 180,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Mesurer le PPFD au sommet des feuilles, jamais au sol",
+    "Repères PPFD par stade : 150–250 (jeune plant), 250–400 (croissance), 350–500 (adulte)",
+    "DLI = PPFD × durée ; viser environ 20 mol/m²/j",
+    "Ajuster en jouant sur la puissance ou la durée d'éclairage, sans se fier qu'au chiffre"
+  ],
+  "keep": [
+    "les repères PPFD par stade sous forme de mini-cartes",
+    "l'exemple chiffré complet du calcul de DLI",
+    "le rappel final : la plante reste le juge, pas seulement le chiffre"
+  ],
+  "avoid": [],
+  "issues": [
+    "coquille visible dans l'exemple : '500 P²FD' au lieu de '500 PPFD'"
+  ],
+  "language": "fr"
+}
