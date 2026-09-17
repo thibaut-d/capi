@@ -1,7 +1,7 @@
 # Plan du guide de la culture du piment (obsolète)
 
 **Obsolète depuis le 2026-09-17 (soir)** : remplacé par le plan en 32 rubriques de
-[sources/catalogue_organisation_ideas.md](../../sources/catalogue_organisation_ideas.md), analysé dans
+[ideas/catalogue_organisation_ideas.md](../../ideas/catalogue_organisation_ideas.md), analysé dans
 [knowledge-base-organisation.md](knowledge-base-organisation.md). Conservé pour mémoire ; ne pas
 en dériver de contenu.
 Deux chapitres ne sont pas des pages de guide mais des features de l'app :

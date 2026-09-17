@@ -1,7 +1,7 @@
 # Plan officiel du guide de la culture des piments
 
 Version 1.1 — 2026-09-17 (v1.0 le même jour ; v1.1 intègre la [revue des sources](sources-catalogue.md), ajouts marqués ◆). Document de référence pour `content/pages/`, `content/paths/` et
-`content/collections/`. Retravaillé à partir du [plan en 32 rubriques](../../sources/catalogue_organisation_ideas.md)
+`content/collections/`. Retravaillé à partir du [plan en 32 rubriques](../../ideas/catalogue_organisation_ideas.md)
 du propriétaire, du plan en 21 chapitres (obsolète) et de la [lecture critique](knowledge-base-organisation.md).
 Il se conforme à la [vision](../product/vision.md) : le guide est un livre secondaire par rapport au
 planificateur, très visuel, peu textuel, lisible par un enfant de 11 ans dyslexique, détaillé à la
