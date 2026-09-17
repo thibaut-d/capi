@@ -1,0 +1,97 @@
+{
+  "source_file": "A4 image-gen-9(2).png",
+  "format": "A4",
+  "title": "Jalapeno Pot-a-peno",
+  "subtitle": "Fiche variété piment",
+  "charter": "autre",
+  "family": "variete",
+  "plan_page_guess": "",
+  "summary": "Fiche variété du Jalapeño Pot-a-peño : évaluations en pictos (cœurs, piments, éclairs...), informations générales, saveurs, forces et faiblesses en listes, classement 9/22.",
+  "sections": [
+    {
+      "heading": "En-tête",
+      "block_type": "hero",
+      "items": [
+        { "icon": "couronne", "keyword": "Goût", "value": "#9" }
+      ],
+      "notes": "titre 'Jalapeno Pot-a-peno', texte manuscrit 'Un classique incontournable, facile à cultiver !', illustration de la plante avec fruits verts et jalapeños coupés en bas à droite, légende 'Des piments parfaits pour la cuisine !'"
+    },
+    {
+      "heading": "Évaluations",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "coeur", "keyword": "Goût", "value": "4/5" },
+        { "icon": "piment", "keyword": "Force Scoville", "value": "2/5" },
+        { "icon": "eclair", "keyword": "Rapidité", "value": "4/5" },
+        { "icon": "pousse", "keyword": "Facilité de culture", "value": "4/5" },
+        { "icon": "pouce", "keyword": "Productivité", "value": "4/5" },
+        { "icon": "pot", "keyword": "Sous étagère (30 cm)", "value": "4/5" },
+        { "icon": "soleil", "keyword": "Extérieur Auvergne", "value": "4/5" }
+      ],
+      "notes": "pictos cœurs/piments/éclairs/pousses/pouces/pots/soleils, sans note chiffrée sauf sous forme d'icônes"
+    },
+    {
+      "heading": "Informations générales",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "regle", "keyword": "Hauteur", "value": "30–50 cm" },
+        { "icon": "calendrier", "keyword": "Maturation", "value": "95–115 jours" },
+        { "icon": "flamme", "keyword": "Scoville estimé", "value": "2 500–8 000 SHU" }
+      ],
+      "notes": "trois lignes avec pictos"
+    },
+    {
+      "heading": "Saveurs",
+      "block_type": "definition",
+      "items": [
+        { "icon": "", "keyword": "Jalapeno classique", "value": "" },
+        { "icon": "", "keyword": "Frais", "value": "" },
+        { "icon": "", "keyword": "Légèrement herbacé", "value": "" },
+        { "icon": "", "keyword": "Chair épaisse", "value": "" }
+      ],
+      "notes": "paragraphe : « Jalapeno classique, frais, légèrement herbacé, avec une chair épaisse très utile en cuisine. » ; illustration de jalapeños, persil et ail"
+    },
+    {
+      "heading": "Forces",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "puce", "keyword": "Compact", "value": "" },
+        { "icon": "puce", "keyword": "Précoce", "value": "" },
+        { "icon": "puce", "keyword": "Très pratique et polyvalent", "value": "" }
+      ],
+      "notes": "liste à puces vertes"
+    },
+    {
+      "heading": "Faiblesses",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "puce", "keyword": "Moins raffiné que les meilleurs baccatum", "value": "" },
+        { "icon": "puce", "keyword": "Profil plus culinaire que premium", "value": "" },
+        { "icon": "puce", "keyword": "Moins exotique aromatiquement", "value": "" }
+      ],
+      "notes": "liste à puces rouges"
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "", "keyword": "Classement goût : 9/22", "value": "" }
+      ],
+      "notes": "mention en bas de page centrée"
+    }
+  ],
+  "images": [
+    { "subject": "plant illustré avec fleurs et fruits verts de jalapeño", "style": "illustration", "placement": "héros à droite" },
+    { "subject": "jalapeños entiers et coupés en rondelle", "style": "illustration", "placement": "bas droite du héros" }
+  ],
+  "text_density": {
+    "word_count_estimate": 110,
+    "longest_text_block_words": 15,
+    "verdict": "faible"
+  },
+  "key_messages": ["Classique polyvalent en cuisine", "Compact et précoce", "Moins raffiné que les baccatum premium", "Classé 9/22 au goût"],
+  "keep": ["les listes Forces/Faiblesses déjà en mots-clés courts", "les évaluations en pictos variés selon la catégorie"],
+  "avoid": ["mélange de pictos différents par ligne d'évaluation (cœur, piment, éclair...) : moins lisible qu'une seule icône répétée"],
+  "issues": [],
+  "language": "fr"
+}

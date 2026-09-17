@@ -1,0 +1,110 @@
+{
+  "source_file": "A4 image-gen-6(20260913-021744).png",
+  "format": "A4",
+  "title": "Carences des vieilles feuilles",
+  "subtitle": "Le problème commence en bas",
+  "charter": "enfant-cadres",
+  "family": "diagnostic",
+  "plan_page_guess": "Vieilles feuilles jaunes",
+  "summary": "Fiche diagnostic différenciant 4 carences visibles sur les vieilles feuilles (azote, magnésium, potassium, phosphore) par leurs symptômes et les points à vérifier, avec un tableau final de tri rapide par apparence de la feuille.",
+  "sections": [
+    {
+      "heading": "En-tête",
+      "block_type": "hero",
+      "items": [
+        { "icon": "mascotte", "keyword": "Les vieilles feuilles parlent ! Apprends à lire les signes !", "value": "" },
+        { "icon": "coeur", "keyword": "Des feuilles en bonne santé pour des plants plus forts", "value": "" },
+        { "icon": "panneau", "keyword": "Observer Comprendre Agir Récolter !", "value": "" }
+      ],
+      "notes": "mascotte piment souriante en bulle de dialogue à gauche, plant en pot à droite"
+    },
+    {
+      "heading": "1. Azote (N)",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Jaune uniforme", "value": "" },
+        { "icon": "coche", "keyword": "Plant pâle", "value": "" },
+        { "icon": "coche", "keyword": "Croissance lente", "value": "" },
+        { "icon": "loupe", "keyword": "À vérifier : EC, pH, nutrition générale", "value": "" }
+      ],
+      "notes": "encadré vert, description 'Indispensable pour la croissance des feuilles et la couleur verte.', illustration d'une feuille entièrement jaune étiquetée 'vieille feuille'"
+    },
+    {
+      "heading": "2. Magnésium (Mg)",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Nervures vertes", "value": "" },
+        { "icon": "coche", "keyword": "Jaune entre les nervures", "value": "" },
+        { "icon": "coche", "keyword": "Commence en bas", "value": "" },
+        { "icon": "loupe", "keyword": "À vérifier : pH, EC, vieilles feuilles", "value": "" }
+      ],
+      "notes": "encadré orange, description 'Essentiel pour la photosynthèse et la production d'énergie.', illustration d'une feuille jaune entre nervures vertes"
+    },
+    {
+      "heading": "3. Potassium (K)",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Bords jaunes puis bruns", "value": "" },
+        { "icon": "coche", "keyword": "Aspect brûlé", "value": "" },
+        { "icon": "coche", "keyword": "Marges touchées", "value": "" },
+        { "icon": "loupe", "keyword": "À vérifier : EC du drainage, pH", "value": "" }
+      ],
+      "notes": "encadré rouge, description 'Aide à la résistance, au transport des nutriments et à la qualité des fruits.', illustration d'une feuille aux bords brun-brûlé"
+    },
+    {
+      "heading": "4. Phosphore (P)",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Feuille foncée", "value": "" },
+        { "icon": "coche", "keyword": "Parfois violet/bronze", "value": "" },
+        { "icon": "coche", "keyword": "Croissance ralentie", "value": "" },
+        { "icon": "loupe", "keyword": "À vérifier : température, pH, EC", "value": "" }
+      ],
+      "notes": "encadré jaune-orange, description 'Important pour les racines, la floraison et le développement général.', illustration d'une feuille sombre marbrée de violet"
+    },
+    {
+      "heading": "Premier tri",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "feuille-jaune", "keyword": "Jaune uniforme", "value": "N" },
+        { "icon": "feuille-jaune-nervures", "keyword": "Jaune entre nervures", "value": "Mg" },
+        { "icon": "feuille-brulee", "keyword": "Bords brûlés", "value": "K" },
+        { "icon": "feuille-violette", "keyword": "Très foncé / violacé", "value": "P" }
+      ],
+      "notes": "bandeau 'Un coup d'œil suffit souvent !', 4 feuilles illustrées avec flèche vers un badge d'élément coloré"
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "texte", "keyword": "Une carence visible peut aussi venir du pH ou des sels", "value": "" },
+        { "icon": "mascotte", "keyword": "Observe l'ensemble du plant et les conditions de culture !", "value": "" }
+      ],
+      "notes": "mascotte piment en bas à droite"
+    }
+  ],
+  "images": [
+    { "subject": "4 feuilles de piment illustrant chacune un symptôme de carence (jaune uniforme, jaune entre nervures, bords brûlés, marbrures violettes)", "style": "illustration réaliste", "placement": "une par section, 1 à 4" },
+    { "subject": "mascotte piment souriante", "style": "illustration cartoon", "placement": "en-tête et pied de page" },
+    { "subject": "plant en pot en bonne santé", "style": "illustration réaliste", "placement": "en-tête, à droite" }
+  ],
+  "text_density": {
+    "word_count_estimate": 170,
+    "longest_text_block_words": 12,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Le diagnostic commence par les vieilles feuilles, en bas de la plante",
+    "4 carences différenciées par l'aspect de la feuille : azote (jaune uniforme), magnésium (jaune entre nervures), potassium (bords brûlés), phosphore (feuille sombre/violette)",
+    "Un tableau de tri rapide résume les 4 cas en une ligne"
+  ],
+  "keep": [
+    "le tableau final 'Premier tri' qui condense les 4 diagnostics en un coup d'œil symptôme → élément",
+    "la structure répétée et symétrique des 4 cartes (description courte, 3 symptômes, 'à vérifier')"
+  ],
+  "avoid": [
+    "regrouper 4 carences distinctes sur une seule fiche, alors que le plan prévoit une page 'Carence en X' par élément : à séparer ou à garder uniquement comme fiche de tri d'entrée"
+  ],
+  "issues": [],
+  "language": "fr"
+}
