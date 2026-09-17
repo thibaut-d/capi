@@ -284,6 +284,13 @@ un composant du design system. Types prévus, extraits des fiches de référence
 | `important` | encart : liste ✓ et liste ✗ | `Callout` + `DoDont` |
 | `stageStrip` | les stades de développement en images (« mon plant à 2, 4, 8 semaines ») | `StageStrip` |
 | `story` | retour d'expérience : chronologie « j'ai fait → il s'est passé → j'ai changé », première personne | `StoryTimeline` |
+| `progression` | un problème en 5 étapes : plante entière + feuille par stade, « où ça commence / ça évolue comment / signe clé / que faire » (brouillons « Évolution d'une carence… ») | `ProgressionStrip` |
+| `scale` | échelle verticale à paliers (thermomètre du piment, Scoville) : valeur, icône, conséquence | `Scale` |
+| `monthCalendar` | mois par mois : image, action, sous-titre | `MonthCalendar` |
+| `rankingTable` | rang, vignette, nom, scores en pictos, profil — le rendu d'une collection | `RankingTable` |
+| `map` | carte à zones et étiquettes (familles de piments) | `MapFigure` |
+| `crossSection` | coupe technique annotée (pot à mèches, couches du bac) | `CrossSection` |
+| `comparison` | deux options côte à côte — la seule paire autorisée, parce que c'est une comparaison | `Comparison` |
 | `testProtocol` | un test simple guidé (bocal, boudin, trou d'eau) : matériel, étapes, lecture du résultat | `StepGrid` + `Compare` |
 | `variants` | un même bloc avec des valeurs par culture, par approche (`frugal` / `balanced` / `premium`) ou par substrat | rendu du bloc enfant qui correspond à l'utilisateur ; sinon le bloc par défaut |
 
