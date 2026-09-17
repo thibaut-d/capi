@@ -702,6 +702,9 @@ Légende des listes : `Titre · niveau · portée`.
 - Préserver une variété · 2 · 🌶
 - Bouturer un piment · 2 · 🌶
 - Faire raciner une bouture · 2 · ★
+- Greffer un piment : pourquoi et quand ◇ · 2 · 🌶
+- Greffe par épissure : le protocole et la chambre de cicatrisation ◇ · 3 · 🌶
+- Un pied, plusieurs variétés ◇ · 2 · 🌶
 - Hybridation accidentelle · 2 · 🌶
 - Croiser deux variétés · 2 · 🌶
 - Plante mère et plante père · 2 · ★
@@ -889,7 +892,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | **4 — Les setups du propriétaire** | parcours Étagère LED, Coco, Baie vitrée, Bac et pot dehors, Pleine terre climat tempéré, Peu d'arrosage — on écrit ce qu'on peut vérifier | 60 |
 | **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 450 |
 
-Total de l'inventaire : **647 pages** et **60 termes**. Le lot 1 conditionne le verdict
+Total de l'inventaire : **650 pages** et **60 termes**. Le lot 1 conditionne le verdict
 expliqué et « ce qui manque pour affiner » ; il précède toute fiche variété au-delà de la première.
 
 ## 7. Outils de l'app (pas des pages)
