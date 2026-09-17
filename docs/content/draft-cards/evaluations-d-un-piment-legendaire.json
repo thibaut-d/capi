@@ -1,0 +1,54 @@
+{
+  "source_file": "Mobile Évaluations d’un piment légendaire.png",
+  "format": "Mobile",
+  "title": "Évaluations",
+  "subtitle": "Un concentré d'intensité !",
+  "charter": "creme-pinceau",
+  "family": "variete",
+  "plan_page_guess": "",
+  "summary": "Écran isolé (2/6) d'un carrousel de fiche variété, montrant uniquement les cinq notes sur 5 d'un piment légendaire (probablement le Carolina Reaper vu le style et le pied de page 'Capsicum chinense'), suivi d'une photo du fruit coupé.",
+  "sections": [
+    {
+      "heading": "2/6 Évaluations",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "cœur", "keyword": "Goût", "value": "4/5 — Fruité et intense" },
+        { "icon": "piment", "keyword": "Force Scoville", "value": "5/5 — Extrême" },
+        { "icon": "éclair", "keyword": "Rapidité", "value": "2/5 — Cycle long" },
+        { "icon": "pousse", "keyword": "Facilité de culture", "value": "3/5 — Demande de l'attention" },
+        { "icon": "panier", "keyword": "Productivité", "value": "4/5 — Bonne production" }
+      ],
+      "notes": "bandeau rouge '2/6 ÉVALUATIONS' avec tagline 'Un concentré d'intensité !' ; cinq cartes en liste, picto rond + libellé + courte légende + pictos de remplissage + score X/5 en gras"
+    },
+    {
+      "heading": "",
+      "block_type": "tagline",
+      "items": [],
+      "notes": "photo pleine largeur du fruit entier et coupé en deux, montrant les graines et le placenta ; taglines manuscrites 'Petit fruit, énorme sensation !', 'Plus qu'un piment, une légende !' et 'Des arômes puissants, une brûlure inoubliable !' ; pied de page 'Cultiver · Goûter · Explorer — Capsicum chinense'"
+    }
+  ],
+  "images": [
+    { "subject": "piment rouge entier et coupé en deux montrant graines et placenta", "style": "photo réaliste", "placement": "bas de fiche" }
+  ],
+  "text_density": {
+    "word_count_estimate": 45,
+    "longest_text_block_words": 6,
+    "verdict": "très faible"
+  },
+  "key_messages": [
+    "Goût fruité et intense (4/5), force extrême (5/5)",
+    "Cycle long (rapidité 2/5), demande de l'attention en culture",
+    "Bonne productivité (4/5)"
+  ],
+  "keep": [
+    "la mise en carte d'une seule section (Évaluations) avec juste picto + libellé + courte légende + score : très lisible isolément"
+  ],
+  "avoid": [
+    "aucun nom de variété visible sur cet écran isolé : sans le fichier source, impossible de savoir de quel piment il s'agit"
+  ],
+  "issues": [
+    "les notes de ce fragment (Goût 4/5, Facilité de culture 3/5, Productivité 4/5) diffèrent des notes données pour le Carolina Reaper dans les autres fiches du même lot (Goût 3/5, Facilité de culture 2/5, Productivité 3/5) : incohérence à trancher avant intégration",
+    "le nom de la variété n'apparaît pas sur cet écran (probablement Carolina Reaper vu le style et 'Capsicum chinense' en pied de page, mais non confirmé)"
+  ],
+  "language": "fr"
+}

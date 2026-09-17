@@ -1,0 +1,111 @@
+{
+  "source_file": "Mobile Mesurer le pH des piments efficacement.png",
+  "format": "Mobile",
+  "title": "Comment mesurer le pH ?",
+  "subtitle": "4 méthodes — pas le même résultat !",
+  "charter": "creme-pinceau",
+  "family": "ph-ec",
+  "plan_page_guess": "Mesurer le pH",
+  "summary": "Compare cinq méthodes de mesure du pH (sonde directe, runoff, sol+eau normalisée, bandelettes, pH-mètre — malgré le bandeau « 4 méthodes ») avec avantages et limites de chacune, et la règle de ne jamais comparer deux méthodes différentes.",
+  "sections": [
+    {
+      "heading": "Comment mesurer le pH ?",
+      "block_type": "hero",
+      "items": [
+        { "icon": "ph-metre", "keyword": "4 méthodes", "value": "" },
+        { "icon": "alerte", "keyword": "Pas le même résultat !", "value": "" }
+      ],
+      "notes": "kicker 'NUTRITION DES PIMENTS', photo de sonde plantée, verre de runoff, bocal sol+eau et pH-mètre affichant 6.3 ; bulle manuscrite 'La méthode change la mesure !' ; quatre étiquettes couleur en bas : Sonde sol / Runoff / Sol + eau / pH-mètre"
+    },
+    {
+      "heading": "1. Sonde dans la terre",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "Rapide", "value": "" },
+        { "icon": "coche", "keyword": "Facile", "value": "" },
+        { "icon": "croix", "keyword": "Peu précise", "value": "" },
+        { "icon": "croix", "keyword": "Très variable", "value": "" }
+      ],
+      "notes": "photo de sonde plantée dans un pot ; encart rose 'Sonde directe = indication'"
+    },
+    {
+      "heading": "2. pH du runoff",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "Utile pour suivre", "value": "" },
+        { "icon": "alerte", "keyword": "Dépend de l'arrosage", "value": "" },
+        { "icon": "alerte", "keyword": "Pas = pH exact du sol", "value": "" }
+      ],
+      "notes": "photo d'arrosage avec écoulement récupéré dans un verre ; encart bleu 'Tu mesures ce qui ressort'"
+    },
+    {
+      "heading": "3. Sol + eau (méthode normalisée)",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Prélever le sol", "value": "" },
+        { "icon": "2", "keyword": "Mélanger 1:5 (sol:eau)", "value": "" },
+        { "icon": "3", "keyword": "Homogénéiser", "value": "" },
+        { "icon": "4", "keyword": "Mesurer", "value": "" }
+      ],
+      "notes": "photo de bocal avec sol et eau mélangés ; encart vert 'Méthode reproductible — ISO 10390:2021 — Sol:eau = 1:5'"
+    },
+    {
+      "heading": "4. Bandelettes",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "Peu chères", "value": "" },
+        { "icon": "coche", "keyword": "Très simples", "value": "" },
+        { "icon": "croix", "keyword": "Lecture par couleur", "value": "" },
+        { "icon": "croix", "keyword": "Moins précises", "value": "" }
+      ],
+      "notes": "photo de bandelette tenue en main ; encart jaune 'Bandelette = estimation'"
+    },
+    {
+      "heading": "5. pH-mètre",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "Plus précis", "value": "" },
+        { "icon": "coche", "keyword": "Fiable si bien utilisé", "value": "" },
+        { "icon": "alerte", "keyword": "À calibrer", "value": "" },
+        { "icon": "alerte", "keyword": "Électrode à entretenir", "value": "" }
+      ],
+      "notes": "photo de pH-mètre affichant 6.3 dans un verre ; encart rose 'Un appareil seul ne suffit pas'"
+    },
+    {
+      "heading": "La règle d'or",
+      "block_type": "important",
+      "items": [
+        { "icon": "interdit", "keyword": "6,1 ↔ 5,8 ↔ 6,3 (sonde, runoff, sol+eau)", "value": "Ne compare pas des méthodes différentes" },
+        { "icon": "coche", "keyword": "Toujours la même méthode à chaque fois", "value": "" }
+      ],
+      "notes": "bandeau final 'Cultiver · Comprendre · Réussir'"
+    }
+  ],
+  "images": [
+    { "subject": "sonde de pH, verre de runoff, bocal sol+eau et pH-mètre alignés devant un plant", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "cinq photos illustrant chaque méthode de mesure", "style": "photo réaliste", "placement": "une par section numérotée" }
+  ],
+  "text_density": {
+    "word_count_estimate": 140,
+    "longest_text_block_words": 8,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Cinq méthodes de mesure du pH donnent des résultats différents",
+    "Sonde directe et bandelettes : rapides mais peu précises",
+    "La méthode sol+eau à 1:5 est la méthode normalisée de référence (ISO 10390:2021)",
+    "Le pH-mètre est précis seulement s'il est calibré et entretenu",
+    "Ne jamais comparer des mesures obtenues par des méthodes différentes"
+  ],
+  "keep": [
+    "le tableau avantages/limites répété à l'identique pour chaque méthode",
+    "l'exemple chiffré final qui montre la même eau donnant trois valeurs différentes"
+  ],
+  "avoid": [
+    "le bandeau titre annonce « 4 méthodes » alors que 5 sont numérotées : à corriger"
+  ],
+  "issues": [
+    "incohérence : le bandeau du titre affiche « 4 MÉTHODES » mais 5 méthodes numérotées sont présentées (sonde, runoff, sol+eau, bandelettes, pH-mètre)"
+  ],
+  "language": "fr"
+}

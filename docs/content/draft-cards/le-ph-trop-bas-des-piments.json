@@ -1,0 +1,123 @@
+{
+  "source_file": "Mobile Le pH trop bas des piments.png",
+  "format": "Mobile",
+  "title": "pH trop bas",
+  "subtitle": "Trop acide",
+  "charter": "creme-pinceau",
+  "family": "ph-ec",
+  "plan_page_guess": "pH trop bas",
+  "summary": "Explique les deux problèmes d'un pH trop acide (nutriments moins disponibles / autres en excès), les symptômes possibles (aucun n'étant unique), la règle de mesurer le pH avant de fertiliser, et la gestion selon le système de culture.",
+  "sections": [
+    {
+      "heading": "pH trop bas",
+      "block_type": "hero",
+      "items": [
+        { "icon": "cadenas", "keyword": "Certains nutriments moins disponibles", "value": "" },
+        { "icon": "alerte", "keyword": "D'autres deviennent trop disponibles", "value": "" },
+        { "icon": "feuille", "keyword": "Racines en difficulté", "value": "" }
+      ],
+      "notes": "eyebrow 'NUTRITION DES PIMENTS', titre rouge 'pH TROP BAS', bandeau jaune 'TROP ACIDE', à droite un pH-mètre (5.0) planté dans le sol entouré de pictos de nutriments (Ca Mg K P à gauche, Fe Mn Zn Cu à droite) pointant des flèches vers un panneau stop 'pH'"
+    },
+    {
+      "heading": "Trop acide = double problème",
+      "block_type": "tintedPanel",
+      "items": [
+        { "icon": "", "keyword": "Manque + excès possibles", "value": "" }
+      ],
+      "notes": "bandeau rouge titre, encart rose clair avec le texte en dessous"
+    },
+    {
+      "heading": "Que se passe-t-il ?",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Disponibilité modifiée", "value": "Mo ↓" },
+        { "icon": "2", "keyword": "Certains métaux augmentent", "value": "Mn ↑, Fe ↑" },
+        { "icon": "3", "keyword": "Racines", "value": "Absorption perturbée" }
+      ],
+      "notes": "trois colonnes numérotées séparées par des traits verticaux"
+    },
+    {
+      "heading": "",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "", "keyword": "pH bas ≠ plus de nutriments", "value": "" }
+      ],
+      "notes": "bandeau jaune pleine largeur"
+    },
+    {
+      "heading": "À quoi ça ressemble ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "feuille-jaune", "keyword": "Jaunissement", "value": "Possible" },
+        { "icon": "feuille-tachee", "keyword": "Taches / nécroses", "value": "Possibles" },
+        { "icon": "graphique-baisse", "keyword": "Croissance ralentie", "value": "" },
+        { "icon": "racine", "keyword": "Racines", "value": "À contrôler" },
+        { "icon": "alerte", "keyword": "Pas de symptôme unique", "value": "" }
+      ],
+      "notes": "cinq colonnes égales, la dernière en encart rouge d'alerte"
+    },
+    {
+      "heading": "Le signe qui aide",
+      "block_type": "formula",
+      "items": [
+        { "icon": "plante-ph-metre", "keyword": "Plante avec plusieurs symptômes", "value": "" },
+        { "icon": "coche", "keyword": "pH anormalement bas", "value": "" },
+        { "icon": "alerte", "keyword": "Suspecte le pH d'abord", "value": "" }
+      ],
+      "notes": "addition illustrée : photo plante + pH-mètre, plus une coche, égale un encart jaune 'Suspecte le pH d'abord'"
+    },
+    {
+      "heading": "Le piège",
+      "block_type": "steps",
+      "items": [
+        { "icon": "feuille", "keyword": "Tu vois du jaune", "value": "" },
+        { "icon": "engrais", "keyword": "Tu ajoutes de l'engrais", "value": "" },
+        { "icon": "ph-metre", "keyword": "Mais le pH est mauvais", "value": "" },
+        { "icon": "croix", "keyword": "Problème non résolu", "value": "" }
+      ],
+      "notes": "chaîne de quatre pictos reliés par des flèches, encart final rouge 'Mesure avant de fertiliser'"
+    },
+    {
+      "heading": "Comment gérer ?",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "goutte", "keyword": "Coco / Hydro", "value": "Remonter progressivement, solution équilibrée, surveiller pH + EC" },
+        { "icon": "pot", "keyword": "Terre", "value": "Confirmer le pH, amendement si besoin, correction progressive" },
+        { "icon": "ver", "keyword": "Living soil", "value": "Stabilité du sol, préserver la vie du sol, corrections lentes" }
+      ],
+      "notes": "trois colonnes avec coches vertes"
+    },
+    {
+      "heading": "",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "", "keyword": "Plus qu'un piment, une aventure !", "value": "" }
+      ],
+      "notes": "note manuscrite en pied de page"
+    }
+  ],
+  "images": [
+    { "subject": "pH-mètre affichant 5.0 planté dans le sol avec racines et pictos de nutriments autour d'un panneau stop", "style": "photo réaliste + pictos", "placement": "héros en haut" },
+    { "subject": "plante en pot avec pH-mètre", "style": "photo réaliste", "placement": "section « le signe qui aide »" }
+  ],
+  "text_density": {
+    "word_count_estimate": 145,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Un pH trop bas bloque certains nutriments et en libère d'autres en excès",
+    "Pas de symptôme unique : jaunissement, taches, croissance ralentie possibles",
+    "Mesurer le pH avant d'ajouter de l'engrais",
+    "La gestion diffère entre coco/hydro, terre et living soil"
+  ],
+  "keep": [
+    "l'addition illustrée symptômes + pH bas = suspecter le pH d'abord",
+    "la chaîne « le piège » qui montre l'erreur classique d'ajouter de l'engrais sans mesurer"
+  ],
+  "avoid": [
+    "la mécanique Mo ↓ / Mn ↑ / Fe ↑ est un peu technique pour une seule section, à simplifier"
+  ],
+  "issues": [],
+  "language": "fr"
+}
