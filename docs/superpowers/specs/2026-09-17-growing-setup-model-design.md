@@ -117,6 +117,7 @@ type Setup = {
     components?: string[];                   // « coco », « perlite 25 % », « pierre volcanique »
     mulched?: boolean;
     biology?: string[];                      // « vers », « micro-organismes », « couvert végétal »
+    startedAt?: string;                      // sol vivant / no-till : date de construction ; l'âge et le nombre de cycles sont dérivés
     soil?: { ph?: number; texture?: Open<'sandy'|'loam'|'clay'|'heavyClay'|'silty'>; depthCm?: number;
              drainage?: Open<'poor'|'medium'|'good'>; organicMatter?: Open<'low'|'medium'|'high'> };
   };
@@ -210,6 +211,8 @@ phases        id, plantId, position (ordre), kind (open: germination|seedling|ve
 events        id, plantId, at, kind (open: sowing|germination|transplant|repot|prune|pinch|flower|
               fruitSet|harvest|move|feed|water|treatment|measure|note|custom), data (JSON), note?
 photos        id, plantId, at, localUri, galleryAssetId?, heightCm?, caption?
+setup_events  id, setupId, at, kind (open: topDressing|amendment|mulch|coverCrop|wormsAdded|soilTest|
+              flush|reset|rest|repair|note|custom), data (JSON : produits, doses, résultats), note?
 ```
 
 - **Un lieu contient des emplacements** (vision §13) : « étagère = 4 pots = 4 emplacements ». Un
@@ -238,6 +241,14 @@ photos        id, plantId, at, localUri, galleryAssetId?, heightCm?, caption?
   sans toucher à ce qui précède. Décision réversible, coût nul.
 - **Une photo enregistre d'elle-même** date, âge (depuis `startedAt`), variété et emplacement (par
   la phase courante) ; hauteur, note et événement sont optionnels (vision §16).
+- **Le setup a sa propre timeline** (`setup_events`, décidé le 2026-09-17). En sol vivant et
+  no-till, l'entité qui vit longtemps est le *sol*, pas la plante : amender, pailler, semer un
+  couvert, ajouter des vers, analyser, laisser reposer entre deux cycles sont des événements du
+  setup. `data` porte les produits et doses (références du
+  [catalogue des amendements](../../content/amendments-catalogue.md)) ou les résultats d'analyse.
+  L'app en dérive l'âge du sol, le nombre de cycles (plants qui y ont vécu), la date du dernier
+  apport et les échéances (« top-dressing conseillé avant la floraison »). Utile aussi hors sol
+  vivant : changement de solution en hydro, rinçage en coco, réparation d'une lampe.
 
 ## 5. Modèles de setup (contenu du repo)
 
@@ -280,8 +291,8 @@ lampe de bureau et pour objectif « faire plaisir à ma fille » se décrit sans
 - **`usablePlantHeightCm(setup)`** (hauteur totale − pot − lampe − distance, `null` si une donnée
   manque) et **`checkHeight(variety, setup, pruning)`** (`ok` / `warn` / `no` + raison) — les deux
   premières fonctions pures du moteur, testées, dont le cas qui refuse.
-- Les tables `slots`, `candidates`, `seeds`, `plants`, `phases`, `events`, `photos` sont définies
-  ici et créées par les features qui les utilisent, avec leurs migrations.
+- Les tables `slots`, `candidates`, `seeds`, `plants`, `phases`, `events`, `photos`, `setup_events`
+  sont définies ici et créées par les features qui les utilisent, avec leurs migrations.
 - Les 16 modèles de setup sont du contenu de la feature 4 (« mes emplacements de culture »), pas du
   socle ; le socle livre le schéma et un seul modèle pour prouver le mécanisme.
 

@@ -317,6 +317,11 @@ relatedGuides[], page }`. Une liste `symptoms` taggée alimente la recherche tex
 vérifie que chaque `next`, `diagnosis` et `relatedGuides` pointe vers un nœud, un diagnostic ou
 un guide existant, et qu'aucun chemin ne boucle.
 
+Le graphe reçoit le **contexte du plant** (substrat, environnement, phase, saison) et les nœuds
+peuvent porter `when: { medium: [...] }` : en sol vivant, un jaunissement mène d'abord à l'eau, à
+la température racinaire et à la biologie, pas à « ajoute du magnésium » ; en coco, à l'EC et au
+runoff. Un `result` peut reclasser ses `candidates` selon le contexte.
+
 Une `diagnosis` renvoie vers une **page de diagnostic** (`content/doctor/pages/<id>.json`), en
 blocs comme un guide, avec les types propres au diagnostic, extraits de la fiche « Carence en
 magnésium » : `annotatedPhoto` (grande photo de la plante + vignettes zoomées reliées par des
@@ -384,7 +389,8 @@ des phases, chaque phase sur un setup et, souvent, un emplacement. Ce modèle a 
 | `seeds` | `varietyId`, `crop`, `status` (`interested` / `owned`), `updatedAt` | Mes graines (vision §8) ; pas de stock |
 | `plants` | `id`, `crop`, `varietyId?`, `customVariety?`, `nickname?`, `count`, `origin`, `status` (`planned` / `active` / `ended`), `startedAt?`, `endedAt?`, `endReason?`, `notes` | `planned` = marqué comme prévu sur un emplacement ; `active` = confirmé planté |
 | `phases` | `id`, `plantId`, `position`, `kind` (ouvert), `setupId`, `slotId?`, `startedAt`, `plannedEndAt?`, `endedAt?`, `notes` | la phase courante est celle sans `endedAt` ; déplacer = clore + ouvrir |
-| `events` | `id`, `plantId`, `at`, `kind` (ouvert), `data` (JSON), `note?` | la timeline factuelle |
+| `events` | `id`, `plantId`, `at`, `kind` (ouvert), `data` (JSON), `note?` | la timeline factuelle du plant |
+| `setup_events` | `id`, `setupId`, `at`, `kind` (ouvert : `topDressing`, `amendment`, `mulch`, `coverCrop`, `wormsAdded`, `soilTest`, `flush`, `reset`, `rest`…), `data` (JSON), `note?` | la timeline du **setup** — en sol vivant, c'est le sol qui vit longtemps ; âge, cycles et échéances en sont dérivés |
 | `photos` | `id`, `plantId`, `at`, `localUri`, `galleryAssetId?`, `heightCm?`, `caption?` | une photo enregistre d'elle-même date, âge, variété, emplacement (dérivés) ; hauteur et note optionnelles |
 | `taste_profile` | une ligne **par culture** : `crop`, `prefs` (JSON validé par le schéma de goûts de la culture : pour `chili`, plage de force recherchée, arômes, poids de facilité, productivité, précocité, décoratif) | |
 | `entitlements` | `key`, `grantedAt`, `source` | déblocages payants (feature 13) ; jamais requis pour `domain/backup` |

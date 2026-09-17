@@ -323,6 +323,11 @@ Légende des listes : `Titre · niveau · portée`.
 ### 2.13 Living soil et no-till
 
 - Qu'est-ce que le living soil ? · 1 · ★
+- Sol vivant pour piments : ce qui change par rapport au cannabis ◇ · 2 · 🌶
+- Les erreurs du débutant en sol vivant ◇ · 1 · ★
+- Reconnaître un sol en bonne santé ◇ · 1 · ★
+- Sol vivant en petit pot : possible ? ◇ · 2 · ★
+- Passer du terreau au sol vivant ◇ · 2 · ★
 - Nourrir le sol plutôt que la plante · 1 · ★
 - Vie biologique du sol · 2 · ★
 - Construire un living soil · 2 · ★
@@ -347,8 +352,17 @@ Légende des listes : `Titre · niveau · portée`.
 - Réamender un living soil · 2 · ★
 - Quand ne pas réamender ? · 3 · ★
 - Analyse de sol en laboratoire ◆ · 3 · ★
+- Jaunissement en sol vivant : eau, biologie ou azote ? ◇ · 2 · ★
+- Rapport carbone / azote ◇ · 3 · ★
+- Le calendrier d'un sol vivant : top-dressing, chop-and-drop, réamendement, analyse ◇ · 2 · ★
+- Catalogue des amendements : ce que chaque matière apporte ◇ · 2 · ★
+- Ramasser ses amendements dehors sans ramener de parasites ◇ · 1 · ★
+- Acheter ses amendements : Terralba, jardinerie, grow shop, tout-fait ◇ · 1 · ★
+- Les pièges des composts et terreaux du commerce ◇ · 1 · ★
 - Vers Eisenia · 2 · ★
 - Lombricompost · 2 · ★
+- Un lombricomposteur à la maison ◇ · 1 · ★
+- Mycorhizes et champignons du sol ◇ · 2 · ★
 - Couverts végétaux · 2 · ★
 - Chop and drop · 2 · ★
 - Plantes amendantes · 3 · ★
@@ -362,6 +376,8 @@ Légende des listes : `Titre · niveau · portée`.
 - Living soil sur dalle béton · 2 · ★
 - Living soil en pleine terre · 2 · ★
 - No-till · 2 · ★
+- Sol vivant et hivernage : garder le même sol et la même plante ◇ · 2 · 🌶
+- Sol vivant en intérieur : moucherons, humidité, odeurs ◇ · 1 · ★
 
 ### 2.14 Hydroponie
 
@@ -841,7 +857,7 @@ histoire** · **Devenir sélectionneur** (bouturage, hybridation) — composés 
 | **Baie vitrée** | light window, pas de led | Cultiver derrière une baie vitrée → Orientation d'une fenêtre → Lumière derrière une vitre → Survivre ou produire → Démarrer des plants derrière une baie vitrée → Produire des fruits derrière une baie vitrée → Vibrer les fleurs → Hiverner un piment |
 | **Terreau** | medium pottingMix | Cultiver en terreau → Choisir son terreau → Arroser en terreau → Le test du poids du pot → Fertiliser en terreau → Quand rempoter ? → Réutiliser le terreau |
 | **Coco** | medium coco / cocoPerlite | Cultiver en coco → Coco et perlite → Préparer la coco → Fertiliser en coco → Plagron Cocos A+B → EC en coco → Arroser en coco → Mesurer le runoff → Accumulation de sels → Rincer la coco → Culture en coco par mèches → Réutiliser la coco |
-| **Living soil** | medium livingSoil / noTill | Qu'est-ce que le living soil ? → Nourrir le sol plutôt que la plante → Construire un living soil → Choisir le volume du bac → Arroser un living soil → Olla → Top-dressing → Compost → Vermicompost → Pourquoi pailler ? → Couverts végétaux → Réamender un living soil → No-till |
+| **Living soil** | medium livingSoil / noTill | Qu'est-ce que le living soil ? → Sol vivant pour piments : ce qui change → Les erreurs du débutant → Nourrir le sol plutôt que la plante → Construire un living soil → Choisir le volume du bac → Arroser un living soil → La règle des 5–10 % → Reconnaître un sol en bonne santé → Top-dressing → Catalogue des amendements → Ramasser sans ramener de parasites → Compost → Vermicompost → Pourquoi pailler ? → Couverts végétaux → Le calendrier d'un sol vivant → Jaunissement en sol vivant → Réamender un living soil → No-till → Sol vivant et hivernage |
 | **Hydroponie** | medium hydro / dwc / kratky / sponge | Cultiver en hydroponie → Les systèmes hydroponiques → Solution nutritive → Préparer une solution nutritive → pH en hydroponie → EC en hydroponie → Température de la solution → Oxygénation → Changer une solution → Algues en hydroponie → Panne de pompe |
 | **Pleine terre, climat tempéré** | container ground, location outdoor | Cultiver en pleine terre → Contraintes du climat tempéré → Connaître son sol (bocal, boudin, trou d'eau) → Préparer le sol → Quand planter ? → Espacement des plants → Endurcir un plant → Protéger du vent → Pourquoi pailler ? → Arroser en pleine terre → Prolonger la saison → Récolter avant les premières gelées |
 | **Serre** | environment greenhouse / miniGreenhouse | Cultiver sous serre → Cultiver sous mini-serre → Aérer une serre → Serre non chauffée → Serre ouverte en été → Stress dû à la chaleur → Humidité et maladies → Prolonger la saison |
@@ -892,6 +908,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | Phase `flowering` | Fleur fécondée ou fleur perdue ? · Vibrer les fleurs · Chute des fleurs |
 | Phase `fruiting` / `ripening` | Charge en fruits · Pourquoi un fruit tarde à mûrir · Reconnaître un piment mûr |
 | Phase `overwintering` | parcours Hivernage |
+| Événement de setup `topDressing` / `amendment` / `soilTest` | Top-dressing · Catalogue des amendements · Analyse de sol en laboratoire · Le calendrier d'un sol vivant |
 | Plant doctor | domaines 2.23 et 2.24 : les nœuds `observe` sont les pages de symptômes, les nœuds `question` sont les pages « Carence ou … ? », les `diagnosis` pointent vers carences, maladies, ravageurs et leur lutte |
 | Fiche variété | `tips[].page` ; `chili.species` → page de l'espèce ; `taste.uses` → pages de cuisine ; « Le piment n'est pas une note » depuis le score de force |
 | Glossaire | balisage `[[terme]]` dans tout texte |
@@ -906,7 +923,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | **4 — Les setups du propriétaire** | parcours Étagère LED, Coco, Baie vitrée, Bac et pot dehors, Pleine terre climat tempéré, Peu d'arrosage — on écrit ce qu'on peut vérifier | 60 |
 | **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 450 |
 
-Total de l'inventaire : **663 pages** et **60 termes**. Le lot 1 conditionne le verdict
+Total de l'inventaire : **679 pages** et **60 termes**. Le lot 1 conditionne le verdict
 expliqué et « ce qui manque pour affiner » ; il précède toute fiche variété au-delà de la première.
 
 ## 7. Outils de l'app (pas des pages)
