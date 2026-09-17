@@ -33,6 +33,9 @@ qu'une page soit écrite. On n'invente pas de contenu pour remplir.
 - **Format** : blocs typés du design system, une colonne, PICTO + MOT-CLÉ + VALEUR, 3 à 5
   informations par section, images grandes et rares, texte minimal ; le détail en mode expert.
 - **Statuts** : `planned` (titre seul), `draft` (rédigée, visible en développement), `published`.
+- **Retours d'expérience** : des pages de type `story`, à la première personne, en chronologie
+  (ce que j'ai fait → ce qui s'est passé → ce que j'ai changé), sans prétendre à la règle ; chacune
+  illustre un archétype de setup et s'appelle depuis l'[assistant de setup](../superpowers/specs/2026-09-17-setup-advisor-design.md).
   Les pages marquées ✎ ont déjà une fiche visuelle de référence dans `docs/design/reference/`.
 
 Légende des listes : `Titre · niveau · portée`.
@@ -56,6 +59,12 @@ Légende des listes : `Titre · niveau · portée`.
 - Un premier piment facile · 1 · 🌶
 - Combien ça coûte de cultiver un piment ? · 2 · ★
 - Exemples de setups avec budget : fenêtre, étagère, tente, balcon ◆ · 1 · ★
+- Quel setup pour moi ? ◇ · 1 · ★
+- Comparer les setups : place, coût, temps, bio, rendement ◇ · 1 · ★
+- Les erreurs classiques de setup ◇ · 1 · ★
+- Copier une technique d'un autre substrat : les pièges ◇ · 2 · ★
+- Retour d'expérience : de la tente dans le dressing au bac sol vivant ◇ · 1 · 🌶
+- Retour d'expérience : quatre piments sur l'étagère du salon ◇ · 1 · 🌶
 - Photographier ses plantes ◆ · 1 · ★
 - Déguster et noter un piment ◆ · 1 · 🌶
 
@@ -134,6 +143,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Pot minimum ou pot recommandé ? · 1 · 🌶
 - Pot trop petit · 1 · ★
 - Pots textiles ou plastique ? · 2 · ★
+- Pots textiles : quand oui, quand non ◇ · 1 · ★
 - Terre cuite, plastique, bois : quel contenant ? · 2 · ★
 - Air-Pot et pots à racines aériennes ◇ · 2 · ★
 - Bac auto-irrigant (SIP, EarthBox) ◇ · 2 · ★
@@ -320,6 +330,8 @@ Légende des listes : `Titre · niveau · portée`.
 - Mesurer le runoff · 2 · ★
 - Rincer la coco · 2 · ★
 - Culture en coco par mèches · 2 · ★
+- Concevoir une alimentation par mèches sous une étagère basse ◇ · 2 · ★
+- Table à marée : pour la coco, pas pour la terre ◇ · 2 · ★
 - Coco trop humide · 1 · ★
 - Coco trop sèche · 1 · ★
 - Réutiliser la coco · 2 · ★
@@ -921,6 +933,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | Phase `overwintering` | parcours Hivernage |
 | Événement de setup `topDressing` / `amendment` / `soilTest` | Top-dressing · Catalogue des amendements · Analyse de sol en laboratoire · Le calendrier d'un sol vivant |
 | Plant doctor | domaines 2.23 et 2.24 : les nœuds `observe` sont les pages de symptômes, les nœuds `question` sont les pages « Carence ou … ? », les `diagnosis` pointent vers carences, maladies, ravageurs et leur lutte |
+| Assistant de setup | Quel setup pour moi ? · Comparer les setups · Les erreurs classiques de setup · le retour d'expérience de chaque archétype |
 | Fiche variété | `tips[].page` ; `chili.species` → page de l'espèce ; `taste.uses` → pages de cuisine ; « Le piment n'est pas une note » depuis le score de force |
 | Glossaire | balisage `[[terme]]` dans tout texte |
 
@@ -934,7 +947,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | **4 — Les setups du propriétaire** | parcours Étagère LED, Coco, Baie vitrée, Bac et pot dehors, Pleine terre climat tempéré, Peu d'arrosage — on écrit ce qu'on peut vérifier | 60 |
 | **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 450 |
 
-Total de l'inventaire : **686 pages** et **60 termes**. Le lot 1 conditionne le verdict
+Total de l'inventaire : **695 pages** et **60 termes**. Le lot 1 conditionne le verdict
 expliqué et « ce qui manque pour affiner » ; il précède toute fiche variété au-delà de la première.
 
 ## 7. Outils de l'app (pas des pages)

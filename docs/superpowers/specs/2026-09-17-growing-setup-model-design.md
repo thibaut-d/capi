@@ -253,7 +253,10 @@ setup_events  id, setupId, at, kind (open: topDressing|amendment|mulch|coverCrop
 
 ## 5. Modèles de setup (contenu du repo)
 
-`src/content/setups/<id>.json` : un `Setup` pré-rempli + `name`, `description`, `basedOnExample`.
+`src/content/setups/<id>.json` : un `Setup` pré-rempli + `name`, `description`, `basedOnExample`,
+et un **`profile`** (place, coûts, temps, compétence, bio, rendement, autonomie d'arrosage, saison,
+enfant, `needs`, `givesUp`), des `tradeoffs` et des `pitfalls` — ce qui permet de les comparer et
+de les recommander ([assistant de setup](2026-09-17-setup-advisor-design.md)).
 Un modèle par cas typique — les 16 ci-dessous en sont la première liste. Choisir un modèle copie
 ses blocs dans un nouveau setup utilisateur ; aucun lien n'est conservé, l'utilisateur possède sa
 copie. Les modèles sont validés par le même schéma que les setups utilisateur, en CI.

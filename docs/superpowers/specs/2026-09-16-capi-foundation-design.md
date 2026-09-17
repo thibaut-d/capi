@@ -35,6 +35,7 @@ Features, dans l'ordre de priorité du MVP (vision §22) :
 | 12 | Partage externe : montrer sa plante / demander de l'aide | §20 | *secondaire* — rien |
 | 13 | Accès gratuit / payant (freemium à déblocage simple) | §21 | contenu et features portent un `access` ; rien de payant dans le socle |
 | 14 | Sauvegarde directe Google Drive / iCloud | — | ultérieure |
+| 15 | Assistant de setup : « quel setup pour moi ? », comparatif, compromis expliqués, questions de négociation ([design](2026-09-17-setup-advisor-design.md)) | — | `profile` sur les modèles de setup, page `story` |
 
 Hors MVP, explicitement reportés mais que le modèle de contenu doit permettre (vision §23) : site
 public, livres, fiches papier automatisées, QR codes, réseau social propriétaire, analyse IA des
@@ -282,6 +283,7 @@ un composant du design system. Types prévus, extraits des fiches de référence
 | `examples` | conversions : « pour 1 L → 1,5 mL A + 1,5 mL B » | `ExamplesList` |
 | `important` | encart : liste ✓ et liste ✗ | `Callout` + `DoDont` |
 | `stageStrip` | les stades de développement en images (« mon plant à 2, 4, 8 semaines ») | `StageStrip` |
+| `story` | retour d'expérience : chronologie « j'ai fait → il s'est passé → j'ai changé », première personne | `StoryTimeline` |
 | `testProtocol` | un test simple guidé (bocal, boudin, trou d'eau) : matériel, étapes, lecture du résultat | `StepGrid` + `Compare` |
 | `variants` | un même bloc avec des valeurs par culture, par approche (`frugal` / `balanced` / `premium`) ou par substrat | rendu du bloc enfant qui correspond à l'utilisateur ; sinon le bloc par défaut |
 
