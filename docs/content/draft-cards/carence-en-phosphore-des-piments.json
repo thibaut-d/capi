@@ -1,0 +1,118 @@
+{
+  "source_file": "Mobile Carence en phosphore des piments.png",
+  "format": "Mobile",
+  "title": "Carence en phosphore",
+  "subtitle": "Nutrition des piments — P",
+  "charter": "creme-pinceau",
+  "family": "diagnostic",
+  "plan_page_guess": "Carence en phosphore",
+  "summary": "Fiche diagnostic de la carence en phosphore (P) : reconnaissance par feuillage sombre/pourpre et croissance ralentie, 4 stades d'évolution, mise en garde sur le froid qui bloque l'absorption, et corrections par mode de culture.",
+  "sections": [
+    {
+      "heading": "En-tête",
+      "block_type": "hero",
+      "items": [
+        { "icon": "titre", "keyword": "Nutrition des piments", "value": "" },
+        { "icon": "symbole", "keyword": "P", "value": "" },
+        { "icon": "definition", "keyword": "Croissance lente, feuilles sombres / pourpres", "value": "" },
+        { "icon": "annotation", "keyword": "Des couleurs inhabituelles !", "value": "" }
+      ],
+      "notes": "photo héros de feuillage sombre/pourpre, annotation manuscrite"
+    },
+    {
+      "heading": "Comment la reconnaître ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "feuille", "keyword": "Feuilles âgées", "value": "Vert très sombre" },
+        { "icon": "feuille-violette", "keyword": "Pourpre / violet", "value": "Souvent dessous, nervures ou tiges" },
+        { "icon": "escargot", "keyword": "Croissance", "value": "Très ralentie" }
+      ],
+      "notes": "3 lignes photo de feuille + picto + texte"
+    },
+    {
+      "heading": "Évolution de la carence",
+      "block_type": "progression",
+      "items": [
+        { "icon": "1", "keyword": "Début", "value": "Vert plus sombre, croissance plus lente" },
+        { "icon": "2", "keyword": "Nette", "value": "Teintes pourpres, petites feuilles" },
+        { "icon": "3", "keyword": "Forte", "value": "Plante chétive, peu de fleurs" },
+        { "icon": "4", "keyword": "Sévère", "value": "Feuilles abîmées, production réduite" }
+      ],
+      "notes": "4 lignes numérotées avec photo de plant reliées par des flèches"
+    },
+    {
+      "heading": "Attention au froid",
+      "block_type": "important",
+      "items": [
+        { "icon": "flocon", "keyword": "Le froid bloque l'absorption du phosphore", "value": "" },
+        { "icon": "alerte", "keyword": "Des feuilles pourpres ≠ toujours un manque de phosphore", "value": "" }
+      ],
+      "notes": "deux bandeaux, bleu puis rouge"
+    },
+    {
+      "heading": "Avant d'ajouter du phosphore",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "thermometre", "keyword": "Racines trop froides ?", "value": "" },
+        { "icon": "racine", "keyword": "Racines saines ?", "value": "" },
+        { "icon": "goutte", "keyword": "pH correct ?", "value": "5,5 – 6,5" },
+        { "icon": "compteur", "keyword": "Nutrition correcte ?", "value": "" },
+        { "icon": "alerte", "keyword": "Ne pas ajouter du P à l'aveugle !", "value": "" }
+      ],
+      "notes": "checklist avec une seule coche visible (pH), puis encart d'avertissement"
+    },
+    {
+      "heading": "Comment corriger ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "goutte", "keyword": "Coco / Hydro", "value": "Solution complète, contrôler pH + EC, température des racines" },
+        { "icon": "pot", "keyword": "Terre", "value": "Corriger d'abord pH / racines, apport de P si besoin" },
+        { "icon": "ver", "keyword": "Living soil", "value": "Source organique de phosphore, action plus lente" }
+      ],
+      "notes": "3 blocs par mode de culture"
+    },
+    {
+      "heading": "Ça va mieux si...",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Nouvelles pousses normales", "value": "" },
+        { "icon": "coche", "keyword": "Croissance qui reprend", "value": "" },
+        { "icon": "coche", "keyword": "Pas de nouvelles zones pourpres", "value": "" }
+      ],
+      "notes": "photo d'un plant reverdi + encart « Regarde les nouvelles feuilles ! »"
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "coeur", "keyword": "Des piments plus forts demain !", "value": "" },
+        { "icon": "liste", "keyword": "Cultiver · Comprendre · Réussir", "value": "" }
+      ],
+      "notes": "bandeau de fermeture"
+    }
+  ],
+  "images": [
+    { "subject": "feuillage de piment sombre et pourpre", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "série de 4 photos de plant montrant la progression du pourpre et du rabougrissement", "style": "photo réaliste", "placement": "section évolution de la carence" }
+  ],
+  "text_density": {
+    "word_count_estimate": 220,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "La carence en phosphore se reconnaît à un feuillage sombre puis pourpre et une croissance très ralentie",
+    "Le froid bloque l'absorption du phosphore : des feuilles pourpres ne signifient pas toujours une vraie carence",
+    "Corriger le pH et l'état racinaire avant d'ajouter du phosphore"
+  ],
+  "keep": [
+    "l'avertissement sur le froid comme cause fréquente de faux positif, spécifique à cette carence",
+    "la checklist « avant d'ajouter » qui évite le sursupplémentation",
+    "les corrections déclinées par mode de culture (coco/hydro, terre, living soil)"
+  ],
+  "avoid": [
+    "rien de notable, la densité de texte est déjà faible et cohérente avec la charte"
+  ],
+  "issues": [],
+  "language": "fr"
+}

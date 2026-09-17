@@ -1,0 +1,105 @@
+{
+  "source_file": "Guide visuel des problèmes des plantes.png",
+  "format": "paysage",
+  "title": "",
+  "subtitle": "",
+  "charter": "autre",
+  "family": "diagnostic",
+  "plan_page_guess": "",
+  "summary": "Grille de cinq panneaux colorés (3 en haut, 2 en bas), chacun consacré à un problème de plante générique — nécrose apicale des fruits, trop chaud, trop froid, humidité trop basse, œdème — illustré de photos de tomate plutôt que de piment, avec pour chaque panneau une section 'Ce que l'on voit' en pastilles-photos et un pictogramme de cause (thermomètre, goutte d'humidité, calcium), plus un bandeau final commun.",
+  "sections": [
+    {
+      "heading": "Nécrose apicale des fruits (bout noir)",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "tomate", "keyword": "Bout du fruit noirci et sec", "value": "" },
+        { "icon": "goutte-croix", "keyword": "Manque d'eau", "value": "" },
+        { "icon": "calcium", "keyword": "Manque de calcium", "value": "" }
+      ],
+      "notes": "panneau marron, photo de tomates avec zoom en médaillon sur le bout noirci ; section 'Pourquoi ?' avec deux pictos de cause reliés par un plus"
+    },
+    {
+      "heading": "Trop chaud",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "photo", "keyword": "Feuilles qui tombent", "value": "" },
+        { "icon": "photo", "keyword": "Brûlures", "value": "" },
+        { "icon": "photo", "keyword": "Feuilles sèches", "value": "" },
+        { "icon": "thermometre", "keyword": "Température élevée", "value": "" }
+      ],
+      "notes": "panneau orange avec icône soleil, photo de plant affaissé en plein soleil, section 'Ce que l'on voit :' en 4 pastilles rondes dont un thermomètre à flèche rouge montante"
+    },
+    {
+      "heading": "Trop froid",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "photo", "keyword": "Feuilles noircies", "value": "" },
+        { "icon": "photo", "keyword": "Croissance qui s'arrête", "value": "" },
+        { "icon": "photo", "keyword": "Plante qui pend", "value": "" },
+        { "icon": "thermometre", "keyword": "Température basse", "value": "" }
+      ],
+      "notes": "panneau bleu avec icône flocon, photo de feuillage noirci et flétri, section 'Ce que l'on voit :' en 4 pastilles rondes dont un thermomètre à flèche bleue descendante"
+    },
+    {
+      "heading": "Humidité trop basse (air sec)",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "photo", "keyword": "Bords secs", "value": "" },
+        { "icon": "photo", "keyword": "Feuilles qui se recroquevillent", "value": "" },
+        { "icon": "photo", "keyword": "Pointes marron", "value": "" },
+        { "icon": "goutte", "keyword": "Humidité basse", "value": "" }
+      ],
+      "notes": "panneau bleu foncé avec icône goutte barrée, photo de feuille aux bords bruns avec zoom en médaillon, section 'Ce que l'on voit :' en 4 pastilles dont une goutte à flèche descendante"
+    },
+    {
+      "heading": "Œdème (trop d'eau dans la plante)",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "photo", "keyword": "Petites bosses", "value": "" },
+        { "icon": "photo", "keyword": "Aspect cloqué", "value": "" },
+        { "icon": "photo", "keyword": "Souvent sur jeunes feuilles", "value": "" },
+        { "icon": "goutte", "keyword": "Humidité élevée", "value": "" }
+      ],
+      "notes": "panneau violet avec icône pot et gouttes, photo de feuille couverte de petites excroissances avec zoom en médaillon, section 'Ce que l'on voit :' en 4 pastilles dont une goutte à flèche montante"
+    },
+    {
+      "heading": "Message final",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "ampoule", "keyword": "Des plantes en bonne santé : un bon équilibre !", "value": "" },
+        { "icon": "sourire", "keyword": "Observer · Comprendre · Agir", "value": "" }
+      ],
+      "notes": "bande basse de page, message à gauche avec ampoule sur fond vert clair, texte à droite avec pictogramme souriant"
+    }
+  ],
+  "images": [
+    { "subject": "tomates avec nécrose apicale (bout noirci)", "style": "photo réaliste", "placement": "panneau 1" },
+    { "subject": "plant affaissé et brûlé par la chaleur", "style": "photo réaliste", "placement": "panneau 2" },
+    { "subject": "feuillage noirci et flétri par le froid", "style": "photo réaliste", "placement": "panneau 3" },
+    { "subject": "feuille aux bords secs et recroquevillés", "style": "photo réaliste", "placement": "panneau 4" },
+    { "subject": "feuille couverte de petites bosses (œdème)", "style": "photo réaliste", "placement": "panneau 5" }
+  ],
+  "text_density": {
+    "word_count_estimate": 110,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Cinq problèmes de plantes courants en un coup d'œil : nécrose apicale, trop chaud, trop froid, humidité basse, œdème",
+    "Chaque panneau associe photo, symptômes en pastilles et un pictogramme de cause (thermomètre ou goutte)",
+    "Exemples illustrés avec la tomate, pas avec le piment"
+  ],
+  "keep": [
+    "le principe un problème = un panneau de couleur avec photo + 'Ce que l'on voit' en pastilles",
+    "le pictogramme de cause (thermomètre, goutte) répété de façon cohérente d'un panneau à l'autre"
+  ],
+  "avoid": [
+    "cinq sujets sur une seule fiche : contraire à la règle 'un sujet, une page' du plan",
+    "exemples illustrés avec la tomate plutôt qu'avec le piment",
+    "absence de titre général identifiable sur l'image : chaque panneau porte son propre titre"
+  ],
+  "issues": [
+    "fiche générique illustrée avec des tomates, pas spécifique au piment ; ne correspond à aucune page unique du plan"
+  ],
+  "language": "fr"
+}

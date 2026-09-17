@@ -1,0 +1,110 @@
+{
+  "source_file": "Mobile Construire son bac de living soil.png",
+  "format": "Mobile",
+  "title": "Construire ton bac",
+  "subtitle": "Grand volume = sol plus stable",
+  "charter": "creme-pinceau",
+  "family": "living-soil",
+  "plan_page_guess": "Construire un living soil",
+  "summary": "Guide de construction d'un bac de living soil : volume selon le nombre de piments, dimensions recommandées, raisons de choisir un grand volume, drainage du fond, hauteur sous LED, check-list avant remplissage et étapes suivantes.",
+  "sections": [
+    {
+      "heading": "1. Quel volume ?",
+      "block_type": "dosageTable",
+      "items": [
+        { "icon": "pot", "keyword": "1 petit piment (compact)", "value": "50-70 L" },
+        { "icon": "pot", "keyword": "1 grand piment (classique)", "value": "80-120 L" },
+        { "icon": "bac", "keyword": "Plusieurs piments (bac partagé)", "value": "150-300 L+" }
+      ],
+      "notes": "trois lignes avec icône de pot/bac"
+    },
+    {
+      "heading": "2. Les bonnes dimensions",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "regle", "keyword": "Profondeur de terre", "value": "30-45 cm" },
+        { "icon": "fleche", "keyword": "Forme idéale", "value": "Large > profond" }
+      ],
+      "notes": "photo d'un bac en coupe avec cote de profondeur annotée"
+    },
+    {
+      "heading": "3. Pourquoi si grand ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "goutte", "keyword": "Eau plus stable", "value": "" },
+        { "icon": "thermometre", "keyword": "Moins de variations", "value": "" },
+        { "icon": "ver", "keyword": "Plus de vie dans le sol", "value": "" },
+        { "icon": "racine", "keyword": "Plus de racines", "value": "" }
+      ],
+      "notes": "bandeau latéral \"plus de terre = plus stable\""
+    },
+    {
+      "heading": "4. Le fond du bac",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "Trous de drainage", "value": "Oui" },
+        { "icon": "croix", "keyword": "Couche de cailloux", "value": "Non" }
+      ],
+      "notes": "photo du fond d'un bac laissant l'eau s'écouler"
+    },
+    {
+      "heading": "5. Sous LED : pense à la hauteur",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "lampe", "keyword": "LED", "value": "" },
+        { "icon": "plante", "keyword": "Plante", "value": "" },
+        { "icon": "bac", "keyword": "Bac", "value": "30-45 cm" }
+      ],
+      "notes": "schéma d'empilement LED/plante/bac avec cotes ; bulle \"garde de la place pour le piment !\""
+    },
+    {
+      "heading": "6. Avant de remplir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Bac solide", "value": "" },
+        { "icon": "coche", "keyword": "Drainage possible", "value": "" },
+        { "icon": "coche", "keyword": "Accès facile à toute la surface", "value": "" },
+        { "icon": "coche", "keyword": "Assez de place sous la LED", "value": "" },
+        { "icon": "attention", "keyword": "200 L = très lourd", "value": "Choisis sa place avant !" }
+      ],
+      "notes": "liste de coches + encart rouge d'avertissement sur le poids"
+    },
+    {
+      "heading": "7. Ton bac est prêt !",
+      "block_type": "progression",
+      "items": [
+        { "icon": "coche", "keyword": "1. Bac", "value": "Fait" },
+        { "icon": "sablier", "keyword": "2. Sol", "value": "Bientôt" },
+        { "icon": "sablier", "keyword": "3. Vie", "value": "Bientôt" }
+      ],
+      "notes": "frise en 3 étapes, encart \"prochaine étape : fabriquer ton sol\""
+    }
+  ],
+  "images": [
+    { "subject": "bac surélevé en bois avec plant de piment fruité", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "bac en coupe montrant la profondeur de terre avec racines", "style": "photo réaliste annotée", "placement": "section 2" },
+    { "subject": "fond de bac en bois avec eau qui s'écoule par des trous de drainage", "style": "photo réaliste", "placement": "section 4" },
+    { "subject": "bac sous rampe LED avec plant de piment fruité", "style": "photo réaliste", "placement": "section 5" },
+    { "subject": "bac vide prêt à être rempli", "style": "photo réaliste", "placement": "section 7" }
+  ],
+  "text_density": {
+    "word_count_estimate": 150,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Plus le bac est grand, plus le sol est stable",
+    "Volume recommandé : 50-70 L pour 1 petit piment, jusqu'à 300 L+ pour plusieurs",
+    "Profondeur de terre 30-45 cm, large plutôt que profond",
+    "Drainage obligatoire, pas de couche de cailloux au fond",
+    "Un bac de 200 L est très lourd : choisir son emplacement avant de le remplir"
+  ],
+  "keep": [
+    "le tableau de volume selon le nombre de piments cultivés",
+    "l'avertissement sur le poids d'un bac rempli, à anticiper avant de choisir l'emplacement",
+    "la frise finale en 3 étapes qui annonce la suite (sol, vie)"
+  ],
+  "avoid": [],
+  "issues": [],
+  "language": "fr"
+}

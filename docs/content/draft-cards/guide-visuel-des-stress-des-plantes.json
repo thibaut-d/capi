@@ -1,0 +1,119 @@
+{
+  "source_file": "Guide visuel des stress des plantes.png",
+  "format": "paysage",
+  "title": "",
+  "subtitle": "",
+  "charter": "autre",
+  "family": "diagnostic",
+  "plan_page_guess": "",
+  "summary": "Grille de six panneaux colorés (3×2), chacun consacré à un stress de plante générique — nécrose apicale des fruits, trop chaud, trop froid, humidité trop basse, humidité trop élevée, œdème — illustré de photos de tomate/poivron/aubergine plutôt que de piment spécifiquement, avec pour chaque panneau deux photos de symptômes et deux ou trois pictogrammes de cause, plus un bandeau final commun.",
+  "sections": [
+    {
+      "heading": "Nécrose apicale des fruits (cul noir)",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "photo", "keyword": "Tomate, poivron, aubergine touchés", "value": "" },
+        { "icon": "sol", "keyword": "Manque de calcium", "value": "" },
+        { "icon": "sol", "keyword": "Arrosage irrégulier", "value": "" },
+        { "icon": "soleil", "keyword": "Chaleur forte", "value": "" }
+      ],
+      "notes": "panneau marron, photo de tomates avec zoom en médaillon sur le fruit pourri, trois vignettes (tomate, poivron, aubergine) montrant le même symptôme, bandeau 'Souvent liée à :' avec trois pictos de cause"
+    },
+    {
+      "heading": "Trop chaud",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "photo", "keyword": "Feuilles qui se recroquevillent", "value": "" },
+        { "icon": "photo", "keyword": "Fleurs qui tombent", "value": "" },
+        { "icon": "thermometre", "keyword": "Température trop élevée", "value": "" },
+        { "icon": "sol", "keyword": "Sol qui sèche vite", "value": "" }
+      ],
+      "notes": "panneau orange avec icône soleil, grande photo de plant flétri et deux vignettes à droite, deux pictos de cause en bas"
+    },
+    {
+      "heading": "Trop froid",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "photo", "keyword": "Feuilles sombres", "value": "" },
+        { "icon": "photo", "keyword": "Croissance ralentie", "value": "" },
+        { "icon": "thermometre", "keyword": "Température trop basse", "value": "" },
+        { "icon": "gel", "keyword": "Risque de gel", "value": "" }
+      ],
+      "notes": "panneau bleu avec icône flocon, grande photo de feuillage violacé et deux vignettes à droite, deux pictos de cause en bas dont une feuille givrée"
+    },
+    {
+      "heading": "Humidité trop basse",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "photo", "keyword": "Bords secs", "value": "" },
+        { "icon": "photo", "keyword": "Plante qui se fane", "value": "" },
+        { "icon": "air", "keyword": "Air sec", "value": "" },
+        { "icon": "pousse", "keyword": "Évaporation rapide", "value": "" }
+      ],
+      "notes": "panneau jaune avec icône soleil, grande photo de feuille aux bords bruns et deux vignettes à droite, deux pictos de cause en bas"
+    },
+    {
+      "heading": "Humidité trop élevée",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "photo", "keyword": "Feuilles qui jaunissent", "value": "" },
+        { "icon": "photo", "keyword": "Risque de maladies", "value": "" },
+        { "icon": "goutte", "keyword": "Air très humide", "value": "" },
+        { "icon": "flaque", "keyword": "Sol qui reste mouillé", "value": "" }
+      ],
+      "notes": "panneau vert avec icône nuage/pluie, grande photo de feuille couverte de gouttes et deux vignettes à droite (dont une moisissure), deux pictos de cause en bas"
+    },
+    {
+      "heading": "Œdème",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "photo", "keyword": "Petites cloques", "value": "" },
+        { "icon": "photo", "keyword": "Face inférieure", "value": "" },
+        { "icon": "goutte", "keyword": "Beaucoup d'eau", "value": "" },
+        { "icon": "nuage", "keyword": "Humidité élevée", "value": "" },
+        { "icon": "soleil", "keyword": "Peu de lumière", "value": "" }
+      ],
+      "notes": "panneau violet avec icône feuille, grande photo de feuille couverte de petites excroissances et deux vignettes à droite, bandeau 'Souvent quand :' avec trois pictos de cause"
+    },
+    {
+      "heading": "Message final",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "pousse", "keyword": "Des plantes en bonne santé : un équilibre entre eau, température, lumière et nutriments !", "value": "" }
+      ],
+      "notes": "bandeau vert clair en bas de page toute largeur, pictogramme pousse à gauche et smiley à droite"
+    }
+  ],
+  "images": [
+    { "subject": "tomates, poivron et aubergine atteints de nécrose apicale", "style": "photo réaliste", "placement": "panneau 1" },
+    { "subject": "plant flétri par la chaleur, feuilles recroquevillées, fleurs tombées", "style": "photo réaliste", "placement": "panneau 2" },
+    { "subject": "feuillage sombre/violacé et croissance ralentie par le froid", "style": "photo réaliste", "placement": "panneau 3" },
+    { "subject": "feuille aux bords secs, plante qui se fane", "style": "photo réaliste", "placement": "panneau 4" },
+    { "subject": "feuille couverte de gouttes, jaunissement, moisissure", "style": "photo réaliste", "placement": "panneau 5" },
+    { "subject": "feuille couverte de petites cloques (œdème)", "style": "photo réaliste", "placement": "panneau 6" }
+  ],
+  "text_density": {
+    "word_count_estimate": 130,
+    "longest_text_block_words": 5,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Six stress de plantes courants en un coup d'œil : nécrose apicale, trop chaud, trop froid, humidité basse/élevée, œdème",
+    "Chaque panneau associe photo principale, deux vignettes de symptômes et des pictos de cause",
+    "Exemples illustrés avec tomate/poivron/aubergine, pas spécifiquement le piment",
+    "Message final : la santé de la plante tient à l'équilibre eau/température/lumière/nutriments"
+  ],
+  "keep": [
+    "le principe un stress = un panneau de couleur avec photo + vignettes de symptômes + pictos de cause",
+    "le bandeau 'Souvent liée à :' / 'Souvent quand :' qui relie clairement symptôme et cause"
+  ],
+  "avoid": [
+    "six sujets sur une seule fiche : contraire à la règle 'un sujet, une page' du plan",
+    "exemples illustrés avec tomate/poivron/aubergine plutôt qu'avec le piment",
+    "absence de titre général identifiable sur l'image : chaque panneau porte son propre titre"
+  ],
+  "issues": [
+    "fiche générique multi-légumes (tomate, poivron, aubergine), pas spécifique au piment ; ne correspond à aucune page unique du plan"
+  ],
+  "language": "fr"
+}
