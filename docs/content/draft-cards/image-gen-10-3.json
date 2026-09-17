@@ -1,0 +1,91 @@
+{
+  "source_file": "A4 image-gen-10(3).png",
+  "format": "A4",
+  "title": "Habanero Mellow",
+  "subtitle": "Fiche pour choisir ton piment",
+  "charter": "enfant-cadres",
+  "family": "variete",
+  "plan_page_guess": "",
+  "summary": "Fiche variété illustrée et enfantine pour l'Habanero Mellow : piment doux, facile en pot, avec notations en pictos (score sous étagère, goût, piquant, production, rapidité).",
+  "sections": [
+    {
+      "heading": "Illustration du plant",
+      "block_type": "hero",
+      "items": [],
+      "notes": "Grand piment en pot illustré façon cartoon, fruits orange en forme d'habanero, fleurs blanches ; annotations manuscrites autour : « Petit piment Grand plaisir ! », « Un petit piment plein de soleil ! », « Des petits piments qui donnent le sourire ! », pancarte en bois « Beau Bon Facile à cultiver ! »"
+    },
+    {
+      "heading": "Notes en pictos",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "pot", "keyword": "Score sous étagère", "value": "4/5" },
+        { "icon": "coeur", "keyword": "Goût", "value": "5/5" },
+        { "icon": "piment", "keyword": "Piquant", "value": "1/5" },
+        { "icon": "pouce", "keyword": "Production (30 cm)", "value": "4/5" },
+        { "icon": "eclair", "keyword": "Rapidité", "value": "3/5" }
+      ],
+      "notes": "chaque ligne : picto rond coloré + libellé + 5 icônes (pleines/grisées) + score chiffré"
+    },
+    {
+      "heading": "Repères rapides",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "regle", "keyword": "Hauteur naturelle", "value": "0,5 à 0,8 m (estimé)" },
+        { "icon": "flamme", "keyword": "Scoville", "value": "doux à modéré" }
+      ],
+      "notes": "deux encarts côte à côte, fond bleu pâle et rose pâle"
+    },
+    {
+      "heading": "Saveurs",
+      "block_type": "tintedPanel",
+      "items": [
+        { "icon": "fruit", "keyword": "Habanero doux, tropical, floral", "value": "" }
+      ],
+      "notes": "encart orange avec photo d'un fruit coupé en deux"
+    },
+    {
+      "heading": "Avantages",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "Très prometteur au goût", "value": "" },
+        { "icon": "coche", "keyword": "Peu piquant pour un habanero", "value": "" },
+        { "icon": "coche", "keyword": "Semble bien produire en pot", "value": "" }
+      ],
+      "notes": "encart vert, coches vertes"
+    },
+    {
+      "heading": "Inconvénients",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "croix", "keyword": "Peu de retours indépendants", "value": "" },
+        { "icon": "croix", "keyword": "Choix plus risqué", "value": "" }
+      ],
+      "notes": "encart rouge, ronds rouges '-'"
+    }
+  ],
+  "images": [
+    { "subject": "plant d'habanero orange en pot, illustration cartoon, fleurs blanches", "style": "illustration cartoon", "placement": "héros en haut à gauche" },
+    { "subject": "fruit habanero orange coupé en deux", "style": "illustration réaliste", "placement": "encart Saveurs" }
+  ],
+  "text_density": {
+    "word_count_estimate": 100,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Très doux pour un habanero (1/5 piquant)",
+    "Excellent au goût (5/5)",
+    "Facile et compact en pot",
+    "Choix encore peu éprouvé"
+  ],
+  "keep": [
+    "les pictos de notation en ligne (icône + libellé + jauge + score)",
+    "les deux encarts hauteur/scoville côte à côte",
+    "l'opposition avantages/inconvénients en deux blocs colorés"
+  ],
+  "avoid": [
+    "les multiples phrases manuscrites décoratives autour de l'illustration, redondantes avec le titre"
+  ],
+  "issues": [],
+  "language": "fr"
+}

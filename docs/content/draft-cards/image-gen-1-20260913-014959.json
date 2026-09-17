@@ -1,0 +1,78 @@
+{
+  "source_file": "A4 image-gen-1(20260913-014959).png",
+  "format": "A4",
+  "title": "Comment savoir si un piment est mûr ?",
+  "subtitle": "Du petit fruit vert au piment prêt à récolter",
+  "charter": "enfant-cadres",
+  "family": "recolte-conservation",
+  "plan_page_guess": "Reconnaître un piment mûr",
+  "summary": "Présente les 3 stades de maturation d'un piment, les 3 signes visuels d'un fruit mûr, puis la couleur finale propre à 4 variétés (QuickFire, Aji Fantasy Stripey, Aji Charapita, Carolina Reaper).",
+  "sections": [
+    {
+      "heading": "1. Jeune fruit / 2. Fruit presque mûr / 3. Fruit mûr",
+      "block_type": "progression",
+      "items": [
+        { "icon": "piment-vert", "keyword": "Jeune fruit", "value": "petit, en croissance, on le laisse grandir" },
+        { "icon": "piment-orange", "keyword": "Fruit presque mûr", "value": "taille normale, change de couleur" },
+        { "icon": "piment-rouge", "keyword": "Fruit mûr", "value": "bien coloré, taille finale, ferme, prêt à récolter" }
+      ],
+      "notes": "3 cartes illustrées avec mascotte piment souriante, reliées par des flèches"
+    },
+    {
+      "heading": "Les 3 signes d'un piment mûr",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "règle", "keyword": "Taille normale", "value": "" },
+        { "icon": "bras", "keyword": "Fruit ferme", "value": "" },
+        { "icon": "palette", "keyword": "Couleur finale", "value": "" }
+      ],
+      "notes": "bandeau vert de synthèse : taille + fermeté + couleur = bon candidat à la récolte"
+    },
+    {
+      "heading": "Tes 4 piments",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "piment", "keyword": "QuickFire", "value": "vert → rouge, mûr quand rouge" },
+        { "icon": "piment", "keyword": "Aji Fantasy Stripey", "value": "blanc/crème → orange, orange = pleine maturité" },
+        { "icon": "piment", "keyword": "Aji Charapita", "value": "vert → jaune, petit fruit, on regarde surtout la couleur" },
+        { "icon": "piment", "keyword": "Carolina Reaper", "value": "vert → rouge, rouge = mûr" }
+      ],
+      "notes": "4 colonnes colorées avec mascottes avant/après"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Vert = pas encore mûr", "value": "" },
+        { "icon": "coche", "keyword": "Changement de couleur = maturation", "value": "" },
+        { "icon": "coche", "keyword": "Couleur finale = meilleure récolte", "value": "" }
+      ],
+      "notes": "encart vert clair en bas de page"
+    }
+  ],
+  "images": [
+    { "subject": "séquence de 3 piments mascottes (vert, orange, rouge) sur une branche", "style": "illustration cartoon", "placement": "section 1" },
+    { "subject": "règle, bras musclé, palette de peintre à côté de piments mascottes", "style": "illustration cartoon", "placement": "section 2" },
+    { "subject": "paires de piments avant/après pour 4 variétés", "style": "illustration cartoon", "placement": "section 3" }
+  ],
+  "text_density": {
+    "word_count_estimate": 180,
+    "longest_text_block_words": 10,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "3 stades : jeune, presque mûr, mûr",
+    "3 signes de maturité : taille, fermeté, couleur",
+    "La couleur finale varie selon la variété",
+    "Vert = toujours pas mûr"
+  ],
+  "keep": [
+    "le triple critère taille + fermeté + couleur résumé en une phrase",
+    "la comparaison des 4 variétés avec leur couleur finale propre"
+  ],
+  "avoid": [
+    "rien de notable"
+  ],
+  "issues": [],
+  "language": "fr"
+}

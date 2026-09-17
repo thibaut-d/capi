@@ -1,0 +1,100 @@
+{
+  "source_file": "A4 image-gen-1(20260915-202842).png",
+  "format": "A4",
+  "title": "pH de l'eau dans la soucoupe",
+  "subtitle": "Vérifier ce que la plante reçoit vraiment !",
+  "charter": "autre",
+  "family": "ph-ec",
+  "plan_page_guess": "Mesurer le pH",
+  "summary": "Protocole en 3 étapes pour prélever l'eau accumulée dans la soucoupe d'un pot, mesurer son pH et interpréter le résultat (bonne plage 5,8-6,5, trop haut, trop bas).",
+  "sections": [
+    {
+      "heading": "Intro",
+      "block_type": "hero",
+      "items": [
+        { "icon": "coche", "keyword": "Un geste simple pour des plantes en bonne santé", "value": "" },
+        { "icon": "bulle", "keyword": "Le pH de cette eau indique ce que les racines reçoivent réellement", "value": "" },
+        { "icon": "smiley", "keyword": "Des plantes plus fortes, des récoltes plus belles", "value": "" }
+      ],
+      "notes": "photo réaliste d'un pot de piment sur une soucoupe en verre remplie de galets, flèche annotée « l'eau qui s'accumule vient du pot », trois bulles de dialogue autour"
+    },
+    {
+      "heading": "1. Récupère l'eau",
+      "block_type": "steps",
+      "items": [
+        { "icon": "horloge", "keyword": "Attends 10 à 30 min après l'arrosage", "value": "" },
+        { "icon": "seringue", "keyword": "Prélève un peu d'eau de la soucoupe", "value": "seringue ou récipient propre" },
+        { "icon": "goutte", "keyword": "Prends seulement une petite quantité", "value": "" }
+      ],
+      "notes": "photo d'une seringue prélevant l'eau de la soucoupe dans un petit récipient"
+    },
+    {
+      "heading": "2. Mesure le pH",
+      "block_type": "steps",
+      "items": [
+        { "icon": "sonde", "keyword": "Rince la sonde à l'eau distillée", "value": "avant et après chaque mesure" },
+        { "icon": "sonde", "keyword": "Plonge la sonde dans l'échantillon", "value": "" },
+        { "icon": "horloge", "keyword": "Attends la stabilisation", "value": "quelques secondes" },
+        { "icon": "goutte", "keyword": "Eau distillée pour rincer la sonde", "value": "pH ~7" }
+      ],
+      "notes": "photo d'un pH-mètre numérique jaune plongé dans un verre d'eau, écran affichant 6.2"
+    },
+    {
+      "heading": "3. Interprète le résultat",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "coche", "keyword": "Bonne plage", "value": "5,8 – 6,5 (≈6,0-6,3 coco, ≈6,2-6,5 terre)" },
+        { "icon": "alerte", "keyword": "Trop haut", "value": "> 6,5 — risque de blocage de nutriments (fer, manganèse…)" },
+        { "icon": "alerte", "keyword": "Trop bas", "value": "< 5,8 — risque de toxicité / déséquilibres" }
+      ],
+      "notes": "trois encarts colorés (vert, rouge, rouge) avec petites notes annexes « zone idéale pour des racines en bonne santé », « le pH est trop basique / trop acide »"
+    },
+    {
+      "heading": "À retenir !",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Mesure régulièrement", "value": "ex. 1 fois par semaine" },
+        { "icon": "coche", "keyword": "L'eau de la soucoupe reflète ce que reçoivent les racines", "value": "" },
+        { "icon": "coche", "keyword": "Si le pH dérive souvent", "value": "ajuster aussi le pH de la solution d'arrosage" },
+        { "icon": "coche", "keyword": "Vide/renouvelle la soucoupe", "value": "après la mesure, pour éviter l'accumulation de sels" }
+      ],
+      "notes": "liste à coches sur fond vert"
+    },
+    {
+      "heading": "Les bons réflexes !",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "thermometre", "keyword": "Toujours dans les mêmes conditions", "value": "même moment et température si possible" },
+        { "icon": "goutte", "keyword": "Sonde propre", "value": "rincer à l'eau distillée avant et après" },
+        { "icon": "feuille", "keyword": "pH stable = meilleures racines", "value": "aide la plante à mieux absorber les nutriments" }
+      ],
+      "notes": "trois colonnes avec pictos ronds (thermomètre, goutte, feuille)"
+    }
+  ],
+  "images": [
+    { "subject": "pot de piment sur soucoupe en verre remplie de galets, eau accumulée au fond", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "seringue prélevant l'eau de la soucoupe", "style": "photo réaliste", "placement": "section 1" },
+    { "subject": "pH-mètre numérique plongé dans un verre d'eau, écran affichant 6.2", "style": "photo réaliste", "placement": "section 2" }
+  ],
+  "text_density": {
+    "word_count_estimate": 260,
+    "longest_text_block_words": 13,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Le pH de l'eau de la soucoupe reflète ce que reçoivent réellement les racines",
+    "Bonne plage : 5,8 – 6,5",
+    "Trop haut = blocage de nutriments, trop bas = toxicité",
+    "Mesurer régulièrement, sonde propre, mêmes conditions"
+  ],
+  "keep": [
+    "le protocole en 3 étapes numérotées et colorées (récupérer, mesurer, interpréter)",
+    "le tableau simple bonne plage / trop haut / trop bas avec verdict visuel (coche/alerte)"
+  ],
+  "avoid": [
+    "les nombreuses bulles de dialogue redondantes qui répètent la même idée (geste simple, plantes en forme) sans info nouvelle",
+    "cumul de six blocs de texte pour une seule carte : à condenser à l'essentiel (le protocole + le tableau de seuils)"
+  ],
+  "issues": [],
+  "language": "fr"
+}

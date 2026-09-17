@@ -1,0 +1,75 @@
+{
+  "source_file": "A4 image-gen-1(20260913-003137).png",
+  "format": "A4",
+  "title": "Tableau général d'arrosage et nutrition",
+  "subtitle": "Référence pour Aji Charapita, Aji Fantasy Stripey et Carolina Reaper",
+  "charter": "autre",
+  "family": "coco",
+  "plan_page_guess": "Culture en coco par mèches",
+  "summary": "Tableau de référence pour un substrat coco en pot à mèches, donnant par stade de développement l'eau consommée par 24h, le dosage d'engrais Coco A+B, l'EC et le pH visés, et le mode d'arrosage, avec quatre rappels en bas de page.",
+  "sections": [
+    {
+      "heading": "Contexte / substrat",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "sac", "keyword": "Substrat", "value": "BioBizz Coco-Kaya + perlite" },
+        { "icon": "pot", "keyword": "Pot", "value": "7 L larges et bas, 4 mèches" },
+        { "icon": "goutte", "keyword": "Eau", "value": "eau douce de Pont-du-Château (~EC 0,21)" }
+      ],
+      "notes": "bandeau clair sous le titre, avec photo d'un jeune plant, d'un pot à mèches et d'un EC-mètre affichant 1,4"
+    },
+    {
+      "heading": "Stade observable (tableau)",
+      "block_type": "stageTable",
+      "items": [
+        { "icon": "pousse", "keyword": "Root Riot juste transplanté", "value": "40–80 mL/24h" },
+        { "icon": "pousse", "keyword": "Premières vraies feuilles", "value": "70–150 mL/24h" },
+        { "icon": "pousse", "keyword": "Plant bien enraciné ~8–12 cm", "value": "120–250 mL/24h" },
+        { "icon": "pousse", "keyword": "Croissance ~12–20 cm", "value": "200–400 mL/24h" },
+        { "icon": "ciseaux", "keyword": "3–7 jours après forte taille", "value": "150–320 mL/24h" },
+        { "icon": "buisson", "keyword": "Buisson reformé ≤30 cm", "value": "300–600 mL/24h" },
+        { "icon": "fleur", "keyword": "Boutons + floraison", "value": "350–700 mL/24h" },
+        { "icon": "piment", "keyword": "Nouaison + fruits grossissants", "value": "450–800 mL/24h" },
+        { "icon": "piment", "keyword": "Plant adulte fortement chargé", "value": "500–900+ mL/24h" }
+      ],
+      "notes": "tableau à 6 colonnes (stade, eau/24h, Cocos A+B par litre, EC finale visée, pH, arrosage) ; seules l'eau et le stade sont repris ci-dessus, les colonnes EC/pH/dosage/consignes détaillées sont omises par souci de concision"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "EC mesurée prime sur le dosage théorique", "value": "" },
+        { "icon": "coche", "keyword": "A+B = mêmes quantités de A et de B", "value": "" },
+        { "icon": "coche", "keyword": "Mèches actives : se fier à la consommation réelle", "value": "" },
+        { "icon": "coche", "keyword": "pH cible pratique ~6,0", "value": "" }
+      ],
+      "notes": "encart orange en bas de page"
+    }
+  ],
+  "images": [
+    { "subject": "jeune plant de piment en terre", "style": "illustration réaliste", "placement": "haut gauche" },
+    { "subject": "pot de coco 7 L avec mèches visibles et EC-mètre affichant 1,4 mS/cm à côté d'une goutte d'eau", "style": "photo réaliste / rendu 3D", "placement": "bandeau du haut" },
+    { "subject": "grappe de piments colorés (Aji Charapita, Fantasy Stripey, Carolina Reaper)", "style": "illustration réaliste", "placement": "haut droite" },
+    { "subject": "jeune plant en pot", "style": "illustration", "placement": "bas droite, encart 'plus qu'un hobby'" }
+  ],
+  "text_density": {
+    "word_count_estimate": 260,
+    "longest_text_block_words": 12,
+    "verdict": "élevée"
+  },
+  "key_messages": [
+    "L'EC mesurée prime sur la théorie",
+    "Suivre la consommation réelle par stade",
+    "pH cible ~6,0 stable du semis à la récolte",
+    "Augmenter progressivement eau et dosage avec la croissance"
+  ],
+  "keep": [
+    "le principe 'EC mesurée > dosage théorique' répété en synthèse",
+    "la progression du dosage stade par stade en un seul tableau"
+  ],
+  "avoid": [
+    "neuf lignes x six colonnes de chiffres sur une seule fiche, bien au-delà des 3-5 informations par section : à éclater en plusieurs étapes ou pages"
+  ],
+  "issues": [],
+  "language": "fr"
+}

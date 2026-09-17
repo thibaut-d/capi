@@ -1,0 +1,95 @@
+{
+  "source_file": "A4 image-gen-1(20260913-021727).png",
+  "format": "A4",
+  "title": "Mon piment a un problème ?",
+  "subtitle": "Par où commencer ?",
+  "charter": "enfant-cadres",
+  "family": "diagnostic",
+  "plan_page_guess": "Lire les feuilles d'un piment",
+  "summary": "Guide de démarrage du diagnostic : localiser le problème sur la plante, identifier le symptôme visuel parmi 6, vérifier 5 paramètres essentiels avant d'agir, puis associer chaque symptôme à la fiche à consulter.",
+  "sections": [
+    {
+      "heading": "1. Où est le problème ?",
+      "block_type": "crossSection",
+      "items": [
+        { "icon": "plante", "keyword": "Toute la plante", "value": "" },
+        { "icon": "feuille", "keyword": "Jeunes feuilles (en haut)", "value": "" },
+        { "icon": "bourgeon", "keyword": "Surtout le sommet", "value": "" },
+        { "icon": "feuille", "keyword": "Vieilles feuilles (en bas)", "value": "" },
+        { "icon": "forme", "keyword": "La forme du plant", "value": "" }
+      ],
+      "notes": "schéma d'un plant en pot avec flèches de légende vers chaque zone"
+    },
+    {
+      "heading": "2. Que vois-tu ?",
+      "block_type": "examples",
+      "items": [
+        { "icon": "feuille", "keyword": "Feuilles qui pendent", "value": "" },
+        { "icon": "feuille", "keyword": "Feuilles jaunes", "value": "" },
+        { "icon": "feuille", "keyword": "Pointes brûlées", "value": "" },
+        { "icon": "feuille", "keyword": "Feuilles déformées", "value": "" },
+        { "icon": "plante", "keyword": "Plant qui s'étire", "value": "" },
+        { "icon": "feuille", "keyword": "Sommet trop clair", "value": "" }
+      ],
+      "notes": "grille de 6 photos réalistes de feuilles avec légende courte sous chacune"
+    },
+    {
+      "heading": "3. Vérifie toujours avant d'agir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "goutte", "keyword": "Eau / humidité", "value": "" },
+        { "icon": "EC", "keyword": "EC de la solution", "value": "" },
+        { "icon": "EC", "keyword": "EC du drainage", "value": "" },
+        { "icon": "pH", "keyword": "pH", "value": "" },
+        { "icon": "led", "keyword": "Position sous les LED", "value": "" }
+      ],
+      "notes": "liste à cocher, case vide à droite de chaque ligne"
+    },
+    {
+      "heading": "4. Quelle fiche regarder ?",
+      "block_type": "rankingTable",
+      "items": [
+        { "icon": "feuille", "keyword": "Feuilles qui pendent", "value": "Arrosage" },
+        { "icon": "feuille", "keyword": "Feuilles jaunes ou plant pâle", "value": "Nutrition / pH" },
+        { "icon": "feuille", "keyword": "Pointes brûlées", "value": "Trop d'engrais / sels" },
+        { "icon": "feuille", "keyword": "Jeunes feuilles déformées", "value": "Carences des jeunes feuilles" },
+        { "icon": "plante", "keyword": "Plant qui s'étire ou sommet stressé", "value": "Lumière" }
+      ],
+      "notes": "tableau à deux colonnes symptôme → fiche, flèche entre les deux"
+    },
+    {
+      "heading": "Règle d'or",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "couronne", "keyword": "Eau → EC → pH → Lumière → puis seulement carence", "value": "" }
+      ],
+      "notes": "bandeau jaune pleine largeur en bas"
+    }
+  ],
+  "images": [
+    { "subject": "mascotte piment souriant qui pointe du doigt", "style": "illustration cartoon", "placement": "en-tête" },
+    { "subject": "schéma d'un plant en pot avec zones annotées", "style": "illustration cartoon", "placement": "section 1" },
+    { "subject": "6 photos de feuilles montrant chaque symptôme", "style": "photo réaliste", "placement": "section 2" },
+    { "subject": "pictos eau, EC, pH, LED", "style": "illustration plate", "placement": "section 3" }
+  ],
+  "text_density": {
+    "word_count_estimate": 220,
+    "longest_text_block_words": 12,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Toujours localiser le problème avant d'agir",
+    "Vérifier eau, EC, pH et lumière avant de penser carence",
+    "Chaque symptôme renvoie vers une fiche dédiée",
+    "Une feuille donne un indice, pas une preuve"
+  ],
+  "keep": [
+    "la règle d'or 'Eau → EC → pH → Lumière → puis carence' en résumé unique",
+    "le tableau symptôme → fiche qui fait office de sommaire du diagnostic"
+  ],
+  "avoid": [
+    "rien de majeur ; le nombre de zones dans le schéma du plant (5) est déjà à la limite haute"
+  ],
+  "issues": [],
+  "language": "fr"
+}

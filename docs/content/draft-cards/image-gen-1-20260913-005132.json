@@ -1,0 +1,85 @@
+{
+  "source_file": "A4 image-gen-1(20260913-005132).png",
+  "format": "A4",
+  "title": "Cartographie de l'éclairage — vue de haut",
+  "subtitle": "Estimation théorique — étagère 150 × 40 cm • 8 barres de 89 cm • dimmer 10 % / 50 % / 100 %",
+  "charter": "autre",
+  "family": "lumiere",
+  "plan_page_guess": "Lire une carte PPFD",
+  "summary": "Trois cartes de chaleur PPFD vues de dessus pour une étagère LED à 8 barres, à trois niveaux de dimmer (10, 50, 100 %), avec une échelle de couleur commune et des conseils de positionnement de la plante selon son stade.",
+  "sections": [
+    {
+      "heading": "10 %",
+      "block_type": "map",
+      "items": [
+        { "icon": "pourcentage", "keyword": "Côtés (4 barres)", "value": "≈45 µmol/m²/s" },
+        { "icon": "pourcentage", "keyword": "Centre (8 barres)", "value": "≈77 µmol/m²/s" }
+      ],
+      "notes": "carte de chaleur bleu/vert sur schéma d'étagère 150×40 cm avec 8 barres LED"
+    },
+    {
+      "heading": "50 %",
+      "block_type": "map",
+      "items": [
+        { "icon": "pourcentage", "keyword": "Côtés (4 barres)", "value": "≈225 µmol/m²/s" },
+        { "icon": "pourcentage", "keyword": "Centre (8 barres)", "value": "≈385 µmol/m²/s" }
+      ],
+      "notes": "carte de chaleur vert/orange, même schéma"
+    },
+    {
+      "heading": "100 %",
+      "block_type": "map",
+      "items": [
+        { "icon": "pourcentage", "keyword": "Côtés (4 barres)", "value": "≈449 µmol/m²/s" },
+        { "icon": "pourcentage", "keyword": "Centre (8 barres)", "value": "≈771 µmol/m²/s" }
+      ],
+      "notes": "carte de chaleur orange/rouge intense, même schéma"
+    },
+    {
+      "heading": "Échelle de PPFD",
+      "block_type": "scale",
+      "items": [
+        { "icon": "échelle", "keyword": "0 à 800+ µmol/m²/s", "value": "" }
+      ],
+      "notes": "barre de dégradé bleu → rouge horizontale avec graduations 0-800+"
+    },
+    {
+      "heading": "Comment l'utiliser ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "pousse", "keyword": "Jeunes plants : plutôt sur les côtés", "value": "" },
+        { "icon": "pousse", "keyword": "Croissance : côtés ou zone intermédiaire", "value": "" },
+        { "icon": "fleur", "keyword": "Floraison / fruits : centre pour les plants gourmands", "value": "" },
+        { "icon": "réglage", "keyword": "50 % sera souvent le réglage principal", "value": "" },
+        { "icon": "alerte", "keyword": "100 % au centre peut être très fort", "value": "" }
+      ],
+      "notes": "bandeau vert en bas avec logo de marque et bénéfices annoncés (plantes plus saines, meilleures récoltes, jardinage plus heureux)"
+    }
+  ],
+  "images": [
+    { "subject": "étagère vue de haut avec barres LED et carte de chaleur superposée (répété x3, un par niveau de dimmer)", "style": "schéma technique / rendu", "placement": "corps de la fiche, trois bandes empilées" },
+    { "subject": "pots de plantes à différents stades (semis, jeune plant, tomate, fleur)", "style": "illustration réaliste", "placement": "bandeau du bas" }
+  ],
+  "text_density": {
+    "word_count_estimate": 150,
+    "longest_text_block_words": 8,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Le centre où les barres se chevauchent est toujours plus lumineux que les côtés",
+    "50 % suffit souvent en réglage principal",
+    "Adapter la position de la plante au stade (côtés en jeune plant, centre en floraison)",
+    "Marge d'erreur théorique de ±25 %"
+  ],
+  "keep": [
+    "la légende de couleur unique réutilisée pour les trois cartes",
+    "le conseil de positionnement par stade en 5 puces courtes"
+  ],
+  "avoid": [
+    "rien de notable : densité de texte déjà faible et bien répartie"
+  ],
+  "issues": [
+    "logo et nom de marque tierce ('Spider Farmer') visibles en bas de page"
+  ],
+  "language": "fr"
+}

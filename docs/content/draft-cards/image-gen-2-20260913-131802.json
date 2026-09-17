@@ -1,0 +1,109 @@
+{
+  "source_file": "A4 image-gen-2(20260913-131802).png",
+  "format": "A4",
+  "title": "Carence en azote (N)",
+  "subtitle": "Des feuilles qui jaunissent ? L'azote est essentiel pour une plante verte et vigoureuse !",
+  "charter": "enfant-cadres",
+  "family": "diagnostic",
+  "plan_page_guess": "Carence en azote",
+  "summary": "Identifie la carence en azote par le jaunissement uniforme des vieilles feuilles du bas, sans taches, puis propose un protocole de vérification (pH, EC, arrosage) et une correction progressive de la nutrition.",
+  "sections": [
+    {
+      "heading": "Le plant et le zoom sur la feuille",
+      "block_type": "hero",
+      "items": [
+        { "icon": "plante", "keyword": "Feuilles du bas jaunies", "value": "les plus vieilles d'abord" },
+        { "icon": "loupe", "keyword": "Nervures", "value": "restent un peu plus vertes" },
+        { "icon": "loupe", "keyword": "Jaunissement", "value": "uniforme sur toute la feuille" },
+        { "icon": "loupe", "keyword": "Taches brunes", "value": "absentes" }
+      ],
+      "notes": "Illustration réaliste d'un plant en pot avec feuilles basses jaunes et fruits rouges sains à gauche ; zoom rond sur une feuille jaunie avec trois flèches de légende à droite ; pancarte en bois « Une plante bien nourrie est plus forte et produit de délicieux piments ! » ; mascotte piment en haut à droite dans une bulle « Des feuilles bien nourries = des beaux piments ! »"
+    },
+    {
+      "heading": "Où ça commence ?",
+      "block_type": "definition",
+      "items": [
+        { "icon": "schéma", "keyword": "Vieilles feuilles du bas", "value": "" }
+      ],
+      "notes": "Petit schéma d'une plante en pot avec une accolade orange indiquant la zone basse concernée."
+    },
+    {
+      "heading": "À quoi ça ressemble ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Feuilles les plus vieilles d'abord", "value": "" },
+        { "icon": "coche", "keyword": "Jaunissement uniforme des feuilles", "value": "" },
+        { "icon": "coche", "keyword": "Toute la plante devient plus pâle", "value": "" },
+        { "icon": "coche", "keyword": "Croissance plus lente", "value": "plante moins vigoureuse" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Vérifie d'abord",
+      "block_type": "materials",
+      "items": [
+        { "icon": "pH-mètre", "keyword": "pH", "value": "6,0 (en général 5,8–6,5 pour le piment)" },
+        { "icon": "EC-mètre", "keyword": "EC", "value": "1,4 (dans la bonne plage pour la culture)" },
+        { "icon": "arrosoir", "keyword": "Arrosage", "value": "ni trop, ni pas assez" },
+        { "icon": "plante", "keyword": "Évolution", "value": "jaunissement qui commence par le bas : c'est typique" }
+      ],
+      "notes": "Quatre vignettes en grille avec photo d'instrument ou d'icône et lecture chiffrée."
+    },
+    {
+      "heading": "Que faire ?",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Mesurer le pH et l'EC", "value": "pour vérifier" },
+        { "icon": "2", "keyword": "Vérifier la nutrition", "value": "pas assez d'azote" },
+        { "icon": "3", "keyword": "Augmenter la dose", "value": "nutrition complète (A+B), progressivement" },
+        { "icon": "4", "keyword": "Observer les nouvelles feuilles", "value": "elles doivent être bien vertes" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "À ne pas faire",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "croix", "keyword": "Produits au hasard", "value": "risque de déséquilibrer la plante et d'aggraver le problème" }
+      ],
+      "notes": "Bloc rouge avec icônes de flacons et un point d'interrogation."
+    },
+    {
+      "heading": "",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "soleil", "keyword": "Plante bien nourrie", "value": "feuilles vertes et plein de piments" }
+      ],
+      "notes": "Bandeau de conclusion en bas de page."
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment en pot avec fruits rouges et feuilles basses jaunies", "style": "illustration réaliste", "placement": "héros en haut à gauche" },
+    { "subject": "zoom rond sur une feuille jaunie aux nervures encore vertes", "style": "illustration réaliste, gros plan", "placement": "héros en haut à droite" },
+    { "subject": "mascotte piment souriant, pouce levé", "style": "illustration cartoon", "placement": "coin supérieur droit" },
+    { "subject": "petit schéma de plante en pot avec accolade sur les feuilles basses", "style": "schéma simplifié", "placement": "section 'Où ça commence'" }
+  ],
+  "text_density": {
+    "word_count_estimate": 230,
+    "longest_text_block_words": 19,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Jaunissement des vieilles feuilles du bas = signe classique de carence en azote",
+    "Jaunissement uniforme de la feuille, sans taches brunes ni contraste entre nervures",
+    "Vérifier pH et EC avant d'agir",
+    "Augmenter progressivement la dose de nutrition complète (A+B)",
+    "Ne pas ajouter de produits au hasard"
+  ],
+  "keep": [
+    "le zoom illustré sur la feuille avec trois flèches de légende, très lisible",
+    "le bloc « à ne pas faire » réduit à une seule mise en garde",
+    "le protocole en 4 étapes numérotées et actionnables"
+  ],
+  "avoid": [
+    "le bloc « Vérifie d'abord » mélange 4 informations hétérogènes (pH, EC, arrosage, évolution visuelle) dans une seule section dense",
+    "les doubles messages de conclusion (pancarte en bois + bandeau final) qui répètent la même idée"
+  ],
+  "issues": [],
+  "language": "fr"
+}

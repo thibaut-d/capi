@@ -1,0 +1,83 @@
+{
+  "source_file": "A4 image-gen-2(20260913-030637).png",
+  "format": "A4",
+  "title": "Ají Chaparita",
+  "subtitle": "Qui l'a créée, d'où vient-elle, et comment a-t-elle été conservée ?",
+  "charter": "enfant-cadres",
+  "family": "variete",
+  "plan_page_guess": "",
+  "summary": "Fiche narrative en style BD sur l'origine de l'Ají Chaparita : pas de créateur unique, variété native de l'Amazonie péruvienne (Loreto/Maynas), conservée par sélection paysanne puis dans des collections de germoplasme et valorisée par la gastronomie.",
+  "sections": [
+    {
+      "heading": "Créateur : pas un seul créateur",
+      "block_type": "story",
+      "items": [
+        { "icon": "personnage", "keyword": "Créateur", "value": "Pas un seul créateur" }
+      ],
+      "notes": "photo façon BD d'une famille péruvienne récoltant les fruits ; texte 'Cette variété n'a pas un seul créateur, mais le savoir collectif des agriculteurs et des communautés de l'Amazonie péruvienne.' ; légende 'Transmise de génération en génération !'"
+    },
+    {
+      "heading": "Type et lieu",
+      "block_type": "map",
+      "items": [
+        { "icon": "etiquette", "keyword": "Type", "value": "Variété native et traditionnelle" },
+        { "icon": "carte", "keyword": "Lieu", "value": "Amazonie péruvienne (Loreto / Maynas)" }
+      ],
+      "notes": "carte du Pérou avec la région Loreto/Maynas surlignée ; légende 'Une variété originaire des forêts tropicales de l'Amazonie péruvienne.'"
+    },
+    {
+      "heading": "Comment ?",
+      "block_type": "story",
+      "items": [
+        { "icon": "graine", "keyword": "Sélection et conservation locale", "value": "Par les agriculteurs et communautés au fil du temps" }
+      ],
+      "notes": "trois vignettes : récolte à la main, graines dans la paume, jeunes plants en pots ; légendes 'Observation, culture et sélection au fil des générations…', '…pour garder les meilleurs fruits et leurs graines.', 'Ainsi, la variété a été maintenue vivante dans les communautés locales.'"
+    },
+    {
+      "heading": "Jalon",
+      "block_type": "story",
+      "items": [
+        { "icon": "bocal", "keyword": "Conservation en collections de germoplasme péruviennes", "value": "Mise en valeur par la gastronomie" }
+      ],
+      "notes": "photo de bocaux étiquetés 'collections de germoplasme péruviennes' et d'une cheffe présentant un plat ; bulles 'Aujourd'hui, l'aji chaparita est apprécié dans la gastronomie péruvienne !' et 'Un petit piment aux grands goûts !'"
+    },
+    {
+      "heading": "Les grandes étapes",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Origine locale", "value": "Une variété native de l'Amazonie péruvienne, surtout de la région de Loreto / Maynas." },
+        { "icon": "2", "keyword": "Sélection paysanne", "value": "Des générations d'agriculteurs et de communautés l'ont conservée et sélectionnée pour ses qualités." },
+        { "icon": "3", "keyword": "Conservation", "value": "La variété est aujourd'hui conservée dans les collections de germoplasme péruviennes et valorisée par la gastronomie." }
+      ],
+      "notes": "bandeau 'Un patrimoine pour demain !' à droite ; bandeau de conclusion 'En bref : un petit piment traditionnel venu du Pérou.'"
+    }
+  ],
+  "images": [
+    { "subject": "grappe de petits piments jaune-orange sur la plante, avec un piment coupé au premier plan", "style": "illustration façon BD", "placement": "bandeau titre" },
+    { "subject": "famille péruvienne récoltant les fruits à la main", "style": "illustration façon BD", "placement": "section créateur" },
+    { "subject": "carte du Pérou avec la région Loreto/Maynas en surbrillance", "style": "carte illustrée", "placement": "section lieu" },
+    { "subject": "bocaux de graines étiquetés 'collections de germoplasme péruviennes' et cheffe présentant un plat", "style": "illustration façon BD", "placement": "section jalon" }
+  ],
+  "text_density": {
+    "word_count_estimate": 230,
+    "longest_text_block_words": 19,
+    "verdict": "élevée"
+  },
+  "key_messages": [
+    "Aji Chaparita = variété native, sans créateur unique",
+    "Origine : Amazonie péruvienne, région Loreto/Maynas",
+    "Conservée par sélection paysanne sur plusieurs générations",
+    "Aujourd'hui conservée en collections de germoplasme et valorisée en gastronomie"
+  ],
+  "keep": [
+    "la structure en 3 grandes étapes (origine, sélection, conservation), claire malgré le texte",
+    "la carte du Pérou qui situe la région d'un coup d'œil"
+  ],
+  "avoid": [
+    "plusieurs paragraphes de 3 lignes ou plus dans les vignettes 'Comment ?' et 'Jalon', à réduire en mots-clés"
+  ],
+  "issues": [
+    "le titre orthographie la variété « Chaparita » alors que le nom usuel est « Charapita »"
+  ],
+  "language": "fr"
+}
