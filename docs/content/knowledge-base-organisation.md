@@ -2,7 +2,7 @@
 
 Date : 2026-09-17. Répond à [sources/catalogue_organisation_ideas.md](../../sources/catalogue_organisation_ideas.md)
 (32 rubriques, ≈ 600 pages, ≈ 110 variétés). Remplace le [plan en 21 chapitres](guide-outline.md)
-du matin, qui devient obsolète. Statut : proposition, décisions ouvertes en section 8.
+du matin, qui devient obsolète. Statut : lecture critique ; le plan officiel qui en découle est [guide-plan.md](guide-plan.md).
 
 ## 1. En une phrase
 

@@ -1,0 +1,854 @@
+# Plan officiel du guide de la culture des piments
+
+Version 1.0 — 2026-09-17. Document de référence pour `content/pages/`, `content/paths/` et
+`content/collections/`. Retravaillé à partir du [plan en 32 rubriques](../../sources/catalogue_organisation_ideas.md)
+du propriétaire, du plan en 21 chapitres (obsolète) et de la [lecture critique](knowledge-base-organisation.md).
+Il se conforme à la [vision](../product/vision.md) : le guide est un livre secondaire par rapport au
+planificateur, très visuel, peu textuel, lisible par un enfant de 11 ans dyslexique, détaillé à la
+demande pour l'adulte.
+
+Ce plan est un **inventaire**, pas un engagement de rédaction : tout existe en `planned` jusqu'à ce
+qu'une page soit écrite. On n'invente pas de contenu pour remplir.
+
+## 1. Règles du plan
+
+- **Une page = un sujet, une seule fois.** Identifiée par un slug figé à la création (dérivé du
+  titre français), titre localisé. Aucune numérotation d'identité.
+- **Les pages sont à plat**, regroupées ici par **domaine** pour la lisibilité du plan. Le domaine
+  est un tag, pas un conteneur : la navigation passe par les parcours.
+- **Un parcours** est une liste ordonnée de pages, curaté (« Commencer ») ou contextuel (montré
+  selon les setups de l'utilisateur : coco, LED, pleine terre…). Une page peut être dans dix
+  parcours.
+- **Une collection** est une vue calculée sur les fiches variétés (requête sur les traits + titre +
+  intro). Jamais une liste de variétés écrite à la main.
+- **Chaque page porte** : un niveau — **1** débutant (l'enfant), **2** confirmé, **3** expert ; une
+  portée — **★** universelle (écrite au neutre, bloc « pour le piment » si besoin) ou **🌶** propre
+  au piment ; des tags ; des synonymes de recherche ; des pages liées.
+- **Titres** en question ou en action quand c'est naturel. Le titre est ce que l'enfant lit dans
+  la liste : pas de jargon sans le mot courant à côté.
+- **Format** : blocs typés du design system, une colonne, PICTO + MOT-CLÉ + VALEUR, 3 à 5
+  informations par section, images grandes et rares, texte minimal ; le détail en mode expert.
+- **Statuts** : `planned` (titre seul), `draft` (rédigée, visible en développement), `published`.
+  Les pages marquées ✎ ont déjà une fiche visuelle de référence dans `docs/design/reference/`.
+
+Légende des listes : `Titre · niveau · portée`.
+
+## 2. Inventaire des pages par domaine
+
+### 2.1 Bases
+
+- Le cycle complet du piment · 1 · 🌶
+- De la graine au fruit en images · 1 · 🌶
+- Les besoins essentiels d'une plante · 1 · ★
+- Les stades de développement en images · 1 · 🌶
+- Choisir son mode de culture · 1 · ★
+- Choisir son emplacement · 1 · ★
+- Quand semer ? · 1 · 🌶
+- Quand sortir les plants ? · 1 · 🌶
+- Quand récolter ? · 1 · 🌶
+- Planifier sa saison · 1 · ★
+- Tenir un journal de culture · 1 · ★
+- Cultiver avec un enfant · 1 · ★
+- Un premier piment facile · 1 · 🌶
+- Combien ça coûte de cultiver un piment ? · 2 · ★
+
+### 2.2 Graines et germination
+
+- Comment germe une graine ? · 1 · ★
+- Anatomie d'une graine · 2 · ★
+- De la graine aux cotylédons · 1 · ★
+- Température de germination · 1 · 🌶
+- Humidité et germination · 2 · ★
+- Oxygène et germination · 2 · ★
+- Lumière et germination · 2 · ★
+- Combien de temps pour germer ? · 1 · 🌶
+- Le germoir idéal · 1 · ★
+- Choisir son support de germination · 2 · ★
+- Semer une graine de piment · 1 · 🌶
+- Arroser pendant la germination · 1 · ★
+- Quand retirer le dôme ? · 1 · ★
+- Que faire juste après la levée ? · 1 · ★
+- Première lumière · 1 · ★
+- Pourquoi une graine ne germe pas ? · 1 · ★
+- Réveiller une vieille graine · 2 · ★
+- Trempage des graines · 1 · ★
+- Hydropriming · 3 · ★
+- KNO₃ et germination · 2 · 🌶
+- Protocole KNO₃ : bain et cubes ✎ · 2 · 🌶
+- GA₃ et germination · 3 · ★
+- Préparer une solution de GA₃ · 3 · ★
+- Quand utiliser le GA₃ ? · 3 · ★
+- Priming commercial · 3 · ★
+- Moisissure sur les graines · 1 · ★
+- Algues dans un germoir · 2 · ★
+- Graines qui pourrissent · 1 · ★
+- Germination trop lente · 1 · ★
+- Plantule bloquée dans la graine · 1 · ★
+- Combien de temps une graine reste viable ? · 2 · 🌶
+- Tester la viabilité d'un lot · 2 · ★
+
+### 2.3 Jeunes plants
+
+- Les cotylédons · 1 · ★
+- Les premières vraies feuilles · 1 · ★
+- Arroser une plantule · 1 · ★
+- Nourrir une plantule · 1 · ★
+- Quand commencer l'engrais ? · 1 · ★
+- Éviter les plantules qui filent · 1 · ★
+- Croissance bloquée d'un jeune plant · 2 · ★
+- Endurcir un plant · 1 · ★
+- Acclimater au soleil · 1 · ★
+- Acclimater au vent · 1 · ★
+- Passer de l'intérieur à l'extérieur · 1 · ★
+
+### 2.4 Racines
+
+- Comprendre les racines · 1 · ★
+- Comment les racines absorbent l'eau · 2 · ★
+- Comment les racines absorbent les nutriments · 2 · ★
+- Les racines ont besoin d'oxygène · 1 · ★
+- Reconnaître des racines saines · 1 · ★
+- Racines asphyxiées · 2 · ★
+- Température de la zone racinaire · 2 · ★
+- Racines à l'étroit · 1 · ★
+- Drainage et eau stagnante · 1 · ★
+
+### 2.5 Contenants et rempotage
+
+- Choisir son pot · 1 · ★
+- Quel volume de pot ? · 1 · 🌶
+- Pot minimum ou pot recommandé ? · 1 · 🌶
+- Pot trop petit · 1 · ★
+- Pots textiles ou plastique ? · 2 · ★
+- Terre cuite, plastique, bois : quel contenant ? · 2 · ★
+- Quand rempoter ? · 1 · ★
+- Rempoter sans stresser la plante · 1 · ★
+- Le premier rempotage · 1 · ★
+- Volume partagé : plusieurs plants dans un bac · 2 · ★
+- Calculer le volume d'un pot · 2 · ★
+
+### 2.6 Lumière
+
+- Comment la plante utilise la lumière · 1 · ★
+- Photosynthèse · 2 · ★
+- Photopériode · 2 · ★
+- Intensité lumineuse · 1 · ★
+- PPFD · 2 · ★
+- DLI · 3 · ★
+- Durée d'éclairage · 1 · ★
+- Lux ou PPFD ? · 2 · ★
+- Mesurer le PPFD avec son téléphone · 2 · ★
+- Lire une carte PPFD · 3 · ★
+- Quelle puissance de LED ? · 1 · 🌶
+- Distance entre lampe et plante · 1 · ★
+- Lumière en croissance · 2 · 🌶
+- Lumière en floraison · 2 · 🌶
+- Lumière en fructification · 2 · 🌶
+- Lumière latérale · 3 · ★
+- Trop de lumière · 1 · ★
+- Pas assez de lumière · 1 · ★
+- Lumière derrière une vitre · 2 · ★
+- Orientation d'une fenêtre · 1 · ★
+- Survivre ou produire : ce que la lumière permet · 1 · 🌶
+
+### 2.7 Température, humidité et climat
+
+- Température idéale du piment · 1 · 🌶
+- Température de croissance · 2 · 🌶
+- Température de floraison · 2 · 🌶
+- Température de fructification · 2 · 🌶
+- Température minimale · 1 · 🌶
+- Stress dû au froid · 1 · 🌶
+- Stress dû à la chaleur · 1 · 🌶
+- Humidité de l'air · 1 · ★
+- VPD · 3 · ★
+- Humidité et floraison · 2 · ★
+- Humidité et maladies · 2 · ★
+- Vent · 1 · ★
+- Microclimats · 2 · ★
+- Créer un microclimat · 2 · ★
+- Saison courte · 1 · 🌶
+- Prolonger la saison · 2 · 🌶
+- Premières gelées · 1 · ★
+- Dernières gelées · 1 · ★
+- Altitude et saison · 2 · ★
+
+### 2.8 Eau et arrosage
+
+- Comment la plante utilise l'eau · 1 · ★
+- Évapotranspiration · 2 · ★
+- Quand arroser ? · 1 · ★
+- Combien arroser ? · 1 · ★
+- Le test du doigt · 1 · ★
+- Le test du poids du pot · 1 · ★
+- Arroser un piment adulte · 1 · 🌶
+- Arroser en pleine terre · 1 · ★
+- Trop d'eau · 1 · ★
+- Pas assez d'eau · 1 · ★
+- Reconnaître un stress hydrique · 2 · ★
+- Substrat trop humide · 1 · ★
+- Substrat trop sec · 1 · ★
+- Température de l'eau · 2 · ★
+- Eau douce, eau dure · 2 · ★
+- Alcalinité · 3 · ★
+- Eau du robinet · 1 · ★
+- Eau de pluie · 1 · ★
+- Eau osmosée et filtrée · 3 · ★
+- Réserve d'eau, mèches et ollas · 2 · ★
+- Goutte-à-goutte · 2 · ★
+- Partir en vacances · 1 · ★
+
+### 2.9 pH et EC
+
+- Comprendre le pH · 1 · ★
+- Pourquoi le pH est important · 1 · ★
+- Mesurer le pH · 1 · ★
+- pH trop haut · 2 · ★
+- pH trop bas · 2 · ★
+- Corriger le pH vers le bas · 2 · ★
+- Corriger le pH vers le haut · 2 · ★
+- Blocage des nutriments par le pH · 2 · ★
+- Comprendre l'EC ✎ · 1 · ★
+- Mesurer l'EC · 1 · ★
+- mS/cm, ppm 500, ppm 700 : les unités de l'EC · 2 · ★
+- EC trop basse · 2 · ★
+- EC trop élevée · 2 · ★
+- EC de la solution nutritive · 2 · ★
+- EC du drainage · 2 · ★
+- EC entrée et EC sortie · 3 · ★
+- Accumulation de sels · 2 · ★
+- Quand rincer ? · 2 · ★
+- Calibrer un pH-mètre · 2 · ★
+- Calibrer un EC-mètre · 2 · ★
+- Entretenir ses sondes · 2 · ★
+
+### 2.10 Nutrition
+
+- Comprendre les engrais · 1 · ★
+- Lire une étiquette d'engrais · 2 · ★
+- Comprendre NPK · 1 · ★
+- Macroéléments · 2 · ★
+- Oligoéléments · 2 · ★
+- Comment la plante absorbe les nutriments · 2 · ★
+- Quand commencer à fertiliser ? · 1 · ★
+- Fertiliser en croissance · 2 · 🌶
+- Fertiliser en floraison · 2 · 🌶
+- Fertiliser en fructification · 2 · 🌶
+- Excès d'engrais · 1 · ★
+- Engrais minéral ou organique ? · 2 · ★
+- Azote · 2 · ★
+- Phosphore · 2 · ★
+- Potassium · 2 · ★
+- Calcium · 2 · ★
+- Magnésium · 2 · ★
+- Soufre · 2 · ★
+- Fer · 2 · ★
+- Manganèse · 3 · ★
+- Zinc · 3 · ★
+- Bore · 3 · ★
+- Cuivre · 3 · ★
+- Molybdène · 3 · ★
+- Chlore · 3 · ★
+- Nickel · 3 · ★
+- CalMag · 2 · ★
+- Silicium · 3 · ★
+- Enzymes · 3 · ★
+- Mycorhizes · 2 · ★
+- Trichoderma et bactéries utiles · 3 · ★
+- Acides humiques et fulviques · 3 · ★
+- Stimulateurs racinaires · 2 · ★
+- Fiches produit et dosages : Plagron Cocos A+B ✎ · 2 · 🌶 — *première d'une série de pages
+  `product` (Biobizz, Canna, Plagron, engrais organiques courants), une par produit*
+
+### 2.11 Terreau
+
+- Cultiver en terreau · 1 · ★
+- Choisir son terreau · 1 · ★
+- Terreau horticole, terreau aéré, terreau riche : lequel ? · 1 · ★
+- Améliorer un terreau · 2 · ★
+- Faire son mélange · 2 · ★
+- Arroser en terreau · 1 · ★
+- Fertiliser en terreau · 1 · ★
+- Réutiliser le terreau · 2 · ★
+
+### 2.12 Coco
+
+- Cultiver en coco · 1 · ★
+- Comprendre la fibre de coco · 2 · ★
+- Coco et perlite · 1 · ★
+- Préparer la coco · 2 · ★
+- Tamponner la coco · 3 · ★
+- Fertiliser en coco · 1 · ★
+- pH en coco · 2 · ★
+- EC en coco · 2 · ★
+- Arroser en coco · 1 · ★
+- Fréquence d'arrosage en coco · 2 · ★
+- Mesurer le runoff · 2 · ★
+- Rincer la coco · 2 · ★
+- Culture en coco par mèches · 2 · ★
+- Coco trop humide · 1 · ★
+- Coco trop sèche · 1 · ★
+- Réutiliser la coco · 2 · ★
+
+### 2.13 Living soil et no-till
+
+- Qu'est-ce que le living soil ? · 1 · ★
+- Nourrir le sol plutôt que la plante · 1 · ★
+- Vie biologique du sol · 2 · ★
+- Construire un living soil · 2 · ★
+- Choisir le volume du bac · 2 · ★
+- Démarrer un living soil · 2 · ★
+- Arroser un living soil · 1 · ★
+- Mesurer l'humidité du sol · 2 · ★
+- Tensiomètre · 3 · ★
+- Blumat · 2 · ★
+- Olla · 1 · ★
+- Olla automatique · 2 · ★
+- Arrosage piloté par capteurs · 3 · ★
+- Top-dressing · 2 · ★
+- Amendement équilibré · 2 · ★
+- Amendement riche en azote · 3 · ★
+- Amendement riche en phosphore · 3 · ★
+- Amendement riche en potassium · 3 · ★
+- Calcium et magnésium en living soil · 3 · ★
+- Compost · 1 · ★
+- Vermicompost · 1 · ★
+- Réamender un living soil · 2 · ★
+- Quand ne pas réamender ? · 3 · ★
+- Vers Eisenia · 2 · ★
+- Lombricompost · 2 · ★
+- Couverts végétaux · 2 · ★
+- Chop and drop · 2 · ★
+- Plantes amendantes · 3 · ★
+- Pourquoi pailler ? · 1 · ★
+- Paillage protecteur · 1 · ★
+- Paillage nutritif · 2 · ★
+- Choisir son paillage · 1 · ★
+- Paillage avec des plantes séchées · 2 · ★
+- Living soil en bac intérieur · 2 · ★
+- Living soil en bac extérieur · 2 · ★
+- Living soil sur dalle béton · 2 · ★
+- Living soil en pleine terre · 2 · ★
+- No-till · 2 · ★
+
+### 2.14 Hydroponie
+
+- Cultiver en hydroponie · 1 · ★
+- Pourquoi choisir l'hydroponie ? · 1 · ★
+- Les systèmes hydroponiques · 1 · ★
+- Solution nutritive · 1 · ★
+- pH en hydroponie · 2 · ★
+- EC en hydroponie · 2 · ★
+- Température de la solution · 2 · ★
+- Oxygénation de la solution · 2 · ★
+- DWC · 2 · ★
+- RDWC · 3 · ★
+- Kratky · 1 · ★
+- NFT · 3 · ★
+- DFT et radeau flottant · 3 · ★
+- Ebb and flow · 3 · ★
+- Aéroponie · 3 · ★
+- Tour hydroponique · 2 · ★
+- Mini-hydroponie de comptoir · 1 · ★
+- Préparer une solution nutritive · 1 · ★
+- Compléter un réservoir · 2 · ★
+- Changer une solution nutritive · 2 · ★
+- Nettoyer un système · 2 · ★
+- Algues en hydroponie · 2 · ★
+- Panne de pompe · 2 · ★
+- Quel système pour un piment ? · 2 · 🌶
+- Hydroponie ou coco ? · 2 · ★
+- Hydroponie ou living soil ? · 2 · ★
+- Hydroponie ou pleine terre ? · 2 · ★
+
+### 2.15 Pleine terre et sol
+
+- Cultiver en pleine terre · 1 · ★
+- Contraintes du climat tempéré · 1 · 🌶
+- Quand planter ? · 1 · 🌶
+- Température du sol · 2 · ★
+- Préparer le sol · 1 · ★
+- Connaître son sol : le test du bocal · 1 · ★
+- Connaître son sol : le test du boudin · 1 · ★
+- Connaître son sol : le test du trou d'eau · 1 · ★
+- Sol argileux · 2 · ★
+- Sol sableux · 2 · ★
+- Sol calcaire · 2 · ★
+- Fertilité du sol · 2 · ★
+- Amender un sol · 2 · ★
+- Espacement des plants · 1 · 🌶
+- Protéger de la pluie · 2 · ★
+- Protéger du froid · 1 · ★
+- Protéger de la chaleur · 1 · ★
+- Protéger du vent · 1 · ★
+- Cultiver dans un emplacement très sec · 2 · ★
+- Cultiver avec peu d'arrosage · 2 · ★
+- Plantes compagnes · 2 · ★
+- Biodiversité et auxiliaires au jardin · 2 · ★
+- Récolter avant les premières gelées · 1 · 🌶
+
+### 2.16 Environnements
+
+- Cultiver derrière une baie vitrée · 1 · 🌶
+- Démarrer des plants derrière une baie vitrée · 1 · ★
+- Produire des fruits derrière une baie vitrée · 2 · 🌶
+- Cultiver sous LED · 1 · ★
+- Cultiver sur une étagère · 1 · ★
+- Cultiver en tente · 1 · ★
+- Ventilation et brassage · 2 · ★
+- Extraction d'air · 2 · ★
+- Consommation électrique d'une culture · 2 · ★
+- Sécurité électrique et eau · 1 · ★
+- Cultiver sous serre · 1 · ★
+- Cultiver sous mini-serre · 1 · ★
+- Aérer une serre · 1 · ★
+- Serre non chauffée · 2 · ★
+- Serre ouverte en été · 2 · ★
+- Cultiver en bac potager · 1 · ★
+- Cultiver en pot sur une terrasse · 1 · ★
+- Cultiver en pot extérieur · 1 · ★
+- Le pot qui chauffe au soleil · 2 · ★
+
+### 2.17 Taille et conduite
+
+- Pourquoi tailler ? · 1 · 🌶
+- Quand ne pas tailler ? · 1 · 🌶
+- Pincement · 1 · ★
+- Topping · 2 · ★
+- Taille de formation · 2 · 🌶
+- Taille pour limiter la hauteur · 1 · 🌶
+- Taille et rendement · 2 · 🌶
+- Taille et précocité · 2 · 🌶
+- Défoliation · 3 · ★
+- Tuteurage · 1 · ★
+- Palissage · 2 · ★
+- Conduire un piment sous étagère · 2 · 🌶
+- Conduire un piment sous LED · 2 · 🌶
+- Rajeunir un vieux pied · 2 · 🌶
+- Former un bonchi · 2 · 🌶
+- Entretenir un bonchi · 2 · 🌶
+- Hiverner un piment · 1 · 🌶
+- Préparer l'hivernage · 2 · 🌶
+- Taille d'hivernage · 2 · 🌶
+- Lumière et arrosage en hiver · 2 · 🌶
+- Ravageurs d'hiver · 2 · ★
+- Reprise au printemps · 1 · 🌶
+- Cultiver un piment plusieurs années · 2 · 🌶
+
+### 2.18 Fleurs et pollinisation
+
+- Anatomie d'une fleur de piment · 1 · 🌶
+- Comment une fleur devient un fruit · 1 · ★
+- Autopollinisation · 2 · 🌶
+- Pollinisation croisée · 2 · 🌶
+- Autofertilité, allogamie, auto-incompatibilité · 3 · 🌶
+- Polliniser sous LED · 2 · 🌶
+- Vibrer les fleurs · 1 · ★
+- Polliniser à la main · 1 · ★
+- Température et pollen · 2 · 🌶
+- Humidité et pollen · 2 · 🌶
+- Fleur fécondée ou fleur perdue ? · 1 · 🌶
+- Premières fleurs : les garder ou les retirer ? · 1 · 🌶
+
+### 2.19 Fructification et maturation
+
+- De la fleur au fruit · 1 · ★
+- Nouaison · 2 · ★
+- Croissance du fruit · 2 · 🌶
+- Charge en fruits · 2 · 🌶
+- Maturation · 1 · 🌶
+- Changement de couleur · 1 · 🌶
+- Pourquoi un fruit tarde à mûrir · 1 · 🌶
+- Accélérer la maturation en fin de saison · 2 · 🌶
+- Piquant et conditions de culture · 2 · 🌶
+
+### 2.20 Récolte et conservation
+
+- Reconnaître un piment mûr · 1 · 🌶
+- Comment récolter ? · 1 · 🌶
+- Récolter sans abîmer la plante · 1 · 🌶
+- Récolter régulièrement · 1 · 🌶
+- Vert ou mûr ? · 1 · 🌶
+- Que faire des fruits verts en fin de saison ? · 1 · 🌶
+- Conserver des piments frais · 1 · 🌶
+- Congeler des piments · 1 · 🌶
+- Sécher des piments · 1 · 🌶
+- Déshydrateur · 2 · ★
+- Reconnaître un piment parfaitement sec · 1 · 🌶
+- Stocker les piments séchés · 1 · 🌶
+- Faire des flocons · 1 · 🌶
+- Faire de la poudre · 1 · 🌶
+- Faire un moulin à piment · 2 · 🌶
+
+### 2.21 Cuisine
+
+- Manger un piment frais · 1 · 🌶
+- Quel piment pour quel usage ? · 1 · 🌶
+- Retirer graines et placenta · 1 · 🌶
+- Cuisson et piquant · 2 · 🌶
+- Associer goût et force · 2 · 🌶
+- Doser le piment dans un plat · 1 · 🌶
+- Piment rôti · 1 · 🌶
+- Sauce pimentée simple · 1 · 🌶
+- Sauce vinaigrée · 2 · 🌶
+- Sauce fermentée · 2 · 🌶
+- Pickles de piments · 1 · 🌶
+- Huile pimentée · 1 · 🌶
+- Pâte et purée de piment · 2 · 🌶
+- Condiments · 2 · 🌶
+- Accords culinaires · 2 · 🌶
+- Recettes par niveau de piquant · 1 · 🌶
+
+### 2.22 Sécurité
+
+- Manipuler un piment très fort · 1 · 🌶
+- Manipuler un superhot · 1 · 🌶
+- Utiliser des gants · 1 · 🌶
+- Protéger les yeux · 1 · 🌶
+- Manipuler de la poudre de piment · 1 · 🌶
+- Cuire des superhots · 2 · 🌶
+- Que faire après avoir mangé trop fort ? · 1 · 🌶
+- Que faire en cas de contact avec les yeux ? · 1 · 🌶
+- Piments forts et enfants · 1 · 🌶
+- Piments forts et animaux · 1 · 🌶
+- Produits de culture et sécurité (engrais, KNO₃, GA₃) · 1 · ★
+
+### 2.23 Diagnostic : lire la plante
+
+- Lire les feuilles d'un piment · 1 · 🌶
+- Feuilles jaunes · 1 · ★
+- Feuilles pâles · 1 · ★
+- Jaunissement entre les nervures · 1 · ★
+- Vieilles feuilles jaunes · 1 · ★
+- Jeunes feuilles jaunes · 1 · ★
+- Feuilles violettes · 2 · 🌶
+- Pointes brûlées · 1 · ★
+- Bords bruns · 1 · ★
+- Taches sur les feuilles · 1 · ★
+- Trous dans les feuilles · 1 · ★
+- Feuilles recroquevillées · 1 · ★
+- Feuilles molles ou tombantes · 1 · ★
+- Feuilles qui tombent · 1 · ★
+- Œdème · 2 · ★
+- Croissance bloquée · 1 · ★
+- Tiges noires ou molles · 1 · ★
+- Chute des fleurs · 1 · 🌶
+- Chute des jeunes fruits · 1 · 🌶
+- Pourriture apicale · 1 · 🌶
+- Fruits déformés · 1 · 🌶
+- Fruits fendus · 1 · 🌶
+- Coup de soleil sur les fruits · 1 · 🌶
+- Fruits qui ne mûrissent pas · 1 · 🌶
+- Absence de fruits · 1 · 🌶
+- Carence ou problème de pH ? · 2 · ★
+- Carence ou problème racinaire ? · 2 · ★
+- Carence ou excès d'engrais ? · 2 · ★
+- Carence ou manque d'eau ? · 2 · ★
+- Carence ou excès d'eau ? · 2 · ★
+- Carence ou stress lumineux ? · 2 · ★
+- Carence ou stress thermique ? · 2 · ★
+- Carence en azote · 1 · ★
+- Carence en phosphore · 2 · ★
+- Carence en potassium · 2 · ★
+- Carence en calcium · 1 · ★
+- Carence en magnésium ✎ · 1 · ★
+- Carence en soufre · 3 · ★
+- Carence en fer · 2 · ★
+- Carence en manganèse · 3 · ★
+- Carence en zinc · 3 · ★
+- Carence en bore · 3 · ★
+- Carence en cuivre · 3 · ★
+- Carence en molybdène · 3 · ★
+- Carence en chlore · 3 · ★
+- Carence en nickel · 3 · ★
+
+### 2.24 Maladies, ravageurs, lutte
+
+- Reconnaître une maladie · 1 · ★
+- Fonte des semis · 1 · ★
+- Pourriture racinaire · 1 · ★
+- Oïdium · 1 · ★
+- Botrytis · 2 · ★
+- Anthracnose des fruits · 2 · 🌶
+- Fusariose et verticilliose · 3 · ★
+- Maladies bactériennes · 2 · ★
+- Virus (TMV, TSWV) · 2 · 🌶
+- Moisissures en surface · 1 · ★
+- Pucerons · 1 · ★
+- Aleurodes (mouches blanches) · 1 · ★
+- Thrips · 1 · ★
+- Araignées rouges (tétranyques) · 1 · ★
+- Moucherons du terreau (sciarides) · 1 · ★
+- Cochenilles · 2 · ★
+- Chenilles · 1 · ★
+- Punaises · 2 · ★
+- Mineuses · 2 · ★
+- Nématodes · 3 · ★
+- Limaces et escargots · 1 · ★
+- Prévenir plutôt que guérir · 1 · ★
+- Mettre un nouveau plant en quarantaine · 1 · ★
+- Hygiène du matériel · 1 · ★
+- Pièges jaunes et bleus · 1 · ★
+- Savon noir · 1 · ★
+- Huile de neem · 2 · ★
+- Bacillus thuringiensis · 2 · ★
+- Auxiliaires : coccinelles, chrysopes · 1 · ★
+- Auxiliaires : acariens prédateurs et parasitoïdes · 2 · ★
+- Nématodes auxiliaires · 2 · ★
+- Traiter sans nuire aux pollinisateurs · 1 · ★
+
+### 2.25 Matériel et équipement
+
+- Choisir une LED horticole · 1 · ★
+- Lire la fiche technique d'une lampe · 2 · ★
+- LED blanche, LED horticole, HPS : les différences · 2 · ★
+- Choisir une tente · 1 · ★
+- Minuterie et programmateur · 1 · ★
+- Thermo-hygromètre · 1 · ★
+- pH-mètre : choisir · 2 · ★
+- EC-mètre : choisir · 2 · ★
+- Tapis chauffant · 1 · ★
+- Germoir et mini-serre d'intérieur · 1 · ★
+- Balance de précision · 2 · ★
+- Pulvérisateur · 1 · ★
+- Tuteurs et attaches · 1 · ★
+- Étiqueter ses plants · 1 · ★
+- Le kit de départ · 1 · ★
+
+### 2.26 Reproduction, bouturage, hybridation
+
+- Comment se forme une graine · 1 · ★
+- Choisir les fruits porte-graines · 1 · 🌶
+- Extraire les graines · 1 · 🌶
+- Sécher ses graines · 1 · ★
+- Conserver ses graines · 1 · ★
+- Conservation au réfrigérateur · 2 · ★
+- Isoler une fleur · 2 · 🌶
+- Préserver une variété · 2 · 🌶
+- Bouturer un piment · 2 · 🌶
+- Faire raciner une bouture · 2 · ★
+- Hybridation accidentelle · 2 · 🌶
+- Croiser deux variétés · 2 · 🌶
+- Plante mère et plante père · 2 · ★
+- Génération F1 · 2 · ★
+- Génération F2 · 2 · ★
+- Ségrégation génétique · 3 · ★
+- Sélectionner un caractère · 3 · ★
+- Stabiliser une variété · 3 · ★
+- Étiqueter ses croisements · 2 · ★
+- Suivre une lignée · 3 · ★
+- Créer sa propre variété · 3 · 🌶
+
+### 2.27 Science du piquant
+
+- Pourquoi un piment pique · 1 · 🌶
+- Capsaïcine · 2 · 🌶
+- Le récepteur TRPV1 · 3 · 🌶
+- Échelle de Scoville · 1 · 🌶
+- Comment mesure-t-on le piquant ? · 2 · 🌶
+- Scoville et HPLC · 3 · 🌶
+- Où se trouve la capsaïcine ? · 1 · 🌶
+- Pourquoi deux fruits de la même variété piquent différemment ? · 2 · 🌶
+- Stress et piquant · 2 · 🌶
+- Pourquoi la brûlure continue après avoir avalé ? · 1 · 🌶
+- Lait, pain, eau : que faire contre la brûlure ? · 1 · 🌶
+
+### 2.28 Biologie de la plante
+
+- La sève · 2 · ★
+- Xylème et phloème · 3 · ★
+- Stomates · 2 · ★
+- Absorption de l'eau · 2 · ★
+- Absorption des nutriments · 2 · ★
+- Croissance végétative · 1 · ★
+- Floraison · 1 · ★
+- Fructification · 1 · ★
+
+*(Photosynthèse, évapotranspiration, maturation : pages des domaines Lumière, Eau, Fructification,
+référencées par le parcours Science.)*
+
+### 2.29 Botanique
+
+- Le monde des Capsicum · 1 · 🌶
+- Les espèces cultivées · 1 · 🌶
+- Capsicum annuum · 1 · 🌶
+- Capsicum baccatum · 1 · 🌶
+- Capsicum chinense · 1 · 🌶
+- Capsicum frutescens · 1 · 🌶
+- Capsicum pubescens · 1 · 🌶
+- Espèces sauvages de Capsicum · 2 · 🌶
+- Formes des fruits · 1 · 🌶
+- Couleurs des fruits · 1 · 🌶
+- Arômes des piments · 1 · 🌶
+- Différences entre espèces · 2 · 🌶
+
+### 2.30 Histoire
+
+- Origine des piments · 1 · 🌶
+- Domestication des Capsicum · 2 · 🌶
+- Les piments dans les Amériques · 1 · 🌶
+- Diffusion mondiale du piment · 1 · 🌶
+- Arrivée du piment en Europe · 1 · 🌶
+- Arrivée du piment en Afrique · 2 · 🌶
+- Arrivée du piment en Asie · 2 · 🌶
+- Pourquoi le piment est devenu essentiel dans tant de cuisines · 1 · 🌶
+
+### 2.31 À propos de ce guide
+
+- Comment sont calculées les notes des variétés ? · 1 · ★
+- Comment marche la recommandation ? · 1 · ★
+- Ce que « très adaptée » veut dire · 1 · ★
+- D'où viennent nos données ? · 2 · ★
+- Crédits des images · 1 · ★
+- Unités et conversions · 2 · ★
+- Le piment n'est pas une note : force et goût · 1 · 🌶
+
+### 2.32 Glossaire
+
+Une entrée = une définition en une phrase + un picto + un lien vers la page qui approfondit.
+Liste de départ (≈ 60) : acclimatation · aération · allogamie · amendement · anthèse · auxiliaire ·
+autofertile · bouture · calibrage · capsaïcine · carence · chlorose · cotylédon · DLI · drainage ·
+EC · endurcissement · engrais · évapotranspiration · F1 · fertigation · fonte des semis · gelée ·
+germination · hybride · humus · hydroponie · lessivage · living soil · lux · macroélément ·
+maturation · microclimat · mulch (paillage) · nécrose · no-till · nouaison · NPK · oligoélément ·
+ovaire · paillage · perlite · pH · photopériode · pincement · placenta · PPFD · rempotage · runoff ·
+Scoville (SHU) · stomate · substrat · tamponner · topping · tuteur · vermiculite · VPD · xylème.
+
+## 3. Parcours
+
+Un parcours référence des pages de n'importe quel domaine, dans l'ordre de lecture.
+
+### 3.1 Parcours curatés
+
+**Commencer** (niveau 1 — la porte d'entrée de l'enfant)
+Le cycle complet du piment → De la graine au fruit en images → Les besoins essentiels d'une
+plante → Les stades de développement en images → Choisir son mode de culture → Choisir son
+emplacement → Choisir son pot → Quel volume de pot ? → Quand semer ? → Le germoir idéal → Semer une
+graine de piment → Quand retirer le dôme ? → Que faire juste après la levée ? → Première lumière →
+Éviter les plantules qui filent → Arroser une plantule → Quand commencer l'engrais ? → Quand
+rempoter ? → Endurcir un plant → Quand sortir les plants ? → Quand arroser ? → Le test du doigt →
+Pincement → Fleur fécondée ou fleur perdue ? → Reconnaître un piment mûr → Comment récolter ? →
+Manipuler un piment très fort → Un premier piment facile → Cultiver avec un enfant → Tenir un
+journal de culture.
+
+**Comprendre ce que dit l'app** (niveau 1)
+Comment sont calculées les notes des variétés ? → Le piment n'est pas une note → Comment marche la
+recommandation ? → Ce que « très adaptée » veut dire → Survivre ou produire → Quel volume de pot ? →
+Saison courte → D'où viennent nos données ? → Unités et conversions → Crédits des images.
+
+**Faire ses graines** · **Superhots en sécurité** · **Cuisiner ses piments** · **Science et
+histoire** · **Devenir sélectionneur** (bouturage, hybridation) — composés à partir des domaines
+2.26, 2.22, 2.21, 2.27–2.30.
+
+### 3.2 Parcours contextuels (montrés selon les setups)
+
+| Parcours | `showWhen` | Pages, dans l'ordre |
+| --- | --- | --- |
+| **Étagère LED** | environment shelf, light led | Cultiver sur une étagère → Quelle puissance de LED ? → Distance entre lampe et plante → Durée d'éclairage → Conduire un piment sous étagère → Taille pour limiter la hauteur → Polliniser sous LED → Consommation électrique → Trop de lumière → Pas assez de lumière |
+| **Tente LED** | environment tent | Cultiver en tente → Choisir une tente → Ventilation et brassage → Extraction d'air → Humidité de l'air → VPD → Conduire un piment sous LED → Sécurité électrique et eau |
+| **Baie vitrée** | light window, pas de led | Cultiver derrière une baie vitrée → Orientation d'une fenêtre → Lumière derrière une vitre → Survivre ou produire → Démarrer des plants derrière une baie vitrée → Produire des fruits derrière une baie vitrée → Vibrer les fleurs → Hiverner un piment |
+| **Terreau** | medium pottingMix | Cultiver en terreau → Choisir son terreau → Arroser en terreau → Le test du poids du pot → Fertiliser en terreau → Quand rempoter ? → Réutiliser le terreau |
+| **Coco** | medium coco / cocoPerlite | Cultiver en coco → Coco et perlite → Préparer la coco → Fertiliser en coco → Plagron Cocos A+B → EC en coco → Arroser en coco → Mesurer le runoff → Accumulation de sels → Rincer la coco → Culture en coco par mèches → Réutiliser la coco |
+| **Living soil** | medium livingSoil / noTill | Qu'est-ce que le living soil ? → Nourrir le sol plutôt que la plante → Construire un living soil → Choisir le volume du bac → Arroser un living soil → Olla → Top-dressing → Compost → Vermicompost → Pourquoi pailler ? → Couverts végétaux → Réamender un living soil → No-till |
+| **Hydroponie** | medium hydro / dwc / kratky / sponge | Cultiver en hydroponie → Les systèmes hydroponiques → Solution nutritive → Préparer une solution nutritive → pH en hydroponie → EC en hydroponie → Température de la solution → Oxygénation → Changer une solution → Algues en hydroponie → Panne de pompe |
+| **Pleine terre, climat tempéré** | container ground, location outdoor | Cultiver en pleine terre → Contraintes du climat tempéré → Connaître son sol (bocal, boudin, trou d'eau) → Préparer le sol → Quand planter ? → Espacement des plants → Endurcir un plant → Protéger du vent → Pourquoi pailler ? → Arroser en pleine terre → Prolonger la saison → Récolter avant les premières gelées |
+| **Serre** | environment greenhouse / miniGreenhouse | Cultiver sous serre → Cultiver sous mini-serre → Aérer une serre → Serre non chauffée → Serre ouverte en été → Stress dû à la chaleur → Humidité et maladies → Prolonger la saison |
+| **Bac et pot dehors** | container raisedBed / trough / pot, location outdoor | Cultiver en bac potager → Cultiver en pot sur une terrasse → Le pot qui chauffe au soleil → Réserve d'eau, mèches et ollas → Goutte-à-goutte → Protéger du vent → Partir en vacances |
+| **Peu d'arrosage** | irrigation none / reliability low | Cultiver dans un emplacement très sec → Cultiver avec peu d'arrosage → Pourquoi pailler ? → Olla → Réserve d'eau, mèches et ollas → *(collection : variétés tolérantes à la sécheresse)* |
+| **Bonchi** | objectives bonchi / ornamental | Former un bonchi → Entretenir un bonchi → Topping → Défoliation → Hiverner un piment |
+| **Hivernage** | phase overwintering, ou octobre + plant actif dehors | Hiverner un piment → Préparer l'hivernage → Taille d'hivernage → Lumière et arrosage en hiver → Ravageurs d'hiver → Reprise au printemps |
+
+## 4. Collections (vues calculées sur les variétés)
+
+Chaque collection = requête sur les traits et scores de la [structure v2](variety-card-structure.md)
++ titre + intro rédigée. Les classements de `crops/chili.json` en font partie.
+
+| Collection | Requête (esquisse) |
+| --- | --- |
+| Piments pour petits pots | `scores.smallContainer ≥ 4`, tri `smallContainer` |
+| Piments pour étagère basse | `plant.heightCm.min ≤ 50` ou `traits.pruningTolerance = high`, tri hauteur |
+| Piments pour lumière limitée | `traits.lightNeed ∈ {low, medium}` |
+| Piments pour saison courte | `traits.shortSeason ≥ medium`, tri `earliness` |
+| Piments pour gros bacs | `plant.heightCm.max ≥ 100`, `scores.productivity ≥ 4` |
+| Piments pour bonchi | `traits.pruningTolerance = high`, `traits.perennial` |
+| Piments qui supportent la sécheresse | `traits.droughtTolerance ≥ medium` *(trait à ajouter)* |
+| Piments pour automne tardif | `traits.lateSeason ≥ medium` *(trait à ajouter)* |
+| Les plus précoces · les plus productifs · les plus faciles · les plus compacts · les plus grands · les plus résistants au froid · les plus décoratifs | tri sur l'axe ou le trait |
+| Doux et fruités · agrumes · tropicaux · sucrés · fumés · à manger frais | `taste.aromas.tags ∋ …` ; `taste.uses.tags ∋ fresh` |
+| Doux · modérés · forts · très forts · superhots | tranches de `chili.scovilleShu` |
+| Pour sauces · fermentation · pickles · séchage · poudre · flocons · huile | `taste.uses.tags ∋ …` |
+| Par espèce | `chili.species` |
+
+## 5. Câblage avec l'app
+
+| Depuis | Pages appelées |
+| --- | --- |
+| `checkHeight` | Taille pour limiter la hauteur · Pincement · Conduire un piment sous étagère |
+| `checkRootVolume` | Quel volume de pot ? · Pot minimum ou pot recommandé ? · Pot trop petit · Volume partagé |
+| `checkLight` | PPFD · Survivre ou produire · Pas assez de lumière · Trop de lumière · Distance entre lampe et plante |
+| `checkSeason` | Saison courte · Quand semer ? · Quand planter ? · Prolonger la saison · Premières gelées |
+| `checkTemperature` | Température minimale · Stress dû au froid · Stress dû à la chaleur |
+| `checkMedium` / `checkWater` | Cultiver en (coco, terreau…) · Cultiver avec peu d'arrosage |
+| `checkPruning` | Quand ne pas tailler ? · Taille et rendement |
+| Questionnaire de setup | Mesurer le PPFD avec son téléphone · Lire la fiche technique d'une lampe · Calculer le volume d'un pot · Tests du bocal / boudin / trou d'eau · Orientation d'une fenêtre · Dernières gelées |
+| Phase `germination` | Le germoir idéal · Quand retirer le dôme ? · Que faire juste après la levée ? |
+| Phase `seedling` | Première lumière · Éviter les plantules qui filent · Arroser une plantule · Quand commencer l'engrais ? |
+| Phase `vegetative` | Quand rempoter ? · Pincement · Lumière en croissance · Fertiliser en croissance |
+| Phase `acclimation` | Endurcir un plant · Acclimater au soleil · Acclimater au vent |
+| Phase `flowering` | Fleur fécondée ou fleur perdue ? · Vibrer les fleurs · Chute des fleurs |
+| Phase `fruiting` / `ripening` | Charge en fruits · Pourquoi un fruit tarde à mûrir · Reconnaître un piment mûr |
+| Phase `overwintering` | parcours Hivernage |
+| Plant doctor | domaines 2.23 et 2.24 : les nœuds `observe` sont les pages de symptômes, les nœuds `question` sont les pages « Carence ou … ? », les `diagnosis` pointent vers carences, maladies, ravageurs et leur lutte |
+| Fiche variété | `tips[].page` ; `chili.species` → page de l'espèce ; `taste.uses` → pages de cuisine ; « Le piment n'est pas une note » depuis le score de force |
+| Glossaire | balisage `[[terme]]` dans tout texte |
+
+## 6. Lots de rédaction
+
+| Lot | Contenu | Pages ≈ |
+| --- | --- | --- |
+| **1 — Ce que l'app appelle** | toutes les pages de la section 5 (moteur, questionnaire, phases), le glossaire de départ, le domaine « À propos » | 70 + 60 termes |
+| **2 — Commencer** | le parcours complet, avec les stades de développement illustrés | 30 |
+| **3 — Le doctor** | symptômes des feuilles et des fruits, différentiel, carences N-P-K-Ca-Mg-Fe, arrosage, six ravageurs courants et leur lutte, fonte des semis, pourriture racinaire | 45 |
+| **4 — Les setups du propriétaire** | parcours Étagère LED, Coco, Baie vitrée, Bac et pot dehors, Pleine terre climat tempéré, Peu d'arrosage — on écrit ce qu'on peut vérifier | 60 |
+| **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 300 |
+
+Total de l'inventaire : environ **480 pages** et **60 termes**. Le lot 1 conditionne le verdict
+expliqué et « ce qui manque pour affiner » ; il précède toute fiche variété au-delà de la première.
+
+## 7. Ce qui change dans le contenu à cause de ce plan
+
+- `content/pages/` à plat, `content/paths/`, `content/collections/` (spec §4.3, à réécrire).
+- Traits à ajouter au schéma de variété : `droughtTolerance`, `lateSeason`, `diseaseResistance` ;
+  relation `lineage` entre fiches.
+- Champs de page : `level`, `crops`, `tags`, `aliases`, `related`, `prerequisites`, `access`.
+- Types de bloc supplémentaires probables : `glossaryTerm`, `stageStrip` (stades en images),
+  `productDosage` (déjà prévu), `testProtocol` (bocal, boudin, trou d'eau).
+
+## Annexe A — Backlog des fiches variétés
+
+Corrigé d'après le plan du propriétaire ; l'espèce définitive est établie par le prompt de
+recherche, pas ici. Les lignées (`lineage`) sont regroupées.
+
+**Capsicum annuum** : Bangalore Whippet's Tail · Basket of Fire · Bulgarian Carrot · Canoncito New
+Mexico · Cayenne · Cayennetta F1 · Cherry Bomb · Demon Red · Espelette (Gorria) · Guindilla
+Amarilla · Hot Portugal · Hungarian Hot Wax · Inferno F1 · Jalapeño · Koral (Orange, Red) · Padrón ·
+Pequin · Pot-a-Peño F1 · Prairie Fire · QuickFire F1 ✎ · Serrano · Siberian Indoor Pepper · Super
+Chili F1 · Thai Hot · Thai Hot Compact · Omnicolor · Psychedelic Black Pearl · Westlandia ·
+Citron (à vérifier) · San Felipe (à vérifier).
+
+**Capsicum baccatum** : Aji Cristal · Aji Delight · Aji Fantasy (Stripey, Yellow, Red, Orange,
+White) · Aji Finlandia · Aji Golden · Aji Lemon Horn · Aji Mango · Aji Minas Gerais · Aji Norteño ·
+Aji Pineapple · Aji Rico F1 · Aji Russian Yellow · Blondie · Champion · Inca Red Drop · Jamy ·
+Starfish (Red, Yellow) · Sugar Rush (Amarillo, Cream, Stripey) · Trepadeira Werner · Jamaican Bell ·
+Malawi Peppadew · Peron (à vérifier) · Apricot Apple (à vérifier).
+
+**Capsicum chinense** : Aji Charapita ✎ · Aji Dulce Amarillo · Aji Habanero · Aji Jobito · Aji
+Margariteño · Aji Mochero · Bahamian Goat · Bico Roxa · Biquinho (Red, Yellow) · Bhut Jolokia ·
+Carolina Reaper ✎ · Chupetinho White · Cumari do Pará · Datil · Fatalii · Habanero Mellow · Naga
+Morich · Scotch Bonnet · Trinidad Perfume · Rocotillo (à vérifier).
+
+**Capsicum frutescens** : Jindungo · Limon Chile · Short Yellow Tabasco · Sili-a-top.
+
+**Capsicum pubescens** : Rocoto (Canario, de Seda, Mini Red, Montúfar, Orange CAP 867, Turbo Pube).
+
+Retiré : « Habanero Mix » (mélange de graines, pas une variété).
