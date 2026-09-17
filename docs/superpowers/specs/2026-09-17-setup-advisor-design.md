@@ -68,8 +68,10 @@ qui permet de le comparer et de le recommander :
 }
 ```
 
-Le profil est rempli par le rédacteur (source : retours d'expérience, sites du
-[catalogue](../../content/sources-catalogue.md)) ; les valeurs sont des niveaux, pas des mesures.
+Le profil est rempli par le rédacteur (sources : les [setups observés chez les passionnés](../../content/setups-from-the-field.md),
+les retours d'expérience du propriétaire, le [catalogue de sources](../../content/sources-catalogue.md)) ;
+les valeurs sont des niveaux, pas des mesures. Chaque archétype cite au moins un setup réel qui
+le fait marcher.
 
 ## 4. Le moteur (`domain/advise/`)
 

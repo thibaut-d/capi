@@ -65,6 +65,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Copier une technique d'un autre substrat : les pièges ◇ · 2 · ★
 - Retour d'expérience : de la tente dans le dressing au bac sol vivant ◇ · 1 · 🌶
 - Retour d'expérience : quatre piments sur l'étagère du salon ◇ · 1 · 🌶
+- Chez les passionnés : comment ils cultivent (Pepper Geek, ChilliChump, Fatalii, BuildASoil, Dowding, le Potager du Paresseux…) ◇ · 1 · ★
 - Photographier ses plantes ◆ · 1 · ★
 - Déguster et noter un piment ◆ · 1 · 🌶
 
@@ -947,7 +948,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | **4 — Les setups du propriétaire** | parcours Étagère LED, Coco, Baie vitrée, Bac et pot dehors, Pleine terre climat tempéré, Peu d'arrosage — on écrit ce qu'on peut vérifier | 60 |
 | **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 450 |
 
-Total de l'inventaire : **695 pages** et **60 termes**. Le lot 1 conditionne le verdict
+Total de l'inventaire : **696 pages** et **60 termes**. Le lot 1 conditionne le verdict
 expliqué et « ce qui manque pour affiner » ; il précède toute fiche variété au-delà de la première.
 
 ## 7. Outils de l'app (pas des pages)
