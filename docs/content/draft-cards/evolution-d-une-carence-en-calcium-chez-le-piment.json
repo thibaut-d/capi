@@ -1,0 +1,107 @@
+{
+  "source_file": "A4 Évolution d’une carence en calcium chez le piment.png",
+  "format": "A4",
+  "title": "Évolution d'une carence en calcium (Ca)",
+  "subtitle": "Chez le piment, ça commence en haut de la plante !",
+  "charter": "autre",
+  "family": "diagnostic",
+  "plan_page_guess": "Carence en calcium",
+  "summary": "Cinq étapes photo d'une plante de piment de saine à carencée en calcium, du sommet déformé jusqu'à la nécrose apicale du fruit, avec zoom sur chaque étape, un résumé et les gestes à faire.",
+  "sections": [
+    {
+      "heading": "Les 5 étapes",
+      "block_type": "stageTable",
+      "items": [
+        { "icon": "photo", "keyword": "1. Début", "value": "Plante presque normale, sommet un peu fragile" },
+        { "icon": "photo", "keyword": "2. Étape 1", "value": "Jeunes feuilles un peu tordues, plus petites" },
+        { "icon": "photo", "keyword": "3. Étape 2", "value": "Feuilles très déformées, recroquevillées, croissance ralentie" },
+        { "icon": "photo", "keyword": "4. Étape 3", "value": "Sommet très touché, début de nécrose sur fruit" },
+        { "icon": "photo", "keyword": "5. Étape 4", "value": "Carence sévère, fruit avec nécrose apicale noire" }
+      ],
+      "notes": "chaque étape = photo de plante entière + médaillon ZOOM sur le sommet ou le fruit, avec une légende de 1-2 lignes"
+    },
+    {
+      "heading": "Où ça commence ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "flèche", "keyword": "Jeunes feuilles / haut de la plante", "value": "" }
+      ],
+      "notes": "photo de plante avec flèche pointant le sommet"
+    },
+    {
+      "heading": "Ça évolue comment ?",
+      "block_type": "progression",
+      "items": [
+        { "icon": "feuille", "keyword": "Haut normal", "value": "" },
+        { "icon": "feuille", "keyword": "Haut un peu tordu", "value": "" },
+        { "icon": "feuille", "keyword": "Haut très tordu", "value": "" },
+        { "icon": "fruit", "keyword": "Fruit touché", "value": "" }
+      ],
+      "notes": "4 photos en ligne reliées par des flèches"
+    },
+    {
+      "heading": "Signe clé",
+      "block_type": "important",
+      "items": [
+        { "icon": "ampoule", "keyword": "Haut déformé = penser au calcium (Ca) !", "value": "" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Que faire ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "arrosoir", "keyword": "Arroser régulier", "value": "" },
+        { "icon": "pH", "keyword": "Vérifier le pH", "value": "" },
+        { "icon": "flacon", "keyword": "Apport Ca / CalMag", "value": "" },
+        { "icon": "loupe", "keyword": "Observer les nouvelles feuilles", "value": "" }
+      ],
+      "notes": "4 pictos en ligne"
+    },
+    {
+      "heading": "Récapitulatif : de la santé à la carence",
+      "block_type": "progression",
+      "items": [
+        { "icon": "photo", "keyword": "Haut sain", "value": "" },
+        { "icon": "photo", "keyword": "Haut un peu tordu", "value": "" },
+        { "icon": "photo", "keyword": "Haut très tordu", "value": "" },
+        { "icon": "photo", "keyword": "Fruit noir au bout", "value": "" }
+      ],
+      "notes": "4 photos avec étiquette de couleur sous chacune, reliées par des flèches"
+    },
+    {
+      "heading": "Conclusion",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "feuille", "keyword": "La carence en calcium commence en HAUT.", "value": "" }
+      ],
+      "notes": "bandeau jaune final"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment en pot, 5 stades de la carence en calcium", "style": "photo réaliste", "placement": "bande du haut, une photo par étape" },
+    { "subject": "zoom sur le sommet de la plante ou sur le fruit à chaque étape", "style": "photo réaliste en médaillon rond", "placement": "sous chaque photo de plante" },
+    { "subject": "fruit de piment avec nécrose apicale noire", "style": "photo réaliste", "placement": "étape 5 et récapitulatif" }
+  ],
+  "text_density": {
+    "word_count_estimate": 160,
+    "longest_text_block_words": 14,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "La carence en calcium commence en haut de la plante",
+    "Elle se voit d'abord sur les jeunes feuilles déformées",
+    "Elle finit par une nécrose noire au bout du fruit",
+    "Arroser régulièrement et vérifier le pH pour prévenir"
+  ],
+  "keep": [
+    "la progression en 5 étapes avec photo + zoom, très lisible même sans texte",
+    "le bandeau 'signe clé' qui résume tout en une phrase",
+    "le récapitulatif en 4 photos qui referme la fiche"
+  ],
+  "avoid": [
+    "la répétition de la même information trois fois (étapes, évolution, récapitulatif) : à fusionner en une seule frise pour une page mobile"
+  ],
+  "issues": [],
+  "language": "fr"
+}

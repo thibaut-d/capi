@@ -1,0 +1,100 @@
+{
+  "source_file": "A4 Évolution du sous-arrosage des piments.png",
+  "format": "A4",
+  "title": "Piment : évolution d'un sous-arrosage",
+  "subtitle": "Pas assez d'eau = la plante se vide peu à peu",
+  "charter": "enfant-cadres",
+  "family": "eau",
+  "plan_page_guess": "Pas assez d'eau",
+  "summary": "Cinq étapes photo par photo d'un sous-arrosage : terre qui sèche, feuilles molles puis pendantes, bords secs et fleurs qui tombent jusqu'à la plante fatiguée ; distingue soif et asphyxie, et donne la marche à suivre pour arroser.",
+  "sections": [
+    {
+      "heading": "Début à Étape 4",
+      "block_type": "progression",
+      "items": [
+        { "icon": "pot", "keyword": "Début", "value": "Terre qui sèche un peu" },
+        { "icon": "pot", "keyword": "Étape 1", "value": "Terre sèche en surface, feuilles un peu molles" },
+        { "icon": "pot", "keyword": "Étape 2", "value": "Ça pend, feuilles qui se replient" },
+        { "icon": "pot", "keyword": "Étape 3", "value": "Bords secs, fleurs qui tombent" },
+        { "icon": "pot", "keyword": "Étape 4", "value": "Plante fatiguée, feuilles sèches et abîmées" }
+      ],
+      "notes": "cinq colonnes couleur (vert à rouge), photo du plant, gros plan rond de feuille ; callout « Une plante en bonne santé a besoin d'eau pour vivre ! »"
+    },
+    {
+      "heading": "Où ça commence ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "flèche", "keyword": "On le voit sur toute la plante", "value": "" },
+        { "icon": "feuille", "keyword": "Feuilles qui pendent", "value": "" },
+        { "icon": "sol", "keyword": "Terre sèche", "value": "" }
+      ],
+      "notes": "photo du plant et gros plan de terre sèche"
+    },
+    {
+      "heading": "Ça évolue comment ?",
+      "block_type": "scale",
+      "items": [
+        { "icon": "sol", "keyword": "Terre sèche", "value": "" },
+        { "icon": "feuille", "keyword": "Feuilles molles", "value": "" },
+        { "icon": "feuille", "keyword": "Feuilles pendantes", "value": "" },
+        { "icon": "feuille", "keyword": "Bords secs", "value": "" },
+        { "icon": "feuille", "keyword": "Feuille abîmée", "value": "" }
+      ],
+      "notes": "cinq photos reliées par des flèches violettes"
+    },
+    {
+      "heading": "Signe clé",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "croix", "keyword": "Pas ça !", "value": "Terre mouillée = trop d'eau (asphyxie)" },
+        { "icon": "coche", "keyword": "Oui, ça !", "value": "Plante molle + terre sèche = soif" }
+      ],
+      "notes": "deux photos côte à côte avec smiley triste/content"
+    },
+    {
+      "heading": "Que faire ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "arrosoir", "keyword": "Arroser", "value": "" },
+        { "icon": "pot", "keyword": "Bien mouiller", "value": "Laisser l'eau sortir par le bas" },
+        { "icon": "oeil", "keyword": "Observer", "value": "La plante se redresse en quelques heures ou le lendemain" },
+        { "icon": "calendrier", "keyword": "Vérifier demain", "value": "Si besoin, ré-arroser" },
+        { "icon": "paillage", "keyword": "Astuce", "value": "Un peu de paillage garde la terre humide plus longtemps" }
+      ],
+      "notes": "liste numérotée 1 à 4 avec picto"
+    },
+    {
+      "heading": "Message final",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "sol", "keyword": "Regarde la terre ET les feuilles.", "value": "" }
+      ],
+      "notes": "bandeau jaune, texte annexe « Des piments heureux, des récoltes savoureuses ! » et « De l'eau aujourd'hui, des piments demain ! »"
+    }
+  ],
+  "images": [
+    { "subject": "cinq plants de piment en pot terre cuite, feuillage qui pend et se dessèche", "style": "photo réaliste", "placement": "frise du haut" },
+    { "subject": "cinq feuilles en gros plan rond, une par étape", "style": "photo réaliste", "placement": "sous chaque plant" },
+    { "subject": "gros plan de terre sèche craquelée", "style": "photo réaliste", "placement": "encart « Où ça commence »" }
+  ],
+  "text_density": {
+    "word_count_estimate": 160,
+    "longest_text_block_words": 11,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Le sous-arrosage vide la plante progressivement : terre sèche puis feuilles molles et pendantes",
+    "Terre sèche + plante molle = soif, à distinguer de la terre mouillée (asphyxie)",
+    "Arroser abondamment jusqu'à ce que l'eau sorte par le bas du pot",
+    "Le paillage aide à garder la terre humide plus longtemps"
+  ],
+  "keep": [
+    "la progression en 5 étapes avec photo de plant + gros plan de feuille",
+    "l'opposition Pas ça / Oui ça qui clarifie soif vs excès d'eau"
+  ],
+  "avoid": [
+    "les sous-textes descriptifs sous chaque étape de « Que faire », plus longs que sur les autres fiches"
+  ],
+  "issues": [],
+  "language": "fr"
+}

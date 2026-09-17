@@ -1,0 +1,89 @@
+{
+  "source_file": "Carte mondiale des grandes familles de piments.png",
+  "format": "paysage",
+  "title": "Carte du monde des grandes familles de piments",
+  "subtitle": "5 grandes espèces domestiquées, leurs zones d'origine et leurs spécificités",
+  "charter": "autre",
+  "family": "botanique",
+  "plan_page_guess": "Le monde des Capsicum",
+  "summary": "Version enrichie de la carte des 5 espèces de Capsicum : une rangée de fiches détaillées par espèce (exemples de variétés, niveau de force, 3 traits), la carte du monde avec pins, et un encart 'repères utiles' en une ligne par espèce.",
+  "sections": [
+    {
+      "heading": "Titre",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "piment", "keyword": "Carte du monde des grandes familles de piments", "value": "" },
+        { "icon": "feuille", "keyword": "5 grandes espèces domestiquées, leurs zones d'origine et leurs spécificités", "value": "" }
+      ],
+      "notes": "bandeau parchemin en haut, deux pancartes dans les coins ('Cultures d'hier, saveurs d'aujourd'hui !' / 'Des piments du monde entier... une même histoire : l'Amérique !')"
+    },
+    {
+      "heading": "Fiches par espèce",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "piment vert", "keyword": "Capsicum annuum", "value": "jalapeño, serrano, poblano, paprika — famille la plus cultivée, très grande diversité, de doux à très fort" },
+        { "icon": "piment orange", "keyword": "Capsicum chinense", "value": "habanero, Carolina Reaper, ají charapita — très aromatique, souvent très piquant, fruits souvent lanternes" },
+        { "icon": "piment rouge", "keyword": "Capsicum frutescens", "value": "tabasco, malagueta, piri-piri — petits fruits dressés, chaleur vive, bonne production" },
+        { "icon": "piment rose", "keyword": "Capsicum baccatum", "value": "ají amarillo, Aji Fantasy, Starfish — goût fruité et citronné, plantes vigoureuses, très populaire dans les Andes" },
+        { "icon": "piment violet", "keyword": "Capsicum pubescens", "value": "rocoto, locoto — aime la fraîcheur, graines noires, fleurs violettes" }
+      ],
+      "notes": "5 cartouches en haut de page, chacun avec 3 fruits illustrés, une échelle de piquant en pictos, et 3 puces courtes"
+    },
+    {
+      "heading": "Carte des zones d'origine",
+      "block_type": "map",
+      "items": [
+        { "icon": "piment vert", "keyword": "Capsicum annuum", "value": "Mexique et Amérique centrale" },
+        { "icon": "piment rouge", "keyword": "Capsicum frutescens", "value": "Amérique tropicale" },
+        { "icon": "piment orange", "keyword": "Capsicum chinense", "value": "Amazonie nord / Caraïbes" },
+        { "icon": "piment violet", "keyword": "Capsicum pubescens", "value": "Andes d'altitude" },
+        { "icon": "piment rose", "keyword": "Capsicum baccatum", "value": "Andes centrales" }
+      ],
+      "notes": "carte du monde entière avec pins colorés reliés aux étiquettes, légende 'zones d'origine' avec 5 puces de couleur en bas"
+    },
+    {
+      "heading": "Repères utiles",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "piment vert", "keyword": "Annuum", "value": "la famille la plus répandue" },
+        { "icon": "piment orange", "keyword": "Chinense", "value": "souvent les plus explosifs" },
+        { "icon": "piment rouge", "keyword": "Baccatum", "value": "souvent fruités" },
+        { "icon": "piment violet", "keyword": "Pubescens", "value": "les piments des montagnes" }
+      ],
+      "notes": "encart vertical à droite de la carte, une ligne par espèce"
+    },
+    {
+      "heading": "Conclusion",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "piment", "keyword": "Toutes les grandes familles de piments cultivés viennent d'Amérique, puis se sont diffusées dans le monde.", "value": "" }
+      ],
+      "notes": "phrase soulignée en bas de page"
+    }
+  ],
+  "images": [
+    { "subject": "carte du monde entière avec pins colorés par espèce", "style": "illustration", "placement": "centre de la page" },
+    { "subject": "3 fruits illustrés par espèce dans chaque cartouche du haut", "style": "illustration réaliste-cartoon", "placement": "bande du haut, 5 cartouches" }
+  ],
+  "text_density": {
+    "word_count_estimate": 220,
+    "longest_text_block_words": 9,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "5 espèces de Capsicum cultivées, toutes originaires des Amériques",
+    "Chaque espèce a des exemples de variétés connues et un niveau de force typique",
+    "La carte et le résumé 'repères utiles' redisent la même information sous deux formes"
+  ],
+  "keep": [
+    "les cartouches par espèce avec exemples de variétés connues, très concret",
+    "l'échelle de piquant en pictos par espèce",
+    "la carte avec pins colorés reliés aux zones d'origine"
+  ],
+  "avoid": [
+    "cinq blocs qui redisent presque la même chose (cartouches du haut, carte, repères utiles à droite) : à fusionner en une seule vue pour tenir sur une carte mobile",
+    "trop d'informations pour une seule page (5 espèces × exemples × traits × carte) : à répartir en une page par espèce"
+  ],
+  "issues": [],
+  "language": "fr"
+}

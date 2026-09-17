@@ -1,0 +1,98 @@
+{
+  "source_file": "A4 Évolution d’une carence en magnésium du piment.png",
+  "format": "A4",
+  "title": "Piment : évolution d'une carence en magnésium (Mg)",
+  "subtitle": "Ça commence en BAS et entre les nervures !",
+  "charter": "autre",
+  "family": "diagnostic",
+  "plan_page_guess": "Carence en magnésium",
+  "summary": "Cinq étapes photo d'une plante de piment de saine à carencée en magnésium, avec chlorose entre les nervures des vieilles feuilles du bas s'aggravant jusqu'à la nécrose, plus un résumé et les gestes à faire.",
+  "sections": [
+    {
+      "heading": "Les 5 étapes",
+      "block_type": "stageTable",
+      "items": [
+        { "icon": "photo", "keyword": "1. Début", "value": "Premiers signes sur les vieilles feuilles du bas" },
+        { "icon": "photo", "keyword": "2. Étape 1", "value": "Jaunissement plus clair entre les nervures, feuilles du bas" },
+        { "icon": "photo", "keyword": "3. Étape 2", "value": "Chlorose nette sur plusieurs vieilles feuilles, plante ralentit" },
+        { "icon": "photo", "keyword": "4. Étape 3", "value": "Apparition de taches brunes sur les feuilles atteintes" },
+        { "icon": "photo", "keyword": "5. Étape 4", "value": "Carence sévère, vieilles feuilles jaunes puis brunies, prêtes à tomber" }
+      ],
+      "notes": "chaque étape = photo de plante entière en pot + gros plan d'une feuille avec légende de 1-2 lignes"
+    },
+    {
+      "heading": "Où ça commence ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "flèche", "keyword": "Vieilles feuilles / bas", "value": "" },
+        { "icon": "info", "keyword": "Les jeunes feuilles du haut restent d'abord peu touchées", "value": "" }
+      ],
+      "notes": "photo de plante avec deux flèches pointant vers le bas"
+    },
+    {
+      "heading": "Ça évolue comment ?",
+      "block_type": "progression",
+      "items": [
+        { "icon": "feuille", "keyword": "Vert", "value": "" },
+        { "icon": "feuille", "keyword": "Jaune entre nervures", "value": "" },
+        { "icon": "feuille", "keyword": "Taches brunes", "value": "" },
+        { "icon": "feuille", "keyword": "Feuille abîmée", "value": "" }
+      ],
+      "notes": "4 feuilles en ligne reliées par des flèches, bandeau 'du léger au sévère'"
+    },
+    {
+      "heading": "Signe clé",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "feuille", "keyword": "Feuille saine", "value": "" },
+        { "icon": "feuille", "keyword": "Carence Mg (vieille feuille)", "value": "" }
+      ],
+      "notes": "deux feuilles côte à côte + bandeau 'Bas jaune entre nervures = penser au Mg'"
+    },
+    {
+      "heading": "Que faire ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "sac", "keyword": "Nourrir", "value": "Engrais complet adapté" },
+        { "icon": "Mg", "keyword": "Apport Mg", "value": "Sulfate de magnésium (sel d'Epsom) ou engrais riche en Mg" },
+        { "icon": "pH", "keyword": "Vérifier pH", "value": "Idéal 6,0-6,5" },
+        { "icon": "feuille", "keyword": "Observer les nouvelles feuilles", "value": "Elles doivent rester vertes et en bonne santé" }
+      ],
+      "notes": "liste verticale avec picto à gauche"
+    },
+    {
+      "heading": "Conclusion",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "loupe", "keyword": "Regarde d'abord le bas de la plante.", "value": "" }
+      ],
+      "notes": "bandeau jaune final, avec post-it 'Des feuilles saines pour de beaux piments !' et 'Des piments en forme plus longtemps !'"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment en pot, 5 stades de la carence en magnésium", "style": "photo réaliste", "placement": "bande du haut, une photo par étape" },
+    { "subject": "gros plan d'une feuille de piment à chaque étape (chlorose entre nervures)", "style": "photo réaliste", "placement": "sous chaque photo de plante" }
+  ],
+  "text_density": {
+    "word_count_estimate": 190,
+    "longest_text_block_words": 15,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "La carence en magnésium commence en bas de la plante",
+    "Elle se voit entre les nervures des vieilles feuilles",
+    "Elle finit par des taches brunes puis la chute des feuilles",
+    "Sulfate de magnésium et pH correct pour corriger"
+  ],
+  "keep": [
+    "la progression en 5 étapes photo + gros plan de feuille",
+    "le comparatif feuille saine / feuille carencée côte à côte",
+    "le bandeau 'signe clé' qui résume en une phrase"
+  ],
+  "avoid": [
+    "les deux post-it décoratifs en coin qui n'apportent rien au diagnostic",
+    "la répétition de la même progression en deux blocs différents (étapes et évolution)"
+  ],
+  "issues": [],
+  "language": "fr"
+}

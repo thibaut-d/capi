@@ -1,0 +1,105 @@
+{
+  "source_file": "A4 Évolution d’une carence en phosphore chez le piment.png",
+  "format": "A4",
+  "title": "Piment : évolution d'une carence en phosphore (P)",
+  "subtitle": "Ça commence en BAS et les feuilles deviennent foncées puis violettes !",
+  "charter": "autre",
+  "family": "diagnostic",
+  "plan_page_guess": "Carence en phosphore",
+  "summary": "Cinq étapes photo d'une plante de piment de saine à carencée en phosphore : feuilles du bas de plus en plus foncées puis violettes, croissance ralentie, peu de fleurs et de fruits ; résumé et gestes à faire.",
+  "sections": [
+    {
+      "heading": "Les 5 étapes",
+      "block_type": "stageTable",
+      "items": [
+        { "icon": "photo", "keyword": "Début", "value": "Plante presque normale mais un peu lente" },
+        { "icon": "photo", "keyword": "Étape 1", "value": "Croissance lente, vieilles feuilles du bas plus foncées" },
+        { "icon": "photo", "keyword": "Étape 2", "value": "Feuilles du bas teinte violette, entre-nœuds courts" },
+        { "icon": "photo", "keyword": "Étape 3", "value": "Symptômes plus forts, plante plus petite, peu de fleurs" },
+        { "icon": "photo", "keyword": "Étape 4", "value": "Plante affaiblie, très peu de fleurs, peu de fruits" }
+      ],
+      "notes": "5 colonnes avec flèches entre elles, chaque colonne = photo de plante en pot + gros plan de feuille et légende courte"
+    },
+    {
+      "heading": "Où ça commence ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "flèche", "keyword": "Vieilles feuilles / bas", "value": "" }
+      ],
+      "notes": "photo de plante avec flèche"
+    },
+    {
+      "heading": "Ça évolue comment ?",
+      "block_type": "progression",
+      "items": [
+        { "icon": "feuille", "keyword": "Bas foncé", "value": "" },
+        { "icon": "feuille", "keyword": "Bas violet", "value": "" },
+        { "icon": "photo", "keyword": "Plante ralentie", "value": "" }
+      ],
+      "notes": "3 images reliées par des flèches"
+    },
+    {
+      "heading": "Signe clé",
+      "block_type": "important",
+      "items": [
+        { "icon": "ampoule", "keyword": "Bas foncé + violet = penser au phosphore", "value": "" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Que faire ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "arrosoir", "keyword": "Nourrir", "value": "" },
+        { "icon": "thermomètre", "keyword": "Vérifier le froid / pH", "value": "" },
+        { "icon": "loupe", "keyword": "Observer", "value": "" }
+      ],
+      "notes": "3 pictos en ligne"
+    },
+    {
+      "heading": "Évolution des feuilles (résumé)",
+      "block_type": "progression",
+      "items": [
+        { "icon": "feuille", "keyword": "Saine", "value": "" },
+        { "icon": "feuille", "keyword": "Bas foncé", "value": "" },
+        { "icon": "feuille", "keyword": "Violet", "value": "" },
+        { "icon": "feuille", "keyword": "Plante affaiblie", "value": "" }
+      ],
+      "notes": "4 feuilles en ligne avec flèches"
+    },
+    {
+      "heading": "Conclusion",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "piment", "keyword": "Regarde d'abord le bas de la plante.", "value": "" }
+      ],
+      "notes": "bandeau final avec mascotte piment souriante"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment en pot terre cuite, 5 stades de la carence en phosphore", "style": "photo réaliste", "placement": "bande du haut, une photo par étape" },
+    { "subject": "gros plan d'une feuille de piment à chaque étape (du vert au violet foncé)", "style": "photo réaliste", "placement": "sous chaque photo de plante" }
+  ],
+  "text_density": {
+    "word_count_estimate": 170,
+    "longest_text_block_words": 12,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "La carence en phosphore commence en bas de la plante",
+    "Les feuilles du bas foncent puis virent au violet",
+    "La plante ralentit et fait moins de fleurs et de fruits",
+    "Vérifier la température et le pH pour corriger"
+  ],
+  "keep": [
+    "la frise en 5 étapes avec code couleur du vert au rouge",
+    "le résumé final en 4 feuilles qui referme la fiche",
+    "le bandeau 'signe clé' en une phrase mémorisable"
+  ],
+  "avoid": [
+    "la triple répétition de la même progression (étapes, évolution, résumé des feuilles)",
+    "le picto 'vérifier le froid / pH' qui mélange deux causes différentes en une seule icône"
+  ],
+  "issues": [],
+  "language": "fr"
+}

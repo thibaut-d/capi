@@ -1,0 +1,110 @@
+{
+  "source_file": "Mobile Carence en soufre chez les piments.png",
+  "format": "Mobile",
+  "title": "Carence en soufre S",
+  "subtitle": "Les jeunes feuilles jaunissent.",
+  "charter": "creme-pinceau",
+  "family": "diagnostic",
+  "plan_page_guess": "Carence en soufre",
+  "summary": "Fiche sur la carence en soufre, carence jugée rare : reconnaissance sur les jeunes feuilles, évolution en 4 stades, confusion avec l'azote (mêmes symptômes mais étage opposé), checklist et corrections par mode de culture.",
+  "sections": [
+    {
+      "heading": "Comment la reconnaître ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "pousse", "keyword": "Jeunes feuilles", "value": "Touchées en premier" },
+        { "icon": "feuille", "keyword": "Jaune uniforme", "value": "Pas de nervures vertes" },
+        { "icon": "graphique", "keyword": "Croissance", "value": "Ralentie" }
+      ],
+      "notes": "trois pictos ronds en tête de rangée"
+    },
+    {
+      "heading": "Évolution de la carence",
+      "block_type": "progression",
+      "items": [
+        { "icon": "1-vert", "keyword": "Début", "value": "Sommet plus pâle" },
+        { "icon": "2-jaune", "keyword": "Nette", "value": "Jeunes feuilles jaunes" },
+        { "icon": "3-orange", "keyword": "Forte", "value": "Plusieurs feuilles pâles" },
+        { "icon": "4-rouge", "keyword": "Sévère", "value": "Plante chétive" }
+      ],
+      "notes": "4 lignes empilées, pastille numérotée + photo de plant + libellé, pas de photo dans cette version (juste le plant en tête de fiche)"
+    },
+    {
+      "heading": "À ne pas confondre",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "pousse", "keyword": "Soufre (S)", "value": "Jeunes feuilles" },
+        { "icon": "jaune", "keyword": "Soufre (S)", "value": "Jaune uniforme" },
+        { "icon": "feuille", "keyword": "Azote (N)", "value": "Vieilles feuilles" },
+        { "icon": "jaune", "keyword": "Azote (N)", "value": "Jaune uniforme" }
+      ],
+      "notes": "bandeau jaune sous les deux colonnes : 'Même jaune, pas le même étage !'"
+    },
+    {
+      "heading": "Avant d'ajouter du soufre",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "racine", "keyword": "Racines saines ?", "value": "coché" },
+        { "icon": "flacon", "keyword": "pH adapté ?", "value": "coché" },
+        { "icon": "jauge", "keyword": "Nutrition complète ?", "value": "coché" },
+        { "icon": "loupe", "keyword": "S vraiment manquant ?", "value": "coché" }
+      ],
+      "notes": "encart rose à droite de la checklist : 'Carence en S assez rare'"
+    },
+    {
+      "heading": "Comment corriger ?",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "goutte", "keyword": "Coco / hydro", "value": "Solution complète" },
+        { "icon": "goutte", "keyword": "Coco / hydro", "value": "Contrôler pH + EC" },
+        { "icon": "goutte", "keyword": "Coco / hydro", "value": "Vérifier la composition" },
+        { "icon": "pot", "keyword": "Terre", "value": "Vérifier le sol / pH" },
+        { "icon": "pot", "keyword": "Terre", "value": "Apport de S si confirmé" },
+        { "icon": "pot", "keyword": "Terre", "value": "Correction progressive" },
+        { "icon": "ver", "keyword": "Living soil", "value": "Matière organique" },
+        { "icon": "ver", "keyword": "Living soil", "value": "Activité biologique" },
+        { "icon": "ver", "keyword": "Living soil", "value": "S disponible" }
+      ],
+      "notes": "trois lignes, une par mode de culture, coches vertes en ligne plutôt qu'en colonnes empilées"
+    },
+    {
+      "heading": "Ça va mieux si...",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Sommet plus vert", "value": "" },
+        { "icon": "coche", "keyword": "Le jaunissement s'arrête", "value": "" },
+        { "icon": "coche", "keyword": "Croissance normale", "value": "" }
+      ],
+      "notes": "photo de jeune plant à gauche ; bandeau jaune 'Regarde les jeunes feuilles !' ; note finale 'Les anciennes feuilles peuvent rester marquées.'"
+    }
+  ],
+  "images": [
+    { "subject": "sommet de plant de piment aux jeunes feuilles jaune pâle uniforme", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "quatre plants illustrant les 4 stades de la carence", "style": "photo réaliste", "placement": "section évolution" },
+    { "subject": "jeune plant vert sain", "style": "photo réaliste", "placement": "dernière section" }
+  ],
+  "text_density": {
+    "word_count_estimate": 150,
+    "longest_text_block_words": 7,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "La carence en S touche d'abord les jeunes feuilles",
+    "Jaune uniforme, sans nervures vertes",
+    "Carence considérée comme rare : vérifier avant d'intervenir",
+    "Ne pas confondre avec l'azote (même jaune, étage différent)",
+    "Correction différente selon coco/hydro, terre ou living soil",
+    "Les anciennes feuilles marquées ne redeviennent pas normales"
+  ],
+  "keep": [
+    "le rappel explicite que la carence est rare, qui évite une surcorrection",
+    "le comparatif S vs N avec le même jaune mais un étage opposé",
+    "la checklist icône + question + coche, identique à la carte potassium (cohérence de gabarit)"
+  ],
+  "avoid": [
+    "le tableau de correction à trois colonnes, dense pour une largeur mobile",
+    "l'empilement de 6 sections à bandeau rouge peint, répétitif"
+  ],
+  "issues": [],
+  "language": "fr"
+}
