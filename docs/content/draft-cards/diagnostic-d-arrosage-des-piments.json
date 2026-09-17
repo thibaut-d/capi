@@ -1,0 +1,92 @@
+{
+  "source_file": "A4 Diagnostic d'arrosage des piments.png",
+  "format": "A4",
+  "title": "Piment : sous-arrosage / sur-arrosage",
+  "subtitle": "Les 2 peuvent faire tomber les feuilles !",
+  "charter": "enfant-cadres",
+  "family": "diagnostic",
+  "plan_page_guess": "Reconnaître un stress hydrique",
+  "summary": "Fiche à deux colonnes comparant les signes du sous-arrosage (feuilles molles, terre sèche et craquelée, pot léger, bords secs) et du sur-arrosage (feuilles molles, terre mouillée, feuilles jaunes, racines en danger) chez le piment en pot, avec la conduite à tenir pour chaque cas et un test du doigt en signe clé final.",
+  "sections": [
+    {
+      "heading": "Piment : sous-arrosage / sur-arrosage",
+      "block_type": "hero",
+      "items": [
+        { "icon": "info", "keyword": "Les 2 peuvent faire tomber les feuilles !", "value": "" }
+      ],
+      "notes": "titre bicolore (orange/bleu) avec goutte d'eau à moitié pleine et goutte pleine en icônes"
+    },
+    {
+      "heading": "Sous-arrosage",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "feuille-molle", "keyword": "Feuilles molles", "value": "" },
+        { "icon": "terre-craquelee", "keyword": "Terre sèche", "value": "" },
+        { "icon": "pot", "keyword": "Pot léger", "value": "" },
+        { "icon": "feuille-brulee", "keyword": "Bords secs", "value": "" }
+      ],
+      "notes": "colonne orange, photo d'un plant flétri en pot avec quatre gros plans reliés par des flèches"
+    },
+    {
+      "heading": "Sur-arrosage",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "feuille-molle", "keyword": "Feuilles molles", "value": "" },
+        { "icon": "terre-mouillee", "keyword": "Terre mouillée", "value": "" },
+        { "icon": "feuille-jaune", "keyword": "Feuilles jaunes", "value": "" },
+        { "icon": "racine", "keyword": "Racines en danger", "value": "" }
+      ],
+      "notes": "colonne bleue, photo d'un plant également affaissé en pot avec quatre gros plans reliés par des flèches, dont des racines sombres"
+    },
+    {
+      "heading": "Que faire ? (sous-arrosage)",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "arrosoir", "keyword": "Arroser", "value": "" },
+        { "icon": "goutte", "keyword": "Laisser boire", "value": "" }
+      ],
+      "notes": "encart orange clair sous la colonne gauche"
+    },
+    {
+      "heading": "Que faire ? (sur-arrosage)",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "sablier", "keyword": "Attendre", "value": "" },
+        { "icon": "soleil", "keyword": "Laisser sécher", "value": "" }
+      ],
+      "notes": "encart bleu clair sous la colonne droite"
+    },
+    {
+      "heading": "Le signe clé",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "soleil", "keyword": "Sec", "value": "= manque d'eau" },
+        { "icon": "goutte", "keyword": "Mouillé", "value": "= trop d'eau" }
+      ],
+      "notes": "bandeau final vert, deux photos d'un doigt enfoncé dans le substrat, consigne « regarde d'abord la terre, pas seulement les feuilles »"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment flétri en pot, feuilles tombantes (sous-arrosage)", "style": "photo réaliste", "placement": "colonne gauche" },
+    { "subject": "plant de piment affaissé en pot, feuillage jauni (sur-arrosage)", "style": "photo réaliste", "placement": "colonne droite" },
+    { "subject": "doigt enfoncé dans le substrat pour tester l'humidité", "style": "photo réaliste", "placement": "bandeau final" }
+  ],
+  "text_density": {
+    "word_count_estimate": 55,
+    "longest_text_block_words": 4,
+    "verdict": "très faible"
+  },
+  "key_messages": [
+    "Sous-arrosage et sur-arrosage provoquent tous deux la chute des feuilles",
+    "Sous-arrosage : feuilles molles, terre sèche et craquelée, pot léger, bords secs",
+    "Sur-arrosage : feuilles molles et jaunes, terre mouillée, racines en danger",
+    "Signe clé : toucher la terre avant de conclure, pas seulement regarder les feuilles"
+  ],
+  "keep": [
+    "le duo de colonnes symétriques avec photo centrale et 4 symptômes en médaillons fléchés",
+    "le test du doigt en signe clé final, geste simple et actionnable"
+  ],
+  "avoid": [],
+  "issues": [],
+  "language": "fr"
+}

@@ -1,0 +1,104 @@
+{
+  "source_file": "A4 Carence en phosphore du piment.png",
+  "format": "A4",
+  "title": "Piment : carence en phosphore (P)",
+  "subtitle": "Des plantes en bonne santé, des piments heureux !",
+  "charter": "enfant-cadres",
+  "family": "diagnostic",
+  "plan_page_guess": "Carence en phosphore",
+  "summary": "Fiche diagnostic : la carence en phosphore fonce et violace les vieilles feuilles du bas, ralentit la croissance et limite la fructification.",
+  "sections": [
+    {
+      "heading": "Piment : carence en phosphore (P)",
+      "block_type": "hero",
+      "items": [
+        { "icon": "sourire", "keyword": "Des plantes en bonne santé, des piments heureux !", "value": "" }
+      ],
+      "notes": "bandeau vert foncé en haut avec un piment rouge illustré à gauche"
+    },
+    {
+      "heading": "Vue du plant avec zooms",
+      "block_type": "crossSection",
+      "items": [
+        { "icon": "sablier", "keyword": "Croissance lente", "value": "" },
+        { "icon": "interdit", "keyword": "Peu de fruits", "value": "" },
+        { "icon": "feuille", "keyword": "Feuilles foncées", "value": "" },
+        { "icon": "feuille", "keyword": "Teinte violette", "value": "" },
+        { "icon": "feuille", "keyword": "Bas d'abord", "value": "" }
+      ],
+      "notes": "photo réelle d'un plant avec cinq médaillons circulaires (jeune plant, fleur, feuille foncée, feuille violette, feuille au pot) reliés par des flèches vertes"
+    },
+    {
+      "heading": "Où ?",
+      "block_type": "important",
+      "items": [
+        { "icon": "fleche", "keyword": "Vieilles feuilles", "value": "" }
+      ],
+      "notes": "illustration de jeune plant avec feuilles basses violettes et flèche rouge"
+    },
+    {
+      "heading": "Bonne feuille",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "coche", "keyword": "Verte", "value": "" },
+        { "icon": "croix", "keyword": "Foncée / violette", "value": "" }
+      ],
+      "notes": "deux feuilles photographiées côte à côte avec coche verte et croix rouge"
+    },
+    {
+      "heading": "Que faire ?",
+      "block_type": "materials",
+      "items": [
+        { "icon": "arrosoir", "keyword": "Nourrir", "value": "" },
+        { "icon": "sac", "keyword": "Engrais P", "value": "" },
+        { "icon": "thermometre", "keyword": "Vérifier froid / pH", "value": "" },
+        { "icon": "loupe", "keyword": "Observer", "value": "" }
+      ],
+      "notes": "quatre pictos ronds en grille 2x2"
+    },
+    {
+      "heading": "Le signe clé",
+      "block_type": "important",
+      "items": [
+        { "icon": "feuille", "keyword": "Feuille saine", "value": "" },
+        { "icon": "feuille", "keyword": "Vieille feuille en carence", "value": "" },
+        { "icon": "ampoule", "keyword": "Bas foncé + violet = manque de P", "value": "" }
+      ],
+      "notes": "deux photos de feuilles reliées par une flèche rouge, encadré rose"
+    },
+    {
+      "heading": "Message final",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "piment", "keyword": "Regarde d'abord le bas de la plante.", "value": "" }
+      ],
+      "notes": "bandeau vert clair en bas avec mascotte piment rouge souriante à gauche"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment en pot, feuillage bas violacé", "style": "photo réaliste", "placement": "centre" },
+    { "subject": "cinq médaillons zoomés (jeune plant, fleur, feuilles foncées/violettes)", "style": "photo réaliste", "placement": "autour du plant" },
+    { "subject": "feuille saine et feuille violacée côte à côte", "style": "photo réaliste", "placement": "sections Bonne feuille et Le signe clé" }
+  ],
+  "text_density": {
+    "word_count_estimate": 70,
+    "longest_text_block_words": 7,
+    "verdict": "très faible"
+  },
+  "key_messages": [
+    "Feuilles du bas foncées puis violettes",
+    "Croissance lente, peu de fruits",
+    "Vérifier le froid et le pH",
+    "Regarder d'abord le bas de la plante"
+  ],
+  "keep": [
+    "la densité de texte très faible, tout en mots-clés",
+    "l'association couleur violette + bas de plante = signal clair et mémorisable"
+  ],
+  "avoid": [
+    "cinq médaillons zoomés sur une seule photo centrale : trop chargé visuellement pour peu de texte",
+    "le picto 'flocon' dans Que faire (vérifier froid/pH) mélange deux vérifications différentes sous une seule icône, source de confusion"
+  ],
+  "issues": [],
+  "language": "fr"
+}

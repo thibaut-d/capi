@@ -1,0 +1,115 @@
+{
+  "source_file": "Mobile Carence en chlore chez le piment.png",
+  "format": "Mobile",
+  "title": "Carence en Chlore (Cl)",
+  "subtitle": "Nutrition des piments — équilibre de l'eau et des ions",
+  "charter": "creme-pinceau",
+  "family": "diagnostic",
+  "plan_page_guess": "Chlore",
+  "summary": "Explique le rôle du chlore (équilibre eau/ions, photosynthèse, stomates), précise qu'une carence est très rare chez le piment et difficile à reconnaître visuellement, alors que l'excès de chlorures est bien plus fréquent (EC élevée, bords brûlés, absorption d'eau difficile), avec les vérifications à faire avant d'ajouter du chlore et les bonnes pratiques par mode de culture.",
+  "sections": [
+    {
+      "heading": "Carence en chlore",
+      "block_type": "hero",
+      "items": [
+        { "icon": "badge", "keyword": "Cl", "value": "" }
+      ],
+      "notes": "eyebrow « nutrition des piments », photo d'un jeune plant, note manuscrite « flétrissement possible ! », bandeau rouge « très rare chez le piment ! »"
+    },
+    {
+      "heading": "À quoi sert le Cl ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "goutte", "keyword": "Eau", "value": "Équilibre cellulaire" },
+        { "icon": "balance", "keyword": "Ions", "value": "Équilibre électrique" },
+        { "icon": "soleil", "keyword": "Photosynthèse", "value": "Fonction essentielle" },
+        { "icon": "feuille", "keyword": "Stomates", "value": "Fonctionnement" }
+      ],
+      "notes": "quatre cartes en ligne, bandeau jaune « Cl = gérer l'eau + les ions »"
+    },
+    {
+      "heading": "Comment la reconnaître ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "goutte", "keyword": "Plante", "value": "Flétrissement possible" },
+        { "icon": "feuille", "keyword": "Feuilles", "value": "Chlorose possible" },
+        { "icon": "racine", "keyword": "Racines", "value": "Croissance réduite" },
+        { "icon": "graphique", "keyword": "Plante", "value": "Croissance ralentie" }
+      ],
+      "notes": "quatre cartes en ligne, encart rouge « pas de signe visuel unique »"
+    },
+    {
+      "heading": "Le grand piège",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "loupe", "keyword": "Trop peu de Cl", "value": "Très rare" },
+        { "icon": "sel", "keyword": "Trop de Cl", "value": "Bien plus courant" }
+      ],
+      "notes": "deux blocs comparés, bandeau « ne confonds pas carence et excès »"
+    },
+    {
+      "heading": "Trop de chlorures ?",
+      "block_type": "crossSection",
+      "items": [
+        { "icon": "sel", "keyword": "EC élevée", "value": "" },
+        { "icon": "feu", "keyword": "Bords brûlés", "value": "" },
+        { "icon": "goutte", "keyword": "Absorption d'eau difficile", "value": "" },
+        { "icon": "graphique", "keyword": "Croissance réduite", "value": "" }
+      ],
+      "notes": "quatre signes en ligne, schéma comparatif de racines « OK : eau → racines » vs « trop de Cl : sels → racines »"
+    },
+    {
+      "heading": "Avant d'ajouter du Cl",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "robinet", "keyword": "Eau d'arrosage ?", "value": "" },
+        { "icon": "flacon", "keyword": "Engrais complet ?", "value": "" },
+        { "icon": "jauge", "keyword": "EC correcte ?", "value": "" },
+        { "icon": "racine", "keyword": "Racines saines ?", "value": "" }
+      ],
+      "notes": "quatre vérifications toutes cochées, encart rouge « n'ajoute pas de Cl à l'aveugle »"
+    },
+    {
+      "heading": "Comment gérer ?",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "goutte", "keyword": "Coco / Hydro", "value": "Solution complète, contrôler l'EC, surveiller les sels, contrôler l'eau" },
+        { "icon": "pot", "keyword": "Terre", "value": "Carence rare, vérifier l'eau, attention aux sels, observer les racines" },
+        { "icon": "ver", "keyword": "Living soil", "value": "Carence très rare, humidité stable, racines actives, éviter l'excès de sels" }
+      ],
+      "notes": "trois colonnes de couleur différente selon le mode de culture"
+    },
+    {
+      "heading": "Le message à retenir",
+      "block_type": "important",
+      "items": [
+        { "icon": "badge", "keyword": "Cl", "value": "Carence = rare, excès = plus probable" }
+      ],
+      "notes": "gros texte final, footer « avant d'ajouter du chlorure : STOP · cherche d'abord une autre cause »"
+    }
+  ],
+  "images": [
+    { "subject": "jeune plant de piment en terre", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "schéma comparatif de racines avec eau normale vs sels en excès", "style": "schéma", "placement": "section « trop de chlorures ? »" }
+  ],
+  "text_density": {
+    "word_count_estimate": 160,
+    "longest_text_block_words": 5,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Carence en chlore très rare chez le piment",
+    "Pas de signe visuel unique, difficile à diagnostiquer",
+    "L'excès de chlorures est bien plus fréquent qu'un manque",
+    "Ne pas ajouter de chlore à l'aveugle, chercher d'abord une autre cause"
+  ],
+  "keep": [
+    "l'opposition carence rare / excès courant répétée à plusieurs endroits pour bien faire passer le message",
+    "le schéma racines OK vs trop de Cl (sels)"
+  ],
+  "avoid": [
+    "huit sections au contenu proche (plusieurs listes de quatre items similaires) : pourrait être condensé en moins d'écrans"
+  ],
+  "issues": [],
+  "language": "fr"
+}

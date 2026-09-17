@@ -1,0 +1,97 @@
+{
+  "source_file": "A4 Guide illustré du pot auto-arrosant de Tylian.png",
+  "format": "A4",
+  "title": "Comment fonctionne le pot de Tylian ?",
+  "subtitle": "L'eau remonte par les mèches, et l'EC aide à bien doser l'engrais",
+  "charter": "enfant-cadres",
+  "family": "coco",
+  "plan_page_guess": "Culture en coco par mèches",
+  "summary": "Explique le principe d'un pot à mèches (7 L, substrat coco+perlite) alimenté par une soucoupe réservoir : l'eau remonte par capillarité, les racines prennent ce qu'il faut, et l'EC permet de doser l'engrais.",
+  "sections": [
+    {
+      "heading": "Titre",
+      "block_type": "hero",
+      "items": [
+        { "icon": "poivron", "keyword": "Comment fonctionne le pot de Tylian ?", "value": "" },
+        { "icon": "coeur", "keyword": "De beaux piments grâce à un système malin !", "value": "" }
+      ],
+      "notes": "mascotte poivron souriant qui parle en haut à gauche, pancarte 'Bon jardinage Tylian !' en haut à droite"
+    },
+    {
+      "heading": "Coupe du pot",
+      "block_type": "crossSection",
+      "items": [
+        { "icon": "pot", "keyword": "Pot 7 L", "value": "" },
+        { "icon": "terre", "keyword": "Coco·Kaya", "value": "substrat" },
+        { "icon": "meche", "keyword": "Mèches", "value": "" },
+        { "icon": "bac", "keyword": "Soucoupe", "value": "eau + perlite" },
+        { "icon": "pied", "keyword": "3 petits pieds", "value": "" }
+      ],
+      "notes": "grand schéma en coupe avec plant de poivron fleuri et fruits rouges, flèches bleues montrant l'eau qui remonte par capillarité, légendes reliées par flèches"
+    },
+    {
+      "heading": "Les 4 étapes",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "L'eau attend en bas", "value": "la soucoupe contient l'eau, le pot ne trempe pas directement dedans" },
+        { "icon": "2", "keyword": "Les mèches boivent", "value": "elles touchent l'eau et la font remonter dans le substrat" },
+        { "icon": "3", "keyword": "Les racines prennent ce qu'il faut", "value": "le plant boit l'eau et les nutriments quand il en a besoin" },
+        { "icon": "4", "keyword": "On contrôle avec l'EC", "value": "l'EC mesure combien il y a d'engrais dans l'eau" }
+      ],
+      "notes": "quatre encadrés colorés (vert, orange, vert, orange) en colonne à droite"
+    },
+    {
+      "heading": "EC = conductivité",
+      "block_type": "scale",
+      "items": [
+        { "icon": "triste", "keyword": "EC trop basse", "value": "pas assez à manger" },
+        { "icon": "sourire", "keyword": "EC correcte", "value": "parfait" },
+        { "icon": "triste", "keyword": "EC trop haute", "value": "trop d'engrais" }
+      ],
+      "notes": "bidon de solution nutritive, sonde EC affichant 1,2 mS/cm dans un verre d'eau, jauge colorée rouge-vert-orange"
+    },
+    {
+      "heading": "Astuce",
+      "block_type": "tintedPanel",
+      "items": [
+        { "icon": "ampoule", "keyword": "On remplit la soucoupe et on observe la consommation du plant !", "value": "" }
+      ],
+      "notes": "post-it jaune, mascotte poivron clin d'œil 'Observer, c'est déjà jardiner !'"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "goutte", "keyword": "L'eau est en dessous", "value": "" },
+        { "icon": "fleche", "keyword": "Les mèches la font monter", "value": "" },
+        { "icon": "plant", "keyword": "Le piment boit selon ses besoins", "value": "" },
+        { "icon": "ec", "keyword": "L'EC aide à bien doser l'engrais", "value": "" }
+      ],
+      "notes": "bandeau vert final avec quatre pictos, 'de petites attentions pour de grands piments !'"
+    }
+  ],
+  "images": [
+    { "subject": "coupe illustrée du pot avec plant de poivron fleuri et fruits, mèches, soucoupe", "style": "illustration cartoon", "placement": "centre de la fiche" },
+    { "subject": "bidon d'engrais, verre d'eau avec sonde EC, jauge colorée", "style": "illustration", "placement": "section EC = conductivité" }
+  ],
+  "text_density": {
+    "word_count_estimate": 190,
+    "longest_text_block_words": 12,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "L'eau remonte du réservoir vers le substrat par capillarité via des mèches",
+    "La plante boit selon ses besoins, sans arrosage manuel",
+    "L'EC mesure la quantité d'engrais dans l'eau",
+    "On surveille en observant le niveau de la soucoupe"
+  ],
+  "keep": [
+    "le schéma en coupe avec flèches montrant la remontée d'eau par capillarité",
+    "l'explication simple de l'EC avec jauge colorée rouge/vert/orange"
+  ],
+  "avoid": [
+    "la mascotte poivron qui parle à deux reprises (bulle en haut, clin d'œil en bas) : redondant"
+  ],
+  "issues": [],
+  "language": "fr"
+}

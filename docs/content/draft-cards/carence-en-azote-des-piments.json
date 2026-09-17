@@ -1,0 +1,102 @@
+{
+  "source_file": "Mobile Carence en azote des piments.png",
+  "format": "Mobile",
+  "title": "Carence en Azote (N)",
+  "subtitle": "Nutrition des piments — les vieilles feuilles jaunissent en premier !",
+  "charter": "creme-pinceau",
+  "family": "diagnostic",
+  "plan_page_guess": "Azote",
+  "summary": "Décrit la carence en azote chez le piment : reconnaissance par le jaunissement uniforme des vieilles feuilles en bas de la plante, les quatre stades d'évolution, la distinction avec la carence en magnésium, les vérifications préalables avant d'apporter de l'engrais, et comment corriger selon le mode de culture (coco/hydro, terre, living soil).",
+  "sections": [
+    {
+      "heading": "Carence en azote",
+      "block_type": "hero",
+      "items": [
+        { "icon": "badge", "keyword": "N", "value": "" }
+      ],
+      "notes": "eyebrow « nutrition des piments », photo d'une feuille jaunie sur fond de feuillage vert, note manuscrite « sans azote la plante ralentit ! »"
+    },
+    {
+      "heading": "Comment la reconnaître ?",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "feuille-verte", "keyword": "Normal", "value": "Feuille bien verte" },
+        { "icon": "feuille-jaune", "keyword": "Manque de N", "value": "Feuille jaune partout, nervures jaunes aussi" }
+      ],
+      "notes": "deux feuilles côte à côte, photo de plant avec flèche vers le bas, encart rouge « ça commence en bas ! »"
+    },
+    {
+      "heading": "Évolution de la carence",
+      "block_type": "progression",
+      "items": [
+        { "icon": "1", "keyword": "Début", "value": "Feuilles du bas plus pâles" },
+        { "icon": "2", "keyword": "Carence", "value": "Feuilles basses jaunes, croissance ralentie" },
+        { "icon": "3", "keyword": "Forte", "value": "Le jaune remonte, peu de nouvelles feuilles" },
+        { "icon": "4", "keyword": "Sévère", "value": "Feuilles mortes, peu de fleurs, peu de fruits" }
+      ],
+      "notes": "quatre plants photographiés reliés par des flèches rouges, pastilles numérotées colorées (vert, jaune, orange, rouge)"
+    },
+    {
+      "heading": "À ne pas confondre",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "feuille-jaune", "keyword": "Azote (N)", "value": "Feuille jaune partout, nervures jaunes" },
+        { "icon": "feuille-jaune", "keyword": "Magnésium (Mg)", "value": "Jaune entre les nervures, nervures vertes" }
+      ],
+      "notes": "deux feuilles comparées côte à côte avec coches vertes"
+    },
+    {
+      "heading": "Avant d'ajouter de l'engrais",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "racine", "keyword": "Racines saines ?", "value": "Pas de pourriture" },
+        { "icon": "goutte", "keyword": "pH correct ?", "value": "5,5 – 6,5" },
+        { "icon": "jauge", "keyword": "EC / engrais correct ?", "value": "Pas trop faible" }
+      ],
+      "notes": "trois vérifications cochées, encart rouge « un blocage peut ressembler à une carence ! »"
+    },
+    {
+      "heading": "Comment corriger ?",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "goutte", "keyword": "Coco / Hydro", "value": "Rétablir la solution nutritive, contrôler pH + EC" },
+        { "icon": "pot", "keyword": "Terre", "value": "Engrais contenant de l'azote, correction progressive" },
+        { "icon": "ver", "keyword": "Living soil", "value": "Apport organique riche en N, action plus lente" }
+      ],
+      "notes": "trois colonnes de couleur différente selon le mode de culture"
+    },
+    {
+      "heading": "Ça va mieux si…",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Le jaunissement s'arrête", "value": "" },
+        { "icon": "coche", "keyword": "Nouvelles feuilles vertes", "value": "" },
+        { "icon": "coche", "keyword": "La croissance reprend", "value": "" }
+      ],
+      "notes": "photo de plant sain, encart jaune « regarde les nouvelles feuilles ! », note manuscrite « des piments plus forts demain ! »"
+    }
+  ],
+  "images": [
+    { "subject": "gros plan d'une feuille de piment jaunie", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "quatre plants aux stades croissants de jaunissement", "style": "photo réaliste", "placement": "section évolution de la carence" }
+  ],
+  "text_density": {
+    "word_count_estimate": 140,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Le jaunissement commence par les vieilles feuilles en bas de la plante",
+    "Azote = jaune partout et nervures jaunes, à ne pas confondre avec le magnésium (jaune entre les nervures)",
+    "Vérifier racines, pH et EC avant de corriger",
+    "La correction diffère selon coco/hydro, terre ou living soil"
+  ],
+  "keep": [
+    "le duo de feuilles comparées côte à côte (normal vs carencé)",
+    "les quatre stades d'évolution avec photos progressives",
+    "le distinguo azote vs magnésium très clair et visuel"
+  ],
+  "avoid": [],
+  "issues": [],
+  "language": "fr"
+}
