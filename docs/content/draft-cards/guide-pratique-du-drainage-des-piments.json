@@ -1,0 +1,105 @@
+{
+  "source_file": "Mobile Guide pratique du drainage des piments.png",
+  "format": "Mobile",
+  "title": "Comprendre le drainage",
+  "subtitle": "L'eau qui sort du pot",
+  "charter": "creme-pinceau",
+  "family": "racines",
+  "plan_page_guess": "Drainage et eau stagnante",
+  "summary": "Explique le rôle du drainage en culture en pot : à quoi il sert, ce qui se passe sans drainage suffisant (accumulation de sels, EC qui monte, racines stressées), combien en prévoir (10-20 %), un exemple chiffré, et la distinction entre drainage et eau stagnante.",
+  "sections": [
+    {
+      "heading": "À quoi ça sert ?",
+      "block_type": "formula",
+      "items": [
+        { "icon": "goutte", "keyword": "Eau + engrais", "value": "Solution neuve" },
+        { "icon": "coco", "keyword": "Coco", "value": "Autour des racines" },
+        { "icon": "goutte", "keyword": "Drainage", "value": "Excès évacué" }
+      ],
+      "notes": "eyebrow « guide culture piments », photo héros en haut : pot d'où s'écoule de l'eau ; bandeau vert « le drainage renouvelle la solution »"
+    },
+    {
+      "heading": "Sans assez de drainage",
+      "block_type": "crossSection",
+      "items": [
+        { "icon": "sel", "keyword": "Les sels s'accumulent", "value": "" },
+        { "icon": "fleche-haut", "keyword": "EC monte", "value": "" },
+        { "icon": "feuille", "keyword": "Racines stressées", "value": "" }
+      ],
+      "notes": "coupe de pot en schéma avec racines et sels dessinés, flèches rouges descendantes reliant les trois étapes"
+    },
+    {
+      "heading": "Combien ?",
+      "block_type": "dosageTable",
+      "items": [
+        { "icon": "pousse", "keyword": "Plante bien installée", "value": "10 – 20 % de drainage" },
+        { "icon": "cible", "keyword": "Repère", "value": "Pas une obligation" }
+      ],
+      "notes": "grand chiffre « 10-20% de drainage » sur bandeau vert"
+    },
+    {
+      "heading": "Exemple simple",
+      "block_type": "formula",
+      "items": [
+        { "icon": "arrosoir", "keyword": "1 L", "value": "Entre" },
+        { "icon": "goutte", "keyword": "100 – 200 ml", "value": "Sortent" },
+        { "icon": "egal", "keyword": "≈ 10–20 %", "value": "" }
+      ],
+      "notes": "séquence arrosoir → pot → gouttes qui sortent"
+    },
+    {
+      "heading": "Trop peu, bien, ou trop ?",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "croix", "keyword": "Trop peu", "value": "Sels s'accumulent" },
+        { "icon": "coche", "keyword": "Adapté", "value": "Racines en bonne santé" },
+        { "icon": "croix", "keyword": "Trop", "value": "Eau et engrais gaspillés" }
+      ],
+      "notes": "trois colonnes avec pictos sel, pousse verte, gouttes"
+    },
+    {
+      "heading": "Drainage ≠ eau stagnante",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "Eau qui sort", "value": "= drainage" },
+        { "icon": "croix", "keyword": "Pot dans l'eau", "value": "= stagnation, à éviter" }
+      ],
+      "notes": "deux photos de pot avec soucoupe, l'une avec eau qui goutte, l'autre avec de l'eau stagnante visible"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Le drainage renforce les racines", "value": "" },
+        { "icon": "coche", "keyword": "Repère : 10-20 %", "value": "Plante installée" },
+        { "icon": "coche", "keyword": "Évite l'accumulation de sels", "value": "" },
+        { "icon": "coche", "keyword": "Plus n'est pas toujours mieux", "value": "" }
+      ],
+      "notes": "tagline manuscrite « Un bon drainage, des piments plus heureux ! »"
+    }
+  ],
+  "images": [
+    { "subject": "pot d'où s'écoule de l'eau au-dessus d'une soucoupe", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "coupe schématique d'un pot montrant racines et accumulation de sels", "style": "schéma", "placement": "section sans assez de drainage" },
+    { "subject": "deux pots avec soucoupe, l'un drainant, l'autre stagnant", "style": "photo réaliste", "placement": "section drainage ≠ eau stagnante" }
+  ],
+  "text_density": {
+    "word_count_estimate": 120,
+    "longest_text_block_words": 5,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Le drainage renouvelle la solution nutritive autour des racines",
+    "Sans drainage, les sels s'accumulent et l'EC monte",
+    "Viser 10-20 % de drainage sur une plante installée",
+    "Drainage (eau qui sort) ≠ eau stagnante (pot posé dans l'eau)"
+  ],
+  "keep": [
+    "la formule eau+engrais → coco → drainage en trois icônes",
+    "l'exemple chiffré 1 L → 100-200 ml",
+    "la distinction drainage / stagnation en deux photos"
+  ],
+  "avoid": [],
+  "issues": [],
+  "language": "fr"
+}

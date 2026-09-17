@@ -1,0 +1,85 @@
+{
+  "source_file": "Mobile Guide visuel _ comprendre l’EC des plantes.png",
+  "format": "Mobile",
+  "title": "Comprendre l'EC",
+  "subtitle": "Conductivité électrique",
+  "charter": "creme-pinceau",
+  "family": "ph-ec",
+  "plan_page_guess": "Comprendre l'EC",
+  "summary": "Fiche pédagogique sur l'EC (conductivité électrique) des plantes : ce qu'elle mesure, les effets d'une EC basse, correcte ou trop haute, où la mesurer (eau d'entrée, solution nutritive, runoff), des repères chiffrés par stade, et les points à retenir.",
+  "sections": [
+    {
+      "heading": "Que signifie l'EC ?",
+      "block_type": "definition",
+      "items": [
+        { "icon": "sel", "keyword": "Plus d'EC", "value": "= plus de sels dissous" },
+        { "icon": "croix", "keyword": "EC ≠ quantité d'engrais", "value": "EC = sels dissous" }
+      ],
+      "notes": "kicker « nutrition des plantes », photo héros en haut : EC-mètre affichant 1,4 mS/cm planté près d'une pousse"
+    },
+    {
+      "heading": "Des valeurs, des effets",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "fleche-bas", "keyword": "EC basse", "value": "Peu de sels dissous → nutrition insuffisante, feuilles pâles, croissance faible" },
+        { "icon": "coche", "keyword": "EC correcte", "value": "Zone adaptée → bonne croissance, feuilles bien vertes" },
+        { "icon": "croix", "keyword": "EC trop haute", "value": "Trop de sels dissous → absorption d'eau difficile, pointes brûlées, croissance ralentie" }
+      ],
+      "notes": "trois lignes avec une photo de plant (pâle, sain, brûlé) en illustration"
+    },
+    {
+      "heading": "Comment mesurer ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "goutte", "keyword": "Eau d'entrée", "value": "Mesure ton eau" },
+        { "icon": "bouteille", "keyword": "Solution nutritive", "value": "Mesure après mélange" },
+        { "icon": "pot", "keyword": "Runoff", "value": "Mesure ce qui ressort" }
+      ],
+      "notes": "encart rouge « exemple » : eau d'entrée 1,0 mS/cm → runoff 2,5 mS/cm → « accumulation de sels possible ! »"
+    },
+    {
+      "heading": "Les bons repères (exemples)",
+      "block_type": "dosageTable",
+      "items": [
+        { "icon": "pousse", "keyword": "Jeunes plants", "value": "0,4 – 0,8 mS/cm" },
+        { "icon": "pot", "keyword": "Plantes établies", "value": "1,0 – 2,0 mS/cm" }
+      ],
+      "notes": "encart jaune « ces valeurs varient selon : l'espèce, le stade de culture, le substrat »"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "goutte", "keyword": "Mesure régulièrement", "value": "" },
+        { "icon": "graphique", "keyword": "Surveille les variations", "value": "" },
+        { "icon": "coche", "keyword": "pH et EC vont ensemble", "value": "" },
+        { "icon": "croix", "keyword": "Trop de sels", "value": "= problèmes" },
+        { "icon": "pousse", "keyword": "Des plantes en bonne santé !", "value": "" }
+      ],
+      "notes": "cinq pictos en ligne"
+    }
+  ],
+  "images": [
+    { "subject": "EC-mètre affichant 1,4 mS/cm planté dans le sol près d'une pousse", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "trois plants illustrant EC basse (pâle), correcte (sain) et trop haute (pointes brûlées)", "style": "photo réaliste", "placement": "section des valeurs, des effets" }
+  ],
+  "text_density": {
+    "word_count_estimate": 130,
+    "longest_text_block_words": 8,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "L'EC mesure les sels dissous, pas la quantité d'engrais",
+    "EC basse = nutrition insuffisante ; EC trop haute = pointes brûlées",
+    "Mesurer eau d'entrée, solution nutritive et runoff",
+    "Repères : 0,4-0,8 mS/cm pour les jeunes plants, 1,0-2,0 mS/cm pour les plantes établies"
+  ],
+  "keep": [
+    "le tableau des trois niveaux d'EC avec leurs effets",
+    "l'exemple chiffré eau d'entrée → runoff pour illustrer l'accumulation de sels",
+    "le rappel que les repères varient selon espèce, stade et substrat"
+  ],
+  "avoid": [],
+  "issues": [],
+  "language": "fr"
+}
