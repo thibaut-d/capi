@@ -914,9 +914,9 @@ d'explication (« PPFD », « Calculer le volume d'un pot », « Unités et conv
 
 ## 8. Ce qui change dans le contenu à cause de ce plan
 
-- `content/pages/` à plat, `content/paths/`, `content/collections/` (spec §4.3, à réécrire).
-- Traits à ajouter au schéma de variété : `droughtTolerance`, `lateSeason`, `diseaseResistance` ;
-  relation `lineage` entre fiches.
+- `content/pages/` à plat, `content/paths/`, `content/collections/`, `content/glossary/` (spec §4.3, réécrite le 2026-09-17).
+- Traits ajoutés au schéma de variété : `droughtTolerance`, `lateSeason`, `diseaseResistance` ;
+  relation `lineage` entre fiches (structure v2, 2026-09-17).
 - Champs de page : `level`, `crops`, `tags`, `aliases`, `related`, `prerequisites`, `access`.
 - Types de bloc supplémentaires probables : `glossaryTerm`, `stageStrip` (stades en images),
   `productDosage` (déjà prévu), `testProtocol` (bocal, boudin, trou d'eau).

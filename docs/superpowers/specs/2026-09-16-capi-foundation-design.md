@@ -130,14 +130,16 @@ capi/
 │   └── (tabs)/               # PROVISOIRE : les entrées de l'app ne sont pas décidées (section 11)
 │       ├── index.tsx         # Mes cultures (accueil)
 │       ├── catalog/          # index.tsx + [slug].tsx
-│       ├── guides/           # index.tsx (chapitres) + [chapter]/index.tsx (sujets) + [chapter]/[topic].tsx
+│       ├── guides/           # index.tsx (parcours) + [path]/index.tsx (pages) + page/[slug].tsx
 │       ├── doctor/
 │       └── settings/         # setups, goûts, langue, sauvegarde
 ├── src/
 │   ├── content/              # Contenu éditorial : données, pas de code métier
 │   │   ├── varieties/*.json
-│   │   ├── guides/index.json # le plan : chapitres → sujets
-│   │   ├── guides/<chapter>/<topic>.json
+│   │   ├── pages/*.json      # pages de savoir, à plat
+│   │   ├── paths/*.json      # parcours (curatés, contextuels)
+│   │   ├── collections/*.json
+│   │   ├── glossary/*.json
 │   │   ├── doctor/*.json
 │   │   ├── schemas/          # Zod : le contrat de chaque type de contenu
 │   │   └── index.ts          # charge + valide tout ; expose des collections typées
@@ -220,69 +222,51 @@ partagées, définition d'une culture, pipeline de rédaction — est dans
 
 ### 4.3 Guide
 
-> **Mise à jour du 2026-09-17 (soir)** : le plan en 21 chapitres est remplacé par le plan en
-> 32 rubriques du propriétaire, analysé dans
-> [docs/content/knowledge-base-organisation.md](../../content/knowledge-base-organisation.md), et
-> le **plan officiel** est [docs/content/guide-plan.md](../../content/guide-plan.md) (658 pages
-> en 32 domaines, parcours, collections, câblage, lots). La
-> structure chapitres → sujets décrite ci-dessous devient **pages à plat + parcours + collections**
-> (section 6 de ce document) ; les blocs typés, les niveaux, `crops`, le statut et la validation
-> restent. Ce paragraphe prime sur le reste de la section jusqu'à sa réécriture, qui attend les
-> décisions de la section 8 du document.
-
 Le guide est **un livre à lire** : une entrée de l'app parmi d'autres (plant doctor, mes emplacements
 de culture, choisir mon piment, suivre mes cultures…), pas l'organisation de l'app, et il reste
-**secondaire par rapport au planificateur** (vision §18) : les premiers contenus seront des
-mini-guides très visuels (coco, hydro, living soil, pH, EC, lumière, arrosage…). Son plan —
-21 chapitres, environ 190 sujets — est un
-brouillon du propriétaire daté du 2026-09-17 ([docs/content/guide-outline.md](../../content/guide-outline.md))
-et **peut évoluer** : il est donc une donnée, pas du code. Réorganiser le guide = éditer un fichier.
+**secondaire par rapport au planificateur** (vision §18). Son plan officiel est
+[docs/content/guide-plan.md](../../content/guide-plan.md) (v1.2 : 658 pages en 32 domaines,
+parcours, collections, câblage, lots de rédaction), issu du plan en 32 rubriques du propriétaire
+et de sa [lecture critique](../../content/knowledge-base-organisation.md). Le plan est un
+inventaire : tout est `planned` jusqu'à rédaction ; on n'invente pas de contenu pour remplir.
 
-**Plan** : `content/guides/index.json` liste les chapitres dans l'ordre, chacun avec ses sujets
-dans l'ordre :
+**Quatre objets, pas un arbre** (décidé le 2026-09-17) :
 
-```jsonc
-{
-  "chapters": [
-    {
-      "id": "decouvrir-le-piment",
-      "number": 1,
-      "title": { "fr": "Découvrir le piment" },
-      "topics": [
-        { "id": "cycle-de-vie", "title": { "fr": "Cycle de vie" }, "kind": "page", "status": "planned" },
-        { "id": "comprendre-l-ec", "title": { "fr": "EC" }, "kind": "page", "status": "published" }
-      ]
-    },
-    {
-      "id": "diagnostic",
-      "number": 13,
-      "title": { "fr": "Diagnostic / plant doctor" },
-      "topics": [
-        { "id": "feuilles-jaunes", "title": { "fr": "Feuilles jaunes" }, "kind": "feature",
-          "route": "/doctor?symptom=feuilles-jaunes" }
-      ]
-    }
-  ]
-}
+```
+content/
+├── pages/<slug>.json          # une page de savoir, en blocs ; existe une seule fois
+├── paths/<slug>.json          # un parcours : liste ordonnée de références de pages
+├── collections/<slug>.json    # une vue calculée sur les variétés : requête + titre + intro
+└── glossary/<slug>.json       # un terme : définition en une phrase, picto, page qui approfondit
 ```
 
-- `kind` : `page` (une page de guide en blocs, fichier `content/guides/<chapter-id>/<topic-id>.json`)
-  ou `feature` (une entrée qui ouvre une feature de l'app par sa `route`). Les chapitres
-  13 — Diagnostic et 21 — Encyclopédie sont composés d'entrées `feature` vers le plant doctor et le
-  catalogue.
-- `status` : `planned` (pas de fichier, affiché grisé « à venir »), `draft` (fichier présent,
-  visible en développement seulement), `published`.
-- La navigation du guide (liste des chapitres, liste des sujets, précédent/suivant) est **dérivée du
-  plan**, jamais écrite en dur.
-- Validation : chaque sujet `page` non `planned` a son fichier ; chaque fichier est référencé par le
-  plan ; chaque `route` de `feature` existe dans `app/` ; les numéros de chapitre sont uniques
-  et croissants.
+**Page** : `{ id, title (L), summary (L, une microphrase), level 1|2|3, crops ["*"] | ["chili"],
+tags[], aliases[] (synonymes de recherche), related[], prerequisites[], access, status, blocks[],
+sources[] }`. Le slug est figé à la création, le titre est localisé. `crops: ["*"]` = page
+universelle, écrite au neutre, avec un bloc `variants` par culture si une valeur diffère.
 
-**Page** : un fichier `content/guides/<chapter-id>/<topic-id>.json` : un en-tête (`id`, `title`,
-`kicker`, `subtitle`, `hero`) et une liste de **blocs typés**. Chaque type de bloc correspond à un composant du design
-system ; Zod valide chaque type avec ses champs propres via une union discriminée sur `type`.
+**Parcours** : `{ id, title, intro, kind: "curated" | "contextual", level?, items: [{ page } |
+{ path }], showWhen?: { setup: {...}, phase?: [...], month?: [...] } }`. Curaté : « Commencer »
+(niveau 1, l'enfant), « Comprendre ce que dit l'app »… Contextuel : « Coco », « Étagère LED »,
+« Hivernage »… affiché quand un setup, une phase ou la saison de l'utilisateur correspond. Une page
+peut figurer dans dix parcours ; son contenu est unique.
 
-Types de blocs du socle, extraits de la fiche « Comprendre l'EC » :
+**Collection** : `{ id, title, intro, crop, query: { where: {...}, orderBy: ... } }`. Les listes
+« piments pour… » sont **toujours** des collections calculées sur les traits (vision §4), jamais
+des listes écrites à la main. Les classements de `crops/<id>.json` en sont aussi.
+
+**Glossaire** : chaque terme s'ouvre d'un geste depuis n'importe quel texte grâce au balisage
+`[[terme]]`, résolu à l'affichage.
+
+**Navigation** : dérivée, jamais écrite en dur — l'écran « Guide » liste les parcours ; un parcours
+liste ses pages ; précédent / suivant suit le parcours d'où l'on vient ; une page ouverte hors
+parcours (depuis le moteur, le doctor, une fiche) affiche ses parcours d'appartenance.
+
+**Statuts** : `planned` (titre seul, grisé « à venir »), `draft` (rédigée, visible en
+développement), `published`.
+
+**Blocs** : une page est une liste de **blocs typés**, union discriminée Zod sur `type`, un bloc =
+un composant du design system. Types prévus, extraits des fiches de référence :
 
 | Bloc | Contenu | Composant |
 | --- | --- | --- |
@@ -296,14 +280,26 @@ Types de blocs du socle, extraits de la fiche « Comprendre l'EC » :
 | `stepGrid` | étapes numérotées, chacune avec image, titre, microphrase, valeur optionnelle | `StepGrid` |
 | `dosageTable` | lignes : image du stade, stade, sous-titre, dose en très grand dans une puce colorée (Plagron Cocos A+B) | `DosageTable` |
 | `examples` | conversions : « pour 1 L → 1,5 mL A + 1,5 mL B » | `ExamplesList` |
-| `important` | encart : liste ✓ et liste ✗ (« eau seule dans les cubes » / « pas de KNO₃ dans le cube ») | `Callout` + `DoDont` |
+| `important` | encart : liste ✓ et liste ✗ | `Callout` + `DoDont` |
+| `stageStrip` | les stades de développement en images (« mon plant à 2, 4, 8 semaines ») | `StageStrip` |
+| `testProtocol` | un test simple guidé (bocal, boudin, trou d'eau) : matériel, étapes, lecture du résultat | `StepGrid` + `Compare` |
+| `variants` | un même bloc avec des valeurs par culture | rendu du bloc enfant pour la culture courante |
 
-Un nouveau type de bloc = un schéma + un composant. **Jamais de Markdown libre** dans un guide.
-Chaque page et chaque sujet du plan portent un `level` (1, 2 ou 3) ; une page peut aussi marquer
-un bloc `level: 3` pour le replier par défaut au lecteur débutant. Les pages « produit » (dosages
-d'un produit du commerce, ex. Plagron Cocos A+B) sont des pages du chapitre Nutrition avec un
-en-tête `product` (`brand`, `name`, `kind`) ; un éventuel catalogue de produits est *awaiting
-specification*.
+Un nouveau type de bloc = un schéma + un composant. **Jamais de Markdown libre** dans une page.
+Une page peut marquer un bloc `level: 3` pour le replier par défaut au lecteur débutant. Les pages
+« produit » (dosages d'un produit du commerce, ex. Plagron Cocos A+B) portent un en-tête `product`
+(`brand`, `name`, `kind`) ; un éventuel catalogue de produits est *awaiting specification*.
+
+**Validation** (`npm run validate:content`) : chaque référence (page, parcours, collection,
+terme, image) existe ; chaque page est dans au moins un parcours **ou** est appelée par le doctor,
+le moteur, le questionnaire de setup, une phase, une fiche ou le glossaire — pas de page orpheline ;
+aucun cycle de prérequis ; `crops` cohérent avec les blocs `variants` ; les requêtes des
+collections ne référencent que des traits et scores connus de la culture.
+
+**Le socle livre** : les schémas (page, parcours, collection, terme), `content/index.ts`, le
+parcours « Commencer » chargé avec ses pages en `planned`, un terme de glossaire, l'écran
+parcours → pages (grisées si `planned`). Aucune page rédigée : « Comprendre l'EC » sera la
+première, dans la feature 11.
 
 ### 4.4 Diagnostic (plant doctor)
 
@@ -416,11 +412,6 @@ emplacements, graines, planning, plants, préférences) et `photos/`. L'import r
 `schemaVersion` est plus récent que celui de l'app. **Sauvegarde, restauration et récupération ne
 dépendent jamais d'un déblocage payant** (vision §19). Le socle ne livre que ce paragraphe ; il fixe
 le contrat.
-
-Le socle livre pour le guide : le schéma du plan, `index.json` rempli avec les 21 chapitres et
-tous leurs sujets en `planned` (sauf les entrées `feature`), et l'écran de navigation
-chapitres → sujets. Aucune page rédigée : la fiche « Comprendre l'EC » sera la première, dans la
-feature 11.
 
 **Partage externe** (feature 12) : pas de table, pas de réseau propriétaire. Deux cartes composées à
 la volée et envoyées à la feuille de partage de l'OS : *montrer sa plante* (photo, nom, âge) et
@@ -571,14 +562,15 @@ Une fiche, un formulaire, toutes les couches traversées une fois.
 2. **Design system** : `ui/theme` (tokens, polices), `Screen`, `Text`, `Card`, `Button`,
    `TextField`, `Select`, `BrushBanner`, `InfoRow`, `RatingRow`, `PageHeader`, `Annotation`,
    `TintedPanel`, `ModeCard`, `FactCard`, icônes de la fiche.
-3. **Contenu** : schémas Zod (`common`, `enums`, `variety`, `guideIndex`, `guidePage`, `doctor`),
-   `content/index.ts`, `carolina-reaper.json` avec ses images, `guides/index.json` avec les
-   21 chapitres et leurs sujets, `scripts/validate-content.ts`.
+3. **Contenu** : schémas Zod (`common`, `enums`, `crop`, `variety`, `page`, `path`, `collection`,
+   `glossary`, `doctor`), `content/index.ts`, `crops/chili.json`, `carolina-reaper.json` avec ses
+   images, le parcours « Commencer » avec ses pages en `planned`, un terme de glossaire,
+   `scripts/validate-content.ts`.
 4. **Fiche** : route `catalog/[slug]`, écran `features/catalog/VarietyScreen` qui rend la fiche
    Carolina Reaper depuis le JSON validé, en `fr`, avec bascule `en` pour prouver le mécanisme.
    C'est la preuve du design ; validée par capture d'écran. Plus la navigation du guide :
-   `guides/index` (chapitres) et `guides/[chapter]` (sujets, grisés si `planned`), dérivées de
-   `guides/index.json`.
+   `guides/index` (parcours) et `guides/[path]` (pages, grisées si `planned`), dérivées de
+   `content/paths/`.
 5. **Base** : Drizzle + expo-sqlite, table `setups`, migration, repository ; schéma Zod du document
    `Setup` (`domain/setup/schema.ts`) ; `SetupForm` minimal (nom, `location.kind`,
    `environment.kind`, une source de lumière, `container.kind` + volume) en React Hook Form + Zod ;

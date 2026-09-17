@@ -113,6 +113,9 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
     "potMinL":          { "value": 5 },
     "potRecommendedL":  { "range": [10, 15] },
     "pruningTolerance": { "level": "high", "note": { "fr": "Accepte bien la taille" } },  // low | medium | high
+    "droughtTolerance": { "level": "low" },                                               // low | medium | high — « peu d'arrosage »
+    "lateSeason":       { "level": "medium" },                                            // low | medium | high — mûrit encore en automne frais
+    "diseaseResistance": { "tags": ["tmv"], "note": { "fr": "Résistant au TMV" } },       // optionnel ; tags : tmv, tswv, phytophthora, bacterialSpot, nematodes
     "perennial":        { "value": true }                                                  // peut vivre plusieurs années
   },
   "estimated": ["potMinL", "potRecommendedL", "lightNeed.ppfdMin"],
@@ -131,6 +134,7 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
     "breeder":   { "fr": "Ed Currie" },
     "highlight": { "fr": "Ancien record mondial 2013 – 2023" }
   },
+  "lineage": { "family": "aji-fantasy", "role": "variant", "differs": { "fr": "Fruits jaunes" } },   // optionnel : lignée partagée (Aji Fantasy ×5, Sugar Rush ×3, Rocoto ×6)
   "summary": { "fr": "Une plante exigeante, mais incroyablement gratifiante." },
   "closing": { "fr": "Plus qu'un piment, une légende !" },
   "sources": [{ "title": "PuckerButt Pepper Company", "url": "https://…", "supports": ["identity", "scovilleShu"] }],
@@ -162,6 +166,10 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
 - **`plant.heightCm`** est la hauteur *naturelle* ; la hauteur atteignable avec taille est une
   dérivation du moteur (`heightCm.min` et `pruningTolerance`), jamais un champ.
 - **`estimated`** : chemins de `traits` qui sont des estimations ; l'écran préfixe « ~ ».
+- **`lineage`** : `family` (slug partagé), `role` `parent` ou `variant`, `differs` (ce qui
+  change : couleur, taille…). Les fiches d'une même famille partagent leur culture ; l'écran
+  propose « les autres couleurs » et le comparateur les rapproche. Le validateur exige exactement
+  un `parent` par famille.
 - **`text` / `tags`** : `text` s'affiche, `tags` filtrent et recommandent, jamais affichés tels
   quels.
 - **`strengths` / `weaknesses`** : 3 à 5 ; **`tips`** : 3 à 5 ; `icon` du jeu du design system.
@@ -210,6 +218,9 @@ renommage.
   "enums": { "aromaTag": ["…"], "shapeTag": ["…"], "species": ["…"] }
 }
 ```
+
+Les traits `droughtTolerance`, `lateSeason` et `diseaseResistance` alimentent les collections
+« peu d'arrosage », « automne tardif » et « résistants » du [plan du guide](guide-plan.md).
 
 Les extensions de la vision (§24) tiennent dans ce format : tomates = axes `taste`, `acidity`,
 `sweetness`, `productivity`, `earliness`, `smallSpace`, `staking` ; basilics = `aromaIntensity`,
