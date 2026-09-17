@@ -188,6 +188,9 @@ Légende des listes : `Titre · niveau · portée`.
 - Saison courte · 1 · 🌶
 - Prolonger la saison · 2 · 🌶
 - Premières gelées · 1 · ★
+- Résister à un gel léger : ce que « rustique » veut dire pour un piment ◇ · 2 · 🌶
+- Protéger un piment d'un gel léger : voile, paillage, mur, pot rentré une nuit ◇ · 1 · ★
+- Après un gel : la plante est-elle perdue ? ◇ · 1 · ★
 - Dernières gelées · 1 · ★
 - Altitude et saison · 2 · ★
 
@@ -758,6 +761,8 @@ référencées par le parcours Science.)*
 - Capsicum chinense · 1 · 🌶
 - Capsicum frutescens · 1 · 🌶
 - Capsicum pubescens · 1 · 🌶
+- Capsicum flexuosum : le piment qui supporte le gel ◇ · 2 · 🌶
+- Autres espèces rustiques : eximium, cardenasii, chacoense ◇ · 3 · 🌶
 - Espèces sauvages de Capsicum · 2 · 🌶
 - Les piments sauvages dans la nature : chiltepin, où et comment ils poussent ◇ · 1 · 🌶
 - Les oiseaux, disperseurs des piments sauvages ◇ · 1 · 🌶
@@ -862,6 +867,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | Piments qui supportent la sécheresse | `traits.droughtTolerance ≥ medium` *(trait à ajouter)* |
 | Piments pour automne tardif | `traits.lateSeason ≥ medium` *(trait à ajouter)* |
 | Les plus précoces · les plus productifs · les plus faciles · les plus compacts · les plus grands · les plus résistants au froid · les plus décoratifs | tri sur l'axe ou le trait |
+| Piments qui résistent à un gel léger | `traits.frostTolerance ∈ {light, moderate}` — flexuosum, certains pubescens, eximium ; intro : « rustique ≠ tropical » *(trait à ajouter)* |
 | Doux et fruités · agrumes · tropicaux · sucrés · fumés · à manger frais | `taste.aromas.tags ∋ …` ; `taste.uses.tags ∋ fresh` |
 | Doux · modérés · forts · très forts · superhots | tranches de `chili.scovilleShu` |
 | Pour sauces · fermentation · pickles · séchage · poudre · flocons · huile | `taste.uses.tags ∋ …` |
@@ -900,7 +906,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | **4 — Les setups du propriétaire** | parcours Étagère LED, Coco, Baie vitrée, Bac et pot dehors, Pleine terre climat tempéré, Peu d'arrosage — on écrit ce qu'on peut vérifier | 60 |
 | **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 450 |
 
-Total de l'inventaire : **658 pages** et **60 termes**. Le lot 1 conditionne le verdict
+Total de l'inventaire : **663 pages** et **60 termes**. Le lot 1 conditionne le verdict
 expliqué et « ce qui manque pour affiner » ; il précède toute fiche variété au-delà de la première.
 
 ## 7. Outils de l'app (pas des pages)
@@ -947,5 +953,9 @@ Morich · Scotch Bonnet · Trinidad Perfume · Rocotillo (à vérifier).
 **Capsicum frutescens** : Jindungo · Limon Chile · Short Yellow Tabasco · Sili-a-top.
 
 **Capsicum pubescens** : Rocoto (Canario, de Seda, Mini Red, Montúfar, Orange CAP 867, Turbo Pube).
+
+**Espèces sauvages et rustiques** : Capsicum flexuosum (accessions à sourcer) · Capsicum eximium ·
+Capsicum cardenasii · Capsicum chacoense · Capsicum praetermissum · Chiltepin (annuum var.
+glabriusculum).
 
 Retiré : « Habanero Mix » (mélange de graines, pas une variété).

@@ -105,7 +105,8 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   // 7 — Culture : traits universels (ce que le moteur croise avec les setups)
   "traits": {
     "lightNeed":        { "level": "high",   "ppfdMin": 400,  "why": { "fr": "…" } },   // low | medium | high | veryHigh
-    "coldTolerance":    { "level": "low",    "minNightC": 12,  "why": { "fr": "…" } },   // low | medium | high
+    "coldTolerance":    { "level": "low",    "minNightC": 12,  "why": { "fr": "…" } },   // low | medium | high — nuits fraîches
+    "frostTolerance":   { "level": "none",   "minC": 2 },                                  // none | light (≈ −2 °C bref) | moderate (≈ −5 °C bref) — gel
     "heatTolerance":    { "level": "medium", "maxDayC": 35 },                             // low | medium | high
     "shortSeason":      { "level": "low" },                                               // capacité à mûrir en saison courte
     "maturationDays":   { "range": [100, 120], "from": "transplant" },                     // sowing | transplant
@@ -141,7 +142,7 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
 
   // Bloc propre au piment (crop === "chili")
   "chili": {
-    "species": "chinense",                          // annuum | chinense | baccatum | frutescens | pubescens | other
+    "species": "chinense",                          // annuum | chinense | baccatum | frutescens | pubescens | flexuosum | eximium | cardenasii | chacoense | praetermissum | other
     "scovilleShu": { "range": [1400000, 2200000] },
     "burn": { "onset": "slow", "duration": "long" },
     "reproduction": {
@@ -194,7 +195,7 @@ renommage.
 | `accent` | `red`, `orange`, `yellow`, `green`, `purple`, `brown`, `white` | commune |
 | `aromaTag` (piment) | `fruity`, `floral`, `sweet`, `citrus`, `tropical`, `smoky`, `vegetal`, `earthy`, `herbal`, `chocolate`, `cinnamon`, `nutty` | `chili` |
 | `shapeTag` (piment) | `elongated`, `round`, `wrinkled`, `scorpionTail`, `lantern`, `cone`, `bell`, `cherry`, `pod` | `chili` |
-| `species` (piment) | `annuum`, `chinense`, `baccatum`, `frutescens`, `pubescens`, `other` | `chili` |
+| `species` (piment) | `annuum`, `chinense`, `baccatum`, `frutescens`, `pubescens`, `flexuosum`, `eximium`, `cardenasii`, `chacoense`, `praetermissum`, `other` | `chili` |
 | `burnOnset` / `burnDuration` | `fast`, `slow` / `short`, `long` | `chili` |
 
 ### 4.3 La définition d'une culture (`content/crops/chili.json`)
@@ -219,7 +220,9 @@ renommage.
 }
 ```
 
-Les traits `droughtTolerance`, `lateSeason` et `diseaseResistance` alimentent les collections
+`frostTolerance` est distinct de `coldTolerance` : le premier dit si la plante survit à un gel bref
+(flexuosum, certains pubescens), le second si elle produit avec des nuits fraîches. Les traits
+`droughtTolerance`, `lateSeason`, `frostTolerance` et `diseaseResistance` alimentent les collections
 « peu d'arrosage », « automne tardif » et « résistants » du [plan du guide](guide-plan.md).
 
 Les extensions de la vision (§24) tiennent dans ce format : tomates = axes `taste`, `acidity`,
