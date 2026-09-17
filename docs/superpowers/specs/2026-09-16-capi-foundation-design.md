@@ -10,23 +10,36 @@ implémentation. Il servira de point de départ à `SPEC.md`.
 
 ## 1. Le produit en une page
 
-Capi est une application mobile, hors ligne, sans serveur, pour les cultivateurs de piments. Elle
-contient :
+La source du produit est la [vision](../../product/vision.md) du propriétaire (2026-09-17). En une
+phrase : **« Décris où tu peux cultiver. Dis-moi ce que tu aimes et quelles graines tu as. Je te
+montre quoi planter, où et quand, et pourquoi. »** L'app répond à *quoi planter ? où ? quand ?* en
+croisant les espaces de culture, leurs contraintes réelles, le climat et la saison, les graines
+disponibles, les préférences et un catalogue structuré ; puis elle accompagne : Découvrir →
+Planifier → Planter → Suivre → Diagnostiquer → Partager. Hors ligne, sans serveur, piments d'abord.
 
-| # | Feature | État après le socle |
-| --- | --- | --- |
-| 1 | Catalogue des variétés (fiches éditoriales) | une fiche rendue ; le format est fixé |
-| 2 | Guide de culture : 21 chapitres, ~190 sujets ([plan](../../content/guide-outline.md)) | plan chargé et validé ; aucune page rédigée |
-| 3 | Plant doctor : diagnostic par symptômes, recherche | format fixé, aucun contenu |
-| 4 | Setups de culture composables (mes emplacements) | table `setups` + schéma des blocs + formulaire minimal + liste ; 16 modèles en feature |
-| 5 | Profil de goûts (arômes, piquant, aspect, rapidité) | table définie, pas d'écran |
-| 6 | Recommandations de variétés par setup, phases et goûts | une fonction pure (`modesForSetup`) |
-| 7 | Short-lists et décisions « je cultive X dans Y » | tables définies |
-| 8 | Plants, phases (changement de setup au fil de l'année), timeline d'événements | tables définies |
-| 9 | Photos de suivi, copie dans la galerie | table définie |
-| 10 | Partage social d'une carte prête (variété, sol, âge…) | rien |
-| 11 | Sauvegarde : export/import d'archive + backup système | format d'archive défini |
-| 12 | Sauvegarde directe Google Drive / iCloud | rien — feature ultérieure |
+Features, dans l'ordre de priorité du MVP (vision §22) :
+
+| # | Feature | Vision | État après le socle |
+| --- | --- | --- | --- |
+| 1 | UX très visuelle et lisible (design system) | §2, §3 | tokens, polices, composants de la fiche |
+| 2 | Catalogue piments : recherche, filtres, tris, classements, comparaison | §4, §5, §7 | une fiche rendue ; format, axes et filtres définis par la culture |
+| 3 | Mes graines : ❤️ ça m'intéresse / 📦 j'ai les graines | §8 | table définie |
+| 4 | Setups de culture composables (lieux) | §9, §10, §11, §12 | table `setups` + schéma des blocs + formulaire minimal + liste ; modèles en feature |
+| 5 | Emplacements : libre / en réflexion / planifié / planté ; candidats | §13 | tables définies |
+| 6 | Recommandations quoi / où / quand, expliquées | §14, §15 | contrat du moteur (section 11) + première fonction pure |
+| 7 | Fiches variétés mobiles (dix sections, mode expert) | §6 | la fiche Carolina Reaper |
+| 8 | Plants, phases, suivi photo, timeline visuelle | §16 | tables définies |
+| 9 | Sauvegarde fiable : export/import + backup système ; jamais derrière le paywall | §19 | format d'archive défini |
+| 10 | Plant doctor : part de ce qu'on voit, actions simples, plusieurs diagnostics possibles | §17 | *secondaire* — format fixé |
+| 11 | Guides : mini-guides visuels, puis le livre en 21 chapitres | §18 | *secondaire* — plan chargé, aucune page |
+| 12 | Partage externe : montrer sa plante / demander de l'aide | §20 | *secondaire* — rien |
+| 13 | Accès gratuit / payant (freemium à déblocage simple) | §21 | contenu et features portent un `access` ; rien de payant dans le socle |
+| 14 | Sauvegarde directe Google Drive / iCloud | — | ultérieure |
+
+Hors MVP, explicitement reportés mais que le modèle de contenu doit permettre (vision §23) : site
+public, livres, fiches papier automatisées, QR codes, réseau social propriétaire, analyse IA des
+photos, agrégation statistique. Le contenu étant du JSON dans le repo, indépendant de React Native,
+il est réutilisable par un site ou un générateur de fiches sans changement.
 
 Contraintes de produit décidées le 2026-09-16 :
 
@@ -56,7 +69,7 @@ Contraintes de produit décidées le 2026-09-16 :
   textuelles pour tous ; le contenu porte un **niveau** (`level` 1 débutant · 2 confirmé · 3 expert)
   sur chaque sujet du guide et chaque page, et le niveau détail des fiches est la couche experte.
   La façon dont l'app construit une **progression** (parcours, niveau lecteur, ce qui est montré ou
-  replié) n'est pas encore spécifiée (section 11) ; le contenu est prêt pour elle.
+  replié) n'est pas encore spécifiée (section 13) ; le contenu est prêt pour elle.
 - **Les piments ne sont que le commencement** (décidé le 2026-09-17, hors MVP). À terme un sélecteur
   de plantes ajoutera tomates, aromatiques, médicinales… (liste non définitive) ; le guide généraliste
   restera illustré par les piments, mais certains conseils s'ajusteront selon la plante choisie.
@@ -176,8 +189,8 @@ et énumérations sont indépendants de la langue. Le type `LocalizedText` et so
 
 ### 4.2 Variété
 
-La structure complète — dix sections dans l'ordre d'affichage, modèle JSON, énumérations partagées,
-définition des modes de culture, pipeline de rédaction — est dans
+La structure complète — dix sections dans l'ordre d'affichage (vision §6), modèle JSON, énumérations
+partagées, définition d'une culture, pipeline de rédaction — est dans
 [docs/content/variety-card-structure.md](../../content/variety-card-structure.md), établie le
 2026-09-17 à partir des prompts du propriétaire ([recherche](../../content/prompts/variety-research.md),
 [fiche visuelle](../../content/prompts/variety-visual-card.md)). Ce qui compte pour l'architecture :
@@ -185,24 +198,32 @@ définition des modes de culture, pipeline de rédaction — est dans
 - **Deux niveaux dans une fiche** : le *visuel* (notes, chiffres, microphrases — obligatoire) et le
   *détail* (justification de chaque note, provenance documenté/estimé, sources — derrière « En savoir
   plus »). Une seule source de vérité, un seul fichier `content/varieties/<id>.json`.
-- **Cinq évaluations** (goût, force, rapidité, facilité, productivité), notes de 1 à 5 par pas de 0,5,
-  chacune avec une microphrase et une justification.
-- **Modes de culture notés** : `outdoorShortSummer`, `windowsill`, `prunedCompact`, `ledTent`
-  obligatoires ; `greenhouse`, `outdoorLongSummer` optionnels. C'est ce bloc que le moteur de
-  recommandation croise avec les setups de l'utilisateur (`modesForSetup`).
+- **Six gros scores** pour le piment (goût, force, précocité, facilité, productivité, petit pot),
+  définis par la culture (`crops/chili.json`), de 1 à 5 par pas de 0,5, chacun avec une microphrase
+  et une justification. **La force n'est jamais un bonus** : score descriptif, confronté à la
+  préférence.
+- **Critères universels, pas contextuels** (vision §4) : on ne stocke pas « adapté à 30 cm » ni
+  « adapté à l'Auvergne » mais des **traits** — hauteur, largeur, port, besoin lumineux (niveau +
+  PPFD min), tolérance au froid et à la chaleur, saison courte, maturation, volume racinaire, pot
+  minimum et recommandé, tolérance à la taille, pérennité. C'est le moteur qui croise ces traits
+  avec chaque setup et produit un verdict expliqué (section 11). Le bloc « modes de culture » de
+  la v1 est retiré.
+- **Conseils** (3 à 5 microphrases) et **mode expert** (identité, reproduction, Scoville précis,
+  justifications, sources) ; `access` (`free` / `premium`) et `level` (1–3) sur chaque fiche.
 - **Données affichées et données de calcul séparées** : `text` (localisé, affiché) à côté de
   `tags` / `range` / `onset` (énumérations, jamais affichées telles quelles). Les énumérations
   (`aromaTag`, `colorTag`, `shapeTag`, `useTag`…) sont partagées avec le profil de goûts.
 - **Provenance** : `estimated[]` liste les faits qui sont des estimations ; l'écran les préfixe
   d'un « ~ ».
-- Bornes validées : 4 lignes d'identité, 5 évaluations, 5 informations clés, 3 lignes de
-  reproduction, 4 lignes de fruit visibles, 4 à 6 points forts, 4 à 6 faiblesses, une accroche, une
-  phrase de fin.
+- Bornes validées : 6 scores, 3 lignes de plante, 3 lignes de fruit, 3 à 4 lignes de goût, 5 à 7
+  traits visibles, 3 à 5 points forts, 3 à 5 faiblesses, 3 à 5 conseils, une accroche.
 
 ### 4.3 Guide
 
 Le guide est **un livre à lire** : une entrée de l'app parmi d'autres (plant doctor, mes emplacements
-de culture, choisir mon piment, suivre mes cultures…), pas l'organisation de l'app. Son plan —
+de culture, choisir mon piment, suivre mes cultures…), pas l'organisation de l'app, et il reste
+**secondaire par rapport au planificateur** (vision §18) : les premiers contenus seront des
+mini-guides très visuels (coco, hydro, living soil, pH, EC, lumière, arrosage…). Son plan —
 21 chapitres, environ 190 sujets — est un
 brouillon du propriétaire daté du 2026-09-17 ([docs/content/guide-outline.md](../../content/guide-outline.md))
 et **peut évoluer** : il est donc une donnée, pas du code. Réorganiser le guide = éditer un fichier.
@@ -276,11 +297,19 @@ specification*.
 
 ### 4.4 Diagnostic (plant doctor)
 
-`content/doctor/*.json` : un graphe de nœuds. Nœud `question` : `{ id, type: "question", text,
-answers: [{ label, next }] }`. Nœud `diagnosis` : `{ id, type: "diagnosis", title, causes[],
-remedies[], relatedGuides[], page }`. Une liste `symptoms` taggée alimente la recherche texte. La
-validation vérifie que chaque `next` et chaque `relatedGuides` pointe vers un nœud ou un guide
-existant.
+Le diagnostic **part de ce que l'utilisateur voit** (feuilles jaunes, tombantes, taches, pointes
+brûlées, trous, insectes, moisissure, croissance lente) et **propose plusieurs diagnostics possibles
+plutôt qu'une fausse certitude** (vision §17).
+
+`content/doctor/*.json` : un graphe de nœuds. Nœud `observe` : un symptôme d'entrée, avec grande
+photo. Nœud `question` : `{ id, type: "question", text, image?, answers: [{ label, image?, next }] }`.
+Nœud `action` : une consigne très simple à faire avant de répondre (« Regarde sous la feuille »,
+« Mets un doigt dans le substrat »), avec image, puis ses réponses. Nœud `result` : `{ id, type:
+"result", candidates: [{ diagnosis, likelihood: "likely" | "possible" | "unlikely" }] }` — une liste
+ordonnée, jamais un seul verdict. Chaque `diagnosis` : `{ id, title, causes[], remedies[],
+relatedGuides[], page }`. Une liste `symptoms` taggée alimente la recherche texte. La validation
+vérifie que chaque `next`, `diagnosis` et `relatedGuides` pointe vers un nœud, un diagnostic ou
+un guide existant, et qu'aucun chemin ne boucle.
 
 Une `diagnosis` renvoie vers une **page de diagnostic** (`content/doctor/pages/<id>.json`), en
 blocs comme un guide, avec les types propres au diagnostic, extraits de la fiche « Carence en
@@ -333,47 +362,55 @@ Le sélecteur de plantes est hors MVP ; le socle se contente de ne rien lui ferm
 SQLite via expo-sqlite, schéma Drizzle dans `src/db/schema.ts`, migrations générées par
 `drizzle-kit` dans `src/db/migrations/`, appliquées au démarrage par `useMigrations`.
 
-Le modèle des **setups de culture, plants, phases, événements et photos** est défini dans
-[2026-09-17-growing-setup-model-design.md](2026-09-17-growing-setup-model-design.md) : un setup
-est une composition de blocs indépendants et optionnels (emplacement, environnement, lumière,
-contenant, substrat, irrigation, nutrition, climat, ventilation, contraintes, objectifs) stockée en
-document JSON validé par Zod ; un plant traverse des phases, chaque phase utilise un setup. Ce
-document a remplacé la table `zones` du 2026-09-16, qui ne représentait qu'« un pot + du terreau +
-une lampe ».
+Le modèle des **setups de culture (lieux), emplacements, plants, phases, événements et photos** est
+défini dans [2026-09-17-growing-setup-model-design.md](2026-09-17-growing-setup-model-design.md) :
+un setup est une composition de blocs indépendants et optionnels (emplacement, environnement,
+lumière, contenant, substrat, irrigation, nutrition, climat, ventilation, contraintes, objectifs)
+stockée en document JSON validé par Zod ; un lieu contient des emplacements ; un plant traverse
+des phases, chaque phase sur un setup et, souvent, un emplacement. Ce modèle a remplacé la table
+`zones` du 2026-09-16.
 
 | Table | Colonnes | Notes |
 | --- | --- | --- |
-| `setups` | `id`, `name`, `blocks` (JSON `Setup`, `schemaVersion`), `archived`, `createdAt`, `updatedAt` | `domain/recommend/modesForSetup` traduit un setup en modes de culture notés sur les fiches |
-| `plants` | `id`, `crop`, `varietyId?`, `customVariety?`, `nickname?`, `count`, `origin`, `startedAt`, `status`, `endedAt?`, `endReason?`, `notes` | un individu ou un lot ; `crop` = celle de la variété, ou explicite en variété libre ; une vivace reste active plusieurs années |
-| `phases` | `id`, `plantId`, `position`, `kind` (ouvert), `setupId`, `startedAt`, `plannedEndAt?`, `endedAt?`, `notes` | la phase courante est celle sans `endedAt` ; déplacer = clore + ouvrir |
+| `setups` | `id`, `name`, `blocks` (JSON `Setup`, `schemaVersion`), `archived`, `createdAt`, `updatedAt` | un lieu de culture (vision §9) |
+| `slots` | `id`, `setupId`, `label`, `position`, `overrides?` (JSON : contenant ou volume propre à l'emplacement) | « étagère = 4 pots = 4 emplacements » (vision §13) ; l'état libre / en réflexion / planifié / planté est **dérivé** (candidats, plants) |
+| `candidates` | `id`, `slotId`, `varietyId`, `note?`, `addedAt` | les variétés en réflexion pour un emplacement |
+| `seeds` | `varietyId`, `crop`, `status` (`interested` / `owned`), `updatedAt` | Mes graines (vision §8) ; pas de stock |
+| `plants` | `id`, `crop`, `varietyId?`, `customVariety?`, `nickname?`, `count`, `origin`, `status` (`planned` / `active` / `ended`), `startedAt?`, `endedAt?`, `endReason?`, `notes` | `planned` = marqué comme prévu sur un emplacement ; `active` = confirmé planté |
+| `phases` | `id`, `plantId`, `position`, `kind` (ouvert), `setupId`, `slotId?`, `startedAt`, `plannedEndAt?`, `endedAt?`, `notes` | la phase courante est celle sans `endedAt` ; déplacer = clore + ouvrir |
 | `events` | `id`, `plantId`, `at`, `kind` (ouvert), `data` (JSON), `note?` | la timeline factuelle |
-| `photos` | `id`, `plantId`, `at`, `localUri`, `galleryAssetId?`, `caption?` | `localUri` = dossier privé ; `galleryAssetId` = copie galerie |
-| `taste_profile` | une ligne **par culture** : `crop`, `prefs` (JSON validé par le schéma de goûts de la culture : pour `chili`, `heatMin`, `heatMax`, `aromas`, `appearance`, poids des axes) | |
-| `shortlists` | `id`, `name`, `createdAt` | |
-| `shortlist_items` | `id`, `shortlistId`, `varietyId`, `setupId?`, `note`, `decided` | `decided` = « je le cultive là » → crée un plant et sa première phase |
+| `photos` | `id`, `plantId`, `at`, `localUri`, `galleryAssetId?`, `heightCm?`, `caption?` | une photo enregistre d'elle-même date, âge, variété, emplacement (dérivés) ; hauteur et note optionnelles |
+| `taste_profile` | une ligne **par culture** : `crop`, `prefs` (JSON validé par le schéma de goûts de la culture : pour `chili`, plage de force recherchée, arômes, poids de facilité, productivité, précocité, décoratif) | |
+| `entitlements` | `key`, `grantedAt`, `source` | déblocages payants (feature 13) ; jamais requis pour `domain/backup` |
 
 Règles :
 
 - `varietyId` référence l'`id` du contenu, jamais une copie des données de la fiche.
 - Le socle ne crée que `setups` ; les autres tables sont **définies** (ici et dans le document des
   setups) et créées par la feature qui les utilise, avec leur migration.
+- Les short-lists du 2026-09-16 n'existent plus : Mes graines (`seeds`) et les candidats par
+  emplacement (`candidates`) les remplacent (vision §8, §13).
 - Les blocs d'un setup sont un document JSON validé par Zod (`schemaVersion`) : ajouter un champ à
   un bloc modifie un schéma, pas une migration SQL. Les `kind` sont des énumérations **ouvertes** :
   valeur connue proposée et comprise par le moteur, ou chaîne libre acceptée et neutre.
 - Identifiants : chaînes UUID générées côté app (`expo-crypto`).
 
-**Archive de sauvegarde** (`domain/backup`, feature 11) : un ZIP contenant `manifest.json`
-(`schemaVersion`, `appVersion`, `exportedAt`), `data.json` (dump de toutes les tables) et `photos/`.
-L'import refuse une archive dont `schemaVersion` est plus récent que celui de l'app. Le socle ne
-livre que ce paragraphe ; il fixe le contrat.
+**Archive de sauvegarde** (`domain/backup`, feature 9) : un ZIP contenant `manifest.json`
+(`schemaVersion`, `appVersion`, `exportedAt`), `data.json` (dump de toutes les tables — lieux,
+emplacements, graines, planning, plants, préférences) et `photos/`. L'import refuse une archive dont
+`schemaVersion` est plus récent que celui de l'app. **Sauvegarde, restauration et récupération ne
+dépendent jamais d'un déblocage payant** (vision §19). Le socle ne livre que ce paragraphe ; il fixe
+le contrat.
 
 Le socle livre pour le guide : le schéma du plan, `index.json` rempli avec les 21 chapitres et
 tous leurs sujets en `planned` (sauf les entrées `feature`), et l'écran de navigation
 chapitres → sujets. Aucune page rédigée : la fiche « Comprendre l'EC » sera la première, dans la
-feature 2.
+feature 11.
 
-**Partage social** (feature 10) : pas de table. Une carte composée à la volée (variété, setup de la
-phase courante, âge en jours, dernier événement, photo) rendue par `ui/` et capturée en image.
+**Partage externe** (feature 12) : pas de table, pas de réseau propriétaire. Deux cartes composées à
+la volée et envoyées à la feuille de partage de l'OS : *montrer sa plante* (photo, nom, âge) et
+*demander de l'aide* (photo + ce que l'app sait déjà : variété, setup de la phase courante, âge,
+derniers événements).
 
 ## 6. Design system
 
@@ -532,20 +569,24 @@ Une fiche, un formulaire, toutes les couches traversées une fois.
    `environment.kind`, une source de lumière, `container.kind` + volume) en React Hook Form + Zod ;
    liste réactive (`useLiveQuery`) sous `settings/setups` ; un modèle de setup dans
    `content/setups/` pour prouver le mécanisme.
-6. **Domaine** : `domain/recommend/modesForSetup.ts` — traduit un setup en modes de culture.
-   Première fonction pure, testée : étagère LED + hauteur max → `ledTent` + `prunedCompact` ;
-   fenêtre → `windowsill` ; jardin été court sans abri → `outdoorShortSummer` ; serre →
-   `greenhouse` ; setup vide → `[]`. Plus le schéma qui refuse `volumeL` en pleine terre.
+6. **Domaine** : les deux premières fonctions pures du moteur (section 11), testées :
+   `usablePlantHeightCm(setup)` — hauteur totale − pot − lampe − distance lampe/plante (vision
+   §11), `null` si une donnée manque ; et `checkHeight(variety, setup, pruning)` — le premier
+   critère d'adaptation, qui rend `{ status: "ok" | "warn" | "no", reason }` (« bonne hauteur »,
+   « taille légère conseillée », « trop haute pour cet espace »). Plus le schéma qui refuse
+   `volumeL` en pleine terre.
 7. **État** : store Zustand de langue, persisté ; réglage dans `settings`.
-8. **Tests** : validation du contenu (et un fichier volontairement invalide rejeté), `modesForSetup`,
+8. **Tests** : validation du contenu (et un fichier volontairement invalide rejeté),
+   `usablePlantHeightCm` et `checkHeight` (dont le cas « donnée manquante » et le cas « refuse »),
    schéma `Setup` (un document invalide rejeté), rendu de `RatingRow`, soumission de `SetupForm`.
 9. **Méthode** : `AGENTS.md`, `CLAUDE.md`, `TODO.md`, `SPEC.md`, `README.md`, cinq ADR, CI, dépôt
    GitHub, premier push.
 
 Hors socle, listés dans `TODO.md` comme features à spécifier chacune par brainstorming → spec →
-plan : catalogue complet, pages du guide (chapitre par chapitre), plant doctor, goûts, recommandations, short-lists, cultures et
-timeline, photos et galerie, partage, export/import, Drive direct, thème sombre, langues `de`/`es`/`it`,
-build iOS.
+plan, dans l'ordre de priorité de la section 1 : catalogue (recherche, filtres, classements,
+comparaison), Mes graines, setups complets (presets, sliders, calendrier), emplacements et
+candidats, moteur quoi / où / quand, plants et suivi photo, sauvegarde ; puis plant doctor, guides,
+partage, accès payant, Drive direct, thème sombre, langues `de`/`es`/`it`, build iOS.
 
 ## 10. Tests et gestion d'erreur
 
@@ -561,12 +602,54 @@ build iOS.
   champ) ; en production le contenu est validé en CI donc réputé valide. Une migration qui échoue
   bloque l'app sur un écran d'erreur explicite plutôt que de continuer sur un schéma inconnu.
 
-## 11. Ce que cette spec ne décide pas
+## 11. Moteur de recommandation : le contrat
+
+Le moteur (feature 6, `domain/recommend/`) répond à *quoi planter ici, et quand* pour un
+emplacement, à partir des traits universels des variétés, du setup, du profil de goûts et de
+Mes graines (vision §14, §15). Ce que le socle fixe, sans écrire les formules :
+
+- **Deux étages, l'adaptation d'abord.** *Adaptation* = compatibilité réelle : hauteur végétale
+  utile, volume ou surface racinaire, lumière (PPFD ou heures de soleil, par saison), climat et
+  fenêtre de saison, substrat, températures, taille acceptée. *Préférences* = goût, force recherchée,
+  facilité ; éventuellement productivité, précocité, décoratif. **Un excellent goût ne compense
+  jamais une incompatibilité majeure** : un critère d'adaptation en `no` plafonne le verdict.
+- **Un verdict expliqué, jamais un score seul** : `{ verdict: "great" | "good" | "limited" | "no",
+  checks: [{ criterion, status: "ok" | "warn" | "no", reason }], preferences: [...], expert: {...} }`
+  → « Très adaptée · ✅ bonne hauteur · ✅ bon volume de pot · ✅ lumière suffisante · ✅ très précoce ·
+  ⚠️ taille légère conseillée ». Le détail horticole (valeurs comparées) est dans `expert`.
+- **Quand** : pour un emplacement extérieur, le moteur propose un calendrier (démarrage intérieur,
+  sortie, récolte probable) à partir des gelées, de la durée de saison, de `maturationDays` et d'un
+  éventuel démarrage intérieur (vision §12).
+- **Survivre n'est pas produire** : la lumière est jugée sur la capacité à *fleurir, nouer et
+  mûrir*, pas à maintenir la plante.
+- **Une fonction pure par critère** (`checkHeight`, `checkRootVolume`, `checkLight`,
+  `checkSeason`, `checkTemperature`, `checkPruning`), chacune testée avec un cas qui la fait
+  refuser ; `recommend(variety, setup, slot, prefs, crop)` les compose. Le moteur reçoit la
+  définition de la culture ; il ne connaît pas le piment.
+- Les **formules et seuils** (PPFD par niveau de besoin, volumes racinaires, marges de saison) sont
+  la matière de la feature 6, avec des sources agronomiques, et ne sont pas décidés ici.
+
+## 12. Accès gratuit et payant
+
+Freemium à déblocage simple, pas d'abonnement obligatoire (vision §21). Ce que le socle prépare :
+
+- Le contenu porte `access: "free" | "premium"` (variétés, pages de guide) ; les features
+  avancées (filtres, comparaison avancée, recommandations approfondies, planification avancée) sont
+  identifiées par une clé d'`entitlement`.
+- Le gratuit est réellement utile et **toujours** : créer ses setups, découvrir le catalogue,
+  essayer les recommandations, suivre ses cultures, prendre ses photos, **sauvegarder et
+  restaurer**. Aucune de ces fonctions ne vérifie un déblocage.
+- Le mécanisme d'achat (StoreKit / Google Play Billing via une librairie, ce qui exigera un
+  development build) est la feature 13 ; le socle ne livre que le champ `access` et la table
+  `entitlements`, vides de sens tant que tout est gratuit.
+
+## 13. Ce que cette spec ne décide pas
 
 - Le contenu réel du catalogue, des pages du guide et du diagnostic : produit par feature, fiche
   par fiche. Le plan du guide lui-même est un brouillon et évoluera avec le contenu.
-- L'algorithme de scoring des recommandations au-delà de `modesForSetup` (capacité lumineuse
-  survivre/produire, volume racinaire, fenêtre de saison, facteur limitant) : feature 6.
+- Les formules et seuils du moteur au-delà de `checkHeight` (section 11) : feature 6.
+- L'interface de composition d'un setup (presets, cartes, sliders non linéaires, niveaux de PPFD
+  approximatifs) : brainstorming de la feature 4. Décidé : pas de formulaire long.
 - Le détail des écrans autres que la fiche variété et le formulaire minimal de setup.
 - Le thème sombre, les langues au-delà de `fr`/`en`, iOS.
 - **Le sélecteur de plantes** (tomates, aromatiques, médicinales…) : hors MVP. Décidé : `crop`

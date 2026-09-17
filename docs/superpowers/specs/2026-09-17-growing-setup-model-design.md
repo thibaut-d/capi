@@ -1,7 +1,9 @@
 # Modèle des setups de culture : design
 
 Date : 2026-09-17. Statut : proposition en réponse au cahier des charges du propriétaire
-(16 cas réels), en attente de sa validation. Remplace la section 5 « zones » de la
+(16 cas réels), complétée le même jour par la [vision produit](../../product/vision.md) (§9 à §13 :
+presets, niveaux de PPFD, hauteur végétale utile, taille acceptée, localisation approximative,
+emplacements). En attente de validation. Remplace la section 5 « zones » de la
 [spec du socle](2026-09-16-capi-foundation-design.md) et le modèle Plant → Setup unique.
 
 ## 1. Ce que le modèle actuel ne sait pas faire
@@ -76,7 +78,8 @@ type Setup = {
   environment?: {
     kind: Open<'openRoom'|'shelf'|'tent'|'greenhouse'|'miniGreenhouse'|'coldFrame'|'openAir'|'shelter'|'counterUnit'>;
     dimensionsCm?: { length?: number; width?: number; height?: number };
-    usableHeightCm?: number;                 // ex. 1 : 30–46 cm
+    heightCm?: number;                       // hauteur totale de l'espace (étagère, tente)
+    usableHeightCm?: number;                 // saisie directe si l'utilisateur la connaît ; sinon dérivée
     temporary?: boolean;                     // ex. 9 : mini-serre de démarrage
     heated?: boolean;                        // ex. 3 : maison chauffée ; ex. 10 : serre froide
   };
@@ -85,7 +88,9 @@ type Setup = {
       kind: Open<'sun'|'window'|'led'|'fluorescent'|'hps'>;
       label?: string;                        // « barres latérales »
       powerW?: number;
-      ppfd?: number;
+      ppfdLevel?: Open<'250'|'300'|'400'|'600'|'800'|'1000+'>;   // niveau approximatif (vision §10)
+      ppfd?: number;                         // valeur précise, facultative
+      fixtureHeightCm?: number;              // épaisseur de la lampe (calcul de hauteur utile)
       dli?: number;
       photoperiodH?: number;
       distanceCm?: number;
@@ -101,6 +106,8 @@ type Setup = {
     diameterCm?: number;
     heightCm?: number;
     depthCm?: number;                        // pleine terre, bac : profondeur disponible
+    surfaceM2?: number;                      // grand bac, pleine terre (vision §10)
+    spacingCm?: number;                      // pleine terre : espacement entre plants
     count?: number;                          // ex. 1 : 4 pots ; ex. 2 : 12 emplacements
     shared?: boolean;                        // volume partagé entre plusieurs plants
     material?: Open<'plastic'|'fabric'|'terracotta'|'wood'|'concrete'|'metal'>;
@@ -127,6 +134,10 @@ type Setup = {
   };
   climate?: {
     kind?: Open<'temperate'|'continental'|'oceanic'|'mediterranean'|'indoorControlled'>;
+    approxLocation?: { lat: number; lon: number };   // arrondi à ~10 km ; ne quitte jamais l'appareil
+    altitudeM?: number;
+    exposure?: Open<'fullSun'|'partialShade'|'shade'>;
+    indoorStart?: boolean;                   // démarrage en intérieur possible (calendrier)
     seasonWeeks?: number;                    // semaines favorables dehors
     lastFrost?: string;                      // 'MM-DD'
     firstFrost?: string;
@@ -139,6 +150,10 @@ type Setup = {
     humidity?: Open<'low'|'medium'|'high'>;
   };
   ventilation?: { extraction?: boolean; circulation?: boolean; openable?: boolean };
+  management?: {
+    pruningAccepted?: Open<'none'|'light'|'strong'>;   // vision §11 : aucune / légère / forte
+    timeBudget?: Open<'minimal'|'regular'|'daily'>;
+  };
   constraints?: Array<{
     kind: Open<'maxHeight'|'maxWidth'|'surface'|'rootVolume'|'drought'|'wind'|'frost'|'heat'|'overheating'|'lowLight'|'shortDays'|'humidity'|'noWatering'|'shortSeason'|'noise'|'power'|'children'|'lowMaintenance'|'crowding'|'custom'>;
     value?: number; unit?: string; label?: string;
@@ -168,28 +183,43 @@ champs stockés :
 
 | Dérivation | À partir de |
 | --- | --- |
-| modes de culture de la fiche variété (`outdoorShortSummer`, `windowsill`, `prunedCompact`, `ledTent`, `greenhouse`, `outdoorLongSummer`) | `location`, `environment`, `light.sources[].kind`, `climate.seasonWeeks`, `constraints.maxHeight` |
+| **hauteur végétale utile** = hauteur totale − pot − lampe − distance lampe/plante (vision §11) | `environment.heightCm` ou `usableHeightCm`, `container.heightCm`, `light.sources[].fixtureHeightCm`, `distanceCm`, `constraints.maxHeight` |
+| verdict d'adaptation par critère (hauteur, racines, lumière, saison, températures, taille) confronté aux traits universels de la variété | tout le setup + `management.pruningAccepted` |
+| calendrier : démarrage intérieur, sortie, récolte probable (vision §12) | `climate.lastFrost`, `firstFrost`, `seasonWeeks`, `indoorStart`, `approxLocation`, `altitudeM` + `maturationDays` de la variété |
 | capacité lumineuse : *germer / survivre / grandir* vs *produire et mûrir* | `light` (PPFD, DLI, photopériode, heures de soleil, orientation, saison) |
 | volume racinaire disponible | `container` (volume, partage, comptage) ou `medium.soil.depthCm` en pleine terre |
 | fenêtre de saison | `climate.lastFrost`, `firstFrost`, `seasonWeeks`, `environment.heated` |
 | facteur limitant | le minimum des capacités ci-dessus, pondéré par `objectives` |
 
-`modesForSetup(setup)` est la première de ces fonctions, livrée dans le socle.
+`usablePlantHeightCm(setup)` et `checkHeight(variety, setup, pruning)` sont les deux premières de ces fonctions, livrées dans le socle ([spec §11](2026-09-16-capi-foundation-design.md)).
 
-## 4. Plant, phases, setups
+## 4. Lieux, emplacements, plants, phases
 
 ```
-setups        id, name, blocks (JSON Setup), archived, createdAt, updatedAt
-plants        id, varietyId? (contenu) | customVariety?, nickname?, count (défaut 1),
-              origin (open: seed|cutting|purchased|overwintered), startedAt, status (active|ended),
-              endedAt?, endReason?, notes
+setups        id, name, blocks (JSON Setup), archived, createdAt, updatedAt        — un lieu
+slots         id, setupId, label, position, overrides? (JSON : contenant/volume propre)  — un emplacement
+candidates    id, slotId, varietyId, note?, addedAt                                 — en réflexion
+seeds         varietyId, crop, status (interested|owned), updatedAt                 — Mes graines
+plants        id, crop, varietyId? | customVariety?, nickname?, count (défaut 1),
+              origin (open: seed|cutting|purchased|overwintered),
+              status (planned|active|ended), startedAt?, endedAt?, endReason?, notes
 phases        id, plantId, position (ordre), kind (open: germination|seedling|vegetative|acclimation|
               outdoor|flowering|fruiting|ripening|overwintering|dormant|regrowth|custom),
-              setupId, startedAt, plannedEndAt?, endedAt?, notes
+              setupId, slotId?, startedAt, plannedEndAt?, endedAt?, notes
 events        id, plantId, at, kind (open: sowing|germination|transplant|repot|prune|pinch|flower|
               fruitSet|harvest|move|feed|water|treatment|measure|note|custom), data (JSON), note?
-photos        id, plantId, at, localUri, galleryAssetId?, caption?
+photos        id, plantId, at, localUri, galleryAssetId?, heightCm?, caption?
 ```
+
+- **Un lieu contient des emplacements** (vision §13) : « étagère = 4 pots = 4 emplacements ». Un
+  `slot` hérite des blocs du setup et peut en surcharger le contenant (un pot de 7 L parmi des 11 L).
+  Créer un setup avec `container.count = 4` crée quatre emplacements. L'état d'un emplacement est
+  **dérivé**, jamais stocké : *planté* si une phase active y pointe ; *planifié* si un plant
+  `planned` y pointe ; *en réflexion* s'il a des candidats ; sinon *libre*.
+- **Depuis un emplacement libre** : Mes graines | Favoris | Catalogue → l'app propose les variétés
+  les plus adaptées ; l'utilisateur ajoute des candidats, compare, choisit, marque comme prévu
+  (plant `planned` + phase sur cet emplacement, `startedAt` vide), confirme comme planté (plant
+  `active`, `startedAt` renseigné, événement `sowing` ou `transplant`).
 
 - **Un plant** est un individu ou un lot (`count`), d'une variété du catalogue ou d'une variété
   libre (`customVariety`), et vit de `startedAt` à `endedAt`. Une vivace (cas 13) est un plant
@@ -205,8 +235,8 @@ photos        id, plantId, at, localUri, galleryAssetId?, caption?
   phases, que `overwintering`/`regrowth` et `startedAt`/`endedAt` expriment déjà. Si un jour on veut
   grouper des plants (« saison 2027 étagère »), une table `groups` + `plantId ↔ groupId` s'ajoute
   sans toucher à ce qui précède. Décision réversible, coût nul.
-- **Le lien avec les short-lists** (feature 7) : « je cultive X dans Y » crée un plant avec une
-  première phase sur le setup Y.
+- **Une photo enregistre d'elle-même** date, âge (depuis `startedAt`), variété et emplacement (par
+  la phase courante) ; hauteur, note et événement sont optionnels (vision §16).
 
 ## 5. Modèles de setup (contenu du repo)
 
@@ -246,18 +276,19 @@ lampe de bureau et pour objectif « faire plaisir à ma fille » se décrit sans
   document), un `SetupForm` minimal — nom, `location.kind`, `environment.kind`, une source de
   lumière, `container.kind` + volume — qui prouve le stockage d'un document validé, et la liste
   réactive.
-- `modesForZone` devient **`modesForSetup(setup: Setup): Mode[]`** — première fonction pure, avec
-  ses tests : étagère LED + maxHeight → `ledTent` + `prunedCompact` ; fenêtre → `windowsill` ;
-  jardin été court sans abri → `outdoorShortSummer` ; serre → `greenhouse` ; setup vide → `[]`.
-- Les tables `plants`, `phases`, `events`, `photos` sont définies ici et créées par les features 8
-  et 9 avec leurs migrations.
+- **`usablePlantHeightCm(setup)`** (hauteur totale − pot − lampe − distance, `null` si une donnée
+  manque) et **`checkHeight(variety, setup, pruning)`** (`ok` / `warn` / `no` + raison) — les deux
+  premières fonctions pures du moteur, testées, dont le cas qui refuse.
+- Les tables `slots`, `candidates`, `seeds`, `plants`, `phases`, `events`, `photos` sont définies
+  ici et créées par les features qui les utilisent, avec leurs migrations.
 - Les 16 modèles de setup sont du contenu de la feature 4 (« mes emplacements de culture »), pas du
   socle ; le socle livre le schéma et un seul modèle pour prouver le mécanisme.
 
 ## 8. Ce que ce document ne décide pas
 
-- Les écrans. On part du modèle ; l'interface de composition d'un setup (progressive, à partir d'un
-  modèle, blocs repliés) est une feature à brainstormer.
+- Les écrans. On part du modèle ; l'interface de composition d'un setup (presets, cartes,
+  sélecteurs, sliders non linéaires de 1 L à plusieurs centaines de litres, niveaux de PPFD
+  approximatifs, pas de formulaire long — vision §9, §10) est une feature à brainstormer.
 - Les formules du moteur (seuils de DLI, volumes racinaires minimaux par contexte, fenêtre de
   maturation) : feature 6, avec des sources agronomiques.
 - Un éventuel regroupement de plants (`groups`) : additif, quand le besoin apparaît.
