@@ -1,6 +1,6 @@
 # Plan officiel du guide de la culture des piments
 
-Version 1.1 — 2026-09-17 (v1.0 le même jour ; v1.1 intègre la [revue des sources](sources-catalogue.md), ajouts marqués ◆). Document de référence pour `content/pages/`, `content/paths/` et
+Version 1.2 — 2026-09-17 (v1.0 le même jour ; v1.1 intègre la [revue des sources](sources-catalogue.md), ajouts marqués ◆ ; v1.2 complète les modes de culture exotiques, ajouts marqués ◇). Document de référence pour `content/pages/`, `content/paths/` et
 `content/collections/`. Retravaillé à partir du [plan en 32 rubriques](../../ideas/catalogue_organisation_ideas.md)
 du propriétaire, du plan en 21 chapitres (obsolète) et de la [lecture critique](knowledge-base-organisation.md).
 Il se conforme à la [vision](../product/vision.md) : le guide est un livre secondaire par rapport au
@@ -131,6 +131,8 @@ Légende des listes : `Titre · niveau · portée`.
 - Pot trop petit · 1 · ★
 - Pots textiles ou plastique ? · 2 · ★
 - Terre cuite, plastique, bois : quel contenant ? · 2 · ★
+- Air-Pot et pots à racines aériennes ◇ · 2 · ★
+- Bac auto-irrigant (SIP, EarthBox) ◇ · 2 · ★
 - Quand rempoter ? · 1 · ★
 - Rempoter sans stresser la plante · 1 · ★
 - Le premier rempotage · 1 · ★
@@ -377,6 +379,17 @@ Légende des listes : `Titre · niveau · portée`.
 - Aéroponie · 3 · ★
 - Tour hydroponique · 2 · ★
 - Mini-hydroponie de comptoir · 1 · ★
+- Hydroponie dans une bouteille recyclée ◇ · 1 · ★
+- Dutch bucket (seau hollandais) ◇ · 2 · ★
+- Drain-to-waste ◇ · 2 · ★
+- Laine de roche et cubes ◇ · 2 · ★
+- Billes d'argile ◇ · 1 · ★
+- Fogponie ◇ · 3 · ★
+- Aquaponie : cultiver avec des poissons ◇ · 2 · ★
+- Aquaponie et piment : potassium, calcium, pH ◇ · 3 · 🌶
+- Choisir ses poissons pour une aquaponie ◇ · 2 · ★
+- Bioponie : hydroponie organique ◇ · 3 · ★
+- Vermiponie ◇ · 3 · ★
 - Préparer une solution nutritive · 1 · ★
 - Compléter un réservoir · 2 · ★
 - Changer une solution nutritive · 2 · ★
@@ -412,6 +425,12 @@ Légende des listes : `Titre · niveau · portée`.
 - Cultiver avec peu d'arrosage · 2 · ★
 - Plantes compagnes · 2 · ★
 - Biodiversité et auxiliaires au jardin · 2 · ★
+- Culture sur botte de paille ◇ · 2 · ★
+- Butte et hügelkultur ◇ · 2 · ★
+- Lasagne de jardin ◇ · 2 · ★
+- Planche permanente et permaculture ◇ · 2 · ★
+- Cultiver directement dans le sac de terreau ◇ · 1 · ★
+- Keyhole garden ◇ · 3 · ★
 - Récolter avant les premières gelées · 1 · 🌶
 
 ### 2.16 Environnements
@@ -431,10 +450,19 @@ Légende des listes : `Titre · niveau · portée`.
 - Aérer une serre · 1 · ★
 - Serre non chauffée · 2 · ★
 - Serre ouverte en été · 2 · ★
+- Serre chauffée ◇ · 2 · ★
+- Châssis froid ◇ · 1 · ★
+- Tunnel bas et voile ◇ · 1 · ★
 - Cultiver en bac potager · 1 · ★
 - Cultiver en pot sur une terrasse · 1 · ★
 - Cultiver en pot extérieur · 1 · ★
 - Le pot qui chauffe au soleil · 2 · ★
+- Cultiver sur un toit ◇ · 2 · ★
+- Balcon peu ensoleillé ◇ · 1 · ★
+- Jardinière suspendue et mur végétal ◇ · 2 · ★
+- Cave ou pièce sans fenêtre sous LED ◇ · 1 · ★
+- Armoire ou placard de culture ◇ · 1 · ★
+- Grow box du commerce ◇ · 1 · ★
 
 ### 2.17 Taille et conduite
 
@@ -803,6 +831,7 @@ histoire** · **Devenir sélectionneur** (bouturage, hybridation) — composés 
 | **Serre** | environment greenhouse / miniGreenhouse | Cultiver sous serre → Cultiver sous mini-serre → Aérer une serre → Serre non chauffée → Serre ouverte en été → Stress dû à la chaleur → Humidité et maladies → Prolonger la saison |
 | **Bac et pot dehors** | container raisedBed / trough / pot, location outdoor | Cultiver en bac potager → Cultiver en pot sur une terrasse → Le pot qui chauffe au soleil → Réserve d'eau, mèches et ollas → Goutte-à-goutte → Protéger du vent → Partir en vacances |
 | **Peu d'arrosage** | irrigation none / reliability low | Cultiver dans un emplacement très sec → Cultiver avec peu d'arrosage → Pourquoi pailler ? → Olla → Réserve d'eau, mèches et ollas → *(collection : variétés tolérantes à la sécheresse)* |
+| **Aquaponie** | nutrition aquaponics | Aquaponie : cultiver avec des poissons → Choisir ses poissons → Aquaponie et piment : potassium, calcium, pH → pH en hydroponie → Oxygénation de la solution → Panne de pompe |
 | **Bonchi** | objectives bonchi / ornamental | Former un bonchi → Entretenir un bonchi → Topping → Défoliation → Hiverner un piment |
 | **Hivernage** | phase overwintering, ou octobre + plant actif dehors | Hiverner un piment → Préparer l'hivernage → Taille d'hivernage → Lumière et arrosage en hiver → Ravageurs d'hiver → Reprise au printemps |
 
@@ -858,9 +887,9 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | **2 — Commencer** | le parcours complet, avec les stades de développement illustrés | 30 |
 | **3 — Le doctor** | symptômes des feuilles et des fruits, différentiel, carences N-P-K-Ca-Mg-Fe, arrosage, six ravageurs courants et leur lutte, fonte des semis, pourriture racinaire | 45 |
 | **4 — Les setups du propriétaire** | parcours Étagère LED, Coco, Baie vitrée, Bac et pot dehors, Pleine terre climat tempéré, Peu d'arrosage — on écrit ce qu'on peut vérifier | 60 |
-| **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 415 |
+| **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 450 |
 
-Total de l'inventaire : **619 pages** et **60 termes**. Le lot 1 conditionne le verdict
+Total de l'inventaire : **652 pages** et **60 termes**. Le lot 1 conditionne le verdict
 expliqué et « ce qui manque pour affiner » ; il précède toute fiche variété au-delà de la première.
 
 ## 7. Outils de l'app (pas des pages)

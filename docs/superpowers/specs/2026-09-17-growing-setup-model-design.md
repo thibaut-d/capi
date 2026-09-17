@@ -76,7 +76,7 @@ type Setup = {
     orientation?: 'N'|'NE'|'E'|'SE'|'S'|'SW'|'W'|'NW';
   };
   environment?: {
-    kind: Open<'openRoom'|'shelf'|'tent'|'greenhouse'|'miniGreenhouse'|'coldFrame'|'openAir'|'shelter'|'counterUnit'>;
+    kind: Open<'openRoom'|'shelf'|'tent'|'greenhouse'|'heatedGreenhouse'|'miniGreenhouse'|'coldFrame'|'lowTunnel'|'openAir'|'shelter'|'rooftop'|'cellar'|'cabinet'|'growBox'|'counterUnit'|'wall'>;
     dimensionsCm?: { length?: number; width?: number; height?: number };
     heightCm?: number;                       // hauteur totale de l'espace (étagère, tente)
     usableHeightCm?: number;                 // saisie directe si l'utilisateur la connaît ; sinon dérivée
@@ -101,7 +101,7 @@ type Setup = {
     }>;
   };
   container?: {
-    kind: Open<'pot'|'fabricPot'|'trough'|'planter'|'raisedBed'|'ground'|'reservoir'|'tray'|'bonsaiPot'>;
+    kind: Open<'pot'|'fabricPot'|'airPot'|'selfWatering'|'trough'|'planter'|'raisedBed'|'ground'|'strawBale'|'soilBag'|'reservoir'|'dutchBucket'|'tray'|'bonsaiPot'|'bottle'>;
     volumeL?: number;                        // interdit si kind === 'ground'
     diameterCm?: number;
     heightCm?: number;
@@ -113,7 +113,7 @@ type Setup = {
     material?: Open<'plastic'|'fabric'|'terracotta'|'wood'|'concrete'|'metal'>;
   };
   medium?: {
-    kind: Open<'pottingMix'|'nativeSoil'|'coco'|'cocoPerlite'|'livingSoil'|'noTill'|'hydro'|'dwc'|'kratky'|'semiHydro'|'sponge'|'custom'>;
+    kind: Open<'pottingMix'|'nativeSoil'|'coco'|'cocoPerlite'|'livingSoil'|'noTill'|'hugelkultur'|'lasagna'|'straw'|'hydro'|'dwc'|'kratky'|'nft'|'ebbFlow'|'aeroponics'|'semiHydro'|'clayPebbles'|'rockwool'|'perlite'|'sponge'|'custom'>;
     components?: string[];                   // « coco », « perlite 25 % », « pierre volcanique »
     mulched?: boolean;
     biology?: string[];                      // « vers », « micro-organismes », « couvert végétal »
@@ -121,13 +121,14 @@ type Setup = {
              drainage?: Open<'poor'|'medium'|'good'>; organicMatter?: Open<'low'|'medium'|'high'> };
   };
   irrigation?: {
-    methods: Array<Open<'manual'|'drip'|'wick'|'reservoir'|'olla'|'recirculating'|'nonRecirculating'|'rain'|'none'>>;
+    methods: Array<Open<'manual'|'bottom'|'drip'|'wick'|'reservoir'|'subIrrigation'|'olla'|'blumat'|'recirculating'|'nonRecirculating'|'runToWaste'|'rain'|'none'>>;
     automated?: boolean;
     reliability?: Open<'none'|'low'|'medium'|'high'>;   // ex. 7 : « quasiment impossible » → none
     reservoirL?: number;
   };
   nutrition?: {
-    methods: Array<Open<'mineral'|'fertigation'|'organicLiquid'|'solidAmendments'|'topDressing'|'compost'|'livingSoilAutonomous'|'hydroSolution'|'none'>>;
+    methods: Array<Open<'mineral'|'fertigation'|'organicLiquid'|'solidAmendments'|'topDressing'|'compost'|'compostTea'|'livingSoilAutonomous'|'hydroSolution'|'bioponics'|'aquaponics'|'none'>>;
+    fish?: string[];                         // aquaponie : espèces (« tilapia », « carpes koï », « poissons rouges »)
     products?: string[];                     // « Coco A+B »
     ecMeasurable?: boolean;
     phMeasurable?: boolean;
