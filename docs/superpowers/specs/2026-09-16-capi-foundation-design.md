@@ -283,10 +283,14 @@ un composant du design system. Types prévus, extraits des fiches de référence
 | `important` | encart : liste ✓ et liste ✗ | `Callout` + `DoDont` |
 | `stageStrip` | les stades de développement en images (« mon plant à 2, 4, 8 semaines ») | `StageStrip` |
 | `testProtocol` | un test simple guidé (bocal, boudin, trou d'eau) : matériel, étapes, lecture du résultat | `StepGrid` + `Compare` |
-| `variants` | un même bloc avec des valeurs par culture | rendu du bloc enfant pour la culture courante |
+| `variants` | un même bloc avec des valeurs par culture, par approche (`frugal` / `balanced` / `premium`) ou par substrat | rendu du bloc enfant qui correspond à l'utilisateur ; sinon le bloc par défaut |
 
 Un nouveau type de bloc = un schéma + un composant. **Jamais de Markdown libre** dans une page.
-Une page peut marquer un bloc `level: 3` pour le replier par défaut au lecteur débutant. Les pages
+Une page peut marquer un bloc `level: 3` pour le replier par défaut au lecteur débutant. Les
+**motivations** de l'utilisateur (bio et goût, tranquillité, coût — objectifs `organic`,
+`lowMaintenance`, `lowCost` de ses setups) et son **approche** (`management.approach`) choisissent
+les variantes et l'ordre des parcours contextuels : un conseil qui suppose un achat dit toujours
+ce qu'on peut faire sans. Les pages
 « produit » (dosages d'un produit du commerce, ex. Plagron Cocos A+B) portent un en-tête `product`
 (`brand`, `name`, `kind`) ; un éventuel catalogue de produits est *awaiting specification*.
 

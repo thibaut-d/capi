@@ -155,13 +155,14 @@ type Setup = {
   management?: {
     pruningAccepted?: Open<'none'|'light'|'strong'>;   // vision §11 : aucune / légère / forte
     timeBudget?: Open<'minimal'|'regular'|'daily'>;
+    approach?: Open<'frugal'|'balanced'|'premium'>;    // ce qu'on est prêt à acheter : rien ou presque / raisonnable / kits et instruments
   };
   constraints?: Array<{
     kind: Open<'maxHeight'|'maxWidth'|'surface'|'rootVolume'|'drought'|'wind'|'frost'|'heat'|'overheating'|'lowLight'|'shortDays'|'humidity'|'noWatering'|'shortSeason'|'noise'|'power'|'children'|'lowMaintenance'|'crowding'|'custom'>;
     value?: number; unit?: string; label?: string;
   }>;
   objectives?: Array<{
-    kind: Open<'maxYield'|'earliness'|'ripeBeforeAutumn'|'taste'|'heat'|'collection'|'ornamental'|'bonchi'|'overwintering'|'perennial'|'experiment'|'seeds'|'lowMaintenance'|'autonomy'|'seasonStart'|'acclimation'|'custom'>;
+    kind: Open<'maxYield'|'earliness'|'ripeBeforeAutumn'|'taste'|'heat'|'collection'|'ornamental'|'bonchi'|'overwintering'|'perennial'|'experiment'|'seeds'|'lowMaintenance'|'autonomy'|'lowCost'|'organic'|'seasonStart'|'acclimation'|'custom'>;
     priority?: 1|2|3;                        // 1 = principal
     label?: string;
   }>;

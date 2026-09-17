@@ -24,6 +24,10 @@ qu'une page soit écrite. On n'invente pas de contenu pour remplir.
 - **Chaque page porte** : un niveau — **1** débutant (l'enfant), **2** confirmé, **3** expert ; une
   portée — **★** universelle (écrite au neutre, bloc « pour le piment » si besoin) ou **🌶** propre
   au piment ; des tags ; des synonymes de recherche ; des pages liées.
+- **Une page peut varier selon l'approche** de l'utilisateur — `frugal` (le moins cher, le moins
+  d'achats), `balanced`, `premium` (kits, instruments, produits spécialisés) — par des blocs
+  `variants` ; et selon ses **motivations** (bio et goût, tranquillité, coût) portées par les
+  objectifs de ses setups. Un conseil qui suppose un achat dit toujours ce qu'on peut faire sans.
 - **Titres** en question ou en action quand c'est naturel. Le titre est ce que l'enfant lit dans
   la liste : pas de jargon sans le mot courant à côté.
 - **Format** : blocs typés du design system, une colonne, PICTO + MOT-CLÉ + VALEUR, 3 à 5
@@ -323,6 +327,11 @@ Légende des listes : `Titre · niveau · portée`.
 ### 2.13 Living soil et no-till
 
 - Qu'est-ce que le living soil ? · 1 · ★
+- Pourquoi le sol vivant ? Trois motivations : le bio et le goût, la tranquillité, le coût ◇ · 1 · ★
+- Le goût : engrais minéral ou sol vivant ? ◇ · 2 · 🌶
+- Sol vivant à petit budget : luzerne, ortie, vers et paillage ◇ · 1 · ★
+- Sol vivant premium : kits, mélanges et ce qu'ils apportent vraiment ◇ · 2 · ★
+- Le sol vivant, méthode paresseuse : ce qu'on ne fait plus ◇ · 1 · ★
 - Sol vivant pour piments : ce qui change par rapport au cannabis ◇ · 2 · 🌶
 - Les erreurs du débutant en sol vivant ◇ · 1 · ★
 - Reconnaître un sol en bonne santé ◇ · 1 · ★
@@ -351,7 +360,9 @@ Légende des listes : `Titre · niveau · portée`.
 - Vermicompost · 1 · ★
 - Réamender un living soil · 2 · ★
 - Quand ne pas réamender ? · 3 · ★
+- Faut-il analyser son sol ? Non, sauf si… ◇ · 2 · ★
 - Analyse de sol en laboratoire ◆ · 3 · ★
+- Un sol qui produit depuis cinq ans : que faire ? Rien, ou presque ◇ · 1 · ★
 - Jaunissement en sol vivant : eau, biologie ou azote ? ◇ · 2 · ★
 - Rapport carbone / azote ◇ · 3 · ★
 - Le calendrier d'un sol vivant : top-dressing, chop-and-drop, réamendement, analyse ◇ · 2 · ★
@@ -857,7 +868,7 @@ histoire** · **Devenir sélectionneur** (bouturage, hybridation) — composés 
 | **Baie vitrée** | light window, pas de led | Cultiver derrière une baie vitrée → Orientation d'une fenêtre → Lumière derrière une vitre → Survivre ou produire → Démarrer des plants derrière une baie vitrée → Produire des fruits derrière une baie vitrée → Vibrer les fleurs → Hiverner un piment |
 | **Terreau** | medium pottingMix | Cultiver en terreau → Choisir son terreau → Arroser en terreau → Le test du poids du pot → Fertiliser en terreau → Quand rempoter ? → Réutiliser le terreau |
 | **Coco** | medium coco / cocoPerlite | Cultiver en coco → Coco et perlite → Préparer la coco → Fertiliser en coco → Plagron Cocos A+B → EC en coco → Arroser en coco → Mesurer le runoff → Accumulation de sels → Rincer la coco → Culture en coco par mèches → Réutiliser la coco |
-| **Living soil** | medium livingSoil / noTill | Qu'est-ce que le living soil ? → Sol vivant pour piments : ce qui change → Les erreurs du débutant → Nourrir le sol plutôt que la plante → Construire un living soil → Choisir le volume du bac → Arroser un living soil → La règle des 5–10 % → Reconnaître un sol en bonne santé → Top-dressing → Catalogue des amendements → Ramasser sans ramener de parasites → Compost → Vermicompost → Pourquoi pailler ? → Couverts végétaux → Le calendrier d'un sol vivant → Jaunissement en sol vivant → Réamender un living soil → No-till → Sol vivant et hivernage |
+| **Living soil** | medium livingSoil / noTill | Qu'est-ce que le living soil ? → Pourquoi le sol vivant ? Trois motivations → Sol vivant pour piments : ce qui change → Les erreurs du débutant → *(selon l'approche : Sol vivant à petit budget · Sol vivant premium)* → Nourrir le sol plutôt que la plante → Construire un living soil → Choisir le volume du bac → Arroser un living soil → La règle des 5–10 % → Reconnaître un sol en bonne santé → Top-dressing → Catalogue des amendements → Ramasser sans ramener de parasites → Compost → Vermicompost → Pourquoi pailler ? → Couverts végétaux → Le calendrier d'un sol vivant → Jaunissement en sol vivant → Réamender un living soil → Faut-il analyser son sol ? → No-till → Sol vivant et hivernage → Un sol qui produit depuis cinq ans |
 | **Hydroponie** | medium hydro / dwc / kratky / sponge | Cultiver en hydroponie → Les systèmes hydroponiques → Solution nutritive → Préparer une solution nutritive → pH en hydroponie → EC en hydroponie → Température de la solution → Oxygénation → Changer une solution → Algues en hydroponie → Panne de pompe |
 | **Pleine terre, climat tempéré** | container ground, location outdoor | Cultiver en pleine terre → Contraintes du climat tempéré → Connaître son sol (bocal, boudin, trou d'eau) → Préparer le sol → Quand planter ? → Espacement des plants → Endurcir un plant → Protéger du vent → Pourquoi pailler ? → Arroser en pleine terre → Prolonger la saison → Récolter avant les premières gelées |
 | **Serre** | environment greenhouse / miniGreenhouse | Cultiver sous serre → Cultiver sous mini-serre → Aérer une serre → Serre non chauffée → Serre ouverte en été → Stress dû à la chaleur → Humidité et maladies → Prolonger la saison |
@@ -923,7 +934,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | **4 — Les setups du propriétaire** | parcours Étagère LED, Coco, Baie vitrée, Bac et pot dehors, Pleine terre climat tempéré, Peu d'arrosage — on écrit ce qu'on peut vérifier | 60 |
 | **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 450 |
 
-Total de l'inventaire : **679 pages** et **60 termes**. Le lot 1 conditionne le verdict
+Total de l'inventaire : **687 pages** et **60 termes**. Le lot 1 conditionne le verdict
 expliqué et « ce qui manque pour affiner » ; il précède toute fiche variété au-delà de la première.
 
 ## 7. Outils de l'app (pas des pages)

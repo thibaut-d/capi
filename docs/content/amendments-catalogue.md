@@ -116,6 +116,29 @@ absence de « NPK » chiffré élevé, origine.
 Un tout-fait résout le dosage mais pas le savoir-faire : il faut toujours savoir *quand* et
 *combien*, et lire ce qu'il contient (certains sont surtout du guano et du varech).
 
+## 4 bis. Deux kits de départ selon l'approche
+
+**Frugal — « de la luzerne et un peu d'ortie »** (≈ 10–20 € pour des années) : compost ou
+lombricompost maison (ou un sac de lombricompost de qualité) · **vers Eisenia** (un poignée d'un
+lombricomposteur) · **paillage de luzerne** (foin de luzerne en balle, jardinerie ou ferme : il
+apporte N, K et triacontanol en se décomposant — c'est à la fois le paillage et le top-dressing) ·
+**ortie** séchée ou en purin · coquilles d'œufs broyées pour le calcium · feuilles mortes passées au
+four pour le carbone. Rien d'autre n'est nécessaire pour un piment ; on ajoute du varech ou du
+gypse seulement si un symptôme persiste.
+
+**Premium — « BuildASoil et compagnie »** (100–300 € au départ) : sol tout-fait ou recette
+complète, kit d'amendements (Craft Blend, Gaia Green, Terralba), frass, kelp, basalte, inoculants,
+Blumat ou tensiomètre, analyse de sol au premier cycle. Plus rapide à stabiliser, plus reproductible,
+pas meilleur en soi.
+
+Entre les deux, **balanced** : lombricompost + luzerne + un mélange d'amendements de jardinerie
+(corne, poudre d'os, dolomie ou gypse) une fois par an.
+
+**Et l'analyse de sol ?** Un conteneur qui produit depuis cinq ans sans analyse n'en a pas besoin ;
+l'analyse (30–100 €) vaut le coup **seulement** si un problème persiste après avoir vérifié l'eau et
+la lumière, si on construit un gros volume pour longtemps, ou par curiosité. Le guide le dit ainsi,
+sans la présenter comme une étape obligatoire.
+
 ## 5. Le format de données (`content/refs/amendments.json`)
 
 ```jsonc
@@ -131,6 +154,8 @@ Un tout-fait résout le dosage mais pas le savoir-faire : il faut toujours savoi
   "cautions": [{ "fr": "Le meilleur fond d'oligoéléments ; inutile d'en mettre plus" }],
   "hygiene": "none",                              // none | oven | freeze | quarantine (famille gathered)
   "where": ["terralba", "growShop", "gardenCenter"],
+  "approach": ["balanced", "premium"],            // pour quelles approches on le recommande ; frugal = gratuit ou quasi
+  "costLevel": 2,                                 // 0 gratuit · 1 quelques euros · 2 dizaine · 3 cher
   "pitfalls": [{ "fr": "…" }],
   "pages": ["varech-kelp-meal"],
   "sources": [{ "title": "…", "url": "…" }]
