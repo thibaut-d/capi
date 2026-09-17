@@ -1,0 +1,123 @@
+{
+  "source_file": "Mobile Guide VPD pour des piments en pleine forme.png",
+  "format": "Mobile",
+  "title": "Le VPD expliqué",
+  "subtitle": "Température + humidité pour des piments en pleine forme !",
+  "charter": "creme-pinceau",
+  "family": "climat",
+  "plan_page_guess": "VPD",
+  "summary": "Explique le VPD (pouvoir séchant de l'air) : définition, effet de la température à humidité égale, tableau complet VPD par température/humidité, repères pour le piment (faible/pratique/élevé/stress), ce que le VPD influence, où placer le capteur, synthèse.",
+  "sections": [
+    {
+      "heading": "Le VPD expliqué — température + humidité pour des piments en pleine forme !",
+      "block_type": "hero",
+      "items": [
+        { "icon": "photo", "keyword": "Grappe de piments rouges + capteur affichant 25,0°C / 60% / 1,27 kPa", "value": "" }
+      ],
+      "notes": "surtitre 'Guide culture piments' ; accroche 'Le bon équilibre pour des plantes plus fortes !'"
+    },
+    {
+      "heading": "1. C'est quoi le VPD ?",
+      "block_type": "definition",
+      "items": [
+        { "icon": "vent", "keyword": "VPD = pouvoir séchant de l'air", "value": "" },
+        { "icon": "goutte", "keyword": "VPD bas", "value": "Air humide" },
+        { "icon": "soleil", "keyword": "VPD haut", "value": "Air sec" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "2. Même humidité, VPD différent !",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "goutte", "keyword": "60 % d'humidité", "value": "" },
+        { "icon": "thermometre", "keyword": "20 °C", "value": "= 0,94 kPa" },
+        { "icon": "thermometre", "keyword": "30 °C", "value": "= 1,70 kPa" }
+      ],
+      "notes": "flèche rouge 'Plus chaud = VPD plus haut'"
+    },
+    {
+      "heading": "3. Tableau VPD pour le piment",
+      "block_type": "dosageTable",
+      "items": [
+        { "icon": "tableau", "keyword": "20 °C", "value": "0,47 (80%) à 1,40 kPa (40%)" },
+        { "icon": "tableau", "keyword": "22 °C", "value": "0,53 à 1,59 kPa" },
+        { "icon": "tableau", "keyword": "24 °C", "value": "0,60 à 1,79 kPa" },
+        { "icon": "tableau", "keyword": "26 °C", "value": "0,67 à 2,02 kPa" },
+        { "icon": "tableau", "keyword": "28 °C", "value": "0,76 à 2,27 kPa" },
+        { "icon": "tableau", "keyword": "30 °C", "value": "0,85 à 2,55 kPa" },
+        { "icon": "tableau", "keyword": "32 °C", "value": "0,95 à 2,85 kPa" }
+      ],
+      "notes": "grand tableau à double entrée température (20–32°C) × humidité relative (80–40%), dégradé de couleur bleu à rouge"
+    },
+    {
+      "heading": "4. Repères pour le piment",
+      "block_type": "scale",
+      "items": [
+        { "icon": "goutte", "keyword": "0,4 – 0,7", "value": "Air très humide — VPD faible" },
+        { "icon": "feuille", "keyword": "0,7 – 1,5", "value": "Bon repère — zone pratique" },
+        { "icon": "soleil", "keyword": "1,5 – 2,0", "value": "Forte demande en eau — VPD élevé" },
+        { "icon": "alerte", "keyword": "> 3,0", "value": "Stress important — à éviter" }
+      ],
+      "notes": "note 'Ces valeurs sont des repères, pas des limites.'"
+    },
+    {
+      "heading": "5. Le VPD influence",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "feuille", "keyword": "Transpiration", "value": "" },
+        { "icon": "goutte", "keyword": "Besoin en eau", "value": "" },
+        { "icon": "fleur", "keyword": "Nouaison", "value": "" },
+        { "icon": "piment", "keyword": "Croissance des fruits", "value": "" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "6. Mesure au bon endroit",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "À hauteur des feuilles", "value": "" },
+        { "icon": "coche", "keyword": "Capteur à l'ombre", "value": "" },
+        { "icon": "croix", "keyword": "Pas au sol", "value": "" },
+        { "icon": "croix", "keyword": "Pas collé à la lampe", "value": "" }
+      ],
+      "notes": "photo d'un capteur placé dans le feuillage affichant 25,0°C / 60% / 1,27 kPa"
+    },
+    {
+      "heading": "7. À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "thermometre", "keyword": "Température + humidité", "value": "" },
+        { "icon": "vent", "keyword": "= VPD", "value": "" },
+        { "icon": "feuille", "keyword": "Plante en meilleure santé", "value": "" },
+        { "icon": "graphique", "keyword": "Meilleure production", "value": "" }
+      ],
+      "notes": "chaîne fléchée résumant la logique ; tagline finale 'Des piments plus heureux avec le bon climat !'"
+    }
+  ],
+  "images": [
+    { "subject": "grappe de piments rouges avec capteur de VPD affichant température/humidité/VPD", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "capteur placé dans le feuillage d'un plant", "style": "photo réaliste", "placement": "section 6" }
+  ],
+  "text_density": {
+    "word_count_estimate": 160,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Le VPD combine température et humidité pour mesurer le pouvoir séchant de l'air",
+    "À humidité égale, plus chaud = VPD plus haut",
+    "Zone pratique pour le piment : 0,7–1,5 kPa ; au-delà de 3,0 kPa, stress important",
+    "Mesurer à hauteur des feuilles, à l'ombre, jamais au sol ni collé à la lampe"
+  ],
+  "keep": [
+    "le tableau à double entrée température × humidité avec dégradé de couleur",
+    "l'échelle de repères en 4 zones (faible/pratique/élevé/stress)",
+    "les consignes de placement du capteur en do/don't"
+  ],
+  "avoid": [
+    "le tableau complet à 7 lignes × 5 colonnes est dense pour une fiche mobile : envisager de ne garder que les repères pratiques et renvoyer le tableau complet en mode expert"
+  ],
+  "issues": [],
+  "language": "fr"
+}

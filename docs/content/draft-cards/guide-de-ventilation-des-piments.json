@@ -1,0 +1,118 @@
+{
+  "source_file": "Mobile Guide de ventilation des piments.png",
+  "format": "Mobile",
+  "title": "Air & ventilation",
+  "subtitle": "Un léger mouvement pour des plantes plus saines !",
+  "charter": "creme-pinceau",
+  "family": "environnements",
+  "plan_page_guess": "Ventilation et brassage",
+  "summary": "Explique l'intérêt de la circulation d'air, le bon dosage de mouvement, les excès (pas assez / trop de vent), où placer un ventilateur, la différence brassage/extraction et le lien avec le VPD.",
+  "sections": [
+    {
+      "heading": "1. Pourquoi faire circuler l'air ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "thermomètre", "keyword": "Température", "value": "plus homogène" },
+        { "icon": "goutte", "keyword": "Humidité", "value": "plus homogène" },
+        { "icon": "feuille", "keyword": "Moins de zones stagnantes", "value": "" },
+        { "icon": "pousse", "keyword": "Plantes plus robustes", "value": "" }
+      ],
+      "notes": "quatre tuiles en ligne"
+    },
+    {
+      "heading": "2. Le bon mouvement",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Feuilles bougent légèrement", "value": "" },
+        { "icon": "coche", "keyword": "Mouvement doux", "value": "" },
+        { "icon": "coche", "keyword": "Flux diffus", "value": "" },
+        { "icon": "coche", "keyword": "Toute la plante en profite", "value": "" }
+      ],
+      "notes": "photo de feuillage qui bouge légèrement à gauche"
+    },
+    {
+      "heading": "3. Pas assez d'air",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "nuage", "keyword": "Humidité s'accumule", "value": "" },
+        { "icon": "microbe", "keyword": "Risque de maladies", "value": "↑" },
+        { "icon": "pousse", "keyword": "Croissance moins bonne", "value": "" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "4. Trop de vent",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "vent", "keyword": "Feuilles très secouées", "value": "" },
+        { "icon": "goutte", "keyword": "Perte d'eau", "value": "plus forte" },
+        { "icon": "feuille", "keyword": "Stress pour la plante", "value": "" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "5. Où placer le ventilateur ?",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "À côté de la plante", "value": "" },
+        { "icon": "coche", "keyword": "Vers une paroi", "value": "air diffus" },
+        { "icon": "coche", "keyword": "Air à travers le feuillage", "value": "" },
+        { "icon": "croix", "keyword": "Pas de jet direct", "value": "" }
+      ],
+      "notes": "photo de ventilateur orienté vers une plante, flèches d'air"
+    },
+    {
+      "heading": "6. Brassage ≠ extraction",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "recyclage", "keyword": "Brassage", "value": "Fait circuler l'air dans l'espace" },
+        { "icon": "flèche-haut", "keyword": "Extraction", "value": "Renouvelle l'air (évacue l'air chaud/humide)" }
+      ],
+      "notes": "deux colonnes symétriques"
+    },
+    {
+      "heading": "7. Air et VPD",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "vent", "keyword": "Le ventilateur", "value": "ne change pas directement le VPD" },
+        { "icon": "thermomètre", "keyword": "Mais la feuille", "value": "échange plus avec l'air" },
+        { "icon": "pousse", "keyword": "Surveille toujours", "value": "T° + HR + VPD" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "8. À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Léger mouvement", "value": "" },
+        { "icon": "coche", "keyword": "Air homogène", "value": "" },
+        { "icon": "croix", "keyword": "Pas de tempête", "value": "" },
+        { "icon": "coche", "keyword": "Plantes plus saines", "value": "" }
+      ],
+      "notes": ""
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment près d'un ventilateur", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "feuillage bougeant légèrement", "style": "photo réaliste", "placement": "section le bon mouvement" },
+    { "subject": "ventilateur orienté vers une plante en pot", "style": "photo réaliste", "placement": "section où placer le ventilateur" }
+  ],
+  "text_density": {
+    "word_count_estimate": 200,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Un léger brassage d'air homogénéise température et humidité, évite les zones stagnantes",
+    "Trop peu d'air favorise les maladies ; trop de vent stresse la plante",
+    "Placer le ventilateur pour un flux diffus, jamais un jet direct sur la plante",
+    "Brassage (faire circuler) et extraction (renouveler l'air) sont deux choses différentes"
+  ],
+  "keep": [
+    "la distinction claire brassage/extraction avec pictogrammes opposés",
+    "les deux excès symétriques (pas assez d'air / trop de vent) présentés en miroir"
+  ],
+  "avoid": [],
+  "issues": [],
+  "language": "fr"
+}

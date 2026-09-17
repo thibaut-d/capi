@@ -1,0 +1,110 @@
+{
+  "source_file": "Mobile Guide hydroponique pour piments.png",
+  "format": "Mobile",
+  "title": "Les systèmes hydroponiques pour cultiver le piment",
+  "subtitle": "Différentes méthodes, même objectif",
+  "charter": "creme-pinceau",
+  "family": "hydroponie",
+  "plan_page_guess": "Les systèmes hydroponiques",
+  "summary": "Présente cinq systèmes hydroponiques (DWC, Kratky, NFT, goutte-à-goutte, coco) sous forme de fiches illustrées avec principe, besoin de pompe et note d'adaptation au piment sur 5 étoiles, puis un classement pour débuter.",
+  "sections": [
+    {
+      "heading": "En-tête",
+      "block_type": "hero",
+      "items": [
+        { "icon": "piment", "keyword": "Des piments toute l'année !", "value": "" },
+        { "icon": "coche", "keyword": "Différentes méthodes, même objectif", "value": "" }
+      ],
+      "notes": "photo réaliste d'un plant de piment chargé de fruits rouges en pot"
+    },
+    {
+      "heading": "DWC — Racines dans l'eau",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "goutte", "keyword": "Racines dans l'eau", "value": "" },
+        { "icon": "bulleur", "keyword": "Bulleur", "value": "OUI" },
+        { "icon": "etoiles", "keyword": "Adapté au piment", "value": "5/5" }
+      ],
+      "notes": "schéma en coupe d'un seau avec pompe à air et racines immergées"
+    },
+    {
+      "heading": "Kratky — Simple et sans pompe",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "goutte", "keyword": "Eau qui descend", "value": "" },
+        { "icon": "pompe", "keyword": "Pompe", "value": "NON" },
+        { "icon": "etoiles", "keyword": "Adapté au piment", "value": "3/5" }
+      ],
+      "notes": "schéma d'un bocal en verre avec panier et racines plongeant dans l'eau"
+    },
+    {
+      "heading": "NFT — Film d'eau en continu",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "goutte", "keyword": "Fine couche d'eau", "value": "" },
+        { "icon": "pompe", "keyword": "Pompe", "value": "OUI" },
+        { "icon": "etoiles", "keyword": "Adapté au piment", "value": "2/5" }
+      ],
+      "notes": "schéma d'une gouttière avec trois plants et bac de récupération"
+    },
+    {
+      "heading": "Goutte-à-goutte — Arrosage nutritif",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "goutte", "keyword": "Arrosage régulier", "value": "" },
+        { "icon": "pompe", "keyword": "Pompe", "value": "OUI" },
+        { "icon": "etoiles", "keyword": "Adapté au piment", "value": "5/5" }
+      ],
+      "notes": "schéma d'un pot d'argile expansée avec goutteur et réservoir"
+    },
+    {
+      "heading": "Coco — Un substrat hydroponique",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "goutte", "keyword": "Coco + solution nutritive", "value": "" },
+        { "icon": "pompe", "keyword": "Pompe", "value": "optionnelle" },
+        { "icon": "etoiles", "keyword": "Adapté au piment", "value": "5/5" }
+      ],
+      "notes": "schéma en coupe d'un sac de coco avec racines"
+    },
+    {
+      "heading": "Pour commencer",
+      "block_type": "rankingTable",
+      "items": [
+        { "icon": "numero-1", "keyword": "DWC", "value": "Simple à comprendre" },
+        { "icon": "numero-2", "keyword": "Coco", "value": "Facile à maîtriser" },
+        { "icon": "numero-3", "keyword": "Kratky", "value": "Très simple" }
+      ],
+      "notes": "médailles or/argent/bronze avec coche verte"
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "coeur", "keyword": "Des racines heureuses = des piments heureux !", "value": "" }
+      ],
+      "notes": "signature 'CULTIVER · APPRENDRE · RÉCOLTER'"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment chargé de fruits rouges", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "schémas en coupe des cinq systèmes (DWC, Kratky, NFT, goutte-à-goutte, coco)", "style": "illustration 3D réaliste", "placement": "une par section" }
+  ],
+  "text_density": {
+    "word_count_estimate": 180,
+    "longest_text_block_words": 5,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "5 systèmes hydroponiques comparés : DWC, Kratky, NFT, goutte-à-goutte, coco",
+    "DWC, goutte-à-goutte et coco sont les mieux notés pour le piment (5/5)",
+    "Pour débuter : DWC puis coco puis Kratky"
+  ],
+  "keep": [
+    "la structure répétée par système : principe, besoin de pompe, note étoilée",
+    "le classement final en 3 étapes pour débuter"
+  ],
+  "avoid": [],
+  "issues": [],
+  "language": "fr"
+}

@@ -1,0 +1,120 @@
+{
+  "source_file": "Mobile Guide de nutrition _ EC trop basse.png",
+  "format": "Mobile",
+  "title": "EC trop basse",
+  "subtitle": "Pas assez de nutriments disponibles",
+  "charter": "creme-pinceau",
+  "family": "ph-ec",
+  "plan_page_guess": "EC trop basse",
+  "summary": "Explique ce qu'implique une EC trop basse (peu de sels dissous), ses signes, le piège d'une EC identique pour des solutions différentes, la démarche avant d'ajouter de l'engrais et la réponse selon le substrat.",
+  "sections": [
+    {
+      "heading": "Peu de sels = peu de nutriments",
+      "block_type": "important",
+      "items": [
+        { "icon": "goutte", "keyword": "Peu de sels", "value": "= peu de nutriments" },
+        { "icon": "alerte", "keyword": "EC basse ≠ carence automatique", "value": "Une jeune plante peut demander une solution moins concentrée" }
+      ],
+      "notes": "photo de plantule en pot avec EC-mètre affichant 0,4"
+    },
+    {
+      "heading": "Ce qui se passe",
+      "block_type": "progression",
+      "items": [
+        { "icon": "goutte", "keyword": "Solution peu chargée", "value": "" },
+        { "icon": "fiole", "keyword": "Peu d'ions nutritifs", "value": "" },
+        { "icon": "pousse", "keyword": "Nutrition limitée", "value": "" },
+        { "icon": "graphique", "keyword": "Croissance ralentie", "value": "" }
+      ],
+      "notes": "frise horizontale avec flèches"
+    },
+    {
+      "heading": "Les signes",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "pousse", "keyword": "Croissance faible", "value": "" },
+        { "icon": "feuille", "keyword": "Plante plus pâle", "value": "" },
+        { "icon": "feuille", "keyword": "Petites feuilles", "value": "" },
+        { "icon": "piment", "keyword": "Production réduite", "value": "" }
+      ],
+      "notes": "quatre photos miniatures ; bandeau rouge en dessous 'Pas de symptôme unique'"
+    },
+    {
+      "heading": "Le piège",
+      "block_type": "important",
+      "items": [
+        { "icon": "croix", "keyword": "EC mesure les ions", "value": "pas leur identité" },
+        { "icon": "verre", "keyword": "1,5 mS/cm (soit 1)", "value": "vs 1,5 mS/cm (soit 2)" },
+        { "icon": "alerte", "keyword": "Bonne EC", "value": "≠ nutrition équilibrée" }
+      ],
+      "notes": "deux verres d'eau identiques en illustration"
+    },
+    {
+      "heading": "Avant d'ajouter de l'engrais",
+      "block_type": "steps",
+      "items": [
+        { "icon": "ec-mètre", "keyword": "Mesure l'EC", "value": "" },
+        { "icon": "bouteille", "keyword": "Vérifie la solution", "value": "" },
+        { "icon": "bouteille", "keyword": "Vérifie le dosage", "value": "" },
+        { "icon": "pousse", "keyword": "Regarde la plante", "value": "" }
+      ],
+      "notes": "encart jaune 'Ne poursuis pas un chiffre au hasard'"
+    },
+    {
+      "heading": "N'oublie pas l'eau de départ",
+      "block_type": "formula",
+      "items": [
+        { "icon": "robinet", "keyword": "Eau", "value": "0,4 mS/cm" },
+        { "icon": "bouteille", "keyword": "Engrais", "value": "" },
+        { "icon": "verre", "keyword": "Solution", "value": "1,5 mS/cm" }
+      ],
+      "notes": "encart 'L'EC de l'eau compte déjà'"
+    },
+    {
+      "heading": "Que faire ?",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "coco", "keyword": "Coco", "value": "Mesure entrée+runoff / Réduis si trop forte / Drainage adapté / Surveille l'évolution" },
+        { "icon": "hydro", "keyword": "Hydro", "value": "Mesure le réservoir / Vérifie le niveau / Ajuste la solution / Surveille l'EC" },
+        { "icon": "terre", "keyword": "Terre", "value": "Confirme le problème / Vérifie l'eau / Stoppe les excès / Arrose correctement" },
+        { "icon": "sol", "keyword": "Living soil", "value": "Observe la plante / Garde une humidité stable / Évite les excès / Préserve le sol vivant" }
+      ],
+      "notes": "quatre colonnes avec bandeau de couleur par substrat"
+    },
+    {
+      "heading": "Ça va mieux si...",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "pousse", "keyword": "Croissance reprend", "value": "" },
+        { "icon": "feuille", "keyword": "Nouvelles feuilles normales", "value": "" },
+        { "icon": "graphique", "keyword": "Vigueur augmente", "value": "" },
+        { "icon": "ec-mètre", "keyword": "EC adaptée au système", "value": "" }
+      ],
+      "notes": "encart 'Regarde les nouvelles feuilles !'"
+    }
+  ],
+  "images": [
+    { "subject": "jeune plant en pot avec EC-mètre affichant 0,4 mS/cm", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "quatre miniatures : plant chétif, plant pâle, petites feuilles, piment", "style": "photo réaliste", "placement": "section les signes" }
+  ],
+  "text_density": {
+    "word_count_estimate": 260,
+    "longest_text_block_words": 9,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "EC basse ne signifie pas automatiquement carence : une jeune plante a besoin de moins concentré",
+    "L'EC mesure la quantité totale d'ions, pas leur nature",
+    "Toujours tenir compte de l'EC de l'eau de départ avant d'ajuster",
+    "Réponse différente selon le substrat : coco, hydro, terre, living soil"
+  ],
+  "keep": [
+    "le tableau comparatif à 4 colonnes par substrat (coco/hydro/terre/living soil), très utile",
+    "l'avertissement 'EC basse ≠ carence automatique' en tête de fiche"
+  ],
+  "avoid": [
+    "la section 'le piège' avec les deux verres d'eau à la même EC, concept abstrait difficile à rendre en une image"
+  ],
+  "issues": [],
+  "language": "fr"
+}

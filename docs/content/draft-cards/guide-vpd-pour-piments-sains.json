@@ -1,0 +1,101 @@
+{
+  "source_file": "Mobile Guide VPD pour piments sains.png",
+  "format": "Mobile",
+  "title": "Le VPD, mode d'emploi",
+  "subtitle": "Calculer, comprendre, ajuster pour des piments en pleine forme !",
+  "charter": "creme-pinceau",
+  "family": "climat",
+  "plan_page_guess": "VPD",
+  "summary": "Explique le VPD (déficit de pression de vapeur) : définition, formule de calcul, tableau de valeurs par température/humidité, repères par stade de culture, et comment l'ajuster.",
+  "sections": [
+    {
+      "heading": "Qu'est-ce que le VPD ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "vent", "keyword": "VPD", "value": "= pouvoir séchant de l'air" },
+        { "icon": "goutte", "keyword": "VPD bas", "value": "Air humide" },
+        { "icon": "soleil", "keyword": "VPD haut", "value": "Air sec" }
+      ],
+      "notes": "trois tuiles côte à côte"
+    },
+    {
+      "heading": "La formule (simple)",
+      "block_type": "formula",
+      "items": [
+        { "icon": "formule", "keyword": "VPD", "value": "= (1 − HR/100) × es(T)" },
+        { "icon": "info", "keyword": "VPD", "value": "déficit de pression de vapeur (kPa)" },
+        { "icon": "info", "keyword": "HR", "value": "humidité relative (%)" },
+        { "icon": "info", "keyword": "es(T)", "value": "pression de vapeur saturante (kPa)" },
+        { "icon": "formule", "keyword": "es(T)", "value": "= 0,6108 × e^(17,27×T / (T+237,3))" }
+      ],
+      "notes": "formule principale à gauche, sous-formule es(T) dans un encart rose à droite ; T = température en °C"
+    },
+    {
+      "heading": "Tableau VPD pour le piment (kPa)",
+      "block_type": "autre",
+      "items": [
+        { "icon": "tableau", "keyword": "Température (lignes)", "value": "20 à 32°C, par paliers de 2°C" },
+        { "icon": "tableau", "keyword": "Humidité relative (colonnes)", "value": "80% à 40%, par paliers de 10%" }
+      ],
+      "notes": "tableau croisé 7 lignes × 5 colonnes, valeurs VPD en kPa, dégradé de couleur bleu (bas) à rouge (haut) selon le niveau de stress"
+    },
+    {
+      "heading": "Repères par étape",
+      "block_type": "stageTable",
+      "items": [
+        { "icon": "goutte", "keyword": "Semis / plantule", "value": "0,4 – 0,8 kPa — Air humide" },
+        { "icon": "feuille", "keyword": "Croissance", "value": "0,7 – 1,2 kPa — Zone pratique" },
+        { "icon": "fleur", "keyword": "Floraison / nouaison", "value": "0,5 – 1,0 kPa — Stade sensible" },
+        { "icon": "soleil", "keyword": "Fruits", "value": "0,8 – 1,3 kPa — Plus de demande" }
+      ],
+      "notes": "quatre colonnes avec photo de plante illustrant le stade"
+    },
+    {
+      "heading": "Comment ajuster ?",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "flèche-haut", "keyword": "VPD trop haut ?", "value": "Augmente l'humidité ou baisse la température" },
+        { "icon": "flèche-bas", "keyword": "VPD trop bas ?", "value": "Réduis l'humidité ou augmente la température" }
+      ],
+      "notes": "deux colonnes symétriques"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "0,7 – 1,5 kPa", "value": "Bon repère global" },
+        { "icon": "alerte", "keyword": "> 3 kPa", "value": "Stress important" },
+        { "icon": "feuille", "keyword": "Le VPD dépend", "value": "de la température et de l'humidité" },
+        { "icon": "engrenage", "keyword": "Ces valeurs", "value": "sont des repères, pas des limites" }
+      ],
+      "notes": "quatre tuiles en ligne"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment avec fruits rouges et thermo-hygromètre affichant 25,0°C / 60% / 1,27 kPa", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "quatre stades du piment (semis, croissance, floraison, fruits)", "style": "photo réaliste", "placement": "section repères par étape" }
+  ],
+  "text_density": {
+    "word_count_estimate": 260,
+    "longest_text_block_words": 15,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "VPD = déficit de pression de vapeur, indicateur clé de l'air ambiant",
+    "Viser 0,7 à 1,5 kPa selon le stade de culture",
+    "Ajuster via l'humidité ou la température",
+    "Ce sont des repères, pas des limites strictes"
+  ],
+  "keep": [
+    "le tableau croisé température/humidité en dégradé de couleur, lisible d'un coup d'œil",
+    "les repères par stade de culture avec icône dédiée"
+  ],
+  "avoid": [
+    "les deux formules mathématiques (VPD et es(T)) : trop techniques pour la charte visée",
+    "la numérotation dupliquée des sections (deux fois '5.')"
+  ],
+  "issues": [
+    "numérotation en double : les sections 'Comment ajuster ?' et 'À retenir' sont toutes deux numérotées 5"
+  ],
+  "language": "fr"
+}
