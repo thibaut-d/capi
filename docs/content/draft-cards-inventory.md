@@ -2,11 +2,13 @@
 
 Établi le 2026-09-18 à partir de `tmp/fiches chat gpt en vrac/` (4 063 fichiers, 8,8 Go, hors
 git). Ces fiches ont été produites entre le 8 et le 17 septembre 2026 quand le projet visait un
-format papier ou webtoon. **Elles ne sont pas le produit** : l'app rend les pages en code avec des
-images individuelles. Elles sont trois choses : des **sources visuelles** pour les pages (le
-propriétaire a déjà décidé de la mise en page de nombreux sujets), des **modèles de blocs** (plusieurs
-formats n'existaient pas dans le design system), et un **réservoir de contenu** à réécrire en
-microphrases. Elles restent hors git (poids) ; ce document est l'index.
+format papier ou webtoon. **Elles ne seront pas utilisées directement dans l'app** (décidé le
+2026-09-18) : ni leurs images, ni leur texte tel quel. Elles sont le **fil directeur de la densité** :
+elles montrent à quel point il faut éviter le texte et illustrer avec quelques mots — un picto,
+un mot-clé, une valeur, une image. Quand une page est en cours de rédaction, la question à se poser
+est : « est-ce aussi peu textuel que la fiche brouillon ? ». Accessoirement elles inspirent des
+**formats de blocs** et donnent une **structure de départ** par sujet. Elles restent hors git
+(poids) ; ce document est l'index.
 
 Chiffres : ≈ 1 000 fichiers sans titre (`image-gen-*`, `ChatGPT Image…`, `file_…`), **487 titres
 distincts** en 1 à 27 variantes chacun, un sous-dossier `Piments/` (237), un mp3, un zip. Trois

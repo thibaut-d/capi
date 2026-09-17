@@ -64,6 +64,9 @@ Contraintes de produit décidées le 2026-09-16 :
   allonge, on ne réduit jamais la police. Le détail (justifications, sources) vit derrière un geste.
   Règle d'écriture : **PICTO + MOT-CLÉ + VALEUR** ; 3 à 5 informations par section ; jamais un bloc
   de 3 lignes ou plus ; peu d'images mais grandes ([charte](../../content/prompts/visual-charter.md)).
+  Le **fil directeur de la densité** est le corpus de fiches brouillon ChatGPT
+  ([inventaire](../../content/draft-cards-inventory.md)) : elles ne sont pas réutilisées dans
+  l'app, mais chaque page doit être aussi peu textuelle qu'elles.
 - **Deux lecteurs** (décidé le 2026-09-17) : un enfant de 11 ans, dyslexique, qui a tout à
   apprendre ; un adulte qui maîtrise la culture indoor et la science derrière, et veut réviser ou
   apprendre le reste (produits, dosages…). Conséquences : les fiches sont très visuelles et peu
