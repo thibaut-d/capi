@@ -1,0 +1,115 @@
+{
+  "source_file": "A4 Infographie des engrais pour piments.png",
+  "format": "A4",
+  "title": "Piment : produits pour corriger une carence en phosphore (P)",
+  "subtitle": "Nom • image • dosage • emploi",
+  "charter": "enfant-cadres",
+  "family": "nutrition",
+  "plan_page_guess": "Carence en phosphore",
+  "summary": "Catalogue de 8 produits phosphorés (farines, guanos, phosphate naturel, engrais liquides et MKP) présentés en grille, chacun avec une photo, un dosage et un mode d'emploi.",
+  "sections": [
+    {
+      "heading": "Farine d'os",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "fiole", "keyword": "Dosage", "value": "3 à 5 g / L de terre" },
+        { "icon": "arrosoir", "keyword": "Emploi", "value": "Mélanger à la terre" }
+      ],
+      "notes": "carte orange, photo de poudre beige et d'os"
+    },
+    {
+      "heading": "Farine d'arêtes de poisson",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "fiole", "keyword": "Dosage", "value": "2 à 4 g / L de terre" },
+        { "icon": "arrosoir", "keyword": "Emploi", "value": "Mélanger à la terre puis arroser" }
+      ],
+      "notes": "carte verte, photo de poudre et d'arête de poisson"
+    },
+    {
+      "heading": "Guano riche en phosphore",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "fiole", "keyword": "Dosage", "value": "1 à 3 g / L de terre" },
+        { "icon": "arrosoir", "keyword": "Emploi", "value": "Griffer en surface puis arroser" }
+      ],
+      "notes": "carte violette, photo de bol de guano brun et mouette"
+    },
+    {
+      "heading": "Phosphate naturel",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "fiole", "keyword": "Dosage", "value": "2 à 5 g / L de terre" },
+        { "icon": "arrosoir", "keyword": "Emploi", "value": "Mélanger dans la terre" }
+      ],
+      "notes": "carte bleue, photo de bol de granulés gris"
+    },
+    {
+      "heading": "Engrais floraison liquide",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "fiole", "keyword": "Dosage", "value": "1 à 2 mL / L d'eau" },
+        { "icon": "arrosoir", "keyword": "Emploi", "value": "Dissous dans l'eau puis arrosage" }
+      ],
+      "notes": "carte rose, photo de flacon avec fleurs rouges et doseur"
+    },
+    {
+      "heading": "Monopotassium phosphate (MKP)",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "fiole", "keyword": "Dosage", "value": "0,5 à 1 g / L d'eau" },
+        { "icon": "arrosoir", "keyword": "Emploi", "value": "Dissous dans l'eau puis arrosage" }
+      ],
+      "notes": "carte jaune, photo de bol de poudre blanche étiqueté 'MKP'"
+    },
+    {
+      "heading": "Guano liquide",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "fiole", "keyword": "Dosage", "value": "2 à 4 mL / L d'eau" },
+        { "icon": "arrosoir", "keyword": "Emploi", "value": "Dissous dans l'eau puis arrosage" }
+      ],
+      "notes": "carte verte claire, photo de flacon marron avec mouette et doseur"
+    },
+    {
+      "heading": "Engrais organique riche en P",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "fiole", "keyword": "Dosage", "value": "2 à 4 g / L de terre" },
+        { "icon": "arrosoir", "keyword": "Emploi", "value": "Mélanger à la surface puis arroser" }
+      ],
+      "notes": "carte rose, photo de bol de granulés bruns"
+    },
+    {
+      "heading": "Message final",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "piment", "keyword": "Des piments plus forts !", "value": "" }
+      ],
+      "notes": "bandeau vert clair en bas avec piments et soleil illustrés, encart 'des piments en pleine forme !' en haut à droite"
+    }
+  ],
+  "images": [
+    { "subject": "photo produit (poudre, arête, guano, phosphate, flacons, granulés)", "style": "photo réaliste sur fond bois/plante", "placement": "en tête de chaque carte" },
+    { "subject": "piments rouges et feuillage décoratif", "style": "illustration décorative", "placement": "coins haut et bas de page" }
+  ],
+  "text_density": {
+    "word_count_estimate": 140,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "8 produits phosphorés, du liquide rapide à l'amendement lent",
+    "Chaque carte donne dosage et mode d'emploi",
+    "Formats variés : farines, guanos, roche, liquides, sel MKP"
+  ],
+  "keep": [
+    "une carte = un produit, mêmes pictos dose/emploi dans le même ordre",
+    "code couleur par carte pour distinguer vite les familles de produits"
+  ],
+  "avoid": [
+    "titre de la fiche annonce 'engrais pour piments' en général alors que le contenu ne couvre que la correction du phosphore : risque de confusion avec une vraie page 'Comprendre les engrais'"
+  ],
+  "issues": [],
+  "language": "fr"
+}

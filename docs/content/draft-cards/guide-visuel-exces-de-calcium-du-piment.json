@@ -1,0 +1,111 @@
+{
+  "source_file": "A4 Guide visuel _ excès de calcium du piment.png",
+  "format": "A4",
+  "title": "Piment : excès de calcium (Ca)",
+  "subtitle": "Rare : trop de calcium peut bloquer Mg et K",
+  "charter": "enfant-cadres",
+  "family": "diagnostic",
+  "plan_page_guess": "Excès de potassium, de magnésium, de calcium, de phosphore",
+  "summary": "Fiche diagnostic de l'excès de calcium chez le piment (présenté comme rare) : plant central en pot avec cinq médaillons photo annotés, blocs Où ?/Causes/Que faire/Bonne feuille, puis une frise du signe clé en trois étapes.",
+  "sections": [
+    {
+      "heading": "Piment : excès de calcium (Ca)",
+      "block_type": "hero",
+      "items": [
+        { "icon": "attention", "keyword": "Rare", "value": "Toxicité directe très rare !" }
+      ],
+      "notes": "titre jaune/rouge/bleu, bandeau bleu clair sous le titre"
+    },
+    {
+      "heading": "Le plant annoté",
+      "block_type": "crossSection",
+      "items": [
+        { "icon": "cercle", "keyword": "Croissance lente", "value": "" },
+        { "icon": "cercle", "keyword": "Dépôts blancs (calcaire)", "value": "" },
+        { "icon": "cercle", "keyword": "Nervures vertes", "value": "" },
+        { "icon": "cercle", "keyword": "Bas jaune (entre les nervures)", "value": "" },
+        { "icon": "cercle", "keyword": "Bords secs (par manque de K)", "value": "" }
+      ],
+      "notes": "photo centrale de plant en pot avec cinq médaillons jaunes reliés par des flèches"
+    },
+    {
+      "heading": "Où ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "cible", "keyword": "Souvent sur les vieilles feuilles (feuilles du bas)", "value": "" }
+      ],
+      "notes": "encart rose, photo de plant avec flèche rouge"
+    },
+    {
+      "heading": "Causes",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "sac", "keyword": "Trop de Ca", "value": "chaux, suppléments" },
+        { "icon": "robinet", "keyword": "Eau dure", "value": "calcaire" },
+        { "icon": "flacon", "keyword": "Trop de CalMag", "value": "" },
+        { "icon": "pH", "keyword": "pH trop haut", "value": "> 7" }
+      ],
+      "notes": "encart orange, quatre pictos en grille"
+    },
+    {
+      "heading": "Que faire ?",
+      "block_type": "steps",
+      "items": [
+        { "icon": "pH", "keyword": "Vérifier le pH", "value": "6,0" },
+        { "icon": "fleche-bas", "keyword": "Baisser la dose", "value": "" },
+        { "icon": "arrosoir", "keyword": "Rincer si besoin", "value": "" },
+        { "icon": "sac", "keyword": "Engrais équilibré", "value": "NPK" },
+        { "icon": "oeil", "keyword": "Observer", "value": "" }
+      ],
+      "notes": "encart vert, cinq pictos"
+    },
+    {
+      "heading": "Bonne feuille",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "feuille", "keyword": "Verte (saine)", "value": "" },
+        { "icon": "feuille", "keyword": "Jaune (entre nervures ou bords secs)", "value": "" }
+      ],
+      "notes": "encart bleu, deux feuilles côte à côte"
+    },
+    {
+      "heading": "Le signe clé",
+      "block_type": "progression",
+      "items": [
+        { "icon": "1", "keyword": "Feuille saine (verte)", "value": "" },
+        { "icon": "2", "keyword": "Jaune entre nervures (nervures vertes)", "value": "" },
+        { "icon": "3", "keyword": "Bords secs (par manque de K)", "value": "" }
+      ],
+      "notes": "bandeau violet, trois feuilles reliées par des flèches, encart rose 'Trop de Ca = Mg / K bloqués'"
+    },
+    {
+      "heading": "Message final",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "loupe", "keyword": "Regarde surtout le pH et les vieilles feuilles.", "value": "" }
+      ],
+      "notes": "bandeau jaune final"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment en pot avec fruits rouges et verts, dépôts blancs sur le pot", "style": "photo réaliste", "placement": "centre, médaillons" },
+    { "subject": "gros plans de feuilles jaunes entre les nervures et aux bords secs", "style": "photo réaliste", "placement": "autour du plant central" }
+  ],
+  "text_density": {
+    "word_count_estimate": 140,
+    "longest_text_block_words": 8,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Excès de calcium rare, bloque magnésium et potassium",
+    "Causes : trop de Ca/CalMag, eau dure, pH trop haut",
+    "Vérifier le pH et baisser la dose"
+  ],
+  "keep": [
+    "le plant central avec médaillons et flèches",
+    "la frise en trois étapes du signe clé"
+  ],
+  "avoid": [],
+  "issues": [],
+  "language": "fr"
+}

@@ -1,0 +1,107 @@
+{
+  "source_file": "A4 image-gen-1(20260908-202526).png",
+  "format": "A4",
+  "title": "Thai Hot",
+  "subtitle": "Capsicum annuum",
+  "charter": "autre",
+  "family": "variete",
+  "plan_page_guess": "",
+  "summary": "Variante quasi identique d'une fiche Thai Hot : même texte et mise en page que l'autre version, mais pictogrammes différents (cœur, piment, éclair, pouce, pot, soleil) pour les évaluations.",
+  "sections": [
+    {
+      "heading": "",
+      "block_type": "hero",
+      "items": [
+        { "icon": "photo", "keyword": "Plant en pot", "value": "" },
+        { "icon": "photo", "keyword": "Gros plan fruits rouges", "value": "" }
+      ],
+      "notes": "même photo héros et médaillon que la variante 202132 ; mêmes légendes manuscrites 'Compact / Productif / Décoratif', 'Petits fruits grand caractère !', 'Un concentré de piquant !', 'Petit mais plein de caractère !'"
+    },
+    {
+      "heading": "Évaluations",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "coeur", "keyword": "Goût", "value": "4/5" },
+        { "icon": "piment", "keyword": "Force Scoville", "value": "4/5" },
+        { "icon": "eclair", "keyword": "Rapidité", "value": "4/5" },
+        { "icon": "pousse", "keyword": "Facilité de culture", "value": "5/5" },
+        { "icon": "pouce-leve", "keyword": "Productivité", "value": "5/5" },
+        { "icon": "pot", "keyword": "Sous étagère 30 cm", "value": "5/5" },
+        { "icon": "soleil", "keyword": "Extérieur Auvergne", "value": "4/5" }
+      ],
+      "notes": "seule différence notable avec la variante 202132 : jeu de pictos différent pour la même liste de critères"
+    },
+    {
+      "heading": "Informations",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "regle", "keyword": "Hauteur", "value": "20-30 cm" },
+        { "icon": "calendrier", "keyword": "Maturation", "value": "75-90 jours" },
+        { "icon": "flamme", "keyword": "Scoville", "value": "50 000-100 000 SHU" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Forces",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Exceptionnel sous étagère 30 cm", "value": "" },
+        { "icon": "coche", "keyword": "Très forte productivité", "value": "" },
+        { "icon": "coche", "keyword": "Port naturellement compact", "value": "" },
+        { "icon": "coche", "keyword": "Très décoratif", "value": "" },
+        { "icon": "coche", "keyword": "Bon goût type piment thaï", "value": "" },
+        { "icon": "coche", "keyword": "Excellent en petit pot", "value": "" },
+        { "icon": "coche", "keyword": "Peu de taille nécessaire", "value": "" },
+        { "icon": "coche", "keyword": "Très bon en culture indoor", "value": "" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Faiblesses",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "puce", "keyword": "Fruits très petits", "value": "" },
+        { "icon": "puce", "keyword": "Peu de chair", "value": "" },
+        { "icon": "puce", "keyword": "Assez fort pour un usage quotidien", "value": "" },
+        { "icon": "puce", "keyword": "Profil aromatique moins complexe que certains baccatum", "value": "" },
+        { "icon": "puce", "keyword": "Attention aux lignées : toutes les souches Thai Hot ne sont pas naines", "value": "" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Idéal pour",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "pot", "keyword": "Idéal pour", "value": "culture indoor compacte, étagère, petit pot, récolte abondante" }
+      ],
+      "notes": ""
+    }
+  ],
+  "images": [
+    { "subject": "plant de Thai Hot fructifié en pot terre cuite", "style": "photo réaliste", "placement": "héros à gauche" },
+    { "subject": "gros plan sur des fruits rouges de Thai Hot", "style": "photo réaliste", "placement": "médaillon incrusté sur la photo héros" }
+  ],
+  "text_density": {
+    "word_count_estimate": 150,
+    "longest_text_block_words": 12,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Petit piment très productif et compact",
+    "Excellent sous étagère et en petit pot",
+    "Fruits très petits, peu de chair",
+    "Toutes les lignées Thai Hot ne sont pas naines"
+  ],
+  "keep": [
+    "les sept évaluations en une colonne PICTO + MOT-CLÉ + score",
+    "les informations clés (hauteur, maturation, Scoville) regroupées en trois lignes"
+  ],
+  "avoid": [
+    "générer deux variantes quasi identiques d'une même fiche : ne garder qu'un seul jeu de pictos",
+    "la liste forces/faiblesses dépasse les 3 à 5 informations recommandées (8 et 5 items)"
+  ],
+  "issues": [
+    "quasi-doublon de la fiche image-gen-1-20260908-202132 : même texte, mêmes photos, seuls les pictos des évaluations changent"
+  ],
+  "language": "fr"
+}

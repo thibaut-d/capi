@@ -1,0 +1,107 @@
+{
+  "source_file": "A4 Toxicité au bore du piment.png",
+  "format": "A4",
+  "title": "PIMENT : Toxicité au Bore (B)",
+  "subtitle": "Trop de Bore fait du mal !",
+  "charter": "enfant-cadres",
+  "family": "nutrition",
+  "plan_page_guess": "",
+  "summary": "Fiche diagnostic sur la toxicité au bore chez le piment : symptômes sur les vieilles feuilles, causes possibles, gestes correctifs et signe distinctif à retenir.",
+  "sections": [
+    {
+      "heading": "Plant de piment avec 6 symptômes en médaillon",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "feuille", "keyword": "Vieilles feuilles d'abord", "value": "" },
+        { "icon": "feuille", "keyword": "Bords bruns", "value": "" },
+        { "icon": "feuille", "keyword": "Bords jaunes", "value": "" },
+        { "icon": "feuille", "keyword": "Pointes brûlées", "value": "" },
+        { "icon": "feuille", "keyword": "Feuille sèche", "value": "" },
+        { "icon": "pousse", "keyword": "Croissance lente", "value": "" }
+      ],
+      "notes": "photo centrale du plant en pot avec 6 cercles colorés reliés par des lignes à des gros plans de feuilles abîmées"
+    },
+    {
+      "heading": "OÙ ?",
+      "block_type": "autre",
+      "items": [
+        { "icon": "flèche", "keyword": "Vieilles feuilles / bas", "value": "" }
+      ],
+      "notes": "silhouette illustrée d'un plant de piment avec deux flèches rouges pointant les feuilles basses ; pas de type de bloc du design system équivalent, proche d'un schéma annoté"
+    },
+    {
+      "heading": "BONNE FEUILLE",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "coche", "keyword": "Verte", "value": "feuille saine" },
+        { "icon": "croix", "keyword": "Bord brûlé / sec", "value": "feuille atteinte" }
+      ],
+      "notes": "deux photos de feuilles côte à côte, verte (coche verte) vs bord brûlé (croix rouge)"
+    },
+    {
+      "heading": "CAUSES",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "sac", "keyword": "Trop de Bore", "value": "" },
+        { "icon": "engrais", "keyword": "Trop d'engrais", "value": "" },
+        { "icon": "robinet", "keyword": "Eau chargée", "value": "" },
+        { "icon": "flacon", "keyword": "Surdose micro-éléments", "value": "" }
+      ],
+      "notes": "4 pictos avec icône produit au-dessus de chaque mot-clé"
+    },
+    {
+      "heading": "QUE FAIRE ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "arrosoir", "keyword": "Rincer", "value": "" },
+        { "icon": "flèche-bas", "keyword": "Baisser la dose", "value": "" },
+        { "icon": "éprouvette", "keyword": "Vérifier eau / engrais", "value": "" },
+        { "icon": "œil", "keyword": "Observer", "value": "" }
+      ],
+      "notes": "même mise en page que le bloc CAUSES, fond bleu"
+    },
+    {
+      "heading": "LE SIGNE CLÉ",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "feuille", "keyword": "Feuille saine", "value": "" },
+        { "icon": "feuille", "keyword": "Vieux bord brûlé", "value": "= trop de Bore" }
+      ],
+      "notes": "bandeau jaune avec deux photos de feuille reliées par un signe égal"
+    },
+    {
+      "heading": "Bandeau final",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "enfant", "keyword": "Regarde d'abord les vieilles feuilles.", "value": "" }
+      ],
+      "notes": "mascotte enfant en hoodie rouge, pouce levé ; petit encart 'Des plantes en meilleure santé pour un monde plus vert !'"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment en pot avec disques de zoom sur les feuilles abîmées", "style": "photo réaliste", "placement": "bloc principal en haut à gauche" },
+    { "subject": "silhouette de plant de piment avec flèches vers les feuilles basses", "style": "illustration schématique", "placement": "bloc OÙ ? en haut à droite" },
+    { "subject": "deux feuilles de piment, une saine verte, une aux bords brûlés", "style": "photo réaliste", "placement": "bloc BONNE FEUILLE et bandeau LE SIGNE CLÉ" },
+    { "subject": "mascotte enfant en hoodie rouge, pouce levé", "style": "illustration cartoon", "placement": "bandeau final" }
+  ],
+  "text_density": {
+    "word_count_estimate": 100,
+    "longest_text_block_words": 7,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Bore en excès = brûlure des vieilles feuilles",
+    "Bords bruns et pointes brûlées = signe clé",
+    "Rincer et baisser la dose d'engrais",
+    "Vérifier l'eau et les apports en micro-éléments"
+  ],
+  "keep": [
+    "l'association symptôme (photo) + mot-clé en cercles colorés",
+    "le contraste feuille saine / feuille brûlée en fin de fiche"
+  ],
+  "avoid": [
+    "surcharge visuelle avec 6 cercles de symptômes puis encore 4+4 blocs en dessous, dense pour une seule fiche mobile"
+  ],
+  "issues": [],
+  "language": "fr"
+}

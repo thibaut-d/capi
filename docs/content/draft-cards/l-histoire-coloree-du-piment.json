@@ -1,0 +1,90 @@
+{
+  "source_file": "A4 L’histoire colorée du piment.png",
+  "format": "A4",
+  "title": "L'histoire du piment",
+  "subtitle": "Origines • usages • variétés • anecdotes",
+  "charter": "autre",
+  "family": "histoire",
+  "plan_page_guess": "",
+  "summary": "Fiche sommaire style comic/mascotte qui annonce cinq thèmes autour du piment (origines, usages, variétés, classification, anecdotes) reliés à une mascotte piment souriante, avec une frise en trois temps (hier, à travers le monde, aujourd'hui) et un appel à l'action final.",
+  "sections": [
+    {
+      "heading": "L'histoire du piment",
+      "block_type": "hero",
+      "items": [
+        { "icon": "couronne", "keyword": "Origines • usages • variétés • anecdotes", "value": "" }
+      ],
+      "notes": "titre en grosses lettres blanches et rouges sur fond crème, bandeau noir avec le sous-titre en jaune, mascotte piment rouge souriante au centre pouce levé, éclaboussures rouges et noires décoratives dans les coins"
+    },
+    {
+      "heading": "Cinq thèmes",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "globe", "keyword": "Origines", "value": "" },
+        { "icon": "bol", "keyword": "Usages", "value": "" },
+        { "icon": "arbre", "keyword": "Classification", "value": "" },
+        { "icon": "ampoule", "keyword": "Anecdotes", "value": "" }
+      ],
+      "notes": "quatre pastilles rondes jaunes autour de la mascotte centrale, chacune avec un picto illustré et une étiquette blanche en dessous (globe avec pin sur l'Amérique du Sud, bol de piment en poudre avec piments frais, arbre de classification fleur → 3 piments, ampoule avec point d'interrogation)"
+    },
+    {
+      "heading": "Variétés",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "piment-vert", "keyword": "Jalapeño", "value": "" },
+        { "icon": "piment-rouge", "keyword": "Cayenne", "value": "" },
+        { "icon": "piment-orange", "keyword": "Habanero", "value": "" },
+        { "icon": "piment-fripe", "keyword": "Carolina Reaper", "value": "" },
+        { "icon": "poivron", "keyword": "Poivron", "value": "" }
+      ],
+      "notes": "cinq photos de piments sur fond jaune arrondi, une étiquette blanche par piment, titre 'Variétés' en dessous du groupe"
+    },
+    {
+      "heading": "Chronologie",
+      "block_type": "progression",
+      "items": [
+        { "icon": "pyramide", "keyword": "Hier", "value": "" },
+        { "icon": "bateau", "keyword": "À travers le monde", "value": "" },
+        { "icon": "globe", "keyword": "Aujourd'hui", "value": "" }
+      ],
+      "notes": "parchemin illustré avec trois dessins (pyramide maya, bateau à voile, globe terrestre) reliés par des flèches, légende en dessous « Du premier piment aux variétés d'aujourd'hui. »"
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "soulignement", "keyword": "On remonte le temps ?", "value": "" }
+      ],
+      "notes": "bandeau jaune en bas de page, texte noir souligné de rouge"
+    }
+  ],
+  "images": [
+    { "subject": "mascotte piment rouge souriante, pouce levé", "style": "illustration cartoon", "placement": "héros central" },
+    { "subject": "globe avec repère sur l'Amérique du Sud", "style": "illustration", "placement": "bloc Origines" },
+    { "subject": "bol de piment en poudre avec piments frais", "style": "illustration", "placement": "bloc Usages" },
+    { "subject": "cinq piments (Jalapeño, Cayenne, Habanero, Carolina Reaper, Poivron)", "style": "illustration réaliste", "placement": "bloc Variétés" },
+    { "subject": "arbre de classification fleur → trois piments", "style": "illustration schématique", "placement": "bloc Classification" },
+    { "subject": "parchemin pyramide → bateau → globe", "style": "illustration", "placement": "bandeau chronologie" }
+  ],
+  "text_density": {
+    "word_count_estimate": 70,
+    "longest_text_block_words": 7,
+    "verdict": "très faible"
+  },
+  "key_messages": [
+    "L'histoire du piment se lit en cinq entrées : origines, usages, variétés, classification, anecdotes",
+    "Chronologie résumée en trois temps : hier, à travers le monde, aujourd'hui",
+    "Se veut une porte d'entrée ludique portée par une mascotte piment"
+  ],
+  "keep": [
+    "la mascotte piment centrale qui structure toute la page",
+    "le parchemin en trois temps (hier / à travers le monde / aujourd'hui)"
+  ],
+  "avoid": [
+    "les pastilles de thèmes (Origines, Usages, Classification, Anecdotes) n'ont aucun contenu réel, juste un mot : risque de page vide si reprises telles quelles"
+  ],
+  "issues": [
+    "la fiche mélange plusieurs domaines (histoire, botanique, cuisine, variétés) sous un même titre 'histoire' : pas de page unique du plan qui corresponde"
+  ],
+  "language": "fr"
+}

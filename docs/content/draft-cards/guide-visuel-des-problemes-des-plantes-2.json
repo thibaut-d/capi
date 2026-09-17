@@ -1,0 +1,124 @@
+{
+  "source_file": "A4 Guide visuel des problèmes des plantes(2).png",
+  "format": "A4",
+  "title": "",
+  "subtitle": "",
+  "charter": "autre",
+  "family": "diagnostic",
+  "plan_page_guess": "",
+  "summary": "Grille de six panneaux colorés, chacun consacré à un problème de plante générique (nécrose apicale des fruits, trop chaud, trop froid, humidité trop basse, humidité trop élevée, œdème), illustré de photos de tomate/poivron/aubergine plutôt que de piment spécifiquement, avec un bandeau final commun.",
+  "sections": [
+    {
+      "heading": "Nécrose apicale des fruits",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "tomate", "keyword": "Bout du fruit qui noircit et se dessèche", "value": "" },
+        { "icon": "legume", "keyword": "Souvent sur", "value": "Tomate, poivron, aubergine" },
+        { "icon": "goutte", "keyword": "Manque d'eau", "value": "" },
+        { "icon": "calcium", "keyword": "Manque de calcium", "value": "" }
+      ],
+      "notes": "panneau vert, photo de tomates avec zoom sur le bout noirci, trois pictos légumes, deux causes en pastilles avec croix rouge"
+    },
+    {
+      "heading": "Trop chaud",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "soleil", "keyword": "Plantes stressées, qui se fatiguent", "value": "" },
+        { "icon": "feuille", "keyword": "Feuilles qui se recroquevillent", "value": "" },
+        { "icon": "feuille-brulee", "keyword": "Brûlures sur les feuilles", "value": "" }
+      ],
+      "notes": "panneau orange, photo de plant en plein soleil avec thermomètre rouge, deux photos de feuilles abîmées"
+    },
+    {
+      "heading": "Trop froid",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "flocon", "keyword": "Croissance ralentie, feuilles abîmées", "value": "" },
+        { "icon": "feuille-noire", "keyword": "Feuilles noircies", "value": "" },
+        { "icon": "plante", "keyword": "Plante toute molle", "value": "" },
+        { "icon": "tige", "keyword": "Tiges abîmées", "value": "" }
+      ],
+      "notes": "panneau bleu, photo de feuillage violacé/gelé avec thermomètre bleu, trois photos de détail"
+    },
+    {
+      "heading": "Humidité trop basse",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "feuille-seche", "keyword": "Air trop sec", "value": "" },
+        { "icon": "feuille", "keyword": "Feuilles qui sèchent", "value": "" },
+        { "icon": "feuille-brune", "keyword": "Bords qui brunissent", "value": "" },
+        { "icon": "vaporisateur", "keyword": "Vaporiser de l'eau", "value": "" },
+        { "icon": "coupelle", "keyword": "Coupelle d'eau", "value": "" },
+        { "icon": "plantes", "keyword": "Plantes groupées", "value": "" }
+      ],
+      "notes": "panneau jaune, photo de feuille aux bords bruns, encart 'Solutions' avec trois pictos"
+    },
+    {
+      "heading": "Humidité trop élevée",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "attention", "keyword": "Risque de maladies", "value": "" },
+        { "icon": "moisissure", "keyword": "Moisissures", "value": "" },
+        { "icon": "feuille-jaune", "keyword": "Feuilles jaunes", "value": "" },
+        { "icon": "nuage", "keyword": "Trop d'arrosage", "value": "" },
+        { "icon": "pot", "keyword": "Eau qui stagne", "value": "" },
+        { "icon": "serre", "keyword": "Mauvaise aération", "value": "" }
+      ],
+      "notes": "panneau bleu-vert, photos de feuilles jaunies et moisies, trois causes en pictos"
+    },
+    {
+      "heading": "Œdème",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "bosse", "keyword": "Petites bosses sur les feuilles", "value": "" },
+        { "icon": "goutte", "keyword": "Petites bosses remplies d'eau", "value": "" },
+        { "icon": "pousse", "keyword": "Plus souvent sur jeunes feuilles", "value": "" },
+        { "icon": "goutte", "keyword": "Trop d'eau", "value": "" },
+        { "icon": "soleil", "keyword": "Peu de lumière", "value": "" },
+        { "icon": "thermometre", "keyword": "Température douce", "value": "" },
+        { "icon": "sourire", "keyword": "Pas grave !", "value": "Disparaît souvent tout seul" }
+      ],
+      "notes": "panneau violet, photo de feuille couverte de petites excroissances, badge vert rassurant en coin"
+    },
+    {
+      "heading": "Message final",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "coeur", "keyword": "Des plantes heureuses, ça se voit !", "value": "" },
+        { "icon": "texte", "keyword": "Observer, Comprendre, Agir", "value": "" }
+      ],
+      "notes": "bandeau vert en bas de page, toute largeur"
+    }
+  ],
+  "images": [
+    { "subject": "tomates avec nécrose apicale", "style": "photo réaliste", "placement": "panneau 1" },
+    { "subject": "plant stressé par la chaleur, feuilles recroquevillées et brûlées", "style": "photo réaliste", "placement": "panneau 2" },
+    { "subject": "feuillage noirci et gelé par le froid", "style": "photo réaliste", "placement": "panneau 3" },
+    { "subject": "feuille aux bords bruns par manque d'humidité", "style": "photo réaliste", "placement": "panneau 4" },
+    { "subject": "feuilles jaunies et moisies par excès d'humidité", "style": "photo réaliste", "placement": "panneau 5" },
+    { "subject": "feuille couverte de petites bosses (œdème)", "style": "photo réaliste", "placement": "panneau 6" }
+  ],
+  "text_density": {
+    "word_count_estimate": 150,
+    "longest_text_block_words": 7,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Six problèmes de plantes courants en un coup d'œil : nécrose apicale, trop chaud, trop froid, humidité basse/élevée, œdème",
+    "Grille 2x3 avec un code couleur par panneau",
+    "Exemples axés tomate/poivron/aubergine, pas spécifiquement piment"
+  ],
+  "keep": [
+    "le principe un problème = un panneau de couleur avec photo + causes",
+    "le badge rassurant 'Pas grave !' sur l'œdème"
+  ],
+  "avoid": [
+    "six sujets sur une seule fiche : contraire à la règle 'un sujet, une page' du plan",
+    "exemples illustrés avec tomate/aubergine plutôt qu'avec le piment"
+  ],
+  "issues": [
+    "fiche générique multi-légumes (tomate, poivron, aubergine), pas spécifique au piment ; ne correspond à aucune page unique du plan",
+    "pas de titre général identifiable sur l'image : chaque panneau porte son propre titre"
+  ],
+  "language": "fr"
+}

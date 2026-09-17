@@ -1,0 +1,89 @@
+{
+  "source_file": "A4 Guide visuel _ carence en azote du piment.png",
+  "format": "A4",
+  "title": "Piment : carence en azote (N)",
+  "subtitle": "La plante manque de nourriture pour grandir !",
+  "charter": "enfant-cadres",
+  "family": "diagnostic",
+  "plan_page_guess": "Carence en azote",
+  "summary": "Fiche diagnostic de la carence en azote chez le piment : plant central en pot avec cinq médaillons photo annotés (bas jaune, plante pâle, croissance lente, jaune uniforme, peu de fruits), puis trois blocs Où ?/Bonne feuille/Que faire, et une section signe clé avec deux photos comparées.",
+  "sections": [
+    {
+      "heading": "Piment : carence en azote (N)",
+      "block_type": "hero",
+      "items": [
+        { "icon": "titre", "keyword": "La plante manque de nourriture pour grandir !", "value": "" }
+      ],
+      "notes": "titre bicolore rouge/bleu, feuilles décoratives vertes en haut à gauche et à droite"
+    },
+    {
+      "heading": "Le plant annoté",
+      "block_type": "crossSection",
+      "items": [
+        { "icon": "cercle", "keyword": "Bas jaune d'abord", "value": "" },
+        { "icon": "cercle", "keyword": "Plante pâle", "value": "" },
+        { "icon": "cercle", "keyword": "Croissance lente", "value": "" },
+        { "icon": "cercle", "keyword": "Jaune uniforme", "value": "" },
+        { "icon": "cercle", "keyword": "Peu de fruits", "value": "" }
+      ],
+      "notes": "photo centrale d'un plant en pot avec cinq médaillons circulaires bleus reliés par des flèches"
+    },
+    {
+      "heading": "Où ?",
+      "block_type": "important",
+      "items": [
+        { "icon": "fleche", "keyword": "Vieilles feuilles (bas de la plante)", "value": "" }
+      ],
+      "notes": "encart orange, photo de plant avec flèche rouge descendante"
+    },
+    {
+      "heading": "Bonne feuille",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "feuille", "keyword": "Verte (normale)", "value": "" },
+        { "icon": "feuille", "keyword": "Jaune (carence en azote)", "value": "" }
+      ],
+      "notes": "encart vert, deux feuilles illustrées côte à côte avec coche verte / croix rouge"
+    },
+    {
+      "heading": "Que faire ?",
+      "block_type": "materials",
+      "items": [
+        { "icon": "engrais", "keyword": "Nourrir", "value": "" },
+        { "icon": "arrosoir", "keyword": "Dose douce", "value": "" },
+        { "icon": "loupe", "keyword": "Observer", "value": "" }
+      ],
+      "notes": "encart bleu, trois pictos ronds alignés"
+    },
+    {
+      "heading": "Le signe clé",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "feuille", "keyword": "Vert = bien", "value": "" },
+        { "icon": "feuille", "keyword": "Bas jaune = manque d'azote", "value": "" }
+      ],
+      "notes": "bandeau vert, deux photos de feuille côte à côte, texte 'Regarde d'abord le bas de la plante.'"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment en pot avec feuillage jaunissant en bas", "style": "photo réaliste", "placement": "centre, médaillons" },
+    { "subject": "gros plans de feuilles jaunes et vertes", "style": "photo réaliste", "placement": "sections Bonne feuille et Le signe clé" }
+  ],
+  "text_density": {
+    "word_count_estimate": 90,
+    "longest_text_block_words": 7,
+    "verdict": "très faible"
+  },
+  "key_messages": [
+    "Le jaunissement commence par le bas de la plante",
+    "Plante pâle, croissance lente, peu de fruits",
+    "Nourrir avec une dose douce et observer"
+  ],
+  "keep": [
+    "le plant central avec médaillons circulaires reliés par flèches, très lisible",
+    "le duo de feuilles comparées (verte / jaune) avec coche et croix"
+  ],
+  "avoid": [],
+  "issues": [],
+  "language": "fr"
+}

@@ -1,0 +1,104 @@
+{
+  "source_file": "A4 Voyage autour des origines des piments.png",
+  "format": "A4",
+  "title": "Carte des ancêtres",
+  "subtitle": "D'où viennent les piments utilisés ?",
+  "charter": "autre",
+  "family": "histoire",
+  "plan_page_guess": "Origine des piments",
+  "summary": "Carte du monde façon BD retraçant l'origine géographique de quatre variétés de piment (Carolina Reaper, Aji Chaparita, Aji Fantasy Stripey, QuickFire), suivie d'un rappel que même les variétés modernes ont des racines anciennes.",
+  "sections": [
+    {
+      "heading": "Carte des ancêtres",
+      "block_type": "map",
+      "items": [
+        { "icon": "drapeau", "keyword": "Mexique / Amérique centrale", "value": "Origines anciennes de Capsicum annuum" },
+        { "icon": "drapeau", "keyword": "Caraïbes / Yucatán", "value": "Habanero rouge" },
+        { "icon": "drapeau", "keyword": "Amazonie du Pérou (Loreto / Maynas)", "value": "Anciens ajís d'Amazonie" },
+        { "icon": "drapeau", "keyword": "Andes / Amérique du Sud", "value": "Famille Aji / Capsicum baccatum" },
+        { "icon": "drapeau", "keyword": "Inde du Nord / Bangladesh", "value": "Naga" },
+        { "icon": "drapeau", "keyword": "Royaume-Uni", "value": "Sélection moderne" },
+        { "icon": "drapeau", "keyword": "Finlande", "value": "Sélection moderne" }
+      ],
+      "notes": "carte du monde illustrée avec flèches reliant les régions d'origine ; mascotte jardinier en bas à droite ('Petits piments, grande aventure !') ; bandeaux 'Un voyage autour du monde !' et 'Des piments aux quatre coins du monde !'"
+    },
+    {
+      "heading": "Carolina Reaper",
+      "block_type": "progression",
+      "items": [
+        { "icon": "piment", "keyword": "Naga + Habanero rouge", "value": "" },
+        { "icon": "flèche", "keyword": "Carolina Reaper", "value": "" },
+        { "icon": "drapeau", "keyword": "Créé en Caroline du Sud", "value": "" }
+      ],
+      "notes": "colonne rouge, illustration du fruit final"
+    },
+    {
+      "heading": "Aji Chaparita",
+      "block_type": "progression",
+      "items": [
+        { "icon": "graine", "keyword": "Anciens ajís d'Amazonie", "value": "" },
+        { "icon": "flèche", "keyword": "Graines gardées", "value": "" },
+        { "icon": "piment", "keyword": "Aji Chaparita", "value": "Variété traditionnelle" }
+      ],
+      "notes": "colonne verte"
+    },
+    {
+      "heading": "Aji Fantasy Stripey",
+      "block_type": "progression",
+      "items": [
+        { "icon": "piment", "keyword": "Famille Aji Fantasy / Capsicum baccatum", "value": "" },
+        { "icon": "flèche", "keyword": "Idée rayée", "value": "" },
+        { "icon": "piment", "keyword": "Aji Fantasy Stripey", "value": "Sélection en Finlande" }
+      ],
+      "notes": "colonne violette, drapeau finlandais"
+    },
+    {
+      "heading": "QuickFire",
+      "block_type": "progression",
+      "items": [
+        { "icon": "graine", "keyword": "Petites lignées de Capsicum annuum", "value": "" },
+        { "icon": "flèche", "keyword": "Sélection", "value": "" },
+        { "icon": "piment", "keyword": "QuickFire", "value": "Sélection au Royaume-Uni" },
+        { "icon": "cadenas", "keyword": "Parents précis non publics", "value": "" }
+      ],
+      "notes": "colonne orange, drapeau britannique et pictogramme cadenas"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "piment", "keyword": "Même les piments modernes ont [leurs] racines anciennes !", "value": "" }
+      ],
+      "notes": "bandeau parchemin en bas de page ; mascotte piment souriant et éclat 'Le passé pique toujours'"
+    }
+  ],
+  "images": [
+    { "subject": "carte du monde illustrée avec pays et piments épinglés", "style": "illustration BD colorée", "placement": "bloc principal en haut" },
+    { "subject": "personnage jardinier souriant, pouce levé", "style": "illustration BD", "placement": "en bas à droite de la carte" },
+    { "subject": "piments Carolina Reaper, Aji Chaparita, Aji Fantasy Stripey, QuickFire en gros plan", "style": "illustration réaliste stylisée", "placement": "quatre colonnes en bas de fiche" },
+    { "subject": "mascotte piment souriant, pouce levé", "style": "illustration BD", "placement": "bandeau final" }
+  ],
+  "text_density": {
+    "word_count_estimate": 140,
+    "longest_text_block_words": 11,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Les piments modernes ont des origines géographiques anciennes et diverses",
+    "Carolina Reaper = croisement Naga x Habanero, créé en Caroline du Sud",
+    "Aji Chaparita descend d'anciens ajís d'Amazonie",
+    "QuickFire et Aji Fantasy Stripey viennent de sélections modernes (Royaume-Uni, Finlande)"
+  ],
+  "keep": [
+    "la carte du monde avec les flèches reliant origine et pays de sélection",
+    "le parallèle en 4 colonnes montrant chaque lignée du parent à la variété"
+  ],
+  "avoid": [
+    "le ton BD très chargé (bulles, éclats, mascottes) peu compatible avec la charte épurée",
+    "le typo « res racines anciennes » dans le bandeau final"
+  ],
+  "issues": [
+    "texte du bandeau final tronqué/fauté : « ont res racines anciennes » au lieu de « ont leurs racines anciennes »"
+  ],
+  "language": "fr"
+}

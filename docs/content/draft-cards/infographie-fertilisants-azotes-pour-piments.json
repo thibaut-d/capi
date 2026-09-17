@@ -1,0 +1,64 @@
+{
+  "source_file": "A4 Infographie fertilisants azotés pour piments.png",
+  "format": "A4",
+  "title": "Piment : produits pour corriger une carence en azote (N)",
+  "subtitle": "Nom • image • dosage • emploi",
+  "charter": "autre",
+  "family": "nutrition",
+  "plan_page_guess": "Carence en azote",
+  "summary": "Catalogue de huit produits (organiques et minéraux) pour corriger une carence en azote chez le piment, chacun avec photo, dosage précis et mode d'emploi.",
+  "sections": [
+    {
+      "heading": "Piment : produits pour corriger une carence en azote (N)",
+      "block_type": "hero",
+      "items": [],
+      "notes": "bandeau titre sur fond planche de bois, sous-titre « Nom • image • dosage • emploi », écusson « Des piments en pleine forme ! », piments et feuilles en coin"
+    },
+    {
+      "heading": "Produits azotés",
+      "block_type": "dosageTable",
+      "items": [
+        { "icon": "vers", "keyword": "Lombricompost", "value": "100 à 200 mL/L de terre ; mélanger à la surface" },
+        { "icon": "compost", "keyword": "Compost mûr", "value": "100 à 200 mL/L de terre ; mélanger à la surface" },
+        { "icon": "sac", "keyword": "Sang séché", "value": "1 à 2 g/L de terre ; saupoudrer puis arroser" },
+        { "icon": "corne", "keyword": "Corne torréfiée", "value": "2 à 4 g/L de terre ; mélanger dans la terre" },
+        { "icon": "sac", "keyword": "Guano", "value": "1 à 3 g/L de terre ; mélanger puis arroser" },
+        { "icon": "bocal", "keyword": "Purin d'ortie", "value": "5 à 10 % dans l'eau ; arrosage" },
+        { "icon": "flacon", "keyword": "Engrais croissance liquide", "value": "1 à 2 mL/L d'eau ; dissous dans l'eau" },
+        { "icon": "sac", "keyword": "Nitrate de calcium", "value": "0,5 à 1 g/L d'eau ; dissous dans l'eau" }
+      ],
+      "notes": "huit cartes produit en grille 4×2, chaque carte a une couleur de cadre différente, photo du produit, puis « Dosage » et « Emploi » avec petits pictos"
+    },
+    {
+      "heading": "Commencer petit, observer les nouvelles feuilles.",
+      "block_type": "tagline",
+      "items": [],
+      "notes": "bandeau planche de bois en bas de page"
+    }
+  ],
+  "images": [
+    { "subject": "tas de lombricompost avec vers, tas de compost mûr", "style": "photo réaliste", "placement": "cartes 1 et 2" },
+    { "subject": "sachet de sang séché, sac de corne torréfiée avec logo vache", "style": "photo réaliste", "placement": "cartes 3 et 4" },
+    { "subject": "sac de guano, bocal de purin d'ortie, flacon Algoflash, sac de nitrate de calcium", "style": "photo réaliste", "placement": "cartes 5 à 8" }
+  ],
+  "text_density": {
+    "word_count_estimate": 170,
+    "longest_text_block_words": 7,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Huit produits possibles pour corriger une carence en azote, organiques ou minéraux",
+    "Chaque produit a un dosage précis par litre de terre ou d'eau",
+    "Le mode d'emploi diffère : mélanger dans la terre, saupoudrer, ou dissoudre dans l'eau",
+    "Commencer petit et observer les nouvelles feuilles avant de renouveler"
+  ],
+  "keep": [
+    "la structure répétée nom / photo / dosage / emploi, très scannable",
+    "le mélange de solutions organiques et minérales pour montrer plusieurs approches"
+  ],
+  "avoid": [
+    "huit cartes sur une seule page est dense ; en dessous de 5 informations par section recommandées, à répartir en plusieurs écrans sur mobile"
+  ],
+  "issues": [],
+  "language": "fr"
+}
