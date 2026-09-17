@@ -57,6 +57,13 @@ Contraintes de produit décidées le 2026-09-16 :
   sur chaque sujet du guide et chaque page, et le niveau détail des fiches est la couche experte.
   La façon dont l'app construit une **progression** (parcours, niveau lecteur, ce qui est montré ou
   replié) n'est pas encore spécifiée (section 11) ; le contenu est prêt pour elle.
+- **Les piments ne sont que le commencement** (décidé le 2026-09-17, hors MVP). À terme un sélecteur
+  de plantes ajoutera tomates, aromatiques, médicinales… (liste non définitive) ; le guide généraliste
+  restera illustré par les piments, mais certains conseils s'ajusteront selon la plante choisie.
+  Conséquence pour l'implémentation dès le socle : **une notion de culture (`crop`) existe partout
+  où le contenu ou les données en dépendent, et vaut `chili` pour l'instant** — voir section 4.6.
+  Aucun nom de table, de route, de clé i18n, de type ou de composant ne dit « piment » quand il veut
+  dire « plante cultivée ».
 - **Android d'abord, iOS ensuite**, sans Mac (EAS Build). Testé sur Expo Go pendant le socle.
 - **100 % React Native / Expo**, aucun module natif Kotlin ou Swift écrit pour ce projet.
 - Codé par Claude Code. **ChatGPT Codex est le second agent**, en charge des illustrations et, à
@@ -294,6 +301,33 @@ niveaux valides) et échoue avec un message qui nomme le fichier et le champ. Il
 chargement est exécuté par `content/index.ts` au démarrage de l'app, en mode développement
 uniquement.
 
+### 4.6 Multi-cultures : ce que le socle prépare sans le construire
+
+Le sélecteur de plantes est hors MVP ; le socle se contente de ne rien lui fermer.
+
+- **`content/crops/<id>.json`** définit une culture : `id` (`chili`), `name`, `icon`, et ce qui est
+  propre à la culture dans le contenu : les **axes d'évaluation** (pour le piment : goût, force,
+  rapidité, facilité, productivité), les **modes de culture** notés sur ses fiches, les énumérations
+  de fruit (arômes, formes, brûlure). Le socle ne livre que `chili.json` ; le code lit ces listes
+  dans la définition de la culture au lieu de les coder en dur.
+- **Une variété appartient à une culture** : champ `crop` obligatoire. Le schéma d'une variété est
+  un tronc commun (identité, images, évaluations, modes, informations clés, points forts et
+  faiblesses, sources) plus un bloc propre à la culture (`chili` : Scoville, type de brûlure,
+  reproduction…), discriminé par `crop`. Ajouter une culture = un fichier de définition + un bloc
+  de schéma, pas une refonte.
+- **Le guide est commun, ajustable** : une page ou un bloc peut porter `crops: ["tomato"]` (visible
+  seulement pour ces cultures) ou `variants` par culture (le même bloc, des valeurs différentes :
+  une plage d'EC pour le piment, une autre pour la tomate). Sans `crops`, le contenu vaut pour
+  toutes. Le chapitre 21 « Encyclopédie » et le plant doctor sont filtrés par la culture choisie.
+- **Les setups sont déjà indépendants de la culture.** Un plant porte la culture de sa variété (ou
+  un `crop` explicite s'il est en variété libre). Le profil de goûts est **par culture** (la force
+  n'a pas de sens pour une aromatique).
+- **Le moteur** reçoit la définition de la culture (axes, modes) en paramètre ; il n'importe jamais
+  une constante `chili`.
+- **Nommage** : `catalog`, `varieties`, `plants`, `crop` — jamais `pepper`, `chili` ni `piment`
+  dans un identifiant qui veut dire « plante cultivée ». Les textes visibles disent « piment » tant
+  qu'il n'y a qu'une culture ; ce sont des clés i18n, elles changeront avec le sélecteur.
+
 ## 5. Données utilisateur
 
 SQLite via expo-sqlite, schéma Drizzle dans `src/db/schema.ts`, migrations générées par
@@ -310,11 +344,11 @@ une lampe ».
 | Table | Colonnes | Notes |
 | --- | --- | --- |
 | `setups` | `id`, `name`, `blocks` (JSON `Setup`, `schemaVersion`), `archived`, `createdAt`, `updatedAt` | `domain/recommend/modesForSetup` traduit un setup en modes de culture notés sur les fiches |
-| `plants` | `id`, `varietyId?`, `customVariety?`, `nickname?`, `count`, `origin`, `startedAt`, `status`, `endedAt?`, `endReason?`, `notes` | un individu ou un lot ; une vivace reste active plusieurs années |
+| `plants` | `id`, `crop`, `varietyId?`, `customVariety?`, `nickname?`, `count`, `origin`, `startedAt`, `status`, `endedAt?`, `endReason?`, `notes` | un individu ou un lot ; `crop` = celle de la variété, ou explicite en variété libre ; une vivace reste active plusieurs années |
 | `phases` | `id`, `plantId`, `position`, `kind` (ouvert), `setupId`, `startedAt`, `plannedEndAt?`, `endedAt?`, `notes` | la phase courante est celle sans `endedAt` ; déplacer = clore + ouvrir |
 | `events` | `id`, `plantId`, `at`, `kind` (ouvert), `data` (JSON), `note?` | la timeline factuelle |
 | `photos` | `id`, `plantId`, `at`, `localUri`, `galleryAssetId?`, `caption?` | `localUri` = dossier privé ; `galleryAssetId` = copie galerie |
-| `taste_profile` | une ligne : `heatMin`, `heatMax`, `aromas` (json), `appearance` (json), `weightSpeed`, `weightEase`, `weightProductivity` | |
+| `taste_profile` | une ligne **par culture** : `crop`, `prefs` (JSON validé par le schéma de goûts de la culture : pour `chili`, `heatMin`, `heatMax`, `aromas`, `appearance`, poids des axes) | |
 | `shortlists` | `id`, `name`, `createdAt` | |
 | `shortlist_items` | `id`, `shortlistId`, `varietyId`, `setupId?`, `note`, `decided` | `decided` = « je le cultive là » → crée un plant et sa première phase |
 
@@ -535,6 +569,8 @@ build iOS.
   survivre/produire, volume racinaire, fenêtre de saison, facteur limitant) : feature 6.
 - Le détail des écrans autres que la fiche variété et le formulaire minimal de setup.
 - Le thème sombre, les langues au-delà de `fr`/`en`, iOS.
+- **Le sélecteur de plantes** (tomates, aromatiques, médicinales…) : hors MVP. Décidé : `crop`
+  partout dès le socle, `chili` seule culture livrée, rien de codé en dur (section 4.6).
 - **La progression** : comment l'app adapte ce qu'elle montre au lecteur (réglage de niveau,
   parcours d'apprentissage, blocs repliés, quiz ou pas). Décidé : le contenu porte un `level`, le
   niveau détail des fiches est la couche experte, et rien n'est caché à qui veut voir.

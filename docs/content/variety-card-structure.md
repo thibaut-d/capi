@@ -60,6 +60,7 @@ Conventions : `L` = texte localisé `{ fr: string, en?: string, de?: string, es?
 ```jsonc
 {
   "id": "carolina-reaper",                    // slug, nom du fichier
+  "crop": "chili",                            // culture ; discrimine le bloc propre à la culture (§4.5)
   "species": "chinense",                      // annuum | chinense | baccatum | frutescens | pubescens | other
   "accent": "red",                            // red | orange | yellow | green | purple | brown | white — couleur d'accent de la fiche
 
@@ -167,6 +168,18 @@ Conventions : `L` = texte localisé `{ fr: string, en?: string, de?: string, es?
   validateur vérifie que chaque fichier existe.
 - **`annotations[].image`** : une clé de `images`.
 - **`sources[].supports`** : clés de premier niveau ou de `facts` ; sert à tracer d'où vient quoi.
+
+### 4.1 bis Tronc commun et bloc propre à la culture
+
+Les piments ne sont que la première culture ([spec §4.6](../superpowers/specs/2026-09-16-capi-foundation-design.md)).
+Dans ce modèle, le **tronc commun** à toute culture est : `id`, `crop`, `accent`, `name`,
+`tagline`, `badge`, `images`, `annotations`, `identity`, `ratings` (axes définis par la
+culture), `modes` (définis par la culture), `facts` (`heightCm`, `maturationDays`, `potMinL`,
+`potRecommendedL`), `estimated`, `strengths`, `weaknesses`, `summary`, `closing`, `sources`.
+Le **bloc propre au piment** est : `species`, `facts.scovilleShu`, `reproduction`, `fruit.burn`,
+et les énumérations de `fruit` (arômes, formes). Le schéma Zod est une union discriminée sur
+`crop` ; le socle ne livre que la branche `chili`, et les axes et modes sont lus dans
+`content/crops/chili.json`, pas codés en dur.
 
 ### 4.2 Énumérations partagées (`src/content/schemas/enums.ts`)
 
