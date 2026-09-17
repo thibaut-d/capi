@@ -115,7 +115,7 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
     "potRecommendedL":  { "range": [10, 15] },
     "pruningTolerance": { "level": "high", "note": { "fr": "Accepte bien la taille" } },  // low | medium | high
     "droughtTolerance": { "level": "low" },                                               // low | medium | high — « peu d'arrosage »
-    "lateSeason":       { "level": "medium" },                                            // low | medium | high — mûrit encore en automne frais
+    "lateSeason":       { "level": "medium" },                                            // low | medium | high — continue de mûrir en automne frais (rocotos : high)
     "diseaseResistance": { "tags": ["tmv"], "note": { "fr": "Résistant au TMV" } },       // optionnel ; tags : tmv, tswv, phytophthora, bacterialSpot, nematodes
     "perennial":        { "value": true }                                                  // peut vivre plusieurs années
   },

@@ -641,6 +641,11 @@ Mes graines (vision §14, §15). Ce que le socle fixe, sans écrire les formules
   éventuel démarrage intérieur (vision §12).
 - **Survivre n'est pas produire** : la lumière est jugée sur la capacité à *fleurir, nouer et
   mûrir*, pas à maintenir la plante.
+- **Deux stratégies de saison, pas une** : `checkSeason` ne compare pas seulement la maturation
+  à la longueur de la saison. Une variété lente mais qui tient le frais et continue de mûrir en
+  septembre-octobre (`lateSeason`, `coldTolerance` — les rocotos) est une réponse valable à une
+  saison courte, surtout sous serre ou avec un démarrage précoce ; le verdict le dit (« lente, mais
+  tient l'automne : récolte probable en octobre ») au lieu de la rejeter.
 - **Une fonction pure par critère** (`checkHeight`, `checkRootVolume`, `checkLight`,
   `checkSeason`, `checkTemperature`, `checkPruning`), chacune testée avec un cas qui la fait
   refuser ; `recommend(variety, setup, slot, prefs, crop)` les compose. Le moteur reçoit la

@@ -202,6 +202,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Créer un microclimat · 2 · ★
 - Saison courte · 1 · 🌶
 - Prolonger la saison · 2 · 🌶
+- Miser sur l'automne : rocotos et variétés tardives mais résistantes ◇ · 2 · 🌶
 - Premières gelées · 1 · ★
 - Résister à un gel léger : ce que « rustique » veut dire pour un piment ◇ · 2 · 🌶
 - Protéger un piment d'un gel léger : voile, paillage, mur, pot rentré une nuit ◇ · 1 · ★
@@ -803,6 +804,7 @@ référencées par le parcours Science.)*
 - Capsicum chinense · 1 · 🌶
 - Capsicum frutescens · 1 · 🌶
 - Capsicum pubescens · 1 · 🌶
+- Le rocoto : lent, frileux de la chaleur, increvable en automne ◇ · 1 · 🌶
 - Capsicum flexuosum : le piment qui supporte le gel ◇ · 2 · 🌶
 - Autres espèces rustiques : eximium, cardenasii, chacoense ◇ · 3 · 🌶
 - Espèces sauvages de Capsicum · 2 · 🌶
@@ -886,7 +888,7 @@ histoire** · **Devenir sélectionneur** (bouturage, hybridation) — composés 
 | **Living soil** | medium livingSoil / noTill | Qu'est-ce que le living soil ? → Pourquoi le sol vivant ? Trois motivations → Sol vivant pour piments : ce qui change → Les erreurs du débutant → *(selon l'approche : Sol vivant à petit budget · Sol vivant premium)* → Nourrir le sol plutôt que la plante → Construire un living soil → Choisir le volume du bac → Arroser un living soil → La règle des 5–10 % → Reconnaître un sol en bonne santé → Top-dressing → Catalogue des amendements → Ramasser sans ramener de parasites → Compost → Vermicompost → Pourquoi pailler ? → Couverts végétaux → Le calendrier d'un sol vivant → Jaunissement en sol vivant → Réamender un living soil → Faut-il analyser son sol ? → No-till → Sol vivant et hivernage → Un sol qui produit depuis cinq ans |
 | **Hydroponie** | medium hydro / dwc / kratky / sponge | Cultiver en hydroponie → Les systèmes hydroponiques → Solution nutritive → Préparer une solution nutritive → pH en hydroponie → EC en hydroponie → Température de la solution → Oxygénation → Changer une solution → Algues en hydroponie → Panne de pompe |
 | **Pleine terre, climat tempéré** | container ground, location outdoor | Cultiver en pleine terre → Contraintes du climat tempéré → Connaître son sol (bocal, boudin, trou d'eau) → Préparer le sol → Quand planter ? → Espacement des plants → Endurcir un plant → Protéger du vent → Pourquoi pailler ? → Arroser en pleine terre → Prolonger la saison → Récolter avant les premières gelées |
-| **Serre** | environment greenhouse / miniGreenhouse | Cultiver sous serre → Cultiver sous mini-serre → Aérer une serre → Serre non chauffée → Serre ouverte en été → Stress dû à la chaleur → Humidité et maladies → Prolonger la saison |
+| **Serre** | environment greenhouse / miniGreenhouse | Cultiver sous serre → Cultiver sous mini-serre → Aérer une serre → Serre non chauffée → Serre ouverte en été → Stress dû à la chaleur → Humidité et maladies → Prolonger la saison → Miser sur l'automne : rocotos et variétés tardives |
 | **Bac et pot dehors** | container raisedBed / trough / pot, location outdoor | Cultiver en bac potager → Cultiver en pot sur une terrasse → Le pot qui chauffe au soleil → Réserve d'eau, mèches et ollas → Goutte-à-goutte → Protéger du vent → Partir en vacances |
 | **Coin négligé** | objectives autonomy, irrigation reliability none | Le coin négligé : cultiver sans s'en occuper → Cultiver avec peu d'arrosage → Pourquoi pailler ? → Protéger du vent → *(collection : piments qui pardonnent la négligence)* |
 | **Peu d'arrosage** | irrigation none / reliability low | Cultiver dans un emplacement très sec → Cultiver avec peu d'arrosage → Pourquoi pailler ? → Olla → Réserve d'eau, mèches et ollas → *(collection : variétés tolérantes à la sécheresse)* |
@@ -910,7 +912,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | Piments qui supportent la sécheresse | `traits.droughtTolerance ≥ medium` |
 | Piments qui pardonnent la négligence | `traits.droughtTolerance ≥ medium` et `scores.ease ≥ 4` et `traits.heatTolerance ≥ medium` ; intro : « pour le coin du jardin qu'on oublie » — Black Pearl en tête |
 | Piments pour mini-hydro de comptoir | `scores.smallContainer ≥ 4` et `plant.heightCm.max ≤ 40` ; intro : « compacts, pas forcément les meilleurs : tout dépend de ce qu'on cherche » |
-| Piments pour automne tardif | `traits.lateSeason ≥ medium` *(trait à ajouter)* |
+| Piments pour automne tardif | `traits.lateSeason ≥ medium` et `traits.coldTolerance ≥ medium` ; intro : « lents, mais ils tiennent en septembre et octobre quand les autres s'arrêtent — rocotos en tête » |
 | Les plus précoces · les plus productifs · les plus faciles · les plus compacts · les plus grands · les plus résistants au froid · les plus décoratifs | tri sur l'axe ou le trait |
 | Piments qui résistent à un gel léger | `traits.frostTolerance ∈ {light, moderate}` — flexuosum, certains pubescens, eximium ; intro : « rustique ≠ tropical » *(trait à ajouter)* |
 | Doux et fruités · agrumes · tropicaux · sucrés · fumés · à manger frais | `taste.aromas.tags ∋ …` ; `taste.uses.tags ∋ fresh` |
@@ -953,7 +955,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | **4 — Les setups du propriétaire** | parcours Étagère LED, Coco, Baie vitrée, Bac et pot dehors, Pleine terre climat tempéré, Peu d'arrosage — on écrit ce qu'on peut vérifier | 60 |
 | **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 450 |
 
-Total de l'inventaire : **698 pages** et **60 termes**. Le lot 1 conditionne le verdict
+Total de l'inventaire : **700 pages** et **60 termes**. Le lot 1 conditionne le verdict
 expliqué et « ce qui manque pour affiner » ; il précède toute fiche variété au-delà de la première.
 
 ## 7. Outils de l'app (pas des pages)
