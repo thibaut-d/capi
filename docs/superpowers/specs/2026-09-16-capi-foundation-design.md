@@ -223,7 +223,7 @@ partagées, définition d'une culture, pipeline de rédaction — est dans
 > **Mise à jour du 2026-09-17 (soir)** : le plan en 21 chapitres est remplacé par le plan en
 > 32 rubriques du propriétaire, analysé dans
 > [docs/content/knowledge-base-organisation.md](../../content/knowledge-base-organisation.md), et
-> le **plan officiel** est [docs/content/guide-plan.md](../../content/guide-plan.md) (571 pages
+> le **plan officiel** est [docs/content/guide-plan.md](../../content/guide-plan.md) (619 pages
 > en 32 domaines, parcours, collections, câblage, lots). La
 > structure chapitres → sujets décrite ci-dessous devient **pages à plat + parcours + collections**
 > (section 6 de ce document) ; les blocs typés, les niveaux, `crops`, le statut et la validation

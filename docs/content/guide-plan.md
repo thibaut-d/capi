@@ -1,6 +1,6 @@
 # Plan officiel du guide de la culture des piments
 
-Version 1.0 — 2026-09-17. Document de référence pour `content/pages/`, `content/paths/` et
+Version 1.1 — 2026-09-17 (v1.0 le même jour ; v1.1 intègre la [revue des sources](sources-catalogue.md), ajouts marqués ◆). Document de référence pour `content/pages/`, `content/paths/` et
 `content/collections/`. Retravaillé à partir du [plan en 32 rubriques](../../sources/catalogue_organisation_ideas.md)
 du propriétaire, du plan en 21 chapitres (obsolète) et de la [lecture critique](knowledge-base-organisation.md).
 Il se conforme à la [vision](../product/vision.md) : le guide est un livre secondaire par rapport au
@@ -51,6 +51,9 @@ Légende des listes : `Titre · niveau · portée`.
 - Cultiver avec un enfant · 1 · ★
 - Un premier piment facile · 1 · 🌶
 - Combien ça coûte de cultiver un piment ? · 2 · ★
+- Exemples de setups avec budget : fenêtre, étagère, tente, balcon ◆ · 1 · ★
+- Photographier ses plantes ◆ · 1 · ★
+- Déguster et noter un piment ◆ · 1 · 🌶
 
 ### 2.2 Graines et germination
 
@@ -72,6 +75,10 @@ Légende des listes : `Titre · niveau · portée`.
 - Pourquoi une graine ne germe pas ? · 1 · ★
 - Réveiller une vieille graine · 2 · ★
 - Trempage des graines · 1 · ★
+- Scarification et bain de thé ◆ · 2 · ★
+- Eau oxygénée (H₂O₂) et germination ◆ · 2 · ★
+- Désinfecter les graines ◆ · 2 · ★
+- Arrosage par le bas ◆ · 1 · ★
 - Hydropriming · 3 · ★
 - KNO₃ et germination · 2 · 🌶
 - Protocole KNO₃ : bain et cubes ✎ · 2 · 🌶
@@ -86,6 +93,8 @@ Légende des listes : `Titre · niveau · portée`.
 - Plantule bloquée dans la graine · 1 · ★
 - Combien de temps une graine reste viable ? · 2 · 🌶
 - Tester la viabilité d'un lot · 2 · ★
+- Lire un sachet de graines ◆ · 1 · ★
+- F1, lignée stable, variété population : ce que dit le sachet ◆ · 2 · ★
 
 ### 2.3 Jeunes plants
 
@@ -100,6 +109,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Acclimater au soleil · 1 · ★
 - Acclimater au vent · 1 · ★
 - Passer de l'intérieur à l'extérieur · 1 · ★
+- Un ventilateur pour renforcer les tiges ◆ · 1 · ★
 
 ### 2.4 Racines
 
@@ -139,6 +149,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Lux ou PPFD ? · 2 · ★
 - Mesurer le PPFD avec son téléphone · 2 · ★
 - Lire une carte PPFD · 3 · ★
+- PPF et efficacité d'une lampe (µmol/J) ◆ · 3 · ★
 - Quelle puissance de LED ? · 1 · 🌶
 - Distance entre lampe et plante · 1 · ★
 - Lumière en croissance · 2 · 🌶
@@ -150,6 +161,9 @@ Légende des listes : `Titre · niveau · portée`.
 - Lumière derrière une vitre · 2 · ★
 - Orientation d'une fenêtre · 1 · ★
 - Survivre ou produire : ce que la lumière permet · 1 · 🌶
+- Rouge lointain et étirement ◆ · 3 · ★
+- Écart jour / nuit et étirement (DIF) ◆ · 3 · ★
+- Brûlure de lumière ◆ · 1 · ★
 
 ### 2.7 Température, humidité et climat
 
@@ -162,6 +176,8 @@ Légende des listes : `Titre · niveau · portée`.
 - Stress dû à la chaleur · 1 · 🌶
 - Humidité de l'air · 1 · ★
 - VPD · 3 · ★
+- Déshumidifier, humidifier ◆ · 2 · ★
+- CO₂ : utile ou pas ? ◆ · 3 · ★
 - Humidité et floraison · 2 · ★
 - Humidité et maladies · 2 · ★
 - Vent · 1 · ★
@@ -188,14 +204,17 @@ Légende des listes : `Titre · niveau · portée`.
 - Reconnaître un stress hydrique · 2 · ★
 - Substrat trop humide · 1 · ★
 - Substrat trop sec · 1 · ★
+- Drybacks : laisser sécher entre deux arrosages ◆ · 2 · ★
 - Température de l'eau · 2 · ★
 - Eau douce, eau dure · 2 · ★
 - Alcalinité · 3 · ★
 - Eau du robinet · 1 · ★
+- Chlore et chloramine ◆ · 2 · ★
 - Eau de pluie · 1 · ★
 - Eau osmosée et filtrée · 3 · ★
 - Réserve d'eau, mèches et ollas · 2 · ★
 - Goutte-à-goutte · 2 · ★
+- AutoPot et sub-irrigation ◆ · 2 · ★
 - Partir en vacances · 1 · ★
 
 ### 2.9 pH et EC
@@ -235,6 +254,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Fertiliser en floraison · 2 · 🌶
 - Fertiliser en fructification · 2 · 🌶
 - Excès d'engrais · 1 · ★
+- Excès d'azote : feuilles en griffe ◆ · 1 · ★
 - Engrais minéral ou organique ? · 2 · ★
 - Azote · 2 · ★
 - Phosphore · 2 · ★
@@ -257,6 +277,11 @@ Légende des listes : `Titre · niveau · portée`.
 - Trichoderma et bactéries utiles · 3 · ★
 - Acides humiques et fulviques · 3 · ★
 - Stimulateurs racinaires · 2 · ★
+- Extrait d'algues ◆ · 2 · ★
+- Frass d'insectes ◆ · 2 · ★
+- Biochar ◆ · 2 · ★
+- Thé de compost ◆ · 2 · ★
+- Préparations maison : KNF, JADAM ◆ · 3 · ★
 - Fiches produit et dosages : Plagron Cocos A+B ✎ · 2 · 🌶 — *première d'une série de pages
   `product` (Biobizz, Canna, Plagron, engrais organiques courants), une par produit*
 
@@ -299,6 +324,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Choisir le volume du bac · 2 · ★
 - Démarrer un living soil · 2 · ★
 - Arroser un living soil · 1 · ★
+- La règle des 5–10 % d'arrosage ◆ · 1 · ★
 - Mesurer l'humidité du sol · 2 · ★
 - Tensiomètre · 3 · ★
 - Blumat · 2 · ★
@@ -315,6 +341,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Vermicompost · 1 · ★
 - Réamender un living soil · 2 · ★
 - Quand ne pas réamender ? · 3 · ★
+- Analyse de sol en laboratoire ◆ · 3 · ★
 - Vers Eisenia · 2 · ★
 - Lombricompost · 2 · ★
 - Couverts végétaux · 2 · ★
@@ -422,9 +449,13 @@ Légende des listes : `Titre · niveau · portée`.
 - Défoliation · 3 · ★
 - Tuteurage · 1 · ★
 - Palissage · 2 · ★
+- LST : plier plutôt que couper ◆ · 1 · ★
+- Filet de support ◆ · 2 · ★
+- Supercropping ◆ · 3 · ★
 - Conduire un piment sous étagère · 2 · 🌶
 - Conduire un piment sous LED · 2 · 🌶
 - Rajeunir un vieux pied · 2 · 🌶
+- Garder un pied mère ◆ · 2 · 🌶
 - Former un bonchi · 2 · 🌶
 - Entretenir un bonchi · 2 · 🌶
 - Hiverner un piment · 1 · 🌶
@@ -461,6 +492,8 @@ Légende des listes : `Titre · niveau · portée`.
 - Pourquoi un fruit tarde à mûrir · 1 · 🌶
 - Accélérer la maturation en fin de saison · 2 · 🌶
 - Piquant et conditions de culture · 2 · 🌶
+- Liège et stries sur les fruits (corking) ◆ · 1 · 🌶
+- Fruits qui noircissent : normal ? ◆ · 1 · 🌶
 
 ### 2.20 Récolte et conservation
 
@@ -479,6 +512,8 @@ Légende des listes : `Titre · niveau · portée`.
 - Faire des flocons · 1 · 🌶
 - Faire de la poudre · 1 · 🌶
 - Faire un moulin à piment · 2 · 🌶
+- Fumer des piments (chipotle) ◆ · 2 · 🌶
+- Après la récolte : refroidir et stocker ◆ · 2 · 🌶
 
 ### 2.21 Cuisine
 
@@ -527,11 +562,14 @@ Légende des listes : `Titre · niveau · portée`.
 - Taches sur les feuilles · 1 · ★
 - Trous dans les feuilles · 1 · ★
 - Feuilles recroquevillées · 1 · ★
+- Feuilles déformées ou tordues ◆ · 1 · ★
 - Feuilles molles ou tombantes · 1 · ★
 - Feuilles qui tombent · 1 · ★
 - Œdème · 2 · ★
 - Croissance bloquée · 1 · ★
 - Tiges noires ou molles · 1 · ★
+- Tiges violettes : normal ou pas ? ◆ · 1 · 🌶
+- Brûlure de vent ◆ · 2 · ★
 - Chute des fleurs · 1 · 🌶
 - Chute des jeunes fruits · 1 · 🌶
 - Pourriture apicale · 1 · 🌶
@@ -574,6 +612,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Maladies bactériennes · 2 · ★
 - Virus (TMV, TSWV) · 2 · 🌶
 - Moisissures en surface · 1 · ★
+- Pourriture du collet (Phytophthora) ◆ · 2 · ★
 - Pucerons · 1 · ★
 - Aleurodes (mouches blanches) · 1 · ★
 - Thrips · 1 · ★
@@ -585,6 +624,11 @@ Légende des listes : `Titre · niveau · portée`.
 - Mineuses · 2 · ★
 - Nématodes · 3 · ★
 - Limaces et escargots · 1 · ★
+- Tarsonèmes (broad mites) ◆ · 2 · ★
+- Altises ◆ · 1 · ★
+- Vers gris ◆ · 1 · ★
+- Cicadelles ◆ · 2 · ★
+- Sphinx et grosses chenilles ◆ · 1 · ★
 - Prévenir plutôt que guérir · 1 · ★
 - Mettre un nouveau plant en quarantaine · 1 · ★
 - Hygiène du matériel · 1 · ★
@@ -596,6 +640,8 @@ Légende des listes : `Titre · niveau · portée`.
 - Auxiliaires : acariens prédateurs et parasitoïdes · 2 · ★
 - Nématodes auxiliaires · 2 · ★
 - Traiter sans nuire aux pollinisateurs · 1 · ★
+- Rotation des traitements ◆ · 2 · ★
+- Un calendrier IPM hebdomadaire ◆ · 2 · ★
 
 ### 2.25 Matériel et équipement
 
@@ -605,6 +651,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Choisir une tente · 1 · ★
 - Minuterie et programmateur · 1 · ★
 - Thermo-hygromètre · 1 · ★
+- Ventilateur oscillant ◆ · 1 · ★
 - pH-mètre : choisir · 2 · ★
 - EC-mètre : choisir · 2 · ★
 - Tapis chauffant · 1 · ★
@@ -681,6 +728,7 @@ référencées par le parcours Science.)*
 - Couleurs des fruits · 1 · 🌶
 - Arômes des piments · 1 · 🌶
 - Différences entre espèces · 2 · 🌶
+- Piments d'ornement ◆ · 1 · 🌶
 
 ### 2.30 Histoire
 
@@ -810,12 +858,21 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | **2 — Commencer** | le parcours complet, avec les stades de développement illustrés | 30 |
 | **3 — Le doctor** | symptômes des feuilles et des fruits, différentiel, carences N-P-K-Ca-Mg-Fe, arrosage, six ravageurs courants et leur lutte, fonte des semis, pourriture racinaire | 45 |
 | **4 — Les setups du propriétaire** | parcours Étagère LED, Coco, Baie vitrée, Bac et pot dehors, Pleine terre climat tempéré, Peu d'arrosage — on écrit ce qu'on peut vérifier | 60 |
-| **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 365 |
+| **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 415 |
 
-Total de l'inventaire : **571 pages** et **60 termes**. Le lot 1 conditionne le verdict
+Total de l'inventaire : **619 pages** et **60 termes**. Le lot 1 conditionne le verdict
 expliqué et « ce qui manque pour affiner » ; il précède toute fiche variété au-delà de la première.
 
-## 7. Ce qui change dans le contenu à cause de ce plan
+## 7. Outils de l'app (pas des pages)
+
+La revue des sources montre que les meilleurs sites offrent des **calculateurs**. Chez nous ce sont
+des features, adossées aux fonctions pures de `domain/` et appelées depuis les pages concernées :
+DLI (PPFD × heures) · PPFD estimé depuis les watts et la surface · volume d'un pot depuis ses
+dimensions · convertisseur EC (mS/cm ↔ ppm 500 / 700) · dosage d'engrais (mL/L × volume) · date de
+semis depuis la date de dernière gelée et la maturation · hauteur végétale utile. Chacun a sa page
+d'explication (« PPFD », « Calculer le volume d'un pot », « Unités et conversions »…).
+
+## 8. Ce qui change dans le contenu à cause de ce plan
 
 - `content/pages/` à plat, `content/paths/`, `content/collections/` (spec §4.3, à réécrire).
 - Traits à ajouter au schéma de variété : `droughtTolerance`, `lateSeason`, `diseaseResistance` ;
