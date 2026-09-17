@@ -390,6 +390,10 @@ Légende des listes : `Titre · niveau · portée`.
 - Choisir ses poissons pour une aquaponie ◇ · 2 · ★
 - Bioponie : hydroponie organique ◇ · 3 · ★
 - Vermiponie ◇ · 3 · ★
+- Comment on cultive le piment en serre industrielle ◇ · 2 · 🌶
+- Sacs de coco et laine de roche en serre : la fertigation à grande échelle ◇ · 3 · ★
+- Serre high-tech : climat, CO₂, lumière d'appoint, pollinisation par bourdons ◇ · 3 · ★
+- Ce que l'amateur peut copier de la serre industrielle ◇ · 2 · ★
 - Préparer une solution nutritive · 1 · ★
 - Compléter un réservoir · 2 · ★
 - Changer une solution nutritive · 2 · ★
@@ -755,6 +759,10 @@ référencées par le parcours Science.)*
 - Capsicum frutescens · 1 · 🌶
 - Capsicum pubescens · 1 · 🌶
 - Espèces sauvages de Capsicum · 2 · 🌶
+- Les piments sauvages dans la nature : chiltepin, où et comment ils poussent ◇ · 1 · 🌶
+- Les oiseaux, disperseurs des piments sauvages ◇ · 1 · 🌶
+- Cultiver un piment sauvage chez soi ◇ · 2 · 🌶
+- Récolte sauvage et respect des populations ◇ · 2 · 🌶
 - Formes des fruits · 1 · 🌶
 - Couleurs des fruits · 1 · 🌶
 - Arômes des piments · 1 · 🌶
@@ -892,7 +900,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | **4 — Les setups du propriétaire** | parcours Étagère LED, Coco, Baie vitrée, Bac et pot dehors, Pleine terre climat tempéré, Peu d'arrosage — on écrit ce qu'on peut vérifier | 60 |
 | **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 450 |
 
-Total de l'inventaire : **650 pages** et **60 termes**. Le lot 1 conditionne le verdict
+Total de l'inventaire : **658 pages** et **60 termes**. Le lot 1 conditionne le verdict
 expliqué et « ce qui manque pour affiner » ; il précède toute fiche variété au-delà de la première.
 
 ## 7. Outils de l'app (pas des pages)
