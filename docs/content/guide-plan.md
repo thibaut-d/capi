@@ -810,9 +810,9 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | **2 — Commencer** | le parcours complet, avec les stades de développement illustrés | 30 |
 | **3 — Le doctor** | symptômes des feuilles et des fruits, différentiel, carences N-P-K-Ca-Mg-Fe, arrosage, six ravageurs courants et leur lutte, fonte des semis, pourriture racinaire | 45 |
 | **4 — Les setups du propriétaire** | parcours Étagère LED, Coco, Baie vitrée, Bac et pot dehors, Pleine terre climat tempéré, Peu d'arrosage — on écrit ce qu'on peut vérifier | 60 |
-| **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 300 |
+| **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 365 |
 
-Total de l'inventaire : environ **480 pages** et **60 termes**. Le lot 1 conditionne le verdict
+Total de l'inventaire : **571 pages** et **60 termes**. Le lot 1 conditionne le verdict
 expliqué et « ce qui manque pour affiner » ; il précède toute fiche variété au-delà de la première.
 
 ## 7. Ce qui change dans le contenu à cause de ce plan
