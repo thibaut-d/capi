@@ -1,0 +1,106 @@
+{
+  "source_file": "A4 image-gen-2(20260916-000514).png",
+  "format": "A4",
+  "title": "Une histoire qui pique !",
+  "subtitle": "Origines • usages anciens • familles • variétés • anecdotes",
+  "charter": "autre",
+  "family": "histoire",
+  "plan_page_guess": "Origine des piments",
+  "summary": "Fiche multi-thèmes : frise des faits marquants de -7000 av. J.-C. à aujourd'hui, carte des origines et de la diffusion, usages anciens (cuisine, médecine, rites), les cinq grandes familles de Capsicum, trois variétés à connaître, et des anecdotes.",
+  "sections": [
+    {
+      "heading": "Faits marquants",
+      "block_type": "progression",
+      "items": [
+        { "icon": "bol", "keyword": "-7000 av. J.-C.", "value": "Des piments sont déjà cultivés en Amérique du Sud" },
+        { "icon": "pyramide", "keyword": "Mayas et Aztèques", "value": "Cuisine, médecine et rites" },
+        { "icon": "bateau", "keyword": "1492", "value": "Christophe Colomb découvre le piment et l'emmène en Europe" },
+        { "icon": "globe", "keyword": "XVIe siècle", "value": "Le piment se diffuse dans le monde" },
+        { "icon": "plante", "keyword": "Aujourd'hui", "value": "Le piment est cultivé presque partout" }
+      ],
+      "notes": "frise horizontale de 5 icônes reliées par des flèches"
+    },
+    {
+      "heading": "Origines",
+      "block_type": "map",
+      "items": [
+        { "icon": "piment", "keyword": "Amérique du Sud (origine)", "value": "" },
+        { "icon": "fleche", "keyword": "Europe", "value": "" },
+        { "icon": "fleche", "keyword": "Asie", "value": "" },
+        { "icon": "fleche", "keyword": "Afrique", "value": "" },
+        { "icon": "fleche", "keyword": "Reste du monde", "value": "" }
+      ],
+      "notes": "carte du monde stylisée avec flèches rouges partant d'Amérique du Sud"
+    },
+    {
+      "heading": "Usages anciens",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "bol", "keyword": "Cuisine", "value": "le piment relève les plats" },
+        { "icon": "mortier", "keyword": "Médecine", "value": "utilisé comme remède" },
+        { "icon": "statue", "keyword": "Rites", "value": "présent dans certains rites" }
+      ],
+      "notes": "trois pictos avec légende sous chacun"
+    },
+    {
+      "heading": "Les grandes familles",
+      "block_type": "examples",
+      "items": [
+        { "icon": "piment", "keyword": "Annuum", "value": "très variée" },
+        { "icon": "piment", "keyword": "Chinense", "value": "souvent très forts" },
+        { "icon": "piment", "keyword": "Frutescens", "value": "petits fruits" },
+        { "icon": "piment", "keyword": "Baccatum", "value": "souvent fruités" },
+        { "icon": "piment", "keyword": "Pubescens", "value": "aime mieux le frais" }
+      ],
+      "notes": "cinq cartes colorées, une photo de piment par famille"
+    },
+    {
+      "heading": "3 variétés à connaître",
+      "block_type": "examples",
+      "items": [
+        { "icon": "piment", "keyword": "Carolina Reaper", "value": "très fort, forme bosselée" },
+        { "icon": "piment", "keyword": "Aji Charapita", "value": "petit fruit, goût fruité" },
+        { "icon": "piment", "keyword": "Aji Fantasy Stripey", "value": "rayé, goût doux à moyen" }
+      ],
+      "notes": "trois cartes avec photo de la variété"
+    },
+    {
+      "heading": "Anecdote",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "ampoule", "keyword": "Le mot \"chili\" vient du nahuatl \"chilli\"", "value": "" },
+        { "icon": "globe", "keyword": "Il existe des milliers de variétés de piments", "value": "" },
+        { "icon": "livre", "keyword": "Le piment n'était pas connu en Europe avant 1492", "value": "" }
+      ],
+      "notes": "encart avec mascotte piment à lunettes de soleil ; bandeau final \"petits piments, grandes histoires !\""
+    }
+  ],
+  "images": [
+    { "subject": "bol de piments, pyramide maya, caravelle, globe, plant de piment", "style": "illustration cartoon", "placement": "frise faits marquants" },
+    { "subject": "carte du monde stylisée avec flèches de diffusion", "style": "illustration", "placement": "section origines" },
+    { "subject": "cinq espèces de piments, Carolina Reaper, Aji Charapita, Aji Fantasy Stripey", "style": "illustration réaliste", "placement": "sections familles et variétés" },
+    { "subject": "mascotte piment à lunettes de soleil, pouce levé", "style": "illustration cartoon", "placement": "bas de page" }
+  ],
+  "text_density": {
+    "word_count_estimate": 230,
+    "longest_text_block_words": 10,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Le piment vient d'Amérique du Sud, cultivé depuis -7000 av. J.-C.",
+    "Colomb l'a ramené en Europe en 1492, puis diffusion mondiale",
+    "Cinq grandes familles de Capsicum aux profils différents",
+    "Milliers de variétés, trois exemples emblématiques"
+  ],
+  "keep": [
+    "la frise chronologique en 5 étapes reliées par des flèches",
+    "les cartes courtes une-photo + un-trait par famille de Capsicum"
+  ],
+  "avoid": [
+    "empiler six sujets différents (histoire, carte, usages, familles, variétés, anecdotes) sur une seule fiche : à répartir sur plusieurs pages du plan"
+  ],
+  "issues": [
+    "faute d'orthographe dans le titre de section \"Originnes\" (pour \"Origines\")"
+  ],
+  "language": "fr"
+}

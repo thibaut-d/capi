@@ -1,0 +1,85 @@
+{
+  "source_file": "A4 image-gen-2(20260915-221026).png",
+  "format": "A4",
+  "title": "Comment fonctionne la fibre de coco",
+  "subtitle": "Eau + air autour des racines",
+  "charter": "autre",
+  "family": "coco",
+  "plan_page_guess": "Comprendre la fibre de coco",
+  "summary": "Explique en schémas comment la fibre de coco retient à la fois l'eau (petits pores) et l'air (gros pores) autour des racines, puis les quatre étapes de l'arrosage.",
+  "sections": [
+    {
+      "heading": "Gros plan sur la fibre",
+      "block_type": "crossSection",
+      "items": [
+        { "icon": "fleche", "keyword": "fibres", "value": "" },
+        { "icon": "goutte", "keyword": "eau", "value": "" },
+        { "icon": "bulle", "keyword": "air", "value": "" }
+      ],
+      "notes": "photo macro de fibres de coco avec gouttes d'eau et bulles d'air annotées par des flèches ; encart \"beaucoup d'espaces pour l'eau et l'air !\""
+    },
+    {
+      "heading": "Le coco retient de l'eau / garde aussi de l'air",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "goutte", "keyword": "Petits pores", "value": "gardent l'eau, la plante peut boire" },
+        { "icon": "bulle", "keyword": "Gros pores", "value": "gardent l'air, les racines respirent" }
+      ],
+      "notes": "deux colonnes avec médaillon de fibre en gros plan, l'une bleue (eau), l'autre verte (air)"
+    },
+    {
+      "heading": "Schéma racinaire",
+      "block_type": "crossSection",
+      "items": [
+        { "icon": "goutte", "keyword": "petits pores = eau", "value": "" },
+        { "icon": "bulle", "keyword": "gros pores = air", "value": "" },
+        { "icon": "racine", "keyword": "racines", "value": "" }
+      ],
+      "notes": "grand schéma en coupe d'un bloc de coco traversé par des racines blanches, gouttes et bulles annotées ; pancartes \"des racines en bonne santé = des piments plus forts\" et \"le coco aide les racines à grandir\""
+    },
+    {
+      "heading": "Quand on arrose",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "L'eau entre", "value": "" },
+        { "icon": "2", "keyword": "Les racines boivent", "value": "" },
+        { "icon": "3", "keyword": "L'excès sort", "value": "" },
+        { "icon": "4", "keyword": "L'air revient", "value": "" }
+      ],
+      "notes": "quatre vignettes d'un bloc de coco reliées par des flèches vertes"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "goutte", "keyword": "Eau", "value": "" },
+        { "icon": "bulle", "keyword": "Air", "value": "" },
+        { "icon": "feuille", "keyword": "Nutriments", "value": "" }
+      ],
+      "notes": "bandeau final \"un bon coco garde : eau, air, nutriments\" avec mascotte piment et plant en pot"
+    }
+  ],
+  "images": [
+    { "subject": "fibres de coco en gros plan avec gouttes d'eau et bulles d'air", "style": "photo macro", "placement": "en-tête" },
+    { "subject": "bloc de coco en coupe traversé de racines blanches", "style": "schéma réaliste", "placement": "section centrale" },
+    { "subject": "mascotte piment souriant, plant en pot", "style": "illustration cartoon", "placement": "en-tête et bas de page" }
+  ],
+  "text_density": {
+    "word_count_estimate": 110,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "La fibre de coco retient à la fois l'eau et l'air",
+    "Petits pores = eau, gros pores = air",
+    "Un bon coco garde eau, air et nutriments",
+    "Cycle en 4 étapes à chaque arrosage"
+  ],
+  "keep": [
+    "le schéma en coupe petits pores / gros pores, très lisible sans texte",
+    "la séquence en 4 étapes de l'arrosage"
+  ],
+  "avoid": [],
+  "issues": [],
+  "language": "fr"
+}

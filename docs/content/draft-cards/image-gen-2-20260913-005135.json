@@ -1,0 +1,97 @@
+{
+  "source_file": "A4 image-gen-2(20260913-005135).png",
+  "format": "A4",
+  "title": "Cartographie de l'éclairage — vue de face",
+  "subtitle": "Estimation théorique du PPFD selon la distance aux LED — étagère 150 × 40 cm",
+  "charter": "autre",
+  "family": "lumiere",
+  "plan_page_guess": "Lire une carte PPFD",
+  "summary": "Trois tableaux de valeurs PPFD (10 %, 50 %, 100 % de dimmer) selon la distance feuilles-LED et la position (côté gauche, centre à 8 barres, côté droit), pour une rampe GlowBar 200W Spider Farmer sur étagère 150×40 cm, avec légende de couleur et repères pratiques.",
+  "sections": [
+    {
+      "heading": "En-tête",
+      "block_type": "hero",
+      "items": [
+        { "icon": "titre", "keyword": "Cartographie de l'éclairage — vue de face", "value": "" },
+        { "icon": "sous-titre", "keyword": "GlowBar 200W • 8 barres • dimmer 10 % / 50 % / 100 % • modèle théorique ±25 %", "value": "" }
+      ],
+      "notes": "logo de marque tierce « Spider Farmer » en haut à droite avec schéma d'étagère vue de face, trois pots de plantes sous les barres LED, flèche de distance feuilles → LED"
+    },
+    {
+      "heading": "10 % — Faible intensité",
+      "block_type": "stageTable",
+      "items": [
+        { "icon": "pourcentage", "keyword": "5 cm", "value": "58 / 110 / 58 µmol/m²/s" },
+        { "icon": "pourcentage", "keyword": "15 cm", "value": "45 / 77 / 45 µmol/m²/s" },
+        { "icon": "pourcentage", "keyword": "30 cm", "value": "30 / 47 / 30 µmol/m²/s" }
+      ],
+      "notes": "bandeau vert « 10 % Faible intensité — Semis, Boutures, Jeunes plants », tableau à 6 lignes (5 à 30 cm) x 3 colonnes (côté gauche, centre, côté droit), fond dégradé jaune-vert selon l'intensité"
+    },
+    {
+      "heading": "50 % — Croissance ou polyvalent",
+      "block_type": "stageTable",
+      "items": [
+        { "icon": "pourcentage", "keyword": "5 cm", "value": "291 / 548 / 291 µmol/m²/s" },
+        { "icon": "pourcentage", "keyword": "15 cm", "value": "225 / 385 / 225 µmol/m²/s" },
+        { "icon": "pourcentage", "keyword": "30 cm", "value": "149 / 234 / 149 µmol/m²/s" }
+      ],
+      "notes": "bandeau orange « 50 % Croissance ou polyvalent », même structure de tableau, fond dégradé jaune-orange-rouge"
+    },
+    {
+      "heading": "100 % — Haute intensité",
+      "block_type": "stageTable",
+      "items": [
+        { "icon": "pourcentage", "keyword": "5 cm", "value": "580 / 1095 / 580 µmol/m²/s" },
+        { "icon": "pourcentage", "keyword": "15 cm", "value": "449 / 771 / 449 µmol/m²/s" },
+        { "icon": "pourcentage", "keyword": "30 cm", "value": "298 / 468 / 298 µmol/m²/s" }
+      ],
+      "notes": "bandeau rouge « 100 % Haute intensité — Floraison, Fruits/Légumes, Plantes exigeantes », même structure de tableau, fond dégradé orange-rouge intense"
+    },
+    {
+      "heading": "Légende des niveaux de PPFD",
+      "block_type": "scale",
+      "items": [
+        { "icon": "echelle", "keyword": "0 à 1200 µmol/m²/s", "value": "dégradé vert → jaune → orange → rouge" }
+      ],
+      "notes": "barre de dégradé horizontale graduée 0-100-300-600-900-1200, mention « valeurs estimées (modèle théorique ±25 %) »"
+    },
+    {
+      "heading": "Repères utiles dans ton meuble",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "pot", "keyword": "Le pot fait ~12 cm de haut", "value": "" },
+        { "icon": "regle", "keyword": "La surface du substrat est à ~31 cm des LED", "value": "" },
+        { "icon": "pousse", "keyword": "À 50 %, un plant de 10 cm reçoit environ 190 PPFD sur le côté et 312 au centre", "value": "" },
+        { "icon": "pousse", "keyword": "À 50 %, un plant de 20 cm reçoit environ 250 PPFD sur le côté et 445 au centre", "value": "" },
+        { "icon": "pousse", "keyword": "À 50 %, un plant de 25 cm reçoit environ 285 PPFD sur le côté et 530 au centre", "value": "" },
+        { "icon": "trophee", "keyword": "Conclusion", "value": "déplacer les pots est plus important que monter à 100 %" }
+      ],
+      "notes": "encadré blanc à droite de la légende, six lignes"
+    }
+  ],
+  "images": [
+    { "subject": "schéma d'étagère vue de face avec rampe LED GlowBar et trois pots de plantes, flèche de distance feuilles-LED", "style": "schéma technique / rendu", "placement": "en-tête" }
+  ],
+  "text_density": {
+    "word_count_estimate": 220,
+    "longest_text_block_words": 14,
+    "verdict": "élevée"
+  },
+  "key_messages": [
+    "Le centre (8 barres superposées) reçoit toujours près du double du PPFD des côtés",
+    "Le PPFD chute vite avec la distance : de 5 à 30 cm, il est divisé par environ 2 à 2,3",
+    "50 % de dimmer suffit souvent en croissance ; 100 % vise floraison et fructification",
+    "Déplacer les pots (distance/position) compte plus que monter l'intensité"
+  ],
+  "keep": [
+    "les repères concrets convertis en PPFD pour une hauteur de plant donnée, très actionnables",
+    "la conclusion finale en une phrase qui hiérarchise position vs intensité"
+  ],
+  "avoid": [
+    "trois tableaux de 6 lignes x 3 colonnes de chiffres à la suite, très au-delà des 3-5 informations par section : à réduire à quelques repères clés par niveau de dimmer"
+  ],
+  "issues": [
+    "logo et nom de marque tierce (« Spider Farmer ») visibles en haut de page"
+  ],
+  "language": "fr"
+}
