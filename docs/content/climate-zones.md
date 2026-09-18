@@ -77,10 +77,10 @@ reconnaît. Exemples tirés du jeu de villes.
 | 1 | **Méditerranéen littoral** | E1 × H0 | Nice, Palerme, Athènes, Split, Malaga | chaleur, eau, coup de soleil ; hivernage dehors possible |
 | 2 | **Méditerranéen intérieur et subtropical humide** | E1 × H1 | Marseille, Rome, Barcelone, Madrid (steppique : eau), Milan, Bologne (plaine du Pô : brouillard, hiver froid) | été chaud, mais gel l'hiver : rentrer ou annuelle ; Pô = humidité |
 | 3 | **Océanique à été doux** | E2 × H1, humide | Bordeaux, Biarritz, Saint-Jacques, Londres, Nantes | précoces et mi-saison ; humidité et maladies ; Espelette est ici |
-| 4 | **Tempéré de plaine** | E2 × H1 | Paris, Lyon, Strasbourg, Francfort, Munich, Prague, Budapest, Clermont-Ferrand | la saison courte classique : sol à 15-16 °C, gelées tardives, récolte avant la première gelée |
+| 4 | **Tempéré de plaine** | E2 × H1 | Paris, Lyon, Strasbourg, Francfort, Munich, Prague, Clermont-Ferrand ; variante continentale sèche : Vienne, Budapest, Belgrade, Bucarest | la saison courte classique : sol à 15-16 °C, gelées tardives, récolte avant la première gelée |
 | 5 | **Océanique frais** | E3 × H1, humide, « long mais frais » | Brest, Plymouth, Dublin, Amsterdam, Bruxelles, Copenhague | la chaleur manque : abri passif, mur, précoces tolérantes aux nuits fraîches |
 | 6 | **Moyenne montagne** | E3 × H1-H2, altitude | Le Puy, Aurillac, Gap, Innsbruck, Épinal, Chambéry (limite E2) | nuits fraîches tout l'été, gel tardif : cloche, tunnel, pots, précoces ; écarts énormes entre stations |
-| 7 | **Continental à été chaud et court** | E2 « chaud mais court » × H2, jours longs | Montréal, Québec, Ottawa, Toronto, Minneapolis, Burlington | démarrage très précoce, plantation 14 j après le gel, tunnel ×3-6, précoces vigoureuses |
+| 7 | **Continental à été chaud et court** | E2 « chaud mais court » × H2, jours longs | Montréal, Québec, Ottawa, Toronto, Minneapolis, Burlington ; en Europe seulement Kiev et l'est | démarrage très précoce, plantation 14 j après le gel, tunnel ×3-6, précoces vigoureuses |
 | 8 | **Nordique** | E3 × H2, jours longs | Helsinki, Stockholm, Oslo, Varsovie, Tallinn, Winnipeg, Berlin (limite) | été court et frais, jours de 17-19 h : serre courante, précoces seulement, modèle Fatalii |
 | 9 | **Subarctique et subpolaire** | E4 × H1-H2 | Rovaniemi, Tromsø, Fairbanks, Anchorage, Whitehorse, Reykjavik, Inverness | intérieur ou serre ; dehors en pot par beau temps ; jamais de pleine terre |
 
@@ -120,5 +120,28 @@ la zone 2 avec un mot sur l'eau.
 - Les jours sans gel ne sont mesurés que pour 10 villes sur 50.
 - Les degrés-jours du piment par stade (OSU) sont probablement en °F-jours : à convertir avant
   toute comparaison avec nos GDD10 en °C.
-- Le sous-cas « chaud mais court » repose sur quatre villes nord-américaines ; à vérifier sur
-  Budapest, Bucarest, Kiev (E2 continental européen).
+- ~~Le sous-cas « chaud mais court » repose sur quatre villes nord-américaines ; à vérifier sur
+  Budapest, Bucarest, Kiev.~~ **Vérifié le 2026-09-18** sur les douze moyennes mensuelles
+  (Wikipédia, normales 1991-2020) de Budapest, Bucarest, Kiev, Belgrade et Vienne, comparées à
+  Montréal par la même méthode :
+
+  | Ville | Tn janv. | Tn juil. | mois Tn ≥ 12 | GDD10 avr-oct | Saison | Verdict |
+  | --- | --- | --- | --- | --- | --- | --- |
+  | Montréal | −12,4 | 17,9 | 3 | 1 306 | ≈ 155 j mesurés | chaud mais court (référence) |
+  | Kiev | −5,5 | 16,7 | 3 | 1 288 | ≈ 175 j | **le seul cas européen proche** : nuits chaudes, somme faible, hiver H2 limite ; plus doux que Montréal |
+  | Bucarest | −5,0 | 15,6 | 3 | 1 599 | ≈ 200 j | E2 × H1-H2, saison longue → tempéré de plaine |
+  | Budapest | −2,5 | 16,7 | 4 | 1 623 | ≈ 200 j | tempéré de plaine (comme Lyon : 17,0 / 1 874) |
+  | Vienne | −0,1 | 17,7 | 5 | 1 748 | ≈ 220 j | tempéré de plaine |
+  | Belgrade | −0,7 | 18,4 | 5 | 1 932 | ≈ 230 j | tempéré de plaine, haut de E2, à la limite de E1 |
+
+  Conclusion : le sous-cas « chaud mais court » est **nord-américain** (Québec, Ontario, Minnesota,
+  Prairies du sud : hiver rigoureux, dégel tardif, été chaud) ; en Europe il n'existe qu'à l'est
+  (Kiev, Minsk, centre de la Russie) et de façon atténuée. Le bassin danubien (Budapest, Vienne,
+  Belgrade, Bucarest) est une **variante continentale sèche de la zone 4 « tempéré de plaine »** :
+  mêmes variétés (précoces et mi-saison, Belgrade accepte presque tout), mais étés plus secs et plus
+  chauds le jour (Tx 28-30 °C), donc paillage et irrigation comme en zone 2. Pas de dixième zone ;
+  un mot « variante sèche » dans la page de la zone 4 suffit. Méthode : GDD et mois calculés sur
+  les 12 moyennes mensuelles (plus fiable que le modèle à deux points du CSV, qui donnait 1 662 pour
+  Budapest et 1 206 pour Montréal) ; saison sans gel estimée par le passage de la Tn mensuelle à
+  4 °C, biaisée long d'environ 30 jours pour les villes continentales — seules les comparaisons
+  relatives comptent.
