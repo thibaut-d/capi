@@ -12,3 +12,9 @@
 - [What's wrong with my plant? — Pepper, rotten fruit](https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/fruitrotten.html) — Univ. of Minnesota Extension, anglais
   · Droits : **inspiration seule** (© Regents of the University of Minnesota)
   · Ce qu'on y prend : « turns tan or white on exposed side, may dry out and appear wrinkled » — description courte réutilisable pour le texte de la page.
+
+## Images
+- [File:Paprika Sonnenbrand-1-Schlaghecken.jpg](https://commons.wikimedia.org/wiki/File:Paprika_Sonnenbrand-1-Schlaghecken.jpg), [-2-](https://commons.wikimedia.org/wiki/File:Paprika_Sonnenbrand-2-Schlaghecken.jpg), [-3-](https://commons.wikimedia.org/wiki/File:Paprika_Sonnenbrand-3-Schlaghecken.jpg), [-4-](https://commons.wikimedia.org/wiki/File:Paprika_Sonnenbrand-4-Schlaghecken.jpg) — Schlaghecken Josef
+  · **Licence : CC BY-SA 4.0** (réutilisable avec attribution)
+  · Pages : Coup de soleil sur les fruits
+  · Usage : série de 4 photos « coup de soleil » sur poivron (Capsicum annuum) — vérifié sur la photo n°1 : la légende Commons précise qu'il s'agit du **feuillage** décoloré par le soleil (« sunburn damaged the affected parts of the leaves »), pas du fruit ; à visionner une par une avant de choisir, certaines des 4 peuvent montrer le fruit. Aucune photo de fruit de poivron « sunscald » avec licence claire trouvée par ailleurs ; à défaut, utile pour illustrer la brûlure de soleil sur feuillage (page « Brûlure de vent » ou note complémentaire sur cette page).

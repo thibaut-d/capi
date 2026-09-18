@@ -47,6 +47,81 @@
   · Pages : « Un premier piment facile », « Quand récolter ? »
   · Ce qu'on y prend : le calendrier France (semis mi-février sous abri chauffé, plantation en mai), la durée de conservation des graines (4-5 ans), le repère « récolter quand bien coloré, environ un mois après la nouaison ».
 
+- [Growing Peppers in a Home Garden](https://extension.umd.edu/resource/growing-peppers-home-garden) — University of Maryland Extension, anglais, fiche pratique
+  · Droits : **inspiration seule** (© 2018-2026 College of Agriculture and Natural Resources)
+  · Pages : « Les besoins essentiels d'une plante », « Un premier piment facile », « Planifier sa saison »
+  · Ce qu'on y prend : semis 8-10 semaines avant la dernière gelée, 6-10 h de lumière directe par jour, espacement 30-60 cm, pot minimum 19 L (5 gal), pincer les premières fleurs pour fortifier le plant, couper les fruits plutôt que les arracher.
+
+- [How to grow chilli peppers](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — Royal Horticultural Society (UK), anglais, guide
+  · Droits : **inspiration seule** (© The Royal Horticultural Society 2026)
+  · Pages : « Le cycle complet du piment », « Un premier piment facile »
+  · Ce qu'on y prend : semis fin hiver à mi-printemps à 21 °C, repiquage à 2-3 cm de hauteur, hivernage possible en taillant le plant plutôt que de repartir de zéro chaque année.
+
+- [How to grow sweet peppers](https://www.rhs.org.uk/vegetables/peppers/grow-your-own) — Royal Horticultural Society (UK), anglais, guide
+  · Droits : **inspiration seule** (© The Royal Horticultural Society 2026)
+  · Pages : « Choisir son emplacement », « Exemples de setups avec budget »
+  · Ce qu'on y prend : sous abri (serre, tunnel, véranda) au Royaume-Uni sauf été long et chaud ; en pot, minimum 30 cm de large ou 2-3 plants par sac de culture ; en extérieur, coin le plus chaud et ensoleillé, idéalement contre un mur exposé sud.
+
+- [Vegetable Garden Planner](https://www.growveg.com/garden-planner-intro.aspx) — GrowVeg (Growing Interactive Ltd), anglais, outil en ligne
+  · Droits : **inspiration seule** (© Growing Interactive Ltd 2007-2026, service payant)
+  · Pages : « Planifier sa saison »
+  · Ce qu'on y prend : le principe d'un calendrier personnalisé par localisation (dates de gel via des milliers de stations météo), l'espacement automatique des plants, le carnet de suivi intégré — bonne référence de fonctionnalités pour une page de planification.
+
+- [Calendrier de semis et récolte au potager](https://www.jardiner-malin.fr/fiche/potager/calendrier-semis-recolte-potager.html) — Jardiner Malin, français, fiche pratique
+  · Droits : **inspiration seule** (© Jardiner Malin, tous droits réservés ; données créditées GNIS)
+  · Pages : « Quand semer ? », « Planifier sa saison »
+  · Ce qu'on y prend : pour le poivron, semis février-avril en intérieur, repiquage en mai, récolte juillet-septembre — un troisième recoupement français pour la fourchette de semis.
+
+- [Jardiner avec les enfants : le premier potager](https://www.jardiner-autrement.fr/jardiner-enfants-premier-potager/) — Jardiner Autrement (SNHF), français, article
+  · Droits : **inspiration seule** (© Jardiner Autrement et SNHF)
+  · Pages : « Cultiver avec un enfant »
+  · Ce qu'on y prend : démarrer dès 5 ans, choisir un emplacement facile et bien exposé, outils à sa taille, légumes rapides et gratifiants (radis 4-6 semaines, tomates cerises en pot) — bon complément français à KidsGardening.
+
+- [Growing Peppers: How to Sow, Transplant & Harvest](https://www.johnnyseeds.com/growers-library/vegetables/peppers/peppers-key-growing-information.html) — Johnny's Selected Seeds, anglais, fiche technique (grainetier professionnel)
+  · Droits : **inspiration seule** (pas de licence ouverte affichée)
+  · Pages : « Le cycle complet du piment », « Un premier piment facile », « Planifier sa saison »
+  · Ce qu'on y prend : semis à 80-90 °F (27-32 °C) pour une germination rapide, repiquage en godet 2"/4" aux premières vraies feuilles, sortie après la dernière gelée sol réchauffé, espacement 30-45 cm.
+
+- [Growing Chile: The Chile Pepper Institute](https://cpi.nmsu.edu/chile-info/growing-chile-the-chile-pepper-institute.html) — Chile Pepper Institute / NMSU, anglais, portail de fiches techniques
+  · Droits : **inspiration seule** (© 2024 New Mexico State University - Board of Regents, pas de licence ouverte affichée sur ce portail)
+  · Pages : « Chez les passionnés : comment ils cultivent »
+  · Ce qu'on y prend : institut de référence mondial sur le piment (semis, irrigation, récolte, conservation, sélection variétale) — bonne référence institutionnelle à citer à côté des passionnés amateurs.
+
+- [Le potager du paresseux : jardiner sans efforts avec du foin](https://www.econologie.com/potager-paresseux-jardiner-sans-efforts-avec-foin/) — Econologie.com, sur la méthode de Didier Helmstetter, français, article
+  · Droits : **inspiration seule** (droits d'auteur standards, pas de licence ouverte affichée)
+  · Pages : « Chez les passionnés : comment ils cultivent »
+  · Ce qu'on y prend : la phénoculture — 20-30 cm de foin de prairie naturelle (pas de paille de céréale, risque de résidus de fongicide), aucun travail du sol ni engrais ni pesticide, le foin nourrit la vie du sol qui nourrit la plante.
+
+- [À propos](https://peppergeek.com/about/) — Pepper Geek, anglais, page « à propos »
+  · Droits : **inspiration seule** (© 2026 Pepper Geek)
+  · Pages : « Chez les passionnés : comment ils cultivent »
+  · Ce qu'on y prend : Calvin et Crystalyn, couple qui cultive le piment depuis plus de dix ans, ont commencé dans le placard de leur appartement ; chaîne YouTube à 200 000+ abonnés ; ton pratique et accessible.
+
+- [Accueil / à propos](https://chillichump.com/home-page/) — ChilliChump (Shaun), anglais, page d'accueil
+  · Droits : **inspiration seule** (© 2026 ChilliChump, filiale commerciale de Stay Spicy Ltd)
+  · Pages : « Chez les passionnés : comment ils cultivent »
+  · Ce qu'on y prend : Shaun cultive le piment depuis 2006, approche « techy » (Arduino, Raspberry Pi, ESP32 pour l'irrigation, la ventilation, le chauffage), en parallèle fabrique et vend des sauces piquantes.
+
+- [About Us](https://buildasoil.com/pages/about-us) — BuildASoil, anglais, page « à propos »
+  · Droits : **inspiration seule** (© 2026 BuildASoil)
+  · Pages : « Chez les passionnés : comment ils cultivent »
+  · Ce qu'on y prend : parti pris explicite pour un sol vivant simple (vers, compost, minéraux) plutôt que les engrais en bouteille — mission affichée de partager une éducation gratuite sur le sol vivant.
+
+- [About](https://charlesdowding.co.uk/about/) — Charles Dowding, anglais, page « à propos »
+  · Droits : **inspiration seule** (© 2026 Charles Dowding)
+  · Pages : « Chez les passionnés : comment ils cultivent »
+  · Ce qu'on y prend : maraîcher bio no-dig depuis 1982, jardin-école Homeacres depuis 2013, mission « pousser plus, avec moins de ressources, en moins de temps » — la version pleine terre/sans travail du sol de la culture du vivant.
+
+- [Growing chile peppers — from seeds to harvest](https://fatalii.net/Growing_chile_peppers/) — Fatalii's Empire (Jukka Kilpinen, Finlande), anglais, guide
+  · Droits : **inspiration seule** (© Fatalii.net ; déjà ouverte et citée dans `16-environnements/sources.md`)
+  · Pages : « Chez les passionnés : comment ils cultivent »
+  · Ce qu'on y prend : cultiver des dizaines de variétés en climat quasi arctique sans tente ni gros matériel — rebord de fenêtre, tubes fluorescents puis LED bon marché, bonchi en petits pots.
+
+- [Piment : semis, culture et récolte du poivron](https://www.gerbeaud.com/jardin/fiches/poivron-semis-culture-recolte.php) — Gerbeaud, français, fiche pratique
+  · Droits : **inspiration seule** (© Gerbeaud, membre SNHF, aucune licence ouverte visible)
+  · Pages : « Un premier piment facile », « Combien ça coûte de cultiver un piment ? »
+  · Ce qu'on y prend : culture en pot possible dès 30 cm de profondeur avec engrais régulier, emplacement obligatoirement plein soleil.
+
 ## Documents (PDF)
 
 - [Growing Chile Peppers in New Mexico Gardens (H-240)](https://pubs.nmsu.edu/_h/H240/index.html) — New Mexico State University, Chile Pepper Institute, révision mai 2019, anglais · Droits : **réutilisable pour usage éducatif avec citation** (« freely reproduced, with an appropriate citation, for educational purposes ») · Fichier : `nmsu-h240-growing-chile-peppers.pdf` (dans ce dossier, hors git) · Pages : « Planifier sa saison », « Le cycle complet du piment »

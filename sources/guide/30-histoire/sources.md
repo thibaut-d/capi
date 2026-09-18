@@ -22,9 +22,82 @@
   · Pages : « Comment naît une variété : Carolina Reaper, Aji Charapita, Aji Fantasy Stripey, Quickfire », « Anecdotes et records du piment »
   · Ce qu'on y prend : créé par Ed Currie (croisement Habanero de Saint-Vincent × Naga/Ghost pepper d'Assam), plus de dix ans de sélection depuis 2001, record Guinness certifié en 2017 (1 641 183 SHU en moyenne), détrôné en 2023 par Pepper X (même sélectionneur).
 
+- [Wikipédia FR — Piment](https://fr.wikipedia.org/wiki/Piment) — Wikipédia (français), encyclopédie
+  · Droits : **réutilisable** (CC BY-SA 4.0, attribution « contributeurs de Wikipédia »)
+  · Pages : « Origine des piments », « Arrivée du piment en Europe », « Diffusion mondiale du piment », « Pourquoi le piment est devenu essentiel dans tant de cuisines »
+  · Ce qu'on y prend : domestication en Équateur il y a plus de 6000 ans, consommation dans les Amériques depuis au moins 9500 ans, Christophe Colomb ramène des spécimens à Séville en 1493, Diego Álvarez Chanca premier à décrire un plat à base de piment, diffusion en Italie (1526), Angleterre (1546), Hongrie (1520) ; en un siècle le piment est intégré aux cuisines d'au moins 64 pays.
+
+- [Wikipédia FR — Échange colombien](https://fr.wikipedia.org/wiki/%C3%89change_colombien) — Wikipédia (français), encyclopédie
+  · Droits : **réutilisable** (CC BY-SA 4.0)
+  · Pages : « Les piments dans les Amériques », « Diffusion mondiale du piment »
+  · Ce qu'on y prend : le piment cité parmi les plantes américaines qui ont transformé l'agriculture de l'Ancien Monde après 1492 (dont sa diffusion en Thaïlande, au Japon et en Corée) — utile pour situer le piment dans le grand échange colombien plutôt qu'isolément.
+
+- [Wikipedia — Aztec cuisine](https://en.wikipedia.org/wiki/Aztec_cuisine) — Wikipédia (anglais), encyclopédie
+  · Droits : **réutilisable** (CC BY-SA 4.0)
+  · Pages : « Les piments dans les Amériques »
+  · Ce qu'on y prend : le piment (chili) et le sel comme deux aliments constants de la cuisine aztèque, au point que le jeûne rituel se définissait par leur privation ; piments séchés et broyés pour les sauces, les boissons de cacao et les tamales.
+
+- [Cornell Chronicle — Antimicrobial spice study (Billing & Sherman, 1998)](https://news.cornell.edu/node/278326) — Cornell University, article de presse universitaire, anglais
+  · Droits : **inspiration seule** (© Cornell University, pas de mention de licence de réutilisation)
+  · Pages : « Pourquoi le piment est devenu essentiel dans tant de cuisines »
+  · Ce qu'on y prend : étude Billing & Sherman (Quarterly Review of Biology) sur 4570 recettes de 93 livres de cuisine dans 36 pays — les pays à climat chaud utilisent bien plus d'épices antimicrobiennes ; le piment inhibe jusqu'à 75 % des bactéries testées, une explication évolutive/culturelle à son adoption avant la réfrigération.
+
+- [Guinness World Records — Pepper X dethrones Carolina Reaper (2023)](https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706) — Guinness World Records, article, anglais
+  · Droits : **inspiration seule** (© Guinness World Records Limited, tous droits réservés)
+  · Pages : « Anecdotes et records du piment », « Comment naît une variété : Carolina Reaper, Aji Charapita, Aji Fantasy Stripey, Quickfire »
+  · Ce qu'on y prend : Pepper X certifié le 16 octobre 2023 à 2 693 000 SHU (test du Winthrop University, Caroline du Sud), détrônant le Carolina Reaper (1,64 million SHU en moyenne, record détenu ~10 ans) ; même sélectionneur, Ed Currie.
+
+- [PuckerButt Pepper Company — Our Roots](https://puckerbuttpeppercompany.com/pages/our-roots) — PuckerButt Pepper Company, site du sélectionneur, anglais
+  · Droits : **inspiration seule** (© PuckerButt Pepper Company)
+  · Pages : « Comment naît une variété : Carolina Reaper, Aji Charapita, Aji Fantasy Stripey, Quickfire »
+  · Ce qu'on y prend : parcours d'Ed Currie (cultive des piments en amateur dès les années 1980, ferme commerciale en Caroline du Sud à partir de 2001, plus de 100 000 plants), Carolina Reaper devenu viral après la réaction d'un journaliste NPR.
+
+- [All-America Selections — Pepper Quickfire F1](https://all-americaselections.org/product/pepper-quickfire/) — All-America Selections, fiche variété officielle, anglais
+  · Droits : **inspiration seule** (© All-America Selections)
+  · Pages : « Comment naît une variété : Carolina Reaper, Aji Charapita, Aji Fantasy Stripey, Quickfire »
+  · Ce qu'on y prend : Quickfire, obtenteur Tozer Seeds, lauréat AAS 2022 (catégorie légume comestible), piment de type thaï à 40 000 SHU, plante compacte de 15 cm adaptée aux pots, sélectionné pour l'ornement autant que le goût.
+
+- [Pepper Joe's — Aji Charapita Pepper Seeds](https://pepperjoe.com/products/aji-charapita-pepper-seeds) — Pepper Joe's, site marchand de graines, anglais
+  · Droits : **inspiration seule** (© Pepper Joe's)
+  · Pages : « Comment naît une variété : Carolina Reaper, Aji Charapita, Aji Fantasy Stripey, Quickfire »
+  · Ce qu'on y prend : origine amazonienne du Pérou (régions de Loreto et Ucayali), minuscule piment jaune (~0,6 cm), 30 000 à 50 000 SHU, saveur sucrée et citronnée ; réputation (exagérée) de « piment le plus cher du monde ».
+
+- [Fatalii Seeds — Aji Fantasy Stripey](https://fataliiseeds.net/product/aji-fantasy-stripey/) — Fatalii Seeds (Jukka Fatalii), site du sélectionneur, anglais
+  · Droits : **inspiration seule** (© Fataliiseeds.net)
+  · Pages : « Comment naît une variété : Carolina Reaper, Aji Charapita, Aji Fantasy Stripey, Quickfire »
+  · Ce qu'on y prend : variété issue de la lignée Aji Fantasy (développée en Finlande par Jukka Fatalii sur plus de 5 ans), croisée après avoir observé le Sugar Rush Stripey ; sélection encore en cours de stabilisation (fruits striés pas garantis à 100 %).
+
+## Documents (PDF)
+
+- [Kraft et al., « Multiple lines of evidence for the origin of domesticated chili pepper, Capsicum annuum, in Mexico », PNAS 2014](https://www.pnas.org/doi/10.1073/pnas.1308933111) — PNAS, article scientifique, anglais · version PMC : https://pmc.ncbi.nlm.nih.gov/articles/PMC4035960/
+  · Droits : **inspiration seule** (page pnas.org et PMC bloquées par un mur reCAPTCHA/anti-robot à l'ouverture par WebFetch ; contenu obtenu via l'outil PubMed — pas de mention CC trouvée, PNAS 2014 n'était pas en accès ouvert par défaut)
+  · Pages : « Domestication des Capsicum », « Origine des piments »
+  · Ce qu'on y prend : quatre lignes de preuves combinées (modélisation de la distribution des espèces, paléo-biolinguistique, génétique par microsatellites, archéobotanique) convergent vers le centre-est du Mexique (vallée de Tehuacán) comme foyer de domestication de *Capsicum annuum* ; la génétique seule pointe plutôt vers le nord-est du Mexique.
+
+- [Kistler et al., « … chronologie de la domestication des piments au Mexique », PNAS 2024](https://www.pnas.org/doi/10.1073/pnas.2413764121) — PNAS, article scientifique, anglais · version PMC : https://pmc.ncbi.nlm.nih.gov/articles/PMC11588045/
+  · Droits : **réutilisable** (CC BY-NC-ND 4.0, en accès libre — vérifié sur PMC)
+  · Pages : « Domestication des Capsicum », « Origine des piments »
+  · Ce qu'on y prend : la domestication du piment au Mexique s'est faite en au moins deux foyers géographiquement distincts plutôt qu'en un seul point d'origine ; modélisation de niche écologique sur 20 000 ans situant la péninsule du Yucatán et la côte sud de Guerrero comme lieux probables de premiers contacts humains avec les piments sauvages, dès l'Archaïque récent et le Préclassique ancien.
+
+- [Perry et al., « Starch fossils and the domestication and dispersal of chili peppers (Capsicum spp. L.) in the Americas », Science 2007](https://pubmed.ncbi.nlm.nih.gov/17303753/) — Science, article scientifique, anglais (DOI : 10.1126/science.1136914)
+  · Droits : **inspiration seule** (page PubMed bloquée par un mur cookies à l'ouverture par WebFetch ; article Science payant, pas de version PMC ; résumé obtenu via l'outil PubMed)
+  · Pages : « Origine des piments », « Les piments dans les Amériques »
+  · Ce qu'on y prend : identification d'un morphotype d'amidon propre au genre *Capsicum*, retrouvé sur sept sites archéologiques allant des Bahamas au sud du Pérou, datés de 6000 ans avant le présent jusqu'au contact européen — le maïs et le piment formaient déjà un complexe alimentaire néotropical ancien et répandu, antérieur à la poterie dans certaines régions.
+
+## Images
+
+- [Capsicum annuum — Köhler's Medizinal-Pflanzen, planche 027 (1897)](https://commons.wikimedia.org/wiki/File:Capsicum_annuum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-027.jpg) — Franz Eugen Köhler, gravure botanique · **Licence : domaine public** (Public Domain Mark 1.0)
+  · Pages : « Origine des piments », « Arrivée du piment en Europe »
+  · Usage : planche botanique ancienne d'illustration (plante en fleur, coupes du fruit et de la graine).
+
+- [16th century Portuguese Spanish trade routes.png](https://commons.wikimedia.org/wiki/File:16th_century_Portuguese_Spanish_trade_routes.png) — fond de carte NASA/JPL/NIMA (SRTM), modifié par Uxbona/Hohum · **Licence : domaine public** (données NASA, domaine public aux États-Unis)
+  · Pages : « Diffusion mondiale du piment », « Arrivée du piment en Europe », « Arrivée du piment en Afrique », « Arrivée du piment en Asie »
+  · Usage : carte des routes maritimes portugaises et espagnoles du XVIᵉ siècle (dont la route des galions Manille-Acapulco) — référence de style pour une carte de diffusion originale.
+
 ## Notes
 
-- Kraft et al. (PNAS 2014) n'a pas pu être ouvert (erreur 403 sur pnas.org à la lecture) ; son contenu (preuves multiples de domestication au Mexique) est déjà repris et sourcé dans l'article Wikipédia « Chili pepper » ci-dessus. À retenter plus tard si un accès direct est nécessaire pour citer l'étude elle-même.
-- Perry et al. (Science 2007, grains d'amidon en Équateur) n'a pas été retrouvé en accès libre lors de cette session (pas de recherche web supplémentaire possible, budget épuisé) ; non cité directement, contenu couvert indirectement via Wikipédia.
-- Pas de page Wikipédia dédiée trouvée pour Aji Charapita, Aji Fantasy Stripey ou Quickfire (erreurs 404) — ces variétés restent à documenter via les sites piment (Fatalii, The Hot Pepper) déjà repérés dans le catalogue de sources général, hors périmètre de cette session.
-- Pas d'image réutilisable trouvée spécifiquement pour ce domaine ; les cartes de diffusion et frises historiques restent à produire en original.
+- Kraft et al. (PNAS 2014) reste bloqué en lecture directe (reCAPTCHA sur pnas.org et sur la version PMC PMC4035960) ; contenu confirmé via le résumé structuré renvoyé par l'outil PubMed (mêmes conclusions que rapportées par Wikipédia « Chili pepper »). À retenter avec un accès authentifié si une citation verbatim est nécessaire.
+- Kistler et al. (PNAS 2024) est en libre accès (CC BY-NC-ND 4.0, confirmé par WebFetch) mais son PDF n'a pas pu être enregistré avec `curl` : pmc.ncbi.nlm.nih.gov sert une page interstitielle anti-robot au lieu du fichier pour les requêtes automatisées, et le service d'API Open Access de NCBI (oa.fcgi) semble retiré. Cité par son URL PMC sans copie locale.
+- Perry et al. (Science 2007) trouvé cette fois (PMID 17303753) mais réservé aux abonnés Science, sans version PMC ; la page PubMed elle-même est bloquée par un mur cookies pour WebFetch — résumé obtenu via l'outil PubMed, cité en « inspiration seule ».
+- Aji Charapita, Aji Fantasy Stripey et Quickfire n'ont toujours pas de page Wikipédia dédiée, mais sont maintenant documentés via Pepper Joe's, Fatalii Seeds et All-America Selections (voir Guides et articles ci-dessus).
+- Recherche Gallica (BnF) et Biodiversity Heritage Library tentée pour des planches anciennes de piment complémentaires : Gallica n'a pas renvoyé de planche de *Capsicum* précise avec le temps de recherche disponible ; la fiche BHL « A revision of the genus Capsicum » (biodiversitylibrary.org/item/65502) a renvoyé une erreur 403 à l'ouverture par WebFetch. La planche Köhler's (Commons, domaine public) ci-dessus couvre le besoin d'illustration ancienne pour cette campagne ; à retenter pour Gallica/BHL spécifiquement dans une prochaine session.

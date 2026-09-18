@@ -11,3 +11,8 @@
   · Droits : **réutilisable pour usage éducatif**
   · Pages : « Scoville et HPLC »
   · Ce qu'on y prend : présentation de l'HPLC comme méthode la plus précise, comparée au test organoleptique.
+
+- [Chile Pepper Institute — Heat](https://cpi.nmsu.edu/chile-info/heat.html) — New Mexico State University, Chile Pepper Institute, anglais
+  · Droits : **inspiration seule** (© New Mexico State University - Board of Regents)
+  · Pages : « Scoville et HPLC »
+  · Ce qu'on y prend : l'institut ne réalise pas lui-même de test HPLC/SHU pour le grand public et renvoie vers des laboratoires spécialisés — utile pour expliquer que l'HPLC est un test de laboratoire, pas un test maison.

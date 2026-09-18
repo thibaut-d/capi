@@ -11,3 +11,13 @@
   · Droits : **inspiration seule**
   · Pages : « Piments forts et animaux »
   · Ce qu'on y prend : symptômes (yeux qui coulent, bave, éternuements, vomissements, diarrhée) ; gestes immédiats (eau fraîche, laver les pattes) ; consulter un vétérinaire si le plat contenait oignon/ail ou en cas de vomissements répétés.
+
+- [Can Dogs Eat Peppers? Vet-Backed Guide](https://medicanimal.com/blogs/pet-advice/can-dogs-eat-peppers-vet-backed-guide-to-bell-sweet-chilli-peppers) — MedicAnimal (filiale de Fetch! Retail), anglais, article relu par vétérinaire
+  · Droits : **inspiration seule** (© 2026 MedicAnimal)
+  · Pages : « Piments forts et animaux »
+  · Ce qu'on y prend : symptômes chez le chien (vomissements, salivation excessive, douleurs d'estomac, diarrhée, brûlure buccale) ; conduite à tenir : retirer la nourriture, donner de l'eau, consulter le vétérinaire si les symptômes durent plus d'un jour ou s'aggravent.
+
+- [Can My Dog Eat That? Spicy Food](https://www.tasteofthewildpetfood.com/articles/can-my-dog-eat-that/spicy-food/) — Taste of the Wild (marque d'aliments pour animaux), anglais, article
+  · Droits : **inspiration seule** (© 2026 Schell & Kampeter, Inc.)
+  · Pages : « Piments forts et animaux »
+  · Ce qu'on y prend : la capsaïcine n'est pas toxique en petite quantité mais provoque une sensation de brûlure désagréable ; danger plus grand si le plat contient de l'ail ou de l'oignon.

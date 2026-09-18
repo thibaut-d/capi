@@ -32,6 +32,26 @@
   · Pages : « Bac auto-irrigant (SIP, EarthBox) »
   · Ce qu'on y prend : principe général de l'irrigation par le bas/capillarité, limite importante — les sels solubles ne sont jamais rincés vers le bas dans un système fermé et s'accumulent, donc rincer périodiquement.
 
+- [Effect of Root Restriction on the Growth, Photosynthesis Rate, and Source and Sink Relationship of Chilli (Capsicum annuum L.) Grown in Soilless Culture](https://pmc.ncbi.nlm.nih.gov/articles/PMC7008264/) — étude, anglais, accès libre
+  · Droits : **réutilisable avec attribution** (Creative Commons Attribution License, CC BY)
+  · Pages : « Quel volume de pot ? », « Pot minimum ou pot recommandé ? », « Pot trop petit », « Volume partagé : plusieurs plants dans un bac »
+  · Ce qu'on y prend : sur du piment en pot (2 392 cm³ vs 9 570 cm³ sur 112 jours), un pot trop petit réduit la hauteur de 14 %, la surface foliaire de 25 %, la matière sèche de 24-26 % et le rendement de 23 % — la cause n'est pas un manque de sucres mais une « faible demande » des racines restreintes, qui accumulent le sucre dans la tige au lieu de pousser.
+
+- [Growing Peppers: How to Sow, Transplant & Harvest](https://www.johnnyseeds.com/growers-library/vegetables/peppers/peppers-key-growing-information.html) — Johnny's Selected Seeds, anglais, fiche technique (grainetier professionnel), déjà citée dans `01-bases/sources.md`
+  · Droits : **inspiration seule** (pas de licence ouverte affichée)
+  · Pages : « Calculer le volume d'un pot », « Le premier rempotage »
+  · Ce qu'on y prend : repiquage en godet 2 pouces / pot 4 pouces dès les premières vraies feuilles — repère concret pour la taille du tout premier contenant après le semis.
+
+- [Growing Peppers in a Home Garden](https://extension.umd.edu/resource/growing-peppers-home-garden) — University of Maryland Extension, anglais, fiche pratique, déjà citée dans `01-bases/sources.md`
+  · Droits : **inspiration seule** (© 2018-2026 College of Agriculture and Natural Resources)
+  · Pages : « Pot minimum ou pot recommandé ? », « Quel volume de pot ? »
+  · Ce qu'on y prend : pot minimum de 19 L (5 gal) en pleine terre absente — recoupe le repère Pepper Geek déjà cité pour les petits gabarits.
+
+- [Smart Pot Fabric Planter](https://smartpots.com/products/smart-pot-fabric-planter) — Smart Pots (fabricant), anglais, page produit
+  · Droits : **inspiration seule** (marque déposée « America's Favorite Pot® », © Smart Pots, fabriqué aux États-Unis depuis 1984)
+  · Pages : « Pots textiles ou plastique ? », « Pots textiles : quand oui, quand non »
+  · Ce qu'on y prend : le même mécanisme d'élagage à l'air que Garden Myths mais vu côté fabricant — racines qui s'arrêtent et se ramifient au contact du tissu, meilleure répartition de l'humidité, racines plus fraîches ; gamme de 1 à 1000 gallons.
+
 ## Images
 
 - [Terracotta Pots](https://commons.wikimedia.org/wiki/File:Terracotta_Pots_(Unsplash).jpg) — Annie Spratt (photo Unsplash) · **Licence : CC0 1.0** (domaine public, réutilisable sans attribution obligatoire)

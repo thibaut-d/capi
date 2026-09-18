@@ -32,6 +32,51 @@
   · Pages : « Piments forts et animaux »
   · Ce qu'on y prend : symptômes (yeux qui coulent, bave, éternuements, halètement, vomissements, diarrhée) ; gestes immédiats (eau fraîche, un peu de yaourt, laver les pattes) ; consulter un vétérinaire si le plat contenait de l'oignon/ail ou si les vomissements persistent.
 
+- [Pepper in Eye: How to Get Capsaicin Out Fast](https://www.visioncenter.org/conditions/pepper-in-eye/) — Vision Center, anglais, article santé grand public
+  · Droits : **inspiration seule** (© 2026 Vision Center)
+  · Pages : « Que faire en cas de contact avec les yeux ? », « Protéger les yeux »
+  · Ce qu'on y prend : rincer 15 à 20 minutes à l'eau tiède ou au sérum physiologique, retirer les lentilles si possible ; ne jamais se frotter l'œil (ça étale l'huile de capsaïcine) ; éviter lait, huile, savon ou collyre pendant le rinçage ; consulter un médecin si vision trouble, rougeur persistante, photosensibilité ou gêne respiratoire.
+
+- [Can Dogs Eat Peppers? Vet-Backed Guide](https://medicanimal.com/blogs/pet-advice/can-dogs-eat-peppers-vet-backed-guide-to-bell-sweet-chilli-peppers) — MedicAnimal (filiale de Fetch! Retail), anglais, article relu par vétérinaire
+  · Droits : **inspiration seule** (© 2026 MedicAnimal)
+  · Pages : « Piments forts et animaux »
+  · Ce qu'on y prend : symptômes chez le chien (vomissements, salivation excessive, douleurs d'estomac, diarrhée, brûlure buccale) ; conduite à tenir : retirer la nourriture, donner de l'eau, consulter le vétérinaire si les symptômes durent plus d'un jour ou s'aggravent.
+
+- [Can My Dog Eat That? Spicy Food](https://www.tasteofthewildpetfood.com/articles/can-my-dog-eat-that/spicy-food/) — Taste of the Wild (marque d'aliments pour animaux, Schell & Kampeter), anglais, article
+  · Droits : **inspiration seule** (© 2026 Schell & Kampeter, Inc.)
+  · Pages : « Piments forts et animaux »
+  · Ce qu'on y prend : la capsaïcine n'est pas toxique en petite quantité mais provoque une sensation de brûlure désagréable chez le chien ; danger plus grand si le plat contient de l'ail ou de l'oignon ; appeler le vétérinaire en cas de doute.
+
+- [Fiche complète — Capsaïcine](https://reptox.cnesst.gouv.qc.ca/Pages/fiche-complete.aspx?no_produit=149591) — CNESST (Québec), français, fiche de données de sécurité officielle
+  · Droits : **inspiration seule** (© CNESST, 2016)
+  · Pages : « Manipuler un piment très fort », « Manipuler un superhot », « Manipuler de la poudre de piment », « Cuire des superhots »
+  · Ce qu'on y prend : irritant oculaire sévère, irrite peau et muqueuses respiratoires/digestives, toxique par ingestion (catégorie 3) ; premiers secours officiels — rincer les yeux à l'eau abondamment **au moins 20 minutes**, laver la peau à l'eau et au savon ; port de lunettes et protection respiratoire si la ventilation est insuffisante.
+
+- [Potassium Nitrate — Safety Data Sheet](https://www.chemicalbook.com/msds/potassium-nitrate.htm) — ChemicalBook, anglais, fiche de données de sécurité
+  · Droits : **inspiration seule** (fiche générique, clause de non-responsabilité du site)
+  · Pages : « Produits de culture et sécurité (engrais, KNO₃, GA₃) »
+  · Ce qu'on y prend : classé comburant (peut intensifier un incendie), irritant peau/yeux/voies respiratoires ; gants, protection oculaire et bonne ventilation recommandés ; en cas de contact oculaire, rincer à l'eau puis consulter un médecin si l'irritation persiste.
+
+- [Jeu du piment : ce qui se passe dans le corps peut transformer le défi en urgence médicale](https://www.futura-sciences.com/sante/actualites/alimentation-jeu-piment-ce-passe-corps-peut-transformer-defi-urgence-medicale-136701/) — Futura-Sciences, français, article de vulgarisation santé
+  · Droits : **inspiration seule** (© 2026 Futura-Sciences)
+  · Pages : « Piments forts et enfants », « Que faire après avoir mangé trop fort ? »
+  · Ce qu'on y prend : alerte ANSES — 40 % des appels aux centres antipoison pour intoxication alimentaire concernent des « défis » viraux ; enfants et personnes cardiaques/digestives fragiles particulièrement sensibles ; conseil officiel : produit gras (lait, crème, yaourt, glace, huile) plutôt que de l'eau ; appeler le 15 ou le 112 en cas de gonflement du visage ou de gêne respiratoire.
+
+- [Capsaïcine](https://fr.wikipedia.org/wiki/Capsa%C3%AFcine) — Wikipédia (français), encyclopédie collaborative
+  · Droits : **réutilisable avec attribution** (CC BY-SA)
+  · Pages : « Manipuler un piment très fort », « Que faire en cas de contact avec les yeux ? »
+  · Ce qu'on y prend : la capsaïcine est « soluble dans le gras plutôt que dans l'eau », ce qui explique pourquoi l'eau seule ne soulage pas et pourquoi lait/beurre/glace fonctionnent mieux ; en cas de contact oculaire, laver immédiatement et abondamment à l'eau puis consulter.
+
+- [Retirer le piquant du piment sur les mains](https://pikantista.com/fr/pages/retirer-piquant-piment-mains) — Pikantista, français, fiche conseil (boutique e-commerce)
+  · Droits : **inspiration seule** (© 2026 Pikantista)
+  · Pages : « Utiliser des gants », « Manipuler un piment très fort »
+  · Ce qu'on y prend : la meilleure méthode pour retirer la capsaïcine des mains combine huile végétale puis savon liquide vaisselle (l'eau seule ne fait qu'aggraver, la capsaïcine n'étant pas soluble dans l'eau) ; les gants en coton absorbent l'huile de capsaïcine et ne protègent pas — préférer des gants en nitrile jetables.
+
+- [Mise en garde — piments extra forts](https://www.capsicums.fr/mise-en-garde-piments-extra-forts/) — Capsicums Épicerie Fine Saveur Forte, français, fiche de précaution
+  · Droits : **inspiration seule** (© 2012-2026 Capsicums, marque déposée)
+  · Pages : « Manipuler un superhot », « Cuire des superhots », « Manipuler de la poudre de piment »
+  · Ce qu'on y prend : éviter tout contact visage/yeux/muqueuses pendant la manipulation, se laver les mains après, gants pour les piments les plus forts ou en grande quantité ; bien ventiler la pièce (hotte, fenêtres ouvertes) à la cuisson, voire préparer dehors pour les produits très concentrés ; les particules fines de poudre se dispersent dans l'air — travailler en espace aéré.
+
 ## Documents (PDF)
 
 - [Capsaicin [8-Methyl-N-vanillyl-trans-6-nonenamide] — Safety sheet](https://ehs.wwu.edu/files/2022-01/Capsaicin.pdf) — Western Washington University EHS, anglais, fiche de sécurité (PDF, non téléchargé : contenu image/scan non extractible en texte, à consulter en ligne)

@@ -13,3 +13,7 @@
 - [Overwintering Peppers](https://www.gardeningknowhow.com/edible/vegetables/pepper/overwintering-peppers.htm) — Gardening Know How, anglais, article ★
   · Droits : **inspiration seule**
   · Ce qu'on y prend : trois méthodes possibles (croissance intérieure continue, dormance en racine nue, serre hors gel) selon l'espace disponible.
+
+- [Overwintering Pepper Plants](https://peppergeek.com/overwintering-pepper-plants/) — Pepper Geek, anglais, article ★★★ (2026-09-18)
+  · Droits : **inspiration seule** (© 2026 Pepper Geek)
+  · Ce qu'on y prend : maintenir 13-15 °C, arroser seulement toutes les 3-4 semaines ; avant la rentrée, retirer fruits/feuilles et laver les racines pour éliminer les nuisibles ; réacclimatation progressive au printemps comme pour un semis.

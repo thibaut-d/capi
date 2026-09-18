@@ -68,6 +68,16 @@ d'origine documentée pour les variétés qui ont une histoire connue. Toutes le
   · Ce qu'on y prend : identifiants d'accessions Capsicum, origine géographique précise, taxonomie —
     utile pour confirmer une espèce ou une origine douteuse, pas pour illustrer une fiche.
 
+- [Semillas.de — Chilisamen und Tomatensamen Shop](https://www.semillas.de/en/) — grainetier (Îles Canaries, Espagne ; site en allemand/anglais)
+  · Droits : **inspiration seule** (© 2026 Semillas.de, boutique Shopify, pas de licence ouverte affichée)
+  · Pages : sources transversales de toutes les fiches variété
+  · Ce qu'on y prend : c'est le site actuel de **Semillas La Palma**, débloqué (l'entreprise familiale,
+    fondée en 2001 aux îles Canaries et gérée aujourd'hui par la deuxième génération, opère sous la
+    marque « Semillas 2.0 » à l'adresse `semillas.de`, confirmé par sa page « About us » et son compte
+    X `@semillaslapalma` — les anciens domaines `semillas-la-palma.com` / `semillas-lapalma.com` testés
+    lors de la première campagne n'existent plus) ; catalogue de piments et tomates avec fiches produit,
+    section « Chili Seeds » (`/en/collections/chilisamen`).
+
 ## Origines documentées
 
 - [Wikipédia — Carolina Reaper](https://en.wikipedia.org/wiki/Carolina_Reaper) — encyclopédie collaborative (anglais)
@@ -100,16 +110,60 @@ d'origine documentée pour les variétés qui ont une histoire connue. Toutes le
     arômes sucrés, fruités, de baie ; récolte fin d'été, séchage traditionnel en cordes sur les façades
     en septembre.
 
+- [Wikipédia — Fish pepper](https://en.wikipedia.org/wiki/Fish_pepper) — encyclopédie collaborative (anglais)
+  · Droits : **réutilisable (CC BY-SA 4.0)**
+  · Pages : « fish-pepper » (identity/origin)
+  · Ce qu'on y prend : variété heirloom cultivée par les communautés afro-américaines de la baie de
+    Chesapeake, utilisée dès les années 1870 dans les crab houses et bars à huîtres de Baltimore et
+    Philadelphie (d'où le nom) ; quasiment disparue au XXe siècle jusqu'à ce que l'artiste Horace Pippin
+    donne des graines à l'apiculteur H. Ralph Weaver dans les années 1940 ; son petit-fils, l'historien
+    culinaire **William Woys Weaver**, redécouvre les graines dormantes et les envoie vers 1995 au Seed
+    Savers Exchange, ce qui permet la résurrection de la variété.
+
+- [KnowThePepper — Sugar Rush Peach](https://knowthepepper.com/peppers/sugar-rush-peach/) — site spécialisé (anglais)
+  · Droits : **inspiration seule** (© 2026 KnowThePepper.com ; données croisées avec USDA FoodData
+    Central et Wikidata, CC0, mais le texte éditorial lui-même n'affiche pas de licence ouverte)
+  · Pages : « sugar-rush-amarillo », « sugar-rush-stripey » (identity/origin)
+  · Ce qu'on y prend : la lignée Sugar Rush a été développée par **Chris Fowler**, de Welsh Dragon
+    Chilli (Pays de Galles), au début des années 2010, par pollinisation libre de piments *Capsicum
+    baccatum* « Sugar Rush » sud-américains, sélectionnés pour la couleur, la productivité et le fruit
+    sucré ; environ 50 000 à 100 000 SHU ; goût fruité et sucré, notes d'abricot, luminosité agrumée
+    typique des baccatum. La variante Stripey vient d'une mutation découverte aux États-Unis en 2017
+    par Tom Motta, ensuite stabilisée par Chris Fowler.
+
+- [Row 7 Seed Company — Habanada](https://www.row7seeds.com/products/habanada-pepper-seeds) — obtenteur/semencier (États-Unis, anglais)
+  · Droits : **inspiration seule** (© 2026 Row 7 Seed Company, boutique Shopify, pas de licence ouverte
+    affichée)
+  · Pages : « habanada » (identity/origin)
+  · Ce qu'on y prend : variété développée par **Michael Mazourek**, chercheur à l'université Cornell, à
+    partir d'un lot de graines reçu en 2001 contenant des habaneros mutants sans piquant ; des années de
+    croisement, sélection et analyse génétique (recherche partiellement financée par la National Science
+    Foundation) ont permis de conserver les arômes floraux et fruités du habanero en éliminant la
+    capsaïcine ; *Capsicum chinense* ; se déguste verte ou à pleine maturité orange.
+
+- [Pepper Geek — Aji Charapita](https://peppergeek.com/aji-charapita-peppers/) — site spécialisé (anglais)
+  · Droits : **inspiration seule** (© 2026 Pepper Geek, site affilié Amazon, pas de licence ouverte
+    affichée)
+  · Pages : « aji-charapita » (identity/origin) — Wikipédia n'a toujours pas d'article dédié
+  · Ce qu'on y prend : originaire des régions amazoniennes péruviennes de Loreto et Ucayali (« Charapita »
+    désigne familièrement les habitants de Loreto) ; le Pérou (avec la Bolivie) est un centre primaire de
+    diversité du genre *Capsicum*, cultivé depuis plus de 4 000 ans dans la région ; *Capsicum chinense*,
+    surnommé familièrement « la mère de tous les piments » pour son aspect sauvage primitif ; environ
+    50 000 SHU ; goût fruité et floral, peu amer ; utilisé frais écrasé ou séché en poudre.
+
 ## Sources tentées sans succès (à retenter plus tard)
 
-Ces sites cités dans la mission n'ont pas pu être ouverts (erreur DNS, certificat invalide, 403/404) au
-moment de la recherche — ne pas les citer tant qu'ils n'ont pas été relus avec succès : Semillas La
-Palma (`semillas-la-palma.com`, `semillas-lapalma.com` — DNS introuvable), Kokopelli
-(`kokopelli-semences.fr` — certificat/403 selon la page), Pepperlovers.com (certificat invalide),
-Chilli Seed Bank (`chilliseedbank.co.uk`/`.com` — DNS ou certificat invalide), Cayenne Diane (page
-Scoville ouverte mais c'est un article méthodologique, pas une liste SHU — à retrouver la bonne page),
-Aji Charapita et Fish Pepper (pages d'origine ciblées en 403/404 ; Wikipédia n'a pas d'article dédié à
-Aji Charapita, William Woys Weaver documente le Fish Pepper mais la page Seed Savers testée a
-redirigé vers une fiche produit bloquée en 403), Sugar Rush (pas de page dédiée trouvée ; l'origine —
-sélection de Chris Fowler au Pays de Galles — vient des légendes de photo Wikimedia Commons, pas
-d'une page ouverte spécifiquement pour l'origine).
+Ces sites cités dans la mission n'ont pas pu être ouverts (erreur DNS, certificat invalide/expiré,
+403/404) même lors de cette seconde tentative — ne pas les citer tant qu'ils n'ont pas été relus avec
+succès : **Kokopelli** (`kokopelli-semences.fr` — 403 sur la page d'accueil comme sur une page produit
+piment, probable blocage anti-bot), **Pepperlovers/Pepperlover** (`pepperlovers.com` — certificat
+auto-signé ; `pepperlover.com` sans « s », suggéré par la recherche comme nom probable de l'enseigne —
+certificat expiré), **Chilli Seed Bank** (`chilliseedbank.co.uk`/`.com` — DNS introuvable ; une
+recherche n'a trouvé aucune enseigne britannique distincte sous ce nom, seulement d'autres semenciers
+UK comme UK Chilli Seeds, ChilliChump Seeds, Red Dragon Seeds — l'enseigne a peut-être fermé ou changé
+de nom), Cayenne Diane (page Scoville ouverte mais c'est un article méthodologique, pas une liste SHU —
+à retrouver la bonne page).
+
+**Débloqué cette fois** : Semillas La Palma — l'ancien domaine deviné (`semillas-la-palma.com`) n'existe
+plus, mais l'enseigne opère aujourd'hui sous `semillas.de` (« Semillas 2.0 »), ouvert avec succès (voir
+entrée ci-dessus dans « Bases de données et catalogues »).

@@ -47,6 +47,83 @@
   · Pages : « Sauce fermentée »
   · Ce qu'on y prend : formulation française d'une sauce fermentée (fleur de sel, sucre, piments, vinaigre de cidre), fermentation 2 semaines en bocal avec dégazage quotidien — bon vocabulaire et repères en français.
 
+- [Easy Homemade Harissa Paste](https://carthagemagazine.com/tunisian-harissa/) — Carthage Magazine (Tunisie), anglais, article culturel et recette
+  · Droits : **inspiration seule** (© 2019-2026 Carthage Magazine)
+  · Pages : « Pâte et purée de piment »
+  · Ce qu'on y prend : recette traditionnelle tunisienne (piments séchés type baklouti/guajillo, ail, cumin, coriandre, carvi, huile d'olive scellante) ; la harissa est inscrite au patrimoine culturel immatériel de l'UNESCO depuis 2022 — bon ancrage culturel pour la présenter comme référence plutôt qu'une pâte parmi d'autres.
+
+- [How to make Gochujang at home!](https://kimchimari.com/how-to-make-gochujang-at-home/) — Kimchimari, anglais, recette détaillée (autrice coréo-américaine)
+  · Droits : **inspiration seule** (© 2026 Kimchimari)
+  · Pages : « Pâte et purée de piment »
+  · Ce qu'on y prend : recette traditionnelle (gochugaru, meju garu, farine de riz gluant, malt d'orge, sirop de riz) fermentée au soleil jusqu'à 6 mois — repère pour expliquer qu'une pâte fermentée demande du temps, à l'inverse d'une purée simple.
+
+- [Sambal Oelek Recipe](https://www.chilipeppermadness.com/chili-pepper-recipes/sauces/sambal-oelek-recipe/) — Chili Pepper Madness, anglais, recette
+  · Droits : **inspiration seule** (© 2026 Chili Pepper Madness ; membre Mediavine Food)
+  · Pages : « Pâte et purée de piment »
+  · Ce qu'on y prend : version minute non fermentée (piments, vinaigre de riz, sel, mixés grossièrement au mortier ou au robot) — bon contraste avec harissa et gochujang.
+
+- [Sambal Oelek](https://www.ricardocuisine.com/en/recipes/6926-sambal-oelek) — Ricardo Cuisine (Québec), anglais, recette (contenu sponsorisé)
+  · Droits : **inspiration seule** (© 2026 Ricardo Media Inc.)
+  · Pages : « Pâte et purée de piment »
+  · Ce qu'on y prend : variante cuite (piments, ail, sucre, sel, vinaigre blanc bouillis 10 min) — option de pâte à conservation plus longue que la version crue.
+
+- [The Hottest Damn Hot Sauce I Ever Made](https://www.chilipeppermadness.com/chili-pepper-recipes/hot-sauces/the-hottest-damn-hot-sauce-i-ever-made/) — Chili Pepper Madness, anglais, recette
+  · Droits : **inspiration seule** (© 2026 Chili Pepper Madness)
+  · Pages : « Concentré de superhots : la sauce à doser à la goutte »
+  · Ce qu'on y prend : consignes de sécurité pour une sauce extrême — pièce bien ventilée, fenêtres ouvertes, masque/lunettes conseillés, gants pour manipuler les superhots.
+
+- [Ketchup maison au piment d'Espelette](https://www.750g.com/ketchup-maison-r96061.htm) — 750g.com (Groupe Webedia), français, recette
+  · Droits : **inspiration seule** (© Groupe Webedia)
+  · Pages : « Condiments »
+  · Ce qu'on y prend : ketchup maison relevé au piment d'Espelette (coulis de tomate, sucre, vinaigres, quatre-épices), sauté puis mijoté 20-25 min — exemple de condiment français au-delà de la sauce classique.
+
+- [Confiture de piments](https://chefsimon.com/gourmets/try-this/recettes/confiture-de-piments) — ChefSimon, français, fiche recette (renvoie vers un blog externe)
+  · Droits : **inspiration seule** (© ChefSimon.com 2026)
+  · Pages : « Condiments »
+  · Ce qu'on y prend : confiture pimentée sucrée-épicée (coriandre, tamarin, épices) — exemple de condiment sucré à base de piment.
+
+- [Poivrons rôtis au four](https://www.delscookingtwist.com/fr/poivrons-rotis-au-four/) — Del's Cooking Twist, français, recette/technique
+  · Droits : **inspiration seule** (© Del's Cooking Twist)
+  · Pages : « Piment rôti »
+  · Ce qu'on y prend : technique précise — four à 230 °C, 25-30 min jusqu'à peau noircie, puis condensation sous couvercle 10-15 min pour peler facilement.
+
+- [The science of hot chili peppers](https://daily.jstor.org/the-science-of-hot-chili-peppers/) — JSTOR Daily (ITHAKA), anglais, article de vulgarisation scientifique
+  · Droits : **inspiration seule** (© ITHAKA)
+  · Pages : « Cuisson et piquant »
+  · Ce qu'on y prend : la capsaïcine et la dihydrocapsaïcine sont responsables de l'essentiel du piquant ; repère Scoville de la capsaïcine pure (≈ 15 millions SHU) pour situer les extraits utilisés dans les concentrés.
+
+- [The cool science of hot peppers](https://www.snexplores.org/article/cool-science-hot-peppers) — Science News Explores (Society for Science & the Public), anglais, article scientifique jeunesse
+  · Droits : **inspiration seule** (texte © Society for Science & the Public ; certaines images CC BY 2.0)
+  · Pages : « Cuisson et piquant »
+  · Ce qu'on y prend : la capsaïcine active le récepteur TRPV1 qui détecte normalement la vraie chaleur — explication simple de pourquoi le piquant « trompe » le corps même à froid.
+
+- [Sweet chili sauce](https://en.wikipedia.org/wiki/Sweet_chili_sauce) — Wikipédia (anglais), encyclopédie collaborative
+  · Droits : **réutilisable avec attribution** (CC BY-SA 4.0)
+  · Pages : « Sauce sweet chili »
+  · Ce qu'on y prend : origine thaïlandaise (nam chim kai, « sauce à tremper pour poulet »), ingrédients type (piment rouge, vinaigre de riz, parfois ail ou nuoc-mâm, sucre ou miel) — bon repère culturel avant la recette.
+
+- [Hot Sauce Recipes](https://chillichump.com/spicy-recipes/hot-sauce-recipes/) — ChilliChump, anglais, page d'index de recettes
+  · Droits : **inspiration seule** (© 2026 ChilliChump, Stay Spicy Ltd)
+  · Pages : « Sauce pimentée simple », « Sauce fermentée », « Concentré de superhots »
+  · Ce qu'on y prend : panorama des types de sauces (ketchup pimenté, sauces fermentées de plusieurs mois, sauces fraîches) pour varier les exemples au-delà de la recette de base.
+
 ## Documents (PDF)
 
 *Aucun PDF téléchargé pour ce domaine (les publications identifiées sont des pages web ou des recettes payantes non librement téléchargeables).*
+
+## Images
+
+- [File:Harissa in a jar (vertical).jpg](https://commons.wikimedia.org/wiki/File:Harissa_in_a_jar_(vertical).jpg) — photo par Jules (stonesoup)
+  · **Licence : CC BY 3.0** (réutilisable avec attribution)
+  · Pages : « Pâte et purée de piment »
+  · Usage : illustration de la harissa en pot / référence de style pour Codex.
+
+- [File:Gochujang (chilli paste).jpg](https://commons.wikimedia.org/wiki/File:Gochujang_(chilli_paste).jpg) — photo par 온맘으로 (온mams)
+  · **Licence : CC BY 4.0** (réutilisable avec attribution)
+  · Pages : « Pâte et purée de piment »
+  · Usage : illustration du gochujang / référence de style pour Codex.
+
+- [File:Fermented hot sauce.jpg](https://commons.wikimedia.org/wiki/File:Fermented_hot_sauce.jpg) — photo par Veganbaking.net (via Flickr)
+  · **Licence : CC BY-SA 2.0** (réutilisable avec attribution, partage à l'identique)
+  · Pages : « Sauce fermentée »
+  · Usage : illustration d'une sauce fermentée maison en bocal / référence de style pour Codex.

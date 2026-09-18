@@ -12,3 +12,9 @@
 - [H-240 — Growing Chile Peppers in Gardens](https://pubs.nmsu.edu/_h/H240/index.html) — Chile Pepper Institute (NMSU), anglais
   · Droits : **réutilisable pour usage éducatif avec citation**
   · Ce qu'on y prend : le lien sous-arrosage → BER, formulé simplement, citable en mentionnant NMSU.
+
+## Images
+- [File:Blossom end rot.JPG](https://commons.wikimedia.org/wiki/File:Blossom_end_rot.JPG) — A13ean
+  · **Licence : CC BY-SA 3.0** (réutilisable avec attribution)
+  · Pages : Pourriture apicale, Carence en calcium
+  · Usage : tache brune/noire enfoncée typique de la pourriture apicale, sur tomate (Solanacée, même famille que le piment) — photo la plus directement utilisable trouvée pour ce symptôme ; aucune sur piment identifiée avec licence claire.

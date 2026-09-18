@@ -8,11 +8,16 @@ final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `d
   doit contenir, fiches brouillon présentes). Généré par `scripts/build-guide-tree.mjs` ; les fiches
   brouillon ChatGPT y ont été rangées par `scripts/sort-draft-cards.mjs`. Les images (1,5 Go) restent
   hors git, seuls les readmes et les descriptions JSON sont versionnés.
-- `guide/**/sources.md` — sources web par domaine et par page (première campagne le 2026-09-18 :
-  370 fichiers, 343 URL distinctes toutes ouvertes et lues, 28 PDF enregistrés hors git, droits
-  notés pour chaque entrée). Domaines encore maigres faute de quota de recherche ce jour-là :
-  cuisine, histoire, taille et conduite, fleurs et pollinisation, nutrition, terreau ; photos libres
-  de carences et planches botaniques anciennes pas encore cherchées.
+- `guide/**/sources.md` — sources web par domaine et par page. Deux campagnes le 2026-09-18 :
+  **498 fichiers, 585 URL distinctes** toutes ouvertes et lues avant citation, 30 PDF enregistrés
+  hors git, droits notés pour chaque entrée ; 66 variétés sur 78 avec au moins une source ; ~120
+  photos Wikimedia Commons / USDA citées au niveau du fichier avec leur licence (symptômes,
+  ravageurs, fleurs, variétés, planches anciennes). Restes : 11 variétés rares sans source
+  (aji-minas-gerais, aji-pineapple, aji-russian-yellow, alma-paprika, apricot-apple,
+  bulgarian-hot-wax, guindilla-amarilla, inferno, putapario, thai-hot-compact, westlandia) ; pages
+  sans photo libre : œdème, tiges violettes, chute des fleurs, carence en phosphore, anthracnose ;
+  sites toujours inaccessibles aux agents : Haifa, Kew POWO, Pepperlovers, Chilli Seed Bank, MIGRO,
+  Bugwood (NC), forums thehotpepper.
 
 Voir aussi `ideas/` (boîte d'entrée du propriétaire) et
 [docs/content/sources-catalogue.md](../docs/content/sources-catalogue.md) (catalogue des sites de référence).

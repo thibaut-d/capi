@@ -37,7 +37,28 @@
   · Pages : « Comment mesure-t-on le piquant ? », « Scoville et HPLC »
   · Ce qu'on y prend : comparaison des trois méthodes (dégustation simple, test organoleptique de Scoville, HPLC), présentée par les auteurs de référence du domaine (Bosland).
 
+- [Chile Pepper Institute — Heat](https://cpi.nmsu.edu/chile-info/heat.html) — New Mexico State University, Chile Pepper Institute, anglais, fiche du site
+  · Droits : **inspiration seule** (© New Mexico State University - Board of Regents, pas de mention de réutilisation libre sur cette page précise, contrairement au PDF H-237)
+  · Pages : « Échelle de Scoville », « Comment mesure-t-on le piquant ? », « Scoville et HPLC »
+  · Ce qu'on y prend : classement des 10 piments les plus forts testés par l'institut (du Trinidad Moruga Scorpion à 2 millions SHU jusqu'au Rocoto à 175 000 SHU) ; l'institut ne fait pas lui-même de test HPLC/SHU pour le public mais renvoie vers des laboratoires spécialisés — bon repère de chiffres et de méthode.
+
+- [Evolutionary ecology of pungency in wild chilies (Tewksbury, Haak et al., PNAS 2008, PMC2575311)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2575311/) — étude scientifique, anglais
+  · Droits : **inspiration seule** (accès libre via PMC mais licence exacte non confirmée à la lecture, seule la mention « © 2008 National Academy of Sciences » apparaît)
+  · Pages : « Stress et piquant », « Pourquoi deux fruits de la même variété piquent différemment ? », « Pourquoi un piment pique »
+  · Ce qu'on y prend : chez le piment sauvage *Capsicum chacoense*, la proportion de plants produisant des capsaïcinoïdes varie selon la pression d'un champignon prédateur de graines (*Fusarium*, facilité par des insectes hémiptères) ; preuve expérimentale que les capsaïcinoïdes protègent les graines du champignon — une explication évolutive à l'existence même du piquant, indépendante de la théorie de la dissuasion dirigée envers les mammifères.
+
+- [Directed deterrence by capsaicin in chilies (Tewksbury & Nabhan, Nature 2001)](https://pubmed.ncbi.nlm.nih.gov/11473305/) — Nature, article scientifique, anglais (DOI : 10.1038/35086653)
+  · Droits : **inspiration seule** (page PubMed bloquée par un mur cookies à l'ouverture par WebFetch, article Nature payant sans version PMC ; référence confirmée via l'outil PubMed)
+  · Pages : « Pourquoi un piment pique »
+  · Ce qu'on y prend : hypothèse de la « dissuasion dirigée » — la capsaïcine dissuade les mammifères (qui détruisent les graines en les mâchant) mais n'a aucun effet sur les oiseaux (dépourvus du récepteur sensible), qui dispersent les graines intactes ; explique pourquoi le piquant cible spécifiquement certains prédateurs de graines.
+
+- [Capsaicin for Orofacial Pain Management: Systematic Review and Meta-Analysis (2026, PMC13513309)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13513309/) — International Journal of Molecular Sciences, étude scientifique en accès libre, anglais
+  · Droits : **réutilisable** (CC BY 4.0, article en accès libre)
+  · Pages : « Le récepteur TRPV1 »
+  · Ce qu'on y prend : la capsaïcine, agoniste sélectif de TRPV1, désensibilise le récepteur après activation initiale — base des usages thérapeutiques (patchs, gels) contre certaines douleurs orofaciales ; confirme le rôle central de TRPV1 dans la transduction de la douleur avec une licence de réutilisation claire (contrairement à PMC5326624 ci-dessus, de licence incertaine).
+
 ## Notes
 
 - Pas de source spécifique trouvée pour « Lait, pain, eau : que faire contre la brûlure ? » et « Pourquoi la brûlure continue après avoir avalé ? » au-delà de l'article Wikipédia Capsaïcine (solubilité dans les graisses, pas dans l'eau) — suffisant pour étayer ces deux pages.
-- Pas d'image réutilisable identifiée pour ce domaine (schémas de récepteur et de coupe de fruit à illustrer en original).
+- [Chili Pepper Consumption and Mortality in Italian Adults (Bonaccio et al., JACC 2019, PMID 31856971)](https://pubmed.ncbi.nlm.nih.gov/31856971/) — étude de cohorte (Moli-sani Study, 22 811 adultes italiens), anglais · Droits : **inspiration seule** (© American College of Cardiology Foundation / Elsevier, tous droits réservés ; page PubMed bloquée par mur cookies à l'ouverture par WebFetch, résumé obtenu via l'outil PubMed) · consommation régulière de piment (>4 fois/semaine) associée à une mortalité totale et cardiovasculaire réduite (HR 0,77 et 0,66) sur 8,2 ans de suivi. Trouvée pour couvrir « piquant et santé » mentionné dans la consigne de recherche, mais aucune page du plan actuel de ce domaine ne correspond précisément à ce sujet (les pages existantes couvrent la brûlure immédiate, pas les effets de consommation à long terme) — à rattacher à une future page santé si le plan du guide en crée une, ou à la page « Lait, pain, eau » en complément si elle s'élargit.
+- Pas d'image réutilisable trouvée pour les schémas de récepteur ou de coupe de fruit (à illustrer en original) ; en revanche deux images d'archive confirmées pour ce domaine : portrait de Wilbur Scoville et structure de la capsaïcine (voir Images ci-dessous et dans `echelle-de-scoville/sources.md` / `capsaicine/sources.md`).

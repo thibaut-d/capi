@@ -54,6 +54,36 @@ balcon, baie vitrée, placard, sécurité, ventilation). Chaque URL a été ouve
   · Pages : « Cultiver sous LED »
   · Ce qu'on y prend : le rouge lointain nocturne allonge les entre-nœuds (jusqu'à +76 % selon variété) ; DLI utilisés en essai autour de 10-13 mol·m⁻²·j⁻¹ pour du poivron en essai contrôlé.
 
+- [How to grow sweet peppers](https://www.rhs.org.uk/vegetables/peppers/grow-your-own) — Royal Horticultural Society (UK), anglais, guide
+  · Droits : **inspiration seule** (© The Royal Horticultural Society 2026)
+  · Pages : « Serre chauffée », « Serre non chauffée », « Cultiver sous mini-serre », « Cultiver en pot sur une terrasse »
+  · Ce qu'on y prend : au Royaume-Uni, culture sous abri par défaut (serre, tunnel, véranda, châssis froid) ; en pot, 30 cm de large minimum ou 2-3 plants par sac de culture ; en extérieur, le coin le plus chaud contre un mur exposé sud.
+
+- [How to grow chilli peppers](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — Royal Horticultural Society (UK), anglais, guide
+  · Droits : **inspiration seule** (© The Royal Horticultural Society 2026)
+  · Pages : « Serre ouverte en été », « Aérer une serre »
+  · Ce qu'on y prend : besoin d'une atmosphère humide mais d'une température sous 30 °C — justifie l'aération dès que la chaleur monte, même sous serre.
+
+- [Piment en pot : conseils de culture, entretien et récolte](https://www.jardiner-malin.fr/fiche/piment-en-pot.html) — Jardiner Malin, français, fiche pratique
+  · Droits : **inspiration seule** (© Jardiner Malin, tous droits réservés)
+  · Pages : « Cultiver en pot extérieur », « Cultiver en pot sur une terrasse »
+  · Ce qu'on y prend : profondeur minimum 30 cm (idéal 60 cm), 6-8 h de soleil par jour, installation extérieure à partir de mai, substrat qui reste frais sans être saturé — bonne synthèse française pour la page pot extérieur/terrasse.
+
+- [Piment : semis, culture et récolte du poivron](https://www.gerbeaud.com/jardin/fiches/poivron-semis-culture-recolte.php) — Gerbeaud, français, fiche pratique, déjà citée dans `01-bases/sources.md`
+  · Droits : **inspiration seule** (© Gerbeaud, membre SNHF)
+  · Pages : « Cultiver en pot sur une terrasse », « Le pot qui chauffe au soleil »
+  · Ce qu'on y prend : exigence stricte de plein soleil, rappel qu'un pot exposé plein soleil doit rester arrosé et nourri régulièrement — point de départ pour expliquer pourquoi un pot sombre en plein soleil stresse les racines.
+
+- [Spider Farmer 4'x4'x6.5' Grow Tent](https://www.spider-farmer.com/products/4x4-grow-tent/) — Spider Farmer (fabricant), anglais, page produit
+  · Droits : **inspiration seule** (marque déposée, © Spider Farmer)
+  · Pages : « Cultiver en tente »
+  · Ce qu'on y prend : anatomie type d'une tente de culture — toile 1680D avec doublure Mylar réfléchissante, armature acier 16 mm, passages de câbles, fenêtre d'observation, bac de sol amovible ; port dédié pour un contrôleur.
+
+- [IKEA VÄXER Grow Light: What Happened to the IKEA Grow Light Bulb?](https://grow-gang.com/blogs/blog/ikea-vaxer-grow-light-what-happened-to-the-ikea-grow-light-bulb) — Grow Gang, anglais, article
+  · Droits : **inspiration seule** (© 2026 Grow Gang)
+  · Pages : « Cultiver sur une étagère », « Armoire ou placard de culture »
+  · Ce qu'on y prend : la gamme VÄXER (ampoule E27, ~800 lumens, spectre équilibré) a rendu la lampe de culture grand public et abordable, mais IKEA l'a arrêtée — à citer comme inspiration historique d'étagère LED accessible, pas comme produit disponible aujourd'hui.
+
 ## Documents (PDF)
 
 - [Using Row Covers in the Garden](https://extension.unh.edu/blog/2020/10/using-row-covers-garden) — UNH Extension, anglais, article ★★★ (voir domaine 15 pour la fiche complète)

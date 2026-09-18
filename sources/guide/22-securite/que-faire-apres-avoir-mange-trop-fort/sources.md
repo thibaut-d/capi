@@ -16,3 +16,8 @@
   · Droits : **inspiration seule**
   · Pages : « Que faire après avoir mangé trop fort ? »
   · Ce qu'on y prend : conseil officiel de consommer du gras (laitage, huile) plutôt que de l'eau, la capsaïcine ne se dissolvant pas dans l'eau.
+
+- [Jeu du piment : ce qui se passe dans le corps peut transformer le défi en urgence médicale](https://www.futura-sciences.com/sante/actualites/alimentation-jeu-piment-ce-passe-corps-peut-transformer-defi-urgence-medicale-136701/) — Futura-Sciences, français, article de vulgarisation santé
+  · Droits : **inspiration seule** (© 2026 Futura-Sciences)
+  · Pages : « Que faire après avoir mangé trop fort ? »
+  · Ce qu'on y prend : produit gras (lait, crème, yaourt, glace, huile de cuisson) plutôt que de l'eau ; appeler le 15 ou le 112 en cas de gonflement du visage ou de gêne respiratoire, sinon contacter un centre antipoison si les symptômes persistent.

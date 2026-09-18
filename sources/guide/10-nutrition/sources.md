@@ -49,3 +49,97 @@ lire comme l'exige la règle des sources.
 
 Voir aussi `sources/guide/12-coco/sources.md` pour Plagron Cocos A+B (fiche produit dédiée) et
 `sources/guide/09-ph-et-ec/sources.md` pour le lien pH/blocage des nutriments.
+
+## Recherche du 2026-09-18 (2ᵉ passe)
+
+Deuxième campagne ciblée sur les pages encore sans source : principes NPK/étiquette, oligoéléments
+un par un, biostimulants (silicium, mycorhizes, algues, acides humiques/fulviques, thé de compost,
+frass, biochar), KNF/JADAM, CalMag. Chaque URL ouverte et lue avec WebFetch ; les études viennent de
+PubMed (attribution obligatoire : selon PubMed, DOI inclus).
+
+### Guides et articles
+
+- [17 Key Nutrients](https://www.cropnutrition.com/crop-nutrition/key-nutrients/) — Mosaic Crop Nutrition (fabricant d'engrais), anglais, page de référence
+  · Droits : **inspiration seule** (© 2026 The Mosaic Company. All rights reserved.)
+  · Pages : « Comprendre NPK », « Oligoéléments », « Comment la plante absorbe les nutriments », « Macroéléments »
+  · Ce qu'on y prend : classement en 17 nutriments essentiels — 3 macro (N, P, K), 3 secondaires (Ca, Mg, S), 8 oligo (B, Cl, Mn, Fe, Ni, Cu, Zn, Mo), 3 non-fertilisants (H, C, O) ; base de la distinction macro/oligo du guide.
+
+- [Reading A Fertilizer Label](https://hgic.clemson.edu/factsheet/reading-a-fertilizer-label/) — Clemson Cooperative Extension (Home & Garden Information Center), anglais, fiche extension
+  · Droits : **inspiration seule** (© 2026 Clemson University)
+  · Pages : « Lire une étiquette d'engrais », « Comprendre NPK »
+  · Ce qu'on y prend : lecture des 3 chiffres (N, P₂O₅, K₂O = % en poids), différence engrais complet/incomplet, azote à libération rapide vs lente, où trouver les oligoéléments sur l'étiquette.
+
+- [New England Vegetable Management Guide — Growing Media and Nutrition](https://nevegetable.org/vegetable-transplant-production/growing-media-and-nutrition) — Université du Massachusetts/consortium Nouvelle-Angleterre, anglais, guide extension
+  · Droits : **inspiration seule** (© 2026 University of Massachusetts Amherst)
+  · Pages : « Comment la plante absorbe les nutriments », « Quand commencer à fertiliser ? », « Fertiliser en croissance »
+  · Ce qu'on y prend : dosage progressif à l'arrosage (50-100 ppm N pour jeunes semis, jusqu'à 200-300 ppm N en croissance rapide) — logique transposable au calendrier de fertilisation par stade.
+
+- [Introduction — About JADAM](https://en.jadam.kr/com/com-1.html) — JADAM Organic Farming (Corée du Sud), anglais, site officiel
+  · Droits : **inspiration seule** (© JADAM Organic Farming, tous droits réservés ; méthodes non brevetées et librement partagées par la philosophie du site)
+  · Pages : « Préparations maison : KNF, JADAM »
+  · Ce qu'on y prend : principe SESE (Simple, Easy, Scientific, Effective), JLF (JADAM Liquid Fertilizer, sans sucre/mélasse) et JMS (solution de microorganismes à base de pomme de terre) comme deux préparations de référence.
+
+- [Insect Frass as a Fertiliser and Crop Quality Enhancer](https://ecothrive.co.uk/blogs/news/insect-frass-as-a-fertiliser-and-crop-quality-enhancer) — Ecothrive (fabricant), anglais, article de blog
+  · Droits : **inspiration seule** (© 2026 Ecothrive, pas de licence explicite)
+  · Pages : « Frass d'insectes »
+  · Ce qu'on y prend : frass de larves de ténébrion (Tenebrio molitor) riche en N-P-K, chitine qui stimule les défenses naturelles de la plante ; dosage 1-2 % du volume de terreau.
+
+- [Calcium Magnesium Supplement](https://www.terraaquatica.com/specific-fertilisers-nutritional-supplements/calcium-magnesium-supplement/) — Terra Aquatica (fabricant), anglais, fiche produit
+  · Droits : **inspiration seule** (fiche produit © Terra Aquatica)
+  · Pages : « CalMag »
+  · Ce qu'on y prend : dosage 1,5 ml/L (2 ml/L en eau osmosée), usage ciblé coco/eau douce pour prévenir les carences secondaires (nécrose apicale, brûlure des pointes).
+
+### Études (PubMed / PMC)
+
+Selon PubMed, les études suivantes documentent des pratiques citées dans le guide (biostimulants,
+silicium, mycorhizes) sur poivron/piment (*Capsicum annuum*) :
+
+- Yang et al., « Nano-silica improves the emergence of pepper seeds and the growth of seedlings under waterlogging stress by reducing oxidative damage », *BMC Plant Biology* 25, 1511 (2025) — [DOI](https://doi.org/10.1186/s12870-025-07546-y), [PMC12590791](https://pmc.ncbi.nlm.nih.gov/articles/PMC12590791/)
+  · Droits : **réutilisable avec restrictions** — CC BY-NC-ND 4.0 (attribution, usage non commercial, pas de modification)
+  · Pages : « Silicium »
+  · Ce qu'on y prend : nano-silice foliaire (300 mg/L) améliore la germination (+36 %), la croissance racinaire et la chlorophylle (+87 %) du piment sous stress d'engorgement — preuve scientifique de l'intérêt du silicium en culture de piment.
+
+- Bilgili, « The effectiveness of arbuscular mycorrhizal fungal species in the biocontrol of root and crown rot pathogens Fusarium solani and Fusarium mixture in pepper », *PeerJ* 13, e18438 (2025) — [DOI](https://doi.org/10.7717/peerj.18438), [PMC11742253](https://pmc.ncbi.nlm.nih.gov/articles/PMC11742253/)
+  · Droits : **réutilisable** — CC BY 4.0
+  · Pages : « Mycorhizes »
+  · Ce qu'on y prend : les mycorhizes (Funneliformis mosseae, Rhizophagus irregularis, Claroideoglomus etunicatum) réduisent la sévérité des maladies racinaires du piment jusqu'à 58 % et rééquilibrent les niveaux de Cu, Mg, Zn, P après attaque pathogène.
+
+- Berhe, Zergaw, Kebede, « Organic Amendments: Direct Application and Residual Effects on Vegetative and Reproductive Growth of Hot Pepper », *The Scientific World Journal* 2022, 2805004 — [DOI](https://doi.org/10.1155/2022/2805004), [PMC9433303](https://pmc.ncbi.nlm.nih.gov/articles/PMC9433303/)
+  · Droits : **réutilisable** — CC BY 4.0
+  · Pages : « Biochar », « Engrais minéral ou organique ? »
+  · Ce qu'on y prend : sur piment, le vermicompost et le biochar surclassent nettement le compost classique (rendement jusqu'à +98 % vs témoin) — argument pour la hiérarchie organique du guide.
+
+- Ashour et al., « Impact of Commercial Seaweed Liquid Extract (TAM) Biostimulant and Its Bioactive Molecules on Growth and Antioxidant Activities of Hot Pepper (Capsicum frutescens) », *Plants* 10(6), 1045 (2021) — [DOI](https://doi.org/10.3390/plants10061045), [PMC8224274](https://pmc.ncbi.nlm.nih.gov/articles/PMC8224274/)
+  · Droits : **réutilisable** — CC BY 4.0
+  · Pages : « Extrait d'algues »
+  · Ce qu'on y prend : pulvérisation d'extrait d'algues (0,5 %) : +32 % de rendement vs NPK classique, hausse de la vitamine C et des antioxydants du piment.
+
+- Mohamed et al., « Impacts of Effective Microorganisms, Compost Tea, Fulvic Acid, Yeast Extract, and Foliar Spray with Seaweed Extract on Sweet Pepper Plants under Greenhouse Conditions », *Plants* 10(9), 1927 (2021) — [DOI](https://doi.org/10.3390/plants10091927), [PMC8466301](https://pmc.ncbi.nlm.nih.gov/articles/PMC8466301/)
+  · Droits : **réutilisable** — CC BY 4.0
+  · Pages : « Acides humiques et fulviques », « Stimulateurs racinaires », « Thé de compost », « Extrait d'algues »
+  · Ce qu'on y prend : comparatif direct sur poivron doux de plusieurs biostimulants (micro-organismes efficaces, thé de compost, acide fulvique, extrait de levure, algues) — l'acide fulvique + algues donne le meilleur rendement/qualité de fruit, le thé de compost + algues donne les plus gros fruits.
+
+### Images
+
+- [Category:Nitrogen deficiency](https://commons.wikimedia.org/wiki/Category:Nitrogen_deficiency) — Wikimedia Commons
+  · **Licence : variable par fichier** (CC BY-SA ou CC0 selon la page de chaque image, à vérifier fichier par fichier avant usage) · réutilisable avec attribution dans la plupart des cas
+  · Pages : « Azote », « Manque d'engrais : la plante pâlit »
+  · Usage : photos de carence en azote sur chou et haricot (jaunissement des vieilles feuilles).
+
+- [Category:Chlorosis](https://commons.wikimedia.org/wiki/Category:Chlorosis) — Wikimedia Commons, 53 fichiers
+  · **Licence : variable par fichier** · réutilisable avec attribution dans la plupart des cas
+  · Pages : « Fer », « Manganèse », « Manque d'engrais : la plante pâlit »
+  · Usage : photos de chlorose inter-nervures (agrumes, ficus) illustrant les carences en fer/manganèse.
+
+- [Photos - Plants](https://www.ars.usda.gov/oc/images/photos/photos-plants/) — USDA Agricultural Research Service
+  · **Licence : domaine public** (« copyright-free, public domain, images unless otherwise indicated » — attribution demandée en courtoisie : « Photo by …, USDA Agricultural Research Service »)
+  · Pages : toutes les pages carences/toxicités du domaine
+  · Usage : réservoir de photos de plantes domaine public, sans restriction de réutilisation contrairement aux fabricants (Yara, Grow Weed Easy) cités en inspiration seule.
+
+Wikipédia (texte et schémas, CC BY-SA 4.0, réutilisable avec attribution) — une page par élément
+encore sans source scientifique :
+
+- [Iron deficiency (plant disorder)](https://en.wikipedia.org/wiki/Iron_deficiency_(plant_disorder)) · Page : « Fer » · chlorose inter-nervures des jeunes feuilles, immobilité du fer dans la plante.
+- [Manganese deficiency (plant)](https://en.wikipedia.org/wiki/Manganese_deficiency_(plant)) · Page : « Manganèse » · effet « damier » (nervures fines restant vertes), confusion fréquente avec la carence en fer.
+- [Zinc deficiency (plant disorder)](https://en.wikipedia.org/wiki/Zinc_deficiency_(plant_disorder)) · Page : « Zinc » · chlorose inter-nervures, feuilles en rosette, entre-nœuds raccourcis.
+- [Boron deficiency (plant disorder)](https://en.wikipedia.org/wiki/Boron_deficiency_(plant_disorder)) · Pages : « Bore », « Toxicité au bore » · nécrose du bourgeon terminal, élément non remobilisable une fois fixé dans les tissus.

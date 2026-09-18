@@ -31,3 +31,18 @@
   · Droits : **inspiration seule** (© Garden Betty)
   · Pages : « Éviter les plantules qui filent »
   · Ce qu'on y prend : la cause n°1 (manque de lumière) et les causes secondaires (chaleur excessive > 24-27 °C, arrosage irrégulier, promiscuité) ; les remèdes (lampe à 15-30 cm au-dessus, 14-16 h/jour, température diurne 18-21 °C, arrosage par le bas, espacement, ventilateur).
+
+- [Moving Starter Plants to the Garden](https://www.uvm.edu/extension/news/moving-starter-plants-garden) — University of Vermont Extension, anglais, article
+  · Droits : **inspiration seule** (article d'extension universitaire, pas de licence ouverte affichée)
+  · Pages : « Passer de l'intérieur à l'extérieur », « Acclimater au soleil », « Acclimater au vent »
+  · Ce qu'on y prend : endurcissement commencé deux semaines avant la dernière gelée moyenne, sortie en journée si > 10 °C (50 °F), palier progressif d'1-2 h le premier jour puis augmentation quotidienne, mise en garde sur le soleil direct « bien plus fort qu'une lampe de culture » et sur le vent qui casse les tiges fragiles.
+
+- [Growing Peppers: How to Sow, Transplant & Harvest](https://www.johnnyseeds.com/growers-library/vegetables/peppers/peppers-key-growing-information.html) — Johnny's Selected Seeds, anglais, fiche technique (grainetier professionnel), déjà citée dans `01-bases/sources.md`
+  · Droits : **inspiration seule** (pas de licence ouverte affichée)
+  · Pages : « Passer de l'intérieur à l'extérieur »
+  · Ce qu'on y prend : repiquage en godet 2"/4" aux premières vraies feuilles, sortie définitive seulement après la dernière gelée quand le sol est réchauffé.
+
+- [Difference Between Day and Night Temperatures Affects Stem Elongation in Tomato (Solanum lycopersicum) Seedlings via Regulation of Gibberellin and Auxin Synthesis](https://pmc.ncbi.nlm.nih.gov/articles/PMC7752778/) — étude, anglais, accès libre
+  · Droits : **réutilisable avec attribution** (Creative Commons Attribution License, CC BY)
+  · Pages : « Éviter les plantules qui filent »
+  · Ce qu'on y prend : sur une solanacée proche du piment (tomate), un DIF négatif (nuit plus chaude que le jour) freine l'élongation de la tige en réduisant la synthèse de gibbérelline et d'auxine — explique scientifiquement pourquoi une pièce trop chaude la nuit favorise l'étirement.
