@@ -367,3 +367,79 @@ Ce que l'Amérique du Nord ajoute :
 - **Hors périmètre** (ni saison courte ni hiver) : Houston, La Nouvelle-Orléans, Miami, Dallas,
   Phoenix, Las Vegas ; le Sud-Est subtropical (Atlanta, Charlotte, Raleigh, Nashville, Oklahoma City)
   est E1 × H1 et rejoint la zone 2, dont le nom s'élargit à « subtropical humide ».
+
+## Complément européen (2026-09-19)
+
+49 villes ajoutées pour couvrir le Portugal, l'Espagne intérieure et du sud, l'Italie, les îles
+britanniques du nord, l'Allemagne, les Alpes, la Baltique, les Balkans occidentaux, la Norvège
+atlantique et le nord de la Scandinavie ; même méthode (douze moyennes mensuelles Wikipédia, normales
+1991-2020, station indiquée).
+
+| Ville | Pays | GDD10 | mois Tn ≥ 12 | Tn juil. | Tx juil. | Tn mois froid | Cases | Modificateurs | Zone | Remarque |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Trondheim | NO | 348 | 0 | 11.6 | 19.9 | -4.1 | E4 × H1 | — | 9 Subarctique et subpolaire |  |
+| Luleå | SE | 434 | 1 | 12.4 | 20.5 | -13.4 | E4 × H2 | — | 9 Subarctique et subpolaire |  |
+| Oulu | FI | 461 | 1 | 12.4 | 21.1 | -12.1 | E4 × H2 | — | 9 Subarctique et subpolaire |  |
+| Bergen | NO | 549 | 2 | 12.4 | 19.6 | 0.1 | E4 × H1 | — | 9 Subarctique et subpolaire | E4 : subpolaire océanique |
+| Édimbourg | UK | 573 | 0 | 11.6 | 19.3 | 1.6 | E4 × H1 | — | 9 Subarctique et subpolaire | E4 : subpolaire océanique, comme Inverness |
+| Cork | IE | 579 | 0 | 11.7 | 18.6 | 3.2 | E4 × H1 | — | 9 Subarctique et subpolaire | E4 malgré 51° N et hiver doux |
+| Belfast | UK | 622 | 0 | 11.6 | 19.7 | 2.1 | E4 × H1 | — | 9 Subarctique et subpolaire | E4 |
+| Tallinn | EE | 638 | 2 | 13.1 | 22.2 | -6.2 | E3 × H2 | nuits fraîches | 8 Nordique et continental frais | E3 par les nuits (13,1) avec 638 |
+| Manchester | UK | 748 | 2 | 12.5 | 20.6 | 1.7 | E3 × H1 | nuits fraîches | 5 Océanique frais | E3 limite (748) |
+| Gdańsk | PL | 776 | 2 | 14.2 | 22.6 | -3.3 | E3 × H1 | nuits fraîches | 8 Nordique et continental frais |  |
+| Vilnius | LT | 856 | 2 | 13.6 | 23.8 | -6 | E3 × H2 | nuits fraîches | 8 Nordique et continental frais |  |
+| Malmö | SE | 867 | 2 | 13.7 | 22.7 | -1 | E3 × H1 | nuits fraîches | 8 Nordique et continental frais | E3 × H1 |
+| Hambourg | DE | 910 | 2 | 13.3 | 23.2 | -0.5 | E3 × H1 | nuits fraîches | 5 Océanique frais |  |
+| Riga | LV | 942 | 3 | 14.9 | 23.8 | -4.6 | E3 × H1 | nuits fraîches | 8 Nordique et continental frais |  |
+| Luxembourg | LU | 969 | 2 | 13.8 | 23.9 | -1 | E3 × H1 | nuits fraîches | 8 Nordique et continental frais | E3 × H1 continental frais |
+| Zurich | CH | 1002 | 3 | 14.4 | 24.3 | -1.4 | E3 × H1 | nuits fraîches | 6 Moyenne montagne | plateau suisse 556 m, E3 |
+| Cracovie | PL | 1033 | 3 | 13.8 | 25.3 | -4.7 | E3 × H1 | nuits fraîches | 8 Nordique et continental frais | E3 × H1 limite |
+| Dresde | DE | 1055 | 3 | 14.3 | 24.5 | -2 | E3 × H1 | nuits fraîches | 8 Nordique et continental frais | E3 × H1 continental frais |
+| Cologne | DE | 1063 | 2 | 13.3 | 24.9 | 0 | E3 × H1 | nuits fraîches | 5 Océanique frais | E3 malgré un hiver doux |
+| Lille | FR | 1115 | 3 | 14.2 | 23.7 | 1.7 | E3 × H1 | nuits fraîches | 5 Océanique frais |  |
+| Stuttgart | DE | 1198 | 3 | 15 | 25.2 | -0.6 | E3 × H1 | — | 8 Nordique et continental frais | E3 limite (1 198) |
+| Genève | CH | 1256 | 3 | 14.6 | 26.7 | -1.1 | E2 × H1 | nuits fraîches | 4 Tempéré de plaine | E2 limite (1 256) |
+| Dijon | FR | 1324 | 3 | 14.9 | 26.7 | -0.2 | E2 × H1 | nuits fraîches | 4 Tempéré de plaine |  |
+| Nantes | FR | 1348 | 3 | 14.3 | 25.1 | 3 | E2 × H1 | nuits fraîches | 3 Océanique à été doux |  |
+| Graz | AT | 1415 | 3 | 15.1 | 25.9 | -2.8 | E2 × H1 | — | 4 Tempéré de plaine |  |
+| Sofia | BG | 1443 | 3 | 15.3 | 27.8 | -3.9 | E2 × H1 | — | 4 Tempéré de plaine | 550 m |
+| Ljubljana | SI | 1480 | 3 | 16 | 27.9 | -1.7 | E2 × H1 | — | 4 Tempéré de plaine |  |
+| Bratislava | SK | 1485 | 3 | 16.2 | 28 | -2.8 | E2 × H1 | — | 4 Tempéré de plaine |  |
+| Zagreb | HR | 1589 | 3 | 16.2 | 28.1 | -2 | E2 × H1 | — | 4 Tempéré de plaine |  |
+| Valladolid | ES | 1642 | 3 | 14.4 | 30.9 | 0.7 | E2 × H1 | nuits fraîches | 4 Tempéré de plaine | variante sèche, nuits 14 °C, altitude 735 m |
+| Porto | PT | 1686 | 6 | 15.5 | 24.3 | 6.4 | E2 × H0 | — | 3 Océanique à été doux | E2 × H0 : océanique à été doux sans gel, six mois de nuits ≥ 12 |
+| Bilbao | ES | 1696 | 4 | 15.8 | 25.4 | 5.1 | E2 × H0 | — | 3 Océanique à été doux | E2 × H0 |
+| Turin | IT | 1794 | 4 | 17.4 | 29 | -1.5 | E2 × H1 | — | 4 Tempéré de plaine | plaine du Pô ouest, E2 haut |
+| Toulouse | FR | 1819 | 4 | 17 | 28.2 | 2.9 | E2 × H1 | — | 4 Tempéré de plaine | E2 haut (1 819), presque E1 |
+| Bolzano | IT | 1876 | 5 | 17.1 | 29.8 | -2.7 | E2 × H1 | — | 4 Tempéré de plaine | vallée alpine chaude, E2 haut |
+| Grenoble | FR | 1882 | 4 | 16.8 | 30.5 | -0.1 | E2 × H1 | — | 4 Tempéré de plaine | E2 haut, cuvette chaude |
+| Venise | IT | 1951 | 5 | 19.2 | 28.5 | 0.1 | E1 × H1 | — | 2 Subtropical humide et méditerranéen intérieur | E1 par les nuits (19,2) avec 1 951 |
+| Ajaccio | FR | 2037 | 5 | 17.7 | 28.6 | 4.3 | E1 × H1 | — | 2 Subtropical humide et méditerranéen intérieur | E1 × H1 limite (4,3) |
+| Florence | IT | 2226 | 4 | 18.4 | 32.3 | 2.1 | E1 × H1 | — | 2 Subtropical humide et méditerranéen intérieur |  |
+| Bari | IT | 2285 | 6 | 20 | 30.6 | 4.1 | E1 × H1 | — | 1 Méditerranéen littoral | H1 limite |
+| Lisbonne | PT | 2289 | 7 | 18.2 | 28.2 | 8.6 | E1 × H0 | — | 1 Méditerranéen littoral | Csb : E1 × H0 à nuits 18 °C |
+| Saragosse | ES | 2309 | 5 | 18.6 | 32.8 | 2.9 | E1 × H1 | — | 2 Subtropical humide et méditerranéen intérieur | sec, vent |
+| Naples | IT | 2425 | 6 | 20.9 | 30.4 | 4.7 | E1 × H1 | — | 1 Méditerranéen littoral | H1 limite (4,7) : gel rare |
+| Cagliari | IT | 2446 | 6 | 19.9 | 31.7 | 5.1 | E1 × H0 | — | 1 Méditerranéen littoral | H1 limite |
+| Thessalonique | GR | 2575 | 6 | 21.8 | 32.3 | 3.4 | E1 × H1 | nuits chaudes | 2 Subtropical humide et méditerranéen intérieur |  |
+| Palma | ES | 2608 | 8 | 22.4 | 29.7 | 8.4 | E1 × H0 | nuits chaudes | 1 Méditerranéen littoral |  |
+| La Valette | MT | 2810 | 8 | 22.1 | 31.7 | 9.5 | E1 × H0 | nuits chaudes | hors périmètre | hors périmètre |
+| Séville | ES | 2993 | 6 | 20.7 | 36.3 | 6 | E1 × H0 | — | 1 Méditerranéen littoral | très chaud, hors saison courte |
+| Nicosie | CY | 3263 | 6 | 22.6 | 37.5 | 5.7 | E1 × H0 | nuits chaudes | hors périmètre | hors périmètre |
+
+Ce que le complément européen montre :
+
+- **Les îles britanniques du nord et la Norvège atlantique sont E4** : Édimbourg 573, Cork 579,
+  Belfast 622, Bergen 549 (nuits 11,6-12,4 °C) — hiver doux mais été insuffisant, le même cas
+  qu'Inverness et Reykjavik : piment en serre seulement. Manchester (748) est à la limite E3.
+- **Règle E3/E4 précisée** : E4 = GDD10 < 700 **et** nuits de juillet < 13 °C ; Tallinn (638 mais
+  13,1 °C) et Helsinki (693, 14,5 °C) restent E3.
+- **Le « continental frais à hiver modéré »** (E3 × H1 sans humidité océanique) existe en Europe
+  centrale : Dresde, Stuttgart, Cracovie, Luxembourg, Malmö, Gdańsk — la zone 8 « nordique et
+  continental frais » les accueille, l'hiver H1 ou H2 changeant seulement la façon de rentrer.
+- **La façade atlantique ibérique** donne E2 × H0 (Porto 1 686 avec six mois de nuits ≥ 12, Bilbao
+  1 696) : océanique à été doux **sans gel**, hivernage dehors possible sous protection.
+- **La plaine du Pô n'est pas homogène** : Turin 1 794 (E2, zone 4), Venise 1 951 mais nuits à 19,2
+  (E1, zone 2), Bologne 2 134 (E1). Bolzano (vallée alpine) atteint 1 876.
+- **Toulouse (1 819), Grenoble (1 882), Bolzano (1 876)** forment le haut de E2 en Europe de
+  l'Ouest, juste sous le seuil E1 : tardives possibles les bonnes années.
