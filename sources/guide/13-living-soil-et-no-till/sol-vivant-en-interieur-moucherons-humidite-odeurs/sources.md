@@ -18,3 +18,14 @@ fiche UC IPM les confirme et ajoute deux précisions utiles : le Bti comme optio
 pièges et le séchage ne suffisent pas, et le rappel que plusieurs générations qui se chevauchent
 rendent un traitement isolé peu efficace — il faut répéter l'action (séchage régulier, ou applications
 de Bti espacées de 5 jours) plutôt qu'un geste ponctuel.
+
+## Ajouts — recherche ciblée lot 5, no-till et super soil en grand conteneur (2026-09-19)
+
+Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.md` du domaine, section « lot 5 ». Ici : ce qui sert à cette page.
+
+- [Grassroots Fabric Pots vs Plastic Pots for Living Soil](https://happyhydro.com/blogs/gardening/grassroots-fabric-pots-vs-plastic-pots-living-soil) — Happy Hydro (revendeur), 2026 · inspiration seule
+  · Ce qu'on y prend ici : un pot tissu doublé évapore moins : « moins d'eau consommée, moins d'humidité en intérieur ».
+
+- [BuildASoil No-Till Living Soil Bundle](https://buildasoil.com/products/buildasoil-no-till-living-soil-bundle) — BuildASoil, fiche produit · inspiration seule
+  · Ce qu'on y prend ici : le kit no-till standard inclut un Bti (Aquabac) contre les sciarides : le problème est attendu, pas exceptionnel.
+

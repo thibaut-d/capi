@@ -23,3 +23,14 @@ disparaissent pas, ils changent de forme ») est cohérent avec ces deux études
 apporter : ne pas laisser penser que la vitesse de libération est uniforme d'une matière à l'autre —
 elle va de quelques semaines (guano, farine de plumes, compost jeune) à plusieurs mois (vermicompost,
 compost mûr), ce qui justifie d'autant plus le principe d'anticipation déjà présent dans le plan.
+
+## Ajouts — recherche ciblée lot 5, no-till et super soil en grand conteneur (2026-09-19)
+
+Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.md` du domaine, section « lot 5 ». Ici : ce qui sert à cette page.
+
+- [Growing Peppers With NO Fertilizer (A 2026 Challenge)](https://peppergeek.com/growing-peppers-with-no-fertilizer/) — Pepper Geek, 2026 · inspiration seule
+  · Ce qu'on y prend ici : le contre-exemple utile : nourrir la plante avec des extraits maison sans construire le sol donne des plants viables mais clairsemés.
+
+- [Converting to No-Till by the Experts](https://www.cannabisfabricpots.com/blog/converting-to-no-till-by-the-experts/) — Cannabis Fabric Pots, 2018 · inspiration seule
+  · Ce qu'on y prend ici : « nourrir le sol, le sol nourrit la plante » : eau seule la plupart des jours, un apport par semaine dehors.
+

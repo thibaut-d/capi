@@ -11,3 +11,17 @@ Recherche ciblée lot 1 (2026-09-18).
 - [How to Make Living Soil at Home](https://ecothrive.co.uk/blogs/news/how-to-make-living-soil-at-home) — Ecothrive (UK), anglais, article (16/03/2023)
   · Droits : **inspiration seule** (© 2026 Ecothrive)
   · Ce qu'on y prend : un calendrier de démarrage chiffré — mélanger, laisser chauffer 3–4 jours, remélanger, encore 3–4 jours, puis une semaine de refroidissement sous 20 °C avant plantation (donc 10–15 jours du mélange à la plantation, pas juste « quelques jours »).
+
+## Ajouts — recherche ciblée lot 5, no-till et super soil en grand conteneur (2026-09-19)
+
+Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.md` du domaine, section « lot 5 ». Ici : ce qui sert à cette page.
+
+- [Make Your Own Soil From Scratch with 3 Proven Recipes](https://buildasoil.com/blogs/news/17627464-build-a-soil-from-scratch-in-2-simple-steps) — BuildASoil, 2020 · inspiration seule
+  · Ce qu'on y prend ici : pas de cuisson nécessaire avec ces ingrédients, une semaine de repos ; mouiller la tourbe progressivement, yucca.
+
+- [Mixing Your Own Soil Using the KIS Nutrient Pack](https://www.kisorganics.com/blogs/news/98112897-mixing-your-own-soil-using-the-kis-nutrient-pack) — KiS Organics, 2020 · inspiration seule
+  · Ce qu'on y prend ici : 7-14 jours de cuisson en tas, 30 jours et plus en conteneur ; prêt quand le sol reste 48 h sans chauffer ; test de la poignée (une ou deux gouttes).
+
+- [Organic Soil: A Closer Look at No-Dig Gardening](https://gardenculturemagazine.com/living-organic-soil-3/) — Garden Culture Magazine, 2023 · inspiration seule
+  · Ce qu'on y prend ici : 7-10 jours d'échauffement après remélange avec compost frais, avant de replanter.
+

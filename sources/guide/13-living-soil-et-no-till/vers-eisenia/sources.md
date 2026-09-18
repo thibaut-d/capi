@@ -27,3 +27,14 @@
 - [File:Eisenia foetida R.H. (3).JPG](https://commons.wikimedia.org/wiki/File:Eisenia_foetida_R.H._(3).JPG) — photo Rob Hille, 19/02/2014
   · **Licence : CC BY-SA 3.0** (réutilisable avec attribution)
   · Usage : gros plan d'un individu *Eisenia foetida* (= *fetida*), utile pour une fiche espèce d'identification.
+
+## Ajouts — recherche ciblée lot 5, no-till et super soil en grand conteneur (2026-09-19)
+
+Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.md` du domaine, section « lot 5 ». Ici : ce qui sert à cette page.
+
+- [Organic Soil: A Closer Look at No-Dig Gardening](https://gardenculturemagazine.com/living-organic-soil-3/) — Garden Culture Magazine, 2023 · inspiration seule
+  · Ce qu'on y prend ici : vers introduits dans les pots comme « équipe de composteurs et d'aérateurs 24 h/24 », ce qui permet de réutiliser le même sol.
+
+- [Converting to No-Till by the Experts](https://www.cannabisfabricpots.com/blog/converting-to-no-till-by-the-experts/) — Cannabis Fabric Pots, 2018 · inspiration seule
+  · Ce qu'on y prend ici : vers rouges ajoutés lors de la conversion d'un pot pour réduire les futurs besoins d'amendement.
+

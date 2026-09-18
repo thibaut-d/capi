@@ -48,3 +48,26 @@
 ## Images
 - [File:Raised bed.jpg](https://commons.wikimedia.org/wiki/File:Raised_bed.jpg) — photo Srl · **Licence : CC BY-SA** (réutilisable avec attribution)
   · Usage : illustration d'un bac construit et planté.
+
+## Ajouts — recherche ciblée lot 5, no-till et super soil en grand conteneur (2026-09-19)
+
+Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.md` du domaine, section « lot 5 ». Ici : ce qui sert à cette page.
+
+- [Make Your Own Soil From Scratch with 3 Proven Recipes](https://buildasoil.com/blogs/news/17627464-build-a-soil-from-scratch-in-2-simple-steps) — BuildASoil, 2020 · inspiration seule
+  · Ce qu'on y prend ici : les trois recettes 2020 : Coots 1:1:1 avec ½ tasse karanja, ¼ kelp, ½ crustacés, ½ gypse, 1 basalte, 1 coquille d'huître par pied cube ; version légère 5:2:1 tourbe/aération/compost pour les grands volumes ; version « analysée » ; compost local à 5-15 % ; une semaine de repos, pas de cuisson.
+
+- [Living Soil Recipe and Ingredients](https://buildasoil.com/blogs/news/living-soil-ingredients-and-recipe) — BuildASoil, 2017 · inspiration seule
+  · Ce qu'on y prend ici : la version 2017 (neem au lieu de karanja, 2 tasses de basalte, 5 % de biochar) : la recette bouge, donner des fourchettes.
+
+- [Mixing Your Own Soil Using the KIS Nutrient Pack](https://www.kisorganics.com/blogs/news/98112897-mixing-your-own-soil-using-the-kis-nutrient-pack) — KiS Organics, 2020 · inspiration seule
+  · Ce qu'on y prend ici : lot de 114 L = 50 % tourbe / 33 % aération / 17 % compost + 1 pack ; 7-14 jours de cuisson en tas, 30 jours en conteneur, prêt quand le sol reste 48 h sans chauffer.
+
+- [Living Soil Components](https://ecothrive.co.uk/blogs/living-soil-academy/living-soil-school-living-soil-components) — Ecothrive Living Soil School, 31/03/2026 · inspiration seule
+  · Ce qu'on y prend ici : trois fonctions (rétention : coco ou tourbe ; biologie : lombricompost ; structure : ponce, perlite, biochar) et les minéraux courants, sans pourcentages.
+
+- [Subcool's Super Soil Step-by-Step](https://hightimes.com/news/subcools-super-soil-step-by-step/) — High Times, 2009 · inspiration seule
+  · Ce qu'on y prend ici : la recette super soil d'origine (2009) : concentré au fond du pot sur ⅓-½, 30 jours de cuisson, interdit aux semis — l'ancêtre à expliquer puis à dépasser.
+
+- [Why TLO? Dissecting the Rev Mix Line by Line](https://buildasoil.com/blogs/news/9885098-why-tlo-dissecting-the-rev-mix-line-by-line) — BuildASoil, 2013 · inspiration seule
+  · Ce qu'on y prend ici : le mix TLO du Rev et sa critique : dolomie (excès de Mg), sous-produits d'abattoir, trop d'ingrédients.
+

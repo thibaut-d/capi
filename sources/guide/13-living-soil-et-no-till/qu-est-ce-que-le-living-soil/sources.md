@@ -14,3 +14,17 @@
 - [Living Soil für Starkzehrer – Tomaten, Chilis & Co.](https://www.couple-of-plants.de/post/living-soil-f%C3%BCr-starkzehrer) — Couple of Plants (DE), allemand, article (Kim Immanuel Krämer)
   · Droits : **inspiration seule** (aucune licence affichée)
   · Ce qu'on y prend : la formule « on nourrit les organismes du sol, qui nourrissent précisément la plante » appliquée explicitement aux plantes gourmandes (tomates, chilis) — reformulation directe du message clé de la page.
+
+## Ajouts — recherche ciblée lot 5, no-till et super soil en grand conteneur (2026-09-19)
+
+Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.md` du domaine, section « lot 5 ». Ici : ce qui sert à cette page.
+
+- [The 5 Things You Actually Need to Grow Top Shelf](https://buildasoil.com/pages/the-5-things-you-actually-need-to-grow-top-shelf) — BuildASoil · inspiration seule
+  · Ce qu'on y prend ici : « un écosystème complet dans un sac : minéraux, matière organique, des milliards de microbes ».
+
+- [Living Soil Components](https://ecothrive.co.uk/blogs/living-soil-academy/living-soil-school-living-soil-components) — Ecothrive Living Soil School, 31/03/2026 · inspiration seule
+  · Ce qu'on y prend ici : trois fonctions (rétention, biologie, structure) plutôt qu'une recette.
+
+- [6 principes pour maintenir le sol de vos pots de fleurs vivant](https://lepotagerminimaliste.fr/6-principes-maintenir-sol-pots-fleurs-vivant/) — Le Potager Minimaliste · inspiration seule
+  · Ce qu'on y prend ici : la même idée en français pour un pot de fleurs : « un sol nu est un sol qui se dégrade ».
+

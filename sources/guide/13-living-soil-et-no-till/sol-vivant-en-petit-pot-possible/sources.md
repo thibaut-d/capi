@@ -11,3 +11,26 @@ Recherche ciblée lot 1 (2026-09-18).
 - [How to Re-Amend Your Soil](https://www.kisorganics.com/blogs/news/how-to-re-amend-your-soil) — KIS Organics (US), anglais, article (02/07/2018)
   · Droits : **inspiration seule** (© 2026 KiS Organics)
   · Ce qu'on y prend : en conteneur 5–15 gallons, l'auteur recommande d'appliquer les amendements en plusieurs fois (une partie au démarrage, le reste en top-dress pendant la floraison) plutôt qu'en une seule dose — condition de réussite concrète pour un petit volume qui tamponne moins.
+
+## Ajouts — recherche ciblée lot 5, no-till et super soil en grand conteneur (2026-09-19)
+
+Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.md` du domaine, section « lot 5 ». Ici : ce qui sert à cette page.
+
+- [Living Soil Pot Size Guide](https://ecothrive.co.uk/blogs/living-soil-academy/pots-and-beds-choosing-the-right-size) — Ecothrive Living Soil School, 30/03/2026 · inspiration seule
+  · Ce qu'on y prend ici : en petit pot le sol sèche vite et « l'activité biologique ralentit ou s'arrête — même une courte période sèche a un effet durable » ; prévoir top-dressing + un peu de liquide.
+
+- [Watering in Living Soil: Getting It Right](https://ecothrive.co.uk/blogs/living-soil-academy/watering-in-living-soil-getting-it-right) — Ecothrive Living Soil School, 29/03/2026 · inspiration seule
+  · Ce qu'on y prend ici : en petit pot, jusqu'à 20 % du volume par arrosage pour réhumecter (contre 5-10 % à partir de 40 L).
+
+- [Earthbox Setup Guide](https://buildasoil.com/pages/earthbox-setup-guide) — BuildASoil · inspiration seule
+  · Ce qu'on y prend ici : à 38 L, BuildASoil remélange tout un cycle sur deux : le petit volume se gère par remélange, pas en no-till strict.
+
+- [NeSmith, Bridges & Barbour 1992 — Bell pepper responses to root restriction](https://doi.org/10.1080/01904169209364507) — *J. Plant Nutrition* 15(12) · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : le petit pot ne coûte rien pendant les 23 premiers jours ; ensuite la croissance suit le volume.
+
+- [Zakaria et al. 2020 — Effect of root restriction on … chilli (*Capsicum annuum*) in soilless culture](https://doi.org/10.1155/2020/2706937) — *BioMed Res. Int.* · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : diviser le volume par quatre coûte ≈ un quart de la récolte (−23 %) chez le piment : possible, pas gratuit.
+
+- [Wen et al. 2025 — Revisiting plant responses to root volume restriction (sweet pepper)](https://doi.org/10.1111/ppl.70716) — *Physiologia Plantarum* 178(1) · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : 0,3 L contre 4,8 L : −35 % de biomasse chez le poivron, par perte de surface foliaire.
+

@@ -20,3 +20,14 @@ Revue du 2026-09-18 (lot 2, amendements de la nature).
 
 Voir les photos de purin d'ortie (Wikimedia Commons, CC BY 3.0) listées au niveau du domaine
 ([sources.md](../sources.md)).
+
+## Ajouts — recherche ciblée lot 5, no-till et super soil en grand conteneur (2026-09-19)
+
+Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.md` du domaine, section « lot 5 ». Ici : ce qui sert à cette page.
+
+- [Growing Peppers With NO Fertilizer (A 2026 Challenge)](https://peppergeek.com/growing-peppers-with-no-fertilizer/) — Pepper Geek, 2026 · inspiration seule
+  · Ce qu'on y prend ici : un essai piment sans rien acheter : hydrolysat de poisson maison, coquilles d'œuf au vinaigre, algues, peaux de banane, eau de pluie.
+
+- [6 principes pour maintenir le sol de vos pots de fleurs vivant](https://lepotagerminimaliste.fr/6-principes-maintenir-sol-pots-fleurs-vivant/) — Le Potager Minimaliste · inspiration seule
+  · Ce qu'on y prend ici : apports continus gratuits en pot : épluchures sous le paillis, compostage de surface, purins.
+

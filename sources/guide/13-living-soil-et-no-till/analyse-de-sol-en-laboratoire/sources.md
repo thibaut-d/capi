@@ -26,3 +26,14 @@ organique) : c'est cohérent avec l'offre réelle des laboratoires spécialisés
 à ceci près qu'un living soil en pot bénéficie surtout de l'analyse par **pâte saturée** en plus du
 Mehlich III standard — à ajouter comme nuance experte plutôt que de ne citer que l'analyse « classique »
 de jardin.
+
+## Ajouts — recherche ciblée lot 5, no-till et super soil en grand conteneur (2026-09-19)
+
+Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.md` du domaine, section « lot 5 ». Ici : ce qui sert à cette page.
+
+- [Make Your Own Soil From Scratch with 3 Proven Recipes](https://buildasoil.com/blogs/news/17627464-build-a-soil-from-scratch-in-2-simple-steps) — BuildASoil, 2020 · inspiration seule
+  · Ce qu'on y prend ici : la « recette 3 » : mélanger quatre ratios tourbe/compost/aération et les faire analyser (150 $ l'échantillon, Logan Labs) avant de choisir.
+
+- [Local Compost: How to Interpret a Compost Analysis](https://buildasoil.com/blogs/news/13187465-local-compost-learn-how-to-interpret-a-compost-analysis-in-this-blog-post) — BuildASoil d'après Penn State, 2014 · inspiration seule
+  · Ce qu'on y prend ici : analyser aussi le compost, et le sol après quelques cycles parce que P et K s'accumulent.
+

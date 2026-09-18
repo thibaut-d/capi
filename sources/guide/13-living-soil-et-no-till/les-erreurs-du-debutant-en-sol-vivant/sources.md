@@ -11,3 +11,20 @@ Recherche ciblée lot 1 (2026-09-18).
 - [Is "No Till" Really the Best Way to Grow Plants?](https://www.kisorganics.com/blogs/news/is-no-till-really-the-best-way-to-grow-plants) — KIS Organics (US), anglais, article (03/04/2017)
   · Droits : **inspiration seule** (© 2026 KiS Organics)
   · Ce qu'on y prend : erreur inverse moins citée ailleurs — appliquer le no-till en dogme sans jamais ajuster, alors qu'un léger travail de surface peut parfois mieux marcher, notamment en petit conteneur/intérieur.
+
+## Ajouts — recherche ciblée lot 5, no-till et super soil en grand conteneur (2026-09-19)
+
+Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.md` du domaine, section « lot 5 ». Ici : ce qui sert à cette page.
+
+- [How To Water Living Soil — Over Water vs. Under Water](https://buildasoil.com/blogs/news/how-to-water-living-soil-over-water-vs-under-water) — BuildASoil, 2020 · inspiration seule
+  · Ce qu'on y prend ici : « l'arrosage est le défi n° 1 des nouveaux no-till » : arroser à heure fixe, viser 3-7 sur 10.
+
+- [Organic Soil: A Closer Look at No-Dig Gardening](https://gardenculturemagazine.com/living-organic-soil-3/) — Garden Culture Magazine, 2023 · inspiration seule
+  · Ce qu'on y prend ici : noyer un grand bac avec une petite plante, l'erreur classique du démarrage.
+
+- [Converting to No-Till by the Experts](https://www.cannabisfabricpots.com/blog/converting-to-no-till-by-the-experts/) — Cannabis Fabric Pots, 2018 · inspiration seule
+  · Ce qu'on y prend ici : sur-arroser, surdoser les amendements, acheter des bouteilles inutiles, sur-mesurer pH/EC.
+
+- [Charles Dowding — No Dig FAQs](https://charlesdowding.co.uk/blogs/no-dig-resources/faqs) — Charles Dowding · inspiration seule
+  · Ce qu'on y prend ici : compost livré encore chaud, compost immature qui sèche tous les jours, tamiser, fourcher.
+

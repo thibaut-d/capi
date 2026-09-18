@@ -51,3 +51,14 @@
 - [File:Compost with earthworms (8261570159).jpg](https://commons.wikimedia.org/wiki/File:Compost_with_earthworms_(8261570159).jpg) — photo Wolfgang Berger
   · **Licence : CC BY 2.0** (réutilisable avec attribution)
   · Usage : illustration d'un compost mûr avec vers.
+
+## Ajouts — recherche ciblée lot 5, no-till et super soil en grand conteneur (2026-09-19)
+
+Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.md` du domaine, section « lot 5 ». Ici : ce qui sert à cette page.
+
+- [Local Compost: How to Interpret a Compost Analysis](https://buildasoil.com/blogs/news/13187465-local-compost-learn-how-to-interpret-a-compost-analysis-in-this-blog-post) — BuildASoil d'après Penn State, 2014 · inspiration seule
+  · Ce qu'on y prend ici : grille de lecture d'une analyse de compost (pH, sels, matière sèche, MO, C:N, formes d'azote).
+
+- [Charles Dowding — No Dig FAQs](https://charlesdowding.co.uk/blogs/no-dig-resources/faqs) — Charles Dowding · inspiration seule
+  · Ce qu'on y prend ici : compost mûr : on sème et plante dedans ; livré chaud (50-60 °C) ou immature, il fait plus de mal que de bien.
+

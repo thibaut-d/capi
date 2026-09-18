@@ -24,3 +24,14 @@ sur plots, protection contre la chaleur réverbérée) reste une recommandation 
 contredite, mais pas encore appuyée par une étude ouverte et lue. À reprendre dans une prochaine revue
 avec un accès direct aux PDF (ou un lecteur PDF plus robuste) plutôt que de forcer une citation
 incomplète.
+
+## Ajouts — recherche ciblée lot 5, no-till et super soil en grand conteneur (2026-09-19)
+
+Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.md` du domaine, section « lot 5 ». Ici : ce qui sert à cette page.
+
+- [What Is a Perched Water Table?](https://www.gardenmyths.com/perched-water-table/) — Robert Pavlis, Garden Myths, 2024 · inspiration seule
+  · Ce qu'on y prend ici : la nappe perchée : couche saturée d'épaisseur fixe au fond du bac, plus haute avec tourbe et compost ; un bac haut a proportionnellement plus de sol aéré ; le gravier au fond ne la supprime pas.
+
+- [Grassroots Living Soil Beds](https://buildasoil.com/products/grassroots-living-soil-beds) — BuildASoil / Grassroots, fiche produit · inspiration seule
+  · Ce qu'on y prend ici : bacs tissu doublés de 46 cm de haut avec 10 cm de tissu respirant en bas : le drainage se fait par la bande basse, pas par le sol.
+

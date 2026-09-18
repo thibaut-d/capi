@@ -44,3 +44,20 @@ Recherche ciblée lot 3 (2026-09-18). Toutes les URL ont été ouvertes (WebFetc
 ## Documents (PDF)
 
 *Aucun PDF spécifique à cette page (voir le domaine pour le PDF OSU EC1503, partagé entre plusieurs pages).*
+
+## Ajouts — recherche ciblée lot 5, no-till et super soil en grand conteneur (2026-09-19)
+
+Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.md` du domaine, section « lot 5 ». Ici : ce qui sert à cette page.
+
+- [BuildASoil No-Till Living Soil Bundle](https://buildasoil.com/products/buildasoil-no-till-living-soil-bundle) — BuildASoil, fiche produit · inspiration seule
+  · Ce qu'on y prend ici : kit no-till 1-12 plants à 319 $ : ce qu'il contient réellement (paille, couvert, compost, Craft Blend, Big 6, inoculants, boosters, bokashi, Bti).
+
+- [BuildASoil Potting Soil Recipe 3.0](https://buildasoil.com/products/buildasoil-premium-potting-soil-version-3-0) — BuildASoil, fiche produit · inspiration seule
+  · Ce qu'on y prend ici : les 17 ingrédients du sol 3.0, sans proportions ; « réamender entre deux cycles ».
+
+- [Soil Comparisons — Light vs 3.0](https://buildasoil.com/pages/soil-comparisons) — BuildASoil · inspiration seule
+  · Ce qu'on y prend ici : Light (végétatif, la plupart des légumes) contre 3.0 (floraison, gros consommateurs dont le piment) ; « démarrer en Light, passer en 3.0 ».
+
+- [Subcool's Super Soil Step-by-Step](https://hightimes.com/news/subcools-super-soil-step-by-step/) — High Times, 2009 · inspiration seule
+  · Ce qu'on y prend ici : le super soil de Subcool comme point de comparaison historique des kits « eau seule ».
+

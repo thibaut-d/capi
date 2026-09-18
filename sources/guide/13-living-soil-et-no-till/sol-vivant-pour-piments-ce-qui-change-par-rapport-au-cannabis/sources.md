@@ -37,3 +37,26 @@ recette cannabis ne transpose pas telle quelle.
 - [Organic Amendments: Direct Application and Residual Effects... Hot Pepper](https://pmc.ncbi.nlm.nih.gov/articles/PMC9433303/) — Berhe, Zergaw, Kebede ; *The Scientific World Journal*, 2022
   · Droits : **réutilisable** (CC BY 4.0)
   · Ce qu'on y prend : même équipe, étude préliminaire ; 15 t/ha de vermicompost donne +69,86 % de hauteur, +97,86 % de rendement vs témoin, floraison à 50 % avancée à 47,8 jours — confirme l'ordre de grandeur de l'étude 2023.
+
+## Ajouts — recherche ciblée lot 5, no-till et super soil en grand conteneur (2026-09-19)
+
+Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.md` du domaine, section « lot 5 ». Ici : ce qui sert à cette page.
+
+- [Soil Comparisons — Light vs 3.0](https://buildasoil.com/pages/soil-comparisons) — BuildASoil · inspiration seule
+  · Ce qu'on y prend ici : BuildASoil range explicitement tomates, piments et concombres parmi les gros consommateurs qui justifient le sol « 3.0 » chargé : pas de raison de sous-nourrir le piment.
+
+- [Best Container Size for Pepper Plants](https://peppergeek.com/container-size-for-pepper-plants/) — Pepper Geek, màj 2025 · inspiration seule
+  · Ce qu'on y prend ici : les planchers piment (11-38 L) sont pensés à l'engrais liquide ; en sol vivant, viser les 45-60 L des sites living soil, surtout pour les *chinense*.
+
+- [Growing Peppers With NO Fertilizer (A 2026 Challenge)](https://peppergeek.com/growing-peppers-with-no-fertilizer/) — Pepper Geek, 2026 · inspiration seule
+  · Ce qu'on y prend ici : un site piment qui cultive sans engrais du commerce (tourbe + biochar + terre de forêt, amendements maison) : plants clairsemés mais viables — ce qu'un vrai sol vivant améliorerait.
+
+- [Can You Reuse Potting Soil?](https://growhotpeppers.com/can-you-reuse-potting-soil/) — Grow Hot Peppers, 2015/2025 · inspiration seule
+  · Ce qu'on y prend ici : la logique « vider, solariser, 50/50 avec du neuf » des sites piment, à l'opposé du no-till : le point à expliquer.
+
+- [Beginner's Guide to Growing Peppers Organically](https://www.elmdirt.com/blogs/news/beginners-guide-growing-peppers-organically) — Elm Dirt (fabricant), 2026 · inspiration seule
+  · Ce qu'on y prend ici : lombricompost ≈ ¼ du mélange, 26-38 L par plant, arrosage quotidien en pot l'été.
+
+- [Lang & Barnes 2023 — Clover cover crops as a living mulch for pepper production, 2022 results](https://extension.sdstate.edu/clover-cover-crops-living-mulch-pepper-production-eastern-south-dakota-2022-preliminary-results) — SDSU Extension · inspiration seule · Niveau A
+  · Ce qu'on y prend ici : le couvert vivant sous piment coûte du rendement : le piment est petit et lent au départ, contrairement au cannabis.
+

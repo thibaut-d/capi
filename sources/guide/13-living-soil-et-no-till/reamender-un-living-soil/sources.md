@@ -30,3 +30,23 @@ Recherche ciblée lot 3 (2026-09-18). Toutes les URL ont été ouvertes (WebFetc
 - [Top 5 Mistakes Growers Make with Living Soil—and How to Avoid Them](https://www.livingsoilmdv.com/post/top-5-mistakes-growers-make-with-living-soil-and-how-to-avoid-them) — Living Soil MDV (US), anglais, article (18/04/2025)
   · Droits : **inspiration seule** (© 2024 Living Soil MDV)
   · Ce qu'on y prend : « sauter le réamendement » est cité comme l'une des cinq erreurs classiques — le sol vivant s'épuise avec le temps, il faut le réamender avant de replanter (amendements organiques, castings, paillis) pour relancer l'activité microbienne, pas seulement pour la nutrition minérale.
+
+## Ajouts — recherche ciblée lot 5, no-till et super soil en grand conteneur (2026-09-19)
+
+Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.md` du domaine, section « lot 5 ». Ici : ce qui sert à cette page.
+
+- [Reusing Living Soil: How to Re-Amend for the Next Cycle](https://ecothrive.co.uk/blogs/living-soil-academy/reusing-living-soil-how-to-re-amend-for-the-next-cycle) — Ecothrive Living Soil School, 27/03/2026 · inspiration seule
+  · Ce qu'on y prend ici : petit pot : sortir la motte et tout réamender ; grand bac : rafraîchir les 15-25 cm du haut ; hausse de température normale ensuite, laisser stabiliser.
+
+- [KiS Organics — FAQ](https://www.kisorganics.com/pages/faq) — KiS Organics · inspiration seule
+  · Ce qu'on y prend ici : bac surélevé : ½-1 pack + 11-15 L de compost + 8-11 L de ponce, replanter sous 24 h ; en pot le sol s'épuise plus vite (jusqu'à 3 packs par yard, 14 jours de repos).
+
+- [Earthbox Setup Guide](https://buildasoil.com/pages/earthbox-setup-guide) — BuildASoil · inspiration seule
+  · Ce qu'on y prend ici : Earthbox : « un cycle sur deux, vider sur une bâche, remélanger, un peu de sol frais ».
+
+- [Redonnez vie au terreau de vos bacs et contenants](https://jardinierparesseux.com/redonnez-vie-au-terreau-de-vos-bacs-et-contenants/) — Mathieu Hodgson, Jardinier paresseux, 2025 · inspiration seule
+  · Ce qu'on y prend ici : version douce francophone : remplacer 10-30 % du terreau, ≈ 1 part de compost pour 5, gratter la croûte de sels sur 2-3 cm.
+
+- [Mejia Guerra, Salas Sanjuán & López 2018 — Organic substrates during four crop cycles in soilless containers](https://doi.org/10.1002/fsn3.757) — *Food Sci. Nutr.* 6(8), PMC6261231 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : sur quatre cycles, cations et anions du substrat descendent sous les optima : le réamendement n'est pas optionnel.
+

@@ -372,3 +372,296 @@ biomasse, pas un doublement), variable selon l'espèce inoculée et clairement r
 phosphore disponible — confirmation moléculaire, pas juste une règle empirique ; (5) le compost doit
 être **mûr et stabilisé**, pas seulement présent, pour supprimer les pathogènes raciculaires
 (*Pythium*, *Phytophthora*) — un compost jeune protège nettement moins.
+
+## Recherche ciblée sol vivant — lot 5, no-till et super soil en grand conteneur (2026-09-19)
+
+Campagne demandée par le propriétaire : approfondir le no-till / sol vivant / super soil **en grand
+conteneur** (bac, pot de 40 L et plus, bac surélevé) en partant de BuildASoil, puis en allant voir
+ce que disent les spécialistes du piment. Méthode : sitemap et index de blog BuildASoil parcourus
+(108 billets, 45 pages guides), 18 pages BuildASoil lues, puis KiS Organics, Ecothrive (série
+« Living Soil Academy » de mars 2026, six articles), Grassroots / Happy Hydro, Garden Culture
+Magazine, Cannabis Fabric Pots, High Times (recette super soil originale), quatre sites piment
+(Pepper Geek, Sandia Seed, Grow Hot Peppers, Elm Dirt), Consensus + CrossRef + Europe PMC pour la
+science (restriction racinaire chez *Capsicum*, réutilisation d'un substrat organique sur quatre
+cycles, paillis vivant de trèfle sous piment), et trois sources no-dig / francophones. **47 sources
+nouvelles**, une de plus relue (The Complete System). Toutes les URL ont été ouvertes et lues
+(WebFetch ou curl) ; les études sous © sont citées sur résumé lu (Consensus / CrossRef), signalé
+à chaque fois. Un PDF enregistré hors git : `no-till/uw-extension-strader-organic-no-till-garden-techniques.pdf`
+(UW Extension, 11 Mo) ; le PDF CC BY de Mejia Guerra 2018 n'a pas pu être téléchargé (PMC et Europe
+PMC renvoient une page HTML au robot), le texte intégral a été lu via l'API XML d'Europe PMC.
+
+Ce qu'on retient pour les pages (les cinq points qui changent le contenu) :
+
+1. **Le volume est le premier réglage du no-till, pas une préférence.** Tous les acteurs
+   convergent sur ≈ 45-60 L par plante comme plancher pour que la biologie reste stable (BuildASoil
+   « 15 gallons », KiS « 7 gal minimum, 15-20 optimal », Ecothrive « 45-60 L, quatre pots par
+   1,2 m² », Garden Culture « quatre pots de 40-50 L par m² »). Chez le piment, la science dit la
+   même chose côté plante : la restriction racinaire réduit surface foliaire et rendement de façon
+   proportionnelle au volume (NeSmith 1992), −23 % de récolte en divisant le volume par quatre
+   (Zakaria 2020), −35 % de biomasse entre 0,3 et 4,8 L (Wen 2025) — et le mécanisme est une
+   limitation de puits (moins de feuilles), pas une baisse de photosynthèse par feuille. Les
+   spécialistes du piment donnent des planchers plus bas (11-19 L pour les petits, 38 L et plus
+   pour les *chinense*) parce qu'ils raisonnent engrais liquide, pas sol vivant.
+2. **« No-till » veut dire des choses différentes selon la taille du bac.** BuildASoil lui-même
+   remixe entièrement l'Earthbox (38 L) « un cycle sur deux » ; KiS et Ecothrive disent qu'en petit
+   pot on réamende tout le volume, et qu'en grand bac on ne rafraîchit que les 15-25 cm du haut ;
+   un léger travail de surface « ne semble pas nuire à la fonction biologique à long terme »
+   (Ecothrive 2026). Le no-till strict (jamais de remélange) est une pratique de bac ≥ 200 L ou de
+   bac surélevé (KiS : 4-5 ans dans le même sol ; Dowding : dix ans à Homeacres).
+3. **Le super soil de Subcool (2009) est l'ancêtre, pas le modèle.** Concentré en couche au fond
+   du pot (⅓-½ de la hauteur), 30 jours de « cuisson », interdit aux semis et boutures ; BuildASoil
+   en a fait deux relectures critiques (2013 sur le mix TLO du Rev, 2020 sur le super soil) et
+   propose à la place un 1:1:1 tourbe / compost / aération amendé uniformément (½ tasse de
+   karanja, ¼-½ tasse de kelp, ½ tasse de crustacés, ½-1 tasse de gypse, 1-2 tasses de basalte,
+   1 tasse de coquille d'huître par pied cube), 1 semaine de repos, compost local à 5-15 % seulement.
+4. **L'arrosage à 5-10 % du volume et les contenants « qui gardent l'humidité » sont le vrai
+   sujet en grand bac.** BuildASoil (2020) : petit pot / grande plante = tous les jours, grand
+   pot / petite plante = une fois par semaine, échelle 1-10 à tenir entre 3 et 7 ; Ecothrive :
+   5-10 % à partir de 40 L (56 L → 2,5-5 L), jusqu'à 20 % en petit pot, 40-80 mbar au tensiomètre ;
+   Garden Culture et Cannabis Fabric Pots : l'erreur n° 1 est de noyer un grand bac avec une petite
+   plante. Les pots tissu classiques sèchent par les flancs et tuent la biologie des bords, d'où
+   les doublures imperméables (Grassroots MoistureLock, 10 cm de tissu respirant seulement en bas).
+5. **Les couverts végétaux en bac sont un pari, pas une évidence.** L'essai SDSU 2022 sous piment
+   en pleine terre donne 1,5 fruit « Fancy » par plante en sol nu contre 0,2-0,3 sous trèfle
+   vivant (rouge, blanc ou kura, avec ou sans travail du sol) ; UW Extension réserve le trèfle
+   blanc aux allées parce qu'« il envahit les planches et concurrence les légumes ». À garder pour
+   la page « Couverts végétaux » comme contrepoint aux photos de bacs de cannabis couverts de
+   trèfle : chez le piment, petit et lent au départ, le couvert doit être coupé tôt (chop and drop)
+   ou remplacé par un paillis mort.
+
+### BuildASoil, en profondeur (© 2026 BuildASoil, inspiration seule sauf mention)
+
+- [Make Your Own Soil From Scratch with 3 Proven Recipes](https://buildasoil.com/blogs/news/17627464-build-a-soil-from-scratch-in-2-simple-steps) — Jeremy Silva, BuildASoil (US), anglais, article (08/07/2020) ★★
+  · Pages : « Construire un living soil », « Démarrer un living soil », « Sol vivant premium : kits », « Les pièges des composts et terreaux du commerce »
+  · Ce qu'on y prend : **recette 1 (Coots)** 1:1:1 tourbe blonde / compost / aération (pierre ponce + balles de riz), par pied cube (≈ 28 L) : ½ tasse tourteau de karanja, ¼ tasse kelp, ½ tasse farine de crustacés, ½ tasse gypse, 1 tasse basalte, 1 tasse coquille d'huître ; **recette 2 (légère, économique)** 5:2:1 tourbe / aération / compost avec les mêmes amendements sans coquille d'huître, pensée pour les grands volumes avec top-dressing ; **recette 3** : mélanger quatre ratios (70/10/20, 60/20/20, 50/30/20, 33/33/33 tourbe/compost/aération) et les faire analyser (150 $ l'échantillon chez Logan Labs). Pas de « cuisson » nécessaire, une semaine de repos ; « la plupart des composts locaux seront meilleurs à 5-15 % qu'à 33 % » ; lave, ponce, perlite ou balles de riz sont interchangeables (« pas la peine de monter sur ses grands chevaux ») ; tourbe hydrophobe → mouiller progressivement, yucca.
+
+- [Living Soil Recipe and Ingredients](https://buildasoil.com/blogs/news/living-soil-ingredients-and-recipe) — Zach Keener, BuildASoil, anglais, article (02/05/2017) ★★
+  · Pages : « Construire un living soil »
+  · Ce qu'on y prend : la version 2017 de la même base 1:1:1, par pied cube : ½ tasse kelp, ½ tasse tourteau de neem, ½ tasse crustacés, **2 tasses basalte**, 1 tasse coquille d'huître, 1 tasse gypse, **5 % de biochar chargé**, yucca (ThermX). Utile pour montrer que la recette bouge d'une année à l'autre (neem → karanja, basalte 2 → 1 tasse) : donner des fourchettes, pas une formule sacrée.
+
+- [How To Water Living Soil — Over Water vs. Under Water](https://buildasoil.com/blogs/news/how-to-water-living-soil-over-water-vs-under-water) — Jeremy Silva, BuildASoil, anglais, article (03/08/2020) ★★
+  · Pages : « Arroser un living soil », « La règle des 5-10 % d'arrosage », « Living soil en bac intérieur », « Les erreurs du débutant en sol vivant »
+  · Ce qu'on y prend : 5-10 % du volume de sol par arrosage (bac de 30 gal ≈ 114 L → 5,7-11 L) ; **petit pot avec grande plante = tous les jours, grand pot avec petite plante ≈ une fois par semaine** ; arroser le matin ou à l'allumage des lampes, à heure fixe (« la régularité compte plus que la perfection ») ; échelle d'humidité 1 (sec) à 10 (boue) à tenir **entre 3 et 7 toute la journée** ; juger au poids du pot ou en tapant sur la paroi (son creux = sec) ; « l'arrosage est le défi n° 1 des nouveaux no-till ».
+
+- [What Should I Top Dress My Organic Grow With?](https://buildasoil.com/blogs/news/12456789-what-should-i-top-dress-my-organic-grow-with) — Jeremy Silva, BuildASoil, anglais, article (23/02/2014) ★
+  · Pages : « Top-dressing », « Le calendrier d'un sol vivant »
+  · Ce qu'on y prend : la recette historique **par 5 gallons (≈ 19 L)** : 1 c. à s. kelp, 2 c. à s. farine d'arêtes de poisson, 4 c. à s. gypse, puis 1-2,5 cm de lombricompost et le paillis par-dessus ; appliquer « deux semaines avant la floraison » ; l'auteur précise que le top-dressing est **souvent inutile dans un sol bien construit et devient nécessaire surtout en petit conteneur** ; ratios « théoriques, pas testés dans ces proportions exactes » — le dire si on cite les chiffres.
+
+- [BuildASoil Potting Soil Recipe 3.0](https://buildasoil.com/products/buildasoil-premium-potting-soil-version-3-0) — BuildASoil, anglais, fiche produit
+  · Pages : « Choisir le volume du bac », « Sol vivant premium : kits », « Top-dressing », « La règle des 5-10 % »
+  · Ce qu'on y prend : 17 ingrédients (compost, lombricompost, tourbe, ponce, balles de riz, basalte grossier et fin, Big 6, arêtes de poisson, son de riz, kelp, tourteau de moutarde, farine de graines germées, gypse, coquille d'huître, silicate de calcium, biochar) sans proportions ; **un sac d'un pied cube remplit un pot de 7 gallons (≈ 26 L) ; 15 gallons recommandés** ; « arroser 5 à 10 % du volume : dans un 15 gallons, 0,75-1,5 gallon (2,8-5,7 L) » ; top-dressing par pot de 15 gal : ¼ tasse Craft Blend + ≈ 1 gallon de compost BuildAFlower **à la transplantation puis à la floraison** ; « réamender entre deux cycles et ça s'améliore à chaque fois ».
+
+- [Soil Comparisons — Light vs 3.0](https://buildasoil.com/pages/soil-comparisons) — BuildASoil, anglais, page guide
+  · Pages : « Sol vivant premium : kits », « Sol vivant pour piments : ce qui change »
+  · Ce qu'on y prend : deux niveaux de charge — « Light » (modéré : semis, végétatif, la plupart des légumes) et « 3.0 » (« high, loaded » : floraison, **gros consommateurs cités : tomates, piments, concombres**) ; conseil « démarrer en Light puis transplanter en 3.0 au passage en floraison » ; les deux vendus comme réutilisables « pour toujours » ; « Perma Soil » pour vivaces et plantes d'intérieur. Le piment est explicitement rangé chez les gros consommateurs, contre l'idée reçue qu'il faut le sous-nourrir par rapport au cannabis.
+
+- [How Much Soil Do You Need? Simple Soil Volume Calculator](https://buildasoil.com/pages/how-much-soil-do-you-need-simple-soil-volume-calculator) — BuildASoil, anglais, outil
+  · Pages : « Choisir le volume du bac »
+  · Ce qu'on y prend : prévoir **5-8 cm de vide en haut du bac pour le paillis et le top-dressing** ; « le sol frais est gonflé, il se tasse après arrosage » → commander un peu plus ; chaque plant transplanté apporte son propre litre de sol.
+
+- [The Complete System](https://buildasoil.com/pages/the-complete-system) — BuildASoil, anglais, page guide (relue)
+  · Pages : « No-till », « Living soil en bac extérieur », « Choisir le volume du bac »
+  · Ce qu'on y prend (compléments à l'entrée du lot 1) : deux points d'entrée officiels, **Earthbox** (le plus simple, réservoir) et **15-Gallon Classic** (arrosage manuel ou Blumat) ; un guide « no-till avancé » pour plus grand ; « replanter sans vider ni réamender » ; « mettre plus qu'on ne prend » ; **« ne jamais laisser sécher le sol ni le top-dressing »**.
+
+- [The 5 Things You Actually Need to Grow Top Shelf](https://buildasoil.com/pages/the-5-things-you-actually-need-to-grow-top-shelf) — BuildASoil, anglais, page guide
+  · Pages : « Qu'est-ce que le living soil », « Le sol vivant, méthode paresseuse », « Pourquoi pailler »
+  · Ce qu'on y prend : la version 2026 du système en cinq points — (1) un vrai sol vivant, (2) **un contenant qui garde l'humidité** (« les pots tissu classiques sèchent par tous les côtés » → Earthbox ou pot Grassroots doublé), (3) un paillis (« un sol nu sèche, croûte et cuit la vie des premiers centimètres »), (4) **un seul top-dressing par cycle**, glissé sous le paillis, (5) de l'eau seule. Bonne ossature pour la page « méthode paresseuse ».
+
+- [Automatic Watering](https://buildasoil.com/pages/automatic-watering) — BuildASoil, anglais, page guide
+  · Pages : « Arrosage piloté par capteurs », « Blumat », « Olla automatique », « Living soil en bac intérieur »
+  · Ce qu'on y prend : six systèmes classés du plus simple au plus fin — Earthbox (≈ 42 L de sol, mèche passive), AutoPot XXL (pots tissu de 13 gal ≈ 49 L), AutoPot Tray2Grow (≈ 113 L par unité, « le plus agressif des sub-irrigués »), **Blumat en surface** (« la plante demande l'eau selon l'humidité réelle », installation plus exigeante), ollas raccordées à un réservoir, Ecowitt (électrovannes sur capteurs).
+
+- [Earthbox Setup Guide](https://buildasoil.com/pages/earthbox-setup-guide) — BuildASoil, anglais, guide
+  · Pages : « Living soil en bac intérieur », « Sol vivant en petit pot : possible ? », « Réamender un living soil »
+  · Ce qu'on y prend : bac sub-irrigué de 74 × 34 × 28 cm, **≈ 38 L de sol 3.0**, réservoir de ≈ 11 L ; couches (de bas en haut) : coins de mèche tassés, grille, sol, ¼ tasse Craft Blend par plant, ≈ 4 L de compost en monticule, film plastique ; deux premières semaines arrosage par le haut au pied ; ensuite **« remplir, laisser se vider complètement, puis remplir »** (cycle humide/sec voulu pour la biologie) ; racines nourricières qui sortent en surface = faim ; et surtout **« un cycle sur deux, vider sur une bâche, remélanger, replanter avec un peu de sol frais »** — BuildASoil lui-même ne fait pas de no-till strict à 38 L.
+
+- [The BuildASoil Way — Complete Schedule Calculator](https://buildasoil.com/pages/the-buildasoil-way-complete-schedule-calculator) — BuildASoil, anglais, outil
+  · Pages : « Le calendrier d'un sol vivant », « Top-dressing »
+  · Ce qu'on y prend : base de calcul **0,2 gallon par pied carré et par semaine (≈ 8 L/m²/semaine)** ; top-dressing en surface (2 c. à s./pied carré de Pushin P, 1 c. à s. d'Ocean Blend en végétatif et pré-floraison, Craft Blend à l'étirement) ; couche de compost « ¼ pouce, l'épaisseur basse » ; cycle type 14 semaines. Chiffres cannabis à convertir en « par m² de bac », utiles parce qu'exprimés par surface et non par pot.
+
+- [BuildASoil No-Till Living Soil Bundle](https://buildasoil.com/products/buildasoil-no-till-living-soil-bundle) — BuildASoil, anglais, fiche produit (319 $)
+  · Pages : « Sol vivant premium : kits », « No-till »
+  · Ce qu'on y prend : la liste de courses officielle d'un no-till « 1-12 plants » : compost de top-dressing (4 L), Craft Blend (1,4 kg), Big 6 (100 g), **paille bio (28 L)**, **mélange de couvert (450 g)**, mouillant (quillaja), inoculants (Mycrobe, Bio-Phos), boosters végétatif/floraison, Kashi (bokashi), Bti contre les sciarides ; « avec 4 plants, de quoi faire plusieurs cycles ». À rapprocher du kit Terralba pour la page kits.
+
+- [Grassroots Living Soil Beds](https://buildasoil.com/products/grassroots-living-soil-beds) — BuildASoil (fabricant Grassroots), anglais, fiche produit
+  · Pages : « Choisir le volume du bac », « Living soil en bac intérieur »
+  · Ce qu'on y prend : bacs tissu doublés en six tailles, tous de 46 cm de haut : 2 × 4, 3 × 3, 3 × 6, 4 × 4 (117 × 117 cm ≈ 625 L), 4 × 8, 4 × 16 pieds ; doublure imperméable « MoistureLock » sur les flancs, **bande de tissu respirant de 10 cm en bas** pour le drainage et l'auto-taille des racines ; « dirige l'eau vers le bas, humidité homogène, moins d'évaporation et d'humidité ambiante ».
+
+- [Local Compost: Learn How to Interpret a Compost Analysis](https://buildasoil.com/blogs/news/13187465-local-compost-learn-how-to-interpret-a-compost-analysis-in-this-blog-post) — Jeremy Silva d'après Penn State, BuildASoil, anglais, article (27/03/2014) ★★
+  · Pages : « Les pièges des composts et terreaux du commerce », « Compost », « Analyse de sol en laboratoire »
+  · Ce qu'on y prend : repères de lecture d'une analyse de compost — pH 5,0-8,5 selon usage ; sels solubles 1-10 mmhos/cm (extrait 1:5) ; matière sèche 50-60 % ; matière organique 30-70 % (50-60 % idéal) ; **C:N > 30 immobilise l'azote, < 20 en libère** ; azote organique minéralisé à 10-20 % par an ; P et K s'accumulent avec des apports répétés → analyser le sol au bout de quelques cycles.
+
+- [Why TLO? Dissecting the Rev Mix Line by Line](https://buildasoil.com/blogs/news/9885098-why-tlo-dissecting-the-rev-mix-line-by-line) — Jeremy Silva, BuildASoil, anglais, article (31/10/2013) ★
+  · Pages : « Construire un living soil », « Les pièges des composts et terreaux du commerce »
+  · Ce qu'on y prend : la recette « True Living Organics » du Rev (2 gal terreau + 2 gal coco + 2 gal perlite + 2 gal lombricompost, puis une vingtaine d'amendements dont sang, plumes, os, guano, greensand, dolomie, azomite, riz) et la critique de BuildASoil : **dolomie = excès de magnésium et perte d'aération**, sous-produits d'abattoir (sang, plumes, os) = risques de contamination, riz inutile. Deuxième « super soil » historique après Subcool, même critique : trop d'ingrédients, pas assez de biologie.
+
+- [Soil Building](https://buildasoil.com/pages/soil-building) et [Improve a Grow](https://buildasoil.com/pages/improve-a-grow) — BuildASoil, anglais, pages d'entrée
+  · Ce qu'on y prend : peu de chiffres (pages de navigation) ; deux phrases utiles — « le sol vivant vaut ce que vaut le compost de départ » et **ponce volcanique comme aération de référence, perlite déconseillée**, balles de riz ou lave en complément ; minéraux de base = basalte, gypse, coquille d'huître.
+
+- [Go Pro Gardening — No-Till](https://buildasoil.com/blogs/news/45386309-go-pro-gardening-no-till-episode-1) — série vidéo (Vimeo) en six épisodes + [SIP No-Till](https://buildasoil.com/blogs/news/54389765-sip-no-till-video-1), BuildASoil, 2015-2016
+  · Non transcrites : les pages ne contiennent que le lecteur vidéo (épisodes 1-2 mise en place, 3 « paillis récolté dans la nature », 4 conduite de canopée sous filet, 5-6 première semaine de floraison). À regarder si on veut des images de référence pour Codex, pas citables comme texte.
+
+- [Radicle Grow Bag Review](https://buildasoil.com/blogs/news/buildasoil-radicle-grow-bag-review) (2017) et [Build a Blumat](https://buildasoil.com/pages/build-a-blumat) — pages vides de contenu (titre seul / configurateur de kit) ; tracées pour ne pas les rouvrir.
+
+### Les autres spécialistes du sol vivant en conteneur
+
+- [Containers vs Raised Beds, What Are the Pros and Cons?](https://www.kisorganics.com/blogs/news/containers-vs-raised-beds-what-are-the-pros-and-cons) — Tad Hussey, KiS Organics (US), anglais, article (16/03/2018) ★★
+  · Droits : **inspiration seule** (© 2026 KiS Organics)
+  · Pages : « Choisir le volume du bac », « No-till », « Un sol qui produit depuis cinq ans »
+  · Ce qu'on y prend : les bacs surélevés sont « la meilleure solution dans la plupart des cas » — **des cultivateurs y sont à plus de 4-5 ans dans le même sol**, avec des doses de réamendement plus basses qu'en pot ; les pots gardent deux avantages : isoler un plant malade et vider/désinfecter une pièce ; le pot impose de transporter du sol et de rempoter à chaque cycle (main-d'œuvre).
+
+- [KiS Organics — FAQ](https://www.kisorganics.com/pages/faq) — KiS Organics, anglais, FAQ
+  · Droits : **inspiration seule** (© 2026 KiS Organics)
+  · Pages : « Choisir le volume du bac », « Réamender un living soil », « Quand ne pas réamender »
+  · Ce qu'on y prend : **« minimum 7 gallons (26 L) pour un cycle complet », 10-20 gal pour gagner en rendement** (« la disponibilité des nutriments suit le volume de substrat ») ; en « eau seule » on a besoin d'un plus grand pot qu'aux engrais minéraux, « lâcher la mentalité grande plante / petit pot » ; bac surélevé : après récolte, secouer les racines, réamender avec ½-1 Nutrient Pack + 11-15 L de compost + 8-11 L de ponce (quantité donnée pour un bac type, unité à recouper), replanter sous 24 h, jusqu'à 5 ans ; **en pot, le sol s'épuise plus vite** : jusqu'à 3 packs par yard et 14 jours de repos avant réutilisation.
+
+- [Mixing Your Own Soil Using the KIS Nutrient Pack](https://www.kisorganics.com/blogs/news/98112897-mixing-your-own-soil-using-the-kis-nutrient-pack) — guide client publié par KiS Organics, anglais (13/07/2020) ★
+  · Droits : **inspiration seule** (© KiS Organics)
+  · Pages : « Construire un living soil », « Démarrer un living soil », « Choisir le volume du bac »
+  · Ce qu'on y prend : lot de 30 gal (≈ 114 L) = 15 gal tourbe + 10 gal aération (ponce, perlite ou lave) + 5 gal compost ou lombricompost + 1 pack + 23-30 L d'eau, soit **50 / 33 / 17 %** ; demi-yard = balle de tourbe 3,8 pi³ + 4 pi³ perlite + 2 pi³ compost + 3 packs ; « cuisson » 7-14 jours en tas, **30 jours et plus en conteneur**, prêt quand le sol reste 48 h sans chauffer ; 7 gal minimum, 20 gal idéal, l'auteur cultive en 10 gal tissu ; ≈ 227 L de sol pour 1,5 m² ; test de la poignée (une ou deux gouttes = capacité au champ, 80-120 mbar).
+
+- [Living Soil Pot Size Guide: Choosing the Right Pots and Beds](https://ecothrive.co.uk/blogs/living-soil-academy/pots-and-beds-choosing-the-right-size) — Ecothrive « Living Soil School » (UK), anglais, guide (30/03/2026) ★★
+  · Droits : **inspiration seule** (© 2026 ecothrive)
+  · Pages : « Choisir le volume du bac », « Sol vivant en petit pot : possible ? », « Living soil en bac intérieur »
+  · Ce qu'on y prend : **45-60 L par pot, quatre pots par 1,2 m²** ; semis en 1-4 L puis pot final ; « dans un petit pot le sol sèche plus vite et l'activité biologique ralentit ou s'arrête — même une courte période sèche a un effet durable » ; le sol est « une banque de nutriments », plus de volume = plus de tampon ; bacs préférés aux pots (humidité, réserve, biologie stable) ; en petit pot, prévoir top-dressing + un peu de liquide.
+
+- [Reusing Living Soil: How to Re-Amend for the Next Cycle](https://ecothrive.co.uk/blogs/living-soil-academy/reusing-living-soil-how-to-re-amend-for-the-next-cycle) — Ecothrive Living Soil School, anglais (27/03/2026) ★★
+  · Droits : **inspiration seule** (© 2026 ecothrive)
+  · Pages : « Réamender un living soil », « No-till », « Un sol qui produit depuis cinq ans », « Sol vivant et hivernage »
+  · Ce qu'on y prend : **petit pot → tout le volume est réamendé (sortir, casser la motte) ; grand bac → on rafraîchit les 15-25 cm du haut** ; « un léger retravail de la couche de surface ne semble pas nuire à la fonction biologique à long terme » ; hausse de température normale après réamendement, beaucoup laissent stabiliser avant de replanter ; sources d'azote à vitesses de libération différentes + calcium/magnésium (gypse, sel d'Epsom). Pas de dose chiffrée.
+
+- [Watering in Living Soil: Getting It Right](https://ecothrive.co.uk/blogs/living-soil-academy/watering-in-living-soil-getting-it-right) — Ecothrive Living Soil School, anglais (29/03/2026) ★★
+  · Droits : **inspiration seule** (© 2026 ecothrive)
+  · Pages : « Arroser un living soil », « La règle des 5-10 % », « Tensiomètre », « Blumat »
+  · Ce qu'on y prend : **à partir de 40 L, 5-10 % du volume par arrosage (56 L → 2,5-5 L) ; en petit pot jusqu'à 20 %** pour réhumecter ; tensiomètre (Blumat Digital) : 40-80 mbar en pleine croissance sur living soil à base coco, éviter > 100 mbar ; saturer au moins une fois par semaine en pleine croissance ; laisser sécher un peu plus en fin de cycle.
+
+- [Top Dressing: How to Feed Your Living Soil](https://ecothrive.co.uk/blogs/living-soil-academy/top-dressing-how-to-feed-your-living-soil) — Ecothrive Living Soil School, anglais (28/03/2026) ★★
+  · Droits : **inspiration seule** (© 2026 ecothrive)
+  · Pages : « Top-dressing », « Le calendrier d'un sol vivant »
+  · Ce qu'on y prend : prémélanger **15-30 g d'amendement dans 100-200 ml de sol** pour un épandage homogène, incorporer dans les 2-4 cm du haut ; vitesses de minéralisation : jours (farine d'insectes, sang, hydrolysat de soja), ≈ 1 semaine (frass, farine d'os), 2-3 semaines (luzerne, algues, neem, karanja) ; garder de la marge en haut du pot ; petits pots plus sujets au croûtage ; « des apports excessifs déséquilibrent » → analyse.
+
+- [Living Soil Components](https://ecothrive.co.uk/blogs/living-soil-academy/living-soil-school-living-soil-components) — Ecothrive Living Soil School, anglais (31/03/2026) ★
+  · Droits : **inspiration seule** (© 2026 ecothrive)
+  · Pages : « Construire un living soil », « Qu'est-ce que le living soil »
+  · Ce qu'on y prend : trois fonctions (rétention d'eau : coco ou tourbe — coco draine plus, tourbe retient plus ; biologie : lombricompost / compost ; structure : ponce, perlite, biochar), minéraux courants (sulfate et carbonate de calcium, poudre de roche, frass, luzerne, algues, os), sans pourcentages ; « observer la plante plutôt que suivre un calendrier ».
+
+- [Organic Soil: A Closer Look at No-Dig Gardening](https://gardenculturemagazine.com/living-organic-soil-3/) — Garden Culture Magazine (CA/UK), auteur invité, anglais, article (29/05/2023) ★★
+  · Droits : **inspiration seule** (© Garden Culture Magazine)
+  · Pages : « No-till », « Living soil en bac extérieur », « Vers Eisenia », « Couverts végétaux », « Les erreurs du débutant en sol vivant »
+  · Ce qu'on y prend : **quatre pots de 40-50 L par m²**, en tissu à poignées ; vers introduits dans les pots comme « équipe de composteurs et d'aérateurs 24 h/24 » ; paillis de paille hachée, foin ou résidus de taille (effet compost de surface) ; premier arrosage 5-10 % du volume (2-4 L pour 40 L) puis augmenter ; top-dressing (compost, orge maltée, frass, consoude) ; couverts trèfle, pois, millet, vesce, sarrasin en chop and drop ; entre deux cycles, remélanger avec compost frais ou lombricompost + quelques amendements, **7-10 jours d'échauffement** avant de replanter ; « erreur courante : noyer un grand bac avec une petite plante ».
+
+- [Converting to No-Till by the Experts](https://www.cannabisfabricpots.com/blog/converting-to-no-till-by-the-experts/) — Cannabis Fabric Pots (US), anglais, article à trois voix (10/06/2018) ★
+  · Droits : **inspiration seule** (© Cannabis Fabric Pots)
+  · Pages : « Passer du terreau au sol vivant », « No-till », « Arroser un living soil »
+  · Ce qu'on y prend : pour convertir un pot existant : garder les grands pots tissu (65 gal ≈ 246 L) s'ils sont sains, **faire analyser le sol** (résidus de pesticides, sels d'engrais) et rincer/diluer avec du sol frais si besoin ; ajouter minéraux, farines, **vers rouges et couvert**, luzerne en surface ; arroser peu et souvent au début, puis « tous les trois jours » ; erreurs : sur-arroser (« les racines trouveront l'eau »), surdoser les amendements, acheter des bouteilles inutiles, sur-mesurer pH/EC.
+
+- [Grassroots Fabric Pots vs Plastic Pots: Which Is Better for Living Soil?](https://happyhydro.com/blogs/gardening/grassroots-fabric-pots-vs-plastic-pots-living-soil) — Christopher McDonald, Happy Hydro (US, revendeur), anglais, article (13/02/2026) ★
+  · Droits : **inspiration seule** (© 2026 Happy Hydro)
+  · Pages : « Choisir le volume du bac », « Living soil en bac intérieur », « Sol vivant en intérieur : moucherons, humidité, odeurs »
+  · Ce qu'on y prend : le tissu taille les racines à l'air (chiffre marketing « 20-30 % de racines en plus », non sourcé) et refroidit par évaporation (zone racinaire 20-22 °C ; plastique au soleil > 29 °C) ; **mais un pot tissu classique sèche trop vite et tue la biologie des bords** → doublure imperméable sur les flancs, tissu seulement sur les 10 cm du bas ; « moins d'eau consommée, moins d'humidité en intérieur » ; tissu réutilisable 3-5 ans. Article de revendeur : garder la physique (séchage par les flancs), pas les pourcentages.
+
+### Super soil : l'original et ses relectures
+
+- [Subcool's Super Soil Step-by-Step](https://hightimes.com/news/subcools-super-soil-step-by-step/) — High Times (US), anglais, article (07/08/2009) ★ (source primaire de la recette)
+  · Droits : **inspiration seule** (© High Times Magazine)
+  · Pages : « Construire un living soil », « Sol vivant premium : kits », « Passer du terreau au sol vivant »
+  · Ce qu'on y prend : la recette d'origine — 8 grands sacs de terreau bio à coco + mycorhizes, 11-23 kg de lombricompost, 2,3 kg de farine d'os, 2,3 kg de guano « bloom », 2,3 kg de sang séché, 1,4 kg de phosphate naturel, ¾ tasse de sel d'Epsom, ½ tasse de dolomie, ½ tasse d'azomite, 2 c. à s. d'acide humique ; mélanger 15 min, mouiller (≈ 11 L par poubelle), **30 jours minimum de « cuisson »** ; **en pot de 7 gal, le concentré au fond sur ⅓ à ½ de la hauteur, du terreau simple au-dessus** ; « ne jamais y mettre graines ou boutures, elles brûlent ». C'est la méthode que BuildASoil ([relecture 2020](https://buildasoil.com/blogs/news/12533881-whats-so-cool-about-super-soil-the-super-soil-recipe-breakdown), déjà citée) et Ecothrive remplacent par un sol amendé uniformément et vivant dès le premier jour.
+
+### Les spécialistes du piment : ce qu'ils disent (et ne disent pas) du sol vivant
+
+- [Best Container Size for Pepper Plants](https://peppergeek.com/container-size-for-pepper-plants/) — Calvin, Pepper Geek (US), anglais, guide (mis à jour 06/04/2025) ★★
+  · Droits : **inspiration seule** (© Pepper Geek)
+  · Pages : « Choisir le volume du bac », « Sol vivant pour piments : ce qui change par rapport au cannabis »
+  · Ce qu'on y prend : par type — **petits piments (Thaï, cayenne, serrano, fresno) ≥ 3 gal / 11 L ; poivrons, jalapeño, poblano, banana 5-10 gal / 19-38 L ; superhots et *chinense* ≥ 10 gal / 38 L, jusqu'à 15-20 gal** ; « plus le pot est grand, plus la plante est grande » ; sacs tissu de 7 gal « pour la plupart » ; plastique retient mieux l'eau ; pot de 30 cm ≈ 10-12 poivrons ; seaux de 5 gal percés (plastique pas toujours alimentaire). Aucun mot sur le sol vivant ni la réutilisation : les planchers sont calés sur une culture à l'engrais.
+
+- [Growing Peppers With NO Fertilizer (A 2026 Challenge)](https://peppergeek.com/growing-peppers-with-no-fertilizer/) — Calvin & Crystalyn, Pepper Geek, anglais, journal d'essai (11/05/2026, mis à jour 06/07/2026) ★★
+  · Droits : **inspiration seule** (© 2026 Pepper Geek)
+  · Pages : « Sol vivant pour piments », « Nourrir le sol plutôt que la plante », « Sol vivant à petit budget »
+  · Ce qu'on y prend : le seul essai « sans engrais du commerce » d'un site piment — mélange nu 70 % tourbe / 10 % perlite / 10 % vermiculite / 10 % biochar + 2-3 tasses de terre de forêt comme inoculum par pot, nourri uniquement d'hydrolysat de poisson maison, extrait de coquilles d'œuf au vinaigre, trempage d'algues, peaux de banane et d'orange séchées, eau de pluie ; plants « clairsemés » mais « pas très en retard » en juillet ; jalapeño et habanero en pots finaux d'≈ 38 L. Pas un sol vivant (pas de compost, pas de paillis), mais une preuve que le piment supporte une nutrition organique bricolée — et un contre-exemple de ce qu'un vrai sol vivant apporterait.
+
+- [Can You Reuse Potting Soil?](https://growhotpeppers.com/can-you-reuse-potting-soil/) — Jenny T.B., Grow Hot Peppers (US), anglais, guide (08/05/2015, mis à jour 30/07/2025) ★
+  · Droits : **inspiration seule** (© Grow Hot Peppers)
+  · Pages : « Sol vivant pour piments », « Passer du terreau au sol vivant », « Sol vivant et hivernage »
+  · Ce qu'on y prend : la logique « vider et rafraîchir » des sites piment, à opposer au no-till — 25 % de terreau/compost neuf pour 75 % d'ancien, **50/50 pour tomates et piments (« gros consommateurs »)** ; solariser 4-6 semaines en sacs noirs ; ne jamais réutiliser un sol qui a porté un plant malade ou infesté ; rotation des familles (piment → feuilles → légumineuses). Le sol vivant en bac fait l'inverse (on ne stérilise pas, on ne vide pas) : c'est exactement le point à expliquer sur la page « ce qui change ».
+
+- [Container Size for Peppers](https://www.sandiaseed.com/blogs/news/container-size-for-peppers) — Sandia Seed Company (US, Nouveau-Mexique), anglais, article (19/07/2026) ★
+  · Droits : **inspiration seule** (© 2026 Sandia Seed Company)
+  · Pages : « Choisir le volume du bac »
+  · Ce qu'on y prend : ≥ 5 gal (19 L) ; **10-15 gal et plus pour les superhots et les longues saisons** ; sacs tissu 5 gal, 7-20 gal pour une longue saison ; ornementaux et bonsaï en boîte de 35 cl ; « jamais de terre de jardin en pot » ; perlite sous climat pluvieux, vermiculite en climat sec. Rien sur l'organique ni la réutilisation.
+
+- [Beginner's Guide to Growing Peppers Organically](https://www.elmdirt.com/blogs/news/beginners-guide-growing-peppers-organically) — Lauren Cain, Elm Dirt (US, fabricant), anglais, article (07/07/2026) ★
+  · Droits : **inspiration seule** (© 2026 Elm Dirt)
+  · Pages : « Sol vivant pour piments »
+  · Ce qu'on y prend : « 5 gal minimum, 7-10 gal c'est mieux » ; **lombricompost ≈ ¼ du mélange** ; arrosage quotidien en plein été en pot ; article de marque (produits liquides « Plant Juice ») : garder le ratio de castings et le pot, pas le programme de feeding.
+
+### Science : volume racinaire, réutilisation, couverts
+
+- [NeSmith, Bridges & Barbour 1992 — Bell pepper responses to root restriction](https://doi.org/10.1080/01904169209364507) — *Journal of Plant Nutrition* 15(12):2763-2776, USA, anglais, étude ★★★ (classique, 56 citations) · Niveau A
+  · Droits : © Taylor & Francis — **inspiration seule** (résumé lu via Consensus, l'éditeur renvoie 403 au robot)
+  · Pages : « Choisir le volume du bac », « Sol vivant en petit pot : possible ? »
+  · Ce qu'on y prend : poivron 'Jupiter' en pots de volumes croissants — **aucun effet jusqu'à 23 jours après transplantation, puis surface foliaire et poids sec proportionnels au volume à 45 jours** ; ratio racines/pousses constant (la plante ne « compense » pas) ; floraison et grossissement des fruits commencent et déclinent plus tôt en pot serré ; indice de récolte inversement proportionnel au volume (petit pot = plante qui met tout dans quelques fruits, vite). Le pot ne fait mal qu'après un mois : un petit pot de départ ne coûte rien si on rempote à temps.
+
+- [Zakaria, Ismail, Awang, Megat Wahab & Berahim 2020 — Effect of root restriction on the growth, photosynthesis rate, and source and sink relationship of chilli (*Capsicum annuum* L.) grown in soilless culture](https://doi.org/10.1155/2020/2706937) — *BioMed Research International* 2020:2706937, Malaisie, anglais, étude ★★★ · [PMC7008264](https://pmc.ncbi.nlm.nih.gov/articles/PMC7008264/) · Niveau A
+  · Droits : **réutilisable** (CC BY 4.0) — PDF non récupéré (PMC et Europe PMC renvoient du HTML au robot), texte lu en ligne
+  · Pages : « Choisir le volume du bac », « Sol vivant en petit pot : possible ? »
+  · Ce qu'on y prend : piment 'Kulai' en colonnes PVC de **2,4 L contre 9,6 L** : −14 % de hauteur, −25 % de surface foliaire, −11 % de photosynthèse, **−23 % de poids de fruits et −17 % de nombre de fruits** ; chlorophylle plus élevée (feuilles plus vertes, donc pas un signe de faim) ; sucre accumulé dans la tige = « la croissance n'est pas limitée par la production de sucres mais par la faible demande des racines » ; indice de récolte légèrement meilleur. Diviser le volume par quatre coûte un quart de la récolte, pas les trois quarts.
+
+- [Zakaria, Ismail, Awang & Megat Wahab 2021 — Effect of polybag size on growth, root morphology and yield of chilli (*Capsicum annuum* L.) grown in soilless culture](https://scialert.net/fulltext/?doi=ajcs.2021.24.35) — *Asian Journal of Crop Science* 13(1):24-35, Malaisie, anglais, étude ★★ · Niveau A
+  · Droits : **réutilisable** (CC BY, Science Alert)
+  · Pages : « Choisir le volume du bac »
+  · Ce qu'on y prend : six sacs de 0,5 à 4 kg de substrat, couchés ou debout ; le sac couché de 27 cm (2 kg) donne +32 % de poids de fruits contre −32 % pour le 17 cm (0,5 kg) ; à volume égal, **le sac large et bas fait mieux que le sac haut et étroit** (racines plus longues, plus de feuilles). Petits volumes, mais un indice utile sur la forme du bac.
+
+- [Wen, Zhang, Heuvelink, Zhang & Li 2025 — Revisiting plant responses to root volume restriction: from leaf acclimation to whole plant growth](https://doi.org/10.1111/ppl.70716) — *Physiologia Plantarum* 178(1):e70716, Chine/Pays-Bas (Wageningen), anglais, étude ★★★ · Niveau A
+  · Droits : © Scandinavian Plant Physiology Society / Wiley — **inspiration seule** (résumé lu via Consensus, l'éditeur renvoie 403)
+  · Pages : « Choisir le volume du bac », « Sol vivant en petit pot : possible ? »
+  · Ce qu'on y prend : poivron 90 jours en « pots intérieurs » de tulle de **0,3, 1,2 et 4,8 L** dans un même pot de 8,5 L (donc même température, eau et nutriments : seul le volume racinaire change) ; **−35 % de biomasse totale** entre 0,3 et 4,8 L ; la photosynthèse par unité de surface foliaire n'est presque pas touchée, **c'est la surface foliaire qui chute (limitation de puits)** ; feuilles moins résistantes à la forte lumière en petit volume ; plus de matière sèche allouée aux fruits. Confirme NeSmith 1992 et Zakaria 2020 avec un dispositif qui isole vraiment le volume.
+
+- [Raviteja et al. 2021 — Effect of container size and types on the root phenotypic characters of *Capsicum*](https://jhs.iihr.res.in/index.php/jhs/article/view/1606) — *Journal of Horticultural Sciences* 16(2), IIHR Bangalore (Inde), anglais, étude ★★ · Niveau B
+  · Droits : **réutilisable** (CC BY-NC-SA 4.0)
+  · Pages : « Choisir le volume du bac » (note)
+  · Ce qu'on y prend : seau de 32 cm de haut × 30 cm (≈ 23 kg de sol) jugé meilleur que tube PVC ou pot pour phénotyper les racines de 18 génotypes ; peu de chiffres exploitables, cité pour mémoire.
+
+- [Lang & Barnes 2023 — Clover cover crops as a living mulch for pepper production in eastern South Dakota: 2022 preliminary results](https://extension.sdstate.edu/clover-cover-crops-living-mulch-pepper-production-eastern-south-dakota-2022-preliminary-results) — South Dakota State University Extension (US), anglais, résultats d'essai (09/05/2023) ★★★ · Niveau A (essai contrôlé, première année)
+  · Droits : **inspiration seule** (© 2026 South Dakota Board of Regents)
+  · Pages : « Couverts végétaux », « Chop and drop », « Sol vivant pour piments »
+  · Ce qu'on y prend : trèfle rouge, blanc et blanc × kura comme paillis vivant sous piment, avec ou sans travail du sol, avec ou sans toile ; **sol nu : 1,5 fruit « US Fancy » et 3,2 « US 1 » par plante ; sous trèfle : 0,2-0,3 et 1,2-1,3, quelle que soit l'espèce ou la conduite** ; « le rendement a été pénalisé par le paillis vivant » ; les auteurs invitent à « accepter une perte de rendement possible » contre les bénéfices sol. En pleine terre, mais c'est la seule mesure trouvée d'un couvert vivant sous piment.
+
+- [Mejia Guerra, Salas Sanjuán & López 2018 — Evaluation of physicochemical properties and enzymatic activity of organic substrates during four crop cycles in soilless containers](https://doi.org/10.1002/fsn3.757) — *Food Science & Nutrition* 6(8):2066-2078, Université d'Almería (Espagne), anglais, étude ★★★ · [PMC6261231](https://pmc.ncbi.nlm.nih.gov/articles/PMC6261231/) · [PMID 30510708](https://pubmed.ncbi.nlm.nih.gov/30510708/) · Niveau A
+  · Droits : **réutilisable** (CC BY 4.0) — texte intégral lu via l'API XML d'Europe PMC ; PDF non récupérable au robot
+  · Pages : « Un sol qui produit depuis cinq ans : que faire ? », « No-till », « Vermicompost », « Réamender un living soil »
+  · Ce qu'on y prend : trois substrats **lombricompost : fibre de coco à 20/80, 40/60 et 60/40**, cultivés en conteneur sur quatre cycles successifs (melon, tomate, melon, laitue) sous serre, nourris au thé de lombricompost, **les racines de la culture précédente laissées dans le substrat** (le no-till en conteneur, version chercheurs) ; rendements plus élevés avec plus de lombricompost aux cycles 1-3 ; 20/80 a trop peu d'eau facilement disponible (25 %), 60/40 est trop dense (> 450 g/L) ; **le 40/60 garde des propriétés physiques, chimiques et enzymatiques adéquates « pour plus de quatre cycles » à condition de réapporter des suppléments organiques** ; cations et anions du substrat descendent sous les optima au fil des cycles → le réamendement n'est pas optionnel. Pas de piment, mais des solanacées et des cucurbitacées en conteneur : le meilleur analogue publié d'un bac réutilisé.
+
+### No-dig et sources francophones
+
+- [Charles Dowding — No Dig FAQs](https://charlesdowding.co.uk/blogs/no-dig-resources/faqs) — Charles Dowding (UK), anglais, FAQ ★★
+  · Droits : **inspiration seule** (© Charles Dowding)
+  · Pages : « No-till », « Compost », « Les erreurs du débutant en sol vivant », « Un sol qui produit depuis cinq ans »
+  · Ce qu'on y prend : **le compost « se tasse jusqu'aux trois quarts en un an » une fois mangé par la vie du sol** → on rajoute chaque année, on ne retire jamais ; première couche de 15 cm en trois tiers (fumier à demi décomposé, compost maison imparfait, compost du commerce) ; ensuite 2,5-4 cm à l'automne ; on sème et plante directement dans du compost mûr ; « après dix ans de no-dig, Homeacres est plus abondant que jamais » ; erreurs : compost livré encore chaud (50-60 °C), compost immature qui « devait être arrosé tous les jours », tamiser, bêcher ou fourcher.
+
+- [Strader — Organic No-Till Vegetable Garden Techniques](https://kenosha.extension.wisc.edu/files/2021/03/Organic-No-Till-Gardening-Techniques-Handout.pdf) — Claire Strader, University of Wisconsin Extension (US), anglais, diaporama PDF (2021) ★★
+  · Droits : **inspiration seule** (document d'extension publique, licence non précisée)
+  · Fichier : `no-till/uw-extension-strader-organic-no-till-garden-techniques.pdf` (dans le dossier de la page, hors git)
+  · Pages : « No-till », « Couverts végétaux », « Paillage protecteur »
+  · Ce qu'on y prend : le no-till potager tient en quatre pratiques — planches et allées permanentes (« ne jamais marcher dans la planche »), paillis, couverts, préparation sans retournement ; couverts recommandés avoine + pois (gèlent en hiver, deviennent paillis), seigle (à terminer sous bâche seulement), vesce velue ; **trèfle blanc « uniquement pour les allées : il envahit les planches et concurrence les légumes »** — même conclusion que l'essai SDSU sous piment.
+
+- [Redonnez vie au terreau de vos bacs et contenants](https://jardinierparesseux.com/redonnez-vie-au-terreau-de-vos-bacs-et-contenants/) — Mathieu Hodgson, Jardinier paresseux (Québec), français, article (27/04/2025) ★★
+  · Droits : **inspiration seule** (© Jardinier paresseux)
+  · Pages : « Passer du terreau au sol vivant », « Réamender un living soil », « Sol vivant et hivernage »
+  · Ce qu'on y prend : la version francophone « douce » de la réutilisation — retirer 10-30 % du vieux terreau et remplacer par terreau frais + compost mûr + engrais organique à libération lente (**≈ 1 part de compost pour 5 de terreau**) ; contrôler compaction, drainage, croûte de sels blanchâtre à gratter sur 2-3 cm, pH < 6 → dolomie ou farine de crabe ; vivaces en bac : 5-10 cm du haut renouvelés chaque année, rempotage tous les 3-5 ans ; paillis de feuilles broyées.
+
+- [6 principes pour maintenir le sol de vos pots de fleurs vivant](https://lepotagerminimaliste.fr/6-principes-maintenir-sol-pots-fleurs-vivant/) — Fabrice, Le Potager Minimaliste (France), français, article ★
+  · Droits : **inspiration seule** (© Le Potager Minimaliste)
+  · Pages : « Qu'est-ce que le living soil », « Le sol vivant, méthode paresseuse », « Sol vivant à petit budget »
+  · Ce qu'on y prend : six principes tenables en pot — eau régulière, équilibre matières fraîches / sèches, paillage, « agradation » (apports continus : lombricompostage, compostage de surface, purins), culture permanente (« un sol nu est un sol qui se dégrade »), non-agir (ne pas retourner ni gratter) ; geste concret : au repiquage, glisser des épluchures à distance des racines sous le paillis.
+
+- [What Is a Perched Water Table?](https://www.gardenmyths.com/perched-water-table/) — Robert Pavlis, Garden Myths (Canada), anglais, article (26/11/2024) ★★
+  · Droits : **inspiration seule** (© 2026 Garden Myths)
+  · Pages : « Choisir le volume du bac », « Living soil sur dalle béton », « Arroser un living soil »
+  · Ce qu'on y prend : la nappe perchée (couche saturée au fond de tout pot) ne dépend pas de la forme du pot mais **de la finesse des particules et de leur charge (tourbe, compost, argile la font monter)** ; une couche de gravier au fond ne la supprime pas, elle la remonte en volant du volume aux racines ; **un bac plus haut a la même épaisseur saturée, donc proportionnellement plus de sol aéré** — argument physique pour les bacs de 40-46 cm de haut (Grassroots, KiS) et contre les bacs larges et plats en sol vivant à forte part de tourbe.
+
+### Non lus ou inaccessibles (tracés pour ne pas les rouvrir)
+
+- [Comment avoir un terreau vivant dans une jardinière ?](https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/) — Jardinons Sol Vivant (France) : 503 à deux reprises (site indisponible), à réessayer — a priori la meilleure source francophone sur le sujet.
+- [Container planting: intuition vs. reality](https://gardenprofessors.com/container-planting-intuition-vs-reality/) — Garden Professors (Linda Chalker-Scott, WSU) : 403 au robot.
+- Forums Reddit (r/HotPeppers « living soil ») : domaine fermé aux agents ; forums thehotpepper toujours inaccessibles.
+- Pages BuildASoil vidéo (Go Pro Gardening no-till 1-6, SIP no-till) et pages vides (Radicle grow bag, Build a Blumat, Soil Mineral Balancing 101 = simple lien vers les feuilles de calcul de Steve Solomon) : listées ci-dessus, sans contenu texte exploitable.

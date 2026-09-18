@@ -22,3 +22,20 @@
 - [How to Re-Amend Your Soil](https://www.kisorganics.com/blogs/news/how-to-re-amend-your-soil) — KIS Organics (US), anglais, article (02/07/2018)
   · Droits : **inspiration seule** (© 2026 KiS Organics)
   · Ce qu'on y prend : en conteneur, fractionner l'apport (top-dress répété en floraison plutôt qu'une seule dose) plutôt que tout mettre à la construction.
+
+## Ajouts — recherche ciblée lot 5, no-till et super soil en grand conteneur (2026-09-19)
+
+Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.md` du domaine, section « lot 5 ». Ici : ce qui sert à cette page.
+
+- [What Should I Top Dress My Organic Grow With?](https://buildasoil.com/blogs/news/12456789-what-should-i-top-dress-my-organic-grow-with) — BuildASoil, 2014 · inspiration seule
+  · Ce qu'on y prend ici : la recette 2014 par 19 L (1 c. à s. kelp, 2 c. à s. arêtes de poisson, 4 c. à s. gypse, 1-2,5 cm de lombricompost, paillis), deux semaines avant la floraison ; « souvent inutile dans un sol bien construit, nécessaire surtout en petit conteneur » ; ratios avoués théoriques.
+
+- [BuildASoil Potting Soil Recipe 3.0](https://buildasoil.com/products/buildasoil-premium-potting-soil-version-3-0) — BuildASoil, fiche produit · inspiration seule
+  · Ce qu'on y prend ici : par pot de 57 L : ¼ tasse Craft Blend + ≈ 4 L de compost, à la transplantation puis à la floraison.
+
+- [The BuildASoil Way — Complete Schedule Calculator](https://buildasoil.com/pages/the-buildasoil-way-complete-schedule-calculator) — BuildASoil · inspiration seule
+  · Ce qu'on y prend ici : doses par surface : 2 c. à s./pied carré de Pushin P, 1 c. à s. d'Ocean Blend ; couche de compost « ¼ pouce, l'épaisseur basse ».
+
+- [Top Dressing: How to Feed Your Living Soil](https://ecothrive.co.uk/blogs/living-soil-academy/top-dressing-how-to-feed-your-living-soil) — Ecothrive Living Soil School, 28/03/2026 · inspiration seule
+  · Ce qu'on y prend ici : prémélanger 15-30 g d'amendement dans 100-200 ml de sol, incorporer sur 2-4 cm ; vitesses de libération : jours (insectes, sang), 1 semaine (frass, os), 2-3 semaines (luzerne, algues, neem) ; garder de la marge en haut du pot.
+
