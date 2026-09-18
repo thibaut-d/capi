@@ -1,0 +1,116 @@
+{
+  "source_file": "A4 Guide LED pour piments en étagère.png",
+  "format": "A4",
+  "title": "Guide de l'éclairage",
+  "subtitle": "Comment régler les LED selon la vie des piments",
+  "charter": "autre",
+  "family": "lumiere",
+  "plan_page_guess": "Quelle puissance de LED ?",
+  "summary": "Guide pratique pour régler l'intensité (dimmer) et la position des LED d'une étagère 150×40 cm selon le stade de la plante, avec priorité de placement au centre selon la variété et repères pour éviter le 100 %.",
+  "sections": [
+    {
+      "heading": "Guide de l'éclairage",
+      "block_type": "hero",
+      "items": [
+        { "icon": "regle", "keyword": "Étagère 150×40 cm", "value": "" },
+        { "icon": "led", "keyword": "8 barres LED", "value": "Centre plus lumineux" },
+        { "icon": "prise", "keyword": "Prise Tapo", "value": "" }
+      ],
+      "notes": "illustration pleine largeur d'une étagère avec 8 barres LED au-dessus d'une rangée de pots (du jeune plant à la plante fructifiée), icône prise connectée Tapo à droite « Tapo s'occupe du timing ! », sticky note « des graines aux piments avec Tylian ! »"
+    },
+    {
+      "heading": "Règles simples",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "horloge", "keyword": "Cycle conseillé", "value": "14 h de lumière / 10 h de nuit" },
+        { "icon": "soleil", "keyword": "Réglage principal", "value": "50 %" },
+        { "icon": "pousse", "keyword": "Jeunes plants", "value": "Plutôt sur les côtés" },
+        { "icon": "interdit", "keyword": "100 %", "value": "Rarement utile" },
+        { "icon": "prise", "keyword": "Exemple prise Tapo", "value": "20 h → 10 h" }
+      ],
+      "notes": "cinq tuiles en ligne"
+    },
+    {
+      "heading": "Stade / Position / Dimmer / Objectif",
+      "block_type": "stageTable",
+      "items": [
+        { "icon": "graine", "keyword": "Germination", "value": "N'importe où — Lampe inutile ou 10 % — Chaleur + germination" },
+        { "icon": "pousse", "keyword": "Sortie des cotylédons (0-5 cm)", "value": "Côtés ou centre si loin des LED — 10 % — Éviter que les plants filent" },
+        { "icon": "pousse", "keyword": "Jeunes plants (5-15 cm)", "value": "Plutôt sur les côtés — 50 % — Croissance compacte et tiges solides" },
+        { "icon": "ciseaux", "keyword": "Après taille / reprise", "value": "Côtés ou zone intermédiaire — 50 % — Reconstruire le feuillage" },
+        { "icon": "buisson", "keyword": "Buisson établi (15-25 cm)", "value": "Stripey / Reaper vers le centre — 50 % — Ramification + floraison" },
+        { "icon": "fleur", "keyword": "Floraison / fruits", "value": "Centre pour les plus gourmandes — 50 % — Alimenter fleurs et piments" }
+      ],
+      "notes": "tableau à cinq colonnes (Stade, Hauteur/aspect, Position, Dimmer, Objectif), six lignes"
+    },
+    {
+      "heading": "Qui va au centre en priorité ?",
+      "block_type": "rankingTable",
+      "items": [
+        { "icon": "1", "keyword": "Aji Fantasy Stripey", "value": "" },
+        { "icon": "2", "keyword": "Carolina Reaper", "value": "" },
+        { "icon": "3", "keyword": "Aji Charapita", "value": "" },
+        { "icon": "4", "keyword": "QuickFire", "value": "" }
+      ],
+      "notes": "quatre pots illustrés numérotés, note « on peut faire tourner les pots selon la charge en fleurs et en fruits »"
+    },
+    {
+      "heading": "Repères utiles",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "50 % suffit souvent", "value": "Pour toute la culture" },
+        { "icon": "coche", "keyword": "Le centre est bien plus fort", "value": "Que les côtés" },
+        { "icon": "coche", "keyword": "La lumière augmente avec la croissance", "value": "La plante se rapproche des LED" },
+        { "icon": "coche", "keyword": "Déplacer les pots plutôt que passer à 100 %", "value": "" },
+        { "icon": "coche", "keyword": "100 % en cas particulier", "value": "Plutôt sur les côtés" }
+      ],
+      "notes": "encadré avec schéma d'étagère annoté « côtés = 4 barres, centre = 8 barres » et flèches de lumière"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "10", "keyword": "10 %", "value": "Levée / tout jeunes plants" },
+        { "icon": "50", "keyword": "50 %", "value": "Réglage principal" },
+        { "icon": "cible", "keyword": "Centre", "value": "Stripey puis Reaper" },
+        { "icon": "etoile", "keyword": "100 %", "value": "Exceptionnel" }
+      ],
+      "notes": "quatre tuiles rouges en ligne"
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "feuille", "keyword": "Observer · Ajuster · Faire tourner les pots", "value": "" },
+        { "icon": "sourire", "keyword": "Tylian jardine malin !", "value": "" }
+      ],
+      "notes": "bandeau vert final"
+    }
+  ],
+  "images": [
+    { "subject": "étagère avec 8 barres LED au-dessus de pots à différents stades, du plant jeune au plant fructifié", "style": "illustration", "placement": "héros pleine largeur" },
+    { "subject": "quatre pots illustrés numérotés pour la priorité au centre", "style": "illustration", "placement": "section Qui va au centre" },
+    { "subject": "schéma d'étagère vue de côté avec flèches de lumière et barres comptées", "style": "schéma", "placement": "section Repères utiles" }
+  ],
+  "text_density": {
+    "word_count_estimate": 280,
+    "longest_text_block_words": 13,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "14 h de lumière / 10 h de nuit, réglage principal à 50 %",
+    "Jeunes plants sur les côtés, variétés gourmandes (Stripey, Reaper) au centre",
+    "Mieux vaut déplacer les pots que passer à 100 %",
+    "La lumière perçue augmente naturellement quand la plante grandit vers les LED"
+  ],
+  "keep": [
+    "le tableau stade → position → dimmer → objectif, très actionnable",
+    "le classement des variétés prioritaires pour le centre",
+    "le rappel final en quatre tuiles (10 % / 50 % / centre / 100 %)"
+  ],
+  "avoid": [
+    "six lignes × cinq colonnes dans le tableau central : dense pour une seule page, à répartir ou simplifier en mode débutant"
+  ],
+  "issues": [],
+  "language": "fr"
+}

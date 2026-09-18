@@ -1,0 +1,119 @@
+{
+  "source_file": "Mobile Guide hydroponique pour le piment.png",
+  "format": "Mobile",
+  "title": "Les systèmes hydroponiques",
+  "subtitle": "Pour cultiver le piment",
+  "charter": "creme-pinceau",
+  "family": "hydroponie",
+  "plan_page_guess": "Les systèmes hydroponiques",
+  "summary": "Compare quatre systèmes hydroponiques (substrat + goutte-à-goutte, DWC, Kratky, NFT) avec une note d'adaptation au piment sur 5, précise que la coco est un substrat et non un système, et recommande le substrat + goutte-à-goutte pour démarrer.",
+  "sections": [
+    {
+      "heading": "Les systèmes hydroponiques",
+      "block_type": "hero",
+      "items": [],
+      "notes": "photo héros rangée de plants de piments en culture hydroponique sous serre ; bulles 'Bien nourri, bien oxygéné !' et 'Des piments toute l'année !'"
+    },
+    {
+      "heading": "Substrat + goutte-à-goutte",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "goutte", "keyword": "Solution nutritive", "value": "" },
+        { "icon": "pompe", "keyword": "Pompe", "value": "Oui" },
+        { "icon": "piment", "keyword": "Adapté au piment", "value": "5/5" },
+        { "icon": "coche", "keyword": "Très bon support", "value": "" }
+      ],
+      "notes": "bandeau 'Le plus adapté !' ; photo de seau avec plant en substrat et tuyau goutte-à-goutte"
+    },
+    {
+      "heading": "DWC",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "goutte", "keyword": "Racines dans l'eau", "value": "" },
+        { "icon": "bulles", "keyword": "Bulleur", "value": "Oui" },
+        { "icon": "piment", "keyword": "Adapté au piment", "value": "4/5" },
+        { "icon": "coche", "keyword": "Très bon", "value": "" }
+      ],
+      "notes": "bandeau 'Racines heureuses !' ; photo de bac DWC avec racines visibles dans l'eau"
+    },
+    {
+      "heading": "Kratky",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "goutte", "keyword": "Eau qui descend", "value": "" },
+        { "icon": "prise", "keyword": "Pompe", "value": "Non" },
+        { "icon": "piment", "keyword": "Adapté au piment", "value": "3/5" },
+        { "icon": "coche", "keyword": "Possible", "value": "" }
+      ],
+      "notes": "bandeau 'Simple et efficace !' ; photo de bocal en verre avec racines"
+    },
+    {
+      "heading": "NFT",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "goutte", "keyword": "Fine couche d'eau", "value": "" },
+        { "icon": "pompe", "keyword": "Pompe", "value": "Oui" },
+        { "icon": "piment", "keyword": "Adapté au piment", "value": "2/5" },
+        { "icon": "croix", "keyword": "Peu adapté", "value": "" }
+      ],
+      "notes": "bandeau 'Circulation en continu !' ; photo de gouttière NFT avec plusieurs plants"
+    },
+    {
+      "heading": "À savoir",
+      "block_type": "important",
+      "items": [
+        { "icon": "coco", "keyword": "Coco = substrat", "value": "Pas un système seul" }
+      ],
+      "notes": "bandeau vert avec photo de noix de coco et fibre"
+    },
+    {
+      "heading": "Pour commencer",
+      "block_type": "rankingTable",
+      "items": [
+        { "icon": "1", "keyword": "Substrat + goutte-à-goutte", "value": "Le meilleur choix" },
+        { "icon": "2", "keyword": "DWC", "value": "Très bon" },
+        { "icon": "3", "keyword": "Kratky", "value": "Possible" },
+        { "icon": "4", "keyword": "NFT", "value": "Moins adapté" }
+      ],
+      "notes": "classement numéroté avec appréciation colorée"
+    },
+    {
+      "heading": "Le bon choix pour le piment",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "trophee", "keyword": "Substrat + goutte-à-goutte", "value": "" }
+      ],
+      "notes": "bandeau final rouge, photo de piments récoltés, signature 'De bonnes racines = de beaux piments !'"
+    }
+  ],
+  "images": [
+    { "subject": "rangée de plants de piments en culture hydroponique sous serre", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "seau avec plant en substrat et goutte-à-goutte", "style": "photo réaliste", "placement": "section 'Substrat + goutte-à-goutte'" },
+    { "subject": "bac DWC transparent avec racines immergées et bulleur", "style": "photo réaliste", "placement": "section DWC" },
+    { "subject": "bocal en verre méthode Kratky avec racines", "style": "photo réaliste", "placement": "section Kratky" },
+    { "subject": "gouttière NFT avec plusieurs jeunes plants", "style": "photo réaliste", "placement": "section NFT" },
+    { "subject": "piments rouges récoltés en tas", "style": "photo réaliste", "placement": "fin de fiche" }
+  ],
+  "text_density": {
+    "word_count_estimate": 130,
+    "longest_text_block_words": 4,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Substrat + goutte-à-goutte est le système le plus adapté au piment (5/5)",
+    "DWC est une bonne alternative simple avec bulleur",
+    "Kratky fonctionne sans pompe mais reste moins adapté (3/5)",
+    "NFT est peu adapté au piment (2/5)",
+    "La coco est un substrat, pas un système hydroponique à part entière"
+  ],
+  "keep": [
+    "la note d'adaptation au piment sur 5 pour chaque système, très lisible",
+    "le classement final numéroté 1 à 4",
+    "la précision 'coco = substrat, pas un système seul' qui évite une confusion fréquente"
+  ],
+  "avoid": [
+    "rien de notable, densité déjà très faible avec un format carte répétitif efficace"
+  ],
+  "issues": [],
+  "language": "fr"
+}

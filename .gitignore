@@ -1,10 +1,20 @@
-# Boîte d entrée du propriétaire : le markdown est versionné, pas les images (déjà dans docs/design/reference)
+# Boîte d'entrée du propriétaire : le markdown est versionné, pas les images (déjà dans docs/design/reference)
 ideas/**/*.png
 ideas/**/*.jpg
 ideas/**/*.jpeg
+
+# Sources de travail (fiches brouillon triées, documents trouvés sur internet) : on versionne les
+# readme.md, les descriptions JSON et les notes markdown avec URL ; jamais les fichiers lourds.
 sources/**/*.png
 sources/**/*.jpg
 sources/**/*.jpeg
+sources/**/*.webp
+sources/**/*.gif
+sources/**/*.pdf
+sources/**/*.zip
+sources/**/*.mp3
+sources/**/*.mp4
 
-# Fiches ChatGPT en vrac (8,8 Go)
+# Reste des fiches ChatGPT en vrac (mp3, zip)
 tmp/
+TODO-IMAGES.md

@@ -1,0 +1,120 @@
+{
+  "source_file": "Mobile Guide pratique pour mesurer l’humidité du sol.png",
+  "format": "Mobile",
+  "title": "Mesurer l'humidité du sol",
+  "subtitle": "Ne devine plus. Mesure !",
+  "charter": "creme-pinceau",
+  "family": "living-soil",
+  "plan_page_guess": "Mesurer l'humidité du sol",
+  "summary": "Guide living soil sur la mesure de l'humidité du sol : ne pas se fier aux apparences, les trois outils (doigt, sonde, tensiomètre), où placer la sonde, la notion de plusieurs zones dans un grand bac, l'importance de la profondeur, suivre une tendance plutôt qu'un chiffre isolé, et trois règles à retenir.",
+  "sections": [
+    {
+      "heading": "Ne te fie pas aux apparences",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "croix", "keyword": "Paillage sec", "value": "≠ sol sec" },
+        { "icon": "croix", "keyword": "Surface humide", "value": "≠ profondeur humide" },
+        { "icon": "croix", "keyword": "Plante qui flétrit", "value": "= trop tard" }
+      ],
+      "notes": "kicker « living soil », photo héros en haut : capteur d'humidité planté en terre près d'une pousse ; trois photos illustrant chaque cas ; bandeau vert « mesure dans le sol »"
+    },
+    {
+      "heading": "Les 3 façons de mesurer",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "main", "keyword": "Doigt / observation", "value": "Simple, approximatif" },
+        { "icon": "sonde", "keyword": "Sonde d'humidité", "value": "Facile à suivre" },
+        { "icon": "tensiometre", "keyword": "Tensiomètre", "value": "Mesure la disponibilité de l'eau" }
+      ],
+      "notes": "photo des trois outils posés côte à côte dans le sol"
+    },
+    {
+      "heading": "Où mettre la sonde ?",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "croix", "keyword": "Sous le paillage", "value": "" },
+        { "icon": "croix", "keyword": "Près d'un goutteur", "value": "" },
+        { "icon": "croix", "keyword": "Contre la paroi", "value": "" },
+        { "icon": "coche", "keyword": "Dans la zone racinaire", "value": "" }
+      ],
+      "notes": "photo de sonde plantée dans le sol près d'un jeune plant"
+    },
+    {
+      "heading": "Un grand bac = plusieurs zones",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "sonde", "keyword": "Sonde A", "value": "" },
+        { "icon": "sonde", "keyword": "Sonde B", "value": "" }
+      ],
+      "notes": "schéma d'un bac potager avec deux sondes à deux endroits différents ; bandeau vert « 1 point ≠ tout le bac »"
+    },
+    {
+      "heading": "La profondeur compte",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "point", "keyword": "Surface", "value": "Peut être sec" },
+        { "icon": "point", "keyword": "Milieu", "value": "Souvent idéal" },
+        { "icon": "point", "keyword": "Bas", "value": "Souvent plus humide" }
+      ],
+      "notes": "coupe de bac avec racines et trois points de mesure à différentes profondeurs ; bandeaux « un sol peut être différent selon la profondeur » et « la courbe > un chiffre isolé »"
+    },
+    {
+      "heading": "Regarde la tendance",
+      "block_type": "scale",
+      "items": [
+        { "icon": "courbe", "keyword": "Après arrosage", "value": "" },
+        { "icon": "courbe", "keyword": "La plante consomme", "value": "" },
+        { "icon": "courbe", "keyword": "Nouvel arrosage", "value": "" }
+      ],
+      "notes": "courbe d'humidité dans le temps avec trois points annotés"
+    },
+    {
+      "heading": "Tous les capteurs ne disent pas la même chose",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "capteur", "keyword": "Capteur d'humidité", "value": "Affiche un % (dépend du capteur et du sol)" },
+        { "icon": "tensiometre", "keyword": "Tensiomètre", "value": "Affiche une tension (kPa)" }
+      ],
+      "notes": "bandeau rouge « ne copie pas un seuil au hasard »"
+    },
+    {
+      "heading": "Retiens 3 règles",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "cible", "keyword": "Zone racinaire", "value": "Mesure au bon endroit" },
+        { "icon": "globe", "keyword": "Plusieurs points", "value": "1 point ≠ tout le bac" },
+        { "icon": "graphique", "keyword": "Suis la tendance", "value": "Pas un chiffre isolé" }
+      ],
+      "notes": "photo de racines en fin de fiche, tagline « Mieux mesurer pour mieux cultiver ! » et teaser « Prochaine fiche : le tensiomètre — l'eau vue par les racines »"
+    }
+  ],
+  "images": [
+    { "subject": "capteur d'humidité planté dans le sol près d'une jeune pousse", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "trois outils de mesure (sonde, tensiomètre, capteur) posés dans le sol", "style": "photo réaliste", "placement": "section les 3 façons de mesurer" },
+    { "subject": "bac potager avec deux sondes plantées à deux endroits", "style": "schéma", "placement": "section un grand bac = plusieurs zones" },
+    { "subject": "coupe de bac montrant racines et points de mesure à trois profondeurs", "style": "schéma", "placement": "section la profondeur compte" }
+  ],
+  "text_density": {
+    "word_count_estimate": 160,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Mesurer dans le sol, pas se fier aux apparences",
+    "Trois outils : doigt, sonde, tensiomètre",
+    "Mesurer dans la zone racinaire, à plusieurs points",
+    "Suivre la tendance plutôt qu'un chiffre isolé"
+  ],
+  "keep": [
+    "le tableau doigt / sonde / tensiomètre avec leurs limites",
+    "la courbe d'humidité dans le temps (après arrosage / la plante consomme / nouvel arrosage)",
+    "le teaser « prochaine fiche » en pied de page"
+  ],
+  "avoid": [
+    "plusieurs sections proches sur « où mesurer » (sonde, profondeur, grand bac) pourraient fusionner"
+  ],
+  "issues": [
+    "numérotation incohérente : deux bandeaux numérotés « 3. » (« Où mettre la sonde ? » et « La profondeur compte ») alors qu'un bandeau « 4. » (« Un grand bac = plusieurs zones ») s'intercale entre les deux"
+  ],
+  "language": "fr"
+}

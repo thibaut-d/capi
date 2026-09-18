@@ -1,0 +1,122 @@
+{
+  "source_file": "Mobile Mesurer l’humidité du sol vivant.png",
+  "format": "Mobile",
+  "title": "Mesurer l'humidité du sol",
+  "subtitle": "Ne devine plus, mesure !",
+  "charter": "creme-pinceau",
+  "family": "living-soil",
+  "plan_page_guess": "Mesurer l'humidité du sol",
+  "summary": "Explique pourquoi il ne faut pas se fier aux apparences pour juger l'humidité du sol, compare trois méthodes de mesure (doigt, sonde, tensiomètre), où placer la sonde, la nécessité de mesurer par zone dans un grand bac et par profondeur, l'intérêt de suivre une tendance plutôt qu'un chiffre isolé, et rappelle que les capteurs ne mesurent pas la même chose.",
+  "sections": [
+    {
+      "heading": "Mesurer l'humidité du sol",
+      "block_type": "hero",
+      "items": [
+        { "icon": "sonde", "keyword": "Ne devine plus, mesure !", "value": "" }
+      ],
+      "notes": "kicker 'LIVING SOIL', photo de plant de piment avec capteur d'humidité inséré dans le sol, bulle 'Un sol bien mesuré, des piments plus heureux !'"
+    },
+    {
+      "heading": "1. Ne te fie pas aux apparences",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "paillage", "keyword": "Paillage sec ≠ sol sec", "value": "Peut être humide en dessous" },
+        { "icon": "main", "keyword": "Surface humide ≠ profondeur humide", "value": "Le dessus peut tromper" },
+        { "icon": "plant-fletri", "keyword": "Plante qui flétrit = trop tard", "value": "Mesure avant d'avoir des signes" }
+      ],
+      "notes": "trois photos (paillage, main dans le sol, plant flétri) ; encart vert 'Mesure dans le sol, pas avec les yeux !'"
+    },
+    {
+      "heading": "2. Les 3 façons de mesurer",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "main", "keyword": "Doigt / observation", "value": "Simple et gratuit — donne une idée / peu précis" },
+        { "icon": "sonde", "keyword": "Sonde d'humidité", "value": "Facile à suivre — lecture rapide, pratique / varie selon capteur et sol" },
+        { "icon": "tensiometre", "keyword": "Tensiomètre", "value": "Plus précis — mesure la disponibilité de l'eau, idéal pour l'arrosage / demande un peu plus d'installation" }
+      ],
+      "notes": "trois lignes avec coches vertes et croix rouges"
+    },
+    {
+      "heading": "3. Où mettre la sonde ?",
+      "block_type": "important",
+      "items": [
+        { "icon": "croix", "keyword": "Sous le paillage", "value": "Mesure faussée" },
+        { "icon": "croix", "keyword": "Près d'un goutteur", "value": "Trop humide" },
+        { "icon": "croix", "keyword": "Contre la paroi", "value": "Peu représentatif" },
+        { "icon": "coche", "keyword": "Dans la zone racinaire", "value": "Meilleure mesure" }
+      ],
+      "notes": "coupe de sol avec quatre sondes positionnées différemment ; encart 'Conseil : enfonce la sonde dans le sol, pas dans le paillage !'"
+    },
+    {
+      "heading": "4. Un grand bac = plusieurs zones",
+      "block_type": "important",
+      "items": [
+        { "icon": "sonde", "keyword": "Sonde A / B / C", "value": "Un grand bac peut être humide ici et sec ailleurs" }
+      ],
+      "notes": "schéma de bac avec trois plants et trois sondes ; encart '1 point ≠ tout le bac'"
+    },
+    {
+      "heading": "5. La profondeur compte",
+      "block_type": "important",
+      "items": [
+        { "icon": "surface", "keyword": "Surface", "value": "Peut être sèche" },
+        { "icon": "milieu", "keyword": "Milieu", "value": "Souvent idéale" },
+        { "icon": "bas", "keyword": "Bas", "value": "Souvent plus humide" }
+      ],
+      "notes": "coupe de sol avec trois niveaux ; encart rouge 'Un même bac peut avoir des humidités différentes selon la profondeur'"
+    },
+    {
+      "heading": "6. Regarde la tendance",
+      "block_type": "important",
+      "items": [
+        { "icon": "courbe", "keyword": "Après arrosage → la plante consomme → nouvel arrosage → la plante consomme", "value": "" }
+      ],
+      "notes": "courbe d'humidité en dents de scie ; encart 'La courbe > un chiffre isolé — observe l'évolution dans le temps'"
+    },
+    {
+      "heading": "7. Tous les capteurs ne disent pas la même chose",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "sonde", "keyword": "Capteur d'humidité", "value": "Affiche un %, dépend du capteur et du sol" },
+        { "icon": "tensiometre", "keyword": "Tensiomètre", "value": "Affiche une tension (kPa), mesure la disponibilité de l'eau" }
+      ],
+      "notes": "encart rouge 'Ne copie pas un seuil au hasard — chaque sol est différent, apprends à connaître le tien'"
+    },
+    {
+      "heading": "8. Retiens 3 règles",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "cible", "keyword": "Zone racinaire", "value": "Mesure au bon endroit" },
+        { "icon": "globe", "keyword": "Plusieurs points", "value": "1 point ≠ tout le bac" },
+        { "icon": "fleche-hausse", "keyword": "Suis la tendance", "value": "Pas un chiffre isolé" }
+      ],
+      "notes": "trois colonnes ; photo finale de racines et ver de terre avec texte 'Un sol compris, des plantes plus heureuses !' et encart 'Prochaine fiche : Le tensiomètre — L'eau vue par les racines'"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment avec capteur d'humidité inséré dans le sol", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "coupes de sol montrant le placement de sondes à différents endroits et profondeurs", "style": "schéma", "placement": "sections 3 à 5" },
+    { "subject": "racines et ver de terre en gros plan", "style": "photo réaliste", "placement": "bas de page" }
+  ],
+  "text_density": {
+    "word_count_estimate": 260,
+    "longest_text_block_words": 10,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Ne pas juger l'humidité du sol par les apparences (paillage sec, surface humide)",
+    "Trois méthodes : doigt (simple, imprécis), sonde (pratique), tensiomètre (précis, mesure la disponibilité de l'eau)",
+    "Placer la sonde dans la zone racinaire, pas sous le paillage ni contre la paroi",
+    "Un grand bac a plusieurs zones et plusieurs profondeurs d'humidité différentes",
+    "Suivre la tendance dans le temps plutôt qu'un chiffre isolé"
+  ],
+  "keep": [
+    "les trois photos « ne te fie pas aux apparences » très parlantes",
+    "le renvoi vers la fiche suivante « Le tensiomètre » en pied de page"
+  ],
+  "avoid": [
+    "neuf sections numérotées à la suite : très long pour un format mobile, à découper en plusieurs fiches ou raccourcir"
+  ],
+  "issues": [],
+  "language": "fr"
+}

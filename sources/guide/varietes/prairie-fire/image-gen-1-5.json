@@ -1,0 +1,108 @@
+{
+  "source_file": "A4 image-gen-1(5).png",
+  "format": "A4",
+  "title": "Prairie Fire",
+  "subtitle": "Fiche pour choisir ton piment",
+  "charter": "enfant-cadres",
+  "family": "variete",
+  "plan_page_guess": "",
+  "summary": "Fiche variété Prairie Fire (version buisson compact 20-35 cm, 40 000-70 000 SHU) : très décorative, ultra productive, goût simple, classée 21e/22 au goût.",
+  "sections": [
+    {
+      "heading": "Prairie Fire",
+      "block_type": "hero",
+      "items": [
+        { "icon": "pousse", "keyword": "Petit piment, grand plaisir !", "value": "" },
+        { "icon": "couronne", "keyword": "Goût #21", "value": "" },
+        { "icon": "soleil", "keyword": "Un feu d'artifice compact, très décoratif !", "value": "" }
+      ],
+      "notes": "bandeau jaune titre, illustration du buisson en pot couvert de petits piments rouges/oranges/jaunes dressés, légende 'Un mini buisson flamboyant et très décoratif !'"
+    },
+    {
+      "heading": "Évaluations",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "info", "keyword": "Score sous étagère", "value": "0/5" },
+        { "icon": "coeur", "keyword": "Goût", "value": "2/5" },
+        { "icon": "piment", "keyword": "Force Scoville", "value": "4/5" },
+        { "icon": "eclair", "keyword": "Rapidité", "value": "4/5" },
+        { "icon": "pousse", "keyword": "Facilité de culture", "value": "4/5" },
+        { "icon": "pouce", "keyword": "Productivité", "value": "5/5" },
+        { "icon": "pot", "keyword": "Sous étagère (30 cm)", "value": "5/5" },
+        { "icon": "montagne", "keyword": "Extérieur Auvergne", "value": "3/5" }
+      ],
+      "notes": "colonne de droite, chaque ligne a une fraction écrite (X/5) en plus des icônes ; 'Score sous étagère' apparaît en doublon avec 'Sous étagère (30 cm)' plus bas, sans valeur claire pour la première occurrence"
+    },
+    {
+      "heading": "Informations générales",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "regle", "keyword": "Hauteur naturelle", "value": "20–35 cm" },
+        { "icon": "flamme", "keyword": "Scoville", "value": "40 000–70 000 SHU" }
+      ],
+      "notes": "deux puces sous le tableau d'évaluations"
+    },
+    {
+      "heading": "Saveurs",
+      "block_type": "tintedPanel",
+      "items": [
+        { "icon": "agrume", "keyword": "Saveurs", "value": "Piquant sec et assez simple, avec un profil surtout ornemental" }
+      ],
+      "notes": "bloc orange, colonne de gauche du bas de page"
+    },
+    {
+      "heading": "Avantages",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Port nain remarquable", "value": "" },
+        { "icon": "coche", "keyword": "Ultra décoratif", "value": "" },
+        { "icon": "coche", "keyword": "Excellent pour une étagère", "value": "" }
+      ],
+      "notes": "bloc vert, colonne du milieu"
+    },
+    {
+      "heading": "Inconvénients",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "croix", "keyword": "Goût assez simple", "value": "" },
+        { "icon": "croix", "keyword": "Plus ornemental que gastronomique", "value": "" },
+        { "icon": "croix", "keyword": "Moins intéressant en cuisine", "value": "" }
+      ],
+      "notes": "bloc rouge, colonne de droite"
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "feuille", "keyword": "Classement goût : 21/22", "value": "" },
+        { "icon": "coeur", "keyword": "Les piments font la vie plus belle !", "value": "" }
+      ],
+      "notes": "bandeau final avec double motif feuille"
+    }
+  ],
+  "images": [
+    { "subject": "buisson compact en pot terre cuite couvert de petits piments dressés rouges, oranges et jaunes, fleurs blanches", "style": "illustration réaliste", "placement": "en-tête, à droite du titre" },
+    { "subject": "cinq petits piments détachés dont un coupé montrant les graines", "style": "illustration réaliste", "placement": "sous l'illustration du plant" }
+  ],
+  "text_density": {
+    "word_count_estimate": 80,
+    "longest_text_block_words": 9,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Variété très décorative et productive, pensée pour l'étagère",
+    "Goût simple, avant-dernière au classement (21e/22)",
+    "Port très compact (20-35 cm)"
+  ],
+  "keep": [
+    "le trio avantages/saveurs/inconvénients en trois cadres de couleur (orange/vert/rouge)",
+    "les fractions X/5 écrites en clair à côté de chaque rangée d'icônes"
+  ],
+  "avoid": [
+    "la ligne 'Score sous étagère' en tête de tableau qui fait doublon avec 'Sous étagère (30 cm)' plus bas, sans valeur associée : source de confusion"
+  ],
+  "issues": [
+    "ligne 'Score sous étagère' sans icônes ni valeur visibles, doublon apparent avec 'Sous étagère (30 cm)'"
+  ],
+  "language": "fr"
+}

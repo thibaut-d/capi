@@ -1,0 +1,17 @@
+# Cultiver en coco
+
+Domaine 12 — Coco · niveau 1 (débutant, l'enfant) · portée universelle (toute plante, bloc « pour le piment »)
+
+Présente la coco comme un substrat léger fait de fibre de noix de coco, qui retient bien l'eau et l'air mais ne nourrit presque pas la plante : tout l'engrais doit être apporté à chaque arrosage. Message clé pour l'enfant : la coco est comme un pot vide qu'on nourrit soi-même. Forme : PICTO + comparaison rapide avec le terreau en une phrase.
+
+## Fiches brouillon (3)
+
+- **Cultiver un piment en coco** — `Mobile Cultiver un piment en coco.png` · Mobile · densité faible
+  Explique la culture en fibre de coco : différence avec la terre, principe humide/aéré, arrosage systématique eau+A+B, cibles pH et EC par stade, notion de runoff, lecture du pot, calcium/magnésium et cinq erreurs à éviter.
+  Messages : La coco n'est pas de la terre : c'est un support, pas une réserve · Toujours A puis B, jamais concentrés ensemble · pH cible ≈ 5,8, EC croît avec le stade (1,0 à 2,2 mS/cm) · Comparer EC entrée et EC sortie (runoff) pour repérer l'accumulation de sels
+- **Débuter en coco** — `Mobile Guide de culture des piments en coco.png` · Mobile · densité faible
+  Introduction à la culture en coco : différence avec la terre, avantages du substrat, arrosage en 4 gestes, gestion de l'humidité, drainage obligatoire et kit de départ.
+  Messages : La coco est un support inerte, contrairement à la terre qui nourrit · Toujours apporter l'engrais A+B à chaque arrosage · Garder la coco régulièrement humide, pas de cycle sec/mouillé · Drainage obligatoire : pot percé
+- **Débuter en coco** — `Mobile Guide ultime pour cultiver les piments en coco.png` · Mobile · densité faible
+  Guide de démarrage en coco : coco vs terre/terreau, pourquoi la coco est un substrat idéal, l'arrosage en 4 gestes (eau, engrais A+B, EC, pH), l'importance de ne jamais laisser sécher, la nécessité d'un bon drainage, le kit de départ, et trois points à retenir.
+  Messages : La coco n'est qu'un support : la nutrition vient entièrement de l'engrais · Garder la coco régulièrement humide, jamais sèche · Vérifier EC et pH à chaque arrosage · Toujours un pot percé, jamais d'eau stagnante

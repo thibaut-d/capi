@@ -1,0 +1,80 @@
+{
+  "source_file": "A4 image-gen-4(20260913-022550).png",
+  "format": "A4",
+  "title": "Huile pimentée",
+  "subtitle": "Pour pizza, pâtes et cuisine.",
+  "charter": "enfant-cadres",
+  "family": "cuisine",
+  "plan_page_guess": "Huile pimentée",
+  "summary": "Recette en 3 étapes pour préparer une huile pimentée maison à partir de piments bien secs, avec un avertissement sur le piment frais et des suggestions de plats.",
+  "sections": [
+    {
+      "heading": "Huile pimentée",
+      "block_type": "hero",
+      "items": [
+        { "icon": "bouteille", "keyword": "Bouteille d'huile pimentée", "value": "" }
+      ],
+      "notes": "titre avec emoji pizza et flamme, tags 'Simple Facile Délicieuse !', bulle 'Un peu de piquant dans vos plats !'"
+    },
+    {
+      "heading": "Comment ?",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Prendre du piment parfaitement sec", "value": "" },
+        { "icon": "2", "keyword": "Mettre dans l'huile", "value": "" },
+        { "icon": "3", "keyword": "Laisser parfumer", "value": "2 à 4 semaines" }
+      ],
+      "notes": "trois cases reliées par des flèches, horloge illustrant le temps de macération, note 'Plus on attend, plus c'est savoureux !', 'Goûter de temps en temps.'"
+    },
+    {
+      "heading": "Piment sec vs piment frais",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "Se conserve à température ambiante", "value": "" },
+        { "icon": "coche", "keyword": "Donne du goût", "value": "" },
+        { "icon": "coche", "keyword": "Parfait pour une huile maison", "value": "" },
+        { "icon": "croix", "keyword": "Piment frais dans l'huile", "value": "pas pour une conservation à température ambiante" }
+      ],
+      "notes": "deux colonnes opposées, verte 'Piment sec' avec coches et rose 'Piment frais dans l'huile' avec croix"
+    },
+    {
+      "heading": "Délicieuse sur...",
+      "block_type": "examples",
+      "items": [
+        { "icon": "photo", "keyword": "Pizza", "value": "" },
+        { "icon": "photo", "keyword": "Pâtes", "value": "" },
+        { "icon": "photo", "keyword": "Viande", "value": "" },
+        { "icon": "photo", "keyword": "Poulet", "value": "" }
+      ],
+      "notes": "quatre photos de plats nommées"
+    },
+    {
+      "heading": "La petite touche qui change tout !",
+      "block_type": "tagline",
+      "items": [],
+      "notes": "bandeau de conclusion, mots-clés 'Goûter Découvrir Respecter Se faire plaisir !', 'Bon appétit !'"
+    }
+  ],
+  "images": [
+    { "subject": "piments secs, bouteille d'huile avec piments infusés, cuillère avec piment", "style": "illustration colorée", "placement": "section Comment ?" },
+    { "subject": "pizza, pâtes, steak, poulet grillé", "style": "illustration réaliste sur fond blanc", "placement": "section Délicieuse sur..." }
+  ],
+  "text_density": {
+    "word_count_estimate": 100,
+    "longest_text_block_words": 8,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Utiliser du piment bien sec, jamais frais, pour une huile pimentée conservée à température ambiante",
+    "Laisser infuser 2 à 4 semaines pour plus de saveur"
+  ],
+  "keep": [
+    "l'opposition claire piment sec (bon) / piment frais (à éviter) avec coche/croix, cohérente avec les autres fiches",
+    "le délai d'infusion donné en semaines, concret et actionnable"
+  ],
+  "avoid": [],
+  "issues": [
+    "la raison de sécurité derrière 'piment sec obligatoire' (risque microbiologique d'une huile aromatisée à température ambiante) n'est pas expliquée, seulement la conséquence pratique"
+  ],
+  "language": "fr"
+}

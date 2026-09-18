@@ -1,0 +1,126 @@
+{
+  "source_file": "A4 Ajuster le pH _ guide pratique.png",
+  "format": "A4",
+  "title": "Ajuster le pH",
+  "subtitle": "Bio·pH+ / Bio·pH- — Le bon pH aide tes plantes à bien absorber les nutriments",
+  "charter": "enfant-cadres",
+  "family": "ph-ec",
+  "plan_page_guess": "",
+  "summary": "Guide pratique en 4 étapes numérotées pour mesurer et corriger le pH d'une solution nutritive avec des correcteurs Bio·pH+/-, plus un tableau de dosage par volume, deux exemples chiffrés avant/après et trois points à retenir.",
+  "sections": [
+    {
+      "heading": "En-tête",
+      "block_type": "hero",
+      "items": [
+        { "icon": "cible", "keyword": "Cible", "value": "pH 6,2–6,5" },
+        { "icon": "flacon-plus", "keyword": "Bio·pH+", "value": "augmente le pH" },
+        { "icon": "flacon-moins", "keyword": "Bio·pH-", "value": "diminue le pH" }
+      ],
+      "notes": "photos des deux flacons de produit en haut de la fiche"
+    },
+    {
+      "heading": "1. Prépare",
+      "block_type": "steps",
+      "items": [
+        { "icon": "verre", "keyword": "Eau + engrais d'abord", "value": "" },
+        { "icon": "regle", "keyword": "Doses repères", "value": "1 à 5 L" },
+        { "icon": "melange", "keyword": "Bien mélanger", "value": "" }
+      ],
+      "notes": "illustration d'un verre doseur gradué et d'un flacon d'engrais versés dans un seau"
+    },
+    {
+      "heading": "2. Mesure",
+      "block_type": "steps",
+      "items": [
+        { "icon": "goutte", "keyword": "Rincer la sonde à l'eau propre", "value": "" },
+        { "icon": "ph-metre", "keyword": "Plonger dans la solution", "value": "" },
+        { "icon": "sablier", "keyword": "Attendre que la valeur se stabilise", "value": "" },
+        { "icon": "ecran", "keyword": "Exemple de lecture", "value": "6,4" }
+      ],
+      "notes": "illustration d'un pH-mètre électronique jaune plongé dans un verre"
+    },
+    {
+      "heading": "3. Corrige",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "fleche-haut", "keyword": "pH trop haut (> 6,5)", "value": "utilise Bio·pH-" },
+        { "icon": "fleche-bas", "keyword": "pH trop bas (< 6,2)", "value": "utilise Bio·pH+" }
+      ],
+      "notes": "deux flacons illustrés côte à côte selon le sens de correction"
+    },
+    {
+      "heading": "4. Mélange 10 s → Remesure",
+      "block_type": "steps",
+      "items": [
+        { "icon": "chrono", "keyword": "Mélanger 10 secondes", "value": "" },
+        { "icon": "repeter", "keyword": "Recommencer par petites doses si besoin", "value": "" },
+        { "icon": "coche", "keyword": "Cible atteinte", "value": "6,2–6,5" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Dosage",
+      "block_type": "dosageTable",
+      "items": [
+        { "icon": "seringue", "keyword": "Seringue graduée", "value": "1 mL" },
+        { "icon": "flacon-moins", "keyword": "Bio·pH-", "value": "0,1 mL/L ≈ -0,5 pH" },
+        { "icon": "flacon-plus", "keyword": "Bio·pH+", "value": "0,1 mL/L ≈ +0,1 pH" }
+      ],
+      "notes": "avertissement encadré : 'Bio·pH- est beaucoup plus puissant à dose égale ! Corrige par petites étapes et contrôle toujours au pH-mètre.'"
+    },
+    {
+      "heading": "Dose par étape",
+      "block_type": "dosageTable",
+      "items": [
+        { "icon": "tableau", "keyword": "1 L", "value": "0,1 mL" },
+        { "icon": "tableau", "keyword": "5 L", "value": "0,5 mL" },
+        { "icon": "tableau", "keyword": "10 L", "value": "1,0 mL" }
+      ],
+      "notes": "note sous le tableau : 'Même dose en mL/L, effet différent pour + et -.'"
+    },
+    {
+      "heading": "Exemples",
+      "block_type": "examples",
+      "items": [
+        { "icon": "coche", "keyword": "7,1 (trop haut)", "value": "Bio·pH- → 10 s → 6,4" },
+        { "icon": "coche", "keyword": "5,9 (trop bas)", "value": "Bio·pH+ → 10 s → 6,3" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "À retenir !",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "numero", "keyword": "Engrais d'abord, pH à la fin", "value": "" },
+        { "icon": "croix", "keyword": "Jamais pur directement dans le substrat", "value": "toujours dilué dans l'eau d'abord" },
+        { "icon": "numero", "keyword": "Petite dose → mélange → mesure", "value": "" }
+      ],
+      "notes": "trois encarts colorés en bas de page"
+    }
+  ],
+  "images": [
+    { "subject": "flacons Bio·pH+ et Bio·pH-", "style": "illustration produit réaliste", "placement": "en-tête" },
+    { "subject": "pH-mètre électronique, verres doseurs, seringue graduée", "style": "illustration schématique colorée", "placement": "réparties dans les 4 étapes et la section dosage" }
+  ],
+  "text_density": {
+    "word_count_estimate": 260,
+    "longest_text_block_words": 10,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Toujours mesurer le pH après avoir ajouté l'engrais, jamais avant",
+    "Corriger par petites doses (0,1 mL/L) puis remesurer après 10 secondes de mélange",
+    "Bio·pH- est beaucoup plus puissant que Bio·pH+ à dose égale",
+    "Cible : pH 6,2–6,5"
+  ],
+  "keep": [
+    "le protocole en 4 étapes numérotées, très visuel",
+    "le tableau de dose par volume (1 L / 5 L / 10 L)",
+    "les deux exemples chiffrés avant/après qui rendent le geste concret"
+  ],
+  "avoid": [
+    "deux produits propriétaires nommés (Bio·pH+/-) alors que le geste décrit est générique à tout correcteur de pH"
+  ],
+  "issues": [],
+  "language": "fr"
+}

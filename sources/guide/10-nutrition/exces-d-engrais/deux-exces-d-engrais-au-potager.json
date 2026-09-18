@@ -1,0 +1,93 @@
+{
+  "source_file": "A4 Deux excès d'engrais au potager.png",
+  "format": "A4",
+  "title": "Piment : trop d'engrais / pas assez d'engrais",
+  "subtitle": "Les 2 peuvent bloquer la croissance !",
+  "charter": "enfant-cadres",
+  "family": "nutrition",
+  "plan_page_guess": "Excès d'engrais",
+  "summary": "Fiche à deux colonnes comparant les signes d'un manque d'engrais (feuilles pâles, croissance lente, peu de fruits, bas qui jaunit) et d'un excès d'engrais (pointes brûlées, vert foncé, feuilles tordues, trop de sels) chez le piment en pot, avec pour chaque cas une conduite à tenir et un encart final résumant le signe clé.",
+  "sections": [
+    {
+      "heading": "Piment : trop d'engrais / pas assez d'engrais",
+      "block_type": "hero",
+      "items": [
+        { "icon": "info", "keyword": "Les 2 peuvent bloquer la croissance !", "value": "" }
+      ],
+      "notes": "titre bicolore (orange/vert) avec deux piments en icônes de part et d'autre"
+    },
+    {
+      "heading": "Pas assez d'engrais",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "feuille-pale", "keyword": "Feuilles pâles", "value": "" },
+        { "icon": "escargot", "keyword": "Croissance lente", "value": "" },
+        { "icon": "piment", "keyword": "Peu de fruits", "value": "" },
+        { "icon": "feuille-jaune", "keyword": "Bas qui jaunit", "value": "" }
+      ],
+      "notes": "colonne verte, photo de plant avec quatre gros plans de feuilles reliés par des flèches"
+    },
+    {
+      "heading": "Trop d'engrais",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "feuille-brulee", "keyword": "Pointes brûlées", "value": "" },
+        { "icon": "feuille-foncee", "keyword": "Vert foncé", "value": "" },
+        { "icon": "feuille-tordue", "keyword": "Feuilles tordues", "value": "" },
+        { "icon": "sel", "keyword": "Trop de sels", "value": "" }
+      ],
+      "notes": "colonne rouge, photo de plant plus dense et foncé avec quatre gros plans de feuilles/substrat reliés par des flèches"
+    },
+    {
+      "heading": "Que faire ? (pas assez)",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "engrais", "keyword": "Nourrir", "value": "" },
+        { "icon": "engrais", "keyword": "Dose normale", "value": "" }
+      ],
+      "notes": "encart vert sous la colonne gauche"
+    },
+    {
+      "heading": "Que faire ? (trop)",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "arrosoir", "keyword": "Rincer", "value": "" },
+        { "icon": "fleche-bas", "keyword": "Baisser la dose", "value": "" },
+        { "icon": "sablier", "keyword": "Attendre", "value": "" }
+      ],
+      "notes": "encart rouge/orange sous la colonne droite"
+    },
+    {
+      "heading": "Le signe clé",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "feuille-pale", "keyword": "Pâle", "value": "= pas assez" },
+        { "icon": "feuille-brulee", "keyword": "Brûlé", "value": "= trop d'engrais" }
+      ],
+      "notes": "bandeau final vert, deux photos de feuilles côte à côte avec loupe et consigne « regarde la couleur ET les pointes »"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment en pot aux feuilles pâles et jaunies (manque d'engrais)", "style": "photo réaliste", "placement": "colonne gauche" },
+    { "subject": "plant de piment en pot vert foncé aux pointes brûlées (excès d'engrais)", "style": "photo réaliste", "placement": "colonne droite" },
+    { "subject": "gros plans de feuilles et de substrat blanchi de sels", "style": "photo réaliste", "placement": "cercles autour de chaque plant" }
+  ],
+  "text_density": {
+    "word_count_estimate": 60,
+    "longest_text_block_words": 4,
+    "verdict": "très faible"
+  },
+  "key_messages": [
+    "Manque et excès d'engrais bloquent tous deux la croissance",
+    "Manque : feuilles pâles, croissance lente, peu de fruits, jaunissement par le bas",
+    "Excès : pointes brûlées, feuillage très foncé, feuilles tordues, dépôt de sels en surface",
+    "Signe clé : pâle = pas assez, brûlé = trop"
+  ],
+  "keep": [
+    "le duo de colonnes symétriques avec photo centrale et 4 symptômes en médaillons fléchés",
+    "l'encart final « le signe clé » qui résume tout en une opposition simple"
+  ],
+  "avoid": [],
+  "issues": [],
+  "language": "fr"
+}

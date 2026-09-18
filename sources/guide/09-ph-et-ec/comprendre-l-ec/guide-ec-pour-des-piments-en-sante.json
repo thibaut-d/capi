@@ -1,0 +1,99 @@
+{
+  "source_file": "Mobile Guide EC pour des piments en santé.png",
+  "format": "Mobile",
+  "title": "Comprendre l'EC",
+  "subtitle": "La concentration de ta solution",
+  "charter": "creme-pinceau",
+  "family": "ph-ec",
+  "plan_page_guess": "Comprendre l'EC",
+  "summary": "Définit l'EC comme mesure de la concentration en sels dissous, explique la méthode de mesure (eau, ajout A+B, lecture au EC-mètre), donne les plages recommandées par stade du piment, illustre que plus haut n'est pas mieux, et résume les points clés.",
+  "sections": [
+    {
+      "heading": "Comprendre l'EC — la concentration de ta solution",
+      "block_type": "hero",
+      "items": [
+        { "icon": "photo", "keyword": "EC-mètre Apera affichant 2,0 mS/cm devant des piments", "value": "" }
+      ],
+      "notes": "surtitre 'Guide culture piments' ; encart vert 'Un outil simple pour des plantes en pleine santé !' ; accroche 'Contrôle aujourd'hui, de beaux piments demain !'"
+    },
+    {
+      "heading": "1. Qu'est-ce que l'EC ?",
+      "block_type": "definition",
+      "items": [
+        { "icon": "eclair", "keyword": "EC = concentration en sels dissous", "value": "Elle mesure la force de ta solution nutritive" },
+        { "icon": "coche", "keyword": "C'est un indicateur", "value": "Simple, rapide, indispensable" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "2. Comment mesurer ?",
+      "block_type": "steps",
+      "items": [
+        { "icon": "verre", "keyword": "Mesure ton eau", "value": "EC de départ" },
+        { "icon": "bouteille", "keyword": "Ajoute A + B", "value": "Mélange bien" },
+        { "icon": "telephone", "keyword": "Mesure l'EC finale", "value": "Ajuste si besoin" }
+      ],
+      "notes": "alerte rouge 'Toujours le même volume de A et de B.'"
+    },
+    {
+      "heading": "3. Plages d'EC recommandées (piments)",
+      "block_type": "dosageTable",
+      "items": [
+        { "icon": "plant", "keyword": "Jeune plant (démarrage)", "value": "0,8 – 1,2 mS/cm — dose douce, racines sensibles" },
+        { "icon": "feuille", "keyword": "Croissance (plante bien installée)", "value": "1,3 – 1,7 mS/cm — croissance active, plante solide" },
+        { "icon": "fleur", "keyword": "Premières fleurs (début floraison)", "value": "1,6 – 2,0 mS/cm — on augmente progressivement" },
+        { "icon": "piment", "keyword": "Fructification (fruits en formation)", "value": "1,8 – 2,3 mS/cm — besoins plus élevés" },
+        { "icon": "piment", "keyword": "Pleine production (plante adulte)", "value": "2,0 – 2,5 mS/cm — production maximale" }
+      ],
+      "notes": "cinq lignes avec photo du stade en vignette et code couleur croissant (bleu à rouge)"
+    },
+    {
+      "heading": "4. Plus haut ≠ mieux",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "coche", "keyword": "Croissance régulière, feuilles vertes, bons fruits", "value": "" },
+        { "icon": "croix", "keyword": "Trop concentré, feuilles abîmées, croissance ralentie, moins de fruits", "value": "" }
+      ],
+      "notes": "deux photos de plants comparés côte à côte"
+    },
+    {
+      "heading": "5. À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "eclair", "keyword": "L'EC mesure la concentration en sels dissous", "value": "" },
+        { "icon": "feuille", "keyword": "La cible évolue avec le stade de la plante", "value": "" },
+        { "icon": "goutte", "keyword": "L'eau de départ compte", "value": "elle a déjà une EC" },
+        { "icon": "engrenage", "keyword": "On ajuste si besoin", "value": "selon la plante et l'environnement" },
+        { "icon": "alerte", "keyword": "Trop concentré = stress pour la plante", "value": "" }
+      ],
+      "notes": "encart jaune post-it 'Des piments en bonne santé, c'est plus de récoltes !'"
+    }
+  ],
+  "images": [
+    { "subject": "EC-mètre Apera affichant 2,0 mS/cm devant des piments rouges", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "verre d'eau, bouteilles Plagron A/B, EC-mètre", "style": "photo réaliste", "placement": "section 2" },
+    { "subject": "cinq photos de stades de culture (jeune plant à pleine production)", "style": "photo réaliste", "placement": "section 3" },
+    { "subject": "deux plants comparés, sain vs stressé par excès d'EC", "style": "photo réaliste", "placement": "section 4" }
+  ],
+  "text_density": {
+    "word_count_estimate": 170,
+    "longest_text_block_words": 8,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "L'EC mesure la concentration en sels dissous de la solution",
+    "La cible d'EC augmente avec le stade : 0,8 en jeune plant jusqu'à 2,5 en pleine production",
+    "L'eau de départ a déjà sa propre EC, à prendre en compte",
+    "Plus concentré n'est pas mieux : ça stresse la plante"
+  ],
+  "keep": [
+    "le tableau des plages d'EC par stade avec code couleur progressif",
+    "la comparaison photo plant sain vs plant en excès d'EC",
+    "la méthode de mesure en 3 étapes"
+  ],
+  "avoid": [
+    "aucun bloc à 3 lignes ; densité déjà conforme à la charte"
+  ],
+  "issues": [],
+  "language": "fr"
+}

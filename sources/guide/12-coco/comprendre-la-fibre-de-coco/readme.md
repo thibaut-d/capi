@@ -1,0 +1,20 @@
+# Comprendre la fibre de coco
+
+Domaine 12 — Coco · niveau 2 (confirmé) · portée universelle (toute plante, bloc « pour le piment »)
+
+Explique ce qu'est la fibre de coco (coir) : un sous-produit de la noix de coco, substrat inerte à structure fine qui retient bien l'eau tout en laissant passer l'air. Message clé expert : sa capacité d'échange cationique (CEC) faible signifie peu de réserve naturelle en calcium/magnésium. Forme : schéma en coupe + définition courte du terme CEC.
+
+## Fiches brouillon (4)
+
+- **Le coco n'est pas de la terre** — `Mobile Guide du coco pour cultiver les piments.png` · Mobile · densité faible
+  Explique conceptuellement que le coco est un simple support (contrairement à la terre qui nourrit), que la nutrition vient entièrement de l'eau, et les 4 paramètres à piloter en coco.
+  Messages : Le coco est un support, pas un substrat nourricier comme la terre · En coco, toute la nutrition vient de l'eau + engrais · 4 paramètres à surveiller : eau, air, EC, pH
+- **Le coco n'est pas de la terre** — `A4 image-gen-1(20260915-221022).png` · A4 · densité très faible
+  Oppose terre (nourrit, garde l'eau, stocke les nutriments) et coco (tient les racines, garde eau + air, la nourriture vient de l'eau), explique le principe eau+engrais → racines → plante, et les 4 paramètres à piloter en coco (eau, air, EC, pH).
+  Messages : Le coco est un support pour les racines, pas un aliment · La terre nourrit et stocke, le coco tient et aère · En coco, toute la nourriture vient de l'eau (engrais dissous) · 4 paramètres à surveiller en coco : eau, air, EC, pH
+- **Comment fonctionne la fibre de coco** — `A4 image-gen-2(20260915-221026).png` · A4 · densité faible
+  Explique en schémas comment la fibre de coco retient à la fois l'eau (petits pores) et l'air (gros pores) autour des racines, puis les quatre étapes de l'arrosage.
+  Messages : La fibre de coco retient à la fois l'eau et l'air · Petits pores = eau, gros pores = air · Un bon coco garde eau, air et nutriments · Cycle en 4 étapes à chaque arrosage
+- **Comment fonctionne la fibre de coco ?** — `Mobile La magie de la fibre de coco.png` · Mobile · densité moyenne
+  Explique la structure poreuse de la fibre de coco (petits pores pour l'eau, grands pores pour l'air), pourquoi elle convient aux racines, et la compare point par point à la terre.
+  Messages : Structure à deux échelles de pores : petits (eau) et grands (air) · Cet équilibre eau/air fait la spécificité du substrat coco · Comparée à la terre, la coco reste aérée, ne se tasse pas et sèche plus vite · Résultat : racines plus nombreuses et plantes plus résistantes

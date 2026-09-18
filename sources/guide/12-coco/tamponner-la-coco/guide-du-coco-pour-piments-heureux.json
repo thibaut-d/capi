@@ -1,0 +1,105 @@
+{
+  "source_file": "Mobile Guide du coco pour piments heureux.png",
+  "format": "Mobile",
+  "title": "Coco lavé, tamponné ou non tamponné ?",
+  "subtitle": "Trois types de coco, des résultats très différents !",
+  "charter": "creme-pinceau",
+  "family": "coco",
+  "plan_page_guess": "Tamponner la coco",
+  "summary": "Détaille les 3 types de coco avec leurs caractéristiques et le public visé pour chacun (« pour qui »), puis donne un protocole de tamponnage maison en 4 étapes.",
+  "sections": [
+    {
+      "heading": "Hero",
+      "block_type": "hero",
+      "items": [
+        { "icon": "photo", "keyword": "Tas de fibre de coco et noix de coco", "value": "" },
+        { "icon": "post-it", "keyword": "Un bon coco pour des racines heureuses !", "value": "" }
+      ],
+      "notes": "callout 'Le même coco, mais pas les mêmes propriétés !'"
+    },
+    {
+      "heading": "1. Coco non tamponné",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "croix", "keyword": "Riche en sels (sodium, potassium)", "value": "" },
+        { "icon": "croix", "keyword": "Peut bloquer le calcium et le magnésium", "value": "" },
+        { "icon": "croix", "keyword": "Risque de carences", "value": "" },
+        { "icon": "croix", "keyword": "À laver et tamponner soi-même avant utilisation", "value": "" },
+        { "icon": "croix", "keyword": "Peu adapté aux débutants", "value": "" },
+        { "icon": "personne", "keyword": "Pour qui ?", "value": "utilisateurs expérimentés uniquement" }
+      ],
+      "notes": "description 'Coco brut, juste lavé (ou parfois même non lavé)', encart rouge 'À éviter en l'état pour cultiver des piments'"
+    },
+    {
+      "heading": "2. Coco lavé",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "Moins de sels qu'un coco brut", "value": "" },
+        { "icon": "croix", "keyword": "Toujours une capacité à fixer le calcium et le magnésium", "value": "" },
+        { "icon": "croix", "keyword": "Peut encore provoquer des carences", "value": "" },
+        { "icon": "point", "keyword": "Nécessite un tamponnage (en général au calcium)", "value": "" },
+        { "icon": "point", "keyword": "Demande un peu plus de travail", "value": "" },
+        { "icon": "personne", "keyword": "Pour qui ?", "value": "jardiniers bricoleurs qui préparent leur substrat eux-mêmes" }
+      ],
+      "notes": "description 'Coco rincé pour enlever une partie des sels', encart 'Plus propre, mais pas suffisant !'"
+    },
+    {
+      "heading": "3. Coco tamponné",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Sels en grande partie éliminés", "value": "" },
+        { "icon": "coche", "keyword": "Capacité d'échange stabilisée", "value": "" },
+        { "icon": "coche", "keyword": "N'absorbe plus le calcium et le magnésium", "value": "" },
+        { "icon": "coche", "keyword": "Prêt à l'emploi", "value": "" },
+        { "icon": "coche", "keyword": "Idéal pour les piments et la plupart des plantes", "value": "" },
+        { "icon": "personne", "keyword": "Pour qui ?", "value": "tous les cultivateurs, débutants comme experts" }
+      ],
+      "notes": "description 'Coco lavé et traité avec du calcium (ex : Ca(NO3)2)', encart vert 'Recommandé — l'option la plus simple et la plus sûre !'"
+    },
+    {
+      "heading": "Comment tamponner soi-même ?",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Laver le coco plusieurs fois à l'eau claire", "value": "" },
+        { "icon": "2", "keyword": "Préparer une solution de calcium", "value": "1 à 2 g/L de Ca(NO₃)₂" },
+        { "icon": "3", "keyword": "Faire tremper le coco plusieurs heures", "value": "ou toute une nuit" },
+        { "icon": "4", "keyword": "Égoutter et utiliser", "value": "le coco est prêt !" }
+      ],
+      "notes": "4 photos de bacs en séquence"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "croix", "keyword": "Le coco n'est pas de la terre", "value": "" },
+        { "icon": "coche", "keyword": "Utilise un coco tamponné", "value": "pour plus de simplicité" },
+        { "icon": "coche", "keyword": "Un bon coco", "value": "= des racines heureuses et des piments plus forts !" }
+      ],
+      "notes": "callout final 'Bien choisir pour mieux cultiver !'"
+    }
+  ],
+  "images": [
+    { "subject": "tas de fibre de coco avec noix de coco entière", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "séquence de 4 bacs pour le protocole de tamponnage maison", "style": "photo réaliste", "placement": "section comment tamponner soi-même" }
+  ],
+  "text_density": {
+    "word_count_estimate": 200,
+    "longest_text_block_words": 8,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Coco non tamponné réservé aux utilisateurs expérimentés",
+    "Coco lavé = compromis pour bricoleurs, encore à tamponner",
+    "Coco tamponné = recommandé pour tous, débutants comme experts",
+    "Protocole de tamponnage maison en 4 étapes"
+  ],
+  "keep": [
+    "la colonne 'Pour qui ?' ajoutée à chaque type, qui aide vraiment à choisir",
+    "le protocole de tamponnage en 4 étapes numérotées avec photos"
+  ],
+  "avoid": [],
+  "issues": [
+    "faute de frappe 'proxoquer' au lieu de 'provoquer' dans la section Coco lavé (corrigée ici en 'provoquer')"
+  ],
+  "language": "fr"
+}

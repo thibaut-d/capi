@@ -101,13 +101,13 @@ individuelles (voir [images.md](images.md)).
 
 - **Tri du 2026-09-18** (`scripts/sort-draft-cards.mjs`) : les doublons (`_doublons/`, 6,8 Go) et six
   images hors sujet ont été supprimés ; les **727 fiches** restantes ont été déplacées dans
-  `tmp/guide/`, arborescence calquée sur le plan : un dossier par domaine (`02-graines-et-germination`
+  `sources/guide/`, arborescence calquée sur le plan : un dossier par domaine (`02-graines-et-germination`
   … `30-histoire`), un sous-dossier par page du plan devinée (`_sans-page` sinon), `varietes/<variété>/`
   (78 variétés, dont la série de 100 fiches Carolina Reaper), `collections/` (57), `_a-classer/` (6 couvertures
   et planches). Chaque image y est accompagnée d'une copie de sa description JSON ; la source de
   vérité des descriptions reste `docs/content/draft-cards/`. Relancer le script sur un autre dossier
   source refait le tri.
-- **Arborescence complète** (`scripts/build-guide-tree.mjs`) : crée dans `tmp/guide/` un dossier pour
+- **Arborescence complète** (`scripts/build-guide-tree.mjs`) : crée dans `sources/guide/` un dossier pour
   chacune des 718 pages du plan et des 21 collections, même vides, et écrit un `readme.md` dans chaque
   dossier (titre, niveau, portée, résumé de ce que la page doit contenir, fiches brouillon présentes
   avec leur résumé et leurs messages clés). Les résumés viennent de `guide-plan-pages.json` (une entrée

@@ -1,0 +1,130 @@
+{
+  "source_file": "Mobile Guide des pots pour piments en coco.png",
+  "format": "Mobile",
+  "title": "Choisir son pot",
+  "subtitle": "Le bon pot pour des piments en coco",
+  "charter": "creme-pinceau",
+  "family": "contenants",
+  "plan_page_guess": "Choisir son pot",
+  "summary": "Explique les 3 rôles d'un pot, le volume selon la taille du piment, petit vs grand pot, l'importance du drainage et de la forme, plastique vs tissu, et la progression de volume du jeune plant à l'adulte.",
+  "sections": [
+    {
+      "heading": "En-tête",
+      "block_type": "hero",
+      "items": [
+        { "icon": "pot", "keyword": "Choisir son pot", "value": "Le bon pot pour des piments en coco" }
+      ],
+      "notes": "eyebrow 'GUIDE CULTURE PIMENTS', bandeau vert 'De bonnes racines pour de beaux piments !', photo de plant en pot en haut à droite, note manuscrite 'Un pot adapté = une plante plus heureuse !'"
+    },
+    {
+      "heading": "1. Le pot a 3 rôles",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "pousse", "keyword": "Place", "value": "pour les racines" },
+        { "icon": "goutte", "keyword": "Réserve", "value": "d'eau" },
+        { "icon": "vent", "keyword": "Air", "value": "dans la coco" }
+      ],
+      "notes": "trois pictos en ligne"
+    },
+    {
+      "heading": "2. Quel volume choisir ?",
+      "block_type": "scale",
+      "items": [
+        { "icon": "pot", "keyword": "Petit piment", "value": "5-7 L — plante compacte" },
+        { "icon": "pot", "keyword": "Piment standard", "value": "10-15 L — bon repère" },
+        { "icon": "pot", "keyword": "Grand piment", "value": "15-20 L+ — variétés très grandes" }
+      ],
+      "notes": "trois colonnes avec photo de plant à l'échelle du pot"
+    },
+    {
+      "heading": "3. Petit pot ou grand pot ?",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "pot", "keyword": "Petit pot", "value": "Sèche plus vite, arrosages plus fréquents" },
+        { "icon": "pot", "keyword": "Grand pot", "value": "Plus de réserve d'eau, plus tolérant" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "4. Le drainage est essentiel",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "Des trous au fond", "value": "" },
+        { "icon": "coche", "keyword": "L'eau doit sortir", "value": "" },
+        { "icon": "croix", "keyword": "Pas d'eau stagnante", "value": "" }
+      ],
+      "notes": "photo du fond d'un pot percé avec gouttes qui s'écoulent"
+    },
+    {
+      "heading": "3. La forme compte aussi",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "coche", "keyword": "Assez profond", "value": "Meilleur développement des racines" },
+        { "icon": "croix", "keyword": "Trop bas", "value": "Garde plus d'eau en bas" }
+      ],
+      "notes": "photo d'un pot classique vs d'un bac large et bas"
+    },
+    {
+      "heading": "6. Pot plastique ou pot tissu ?",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "coche", "keyword": "Pot plastique", "value": "Garde l'humidité, simple et solide" },
+        { "icon": "pot", "keyword": "Pot tissu", "value": "Très aéré (✓), sèche plus vite (✗)" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "7. On commence petit",
+      "block_type": "progression",
+      "items": [
+        { "icon": "pousse", "keyword": "1. Jeune plant", "value": "0,5-1 L" },
+        { "icon": "pousse", "keyword": "2. Croissance", "value": "3-7 L" },
+        { "icon": "piment", "keyword": "3. Plante adulte", "value": "10-15 L" }
+      ],
+      "notes": "trois étapes reliées par des flèches"
+    },
+    {
+      "heading": "8. À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "pot", "keyword": "10-15 L", "value": "Bon repère adulte" },
+        { "icon": "goutte", "keyword": "Plus petit", "value": "= plus d'arrosages" },
+        { "icon": "pot", "keyword": "Drainage", "value": "obligatoire" },
+        { "icon": "pousse", "keyword": "Adapte le pot", "value": "à la variété" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "feuille", "keyword": "Des racines heureuses, des piments savoureux !", "value": "" }
+      ],
+      "notes": "signature CULTIVER · APPRENDRE · RÉCOLTER"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment en pot", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "petit/moyen/grand piment en pot, fond de pot percé, pot profond vs bac bas, pot plastique, pot tissu, progression jeune plant → adulte", "style": "photo réaliste", "placement": "une par section" }
+  ],
+  "text_density": {
+    "word_count_estimate": 190,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Un pot sert à la fois de place, de réserve d'eau et de source d'air",
+    "10-15 L est un bon repère pour un piment adulte",
+    "Le drainage est non négociable",
+    "On augmente le volume par étapes : jeune plant → croissance → adulte"
+  ],
+  "keep": [
+    "la progression en 3 étapes de volume du jeune plant à l'adulte",
+    "les comparaisons courtes en deux colonnes (petit/grand pot, plastique/tissu)"
+  ],
+  "avoid": [],
+  "issues": [
+    "erreur de numérotation : deux sections portent le numéro '3.' ('Petit pot ou grand pot ?' et 'La forme compte aussi'), la section drainage n'a pas de numéro cohérent avec la suite"
+  ],
+  "language": "fr"
+}

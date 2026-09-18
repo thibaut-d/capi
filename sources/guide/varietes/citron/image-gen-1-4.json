@@ -1,0 +1,102 @@
+{
+  "source_file": "A4 image-gen-1(4).png",
+  "format": "A4",
+  "title": "Citron",
+  "subtitle": "Un parfum citronné, vif et ensoleillé !",
+  "charter": "autre",
+  "family": "variete",
+  "plan_page_guess": "",
+  "summary": "Fiche variété Citron : piment jaune vif au parfum citronné, bon goût, plante assez grande, classée 11e sur 22 au goût.",
+  "sections": [
+    {
+      "heading": "Citron",
+      "block_type": "hero",
+      "items": [
+        { "icon": "couronne", "keyword": "Goût #11", "value": "" }
+      ],
+      "notes": "titre + sous-titre à gauche, illustration botanique du plant avec fruits jaunes allongés à droite, légende 'Un piment vif aux notes citronnées !'"
+    },
+    {
+      "heading": "Évaluations",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "coeur", "keyword": "Goût", "value": "4/5" },
+        { "icon": "piment", "keyword": "Force Scoville", "value": "3/5" },
+        { "icon": "eclair", "keyword": "Rapidité", "value": "3/5" },
+        { "icon": "pousse", "keyword": "Facilité de culture", "value": "3/5" },
+        { "icon": "pouce", "keyword": "Productivité", "value": "3/5" },
+        { "icon": "pot", "keyword": "Sous étagère (30 cm)", "value": "2/5" },
+        { "icon": "montagne", "keyword": "Extérieur Auvergne", "value": "3/5" }
+      ],
+      "notes": "sept lignes, rangées d'icônes colorées/grisées, pas de fraction écrite (déduite du compte d'icônes pleines)"
+    },
+    {
+      "heading": "Informations générales",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "regle", "keyword": "Hauteur", "value": "60–100 cm" },
+        { "icon": "calendrier", "keyword": "Maturation", "value": "115–140 jours" },
+        { "icon": "flamme", "keyword": "Scoville estimé", "value": "15 000–30 000 SHU" }
+      ],
+      "notes": "colonne de gauche, bloc vert clair"
+    },
+    {
+      "heading": "Saveurs",
+      "block_type": "tintedPanel",
+      "items": [
+        { "icon": "citron", "keyword": "Saveurs", "value": "Citronné, vif, fruité, parfois légèrement herbacé" }
+      ],
+      "notes": "colonne de droite, bloc orange clair avec icônes de citron et fleurs"
+    },
+    {
+      "heading": "Forces",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "point-vert", "keyword": "Profil aromatique frais", "value": "" },
+        { "icon": "point-vert", "keyword": "Saveur originale", "value": "" },
+        { "icon": "point-vert", "keyword": "Bon en cuisine", "value": "" }
+      ],
+      "notes": "bloc vert clair en bas à gauche"
+    },
+    {
+      "heading": "Faiblesses",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "point-rouge", "keyword": "Peut devenir assez grand", "value": "" },
+        { "icon": "point-rouge", "keyword": "Pas le plus compact", "value": "" },
+        { "icon": "point-rouge", "keyword": "Moins complexe que les meilleurs aji", "value": "" }
+      ],
+      "notes": "bloc rose clair en bas à droite"
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "feuille", "keyword": "Classement goût : 11/22", "value": "" }
+      ],
+      "notes": "ligne centrée tout en bas"
+    }
+  ],
+  "images": [
+    { "subject": "illustration botanique du plant Citron en fleurs avec fruits jaunes allongés, un fruit coupé", "style": "aquarelle botanique", "placement": "en-tête, à droite du titre" }
+  ],
+  "text_density": {
+    "word_count_estimate": 70,
+    "longest_text_block_words": 8,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Bon goût citronné, milieu de classement (11e/22)",
+    "Piment assez grand, moins adapté à une petite étagère",
+    "Bon en cuisine, saveur originale"
+  ],
+  "keep": [
+    "la structure identique à la fiche Aji Charapita : mêmes 7 lignes d'évaluation, mêmes blocs forces/faiblesses",
+    "l'illustration botanique cohérente d'une fiche à l'autre pour la reconnaissance visuelle"
+  ],
+  "avoid": [
+    "l'absence de fraction chiffrée à côté des rangées d'icônes"
+  ],
+  "issues": [],
+  "language": "fr"
+}

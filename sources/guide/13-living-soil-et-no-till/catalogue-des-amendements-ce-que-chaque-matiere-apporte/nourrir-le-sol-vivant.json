@@ -1,0 +1,113 @@
+{
+  "source_file": "Mobile Nourrir le sol vivant.png",
+  "format": "Mobile",
+  "title": "Nourrir le sol vivant",
+  "subtitle": "Quoi apporter ?",
+  "charter": "creme-pinceau",
+  "family": "living-soil",
+  "plan_page_guess": "Catalogue des amendements : ce que chaque matière apporte",
+  "summary": "Catalogue ce qu'on peut apporter à un sol vivant (compost, vermicompost, amendements organiques, matières végétales, minéraux), explique la chaîne matière → organismes du sol → nutriments → racines, et rappelle la règle petit apport / observer / ajuster.",
+  "sections": [
+    {
+      "heading": "Nourrir le sol vivant — quoi apporter ?",
+      "block_type": "hero",
+      "items": [
+        { "icon": "main-terre", "keyword": "Des matières pour la vie du sol", "value": "" }
+      ],
+      "notes": "kicker 'LIVING SOIL', photo de main tenant du compost, bulle 'Un sol vivant plus fertile plus longtemps !'"
+    },
+    {
+      "heading": "1. Les 3 grandes familles",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "feuille", "keyword": "Compost mûr", "value": "Matière organique + vie du sol" },
+        { "icon": "ver", "keyword": "Vermicompost", "value": "Vie du sol + nutriments doux" },
+        { "icon": "amendement", "keyword": "Amendements organiques", "value": "Nutrition plus concentrée" }
+      ],
+      "notes": "trois photos de matières à gauche"
+    },
+    {
+      "heading": "2. Matières végétales",
+      "block_type": "materials",
+      "items": [
+        { "icon": "feuille-morte", "keyword": "Feuilles", "value": "" },
+        { "icon": "consoude", "keyword": "Consoude", "value": "" },
+        { "icon": "ortie", "keyword": "Ortie", "value": "" },
+        { "icon": "luzerne", "keyword": "Luzerne", "value": "" }
+      ],
+      "notes": "quatre photos de matières ; encart 'Décomposition progressive'"
+    },
+    {
+      "heading": "3. Amendements minéraux",
+      "block_type": "materials",
+      "items": [
+        { "icon": "basalte", "keyword": "Basalte", "value": "Roche volcanique" },
+        { "icon": "gypse", "keyword": "Gypse", "value": "" },
+        { "icon": "minerai", "keyword": "Autres minéraux", "value": "Selon besoin" },
+        { "icon": "caillou", "keyword": "Pas systématiquement", "value": "À utiliser si besoin" }
+      ],
+      "notes": "quatre photos de poudres et roches"
+    },
+    {
+      "heading": "4. Qui nourrit qui ?",
+      "block_type": "progression",
+      "items": [
+        { "icon": "feuilles", "keyword": "Apport de matière", "value": "" },
+        { "icon": "microorganisme", "keyword": "Organismes du sol", "value": "" },
+        { "icon": "nutriments", "keyword": "Nutriments disponibles", "value": "" },
+        { "icon": "racine", "keyword": "Racines absorbent", "value": "" }
+      ],
+      "notes": "chaîne de quatre pictos reliés par des flèches vertes"
+    },
+    {
+      "heading": "5. La règle importante",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "petit-apport", "keyword": "Petit apport", "value": "" },
+        { "icon": "jumelles", "keyword": "Observer", "value": "" },
+        { "icon": "pousse", "keyword": "Ajuster", "value": "" },
+        { "icon": "croix", "keyword": "Empiler les amendements", "value": "" },
+        { "icon": "croix", "keyword": "Corriger sans diagnostic", "value": "" },
+        { "icon": "croix", "keyword": "Surdoser", "value": "" }
+      ],
+      "notes": "chaîne verte à gauche (petit apport → observer → ajuster), encart rouge à droite avec trois interdits"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "feuille", "keyword": "Des matières variées", "value": "" },
+        { "icon": "microorganisme", "keyword": "On nourrit la vie du sol", "value": "" },
+        { "icon": "terreau", "keyword": "Apport en surface", "value": "" },
+        { "icon": "oeil", "keyword": "On observe et on ajuste", "value": "" },
+        { "icon": "interdit", "keyword": "Pas de labour", "value": "" }
+      ],
+      "notes": "cinq pictos en bas, bandeau final 'Cultiver · Observer · Progresser'"
+    }
+  ],
+  "images": [
+    { "subject": "main tenant du compost fraîchement retourné", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "photos de compost, vermicompost, amendements, feuilles, consoude, ortie, luzerne, basalte, gypse", "style": "photo réaliste", "placement": "sections 1 à 3" }
+  ],
+  "text_density": {
+    "word_count_estimate": 130,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Trois grandes familles d'apports : compost mûr, vermicompost, amendements organiques",
+    "Matières végétales (feuilles, consoude, ortie, luzerne) se décomposent progressivement",
+    "Les minéraux (basalte, gypse) sont à utiliser seulement si besoin, pas systématiquement",
+    "Chaîne : matière → organismes du sol → nutriments → racines",
+    "Petit apport, observer, ajuster — ne pas empiler ni surdoser"
+  ],
+  "keep": [
+    "les 3 familles avec une photo + une ligne de rôle",
+    "la règle « petit apport / observer / ajuster » opposée clairement aux 3 erreurs à éviter"
+  ],
+  "avoid": [
+    "les sections « matières végétales » et « amendements minéraux » pourraient être condensées en un seul tableau de familles"
+  ],
+  "issues": [],
+  "language": "fr"
+}

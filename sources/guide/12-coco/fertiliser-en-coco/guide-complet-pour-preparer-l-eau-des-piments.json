@@ -1,0 +1,145 @@
+{
+  "source_file": "Mobile Guide complet pour préparer l’eau des piments.png",
+  "format": "Mobile",
+  "title": "Préparer son eau — en coco",
+  "subtitle": "Une eau bien préparée, des piments plus heureux !",
+  "charter": "creme-pinceau",
+  "family": "coco",
+  "plan_page_guess": "Fertiliser en coco",
+  "summary": "Protocole en dix étapes pour préparer une solution nutritive en coco : mesurer l'EC de l'eau, ajouter A puis B séparément, viser une EC et un pH cibles selon le stade, corriger si besoin, arroser puis vérifier le drainage.",
+  "sections": [
+    {
+      "heading": "1. Commence par l'eau",
+      "block_type": "steps",
+      "items": [
+        { "icon": "goutte", "keyword": "Eau", "value": "Remplis ton récipient" },
+        { "icon": "ec-mètre", "keyword": "Mesure", "value": "EC de départ (eau seule)" }
+      ],
+      "notes": "flèche entre les deux étapes"
+    },
+    {
+      "heading": "2. Ajoute A",
+      "block_type": "steps",
+      "items": [
+        { "icon": "bouteille-verte", "keyword": "Coco A", "value": "Dose selon ton stade" },
+        { "icon": "verre", "keyword": "Mélange", "value": "bien" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "3. Puis ajoute B",
+      "block_type": "steps",
+      "items": [
+        { "icon": "bouteille-rouge", "keyword": "Coco B", "value": "Même dose que A" },
+        { "icon": "verre", "keyword": "Mélange", "value": "bien" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Important",
+      "block_type": "important",
+      "items": [
+        { "icon": "alerte", "keyword": "A + B jamais ensemble", "value": "Toujours A dans l'eau, puis B" }
+      ],
+      "notes": "encart rouge, bouteilles A et B séparées par une croix"
+    },
+    {
+      "heading": "4. Contrôle l'EC finale",
+      "block_type": "dosageTable",
+      "items": [
+        { "icon": "pousse", "keyword": "Jeune plant", "value": "0,8 – 1,2" },
+        { "icon": "feuille", "keyword": "Croissance", "value": "1,3 – 1,7" },
+        { "icon": "fleur", "keyword": "Premières fleurs", "value": "1,6 – 2,0" },
+        { "icon": "piment", "keyword": "Fructification", "value": "1,8 – 2,3" }
+      ],
+      "notes": "valeurs en mS/cm, sur fond vert"
+    },
+    {
+      "heading": "5. Contrôle le pH",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "ph-mètre", "keyword": "Vise", "value": "5,8 – 6,0" },
+        { "icon": "coche", "keyword": "Zone OK", "value": "5,5 – 6,5" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "6. Si besoin, corrige",
+      "block_type": "steps",
+      "items": [
+        { "icon": "flèche-haut", "keyword": "pH trop haut", "value": "pH−" },
+        { "icon": "flèche-bas", "keyword": "pH trop bas", "value": "pH+" },
+        { "icon": "verre", "keyword": "Mélange", "value": "" },
+        { "icon": "boucle", "keyword": "Mesure encore", "value": "" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "7. Ta solution est prête",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "EC OK", "value": "" },
+        { "icon": "coche", "keyword": "pH OK", "value": "" },
+        { "icon": "arrosoir", "keyword": "Tu peux arroser !", "value": "" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "8. Arrose tes piments",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "goutte", "keyword": "Mouille la coco", "value": "" },
+        { "icon": "pousse", "keyword": "Garde-la humide", "value": "" },
+        { "icon": "goutte", "keyword": "Laisse s'écouler", "value": "" }
+      ],
+      "notes": "photo d'arrosage d'un pot"
+    },
+    {
+      "heading": "9. Drainage (plante installée)",
+      "block_type": "important",
+      "items": [
+        { "icon": "repère", "keyword": "Repère", "value": "10 – 20 %" },
+        { "icon": "alerte", "keyword": "Pas une obligation", "value": "" }
+      ],
+      "notes": "encart jaune"
+    },
+    {
+      "heading": "10. La routine complète",
+      "block_type": "progression",
+      "items": [
+        { "icon": "goutte", "keyword": "Eau", "value": "" },
+        { "icon": "bouteille-verte", "keyword": "A", "value": "" },
+        { "icon": "bouteille-rouge", "keyword": "B", "value": "" },
+        { "icon": "ec-mètre", "keyword": "EC", "value": "" },
+        { "icon": "ph-mètre", "keyword": "pH", "value": "" },
+        { "icon": "arrosoir", "keyword": "Arrose", "value": "" },
+        { "icon": "goutte", "keyword": "Drainage", "value": "" }
+      ],
+      "notes": "frise horizontale récapitulative en icônes"
+    }
+  ],
+  "images": [
+    { "subject": "seau, EC-mètre (2,0), pH-mètre (5,8) et piment", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "arrosage d'un pot de coco", "style": "photo réaliste", "placement": "section arrose tes piments" }
+  ],
+  "text_density": {
+    "word_count_estimate": 200,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Toujours diluer A avant B, jamais les deux ensemble concentrés",
+    "Ajuster l'EC selon le stade (0,8 à 2,3 mS/cm)",
+    "Viser un pH de 5,8-6,0 (zone acceptable 5,5-6,5)",
+    "Routine en 7 étapes : eau, A, B, EC, pH, arrose, drainage"
+  ],
+  "keep": [
+    "la frise numérotée en 10 étapes très lisible",
+    "le récapitulatif final en icônes (routine complète) qui résume toute la fiche en une ligne"
+  ],
+  "avoid": [
+    "la répétition de l'icône EC-mètre / pH-mètre dans presque chaque section, pourrait être allégée"
+  ],
+  "issues": [],
+  "language": "fr"
+}

@@ -1,0 +1,100 @@
+{
+  "source_file": "A4 Évolution de l’asphyxie racinaire du piment.png",
+  "format": "A4",
+  "title": "Piment : évolution d'une asphyxie racinaire",
+  "subtitle": "Sur-arrosage = racines qui manquent d'air",
+  "charter": "enfant-cadres",
+  "family": "racines",
+  "plan_page_guess": "Racines asphyxiées",
+  "summary": "Progression en 5 étapes du sur-arrosage : terre trop mouillée, feuilles molles puis jaunes, racines qui brunissent par manque d'oxygène ; distingue le manque d'eau (terre sèche) de l'asphyxie (terre mouillée) et donne les gestes à faire.",
+  "sections": [
+    {
+      "heading": "Début à Étape 4",
+      "block_type": "progression",
+      "items": [
+        { "icon": "pot", "keyword": "Début", "value": "Terre trop mouillée, feuille encore verte mais lourde, racines blanches et saines" },
+        { "icon": "pot", "keyword": "Étape 1", "value": "Feuilles molles, racines encore claires mais moins belles" },
+        { "icon": "pot", "keyword": "Étape 2", "value": "Ça n'avance plus, feuille qui jaunit, racines qui s'abîment" },
+        { "icon": "pot", "keyword": "Étape 3", "value": "Racines brunes, feuille largement jaune, manque d'oxygène" },
+        { "icon": "pot", "keyword": "Étape 4", "value": "Carence + fatigue, feuille qui se dessèche, racines très brunes et abîmées" }
+      ],
+      "notes": "cinq colonnes couleur (vert à rouge), photo du plant, gros plan de feuille, photo de racines en terre ; callout haut droite « Trop d'eau étouffe les racines ! »"
+    },
+    {
+      "heading": "Où ça commence ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "flèche", "keyword": "Toute la plante peut être concernée", "value": "" },
+        { "icon": "flèche", "keyword": "Souvent le bas qui jaunit en premier", "value": "" },
+        { "icon": "goutte", "keyword": "mais terre humide", "value": "" }
+      ],
+      "notes": "photo du plant avec bulles de texte"
+    },
+    {
+      "heading": "Ça évolue comment ?",
+      "block_type": "scale",
+      "items": [
+        { "icon": "sol", "keyword": "Sol mouillé", "value": "" },
+        { "icon": "feuille", "keyword": "Feuilles molles", "value": "" },
+        { "icon": "feuille", "keyword": "Bas jaune", "value": "" },
+        { "icon": "racine", "keyword": "Racines brunes", "value": "" },
+        { "icon": "pot", "keyword": "Plante qui fane", "value": "" }
+      ],
+      "notes": "colonne verticale reliée par des flèches violettes"
+    },
+    {
+      "heading": "Signe clé",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "croix", "keyword": "Pas ça !", "value": "Plante qui fane + terre sèche = soif (manque d'eau)" },
+        { "icon": "coche", "keyword": "Oui, ça !", "value": "Plante molle + terre mouillée = penser aux racines" }
+      ],
+      "notes": "deux photos côte à côte avec pictos soleil/goutte, bandeau final « Plante molle + terre mouillée = penser aux racines »"
+    },
+    {
+      "heading": "Que faire ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "arrosoir-croix", "keyword": "Moins arroser", "value": "" },
+        { "icon": "pot-aere", "keyword": "Aérer / drainer", "value": "" },
+        { "icon": "loupe", "keyword": "Vérifier les racines", "value": "" },
+        { "icon": "feuille", "keyword": "Observer les nouvelles feuilles", "value": "" },
+        { "icon": "horloge", "keyword": "Laisser sécher un peu", "value": "" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Message final",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "sol", "keyword": "Regarde la terre ET les racines.", "value": "" }
+      ],
+      "notes": "bandeau vert, mascotte piment, texte annexe « Des racines qui respirent = des piments heureux ! »"
+    }
+  ],
+  "images": [
+    { "subject": "cinq plants de piment en pot, feuillage de plus en plus jaune et flétri", "style": "photo réaliste", "placement": "frise du haut" },
+    { "subject": "cinq feuilles en gros plan, une par étape", "style": "photo réaliste", "placement": "sous chaque plant" },
+    { "subject": "cinq photos de racines en terre, de blanches à brunes", "style": "photo réaliste", "placement": "sous chaque feuille" }
+  ],
+  "text_density": {
+    "word_count_estimate": 170,
+    "longest_text_block_words": 9,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Le sur-arrosage étouffe les racines qui manquent d'air",
+    "Terre mouillée + plante molle = penser aux racines, pas au manque d'eau",
+    "Les racines brunissent progressivement par manque d'oxygène",
+    "Moins arroser, aérer/drainer, vérifier les racines, laisser sécher"
+  ],
+  "keep": [
+    "la triple photo plant / feuille / racines à chaque étape, très parlante",
+    "l'opposition Pas ça / Oui ça qui évite de confondre soif et asphyxie"
+  ],
+  "avoid": [
+    "les trois bulles de texte dans « Où ça commence » qui pourraient être condensées en une liste de mots-clés"
+  ],
+  "issues": [],
+  "language": "fr"
+}

@@ -1,0 +1,112 @@
+{
+  "source_file": "A4 image-gen-5(20260913-131813).png",
+  "format": "A4",
+  "title": "Carence en phosphore (P)",
+  "subtitle": "Le phosphore aide aux racines, aux fleurs et à une bonne croissance",
+  "charter": "enfant-cadres",
+  "family": "diagnostic",
+  "plan_page_guess": "Carence en phosphore",
+  "summary": "Fiche diagnostic de la carence en phosphore : plant en pot avec zoom photo sur une feuille aux teintes violettes/bronze, panneaux 'où ça commence' et 'à quoi ça ressemble', vérifications (pH, EC, température, progression), 5 étapes 'que faire', et un encart 'à ne pas faire'.",
+  "sections": [
+    {
+      "heading": "En-tête",
+      "block_type": "hero",
+      "items": [
+        { "icon": "poivron", "keyword": "Des racines solides pour de beaux piments !", "value": "" }
+      ],
+      "notes": "bandeau vert avec titre, paragraphe d'intro de 2 lignes, illustration d'un plant en pot aux feuilles jaunissantes/violacées"
+    },
+    {
+      "heading": "Zoom sur une vieille feuille",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "fleche-verte", "keyword": "Teintes violettes", "value": "sur les nervures, le pétiole ou l'envers de la feuille" },
+        { "icon": "fleche-jaune", "keyword": "Feuille plus foncée", "value": "que la normale" },
+        { "icon": "fleche-marron", "keyword": "Reflets pourpres ou bronze", "value": "parfois" }
+      ],
+      "notes": "photo réelle d'une feuille avec 3 flèches annotées"
+    },
+    {
+      "heading": "Où ça commence ?",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "loupe", "keyword": "Sur les vieilles feuilles", "value": "en bas de la plante" }
+      ],
+      "notes": "encart bleu avec photo d'un jeune plant et accolade"
+    },
+    {
+      "heading": "À quoi ça ressemble ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Vieilles feuilles touchées en premier", "value": "" },
+        { "icon": "coche", "keyword": "Feuilles plus foncées", "value": "" },
+        { "icon": "coche", "keyword": "Teintes violettes ou bronze", "value": "sur feuilles ou tiges" },
+        { "icon": "coche", "keyword": "Croissance plus lente", "value": "" }
+      ],
+      "notes": "encart rose, 4 coches vertes"
+    },
+    {
+      "heading": "Vérifie d'abord",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "ph", "keyword": "pH", "value": "5,8–6,5" },
+        { "icon": "ec", "keyword": "EC", "value": "adaptée au mode de culture" },
+        { "icon": "thermometre", "keyword": "Température", "value": "18–26 °C" },
+        { "icon": "graphique", "keyword": "Progression depuis le bas", "value": "signe typique" }
+      ],
+      "notes": "encart bleu clair, 4 colonnes avec pictos d'appareils de mesure"
+    },
+    {
+      "heading": "Que faire ?",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Mesurer le pH et l'EC", "value": "" },
+        { "icon": "2", "keyword": "Vérifier la température des racines", "value": "et qu'elles ne sont pas trop humides" },
+        { "icon": "3", "keyword": "S'assurer d'une nutrition complète", "value": "" },
+        { "icon": "4", "keyword": "Corriger doucement", "value": "apport de phosphore adapté" },
+        { "icon": "5", "keyword": "Observer les nouvelles feuilles", "value": "" }
+      ],
+      "notes": "encart vert, 5 étapes numérotées"
+    },
+    {
+      "heading": "À ne pas faire",
+      "block_type": "important",
+      "items": [
+        { "icon": "croix", "keyword": "Ne pas ajouter de boosters de phosphore au hasard", "value": "risque de déséquilibre ou de blocage d'autres nutriments" }
+      ],
+      "notes": "encart rouge en bas à gauche"
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "soleil", "keyword": "Des plantes en bonne santé donnent de délicieux piments !", "value": "" }
+      ],
+      "notes": ""
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment en pot avec feuilles jaunissantes/violacées", "style": "illustration réaliste", "placement": "héros à gauche" },
+    { "subject": "zoom photo d'une feuille aux teintes violettes et bronze", "style": "photo réaliste", "placement": "centre-haut" },
+    { "subject": "jeune plant avec accolade sur les vieilles feuilles du bas", "style": "illustration réaliste", "placement": "section où ça commence" }
+  ],
+  "text_density": {
+    "word_count_estimate": 190,
+    "longest_text_block_words": 18,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Carence en phosphore : croissance plus lente, feuilles plus foncées avec teintes violettes/bronze, en bas de la plante",
+    "Vérifier pH (5,8–6,5), EC et température racinaire (18–26 °C) avant de corriger",
+    "Corriger doucement avec un apport de phosphore adapté plutôt que d'ajouter des boosters au hasard"
+  ],
+  "keep": [
+    "le zoom photo sur la feuille avec 3 flèches annotées (teintes violettes, feuille foncée, reflets bronze)",
+    "la structure 'vérifie d'abord' / 'que faire' en deux blocs actionnables et complémentaires"
+  ],
+  "avoid": [
+    "le paragraphe d'intro et l'encart 'à ne pas faire' dépassent 2 lignes, à raccourcir en mots-clés"
+  ],
+  "issues": [],
+  "language": "fr"
+}

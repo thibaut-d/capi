@@ -1,0 +1,69 @@
+{
+  "source_file": "A4 image-gen-1(20260916-063223).png",
+  "format": "A4",
+  "title": "Comment faire pousser des piments",
+  "subtitle": "Du semis à la récolte",
+  "charter": "autre",
+  "family": "autre",
+  "plan_page_guess": "Le cycle complet du piment",
+  "summary": "Couverture/affiche annonçant un guide complet du semis à la récolte, avec une colonne de 7 étapes illustrées par pictos (semis, plantule, rempotage, lumière, arrosage, entretien, récolte) et une photo héros d'un plant de piment chargé de fruits.",
+  "sections": [
+    {
+      "heading": "Titre",
+      "block_type": "hero",
+      "items": [
+        { "icon": "flamme", "keyword": "Comment faire pousser des piments", "value": "" },
+        { "icon": "texte", "keyword": "Du semis à la récolte", "value": "" }
+      ],
+      "notes": "grand titre en lettrage peint blanc/jaune/rouge sur fond noir, photo réaliste d'un plant de piment en pot au centre"
+    },
+    {
+      "heading": "Étapes du cycle",
+      "block_type": "stageTable",
+      "items": [
+        { "icon": "graines", "keyword": "Semis", "value": "" },
+        { "icon": "pousse", "keyword": "Plantule", "value": "" },
+        { "icon": "pot", "keyword": "Rempotage", "value": "" },
+        { "icon": "soleil", "keyword": "Lumière", "value": "" },
+        { "icon": "goutte", "keyword": "Arrosage", "value": "" },
+        { "icon": "feuille", "keyword": "Entretien", "value": "" },
+        { "icon": "piment", "keyword": "Récolte", "value": "" }
+      ],
+      "notes": "colonne verticale à gauche, 7 pictos colorés avec libellé sous chacun, séparés par un filet coloré"
+    },
+    {
+      "heading": "À faire",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Observer", "value": "" },
+        { "icon": "coche", "keyword": "Apprendre", "value": "" },
+        { "icon": "coche", "keyword": "Récolter", "value": "" },
+        { "icon": "coche", "keyword": "Déguster", "value": "" }
+      ],
+      "notes": "encart blanc à droite avec 4 coches rouges, flèche pointant vers la photo du pot"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment en pot avec fleurs blanches et fruits verts, oranges et rouges, pot gravé « petits piments grands plaisirs »", "style": "photo réaliste", "placement": "héros central" },
+    { "subject": "piments rouges coupés et moulin à piment avec flocons", "style": "photo réaliste", "placement": "bas de page" }
+  ],
+  "text_density": {
+    "word_count_estimate": 25,
+    "longest_text_block_words": 5,
+    "verdict": "très faible"
+  },
+  "key_messages": [
+    "Couverture annonçant un guide complet du semis à la récolte",
+    "Cycle en 7 étapes : semis, plantule, rempotage, lumière, arrosage, entretien, récolte",
+    "Observer, apprendre, récolter, déguster"
+  ],
+  "keep": [
+    "la colonne d'étapes en pictos + un mot, très lisible et peu textuelle",
+    "la photo héros unique et grande plutôt que plusieurs petites images"
+  ],
+  "avoid": [],
+  "issues": [
+    "c'est une couverture/affiche de chapitre plutôt qu'une fiche de contenu détaillée : elle correspond au mieux à une page de sommaire type « Le cycle complet du piment », pas à une page unique du plan avec des instructions"
+  ],
+  "language": "fr"
+}

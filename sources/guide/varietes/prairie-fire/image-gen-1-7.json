@@ -1,0 +1,99 @@
+{
+  "source_file": "A4 image-gen-1(7).png",
+  "format": "A4",
+  "title": "Prairie Fire",
+  "subtitle": "Fiche pour choisir ton piment",
+  "charter": "enfant-cadres",
+  "family": "variete",
+  "plan_page_guess": "",
+  "summary": "Deuxième version de la fiche Prairie Fire (nain 10-30 cm, 70 000-80 000 SHU) : très piquant pour sa taille, goût moyen, très productif, présentée comme un vrai nain.",
+  "sections": [
+    {
+      "heading": "Prairie Fire",
+      "block_type": "hero",
+      "items": [
+        { "icon": "pousse", "keyword": "Petit piment, grand plaisir !", "value": "" },
+        { "icon": "soleil", "keyword": "Une mini plante pleine de feu !", "value": "" }
+      ],
+      "notes": "bandeau jaune titre, illustration d'un très petit buisson en pot couvert de piments dressés rouges/oranges, panneau planté 'Beau / Bon / Facile à cultiver !', légende 'Les petits piments qui donnent le sourire !'"
+    },
+    {
+      "heading": "Évaluations",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "pot", "keyword": "Score sous étagère", "value": "4/5" },
+        { "icon": "coeur", "keyword": "Goût", "value": "3/5" },
+        { "icon": "piment", "keyword": "Piquant", "value": "4/5" },
+        { "icon": "pouce", "keyword": "Production (30 cm)", "value": "5/5" },
+        { "icon": "eclair", "keyword": "Rapidité", "value": "4/5" }
+      ],
+      "notes": "colonne de droite, cinq lignes avec icône et fraction X/5 écrite"
+    },
+    {
+      "heading": "Informations générales",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "regle", "keyword": "Hauteur naturelle", "value": "0,10 à 0,30 m" },
+        { "icon": "flamme", "keyword": "Scoville", "value": "70 000 à 80 000 SHU" }
+      ],
+      "notes": "deux puces sous le tableau d'évaluations"
+    },
+    {
+      "heading": "Saveurs",
+      "block_type": "tintedPanel",
+      "items": [
+        { "icon": "agrume", "keyword": "Saveurs", "value": "Vif, légèrement fruité, acidulé" }
+      ],
+      "notes": "bloc orange, colonne de gauche du bas de page"
+    },
+    {
+      "heading": "Avantages",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Vrai nain", "value": "" },
+        { "icon": "coche", "keyword": "Très productif", "value": "" },
+        { "icon": "coche", "keyword": "Défi piquant amusant", "value": "" }
+      ],
+      "notes": "bloc vert, colonne du milieu"
+    },
+    {
+      "heading": "Inconvénients",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "croix", "keyword": "Goût moins complexe", "value": "" },
+        { "icon": "croix", "keyword": "Très petits fruits", "value": "" }
+      ],
+      "notes": "bloc rouge, colonne de droite"
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "feuille", "keyword": "Cultive des piments, cultive des découvertes !", "value": "" },
+        { "icon": "coeur", "keyword": "Les petites choses font de grands jardins !", "value": "" }
+      ],
+      "notes": "bandeau final identique à l'autre fiche Prairie Fire"
+    }
+  ],
+  "images": [
+    { "subject": "très petit buisson en pot terre cuite couvert de piments dressés rouges et oranges, fleurs blanches", "style": "illustration réaliste", "placement": "en-tête, à gauche" }
+  ],
+  "text_density": {
+    "word_count_estimate": 65,
+    "longest_text_block_words": 5,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Piment nain (10-30 cm) mais très piquant (70 000-80 000 SHU)",
+    "Très productif, présenté comme un défi ludique de piquant",
+    "Fruits minuscules, goût moins complexe"
+  ],
+  "keep": [
+    "le contraste taille minuscule / force piquante mise en avant comme argument ludique ('Défi piquant amusant')"
+  ],
+  "avoid": [],
+  "issues": [
+    "titre 'Prairie Fire' identique à une autre fiche du lot (image-gen-1(5).png) mais avec des données différentes (hauteur, Scoville, notes) : à vérifier laquelle est la bonne avant intégration, ou s'il s'agit de deux variantes distinctes à nommer différemment"
+  ],
+  "language": "fr"
+}

@@ -1,0 +1,94 @@
+{
+  "source_file": "A4 image-gen-3(20260913-015006).png",
+  "format": "A4",
+  "title": "Mission récolte de Tylian",
+  "subtitle": "Cueillir sans abîmer la plante.",
+  "charter": "enfant-cadres",
+  "family": "recolte-conservation",
+  "plan_page_guess": "Récolter sans abîmer la plante",
+  "summary": "Fiche pour enfant en 4 étapes pour récolter un piment sans l'arracher, avec une règle d'or (couper, pas arracher), les raisons, et des consignes de sécurité spécifiques au Carolina Reaper.",
+  "sections": [
+    {
+      "heading": "En-tête",
+      "block_type": "hero",
+      "items": [],
+      "notes": "titre sur pancarte en bois ; tagline « Des piments aujourd'hui, des récoltes demain » ; badge « Respecte la plante, elle te donne délicieux ! »"
+    },
+    {
+      "heading": "Les 4 étapes",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Choisir", "value": "repérer un fruit mûr, bien coloré et ferme" },
+        { "icon": "2", "keyword": "Tenir doucement", "value": "une main tient doucement le piment" },
+        { "icon": "3", "keyword": "Couper le pédoncule", "value": "avec de petits ciseaux propres" },
+        { "icon": "4", "keyword": "Mettre dans le récipient", "value": "dans un petit bol ou un panier" }
+      ],
+      "notes": "chaque étape illustrée d'un dessin cartoon avec un piment souriant"
+    },
+    {
+      "heading": "La règle d'or",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "On coupe le pédoncule", "value": "oui" },
+        { "icon": "croix", "keyword": "On n'arrache pas le piment", "value": "non" }
+      ],
+      "notes": "titre « On coupe le piment. On ne l'arrache pas. »"
+    },
+    {
+      "heading": "Pourquoi ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "branche", "keyword": "Pour ne pas casser la branche", "value": "" },
+        { "icon": "fleur", "keyword": "Pour ne pas faire tomber les fleurs", "value": "" },
+        { "icon": "fruits", "keyword": "Pour protéger les autres fruits", "value": "" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Attention : Carolina Reaper",
+      "block_type": "important",
+      "items": [
+        { "icon": "gants", "keyword": "Gants obligatoires", "value": "" },
+        { "icon": "oeil", "keyword": "Ne pas toucher les yeux", "value": "" },
+        { "icon": "mains", "keyword": "Se laver les mains après", "value": "" },
+        { "icon": "adulte", "keyword": "Adulte présent pour les graines", "value": "" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Mission réussie !",
+      "block_type": "important",
+      "items": [
+        { "icon": "coche", "keyword": "Branche intacte", "value": "" },
+        { "icon": "coche", "keyword": "Fruit récolté", "value": "" },
+        { "icon": "coche", "keyword": "Plante heureuse", "value": "" }
+      ],
+      "notes": "trophée et bulle « Merci de prendre soin de mes piments ! »"
+    }
+  ],
+  "images": [
+    { "subject": "piment rouge souriant dans les 4 étapes de récolte", "style": "illustration cartoon", "placement": "section Les 4 étapes" },
+    { "subject": "main qui coupe au ciseau vs main qui arrache (avec piment triste)", "style": "illustration cartoon", "placement": "section La règle d'or, deux vignettes" },
+    { "subject": "gants, œil barré, mains lavées, adulte et enfant", "style": "illustration cartoon", "placement": "section Carolina Reaper" }
+  ],
+  "text_density": {
+    "word_count_estimate": 220,
+    "longest_text_block_words": 12,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "On coupe le piment, on ne l'arrache jamais",
+    "Couper protège la branche, les fleurs et les autres fruits",
+    "Le Carolina Reaper demande gants, prudence et supervision d'un adulte"
+  ],
+  "keep": [
+    "le duo oui/non très visuel de la règle d'or",
+    "les 4 étapes numérotées avec un seul geste par vignette",
+    "l'encart sécurité spécifique dédié à une variété très forte"
+  ],
+  "avoid": [
+    "les légendes complètes sous chaque étape pourraient être réduites au mot-clé"
+  ],
+  "issues": [],
+  "language": "fr"
+}

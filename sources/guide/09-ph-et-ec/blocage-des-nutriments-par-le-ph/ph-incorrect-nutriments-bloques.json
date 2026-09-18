@@ -1,0 +1,106 @@
+{
+  "source_file": "Mobile pH incorrect _ nutriments bloqués.png",
+  "format": "Mobile",
+  "title": "pH Incorrect — Nutriments bloqués",
+  "subtitle": "Nutrition des piments",
+  "charter": "creme-pinceau",
+  "family": "ph-ec",
+  "plan_page_guess": "Blocage des nutriments par le pH",
+  "summary": "Explique la différence entre nutriments présents et disponibles selon le pH, compare pH trop haut et pH trop bas, montre le piège du diagnostic à l'aveugle et donne les plages de pH conseillées par mode de culture.",
+  "sections": [
+    {
+      "heading": "pH Incorrect — Nutriments bloqués",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "erlenmeyer", "keyword": "Nutriments présents", "value": "" },
+        { "icon": "cadenas", "keyword": "Mais mal disponibles", "value": "" },
+        { "icon": "pousse", "keyword": "La plante paraît carencée", "value": "" }
+      ],
+      "notes": "à droite, racines dans le sol avec pastilles N, P, K, Fe, Zn, Mg toutes marquées d'une croix, panneau stop 'pH' au centre ; encart rouge 'PRÉSENT ≠ DISPONIBLE'"
+    },
+    {
+      "heading": "Le pH, c'est quoi ?",
+      "block_type": "scale",
+      "items": [
+        { "icon": "echelle", "keyword": "pH bas — Acide", "value": "4–6" },
+        { "icon": "echelle", "keyword": "pH adapté — Bonne disponibilité", "value": "6–8" },
+        { "icon": "echelle", "keyword": "pH haut — Basique", "value": "8–9" }
+      ],
+      "notes": "réglette colorée graduée de 4 à 9 avec zone idéale surlignée en vert ; tagline 'Le pH change la disponibilité des nutriments !'"
+    },
+    {
+      "heading": "pH trop haut / pH trop bas",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "cadenas", "keyword": "pH trop haut — Fer, Manganèse, Zinc, Cuivre", "value": "Moins disponibles → microéléments bloqués" },
+        { "icon": "cadenas", "keyword": "pH trop bas — Molybdène", "value": "Moins disponible" },
+        { "icon": "fleche-haut", "keyword": "pH trop bas — Mn / Fe", "value": "Disponibilité en hausse, risque de toxicité selon le milieu" }
+      ],
+      "notes": "deux colonnes côte à côte ; encarts de synthèse 'pH HAUT → MICROÉLÉMENTS BLOQUÉS' et 'pH BAS ≠ TOUJOURS MIEUX'"
+    },
+    {
+      "heading": "Le piège",
+      "block_type": "steps",
+      "items": [
+        { "icon": "pot", "keyword": "Substrat riche en nutriments (Fe, Zn, Mn)", "value": "" },
+        { "icon": "cadenas", "keyword": "Mauvais pH", "value": "" },
+        { "icon": "pousse", "keyword": "Plante carencée", "value": "" }
+      ],
+      "notes": "chaîne en 3 étapes avec flèches ; encart jaune 'IL Y EN A. ELLE N'Y ACCÈDE PAS !'"
+    },
+    {
+      "heading": "Avant d'ajouter un engrais",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Mesure le pH", "value": "" },
+        { "icon": "2", "keyword": "Regarde les racines", "value": "" },
+        { "icon": "3", "keyword": "Contrôle l'EC", "value": "" },
+        { "icon": "4", "keyword": "Puis diagnostique", "value": "" }
+      ],
+      "notes": "liste numérotée à gauche ; encart rouge à droite 'NE CORRIGE PAS UNE CARENCE À L'AVEUGLE !'"
+    },
+    {
+      "heading": "Plages conseillées",
+      "block_type": "dosageTable",
+      "items": [
+        { "icon": "goutte", "keyword": "Coco / Hydro", "value": "pH ≈ 5,5–6,5 (souvent 5,8–6,2)" },
+        { "icon": "pot", "keyword": "Terre", "value": "pH ≈ 6–7, selon le sol" },
+        { "icon": "ver", "keyword": "Living soil", "value": "pH plus tamponné ; éviter les corrections brutales" }
+      ],
+      "notes": "tableau à trois lignes ; encart jaune 'STABILITÉ > CHASSER UN CHIFFRE'"
+    },
+    {
+      "heading": "Le message à retenir",
+      "block_type": "important",
+      "items": [
+        { "icon": "ph-metre", "keyword": "Nutriment → pH incorrect → carence apparente", "value": "Avant d'ajouter : vérifie le pH !" }
+      ],
+      "notes": "bandeau de synthèse en bas ; pied de page 'Cultiver · Comprendre · Réussir'"
+    }
+  ],
+  "images": [
+    { "subject": "racines dans le sol, pastilles N/P/K/Fe/Zn/Mg cadenassées et panneau stop pH", "style": "photo réaliste + pictos superposés", "placement": "héros en haut" },
+    { "subject": "pot de terre avec pastilles de nutriments, cadenas pH, plantule carencée", "style": "illustration", "placement": "section Le piège" }
+  ],
+  "text_density": {
+    "word_count_estimate": 170,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Présent dans le substrat ne veut pas dire disponible pour la plante",
+    "pH trop haut bloque surtout Fe, Mn, Zn, Cu ; pH trop bas bloque le molybdène et peut causer des excès toxiques de Mn/Fe",
+    "Toujours mesurer le pH, regarder les racines et contrôler l'EC avant de corriger une carence",
+    "Plages conseillées : coco/hydro 5,5–6,5, terre 6–7, living soil plus tamponné"
+  ],
+  "keep": [
+    "la réglette de pH colorée avec zone idéale surlignée, très lisible",
+    "le principe 'présent ≠ disponible' martelé en un slogan clair"
+  ],
+  "avoid": [
+    "sept sections à bandeau rouge à la suite pour une seule idée centrale (présent ≠ disponible) : à condenser",
+    "beaucoup de recoupement avec la fiche 'pH Trop Haut' du même lot, à fusionner ou à clairement différencier"
+  ],
+  "issues": [],
+  "language": "fr"
+}

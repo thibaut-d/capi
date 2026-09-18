@@ -1,0 +1,103 @@
+{
+  "source_file": "A4 image-gen-1(20260915-231248).png",
+  "format": "A4",
+  "title": "Pourquoi certains cocos doivent être préparés ?",
+  "subtitle": "Lavage + tamponnage",
+  "charter": "autre",
+  "family": "coco",
+  "plan_page_guess": "Préparer la coco",
+  "summary": "Explique en 3 étapes pourquoi un coco brut doit être lavé (retirer Na/K/Cl en excès) puis tamponné (charger en Ca/Mg) avant d'être utilisable, avec un avant/après sur une jeune plantule et la règle « coco brut → à préparer, coco prêt → on plante ».",
+  "sections": [
+    {
+      "heading": "Intro",
+      "block_type": "hero",
+      "items": [
+        { "icon": "coeur", "keyword": "Un bon coco pour de belles récoltes !", "value": "" }
+      ],
+      "notes": "mascotte piment souriant, pouce levé, en haut à gauche ; pancarte « des racines heureuses avec un coco bien préparé »"
+    },
+    {
+      "heading": "1. Coco brut",
+      "block_type": "steps",
+      "items": [
+        { "icon": "sel", "keyword": "Peut avoir trop de sels", "value": "Na, K, Cl" },
+        { "icon": "fleche-bas", "keyword": "Peut manquer de Ca / Mg", "value": "" },
+        { "icon": "alerte", "keyword": "Pas prêt", "value": "" }
+      ],
+      "notes": "photo tas de fibre de coco brute, avec pastilles Na/K/Cl en rouge/orange et Ca/Mg en gris"
+    },
+    {
+      "heading": "2. Lavage",
+      "block_type": "steps",
+      "items": [
+        { "icon": "tuyau", "keyword": "On enlève des sels", "value": "Na, K, Cl" },
+        { "icon": "goutte", "keyword": "On rince", "value": "" }
+      ],
+      "notes": "photo panier de coco rincé au tuyau d'arrosage, flèches bleues vers le bas pour Na/K/Cl"
+    },
+    {
+      "heading": "3. Tamponnage",
+      "block_type": "steps",
+      "items": [
+        { "icon": "ca-mg", "keyword": "On charge en Ca / Mg", "value": "" },
+        { "icon": "racine", "keyword": "Les racines démarrent mieux", "value": "" }
+      ],
+      "notes": "photo fibre de coco avec pastilles Ca/Mg versées dessus, flèches vertes vers les racines"
+    },
+    {
+      "heading": "Avant / après",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "triste", "keyword": "Avant", "value": "Na, K, Cl en excès" },
+        { "icon": "content", "keyword": "Après", "value": "Ca, Mg disponibles" },
+        { "icon": "coche", "keyword": "Plus stable", "value": "" },
+        { "icon": "coche", "keyword": "Mieux pour les racines", "value": "" },
+        { "icon": "coche", "keyword": "Prêt à planter", "value": "" }
+      ],
+      "notes": "deux illustrations de plantule (triste avant, souriante après) avec ses racines dans le coco, plus 3 coches à droite"
+    },
+    {
+      "heading": "Coco prêt à l'emploi",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Lavé + tamponné = déjà fait", "value": "pas besoin de le refaire" }
+      ],
+      "notes": "photo tas de coco prêt + plant de piment en pot avec fruits rouges"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "coche", "keyword": "Coco brut → à préparer", "value": "" },
+        { "icon": "coche", "keyword": "Coco prêt → on plante", "value": "" }
+      ],
+      "notes": "bandeau vert final"
+    }
+  ],
+  "images": [
+    { "subject": "tas de fibre de coco brute", "style": "photo réaliste", "placement": "étape 1" },
+    { "subject": "panier de coco rincé sous un tuyau d'arrosage", "style": "photo réaliste", "placement": "étape 2" },
+    { "subject": "fibre de coco avec pastilles Ca/Mg", "style": "photo réaliste + schéma", "placement": "étape 3" },
+    { "subject": "plantule de piment avant (triste, racines dans sel) et après (souriante, racines dans Ca/Mg)", "style": "illustration mi-photo mi-cartoon", "placement": "section avant/après" },
+    { "subject": "plant de piment en pot avec fruits rouges", "style": "photo réaliste", "placement": "section « coco prêt à l'emploi »" }
+  ],
+  "text_density": {
+    "word_count_estimate": 80,
+    "longest_text_block_words": 5,
+    "verdict": "très faible"
+  },
+  "key_messages": [
+    "Le coco brut peut contenir trop de sels (Na, K, Cl) et manquer de Ca/Mg",
+    "Lavage = on rince les sels, tamponnage = on charge en Ca/Mg",
+    "Un coco acheté déjà lavé et tamponné n'a pas besoin d'être repréparé",
+    "Règle simple : coco brut → à préparer, coco prêt → on plante"
+  ],
+  "keep": [
+    "le protocole en 3 étapes numérotées et colorées (brut, lavage, tamponnage)",
+    "le schéma avant/après sur la plantule, très parlant et peu textuel",
+    "la règle finale en une ligne, facile à retenir"
+  ],
+  "avoid": [],
+  "issues": [],
+  "language": "fr"
+}

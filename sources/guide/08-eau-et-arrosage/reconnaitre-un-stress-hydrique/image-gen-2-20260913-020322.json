@@ -1,0 +1,112 @@
+{
+  "source_file": "A4 image-gen-2(20260913-020322).png",
+  "format": "A4",
+  "title": "Les feuilles parlent : problèmes d'eau",
+  "subtitle": "Comprendre quand un piment a soif... ou trop d'eau",
+  "charter": "enfant-cadres",
+  "family": "diagnostic",
+  "plan_page_guess": "Reconnaître un stress hydrique",
+  "summary": "Guide de diagnostic par les feuilles : vérifier eau/EC/lumière, reconnaître trop d'eau vs pas assez d'eau, cas du jeune plant, test décisif du substrat, et une routine d'observation en 4 étapes.",
+  "sections": [
+    {
+      "heading": "1. Avant de paniquer, on vérifie :",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "goutte", "keyword": "L'eau", "value": "Y en a-t-il assez ? Pas trop ?" },
+        { "icon": "bouteille", "keyword": "L'EC", "value": "La solution nutritive est-elle bien dosée ?" },
+        { "icon": "soleil", "keyword": "La lumière", "value": "Le plant reçoit-il assez de lumière ?" }
+      ],
+      "notes": "trois icônes avec légende ; bulle d'un enfant 'Souvent, la réponse est dans ces trois points !'"
+    },
+    {
+      "heading": "2. Trop d'eau",
+      "block_type": "important",
+      "items": [
+        { "icon": "alerte", "keyword": "Feuilles lourdes ou molles", "value": "" },
+        { "icon": "alerte", "keyword": "Pot toujours humide", "value": "" },
+        { "icon": "alerte", "keyword": "La soucoupe reste pleine longtemps", "value": "" },
+        { "icon": "alerte", "keyword": "Ne rajoute pas d'eau", "value": "" }
+      ],
+      "notes": "photo de pot dans une soucoupe pleine ; bulle d'un enfant perplexe 'Le plant boit-il vraiment ?'"
+    },
+    {
+      "heading": "3. Pas assez d'eau",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Feuilles qui pendent", "value": "" },
+        { "icon": "coche", "keyword": "Réserve vide", "value": "" },
+        { "icon": "coche", "keyword": "Le plant se redresse après arrosage", "value": "" },
+        { "icon": "coche", "keyword": "On remet de la solution nutritive", "value": "" }
+      ],
+      "notes": "flèche vers une réserve vide sous le pot ; légende 'Un plant qui a soif retrouve vite la forme après un bon arrosage !'"
+    },
+    {
+      "heading": "4. Jeune plant",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Au début, on arrose surtout autour du Root Riot", "value": "" },
+        { "icon": "coche", "keyword": "Puis la zone humide s'agrandit", "value": "" },
+        { "icon": "coche", "keyword": "Les mèches prennent ensuite le relais", "value": "" }
+      ],
+      "notes": "schéma d'un cube Root Riot dans un pot ; légende 'On n'arrose pas tout le pot dès le début !'"
+    },
+    {
+      "heading": "5. La question magique",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "soleil", "keyword": "Sec", "value": "probablement soif — le pot est léger et le substrat est sec" },
+        { "icon": "goutte", "keyword": "Très humide", "value": "probablement trop d'eau — le pot est lourd et le substrat est encore très humide" }
+      ],
+      "notes": "titre 'Quand les feuilles pendent : le substrat est-il sec ou déjà très humide ?' ; une balance dessinée entre les deux réponses, un pot illustré de chaque côté"
+    },
+    {
+      "heading": "6. À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Feuilles molles + substrat sec", "value": "probablement soif" },
+        { "icon": "coche", "keyword": "Feuilles molles + substrat détrempé", "value": "probablement trop d'eau" },
+        { "icon": "coche", "keyword": "On regarde toujours le substrat avant d'arroser", "value": "" }
+      ],
+      "notes": "bulle d'un enfant souriant pouce levé 'Observer plutôt que deviner !'"
+    },
+    {
+      "heading": "Ma petite routine",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Regarder le plant", "value": "Comment sont les feuilles ?" },
+        { "icon": "2", "keyword": "Regarder la soucoupe", "value": "Y a-t-il de l'eau ? Est-elle vide ?" },
+        { "icon": "3", "keyword": "Toucher / observer le substrat", "value": "Est-il sec ou humide ? Le pot est-il léger ou lourd ?" },
+        { "icon": "4", "keyword": "Décider", "value": "On arrose si besoin, sinon on attend un peu" }
+      ],
+      "notes": "quatre étapes reliées par des flèches ; icônes coche verte / croix rouge sur l'étape 'Décider' ; bulle 'Prendre le temps d'observer, c'est le secret d'un bon jardinier !'"
+    }
+  ],
+  "images": [
+    { "subject": "deux pots de piments avec fruits rouges, en haut de la fiche", "style": "illustration mignonne (kawaii)", "placement": "bandeau titre" },
+    { "subject": "pot de piment dans une soucoupe pleine d'eau", "style": "illustration mignonne (kawaii)", "placement": "section trop d'eau" },
+    { "subject": "jeune plant avec cube Root Riot dans un pot", "style": "schéma illustré", "placement": "section jeune plant" },
+    { "subject": "balance entre substrat sec et substrat humide", "style": "illustration mignonne (kawaii)", "placement": "section question magique" }
+  ],
+  "text_density": {
+    "word_count_estimate": 230,
+    "longest_text_block_words": 13,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Vérifier eau, EC et lumière avant de paniquer",
+    "Trop d'eau : feuilles molles + pot toujours humide",
+    "Pas assez d'eau : feuilles qui pendent + réserve vide",
+    "Jeune plant : arroser progressivement autour du Root Riot puis via les mèches",
+    "Le test décisif : le substrat est-il sec ou humide",
+    "Toujours regarder le substrat avant d'arroser"
+  ],
+  "keep": [
+    "le test décisif sec/humide résumé en une seule question",
+    "la routine en 4 étapes, reproductible à chaque contrôle"
+  ],
+  "avoid": [
+    "sept sections numérotées sur une seule fiche, à répartir pour respecter les 3-5 informations par section"
+  ],
+  "issues": [],
+  "language": "fr"
+}

@@ -1,0 +1,101 @@
+{
+  "source_file": "A4 L’échelle de Scoville des piments.png",
+  "format": "A4",
+  "title": "L'échelle de Scoville",
+  "subtitle": "Comprendre le piquant des piments",
+  "charter": "autre",
+  "family": "science-piquant",
+  "plan_page_guess": "Échelle de Scoville",
+  "summary": "Variante Scoville organisée en cinq sections numérotées : l'échelle en un coup d'œil (7 paliers), nos 4 piments repères avec 4 caractéristiques chacun, à retenir, c'est quoi les SHU, et le secret de la capsaïcine.",
+  "sections": [
+    {
+      "heading": "1. L'échelle en un coup d'œil",
+      "block_type": "scale",
+      "items": [
+        { "icon": "tete-mort", "keyword": "1 000 000+ SHU · Superhot", "value": "Réservé aux très courageux !" },
+        { "icon": "flamme", "keyword": "500 000 – 1 000 000 · Extrême", "value": "Ça arrache !" },
+        { "icon": "flamme", "keyword": "100 000 – 500 000 · Très fort", "value": "Ça brûle franchement !" },
+        { "icon": "flamme", "keyword": "30 000 – 100 000 · Fort", "value": "On sent bien le piment !" },
+        { "icon": "piment", "keyword": "5 000 – 30 000 · Moyen", "value": "Ça chauffe !" },
+        { "icon": "piment-vert", "keyword": "1 000 – 5 000 · Doux", "value": "Ça commence à chauffer !" },
+        { "icon": "poivron", "keyword": "0 – 1 000 · Très doux", "value": "Ça ne pique pas !" }
+      ],
+      "notes": "titre vert « L'échelle de Scoville / comprendre le piquant des piments », post-it « Plus ça monte, plus ça pique ! », intro d'une phrase, grand piment dégradé vertical avec flèche « plus ça pique / moins ça pique »"
+    },
+    {
+      "heading": "2. Nos 4 piments sur l'échelle",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "piment-reaper", "keyword": "Carolina Reaper", "value": "≈ 1 600 000 SHU (SUPERHOT) · un des piments les plus forts du monde · goût fruité malgré son extrême piquant · Capsicum chinense · origine États-Unis (sélection moderne)" },
+        { "icon": "piment-charapita", "keyword": "Aji Charapita", "value": "≈ 50 000 SHU (FORT) · petit mais puissant · très aromatique et fruité · Capsicum chinense · origine Amazonie péruvienne" },
+        { "icon": "piment-quickfire", "keyword": "Quickfire", "value": "≈ 45 000 SHU (FORT) · compact et très productif · piquant franc · Capsicum frutescens · sélection moderne" },
+        { "icon": "piment-stripey", "keyword": "Aji Fantasy Stripey", "value": "≈ 10 000 SHU (MOYEN) · belle apparence rayée · goût fruité · Capsicum baccatum · lignée sud-américaine (sélection moderne)" }
+      ],
+      "notes": "quatre blocs de couleur (violet, jaune, jaune, vert) avec photo, badge de palier et quatre puces d'information par piment"
+    },
+    {
+      "heading": "3. À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "cerveau", "keyword": "Plus le nombre de SHU est grand, plus le piment est piquant.", "value": "" },
+        { "icon": "coche", "keyword": "10 000 SHU n'est pas deux fois plus \"douloureux\" que 5 000 SHU.", "value": "" },
+        { "icon": "coche", "keyword": "Le piquant dépend aussi de la quantité mangée et de ta sensibilité.", "value": "" },
+        { "icon": "coche", "keyword": "Le goût et le piquant sont deux choses différentes : un piment peut être très fort et très bon !", "value": "" }
+      ],
+      "notes": "encart bleu clair, coches vertes, icône cerveau en titre"
+    },
+    {
+      "heading": "4. C'est quoi les SHU ?",
+      "block_type": "definition",
+      "items": [
+        { "icon": "loupe", "keyword": "SHU = Scoville Heat Units", "value": "Mesure qui indique la concentration en capsaïcinoïdes, les molécules responsables du piquant" }
+      ],
+      "notes": "encart jaune clair avec icône loupe, post-it « Plus de SHU = généralement plus de capsaïcinoïdes. »"
+    },
+    {
+      "heading": "5. Le secret : la capsaïcine",
+      "block_type": "definition",
+      "items": [
+        { "icon": "molecule", "keyword": "Capsaïcine", "value": "Molécule principale responsable de la sensation de piquant. Plus il y en a dans le fruit, plus le nombre de SHU est élevé." }
+      ],
+      "notes": "modèle moléculaire à gauche, légende « Petite molécule, grande sensation ! »"
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "montagne", "keyword": "Des piments aujourd'hui, un monde plus épicé demain !", "value": "" },
+        { "icon": "feuille", "keyword": "Petites graines, grandes aventures !", "value": "" },
+        { "icon": "coche", "keyword": "Cultiver • Observer • Comprendre • Goûter • Transmettre", "value": "" }
+      ],
+      "notes": "bandeau illustré de montagnes en bas de page, cinq cases cochées en bas"
+    }
+  ],
+  "images": [
+    { "subject": "grand piment vertical dégradé illustrant l'échelle", "style": "illustration", "placement": "colonne de gauche, section 1" },
+    { "subject": "photos des 4 piments repères", "style": "photo réaliste", "placement": "colonne de droite, section 2" },
+    { "subject": "modèle moléculaire de la capsaïcine", "style": "illustration schématique", "placement": "section 5" }
+  ],
+  "text_density": {
+    "word_count_estimate": 300,
+    "longest_text_block_words": 22,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "L'échelle est présentée en 5 sections numérotées de la définition aux 4 piments repères",
+    "Chaque piment repère est décrit par 4 informations : SHU, goût/texture, espèce, origine",
+    "Le goût et le piquant sont deux choses différentes",
+    "La capsaïcine est la molécule responsable, plus il y en a plus le SHU est élevé"
+  ],
+  "keep": [
+    "la numérotation claire des 5 sections qui structure la lecture",
+    "le badge de palier (SUPERHOT/FORT/MOYEN) directement sur la carte de chaque piment"
+  ],
+  "avoid": [
+    "les blocs « nos 4 piments » empilent 4 informations par piment (SHU, texture, espèce, origine) : à réduire à 2-3"
+  ],
+  "issues": [
+    "cinquième variante quasi identique de la fiche Scoville dans ce lot d'images : à consolider en une seule page du guide"
+  ],
+  "language": "fr"
+}

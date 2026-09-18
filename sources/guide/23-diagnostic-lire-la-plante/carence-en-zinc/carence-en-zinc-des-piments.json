@@ -1,0 +1,135 @@
+{
+  "source_file": "Mobile Carence en zinc des piments.png",
+  "format": "Mobile",
+  "title": "Carence en zinc Zn",
+  "subtitle": "Petites nouvelles feuilles. Entre-nœuds courts.",
+  "charter": "creme-pinceau",
+  "family": "diagnostic",
+  "plan_page_guess": "Carence en zinc",
+  "summary": "Fiche la plus détaillée des trois carences : reconnaissance par le tassement de la plante (entre-nœuds courts), évolution en 4 stades, comparaison plante normale/carencée et confusion avec le fer, piège du pH, checklist et corrections par mode de culture.",
+  "sections": [
+    {
+      "heading": "Comment la reconnaître ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "feuille", "keyword": "Jeunes feuilles", "value": "Petites" },
+        { "icon": "double-fleche", "keyword": "Entre-nœuds", "value": "Très courts" },
+        { "icon": "feuille-pale", "keyword": "Feuilles", "value": "Pâles / marbrées" },
+        { "icon": "sommet", "keyword": "Sommet", "value": "Compact" }
+      ],
+      "notes": "quatre colonnes de pictos"
+    },
+    {
+      "heading": "Évolution de la carence",
+      "block_type": "progression",
+      "items": [
+        { "icon": "1-vert", "keyword": "Début", "value": "Nouvelles feuilles petites" },
+        { "icon": "2-jaune", "keyword": "Nette", "value": "Entre-nœuds raccourcis" },
+        { "icon": "3-orange", "keyword": "Forte", "value": "Feuilles pâles / marbrées" },
+        { "icon": "4-rouge", "keyword": "Sévère", "value": "Sommet très compact, croissance bloquée" }
+      ],
+      "notes": "présentation horizontale en 4 colonnes reliées par des flèches rouges, différente de la disposition verticale des deux autres cartes carence"
+    },
+    {
+      "heading": "Le signe qui aide",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "fleche-haut", "keyword": "Plante normale", "value": "Entre-nœuds longs" },
+        { "icon": "fleche-courte", "keyword": "Manque de Zn", "value": "Entre-nœuds courts" }
+      ],
+      "notes": "bandeau jaune à droite : 'Zn = plante qui se tasse'"
+    },
+    {
+      "heading": "À ne pas confondre",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "feuille", "keyword": "Zinc (Zn)", "value": "Petites feuilles" },
+        { "icon": "jaune", "keyword": "Zinc (Zn)", "value": "Entre-nœuds courts" },
+        { "icon": "jaune", "keyword": "Zinc (Zn)", "value": "Chlorose possible" },
+        { "icon": "feuille", "keyword": "Fer (Fe)", "value": "Taille des feuilles moins caractéristique" },
+        { "icon": "jaune", "keyword": "Fer (Fe)", "value": "Jaune entre nervures" },
+        { "icon": "gris", "keyword": "Fer (Fe)", "value": "Sommet très pâle" }
+      ],
+      "notes": "encart rose à droite : 'Zn = petit + tassé / Fe = couleur + sommet'"
+    },
+    {
+      "heading": "Le piège du zinc",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "flacon", "keyword": "pH trop haut", "value": "Zn moins disponible" },
+        { "icon": "balance", "keyword": "Nutrition déséquilibrée", "value": "Problèmes de disponibilité" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Avant d'ajouter du Zn",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "goutte", "keyword": "pH adapté ?", "value": "" },
+        { "icon": "racine", "keyword": "Racines saines ?", "value": "" },
+        { "icon": "jauge", "keyword": "EC correcte ?", "value": "" },
+        { "icon": "loupe", "keyword": "Zn vraiment manquant ?", "value": "" }
+      ],
+      "notes": "liste sans coche visible, contrairement aux cartes K et S ; encart rouge à droite : 'Ne surdose pas les oligoéléments'"
+    },
+    {
+      "heading": "Comment corriger ?",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "goutte", "keyword": "Coco / hydro", "value": "Solution complète" },
+        { "icon": "goutte", "keyword": "Coco / hydro", "value": "Contrôler pH + EC" },
+        { "icon": "goutte", "keyword": "Coco / hydro", "value": "Vérifier les racines" },
+        { "icon": "pot", "keyword": "Terre", "value": "Vérifier le pH" },
+        { "icon": "pot", "keyword": "Terre", "value": "Corriger la cause" },
+        { "icon": "pot", "keyword": "Terre", "value": "Zn si confirmé" },
+        { "icon": "ver", "keyword": "Living soil", "value": "pH adapté" },
+        { "icon": "ver", "keyword": "Living soil", "value": "Racines actives" },
+        { "icon": "ver", "keyword": "Living soil", "value": "Zn disponible" }
+      ],
+      "notes": "trois colonnes côte à côte"
+    },
+    {
+      "heading": "Ça va mieux si...",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Nouvelles feuilles plus grandes", "value": "" },
+        { "icon": "coche", "keyword": "Entre-nœuds normaux", "value": "" },
+        { "icon": "coche", "keyword": "Croissance qui repart", "value": "" }
+      ],
+      "notes": "photo de jeune plant ; bandeau jaune 'Regarde la nouvelle croissance !' ; note finale sur deux lignes : 'Une plante tassée reste petite. Elle peut repartir avec de bonnes conditions.' Pas de bandeau de fermeture 'Cultiver comprendre réussir' visible sur cette carte, contrairement aux deux autres cartes de carence."
+    }
+  ],
+  "images": [
+    { "subject": "sommet de plant de piment tassé, feuilles jaune-vert marbrées", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "quatre plants illustrant les 4 stades, disposés en frise horizontale", "style": "photo réaliste", "placement": "section évolution" },
+    { "subject": "deux plants comparés, entre-nœuds longs vs courts", "style": "photo réaliste", "placement": "section le signe qui aide" },
+    { "subject": "jeune plant sain relancé", "style": "photo réaliste", "placement": "dernière section" }
+  ],
+  "text_density": {
+    "word_count_estimate": 230,
+    "longest_text_block_words": 9,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Le zinc se reconnaît au tassement de la plante (entre-nœuds courts)",
+    "Évolution en 4 stades jusqu'au blocage de croissance",
+    "Ne pas confondre avec le fer (couleur et sommet, pas la taille)",
+    "Le pH trop haut bloque la disponibilité du zinc",
+    "Ne pas surdoser les oligoéléments",
+    "Une plante tassée reste petite mais peut repartir"
+  ],
+  "keep": [
+    "le comparatif visuel entre-nœuds longs / courts, très parlant sans texte",
+    "la mise en garde 'ne surdose pas les oligoéléments' isolée en encart rouge",
+    "le comparatif Zn vs Fe qui distingue clairement taille vs couleur"
+  ],
+  "avoid": [
+    "8 sections avec bandeau rouge peint à chaque fois : la plus chargée des trois cartes de carence, à alléger",
+    "le tableau de correction à trois colonnes, dense pour une largeur mobile",
+    "l'absence de coches dans la checklist 'avant d'ajouter du Zn', incohérente avec les cartes K et S qui en ont"
+  ],
+  "issues": [
+    "incohérence de gabarit avec les cartes carence K et S : pas de coches sur la checklist, pas de bandeau de fermeture final"
+  ],
+  "language": "fr"
+}

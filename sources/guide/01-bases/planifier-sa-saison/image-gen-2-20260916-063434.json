@@ -1,0 +1,87 @@
+{
+  "source_file": "A4 image-gen-2(20260916-063434).png",
+  "format": "A4",
+  "title": "Calendrier du piment",
+  "subtitle": "Auvergne, dehors sans serre",
+  "charter": "autre",
+  "family": "climat",
+  "plan_page_guess": "Planifier sa saison",
+  "summary": "Calendrier mois par mois (janvier à octobre) pour cultiver le piment en extérieur sans serre en Auvergne : semis, sortie, plantation, croissance, fructification, mûrissage et récolte, avec trois encarts conseils et un récapitulatif en 4 points.",
+  "sections": [
+    {
+      "heading": "Le calendrier mois par mois",
+      "block_type": "monthCalendar",
+      "items": [
+        { "icon": "graine", "keyword": "Janv-Févr", "value": "Semis des variétés lentes" },
+        { "icon": "graine", "keyword": "Mars", "value": "Semis des variétés plus rapides" },
+        { "icon": "pousse", "keyword": "Avril", "value": "Faire grandir + acclimater" },
+        { "icon": "flocon", "keyword": "Mai", "value": "Sortie prudente, attention aux nuits froides" },
+        { "icon": "plante", "keyword": "Juin", "value": "Plantation / croissance" },
+        { "icon": "fleur", "keyword": "Juillet", "value": "Croissance + fleurs" },
+        { "icon": "piment", "keyword": "Août", "value": "Fruits + début mûrissage" },
+        { "icon": "piment", "keyword": "Septembre", "value": "Mûrissage principal" },
+        { "icon": "caisse", "keyword": "Octobre", "value": "Récolte finale / protéger / rentrer si besoin" }
+      ],
+      "notes": "neuf colonnes colorées avec photo par mois, sur fond noir"
+    },
+    {
+      "heading": "Tôt dedans = plus de fruits mûrs",
+      "block_type": "important",
+      "items": [
+        { "icon": "graphique", "keyword": "Semis précoce sous lumière", "value": "plus de temps pour mûrir" }
+      ],
+      "notes": "photo de plateau de semis sous lampe + flèche de croissance"
+    },
+    {
+      "heading": "Ne pas sortir trop tôt",
+      "block_type": "important",
+      "items": [
+        { "icon": "flocon", "keyword": "Nuits froides possibles en Auvergne", "value": "mieux vaut patienter quelques jours" }
+      ],
+      "notes": "icône thermomètre/flocon + triangle d'alerte"
+    },
+    {
+      "heading": "Septembre sert à faire rougir les fruits",
+      "block_type": "important",
+      "items": [
+        { "icon": "soleil", "keyword": "Journées encore douces en septembre", "value": "parfait pour la maturation" }
+      ],
+      "notes": "photo de piments verts et rouges sur le plant"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "1", "keyword": "Semer tôt", "value": "plus de temps = plus de piments mûrs" },
+        { "icon": "2", "keyword": "Sortir après le froid", "value": "quand les risques de gel sont passés" },
+        { "icon": "3", "keyword": "Profiter du plein été", "value": "croissance, fleurs et premiers fruits" },
+        { "icon": "4", "keyword": "Récolter avant le vrai froid", "value": "cueillir, protéger ou rentrer si besoin" }
+      ],
+      "notes": "quatre cartes numérotées sur fond clair ; mention \"Fiche n°2 | Calendrier\" et bandeau \"Auvergne : des piments aujourd'hui, un peu plus de soleil demain !\""
+    }
+  ],
+  "images": [
+    { "subject": "plateau de semis sous lampe de culture et rangée de plants de piments avec le Puy de Dôme en fond", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "plateau de graines, semis, jeunes plants, plants en croissance, fleurs, fruits verts/jaunes/rouges", "style": "photo réaliste", "placement": "une par mois dans le calendrier" }
+  ],
+  "text_density": {
+    "word_count_estimate": 170,
+    "longest_text_block_words": 12,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Calendrier régional (Auvergne, extérieur sans serre), du semis à la récolte",
+    "Semer tôt sous lumière pour gagner du temps",
+    "Ne pas sortir trop tôt à cause des nuits froides",
+    "Récolter ou protéger avant les premières vraies gelées"
+  ],
+  "keep": [
+    "le calendrier en bandeau mensuel avec une photo par mois, lecture immédiate",
+    "l'ancrage régional (Auvergne) qui rend le conseil concret plutôt que générique"
+  ],
+  "avoid": [
+    "le fond noir avec beaucoup de texte blanc dense dans les trois encarts \"conseil\", à réduire en mots-clés"
+  ],
+  "issues": [],
+  "language": "fr"
+}

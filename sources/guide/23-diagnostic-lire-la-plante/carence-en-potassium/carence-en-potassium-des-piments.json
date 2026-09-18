@@ -1,0 +1,118 @@
+{
+  "source_file": "Mobile Carence en potassium des piments.png",
+  "format": "Mobile",
+  "title": "Carence en potassium K",
+  "subtitle": "Les bords des vieilles feuilles jaunissent puis meurent.",
+  "charter": "creme-pinceau",
+  "family": "diagnostic",
+  "plan_page_guess": "Carence en potassium",
+  "summary": "Fiche complète sur la carence en potassium : reconnaissance, évolution en 4 stades, confusion avec le magnésium, checklist avant correction, et corrections par mode de culture.",
+  "sections": [
+    {
+      "heading": "Comment la reconnaître ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "feuille", "keyword": "Feuilles âgées", "value": "Touchées en premier" },
+        { "icon": "feuille-jaune", "keyword": "Bord / pointe", "value": "Jaune en premier" },
+        { "icon": "flamme", "keyword": "Puis brun et sec", "value": "Le tissu meurt" }
+      ],
+      "notes": "trois photos de feuilles côte à côte, une par symptôme"
+    },
+    {
+      "heading": "Évolution de la carence",
+      "block_type": "progression",
+      "items": [
+        { "icon": "1-vert", "keyword": "Début", "value": "Pointe / bord pâle" },
+        { "icon": "2-jaune", "keyword": "Nette", "value": "Marges jaunes, centre plus vert" },
+        { "icon": "3-orange", "keyword": "Forte", "value": "Bords bruns, tissus secs" },
+        { "icon": "4-rouge", "keyword": "Sévère", "value": "Feuilles abîmées, production réduite" }
+      ],
+      "notes": "4 lignes empilées, pastille numérotée colorée + photo de feuille + libellé"
+    },
+    {
+      "heading": "À ne pas confondre",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "flamme", "keyword": "Potassium (K)", "value": "Bords atteints" },
+        { "icon": "brun", "keyword": "Potassium (K)", "value": "Puis nécrose" },
+        { "icon": "jaune", "keyword": "Magnésium (Mg)", "value": "Jaune entre nervures" },
+        { "icon": "feuille", "keyword": "Magnésium (Mg)", "value": "Nervures vertes" }
+      ],
+      "notes": "deux colonnes avec photo de feuille en tête de chacune"
+    },
+    {
+      "heading": "Avant d'ajouter du potassium",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "racine", "keyword": "Racines saines ?", "value": "coché" },
+        { "icon": "goutte", "keyword": "pH correct ?", "value": "coché" },
+        { "icon": "jauge", "keyword": "EC correcte ?", "value": "coché" },
+        { "icon": "sel", "keyword": "Trop de sels ?", "value": "coché" }
+      ],
+      "notes": "bandeau rose en dessous : 'Un blocage peut ressembler à une carence !'"
+    },
+    {
+      "heading": "Comment corriger ?",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "goutte", "keyword": "Coco / hydro", "value": "Solution complète" },
+        { "icon": "goutte", "keyword": "Coco / hydro", "value": "Contrôler pH + EC" },
+        { "icon": "goutte", "keyword": "Coco / hydro", "value": "Vérifier Ca / Mg / K" },
+        { "icon": "pot", "keyword": "Terre", "value": "Vérifier pH / racines" },
+        { "icon": "pot", "keyword": "Terre", "value": "Apport de K si besoin" },
+        { "icon": "pot", "keyword": "Terre", "value": "Correction progressive" },
+        { "icon": "ver", "keyword": "Living soil", "value": "Source organique de K" },
+        { "icon": "ver", "keyword": "Living soil", "value": "Action plus lente" }
+      ],
+      "notes": "trois colonnes côte à côte"
+    },
+    {
+      "heading": "Attention",
+      "block_type": "important",
+      "items": [
+        { "icon": "balance", "keyword": "Plus de K", "value": "≠ mieux" },
+        { "icon": "interdit", "keyword": "Trop de K", "value": "peut déséquilibrer Ca / Mg" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Ça va mieux si...",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Les dégâts ne progressent plus", "value": "" },
+        { "icon": "coche", "keyword": "Nouvelles feuilles normales", "value": "" },
+        { "icon": "coche", "keyword": "Croissance qui reprend", "value": "" }
+      ],
+      "notes": "photo de plant sain à gauche ; bandeau jaune 'Regarde les nouvelles feuilles !' ; bandeau rose final 'Une zone morte ne redevient pas verte.'"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment avec feuille basse jaunie et brunie", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "quatre feuilles illustrant les 4 stades de la carence", "style": "photo réaliste", "placement": "section évolution" },
+    { "subject": "jeune plant sain aux feuilles vertes", "style": "photo réaliste", "placement": "dernière section" }
+  ],
+  "text_density": {
+    "word_count_estimate": 170,
+    "longest_text_block_words": 8,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "La carence en K démarre sur les vieilles feuilles",
+    "Bords qui jaunissent puis nécrosent, en 4 stades",
+    "Ne pas confondre avec le magnésium (jaune entre nervures)",
+    "Vérifier racines, pH, EC et sels avant de corriger",
+    "Correction différente selon coco/hydro, terre ou living soil",
+    "Une zone morte ne redevient jamais verte"
+  ],
+  "keep": [
+    "l'échelle d'évolution en 4 niveaux numérotés et colorés",
+    "le comparatif visuel K vs Mg côte à côte avec photo de feuille",
+    "la checklist icône + question + coche avant de corriger"
+  ],
+  "avoid": [
+    "le bandeau rouge peint répété devant chaque titre de section, redondant sur 7 sections",
+    "le tableau de correction à trois colonnes, dense pour une largeur mobile"
+  ],
+  "issues": [],
+  "language": "fr"
+}

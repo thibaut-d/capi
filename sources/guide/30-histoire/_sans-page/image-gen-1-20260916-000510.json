@@ -1,0 +1,84 @@
+{
+  "source_file": "A4 image-gen-1(20260916-000510).png",
+  "format": "A4",
+  "title": "L'histoire du Piment",
+  "subtitle": "Origines · usages · familles · variétés · anecdotes",
+  "charter": "autre",
+  "family": "histoire",
+  "plan_page_guess": "",
+  "summary": "Couverture/affiche annonçant un chapitre sur l'histoire du piment, avec une mascotte piment à lunettes de soleil au centre et quatre thèmes illustrés (origines, usages, histoire, variétés emblématiques).",
+  "sections": [
+    {
+      "heading": "Titre",
+      "block_type": "hero",
+      "items": [
+        { "icon": "flamme", "keyword": "L'histoire du Piment", "value": "" },
+        { "icon": "liste", "keyword": "Origines • usages • familles • variétés • anecdotes", "value": "" }
+      ],
+      "notes": "grand titre coloré sur fond crème, mascotte piment rouge à lunettes de soleil (reflet de flamme dans les verres), pouce levé, au centre de la page"
+    },
+    {
+      "heading": "Origines",
+      "block_type": "tintedPanel",
+      "items": [
+        { "icon": "globe", "keyword": "Origines", "value": "" }
+      ],
+      "notes": "illustration d'un globe terrestre avec un trajet pointillé et un repère de localisation"
+    },
+    {
+      "heading": "Usages",
+      "block_type": "tintedPanel",
+      "items": [
+        { "icon": "mortier", "keyword": "Usages", "value": "" }
+      ],
+      "notes": "illustration d'un mortier et pilon avec du piment écrasé"
+    },
+    {
+      "heading": "Histoire",
+      "block_type": "tintedPanel",
+      "items": [
+        { "icon": "parchemin", "keyword": "Histoire", "value": "" }
+      ],
+      "notes": "parchemin illustré avec une pyramide et un bateau, flèches de circulation"
+    },
+    {
+      "heading": "Variétés à l'honneur",
+      "block_type": "examples",
+      "items": [
+        { "icon": "piment", "keyword": "Carolina Reaper", "value": "" },
+        { "icon": "piment", "keyword": "Aji Charapita", "value": "" },
+        { "icon": "piment", "keyword": "Aji Fantasy Stripey", "value": "" }
+      ],
+      "notes": "trois photos réalistes de fruits en bas de page, chacune sur une étiquette de couleur avec le nom de la variété"
+    }
+  ],
+  "images": [
+    { "subject": "mascotte piment rouge à lunettes de soleil, pouce levé, souriant", "style": "illustration 3D cartoon", "placement": "centre de la page, héros" },
+    { "subject": "globe terrestre avec trajet de migration", "style": "illustration 3D", "placement": "section origines" },
+    { "subject": "mortier et pilon avec piment écrasé", "style": "photo/illustration réaliste", "placement": "section usages" },
+    { "subject": "parchemin avec pyramide et bateau", "style": "illustration dessinée", "placement": "section histoire" },
+    { "subject": "fruit Carolina Reaper", "style": "photo réaliste", "placement": "bas gauche" },
+    { "subject": "grappe de fruits Aji Charapita", "style": "photo réaliste", "placement": "bas centre" },
+    { "subject": "fruit Aji Fantasy Stripey", "style": "photo réaliste", "placement": "bas droite" }
+  ],
+  "text_density": {
+    "word_count_estimate": 20,
+    "longest_text_block_words": 5,
+    "verdict": "très faible"
+  },
+  "key_messages": [
+    "Couverture de chapitre annonçant origines, usages, histoire et variétés du piment",
+    "Trois variétés emblématiques mises en avant : Carolina Reaper, Aji Charapita, Aji Fantasy Stripey"
+  ],
+  "keep": [
+    "la sobriété du texte : un titre, un sous-titre en mots-clés, quatre pictos-thèmes",
+    "l'usage de vraies variétés comme illustrations plutôt que des piments génériques"
+  ],
+  "avoid": [
+    "la mascotte à lunettes de soleil et le ton très marketing, à éviter dans une page de contenu (le titre + les 3 pictos-thèmes suffisent)"
+  ],
+  "issues": [
+    "c'est une couverture/annonce de chapitre plutôt qu'une fiche de contenu : elle ne correspond à aucune page unique du plan, seulement au domaine « Histoire » (2.30) et à des pages de botanique/variétés"
+  ],
+  "language": "fr"
+}

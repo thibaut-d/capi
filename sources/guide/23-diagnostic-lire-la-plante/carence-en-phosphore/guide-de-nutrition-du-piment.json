@@ -1,0 +1,98 @@
+{
+  "source_file": "Mobile Guide de nutrition du piment.png",
+  "format": "Mobile",
+  "title": "Carence en phosphore",
+  "subtitle": "Croissance lente, feuilles sombres / pourpres",
+  "charter": "creme-pinceau",
+  "family": "diagnostic",
+  "plan_page_guess": "Carence en phosphore",
+  "summary": "Fiche diagnostic de la carence en phosphore : signes visuels, évolution en 4 stades, effet du froid sur l'absorption, vérifications avant correction, et correction selon le substrat.",
+  "sections": [
+    {
+      "heading": "Comment la reconnaître ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "feuille", "keyword": "Feuilles âgées", "value": "Vert très sombre" },
+        { "icon": "feuille-violette", "keyword": "Pourpre / violet", "value": "Souvent dessous, nervures ou tiges" },
+        { "icon": "escargot", "keyword": "Croissance", "value": "Très ralentie" }
+      ],
+      "notes": "trois photos de feuilles côte à côte"
+    },
+    {
+      "heading": "Évolution de la carence",
+      "block_type": "progression",
+      "items": [
+        { "icon": "1", "keyword": "Début", "value": "Vert plus sombre, croissance lente" },
+        { "icon": "2", "keyword": "Nette", "value": "Teintes pourpres, petites feuilles" },
+        { "icon": "3", "keyword": "Forte", "value": "Plante chétive, peu de fleurs" },
+        { "icon": "4", "keyword": "Sévère", "value": "Feuilles abîmées, production réduite" }
+      ],
+      "notes": "quatre plants en frise avec photo à chaque étape"
+    },
+    {
+      "heading": "Attention au froid",
+      "block_type": "important",
+      "items": [
+        { "icon": "flocon", "keyword": "Le froid bloque", "value": "l'absorption du phosphore" },
+        { "icon": "alerte", "keyword": "Des feuilles pourpres", "value": "≠ toujours un manque de phosphore !" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Avant d'ajouter du phosphore",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "thermomètre", "keyword": "Racines trop froides ?", "value": "" },
+        { "icon": "racine", "keyword": "Racines saines ?", "value": "" },
+        { "icon": "goutte", "keyword": "pH correct ?", "value": "5,5 – 6,5" },
+        { "icon": "jauge", "keyword": "Nutrition correcte ?", "value": "" }
+      ],
+      "notes": "bandeau rouge en dessous 'Ne pas ajouter du P à l'aveugle !'"
+    },
+    {
+      "heading": "Comment corriger ?",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "goutte", "keyword": "Coco / Hydro", "value": "Solution complète / Contrôler pH+EC / Température racines" },
+        { "icon": "pot", "keyword": "Terre", "value": "Corriger d'abord pH/racines / Apport de P si besoin" },
+        { "icon": "ver", "keyword": "Living soil", "value": "Source organique de phosphore / Action plus lente" }
+      ],
+      "notes": "trois colonnes"
+    },
+    {
+      "heading": "Ça va mieux si...",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Nouvelles pousses normales", "value": "" },
+        { "icon": "coche", "keyword": "Croissance qui reprend", "value": "" },
+        { "icon": "coche", "keyword": "Pas de nouvelles zones pourpres", "value": "" }
+      ],
+      "notes": "encart 'Regarde les nouvelles feuilles !'"
+    }
+  ],
+  "images": [
+    { "subject": "feuille de piment pourpre/violette", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "quatre plants illustrant les stades de la carence", "style": "photo réaliste", "placement": "section évolution de la carence" },
+    { "subject": "trois feuilles (vert sombre, pourpre, plant entier)", "style": "photo réaliste", "placement": "section comment la reconnaître" }
+  ],
+  "text_density": {
+    "word_count_estimate": 180,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Symptômes : feuilles âgées vert très sombre puis pourpres/violettes, croissance ralentie",
+    "Le froid bloque l'absorption du phosphore, à vérifier avant de traiter",
+    "Vérifier racines et pH avant d'ajouter du phosphore",
+    "Correction différente selon coco/hydro, terre, ou living soil"
+  ],
+  "keep": [
+    "la frise d'évolution en 4 stades avec photo à chaque étape, très parlante",
+    "le rappel 'ne pas ajouter du P à l'aveugle' avant la checklist de vérification"
+  ],
+  "avoid": [],
+  "issues": [
+    "le nom de fichier source ('Guide de nutrition du piment') ne correspond pas au contenu réel (carence en phosphore), probablement un nom de fichier mal renseigné à la génération"
+  ],
+  "language": "fr"
+}

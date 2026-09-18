@@ -1,0 +1,77 @@
+{
+  "source_file": "A4 Catalogue illustré des piments savoureux.png",
+  "format": "A4",
+  "title": "Catalogue de Piments — 12 variétés savoureuses et accessibles pour des récoltes hautes en couleur",
+  "subtitle": "",
+  "charter": "creme-pinceau",
+  "family": "collection",
+  "plan_page_guess": "",
+  "summary": "Catalogue illustré de 12 variétés numérotées, chacune avec photo, accroche, cinq échelles de notation en pictos (goût, force, rapidité, facilité, productivité), SHU, hauteur, maturation et mention autofertile.",
+  "sections": [
+    {
+      "heading": "Catalogue de Piments",
+      "block_type": "hero",
+      "items": [
+        { "icon": "feuille", "keyword": "Des saveurs du monde, dans votre jardin !", "value": "" },
+        { "icon": "feuille", "keyword": "Goûtez, Explorez, Cultivez, Partagez !", "value": "" },
+        { "icon": "feuille", "keyword": "Des saveurs uniques, pour tous les niveaux", "value": "" }
+      ],
+      "notes": "titre 'Catalogue de Piments' en grand (noir + rouge peint), sous-titre '12 variétés savoureuses et accessibles pour des récoltes hautes en couleur', feuillage en coins haut"
+    },
+    {
+      "heading": "Grille des 12 variétés numérotées",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "numero", "keyword": "1 Pot-a-peño", "value": "5 000–10 000 SHU · 20–40 cm · 70–80 j" },
+        { "icon": "numero", "keyword": "2 Aji Mango", "value": "15 000–30 000 SHU · 40–70 cm · 90–110 j" },
+        { "icon": "numero", "keyword": "3 Citron", "value": "15 000–30 000 SHU · 50–80 cm · 90–110 j" },
+        { "icon": "numero", "keyword": "4 Aji Fantasy Stripey", "value": "20 000–50 000 SHU · 50–80 cm · 90–120 j" },
+        { "icon": "numero", "keyword": "5 Aji Charapita", "value": "30 000–50 000 SHU · 40–60 cm · 90–120 j" },
+        { "icon": "numero", "keyword": "6 Aji Habanero", "value": "100 000–350 000 SHU · 40–70 cm · 90–120 j" },
+        { "icon": "numero", "keyword": "7 Sugar Rush Amarillo", "value": "100 000–350 000 SHU · 60–90 cm · 100–130 j" },
+        { "icon": "numero", "keyword": "8 Madre Vieja", "value": "50 000–100 000 SHU · 50–80 cm · 90–130 j" },
+        { "icon": "numero", "keyword": "9 Thai Compact", "value": "50 000–100 000 SHU · 20–40 cm · 70–90 j" },
+        { "icon": "numero", "keyword": "10 Quickfire", "value": "50 000–100 000 SHU · 30–50 cm · 60–80 j" },
+        { "icon": "numero", "keyword": "11 Serrano", "value": "10 000–23 000 SHU · 40–70 cm · 80–100 j" },
+        { "icon": "numero", "keyword": "12 Jindungo", "value": "30 000–80 000 SHU · 50–80 cm · 90–120 j" }
+      ],
+      "notes": "chaque carte : bandeau numéroté de couleur, photo, accroche 2 lignes, 5 lignes de notation en pictos (cœur=Goût, piment=Force, éclair=Rapidité, feuille=Facilité, panier=Productivité, remplis 0 à 5), puis SHU, hauteur, maturation et badge 'Autofertile'"
+    },
+    {
+      "heading": "Bas de page",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "graine", "keyword": "Des graines de qualité", "value": "" },
+        { "icon": "globe", "keyword": "Des variétés du monde entier", "value": "" },
+        { "icon": "feuille", "keyword": "Pour tous les espaces de culture", "value": "" },
+        { "icon": "pot", "keyword": "Du balcon au potager", "value": "" }
+      ],
+      "notes": "bandeau vert peint 'Plus qu'un piment, une histoire à cultiver !', montagnes et texte 'Cultivons la diversité des saveurs !' à droite"
+    }
+  ],
+  "images": [
+    { "subject": "photos réalistes des fruits de chaque variété, parfois en coupe", "style": "photo réaliste", "placement": "une par carte, 12 au total" },
+    { "subject": "feuillage de piment", "style": "photo/illustration", "placement": "coins haut de la page" },
+    { "subject": "ligne de montagnes", "style": "dessin au trait", "placement": "bas droite" }
+  ],
+  "text_density": {
+    "word_count_estimate": 300,
+    "longest_text_block_words": 6,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "12 variétés notées sur 5 critères en pictos : goût, force, rapidité, facilité, productivité",
+    "Chaque carte donne SHU, hauteur, maturation et autofertilité",
+    "Présentation dense mais uniquement en mots-clés et pictos, jamais de paragraphe"
+  ],
+  "keep": [
+    "les 5 lignes de notation en pictos (cœur/piment/éclair/feuille/panier) : un langage visuel réutilisable pour les fiches variété de l'app",
+    "SHU + hauteur + maturation groupés en une ligne compacte par carte"
+  ],
+  "avoid": [
+    "12 cartes très denses sur une seule page : au-delà des 3 à 5 informations par section recommandées",
+    "le ton commercial des accroches ('Une vraie découverte !')"
+  ],
+  "issues": [],
+  "language": "fr"
+}

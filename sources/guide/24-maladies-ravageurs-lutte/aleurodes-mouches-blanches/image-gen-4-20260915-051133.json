@@ -1,0 +1,108 @@
+{
+  "source_file": "A4 image-gen-4(20260915-051133).png",
+  "format": "A4",
+  "title": "Aleurodes",
+  "subtitle": "Petites mouches blanches !",
+  "charter": "enfant-cadres",
+  "family": "maladies-ravageurs",
+  "plan_page_guess": "Aleurodes (mouches blanches)",
+  "summary": "Fiche ravageur avec photos réelles : identification (adultes, larves, œufs), dégâts sur le piment, où chercher, matériel de détection, traitement différencié coco / sol vivant, et prévention.",
+  "sections": [
+    {
+      "heading": "À quoi ça ressemble ?",
+      "block_type": "examples",
+      "items": [
+        { "icon": "photo", "keyword": "Adultes", "value": "mouches blanches, s'envolent facilement" },
+        { "icon": "photo", "keyword": "Larves / nymphes", "value": "sous les feuilles" },
+        { "icon": "photo", "keyword": "Œufs", "value": "très petits" }
+      ],
+      "notes": "trois photos macro côte à côte"
+    },
+    {
+      "heading": "Dégâts sur le piment",
+      "block_type": "examples",
+      "items": [
+        { "icon": "photo", "keyword": "Feuilles jaunes", "value": "" },
+        { "icon": "photo", "keyword": "Miellat", "value": "liquide collant" },
+        { "icon": "photo", "keyword": "Plante affaiblie", "value": "" },
+        { "icon": "photo", "keyword": "Fumagine noire", "value": "" }
+      ],
+      "notes": "quatre photos en grille 2x2"
+    },
+    {
+      "heading": "Où les chercher ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "loupe", "keyword": "Sous les feuilles", "value": "surtout les jeunes" },
+        { "icon": "photo", "keyword": "Au moindre contact, elles s'envolent", "value": "" }
+      ],
+      "notes": "deux photos illustrant la localisation"
+    },
+    {
+      "heading": "Avec quel matériel ?",
+      "block_type": "materials",
+      "items": [
+        { "icon": "piège", "keyword": "Piège jaune", "value": "attire les adultes" },
+        { "icon": "loupe", "keyword": "Loupe", "value": "pour bien voir" },
+        { "icon": "feuille", "keyword": "Observer sous les feuilles", "value": "" }
+      ],
+      "notes": "trois photos de matériel"
+    },
+    {
+      "heading": "Comment s'en débarrasser ? En coco",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Rincer les feuilles", "value": "" },
+        { "icon": "2", "keyword": "Installer des pièges jaunes", "value": "" },
+        { "icon": "3", "keyword": "Savon insecticide", "value": "compatible alimentaire" },
+        { "icon": "4", "keyword": "Répéter régulièrement", "value": "tous les 5-7 jours" }
+      ],
+      "notes": "quatre étapes numérotées avec pictos"
+    },
+    {
+      "heading": "En sol vivant",
+      "block_type": "materials",
+      "items": [
+        { "icon": "insecte", "keyword": "Encarsia formosa", "value": "parasite les nymphes" },
+        { "icon": "insecte", "keyword": "Eretmocerus spp.", "value": "parasite les nymphes" },
+        { "icon": "acarien", "keyword": "Amblyseius swirskii", "value": "prédateur" }
+      ],
+      "notes": "trois auxiliaires avec photos macro"
+    },
+    {
+      "heading": "Prévention",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Vérifier sous les feuilles", "value": "" },
+        { "icon": "coche", "keyword": "Isoler les plantes infestées", "value": "" },
+        { "icon": "coche", "keyword": "Surveiller avec des pièges jaunes", "value": "" }
+      ],
+      "notes": "trois points avec coche verte et photos"
+    }
+  ],
+  "images": [
+    { "subject": "mouches blanches adultes sur feuille", "style": "photo macro", "placement": "section identification" },
+    { "subject": "piège jaune englué sur plant de piment", "style": "photo", "placement": "section matériel" },
+    { "subject": "auxiliaires prédateurs (Amblyseius swirskii)", "style": "photo macro", "placement": "section sol vivant" }
+  ],
+  "text_density": {
+    "word_count_estimate": 180,
+    "longest_text_block_words": 10,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Les aleurodes se cachent sous les feuilles et s'envolent au contact",
+    "Traitement différent en coco (rinçage + savon) et en sol vivant (auxiliaires)",
+    "Piège jaune pour surveiller et attraper les adultes"
+  ],
+  "keep": [
+    "l'organisation par question (à quoi ça ressemble / dégâts / où chercher / matériel / traitement / prévention)",
+    "la distinction du traitement coco vs sol vivant",
+    "l'usage de vraies photos macro pour l'identification"
+  ],
+  "avoid": [
+    "la densité de photos (une quinzaine de vignettes) à réduire pour respecter le format une colonne, images grandes et rares"
+  ],
+  "issues": [],
+  "language": "fr"
+}

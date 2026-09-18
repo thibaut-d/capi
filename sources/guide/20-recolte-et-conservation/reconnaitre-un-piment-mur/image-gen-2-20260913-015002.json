@@ -1,0 +1,99 @@
+{
+  "source_file": "A4 image-gen-2(20260913-015002).png",
+  "format": "A4",
+  "title": "Quand faut-il cueillir ?",
+  "subtitle": "Choisir le bon moment pour récolter",
+  "charter": "enfant-cadres",
+  "family": "recolte-conservation",
+  "plan_page_guess": "Reconnaître un piment mûr",
+  "summary": "Compare récolte précoce et récolte à pleine maturité, montre la couleur finale de quatre variétés, propose un test en trois questions avant de cueillir, et précise le cas des graines.",
+  "sections": [
+    {
+      "heading": "Récolte plus tôt",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Texture ferme et croquante", "value": "" },
+        { "icon": "coche", "keyword": "Goût encore jeune", "value": "" },
+        { "icon": "coche", "keyword": "On peut tester différents stades", "value": "" }
+      ],
+      "notes": "photo de piment vert-orange à gauche, icône chronomètre à moitié vert ; encadré vert clair, légende 'Un fruit presque mûr, déjà plein de promesses !'"
+    },
+    {
+      "heading": "Récolte à pleine maturité",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coeur", "keyword": "Plus de goût", "value": "" },
+        { "icon": "coeur", "keyword": "Plus de parfum", "value": "" },
+        { "icon": "coeur", "keyword": "Meilleure couleur", "value": "" },
+        { "icon": "coeur", "keyword": "Bon pour récupérer les graines", "value": "" }
+      ],
+      "notes": "photo de piment rouge à gauche, icône soleil mi-rouge mi-jaune ; encadré rose, légende 'Un fruit bien mûr, au top de ses saveurs !'"
+    },
+    {
+      "heading": "Pour la première récolte, on attend la couleur finale !",
+      "block_type": "examples",
+      "items": [
+        { "icon": "piment", "keyword": "QuickFire", "value": "Rouge" },
+        { "icon": "piment", "keyword": "Aji Fantasy Stripey", "value": "Orange" },
+        { "icon": "piment", "keyword": "Aji Charapita", "value": "Jaune" },
+        { "icon": "piment", "keyword": "Carolina Reaper", "value": "Rouge" }
+      ],
+      "notes": "quatre cartes en ligne, chacune avec une photo illustrée du piment et sa couleur de maturité"
+    },
+    {
+      "heading": "Le jeu de Tylian : 3 questions avant de cueillir",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "A-t-il fini de grossir ?", "value": "Un fruit bien développé est plus savoureux." },
+        { "icon": "2", "keyword": "A-t-il la bonne couleur ?", "value": "On attend la couleur finale de la variété." },
+        { "icon": "3", "keyword": "Est-il ferme et sain ?", "value": "Il doit être ferme, sans taches ni défaut." }
+      ],
+      "notes": "flèche vers un encart étoilé 'Trois oui = récolte !' avec un piment qui saute de joie"
+    },
+    {
+      "heading": "Cas spécial : les graines",
+      "block_type": "important",
+      "items": [
+        { "icon": "graine", "keyword": "Fruit complètement mûr", "value": "pour garder des graines" }
+      ],
+      "notes": "photo d'un piment rouge coupé montrant les graines, à côté d'une graine dessinée avec un visage souriant"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Petit fruit", "value": "on attend" },
+        { "icon": "coche", "keyword": "Couleur finale", "value": "meilleur repère" },
+        { "icon": "coche", "keyword": "Pour les graines", "value": "maturité complète" }
+      ],
+      "notes": "encart jaune avec ampoule ; bulle de dialogue d'un piment souriant à droite ('Des piments aujourd'hui, des graines pour demain !')"
+    }
+  ],
+  "images": [
+    { "subject": "piment vert-orange sur la plante, souriant", "style": "illustration mignonne (kawaii)", "placement": "colonne de gauche, section récolte plus tôt" },
+    { "subject": "piment rouge mûr sur la plante, souriant", "style": "illustration mignonne (kawaii)", "placement": "colonne de droite, section pleine maturité" },
+    { "subject": "quatre piments (QuickFire, Aji Fantasy Stripey, Aji Charapita, Carolina Reaper)", "style": "illustration mignonne (kawaii)", "placement": "section couleur finale" },
+    { "subject": "piment coupé en deux montrant les graines", "style": "illustration mignonne (kawaii)", "placement": "section graines" }
+  ],
+  "text_density": {
+    "word_count_estimate": 150,
+    "longest_text_block_words": 9,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Récolte précoce = texture croquante, goût jeune",
+    "Pleine maturité = plus de goût et de couleur",
+    "La couleur finale varie selon la variété",
+    "Trois questions avant de cueillir : taille, couleur, fermeté",
+    "Pour les graines, attendre la maturité complète"
+  ],
+  "keep": [
+    "le test en 3 questions, très actionnable",
+    "la comparaison couleur par variété en une ligne de cartes"
+  ],
+  "avoid": [
+    "les deux bulles de texte flottantes en haut, redondantes avec le titre"
+  ],
+  "issues": [],
+  "language": "fr"
+}

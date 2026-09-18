@@ -1,0 +1,89 @@
+{
+  "source_file": "Mobile Le thermomètre du piment.png",
+  "format": "Mobile",
+  "title": "Le thermomètre du piment",
+  "subtitle": "Que se passe-t-il selon la température ?",
+  "charter": "creme-pinceau",
+  "family": "climat",
+  "plan_page_guess": "Température idéale du piment",
+  "summary": "Échelle de température du piment en 7 paliers (35 °C+ à 0 °C) avec l'effet sur la plante à chaque niveau, l'effet jour/nuit sur la croissance, et quatre bons réflexes pour gérer la température.",
+  "sections": [
+    {
+      "heading": "Le thermomètre du piment",
+      "block_type": "hero",
+      "items": [
+        { "icon": "soleil", "keyword": "Que se passe-t-il selon la température ?", "value": "" },
+        { "icon": "feuille", "keyword": "Le piment aime la chaleur... mais pas les extrêmes !", "value": "" }
+      ],
+      "notes": "photo de plant fleuri et fructifié en extérieur, pancarte bois 'Chaleur = vie pour le piment !', bulle 'Des fruits pleins de vie !'"
+    },
+    {
+      "heading": "L'échelle de température",
+      "block_type": "scale",
+      "items": [
+        { "icon": "soleil-rouge", "keyword": "35 °C+", "value": "Canicule = stress — trop chaud, la plante souffre" },
+        { "icon": "soleil-orange", "keyword": "30 °C", "value": "Encore bien si arrosé — continue de pousser avec de l'eau" },
+        { "icon": "fleur", "keyword": "20–25 °C", "value": "Zone idéale — pousse bien, fleurs et fruits" },
+        { "icon": "pousse", "keyword": "15 °C", "value": "Ça redémarre doucement — se réveille et recommence à pousser" },
+        { "icon": "pousse-pale", "keyword": "10 °C", "value": "Quasi arrêt — la croissance s'arrête presque" },
+        { "icon": "plant-fletri", "keyword": "5 °C", "value": "Très froid = gros stress — la plante souffre beaucoup" },
+        { "icon": "flocon", "keyword": "0 °C", "value": "Gel = gros danger — la plante peut mourir" }
+      ],
+      "notes": "thermomètre vertical coloré du rouge au bleu à gauche, une ligne par palier avec petite photo de plant + commentaire manuscrit à droite ; encart vert 'Croissance idéale : 21-27 °C' ; bandeau 'Du froid au chaud, voici ce qui se passe !'"
+    },
+    {
+      "heading": "Nuit / jour",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "lune", "keyword": "Nuits froides", "value": "Croissance lente, la plante se repose" },
+        { "icon": "soleil", "keyword": "Jours chauds", "value": "La plante avance, la chaleur aide à la croissance" },
+        { "icon": "soleil-lune", "keyword": "Journée chaude + nuit douce", "value": "Le meilleur équilibre pour bien grandir" }
+      ],
+      "notes": "bandeau 'La température change tout au long de la journée !', trois vignettes colorées"
+    },
+    {
+      "heading": "Les bons réflexes",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "pot", "keyword": "Sortir quand les nuits se radoucissent", "value": "Après les derniers gros froids" },
+        { "icon": "soleil", "keyword": "Plein soleil", "value": "Au moins 6 heures par jour" },
+        { "icon": "arrosoir", "keyword": "Arroser régulièrement", "value": "Surtout quand il fait chaud" },
+        { "icon": "flocon", "keyword": "Protéger en cas de gros coup de froid", "value": "Voile, serre ou à l'abri" }
+      ],
+      "notes": "bandeau 'Des gestes simples pour un piment heureux !', quatre colonnes"
+    },
+    {
+      "heading": "",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "feuille", "keyword": "Un piment heureux, des fruits savoureux !", "value": "" }
+      ],
+      "notes": "note manuscrite en bas, encart 'Petits piments, grandes aventures !' à droite, bandeau 'Cultiver · Goûter · Explorer · La nature est incroyable !'"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment fleuri et fructifié en extérieur", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "sept photos de plants illustrant les différents paliers de température", "style": "photo réaliste", "placement": "le long de l'échelle" }
+  ],
+  "text_density": {
+    "word_count_estimate": 180,
+    "longest_text_block_words": 8,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Zone idéale de croissance : 20-25 °C (optimal 21-27 °C)",
+    "Au-delà de 35 °C et en dessous de 5 °C, la plante souffre fortement",
+    "Le gel à 0 °C peut tuer la plante",
+    "Nuits froides ralentissent la croissance, journée chaude + nuit douce est l'idéal",
+    "Sortir progressivement, exposer au plein soleil, arroser régulièrement, protéger du froid"
+  ],
+  "keep": [
+    "le thermomètre vertical coloré comme fil conducteur unique de toute la fiche",
+    "l'association couleur du thermomètre / commentaire manuscrit à chaque palier"
+  ],
+  "avoid": [
+    "sept paliers avec deux lignes de texte chacun : dense pour une échelle, viser 4-5 paliers maximum en version finale"
+  ],
+  "issues": [],
+  "language": "fr"
+}

@@ -1,0 +1,96 @@
+{
+  "source_file": "A4 image-gen-4(20260913-131810).png",
+  "format": "A4",
+  "title": "Carence en potassium (K)",
+  "subtitle": "Des feuilles bien nourries pour des piments plus forts !",
+  "charter": "enfant-cadres",
+  "family": "diagnostic",
+  "plan_page_guess": "Carence en potassium",
+  "summary": "Fiche diagnostic complète : symptômes sur une vieille feuille en zoom (centre vert, bord jaune, marges brunes), localisation sur la plante, checklist de vérification (pH, EC, arrosage), liste d'actions en 5 points et un encart à ne pas faire.",
+  "sections": [
+    {
+      "heading": "Zoom sur une vieille feuille",
+      "block_type": "crossSection",
+      "items": [
+        { "icon": "feuille", "keyword": "Centre vert au début", "value": "" },
+        { "icon": "feuille", "keyword": "Bord qui jaunit d'abord", "value": "" },
+        { "icon": "feuille", "keyword": "Marges brunes et desséchées", "value": "aspect brûlé" }
+      ],
+      "notes": "illustration de plant avec loupe sur une feuille jaunie, flèches annotées vers le zoom"
+    },
+    {
+      "heading": "Où ça commence ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "loupe", "keyword": "Sur les feuilles plus anciennes", "value": "milieu et bas de la plante" }
+      ],
+      "notes": "mini-illustration de plante en pot avec accolade indiquant la zone"
+    },
+    {
+      "heading": "À quoi ça ressemble ?",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "Touche d'abord les vieilles feuilles", "value": "" },
+        { "icon": "coche", "keyword": "Bord des feuilles qui jaunit", "value": "" },
+        { "icon": "coche", "keyword": "Marges brunes, comme brûlées", "value": "" },
+        { "icon": "coche", "keyword": "Bords secs et cassants", "value": "" }
+      ],
+      "notes": "liste à coches vertes"
+    },
+    {
+      "heading": "Vérifie d'abord",
+      "block_type": "dosageTable",
+      "items": [
+        { "icon": "pH-mètre", "keyword": "pH", "value": "5,8-6,5" },
+        { "icon": "EC-mètre", "keyword": "EC", "value": "dans la bonne plage" },
+        { "icon": "arrosoir", "keyword": "Arrosage", "value": "ni trop, ni pas assez" },
+        { "icon": "feuille", "keyword": "Évolution depuis le bas", "value": "symptômes qui progressent sur les bords" }
+      ],
+      "notes": "quatre pictos avec valeurs mesurées côte à côte"
+    },
+    {
+      "heading": "Que faire ?",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Mesurer le pH et l'EC", "value": "" },
+        { "icon": "2", "keyword": "Vérifier l'accumulation de sels", "value": "" },
+        { "icon": "3", "keyword": "Contrôler la nutrition", "value": "engrais avec potassium" },
+        { "icon": "4", "keyword": "Corriger doucement", "value": "ajuster l'apport en potassium" },
+        { "icon": "5", "keyword": "Observer les nouvelles feuilles", "value": "doivent rester vertes" }
+      ],
+      "notes": "cinq étapes numérotées en cercle vert"
+    },
+    {
+      "heading": "À ne pas faire",
+      "block_type": "important",
+      "items": [
+        { "icon": "croix", "keyword": "Ne pas ajouter d'engrais au hasard", "value": "ni en trop grande quantité" }
+      ],
+      "notes": "encart rouge avec icône de flacons"
+    }
+  ],
+  "images": [
+    { "subject": "pied de piment en pot avec feuille basse jaunie", "style": "illustration réaliste", "placement": "héros à gauche" },
+    { "subject": "zoom macro sur une feuille jaune à bords bruns", "style": "illustration détaillée", "placement": "centre haut" }
+  ],
+  "text_density": {
+    "word_count_estimate": 230,
+    "longest_text_block_words": 20,
+    "verdict": "élevée"
+  },
+  "key_messages": [
+    "Le potassium se manifeste d'abord sur les vieilles feuilles",
+    "Bord jaune puis marges brunes desséchées",
+    "Vérifier pH, EC et arrosage avant de corriger"
+  ],
+  "keep": [
+    "le zoom annoté sur la feuille avec les trois symptômes",
+    "la checklist 'vérifie d'abord' en 4 pictos"
+  ],
+  "avoid": [
+    "le texte de l'encart 'à ne pas faire' sur deux lignes, à réduire en mot-clé + valeur",
+    "la case 'que faire' qui empile 5 phrases complètes plutôt que des mots-clés courts"
+  ],
+  "issues": [],
+  "language": "fr"
+}

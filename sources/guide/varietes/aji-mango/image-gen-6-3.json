@@ -1,0 +1,89 @@
+{
+  "source_file": "A4 image-gen-6(3).png",
+  "format": "A4",
+  "title": "Aji Mango",
+  "subtitle": "Fiche pour choisir ton piment",
+  "charter": "autre",
+  "family": "variete",
+  "plan_page_guess": "",
+  "summary": "Fiche variété illustrée d'Aji Mango : cinq notes sur 5 (score sous étagère, goût, piquant, production, rapidité), hauteur et Scoville, puis saveurs, avantages et inconvénients en trois blocs courts.",
+  "sections": [
+    {
+      "heading": "Illustration du plant (héros)",
+      "block_type": "hero",
+      "items": [],
+      "notes": "illustration aquarelle d'un plant en pot chargé de fruits jaune-orangé allongés ; bulles 'Petit piment Grand plaisir !' et 'Un piment au goût de mangue !' ; panneau en bois 'Beau Facile Bon à cultiver !'"
+    },
+    {
+      "heading": "Évaluations",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "pot", "keyword": "Score sous étagère", "value": "4/5" },
+        { "icon": "cœur", "keyword": "Goût", "value": "5/5" },
+        { "icon": "piment", "keyword": "Piquant", "value": "3/5" },
+        { "icon": "pouce", "keyword": "Production (30 cm)", "value": "3/5" },
+        { "icon": "éclair", "keyword": "Rapidité", "value": "3/5" }
+      ],
+      "notes": "cinq lignes d'icônes avec note chiffrée à droite"
+    },
+    {
+      "heading": "Hauteur et Scoville",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "règle", "keyword": "Hauteur naturelle", "value": "0,9 à 1,5 m" },
+        { "icon": "flamme", "keyword": "Scoville", "value": "15 000 à 30 000 SHU" }
+      ],
+      "notes": "deux encarts côte à côte"
+    },
+    {
+      "heading": "Saveurs",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "mangue", "keyword": "Mangue, tropical, sucré", "value": "" }
+      ],
+      "notes": "encart orange avec icône mangue coupée"
+    },
+    {
+      "heading": "Avantages",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Goût exceptionnel", "value": "" },
+        { "icon": "coche", "keyword": "Très parfumé", "value": "" },
+        { "icon": "coche", "keyword": "Vaut le coup si on taille", "value": "" }
+      ],
+      "notes": "encart vert"
+    },
+    {
+      "heading": "Inconvénients",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "moins", "keyword": "Grand naturellement", "value": "" },
+        { "icon": "moins", "keyword": "Rendement moins sûr à 30 cm", "value": "" }
+      ],
+      "notes": "encart rouge"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment Aji Mango en pot, fruits jaune-orangé allongés", "style": "illustration aquarelle", "placement": "gauche, héros" },
+    { "subject": "mangue entière et coupée", "style": "illustration", "placement": "section Saveurs" }
+  ],
+  "text_density": {
+    "word_count_estimate": 100,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Goût exceptionnel façon mangue tropicale",
+    "Piquant modéré (3/5)",
+    "Plant assez grand, moins fiable à 30 cm sous étagère"
+  ],
+  "keep": [
+    "le système de cinq notes homogène (étagère, goût, piquant, production, rapidité)",
+    "les trois blocs saveurs / avantages / inconvénients réduits chacun à une ou trois lignes"
+  ],
+  "avoid": [
+    "les bulles de texte décoratives redondantes ('Petit piment Grand plaisir', tagline) qui n'apportent pas d'information"
+  ],
+  "issues": [],
+  "language": "fr"
+}

@@ -1,0 +1,54 @@
+{
+  "source_file": "Carte mondiale des familles de piments.png",
+  "format": "paysage",
+  "title": "Carte du monde des grandes familles de piments",
+  "subtitle": "",
+  "charter": "autre",
+  "family": "botanique",
+  "plan_page_guess": "Le monde des Capsicum",
+  "summary": "Carte du monde (centrée sur les Amériques, autres continents visibles) situant les 5 espèces de Capsicum cultivées sur leur zone d'origine réelle en Amérique centrale et du Sud, avec un encart descriptif par espèce.",
+  "sections": [
+    {
+      "heading": "Titre",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "piment", "keyword": "Carte du monde des grandes familles de piments", "value": "" }
+      ],
+      "notes": "bandeau parchemin en haut, décor de feuilles et piments dans les coins"
+    },
+    {
+      "heading": "Carte des 5 espèces",
+      "block_type": "map",
+      "items": [
+        { "icon": "piment vert", "keyword": "Capsicum annuum", "value": "Mexique et Amérique centrale" },
+        { "icon": "piment rouge", "keyword": "Capsicum frutescens", "value": "Amérique tropicale et Caraïbes" },
+        { "icon": "piment orange", "keyword": "Capsicum chinense", "value": "Amazonie nord et Caraïbes" },
+        { "icon": "piment violet", "keyword": "Capsicum pubescens", "value": "Andes d'altitude" },
+        { "icon": "piment rouge", "keyword": "Capsicum baccatum", "value": "Andes centrales" }
+      ],
+      "notes": "carte du monde entier (Amériques, Europe, Afrique, Asie, Océanie visibles) mais seule la zone Amériques est colorée et légendée ; boussole en bas à droite"
+    }
+  ],
+  "images": [
+    { "subject": "carte du monde complète, continents en vert/beige, océans bleus", "style": "illustration", "placement": "centre de la page" },
+    { "subject": "un piment illustré par espèce dans chaque encart", "style": "illustration réaliste-cartoon", "placement": "5 encarts autour de la carte" }
+  ],
+  "text_density": {
+    "word_count_estimate": 35,
+    "longest_text_block_words": 5,
+    "verdict": "très faible"
+  },
+  "key_messages": [
+    "5 espèces de Capsicum cultivées, toutes originaires des Amériques",
+    "Le reste du monde est montré mais reste vide de légende"
+  ],
+  "keep": [
+    "l'encart minimal nom + zone, très clair",
+    "le code couleur cohérent entre l'encart et la zone sur la carte"
+  ],
+  "avoid": [
+    "dessiner le monde entier alors que seule l'Amérique porte de l'information : recentrer la carte sur les Amériques pour gagner en lisibilité mobile"
+  ],
+  "issues": [],
+  "language": "fr"
+}

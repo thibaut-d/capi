@@ -1,0 +1,110 @@
+{
+  "source_file": "A4 Évolution d’un pH trop haut chez le piment.png",
+  "format": "A4",
+  "title": "Piment : évolution d'un pH trop haut",
+  "subtitle": "Un pH trop haut bloque surtout le fer, le manganèse et le zinc.",
+  "charter": "enfant-cadres",
+  "family": "ph-ec",
+  "plan_page_guess": "pH trop haut",
+  "summary": "Cinq étapes numérotées d'un pH trop haut : jaunissement des jeunes feuilles du haut avec nervures qui restent vertes, chlorose progressive jusqu'au haut presque blanc et à la plante ralentie ; localisation, évolution, signe clé, causes et gestes correctifs.",
+  "sections": [
+    {
+      "heading": "Début à Étape 4",
+      "block_type": "progression",
+      "items": [
+        { "icon": "pot-1", "keyword": "Début", "value": "Plante presque normale, jeunes feuilles du haut un peu plus pâles" },
+        { "icon": "pot-2", "keyword": "Étape 1", "value": "Jeunes feuilles du haut plus jaunes, nervures restant vertes" },
+        { "icon": "pot-3", "keyword": "Étape 2", "value": "Sommet plus jaune, plusieurs jeunes feuilles atteintes, croissance ralentie" },
+        { "icon": "pot-4", "keyword": "Étape 3", "value": "Chlorose plus forte sur le haut, jeunes feuilles petites et pâles, début de petites taches, plante affaiblie" },
+        { "icon": "pot-5", "keyword": "Étape 4", "value": "Haut très pâle à presque blanc, plante ralentie, aspect carence multiple" }
+      ],
+      "notes": "cinq colonnes numérotées 1 à 5, photo du plant avec médaillon rond de feuille intégré ; callout « Même plante jour après jour ! »"
+    },
+    {
+      "heading": "Où ça commence ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "flèche", "keyword": "Jeunes feuilles / haut", "value": "" },
+        { "icon": "flèche", "keyword": "Le haut de la plante est touché d'abord", "value": "" }
+      ],
+      "notes": "photo du plant avec cercle rouge en pointillés sur le haut"
+    },
+    {
+      "heading": "Ça évolue comment ?",
+      "block_type": "scale",
+      "items": [
+        { "icon": "feuille", "keyword": "Vert", "value": "" },
+        { "icon": "feuille", "keyword": "Haut pâle", "value": "" },
+        { "icon": "feuille", "keyword": "Jaune entre nervures", "value": "" },
+        { "icon": "feuille", "keyword": "Très pâle", "value": "" },
+        { "icon": "pot", "keyword": "Plante ralentie", "value": "" }
+      ],
+      "notes": "cinq feuilles/plant reliées par des flèches de couleur"
+    },
+    {
+      "heading": "Signe clé",
+      "block_type": "important",
+      "items": [
+        { "icon": "feuille", "keyword": "Feuille saine (verte)", "value": "" },
+        { "icon": "feuille", "keyword": "Jeune feuille carencée (très pâle, nervures vertes)", "value": "" },
+        { "icon": "flèche", "keyword": "Haut jaune + nervures vertes", "value": "= penser au pH trop haut" }
+      ],
+      "notes": "deux feuilles côte à côte avec pictos coche/point d'exclamation, encadré vert"
+    },
+    {
+      "heading": "Que faire ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "ph-metre", "keyword": "Vérifier le pH", "value": "" },
+        { "icon": "flèche-bas", "keyword": "Baisser le pH", "value": "" },
+        { "icon": "goutte", "keyword": "Rincer si besoin", "value": "" },
+        { "icon": "engrais", "keyword": "Engrais équilibré", "value": "" },
+        { "icon": "pousse", "keyword": "Observer les nouvelles feuilles", "value": "" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Causes",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "ph", "keyword": "pH trop haut", "value": "" },
+        { "icon": "robinet", "keyword": "Eau calcaire", "value": "" },
+        { "icon": "sol", "keyword": "Substrat alcalin", "value": "" },
+        { "icon": "caillou", "keyword": "Trop de calcium", "value": "" }
+      ],
+      "notes": "encart séparé à droite de « Que faire »"
+    },
+    {
+      "heading": "Message final",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "mascotte", "keyword": "Regarde d'abord le HAUT de la plante.", "value": "" }
+      ],
+      "notes": "bandeau vert, mascotte piment, texte annexe « Des feuilles saines = des piments heureux ! »"
+    }
+  ],
+  "images": [
+    { "subject": "cinq plants de piment en pot, jeunes feuilles du haut de plus en plus jaunes puis blanchies", "style": "photo réaliste", "placement": "frise du haut, médaillon rond de feuille intégré à chaque photo" },
+    { "subject": "gros plan de deux feuilles saine vs carencée", "style": "photo réaliste", "placement": "encart signe clé" }
+  ],
+  "text_density": {
+    "word_count_estimate": 230,
+    "longest_text_block_words": 16,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Un pH trop haut bloque surtout le fer, le manganèse et le zinc",
+    "Ça touche d'abord les jeunes feuilles du haut, nervures restant vertes",
+    "Signe clé : haut jaune avec nervures vertes",
+    "Vérifier et baisser le pH, rincer, engrais équilibré, observer"
+  ],
+  "keep": [
+    "l'encart « Causes » séparé de « Que faire », utile pour comprendre la source",
+    "la comparaison feuille saine / jeune feuille carencée dans le signe clé"
+  ],
+  "avoid": [
+    "les légendes de chaque étape sont des phrases complètes (jusqu'à 16 mots), plus longues que sur les autres fiches de la série : à réduire en mots-clés"
+  ],
+  "issues": [],
+  "language": "fr"
+}

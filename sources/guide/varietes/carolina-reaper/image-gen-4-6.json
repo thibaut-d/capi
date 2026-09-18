@@ -1,0 +1,88 @@
+{
+  "source_file": "A4 image-gen-4(6).png",
+  "format": "A4",
+  "title": "Carolina Reaper",
+  "subtitle": "Fiche pour choisir ton piment",
+  "charter": "autre",
+  "family": "variete",
+  "plan_page_guess": "",
+  "summary": "Fiche variété du même gabarit pour Carolina Reaper : plant avec fruits rouges bosselés caractéristiques, scores modérés en rapidité et production mais piquant maximal (5/5, jusqu'à 2,2 millions SHU), avertissement de prudence.",
+  "sections": [
+    {
+      "heading": "Titre",
+      "block_type": "hero",
+      "items": [],
+      "notes": "titre + sous-titre, illustration aquarelle du plant avec fruits rouges et verts bosselés typiques du Carolina Reaper, panneau bois 'Petit piment Gros caractère'"
+    },
+    {
+      "heading": "Scores",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "pot", "keyword": "Score sous étagère", "value": "3/5" },
+        { "icon": "coeur", "keyword": "Goût", "value": "4/5" },
+        { "icon": "piment", "keyword": "Piquant", "value": "5/5" },
+        { "icon": "pouce", "keyword": "Production (30 cm)", "value": "3/5" },
+        { "icon": "éclair", "keyword": "Rapidité", "value": "2/5" }
+      ],
+      "notes": "cinq lignes de pictos remplis/vides sur fond de couleur alternée"
+    },
+    {
+      "heading": "Caractéristiques",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "règle", "keyword": "Hauteur naturelle", "value": "0,45 à 0,9 m" },
+        { "icon": "flamme", "keyword": "Scoville", "value": "1600000 à 2200000 SHU" }
+      ],
+      "notes": "deux encarts bleu et rose côte à côte"
+    },
+    {
+      "heading": "Saveurs",
+      "block_type": "tintedPanel",
+      "items": [
+        { "icon": "mangue", "keyword": "Fruité, floral, très intense", "value": "" }
+      ],
+      "notes": "illustration d'une mangue coupée et d'une fleur blanche"
+    },
+    {
+      "heading": "Avantages",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche verte", "keyword": "Piment mythique", "value": "" },
+        { "icon": "coche verte", "keyword": "Défi poker face", "value": "" },
+        { "icon": "coche verte", "keyword": "Très impressionnant", "value": "" }
+      ],
+      "notes": "liste à coches vertes"
+    },
+    {
+      "heading": "Inconvénients",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "moins", "keyword": "Plus lent", "value": "" },
+        { "icon": "moins", "keyword": "Moins pratique ici", "value": "" },
+        { "icon": "moins", "keyword": "À goûter avec très grande prudence", "value": "" }
+      ],
+      "notes": "liste à puces rouges"
+    }
+  ],
+  "images": [
+    { "subject": "plant de Carolina Reaper avec fruits rouges et verts bosselés", "style": "illustration aquarelle", "placement": "héros à gauche" },
+    { "subject": "mangue coupée et fleur blanche", "style": "illustration", "placement": "section saveurs" }
+  ],
+  "text_density": {
+    "word_count_estimate": 90,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Carolina Reaper : le plus piquant de la série (jusqu'à 2,2 millions SHU)",
+    "Plus lent et moins productif que les variétés compactes",
+    "À goûter avec grande prudence"
+  ],
+  "keep": [
+    "le gabarit fixe scores / caractéristiques / saveurs / avantages / inconvénients, réutilisable pour toutes les variétés",
+    "l'avertissement de prudence explicite dans les inconvénients pour un superhot"
+  ],
+  "avoid": [],
+  "issues": [],
+  "language": "fr"
+}

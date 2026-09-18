@@ -1,0 +1,90 @@
+{
+  "source_file": "A4 image-gen-3(20260913-021734).png",
+  "format": "A4",
+  "title": "Nutrition : trop d'engrais ou pas assez ?",
+  "subtitle": "Un bon équilibre pour des plants en pleine forme",
+  "charter": "enfant-cadres",
+  "family": "diagnostic",
+  "plan_page_guess": "Carence ou excès d'engrais ?",
+  "summary": "Fiche en deux colonnes symétriques comparant les signes d'un excès d'engrais (EC trop haute) et d'un manque d'engrais (EC trop basse) : ce qu'on voit, les vérifications à faire, et la conduite à tenir, avec un avertissement sur le faux manque et une règle d'or finale.",
+  "sections": [
+    {
+      "heading": "En-tête",
+      "block_type": "hero",
+      "items": [],
+      "notes": "mascotte piment souriant qui pointe le titre ; tagline « Des plantes bien nourries sont plus fortes et plus productives ! »"
+    },
+    {
+      "heading": "Trop d'engrais — EC trop haute",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "oeil", "keyword": "Pointes brûlées", "value": "" },
+        { "icon": "oeil", "keyword": "Bords bruns", "value": "" },
+        { "icon": "oeil", "keyword": "Croissance ralentie", "value": "" },
+        { "icon": "oeil", "keyword": "Le plant semble carencé malgré l'apport d'engrais", "value": "" },
+        { "icon": "loupe", "keyword": "EC de la solution ?", "value": "" },
+        { "icon": "loupe", "keyword": "EC du drainage ?", "value": "" },
+        { "icon": "loupe", "keyword": "Accumulation de sels ?", "value": "" },
+        { "icon": "cle", "keyword": "Baisser l'EC", "value": "" },
+        { "icon": "cle", "keyword": "Arroser par-dessus pour rincer", "value": "" },
+        { "icon": "cle", "keyword": "Reprendre plus doucement", "value": "" }
+      ],
+      "notes": "feuille avec pointes brûlées et testeur EC affichant 2,5 mS/cm ; sous-sections Ce qu'on voit / Checks / Que faire"
+    },
+    {
+      "heading": "Pas assez d'engrais — EC trop basse",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "oeil", "keyword": "Plant pâle", "value": "" },
+        { "icon": "oeil", "keyword": "Croissance lente", "value": "" },
+        { "icon": "oeil", "keyword": "Petites feuilles", "value": "" },
+        { "icon": "oeil", "keyword": "Peu de vigueur", "value": "" },
+        { "icon": "loupe", "keyword": "EC mesurée ?", "value": "" },
+        { "icon": "loupe", "keyword": "Stade de la plante ?", "value": "" },
+        { "icon": "loupe", "keyword": "pH correct ?", "value": "" },
+        { "icon": "cle", "keyword": "Augmenter A+B progressivement", "value": "" },
+        { "icon": "cle", "keyword": "Ne pas corriger au hasard", "value": "" }
+      ],
+      "notes": "jeune plant pâle et testeur EC affichant 0,4 mS/cm ; sous-sections Ce qu'on voit / Checks / Que faire"
+    },
+    {
+      "heading": "Attention au faux manque !",
+      "block_type": "important",
+      "items": [
+        { "icon": "ampoule", "keyword": "Un plant peut sembler carencé à cause du pH ou de l'accumulation de sels", "value": "" }
+      ],
+      "notes": "« On mesure avant de corriger. »"
+    },
+    {
+      "heading": "Règle d'or",
+      "block_type": "tagline",
+      "items": [],
+      "notes": "« L'EC mesurée gagne sur la dose théorique. »"
+    }
+  ],
+  "images": [
+    { "subject": "feuille aux pointes brûlées et bords bruns avec testeur EC à 2,5", "style": "illustration cartoon", "placement": "colonne de gauche" },
+    { "subject": "jeune plant pâle et chétif avec testeur EC à 0,4", "style": "illustration cartoon", "placement": "colonne de droite" },
+    { "subject": "mascotte piment souriant", "style": "illustration cartoon", "placement": "en-tête et pied de page" }
+  ],
+  "text_density": {
+    "word_count_estimate": 230,
+    "longest_text_block_words": 14,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Excès et manque d'engrais se lisent tous les deux sur la feuille et sur l'EC",
+    "On vérifie toujours avant de corriger (EC, pH, stade)",
+    "Un plant carencé n'a pas forcément besoin de plus d'engrais"
+  ],
+  "keep": [
+    "la symétrie stricte des deux colonnes (mêmes 3 sous-blocs : voit / checks / que faire)",
+    "les valeurs d'EC affichées sur l'appareil pour ancrer l'exemple",
+    "la règle d'or finale en une phrase"
+  ],
+  "avoid": [
+    "3 sous-blocs par colonne (voit, checks, que faire) empilent beaucoup de listes sur une page"
+  ],
+  "issues": [],
+  "language": "fr"
+}

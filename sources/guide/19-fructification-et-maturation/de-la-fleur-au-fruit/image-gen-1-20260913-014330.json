@@ -1,0 +1,79 @@
+{
+  "source_file": "A4 image-gen-1(20260913-014330).png",
+  "format": "A4",
+  "title": "Comment une fleur devient un piment",
+  "subtitle": "Comprendre la naissance d'un piment",
+  "charter": "enfant-cadres",
+  "family": "fleurs-pollinisation",
+  "plan_page_guess": "De la fleur au fruit",
+  "summary": "Explique l'anatomie d'une fleur de piment (pétales, anthères, stigmate, ovaire) puis les 4 étapes de la transformation, de l'ouverture de la fleur au grossissement de l'ovaire fécondé.",
+  "sections": [
+    {
+      "heading": "La fleur de piment en détail",
+      "block_type": "crossSection",
+      "items": [
+        { "icon": "étiquette", "keyword": "Pétales", "value": "" },
+        { "icon": "étiquette", "keyword": "Anthères", "value": "" },
+        { "icon": "étiquette", "keyword": "Stigmate", "value": "" },
+        { "icon": "étiquette", "keyword": "Ovaire", "value": "" }
+      ],
+      "notes": "grande fleur blanche illustrée avec flèches de légende colorées ; loupe montrant le pollen en gros plan à droite"
+    },
+    {
+      "heading": "Les 4 étapes de la transformation",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "La fleur s'ouvre", "value": "" },
+        { "icon": "2", "keyword": "Les anthères libèrent le pollen", "value": "" },
+        { "icon": "3", "keyword": "Le pollen arrive sur le stigmate", "value": "" },
+        { "icon": "4", "keyword": "L'ovaire grossit", "value": "" }
+      ],
+      "notes": "séquence de 4 illustrations de fleur reliées par des flèches vertes"
+    },
+    {
+      "heading": "(bandeau clé)",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "coeur", "keyword": "Le pollen doit arriver sur le stigmate pour que la fleur fasse un piment", "value": "" }
+      ],
+      "notes": "bandeau jaune pleine largeur"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "pollen", "keyword": "Le pollen est une poudre jaune", "value": "" },
+        { "icon": "stigmate", "keyword": "Le stigmate reçoit le pollen", "value": "" },
+        { "icon": "ovaire", "keyword": "L'ovaire est le futur piment", "value": "" },
+        { "icon": "piment", "keyword": "Après fécondation, le fruit grossit", "value": "" }
+      ],
+      "notes": "4 pastilles rondes illustrées en bas de page"
+    }
+  ],
+  "images": [
+    { "subject": "fleur blanche de piment en gros plan avec légendes des organes", "style": "illustration cartoon détaillée", "placement": "section 1" },
+    { "subject": "loupe sur des grains de pollen jaunes", "style": "illustration cartoon", "placement": "section 1, à droite" },
+    { "subject": "séquence de 4 fleurs illustrant l'ouverture, la libération du pollen, la pollinisation et le grossissement de l'ovaire", "style": "illustration cartoon", "placement": "section 2" },
+    { "subject": "mascottes fleur et piments souriants", "style": "illustration cartoon", "placement": "coins de page" }
+  ],
+  "text_density": {
+    "word_count_estimate": 110,
+    "longest_text_block_words": 10,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Anatomie de la fleur : pétales, anthères, stigmate, ovaire",
+    "Le pollen doit atteindre le stigmate",
+    "4 étapes : ouverture, libération, pollinisation, grossissement de l'ovaire",
+    "L'ovaire fécondé devient le piment"
+  ],
+  "keep": [
+    "le schéma légendé de la fleur avec flèches colorées",
+    "la séquence en 4 étapes illustrée"
+  ],
+  "avoid": [
+    "rien de notable, la densité de texte est déjà faible"
+  ],
+  "issues": [],
+  "language": "fr"
+}

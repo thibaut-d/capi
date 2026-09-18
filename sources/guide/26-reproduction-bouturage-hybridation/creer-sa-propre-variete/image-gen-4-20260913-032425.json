@@ -1,0 +1,78 @@
+{
+  "source_file": "A4 image-gen-4(20260913-032425).png",
+  "format": "A4",
+  "title": "Créer une nouvelle variété",
+  "subtitle": "Il faut plusieurs générations.",
+  "charter": "enfant-cadres",
+  "family": "reproduction",
+  "plan_page_guess": "Créer sa propre variété",
+  "summary": "Explique en 5 étapes le croisement de deux parents jusqu'aux graines F2, puis la sélection au fil des générations F3-F5 vers une variété stable, et rappelle les caractères qui peuvent changer et le temps nécessaire (5 à 8 générations).",
+  "sections": [
+    {
+      "heading": "Étapes 1 à 5",
+      "block_type": "stepGrid",
+      "items": [
+        { "icon": "1", "keyword": "Croisement", "value": "deux parents" },
+        { "icon": "2", "keyword": "Graines F1", "value": "on récolte les graines" },
+        { "icon": "3", "keyword": "Plantes F1", "value": "se ressemblent" },
+        { "icon": "4", "keyword": "Graines F2", "value": "on récolte leurs graines" },
+        { "icon": "5", "keyword": "On choisit les meilleurs", "value": "plantes F2 différentes" }
+      ],
+      "notes": "cinq colonnes numérotées avec mascottes piments souriants et sacs de graines F1/F2"
+    },
+    {
+      "heading": "La sélection au fil du temps",
+      "block_type": "progression",
+      "items": [
+        { "icon": "F2", "keyword": "F2 : beaucoup de différences", "value": "couleur, forme, taille, piquant" },
+        { "icon": "loupe", "keyword": "F3, F4, F5...", "value": "on choisit encore et encore" },
+        { "icon": "plant", "keyword": "Variété plus stable", "value": "les plantes se ressemblent de plus en plus" }
+      ],
+      "notes": "trois blocs avec rangées de mascottes piments de couleurs différentes en pot"
+    },
+    {
+      "heading": "Des caractères qui peuvent changer",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "couleur", "keyword": "Couleur", "value": "" },
+        { "icon": "forme", "keyword": "Forme", "value": "" },
+        { "icon": "taille", "keyword": "Taille", "value": "" },
+        { "icon": "flamme", "keyword": "Piquant", "value": "" },
+        { "icon": "visage", "keyword": "Goût", "value": "" }
+      ],
+      "notes": "bandeau rose avec cinq pictos ronds"
+    },
+    {
+      "heading": "Conclusion",
+      "block_type": "important",
+      "items": [
+        { "icon": "sablier", "keyword": "5 à 8 générations", "value": "parfois nécessaire" },
+        { "icon": "panneau", "keyword": "Stable", "value": "les enfants ressemblent presque tous au même type" }
+      ],
+      "notes": "trois blocs finaux (panneau bois, sablier, bulle de dialogue avec mascotte piment)"
+    }
+  ],
+  "images": [
+    { "subject": "deux piments mascottes (rouge et jaune) avec un cœur, croisement", "style": "illustration cartoon enfant", "placement": "étape 1" },
+    { "subject": "rangée de piments mascottes de couleurs différentes en pot", "style": "illustration cartoon", "placement": "section sélection" }
+  ],
+  "text_density": {
+    "word_count_estimate": 150,
+    "longest_text_block_words": 12,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Une nouvelle variété nait d'un croisement puis de plusieurs générations de sélection",
+    "F2 montre beaucoup de diversité, F3-F5 la réduisent",
+    "Il faut souvent 5 à 8 générations pour stabiliser une variété"
+  ],
+  "keep": [
+    "la frise en 5 étapes numérotées avec mascottes",
+    "le bandeau des caractères qui peuvent changer, en pictos"
+  ],
+  "avoid": [
+    "la densité de texte des blocs 'Croisement' et 'Sélection au fil du temps', à réduire encore en mots-clés"
+  ],
+  "issues": [],
+  "language": "fr"
+}

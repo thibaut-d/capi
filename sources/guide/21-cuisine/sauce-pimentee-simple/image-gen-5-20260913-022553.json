@@ -1,0 +1,122 @@
+{
+  "source_file": "A4 image-gen-5(20260913-022553).png",
+  "format": "A4",
+  "title": "3 sauces faciles",
+  "subtitle": "Des sauces simples et connues.",
+  "charter": "enfant-cadres",
+  "family": "cuisine",
+  "plan_page_guess": "Sauce pimentée simple",
+  "summary": "Fiche cuisine illustrée présentant 3 recettes de sauces pimentées faciles : sauce rouge (tomate-piment), sweet chili, et sauce wings (sauce pimentée + beurre), chacune avec ses ingrédients en icônes et sa méthode.",
+  "sections": [
+    {
+      "heading": "En-tête",
+      "block_type": "hero",
+      "items": [
+        { "icon": "texte", "keyword": "3 sauces faciles", "value": "" },
+        { "icon": "texte", "keyword": "Des sauces simples et connues", "value": "" },
+        { "icon": "bulle", "keyword": "Peu d'ingrédients, beaucoup de plaisir !", "value": "" },
+        { "icon": "carte", "keyword": "Pour accompagner tous tes plats préférés !", "value": "" }
+      ],
+      "notes": "bandeau jaune en titre avec icônes pilon de poulet, frites et piment ; bulle de dialogue à gauche, note à droite"
+    },
+    {
+      "heading": "1. Sauce rouge",
+      "block_type": "materials",
+      "items": [
+        { "icon": "tomate", "keyword": "Tomate", "value": "" },
+        { "icon": "piment", "keyword": "Piment", "value": "" },
+        { "icon": "bouteille", "keyword": "Vinaigre", "value": "" },
+        { "icon": "sel", "keyword": "Sel", "value": "" },
+        { "icon": "cuillere", "keyword": "Un peu de sucre", "value": "" }
+      ],
+      "notes": "cadre rouge, grand bol de sauce rouge et tomates en photo/illustration à gauche ; étapes 'Cuire → Mixer → Goûter' ; bandeau 'Délicieuse avec : frites, burger, pizza, poulet'"
+    },
+    {
+      "heading": "1. Sauce rouge — Méthode",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Cuire", "value": "" },
+        { "icon": "2", "keyword": "Mixer", "value": "" },
+        { "icon": "3", "keyword": "Goûter", "value": "" }
+      ],
+      "notes": "3 mots-clés reliés par des flèches, dans un bandeau rose"
+    },
+    {
+      "heading": "1. Sauce rouge — Délicieuse avec",
+      "block_type": "examples",
+      "items": [
+        { "icon": "photo", "keyword": "Frites", "value": "" },
+        { "icon": "photo", "keyword": "Burger", "value": "" },
+        { "icon": "photo", "keyword": "Pizza", "value": "" },
+        { "icon": "photo", "keyword": "Poulet", "value": "" }
+      ],
+      "notes": "bandeau vert clair, 4 icônes de plats"
+    },
+    {
+      "heading": "2. Sweet chili",
+      "block_type": "materials",
+      "items": [
+        { "icon": "eau", "keyword": "Eau", "value": "" },
+        { "icon": "sucre", "keyword": "Sucre", "value": "" },
+        { "icon": "bouteille", "keyword": "Vinaigre", "value": "" },
+        { "icon": "piment", "keyword": "Piment", "value": "" },
+        { "icon": "bol", "keyword": "Maïzena", "value": "" }
+      ],
+      "notes": "cadre orange, bol de sauce sweet chili et piment en illustration à gauche"
+    },
+    {
+      "heading": "2. Sweet chili — Profil de goût",
+      "block_type": "scale",
+      "items": [
+        { "icon": "coeur", "keyword": "Sucrée", "value": "" },
+        { "icon": "citron", "keyword": "Acidulée", "value": "" },
+        { "icon": "piment", "keyword": "Piquante", "value": "" }
+      ],
+      "notes": "3 bandeaux de couleur (rose, vert, rouge) côte à côte"
+    },
+    {
+      "heading": "3. Sauce wings",
+      "block_type": "formula",
+      "items": [
+        { "icon": "bouteille", "keyword": "Sauce pimentée", "value": "+" },
+        { "icon": "beurre", "keyword": "Beurre", "value": "=" },
+        { "icon": "bol", "keyword": "Sauce wings", "value": "" }
+      ],
+      "notes": "cadre bleu, photo de wings pimentées à gauche, formule illustrée à droite"
+    },
+    {
+      "heading": "3. Sauce wings — Intensité",
+      "block_type": "scale",
+      "items": [
+        { "icon": "piment-vert", "keyword": "Peu", "value": "doux" },
+        { "icon": "piment-orange", "keyword": "Plus", "value": "fort" },
+        { "icon": "piment-rouge", "keyword": "Beaucoup", "value": "très fort" }
+      ],
+      "notes": "3 bandeaux roses avec un piment de couleur différente, sous la formule"
+    }
+  ],
+  "images": [
+    { "subject": "bol de sauce tomate-piment et tomates fraîches", "style": "illustration cartoon colorée", "placement": "section Sauce rouge" },
+    { "subject": "bol de sweet chili et un piment rouge", "style": "illustration cartoon colorée", "placement": "section Sweet chili" },
+    { "subject": "assiette de wings pimentées, bouteille de sauce pimentée et plaquette de beurre", "style": "illustration cartoon colorée", "placement": "section Sauce wings" }
+  ],
+  "text_density": {
+    "word_count_estimate": 100,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "3 sauces avec peu d'ingrédients courants",
+    "Sauce rouge : cuire, mixer, goûter",
+    "Sweet chili : sucrée, acidulée, piquante",
+    "Sauce wings : sauce pimentée + beurre, intensité réglable"
+  ],
+  "keep": [
+    "chaque recette réduite à une liste d'ingrédients en icônes et une méthode en 2-3 mots-clés",
+    "l'échelle d'intensité peu/plus/beaucoup pour la sauce wings",
+    "aucun paragraphe, tout en mots-clés et pictos"
+  ],
+  "avoid": [],
+  "issues": [],
+  "language": "fr"
+}

@@ -1,0 +1,127 @@
+{
+  "source_file": "Mobile Guide des substrats pour piments.png",
+  "format": "Mobile",
+  "title": "Choisir son substrat",
+  "subtitle": "Où vont vivre les racines ?",
+  "charter": "creme-pinceau",
+  "family": "autre",
+  "plan_page_guess": "Choisir son mode de culture",
+  "summary": "Présente les 4 grandes familles de substrat (terreau, coco, sol vivant, hydroponie) selon la règle air/eau/racines, aide à choisir selon ce qu'on recherche, et renvoie vers une page par substrat.",
+  "sections": [
+    {
+      "heading": "En-tête",
+      "block_type": "hero",
+      "items": [
+        { "icon": "racine", "keyword": "Choisir son substrat", "value": "Où vont vivre les racines ?" }
+      ],
+      "notes": "photo de jeune plant avec racines apparentes en haut à droite, note manuscrite 'Les racines font la plante !'"
+    },
+    {
+      "heading": "La règle d'or",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "vent", "keyword": "De l'air", "value": "" },
+        { "icon": "goutte", "keyword": "De l'eau", "value": "" },
+        { "icon": "racine", "keyword": "Racines libres", "value": "" }
+      ],
+      "notes": "bandeau vert 'EAU + AIR + RACINES' sous les trois pictos"
+    },
+    {
+      "heading": "Les 4 familles",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "pot", "keyword": "Terreau — simple", "value": "Arrosage modéré, souvent nourrissant, facile pour débuter" },
+        { "icon": "coco", "keyword": "Coco — précis", "value": "Très aéré, arrosages fréquents, nutrition à apporter" },
+        { "icon": "ver", "keyword": "Sol vivant — écosystème", "value": "Vie du sol, matière organique, aime les gros volumes" },
+        { "icon": "goutte", "keyword": "Hydroponie — technique", "value": "Racines dans l'eau, nutriments dans l'eau, oxygène indispensable" }
+      ],
+      "notes": "quatre lignes avec photo de matière (terreau, fibre de coco, sol avec ver, racines en eau)"
+    },
+    {
+      "heading": "Comment choisir ?",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "pousse", "keyword": "Tu veux simple ?", "value": "Terreau" },
+        { "icon": "reglage", "keyword": "Tu veux tout contrôler ?", "value": "Coco" },
+        { "icon": "ver", "keyword": "Tu veux un écosystème ?", "value": "Sol vivant" },
+        { "icon": "goutte", "keyword": "Tu veux sans terre ?", "value": "Hydroponie" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Point clé : le substrat change les règles",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "pot", "keyword": "Terreau", "value": "Laisser sécher un peu" },
+        { "icon": "coco", "keyword": "Coco", "value": "Reste humide" },
+        { "icon": "ver", "keyword": "Sol vivant", "value": "Humidité stable" },
+        { "icon": "goutte", "keyword": "Hydro", "value": "Racines dans la solution" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "Pour débuter",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "pot", "keyword": "Terreau", "value": "Le plus facile" },
+        { "icon": "coco", "keyword": "Coco", "value": "Plus de contrôle" },
+        { "icon": "ver", "keyword": "Sol vivant", "value": "Mieux en gros bac" },
+        { "icon": "goutte", "keyword": "Hydro", "value": "Plus technique" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "pot", "keyword": "Terreau", "value": "= simple" },
+        { "icon": "coco", "keyword": "Coco", "value": "= précis" },
+        { "icon": "ver", "keyword": "Sol vivant", "value": "= écosystème" },
+        { "icon": "goutte", "keyword": "Hydro", "value": "= eau nutritive" }
+      ],
+      "notes": ""
+    },
+    {
+      "heading": "À lire ensuite",
+      "block_type": "examples",
+      "items": [
+        { "icon": "livre", "keyword": "Cultiver en terreau", "value": "" },
+        { "icon": "livre", "keyword": "Cultiver en coco", "value": "" },
+        { "icon": "livre", "keyword": "Cultiver en sol vivant", "value": "" },
+        { "icon": "livre", "keyword": "Cultiver en hydroponie", "value": "" }
+      ],
+      "notes": "liste de renvois avec icône livre"
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "feuille", "keyword": "De bonnes racines, de bons piments !", "value": "" }
+      ],
+      "notes": "signature CULTIVER · APPRENDRE · PROGRESSER"
+    }
+  ],
+  "images": [
+    { "subject": "jeune plant avec ses racines visibles", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "tas de terreau, noix et fibre de coco, sol avec ver de terre, racines plongées dans l'eau", "style": "photo réaliste", "placement": "une par famille de substrat" }
+  ],
+  "text_density": {
+    "word_count_estimate": 160,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Tout substrat doit fournir air, eau et place pour les racines",
+    "Terreau = simple, coco = précis, sol vivant = écosystème, hydroponie = technique",
+    "Le choix dépend de l'envie de simplicité, de contrôle ou de technicité"
+  ],
+  "keep": [
+    "les quatre lignes 'Terreau/Coco/Sol vivant/Hydro' répétées identiquement sur plusieurs sections (mémorisable)",
+    "le renvoi final vers une page dédiée par substrat"
+  ],
+  "avoid": [
+    "trois sections consécutives ('Comment choisir', 'Point clé', 'Pour débuter') répètent la même liste de 4 familles avec juste une valeur différente : à fusionner en un seul tableau"
+  ],
+  "issues": [],
+  "language": "fr"
+}

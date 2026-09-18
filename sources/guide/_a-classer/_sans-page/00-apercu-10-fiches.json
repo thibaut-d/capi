@@ -1,0 +1,165 @@
+{
+  "source_file": "Mobile 00_apercu_10_fiches.jpg",
+  "format": "Mobile",
+  "title": "",
+  "subtitle": "",
+  "charter": "autre",
+  "family": "autre",
+  "plan_page_guess": "",
+  "summary": "Planche d'aperçu verticale regroupant 10 mini-fiches pédagogiques sur la physiologie du piment et la botanique des Capsicum : échelle de Scoville, capsaïcine, cycle de vie, photosynthèse, transport de l'eau, transpiration, nutrition minérale, diffusion mondiale, espèces cultivées et rocotos des Andes. Style graphique différent des autres fiches (bandeaux plats verts/rouges, encarts pastel).",
+  "sections": [
+    {
+      "heading": "1. Comprendre l'échelle de Scoville",
+      "block_type": "scale",
+      "items": [
+        { "icon": "echelle", "keyword": "0 SHU", "value": "Ça ne pique pas" },
+        { "icon": "echelle", "keyword": "1000-5000", "value": "Doux" },
+        { "icon": "echelle", "keyword": "5000-30000", "value": "Moyen" },
+        { "icon": "echelle", "keyword": "30000-100000", "value": "Fort" },
+        { "icon": "echelle", "keyword": "100000-500000", "value": "Très fort" },
+        { "icon": "echelle", "keyword": "500000-1000000", "value": "Extrême" },
+        { "icon": "echelle", "keyword": "1000000+", "value": "Superhot" },
+        { "icon": "piment", "keyword": "4 piments repères", "value": "Aji Fantasy Stripey 10 000 SHU, QuickFire 45 000 SHU, Aji Charapita 50 000 SHU, Carolina Reaper 1,6M SHU" }
+      ],
+      "notes": "échelle colorée verticale à gauche avec paliers, encarts texte à droite (définition SHU, à retenir, le secret : la capsaïcine)"
+    },
+    {
+      "heading": "2. Pourquoi ça pique ?",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Tu manges du piment", "value": "" },
+        { "icon": "2", "keyword": "La capsaïcine touche des récepteurs dans la bouche", "value": "" },
+        { "icon": "3", "keyword": "Ces récepteurs envoient un message « chaud »", "value": "" },
+        { "icon": "4", "keyword": "Le cerveau croit que ça brûle", "value": "" },
+        { "icon": "question", "keyword": "Pourquoi l'eau aide peu ?", "value": "La capsaïcine se mélange mal à l'eau" },
+        { "icon": "question", "keyword": "Qu'est-ce qui aide ?", "value": "Aliments gras ou crémeux" }
+      ],
+      "notes": "4 étapes numérotées en cercles rouges, puis deux encarts question/réponse et un encart « à retenir »"
+    },
+    {
+      "heading": "3. La vie d'un plant de piment",
+      "block_type": "progression",
+      "items": [
+        { "icon": "1", "keyword": "Graine", "value": "Dormante" },
+        { "icon": "2", "keyword": "Germination", "value": "Chaleur + eau + oxygène" },
+        { "icon": "3", "keyword": "Plantule", "value": "Premières feuilles" },
+        { "icon": "4", "keyword": "Croissance", "value": "Racines, tige, vraies feuilles" },
+        { "icon": "5", "keyword": "Fleurs", "value": "" },
+        { "icon": "6", "keyword": "Pollinisation", "value": "" },
+        { "icon": "7", "keyword": "Fruit vert", "value": "Grossit" },
+        { "icon": "8", "keyword": "Maturation", "value": "Change de couleur" },
+        { "icon": "9", "keyword": "Récolte", "value": "Fruit mûr" },
+        { "icon": "10", "keyword": "Nouvelles graines", "value": "Le cycle recommence" }
+      ],
+      "notes": "10 cases numérotées et colorées formant un cycle graine-plante-fleur-fruit-graine"
+    },
+    {
+      "heading": "4. La photosynthèse",
+      "block_type": "autre",
+      "items": [
+        { "icon": "soleil", "keyword": "Lumière", "value": "" },
+        { "icon": "goutte", "keyword": "Eau", "value": "" },
+        { "icon": "nuage", "keyword": "CO2 de l'air", "value": "" },
+        { "icon": "feuille", "keyword": "Sucres", "value": "Énergie + matière" },
+        { "icon": "bulle", "keyword": "Oxygène", "value": "Rejeté dans l'air" }
+      ],
+      "notes": "schéma en losange : feuille recevant lumière/eau/CO2, produisant sucres et oxygène ; format non listé dans block_type (schéma de flux)"
+    },
+    {
+      "heading": "5. Le voyage de l'eau dans la plante",
+      "block_type": "crossSection",
+      "items": [
+        { "icon": "xyleme", "keyword": "Xylème", "value": "Transport eau + minéraux, des racines vers les feuilles" },
+        { "icon": "phloeme", "keyword": "Phloème", "value": "Distribue les sucres vers les zones qui en ont besoin" }
+      ],
+      "notes": "schéma d'un pot avec deux réseaux colorés (bleu/orange) montant dans la plante"
+    },
+    {
+      "heading": "6. Pourquoi une plante transpire",
+      "block_type": "definition",
+      "items": [
+        { "icon": "stomate", "keyword": "Stomates", "value": "Ouvertures des feuilles : CO2 entre, vapeur d'eau sort" },
+        { "icon": "info", "keyword": "Quand ça boit plus", "value": "Forte lumière, chaleur, vent, air sec" },
+        { "icon": "led", "keyword": "Lien avec l'étagère", "value": "LED + chaleur + ventilateur = plus de transpiration" }
+      ],
+      "notes": "pot de piment avec flèches de vapeur d'eau montant des feuilles"
+    },
+    {
+      "heading": "7. Que mange une plante ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "N", "keyword": "Azote", "value": "Feuilles, croissance, protéines" },
+        { "icon": "P", "keyword": "Phosphore", "value": "Énergie, racines, reproduction" },
+        { "icon": "K", "keyword": "Potassium", "value": "Gestion de l'eau, vigueur, fruits" },
+        { "icon": "Ca", "keyword": "Calcium", "value": "Solidité, fonctionnement des cellules" },
+        { "icon": "Mg", "keyword": "Magnésium", "value": "Cœur de la chlorophylle" }
+      ],
+      "notes": "5 pastilles colorées avec sigle chimique, plus un encart d'avertissement sur l'excès d'engrais"
+    },
+    {
+      "heading": "8. Le monde des piments",
+      "block_type": "map",
+      "items": [
+        { "icon": "carte", "keyword": "Amériques", "value": "Origine des Capsicum : annuum, baccatum, chinense, frutescens" },
+        { "icon": "bateau", "keyword": "Après le XVe siècle", "value": "Voyage vers l'Europe, l'Afrique et l'Asie" },
+        { "icon": "montagne", "keyword": "Andes", "value": "Rocotos et baccatum, climat d'altitude" },
+        { "icon": "foret", "keyword": "Amazonie et tropiques", "value": "Diversité de chinense, dont l'Aji Charapita" }
+      ],
+      "notes": "carte du monde avec flèches de diffusion depuis l'Amérique du Sud"
+    },
+    {
+      "heading": "9. Les 5 grandes espèces cultivées",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "annuum", "keyword": "C. annuum", "value": "Jalapeño, Cayenne, poivron" },
+        { "icon": "chinense", "keyword": "C. chinense", "value": "Habanero, Reaper, Charapita" },
+        { "icon": "baccatum", "keyword": "C. baccatum", "value": "Ajis, Fantasy Stripey" },
+        { "icon": "frutescens", "keyword": "C. frutescens", "value": "Tabasco, QuickFire" },
+        { "icon": "pubescens", "keyword": "C. pubescens", "value": "Rocoto, Manzano" }
+      ],
+      "notes": "5 encarts encadrés d'une couleur par espèce"
+    },
+    {
+      "heading": "10. Les rocotos : piments des Andes",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "graine", "keyword": "Graines foncées", "value": "" },
+        { "icon": "fleur", "keyword": "Fleurs violettes", "value": "" },
+        { "icon": "feuille", "keyword": "Feuilles velues", "value": "" },
+        { "icon": "fruit", "keyword": "Chair épaisse", "value": "Et juteuse" },
+        { "icon": "origine", "keyword": "Origine : les Andes", "value": "Mieux au frais que les tropicaux" },
+        { "icon": "alerte", "keyword": "Mais attention", "value": "Mal adaptés aux fortes gelées" }
+      ],
+      "notes": "schéma d'un plant en pot avec légendes autour, plus deux encarts origine/attention"
+    }
+  ],
+  "images": [
+    { "subject": "échelle de Scoville verticale colorée", "style": "infographie plate", "placement": "fiche 1" },
+    { "subject": "cycle de vie du plant de piment en 10 cases", "style": "icônes plates colorées", "placement": "fiche 3" },
+    { "subject": "schéma de photosynthèse et schéma xylème/phloème dans un pot", "style": "schéma vectoriel", "placement": "fiches 4 et 5" },
+    { "subject": "carte du monde avec flèches de diffusion", "style": "carte schématique verte", "placement": "fiche 8" }
+  ],
+  "text_density": {
+    "word_count_estimate": 480,
+    "longest_text_block_words": 18,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Notions de base de physiologie du piment expliquées en dix mini-fiches",
+    "Chaque fiche garde le même bandeau de navigation « Observer, Comprendre, Cultiver, Goûter »",
+    "Beaucoup de contenu condensé sur une seule planche d'aperçu"
+  ],
+  "keep": [
+    "le découpage en une notion = une fiche numérotée",
+    "les pastilles colorées avec sigle chimique pour les éléments minéraux (fiche 7)"
+  ],
+  "avoid": [
+    "10 fiches complètes empilées sur une seule image sans respiration, à ne jamais reproduire telle quelle",
+    "style graphique (bandeaux plats verts/rouges) différent de la charte crème-pinceau du produit"
+  ],
+  "issues": [
+    "il s'agit d'une planche de contact regroupant 10 fiches distinctes, pas d'une fiche unique : les sections ci-dessus correspondent chacune à une mini-fiche complète",
+    "aucun titre global visible sur l'image"
+  ],
+  "language": "fr"
+}

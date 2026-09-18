@@ -1,0 +1,104 @@
+{
+  "source_file": "Mobile Guide des Amendements Minéraux du Sol.png",
+  "format": "Mobile",
+  "title": "Amendements minéraux",
+  "subtitle": "Qui apporte quoi ?",
+  "charter": "creme-pinceau",
+  "family": "living-soil",
+  "plan_page_guess": "Catalogue des amendements : ce que chaque matière apporte",
+  "summary": "Présente sept amendements minéraux (gypse, dolomie, calcaire, langbeinite, sulfate de potassium, phosphate naturel, basalte), ce que chacun apporte (Ca/Mg/K/P/S), et une méthode en 4 étapes pour les utiliser sans excès.",
+  "sections": [
+    {
+      "heading": "En-tête",
+      "block_type": "hero",
+      "items": [
+        { "icon": "feuille", "keyword": "Living soil", "value": "" },
+        { "icon": "roche", "keyword": "Amendements minéraux", "value": "Qui apporte quoi ?" }
+      ],
+      "notes": "eyebrow 'LIVING SOIL', titre en deux lignes noir/rouge, photo de blocs de roche en haut à droite, tagline manuscrite 'Des minéraux pour un sol plus vivant !'"
+    },
+    {
+      "heading": "Légende des éléments",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "pastille", "keyword": "Ca", "value": "Calcium" },
+        { "icon": "pastille", "keyword": "Mg", "value": "Magnésium" },
+        { "icon": "pastille", "keyword": "K", "value": "Potassium" },
+        { "icon": "pastille", "keyword": "P", "value": "Phosphore" },
+        { "icon": "pastille", "keyword": "S", "value": "Soufre" },
+        { "icon": "alerte", "keyword": "On corrige un besoin", "value": "Pas d'ajout inutile !" }
+      ],
+      "notes": "cinq pastilles colorées en ligne + un encart d'avertissement rouge à droite"
+    },
+    {
+      "heading": "Les principaux amendements",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "roche", "keyword": "Gypse", "value": "Ca ≈23 %, S ≈18 %, pH neutre — Ca sans chauler" },
+        { "icon": "roche", "keyword": "Dolomie", "value": "Ca ≈22 %, Mg ≈12 %, pH↑ — Ca + Mg, corrige l'acidité" },
+        { "icon": "roche", "keyword": "Calcaire", "value": "Ca ≈38 %, Mg faible, pH↑↑ — Corrige l'acidité" },
+        { "icon": "roche", "keyword": "Langbeinite", "value": "K ≈22 %, Mg ≈11 %, S ≈22 % — bonne disponibilité" },
+        { "icon": "roche", "keyword": "Sulfate de potassium", "value": "K ≈50 %, S ≈18 % — concentré, à doser" },
+        { "icon": "roche", "keyword": "Phosphate naturel", "value": "P 12–32 %, action lente — pas systématique" },
+        { "icon": "roche", "keyword": "Basalte", "value": "Ca+, Mg+, oligoéléments, très lent — reminéralise" }
+      ],
+      "notes": "sept lignes, chacune avec une photo de tas de matière à gauche, des pictos+valeurs au centre (os=Ca, feuille=Mg, piment=K, fleur=P, escargot=action lente, volcan=basalte), un badge vert (coche) ou orange (alerte) à droite"
+    },
+    {
+      "heading": "Je cherche...",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "os", "keyword": "Calcium (Ca)", "value": "Gypse · Calcaire · Dolomie" },
+        { "icon": "feuille", "keyword": "Magnésium (Mg)", "value": "Dolomie · Langbeinite" },
+        { "icon": "piment", "keyword": "Potassium (K)", "value": "Sulfate de potassium · Langbeinite" },
+        { "icon": "fleur", "keyword": "Phosphore (P)", "value": "Phosphate naturel" },
+        { "icon": "pastille", "keyword": "Soufre (S)", "value": "Gypse · Langbeinite · Sulfate de potassium" },
+        { "icon": "volcan", "keyword": "Reminéraliser", "value": "Basalte" }
+      ],
+      "notes": "table inversée : on part du besoin pour retrouver le produit"
+    },
+    {
+      "heading": "La bonne méthode",
+      "block_type": "steps",
+      "items": [
+        { "icon": "fiole", "keyword": "1. Analyser le besoin", "value": "" },
+        { "icon": "cible", "keyword": "2. Choisir le minéral", "value": "" },
+        { "icon": "cuillere", "keyword": "3. Doser raisonnablement", "value": "" },
+        { "icon": "pousse", "keyword": "4. Laisser le sol travailler", "value": "" }
+      ],
+      "notes": "quatre pastilles numérotées reliées par des flèches"
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "feuille", "keyword": "Un sol équilibré, des piments en pleine santé !", "value": "" }
+      ],
+      "notes": "bandeau final avec feuillages décoratifs et la signature CULTIVER · OBSERVER · PROGRESSER"
+    }
+  ],
+  "images": [
+    { "subject": "blocs de roche minérale bruts", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "tas de gypse, dolomie, calcaire, langbeinite, sulfate de potassium, phosphate naturel, basalte", "style": "photo réaliste en gros plan", "placement": "une par ligne dans la section principale" }
+  ],
+  "text_density": {
+    "word_count_estimate": 230,
+    "longest_text_block_words": 8,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "On corrige un besoin identifié, pas un ajout par habitude",
+    "Chaque minéral cible un ou plusieurs éléments (Ca, Mg, K, P, S)",
+    "La vitesse d'action varie fortement (gypse rapide, basalte très lent)",
+    "Doser puis laisser le sol travailler"
+  ],
+  "keep": [
+    "la table 'Je cherche...' qui part du besoin (élément) vers le produit, en icône + mot",
+    "les badges verdict vert/orange en fin de ligne"
+  ],
+  "avoid": [
+    "la section 'Les principaux amendements' cumule 3 à 4 informations chiffrées par ligne en plus du verdict : à vérifier qu'elle ne dépasse pas 5 informations par section une fois transposée"
+  ],
+  "issues": [],
+  "language": "fr"
+}

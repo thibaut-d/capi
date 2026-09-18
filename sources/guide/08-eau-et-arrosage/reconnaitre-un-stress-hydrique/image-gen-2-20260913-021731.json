@@ -1,0 +1,88 @@
+{
+  "source_file": "A4 image-gen-2(20260913-021731).png",
+  "format": "A4",
+  "title": "Arrosage — Trop d'eau ou pas assez ?",
+  "subtitle": "",
+  "charter": "enfant-cadres",
+  "family": "diagnostic",
+  "plan_page_guess": "Reconnaître un stress hydrique",
+  "summary": "Trois colonnes symétriques : symptômes et remèdes du trop d'eau, test central du substrat (humide/sec), symptômes et remèdes du manque d'eau ; règle d'or finale : regarder le substrat avant d'arroser.",
+  "sections": [
+    {
+      "heading": "Trop d'eau — les racines manquent d'oxygène",
+      "block_type": "important",
+      "items": [
+        { "icon": "oeil", "keyword": "Feuilles molles", "value": "" },
+        { "icon": "oeil", "keyword": "Substrat humide", "value": "" },
+        { "icon": "oeil", "keyword": "Réserve encore pleine", "value": "" },
+        { "icon": "oeil", "keyword": "Croissance ralentie", "value": "" },
+        { "icon": "case", "keyword": "Le pot est-il lourd ?", "value": "" },
+        { "icon": "case", "keyword": "La soucoupe est-elle encore pleine ?", "value": "" },
+        { "icon": "case", "keyword": "Le plant boit-il vraiment ?", "value": "" },
+        { "icon": "coche", "keyword": "Réduire la réserve", "value": "" },
+        { "icon": "coche", "keyword": "Attendre que le plant consomme", "value": "" },
+        { "icon": "coche", "keyword": "Ne pas rajouter d'eau", "value": "" }
+      ],
+      "notes": "colonne bleue ; illustration d'un pot en terre cuite avec soucoupe pleine, flèches 'Feuilles molles et tombantes', 'Substrat très humide', 'Soucoupe encore pleine' ; empile trois blocs 'Ce qu'on voit' / 'Checks' (cases à cocher) / 'Que faire ?'"
+    },
+    {
+      "heading": "La question magique",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "goutte", "keyword": "Humide", "value": "plutôt trop d'eau" },
+        { "icon": "soleil", "keyword": "Sec", "value": "plutôt soif" }
+      ],
+      "notes": "colonne centrale jaune : titre 'Le substrat est-il sec ou humide ?', dessin d'une main touchant le substrat, deux tas de terre (humide/sec) avec flèches vers les gouttes/soleil ; légende 'Un substrat bien géré, des racines en pleine forme et des piments heureux !'"
+    },
+    {
+      "heading": "Pas assez d'eau — le plant est en stress hydrique",
+      "block_type": "important",
+      "items": [
+        { "icon": "oeil", "keyword": "Feuilles pendantes", "value": "" },
+        { "icon": "oeil", "keyword": "Substrat plus sec", "value": "" },
+        { "icon": "oeil", "keyword": "Réserve vide", "value": "" },
+        { "icon": "oeil", "keyword": "Le plant récupère après arrosage", "value": "" },
+        { "icon": "case", "keyword": "La réserve est-elle vide ?", "value": "" },
+        { "icon": "case", "keyword": "Le pot est-il plus léger ?", "value": "" },
+        { "icon": "case", "keyword": "Le plant porte-t-il beaucoup de fruits ?", "value": "" },
+        { "icon": "coche", "keyword": "Remettre la solution", "value": "" },
+        { "icon": "coche", "keyword": "Surveiller la consommation réelle", "value": "" }
+      ],
+      "notes": "colonne orange, symétrique à la colonne 'Trop d'eau' ; illustration d'un plant aux feuilles pendantes, soucoupe vide"
+    },
+    {
+      "heading": "Règle d'or",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "couronne", "keyword": "On regarde le substrat avant d'arroser", "value": "" }
+      ],
+      "notes": "bandeau jaune en bas de fiche, piment mascotte avec bulle 'Observer le substrat, c'est la clé !' ; tagline finale 'Des gestes simples aujourd'hui... de plus beaux piments demain !'"
+    }
+  ],
+  "images": [
+    { "subject": "piment mascotte souriant avec des bras, en haut à gauche", "style": "illustration mignonne (kawaii)", "placement": "bandeau titre" },
+    { "subject": "pot en terre cuite avec soucoupe pleine d'eau, plant aux feuilles molles", "style": "illustration réaliste illustrée", "placement": "colonne trop d'eau" },
+    { "subject": "main touchant un tas de substrat, comparaison humide/sec", "style": "illustration réaliste illustrée", "placement": "colonne centrale" },
+    { "subject": "pot avec soucoupe vide, plant aux feuilles pendantes", "style": "illustration réaliste illustrée", "placement": "colonne pas assez d'eau" }
+  ],
+  "text_density": {
+    "word_count_estimate": 200,
+    "longest_text_block_words": 12,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Trop d'eau : feuilles molles, substrat humide, réserve pleine → attendre",
+    "Pas assez d'eau : feuilles pendantes, substrat sec, réserve vide → arroser",
+    "La question magique : toucher le substrat, humide ou sec ?",
+    "Règle d'or : toujours vérifier le substrat avant d'arroser"
+  ],
+  "keep": [
+    "le geste concret 'toucher le substrat' placé au centre entre les deux diagnostics",
+    "la symétrie visuelle trop d'eau / pas assez d'eau, très lisible"
+  ],
+  "avoid": [
+    "chaque colonne empile Ce qu'on voit + Checks + Que faire, soit 9-10 informations : à répartir sur plusieurs sections"
+  ],
+  "issues": [],
+  "language": "fr"
+}

@@ -1,0 +1,99 @@
+{
+  "source_file": "A4 Comprendre le runoff en culture coco.png",
+  "format": "A4",
+  "title": "Comprendre les 10-20 % de runoff",
+  "subtitle": "Un repère, pas une règle rigide",
+  "charter": "enfant-cadres",
+  "family": "coco",
+  "plan_page_guess": "Mesurer le runoff",
+  "summary": "Explique ce qu'est le runoff en culture coco (l'eau qui ressort du pot), l'illustre par un exemple chiffré (1 L versé → 100-200 mL sortent = 10-20 %), justifie son utilité (évacuer les sels, renouveler la solution), montre comment comparer EC entrée/sortie, rappelle que ce n'est pas obligatoire à chaque arrosage, et adapte la notion pour une culture par mèches.",
+  "sections": [
+    {
+      "heading": "1. C'est quoi ?",
+      "block_type": "definition",
+      "items": [
+        { "icon": "arrosoir", "keyword": "Runoff", "value": "L'eau qui ressort du pot" }
+      ],
+      "notes": "illustration d'un arrosoir versant de l'eau dans un pot en terre cuite avec gouttes sortant par le dessous"
+    },
+    {
+      "heading": "2. Exemple",
+      "block_type": "formula",
+      "items": [
+        { "icon": "verre-mesureur", "keyword": "1 L donné", "value": "" },
+        { "icon": "verre-mesureur", "keyword": "100 à 200 mL sortent", "value": "" },
+        { "icon": "egal", "keyword": "= 10-20 %", "value": "" }
+      ],
+      "notes": "deux verres doseurs reliés par une flèche verte, résultat en gros caractères jaunes"
+    },
+    {
+      "heading": "3. Pourquoi ?",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Sortir les sels en trop", "value": "" },
+        { "icon": "coche", "keyword": "Renouveler la solution autour des racines", "value": "" }
+      ],
+      "notes": "coupe d'un pot avec racines et pastilles « sels », flèches d'eau vers le bas, deux coches vertes"
+    },
+    {
+      "heading": "4. Ce qui compte",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "coche", "keyword": "EC entrée ≈ EC sortie", "value": "1,2 → 1,3 = OK" },
+        { "icon": "croix", "keyword": "EC entrée beaucoup plus haute que sortie", "value": "1,0 → 2,5 = trop de sels" }
+      ],
+      "notes": "deux paires d'EC-mètres plongés dans un verre, l'une verte cochée, l'autre rouge avec croix"
+    },
+    {
+      "heading": "5. À ne pas oublier",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "10-20 % = bon repère", "value": "" },
+        { "icon": "attention", "keyword": "Pas obligatoire à chaque arrosage", "value": "" },
+        { "icon": "cible", "keyword": "Le but = un coco stable", "value": "" }
+      ],
+      "notes": "encadré bleu clair, pictos coche/point d'exclamation"
+    },
+    {
+      "heading": "Avec des mèches",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Pas besoin de 10-20 % à chaque fois", "value": "" },
+        { "icon": "coche", "keyword": "On contrôle surtout l'accumulation des sels", "value": "" }
+      ],
+      "notes": "illustration d'un pot à mèches en coupe (substrat, racines, mèches vers une soucoupe)"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "important",
+      "items": [
+        { "icon": "coche", "keyword": "Un peu de runoff peut aider", "value": "" },
+        { "icon": "coche", "keyword": "10-20 % = indicateur, pas obligation", "value": "" }
+      ],
+      "notes": "bandeau vert final avec mascotte piment souriant, mentions « des racines en forme », « des plantes heureuses », « des piments savoureux »"
+    }
+  ],
+  "images": [
+    { "subject": "mascotte piment souriant, pouce levé", "style": "illustration cartoon", "placement": "coin supérieur gauche et pied de page" },
+    { "subject": "pot en coupe montrant racines et sels", "style": "illustration", "placement": "section 3" }
+  ],
+  "text_density": {
+    "word_count_estimate": 130,
+    "longest_text_block_words": 8,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Le runoff est l'eau qui ressort du pot après arrosage",
+    "10-20 % du volume versé est un bon repère, pas une obligation à chaque fois",
+    "Comparer EC entrée/sortie renseigne sur l'accumulation de sels",
+    "En culture par mèches, on contrôle surtout l'accumulation des sels plutôt que le pourcentage de runoff"
+  ],
+  "keep": [
+    "l'exemple chiffré avec les deux verres doseurs",
+    "la comparaison visuelle EC entrée/sortie avec coche verte / croix rouge",
+    "les six blocs numérotés/thématiques de taille égale"
+  ],
+  "avoid": [],
+  "issues": [],
+  "language": "fr"
+}

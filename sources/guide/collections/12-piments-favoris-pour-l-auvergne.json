@@ -1,0 +1,83 @@
+{
+  "source_file": "A4 12 piments favoris pour l’Auvergne.png",
+  "format": "A4",
+  "title": "12 piments favoris pour l'Auvergne",
+  "subtitle": "Pleine terre • démarrage en intérieur • climat venteux • saison courte • mottes drainantes",
+  "charter": "autre",
+  "family": "collection",
+  "plan_page_guess": "",
+  "summary": "Fiche identique en contenu et mise en page à 1000042497.json : grille de 12 variétés recommandées pour l'Auvergne, quatre marquées d'une étoile 'favoris absolus', avec SHU, note de goût en cœurs, spécificités, argument 'pourquoi favori' et risque par carte.",
+  "sections": [
+    {
+      "heading": "Favoris absolus",
+      "block_type": "rankingTable",
+      "items": [
+        { "icon": "etoile", "keyword": "Hungarian Hot Wax", "value": "5 000–15 000 SHU" },
+        { "icon": "etoile", "keyword": "Piment de Bresse", "value": "1 500–2 500 SHU" },
+        { "icon": "etoile", "keyword": "Aji Rico F1", "value": "1 000–5 000 SHU" },
+        { "icon": "etoile", "keyword": "Jalapeño Early", "value": "2 500–8 000 SHU" }
+      ],
+      "notes": "chaque carte affiche aussi la note goût en cœurs, une liste de spécificités, une phrase 'Pourquoi favori' et un 'Risque' ; non repris ici faute de place."
+    },
+    {
+      "heading": "Autres variétés (rangée 2)",
+      "block_type": "rankingTable",
+      "items": [
+        { "icon": "aucun", "keyword": "Bulgarian Carrot", "value": "5 000–30 000 SHU" },
+        { "icon": "aucun", "keyword": "Czech Black", "value": "2 500–5 000 SHU" },
+        { "icon": "aucun", "keyword": "Aji Russian Yellow", "value": "10 000–30 000 SHU" },
+        { "icon": "aucun", "keyword": "Cañoncito New Mexico", "value": "5 000–10 000 SHU" }
+      ],
+      "notes": "même structure que la rangée 1 (goût, spécificités, pourquoi favori, risque)"
+    },
+    {
+      "heading": "Autres variétés (rangée 3)",
+      "block_type": "rankingTable",
+      "items": [
+        { "icon": "aucun", "keyword": "Aji Fantasy Stripey", "value": "5 000–15 000 SHU" },
+        { "icon": "aucun", "keyword": "Champion", "value": "10 000–20 000 SHU" },
+        { "icon": "aucun", "keyword": "Blondie", "value": "30 000–50 000 SHU" },
+        { "icon": "aucun", "keyword": "Aji Fantasy Yellow", "value": "5 000–10 000 SHU" }
+      ],
+      "notes": "même structure que les rangées précédentes"
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "critere", "keyword": "Précocité", "value": "" },
+        { "icon": "critere", "keyword": "Vigueur", "value": "" },
+        { "icon": "critere", "keyword": "Résistance au vent", "value": "" },
+        { "icon": "critere", "keyword": "Productivité", "value": "" },
+        { "icon": "critere", "keyword": "Intérêt aromatique", "value": "" }
+      ],
+      "notes": "bandeau 'Cultiver aujourd'hui les saveurs de demain' suivi des critères de sélection, illustrations botaniques et montagne en coins de page"
+    }
+  ],
+  "images": [
+    { "subject": "illustration réaliste de chaque variété de piment sur son plant", "style": "illustration botanique réaliste", "placement": "une par carte, 12 au total" },
+    { "subject": "feuilles, fleurs et montagne enneigée décoratives", "style": "illustration ligne / aquarelle légère", "placement": "coins de la page" }
+  ],
+  "text_density": {
+    "word_count_estimate": 450,
+    "longest_text_block_words": 8,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "4 favoris absolus étoilés pour l'Auvergne",
+    "Sélection adaptée pleine terre + climat venteux + saison courte",
+    "Chaque variété : SHU, goût, spécificités, pourquoi favori, risque"
+  ],
+  "keep": [
+    "le badge étoile pour les 'favoris absolus'",
+    "la structure répétée SHU / goût / spécificités / pourquoi favori / risque, identique sur les 12 cartes"
+  ],
+  "avoid": [
+    "5 lignes de texte par carte (goût + spécificités + pourquoi favori + risque) : trop dense pour une seule fiche mobile",
+    "12 variétés à la fois sur une seule fiche"
+  ],
+  "issues": [
+    "doublon quasi exact de 1000042497.json (même titre, même contenu, même mise en page)"
+  ],
+  "language": "fr"
+}

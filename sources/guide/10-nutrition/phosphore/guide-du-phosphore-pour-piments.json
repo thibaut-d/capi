@@ -1,0 +1,136 @@
+{
+  "source_file": "Mobile Guide du phosphore pour piments.png",
+  "format": "Mobile",
+  "title": "Spécial Phosphore (P)",
+  "subtitle": "Énergie • Racines • Reproduction",
+  "charter": "creme-pinceau",
+  "family": "nutrition",
+  "plan_page_guess": "Phosphore",
+  "summary": "Explique le rôle du phosphore, quand la plante en a besoin, ses principales sources organiques, et met en garde contre l'idée que plus de P donnerait plus de fleurs.",
+  "sections": [
+    {
+      "heading": "Spécial Phosphore (P)",
+      "block_type": "hero",
+      "items": [
+        { "icon": "eclair", "keyword": "Énergie", "value": "" },
+        { "icon": "feuille", "keyword": "Racines", "value": "" },
+        { "icon": "fleur", "keyword": "Fleurs & fruits", "value": "" }
+      ],
+      "notes": "photo héros plant de piment en fleurs avec racines visibles ; bandeau 'Indispensable mais besoin modéré !'"
+    },
+    {
+      "heading": "Quand le piment en a besoin ?",
+      "block_type": "progression",
+      "items": [
+        { "icon": "pousse", "keyword": "Jeune plant", "value": "Oui" },
+        { "icon": "pousse", "keyword": "Croissance", "value": "Oui" },
+        { "icon": "fleur", "keyword": "Floraison", "value": "Oui" },
+        { "icon": "piment", "keyword": "Fruits", "value": "Oui" }
+      ],
+      "notes": "frise chronologique avec flèches ; bandeau rose 'Floraison ≠ énorme besoin de P !'"
+    },
+    {
+      "heading": "Les principales sources",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "poudre", "keyword": "Poudre d'os", "value": "P2O5 ≈ 10-25 % ; P++++ ; Ca++++ ; lente ; P+Ca" },
+        { "icon": "poudre", "keyword": "Phosphate naturel", "value": "P2O5 variable ; P++++ ; très lente ; efficacité liée au pH" },
+        { "icon": "guano", "keyword": "Guano riche en P", "value": "P2O5 variable ; P++++ ; concentré ; lire le NPK" },
+        { "icon": "compost", "keyword": "Compost", "value": "P2O5 faible ; P+ ; progressif ; entretien du sol" }
+      ],
+      "notes": "quatre lignes avec photo de matière + nom + valeur P2O5 + pictos vitesse/qualité"
+    },
+    {
+      "heading": "Je veux...",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "os", "keyword": "P + Ca", "value": "Poudre d'os" },
+        { "icon": "escargot", "keyword": "P très lent", "value": "Phosphate naturel" },
+        { "icon": "cible", "keyword": "P concentré", "value": "Guano" },
+        { "icon": "recyclage", "keyword": "Entretien", "value": "Compost" }
+      ],
+      "notes": "tableau besoin → source, en colonne gauche"
+    },
+    {
+      "heading": "Le grand piège",
+      "block_type": "important",
+      "items": [
+        { "icon": "alerte", "keyword": "Plus de P ≠ plus de fleurs", "value": "" },
+        { "icon": "coche", "keyword": "P suffisant", "value": "OK" },
+        { "icon": "croix", "keyword": "P excessif", "value": "Inutile" }
+      ],
+      "notes": "bandeau rouge titre + deux lignes vert/rouge, colonne droite"
+    },
+    {
+      "heading": "Dans le sol",
+      "block_type": "crossSection",
+      "items": [
+        { "icon": "matiere", "keyword": "Matière organique", "value": "" },
+        { "icon": "microbes", "keyword": "Vie du sol + mycorhizes", "value": "" },
+        { "icon": "racine", "keyword": "Racines absorbent le P", "value": "" }
+      ],
+      "notes": "chaîne illustrée en trois photos avec flèches ; bandeau rose 'P bouge peu dans le sol !'"
+    },
+    {
+      "heading": "pH et phosphore",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "cadenas", "keyword": "Sol acide", "value": "Moins disponible" },
+        { "icon": "cadenas", "keyword": "pH idéal", "value": "Mieux disponible" },
+        { "icon": "cadenas", "keyword": "Sol alcalin", "value": "Moins disponible" }
+      ],
+      "notes": "trois colonnes avec icône cadenas ouvert/fermé ; bandeau rose 'P présent ≠ P disponible'"
+    },
+    {
+      "heading": "Avant d'en ajouter",
+      "block_type": "steps",
+      "items": [
+        { "icon": "1", "keyword": "Observer la plante", "value": "" },
+        { "icon": "2", "keyword": "Vérifier le sol", "value": "" },
+        { "icon": "3", "keyword": "Vérifier le pH", "value": "" },
+        { "icon": "4", "keyword": "Ajouter seulement si besoin", "value": "" }
+      ],
+      "notes": "liste numérotée à puces vertes"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "P = indispensable", "value": "" },
+        { "icon": "coche", "keyword": "Besoin modéré", "value": "" },
+        { "icon": "coche", "keyword": "Os = P + Ca", "value": "" },
+        { "icon": "coche", "keyword": "Phosphate = très lent", "value": "" },
+        { "icon": "coche", "keyword": "Guano = concentré", "value": "" },
+        { "icon": "coche", "keyword": "Compost = entretien", "value": "" },
+        { "icon": "coche", "keyword": "Plus de P ≠ plus de fleurs", "value": "" }
+      ],
+      "notes": "liste de sept coches vertes en fin de fiche, plus signature 'Un sol vivant, des piments en pleine forme !'"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment en fleurs avec racines exposées", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "trois tas de matières (poudre d'os, phosphate naturel, guano, compost)", "style": "photo réaliste", "placement": "section sources" },
+    { "subject": "matière organique, vie du sol, racines en coupe", "style": "photo réaliste en trois vignettes", "placement": "section 'Dans le sol'" }
+  ],
+  "text_density": {
+    "word_count_estimate": 180,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Le phosphore est indispensable mais le besoin reste modéré",
+    "Poudre d'os, phosphate naturel, guano, compost : sources différentes selon vitesse et concentration",
+    "Plus de phosphore ne donne pas plus de fleurs",
+    "La disponibilité du phosphore dépend du pH, pas seulement de la quantité présente"
+  ],
+  "keep": [
+    "l'opposition 'plus de P ≠ plus de fleurs' en bandeau rouge",
+    "le tableau source → vitesse → usage en une ligne par matière",
+    "la mise en garde pH disponibilité vs quantité"
+  ],
+  "avoid": [
+    "aucun paragraphe long ici, mais la répétition de la mascotte 'sol vivant' pourrait être resserrée en un seul endroit"
+  ],
+  "issues": [],
+  "language": "fr"
+}

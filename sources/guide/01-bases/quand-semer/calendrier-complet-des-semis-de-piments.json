@@ -1,0 +1,76 @@
+{
+  "source_file": "Mobile Calendrier complet des semis de piments.png",
+  "format": "Mobile",
+  "title": "Le Calendrier Complet — Du Semis à la Récolte",
+  "subtitle": "Climat tempéré · dehors · quand faire quoi",
+  "charter": "creme-pinceau",
+  "family": "germination",
+  "plan_page_guess": "Quand semer ?",
+  "summary": "Calendrier mensuel de janvier à octobre pour la culture du piment en climat tempéré et en extérieur : semis des variétés lentes puis rapides, acclimatation, plantation, floraison, production estivale, maturation et dernières récoltes, avec quatre conseils clés à retenir.",
+  "sections": [
+    {
+      "heading": "Le calendrier complet du semis à la récolte",
+      "block_type": "hero",
+      "items": [],
+      "notes": "titre en noir + rouge, photo de piments multicolores sur le plant avec une frise de plantules en bas, notes manuscrites « du petit grain aux gros piments ! », « quelle aventure au jardin ! » et « chaque mois compte ! »"
+    },
+    {
+      "heading": "Calendrier mensuel (janvier à octobre)",
+      "block_type": "monthCalendar",
+      "items": [
+        { "icon": "graines", "keyword": "Janvier", "value": "Semis des variétés lentes — à l'intérieur" },
+        { "icon": "lumiere", "keyword": "Février", "value": "Suite des semis — lumière + chaleur" },
+        { "icon": "pousse", "keyword": "Mars", "value": "Semis des variétés plus rapides — jeunes plants dedans" },
+        { "icon": "pousse", "keyword": "Avril", "value": "Faire grandir les plants — début d'acclimatation douce" },
+        { "icon": "soleil", "keyword": "Mai", "value": "Acclimater puis sortir prudemment — après les dernières nuits froides" },
+        { "icon": "pelle", "keyword": "Juin", "value": "Plantation dehors — croissance active" },
+        { "icon": "fleur", "keyword": "Juillet", "value": "Floraison + premiers fruits — arroser régulièrement" },
+        { "icon": "soleil", "keyword": "Août", "value": "Production en plein été — surveiller chaleur et eau" },
+        { "icon": "piment", "keyword": "Septembre", "value": "Maturation principale — faire rougir les fruits" },
+        { "icon": "panier", "keyword": "Octobre", "value": "Dernières récoltes — protéger ou rentrer si besoin" }
+      ],
+      "notes": "grille de deux colonnes, une carte par mois avec photo, verbe d'action et précision ; notes manuscrites sous mai (« mieux vaut sortir un peu tard que trop tôt ! ») et sous septembre (« septembre aide à finir de mûrir ! »)"
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "pousse", "keyword": "Commencer tôt", "value": "" },
+        { "icon": "soleil", "keyword": "Acclimater avant de sortir", "value": "" },
+        { "icon": "piment", "keyword": "Profiter de l'été", "value": "" },
+        { "icon": "panier", "keyword": "Récolter avant le vrai froid", "value": "" }
+      ],
+      "notes": "quatre icônes en ligne, note manuscrite « semer tôt = plus de fruits mûrs ! »"
+    },
+    {
+      "heading": "Cultiver · Goûter · Explorer",
+      "block_type": "tagline",
+      "items": [],
+      "notes": "bandeau final « des piments, toute l'année ! »"
+    }
+  ],
+  "images": [
+    { "subject": "grappe de piments verts, oranges et rouges sur le plant, frise de plantules en germination", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "dix photos illustrant chaque mois (graines, semis sous LED, jeunes plants, fleur, fruits, panier de récolte)", "style": "photo réaliste en vignette", "placement": "une par carte mensuelle" }
+  ],
+  "text_density": {
+    "word_count_estimate": 150,
+    "longest_text_block_words": 7,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Semer tôt en intérieur : les variétés lentes dès janvier",
+    "Acclimater progressivement avant de sortir, après les dernières nuits froides",
+    "Planter dehors en juin, récolter jusqu'en octobre",
+    "Semer tôt = plus de fruits mûrs avant le froid"
+  ],
+  "keep": [
+    "la grille à deux colonnes, une carte par mois avec photo + verbe d'action + précision en une ligne",
+    "le bloc « à retenir » en quatre icônes qui résume tout le calendrier"
+  ],
+  "avoid": [
+    "l'absence de repère de date précis (pas de semaine, pas de rattachement à la date de dernière gelée locale) alors que l'app dispose d'un tel calcul"
+  ],
+  "issues": [],
+  "language": "fr"
+}

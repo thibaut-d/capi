@@ -1,0 +1,91 @@
+{
+  "source_file": "A4 image-gen-8(9).png",
+  "format": "A4",
+  "title": "pH",
+  "subtitle": "Trop haut ou trop bas ?",
+  "charter": "enfant-cadres",
+  "family": "ph-ec",
+  "plan_page_guess": "pH trop haut",
+  "summary": "Fiche en deux colonnes symétriques (pH trop haut / pH trop bas) autour d'une zone pratique centrale (5,8 à 6,2), avec pour chaque cas les symptômes visibles, le réflexe de mesure et l'action corrective.",
+  "sections": [
+    {
+      "heading": "pH — Trop haut ou trop bas ?",
+      "block_type": "hero",
+      "items": [
+        { "icon": "bulle", "keyword": "Mascotte", "value": "Le pH, c'est la clé pour des plants en bonne santé !" },
+        { "icon": "coeur", "keyword": "Note", "value": "Un bon pH rend les nutriments disponibles !" },
+        { "icon": "pancarte", "keyword": "Pancarte", "value": "Observer, Comprendre, Ajuster, Réussir !" }
+      ],
+      "notes": "titre en très grosses lettres vertes, mascotte piment souriant à gauche, plante en pot en haut à droite"
+    },
+    {
+      "heading": "pH trop haut",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "fleche-haut", "keyword": "Définition", "value": "pH au-dessus de la zone idéale (> 6,2)" },
+        { "icon": "ph-metre", "keyword": "Mesure exemple", "value": "7.0" },
+        { "icon": "cadenas", "keyword": "Nutriments bloqués", "value": "Fe, Mg, P" },
+        { "icon": "feuille", "keyword": "Ce qu'on voit", "value": "Pseudo-carences, jeunes feuilles pâles, plusieurs symptômes en même temps" },
+        { "icon": "coche", "keyword": "Check obligatoire", "value": "Mesurer le pH de la solution avec un pH-mètre fiable et calibré" },
+        { "icon": "cle", "keyword": "Que faire", "value": "Corriger la prochaine solution (pH-) et revenir vers 5,8–6,2" }
+      ],
+      "notes": "colonne de gauche, encart orange"
+    },
+    {
+      "heading": "Zone pratique : pH 5,8 à 6,2",
+      "block_type": "important",
+      "items": [
+        { "icon": "cible", "keyword": "Zone cible", "value": "5,8 à 6,2" },
+        { "icon": "loupe", "keyword": "Rappel", "value": "Le pH peut imiter plusieurs carences" },
+        { "icon": "ampoule", "keyword": "Réflexe", "value": "Si plusieurs carences apparaissent en même temps, penser d'abord au pH" }
+      ],
+      "notes": "colonne centrale verte, illustration d'une plante en pot en bonne santé"
+    },
+    {
+      "heading": "pH trop bas",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "fleche-bas", "keyword": "Définition", "value": "pH en dessous de la zone idéale (< 5,8)" },
+        { "icon": "ph-metre", "keyword": "Mesure exemple", "value": "5.0" },
+        { "icon": "cadenas", "keyword": "Nutriments déséquilibrés", "value": "Fe, Mn, Ca" },
+        { "icon": "feuille", "keyword": "Ce qu'on voit", "value": "Symptômes confus, croissance perturbée, plusieurs déséquilibres possibles" },
+        { "icon": "coche", "keyword": "Check obligatoire", "value": "Mesurer le pH de la solution avec un pH-mètre fiable et calibré" },
+        { "icon": "cle", "keyword": "Que faire", "value": "Remonter doucement vers 5,8–6,2 par petits ajustements" }
+      ],
+      "notes": "colonne de droite, encart rouge, symétrique à la colonne de gauche"
+    },
+    {
+      "heading": "Règle d'or",
+      "block_type": "important",
+      "items": [
+        { "icon": "couronne", "keyword": "Règle", "value": "On mesure avant d'ajouter du Fe, du Mg ou autre chose" }
+      ],
+      "notes": "bandeau jaune en pied de page, mascotte piment et bulle « Un bon pH, c'est des plants heureux ! », tagline « Cultiver, Apprendre, Progresser »"
+    }
+  ],
+  "images": [
+    { "subject": "piment mascotte souriant qui pointe du doigt", "style": "illustration cartoon", "placement": "en-tête à gauche et pied de page" },
+    { "subject": "pH-mètre plongé dans un verre d'eau à côté d'un plant en pot", "style": "illustration cartoon", "placement": "colonnes gauche et droite" }
+  ],
+  "text_density": {
+    "word_count_estimate": 190,
+    "longest_text_block_words": 11,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Zone pratique de pH : 5,8 à 6,2",
+    "Trop haut bloque Fe/Mg/P, trop bas déséquilibre Fe/Mn/Ca",
+    "Toujours mesurer le pH avant de soupçonner une carence"
+  ],
+  "keep": [
+    "la symétrie visuelle trop haut / zone pratique / trop bas, facile à lire d'un coup d'œil",
+    "le déroulé constant ce qu'on voit → check obligatoire → que faire pour chaque cas"
+  ],
+  "avoid": [
+    "le nombre de mini-blocs (6 par colonne) qui, cumulés, alourdissent la lecture malgré des textes courts"
+  ],
+  "issues": [
+    "le titre couvre deux pages distinctes du plan (pH trop haut et pH trop bas) sans qu'aucune ne corresponde exactement à la fiche combinée"
+  ],
+  "language": "fr"
+}

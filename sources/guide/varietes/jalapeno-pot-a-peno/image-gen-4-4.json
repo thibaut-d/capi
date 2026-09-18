@@ -1,0 +1,86 @@
+{
+  "source_file": "A4 image-gen-4(4).png",
+  "format": "A4",
+  "title": "Pot-a-Peño",
+  "subtitle": "Fiche pour choisir ton piment",
+  "charter": "autre",
+  "family": "variete",
+  "plan_page_guess": "",
+  "summary": "Fiche variété avec illustration du plant en pot, cinq scores en pictos sur 5, hauteur et Scoville en encarts, puis trois blocs saveurs / avantages / inconvénients.",
+  "sections": [
+    {
+      "heading": "Titre",
+      "block_type": "hero",
+      "items": [],
+      "notes": "titre + sous-titre, illustration aquarelle du plant en pot terre cuite avec fruits verts et rouges, panneau bois 'Facile Bon Utile dans la cuisine'"
+    },
+    {
+      "heading": "Scores",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "pot", "keyword": "Score sous étagère", "value": "5/5" },
+        { "icon": "coeur", "keyword": "Goût", "value": "4/5" },
+        { "icon": "piment", "keyword": "Piquant", "value": "2/5" },
+        { "icon": "pouce", "keyword": "Production (30 cm)", "value": "5/5" },
+        { "icon": "éclair", "keyword": "Rapidité", "value": "5/5" }
+      ],
+      "notes": "cinq lignes de pictos remplis/vides sur fond de couleur alternée"
+    },
+    {
+      "heading": "Caractéristiques",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "règle", "keyword": "Hauteur naturelle", "value": "0,3 à 0,4 m" },
+        { "icon": "flamme", "keyword": "Scoville", "value": "2000 à 8000 SHU" }
+      ],
+      "notes": "deux encarts bleu et rose côte à côte"
+    },
+    {
+      "heading": "Saveurs",
+      "block_type": "tintedPanel",
+      "items": [
+        { "icon": "piment", "keyword": "Jalapeño frais, croquant, végétal", "value": "" }
+      ],
+      "notes": "illustration de piments jalapeño tranchés"
+    },
+    {
+      "heading": "Avantages",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche verte", "keyword": "Très facile sous étagère", "value": "" },
+        { "icon": "coche verte", "keyword": "Rapide et productif", "value": "" },
+        { "icon": "coche verte", "keyword": "Fruits gros et faciles à cuisiner", "value": "" }
+      ],
+      "notes": "liste à coches vertes"
+    },
+    {
+      "heading": "Inconvénients",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "moins", "keyword": "Goût moins exotique que les Aji", "value": "" },
+        { "icon": "moins", "keyword": "Fruits plus gros à caser", "value": "" }
+      ],
+      "notes": "liste à puces rouges"
+    }
+  ],
+  "images": [
+    { "subject": "pied de Pot-a-Peño en pot terre cuite avec fruits verts et rouges", "style": "illustration aquarelle", "placement": "héros à gauche" },
+    { "subject": "piments jalapeño tranchés", "style": "illustration", "placement": "section saveurs" }
+  ],
+  "text_density": {
+    "word_count_estimate": 90,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Pot-a-Peño : très facile sous étagère, rapide et productif",
+    "Piquant doux (2/5), goût jalapeño classique",
+    "Fruits plus gros, moins exotiques que les Aji"
+  ],
+  "keep": [
+    "le gabarit fixe scores / caractéristiques / saveurs / avantages / inconvénients, réutilisable pour toutes les variétés"
+  ],
+  "avoid": [],
+  "issues": [],
+  "language": "fr"
+}

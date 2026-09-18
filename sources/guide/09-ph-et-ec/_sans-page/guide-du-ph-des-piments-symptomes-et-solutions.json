@@ -1,0 +1,101 @@
+{
+  "source_file": "A4 Guide du pH des piments _ symptômes et solutions.png",
+  "format": "A4",
+  "title": "Piment : pH trop bas / pH trop haut",
+  "subtitle": "Le mauvais pH bloque la nourriture !",
+  "charter": "enfant-cadres",
+  "family": "ph-ec",
+  "plan_page_guess": "",
+  "summary": "Compare côte à côte les symptômes du pH trop bas (feuilles tordues, bas qui jaunit, racines stressées, blocage Ca/Mg) et du pH trop haut (haut jaune, nervures vertes, croissance lente, blocage fer), avec un encart « que faire » pour chaque cas et un repère pour distinguer les deux.",
+  "sections": [
+    {
+      "heading": "En-tête",
+      "block_type": "hero",
+      "items": [
+        { "icon": "titre", "keyword": "pH trop bas / pH trop haut", "value": "" },
+        { "icon": "bandeau", "keyword": "Le mauvais pH bloque la nourriture !", "value": "" }
+      ],
+      "notes": "titre bicolore rouge/bleu en haut, bandeau jaune sous le titre, un piment mascotte dessiné de chaque côté"
+    },
+    {
+      "heading": "pH trop bas",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "jauge", "keyword": "pH acide < 5,5", "value": "" },
+        { "icon": "photo", "keyword": "Jeunes feuilles tordues", "value": "" },
+        { "icon": "photo", "keyword": "Bas qui jaunit", "value": "" },
+        { "icon": "photo", "keyword": "Racines stressées", "value": "" },
+        { "icon": "photo", "keyword": "Blocage Ca / Mg", "value": "" }
+      ],
+      "notes": "colonne rouge à gauche : jauge pH + photo de plant, quatre photos rondes de symptômes reliées par des flèches"
+    },
+    {
+      "heading": "Que faire ? (pH trop bas)",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "pH", "keyword": "Mesurer", "value": "" },
+        { "icon": "puce", "keyword": "Remonter un peu", "value": "" },
+        { "icon": "puce", "keyword": "Rincer si besoin", "value": "" }
+      ],
+      "notes": "encart rose clair sous la colonne pH trop bas, icône flacon pH rouge"
+    },
+    {
+      "heading": "pH trop haut",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "jauge", "keyword": "pH alcalin > 7,0", "value": "" },
+        { "icon": "photo", "keyword": "Haut jaune", "value": "" },
+        { "icon": "photo", "keyword": "Nervures vertes", "value": "" },
+        { "icon": "photo", "keyword": "Croissance lente", "value": "" },
+        { "icon": "photo", "keyword": "Blocage fer", "value": "" }
+      ],
+      "notes": "colonne bleue à droite, même structure que la colonne pH trop bas"
+    },
+    {
+      "heading": "Que faire ? (pH trop haut)",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "pH", "keyword": "Mesurer", "value": "" },
+        { "icon": "puce", "keyword": "Descendre un peu", "value": "" },
+        { "icon": "puce", "keyword": "Corriger doucement", "value": "" }
+      ],
+      "notes": "encart bleu clair sous la colonne pH trop haut, icône flacon pH bleu"
+    },
+    {
+      "heading": "Le signe clé",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "feuille", "keyword": "Symptômes mélangés", "value": "souvent trop bas" },
+        { "icon": "feuille", "keyword": "Haut jaune", "value": "souvent trop haut" }
+      ],
+      "notes": "bandeau vert en bas, deux photos de feuilles côte à côte avec légende, phrase « Regarde où ça commence : en haut ou partout. »"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment en pot avec 4 gros plans de symptômes de pH trop bas", "style": "photo réaliste", "placement": "colonne gauche" },
+    { "subject": "plant de piment en pot avec 4 gros plans de symptômes de pH trop haut", "style": "photo réaliste", "placement": "colonne droite" },
+    { "subject": "deux piments dessinés, un mécontent et un neutre", "style": "illustration mascotte", "placement": "en-tête" },
+    { "subject": "deux feuilles comparées, symptômes mélangés vs haut jaune", "style": "photo réaliste", "placement": "bandeau bas" }
+  ],
+  "text_density": {
+    "word_count_estimate": 140,
+    "longest_text_block_words": 10,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "pH trop bas = feuilles tordues, bas jaune, racines stressées",
+    "pH trop haut = haut jaune, nervures vertes, blocage fer",
+    "Symptômes mélangés → penser trop bas ; haut jaune → penser trop haut",
+    "Mesurer puis corriger doucement"
+  ],
+  "keep": [
+    "la comparaison symétrique en deux colonnes rouge/bleu avec les mêmes catégories de symptômes",
+    "le repère unique en bas « où ça commence » pour trancher entre les deux cas"
+  ],
+  "avoid": [
+    "le titre en plusieurs couleurs dans une seule phrase, difficile à lire à distance",
+    "les flèches qui traversent les photos peuvent surcharger visuellement une version mobile"
+  ],
+  "issues": [],
+  "language": "fr"
+}

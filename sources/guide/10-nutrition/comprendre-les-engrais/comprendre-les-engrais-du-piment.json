@@ -1,0 +1,109 @@
+{
+  "source_file": "Mobile Comprendre les engrais du piment.png",
+  "format": "Mobile",
+  "title": "Comprendre les engrais",
+  "subtitle": "Des plantes en bonne santé, des piments plus productifs !",
+  "charter": "creme-pinceau",
+  "family": "nutrition",
+  "plan_page_guess": "Comprendre les engrais",
+  "summary": "Explique la règle lumière/eau/nutriments, les rôles de l'azote, du phosphore et du potassium, les besoins spécifiques du piment, comment lire une étiquette d'engrais (ratio NPK), les éléments secondaires (Ca, Mg, oligo-éléments) et le risque de sur-fertilisation.",
+  "sections": [
+    {
+      "heading": "La règle d'or",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "soleil", "keyword": "Lumière", "value": "Pour fabriquer la matière" },
+        { "icon": "goutte", "keyword": "Eau", "value": "Pour transporter" },
+        { "icon": "pousse", "keyword": "Nutriments", "value": "Pour bien grandir" }
+      ],
+      "notes": "bandeau vert en dessous : \"les 3 doivent être équilibrés !\""
+    },
+    {
+      "heading": "Les 3 nutriments principaux",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "N", "keyword": "Azote (N) — Croissance", "value": "Feuilles, tiges, chlorophylle" },
+        { "icon": "P", "keyword": "Phosphore (P) — Énergie", "value": "Racines, fleurs, production d'énergie" },
+        { "icon": "K", "keyword": "Potassium (K) — Régulation", "value": "Fruits, résistance, gestion de l'eau" }
+      ],
+      "notes": "trois blocs colorés (vert/orange/rouge) avec lettre, photo et liste de coches"
+    },
+    {
+      "heading": "Le piment a des besoins spécifiques",
+      "block_type": "important",
+      "items": [
+        { "icon": "pousse", "keyword": "Beaucoup de N et K", "value": "Moins de P" },
+        { "icon": "attention", "keyword": "Pas de ratio NPK universel", "value": "Les besoins varient selon la variété et le stade de culture" }
+      ],
+      "notes": "second point sur fond rose avec icône d'alerte"
+    },
+    {
+      "heading": "Lire une étiquette",
+      "block_type": "examples",
+      "items": [
+        { "icon": "sac", "keyword": "Exemple 3-1-2", "value": "3 = Azote (N), 1 = Phosphore (P), 2 = Potassium (K)" },
+        { "icon": "info", "keyword": "Sur les engrais européens", "value": "P et K sont indiqués en P2O5 et K2O (formes normalisées)" }
+      ],
+      "notes": "photo d'un sac d'engrais avec chiffres 3-1-2 en couleur"
+    },
+    {
+      "heading": "Il n'y a pas que NPK",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "Ca", "keyword": "Calcium", "value": "Parois des cellules" },
+        { "icon": "Mg", "keyword": "Magnésium", "value": "Chlorophylle" },
+        { "icon": "plus", "keyword": "Oligo-éléments", "value": "En petites quantités" }
+      ],
+      "notes": "trois lignes avec pastille colorée"
+    },
+    {
+      "heading": "Point important",
+      "block_type": "important",
+      "items": [
+        { "icon": "attention", "keyword": "Plus d'engrais n'est pas mieux !", "value": "Un excès peut brûler les racines et faire plus de dégâts" }
+      ],
+      "notes": "encart rouge avec photo de racines abîmées, légende \"trop d'engrais = racines abîmées\""
+    },
+    {
+      "heading": "À retenir",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Lumière + Eau + Nutriments", "value": "= plante en bonne santé" },
+        { "icon": "coche", "keyword": "N, P, K", "value": "3 rôles différents" },
+        { "icon": "coche", "keyword": "Le piment demande surtout N et K", "value": "Moins de P" },
+        { "icon": "coche", "keyword": "Pas de ratio universel", "value": "" },
+        { "icon": "coche", "keyword": "Plus d'engrais n'est pas mieux", "value": "" }
+      ],
+      "notes": "liste de coches en bas de fiche"
+    }
+  ],
+  "images": [
+    { "subject": "jeune pousse de piment sortant de terre", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "feuilles vertes de piment", "style": "photo réaliste", "placement": "bloc azote" },
+    { "subject": "système racinaire blanc dans la terre", "style": "photo réaliste", "placement": "bloc phosphore" },
+    { "subject": "grappe de piments rouges", "style": "photo réaliste", "placement": "bloc potassium" },
+    { "subject": "sac d'engrais générique avec plants de piment", "style": "illustration/photo", "placement": "section lire une étiquette" },
+    { "subject": "racines brunies et abîmées par excès d'engrais", "style": "photo réaliste", "placement": "section point important" }
+  ],
+  "text_density": {
+    "word_count_estimate": 280,
+    "longest_text_block_words": 16,
+    "verdict": "moyenne"
+  },
+  "key_messages": [
+    "Lumière + eau + nutriments doivent être équilibrés",
+    "N = croissance, P = énergie/racines, K = régulation/fruits",
+    "Le piment a besoin de plus de N et K, moins de P",
+    "Pas de ratio NPK universel, cela dépend de la variété et du stade",
+    "Plus d'engrais n'est pas mieux : risque de brûlure des racines"
+  ],
+  "keep": [
+    "le code couleur N/P/K répété dans toute la fiche, très lisible",
+    "l'exemple d'étiquette 3-1-2 décodé chiffre par chiffre"
+  ],
+  "avoid": [
+    "les deux blocs de texte explicatif de 2-3 lignes (ratio universel, note P2O5/K2O), à réduire à une ligne chacun"
+  ],
+  "issues": [],
+  "language": "fr"
+}

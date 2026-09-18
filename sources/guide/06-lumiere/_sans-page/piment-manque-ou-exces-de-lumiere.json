@@ -1,0 +1,88 @@
+{
+  "source_file": "A4 Piment _ manque ou excès de lumière.png",
+  "format": "A4",
+  "title": "Piment : manque de lumière / trop de lumière",
+  "subtitle": "Les 2 bloquent la croissance !",
+  "charter": "enfant-cadres",
+  "family": "lumiere",
+  "plan_page_guess": "",
+  "summary": "Fiche diagnostic à deux colonnes symétriques (manque de lumière vs trop de lumière), chacune avec un plant photographié, quatre symptômes en médaillon et trois actions numérotées propres à la colonne, suivie d'un signe clé en deux photos contrastées.",
+  "sections": [
+    {
+      "heading": "Piment : manque de lumière / trop de lumière",
+      "block_type": "hero",
+      "items": [
+        { "icon": "ampoule", "keyword": "Les 2 bloquent la croissance !", "value": "" }
+      ],
+      "notes": "titre vert et orange, deux piments illustrés de chaque côté du titre"
+    },
+    {
+      "heading": "Manque de lumière",
+      "block_type": "crossSection",
+      "items": [
+        { "icon": "tige", "keyword": "Tige longue", "value": "" },
+        { "icon": "feuille-pale", "keyword": "Feuilles pâles", "value": "" },
+        { "icon": "fleur", "keyword": "Peu de fruits", "value": "" },
+        { "icon": "tige-fine", "keyword": "Plante fine", "value": "" },
+        { "icon": "lampe-1", "keyword": "1. Rapprocher la lampe", "value": "" },
+        { "icon": "lampe-2", "keyword": "2. Plus d'heures", "value": "" },
+        { "icon": "lampe-3", "keyword": "3. Tourner le pot", "value": "" }
+      ],
+      "notes": "encadré vert, photo de plant filandreux avec quatre médaillons zoom reliés par des flèches vertes, bloc « Que faire ? » avec icône lampe et trois actions numérotées"
+    },
+    {
+      "heading": "Trop de lumière",
+      "block_type": "crossSection",
+      "items": [
+        { "icon": "feuille-blanchie", "keyword": "Haut trop pâle", "value": "" },
+        { "icon": "feuille-brulee", "keyword": "Bords brûlés", "value": "" },
+        { "icon": "feuille-repliee", "keyword": "Feuilles qui se replient", "value": "" },
+        { "icon": "feuille-blanchie2", "keyword": "Dessus touché", "value": "" },
+        { "icon": "lampe-1", "keyword": "1. Éloigner la lampe", "value": "" },
+        { "icon": "lampe-2", "keyword": "2. Baisser l'intensité", "value": "" },
+        { "icon": "lampe-3", "keyword": "3. Observer 2 jours", "value": "" }
+      ],
+      "notes": "encadré orange, photo de plant au feuillage blanchi en haut avec quatre médaillons zoom reliés par des flèches orange, bloc « Que faire ? » avec icône lampe/soleil et trois actions numérotées"
+    },
+    {
+      "heading": "Le signe clé",
+      "block_type": "important",
+      "items": [
+        { "icon": "tige-pale", "keyword": "Longue + pâle = manque", "value": "" },
+        { "icon": "feuille-blanche", "keyword": "Haut blanchi = trop", "value": "" }
+      ],
+      "notes": "deux photos en gros plan côte à côte, bandeau vert"
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "loupe", "keyword": "Regarde la forme ET la couleur.", "value": "" }
+      ],
+      "notes": "bandeau blanc en bas, feuillages décoratifs dans les coins"
+    }
+  ],
+  "images": [
+    { "subject": "plant de piment filandreux et pâle en pot noir", "style": "photo réaliste", "placement": "colonne manque de lumière" },
+    { "subject": "plant de piment au feuillage blanchi et aux bords brûlés", "style": "photo réaliste", "placement": "colonne trop de lumière" },
+    { "subject": "tige pâle et feuillage blanchi en gros plan", "style": "photo réaliste", "placement": "section signe clé" }
+  ],
+  "text_density": {
+    "word_count_estimate": 90,
+    "longest_text_block_words": 4,
+    "verdict": "très faible"
+  },
+  "key_messages": [
+    "Manque de lumière : tige longue et pâle, peu de fruits → rapprocher la lampe, allonger la durée, tourner le pot",
+    "Trop de lumière : haut blanchi, bords brûlés, feuilles repliées → éloigner la lampe, baisser l'intensité, observer 2 jours",
+    "Signe clé : longue + pâle = manque, haut blanchi = trop"
+  ],
+  "keep": [
+    "la structure miroir manque/trop en deux colonnes symétriques avec leurs propres actions numérotées"
+  ],
+  "avoid": [],
+  "issues": [
+    "le plan du guide a déjà deux pages distinctes ('Trop de lumière', 'Pas assez de lumière') marquées comme ayant une fiche visuelle ; cette image combine les deux symptômes en une seule fiche, à répartir entre les deux pages plutôt qu'à dupliquer telle quelle"
+  ],
+  "language": "fr"
+}

@@ -1,0 +1,78 @@
+{
+  "source_file": "A4 image-gen-8(10).png",
+  "format": "A4",
+  "title": "QUE FAIRE DE MA RÉCOLTE ?",
+  "subtitle": "Choisis la bonne utilisation.",
+  "charter": "enfant-cadres",
+  "family": "recolte-conservation",
+  "plan_page_guess": "",
+  "summary": "Diagramme radial ludique : autour d'un panier de récolte, huit façons d'utiliser ses piments (manger, sécher, congeler, pickles, sauce, huile, poudre, moulin), avec un podium des « champions » de la récolte.",
+  "sections": [
+    {
+      "heading": "Que faire de ma récolte ?",
+      "block_type": "hero",
+      "items": [
+        { "icon": "bulle", "keyword": "Accroche", "value": "Un piment peut se déguster de mille façons !" },
+        { "icon": "coeur", "keyword": "Tagline", "value": "Du jardin à l'assiette" }
+      ],
+      "notes": "titre en haut en grosses lettres jaunes/rouges, sous-titre « Choisis la bonne utilisation », bulles de dialogue de part et d'autre"
+    },
+    {
+      "heading": "Ma récolte !",
+      "block_type": "autre",
+      "items": [
+        { "icon": "bonbon", "keyword": "Manger", "value": "Très bon frais" },
+        { "icon": "soleil", "keyword": "Sécher", "value": "Beaucoup de piments" },
+        { "icon": "pot-epices", "keyword": "Moulin", "value": "Pour tous les jours" },
+        { "icon": "shaker", "keyword": "Poudre", "value": "Pour cuisiner" },
+        { "icon": "bouteille", "keyword": "Huile", "value": "Pour pizza" },
+        { "icon": "casserole", "keyword": "Sauce", "value": "Pour poulet / frites" },
+        { "icon": "bocal", "keyword": "Pickles", "value": "Chair épaisse" },
+        { "icon": "flocon", "keyword": "Congeler", "value": "Pas le temps" }
+      ],
+      "notes": "diagramme radial : panier « Ma récolte » au centre, huit pastilles colorées autour reliées par des flèches, chacune avec icône + mot-clé en majuscules + courte raison"
+    },
+    {
+      "heading": "Les champions de ma récolte !",
+      "block_type": "rankingTable",
+      "items": [
+        { "icon": "1", "keyword": "Le plus simple", "value": "Congeler" },
+        { "icon": "2", "keyword": "Le plus pratique", "value": "Moulin" },
+        { "icon": "3", "keyword": "Le plus gourmand", "value": "Sauce" },
+        { "icon": "4", "keyword": "Le meilleur pour découvrir un Aji", "value": "Frais" }
+      ],
+      "notes": "bandeau violet avec trophée, quatre médailles numérotées 1 à 4"
+    },
+    {
+      "heading": "Légende",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "", "keyword": "Accroche finale", "value": "Récolter • Transformer • Déguster • Se faire plaisir !" },
+        { "icon": "bulle", "keyword": "Bulle", "value": "Les piments rendent la vie plus savoureuse !" }
+      ],
+      "notes": "pied de page, quatre puces de couleur + bulle de dialogue avec smiley"
+    }
+  ],
+  "images": [
+    { "subject": "panier tressé rempli de piments rouges, verts, jaunes et orange", "style": "illustration cartoon colorée", "placement": "centre du diagramme radial" }
+  ],
+  "text_density": {
+    "word_count_estimate": 65,
+    "longest_text_block_words": 6,
+    "verdict": "très faible"
+  },
+  "key_messages": [
+    "Huit utilisations possibles de la récolte",
+    "Le choix dépend du temps disponible et de la texture du fruit",
+    "Congeler = le plus simple, moulin = le plus pratique, sauce = le plus gourmand"
+  ],
+  "keep": [
+    "le diagramme radial avec un mot-clé par utilisation et une courte raison",
+    "le podium des champions en fin de fiche"
+  ],
+  "avoid": [
+    "le mélange d'échelles différentes (utilisations de conservation et recettes de cuisine dans le même diagramme) pourrait être scindé en deux fiches plus ciblées"
+  ],
+  "issues": [],
+  "language": "fr"
+}

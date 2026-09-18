@@ -1,0 +1,101 @@
+{
+  "source_file": "A4 image-gen-1.png",
+  "format": "A4",
+  "title": "Aji Mango",
+  "subtitle": "Capsicum baccatum · Fiche variété",
+  "charter": "autre",
+  "family": "variete",
+  "plan_page_guess": "",
+  "summary": "Fiche variété Aji Mango : piment jaune-orangé au goût tropical de mangue, très bon goût et très productif, classé #1 au goût, plante volumineuse à tailler sous étagère.",
+  "sections": [
+    {
+      "heading": "Aji Mango",
+      "block_type": "hero",
+      "items": [
+        { "icon": "couronne", "keyword": "Classement goût : #1", "value": "" },
+        { "icon": "soleil", "keyword": "Une explosion de saveurs tropicales !", "value": "" }
+      ],
+      "notes": "photo réaliste de fruits jaune-orangé entiers et coupés à gauche, illustration du plant chargé de fruits à droite avec légende 'Plante vigoureuse et très productive'"
+    },
+    {
+      "heading": "Infos express",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "regle", "keyword": "Hauteur", "value": "70–100 cm" },
+        { "icon": "calendrier", "keyword": "Maturation", "value": "80–95 jours" },
+        { "icon": "flamme", "keyword": "Scoville", "value": "25 000–50 000 SHU" }
+      ],
+      "notes": "colonne de gauche, bloc crème"
+    },
+    {
+      "heading": "Saveurs",
+      "block_type": "definition",
+      "items": [
+        { "icon": "fourchette", "keyword": "Saveurs", "value": "Mangue mûre, fruits tropicaux, douceur fruitée, légère note d'agrumes" }
+      ],
+      "notes": "bloc jaune clair, paragraphe complet (2 lignes)"
+    },
+    {
+      "heading": "Forces",
+      "block_type": "definition",
+      "items": [
+        { "icon": "pouce", "keyword": "Forces", "value": "Goût exceptionnel, très productif, très agréable en cuisine et assez tolérant aux variations de température" }
+      ],
+      "notes": "bloc vert clair, paragraphe complet sur 3-4 lignes (pas de puces)"
+    },
+    {
+      "heading": "Faiblesses",
+      "block_type": "definition",
+      "items": [
+        { "icon": "pouce-bas", "keyword": "Faiblesses", "value": "Plante assez volumineuse ; sous étagère il faut tailler et palisser pour garder une bonne production" }
+      ],
+      "notes": "bloc rose clair, paragraphe complet sur 3-4 lignes (pas de puces)"
+    },
+    {
+      "heading": "Évaluations",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "piment", "keyword": "Goût", "value": "5/5" },
+        { "icon": "flamme", "keyword": "Force Scoville", "value": "3/5" },
+        { "icon": "horloge", "keyword": "Rapidité", "value": "4/5" },
+        { "icon": "pousse", "keyword": "Facilité de culture", "value": "5/5" },
+        { "icon": "piment", "keyword": "Productivité", "value": "5/5" },
+        { "icon": "pot", "keyword": "Culture sous étagère (30 cm)", "value": "3/5" },
+        { "icon": "montagne", "keyword": "Extérieur en Auvergne", "value": "4/5" }
+      ],
+      "notes": "colonne de droite, unité de notation en petits piments (au lieu de cœurs), fraction X/5 écrite à chaque ligne"
+    },
+    {
+      "heading": "Pied de page",
+      "block_type": "tagline",
+      "items": [
+        { "icon": "soleil", "keyword": "Le soleil des tropiques dans votre jardin !", "value": "" },
+        { "icon": "info", "keyword": "Évaluation personnelle synthétique", "value": "" }
+      ],
+      "notes": "mention finale en petit, précisant le caractère subjectif de la notation"
+    }
+  ],
+  "images": [
+    { "subject": "fruits Aji Mango jaune-orangé, entiers et un coupé montrant les graines", "style": "photo réaliste", "placement": "en-tête, à gauche" },
+    { "subject": "illustration du plant chargé de fruits jaunes en terre", "style": "illustration réaliste", "placement": "en-tête, à droite" }
+  ],
+  "text_density": {
+    "word_count_estimate": 130,
+    "longest_text_block_words": 16,
+    "verdict": "élevée"
+  },
+  "key_messages": [
+    "Meilleur goût du classement (#1), saveur de mangue tropicale",
+    "Très facile et très productif, mais plante volumineuse",
+    "Nécessite taille et palissage sous étagère pour rester productive"
+  ],
+  "keep": [
+    "la mention de la source ('Évaluation personnelle synthétique') qui pose une limite de fiabilité claire",
+    "l'unité de notation en petits piments cohérente avec le sujet"
+  ],
+  "avoid": [
+    "les blocs Forces / Faiblesses / Saveurs rédigés en paragraphes de 3-4 lignes au lieu de puces courtes : à transformer en 3-5 mots-clés par bloc pour respecter la charte une-colonne"
+  ],
+  "issues": [],
+  "language": "fr"
+}

@@ -1,0 +1,106 @@
+{
+  "source_file": "Mobile Infographie botanique du piment unerquicklich.png",
+  "format": "Mobile",
+  "title": "Piment XXXXX XXXXX",
+  "subtitle": "Le piment exemple",
+  "charter": "creme-pinceau",
+  "family": "variete",
+  "plan_page_guess": "",
+  "summary": "Gabarit vide d'une fiche variété (structure identité / évaluations sur 5 / infos rapides / points forts / faiblesses), tous les champs sont des placeholders « XXXXX » ou des libellés génériques (« Pays / Région », « Nom / lignée ») : ne décrit aucune variété réelle.",
+  "sections": [
+    {
+      "heading": "Piment XXXXX XXXXX",
+      "block_type": "hero",
+      "items": [],
+      "notes": "sous-titre « Capsicum xxxxx », accroche « le piment exemple », photo d'un piment rouge générique, notes manuscrites « sa forme signature ! » et « petite graine, grands horizons ! »"
+    },
+    {
+      "heading": "Identité",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "espece", "keyword": "Espèce", "value": "Capsicum xxxxx" },
+        { "icon": "globe", "keyword": "Origine", "value": "Pays / Région" },
+        { "icon": "pousse", "keyword": "Sélection", "value": "Nom / lignée" },
+        { "icon": "etoile", "keyword": "Particularité", "value": "Exemple de point fort" }
+      ],
+      "notes": "présenté en grille de quatre colonnes, valeurs toutes placeholders"
+    },
+    {
+      "heading": "Évaluations sur 5",
+      "block_type": "ratingRows",
+      "items": [
+        { "icon": "coeur", "keyword": "Goût", "value": "4/5" },
+        { "icon": "piment", "keyword": "Force Scoville", "value": "3/5" },
+        { "icon": "eclair", "keyword": "Rapidité", "value": "2/5" },
+        { "icon": "pousse", "keyword": "Facilité de culture", "value": "4/5" },
+        { "icon": "panier", "keyword": "Productivité", "value": "3/5" },
+        { "icon": "pot", "keyword": "Sous étagère 30 cm", "value": "4/5" },
+        { "icon": "soleil", "keyword": "Extérieur Auvergne", "value": "3/5" }
+      ],
+      "notes": "sept lignes de notes en pictos, valeurs numériques données malgré la fiche vide ; sous-titre « un piment aux multiples talents ! »"
+    },
+    {
+      "heading": "Infos rapides",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "regle", "keyword": "Hauteur", "value": "XX cm à X m" },
+        { "icon": "calendrier", "keyword": "Maturation", "value": "XX à XXX jours" },
+        { "icon": "ciseaux", "keyword": "Productif taillé ?", "value": "Oui / Moyen / Non" },
+        { "icon": "flamme", "keyword": "Scoville", "value": "XXXXX à XXXXXX SHU" },
+        { "icon": "graine", "keyword": "Reproduction", "value": "Autofertile / Allogame possible / Auto-incompatible : non" }
+      ],
+      "notes": "cinq colonnes avec picto au-dessus, toutes en placeholders XX/XXXXX"
+    },
+    {
+      "heading": "Points forts",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "coche", "keyword": "Très aromatique", "value": "" },
+        { "icon": "coche", "keyword": "Belle variété", "value": "" },
+        { "icon": "coche", "keyword": "Bon comportement en pot", "value": "" },
+        { "icon": "coche", "keyword": "Supporte bien la taille", "value": "" }
+      ],
+      "notes": "à gauche, avec photo d'une fleur de piment au centre et note manuscrite « une floraison pleine d'espoir ! »"
+    },
+    {
+      "heading": "Faiblesses",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "croix", "keyword": "Peut être lent", "value": "" },
+        { "icon": "croix", "keyword": "Aime la chaleur", "value": "" },
+        { "icon": "croix", "keyword": "Sensibilité variable au froid", "value": "" },
+        { "icon": "croix", "keyword": "Demande un peu de suivi", "value": "" }
+      ],
+      "notes": "à droite, note manuscrite « chaque variété a son histoire ! »"
+    },
+    {
+      "heading": "Plus qu'un piment, une aventure !",
+      "block_type": "tagline",
+      "items": [],
+      "notes": "signature manuscrite sur fond de paysage au coucher de soleil, ligne « cultiver · goûter · explorer »"
+    }
+  ],
+  "images": [
+    { "subject": "piment rouge générique sur la plante", "style": "photo réaliste", "placement": "héros en haut" },
+    { "subject": "fleur blanche de piment", "style": "photo réaliste", "placement": "entre points forts et faiblesses" },
+    { "subject": "paysage vallonné au coucher de soleil", "style": "photo réaliste", "placement": "pied de page" }
+  ],
+  "text_density": {
+    "word_count_estimate": 90,
+    "longest_text_block_words": 6,
+    "verdict": "faible"
+  },
+  "key_messages": [
+    "Gabarit générique de fiche variété, non rempli",
+    "Structure : identité, notes sur 5, infos rapides, points forts / faiblesses"
+  ],
+  "keep": [
+    "la structure générale (identité, notes, infos rapides, points forts/faiblesses) transposable à une vraie fiche variété"
+  ],
+  "avoid": [],
+  "issues": [
+    "fiche entièrement placeholder : titre « Piment XXXXX XXXXX », espèce « Capsicum xxxxx », origine « Pays / Région », hauteur « XX cm à X m », Scoville « XXXXX à XXXXXX SHU » — ne décrit aucune variété réelle, à ignorer comme contenu, seulement utile comme gabarit de mise en page",
+    "les notes sur 5 (« Goût 4/5 », etc.) sont chiffrées alors que le reste de la fiche est un gabarit vide : incohérence probable de génération"
+  ],
+  "language": "fr"
+}
