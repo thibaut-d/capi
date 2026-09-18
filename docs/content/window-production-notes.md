@@ -26,11 +26,14 @@ Règles de rédaction qui en découlent, pour toute page ou fiche qui s'appuie s
   scientifique ni une note absolue. Elle évoluera avec de nouvelles données.
 - Les réserves attachées à chaque dossier font partie du dossier : on les recopie avec lui.
 
-Sur les 97 URL de la recherche, **34 ont été relues** le 2026-09-19 (RHS, Spicemad, fils allemands,
-Chilivaari, Chilifoorumi, deux articles PubMed, Chilli King, un article indonésien) ; les 63 autres
-sont consignées avec le résumé du brief de recherche et le statut *non relue*. Trois relectures ont
-**corrigé** le brief (§ 6 : Rocoto Peru, Apache, Spicemad 2025) — raison de plus pour
-garder le statut de chaque source visible.
+Sur les 97 URL de la recherche, **83 ont été relues** le 2026-09-19 (deux passes) ; les 14 autres
+sont inaccessibles à l'agent (403, 404, domaines bloqués : Gartenforum, Overclockers, Guardian,
+Puutarha.net, Chefkoch, Reddit, Plants4Presents, GrowFruitAndVeg, Rooster Spur, bulletin RHS,
+Spicemad avril 2025) et consignées avec le résumé du brief et le statut *non relue*. La relecture a
+**confirmé** l'essentiel, **retrouvé** quatre sources que le brief citait sans URL précise (Apache
+fenêtre nord, Super Chinense Yellow, Paprika Oro, fenêtre est sans fruits d'hiver) et **corrigé**
+cinq points (§ 6 : Rocoto Peru, Apache Munich, Spicemad 2025, et une réserve d'éclairage sur le
+cellier de Tampere) — raison de plus pour garder le statut de chaque source visible.
 
 ## 1. Le scénario : `WINDOW_NATURAL_LIGHT_PRODUCTION`
 
@@ -99,8 +102,8 @@ auparavant, volume de pot, nombre de fruits, poids de récolte.
 
 | Grade | Nature | Exemple |
 | --- | --- | --- |
-| **A** | preuve directe forte : production réelle derrière fenêtre, lumière naturelle, événements reproductifs clairement documentés, idéalement répétée ou indépendante | *aucun dossier n'atteint A au sens strict aujourd'hui* ; Aji Mochero et Peruvian White Habanero s'en approchent (plusieurs saisons, et pour Mochero deux cultivateurs indépendants) |
-| **B** | preuve directe mais limitée : un cultivateur, une saison, chaîne F/N/G/M incomplète ou conditions inconnues | Sweet Banana à Helsinki, F → N → G en février-mars 2008 |
+| **A** | preuve directe forte : production réelle derrière fenêtre, lumière naturelle, événements reproductifs clairement documentés, idéalement répétée ou indépendante | *aucun dossier n'atteint A au sens strict aujourd'hui* ; Apache (quatre témoignages indépendants, dont un hiver complet), Aji Mochero (cinq saisons, deux cultivateurs) et Peruvian White Habanero (trois saisons) s'en approchent |
+| **B** | preuve directe mais limitée : un cultivateur, une saison, chaîne F/N/G/M incomplète ou conditions inconnues | Sweet Banana en Finlande, F → N → G en février-mars 2008 |
 | **C** | recommandation institutionnelle ou professionnelle explicite | RHS : Prairie Fire et Apache « best grown inside on a sunny windowsill » |
 | **D** | plausibilité horticole : compacte, précoce, productive, petits fruits, sans preuve de production derrière vitre | la plupart des candidats secondaires |
 | **E** | preuve indirecte expérimentale : tolérance à 25-50 % d'ombrage en conditions tropicales, physiologie de la nouaison | Ávila Silva 2019 (Biquinho, Habanero, ombrage) |
@@ -139,16 +142,23 @@ réserve. Identifiants d'observations : `obs-*` dans le JSON.
 - Recherche : culture sans éclairage documentée ; fenêtre nord à Munich ; floraison puis nouaison
   malgré lumière très faible ; autres observations de production et d'hivernage sur fenêtre.
 - Relu : RHS, fiche variété, AGM — « Best grown inside on a sunny windowsill or in a greenhouse »,
-  plein sud ou ouest (grade C). Hot-pain 16466, Clef : Apache, Cayenne Gold et Purple Tiger sur sa
-  fenêtre, « Auch im Winter blühen sie und bekommen Früchte » — F + N en hiver, un cultivateur,
-  orientation et LED non précisées (B). Chili-pepper 1639, HatchChileFestival (Munich) : Apache en
-  4 L, 27 cm, « peu exigeante », sur fenêtre ; Dropselmops : trop large pour sa fenêtre, morte à
-  la taille d'hivernage. Chili-pepper 1295 (Munich, Werner) : 71 baies, 95,5 g — **mais** le fil
-  est un **balcon vitré** avec nuits à ≈ 5 °C, pas une fenêtre de pièce : hors scénario.
-- **Non retrouvé** dans les pages relues : la « fenêtre nord à Munich » avec nouaison. Elle est
-  peut-être dans le fil Gartenforum 2013-2014 (accès refusé) : *à vérifier* avant de l'écrire.
-- Chaîne : F + N en hiver (Clef) ; M sur fenêtre : rapporté par le brief, non relu.
-- État : **B** (+ C RHS). Réserve : un cultivateur pour la preuve hivernale ; orientation inconnue.
+  plein sud ou ouest (grade C ; la page « grow your own » ajoute que la fenêtre est un second choix
+  derrière serre, tunnel et véranda). **Forum Charles Dowding (GB, 2013-2014)** : Apache hivernées
+  sur rebord, taillées aux deux tiers en septembre, « carried on fruiting and produced a fair crop
+  of small but strong fruit over winter, which even ripened! », récolte de novembre à mai, sans
+  lampe — la preuve hivernale la plus complète du corpus (B, un cultivateur, orientation non dite).
+  Hot-pain 16466, Clef : Apache, Cayenne Gold et Purple Tiger, « Auch im Winter blühen sie und
+  bekommen Früchte » (B). **Chili-pepper 1283 p. 3, HatchChileFestival (Munich, 2020) — la
+  « fenêtre nord » retrouvée** : trois Apache sur rebord nord avec lumière réfléchie par l'immeuble
+  d'en face, « überhaupt kein Kunstlicht mehr », **floraison** après quatre semaines ; la nouaison
+  annoncée par le brief n'est pas dans cette page. Hot-pain 20197, imacari : un ami la cultive
+  toute l'année sur fenêtre depuis octobre, production continue (seconde main). Chili-pepper 1639 :
+  Apache 4 L, 27 cm, « peu exigeante » ; Dropselmops : trop large pour sa fenêtre. Chili-pepper
+  1295 (Werner, 71 baies, 95,5 g) : **balcon vitré**, hors scénario.
+- Chaîne : F + N + G + M sur l'hiver (Dowding) ; F + N en hiver (Clef) ; F en fenêtre nord (Munich).
+- État : **B répété, quatre témoignages indépendants — candidat A** dès qu'une observation datée
+  précise une nouaison hivernale. Réserve : aucune orientation connue pour les cas positifs ; la
+  fenêtre nord munichoise n'a montré que des fleurs.
 
 **Siberian Indoor Pepper** = Sibirische Hauspaprika, SHP — *C. annuum*
 
@@ -156,13 +166,16 @@ réserve. Identifiants d'observations : `obs-*` dans le JSON.
   hivernales ; > 80 fruits verts en février sans éclairage.
 - Relu : Hot-pain 1940, enibas, 9 août 2009 — « Braucht keine zusätzliche Beleuchtung, nicht mal
   einen direkten Fensterplatz », floraison en hiver, plus de 80 fruits verts en février (B : F, N,
-  G en hiver ; M non documenté). Chili-pepper 127 (mph, expérimenté) : fiche descriptive « gut für
-  den Anbau auf der Fensterbank », 50-60 cm, pot ≥ 5 L, 2 mois de maturation (C). Hot-pain 37007,
-  imuvrini : en test, « Schärfe ist nicht der Brüller ».
+  G en hiver ; M non documenté). **Grillsportverein, Abramis** : « Die Pflanze ist für die
+  Fensterbankhaltung optimiert », 4-5 plantes par mètre de rebord en pots XL à basilic, récolte de
+  juillet à décembre, floraison continue jusqu'en novembre, cinq saisons — LED non mentionnée mais
+  non exclue (B répété). Chili-pepper 127 (mph) et 1839, ORF (Autriche) : recommandations « pour la
+  fenêtre, même en hiver » (C). Hot-pain 37007, imuvrini : en test, « Schärfe ist nicht der
+  Brüller » ; Südhanggriller : « pflegeleicht und ergiebig » mais goût peu distinctif.
 - Chaîne : F + N + G en hiver ; **M hivernal à vérifier séparément** — 80 fruits verts ≠ 80 fruits
   mûrs.
-- État : **B** (+ C). Réserve : la maturation hivernale n'est pas démontrée ; goût et piquant
-  modestes selon plusieurs avis.
+- État : **B répété** (+ C). Réserve : la maturation en plein hiver (janvier-février) n'est pas
+  démontrée — décembre l'est chez Abramis ; goût et piquant modestes selon plusieurs avis.
 
 **Sweet Banana** — *C. annuum*
 
@@ -171,24 +184,34 @@ réserve. Identifiants d'observations : `obs-*` dans le JSON.
   d'éclairage ; floraison en février ; **nouveau fruit de 4 cm en mars** ; l'automne précédent, deux
   fruits s'étaient **desséchés à 5 cm** quand la lumière a baissé ; un seul fruit de 13 cm avait mis
   ≈ 2 mois à mûrir. Le poster demande si le fruit de printemps mûrira : **M non suivi**.
+- Relu aussi : **Open Source Plant Breeding, Steph S (Terre-Neuve, zone 4, 2023)** — « Sweet
+  Banana was one of the highest yields on my indoor windowsill pepper grow with no supplemental
+  light » ; goût jugé décevant ; Jimmy Nardello et Petit Marseillais corrects dans les mêmes
+  conditions (saison et orientation non dites).
 - Chaîne : F → N → G (hiver-printemps, `winterEvidence: newFruitSet` pour février-mars) ; G négatif
-  en automne.
-- État : **B**. Réserve : un cultivateur, une saison, maturité non suivie ; le même témoignage
-  contient un échec de G.
+  en automne ; M (rendement) chez le second cultivateur.
+- État : **B, deux cultivateurs indépendants**. Réserve : la maturité du fruit d'hiver n'est pas
+  suivie ; le témoignage finlandais contient un échec de G ; goût décevant deux fois.
 
 **Rocoto Peru** — *C. pubescens*
 
 - Recherche : Tampere, grande fenêtre, aucun éclairage, dizaines de fruits mûrs en décembre,
   récolte poursuivie pendant la période la plus sombre.
-- Relu — **corrige le brief** : Chilivaari, décembre 2012 et février 2013. La plante (5 ans) est
-  dans un **cellier / local de stockage avec fenêtre** (« varasto »), ≈ 15 °C, et **la température
-  est descendue sous 10 °C pendant des semaines à Noël : la floraison s'est arrêtée**. Les premiers
-  fruits ont mûri fin juillet, récolte record en novembre, dizaines de fruits mûrs à Noël, **les
-  derniers mûrissent en février**. Vieux terreau, arrosage minimal.
-- Chaîne : G + M en hiver, sous jours extrêmement courts (`winterEvidence: fruitMaturation`) ; **N
-  en décembre : non** — les fruits étaient noués avant, et la floraison s'est arrêtée au froid.
-- État : **B** solide pour G → M. Réserve : local frais, pas une pièce à vivre ; l'espèce
-  (*pubescens*) mûrit lentement et au frais, ce qui est peut-être la vraie explication (§ 11).
+- Relu — **corrige le brief** : Chilivaari, juillet, novembre, décembre 2012 et février 2013. La
+  plante (4-5 ans, 6,5 L sans rempotage) est dans un **cellier à hautes fenêtres sud** (« varasto »),
+  ≈ 18 °C, 10 °C en période de gel ; **nouaison continue du 31 juillet à novembre**, ≈ 50 fruits
+  rouges mi-novembre sur les branches exposées (« Melkeinpä olemattomalla ravinnolla, vedellä ja
+  valolla tämä tekee satoa enemmän kuin tähän mennessä koskaan »), dizaines de fruits mûrs à Noël,
+  **floraison arrêtée par des semaines sous 10 °C à Noël**, derniers fruits mûrs en février. Vieux
+  terreau, sans engrais depuis août.
+- **Réserve forte sur l'éclairage** : le billet de novembre 2012 dit « sans éclairage d'appoint »,
+  mais le même cellier était équipé de **deux à trois tubes fluorescents** en décembre 2010 et avril
+  2011 (Rocoto Peru sous tubes en décembre 2010). Le statut 2012 est à confirmer sur la page avant
+  de citer ce cas comme « lumière naturelle seule ».
+- Chaîne : N jusqu'en novembre à ≈ 18 °C (`winterEvidence: newFruitSet`, début de période sombre),
+  puis G + M seuls sous jours extrêmement courts ; **N en décembre-janvier : non**.
+- État : **B** pour G → M. Réserve : cellier frais, pas une pièce à vivre ; éclairage à confirmer ;
+  l'espèce (*pubescens*) mûrit lentement et au frais, ce qui est peut-être la vraie explication (§ 11).
 
 ### 6.B Production fenêtre éprouvée (Spicemad, pays de Galles du Nord, et Allemagne)
 
@@ -202,35 +225,44 @@ than indoors ». On ne retient ici que les plantes explicitement sur fenêtre. A
 **Aji Mochero** — *C. chinense* (aussi appelé Limón chinense ; **homonymie** avec Aji Limón
 baccatum)
 
-- Relu : 2020 — plants sur fenêtre d'étage et sur rebord de cuisine, 5 L ; en septembre « a
-  good-sized bag of ripe chillies ». 2021 — « like a small pod factory », fruits mûrs congelés
-  (lieu non répété). **2023 — fenêtre de cuisine, pot de 4 L, « the kitchen doesn't get the sun
-  until later in the afternoon »**, production quand même. 2025 — en serre (7 L, « lots of pods »).
+- Relu : **2019 — rebord de cuisine « 3 PM–sunset sun », « has set a lot of fruit and is growing
+  really well on a kitchen windowsill »**, arrosage rare. 2020 — rebord de palier et fenêtre de
+  cuisine, 5 L ; premiers fruits mûrs début août (« the one on the right gets less sun and is ahead
+  of its counterpart ») ; en septembre « a good-sized bag of ripe chillies ». 2021 — « like a small
+  pod factory », fruits mûrs congelés (lieu non répété). **2023 — fenêtre de cuisine, pot de 4 L,
+  « the kitchen doesn't get the sun until later in the afternoon »**, production quand même. 2025 —
+  en serre (7 L, « lots of pods »).
   Indépendamment, en Allemagne, mph (hot-pain 24276, 2015) : Limón chinense sur fenêtre **sud**,
   14-18 L, troisième année, fruits avec la lumière du jour seule « même en hiver » ; et
   chili-pepper 1066 : noue bien en 5-6 L, fenêtre lumineuse (pas nord), s'acclimate à la baisse de
   lumière hivernale si elle a grandi sur place.
-- Chaîne : F + N + G + M sur fenêtre, plusieurs saisons, **deux cultivateurs indépendants** (GB, DE).
-  Hiver : `flowering` / `newFruitSet` selon mph (déclaration générale, pas d'observation datée).
+- Chaîne : F + N + G + M sur fenêtre, cinq saisons (2019-2023), **deux cultivateurs indépendants**
+  (GB, DE). Hiver : `newFruitSet` selon mph (déclaration générale, pas d'observation datée).
 - État : **B répété, candidat A**. Réserve : le témoignage allemand est une synthèse de mph, pas un
   journal daté ; en 2025 Spicemad la cultive en serre.
 
 **Malawi Bird's Eye** — *C. annuum*
 
-- Relu : 2021 — rebord de fenêtre de chambre, ≈ **5 h de soleil par jour**, 3 L, petites plantes.
+- Relu : **2019 — deux plants sur rebord de cuisine, « loaded with pods », premiers fruits mûrs avant
+  le 25 juillet**, refleurit en août. 2021 — rebord de fenêtre de chambre, ≈ **5 h de soleil par
+  jour**, 3 L, petites plantes.
   2022 — fenêtre de cuisine, « fantastic little producer », **deuxième vague**, fruits mûrs séchés.
   2024 — plante **hivernée**, mais dans le porche (hors scénario). **2025 — fenêtre de cuisine,
   5 L, plusieurs fruits mûrs le 8 juillet**, « several flushes of fruit per season ».
-- Chaîne : F + N + G + M sur fenêtre, ≥ 3 saisons, petits pots, plusieurs vagues.
-- État : **B répété** (un cultivateur). Réserve : la plante hivernée de 2024 était dans le porche.
+- Chaîne : F + N + G + M sur fenêtre, 4 saisons (2019, 2021, 2022, 2025), petits pots, plusieurs
+  vagues, premiers mûrs dès juillet.
+- État : **B répété** (un cultivateur). Réserve : la plante hivernée de 2024 (3 L, défeuillée puis
+  repartie en février) a fini l'été dans le porche.
 
 **Mako Akokosrade** — *C. chinense*
 
-- Relu : 2020 — fenêtre d'étage, 5 L, démontée en septembre avec ≈ 20 fruits restants (pucerons).
+- Relu : **2019 — fenêtre de chambre, 7 L, « the flowers are producing a lot of pollen », fruits mûrs
+  goûtés mi-août, « a definite keeper »**. 2020 — fenêtre d'étage, 5 L, premiers mûrs début août,
+  démontée en septembre avec ≈ 20 fruits restants (pucerons).
   **2022 — fenêtre de chambre, 7 L, « done very well as usual »**, fruits mûrs congelés. 2024 —
   porche, 7 L. 2025 — serre ; « if I grow this variety again next year then I will do so in the
   greenhouse » (plante devenue plus haute que d'habitude).
-- Chaîne : F + N + G + M sur fenêtre (2020, 2022). Répétition longitudinale **≠** cultivateurs
+- Chaîne : F + N + G + M sur fenêtre (2019, 2020, 2022). Répétition longitudinale **≠** cultivateurs
   indépendants.
 - État : **B répété** (un cultivateur). Réserve : migration vers porche puis serre en 2024-2025.
 
@@ -261,7 +293,8 @@ baccatum)
 **Purple Tiger / Trifetti** — *C. annuum*
 
 - Relu : Hot-pain 16466, Clef — floraison et fruits « même en hiver » sur sa fenêtre (avec Apache
-  et Cayenne Gold). South Devon Chilli Farm : page produit (non relue, D/C).
+  et Cayenne Gold). South Devon Chilli Farm : « A small (30cm), spreading plant… A stunning plant for
+  a windowsill or patio », ≈ 100 j après rempotage (C).
 - État : **B** ; la meilleure preuve hivernale repose sur **un** cultivateur.
 
 ### 6.D Saison longue / reprise précoce
@@ -290,37 +323,49 @@ Conservés comme candidats, recommandations, observations partielles ou contre-e
 
 | Cultivar | Espèce | Ce qu'on a | Grade |
 | --- | --- | --- | --- |
-| Demon Red | annuum | ✔ Spicemad 2021 : 3 L et 5 L, fructifie (lieu non précisé) ; ✔ Chilli King : « one of our most reliably recommended varieties… indoors without specialist equipment », fenêtre sud à partir d'avril, **fenêtre nord « unlikely to provide enough light for reliable fruiting »**, 50-100 fruits par saison ; South Devon, Rocket Gardens : pages produit | C / B faible |
+| Demon Red | annuum | ✔ Spicemad 2021 : 3 L et 5 L, fructifie (lieu non précisé) ; ✔ Chilli King : « one of our most reliably recommended varieties… indoors without specialist equipment », fenêtre sud à partir d'avril, **fenêtre nord « unlikely to provide enough light for reliable fruiting »**, 50-100 fruits par saison ; ✔ South Devon : 35 cm, « bred specifically for container growing » ; ✔ Pelham : AGM mais « 6+ hours direct sun » ; ✔ **Rocket Gardens : « a good harvest of chillies throughout the autumn and winter months » — allégation de vendeur, exemple type de ce qu'on ne convertit pas en preuve** | C / B faible |
 | Orange Habanero | chinense | ✔ Spicemad 2021 : 5 L fenêtre de chambre, ≈ 30 fruits, premiers mûrs, nouveaux boutons ; 2024 : fenêtre 5 L, « bit of a runt », fruits corrects ; 2025 : fenêtre de chambre 5 L, fruits verts et mûrs cueillis, en re-nouaison, puis déplacé en serre | B |
 | Papa Joe's Scotch Bonnet | chinense | ✔ Spicemad 2022 : fenêtre de chambre 7 L, deux récoltes mûres ; 2024 : fenêtre 5 L « respectable fruit for size/location » ; 2025 : fenêtre, « lots ripe ones in the freezer » | B répété |
-| Aribibi Gusano | chinense | ✔ Spicemad 2020 : fenêtre d'étage 5 L, « very prolific » (lieu de fin de saison non répété) | B |
+| Aribibi Gusano | chinense | ✔ Spicemad 2020 : fenêtre de chambre 5 L, plusieurs fruits mûrs mi-août, « very prolific » en septembre | B |
 | Aji Largo | pubescens | ✔ Spicemad 2020 : 7 L fenêtre de chambre, fleurit très tôt, noue en petit pot ; 2021 : plante d'intérieur re-noue après récolte verte ; 2023 : 5 L intérieur, re-noue ; ailleurs dehors et en serre | B |
 | Dorset Naga | chinense | ✔ Spicemad 2021 : 5 L fenêtre de chambre, ≈ 35 fruits, « has really surprised me » ; 2022 en serre | B |
 | Fatalii | chinense | ✔ Spicemad 2024 : fenêtre 5 L, ≈ 25 fruits, 4 mûrs mi-août, « first successful window cultivation; previously required greenhouse » ; 2025 serre | B (une saison) |
-| Jalapeño M | annuum | ✔ Spicemad 2022 : rebord de fenêtre, premiers fruits mûrs | B |
+| Jalapeño M | annuum | ✔ Spicemad 2019 : deux plants sur rebord de palier 5 L, « mini pod factories » ; 2022 : rebord, premiers fruits mûrs | B répété |
 | Tabasco | frutescens | ✔ Spicemad 2022 : fenêtre de chambre 5 L, petite plante, fructifie | B |
 | Ring of Fire | annuum | ✔ Spicemad 2022 : rebord de salon 5 L, « producing very well all season » ; 2025 : deux plantes sur rebord de palier 5 L, fruits mûrs séchés | B répété (non listé dans le brief, ajouté) |
+| Chocolate Habanero | chinense | ✔ Spicemad 2019 : fenêtre de chambre 5 L, noue en juillet, brûlure de soleil derrière la vitre puis reprise ; 2024 : fenêtre 5 L, quelques fruits récoltés ; sinon porche et serre (ajouté hors brief) | B |
+| Super Chilli | annuum | ✔ MoneySavingExpert 2008 : « gives me four pounds of chilli peppers a year, and I've had it for 3 years now », « inside on a window sill » — aucune condition | B |
 | Rocoto San Isidro | pubescens | ✔ Spicemad 2024-2025 : dehors puis serre, jamais sur fenêtre dans les pages relues | D |
-| C. annuum var. minimum | annuum | ✔ Chili-pepper 1639, HatchChileFestival (Munich) : 4 L, 24,5 cm, « unzählige sehr kleine Früchte », production continue sur fenêtre ; fils hot-pain 28180 et chili-pepper 4954 non relus | B |
+| C. annuum var. minimum | annuum | ✔ Chili-pepper 1639, HatchChileFestival (Munich) : 4 L, 24,5 cm, « unzählige sehr kleine Früchte », production continue sur fenêtre ; ✔ hot-pain 28180, Jolokiachello : 1 L de terre, « trägt jedes Jahr unzählige Beeren… überall wo etwas Licht ist », plusieurs années ; ✔ mais chili-pepper 4954, Solaris : sa lignée des Pouilles fleurit d'avril à août seulement et meurt sous 12 °C ; ✔ chili-pepper 1283 : en fenêtre nord munichoise, seulement des boutons minuscules — **dépend fortement de la lignée** | B |
 | Jasmina White | annuum | ✔ Chili-pepper 1639, Lauser : rendement exceptionnel en intérieur, photos mai 2020, goût décevant | B |
 | Black Pearl | annuum | ✔ Chili-pepper 1639, Chris12345 : 20 fruits et fleurs en cours, mai 2021, sur fenêtre ; chili-pepper 1066 : réussit en petit pot, goût quelconque | B |
 | Pequin de Ischia, Hontaka, Thai / Thai Dragon, Cayenne | annuum | ✔ recommandés par mph (chili-pepper 76, 1639) comme « klein und relativ problemlos… auf der Fensterbank » ; Thai Dragon aussi par Lucero96 (37007) | C |
-| Super Chilli, Cherry Bomb, NuMex Twilight, Rooster Spur, Stumpy, Basket of Fire, Heat n' Neat, Aji Cristal, Inca Red Drop, Early Jalapeño, Santa Fe, Black Hungarian, Bolivian Rainbow, Ecuador Purple, Champion, Cajamarca, Chinese Pot Chilli, Rocoto M2, Scotch Bonnet Brown, X-Strain, Petit Marseillais, Jimmy Nardello | divers | brief : candidats, recommandations de pépiniéristes (Sea Spring, Plants4Presents), observations partielles ; Heat n' Neat et Inca Red Drop apparaissent chez Spicemad 2020-2021 (fenêtre d'étage 5 L pour Heat n' Neat) — non relus en détail | D (C pour les recommandations de producteurs) |
+| Inca Red Drop | baccatum | ✔ Chilifoorumi 4107, Chilivaari (Tampere, 2008) : rempoté sur fenêtre sud, « aloitti melkein heti kukinnan », fruits rapides ; des pots de 1 L produisent presque autant que de plus grands | B |
+| Rocoto M2 | pubescens | ✔ Chilivaari août 2009 : « koko ajan eteläisellä ikkunalaudalla » (sur le rebord sud depuis le début) — le contraste avec un « Rocoto M1 qui fleurit sans nouer » n'a pas été retrouvé | B |
+| Early Jalapeño | annuum | ✔ Chilifoorumi 7929 (Finlande, 2010) : fenêtre sud ≈ 4 h de soleil, semis de juillet : 3 fruits sur une plante, chute de fleurs sur les autres malgré pollinisation — marginal | B (négatif) |
+| Jimmy Nardello, Petit Marseillais | annuum | ✔ OSPB, Steph S (Terre-Neuve) : « decent performance in low light/cool conditions », « early and productive » sur fenêtre sans lumière | B |
+| NuMex Twilight, Stumpy | annuum | ✔ Sea Spring Seeds : « ideal… on a sunny windowsill », pots 1-5 L ; Stumpy 12-17 cm, pots 1-3 L | C |
+| Cherry Bomb | annuum | ✔ Chilifoorumi 153 (Oulu) : avis négatif (fruits minuscules, sans piquant), lumière artificielle probable | hors scénario |
+| Rooster Spur, Basket of Fire | annuum | pages produit inaccessibles (404, 403) | D |
+| Heat n' Neat, Aji Cristal, Santa Fe, Black Hungarian, Bolivian Rainbow, Ecuador Purple, Champion, Cajamarca, Chinese Pot Chilli, Scotch Bonnet Brown, X-Strain | divers | brief et recommandations (Mayachili, hot-pain 7960 : Black Hungarian, Bolivian Rainbow, Ecuador Purple pour balcon et fenêtre) ; Heat n' Neat sur fenêtre d'étage 5 L chez Spicemad 2020, résultat non décrit ; Chinese Pot Chilli sur fenêtre d'entrée nord chez Chilivaari 2010 (sans détail) | D |
 
 ## 8. Cas conservé hors shortlist : Super Chinense Yellow
 
-Observation (brief, non relue) : fenêtre **est**, hiver, température ambiante, pas d'éclairage,
-fruits mûrs. **Mais** le cultivateur maintient cette plante par **bouturage depuis de nombreuses
-années** : la preuve concerne un génotype / clone précis, sélectionné de fait pour ce comportement.
-On ne généralise pas à des graines vendues sous un nom voisin. Statut : **case study /
-genotype-specific evidence** (`caseStudies` dans le JSON).
+Observation **retrouvée et relue** (chili-pepper 1881 et 4002, Hero) : « Am Ost-Küchenfenster, bei
+Zimmertemp, ohne Kunstlicht » — fenêtre de cuisine **est**, température ambiante, pas d'éclairage :
+la plante hivernée « macht sogar einige Früchte, die jetzt reif sind » en plein hiver, et des
+boutures enracinées dans l'eau puis empotées en janvier fructifient en quelques semaines
+(`winterEvidence: fullCycle`). **Mais** « Super Chinense » est un **hybride accidentel personnel,
+maintenu par bouturage depuis 2008** : la preuve concerne un clone précis, sélectionné de fait pour
+ce comportement. On ne généralise pas à des graines vendues sous un nom voisin. Statut : **case
+study / genotype-specific evidence** (`caseStudies` dans le JSON).
 
 ## 9. Contre-exemples et résultats négatifs
 
 Une base qui ne contient que des réussites est fausse. À conserver, et à relier aux pages
 « Pas assez de lumière » et « Chute des fleurs » :
 
-- ✔ **Sweet Banana, Helsinki, automne** : deux fruits noués desséchés à 5 cm quand la lumière a
+- ✔ **Sweet Banana, Finlande, automne** : deux fruits noués desséchés à 5 cm quand la lumière a
   baissé (Chilifoorumi 4405) — G peut échouer même quand N a réussi.
 - ✔ **Rocoto Peru, Tampere** : floraison stoppée par des semaines sous 10 °C (Chilivaari 2013/02)
   — la température, pas la lumière, a arrêté F.
@@ -335,11 +380,22 @@ Une base qui ne contient que des réussites est fausse. À conserver, et à reli
   **NuMex Suave, Aji Pineapple** : trop grands pour une fenêtre (chili-pepper 1066).
 - ✔ **Air sec et acariens** : chute de fleurs et tétranyques récurrents derrière vitre
   (chili-pepper 76, 1066).
-- Brief, non relus : fenêtres est où la lumière hivernale ne permet pas de fructifier ; **Paprika
-  Oro** nettement retardé sans éclairage complémentaire ; certains **Habanero** avec forte chute de
-  fleurs ; **Kashmiri Mirch** chute de fleurs dans une fenêtre assez ombragée ; **Panamanian**
-  chinense difficile en fenêtre est ; **Rocoto M1** fleurit sans nouer alors qu'un autre génotype
-  noue ; grands fruits épais souvent moins adaptés à un faible budget photonique.
+- ✔ **Fenêtre est seule, hiver** (hot-pain 13088, Patrick.vie, Autriche) : « wars mit Früchten im
+  Wintern nix, dafür hat das Licht nicht gereicht » ; production abondante au printemps suivant.
+- ✔ **Paprika Oro sans lampe** (hot-pain 43819) : semis de janvier sur fenêtre, au 30 avril première
+  ramification à 41 cm contre 13-18 cm sous lampe, aucune fleur ouverte quand la plante éclairée
+  porte déjà des fruits — retard net, pas impossibilité.
+- ✔ **Aji Guaguao** (Spicemad 2019) : ≈ 15 fruits sur rebord de cuisine, « unsuitable for indoors ».
+- ✔ **Lotha Bih** (Chilivaari, avril 2011) : un mois de fleurs sans nouer sur rebord.
+- ✔ **Early Jalapeño à ≈ 4 h de soleil** (Chilifoorumi 7929) : chute de fleurs malgré pollinisation,
+  trois fruits sur une plante.
+- ✔ **Golden Limón sur fenêtre sud** (mph) : chute de fleurs par la **chaleur** estivale derrière la
+  vitre — le sud n'est pas toujours mieux.
+- ✔ **var. minimum en fenêtre nord** (chili-pepper 1283) : boutons minuscules quand Apache fleurit.
+- Brief, non retrouvés : certains **Habanero** avec forte chute de fleurs ; **Kashmiri Mirch** chute
+  de fleurs dans une fenêtre assez ombragée ; **Panamanian** chinense difficile en fenêtre est ;
+  **Rocoto M1** fleurit sans nouer alors qu'un autre génotype noue ; grands fruits épais souvent
+  moins adaptés à un faible budget photonique.
 
 ## 10. Variables confondantes
 
@@ -389,11 +445,13 @@ Conservées comme hypothèses, chacune avec ce qui la soutient et ce qui manque 
 
 ## 13. Ce qu'il manque
 
-- Relire les 63 sources non ouvertes, en priorité : Gartenforum 2013-2014 (fenêtre, sans lumière
-  artificielle — probablement la source de l'« Apache fenêtre nord »), Overclockers p. 19 (Aji Limón
-  Birmingham), les huit archives Chilivaari restantes, Puutarha.net (deux pages), les fils SHP sur
-  Grillsportverein et ORF, Alys Fowler (Guardian 2012 et 2015), Sea Spring (NuMex Twilight, Stumpy,
-  Rooster Spur).
+- Relire à la main les 14 sources inaccessibles à l'agent, en priorité : Gartenforum 2013-2014
+  (fenêtre sans lumière artificielle, 2013-2014), Overclockers p. 19 (Aji Limón Birmingham),
+  Puutarha.net (deux pages), Alys Fowler (Guardian 2012 et 2015), Chefkoch (SHP pérenne), Reddit.
+- Confirmer sur les pages Chilivaari le statut lumineux du cellier en hiver 2012 (tubes ou non), et
+  chercher dans les pages suivantes de chili-pepper 1283 si les Apache de la fenêtre nord ont noué.
+- Retrouver les sources des contre-exemples encore orphelins : Habanero (chute de fleurs), Kashmiri
+  Mirch, Panamanian, Rocoto M1.
 - Une seule mesure de DLI derrière une fenêtre domestique avec production observée : aucune dans le
   corpus. À produire nous-mêmes (téléphone + [mesurer le PPFD](../../sources/guide/06-lumiere/mesurer-le-ppfd-avec-son-telephone/readme.md)).
 - Des observations **françaises** : Inferno Peppers (page intérieur, non relue) est la seule.

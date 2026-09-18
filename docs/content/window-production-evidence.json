@@ -1,6 +1,8 @@
 {
   "mode": "WINDOW_NATURAL_LIGHT_PRODUCTION",
-  "title": { "fr": "Baie vitrée / fenêtre – production sans LED" },
+  "title": {
+    "fr": "Baie vitrée / fenêtre – production sans LED"
+  },
   "version": 1,
   "updated": "2026-09-19",
   "status": "exploratory",
@@ -14,652 +16,4267 @@
     "verified = la page a été relue le 2026-09-19 ; sinon les champs viennent du brief de recherche et restent à vérifier."
   ],
   "enums": {
-    "event": ["F", "N", "G", "M"],
-    "winterEvidence": ["none", "flowering", "newFruitSet", "fruitGrowth", "fruitMaturation", "fullCycle"],
-    "grade": ["A", "B", "C", "D", "E"],
-    "led": ["no", "yes", "unknown"],
-    "plantOrigin": ["sownThisYear", "overwintered", "cutting", "unknown"],
-    "glazing": ["window", "porch", "glazedBalcony", "storeroomWindow", "greenhouse", "unknown"],
-    "orientation": ["N", "NE", "E", "SE", "S", "SW", "W", "NW", "unknown"],
-    "sourceType": ["growLog", "forum", "institution", "nursery", "paper", "press", "blog", "guide"]
+    "event": [
+      "F",
+      "N",
+      "G",
+      "M"
+    ],
+    "winterEvidence": [
+      "none",
+      "flowering",
+      "newFruitSet",
+      "fruitGrowth",
+      "fruitMaturation",
+      "fullCycle"
+    ],
+    "grade": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "led": [
+      "no",
+      "yes",
+      "unknown"
+    ],
+    "plantOrigin": [
+      "sownThisYear",
+      "overwintered",
+      "cutting",
+      "unknown"
+    ],
+    "glazing": [
+      "window",
+      "porch",
+      "glazedBalcony",
+      "storeroomWindow",
+      "greenhouse",
+      "unknown"
+    ],
+    "orientation": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW",
+      "unknown"
+    ],
+    "sourceType": [
+      "growLog",
+      "forum",
+      "institution",
+      "nursery",
+      "paper",
+      "press",
+      "blog",
+      "guide"
+    ]
   },
   "sources": [
-    { "id": "rhs-prairie-fire", "url": "https://www.rhs.org.uk/plants/346584/capsicum-annuum-prairie-fire/details", "type": "institution", "grower": "RHS", "country": "GB", "year": null, "read": true },
-    { "id": "rhs-apache", "url": "https://www.rhs.org.uk/plants/236719/capsicum-annuum-apache/details", "type": "institution", "grower": "RHS", "country": "GB", "year": null, "read": true },
-    { "id": "rhs-chilli-gyo", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "type": "institution", "grower": "RHS", "country": "GB", "year": null, "read": false },
-    { "id": "rhs-chilli-bulletin", "url": "https://www.rhs.org.uk/plants/pdfs/plant-trials-and-awards/plant-bulletins/chilli-peppers.pdf", "type": "institution", "grower": "RHS", "country": "GB", "year": null, "read": false },
-    { "id": "spicemad-guide", "url": "https://www.spicemad.com/p/how-to-grow-chilli-plants.html", "type": "guide", "grower": "Spicemad", "country": "GB", "region": "North Wales", "year": null, "read": true },
-    { "id": "spicemad-2020-05", "url": "https://www.spicemad.com/2020/05/", "type": "growLog", "grower": "Spicemad", "country": "GB", "region": "North Wales", "year": 2020, "read": true },
-    { "id": "spicemad-2020-09-24", "url": "https://www.spicemad.com/2020/09/chilli-plant-update-24th-september-2020.html", "type": "growLog", "grower": "Spicemad", "country": "GB", "region": "North Wales", "year": 2020, "read": true },
-    { "id": "spicemad-2021-08-04", "url": "https://www.spicemad.com/2021/08/chilli-plant-update-4th-august-2021.html", "type": "growLog", "grower": "Spicemad", "country": "GB", "region": "North Wales", "year": 2021, "read": true },
-    { "id": "spicemad-2022-09-05", "url": "https://www.spicemad.com/2022/09/chilli-plant-update-5th-september-2022.html", "type": "growLog", "grower": "Spicemad", "country": "GB", "region": "North Wales", "year": 2022, "read": true },
-    { "id": "spicemad-2022-10-18", "url": "https://www.spicemad.com/2022/10/chilli-plant-update-18th-october-2022.html", "type": "growLog", "grower": "Spicemad", "country": "GB", "region": "North Wales", "year": 2022, "read": true },
-    { "id": "spicemad-2023-09", "url": "https://www.spicemad.com/2023/09/", "type": "growLog", "grower": "Spicemad", "country": "GB", "region": "North Wales", "year": 2023, "read": true },
-    { "id": "spicemad-2024-08-18", "url": "https://www.spicemad.com/2024/08/chilli-plant-update-18th-august-2024.html", "type": "growLog", "grower": "Spicemad", "country": "GB", "region": "North Wales", "year": 2024, "read": true },
-    { "id": "spicemad-2025-07", "url": "https://www.spicemad.com/2025/07/", "type": "growLog", "grower": "Spicemad", "country": "GB", "region": "North Wales", "year": 2025, "read": true },
-    { "id": "spicemad-2025-08-23", "url": "https://www.spicemad.com/2025/08/chilli-plant-update-23rd-august-2025.html", "type": "growLog", "grower": "Spicemad", "country": "GB", "region": "North Wales", "year": 2025, "read": true },
-    { "id": "hotpain-16466", "url": "https://chiliforum.hot-pain.de/threads/welche-sorte-ist-besonders-gut-fuer-die-fensterbank.16466/", "type": "forum", "grower": "Clef, BioJolokia, mph, Germon", "country": "DE", "year": null, "read": true },
-    { "id": "chilipepper-1639", "url": "https://chili-pepper.de/threads/chilisorten-fuer-die-fensterbank-indoor.1639/", "type": "forum", "grower": "mph, HatchChileFestival, Lauser, Chris12345, Dropselmops", "country": "DE", "year": 2020, "read": true },
-    { "id": "hotpain-37007", "url": "https://chiliforum.hot-pain.de/threads/chili-auf-fensterbank-empfehlungen-und-inspirationen-gesucht.37007/", "type": "forum", "grower": "Lucero96, Keahn, imuvrini, sebastianblei", "country": "DE", "year": null, "read": true },
-    { "id": "chilipepper-1295", "url": "https://chili-pepper.de/threads/hatch-in-muenchen-2019-2020-weihnachtsernte.1295/", "type": "forum", "grower": "Werner (HatchChileFestival)", "country": "DE", "city": "München", "year": 2019, "read": true },
-    { "id": "chilipepper-1295-p11", "url": "https://chili-pepper.de/threads/hatch-in-muenchen-2019-2020-weihnachtsernte.1295/page-11", "type": "forum", "grower": "Werner, Andi_Reas, Dropselmops, M+Y", "country": "DE", "city": "München", "year": 2020, "read": true },
-    { "id": "chilipepper-1295-p13", "url": "https://chili-pepper.de/threads/hatch-in-muenchen-2019-2020-weihnachtsernte.1295/page-13", "type": "forum", "grower": "Werner", "country": "DE", "city": "München", "year": 2020, "read": true },
-    { "id": "chilipepper-1295-p14", "url": "https://chili-pepper.de/threads/hatch-in-muenchen-2019-2020-weihnachtsernte.1295/page-14", "type": "forum", "grower": "Werner", "country": "DE", "city": "München", "year": 2020, "read": true },
-    { "id": "chilipepper-127", "url": "https://chili-pepper.de/threads/sibirische-hauspaprika.127/", "type": "forum", "grower": "mph", "country": "DE", "year": null, "read": true },
-    { "id": "hotpain-1940", "url": "https://chiliforum.hot-pain.de/threads/sibirischer-hauspaprika-capsicum-annuum.1940/", "type": "forum", "grower": "enibas", "country": "DE", "year": 2009, "read": true },
-    { "id": "chilipepper-76", "url": "https://chili-pepper.de/threads/ganzjahresanbau-indoor.76/", "type": "forum", "grower": "mph", "country": "DE", "year": null, "read": true },
-    { "id": "hotpain-24276-p10", "url": "https://www.chiliforum.hot-pain.de/threads/neulingshilfe-tageslichtanbau-2015.24276/page-10", "type": "forum", "grower": "mph", "country": "DE", "year": 2015, "read": true },
-    { "id": "chilipepper-1066", "url": "https://chili-pepper.de/threads/aromatische-chili-fuer-das-zimmer.1066/", "type": "forum", "grower": "mph, D.B.", "country": "DE", "year": null, "read": true },
-    { "id": "gartenforum-646816", "url": "https://www.gartenforum.de/threads/646816-chilis-ohnekunstlichtnuramfenster-2013-2014", "type": "forum", "grower": null, "country": "DE", "year": 2013, "read": false, "readError": "HTTP 403" },
-    { "id": "chilivaari-2012-12", "url": "https://chilivaari.blogspot.com/2012/12/", "type": "blog", "grower": "Chilivaari", "country": "FI", "city": "Tampere", "year": 2012, "read": true },
-    { "id": "chilivaari-2013-02", "url": "https://chilivaari.blogspot.com/2013/02/", "type": "blog", "grower": "Chilivaari", "country": "FI", "city": "Tampere", "year": 2013, "read": true },
-    { "id": "chilifoorumi-4405", "url": "https://chilifoorumi.fi/index.php?topic=4405.0", "type": "forum", "grower": "Inca", "country": "FI", "year": 2008, "read": true },
-    { "id": "chilifoorumi-10255", "url": "https://chilifoorumi.fi/index.php?topic=10255.0", "type": "forum", "grower": "atni", "country": "FI", "year": null, "read": true, "note": "culture sous éclairage artificiel : hors scénario" },
-    { "id": "puutarha-2156-p154", "url": "https://keskustelut.puutarha.net/t/chili-capsicum-osa-1-04-2007-11-2013-suljettu/2156?page=154", "type": "forum", "grower": null, "country": "FI", "year": null, "read": false, "readError": "domaine inaccessible" },
-    { "id": "overclockers-2021-p19", "url": "https://forums.overclockers.co.uk/threads/2021-season-chilli-growing.18913547/page-19", "type": "forum", "grower": null, "country": "GB", "city": "Birmingham", "year": 2021, "read": false, "readError": "HTTP 403" },
-    { "id": "chilliking-demon-red", "url": "https://www.thechilliking.com/demon-red-chillies-good-things-come-in-small-packages/", "type": "nursery", "grower": "The Chilli King", "country": "GB", "year": null, "read": true },
-    { "id": "pubmed-31268146", "url": "https://pubmed.ncbi.nlm.nih.gov/31268146/", "doi": "10.1093/pcp/pcz128", "type": "paper", "grower": "de Ávila Silva et al., Viçosa (BR)", "country": "BR", "year": 2019, "read": true },
-    { "id": "pubmed-33392753", "url": "https://pubmed.ncbi.nlm.nih.gov/33392753/", "doi": "10.1007/s00425-020-03519-7", "type": "paper", "grower": "de Ávila Silva et al., Viçosa (BR)", "country": "BR", "year": 2021, "read": true },
-    { "id": "jtcs-856", "url": "https://www.j-tropical-crops.com/index.php/agro/article/view/856", "type": "paper", "grower": "Darmawansyah et al., IPB Bogor (ID)", "country": "ID", "year": 2025, "read": true }
+    {
+      "id": "rhs-prairie-fire",
+      "url": "https://www.rhs.org.uk/plants/346584/capsicum-annuum-prairie-fire/details",
+      "type": "institution",
+      "grower": "RHS",
+      "country": "GB",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "rhs-apache",
+      "url": "https://www.rhs.org.uk/plants/236719/capsicum-annuum-apache/details",
+      "type": "institution",
+      "grower": "RHS",
+      "country": "GB",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "rhs-chilli-gyo",
+      "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+      "type": "institution",
+      "grower": "RHS",
+      "country": "GB",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "rhs-chilli-bulletin",
+      "url": "https://www.rhs.org.uk/plants/pdfs/plant-trials-and-awards/plant-bulletins/chilli-peppers.pdf",
+      "type": "institution",
+      "grower": "RHS",
+      "country": "GB",
+      "year": null,
+      "read": false,
+      "readError": "HTTP 404"
+    },
+    {
+      "id": "spicemad-guide",
+      "url": "https://www.spicemad.com/p/how-to-grow-chilli-plants.html",
+      "type": "guide",
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "spicemad-2020-05",
+      "url": "https://www.spicemad.com/2020/05/",
+      "type": "growLog",
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "year": 2020,
+      "read": true
+    },
+    {
+      "id": "spicemad-2020-09-24",
+      "url": "https://www.spicemad.com/2020/09/chilli-plant-update-24th-september-2020.html",
+      "type": "growLog",
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "year": 2020,
+      "read": true
+    },
+    {
+      "id": "spicemad-2021-08-04",
+      "url": "https://www.spicemad.com/2021/08/chilli-plant-update-4th-august-2021.html",
+      "type": "growLog",
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "year": 2021,
+      "read": true
+    },
+    {
+      "id": "spicemad-2022-09-05",
+      "url": "https://www.spicemad.com/2022/09/chilli-plant-update-5th-september-2022.html",
+      "type": "growLog",
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "year": 2022,
+      "read": true
+    },
+    {
+      "id": "spicemad-2022-10-18",
+      "url": "https://www.spicemad.com/2022/10/chilli-plant-update-18th-october-2022.html",
+      "type": "growLog",
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "year": 2022,
+      "read": true
+    },
+    {
+      "id": "spicemad-2023-09",
+      "url": "https://www.spicemad.com/2023/09/",
+      "type": "growLog",
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "year": 2023,
+      "read": true
+    },
+    {
+      "id": "spicemad-2024-08-18",
+      "url": "https://www.spicemad.com/2024/08/chilli-plant-update-18th-august-2024.html",
+      "type": "growLog",
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "year": 2024,
+      "read": true
+    },
+    {
+      "id": "spicemad-2025-07",
+      "url": "https://www.spicemad.com/2025/07/",
+      "type": "growLog",
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "year": 2025,
+      "read": true
+    },
+    {
+      "id": "spicemad-2025-08-23",
+      "url": "https://www.spicemad.com/2025/08/chilli-plant-update-23rd-august-2025.html",
+      "type": "growLog",
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "year": 2025,
+      "read": true
+    },
+    {
+      "id": "hotpain-16466",
+      "url": "https://chiliforum.hot-pain.de/threads/welche-sorte-ist-besonders-gut-fuer-die-fensterbank.16466/",
+      "type": "forum",
+      "grower": "Clef, BioJolokia, mph, Germon",
+      "country": "DE",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "chilipepper-1639",
+      "url": "https://chili-pepper.de/threads/chilisorten-fuer-die-fensterbank-indoor.1639/",
+      "type": "forum",
+      "grower": "mph, HatchChileFestival, Lauser, Chris12345, Dropselmops",
+      "country": "DE",
+      "year": 2020,
+      "read": true
+    },
+    {
+      "id": "hotpain-37007",
+      "url": "https://chiliforum.hot-pain.de/threads/chili-auf-fensterbank-empfehlungen-und-inspirationen-gesucht.37007/",
+      "type": "forum",
+      "grower": "Lucero96, Keahn, imuvrini, sebastianblei",
+      "country": "DE",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "chilipepper-1295",
+      "url": "https://chili-pepper.de/threads/hatch-in-muenchen-2019-2020-weihnachtsernte.1295/",
+      "type": "forum",
+      "grower": "Werner (HatchChileFestival)",
+      "country": "DE",
+      "city": "München",
+      "year": 2019,
+      "read": true
+    },
+    {
+      "id": "chilipepper-1295-p11",
+      "url": "https://chili-pepper.de/threads/hatch-in-muenchen-2019-2020-weihnachtsernte.1295/page-11",
+      "type": "forum",
+      "grower": "Werner, Andi_Reas, Dropselmops, M+Y",
+      "country": "DE",
+      "city": "München",
+      "year": 2020,
+      "read": true
+    },
+    {
+      "id": "chilipepper-1295-p13",
+      "url": "https://chili-pepper.de/threads/hatch-in-muenchen-2019-2020-weihnachtsernte.1295/page-13",
+      "type": "forum",
+      "grower": "Werner",
+      "country": "DE",
+      "city": "München",
+      "year": 2020,
+      "read": true
+    },
+    {
+      "id": "chilipepper-1295-p14",
+      "url": "https://chili-pepper.de/threads/hatch-in-muenchen-2019-2020-weihnachtsernte.1295/page-14",
+      "type": "forum",
+      "grower": "Werner",
+      "country": "DE",
+      "city": "München",
+      "year": 2020,
+      "read": true
+    },
+    {
+      "id": "chilipepper-127",
+      "url": "https://chili-pepper.de/threads/sibirische-hauspaprika.127/",
+      "type": "forum",
+      "grower": "mph",
+      "country": "DE",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "hotpain-1940",
+      "url": "https://chiliforum.hot-pain.de/threads/sibirischer-hauspaprika-capsicum-annuum.1940/",
+      "type": "forum",
+      "grower": "enibas",
+      "country": "DE",
+      "year": 2009,
+      "read": true
+    },
+    {
+      "id": "chilipepper-76",
+      "url": "https://chili-pepper.de/threads/ganzjahresanbau-indoor.76/",
+      "type": "forum",
+      "grower": "mph",
+      "country": "DE",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "hotpain-24276-p10",
+      "url": "https://www.chiliforum.hot-pain.de/threads/neulingshilfe-tageslichtanbau-2015.24276/page-10",
+      "type": "forum",
+      "grower": "mph",
+      "country": "DE",
+      "year": 2015,
+      "read": true
+    },
+    {
+      "id": "chilipepper-1066",
+      "url": "https://chili-pepper.de/threads/aromatische-chili-fuer-das-zimmer.1066/",
+      "type": "forum",
+      "grower": "mph, D.B.",
+      "country": "DE",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "gartenforum-646816",
+      "url": "https://www.gartenforum.de/threads/646816-chilis-ohnekunstlichtnuramfenster-2013-2014",
+      "type": "forum",
+      "grower": null,
+      "country": "DE",
+      "year": 2013,
+      "read": false,
+      "readError": "HTTP 403"
+    },
+    {
+      "id": "chilivaari-2012-12",
+      "url": "https://chilivaari.blogspot.com/2012/12/",
+      "type": "blog",
+      "grower": "Chilivaari",
+      "country": "FI",
+      "city": "Tampere",
+      "year": 2012,
+      "read": true
+    },
+    {
+      "id": "chilivaari-2013-02",
+      "url": "https://chilivaari.blogspot.com/2013/02/",
+      "type": "blog",
+      "grower": "Chilivaari",
+      "country": "FI",
+      "city": "Tampere",
+      "year": 2013,
+      "read": true
+    },
+    {
+      "id": "chilifoorumi-4405",
+      "url": "https://chilifoorumi.fi/index.php?topic=4405.0",
+      "type": "forum",
+      "grower": "Inca",
+      "country": "FI",
+      "year": 2008,
+      "read": true
+    },
+    {
+      "id": "chilifoorumi-10255",
+      "url": "https://chilifoorumi.fi/index.php?topic=10255.0",
+      "type": "forum",
+      "grower": "atni",
+      "country": "FI",
+      "year": null,
+      "read": true,
+      "note": "culture sous éclairage artificiel : hors scénario"
+    },
+    {
+      "id": "puutarha-2156-p154",
+      "url": "https://keskustelut.puutarha.net/t/chili-capsicum-osa-1-04-2007-11-2013-suljettu/2156?page=154",
+      "type": "forum",
+      "grower": null,
+      "country": "FI",
+      "year": null,
+      "read": false,
+      "readError": "domaine inaccessible"
+    },
+    {
+      "id": "overclockers-2021-p19",
+      "url": "https://forums.overclockers.co.uk/threads/2021-season-chilli-growing.18913547/page-19",
+      "type": "forum",
+      "grower": null,
+      "country": "GB",
+      "city": "Birmingham",
+      "year": 2021,
+      "read": false,
+      "readError": "HTTP 403"
+    },
+    {
+      "id": "chilliking-demon-red",
+      "url": "https://www.thechilliking.com/demon-red-chillies-good-things-come-in-small-packages/",
+      "type": "nursery",
+      "grower": "The Chilli King",
+      "country": "GB",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "pubmed-31268146",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31268146/",
+      "doi": "10.1093/pcp/pcz128",
+      "type": "paper",
+      "grower": "de Ávila Silva et al., Viçosa (BR)",
+      "country": "BR",
+      "year": 2019,
+      "read": true
+    },
+    {
+      "id": "pubmed-33392753",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33392753/",
+      "doi": "10.1007/s00425-020-03519-7",
+      "type": "paper",
+      "grower": "de Ávila Silva et al., Viçosa (BR)",
+      "country": "BR",
+      "year": 2021,
+      "read": true
+    },
+    {
+      "id": "jtcs-856",
+      "url": "https://www.j-tropical-crops.com/index.php/agro/article/view/856",
+      "type": "paper",
+      "grower": "Darmawansyah et al., IPB Bogor (ID)",
+      "country": "ID",
+      "year": 2025,
+      "read": true
+    },
+    {
+      "id": "rhs-badminton-2026",
+      "url": "https://www.rhs.org.uk/shows-events/rhs-badminton-flower-show/news/2026/grow-your-own",
+      "type": "institution",
+      "grower": "RHS / Amrit Madhoo (South Devon Chilli Farm)",
+      "country": "GB",
+      "year": 2026,
+      "read": true
+    },
+    {
+      "id": "spicemad-2019-07-25",
+      "url": "https://www.spicemad.com/2019/07/chilli-plant-update-25th-july-2019.html",
+      "type": "growLog",
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "year": 2019,
+      "read": true
+    },
+    {
+      "id": "spicemad-2019-08",
+      "url": "https://www.spicemad.com/2019/08/",
+      "type": "growLog",
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "year": 2019,
+      "read": true
+    },
+    {
+      "id": "spicemad-2020-08-15",
+      "url": "https://www.spicemad.com/2020/08/chilli-plant-update-15th-august-2020.html",
+      "type": "growLog",
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "year": 2020,
+      "read": true
+    },
+    {
+      "id": "spicemad-2024-02",
+      "url": "https://www.spicemad.com/2024/02/the-2024-chilli-growing-season-has-begun.html",
+      "type": "growLog",
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "year": 2024,
+      "read": true
+    },
+    {
+      "id": "spicemad-p-aji-largo",
+      "url": "https://www.spicemad.com/p/aji-largo.html",
+      "type": "guide",
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "spicemad-p-orange-habanero",
+      "url": "https://www.spicemad.com/p/orange-habanero.html",
+      "type": "guide",
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "hotpain-28180",
+      "url": "https://chiliforum.hot-pain.de/threads/capsicum-annuum-v-minimum.28180/",
+      "type": "forum",
+      "grower": "Tobias, Amkebo, Jolokiachello",
+      "country": "DE",
+      "year": 2016,
+      "read": true
+    },
+    {
+      "id": "chilipepper-4954",
+      "url": "https://chili-pepper.de/threads/wer-zuechtet-hier-bonsai-chili-c-annuum-var-minimum.4954/",
+      "type": "forum",
+      "grower": "Solaris, Spicy, Nadine",
+      "country": "DE",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "chilipepper-1839-p3",
+      "url": "https://chili-pepper.de/threads/abschluss-2021-22.1839/page-3",
+      "type": "forum",
+      "grower": "HatchChileFestival et al.",
+      "country": "DE",
+      "city": "München",
+      "year": 2022,
+      "read": true
+    },
+    {
+      "id": "grillsportverein-278675",
+      "url": "https://www.grillsportverein.de/forum/threads/sibirischer-hauspaprika-mein-favorit.278675/",
+      "type": "forum",
+      "grower": "Abramis (Heiko), Südhanggriller",
+      "country": "DE",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "orf-3204695",
+      "url": "https://help.orf.at/stories/3204695/",
+      "type": "press",
+      "grower": "ORF / Michael Deutsch",
+      "country": "AT",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "hotpain-20197",
+      "url": "https://chiliforum.hot-pain.de/threads/suche-klein-buschig-und-scharf-fuer-den-balkon.20197/",
+      "type": "forum",
+      "grower": "imacari, Cloudybay, Habbi Metal",
+      "country": "DE",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "chilipepper-1881",
+      "url": "https://chili-pepper.de/threads/hero-s-sorten-fuer-2021.1881/",
+      "type": "forum",
+      "grower": "Hero",
+      "country": "DE",
+      "year": 2021,
+      "read": true
+    },
+    {
+      "id": "chilipepper-4002",
+      "url": "https://chili-pepper.de/threads/20-jahre-chilianbau-hero-s-sorten-fuer-2024.4002/",
+      "type": "forum",
+      "grower": "Hero",
+      "country": "DE",
+      "year": 2024,
+      "read": true
+    },
+    {
+      "id": "chilipepper-1283-p3",
+      "url": "https://chili-pepper.de/threads/2beers-saison-2020-die-vorstellung-beginnt.1283/page-3",
+      "type": "forum",
+      "grower": "HatchChileFestival",
+      "country": "DE",
+      "city": "München",
+      "year": 2020,
+      "read": true
+    },
+    {
+      "id": "chilipepper-78-p2",
+      "url": "https://chili-pepper.de/threads/golden-limon-f4-f5.78/page-2",
+      "type": "forum",
+      "grower": "mph",
+      "country": "DE",
+      "year": 2017,
+      "read": true
+    },
+    {
+      "id": "chilipepper-463",
+      "url": "https://chili-pepper.de/threads/rocotosorten-fuer-den-balkon.463/",
+      "type": "forum",
+      "grower": "Lauser, mph",
+      "country": "DE",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "hotpain-7960",
+      "url": "https://chiliforum.hot-pain.de/threads/welche-sorten-geeignet.7960/",
+      "type": "forum",
+      "grower": "Habbi Metal, Mayachili, Manfet",
+      "country": "DE",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "hotpain-43819",
+      "url": "https://www.chiliforum.hot-pain.de/threads/low-budget-zusatzbeleuchtung-fuer-bastler-eine-evolution.43819/",
+      "type": "forum",
+      "grower": null,
+      "country": "DE",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "hotpain-13088",
+      "url": "https://chiliforum.hot-pain.de/threads/aussaat-im-sommer-im-freien.13088/",
+      "type": "forum",
+      "grower": "Patrick.vie, Xiocolata, Klaus, Echeveria",
+      "country": "AT",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "chilivaari-2012-11",
+      "url": "https://chilivaari.blogspot.com/2012/11/",
+      "type": "blog",
+      "grower": "Chilivaari",
+      "country": "FI",
+      "city": "Tampere",
+      "year": 2012,
+      "read": true
+    },
+    {
+      "id": "chilivaari-2012-07",
+      "url": "https://chilivaari.blogspot.com/2012/07/",
+      "type": "blog",
+      "grower": "Chilivaari",
+      "country": "FI",
+      "city": "Tampere",
+      "year": 2012,
+      "read": true
+    },
+    {
+      "id": "chilivaari-2012-05",
+      "url": "https://chilivaari.blogspot.com/2012/05/",
+      "type": "blog",
+      "grower": "Chilivaari",
+      "country": "FI",
+      "city": "Tampere",
+      "year": 2012,
+      "read": true
+    },
+    {
+      "id": "chilivaari-2011-04",
+      "url": "https://chilivaari.blogspot.com/2011/04/",
+      "type": "blog",
+      "grower": "Chilivaari",
+      "country": "FI",
+      "city": "Tampere",
+      "year": 2011,
+      "read": true
+    },
+    {
+      "id": "chilivaari-2010-12",
+      "url": "https://chilivaari.blogspot.com/2010/12/",
+      "type": "blog",
+      "grower": "Chilivaari",
+      "country": "FI",
+      "city": "Tampere",
+      "year": 2010,
+      "read": true
+    },
+    {
+      "id": "chilivaari-2009-08",
+      "url": "https://chilivaari.blogspot.com/2009/08/",
+      "type": "blog",
+      "grower": "Chilivaari",
+      "country": "FI",
+      "city": "Tampere",
+      "year": 2009,
+      "read": true
+    },
+    {
+      "id": "chilifoorumi-153",
+      "url": "https://chilifoorumi.fi/index.php?topic=153.0",
+      "type": "forum",
+      "grower": null,
+      "country": "FI",
+      "city": "Oulu",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "chilifoorumi-7929-p2",
+      "url": "https://chilifoorumi.fi/index.php?PHPSESSID=9755baeb74a21559658658f6b6496e0f&topic=7929.20",
+      "type": "forum",
+      "grower": null,
+      "country": "FI",
+      "year": 2010,
+      "read": true
+    },
+    {
+      "id": "chilifoorumi-2378-p10",
+      "url": "https://chilifoorumi.fi/index.php?topic=2378.180",
+      "type": "forum",
+      "grower": "Justiina",
+      "country": "FI",
+      "city": "Helsinki",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "chilifoorumi-4107-p9",
+      "url": "https://chilifoorumi.fi/index.php?topic=4107.160",
+      "type": "forum",
+      "grower": "Chilivaari",
+      "country": "FI",
+      "city": "Tampere",
+      "year": 2008,
+      "read": true
+    },
+    {
+      "id": "southdevon-demon-red",
+      "url": "https://southdevonchillifarm.co.uk/products/demon-red-chilli-pot-plant",
+      "type": "nursery",
+      "grower": "South Devon Chilli Farm",
+      "country": "GB",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "rocketgardens-demon-red",
+      "url": "https://www.rocketgardens.co.uk/product/veg-plants/spring-veg-plants/peppers-and-chillies/chilli-pepper-demon-red-autumn-potted/",
+      "type": "nursery",
+      "grower": "Rocket Gardens",
+      "country": "GB",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "seaspring-numex-twilight",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/numex-twilight-chilli-seed/",
+      "type": "nursery",
+      "grower": "Sea Spring Seeds",
+      "country": "GB",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "seaspring-stumpy",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/stumpy-chilli-seed/",
+      "type": "nursery",
+      "grower": "Sea Spring Seeds",
+      "country": "GB",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "mse-1035161-p3",
+      "url": "https://forums.moneysavingexpert.com/discussion/1035161/revisited-great-grow-your-own-hunt-share-your-top-tips-on-home-cultivation/p3",
+      "type": "forum",
+      "grower": "mcdogfood",
+      "country": "GB",
+      "year": 2008,
+      "read": true
+    },
+    {
+      "id": "dowding-chilli-trimming",
+      "url": "https://forum.charlesdowding.co.uk/community/topic/chilli-trimming/",
+      "type": "forum",
+      "grower": "membre du forum Charles Dowding",
+      "country": "GB",
+      "year": 2013,
+      "read": true
+    },
+    {
+      "id": "ospb-816",
+      "url": "https://opensourceplantbreeding.org/forum/index.php?topic=816.15",
+      "type": "forum",
+      "grower": "Steph S",
+      "country": "CA",
+      "region": "Newfoundland",
+      "year": 2023,
+      "read": true
+    },
+    {
+      "id": "inferno-peppers-interieur",
+      "url": "https://www.inferno-peppers.fr/cultiver-piment-interieur",
+      "type": "nursery",
+      "grower": "Inferno Peppers",
+      "country": "FR",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "pelham-chilli",
+      "url": "https://www.pelhamgardens.co.uk/grow-guide/chilli",
+      "type": "nursery",
+      "grower": "Pelham Gardens",
+      "country": "GB",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "southdevon-purple-tiger",
+      "url": "https://southdevonchillifarm.co.uk/products/purple-tiger",
+      "type": "nursery",
+      "grower": "South Devon Chilli Farm",
+      "country": "GB",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "ipb-111500",
+      "url": "https://repository.ipb.ac.id/handle/123456789/111500",
+      "type": "paper",
+      "grower": "Siahaan, IPB",
+      "country": "ID",
+      "year": 2022,
+      "read": true
+    },
+    {
+      "id": "ipb-173229",
+      "url": "https://repository.ipb.ac.id/handle/123456789/173229",
+      "type": "paper",
+      "grower": "Darmawansyah, IPB",
+      "country": "ID",
+      "year": 2026,
+      "read": true
+    },
+    {
+      "id": "ipb-bonita",
+      "url": "https://dri.ipb.ac.id/ini-keunggulan-cabai-rawit-merah-bonita-ipb-university-varietas-non-hibrida-setara-hibrida/",
+      "type": "press",
+      "grower": "IPB University",
+      "country": "ID",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "sabrao-2026",
+      "url": "https://sabraojournal.org/wp-content/uploads/2026/02/SABRAO-J-Breed-Genet-58-1-193-204-MS25-91.pdf",
+      "doi": "10.54910/sabrao2026.58.1.18",
+      "type": "paper",
+      "grower": "Sulassih et al., IPB",
+      "country": "ID",
+      "year": 2026,
+      "read": true,
+      "note": "anthracnose et rendement, rien sur la lumière : hors sujet"
+    }
   ],
   "observations": [
     {
       "id": "obs-prairie-fire-rhs",
-      "cultivar": "Prairie Fire", "cultivarId": "prairie-fire", "species": "annuum",
-      "sourceIds": ["rhs-prairie-fire"], "grower": "RHS", "country": "GB",
-      "glazing": "window", "orientation": "S", "directSunHours": null, "led": "unknown",
-      "plantOrigin": null, "fruitSetBefore": null, "potL": null,
-      "events": { "F": null, "N": null, "G": null, "M": null }, "months": [], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "C", "verified": true,
+      "cultivar": "Prairie Fire",
+      "cultivarId": "prairie-fire",
+      "species": "annuum",
+      "sourceIds": [
+        "rhs-prairie-fire"
+      ],
+      "grower": "RHS",
+      "country": "GB",
+      "glazing": "window",
+      "orientation": "S",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": null,
+        "N": null,
+        "G": null,
+        "M": null
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "C",
+      "verified": true,
       "quote": "Best grown inside on a sunny windowsill or in a greenhouse, but can be grown outside once all danger of frost has passed",
       "limits": "recommandation (AGM), pas une observation F/N/G/M ; ≤ 30 cm, nombreux petits fruits"
     },
     {
       "id": "obs-prairie-fire-lucero96",
-      "cultivar": "Prairie Fire", "cultivarId": "prairie-fire", "species": "annuum",
-      "sourceIds": ["hotpain-37007"], "grower": "Lucero96", "country": "DE",
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "unknown",
-      "plantOrigin": null, "fruitSetBefore": null, "potL": null,
-      "events": { "F": null, "N": null, "G": null, "M": null }, "months": [], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Prairie Fire",
+      "cultivarId": "prairie-fire",
+      "species": "annuum",
+      "sourceIds": [
+        "hotpain-37007"
+      ],
+      "grower": "Lucero96",
+      "country": "DE",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": null,
+        "N": null,
+        "G": null,
+        "M": null
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "limits": "cultive sur fenêtre jusqu'à l'été ; « scharf aber trotzdem mit Aroma und klein bleibend » ; aucune chaîne datée"
     },
     {
       "id": "obs-apache-rhs",
-      "cultivar": "Apache F1", "cultivarId": "apache-f1", "species": "annuum",
-      "sourceIds": ["rhs-apache"], "grower": "RHS", "country": "GB",
-      "glazing": "window", "orientation": "S", "directSunHours": null, "led": "unknown",
-      "plantOrigin": null, "fruitSetBefore": null, "potL": null,
-      "events": { "F": null, "N": null, "G": null, "M": null }, "months": [], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "C", "verified": true,
+      "cultivar": "Apache F1",
+      "cultivarId": "apache-f1",
+      "species": "annuum",
+      "sourceIds": [
+        "rhs-apache"
+      ],
+      "grower": "RHS",
+      "country": "GB",
+      "glazing": "window",
+      "orientation": "S",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": null,
+        "N": null,
+        "G": null,
+        "M": null
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "C",
+      "verified": true,
       "quote": "Best grown inside on a sunny windowsill or in a greenhouse",
       "limits": "recommandation (AGM), sud ou ouest ; pas une observation"
     },
     {
       "id": "obs-apache-clef-winter",
-      "cultivar": "Apache F1", "cultivarId": "apache-f1", "species": "annuum",
-      "sourceIds": ["hotpain-16466"], "grower": "Clef", "country": "DE",
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "unknown",
-      "plantOrigin": null, "fruitSetBefore": null, "potL": null,
-      "events": { "F": true, "N": true, "G": null, "M": null }, "months": [12, 1, 2], "winterEvidence": "newFruitSet",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Apache F1",
+      "cultivarId": "apache-f1",
+      "species": "annuum",
+      "sourceIds": [
+        "hotpain-16466"
+      ],
+      "grower": "Clef",
+      "country": "DE",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": null,
+        "M": null
+      },
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "winterEvidence": "newFruitSet",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "quote": "Auch im Winter blühen sie und bekommen Früchte",
       "limits": "un cultivateur ; orientation, LED, pot, mois précis inconnus ; même phrase pour Cayenne Gold et Purple Tiger"
     },
     {
       "id": "obs-apache-hatch-munich-window",
-      "cultivar": "Apache F1", "cultivarId": "apache-f1", "species": "annuum",
-      "sourceIds": ["chilipepper-1639"], "grower": "HatchChileFestival", "country": "DE", "city": "München",
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "unknown",
-      "plantOrigin": null, "fruitSetBefore": null, "potL": 4,
-      "events": { "F": null, "N": null, "G": null, "M": null }, "months": [], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Apache F1",
+      "cultivarId": "apache-f1",
+      "species": "annuum",
+      "sourceIds": [
+        "chilipepper-1639"
+      ],
+      "grower": "HatchChileFestival",
+      "country": "DE",
+      "city": "München",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": 4,
+      "events": {
+        "F": null,
+        "N": null,
+        "G": null,
+        "M": null
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "limits": "27 cm, port étalé, « peu exigeante » sur fenêtre ; Dropselmops : trop large pour sa fenêtre, morte à la taille d'hivernage"
     },
     {
       "id": "obs-apache-werner-glazed-balcony",
-      "cultivar": "Apache F1", "cultivarId": "apache-f1", "species": "annuum",
-      "sourceIds": ["chilipepper-1295", "chilipepper-1295-p11", "chilipepper-1295-p13"], "grower": "Werner", "country": "DE", "city": "München",
-      "glazing": "glazedBalcony", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": null, "potL": 4,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [], "winterEvidence": "none",
-      "fruitCount": 71, "harvestWeightG": 95.5,
-      "grade": "B", "verified": true,
+      "cultivar": "Apache F1",
+      "cultivarId": "apache-f1",
+      "species": "annuum",
+      "sourceIds": [
+        "chilipepper-1295",
+        "chilipepper-1295-p11",
+        "chilipepper-1295-p13"
+      ],
+      "grower": "Werner",
+      "country": "DE",
+      "city": "München",
+      "glazing": "glazedBalcony",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": null,
+      "potL": 4,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": 71,
+      "harvestWeightG": 95.5,
+      "grade": "B",
+      "verified": true,
       "quote": "trug sie dieses Jahr: 71 Beeren mit 95.5 Gramm",
       "limits": "HORS SCÉNARIO : balcon vitré, nuits ≈ 5 °C ; conservé pour le contexte munichois ; « Die Größe war gut für die Fensterbank »"
     },
     {
       "id": "obs-apache-north-window-munich",
-      "cultivar": "Apache F1", "cultivarId": "apache-f1", "species": "annuum",
-      "sourceIds": ["gartenforum-646816"], "grower": null, "country": "DE", "city": "München",
-      "glazing": "window", "orientation": "N", "directSunHours": null, "led": "no",
-      "plantOrigin": null, "fruitSetBefore": null, "potL": null,
-      "events": { "F": true, "N": true, "G": null, "M": null }, "months": [], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": false,
-      "limits": "À VÉRIFIER : d'après le brief (fenêtre nord, floraison puis nouaison malgré lumière très faible) ; la source exacte n'a pas été retrouvée dans les pages relues, probablement Gartenforum 2013-2014 (accès refusé)"
+      "cultivar": "Apache F1",
+      "cultivarId": "apache-f1",
+      "species": "annuum",
+      "sourceIds": [
+        "chilipepper-1283-p3"
+      ],
+      "grower": "HatchChileFestival",
+      "country": "DE",
+      "city": "München",
+      "glazing": "window",
+      "orientation": "N",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": null,
+        "G": null,
+        "M": null
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "RETROUVÉ : trois Apache sur rebord de fenêtre NORD avec lumière réfléchie par l'immeuble d'en face, floraison après 4 semaines ; Habanero Orange hivernés en fleur après 2 semaines ; var. minimum seulement de minuscules boutons. La NOUAISON annoncée par le brief n'est pas dans cette page : N reste à vérifier",
+      "quote": "Ich habe ja überhaupt kein KL mehr"
     },
     {
       "id": "obs-shp-enibas-2009",
-      "cultivar": "Siberian Indoor Pepper", "cultivarId": "siberian-indoor-pepper", "species": "annuum",
-      "sourceIds": ["hotpain-1940"], "grower": "enibas", "country": "DE",
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "overwintered", "fruitSetBefore": null, "potL": null,
-      "events": { "F": true, "N": true, "G": true, "M": null }, "months": [12, 1, 2], "winterEvidence": "fruitGrowth",
-      "fruitCount": 80, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Siberian Indoor Pepper",
+      "cultivarId": "siberian-indoor-pepper",
+      "species": "annuum",
+      "sourceIds": [
+        "hotpain-1940"
+      ],
+      "grower": "enibas",
+      "country": "DE",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "overwintered",
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": null
+      },
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "winterEvidence": "fruitGrowth",
+      "fruitCount": 80,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "quote": "Braucht keine zusätzliche Beleuchtung, nicht mal einen direkten Fensterplatz.",
       "limits": "> 80 fruits VERTS en février : M hivernal non documenté ; « pas même une place directe à la fenêtre » ; un cultivateur, 2009"
     },
     {
       "id": "obs-shp-mph-description",
-      "cultivar": "Siberian Indoor Pepper", "cultivarId": "siberian-indoor-pepper", "species": "annuum",
-      "sourceIds": ["chilipepper-127", "chilipepper-1639"], "grower": "mph", "country": "DE",
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "unknown",
-      "plantOrigin": null, "fruitSetBefore": null, "potL": 5,
-      "events": { "F": null, "N": null, "G": null, "M": null }, "months": [], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "C", "verified": true,
+      "cultivar": "Siberian Indoor Pepper",
+      "cultivarId": "siberian-indoor-pepper",
+      "species": "annuum",
+      "sourceIds": [
+        "chilipepper-127",
+        "chilipepper-1639"
+      ],
+      "grower": "mph",
+      "country": "DE",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": 5,
+      "events": {
+        "F": null,
+        "N": null,
+        "G": null,
+        "M": null
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "C",
+      "verified": true,
       "quote": "Gut für den Anbau auf der Fensterbank",
       "limits": "fiche descriptive d'un cultivateur expérimenté (50-60 cm, ≥ 5 L, ≈ 2 mois de maturation) ; pas un journal"
     },
     {
       "id": "obs-sweet-banana-inca-2008",
-      "cultivar": "Sweet Banana", "cultivarId": "sweet-banana", "species": "annuum",
-      "sourceIds": ["chilifoorumi-4405"], "grower": "Inca", "country": "FI",
-      "glazing": "window", "orientation": "unknown", "directSunHours": 1, "led": "no",
-      "plantOrigin": "overwintered", "fruitSetBefore": true, "potL": null,
-      "events": { "F": true, "N": true, "G": true, "M": null }, "months": [2, 3], "winterEvidence": "newFruitSet",
-      "fruitCount": 1, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Sweet Banana",
+      "cultivarId": "sweet-banana",
+      "species": "annuum",
+      "sourceIds": [
+        "chilifoorumi-4405"
+      ],
+      "grower": "Inca",
+      "country": "FI",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": 1,
+      "led": "no",
+      "plantOrigin": "overwintered",
+      "fruitSetBefore": true,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": null
+      },
+      "months": [
+        2,
+        3
+      ],
+      "winterEvidence": "newFruitSet",
+      "fruitCount": 1,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "quote": "viimekesäisen sweet bananan ikkunan viereen",
       "limits": "plante de l'été précédent, coin d'appartement, ≈ 1 h de soleil direct ; floraison février, fruit de 4 cm en mars ; MATURITÉ NON SUIVIE ; l'automne précédent deux fruits desséchés à 5 cm quand la lumière a baissé"
     },
     {
       "id": "obs-sweet-banana-inca-autumn-fail",
-      "cultivar": "Sweet Banana", "cultivarId": "sweet-banana", "species": "annuum",
-      "sourceIds": ["chilifoorumi-4405"], "grower": "Inca", "country": "FI",
-      "glazing": "window", "orientation": "unknown", "directSunHours": 1, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": null, "potL": null,
-      "events": { "F": true, "N": true, "G": false, "M": false }, "months": [10, 11], "winterEvidence": "none",
-      "fruitCount": 2, "harvestWeightG": null,
-      "grade": "B", "verified": true, "negative": true,
+      "cultivar": "Sweet Banana",
+      "cultivarId": "sweet-banana",
+      "species": "annuum",
+      "sourceIds": [
+        "chilifoorumi-4405"
+      ],
+      "grower": "Inca",
+      "country": "FI",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": 1,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": false,
+        "M": false
+      },
+      "months": [
+        10,
+        11
+      ],
+      "winterEvidence": "none",
+      "fruitCount": 2,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "negative": true,
       "limits": "contre-exemple : deux fruits noués en automne desséchés à 5 cm quand la lumière a diminué"
     },
     {
       "id": "obs-rocoto-peru-tampere-2012",
-      "cultivar": "Rocoto Peru", "cultivarId": "rocoto-peru", "species": "pubescens",
-      "sourceIds": ["chilivaari-2012-12", "chilivaari-2013-02"], "grower": "Chilivaari", "country": "FI", "city": "Tampere", "latitude": 61.5,
-      "glazing": "storeroomWindow", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "overwintered", "fruitSetBefore": true, "potL": null,
-      "events": { "F": false, "N": false, "G": true, "M": true }, "months": [11, 12, 1, 2], "winterEvidence": "fruitMaturation",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
-      "quote": "Nyt, jouluna 2012 siinä on kymmenittäin kypsiä … Lämpötila laski joulun tienoilla viikoiksi alle kymmeneen asteeseen ja silloin loppui kukinta.",
-      "limits": "plante de 5 ans dans un cellier avec fenêtre à ≈ 15 °C ; floraison stoppée sous 10 °C ; fruits noués avant ; premiers mûrs fin juillet, derniers en février ; dizaines de fruits mûrs à Noël ; PAS de N en décembre"
+      "cultivar": "Rocoto Peru",
+      "cultivarId": "rocoto-peru",
+      "species": "pubescens",
+      "sourceIds": [
+        "chilivaari-2012-07",
+        "chilivaari-2012-11",
+        "chilivaari-2012-12",
+        "chilivaari-2013-02"
+      ],
+      "grower": "Chilivaari",
+      "country": "FI",
+      "city": "Tampere",
+      "latitude": 61.5,
+      "glazing": "storeroomWindow",
+      "orientation": "S",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": "overwintered",
+      "fruitSetBefore": true,
+      "potL": 6.5,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "winterEvidence": "newFruitSet",
+      "fruitCount": 50,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "quote": "Outo juttu. Melkeinpä olemattomalla ravinnolla, vedellä ja valolla tämä tekee satoa enemmän kuin tähän mennessä koskaan.",
+      "limits": "plante de 4-5 ans, 6,5 L sans rempotage, cellier à hautes fenêtres SUD, ≈ 18 °C (10 °C en période de gel), pas une pièce à vivre ; nouaison rapportée continue de fin juillet à novembre, ≈ 50 fruits rouges mi-novembre sur les branches exposées ; floraison stoppée sous 10 °C à Noël ; derniers mûrs en février. LED : le billet de novembre 2012 dit « aucun éclairage », MAIS ce même cellier était équipé de 2-3 tubes fluorescents en décembre 2010 et avril 2011 — statut lumineux 2012 à confirmer sur la page"
     },
     {
       "id": "obs-aji-mochero-spicemad-2020",
-      "cultivar": "Aji Mochero", "cultivarId": "aji-mochero", "species": "chinense",
-      "sourceIds": ["spicemad-2020-05", "spicemad-2020-09-24"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": 5,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [5, 6, 7, 8, 9], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Aji Mochero",
+      "cultivarId": "aji-mochero",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2020-05",
+        "spicemad-2020-09-24"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 5,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "quote": "a good-sized bag of ripe chillies",
       "limits": "deux plants, fenêtre d'étage et rebord de cuisine en mai ; en septembre le lieu n'est pas répété"
     },
     {
       "id": "obs-aji-mochero-spicemad-2023",
-      "cultivar": "Aji Mochero", "cultivarId": "aji-mochero", "species": "chinense",
-      "sourceIds": ["spicemad-2023-09"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": 4,
-      "events": { "F": true, "N": true, "G": true, "M": null }, "months": [9], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Aji Mochero",
+      "cultivarId": "aji-mochero",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2023-09"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 4,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": null
+      },
+      "months": [
+        9
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "quote": "the kitchen doesn't get the sun until later in the afternoon",
       "limits": "fenêtre de cuisine, soleil seulement en fin d'après-midi, 4 L ; état de maturité non explicite dans l'extrait"
     },
     {
       "id": "obs-aji-mochero-spicemad-2021",
-      "cultivar": "Aji Mochero", "cultivarId": "aji-mochero", "species": "chinense",
-      "sourceIds": ["spicemad-2021-08-04"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "unknown", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": null,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [7], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Aji Mochero",
+      "cultivarId": "aji-mochero",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2021-08-04"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "unknown",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        7
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "quote": "like a small pod factory",
       "limits": "lieu non précisé cette année-là (fenêtre, porche ou serre)"
     },
     {
       "id": "obs-limon-chinense-mph",
-      "cultivar": "Aji Mochero", "cultivarId": "aji-mochero", "species": "chinense",
-      "sourceIds": ["hotpain-24276-p10", "chilipepper-1066", "hotpain-16466"], "grower": "mph", "country": "DE",
-      "glazing": "window", "orientation": "S", "directSunHours": null, "led": "no",
-      "plantOrigin": "overwintered", "fruitSetBefore": null, "potL": 16,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [], "winterEvidence": "newFruitSet",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Aji Mochero",
+      "cultivarId": "aji-mochero",
+      "species": "chinense",
+      "sourceIds": [
+        "hotpain-24276-p10",
+        "chilipepper-1066",
+        "hotpain-16466"
+      ],
+      "grower": "mph",
+      "country": "DE",
+      "glazing": "window",
+      "orientation": "S",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "overwintered",
+      "fruitSetBefore": null,
+      "potL": 16,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [],
+      "winterEvidence": "newFruitSet",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "quote": "Die Limón ist eine Chinense, die als größere Pflanze auch recht gut eine Zeit lang mit wenig Licht auskommt.",
       "limits": "« Limón » chinense = Aji Mochero (homonymie avec Aji Limón baccatum) ; LED la première saison seulement, puis fenêtre sud 14-18 L en 3e année ; fruits avec lumière du jour seule « même en hiver » : déclaration générale, pas d'observation datée ; ≈ 200 boutons, première fleur nouée (16466)"
     },
     {
       "id": "obs-malawi-spicemad-2021",
-      "cultivar": "Malawi Bird's Eye", "cultivarId": "malawi-birds-eye", "species": "annuum",
-      "sourceIds": ["spicemad-2021-08-04"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": 5, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": 3,
-      "events": { "F": true, "N": true, "G": null, "M": null }, "months": [7], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Malawi Bird's Eye",
+      "cultivarId": "malawi-birds-eye",
+      "species": "annuum",
+      "sourceIds": [
+        "spicemad-2021-08-04"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": 5,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 3,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": null,
+        "M": null
+      },
+      "months": [
+        7
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "limits": "rebord de chambre, ≈ 5 h de soleil par jour, petites plantes en 3 L"
     },
     {
       "id": "obs-malawi-spicemad-2022",
-      "cultivar": "Malawi Bird's Eye", "cultivarId": "malawi-birds-eye", "species": "annuum",
-      "sourceIds": ["spicemad-2022-09-05", "spicemad-2022-10-18"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": null,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [9, 10], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Malawi Bird's Eye",
+      "cultivarId": "malawi-birds-eye",
+      "species": "annuum",
+      "sourceIds": [
+        "spicemad-2022-09-05",
+        "spicemad-2022-10-18"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        9,
+        10
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "quote": "fantastic little producer",
       "limits": "fenêtre de cuisine ; deuxième vague ; en octobre perd ses feuilles avec la baisse des températures"
     },
     {
       "id": "obs-malawi-spicemad-2024-porch",
-      "cultivar": "Malawi Bird's Eye", "cultivarId": "malawi-birds-eye", "species": "annuum",
-      "sourceIds": ["spicemad-2024-08-18"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "porch", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "overwintered", "fruitSetBefore": null, "potL": null,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [8], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
-      "limits": "HORS SCÉNARIO : plante hivernée mais dans le porche ; deux récoltes mûres mi-août"
+      "cultivar": "Malawi Bird's Eye",
+      "cultivarId": "malawi-birds-eye",
+      "species": "annuum",
+      "sourceIds": [
+        "spicemad-2024-02",
+        "spicemad-2024-08-18"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "porch",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "overwintered",
+      "fruitSetBefore": null,
+      "potL": 3,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        8
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "HORS SCÉNARIO : plante hivernée en intérieur (3 L, a perdu ses feuilles, repousse en février) mais placée dans le porche en été ; deux récoltes mûres mi-août"
     },
     {
       "id": "obs-malawi-spicemad-2025",
-      "cultivar": "Malawi Bird's Eye", "cultivarId": "malawi-birds-eye", "species": "annuum",
-      "sourceIds": ["spicemad-2025-07"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": 5,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [7], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Malawi Bird's Eye",
+      "cultivarId": "malawi-birds-eye",
+      "species": "annuum",
+      "sourceIds": [
+        "spicemad-2025-07"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 5,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        7
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "quote": "very prolific and you can get several flushes of fruit per season",
       "limits": "fenêtre de cuisine, 5 L, plusieurs fruits mûrs le 8 juillet"
     },
     {
       "id": "obs-mako-spicemad-2020",
-      "cultivar": "Mako Akokosrade", "cultivarId": "mako-akokosrade", "species": "chinense",
-      "sourceIds": ["spicemad-2020-05", "spicemad-2020-09-24"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": 5,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [5, 9], "winterEvidence": "none",
-      "fruitCount": 20, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Mako Akokosrade",
+      "cultivarId": "mako-akokosrade",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2020-05",
+        "spicemad-2020-09-24"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 5,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        5,
+        9
+      ],
+      "winterEvidence": "none",
+      "fruitCount": 20,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "limits": "fenêtre d'étage en mai ; démontée fin septembre avec ≈ 20 fruits restants ; pucerons"
     },
     {
       "id": "obs-mako-spicemad-2022",
-      "cultivar": "Mako Akokosrade", "cultivarId": "mako-akokosrade", "species": "chinense",
-      "sourceIds": ["spicemad-2022-09-05"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": 7,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [9], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Mako Akokosrade",
+      "cultivarId": "mako-akokosrade",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2022-09-05"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 7,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        9
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "quote": "bedroom window in a 7-litre pot … done very well as usual",
       "limits": "fruits mûrs congelés ; croisée avec Peruvian White Habanero"
     },
     {
       "id": "obs-mako-spicemad-2024-2025-porch-greenhouse",
-      "cultivar": "Mako Akokosrade", "cultivarId": "mako-akokosrade", "species": "chinense",
-      "sourceIds": ["spicemad-2024-08-18", "spicemad-2025-07", "spicemad-2025-08-23"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "porch", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": 7,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [7, 8], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Mako Akokosrade",
+      "cultivarId": "mako-akokosrade",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2024-08-18",
+        "spicemad-2025-07",
+        "spicemad-2025-08-23"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "porch",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 7,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        7,
+        8
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "limits": "HORS SCÉNARIO : porche en 2024, serre en 2025 ; l'auteur prévoit la serre désormais (plante devenue plus haute)"
     },
     {
       "id": "obs-pwh-spicemad-2020",
-      "cultivar": "Peruvian White Habanero", "cultivarId": "peruvian-white-habanero", "species": "chinense",
-      "sourceIds": ["spicemad-2020-05", "spicemad-2020-09-24"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": 7,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [5, 9], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Peruvian White Habanero",
+      "cultivarId": "peruvian-white-habanero",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2020-05",
+        "spicemad-2020-09-24"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 7,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        5,
+        9
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "quote": "One was grown in a 7-litre pot in a bedroom window and the other was grown in a 5-litre pot on the landing windowsill",
       "limits": "deux plants (7 L chambre, 5 L palier) ; l'un entièrement mûri et démonté en septembre, graines conservées"
     },
     {
       "id": "obs-pwh-spicemad-2022",
-      "cultivar": "Peruvian White Habanero", "cultivarId": "peruvian-white-habanero", "species": "chinense",
-      "sourceIds": ["spicemad-2022-09-05", "spicemad-2022-10-18"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": 7,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [9, 10], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Peruvian White Habanero",
+      "cultivarId": "peruvian-white-habanero",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2022-09-05",
+        "spicemad-2022-10-18"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 7,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        9,
+        10
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "quote": "always grows well in the bedroom window in a 7-litre pot",
       "limits": "une autre plante la même année dans le porche (« done great »), hors scénario"
     },
     {
       "id": "obs-pwh-spicemad-2024-big-pot",
-      "cultivar": "Peruvian White Habanero", "cultivarId": "peruvian-white-habanero", "species": "chinense",
-      "sourceIds": ["spicemad-2024-08-18"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": 9,
-      "events": { "F": true, "N": true, "G": true, "M": null }, "months": [8], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true, "negative": true,
+      "cultivar": "Peruvian White Habanero",
+      "cultivarId": "peruvian-white-habanero",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2024-08-18"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 9,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": null
+      },
+      "months": [
+        8
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "negative": true,
       "quote": "providing it with sufficient light has been quite challenging",
       "limits": "contre-exemple partiel : pot de 9 L, plante très grande, fruits sous-dimensionnés, été très peu lumineux (« light levels have been pretty low ») — production quand même « respectable »"
     },
     {
       "id": "obs-purple-tiger-clef-winter",
-      "cultivar": "Purple Tiger", "cultivarId": "purple-tiger", "species": "annuum",
-      "sourceIds": ["hotpain-16466"], "grower": "Clef", "country": "DE",
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "unknown",
-      "plantOrigin": null, "fruitSetBefore": null, "potL": null,
-      "events": { "F": true, "N": true, "G": null, "M": null }, "months": [12, 1, 2], "winterEvidence": "newFruitSet",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Purple Tiger",
+      "cultivarId": "purple-tiger",
+      "species": "annuum",
+      "sourceIds": [
+        "hotpain-16466"
+      ],
+      "grower": "Clef",
+      "country": "DE",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": null,
+        "M": null
+      },
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "winterEvidence": "newFruitSet",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "quote": "Auch im Winter blühen sie und bekommen Früchte",
       "limits": "un cultivateur, même phrase qu'Apache et Cayenne Gold ; conditions inconnues"
     },
     {
       "id": "obs-cayenne-gold-clef-winter",
-      "cultivar": "Cayenne Gold", "cultivarId": "cayenne-gold", "species": "annuum",
-      "sourceIds": ["hotpain-16466"], "grower": "Clef", "country": "DE",
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "unknown",
-      "plantOrigin": null, "fruitSetBefore": null, "potL": null,
-      "events": { "F": true, "N": true, "G": null, "M": null }, "months": [12, 1, 2], "winterEvidence": "newFruitSet",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Cayenne Gold",
+      "cultivarId": "cayenne-gold",
+      "species": "annuum",
+      "sourceIds": [
+        "hotpain-16466"
+      ],
+      "grower": "Clef",
+      "country": "DE",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": null,
+        "M": null
+      },
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "winterEvidence": "newFruitSet",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "quote": "Auch im Winter blühen sie und bekommen Früchte",
       "limits": "un cultivateur ; dossier moins répliqué qu'Apache"
     },
     {
       "id": "obs-aji-lemon-spicemad-2021",
-      "cultivar": "Aji Limón", "cultivarId": "aji-limon", "species": "baccatum",
-      "sourceIds": ["spicemad-2021-08-04"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": 3,
-      "events": { "F": true, "N": true, "G": null, "M": null }, "months": [7], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Aji Limón",
+      "cultivarId": "aji-limon",
+      "species": "baccatum",
+      "sourceIds": [
+        "spicemad-2021-08-04"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 3,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": null,
+        "M": null
+      },
+      "months": [
+        7
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "limits": "3 L en fenêtre de chambre (une autre plante en serre, 7 L) ; « never disappoints » ; chaîne complète non détaillée"
     },
     {
       "id": "obs-aji-limon-birmingham-2021",
-      "cultivar": "Aji Limón", "cultivarId": "aji-limon", "species": "baccatum",
-      "sourceIds": ["overclockers-2021-p19"], "grower": null, "country": "GB", "city": "Birmingham",
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "unknown",
-      "plantOrigin": "overwintered", "fruitSetBefore": null, "potL": null,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [2, 3, 4, 5], "winterEvidence": "none",
-      "fruitCount": 30, "harvestWeightG": null,
-      "grade": "B", "verified": false,
+      "cultivar": "Aji Limón",
+      "cultivarId": "aji-limon",
+      "species": "baccatum",
+      "sourceIds": [
+        "overclockers-2021-p19"
+      ],
+      "grower": null,
+      "country": "GB",
+      "city": "Birmingham",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": "overwintered",
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "winterEvidence": "none",
+      "fruitCount": 30,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": false,
       "limits": "À VÉRIFIER (accès refusé) : d'après le brief, plante hivernée sur fenêtre, taillée et rempotée en février, ≈ 30 fruits mûrs récoltés fin mai"
     },
     {
       "id": "obs-demon-red-chilliking",
-      "cultivar": "Demon Red", "cultivarId": "demon-red", "species": "annuum",
-      "sourceIds": ["chilliking-demon-red"], "grower": "The Chilli King", "country": "GB",
-      "glazing": "window", "orientation": "S", "directSunHours": null, "led": "unknown",
-      "plantOrigin": null, "fruitSetBefore": null, "potL": 2.5,
-      "events": { "F": null, "N": null, "G": null, "M": null }, "months": [4, 5, 6, 7, 8, 9, 10], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "C", "verified": true,
+      "cultivar": "Demon Red",
+      "cultivarId": "demon-red",
+      "species": "annuum",
+      "sourceIds": [
+        "chilliking-demon-red"
+      ],
+      "grower": "The Chilli King",
+      "country": "GB",
+      "glazing": "window",
+      "orientation": "S",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": 2.5,
+      "events": {
+        "F": null,
+        "N": null,
+        "G": null,
+        "M": null
+      },
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "C",
+      "verified": true,
       "quote": "A north-facing windowsill doesn't receive direct sunlight and is unlikely to provide enough light for reliable fruiting",
       "limits": "avis de producteur : fenêtre sud à partir d'avril, pot 15-18 cm, 50-100 fruits par saison ; fenêtre nord déconseillée ; lampe conseillée pour les semis"
     },
     {
       "id": "obs-orange-habanero-spicemad-2021",
-      "cultivar": "Orange Habanero", "cultivarId": "orange-habanero", "species": "chinense",
-      "sourceIds": ["spicemad-2021-08-04"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": 5,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [7], "winterEvidence": "none",
-      "fruitCount": 30, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Orange Habanero",
+      "cultivarId": "orange-habanero",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2021-08-04"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 5,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        7
+      ],
+      "winterEvidence": "none",
+      "fruitCount": 30,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "limits": "5 L fenêtre de chambre, ≈ 30 fruits, premiers mûrs, nouveaux boutons ; 2024 fenêtre 5 L « bit of a runt » ; 2025 fenêtre de chambre 5 L puis serre"
     },
     {
       "id": "obs-papa-joes-spicemad-2022",
-      "cultivar": "Papa Joe's Scotch Bonnet", "cultivarId": "papa-joes-scotch-bonnet", "species": "chinense",
-      "sourceIds": ["spicemad-2022-09-05", "spicemad-2024-08-18", "spicemad-2025-08-23"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": 7,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [8, 9], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Papa Joe's Scotch Bonnet",
+      "cultivarId": "papa-joes-scotch-bonnet",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2022-09-05",
+        "spicemad-2024-08-18",
+        "spicemad-2025-08-23"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 7,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        8,
+        9
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "limits": "2022 fenêtre de chambre 7 L, deux récoltes mûres ; 2024 fenêtre 5 L ; 2025 fenêtre, beaucoup de fruits mûrs — trois saisons, un cultivateur"
     },
     {
       "id": "obs-dorset-naga-spicemad-2021",
-      "cultivar": "Dorset Naga", "cultivarId": "dorset-naga", "species": "chinense",
-      "sourceIds": ["spicemad-2021-08-04"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": 5,
-      "events": { "F": true, "N": true, "G": true, "M": null }, "months": [7], "winterEvidence": "none",
-      "fruitCount": 35, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Dorset Naga",
+      "cultivarId": "dorset-naga",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2021-08-04"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 5,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": null
+      },
+      "months": [
+        7
+      ],
+      "winterEvidence": "none",
+      "fruitCount": 35,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "quote": "has really surprised me",
       "limits": "≈ 35 fruits en 5 L, fenêtre de chambre ; en 2022 cultivée en serre"
     },
     {
       "id": "obs-fatalii-spicemad-2024",
-      "cultivar": "Fatalii", "cultivarId": "fatalii", "species": "chinense",
-      "sourceIds": ["spicemad-2024-08-18"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": 5,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [8], "winterEvidence": "none",
-      "fruitCount": 25, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Fatalii",
+      "cultivarId": "fatalii",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2024-08-18"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 5,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        8
+      ],
+      "winterEvidence": "none",
+      "fruitCount": 25,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "limits": "« first successful window cultivation; previously required greenhouse » ; 4 mûrs mi-août ; une saison"
     },
     {
       "id": "obs-aji-largo-spicemad-2020",
-      "cultivar": "Aji Largo", "cultivarId": "aji-largo", "species": "pubescens",
-      "sourceIds": ["spicemad-2020-09-24", "spicemad-2021-08-04", "spicemad-2023-09"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": 7,
-      "events": { "F": true, "N": true, "G": true, "M": null }, "months": [9], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Aji Largo",
+      "cultivarId": "aji-largo",
+      "species": "pubescens",
+      "sourceIds": [
+        "spicemad-2020-09-24",
+        "spicemad-2021-08-04",
+        "spicemad-2023-09"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 7,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": null
+      },
+      "months": [
+        9
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "quote": "started producing flowers very early on and even set four peppers whilst still growing in a small pot",
       "limits": "7 L fenêtre de chambre 2020 ; 2021 et 2023 la plante d'intérieur re-noue après récolte verte ; les plants dehors produisent bien plus"
     },
     {
       "id": "obs-ring-of-fire-spicemad-2022-2025",
-      "cultivar": "Ring of Fire", "cultivarId": "ring-of-fire", "species": "annuum",
-      "sourceIds": ["spicemad-2022-09-05", "spicemad-2025-07", "spicemad-2025-08-23"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": 5,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [7, 8, 9], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Ring of Fire",
+      "cultivarId": "ring-of-fire",
+      "species": "annuum",
+      "sourceIds": [
+        "spicemad-2022-09-05",
+        "spicemad-2025-07",
+        "spicemad-2025-08-23"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 5,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "limits": "ajouté hors brief : rebord de salon 5 L 2022 « producing very well all season » ; 2025 deux plants sur rebord de palier 5 L, fruits mûrs séchés"
     },
     {
       "id": "obs-jalapeno-m-spicemad-2022",
-      "cultivar": "Jalapeño M", "cultivarId": "jalapeno-m", "species": "annuum",
-      "sourceIds": ["spicemad-2022-09-05"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": null,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [9], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Jalapeño M",
+      "cultivarId": "jalapeno-m",
+      "species": "annuum",
+      "sourceIds": [
+        "spicemad-2022-09-05"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        9
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "limits": "premiers fruits mûrs, graines conservées ; pot non précisé"
     },
     {
       "id": "obs-tabasco-spicemad-2022",
-      "cultivar": "Tabasco", "cultivarId": "tabasco", "species": "frutescens",
-      "sourceIds": ["spicemad-2022-10-18"], "grower": "Spicemad", "country": "GB", "region": "North Wales", "latitude": 53,
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": 5,
-      "events": { "F": true, "N": true, "G": true, "M": null }, "months": [10], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Tabasco",
+      "cultivarId": "tabasco",
+      "species": "frutescens",
+      "sourceIds": [
+        "spicemad-2022-10-18"
+      ],
+      "grower": "Spicemad",
+      "country": "GB",
+      "region": "North Wales",
+      "latitude": 53,
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 5,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": null
+      },
+      "months": [
+        10
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "limits": "petite plante, fenêtre de chambre, fructifie ; maturité non précisée"
     },
     {
       "id": "obs-annuum-minimum-hatch-munich",
-      "cultivar": "C. annuum var. minimum", "cultivarId": "capsicum-annuum-var-minimum", "species": "annuum",
-      "sourceIds": ["chilipepper-1639"], "grower": "HatchChileFestival", "country": "DE", "city": "München",
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "unknown",
-      "plantOrigin": null, "fruitSetBefore": null, "potL": 4,
-      "events": { "F": true, "N": true, "G": true, "M": true }, "months": [], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "C. annuum var. minimum",
+      "cultivarId": "capsicum-annuum-var-minimum",
+      "species": "annuum",
+      "sourceIds": [
+        "chilipepper-1639"
+      ],
+      "grower": "HatchChileFestival",
+      "country": "DE",
+      "city": "München",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": 4,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "quote": "Die Pflanze wächst SEHR buschig und klein, trägt unzählige sehr kleine Früchte",
       "limits": "24,5 cm, production continue ; saison et orientation non précisées"
     },
     {
       "id": "obs-jasmina-white-lauser",
-      "cultivar": "Jasmina White", "cultivarId": "jasmina-white", "species": "annuum",
-      "sourceIds": ["chilipepper-1639"], "grower": "Lauser", "country": "DE",
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "unknown",
-      "plantOrigin": null, "fruitSetBefore": null, "potL": null,
-      "events": { "F": true, "N": true, "G": true, "M": null }, "months": [5], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Jasmina White",
+      "cultivarId": "jasmina-white",
+      "species": "annuum",
+      "sourceIds": [
+        "chilipepper-1639"
+      ],
+      "grower": "Lauser",
+      "country": "DE",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": null
+      },
+      "months": [
+        5
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "limits": "rendement exceptionnel en intérieur, photos mai 2020 ; goût décevant ; LED inconnue"
     },
     {
       "id": "obs-black-pearl-chris",
-      "cultivar": "Black Pearl", "cultivarId": "black-pearl", "species": "annuum",
-      "sourceIds": ["chilipepper-1639", "chilipepper-1066"], "grower": "Chris12345", "country": "DE",
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "unknown",
-      "plantOrigin": null, "fruitSetBefore": null, "potL": null,
-      "events": { "F": true, "N": true, "G": true, "M": null }, "months": [5], "winterEvidence": "none",
-      "fruitCount": 20, "harvestWeightG": null,
-      "grade": "B", "verified": true,
+      "cultivar": "Black Pearl",
+      "cultivarId": "black-pearl",
+      "species": "annuum",
+      "sourceIds": [
+        "chilipepper-1639",
+        "chilipepper-1066"
+      ],
+      "grower": "Chris12345",
+      "country": "DE",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": null
+      },
+      "months": [
+        5
+      ],
+      "winterEvidence": "none",
+      "fruitCount": 20,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
       "limits": "20 fruits et fleurs en cours en mai 2021 sur fenêtre ; goût quelconque (1066)"
     },
     {
       "id": "obs-candlelight-mutant-no-set",
-      "cultivar": "Candlelight Mutant", "cultivarId": "candlelight-mutant", "species": "annuum",
-      "sourceIds": ["chilipepper-1639"], "grower": "Lauser", "country": "DE",
-      "glazing": "window", "orientation": "unknown", "directSunHours": null, "led": "unknown",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": null,
-      "events": { "F": true, "N": false, "G": false, "M": false }, "months": [], "winterEvidence": "none",
-      "fruitCount": 0, "harvestWeightG": null,
-      "grade": "B", "verified": true, "negative": true,
+      "cultivar": "Candlelight Mutant",
+      "cultivarId": "candlelight-mutant",
+      "species": "annuum",
+      "sourceIds": [
+        "chilipepper-1639"
+      ],
+      "grower": "Lauser",
+      "country": "DE",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": false,
+        "G": false,
+        "M": false
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": 0,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "negative": true,
       "limits": "contre-exemple : deux plantes fleurissent en intérieur et ne nouent pas"
     },
     {
       "id": "obs-super-chinense-yellow-cutting",
-      "cultivar": "Super Chinense Yellow", "cultivarId": "super-chinense-yellow", "species": "chinense",
-      "sourceIds": [], "grower": null, "country": null,
-      "glazing": "window", "orientation": "E", "directSunHours": null, "led": "no",
-      "plantOrigin": "cutting", "fruitSetBefore": null, "potL": null,
-      "events": { "F": true, "N": null, "G": true, "M": true }, "months": [12, 1, 2], "winterEvidence": "fruitMaturation",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "B", "verified": false, "caseStudy": true,
-      "limits": "À VÉRIFIER (source à identifier parmi les fils allemands) : fenêtre est, hiver, température ambiante, pas d'éclairage, fruits mûrs — clone maintenu par bouturage depuis des années : preuve propre à un génotype, ne pas généraliser aux graines du commerce"
+      "cultivar": "Super Chinense Yellow",
+      "cultivarId": "super-chinense-yellow",
+      "species": "chinense",
+      "sourceIds": [
+        "chilipepper-1881",
+        "chilipepper-4002"
+      ],
+      "grower": "Hero",
+      "country": "DE",
+      "glazing": "window",
+      "orientation": "E",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "cutting",
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        1,
+        2
+      ],
+      "winterEvidence": "fullCycle",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "caseStudy": true,
+      "limits": "RETROUVÉ : fenêtre de cuisine EST, température ambiante, sans lumière artificielle ; plante hivernée avec fruits mûrs en hiver ; boutures enracinées dans l'eau puis empotées en janvier ont fait des fruits en quelques semaines. Hybride accidentel personnel de Hero, maintenu PAR BOUTURAGE DEPUIS 2008 : preuve propre à ce clone, ne pas généraliser",
+      "quote": "Am Ost-Küchenfenster, bei Zimmertemp, ohne Kunstlicht … macht die Pflanze sogar einige Früchte, die jetzt reif sind"
     },
     {
       "id": "obs-shading-avila-silva-2019",
-      "cultivar": "Biquinho ; Habanero", "cultivarId": null, "species": "chinense",
-      "sourceIds": ["pubmed-31268146", "pubmed-33392753"], "grower": "de Ávila Silva et al.", "country": "BR",
-      "glazing": "unknown", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": null,
-      "events": { "F": true, "N": true, "G": null, "M": null }, "months": [], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "E", "verified": true,
+      "cultivar": "Biquinho ; Habanero",
+      "cultivarId": null,
+      "species": "chinense",
+      "sourceIds": [
+        "pubmed-31268146",
+        "pubmed-33392753"
+      ],
+      "grower": "de Ávila Silva et al.",
+      "country": "BR",
+      "glazing": "unknown",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": null,
+        "M": null
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "E",
+      "verified": true,
       "quote": "Genotype and N supply had a strong effect on fruit set and the levels of primary metabolites, whereas light intensity had a moderate effect.",
       "limits": "preuve indirecte : ombrage vs plein soleil en essai brésilien (Viçosa) ; la nouaison dépend fortement du génotype et de l'azote, modérément de la lumière ; export de saccharose et d'acides aminés vers les fleurs ; pas une fenêtre, pas les cultivars de la shortlist"
     },
     {
       "id": "obs-shading-darmawansyah-2025",
-      "cultivar": "Bonita ; Ori 212 (C. frutescens)", "cultivarId": null, "species": "frutescens",
-      "sourceIds": ["jtcs-856"], "grower": "Darmawansyah et al., IPB", "country": "ID",
-      "glazing": "unknown", "orientation": "unknown", "directSunHours": null, "led": "no",
-      "plantOrigin": "sownThisYear", "fruitSetBefore": false, "potL": null,
-      "events": { "F": null, "N": null, "G": null, "M": null }, "months": [], "winterEvidence": "none",
-      "fruitCount": null, "harvestWeightG": null,
-      "grade": "E", "verified": true,
+      "cultivar": "Bonita ; Ori 212 (C. frutescens)",
+      "cultivarId": null,
+      "species": "frutescens",
+      "sourceIds": [
+        "jtcs-856"
+      ],
+      "grower": "Darmawansyah et al., IPB",
+      "country": "ID",
+      "glazing": "unknown",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": null,
+      "events": {
+        "F": null,
+        "N": null,
+        "G": null,
+        "M": null
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "E",
+      "verified": true,
       "limits": "0 % vs 50 % d'ombrage par filet à Bogor (tropical) ; génotypes « shade-loving » (Bonita) et « shade-tolerant » (Ori 212) ; rien sur la nouaison ; un ombrage tropical à 50 % reste très lumineux — ne pas assimiler à une fenêtre en hiver"
+    },
+    {
+      "cultivarId": "apache-f1",
+      "grower": "membre du forum Charles Dowding",
+      "country": "GB",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "overwintered",
+      "fruitSetBefore": true,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "winterEvidence": "fruitMaturation",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "taillées aux 2/3 en septembre 2013, « still covered in flowers », nouvelle vague mûrie de novembre 2013 à mai 2014 ; orientation non dite ; une plante déplacée sur la fenêtre de salle de bain a donné une première vague « bigger and more plentiful ». Chaîne complète sur l'hiver probable (fullCycle), mais la date exacte des nouaisons hivernales n'est pas donnée : conservé en fruitMaturation",
+      "id": "obs-apache-dowding-winter-2013",
+      "cultivar": "Apache F1",
+      "species": "annuum",
+      "sourceIds": [
+        "dowding-chilli-trimming"
+      ],
+      "quote": "Trimmed chilli's that over wintered carried on fruiting and produced a fair crop of small but strong fruit over winter, which even ripened!"
+    },
+    {
+      "cultivarId": "apache-f1",
+      "grower": "ami d'imacari (rapporté)",
+      "country": "DE",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "winterEvidence": "fruitMaturation",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "témoignage de seconde main : culture toute l'année sur fenêtre à partir d'octobre avec production continue ; aucune condition précisée",
+      "id": "obs-apache-imacari-friend",
+      "cultivar": "Apache F1",
+      "species": "annuum",
+      "sourceIds": [
+        "hotpain-20197"
+      ],
+      "quote": "Klein, buschig und 'ne Unmenge an Früchten"
+    },
+    {
+      "cultivarId": "siberian-indoor-pepper",
+      "grower": "Abramis (Heiko)",
+      "country": "DE",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 2,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "winterEvidence": "fruitMaturation",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "4-5 plantes par mètre de rebord en pots XL à basilic, semis en février, récolte de juillet à décembre, floraison continue jusqu'en novembre, ≥ 5 saisons (lignée stable) ; aucune LED mentionnée mais non exclue ; hivernage pas encore tenté ; piquant 7/10, goût jugé peu distinctif par un autre membre",
+      "id": "obs-shp-abramis-multi-year",
+      "cultivar": "Siberian Indoor Pepper",
+      "species": "annuum",
+      "sourceIds": [
+        "grillsportverein-278675"
+      ],
+      "quote": "Die Pflanze ist für die Fensterbankhaltung optimiert."
+    },
+    {
+      "cultivarId": "sweet-banana",
+      "grower": "Steph S",
+      "country": "CA",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "second cultivateur indépendant, climat frais ; saison et orientation non dites ; goût jugé décevant ; Jimmy Nardello et Petit Marseillais cités comme corrects dans les mêmes conditions",
+      "id": "obs-sweet-banana-steph-newfoundland",
+      "cultivar": "Sweet Banana",
+      "species": "annuum",
+      "sourceIds": [
+        "ospb-816"
+      ],
+      "region": "Newfoundland (zone 4)",
+      "quote": "Sweet Banana was one of the highest yields on my indoor windowsill pepper grow with no supplemental light."
+    },
+    {
+      "cultivarId": "jimmy-nardello",
+      "grower": "Steph S",
+      "country": "CA",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": null
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "« decent performance in low light/cool conditions » sur fenêtre sans lumière d'appoint ; pas de chiffres",
+      "id": "obs-jimmy-nardello-steph",
+      "cultivar": "Jimmy Nardello",
+      "species": "annuum",
+      "sourceIds": [
+        "ospb-816"
+      ],
+      "region": "Newfoundland"
+    },
+    {
+      "cultivarId": "petit-marseillais",
+      "grower": "Steph S",
+      "country": "CA",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": null
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "« early and productive » sur fenêtre sans lumière d'appoint ; pas de chiffres",
+      "id": "obs-petit-marseillais-steph",
+      "cultivar": "Petit Marseillais",
+      "species": "annuum",
+      "sourceIds": [
+        "ospb-816"
+      ],
+      "region": "Newfoundland"
+    },
+    {
+      "cultivarId": "super-chilli",
+      "grower": "mcdogfood",
+      "country": "GB",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": "overwintered",
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": 1800,
+      "grade": "B",
+      "verified": true,
+      "limits": "≈ 1,8 kg par an pendant 3 ans « inside on a window sill » ; aucune condition ; forum généraliste",
+      "id": "obs-super-chilli-mse-2008",
+      "cultivar": "Super Chilli",
+      "species": "annuum",
+      "sourceIds": [
+        "mse-1035161-p3"
+      ],
+      "quote": "this one variety called 'Super chilli' gives me four pounds of chilli peppers a year, and I've had it for 3 years now."
+    },
+    {
+      "cultivarId": "aji-mochero",
+      "grower": "Spicemad",
+      "country": "GB",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": null
+      },
+      "months": [
+        7,
+        8
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "rebord de cuisine recevant le soleil de 15 h au coucher ; arrosage rare, engrais toutes les deux semaines ; la fiche variété montre des photos jusqu'en septembre 2019 (maturité non citée dans les extraits)",
+      "id": "obs-aji-mochero-spicemad-2019",
+      "cultivar": "Aji Mochero",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2019-07-25",
+        "spicemad-2019-08"
+      ],
+      "region": "North Wales",
+      "latitude": 53,
+      "quote": "has set a lot of fruit and is growing really well on a kitchen windowsill"
+    },
+    {
+      "cultivarId": "aji-mochero",
+      "grower": "Spicemad",
+      "country": "GB",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 5,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        8
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "rebord de palier et fenêtre de cuisine ; premiers fruits mûrs début août 2020 ; la plante qui reçoit le moins de soleil est en avance",
+      "id": "obs-aji-mochero-spicemad-2020-aug",
+      "cultivar": "Aji Mochero",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2020-08-15"
+      ],
+      "region": "North Wales",
+      "latitude": 53,
+      "quote": "The one on the right gets less sun and is ahead of its counterpart"
+    },
+    {
+      "cultivarId": "malawi-birds-eye",
+      "grower": "Spicemad",
+      "country": "GB",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        7,
+        8
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "deux plants, premiers fruits mûrs avant le 25 juillet 2019, refleurit en août ; « always a good producer »",
+      "id": "obs-malawi-spicemad-2019",
+      "cultivar": "Malawi Bird's Eye",
+      "species": "annuum",
+      "sourceIds": [
+        "spicemad-2019-07-25",
+        "spicemad-2019-08"
+      ],
+      "region": "North Wales",
+      "latitude": 53,
+      "quote": "both are living happily on a kitchen windowsill and are loaded with pods"
+    },
+    {
+      "cultivarId": "mako-akokosrade",
+      "grower": "Spicemad",
+      "country": "GB",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 7,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        7,
+        8
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "fenêtre de chambre 7 L, fruits mûrs goûtés mi-août 2019 — première saison de la série",
+      "id": "obs-mako-spicemad-2019",
+      "cultivar": "Mako Akokosrade",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2019-07-25",
+        "spicemad-2019-08"
+      ],
+      "region": "North Wales",
+      "latitude": 53,
+      "quote": "This variety is a definite keeper for me"
+    },
+    {
+      "cultivarId": "aribibi-gusano",
+      "grower": "Spicemad",
+      "country": "GB",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 5,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        8,
+        9
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "fenêtre de chambre 5 L, plusieurs fruits mûrs mi-août 2020, démontée en septembre « very prolific »",
+      "id": "obs-aribibi-spicemad-2020",
+      "cultivar": "Aribibi Gusano",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2020-05",
+        "spicemad-2020-08-15",
+        "spicemad-2020-09-24"
+      ],
+      "region": "North Wales",
+      "latitude": 53,
+      "quote": "quite prolific"
+    },
+    {
+      "cultivarId": "jalapeno-m",
+      "grower": "Spicemad",
+      "country": "GB",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 5,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": null
+      },
+      "months": [
+        7,
+        8
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "deux plants sur rebord de palier 5 L ; grosses cueillettes vertes, plantes lourdes de fruits",
+      "id": "obs-jalapeno-m-spicemad-2019",
+      "cultivar": "Jalapeño M",
+      "species": "annuum",
+      "sourceIds": [
+        "spicemad-2019-07-25",
+        "spicemad-2019-08"
+      ],
+      "region": "North Wales",
+      "latitude": 53,
+      "quote": "mini pod factories this year"
+    },
+    {
+      "cultivarId": "chocolate-habanero",
+      "grower": "Spicemad",
+      "country": "GB",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": 5,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        7,
+        8
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "2019 : fenêtre de chambre 5 L, noue en juillet, brûlure de soleil derrière la vitre puis reprise ; 2024 : fenêtre 5 L, quelques fruits récoltés ; les autres années dans le porche ou en serre",
+      "id": "obs-chocolate-habanero-spicemad-2019",
+      "cultivar": "Chocolate Habanero",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2019-07-25",
+        "spicemad-2019-08",
+        "spicemad-2024-08-18"
+      ],
+      "region": "North Wales",
+      "latitude": 53
+    },
+    {
+      "cultivarId": "aji-guaguao",
+      "grower": "Spicemad",
+      "country": "GB",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": null
+      },
+      "months": [
+        7,
+        8
+      ],
+      "winterEvidence": "none",
+      "fruitCount": 15,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "contre-exemple : rebord de cuisine, seulement ≈ 15 fruits, jugé « unsuitable for indoors »",
+      "id": "obs-aji-guaguao-spicemad-2019-fail",
+      "cultivar": "Aji Guaguao",
+      "species": "chinense",
+      "sourceIds": [
+        "spicemad-2019-07-25",
+        "spicemad-2019-08"
+      ],
+      "region": "North Wales",
+      "latitude": 53,
+      "negative": true
+    },
+    {
+      "cultivarId": "paprika-oro",
+      "grower": null,
+      "country": "DE",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": false,
+      "potL": null,
+      "events": {
+        "F": false,
+        "N": false,
+        "G": false,
+        "M": false
+      },
+      "months": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "contre-exemple (semis de janvier à avril sur fenêtre, printemps maussade) : sans lumière artificielle, première ramification à 41 cm contre 13-18 cm sous lampe, aucune fleur ouverte au 30 avril alors que la plante sous Relassy porte déjà des fruits — retard, pas impossibilité",
+      "id": "obs-paprika-oro-no-light-delay",
+      "cultivar": "Paprika Oro",
+      "species": "annuum",
+      "sourceIds": [
+        "hotpain-43819"
+      ],
+      "negative": true,
+      "quote": "rechts ohne Kunstlicht (erste Verzweigung 41 cm über dem Boden, insgesamt 3 Verzweigungen)"
+    },
+    {
+      "cultivarId": null,
+      "grower": "Patrick.vie",
+      "country": "AT",
+      "glazing": "window",
+      "orientation": "E",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": null,
+        "N": false,
+        "G": false,
+        "M": false
+      },
+      "months": [
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "contre-exemple : semées fin mai sur balcon, rentrées fin septembre, fenêtre EST seulement, pas de fruits en hiver, production abondante au printemps suivant",
+      "id": "obs-east-window-no-winter-fruit",
+      "cultivar": "non précisé (semis de mai)",
+      "species": null,
+      "sourceIds": [
+        "hotpain-13088"
+      ],
+      "negative": true,
+      "quote": "Da ich aber nur Ostfenster hab, wars mit Früchten im Wintern nix, dafür hat das Licht nicht gereicht"
+    },
+    {
+      "cultivarId": "early-jalapeno",
+      "grower": null,
+      "country": "FI",
+      "glazing": "window",
+      "orientation": "S",
+      "directSunHours": 4,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": null
+      },
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "winterEvidence": "none",
+      "fruitCount": 3,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "fenêtre sud ≈ 4 h de soleil direct, semis de juillet 2010 ; une plante a fait 3 fruits, les autres ont laissé tomber leurs fleurs malgré pollinisation au coton-tige ; premier fruit vert foncé de 3-3,5 cm en septembre — résultat marginal",
+      "id": "obs-early-jalapeno-finland-2010",
+      "cultivar": "Early Jalapeño",
+      "species": "annuum",
+      "sourceIds": [
+        "chilifoorumi-7929-p2"
+      ],
+      "negative": true
+    },
+    {
+      "cultivarId": "orange-habanero",
+      "grower": "Chilivaari",
+      "country": "FI",
+      "glazing": "window",
+      "orientation": "S",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [],
+      "winterEvidence": "fruitMaturation",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "fenêtre sud intérieure, première récolte de Habanero « en hiver » (2008) ; en avril 2011 un habanero en suspension sur fenêtre sud porte des fruits mûrs ; dates de nouaison non données ; l'auteur déconseille d'hiverner les habaneros (fruits petits et médiocres ensuite) ; des tubes fluorescents existent ailleurs dans le logement : statut lumineux de cette fenêtre à confirmer",
+      "id": "obs-habanero-chilivaari-south-window-winter",
+      "cultivar": "Habanero (orange)",
+      "species": "chinense",
+      "sourceIds": [
+        "chilifoorumi-4107-p9",
+        "chilivaari-2011-04"
+      ],
+      "city": "Tampere",
+      "quote": "Sisällä eteläikkunalla"
+    },
+    {
+      "cultivarId": "inca-red-drop",
+      "grower": "Chilivaari",
+      "country": "FI",
+      "glazing": "window",
+      "orientation": "S",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": null,
+      "potL": 1,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": null
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "fleurit presque aussitôt rempoté, sur fenêtre sud ; l'auteur note que des pots de 1 L produisent presque autant que de plus grands ; saison non précisée",
+      "id": "obs-inca-red-drop-chilivaari-2008",
+      "cultivar": "Inca Red Drop",
+      "species": "baccatum",
+      "sourceIds": [
+        "chilifoorumi-4107-p9"
+      ],
+      "city": "Tampere",
+      "quote": "Multaan päästyään se aloitti melkein heti kukinnan"
+    },
+    {
+      "cultivarId": "rocoto-m2",
+      "grower": "Chilivaari",
+      "country": "FI",
+      "glazing": "window",
+      "orientation": "S",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": null
+      },
+      "months": [
+        8
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "pubescens de graines « surprise » de Fatalii, sur rebord de fenêtre sud « depuis le début » (août 2009) ; le cas « Rocoto M1 fleurit sans nouer » du brief n'a pas été retrouvé dans les pages relues",
+      "id": "obs-rocoto-m2-chilivaari-2009",
+      "cultivar": "Rocoto M2",
+      "species": "pubescens",
+      "sourceIds": [
+        "chilivaari-2009-08"
+      ],
+      "city": "Tampere",
+      "quote": "Kasvi on ollut koko ajan eteläisellä ikkunalaudalla"
+    },
+    {
+      "cultivarId": "lotha-bih",
+      "grower": "Chilivaari",
+      "country": "FI",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": false,
+        "G": false,
+        "M": false
+      },
+      "months": [
+        3,
+        4
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "contre-exemple : 4 mois, sur rebord de fenêtre, en fleur depuis un mois sans nouer (avril 2011)",
+      "id": "obs-lotha-bih-no-set-2011",
+      "cultivar": "Lotha Bih",
+      "species": "chinense",
+      "sourceIds": [
+        "chilivaari-2011-04"
+      ],
+      "city": "Tampere",
+      "negative": true
+    },
+    {
+      "cultivarId": "rocoto-peru",
+      "grower": "Chilivaari",
+      "country": "FI",
+      "glazing": "storeroomWindow",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "yes",
+      "plantOrigin": "overwintered",
+      "fruitSetBefore": true,
+      "potL": null,
+      "events": {
+        "F": true,
+        "N": false,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        12
+      ],
+      "winterEvidence": "fruitMaturation",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "HORS SCÉNARIO : décembre 2010, cellier à ≈ 16 °C sous DEUX TUBES FLUORESCENTS 36 W + peu de lumière extérieure ; fruits mûrs, fruits verts qui ne progressent plus depuis des semaines, floraison continue — sert de réserve à l'observation 2012",
+      "id": "obs-rocoto-peru-tampere-2010-tubes",
+      "cultivar": "Rocoto Peru",
+      "species": "pubescens",
+      "sourceIds": [
+        "chilivaari-2010-12"
+      ],
+      "city": "Tampere",
+      "quote": "Raakileitakin vielä, vaikka uusia ei ole kehittynyt muutamaan viikkoon"
+    },
+    {
+      "cultivarId": "capsicum-annuum-var-minimum",
+      "grower": "Jolokiachello",
+      "country": "DE",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": "overwintered",
+      "fruitSetBefore": null,
+      "potL": 1,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "1 L de terre depuis le début, plusieurs années, hiverne et refructifie « partout où il y a un peu de lumière » ; saison de fructification non datée ; Solaris (4954) : sa lignée fleurit d'avril à août seulement et meurt sous 12 °C",
+      "id": "obs-annuum-minimum-jolokiachello",
+      "cultivar": "C. annuum var. minimum",
+      "species": "annuum",
+      "sourceIds": [
+        "hotpain-28180"
+      ],
+      "quote": "Trägt jedes Jahr unzählige Beeren … kannst wirklich überall hinstelln wo etwas Licht ist"
+    },
+    {
+      "cultivarId": "golden-limon",
+      "grower": "mph",
+      "country": "DE",
+      "glazing": "window",
+      "orientation": "S",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": 10,
+      "events": {
+        "F": true,
+        "N": true,
+        "G": true,
+        "M": true
+      },
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "B",
+      "verified": true,
+      "limits": "sélection issue de Limón ; ≈ 50 cm ; sur fenêtre sud la CHALEUR d'été fait tomber les fleurs, mph préférerait est ou ouest ; fruits mûrs isolés fin d'été 2017 ; 51 fruits mûrs en juillet 2018 en serre (hors scénario)",
+      "id": "obs-golden-limon-mph-south-drop",
+      "cultivar": "Golden Limón (F4/F5)",
+      "species": "chinense",
+      "sourceIds": [
+        "chilipepper-78-p2"
+      ]
+    },
+    {
+      "cultivarId": "demon-red",
+      "grower": "Rocket Gardens / South Devon / Pelham",
+      "country": "GB",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": null,
+        "N": null,
+        "G": null,
+        "M": null
+      },
+      "months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "C",
+      "verified": true,
+      "limits": "ALLÉGATION DE VENDEUR (Rocket Gardens, plant empoté en automne) : « can harvest until mid-winter » — à ne pas convertir en preuve ; South Devon : 35 cm, « particularly well suited to windowsills », fruits à ≈ 70 j ; Pelham : AGM, « bred specifically for a windowsill or patio pot », mais « 6+ hours direct sun »",
+      "id": "obs-demon-red-rocketgardens-claim",
+      "cultivar": "Demon Red",
+      "species": "annuum",
+      "sourceIds": [
+        "rocketgardens-demon-red",
+        "southdevon-demon-red",
+        "pelham-chilli"
+      ],
+      "quote": "This plant will produce a good harvest of chillies throughout the autumn and winter months"
+    },
+    {
+      "cultivarId": "purple-tiger",
+      "grower": "South Devon Chilli Farm",
+      "country": "GB",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": null,
+        "N": null,
+        "G": null,
+        "M": null
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "C",
+      "verified": true,
+      "limits": "page produit : 30 cm, étalé, fruits 2 cm violets → rouges, ≈ 100 j après rempotage ; aucune observation",
+      "id": "obs-purple-tiger-southdevon-claim",
+      "cultivar": "Purple Tiger",
+      "species": "annuum",
+      "sourceIds": [
+        "southdevon-purple-tiger"
+      ],
+      "quote": "A stunning plant for a windowsill or patio"
+    },
+    {
+      "cultivarId": null,
+      "grower": "RHS",
+      "country": "GB",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": null,
+        "N": null,
+        "G": null,
+        "M": null
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "C",
+      "verified": true,
+      "limits": "la RHS place la fenêtre en second choix : « grow and crop best in a greenhouse, polytunnel, conservatory or coldframe » ; Badminton 2026 (Amrit Madhoo) : Prairie Fire « will suit a sunny windowsill »",
+      "id": "obs-rhs-gyo-compact-windowsill",
+      "cultivar": "Apache, Fuego, Hot Thai, Hungarian Hot Wax, Loco, Prairie Fire (AGM)",
+      "species": "annuum",
+      "sourceIds": [
+        "rhs-chilli-gyo",
+        "rhs-badminton-2026"
+      ],
+      "quote": "Compact varieties can also be grown on a sunny windowsill indoors."
+    },
+    {
+      "cultivarId": null,
+      "grower": "Sea Spring Seeds",
+      "country": "GB",
+      "glazing": "window",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": null,
+        "N": null,
+        "G": null,
+        "M": null
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "C",
+      "verified": true,
+      "limits": "pages produit : NuMex Twilight « ideal as edible ornamentals kept in a conservatory or on a sunny windowsill », pots 1-5 L ; Stumpy 12-17 cm, pots 1-3 L, « sunny windowsills » ; aucune observation",
+      "id": "obs-numex-twilight-stumpy-seaspring-claim",
+      "cultivar": "NuMex Twilight ; Stumpy",
+      "species": "annuum",
+      "sourceIds": [
+        "seaspring-numex-twilight",
+        "seaspring-stumpy"
+      ]
+    },
+    {
+      "cultivarId": null,
+      "grower": "Inferno Peppers",
+      "country": "FR",
+      "glazing": "window",
+      "orientation": "S",
+      "directSunHours": null,
+      "led": "unknown",
+      "plantOrigin": null,
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": null,
+        "N": null,
+        "G": null,
+        "M": null
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "C",
+      "verified": true,
+      "limits": "seule source française : fenêtre plein sud « fait un travail remarquable » pour les semis ; « le plant adulte végète, file et fleurit peu » sans lampe ; secouer les tiges le matin pour polliniser",
+      "id": "obs-inferno-peppers-claim",
+      "cultivar": "générique",
+      "species": null,
+      "sourceIds": [
+        "inferno-peppers-interieur"
+      ],
+      "quote": "Semis parfaits, récolte modeste sans lampe horticole."
+    },
+    {
+      "cultivarId": null,
+      "grower": "Siahaan, IPB",
+      "country": "ID",
+      "glazing": "unknown",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": null,
+        "N": null,
+        "G": null,
+        "M": null
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": null,
+      "harvestWeightG": null,
+      "grade": "E",
+      "verified": true,
+      "limits": "0 / 25 / 50 / 75 % d'ombrage ; C. frutescens plus tolérant que C. annuum à 50 % ; à 50 % les génotypes tolérants gardent une production élevée par un plus grand nombre de fruits (+18 %) ; tropical",
+      "id": "obs-shading-siahaan-2022",
+      "cultivar": "20 génotypes annuum et frutescens",
+      "species": null,
+      "sourceIds": [
+        "ipb-111500"
+      ]
+    },
+    {
+      "cultivarId": null,
+      "grower": "Darmawansyah, IPB",
+      "country": "ID",
+      "glazing": "unknown",
+      "orientation": "unknown",
+      "directSunHours": null,
+      "led": "no",
+      "plantOrigin": "sownThisYear",
+      "fruitSetBefore": null,
+      "potL": null,
+      "events": {
+        "F": null,
+        "N": null,
+        "G": true,
+        "M": true
+      },
+      "months": [],
+      "winterEvidence": "none",
+      "fruitCount": 78,
+      "harvestWeightG": 122,
+      "grade": "E",
+      "verified": true,
+      "limits": "LA source des « 40 500 vs 90 000 lux » : sous palmiers à huile de 2 et 4 ans ; Pulai Putih sous palmiers de 2 ans = 77,65 fruits et 122 g par plante ; un ombrage tropical à ≈ 40 000 lux reste bien plus lumineux qu'une fenêtre d'hiver",
+      "id": "obs-shading-darmawansyah-2026-lux",
+      "cultivar": "Bonita, Ori 212, Pulai Putih, deux lignées (C. frutescens)",
+      "species": "frutescens",
+      "sourceIds": [
+        "ipb-173229"
+      ],
+      "quote": "daytime light intensity under shade averaged 40,541 lux, while in conditions without shade, it reached 90,258 lux"
     }
   ],
   "shortlist": [
-    { "cultivarId": "apache-f1", "cultivar": "Apache F1", "species": "annuum", "group": "lowLightWinter", "observationIds": ["obs-apache-rhs", "obs-apache-clef-winter", "obs-apache-hatch-munich-window", "obs-apache-werner-glazed-balcony", "obs-apache-north-window-munich"], "bestChain": ["F", "N"], "winterEvidence": "newFruitSet", "documentationState": "B", "caveat": "Preuve hivernale sur un cultivateur ; la « fenêtre nord de Munich » du brief n'est pas retrouvée dans les pages relues ; le fil munichois est un balcon vitré." },
-    { "cultivarId": "siberian-indoor-pepper", "cultivar": "Siberian Indoor Pepper (Sibirische Hauspaprika)", "species": "annuum", "group": "lowLightWinter", "observationIds": ["obs-shp-enibas-2009", "obs-shp-mph-description"], "bestChain": ["F", "N", "G"], "winterEvidence": "fruitGrowth", "documentationState": "B", "caveat": "> 80 fruits verts en février ≠ fruits mûrs : la maturation hivernale reste à démontrer." },
-    { "cultivarId": "sweet-banana", "cultivar": "Sweet Banana", "species": "annuum", "group": "lowLightWinter", "observationIds": ["obs-sweet-banana-inca-2008", "obs-sweet-banana-inca-autumn-fail"], "bestChain": ["F", "N", "G"], "winterEvidence": "newFruitSet", "documentationState": "B", "caveat": "Un cultivateur, une saison ; maturité du fruit de mars non suivie ; échec de G l'automne précédent." },
-    { "cultivarId": "rocoto-peru", "cultivar": "Rocoto Peru", "species": "pubescens", "group": "lowLightWinter", "observationIds": ["obs-rocoto-peru-tampere-2012"], "bestChain": ["G", "M"], "winterEvidence": "fruitMaturation", "documentationState": "B", "caveat": "Fruits noués avant ; floraison stoppée sous 10 °C ; cellier à fenêtre à ≈ 15 °C, pas une pièce à vivre. Ne jamais présenter comme N en décembre." },
-    { "cultivarId": "aji-mochero", "cultivar": "Aji Mochero (Limón chinense)", "species": "chinense", "group": "provenWindow", "observationIds": ["obs-aji-mochero-spicemad-2020", "obs-aji-mochero-spicemad-2021", "obs-aji-mochero-spicemad-2023", "obs-limon-chinense-mph"], "bestChain": ["F", "N", "G", "M"], "winterEvidence": "newFruitSet", "documentationState": "B", "caveat": "Deux cultivateurs indépendants (GB, DE), plusieurs saisons — candidat A ; l'hiver repose sur une déclaration générale de mph ; Spicemad la cultive en serre en 2025. Homonymie avec Aji Limón baccatum." },
-    { "cultivarId": "malawi-birds-eye", "cultivar": "Malawi Bird's Eye", "species": "annuum", "group": "provenWindow", "observationIds": ["obs-malawi-spicemad-2021", "obs-malawi-spicemad-2022", "obs-malawi-spicemad-2024-porch", "obs-malawi-spicemad-2025"], "bestChain": ["F", "N", "G", "M"], "winterEvidence": "none", "documentationState": "B", "caveat": "Un cultivateur, ≥ 3 saisons, petits pots, plusieurs vagues ; la plante hivernée de 2024 était dans le porche." },
-    { "cultivarId": "mako-akokosrade", "cultivar": "Mako Akokosrade", "species": "chinense", "group": "provenWindow", "observationIds": ["obs-mako-spicemad-2020", "obs-mako-spicemad-2022", "obs-mako-spicemad-2024-2025-porch-greenhouse"], "bestChain": ["F", "N", "G", "M"], "winterEvidence": "none", "documentationState": "B", "caveat": "Répétition longitudinale chez un seul cultivateur ; déplacée en porche puis en serre en 2024-2025." },
-    { "cultivarId": "peruvian-white-habanero", "cultivar": "Peruvian White Habanero", "species": "chinense", "group": "provenWindow", "observationIds": ["obs-pwh-spicemad-2020", "obs-pwh-spicemad-2022", "obs-pwh-spicemad-2024-big-pot"], "bestChain": ["F", "N", "G", "M"], "winterEvidence": "none", "documentationState": "B", "caveat": "Un cultivateur, ≥ 3 saisons ; 2024 = fruits sous-dimensionnés en 9 L sous faible lumière ; serre en 2025." },
-    { "cultivarId": "prairie-fire", "cultivar": "Prairie Fire", "species": "annuum", "group": "compactWindow", "observationIds": ["obs-prairie-fire-rhs", "obs-prairie-fire-lucero96"], "bestChain": [], "winterEvidence": "none", "documentationState": "C", "caveat": "Recommandation RHS (AGM) ≠ démonstration F/N/M hivernale ; plantes chargées et hivernage : brief, non relus." },
-    { "cultivarId": "purple-tiger", "cultivar": "Purple Tiger / Trifetti", "species": "annuum", "group": "compactWindow", "observationIds": ["obs-purple-tiger-clef-winter"], "bestChain": ["F", "N"], "winterEvidence": "newFruitSet", "documentationState": "B", "caveat": "La meilleure preuve hivernale repose sur un cultivateur." },
-    { "cultivarId": "aji-limon", "cultivar": "Aji Limón / Lemon Drop", "species": "baccatum", "group": "longSeason", "observationIds": ["obs-aji-lemon-spicemad-2021", "obs-aji-limon-birmingham-2021"], "bestChain": ["F", "N", "G", "M"], "winterEvidence": "none", "documentationState": "B", "caveat": "Le cas de Birmingham (≈ 30 fruits mûrs fin mai après hivernage) n'a pas été relu. Ne pas confondre avec Aji Mochero « Limón »." },
-    { "cultivarId": "cayenne-gold", "cultivar": "Cayenne Gold / Golden", "species": "annuum", "group": "longSeason", "observationIds": ["obs-cayenne-gold-clef-winter"], "bestChain": ["F", "N"], "winterEvidence": "newFruitSet", "documentationState": "B", "caveat": "Un cultivateur ; moins répliqué qu'Apache ; pas une certitude universelle." }
+    {
+      "cultivarId": "apache-f1",
+      "cultivar": "Apache F1",
+      "species": "annuum",
+      "group": "lowLightWinter",
+      "observationIds": [
+        "obs-apache-rhs",
+        "obs-apache-clef-winter",
+        "obs-apache-hatch-munich-window",
+        "obs-apache-werner-glazed-balcony",
+        "obs-apache-north-window-munich",
+        "obs-apache-dowding-winter-2013",
+        "obs-apache-imacari-friend"
+      ],
+      "bestChain": [
+        "F",
+        "N",
+        "G",
+        "M"
+      ],
+      "winterEvidence": "fruitMaturation",
+      "documentationState": "B",
+      "caveat": "Quatre témoignages indépendants (Clef ; forum Charles Dowding, GB, hivernée avec fruits mûris de novembre à mai ; HatchChileFestival, fenêtre nord Munich, floraison seule ; ami d'imacari, seconde main) : dossier le mieux répliqué, candidat A si une observation datée précise la nouaison hivernale. Le fil munichois 1295 est un balcon vitré ; RHS = grade C."
+    },
+    {
+      "cultivarId": "siberian-indoor-pepper",
+      "cultivar": "Siberian Indoor Pepper (Sibirische Hauspaprika)",
+      "species": "annuum",
+      "group": "lowLightWinter",
+      "observationIds": [
+        "obs-shp-enibas-2009",
+        "obs-shp-mph-description",
+        "obs-shp-abramis-multi-year"
+      ],
+      "bestChain": [
+        "F",
+        "N",
+        "G",
+        "M"
+      ],
+      "winterEvidence": "fruitGrowth",
+      "documentationState": "B",
+      "caveat": "enibas 2009 : > 80 fruits VERTS en février, maturation hivernale non démontrée ; Abramis (≥ 5 saisons) : récolte de juillet à décembre sur rebord, LED non mentionnée ; ORF et mph : recommandation. Piquant et goût jugés modestes."
+    },
+    {
+      "cultivarId": "sweet-banana",
+      "cultivar": "Sweet Banana",
+      "species": "annuum",
+      "group": "lowLightWinter",
+      "observationIds": [
+        "obs-sweet-banana-inca-2008",
+        "obs-sweet-banana-inca-autumn-fail",
+        "obs-sweet-banana-steph-newfoundland"
+      ],
+      "bestChain": [
+        "F",
+        "N",
+        "G"
+      ],
+      "winterEvidence": "newFruitSet",
+      "documentationState": "B",
+      "caveat": "Deux cultivateurs indépendants (Finlande 2008 : F février → N mars, maturité non suivie, échec de G l'automne d'avant ; Terre-Neuve 2023 : « highest yields » sur fenêtre sans lumière, saison non dite). Goût jugé décevant deux fois."
+    },
+    {
+      "cultivarId": "rocoto-peru",
+      "cultivar": "Rocoto Peru",
+      "species": "pubescens",
+      "group": "lowLightWinter",
+      "observationIds": [
+        "obs-rocoto-peru-tampere-2012",
+        "obs-rocoto-peru-tampere-2010-tubes"
+      ],
+      "bestChain": [
+        "F",
+        "N",
+        "G",
+        "M"
+      ],
+      "winterEvidence": "newFruitSet",
+      "documentationState": "B",
+      "caveat": "Cellier à hautes fenêtres sud à ≈ 18 °C (10 °C en gel), pas une pièce à vivre ; nouaison continue jusqu'en novembre puis floraison stoppée sous 10 °C ; ≈ 50 fruits rouges mi-novembre, derniers mûrs en février. RÉSERVE FORTE : ce cellier était équipé de tubes fluorescents en 2010-2011 ; le billet de novembre 2012 dit sans éclairage — à confirmer."
+    },
+    {
+      "cultivarId": "aji-mochero",
+      "cultivar": "Aji Mochero (Limón chinense)",
+      "species": "chinense",
+      "group": "provenWindow",
+      "observationIds": [
+        "obs-aji-mochero-spicemad-2019",
+        "obs-aji-mochero-spicemad-2020",
+        "obs-aji-mochero-spicemad-2020-aug",
+        "obs-aji-mochero-spicemad-2021",
+        "obs-aji-mochero-spicemad-2023",
+        "obs-limon-chinense-mph"
+      ],
+      "bestChain": [
+        "F",
+        "N",
+        "G",
+        "M"
+      ],
+      "winterEvidence": "newFruitSet",
+      "documentationState": "B",
+      "caveat": "Cinq saisons sur fenêtre chez Spicemad (2019-2023, dont cuisine avec soleil seulement de 15 h au coucher) + mph en Allemagne (fenêtre sud, 3e année) : deux cultivateurs indépendants — candidat A ; l'hiver repose sur une déclaration générale de mph ; en serre chez Spicemad en 2025. Homonymie avec Aji Limón baccatum."
+    },
+    {
+      "cultivarId": "malawi-birds-eye",
+      "cultivar": "Malawi Bird's Eye",
+      "species": "annuum",
+      "group": "provenWindow",
+      "observationIds": [
+        "obs-malawi-spicemad-2019",
+        "obs-malawi-spicemad-2021",
+        "obs-malawi-spicemad-2022",
+        "obs-malawi-spicemad-2024-porch",
+        "obs-malawi-spicemad-2025"
+      ],
+      "bestChain": [
+        "F",
+        "N",
+        "G",
+        "M"
+      ],
+      "winterEvidence": "none",
+      "documentationState": "B",
+      "caveat": "Un cultivateur, 5 saisons sur fenêtre (2019, 2021, 2022, 2025 ; 2024 hivernée 3 L puis porche), petits pots 3-5 L, plusieurs vagues ; premiers mûrs dès juillet."
+    },
+    {
+      "cultivarId": "mako-akokosrade",
+      "cultivar": "Mako Akokosrade",
+      "species": "chinense",
+      "group": "provenWindow",
+      "observationIds": [
+        "obs-mako-spicemad-2019",
+        "obs-mako-spicemad-2020",
+        "obs-mako-spicemad-2022",
+        "obs-mako-spicemad-2024-2025-porch-greenhouse"
+      ],
+      "bestChain": [
+        "F",
+        "N",
+        "G",
+        "M"
+      ],
+      "winterEvidence": "none",
+      "documentationState": "B",
+      "caveat": "Répétition longitudinale chez un seul cultivateur (2019, 2020, 2022 sur fenêtre) ; porche puis serre en 2024-2025."
+    },
+    {
+      "cultivarId": "peruvian-white-habanero",
+      "cultivar": "Peruvian White Habanero",
+      "species": "chinense",
+      "group": "provenWindow",
+      "observationIds": [
+        "obs-pwh-spicemad-2020",
+        "obs-pwh-spicemad-2022",
+        "obs-pwh-spicemad-2024-big-pot"
+      ],
+      "bestChain": [
+        "F",
+        "N",
+        "G",
+        "M"
+      ],
+      "winterEvidence": "none",
+      "documentationState": "B",
+      "caveat": "Un cultivateur, ≥ 3 saisons ; 2024 = fruits sous-dimensionnés en 9 L sous faible lumière ; serre en 2025."
+    },
+    {
+      "cultivarId": "prairie-fire",
+      "cultivar": "Prairie Fire",
+      "species": "annuum",
+      "group": "compactWindow",
+      "observationIds": [
+        "obs-prairie-fire-rhs",
+        "obs-prairie-fire-lucero96"
+      ],
+      "bestChain": [],
+      "winterEvidence": "none",
+      "documentationState": "C",
+      "caveat": "Recommandation RHS (AGM) ≠ démonstration F/N/M hivernale ; plantes chargées et hivernage : brief, non relus."
+    },
+    {
+      "cultivarId": "purple-tiger",
+      "cultivar": "Purple Tiger / Trifetti",
+      "species": "annuum",
+      "group": "compactWindow",
+      "observationIds": [
+        "obs-purple-tiger-clef-winter",
+        "obs-purple-tiger-southdevon-claim"
+      ],
+      "bestChain": [
+        "F",
+        "N"
+      ],
+      "winterEvidence": "newFruitSet",
+      "documentationState": "B",
+      "caveat": "La meilleure preuve hivernale repose sur un cultivateur."
+    },
+    {
+      "cultivarId": "aji-limon",
+      "cultivar": "Aji Limón / Lemon Drop",
+      "species": "baccatum",
+      "group": "longSeason",
+      "observationIds": [
+        "obs-aji-lemon-spicemad-2021",
+        "obs-aji-limon-birmingham-2021"
+      ],
+      "bestChain": [
+        "F",
+        "N",
+        "G",
+        "M"
+      ],
+      "winterEvidence": "none",
+      "documentationState": "B",
+      "caveat": "Le cas de Birmingham (≈ 30 fruits mûrs fin mai après hivernage) n'a pas été relu. Ne pas confondre avec Aji Mochero « Limón »."
+    },
+    {
+      "cultivarId": "cayenne-gold",
+      "cultivar": "Cayenne Gold / Golden",
+      "species": "annuum",
+      "group": "longSeason",
+      "observationIds": [
+        "obs-cayenne-gold-clef-winter"
+      ],
+      "bestChain": [
+        "F",
+        "N"
+      ],
+      "winterEvidence": "newFruitSet",
+      "documentationState": "B",
+      "caveat": "Un cultivateur ; moins répliqué qu'Apache ; pas une certitude universelle."
+    }
   ],
   "secondaryCandidates": [
-    { "cultivar": "Demon Red", "species": "annuum", "observationIds": ["obs-demon-red-chilliking"], "documentationState": "C" },
-    { "cultivar": "Orange Habanero", "species": "chinense", "observationIds": ["obs-orange-habanero-spicemad-2021"], "documentationState": "B" },
-    { "cultivar": "Papa Joe's Scotch Bonnet", "species": "chinense", "observationIds": ["obs-papa-joes-spicemad-2022"], "documentationState": "B" },
-    { "cultivar": "Aribibi Gusano", "species": "chinense", "observationIds": [], "documentationState": "B", "note": "Spicemad 2020, fenêtre d'étage 5 L, « very prolific » ; fiche variété non relue" },
-    { "cultivar": "Aji Largo", "species": "pubescens", "observationIds": ["obs-aji-largo-spicemad-2020"], "documentationState": "B" },
-    { "cultivar": "Dorset Naga", "species": "chinense", "observationIds": ["obs-dorset-naga-spicemad-2021"], "documentationState": "B" },
-    { "cultivar": "Fatalii", "species": "chinense", "observationIds": ["obs-fatalii-spicemad-2024"], "documentationState": "B" },
-    { "cultivar": "Jalapeño M", "species": "annuum", "observationIds": ["obs-jalapeno-m-spicemad-2022"], "documentationState": "B" },
-    { "cultivar": "Tabasco", "species": "frutescens", "observationIds": ["obs-tabasco-spicemad-2022"], "documentationState": "B" },
-    { "cultivar": "Ring of Fire", "species": "annuum", "observationIds": ["obs-ring-of-fire-spicemad-2022-2025"], "documentationState": "B", "note": "ajouté hors brief" },
-    { "cultivar": "C. annuum var. minimum", "species": "annuum", "observationIds": ["obs-annuum-minimum-hatch-munich"], "documentationState": "B" },
-    { "cultivar": "Jasmina White", "species": "annuum", "observationIds": ["obs-jasmina-white-lauser"], "documentationState": "B" },
-    { "cultivar": "Black Pearl", "species": "annuum", "observationIds": ["obs-black-pearl-chris"], "documentationState": "B" },
-    { "cultivar": "Pequin de Ischia", "species": "annuum", "observationIds": [], "documentationState": "C", "note": "recommandé par mph (chili-pepper 76, 1639, hot-pain 16466)" },
-    { "cultivar": "Hontaka", "species": "annuum", "observationIds": [], "documentationState": "C", "note": "recommandé par mph (chili-pepper 76)" },
-    { "cultivar": "Thai / Thai Dragon", "species": "annuum", "observationIds": [], "documentationState": "C", "note": "mph (76, 1639), Lucero96 (37007)" },
-    { "cultivar": "Super Chilli", "species": "annuum", "observationIds": [], "documentationState": "D" },
-    { "cultivar": "Cherry Bomb", "species": "annuum", "observationIds": [], "documentationState": "D" },
-    { "cultivar": "NuMex Twilight", "species": "annuum", "observationIds": [], "documentationState": "D", "note": "Sea Spring Seeds, page produit non relue" },
-    { "cultivar": "Rooster Spur", "species": "annuum", "observationIds": [], "documentationState": "D", "note": "Sea Spring Plants, page produit non relue" },
-    { "cultivar": "Stumpy", "species": "annuum", "observationIds": [], "documentationState": "D", "note": "Sea Spring Seeds, page produit non relue" },
-    { "cultivar": "Basket of Fire", "species": "annuum", "observationIds": [], "documentationState": "D", "note": "Plants4Presents, page produit non relue" },
-    { "cultivar": "Heat n' Neat", "species": "annuum", "observationIds": [], "documentationState": "D", "note": "Spicemad 2020 : fenêtre d'étage et cuisine, 5 L ; résultat non relu" },
-    { "cultivar": "Rocoto San Isidro", "species": "pubescens", "observationIds": [], "documentationState": "D", "note": "chez Spicemad : dehors puis serre, jamais sur fenêtre dans les pages relues" },
-    { "cultivar": "Aji Cristal", "species": "baccatum", "observationIds": [], "documentationState": "D" },
-    { "cultivar": "Inca Red Drop", "species": "baccatum", "observationIds": [], "documentationState": "D", "note": "Spicemad 2020-2021, serre et lieu non précisé" },
-    { "cultivar": "Early Jalapeño", "species": "annuum", "observationIds": [], "documentationState": "D" },
-    { "cultivar": "Santa Fe", "species": "annuum", "observationIds": [], "documentationState": "D" },
-    { "cultivar": "Black Hungarian", "species": "annuum", "observationIds": [], "documentationState": "D" },
-    { "cultivar": "Bolivian Rainbow", "species": "annuum", "observationIds": [], "documentationState": "D" },
-    { "cultivar": "Ecuador Purple", "species": "annuum", "observationIds": [], "documentationState": "D" },
-    { "cultivar": "Champion", "species": "baccatum", "observationIds": [], "documentationState": "D" },
-    { "cultivar": "Cajamarca", "species": "baccatum", "observationIds": [], "documentationState": "D", "note": "Spicemad 2020 : en serre" },
-    { "cultivar": "Chinese Pot Chilli", "species": "annuum", "observationIds": [], "documentationState": "D" },
-    { "cultivar": "Rocoto M2", "species": "pubescens", "observationIds": [], "documentationState": "D", "note": "brief : génotype qui noue là où Rocoto M1 fleurit sans nouer ; source non relue" },
-    { "cultivar": "Scotch Bonnet Brown", "species": "chinense", "observationIds": [], "documentationState": "D" },
-    { "cultivar": "X-Strain", "species": "chinense", "observationIds": [], "documentationState": "D" },
-    { "cultivar": "Petit Marseillais", "species": "annuum", "observationIds": [], "documentationState": "D" },
-    { "cultivar": "Jimmy Nardello", "species": "annuum", "observationIds": [], "documentationState": "D" }
+    {
+      "cultivar": "Demon Red",
+      "species": "annuum",
+      "observationIds": [
+        "obs-demon-red-chilliking",
+        "obs-demon-red-rocketgardens-claim"
+      ],
+      "documentationState": "C",
+      "note": "allégation Rocket Gardens « récolte jusqu'au milieu de l'hiver » = vendeur, pas preuve"
+    },
+    {
+      "cultivar": "Orange Habanero",
+      "species": "chinense",
+      "observationIds": [
+        "obs-orange-habanero-spicemad-2021"
+      ],
+      "documentationState": "B"
+    },
+    {
+      "cultivar": "Papa Joe's Scotch Bonnet",
+      "species": "chinense",
+      "observationIds": [
+        "obs-papa-joes-spicemad-2022"
+      ],
+      "documentationState": "B"
+    },
+    {
+      "cultivar": "Aribibi Gusano",
+      "species": "chinense",
+      "observationIds": [
+        "obs-aribibi-spicemad-2020"
+      ],
+      "documentationState": "B"
+    },
+    {
+      "cultivar": "Aji Largo",
+      "species": "pubescens",
+      "observationIds": [
+        "obs-aji-largo-spicemad-2020"
+      ],
+      "documentationState": "B"
+    },
+    {
+      "cultivar": "Dorset Naga",
+      "species": "chinense",
+      "observationIds": [
+        "obs-dorset-naga-spicemad-2021"
+      ],
+      "documentationState": "B"
+    },
+    {
+      "cultivar": "Fatalii",
+      "species": "chinense",
+      "observationIds": [
+        "obs-fatalii-spicemad-2024"
+      ],
+      "documentationState": "B"
+    },
+    {
+      "cultivar": "Jalapeño M",
+      "species": "annuum",
+      "observationIds": [
+        "obs-jalapeno-m-spicemad-2019",
+        "obs-jalapeno-m-spicemad-2022"
+      ],
+      "documentationState": "B"
+    },
+    {
+      "cultivar": "Tabasco",
+      "species": "frutescens",
+      "observationIds": [
+        "obs-tabasco-spicemad-2022"
+      ],
+      "documentationState": "B"
+    },
+    {
+      "cultivar": "Ring of Fire",
+      "species": "annuum",
+      "observationIds": [
+        "obs-ring-of-fire-spicemad-2022-2025"
+      ],
+      "documentationState": "B",
+      "note": "ajouté hors brief"
+    },
+    {
+      "cultivar": "C. annuum var. minimum",
+      "species": "annuum",
+      "observationIds": [
+        "obs-annuum-minimum-hatch-munich",
+        "obs-annuum-minimum-jolokiachello"
+      ],
+      "documentationState": "B"
+    },
+    {
+      "cultivar": "Jasmina White",
+      "species": "annuum",
+      "observationIds": [
+        "obs-jasmina-white-lauser"
+      ],
+      "documentationState": "B"
+    },
+    {
+      "cultivar": "Black Pearl",
+      "species": "annuum",
+      "observationIds": [
+        "obs-black-pearl-chris"
+      ],
+      "documentationState": "B"
+    },
+    {
+      "cultivar": "Pequin de Ischia",
+      "species": "annuum",
+      "observationIds": [],
+      "documentationState": "C",
+      "note": "recommandé par mph (chili-pepper 76, 1639, hot-pain 16466)"
+    },
+    {
+      "cultivar": "Hontaka",
+      "species": "annuum",
+      "observationIds": [],
+      "documentationState": "C",
+      "note": "recommandé par mph (chili-pepper 76)"
+    },
+    {
+      "cultivar": "Thai / Thai Dragon",
+      "species": "annuum",
+      "observationIds": [],
+      "documentationState": "C",
+      "note": "mph (76, 1639), Lucero96 (37007)"
+    },
+    {
+      "cultivar": "Super Chilli",
+      "species": "annuum",
+      "observationIds": [
+        "obs-super-chilli-mse-2008"
+      ],
+      "documentationState": "B"
+    },
+    {
+      "cultivar": "Cherry Bomb",
+      "species": "annuum",
+      "observationIds": [],
+      "documentationState": "D",
+      "note": "Chilifoorumi 153 (Oulu) : avis négatif (fruits minuscules, sans piquant), lumière artificielle probable — hors scénario"
+    },
+    {
+      "cultivar": "NuMex Twilight",
+      "species": "annuum",
+      "observationIds": [
+        "obs-numex-twilight-stumpy-seaspring-claim"
+      ],
+      "documentationState": "C",
+      "note": "page produit Sea Spring relue"
+    },
+    {
+      "cultivar": "Rooster Spur",
+      "species": "annuum",
+      "observationIds": [],
+      "documentationState": "D",
+      "note": "Sea Spring Plants, page produit non relue"
+    },
+    {
+      "cultivar": "Stumpy",
+      "species": "annuum",
+      "observationIds": [
+        "obs-numex-twilight-stumpy-seaspring-claim"
+      ],
+      "documentationState": "C",
+      "note": "page produit Sea Spring relue"
+    },
+    {
+      "cultivar": "Basket of Fire",
+      "species": "annuum",
+      "observationIds": [],
+      "documentationState": "D",
+      "note": "Plants4Presents, page produit non relue"
+    },
+    {
+      "cultivar": "Heat n' Neat",
+      "species": "annuum",
+      "observationIds": [],
+      "documentationState": "D",
+      "note": "Spicemad 2020 : fenêtre d'étage et cuisine, 5 L ; résultat non relu"
+    },
+    {
+      "cultivar": "Rocoto San Isidro",
+      "species": "pubescens",
+      "observationIds": [],
+      "documentationState": "D",
+      "note": "chez Spicemad : dehors puis serre, jamais sur fenêtre dans les pages relues"
+    },
+    {
+      "cultivar": "Aji Cristal",
+      "species": "baccatum",
+      "observationIds": [],
+      "documentationState": "D"
+    },
+    {
+      "cultivar": "Inca Red Drop",
+      "species": "baccatum",
+      "observationIds": [
+        "obs-inca-red-drop-chilivaari-2008"
+      ],
+      "documentationState": "B",
+      "note": "Chilivaari, fenêtre sud, Tampere"
+    },
+    {
+      "cultivar": "Early Jalapeño",
+      "species": "annuum",
+      "observationIds": [
+        "obs-early-jalapeno-finland-2010"
+      ],
+      "documentationState": "B",
+      "note": "résultat marginal (3 fruits, chute de fleurs)"
+    },
+    {
+      "cultivar": "Santa Fe",
+      "species": "annuum",
+      "observationIds": [],
+      "documentationState": "D"
+    },
+    {
+      "cultivar": "Black Hungarian",
+      "species": "annuum",
+      "observationIds": [],
+      "documentationState": "D",
+      "note": "recommandés (Mayachili, hot-pain 7960) pour balcon et fenêtre, sans expérience"
+    },
+    {
+      "cultivar": "Bolivian Rainbow",
+      "species": "annuum",
+      "observationIds": [],
+      "documentationState": "D",
+      "note": "recommandés (Mayachili, hot-pain 7960) pour balcon et fenêtre, sans expérience"
+    },
+    {
+      "cultivar": "Ecuador Purple",
+      "species": "annuum",
+      "observationIds": [],
+      "documentationState": "D",
+      "note": "recommandés (Mayachili, hot-pain 7960) pour balcon et fenêtre, sans expérience"
+    },
+    {
+      "cultivar": "Champion",
+      "species": "baccatum",
+      "observationIds": [],
+      "documentationState": "D"
+    },
+    {
+      "cultivar": "Cajamarca",
+      "species": "baccatum",
+      "observationIds": [],
+      "documentationState": "D",
+      "note": "Spicemad 2020 : en serre"
+    },
+    {
+      "cultivar": "Chinese Pot Chilli",
+      "species": "annuum",
+      "observationIds": [],
+      "documentationState": "D"
+    },
+    {
+      "cultivar": "Rocoto M2",
+      "species": "pubescens",
+      "observationIds": [
+        "obs-rocoto-m2-chilivaari-2009"
+      ],
+      "documentationState": "B",
+      "note": "Chilivaari 2009, rebord sud ; le contraste avec M1 non retrouvé"
+    },
+    {
+      "cultivar": "Scotch Bonnet Brown",
+      "species": "chinense",
+      "observationIds": [],
+      "documentationState": "D"
+    },
+    {
+      "cultivar": "X-Strain",
+      "species": "chinense",
+      "observationIds": [],
+      "documentationState": "D"
+    },
+    {
+      "cultivar": "Petit Marseillais",
+      "species": "annuum",
+      "observationIds": [
+        "obs-petit-marseillais-steph"
+      ],
+      "documentationState": "B"
+    },
+    {
+      "cultivar": "Jimmy Nardello",
+      "species": "annuum",
+      "observationIds": [
+        "obs-jimmy-nardello-steph"
+      ],
+      "documentationState": "B"
+    },
+    {
+      "cultivar": "Chocolate Habanero",
+      "species": "chinense",
+      "observationIds": [
+        "obs-chocolate-habanero-spicemad-2019"
+      ],
+      "documentationState": "B",
+      "note": "ajouté hors brief : Spicemad 2019 et 2024 sur fenêtre 5 L"
+    },
+    {
+      "cultivar": "Golden Limón (sélection)",
+      "species": "chinense",
+      "observationIds": [
+        "obs-golden-limon-mph-south-drop"
+      ],
+      "documentationState": "B",
+      "note": "lignée de mph, pas un cultivar du commerce"
+    }
   ],
   "caseStudies": [
-    { "cultivar": "Super Chinense Yellow", "observationIds": ["obs-super-chinense-yellow-cutting"], "kind": "genotype-specific", "note": "Clone maintenu par bouturage depuis de nombreuses années ; fenêtre est, hiver, sans éclairage, fruits mûrs. Ne pas généraliser aux graines vendues sous un nom voisin." }
+    {
+      "cultivar": "Super Chinense Yellow",
+      "observationIds": [
+        "obs-super-chinense-yellow-cutting"
+      ],
+      "kind": "genotype-specific",
+      "note": "Hybride accidentel personnel de Hero, maintenu par bouturage depuis 2008 ; fenêtre de cuisine est, température ambiante, sans éclairage : fruits mûrs en hiver sur la plante hivernée, et boutures empotées en janvier fructifiant en quelques semaines (chili-pepper 1881, 4002). Preuve propre à ce clone : ne pas généraliser."
+    }
   ],
   "negativeResults": [
-    { "observationIds": ["obs-sweet-banana-inca-autumn-fail"], "verified": true, "summary": "Sweet Banana : fruits noués en automne desséchés à 5 cm quand la lumière baisse (G échoue après N)." },
-    { "observationIds": ["obs-rocoto-peru-tampere-2012"], "verified": true, "summary": "Rocoto Peru : floraison stoppée par des semaines sous 10 °C — c'est la température qui arrête F." },
-    { "observationIds": ["obs-candlelight-mutant-no-set"], "verified": true, "summary": "Candlelight Mutant : fleurit en intérieur, ne noue pas." },
-    { "observationIds": ["obs-pwh-spicemad-2024-big-pot"], "verified": true, "summary": "Peruvian White Habanero 2024 : pot de 9 L, plante énorme, fruits sous-dimensionnés — pot trop gros pour la lumière disponible." },
-    { "observationIds": ["obs-demon-red-chilliking"], "verified": true, "summary": "Demon Red, fenêtre nord : « unlikely to provide enough light for reliable fruiting » (avis de producteur)." },
-    { "observationIds": [], "verified": true, "summary": "Spicemad 2022 : « much better results growing chilli plants in a good quality greenhouse than indoors » ; rocotos jugés inadaptés en intérieur (mph) ; NuMex Suave et Aji Pineapple trop grands pour une fenêtre ; air sec → tétranyques et chute de fleurs." },
-    { "observationIds": [], "verified": false, "summary": "Brief, non relus : fenêtres est sans fructification hivernale ; Paprika Oro nettement retardé sans éclairage ; certains Habanero avec forte chute de fleurs ; Kashmiri Mirch chute de fleurs en fenêtre ombragée ; Panamanian chinense difficile en fenêtre est ; Rocoto M1 fleurit sans nouer ; grands fruits épais moins adaptés à un faible budget photonique." }
+    {
+      "observationIds": [
+        "obs-paprika-oro-no-light-delay"
+      ],
+      "verified": true,
+      "summary": "Paprika Oro sur fenêtre sans lumière (janvier-avril, printemps maussade) : ramification à 41 cm contre 13-18 cm sous lampe, aucune fleur au 30 avril — retard net, pas impossibilité."
+    },
+    {
+      "observationIds": [
+        "obs-east-window-no-winter-fruit"
+      ],
+      "verified": true,
+      "summary": "Fenêtre est seule (Autriche) : « pas de fruits en hiver, la lumière n'a pas suffi », production au printemps suivant."
+    },
+    {
+      "observationIds": [
+        "obs-aji-guaguao-spicemad-2019-fail",
+        "obs-lotha-bih-no-set-2011",
+        "obs-early-jalapeno-finland-2010"
+      ],
+      "verified": true,
+      "summary": "Aji Guaguao : ≈ 15 fruits sur rebord de cuisine, « unsuitable for indoors » ; Lotha Bih : un mois de fleurs sans nouer sur rebord ; Early Jalapeño à 4 h de soleil : chute de fleurs malgré pollinisation, 3 fruits."
+    },
+    {
+      "observationIds": [
+        "obs-sweet-banana-inca-autumn-fail"
+      ],
+      "verified": true,
+      "summary": "Sweet Banana : fruits noués en automne desséchés à 5 cm quand la lumière baisse (G échoue après N)."
+    },
+    {
+      "observationIds": [
+        "obs-rocoto-peru-tampere-2012"
+      ],
+      "verified": true,
+      "summary": "Rocoto Peru : floraison stoppée par des semaines sous 10 °C — c'est la température qui arrête F."
+    },
+    {
+      "observationIds": [
+        "obs-candlelight-mutant-no-set"
+      ],
+      "verified": true,
+      "summary": "Candlelight Mutant : fleurit en intérieur, ne noue pas."
+    },
+    {
+      "observationIds": [
+        "obs-pwh-spicemad-2024-big-pot"
+      ],
+      "verified": true,
+      "summary": "Peruvian White Habanero 2024 : pot de 9 L, plante énorme, fruits sous-dimensionnés — pot trop gros pour la lumière disponible."
+    },
+    {
+      "observationIds": [
+        "obs-demon-red-chilliking"
+      ],
+      "verified": true,
+      "summary": "Demon Red, fenêtre nord : « unlikely to provide enough light for reliable fruiting » (avis de producteur)."
+    },
+    {
+      "observationIds": [],
+      "verified": true,
+      "summary": "Spicemad 2022 : « much better results growing chilli plants in a good quality greenhouse than indoors » ; rocotos jugés inadaptés en intérieur (mph) ; NuMex Suave et Aji Pineapple trop grands pour une fenêtre ; air sec → tétranyques et chute de fleurs."
+    },
+    {
+      "observationIds": [],
+      "verified": false,
+      "summary": "Brief, non relus ou non retrouvés : certains Habanero avec forte chute de fleurs ; Kashmiri Mirch chute de fleurs en fenêtre ombragée ; Panamanian chinense difficile en fenêtre est ; Rocoto M1 fleurit sans nouer (M2 noue) ; grands fruits épais moins adaptés à un faible budget photonique. Retrouvés et vérifiés depuis : fenêtre est sans fruits d'hiver, Paprika Oro retardé."
+    },
+    {
+      "observationIds": [
+        "obs-golden-limon-mph-south-drop"
+      ],
+      "verified": true,
+      "summary": "Golden Limón sur fenêtre sud : chute de fleurs par CHALEUR estivale derrière la vitre (mph) — le sud n'est pas toujours mieux."
+    }
   ]
 }

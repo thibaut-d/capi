@@ -1,6 +1,6 @@
 # Sources — Produire des fruits derrière une baie vitrée (axe `WINDOW_NATURAL_LIGHT_PRODUCTION`)
 
-Recherche du 2026-09-19 : 97 URL (34 relues, 63 non) sur la **production de fruits derrière une fenêtre ou une baie
+Recherche du 2026-09-19 : 97 URL (83 relues, 14 non) sur la **production de fruits derrière une fenêtre ou une baie
 vitrée ordinaire, sans éclairage artificiel**. Synthèse et règles dans
 [window-production-notes.md](../../../../docs/content/window-production-notes.md) ; observations
 structurées dans [window-production-evidence.json](../../../../docs/content/window-production-evidence.json)
@@ -18,21 +18,21 @@ institutionnelle ou professionnelle · D plausibilité · E preuve indirecte exp
 
 ## 1. RHS (Royaume-Uni)
 
-- [Chilli peppers — grow your own](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — institution · RHS · s.d. · anglais
-  · Relue : non
-  · Cultivars : guide générique
-  · Environnement : rebord de fenêtre ensoleillé, serre, extérieur après les gelées
-  · F-N-G-M : aucune observation ; conseils de culture
+- [Chilli peppers — grow your own](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — institution · RHS · s.d. · anglais ★★★
+  · Relue : oui — `obs-rhs-gyo-compact-windowsill`
+  · Cultivars : six AGM — Apache, Fuego, Hot Thai, Hungarian Hot Wax, Loco, Prairie Fire
+  · Environnement : « Compact varieties can also be grown on a sunny windowsill indoors » ; mais « grow and crop best in a greenhouse, polytunnel, conservatory or coldframe »
+  · F-N-G-M : aucune observation ; pas de pollinisation traitée
   · LED : inconnu
-  · Limites : cadre général, grade C au mieux ; à relire pour la formulation exacte sur la fenêtre
+  · Limites : grade **C** ; la fenêtre est un second choix explicite
 
 - [Chilli peppers — plant bulletin (PDF)](https://www.rhs.org.uk/plants/pdfs/plant-trials-and-awards/plant-bulletins/chilli-peppers.pdf) — institution · RHS, essais et AGM · s.d. · anglais
-  · Relue : non
+  · Relue : non — **HTTP 404** (URL à retrouver sur le site RHS)
   · Cultivars : cultivars AGM, dont Apache et Prairie Fire (brief)
   · Environnement : essais RHS (serre), recommandations
-  · F-N-G-M : aucune observation de fenêtre
+  · F-N-G-M : aucune observation de fenêtre attendue
   · LED : non applicable
-  · Limites : les essais RHS ne sont pas des cultures sur fenêtre ; grade C
+  · Limites : grade C
 
 - [Capsicum annuum 'Prairie Fire'](https://www.rhs.org.uk/plants/346584/capsicum-annuum-prairie-fire/details) — institution · RHS · s.d. · anglais ★★★
   · Relue : oui — `obs-prairie-fire-rhs`
@@ -50,13 +50,13 @@ institutionnelle ou professionnelle · D plausibilité · E preuve indirecte exp
   · LED : inconnu
   · Limites : grade **C**
 
-- [RHS Badminton Flower Show 2026 — grow your own](https://www.rhs.org.uk/shows-events/rhs-badminton-flower-show/news/2026/grow-your-own) — institution · RHS · 2026 · anglais
-  · Relue : non
-  · Cultivars : inconnu
-  · Environnement : article d'actualité, potager ; mention de piments sur fenêtre (brief)
-  · F-N-G-M : aucune observation attendue
+- [RHS Badminton Flower Show 2026 — grow your own](https://www.rhs.org.uk/shows-events/rhs-badminton-flower-show/news/2026/grow-your-own) — institution / presse · RHS, conseils d'Amrit Madhoo (South Devon Chilli Farm) · 2026 · anglais
+  · Relue : oui — `obs-rhs-gyo-compact-windowsill`
+  · Cultivars : Prairie Fire — « small, compact bushy cultivar like 'Prairie Fire' will suit a sunny windowsill » ; Jalapeño « relatively fast to grow »
+  · Environnement : fenêtre ensoleillée ; « avoid trying to cultivate chillis outdoors unless you have a greenhouse »
+  · F-N-G-M : aucune observation
   · LED : inconnu
-  · Limites : grade C au mieux
+  · Limites : grade C
 
 ## 2. Spicemad — guide et journaux (pays de Galles du Nord, ≈ 53° N)
 
@@ -74,16 +74,21 @@ chilli plants in a good quality greenhouse than indoors ».
   · LED : semis à la lumière naturelle selon la saison
   · Limites : porte sur le démarrage, pas sur la production
 
-- [Chilli plant update 25th July 2019](https://www.spicemad.com/2019/07/chilli-plant-update-25th-july-2019.html) — journal · Spicemad · 2019 · anglais
-  · Relue : non
-  · Cultivars : inconnu (saison 2019 : Aji Mochero, Peruvian White Habanero, Malawi Bird's Eye d'après les fiches variétés qui montrent des photos depuis mars 2019)
-  · Environnement : fenêtres, porche, serre — à préciser
-  · F-N-G-M : à extraire
-  · LED : inconnu
-  · Limites : non relue
+- [Chilli plant update 25th July 2019](https://www.spicemad.com/2019/07/chilli-plant-update-25th-july-2019.html) — journal · Spicemad · 2019 · anglais ★★
+  · Relue : oui — `obs-aji-mochero-spicemad-2019`, `obs-malawi-spicemad-2019`, `obs-mako-spicemad-2019`, `obs-jalapeno-m-spicemad-2019`, `obs-chocolate-habanero-spicemad-2019`, `obs-aji-guaguao-spicemad-2019-fail`
+  · Cultivars : Aji Mochero « has set a lot of fruit and is growing really well on a kitchen windowsill » ; Malawi Bird's Eye ×2 « living happily on a kitchen windowsill and are loaded with pods », premiers mûrs récoltés ; Mako Akokosrade fenêtre de chambre, « flowers are producing a lot of pollen » ; Jalapeño M ×2 rebord de palier 5 L, fruits ; Ring of Fire palier 5 L ; Chocolate Habanero chambre 5 L noue ; Habanero Numero Diez cuisine, noue ; **Aji Guaguao cuisine : 2 petits fruits, « unsuitable for indoors »** ; Yellow Jelly Bean chambre 7 L
+  · Environnement : fenêtres de cuisine, chambre, palier ; porche ; serre ; jardin
+  · F-N-G-M : N et M (Malawi) sur fenêtre fin juillet
+  · LED : aucune
+  · Limites : première saison documentée de la série
 
-- [Archives août 2019](https://www.spicemad.com/2019/08/) — journal · Spicemad · 2019 · anglais
-  · Relue : non · Cultivars, environnement, F-N-G-M : à extraire · LED : inconnu · Limites : non relue
+- [Archives août 2019](https://www.spicemad.com/2019/08/) — journal · Spicemad · 2019 · anglais ★★
+  · Relue : oui — `obs-aji-mochero-spicemad-2019`, `obs-malawi-spicemad-2019`, `obs-mako-spicemad-2019`
+  · Cultivars : **Aji Mochero, rebord de cuisine « 3 PM–sunset sun »** ; Mako Akokosrade fenêtre de chambre 7 L, fruits mûrs goûtés, « a definite keeper » ; Malawi Bird's Eye « starting to ripen up », refleurit, « always a good producer » ; Jalapeño M « mini pod factories » ; Ring of Fire premiers mûrs ; Chocolate Habanero brûlé par le soleil derrière la vitre puis rétabli ; Aji Guaguao ≈ 15 fruits (« if we reach 20 then I'll open a bottle of champagne ! »)
+  · Environnement : mauvais été britannique ; « If I had a large greenhouse then all C. chinense varieties would be grown in pots no smaller than 10-litres »
+  · F-N-G-M : M sur fenêtre (Mako, Malawi, Ring of Fire)
+  · LED : aucune
+  · Limites : un cultivateur
 
 - [Archives mai 2020](https://www.spicemad.com/2020/05/) — journal · Spicemad · 2020 · anglais ★★
   · Relue : oui — `obs-aji-mochero-spicemad-2020`, `obs-mako-spicemad-2020`, `obs-pwh-spicemad-2020`
@@ -93,8 +98,13 @@ chilli plants in a good quality greenhouse than indoors ».
   · LED : non mentionnée
   · Limites : les plantes peuvent avoir été déplacées ensuite
 
-- [Chilli plant update 15th August 2020](https://www.spicemad.com/2020/08/chilli-plant-update-15th-august-2020.html) — journal · Spicemad · 2020 · anglais
-  · Relue : non · Cultivars : saison 2020 (ci-dessus) · F-N-G-M : à extraire (état mi-août) · LED : inconnu · Limites : non relue
+- [Chilli plant update 15th August 2020](https://www.spicemad.com/2020/08/chilli-plant-update-15th-august-2020.html) — journal · Spicemad · 2020 · anglais ★★
+  · Relue : oui — `obs-aji-mochero-spicemad-2020-aug`, `obs-aribibi-spicemad-2020`
+  · Cultivars : Aji Mochero rebord de palier et fenêtre de cuisine, « picked the first ripe chillies… 10 days ago », « the one on the right gets less sun and is ahead of its counterpart » ; Aribibi Gusano fenêtre de chambre 5 L, plusieurs fruits mûrs ; Mako premiers mûrs ; Ring of Fire cuisine puis déplacé, 20 fruits de plus ; Inca Red Drop porche et jardin ; Chocolate Habanero porche ≈ 40 fruits
+  · Environnement : fenêtres, porche, serre, jardin
+  · F-N-G-M : M sur fenêtre début août (Mochero, Aribibi)
+  · LED : aucune
+  · Limites : un cultivateur
 
 - [Chilli plant update 24th September 2020](https://www.spicemad.com/2020/09/chilli-plant-update-24th-september-2020.html) — journal · Spicemad · 2020 · anglais ★★
   · Relue : oui — `obs-pwh-spicemad-2020`, `obs-aji-mochero-spicemad-2020`, `obs-mako-spicemad-2020`, `obs-aji-largo-spicemad-2020`
@@ -137,7 +147,12 @@ chilli plants in a good quality greenhouse than indoors ».
   · Limites : un cultivateur
 
 - [The 2024 chilli growing season has begun](https://www.spicemad.com/2024/02/the-2024-chilli-growing-season-has-begun.html) — journal · Spicemad · 2024 · anglais
-  · Relue : non · Cultivars : semis 2024 · Environnement : démarrage (hors scénario) · F-N-G-M : aucun attendu · LED : inconnu · Limites : sert au contexte (plantes hivernées ?)
+  · Relue : oui — `obs-malawi-spicemad-2024-porch`
+  · Cultivars : semis 2024 (Moruga, Chocolate Habanero, Mako, Papa Joe's, PWH, Orange Habanero, Aji Largo, San Isidro, Fatalii…) ; **deux plantes hivernées en intérieur : Aji Largo 5 L et Malawi Bird's Eye 3 L**, défeuillées puis en repousse
+  · Environnement : propagateur chauffant pour la germination ; rien sur la lumière
+  · F-N-G-M : aucun (démarrage)
+  · LED : non mentionnée
+  · Limites : les deux hivernées finissent au porche et dehors en 2024
 
 - [Chilli plant update 18th August 2024](https://www.spicemad.com/2024/08/chilli-plant-update-18th-august-2024.html) — journal · Spicemad · 2024 · anglais ★★
   · Relue : oui — `obs-pwh-spicemad-2024-big-pot`, `obs-fatalii-spicemad-2024`, `obs-malawi-spicemad-2024-porch`, `obs-mako-spicemad-2024-2025-porch-greenhouse`
@@ -188,20 +203,45 @@ chilli plants in a good quality greenhouse than indoors ».
   · LED : inconnu
   · Limites : idem ; la preuve est dans les journaux 2020, 2022, 2024
 
-- [Malawi Bird's Eye](https://www.spicemad.com/p/malawi-birds-eye.html) — fiche variété · Spicemad · s.d. · anglais
-  · Relue : non · Cultivars : Malawi Bird's Eye · Environnement : à vérifier (les journaux disent fenêtre de chambre puis cuisine) · F-N-G-M : voir journaux · LED : inconnu
+- [Malawi Bird's Eye](https://www.spicemad.com/p/malawi-birds-eye.html) — fiche variété · Spicemad · 2017-2022 · anglais
+  · Relue : oui
+  · Cultivars : « a compact bushy variety », « grow well in small pots », « excellent yields », fruits ≈ 2,5 cm
+  · Environnement : non précisé sur la fiche (photos 2017-2022)
+  · F-N-G-M : rien d'explicite ; la preuve est dans les journaux 2019-2025
+  · LED : inconnu
+  · Limites : fiche descriptive
 
-- [Aribibi Gusano](https://www.spicemad.com/p/aribibi-gusano.html) — fiche variété · Spicemad · s.d. · anglais
-  · Relue : non · Cultivars : Aribibi Gusano · Environnement : fenêtre d'étage 5 L en 2020 (journal) · F-N-G-M : « very prolific » 2020 · LED : inconnu
+- [Aribibi Gusano](https://www.spicemad.com/p/aribibi-gusano.html) — fiche variété · Spicemad · 2012-2020 · anglais
+  · Relue : oui
+  · Cultivars : « compact bushy growth habit », « masses of wrinkled, caterpillar-shaped chillies »
+  · Environnement : non précisé sur la fiche
+  · F-N-G-M : rien d'explicite ; voir journaux 2020 (fenêtre de chambre 5 L, fruits mûrs)
+  · LED : inconnu
+  · Limites : fiche descriptive
 
-- [Aji Largo](https://www.spicemad.com/p/aji-largo.html) — fiche variété · Spicemad · s.d. · anglais
-  · Relue : non · Cultivars : Aji Largo (C. pubescens) · Environnement : 7 L fenêtre de chambre 2020, dehors et serre ensuite · F-N-G-M : voir journaux · LED : inconnu
+- [Aji Largo](https://www.spicemad.com/p/aji-largo.html) — fiche variété · Spicemad · 2020-2021 · anglais ★★
+  · Relue : oui
+  · Cultivars : Aji Largo (C. pubescens, Loja, 2 060 m) — « performs very well outdoors here in North Wales » et **« performs reasonably well indoors providing it receives adequate light and some help with flower pollination »** ; « an easy Capsicum pubescens variety to grow »
+  · Environnement : dehors et intérieur
+  · F-N-G-M : rien de daté sur la fiche ; voir journaux
+  · LED : inconnu
+  · Limites : la plante d'intérieur produit nettement moins que celles du jardin (journaux)
 
-- [Orange Habanero](https://www.spicemad.com/p/orange-habanero.html) — fiche variété · Spicemad · s.d. · anglais
-  · Relue : non · Cultivars : Orange Habanero · Environnement : fenêtre de chambre 5 L (2021, 2024, 2025), porche 2022, serre 2023 et fin 2025 · F-N-G-M : voir journaux · LED : inconnu
+- [Orange Habanero](https://www.spicemad.com/p/orange-habanero.html) — fiche variété · Spicemad · s.d. · anglais ★★
+  · Relue : oui
+  · Cultivars : « compact bushy growth habit », « the plants also have the perfect growth habit for indoor growing » ; « If you're new to growing chillies and are looking for a Habanero variety to grow indoors then you won't go far wrong with this old classic! »
+  · Environnement : intérieur recommandé
+  · F-N-G-M : rien de daté ; voir journaux 2021 (5 L fenêtre de chambre, ≈ 30 fruits), 2024, 2025
+  · LED : inconnu
+  · Limites : recommandation d'un cultivateur (C) adossée à ses propres journaux (B)
 
-- [Papa Joe's Scotch Bonnet](https://www.spicemad.com/p/papa-joes-scotch-bonnet.html) — fiche variété · Spicemad · s.d. · anglais
-  · Relue : non · Cultivars : Papa Joe's Scotch Bonnet · Environnement : fenêtre de chambre 7 L 2022, fenêtre 5 L 2024, rebord 2025 · F-N-G-M : voir journaux · LED : inconnu
+- [Papa Joe's Scotch Bonnet](https://www.spicemad.com/p/papa-joes-scotch-bonnet.html) — fiche variété · Spicemad · 2022 · anglais
+  · Relue : oui
+  · Cultivars : Papa Joe's Scotch Bonnet ; description, origine, goût ; photos mars → septembre 2022
+  · Environnement : non précisé sur la fiche
+  · F-N-G-M : rien d'explicite ; voir journaux 2022, 2024, 2025 (fenêtre de chambre 7 L, fenêtre 5 L, rebord)
+  · LED : inconnu
+  · Limites : fiche descriptive
 
 ## 4. Forums allemands et autrichiens
 
@@ -272,14 +312,29 @@ expérimenté) y recommande les mêmes compactes. « Limón » chinense chez mph
   · LED : non
   · Limites : hors scénario ; illustre G → M hivernal au froid
 
-- [Capsicum annuum v. minimum](https://chiliforum.hot-pain.de/threads/capsicum-annuum-v-minimum.28180/) — forum · inconnu · s.d. · allemand
-  · Relue : non · Cultivars : C. annuum var. minimum · Environnement : fenêtre (brief) · F-N-G-M : à extraire · LED : inconnu · Limites : complète `obs-annuum-minimum-hatch-munich`
+- [Capsicum annuum v. minimum](https://chiliforum.hot-pain.de/threads/capsicum-annuum-v-minimum.28180/) — forum · Tobias, Amkebo, Jolokiachello · 2016-2018 · allemand ★★
+  · Relue : oui — `obs-annuum-minimum-jolokiachello`
+  · Cultivars : var. minimum — Tobias : « wächst sehr kompakt, wird etwa 30cm in jede Richtung », motte tenant dans 3 L, fruits ≈ 1,5 cm dressés ; **Jolokiachello : « Trägt jedes Jahr unzählige Beeren », 1 L de terre depuis le début, « kannst wirklich überall hinstelln wo etwas Licht ist », hiverne et refructifie** ; Amkebo : terrasse l'été, fenêtre ou LED l'hiver
+  · Environnement : fenêtre 2-3 L conseillés, 5 L dehors
+  · F-N-G-M : M répété sur plusieurs années (Jolokiachello), saison non datée
+  · LED : non précisée
+  · Limites : « très faible besoin de lumière » est une impression, pas une mesure
 
-- [Wer züchtet hier Bonsai-Chili (C. annuum var. minimum)](https://chili-pepper.de/threads/wer-zuechtet-hier-bonsai-chili-c-annuum-var-minimum.4954/) — forum · inconnu · s.d. · allemand
-  · Relue : non · Cultivars : var. minimum · Environnement : fenêtre / bonsaï · F-N-G-M : à extraire · LED : inconnu
+- [Wer züchtet hier Bonsai-Chili (C. annuum var. minimum)](https://chili-pepper.de/threads/wer-zuechtet-hier-bonsai-chili-c-annuum-var-minimum.4954/) — forum · Solaris, Spicy, Nadine · s.d. · allemand
+  · Relue : oui
+  · Cultivars : lignée des Pouilles (Solaris) : ≈ 20 × 20 cm, « unter +12 ℃ gehen diese Pflanzen ein », **« blühen ungefähr von April bis August und dann erst im nächsten Jahr wieder »**, supporte > 40 °C ; Spicy : peu d'entretien
+  · Environnement : pots, bac surélevé ; pas de fenêtre d'hiver
+  · F-N-G-M : floraison saisonnière avril-août seulement — pas de fructification hivernale
+  · LED : non
+  · Limites : contredit l'idée d'une var. minimum « toute saison » : dépend de la lignée
 
-- [Abschluss 2021/22 — page 3](https://chili-pepper.de/threads/abschluss-2021-22.1839/page-3) — forum · inconnu · 2022 · allemand
-  · Relue : non · Cultivars : bilan de saison, à identifier · Environnement : inconnu · F-N-G-M : à extraire · LED : inconnu · Limites : peut contenir le cas Super Chinense Yellow (bouture, fenêtre est) ou des contre-exemples — à vérifier
+- [Abschluss 2021/22 — page 3](https://chili-pepper.de/threads/abschluss-2021-22.1839/page-3) — forum · HatchChileFestival et al., Munich · 2022 · allemand
+  · Relue : oui
+  · Cultivars : Sibirische Hauspaprika — « Für Leute ohne Platz eine Empfehlung für die Fensterbank, auch über den Winter »
+  · Environnement : surtout balcon vitré (« Glasbalkon ») à Munich avec récolte d'hiver — hors scénario
+  · F-N-G-M : rien sur fenêtre
+  · LED : inconnu
+  · Limites : ni Super Chinense Yellow ni contre-exemples ici ; recommandation SHP = grade C
 
 - [Sibirische Hauspaprika](https://chili-pepper.de/threads/sibirische-hauspaprika.127/) — forum · mph · s.d. · allemand ★★
   · Relue : oui — `obs-shp-mph-description`
@@ -297,14 +352,24 @@ expérimenté) y recommande les mêmes compactes. « Limón » chinense chez mph
   · LED : non
   · Limites : un cultivateur ; 80 fruits verts ≠ 80 fruits mûrs
 
-- [Sibirischer Hauspaprika — mein Favorit](https://www.grillsportverein.de/forum/threads/sibirischer-hauspaprika-mein-favorit.278675/) — forum (barbecue) · inconnu · s.d. · allemand
-  · Relue : non · Cultivars : SHP · Environnement : fenêtre probable · F-N-G-M : à extraire · LED : inconnu · Limites : forum généraliste, grade B au mieux
+- [Sibirischer Hauspaprika — mein Favorit](https://www.grillsportverein.de/forum/threads/sibirischer-hauspaprika-mein-favorit.278675/) — forum (barbecue) · Abramis (Heiko), Südhanggriller, chili-sten · s.d. · allemand ★★
+  · Relue : oui — `obs-shp-abramis-multi-year`
+  · Cultivars : SHP — « Die Pflanze ist für die Fensterbankhaltung optimiert » ; 4-5 plantes par mètre de rebord en pots XL à basilic, avec du basilic ; **récolte de juillet à décembre, floraison et fructification continues jusqu'en novembre** ; semis en février ; lignée stable depuis 5 ans ; « mehr Schärfe als ich je in einem Jahr verbrauchen könnte » ; piquant 7/10 ; Südhanggriller : « pflegeleicht und ergiebig » mais goût peu distinctif
+  · Environnement : rebord de fenêtre ; aucune LED mentionnée
+  · F-N-G-M : F + N + G + M sur rebord, plusieurs saisons ; M en décembre
+  · LED : non mentionnée (non exclue)
+  · Limites : orientation inconnue ; hivernage pas encore tenté
 
 - [Sind Chili- oder Peperonipflanzen einjährig oder mehrjährig ?](https://www.chefkoch.de/forum/2%2C27%2C353771/Sind-Chili-oder-Peperonipflanzen-einjaehrig-oder-mehrjaehrig.html) — forum (cuisine) · inconnu · s.d. · allemand
   · Relue : non · Cultivars : inconnu (SHP probable, brief) · Environnement : hivernage sur fenêtre · F-N-G-M : à extraire · LED : inconnu · Limites : porte sur la pérennité, pas forcément sur la production
 
-- [ORF — help.orf.at, story 3204695](https://help.orf.at/stories/3204695/) — presse (Autriche) · ORF · s.d. · allemand
-  · Relue : non · Cultivars : inconnu (SHP ou piments de fenêtre, brief) · Environnement : fenêtre · F-N-G-M : à extraire · LED : inconnu · Limites : article grand public
+- [ORF — Chili auf der Fensterbank (help.orf.at)](https://help.orf.at/stories/3204695/) — presse · ORF, expert Michael Deutsch · s.d. · allemand
+  · Relue : oui
+  · Cultivars : Sibirischer Hauspaprika, « spécialement adapté à la fenêtre », petits fruits rouges, tolère mieux la faible lumière, piquant 6/10
+  · Environnement : semis sur fenêtre (« schon recht brutal » comme conditions), place la plus claire possible, 10-15 °C suffisent après levée ; sortie dehors début mai
+  · F-N-G-M : aucune — l'article traite du démarrage, pas de la fructification en hiver
+  · LED : non
+  · Limites : grade C ; hors scénario pour la production
 
 - [Neulingshilfe Tageslichtanbau 2015 — page 10](https://www.chiliforum.hot-pain.de/threads/neulingshilfe-tageslichtanbau-2015.24276/page-10) — forum · mph · février 2015 · allemand ★★
   · Relue : oui — `obs-limon-chinense-mph`
@@ -322,17 +387,37 @@ expérimenté) y recommande les mêmes compactes. « Limón » chinense chez mph
   · LED : non précisée
   · Limites : « Minichili » = cultivar non identifié
 
-- [Suche klein, buschig und scharf für den Balkon](https://chiliforum.hot-pain.de/threads/suche-klein-buschig-und-scharf-fuer-den-balkon.20197/) — forum · inconnu · s.d. · allemand
-  · Relue : non · Cultivars : compacts (brief) · Environnement : **balcon**, hors scénario · F-N-G-M : sans objet · LED : non · Limites : sert seulement aux recommandations de compacts (grade D)
+- [Suche klein, buschig und scharf für den Balkon](https://chiliforum.hot-pain.de/threads/suche-klein-buschig-und-scharf-fuer-den-balkon.20197/) — forum · imacari, Cloudybay, airball, Habbi Metal · s.d. · allemand ★
+  · Relue : oui — `obs-apache-imacari-friend`
+  · Cultivars : **Apache (imacari) : « Klein, buschig und 'ne Unmenge an Früchten » ; un ami la cultive toute l'année sur sa fenêtre depuis octobre avec production continue** ; Thai Hot (Cloudybay) ; Sarit Gat (airball, balcon) ; recommandations sans expérience : Pequin, Limon, Habanero White Bullet, Chupetinho, Bonsai
+  · Environnement : balcon sud 3 m² (hors scénario) ; l'Apache est le seul cas de fenêtre
+  · F-N-G-M : production continue rapportée de seconde main
+  · LED : inconnu
+  · Limites : témoignage indirect
 
-- [Hero's Sorten für 2021](https://chili-pepper.de/threads/hero-s-sorten-fuer-2021.1881/) — forum · Hero · 2021 · allemand
-  · Relue : non · Cultivars : liste de saison d'un cultivateur expérimenté (20 ans) · Environnement : inconnu · F-N-G-M : à extraire · LED : inconnu
+- [Hero's Sorten für 2021](https://chili-pepper.de/threads/hero-s-sorten-fuer-2021.1881/) — forum · Hero · 2021 · allemand ★★
+  · Relue : oui — `obs-super-chinense-yellow-cutting`
+  · Cultivars : **Super Chinense Yellow — « Am Ost-Küchenfenster, bei Zimmertemp, ohne Kunstlicht » : plante hivernée avec fruits mûrs en hiver (« macht die Pflanze sogar einige Früchte, die jetzt reife sind ») ; boutures enracinées dans l'eau, empotées en janvier, fruits en quelques semaines**
+  · Environnement : fenêtre de cuisine EST, température ambiante ; par ailleurs serre chauffée, aquarium, grow box (hors scénario)
+  · F-N-G-M : F + N + G + M en hiver sur fenêtre est — pour ce clone
+  · LED : non pour cette fenêtre
+  · Limites : génotype personnel maintenu par bouturage (voir fil 2024) — case study, ne pas généraliser
 
-- [2beers Saison 2020 — page 3](https://chili-pepper.de/threads/2beers-saison-2020-die-vorstellung-beginnt.1283/page-3) — forum · 2beers · 2020 · allemand
-  · Relue : non · Cultivars : à identifier · Environnement : inconnu · F-N-G-M : à extraire · LED : inconnu
+- [2beers Saison 2020 — page 3](https://chili-pepper.de/threads/2beers-saison-2020-die-vorstellung-beginnt.1283/page-3) — forum · HatchChileFestival (Munich) · 2020 · allemand ★★
+  · Relue : oui — `obs-apache-north-window-munich`
+  · Cultivars : **Apache ×3 sur rebord de fenêtre NORD, lumière réfléchie par l'immeuble d'en face, « Ich habe ja überhaupt kein KL mehr », floraison après 4 semaines** ; Habanero Orange hivernés en fleur après ≈ 2 semaines ; var. minimum : seulement de minuscules boutons dans les mêmes conditions
+  · Environnement : fenêtre nord, Munich, sans lumière artificielle
+  · F-N-G-M : **F** seulement dans cette page ; N, G, M non décrits — la « nouaison » du brief reste à vérifier sur les pages suivantes
+  · LED : non
+  · Limites : c'est LA source de l'« Apache fenêtre nord » ; elle prouve moins que le brief ne le disait
 
-- [Golden Limon F4/F5 — page 2](https://chili-pepper.de/threads/golden-limon-f4-f5.78/page-2) — forum · inconnu · s.d. · allemand
-  · Relue : non · Cultivars : Golden Limon (sélection F4/F5 dérivée de Limón chinense) · Environnement : intérieur probable · F-N-G-M : à extraire · LED : inconnu · Limites : lignée de sélection, pas un cultivar du commerce
+- [Golden Limon F4/F5 — page 2](https://chili-pepper.de/threads/golden-limon-f4-f5.78/page-2) — forum · mph · 2017-2018 · allemand ★★
+  · Relue : oui — `obs-golden-limon-mph-south-drop`
+  · Cultivars : Golden Limón (sélection F4/F5 issue de Limón chinense) — « ähnlichen Wuchs wie eine Limon, d.h. sie geht in die Breite und ist nur rund 50cm hoch » ; **sur fenêtre sud, chute de fleurs par la chaleur estivale, mph préférerait est ou ouest** ; 10 L suffisent ; fruits mûrs isolés fin d'été 2017 ; 51 fruits mûrs d'un coup en juillet 2018 (serre)
+  · Environnement : fenêtre sud, puis serre
+  · F-N-G-M : F + N + G + M en été sur fenêtre sud (2017)
+  · LED : non
+  · Limites : lignée de sélection, pas un cultivar du commerce ; le sud peut nuire par la chaleur
 
 - [Ganzjahresanbau indoor](https://chili-pepper.de/threads/ganzjahresanbau-indoor.76/) — forum · mph · s.d. · allemand ★★
   · Relue : oui
@@ -342,20 +427,45 @@ expérimenté) y recommande les mêmes compactes. « Limón » chinense chez mph
   · LED : non pour la fenêtre sud ; oui pour l'exemple Trinidad Hornet
   · Limites : grade C
 
-- [Welche Sorten geeignet ?](https://chiliforum.hot-pain.de/threads/welche-sorten-geeignet.7960/) — forum · inconnu · s.d. · allemand
-  · Relue : non · Cultivars : recommandations (brief) · Environnement : fenêtre probable · F-N-G-M : à extraire · LED : inconnu
+- [Welche Sorten geeignet ?](https://chiliforum.hot-pain.de/threads/welche-sorten-geeignet.7960/) — forum · Habbi Metal, Mayachili, Manfet · s.d. · allemand
+  · Relue : oui
+  · Cultivars : question d'un débutant pour balcon et fenêtre ; Mayachili : Sibirischer Hauspaprika (piquant 7), Jalapeño, Serrano, Cayenne, Alma, Dutch Red/Orange, Black Hungarian, Bolivian Rainbow, Ecuador Purple ; à éviter au début : baccatum (trop grands), pubescens (température), chinense (difficiles)
+  · Environnement : balcon et fenêtre
+  · F-N-G-M : aucune expérience datée
+  · LED : inconnu
+  · Limites : recommandations seulement (D)
 
-- [Low-Budget-Zusatzbeleuchtung für Bastler — eine Evolution](https://www.chiliforum.hot-pain.de/threads/low-budget-zusatzbeleuchtung-fuer-bastler-eine-evolution.43819/) — forum · inconnu · s.d. · allemand
-  · Relue : non · Cultivars : inconnu · Environnement : **éclairage d'appoint** — hors scénario · F-N-G-M : sans objet · LED : oui · Limites : utile seulement comme contre-point (ce que les gens ajoutent quand la fenêtre ne suffit pas ; Paprika Oro retardé sans éclairage, brief — à vérifier ici ou ailleurs)
+- [Low-Budget-Zusatzbeleuchtung für Bastler — eine Evolution](https://www.chiliforum.hot-pain.de/threads/low-budget-zusatzbeleuchtung-fuer-bastler-eine-evolution.43819/) — forum · inconnu · s.d. · allemand ★★
+  · Relue : oui — `obs-paprika-oro-no-light-delay`
+  · Cultivars : **Paprika Oro, trois plantes côte à côte sur fenêtre au 30 avril : « Links beleuchtet durch Relassy (erste Verzweigung 13 cm über dem Boden, insgesamt 4 Verzweigungen), Mitte Eigenbau (18 cm, 4), rechts ohne Kunstlicht (41 cm, 3) »** ; la plante sous lampe porte déjà des fruits, celle du milieu fleurit fort, celle sans lampe n'a aucune fleur ouverte
+  · Environnement : fenêtre, janvier-avril, printemps maussade
+  · F-N-G-M : F retardée sans lampe (retard, pas impossibilité)
+  · LED : comparaison avec / sans
+  · Limites : semis de fin d'hiver, pas une plante adulte ; c'est LA source du « Paprika Oro nettement retardé »
 
-- [Aussaat im Sommer im Freien](https://chiliforum.hot-pain.de/threads/aussaat-im-sommer-im-freien.13088/) — forum · inconnu · s.d. · allemand
-  · Relue : non · Cultivars : inconnu · Environnement : semis d'été dehors puis rentrée en hiver (brief) · F-N-G-M : à extraire · LED : inconnu
+- [Aussaat im Sommer im Freien](https://chiliforum.hot-pain.de/threads/aussaat-im-sommer-im-freien.13088/) — forum · Patrick.vie, Xiocolata, Klaus, Echeveria · s.d. · allemand (Autriche) ★★
+  · Relue : oui — `obs-east-window-no-winter-fruit`
+  · Cultivars : non précisés — semis fin mai sur balcon, rentrés fin septembre ; **« Da ich aber nur Ostfenster hab, wars mit Früchten im Wintern nix, dafür hat das Licht nicht gereicht »**, puis production abondante au printemps ; Klaus : sans lumière d'hiver suffisante, éclairage d'appoint nécessaire pour mûrir ; Echeveria : semis de janvier-février donne des fruits mûrs en novembre-décembre
+  · Environnement : fenêtre EST, hiver
+  · F-N-G-M : aucun fruit en hiver (négatif)
+  · LED : non
+  · Limites : c'est LA source du contre-exemple « fenêtre est » ; cultivars inconnus
 
-- [Rocotosorten für den Balkon](https://chili-pepper.de/threads/rocotosorten-fuer-den-balkon.463/) — forum · inconnu · s.d. · allemand
-  · Relue : non · Cultivars : rocotos, dont Rocoto M1 et M2 (brief : M1 fleurit sans nouer, M2 noue) · Environnement : balcon (hors scénario), peut-être fenêtre en hiver · F-N-G-M : à extraire · LED : inconnu · Limites : source probable du contre-exemple Rocoto M1
+- [Rocotosorten für den Balkon](https://chili-pepper.de/threads/rocotosorten-fuer-den-balkon.463/) — forum · Lauser, mph · s.d. · allemand
+  · Relue : oui
+  · Cultivars : rocotos pour balcon ; Lauser tente d'hiverner deux rocotos (une Catarina morte l'hiver précédent en intérieur) ; mph : les plants précoces déjà grands prennent beaucoup de place dedans
+  · Environnement : balcon (hors scénario) ; nuits > 30 °C empêchent la nouaison dehors
+  · F-N-G-M : rien sur fenêtre ; **le cas « Rocoto M1 fleurit sans nouer / M2 noue » du brief n'est pas ici**
+  · LED : inconnu
+  · Limites : source du contre-exemple M1 toujours à identifier
 
-- [20 Jahre Chilianbau — Hero's Sorten für 2024](https://chili-pepper.de/threads/20-jahre-chilianbau-hero-s-sorten-fuer-2024.4002/) — forum · Hero · 2024 · allemand
-  · Relue : non · Cultivars : liste 2024 · Environnement : inconnu · F-N-G-M : à extraire · LED : inconnu
+- [20 Jahre Chilianbau — Hero's Sorten für 2024](https://chili-pepper.de/threads/20-jahre-chilianbau-hero-s-sorten-fuer-2024.4002/) — forum · Hero · 2024 · allemand ★★
+  · Relue : oui — `obs-super-chinense-yellow-cutting`
+  · Cultivars : « Super Chinense » = **hybride accidentel personnel de Hero, maintenu depuis 2008 par boutures, pas par graines**, « eine gelbe Chinense » très performante ; « Am Wohnzimmer Fenster stehen noch einige übrig gebliebene » (quelques plantes restantes à la fenêtre du salon, sans détail)
+  · Environnement : surtout grow box (≈ 20 °C le jour, 17-18 °C la nuit) et serre — hors scénario
+  · F-N-G-M : rien de daté sur fenêtre ici
+  · LED : oui pour la grow box
+  · Limites : confirme le statut « clone » du cas Super Chinense Yellow
 
 ## 5. Finlande et pays nordiques
 
@@ -374,11 +484,21 @@ expérimenté) y recommande les mêmes compactes. « Limón » chinense chez mph
   · LED : oui (CFL)
   · Limites : ne pas citer comme preuve de fenêtre
 
-- [Chilifoorumi — topic 153](https://chilifoorumi.fi/index.php?topic=153.0) — forum · inconnu · s.d. · finnois
-  · Relue : non · autres champs : à extraire
+- [Chilifoorumi — topic 153](https://chilifoorumi.fi/index.php?topic=153.0) — forum · inconnu, Oulu · s.d. · finnois
+  · Relue : oui
+  · Cultivars : Cherry Bomb — avis négatif : plantes filantes, fruits bloqués petits (≈ 3 cm), « KAKSI VIIKKOA vievä 'vihreästä punaiseksi' » (deux semaines pour passer du vert au rouge), goût de poivron, sans piquant
+  · Environnement : intérieur, lumière artificielle probable (contexte) — hors scénario
+  · F-N-G-M : F, N, G, M mais résultat décevant
+  · LED : probable
+  · Limites : ne pas compter comme preuve de fenêtre
 
-- [Chilifoorumi — topic 7929, page 20](https://chilifoorumi.fi/index.php?PHPSESSID=9755baeb74a21559658658f6b6496e0f&topic=7929.20) — forum · inconnu · s.d. · finnois
-  · Relue : non · autres champs : à extraire · Limites : URL avec identifiant de session, à nettoyer
+- [Chilifoorumi — topic 7929, page 2](https://chilifoorumi.fi/index.php?PHPSESSID=9755baeb74a21559658658f6b6496e0f&topic=7929.20) — forum · inconnu · 2010 · finnois ★
+  · Relue : oui — `obs-early-jalapeno-finland-2010`
+  · Cultivars : **Early Jalapeño sur fenêtre sud (≈ 4 h de soleil direct), semis de juillet 2010 : une plante fait 3 fruits, les autres laissent tomber leurs fleurs malgré pollinisation au coton-tige ; premier fruit vert foncé 3-3,5 cm en septembre, peu piquant**
+  · Environnement : fenêtre sud, dedans-dehors
+  · F-N-G-M : F + N + G marginal ; M non suivi
+  · LED : non
+  · Limites : résultat marginal ; URL avec identifiant de session à nettoyer
 
 - [Chilifoorumi — topic 4405](https://chilifoorumi.fi/index.php?topic=4405.0) — forum · Inca · 30 mars 2008 · finnois ★★
   · Relue : oui — `obs-sweet-banana-inca-2008`, `obs-sweet-banana-inca-autumn-fail`
@@ -388,29 +508,69 @@ expérimenté) y recommande les mêmes compactes. « Limón » chinense chez mph
   · LED : non
   · Limites : un cultivateur, une saison ; réponses du forum : ajouter un tube fluorescent, miroirs
 
-- [Chilifoorumi — topic 2378, page 180](https://chilifoorumi.fi/index.php?topic=2378.180) — forum · inconnu · s.d. · finnois
-  · Relue : non · autres champs : à extraire
+- [Chilifoorumi — topic 2378, page 10](https://chilifoorumi.fi/index.php?topic=2378.180) — forum · Justiina (Helsinki) · s.d. · finnois
+  · Relue : oui
+  · Cultivars : Aji Amarillo, Catarina, Brasileira 3 Lobos, Lemon Drop, chinense — 9 plantes sur **balcon vitré** puis fenêtre sud, taillées sous 1 m, pots pleins de racines ; hivernage de survie, puis ajout d'une ampoule horticole (kasvi-ESL) sur quelques plantes pour tenter des fruits d'hiver
+  · Environnement : balcon vitré, fenêtre sud ; lampe ajoutée — hors scénario
+  · F-N-G-M : rien de démontré sans lampe
+  · LED : oui (partielle)
+  · Limites : fil d'hivernage, pas de production
 
-- [Chilifoorumi — topic 4107, page 160](https://chilifoorumi.fi/index.php?topic=4107.160) — forum · inconnu · s.d. · finnois
-  · Relue : non · autres champs : à extraire
+- [Chilifoorumi — topic 4107, page 9](https://chilifoorumi.fi/index.php?topic=4107.160) — forum · Chilivaari, Tampere · 2008 · finnois ★★
+  · Relue : oui — `obs-habanero-chilivaari-south-window-winter`, `obs-inca-red-drop-chilivaari-2008`
+  · Cultivars : **Habanero orange « Sisällä eteläikkunalla » (dedans, fenêtre sud) : première récolte en hiver** ; Inca Red Drop rempoté : « Multaan päästyään se aloitti melkein heti kukinnan » (fleurit presque aussitôt), fruits rapides ; annuums indiens sur balcon ; les plantes d'intérieur ont fructifié plus vite que celles du balcon ; **des pots de 1 L ont produit presque autant que de plus grands** ; déconseille d'hiverner les habaneros (fruits petits et médiocres ensuite)
+  · Environnement : fenêtre sud, Tampere, 2008
+  · F-N-G-M : M en hiver (habanero), nouaison non datée
+  · LED : non mentionnée ; à confirmer (tubes ailleurs chez l'auteur)
+  · Limites : témoignage rétrospectif
 
-- [Chilivaari — décembre 2010](https://chilivaari.blogspot.com/2010/12/) — blog · Chilivaari, Tampere · 2010 · finnois
-  · Relue : non · Cultivars : rocotos probables · Environnement : fenêtres, cellier vitré · F-N-G-M : à extraire · LED : inconnu
+- [Chilivaari — décembre 2010](https://chilivaari.blogspot.com/2010/12/) — blog · Chilivaari, Tampere · 2010 · finnois ★★
+  · Relue : oui — `obs-rocoto-peru-tampere-2010-tubes`
+  · Cultivars : **Rocoto Peru dans le cellier sous DEUX TUBES FLUORESCENTS 36 W + un peu de lumière extérieure, ≈ 16 °C** ; fruits mûrs, « Raakileitakin vielä, vaikka uusia ei ole kehittynyt muutamaan viikkoon » (encore des fruits verts, mais aucun nouveau depuis des semaines), floraison continue ; Habanero fenêtre sud de chambre avec un tube ; baccatums et rocotos à la fenêtre du salon ; Chinese Pot Chilli fenêtre d'entrée nord ; Aji Indian (3 ans) mûrit ses derniers fruits sous tubes
+  · Environnement : cellier éclairé aux tubes — HORS SCÉNARIO
+  · F-N-G-M : G + M sous tubes ; N à l'arrêt
+  · LED : oui (tubes fluorescents)
+  · Limites : montre que ce cellier a été éclairé artificiellement à un moment : réserve sur l'observation 2012
 
-- [Chilivaari — avril 2011](https://chilivaari.blogspot.com/2011/04/) — blog · Chilivaari · 2011 · finnois
-  · Relue : non · autres champs : à extraire
+- [Chilivaari — avril 2011](https://chilivaari.blogspot.com/2011/04/) — blog · Chilivaari, Tampere · 2011 · finnois ★★
+  · Relue : oui — `obs-habanero-chilivaari-south-window-winter`, `obs-lotha-bih-no-set-2011`
+  · Cultivars : cellier « sous 3 tubes fluorescents » plein de rocotos hivernés ; Rocoto Red Peruvian sur rebord de fenêtre, en brique de lait, fruits mûrs et nouveaux fruits en avril ; habanero en suspension sur fenêtre sud avec fruits mûrs ; Cajamarca fenêtre du salon, 15 fruits ; **Lotha Bih : un mois de fleurs sans nouer sur rebord** ; « Annuumeita en yleensä ole pitänyt talvisin kasvamassa » (je ne garde généralement pas d'annuum en croissance l'hiver) ; test d'ampoules 2700 K vs 5500 K (hors scénario)
+  · Environnement : fenêtres (sud, salon) et cellier éclairé
+  · F-N-G-M : M sur fenêtre au printemps ; échec de N (Lotha Bih)
+  · LED : tubes dans le cellier ; fenêtres a priori sans, à confirmer
+  · Limites : mélange de lieux éclairés et non éclairés
 
-- [Chilivaari — août 2009](https://chilivaari.blogspot.com/2009/08/) — blog · Chilivaari · 2009 · finnois
-  · Relue : non · autres champs : à extraire
+- [Chilivaari — août 2009](https://chilivaari.blogspot.com/2009/08/) — blog · Chilivaari, Tampere · 2009 · finnois
+  · Relue : oui — `obs-rocoto-m2-chilivaari-2009`
+  · Cultivars : **Rocoto M2 (pubescens de graines « surprise » de Fatalii) : « Kasvi on ollut koko ajan eteläisellä ikkunalaudalla » (sur le rebord de fenêtre sud depuis le début)** ; Aji Verde > 1 m dans un pot de 13 cm sur la fenêtre ; Inca Red Drop, Aji Indian, Aji Cristal, rocotos sur balcon
+  · Environnement : rebord sud ; balcon ; jardin
+  · F-N-G-M : plante productive sur rebord sud (été) ; « Talveksi pitää kaikki pitkät oksat karsia » (tout tailler avant l'hiver)
+  · LED : non mentionnée
+  · Limites : le contraste M1 / M2 du brief n'est pas ici
 
-- [Chilivaari — mai 2012](https://chilivaari.blogspot.com/2012/05/) — blog · Chilivaari · 2012 · finnois
-  · Relue : non · autres champs : à extraire
+- [Chilivaari — mai 2012](https://chilivaari.blogspot.com/2012/05/) — blog · Chilivaari, Tampere · 2012 · finnois ★★
+  · Relue : oui — `obs-rocoto-peru-tampere-2012`
+  · Cultivars : cellier (« varastohuoneessa ») : Rocoto Peru et Cajamarca hivernés, déjà 110 cm ; **hautes fenêtres côté sud, aucun tube mentionné en 2012** ; Rocoto Peru en boutons ; Alma Paprika sur rebord ; balcon : Aji Amarillo en fruits mûrs, PI 594136, Tasmanian Red ; « ilmeisesti kannattaa jatkossakin laittaa joku lajike marraskuussa kasvamaan »
+  · Environnement : cellier à fenêtres sud, rebords, balcon (chauffage nocturne)
+  · F-N-G-M : F (Rocoto Peru) en mai
+  · LED : tubes pour les semis seulement (hors scénario) ; aucun pour le cellier cette année-là
+  · Limites : ne tranche pas définitivement le statut lumineux du cellier en hiver 2012
 
-- [Chilivaari — juillet 2012](https://chilivaari.blogspot.com/2012/07/) — blog · Chilivaari · 2012 · finnois
-  · Relue : non · Limites : d'après 2013/02, les premiers fruits de la saison record du Rocoto Peru ont mûri fin juillet 2012 — à confirmer ici
+- [Chilivaari — juillet 2012](https://chilivaari.blogspot.com/2012/07/) — blog · Chilivaari, Tampere · 2012 · finnois ★★
+  · Relue : oui — `obs-rocoto-peru-tampere-2012`
+  · Cultivars : **Rocoto Peru (31 juillet) : cellier à grande fenêtre, sans lumière artificielle, 4e année, « suorastaan toista kymmentä kerralla » (une bonne dizaine de fruits d'un coup), plus grosse récolte jusque-là ; 6,5 L, 2e année sans rempotage, racines feutrées** ; Canario (pubescens) en suspension sur balcon, > 20 fruits ; Cherry Pepper balcon fruits mûrs ; les plantes du jardin surpassent nettement celles du balcon
+  · Environnement : cellier, balcon, jardin
+  · F-N-G-M : M en juillet (début de la saison record)
+  · LED : non
+  · Limites : « kuukauden pituinen kehitys » (≈ un mois de développement par fruit)
 
-- [Chilivaari — novembre 2012](https://chilivaari.blogspot.com/2012/11/) — blog · Chilivaari · 2012 · finnois
-  · Relue : non · Limites : « récolte record » du Rocoto Peru évoquée en novembre (d'après 2013/02) — à confirmer ici
+- [Chilivaari — novembre 2012](https://chilivaari.blogspot.com/2012/11/) — blog · Chilivaari, Tampere · 2012 · finnois ★★
+  · Relue : oui — `obs-rocoto-peru-tampere-2012`
+  · Cultivars : **Rocoto Peru, 4 ans, cellier frais à fenêtre SUD, ≈ 18 °C (10 °C en période de gel), sans éclairage d'appoint ; nouaison continue depuis le 31 juillet ; mi-novembre ≈ 50 fruits rouges sur les branches exposées au soleil + beaucoup de verts ; « Outo juttu. Melkeinpä olemattomalla ravinnolla, vedellä ja valolla tämä tekee satoa enemmän kuin tähän mennessä koskaan »** (sans engrais depuis août, arrosage irrégulier, hauteur d'homme) ; Aji Amarillo balcon : 500 g mûrs fin novembre ; Alma Paprika fenêtre du salon sous 2 × 36 W refleurit ; Aji Cristal cellier : première fleur 6 semaines après rentrée
+  · Environnement : cellier sud frais ; balcon vitré ; salon éclairé
+  · F-N-G-M : N + G + M jusqu'en novembre à ≈ 18 °C (Rocoto Peru) ; F (Aji Cristal)
+  · LED : non pour le cellier (déclaré) ; tubes au salon
+  · Limites : « sans éclairage » déclaré ici, tubes présents dans ce cellier en 2010-2011 — à confirmer
 
 - [Chilivaari — décembre 2012](https://chilivaari.blogspot.com/2012/12/) — blog · Chilivaari, Tampere (≈ 61,5° N) · décembre 2012 · finnois ★★
   · Relue : oui — `obs-rocoto-peru-tampere-2012`
@@ -439,10 +599,20 @@ expérimenté) y recommande les mêmes compactes. « Limón » chinense chez mph
   · Limites : grade **C** ; contre-exemple explicite pour la fenêtre nord
 
 - [Demon Red chilli pot plant](https://southdevonchillifarm.co.uk/products/demon-red-chilli-pot-plant) — pépiniériste · South Devon Chilli Farm · s.d. · anglais
-  · Relue : non · Cultivars : Demon Red · Environnement : page produit, « windowsill » probable · F-N-G-M : aucune · LED : inconnu · Limites : grade C/D
+  · Relue : oui — `obs-demon-red-rocketgardens-claim`
+  · Cultivars : Demon Red — « bred specifically for container growing », 35 cm sans tuteur, « particularly well suited to windowsills, patios and balconies », « a very prolific fruiter », fruits ≈ 4 cm dressés, « starts fruiting about 70 days from potting on »
+  · Environnement : page produit
+  · F-N-G-M : aucune observation
+  · LED : inconnu
+  · Limites : grade C
 
 - [Chilli pepper Demon Red, autumn potted](https://www.rocketgardens.co.uk/product/veg-plants/spring-veg-plants/peppers-and-chillies/chilli-pepper-demon-red-autumn-potted/) — pépiniériste · Rocket Gardens · s.d. · anglais
-  · Relue : non · Cultivars : Demon Red · Environnement : page produit · F-N-G-M : aucune · LED : inconnu · Limites : grade C/D
+  · Relue : oui — `obs-demon-red-rocketgardens-claim`
+  · Cultivars : Demon Red — « This very dwarf variety was specially bred for growing on a windowsill », **« This plant will produce a good harvest of chillies throughout the autumn and winter months », « Can harvest until mid-winter »**, fruits 1-2 cm, « good access to warmth and sunshine »
+  · Environnement : plant empoté vendu en automne pour la fenêtre
+  · F-N-G-M : aucune observation — **allégation commerciale de récolte hivernale**
+  · LED : inconnu
+  · Limites : grade C au mieux ; exemple type de ce qu'on ne convertit pas en preuve
 
 - [Recommend small chilli plants](https://www.growfruitandveg.co.uk/grapevine/forum/on-the-plot/vegging-out/41367-recommend-small-chilli-plants) — forum · inconnu · s.d. · anglais
   · Relue : non · Cultivars : compacts recommandés (brief) · Environnement : fenêtre probable · F-N-G-M : à extraire · LED : inconnu
@@ -463,37 +633,79 @@ expérimenté) y recommande les mêmes compactes. « Limón » chinense chez mph
   · Relue : non — domaine inaccessible · autres champs : à extraire
 
 - [NuMex Twilight chilli seed](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/numex-twilight-chilli-seed/) — pépiniériste · Sea Spring Seeds (Dorset) · s.d. · anglais
-  · Relue : non · Cultivars : NuMex Twilight · Environnement : page produit (compact, pot) · F-N-G-M : aucune · LED : inconnu · Limites : grade C/D
+  · Relue : oui — `obs-numex-twilight-stumpy-seaspring-claim`
+  · Cultivars : NuMex Twilight — « The upright plants are ideal as edible ornamentals kept in a conservatory or on a sunny windowsill in the house », pots 1-5 L sans tuteur, fruits 2,5 cm violet → jaune → orange → rouge, ≈ 30 000 SHU
+  · Environnement : page produit
+  · F-N-G-M : aucune
+  · LED : inconnu
+  · Limites : grade C
 
-- [MoneySavingExpert — grow your own hunt, page 3](https://forums.moneysavingexpert.com/discussion/1035161/revisited-great-grow-your-own-hunt-share-your-top-tips-on-home-cultivation/p3) — forum généraliste · inconnu · s.d. · anglais
-  · Relue : non · Cultivars : à identifier · Environnement : fenêtre probable · F-N-G-M : à extraire · LED : inconnu · Limites : forum non spécialisé
+- [MoneySavingExpert — grow your own hunt, page 3](https://forums.moneysavingexpert.com/discussion/1035161/revisited-great-grow-your-own-hunt-share-your-top-tips-on-home-cultivation/p3) — forum généraliste · mcdogfood · 16 juillet 2008 · anglais ★
+  · Relue : oui — `obs-super-chilli-mse-2008`
+  · Cultivars : **Super Chilli — « this one variety called 'Super chilli' gives me four pounds of chilli peppers a year, and I've had it for 3 years now », « inside on a window sill »**
+  · Environnement : fenêtre, sans détail
+  · F-N-G-M : M répété (≈ 1,8 kg/an, 3 ans) ; plante pérenne
+  · LED : inconnu
+  · Limites : aucune condition ; forum non spécialisé
 
 - [Rooster Spur chilli plant](https://seaspringplants.co.uk/product/rooster-spur-chilli-plant/) — pépiniériste · Sea Spring Plants · s.d. · anglais
-  · Relue : non · Cultivars : Rooster Spur · Environnement : page produit · F-N-G-M : aucune · LED : inconnu · Limites : grade C/D
+  · Relue : non — **HTTP 404**
+  · Cultivars : Rooster Spur · Environnement : page produit · F-N-G-M : aucune · LED : inconnu · Limites : grade C/D
 
 - [r/HotPeppers — luv8z9](https://www.reddit.com/r/HotPeppers/comments/luv8z9) — forum · inconnu · 2021 · anglais
   · Relue : non (Reddit inaccessible aux agents) · autres champs : à extraire à la main
 
-- [Stumpy chilli seed](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/stumpy-chilli-seed/) — pépiniériste · Sea Spring Seeds · s.d. · anglais
-  · Relue : non · Cultivars : Stumpy · Environnement : page produit · F-N-G-M : aucune · LED : inconnu · Limites : grade C/D
+- [Stumpy chilli seed](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/stumpy-chilli-seed/) — pépiniériste · Sea Spring Seeds (obtenteur) · s.d. · anglais
+  · Relue : oui — `obs-numex-twilight-stumpy-seaspring-claim`
+  · Cultivars : Stumpy — « grow only 12 to 17cm tall », pots 1-3 L, « perfect for growing where space is limited – sunny windowsills, small cold frames and crowded greenhouses », fruits 3 cm dressés, ≈ 27 000 SHU
+  · Environnement : page produit
+  · F-N-G-M : aucune
+  · LED : inconnu
+  · Limites : grade C
 
 - [Basket of Fire chilli](https://plants4presents.co.uk/basket-of-fire-chilli) — pépiniériste · Plants4Presents · s.d. · anglais
-  · Relue : non · Cultivars : Basket of Fire · Environnement : page produit · F-N-G-M : aucune · LED : inconnu · Limites : grade C/D
+  · Relue : non — **HTTP 403**
+  · Cultivars : Basket of Fire · Environnement : page produit · F-N-G-M : aucune · LED : inconnu · Limites : grade C/D
 
-- [Chilli trimming](https://forum.charlesdowding.co.uk/community/topic/chilli-trimming/) — forum · communauté Charles Dowding · s.d. · anglais
-  · Relue : non · Cultivars : à identifier · Environnement : taille / hivernage · F-N-G-M : à extraire · LED : inconnu · Limites : porte sur la taille
+- [Chilli trimming](https://forum.charlesdowding.co.uk/community/topic/chilli-trimming/) — forum · communauté Charles Dowding (Royaume-Uni) · 2013-2014 · anglais ★★
+  · Relue : oui — `obs-apache-dowding-winter-2013`
+  · Cultivars : **Apache hivernées sur rebord de fenêtre, taillées aux 2/3 en septembre 2013 (« a bit leggy as they had been on a windowsill »), « I now have another crop of chillies ripening well and they are still covered in flowers », puis « Trimmed chilli's that over wintered carried on fruiting and produced a fair crop of small but strong fruit over winter, which even ripened! »** ; récolte de novembre 2013 à mai 2014 ; une plante déplacée sur la fenêtre de salle de bain donne une première vague « bigger and more plentiful » (CO₂ ?)
+  · Environnement : rebords de fenêtre, deux fenêtres « of the same aspect » (orientation non dite), sans lampe
+  · F-N-G-M : F + N + G + M sur l'hiver (fullCycle probable ; dates de nouaison non détaillées)
+  · LED : non
+  · Limites : un cultivateur, une saison, orientation inconnue — mais preuve hivernale la plus complète du corpus pour Apache
 
-- [Open Source Plant Breeding forum — topic 816](https://opensourceplantbreeding.org/forum/index.php?topic=816.15) — forum · inconnu · s.d. · anglais
-  · Relue : non · Cultivars : à identifier · Environnement : inconnu · F-N-G-M : à extraire · LED : inconnu
+- [Open Source Plant Breeding forum — topic 816](https://opensourceplantbreeding.org/forum/index.php?topic=816.15) — forum · Steph S, Terre-Neuve (Canada, zone 4) · 4 août 2023 · anglais ★★
+  · Relue : oui — `obs-sweet-banana-steph-newfoundland`, `obs-jimmy-nardello-steph`, `obs-petit-marseillais-steph`
+  · Cultivars : **« Sweet Banana was one of the highest yields on my indoor windowsill pepper grow with no supplemental light »** (goût décevant) ; Jimmy Nardello « decent performance in low light/cool conditions » ; Petit Marseillais « early and productive » ; Frank's (poivron pointu très précoce)
+  · Environnement : fenêtre intérieure, climat frais, sans lumière d'appoint
+  · F-N-G-M : M (rendements) ; saison et orientation non dites
+  · LED : non
+  · Limites : second cultivateur indépendant pour Sweet Banana ; source des candidats Jimmy Nardello et Petit Marseillais
 
-- [Inferno Peppers — cultiver le piment en intérieur](https://www.inferno-peppers.fr/cultiver-piment-interieur) — producteur · Inferno Peppers (France) · s.d. · français
-  · Relue : non · Cultivars : inconnu · Environnement : intérieur, fenêtre et/ou lampe · F-N-G-M : à extraire · LED : inconnu · Limites : seule source francophone du corpus
+- [Inferno Peppers — cultiver le piment en intérieur](https://www.inferno-peppers.fr/cultiver-piment-interieur) — producteur · Inferno Peppers (France) · s.d. · français ★★
+  · Relue : oui — `obs-inferno-peppers-claim`
+  · Cultivars : calendrier de semis par espèce ; aucune variété de fenêtre
+  · Environnement : « Une fenêtre plein sud fait un travail remarquable : germination au chaud, jeunes plants trapus si vous tournez les pots régulièrement » ; **sans lampe, « le plant adulte végète, file et fleurit peu » ; « Semis parfaits, récolte modeste sans lampe horticole »** ; pollinisation : « Secouez délicatement les tiges chaque matin, quand les fleurs sont ouvertes »
+  · F-N-G-M : position générale : récolte modeste sans lampe
+  · LED : recommandée
+  · Limites : seule source française ; grade C ; contre-point utile
 
 - [Pelham Gardens — chilli grow guide](https://www.pelhamgardens.co.uk/grow-guide/chilli) — pépiniériste · Pelham Gardens · s.d. · anglais
-  · Relue : non · Cultivars : inconnu · Environnement : guide · F-N-G-M : aucune attendue · LED : inconnu · Limites : grade C
+  · Relue : oui — `obs-demon-red-rocketgardens-claim`
+  · Cultivars : « 'Demon Red' holds an RHS Award of Garden Merit and is a very dwarf variety bred specifically for a windowsill or patio pot » ; « 'Prairie Fire' also holds an AGM, similarly compact and bushy, with huge yields of small, very hot fruits »
+  · Environnement : « 6+ hours direct sun » ; « Heat-loving », serre ou abri préférés ; taper les fleurs contre la chute
+  · F-N-G-M : aucune observation
+  · LED : inconnu
+  · Limites : grade C
 
 - [Purple Tiger](https://southdevonchillifarm.co.uk/products/purple-tiger) — pépiniériste · South Devon Chilli Farm · s.d. · anglais
-  · Relue : non · Cultivars : Purple Tiger / Trifetti · Environnement : page produit, compact de fenêtre (brief) · F-N-G-M : aucune · LED : inconnu · Limites : grade C/D
+  · Relue : oui — `obs-purple-tiger-southdevon-claim`
+  · Cultivars : Purple Tiger (= Trifetti) — « A small (30cm), spreading plant with variegated white, purple and green leaves », « A stunning plant for a windowsill or patio », fruits 2 cm violets → rouges, ≈ 100 j après rempotage
+  · Environnement : page produit
+  · F-N-G-M : aucune
+  · LED : inconnu
+  · Limites : grade C
 
 ## 7. Preuves indirectes expérimentales (grade E)
 
@@ -513,8 +725,13 @@ expérimenté) y recommande les mêmes compactes. « Limón » chinense chez mph
   · LED : sans objet
   · Limites : indirect
 
-- [IPB repository — 111500](https://repository.ipb.ac.id/handle/123456789/111500) — mémoire / thèse · IPB University, Bogor (Indonésie) · s.d. · indonésien / anglais
-  · Relue : non · Cultivars : piments (cabai) sous ombrage · Environnement : d'après le brief, mesure sous palmiers à huile ≈ 40 500 lux contre ≈ 90 000 lux à découvert — **à confirmer que c'est bien cette référence** · F-N-G-M : à extraire · LED : sans objet · Limites : ombrage tropical ≠ fenêtre
+- [Response of 20 chili genotypes (C. annuum and C. frutescens) to low light intensity](https://repository.ipb.ac.id/handle/123456789/111500) — mémoire · Siahaan, G. F. (dir. Chozin, Syukur, Ritonga), IPB University · 2022 · anglais / indonésien ★★
+  · Relue : oui (résumé) — `obs-shading-siahaan-2022`
+  · Cultivars : 20 génotypes annuum et frutescens
+  · Environnement : 0 / 25 / 50 / 75 % d'ombrage, Bogor ; **« C. frutescens genotypes proved more tolerant to shading than C. annuum at 50% shade »** ; à 50 % les tolérants gardent une production élevée par un plus grand nombre de fruits (+18 %)
+  · F-N-G-M : production par plante ; pas de fenêtre
+  · LED : sans objet
+  · Limites : grade E ; ce n'est pas la source des « 40 500 lux » (c'est 173229)
 
 - [Growth diversity, total phenol and flavonoid of various cayenne pepper genotypes under shading stress](https://www.j-tropical-crops.com/index.php/agro/article/view/856) — article · Darmawansyah, Chozin, Santosa, Ritonga · 2025 · *Journal of Tropical Crop Science* 12(3) 536-547 ★★
   · Relue : oui — `obs-shading-darmawansyah-2025`
@@ -524,11 +741,26 @@ expérimenté) y recommande les mêmes compactes. « Limón » chinense chez mph
   · LED : sans objet
   · Limites : tropical, 50 % d'ombrage reste très lumineux
 
-- [IPB repository — 173229](https://repository.ipb.ac.id/handle/123456789/173229) — mémoire / thèse · IPB University · s.d. · indonésien / anglais
-  · Relue : non · Cultivars : piments sous ombrage · Environnement : inconnu · F-N-G-M : à extraire · LED : sans objet · Limites : indirect
+- [Adaptasi morfofisiologi dan mutu benih berbagai genotipe cabai rawit terhadap naungan pada sistem agroforestri kelapa sawit](https://repository.ipb.ac.id/handle/123456789/173229) — thèse · Darmawansyah (dir. Santosa, Chozin, Ritonga), IPB University · 2026 · indonésien ★★
+  · Relue : oui (résumé) — `obs-shading-darmawansyah-2026-lux`
+  · Cultivars : cinq génotypes de C. frutescens — F7.32190-5-2-2-1-4B, Bonita, Pulai Putih, Ori 212, F10-321290-25
+  · Environnement : sous palmiers à huile de 2 et 4 ans vs plein soleil ; **« daytime light intensity under shade averaged 40,541 lux, while in conditions without shade, it reached 90,258 lux »** — c'est LA source des 40 500 / 90 000 lux
+  · F-N-G-M : Pulai Putih sous palmiers de 2 ans : 77,65 fruits et 122,47 g par plante
+  · LED : sans objet
+  · Limites : grade E ; ombrage tropical à ≈ 40 000 lux ≫ fenêtre d'hiver
 
-- [Keunggulan cabai rawit merah Bonita IPB](https://dri.ipb.ac.id/ini-keunggulan-cabai-rawit-merah-bonita-ipb-university-varietas-non-hibrida-setara-hibrida/) — communiqué · IPB University · s.d. · indonésien
-  · Relue : non · Cultivars : Bonita (C. frutescens, variété non hybride tolérante à l'ombre) · Environnement : communiqué institutionnel · F-N-G-M : sans objet · LED : sans objet · Limites : promotion d'une variété, grade E/D
+- [Keunggulan cabai rawit merah Bonita IPB](https://dri.ipb.ac.id/ini-keunggulan-cabai-rawit-merah-bonita-ipb-university-varietas-non-hibrida-setara-hibrida/) — communiqué · IPB University (Prof. M. Syukur) · s.d. · indonésien
+  · Relue : oui
+  · Cultivars : Bonita IPB (C. frutescens, non hybride) — « produktivitas per tanaman mencapai 13-15 ton/ha dengan potensi hasil mencapai 20 ton/ha atau 1,1 kg/tanaman », ≈ 325 fruits par plante, récolte à 85-90 j
+  · Environnement : plaine à altitude ; **aucune mention d'ombrage ni de faible lumière**
+  · F-N-G-M : sans objet
+  · LED : sans objet
+  · Limites : promotion ; ne soutient pas la « tolérance à l'ombre » — celle-ci vient des thèses
 
-- [SABRAO Journal of Breeding and Genetics 58(1) 193-204, MS25-91](https://sabraojournal.org/wp-content/uploads/2026/02/SABRAO-J-Breed-Genet-58-1-193-204-MS25-91.pdf) — article · inconnu · 2026 · anglais
-  · Relue : non · Cultivars : sélection de piments sous ombrage (brief) · Environnement : essai tropical probable · F-N-G-M : à extraire · LED : sans objet · Limites : indirect
+- [Red bird pepper (C. frutescens) genetic potential in relation to yield and resistance to anthracnose disease](https://sabraojournal.org/wp-content/uploads/2026/02/SABRAO-J-Breed-Genet-58-1-193-204-MS25-91.pdf) — article · Sulassih, Syukur, Sobir, Widodo, Ritonga (IPB) · 2026 · *SABRAO J. Breed. Genet.* 58(1) 193-204 · [DOI 10.54910/sabrao2026.58.1.18](https://doi.org/10.54910/sabrao2026.58.1.18)
+  · Relue : oui (première page)
+  · Cultivars : 20 génotypes de C. frutescens (Sona, Ori, Bonita, Feira, Hiyung…)
+  · Environnement : plein champ, rendement et **anthracnose** — rien sur la lumière
+  · F-N-G-M : sans objet
+  · LED : sans objet
+  · Limites : **hors sujet** pour cet axe ; conservé pour l'identité des génotypes Bonita / Ori
