@@ -1,6 +1,6 @@
 # Plan officiel du guide de la culture des piments
 
-Version 1.2 — 2026-09-17 (v1.0 le même jour ; v1.1 intègre la [revue des sources](sources-catalogue.md), ajouts marqués ◆ ; v1.2 complète les modes de culture exotiques, ajouts marqués ◇). Document de référence pour `content/pages/`, `content/paths/` et
+Version 1.3 — 2026-09-18 (v1.0 le 2026-09-17 ; v1.1 intègre la [revue des sources](sources-catalogue.md), ajouts marqués ◆ ; v1.2 complète les modes de culture exotiques, ajouts marqués ◇ ; v1.3 comble les trous révélés par le tri des [fiches brouillon](draft-cards-inventory.md), ajouts marqués ◈). Document de référence pour `content/pages/`, `content/paths/` et
 `content/collections/`. Retravaillé à partir du [plan en 32 rubriques](../../ideas/catalogue_organisation_ideas.md)
 du propriétaire, du plan en 21 chapitres (obsolète) et de la [lecture critique](knowledge-base-organisation.md).
 Il se conforme à la [vision](../product/vision.md) : le guide est un livre secondaire par rapport au
@@ -56,6 +56,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Quand récolter ? · 1 · 🌶
 - Planifier sa saison ✎ · 1 · ★
 - Tenir un journal de culture · 1 · ★
+- La routine : que regarder chaque jour, chaque semaine ◈ ✎ · 1 · ★
 - Cultiver avec un enfant · 1 · ★
 - Un premier piment facile · 1 · 🌶
 - Combien ça coûte de cultiver un piment ? · 2 · ★
@@ -210,6 +211,8 @@ Légende des listes : `Titre · niveau · portée`.
 - Après un gel : la plante est-elle perdue ? ◇ · 1 · ★
 - Dernières gelées · 1 · ★
 - Altitude et saison · 2 · ★
+- Ma région mois par mois : le calendrier climatique ◈ ✎ · 1 · 🌶 — *page calculée depuis `refs/climate-fr.json` et la position de l'utilisateur*
+- Réussir le piment en climat frais : les règles d'or ◈ ✎ · 1 · 🌶
 
 ### 2.8 Eau et arrosage
 
@@ -276,8 +279,11 @@ Légende des listes : `Titre · niveau · portée`.
 - Fertiliser en floraison · 2 · 🌶
 - Fertiliser en fructification · 2 · 🌶
 - Excès d'engrais ✎ · 1 · ★
+- Manque d'engrais : la plante pâlit, étape par étape ◈ ✎ · 1 · ★
 - Excès d'azote : feuilles en griffe ◆ ✎ · 1 · ★
 - Excès de potassium, de magnésium, de calcium, de phosphore ◇ ✎ · 2 · ★
+- Excès d'oligoéléments (Mn, Zn, Cu, Fe) ◈ ✎ · 3 · ★
+- Toxicité au bore ◈ ✎ · 3 · ★
 - Engrais minéral ou organique ? · 2 · ★
 - Azote ✎ · 2 · ★
 - Phosphore ✎ · 2 · ★
@@ -306,7 +312,8 @@ Légende des listes : `Titre · niveau · portée`.
 - Thé de compost ◆ · 2 · ★
 - Préparations maison : KNF, JADAM ◆ · 3 · ★
 - Fiches produit et dosages : Plagron Cocos A+B ✎ · 2 · 🌶 — *première d'une série de pages
-  `product` (Biobizz, Canna, Plagron, engrais organiques courants), une par produit*
+  `product` (Biobizz, Canna, Plagron, engrais organiques courants), une par produit ; s'étend aux
+  substrats du commerce (Coco Kaya, Light-Mix, Canna Coco…) ◈*
 
 ### 2.11 Terreau
 
@@ -441,6 +448,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Sacs de coco et laine de roche en serre : la fertigation à grande échelle ◇ · 3 · ★
 - Serre high-tech : climat, CO₂, lumière d'appoint, pollinisation par bourdons ◇ · 3 · ★
 - Ce que l'amateur peut copier de la serre industrielle ◇ · 2 · ★
+- Rendements par système : ce que disent les études ◈ ✎ · 3 · 🌶
 - Préparer une solution nutritive · 1 · ★
 - Compléter un réservoir · 2 · ★
 - Changer une solution nutritive · 2 · ★
@@ -578,6 +586,7 @@ Légende des listes : `Titre · niveau · portée`.
 ### 2.20 Récolte et conservation
 
 - Reconnaître un piment mûr · 1 · 🌶
+- Que faire de ma récolte ? (vue d'ensemble) ◈ ✎ · 1 · 🌶
 - Comment récolter ? · 1 · 🌶
 - Récolter sans abîmer la plante · 1 · 🌶
 - Récolter régulièrement · 1 · 🌶
@@ -611,6 +620,9 @@ Légende des listes : `Titre · niveau · portée`.
 - Huile pimentée · 1 · 🌶
 - Pâte et purée de piment · 2 · 🌶
 - Condiments · 2 · 🌶
+- Sel pimenté ◈ ✎ · 1 · 🌶
+- Sauce sweet chili ◈ ✎ · 1 · 🌶
+- Concentré de superhots : la sauce à doser à la goutte ◈ ✎ · 2 · 🌶
 - Accords culinaires · 2 · 🌶
 - Recettes par niveau de piquant · 1 · 🌶
 
@@ -660,6 +672,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Fruits qui ne mûrissent pas · 1 · 🌶
 - Absence de fruits · 1 · 🌶
 - Carence ou problème de pH ? · 2 · ★
+- Corriger une carence : vérifier avant d'agir (pH, arrosage, racines, engrais) ◈ ✎ · 1 · ★
 - Carence ou problème racinaire ? · 2 · ★
 - Carence ou excès d'engrais ? · 2 · ★
 - Carence ou manque d'eau ? · 2 · ★
@@ -684,6 +697,7 @@ Légende des listes : `Titre · niveau · portée`.
 ### 2.24 Maladies, ravageurs, lutte
 
 - Reconnaître une maladie · 1 · ★
+- Quel ravageur ? Reconnaître en un coup d'œil ◈ ✎ · 1 · ★
 - Fonte des semis · 1 · ★
 - Pourriture racinaire · 1 · ★
 - Oïdium · 1 · ★
@@ -786,6 +800,7 @@ Légende des listes : `Titre · niveau · portée`.
 
 ### 2.28 Biologie de la plante
 
+- Anatomie d'un plant de piment : tige, nœud, bourgeon, fourche ◈ ✎ · 1 · 🌶
 - La sève · 2 · ★
 - Xylème et phloème · 3 · ★
 - Stomates · 2 · ★
@@ -831,6 +846,8 @@ référencées par le parcours Science.)*
 - Arrivée du piment en Afrique · 2 · 🌶
 - Arrivée du piment en Asie · 2 · 🌶
 - Pourquoi le piment est devenu essentiel dans tant de cuisines · 1 · 🌶
+- Comment naît une variété : Carolina Reaper, Aji Charapita, Aji Fantasy Stripey, Quickfire ◈ ✎ · 1 · 🌶
+- Anecdotes et records du piment ◈ ✎ · 1 · 🌶
 
 ### 2.31 À propos de ce guide
 
@@ -874,6 +891,9 @@ journal de culture.
 Comment sont calculées les notes des variétés ? → Le piment n'est pas une note → Comment marche la
 recommandation ? → Ce que « très adaptée » veut dire → Survivre ou produire → Quel volume de pot ? →
 Saison courte → D'où viennent nos données ? → Unités et conversions → Crédits des images.
+
+Chaque parcours curaté se termine par une page récapitulative « Ce que j'ai appris » ◈ : une
+liste à cocher d'une ligne par page lue, générée depuis le parcours (pas rédigée).
 
 **Faire ses graines** · **Superhots en sécurité** · **Cuisiner ses piments** · **Science et
 histoire** · **Devenir sélectionneur** (bouturage, hybridation) — composés à partir des domaines
@@ -922,6 +942,11 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | Doux · modérés · forts · très forts · superhots | tranches de `chili.scovilleShu` |
 | Pour sauces · fermentation · pickles · séchage · poudre · flocons · huile | `taste.uses.tags ∋ …` |
 | Par espèce | `chili.species` |
+| Par origine géographique (carte) ◈ | `lineage.origin` sur une carte du monde |
+| Piments bonbon : doux et sucrés, pour les enfants ◈ | `chili.scovilleShu ≤ 1 000` et `taste.aromas.tags ∋ sweet`, tri `taste` |
+| Grands et précoces ◈ | `plant.heightCm.max ≥ 100` et `scores.earliness ≥ 4` |
+| Les plus forts du monde ◈ | tri `chili.scovilleShu` décroissant |
+| *Par emplacement de l'utilisateur* ◈ | générée par le moteur pour chaque slot : variétés dont le verdict est ≥ « adaptée », titrée du nom de l'emplacement (« Placard LED », « Bac de terrasse »…) — c'est la forme que prenaient la moitié des fiches collection brouillon |
 
 ## 5. Câblage avec l'app
 
@@ -958,7 +983,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | **4 — Les setups du propriétaire** | parcours Étagère LED, Coco, Baie vitrée, Bac et pot dehors, Pleine terre climat tempéré, Peu d'arrosage — on écrit ce qu'on peut vérifier | 60 |
 | **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 450 |
 
-Total de l'inventaire : **701 pages** et **60 termes**. Le lot 1 conditionne le verdict
+Total de l'inventaire : **718 pages** et **60 termes**. Le lot 1 conditionne le verdict
 expliqué et « ce qui manque pour affiner » ; il précède toute fiche variété au-delà de la première.
 
 ## 7. Outils de l'app (pas des pages)

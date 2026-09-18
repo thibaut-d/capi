@@ -99,6 +99,19 @@ individuelles (voir [images.md](images.md)).
 
 ## 4. Comment s'en servir sans les mettre dans git
 
+- **Tri du 2026-09-18** (`scripts/sort-draft-cards.mjs`) : les doublons (`_doublons/`, 6,8 Go) et six
+  images hors sujet ont été supprimés ; les **727 fiches** restantes ont été déplacées dans
+  `tmp/guide/`, arborescence calquée sur le plan : un dossier par domaine (`02-graines-et-germination`
+  … `30-histoire`), un sous-dossier par page du plan devinée (`_sans-page` sinon), `varietes/<variété>/`
+  (78 variétés, dont la série de 100 fiches Carolina Reaper), `collections/` (57), `_a-classer/` (6 couvertures
+  et planches). Chaque image y est accompagnée d'une copie de sa description JSON ; la source de
+  vérité des descriptions reste `docs/content/draft-cards/`. Relancer le script sur un autre dossier
+  source refait le tri.
+- Le tri a révélé 17 sujets absents du plan (routine d'entretien, manque d'engrais, excès
+  d'oligoéléments, méthode « vérifier avant de corriger », anatomie du plant, calendrier régional,
+  identification des ravageurs, rendements hydro, sel pimenté, sweet chili, histoires de variétés…),
+  ajoutés en v1.3 du plan avec le marqueur ◈, plus cinq collections (dont les collections « par
+  emplacement » générées par le moteur, forme que prenaient la moitié des fiches collection).
 - Les fichiers restent dans `tmp/` (ou sur un stockage du propriétaire) ; ce document est l'index.
 - Quand une page se rédige, le rédacteur ouvre la meilleure variante de la fiche (la plus lisible,
   charte crème / pinceau), en garde la structure et les microphrases, et demande à Codex les images
