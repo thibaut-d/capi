@@ -67,6 +67,38 @@ Détail page par page dans `sources/guide/**/sources.md` (botanique, flexuosum, 
 | [Fatalii Seeds](https://fataliiseeds.net/) · [Tummelsta Chili](https://tummelstachili.com/) · [Kokopelli](https://kokopelli-semences.fr/fr/c/semences/potageres/legumes-fruits/piments) · [Welsh Dragon Chilli](https://welshdragonchilli.weebly.com/) · [Saveurs Vivaces](https://saveursvivaces.com/product/piment-rustique/) · [SeedSemi](https://www.seedsemi.com/product/7-plus-semi-seeds-capsicum-flexuosum) | ★★ | catalogues : baccatum, pubescens, sauvages (Fatalii) ; 500 variétés produites en Suède (Tummelsta) ; variétés anciennes FR (Kokopelli) ; Sugar Rush Peach et sauvages (Chris Fowler) ; flexuosum « −15 °C » en France (Saveurs Vivaces) | descriptions variétales, disponibilité, retours de culture en climat froid | observations horticoles, pas des preuves ; le « −15 °C » est une annonce commerciale |
 | [Going to Seed](https://goingtoseed.org/) · [Chili-Pepper.de](https://chili-pepper.de/) · [Chili Foorumi](https://chilifoorumi.fi/) · [Bonsai Empire](https://www.bonsaiempire.com/) · Reddit r/HotPeppers, r/pepperbreeding | ★ | témoignages, forums, bonsaï (pour le bonchi) | pistes à recouper | jamais une source scientifique |
 
+### 3 ter. Publications primaires (niveau A) — début de la bibliographie maîtresse (2026-09-18)
+
+Publications remontées par le propriétaire (bibliothèque ChatGPT, lot 2), DOI résolus via CrossRef,
+notices lues via PubMed quand elles y sont. Détail et placement page par page dans
+`sources/guide/**/sources.md`. Hiérarchie retenue : **A** preuve primaire · **B** institution
+(Kew, GRIN, IPK, INRAE, FAO, EMBRAPA) · **C** documentation spécialisée (Pepperfriends) · **D**
+obtenteurs et semenciers (Fatalii, Tummelsta, Kokopelli) · **E** horticulture et communauté (Pepper
+Geek, forums) — jamais seule pour une règle du moteur.
+
+| Thème | Publication | Droits | Ce qu'elle justifie | Pages |
+| --- | --- | --- | --- | --- |
+| Taxonomie | [Barboza et al. 2022, PhytoKeys](https://doi.org/10.3897/phytokeys.200.71667) | CC BY 4.0 | 43 espèces, biologie florale, distribution | 2.29 |
+| Flexuosum | [Carrizo García 2011, Flora](https://doi.org/10.1016/j.flora.2010.05.008) | © Elsevier | parthénocarpie, peu de graines viables, tubes polliniques | flexuosum, pollinisation croisée, nouaison |
+| Froid / rocoto | [Gao et al. 2022, IJMS](https://doi.org/10.3390/ijms23126683) · [FAO EcoCrop pubescens](https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=4183) | CC BY 4.0 · © FAO | *C. pubescens* tolérant au froid (4 °C), pérenne, 1 500-2 900 m | rocoto, stress dû au froid, gel léger |
+| Température, floraison | [Erickson & Markhart 2002, Plant Cell Environ.](https://doi.org/10.1046/j.0016-8025.2001.00807.x) · [INRAE ePhytia Tropilég](https://ephytia.inra.fr/fr/C/23963/Tropileg-Poivron) | © Wiley · © INRAE | 33 °C → nouaison et pollen ; 18-27 °C, nuits > 25 °C retardent la floraison, pH 5,5-6,8, germination 25 j à 15 °C / 8 j à 25 °C | température de floraison, chute des fleurs, température idéale, germination |
+| Germination | [Watkins & Cantliffe 1983, Plant Physiol.](https://doi.org/10.1104/pp.72.1.146) · [Korkmaz & Korkmaz 2009, Sci. Hortic.](https://doi.org/10.1016/j.scienta.2008.07.016) | libre sur PMC · © Elsevier | endosperme = frein, GA₄₊₇ accélère à 15 °C ; priming ALA à basse température (**pas** KNO₃, contrairement à la note initiale) | GA₃, KNO₃, germination trop lente |
+| Lumière | [Lanoue et al. 2022, Sci. Hortic.](https://doi.org/10.1016/j.scienta.2022.111350) · [Stadler 2026, PeerJ](https://doi.org/10.7717/peerj.21491) · [Parniani & Haghighi 2022, S. Afr. J. Bot.](https://doi.org/10.1016/j.sajb.2022.03.001) | © Elsevier · CC BY 4.0 · © Elsevier | lumière verte et pénétration (+2-15 % poids), DLI < 10 limite ; HPS + densité en Islande ; charge en fruits sous 6 000 / 14 000 lux | DLI, lumière latérale, survivre ou produire, pas assez de lumière |
+| Coco vs sol | [Tuckeldoe et al. 2023, Sci. Rep.](https://doi.org/10.1038/s41598-023-29914-0) | CC BY 4.0 | coco fertiguée > sol limoneux en nombre de fruits et micronutriments (serre) | cultiver en coco |
+| Nutrition hydro | [Ropokis et al. 2018, Front. Plant Sci.](https://doi.org/10.3389/fpls.2018.01244) · [Ropokis et al. 2021, J. Sci. Food Agric.](https://doi.org/10.1002/jsfa.11074) | CC BY 4.0 · © SCI | concentrations d'absorption N 11,7-13,7, K 6,2-9,0, Ca 2,4-3,7, Mg 1,0-1,5, P 0,7-1,1 mmol/L ; Ca eau > 3 mmol/L en circuit fermé → EC ↑, rendement ↓ | solution nutritive, fertiliser par stade, calcium, CalMag |
+| Eau et piquant | [Jeeatid et al. 2018, Food Chem.](https://doi.org/10.1016/j.foodchem.2017.11.110) · [Zamljen et al. 2020, Agric. Water Manag.](https://doi.org/10.1016/j.agwat.2020.106104) · [Ricardez-Miranda et al. 2021, Sci. Hortic.](https://doi.org/10.1016/j.scienta.2021.110129) | © Elsevier | stress hydrique : réponse selon cultivar, rendement en capsaïcinoïdes souvent ↓ ; déficit → rendement ↓ (annuum, chinense) ; chiltepin −61 % de fruits à 50 % CC | stress et piquant, pas assez d'eau, chiltepin |
+| Taille | [Orozco-Orozco & Lozano-Fernández 2021, Agron. Mesoam.](https://doi.org/10.15517/am.v33i1.44253) | CC BY-NC-ND 4.0 | effet de la taille dépend de l'environnement (champ / abri) | taille et rendement |
+| Croisements | [Onus & Pickersgill 2004, Ann. Bot.](https://doi.org/10.1093/aob/mch139) | libre sur PMC | incompatibilité unilatérale, complexe pubescens | autofertilité, croiser deux variétés |
+
+Non retenu faute de vérification : González et al. (température × GA₃ × lumière, 4-35 °C) — seule
+trace sur eurekamag.com, qui bloque les robots ; à retrouver dans la revue d'origine.
+
+Objectif annoncé par le propriétaire : 100-150 publications primaires sélectionnées (PPFD/DLI,
+photopériode, jour/nuit, VPD, EC/pH, N-P-K-Ca-Mg, volume racinaire, systèmes hydro, substrats,
+maturation, rendement, SHU, stress) pour transformer la bibliographie en règles quantitatives du
+moteur (spec §11) plutôt qu'en fiches descriptives. Prochains lots : mêmes règles (DOI résolu,
+notice lue, droits notés, placement page par page).
+
 ## 4. Sources francophones
 
 | Source | Fiabilité | Couvre bien | Ce qu'on en prend | Prudence |

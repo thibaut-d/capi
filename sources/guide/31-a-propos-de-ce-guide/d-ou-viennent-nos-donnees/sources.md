@@ -21,3 +21,11 @@ Piliers à citer dans la page : la monographie Barboza et al. 2022 (taxonomie, C
   · Droits : articles CC BY · Ce qu'on y prend : la monographie Capsicum et les descriptions d'espèces nouvelles (ex. *C. tovarii*, espèces brésiliennes).
 - [PubMed](https://pubmed.ncbi.nlm.nih.gov/) et [PubMed Central](https://pmc.ncbi.nlm.nih.gov/) — NIH/NLM, anglais ★★★
   · Droits : notices domaine public ; articles selon leur licence · Ce qu'on y prend : remonter aux publications originales plutôt qu'aux articles horticoles de seconde main (voir les études CC BY citées dans nutrition, lumière, pollinisation, science du piquant).
+
+## Bibliographie maîtresse ChatGPT, lot 2 (2026-09-18)
+
+Publications remontées par le propriétaire ; DOI résolus via CrossRef, notices lues via PubMed quand elles y sont ; les éditeurs (ScienceDirect, Wiley) bloquent les robots, le texte intégral n'a pas été relu ici sauf mention.
+
+### Hiérarchie des sources (à reprendre dans « D'où viennent nos données ? »)
+
+A — preuve primaire (études expérimentales) : température, PPFD, rendement, nutrition, germination, eau, pollinisation. B — autorité institutionnelle : Kew, USDA GRIN, IPK, INRAE, FAO, EMBRAPA. C — documentation spécialisée : Pepperfriends (sauvages, accessions, photos). D — obtenteurs et semenciers : Fatalii, Tummelsta, Kokopelli. E — horticulture et communauté : Pepper Geek, forums, Reddit — pour découvrir une hypothèse, jamais seul pour créer une règle du moteur.

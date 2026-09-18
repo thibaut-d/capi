@@ -54,3 +54,20 @@
 
 - [Frost on nettle leaves](https://commons.wikimedia.org/wiki/File:Frost_on_nettle_leaves.jpg) — Robert Reisman (RobertRSMN) · **Licence : CC BY 3.0** (réutilisable avec attribution)
   · Pages : « Premières gelées », « Après un gel : la plante est-elle perdue ? » · Usage : illustrer le gel sur un feuillage.
+
+## Bibliographie maîtresse ChatGPT, lot 2 (2026-09-18)
+
+Publications remontées par le propriétaire ; DOI résolus via CrossRef, notices lues via PubMed quand elles y sont ; les éditeurs (ScienceDirect, Wiley) bloquent les robots, le texte intégral n'a pas été relu ici sauf mention.
+
+- [Erickson & Markhart 2002 — Flower developmental stage and organ sensitivity of bell pepper (*Capsicum annuum* L.) to elevated temperature](https://doi.org/10.1046/j.0016-8025.2001.00807.x) — *Plant, Cell & Environment* 25, anglais, étude ★★★ · Niveau A (preuve primaire)
+  · Droits : © Wiley — **inspiration seule** (titre et auteurs confirmés via CrossRef ; Wiley bloque les robots, texte non relu ici)
+  · Ce qu'on y prend (d'après la note du propriétaire, à recouper dans le texte) : à 33 °C certains stades du développement floral perdent en nouaison ; l'exposition prolongée réduit la viabilité du pollen ; la fécondation elle-même est sensible à la chaleur. Une des règles clés du moteur (`checkTemperature` en floraison, chute des fleurs).
+- [INRAE ePhytia / Tropilég — Poivron (*Capsicum annuum*)](https://ephytia.inra.fr/fr/C/23963/Tropileg-Poivron) — L. Vanhuffel (Chambre d'agriculture de La Réunion), I. Dulin (INRA-AgroParisTech), 2021, français, fiche technique ★★★ (niveau B, institutionnel)
+  · Droits : « Ephytia — tous droits réservés » — **inspiration seule** ; les chiffres sont citables
+  · Ce qu'on y prend (lu dans la page) : pH optimal **5,5-6,8** ; température de croissance **18-27 °C** ; indifférent à la photopériode ; **floraison retardée si nuits > 25 °C, idéalement 15 °C la nuit** ; enracinement moyen 90-120 cm ; durée de germination **25 j à 15 °C, 13 j à 20 °C, 8 j à 25-30 °C, 9 j à 35 °C** ; cycle : pépinière 35-45 j, plantation → pollinisation 60-90 j, pollinisation → maturité commerciale 30-60 j ; conservation 7-13 °C et 90-95 % HR, 2-3 semaines.
+- [Gao et al. 2022 — Integrated transcriptomic and metabolomic analyses of cold-tolerant and cold-sensitive pepper species reveal key genes and essential metabolic pathways involved in response to cold stress](https://pmc.ncbi.nlm.nih.gov/articles/PMC9224482/) — *Int. J. Mol. Sci.* 23(12), 2022, anglais, étude ★★★ · [DOI 10.3390/ijms23126683](https://doi.org/10.3390/ijms23126683) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/35743127/) · Niveau A (preuve primaire)
+  · Droits : **réutilisable** (MDPI, CC BY 4.0)
+  · Ce qu'on y prend : comparaison d'une espèce tolérante et d'une espèce sensible au froid (selon la note du propriétaire : *C. pubescens* vs *C. chinense*, traitement à 4 °C — à confirmer dans le texte intégral, la notice PubMed ne nomme pas les espèces) ; voies MAPK, hormones, flavonoïdes, TCA activées chez la tolérante. Confirme scientifiquement que *C. pubescens* est un matériel d'intérêt pour la tolérance au froid — utile pour la page rocoto et le trait `coldTolerance`.
+- [FAO EcoCrop — *Capsicum pubescens* (rocoto)](https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=4183) — FAO, anglais, base écologique ★★
+  · Droits : © FAO (données ouvertes selon la politique FAO) — **inspiration seule** pour le texte
+  · Ce qu'on y prend : « highly cold-tolerant », pérenne 10 ans et plus, cycle 120-150 jours, altitude 1 500-2 900 m dans les Andes, ne supporte pas la chaleur tropicale de plaine ; noms locaux (tree chile, siete caldos, apple chile). Source institutionnelle complémentaire, moins précise qu'une expérience contrôlée.

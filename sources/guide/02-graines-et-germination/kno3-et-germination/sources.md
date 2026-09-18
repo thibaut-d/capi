@@ -16,3 +16,12 @@
   · Droits : **inspiration seule** (résumé public, texte intégral payant)
   · Pages : « KNO₃ et germination »
   · Ce qu'on y prend : sur *Capsicum annuum*, un sel de potassium a fait gagner 59 % de germination par rapport au témoin.
+
+## Bibliographie maîtresse ChatGPT, lot 2 (2026-09-18)
+
+Publications remontées par le propriétaire ; DOI résolus via CrossRef, notices lues via PubMed quand elles y sont ; les éditeurs (ScienceDirect, Wiley) bloquent les robots, le texte intégral n'a pas été relu ici sauf mention.
+
+- [Korkmaz & Korkmaz 2009 — Promotion by 5-aminolevulinic acid of pepper seed germination and seedling emergence under low-temperature stress](https://doi.org/10.1016/j.scienta.2008.07.016) — *Scientia Horticulturae* 119, anglais, étude ★★ · Niveau A (preuve primaire)
+  · Droits : © Elsevier — **inspiration seule** (titre confirmé via CrossRef ; texte non relu)
+  · Attention : la note du propriétaire annonçait « priming KNO₃ » ; le titre réel porte sur l'**acide 5-aminolévulinique (ALA)** en priming à basse température (15 °C). Le priming au KNO₃ du piment est documenté ailleurs (voir les études CC BY déjà citées dans ce domaine) — ne pas attribuer le KNO₃ à cette référence.
+- González et al. — température, GA₃ et lumière (4 à 35 °C, optimum 25-30 °C) : référence secondaire signalée par le propriétaire via eurekamag.com, qui bloque les robots (403) — **non vérifiée, non citée** tant que l'article original n'est pas retrouvé.

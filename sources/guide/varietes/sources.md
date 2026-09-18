@@ -199,3 +199,16 @@ Sources remontées par le propriétaire depuis ses recherches ChatGPT ; chaque U
 - [Pepperfriends](https://www.pepperfriends.org/) — association italienne ★★★ : voir la base Capsicum citée en botanique ; documentation variétale souvent plus riche qu'une boutique.
 - [Welsh Dragon Chilli](https://welshdragonchilli.weebly.com/) — Chris Fowler, Pays de Galles ★★ : obtenteur de Sugar Rush Peach et Peppapeach, espèces sauvages (*flexuosum*, *friburgense*, *schottianum*, *chacoense*) ; **inspiration seule**.
 - Sources d'appoint, à recouper (témoignages, forums) : [Going to Seed](https://goingtoseed.org/) (sélection participative, anglais), [Chili-Pepper.de](https://chili-pepper.de/) (communauté allemande), [Chili Foorumi](https://chilifoorumi.fi/) (forum finlandais, saison courte), Reddit r/HotPeppers et r/pepperbreeding (observations empiriques, jamais une preuve). Droits : **inspiration seule**.
+
+## Bibliographie maîtresse ChatGPT, lot 2 (2026-09-18)
+
+Publications remontées par le propriétaire ; DOI résolus via CrossRef, notices lues via PubMed quand elles y sont ; les éditeurs (ScienceDirect, Wiley) bloquent les robots, le texte intégral n'a pas été relu ici sauf mention.
+
+- [WikiPepper](https://wikipepper.org/) — base collaborative, anglais, « 5 000+ variétés, SHU, guides » ★ (niveau E)
+  · Droits : **inspiration seule** · Ce qu'on y prend : découverte et recoupement de noms de variétés ; jamais seul pour un chiffre.
+- [PepperScale](https://pepperscale.com/) (déjà cité) — SHU et goût grand public, à recouper avec NMSU H-237. [Pepper Geek](https://peppergeek.com/) (déjà cité page par page) — horticole pratique, pas une source primaire.
+- Tummelsta Chili : d'après la note du propriétaire, les fiches Green Olive, Mini Brown, Arequipa Giant, Turbo Pube, La Paz Rojo (rocotos) et Aji Fantasy Stripey y ont été utilisées — les URL exactes de ces fiches restent à rouvrir avant citation page par page.
+
+### Hiérarchie des sources (à reprendre dans « D'où viennent nos données ? »)
+
+A — preuve primaire (études expérimentales) : température, PPFD, rendement, nutrition, germination, eau, pollinisation. B — autorité institutionnelle : Kew, USDA GRIN, IPK, INRAE, FAO, EMBRAPA. C — documentation spécialisée : Pepperfriends (sauvages, accessions, photos). D — obtenteurs et semenciers : Fatalii, Tummelsta, Kokopelli. E — horticulture et communauté : Pepper Geek, forums, Reddit — pour découvrir une hypothèse, jamais seul pour créer une règle du moteur.

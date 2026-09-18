@@ -62,3 +62,18 @@
 - [File:Dycotyledon seed diagram-en.svg](https://commons.wikimedia.org/wiki/File:Dycotyledon_seed_diagram-en.svg) — LadyofHats · **Licence : domaine public** (l'auteure autorise toute réutilisation sans condition)
   · Pages : « Anatomie d'une graine »
   · Usage : schéma légendé d'une graine dicotylédone (haricot) — base pour un schéma équivalent adapté au piment.
+
+## Bibliographie maîtresse ChatGPT, lot 2 (2026-09-18)
+
+Publications remontées par le propriétaire ; DOI résolus via CrossRef, notices lues via PubMed quand elles y sont ; les éditeurs (ScienceDirect, Wiley) bloquent les robots, le texte intégral n'a pas été relu ici sauf mention.
+
+- [INRAE ePhytia / Tropilég — Poivron (*Capsicum annuum*)](https://ephytia.inra.fr/fr/C/23963/Tropileg-Poivron) — L. Vanhuffel (Chambre d'agriculture de La Réunion), I. Dulin (INRA-AgroParisTech), 2021, français, fiche technique ★★★ (niveau B, institutionnel)
+  · Droits : « Ephytia — tous droits réservés » — **inspiration seule** ; les chiffres sont citables
+  · Ce qu'on y prend (lu dans la page) : pH optimal **5,5-6,8** ; température de croissance **18-27 °C** ; indifférent à la photopériode ; **floraison retardée si nuits > 25 °C, idéalement 15 °C la nuit** ; enracinement moyen 90-120 cm ; durée de germination **25 j à 15 °C, 13 j à 20 °C, 8 j à 25-30 °C, 9 j à 35 °C** ; cycle : pépinière 35-45 j, plantation → pollinisation 60-90 j, pollinisation → maturité commerciale 30-60 j ; conservation 7-13 °C et 90-95 % HR, 2-3 semaines.
+- [Watkins & Cantliffe 1983 — Mechanical resistance of the seed coat and endosperm during germination of *Capsicum annuum* at low temperature](https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/) — *Plant Physiology* 72(1) : 146-150, anglais, étude ★★★ · [DOI 10.1104/pp.72.1.146](https://doi.org/10.1104/pp.72.1.146) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/16662948/) · Niveau A (preuve primaire)
+  · Droits : © ASPB, accès libre sur PMC — **inspiration seule** pour le texte
+  · Ce qu'on y prend (notice PubMed) : le tégument ne freine pas la germination, c'est l'**endosperme devant la radicule** qui résiste ; sa résistance chute plus vite à 25 °C qu'à 15 °C ; la radicule sort quand la force de perforation tombe à 0,3-0,4 N ; **GA₄₊₇ à 100 µL/L accélère la germination à 15 et 25 °C** ; l'oxygène élevé aide à 25 °C mais ralentit à 15 °C. Base de la page « GA₃ et germination » et de « germination trop lente ».
+- [Korkmaz & Korkmaz 2009 — Promotion by 5-aminolevulinic acid of pepper seed germination and seedling emergence under low-temperature stress](https://doi.org/10.1016/j.scienta.2008.07.016) — *Scientia Horticulturae* 119, anglais, étude ★★ · Niveau A (preuve primaire)
+  · Droits : © Elsevier — **inspiration seule** (titre confirmé via CrossRef ; texte non relu)
+  · Attention : la note du propriétaire annonçait « priming KNO₃ » ; le titre réel porte sur l'**acide 5-aminolévulinique (ALA)** en priming à basse température (15 °C). Le priming au KNO₃ du piment est documenté ailleurs (voir les études CC BY déjà citées dans ce domaine) — ne pas attribuer le KNO₃ à cette référence.
+- González et al. — température, GA₃ et lumière (4 à 35 °C, optimum 25-30 °C) : référence secondaire signalée par le propriétaire via eurekamag.com, qui bloque les robots (403) — **non vérifiée, non citée** tant que l'article original n'est pas retrouvé.

@@ -8,3 +8,16 @@
     précis trouvé sur Commons ; sert de référence de forme/couleur pour le genre rocoto. Même fichier
     réutilisé pour les autres cultivars de rocoto de la liste (rocoto-mini-red, rocoto-montufar,
     rocoto-orange-cap-867, rocoto-turbo-pube, rocotillo).
+
+## Bibliographie maîtresse ChatGPT, lot 2 (2026-09-18)
+
+Publications remontées par le propriétaire ; DOI résolus via CrossRef, notices lues via PubMed quand elles y sont ; les éditeurs (ScienceDirect, Wiley) bloquent les robots, le texte intégral n'a pas été relu ici sauf mention.
+
+- Pepperfriends — fiches rocoto : [Rocoto Aji Largo](https://www.pepperfriends.org/dbpf/rocoto-aji-largo_001.asp), [Rocoto De Seda](https://www.pepperfriends.org/dbpf/rocoto-de-seda_001.asp), [Rocoto Canario](https://www.pepperfriends.org/dbpf/rocoto-canario_001.asp) — association Pepperfriends, italien ★★
+  · Droits : **inspiration seule** (© Pepperfriends)
+  · Ce qu'on y prend : descriptions et photos de cultivars de *C. pubescens* cultivés en Europe (port, fruits, saison) — pour les fiches rocoto et la collection « automne tardif ».
+- [Kokopelli — Rocoto Mini Red](https://kokopelli-semences.fr/fr/p/L0917-Rocoto-Mini-Red) — Kokopelli, français, fiche variété ★★
+  · Droits : **inspiration seule** (© Kokopelli) · Ce qu'on y prend : description française du Rocoto Mini Red (source utilisée par le propriétaire pour la fiche).
+- [FAO EcoCrop — *Capsicum pubescens* (rocoto)](https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=4183) — FAO, anglais, base écologique ★★
+  · Droits : © FAO (données ouvertes selon la politique FAO) — **inspiration seule** pour le texte
+  · Ce qu'on y prend : « highly cold-tolerant », pérenne 10 ans et plus, cycle 120-150 jours, altitude 1 500-2 900 m dans les Andes, ne supporte pas la chaleur tropicale de plaine ; noms locaux (tree chile, siete caldos, apple chile). Source institutionnelle complémentaire, moins précise qu'une expérience contrôlée.

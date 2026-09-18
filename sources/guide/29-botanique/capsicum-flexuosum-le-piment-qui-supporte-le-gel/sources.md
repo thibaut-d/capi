@@ -31,3 +31,14 @@ Sources remontées par le propriétaire depuis ses recherches ChatGPT ; chaque U
   · Ce qu'on y prend : retour de culture en France en pleine terre — rusticité annoncée **jusqu'à −15 °C**, récolte octobre-novembre quand les fruits deviennent rouges et translucides, plein soleil, sol riche et drainant, 50 cm d'espacement, multiplication par semis ou bouturage ; vendu en godet. À citer comme observation horticole, **pas** comme preuve scientifique : la monographie Barboza ne donne pas de seuil de gel.
 - [SeedSemi — *Capsicum flexuosum* (graines)](https://www.seedsemi.com/product/7-plus-semi-seeds-capsicum-flexuosum) — SeedSemi / PepperItalia, italien/anglais, fiche produit ★
   · Droits : **inspiration seule** · Ce qu'on y prend : disponibilité des graines en Europe, description sommaire.
+
+## Bibliographie maîtresse ChatGPT, lot 2 (2026-09-18)
+
+Publications remontées par le propriétaire ; DOI résolus via CrossRef, notices lues via PubMed quand elles y sont ; les éditeurs (ScienceDirect, Wiley) bloquent les robots, le texte intégral n'a pas été relu ici sauf mention.
+
+- [Carrizo García 2011 — Fruit characteristics, seed production and pollen tube growth in the wild chilli pepper *Capsicum flexuosum*](https://doi.org/10.1016/j.flora.2010.05.008) — *Flora* 206, anglais, étude ★★★ · [notice AGRIS/FAO](https://agris.fao.org/search/en/providers/124846/records/6705068bb1dfe472e144a8b3) · Niveau A (preuve primaire)
+  · Droits : © Elsevier — **inspiration seule** (résumé lu via AGRIS ; article payant)
+  · Ce qu'on y prend : expériences de pollinisation sur *C. flexuosum* — fruits parthénocarpiques fréquents, faible production de graines viables, arrêt fréquent des tubes polliniques, fructification sans fécondation. Explique pourquoi un flexuosum fait des fruits mais se reproduit mal par graines. À coupler avec Onus & Pickersgill 2004 et Barboza 2022.
+- [Pepperfriends — *Capsicum flexuosum* (fiche 002, Alto Paraná, Paraguay, PI631154/GRIF15020)](https://www.pepperfriends.org/dbpf/capsicum-flexuosum_002.asp) — association Pepperfriends, italien ★★★
+  · Droits : **inspiration seule** (© Pepperfriends)
+  · Ce qu'on y prend : 2n = 24 ; graines noires très dures, germination lente (15-30 jours), **préférer 18-25 °C plutôt que 25-30 °C** ; plantule lente mais robuste ; fruits de 5-10 mm, vert olive → orange → rouge ; parthénocarpie possible en plante isolée, meilleure nouaison avec plusieurs plants (pollinisation croisée) ; plante de 80-100 × 40-60 cm avec rejets racinaires ; « résistance au gel exceptionnelle », **−20 °C rapporté en Finlande** — témoignage à garder séparé des données expérimentales, et protéger l'hiver reste conseillé.
