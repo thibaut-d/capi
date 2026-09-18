@@ -757,3 +757,17 @@ Ce que l'Amérique latine impose :
 - **Le cône Sud tempéré** se range sans nouvelle zone : Rosario et Buenos Aires en 1 (limite H1),
   Mar del Plata en 3, Caxias do Sul en 4 (hiver à 8,7 °C), Osorno et Comodoro Rivadavia en 5,
   Neuquén en 2 aride ; Tucumán, Salta, Posadas, Florianópolis en 2 ou 12.
+
+
+## Bassins de production (2026-09-19)
+
+71 villes représentatives des bassins commerciaux du piment (remarque préfixée « BASSIN DE
+PRODUCTION » dans le CSV), choisies d'après FAOSTAT et les statistiques nationales, classées par la
+même grille — 427 villes au total. Tableau, particularités des bassins et conclusions dans
+[pepper-production-regions.md](pepper-production-regions.md). Répartition : zone 2 : 14 ; 12 : 15 ;
+13 : 13 ; 11 : 7 ; 14 : 6 ; 4 : 5 ; 1 : 4 ; 10 : 3 ; 7 : 2 ; 3, 5 : 1. Corrections manuelles après
+lecture : Almería et Murcia gardées en 13 (littoral méditerranéen aride, la serre y est la règle) ;
+Zacatecas et San Luis Potosí en 14 par amplitude faible malgré des gelées d'hiver réelles ; Oxnard
+en 14 (côte sans saison à 34° N) ; Toowoomba en 1. Neuf bassins sans tableau Wikipedia (Guntur,
+Warangal, Mirpur Khas, Garut, Berastagi, Kalocsa, Hosaena, Tzaneen) remplacés par la ville voisine
+ou laissés à documenter (Berastagi, Kalocsa).

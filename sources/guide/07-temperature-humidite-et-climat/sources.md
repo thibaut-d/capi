@@ -1011,3 +1011,153 @@ nouaison en extérieur — Demers et al. 1998 (cité par Wubs) allongeait la pho
 Québec, pas transposable. Aucune source chiffrée sur le **vent** comme facteur de nouaison. Les seuils
 d'extension déjà cités (Wisconsin : nuits < 22 °C = mauvaise nouaison ; NMSU : < 15 °C = chute des
 boutons) restent à lire avec la nuance de Rylski/Bakker ci-dessus.
+
+## Bassins de production mondiaux (2026-09-19)
+
+Recherche menée par le modèle principal (pas d'agent) pour
+[docs/content/pepper-production-regions.md](../../../docs/content/pepper-production-regions.md) :
+identifier les bassins commerciaux du piment, leurs particularités, et les classer dans la grille
+climatique (71 villes ajoutées à `climate-reference-cities.csv`). 21 URL ouvertes et lues, 9 PDF
+téléchargés au `curl`/`pdftotext` (hors git), fichier FAOSTAT en vrac (34 Mo, non conservé).
+Sites bloquant les robots : BPS et Kementan (Indonésie), gob.pe (MIDAGRI), tandfonline, ANGRAU,
+PJTAU.
+
+- [FAOSTAT — Production : Crops and livestock products (fichier en vrac, normalisé)](https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip) — FAO, anglais, base de données ★★★ · Niveau B
+  · Droits : **réutilisable** (FAOSTAT, CC BY 4.0 depuis 2023 ; attribution « FAO. FAOSTAT »)
+  · Ce qu'on y prend : items 401 « Chillies and peppers, green » et 689 « …, dry » ; moyennes 2021-2023 de production et de surface par pays (§ 1 de la note) ; drapeaux d'estimation.
+  · Pages : « Cultiver en climat … » (toutes les zones), « Ma région mois par mois ».
+
+- [Liu Z. 2022 — The Green Development of Special Agricultural Product Chili in China](https://openknowledge.fao.org/server/api/core/bitstreams/42a2fede-db3d-4f6f-9822-b7661f5401f7/content) — FAO / CATAS, présentation (Haikou, 28 nov. 2022), anglais ★★ · Niveau B
+  · Droits : **inspiration seule** (© FAO / auteur, dépôt ouvert sans licence affichée)
+  · Ce qu'on y prend : 737 539 ha de piment vert et 46 048 ha de sec en Chine (2020) ; dix provinces à grande échelle ; bassins Zunyi, Zhecheng, Jize, Shawan, Qiubei ; Xinjiang et Mongolie-Intérieure = plus grand bassin de transformation ; approvisionnement toute l'année (printemps précoce au sud, serres au nord, altitude, hiver tropical) ; interculture ail-piment du Shandong (ail semé octobre / récolté fin mai ; piment planté fin avril / récolté fin septembre) ; 80 % d'hybrides F1.
+  · Pages : « Cultiver en climat subtropical humide », « … continental à été chaud », « … continental à été chaud et court » (Kailu), serre.
+
+- [Guizhou's chili peppers boast spicy competitiveness in the market](https://www.eguizhou.gov.cn/2022-09/21/c_814499.htm) — gouvernement du Guizhou, anglais, communiqué ★ · Niveau B
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : 5,43 millions de mu (362 000 ha) en 2022, 7,7 Mt, 26 milliards de yuans ; Xiazi (Zunyi) seul marché national du piment.
+  · Pages : « Cultiver en climat subtropical humide ».
+
+- [Spices Board India — Major spice/state wise area and production of spices, 2021-22 à 2025-26](https://www.indianspices.com/sites/default/files/Major%20spice%20state%20wise%20area%20production%202024-25%20web.pdf) — Spices Board, ministère du Commerce, Inde, anglais, tableau statistique ★★★ · Niveau B
+  · Droits : **inspiration seule** (données publiques d'un site gouvernemental, licence non affichée)
+  · Ce qu'on y prend : piment 2023-24 : 965 612 ha, 2 909 844 t ; Andhra Pradesh 269 748 ha / 1 212 896 t ; Telangana 158 827 / 794 422 ; Karnataka 170 915 / 280 628 ; Madhya Pradesh 114 659 / 301 556 ; Orissa, Tamil Nadu, Uttar Pradesh, Assam, Gujarat, Rajasthan, Pendjab, Maharashtra, Nagaland (2 077 ha).
+  · Pages : « Cultiver en climat subtropical chaud », « … tropical de plaine », variétés indiennes.
+
+- [Top 10 chilli producing states in India](https://knowledge.desikheti.com/top-10-chilli-producing-states-in-india/) — DesiKheti, Inde, anglais, article de vulgarisation ★ · Niveau E
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : les districts par État (Guntur, Prakasam, Krishna, Kurnool ; Khammam, Gadwal, Suryapet, Warangal, Mahabubabad ; Khargone ; Bellary, Haveri, Dharwad) et les types (Guntur Sannam, Teja, Byadagi, Jwala, Kanthari, Dhani, Sankeshwari). Chiffres à ne pas reprendre (non sourcés).
+  · Pages : variétés.
+
+- [10 provinsi penghasil cabai rawit terbesar di Indonesia 2024](https://data.goodstats.id/statistic/10-provinsi-penghasil-cabai-rawit-terbesar-di-indonesia-2024-Yba4N) — GoodStats (d'après BPS, Statistik Indonesia 2025), indonésien, tableau ★★ · Niveau C
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : cabai rawit 2024 : 1 564 975 t ; Java-Est 568 975, Java-Centre 248 080, Java-Ouest 163 756, NTB 94 155, Sumatra-Nord 83 583, Aceh 64 092, Jambi 43 579, Sulawesi-Sud 36 128, Sumatra-Ouest 27 921, Bengkulu 24 208. Les portails BPS et Kementan (outlook cabai 2024, ATAP 2023) refusent les robots : chiffres du cabai besar (1,55 Mt en 2023, Java-Ouest 324 970 t) relevés dans les extraits de recherche seulement.
+  · Pages : « Cultiver en climat tropical de plaine », « … tropical d'altitude » (Java-Ouest).
+
+- [Con crecimiento sostenido, San Luis Potosí ocupa primeros lugares en producción nacional de chile verde](https://www.gob.mx/agricultura/prensa/con-crecimiento-sostenido-san-luis-potosi-ocupa-primeros-lugares-en-produccion-nacional-de-chile-verde?idiom=es) — SADER, Mexique, espagnol, communiqué (26 janv. 2023) ★★ · Niveau B
+  · Droits : **inspiration seule** (gob.mx, réutilisation avec mention de la source)
+  · Ce qu'on y prend : Mexique 2e mondial (3,09 Mt en 2021) ; SLP 326 672 t sur 24 663 ha (2022), Villa de Ramos 155 803 t ; pic août-décembre, récolte toute l'année ; export 98 % vers les États-Unis. Le classement 2023 (Sinaloa 751 839 t, Chihuahua 701 392, Zacatecas 480 694, SLP 324 870, Sonora 187 591, Guanajuato 145 362, Jalisco 140 253, BCS 83 121 ; total 3,237 Mt) est repris des extraits SIAP relayés par la presse (non ouverts).
+  · Pages : « Cultiver en climat aride » (Chihuahua, Zacatecas), « … subtropical chaud » (Sinaloa), « … tropical d'altitude » (SLP, Zacatecas).
+
+- [Producción nacional de chile alcanza 2.3 millones de toneladas](https://www.gob.mx/agricultura/prensa/produccion-nacional-de-chile-alcanza-2-3-millones-de-toneladas) — SAGARPA, Mexique, espagnol, communiqué (31 déc. 2016) ★★ · Niveau B
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : répartition par type : vert 2,18 Mt (Chihuahua, Sinaloa, Zacatecas), séché 98 127 t (Chihuahua, Zacatecas, SLP, Durango), morrón 104 400 t (Guanajuato, Jalisco, Querétaro, Durango, Coahuila), habanero 9 351 t (Yucatán, Tabasco, Campeche) ; 149 000 ha ; 16 kg/hab./an.
+  · Pages : zones 11-14, variétés mexicaines.
+
+- [Üretimi, tüketimi, ihracatı artan değerli bir sebze : kapya biber](https://www.harmantime.com.tr/uretimi-tuketimi-ihracati-artan-degerli-bir-sebze-kapya-biber/) — Murat Palavıyık, Harman Time, Turquie, turc, article de presse agricole (3 août 2024) d'après TÜİK ★★ · Niveau C
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : kapya 2023 : 375 147 da, 1 602 457 t ; Méditerranée 510 192 t (31,8 %), Marmara-Ouest 410 489, Égée 202 825 ; Çanakkale 344 326 t, Adana 222 753, Antalya 197 651, Samsun 129 133, Bursa 110 099 ; 20 % sous abri (328 388 t, dont 185 418 en serre plastique) ; export 50 691 t (2023).
+  · Pages : « Cultiver en climat méditerranéen littoral », « … subtropical humide », serre.
+
+- [2024 Baharat Sektör Raporu](https://www.gtb.org.tr/dosya/pdf/2024-baharat-sektor-raporu.pdf) — Gaziantep Ticaret Borsası, Turquie, turc, rapport sectoriel (PDF) d'après TÜİK ★★ · Niveau C
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : piment séché produit dans neuf provinces seulement ; Şanlıurfa 38,76 %, Gaziantep 28,75 % (82 609 t en 2023), Kilis 48 100 t, Kahramanmaraş 28 850 t.
+  · Pages : « Cultiver en climat subtropical humide » (Sud-Est anatolien), « Sécher des piments ».
+
+- [Impacto ambiental del cultivo de pimiento en invernadero](https://www.revistaagricultura.com/Noticias/Noticia/9355/impacto-ambiental-del-cultivo-de-pimiento-en-invernadero) — Revista Agricultura, Espagne, espagnol, article (4 nov. 2024) d'après MAPA 2023 ★★ · Niveau C
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : Espagne 1 529 034 t sur 22 048 ha (2022), 5e mondial, 1er européen ; Almería 12 574 ha de poivron sous serre = 78,7 % de la surface et 97,2 % de la production nationale sous serre ; 32 000 ha de serres à Almería.
+  · Pages : « Cultiver en climat aride » (Almería), serre.
+
+- [Análisis de campaña 2023/2024 y primeras previsiones 2024/2025 — hortalizas de invernadero y aire libre](https://www.mapa.gob.es/es/agricultura/temas/producciones-agricolas/analisishortalizasinvernaderoyairelibrebalancecampana2023_24yprevisiones2024_257noviembre2024_tcm30-696379.pdf) — MAPA, Espagne, espagnol, rapport (7 nov. 2024, PDF) ★★★ · Niveau B
+  · Droits : **inspiration seule** (© MAPA ; réutilisation des données publiques avec mention)
+  · Ce qu'on y prend : poivron de serre 14 780 ha et 1 227 932 t (2023-24), en hausse de 4,5 % ; importations du Maroc en forte hausse ; prix.
+  · Pages : serre, « Cultiver en climat aride ».
+
+- [Factsheet paprika / glasgroenten (avril 2024)](https://www.fruitandvegetablefacts.com/sites/default/files/factsheet_paprika_glasgroenten_site.pdf) — Fruit & Vegetable Facts (Jan Kees Boon), Pays-Bas, néerlandais, fiche (PDF) ★★ · Niveau C
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : 1 500 ha de poivron sous verre (60 % rouge, 20 % jaune), 430-440 kt ; Pays-Bas 3e exportateur après Mexique et Espagne ; Espagne 710 kt exportées (2023), Maroc > 200 kt ; **saison espagnole octobre-mai, néerlandaise mai-novembre** ; Belgique 35 kt.
+  · Pages : serre, « Cultiver en climat océanique frais » (rien dehors à l'échelle commerciale).
+
+- [Israel : Arava keeps serving Europe with bell pepper](https://www.freshplaza.com/article/2131853/israel-arava-keeps-serving-europe-with-bell-pepper/) — FreshPlaza, anglais, article (28 nov. 2014) ★ · Niveau C
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : Arava : 24 mm de pluie, sable et compost importés, plantation fin juillet, récolte jusqu'à l'été, 70 t/ha, 95 % export, oïdium et acariens malgré la sécheresse.
+  · Pages : « Cultiver en climat aride », serre.
+
+- [Vegetables 2024 Summary (February 2025)](https://www.nass.usda.gov/Publications/Todays_Reports/reports/vegean25.pdf) — USDA NASS, États-Unis, anglais, rapport statistique (PDF) ★★★ · Niveau B
+  · Droits : **réutilisable** (domaine public, œuvre du gouvernement fédéral)
+  · Ce qu'on y prend : poivron 32 000 acres plantés (2024 : Floride 12 000, Californie 10 000, Géorgie 3 800, New Jersey 2 300, Caroline du Nord 2 000, Michigan 1 900), 9,81 millions de cwt, 626 M$ ; chile 13 300 acres (Nouveau-Mexique 8 000, Californie 2 300, Texas, Ohio), 2,32 millions de cwt, 94,8 M$.
+  · Pages : « Cultiver en climat subtropical chaud » (Floride), « … aride » (Nouveau-Mexique, Californie).
+
+- [2023년 고추, 참깨, 고랭지감자 생산량조사 결과](https://mods.go.kr/board.es?act=view&bid=228&list_no=428175&mid=a10301080100&nPage=1&ref_bid=222%2C223%2C225%2C226%2C227%2C228%2C229%2C230%2C11321) — Statistics Korea, coréen, communiqué (22 nov. 2023) ★★ · Niveau B ; et [2023년 벼, 고추 재배면적조사 결과](https://eiec.kdi.re.kr/policy/materialView.do?num=242046&pp=20&topic=O) (29 août 2023)
+  · Droits : **inspiration seule** (KOGL type 1 probable, non vérifié)
+  · Ce qu'on y prend : gochu séché 2023 : 27 132 ha (−8,9 %), 61 665 t (−10,6 %), 227 kg/10 a. Pas de ventilation provinciale dans les communiqués.
+  · Pages : « Cultiver en climat continental à été chaud » (Corée), « Sécher des piments ».
+
+- [Red hot chili peppers from small Pakistani town spice up the world](https://www.arabnews.pk/node/1591241/pakistan) — Naimat Khan, Arab News, anglais, reportage (29 nov. 2019) ★ · Niveau E
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : 85 % du piment rouge pakistanais à Umerkot (Kunri) et parties de Badin, Mirpurkhas, Sanghar ; jusqu'à 125 000 t ; dundicut ; 40 °C le jour, 26 °C la nuit exigés selon les producteurs ; semis mars / mi-avril ; pertes de 60 % en 2019 par chaleur ; séchage sur géotextile contre les moisissures.
+  · Pages : « Cultiver en climat subtropical chaud » (contre-exemple des nuits > 24 °C), « Sécher des piments ».
+
+- [How chilli became the first cash crop in char areas](https://www.thedailystar.net/business/news/how-chilli-became-the-first-cash-crop-char-areas-3578261) — Mostafa Shabuj, The Daily Star, Bangladesh, anglais, reportage (31 mars 2024) d'après la DAE ★ · Niveau E
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : Bogura 7 238 ha (80 % à Sariakandi et Sonatola), Gaibandha 1 300 ha sur 165 chars, Kurigram 1 850 ha ; trois cycles par an (deux d'été, un d'hiver) ; hybrides depuis les années 1990 ; 60 % vendu vert, 40 % séché ; Pran et Square achètent 450-500 t/an.
+  · Pages : « Cultiver en climat subtropical chaud » (Bengale), calendrier par les pluies.
+
+- [Value chain analysis Thailand — Annex 3, overview of vegetable production (chili)](https://standardsfacility.org/sites/default/files/STDF_PG_326_ValueChainAnalysisThailand_Feb-14.pdf) — STDF / FAO, anglais, rapport (février 2014, PDF) ★★ · Niveau B
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : deux calendriers : saison sèche (semis mi-août-octobre, repiquage septembre-décembre, récolte novembre-août) et pluies (semis avril-juin, récolte jusqu'en décembre) ; piment oiseau : plus gros rendements à Ubon Ratchathani, Sisaket, Nakhon Ratchasima ; *C. annuum* et poivron « préfèrent le frais » : Sukhothai, Chiang Mai, Phrae ; production nationale de *C. frutescens* ≈ 350 000 t (2008-2011) ; récolte à 100-120 jours ; conservation 10 °C, blessure de froid sous 7 °C.
+  · Pages : « Cultiver en climat tropical de plaine », « Récolter », « Conserver ».
+
+- [Vietnam chili exports hit $22.2M in first three quarters of 2024](https://www.freshplaza.com/north-america/article/9673413/vietnam-chili-exports-hit-22-2m-in-first-three-quarters-of-2024/) — FreshPlaza, anglais, dépêche (30 oct. 2024) ★ · Niveau C
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : Đồng Tháp (Thanh Bình) > 22 500 t sur ≈ 2 000 ha (> 10 t/ha), plantation septembre-novembre ; Lạng Sơn 1 479 ha ; export 9 274 t (Chine, Laos).
+  · Pages : « Cultiver en climat tropical de plaine ».
+
+- [Perú supera las 200 000 toneladas anuales de ajíes, rocotos y pimientos](https://www.hortidaily.es/article/9870497/peru-supera-las-200-000-toneladas-anuales-de-ajies-rocotos-y-pimientos/) — HortiDaily (d'après MIDAGRI), espagnol, dépêche (4 sept. 2026) ★ · Niveau C
+  · Droits : **inspiration seule** (gob.pe refuse les robots : la note MIDAGRI 029 sur la páprika n'a pas pu être ouverte)
+  · Ce qu'on y prend : > 200 000 t/an, 11 000 producteurs, 24 régions, Lima / Tacna / Ica en tête ; páprika export 2024 : 39 329 t, 142 M$ ; 3e exportateur mondial de piment sec ; 350 variétés ; 5 kg/hab./an.
+  · Pages : « Cultiver en climat tropical d'altitude et côtes sans saison » (côte péruvienne), variétés.
+
+- [Bekele D. 2022 — Opportunities and potential of hot pepper (Capsicum annuum L.) production in Ethiopia](https://www.eajournals.org/wp-content/uploads/Opportunities-and-Potential-of-hot-pepper-Capsicum-annuum-L.-production.pdf) — European Journal of Agriculture and Forestry Research 10(2):14-20, EIAR Assosa, anglais, revue (PDF) ★★ · Niveau B (revue de synthèse)
+  · Droits : **inspiration seule** (licence non affichée sur le PDF)
+  · Ce qu'on y prend : sec 174 464 ha, 313 115 t (CSA 2019/20), 1,8 t/ha en sec, 5,9 en vert ; bassins concentrés à **1 100-1 800 m** (MoARD 2009) ; culture du niveau de la mer à 2 000 m, pluvial et irrigué (Rift) ; optimum 21-27 °C le jour, 15-20 la nuit (IAR 1996) ; Sud, Oromia, Amhara ; piment oiseau peu demandé.
+  · Pages : « Cultiver en climat tropical d'altitude » (Éthiopie), variétés (Mareko Fana).
+
+- [Irrigated pepper production — Extension bulletin n° 240](https://naerls.gov.ng/wp-content/uploads/2022/11/Irrigated-Pepper-Production.pdf) — NAERLS, Nigeria, anglais, bulletin (PDF) ★ · Niveau B (institution, mais texte largement adapté de vulgarisation américaine)
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : piment cultivé « surtout dans les zones de savane », en saison des pluies et en saison sèche irriguée ; pépinière près de l'eau ; planches surélevées de 15 cm en saison des pluies ; chute des fleurs au-dessus de 32 °C.
+  · Pages : « Cultiver en climat subtropical chaud » (Nord nigérian).
+
+- [Harissa, savoir-faire, pratiques culinaires et sociales — fiche d'inventaire national du patrimoine culturel immatériel](https://www.inp2020.tn/patrimoine_immateriel/015-4-fr.pdf) — Institut national du patrimoine, Tunisie, français, fiche (PDF) ★★ · Niveau B
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : cinq régions de piment (Cap Bon, Sahel, Kairouanais, Sidi Bouzid, oasis de Gabès) ; types baklouti et ghannouchi (*C. annuum* trapu) et piment oiseau ; > 370 000 t ; récolte et séchage en septembre (Lebna, Barg Ellil) ; enfilage et séchage au soleil.
+  · Pages : « Cultiver en climat méditerranéen littoral », « Sécher des piments », cuisine (harissa).
+
+- [Yield, sustainability and profit of the Queensland capsicum](https://data.longpaddock.qld.gov.au/static/dcap/Yield,+sustainability+and+profit+of+capsicum.pdf) — Queensland DAF / DCAP, Australie, anglais, rapport (PDF) ★★ · Niveau B
+  · Droits : **inspiration seule** (© State of Queensland ; probablement CC BY 4.0 comme les publications DAF, non confirmé sur le PDF)
+  · Ce qu'on y prend : Queensland = 80 % du capsicum et piment australiens ; Bowen, Giru, Bundaberg en hiver, Lockyer Valley et Granite Belt en été ; coup de soleil ≈ 25 % de perte commerciale en récolte d'été ; essai de filet d'ombrage à Gatton (2018-19), plantation fin août.
+  · Pages : « Cultiver en climat subtropical chaud » (Queensland), « Ombrer », coup de soleil.
+
+- [Ajvar, son of the sun](https://www.balcanicaucaso.org/en/cp_article/ajvar-son-of-the-sun/) — Francesco Martino, Osservatorio Balcani Caucaso Transeuropa, anglais, reportage (3 avr. 2013) ★ · Niveau E
+  · Droits : **inspiration seule** (OBCT publie en CC BY-NC-ND en général ; non vérifié sur la page)
+  · Ce qu'on y prend : Leskovac, « pays du poivron » ; récolte début septembre-fin octobre ; ≈ 270 jours de soleil par an ; torréfaction au tambour, réduction de moitié.
+  · Pages : « Cultiver en climat tempéré de plaine » (variante continentale sèche), cuisine (ajvar).
+
+- [Paprika](https://en.wikipedia.org/wiki/Paprika) — Wikipédia EN, encyclopédie ★ · Niveau E
+  · Droits : **réutilisable** (CC BY-SA 4.0)
+  · Ce qu'on y prend : deux bassins hongrois, Szeged et Kalocsa ; cinq grades ; pimentón de la Vera fumé au chêne, 1 500 ha, 4 500 t, AOP ; pimentón de Murcia (ñora) séché au soleil ou au four.
+  · Pages : « Cultiver en climat tempéré de plaine », « Sécher des piments », « Fumer des piments ».
+
+- [Wikipédia EN — tableaux climatiques (Weather box) de 71 villes de bassin](https://en.wikipedia.org/wiki/Zunyi) — Zunyi, Changsha, Zhengzhou, Handan, Weifang, Korla, Tongliao, Haikou, Vijayawada, Hyderabad, Hubli, Indore, Jodhpur, Guwahati, Gangtok, Srinagar, Bogra, Hyderabad (Sindh), Magway, Ubon Ratchathani, Cần Thơ, Andong, Bandung, Kediri, Kahramanmaraş, Şanlıurfa, Antalya, Çanakkale, Adana, Samsun, Almería, Murcia, Plasencia, Pamplona, Szeged, Leskovac, Strumica, Plovdiv, Potenza, Lamezia Terme, Rotterdam, Nabeul, Kairouan, Agadir, Biskra, Alexandria, Kano, Jos, Hawassa, Kindia, Kumasi, Polokwane, Lilongwe, Culiacán, Delicias, Zacatecas, San Luis Potosí, Las Cruces, Fresno, Oxnard, Fort Myers, Valdosta, Leamington, Piura, Ica, Tacna, Catamarca, Bundaberg, Bowen, Toowoomba, Carnarvon
+  · Droits : **réutilisable** (CC BY-SA 4.0 ; les normales elles-mêmes viennent des services nationaux cités par chaque page — CMA, IMD, PMD, TSMS, AEMET, NOAA, BoM, SMN…)
+  · Ce qu'on y prend : douze moyennes mensuelles de Tn, Tx, Tm et précipitations (normales 1991-2020 quand la page les a), lues par l'API `action=parse` et classées dans `climate-reference-cities.csv`.
+  · Pages : toutes les pages de zone.

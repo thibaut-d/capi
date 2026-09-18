@@ -158,12 +158,26 @@ c'est le **calendrier**, et il change partout dans l'app, pas seulement dans la 
 
 ## 6. Densité des villes de référence et priorités
 
-Le jeu de 297 villes est volontairement plus dense là où la culture est difficile et où sont les
+Le jeu de 427 villes (297 en v4, puis 56 latino-américaines et 71 bassins de production) est volontairement plus dense là où la culture est difficile et où sont les
 clients : Europe (103 villes), Amérique du Nord (53), Japon et Corée, hémisphère Sud tempéré (30).
 Le reste du monde (98) suffit à ancrer les zones 11 à 14 et à tester la grille. Priorités de
 rédaction du guide, par difficulté × clients : zones 5, 6, 8, 9 (la chaleur manque) et 7, 10, 4
 (la saison est courte) d'abord ; puis 2, 3, 1 ; puis 12, 13, 14 ; la zone 11 en dernier (le piment
 y pousse seul, la difficulté est phytosanitaire).
+
+**Bassins de production (2026-09-19).** 71 villes représentatives des bassins commerciaux du
+piment ([pepper-production-regions.md](pepper-production-regions.md)) ont été ajoutées et
+classées — 427 villes au total. Résultat : 42 bassins en cases E1 (zones 2, 12, 13, 10, 1), 13 en
+tropical (11, 14), **8 seulement** dans les zones à saison courte ou fraîche (4, 3, 5, 7), et ces
+huit sont soit du paprika de plaine sèche et ensoleillée (Szeged, Leskovac, Plovdiv, Pampelune,
+Potenza — la variante continentale sèche de la zone 4), soit un été court mais chaud (Kailu en
+Mongolie-Intérieure, zone 7), soit des serres chauffées (Westland, Leamington). Le monde produit
+son piment là où nos clients ne sont pas : les zones 4-9 sont des zones de consommateurs. Les
+bassins confirment le calendrier inversé de la zone 12 (Sinaloa, Floride, Queensland, Kano,
+Guntur : culture en saison fraîche), les deux modèles de la zone 13 (serre d'hiver à Almería,
+Agadir, Arava ; été irrigué à nuits ≤ 21 °C à Delicias, Hatch, Fresno) et le fait que la case T
+est un bassin commercial (Java-Ouest, Sud éthiopien, Zacatecas). Un contre-exemple à nos seuils :
+Kunri (Sindh) cultive le dundicut à 40 °C / 26 °C la nuit.
 
 ## 7. Ce qui reste incertain
 
