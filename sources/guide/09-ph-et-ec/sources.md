@@ -54,3 +54,14 @@ coco/hydro).
 - [File:PH Scale.svg](https://commons.wikimedia.org/wiki/File:PH_Scale.svg) — Edward Stevens (2010) · **Licence : CC BY 3.0** (réutilisable avec attribution « Edward Stevens »)
   · Pages : « Comprendre le pH »
   · Usage : référence de style pour l'illustration de la réglette pH 0–14 (échelle graduée avec exemples).
+
+## Bibliographie maîtresse, lot 3 (2026-09-18)
+
+Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices et résumés lus quand ils existent, DOI résolus ; les résumés absents (classiques Elsevier des années 1980-1990) sont signalés « résumé non lu ».
+
+- [Maas & Hoffman 1977 — Crop salt tolerance — current assessment](https://doi.org/10.1061/jrcea4.0001137) — *J. Irrigation and Drainage Division ASCE* 103(2), anglais ★★★ (classique) · Niveau A (preuve primaire)
+  · Droits : © ASCE — **inspiration seule** (résumé non lu : l'éditeur ne l'expose pas aux robots ; titre, auteurs et année confirmés via CrossRef)
+  · Ce qu'on y prend : la table de tolérance au sel des cultures ; le poivron y est classé **modérément sensible** (seuil de l'ordre de 1,5 dS/m d'EC de l'extrait saturé, puis ≈ 14 % de perte par dS/m — valeurs de la table, à recopier depuis l'original ou depuis la reprise FAO 29). Fonde « EC trop élevée » et « accumulation de sels ».
+- [Butt, Sattar et al. 2021 — Morpho-physiological and biochemical attributes of chili genotypes grown under varying salinity levels](https://pmc.ncbi.nlm.nih.gov/articles/PMC8568292/) — *PLoS ONE* 16, Pakistan, anglais ★★ · [DOI 10.1371/journal.pone.0257893](https://doi.org/10.1371/journal.pone.0257893) · Niveau A (preuve primaire)
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Ce qu'on y prend (résumé lu) : NaCl à 0, 1,5, 3, 5 et 7 dS/m en pot : baisse de la masse, de l'eau relative, de la photosynthèse et de la chlorophylle dès les premiers paliers ; le piment est **sensible au sel**. Échelle concrète pour « EC trop élevée ».

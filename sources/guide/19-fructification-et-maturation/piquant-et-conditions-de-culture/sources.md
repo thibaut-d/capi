@@ -24,3 +24,14 @@ Publications remontées par le propriétaire ; DOI résolus via CrossRef, notice
 - [Ricardez-Miranda, Lagunes-Espinoza et al. 2021 — Water restriction during the vegetative and reproductive stages of *Capsicum annuum* var. *glabriusculum*, and its effect on growth, secondary metabolites and fruit yield](https://doi.org/10.1016/j.scienta.2021.110129) — *Scientia Horticulturae* 285, anglais, étude ★★★ · Niveau A (preuve primaire)
   · Droits : © Elsevier — **inspiration seule** (titre confirmé via CrossRef ; texte non relu)
   · Ce qu'on y prend (note du propriétaire) : chiltepin/tepin à 50 % de la capacité au champ pendant la phase végétative → environ **−61 % de fruits**. Le piment sauvage « résistant à la sécheresse » n'est pas productif sous stress.
+
+## Bibliographie maîtresse, lot 3 (2026-09-18)
+
+Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices et résumés lus quand ils existent, DOI résolus ; les résumés absents (classiques Elsevier des années 1980-1990) sont signalés « résumé non lu ».
+
+- [Zewdie & Bosland 2000 — Evaluation of genotype, environment, and genotype-by-environment interaction for capsaicinoids in *Capsicum annuum* L.](https://doi.org/10.1023/a:1003837314929) — *Euphytica* 111, NMSU, anglais ★★★ (classique) · Niveau A (preuve primaire)
+  · Droits : © Springer — **inspiration seule** (résumé non lu : l'éditeur ne l'expose pas aux robots ; titre, auteurs et année confirmés via CrossRef)
+  · Ce qu'on y prend : le piquant dépend du génotype **et** de l'environnement, avec interaction — deux fruits d'une même variété piquent différemment ; à relire pour la part de variance. Voir aussi [Jeeatid, Suriharn et al. 2018, *Scientia Horticulturae* 235](https://doi.org/10.1016/j.scienta.2018.03.022) (G×E chez *C. chinense* en environnement contrôlé, © Elsevier, résumé non lu).
+- [Fayos et al. 2017 — Ontogenetic variation of individual and total capsaicinoids in Malagueta peppers (*Capsicum frutescens*) during fruit maturation](https://pmc.ncbi.nlm.nih.gov/articles/PMC6153989/) — *Molecules* 22(5) : 736, Espagne/Brésil, anglais ★★★ · [DOI 10.3390/molecules22050736](https://doi.org/10.3390/molecules22050736) · Niveau A (preuve primaire)
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Ce qu'on y prend (résumé lu) : les capsaïcinoïdes totaux montent fortement **entre le 12ᵉ et le 33ᵉ jour** après nouaison puis baissent légèrement (−3,3 %) entre 33 et 40 jours ; capsaïcine > dihydrocapsaïcine > nordihydrocapsaïcine. Pour « vert ou mûr ? » : le piquant est déjà là avant la couleur.

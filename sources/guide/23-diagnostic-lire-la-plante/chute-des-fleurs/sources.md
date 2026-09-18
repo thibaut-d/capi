@@ -10,3 +10,26 @@ Publications remontées par le propriétaire ; DOI résolus via CrossRef, notice
 - [INRAE ePhytia / Tropilég — Poivron (*Capsicum annuum*)](https://ephytia.inra.fr/fr/C/23963/Tropileg-Poivron) — L. Vanhuffel (Chambre d'agriculture de La Réunion), I. Dulin (INRA-AgroParisTech), 2021, français, fiche technique ★★★ (niveau B, institutionnel)
   · Droits : « Ephytia — tous droits réservés » — **inspiration seule** ; les chiffres sont citables
   · Ce qu'on y prend (lu dans la page) : pH optimal **5,5-6,8** ; température de croissance **18-27 °C** ; indifférent à la photopériode ; **floraison retardée si nuits > 25 °C, idéalement 15 °C la nuit** ; enracinement moyen 90-120 cm ; durée de germination **25 j à 15 °C, 13 j à 20 °C, 8 j à 25-30 °C, 9 j à 35 °C** ; cycle : pépinière 35-45 j, plantation → pollinisation 60-90 j, pollinisation → maturité commerciale 30-60 j ; conservation 7-13 °C et 90-95 % HR, 2-3 semaines.
+
+## Bibliographie maîtresse, lot 3 (2026-09-18)
+
+Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices et résumés lus quand ils existent, DOI résolus ; les résumés absents (classiques Elsevier des années 1980-1990) sont signalés « résumé non lu ».
+
+- [Wien, Turner & Yang 1989 — Hormonal basis for low light intensity-induced flower bud abscission of pepper](https://doi.org/10.21273/jashs.114.6.981) — *J. Amer. Soc. Hort. Sci.* 114(6) : 981-985, Cornell, anglais ★★★ (classique) · [PDF ASHS](https://journals.ashs.org/downloadpdf/journals/jashs/114/6/article-p981.pdf) · Niveau A (preuve primaire)
+  · Droits : CC BY-NC-ND 4.0 selon CrossRef — faits citables, texte non repris
+  · Ce qu'on y prend (résumé lu) : **80 % d'ombre pendant 6 jours → +38 % de chute** des boutons et fleurs ; les sucres du bouton chutent, l'éthylène et son précurseur ACC montent ; l'ACC injecté fait tomber le bouton en 48 h, l'auxine (NAA) l'empêche. Mécanisme de « chute des fleurs » par manque de lumière : c'est l'éthylène.
+- [Rylski & Spigelman 1982 — Effects of different diurnal temperature combinations on fruit set of sweet pepper](https://doi.org/10.1016/0304-4238(82)90001-2) — *Scientia Horticulturae* 17, anglais ★★★ (classique) · Niveau A (preuve primaire)
+  · Droits : © Elsevier — **inspiration seule** (résumé non lu : l'éditeur ne l'expose pas aux robots ; titre, auteurs et année confirmés via CrossRef)
+  · Ce qu'on y prend : l'étude de référence des combinaisons jour/nuit sur la nouaison du poivron (nuits fraîches → fruits sans graines et déformés, nuits chaudes → chute) ; chiffres à relire avant citation.
+- [Polowick & Sawhney 1985 — Temperature effects on male fertility and flower and fruit development in *Capsicum annuum* L.](https://doi.org/10.1016/0304-4238(85)90083-4) — *Scientia Horticulturae* 25, anglais ★★★ (classique) · Niveau A (preuve primaire)
+  · Droits : © Elsevier — **inspiration seule** (résumé non lu : l'éditeur ne l'expose pas aux robots ; titre, auteurs et année confirmés via CrossRef)
+  · Ce qu'on y prend : fertilité mâle et développement floral selon la température (basse → fruits parthénocarpiques sans graines ; haute → stérilité du pollen) ; chiffres à relire avant citation.
+- [Bakker 1989 — The effects of temperature on flowering, fruit set and fruit development of glasshouse sweet pepper](https://doi.org/10.1080/14620316.1989.11515959) — *J. Hortic. Sci.* 64, Pays-Bas, anglais ★★★ (classique) · Niveau A (preuve primaire)
+  · Droits : © Taylor & Francis — **inspiration seule** (résumé non lu : l'éditeur ne l'expose pas aux robots ; titre, auteurs et année confirmés via CrossRef)
+  · Ce qu'on y prend : effet des températures de serre sur floraison, nouaison et croissance du fruit chez le poivron néerlandais ; chiffres à relire avant citation.
+- [Aloni, Peet, Pharr & Karni 2001 — The effect of high temperature and high atmospheric CO₂ on carbohydrate changes in bell pepper pollen in relation to its germination](https://doi.org/10.1034/j.1399-3054.2001.1120407.x) — *Physiologia Plantarum* 112, anglais ★★★ · [PubMed](https://pubmed.ncbi.nlm.nih.gov/11473710/) · Niveau A (preuve primaire)
+  · Droits : © Wiley — **inspiration seule** (notice PubMed lue)
+  · Ce qu'on y prend : 8 jours à **32/26 °C** (jour/nuit) avant l'anthèse ne changent pas la quantité de pollen mais **effondrent sa germination** et le nombre de graines par fruit (témoin 28/22 °C) ; le CO₂ élevé (800 ppm) atténue en partie. Complète Erickson & Markhart : la chaleur tue le pollen avant la fleur.
+- [Marcelis & Baan Hofman-Eijer 1997 — Effects of seed number on competition and dominance among fruits in *Capsicum annuum* L.](https://doi.org/10.1006/anbo.1997.0398) — *Annals of Botany* 79(6) : 687-693, Wageningen, anglais ★★★ (classique) · [PDF OUP](https://academic.oup.com/aob/article-pdf/79/6/687/7982894/790687.pdf) · Niveau A (preuve primaire)
+  · Droits : © Annals of Botany Company (accès libre) — **inspiration seule** (résumé non lu : l'éditeur ne l'expose pas aux robots ; titre, auteurs et année confirmés via CrossRef)
+  · Ce qu'on y prend : les fruits avec beaucoup de graines dominent, les fruits pauvres en graines sont avortés ou restent petits — la compétition entre fruits explique les cycles de nouaison / chute ; à relire pour les chiffres.
