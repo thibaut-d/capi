@@ -1,7 +1,12 @@
 # Capi — socle de l'application : design
 
-Date : 2026-09-16. Statut : validé par le propriétaire section par section en conversation, en attente
-de relecture du document écrit.
+Date : 2026-09-16. **Révision 2 du 2026-09-18 : web d'abord.** Le premier format livré est une PWA
+(Astro + îlots React) ; l'application mobile React Native + Expo vient ensuite, dans le même
+monorepo, en réutilisant contenu, moteur et jetons de design. Les sections 2, 3, 5, 7, 8, 9, 10 et
+12 ont été révisées en conséquence ; les modèles de contenu (4), de setup et le contrat du moteur
+(11) ne changent pas. Contexte de la décision : [ideas/README.md](../../../ideas/README.md).
+Statut : validé par le propriétaire section par section en conversation, en attente de relecture
+du document écrit.
 
 Ce document cadre le **socle** de Capi : le stack, l'architecture, les modèles de données, le design
 system, la méthode de travail et la tranche verticale qui prouve l'ensemble. Il ne spécifie aucune
@@ -48,9 +53,9 @@ Contraintes de produit décidées le 2026-09-16 :
   `it`. Le socle livre `fr` complet et `en` partiel pour prouver le mécanisme.
 - **Le contenu éditorial vit dans le repo**, en JSON validé par Zod, embarqué au build. La base
   locale ne contient que les données utilisateur.
-- **Sauvegarde sans serveur** : export/import manuel d'une archive par les outils de l'OS, plus le
-  backup système (Android Auto Backup, sauvegarde iCloud de l'appareil) pour la base. L'intégration
-  Drive/iCloud directe vient plus tard.
+- **Sauvegarde sans serveur** : export/import manuel d'une archive (téléchargement / partage de
+  fichier sur le web ; outils de l'OS sur mobile), plus, sur mobile, le backup système (Android Auto
+  Backup, iCloud). La synchronisation Drive appData (web) / Drive-iCloud (mobile) vient plus tard.
 - **Recommandations et diagnostic 100 % locaux et explicites** : scores calculés à partir des
   attributs structurés des fiches, arbre de diagnostic écrit dans le contenu. Pas de LLM.
 - **Photos** : dossier privé de l'app (source de vérité) + copie dans un album « Capi » de la galerie,
@@ -92,97 +97,125 @@ Contraintes de produit décidées le 2026-09-16 :
 
 ## 2. Stack
 
-Décisions vérifiées contre l'état de l'écosystème au 2026-09-16.
+Décisions vérifiées contre l'état de l'écosystème au 2026-09-16, révisées le 2026-09-18 (web
+d'abord). Principe : **une base de code, deux cibles** — un monorepo où le contenu, le moteur et les
+jetons de design sont des paquets sans dépendance à une plateforme ; l'app web et l'app mobile ne
+sont que des couches de rendu.
+
+### 2.1 Commun (paquets partagés)
 
 | Rôle | Choix | Pourquoi |
 | --- | --- | --- |
-| Base | **Expo SDK 57** (React Native 0.86, React 19.2, New Architecture obligatoire) | Sorti le 2026-06-30 ; corrige la régression mémoire Hermes V1 du SDK 56 |
-| Navigation | **Expo Router** | Routage par fichiers, tabs + stack sans configuration |
-| UI | **Design system maison** — aucune librairie de composants | Les fiches de référence ne sont pas Material ; une librairie imposerait son look. Voir ADR 0002 |
-| Styles | `StyleSheet` + tokens dans `src/ui/theme` | Une identité visuelle forte, peu de variantes ; pas besoin d'un compilateur de classes |
-| Animations | `react-native-reanimated` (inclus dans Expo) | Micro-interactions |
-| Feuilles | `@gorhom/bottom-sheet` | Feuilles modales natives en sensation, pur JS |
-| SVG | `react-native-svg` | Coups de pinceau, icônes pleines colorées |
-| Polices | `expo-font` + `@expo-google-fonts/*` | Chargement au démarrage |
-| État | **Zustand** (+ middleware `persist` sur AsyncStorage) | Minimal ; ne porte que ce qui n'est ni contenu ni base |
-| Données utilisateur | **expo-sqlite + Drizzle ORM** (`drizzle-kit` pour les migrations, `useLiveQuery`) | Schéma typé, migrations générées, réactivité |
-| Contenu | **JSON + Zod** dans `src/content` | Décision produit ; validé en CI |
-| Formulaires | **React Hook Form + Zod** (`@hookform/resolvers`) | Défaut le plus sûr ; même schéma Zod que le contenu |
-| i18n | **i18next + react-i18next + expo-localization** | Standard, pluriels, interpolation |
-| Photos | `expo-image-picker`, `expo-camera`, `expo-media-library`, `expo-image` | Tous Expo, compatibles Expo Go |
-| Partage | `react-native-view-shot` + `expo-sharing` | Capture d'une carte en image, feuille de partage native |
-| Fichiers / sauvegarde | `expo-file-system`, `expo-document-picker`, `expo-sharing`, `fflate` (ZIP) | Export/import sans compte |
-| Qualité | TypeScript strict, ESLint (`eslint-config-expo` + règles de couches), Prettier, Jest (`jest-expo`) + React Native Testing Library | |
+| Monorepo | **pnpm workspaces** (+ Turborepo si le cache devient utile) | Paquets `content`, `domain`, `tokens` consommés par `apps/web` puis `apps/mobile` |
+| Langage | TypeScript strict partout | |
+| Contenu | **JSON + Zod** dans `packages/content` | Décision produit ; validé en CI ; consommé tel quel par le web, le mobile et le générateur de livre |
+| Moteur | `packages/domain`, TS pur | Zéro import React / DOM / RN ; testable en Vitest |
+| Jetons de design | `packages/tokens` : couleurs, typographie, espacements, pictos SVG en source | Un thème, deux rendus (CSS sur le web, `StyleSheet` sur mobile) |
+| Formulaires | **React Hook Form + Zod** | Même schéma Zod que le contenu ; identique sur web et mobile |
+| État d'écran | **Zustand** | Minimal ; `persist` sur localStorage (web) ou AsyncStorage (mobile) |
+| i18n | **i18next + react-i18next** | Chaînes d'interface ; le contenu est localisé par champ (section 4.1) |
+| Tests | **Vitest** pour `domain`, `content`, `tokens` et les composants React ; Playwright pour les parcours web | Jest reste réservé à `apps/mobile` (jest-expo) |
+| Qualité | ESLint (règles de couches par `import/no-restricted-paths`), Prettier | |
 | CI | GitHub Actions | Même gate que localement |
-| Build | EAS Build | iOS sans Mac |
+
+### 2.2 Web — la PWA, livrée en premier (`apps/web`)
+
+| Rôle | Choix | Pourquoi |
+| --- | --- | --- |
+| Cadre | **Astro** (sortie statique) | Contenu d'abord, 0 Ko de JavaScript par défaut : les ~700 pages du guide et les fiches variétés sont du HTML indexable par Google, partageable par URL, léger sur mobile. C'est le canal d'acquisition |
+| Interactivité | **Îlots React 19** (`client:load` / `client:visible`) sur les pages de contenu ; **application React montée sous `/app/*`** avec **TanStack Router** pour le planificateur (Mes graines, emplacements, plants, journal, doctor) | Le catalogue est un site, le planificateur est une app ; Astro sert les deux |
+| PWA | **@vite-pwa/astro** (Workbox) : manifeste, service worker, pré-cache du contenu et de l'app, `stale-while-revalidate` pour les images | Installable, hors ligne pour l'essentiel |
+| Données utilisateur | **IndexedDB via Dexie** (+ `dexie-react-hooks` pour la réactivité) | Le seul stockage structuré durable du navigateur ; export/import ZIP (`fflate`) et synchro facultative par Google Drive appData plus tard |
+| Styles | CSS natif (variables générées depuis `packages/tokens`), pas de framework utilitaire | Identité forte, peu de variantes ; les fiches ne sont pas Material |
+| SVG | Inline (Astro) et composants React | Coups de pinceau, pictos pleins |
+| Polices | Fichiers locaux, `font-display: swap`, préchargées par Astro | |
+| Photos | `<input type="file" capture>`, stockées en Blob dans IndexedDB, réduites côté client ; facultatives et signalées « effaçables avec les données du navigateur » ; jamais hébergées par nous | Vision §19 et ideas/pwa.md |
+| Partage | Web Share API (`navigator.share`) avec repli « copier le lien » ; cartes rendues en image par `html-to-image` | |
+| Hébergement | **Cloudflare Pages** (site) + **Cloudflare R2** (images de contenu via CDN) ; domaine à choisir | Coût ≈ 0 au lancement |
+| Analytique | Aucune au lancement ; au plus Cloudflare Web Analytics (sans cookie) | |
+
+### 2.3 Mobile — ensuite (`apps/mobile`)
+
+Inchangé dans ses choix, différé dans le temps : **Expo SDK 57** (React Native 0.86, React 19.2,
+New Architecture), Expo Router, design system maison en `StyleSheet` sur les mêmes jetons,
+`react-native-reanimated`, `@gorhom/bottom-sheet`, `react-native-svg`, `expo-font`,
+**expo-sqlite + Drizzle ORM** derrière la même interface de dépôt que Dexie, `expo-image-picker` /
+`expo-camera` / `expo-media-library` / `expo-image`, `react-native-view-shot` + `expo-sharing`,
+`expo-file-system` + `expo-document-picker`, Jest (`jest-expo`) + React Native Testing Library,
+EAS Build pour iOS sans Mac. Expo Go suffit pour le socle mobile. **Expo pour le web n'est pas
+retenu** : pas de PWA de première classe, +30-40 Ko de runtime par page, code partagé sans
+`<a>`/`<div>` ni CSS natif — le guide Expo 2026 lui-même renvoie vers un site dédié quand le web
+est le produit principal (ADR 0006).
 
 Écartés : Flutter (ADR 0001), React Native Paper 5.15 / 6.0-alpha, Expo UI, Gluestack, NativeWind,
-`react-native-unistyles` (exige un development build), TanStack Form, WatermelonDB,
-`react-native-cloud-storage` (réservé à la feature 12).
-
-Expo Go suffit pour tout le socle. Le premier besoin d'un development build (`expo-dev-client`)
-sera l'OAuth de la feature 12.
+`react-native-unistyles`, TanStack Form, WatermelonDB, Expo web / react-native-web pour la PWA,
+Next.js (full-stack, orienté Vercel, plus lourd sur les pages de contenu), TanStack Start (retenu
+comme repli si un seul routeur devient nécessaire), Tailwind, un backend au lancement.
 
 ## 3. Architecture
 
-### 3.1 Arborescence
+### 3.1 Arborescence du monorepo
 
 ```
 capi/
-├── app/                      # Expo Router : uniquement des routes, fines
-│   ├── _layout.tsx           # providers (thème, i18n, base), chargement des polices
-│   └── (tabs)/               # PROVISOIRE : les entrées de l'app ne sont pas décidées (section 11)
-│       ├── index.tsx         # Mes cultures (accueil)
-│       ├── catalog/          # index.tsx + [slug].tsx
-│       ├── guides/           # index.tsx (parcours) + [path]/index.tsx (pages) + page/[slug].tsx
-│       ├── doctor/
-│       └── settings/         # setups, goûts, langue, sauvegarde
-├── src/
-│   ├── content/              # Contenu éditorial : données, pas de code métier
-│   │   ├── varieties/*.json
-│   │   ├── pages/*.json      # pages de savoir, à plat
-│   │   ├── paths/*.json      # parcours (curatés, contextuels)
-│   │   ├── collections/*.json
-│   │   ├── glossary/*.json
-│   │   ├── doctor/*.json
+├── packages/
+│   ├── content/              # Contenu éditorial : données validées, pas de code métier
+│   │   ├── crops/, varieties/, pages/, paths/, collections/, glossary/, doctor/, setups/, refs/
 │   │   ├── schemas/          # Zod : le contrat de chaque type de contenu
-│   │   └── index.ts          # charge + valide tout ; expose des collections typées
-│   ├── domain/               # Logique pure : zéro import React / React Native / Expo
-│   │   ├── recommend/
+│   │   ├── images.json       # manifeste des images (chemin R2, crédits, licence)
+│   │   └── src/index.ts      # charge + valide tout ; expose des collections typées
+│   ├── domain/               # Logique pure : zéro import React / DOM / RN / Expo
+│   │   ├── setup/            # schéma Setup, dérivations à précision variable
+│   │   ├── recommend/        # checkHeight, checkLight… verdicts expliqués
 │   │   ├── doctor/
-│   │   └── backup/
-│   ├── db/                   # Drizzle : schema.ts, migrations/, repositories
-│   ├── stores/               # Zustand
-│   ├── features/             # Un dossier par feature : écrans composés + hooks
-│   ├── ui/                   # Design system : theme/, components/, icons/
-│   ├── i18n/                 # init + locales/{fr,en,…}.json
-│   └── services/             # wrappers Expo : photos, partage, fichiers, galerie
-├── assets/                   # polices, images de contenu, coups de pinceau
-├── scripts/                  # validate-content, …
-├── docs/
-│   ├── decisions/            # ADR
-│   └── superpowers/{specs,plans}/
+│   │   ├── backup/           # format d'archive (manifest, data, photos)
+│   │   └── repo/             # interfaces des dépôts (SetupRepo, PlantRepo…) — implémentées par apps/*
+│   └── tokens/               # couleurs, typo, espacements, pictos SVG ; génère CSS vars + objet TS
+├── apps/
+│   ├── web/                  # Astro : la PWA
+│   │   ├── src/pages/        # routes de contenu (statiques) : /guide/[slug], /varietes/[slug], /collections/…
+│   │   ├── src/pages/app/    # une seule page Astro qui monte l'application React (client:only)
+│   │   ├── src/app/          # l'application React : routeur TanStack, écrans du planificateur, Dexie
+│   │   ├── src/islands/      # composants React interactifs des pages de contenu (filtres, comparateur)
+│   │   ├── src/ui/           # composants Astro + React du design system (rendu web des jetons)
+│   │   ├── src/i18n/         # locales d'interface ; routes de contenu préfixées /fr, /en, …
+│   │   └── public/           # manifeste, icônes, polices
+│   └── mobile/               # Expo (plus tard) : app/ (routes), src/{db,features,ui,services,i18n}
+├── tools/
+│   ├── validate-content/     # Zod + références croisées + images ; utilisé en CI
+│   └── book/                 # plus tard : JSON → PDF KDP
+├── sources/  docs/  ideas/  scripts/
 ├── AGENTS.md  CLAUDE.md  TODO.md  SPEC.md  README.md
 ```
 
-### 3.2 Les quatre règles de dépendance
+### 3.2 Les cinq règles de dépendance
 
-Vérifiées par ESLint (`import/no-restricted-paths`) ; une violation fait échouer le gate.
+Vérifiées par ESLint (`import/no-restricted-paths`) et par les `dependencies` des paquets ; une
+violation fait échouer le gate.
 
-1. **`domain/` n'importe rien de `react`, `react-native`, `expo*`.** Tout ce qui se décide (score,
-   diagnostic, format d'archive, dérivation d'un type de contexte) est là, testable en Jest pur.
-2. **`content/` est de la donnée.** Le code n'y lit rien directement : il passe par
-   `content/index.ts`, qui expose des collections déjà validées et typées par inférence Zod.
-3. **`app/` ne contient que des routes** qui rendent un écran de `features/`. Aucune logique, aucun
-   style.
-4. **`ui/` ne connaît ni la base, ni le contenu, ni les features.** `RatingRow` reçoit un entier et
-   un jeu d'icônes ; il ne sait pas ce qu'est une variété.
+1. **`packages/domain` n'importe rien de `react`, `react-dom`, `react-native`, `expo*`, `astro`,
+   ni du DOM.** Tout ce qui se décide (score, verdict, diagnostic, dérivation, format d'archive) est
+   là, testable en Vitest pur.
+2. **`packages/content` est de la donnée.** Le code n'y lit rien directement : il passe par
+   `content/src/index.ts`, qui expose des collections déjà validées et typées par inférence Zod.
+3. **`packages/tokens` ne connaît aucune plateforme** : des valeurs et des SVG, rendus en CSS par
+   `apps/web` et en `StyleSheet` par `apps/mobile`.
+4. **Les apps implémentent les interfaces de `domain/repo`** (Dexie sur le web, Drizzle sur mobile)
+   et ne contiennent aucune règle métier ; les pages Astro ne contiennent que du rendu.
+5. **`ui/` (dans chaque app) ne connaît ni la base, ni le contenu, ni les écrans.** `RatingRow`
+   reçoit un entier et un jeu d'icônes ; il ne sait pas ce qu'est une variété.
 
 ### 3.3 Flux de données
 
-Contenu (statique, en mémoire) + tables utilisateur (SQLite via Drizzle, `useLiveQuery`) →
-`domain/` calcule → `features/` compose avec `ui/` → `app/` route. Zustand porte uniquement ce qui
-n'est ni contenu ni persistant en base : langue choisie, filtres courants, préférences d'affichage.
+Sur le web : à la construction, Astro lit `packages/content` et génère une page HTML par page de
+guide, par variété, par collection et par parcours (avec `generateStaticParams` équivalent :
+`getStaticPaths`). À l'exécution, l'application `/app` lit le même contenu (bundle JSON, mis en
+cache par le service worker) + les tables utilisateur (Dexie, `useLiveQuery`) → `domain/`
+calcule → les écrans React composent avec `ui/`. Zustand porte uniquement ce qui n'est ni contenu
+ni persistant en base : langue choisie, filtres courants, préférences d'affichage.
+
+Sur mobile : identique, avec Drizzle/SQLite à la place de Dexie et Expo Router à la place d'Astro +
+TanStack Router.
 
 ## 4. Contenu éditorial
 
@@ -386,8 +419,18 @@ Le sélecteur de plantes est hors MVP ; le socle se contente de ne rien lui ferm
 
 ## 5. Données utilisateur
 
-SQLite via expo-sqlite, schéma Drizzle dans `src/db/schema.ts`, migrations générées par
-`drizzle-kit` dans `src/db/migrations/`, appliquées au démarrage par `useMigrations`.
+Le **modèle** est unique et défini ici ; le **stockage** dépend de la cible :
+
+- **Web (premier)** : IndexedDB via **Dexie**, une table Dexie par table ci-dessous, index sur les
+  clés étrangères et les dates ; les colonnes JSON sont stockées telles quelles (validées par Zod à
+  l'écriture) ; versions de schéma Dexie = migrations. Les photos sont des Blob dans une table
+  `photo_blobs` séparée, pour que l'export puisse les omettre. L'utilisateur est prévenu que vider
+  les données du site efface tout : l'export ZIP et, plus tard, la synchro Google Drive appData sont
+  la parade (jamais payants).
+- **Mobile (ensuite)** : SQLite via expo-sqlite, schéma Drizzle, migrations `drizzle-kit`,
+  `useLiveQuery`.
+- Les deux implémentent les mêmes interfaces `packages/domain/repo` ; les tests du domaine
+  tournent contre un dépôt en mémoire.
 
 Le modèle des **setups de culture (lieux), emplacements, plants, phases, événements et photos** est
 défini dans [2026-09-17-growing-setup-model-design.md](2026-09-17-growing-setup-model-design.md) :
@@ -426,7 +469,7 @@ Règles :
 - Les blocs d'un setup sont un document JSON validé par Zod (`schemaVersion`) : ajouter un champ à
   un bloc modifie un schéma, pas une migration SQL. Les `kind` sont des énumérations **ouvertes** :
   valeur connue proposée et comprise par le moteur, ou chaîne libre acceptée et neutre.
-- Identifiants : chaînes UUID générées côté app (`expo-crypto`).
+- Identifiants : chaînes UUID générées côté app (`crypto.randomUUID()` ; `expo-crypto` sur mobile).
 
 **Archive de sauvegarde** (`domain/backup`, feature 9) : un ZIP contenant `manifest.json`
 (`schemaVersion`, `appVersion`, `exportedAt`), `data.json` (dump de toutes les tables — lieux,
@@ -472,7 +515,7 @@ Valeurs de départ, à ajuster visuellement pendant la tranche verticale :
 | `space.{xs,sm,md,lg,xl}` | 4, 8, 16, 24, 32 | |
 | `shadow.card` | ombre douce, faible opacité | cartes |
 
-Typographie (Google Fonts via `expo-font`) :
+Typographie (Google Fonts, fichiers locaux : `@fontsource-variable/*` ou woff2 dans `public/` sur le web, `expo-font` sur mobile) :
 
 | Rôle | Police | Usage |
 | --- | --- | --- |
@@ -522,8 +565,10 @@ l'agent livre, demande une capture, le propriétaire commente, l'agent itère. U
 
 ## 7. Internationalisation
 
-- i18next initialisé dans `src/i18n/index.ts`, langue par défaut celle de l'appareil si supportée,
-  sinon `fr`. Changement de langue dans les réglages, persisté par Zustand.
+- i18next initialisé une fois par app, langue par défaut celle du navigateur / de l'appareil si
+  supportée, sinon `fr`. Changement de langue dans les réglages, persisté par Zustand. Sur le web,
+  les pages de contenu sont **générées par langue** (`/fr/guide/…`, `/en/guide/…`) pour être
+  indexées séparément, avec `hreflang` ; l'application `/app` change de langue à chaud.
 - Chaînes d'interface dans `src/i18n/locales/<lang>.json`, organisées par feature. **Aucune chaîne
   visible en dur dans un composant ou un écran** — c'est la règle la plus facile à casser, une
   chaîne à la fois ; elle s'applique dès la première ligne de code UI.
@@ -538,7 +583,7 @@ Modèle repris d'ideashards (`C:/code/ideashards`) et adapté.
 | --- | --- |
 | `SPEC.md` | **Le produit.** Vision, les douze features avec leur état (*socle* / *spécifiée* / *awaiting specification*), modèle de contenu, design system. Une feature non spécifiée ne se construit pas par inférence. |
 | `AGENTS.md` | **La méthode.** Autorité des documents, règles de dépendance, i18n obligatoire, contenu = données validées, quality gate, git, ADR. Indépendant de l'outil. |
-| `CLAUDE.md` | **Spécificités Claude Code.** PowerShell, Expo Go et vérification visuelle par le propriétaire, skills superpowers (brainstorming → spec → plan par feature), sous-agents. |
+| `CLAUDE.md` | **Spécificités Claude Code.** PowerShell, `pnpm`, aperçu web local et vérification visuelle par le propriétaire (Playwright pour les captures), Expo Go pour le mobile, skills superpowers (brainstorming → spec → plan par feature), sous-agents. |
 | `TODO.md` | **Le plan.** Une case par tâche ; section « Socle », puis une section par feature, mince tant qu'elle n'est pas attaquée. Cocher quand le gate passe. |
 | `docs/decisions/` | **Les raisons.** Un ADR court par décision. |
 | `TODO-IMAGES.md` | **Les images à produire**, pour Codex : une entrée par image avec chemin, taille, style, prompt, statut. |
@@ -554,17 +599,22 @@ ADR initiaux :
 4. Sauvegarde par export/import + backup système ; Drive direct différé — zéro OAuth, zéro
    development build pour la première version.
 5. Recommandations et diagnostic locaux par règles explicites — testable, hors ligne, explicable.
+6. **Web d'abord, en monorepo** (2026-09-18) — la PWA est le canal d'acquisition (catalogue indexé,
+   URL partageables, zéro store, coût ≈ 0) ; Astro + îlots React plutôt qu'Expo web (pas de PWA de
+   première classe, runtime RNW sur chaque page) ; contenu, moteur et jetons partagés avec l'app
+   mobile qui suit.
 
 ### 8.1 Quality gate
 
 Depuis la racine, chaque code de sortie lu séparément :
 
 ```powershell
-npm run lint              # eslint : config expo + règles de couches
-npm run typecheck         # tsc --noEmit, strict
-npm run test              # jest-expo + React Native Testing Library
-npm run validate:content  # Zod + références croisées + images
-npx expo-doctor
+pnpm lint                 # eslint sur tous les paquets : règles de couches
+pnpm typecheck            # tsc --noEmit, strict, par paquet
+pnpm test                 # vitest (packages/*, apps/web) ; jest-expo pour apps/mobile quand elle existe
+pnpm validate:content     # tools/validate-content : Zod + références croisées + images + licences
+pnpm --filter web build   # astro build : la sortie statique doit se construire sans avertissement
+pnpm --filter web e2e     # playwright : parcours de la tranche verticale
 ```
 
 La même séquence tourne en GitHub Actions (`.github/workflows/ci.yml`) à chaque push.
@@ -577,59 +627,63 @@ de branches sauf demande. Messages de commit lisibles six mois plus tard : quoi 
 
 ## 9. Tranche verticale du socle
 
-Une fiche, un formulaire, toutes les couches traversées une fois.
+Une fiche, un formulaire, toutes les couches traversées une fois — sur le web.
 
-1. **Scaffold** : `create-expo-app` (template blank TypeScript), Expo Router, nettoyage du template,
-   TypeScript strict, ESLint + Prettier, Jest, `.gitignore`, structure de dossiers de la section 3.
-2. **Design system** : `ui/theme` (tokens, polices), `Screen`, `Text`, `Card`, `Button`,
-   `TextField`, `Select`, `BrushBanner`, `InfoRow`, `RatingRow`, `PageHeader`, `Annotation`,
-   `TintedPanel`, `ModeCard`, `FactCard`, icônes de la fiche.
-3. **Contenu** : schémas Zod (`common`, `enums`, `crop`, `variety`, `page`, `path`, `collection`,
-   `glossary`, `doctor`), `content/index.ts`, `crops/chili.json`, `carolina-reaper.json` avec ses
-   images, le parcours « Commencer » avec ses pages en `planned`, un terme de glossaire,
-   `scripts/validate-content.ts`.
-4. **Fiche** : route `catalog/[slug]`, écran `features/catalog/VarietyScreen` qui rend la fiche
-   Carolina Reaper depuis le JSON validé, en `fr`, avec bascule `en` pour prouver le mécanisme.
-   C'est la preuve du design ; validée par capture d'écran. Plus la navigation du guide :
-   `guides/index` (parcours) et `guides/[path]` (pages, grisées si `planned`), dérivées de
-   `content/paths/`.
-5. **Base** : Drizzle + expo-sqlite, table `setups`, migration, repository ; schéma Zod du document
-   `Setup` (`domain/setup/schema.ts`) ; `SetupForm` minimal (nom, `location.kind`,
-   `environment.kind`, une source de lumière, `container.kind` + volume) en React Hook Form + Zod ;
-   liste réactive (`useLiveQuery`) sous `settings/setups` ; un modèle de setup dans
-   `content/setups/` pour prouver le mécanisme.
+1. **Scaffold** : monorepo pnpm (`packages/content`, `packages/domain`, `packages/tokens`,
+   `apps/web`, `tools/validate-content`), TypeScript strict, ESLint + Prettier, Vitest, Astro
+   (sortie statique) avec intégration React et `@vite-pwa/astro`, `.gitignore`, CI.
+2. **Jetons et design system** : `packages/tokens` (couleurs, typo, espacements, pictos SVG) →
+   variables CSS ; dans `apps/web/src/ui` : `Page`, `Text`, `Card`, `Button`, `TextField`,
+   `Select`, `BrushBanner`, `InfoRow`, `RatingRow`, `PageHeader`, `Annotation`, `TintedPanel`,
+   `ModeCard`, `FactCard`, icônes de la fiche — composants Astro pour le statique, React pour
+   l'interactif, mêmes jetons.
+3. **Contenu** : schémas Zod (`common`, `enums`, `crop`, `variety`, `page`, `path`,
+   `collection`, `glossary`, `doctor`), `content/src/index.ts`, `crops/chili.json`,
+   `carolina-reaper.json` avec ses images (manifeste + licence), le parcours « Commencer » avec ses
+   pages en `planned`, un terme de glossaire, `tools/validate-content`.
+4. **Fiche et guide, statiques** : `/fr/varietes/carolina-reaper` rendue par Astro depuis le JSON
+   validé, avec sa version `/en/…` pour prouver la localisation ; `/fr/guide` (parcours) et
+   `/fr/guide/[parcours]` (pages, grisées si `planned`) dérivées de `content/paths/`. C'est la
+   preuve du design ; validée par capture (Playwright) et par Lighthouse (performance, SEO, PWA).
+5. **Application et base** : `/app` monte l'application React (TanStack Router, `client:only`) ;
+   Dexie avec la table `setups` (version 1) derrière `SetupRepo` ; schéma Zod du document `Setup`
+   (`domain/setup/schema.ts`) ; `SetupForm` minimal (nom, `location.kind`, `environment.kind`, une
+   source de lumière, `container.kind` + volume) en React Hook Form + Zod ; liste réactive
+   (`useLiveQuery`) ; un modèle de setup dans `content/setups/`.
 6. **Domaine** : les deux premières fonctions pures du moteur (section 11), testées :
-   `usablePlantHeightCm(setup)` — hauteur totale − pot − lampe − distance lampe/plante (vision
-   §11), `null` si une donnée manque ; et `checkHeight(variety, setup, pruning)` — le premier
-   critère d'adaptation, qui rend `{ status: "ok" | "warn" | "no", reason }` (« bonne hauteur »,
-   « taille légère conseillée », « trop haute pour cet espace »). Plus le schéma qui refuse
-   `volumeL` en pleine terre.
-7. **État** : store Zustand de langue, persisté ; réglage dans `settings`.
-8. **Tests** : validation du contenu (et un fichier volontairement invalide rejeté),
-   `usablePlantHeightCm` et `checkHeight` (dont le cas « donnée manquante » et le cas « refuse »),
-   schéma `Setup` (un document invalide rejeté), rendu de `RatingRow`, soumission de `SetupForm`.
-9. **Méthode** : `AGENTS.md`, `CLAUDE.md`, `TODO.md`, `SPEC.md`, `README.md`, cinq ADR, CI, dépôt
-   GitHub, premier push.
+   `usablePlantHeightCm(setup)` et `checkHeight(variety, setup, pruning)` ; plus le schéma qui
+   refuse `volumeL` en pleine terre.
+7. **PWA** : manifeste, icônes, service worker qui pré-cache l'app et le contenu de la tranche ;
+   l'app s'installe et `/app` s'ouvre hors ligne avec ses setups.
+8. **État** : store Zustand de langue, persisté ; réglage dans `/app/reglages`.
+9. **Tests** : validation du contenu (et un fixture invalide rejeté), `usablePlantHeightCm` et
+   `checkHeight` (dont « donnée manquante » et « refuse »), schéma `Setup` (document invalide
+   rejeté), `SetupRepo` sur Dexie en mémoire (`fake-indexeddb`), rendu de `RatingRow`, soumission de
+   `SetupForm`, un parcours Playwright (ouvrir la fiche, créer un setup, recharger hors ligne).
+10. **Méthode et déploiement** : `AGENTS.md`, `CLAUDE.md`, `TODO.md`, `SPEC.md`, `README.md`, six
+    ADR, CI, déploiement Cloudflare Pages de la branche `main` (URL de prévisualisation par push).
 
 Hors socle, listés dans `TODO.md` comme features à spécifier chacune par brainstorming → spec →
 plan, dans l'ordre de priorité de la section 1 : catalogue (recherche, filtres, classements,
-comparaison), Mes graines, setups complets (presets, sliders, calendrier), emplacements et
-candidats, moteur quoi / où / quand, plants et suivi photo, sauvegarde ; puis plant doctor, guides,
-partage, accès payant, Drive direct, thème sombre, langues `de`/`es`/`it`, build iOS.
+comparaison — en îlots sur les pages statiques), Mes graines, setups complets (presets, sliders,
+calendrier), emplacements et candidats, moteur quoi / où / quand, plants et suivi photo, sauvegarde
+(ZIP puis Drive appData) ; puis plant doctor, guides, partage, accès payant (Stripe), thème sombre,
+langues `de`/`es`/`it` ; puis `apps/mobile`.
 
 ## 10. Tests et gestion d'erreur
 
-- **`domain/`** : Jest pur, sans mock React Native. Toute fonction de décision a un test, et un
-  test qui la voit refuser quelque chose.
+- **`domain/`** : Vitest pur, sans DOM ni React. Toute fonction de décision a un test, et un test
+  qui la voit refuser quelque chose.
 - **Contenu** : la validation fait partie de la suite de tests ; un fixture invalide dans
   `content/__fixtures__/` prouve que le validateur refuse.
-- **`ui/`** : React Native Testing Library pour le rendu et les props ; l'apparence est vérifiée
-  par capture.
-- **`db/`** : tests de repository sur une base en mémoire (`expo-sqlite` en Jest via mock, ou
-  `better-sqlite3` derrière Drizzle pour les tests — à trancher dans le plan, au premier test).
+- **`ui/`** : Testing Library (React) pour le rendu et les props ; l'apparence est vérifiée par
+  capture Playwright. Sur mobile, React Native Testing Library.
+- **Dépôts** : `fake-indexeddb` derrière Dexie sur le web ; `better-sqlite3` derrière Drizzle sur
+  mobile.
 - **Erreurs** : une fiche invalide au démarrage en développement affiche l'erreur nommée (fichier,
-  champ) ; en production le contenu est validé en CI donc réputé valide. Une migration qui échoue
-  bloque l'app sur un écran d'erreur explicite plutôt que de continuer sur un schéma inconnu.
+  champ) ; en production le contenu est validé en CI donc réputé valide. Une migration Dexie ou SQLite qui échoue
+  bloque l'app sur un écran d'erreur explicite (avec le bouton « exporter mes données ») plutôt que
+  de continuer sur un schéma inconnu.
 
 ## 11. Moteur de recommandation : le contrat
 
@@ -673,9 +727,10 @@ Freemium à déblocage simple, pas d'abonnement obligatoire (vision §21). Ce qu
 - Le gratuit est réellement utile et **toujours** : créer ses setups, découvrir le catalogue,
   essayer les recommandations, suivre ses cultures, prendre ses photos, **sauvegarder et
   restaurer**. Aucune de ces fonctions ne vérifie un déblocage.
-- Le mécanisme d'achat (StoreKit / Google Play Billing via une librairie, ce qui exigera un
-  development build) est la feature 13 ; le socle ne livre que le champ `access` et la table
-  `entitlements`, vides de sens tant que tout est gratuit.
+- Le mécanisme d'achat est la feature 13 : sur le web, Stripe avec un petit backend qui devient
+  l'autorité sur les droits (ils ne peuvent pas vivre seulement dans IndexedDB) ; sur mobile,
+  StoreKit / Google Play Billing (development build). Le socle ne livre que le champ `access` et la
+  table `entitlements`, vides de sens tant que tout est gratuit.
 
 ## 13. Ce que cette spec ne décide pas
 
@@ -685,7 +740,12 @@ Freemium à déblocage simple, pas d'abonnement obligatoire (vision §21). Ce qu
 - L'interface de composition d'un setup (presets, cartes, sliders non linéaires, niveaux de PPFD
   approximatifs) : brainstorming de la feature 4. Décidé : pas de formulaire long.
 - Le détail des écrans autres que la fiche variété et le formulaire minimal de setup.
-- Le thème sombre, les langues au-delà de `fr`/`en`, iOS.
+- Le thème sombre, les langues au-delà de `fr`/`en`, iOS, la date de démarrage de `apps/mobile`
+  (après les premiers retours de la PWA).
+- Le nom public et le domaine (Capi est un nom de travail ; « PepperLab » est celui des notes
+  ChatGPT).
+- La synchronisation multi-appareils (Google Drive appData, last-write-wins) : feature de
+  sauvegarde, après l'export ZIP.
 - **Le sélecteur de plantes** (tomates, aromatiques, médicinales…) : hors MVP. Décidé : `crop`
   partout dès le socle, `chili` seule culture livrée, rien de codé en dur (section 4.6).
 - **La progression** : comment l'app adapte ce qu'elle montre au lecteur (réglage de niveau,

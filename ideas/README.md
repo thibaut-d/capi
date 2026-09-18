@@ -45,3 +45,14 @@ Points à trancher pour choisir :
 Historique : le plan en 32 rubriques du propriétaire (`catalogue_organisation_ideas.md`, supprimé le
 2026-09-18) a été intégré dans [docs/content/knowledge-base-organisation.md](../docs/content/knowledge-base-organisation.md)
 puis dans le plan du guide.
+
+## Décision du 2026-09-18
+
+**PWA d'abord, monorepo, Astro + îlots React** (validé par le propriétaire après vérification de
+l'état 2026 : Expo web est devenu viable mais sans PWA de première classe et avec un runtime
+react-native-web sur chaque page ; le guide Expo 2026 renvoie lui-même vers un site dédié quand le
+web est le produit principal). L'application mobile React Native + Expo suit, dans le même
+monorepo, en réutilisant `packages/content`, `packages/domain` et `packages/tokens`. Roblox et le
+livre restent des extensions. Spec révisée : [docs/superpowers/specs/2026-09-16-capi-foundation-design.md](../docs/superpowers/specs/2026-09-16-capi-foundation-design.md)
+(révision 2, sections 2, 3, 5, 7, 8, 9, 10, 12). Repli si un seul routeur devenait nécessaire :
+TanStack Start.
