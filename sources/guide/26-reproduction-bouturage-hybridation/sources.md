@@ -96,3 +96,21 @@ Sources remontées par le propriétaire depuis ses recherches ChatGPT ; chaque U
   · Ce qu'on y prend : premier croisement systématique de toutes les espèces disponibles du genre ; l'incompatibilité unilatérale est confirmée dans le complexe *C. pubescens* (pubescens, eximium, cardenasii) : le pistil des espèces auto-incompatibles (ou proches) bloque le pollen des espèces autocompatibles, pas l'inverse. Base sérieuse pour renseigner « autofertile / auto-incompatible / se croise avec » dans les fiches, et pour expliquer pourquoi rocoto × annuum ne marche pas dans un sens.
 - [Going to Seed](https://goingtoseed.org/) — sélection participative et « landraces », anglais ★ · Droits : **inspiration seule** · Ce qu'on y prend : philosophie de la sélection amateur par mélange de populations, à recouper.
 - Reddit r/pepperbreeding — observations empiriques de sélectionneurs amateurs ; jamais une preuve, à recouper.
+
+## Créateurs (campagne 2026-09-19)
+
+Catalogue complet dans [docs/content/creators-catalogue.md](../../../docs/content/creators-catalogue.md) (§ 1 et § 7). Tout est **inspiration seule**.
+
+- [Khang Starr — chaîne YouTube](https://www.youtube.com/@KhangStarr) — passionné-sélectionneur, États-Unis, anglais, vidéos (1 103, 246 K abonnés le 2026-09-19) ; [profil SpiceQuest](https://spicequestlabs.com/pages/khang-starr) (★, texte de boutique)
+  · Pages : « Bouturer un piment », « Croiser deux piments », « Stabiliser un croisement »
+  · Ce qu'on y prend : le bouturage filmé pas à pas ; l'exemple d'un amateur qui a créé et diffusé des variétés (KS Lemon Starrburst, KS Peach Starrkist) en partageant ses graines.
+- [Jimmy Pickles Pepper Channel](https://www.youtube.com/@JPpepperseeds) — passionné, États-Unis, anglais, vidéos (1 444, 2,9 K abonnés) ; croisements depuis ≈ 20 ans, série Hulu « Superhot »
+  · Pages : « Croiser deux piments », « Stabiliser un croisement »
+  · Ce qu'on y prend : le vocabulaire et le temps long (générations F1 → F8) du croisement amateur ; volume énorme, peu de méthode : recouper.
+- [The Pepper Guy](https://www.youtube.com/@thepepperguy6608) — passionné, États-Unis, anglais, vidéos (63, arrêtée 2023)
+  · Pages : « Croiser deux espèces », « Stabiliser un croisement »
+  · Ce qu'on y prend : les concepts de croisement inter-espèces expliqués pour amateurs.
+- [SpiceQuest Labs — profils de sélectionneurs](https://spicequestlabs.com/pages/jim-duffy) — boutique, anglais, fiches (Jim Duffy, Jukka Kilpinen, Neil Smith, Justin White, Christopher Phillips, Jon Harper, John Ford, Markus Ruker, Ross Barber, Brian Seal)
+  · Droits : **inspiration seule** (textes commerciaux, à recouper avant toute citation)
+  · Pages : « Qui crée les variétés modernes ? », « Stabiliser un croisement »
+  · Ce qu'on y prend : la carte des sélectionneurs amateurs (lignée Bubblegum BBG, calice saignant, série RB, série KS) et leurs traits recherchés.

@@ -103,3 +103,14 @@ Publications remontées par le propriétaire ; DOI résolus via CrossRef, notice
 - [Tuckeldoe, Maluleke & Adriaanse 2023 — The effect of coconut coir substrate on the yield and nutritional quality of sweet peppers (*Capsicum annuum*) varieties](https://www.nature.com/articles/s41598-023-29914-0) — *Scientific Reports* 13 : 2742, anglais, étude ★★★ · [DOI 10.1038/s41598-023-29914-0](https://doi.org/10.1038/s41598-023-29914-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9931708/) · Niveau A (preuve primaire)
   · Droits : **réutilisable** (Scientific Reports, CC BY 4.0)
   · Ce qu'on y prend (notice PubMed) : deux saisons (2021-2022), deux cultivars (Sondela, Ilanga), coco fertiguée vs sol limoneux en serre ; la combinaison coco × Ilanga donne le plus de fruits ; vitamines, phénols, flavonoïdes, Cu, Fe, Zn plus élevés en coco. Pour « Coco ou terre ? » — en rappelant que c'est une serre sud-africaine fertiguée.
+
+## Créateurs (campagne 2026-09-19)
+
+- [Pepper Info — Peter Stanley](https://www.pepperinfo.com/) + [chaîne YouTube](https://www.youtube.com/channel/UC1Q982V20QQWVpl7joczn6A) — passionné, États-Unis, anglais, blog (≈ 400 billets) et vidéos (665, 17,7 K abonnés le 2026-09-19)
+  · Droits : **inspiration seule** (© Pepper Info, WordPress, liens affiliés)
+  · Pages : « Cultiver en hydroponie », « Kratky », « DWC », « Mini-hydroponie de comptoir », « Hydroponie dans une bouteille recyclée », pages de tests de lampes
+  · Ce qu'on y prend : dix saisons (2014-2021) de piments en Kratky, DWC et AeroGarden avec réussites et échecs, plans DIY de systèmes simples, 28 tests de lampes de culture ; la référence « amateur méthodique » du domaine. Plus de mise à jour depuis ≈ 2023.
+- [Khang Starr — chaîne YouTube](https://www.youtube.com/@KhangStarr) — passionné, États-Unis, anglais, vidéos (1 103, 246 K abonnés le 2026-09-19)
+  · Droits : **inspiration seule** (© Khang Starr)
+  · Pages : « Hydroponie dans une bouteille recyclée », « Kratky », « Bouturer un piment dans l'eau »
+  · Ce qu'on y prend : l'hydro « avec des objets du quotidien » pour débutants ; à recouper, peu de mesures.

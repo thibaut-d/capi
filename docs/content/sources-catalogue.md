@@ -55,6 +55,21 @@ BudTrainer (LST).
 | [Chili Pepper Madness](https://www.chilipeppermadness.com/growing-chili-peppers/growing-chili-peppers-guide/) | ★ | surtout **cuisine** (sauces, fermentation, poudres, recettes par piment) + guide de culture court | le domaine Cuisine et Conservation | recettes sous droit d'auteur : s'en inspirer, ne pas copier |
 | [Homestead and Chill](https://homesteadandchill.com/how-to-grow-peppers-chilis/), [GrowVeg (hivernage)](https://www.growveg.com/guides/improve-your-harvest-by-overwintering-peppers/), [Grow Hot Peppers (hivernage)](https://growhotpeppers.com/overwintering-peppers/), [Gardening Know How](https://www.gardeningknowhow.com/edible/vegetables/pepper/overwintering-peppers.htm) | ★ | guides « seed to harvest » et hivernage grand public | recouper les pages de niveau 1 | généralistes |
 
+### 2 bis. Créateurs, vloggers et passionnés prolifiques (revue du 2026-09-19)
+
+Catalogue dédié dans [creators-catalogue.md](creators-catalogue.md) : ≈ 45 chaînes, blogs et
+forums ouverts et mesurés (abonnés, vidéos, ancienneté, climat, fiabilité). En résumé : les
+piliers anglophones dédiés au piment sont **Pepper Geek** (301 K abonnés), **Khang Starr** (246 K,
+1 103 vidéos, bouturage et hydro maison), **ChilliChump** (217 K), **Peter Stanley / Pepper Info**
+(hydroponie et 28 tests de lampes), **7 Pot Club**, **The Hippy Seed Company** (533 revues de
+variétés) ; la plus grosse chaîne « piment » au monde est **Clifton Chilli Club** (789 K) mais elle
+fait de la dégustation, pas de la culture. La communauté germanophone est la plus dense d'Europe
+(**Hot-Pain.de** : 1,16 M messages ; **Chilihead77** : 1 600+ billets depuis 2009 ; Zankls Chili
+Bude, Chiliwelten, Pepperworld) ; les Finlandais (**Chilifoorumi.fi**, 311 K messages ; Fatalii) et
+les Brésiliens (**Chilli Brothers Pimentas**, 93 K) complètent. **Aucune grosse chaîne francophone
+dédiée au piment n'existe** — seul un blog de collectionneur (Le blog à Dupdup, 96 variétés en
+Haute-Saône) et Passion Piment (La Réunion) sortent du lot.
+
 ## 3. Institutions et recherche
 
 | Source | Fiabilité | Couvre bien | Ce qu'on en prend | Prudence |

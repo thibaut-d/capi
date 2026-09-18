@@ -42,7 +42,6 @@ final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `d
   dans `01-bases/chez-les-passionnes…/sources.md`, `14-hydroponie`, `26-reproduction…`, `30-histoire`.
   Inaccessibles : fil YouTubers de thehotpepper, reddit, Chilli Seed Bank, thechileman.org, kcdgarden.
 
-
 Voir aussi `ideas/` (boîte d'entrée du propriétaire) et
 [docs/content/sources-catalogue.md](../docs/content/sources-catalogue.md) (catalogue des sites de référence).
 

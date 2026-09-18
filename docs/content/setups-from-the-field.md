@@ -11,6 +11,10 @@ détails marqués *à vérifier* viennent de mémoire ou de sources indirectes e
 confirmés sur la chaîne avant d'être écrits dans une page. Un setup de cannabis est retenu
 seulement pour sa *méthode* (sol vivant, coco, lumière), jamais pour ses chiffres.
 
+**Qui sont-ils ?** Les volumes (abonnés, vidéos, ancienneté), langues et climats de chaque créateur
+sont dans le [catalogue des créateurs](creators-catalogue.md) (revue du 2026-09-19) ; ce document-ci
+ne garde que le setup observé.
+
 ## 1. Piment — anglophones
 
 | Qui | Où / climat | Setup observé | Ce qu'on en apprend | Archétype |
@@ -52,7 +56,7 @@ seulement pour sa *méthode* (sol vivant, coco, lumière), jamais pour ses chiff
 | **Le chemin pour y arriver** | tente dans un dressing « parce qu'il faut une tente » → petits pots textiles (sèchent par les bords, volume perdu, arrosage énorme) → table à marée copiée de la coco mais avec de la terre et des pots en terre (beaucoup d'arrosage, peu de résultats) → pots plus grands (mieux, mais engrais chers et dosage Biobizz chronophage) → bac sol vivant | les erreurs classiques et pourquoi elles arrivent : copier sans les raisons | pages « Les erreurs classiques de setup », « Copier une technique d'un autre substrat », « Pots textiles : quand oui, quand non », « Table à marée : pour la coco, pas pour la terre » |
 | **Mini-hydro de comptoir (Lilo, Prêt à Pousser)** | appareil de cuisine avec capsules, dont un « mini paprika » ; LED intégrée, réservoir, éponge | ça marche : fleurs et fruits en cuisine sans rien régler ; mais les petits piments compacts qu'exige le format ne sont pas toujours les meilleurs à manger — tout dépend de ce qu'on cherche (le plaisir d'un enfant, une déco vivante, ou du goût) | *Mini-hydro de comptoir* · pages « Mini-hydroponie de comptoir », « Hydroponie dans une bouteille recyclée » |
 | **Le coin négligé du jardin** | un coin de jardin, arrosage rare et irrégulier, aucun suivi | certaines variétés s'en sortent très bien là où d'autres meurent : Black Pearl (annuum d'ornement, coriace) a un avantage net ; c'est un setup à part entière, pas un échec — l'objectif est *autonomie*, et le moteur doit privilégier la robustesse sur le rendement | *Coin négligé* · page « Le coin négligé : cultiver sans s'en occuper » · collection « Piments qui pardonnent la négligence » |
-| **Étagère du salon (fils)** | 150 × 40 × 45 cm, LED, 4 piments taillés à 30 cm, pots plastique plats en Coco Kaya, surélevés au-dessus de soucoupes, alimentation par mèches depuis un réservoir plat (sur le modèle des pots à réservoir, en plus plat) | le sol vivant ne rentre pas → coco + mèches ; points de vigilance : sels sans runoff, contact de la mèche, réservoir plat ; variétés compactes | *Étagère LED, coco et mèches* · récit « Quatre piments sur l'étagère du salon » |
+| **Étagère du salon (fils)** | 150 × 40 × 45 cm, LED, 4 piments taillés à 30 cm, pots plastique plats en Coco Kaya, surélevés au-dessus de soucoupes, alimentation par mèches depuis un réservoir plat (sur le modèle des pots à réservoir, en plus plat) | le sol vivant ne rentre pas → coco + mèches ; points de vigilance : sels sans runoff, contact de la mèche, réservoir plat ; variétés compactes | *Étagère LED, coco et mèches* · récit « Quatre piments sur l'étagère du salon » · **observation à journaliser** pour l'axe « tenir bas et produire » (`obs-field-shelf-2026`, [compact-pruning-notes.md](compact-pruning-notes.md) § 10 : date et hauteur de chaque pincement, jours avant repousse, fleurs, nouaisons, fruits mûrs, PPFD au niveau de la canopée) |
 
 ## 5. Ce qu'il manque encore
 

@@ -101,3 +101,18 @@
 - Perry et al. (Science 2007) trouvé cette fois (PMID 17303753) mais réservé aux abonnés Science, sans version PMC ; la page PubMed elle-même est bloquée par un mur cookies pour WebFetch — résumé obtenu via l'outil PubMed, cité en « inspiration seule ».
 - Aji Charapita, Aji Fantasy Stripey et Quickfire n'ont toujours pas de page Wikipédia dédiée, mais sont maintenant documentés via Pepper Joe's, Fatalii Seeds et All-America Selections (voir Guides et articles ci-dessus).
 - Recherche Gallica (BnF) et Biodiversity Heritage Library tentée pour des planches anciennes de piment complémentaires : Gallica n'a pas renvoyé de planche de *Capsicum* précise avec le temps de recherche disponible ; la fiche BHL « A revision of the genus Capsicum » (biodiversitylibrary.org/item/65502) a renvoyé une erreur 403 à l'ouverture par WebFetch. La planche Köhler's (Commons, domaine public) ci-dessus couvre le besoin d'illustration ancienne pour cette campagne ; à retenter pour Gallica/BHL spécifiquement dans une prochaine session.
+
+## Créateurs (campagne 2026-09-19)
+
+- [Refining Fire Chiles — chaîne YouTube](https://www.youtube.com/@RefiningFireChiles) — Jim Duffy, Californie du Sud, anglais, vidéos (395, 7,6 K abonnés le 2026-09-19 ; inactive depuis ≈ 2015) ; [profil SpiceQuest](https://spicequestlabs.com/pages/jim-duffy)
+  · Droits : **inspiration seule**
+  · Pages : « L'ère des superhots », fiches variétés (origine)
+  · Ce qu'on y prend : une vidéo par variété avec son origine ; le rôle des semenciers-passionnés dans la vague superhot des années 2010.
+- [Clifton Chilli Club — chaîne YouTube](https://www.youtube.com/@CliftonChilliClub) — Bristol, anglais, vidéos (838, 789 K abonnés le 2026-09-19, depuis 2010)
+  · Droits : **inspiration seule**
+  · Pages : « L'ère des superhots », « Festivals et communautés du piment »
+  · Ce qu'on y prend : la culture des festivals et des défis de dégustation au Royaume-Uni ; rien pour la méthode de culture.
+- [Semillas 2.0 / Semillas La Palma — chaîne YouTube](https://www.youtube.com/@SemillasLaPalma) — Peter puis Moritz Merle, Canaries → Chypre, anglais/allemand, vidéos (48 ; « 20 years of hot pepper seeds production »)
+  · Droits : **inspiration seule**
+  · Pages : « Les semenciers de référence », « Festivals et communautés du piment »
+  · Ce qu'on y prend : l'histoire d'un des plus gros stocks de graines de piment d'Europe.
