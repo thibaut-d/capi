@@ -1,4 +1,4 @@
-# Produire des fruits derrière une baie vitrée ⌂
+# Produire des fruits derrière une baie vitrée
 
 Domaine 16 — Environnements · niveau 2 (confirmé) · portée piment
 

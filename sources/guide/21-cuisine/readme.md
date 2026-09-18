@@ -1,6 +1,6 @@
 # 21. Cuisine
 
-19 pages du plan (docs/content/guide-plan.md §2.21). Un dossier par page ; chaque readme dit ce que la page doit contenir et liste les fiches brouillon présentes.
+26 pages du plan (docs/content/guide-plan.md §2.21). Un dossier par page ; chaque readme dit ce que la page doit contenir et liste les fiches brouillon présentes.
 
 | Page | Niveau | Portée | Fiches |
 | --- | --- | --- | --- |
@@ -23,6 +23,13 @@
 | [Concentré de superhots : la sauce à doser à la goutte](concentre-de-superhots-la-sauce-a-doser-a-la-goutte/readme.md) | 2 | 🌶 |  |
 | [Accords culinaires](accords-culinaires/readme.md) | 2 | 🌶 |  |
 | [Recettes par niveau de piquant](recettes-par-niveau-de-piquant/readme.md) | 1 | 🌶 |  |
+| [Les piments doux : du goût sans la brûlure (≤ 5 000 SHU, pas les poivrons)](les-piments-doux-du-gout-sans-la-brulure-5-000-shu-pas-les-poivrons/readme.md) | 1 | 🌶 |  |
+| [Piment doux ou poivron : quelle différence ?](piment-doux-ou-poivron-quelle-difference/readme.md) | 1 | 🌶 |  |
+| [Piments à frire : Padrón, Shishito, Friggitello, Fushimi](piments-a-frire-padron-shishito-friggitello-fushimi/readme.md) | 1 | 🌶 |  |
+| [Piments doux à rôtir et à farcir : Corno di Toro, Marconi, Jimmy Nardello, Piquillo, Poblano](piments-doux-a-rotir-et-a-farcir-corno-di-toro-marconi-jimmy-nardello-piquillo-poblano/readme.md) | 1 | 🌶 |  |
+| [Chinense et baccatum sans piquant : Habanada, Trinidad Perfume, Aji Dulce, Biquinho, Aji Delight](chinense-et-baccatum-sans-piquant-habanada-trinidad-perfume-aji-dulce-biquinho-aji-delight/readme.md) | 1 | 🌶 |  |
+| [Piments doux à sécher et à moudre : paprika, Ñora, Ancho, Senise, Espelette](piments-doux-a-secher-et-a-moudre-paprika-nora-ancho-senise-espelette/readme.md) | 2 | 🌶 |  |
+| [Cultiver un piment doux : ce qui change](cultiver-un-piment-doux-ce-qui-change/readme.md) | 2 | 🌶 |  |
 
 ## Dossiers hors plan
 

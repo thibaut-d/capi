@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | [Cultiver derrière une baie vitrée](cultiver-derriere-une-baie-vitree/readme.md) | 1 | 🌶 |  |
 | [Démarrer des plants derrière une baie vitrée](demarrer-des-plants-derriere-une-baie-vitree/readme.md) | 1 | ★ |  |
-| [Produire des fruits derrière une baie vitrée ⌂](produire-des-fruits-derriere-une-baie-vitree/readme.md) | 2 | 🌶 |  |
+| [Produire des fruits derrière une baie vitrée](produire-des-fruits-derriere-une-baie-vitree/readme.md) | 2 | 🌶 |  |
 | [Cultiver sous LED](cultiver-sous-led/readme.md) | 1 | ★ |  |
 | [Cultiver sur une étagère](cultiver-sur-une-etagere/readme.md) | 1 | ★ |  |
 | [Cultiver en tente](cultiver-en-tente/readme.md) | 1 | ★ |  |

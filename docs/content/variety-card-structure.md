@@ -123,6 +123,8 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
     "potRecommendedL":  { "range": [10, 15] },
     "pruningTolerance": { "level": "high", "note": { "fr": "Accepte bien la taille" } },  // low | medium | high
     "droughtTolerance": { "level": "low" },                                               // low | medium | high — « peu d'arrosage »
+    "waterloggingTolerance": { "level": "low", "why": { "fr": "…" } },                    // low | medium | high — sol lourd, argileux, pot qui reste trempé ; optionnel, absent si rien ne le prouve
+    "lowFertilityTolerance": { "level": "medium", "why": { "fr": "…" } },                 // low | medium | high — sol pauvre, jamais d'engrais, petit volume ; optionnel, absent si rien ne le prouve
     "lateSeason":       { "level": "medium" },                                            // low | medium | high — continue de mûrir en automne frais (rocotos : high)
     "diseaseResistance": { "tags": ["tmv"], "note": { "fr": "Résistant au TMV" } },       // optionnel ; tags : tmv, tswv, phytophthora, bacterialSpot, nematodes
     "perennial":        { "value": true }                                                  // peut vivre plusieurs années
@@ -171,6 +173,7 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   "chili": {
     "species": "chinense",                          // annuum | chinense | baccatum | frutescens | pubescens | flexuosum | eximium | cardenasii | chacoense | praetermissum | other
     "scovilleShu": { "range": [1400000, 2200000] },
+    "bellPepper": false,                              // vrai pour un poivron (gros fruit à parois épaisses, sans capsaïcine) ; exclut de la collection « piments doux à intérêt gustatif » ✿
     "burn": { "onset": "slow", "duration": "long" },
     "reproduction": {
       "selfFertile":      { "value": true,  "note": { "fr": "Se pollinise seul" } },
@@ -251,6 +254,11 @@ renommage.
 (flexuosum, certains pubescens), le second si elle produit avec des nuits fraîches. Les traits
 `droughtTolerance`, `lateSeason`, `frostTolerance` et `diseaseResistance` alimentent les collections
 « peu d'arrosage », « automne tardif » et « résistants » du [plan du guide](guide-plan.md).
+`waterloggingTolerance` et `lowFertilityTolerance` complètent la grille des **axes de résistance**
+de la page « Les piments increvables : qui résiste à quoi ? » : une variété est tolérante *à quelque
+chose*, jamais « résistante » en général — il n'existe pas de score global de robustesse, et un
+niveau n'est renseigné que si une observation ou une publication le soutient (une jauge « sécheresse
+5/5 » sans source ne se transcrit pas).
 
 Les extensions de la vision (§24) tiennent dans ce format : tomates = axes `taste`, `acidity`,
 `sweetness`, `productivity`, `earliness`, `smallSpace`, `staking` ; basilics = `aromaIntensity`,

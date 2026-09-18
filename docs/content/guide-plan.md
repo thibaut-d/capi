@@ -1,6 +1,6 @@
 # Plan officiel du guide de la culture des piments
 
-Version 1.7 — 2026-09-19 (v1.7 ajoute l'axe « tenir bas et produire », marqué ✂ : bloc `evidence.compactPruning`, collection « étagère basse » triée par levier, page « Taille pour limiter la hauteur » réécrite d'après [compact-pruning-notes.md](compact-pruning-notes.md) ; v1.6 le même jour ajoute le domaine « Superhots », marqué ♨ : ce que le mot veut dire, la course au record, les défis et faux records des réseaux, la graine qui pique déjà, le rappel que le piquant n'est pas tout ; le parcours « Superhots en sécurité » composé, deux collections, les superhots majeurs ajoutés au backlog des variétés — sources dans `sources/guide/33-superhots/sources.md` ; v1.5 ajoute l'axe « production derrière une fenêtre sans LED », marqué ⌂ : une collection sur preuves, le parcours Baie vitrée réordonné, la page « Produire des fruits derrière une baie vitrée » réécrite d'après [window-production-notes.md](window-production-notes.md) ; v1.4 le 2026-09-18 ; v1.3 le même jour ; v1.4 ajoute la typologie des zones climatiques à la place de toute page régionale, marquée ◈, affinée en dix zones sur données puis étendue au monde entier en quatorze zones le 2026-09-19 ([climate-zones.md](climate-zones.md)) ; v1.0 le 2026-09-17 ; v1.1 intègre la [revue des sources](sources-catalogue.md), ajouts marqués ◆ ; v1.2 complète les modes de culture exotiques, ajouts marqués ◇ ; v1.3 comble les trous révélés par le tri des [fiches brouillon](draft-cards-inventory.md), ajouts marqués ◈). Document de référence pour `content/pages/`, `content/paths/` et
+Version 1.9 — 2026-09-19 (v1.9 ajoute les piments doux à intérêt gustatif (≤ 5 000 SHU, hors poivrons), marqués ✿ : sept pages dans Cuisine, le parcours « Piments doux et gourmands », une collection calculée sur un nouveau champ `chili.bellPepper`, vingt-huit variétés ajoutées au backlog (à frire, à rôtir, à sécher, chinense et baccatum sans piquant) ; v1.8 le même jour ajoute l'axe « piments increvables », marqué ⚒ : une page « qui résiste à quoi ? » qui sépare les axes de résistance (manque d'eau, sol lourd, froid, canicule, peu de lumière, sol pauvre, vent et pluie, gel, taille et petit pot) au lieu d'un score global, pose la question du goût des ornementales coriaces (Black Pearl : belle, increvable, goût correct), quatre collections par axe, deux traits ajoutés au schéma (`waterloggingTolerance`, `lowFertilityTolerance`) ; v1.7 le même jour ajoute l'axe « tenir bas et produire », marqué ✂ : bloc `evidence.compactPruning`, collection « étagère basse » triée par levier, page « Taille pour limiter la hauteur » réécrite d'après [compact-pruning-notes.md](compact-pruning-notes.md) ; v1.6 le même jour ajoute le domaine « Superhots », marqué ♨ : ce que le mot veut dire, la course au record, les défis et faux records des réseaux, la graine qui pique déjà, le rappel que le piquant n'est pas tout ; le parcours « Superhots en sécurité » composé, deux collections, les superhots majeurs ajoutés au backlog des variétés — sources dans `sources/guide/33-superhots/sources.md` ; v1.5 ajoute l'axe « production derrière une fenêtre sans LED », marqué ⌂ : une collection sur preuves, le parcours Baie vitrée réordonné, la page « Produire des fruits derrière une baie vitrée » réécrite d'après [window-production-notes.md](window-production-notes.md) ; v1.4 le 2026-09-18 ; v1.3 le même jour ; v1.4 ajoute la typologie des zones climatiques à la place de toute page régionale, marquée ◈, affinée en dix zones sur données puis étendue au monde entier en quatorze zones le 2026-09-19 ([climate-zones.md](climate-zones.md)) ; v1.0 le 2026-09-17 ; v1.1 intègre la [revue des sources](sources-catalogue.md), ajouts marqués ◆ ; v1.2 complète les modes de culture exotiques, ajouts marqués ◇ ; v1.3 comble les trous révélés par le tri des [fiches brouillon](draft-cards-inventory.md), ajouts marqués ◈). Document de référence pour `content/pages/`, `content/paths/` et
 `content/collections/`. Retravaillé à partir du plan en 32 rubriques (fichier `ideas/catalogue_organisation_ideas.md`, supprimé le 2026-09-18 après intégration)
 du propriétaire, du plan en 21 chapitres (obsolète) et de la [lecture critique](knowledge-base-organisation.md).
 Il se conforme à la [vision](../product/vision.md) : le guide est un livre secondaire par rapport au
@@ -63,6 +63,7 @@ Légende des listes : `Titre · niveau · portée`.
 - La routine : que regarder chaque jour, chaque semaine ◈ ✎ · 1 · ★
 - Cultiver avec un enfant · 1 · ★
 - Un premier piment facile · 1 · 🌶
+- Les piments increvables : qui résiste à quoi ? ⚒ ✎ · 1 · 🌶 — *Black Pearl et les ornementales coriaces en tête ; neuf axes de résistance distincts (manque d'eau, sol argileux ou trempé, froid, canicule, peu de lumière, sol pauvre, vent et pluie, gel léger, taille et petit pot), jamais un score global ; répond d'abord « sont-ils bons ? » (goût correct mais quelconque : on les plante pour le feuillage noir, les fruits dressés et la survie) ; chaque variété citée porte son grade de preuve ; fiches brouillon « Piments de survie extrême » et « Top piments ornementaux — résistance à la sécheresse »*
 - Combien ça coûte de cultiver un piment ? · 2 · ★
 - Exemples de setups avec budget : fenêtre, étagère, tente, balcon ◆ · 1 · ★
 - Quel setup pour moi ? ◇ · 1 · ★
@@ -644,6 +645,13 @@ Légende des listes : `Titre · niveau · portée`.
 - Concentré de superhots : la sauce à doser à la goutte ◈ ✎ · 2 · 🌶
 - Accords culinaires · 2 · 🌶
 - Recettes par niveau de piquant · 1 · 🌶
+- Les piments doux : du goût sans la brûlure (≤ 5 000 SHU, pas les poivrons) ✿ · 1 · 🌶 — *porte d'entrée de la section : ce qu'on gagne à cultiver un piment qu'on mange entier*
+- Piment doux ou poivron : quelle différence ? ✿ · 1 · 🌶
+- Piments à frire : Padrón, Shishito, Friggitello, Fushimi ✿ · 1 · 🌶
+- Piments doux à rôtir et à farcir : Corno di Toro, Marconi, Jimmy Nardello, Piquillo, Poblano ✿ · 1 · 🌶
+- Chinense et baccatum sans piquant : Habanada, Trinidad Perfume, Aji Dulce, Biquinho, Aji Delight ✿ · 1 · 🌶
+- Piments doux à sécher et à moudre : paprika, Ñora, Ancho, Senise, Espelette ✿ · 2 · 🌶
+- Cultiver un piment doux : ce qui change ✿ · 2 · 🌶 — *gros fruits, charge et tuteur, calcium, cueillir mûr et non vert*
 
 ### 2.22 Sécurité
 
@@ -888,7 +896,28 @@ EC · endurcissement · engrais · évapotranspiration · F1 · fertigation · f
 germination · hybride · humus · hydroponie · lessivage · living soil · lux · macroélément ·
 maturation · microclimat · mulch (paillage) · nécrose · no-till · nouaison · NPK · oligoélément ·
 ovaire · paillage · perlite · pH · photopériode · pincement · placenta · PPFD · rempotage · runoff ·
-Scoville (SHU) · stomate · substrat · tamponner · topping · tuteur · vermiculite · VPD · xylème.
+Scoville (SHU) · stomate · substrat · tamponner · topping · tuteur · vermiculite · VPD · xylème ·
+superhot ♨ · HPLC ♨.
+
+### 2.33 Superhots
+
+Le domaine répond à la question que pose l'enfant qui a vu une vidéo : « c'est quoi le piment le
+plus fort du monde, et je peux en faire pousser un ? ». Il dit ce que le mot recouvre, qui sont les
+variétés qui comptent, ce qui est vrai et faux dans ce qu'on voit sur les réseaux, et pourquoi la
+première graine manipulée pique déjà. Les gestes de sécurité restent dans le domaine 2.22 (une
+page = un sujet) ; le parcours « Superhots en sécurité » les enchaîne. Sources et notes :
+`sources/guide/33-superhots/sources.md`.
+
+- Qu'est-ce qu'un superhot ? ♨ · 1 · 🌶
+- Les superhots qui comptent : Reaper, Pepper X, Scorpion, Bhut Jolokia, 7 Pot, T-Rex ♨ ✎ · 1 · 🌶
+- La course au record : de Red Savina à Pepper X ♨ · 1 · 🌶
+- Pourquoi le chiffre SHU d'un superhot est toujours flou ♨ · 2 · 🌶
+- Ce qu'on voit sur YouTube et TikTok : défis, records bidons, graines miracles ♨ · 1 · 🌶
+- Le défi du piment : pourquoi on dit non ♨ · 1 · 🌶
+- Une graine de superhot pique déjà : semer sans se frotter les yeux ♨ · 1 · 🌶
+- Acheter des graines de superhot : vraies, fausses, instables ♨ · 2 · 🌶
+- Cultiver un superhot : ce qui change ♨ · 2 · 🌶
+- Le piquant n'est pas tout : les autres intérêts du piment ♨ · 1 · 🌶
 
 ## 3. Parcours
 
@@ -915,9 +944,24 @@ Saison courte → D'où viennent nos données ? → Unités et conversions → C
 Chaque parcours curaté se termine par une page récapitulative « Ce que j'ai appris » ◈ : une
 liste à cocher d'une ligne par page lue, générée depuis le parcours (pas rédigée).
 
-**Faire ses graines** · **Superhots en sécurité** · **Cuisiner ses piments** · **Science et
-histoire** · **Devenir sélectionneur** (bouturage, hybridation) — composés à partir des domaines
-2.26, 2.22, 2.21, 2.27–2.30.
+**Superhots en sécurité** ♨ (niveau 1 — le parcours de celui qui a vu une vidéo)
+Qu'est-ce qu'un superhot ? → Le piquant n'est pas tout : les autres intérêts du piment → Les
+superhots qui comptent → Une graine de superhot pique déjà → Manipuler un superhot → Utiliser des
+gants → Protéger les yeux → Que faire en cas de contact avec les yeux ? → Cuire des superhots →
+Manipuler de la poudre de piment → Que faire après avoir mangé trop fort ? → Piments forts et
+enfants → Piments forts et animaux → Le défi du piment : pourquoi on dit non → Ce qu'on voit sur
+YouTube et TikTok → Acheter des graines de superhot → Cultiver un superhot : ce qui change →
+*(collection ♨ : superhots compacts pour étagère LED)*.
+
+**Piments doux et gourmands** ✿ (niveau 1 — pour qui veut le goût du piment sans la brûlure)
+Les piments doux : du goût sans la brûlure → Piment doux ou poivron : quelle différence ? →
+Échelle de Scoville → Arômes des piments → Piments à frire → Piments doux à rôtir et à farcir →
+Chinense et baccatum sans piquant → Piments doux à sécher et à moudre → Piment rôti → Quel piment
+pour quel usage ? → Cultiver un piment doux : ce qui change → Reconnaître un piment mûr →
+*(collection ✿ : piments doux à intérêt gustatif)*.
+
+**Faire ses graines** · **Cuisiner ses piments** · **Science et histoire** · **Devenir
+sélectionneur** (bouturage, hybridation) — composés à partir des domaines 2.26, 2.21, 2.27–2.30.
 
 ### 3.2 Parcours contextuels (montrés selon les setups)
 
@@ -933,8 +977,8 @@ histoire** · **Devenir sélectionneur** (bouturage, hybridation) — composés 
 | **Pleine terre, climat tempéré** | container ground, location outdoor | Cultiver en pleine terre → Contraintes du climat tempéré → Connaître son sol (bocal, boudin, trou d'eau) → Préparer le sol → Quand planter ? → Espacement des plants → Endurcir un plant → Protéger du vent → Pourquoi pailler ? → Arroser en pleine terre → Prolonger la saison → Récolter avant les premières gelées |
 | **Serre** | environment greenhouse / miniGreenhouse | Cultiver sous serre → Cultiver sous mini-serre → Aérer une serre → Serre non chauffée → Serre ouverte en été → Stress dû à la chaleur → Humidité et maladies → Prolonger la saison → Miser sur l'automne : rocotos et variétés tardives |
 | **Bac et pot dehors** | container raisedBed / trough / pot, location outdoor | Cultiver en bac potager → Cultiver en pot sur une terrasse → Le pot qui chauffe au soleil → Réserve d'eau, mèches et ollas → Goutte-à-goutte → Protéger du vent → Partir en vacances |
-| **Coin négligé** | objectives autonomy, irrigation reliability none | Le coin négligé : cultiver sans s'en occuper → Cultiver avec peu d'arrosage → Pourquoi pailler ? → Protéger du vent → *(collection : piments qui pardonnent la négligence)* |
-| **Peu d'arrosage** | irrigation none / reliability low | Cultiver dans un emplacement très sec → Cultiver avec peu d'arrosage → Pourquoi pailler ? → Olla → Réserve d'eau, mèches et ollas → *(collection : variétés tolérantes à la sécheresse)* |
+| **Coin négligé** | objectives autonomy, irrigation reliability none | Les piments increvables : qui résiste à quoi ? ⚒ → Le coin négligé : cultiver sans s'en occuper → Cultiver avec peu d'arrosage → Pourquoi pailler ? → Protéger du vent → *(collection : piments qui pardonnent la négligence)* |
+| **Peu d'arrosage** | irrigation none / reliability low | Cultiver dans un emplacement très sec → Cultiver avec peu d'arrosage → Pourquoi pailler ? → Olla → Réserve d'eau, mèches et ollas → Les piments increvables : qui résiste à quoi ? ⚒ → *(collection : piments qui supportent la sécheresse)* |
 | **Aquaponie** | nutrition aquaponics | Aquaponie : cultiver avec des poissons → Choisir ses poissons → Aquaponie et piment : potassium, calcium, pH → pH en hydroponie → Oxygénation de la solution → Panne de pompe |
 | **Bonchi** | objectives bonchi / ornamental | Former un bonchi → Entretenir un bonchi → Topping → Défoliation → Hiverner un piment |
 | **Hivernage** | phase overwintering, ou octobre + plant actif dehors | Hiverner un piment → Préparer l'hivernage → Taille d'hivernage → Lumière et arrosage en hiver → Ravageurs d'hiver → Reprise au printemps |
@@ -957,19 +1001,25 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | Piments pour gros bacs | `plant.heightCm.max ≥ 100`, `scores.productivity ≥ 4` |
 | Piments pour bonchi | `traits.pruningTolerance = high`, `traits.perennial` |
 | Piments qui supportent la sécheresse | `traits.droughtTolerance ≥ medium` |
-| Piments qui pardonnent la négligence | `traits.droughtTolerance ≥ medium` et `scores.ease ≥ 4` et `traits.heatTolerance ≥ medium` ; intro : « pour le coin du jardin qu'on oublie » — Black Pearl en tête |
+| Piments qui pardonnent la négligence | `traits.droughtTolerance ≥ medium` et `scores.ease ≥ 4` et `traits.heatTolerance ≥ medium` ; intro : « pour le coin du jardin qu'on oublie » — Black Pearl en tête ; chaque carte affiche les axes tenus et le score `taste`, parce que la question « mais sont-ils bons ? » vient toujours (« Les piments increvables : qui résiste à quoi ? ») |
+| Piments pour sol lourd, argileux ou trempé ⚒ | `traits.waterloggingTolerance ≥ medium` *(trait à ajouter)* ; intro : « le piment déteste les pieds dans l'eau ; ceux-là le supportent un peu mieux, pas beaucoup » — collection courte par nature, vide tant que rien n'est sourcé |
+| Piments qui encaissent la canicule ⚒ | `traits.heatTolerance = high` ; intro : « plein soleil contre un mur sud, pot qui chauffe : ceux-là continuent de nouer » |
+| Piments pour sol pauvre et jamais d'engrais ⚒ | `traits.lowFertilityTolerance ≥ medium` *(trait à ajouter)* ; intro : « dix centimètres de terre, pas d'engrais : petits fruits, mais des fruits » |
+| Increvables ET bons ⚒ | `scores.taste ≥ 4` et au moins deux traits de tolérance ≥ medium parmi `droughtTolerance`, `heatTolerance`, `coldTolerance`, `lowFertilityTolerance` ; intro : « la plupart des coriaces sont des ornementales au goût quelconque ; voici les exceptions » — vide tant que les traits ne sont pas remplis |
 | Piments pour mini-hydro de comptoir | `scores.smallContainer ≥ 4` et `plant.heightCm.max ≤ 40` ; intro : « compacts, pas forcément les meilleurs : tout dépend de ce qu'on cherche » |
 | Piments pour automne tardif | `traits.lateSeason ≥ medium` et `traits.coldTolerance ≥ medium` ; intro : « lents, mais ils tiennent en septembre et octobre quand les autres s'arrêtent — rocotos en tête » |
 | Les plus précoces · les plus productifs · les plus faciles · les plus compacts · les plus grands · les plus résistants au froid · les plus décoratifs | tri sur l'axe ou le trait |
 | Piments qui résistent à un gel léger | `traits.frostTolerance ∈ {light, moderate}` — flexuosum, certains pubescens, eximium ; intro : « rustique ≠ tropical » *(trait à ajouter)* |
 | Doux et fruités · agrumes · tropicaux · sucrés · fumés · à manger frais | `taste.aromas.tags ∋ …` ; `taste.uses.tags ∋ fresh` |
-| Doux · modérés · forts · très forts · superhots | tranches de `chili.scovilleShu` |
+| Doux · modérés · forts · très forts · superhots | tranches de `chili.scovilleShu` ♨ : doux < 2 500 · modérés 2 500–30 000 · forts 30 000–100 000 · très forts 100 000–1 000 000 · superhots ≥ 1 000 000 (seuil d'usage, pas une norme : voir « Qu'est-ce qu'un superhot ? ») |
+| Superhots compacts pour étagère LED ♨ | `chili.scovilleShu.range.min ≥ 1 000 000` et `scores.smallContainer ≥ 3` et `traits.pruningTolerance ≥ medium`, tri `taste` ; intro : « le Reaper reste la référence, mais d'autres tiennent mieux sous 30 cm » — c'est le « Top 5 superhots » des fiches brouillon, calculé au lieu d'être écrit |
 | Pour sauces · fermentation · pickles · séchage · poudre · flocons · huile | `taste.uses.tags ∋ …` |
 | Par espèce | `chili.species` |
 | Par origine géographique (carte) ◈ | `lineage.origin` sur une carte du monde |
 | Piments bonbon : doux et sucrés, pour les enfants ◈ | `chili.scovilleShu ≤ 1 000` et `taste.aromas.tags ∋ sweet`, tri `taste` |
+| Piments doux à intérêt gustatif (≤ 5 000 SHU, hors poivrons) ✿ | `chili.scovilleShu.range.max ≤ 5 000` et `chili.bellPepper ≠ true` et `scores.taste ≥ 4`, tri `taste` ; intro : « des piments qu'on mange entiers, frits, rôtis, farcis ou séchés — le goût d'abord, la brûlure en option » ; les cartes montrent l'usage de cuisine (`taste.uses`) en premier ; distincte des « bonbons » (≤ 1 000 SHU, sucrés, pour les enfants) par le seuil et par le critère de goût |
 | Grands et précoces ◈ | `plant.heightCm.max ≥ 100` et `scores.earliness ≥ 4` |
-| Les plus forts du monde ◈ | tri `chili.scovilleShu` décroissant |
+| Les plus forts du monde ◈ | tri `chili.scovilleShu` décroissant ; chaque carte affiche `chili.scovilleEvidence` ♨ (mesuré en laboratoire · annoncé par le sélectionneur · indicatif vendeur), comme le code couleur de fiabilité de la fiche brouillon « Top 20 » ; l'intro renvoie à « Pourquoi le chiffre SHU d'un superhot est toujours flou » |
 | *Par emplacement de l'utilisateur* ◈ | générée par le moteur pour chaque slot : variétés dont le verdict est ≥ « adaptée », titrée du nom de l'emplacement (« Placard LED », « Bac de terrasse »…) — c'est la forme que prenaient la moitié des fiches collection brouillon |
 
 ## 5. Câblage avec l'app
@@ -981,7 +1031,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | `checkLight` | PPFD · Survivre ou produire · Pas assez de lumière · Trop de lumière · Distance entre lampe et plante |
 | `checkSeason` | Saison courte · Quand semer ? · Quand planter ? · Prolonger la saison · Premières gelées |
 | `checkTemperature` | Température minimale · Stress dû au froid · Stress dû à la chaleur |
-| `checkMedium` / `checkWater` | Cultiver en (coco, terreau…) · Cultiver avec peu d'arrosage |
+| `checkMedium` / `checkWater` | Cultiver en (coco, terreau…) · Cultiver avec peu d'arrosage · Les piments increvables : qui résiste à quoi ? ⚒ (quand le verdict est ❌ sur un axe d'eau, de sol ou de température : « voici celles qui tiennent cet axe ») |
 | `checkPruning` | Quand ne pas tailler ? · Taille et rendement |
 | Questionnaire de setup | Mesurer le PPFD avec son téléphone · Lire la fiche technique d'une lampe · Calculer le volume d'un pot · Tests du bocal / boudin / trou d'eau · Orientation d'une fenêtre · Dernières gelées |
 | Phase `germination` | Le germoir idéal · Quand retirer le dôme ? · Que faire juste après la levée ? |
@@ -994,7 +1044,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | Événement de setup `topDressing` / `amendment` / `soilTest` | Top-dressing · Catalogue des amendements · Analyse de sol en laboratoire · Le calendrier d'un sol vivant |
 | Plant doctor | domaines 2.23 et 2.24 : les nœuds `observe` sont les pages de symptômes, les nœuds `question` sont les pages « Carence ou … ? », les `diagnosis` pointent vers carences, maladies, ravageurs et leur lutte |
 | Assistant de setup | Quel setup pour moi ? · Comparer les setups · Les erreurs classiques de setup · le retour d'expérience de chaque archétype |
-| Fiche variété | `tips[].page` ; `chili.species` → page de l'espèce ; `taste.uses` → pages de cuisine ; « Le piment n'est pas une note » depuis le score de force |
+| Fiche variété | `tips[].page` ; `chili.species` → page de l'espèce ; `taste.uses` → pages de cuisine ; « Le piment n'est pas une note » depuis le score de force ; « Qu'est-ce qu'un superhot ? » et « Une graine de superhot pique déjà » depuis toute fiche dont `chili.scovilleShu.range.min ≥ 1 000 000` ♨ |
 | Glossaire | balisage `[[terme]]` dans tout texte |
 
 ## 6. Lots de rédaction
@@ -1007,7 +1057,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | **4 — Les setups du propriétaire** | parcours Étagère LED, Coco, Baie vitrée, Bac et pot dehors, Pleine terre climat tempéré, Peu d'arrosage — on écrit ce qu'on peut vérifier | 60 |
 | **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 450 |
 
-Total de l'inventaire : **734 pages** et **60 termes**. Le lot 1 conditionne le verdict
+Total de l'inventaire : **752 pages** et **62 termes**. Le lot 1 conditionne le verdict
 expliqué et « ce qui manque pour affiner » ; il précède toute fiche variété au-delà de la première.
 
 ## 7. Outils de l'app (pas des pages)
@@ -1023,8 +1073,12 @@ d'explication (« PPFD », « Calculer le volume d'un pot », « Unités et conv
 
 - `content/pages/` à plat, `content/paths/`, `content/collections/`, `content/glossary/` (spec §4.3, réécrite le 2026-09-17).
 - Traits ajoutés au schéma de variété : `droughtTolerance`, `lateSeason`, `diseaseResistance` ;
+  ⚒ `waterloggingTolerance` (sol lourd, argileux, pot qui reste trempé) et `lowFertilityTolerance`
+  (sol pauvre, jamais d'engrais, petit volume) — chacun avec son `why` et sa preuve, sinon absent ;
   relation `lineage` entre fiches (structure v2, 2026-09-17).
 - Champs de page : `level`, `crops`, `tags`, `aliases`, `related`, `prerequisites`, `access`.
+- Champ de variété `chili.bellPepper` ✿ (booléen, *à ajouter*) : vrai pour les poivrons (Mini Chocolate Bell, poivrons carrés, Carmagnola…) ; sert à les exclure de la collection « piments doux à intérêt gustatif » sans se fier à `fruit.shape.tags ∋ bell`, qui attraperait Jamaican Bell (baccatum en couronne d'évêque).
+- Champ de variété `chili.scovilleEvidence` ♨ ∈ {`measured` (HPLC, Guinness ou NMSU), `breederClaim`, `vendorEstimate`} ; les fiches dont `range.min ≥ 1 000 000` portent un bloc d'avertissement superhot (sécurité + « le piquant n'est pas tout »).
 - Types de bloc supplémentaires probables : `glossaryTerm`, `stageStrip` (stades en images),
   `productDosage` (déjà prévu), `testProtocol` (bocal, boudin, trou d'eau).
 
@@ -1036,20 +1090,35 @@ recherche, pas ici. Les lignées (`lineage`) sont regroupées.
 **Capsicum annuum** : Bangalore Whippet's Tail · Basket of Fire · Bulgarian Carrot · Canoncito New
 Mexico · Cayenne · Cayennetta F1 · Cherry Bomb · Demon Red · Espelette (Gorria) · Guindilla
 Amarilla · Hot Portugal · Hungarian Hot Wax · Inferno F1 · Jalapeño · Koral (Orange, Red) · Padrón ·
-Pequin · Black Pearl · Pot-a-Peño F1 · Prairie Fire · Fish Pepper · Mini Chocolate Bell · Habanada · QuickFire F1 ✎ · Serrano · Siberian Indoor Pepper · Super
+Pequin · Black Pearl · Pot-a-Peño F1 · Prairie Fire · Fish Pepper · Mini Chocolate Bell (poivron, `bellPepper`) · QuickFire F1 ✎ · Serrano · Siberian Indoor Pepper · Super
 Chili F1 · Thai Hot · Thai Hot Compact · Omnicolor · Psychedelic Black Pearl · Westlandia ·
 Citron (à vérifier) · San Felipe (à vérifier).
+Piments doux à intérêt gustatif ✿ (≤ 5 000 SHU, hors poivrons) : à frire — Shishito · Fushimi
+Amanaga · Manganji · Friggitello · Pepperoncini (Golden Greek) · Gernika (Guernica) ; à rôtir et à
+farcir — Jimmy Nardello · Corno di Toro (Rosso, Giallo) · Marconi (Red, Golden) · Piquillo de
+Lodosa · Cubanelle · Sweet Banana · Lipstick · Sweet Cherry · Piment doux des Landes · Piment
+d'Anglet · Kapia ; à sécher et à moudre — Alma Paprika · Szegedi (paprika hongrois) · Peperone di
+Senise · Ñora · Guindilla de Ibarra ; mexicains doux — Poblano (Ancho séché) · Chilaca (Pasilla
+séché) · Mulato · Anaheim · Cascabel · Guajillo. Padrón et Espelette, déjà listés, en font partie.
 
 **Capsicum baccatum** : Aji Cristal · Aji Delight · Aji Fantasy (Stripey, Yellow, Red, Orange,
 White) · Aji Finlandia · Aji Golden · Aji Lemon Horn · Aji Mango · Aji Minas Gerais · Aji Norteño ·
-Aji Pineapple · Aji Rico F1 · Aji Russian Yellow · Blondie · Champion · Inca Red Drop · Jamy ·
+Aji Pineapple · Aji Rico F1 · Aji Russian Yellow · Blondie · Champion · Inca Red Drop · Jamy · Aji Panca ✿ (doux, séché, Pérou) ·
 Starfish (Red, Yellow) · Sugar Rush (Amarillo, Cream, Stripey) · Trepadeira Werner · Jamaican Bell ·
 Malawi Peppadew · Criolla Sella · Madre Vieja (à vérifier) · Peron (à vérifier) · Apricot Apple (à vérifier).
 
 **Capsicum chinense** : Aji Charapita ✎ · Aji Dulce Amarillo · Aji Habanero · Aji Jobito · Aji
 Margariteño · Aji Mochero · Bahamian Goat · Bico Roxa · Biquinho (Red, Yellow) · Bhut Jolokia ·
 Carolina Reaper ✎ · Chupetinho White · Cumari do Pará · Datil · Fatalii · Habanero Mellow · Naga
-Morich · Scotch Bonnet · Trinidad Perfume · Rocotillo (à vérifier).
+Morich · Scotch Bonnet · Trinidad Perfume · Rocotillo (à vérifier) · Habanada ✿ (déplacé d'*annuum* : habanero
+sans piquant, sélection Cornell) · Aji Dulce ✿ (rouge, Venezuela) · Aji Cachucha ✿ (Cuba).
+Superhots ♨ (≥ 1 000 000 SHU, tous *chinense*) : Pepper X (fiche d'information seulement : variété
+brevetée, graines non diffusées par PuckerButt — toute graine vendue sous ce nom est fausse) ·
+Trinidad Moruga Scorpion ✎ · Trinidad Scorpion Butch T · 7 Pot (Yellow ✎, Primo, Douglah, Brain
+Strain, Bubblegum) · Primotalii (7 Pot Primo × Fatalii, sélection Fatalii) · T-Rex (Yellow, Red,
+Chocolate ; Douglah × Bhutlah, chiffres vendeurs seulement) · Chocolate Bhutlah · Naga Viper · Dorset
+Naga · Infinity · Red Savina (record 1994–2007) · Armageddon F1 · Komodo Dragon · Dragon's Breath
+(à vérifier : 2,48 M SHU annoncés en 2017, jamais certifiés) · Apocalypse Scorpion.
 
 **Capsicum frutescens** : Jindungo · Limon Chile · Short Yellow Tabasco · Sili-a-top.
 

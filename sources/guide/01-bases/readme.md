@@ -1,6 +1,6 @@
 # 1. Bases
 
-25 pages du plan (docs/content/guide-plan.md §2.1). Un dossier par page ; chaque readme dit ce que la page doit contenir et liste les fiches brouillon présentes.
+26 pages du plan (docs/content/guide-plan.md §2.1). Un dossier par page ; chaque readme dit ce que la page doit contenir et liste les fiches brouillon présentes.
 
 | Page | Niveau | Portée | Fiches |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | [La routine : que regarder chaque jour, chaque semaine](la-routine-que-regarder-chaque-jour-chaque-semaine/readme.md) | 1 | ★ |  |
 | [Cultiver avec un enfant](cultiver-avec-un-enfant/readme.md) | 1 | ★ |  |
 | [Un premier piment facile](un-premier-piment-facile/readme.md) | 1 | 🌶 |  |
+| [Les piments increvables : qui résiste à quoi ?](les-piments-increvables-qui-resiste-a-quoi/readme.md) | 1 | 🌶 |  |
 | [Combien ça coûte de cultiver un piment ?](combien-ca-coute-de-cultiver-un-piment/readme.md) | 2 | ★ |  |
 | [Exemples de setups avec budget : fenêtre, étagère, tente, balcon](exemples-de-setups-avec-budget-fenetre-etagere-tente-balcon/readme.md) | 1 | ★ |  |
 | [Quel setup pour moi ?](quel-setup-pour-moi/readme.md) | 1 | ★ |  |
