@@ -28,7 +28,7 @@ const DOMAINS = {
   racines: '04-racines',
   contenants: '05-contenants-et-rempotage',
   lumiere: '06-lumiere',
-  climat: '07-temperature-humidite-climat',
+  climat: '07-temperature-humidite-et-climat',
   eau: '08-eau-et-arrosage',
   'ph-ec': '09-ph-et-ec',
   nutrition: '10-nutrition',

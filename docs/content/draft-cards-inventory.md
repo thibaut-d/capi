@@ -107,6 +107,12 @@ individuelles (voir [images.md](images.md)).
   et planches). Chaque image y est accompagnée d'une copie de sa description JSON ; la source de
   vérité des descriptions reste `docs/content/draft-cards/`. Relancer le script sur un autre dossier
   source refait le tri.
+- **Arborescence complète** (`scripts/build-guide-tree.mjs`) : crée dans `tmp/guide/` un dossier pour
+  chacune des 718 pages du plan et des 21 collections, même vides, et écrit un `readme.md` dans chaque
+  dossier (titre, niveau, portée, résumé de ce que la page doit contenir, fiches brouillon présentes
+  avec leur résumé et leurs messages clés). Les résumés viennent de `guide-plan-pages.json` (une entrée
+  par page du plan, rédigée par lots par des agents Sonnet). Le script reclasse aussi les dossiers nommés
+  comme une page d'un autre domaine (les « Carence en X » rangées en nutrition rejoignent le diagnostic).
 - Le tri a révélé 17 sujets absents du plan (routine d'entretien, manque d'engrais, excès
   d'oligoéléments, méthode « vérifier avant de corriger », anatomie du plant, calendrier régional,
   identification des ravageurs, rendements hydro, sel pimenté, sweet chili, histoires de variétés…),
