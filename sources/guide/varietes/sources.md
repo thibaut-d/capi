@@ -167,3 +167,35 @@ de nom), Cayenne Diane (page Scoville ouverte mais c'est un article méthodologi
 **Débloqué cette fois** : Semillas La Palma — l'ancien domaine deviné (`semillas-la-palma.com`) n'existe
 plus, mais l'enseigne opère aujourd'hui sous `semillas.de` (« Semillas 2.0 »), ouvert avec succès (voir
 entrée ci-dessus dans « Bases de données et catalogues »).
+
+## Apports de la bibliothèque ChatGPT (2026-09-18)
+
+Sources remontées par le propriétaire depuis ses recherches ChatGPT ; chaque URL a été rouverte ici avant citation (paramètre `utm_source=chatgpt.com` retiré).
+
+- [IPK Gatersleben — GBIS (Genebank Information System)](https://gbis.ipk-gatersleben.de/) — Leibniz-Institut IPK, Allemagne, anglais/allemand, banque de ressources génétiques ★★★
+  · Droits : données publiques (conditions IPK) — **inspiration seule** pour les textes
+  · Ce qu'on y prend : accessions de Capsicum avec origine et passeport ; commande de petites quantités de graines possible pour la recherche/amateurs éclairés.
+- [USDA GRIN-Global — recherche d'accessions](https://npgsweb.ars-grin.gov/gringlobal/search) — USDA ARS, anglais, banque de germoplasme ★★★
+  · Droits : domaine public (USDA)
+  · Ce qu'on y prend : numéros PI, origine géographique et données d'évaluation des accessions — pour ne pas prendre le nom donné par un vendeur pour une variété définie (ex. flexuosum PI631154).
+- [World Vegetable Center (WorldVeg / ex-AVRDC)](https://avrdc.org/) — institut international, Taïwan, anglais ★★
+  · Droits : © WorldVeg — **inspiration seule**
+  · Ce qu'on y prend : plus grande collection publique de Capsicum au monde, publications sur la sélection et les maladies ; le site a renvoyé 403 lors de la première campagne, il répond aujourd'hui.
+- [World Flora Online](https://www.worldfloraonline.org/) — consortium WFO, anglais, base taxonomique ★★
+  · Droits : CC BY (données) · Ce qu'on y prend : vérification des noms d'espèces en complément de Kew et GRIN.
+- [PhytoKeys (Pensoft)](https://phytokeys.pensoft.net/) — revue de taxonomie botanique en accès libre, anglais ★★
+  · Droits : articles CC BY · Ce qu'on y prend : la monographie Capsicum et les descriptions d'espèces nouvelles (ex. *C. tovarii*, espèces brésiliennes).
+- [PubMed](https://pubmed.ncbi.nlm.nih.gov/) et [PubMed Central](https://pmc.ncbi.nlm.nih.gov/) — NIH/NLM, anglais ★★★
+  · Droits : notices domaine public ; articles selon leur licence · Ce qu'on y prend : remonter aux publications originales plutôt qu'aux articles horticoles de seconde main (voir les études CC BY citées dans nutrition, lumière, pollinisation, science du piquant).
+- [Fatalii Seeds](https://fataliiseeds.net/) et [présentation](https://fataliiseeds.net/about-us/) — Jukka Kilpinen, Finlande, anglais, semencier-sélectionneur ★★★
+  · Droits : **inspiration seule** (© Fataliiseeds.net)
+  · Ce qu'on y prend : le catalogue commercial le plus utile pour nous — beaucoup de *baccatum*, *pubescens*, espèces sauvages et variétés inhabituelles, longue expérience de culture en saison courte (Finlande), bonchi. Déjà cité page par page pour une trentaine de variétés.
+- [Tummelsta Chili](https://tummelstachili.com/) — Suède, multilingue (dont français), semencier ★★★
+  · Droits : **inspiration seule** (© 2026 TummelstaChili)
+  · Ce qu'on y prend : plus de 500 variétés de piments et 120 de tomates produites en Suède, taux de germination documentés — bonne référence « climat froid » ; la page d'accueil ne met pas en avant les rocotos, à vérifier dans le catalogue.
+- [Kokopelli — catalogue piments et poivrons](https://kokopelli-semences.fr/fr/c/semences/potageres/legumes-fruits/piments) — association Kokopelli, France, français ★★
+  · Droits : **inspiration seule** (© Kokopelli)
+  · Ce qu'on y prend : gros catalogue français de variétés anciennes avec descriptions et calendriers ; le site bloque parfois les robots (403 lors des campagnes), il répond aujourd'hui.
+- [Pepperfriends](https://www.pepperfriends.org/) — association italienne ★★★ : voir la base Capsicum citée en botanique ; documentation variétale souvent plus riche qu'une boutique.
+- [Welsh Dragon Chilli](https://welshdragonchilli.weebly.com/) — Chris Fowler, Pays de Galles ★★ : obtenteur de Sugar Rush Peach et Peppapeach, espèces sauvages (*flexuosum*, *friburgense*, *schottianum*, *chacoense*) ; **inspiration seule**.
+- Sources d'appoint, à recouper (témoignages, forums) : [Going to Seed](https://goingtoseed.org/) (sélection participative, anglais), [Chili-Pepper.de](https://chili-pepper.de/) (communauté allemande), [Chili Foorumi](https://chilifoorumi.fi/) (forum finlandais, saison courte), Reddit r/HotPeppers et r/pepperbreeding (observations empiriques, jamais une preuve). Droits : **inspiration seule**.

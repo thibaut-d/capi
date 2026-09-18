@@ -6,3 +6,28 @@
   · Droits : **réutilisable** (CC BY-SA 4.0)
   · Pages : « Capsicum flexuosum : le piment qui supporte le gel »
   · Ce qu'on y prend : origine sud-brésilienne, utilisée comme « espèce pont » en sélection pour croiser des parents génétiquement éloignés avec des cultivars domestiqués.
+
+## Apports de la bibliothèque ChatGPT (2026-09-18)
+
+Sources remontées par le propriétaire depuis ses recherches ChatGPT ; chaque URL a été rouverte ici avant citation (paramètre `utm_source=chatgpt.com` retiré).
+
+- [Kew — Plants of the World Online (POWO), *Capsicum flexuosum*](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:814777-1) — Royal Botanic Gardens Kew, anglais, base taxonomique ★★★
+  · Droits : © Board of Trustees RBG Kew (données sous CC BY selon les conditions du site) — **inspiration seule** tant que non vérifié à la main
+  · Vérification : le site renvoie 403 aux robots (WebFetch et curl) ; à ouvrir dans un navigateur. Retenu malgré tout parce que c'est la référence nomenclaturale (nom accepté, synonymes, distribution native) qui évite de recopier les erreurs des semenciers.
+  · Ce qu'on y prend : nom accepté, aire native, synonymie — pour chaque espèce sauvage citée dans le guide.
+- [Pepperfriends — *Capsicum flexuosum* PI631154 / GRIF15020](https://www.pepperfriends.org/dbpf/capsicum-flexuosum_001.asp) — fiche accession, italien/anglais ★★★
+  · Droits : **inspiration seule** (© Pepperfriends)
+  · Ce qu'on y prend : origine sud du Brésil / nord de l'Argentine / Paraguay ; plante de 1,5 m, 1-2 fleurs par nœud, pétales blancs tachés de jaune-vert, petits fruits rouges de 3-10 mm doux et peu piquants, graines noires qui germent facilement, floraison abondante, « exceptionnellement rustique au froid parmi les Capsicum » ; 13 photos (7 fleurs, 3 fruits, 3 plante).
+- [Pepperfriends — *Capsicum flexuosum*, seconde culture / accession](https://www.pepperfriends.org/dbpf/capsicum-flexuosum_003.asp) — fiche accession ★★
+  · Droits : **inspiration seule** · Ce qu'on y prend : second retour de culture de la même espèce, à comparer avec la fiche 001.
+- [Pepperfriends — *Capsicum* aff. *flexuosum* (Monteiro Lobato, São Paulo)](https://www.pepperfriends.org/dbpf/capsicum-aff-flexuosum_001.asp) — fiche accession ★★★
+  · Droits : **inspiration seule** (© Pepperfriends)
+  · Ce qu'on y prend : population brésilienne du sud-est (≈ 950 m d'altitude, documentée depuis 1985) distincte de la forme type — corolle blanche à taches allant du jaune-vert au rouge pourpre, grande variabilité morphologique, 30+ photos. Utile pour la page « les formes de flexuosum » : ne pas présenter l'espèce comme uniforme.
+- [Welsh Dragon Chilli](https://welshdragonchilli.weebly.com/) — Chris Fowler, Pays de Galles, anglais, semencier-sélectionneur amateur (depuis 2008) ★★
+  · Droits : **inspiration seule** (pas de mention de licence)
+  · Ce qu'on y prend : page *Capsicum flexuosum* décrivant deux accessions aux fleurs différentes, présentée comme « l'un des Capsicum les plus rustiques au froid » ; espèces sauvages aussi proposées (*C. friburgense*, *C. schottianum*, *C. chacoense*). Note : Chris Fowler est l'obtenteur de Sugar Rush Peach — ce site confirme la piste « Welsh Dragon Chilli / Chris Fowler » de la fiche brouillon *Capsicum chinense* (accession argentine), qu'un agent avait marquée non vérifiée.
+- [Saveurs Vivaces — Piment rustique (*Capsicum flexuosum*)](https://saveursvivaces.com/product/piment-rustique/) — pépinière française, français, fiche produit ★★
+  · Droits : **inspiration seule** (© Saveurs Vivaces)
+  · Ce qu'on y prend : retour de culture en France en pleine terre — rusticité annoncée **jusqu'à −15 °C**, récolte octobre-novembre quand les fruits deviennent rouges et translucides, plein soleil, sol riche et drainant, 50 cm d'espacement, multiplication par semis ou bouturage ; vendu en godet. À citer comme observation horticole, **pas** comme preuve scientifique : la monographie Barboza ne donne pas de seuil de gel.
+- [SeedSemi — *Capsicum flexuosum* (graines)](https://www.seedsemi.com/product/7-plus-semi-seeds-capsicum-flexuosum) — SeedSemi / PepperItalia, italien/anglais, fiche produit ★
+  · Droits : **inspiration seule** · Ce qu'on y prend : disponibilité des graines en Europe, description sommaire.

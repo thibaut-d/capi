@@ -1,0 +1,23 @@
+# Sources — D'où viennent nos données ?
+
+## Apports de la bibliothèque ChatGPT (2026-09-18)
+
+Sources remontées par le propriétaire depuis ses recherches ChatGPT ; chaque URL a été rouverte ici avant citation (paramètre `utm_source=chatgpt.com` retiré).
+
+Piliers à citer dans la page : la monographie Barboza et al. 2022 (taxonomie, CC BY 4.0), Kew POWO et USDA GRIN (noms et accessions), PubMed / PubMed Central (études originales), puis les semenciers de référence (Fatalii, Tummelsta, Kokopelli, Pepperfriends) pour les observations de culture, présentées comme telles.
+
+- [IPK Gatersleben — GBIS (Genebank Information System)](https://gbis.ipk-gatersleben.de/) — Leibniz-Institut IPK, Allemagne, anglais/allemand, banque de ressources génétiques ★★★
+  · Droits : données publiques (conditions IPK) — **inspiration seule** pour les textes
+  · Ce qu'on y prend : accessions de Capsicum avec origine et passeport ; commande de petites quantités de graines possible pour la recherche/amateurs éclairés.
+- [USDA GRIN-Global — recherche d'accessions](https://npgsweb.ars-grin.gov/gringlobal/search) — USDA ARS, anglais, banque de germoplasme ★★★
+  · Droits : domaine public (USDA)
+  · Ce qu'on y prend : numéros PI, origine géographique et données d'évaluation des accessions — pour ne pas prendre le nom donné par un vendeur pour une variété définie (ex. flexuosum PI631154).
+- [World Vegetable Center (WorldVeg / ex-AVRDC)](https://avrdc.org/) — institut international, Taïwan, anglais ★★
+  · Droits : © WorldVeg — **inspiration seule**
+  · Ce qu'on y prend : plus grande collection publique de Capsicum au monde, publications sur la sélection et les maladies ; le site a renvoyé 403 lors de la première campagne, il répond aujourd'hui.
+- [World Flora Online](https://www.worldfloraonline.org/) — consortium WFO, anglais, base taxonomique ★★
+  · Droits : CC BY (données) · Ce qu'on y prend : vérification des noms d'espèces en complément de Kew et GRIN.
+- [PhytoKeys (Pensoft)](https://phytokeys.pensoft.net/) — revue de taxonomie botanique en accès libre, anglais ★★
+  · Droits : articles CC BY · Ce qu'on y prend : la monographie Capsicum et les descriptions d'espèces nouvelles (ex. *C. tovarii*, espèces brésiliennes).
+- [PubMed](https://pubmed.ncbi.nlm.nih.gov/) et [PubMed Central](https://pmc.ncbi.nlm.nih.gov/) — NIH/NLM, anglais ★★★
+  · Droits : notices domaine public ; articles selon leur licence · Ce qu'on y prend : remonter aux publications originales plutôt qu'aux articles horticoles de seconde main (voir les études CC BY citées dans nutrition, lumière, pollinisation, science du piquant).

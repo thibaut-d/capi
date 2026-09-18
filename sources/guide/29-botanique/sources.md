@@ -83,3 +83,34 @@
 
 - Kew Plants of the World Online (POWO) a renvoyé une erreur 403 à chaque tentative d'ouverture directe (deux essais) — non retenu comme source ouverte pour cette session, malgré sa pertinence taxonomique reconnue (à retenter plus tard).
 - Capsicum tovarii et Capsicum praetermissum ne correspondent à aucune page dédiée dans le plan du domaine 29 ; leur contexte (clade monotypique proche de pubescens) est couvert par l'article Frontiers ci-dessus plutôt que par une fiche Wikipédia dédiée (page inexistante au moment de la recherche).
+
+## Apports de la bibliothèque ChatGPT (2026-09-18)
+
+Sources remontées par le propriétaire depuis ses recherches ChatGPT ; chaque URL a été rouverte ici avant citation (paramètre `utm_source=chatgpt.com` retiré).
+
+- [Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae)](https://phytokeys.pensoft.net/article/71667) — Barboza, Carrizo García, Bianchetti (EMBRAPA), Romero, Scaldaferro, *PhytoKeys* 200 : 1-423, 2022, anglais, monographie ★★★ · [DOI 10.3897/phytokeys.200.71667](https://doi.org/10.3897/phytokeys.200.71667) · [version PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/) · [notice PubMed](https://pubmed.ncbi.nlm.nih.gov/36762372/) · [dépôt Zenodo / Plazi](https://zenodo.org/records/19068824) · [archive EMBRAPA](https://www.alice.cnptia.embrapa.br/handle/doc/1145405)
+  · Droits : **réutilisable** (CC BY 4.0, attribution « Barboza et al. 2022, PhytoKeys »)
+  · Fichier : `29-botanique/le-monde-des-capsicum/barboza-2022-monograph-capsicum-phytokeys.pdf` (144 Mo, hors git, téléchargé depuis Pensoft — Zenodo bloque les robots)
+  · Ce qu'on y prend : LA référence taxonomique du genre — 43 espèces et 5 variétés, 5 taxons cultivés, clés d'identification, cartes de distribution, anatomie, caryologie (2n = 24 / 26), phylogénie en 11 clades, biologie florale (autofertilité, auto-incompatibilité par lignée), espèces sauvages dont *C. flexuosum*, *C. eximium*, *C. cardenasii*, *C. chacoense*, *C. praetermissum*, *C. tovarii*. Vérifie toute affirmation d'espèce avant de la reprendre d'un semencier.
+- [Kew — Plants of the World Online (POWO), *Capsicum flexuosum*](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:814777-1) — Royal Botanic Gardens Kew, anglais, base taxonomique ★★★
+  · Droits : © Board of Trustees RBG Kew (données sous CC BY selon les conditions du site) — **inspiration seule** tant que non vérifié à la main
+  · Vérification : le site renvoie 403 aux robots (WebFetch et curl) ; à ouvrir dans un navigateur. Retenu malgré tout parce que c'est la référence nomenclaturale (nom accepté, synonymes, distribution native) qui évite de recopier les erreurs des semenciers.
+  · Ce qu'on y prend : nom accepté, aire native, synonymie — pour chaque espèce sauvage citée dans le guide.
+- [Pepperfriends — base de données Capsicum](https://www.pepperfriends.org/dbpf/dbpf.asp) — association Pepperfriends (Italie), italien/anglais, base de fiches par espèce et accession ★★★
+  · Droits : **inspiration seule** (© Pepperfriends ; photos des membres)
+  · Ce qu'on y prend : des dizaines d'espèces sauvages et d'accessions documentées avec numéros PI/GRIF, description botanique, observations de culture et beaucoup de photos (fleurs face/revers, fruits, port) — bien plus riche que n'importe quelle boutique. Graines disponibles via l'association.
+- [IPK Gatersleben — GBIS (Genebank Information System)](https://gbis.ipk-gatersleben.de/) — Leibniz-Institut IPK, Allemagne, anglais/allemand, banque de ressources génétiques ★★★
+  · Droits : données publiques (conditions IPK) — **inspiration seule** pour les textes
+  · Ce qu'on y prend : accessions de Capsicum avec origine et passeport ; commande de petites quantités de graines possible pour la recherche/amateurs éclairés.
+- [USDA GRIN-Global — recherche d'accessions](https://npgsweb.ars-grin.gov/gringlobal/search) — USDA ARS, anglais, banque de germoplasme ★★★
+  · Droits : domaine public (USDA)
+  · Ce qu'on y prend : numéros PI, origine géographique et données d'évaluation des accessions — pour ne pas prendre le nom donné par un vendeur pour une variété définie (ex. flexuosum PI631154).
+- [World Vegetable Center (WorldVeg / ex-AVRDC)](https://avrdc.org/) — institut international, Taïwan, anglais ★★
+  · Droits : © WorldVeg — **inspiration seule**
+  · Ce qu'on y prend : plus grande collection publique de Capsicum au monde, publications sur la sélection et les maladies ; le site a renvoyé 403 lors de la première campagne, il répond aujourd'hui.
+- [World Flora Online](https://www.worldfloraonline.org/) — consortium WFO, anglais, base taxonomique ★★
+  · Droits : CC BY (données) · Ce qu'on y prend : vérification des noms d'espèces en complément de Kew et GRIN.
+- [PhytoKeys (Pensoft)](https://phytokeys.pensoft.net/) — revue de taxonomie botanique en accès libre, anglais ★★
+  · Droits : articles CC BY · Ce qu'on y prend : la monographie Capsicum et les descriptions d'espèces nouvelles (ex. *C. tovarii*, espèces brésiliennes).
+- [PubMed](https://pubmed.ncbi.nlm.nih.gov/) et [PubMed Central](https://pmc.ncbi.nlm.nih.gov/) — NIH/NLM, anglais ★★★
+  · Droits : notices domaine public ; articles selon leur licence · Ce qu'on y prend : remonter aux publications originales plutôt qu'aux articles horticoles de seconde main (voir les études CC BY citées dans nutrition, lumière, pollinisation, science du piquant).

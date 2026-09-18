@@ -25,3 +25,12 @@
 - [Le potager du paresseux : jardiner sans efforts avec du foin](https://www.econologie.com/potager-paresseux-jardiner-sans-efforts-avec-foin/) — sur la méthode de Didier Helmstetter (Alsace), français, article
   · Droits : **inspiration seule** (droits d'auteur standards)
   · Ce qu'on y prend : la phénoculture — 20-30 cm de foin de prairie naturelle, aucun travail du sol ni engrais ni pesticide, un seul intrant qui nourrit la vie du sol.
+
+## Apports de la bibliothèque ChatGPT (2026-09-18)
+
+Sources remontées par le propriétaire depuis ses recherches ChatGPT ; chaque URL a été rouverte ici avant citation (paramètre `utm_source=chatgpt.com` retiré).
+
+- [Fatalii Seeds — présentation](https://fataliiseeds.net/about-us/) — Jukka Kilpinen, Finlande ★★★ · Droits : **inspiration seule** · Ce qu'on y prend : le parcours d'un sélectionneur amateur devenu semencier, en saison courte.
+- [Tummelsta Chili](https://tummelstachili.com/) — Suède ★★ · Droits : **inspiration seule** · Ce qu'on y prend : 500 variétés produites en Suède — la preuve qu'on peut produire des graines de piment en climat froid.
+- [Welsh Dragon Chilli](https://welshdragonchilli.weebly.com/) — Chris Fowler, Pays de Galles ★★ · Droits : **inspiration seule** · Ce qu'on y prend : un amateur qui crée des variétés (Sugar Rush Peach) depuis 2008.
+- Forums communautaires : [Chili-Pepper.de](https://chili-pepper.de/) (Allemagne), [Chili Foorumi](https://chilifoorumi.fi/) (Finlande), Reddit r/HotPeppers — témoignages, à recouper.

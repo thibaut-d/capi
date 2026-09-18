@@ -85,3 +85,14 @@
 ## Notes
 
 - Pas d'image réutilisable identifiée pour ce domaine (les protocoles de greffe et de croisement s'illustrent mieux avec des schémas originaux que des photos ; Wikimedia Commons n'a pas été exploré spécifiquement pour ce domaine faute de résultat pertinent en amont).
+
+## Apports de la bibliothèque ChatGPT (2026-09-18)
+
+Sources remontées par le propriétaire depuis ses recherches ChatGPT ; chaque URL a été rouverte ici avant citation (paramètre `utm_source=chatgpt.com` retiré).
+
+- [Unilateral incompatibility in Capsicum (Solanaceae): occurrence and taxonomic distribution](https://pmc.ncbi.nlm.nih.gov/articles/PMC4242164/) — Onus & Pickersgill, *Annals of Botany* 94(2) : 289-295, 2004, anglais, étude ★★★ · [DOI 10.1093/aob/mch139](https://doi.org/10.1093/aob/mch139) · [notice PubMed](https://pubmed.ncbi.nlm.nih.gov/15229125/)
+  · Droits : article en accès libre sur PMC (© Annals of Botany Company) — **inspiration seule** pour le texte, faits citables
+  · Vérification : PMC affiche un reCAPTCHA aux robots ; métadonnées et résumé lus via l'outil PubMed.
+  · Ce qu'on y prend : premier croisement systématique de toutes les espèces disponibles du genre ; l'incompatibilité unilatérale est confirmée dans le complexe *C. pubescens* (pubescens, eximium, cardenasii) : le pistil des espèces auto-incompatibles (ou proches) bloque le pollen des espèces autocompatibles, pas l'inverse. Base sérieuse pour renseigner « autofertile / auto-incompatible / se croise avec » dans les fiches, et pour expliquer pourquoi rocoto × annuum ne marche pas dans un sens.
+- [Going to Seed](https://goingtoseed.org/) — sélection participative et « landraces », anglais ★ · Droits : **inspiration seule** · Ce qu'on y prend : philosophie de la sélection amateur par mélange de populations, à recouper.
+- Reddit r/pepperbreeding — observations empiriques de sélectionneurs amateurs ; jamais une preuve, à recouper.
