@@ -500,3 +500,37 @@ Ce que l'hémisphère Sud montre :
   Perth, Adélaïde sont E1 ; Brisbane et Durban hors périmètre (subtropical humide chaud).
 - **Aucune combinaison nouvelle** : les dix zones absorbent l'hémisphère Sud. Ce qui change est le
   calendrier, pas la typologie.
+
+## Japon (2026-09-19) — test hors marché
+
+Le Japon n'est pas un marché de l'app (langues fr/en/de/es/it), mais c'est un grand pays du piment
+(shishito, togarashi, culture de plein champ et de serre) et un climat de mousson que ni l'Europe
+ni l'Amérique ne montrent : 13 villes pour tester la typologie.
+
+| Ville | GDD10 avr-oct | mois Tn ≥ 12 | Tn mois chaud | Tx | Tn mois froid | Cases | Modificateurs | Zone | Remarque |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Kushiro | 735 | 3 | 15.7 (Aug) | 21.5 | -9.8 | E3 × H2 | — | 8 Nordique et continental frais | brouillard estival, E3 × H2 |
+| Sapporo | 1352 | 4 | 19.1 (Aug) | 26.4 | -6.4 | E2 × H2 | — | 7 Continental à été chaud et court | Hokkaido : E2 × H2, nuits 19 en août |
+| Morioka | 1566 | 4 | 19.8 (Aug) | 28.4 | -5.2 | E2 × H2 | — | 7 Continental à été chaud et court |  |
+| Sendai | 1830 | 4 | 21.6 (Aug) | 28.2 | -1.3 | E1 × H1 | nuits chaudes | 2 Subtropical humide et méditerranéen intérieur | E1 par les nuits (21,6) avec 1 830 |
+| Nagano | 1916 | 4 | 21.5 (Aug) | 31.1 | -3.9 | E1 × H1 | nuits chaudes | 2 Subtropical humide et méditerranéen intérieur | 418 m, E1 × H1 |
+| Niigata | 2130 | 6 | 23.3 (Aug) | 30.8 | -0.1 | E1 × H1 | nuits chaudes | 2 Subtropical humide et méditerranéen intérieur | neige l'hiver, été chaud |
+| Tokyo | 2416 | 6 | 23.5 (Aug) | 31.3 | 1.2 | E1 × H1 | nuits chaudes | 2 Subtropical humide et méditerranéen intérieur | nuits d'août 23,5 : au-delà du seuil de stérilité du pollen |
+| Nagoya | 2609 | 6 | 24.7 (Aug) | 33.2 | 1.1 | E1 × H1 | nuits chaudes, nuits > 24 °C : pollen | 2 Subtropical humide et méditerranéen intérieur | nuits 24,7 |
+| Hiroshima | 2658 | 6 | 25.1 (Aug) | 32.8 | 1.6 | E1 × H1 | nuits chaudes, nuits > 24 °C : pollen | 2 Subtropical humide et méditerranéen intérieur | nuits 25,1 |
+| Fukuoka | 2716 | 6 | 25.4 (Aug) | 32.5 | 3.9 | E1 × H1 | nuits chaudes, nuits > 24 °C : pollen | 2 Subtropical humide et méditerranéen intérieur | nuits 25,4 |
+| Osaka | 2765 | 6 | 25.8 (Aug) | 33.7 | 3 | E1 × H1 | nuits chaudes, nuits > 24 °C : pollen | 2 Subtropical humide et méditerranéen intérieur | nuits 25,8 |
+| Kagoshima | 2967 | 8 | 26 (Aug) | 32.7 | 4.9 | E1 × H1 | nuits chaudes, nuits > 24 °C : pollen | 2 Subtropical humide et méditerranéen intérieur | nuits 26, H0 limite |
+| Naha | 3500 | 12 | 27 (Jul) | 31.9 | 14.9 | E1 × H0 | nuits chaudes, nuits > 24 °C : pollen | hors périmètre | hors périmètre : subtropical / tropical |
+
+Ce que le Japon montre :
+
+- **La typologie tient** : Hokkaido (Sapporo, Morioka) tombe en zone 7 « continental à été chaud
+  et court », comme Montréal ; Kushiro (brouillard) en zone 8 ; tout le Honshu central et
+  méridional en zone 2, comme New York ou Atlanta.
+- **Le mois le plus chaud est août**, pas juillet : la règle « Tn du mois le plus chaud » (et non
+  « Tn de juillet ») est nécessaire, et la formulation de la grille est corrigée en conséquence.
+- **Les nuits chaudes dominent** : Tokyo 23,5 °C, Osaka 25,8, Kagoshima 26 en août — au-delà du
+  seuil de 24 °C la nuit où le pollen devient stérile (Ontario). Au Japon comme dans le Sud-Est
+  américain, la contrainte d'été n'est pas le manque de chaleur mais l'excès nocturne et l'humidité
+  de la saison des pluies (tsuyu, juin-juillet) ; le modificateur « nuits > 24 °C » est ajouté.

@@ -1,6 +1,6 @@
 # Zones climatiques du guide : la typologie affinée
 
-Version 3 — 2026-09-18, complétée le 2026-09-19 (v2 : neuf zones sur les villes européennes ; v3 : dix zones après extension à 53 villes du Canada et des États-Unis, 49 villes européennes de plus, puis 30 villes de l'hémisphère Sud avec le calendrier inversé — 186 villes de référence). Fondée sur deux notes :
+Version 3 — 2026-09-18, complétée le 2026-09-19 (v2 : neuf zones sur les villes européennes ; v3 : dix zones après extension à 53 villes du Canada et des États-Unis, 49 villes européennes de plus, puis 30 villes de l'hémisphère Sud avec le calendrier inversé, et 13 villes du Japon en test hors marché — 199 villes de référence). Fondée sur deux notes :
 [climate-typology-notes.md](climate-typology-notes.md) (systèmes de zonage, seuils du piment) et
 [climate-reference-cities.md](climate-reference-cities.md) (50 villes de référence chiffrées,
 [CSV](climate-reference-cities.csv)). Sources de données embarquables :
@@ -47,7 +47,7 @@ Sur 50 villes de Palerme à Fairbanks (normales 1991-2020, Wikipédia citant les
 < 15,5 °C, Ontario ; première récolte mûre autour de 1 000 degrés-jours °C base 10-11 après
 plantation, OSU EM 9305 — unités à revérifier dans la source, qui travaille en °F) :
 
-| Case | GDD10 des sept mois centrés sur l'été (avril-octobre au nord, octobre-avril au sud) | Tn du mois le plus chaud (juillet / janvier) | Ce que ça impose |
+| Case | GDD10 des sept mois centrés sur l'été (avril-octobre au nord, octobre-avril au sud) | Tn du mois le plus chaud (juillet ou août au nord, janvier ou février au sud) | Ce que ça impose |
 | --- | --- | --- | --- |
 | **E1 — Été chaud** | ≥ 2 000, ou ≥ 1 800 avec Tn du mois chaud ≥ 19 °C | typiquement ≥ 19 °C (Sacramento : 15) | toute variété, y compris tardives et *C. chinense* ; le problème devient la chaleur (> 32-35 °C) et l'eau |
 | **E2 — Été tempéré** | 1 250-2 000 | typiquement 13-18 °C | précoces et mi-saison (60-85 jours après plantation) ; tardives seulement sous abri ou en pot rentré |
@@ -57,8 +57,8 @@ plantation, OSU EM 9305 — unités à revérifier dans la source, qui travaille
 La température des nuits du mois le plus chaud ne fait pas la case (révision du 2026-09-18 après les villes
 nord-américaines : Sacramento mûrit tout avec des nuits à 15 °C grâce à ses journées à 33 °C) ; elle
 est un **modificateur** : « nuits fraîches » sous 15 °C au mois le plus chaud (nouaison plus lente, fruits déformés,
-choisir des variétés tolérantes), « nuits chaudes » à partir de 21 °C (pollen stérile au-dessus de
-24 °C la nuit, Ontario).
+choisir des variétés tolérantes), « nuits chaudes » à partir de 21 °C, et « nuits > 24 °C » quand le mois le plus chaud dépasse ce seuil
+(pollen stérile, Ontario) — Tokyo, Osaka, Kagoshima, Houston.
 
 Sous-cas de E2/E3 : **« chaud mais court »** (Tn juillet ≥ 16 °C mais < 160 jours sans gel :
 Québec, Ontario, Minnesota) — précoces mais vigoureuses, croissance rapide, tunnel qui multiplie le
@@ -82,12 +82,12 @@ reconnaît. Exemples tirés du jeu de villes.
 | # | Zone | Cases | Villes de référence | Le problème du piment |
 | --- | --- | --- | --- | --- |
 | 1 | **Méditerranéen littoral** | E1 × H0 | Nice, Palerme, Athènes, Split, Lisbonne, Palma, Naples, Bari, Cagliari, Séville (chaud) ; Sud : Sydney, Perth, Adélaïde, Buenos Aires, Montevideo, Córdoba, Le Cap | chaleur, eau, coup de soleil ; hivernage dehors possible |
-| 2 | **Subtropical humide et méditerranéen intérieur** | E1 × H1 | Marseille, Rome, Barcelone, Madrid, Saragosse (steppique : eau), Milan, Bologne, Venise, Florence, Ajaccio, Thessalonique ; Mendoza ; New York, Philadelphie, Washington, Sacramento, Albuquerque ; variante chaude : Atlanta, Charlotte, Raleigh, Nashville | été chaud, mais gel l'hiver : rentrer ou annuelle ; humidité (Pô, côte est) ou eau (Madrid, Sacramento) |
+| 2 | **Subtropical humide et méditerranéen intérieur** | E1 × H1 | Marseille, Rome, Barcelone, Madrid, Saragosse (steppique : eau), Milan, Bologne, Venise, Florence, Ajaccio, Thessalonique ; Mendoza ; Tokyo, Osaka, Sendai, Nagano (nuits > 24 °C, mousson) ; New York, Philadelphie, Washington, Sacramento, Albuquerque ; variante chaude : Atlanta, Charlotte, Raleigh, Nashville | été chaud, mais gel l'hiver : rentrer ou annuelle ; humidité (Pô, côte est) ou eau (Madrid, Sacramento) |
 | 3 | **Océanique à été doux** | E2 × H0-H1, humide | Bordeaux, Biarritz, Saint-Jacques, Nantes ; Porto et Bilbao (H0) ; Portland (Oregon) ; Sud : Melbourne, Auckland, Valparaíso (H0) | précoces et mi-saison ; humidité et maladies ; Espelette est ici |
 | 4 | **Tempéré de plaine** | E2 × H1 | Paris, Lyon, Strasbourg, Dijon, Toulouse, Grenoble, Francfort, Genève, Graz, Prague, Bratislava, Zagreb, Ljubljana, Sofia, Turin, Bolzano, Clermont-Ferrand, Chambéry, Boston ; variante continentale sèche : Vienne, Budapest, Belgrade, Bucarest, Valladolid, Boise ; Sud : Canberra, Santiago (sec, nuits fraîches), Johannesburg (1 750 m) | la saison courte classique : sol à 15-16 °C, gelées tardives, récolte avant la première gelée |
 | 5 | **Océanique frais** | E3 × H0-H1, humide, « long mais frais » | Brest, Plymouth, Dublin, Amsterdam, Bruxelles, Lille, Copenhague, Londres, Manchester, Hambourg, Cologne ; Seattle, Vancouver, Victoria, San Francisco (E3 × H0) ; Sud : Hobart, Launceston, Ballarat, Wellington, Christchurch, Dunedin, Concepción, Temuco (nuits 9 °C) | la chaleur manque : abri passif, mur, précoces tolérantes aux nuits fraîches |
 | 6 | **Moyenne montagne** | E3 × H1-H2, altitude | Le Puy, Aurillac, Épinal, Innsbruck, Munich et Zurich (plateaux, 520-560 m), Gap (1 369 mais nuits à 13,8 °C) ; Kelowna, Spokane (plateaux secs à nuits fraîches) | nuits fraîches tout l'été, gel tardif : cloche, tunnel, pots, précoces ; écarts énormes entre stations |
-| 7 | **Continental à été chaud et court** | E2 × H2 | Montréal, Ottawa, Toronto, Minneapolis, Burlington, Detroit, Cleveland, Milwaukee, Pittsburgh, Buffalo, Billings, Denver (1 600 m) ; en Europe seulement Kiev et l'est | démarrage très précoce, plantation 14 j après le gel, tunnel ×3-6, précoces vigoureuses |
+| 7 | **Continental à été chaud et court** | E2 × H2 | Montréal, Ottawa, Toronto, Minneapolis, Burlington, Detroit, Cleveland, Milwaukee, Pittsburgh, Buffalo, Billings, Denver (1 600 m) ; Sapporo, Morioka (Hokkaido, nord du Honshu) ; en Europe seulement Kiev et l'est | démarrage très précoce, plantation 14 j après le gel, tunnel ×3-6, précoces vigoureuses |
 | 8 | **Nordique et continental frais** | E3 × H2 (jours longs en Scandinavie) | Helsinki, Stockholm, Oslo, Malmö, Varsovie, Cracovie, Gdańsk, Riga, Vilnius, Tallinn, Berlin, Dresde, Stuttgart, Luxembourg ; Winnipeg, Regina, Saskatoon, Edmonton, Québec, Halifax, Fargo, Duluth, Portland (Maine) | été court et frais, jours de 17-19 h : serre courante, précoces seulement, modèle Fatalii |
 | 9 | **Subarctique et subpolaire** | E4 × H1-H2 | Rovaniemi, Oulu, Luleå, Tromsø, Trondheim, Bergen, Reykjavik, Inverness, Édimbourg, Belfast, Cork, Fairbanks, Anchorage, Whitehorse ; Calgary (1 045 m), Thunder Bay, St. John's, Yellowknife ; Sud : Puerto Montt, Invercargill, Queenstown, Bariloche, Punta Arenas, Ushuaia | intérieur ou serre ; dehors en pot par beau temps ; jamais de pleine terre |
 | 10 | **Continental à été chaud** | E1 × H2 | Chicago, Kansas City, St. Louis, Omaha, Salt Lake City ; en Europe : sud de l'Ukraine, nord de la Bulgarie (à vérifier) | toute variété mûrit dehors (nuits 20-22 °C), mais rentrer obligatoire en intérieur chauffé ; gel jusqu'en avril, dès octobre |
