@@ -247,7 +247,7 @@ espagnol. Recherche via Consensus (Semantic Scholar/Scopus), PubMed, CrossRef (D
 Unpaywall, Europe PMC ; texte intégral lu quand un PDF ouvert existait (3 PDF enregistrés hors git :
 Toboso-Chavero 2021, Altema 2022, Purdue HO-255-W), sinon résumé seul — MDPI et ASHS bloquent
 toujours l'accès direct (403 ; le texte de Yeo 2023 a pu être lu via un proxy de lecture, pas celui de
-Camposeco 2018), Springer n'expose que le résumé. 31 sources nouvelles (17 études niveau A,
+Camposeco 2018), Springer n'expose que le résumé. 32 sources nouvelles (18 études niveau A,
 3 institutions niveau B, 11 fabricants/praticiens niveau D), placées page par page dans les
 `sources.md` de : `cultiver-en-coco/`, `comprendre-la-fibre-de-coco/`, `tamponner-la-coco/`,
 `coco-et-perlite/`, `coco-trop-seche/`, `coco-trop-humide/`, `fertiliser-en-coco/`, `ec-en-coco/`,
@@ -324,6 +324,12 @@ Camposeco 2018), Springer n'expose que le résumé. 31 sources nouvelles (17 ét
     culture » comme position de praticien, en face de Pepperworld et des études ci-dessus : le
     désaccord porte en réalité sur le *pilotage* (arrosage fréquent avec runoff vs cycle sec/mouillé),
     pas sur le substrat.
+
+11. **Seuil d'arrosage chiffré sur poivron en coco** (complément après connexion du compte Consensus) :
+    Betancourt-Flores & Soto-Bravo 2026 (*Agronomía Mesoamericana*, Costa Rica, texte lu) — dalles de coco de
+    18,2 L, arrosage déclenché à 11 %, 22 % ou 32 % d'eau perdue : 4,94 / 4,58 / 4,10 kg de poivron par plante,
+    efficience de l'eau 21,5 / 20,8 / 13,6 kg/m³, EC jamais critique. Les deux premiers seuils sont équivalents,
+    le troisième pénalise nettement — règle simple pour le guide : **arroser avant 20-30 % d'eau perdue**.
 
 Sources cherchées mais non retenues : Pellicer Botía & Pérez Gómez 2000 (*Agrícola Vergel* 227,
 poivron sur perlite, laine de roche et fibre de coco, Espagne) — notice Dialnet sans texte ni résumé ;

@@ -35,3 +35,8 @@ tourbe, mais nuancent — **un coco vraiment sec se réhumecte mal en un seul ar
 - [Choi, Choi & Lee 2013 — Non-drainage irrigation scheduling in coir substrate hydroponic system for tomato cultivation by a frequency domain reflectometry sensor](https://doi.org/10.1079/ejhs.2013/3930441) — *European Journal of Horticultural Science* 2013:132-143 (volume non renseigné par CrossRef), Corée, anglais, étude ★★★ · Niveau A (résumé lu, hors piment)
   · Droits : **inspiration seule** (© Ulmer/ISHS)
   · Ce qu'on y prend : tomates en coco pilotées à la sonde d'humidité **sans aucun drainage** — à 40-50 % d'eau dans le substrat, plus aucun effluent mais croissance significativement réduite et **24-26 % de fruits atteints de pourriture apicale** ; à 60 % le drainage s'arrête de lui-même en plante adulte ; recommandation : 40-50 % en jeune plant puis 60-70 %. Chiffre concret de ce que coûte une coco maintenue « trop sèche » pour économiser l'eau — la nécrose apicale (calcium) est le premier symptôme, avant le flétrissement.
+
+### Complément Consensus (2026-09-19)
+
+- [Betancourt-Flores & Soto-Bravo 2026, *Agronomía Mesoamericana* 37](https://doi.org/10.15517/9vvdjh52) — voir la fiche complète dans `frequence-d-arrosage-en-coco/sources.md` · Niveau A · CC BY-NC-ND 4.0 · **poivron en dalles de coco**
+  · Ce qu'on y prend pour cette page : le seuil chiffré de « trop sèche » pour un poivron en coco — laisser le substrat perdre 32 % de son eau (≈ 53 % d'humidité volumique, 7,5 kPa) réduit surface foliaire, matière sèche et rendement (4,10 contre 4,94 kg/plante) ; à 22 % (≈ 61 %) rien n'est perdu. Le pot « très léger » du message enfant correspond à ce troisième palier.

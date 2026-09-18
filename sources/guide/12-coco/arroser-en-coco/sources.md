@@ -29,3 +29,8 @@
 - [Cocopeat Coir Method](https://www.chillihead.co.za/Cocopeat-Coir-Method) — Chillihead, anglais, fiche technique
   · Droits : **inspiration seule** (© Chillihead, usage personnel)
   · Ce qu'on y prend : geste d'arrosage pour semis en coco — humide au toucher, jamais détrempé ; eau de pluie/source préférable à l'eau chlorée du robinet.
+
+### Complément Consensus (2026-09-19)
+
+- [Betancourt-Flores & Soto-Bravo 2026, *Agronomía Mesoamericana* 37](https://doi.org/10.15517/9vvdjh52) — voir la fiche complète dans `frequence-d-arrosage-en-coco/sources.md` · Niveau A · CC BY-NC-ND 4.0 · **poivron en dalles de coco**
+  · Ce qu'on y prend pour cette page : sur poivron en coco, arroser dès 11 % d'eau perdue (petites doses fréquentes) ou à 22 % (doses doublées, moins fréquentes) donne le même rendement ; attendre 32 % coûte −17 % de rendement et −37 % d'efficience de l'eau, sans que l'EC bouge — c'est le manque d'eau qui pénalise, pas les sels. Confirme la règle « petits arrosages fréquents » de Coco For Cannabis avec une marge chiffrée.
