@@ -1,6 +1,6 @@
 # Plan officiel du guide de la culture des piments
 
-Version 1.4 — 2026-09-18 (v1.3 le même jour ; v1.4 ajoute la typologie des zones climatiques à la place de toute page régionale, marquée ◈, affinée en dix zones sur données puis étendue au monde entier en quatorze zones le 2026-09-19 ([climate-zones.md](climate-zones.md)) ; v1.0 le 2026-09-17 ; v1.1 intègre la [revue des sources](sources-catalogue.md), ajouts marqués ◆ ; v1.2 complète les modes de culture exotiques, ajouts marqués ◇ ; v1.3 comble les trous révélés par le tri des [fiches brouillon](draft-cards-inventory.md), ajouts marqués ◈). Document de référence pour `content/pages/`, `content/paths/` et
+Version 1.5 — 2026-09-19 (v1.5 ajoute l'axe « production derrière une fenêtre sans LED », marqué ⌂ : une collection sur preuves, le parcours Baie vitrée réordonné, la page « Produire des fruits derrière une baie vitrée » réécrite d'après [window-production-notes.md](window-production-notes.md) ; v1.4 le 2026-09-18 ; v1.3 le même jour ; v1.4 ajoute la typologie des zones climatiques à la place de toute page régionale, marquée ◈, affinée en dix zones sur données puis étendue au monde entier en quatorze zones le 2026-09-19 ([climate-zones.md](climate-zones.md)) ; v1.0 le 2026-09-17 ; v1.1 intègre la [revue des sources](sources-catalogue.md), ajouts marqués ◆ ; v1.2 complète les modes de culture exotiques, ajouts marqués ◇ ; v1.3 comble les trous révélés par le tri des [fiches brouillon](draft-cards-inventory.md), ajouts marqués ◈). Document de référence pour `content/pages/`, `content/paths/` et
 `content/collections/`. Retravaillé à partir du plan en 32 rubriques (fichier `ideas/catalogue_organisation_ideas.md`, supprimé le 2026-09-18 après intégration)
 du propriétaire, du plan en 21 chapitres (obsolète) et de la [lecture critique](knowledge-base-organisation.md).
 Il se conforme à la [vision](../product/vision.md) : le guide est un livre secondaire par rapport au
@@ -516,7 +516,7 @@ Légende des listes : `Titre · niveau · portée`.
 
 - Cultiver derrière une baie vitrée · 1 · 🌶
 - Démarrer des plants derrière une baie vitrée · 1 · ★
-- Produire des fruits derrière une baie vitrée · 2 · 🌶
+- Produire des fruits derrière une baie vitrée ⌂ · 2 · 🌶 — *quatre marches distinctes (fleurir, nouer, grossir, mûrir), jamais confondues ; ce qu'on sait variété par variété avec son niveau de preuve ; sans LED, sans véranda, sans serre ; synthèse et données dans [window-production-notes.md](window-production-notes.md) et [window-production-evidence.json](window-production-evidence.json)*
 - Cultiver sous LED · 1 · ★
 - Cultiver sur une étagère · 1 · ★
 - Cultiver en tente · 1 · ★
@@ -924,7 +924,7 @@ histoire** · **Devenir sélectionneur** (bouturage, hybridation) — composés 
 | --- | --- | --- |
 | **Étagère LED** | environment shelf, light led | Cultiver sur une étagère → Quelle puissance de LED ? → Distance entre lampe et plante → Durée d'éclairage → Conduire un piment sous étagère → Taille pour limiter la hauteur → Polliniser sous LED → Consommation électrique → Trop de lumière → Pas assez de lumière |
 | **Tente LED** | environment tent | Cultiver en tente → Choisir une tente → Ventilation et brassage → Extraction d'air → Humidité de l'air → VPD → Conduire un piment sous LED → Sécurité électrique et eau |
-| **Baie vitrée** | light window, pas de led | Cultiver derrière une baie vitrée → Orientation d'une fenêtre → Lumière derrière une vitre → Survivre ou produire → Démarrer des plants derrière une baie vitrée → Produire des fruits derrière une baie vitrée → Vibrer les fleurs → Hiverner un piment |
+| **Baie vitrée** | light window, pas de led | Cultiver derrière une baie vitrée → Orientation d'une fenêtre → Lumière derrière une vitre → Survivre ou produire → Démarrer des plants derrière une baie vitrée → Produire des fruits derrière une baie vitrée → Vibrer les fleurs → Chute des fleurs → Pas assez de lumière → Hiverner un piment → *(collection ⌂ : piments qui produisent derrière une fenêtre, sans LED)* |
 | **Terreau** | medium pottingMix | Cultiver en terreau → Choisir son terreau → Arroser en terreau → Le test du poids du pot → Fertiliser en terreau → Quand rempoter ? → Réutiliser le terreau |
 | **Coco** | medium coco / cocoPerlite | Cultiver en coco → Coco et perlite → Préparer la coco → Fertiliser en coco → Plagron Cocos A+B → EC en coco → Arroser en coco → Mesurer le runoff → Accumulation de sels → Rincer la coco → Culture en coco par mèches → Réutiliser la coco |
 | **Living soil** | medium livingSoil / noTill | Qu'est-ce que le living soil ? → Pourquoi le sol vivant ? Trois motivations → Sol vivant pour piments : ce qui change → Les erreurs du débutant → *(selon l'approche : Sol vivant à petit budget · Sol vivant premium)* → Nourrir le sol plutôt que la plante → Construire un living soil → Choisir le volume du bac → Arroser un living soil → La règle des 5–10 % → Reconnaître un sol en bonne santé → Top-dressing → Catalogue des amendements → Ramasser sans ramener de parasites → Compost → Vermicompost → Pourquoi pailler ? → Couverts végétaux → Le calendrier d'un sol vivant → Jaunissement en sol vivant → Réamender un living soil → Faut-il analyser son sol ? → No-till → Sol vivant et hivernage → Un sol qui produit depuis cinq ans |
@@ -948,6 +948,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | Piments pour petits pots | `scores.smallContainer ≥ 4`, tri `smallContainer` |
 | Piments pour étagère basse | `plant.heightCm.min ≤ 50` ou `traits.pruningTolerance = high`, tri hauteur |
 | Piments pour lumière limitée | `traits.lightNeed ∈ {low, medium}` |
+| Piments qui produisent derrière une fenêtre, sans LED ⌂ | `evidence.windowProduction.grade ∈ {A, B, C}`, tri grade puis nombre d'événements F/N/G/M démontrés ; l'intro dit le statut : « observés chez des cultivateurs, pas classés » ; chaque carte montre le grade, la chaîne F/N/G/M, `winterEvidence` et la réserve ([window-production-notes.md](window-production-notes.md)) — jamais une liste écrite à la main, jamais un grade déduit d'un vendeur |
 | Piments pour saison courte | `traits.shortSeason ≥ medium`, tri `earliness` |
 | Piments pour nuits fraîches (océanique, montagne) ◈ | `traits.coldTolerance ≥ medium` (tolérance aux nuits fraîches, variétale et continue — Rajametov 2021), tri `earliness` |
 | Piments pour climat méditerranéen (chaleur et sécheresse) ◈ | `traits.heatTolerance ≥ medium` et `traits.droughtTolerance ≥ medium` |

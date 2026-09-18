@@ -14,6 +14,12 @@ lumineux… — et c'est le moteur qui produit le verdict pour *chaque setup de 
 section « Modes de culture » du prompt de recherche reste utile comme *source* : l'agent qui
 convertit en JSON en déduit les traits, sans recopier les verdicts.
 
+**Ajout du 2026-09-19 (v2.1)** : un bloc optionnel `evidence` (§ 4.5) porte des **preuves
+observées** par scénario — premier scénario : `windowProduction`, la production de fruits derrière
+une fenêtre sans LED ([window-production-notes.md](window-production-notes.md)). Ce n'est ni un
+score ni un verdict : le moteur reste seul à juger, mais il peut s'appuyer sur une preuve directe
+quand elle existe, et l'écran dit alors « observé » plutôt que « estimé ».
+
 ## 1. Deux niveaux dans une même fiche
 
 | Niveau | Source | Contenu | Affichage |
@@ -120,6 +126,17 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
     "perennial":        { "value": true }                                                  // peut vivre plusieurs années
   },
   "estimated": ["potMinL", "potRecommendedL", "lightNeed.ppfdMin"],
+
+  // 7 bis — Preuves observées par scénario (optionnel ; § 4.5)
+  "evidence": {
+    "windowProduction": {
+      "grade": "B",                                 // A | B | C | D | E — meilleur grade disponible, « état de la documentation »
+      "events": ["F", "N", "G", "M"],               // événements démontrés derrière fenêtre sans LED
+      "winterEvidence": "none",                     // none | flowering | newFruitSet | fruitGrowth | fruitMaturation | fullCycle
+      "observations": ["obs-pwh-spicemad-2020", "obs-pwh-spicemad-2022"],   // ids de window-production-evidence.json
+      "caveat": { "fr": "Un cultivateur, trois saisons, pays de Galles ; fruits sous-dimensionnés en pot de 9 L" }
+    }
+  },
 
   // 8 — Points forts / faiblesses
   "strengths":  [{ "icon": "trophy", "text": { "fr": "Piquant exceptionnel" } }],
@@ -239,6 +256,33 @@ acceptée par l'utilisateur ↔ `pruningTolerance`. Le résultat est un **verdic
 adaptée » + liste ✅ / ⚠️ / ❌), affiché dans la section Culture de la fiche pour chaque setup de
 l'utilisateur, et dans les recommandations depuis un emplacement.
 
+### 4.5 Le bloc `evidence` : des preuves, pas des verdicts
+
+`evidence` est optionnel et **par scénario**. Chaque scénario est une clé nommée d'après le mode de
+culture qu'il documente ; le premier est `windowProduction` (mode `WINDOW_NATURAL_LIGHT_PRODUCTION`,
+[window-production-notes.md](window-production-notes.md)). Règles :
+
+- **`grade`** : le meilleur grade disponible dans les observations liées (A preuve directe forte ·
+  B preuve directe limitée · C recommandation institutionnelle ou professionnelle · D plausibilité ·
+  E preuve indirecte expérimentale). Un E seul ne donne jamais un grade supérieur à E ; un D seul
+  n'a pas lieu d'être écrit (c'est ce que le moteur dérive des traits).
+- **`events`** : sous-ensemble ordonné de `F` (floraison), `N` (nouvelle nouaison), `G` (le fruit
+  grossit), `M` (fruit mûr), démontrés dans les conditions du scénario. Jamais déduits l'un de
+  l'autre.
+- **`winterEvidence`** : meilleur événement démontré en période sombre. « Fruits mûrs en décembre
+  sur une plante nouée l'été » = `fruitMaturation`, pas `newFruitSet`.
+- **`observations`** : identifiants d'observations du fichier de données du scénario
+  (`docs/content/window-production-evidence.json`, futur `content/evidence/<scenario>.json`) ; le
+  validateur vérifie qu'ils existent et que `grade`, `events`, `winterEvidence` ne dépassent pas
+  ce que les observations liées contiennent.
+- **`caveat`** : la réserve en une phrase, obligatoire dès que `grade` ≤ B ou qu'un seul cultivateur
+  porte la preuve. Elle s'affiche avec le grade, jamais séparément.
+- Le bloc est **absent** quand aucune observation A-C n'existe : le moteur dérive alors la
+  plausibilité D des traits et l'écran affiche « estimé ». Il n'y a pas de valeur « inconnu ».
+- Le moteur, pour un setup de ce mode, combine dans cet ordre : preuve directe A-C → plausibilité
+  D par les traits → jamais E seul ; le verdict dit laquelle des trois parle. Le comparateur montre
+  grade et chaîne F/N/G/M côte à côte et ne départage pas deux B par un chiffre.
+
 ## 5. Le pipeline de rédaction
 
 1. Le propriétaire lance le [prompt de recherche](prompts/variety-research.md) et obtient l'analyse
@@ -247,7 +291,8 @@ l'utilisateur, et dans les recommandations depuis un emplacement.
    taille), et demander directement le JSON avec le schéma en entrée.
 2. Un agent convertit en `src/content/varieties/<id>.json` : le visuel remplit `label`, `note`,
    `text`, `strengths`, `weaknesses`, `tips`, `closing` ; l'analyse remplit `why`, les valeurs
-   précises des `traits`, `estimated`, `sources`, les `tags`.
+   précises des `traits`, `estimated`, `sources`, les `tags` ; le bloc `evidence` vient des fichiers
+   de preuves par scénario, jamais du prompt de recherche.
 3. Les images sont demandées dans `TODO-IMAGES.md` (Codex) ou trouvées libres de droits, puis
    inscrites au manifeste.
 4. `npm run validate:content` passe ; le rendu est vérifié sur Expo Go par capture.
