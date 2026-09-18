@@ -146,3 +146,28 @@ Publications remontées par le propriétaire ; DOI résolus via CrossRef, notice
 - [Parniani & Haghighi 2022 — The effect of adjusting fruit loading by pruning on the yield and quality of sweet pepper in low light conditions](https://doi.org/10.1016/j.sajb.2022.03.001) — *South African Journal of Botany* 147, anglais, étude ★★ · Niveau A (preuve primaire)
   · Droits : © Elsevier — **inspiration seule** (titre confirmé via CrossRef ; texte non relu)
   · Ce qu'on y prend (note du propriétaire) : compare 6 000 et 14 000 lux et plusieurs charges en fruits ; pertinent pour le scénario baie vitrée / étagère à lumière limitée — en gardant que lux ≠ PPFD et qu'il s'agit de poivron.
+
+## Troisième campagne (2026-09-19) — axe transversal « Tenir bas et produire »
+
+Recherche ciblée sur deux questions : quelles variétés supportent d'être tenues à ≈ 30 cm par la
+taille en restant productives (sans aller jusqu'au bonchi), et comment on taille pour y arriver.
+37 URL (27 relues, 3 PDF), une fiche par URL dans [taille-pour-limiter-la-hauteur/sources.md](taille-pour-limiter-la-hauteur/sources.md) ;
+synthèse, grades A-E et méthode en huit gestes dans [compact-pruning-notes.md](../../../docs/content/compact-pruning-notes.md) ;
+observations structurées dans [compact-pruning-evidence.json](../../../docs/content/compact-pruning-evidence.json).
+Les pages « Pincement », « Topping », « Taille de formation » et « Conduire un piment sous
+étagère » ont reçu un pointeur vers les fiches qui les concernent.
+
+Ce que la campagne change pour le domaine :
+
+- **Aucune étude ne tient un piment à 30 cm et ne mesure sa production** : tout ce qu'on a de direct
+  vient de forums (bonchi, Hot-Pain) et de l'étagère du salon, qui reste à journaliser.
+- Les essais de pincement (Népal 2022-2023, *annuum*) sont convergents : un pincement multiplie les
+  branches, **deux pincements** davantage (+ 69 % de rendement en plein champ), pas avant 30 jours,
+  et chaque geste retarde la floraison (≈ 10 jours par double pincement, 2-4 semaines de retard de
+  récolte selon les praticiens).
+- Trois leviers pour la hauteur, à toujours distinguer : **génétique** (QuickFire 15 cm, Prairie
+  Fire ≤ 30, NuMex 24-34, Pot-a-peño 30-38, Apache **65 cm** en essai RHS), **pot** (NuMex : + 6-7 cm
+  de 0,35 à 1,25 L ; Apache 27 cm en 4 L), **taille** (− 25 à − 50 % sur un ornemental).
+- Par espèce : *annuum* à petits fruits = candidats ; *chinense* à petits fruits = bonne tolérance,
+  repousse lente, plusieurs fleurs par nœud ; *baccatum* = entre-nœuds longs, le plus dur à tenir
+  bas ; gros poivrons = non.

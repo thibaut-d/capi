@@ -1,6 +1,6 @@
 # Plan officiel du guide de la culture des piments
 
-Version 1.5 — 2026-09-19 (v1.5 ajoute l'axe « production derrière une fenêtre sans LED », marqué ⌂ : une collection sur preuves, le parcours Baie vitrée réordonné, la page « Produire des fruits derrière une baie vitrée » réécrite d'après [window-production-notes.md](window-production-notes.md) ; v1.4 le 2026-09-18 ; v1.3 le même jour ; v1.4 ajoute la typologie des zones climatiques à la place de toute page régionale, marquée ◈, affinée en dix zones sur données puis étendue au monde entier en quatorze zones le 2026-09-19 ([climate-zones.md](climate-zones.md)) ; v1.0 le 2026-09-17 ; v1.1 intègre la [revue des sources](sources-catalogue.md), ajouts marqués ◆ ; v1.2 complète les modes de culture exotiques, ajouts marqués ◇ ; v1.3 comble les trous révélés par le tri des [fiches brouillon](draft-cards-inventory.md), ajouts marqués ◈). Document de référence pour `content/pages/`, `content/paths/` et
+Version 1.7 — 2026-09-19 (v1.7 ajoute l'axe « tenir bas et produire », marqué ✂ : bloc `evidence.compactPruning`, collection « étagère basse » triée par levier, page « Taille pour limiter la hauteur » réécrite d'après [compact-pruning-notes.md](compact-pruning-notes.md) ; v1.6 le même jour ajoute le domaine « Superhots », marqué ♨ : ce que le mot veut dire, la course au record, les défis et faux records des réseaux, la graine qui pique déjà, le rappel que le piquant n'est pas tout ; le parcours « Superhots en sécurité » composé, deux collections, les superhots majeurs ajoutés au backlog des variétés — sources dans `sources/guide/33-superhots/sources.md` ; v1.5 ajoute l'axe « production derrière une fenêtre sans LED », marqué ⌂ : une collection sur preuves, le parcours Baie vitrée réordonné, la page « Produire des fruits derrière une baie vitrée » réécrite d'après [window-production-notes.md](window-production-notes.md) ; v1.4 le 2026-09-18 ; v1.3 le même jour ; v1.4 ajoute la typologie des zones climatiques à la place de toute page régionale, marquée ◈, affinée en dix zones sur données puis étendue au monde entier en quatorze zones le 2026-09-19 ([climate-zones.md](climate-zones.md)) ; v1.0 le 2026-09-17 ; v1.1 intègre la [revue des sources](sources-catalogue.md), ajouts marqués ◆ ; v1.2 complète les modes de culture exotiques, ajouts marqués ◇ ; v1.3 comble les trous révélés par le tri des [fiches brouillon](draft-cards-inventory.md), ajouts marqués ◈). Document de référence pour `content/pages/`, `content/paths/` et
 `content/collections/`. Retravaillé à partir du plan en 32 rubriques (fichier `ideas/catalogue_organisation_ideas.md`, supprimé le 2026-09-18 après intégration)
 du propriétaire, du plan en 21 chapitres (obsolète) et de la [lecture critique](knowledge-base-organisation.md).
 Il se conforme à la [vision](../product/vision.md) : le guide est un livre secondaire par rapport au
@@ -550,7 +550,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Pincement ✎ · 1 · ★
 - Topping · 2 · ★
 - Taille de formation · 2 · 🌶
-- Taille pour limiter la hauteur ✎ · 1 · 🌶
+- Taille pour limiter la hauteur ✎ ✂ · 1 · 🌶 — *le piment pousse par fourches ; trois leviers avant les ciseaux (variété, pot, lumière) ; méthode en huit gestes et coût de chaque pincement ; par espèce : annuum petits fruits facile, chinense lent, baccatum à plier ; synthèse et données dans [compact-pruning-notes.md](compact-pruning-notes.md) et [compact-pruning-evidence.json](compact-pruning-evidence.json)*
 - Taille et rendement · 2 · 🌶
 - Taille et précocité · 2 · 🌶
 - Défoliation · 3 · ★
@@ -947,7 +947,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | Collection | Requête (esquisse) |
 | --- | --- |
 | Piments pour petits pots | `scores.smallContainer ≥ 4`, tri `smallContainer` |
-| Piments pour étagère basse | `plant.heightCm.min ≤ 50` ou `traits.pruningTolerance = high`, tri hauteur |
+| Piments pour étagère basse ✂ | `plant.heightCm.min ≤ 50` ou `traits.pruningTolerance = high` ; tri : d'abord ceux qui tiennent la hauteur **sans taille** (C : QuickFire, Prairie Fire, NuMex), puis `evidence.compactPruning.grade` A-B, puis hauteur ; chaque carte dit le **levier** qui produit la hauteur (variété / pot / taille) et le coût de la taille ([compact-pruning-notes.md](compact-pruning-notes.md)) |
 | Piments pour lumière limitée | `traits.lightNeed ∈ {low, medium}` |
 | Piments qui produisent derrière une fenêtre, sans LED ⌂ | `evidence.windowProduction.grade ∈ {A, B, C}`, tri grade puis nombre d'événements F/N/G/M démontrés ; l'intro dit le statut : « observés chez des cultivateurs, pas classés » ; chaque carte montre le grade, la chaîne F/N/G/M, `winterEvidence` et la réserve ([window-production-notes.md](window-production-notes.md)) — jamais une liste écrite à la main, jamais un grade déduit d'un vendeur |
 | Piments pour saison courte | `traits.shortSeason ≥ medium`, tri `earliness` |

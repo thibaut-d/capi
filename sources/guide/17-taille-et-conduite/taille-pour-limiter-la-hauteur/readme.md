@@ -1,6 +1,8 @@
-# Taille pour limiter la hauteur
+# Taille pour limiter la hauteur ✂
 
 Domaine 17 — Taille et conduite · niveau 1 (débutant, l'enfant) · portée piment
+
+*le piment pousse par fourches ; trois leviers avant les ciseaux (variété, pot, lumière) ; méthode en huit gestes et coût de chaque pincement ; par espèce : annuum petits fruits facile, chinense lent, baccatum à plier ; synthèse et données dans [compact-pruning-notes.md](compact-pruning-notes.md) et [compact-pruning-evidence.json](compact-pruning-evidence.json)*
 
 Décrit la taille pour garder un piment compact, utile sous étagère ou sous LED : couper la tige principale à la hauteur voulue. Informations clés : la plante répond en développant des branches latérales plutôt qu'en hauteur. Forme attendue : étapes + schéma avant/après.
 

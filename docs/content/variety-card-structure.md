@@ -16,7 +16,9 @@ convertit en JSON en déduit les traits, sans recopier les verdicts.
 
 **Ajout du 2026-09-19 (v2.1)** : un bloc optionnel `evidence` (§ 4.5) porte des **preuves
 observées** par scénario — premier scénario : `windowProduction`, la production de fruits derrière
-une fenêtre sans LED ([window-production-notes.md](window-production-notes.md)). Ce n'est ni un
+une fenêtre sans LED ([window-production-notes.md](window-production-notes.md)) ; deuxième scénario
+(v2.2, même jour) : `compactPruning`, la tenue à ≈ 30 cm par la taille avec production
+([compact-pruning-notes.md](compact-pruning-notes.md)). Ce n'est ni un
 score ni un verdict : le moteur reste seul à juger, mais il peut s'appuyer sur une preuve directe
 quand elle existe, et l'écran dit alors « observé » plutôt que « estimé ».
 
@@ -135,6 +137,14 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
       "winterEvidence": "none",                     // none | flowering | newFruitSet | fruitGrowth | fruitMaturation | fullCycle
       "observations": ["obs-pwh-spicemad-2020", "obs-pwh-spicemad-2022"],   // ids de window-production-evidence.json
       "caveat": { "fr": "Un cultivateur, trois saisons, pays de Galles ; fruits sous-dimensionnés en pot de 9 L" }
+    },
+    "compactPruning": {
+      "grade": "B",                                 // A | B | C | D | E — meilleur grade disponible
+      "heightHeldCm": 25,                           // hauteur à laquelle la plante a été tenue (null si la source ne la donne pas)
+      "heightLever": "pruning",                     // genetics | pot | pruning | unknown — ce qui a produit cette hauteur
+      "fruitAfterPruning": true,                    // fleurs nouées ou fruits sur la repousse qui suit la taille
+      "observations": ["obs-cpde-golden-limon-8d"], // ids de compact-pruning-evidence.json
+      "caveat": { "fr": "Un cultivateur, bonchi ; repousse en 8 jours, production non chiffrée" }
     }
   },
 
@@ -260,7 +270,9 @@ l'utilisateur, et dans les recommandations depuis un emplacement.
 
 `evidence` est optionnel et **par scénario**. Chaque scénario est une clé nommée d'après le mode de
 culture qu'il documente ; le premier est `windowProduction` (mode `WINDOW_NATURAL_LIGHT_PRODUCTION`,
-[window-production-notes.md](window-production-notes.md)). Règles :
+[window-production-notes.md](window-production-notes.md)), le deuxième `compactPruning` (mode
+`LOW_CANOPY_PRUNED_PRODUCTION`, [compact-pruning-notes.md](compact-pruning-notes.md)). Règles
+communes, puis propres à chaque scénario :
 
 - **`grade`** : le meilleur grade disponible dans les observations liées (A preuve directe forte ·
   B preuve directe limitée · C recommandation institutionnelle ou professionnelle · D plausibilité ·
@@ -279,6 +291,13 @@ culture qu'il documente ; le premier est `windowProduction` (mode `WINDOW_NATURA
   porte la preuve. Elle s'affiche avec le grade, jamais séparément.
 - Le bloc est **absent** quand aucune observation A-C n'existe : le moteur dérive alors la
   plausibilité D des traits et l'écran affiche « estimé ». Il n'y a pas de valeur « inconnu ».
+- **`compactPruning`** remplace `events` / `winterEvidence` par **`heightHeldCm`** (hauteur tenue),
+  **`heightLever`** (`genetics` / `pot` / `pruning` / `unknown` : ce qui a produit la hauteur — une
+  variété naine ou un pot de 0,35 L n'est pas une preuve de tolérance à la taille) et
+  **`fruitAfterPruning`** (fruits noués sur la repousse). Le grade C y est fréquent (hauteur d'essai
+  RHS / AAS / NMSU d'une variété **non taillée**) et s'affiche comme « tient sans taille », jamais
+  comme « supporte la taille ». Le trait `pruningTolerance = high` doit pouvoir citer une observation
+  B ou une justification par l'espèce ; le validateur avertit sinon.
 - Le moteur, pour un setup de ce mode, combine dans cet ordre : preuve directe A-C → plausibilité
   D par les traits → jamais E seul ; le verdict dit laquelle des trois parle. Le comparateur montre
   grade et chaîne F/N/G/M côte à côte et ne départage pas deux B par un chiffre.

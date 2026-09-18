@@ -5,9 +5,9 @@ Vues calculées sur les fiches variétés (docs/content/guide-plan.md §4) : jam
 | Collection | Requête |
 | --- | --- |
 | [Piments pour petits pots](piments-pour-petits-pots/readme.md) | `scores.smallContainer ≥ 4`, tri `smallContainer` |
-| [Piments pour étagère basse](piments-pour-etagere-basse/readme.md) | `plant.heightCm.min ≤ 50` ou `traits.pruningTolerance = high`, tri hauteur |
+| [Piments pour étagère basse ✂](piments-pour-etagere-basse/readme.md) | `plant.heightCm.min ≤ 50` ou `traits.pruningTolerance = high` ; tri : d'abord ceux qui tiennent la hauteur **sans taille** (C : QuickFire, Prairie Fire, NuMex), puis `evidence.compactPruning.grade` A-B, puis hauteur ; chaque carte dit le **levier** qui produit la hauteur (variété / pot / taille) et le coût de la taille ([compact-pruning-notes.md](compact-pruning-notes.md)) |
 | [Piments pour lumière limitée](piments-pour-lumiere-limitee/readme.md) | `traits.lightNeed ∈ {low, medium}` |
-| [Piments qui produisent derrière une fenêtre, sans LED ⌂](piments-qui-produisent-derriere-une-fenetre-sans-led/readme.md) | `evidence.windowProduction.grade ∈ {A, B, C}`, tri grade puis nombre d'événements F/N/G/M démontrés ; l'intro dit le statut : « observés chez des cultivateurs, pas classés » ; chaque carte montre le grade, la chaîne F/N/G/M, `winterEvidence` et la réserve ([window-production-notes.md](window-production-notes.md)) — jamais une liste écrite à la main, jamais un grade déduit d'un vendeur |
+| [Piments qui produisent derrière une fenêtre, sans LED](piments-qui-produisent-derriere-une-fenetre-sans-led/readme.md) | `evidence.windowProduction.grade ∈ {A, B, C}`, tri grade puis nombre d'événements F/N/G/M démontrés ; l'intro dit le statut : « observés chez des cultivateurs, pas classés » ; chaque carte montre le grade, la chaîne F/N/G/M, `winterEvidence` et la réserve ([window-production-notes.md](window-production-notes.md)) — jamais une liste écrite à la main, jamais un grade déduit d'un vendeur |
 | [Piments pour saison courte](piments-pour-saison-courte/readme.md) | `traits.shortSeason ≥ medium`, tri `earliness` |
 | [Piments pour nuits fraîches (océanique, montagne)](piments-pour-nuits-fraiches-oceanique-montagne/readme.md) | `traits.coldTolerance ≥ medium` (tolérance aux nuits fraîches, variétale et continue — Rajametov 2021), tri `earliness` |
 | [Piments pour climat méditerranéen (chaleur et sécheresse)](piments-pour-climat-mediterraneen-chaleur-et-secheresse/readme.md) | `traits.heatTolerance ≥ medium` et `traits.droughtTolerance ≥ medium` |
@@ -21,13 +21,14 @@ Vues calculées sur les fiches variétés (docs/content/guide-plan.md §4) : jam
 | [Les plus précoces · les plus productifs · les plus faciles · les plus compacts · les plus grands · les plus résistants au froid · les plus décoratifs](les-plus-precoces-les-plus-productifs-les-plus-faciles-les-plus-compacts-les-plu/readme.md) | tri sur l'axe ou le trait |
 | [Piments qui résistent à un gel léger](piments-qui-resistent-a-un-gel-leger/readme.md) | `traits.frostTolerance ∈ {light, moderate}` — flexuosum, certains pubescens, eximium ; intro : « rustique ≠ tropical » *(trait à ajouter)* |
 | [Doux et fruités · agrumes · tropicaux · sucrés · fumés · à manger frais](doux-et-fruites-agrumes-tropicaux-sucres-fumes-a-manger-frais/readme.md) | `taste.aromas.tags ∋ …` ; `taste.uses.tags ∋ fresh` |
-| [Doux · modérés · forts · très forts · superhots](doux-moderes-forts-tres-forts-superhots/readme.md) | tranches de `chili.scovilleShu` |
+| [Doux · modérés · forts · très forts · superhots](doux-moderes-forts-tres-forts-superhots/readme.md) | tranches de `chili.scovilleShu` ♨ : doux < 2 500 · modérés 2 500–30 000 · forts 30 000–100 000 · très forts 100 000–1 000 000 · superhots ≥ 1 000 000 (seuil d'usage, pas une norme : voir « Qu'est-ce qu'un superhot ? ») |
+| [Superhots compacts pour étagère LED](superhots-compacts-pour-etagere-led/readme.md) | `chili.scovilleShu.range.min ≥ 1 000 000` et `scores.smallContainer ≥ 3` et `traits.pruningTolerance ≥ medium`, tri `taste` ; intro : « le Reaper reste la référence, mais d'autres tiennent mieux sous 30 cm » — c'est le « Top 5 superhots » des fiches brouillon, calculé au lieu d'être écrit |
 | [Pour sauces · fermentation · pickles · séchage · poudre · flocons · huile](pour-sauces-fermentation-pickles-sechage-poudre-flocons-huile/readme.md) | `taste.uses.tags ∋ …` |
 | [Par espèce](par-espece/readme.md) | `chili.species` |
 | [Par origine géographique (carte)](par-origine-geographique-carte/readme.md) | `lineage.origin` sur une carte du monde |
 | [Piments bonbon : doux et sucrés, pour les enfants](piments-bonbon-doux-et-sucres-pour-les-enfants/readme.md) | `chili.scovilleShu ≤ 1 000` et `taste.aromas.tags ∋ sweet`, tri `taste` |
 | [Grands et précoces](grands-et-precoces/readme.md) | `plant.heightCm.max ≥ 100` et `scores.earliness ≥ 4` |
-| [Les plus forts du monde](les-plus-forts-du-monde/readme.md) | tri `chili.scovilleShu` décroissant |
+| [Les plus forts du monde](les-plus-forts-du-monde/readme.md) | tri `chili.scovilleShu` décroissant ; chaque carte affiche `chili.scovilleEvidence` ♨ (mesuré en laboratoire · annoncé par le sélectionneur · indicatif vendeur), comme le code couleur de fiabilité de la fiche brouillon « Top 20 » ; l'intro renvoie à « Pourquoi le chiffre SHU d'un superhot est toujours flou » |
 | [Par emplacement de l'utilisateur](par-emplacement-de-l-utilisateur/readme.md) | générée par le moteur pour chaque slot : variétés dont le verdict est ≥ « adaptée », titrée du nom de l'emplacement (« Placard LED », « Bac de terrasse »…) — c'est la forme que prenaient la moitié des fiches collection brouillon |
 
 ## Fiches brouillon (57)
