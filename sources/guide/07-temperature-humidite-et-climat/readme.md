@@ -29,7 +29,7 @@
 | [Après un gel : la plante est-elle perdue ?](apres-un-gel-la-plante-est-elle-perdue/readme.md) | 1 | ★ |  |
 | [Dernières gelées](dernieres-gelees/readme.md) | 1 | ★ |  |
 | [Altitude et saison](altitude-et-saison/readme.md) | 2 | ★ |  |
-| [Les zones de culture du piment en Europe et en Amérique du Nord : dix climats](les-zones-de-culture-du-piment-en-europe-et-en-amerique-du-nord-dix-climats/readme.md) | 1 | 🌶 |  |
+| [Les zones de culture du piment dans le monde tempéré : dix climats](les-zones-de-culture-du-piment-dans-le-monde-tempere-dix-climats/readme.md) | 1 | 🌶 |  |
 | [Cultiver en climat méditerranéen littoral (Nice, Palerme, Athènes, Split)](cultiver-en-climat-mediterraneen-littoral-nice-palerme-athenes-split/readme.md) | 1 | 🌶 |  |
 | [Cultiver en climat subtropical humide et méditerranéen intérieur (Marseille, Rome, Madrid, plaine du Pô, New York)](cultiver-en-climat-subtropical-humide-et-mediterraneen-interieur-marseille-rome-madrid-plaine-du-po-new-york/readme.md) | 1 | 🌶 |  |
 | [Cultiver en climat océanique à été doux (Bordeaux, Pays basque, Galice, Nantes)](cultiver-en-climat-oceanique-a-ete-doux-bordeaux-pays-basque-galice-nantes/readme.md) | 1 | 🌶 |  |

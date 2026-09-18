@@ -32,6 +32,10 @@ qu'une page soit écrite. On n'invente pas de contenu pour remplir.
   la liste : pas de jargon sans le mot courant à côté.
 - **Format** : blocs typés du design system, une colonne, PICTO + MOT-CLÉ + VALEUR, 3 à 5
   informations par section, images grandes et rares, texte minimal ; le détail en mode expert.
+- **Jamais un nom de mois pour dire quand** ◈ : les moments s'expriment par rapport à la saison
+  (« 8 semaines avant la dernière gelée », « au cœur de l'été ») ou dans un bloc `monthCalendar` en
+  positions de saison, rendu avec les mois de l'utilisateur — l'hémisphère Sud inverse le calendrier
+  ([climate-zones.md § 4](climate-zones.md)). Seule la page « Ma région mois par mois » nomme des mois.
 - **Statuts** : `planned` (titre seul), `draft` (rédigée, visible en développement), `published`.
 - **Retours d'expérience** : des pages de type `story`, à la première personne, en chronologie
   (ce que j'ai fait → ce qui s'est passé → ce que j'ai changé), sans prétendre à la règle ; chacune
@@ -211,7 +215,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Après un gel : la plante est-elle perdue ? ◇ · 1 · ★
 - Dernières gelées · 1 · ★
 - Altitude et saison · 2 · ★
-- Les zones de culture du piment en Europe et en Amérique du Nord : dix climats ◈ · 1 · 🌶 — *la typologie du guide, à la place de toute page régionale : deux axes mesurables — l'été (chaleur des nuits de juillet et somme de chaleur) qui dit quelles variétés mûrissent, l'hiver (gel) qui dit comment on rentre les plants — donnent neuf zones ; détail et seuils dans [climate-zones.md](climate-zones.md)*
+- Les zones de culture du piment dans le monde tempéré : dix climats ◈ · 1 · 🌶 — *la typologie du guide, à la place de toute page régionale : deux axes mesurables — l'été (chaleur des nuits de juillet et somme de chaleur) qui dit quelles variétés mûrissent, l'hiver (gel) qui dit comment on rentre les plants — donnent neuf zones ; détail et seuils dans [climate-zones.md](climate-zones.md)*
 - Cultiver en climat méditerranéen littoral (Nice, Palerme, Athènes, Split) ◈ · 1 · 🌶 — *été chaud (nuits ≥ 19 °C, GDD10 ≥ 2 000), gel exceptionnel : le piment peut rester dehors sous voile, pérenne possible*
 - Cultiver en climat subtropical humide et méditerranéen intérieur (Marseille, Rome, Madrid, plaine du Pô, New York) ◈ · 1 · 🌶 — *même été chaud, mais gel l'hiver : rentrer ou annuelle ; Madrid = eau, plaine du Pô = humidité et brouillard*
 - Cultiver en climat océanique à été doux (Bordeaux, Pays basque, Galice, Nantes) ◈ · 1 · 🌶 — *été tempéré (nuits 14-17 °C, GDD10 1 250-2 000), gel modéré, humide : précoces et mi-saison, maladies ; Espelette est ici*

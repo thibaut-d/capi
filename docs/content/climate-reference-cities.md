@@ -443,3 +443,60 @@ Ce que le complément européen montre :
   (E1, zone 2), Bologne 2 134 (E1). Bolzano (vallée alpine) atteint 1 876.
 - **Toulouse (1 819), Grenoble (1 882), Bolzano (1 876)** forment le haut de E2 en Europe de
   l'Ouest, juste sous le seuil E1 : tardives possibles les bonnes années.
+
+## Hémisphère Sud (2026-09-19)
+
+30 villes d'Australie, de Nouvelle-Zélande, du Chili, d'Argentine, d'Uruguay et d'Afrique du Sud,
+avec **le calendrier inversé** : mois le plus chaud = janvier, somme de chaleur sur octobre-avril
+(sept mois centrés sur l'été, comme avril-octobre au nord), mois le plus froid = juillet. Les
+colonnes du CSV sont renommées en conséquence (`tn_mois_chaud_C`, `gdd_base10_ete_12moyennes`) et
+une colonne `hemisphere` est ajoutée.
+
+| Ville | Pays | GDD10 oct-avr | mois Tn ≥ 12 | Tn janv. | Tx janv. | Tn mois froid | Cases | Modificateurs | Zone | Remarque |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ushuaia | AR | 0 | 0 | 5.4 | 13.6 | 0.1 | E4 × H1 | — | 9 Subarctique et subpolaire | E4 |
+| Punta Arenas | CL | 30 | 0 | 5.9 | 16.3 | -1.5 | E4 × H1 | — | 9 Subarctique et subpolaire | E4 |
+| Puerto Montt | CL | 479 | 0 | 9.2 | 20 | 3.5 | E4 × H1 | — | 9 Subarctique et subpolaire | E4 × H1 subpolaire océanique |
+| Invercargill | NZ | 485 | 0 | 9.5 | 18.9 | 1.1 | E4 × H1 | — | 9 Subarctique et subpolaire | E4 × H1 : subpolaire océanique |
+| Bariloche | AR | 508 | 0 | 7 | 23.2 | -1.6 | E4 × H1 | — | 9 Subarctique et subpolaire | E4 × H1 montagne |
+| Queenstown (NZ) | NZ | 629 | 0 | 9.9 | 22 | -1.4 | E4 × H1 | — | 9 Subarctique et subpolaire | E4, nuits 9,9 |
+| Dunedin | NZ | 703 | 0 | 11.6 | 18.9 | 3 | E3 × H1 | nuits fraîches | 5 Océanique frais | E3 limite (703) |
+| Christchurch | NZ | 935 | 0 | 11.8 | 22.5 | 0.7 | E3 × H1 | nuits fraîches | 5 Océanique frais | E3 × H1, nuits 11,8 |
+| Temuco | CL | 986 | 0 | 9.2 | 25 | 3.9 | E3 × H1 | nuits fraîches | 5 Océanique frais | E3 × H1 limite, nuits 9,2 : nouaison difficile |
+| Concepción | CL | 1061 | 0 | 11.2 | 23 | 5.7 | E3 × H0 | nuits fraîches | 5 Océanique frais | E3 × H0 |
+| Wellington | NZ | 1062 | 4 | 13.7 | 20.3 | 6.7 | E3 × H0 | nuits fraîches | 5 Océanique frais | E3 × H0 |
+| Hobart | AU | 1169 | 2 | 12.6 | 23.1 | 4.4 | E3 × H1 | nuits fraîches | 5 Océanique frais | E3 × H1 limite |
+| Ballarat | AU | 1176 | 0 | 11.6 | 26.2 | 3 | E3 × H1 | nuits fraîches | 5 Océanique frais | E3 × H1, 435 m, nuits 11,6 |
+| Launceston | AU | 1246 | 2 | 12.6 | 24.8 | 2.5 | E3 × H1 | nuits fraîches | 5 Océanique frais | E3 limite (1 246) |
+| Valparaíso | CL | 1327 | 4 | 13.6 | 21.9 | 8.1 | E2 × H0 | nuits fraîches | 3 Océanique à été doux | E2 × H0, nuits 13,6 |
+| Canberra | AU | 1600 | 3 | 14 | 28.8 | 0.3 | E2 × H1 | nuits fraîches | 4 Tempéré de plaine | gelées fréquentes, nuits 14 °C |
+| Auckland | NZ | 1670 | 6 | 16.1 | 23.9 | 7.7 | E2 × H0 | — | 3 Océanique à été doux | E2 × H0 |
+| Johannesburg | ZA | 1770 | 5 | 14.9 | 25.5 | 3.5 | E2 × H1 | nuits fraîches | 4 Tempéré de plaine | 1 750 m, pluies d'été, nuits 14,9 |
+| Melbourne | AU | 1795 | 5 | 15.6 | 26.6 | 7.3 | E2 × H0 | — | 3 Océanique à été doux | E2 × H0, nuits 15,6 |
+| Santiago | CL | 1938 | 3 | 13.6 | 30.4 | 3.8 | E2 × H1 | nuits fraîches | 4 Tempéré de plaine | variante sèche, nuits fraîches (13,6) malgré 1 938 |
+| Adélaïde | AU | 2088 | 6 | 16.8 | 28.6 | 7.4 | E1 × H0 | — | 1 Méditerranéen littoral |  |
+| Le Cap | ZA | 2114 | 6 | 16.6 | 29 | 7.4 | E1 × H0 | — | 1 Méditerranéen littoral | nuits 16,6 : méditerranéen à nuits fraîches |
+| Montevideo | UY | 2204 | 7 | 18.8 | 27.8 | 7.3 | E1 × H0 | — | 1 Méditerranéen littoral |  |
+| Sydney | AU | 2443 | 8 | 20 | 27.7 | 8.5 | E1 × H0 | — | 1 Méditerranéen littoral |  |
+| Buenos Aires | AR | 2460 | 7 | 20.2 | 30.1 | 7.5 | E1 × H0 | — | 1 Méditerranéen littoral |  |
+| Córdoba (AR) | AR | 2538 | 7 | 18.9 | 31.2 | 5.5 | E1 × H0 | — | 1 Méditerranéen littoral | H0 limite (5,5) |
+| Mendoza | AR | 2546 | 5 | 19.3 | 32.8 | 2 | E1 × H1 | — | 2 Subtropical humide et méditerranéen intérieur | sec, irrigué |
+| Perth | AU | 2548 | 6 | 18.1 | 31.4 | 8.1 | E1 × H0 | — | 1 Méditerranéen littoral |  |
+| Durban | ZA | 2758 | 10 | 21.3 | 28 | 10.8 | E1 × H0 | nuits chaudes | hors périmètre | hors périmètre : subtropical humide chaud |
+| Brisbane | AU | 3014 | 9 | 21.7 | 30.4 | 10.5 | E1 × H0 | nuits chaudes | hors périmètre | hors périmètre : subtropical |
+
+Ce que l'hémisphère Sud montre :
+
+- **Le Sud tempéré est océanique et doux l'hiver** : presque tout est H0 ou H1. Le piment peut
+  souvent rester dehors l'hiver (Melbourne, Auckland, Valparaíso, Le Cap), mais l'été manque de
+  nuits chaudes : Christchurch, Ballarat, Temuco, Concepción ont des nuits de janvier à 9-12 °C — le
+  « long mais frais » de Brest et de San Francisco, avec des hivers encore plus doux.
+- **La zone 9 a une variante sans hiver rigoureux** : Puerto Montt (479 GDD, jamais de vrai gel),
+  Invercargill, Queenstown, Bariloche, Punta Arenas, Ushuaia — été insuffisant, piment en serre,
+  comme Bergen ou Cork.
+- **Santiago et Johannesburg** sont E2 avec des nuits fraîches (13,6 et 14,9 °C) malgré une forte
+  somme de chaleur : le modificateur « nuits fraîches » fait son travail (fruits déformés, choisir
+  des variétés tolérantes), la case reste E2. Mendoza, Córdoba, Montevideo, Buenos Aires, Sydney,
+  Perth, Adélaïde sont E1 ; Brisbane et Durban hors périmètre (subtropical humide chaud).
+- **Aucune combinaison nouvelle** : les dix zones absorbent l'hémisphère Sud. Ce qui change est le
+  calendrier, pas la typologie.
