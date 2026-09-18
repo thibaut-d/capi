@@ -340,7 +340,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Fréquence d'arrosage en coco · 2 · ★
 - Mesurer le runoff ✎ · 2 · ★
 - Rincer la coco · 2 · ★ — *distinguer drainage régulier (prouvé) et flush pré-récolte (aucune preuve)*
-- Culture en coco par mèches ✎ · 2 · ★ — *réservoir à l'eau claire, engrais par le dessus : les fiches brouillon qui mettent Coco A+B dans le réservoir sont à contredire (recherche coco du 2026-09-18)*
+- Culture en coco par mèches ✎ · 2 · ★ — *réservoir à l'eau claire, engrais par le dessus : les fiches brouillon qui mettent Coco A+B dans le réservoir sont à contredire ; synthèse et chiffres dans [wick-irrigation-notes.md](wick-irrigation-notes.md)*
 - Concevoir une alimentation par mèches sous une étagère basse ◇ ✎ · 2 · ★
 - Table à marée : pour la coco, pas pour la terre ◇ · 2 · ★
 - Coco trop humide · 1 · ★

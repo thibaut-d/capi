@@ -2,9 +2,9 @@
 
 Domaine 12 — Coco · niveau 2 (confirmé) · portée universelle (toute plante, bloc « pour le piment »)
 
-*réservoir à l'eau claire, engrais par le dessus : les fiches brouillon qui mettent Coco A+B dans le réservoir sont à contredire (recherche coco du 2026-09-18)*
+*réservoir à l'eau claire, engrais par le dessus : les fiches brouillon qui mettent Coco A+B dans le réservoir sont à contredire ; synthèse et chiffres dans [wick-irrigation-notes.md](wick-irrigation-notes.md)*
 
-Présente le système par mèches (wick) : 2 à 4 mèches de coton, nylon ou feutre (0,5-2 cm de diamètre, 10-13 cm immergées) relient le pot à un réservoir et apportent l'eau en continu par capillarité, sans pompe ; la remontée capillaire plafonne vers 20 cm. Règle clé : réservoir à l'eau claire, engrais apporté par le dessus à intervalle (un système capillaire sans drainage accumule les sels en surface, EC deux fois plus haute en haut qu'en bas) et rinçage par le dessus de temps en temps. Message clé : une méthode passive, économe, adaptée aux petits volumes, à condition de ne pas mettre l'engrais dans le réservoir. Forme : schéma du montage + liste des avantages / limites.
+Présente le système par mèches (wick) : 2 à 4 mèches synthétiques ou en non-tissé (jamais de coton tressé, qui moisit et se calcifie), 0,5-2 cm de diamètre, 10-13 cm immergées, reliant le pot à un réservoir couvert avec trop-plein (15-35 % du volume du pot) ; la remontée capillaire utile plafonne à ≈ 10 cm au-dessus de l'eau. Règles : phase d'enracinement par arrosage par le dessus (10-12 semaines chez les fabricants) avant de compter sur la mèche ; réservoir à l'eau claire — l'engrais par la mèche provoque la pourriture apicale (Kinoshita 2012) et les sels montent en surface (EC ×2) ; rinçage par le dessus périodique ; laisser vider 1-2 jours entre deux remplissages ; substrat avec ≥ 25 % d'aérant. Dit honnêtement que la science sur le piment en mèche est presque vide (voir docs/content/wick-irrigation-notes.md). Forme : schéma du montage, colonne « à faire », colonne « échecs types ».
 
 ## Fiches brouillon (6)
 

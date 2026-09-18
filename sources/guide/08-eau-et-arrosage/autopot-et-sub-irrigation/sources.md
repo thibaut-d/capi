@@ -40,3 +40,50 @@
   · Droits : **inspiration seule** (© NC State Extension, licence non explicite)
   · Pages : « AutoPot et sub-irrigation »
   · Ce qu'on y prend : origine du principe (fermier floridien Blake Whisenant, avec des chercheurs universitaires et l'Extension, en s'appuyant sur la méthode nutritive à gradient de C. M. Geraldson) ; un bac EarthBox (74 × 34 cm, réservoir de ~11 L, 55 L de substrat) porte 2 pieds de tomate, 6 pieds de poivron ou 8 salades ; exemple chiffré (119 tomates sur deux pieds en une saison) ; mise en garde — le système fermé ne profite pas de la pluie et peut réclamer un arrosage du réservoir deux fois par jour en été malgré la réserve.
+
+## Recherche mèches — angle 2, pratique professionnelle et produits (2026-09-18)
+
+Angle produits commerciaux à réservoir/mèche (hors AutoPot/Blumat déjà cités) et systèmes de sub-irrigation pro en serre.
+
+### Guides et articles — produits grand public
+
+- [The secret to beautiful plants — Self watering system and plant care](https://media.lechuza.com/lechuza-info-selfwateringsystem_en.pdf) et [Substrates for every plant](https://thelechuza.co.uk/wp-content/uploads/2025/05/LECHUZA_Flyer_Bewasserung_EN.pdf) — LECHUZA (geobra Brandstätter Stiftung & Co. KG, fabricant), anglais, brochures produit (PDF)
+  · Droits : **inspiration seule** (© LECHUZA / geobra Brandstätter)
+  · Pages : « AutoPot et sub-irrigation »
+  · Ce qu'on y prend : gamme de substrats minéraux dédiés par usage (PON standard, BASICPON sans engrais pour boutures fragiles, ORCHIDPON, CACTUSPON, PALMPON, CITRUSPON, VEGGIEPON peu tourbeux pour potager) — la mèche Lechuza n'est validée par le fabricant qu'avec son propre substrat minéral (pas un terreau classique), point à noter en comparaison des pots à mèche DIY en coco/terreau des fiches brouillon ; phase d'enracinement de 12 semaines avant bascule complète sur le réservoir ; réservoirs en 1/4/8 L, engrais à libération lente actif 6-8 mois. Fichier : `lechuza-substrates-self-watering-system-flyer.pdf` (dans ce dossier, hors git).
+
+- [Self-Watering Fabric Pot Base, 4-Pack](https://acinfinity.com/self-watering-fabric-pot-base-4-pack/) — AC Infinity (fabricant), anglais, fiche produit
+  · Droits : **inspiration seule** (© AC Infinity Inc.)
+  · Pages : « AutoPot et sub-irrigation »
+  · Ce qu'on y prend : plateau-réservoir sous pot en géotextile (fabric pot) de 5 gallons, réservoir d'environ **1 gallon (~3,8 L)**, mèches de longueur réglable posées entre le fond du plateau et la base du pot — variante commerciale directement transposable à un pot en tissu rempli de coco, sans AutoPot ni vanne mécanique.
+
+- [Watering Funnel — Giesstrichter for Lechuza Plant Pots](https://www.printables.com/model/660673-watering-funnel-giesstrichter-for-lechuza-plant-po) — Printables (modèle 3D communautaire), anglais
+  · Droits : **inspiration seule** (partage communautaire, licence du modèle non vérifiée en détail)
+  · Pages : « AutoPot et sub-irrigation »
+  · Ce qu'on y prend : détail pratique de terrain — un entonnoir imprimé pour atteindre le puits de remplissage étroit des pots Lechuza, signe que le remplissage du réservoir (pas seulement sa capacité) est un point de friction identifié par les utilisateurs de systèmes à mèche commerciaux.
+
+### Guides et articles — sub-irrigation professionnelle en serre
+
+- [AquaMat — Système d'irrigation et d'économie d'eau](https://www.aquamatsystem.com/en/produits/aquamat/) — Soleno (fabricant), anglais/français, fiche produit
+  · Droits : **inspiration seule** (© Soleno)
+  · Pages : « AutoPot et sub-irrigation »
+  · Ce qu'on y prend : tapis capillaire industriel à 4 couches (tube micro-perforé, film polyéthylène étanche, couche de rétention, textile basse densité soudé qui assure la diffusion capillaire) — la couche étanche empêche toute perte par lessivage vers le sol, contrairement à un pot à mèche amateur posé à même le sol ; argument commercial chiffré — retour sur investissement du système en 6-18 mois, réduction d'engrais jusqu'à 50 %, contre jusqu'à 80 % de pertes d'eau en irrigation conventionnelle.
+
+- [Ebb and Flow Irrigation](https://www.voeksinc.com/ebb-and-flow) — Voeks Inc. (fabricant), anglais, fiche produit
+  · Droits : **inspiration seule** (© Voeks Inc.)
+  · Pages : « AutoPot et sub-irrigation »
+  · Ce qu'on y prend : différence de philosophie substrat — les systèmes ebb-and-flow hydroponiques classiques utilisent un media inerte (juste ancrage + réserve d'eau temporaire), alors que Voeks propose des substrats sans terre pré-chargés en engrais de fond compatibles fertilisation sèche, une approche intermédiaire entre pur hydro et pot à mèche en coco fertilisée.
+
+- [Subsurface textile irrigation](https://en.wikipedia.org/wiki/Subsurface_textile_irrigation) — Wikipedia, anglais, encyclopédie
+  · Droits : **réutilisable** (CC BY-SA 4.0, attribution « Wikipedia »)
+  · Pages : « AutoPot et sub-irrigation »
+  · Ce qu'on y prend : la technologie « ebb-and-flow mat » commercialisée en 1996 (dérivée de recherches CSIRO Australie 1995-1998) combine écoulement de masse et capillarité via un géotextile — à ne pas confondre avec un pot à mèche passif pur ; économies d'eau 50-75 % par rapport à l'aspersion en usage plein champ.
+
+- [Passive hydroponics](https://en.wikipedia.org/wiki/Passive_hydroponics) — Wikipedia, anglais, encyclopédie
+  · Droits : **réutilisable** (CC BY-SA 4.0, attribution « Wikipedia »)
+  · Pages : « AutoPot et sub-irrigation »
+  · Ce qu'on y prend : classe la mèche comme une des deux grandes familles d'hydroponie passive (avec le semi-hydro à billes d'argile/réservoir latéral) ; les media typiques (argile expansée, éclats de coco, perlite, vermiculite, laine de roche) sont choisis en combinaison pour équilibrer capillarité et aération — jamais un seul media pur ; le Kratky method (racines suspendues directement dans un réservoir non renouvelé, sans mèche ni pompe) est cité comme parent proche mais distinct du pot à mèche.
+
+### Documents (PDF)
+
+- [Substrates for every plant — LECHUZA self-watering planters](https://thelechuza.co.uk/wp-content/uploads/2025/05/LECHUZA_Flyer_Bewasserung_EN.pdf) — LECHUZA, anglais · Droits : inspiration seule · Fichier : `lechuza-substrates-self-watering-system-flyer.pdf` (dans ce dossier, hors git).

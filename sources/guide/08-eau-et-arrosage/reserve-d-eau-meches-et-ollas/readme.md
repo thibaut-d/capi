@@ -2,7 +2,7 @@
 
 Domaine 8 — Eau et arrosage · niveau 2 (confirmé) · portée universelle (toute plante, bloc « pour le piment »)
 
-Présente deux systèmes de réserve d'eau passive : les mèches (tissu qui aspire l'eau vers le substrat) et les ollas (pots en terre cuite enterrés qui diffusent l'eau lentement). Utile pour réduire la fréquence d'arrosage ou partir quelques jours. Forme attendue : schéma de principe pour chaque système.
+Présente deux systèmes de réserve d'eau passive : les mèches (tissu qui aspire l'eau vers le substrat) et les ollas (pots en terre cuite enterrés qui diffusent l'eau lentement). Utile pour réduire la fréquence d'arrosage ou partir quelques jours. Forme attendue : schéma de principe pour chaque système. Chiffres à reprendre : remontée capillaire ≈ 10 cm, réservoir 15-35 % du pot avec trop-plein, mèches synthétiques, phase d'enracinement par le dessus, eau claire dans le réservoir (docs/content/wick-irrigation-notes.md).
 
 ## Fiches brouillon (2)
 

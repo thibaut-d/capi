@@ -2,6 +2,6 @@
 
 Domaine 12 — Coco · niveau 2 (confirmé) · portée universelle (toute plante, bloc « pour le piment »)
 
-Cas pratique : adapter le système par mèches à une étagère de 30 cm de hauteur, avec des pots de 1 à 3 L, une coco pré-enrichie (type Coco Kaya) et des variétés compactes ; réservoir sur le côté ou sous le plateau, mèches courtes (la remontée capillaire est limitée), réservoir dimensionné à 25-33 % du volume de substrat, remplissage tous les 2-4 jours en été et environ une fois par semaine en saison fraîche. Rappelle le rinçage par le dessus et l'engrais hors réservoir. Message clé : une contrainte d'espace se résout par la disposition, pas par l'abandon de la méthode. Forme : schéma d'agencement avec cotes de hauteur.
+Cas pratique : quatre piments compacts sur une étagère de 30 cm, pots bas de 1-3 L en coco pré-enrichie (Coco Kaya) plus perlite, réservoir plat couvert sous le plateau avec trop-plein, mèches courtes synthétiques — la géométrie est bonne parce que la remontée capillaire utile fait ≈ 10 cm. Ce qu'on ne peut pas faire (réservoir profond de 25 cm, meilleur en étude) se compense par la fréquence : remplissage tous les 2-4 jours l'été, hebdomadaire en saison fraîche, réservoir laissé vide un jour entre deux. Démarrer par le dessus plusieurs semaines ; la Coco Kaya nourrit 2-3 semaines, puis arrosage nourri par le dessus à intervalle, jamais d'engrais dans le réservoir. Forme : schéma d'agencement avec cotes de hauteur et calendrier de remplissage.
 
 *Aucune fiche brouillon pour cette page.*

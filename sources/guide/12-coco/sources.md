@@ -210,3 +210,29 @@ de `coco-et-perlite/`.
    pratique. Sur tomate en revanche, Xiong et al. 2017 trouve la coco pure *supérieure* à la laine de
    roche et à la tourbe-vermiculite — la réponse dépend donc de la culture, pas d'une règle générale
    « toujours mélanger ».
+
+## Recherche mèches — angle 1, science (2026-09-18)
+
+Recherche scientifique large et internationale (CrossRef, Semantic Scholar, PubMed, WebSearch/WebFetch,
+~24 études nouvelles non déjà citées, 1969-2026, Iran/Philippines/Inde/Malaisie/Australie/Japon/
+Corée/Mexique/Italie/Chine/Turquie/USA/Danemark/Norvège) sur la littérature scientifique de l'irrigation
+par mèche/capillarité en conteneur. Détail complet (auteurs, revues, DOI, droits, chiffres) dans
+`sources/guide/12-coco/culture-en-coco-par-meches/sources.md` § « Recherche mèches — angle 1, science » ;
+complément côté domaine 8 dans `sources/guide/08-eau-et-arrosage/reserve-d-eau-meches-et-ollas/sources.md`.
+4 PDF en accès libre enregistrés dans le dossier de page (Inde × 3, Iran × 1).
+
+**Verdict : moyennement documenté, avec un angle mort net sur le piment.** L'irrigation par
+mèche/capillarité en général est bien étudiée (revue de synthèse Semananda, Ward & Myers 2018,
+*Horticulturae*, CC BY 4.0) mais quasiment jamais sur *Capsicum* : la seule mesure isolant le poivron
+avec des chiffres précis (Orge 2019, Philippines) est un système de goutteurs capillaires en plein champ,
+pas un pot à mèche domestique — **36,6 g de fruit/L d'eau contre 9,9 g/L en goutte-à-goutte**. La seule
+étude en planter sub-irrigué directement sur poivron (Mashhor et al. 2020, Iran/Espagne, CC BY 4.0,
+*Sustainability*) trouve **−24 % de consommation d'eau** vs irrigation de surface. La revue australienne
+affirme explicitement qu'aucune recommandation de conception n'existe pour les bacs à mèche (wicking
+beds) — la seule étude trouvée qui compare plusieurs configurations de réservoir/lit de sol sur une vraie
+culture vient de Kerala Agricultural University (Greeshma et al. 2023, tomate, CC BY-NC-ND). Deux études
+indépendantes (Malaisie, Inde) convergent sur le **non-tissé de coton** comme meilleur matériau de mèche.
+Aucune littérature coréenne anglophone sur la « wick culture » commerciale (fraise/paprika/tomate) n'a pu
+être retrouvée malgré une recherche ciblée par revue (Korean Journal of Horticultural Science and
+Technology, Horticulture Environment and Biotechnology) et institution (RDA) ; seule une étude coréenne
+sur une ornementale en pot (Son et al. 2006, Seoul National University) a été trouvée.
