@@ -483,7 +483,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Cultiver dans un emplacement très sec · 2 · ★
 - Cultiver avec peu d'arrosage · 2 · ★
 - Le coin négligé : cultiver sans s'en occuper ◇ · 1 · 🌶
-- Plantes compagnes · 2 · ★
+- Plantes compagnes · 2 · ★ — *listes classiques sans base scientifique (Chalker-Scott) : présenter prouvé / folklore*
 - Biodiversité et auxiliaires au jardin · 2 · ★
 - Culture sur botte de paille ◇ · 2 · ★
 - Butte et hügelkultur ◇ · 2 · ★
@@ -591,7 +591,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Récolter sans abîmer la plante · 1 · 🌶
 - Récolter régulièrement · 1 · 🌶
 - Vert ou mûr ? · 1 · 🌶
-- Que faire des fruits verts en fin de saison ? · 1 · 🌶
+- Que faire des fruits verts en fin de saison ? · 1 · 🌶 — *mythe à contredire : la banane ne fait pas mûrir un piment (non climactérique)*
 - Conserver des piments frais · 1 · 🌶
 - Congeler des piments · 1 · 🌶
 - Sécher des piments · 1 · 🌶
@@ -718,7 +718,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Punaises · 2 · ★
 - Mineuses · 2 · ★
 - Nématodes · 3 · ★
-- Limaces et escargots · 1 · ★
+- Limaces et escargots · 1 · ★ — *barrières cuivre / coquilles / laine sans effet en essai RHS*
 - Tarsonèmes (broad mites) ◆ · 2 · ★
 - Altises ◆ · 1 · ★
 - Vers gris ◆ · 1 · ★

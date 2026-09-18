@@ -209,6 +209,29 @@ Publications remontées par le propriétaire ; DOI résolus via CrossRef, notice
 - [PepperScale](https://pepperscale.com/) (déjà cité) — SHU et goût grand public, à recouper avec NMSU H-237. [Pepper Geek](https://peppergeek.com/) (déjà cité page par page) — horticole pratique, pas une source primaire.
 - Tummelsta Chili : d'après la note du propriétaire, les fiches Green Olive, Mini Brown, Arequipa Giant, Turbo Pube, La Paz Rojo (rocotos) et Aji Fantasy Stripey y ont été utilisées — les URL exactes de ces fiches restent à rouvrir avant citation page par page.
 
+## Variétés pour saison courte — recherche ciblée pleine terre, angle 4 (2026-09-18)
+
+Détail complet et droits dans `sources/guide/collections/piments-pour-saison-courte/sources.md` (ne pas
+dupliquer). Résumé des variétés nouvellement documentées avec un chiffre exploitable pour une fiche :
+
+- **Early Jalapeño** (Johnny's Selected Seeds) : 60 j vert / 80 j rouge depuis repiquage.
+- **Ace F1** (bell pepper, Johnny's) : 50 j vert / 70 j rouge, recommandé climat froid/jardiniers du nord.
+- **Pathfinder** (serrano, Territorial Seed) : 60 j, confirmé en zone 8a Pacific Northwest jusqu'à fin octobre.
+- **Dragonfly** (Territorial Seed) : 55 j, tolère une fertilité de sol plus faible.
+- **Nigel's Outdoors Chilli** (Real Seeds UK) : seule variété du catalogue UK explicitement adaptée à
+  l'extérieur sans protection (« ripens outdoors with no protection even in Wales »).
+- **Piment de Bresse** (Wikipédia, CC BY-SA 4.0) : plein champ Ain/Saône-et-Loire depuis le XVIe siècle,
+  ≈1 500-2 500 SHU.
+- **Doux des Landes / poivron très doux des Landes** (Graines Bocquet, Comptoir des graines) : origine
+  basque, précoce mais exigeant en chaleur (sous serre recommandé au nord).
+- **Gorria** (Biperduna) : seuil thermique précis — croissance stoppée sous 9 °C, gel à 0 °C.
+- **Anglet** (Argiko Azia) : cousin doux et allongé de l'Espelette, pas de fiche dédiée trouvée ailleurs.
+- **Kurtovska Kapia** (Slow Food Ark of Taste, réutilisation non commerciale avec citation) : Bulgarie,
+  cycle 140-150 j.
+- **Rocoto / *C. pubescens*** (PMC, essai péruvien à 1 296 m, CC BY) : 207 à 296 jours à maturité (moyenne
+  247,6) — à ne **pas** classer comme « saison courte » malgré sa tolérance au froid ; c'est une plante à
+  cycle très long qui a besoin d'un été frais mais long.
+
 ### Hiérarchie des sources (à reprendre dans « D'où viennent nos données ? »)
 
 A — preuve primaire (études expérimentales) : température, PPFD, rendement, nutrition, germination, eau, pollinisation. B — autorité institutionnelle : Kew, USDA GRIN, IPK, INRAE, FAO, EMBRAPA. C — documentation spécialisée : Pepperfriends (sauvages, accessions, photos). D — obtenteurs et semenciers : Fatalii, Tummelsta, Kokopelli. E — horticulture et communauté : Pepper Geek, forums, Reddit — pour découvrir une hypothèse, jamais seul pour créer une règle du moteur.

@@ -2,6 +2,8 @@
 
 Domaine 24 — Maladies, ravageurs, lutte · niveau 1 (débutant, l'enfant) · portée universelle (toute plante, bloc « pour le piment »)
 
-Grands trous irréguliers dans le feuillage, surtout la nuit, avec des traces de bave brillante au sol le matin — un des ravageurs les plus faciles à identifier avec certitude grâce à cet indice. Forme : photo-repère / indice caractéristique (bave) / action (barrières, chasse nocturne).
+*barrières cuivre / coquilles / laine sans effet en essai RHS*
+
+Grands trous irréguliers dans le feuillage, surtout la nuit, avec des traces de bave brillante le matin — le ravageur n° 1 des jeunes plants en climat humide. Action : chasse nocturne à la lampe, pièges (planche, bière), granulés au phosphate ferrique, plantation de plants déjà forts ; dit que cuivre, coquilles d'œuf, gravier et laine se sont montrés sans effet en essai réel (RHS). Forme : photo-repère / indice caractéristique (bave) / action, encadré « barrières : mythe ».
 
 *Aucune fiche brouillon pour cette page.*

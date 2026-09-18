@@ -62,6 +62,17 @@ avec WebFetch et lues.
   · Ce qu'on y prend : **Quickfire F1** est explicitement crédité d'une « valeur ornementale
     considérable » en plus de sa compacité — double usage pour cette variété dans les collections.
 
+## Variétés pour saison courte (recherche ciblée pleine terre, angle 4, 2026-09-18)
+
+Détail complet dans [`piments-pour-saison-courte/sources.md`](piments-pour-saison-courte/sources.md) :
+précocité chiffrée (jours à maturité) chez Johnny's Selected Seeds, Territorial Seed Company, Real
+Seeds UK et Frosty Garden (climat subarctique) ; variétés traditionnelles françaises/européennes de
+plein champ tempéré (piment de Bresse, Doux des Landes, Gorria, Anglet, Kurtovska Kapia bulgare) ; mise
+en garde sur le rocoto (*C. pubescens*), souvent classé « résistant au froid » mais dont le cycle mesuré
+au Pérou est de 207 à 296 jours — pas un candidat « saison courte » malgré sa tolérance au froid.
+Aucune source française/YouTube auvergnate spécifique trouvée pour les fiches brouillon « 12 piments
+favoris pour l'Auvergne » ; ces classements restent non sourcés au-delà de l'estimation par traits.
+
 ## Sources tentées sans succès (à retenter plus tard)
 
 `chiliworld.com` (contenu non récupérable par WebFetch, aucune information extraite) et la page

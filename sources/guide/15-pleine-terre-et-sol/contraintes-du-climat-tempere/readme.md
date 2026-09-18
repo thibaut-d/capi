@@ -2,7 +2,7 @@
 
 Domaine 15 — Pleine terre et sol · niveau 1 (débutant, l'enfant) · portée piment
 
-Explique pourquoi le piment est difficile à réussir en climat tempéré : il vient de régions chaudes et a besoin d'une longue saison chaude (souvent plus de 100 jours) pour fructifier. Informations clés : semis précoce à l'intérieur, risque de gelées tardives et précoces, été parfois trop court ou trop frais. Forme attendue : liste illustrée des contraintes.
+Explique pourquoi le piment est difficile en climat tempéré : il vient de régions chaudes et a besoin de 100-120 jours après plantation et de nuits douces pour fructifier ; les nuits fraîches donnent des fleurs déformées, du pollen stérile et des fruits sans graines (Marcelis 1999, Polowick 1985), et le sol froid bloque les racines. Informations clés : semis précoce à l'intérieur, gelées tardives et précoces, été parfois trop court ou trop frais, choix variétal par tolérance aux nuits fraîches (variétale, pas par espèce). Forme attendue : liste illustrée des contraintes.
 
 ## Fiches brouillon (9)
 

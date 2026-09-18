@@ -1117,7 +1117,7 @@
   "title": "Saison courte",
   "level": 1,
   "scope": "piment",
-  "summary": "Explique la contrainte d'une saison de culture courte en climat tempéré : peu de mois chauds pour que le piment ait le temps de fleurir et fructifier. Introduit l'idée de démarrer en intérieur pour gagner du temps. Forme attendue : microphrases + schéma de la saison."
+  "summary": "Explique la contrainte d'une saison courte en climat tempéré : le piment a besoin d'environ 100-120 jours de croissance après plantation et surtout de nuits douces pour nouer (mauvaise nouaison quand la nuit reste sous 15-22 °C selon les sources ; à 10 °C de nuit la plupart des variétés déforment ou perdent leurs fruits — Rajametov 2021). Donne l'ordre de grandeur en montagne tempérée : 100-120 jours sans gel, dont 60-80 vraiment chauds. Introduit les trois leviers : démarrer en intérieur 6-10 semaines avant plantation, variétés précoces (jours à maturité), gagner des semaines par la protection. Forme attendue : microphrases + schéma de la saison avec les fenêtres."
  },
  {
   "domain": "07-temperature-humidite-et-climat",
@@ -1189,7 +1189,7 @@
   "title": "Ma région mois par mois : le calendrier climatique",
   "level": 1,
   "scope": "piment",
-  "summary": "Page calculée qui affiche, mois par mois, les repères climatiques (dates de gelées, saison utile) pour la région de l'utilisateur, à partir de ses données de localisation. Message principal : un calendrier personnalisé plutôt que générique. Forme attendue : calendrier visuel mois par mois."
+  "summary": "Page calculée qui affiche, mois par mois, les repères climatiques de la région de l'utilisateur : dates moyennes de dernière et première gelée, nombre de jours de gel, mois où les nuits dépassent 12-15 °C, degrés-jours cumulés (base 10 °C). Données embarquées : le CSV quotidien Météo-France sur data.gouv.fr (Licence Ouverte Etalab 2.0, usage commercial permis, station par jour) agrégé par nous en normales par station puis par département × bande d'altitude — les fiches FICHECLIM ne sont pas redistribuables. L'écart entre stations d'une même région est montré (Le Puy 104 jours de gel par an, Aurillac 71, Clermont-Ferrand 56). Message principal : un calendrier personnalisé plutôt que générique, avec sa source. Forme attendue : calendrier visuel mois par mois."
  },
  {
   "domain": "07-temperature-humidite-et-climat",
@@ -1197,7 +1197,7 @@
   "title": "Réussir le piment en climat frais : les règles d'or",
   "level": 1,
   "scope": "piment",
-  "summary": "Résume les règles essentielles pour réussir le piment dans un climat frais : démarrer tôt en intérieur, choisir des variétés précoces, protéger en fin de saison, viser la chaleur maximale disponible. Forme attendue : liste de règles clés, format « à faire »."
+  "summary": "Résume les règles pour réussir le piment en climat frais, chacune chiffrée : semer tôt en intérieur (6-10 semaines avant plantation), planter dans un sol à 15-16 °C et non à la date de dernière gelée, choisir des variétés précoces (60-75 jours à maturité) et tolérantes aux nuits fraîches — une tolérance variétale, pas une question d'espèce (Rajametov 2021) —, viser le plein soleil et un mur au sud, gagner des semaines avec voile, cloche ou tunnel, limiter le nombre de fruits en fin d'été, récolter avant la première gelée. Rendement réaliste dehors : 13-18 t/ha en professionnel, soit quelques dizaines de fruits par pied pour un amateur. Forme attendue : liste de règles « à faire », chacune avec son chiffre."
  },
  {
   "domain": "08-eau-et-arrosage",
@@ -1229,7 +1229,7 @@
   "title": "Combien arroser ?",
   "level": 1,
   "scope": "universel",
-  "summary": "Indique la quantité d'eau à apporter à chaque arrosage : arroser jusqu'à ce que l'eau s'écoule par le fond du pot, pour humidifier tout le volume de substrat. Message principal : mieux vaut arroser abondamment mais moins souvent. Forme attendue : microphrases + repère visuel (écoulement au fond)."
+  "summary": "Indique la quantité d'eau à apporter à chaque arrosage : arroser jusqu'à ce que l'eau s'écoule par le fond du pot, pour humidifier tout le volume de substrat. Message principal : mieux vaut arroser abondamment mais moins souvent. Forme attendue : microphrases + repère visuel (écoulement au fond). En pleine terre : le besoin se calcule (ETc = ETo × Kc, Kc du poivron 0,6 / 1,05 / 0,90 selon le stade, FAO 56), soit environ 25-40 mm par semaine en plein été ; un paillis de 2,5-5 cm réduit l'évaporation, au-delà il n'apporte plus rien et abrite les campagnols."
  },
  {
   "domain": "08-eau-et-arrosage",
@@ -2997,7 +2997,7 @@
   "title": "Contraintes du climat tempéré",
   "level": 1,
   "scope": "piment",
-  "summary": "Explique pourquoi le piment est difficile à réussir en climat tempéré : il vient de régions chaudes et a besoin d'une longue saison chaude (souvent plus de 100 jours) pour fructifier. Informations clés : semis précoce à l'intérieur, risque de gelées tardives et précoces, été parfois trop court ou trop frais. Forme attendue : liste illustrée des contraintes."
+  "summary": "Explique pourquoi le piment est difficile en climat tempéré : il vient de régions chaudes et a besoin de 100-120 jours après plantation et de nuits douces pour fructifier ; les nuits fraîches donnent des fleurs déformées, du pollen stérile et des fruits sans graines (Marcelis 1999, Polowick 1985), et le sol froid bloque les racines. Informations clés : semis précoce à l'intérieur, gelées tardives et précoces, été parfois trop court ou trop frais, choix variétal par tolérance aux nuits fraîches (variétale, pas par espèce). Forme attendue : liste illustrée des contraintes."
  },
  {
   "domain": "15-pleine-terre-et-sol",
@@ -3005,7 +3005,7 @@
   "title": "Quand planter ?",
   "level": 1,
   "scope": "piment",
-  "summary": "Indique le bon moment pour mettre les plants de piment en pleine terre : après les dernières gelées, quand le sol est réchauffé et les nuits ne descendent plus sous 10-12°C. Informations clés : endurcissement préalable, météo locale, variété précoce ou tardive. Forme attendue : étapes numérotées ou repère calendrier."
+  "summary": "Indique le bon moment pour mettre les plants de piment en pleine terre : après les dernières gelées, quand le sol atteint 15-16 °C à 10 cm de profondeur (OMAFRA, UMass — pas 12 °C) et que les nuits ne descendent plus sous 12-15 °C ; en climat frais cela tombe souvent trois à quatre semaines après la date de dernière gelée, pas le lendemain. Informations clés : endurcissement préalable, thermomètre de sol, voile ou cloche pour planter plus tôt, variété précoce. Forme attendue : étapes numérotées avec repère calendrier et thermomètre."
  },
  {
   "domain": "15-pleine-terre-et-sol",
@@ -3013,7 +3013,7 @@
   "title": "Température du sol",
   "level": 2,
   "scope": "universel",
-  "summary": "Explique pourquoi la température du sol compte autant que celle de l'air : des racines dans un sol trop froid poussent mal même si l'air est doux. Informations clés : mesure au thermomètre à ~10cm, seuil de blocage autour de 12-13°C, optimum autour de 18-25°C. Bloc « pour le piment » : semis à chaud, plantation retardée si sol froid. Forme attendue : tableau température/effet."
+  "summary": "Explique pourquoi la température du sol compte autant que celle de l'air : des racines dans un sol froid poussent mal même si l'air est doux (à 14 °C de sol contre 27 °C, la croissance chute — Aidoo 2019). Informations clés : mesure au thermomètre à 10 cm le matin, seuil de plantation 15-16 °C, optimum 20-25 °C ; paillage plastique noir ou IRT et buttes pour réchauffer au printemps — mais un paillis noir peut brûler le collet au-delà de 32 °C d'air, et les buttes se refroidissent plus vite en automne. Bloc « pour le piment » : semis à chaud, plantation retardée si sol froid. Forme attendue : tableau température / effet."
  },
  {
   "domain": "15-pleine-terre-et-sol",
@@ -3037,7 +3037,7 @@
   "title": "Connaître son sol : le test du boudin",
   "level": 1,
   "scope": "universel",
-  "summary": "Explique le test du boudin : rouler une poignée de terre humide entre les mains pour juger sa teneur en argile. Informations clés : un boudin qui casse vite = sol sableux, un boudin long et souple = sol argileux. Forme attendue : étapes numérotées avec schéma des résultats."
+  "summary": "Explique le test du boudin : rouler une poignée de terre humide entre les mains et mesurer le boudin obtenu avant qu'il casse — moins de 2,5 cm : sol sableux ; 2,5 à 5 cm : limon argileux ; plus de 5 cm : sol argileux (Colorado State). Informations clés : ce que chaque résultat implique pour le piment (drainage, réchauffement au printemps, arrosage). Forme attendue : étapes numérotées avec schéma des trois résultats et leurs seuils."
  },
  {
   "domain": "15-pleine-terre-et-sol",
@@ -3045,7 +3045,7 @@
   "title": "Connaître son sol : le test du trou d'eau",
   "level": 1,
   "scope": "universel",
-  "summary": "Explique le test de percolation : creuser un trou, le remplir d'eau et chronométrer sa vitesse de drainage pour juger la qualité du sol. Informations clés : profondeur du trou (~30cm), eau qui disparaît trop vite = sol sableux, eau qui stagne = sol argileux ou compacté. Forme attendue : étapes numérotées + tableau de lecture du résultat."
+  "summary": "Explique le test de drainage : un trou de 30 cm rempli d'eau, on mesure la baisse par heure — 2,5 à 7,5 cm par heure : correct ; moins de 2,5 cm : mauvais drainage (buttes, matière organique, ou pot) ; plus de 10 cm : très drainant (paillage, arrosage plus fréquent). Informations clés : faire le test une fois le sol déjà humide. Forme attendue : étapes numérotées avec échelle des résultats."
  },
  {
   "domain": "15-pleine-terre-et-sol",
@@ -3093,7 +3093,7 @@
   "title": "Espacement des plants",
   "level": 1,
   "scope": "piment",
-  "summary": "Donne les distances à respecter pour planter des piments en pleine terre : généralement 40 à 60cm entre les plants et 60 à 80cm entre les rangs, plus large pour les variétés vigoureuses. Informations clés : espace pour l'air et la lumière, racines qui ne se gênent pas. Forme attendue : tableau par taille de variété."
+  "summary": "Donne les distances à respecter pour planter des piments en pleine terre en climat frais : 30 à 50 cm sur le rang et 75 à 100 cm entre les rangs (Ontario, Nouvelle-Angleterre, Terre Vivante), plus large pour les variétés vigoureuses ; les recommandations serrées du Nouveau-Mexique (20-35 × 60-75 cm) valent pour un climat chaud et sec. Informations clés : air et lumière contre les maladies, sol réchauffé entre les rangs. Forme attendue : tableau par taille de variété."
  },
  {
   "domain": "15-pleine-terre-et-sol",
@@ -3109,7 +3109,7 @@
   "title": "Protéger du froid",
   "level": 1,
   "scope": "universel",
-  "summary": "Explique comment protéger une plante du froid : voile d'hivernage, cloche, paillage épais, ou rentrer les pots à l'abri avant le gel. Informations clés : le piment souffre déjà sous 10°C et meurt au gel (0°C). Forme attendue : liste de solutions par situation."
+  "summary": "Explique comment protéger une plante du froid, avec ce que chaque moyen gagne : voile de forçage seul +1-2 °C la nuit (léger +1, moyen +2-3, lourd jusqu'à +4 °C), cloche individuelle jusqu'à +10 °C au sol et 3-4 semaines à chaque bout de saison (RHS), châssis froid +3-5 °C, mini-tunnel fermé 3-8 °C, mur au sud et masse thermique (bidons d'eau) ; rentrer les pots la nuit ; l'arrosage anti-gel ne vaut rien au jardin amateur. Informations clés : le piment souffre déjà sous 10 °C et meurt au gel. Forme attendue : liste de solutions par situation, avec les degrés gagnés."
  },
  {
   "domain": "15-pleine-terre-et-sol",
@@ -3157,7 +3157,7 @@
   "title": "Plantes compagnes",
   "level": 2,
   "scope": "universel",
-  "summary": "Explique le compagnonnage : certaines plantes associées aident à repousser les nuisibles ou attirer les pollinisateurs (basilic, œillet d'Inde), d'autres sont à éviter à proximité. Informations clés : exemples de bonnes et mauvaises associations pour le potager. Forme attendue : tableau associations bonnes/mauvaises."
+  "summary": "Explique ce que le compagnonnage fait vraiment au potager, d'après ce qui est prouvé : fixation d'azote par les légumineuses, ombrage physique, plantes qui nourrissent les prédateurs des pucerons, mycorhizes partagées, confusion visuelle des ravageurs. Dit que les listes classiques de bonnes et mauvaises associations (basilic, œillet d'Inde…) n'ont pas de base scientifique (Chalker-Scott, WSU) et les présente comme traditions, pas comme règles. Pour le piment : espace, lumière et air comptent plus que le voisin. Forme attendue : deux colonnes « prouvé / folklore » puis idées d'associations utiles."
  },
  {
   "domain": "15-pleine-terre-et-sol",
@@ -3181,7 +3181,7 @@
   "title": "Butte et hügelkultur",
   "level": 2,
   "scope": "universel",
-  "summary": "Décrit la butte de culture façon hügelkultur : un monticule construit sur du bois enterré puis recouvert de matière organique et de terre. Informations clés : le bois retient l'eau et chauffe en se décomposant, moins d'arrosage au fil des années. Forme attendue : schéma en coupe + étapes de construction."
+  "summary": "Décrit la butte de culture façon hügelkultur : un monticule sur du bois enterré, couvert de matière organique et de terre. Informations clés : le bois retient l'eau et se décompose lentement ; la butte se réchauffe plus vite au printemps mais s'assèche et se refroidit aussi plus vite en automne que la pleine terre (UGA) — elle gagne des semaines au départ, pas à l'arrivée ; le bois frais mobilise l'azote la première année. Forme attendue : schéma en coupe + étapes de construction + encadré « ce que la butte gagne et perd »."
  },
  {
   "domain": "15-pleine-terre-et-sol",
@@ -3901,7 +3901,7 @@
   "title": "Que faire des fruits verts en fin de saison ?",
   "level": 1,
   "scope": "piment",
-  "summary": "Liste les options pour les fruits encore verts quand le froid arrive : les faire mûrir à l'intérieur, les cuisiner ou les conserver tels quels en pickles ou en sauce, ou les congeler directement. Aucune option n'est meilleure que les autres, cela dépend de l'envie. Forme attendue : liste d'options avec picto, sans ordre imposé."
+  "summary": "Liste les options pour les fruits encore verts quand le froid arrive : les laisser mûrir sur pied en rentrant la plante ou en la couvrant, les faire virer de couleur à l'intérieur (lumière et fraîcheur aident, Pashkovskiy 2023), les cuisiner verts, les conserver en pickles ou en sauce, ou les congeler. Dit clairement que le truc de la banane ne marche pas : le piment est non climactérique, l'éthylène ne déclenche pas son mûrissement (Osorio 2012). Forme attendue : liste d'options avec picto, encadré « mythe »."
  },
  {
   "domain": "20-recolte-et-conservation",
@@ -4821,7 +4821,7 @@
   "title": "Limaces et escargots",
   "level": 1,
   "scope": "universel",
-  "summary": "Grands trous irréguliers dans le feuillage, surtout la nuit, avec des traces de bave brillante au sol le matin — un des ravageurs les plus faciles à identifier avec certitude grâce à cet indice. Forme : photo-repère / indice caractéristique (bave) / action (barrières, chasse nocturne)."
+  "summary": "Grands trous irréguliers dans le feuillage, surtout la nuit, avec des traces de bave brillante le matin — le ravageur n° 1 des jeunes plants en climat humide. Action : chasse nocturne à la lampe, pièges (planche, bière), granulés au phosphate ferrique, plantation de plants déjà forts ; dit que cuivre, coquilles d'œuf, gravier et laine se sont montrés sans effet en essai réel (RHS). Forme : photo-repère / indice caractéristique (bave) / action, encadré « barrières : mythe »."
  },
  {
   "domain": "24-maladies-ravageurs-lutte",

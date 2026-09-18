@@ -86,3 +86,337 @@ ouverte et lue via WebFetch.
 - [Sketch of Hugelkulture bed in cross section](https://commons.wikimedia.org/wiki/File:Sketch_of_Hugelkulture_bed_in_cross_section.jpg) — auteur non identifié · **Licence : CC BY-SA 2.5** (réutilisable avec attribution)
   · Pages : « Butte et hügelkultur »
   · Usage : référence de style pour le schéma en coupe de la butte.
+
+## Recherche ciblée pleine terre — angle 2, allonger la saison (2026-09-18)
+
+Recherche ciblée sur les techniques d'allongement de saison en plein champ (paillage plastique,
+voiles, tunnels, buttes, gelées). Chaque URL ouverte via WebFetch ; deux PDF trouvés (rapport
+Univ. of Kentucky 2006, fiche tunnels nantais Aveyron Bio, méthode des normales Météo-France) se
+sont révélés illisibles par l'outil (structure binaire) et ne sont donc pas cités ici.
+
+### Guides et articles
+
+- [The Use of Different Colored Mulches for Yield and Earliness](https://ipm.cahnr.uconn.edu/the-use-of-different-colored-mulches-for-yield-and-earliness/) — William J. Lamont Jr. (Penn State), hébergé par UConn IPM, anglais, fiche technique ★★★
+  · Droits : **inspiration seule** (© University of Connecticut)
+  · Pages : « Température du sol », « Préparer le sol »
+  · Ce qu'on y prend : sous plastique noir, sol à +5 °F (2 po) / +3 °F (4 po) vs sol nu ; sous plastique clair, +8 à 14 °F (2 po) ; les paillis argentés/réfléchissants peuvent au contraire **refroidir légèrement** le sol (−2 °F à 1 po) ; sur poivron, le paillis argenté, rouge ou clair accélère la maturité par rapport au noir ou au jaune, et l'argenté a donné un rendement commercialisable significativement supérieur au blanc.
+
+- [When is Black Plastic Mulch Too Hot for Vegetables](https://sites.udel.edu/weeklycropupdate/?p=22290) — University of Delaware Cooperative Extension, anglais, article ★★★
+  · Droits : **inspiration seule** (© 2026 Weekly Crop Update, UD Extension)
+  · Pages : « Température du sol », « Protéger du froid »
+  · Ce qu'on y prend : au-delà de 90 °F dans l'air, la surface d'un paillis plastique noir peut atteindre **140 °F et tuer les cellules de la tige** (nécrose du collet, plants qui s'effondrent) — les jeunes plants de piment plantés tard au printemps y sont particulièrement sensibles ; parades : paillis blanc (10-20 °F plus frais), voile d'ombrage 30 % à la plantation (97 % de survie contre 64 % sans), butte de sable propre autour de la tige. **Contredit l'idée que « paillis noir = toujours mieux » en plein soleil d'été.**
+
+- [Raised Beds vs. In-Ground Gardens](https://fieldreport.caes.uga.edu/publications/C1027-3/raised-beds-vs-in-ground-gardens/) — University of Georgia Cooperative Extension, anglais, fiche technique ★★
+  · Droits : **inspiration seule** (© University of Georgia)
+  · Pages : « Préparer le sol », « Température du sol »
+  · Ce qu'on y prend : les buttes/planches surélevées réchauffent plus vite au printemps (pas de chiffre précis donné par l'UGA elle-même) mais s'assèchent plus vite en été et perdent leur avance en fin de saison face à la pleine terre, qui reste plus stable et plus chaude tard en automne — nuance utile contre un discours « la butte gagne toujours des semaines ».
+
+- [Cloches: How to Use Them](https://www.rhs.org.uk/prevention-protection/cloches) — Royal Horticultural Society (UK), anglais, fiche conseil ★★★
+  · Droits : **inspiration seule** (© The Royal Horticultural Society 2026)
+  · Pages : « Protéger du froid », « Température du sol »
+  · Ce qu'on y prend : une cloche peut réchauffer le sol local jusqu'à **+10 °C**, allonger la saison de **3-4 semaines à chaque bout** (semis direct 10-14 jours plus tôt, récolte 3-4 semaines plus tôt) ; les cloches hautes favorisent aussi la maturation des aubergines, tomates et piments en fin de saison.
+
+- [Coldframes and Mini-Greenhouses](https://www.rhs.org.uk/garden-features/coldframes-and-mini-greenhouses) — Royal Horticultural Society (UK), anglais, fiche conseil
+  · Droits : **inspiration seule** (© The Royal Horticultural Society 2026)
+  · Pages : « Température du sol », « Protéger du froid »
+  · Ce qu'on y prend : châssis/mini-serres apportent de la chaleur supplémentaire aux cultures d'été frileuses (aubergine, tomate, piment), favorisant maturation plus rapide et récolte plus abondante — pas de chiffre précis fourni ici (voir RHS cloches pour les degrés).
+
+- [Cold Frames as Season Extenders](https://www.uvm.edu/extension/news/cold-frames-season-extenders) — University of Vermont Extension, anglais, article ★★
+  · Droits : **inspiration seule** (© University of Vermont Extension)
+  · Pages : « Protéger du froid »
+  · Ce qu'on y prend : intérieur d'un châssis froid généralement **5 à 10 °F plus chaud** que l'air extérieur.
+
+- [Row Covers](https://extension.umd.edu/resource/row-covers) — University of Maryland Extension, anglais, fiche technique ★★★
+  · Droits : **inspiration seule** (© 2018-2026 University of Maryland)
+  · Pages : « Protéger du froid »
+  · Ce qu'on y prend : voile léger (0,45 oz/yd²) = **+2 °F** ; voile moyen (0,5-1,0 oz/yd²) = **+4 à 6 °F** ; voile lourd (1,5-2,2 oz/yd²) = **jusqu'à +8 °F** — chiffres plus fins que la fourchette UNH déjà citée au domaine.
+
+- [Ice to Protect Outdoor-Growing Plants against Frosts and Freezes](https://ohioline.osu.edu/factsheet/hyg-1262) — Ohio State University Extension, anglais, fiche technique ★★★
+  · Droits : **inspiration seule** (© 2016 The Ohio State University)
+  · Pages : « Récolter avant les premières gelées », « Protéger du froid »
+  · Ce qu'on y prend : l'arrosage anti-gel fonctionne par chaleur latente (**≈ 80 cal/g** libérées au gel de l'eau, tissu maintenu à 0 °C tant que l'eau continue de geler en surface — pas la glace elle-même qui protège) ; must être appliqué en continu sur toute la zone jusqu'à dégel complet ou hausse de température ; **inefficace contre le « gel noir » par inversion thermique**, technique jamais testée ici sur piment (utilisée pour cultures ornementales/vergers).
+
+- [Utiliser et cultiver sous les tunnels nantais, P17…](https://lepotagerpermacole.fr/utiliser-et-cultiver-sous-les-tunnels-nantais-p17/) — Le Potager Permacole, français, article
+  · Droits : **inspiration seule** (© Le Potager Permacole)
+  · Pages : « Protéger du froid », « Température du sol »
+  · Ce qu'on y prend : le voile P17 seul ne gagne qu'**1 à 2 °C la nuit** (bien moins que les 3-8 °C parfois annoncés pour un tunnel complet) ; installation 10-15 jours avant les premiers semis pour préchauffer le sol ; aération obligatoire dès que le soleil tape, fermeture en fin d'après-midi ; gains observés : tomates ~2 semaines d'avance sur la floraison, courgettes récoltées fin mai contre 3 semaines plus tard en plein air. **Nuance à retenir : le voile seul chauffe peu, c'est la structure fermée (tunnel) qui fait la différence.**
+
+- [How to Use a Wall of Water to Extend the Growing Season](https://www.gardeningknowhow.com/garden-how-to/tools/wall-of-water.htm) — Gardening Know How, anglais, article
+  · Droits : **inspiration seule** (© Future Publishing Limited 2022)
+  · Pages : « Créer un microclimat » (domaine 7)
+  · Ce qu'on y prend : protection annoncée jusqu'à des températures « dans les 10-20 °F » (proche de 0 à −5 °C) ; pas de chiffre de semaines gagnées précis sur cette page (voir mesure indépendante ci-dessous).
+
+- [Wall of Water Increased Growing Degree Days for Tomatoes and More](https://www.homemadehints.com/wall-of-water-increased-growing-degree-days/) — HomemadeHints.com, anglais, expérience personnelle documentée (non académique)
+  · Droits : **inspiration seule** (© 2011-2026 HomemadeHints)
+  · Pages : « Créer un microclimat » (domaine 7)
+  · Ce qu'on y prend : mesure indépendante sur 8 jours — mini/maxi extérieurs 34-55 °F / 60-85 °F contre 45-60 °F / 75-85 °F sous wall-o-water ; **120,2 degrés-jours de croissance cumulés sous protection contre 49,5 dehors**, soit environ 8 jours d'avance biologique gagnés sur une semaine de calendrier. Preuve de terrain amateur, pas une étude contrôlée — à présenter comme telle.
+
+- [A quelle date surviennent les premières gelées en plaine ?](https://www.futura-sciences.com/planete/questions-reponses/meteorologie-date-surviennent-premieres-gelees-plaine-23604/) — Futura-Sciences (Karine Durand), français, article de vulgarisation citant Météo-France ★★
+  · Droits : **inspiration seule** (© Futura-Sciences)
+  · Pages : « Récolter avant les premières gelées »
+  · Ce qu'on y prend : dates moyennes des premières gelées en plaine — nord-est début-mi octobre, centre/centre-est fin octobre, nord-ouest et Île-de-France début-mi novembre, sud-ouest mi-novembre, sud-est fin novembre à mi-décembre ; l'arrivée varie aussi avec le relief (vallée vs colline/montagne, à échelle d'un même département) ; retard de 5 à 10 jours depuis 1980 selon Météo-France.
+
+- [Normales et records climatologiques 1981-2010 à Clermont-Ferrand — Aulnat](https://www.infoclimat.fr/climatologie/normales-records/1981-2010/clermont-ferrand-aulnat/valeurs/07460.html) — Infoclimat (données validées Météo-France), français, portail météo ★★★
+  · Droits : **inspiration seule** (page indique « données officielles validées par Météo-France »)
+  · Pages : « Récolter avant les premières gelées » (exemple Auvergne)
+  · Ce qu'on y prend : à Clermont-Ferrand-Aulnat (Puy-de-Dôme, plaine de Limagne, 1981-2010), températures minimales moyennes négatives ou proches de 0 °C de novembre à février (janvier −0,1 °C, décembre 0,8 °C), record de froid **−29,0 °C le 14 février 1929** — exemple chiffré pour construire un calendrier de gelées par région/altitude en Auvergne.
+
+- [De nouvelles normales pour qualifier le climat en France](https://meteofrance.com/actualites-et-dossiers/actualites/climat/de-nouvelles-normales-pour-qualifier-le-climat-en-france) — Météo-France, français, article institutionnel ★★★
+  · Droits : **inspiration seule** (© 2026 Météo-France, droits de reproduction à vérifier séparément)
+  · Pages : « Récolter avant les premières gelées »
+  · Ce qu'on y prend : les normales climatiques (dont les dates de gelées) sont calculées sur des périodes glissantes de 30 ans, mises à jour chaque décennie ; référence actuelle 1991-2020 (remplace 1981-2010) — utile pour justifier pourquoi les dates de gelées « moyennes » évoluent dans le temps.
+
+### Études (bibliographie primaire)
+
+- [Diaz-Perez 2010 — Bell Pepper (*Capsicum annuum* L.) Grown on Plastic Film Mulches: Effects on Crop Microenvironment, Physiological Attributes, and Fruit Yield](https://doi.org/10.21273/HORTSCI.45.8.1196) — *HortScience* 45(8):1196-1204, anglais, étude ★★★ · Niveau A (preuve primaire)
+  · Droits : © American Society for Horticultural Science — **inspiration seule** (résumé non lu : la page ASHS et le miroir ResearchGate renvoient une erreur 403 aux robots ; titre, auteur, revue, année et DOI confirmés par résolution du DOI et par recoupement de plusieurs pages tierces qui le citent)
+  · Ce qu'on y prend (d'après plusieurs sources tierces citant l'étude, à vérifier avant citation ferme) : sur poivron, le rendement total serait plus élevé sous paillis noir que sous les autres couleurs testées (blanc, rouge, argenté, olive, bleu, clair), le paillis noir/olive augmentant la température du sol d'environ **+4 °C** par rapport au sol nu, contre une hausse plus faible sous argenté/blanc. Chiffres à confirmer dans le texte intégral avant usage ferme dans le contenu — actuellement une source de second rang (résumé de résumé).
+
+### Images
+
+- [Vegetables grown on plastic mulch.JPG](https://commons.wikimedia.org/wiki/File:Vegetables_grown_on_plastic_mulch.JPG) — USDA NRCS (New Jersey), auteur non identifié · **Licence : domaine public** (œuvre d'un employé fédéral américain)
+  · Pages : « Température du sol », « Préparer le sol »
+  · Usage : illustration du paillage plastique en plein champ.
+
+- [Vliesdoek voor vervroeging.jpg](https://commons.wikimedia.org/wiki/File:Vliesdoek_voor_vervroeging.jpg) — Rasbak · **Licence : CC BY-SA 3.0** / GFDL (réutilisable avec attribution)
+  · Pages : « Protéger du froid »
+  · Usage : illustration d'un voile de forçage posé au champ (littéralement « voile pour précocité » en néerlandais).
+
+- [Coldframe 1.jpg](https://commons.wikimedia.org/wiki/File:Coldframe_1.jpg) — auteur non identifié · **Licence : domaine public**
+  · Pages : « Protéger du froid », « Cultiver sous mini-serre » (domaine 16)
+  · Usage : illustration simple d'un châssis froid.
+
+## Recherche ciblée pleine terre — angle 1, agronomie en saison courte (2026-09-18)
+
+Recherche ciblée sur l'agronomie du piment en plein champ en climat tempéré à été court
+(Auvergne/Massif central, nord de la France, Belgique, Royaume-Uni, Allemagne, Suisse,
+Scandinavie, Canada, nord des États-Unis) : seuils de température du sol, espacement réel des
+fiches d'extension (vs NMSU, plus chaud), dates de plantation, rendement en plein champ. Détail et
+placement page par page dans les `sources.md` des pages listées ci-dessous. Budget utilisé : 24
+recherches web, 26 pages ouvertes (WebFetch ou curl direct quand WebFetch renvoyait 403).
+
+### Guides et fiches d'extension (Amérique du Nord)
+
+- [Growing Tomatoes, Peppers, and Eggplants in Wisconsin (A3687)](https://hort.extension.wisc.edu/files/2014/11/A3687.pdf) — K.A. Delahaut & A.C. Newenhouse, University of Wisconsin–Madison Extension, anglais, guide technique 24 p. ★★★
+  · Droits : **inspiration seule** (© University of Wisconsin, publication d'extension sans licence de réutilisation explicite trouvée)
+  · Fichier : `../07-temperature-humidite-et-climat/saison-courte/growing-tomatoes-peppers-eggplants-wisconsin-a3687.pdf` (hors git — placé dans ce dossier car la page couvre tout le domaine)
+  · Pages : « Contraintes du climat tempéré », « Quand planter ? », « Température du sol », « Espacement des plants »
+  · Ce qu'on y prend : semis piment 6-8 semaines avant plantation au champ (plus tôt que la tomate) ; germination 80-90 °F (27-32 °C) puis 70 °F (21 °C) après émergence ; plantation dans le Wisconsin repoussée au 1er juin (sud), +1 semaine bord du lac Michigan, +2 semaines nord ; nouaison **seulement entre 75-86 °F (24-30 °C)**, nuits < 72 °F (22 °C) → mauvaise nouaison, > 90 °F ou < 55 °F (13 °C) → chute massive des fleurs ; espacement doubles rangs 14 po (35 cm) × 40 po (102 cm) entre centres, 12-18 po (30-46 cm) sur le rang ; voile léger = +4-8 °F de protection.
+
+- [Growing Peppers in West Virginia](https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia) — West Virginia University Extension, anglais, fiche technique ★★★
+  · Droits : **inspiration seule** (© WVU Extension, pas de licence de réutilisation explicite)
+  · Pages : « Quand planter ? », « Température du sol », « Espacement des plants », « Contraintes du climat tempéré »
+  · Ce qu'on y prend : semis 8 semaines avant plantation extérieure ; germination 80-90 °F puis sol idéal 70 °F ; **transplanter seulement quand les nuits sont durablement > 50 °F (10 °C)** ; nuits < 60 °F (15,5 °C) ou > 70 °F (21 °C), ou jour > 90 °F, affaiblissent la croissance ; espacement 15-18 po (38-46 cm) sur le rang, rangs 30-36 po (76-91 cm) ; les petites variétés à petits fruits tolèrent mieux le froid et le chaud que les gros bell peppers.
+
+- [New England Vegetable Management Guide — Pepper](https://nevegetable.org/crops/pepper) — University of Massachusetts Amherst, avec UConn/UMaine/UNH/URI/UVM Extension, anglais, guide de production commerciale ★★★
+  · Droits : **inspiration seule** (© UMass Amherst 2026)
+  · Pages : « Quand planter ? », « Température du sol », « Espacement des plants »
+  · Ce qu'on y prend : **transplanter au champ seulement quand la température du sol atteint au moins 60 °F (15,5 °C)** et tout risque de gel écarté ; pH 6,0-6,8 ; semis 8 semaines avant transplantation ; poivron vert 55-60 jours de la transplantation à la première fructification, +20 jours de plus pour la couleur ; espacement 12-18 po (30-46 cm) sur le rang × 3 pi (91 cm) entre rangs ; nuits < 60 °F ou jour > 85 °F (29 °C) → chute des fleurs et mauvaise nouaison.
+
+- [Guide to Vegetable Production in Ontario (Publication 839), chapitre Peppers](https://www.ontario.ca/files/2024-02/omafra-guide-to-vegetable-production-in-ontario-en-2024-02-15.pdf) — OMAFRA (Ontario Ministry of Agriculture, Food and Rural Affairs), 2024, anglais, guide de référence commercial ★★★★
+  · Droits : **inspiration seule** (© King's Printer for Ontario ; contenu gouvernemental librement consultable mais licence de réutilisation non confirmée pour ce document précis)
+  · Fichier : PDF non enregistré (88 Mo, hors budget raisonnable pour ce dossier) — lu intégralement via `curl` + extraction de texte, contenu vérifié directement à l'URL ci-dessus
+  · Pages : « Température du sol », « Quand planter ? », « Espacement des plants », « Contraintes du climat tempéré », « Récolter avant les premières gelées »
+  · Ce qu'on y prend : **température minimale du sol pour la plantation 16 °C (61 °F)** ; température de l'air optimale 22-30 °C (72-86 °F) ; date de plantation la plus précoce fin mai, après le risque de gel ; plants élevés en pépinière **8-10 semaines** ; germination optimale à 29 °C (min 18 °C, max 35 °C), levée en 8 jours ; croissance optimale jour 18-24 °C / nuit 15-18 °C ; solution de démarrage pleine dose si sol < 18 °C, demi-dose entre 18-27 °C, inutile au-dessus de 27 °C ; espacement rangs simples précoces 100 cm × 30 cm, standard 100 cm × 45 cm, doubles rangs 45 × 45 cm sur planches de 1,5 m ; maturité 65-80 jours (bell), 60-80 jours (banane), 65-85 jours (spécialités) après transplantation ; **rendement moyen plein champ Ontario : 22-27 t/ha en transformation, 13-18 t/ha en frais**.
+
+- [Vegetable Varieties for Gardeners — recherche « pepper »](https://vegvariety.cce.cornell.edu/main/showVarieties.php?searchCriteria=pepper&searchIn=1&crop_id=0&sortBy=overallrating&order=DESC) — Cornell University Cooperative Extension, anglais, base de données variétale ★★★
+  · Droits : **inspiration seule** (© Cornell University, pas de restriction de réutilisation explicite mais contenu protégé)
+  · Pages : « Contraintes du climat tempéré », « Récolter avant les premières gelées »
+  · Ce qu'on y prend : jours à maturité par variété notée par des jardiniers (ex. Cayenne Long 60-85 j, Thai Dragon 75 j, Biker Billy 66 j) ; écart typique de **20 à 30 jours entre récolte au stade vert et pleine couleur rouge** pour une même variété (ex. Sahuaro 68 j vert / 90 j rouge, El Jefe 67 j vert / 90 j rouge).
+
+### France et Auvergne
+
+- [Potager en montagne : culture, variétés de légumes adaptées](https://www.gerbeaud.com/jardin/fiches/potager-montagne,1738.html) — Gerbeaud, français, fiche conseil
+  · Droits : **inspiration seule** (© Gerbeaud)
+  · Pages : « Contraintes du climat tempéré », « Quand planter ? »
+  · Ce qu'on y prend : **température minimale de germination du piment/poivron en montagne : 18 °C** ; semis en avril au chaud, plantation mi-mai/juin, récolte fin août-mi octobre ; serre fortement conseillée pour stocker les jeunes plants à l'abri jusqu'à la mise en terre ; variétés recommandées : Corno di toro et Sweet Chocolate (poivrons précoces), De la Bresse (piment rustique).
+
+- [Piment : semis, culture et récolte](https://www.gerbeaud.com/jardin/fiches/piment-semis-culture-recolte,1072.html) — Gerbeaud, français, fiche conseil
+  · Droits : **inspiration seule** (© Gerbeaud)
+  · Pages : « Quand planter ? », « Température du sol »
+  · Ce qu'on y prend : semis en chaleur (≥ 18 °C, idéalement sur couche chauffante) dès fin février/mars, germination en 15 jours à 25 °C ; plantation fin mai quand les températures sont suffisamment hautes ; **le piment souffre fortement sous 10 °C, il faut le maintenir entre 16 et 20 °C**.
+
+- [Culture du piment : variétés, plantation, entretien, récolte](https://www.terrevivante.org/contenu/culture-piment-varietes-plantation-entretien-recolte/) — Terre Vivante, français, guide de jardinage bio
+  · Droits : **inspiration seule** (© Terre Vivante)
+  · Pages : « Quand planter ? », « Température du sol »
+  · Ce qu'on y prend : semis sous abri chauffé (25-28 °C) mi-février ; plantation en extérieur en mai quand le sol est stable ; **protection par voile ou tunnel de forçage si les températures descendent sous 15 °C** ; espacement 50 cm entre plants.
+
+### Royaume-Uni et Europe du Nord
+
+- [How to grow chilli peppers](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — Royal Horticultural Society (RHS, Royaume-Uni), anglais, fiche conseil ★★★
+  · Droits : **inspiration seule** (© The Royal Horticultural Society 2026)
+  · Pages : « Quand planter ? », « Contraintes du climat tempéré »
+  · Ce qu'on y prend : plantation en extérieur fin mai/début juin, une fois les nuits **durablement à au moins 12 °C** ; les plants tolèrent un minimum nocturne de 12 °C mais poussent mieux au-dessus de **15 °C** ; au-delà de 30 °C, la nouaison diminue ; récolte extérieure généralement à partir d'août.
+
+- [Chilli pepper Trial Results (RHS Plant Trials, 2023)](https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/chilli-peppers) — Royal Horticultural Society, anglais, résultats d'essai variétal ★★★
+  · Droits : **inspiration seule** (© The Royal Horticultural Society 2026)
+  · Pages : « Contraintes du climat tempéré »
+  · Ce qu'on y prend : essai 2023 de 43 variétés sous tunnels non chauffés (RHS Bridgewater, Rosemoor) et serre non chauffée (RHS Wisley) — semis début février, rempotage mi-avril, pots définitifs en mai ; variétés primées AGM adaptées à ces conditions non chauffées : Apache F1, Fuego, Hungarian Hot Wax, Hot Thai, Radiance, Reggae, Spangles (*C. baccatum*).
+
+- [Guide - bästa råden för odling av chili och paprika](https://www.impecta.se/sv/jordnara/lar-dig-mer-om-att-odla-chili-och-paprika) — Impecta Fröhandel (semencier suédois), suédois, guide de culture
+  · Droits : **inspiration seule** (© Impecta.se, mise à jour 2024-12-30)
+  · Pages : « Quand planter ? », « Contraintes du climat tempéré »
+  · Ce qu'on y prend : semis février-mars (climat suédois froid, culture directe au sol impossible) ; germination à 25 °C avec chaleur de fond, puis 20-22 °C pour des plants trapus ; sortie en extérieur seulement après tout risque de gel, protection par voile en régions froides.
+
+- [Chili dyrkning (GUIDE) — Såning, udplantning og pasning](https://havehandel.dk/blogs/guides/chili-dyrkning-komplet-guide) — Havehandel.dk (jardinerie danoise), danois, guide de culture
+  · Droits : **inspiration seule** (© Havehandel.dk)
+  · Pages : « Quand planter ? », « Contraintes du climat tempéré »
+  · Ce qu'on y prend : semis dès décembre sous lumière de croissance, ou en février pour une plantation en serre/extérieur plus tardive ; récolte extérieure/serre généralement à partir de début août ; la courte saison danoise est gérée par un semis très précoce, pas par des variétés spécifiques identifiées.
+
+### Études (bibliographie primaire, niveau A)
+
+- [Rajametov, Lee, Jeong, Cho, Nam & Yang 2021 — The Effect of Night Low Temperature on Agronomical Traits of Thirty-Nine Pepper Accessions (*Capsicum annuum* L.)](https://doi.org/10.3390/agronomy11101986) — *Agronomy* 11(10):1986, National Institute of Horticultural & Herbal Science (Corée du Sud), anglais, étude ★★★ · Niveau A (preuve primaire)
+  · Droits : **réutilisable** (MDPI, CC BY 4.0 confirmé via CrossRef) — page MDPI bloquée aux robots (403), résumé lu via l'indexation AGRIS/FAO et confirmé par recoupement
+  · Pages : « Contraintes du climat tempéré », « Espacement des plants »
+  · Ce qu'on y prend : 39 accessions cultivées à température de nuit **15 °C (témoin) vs 10 °C (froid)** — en froid, hauteur des plants, nombre de fleurs, nombre total de fruits, rendement, poids frais du fruit, longueur, diamètre et **nombre de graines par fruit diminuent nettement** chez la plupart des accessions, mais l'ampleur varie fortement selon le génotype (7 groupes identifiés par classification hiérarchique) — base scientifique pour un trait `coldTolerance` variétal indépendant de la précocité.
+
+- [Aidoo, Sherman, Lazarovitch, Fait & Rachmilevitch 2019 — Physiology and metabolism of grafted bell pepper in response to low root-zone temperature](https://doi.org/10.1071/FP18206) — *Functional Plant Biology* 46(4):339-349, Israël, anglais, étude ★★★ · Niveau A (preuve primaire)
+  · Droits : © CSIRO Publishing — **inspiration seule** (titre, auteurs et année confirmés via CrossRef ; résumé consulté par recoupement, texte intégral non lu)
+  · Pages : « Température du sol »
+  · Ce qu'on y prend : racines à **14 °C constants vs 27 °C (témoin)** — photosynthèse et transpiration nettement inhibées chez le porte-greffe sensible (Canon), bien moins chez le porte-greffe tolérant (S103) qui maintient un potentiel puits plus élevé ; confirme que le porte-greffe/la variété change la tolérance au froid du sol, pas seulement l'espèce.
+
+Non retenu faute d'accès : UMN Extension (« Growing peppers », extension.umn.edu) et UC ANR
+(« Growing Peppers — Soil & Cool Temperatures », ucanr.edu/321486.pdf) — 403 systématique sur
+WebFetch et curl malgré plusieurs tentatives, contenu non vérifiable directement, non cités.
+
+## Recherche ciblée pleine terre — angle 3, sol, eau, ennemis (2026-09-18)
+
+Recherche ciblée sur ce qui n'existe pas en pot : le sol du jardin (tests, pH/chaulage, sols argileux
+froids, sols volcaniques d'Auvergne), l'eau en plein champ (besoins chiffrés, goutte-à-goutte,
+paillage, ollas, pourriture apicale) et les ennemis propres au plein champ (limaces, pucerons,
+altises, chenilles, campagnols, Phytophthora, Botrytis, rotation, plantes compagnes — folklore vs
+preuve). Chaque URL a été ouverte via WebFetch ou lue en texte extrait (`pdftotext`) avant citation ;
+détail par page dans les `sources.md` de chaque page. PDF illisibles par l'outil et non cités faute de
+lecture confirmée : GardenNotes #214 (Colorado State, version PDF — contenu récupéré via la version
+HTML du même GardenNotes à la place), fiche RHS « Slugs & snails » PDF *The Garden* 2017 (contenu
+récupéré via la page HTML RHS équivalente à la place), az1911 Ollas et GardenNotes #223 (récupérés
+via `pdftotext` en ligne de commande après échec du rendu binaire par l'outil WebFetch).
+
+### Sol : tests, pH, sols froids/volcaniques
+
+- [CMG GardenNotes #214 — Estimating Soil Texture: Sandy, Loamy, or Clayey](https://cmg.extension.colostate.edu/Gardennotes/214.pdf) — Colorado State University Extension, anglais, fiche technique ★★★
+  · Droits : **inspiration seule** (© Colorado State University)
+  · Pages : « Connaître son sol : le test du boudin »
+  · Ce qu'on y prend : seuils chiffrés du test du boudin — **< 2,5 cm = texture sableuse**, **2,5-5 cm = texture moyenne (limon argileux)**, **> 5 cm = texture argileuse fine**.
+
+- [Testing and Improving Soil Drainage](https://yardandgarden.extension.iastate.edu/how-to/testing-and-improving-soil-drainage) — Iowa State University Extension, anglais, fiche technique ★★★
+  · Pages : « Connaître son sol : le test du trou d'eau »
+  · Ce qu'on y prend : seuils du test de percolation — **1-3 po/h (2,5-7,6 cm/h) = drainage correct**, **< 1 po/h = mauvais drainage**, **> 4 po/h = très drainant**.
+
+- [Soil Preparation and Liming for Vegetable Gardens (VH024)](https://ask.ifas.ufl.edu/vh024) — University of Florida IFAS Extension, anglais ★★★
+  · Pages : « Sol calcaire », « Amender un sol »
+  · Ce qu'on y prend : pH cible **5,8-6,5** pour la plupart des légumes ; chaulage si pH < 5,5 (dolomie ~2-3 lb/100 pi²) ; un sol déjà calcaire n'a jamais besoin de chaux.
+
+- [CMG GardenNotes #223 — Iron Chlorosis of Woody Plants](https://cmg.extension.colostate.edu/Gardennotes/223.pdf) — Colorado State University Extension, anglais ★★★
+  · Pages : « Sol calcaire »
+  · Ce qu'on y prend : mécanisme de la chlorose ferrique en sol calcaire (fer chimiquement bloqué au-delà de pH 7) et traitement par fer chélaté (Fe-EDDHA).
+
+- [Warming soil for planting](https://www.rhs.org.uk/propagation/pre-warm-soil) — RHS (UK), anglais ★★★
+  · Pages : « Sol argileux »
+  · Ce qu'on y prend : l'argile reste froide car gorgée d'eau (l'évaporation de l'eau, pas le sol lui-même, réchauffe) ; cloche/voile 4-6 semaines avant plantation pour accélérer.
+
+- [Terre fertile, terre fragile](https://www.decouvrir.parcdesvolcans.fr/terre-fertile-terre-fragile) — Parc naturel régional des Volcans d'Auvergne, français, article institutionnel
+  · Droits : **inspiration seule** (© Syndicat mixte du Parc naturel régional des Volcans d'Auvergne)
+  · Pages : « Sol argileux », « Amender un sol » (exemple régional Auvergne)
+  · Ce qu'on y prend : les sols volcaniques d'Auvergne sont riches en silice/oligo-éléments (bonne rétention d'eau, aération des sols lourds) mais **fragiles en surface** (meubles, sensibles à l'érosion par le gel-dégel et le ruissellement) — nuance utile pour un contenu régional Auvergne, sans confondre « volcanique » et « toujours facile à travailler ».
+
+- [Gis Sol » Carte des sols sur le Géoportail](https://www.gissol.fr/donnees/carte-sur-le-geoportail-4789) — Gis Sol / INRAE / IGN, français, portail institutionnel
+  · Droits : **inspiration seule** (licence de réutilisation des données non confirmée à l'ouverture ; © INRAE affiché en pied de page)
+  · Pages : domaine (référence pour du contenu régionalisé sur le type de sol)
+  · Ce qu'on y prend : carte pédologique de France (Référentiels Régionaux Pédologiques, 1/250 000) consultable gratuitement sur le Géoportail de l'IGN — outil pour illustrer/vérifier le type de sol dominant d'une région (ex. Auvergne) plutôt qu'une généralité non vérifiable.
+
+- [Crop Rotation in the Vegetable Garden](https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden) — Iowa State University Extension, anglais ★★★
+  · Pages : « Amender un sol », « Fertilité du sol »
+  · Ce qu'on y prend : ne pas replanter une Solanacée (piment compris) au même endroit avant **3 à 4 ans (5+ si possible)**.
+
+- [Cover Crops for Gardens](https://extension.umd.edu/resource/cover-crops-gardens) — University of Maryland Extension, anglais ★★★
+  · Pages : « Amender un sol », « Fertilité du sol »
+  · Ce qu'on y prend : engrais verts d'hiver semés **mi-août à mi-octobre**, seigle/vesce velue/trèfle incarnat pour les sols lourds et la fixation d'azote.
+
+### Eau : besoins chiffrés, techniques
+
+- [Chapter 6 — Kc, FAO Irrigation and Drainage Paper 56](https://www.fao.org/4/x0490e/x0490e0b.htm) — FAO, anglais, référence internationale ★★★
+  · Pages : « Cultiver avec peu d'arrosage »
+  · Ce qu'on y prend : coefficient cultural du poivron — **Kc initial 0,6 / Kc mi-saison 1,05 / Kc fin de saison 0,90**.
+
+- [Growing Peppers in the Home Garden](https://ohioline.osu.edu/factsheet/hyg-1618) — Ohio State University Extension, anglais ★★★
+  · Pages : « Cultiver avec peu d'arrosage »
+  · Ce qu'on y prend : besoin chiffré **1-2 pouces (2,5-5 cm) d'eau/semaine**.
+
+- [Drip Irrigation in the Home Vegetable Garden (C1095)](https://fieldreport.caes.uga.edu/publications/C1095/) — University of Georgia Extension, anglais ★★★
+  · Pages : « Cultiver avec peu d'arrosage »
+  · Ce qu'on y prend : le goutte-à-goutte économise **75 % d'eau** vs aspersion.
+
+- [Irrigating with Ollas (AZ1911)](https://extension.arizona.edu/sites/default/files/2024-08/az1911-2021.pdf) — University of Arizona Cooperative Extension, anglais ★★★
+  · Fichier : `cultiver-avec-peu-d-arrosage/irrigation-avec-des-ollas-uarizona.pdf` (dans ce dossier, hors git)
+  · Pages : « Cultiver avec peu d'arrosage », « Cultiver dans un emplacement très sec »
+  · Ce qu'on y prend : économie d'eau **60-70 %** vs arrosage manuel, racines qui encerclent l'olla.
+
+- [Efficient organic mulch thickness for soil and water conservation in urban areas](https://pmc.ncbi.nlm.nih.gov/articles/PMC7973797/) — *Scientific Reports*, 2021 · **CC BY 4.0** ★★★★
+  · Pages : « Cultiver avec peu d'arrosage », « Cultiver dans un emplacement très sec »
+  · Ce qu'on y prend : dose optimale de paillis organique **2,5-5 cm** — au-delà, le gain de rétention d'eau stagne (contredit l'idée « plus de paillis = toujours mieux »).
+
+- [Blossom-End Rot (A231)](https://pubs.nmsu.edu/_a/A231/) — New Mexico State University Extension, anglais · réutilisable avec citation ★★★
+  · Pages : « Cultiver avec peu d'arrosage », « Protéger de la pluie »
+  · Ce qu'on y prend : la pourriture apicale est avant tout un problème d'irrégularité d'arrosage, pas de manque de calcium en soi.
+
+### Ennemis du plein champ
+
+- [Slugs and snails](https://www.rhs.org.uk/biodiversity/slugs-and-snails) — RHS (UK), anglais ★★★★
+  · Pages : « Biodiversité et auxiliaires au jardin », « Le coin négligé : cultiver sans s'en occuper »
+  · Ce qu'on y prend : une étude RHS en conditions réelles **n'a trouvé aucune efficacité aux barrières classiques** (cuivre, coquilles d'œuf, gravier, laine) — contredit un folklore de jardinage répandu.
+
+- [How to Control Slugs in Your Garden (EM 9155)](https://extension.oregonstate.edu/catalog/pub/em-9155-how-control-slugs-your-garden) — Oregon State University Extension, anglais ★★★
+  · Pages : « Biodiversité et auxiliaires au jardin »
+
+- [Aphids on Chile Pepper Plants](https://ask.extension.org/kb/faq.php?id=758019) — Ask Extension, anglais
+  · Pages : « Biodiversité et auxiliaires au jardin »
+
+- [Pepper, Eggplant: Flea beetles](https://hortsense.cahnrs.wsu.edu/fact-sheet/pepper-eggplant-flea-beetles/) — WSU Extension, anglais ★★★
+  · Pages : « Biodiversité et auxiliaires au jardin »
+
+- [Cutworms](https://extension.umaine.edu/ipm/ipddl/publications/5015e/) — University of Maine Extension, anglais ★★★
+  · Pages : « Biodiversité et auxiliaires au jardin »
+  · Ce qu'on y prend : collerette enfoncée 2-3 cm dans le sol contre les noctuelles — ravageur propre au plein champ, absent en pot sur balcon.
+
+- [Vole Management in Home Backyards and Gardens](https://pubs.extension.wsu.edu/product/vole-management-in-home-backyards-and-gardens-home-garden-series/) — WSU Extension, anglais ★★★
+  · Pages : « Biodiversité et auxiliaires au jardin », « Le coin négligé : cultiver sans s'en occuper »
+  · Ce qu'on y prend : un paillis trop épais (> 5 cm) abrite les campagnols — contredit « plus de paillis = toujours mieux » côté ravageurs.
+
+- [Pepper (Capsicum spp.) – Phytophthora Blight (Root and Crown Rot)](https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-phytophthora-blight-root-crown-rot) — PNW Pest Management Handbooks (OSU/WSU/UI), anglais ★★★★
+  · Pages : « Protéger de la pluie »
+  · Ce qu'on y prend : actif surtout à 24-33 °C dans les zones détrempées après pluies fortes.
+
+- [Gray Mold (Botrytis)](https://extension.illinois.edu/plant-problems/gray-mold-botrytis) — University of Illinois Extension, anglais ★★★
+  · Pages : « Protéger de la pluie »
+  · Ce qu'on y prend : infection en ~20 h à 20-26 °C et forte humidité ; le temps chaud et sec stoppe la maladie.
+
+### Plantes compagnes et techniques alternatives : preuve vs folklore
+
+- [Gardening with Companion Plants (EM128E)](https://pubs.extension.wsu.edu/product/gardening-with-companion-plants-home-garden-series/) — WSU Extension, par Linda Chalker-Scott, anglais ★★★★
+  · Pages : « Plantes compagnes »
+  · Ce qu'on y prend : les listes classiques d'associations « bonnes/mauvaises » (héritées des 4 éléments/zodiaque) **n'ont aucune base scientifique**, comme l'horoscope ; ce qui est prouvé — fixation d'azote, ombrage physique, hausse des prédateurs, mycorhizes, confusion visuelle.
+
+- [Straw Bale Gardening (Clemson HGIC)](https://hgic.clemson.edu/factsheet/straw-bale-gardening/) — Clemson University HGIC, anglais ★★★
+  · Pages : « Culture sur botte de paille »
+
+- [Using Cereal Straw Bales in Home Gardens (FS329E)](https://wpcdn.web.wsu.edu/wp-ecommerce/uploads/sites/2/product-4446-sku-FS329E.pdf) — WSU Extension, par Linda Chalker-Scott, anglais, synthèse de recherche publiée ★★★★★
+  · Fichier : `culture-sur-botte-de-paille/using-cereal-straw-bales-wsu-chalker-scott.pdf` (dans ce dossier, hors git)
+  · Pages : « Culture sur botte de paille »
+  · Ce qu'on y prend : à la différence de la méthode commerciale de Joel Karsten, ce document synthétise la recherche publiée — une étude sur piment (El-Marzoky & Abdel-Sattar 2008) montre moins de ravageurs/maladies et un meilleur rendement en botte qu'en pleine terre, mais des besoins en eau/engrais supérieurs.
+
+- [Sheet mulching and lasagna composting with cardboard (EM 9559)](https://extension.oregonstate.edu/catalog/em-9559-sheet-mulching-lasagna-composting-cardboard) — Oregon State University Extension, anglais ★★★
+  · Pages : « Lasagne de jardin »
+  · Ce qu'on y prend : planche prête en **~6 mois** (ou immédiatement avec 5-8 cm de compost par-dessus) — nuance utile face au readme qui annonce « quelques semaines à quelques mois ».
+
+- [Keyhole gardens in the Growing The Future garden](https://botanicgarden.wales/2022/06/keyhole-gardens-in-the-growing-the-future-garden/) — National Botanic Garden of Wales, anglais ★★★
+  · Pages : « Keyhole garden »
+  · Ce qu'on y prend : origine confirmée au **Lesotho**, pour sols pauvres et climat sec.
+
+### Images
+
+- [Slug in VanDusen Botanical Garden](https://commons.wikimedia.org/wiki/File:Slug_in_VanDusen_Botanical_Garden.jpg) — Job (photo Gregory Badon) · **Licence : CC BY-SA 3.0 / GFDL 1.2+**
+  · Pages : « Biodiversité et auxiliaires au jardin », « Le coin négligé : cultiver sans s'en occuper »
+
+- [Drip irrigation and mulching](https://commons.wikimedia.org/wiki/File:Drip_irrigation_and_mulching.jpg) — Vis M · **Licence : CC BY-SA 4.0**
+  · Pages : « Cultiver avec peu d'arrosage »

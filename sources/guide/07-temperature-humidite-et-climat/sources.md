@@ -103,3 +103,217 @@ Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices
 - [Nguyen & Lantzke 2022 — Mitigating the adverse effects of semi-arid climate on Capsicum cultivation by using the retractable roof production system](https://pmc.ncbi.nlm.nih.gov/articles/PMC9608960/) — *Plants* 11(20) : 2794, Australie-Occidentale, anglais ★★ · [DOI 10.3390/plants11202794](https://doi.org/10.3390/plants11202794) · Niveau A (preuve primaire)
   · Droits : **réutilisable** (CC BY 4.0)
   · Ce qu'on y prend (résumé lu) : en climat semi-aride, chaleur et excès de soleil font tomber fleurs et jeunes fruits et brûlent les fruits ; sous toit rétractable (ombre, brumisation, filet) la température du couvert baisse et le rendement commercial passe de **39 à 97 t/ha**, qualité inchangée. Justifie « protéger de la chaleur » et l'ombrage estival.
+
+## Recherche ciblée pleine terre — angle 4, climat local et variétés (2026-09-18)
+
+Quatrième angle de la campagne « pleine terre en climat tempéré à été court » : données climatiques
+ouvertes exploitables par l'app, climat auvergnat précis, variétés qui réussissent en extérieur en
+climat frais. Détail complet, chiffres et droits dans les `sources.md` de chaque page ; cette section
+résume la synthèse transversale du domaine. Budget utilisé : 30 recherches web, ~40 pages ouvertes.
+
+**Données climatiques ouvertes — ce que l'app peut réellement embarquer** (détail dans
+`ma-region-mois-par-mois-le-calendrier-climatique/sources.md`) : une seule source est directement
+réutilisable en base — le CSV quotidien
+[« Données climatologiques de base — quotidiennes »](https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-quotidiennes)
+de Météo-France sur data.gouv.fr, sous **Licence Ouverte / Open Licence 2.0 (Etalab)**, réutilisation
+commerciale permise, granularité station/jour, mis à jour quotidiennement. Toutes les autres pistes
+citées dans la mission ont été vérifiées et écartées ou reléguées en « inspiration seule » : les fiches
+FICHECLIM PDF de Météo-France (téléchargeables librement mais dont la reproduction est **explicitement
+interdite** par une mention imprimée sur le document — voir `ficheclim-clermont-ferrand-1991-2020.pdf`
+et `ficheclim-aurillac-1991-2020.pdf` sauvegardés dans le dossier de la page), Infoclimat (licence
+Etalab pour une partie des stations mais accès par clé API bridé à 7 jours consécutifs et données
+commerciales restreintes), DRIAS, AgroClim/INRAE et Copernicus CDS (ERA5) qui offrent tous une API mais
+sans qu'aucune licence claire ni granularité station simple n'ait pu être confirmée en page d'accueil.
+Aucune carte de rusticité USDA officielle pour la France/l'Europe n'a été trouvée (plantmaps.com
+inaccessible, 403 à chaque tentative) — à défaut, un score maison dérivé des Tn du CSV Etalab est la
+seule option identifiée.
+
+**Auvergne (Clermont-Ferrand, Aurillac, Le Puy)** — normales Météo-France 1991-2020 (détail dans
+`ma-region-mois-par-mois-le-calendrier-climatique/sources.md`) : Clermont-Fd (331 m) 55,7 jours de gel/an,
+Aurillac (632 m) 70,6 jours de gel/an, Le Puy-en-Velay (600-888 m) **104,1 jours de gel/an** — soit
+près du double de Clermont-Ferrand pour deux préfectures de la même région. Aucune source locale
+(chambre d'agriculture 63/43/15, site de jardinage ou chaîne YouTube spécifiquement auvergnate) n'a été
+trouvée au-delà d'un reportage France 3 généraliste et d'une page technique de la Chambre d'agriculture
+du Puy-de-Dôme consacrée aux grandes cultures (céréales, colza) sans aucun contenu potager/piment — gap
+confirmé, pas de source de terrain auvergnate identifiée pour l'instant.
+
+**Variétés pour saison courte** — détail et droits dans
+`../collections/piments-pour-saison-courte/sources.md` et `../varietes/sources.md` : précocité chiffrée
+chez Johnny's Selected Seeds, Territorial Seed Company (Oregon), Real Seeds UK et Frosty Garden (Alaska
+subarctique) ; variétés traditionnelles de plein champ tempéré françaises et européennes (piment de
+Bresse, Doux des Landes, Gorria, Anglet, Kurtovska Kapia bulgare) ; mise en garde chiffrée sur le rocoto
+(*C. pubescens*, 207-296 jours à maturité en essai péruvien) : tolérant au froid mais **pas** un candidat
+« saison courte », contrairement à un raccourci fréquent dans les fiches brouillon existantes.
+
+### Ce qui manque ou contredit le plan actuel — 7 points
+
+1. **Les FICHECLIM Météo-France ne sont pas réutilisables** : la mention imprimée interdit toute
+   redistribution ; seul le CSV Etalab (mêmes chiffres, licence différente) peut être embarqué — à
+   corriger si une implémentation prévoyait de citer/afficher directement une fiche PDF.
+2. **Le Puy-en-Velay a 104 jours de gel/an, presque le double de Clermont-Ferrand (56)** : une seule
+   « région Auvergne » dans `refs/climate-fr.json` serait trompeuse ; il faut au minimum la maille
+   département, idéalement station.
+3. **Aucune carte de rusticité USDA officielle n'existe pour la France** : à ne pas présupposer comme
+   disponible ; le score de rusticité de l'app devra être calculé maison depuis les Tn du CSV Etalab.
+4. **Le rocoto n'est pas une variété « saison courte »** : cycle mesuré de 207 à 296 jours (Pérou, CC BY)
+   — s'il apparaît dans une collection « saison courte » d'une fiche brouillon existante, c'est une
+   erreur à corriger ; il relève plutôt de « automne tardif » / « résistant au froid ».
+5. **Précocité chiffrée fiable trouvée pour 5 variétés seulement** (Early Jalapeño 60/80 j, Ace F1
+   50/70 j, Pathfinder 60 j, Dragonfly 55 j, règle générale 50-75 j pour le subarctique) — très en
+   dessous de l'objectif de couvrir Fatalii/Tummelsta/Kokopelli/Semillas La Palma variété par variété ;
+   leurs pages d'accueil et guides généraux ne donnent pas de jours à maturité, il faudrait ouvrir
+   chaque fiche produit individuellement (hors budget de cette passe).
+6. **Aucune variété alsacienne traditionnelle identifiée** malgré la mission qui en présupposait
+   l'existence — seuls des producteurs alsaciens récents (2020s) cultivant des variétés déjà connues ont
+   été trouvés, pas de cultivar historique nommé.
+7. **Le Doux des Landes est précoce mais pas rustique au froid** : les deux fiches vendeur recommandent
+   la serre au nord de la France malgré la précocité annoncée — à ne pas confondre `shortSeason` et
+   `coldTolerance` pour cette variété comme pour d'autres traditionnelles françaises (le Gorria, avec son
+   seuil documenté de 9 °C, est un meilleur candidat `coldTolerance` que `shortSeason`).
+
+## Recherche ciblée pleine terre — angle 2, allonger la saison (2026-09-18)
+
+Recherche ciblée sur les techniques d'allongement de saison (microclimat, masse thermique, gel,
+mûrissement des fruits verts). Voir aussi `15-pleine-terre-et-sol/sources.md` pour le paillage
+plastique, les buttes et les dates de gelées par région, listés au niveau de ce domaine pour éviter
+la redite.
+
+### Guides et articles
+
+- [How to Use a Wall of Water to Extend the Growing Season](https://www.gardeningknowhow.com/garden-how-to/tools/wall-of-water.htm) — Gardening Know How, anglais, article
+  · Droits : **inspiration seule** (© Future Publishing Limited 2022)
+  · Pages : « Créer un microclimat », « Prolonger la saison »
+  · Ce qu'on y prend : les manchons d'eau (« wall-o-water ») protégeraient jusqu'à des températures proches de 0 à −5 °C (« dans les teens » en °F) — pas de chiffre de semaines gagnées précis sur cette page.
+
+- [Wall of Water Increased Growing Degree Days for Tomatoes and More](https://www.homemadehints.com/wall-of-water-increased-growing-degree-days/) — HomemadeHints.com, anglais, expérience personnelle documentée (non académique)
+  · Droits : **inspiration seule** (© 2011-2026 HomemadeHints)
+  · Pages : « Créer un microclimat », « Prolonger la saison »
+  · Ce qu'on y prend : mesure indépendante sur 8 jours avec thermomètre min/maxi — sous manchon d'eau, mini 45-60 °F / maxi 75-85 °F contre 34-55 °F / 60-85 °F dehors ; **120,2 degrés-jours cumulés sous protection contre 49,5 dehors** (base 50 °F), soit environ 8 jours d'avance biologique. Preuve de terrain amateur, pas une étude contrôlée.
+
+- [Cloches: How to Use Them](https://www.rhs.org.uk/prevention-protection/cloches) — Royal Horticultural Society (UK), anglais, fiche conseil ★★★
+  · Droits : **inspiration seule** (© The Royal Horticultural Society 2026)
+  · Pages : « Prolonger la saison », « Créer un microclimat »
+  · Ce qu'on y prend : une cloche peut réchauffer le sol local jusqu'à **+10 °C**, gain de saison de **3-4 semaines à chaque bout** ; cloches hautes utiles pour accélérer la maturation d'aubergine/tomate/piment en fin de saison.
+
+- [Row Covers](https://extension.umd.edu/resource/row-covers) — University of Maryland Extension, anglais, fiche technique ★★★
+  · Droits : **inspiration seule** (© 2018-2026 University of Maryland)
+  · Pages : « Protéger un piment d'un gel léger », « Prolonger la saison »
+  · Ce qu'on y prend : voile léger **+2 °F**, voile moyen **+4 à 6 °F**, voile lourd **jusqu'à +8 °F** ; les cultures qui n'ont pas besoin de pollinisation par insectes peuvent rester couvertes jusqu'à la récolte, contrairement au piment qui en a besoin.
+
+- [Ice to Protect Outdoor-Growing Plants against Frosts and Freezes](https://ohioline.osu.edu/factsheet/hyg-1262) — Ohio State University Extension, anglais, fiche technique ★★★
+  · Droits : **inspiration seule** (© 2016 The Ohio State University)
+  · Pages : « Protéger un piment d'un gel léger », « Après un gel : la plante est-elle perdue ? »
+  · Ce qu'on y prend : l'arrosage anti-gel protège par chaleur latente de fusion (**≈ 80 cal/g** libérées quand l'eau gèle, tissu maintenu à 0 °C tant que le gel continu en surface) ; doit être appliqué en continu sur toute la zone jusqu'à dégel complet, sinon aggrave le froid en s'arrêtant trop tôt ; inefficace contre le gel par inversion thermique (« gel noir/clair ») ; technique documentée sur cultures ornementales/vergers, pas testée sur piment.
+
+- [Utiliser et cultiver sous les tunnels nantais, P17…](https://lepotagerpermacole.fr/utiliser-et-cultiver-sous-les-tunnels-nantais-p17/) — Le Potager Permacole, français, article
+  · Droits : **inspiration seule** (© Le Potager Permacole)
+  · Pages : « Prolonger la saison », « Créer un microclimat »
+  · Ce qu'on y prend : le voile P17 seul ne gagne qu'**1 à 2 °C la nuit** — bien moins qu'un tunnel fermé ; installation 10-15 jours avant les premiers semis ; aération dès que le soleil tape. **Nuance importante : un voile simple pose au sol chauffe peu, c'est la fermeture en tunnel qui fait la différence.**
+
+- [Protection hivernale des plantes](https://www.jardiner-malin.fr/fiche/protection-hivernal-des-plantes.html) — Jardiner Malin, français, fiche conseil
+  · Droits : **inspiration seule** (© Jardiner Malin)
+  · Pages : « Protéger un piment d'un gel léger », « Créer un microclimat »
+  · Ce qu'on y prend : un mur exposé au sud crée un microclimat qui peut faire « gagner plusieurs degrés en cas de gel » (pas de chiffre précis donné) ; ne pas protéger trop tôt en automne (les limaces se glissent sous les protections) ; poser les protections lourdes juste avant les premières gelées annoncées.
+
+- [Culture du piment : variétés, plantation, entretien, récolte](https://www.terrevivante.org/contenu/culture-piment-varietes-plantation-entretien-recolte/) — Terre Vivante, français, guide
+  · Droits : **inspiration seule** (© Terre Vivante)
+  · Pages : « Prolonger la saison »
+  · Ce qu'on y prend : en dessous de 15 °C, utiliser voile ou tunnel de forçage ; pour accélérer la maturation en fin de saison, « couper la tige un peu au-dessus du dernier fruit » (étêtage tardif) pour rediriger l'énergie de la plante vers les fruits déjà formés plutôt que vers la croissance.
+
+- [Topping or pruning pepper plants. Is it necessary?](https://www.cayennediane.com/topping-or-pruning-pepper-plants/) — Cayenne Diane, anglais, blog spécialisé piment
+  · Droits : **inspiration seule** (© CayenneDiane.com)
+  · Pages : « Prolonger la saison »
+  · Ce qu'on y prend : quelques semaines avant la première gelée, tailler toutes les branches sauf celles portant des fruits qui ont une chance de mûrir, supprimer fleurs et très jeunes fruits qui n'auront pas le temps de mûrir ; l'autrice cite des « études universitaires » non nommées où la taille précoce réduit le rendement total mais améliore la qualité du fruit — donc pas de gain net garanti, juste une redirection d'énergie en fin de saison.
+
+- [Ethylene of no effect: Why peppers do not mature after picking](https://phys.org/news/2012-08-ethylene-effect-peppers-mature.html) — Phys.org, relayant Max Planck Institute of Molecular Plant Physiology (Potsdam), anglais, article de vulgarisation scientifique ★★★
+  · Droits : **inspiration seule** (contenu soumis à copyright, reproduction sur permission)
+  · Pages : « Que faire des fruits verts en fin de saison ? » (domaine 20), « Prolonger la saison »
+  · Ce qu'on y prend : chez le piment habanero (non climactérique), contrairement à la tomate, **l'éthylène n'a quasiment aucun effet sur l'expression des gènes ou le métabolisme lors de la maturation** — les gènes de biosynthèse de l'éthylène ne sont pas induits dans le fruit, alors qu'un autre signal (encore non identifié) active les mêmes gènes de maturation en aval. Renvoie à l'étude source ci-dessous.
+
+- [How to Ripen Green Peppers Indoors After Harvest](https://harvesttotable.com/how-to-ripen-green-peppers-indoors-after-harvest/) — Harvest to Table, anglais, guide
+  · Droits : **inspiration seule** (© 2016-2026 Harvest to Table)
+  · Pages : « Que faire des fruits verts en fin de saison ? » (domaine 20)
+  · Ce qu'on y prend : recommande de stocker les fruits à 65-75 °F, ventilé, à l'abri du soleil direct, maturation en 7-14 jours, et d'ajouter une banane ou une pomme mûre pour « accélérer » via l'éthylène. **Contredit directement l'étude Max Planck/Osorio ci-dessous : le piment est non climactérique et ne répond pas à l'éthylène comme la tomate — le truc de la banane n'a pas de base scientifique solide pour le piment**, malgré sa popularité dans les guides de jardinage grand public.
+
+### Études (bibliographie primaire)
+
+- [Osorio, Alba, Nikoloski, Kochevenko, Fernie & Giovannoni 2012 — Integrative comparative analyses of transcript and metabolite profiles from pepper and tomato ripening and development stages uncovers species-specific patterns of network regulatory behavior](https://doi.org/10.1104/pp.112.199711) — *Plant Physiology* 159(4):1713-1729, Allemagne/USA, anglais, étude ★★★ · [PMID 22685169](https://pubmed.ncbi.nlm.nih.gov/22685169/) · [PMC3425208](https://pmc.ncbi.nlm.nih.gov/articles/PMC3425208/) · Niveau A (preuve primaire) — selon PubMed, DOI ci-dessus
+  · Droits : **réutilisable** (American Society of Plant Biologists, article en libre accès sur PMC)
+  · Pages : « Que faire des fruits verts en fin de saison ? » (domaine 20), « Prolonger la saison »
+  · Ce qu'on y prend (notice PubMed lue) : comparaison tomate (climactérique) / piment *Capsicum chinense* (non climactérique) sur les profils transcrits + métabolites pendant la maturation ; **les gènes de biosynthèse de l'éthylène ne sont pas induits chez le piment**, alors que les gènes situés en aval de la perception de l'éthylène (paroi cellulaire, caroténoïdes, récepteur never-ripe) le sont tout autant que chez la tomate — la maturation du piment est déclenchée par un signal différent de l'éthylène, ce qui explique pourquoi la banane/pomme ne « fait » pas mûrir un piment vert comme elle le fait pour une tomate verte.
+
+## Recherche ciblée pleine terre — angle 1, agronomie en saison courte (2026-09-18)
+
+Recherche ciblée sur l'agronomie du piment en plein champ en climat tempéré à été court : dates de
+semis intérieur, seuils de température (sol et nuit), effet des nuits fraîches sur la nouaison,
+choix variétal pour saison courte, rendement plein champ vs abri. Détail complet des sources
+nord-américaines, britanniques, françaises et scandinaves dans
+`../15-pleine-terre-et-sol/sources.md` (même campagne, listées au niveau de ce domaine pour éviter
+la redite ; cette section résume ce qui est spécifique aux pages de temperature-humidite-et-climat).
+
+### Guides et articles
+
+- [Growing Chile Peppers, Mild to Hot!](https://extension.umaine.edu/food-health/2024/05/30/growing-peppers-mild-to-hot/) — University of Maine Cooperative Extension, anglais, article
+  · Droits : **inspiration seule** (© University of Maine, aucune mention de licence de réutilisation)
+  · Pages : « Saison courte », « Réussir le piment en climat frais : les règles d'or »
+  · Ce qu'on y prend : semis à l'intérieur en mars-avril pour éviter tout risque de gel ; sol profond, moyennement fertile, bien drainé ; 6-8 h de soleil minimum ; astuce de terrain (culture en seau de 5 gallons) pour déplacer les plants en cas de coup de froid.
+
+- [Grow Heat Loving Plants](https://www.mofga.org/resources/season-extension/grow-heat-loving-plants/) — Maine Organic Farmers and Gardeners Association (MOFGA), anglais, article (© 2007)
+  · Droits : **inspiration seule** (© 2007 MOFGA)
+  · Pages : « Saison courte », « Réussir le piment en climat frais : les règles d'or »
+  · Ce qu'on y prend : semis dès la 2ᵉ-3ᵉ semaine de mars ; les auteurs utilisent une « serre chaude temporaire » posée sur un tas de compost actif (surface à 80-90 °F/27-32 °C, intérieur à 75 °F/24 °C quand il fait 40 °F/4 °C dehors) pour maintenir les jeunes plants au chaud jusqu'à fin juin/début juillet ; avertit qu'planter en sol froid et humide en juin est « une erreur sérieuse ».
+
+- [Guide - bästa råden för odling av chili och paprika](https://www.impecta.se/sv/jordnara/lar-dig-mer-om-att-odla-chili-och-paprika) — Impecta Fröhandel (Suède), suédois, guide
+  · Droits : **inspiration seule** (© Impecta.se)
+  · Pages : « Réussir le piment en climat frais : les règles d'or », « Saison courte »
+  · Ce qu'on y prend : semis février-mars indispensable (culture directe en extérieur impossible en Suède) ; germination 25 °C avec chaleur de fond puis 20-22 °C.
+
+- [Growing chile peppers](https://fatalii.net/growing_chile_peppers/) — Fatalii's Empire (Finlande), anglais, guide de culture ★★
+  · Droits : **inspiration seule** (© 2026 Fatalii.net, tous droits réservés)
+  · Pages : « Réussir le piment en climat frais : les règles d'or », « Saison courte »
+  · Ce qu'on y prend : en climat froid, **mieux vaut semer trop tôt que trop tard** (la saison est de toute façon trop courte) ; une journée de lumière au printemps vaut environ trois journées d'automne pour la croissance ; germination des variétés exotiques à 27-29 °C, chaleur cruciale ; méthode « bonchi » (bonsaï-chili) pour s'affranchir des contraintes de saison en cultivant en pot miniature pluriannuel.
+
+- [Chili dyrkning (GUIDE)](https://havehandel.dk/blogs/guides/chili-dyrkning-komplet-guide) — Havehandel.dk (Danemark), danois, guide
+  · Droits : **inspiration seule** (© Havehandel.dk)
+  · Pages : « Saison courte »
+  · Ce qu'on y prend : la saison danoise étant plus courte que le cycle du piment (4-7 mois de la levée à la maturité), tous les jardiniers sérieux sèment tôt (dès décembre sous lumière de croissance) ; récolte extérieure à partir de début août seulement.
+
+- [Potager en montagne : culture, variétés de légumes adaptées](https://www.gerbeaud.com/jardin/fiches/potager-montagne,1738.html) — Gerbeaud, français, fiche conseil
+  · Droits : **inspiration seule** (© Gerbeaud)
+  · Pages : « Altitude et saison »
+  · Ce qu'on y prend : en montagne, germination du piment/poivron dès 18 °C minimum, semis avril au chaud, plantation mi-mai/juin (plus tard qu'en plaine), récolte fin août-mi octobre (fenêtre plus courte) ; serre fortement conseillée pour compenser la saison raccourcie par l'altitude.
+
+- [Vegetable Varieties for Gardeners — pepper](https://vegvariety.cce.cornell.edu/main/showVarieties.php?searchCriteria=pepper&searchIn=1&crop_id=0&sortBy=overallrating&order=DESC) — Cornell University Cooperative Extension, anglais, base variétale
+  · Droits : **inspiration seule** (© Cornell University)
+  · Pages : « Saison courte », « Réussir le piment en climat frais : les règles d'or »
+  · Ce qu'on y prend : écart de 20 à 30 jours entre récolte au stade vert et pleine couleur pour une même variété — argument pour recommander la récolte verte en fin de saison courte plutôt que d'attendre la couleur.
+
+- [AAS Winning Sweet Peppers](https://all-americaselections.org/aas-winning-sweet-peppers/) et [Pepper Palate](https://all-americaselections.org/pepper-palate/) — All-America Selections, anglais, pages variétales ★★
+  · Droits : **inspiration seule** (© All-America Selections)
+  · Pages : « Réussir le piment en climat frais : les règles d'or »
+  · Ce qu'on y prend : variétés primées pour leur précocité en essai nord-américain multi-site — Orange Blaze F1 (couleur orange en 65-70 j après transplantation), Red Ember F1 (cayenne plus précoce que ses références de comparaison) ; confirme l'intérêt d'un filtre « jours à maturité » plutôt qu'un simple libellé « précoce ».
+
+### Études (bibliographie primaire, niveau A)
+
+- [Marcelis & Baan Hofman-Eijer 1999 — The Effect of Fruit Load, Defoliation and Night Temperature on the Morphology of Pepper Flowers and on Fruit Shape](https://doi.org/10.1006/anbo.1999.0852) — *Annals of Botany* 83(5):529-537, Pays-Bas, anglais, étude ★★★ · Niveau A (preuve primaire)
+  · Droits : © Oxford University Press/Annals of Botany Company — **inspiration seule** (résumé non lu : l'éditeur ne l'expose pas aux robots ; titre, auteurs, année et pagination confirmés via CrossRef)
+  · Pages : « Réussir le piment en climat frais : les règles d'or »
+  · Ce qu'on y prend (à recouper dans le texte avant citation ferme) : les basses températures de nuit modifient la morphologie florale du poivron (ovaire élargi, style raccourci, étamines déformées produisant un pollen stérile) et la forme du fruit qui en résulte — complète Polowick & Sawhney 1985 déjà cité, avec en plus l'effet de la charge en fruits et de la défoliation.
+
+- [SELECTION OF SWEET PEPPER (*CAPSICUM ANNUUM* L.) GENOTYPES FOR PARTHENOCARPIC FRUIT GROWTH](https://doi.org/10.17660/actahortic.2007.761.16) — *Acta Horticulturae* 761, 2007, anglais, étude ★★ · Niveau A (preuve primaire)
+  · Droits : © ISHS — **inspiration seule** (titre, auteurs et année confirmés via CrossRef, résumé non lu : ISHS bloque les robots)
+  · Pages : « Réussir le piment en climat frais : les règles d'or »
+  · Ce qu'on y prend (à recouper) : travaux de sélection de génotypes de poivron capables de développer des fruits sans pollinisation (parthénocarpie) — piste variétale directe pour sécuriser la nouaison en climat frais où les nuits fraîches perturbent la pollinisation, plutôt que de compter uniquement sur la précocité.
+
+- [Zhang, Tang, Xie, Li, Zhang & Wang 2024 — Exogenous strigolactones alleviate low-temperature stress in pepper seedlings by reducing the degree of photoinhibition](https://doi.org/10.1186/s12870-024-05622-3) — *BMC Plant Biology* 24:907, Chine, anglais, étude ★★ · Niveau A (preuve primaire)
+  · Droits : **réutilisable** (BMC/Springer Nature, CC BY 4.0)
+  · Pages : « Saison courte », « Dernières gelées »
+  · Ce qu'on y prend (résumé lu) : confirme que le stress dû aux basses températures **réduit la croissance des jeunes plants (−17 % de matière sèche des parties aériennes) et abîme la photosynthèse** dès l'exposition ; contexte physiologique du « ne pas sortir trop tôt » même si l'objectif est de gagner du temps.
+
+- [Song, Zhu, Wang et al. 2023 — Molecular Regulatory Mechanism of Exogenous Hydrogen Sulfide in Alleviating Low-Temperature Stress in Pepper Seedlings](https://doi.org/10.3390/ijms242216337) — *International Journal of Molecular Sciences* 24(22):16337, Chine, anglais, étude ★★ · Niveau A (preuve primaire)
+  · Droits : **réutilisable** (MDPI, CC BY 4.0)
+  · Pages : « Saison courte », « Dernières gelées »
+  · Ce qu'on y prend (résumé lu) : confirme génériquement que le froid abîme la photosynthèse et la conductance stomatique des jeunes plants de piment et endommage les membranes cellulaires — un jeune plant « choqué » par un excès de zèle au moment de la sortie met du temps à repartir, ce qui va à l'encontre du gain de saison recherché.
+
+Non retenu faute d'accès : UMN Extension (« Growing peppers ») — 403 systématique sur WebFetch et
+curl malgré plusieurs tentatives, contenu non vérifiable directement, non cité.
