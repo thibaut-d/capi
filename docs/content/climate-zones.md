@@ -105,7 +105,7 @@ reconnaît. Exemples tirés du jeu de villes.
 | 11 | **Tropical de plaine** | E0 | Bangkok, Hô Chi Minh-Ville, Manille, Jakarta, Singapour, Kuala Lumpur, Colombo, Chennai, Lagos, Abidjan, Accra, Kinshasa, Dar es Salaam, Dakar, Panama, La Havane, Manaus, Recife, Rio, Honolulu, Papeete, Miami | pas de saison froide : semer selon les pluies, plante pérenne, chaleur et humidité (nuits > 24 °C, pollen), ravageurs et virus toute l'année ; ombrage, drainage |
 | 12 | **Subtropical chaud à hiver doux** | E1 nuits > 24 °C × H0 (hiver 10-17 °C) | Canton, Hong Kong, Taipei, Hanoï, Chiang Mai, Yangon, Mumbai, Calcutta, Dacca, Delhi et Lahore (chaleur extrême), Monterrey, Mérida, Asunción, Santa Cruz, Nouméa, Houston, La Nouvelle-Orléans, Brisbane, Durban | l'été est trop chaud pour nouer : cultiver en saison fraîche (automne-hiver-printemps), ombrer l'été, mousson à drainer ; pérenne dehors |
 | 13 | **Aride et désertique** | modificateur aride dominant, E1 chaud × H0-H1 | Riyad, Dubaï, Le Caire, Marrakech, Téhéran, Karachi, Phoenix, Las Vegas ; Lima (aride frais) | tout dépend de l'eau : goutte-à-goutte, paillage, ombrage 40-50 %, sel ; culture d'hiver là où l'été dépasse 38 °C |
-| 14 | **Tropical d'altitude** | T (× H0-H1) | frais (nuits < 14 °C) : Bogotá, Quito, Cusco, Mexico, Addis-Abeba ; doux (14-18 °C) : Nairobi, Guatemala, Medellín, San José, Kampala, São Paulo, Curitiba, Brasília, Antananarivo, Harare, Kunming, Guadalajara, Oaxaca, Windhoek ; chaud (16-22 °C, jamais froid) : Bangalore | croissance toute l'année mais lente, nuits fraîches permanentes en variante froide (nouaison, fruits déformés : *C. pubescens* est chez lui), saison sèche à irriguer, pluies à drainer ; serre froide utile en altitude |
+| 14 | **Tropical d'altitude** | T (× H0-H1) | frais (nuits < 14 °C) : Bogotá, Quito, Cusco, Mexico ; doux (14-18 °C) : Nairobi, Addis-Abeba (culture réelle à 1 100-2 000 m, nuits optimales 15-20 °C — EIAR), Guatemala, Medellín, San José, Kampala, São Paulo, Curitiba, Brasília, Antananarivo, Harare, Kunming, Guadalajara, Oaxaca, Windhoek ; chaud (16-22 °C, jamais froid) : Bangalore | croissance toute l'année mais lente, nuits fraîches permanentes en variante froide (nouaison, fruits déformés : *C. pubescens* est chez lui, optimum 2 400 m au Pérou, 1 700-2 500 m au Mexique), gel radiatif par ciel clair jusqu'à 4 200 m, saison sèche à irriguer, pluies à drainer ; serre froide utile en altitude |
 
 Ce que la version 1 mélangeait : « tempéré continental » réunissait Paris (Cfb, hiver doux) et
 Munich/Prague (limite Dfb) — même case été, ils restent ensemble ; « nordique continental » réunissait
@@ -205,3 +205,15 @@ y pousse seul, la difficulté est phytosanitaire).
 - Le cas T « tropical d'altitude » est défini par des seuils thermiques (jamais < 6 °C, jamais ≥ 18 °C
   la nuit) qui laissent des cas limites (Kunming : 4 °C en janvier ; Cusco : 1,2 °C) — la case T
   admet donc H1 avec gel occasionnel.
+- Recherche ciblée du 2026-09-19 (≈ 55 sources, `sources/guide/07-…/cultiver-en-climat-tropical-d-altitude-…/sources.md`) :
+  les fenêtres thermiques sont **propres à chaque espèce** et non hiérarchisées — *C. pubescens*
+  tolère le froid mais est parmi les plus sensibles à la chaleur (Reddy & Kakani 2007), *C. chinense*
+  décroche sous 24 °C (gène *sy-2*), *C. annuum* est le seul dont le seuil de nuit (≈ 12-15 °C) est
+  bien documenté ; aucun seuil de nuit publié pour le rocoto lui-même. Le berceau andin d'altitude
+  vaut pour *C. pubescens* et *C. baccatum* (de 0 à plus de 4 000 m) ; le piment mexicain a été
+  domestiqué en basses terres (Chiou 2024). Aucune corrélation altitude → capsaïcine prouvée
+  (Thapa 2009) ; la génétique domine (rocoto : 428-5 057 µg/g selon l'accession). Un porte-greffe
+  *pubescens* transmet sa tolérance au froid racinaire (Agnello 2024). Documentation par région :
+  bonne pour l'Inde (IIHR), le Pérou (INIA), la Bolivie (PROINPA), le Mexique (SNICS, CONABIO),
+  l'Éthiopie (EIAR) ; faible pour le Kenya (KALRO inaccessible), Madagascar, le Rwanda, le Yunnan ;
+  aucun calendrier « longues / courtes pluies » institutionnel trouvé pour l'Afrique de l'Est.

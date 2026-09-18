@@ -27,3 +27,14 @@ Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices
 - [Aloni, Peet, Pharr & Karni 2001 — The effect of high temperature and high atmospheric CO₂ on carbohydrate changes in bell pepper pollen in relation to its germination](https://doi.org/10.1034/j.1399-3054.2001.1120407.x) — *Physiologia Plantarum* 112, anglais ★★★ · [PubMed](https://pubmed.ncbi.nlm.nih.gov/11473710/) · Niveau A (preuve primaire)
   · Droits : © Wiley — **inspiration seule** (notice PubMed lue)
   · Ce qu'on y prend : 8 jours à **32/26 °C** (jour/nuit) avant l'anthèse ne changent pas la quantité de pollen mais **effondrent sa germination** et le nombre de graines par fruit (témoin 28/22 °C) ; le CO₂ élevé (800 ppm) atténue en partie. Complète Erickson & Markhart : la chaleur tue le pollen avant la fleur.
+
+## Recherche ciblée tropical d'altitude — angle 2, science (2026-09-19)
+
+Détail complet et droits dans `../cultiver-en-climat-tropical-d-altitude-mexico-bogota-nairobi-sao-paulo/sources.md`.
+
+- [Reddy & Kakani 2007 — Screening *Capsicum* species of different origins for high temperature tolerance by in vitro pollen germination and pollen tube length](https://www.sciencedirect.com/science/article/abs/pii/S0304423806004997) — *Scientia Horticulturae* 112:130-135, anglais, étude ★★★ · Niveau A (preuve primaire)
+  · Droits : © Elsevier — **inspiration seule** (résumé lu via extrait moteur de recherche)
+  · Ce qu'on y prend : températures cardinales du pollen chez le piment — **Tmin/Topt/Tmax 15,2/30,7/41,8 °C pour la germination**, 12,2/31,2/40,4 °C pour la croissance du tube pollinique ; *C. pubescens* cv. 90002 identifié **sensible à la chaleur** au même titre que *C. frutescens* — la tolérance au froid d'une espèce ne prédit pas sa tolérance à la chaleur, utile pour nuancer un raccourci « le rocoto tolère tout ».
+- [Inthichack, Nishimura & Fukumoto 2013 — Diurnal temperature alternations on plant growth and mineral absorption in eggplant, sweet pepper, and tomato](https://doi.org/10.1007/s13580-013-0106-y) — *Hortic. Environ. Biotechnol.* 54:37-43, anglais, étude ★★★ · Niveau A (preuve primaire)
+  · Droits : © Springer — **inspiration seule** (résumé lu via extrait moteur de recherche)
+  · Ce qu'on y prend : un **DIF négatif (nuit plus chaude que le jour, 15/25 °C)** réduit la croissance végétative du poivron (feuilles, tige, racines) par rapport à un DIF nul ou positif — pertinent pour la variante « douce » de la zone tropicale d'altitude (nuits 14-18 °C proches du jour).

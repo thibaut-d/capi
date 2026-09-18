@@ -33,3 +33,11 @@ Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices
 - [Marcelis & Baan Hofman-Eijer 1997 — Effects of seed number on competition and dominance among fruits in *Capsicum annuum* L.](https://doi.org/10.1006/anbo.1997.0398) — *Annals of Botany* 79(6) : 687-693, Wageningen, anglais ★★★ (classique) · [PDF OUP](https://academic.oup.com/aob/article-pdf/79/6/687/7982894/790687.pdf) · Niveau A (preuve primaire)
   · Droits : © Annals of Botany Company (accès libre) — **inspiration seule** (résumé non lu : l'éditeur ne l'expose pas aux robots ; titre, auteurs et année confirmés via CrossRef)
   · Ce qu'on y prend : les fruits avec beaucoup de graines dominent, les fruits pauvres en graines sont avortés ou restent petits — la compétition entre fruits explique les cycles de nouaison / chute ; à relire pour les chiffres.
+
+## Recherche ciblée tropical d'altitude — angle 2, science (2026-09-19)
+
+Détail complet et droits dans `../../07-temperature-humidite-et-climat/cultiver-en-climat-tropical-d-altitude-mexico-bogota-nairobi-sao-paulo/sources.md`.
+
+- [Reddy & Kakani 2007 — Screening *Capsicum* species of different origins for high temperature tolerance by in vitro pollen germination and pollen tube length](https://www.sciencedirect.com/science/article/abs/pii/S0304423806004997) — *Scientia Horticulturae* 112:130-135, anglais, étude ★★★ · Niveau A (preuve primaire)
+  · Droits : © Elsevier — **inspiration seule** (résumé lu via extrait moteur de recherche)
+  · Ce qu'on y prend : températures cardinales du pollen chez le piment (Tmin/Topt/Tmax ≈ 15/31/42 °C pour la germination) et différences nettes entre espèces (*C. pubescens* et *C. frutescens* plus sensibles) — en zone tropicale d'altitude fraîche, les nuits sous 12-14 °C sortent souvent de cette fenêtre côté froid, expliquant une chute de fleurs ou une non-fécondation plutôt qu'un simple manque de pollinisateurs.

@@ -518,3 +518,220 @@ de rendement : +3-5 °C → −31 à −53 % de rendement, seuil 35 °C, CC BY),
    renvoyaient des 403 ou du contenu générique grand public) : gap confirmé côté instituts
    méditerranéens du sud de l'Italie, à reprendre dans un prochain lot avec plus de budget WebFetch
    ciblé sur les PDF institutionnels (CREA, disciplinari IGP régionaux).
+
+## Recherche tropical d'altitude — angle 2, science (2026-09-19)
+
+Deuxième angle de la campagne « tropical d'altitude » (le premier, non retrouvé dans ce fichier,
+portait sur les sites/instituts) : la science de ce que font au piment des nuits fraîches
+permanentes sans gel, une forte lumière d'altitude et une saison rythmée par les pluies. Détail
+complet, chiffres et droits dans
+`cultiver-en-climat-tropical-d-altitude-mexico-bogota-nairobi-sao-paulo/sources.md` (13 publications
+nouvelles, dont 4 niveau A en CC BY, 2 PDF récupérés au curl) ; compléments ajoutés sans écraser
+l'existant à `temperature-de-floraison/sources.md`, `stress-du-au-froid/sources.md`,
+`../23-diagnostic-lire-la-plante/{fruits-deformes,chute-des-fleurs}/sources.md` et
+`../29-botanique/capsicum-pubescens/sources.md`. PubMed s'est révélé quasi vide pour cette
+littérature agronomique (Scientia Horticulturae, Plants, Horticulture Research, revues
+sud-américaines) : bascule vers CrossRef/WebSearch après 5 requêtes PubMed infructueuses. Budget :
+26 WebSearch, ~18 WebFetch. Rajametov 2021, de Swart 2007, Polowick & Sawhney 1985, Marcelis 1999,
+Erickson & Markhart 2002 et Aloni 2001, déjà cités dans ce domaine, n'ont pas été repris.
+
+### Ce qui doit changer dans ce que le guide affirme — 7 points chiffrés
+
+1. **Le seuil de floraison mexicain n'est pas andin** : la domestication du piment mexicain
+   (*C. annuum*) s'est faite en **basses terres** (Yucatán, côte du Guerrero), pas en altitude ni en
+   grotte sèche (Chiou et al. 2024, PNAS, CC BY-NC-ND, PDF sauvegardé) — seul le foyer *andin*
+   (Bolivie centre-ouest pour *C. pubescens*, Bolivie/Pérou pour *C. baccatum*) justifie le lien
+   « altitude = berceau du piment » que fait le readme de la page ; à ne pas généraliser aux autres
+   espèces.
+2. **La tolérance au froid de *C. pubescens* ne s'étend pas à la chaleur** : ses températures
+   cardinales de pollen le classent parmi les plus **sensibles à la chaleur** de cinq espèces
+   testées (Reddy & Kakani 2007), avec *C. chinense* sensible au froid par un mécanisme génétique
+   identifié (gène *sy-2*, décrochage physiologique **sous 24 °C**, Liu et al. 2016 / An et al.
+   2010) — à remplacer un raccourci « les espèces andines tolèrent tout » par une fenêtre thermique
+   étroite mais décalée, propre à chaque espèce.
+3. **Le rocoto se greffe pour son froid, pas seulement pour son fruit** : une accession andine de
+   *C. pubescens* utilisée comme porte-greffe transmet sa tolérance au froid racinaire (régime
+   15/5 °C jour/nuit) à un poivron greffé, avec de meilleures performances que le témoin commercial
+   (Agnello et al. 2024) — une piste absente du guide actuel pour la variante fraîche de la zone 14.
+4. **Le piquant du rocoto varie du simple au décuple entre accessions andines, indépendamment de
+   l'altitude mesurée** : 428-5 057 µg/g de capsaïcinoïdes totaux sur 78 accessions péruviennes
+   (Salas-Zeta et al. 2026, CC BY) et 55-410 mg/100 g sur 32 autres accessions (van Zonneveld et al.
+   2015) — la variabilité génétique domine largement un éventuel effet de l'altitude sur le piquant
+   pour cette espèce ; le seul chiffre altitude-piquant trouvé (glabriusculum, Tamaulipas, 578 m vs
+   65 m → quasi-doublement, Aguirre-Hernández et al. 2017) repose sur deux localités seulement et ne
+   doit pas être généralisé.
+5. **Un DIF négatif (nuit plus chaude que le jour) freine la croissance végétative du poivron**,
+   indépendamment de la moyenne de température : −17 % environ de matière sèche en 6 semaines sous
+   15/25 °C jour/nuit contre un DIF nul (Inthichack et al. 2013) — pertinent pour la variante
+   « douce » de la zone 14 (nuits 14-18 °C, proches des journées), où le readme actuel ne distingue
+   pas cet effet de celui, positif, des nuits fraîches sur la nouaison.
+6. **Le gel radiatif nocturne existe en altitude tropicale même hors saison froide** : par ciel
+   clair et air raréfié, l'Altiplano andin subit des gels toute l'année jusqu'à 4 200 m (synthèse de
+   sources non lues en texte intégral, non citées individuellement, cohérente avec le cas limite
+   Cusco 1,2 °C de `climate-zones.md` § 7) — argument scientifique pour la « serre froide utile en
+   altitude » déjà recommandée par le readme de la zone 14, mais absent des pages « nuits fraîches ».
+7. **Le berceau génétique de *C. baccatum* va de la mer à plus de 4 000 m** (Albrecht et al. 2012,
+   CC BY, formes sauvages en moyenne plus haut que les formes domestiquées, frontière génétique
+   calquée sur les frontières Pérou/Bolivie actuelles) — la variabilité intraspécifique d'altitude
+   est aussi large que celle *entre* espèces andines, ce qu'aucune page du guide ne mentionne
+   actuellement.
+
+### Ce qui n'a pas pu être vérifié
+
+Deux sources secondaires importantes (la revue *Genetic Resources and Crop Evolution* 2026 sur
+l'histoire évolutive de *C. pubescens*, et Eshbaugh 1970 sur la taxonomie de *C. baccatum*) sont
+mentionnées par plusieurs articles lus mais n'ont pas pu être ouvertes elles-mêmes (paywall Springer
+avec redirection de connexion) : non citées, à rouvrir dans un prochain lot. Aucune étude primaire
+reliant explicitement gel radiatif nocturne andin et physiologie du piment n'a été trouvée dans le
+budget alloué.
+
+## Recherche tropical d'altitude — angle 1, Andes et Mexique (2026-09-19)
+
+Premier angle de la campagne « tropical d'altitude » (celui que l'angle 2 ci-dessus n'avait pas
+retrouvé dans ce fichier au moment de sa rédaction) : l'agronomie du piment dans les hautes terres
+andines et mexicaines proprement dites — instituts nationaux (INIA Pérou, PROINPA Bolivie, Agrosavia
+Colombie, Chapingo/CONABIO/SNICS Mexique, MAGA Guatemala, EIAR Éthiopie, KALRO Kenya, Embrapa
+Brésil), calendriers, rendements, variétés locales (rocoto, ají amarillo, chile manzano, chile
+cobanero, berbere, pimenta biquinho/dedo-de-moça), et le lien altitude/capsaïcine. Détail complet,
+chiffres et droits dans
+`cultiver-en-climat-tropical-d-altitude-mexico-bogota-nairobi-sao-paulo/sources.md` ; compléments
+ajoutés sans écraser l'existant à `../29-botanique/capsicum-pubescens/sources.md` et
+`../29-botanique/le-rocoto-lent-frileux-de-la-chaleur-increvable-en-automne/sources.md`. Budget :
+~16 WebSearch, ~28 WebFetch, 6 PDF en accès libre récupérés au curl, 3 images Wikimedia Commons
+avec licence lue par fichier, 2 recherches PubMed ciblées (une seule notice exploitable, la
+littérature agronomique andine n'y est pour ainsi dire pas indexée).
+
+### Ce qui manque ou contredit le brief de la page — 7 points chiffrés
+
+1. **L'altitude « idéale » du rocoto est plus étroite que le 1 000-2 800 m du brief de la page** :
+   le manuel agronomique de l'INIA Pérou (2023) situe l'optimum à **2 400 m** (maximum 2 800 m),
+   quand l'essai scientifique le plus récent (Salas-Zeta et al. 2026, *Plants*, CC BY) a été conduit
+   à seulement **1 296 m**, hors de cet optimum. Le chile manzano mexicain (même espèce) est
+   documenté à **1 700-2 500 m** (CONABIO) et jusqu'à 2 400 m en essai (SciELO 2016) — la même
+   espèce affiche donc des optimums différents selon le pays, à ne pas figer en un seul chiffre.
+2. **Aucune source ne documente un seuil de nuit précis pour la nouaison du rocoto lui-même** :
+   l'INIA Pérou donne une plage générale (13-35 °C, optimum 21-24 °C) sans distinguer jour/nuit — le
+   seuil « nuits < 12 °C = nouaison difficile » du brief de la page vient de la physiologie de
+   *C. annuum* (déjà documentée ailleurs dans ce domaine), pas d'une mesure sur *C. pubescens*.
+3. **Le cycle du rocoto (207-296 jours, moyenne 247,6, Salas-Zeta et al. 2026, CC BY, niveau A)
+   contredit en apparence le manuel INIA Pérou**, qui parle d'une récolte dès le 4ᵉ-5ᵉ mois après
+   *plantation au champ* (~120-150 j) : les deux chiffres ne comptent probablement pas depuis le même
+   point de départ (semis vs plantation définitive) — à clarifier avant de choisir un seul chiffre
+   pour les pages du domaine botanique.
+4. **Le rocoto n'est pas le piment andin le plus fort** : PROINPA (Bolivie, 2015) documente un
+   maximum de **220 000 SHU** pour le locoto/rocoto contre **1 050 000 SHU-équivalent** pour une
+   accession de *C. chinense* dans la même collection nationale — à corriger si une page évoque le
+   piquant du rocoto comme extrême parmi les *Capsicum* andins.
+5. **Aucune corrélation altitude → capsaïcine n'a été trouvée dans la littérature ouverte
+   spécifiquement andine** : la seule étude comparant plusieurs altitudes (Thapa et al. 2009, Népal,
+   niveau A, 16 échantillons) ne trouve **aucune corrélation** entre forme/taille du fruit et teneur
+   en capsaïcine, et ne teste pas l'altitude en gradient contrôlé — à ne pas affirmer sans nuance que
+   « l'altitude augmente le piquant » (à recouper avec Aguirre-Hernández et al. 2017, déjà cité en
+   angle 2 ci-dessus, qui va dans le sens inverse mais sur deux localités seulement).
+6. **La zone effective de culture du piment en Éthiopie (1 100-1 800 m, jusqu'à 2 000 m maximum,
+   EIAR/MoARD 2022) est plus basse que l'altitude d'Addis-Abeba (2 350 m)** utilisée comme ville de
+   référence « variante fraîche » dans `docs/content/climate-reference-cities.md` — les vraies zones
+   de production éthiopiennes du piment se situent probablement plus près de la variante douce
+   (14-18 °C) que de la variante froide illustrée par la capitale elle-même ; nuit optimale documentée
+   **15-20 °C**, jour **21-27 °C** (IAR 1996), et rendement national très bas (5,9 t/ha vert, 1,8 t/ha
+   sec, CSA 2020).
+7. **Le chile cobanero guatémaltèque n'a pas une altitude unique ni un rendement élevé** :
+   1 200-1 600 m dans les Verapaces (zone de production principale) contre 1 600-2 200 m dans les
+   hauts plateaux centraux et occidentaux (MAGA/DIGEGR 2023-2024), pour des rendements officiels très
+   modestes (2,4 à 7,7 qq/ha de grain sec selon le département) — à ne pas présenter comme un exemple
+   de production abondante.
+
+### Ce qui n'a pas pu être vérifié
+
+Aucun document KALRO (Kenya) n'a pu être ouvert directement (403/paywall systématiques sur les PDF
+institutionnels trouvés) — les repères kenyans viennent de blogs agricoles relayant des repères
+KALRO, en « inspiration seule » de niveau plus faible. Aucun manuel INIAP (Équateur) spécifique au
+piment/ají de la Sierra n'a été trouvé dans le budget alloué (les recherches ciblées sur INIAP ont
+renvoyé un manuel sur la culture de l'orge et des thèses sur le poivron de basses terres côtières,
+hors sujet) — gap à combler dans une prochaine recherche ciblée Équateur/Colombie.
+
+## Recherche tropical d'altitude — angle 3, Afrique, Asie, jardiniers urbains (2026-09-19)
+
+Troisième angle de la campagne « tropical d'altitude » : Afrique de l'Est (Kenya, Ouganda, Rwanda,
+Tanzanie, Éthiopie, Madagascar), Asie (Bangalore/Deccan, Kunming/Yunnan, Népal, Sri Lanka), le
+jardinage urbain dans les grandes villes d'altitude (Mexico, Bogotá, São Paulo, Guatemala), les
+retours d'amateurs (blogs, YouTube, Reddit) et les ravageurs/maladies propres aux hautes terres
+tropicales. Détail complet, chiffres, PDF et images dans
+`cultiver-en-climat-tropical-d-altitude-mexico-bogota-nairobi-sao-paulo/sources.md` (23 sources
+nouvelles : 5 PDF en accès libre récupérés — 2 par `curl`, 3 recopiés depuis un fetch WebFetch
+réussi quand `curl` était bloqué en 403 par le serveur source lui-même —, 2 images Wikimedia
+Commons). Budget : 31 WebSearch (léger dépassement du plafond de 30, signalé pour traçabilité),
+~55 WebFetch. **Reddit confirmé inaccessible** à l'outil de fetch, comme déjà noté ailleurs dans le
+dépôt pour ce site.
+
+**Verdict de documentation par région.** Bien documenté : Inde/Bangalore (IIHR publie des fiches
+variétales Arka chiffrées — rendement, jours à maturité, tolérance virale — et un catalogue PDF
+complet) et le Kenya/Ouganda côté vulgarisation grand public (nombreux articles chiffrés sur
+température et variétés, mais aucun PDF KALRO officiel accessible). Moyennement documenté :
+Éthiopie (deux revues institutionnelles concordent sur la culture du piment en altitude mais
+donnent des fourchettes différentes), Sri Lanka (une page DOA officielle plus une étude
+universitaire de Peradeniya, mais rien de spécifique à Nuwara Eliya), Guatemala (une fiche ICTA
+confirmée émise par le bureau régional de l'Altiplano) et le jardinage urbain à Bogotá/Mexico (pages
+institutionnelles riches sur l'agriculture urbaine en général, pauvres sur le piment nommément).
+Mal documenté : Madagascar (aucune source institutionnelle ou universitaire ouverte ne mentionne le
+piment, y compris une étude Fert 2012 pourtant centrée sur les Hautes Terres et le maraîchage),
+Rwanda (une seule page officielle, avec une confusion apparente entre altitude et pluviométrie),
+Tanzanie (une seule notice AGRIS, pas de guide de vulgarisation trouvé), Chine/Yunnan (aucune
+source agronomique institutionnelle sur le piment — seulement du journalisme, et un risque de
+confusion avec le poivre du Sichuan qui n'est pas un *Capsicum*), et les amateurs de piment en pot
+à très haute altitude (Bogotá/Quito) où les sources trouvées restent des blogs et vidéos génériques
+sans données chiffrées d'essai.
+
+### Sept choses apprises qui manquent ou contredisent le brief
+
+1. **Aucun calendrier calé sur les saisons des pluies (longues/courtes) n'a été trouvé pour l'Afrique
+   de l'Est** malgré une recherche ciblée — les guides kényans, ougandais, rwandais et tanzaniens
+   ouverts cette fois-ci raisonnent en température, pas en saison des pluies ; seul un repère
+   qualitatif existe (nuits fraîches de juillet-août favorables en Ouganda, Daily Monitor) — à
+   rechercher spécifiquement auprès de calendriers agricoles gouvernementaux (county government
+   kényans) plutôt que de médias agricoles grand public.
+2. **Les variétés locales est-africaines nommées restent rares en dehors de l'Éthiopie** : l'Éthiopie
+   a des variétés EIAR bien documentées (Mareko Fana, Melka Zala, Melka Awaze, Melka Shote, Eshete)
+   et des types locaux (Mareko Shote, Halaba local, Odaharo, Backo local, avec des rendements
+   comparés chiffrés) ; le Kenya, l'Ouganda, le Rwanda et la Tanzanie n'ont montré, dans cette
+   passe, que des hybrides F1 commerciaux internationaux (California Wonder, Yolo Wonder, Maxibel…)
+   — aucune variété traditionnelle est-africaine de piment fort nommée n'a été trouvée.
+3. **La mouche blanche frappe aussi en altitude tropicale, mais mesurablement moins qu'en plaine** :
+   Wahyono et al. 2023 (Java, CC BY 4.0, niveau A) chiffre l'écart — incidence de Begomovirus
+   88,78 % en altitude contre 93 % en plaine, sévérité 38,11 % contre 54,50 % — un chiffre rare et
+   directement transposable à la page ravageurs des hautes terres, à condition de ne pas présenter
+   l'altitude comme une protection totale.
+4. **Le jardinage urbain institutionnel dans les grandes villes d'altitude ne documente presque
+   jamais le piment nommément** : les pages officielles d'agriculture urbaine à Mexico (SEDEMA,
+   Arquine), Bogotá (Jardín Botánico, Alcaldía) et São Paulo (Jornal da USP) décrivent des
+   programmes riches en légumes-feuilles et PANC, mais citent rarement l'ají/chile/pimenta par son
+   nom — les seules données chiffrées sur le piment en pot/terrasse viennent de sources commerciales
+   ou de blogs amateurs (Portal Frutícola, Vita Garden), pas des institutions.
+5. **Un chiffre amateur, mais concordant avec le seuil déjà retenu dans `climate-zones.md`, existe
+   pour la tolérance nocturne du piment en pot à Bogotá** : 12 °C minimum toléré au-dessus de
+   2 000 msnm avec recommandation de serre/couverture les nuits froides (Vita Garden, blog
+   colombien) — cohérent avec le seuil de nuits fraîches déjà utilisé par le guide, mais reste une
+   source de blog sans essai chiffré, à confirmer par une source agronomique si besoin de preuve
+   plus solide.
+6. **Le Yunnan n'a livré aucune source agronomique institutionnelle sur le piment au sens strict** :
+   les recherches sur « Yunnan chili pepper » remontent surtout des articles journalistiques sur un
+   piment « industriel » non comestible (usage pesticide/plastique) et un risque de confusion
+   fréquent avec le poivre du Sichuan (*Zanthoxylum bungeanum*), qui n'est pas un *Capsicum* — à
+   signaler explicitement dans la page pour éviter l'erreur de confondre les deux épices dans le
+   contenu final.
+7. **Deux fourchettes d'altitude éthiopiennes concurrentes, toutes deux institutionnelles, coexistent
+   sans qu'aucune ne l'emporte clairement** : 1 400-2 100 m (Nigussie & Zewdia 2021, CC BY-NC-ND,
+   citant IAR 1996 et un ouvrage général) contre 1 100-1 800 m/2 000 m maximum (Desta Bekele,
+   eajournals, citant MoARD 2009, déjà utilisé en angle 1) — à traiter comme une fourchette élargie
+   1 100-2 100 m plutôt que trancher arbitrairement pour une seule des deux sources.
+
+### Ce qui n'a pas pu être vérifié
+
+L'ECHO Community "Tropical High-Altitude Growing Conditions" (ressource généralement citée pour le
+gel radiatif nocturne andin et les mini-serres en Bolivie/Équateur) a renvoyé une erreur 403 à
+chaque tentative de fetch, y compris via une URL alternative — non lu, non cité, cohérent avec le
+gap déjà noté en angle 2 sur l'absence d'étude primaire reliant gel radiatif nocturne andin et
+physiologie du piment. Le PDF KALRO Kenya reste introuvable en accès direct (troisième tentative
+infructueuse de cette campagne). Le PDF ICTA Guatemala et le PDF de l'étude Fert Madagascar ne
+contenaient qu'une fraction de texte extractible (le reste étant des images scannées) : seule la
+partie lisible a été citée.
