@@ -96,3 +96,11 @@ après téléchargement par `curl` pour les PDF) avant citation.
 
 - [Polytunnel 'greenhouse' - geograph.org.uk - 1062225.jpg](https://commons.wikimedia.org/wiki/File:Polytunnel_%27greenhouse%27_-_geograph.org.uk_-_1062225.jpg) — Stanley Howe · **Licence : CC BY-SA 2.0** (réutilisable avec attribution)
   · Pages : Cultiver en climat océanique doux · Usage : référence de style pour un tunnel de jardin amateur simple, la protection passive typique de la zone océanique douce (pas de chauffage, juste un tunnel ou une serre froide).
+
+
+## Recherche ciblée saison courte — angle 5, l'air et le sol (2026-09-19)
+
+- [Wubs 2010](https://edepot.wur.nl/150654) — thèse Wageningen, inspiration seule
+  · Ce qu'on y prend : les deux chiffres de la zone — **88 jours de la nouaison au mûr à 18 °C de moyenne** (contre 64 à 24 °C) et l'effet du ciel couvert (80 % d'ombrage 7 jours : chute des fleurs doublée ; Aloni 1996 : 100 % → 15 % d'avortement entre 200 et 920 µmol/m²/s). Brest, Dublin, Plymouth : la lumière manque autant que la chaleur — abri clair, exposition sud, pas d'ombre portée.
+- [Excès d'eau : conséquences](https://mots-agronomie.inrae.fr/index.php?title=Exc%C3%A8s_d%27eau_%3A_cons%C3%A9quences) — INRAE ; [Pythium crown and root rot of pepper](https://blogs.cornell.edu/livegpath/gallery/peppers/pythium-crown-and-root-rot-of-pepper/) — Cornell
+  · Ce qu'on y prend : en climat pluvieux, le sol reste froid parce qu'il reste mouillé ; Pythium au printemps dès 5-6 h de saturation — la butte et le pot sont des outils de climat, pas seulement de sol.

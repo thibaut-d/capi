@@ -53,3 +53,13 @@ WebFetch ou curl direct avant citation. Détail complet des droits dans
 température nocturne — les sources ci-dessus convergent sur **10 °C (Amérique du Nord) à 12 °C
 (Royaume-Uni)** pour les nuits, et **15,5-16 °C pour le sol** (voir aussi `temperature-du-sol/sources.md`),
 ce qui est plus élevé que les 10-12 °C parfois indiqués comme seuil du sol dans les fiches brouillon.
+
+
+## Recherche ciblée saison courte — angle 5, l'air et le sol (2026-09-19)
+
+- [Le grand saut au jardin !](https://fermetournesol.qc.ca/blogs/tournesol-blogs/grand-saut-au-jardin) — Ferme Tourne-Sol (Québec), 2026, français, inspiration seule
+  · Ce qu'on y prend : sol ≥ 15 °C (18 idéal) et nuits durablement > 10 °C ; piment planté à la profondeur du godet ; planter en fin d'après-midi ou par temps couvert ; la « date locale » (24 mai à Montréal) n'est qu'une zone, la suivante attend deux semaines de plus — même logique que nos « trois à quatre semaines après la dernière gelée ».
+- [Le bon moment pour faire son jardin !](https://jardinierparesseux.com/le-bon-moment-pour-faire-son-jardin/) — Jardinier paresseux (Québec), 2025, français, inspiration seule
+  · Ce qu'on y prend : nuits > 12-15 °C pendant plus d'une semaine avant de sortir les frileux ; thermomètre à 10 cm plutôt que le calendrier.
+- [Growing Peppers in a Home Garden](https://extension.umd.edu/resource/growing-peppers-home-garden) — UMD, 2024 ; [Peppers](https://homegarden.cahnr.uconn.edu/factsheets/peppers/) — UConn, 2017 ; inspiration seule
+  · Ce qu'on y prend : 65 °F (18 °C) de sol, le chiffre le plus haut des fiches d'extension relues (OMAFRA 16 °C, UMass 15,5 °C) — la fourchette « 15-16 °C » du plan est le bas de la plage, pas le confort.

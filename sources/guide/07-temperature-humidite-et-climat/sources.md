@@ -959,3 +959,55 @@ climat subtropical humide sans saison sèche) ni pour la Patagonie horticole (Ne
 d'une mention générale de serre/tunnel gagnant 4-6 semaines de saison — gap à combler par une
 recherche ciblée ultérieure. Le Jornal do Comércio (Porto Alegre, 2025) sur Turuçu a renvoyé une
 erreur 404 au moment de la vérification — cité uniquement par son titre et sa date indexés.
+
+## Recherche ciblée saison courte — angle 5, l'air (2026-09-19)
+
+Volet « air » de l'approfondissement demandé le 2026-09-19 (volet « sol » dans
+`sources/guide/15-pleine-terre-et-sol/sources.md`, même titre de section) : ce que la saison courte
+tempérée retire à la plante par l'atmosphère — somme de chaleur, lumière (ciel couvert), nuits fraîches,
+durée de grossissement des fruits — avec des chiffres d'études plutôt que des seuils de fiches. Le
+fil conducteur est la thèse de Wubs (Wageningen 2010), dont le chapitre 2 est la revue
+Wubs, Heuvelink & Marcelis 2009 sur l'avortement des fleurs et des fruits du poivron : elle compile
+en un seul document les expériences de lumière, de nuit fraîche et de charge en fruits citées
+dispersément ailleurs. Synthèse dans
+[docs/content/short-season-notes.md](../../../docs/content/short-season-notes.md).
+
+### Lumière et nuits : ce qui fait tomber ou déformer les fleurs
+
+- [Wubs 2010 — Towards stochastic simulation of crop yield: a case study of fruit set in sweet pepper](https://edepot.wur.nl/150654) — Ageeth M. Wubs, thèse de doctorat, Wageningen University (dir. L.F.M. Marcelis, E. Heuvelink, L. Hemerik), 2010, anglais, 200 p. ★★★★ · Niveau A (revue + expériences primaires)
+  · Droits : © Wageningen University (dépôt institutionnel public) — **inspiration seule** ; chiffres factuels citables avec la référence
+  · Fichier : `saison-courte/wubs-2010-fruit-set-sweet-pepper-thesis-wageningen.pdf` (hors git)
+  · Pages : « Saison courte », « Contraintes du climat tempéré », « Réussir le piment en climat frais », « Cultiver en climat océanique frais », « Humidité et floraison », « Température de floraison », « Chute des fleurs »
+  · Ce qu'on y prend (chapitre 2, revue de 2009, DOI [10.1080/14620316.2009.11512550](https://doi.org/10.1080/14620316.2009.11512550)) :
+    · **Seuls 20-30 % des fleurs d'un poivron donnent un fruit**, même en serre ; la fenêtre de fragilité va de quelques jours avant l'ouverture à ≈ 2 semaines après, la plupart des avortements arrivent vers 100 °C·jour après l'ouverture.
+    · **Lumière** : ombrage de 80 % pendant 7 jours (Turner & Wien 1994) — avortement de 'Ace' passe de 2-26 % à 7-43 %, de 'Shamrock' de 31-67 % à 54-85 % ; de 200 à 920 µmol/m²/s (Aloni et al. 1996, DOI [10.21273/hortsci.31.4.586d](https://doi.org/10.21273/hortsci.31.4.586d)), l'avortement du cultivar '899' tombe de **100 % à 15 %**, celui de 'Lehava' de 21 % à 0 % — un ciel couvert une semaine pendant la floraison compte autant qu'une nuit fraîche, et **l'écart entre cultivars est énorme**.
+    · **Nuits fraîches** : de 21 à 10 °C la nuit, pollen malformé (grains plus petits, exine mince) seulement si le bouton fait **< 5 mm** au moment du froid (Mercado et al. 1997, DOI [10.1080/14620316.1997.11515518](https://doi.org/10.1080/14620316.1997.11515518)) ; de 20 à 10 °C, moins de grains, moins de germination, stigmate moins réceptif, ovaire élargi et style court (Pressman et al. 1998, DOI [10.1080/14620316.1998.11510955](https://doi.org/10.1080/14620316.1998.11510955)) ; les organes mâles souffrent plus que les femelles : une fleur « froide » pollinisée avec du pollen sain donne un fruit normal.
+    · **Nuits à 15 °C ne veut pas dire zéro fruit** : à 26 °C le jour, monter la nuit de 15 à 24 °C fait passer les fruits sans graines de **34 % à 1 %** et les graines de 52 à 106 par fruit (Rylski & Spigelman 1982) — à 15 °C on noue, mais petit, déformé, peu de graines. Et l'avortement d'une variété type bell **augmente** de 59 à 83 % quand la moyenne 24 h monte de 16 à 24 °C (Bakker 1989) : ce n'est pas le frais qui fait tomber les fleurs, c'est le froid (≤ 10 °C) et le chaud (≥ 30-33 °C).
+    · **Durée de grossissement** (chapitre 3, mesure directe) : de la nouaison au fruit mûr, **88 jours à 18 °C de moyenne, 76 à 21 °C, 64 à 24 °C** — un été océanique à 17-18 °C de moyenne ajoute presque un mois par fruit par rapport à un été à 24 °C ; c'est le chiffre qui explique « vert en septembre » mieux que les jours-à-maturité des catalogues (mesurés en climat chaud).
+
+- [Marcelis, Heuvelink, Baan Hofman-Eijer, Den Bakker & Xue 2004 — Flower and fruit abortion in sweet pepper in relation to source and sink strength](https://academic.oup.com/jxb/article/55/406/2261/585850) — *Journal of Experimental Botany* 55(406):2261-2268, Wageningen, anglais, étude ★★★ · Niveau A
+  · Droits : © Society for Experimental Biology — **inspiration seule** (résumé et résultats lus sur la page OUP)
+  · Pages : « Chute des fleurs », « Taille et conduite », « Saison courte »
+  · Ce qu'on y prend : la chute des fleurs se lit comme un **bilan source/puits** — retirer 80 % des feuilles fait passer l'avortement de 8 à 29 % ; garder 4 fruits précoces en compétition le fait monter à **100 %** (contre 8 % sans fruits précoces) ; densité 1,56 → 4,63 plants/m² : 69 → 86 %. En saison courte, une plante peu éclairée qui porte déjà deux fruits arrête d'en nouer : effeuiller ou serrer les plants est contre-productif, éclaircir les premiers fruits peut l'être aussi.
+
+### Somme de chaleur : les unités enfin vérifiées
+
+- [Vegetable degree-day models: An introduction for farmers and gardeners (EM 9305)](https://extension.oregonstate.edu/catalog/em-9305-vegetable-degree-day-models-introduction-farmers-gardeners) — Andrews, Coop, Stoven, Noordijk & Heinrich, Oregon State University Extension, 2021 rév. 2025, anglais ★★★
+  · Droits : **inspiration seule** (© Oregon State University ; chiffres factuels citables) — déjà cité dans « Les zones de culture du piment dans le monde », **relu ici pour trancher la question des unités** laissée ouverte dans `docs/content/climate-zones.md` § 7
+  · Pages : « Saison courte », « Les zones de culture du piment dans le monde », « Cultiver en climat tempéré de plaine », « Cultiver en moyenne montagne »
+  · Ce qu'on y prend : le modèle est **en °F-jours**, seuil bas 52 °F (11,1 °C), seuil haut 100 °F (37,8 °C), méthode sinus simple, compte depuis la transplantation. Converti (÷ 1,8), depuis la plantation : **nouaison 320-410 °C·jour, première récolte verte 670-800, première récolte mûre 930-1 110 °C·jour** (base 11,1 °C, quatre cultivars de poivron, Willamette Valley 2013-2015). Nos GDD10 avril-octobre (base 10 °C, sept mois) comptent un peu plus large : la case E2 (1 250-2 000) permet donc le mûr pour les variétés de ce type, la case E3 (700-1 250) donne du vert — cohérent avec la grille.
+
+- [Base and upper temperature thresholds to support the calculation of growing degree days aiming at their use with the FAO56rev crop coefficients curve: A review](https://doi.org/10.1016/j.agwat.2025.109755) — *Agricultural Water Management* 320 (2025), anglais, revue ★★★ · Niveau A (revue)
+  · Droits : **réutilisable** (CC BY 4.0 selon CrossRef) — page ScienceDirect bloquée aux robots (403), **résumé lu via l'indexation web seulement, à relire**
+  · Pages : « Saison courte », « Les zones de culture du piment dans le monde »
+  · Ce qu'on y prend (sous réserve) : **T base 10 °C** rapportée pour le poivron et le piment, T haute **28-35 °C** selon les études, la plupart des T base étant déterminées au champ à la floraison ou à la récolte — justifie notre base 10 °C et le plafonnement des jours très chauds.
+
+### Ce qui n'a pas été trouvé
+
+Aucune étude ne mesure l'effet d'un **été frais le jour** (maximales 18-22 °C, cas breton ou irlandais)
+indépendamment des nuits ; le chiffre le plus proche est la durée de grossissement à 18 °C de moyenne
+(Wubs, ci-dessus). Aucune source sur l'effet des **jours longs** (> 16 h, latitude > 55°) sur la
+nouaison en extérieur — Demers et al. 1998 (cité par Wubs) allongeait la photopériode sous serre au
+Québec, pas transposable. Aucune source chiffrée sur le **vent** comme facteur de nouaison. Les seuils
+d'extension déjà cités (Wisconsin : nuits < 22 °C = mauvaise nouaison ; NMSU : < 15 °C = chute des
+boutons) restent à lire avec la nuance de Rylski/Bakker ci-dessus.

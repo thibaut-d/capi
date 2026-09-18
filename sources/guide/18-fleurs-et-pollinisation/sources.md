@@ -120,3 +120,13 @@ Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices
 - [Bakker 1989 — The effects of air humidity on flowering, fruit set, seed set and fruit growth of glasshouse sweet pepper](https://doi.org/10.1016/0304-4238(89)90002-2) — *Scientia Horticulturae* 37, Pays-Bas, anglais ★★★ (classique) · Niveau A (preuve primaire)
   · Droits : © Elsevier — **inspiration seule** (résumé non lu : l'éditeur ne l'expose pas aux robots ; titre, auteurs et année confirmés via CrossRef)
   · Ce qu'on y prend : la référence sur l'humidité de l'air (VPD) et la nouaison / le nombre de graines du poivron en serre — chiffres à relire avant citation.
+
+
+## Recherche ciblée saison courte — angle 5, l'air (2026-09-19)
+
+- [Wubs 2010 — Towards stochastic simulation of crop yield: a case study of fruit set in sweet pepper](https://edepot.wur.nl/150654) — thèse Wageningen (chapitre 2 = Wubs, Heuvelink & Marcelis 2009, *J. Hortic. Sci. Biotechnol.* 84:467-475), anglais, inspiration seule · PDF dans `07-temperature-humidite-et-climat/saison-courte/` (hors git)
+  · Pages : « Fleur fécondée ou fleur perdue », « Température et pollen », « Humidité et pollen », « Premières fleurs : les garder ou les retirer »
+  · Ce qu'on y prend : 20-30 % des fleurs seulement font un fruit ; fenêtre de fragilité de quelques jours avant l'ouverture à ≈ 2 semaines après ; nuits à 10 °C = pollen malformé si le bouton fait < 5 mm (Mercado 1997), moins de grains et stigmate moins réceptif (Pressman 1998) ; à 15 °C de nuit, 34 % de fruits sans graines contre 1 % à 24 °C (Rylski & Spigelman 1982) ; humidité diurne plus élevée = meilleure adhérence du pollen (Bakker 1989) ; une fleur « froide » pollinisée avec un pollen sain donne un fruit normal — la pollinisation manuelle avec du pollen d'une plante abritée est une vraie parade.
+- [Marcelis et al. 2004](https://academic.oup.com/jxb/article/55/406/2261/585850) — *J. Exp. Bot.* 55:2261, inspiration seule
+  · Pages : « Premières fleurs : les garder ou les retirer », « Fleur fécondée ou fleur perdue »
+  · Ce qu'on y prend : 4 fruits précoces gardés = 100 % d'avortement des fleurs suivantes (8 % sans) ; 80 % de feuilles retirées = 8 → 29 % ; densité triplée = 69 → 86 %. Réponse sourcée à « garder ou retirer les premières fleurs » : en faible lumière, les retirer libère la nouaison suivante.

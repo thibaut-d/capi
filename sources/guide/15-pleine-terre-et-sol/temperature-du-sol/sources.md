@@ -58,3 +58,23 @@ Détail complet dans `sources/guide/15-pleine-terre-et-sol/sources.md`.
 germination (21 °C après germination) suggèrent un seuil pratique plus proche de **15-16 °C** que de
 12-13 °C pour la mise en terre, même si 12-13 °C peut rester un seuil de survie/arrêt de croissance
 plus bas.
+
+
+## Recherche ciblée saison courte — angle 5, l'air et le sol (2026-09-19)
+
+Détail dans `sources/guide/15-pleine-terre-et-sol/sources.md` (section du même nom). Ces sources
+confirment le seuil pratique **15-18 °C à 10 cm** et ajoutent trois choses que la page ne dit pas
+encore : pourquoi un sol humide est froid, le paillis organique posé trop tôt, et le sosie du froid
+(feuilles violettes).
+
+- [Excès d'eau : conséquences](https://mots-agronomie.inrae.fr/index.php?title=Exc%C3%A8s_d%27eau_%3A_cons%C3%A9quences) — INRAE, CC BY-NC-ND (inspiration seule)
+  · Ce qu'on y prend : capacité thermique eau 4 200 / sol sec 800 J/kg/K — c'est l'eau qui rend un sol froid, drainer c'est réchauffer.
+- [Le bon moment pour faire son jardin !](https://jardinierparesseux.com/le-bon-moment-pour-faire-son-jardin/) — Jardinier paresseux ; [Le grand saut au jardin !](https://fermetournesol.qc.ca/blogs/tournesol-blogs/grand-saut-au-jardin) — Tourne-Sol (Québec) ; inspiration seule
+  · Ce qu'on y prend : thermomètre à 10 cm, le matin, deux jours de suite ; sol ≥ 15 °C (idéal 18), nuits > 10-15 °C durablement ; sable chaud, argile et limon froids par capillarité.
+- [Growing Peppers in a Home Garden](https://extension.umd.edu/resource/growing-peppers-home-garden) — UMD ; [Peppers](https://homegarden.cahnr.uconn.edu/factsheets/peppers/) — UConn ; inspiration seule
+  · Ce qu'on y prend : 65 °F (18 °C) pour transplanter, sinon le plant « reste planté là » ; paillis organique seulement à 70 °F (21 °C).
+- [Organic Mulching Materials for Weed Management](https://eorganic.org/node/4871) — eOrganic, inspiration seule
+  · Ce qu'on y prend : la paille posée trop tôt retarde « sérieusement » le réchauffement — pailler après, pas à la plantation.
+- [Tomato — Phosphorous Deficiency](https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/) — UConn IPM, inspiration seule
+  · Ce qu'on y prend : le sol froid est le premier sosie de la carence en phosphore ; on attend que le sol chauffe avant de fertiliser.
+- [Gosselin & Trudel 1986 — Root-zone Temperature Effects on Pepper](https://doi.org/10.21273/jashs.111.2.220) — *J. Amer. Soc. Hort. Sci.* 111(2):220-224 · référence confirmée via CrossRef, **non lue** (403) — à recouper avant tout chiffre.

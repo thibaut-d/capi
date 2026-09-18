@@ -93,3 +93,16 @@ aussi dans au moins une source sérieuse.
 403), `Ramsey County Master Gardener Volunteers` (403) et `MDPI — Assessment of Balkan Pepper Accessions`
 (`mdpi.com/2311-7524/10/4/389`, 403) n'ont pas pu être ouverts — à retenter plus tard, ne pas citer avant
 relecture réussie.
+
+
+## Recherche ciblée saison courte — angle 5, l'air (2026-09-19)
+
+Détail dans `sources/guide/07-temperature-humidite-et-climat/sources.md` (section du même nom). Le
+PDF de la thèse est dans ce dossier (hors git) : `wubs-2010-fruit-set-sweet-pepper-thesis-wageningen.pdf`.
+
+- [Wubs 2010 — Towards stochastic simulation of crop yield: a case study of fruit set in sweet pepper](https://edepot.wur.nl/150654) — thèse Wageningen, anglais, inspiration seule (chiffres citables avec référence)
+  · Ce qu'on y prend : le schéma de la saison gagne une quatrième fenêtre — **de la nouaison au fruit mûr, 88 jours à 18 °C de moyenne, 76 à 21 °C, 64 à 24 °C** ; en climat frais, les « 60-80 jours après plantation » des catalogues sont des chiffres de climat chaud. Et la lumière : une semaine de ciel couvert en floraison double la chute des fleurs (Turner & Wien 1994, via Wubs).
+- [EM 9305 — Vegetable degree-day models](https://extension.oregonstate.edu/catalog/em-9305-vegetable-degree-day-models-introduction-farmers-gardeners) — Oregon State, inspiration seule, **relu pour vérifier les unités**
+  · Ce qu'on y prend : modèle en °F-jours (base 52 °F) ; converti, première récolte mûre à **930-1 110 °C·jour** après plantation (base 11 °C), première verte à 670-800, nouaison à 320-410 — la somme de chaleur que la page peut mettre en face du GDD10 de la ville de l'utilisateur.
+- [Ou et al. 2011 — Responses of pepper to waterlogging stress](https://ps.ueb.cas.cz/pdfs/phs/2011/03/03.pdf) — *Photosynthetica*, inspiration seule
+  · Ce qu'on y prend : le levier « sol » que la page ne cite pas encore — une saison courte se perd aussi par en bas (sol froid, sol mouillé) ; trois jours les pieds dans l'eau coûtent plus qu'une semaine de nuits fraîches à un *C. chinense*.

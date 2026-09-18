@@ -35,3 +35,17 @@ régions réellement fraîches. Détail complet et droits dans `sources/guide/15
 - [Marcelis & Baan Hofman-Eijer 1999 — The Effect of Fruit Load, Defoliation and Night Temperature on the Morphology of Pepper Flowers and on Fruit Shape](https://doi.org/10.1006/anbo.1999.0852) — *Annals of Botany* 83(5):529-537, Pays-Bas, anglais, étude ★★★ · Niveau A (preuve primaire)
   · Droits : © OUP — **inspiration seule** (résumé non lu, référence confirmée via CrossRef)
   · Ce qu'on y prend (à recouper avant citation ferme) : les nuits fraîches déforment la fleur (ovaire élargi, style raccourci, étamines à pollen stérile) et donc la forme du fruit — explique pourquoi le climat tempéré produit des fruits déformés/sans graines en plus de moins de fruits.
+
+
+## Recherche ciblée saison courte — angle 5, l'air et le sol (2026-09-19)
+
+Ce que la page doit ajouter à sa liste de contraintes, avec les sources détaillées dans
+`sources/guide/15-pleine-terre-et-sol/sources.md` et `sources/guide/07-temperature-humidite-et-climat/sources.md`
+(section du même nom) :
+
+- **La lumière, pas seulement la chaleur** — Wubs 2010 (thèse Wageningen, revue Wubs, Heuvelink & Marcelis 2009) : 80 % d'ombrage pendant 7 jours double la chute des fleurs ; de 200 à 920 µmol/m²/s l'avortement d'un cultivar passe de 100 % à 15 %. Une semaine de ciel couvert en pleine floraison est une contrainte à part entière du climat océanique.
+- **Le temps de grossissement** — Wubs 2010 : de la nouaison au fruit mûr, 88 jours à 18 °C de moyenne contre 64 jours à 24 °C. Un été frais n'empêche pas de nouer, il retarde le mûr d'un mois.
+- **Les nuits fraîches déforment avant de faire tomber** — Rylski & Spigelman 1982 et Pressman 1998 (via Wubs) : à 15 °C de nuit on noue mais 34 % des fruits sont sans graines ; c'est sous 10 °C que le pollen est malformé (Mercado 1997, Rajametov 2021).
+- **Le sol froid** — INRAE, *Excès d'eau : conséquences* : capacité thermique de l'eau 4 200 J/kg/K contre 800 pour le sol sec, un sol humide est long à se réchauffer ; UMD, UConn, Tourne-Sol : sol à 15-18 °C à 10 cm avant de planter, sinon le plant « reste planté là ».
+- **Le sol qui retient l'eau** — Ou 2011, Gong 2022, Saptiningsih 2023 : le piment tolère un jour d'engorgement, trois jours l'abîment, dix jours sont irréversibles ; *C. chinense* est l'espèce la plus sensible, *C. pubescens* la plus tolérante. Pythium en sol froid mouillé (Cornell : 5-6 h de saturation suffisent), Phytophthora en sol chaud mouillé (NCSU, Clemson).
+- **Les sols de la région** — andosols d'Auvergne (Quantin 1995, Genevois 2023) : froids, humides, acides et fixateurs de phosphore ; limons battants du Bassin parisien (Wikipédia FR, INRAE) : croûte et ruissellement.

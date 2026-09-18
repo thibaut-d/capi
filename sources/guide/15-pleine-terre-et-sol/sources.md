@@ -420,3 +420,190 @@ via `pdftotext` en ligne de commande après échec du rendu binaire par l'outil 
 
 - [Drip irrigation and mulching](https://commons.wikimedia.org/wiki/File:Drip_irrigation_and_mulching.jpg) — Vis M · **Licence : CC BY-SA 4.0**
   · Pages : « Cultiver avec peu d'arrosage »
+
+## Recherche ciblée saison courte — angle 5, l'air et le sol (2026-09-19)
+
+Approfondissement demandé par le propriétaire : les contraintes de la culture en saison courte en
+climat tempéré, **l'air** (chaleur cumulée, lumière, nuits) mais aussi **le sol**, qui n'est pas
+toujours idéal — en particulier les sols à forte rétention d'eau (argiles, limons battants,
+andosols des volcans d'Auvergne, sols hydromorphes). Les sources « air » sont détaillées dans
+`sources/guide/07-temperature-humidite-et-climat/sources.md` (même section) ; ici le sol. Chaque
+URL a été ouverte (WebFetch, ou `curl` + `pdftotext` pour les PDF) ; les références confirmées via
+CrossRef mais non lues sont signalées. Budget : 22 recherches web, 41 pages ouvertes, 6 PDF
+enregistrés hors git. Synthèse transversale dans
+[docs/content/short-season-notes.md](../../../docs/content/short-season-notes.md).
+
+### Sol froid : la physique et les seuils
+
+- [Excès d'eau : conséquences](https://mots-agronomie.inrae.fr/index.php?title=Exc%C3%A8s_d%27eau_%3A_cons%C3%A9quences) — Gérard Trouche & Pierre Morlon, *Les Mots de l'agronomie* (INRAE), 2017, français, article de référence ★★★★
+  · Droits : CC BY-NC-ND 4.0 (attribution, pas de modification, usage non commercial — l'app est un produit, donc **inspiration seule** pour le texte final ; chiffres factuels citables)
+  · Pages : « Sol argileux », « Température du sol », « Préparer le sol », « Protéger de la pluie », « Racines asphyxiées »
+  · Ce qu'on y prend : la raison physique des « terres froides » — capacité thermique de l'eau **4 200 J/kg/K contre 800 pour le sol sec** : plus un sol est humide, plus il est long à se réchauffer en sortie d'hiver ; les racines exigent **au moins ≈ 10 % d'oxygène** dans l'air du sol, jamais atteint quand l'eau sature ; un sol travaillé mouillé se « gâche » (structure détruite, semelle de labour) ; sol saturé = dénitrification (perte d'azote) et pathogènes bactériens favorisés.
+
+- [Hydromorphie](https://mots-agronomie.inrae.fr/index.php/Hydromorphie) — Denis Baize, *Les Mots de l'agronomie* (INRAE), français ★★★
+  · Droits : CC BY-NC-ND 4.0 (**inspiration seule** pour l'app)
+  · Pages : « Connaître son sol : le test du trou d'eau », « Sol argileux »
+  · Ce qu'on y prend : comment reconnaître un sol qui s'engorge régulièrement sans thermomètre ni test — taches rouille et veines décolorées, concrétions fer-manganèse, horizons gris-bleu (gley/pseudogley) ; et la distinction cause/effet : l'hydromorphie est la **trace** d'engorgements passés, un sol peut s'engorger sans marques et garder des marques sans plus s'engorger.
+
+- [PH du sol](https://mots-agronomie.inrae.fr/index.php?title=PH_du_sol) — Julien, Bourrié, Bruand, Feller, Morlon, Tessier & van Oort, *Les Mots de l'agronomie* (INRAE), français ★★★
+  · Droits : CC BY-NC-ND 4.0 (**inspiration seule**)
+  · Pages : « Amender un sol », « Sol calcaire »
+  · Ce qu'on y prend : trois zones tampon (pH > 7,5 carbonates ; 5-7,5 faible tampon ; **< 5 toxicité aluminique**), chaulage visant ≈ 7 — sert à qualifier les sols acides de socle (granite, Massif central) et les aluandosols.
+
+- [Le bon moment pour faire son jardin !](https://jardinierparesseux.com/le-bon-moment-pour-faire-son-jardin/) — Serge Fortier, *Jardinier paresseux* (Québec), 2025, français, article de conseil ★★
+  · Droits : **inspiration seule** (© Jardinier paresseux)
+  · Pages : « Température du sol », « Quand planter », « Sol argileux », « Butte et hugelkultur »
+  · Ce qu'on y prend : thermomètre enfoncé à **10 cm** et nuits **> 12-15 °C pendant plus d'une semaine** avant de sortir tomates, piments, concombres ; pourquoi l'argile et le limon restent froids (capillarité : l'eau froide de profondeur remonte) et pourquoi une butte ou une planche surélevée se réchauffe plus vite (distance à la nappe, surface exposée au soleil et au vent).
+
+- [Le grand saut au jardin !](https://fermetournesol.qc.ca/blogs/tournesol-blogs/grand-saut-au-jardin) — Ferme coopérative Tourne-Sol (Québec), 2026, français, article de conseil ★★
+  · Droits : **inspiration seule** (© Tourne-Sol)
+  · Pages : « Quand planter », « Température du sol »
+  · Ce qu'on y prend : **sol ≥ 15 °C, idéalement 18 °C**, nuits durablement > 10 °C ; piment planté à la profondeur du godet (pas enterré comme la tomate) ; la « règle du 24 mai » ne vaut que pour la zone 5 (Montréal), les zones 3-4 attendent début juin.
+
+- [Growing Peppers in a Home Garden](https://extension.umd.edu/resource/growing-peppers-home-garden) — University of Maryland Extension, 2024, anglais, fiche technique ★★★
+  · Droits : **inspiration seule** (© University of Maryland)
+  · Pages : « Température du sol », « Quand planter »
+  · Ce qu'on y prend : planté avant que le sol atteigne **65 °F (18 °C)**, un piment « reste planté là sans bouger » ; la croissance lente de début de saison vient du froid ou de plants trop vieux, pas d'une carence.
+
+- [Peppers](https://homegarden.cahnr.uconn.edu/factsheets/peppers/) — UConn Home & Garden Education Center, 2017, anglais, fiche technique ★★★
+  · Droits : **inspiration seule** (© University of Connecticut)
+  · Pages : « Température du sol », « Quand planter », « Sol argileux », « Protéger de la pluie »
+  · Ce qu'on y prend : sol à **65 °F (18 °C)** pour transplanter ; **bacs surélevés conseillés si le sol est détrempé** ; **paillis organique seulement une fois le sol à 70 °F (21 °C)** ; pH 6,0-6,8 (toléré jusqu'à 5,5) ; nuits < 60 °F (15,5 °C) ou > 75 °F bloquent la nouaison ; voile à retirer dès la floraison.
+
+- [Organic Mulching Materials for Weed Management](https://eorganic.org/node/4871) — Mark Schonbeck, eOrganic (eXtension), 2012, anglais, article technique ★★★
+  · Droits : **inspiration seule** (© eOrganic)
+  · Pages : « Température du sol », « Préparer le sol », « Paillage »
+  · Ce qu'on y prend : la contre-indication que nos fiches oublient — une **paille claire posée trop tôt retarde sérieusement le réchauffement du sol** et la croissance des cultures d'été (photo légendée sur tomate) ; pailler quand la culture est installée et le sol à température, pas à la plantation.
+
+- [Gosselin & Trudel 1986 — Root-zone Temperature Effects on Pepper](https://doi.org/10.21273/jashs.111.2.220) — *J. Amer. Soc. Hort. Sci.* 111(2):220-224, Université Laval (Québec), anglais, étude · Niveau A
+  · Droits : © ASHS — **inspiration seule** (référence confirmée via CrossRef ; page ASHS 403, résumé non lu — **à recouper avant citation chiffrée**)
+  · Pages : « Température du sol »
+  · Ce qu'on y prend : la référence historique la plus citée sur l'optimum de température racinaire du poivron ; ne pas en tirer de chiffre tant que le résumé n'a pas été lu.
+
+### Sol engorgé : ce que le piment supporte (études)
+
+- [Ou, Dai, Zhang & Zou 2011 — Responses of pepper to waterlogging stress](https://ps.ueb.cas.cz/pdfs/phs/2011/03/03.pdf) — *Photosynthetica* 49(3):339-345, Hunan (Chine), anglais, étude ★★★ · Niveau A
+  · Droits : © 2011 the authors / Photosynthetica — **inspiration seule** (PDF lu intégralement)
+  · Fichier : `sol-argileux/ou-2011-responses-of-pepper-to-waterlogging-stress-photosynthetica.pdf` (hors git)
+  · Pages : « Sol argileux », « Racines asphyxiées », « Réussir le piment en climat frais », « Miser sur l'automne : rocotos »
+  · Ce qu'on y prend : cinq espèces cultivées + un *C. baccatum* sauvage, submergés en pleine floraison 1 à 3 jours consécutifs : la photosynthèse de ***C. chinense* tombe près de zéro au 3ᵉ jour** (l'espèce la moins tolérante), ***C. pubescens* (rocoto) résiste le mieux**, le sauvage mieux que tous ; les pigments chutent de 43-68 %, la reprise après drainage prend plusieurs jours — « le piment n'est pas une plante tolérante à l'engorgement ». Limite : 3 plants par espèce, un cultivar par espèce, bacs d'1 m — un classement indicatif, pas une loi.
+
+- [Gong, Xu, Li, Chen & Song 2022 — Antioxidant activation, cell wall reinforcement, and reactive oxygen species regulation promote resistance to waterlogging stress in hot pepper](https://pmc.ncbi.nlm.nih.gov/articles/PMC9434832/) — *BMC Plant Biology* 22:425, Sichuan (Chine), anglais, étude ★★★ · Niveau A
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Sol argileux », « Racines asphyxiées »
+  · Ce qu'on y prend : deux cultivars de *C. annuum* inondés 10 jours (eau 2 cm au-dessus du pot) — **≈ 50 % de feuilles flétries chez le sensible contre ≈ 10 % chez le tolérant**, chute de photosynthèse dès le 5ᵉ jour chez les deux ; la tolérance à l'engorgement est **variétale à l'intérieur de *C. annuum***, comme la tolérance aux nuits fraîches (Rajametov 2021).
+
+- [Saptiningsih, Darmanti & Setiari 2023 — Tolerance of *Capsicum frutescens* to the duration of waterlogging and impact on the post-waterlogging and recovery periods](https://sisn.pagepress.org/index.php/nhs/article/view/641) — *Natural History Sciences* 10(2), Indonésie, anglais, étude ★★ · Niveau A
+  · Droits : CC BY-NC 4.0 (attribution, non commercial → **inspiration seule** pour l'app)
+  · Pages : « Sol argileux », « Protéger de la pluie », « Racines asphyxiées »
+  · Ce qu'on y prend : la seule échelle de durée trouvée — engorgement de **1 jour : sans conséquence durable ; 3 jours : tolérable** (racines adventives, lenticelles hypertrophiées, stomates fermés) ; **10 jours : dégâts irréversibles** sur la croissance et le rendement. Règle pratique : un sol qui reste saturé plus de deux ou trois jours après une pluie est un vrai problème pour le piment, une flaque d'une nuit non.
+
+- [Abdulrasaq & Arslan 2026 — Effects of Waterlogging at Different Growth Stages and Duration on the Evapotranspiration, Leaf Nutrients, and Yield of Capia Pepper](https://link.springer.com/article/10.1134/S1021443725606317) — *Russian Journal of Plant Physiology* 73(2), Turquie, anglais, étude ★★ · Niveau A
+  · Droits : © Pleiades/Springer — **inspiration seule** (page Springer bloquée, référence confirmée via CrossRef, chiffres lus dans le résumé indexé — **à recouper**)
+  · Pages : « Sol argileux », « Protéger de la pluie »
+  · Ce qu'on y prend (sous réserve) : la durée d'engorgement réduit rendement, hauteur, nombre et longueur des fruits de **74 %, 55 %, 75 % et 63 %** — ordre de grandeur cohérent avec les trois études ci-dessus.
+
+- [Murcia-Asensi et al. 2024 — Grafting in *Capsicum* peppers as a strategy to mitigate the effects of climate change](https://www.notulaebotanicae.ro/index.php/nbha/article/view/13653) — *Notulae Botanicae Horti Agrobotanici* 52(1), Valence (Espagne), anglais, étude ★★ · Niveau A
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Sol argileux » (résultat négatif)
+  · Ce qu'on y prend : le greffage sur porte-greffes tolérants est documenté pour la **sécheresse et le sel** (5-7 kg/m² contre 4 non greffé sous −30 % d'eau), **pas pour l'engorgement ni le sol froid** — aucune source de porte-greffe « pieds mouillés » trouvée pour le piment amateur ; ne pas le promettre.
+
+### Maladies du sol mouillé et azote perdu
+
+- [Phytophthora Blight of Peppers](https://content.ces.ncsu.edu/phytophthora-blight-of-peppers) — Lina Quesada-Ocampo, NC State Extension, 2018 rév. 2023, anglais, fiche technique ★★★
+  · Droits : **inspiration seule** (© NC State Extension)
+  · Pages : « Pourriture du collet (Phytophthora) », « Protéger de la pluie », « Sol argileux »
+  · Ce qu'on y prend : pluie excessive + **sol saturé + 24-32 °C** = flétrissement puis mort, lésion brune au collet ; parcelle plane et drainée, **buttes et paillis plastique « chaque fois que possible »**, jamais d'eau de surface pour irriguer, rotation avec céréales.
+
+- [Managing *Phytophthora capsici* Diseases on Vegetables](https://lgpress.clemson.edu/publication/managing-phytophthora-capsici-diseases-on-vegetables/) — Anthony P. Keinath, Clemson Land-Grant Press, 2019, anglais, publication d'extension ★★★
+  · Droits : **inspiration seule** (© Clemson University)
+  · Pages : « Pourriture du collet (Phytophthora) », « Sol argileux »
+  · Ce qu'on y prend : un sol mouillé fait germer les oospores et **libérer des zoospores en trente minutes** ; l'agent survit « de nombreuses années » et la rotation l'empêche seulement d'augmenter ; buttes + sous-solage + rigoles ; poivrons à résistance modérée nommés : **Vanguard, Paladin, Revolution, Declaration**.
+
+- [Pythium crown and root rot of pepper](https://blogs.cornell.edu/livegpath/gallery/peppers/pythium-crown-and-root-rot-of-pepper/) — Meg McGrath, Long Island Horticultural Research & Extension Center (Cornell), anglais, galerie de diagnostic ★★★
+  · Droits : **inspiration seule** (© Cornell University)
+  · Pages : « Pourriture racinaire », « Racines asphyxiées », « Protéger de la pluie »
+  · Ce qu'on y prend : le pathogène du **printemps froid et mouillé** (contrairement à *Phytophthora* qui veut de la chaleur) — **5 à 6 heures de saturation suffisent** à l'infection ; racines dont le cortex se détache en laissant le cylindre blanc ; éviter l'excès d'eau sur jeunes plants, drainage, pas de matière fraîche enfouie juste avant plantation.
+
+- [Pythium Root and Crown Rot](https://extension.usu.edu/planthealth/ipm/notes_ag/veg-pythium-root-crown-rot) — Utah State University Extension, anglais, fiche IPM ★★
+  · Droits : **inspiration seule** (© USU)
+  · Pages : « Pourriture racinaire »
+  · Ce qu'on y prend : *P. ultimum* infecte entre **20 et 25 °C** de sol, saturation = zoospores ; goutte-à-goutte et drainage, arrachage racines comprises.
+
+- [Nitrogen Loss from Wet Soils](https://vegcropshotline.org/article/nitrogen-loss-from-wet-soils-2/) — Liz Maynard, Purdue Vegetable Crops Hotline, 2015 rév. 2021, anglais, article technique ★★★
+  · Droits : **inspiration seule** (© Purdue University)
+  · Pages : « Protéger de la pluie », « Fertilité du sol », « Azote »
+  · Ce qu'on y prend : un sol saturé perd **4 à 5 % de son azote nitrique par jour** de saturation (Indiana) ; seuil de nitrate pré-apport (PSNT) pour poivron/tomate : rien à ajouter au-dessus de 30 ppm ; le jaunissement après une semaine de pluie vient d'abord des racines ralenties, l'apport d'azote se décide après, pas pendant.
+
+### Les sols de France qui retiennent l'eau
+
+- [Andosols et Vitrosols](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers16-02/010066353.pdf) — Paul Quantin, in *Référentiel pédologique 1995* (INRA/AFES), français, chapitre de référence ★★★★
+  · Droits : © INRA 1995 — **inspiration seule** (PDF public sur Horizon IRD, lu intégralement)
+  · Fichier : `amender-un-sol/quantin-andosols-et-vitrosols-ird.pdf` (hors git)
+  · Pages : « Amender un sol », « Sol argileux » (bloc Auvergne), « Cultiver en moyenne montagne », « Carence en phosphore »
+  · Ce qu'on y prend : les « terres noires » volcaniques retiennent **plus de 85 % du phosphore** qu'on leur apporte (allophanes) ; les silandosols dystriques (les plus fréquents en montagne humide) ont « presque toujours une déficience en phosphore et azote facilement utilisables », les perhydriques ajoutent une **anoxie** des horizons profonds ; seuls les silandosols eutriques (peu acides) sont « très fertiles » avec « rétention d'eau suffisante et ressuyage rapide ». Corrige la lecture « sol volcanique = sol facile » de la fiche du Parc des Volcans.
+
+- [Les sols volcaniques en Auvergne : l'exemple du Cantal](https://www.afes.fr/wp-content/uploads/2023/09/GENEVOIS-_-POSTER-Cartographie-des-sols.pdf) — Véronique Genevois, Alexandre Poiraud, Camille Martin & Jean-Marcel Morel, poster AFES / VetAgro Sup, 2023, français ★★★
+  · Droits : **inspiration seule** (© auteurs / AFES)
+  · Fichier : `amender-un-sol/genevois-2023-sols-volcaniques-auvergne-cantal-poster-afes.pdf` (hors git)
+  · Pages : « Amender un sol », « Cultiver en moyenne montagne »
+  · Ce qu'on y prend : trois sols derrière le mot « terre noire » (sols andiques, silandosols, aluandosols) ; les andosols se forment **sous conditions fraîches et humides**, les aluandosols dominent où le bilan hydrique dépasse **+1 100 mm/an** (les sols andiques sous +600) ; carbone organique et **rétention d'eau à pF 2,5 très élevés**, aluminium échangeable élevé (acidité) dans les aluandosols ; un test de terrain existe (pH + NaF). Pour l'app : en Auvergne d'altitude, sol froid, humide, acide et fixateur de phosphore vont ensemble.
+
+- [Battance](https://fr.wikipedia.org/wiki/Battance) — Wikipédia FR, français, article encyclopédique ★★
+  · Droits : **réutilisable** (CC BY-SA 4.0, attribution + partage à l'identique)
+  · Pages : « Préparer le sol », « Sol sableux » (limons), « Cultiver en climat tempéré de plaine »
+  · Ce qu'on y prend : les **limons pauvres en matière organique** (plateaux du Bassin parisien, lœss du Nord) se délitent sous la pluie puis forment une croûte qui bloque l'air, l'eau et la levée ; remèdes : matière organique, couverture permanente (500 kg de paille/ha protègent déjà), moins de travail fin du sol.
+
+- [Limon : le mot](https://mots-agronomie.inrae.fr/index.php?title=Limon_%3A_le_mot) — Denis Baize & Pierre Morlon, *Les Mots de l'agronomie* (INRAE), français ★★★
+  · Droits : CC BY-NC-ND 4.0 (**inspiration seule**)
+  · Pages : « Connaître son sol : le test du bocal », « Préparer le sol »
+  · Ce qu'on y prend : limon = particules de **2 à 50 µm** ; les « limons des plateaux » (Beauce, Nord) sont des terres légères et fertiles mais battantes — la seconde famille de sols « à problème d'eau » du climat tempéré, à côté des argiles.
+
+### Remèdes : surélever, amender, ne pas croire aux miracles
+
+- [Culture sur billons ou sur planches : principe, conseils](https://www.gerbeaud.com/jardin/fiches/culture-sur-billons,2761.html) — Isabelle C., Gerbeaud, 2023, français, fiche conseil ★★
+  · Droits : **inspiration seule** (© Gerbeaud)
+  · Pages : « Butte et hugelkultur », « Sol argileux », « Protéger de la pluie »
+  · Ce qu'on y prend : billon = butte longue et basse de **15-20 cm**, dérayures entre les rangs pour drainer ; la terre surélevée reste peu compactée, à l'abri des excès d'eau et **se réchauffe plus vite au printemps** ; contre-indication : sols très sableux qui se dessèchent.
+
+- [Raised beds](https://www.rhs.org.uk/garden-features/raised-beds) — Royal Horticultural Society (UK), anglais, fiche conseil ★★★
+  · Droits : **inspiration seule** (© RHS)
+  · Pages : « Butte et hugelkultur », « Cultiver en bac potager », « Sol argileux »
+  · Ce qu'on y prend : bac recommandé quand le sol est « lourd et sujet à l'engorgement », il **réchauffe le sol au printemps** ; largeur < 1,5 m, profondeur 30 cm (salades) à ≥ 45 cm ; mélange 7 parts de terre, 3 de matière organique, 2 de sable grossier (sable doublé pour les plantes de sol drainant) ; revers : **sécheresse plus rapide et plus sévère** qu'en pleine terre.
+
+- [Soil Conditioning — Establishing a Successful Gardening Foundation (HGIC 1655)](https://hgic.clemson.edu/factsheet/soil-conditioning-establishing-a-successful-gardening-foundation/) — Drew Jeffers, Clemson HGIC, 2023, anglais, fiche technique ★★★
+  · Droits : **inspiration seule** (© Clemson University)
+  · Pages : « Amender un sol », « Sol argileux »
+  · Ce qu'on y prend : dose de départ **25 % en volume (5 cm) de matière organique dans les 15 cm de surface**, jamais plus de 50 % ; le sable seul dans l'argile fait un « béton » ; l'effet structurant du gypse est éphémère.
+
+- [The Myth of Soil Amendments Part II: « If you have a clay soil, add sand to improve its texture »](https://wpcdn.web.wsu.edu/wp-puyallup/uploads/sites/403/2015/03/soil-amendments-2.pdf) — Linda Chalker-Scott, Washington State University Extension, 2008, anglais, fiche « horticultural myths » ★★★
+  · Droits : **inspiration seule** (© WSU)
+  · Fichier : `amender-un-sol/chalker-scott-2008-myth-of-soil-amendments-sand-wsu.pdf` (hors git)
+  · Pages : « Amender un sol », « Sol argileux »
+  · Ce qu'on y prend : il faut **≈ 50 % de sable en volume** pour changer la texture d'une argile — en dessous, les fines comblent les pores du sable et le sol devient plus dense qu'avant ; la voie efficace est la structure (matière organique, paillis, ne pas piétiner), pas la texture.
+
+- [The Myth of Gypsum Magic](https://s3.wp.wsu.edu/uploads/sites/403/2015/03/gypsum.pdf) — Linda Chalker-Scott, Washington State University Extension, 2008, anglais ★★★
+  · Droits : **inspiration seule** (© WSU)
+  · Fichier : `amender-un-sol/chalker-scott-2008-myth-of-gypsum-magic-wsu.pdf` (hors git)
+  · Pages : « Amender un sol », « Sol argileux »
+  · Ce qu'on y prend : le gypse n'améliore que les argiles lourdes agricoles et les sols sodiques ; ailleurs « aucun effet sur la fertilité, la structure ou le pH », effets de quelques mois, risques de carences en Mg, Fe, Mn ; analyse de sol avant tout amendement minéral.
+
+- [Votre terre devient-elle trop lourde et collante au printemps (et dure comme du béton en été) ?](https://potagerdurable.com/ta/methode-terre-argileuse/) — Nicolas, PotagerDurable.com, français, méthode pratique ★★
+  · Droits : **inspiration seule** (© PotagerDurable.com)
+  · Pages : « Sol argileux », « Amender un sol »
+  · Ce qu'on y prend : la méthode en trois temps d'un jardinier français — engrais verts en mélange dès la fin d'été (structurer en profondeur, émietter la surface), coupe et compost au printemps sans travailler mouillé, paillis épais ensuite ; il déconseille lui aussi le sable et la chaux « chimique ». Cohérent avec Chalker-Scott et Clemson : on ne change pas la texture, on construit la structure.
+
+- [Tomato — Phosphorous Deficiency](https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/) — Matthew DeBacco, UConn IPM, 2026, anglais, fiche de diagnostic ★★★
+  · Droits : **inspiration seule** (© University of Connecticut)
+  · Pages : « Feuilles violettes », « Carence en phosphore », « Température du sol »
+  · Ce qu'on y prend : le **sol froid est le « sosie » le plus fréquent** de la carence en phosphore (feuilles basses et tiges violettes, anthocyanes) ; on tranche par un test de sol ou de tissu, pas par un engrais ; pH 6,5-6,8 pour la disponibilité du P. Vaut pour le piment (même famille, même symptôme) — et sur andosol le froid et la fixation du P se cumulent.
+
+### Sources tentées sans succès
+
+UC ANR « Growing Peppers — Soil & Cool Temperatures » (`ucanr.edu/.../321486.pdf`, 403 persistant) ;
+University of Minnesota Extension (Cloudflare, jamais ouvert) ; blog UMN IPM « Probing Pepper
+Production » (404) ; Penn State « Peppers in the garden » (404) ; Cornell « Vegetable Growing Guides
+— Peppers » (certificat expiré) ; Oklahoma State « Phytophthora blight of cucurbits and peppers » (403) ;
+Odhiambo et al. 2018 *Russian Agricultural Sciences* (température racinaire sous stress froid, Springer
+bloqué) ; Journal of Plant Nutrition 2023 (racines à 15 °C vs 25 °C, Taylor & Francis 403) ;
+jardinonssolvivant.fr « Buttes » (503). Ne pas citer avant relecture réussie.

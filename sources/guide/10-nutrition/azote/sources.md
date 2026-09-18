@@ -20,3 +20,11 @@ Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices
   · Ce qu'on y prend (résumé lu) : 16 combinaisons eau (60-105 % ET0) × azote (25-100 % de 300 kg/ha) au goutte-à-goutte ; les meilleurs compromis rendement / qualité / efficience sont **90 % ET0 avec 50-75 % N** et 75 % ET0 avec 50-75 % N — on peut réduire eau et azote sans perdre. Argument « engrais modéré » pour les niveaux 1.
 - [Zhang et al. 2022 — Physiological and metabolomic analysis reveals maturity stage-dependent nitrogen regulation of vitamin C content in pepper fruit](https://pmc.ncbi.nlm.nih.gov/articles/PMC9880487/) — *Frontiers in Plant Science* 13, anglais ★★ · [DOI 10.3389/fpls.2022.1049785](https://doi.org/10.3389/fpls.2022.1049785) · Niveau A (preuve primaire)
   · Droits : **réutilisable** (CC BY 4.0) · Ce qu'on y prend (résumé lu) : **plus d'azote = moins d'acide ascorbique** dans le fruit, aux stades vert et rouge ; la vitamine C totale est plus haute au stade vert mûr. « Excès d'azote » a un coût sur la qualité.
+
+
+## Recherche ciblée saison courte — angle 5, l'air et le sol (2026-09-19)
+
+- [Nitrogen Loss from Wet Soils](https://vegcropshotline.org/article/nitrogen-loss-from-wet-soils-2/) — Liz Maynard, Purdue Vegetable Crops Hotline, 2021, anglais, inspiration seule
+  · Ce qu'on y prend : dénitrification en sol saturé — 4-5 % du nitrate perdu par jour ; nitrification lente sous 15 °C ; seuil PSNT 30 ppm pour poivron/tomate ; le jaunissement d'après-pluie est d'abord racinaire, l'apport d'azote se juge après ressuyage.
+- [Excès d'eau : conséquences](https://mots-agronomie.inrae.fr/index.php?title=Exc%C3%A8s_d%27eau_%3A_cons%C3%A9quences) — INRAE, CC BY-NC-ND (inspiration seule)
+  · Ce qu'on y prend : en anaérobiose, minéralisation ralentie et dénitrification — le sol lourd du climat tempéré perd son azote deux fois, par lessivage et par l'air.

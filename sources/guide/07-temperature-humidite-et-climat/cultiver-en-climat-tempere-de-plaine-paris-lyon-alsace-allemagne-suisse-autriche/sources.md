@@ -77,3 +77,13 @@ récupérés au `curl` et relus via `pdftotext`).
 - **Aucun blog ou chaîne YouTube spécifiquement chilien** consacré à la culture de l'ají en pot à Santiago n'a été trouvé dans le budget alloué — seules des fiches génériques hispanophones (Portal Frutícola ci-dessus, sites argentins/espagnols type Infojardín) sont sorties des recherches ; gap à combler par une recherche ciblée « cultivo ají balcón Santiago Chile foro/blog [nom de plateforme locale] ».
 - **INIA Intihuasi** (centre régional de La Serena/Coquimbo, macrozone Atacama-Coquimbo) a été identifié comme l'institution compétente pour un calendrier détaillé serre/plein champ de la région, mais aucune fiche technique dédiée au pimiento/ají n'a pu être ouverte directement dans le budget alloué (seule la page de présentation générale du centre a été consultée) — le chapitre INIA Boletín 411 ci-dessus reste la source la plus précise pour Coquimbo/Valparaíso disponible.
 - Le fichier PDF de la FIA (`opia.fia.cl`, « Ají Merkén con Alto Valor Agregado », 2010) a été téléchargé mais n'a pas pu être extrait en texte exploitable dans le budget alloué (fichier InDesign complexe) — non cité en détail, seulement signalé comme piste pour une prochaine passe (`fia-merken-cacho-cabra.pdf`, non enregistré dans le dossier faute de texte lisible).
+
+
+## Recherche ciblée saison courte — angle 5, l'air et le sol (2026-09-19)
+
+- [EM 9305 — Vegetable degree-day models](https://extension.oregonstate.edu/catalog/em-9305-vegetable-degree-day-models-introduction-farmers-gardeners) — Oregon State, inspiration seule
+  · Ce qu'on y prend : mûr à 930-1 110 °C·jour après plantation (base 11 °C) — Paris 1 583, Lyon 1 697, Strasbourg 1 354, Genève 1 256, Munich 1 106 (GDD10 avril-octobre) : la plaine mûrit les mi-saison, Munich et le plateau suisse restent du côté « précoces et vert en fin de saison ».
+- [Battance](https://fr.wikipedia.org/wiki/Battance) — Wikipédia FR, CC BY-SA 4.0 ; [Limon : le mot](https://mots-agronomie.inrae.fr/index.php?title=Limon_%3A_le_mot) — INRAE
+  · Ce qu'on y prend : le sol type de la zone n'est pas l'argile mais le **limon des plateaux** (Beauce, Brie, Nord, lœss alsacien) — fertile, léger, mais battant : croûte après l'orage de mai, ruissellement, levée bloquée ; couvrir, ne pas affiner.
+- [Excès d'eau : conséquences](https://mots-agronomie.inrae.fr/index.php?title=Exc%C3%A8s_d%27eau_%3A_cons%C3%A9quences) — INRAE ; [Organic Mulching Materials](https://eorganic.org/node/4871) — eOrganic
+  · Ce qu'on y prend : après un printemps pluvieux, le sol de plaine est froid parce que mouillé ; ne pas pailler avant qu'il ait chauffé.

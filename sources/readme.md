@@ -29,6 +29,19 @@ final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `d
   ≈ 45 URL, 25 producteurs qui cultivent leurs graines + 12 grands revendeurs, zones d'expédition
   post-Brexit) : `guide/varietes/sources.md` et catalogue § 3 quater ; inaccessibles :
   Pepperworld Hot Shop, seminka-chilli.cz, mopeppers.at.
+  Approfondissement **saison courte tempérée, l'air et le sol** (2026-09-19, 38 URL dont 35 nouvelles,
+  6 PDF) : lumière, nuits et durée de grossissement chiffrées (thèse Wubs 2010, Wageningen), unités
+  OSU vérifiées, engorgement du piment (quatre études : 1 jour / 3 jours / 10 jours, *C. pubescens*
+  tolérant, *C. chinense* sensible), sol froid (INRAE, 4 200 J/kg/K), andosols d'Auvergne (fixation du
+  phosphore > 85 %), limons battants, mythes du sable et du gypse (Chalker-Scott) — synthèse dans
+  [docs/content/short-season-notes.md](../docs/content/short-season-notes.md). Au 2026-09-19 soir :
+  **617 fichiers, ≈ 1 750 URL distinctes, 98 PDF** hors git.
+  Revue des **créateurs et passionnés** (2026-09-19) : ≈ 45 chaînes YouTube, blogs et forums ouverts
+  et mesurés (abonnés, vidéos, ancienneté, climat ; chaînes lues par `scripts/yt-channel.sh`),
+  catalogue dans [docs/content/creators-catalogue.md](../docs/content/creators-catalogue.md) ; entrées
+  dans `01-bases/chez-les-passionnes…/sources.md`, `14-hydroponie`, `26-reproduction…`, `30-histoire`.
+  Inaccessibles : fil YouTubers de thehotpepper, reddit, Chilli Seed Bank, thechileman.org, kcdgarden.
+
 
 Voir aussi `ideas/` (boîte d'entrée du propriétaire) et
 [docs/content/sources-catalogue.md](../docs/content/sources-catalogue.md) (catalogue des sites de référence).

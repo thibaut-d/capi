@@ -41,3 +41,9 @@ Détail complet et droits dans `../../07-temperature-humidite-et-climat/cultiver
 - [Reddy & Kakani 2007 — Screening *Capsicum* species of different origins for high temperature tolerance by in vitro pollen germination and pollen tube length](https://www.sciencedirect.com/science/article/abs/pii/S0304423806004997) — *Scientia Horticulturae* 112:130-135, anglais, étude ★★★ · Niveau A (preuve primaire)
   · Droits : © Elsevier — **inspiration seule** (résumé lu via extrait moteur de recherche)
   · Ce qu'on y prend : températures cardinales du pollen chez le piment (Tmin/Topt/Tmax ≈ 15/31/42 °C pour la germination) et différences nettes entre espèces (*C. pubescens* et *C. frutescens* plus sensibles) — en zone tropicale d'altitude fraîche, les nuits sous 12-14 °C sortent souvent de cette fenêtre côté froid, expliquant une chute de fleurs ou une non-fécondation plutôt qu'un simple manque de pollinisateurs.
+
+
+## Recherche ciblée saison courte — angle 5, l'air (2026-09-19)
+
+- [Wubs 2010](https://edepot.wur.nl/150654) — thèse Wageningen (revue 2009), inspiration seule ; [Marcelis et al. 2004](https://academic.oup.com/jxb/article/55/406/2261/585850) — *J. Exp. Bot.*
+  · Ce qu'on y prend : l'arbre des causes chiffré — **lumière** (ombrage 80 % une semaine : chute doublée ; 200 → 920 µmol : 100 % → 15 %), **chaleur** (33 °C 4 jours : 100 % ; c'est le chaud, pas le frais, qui fait tomber : 59 → 83 % d'avortement de 16 à 24 °C de moyenne chez 'Delphin'), **charge en fruits** (4 fruits précoces : 100 %), **feuillage** (−80 % de feuilles : 8 → 29 %), **froid** (< 10 °C de nuit : pollen stérile, fleur qui tombe ou fruit sans graines). Les cultivars sensibles à la faible lumière le sont souvent aussi à la chaleur (Turner & Wien 1994).

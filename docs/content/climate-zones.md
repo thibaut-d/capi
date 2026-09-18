@@ -44,8 +44,9 @@ Sur 50 villes de Palerme à Fairbanks (normales 1991-2020, Wikipédia citant les
 ## 2. La grille
 
 **Axe été** — ce qu'on peut faire mûrir (repères : nouaison quasi nulle quand la nuit reste
-< 15,5 °C, Ontario ; première récolte mûre autour de 1 000 degrés-jours °C base 10-11 après
-plantation, OSU EM 9305 — unités à revérifier dans la source, qui travaille en °F) :
+< 15,5 °C, Ontario ; première récolte mûre à 930-1 110 degrés-jours °C base 11 après
+plantation — OSU EM 9305, modèle en °F-jours base 52 °F, relu et converti le 2026-09-19, voir
+[short-season-notes.md](short-season-notes.md)) :
 
 | Case | GDD10 des sept mois centrés sur l'été (avril-octobre au nord, octobre-avril au sud) | Tn du mois le plus chaud (juillet ou août au nord, janvier ou février au sud) | Ce que ça impose |
 | --- | --- | --- | --- |
@@ -171,8 +172,12 @@ y pousse seul, la difficulté est phytosanitaire).
   ils restent des approximations mensuelles, à recalculer sur les normales quotidiennes quand le
   pipeline de données existera. Les seuils du § 2 tiennent après recalcul.
 - Les jours sans gel ne sont mesurés que pour 10 villes sur 50.
-- Les degrés-jours du piment par stade (OSU) sont probablement en °F-jours : à convertir avant
-  toute comparaison avec nos GDD10 en °C.
+- ~~Les degrés-jours du piment par stade (OSU) sont probablement en °F-jours : à convertir avant
+  toute comparaison avec nos GDD10 en °C.~~ **Vérifié le 2026-09-19** : le modèle EM 9305 est en
+  °F-jours (seuil bas 52 °F, haut 100 °F, sinus simple, depuis la transplantation) ; converti,
+  nouaison 320-410, première récolte verte 670-800, première récolte mûre 930-1 110 °C·jour base
+  11,1 °C. Nos GDD10 avril-octobre comptent plus large (base 10, sept mois) : la case E2 mûrit les
+  variétés de ce type, E3 donne du vert — les seuils tiennent.
 - ~~Le sous-cas « chaud mais court » repose sur quatre villes nord-américaines ; à vérifier sur
   Budapest, Bucarest, Kiev.~~ **Vérifié le 2026-09-18** sur les douze moyennes mensuelles
   (Wikipédia, normales 1991-2020) de Budapest, Bucarest, Kiev, Belgrade et Vienne, comparées à

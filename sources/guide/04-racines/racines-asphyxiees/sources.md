@@ -16,3 +16,11 @@
   · Droits : **réutilisable pour usage éducatif** (© University of Georgia, à citer)
   · Pages : « Racines asphyxiées »
   · Ce qu'on y prend : racines sombres et rabougries, plant qui se déracine facilement à la main — signes concrets pour reconnaître des racines asphyxiées lors d'un dépotage.
+
+
+## Recherche ciblée saison courte — angle 5, l'air et le sol (2026-09-19)
+
+- [Excès d'eau : conséquences](https://mots-agronomie.inrae.fr/index.php?title=Exc%C3%A8s_d%27eau_%3A_cons%C3%A9quences) — Trouche & Morlon, INRAE *Les Mots de l'agronomie*, français, CC BY-NC-ND (inspiration seule)
+  · Ce qu'on y prend : ≈ 10 % d'oxygène minimum dans l'air du sol, jamais atteint en sol saturé ; une racine privée d'oxygène dégénère et la plante ne peut pas en refaire tant que l'anoxie dure.
+- [Ou et al. 2011](https://ps.ueb.cas.cz/pdfs/phs/2011/03/03.pdf) — *Photosynthetica* ; [Gong et al. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9434832/) — *BMC Plant Biology* (CC BY 4.0) ; [Saptiningsih et al. 2023](https://sisn.pagepress.org/index.php/nhs/article/view/641) — *Natural History Sciences* (CC BY-NC)
+  · Ce qu'on y prend : bloc « pour le piment » — photosynthèse de *C. chinense* proche de zéro après 3 jours d'immersion, reprise lente après drainage ; 10 jours = 50 % de feuilles flétries (cultivar sensible) ou 10 % (tolérant) ; 1 jour sans suite, 3 jours tolérés avec racines adventives et lenticelles, 10 jours irréversibles.

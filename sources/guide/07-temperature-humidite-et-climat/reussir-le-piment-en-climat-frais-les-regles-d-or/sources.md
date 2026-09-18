@@ -49,3 +49,15 @@ Suède, Danemark) ne mentionne une date calendaire fixe de sortie — toutes ins
 littérature scientifique (Rajametov 2021) suggère d'ajouter une 4ᵉ règle d'or à la liste habituelle
 (démarrer tôt / variété précoce / protéger en fin de saison / viser la chaleur maximale) : **choisir
 un génotype dont la tolérance aux nuits fraîches a été documentée**, distincte de sa précocité.
+
+
+## Recherche ciblée saison courte — angle 5, l'air et le sol (2026-09-19)
+
+- [Wubs 2010](https://edepot.wur.nl/150654) — thèse Wageningen (revue Wubs, Heuvelink & Marcelis 2009), inspiration seule
+  · Ce qu'on y prend : deux règles d'or de plus — **chercher la lumière autant que la chaleur** (de 200 à 920 µmol/m²/s, l'avortement d'un cultivar passe de 100 % à 15 % ; ombrage 80 % une semaine = chute doublée) et **ne pas paniquer à 15 °C de nuit** (on noue, avec des fruits plus petits et souvent sans graines ; c'est sous 10 °C que le pollen est malformé). Bakker 1989 : l'avortement d'une bell augmente de 59 à 83 % quand la moyenne 24 h monte de 16 à 24 °C — le frais n'est pas l'ennemi de la nouaison, le froid et le chaud le sont.
+- [Marcelis et al. 2004](https://academic.oup.com/jxb/article/55/406/2261/585850) — *J. Exp. Bot.*, inspiration seule
+  · Ce qu'on y prend : en climat frais, la plante est « source-limitée » — ne pas effeuiller, ne pas serrer les plants, et savoir que deux premiers fruits gardés peuvent bloquer toute nouaison suivante (100 % d'avortement avec 4 fruits précoces en compétition).
+- [Ou et al. 2011](https://ps.ueb.cas.cz/pdfs/phs/2011/03/03.pdf) — *Photosynthetica* ; [Saptiningsih et al. 2023](https://sisn.pagepress.org/index.php/nhs/article/view/641) ; [Gong et al. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9434832/) (CC BY)
+  · Ce qu'on y prend : la règle d'or « sol » — jamais les pieds dans l'eau plus de deux ou trois jours ; *C. chinense* le plus sensible, *C. pubescens* le plus tolérant, et des écarts variétaux à l'intérieur de *C. annuum*. En sol lourd : butte de 15-20 cm ou pot, avant toute autre astuce.
+- [Excès d'eau : conséquences](https://mots-agronomie.inrae.fr/index.php?title=Exc%C3%A8s_d%27eau_%3A_cons%C3%A9quences) — INRAE ; [Organic Mulching Materials](https://eorganic.org/node/4871) — eOrganic
+  · Ce qu'on y prend : un sol humide est un sol froid (eau 4 200 J/kg/K) — drainer et surélever réchauffent ; et ne pas pailler avant que le sol soit chaud.

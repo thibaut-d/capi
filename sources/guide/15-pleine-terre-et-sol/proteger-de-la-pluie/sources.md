@@ -26,3 +26,15 @@ buttes surélevées.
 - [Raised Beds vs. In-Ground Gardens](https://fieldreport.caes.uga.edu/publications/C1027-3/raised-beds-vs-in-ground-gardens/) — University of Georgia Cooperative Extension, anglais, fiche technique ★★
   · Droits : **inspiration seule** (© University of Georgia)
   · Ce qu'on y prend : les buttes/planches surélevées drainent mieux et réchauffent plus vite que la pleine terre au printemps, mais s'assèchent plus vite en été (donc demandent plus d'arrosage) — pertinent pour expliquer pourquoi une butte limite l'excès d'eau après une forte pluie, sans chiffre précis de drainage fourni par la source.
+
+
+## Recherche ciblée saison courte — angle 5, l'air et le sol (2026-09-19)
+
+- [Saptiningsih et al. 2023](https://sisn.pagepress.org/index.php/nhs/article/view/641) — *Natural History Sciences*, CC BY-NC ; [Abdulrasaq & Arslan 2026](https://link.springer.com/article/10.1134/S1021443725606317) — *Russian J. Plant Physiol.* (non lu, résumé indexé)
+  · Ce qu'on y prend : l'échelle des dégâts — 1 jour de sol saturé sans suite, 3 jours tolérables, 10 jours irréversibles ; jusqu'à −74 % de rendement selon la durée.
+- [Pythium crown and root rot of pepper](https://blogs.cornell.edu/livegpath/gallery/peppers/pythium-crown-and-root-rot-of-pepper/) — Cornell ; [Phytophthora Blight of Peppers](https://content.ces.ncsu.edu/phytophthora-blight-of-peppers) — NC State ; inspiration seule
+  · Ce qu'on y prend : deux maladies de la pluie selon la saison — Pythium au printemps froid (5-6 h de saturation), Phytophthora en été chaud (zoospores en 30 min) ; dans les deux cas la réponse est la même : butte, pas de creux, pas d'eau stagnante.
+- [Nitrogen Loss from Wet Soils](https://vegcropshotline.org/article/nitrogen-loss-from-wet-soils-2/) — Purdue, inspiration seule
+  · Ce qu'on y prend : 4-5 % de l'azote nitrique perdu par jour de saturation ; le jaunissement d'après-pluie vient d'abord des racines qui n'absorbent plus — attendre le ressuyage avant tout apport.
+- [Culture sur billons](https://www.gerbeaud.com/jardin/fiches/culture-sur-billons,2761.html) — Gerbeaud, inspiration seule
+  · Ce qu'on y prend : billon de 15-20 cm et dérayures — la butte « à faire » de la page, chiffrée.
