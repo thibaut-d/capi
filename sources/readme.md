@@ -8,8 +8,11 @@ final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `d
   doit contenir, fiches brouillon présentes). Généré par `scripts/build-guide-tree.mjs` ; les fiches
   brouillon ChatGPT y ont été rangées par `scripts/sort-draft-cards.mjs`. Les images (1,5 Go) restent
   hors git, seuls les readmes et les descriptions JSON sont versionnés.
-- À venir : notes markdown avec URL pour les sources trouvées sur internet (par domaine ou par
-  page, dans le dossier de la page concernée), documents téléchargés (PDF, ignorés par git).
+- `guide/**/sources.md` — sources web par domaine et par page (première campagne le 2026-09-18 :
+  370 fichiers, 343 URL distinctes toutes ouvertes et lues, 28 PDF enregistrés hors git, droits
+  notés pour chaque entrée). Domaines encore maigres faute de quota de recherche ce jour-là :
+  cuisine, histoire, taille et conduite, fleurs et pollinisation, nutrition, terreau ; photos libres
+  de carences et planches botaniques anciennes pas encore cherchées.
 
 Voir aussi `ideas/` (boîte d'entrée du propriétaire) et
 [docs/content/sources-catalogue.md](../docs/content/sources-catalogue.md) (catalogue des sites de référence).

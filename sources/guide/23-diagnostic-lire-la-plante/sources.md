@@ -1,0 +1,90 @@
+# Sources — 23. Diagnostic : lire la plante
+
+Revue web du 2026-09-18. Chaque URL a été ouverte et lue avec WebFetch. Plusieurs sources
+pressenties se sont révélées bloquées (403 anti-bot ou certificat invalide) : Haifa Group (guide
+carences piment, PDF et page article), le PDF UC ANR « Managing Blossom-End Rot », Missouri
+University Extension G6372, Illinois IPM RPD939 (coup de soleil), Purdue BP-13-W — elles ne sont
+donc **pas listées** ci-dessous (URL non lue = pas de source), à retenter plus tard.
+
+## Guides et articles
+
+- [Nutrient Deficiencies](https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/) — UC IPM (Univ. of California), anglais, fiche technique
+  · Droits : **inspiration seule** (© 1996–2026 Regents of the University of California ; photos créditées individuellement, ex. « Jack Kelly Clark, UC IPM » ; page dédiée *Use Permissions and Citations*)
+  · Pages : « Lire les feuilles d'un piment », « Carence ou problème de pH ? », toutes les pages « Carence en… »
+  · Ce qu'on y prend : les 7 carences les plus documentées (N, P, K, Ca, Mg, Fe, Mn, Zn) avec symptôme dominant en une phrase, et l'avertissement que beaucoup de carences visibles viennent en fait d'un problème racinaire.
+
+- [Plant problem diagnostic tool](https://ipm.ucanr.edu/home-and-landscape/plant-problem-diagnostic-tool/) — UC IPM, anglais, outil interactif
+  · Droits : **inspiration seule** (© 2015 Regents of UC ; lien direct autorisé pour usage non commercial uniquement, pas de réutilisation du contenu)
+  · Pages : « Lire les feuilles d'un piment »
+  · Ce qu'on y prend : l'architecture de l'outil (plante → partie affectée → symptôme → liste de diagnostics), à retranscrire sous forme de logique « plant doctor » pour Capi.
+
+- [Tropilég — Symptômes/Poivron-Piment](http://ephytia.inra.fr/fr/C/24053/Tropileg-Symptomes-Poivron-Piment) — Ephytia (INRAE), français, base diagnostique
+  · Droits : **inspiration seule** (© INRAE, logo Inra visible, pas de licence ouverte affichée)
+  · Pages : « Lire les feuilles d'un piment », « Taches sur les feuilles »
+  · Ce qu'on y prend : le vocabulaire français des symptômes et la classification par organe (feuille, tige, fruit), en recoupement avec les sources anglophones.
+
+- [Peppers](https://www.vegetables.cornell.edu/crops/peppers/) — Cornell Vegetables, anglais, portail
+  · Droits : **inspiration seule** (© Cornell University)
+  · Pages : « Lire les feuilles d'un piment », « Taches sur les feuilles », « Fruits déformés »
+  · Ce qu'on y prend : la liste de 12 maladies/désordres reconnus par Cornell (anthracnose, tache bactérienne, chimère, virus, pourritures, oïdium, coup de soleil) — sert à vérifier la complétude du plan.
+
+- [Physiological Disorders and Phytoplasmas](https://www.vegetables.cornell.edu/pest-management/keys-for-identifying-vegetable-diseases/tomato-diagnostic-key/symptoms-on-leaves/physiological-disorders-and-phytoplasmas/) — Cornell Vegetables, anglais, clé diagnostique (tomate, transposable au piment)
+  · Droits : **inspiration seule** (© Cornell University)
+  · Pages : « Œdème »
+  · Ce qu'on y prend : la description de l'œdème (excroissances liégeuses sur la face inférieure des feuilles) distincte des autres désordres physiologiques.
+
+- [Photo Gallery of Vegetable Problems — Pepper](https://mtvernon.wsu.edu/path_team/photo-gallery-of-vegetable-problems/pepper/) — WSU Pacific Northwest Vegetable Extension Group, anglais, galerie diagnostique
+  · Droits : **inspiration seule** (crédits photo individuels — WSU Puyallup Diagnostic Lab, OSU, Univ. of Idaho — pas de licence explicite)
+  · Pages : « Feuilles déformées ou tordues » (virus, tarsonèmes), « Pourriture apicale », « Trous dans les feuilles »
+  · Ce qu'on y prend : le rapprochement visuel symptôme/cause (mosaïque du concombre, botrytis, tarsonèmes, punaise marbrée, dodder) — utile pour caler les descriptions texte.
+
+- [SL 284/SS497 — Blossom-End Rot in Bell Pepper: Causes and Prevention](https://ask.ifas.ufl.edu/publication/SS497) — University of Florida IFAS, anglais, fiche technique
+  · Droits : **inspiration seule** (© 2024 University of Florida)
+  · Pages : « Pourriture apicale »
+  · Ce qu'on y prend : la chaîne causale complète (calcium indisponible dans le flux de transpiration, azote excessif, irrigation irrégulière, sol compacté) et la hiérarchie des corrections (irrigation avant tout, chaux avant pulvérisation foliaire).
+
+- [C1306 — What's Wrong with My Pepper? Common Defects of Bell Peppers Explained](https://fieldreport.caes.uga.edu/publications/C1306/common-defects-of-bell-peppers-explained/) — UGA Cooperative Extension (CAES), anglais, fiche technique très complète
+  · Droits : **inspiration seule** (© University of Georgia)
+  · Pages : « Fruits déformés », « Fruits fendus », « Coup de soleil sur les fruits », « Tiges violettes : normal ou pas ? »
+  · Ce qu'on y prend : 14 défauts de fruit nommés et distingués (pancaking, fruit pointu, BER, coup de soleil, « suntan », argenture épidermique, nez bleu/violet par anthocyanes, bicolore, craquelures de surface, stip) — la meilleure checklist trouvée pour les pages fruit.
+
+- [Sunscald of Vegetables](https://extension.umd.edu/resource/sunscald-vegetables) — University of Maryland Extension, anglais, fiche technique
+  · Droits : **inspiration seule** (© 2018–2026 College of Agriculture and Natural Resources)
+  · Pages : « Coup de soleil sur les fruits »
+  · Ce qu'on y prend : le lien direct entre défoliation (maladie, ravageurs) et exposition du fruit, et la consigne « ne pas retirer trop de feuillage en taillant ».
+
+- [Edema (Veg IPM note)](https://extension.usu.edu/pests/ipm/notes_ag/veg-edema) — Utah State University Extension, anglais, note IPM
+  · Droits : **inspiration seule** (mentions Terms of Use / Copyright USU en pied de page, pas de licence ouverte explicite)
+  · Pages : « Œdème »
+  · Ce qu'on y prend : le mécanisme (racines absorbent plus vite que les feuilles ne transpirent), le seuil pratique (humidité < 70 % en hiver), et les facteurs déclenchants (sol chaud et humide, air stagnant, ciel couvert).
+
+- [What's wrong with my plant? — Pepper, rotten fruit](https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/fruitrotten.html) — University of Minnesota Extension, anglais, outil diagnostique
+  · Droits : **inspiration seule** (© Regents of the University of Minnesota ; crédits photo individuels dont Bugwood.org)
+  · Pages : « Pourriture apicale », « Coup de soleil sur les fruits », « Fruits déformés »
+  · Ce qu'on y prend : la distinction en quatre causes de fruit abîmé (BER, anthracnose, coup de soleil, Phytophthora) avec un repère visuel par cause — recoupe UGA C1306.
+
+- [H-240 — Growing Chile Peppers in Gardens](https://pubs.nmsu.edu/_h/H240/index.html) — Chile Pepper Institute, New Mexico State University, anglais, guide de référence
+  · Droits : **réutilisable pour usage éducatif avec citation** (« Contents of publications may be freely reproduced, with an appropriate citation, for educational purposes. » — autres usages sur demande à pubs@nmsu.edu)
+  · Pages : « Carence ou manque d'eau ? », « Pourriture apicale » (mention rapide)
+  · Ce qu'on y prend : le lien sous-arrosage → chute des fleurs/petits fruits/BER, sur-arrosage → pourriture racinaire par Phytophthora — texte citable presque tel quel si on cite NMSU.
+
+## Documents (PDF)
+
+- [Nutrient Deficiency and Toxicity in Capsicums](https://www.growingcapsicums.com.au/pdf/1_plant_nutrition/nutrient_deficiency_and_tox_in_caps.pdf) — Horticulture Australia Ltd / Integrated Farming Services, anglais, guide illustré (14 pages, ~15 photos par carence)
+  · Droits : **inspiration seule** (page copyright du site : « All material on this website is copyright and may not be reproduced elsewhere in any way without written permission from HAL or Integrated Farming Services »)
+  · Fichier : `growingcapsicums-nutrient-deficiency-toxicity.pdf` (dans ce dossier, hors git)
+  · Pages : toutes les pages « Carence en… » (azote, phosphore, potassium, calcium, magnésium, soufre, fer, manganèse, zinc, bore, cuivre, molybdène)
+  · Ce qu'on y prend : la structure par élément (symptôme foliaire, où il apparaît d'abord — jeunes vs vieilles feuilles —, effet sur le fruit), à réécrire en microphrases françaises ; les photos ne sont pas réutilisables (copyright explicite) mais servent de référence visuelle pour Codex.
+
+## Images
+
+- [Category:Diseases and disorders of Capsicum annuum](https://commons.wikimedia.org/wiki/Category:Diseases_and_disorders_of_Capsicum_annuum) — Wikimedia Commons
+  · **Licence : variable par fichier** (structured data CC0, texte non structuré CC BY-SA 4.0 ; chaque fichier a sa propre licence à vérifier individuellement avant usage)
+  · Contenu : 15 fichiers — botrytis/moisissure grise sur poivron (« Botryotinia fuckeliana… », « Paprika Botrytisbefall »), pucerons sur poivron (« Paprika mit Blattlaus Befall »), coup de soleil (« Paprika Sonnenbrand », 4 photos), TSWV (« Pepper infected with tomato spotted wilt virus »)
+  · Pages : « Pourriture apicale » (non, botrytis→domaine 24), « Coup de soleil sur les fruits », « Taches sur les feuilles »
+  · Usage : illustration de symptômes réels une fois la licence de chaque fichier vérifiée.
+
+- [Category:Capsicum annuum](https://commons.wikimedia.org/wiki/Category:Capsicum_annuum) — Wikimedia Commons
+  · **Licence : variable par fichier** (photos de plants sains, gros plans fruits/fleurs/feuilles, illustrations botaniques anciennes du domaine public)
+  · Pages : illustrations générales de référence pour « Lire les feuilles d'un piment »
+  · Usage : repère visuel pour distinguer un plant sain d'un plant symptomatique ; vérifier la licence fichier par fichier avant tout usage dans l'app.

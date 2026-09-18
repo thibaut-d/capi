@@ -1,0 +1,87 @@
+# Sources — 26. Reproduction, bouturage, hybridation
+
+## Guides et articles
+
+- [Seed Savers Exchange — Isolation Methods](https://www.seedsavers.org/isolation-methods) — Seed Savers Exchange (association à but non lucratif, USA), anglais, fiche technique
+  · Droits : **inspiration seule** (© Seed Savers Exchange 2026, images protégées)
+  · Pages : « Isoler une fleur », « Préserver une variété »
+  · Ce qu'on y prend : la technique du sachet de voile respirant (« blossom bag ») posé avant l'ouverture de la fleur, pour les cultures autogames comme le piment.
+
+- [Southern Exposure Seed Exchange — Isolation Distance Requirements for Peppers](https://www.southernexposure.com/isolation-distance-requirements-for-peppers/) — grainetier américain, anglais, fiche technique
+  · Droits : **inspiration seule** (© site, page ouverte mais contenu détaillé non chargé au moment de la lecture)
+  · Pages : « Préserver une variété », « Isoler une fleur »
+  · Ce qu'on y prend : le principe d'une distance d'isolement en complément du sachet, à recouper.
+
+- [ChilliChump — How To Isolate Chili Pepper Seeds To Save Seeds](https://chillichump.com/isolating-peppers-for-seeds/) — ChilliChump (UK, praticien reconnu), anglais, article + vidéo
+  · Droits : **inspiration seule** (© ChilliChump / Stay Spicy Ltd)
+  · Pages : « Isoler une fleur »
+  · Ce qu'on y prend : sachet de voile posé avant ouverture de la fleur ; ordres de grandeur de distance d'isolement (30 m et plus selon variétés douces/fortes) à recouper avec les sources américaines.
+
+- [Association Kokopelli — sauvegarde de semences](https://blog.kokopelli-semences.fr/les-semences-de-kokopelli/) — Association Kokopelli (France), français, article de blog
+  · Droits : **inspiration seule** (© Kokopelli ; semences elles-mêmes décrites comme « libres de droits »)
+  · Pages : « Conserver ses graines », « Préserver une variété »
+  · Ce qu'on y prend : vocabulaire français (pureté variétale, distance d'isolement, techniques de production de semences), la logique du réseau de gardiens de graines.
+
+- [Ohio State University — Grafting Guide (Vegetable Production Systems Laboratory)](https://u.osu.edu/vegprolab/grafting-guide/) — Ohio State University Extension, anglais, page + guide PDF
+  · Droits : **inspiration seule** (page institutionnelle, pas de licence explicite)
+  · Pages : « Greffer un piment : pourquoi et quand », « Greffe par épissure »
+  · Ce qu'on y prend : structure du guide (préparation, greffe en fente/épissure, cicatrisation) ; référence à un outil de correspondance de diamètre de tige.
+
+- [Oklahoma State University Extension — Introduction to Vegetable Grafting](https://extension.okstate.edu/fact-sheets/introduction-to-vegetable-grafting) — Oklahoma State University, anglais, fiche technique
+  · Droits : **inspiration seule** (institution publique, pas de licence CC affichée)
+  · Pages : « Greffer un piment : pourquoi et quand », « Greffe par épissure : le protocole et la chambre de cicatrisation »
+  · Ce qu'on y prend : le protocole de greffe par épissure (coupe à 45°, clip de greffe) et la définition de la chambre de cicatrisation (humidité proche de 100 %, obscurité partielle).
+
+- [Chile Pepper Institute (NMSU)](https://cpi.nmsu.edu/) — New Mexico State University, anglais, site institutionnel
+  · Droits : **inspiration seule** (© NMSU Board of Regents)
+  · Pages : « Croiser deux variétés », « Créer sa propre variété »
+  · Ce qu'on y prend : autorité de référence pour l'hybridation du piment ; renvoie vers le programme de sélection.
+
+- [NMSU Chile Pepper Breeding Program](https://chilebreeding.nmsu.edu/) — New Mexico State University, anglais, site institutionnel
+  · Droits : **inspiration seule** (© NMSU Board of Regents)
+  · Pages : « Créer sa propre variété », « Stabiliser une variété »
+  · Ce qu'on y prend : plus de 50 variétés obtenues depuis 1913 ; confirme qu'un programme de sélection professionnel se compte en années.
+
+- [NMSU Innovative Media — « Chile Hybridization Video is a Hit! »](https://www.innovativemediablog.nmsu.edu/post/chile-hybridization-video-is-a-hit) — New Mexico State University, anglais, article de blog + vidéo
+  · Droits : **inspiration seule** (contenu de vulgarisation NMSU/USDA)
+  · Pages : « Croiser deux variétés »
+  · Ce qu'on y prend : démonstration filmée du croisement manuel par Danise Coon (Chile Pepper Institute), utile comme référence de style pour une fiche en étapes ; vidéo publique sur YouTube Shorts.
+
+- [Fatalii's Empire — Breeding](https://www.fatalii.net/Growing_chile_peppers/Breeding) — Fatalii (Finlande, praticien reconnu), anglais, guide
+  · Droits : **inspiration seule** (© Fatalii.net, tous droits réservés)
+  · Pages : « Croiser deux variétés », « Génération F1 », « Génération F2 », « Hybridation accidentelle »
+  · Ce qu'on y prend : protocole de croisement en 9 étapes (émasculation, transfert de pollen, étiquetage) ; matrice de compatibilité entre espèces de Capsicum (codes HF/PF/IV/NG/EC utiles pour comprendre la fertilité des hybrides).
+
+- [Pepper Geek — How To Crossbreed Peppers Properly](https://peppergeek.com/how-to-crossbreed-peppers/) — Pepper Geek (USA, praticien reconnu), anglais, guide
+  · Droits : **inspiration seule** (site à liens affiliés, pas de licence ouverte)
+  · Pages : « Croiser deux variétés », « Isoler une fleur », « Étiqueter ses croisements »
+  · Ce qu'on y prend : étapes illustrées (émasculation à la pince, prélèvement du pollen au pinceau, isolement au sachet de thé vide, étiquetage « Parent [P] x Parent [M] »).
+
+- [Pepper Geek — How To Propagate Peppers From Cuttings](https://peppergeek.com/propagating-pepper-plant-cuttings/) — Pepper Geek, anglais, guide
+  · Droits : **inspiration seule** (site à liens affiliés)
+  · Pages : « Bouturer un piment », « Faire raciner une bouture »
+  · Ce qu'on y prend : choix de la tige, taille des feuilles, hormone de bouturage, enracinement à l'eau en 1 à 2 mois avant rempotage.
+
+- [Gardening Know How — Pepper Plant Cutting Propagation](https://www.gardeningknowhow.com/edible/vegetables/pepper/growing-peppers-from-cuttings.htm) — Gardening Know How (Future PLC), anglais, article
+  · Droits : **inspiration seule** (© Future PLC)
+  · Pages : « Bouturer un piment », « Faire raciner une bouture »
+  · Ce qu'on y prend : variante du protocole en terreau plutôt qu'à l'eau (bouture de 7,5–12,5 cm, coupe à 45°, hormone, sous plastique, 65–70 °F, racines visibles en ~2 semaines) — bon repère de temps alternatif à recouper.
+
+- [Wikipedia — Mendelian inheritance](https://en.wikipedia.org/wiki/Mendelian_inheritance) — Wikipédia (anglais), encyclopédie
+  · Droits : **réutilisable** (CC BY-SA 4.0, attribution « Wikipedia contributors »)
+  · Pages : « Ségrégation génétique », « Génération F1 », « Génération F2 »
+  · Ce qu'on y prend : la ségrégation des allèles à la méiose, le ratio 3:1 en F2, le principe du carré de Punnett.
+
+- [Wikipedia — Heterosis](https://en.wikipedia.org/wiki/Heterosis) — Wikipédia (anglais), encyclopédie
+  · Droits : **réutilisable** (CC BY-SA 4.0, attribution « Wikipedia contributors »)
+  · Pages : « Génération F1 »
+  · Ce qu'on y prend : la vigueur hybride en F1 (hypothèse de dominance) — explique pourquoi les F1 sont souvent plus vigoureuses et uniformes que leurs parents.
+
+## Documents (PDF)
+
+- [A Pictorial Guide to the Cleft and Splice Graft Methods for Tomato and Pepper](https://horticulture.oregonstate.edu/sites/agscid7/files/horticulture/oregon-vegetables/pictorial-guide-tomato-grafting.pdf) — Oregon State University, anglais · Droits : **inspiration seule** (université publique, pas de licence CC affichée) · Fichier : `greffe-par-epissure-le-protocole-et-la-chambre-de-cicatrisation/guide-greffe-tomate-piment-osu.pdf` (dans le dossier de la page, hors git) · Pages : « Greffe par épissure : le protocole et la chambre de cicatrisation », « Greffer un piment : pourquoi et quand »
+- [Saving Pepper Seeds](https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf) — UC Davis Asian Seed Institute, anglais · Droits : **inspiration seule** (université publique, pas de licence CC affichée) · Fichier : `choisir-les-fruits-porte-graines/save-pepper-seeds-ucdavis.pdf` (dans le dossier de la page, hors git) · Pages : « Choisir les fruits porte-graines », « Extraire les graines », « Conserver ses graines »
+
+## Notes
+
+- Pas d'image réutilisable identifiée pour ce domaine (les protocoles de greffe et de croisement s'illustrent mieux avec des schémas originaux que des photos ; Wikimedia Commons n'a pas été exploré spécifiquement pour ce domaine faute de résultat pertinent en amont).
