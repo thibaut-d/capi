@@ -607,3 +607,53 @@ Production » (404) ; Penn State « Peppers in the garden » (404) ; Cornell « 
 Odhiambo et al. 2018 *Russian Agricultural Sciences* (température racinaire sous stress froid, Springer
 bloqué) ; Journal of Plant Nutrition 2023 (racines à 15 °C vs 25 °C, Taylor & Francis 403) ;
 jardinonssolvivant.fr « Buttes » (503). Ne pas citer avant relecture réussie.
+
+
+### Compléments du soir (2026-09-19) : les trous rebouchés
+
+Après la première passe, le propriétaire a demandé de compléter. Cinq références non lues ont été
+récupérées via leur résumé OpenAlex (API ouverte, résumés complets) et deux pages inaccessibles via
+la Wayback Machine (`curl` sur `web.archive.org`, lecture du texte extrait).
+
+- [Gosselin & Trudel 1986 — Root-zone Temperature Effects on Pepper](https://doi.org/10.21273/jashs.111.2.220) — *J. Amer. Soc. Hort. Sci.* 111(2):220-224, Université Laval, anglais, étude ★★★ · Niveau A
+  · Droits : © ASHS — **inspiration seule** (résumé lu via OpenAlex ; PDF « open access » annoncé par ASHS mais renvoyé en HTML, texte intégral non lu)
+  · Pages : « Température du sol », « Le pot qui chauffe au soleil »
+  · Ce qu'on y prend : 'Bell Boy' de dix semaines, racines à **12, 18, 24, 30 ou 36 °C** pendant 8 semaines — masse sèche et surface foliaire maximales à **24-30 °C**, poids de fruits maximal à 30 °C mais **précocité retardée aux températures racinaires élevées**, photosynthèse maximale à 36 °C ; « augmenter la température racinaire améliore la production en serre comme en plein air ». La référence historique confirme l'optimum 24-30 °C, bien au-dessus de tout sol tempéré de printemps — et met en garde : un sol très chaud (pot noir au soleil) retarde la première récolte.
+
+- [Odhiambo, Wang, de Antonio, Shi & Zhao 2018 — Effects of Root-Zone Temperature on Growth, Chlorophyll Fluorescence Characteristics and Chlorophyll Content of Greenhouse Pepper Plants Grown under Cold Stress in Southern China](https://doi.org/10.3103/S1068367418050130) — *Russian Agricultural Sciences* 44(5), Chine, anglais, étude ★★ · Niveau A
+  · Droits : © Allerton Press / Springer — **inspiration seule** (résumé lu via OpenAlex)
+  · Pages : « Température du sol », « Serre non chauffée »
+  · Ce qu'on y prend : *C. frutescens* sous stress froid aérien en serre non chauffée du delta du Yangzi — chauffer **seulement la zone racinaire à 20-25 °C** rétablit croissance, chlorophylle et Fv/Fm (0,80-0,83 contre < 0,79 chez le témoin froid) ; 45 °C nuit. Une racine chaude compense en partie un air froid : c'est le principe du câble chauffant, du tapis sous les pots et du paillis plastique.
+
+- [Pessarakli et al. 2023 — The effect of root zone temperature at low nitrogen level of nutrient solution on sweet pepper](https://doi.org/10.1080/01904167.2023.2220725) — *Journal of Plant Nutrition* 46(16), Iran / University of Arizona, anglais, étude ★★ · Niveau A
+  · Droits : © Taylor & Francis — **inspiration seule** (résumé lu via OpenAlex ; manuscrit d'auteur déposé sur repository.arizona.edu)
+  · Pages : « Température du sol », « Azote »
+  · Ce qu'on y prend : plantules de poivron en hors-sol, racines à **15, 25 (optimum) ou 35 °C** — à 15 °C, masse racinaire, masse sèche aérienne et volume racinaire chutent, surtout si l'azote est réduit ; mais les plantules souffrent **plus à 35 °C qu'à 15 °C** (photosynthèse, nitrate réductase). Deux bornes pour la page : 15 °C freine, 35 °C blesse.
+
+- [Growing Peppers — Soil & Cool Temperatures](https://ucanr.edu/sites/default/files/2020-03/321486.pdf) — UC Master Gardener Program (UC ANR), 2020, anglais, fiche pratique 2 p. ★★
+  · Droits : **inspiration seule** (© Regents of the University of California) — lue via la copie Wayback Machine de 2023, l'original renvoyant 403
+  · Fichier : `temperature-du-sol/ucanr-growing-peppers-soil-cool-temperatures-2020.pdf` (hors git)
+  · Pages : « Température du sol », « Quand planter », « Préparer le sol », « Tunnel bas et voile »
+  · Ce qu'on y prend : la seule fiche qui donne **deux seuils** — température de sol **minimale 55 °F (13 °C) la nuit, à condition de mettre des cloches et de chauffer le sol sous plastique**, et **optimale 65 °F (18 °C)** ; 5 cm de compost sur 20-25 cm, pH 6-6,5, pincer les premières fleurs, « les piments détestent les cycles mouillé-sec ». Réconcilie le readme (12-13 °C) et les fiches d'extension (15-18 °C) : 13 °C est un plancher *avec protection*, 18 °C le confort.
+
+- [Growing peppers](https://extension.umn.edu/vegetables/growing-peppers) — Marissa Schuh & Cindy Tong, University of Minnesota Extension, 2022, anglais, guide ★★★
+  · Droits : **inspiration seule** (© Regents of the University of Minnesota) — lue via la copie Wayback Machine de 2024, le site refusant les robots
+  · Pages : « Quand planter », « Température du sol », « Espacement des plants », « Fertilité du sol »
+  · Ce qu'on y prend : sortir les plants quand les **minimales nocturnes dépassent 50 °F (10 °C)** ; nuits < 60 °F (15,5 °C) ou > 70 °F affaiblissent ; planter en fin d'après-midi ou par temps couvert et calme ; **planter plus serré si les températures restent sous 60 °F** ; « un fruit mûri sous ciel frais et couvert est moins savoureux » ; sols du Minnesota souvent déjà riches en phosphore — engrais sans P sauf analyse contraire ; semis 8 semaines avant ; pH 6,5-7.
+
+- [What happens to your crops in flooded fields?](https://cropsandsoils.extension.wisc.edu/articles/what-happens-to-your-crops-in-flooded-fields/) — Christine Anne Clark, University of Wisconsin–Madison Extension, 2024, anglais, article ★★
+  · Droits : **inspiration seule** (© University of Wisconsin)
+  · Pages : « Protéger de la pluie », « Sol argileux », « Racines asphyxiées »
+  · Ce qu'on y prend : le seul texte trouvé qui relie durée d'engorgement et température — plantules **2-4 jours, « plus d'une semaine si les températures sont fraîches »**, tuées « en un jour » par 30-35 °C ; tout est « pire par temps chaud et en sol argileux lourd ». Grandes cultures, pas piment, mais le mécanisme (respiration racinaire et consommation d'oxygène proportionnelles à la température) est général : l'échelle 1/3/10 jours mesurée en été est *pessimiste* pour un printemps tempéré, et *optimiste* pour un orage de juillet.
+
+- [Visser, Voesenek, Vartapetian & Jackson 2003 — Flooding and Plant Growth](https://pmc.ncbi.nlm.nih.gov/articles/PMC4244999/) — *Annals of Botany* 91(2):107-109, anglais, éditorial de numéro spécial ★★ · Niveau A (revue)
+  · Droits : © OUP — **inspiration seule** (texte lu sur PMC)
+  · Pages : « Les racines ont besoin d'oxygène », « Racines asphyxiées »
+  · Ce qu'on y prend : un sol inondé est privé d'oxygène « au-delà de quelques millimètres » de profondeur, par déséquilibre entre la diffusion lente des gaz dans l'eau et la respiration ; la carence peut s'installer « en quelques heures » autour d'une racine, avec effondrement de l'énergie cellulaire et de l'absorption des ions — le mécanisme derrière « 5-6 h de saturation suffisent à Pythium ».
+
+- [Abdulrasaq & Arslan 2026](https://link.springer.com/article/10.1134/S1021443725606317) — *Russian J. Plant Physiol.* 73(2) — **résumé complet lu via OpenAlex**, ce qui précise l'entrée ci-dessus : engorgements de **2, 4, 6, 8 ou 10 jours** appliqués au stade végétatif, floraison ou fructification — **en floraison, plus de 2 jours d'engorgement = perte totale de rendement** ; en fructification, effet faible ; SPAD −69 %, conductance stomatique −88 %, K et Ca foliaires en baisse. Pour nos pages : le moment compte autant que la durée — l'orage qui noie une planche en pleine floraison est le pire cas, un sol saturé en septembre coûte peu.
+
+- [Wehrbein & Wortman 2025 — Cover Crop Windbreaks Can Slow Deterioration of Biodegradable Mulch Film and Increase Bell Pepper Yield](https://doi.org/10.21273/hortsci18857-25) — *HortScience* 60(11), University of Nebraska–Lincoln, anglais, étude ★★★ · Niveau A
+  · Droits : **réutilisable avec attribution, non commercial** (CC BY-NC 4.0 → inspiration seule pour l'app ; résumé lu via OpenAlex, page ASHS 403)
+  · Pages : « Protéger du vent », « Vent », « Contraintes du climat tempéré »
+  · Ce qu'on y prend : brise-vent annuel de seigle perpendiculaire au vent dominant, deux ans à Lincoln (Nebraska) — sol **+0,9 °C** derrière le brise-vent l'année ventée, conductance stomatique **+27-29 %** les deux ans, **rendement par plant +24 %** l'année ventée (aucune différence l'année calme) ; les plastiques (bioplastique, polyéthylène) réchauffent le sol de +1,9 °C par rapport au paillis papier. Première mesure chiffrée du vent sur le piment trouvée : le vent coûte de la chaleur de sol et ferme les stomates ; un simple rang de céréale suffit.

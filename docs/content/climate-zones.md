@@ -38,8 +38,9 @@ Sur 50 villes de Palerme à Fairbanks (normales 1991-2020, Wikipédia citant les
   Aucun système de zonage ne gère l'altitude nativement ; l'app la prend en entrée.
 - **Deux modificateurs** ne changent pas la case mais changent les conseils : l'humidité et le
   manque de lumière (ensoleillement < 1 800 h, pluie d'été > 200 mm : maladies, faible DLI) ; les
-  jours longs (latitude > 55° : croissance estivale rapide, floraison parfois perturbée par la
-  lumière continue).
+  jours longs (latitude > 55° : croissance estivale rapide — un atout, la photopériode optimale du
+  poivron étant de 20 h, Demers & Gosselin 2002 ; seule la lumière continue au nord du cercle
+  polaire perturbe la nouaison).
 
 ## 2. La grille
 

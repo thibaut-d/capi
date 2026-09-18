@@ -2,12 +2,12 @@
 
 Note de synthèse du 2026-09-19. Approfondissement demandé par le propriétaire : « les contraintes
 de culture en saison courte en climat tempéré — l'air, mais aussi le sol, qui n'est pas toujours
-idéal (forte rétention d'eau dans certains sols par exemple) ». 38 URL citées dont 35 nouvelles, toutes
-ouvertes et lues (six PDF hors git), détaillées dans
+idéal (forte rétention d'eau dans certains sols par exemple) ». 48 URL citées dont 44 nouvelles, toutes
+ouvertes et lues — cinq résumés via l'API OpenAlex, deux pages via la Wayback Machine — (sept PDF hors git), détaillées dans
 `sources/guide/15-pleine-terre-et-sol/sources.md` et
 `sources/guide/07-temperature-humidite-et-climat/sources.md` (sections « Recherche ciblée saison
-courte — angle 5 ») et reportées dans 24 `sources.md` de pages (quatre créés : moyenne montagne,
-rocotos d'automne, feuilles violettes, pourriture racinaire). Elle complète les quatre angles du
+courte — angle 5 ») et reportées dans 27 `sources.md` de pages (cinq créés : moyenne montagne,
+rocotos d'automne, feuilles violettes, pourriture racinaire, vent). Elle complète les quatre angles du
 2026-09-18 (agronomie, allonger la saison, sol-eau-ennemis, climat local et variétés) et la
 typologie de [climate-zones.md](climate-zones.md).
 
@@ -34,12 +34,15 @@ citaient de seconde main.
 | Chaleur | avortement de 'Delphin' **59 → 83 %** quand la moyenne 24 h monte de 16 à 24 °C ; 33 °C 4 jours = 100 % | Bakker 1989, Aloni | le frais n'est pas l'ennemi de la nouaison ; le froid (≤ 10) et le chaud (≥ 30) le sont |
 | Charge en fruits | 4 fruits précoces gardés : **100 %** d'avortement des fleurs suivantes (8 % sans) ; −80 % de feuilles : 8 → 29 % ; densité ×3 : 69 → 86 % | Marcelis 2004 | en faible lumière, retirer les deux premiers fruits libère la suite ; ne pas effeuiller, ne pas serrer |
 | Temps de grossissement | de la nouaison au fruit mûr : **88 j à 18 °C, 76 j à 21 °C, 64 j à 24 °C** de moyenne | Wubs 2010, ch. 3 | un été océanique ajoute presque un mois par fruit ; « vert en septembre » s'explique par là, pas par une variété tardive |
+| Jours longs | photopériode optimale du poivron **20 h** ; 16-24 h au Québec : 78-97 fruits/m² contre 69 en jour naturel ; seule la lumière continue (24 h) fait avorter plus et accumuler l'amidon | Demers 1998, Demers & Gosselin 2002 | les 17-19 h de Scandinavie sont un **atout** ; « lumière continue » ne perturbe qu'au nord du cercle polaire — modificateur de climate-zones corrigé |
+| Vent | derrière un rang de seigle : sol **+0,9 °C**, stomates ouverts **+27-29 %**, rendement **+24 %** l'année ventée (rien l'année calme) | Wehrbein & Wortman 2025 | le vent coûte de la chaleur de sol et ferme les stomates ; un brise-vent annuel suffit |
+| Été frais le jour | régime 17,3/14,7 °C contre 21,1/18,7 : taux de croissance relatif **−41 %** (−20 % *C. pubescens*, −46 % poivrons commerciaux) | de Swart 2007 (déjà cité, océanique frais) | l'été breton coûte de la croissance, pas seulement de la nouaison |
 | Somme de chaleur | OSU EM 9305 est **en °F-jours** (base 52 °F) ; converti : nouaison 320-410, vert 670-800, **mûr 930-1 110 °C·jour** après plantation (base 11 °C) | OSU 2021, relu | tranche l'incertitude § 7 de climate-zones.md ; la case E2 (1 250-2 000 GDD10) mûrit, E3 donne du vert |
 
-Ce qui manque encore : l'effet d'un été frais **le jour** (maximales 18-22 °C, Brest, Dublin) mesuré
-séparément des nuits — le chiffre le plus proche est la durée de grossissement à 18 °C ; les jours
-longs (> 55° N) en extérieur ; le vent. La revue *Agricultural Water Management* 2025 (T base 10 °C,
-T haute 28-35 °C pour le piment, CC BY) n'a été lue que par son résumé indexé (ScienceDirect 403).
+Ce qui manque encore : une mesure du jour frais **en plein champ** (de Swart est en chambre de
+culture) ; les jours longs ne sont documentés qu'en serre (Demers). La revue *Agricultural Water
+Management* 2025 (T base 10 °C, T haute 28-35 °C pour le piment, CC BY) n'a été lue que par son
+résumé (OpenAlex : 117 cultures tabulées, valeurs par culture non accessibles, ScienceDirect 403).
 
 ## 2. Le sol : pourquoi il est froid, et ce que le piment supporte
 
@@ -53,8 +56,12 @@ d'eau.
 **Seuils de plantation** — toutes les fiches relues convergent au-dessus de ce que disait le plan :
 sol **15-18 °C à 10 cm** (Tourne-Sol 15/18, UMass 15,5, OMAFRA 16, UMD et UConn 18 °C — « en dessous,
 le plant reste planté là sans bouger »), nuits > 10-15 °C durablement. Le readme de « Température
-du sol » annonce encore un seuil de blocage à 12-13 °C : à corriger vers 15-16 °C pratique, 18 °C
-confort. Et une règle absente de nos pages : **pas de paillis organique avant que le sol soit chaud**
+du sol » annonce encore un seuil de blocage à 12-13 °C : la fiche UC ANR (lue via la Wayback
+Machine) réconcilie les deux — **13 °C de nuit est un plancher *avec* cloche et plastique au sol,
+18 °C l'optimum** ; la page doit afficher les deux seuils. Optimum racinaire mesuré : **24-30 °C**
+(Gosselin & Trudel 1986, résumé OpenAlex), avec précocité retardée au-delà ; chauffer la seule zone
+racinaire à 20-25 °C compense un air froid (Odhiambo 2018) ; 15 °C freine, 35 °C blesse
+(Pessarakli 2023). Et une règle absente de nos pages : **pas de paillis organique avant que le sol soit chaud**
 (UConn : à 21 °C ; eOrganic : la paille claire posée tôt « retarde sérieusement » le réchauffement).
 
 **Engorgement : l'échelle des durées** (quatre études, aucune en climat frais — toutes en été ou en
@@ -66,10 +73,13 @@ serre chaude, donc plutôt optimistes pour nous) :
 | 3 jours | tolérable : racines adventives, lenticelles, stomates fermés ; mais photosynthèse de *C. chinense* proche de zéro au 3ᵉ jour, reprise lente après drainage | Saptiningsih 2023, Ou 2011 |
 | 5 jours | chute nette de photosynthèse chez sensible comme tolérant | Gong 2022 |
 | 10 jours | irréversible : 50 % de feuilles flétries (cultivar sensible) contre 10 % (tolérant) ; jusqu'à −74 % de rendement | Gong 2022, Saptiningsih 2023, Abdulrasaq & Arslan 2026 (résumé) |
+| **> 2 jours en floraison** | **récolte nulle** (capia, 2-10 jours testés à trois stades) ; en fructification, effet faible | Abdulrasaq & Arslan 2026 (résumé OpenAlex) |
+| Température | survie « plus d'une semaine si les températures sont fraîches », « un jour » par 30-35 °C ; pire en argile lourde | UW–Madison 2024 (grandes cultures) ; Visser 2003 : oxygène épuisé « en quelques heures » autour d'une racine |
 
 Règle pour la page « Protéger de la pluie » et pour le moteur : **une flaque d'une nuit passe ;
-un sol qui reste saturé plus de deux ou trois jours après une pluie est un vrai problème** — et le
-test du trou d'eau (< 2,5 cm/h) le prédit.
+un sol qui reste saturé plus de deux jours est un vrai problème, et c'est en floraison que ça
+coûte la récolte** — le test du trou d'eau (< 2,5 cm/h) le prédit. La température module : l'échelle
+mesurée en été est pessimiste pour une pluie d'avril, réaliste pour un orage de juillet.
 
 **Les espèces ne sont pas égales** — Ou 2011, cinq espèces submergées 1-3 jours en pleine
 floraison : ***C. pubescens* (rocoto) la plus tolérante, *C. chinense* la moins**, le sauvage
@@ -141,10 +151,14 @@ sol chaud, lésion brune au collet qui monte.
 
 ## 5. Trous assumés
 
-- Aucune étude d'engorgement **en sol froid** (15 °C) : les quatre sont en été ou en serre chaude.
-- Gosselin & Trudel 1986 (optimum de température racinaire, JASHS) et Odhiambo 2018 (Russian
-  Agric. Sci.) : références confirmées, textes non lus (403).
-- UC ANR « Soil & Cool Temperatures » et University of Minnesota : toujours inaccessibles.
-- Pas de source sur les jours longs en extérieur, ni sur le vent comme facteur de nouaison.
+- Aucune étude d'engorgement du piment **en sol froid** (15 °C) : les quatre sont en été ou en serre
+  chaude ; le lien durée-température vient d'un article d'extension sur les grandes cultures
+  (UW–Madison 2024) et d'un éditorial de physiologie (Visser 2003), pas d'un essai sur *Capsicum*.
+- ~~Gosselin & Trudel 1986, Odhiambo 2018, UC ANR, UMN : non lus.~~ Rebouchés le soir même : résumés
+  complets via l'API OpenAlex, pages via la Wayback Machine. Reste non lu en texte intégral :
+  Gosselin & Trudel (PDF ASHS renvoyé en HTML), la revue *Agric. Water Manag.* 2025 (valeurs par
+  culture dans le corps de l'article, bloqué).
+- Jours longs : documentés en serre seulement (Demers 1998, 2002) ; vent : un essai, deux ans, une
+  région (Nebraska) — solide sur le mécanisme, mince sur la généralisation.
 - Les chiffres de lumière et de nuit viennent de poivrons de serre (Pays-Bas, Israël, État de New
   York) : à lire comme des mécanismes, pas comme des seuils de plein champ auvergnat.

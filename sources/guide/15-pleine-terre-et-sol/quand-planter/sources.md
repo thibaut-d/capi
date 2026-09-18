@@ -63,3 +63,9 @@ ce qui est plus élevé que les 10-12 °C parfois indiqués comme seuil du sol d
   · Ce qu'on y prend : nuits > 12-15 °C pendant plus d'une semaine avant de sortir les frileux ; thermomètre à 10 cm plutôt que le calendrier.
 - [Growing Peppers in a Home Garden](https://extension.umd.edu/resource/growing-peppers-home-garden) — UMD, 2024 ; [Peppers](https://homegarden.cahnr.uconn.edu/factsheets/peppers/) — UConn, 2017 ; inspiration seule
   · Ce qu'on y prend : 65 °F (18 °C) de sol, le chiffre le plus haut des fiches d'extension relues (OMAFRA 16 °C, UMass 15,5 °C) — la fourchette « 15-16 °C » du plan est le bas de la plage, pas le confort.
+
+
+### Compléments du soir (2026-09-19)
+
+- [Growing Peppers — Soil & Cool Temperatures](https://ucanr.edu/sites/default/files/2020-03/321486.pdf) — UC ANR Master Gardener 2020 (via Wayback) ; [Growing peppers](https://extension.umn.edu/vegetables/growing-peppers) — UMN Extension 2022 (via Wayback) ; inspiration seule
+  · Ce qu'on y prend : la version à deux seuils — **13 °C de sol la nuit si on protège (cloche + plastique), 18 °C sinon** ; nuits > 10 °C (UMN) ; planter par temps couvert et calme, en fin de journée ; pincer les premières fleurs après une plantation tardive (UC ANR).

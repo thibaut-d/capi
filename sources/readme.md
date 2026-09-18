@@ -33,13 +33,13 @@ final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `d
   des records, niveau de preuve des chiffres SHU, défis des réseaux et cas médicaux, graine qui pique
   déjà : `guide/33-superhots/sources.md` ; superhots majeurs ajoutés au backlog des variétés
   (`guide/varietes/sources.md` § Superhots). Inaccessibles : pages de record Guinness, Medscape, Springer.
-  Approfondissement **saison courte tempérée, l'air et le sol** (2026-09-19, 38 URL dont 35 nouvelles,
-  6 PDF) : lumière, nuits et durée de grossissement chiffrées (thèse Wubs 2010, Wageningen), unités
+  Approfondissement **saison courte tempérée, l'air et le sol** (2026-09-19, 48 URL dont 44 nouvelles,
+  7 PDF ; cinq résumés récupérés via l'API OpenAlex, deux pages via la Wayback Machine) : lumière, nuits et durée de grossissement chiffrées (thèse Wubs 2010, Wageningen), unités
   OSU vérifiées, engorgement du piment (quatre études : 1 jour / 3 jours / 10 jours, *C. pubescens*
   tolérant, *C. chinense* sensible), sol froid (INRAE, 4 200 J/kg/K), andosols d'Auvergne (fixation du
   phosphore > 85 %), limons battants, mythes du sable et du gypse (Chalker-Scott) — synthèse dans
   [docs/content/short-season-notes.md](../docs/content/short-season-notes.md). Au 2026-09-19 soir :
-  **617 fichiers, ≈ 1 750 URL distinctes, 98 PDF** hors git.
+  **620 fichiers, ≈ 1 820 URL distinctes, 103 PDF** hors git (toutes campagnes du jour confondues).
   Revue des **créateurs et passionnés** (2026-09-19) : ≈ 45 chaînes YouTube, blogs et forums ouverts
   et mesurés (abonnés, vidéos, ancienneté, climat ; chaînes lues par `scripts/yt-channel.sh`),
   catalogue dans [docs/content/creators-catalogue.md](../docs/content/creators-catalogue.md) ; entrées

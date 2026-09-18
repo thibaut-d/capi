@@ -36,3 +36,9 @@ Détail, droits et chiffres dans `sources/guide/15-pleine-terre-et-sol/sources.m
   · Ce qu'on y prend : la colonne « à éviter » — le sable en dessous de 50 % du volume fait un béton, le gypse ne sert qu'aux sols sodiques ; la colonne « à faire » — 25 % de matière organique en volume dans les 15 cm de surface, paillis, ne pas piétiner ni travailler mouillé.
 - [Votre terre devient-elle trop lourde et collante au printemps ?](https://potagerdurable.com/ta/methode-terre-argileuse/) — PotagerDurable.com, inspiration seule
   · Ce qu'on y prend : la version jardinier français des mêmes règles (engrais verts, compost, paillis, jamais de sable).
+
+
+### Compléments du soir (2026-09-19)
+
+- [Abdulrasaq & Arslan 2026](https://link.springer.com/article/10.1134/S1021443725606317) (résumé OpenAlex) ; [What happens to your crops in flooded fields?](https://cropsandsoils.extension.wisc.edu/articles/what-happens-to-your-crops-in-flooded-fields/) — UW–Madison 2024 ; [Visser et al. 2003](https://pmc.ncbi.nlm.nih.gov/articles/PMC4244999/) — *Annals of Botany* ; inspiration seule
+  · Ce qu'on y prend : en argile lourde, l'engorgement dure plus longtemps et frappe plus fort par temps chaud ; en floraison, deux jours suffisent à perdre la récolte ; l'oxygène disparaît en quelques heures autour des racines. La butte de 15-20 cm n'est donc pas un luxe sur argile : c'est la marge entre « un jour » et « trois jours ».

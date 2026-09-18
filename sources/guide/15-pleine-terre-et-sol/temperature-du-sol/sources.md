@@ -78,3 +78,15 @@ encore : pourquoi un sol humide est froid, le paillis organique posé trop tôt,
 - [Tomato — Phosphorous Deficiency](https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/) — UConn IPM, inspiration seule
   · Ce qu'on y prend : le sol froid est le premier sosie de la carence en phosphore ; on attend que le sol chauffe avant de fertiliser.
 - [Gosselin & Trudel 1986 — Root-zone Temperature Effects on Pepper](https://doi.org/10.21273/jashs.111.2.220) — *J. Amer. Soc. Hort. Sci.* 111(2):220-224 · référence confirmée via CrossRef, **non lue** (403) — à recouper avant tout chiffre.
+
+
+### Compléments du soir (2026-09-19)
+
+- [Growing Peppers — Soil & Cool Temperatures](https://ucanr.edu/sites/default/files/2020-03/321486.pdf) — UC Master Gardener (UC ANR), 2020, lue via Wayback Machine ; fichier `ucanr-growing-peppers-soil-cool-temperatures-2020.pdf` (ici, hors git) ; inspiration seule
+  · Ce qu'on y prend : **minimum 55 °F (13 °C) de nuit avec cloches et plastique au sol, optimum 65 °F (18 °C)** — les deux seuils que la page doit afficher : plancher avec protection, confort sans.
+- [Gosselin & Trudel 1986](https://doi.org/10.21273/jashs.111.2.220) — *JASHS* 111:220, résumé lu via OpenAlex, inspiration seule
+  · Ce qu'on y prend : racines à 12/18/24/30/36 °C — croissance maximale à **24-30 °C**, précocité retardée aux températures racinaires élevées ; l'optimum est loin au-dessus d'un sol tempéré de mai, et un pot noir en plein soleil peut dépasser l'optimum.
+- [Odhiambo et al. 2018](https://doi.org/10.3103/S1068367418050130) — *Russian Agric. Sci.*, résumé lu via OpenAlex ; [Pessarakli et al. 2023](https://doi.org/10.1080/01904167.2023.2220725) — *J. Plant Nutrition*, résumé lu via OpenAlex ; inspiration seule
+  · Ce qu'on y prend : chauffer la seule zone racinaire à **20-25 °C** rétablit un piment sous air froid (serre non chauffée) ; racines à 15 °C = moins de racines et de masse sèche, à 35 °C = dégâts — les bornes 15 / 20-25 / 35 °C pour le schéma de la page.
+- [Growing peppers](https://extension.umn.edu/vegetables/growing-peppers) — UMN Extension (Schuh & Tong 2022), lue via Wayback Machine, inspiration seule
+  · Ce qu'on y prend : nuits > 10 °C pour sortir, < 15,5 °C pour affaiblir ; planter plus serré quand il fait < 15,5 °C ; fruit mûri sous ciel frais et couvert moins savoureux.

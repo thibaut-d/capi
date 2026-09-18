@@ -1161,3 +1161,23 @@ PJTAU.
   · Droits : **réutilisable** (CC BY-SA 4.0 ; les normales elles-mêmes viennent des services nationaux cités par chaque page — CMA, IMD, PMD, TSMS, AEMET, NOAA, BoM, SMN…)
   · Ce qu'on y prend : douze moyennes mensuelles de Tn, Tx, Tm et précipitations (normales 1991-2020 quand la page les a), lues par l'API `action=parse` et classées dans `climate-reference-cities.csv`.
   · Pages : toutes les pages de zone.
+
+
+### Compléments du soir (2026-09-19) : jours longs et vent
+
+- [Demers, Dorais, Wien & Gosselin 1998 — Effects of Supplemental Light Duration on Greenhouse Sweet Pepper Plants and Fruit Yields](https://doi.org/10.21273/jashs.123.2.202) — *J. Amer. Soc. Hort. Sci.* 123(2):202-207, Université Laval (Québec), anglais, étude ★★★ · Niveau A
+  · Droits : © ASHS — **inspiration seule** (contenu lu via la revue Wubs 2009, référence confirmée via CrossRef)
+  · Pages : « Les zones de culture du piment dans le monde », « Cultiver en climat nordique et continental frais », « Cultiver sous LED »
+  · Ce qu'on y prend : photopériode prolongée à **16, 20 ou 24 h** au Québec (HPS 110 µmol) — 78, 97 et 83 fruits/m² contre 69 en jour naturel ; en lumière continue, 10 % de nœuds en plus mais pas plus de kilos, donc plus d'avortement ; effet confondu avec la quantité de lumière.
+
+- [Demers & Gosselin 2002 — Growing greenhouse tomato and sweet pepper under supplemental lighting: optimal photoperiod, negative effects of long photoperiod and their causes](https://doi.org/10.17660/actahortic.2002.580.9) — *Acta Horticulturae* 580:83-88, Université Laval, anglais, synthèse ★★★ · Niveau A
+  · Droits : © ISHS — **inspiration seule** (résumé lu sur ishs.org)
+  · Pages : « Les zones de culture du piment dans le monde », « Cultiver en climat nordique et continental frais », « Cultiver en climat subarctique et subpolaire »
+  · Ce qu'on y prend : **photopériode optimale du poivron : 20 h** (14 h pour la tomate) ; au-delà, chlorose et baisse de rendement chez la tomate, le poivron résiste mieux (caroténoïdes, xanthophylles) mais accumule amidon et sucres dans les feuilles (export limité). Pour nos zones : les jours de 17-19 h de Scandinavie ou du Canada sont **dans l'optimum**, pas au-delà — le modificateur « jours longs » de climate-zones.md est un avantage, la lumière continue ne perturbe qu'au nord du cercle polaire.
+
+- [Wehrbein & Wortman 2025 — Cover Crop Windbreaks… Increase Bell Pepper Yield](https://doi.org/10.21273/hortsci18857-25) — *HortScience* 60(11), Nebraska, CC BY-NC 4.0 (inspiration seule)
+  · Pages : « Vent », « Protéger du vent »
+  · Ce qu'on y prend : détail dans `sources/guide/15-pleine-terre-et-sol/sources.md` — rendement +24 % et sol +0,9 °C derrière un rang de seigle l'année ventée, stomates plus ouverts de 27-29 %.
+
+- [de Swart 2007 — Potential for breeding sweet pepper adapted to cooler growing conditions](https://edepot.wur.nl/121891) — thèse Wageningen, déjà citée dans « Cultiver en climat océanique frais » (PDF `wur-breeding-cooler-pepper.pdf`)
+  · Ce qu'on y prend, rappel : c'est la source qui manquait à la liste des « trous » du matin sur l'**été frais le jour** — régime 17,3/14,7 °C contre 21,1/18,7 : taux de croissance relatif −41 % en moyenne (−20 % pour *C. pubescens* PI 585265, −46 % pour les poivrons commerciaux). L'été breton ou irlandais coûte de la croissance, pas seulement de la nouaison.

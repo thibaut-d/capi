@@ -119,3 +119,10 @@ McKenney et al. 2025) — reprises par référence uniquement. Budget utilisé :
 - `https://www.britannica.com/topic/growing-season` — **échec** : HTTP 403. Définition de la saison de végétation reprise via Carbon Brief/Met Office (entrée ci-dessus).
 - `https://www.nature.com/articles/sdata2018214` (Beck et al. 2018) — **échec** : redirection vers une page d'authentification Nature (`idp.nature.com`), non poursuivie. Licence et méthodologie reprises de la vérification déjà effectuée dans une passe antérieure, documentée dans `docs/content/climate-data-notes.md`.
 - Recherche ResearchGate *Development of Prediction Growth and Yield Models by Growing Degree Days in Hot Pepper* — titre et chiffres de GDD par stade (branchement/floraison/nouaison) trouvés par WebSearch uniquement, page non ouverte par WebFetch (paywall ResearchGate probable) — **chiffres cités dans `docs/content/climate-typology-notes.md` comme « inspiration seule, à recouper avant citation ferme »**, pas comme source vérifiée au niveau habituel du dépôt.
+
+
+## Recherche ciblée saison courte — angle 5, compléments (2026-09-19)
+
+- [Demers & Gosselin 2002 — optimal photoperiod for greenhouse tomato and sweet pepper](https://doi.org/10.17660/actahortic.2002.580.9) — *Acta Horticulturae* 580:83-88, résumé lu sur ishs.org ; [Demers, Dorais, Wien & Gosselin 1998](https://doi.org/10.21273/jashs.123.2.202) — *JASHS* 123:202, via la revue Wubs 2009 ; inspiration seule
+  · Ce qu'on y prend : **photopériode optimale du poivron 20 h** ; 16-24 h donnent plus de fruits que le jour naturel québécois ; seule la lumière continue (24 h) fait avorter davantage et accumuler l'amidon. Le modificateur « jours longs (> 55° N) » de la typologie est donc un **atout** (17-19 h en Scandinavie, dans l'optimum), et « floraison perturbée par la lumière continue » ne vaut qu'au nord du cercle polaire.
+- [EM 9305](https://extension.oregonstate.edu/catalog/em-9305-vegetable-degree-day-models-introduction-farmers-gardeners) — relu le 2026-09-19 : modèle en °F-jours, converti en 930-1 110 °C·jour (base 11 °C) de la plantation à la première récolte mûre — voir `docs/content/short-season-notes.md`.

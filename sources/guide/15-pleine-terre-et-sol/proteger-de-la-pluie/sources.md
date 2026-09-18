@@ -38,3 +38,11 @@ buttes surélevées.
   · Ce qu'on y prend : 4-5 % de l'azote nitrique perdu par jour de saturation ; le jaunissement d'après-pluie vient d'abord des racines qui n'absorbent plus — attendre le ressuyage avant tout apport.
 - [Culture sur billons](https://www.gerbeaud.com/jardin/fiches/culture-sur-billons,2761.html) — Gerbeaud, inspiration seule
   · Ce qu'on y prend : billon de 15-20 cm et dérayures — la butte « à faire » de la page, chiffrée.
+
+
+### Compléments du soir (2026-09-19)
+
+- [Abdulrasaq & Arslan 2026](https://link.springer.com/article/10.1134/S1021443725606317) — résumé complet lu via OpenAlex, inspiration seule
+  · Ce qu'on y prend : **le stade compte autant que la durée** — en floraison, plus de 2 jours d'engorgement = récolte nulle ; en fructification, effet faible ; au stade végétatif, intermédiaire. L'orage de juin qui noie la planche est le pire cas ; protéger (tunnel, bâche, rigole) surtout pendant la floraison.
+- [What happens to your crops in flooded fields?](https://cropsandsoils.extension.wisc.edu/articles/what-happens-to-your-crops-in-flooded-fields/) — UW–Madison Extension 2024, inspiration seule
+  · Ce qu'on y prend : la survie sous l'eau s'allonge par temps frais (plus d'une semaine pour des plantules) et se réduit à un jour par 30-35 °C ; « pire en sol argileux lourd » — la pluie froide d'avril et l'orage chaud de juillet ne sont pas le même risque.
