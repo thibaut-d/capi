@@ -22,3 +22,16 @@ Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices
 - [Tiwari, Kamara et al. 2022 — Daytime or edge-of-daytime intra-canopy illumination improves the fruit set of bell pepper at passive conditions in the winter](https://pmc.ncbi.nlm.nih.gov/articles/PMC8838261/) — *Plants* 11(3) : 424, anglais ★★ · [DOI 10.3390/plants11030424](https://doi.org/10.3390/plants11030424) · Niveau A (preuve primaire)
   · Droits : **réutilisable** (CC BY 4.0)
   · Ce qu'on y prend (résumé lu) : LED blanc froid dans le couvert, en tunnel passif d'hiver (vallée du Jourdain) ; l'éclairage de jour ou en bord de jour **améliore la nouaison** en hiver. Lumière latérale = plus de fruits gardés quand la lumière manque.
+
+## Recherche ciblée zones climatiques — nordique et subarctique (2026-09-18)
+
+- [Vishnumolakala, Jia, Goodspeed & Hatterman-Valenti 2025 — Evaluating irrigation strategies and cultivar response of tomato and pepper under automated drip systems in high tunnel and open field environments in North Dakota](https://doi.org/10.3389/fagro.2025.1540521) — *Frontiers in Agronomy*, North Dakota State University, anglais, étude ★★★ · Niveau A (preuve primaire)
+  · Droits : **réutilisable** (CC BY, licence Frontiers)
+  · Ce qu'on y prend : en climat continental froid, rendement du poivron sous tunnel non chauffé **22,2 t/ha** contre **3,6 à 6,0 t/ha en plein champ** la même saison — réduction de 70-75 % hors abri ; le chiffre le plus fort trouvé pour justifier la serre/tunnel en climat continental à été court.
+- [Culture du poivron en serre au Québec — Guide de conduite de culture](https://www.agrireseau.net/documents/86873/culture-du-poivron-en-serre-au-quebec-guide-de-conduite-de-culture) — MAPAQ, Gilles Turcotte agr. M.Sc., 2013 (archivé), français, guide technique institutionnel ★★★
+  · Droits : **inspiration seule** (© CRAAQ, gouvernement du Québec)
+  · Ce qu'on y prend : calendrier de production et de main-d'œuvre en serre, rôle du responsable de culture, suivi et conduite de culture pour le poivron en serre au Québec.
+  · Fichier : `mapaq-culture-poivron-serre-quebec.pdf` (dans `../../07-temperature-humidite-et-climat/cultiver-en-climat-nordique-continental-scandinavie-du-sud-baltique-quebec-ontario/`, hors git).
+- [Colored Sweet Pepper Varieties for High Tunnel Production](https://vegcropshotline.org/article/colored-sweet-pepper-varieties-for-high-tunnel-production/) — Purdue University Vegetable Crops Hotline (Indiana), anglais, rapport d'essai ★★★
+  · Droits : **inspiration seule** (© 2026 Purdue University)
+  · Ce qu'on y prend : essai 2018, 10 variétés de poivron coloré en tunnel haut non chauffé ; Chesapeake en tête (17,2 fruits/plant), récolte étalée sur 35 jours, **aucune pourriture apicale observée sous tunnel** dans cet essai.

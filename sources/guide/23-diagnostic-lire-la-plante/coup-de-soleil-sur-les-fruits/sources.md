@@ -18,3 +18,16 @@
   · **Licence : CC BY-SA 4.0** (réutilisable avec attribution)
   · Pages : Coup de soleil sur les fruits
   · Usage : série de 4 photos « coup de soleil » sur poivron (Capsicum annuum) — vérifié sur la photo n°1 : la légende Commons précise qu'il s'agit du **feuillage** décoloré par le soleil (« sunburn damaged the affected parts of the leaves »), pas du fruit ; à visionner une par une avant de choisir, certaines des 4 peuvent montrer le fruit. Aucune photo de fruit de poivron « sunscald » avec licence claire trouvée par ailleurs ; à défaut, utile pour illustrer la brûlure de soleil sur feuillage (page « Brûlure de vent » ou note complémentaire sur cette page).
+
+## Recherche ciblée méditerranéen nord (2026-09-18)
+
+- [UC IPM — Sunscald (Vegetables)](https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/sunscaldvg.html) — University of California Statewide IPM Program, anglais, fiche institutionnelle ★★★
+  · Droits : © Regents of the University of California — **inspiration seule**
+  · Ce qu'on y prend : confirmation institutionnelle (Californie, climat chaud et sec comparable) de la cause déjà documentée (feuillage insuffisant → exposition soudaine du fruit) ; recommandation générique de maintenir la couverture foliaire, sans chiffre de seuil supplémentaire par rapport aux sources NMSU déjà citées au niveau du domaine.
+
+- [Giardinaggio.it — Coltivazione peperoni](https://www.giardinaggio.it/ortofrutta/coltivazione-ortaggi/coltivazione-peperoni.asp) — Italie, italien, fiche de culture grand public ★★
+  · Droits : © giardinaggio.it — **inspiration seule**
+  · Ce qu'on y prend : seuil chiffré différent de celui utilisé dans le plan (32 °C côté bibliographie scientifique) — en Italie, la fiche cite **au-delà de 35 °C** pour les malformations graves et les coups de soleil (« scottature »). À signaler comme fourchette variable selon la source plutôt que comme contradiction : les deux seuils coexistent dans la littérature horticole.
+
+Détail complet de la campagne méditerranéen nord dans
+`../../07-temperature-humidite-et-climat/cultiver-en-climat-mediterraneen-nord-sud-de-la-france-italie-espagne/sources.md`.

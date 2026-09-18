@@ -71,3 +71,133 @@ calendrier utile — Le Puy a presque deux fois plus de jours de gel que Clermon
 des T° moyennes d'avril-mai nettement plus basses ; une « région Auvergne » unique serait trompeuse,
 le calendrier doit être au moins à la maille département/station, ce que confirme le choix de calcul
 « par position de l'utilisateur » déjà prévu par la page.
+
+## Données climatiques ouvertes par pays (2026-09-18)
+
+Inventaire pour la dérivation `climateZone` + normales de
+[docs/superpowers/specs/2026-09-17-setup-input-and-derivation-design.md § 3.5](../../../../docs/superpowers/specs/2026-09-17-setup-input-and-derivation-design.md).
+Chaque URL a été ouverte avec WebFetch avant citation ; quand le fetch direct a échoué (403, PDF
+scanné, page vide) c'est noté explicitement et la licence vient alors d'une page secondaire ouverte
+elle aussi, jamais d'une URL devinée. Synthèse chiffrée et recommandation dans
+[docs/content/climate-data-notes.md](../../../../docs/content/climate-data-notes.md).
+
+### A. Cartes de zone mondiales (classification climatique)
+
+- [Köppen-Geiger — Beck et al. 2018, 1 km](https://www.gloh2o.org/koppen/) — Beck, Zimmermann, McVicar, Vergopolan, Berg, Wood, *Scientific Data* 5:180214, article ★★★
+  · Droits : **réutilisable — CC BY 4.0** (licence standard des articles *Scientific Data*/Nature ; page d'accueil gloh2o.org, le site des auteurs, confirme pour la mise à jour ; `nature.com/articles/sdata2018214` redirige vers une page de login et n'a pas pu être ouvert directement)
+  · Granularité : grille mondiale 1 km et 0,083° (~9 km) · Format : GeoTIFF / netCDF · Taille : non confirmée par fetch direct (figshare renvoie 403 sur les deux pages de données essayées) · **Embarquable : oui** (recadrer sur Europe + Canada réduit fortement le poids)
+- [Köppen-Geiger — Beck et al. 2023, mise à jour 1901–2099](https://www.gloh2o.org/koppen/) — mêmes auteurs + Fan, Brun, Zeng, *Scientific Data* 10:724, article ★★★
+  · Droits : **réutilisable — CC BY 4.0**, confirmé sur la page des auteurs (« freely use, adapt, and share the maps for both commercial and non-commercial purposes »), attribution Beck et al. (2023) requise
+  · Granularité : 1 km (résolution la plus fine 0,0083°), 4 périodes historiques 1901–2020 + 2 périodes futures (scénarios SSP) · Format : GeoTIFF + netCDF (classification, confiance, climatologies sous-jacentes) · Taille : ~125 Mo pour l'archive `koppen_geiger_tif.zip` (chiffre vu dans un résumé de recherche, **non confirmé par fetch direct** — figshare a renvoyé 403 sur `springernature.figshare.com` et sur l'item individuel) · **Embarquable : oui** — c'est la meilleure base pour `climateZone`, mise à jour la plus récente, licence la plus permissive
+- [Global Aridity Index and PET v3 (CGIAR-CSI)](https://www.global-ai-pet.org/) — Zomer et al., *Scientific Data* 9:409, portail ★★
+  · Droits : **réutilisable — CC BY 4.0**, confirmé sur la page (« CC_BY 4.0 License (give attribution) »)
+  · Granularité : 30 arc-secondes (~1 km), 1970–2000 · Format : GeoTIFF (WGS84) · Taille : non vérifiée · **Embarquable : partiel** — complément possible (indice d'aridité), pas nécessaire pour les six zones du guide si Köppen-Geiger suffit
+- [WorldClim 2.1](https://worldclim.org/data/worldclim21.html) (licence : [worldclim.org/about.html](https://worldclim.org/about.html)) — Fick & Hijmans, portail université de Californie Davis ★★
+  · Droits : **non réutilisable commercialement** — licence propre (pas CC) : « freely available for academic use and other non-commercial use, redistribution or commercial use is not allowed without prior permission »
+  · Granularité : 30 s (~1 km) à 10 min, période 1970–2000 · Format : GeoTIFF, zip par variable (12 mois) · Taille : non vérifiée · **Embarquable : non** (sans accord préalable de WorldClim)
+- [CHELSA — climatologies 1981–2010](https://www.chelsa-climate.org/datasets/chelsa_climatologies) — WSL/université de Hambourg, portail ★★★
+  · Droits : **réutilisable — CC0 1.0** (domaine public) pour ce jeu précis, confirmé sur la page dédiée ; attention, les autres jeux CHELSA (daily, monthly, bioclim) affichent des licences différentes (CC BY 4.0 pour certains) — vérifier page par page avant d'en réutiliser un autre
+  · Granularité : ~1 km, période de référence 1981–2010 · Format : COG (Cloud Optimized GeoTIFF) · Taille : non vérifiée · **Embarquable : oui** pour les climatologies (CC0), à revérifier pour toute autre couche CHELSA utilisée
+- [E-OBS (Copernicus Climate Data Store / ECA&D)](https://cds.climate.copernicus.eu/licences/licence-to-use-E-OBS-products) — KNMI pour ECA&D, licence ★★
+  · Droits : **non réutilisable commercialement** — licence confirmée : « strictly for use in non-commercial research and education projects only »
+  · Granularité : grille européenne 0,1°/0,25°, quotidien depuis 1950 · Format : netCDF · **Embarquable : non**
+- [ERA5-Land (Copernicus Climate Data Store)](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land?tab=overview) — ECMWF/Copernicus, fiche produit ★★★
+  · Droits : **réutilisable — licence CC-BY** (la « Licence to use Copernicus Products » a été remplacée par une licence CC-BY au 2 juillet 2025 selon le forum ECMWF ; la fiche produit consultée affiche déjà « CC-BY licence »), attribution au C3S/ECMWF requise
+  · Granularité : grille mondiale 0,1° (~9 km natif), horaire depuis janvier 1950, 4 couches de sol · Format : GRIB · Taille : élevée (réanalyse horaire mondiale, à extraire/agréger, pas à embarquer brut) · **Embarquable : partiel** — la licence permet de calculer et distribuer des normales dérivées (Tn/Tx, jours de gel, DJ base 10 °C) mais pas d'embarquer les fichiers bruts
+- [AgERA5 (Copernicus Climate Data Store, indicateurs agrométéorologiques)](https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators?tab=overview) — ECMWF/Copernicus, fiche produit ★★★
+  · Droits : **réutilisable — licence CC-BY**, confirmée sur la fiche produit
+  · Granularité : grille mondiale 0,1°, quotidien depuis 1979 · Format : netCDF-4 (convention CF v1.7) · **Embarquable : partiel** — mêmes conditions qu'ERA5-Land, pertinent car déjà agrégé en indicateurs journaliers (Tn/Tx, etc.), donc moins de calcul qu'ERA5-Land brut
+
+### B. Normales nationales, pays par pays
+
+- **France** — voir plus haut : CSV Météo-France sur data.gouv.fr, Licence Ouverte Etalab 2.0, réutilisable. *(déjà documenté, non répété ici.)*
+- [Allemagne — DWD Climate Data Center (CDC) Open Data](https://www.dwd.de/EN/ourservices/cdc/cdc.html) ([conditions](https://opendata.dwd.de/climate_environment/CDC/Terms_of_use.pdf)) — Deutscher Wetterdienst, portail ★★★
+  · Droits : **réutilisable** — GeoNutzV (règlement fédéral allemand sur les géodonnées), utilisation libre avec mention de la source, réutilisation commerciale permise
+  · Granularité : stations (mesuré et dérivé), grilles pour l'Allemagne, moyennes régionales/nationales ; horaire à pluriannuel (dont normales 30 ans) · Format : CSV/texte par station et par pas de temps · **Embarquable : oui**
+- [Royaume-Uni — HadUK-Grid (Met Office Hadley Centre / CEDA)](https://catalogue.ceda.ac.uk/uuid/4dc8450d889a491ebb20e724debe2dfb/) — Met Office, fiche de jeu de données ★★★
+  · Droits : **réutilisable — Open Government Licence v3**, confirmée sur la fiche (licence britannique standard, réutilisation y compris commerciale avec attribution)
+  · Granularité : grille 1 km (régrillée en 5/12/25/60 km) + moyennes régionales, 1836–2025 selon variable · Format : netCDF (via CEDA) · Taille : non vérifiée · **Embarquable : partiel** — grille nationale à agréger par zone plutôt que par station
+- [Belgique — IRM/RMI Open Data](https://opendata.meteo.be/) ([fiche station automatique](https://publish.geo.be/geonetwork/srv/api/records/RMI_DATASET_AWS_1DAY?language=fre)) — Institut royal météorologique, portail + catalogue ★★★
+  · Droits : **réutilisable — CC BY 4.0**, confirmée sur la fiche de métadonnées de la station automatique (« Adapter — … pour toute utilisation, y compris commerciale »)
+  · Granularité : stations automatiques, quotidien/10 min ; longues séries homogénéisées mensuelles (température depuis 1880 pour 61 stations, précipitations depuis 1880 pour 110 stations) · Format : non vérifié (portail non exploré en détail) · **Embarquable : oui**
+- [Pays-Bas — KNMI Data Platform](https://english.knmidata.nl/open-data) — KNMI, portail ★★★
+  · Droits : **réutilisable — CC BY 4.0**, confirmée sur la page (« state that they originate from KNMI »)
+  · Granularité : observations 10 min, horaires, journalières, mensuelles, annuelles, réseau sol néerlandais · Format : non vérifié en détail (portail dataplatform.knmi.nl à explorer) · **Embarquable : oui**
+- [Suisse — MétéoSuisse Open Government Data](https://opendatadocs.meteoswiss.ch/) ([annonce](https://www.meteoswiss.admin.ch/services-and-publications/service/open-data.html)) — MétéoSuisse, documentation ★★
+  · Droits : **partiellement vérifiable** — l'OGD est en cours de déploiement depuis avril/mai 2025 (base légale : révision de l'ordonnance sur la météorologie et la climatologie, adoptée le 14 août 2024) ; les pages ouvertes disent « les données Open Data de MétéoSuisse peuvent être utilisées sans restriction, la source doit être citée », mais **aucune des pages ouvertes ne nomme explicitement une licence type CC BY** ni ne tranche noir sur blanc l'usage commercial — à revérifier avant d'embarquer
+  · Granularité : mesures au sol, données climatiques par station annoncées, déploiement progressif par catégories (A à E) tout au long de 2025 · **Embarquable : partiel, à reconfirmer**
+- [Autriche — GeoSphere Austria Data Hub](https://data.hub.geosphere.at/en/about?lang=en) — GeoSphere Austria (fusion ZAMG + institut géologique), portail ★★
+  · Droits : **partiellement vérifiable** — les métadonnées du portail sont en **CC0 1.0**, réutilisation commerciale explicitement permise pour l'accès open data, mais la page précise que « les conditions d'utilisation et licences pour les données elles-mêmes peuvent varier » selon le jeu ; la licence précise d'un jeu de normales climatiques n'a pas été vérifiée jeu par jeu
+  · **Embarquable : partiel, à reconfirmer par jeu de données**
+- [Espagne — AEMET OpenData](https://www.aemet.es/en/datos_abiertos/AEMET_OpenData) — Agencia Estatal de Meteorología, portail ★★
+  · Droits : **réutilisable** — la page confirme que la réutilisation de l'information AEMET « for commercial or non-commercial purposes » est autorisée par la Résolution du 30 décembre 2015, à condition de citer AEMET comme auteur ; ce n'est pas nommé « CC BY » sur cette page mais l'effet est équivalent (réutilisation commerciale + attribution)
+  · Granularité : API REST par station, observations et climatologie · Format : JSON/CSV via API à clé · **Embarquable : oui** (sous réserve d'attribution)
+- [Italie — SCIA (ISPRA)](https://scia.isprambiente.it/cose-scia/) — ISPRA (Istituto Superiore per la Protezione e la Ricerca Ambientale), portail national ★★
+  · Droits : **non réutilisable — usage non commercial et non redistribuable explicitement interdit**, confirmé sur la page : « non possono essere commercializzati, riprodotti o ceduti a terzi, né essere inclusi in altri siti WEB o diffusi attraverso di essi », limité aux « attività conoscitive, di ricerca e di valutazione ambientale »
+  · **Embarquable : non** — pour l'Italie, il faut une source alternative (ERA5-Land/AgERA5 CC-BY, ou CHELSA CC0, en grille pan-européenne) plutôt qu'une normale nationale italienne
+- [Suède — SMHI Open Data](https://opendata.smhi.se/metobs/introduction) — SMHI, portail ★
+  · Droits : **probablement réutilisable — CC BY 4.0** d'après plusieurs résultats de recherche concordants, mais **non confirmé par un fetch direct de texte de licence** : les deux pages SMHI ouvertes (`opendata.smhi.se/metobs/introduction`, page recherche SMHI) n'ont renvoyé aucun contenu de licence exploitable au fetch — **à revérifier avant d'embarquer**
+  · **Embarquable : partiel, à reconfirmer**
+- [Norvège — MET Norway (Frost API / API météo)](https://docs.api.met.no/doc/License.html) — Meteorologisk institutt, page de licence ★★★
+  · Droits : **réutilisable — double licence NLOD 2.0 (Norwegian Licence for Open Government Data) et CC BY 4.0**, confirmées sur la page, réutilisation commerciale permise, attribution à MET Norway requise
+  · Granularité : API par station (Frost) + API météo grillée · Format : JSON/XML via API · **Embarquable : oui**
+- [Finlande — FMI Open Data](https://en.ilmatieteenlaitos.fi/open-data-licence) — Ilmatieteenlaitos, page de licence ★★★
+  · Droits : **réutilisable — CC BY 4.0**, confirmée sur la page dédiée, réutilisation commerciale permise
+  · Granularité : stations, téléchargement libre sans inscription · Format : WFS (opendata.fmi.fi), aussi copie S3 AWS · **Embarquable : oui**
+- [Danemark — DMI Open Data](https://www.dmi.dk/friedata/dokumentation/terms-of-use) — Danmarks Meteorologiske Institut, page de conditions ★★★
+  · Droits : **réutilisable — CC BY 4.0**, confirmée sur la page (« Share … even commercially », « Adapt … even commercially ») ; restriction notable : éviter les interrogations continues de l'API depuis une app mobile (« continuous updating … must be avoided »), ce qui n'est pas un problème pour un embarquement figé de normales
+  · Granularité : API/téléchargement en masse, observations « brutes, non qualifiées » à utiliser avec prudence · **Embarquable : oui**
+
+### C. Cartes de rusticité
+
+- [Canada — Zones de rusticité des plantes (Ressources naturelles Canada / AAFC)](https://open.canada.ca/data/en/dataset/adda404d-93e4-48e9-b6bf-5d1d3952ff22) — Gouvernement du Canada, portail de données ouvertes ★★★
+  · Droits : **réutilisable — Licence du gouvernement ouvert – Canada**, confirmée sur la fiche
+  · Granularité : carte nationale, 4ᵉ édition basée sur les normales 1991–2020 (l'originale de 1960 utilisait 1930–1960), formule à 7 variables climatiques · Format : services web ESRI REST (fr/en), cartes statiques PDF/JPG 600 dpi, shapefiles · **Embarquable : oui**
+- [États-Unis — USDA Plant Hardiness Zone Map (PHZM) 2023](https://planthardiness.ars.usda.gov/) ([copyright](https://planthardiness.ars.usda.gov/PHZMWeb/AboutCopyright.aspx)) — USDA-ARS + PRISM Climate Group (Oregon State University), portail ★★★
+  · Droits : **partiellement réutilisable** — la carte en tant que publication du gouvernement fédéral américain est dans le domaine public et librement reproductible ; mais les **données SIG sous-jacentes restent la propriété d'Oregon State University (PRISM)**, réutilisables à condition d'afficher le logo USDA-ARS **et** le logo OSU sur toute carte dérivée — page de copyright elle-même ouverte mais sans détail texte exploité au fetch, condition de logo trouvée via une autre page de recherche synthétique, **à revérifier avant usage produit**
+  · **Embarquable : partiel** — hors du périmètre Europe + Canada de toute façon
+- [Europe — pas de carte de rusticité officielle équivalente USDA](https://ddg-web.de/files/DDG-Bilder/WHZ/MDDG_109_2024_081-098_Wulff_Bouillon_Neue-Winterhaertenzonen-fuer-Europa.pdf) — Wulff & Bouillon (2024), *Mitteilungen der Deutschen Dendrologischen Gesellschaft* 109, article (allemand), prix Camillo-Schneider 2023 de la DDG ★★
+  · Droits : **non vérifiable automatiquement** — le PDF ouvert est une image scannée (mise en page Photoshop), aucun texte de licence extractible par le fetch ; des pages tierces citent une licence CC BY-SA 4.0 mais ce n'est **pas confirmé sur le document source lui-même**
+  · Ce qu'on y prend : nouvelle carte de zones d'hiver pour l'Europe (référence 1991–2020, demi-zones de 2,77 °C, > 11 000 stations dans 37 pays, effets mésoclimatiques pris en compte) qui remplace la référence Heinze & Schreiber (1984) — confirme qu'aucune carte de rusticité européenne officielle n'existe, mais celle-ci reste **inspiration seule** (pas de couche SIG téléchargeable identifiée, licence non confirmée)
+  · **Embarquable : non** (à ce stade)
+
+### D. Dates de gel dérivées
+
+- [États-Unis — NOAA NCEI, normales de gel/dégel dérivées des US Climate Normals 1991–2020](https://registry.opendata.aws/noaa-climate-normals/) — NOAA/NCEI, fiche du registre AWS Open Data ★★★
+  · Droits : **réutilisable** — politique NODD de la NOAA confirmée sur la fiche : « data … are open to the public and can be used as desired », attribution demandée pour les données non modifiées, ne pas faire passer une version modifiée pour une donnée NOAA originale (l'équivalent fonctionnel du domaine public, standard pour les œuvres du gouvernement fédéral américain)
+  · Granularité : ~15 000 stations US, dates de dernier gel printanier / premier gel automnal, longueur de saison de culture, degrés-jours dérivés des normales 1991–2020 · Format : CSV/netCDF/HDF5 (non détaillé sur cette page) · **Embarquable : oui**, mais hors périmètre Europe + Canada
+- [Canada — Données climatiques normales dérivées (AAFC) : jours sans gel, degrés-jours de croissance](https://open.canada.ca/data/en/dataset/3a060b8f-e662-4a60-b297-3bed859ffc8a) — Agriculture et Agroalimentaire Canada, portail de données ouvertes ★★★
+  · Droits : **réutilisable — Licence du gouvernement ouvert – Canada**, confirmée sur la fiche
+  · Granularité : grille nationale, normales 30 ans (1961–1990, 1971–2000, 1981–2010, 1991–2020), variables précipitations/température/degrés-jours de croissance/unités thermiques maïs/gel/périodes sèches · Format : GeoTIFF + cartes PDF (fr/en) · **Embarquable : oui**
+- [Canada — Jours sans gel pour cultures de saison chaude (AAFC)](https://open.canada.ca/data/en/dataset/2fbf086d-6792-4ff3-9488-18cc17b925da) — Agriculture et Agroalimentaire Canada ★★★
+  · Droits : **réutilisable — Licence du gouvernement ouvert – Canada**, confirmée sur la fiche
+  · Format : GeoTIFF pré-packagé, cartes PDF fr/en · **Embarquable : oui**
+- [Canada — Degrés-jours de croissance, bases 0/5/10/15 °C (AAFC)](https://open.canada.ca/data/en/dataset/c7b40829-bacb-4f67-a19b-e090b3d32992) — Agriculture et Agroalimentaire Canada ★★★
+  · Droits : **réutilisable — Licence du gouvernement ouvert – Canada**, confirmée sur la fiche
+  · Granularité : grille nationale, base 10 °C disponible directement (correspond au calcul demandé par le guide) · Format : services ESRI REST + GeoTIFF · Période : depuis 2012-09-03, saison avril–octobre · **Embarquable : oui** — évite de recalculer soi-même les degrés-jours base 10 °C pour le Canada
+- [Environnement et Changement climatique Canada — Normales climatiques canadiennes (fiche produit)](https://open.canada.ca/data/en/dataset/51dbf91e-509c-437b-ab9e-eca6d0bf6fa8) — ECCC, portail de données ouvertes ★★★
+  · Droits : **réutilisable — Licence du gouvernement ouvert – Canada** sur cette fiche de métadonnées ; **attention** : l'outil de téléchargement en masse à `climate.weather.gc.ca/prods_servs/attachment1_e.html` affiche un **« LIMITED USE SOFTWARE AND DATA PRODUCT LICENCE AGREEMENT »** distinct et plus restrictif (« no fee will be charged explicitly for this … product to any party to whom it is distributed » — vente directe de la donnée brute non permise, mais services à valeur ajoutée facturables) : **privilégier l'accès via open.canada.ca (Licence du gouvernement ouvert) plutôt que le téléchargement direct de l'outil ECCC**, qui reste sous l'ancienne licence produit
+  · Granularité : normales par station · **Embarquable : oui**, avec la réserve ci-dessus sur le point d'accès
+
+### E. Outils / agrégateurs
+
+- [Open-Meteo — API Climat/Archive historique](https://open-meteo.com/en/licence) ([conditions](https://open-meteo.com/en/terms)) — Open-Meteo, page de licence + CGU ★★★
+  · Droits : **mixte** — les données elles-mêmes sont sous **CC BY 4.0** (confirmé : « API data are offered under Attribution 4.0 International (CC BY 4.0) »), ce qui autorise en théorie la réutilisation commerciale avec attribution ; **mais** les CGU réservent l'**API gratuite** à un usage non commercial (« You may only use the free API services for non-commercial purposes ») et définissent l'intégration dans un produit commercial comme nécessitant un abonnement payant ; l'ambiguïté precise — un export ponctuel hors-ligne (pas un appel API en continu) compte-t-il comme « intégration commerciale » ? — n'est pas tranchée dans les CGU et mériterait une question directe à Open-Meteo avant usage
+  · Granularité : grille mondiale (résolution ERA5/ERA5-Land sous-jacente), archive quotidienne/horaire depuis 1940 · Format : JSON via API, pas de téléchargement en masse direct de fichiers · **Embarquable : partiel** — utilisable pour prototyper, mais un abonnement payant est probablement nécessaire pour un usage produit commercial en dur
+- [Meteostat — données et licence](https://dev.meteostat.net/license) — Meteostat (projet agrégateur communautaire), page de licence développeur ★★
+  · Droits : **réutilisable — CC BY 4.0**, confirmée sur la page (« Share … even commercially », « Adapt … even commercially »), attribution à Meteostat **et** aux fournisseurs météorologiques d'origine requise
+  · Granularité : agrégat de stations mondiales + Meteostat's propre interpolation, quotidien/horaire, séries longues · Format : bibliothèque Python, API JSON, interface de données en masse · **Embarquable : oui**, à condition de vérifier que les fournisseurs amont cités (services météo nationaux agrégés) n'ont pas de restriction plus stricte que Meteostat lui-même pour les pays où ce serait le cas (ex. si des données Infoclimat ou d'autres sources restreintes au commercial transitent par Meteostat)
+
+### Conclusion pratique (2026-09-18)
+
+**Aucune source unique** ne couvre proprement Europe + Canada hors ligne et sans serveur ; la
+combinaison minimale recommandée est : **Köppen-Geiger Beck et al. 2023 (CC BY 4.0)** pour la zone
+mondiale (`climateZone`), **les portails nationaux CC BY / Licence Ouverte déjà confirmés**
+(Allemagne, Royaume-Uni, Belgique, Pays-Bas, Espagne, Norvège, Finlande, Danemark, plus la France
+déjà retenue) pour les normales par station là où ils existent, **ERA5-Land ou AgERA5 (CC-BY,
+Copernicus)** calculés une fois hors ligne comme filet pan-européen pour les pays où la source
+nationale est soit restrictive (Italie/SCIA, à exclure), soit encore à reconfirmer (Suisse, Autriche,
+Suède), et pour le **Canada, la combinaison ECCC + AAFC (Licence du gouvernement ouvert – Canada)**
+qui fournit déjà jours de gel, degrés-jours base 10 °C et zones de rusticité tout calculés — moins de
+travail que pour la France. Détail et tableau récapitulatif dans
+[docs/content/climate-data-notes.md](../../../../docs/content/climate-data-notes.md).

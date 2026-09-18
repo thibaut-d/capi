@@ -13,3 +13,19 @@ Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices
 - [Hassanien et al. 2022 — Effect of photovoltaics shading on the growth of chili pepper in controlled greenhouses](https://pmc.ncbi.nlm.nih.gov/articles/PMC8844681/) — *Heliyon* 8(2), Le Caire, anglais ★★ · [DOI 10.1016/j.heliyon.2022.e08877](https://doi.org/10.1016/j.heliyon.2022.e08877) · Niveau A (preuve primaire)
   · Droits : **réutilisable** (CC BY 4.0)
   · Ce qu'on y prend (résumé lu) : panneaux solaires couvrant 13-26 % du toit → lumière −25 à −40 %, air −1 à −2 °C, **rendement légèrement supérieur** (non significatif) à la serre non ombrée en Égypte. Sous fort ensoleillement, le piment tolère un ombrage modéré : « trop de lumière » existe.
+
+## Recherche ciblée méditerranéen nord (2026-09-18)
+
+Détail complet (institutions, variétés, contraste Padrón) dans
+`../../07-temperature-humidite-et-climat/cultiver-en-climat-mediterraneen-nord-sud-de-la-france-italie-espagne/sources.md`.
+Deux ajouts directement utiles à cette page :
+
+- [Park, Kim & Kim 2025 — Simulation of the impacts of high temperature stress on pepper (*Capsicum annum* L.) yields](https://pmc.ncbi.nlm.nih.gov/articles/PMC12146394/) — *Frontiers in Plant Science*, Corée du Sud, anglais ★★★ · [DOI 10.3389/fpls.2025.1590193](https://doi.org/10.3389/fpls.2025.1590193) · Niveau A
+  · Droits : **réutilisable** (Frontiers, CC BY)
+  · Ce qu'on y prend : modèle de rendement calibré terrain — une hausse de **3 à 5 °C** de la température moyenne réduit le rendement de **31 à 53 %** ; au-delà de **35 °C** le rendement économique chute nettement. Premier chiffre de « combien on perd » plutôt qu'un simple seuil binaire.
+
+- [Kim, Choi, Lee et al. 2023 — Comparative heat stress responses of three hot pepper genotypes differing temperature sensitivity](https://pmc.ncbi.nlm.nih.gov/articles/PMC10468523/) — *Scientific Reports* 13, Corée du Sud, anglais ★★★ · [DOI 10.1038/s41598-023-41418-5](https://doi.org/10.1038/s41598-023-41418-5) · Niveau A
+  · Droits : **réutilisable** (Nature, CC BY 4.0)
+  · Ce qu'on y prend : sous 35 °C le jour prolongé (pointes > 40 °C pendant 40 jours), toutes les variétés testées finissent par reprendre leur croissance après un mois, mais la perte de rendement va de 13-27 % (la plus tolérante) à 70-78 % (la plus sensible) — l'écart de tolérance à la chaleur est avant tout variétal, pas un seuil universel.
+
+- [Madeira Shade Netting.JPG](https://commons.wikimedia.org/wiki/File:Madeira_Shade_Netting.JPG) — TeWeBs · **Licence : CC BY-SA 4.0** (réutilisable avec attribution) · Usage : illustrer le filet d'ombrage.

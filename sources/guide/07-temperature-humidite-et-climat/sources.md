@@ -317,3 +317,204 @@ la redite ; cette section résume ce qui est spécifique aux pages de temperatur
 
 Non retenu faute d'accès : UMN Extension (« Growing peppers ») — 403 systématique sur WebFetch et
 curl malgré plusieurs tentatives, contenu non vérifiable directement, non cité.
+
+## Recherche zones climatiques — nordique et subarctique (2026-09-18)
+
+Cinquième angle de la campagne climat, centré sur les deux nouvelles pages « climat nordique
+continental » (Scandinavie du sud, Baltique, Québec, Ontario) et « climat subarctique » (nord de la
+Finlande et de la Norvège, Alaska), plus des compléments pour `16-environnements/cultiver-sous-serre`
+et `serre-non-chauffee`. Détail complet, droits par entrée et images dans les `sources.md` de chaque
+page ; cette section résume la synthèse transversale. Budget utilisé : 30 recherches web (plafond
+atteint), 64 pages ouvertes (WebFetch, plafond 70), 2 PDF récupérés au curl (un seul recherché n'a pas
+pu être résolu sans deviner l'URL — Jordbruksverket Suède, gap noté sur la page nordique continentale).
+
+**Ce qui a été trouvé.** 33 sources nouvelles listées entre les deux pages de zone et les deux pages
+16-environnements, dont 8 de niveau A (2 déjà en partie détaillées ci-dessus pour la lumière/chaleur,
+6 nouvelles : McKenney et al. 2025 cartes de rusticité Canada CC BY 4.0, Vishnumolakala et al. 2025
+tunnel non chauffé Dakota du Nord CC BY, Yamamoto et al. 2008 photopériode Japon en accès libre
+J-STAGE, plus l'exploitation ciblée de Tiwari 2022, Holsteens 2020 et Nguyen & Lantzke 2022 déjà
+cités mais reliés pour la première fois aux deux nouvelles pages de zone). Institutions confirmées :
+MAPAQ/CRAAQ et Agri-Réseau (Québec), OMAFRA (Ontario), University of Saskatchewan, UAF Cooperative
+Extension Service (Alaska, deux listes régionales), Purdue, UNH, Cornell (PDF non exploitable, voir
+plus bas), UMass/NEVegetable, Ressources naturelles Canada (cartes de rusticité, Licence du
+gouvernement ouvert du Canada). Deux images Wikimedia Commons CC BY 4.0 (serre géothermique
+islandaise Friðheimar, jardin à Helsinki). Un PDF gouvernemental québécois récupéré au curl
+(`mapaq-culture-poivron-serre-quebec.pdf`, 8,9 Mo, dans le dossier de la page nordique continentale) ;
+la fiche suédoise Jordbruksverket P9:8 existe et est gratuite en plusieurs formats mais son URL PDF
+directe n'a pas pu être résolue sans la deviner — non téléchargée, seulement citée en « inspiration
+seule ».
+
+**Ce qui a été cherché sans résultat exploitable.** Aucune page piment trouvée chez Luke (Finlande),
+NIBIO (Norvège) ni SLU (Suède) malgré plusieurs requêtes ciblées par institution — uniquement des
+associations horticoles nationales et des semenciers. Aucune source institutionnelle polonaise ou
+balte. Aucune fiche technique islandaise en accès libre au-delà de Stadler 2026 déjà cité (le rapport
+LBHI trouvé par recherche a renvoyé une 404). Le PDF Cornell « High Tunnel Pepper Variety Trial,
+2011 » (`rvpadmin.cce.cornell.edu/uploads/doc_3.pdf`) et un second PDF Cornell (`doc_690.pdf`) se sont
+révélés illisibles par l'outil de lecture (contenu binaire corrompu à l'extraction) — non enregistrés
+dans le dépôt (pas de curl réussi en texte exploitable), non cités ; à retraiter avec un extracteur
+PDF dédié si besoin. Aucune source spécifique à l'Université Laval sur le piment.
+
+### Ce qui manque ou contredit le plan actuel — 7 points
+
+1. **Le tunnel/serre non chauffée multiplie le rendement du poivron par 3 à 6 en climat continental
+   froid** : 22,2 t/ha sous tunnel contre 3,6-6,0 t/ha en plein champ nu au Dakota du Nord la même
+   saison (Vishnumolakala et al. 2025, CC BY) — chiffre nettement supérieur à ce qui était déjà
+   documenté (39 → 97 t/ha en climat semi-aride avec Nguyen & Lantzke) ; à citer en priorité pour
+   « Cultiver sous serre » et « Serre non chauffée ».
+2. **La lumière continue de l'été polaire n'aide pas automatiquement la floraison du piment** : à 24 h
+   de photopériode, une lignée de *C. frutescens* japonaise testée en conditions contrôlées **ne
+   fleurit pas du tout**, alors qu'une autre lignée proche y arrive (Yamamoto et al. 2008, accès
+   libre) — contredit un raccourci possible « nuits blanches nordiques = toujours plus de fruits »,
+   à nuancer par variété dans les pages nordique et subarctique.
+3. **Les zones de rusticité canadiennes ont été relevées de 0,5 à 2 zones complètes depuis 1961-1990**
+   d'après les nouvelles cartes de Ressources naturelles Canada (McKenney et al. 2025, CC BY 4.0,
+   Licence du gouvernement ouvert pour les données) — une implémentation qui utiliserait encore les
+   anciennes cartes (1930-1960 ou 1961-1990) sous-estimerait la rusticité actuelle, surtout dans
+   l'ouest et le nord-ouest canadien.
+4. **Le poivron doux (bell pepper) est déconseillé en extérieur dès la zone subarctique** : sur le
+   terrain en Alaska intérieur, seulement 1 à 3 fruits mûrs récoltés sur deux plants (Frosty Garden) —
+   alors que les piments à petit fruit récoltés verts (jalapeño, serrano, Anaheim, cayenne) donnent
+   des récoltes correctes ; à ne pas traiter `shortSeason`/`coldTolerance` de façon uniforme entre
+   poivrons doux et piments forts pour cette zone.
+5. **En zone subarctique, le piment ne se cultive jamais en pleine terre même en butte** : le sol reste
+   trop froid même en été d'après un jardinier expérimenté d'Alaska (zone 2a) — seule la culture en
+   contenant permet un réchauffement suffisant du substrat ; contredit une règle générique qui
+   autoriserait la pleine terre dès un seuil de jours sans gel sans distinguer le climat continental
+   du climat subarctique.
+6. **Le Québec recommande de planter le piment 14 jours *après* la date de dernier gel**, pas
+   seulement après cette date (Agrométéo Québec/CRAAQ, classant le piment « très sensible » au gel) —
+   plus prudent que la plupart des guides nord-américains qui ne mentionnent que « après le dernier
+   gel » sans marge de sécurité.
+7. **Les extensions officielles nord-américaines (UAF, OMAFRA, USask) ne publient quasiment jamais de
+   jours à maturité chiffrés par variété**, seulement des catégories qualitatives (« précoce »,
+   « mi-saison ») — les chiffres précis (Ace 50/70 j, Early Jalapeño 60/80 j chez Johnny's ; Hungarian
+   Yellow Wax 65-70 j, Red Cherry 70-75 j chez Caribou Seed) viennent uniquement de semenciers ou
+   d'essais indépendants (Organic Seed Alliance, Purdue), jamais d'une source institutionnelle
+   normative — à ne pas présenter ces chiffres de semenciers comme validés par une extension
+   universitaire.
+
+## Recherche zones climatiques — océanique doux (2026-09-18)
+
+Recherche ciblée sur la zone océanique douce (Bretagne, Normandie, sud et ouest de l'Angleterre,
+Irlande, Pays-Bas et Belgique côtiers, Pays basque, Galice, Asturies) : gel rare, saison longue,
+étés frais et humides (nuits 12-15 °C), faible luminosité. Détail complet et droits par source dans
+`cultiver-en-climat-oceanique-doux-bretagne-angleterre-belgique-pays-basque/sources.md` (page
+dédiée, créée) et dans `humidite-et-maladies/sources.md` (créé) ; RHS (chillies outdoors/greenhouse,
+essai variétal 2023), Garden Organic et Rajametov et al. 2021, déjà cités ailleurs dans ce domaine,
+n'ont pas été recités. 28 sources nouvelles au total sur cet angle (dont 6 de niveau A), 3 PDF
+enregistrés, 4 images Wikimedia Commons. Budget : 27 WebSearch, 27 WebFetch (+ téléchargements PDF
+via `curl`).
+
+**Le chiffre manquant du brief : le coût réel d'une nuit fraîche.** La thèse de doctorat
+[de Swart 2007 (Wageningen University)](https://edepot.wur.nl/121891) compare la croissance du
+piment à température standard (jour/nuit 21,1/18,7 °C) et à température abaissée (17,3/14,7 °C,
+proche des nuits océaniques douces) : réduction moyenne du taux de croissance relatif de **41 %**
+chez un groupe d'accessions sauvages et cultivées, et de **46 % (43-52 % selon le cultivar)** chez
+des cultivars de poivron doux commerciaux — *C. pubescens* est la seule accession à limiter la casse
+(−20 % seulement). Le brief de la page dit « ce qui manque, c'est la chaleur, pas les semaines » ;
+cette thèse donne enfin un ordre de grandeur : la nuit fraîche ne retarde pas la plante, elle coupe
+sa croissance de moitié, et l'écart entre variétés est considérable.
+
+**Serre froide / tunnel non chauffé : le schéma qui revient partout, sans gain chiffré unique.**
+Sea Spring Seeds (Dorset), le Pemento de Herbón (Galice) et le syndicat du Piment d'Espelette
+appliquent tous le même patron : chaleur artificielle seulement en pépinière (serre chauffée ou
+tunnel plastique simple jusqu'à fin avril / deux mois après semis), puis protection passive pure
+(tunnel ou plein champ non chauffé et non éclairé) pour le reste du cycle — la « chaleur au
+démarrage, abri passif ensuite » plutôt qu'un chauffage continu. Aucune des sources ouvertes cette
+fois-ci ne chiffre un gain de rendement ou de température précis pour ce schéma en climat
+océanique doux (contrairement aux °F par épaisseur de voile déjà chiffrés pour le climat tempéré
+continental dans `15-pleine-terre-et-sol/sources.md`) — gap à combler par une prochaine recherche
+ciblée sur un essai contrôlé serre froide vs plein champ en climat atlantique.
+
+**Le Pays basque, le contre-exemple qui montre que ça marche — mais qui se fragilise.** Le
+[syndicat AOP Piment d'Espelette](https://www.pimentdespelette.com/espelette-pepper/?lang=en) cultive
+en plein champ sans irrigation (interdite un mois après plantation et après le 15 juillet, le
+cahier des charges comptant sur la pluie océanique) ; mais le document officiel
+[INAO 2021](https://extranet.inao.gouv.fr/fichier/COMNAT-CST-20211122-Questions-diverses-Piment-Espelette.pdf)
+montre que le rendement moyen par pied est tombé à **364 g/pied**, son plus bas niveau en cinq ans,
+la baisse touchant précisément juillet-août — preuve chiffrée que le modèle « climat océanique =
+pluie suffisante » se fragilise avec le changement climatique, au point qu'une expérimentation
+d'irrigation est en cours depuis 2021.
+
+**Variétés prouvées dehors au Royaume-Uni et en Bretagne : peu de nouveauté par rapport à ce qui
+est déjà cité.** Au-delà de l'essai RHS 2023 déjà cité au domaine 15 (Apache F1, Fuego, Hungarian
+Hot Wax, Hot Thai, Radiance, Reggae, Spangles), cette recherche ajoute des variétés recommandées par
+des praticiens (non des essais contrôlés) : Twilight, Aji Limon, Firecracker, Thai Hot, Apache,
+Ring of Fire (South Devon Chilli Farm) ; Demon Red, Fiesta, Filus Blue (Allotment & Gardens) ; le
+Dorset Naga, sélectionné et cultivé en tunnel non chauffé dans le Dorset par Sea Spring Seeds ; le
+Gorria basque, dont [le seuil de rusticité (0 °C, arrêt de végétation dès 9 °C)](https://www.laboiteagraines.com/boutique/legumes/piments/piment-gorria-type-espelette-bio/)
+est maintenant sourcé (il était mentionné sans URL dans la synthèse de la recherche « angle 4 »
+ci-dessus).
+
+**Humidité et maladies fongiques : la nuance qui manque au brief.** [Elad et al. 2007](https://doi.org/10.1094/PHYTO-97-7-0813)
+montre que l'oïdium (*Leveillula taurica*) n'est pas déclenché par l'humidité seule : les infections
+les plus sévères combinent **10-15 °C et humidité relative diurne 85-95 %**, et une chaleur diurne
+réelle (> 25 °C) suffit à ralentir la maladie même sous forte humidité — chauffer la nuit ou fermer
+la serre le jour a réduit la maladie dans des essais commerciaux réels. [Massire et al. 2025](https://doi.org/10.1111/mpp.70128)
+confirme : la maladie est la plus destructrice « sous serre et dans les régions à journées chaudes
+et sèches alternant avec des nuits fraîches et humides » — exactement le motif d'un été océanique
+doux mal ventilé, à distinguer du simple conseil « aérer contre l'humidité ».
+
+**Aucune carte de rusticité ni essai contrôlé serre froide n'a été trouvé pour la Bretagne
+spécifiquement.** Ni la Chambre d'agriculture de Bretagne (guides réservés aux abonnés
+professionnels), ni Velt (Belgique, contenu d'atelier sans chiffres publiés) n'offrent de données
+chiffrées publiques comparables aux fiches britanniques, irlandaises ou basques — gap à noter pour
+une future recherche ciblée Bretagne/Belgique.
+
+## Recherche zones climatiques — méditerranéen nord (2026-09-18)
+
+Recherche ciblée pour la nouvelle page « Cultiver en climat méditerranéen nord (sud de la France,
+Italie, Espagne) » : instituts et extension des régions méditerranéennes (INRAE PACA, APREL, GRAB,
+Italie, Espagne, Grèce, Israël, Californie), publications primaires chaleur/ombrage/irrigation
+déficitaire/pourriture apicale, variétés traditionnelles de plein champ, calendriers Provence/Italie.
+Détail complet, PDF et images dans
+`cultiver-en-climat-mediterraneen-nord-sud-de-la-france-italie-espagne/sources.md` (32 sources, dont
+6 niveau A) ; compléments ajoutés à `../15-pleine-terre-et-sol/proteger-de-la-chaleur/sources.md` et
+`../23-diagnostic-lire-la-plante/coup-de-soleil-sur-les-fruits/sources.md` sans écraser l'existant.
+Budget : ~39 recherches web (dépassement du plafond de 30 fixé par la mission, signalé pour
+traçabilité), ~35 pages ouvertes (dans le budget de 70 WebFetch).
+
+**Six nouvelles publications de niveau A**, aucune déjà citée dans le domaine : Aloni, Karni & Rylski
+1995 (Volcani, STS et chute des fleurs par chaleur), Gerakari et al. 2025 (variétés-population
+grecques, CC BY), Ntanasi et al. 2025 (irrigation −40 % : perte de rendement de 0 à 33 % selon
+variété, Grèce/Italie, CC BY), Kim et al. 2023 (tolérance variétale à la chaleur, 13-78 % de perte de
+rendement selon génotype, Corée mais physiologie transposable, CC BY), Park, Kim & Kim 2025 (modèle
+de rendement : +3-5 °C → −31 à −53 % de rendement, seuil 35 °C, CC BY), Rai et al. 2026/CREA
+(protocole de stress hydrique standardisé, © OUP).
+
+### Ce qui manque ou contredit le brief de la page — 7 points
+
+1. **Le seuil de chute des fleurs varie de 32 à 35 °C selon la source** : la bibliographie déjà
+   citée dans ce domaine (Erickson & Markhart 2002, Aloni 2001) pointe 32-33 °C, mais deux sources
+   horticoles italiennes lues cette fois (giardinaggio.it, et par extension lesjardinschatelain.fr
+   pour la tomate) donnent 35 °C comme seuil de malformation/coup de soleil. Le brief de la page
+   utilise « au-dessus de 32 °C » : à documenter comme fourchette 32-35 °C plutôt qu'un seuil unique.
+2. **Aucun chiffre trouvé pour « ombrage de 30 % en juillet-août »** tel qu'annoncé dans le readme de
+   la page. Les études chiffrées disponibles au niveau du domaine parlent d'ombrage 25-40 % (Hassanien
+   2022, Égypte) ou de toit rétractable (Nguyen & Lantzke 2022, Australie) — aucune n'isole
+   spécifiquement un gain à 30 % pour le climat méditerranéen nord ; le pourcentage du brief semble
+   une valeur ronde non sourcée à ce stade.
+3. **Aucune preuve chiffrée trouvée pour les « deux vagues de récolte (juin et septembre-octobre) »**
+   du brief. Les recherches ciblées (calendrier de récolte, pause estivale) n'ont fait remonter que des
+   généralités (« récolte de juin à septembre », taille tardive pour rediriger l'énergie) — aucune
+   source n'a documenté explicitement un creux de production en plein été suivi d'une reprise
+   automnale pour le piment en climat méditerranéen ; à vérifier ou nuancer dans la page.
+4. **L'hivernage dehors en climat doux n'a pas de données de survie chiffrées trouvées** (taux de
+   survie, seuil de froid toléré en pleine terre protégée). Les sources d'hivernage identifiées
+   (déjà connues : Inferno Peppers) concernent l'hivernage **en pot rentré**, pas la survie en pleine
+   terre sous voile en climat méditerranéen doux comme l'annonce le readme de la page — gap à
+   combler par une recherche dédiée.
+5. **Calendrier PACA plus précoce que prévu** : deux sources indépendantes et concordantes (GRAB 2016,
+   PotagerFruitier) donnent un semis **début-mi-février** et une plantation **début avril-début mai**
+   en PACA/Occitanie/Corse, alors que le brief dit « plantation dès avril » — cohérent mais la fenêtre
+   de semis (janvier-février, 10-15 semaines avant plantation) mériterait d'être précisée dans la page.
+6. **Le Pimiento de Padrón n'est pas un exemple mais un contre-exemple méditerranéen** : les données
+   institutionnelles (MAPA/Horticultura 2006) montrent un climat de référence à l'opposé du
+   méditerranéen nord — 15 °C de moyenne annuelle, jamais sous 5 °C, forte humidité, faible amplitude
+   thermique — à utiliser comme contraste pédagogique (« même genre, climat inverse »), pas comme
+   variété « de plus » à citer sans nuance dans une page méditerranéenne.
+7. **Aucune source de terrain retrouvée pour la Sicile et la Calabre en pleine terre**, ni pour le
+   Ctifl/CREA sur les chiffres précis d'ombrage/irrigation méditerranéenne (pages consultées
+   renvoyaient des 403 ou du contenu générique grand public) : gap confirmé côté instituts
+   méditerranéens du sud de l'Italie, à reprendre dans un prochain lot avec plus de budget WebFetch
+   ciblé sur les PDF institutionnels (CREA, disciplinari IGP régionaux).

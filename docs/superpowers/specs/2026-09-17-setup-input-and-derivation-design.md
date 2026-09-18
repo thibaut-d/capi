@@ -121,9 +121,18 @@ quotidien « Données climatologiques de base » de Météo-France sur data.gouv
 Etalab 2.0 (réutilisation commerciale permise), station × jour ; un script du dépôt l'agrège en
 normales 1991-2020 par station (dates moyennes de dernière et première gelée, jours de gel, mois à
 nuits > 12 °C, degrés-jours base 10 °C) vers
-`refs/climate/fr.json`, avec la station la plus proche affichée à l'utilisateur ; les autres pays suivent le
-même format à partir de leurs données ouvertes (DWD, Met Office, AEMET, ECCC, NOAA… licences à
-vérifier une à une). Les fiches FICHECLIM
+`refs/climate/fr.json`, avec la station la plus proche affichée à l'utilisateur. **Couverture retenue
+(inventaire du 2026-09-18, [climate-data-notes.md](../../content/climate-data-notes.md))** : zone
+= Köppen-Geiger Beck et al. 2023 (CC BY 4.0) recadrée sur l'Europe et le Canada ; normales
+nationales ouvertes et commercialement réutilisables pour FR (Etalab), DE (DWD), UK (HadUK-Grid,
+OGL v3), BE (IRM), NL (KNMI), ES (AEMET), NO (MET), FI (FMI), DK (DMI) ; Canada via les produits
+AAFC/ECCC (degrés-jours base 10 °C, jours sans gel, rusticité 1991-2020, Licence du gouvernement
+ouvert — fiches open.canada.ca, pas l'outil climate.weather.gc.ca) ; filet pan-européen pour l'Italie
+(SCIA/ISPRA interdit la redistribution), la Suisse, l'Autriche, la Suède et tout pays non confirmé :
+normales calculées une fois hors ligne depuis ERA5-Land / AgERA5 (Copernicus, CC BY depuis 2025),
+seul le JSON dérivé est livré. Jamais embarqués : WorldClim (non commercial), E-OBS (recherche),
+Open-Meteo (CGU ambiguës). Les cartes de rusticité canadiennes 2025 ont relevé les zones de 0,5 à
+2 rangs : ne pas utiliser d'anciennes cartes. Les fiches FICHECLIM
 de Météo-France ne sont pas redistribuables et Infoclimat restreint l'usage commercial : ni l'une
 ni l'autre n'est embarquée. L'écart intra-régional est réel (Le Puy 104 jours de gel par an,
 Aurillac 71, Clermont-Ferrand 56) : la bande d'altitude n'est pas facultative. Une source en ligne
