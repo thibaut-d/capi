@@ -674,3 +674,86 @@ Ce que le reste du monde impose à la typologie ([climate-zones.md](climate-zone
 | Bangalore | IN | 3279 / 5331 | 12 / 9 | 22.1 | 16.1 | 34.1 | 1078 / 974 | E1 × H0 | nuits chaudes, mousson / été très humide | 14 Tropical d'altitude — plateau du Deccan à 920 m : jamais froid (16 °C), jamais très chaud (22 °C) — variante chaude du tropical d'altitude, le climat idéal du piment |
 | Chennai | IN | 4486 / 7019 | 12 / 12 | 28.2 | 21.5 | 37.3 | 1377 / 797 | E0 × H0 | nuits > 24 °C | 11 Tropical de plaine — tropical côtier, mousson du nord-est en automne (normales IMD 1991-2020 via Wikipédia FR) |
 | Singapour | SG | 3898 / 6492 | 12 / 12 | 25.7 | 24.3 | 32.4 | 2113 / 1051 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 Tropical de plaine — équatorial, 2 100 mm sans mois sec |
+
+## Amérique centrale et du Sud : densification (2026-09-19)
+
+56 villes de plus, du nord du Mexique à la Patagonie, pour l'étude détaillée de l'Amérique latine
+(marché hispanophone et lusophone, berceau des *Capsicum*) — 356 villes de référence au total.
+
+| Ville | Pays | GDD été / an | mois Tn ≥ 12 / ≥ 18 | Tn chaud | Tn froid | Tx max | P an (mm) / mois secs | Cases | Modificateurs | Zone |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Rosario | AR | 2436 / 2821 | 7 / 1 | 18.7 | 4.9 | 30.9 | 1054 / 2 | E1 × H1 | mousson / été très humide | 1 Méditerranéen littoral — E1 × H1 limite (4,9) |
+| Tijuana | MX | 2155 / 2857 | 6 / 0 | 17.5 | 6.9 | 28.1 | 231 / 7 | E1 × H0 | aride | 1 Méditerranéen littoral — méditerranéen sec (231 mm) |
+| Neuquén | AR | 2024 / 2075 | 3 / 0 | 15.9 | 0.5 | 32.1 | 212 / 11 | E1 × H1 | aride | 2 Subtropical humide et méditerranéen intérieur — aride (212 mm), E1 × H1 |
+| Salta | AR | 2118 / 2511 | 7 / 0 | 16.8 | 2.9 | 28.4 | 738 / 6 | E1 × H1 | — | 2 Subtropical humide et méditerranéen intérieur — 1 200 m, E1 × H1 |
+| Tarija | BO | 2148 / 2903 | 5 / 0 | 14.7 | 2.5 | 27.5 | 584 / 6 | E1 × H1 | nuits fraîches | 2 Subtropical humide et méditerranéen intérieur — 1 850 m, hiver frais : E1 × H1 |
+| Tucumán | AR | 2799 / 3556 | 7 / 4 | 20.3 | 6.9 | 31.3 | 1010 / 5 | E1 × H0 | mousson / été très humide | 2 Subtropical humide et méditerranéen intérieur — subtropical à hiver frais |
+| Florianópolis | BR | 2856 / 4058 | 12 / 6 | 21.7 | 12.9 | 29.5 | 1766 / 0 | T × H0 | nuits chaudes, mousson / été très humide | 2 Subtropical humide et méditerranéen intérieur (chaude) — E1 × H0-H1 (12,9), subtropical humide |
+| Mar del Plata | AR | 1529 / 1584 | 4 / 0 | 14.5 | 3.2 | 26.4 | 946 / 0 | E2 × H1 | nuits fraîches | 3 Océanique à été doux — océanique à été doux |
+| Caxias do Sul | BR | 1951 / 2455 | 7 / 0 | 17.4 | 8.7 | 26.6 | 1803 / 0 | T × H0 | mousson / été très humide | 4 Tempéré de plaine (douce) — 800 m, E2 × H0 (8,7), 1 800 mm : le sud du Brésil à hiver frais |
+| Osorno | CL | 742 / 742 | 0 / 0 | 8.7 | 3.2 | 23.1 | 1236 / 0 | T × H1 | nuits fraîches, gel occasionnel | 5 Océanique frais (fraîche) — E3 × H1 océanique frais, 1 236 mm |
+| Comodoro Rivadavia | AR | 1381 / 1387 | 3 / 0 | 13.5 | 2.7 | 26.3 | 258 / 9 | E2 × H1 | nuits fraîches, aride | 5 Océanique frais — Patagonie côtière, venteuse, aride |
+| Bucaramanga | CO | 2758 / 4769 | 12 / 12 | 19.7 | 19 | 28.7 | 1276 / 0 | E0 × H0 | — | 11 Tropical de plaine |
+| Cali | CO | 2987 / 5082 | 12 / 12 | 19.3 | 18.5 | 31.1 | 876 / 1 | E0 × H0 | — | 11 Tropical de plaine |
+| Veracruz | MX | 3675 / 5615 | 12 / 12 | 24.8 | 18.4 | 31.4 | 1564 / 3 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 Tropical de plaine |
+| Salvador | BR | 3500 / 5678 | 12 / 12 | 24.1 | 21 | 31.1 | 1833 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 Tropical de plaine |
+| San Pedro Sula | HN | 3684 / 5852 | 12 / 12 | 23.8 | 19.8 | 35.2 | 1173 / 0 | E0 × H0 | nuits chaudes | 11 Tropical de plaine |
+| Guayaquil | EC | 3423 / 5988 | 12 / 12 | 22.9 | 20.3 | 32.2 | 1186 / 6 | E0 × H0 | nuits chaudes | 11 Tropical de plaine |
+| Belém | BR | 3629 / 6139 | 12 / 12 | 23.4 | 22.8 | 33.2 | 3308 / 0 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 Tropical de plaine |
+| Cayenne | GF | 3650 / 6169 | 12 / 12 | 23.8 | 22.4 | 32.5 | 3488 / 0 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 Tropical de plaine — 3 500 mm |
+| Iquitos | PE | 3620 / 6205 | 12 / 12 | 22.4 | 21.5 | 32.7 | 2915 / 0 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 Tropical de plaine |
+| Cancún | MX | 3969 / 6213 | 12 / 12 | 24.6 | 19.3 | 34.2 | 1295 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 Tropical de plaine |
+| Fortaleza | BR | 3677 / 6217 | 12 / 12 | 24.9 | 22.8 | 31.7 | 1584 / 4 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 Tropical de plaine |
+| Saint-Domingue | DO | 3813 / 6247 | 12 / 12 | 24.3 | 21.2 | 32.4 | 1482 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 Tropical de plaine |
+| San Juan | PR | 3868 / 6269 | 12 / 12 | 25.4 | 22.1 | 31.8 | 1520 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 Tropical de plaine |
+| Port-au-Prince | HT | 3847 / 6287 | 12 / 12 | 23.3 | 20.6 | 34.4 | 1295 / 1 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 Tropical de plaine |
+| Managua | NI | 3830 / 6394 | 12 / 12 | 23.7 | 21.2 | 35.1 | 1149 / 5 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 Tropical de plaine |
+| Kingston | JM | 4011 / 6579 | 12 / 12 | 26 | 22.8 | 33.1 | 874 / 4 | E0 × H0 | nuits > 24 °C | 11 Tropical de plaine |
+| Maracaibo | VE | 4060 / 6672 | 12 / 12 | 25.9 | 23.1 | 35.1 | 649 / 3 | E0 × H0 | nuits > 24 °C | 11 Tropical de plaine |
+| Barranquilla | CO | 4228 / 7079 | 12 / 12 | 25.1 | 23.8 | 33.5 | 920 / 4 | E0 × H0 | nuits > 24 °C | 11 Tropical de plaine |
+| Posadas | AR | 3166 / 4396 | 11 / 5 | 22.1 | 11.8 | 33 | 1873 / 0 | E1 × H0 | nuits chaudes, mousson / été très humide | 12 Subtropical chaud à hiver doux — Misiones, subtropical humide chaud |
+| Campo Grande | BR | 3114 / 4833 | 12 / 8 | 21.2 | 15.3 | 31.3 | 1455 / 0 | T × H0 | nuits chaudes, mousson / été très humide | 12 Subtropical chaud à hiver doux (chaude) — Cerrado (normales 1981-2010) |
+| San Salvador | SV | 3069 / 5125 | 12 / 10 | 20.9 | 17.5 | 33.2 | 1782 / 4 | T × H0 | mousson / été très humide | 12 Subtropical chaud à hiver doux (chaude) |
+| Goiânia | BR | 3054 / 5285 | 12 / 8 | 20.3 | 14.8 | 34 | 1611 / 3 | T × H0 | — | 12 Subtropical chaud à hiver doux (chaude) — Cerrado, saison sèche |
+| Tuxtla Gutiérrez | MX | 3625 / 5772 | 12 / 9 | 21.9 | 16.2 | 35.6 | 955 / 6 | T × H0 | nuits chaudes, mousson / été très humide | 12 Subtropical chaud à hiver doux (chaude) — dépression chaude du Chiapas |
+| Cuiabá | BR | 3408 / 6024 | 12 / 11 | 23.8 | 17.1 | 35.6 | 1516 / 3 | E1 × H0 | nuits chaudes | 12 Subtropical chaud à hiver doux — Pantanal, 36 °C |
+| Chihuahua | MX | 2954 / 3462 | 6 / 3 | 20.1 | 2.8 | 34.8 | 370 / 8 | E1 × H1 | — | 13 Aride et désertique — désert d'altitude (1 400 m), hiver H1 |
+| Hermosillo | MX | 4336 / 5724 | 9 / 6 | 26.2 | 9.8 | 41.9 | 345 / 9 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 Aride et désertique — désert de Sonora, 42 °C |
+| Huancayo | PE | 325 / 778 | 0 / 0 | 6.7 | 0.1 | 21.4 | 660 / 4 | T × H1 | nuits fraîches, gel occasionnel | 14 Tropical d'altitude (fraîche) — 3 300 m, T fraîche avec gel, 325 GDD d'été |
+| Pasto | CO | 654 / 1119 | 0 / 0 | 10 | 9.1 | 18 | 827 / 1 | T × H0 | nuits fraîches | 14 Tropical d'altitude (fraîche) — 2 500 m, T fraîche : nuits 9-10 toute l'année |
+| Toluca | MX | 1055 / 1247 | 0 / 0 | 8.8 | -0.4 | 25 | 981 / 5 | E3 × H1 | nuits fraîches, mousson / été très humide | 14 Tropical d'altitude — 2 680 m, T fraîche avec gel : le chile manzano |
+| La Serena | CL | 1278 / 1620 | 4 / 0 | 14.3 | 7.4 | 21.5 | 83 / 12 | T × H0 | nuits fraîches, aride | 14 Tropical d'altitude (douce) — côte à courant froid, aride (83 mm), T fraîche |
+| Arequipa | PE | 1051 / 1638 | 0 / 0 | 8.7 | 5.2 | 24.7 | 95 / 11 | T × H0 | nuits fraîches, aride | 14 Tropical d'altitude (fraîche) — 2 335 m, T fraîche et aride (95 mm) : le rocoto d'Arequipa sous irrigation |
+| Quetzaltenango | GT | 1192 / 1754 | 0 / 0 | 9.3 | 2.3 | 25.5 | 802 / 5 | T × H1 | nuits fraîches, gel occasionnel | 14 Tropical d'altitude (fraîche) — 2 330 m, T fraîche avec gel |
+| Sucre | BO | 892 / 1817 | 0 / 0 | 10.6 | 4.1 | 23.2 | 646 / 6 | T × H1 | nuits fraîches, gel occasionnel | 14 Tropical d'altitude (fraîche) — 2 800 m |
+| San Cristóbal de las Casas | MX | 1406 / 1989 | 0 / 0 | 11.9 | 5.1 | 24 | 1145 / 4 | T × H0 | nuits fraîches, mousson / été très humide | 14 Tropical d'altitude (fraîche) — 2 100 m, T fraîche |
+| Cuenca (EC) | EC | 1348 / 2095 | 0 / 0 | 11.4 | 9 | 22.2 | 876 / 2 | T × H0 | nuits fraîches | 14 Tropical d'altitude (fraîche) — 2 550 m, T fraîche |
+| Antofagasta | CL | 1759 / 2451 | 11 / 0 | 17.4 | 11.7 | 23.6 | 4 / 12 | T × H0 | aride | 14 Tropical d'altitude (douce) — désert côtier (4 mm), T douce |
+| Cochabamba | BO | 1259 / 2610 | 3 / 0 | 12.4 | 1.9 | 27.8 | 470 / 7 | E2 × H1 | nuits fraîches | 14 Tropical d'altitude — 2 550 m, T fraîche, sec |
+| Puebla | MX | 1956 / 2825 | 3 / 0 | 12.8 | 5.3 | 28.5 | 1045 / 6 | E2 × H0 | nuits fraîches, mousson / été très humide | 14 Tropical d'altitude — 2 135 m, T fraîche |
+| Querétaro | MX | 2259 / 3238 | 6 / 0 | 14.6 | 7.1 | 30.7 | 528 / 6 | E1 × H0 | nuits fraîches | 14 Tropical d'altitude — Bajío, 1 820 m, T douce |
+| Mérida (VE) | VE | 2189 / 3629 | 12 / 0 | 17 | 14.9 | 27.1 | 1536 / 0 | T × H0 | mousson / été très humide | 14 Tropical d'altitude (douce) — 1 600 m, T douce |
+| León (MX) | MX | 2601 / 3802 | 7 / 0 | 16.8 | 8.3 | 32.1 | 730 / 7 | E1 × H0 | — | 14 Tropical d'altitude — Bajío, 1 800 m, T douce |
+| Trujillo (PE) | PE | 2496 / 3880 | 12 / 4 | 20.4 | 15.2 | 28.2 | 22 / 12 | T × H0 | aride | 14 Tropical d'altitude (chaude) — côte à courant froid, aride (22 mm), T chaude — l'ají amarillo irrigué |
+| Belo Horizonte | BR | 2810 / 4403 | 12 / 7 | 20.2 | 15.2 | 29.1 | 1578 / 4 | T × H0 | mousson / été très humide | 14 Tropical d'altitude (chaude) — 850 m, T chaude |
+| Tegucigalpa | HN | 2934 / 4604 | 12 / 2 | 18.3 | 13.9 | 31.1 | 818 / 4 | T × H0 | — | 14 Tropical d'altitude (chaude) — 990 m, T chaude |
+| Caracas | VE | 3005 / 4899 | 12 / 10 | 21.2 | 17.3 | 29.4 | 1104 / 1 | T × H0 | nuits chaudes | 14 Tropical d'altitude (chaude) — 900 m, T chaude (nuits 17-21) |
+
+Ce que l'Amérique latine impose :
+
+- **La case T est redéfinie** : le critère « jamais moins de 6 °C » excluait à tort Toluca, Puebla,
+  Quetzaltenango, Huancayo, Cochabamba, Cuenca, Pasto — des hautes terres tropicales où il gèle
+  parfois mais où il n'y a pas de saison thermique. Nouvelle règle : **amplitude annuelle des
+  moyennes < 8 °C, jamais de vraie chaleur (Tn du mois chaud ≤ 22 °C), gel rare (Tn du mois froid ≥
+  0), pas tropical de plaine (moins de 12 mois à Tn ≥ 18)**. Modificateur « gel occasionnel » sous
+  5 °C. Trois variantes par la nuit du mois chaud : fraîche (< 14 °C : Toluca, Pasto, Huancayo,
+  Arequipa, Puebla, Cuenca), douce (14-18 : León, Querétaro, Mérida VE, Antofagasta), chaude (18-22 :
+  Caracas, Tegucigalpa, Belo Horizonte, Trujillo, Bangalore).
+- **Les côtes à courant froid** (Lima, Trujillo, Antofagasta, La Serena) sont T avec le modificateur
+  aride : sans saison, sans chaleur, sans pluie — l'ají amarillo et le rocoto d'Arequipa y sont
+  irrigués. La zone 14 s'élargit en « tropical d'altitude et côtes sans saison ».
+- **Le Bajío mexicain** (León, Querétaro, 1 800 m) et le Cerrado (Goiânia, Brasília) sont les grands
+  bassins de production : T douce ou subtropical chaud à saison sèche marquée (6-7 mois secs).
+- **Le cône Sud tempéré** se range sans nouvelle zone : Rosario et Buenos Aires en 1 (limite H1),
+  Mar del Plata en 3, Caxias do Sul en 4 (hiver à 8,7 °C), Osorno et Comodoro Rivadavia en 5,
+  Neuquén en 2 aride ; Tucumán, Salta, Posadas, Florianópolis en 2 ou 12.
