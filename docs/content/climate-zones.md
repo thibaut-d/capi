@@ -1,6 +1,6 @@
 # Zones climatiques du guide : la typologie mondiale
 
-Version 4 — 2026-09-19 : périmètre **mondial**, quatorze zones, densité de villes proportionnelle à la difficulté de culture et aux clients potentiels (v3 — 2026-09-18, complétée le 2026-09-19 (v2 : neuf zones sur les villes européennes ; v3 : dix zones après extension à 53 villes du Canada et des États-Unis, 49 villes européennes de plus, puis 30 villes de l'hémisphère Sud avec le calendrier inversé, et 13 villes du Japon — puis 98 villes du reste du monde avec les précipitations : 297 villes de référence). Fondée sur deux notes :
+Version 4 — 2026-09-19 : périmètre **mondial**, quatorze zones, densité de villes proportionnelle à la difficulté de culture et aux clients potentiels (v3 — 2026-09-18, complétée le 2026-09-19 (v2 : neuf zones sur les villes européennes ; v3 : dix zones après extension à 53 villes du Canada et des États-Unis, 49 villes européennes de plus, puis 30 villes de l'hémisphère Sud avec le calendrier inversé, et 13 villes du Japon — puis 98 villes du reste du monde avec les précipitations : 300 villes de référence). Fondée sur deux notes :
 [climate-typology-notes.md](climate-typology-notes.md) (systèmes de zonage, seuils du piment) et
 [climate-reference-cities.md](climate-reference-cities.md) (50 villes de référence chiffrées,
 [CSV](climate-reference-cities.csv)). Sources de données embarquables :
@@ -102,10 +102,10 @@ reconnaît. Exemples tirés du jeu de villes.
 | 8 | **Nordique et continental frais** | E3 × H2 (jours longs en Scandinavie) | Helsinki, Stockholm, Oslo, Malmö, Varsovie, Cracovie, Gdańsk, Riga, Vilnius, Tallinn, Berlin, Dresde, Stuttgart, Luxembourg ; Winnipeg, Regina, Saskatoon, Edmonton, Québec, Halifax, Fargo, Duluth, Portland (Maine) | été court et frais, jours de 17-19 h : serre courante, précoces seulement, modèle Fatalii |
 | 9 | **Subarctique et subpolaire** | E4 × H1-H2 | Rovaniemi, Oulu, Luleå, Tromsø, Trondheim, Bergen, Reykjavik, Inverness, Édimbourg, Belfast, Cork, Fairbanks, Anchorage, Whitehorse ; Calgary (1 045 m), Thunder Bay, St. John's, Yellowknife ; Sud : Puerto Montt, Invercargill, Queenstown, Bariloche, Punta Arenas, Ushuaia | intérieur ou serre ; dehors en pot par beau temps ; jamais de pleine terre |
 | 10 | **Continental à été chaud** | E1 × H2 | Chicago, Kansas City, St. Louis, Omaha, Salt Lake City ; Pékin, Séoul (mousson), Erevan (aride) ; en Europe : sud de l'Ukraine | toute variété mûrit dehors (nuits 20-22 °C), mais rentrer obligatoire en intérieur chauffé ; gel jusqu'en avril, dès octobre |
-| 11 | **Tropical de plaine** | E0 | Bangkok, Hô Chi Minh-Ville, Manille, Jakarta, Kuala Lumpur, Colombo, Lagos, Abidjan, Accra, Kinshasa, Dar es Salaam, Dakar, Panama, La Havane, Manaus, Recife, Rio, Honolulu, Papeete, Miami | pas de saison froide : semer selon les pluies, plante pérenne, chaleur et humidité (nuits > 24 °C, pollen), ravageurs et virus toute l'année ; ombrage, drainage |
+| 11 | **Tropical de plaine** | E0 | Bangkok, Hô Chi Minh-Ville, Manille, Jakarta, Singapour, Kuala Lumpur, Colombo, Chennai, Lagos, Abidjan, Accra, Kinshasa, Dar es Salaam, Dakar, Panama, La Havane, Manaus, Recife, Rio, Honolulu, Papeete, Miami | pas de saison froide : semer selon les pluies, plante pérenne, chaleur et humidité (nuits > 24 °C, pollen), ravageurs et virus toute l'année ; ombrage, drainage |
 | 12 | **Subtropical chaud à hiver doux** | E1 nuits > 24 °C × H0 (hiver 10-17 °C) | Canton, Hong Kong, Taipei, Hanoï, Chiang Mai, Yangon, Mumbai, Calcutta, Dacca, Delhi et Lahore (chaleur extrême), Monterrey, Mérida, Asunción, Santa Cruz, Nouméa, Houston, La Nouvelle-Orléans, Brisbane, Durban | l'été est trop chaud pour nouer : cultiver en saison fraîche (automne-hiver-printemps), ombrer l'été, mousson à drainer ; pérenne dehors |
 | 13 | **Aride et désertique** | modificateur aride dominant, E1 chaud × H0-H1 | Riyad, Dubaï, Le Caire, Marrakech, Téhéran, Karachi, Phoenix, Las Vegas ; Lima (aride frais) | tout dépend de l'eau : goutte-à-goutte, paillage, ombrage 40-50 %, sel ; culture d'hiver là où l'été dépasse 38 °C |
-| 14 | **Tropical d'altitude** | T (× H0-H1) | frais (nuits < 14 °C) : Bogotá, Quito, Cusco, Mexico, Addis-Abeba ; doux (14-18 °C) : Nairobi, Guatemala, Medellín, San José, Kampala, São Paulo, Curitiba, Brasília, Antananarivo, Harare, Kunming, Guadalajara, Oaxaca, Windhoek | croissance toute l'année mais lente, nuits fraîches permanentes en variante froide (nouaison, fruits déformés : *C. pubescens* est chez lui), saison sèche à irriguer, pluies à drainer ; serre froide utile en altitude |
+| 14 | **Tropical d'altitude** | T (× H0-H1) | frais (nuits < 14 °C) : Bogotá, Quito, Cusco, Mexico, Addis-Abeba ; doux (14-18 °C) : Nairobi, Guatemala, Medellín, San José, Kampala, São Paulo, Curitiba, Brasília, Antananarivo, Harare, Kunming, Guadalajara, Oaxaca, Windhoek ; chaud (16-22 °C, jamais froid) : Bangalore | croissance toute l'année mais lente, nuits fraîches permanentes en variante froide (nouaison, fruits déformés : *C. pubescens* est chez lui), saison sèche à irriguer, pluies à drainer ; serre froide utile en altitude |
 
 Ce que la version 1 mélangeait : « tempéré continental » réunissait Paris (Cfb, hiver doux) et
 Munich/Prague (limite Dfb) — même case été, ils restent ensemble ; « nordique continental » réunissait
@@ -198,8 +198,8 @@ y pousse seul, la difficulté est phytosanitaire).
   Budapest et 1 206 pour Montréal) ; saison sans gel estimée par le passage de la Tn mensuelle à
   4 °C, biaisée long d'environ 30 jours pour les villes continentales — seules les comparaisons
   relatives comptent.
-- Bangalore, Chennai et Singapour n'ont pas de tableau lisible sur Wikipédia ; Harare est en normales
-  1961-1990.
+- Harare est en normales 1961-1990 ; Chennai vient de Wikipédia FR (IMD 1991-2020), la page EN n'ayant
+  plus de tableau.
 - Les seuils de l'axe eau (300 mm, 9 mois secs, 800 mm d'été) sont posés à la main sur le jeu de
   villes ; à confronter aux classifications d'aridité (indice de Martonne, UNEP) et à la pratique.
 - Le cas T « tropical d'altitude » est défini par des seuils thermiques (jamais < 6 °C, jamais ≥ 18 °C

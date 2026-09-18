@@ -540,8 +540,11 @@ Ce que le Japon montre :
 98 villes de Russie, d'Asie centrale, du Proche-Orient, d'Afrique, d'Asie du Sud et de l'Est, d'Asie
 du Sud-Est, d'Amérique latine et du Pacifique, avec les **précipitations** cette fois (pluie annuelle,
 pluie de la saison chaude, mois secs < 30 mm), pour couvrir le monde entier — moins dense là où le
-piment pousse tout seul, comme demandé. Non trouvées (tableau absent ou illisible) : Bangalore,
-Chennai, Singapour. Nouvelles colonnes du CSV : `gdd_annuel`, `mois_tn_sup_18C`,
+piment pousse tout seul, comme demandé. Bangalore (modèle EN « Bengaluru Weather box »), Chennai (Wikipédia FR, normales IMD 1991-2020 —
+la page EN n'a plus de tableau) et Singapour (modèle EN) ont été complétées le 2026-09-19 :
+Chennai et Singapour sont E0 (zone 11) ; Bangalore, à 920 m sur le Deccan, n'est jamais froide
+(16 °C) ni très chaude (22 °C la nuit) — variante chaude du tropical d'altitude (zone 14), le climat
+idéal du piment. Nouvelles colonnes du CSV : `gdd_annuel`, `mois_tn_sup_18C`,
 `pluie_annuelle_mm`, `pluie_ete_mm`, `mois_secs_lt30mm`, `cases`, `modificateurs`.
 
 | Ville | Pays | GDD été / an | mois Tn ≥ 12 / ≥ 18 | Tn chaud | Tn froid | Tx max | P an / été (mm) | Cases | Modificateurs | Zone |
@@ -665,3 +668,9 @@ Ce que le reste du monde impose à la typologie ([climate-zones.md](climate-zone
   Moscou, Kazan, Novossibirsk, Vladivostok en 8 ; Harbin, Shenyang, Almaty, Ürümqi en 7 ; Pékin, Séoul,
   Erevan en 10 ; Istanbul, Shanghai, Wuhan, Chengdu, Busan, Krasnodar, Tbilissi en 2 ; Tel Aviv,
   Beyrouth, Tunis, Alger, Casablanca, Izmir en 1 ; Erzurum, Lhassa, La Paz en 9.
+
+| Ville | Pays | GDD été / an | mois Tn ≥ 12 / ≥ 18 | Tn chaud | Tn froid | Tx max | P an / été (mm) | Cases | Modificateurs | Zone |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bangalore | IN | 3279 / 5331 | 12 / 9 | 22.1 | 16.1 | 34.1 | 1078 / 974 | E1 × H0 | nuits chaudes, mousson / été très humide | 14 Tropical d'altitude — plateau du Deccan à 920 m : jamais froid (16 °C), jamais très chaud (22 °C) — variante chaude du tropical d'altitude, le climat idéal du piment |
+| Chennai | IN | 4486 / 7019 | 12 / 12 | 28.2 | 21.5 | 37.3 | 1377 / 797 | E0 × H0 | nuits > 24 °C | 11 Tropical de plaine — tropical côtier, mousson du nord-est en automne (normales IMD 1991-2020 via Wikipédia FR) |
+| Singapour | SG | 3898 / 6492 | 12 / 12 | 25.7 | 24.3 | 32.4 | 2113 / 1051 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 Tropical de plaine — équatorial, 2 100 mm sans mois sec |
