@@ -1,4 +1,4 @@
-# Cultiver en climat océanique à été doux (Bordeaux, Pays basque, Galice, Londres)
+# Cultiver en climat océanique à été doux (Bordeaux, Pays basque, Galice, Nantes)
 
 Domaine 7 — Température, humidité et climat · niveau 1 (débutant, l'enfant) · portée piment
 

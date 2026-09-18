@@ -32,9 +32,9 @@
 | [Les zones de culture du piment en Europe et au Canada : neuf climats](les-zones-de-culture-du-piment-en-europe-et-au-canada-neuf-climats/readme.md) | 1 | 🌶 |  |
 | [Cultiver en climat méditerranéen littoral (Nice, Palerme, Athènes, Split)](cultiver-en-climat-mediterraneen-littoral-nice-palerme-athenes-split/readme.md) | 1 | 🌶 |  |
 | [Cultiver en climat méditerranéen intérieur et subtropical humide (Marseille, Rome, Madrid, plaine du Pô)](cultiver-en-climat-mediterraneen-interieur-et-subtropical-humide-marseille-rome-madrid-plaine-du-po/readme.md) | 1 | 🌶 |  |
-| [Cultiver en climat océanique à été doux (Bordeaux, Pays basque, Galice, Londres)](cultiver-en-climat-oceanique-a-ete-doux-bordeaux-pays-basque-galice-londres/readme.md) | 1 | 🌶 |  |
+| [Cultiver en climat océanique à été doux (Bordeaux, Pays basque, Galice, Nantes)](cultiver-en-climat-oceanique-a-ete-doux-bordeaux-pays-basque-galice-nantes/readme.md) | 1 | 🌶 |  |
 | [Cultiver en climat tempéré de plaine (Paris, Lyon, Alsace, Allemagne, Suisse, Autriche)](cultiver-en-climat-tempere-de-plaine-paris-lyon-alsace-allemagne-suisse-autriche/readme.md) | 1 | 🌶 |  |
-| [Cultiver en climat océanique frais (Bretagne, Angleterre de l'ouest, Irlande, Belgique côtière)](cultiver-en-climat-oceanique-frais-bretagne-angleterre-de-l-ouest-irlande-belgique-cotiere/readme.md) | 1 | 🌶 |  |
+| [Cultiver en climat océanique frais (Bretagne, Angleterre, Irlande, Belgique côtière)](cultiver-en-climat-oceanique-frais-bretagne-angleterre-irlande-belgique-cotiere/readme.md) | 1 | 🌶 |  |
 | [Cultiver en moyenne montagne (Massif central, Vosges, Jura, Préalpes)](cultiver-en-moyenne-montagne-massif-central-vosges-jura-prealpes/readme.md) | 1 | 🌶 |  |
 | [Cultiver en climat continental à été chaud et court (Québec, Ontario, Minnesota)](cultiver-en-climat-continental-a-ete-chaud-et-court-quebec-ontario-minnesota/readme.md) | 1 | 🌶 |  |
 | [Cultiver en climat nordique (Scandinavie, Baltique, Pologne, Prairies)](cultiver-en-climat-nordique-scandinavie-baltique-pologne-prairies/readme.md) | 1 | 🌶 |  |
