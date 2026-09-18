@@ -25,6 +25,10 @@ final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `d
   [docs/content/latin-america-notes.md](../docs/content/latin-america-notes.md) ; ses trous :
   Équateur (INIAP), Salvador, Honduras, Haïti, Panama, Cuba, République dominicaine, Paraguay,
   Uruguay, Misiones, Patagonie ; PDF INIFAP et FIA illisibles ; SciELO Colombie refusé.
+  Recensement des **semenciers-producteurs de piment en Europe et au Royaume-Uni** (2026-09-19,
+  ≈ 45 URL, 25 producteurs qui cultivent leurs graines + 12 grands revendeurs, zones d'expédition
+  post-Brexit) : `guide/varietes/sources.md` et catalogue § 3 quater ; inaccessibles :
+  Pepperworld Hot Shop, seminka-chilli.cz, mopeppers.at.
 
 Voir aussi `ideas/` (boîte d'entrée du propriétaire) et
 [docs/content/sources-catalogue.md](../docs/content/sources-catalogue.md) (catalogue des sites de référence).

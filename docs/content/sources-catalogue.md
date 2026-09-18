@@ -118,6 +118,33 @@ publications. Prochains lots : mêmes règles (DOI résolu, notice lue, droits n
 thèmes encore vides : VPD chiffré, photopériode classique, substrats coco/perlite comparés, maturation et
 couleur (capsanthine × température), volume racinaire × variété, hivernage.
 
+### 3 quater. Semenciers-producteurs de piment en Europe et au Royaume-Uni (2026-09-19)
+
+Qui, comme Fatalii, **cultive lui-même** les piments dont il vend les graines ? Recherche par pays
+(≈ 45 URL ouvertes), détail, droits et zones d'expédition dans
+`sources/guide/varietes/sources.md` (section du même nom). Ce sont des sources de **noms, de
+disponibilité et de retours de culture** (niveau D de la hiérarchie), jamais de chiffres pour le
+moteur. Depuis le Brexit, la plupart des semenciers britanniques n'expédient plus vers l'UE
+(Sea Spring, Simpson's) ; Red Dragon, ChilliChump et The Chilli Pepper Co. expédient encore à
+l'international.
+
+| Source | Fiabilité | Couvre bien | Ce qu'on en prend | Prudence |
+| --- | --- | --- | --- | --- |
+| [Sea Spring Seeds](https://seaspringseeds.co.uk/vegetable-seeds-2/) (Dorset) · [Victoriana Nursery](https://www.victoriananursery.co.uk/Chilli_Pepper_Seeds/) (Kent) · [The Real Seed Catalogue](https://www.realseeds.co.uk/hotpeppers.html) (pays de Galles) | ★★★ | obtenteurs britanniques : **Dorset Naga** (Michaud, droits d'obtenteur 2009), Fat Bird, Pot Black ; variétés population produites à 50 % sur place, **Nigel's Outdoors Chilli** qui mûrit dehors au pays de Galles, trois rocotos | « Comment naît une variété », F1 / population, climat frais et saison courte | Royaume-Uni seulement pour Sea Spring ; Real Seeds ne précise pas ses zones |
+| [South Devon Chilli Farm](https://southdevonchillifarm.co.uk/collections/chilli-seeds) · [Red Dragon Seeds](https://www.reddragonseeds.co.uk/) · [ChilliChump Seeds](https://chillichumpseeds.com/) · [Sow Diverse](https://sowdiverse.ie/collections/peppers) (Cork) | ★★ | fermes qui récoltent et testent leurs graines (100+ variétés Devon, ≈ 100 Lincolnshire, rares au pays de Galles du Sud, « Irish grown ») | disponibilité au Royaume-Uni et en Irlande, lien vidéos ChilliChump ↔ catalogue | photos produit © ; descriptions commerciales |
+| [CoqHot](https://www.coqhot.com/) (Nantes) · [Passion Piment](https://www.passionpiment.com/) (La Réunion) · [Inferno Peppers](https://www.inferno-peppers.fr/categories/graines) (Marne) | ★★ | 210+ variétés cultivées en France, reproductibles ; culture tropicale insulaire (zone E) ; plants sans pesticide | référentiel francophone de variétés, disponibilité France/UE | « germination garantie » et viabilité « 3-5 ans » sont des annonces ; Inferno ne dit pas d'où viennent ses graines |
+| [Dreschflegel](https://dreschflegel-saatgut.de/fruchtgemuese-obst/paprika-peperoni-chili-co) (DE, coopérative bio) · [Chilibaron](https://chilibaron.ch/) (Hirzel, CH) · [Rühlemann's](https://www.kraeuter-und-duftpflanzen.de/wuerzkraeuter/chili) (DE) | ★★★ / ★★ | semences population 100 % bio, producteur nommé par variété, 28 pays livrés ; 300+ graines et 70 plants suisses depuis 2010 ; pépinière allemande de référence (30 variétés) | « Variété population », « Faire ses graines », climat continental | Rühlemann's ne livre plus hors Allemagne ; Chilibaron n'affiche que la Suisse |
+| [DiavoloPiccante](https://diavolopiccante.it/) (Rome) · [Faddas Pepper Seeds](https://chilliseedscollection.onlineweb.shop/) (Sardaigne) | ★★ | azienda agricola qui cultive ses graines ; petit obtenteur qui croise à la main avec passeport phytosanitaire | « Croiser deux variétés », disponibilité Italie/UE | catalogues sans données de culture |
+| [Peperhof](https://peperhof.be/) · [Kwekerij KWEEK](https://kwekerijkweek.be/collections/peper-zaden) (Belgique) | ★★ | graines de 3 saisons max, passeport FAVV, test ToBRFV ; 10 piments cultivés **en plein air sans serre** en Belgique | traçabilité d'un micro-producteur ; collection saison courte / climat océanique | petits catalogues |
+| [ChiliLovers.nu](https://chililovers.nu/) (Åstorp) · [Svenskafrön.se](https://xn--svenskafrn-mcb.se/produkt-kategori/chilifroer/) · [Runåbergs fröer](https://www.runabergsfroer.se/?m=193) (Suède) | ★★★ / ★★ | 390+ variétés de leur ferme et livre *Älska Chili* ; plusieurs centaines de variétés « odlade i Sverige » ; semences bio testées pour le Nord, en partie multipliées sur place | climat nordique, avec Tummelsta et Fatalii | zones d'expédition non précisées (Runåbergs : Suède) |
+| [Gorol Chilli](https://www.gorolchilli.cz/) (Beskides, CZ) · [Pali2Razy](https://pali2razy.pl/nasiona-chilli/) (PL) | ★★★ / ★ | 400+ variétés de production propre en isolement, 1 500 testées, tests virologiques annuels ; graines maison de superhots | Europe centrale continentale | Pali2Razy petit et peu documenté |
+| Revendeurs à grand catalogue : [Pepperworld Hot Shop](https://pepperworld.com/25-jahre-pepperworld-hot-shop-von-der-idee-zur-institution/) (600+, Zoschke) · [Chili Food](https://www.chili-shop24.de/chili-zucht/chili-samen/) (≈ 3 000) · [Magic Garden Seeds](https://www.magicgardenseeds.com/) · [Capsicums.fr](https://www.capsicums.fr/graines-plants-de-piments/) (200+) · [The Chilli Pepper Co.](https://www.chileseeds.co.uk/) · [World of Chillies](https://www.worldofchillies.com/chilli-seeds/) · [Simpson's Seeds](https://www.simpsonsseeds.co.uk/) · [Bjarne's](https://www.barney.dk/produkt-kategori/chili-froe/) (983) · [Peperzaden.nl](https://peperzaden.nl/) · [Vreeken's](https://www.vreeken.nl/) (1926) | ★ / ★★ | noms commerciaux, disponibilité par pays, classements par piquant et par espèce | repérer un nom de cultivar, vérifier qu'une variété se trouve en Europe | pas des producteurs ; la boutique Pepperworld renvoie 403 aux agents |
+
+Inaccessibles ou hors sujet : `seminka-chilli.cz` (Novopacká chilli farma, 403), `mopeppers.at`, Upton
+Cheyney, Edible Ornamentals ; Peperita, Chili Klaus, Cascina Beneficio, Dartmoor Chilli Farm ne
+vendent pas de graines. Trous : Portugal, Espagne continentale, Norvège, Hongrie, Autriche.
+Correction : The Hippy Seed Company est australien, pas britannique.
+
 ## 4. Sources francophones
 
 | Source | Fiabilité | Couvre bien | Ce qu'on en prend | Prudence |
@@ -126,9 +153,9 @@ couleur (capsanthine × température), volume racinaire × variété, hivernage.
 | [Inferno Peppers — hivernage](https://www.inferno-peppers.fr/hivernage-piment) | ★★ | hivernage : pièce lumineuse hors gel, taille aux deux tiers, arrosage minimal, redémarrage au printemps | la page Hiverner un piment | — |
 | [Potager Maestro](https://potagermaestro.fr/culture-piments-guide-complet-semis-plantation-recolte/), [Croque Pousse (intérieur)](https://www.croquepousse.com/culture-piment-interieur/), [Pimento Momentum](https://pimentomomentum.com/blogs/infos/cultiver-le-piment-guide-debutant), [Terre Vivante](https://www.terrevivante.org/contenu/culture-piment-varietes-plantation-entretien-recolte/), [France Serres](https://www.france-serres.com/blog/culture/piment-poivron), [COMPO](https://www.compo.be/fr/conseil/plantes/herbes-aromatiques-fruits-legumes/piment) | ★ | guides grand public en français : calendrier (semis janvier–mars, 4–6 mois avant récolte), voile d'hivernage, trempage 24 h, culture d'intérieur | formulations françaises courantes, calendrier métropole | généralistes ; Terre Vivante est la plus solide (bio, climat français) |
 
-À explorer : forums francophones (Piments & Cie, groupes Facebook « Piments passion »), Semillas La
-Palma (catalogue de variétés, es/en), Pépinières et grainetiers français pour le référentiel de
-variétés.
+À explorer : forums francophones (Piments & Cie, groupes Facebook « Piments passion »). Semillas La
+Palma opère désormais sous `semillas.de` et les grainetiers-producteurs français (CoqHot, Passion
+Piment, Inferno Peppers, Capsicums.fr) sont recensés en 3 quater.
 
 ## 5. Ce que la revue a révélé (report dans le plan v1.1)
 

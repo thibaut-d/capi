@@ -45,7 +45,7 @@ d'origine documentée pour les variétés qui ont une histoire connue. Toutes le
   · Ce qu'on y prend : tableau par cultivar avec espèce, SHU, origine géographique, taille du fruit,
     description culinaire — bonne base de recoupement, incomplète pour les cultivars récents/de niche.
 
-- [The Hippy Seed Company](https://thehippyseedcompany.com/) — grainetier (Royaume-Uni, anglais)
+- [The Hippy Seed Company](https://thehippyseedcompany.com/) — grainetier-producteur (Australie, anglais ; expédie dans le monde entier — corrigé le 2026-09-19 : ce n'est pas un vendeur britannique)
   · Droits : **inspiration seule** (aucune mention de copyright/licence trouvée, à traiter comme © par défaut)
   · Pages : sources transversales, variétés rares/superhots
   · Ce qu'on y prend : catalogue de plus de 600 variétés de graines de piment, avec photos produit par
@@ -478,3 +478,142 @@ ici, seule la synthèse variétale.
 6. **L'ají del monte argentin (*C. chacoense*) est un piment sauvage documenté scientifiquement (2025, CC BY-NC), pas une simple curiosité de bord de route** : germoplasme collecté sur 20 populations et cinq départements de Catamarca, avec des données écologiques précises (altitude, densité, espèces associées) — matériau exploitable pour une fiche variété rigoureuse plutôt qu'une simple mention anecdotique du nom « puta parió ».
 7. **Aucune variété paraguayenne ou uruguayenne n'a de fiche technique institutionnelle ouverte et chiffrée** dans le budget de cette recherche (IPTA et INIA Uruguay tous deux inaccessibles en accès direct pour leurs publications sur l'ají/morrón) — à traiter avec prudence, ces deux pays restant les moins bien documentés du cône Sud pour l'instant.
 8. **Le jardinage amateur du piment en pot au Brésil et en Argentine converge sur les mêmes repères malgré des climats différents** : semis en fin d'hiver/entrée du printemps, seuil de 18 °C avant sortie, pot ≥ 20-30 cm de profondeur, récolte fréquente pour prolonger la production — mais seul le Brésil documente une culture en pot **toute l'année** (Rio, climat tropical de plaine E0) alors que l'Argentine (Buenos Aires, zone méditerranéenne littorale H0 mais avec un hiver frais net) traite le piment comme une culture de printemps-été qu'on peut simplement protéger, pas faire fructifier en hiver.
+
+## Semenciers-producteurs de piment en Europe et au Royaume-Uni (2026-09-19)
+
+Recherche ciblée : qui, en Europe et au Royaume-Uni, **cultive lui-même** les piments dont il vend
+les graines, à la manière de Fatalii ? Recherches web par pays (en, fr, de, it, es, nl, sv, da, cs,
+pl, hu, fi), ≈ 45 URL ouvertes avec WebFetch avant citation, droits relevés sur chaque page. Trois
+groupes : **A** producteurs-sélectionneurs (graines de leur propre culture, souvent variétés propres) ;
+**B** grands catalogues revendeurs (utiles pour les noms et la disponibilité, pas des producteurs) ;
+**C** sites tentés sans succès ou qui ne vendent pas de graines. Les droits sont partout
+**inspiration seule** (© du vendeur) sauf mention contraire ; les photos produit ne sont jamais
+réutilisables. Déjà cités plus haut et non répétés : Fatalii Seeds (FI), Tummelsta Chili (SE),
+Semillas.de / ex-Semillas La Palma (ES), Kokopelli (FR), Welsh Dragon Chilli (UK), Saveurs
+Vivaces (FR), Pepperfriends (IT). Correction : The Hippy Seed Company (cité en tête de fichier)
+est **australien**, pas britannique — il expédie dans le monde entier mais ne compte pas comme
+fournisseur européen.
+
+Les zones d'expédition sont celles lues sur la page ouverte ; « non précisée » veut dire que la page
+lue ne le disait pas (les pages « livraison » devinées ont renvoyé 404 et ne sont pas citées).
+Depuis le Brexit, plusieurs semenciers britanniques n'expédient plus de graines vers l'UE ni vers
+l'Irlande du Nord : à vérifier avant de recommander un vendeur UK à un lecteur de l'UE, et
+inversement.
+
+### A. Producteurs-sélectionneurs (graines de leur propre culture)
+
+**Royaume-Uni et Irlande**
+
+- [Sea Spring Seeds](https://seaspringseeds.co.uk/vegetable-seeds-2/) — Michael et Joy Michaud, Sea Spring Farm, West Dorset, anglais, semencier-obtenteur ★★★
+  · Droits : **inspiration seule** (© Sea Spring Farm)
+  · Pages : « Dorset Naga », superhots, « Comment naît une variété », variétés pour climat frais
+  · Ce qu'on y prend : programme de sélection sur leur pépinière (essais variétaux, « hundreds of varieties » cultivées et goûtées), obtenteurs du **Dorset Naga** (sélectionné à partir d'un naga morich de Bangladesh acheté à Bournemouth ; droits d'obtenteur 2009) ; beaucoup de variétés « unique to Sea Spring Seeds » ; fiches de culture par variété · Expédition : **Royaume-Uni seulement** (pas d'UE ni d'Irlande du Nord depuis le Brexit).
+- [South Devon Chilli Farm — graines](https://southdevonchillifarm.co.uk/collections/chilli-seeds) — ferme, Devon, anglais, producteur ★★★
+  · Droits : **inspiration seule** (© 2026 South Devon Chilli Farm)
+  · Ce qu'on y prend : « plant, propagate, grow and harvest over 100 varieties for seed collection here on our farm », tous les lots testés en germination ; plants, sauces et graines de la même ferme (« from seed to sauce ») · Expédition : Royaume-Uni ; renvoi vers un revendeur irlandais pour l'Irlande.
+- [Red Dragon Seeds](https://www.reddragonseeds.co.uk/) — ferme de piments, pays de Galles du Sud, anglais, producteur ★★
+  · Droits : **inspiration seule** (© 2026 Red Dragon Seeds)
+  · Ce qu'on y prend : « we grow our plants on our own chilli farm » ; variétés rares (Aji Charapita, Carolina Reaper en plusieurs couleurs, Dragon's Breath, Bhut Jolokia) ; aussi tomates et légumes · Expédition : Royaume-Uni et « Rest of World » (2,95 £), droits d'importation à la charge du client.
+- [ChilliChump Seeds](https://chillichumpseeds.com/) — Stay Spicy Ltd (Shaun, le youtubeur ChilliChump déjà cité en 01-bases), Lincolnshire, anglais, producteur ★★
+  · Droits : **inspiration seule** (© 2026 ChilliChump Seeds)
+  · Ce qu'on y prend : « every seed we sell is grown in our own greenhouses in Lincolnshire », récolte, séchage et ensachage à la main ; ≈ 100 variétés classées par piquant (No Spice / Mild / Hot / Very Hot / Super Hot) — utile pour croiser les vidéos de culture avec le catalogue · Expédition : Royaume-Uni (hors Irlande du Nord) et international.
+- [Victoriana Nursery Gardens — graines de piment](https://www.victoriananursery.co.uk/Chilli_Pepper_Seeds/) — pépinière, Challock, Kent, anglais, producteur-obtenteur ★★
+  · Droits : **inspiration seule** (© Victoriana Nursery Gardens)
+  · Ce qu'on y prend : 82 variétés produites sur la pépinière (graines « DEFRA certified »), classées Cool / Medium / Hot ; variétés propres **Fat Bird** (obtenue à Challock en 2016) et **Pot Black** · Expédition : Royaume-Uni (zones internationales non précisées).
+- [The Real Seed Catalogue — piments forts](https://www.realseeds.co.uk/hotpeppers.html) — The Real Seed Collection Ltd, pays de Galles, anglais, semencier de variétés population ★★★
+  · Droits : **inspiration seule** (textes et photos « we make this website ourselves ») ; voir aussi la [page d'accueil](https://www.realseeds.co.uk/)
+  · Pages : « F1, lignée stable, variété population », « Faire ses graines », « Cultiver en climat frais »
+  · Ce qu'on y prend : ≈ 50 % des graines produites par eux au pays de Galles, le reste chez des producteurs nommés par variété (Trill Farm Garden, Ian à Llanwern…) ; tout est population (non hybride), avec des consignes pour resemer ; 16 piments forts dont trois rocotos (Chocolate Brown Rocoto, Alberto's Locoto, Yellow Traveller Locoto), Padron, Lemon Drop, et **Nigel's Outdoors Chilli** qui mûrit dehors sans protection « even in Wales » — référence utile pour la collection saison courte · Expédition : non précisée sur les pages lues.
+- [Sow Diverse — poivrons et piments](https://sowdiverse.ie/collections/peppers) — Sow Diverse CLG, Cork, Irlande, anglais, producteur ★★
+  · Droits : **inspiration seule** (© 2026 Sow Diverse CLG)
+  · Ce qu'on y prend : graines cultivées sans chimie et récoltées à Cork, étiquetées « Irish grown » (ex. Zebrange), 35 produits poivrons/piments ; guide « from chilli seed to harvest in Ireland » (climat océanique frais) · Expédition : Irlande et Irlande du Nord.
+
+**France**
+
+- [CoqHot](https://www.coqhot.com/) — région nantaise, français, producteur ★★
+  · Droits : **inspiration seule** (© CoqHot, tous droits réservés)
+  · Ce qu'on y prend : 210+ variétés « cultivées en France, dans la région nantaise », sans produits chimiques ; graines reproductibles (pas de F1), germination garantie, viabilité annoncée 3-5 ans ; 234 références, 2 300+ avis — le plus gros producteur français repéré · Expédition : France (gratuite dès 20 €) et international.
+- [Passion Piment — La Maison du Piment](https://www.passionpiment.com/) — La Réunion, français, producteur ★★
+  · Droits : **inspiration seule** (© 2026, tous droits réservés)
+  · Ce qu'on y prend : « nous cultivons nous-mêmes nos piments dans le sol volcanique de la Réunion » ; variétés rares et créations maison (« La Fournaise ») ; angle **tropical insulaire** (zone E) rare chez un semencier francophone · Expédition : graines gratuites en France et DOM-TOM, international proposé.
+- [Inferno Peppers — graines](https://www.inferno-peppers.fr/categories/graines) — Prunay (Marne), français, producteur de plants ★★
+  · Droits : **inspiration seule** (© 2026 Inferno Peppers, tous droits réservés)
+  · Ce qu'on y prend : 48 références de graines, culture locale « 100 % sans pesticide » ; la page ne dit pas explicitement que les graines viennent de leur culture — déjà cité pour l'hivernage · Expédition : non précisée sur la page lue.
+- [Graines Piment](https://grainespiment.com/) — ferme en Nouvelle-Aquitaine, français, producteur ★
+  · Droits : **inspiration seule** (pas de mention visible)
+  · Ce qu'on y prend : semences « produites en Gallia » (variétés anciennes, gastronomiques, rares) ; **boutique fermée** au 2026-09-19 (bandeau « FERMÉ / CLOSED ») — à réouvrir plus tard.
+
+**Allemagne, Suisse, Autriche**
+
+- [Dreschflegel — Paprika, Peperoni, Chili & Co](https://dreschflegel-saatgut.de/fruchtgemuese-obst/paprika-peperoni-chili-co) — coopérative de producteurs bio, Allemagne, allemand, producteur ★★★
+  · Droits : **inspiration seule** (© Dreschflegel) ; voir aussi leurs [conseils de culture](https://dreschflegel-saatgut.de/gartenwissen/anbautipps/fruchtgemuese-und-obst/paprika-peperoni-chili-co)
+  · Pages : « Variété population », « Faire ses graines », « Cultiver en climat continental »
+  · Ce qu'on y prend : « 100 % bio & samenfest », « 100 % eigener & regionaler Anbau » — chaque variété porte les initiales du producteur (Alexandra Fritzsch, Anke Radtke, Friedmunt Sonnemann…) ; trois rayons (Gemüsepaprika, Gewürzpaprika, Peperoni/Chili) ; germination 25-28 °C, rempotage en godets individuels · Expédition : 28 pays européens (DE, AT, CH, UE).
+- [Chilibaron](https://chilibaron.ch/) — Felix, Hirzel (ZH), Suisse, allemand, producteur ★★
+  · Droits : **inspiration seule** (© 2026 Chilibaron)
+  · Ce qu'on y prend : entreprise familiale depuis 2010, « alle Chilipflanzen selbst aufzieht und auch das Saatgut selbst vermehrt » ; ≈ 70 variétés en plants, 300+ en graines, 90+ sauces ; page [Saatgutgewinnung](https://chilibaron.ch/anzucht/saatgutgewinnung/) (faire ses graines) · Expédition : tarifs Suisse seulement sur la page lue.
+- [Rühlemann's — Chili (plantes et graines)](https://www.kraeuter-und-duftpflanzen.de/wuerzkraeuter/chili) — pépinière, Basse-Saxe, allemand, producteur de plants ★★
+  · Droits : **inspiration seule** (© Rühlemann's)
+  · Ce qu'on y prend : ≈ 30 piments et poivrons en plants et graines (Tabasco, Habanero, Baumchili, Naga Jolokia, Peruvian Purple) issus de leur propre pépinière ; référence allemande sérieuse pour les plants · Expédition : **arrêt des livraisons hors Allemagne** (« Lieferstopp in das EU-Ausland »).
+
+**Italie**
+
+- [DiavoloPiccante](https://diavolopiccante.it/) — azienda agricola, Monterotondo (Rome), italien, producteur ★★
+  · Droits : **inspiration seule** (pas de mention explicite ; © par défaut)
+  · Ce qu'on y prend : entreprise agricole qui cultive « in Italia su terreni fertili » avec engrais naturels et compost ; graines, piments secs, poudres, frais et plants · Expédition : Italie (2,99 € graines) et UE.
+- [Faddas Pepper Seeds](https://chilliseedscollection.onlineweb.shop/) — Azienda Agricola Faddas, Capoterra (Cagliari), Sardaigne, italien, producteur-hybrideur ★★
+  · Droits : **inspiration seule** (© 2026 pepper-seeds-collection)
+  · Pages : « Croiser deux variétés », « Créer sa propre variété »
+  · Ce qu'on y prend : variétés « uniche e rare » obtenues par pollinisation manuelle, passeport phytosanitaire (IT-20-0235) sur chaque sachet — exemple d'un petit obtenteur européen qui documente ses croisements · Expédition : options multidevises, zones non précisées.
+
+**Benelux**
+
+- [Peperhof](https://peperhof.be/) — Overmere (Flandre-Orientale), Belgique, néerlandais, producteur ★★
+  · Droits : **inspiration seule** (© Peperhof, BE0588.933.124)
+  · Ce qu'on y prend : « open-gepollineerde zaden van chili peperplanten die we zelf opkweken in onze tuin », graines de 3 saisons maximum, passeport phytosanitaire FAVV et test ToBRFV — bon exemple de traçabilité chez un micro-producteur · Expédition : Belgique et Pays-Bas.
+- [Kwekerij KWEEK — graines de piment](https://kwekerijkweek.be/collections/peper-zaden) — pépinière semencière, Belgique, néerlandais, producteur ★★
+  · Droits : **inspiration seule** (© Kwekerij KWEEK)
+  · Pages : « Cultiver en climat océanique », « Pleine terre »
+  · Ce qu'on y prend : spécialiste de « zaadteelt van vruchtgewassen », 10 piments choisis pour le climat belge et cultivés **en plein air sans serre** (Ring of Fire, Shishito, Serrano, Tabasco, Espelette) — court mais précieux pour la collection saison courte · Expédition : non précisée.
+
+**Scandinavie**
+
+- [ChiliLovers.nu](https://chililovers.nu/) — Heat & Smoke AB, Åstorp (Scanie), Suède, suédois, producteur ★★★
+  · Droits : **inspiration seule** (© 2026 Heat & Smoke AB)
+  · Ce qu'on y prend : culture sur leur propre ferme sans pesticides, **390+ variétés** de graines de piment, piment frais, livre *Älska Chili* (de la graine à l'assiette, fondé sur leur expérience) — deuxième grand producteur suédois après Tummelsta · Expédition : non précisée sur la page lue.
+- [Svenskafrön.se — chilifrön](https://xn--svenskafrn-mcb.se/produkt-kategori/chilifroer/) — Suède, suédois, producteur ★★
+  · Droits : **inspiration seule** (pas de mention visible)
+  · Ce qu'on y prend : « alla våra chilifrön är odlade och framtagna av oss lokalt i Sverige », plusieurs centaines de variétés — référence climat nordique · Expédition : non précisée.
+- [Runåbergs fröer — chilipeppar](https://www.runabergsfroer.se/?m=193) — Hjälteby (Tjörn), Suède, suédois, semencier bio nordique ★★
+  · Droits : **inspiration seule** (© Runåbergs fröer)
+  · Pages : « Cultiver en climat nordique », collection saison courte
+  · Ce qu'on y prend : semences écologiques « pour jardins nordiques », en partie multipliées par eux (ex. Aji Blanco Cristal repris et multiplié à partir d'un échantillon de Philippe Plöninge) ; ≈ 30 piments testés pour le Nord (Bolivian Rainbow, Habanero Dulce, Padron, Shishito) ; fusion récente avec NordFrö · Expédition : Suède (gratuite dès 500 kr).
+
+**Europe centrale**
+
+- [Gorol Chilli](https://www.gorolchilli.cz/) — Marian, Michal, Marcela, Roman ; Beskides (sous le Javorový), Tchéquie, tchèque, producteur ★★★
+  · Droits : **inspiration seule** (© Attreid 2026)
+  · Ce qu'on y prend : **400+ variétés de leur propre production** en espaces isolés (pas de croisement involontaire), 1 500+ variétés testées en dix ans, tests virologiques annuels ÚKZÚS/SZPI, sauces primées — le plus gros producteur d'Europe centrale repéré · Expédition : non précisée sur la page lue.
+- [Pali2Razy — nasiona chilli](https://pali2razy.pl/nasiona-chilli/) — Radek, Pologne, polonais, producteur ★
+  · Droits : **inspiration seule** (© 2017 Pali2Razy)
+  · Ce qu'on y prend : graines extraites de leurs propres fruits mûrs, séchées 3 semaines à l'air ; germination annoncée 85-90 % ; superhots (Carolina Reaper, Dragon's Breath, 7 Pot, Rawit) · Expédition : boutique Allegro, zones non précisées.
+
+### B. Grands catalogues revendeurs (noms, disponibilité, pas des producteurs)
+
+- [Pepperworld Hot Shop](https://pepperworld.com/25-jahre-pepperworld-hot-shop-von-der-idee-zur-institution/) — fondé en 2001 par Harald et Renate Zoschke (Kressbronn, lac de Constance), repris en 2011 puis 2014, allemand ★★ — « plus de 600 variétés, la plus grande banque de graines de piment d'Allemagne » ; la boutique elle-même (`pepperworldhotshop.com`) renvoie **403** aux agents, seul le magazine Pepperworld a pu être lu (© 2015 Pepperworld). Utile pour les noms de variétés et l'histoire du piment en Allemagne ; la variété **Renate** (Mario Dadomo, 2008) porte le nom de la cofondatrice.
+- [Chili Food — Chili-Samen](https://www.chili-shop24.de/chili-zucht/chili-samen/) — Palatinat, Allemagne, allemand ★ — revendeur, « ca. 3 000 Chilisorten », 20 ans d'existence (© 2026 Chili Food) ; expédition Allemagne et international. Le plus grand catalogue vu ; pas une source de chiffres.
+- [Magic Garden Seeds](https://www.magicgardenseeds.com/) — Magicgardenseeds GmbH, Allemagne, multilingue ★ — revendeur de variétés population depuis 25 ans, expédition Europe entière (© 2023). Peu de piments en catégorie « heirloom » ; utile pour les espèces ethnobotaniques.
+- [Capsicums.fr — graines et plants](https://www.capsicums.fr/graines-plants-de-piments/) — France, français ★★ — « plus de 200 variétés », « 50 000 graines/an » testées, marque déposée depuis 2012 ; la page ne dit pas si les graines viennent de leur culture ; expédition **France métropolitaine et UE uniquement** (© 2012-2026 Capsicums Épicerie Fine Saveur Forte). Déjà cité pour ses conseils de culture.
+- [Chilli Seeds — The Chilli Pepper Co.](https://www.chileseeds.co.uk/) — Royaume-Uni, anglais ★★ — cultive depuis 1998, vend des graines depuis 1999, sauces « from the very crops we grow » ; part de graines auto-produites non précisée ; expédition Royaume-Uni et monde (© 2026).
+- [World of Chillies — graines](https://www.worldofchillies.com/chilli-seeds/) — Sarah Hunt, Royaume-Uni, anglais ★ — 60+ variétés, « thousands of chilli plants from seed each year » (plants), fondé 2011 ; zones non précisées.
+- [Simpson's Seeds](https://www.simpsonsseeds.co.uk/) — Horningsham (Wiltshire), Royaume-Uni, anglais ★★ — tomates et piments « unusual and great tasting », plants en saison ; la page « à propos » renvoie 404 ; d'après la presse (non ouverte) Matt Simpson a sélectionné les variétés « Katie » et « Lucy » ; expédition **Royaume-Uni seulement** (© 2026 Simpson's Seeds).
+- [Bjarne's frø og planter — chilifrø](https://www.barney.dk/produkt-kategori/chili-froe/) — Danemark, danois ★ — 983 produits piment (149 doux, 300 moyens, 136 forts, 135 superhots), classement par espèce (annuum, baccatum, frutescens, chinense) ; origine des graines non précisée.
+- [Peperzaden.nl](https://peperzaden.nl/) — Pays-Bas, néerlandais ★ — « bijna 300 » variétés ; origine non précisée. [Heetste Peper](https://www.heetstepeper.nl/) — Pieter (Dekker Pepper), Zoetermeer ★ — 100+ variétés, « 100 % geïsoleerde peperzaden », plutôt distributeur. [Vreeken's Zaden](https://www.vreeken.nl/) — Dordrecht, fondé 1926, expédition UE (© 2026) — grainetier généraliste historique.
+- [Będzie Piekło — nasiona](https://bedziepieklo.pl/Nasiona-ostrych-papryk-c32) — Beata Zwolska, Lublin, Pologne ★ — 19 variétés revendues avec passeport phytosanitaire, expédition internationale.
+
+### C. Tentés sans succès ou hors sujet (à retenter ou à écarter)
+
+- **Inaccessibles aux agents** : `pepperworldhotshop.com` (403), `seminka-chilli.cz` — Novopacká chilli farma, première boutique tchèque spécialisée (2011), production propre annoncée (403 « Access Denied »), `mopeppers.at` (erreur PHP), `uptoncheyneychilli.co.uk` (DNS), `edibleornamentals.co.uk` (TLS), page « à propos » de `semillas.de` (404), `simpsonsseeds.co.uk/about-us` (404), `semillaslapalma.com` (domaine mort — voir Semillas.de plus haut).
+- **Ne vendent pas de graines** (produits transformés ou plants seulement) : Peperita (Bibbona, Toscane, bio, 18 piments), Chili Klaus (Aarhus), Cascina Beneficio (Piémont, 150 variétés cultivées, pas de graines en ligne), Dartmoor Chilli Farm (Devon, ne vend pas de graines), Sárréti ChiliFarm (Hongrie, renvoie vers ZFW Hortiservice), Hot-Chili-Shop.de (ne vend plus de graines, renvoie vers Chili-Shop24).
+- **Revendeurs sans production propre affichée**, non retenus : enGraineToi (FR, 33 piments), Samenchilishop (DE, Kallmünz), Vida Picante (ES, page en erreur), El Holandés Picante (blog argentin, pas européen), Chilimánia / Chilimag (HU), Impecta, Lindbloms, Kings Seeds, Suttons, Thompson & Morgan et autres généralistes.
+- **Trous** : aucun producteur-semencier de piment repéré au Portugal, en Espagne continentale (hors Semillas.de aux Canaries), en Norvège, en Hongrie ni en Autriche ; Finlande = Fatalii seul (les autres boutiques finlandaises revendent Fatalii).
