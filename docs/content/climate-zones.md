@@ -1,6 +1,6 @@
-# Zones climatiques du guide : la typologie affinée
+# Zones climatiques du guide : la typologie mondiale
 
-Version 3 — 2026-09-18, complétée le 2026-09-19 (v2 : neuf zones sur les villes européennes ; v3 : dix zones après extension à 53 villes du Canada et des États-Unis, 49 villes européennes de plus, puis 30 villes de l'hémisphère Sud avec le calendrier inversé, et 13 villes du Japon en test hors marché — 199 villes de référence). Fondée sur deux notes :
+Version 4 — 2026-09-19 : périmètre **mondial**, quatorze zones, densité de villes proportionnelle à la difficulté de culture et aux clients potentiels (v3 — 2026-09-18, complétée le 2026-09-19 (v2 : neuf zones sur les villes européennes ; v3 : dix zones après extension à 53 villes du Canada et des États-Unis, 49 villes européennes de plus, puis 30 villes de l'hémisphère Sud avec le calendrier inversé, et 13 villes du Japon — puis 98 villes du reste du monde avec les précipitations : 297 villes de référence). Fondée sur deux notes :
 [climate-typology-notes.md](climate-typology-notes.md) (systèmes de zonage, seuils du piment) et
 [climate-reference-cities.md](climate-reference-cities.md) (50 villes de référence chiffrées,
 [CSV](climate-reference-cities.csv)). Sources de données embarquables :
@@ -49,6 +49,8 @@ plantation, OSU EM 9305 — unités à revérifier dans la source, qui travaille
 
 | Case | GDD10 des sept mois centrés sur l'été (avril-octobre au nord, octobre-avril au sud) | Tn du mois le plus chaud (juillet ou août au nord, janvier ou février au sud) | Ce que ça impose |
 | --- | --- | --- | --- |
+| **E0 — Tropical de plaine** | (tous les mois Tn ≥ 18 °C) | ≥ 18 °C toute l'année | pas de saison thermique : culture toute l'année, plante pérenne ; la saison est celle des pluies ; chaleur, humidité, ravageurs |
+| **T — Tropical d'altitude** | 1 200-4 500 sur l'année, jamais de gel (Tn du mois froid ≥ 6 °C), jamais chaud (Tn du mois chaud < 18 °C) | 6-18 °C toute l'année | croissance continue mais lente ; nouaison difficile si les nuits restent sous 12 °C (Bogotá, Quito, Mexico, Addis-Abeba) ; le berceau des Capsicum |
 | **E1 — Été chaud** | ≥ 2 000, ou ≥ 1 800 avec Tn du mois chaud ≥ 19 °C | typiquement ≥ 19 °C (Sacramento : 15) | toute variété, y compris tardives et *C. chinense* ; le problème devient la chaleur (> 32-35 °C) et l'eau |
 | **E2 — Été tempéré** | 1 250-2 000 | typiquement 13-18 °C | précoces et mi-saison (60-85 jours après plantation) ; tardives seulement sous abri ou en pot rentré |
 | **E3 — Été court ou frais** | 700-1 250 | typiquement 12-15 °C | précoces seulement (≤ 70 jours), abri fortement conseillé, fruits récoltés verts en fin de saison |
@@ -58,7 +60,16 @@ La température des nuits du mois le plus chaud ne fait pas la case (révision d
 nord-américaines : Sacramento mûrit tout avec des nuits à 15 °C grâce à ses journées à 33 °C) ; elle
 est un **modificateur** : « nuits fraîches » sous 15 °C au mois le plus chaud (nouaison plus lente, fruits déformés,
 choisir des variétés tolérantes), « nuits chaudes » à partir de 21 °C, et « nuits > 24 °C » quand le mois le plus chaud dépasse ce seuil
-(pollen stérile, Ontario) — Tokyo, Osaka, Kagoshima, Houston.
+(pollen stérile, Ontario) — Tokyo, Osaka, Kagoshima, Houston, Canton, Delhi.
+
+**Axe eau** (ajouté le 2026-09-19 avec le reste du monde) — il ne change pas la case, il change les
+conseils d'arrosage, de substrat, de paillage et de maladies :
+
+| Modificateur | Seuil | Ce que ça impose |
+| --- | --- | --- |
+| **aride** | pluie annuelle < 300 mm ou ≥ 9 mois sous 30 mm | irrigation obligatoire, paillage, ombrage, sel dans l'eau ; Riyad, Dubaï, Le Caire, Marrakech, Téhéran, Karachi, Lima, Phoenix |
+| **mousson / été très humide** | ≥ 800 mm sur la saison chaude | drainage, buttes, abri de pluie, maladies fongiques et bactériennes ; Mumbai, Dacca, Hong Kong, Séoul, Katmandou, Kinshasa |
+| **chaleur extrême** | Tx du mois chaud ≥ 38 °C | ombrage, culture décalée vers la saison fraîche ; Delhi, Lahore, Riyad, Dubaï, Phoenix, Las Vegas |
 
 Sous-cas de E2/E3 : **« chaud mais court »** (Tn juillet ≥ 16 °C mais < 160 jours sans gel :
 Québec, Ontario, Minnesota) — précoces mais vigoureuses, croissance rapide, tunnel qui multiplie le
@@ -74,7 +85,7 @@ pots sombres.
 | **H1 — Gel modéré** | −5 à +5 °C | rentrer les pots (véranda hors gel suffit) ou cultiver en annuelle ; pleine terre = annuelle |
 | **H2 — Hiver rigoureux** | < −5 °C | rentrer obligatoire, en intérieur chauffé et éclairé ; la saison dehors est bornée par deux gels francs |
 
-## 3. Les dix zones du guide
+## 3. Les quatorze zones du guide
 
 Une zone = une case été × une case hiver × ses modificateurs, avec un nom que l'utilisateur
 reconnaît. Exemples tirés du jeu de villes.
@@ -90,7 +101,11 @@ reconnaît. Exemples tirés du jeu de villes.
 | 7 | **Continental à été chaud et court** | E2 × H2 | Montréal, Ottawa, Toronto, Minneapolis, Burlington, Detroit, Cleveland, Milwaukee, Pittsburgh, Buffalo, Billings, Denver (1 600 m) ; Sapporo, Morioka (Hokkaido, nord du Honshu) ; en Europe seulement Kiev et l'est | démarrage très précoce, plantation 14 j après le gel, tunnel ×3-6, précoces vigoureuses |
 | 8 | **Nordique et continental frais** | E3 × H2 (jours longs en Scandinavie) | Helsinki, Stockholm, Oslo, Malmö, Varsovie, Cracovie, Gdańsk, Riga, Vilnius, Tallinn, Berlin, Dresde, Stuttgart, Luxembourg ; Winnipeg, Regina, Saskatoon, Edmonton, Québec, Halifax, Fargo, Duluth, Portland (Maine) | été court et frais, jours de 17-19 h : serre courante, précoces seulement, modèle Fatalii |
 | 9 | **Subarctique et subpolaire** | E4 × H1-H2 | Rovaniemi, Oulu, Luleå, Tromsø, Trondheim, Bergen, Reykjavik, Inverness, Édimbourg, Belfast, Cork, Fairbanks, Anchorage, Whitehorse ; Calgary (1 045 m), Thunder Bay, St. John's, Yellowknife ; Sud : Puerto Montt, Invercargill, Queenstown, Bariloche, Punta Arenas, Ushuaia | intérieur ou serre ; dehors en pot par beau temps ; jamais de pleine terre |
-| 10 | **Continental à été chaud** | E1 × H2 | Chicago, Kansas City, St. Louis, Omaha, Salt Lake City ; en Europe : sud de l'Ukraine, nord de la Bulgarie (à vérifier) | toute variété mûrit dehors (nuits 20-22 °C), mais rentrer obligatoire en intérieur chauffé ; gel jusqu'en avril, dès octobre |
+| 10 | **Continental à été chaud** | E1 × H2 | Chicago, Kansas City, St. Louis, Omaha, Salt Lake City ; Pékin, Séoul (mousson), Erevan (aride) ; en Europe : sud de l'Ukraine | toute variété mûrit dehors (nuits 20-22 °C), mais rentrer obligatoire en intérieur chauffé ; gel jusqu'en avril, dès octobre |
+| 11 | **Tropical de plaine** | E0 | Bangkok, Hô Chi Minh-Ville, Manille, Jakarta, Kuala Lumpur, Colombo, Lagos, Abidjan, Accra, Kinshasa, Dar es Salaam, Dakar, Panama, La Havane, Manaus, Recife, Rio, Honolulu, Papeete, Miami | pas de saison froide : semer selon les pluies, plante pérenne, chaleur et humidité (nuits > 24 °C, pollen), ravageurs et virus toute l'année ; ombrage, drainage |
+| 12 | **Subtropical chaud à hiver doux** | E1 nuits > 24 °C × H0 (hiver 10-17 °C) | Canton, Hong Kong, Taipei, Hanoï, Chiang Mai, Yangon, Mumbai, Calcutta, Dacca, Delhi et Lahore (chaleur extrême), Monterrey, Mérida, Asunción, Santa Cruz, Nouméa, Houston, La Nouvelle-Orléans, Brisbane, Durban | l'été est trop chaud pour nouer : cultiver en saison fraîche (automne-hiver-printemps), ombrer l'été, mousson à drainer ; pérenne dehors |
+| 13 | **Aride et désertique** | modificateur aride dominant, E1 chaud × H0-H1 | Riyad, Dubaï, Le Caire, Marrakech, Téhéran, Karachi, Phoenix, Las Vegas ; Lima (aride frais) | tout dépend de l'eau : goutte-à-goutte, paillage, ombrage 40-50 %, sel ; culture d'hiver là où l'été dépasse 38 °C |
+| 14 | **Tropical d'altitude** | T (× H0-H1) | frais (nuits < 14 °C) : Bogotá, Quito, Cusco, Mexico, Addis-Abeba ; doux (14-18 °C) : Nairobi, Guatemala, Medellín, San José, Kampala, São Paulo, Curitiba, Brasília, Antananarivo, Harare, Kunming, Guadalajara, Oaxaca, Windhoek | croissance toute l'année mais lente, nuits fraîches permanentes en variante froide (nouaison, fruits déformés : *C. pubescens* est chez lui), saison sèche à irriguer, pluies à drainer ; serre froide utile en altitude |
 
 Ce que la version 1 mélangeait : « tempéré continental » réunissait Paris (Cfb, hiver doux) et
 Munich/Prague (limite Dfb) — même case été, ils restent ensemble ; « nordique continental » réunissait
@@ -99,10 +114,7 @@ Nice (hors gel) et Milan (gel, brouillard) — séparés en 1 et 2 ; « océaniq
 Bordeaux (E2) et Brest (E3) — séparés en 3 et 5 ; « subarctique » incluait Reykjavik et Inverness,
 qui sont subpolaires océaniques (hiver doux, été insuffisant) — même case, nom élargi.
 
-Hors périmètre, à signaler sans page : Canaries, Malte, Chypre, Brisbane, Durban, Los Angeles et San Diego
-(E1 × H0 : zone 1 sans saison courte), Houston, La Nouvelle-Orléans, Miami, Dallas, Phoenix, Las
-Vegas (subtropical chaud, tropical, désert) ; steppes intérieures (Madrid, Anatolie, Albuquerque :
-E1 avec contrainte hydrique) traitées dans la zone 2 avec un mot sur l'eau.
+Plus rien n'est « hors périmètre » depuis la v4 : Los Angeles, San Diego, Canaries, Malte, Chypre, Tel Aviv, Beyrouth, Tunis, Alger, Casablanca, Izmir sont en zone 1 (sans saison courte : la contrainte est la chaleur et l'eau) ; Dallas et Oklahoma City en 12 ; Madrid, Saragosse, Albuquerque, Tachkent, Ankara en 2 ou 4 avec le modificateur aride.
 
 ## 4. Hémisphère Sud : l'inversion du calendrier
 
@@ -143,7 +155,16 @@ c'est le **calendrier**, et il change partout dans l'app, pas seulement dans la 
 5. Le moteur n'utilise pas le nom de la zone : il utilise les cases E et H, les modificateurs et
    les dates de gel. La zone sert au guide (page, parcours contextuel, collections).
 
-## 6. Ce qui reste incertain
+## 6. Densité des villes de référence et priorités
+
+Le jeu de 297 villes est volontairement plus dense là où la culture est difficile et où sont les
+clients : Europe (103 villes), Amérique du Nord (53), Japon et Corée, hémisphère Sud tempéré (30).
+Le reste du monde (98) suffit à ancrer les zones 11 à 14 et à tester la grille. Priorités de
+rédaction du guide, par difficulté × clients : zones 5, 6, 8, 9 (la chaleur manque) et 7, 10, 4
+(la saison est courte) d'abord ; puis 2, 3, 1 ; puis 12, 13, 14 ; la zone 11 en dernier (le piment
+y pousse seul, la difficulté est phytosanitaire).
+
+## 7. Ce qui reste incertain
 
 - Les GDD10 des villes sont calculés sur les douze moyennes mensuelles (recalcul du 2026-09-18,
   qui a corrigé de −100 à −350 le modèle à deux points sur les climats océaniques et nordiques) ;
@@ -177,3 +198,10 @@ c'est le **calendrier**, et il change partout dans l'app, pas seulement dans la 
   Budapest et 1 206 pour Montréal) ; saison sans gel estimée par le passage de la Tn mensuelle à
   4 °C, biaisée long d'environ 30 jours pour les villes continentales — seules les comparaisons
   relatives comptent.
+- Bangalore, Chennai et Singapour n'ont pas de tableau lisible sur Wikipédia ; Harare est en normales
+  1961-1990.
+- Les seuils de l'axe eau (300 mm, 9 mois secs, 800 mm d'été) sont posés à la main sur le jeu de
+  villes ; à confronter aux classifications d'aridité (indice de Martonne, UNEP) et à la pratique.
+- Le cas T « tropical d'altitude » est défini par des seuils thermiques (jamais < 6 °C, jamais ≥ 18 °C
+  la nuit) qui laissent des cas limites (Kunming : 4 °C en janvier ; Cusco : 1,2 °C) — la case T
+  admet donc H1 avec gel occasionnel.

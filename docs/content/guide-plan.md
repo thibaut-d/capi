@@ -1,6 +1,6 @@
 # Plan officiel du guide de la culture des piments
 
-Version 1.4 — 2026-09-18 (v1.3 le même jour ; v1.4 ajoute la typologie des zones climatiques à la place de toute page régionale, marquée ◈, affinée le même jour en dix zones sur données ([climate-zones.md](climate-zones.md)) ; v1.0 le 2026-09-17 ; v1.1 intègre la [revue des sources](sources-catalogue.md), ajouts marqués ◆ ; v1.2 complète les modes de culture exotiques, ajouts marqués ◇ ; v1.3 comble les trous révélés par le tri des [fiches brouillon](draft-cards-inventory.md), ajouts marqués ◈). Document de référence pour `content/pages/`, `content/paths/` et
+Version 1.4 — 2026-09-18 (v1.3 le même jour ; v1.4 ajoute la typologie des zones climatiques à la place de toute page régionale, marquée ◈, affinée en dix zones sur données puis étendue au monde entier en quatorze zones le 2026-09-19 ([climate-zones.md](climate-zones.md)) ; v1.0 le 2026-09-17 ; v1.1 intègre la [revue des sources](sources-catalogue.md), ajouts marqués ◆ ; v1.2 complète les modes de culture exotiques, ajouts marqués ◇ ; v1.3 comble les trous révélés par le tri des [fiches brouillon](draft-cards-inventory.md), ajouts marqués ◈). Document de référence pour `content/pages/`, `content/paths/` et
 `content/collections/`. Retravaillé à partir du plan en 32 rubriques (fichier `ideas/catalogue_organisation_ideas.md`, supprimé le 2026-09-18 après intégration)
 du propriétaire, du plan en 21 chapitres (obsolète) et de la [lecture critique](knowledge-base-organisation.md).
 Il se conforme à la [vision](../product/vision.md) : le guide est un livre secondaire par rapport au
@@ -215,7 +215,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Après un gel : la plante est-elle perdue ? ◇ · 1 · ★
 - Dernières gelées · 1 · ★
 - Altitude et saison · 2 · ★
-- Les zones de culture du piment dans le monde tempéré : dix climats ◈ · 1 · 🌶 — *la typologie du guide, à la place de toute page régionale : deux axes mesurables — l'été (chaleur des nuits de juillet et somme de chaleur) qui dit quelles variétés mûrissent, l'hiver (gel) qui dit comment on rentre les plants — donnent neuf zones ; détail et seuils dans [climate-zones.md](climate-zones.md)*
+- Les zones de culture du piment dans le monde : quatorze climats ◈ · 1 · 🌶 — *la typologie du guide, à la place de toute page régionale : deux axes mesurables — l'été (chaleur des nuits de juillet et somme de chaleur) qui dit quelles variétés mûrissent, l'hiver (gel) qui dit comment on rentre les plants — donnent neuf zones ; détail et seuils dans [climate-zones.md](climate-zones.md)*
 - Cultiver en climat méditerranéen littoral (Nice, Palerme, Athènes, Split) ◈ · 1 · 🌶 — *été chaud (nuits ≥ 19 °C, GDD10 ≥ 2 000), gel exceptionnel : le piment peut rester dehors sous voile, pérenne possible*
 - Cultiver en climat subtropical humide et méditerranéen intérieur (Marseille, Rome, Madrid, plaine du Pô, New York) ◈ · 1 · 🌶 — *même été chaud, mais gel l'hiver : rentrer ou annuelle ; Madrid = eau, plaine du Pô = humidité et brouillard*
 - Cultiver en climat océanique à été doux (Bordeaux, Pays basque, Galice, Nantes) ◈ · 1 · 🌶 — *été tempéré (nuits 14-17 °C, GDD10 1 250-2 000), gel modéré, humide : précoces et mi-saison, maladies ; Espelette est ici*
@@ -226,6 +226,10 @@ Légende des listes : `Titre · niveau · portée`.
 - Cultiver en climat nordique et continental frais (Scandinavie, Baltique, Prairies, Québec, Maritimes) ◈ · 1 · 🌶 — *été court et frais (nuits 12-15 °C, GDD10 700-1 250), hiver rigoureux, jours de 17-19 h : serre courante, précoces seulement*
 - Cultiver en climat subarctique et subpolaire (Laponie, Islande, Écosse du nord, Alaska) ◈ · 2 · 🌶 — *été insuffisant (nuits < 12 °C, GDD10 < 700), hiver doux (Islande) ou rigoureux (Laponie) : intérieur ou serre, jamais de pleine terre*
 - Cultiver en climat continental à été chaud (Chicago, Kansas City, St. Louis) ◈ · 1 · 🌶 — *été chaud (nuits 20-22 °C, GDD10 ≥ 1 800) mais hiver rigoureux : toute variété dehors, rentrer obligatoire — combinaison sans équivalent en Europe de l'Ouest*
+- Cultiver en climat tropical de plaine (Bangkok, Lagos, Manaus, La Havane) ◈ · 1 · 🌶 — *aucun mois sous 18 °C la nuit : pas de saison froide, la saison est celle des pluies ; plante pérenne ; chaleur, humidité, ravageurs et virus*
+- Cultiver en climat subtropical chaud à hiver doux (Canton, Hong Kong, Delhi, Monterrey, Houston) ◈ · 1 · 🌶 — *été à nuits > 24 °C (parfois > 38 °C le jour), hiver à 10-17 °C sans gel : on cultive en saison fraîche, pas en été*
+- Cultiver en climat aride et désertique (Le Caire, Riyad, Phoenix, Marrakech) ◈ · 1 · 🌶 — *moins de 300 mm de pluie : tout dépend de l'eau ; chaleur extrême l'été, culture d'hiver ou d'intersaison*
+- Cultiver en climat tropical d'altitude (Mexico, Bogotá, Nairobi, São Paulo) ◈ · 1 · 🌶 — *jamais de gel, jamais chaud : croissance toute l'année mais lente ; nuits fraîches permanentes en altitude — le berceau des Capsicum*
 - Ma région mois par mois : le calendrier climatique ◈ ✎ · 1 · 🌶 — *page calculée : zone climatique (carte Köppen-Geiger + altitude) et normales nationales ouvertes (`refs/climate/`) quand elles existent, sinon les dates de gel données par l'utilisateur*
 - Réussir le piment en climat frais : les règles d'or ◈ ✎ · 1 · 🌶 — *vaut pour les zones océanique, montagne, nordique et subarctique*
 
@@ -1001,7 +1005,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | **4 — Les setups du propriétaire** | parcours Étagère LED, Coco, Baie vitrée, Bac et pot dehors, Pleine terre climat tempéré, Peu d'arrosage — on écrit ce qu'on peut vérifier | 60 |
 | **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 450 |
 
-Total de l'inventaire : **729 pages** et **60 termes**. Le lot 1 conditionne le verdict
+Total de l'inventaire : **733 pages** et **60 termes**. Le lot 1 conditionne le verdict
 expliqué et « ce qui manque pour affiner » ; il précède toute fiche variété au-delà de la première.
 
 ## 7. Outils de l'app (pas des pages)

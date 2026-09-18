@@ -534,3 +534,134 @@ Ce que le Japon montre :
   seuil de 24 °C la nuit où le pollen devient stérile (Ontario). Au Japon comme dans le Sud-Est
   américain, la contrainte d'été n'est pas le manque de chaleur mais l'excès nocturne et l'humidité
   de la saison des pluies (tsuyu, juin-juillet) ; le modificateur « nuits > 24 °C » est ajouté.
+
+## Reste du monde (2026-09-19)
+
+98 villes de Russie, d'Asie centrale, du Proche-Orient, d'Afrique, d'Asie du Sud et de l'Est, d'Asie
+du Sud-Est, d'Amérique latine et du Pacifique, avec les **précipitations** cette fois (pluie annuelle,
+pluie de la saison chaude, mois secs < 30 mm), pour couvrir le monde entier — moins dense là où le
+piment pousse tout seul, comme demandé. Non trouvées (tableau absent ou illisible) : Bangalore,
+Chennai, Singapour. Nouvelles colonnes du CSV : `gdd_annuel`, `mois_tn_sup_18C`,
+`pluie_annuelle_mm`, `pluie_ete_mm`, `mois_secs_lt30mm`, `cases`, `modificateurs`.
+
+| Ville | Pays | GDD été / an | mois Tn ≥ 12 / ≥ 18 | Tn chaud | Tn froid | Tx max | P an / été (mm) | Cases | Modificateurs | Zone |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Alger | DZ | 2560 / 3005 | 6 / 2 | 20.4 | 5.5 | 32.9 | 601 / 197 | E1 × H0 | — | 1 Méditerranéen littoral |
+| Jérusalem | IL | 2690 / 3066 | 8 / 4 | 20.2 | 6.7 | 30.3 | 526 / 40 | E1 × H0 | — | 1 Méditerranéen littoral |
+| Izmir | TR | 2881 / 3103 | 6 / 4 | 23.7 | 6 | 33.8 | 731 / 187 | E1 × H0 | nuits chaudes | 1 Méditerranéen littoral |
+| Casablanca | MA | 2405 / 3149 | 8 / 4 | 21 | 8.9 | 26.7 | 408 / 108 | E1 × H0 | nuits chaudes | 1 Méditerranéen littoral |
+| Tunis | TN | 2991 / 3599 | 8 / 4 | 22.9 | 8.1 | 34.5 | 486 / 205 | E1 × H0 | nuits chaudes | 1 Méditerranéen littoral |
+| Tel Aviv | IL | 3053 / 3786 | 8 / 5 | 23.7 | 9.6 | 30.2 | 583 / 55 | E1 × H0 | nuits chaudes | 1 Méditerranéen littoral |
+| Beyrouth | LB | 3094 / 3981 | 10 / 6 | 24.8 | 11 | 30.7 | 729 / 108 | E1 × H0 | nuits > 24 °C | 1 Méditerranéen littoral |
+| Krasnodar | RU | 1966 / 1966 | 5 / 2 | 19.4 | -1.9 | 31.4 | 731 / 413 | E1 × H1 | — | 2 Subtropical humide et méditerranéen intérieur — E1 × H1 |
+| Istanbul | TR | 1945 / 1996 | 6 / 2 | 21.2 | 3.5 | 28.2 | 865 / 386 | E1 × H1 | nuits chaudes | 2 Subtropical humide et méditerranéen intérieur |
+| Tbilissi | GE | 2107 / 2107 | 5 / 2 | 20.4 | -0.6 | 31.9 | 512 / 393 | E1 × H1 | — | 2 Subtropical humide et méditerranéen intérieur |
+| Busan | KR | 2257 / 2314 | 6 / 4 | 23.7 | -0.1 | 29.5 | 1577 / 1319 | E1 × H1 | nuits chaudes, mousson / été très humide | 2 Subtropical humide et méditerranéen intérieur |
+| Tachkent | UZ | 2555 / 2562 | 5 / 3 | 20.1 | -1.3 | 35.9 | 458 / 155 | E1 × H1 | — | 2 Subtropical humide et méditerranéen intérieur |
+| Chengdu | CN | 2573 / 2738 | 7 / 4 | 22.5 | 3.3 | 30.6 | 911 / 843 | E1 × H1 | nuits chaudes, mousson / été très humide | 2 Subtropical humide et méditerranéen intérieur |
+| Shanghai | CN | 2909 / 3060 | 7 / 4 | 26.2 | 2.9 | 33.2 | 1337 / 990 | E1 × H1 | nuits > 24 °C, mousson / été très humide | 2 Subtropical humide et méditerranéen intérieur |
+| Wuhan | CN | 2978 / 3088 | 7 / 5 | 26.2 | 1 | 33.2 | 1310 / 1011 | E1 × H1 | nuits > 24 °C, mousson / été très humide | 2 Subtropical humide et méditerranéen intérieur |
+| Katmandou | NP | 2782 / 3395 | 7 / 4 | 20.3 | 2.8 | 29.5 | 1502 / 1411 | E1 × H1 | mousson / été très humide | 2 Subtropical humide et méditerranéen intérieur — 1 300 m, mousson, hiver frais |
+| Porto Alegre | BR | 2702 / 3589 | 9 / 4 | 20.7 | 10.4 | 31 | 1498 / 824 | E1 × H0 | mousson / été très humide | 2 Subtropical humide et méditerranéen intérieur — subtropical à hiver frais |
+| Ankara | TR | 1857 / 1857 | 4 / 0 | 17.4 | -2.2 | 31 | 414 / 216 | E2 × H1 | — | 4 Tempéré de plaine |
+| Harbin | CN | 1480 / 1480 | 3 / 1 | 19.3 | -22.4 | 28.2 | 539 / 498 | E2 × H2 | — | 7 Continental à été chaud et court — E2 × H2, −22 |
+| Ürümqi | CN | 1699 / 1699 | 5 / 1 | 19.3 | -15.7 | 30.1 | 348 / 248 | E2 × H2 | — | 7 Continental à été chaud et court — E2 × H2 aride |
+| Shenyang | CN | 1761 / 1761 | 4 / 2 | 20.6 | -17 | 29.5 | 687 / 620 | E2 × H2 | — | 7 Continental à été chaud et court — E2 × H2 |
+| Almaty | KZ | 1763 / 1763 | 4 / 1 | 18.6 | -8.1 | 30.5 | 673 / 424 | E2 × H2 | — | 7 Continental à été chaud et court — E2 × H2, piémont |
+| Irkoutsk | RU | 682 / 682 | 1 / 0 | 13.5 | -21.4 | 25.7 | 477 / 403 | E3 × H2 | nuits fraîches | 8 Nordique et continental frais — E3 par les nuits (13,5) |
+| Oulan-Bator | MN | 688 / 688 | 1 / 0 | 13.5 | -25.6 | 25.2 | 273 / 254 | E3 × H2 | nuits fraîches, aride | 8 Nordique et continental frais — désert froid, −26 en janvier |
+| Iekaterinbourg | RU | 755 / 755 | 3 / 0 | 14.4 | -15.5 | 24.3 | 535 / 405 | E3 × H2 | nuits fraîches | 8 Nordique et continental frais |
+| Moscou | RU | 780 / 780 | 2 / 0 | 13.5 | -12.3 | 23.1 | — / — | E3 × H2 | nuits fraîches | 8 Nordique et continental frais |
+| Novossibirsk | RU | 804 / 804 | 1 / 0 | 13.9 | -21.2 | 25.4 | 469 / 331 | E3 × H2 | nuits fraîches | 8 Nordique et continental frais |
+| Saint-Pétersbourg | RU | 813 / 813 | 3 / 0 | 15.3 | -7.6 | 23.3 | 670 / 445 | E3 × H2 | — | 8 Nordique et continental frais |
+| Vladivostok | RU | 864 / 864 | 3 / 0 | 17.9 | -15 | 23.3 | 860 / 750 | E3 × H2 | — | 8 Nordique et continental frais — brouillard, mousson |
+| Kazan | RU | 1025 / 1025 | 3 / 0 | 15.8 | -12.8 | 25.8 | 566 / 350 | E3 × H2 | — | 8 Nordique et continental frais |
+| La Paz | BO | 0 / 0 | 0 / 0 | 4.2 | -4.1 | 17 | 603 / 525 | E4 × H1 | — | 9 Subarctique et subpolaire — El Alto, 4 000 m : E4 |
+| Erzurum | TR | 865 / 865 | 0 / 0 | 10 | -15.9 | 28.5 | 396 / 278 | E3 × H2 | nuits fraîches | 9 Subarctique et subpolaire — 1 900 m |
+| Lhassa | CN | 964 / 964 | 0 / 0 | 11.7 | -7.1 | 23.9 | 473 / 465 | E3 × H2 | nuits fraîches | 9 Subarctique et subpolaire — 3 650 m |
+| Séoul | KR | 2193 / 2193 | 5 / 3 | 22.9 | -5.5 | 30 | 1418 / 1262 | E1 × H2 | nuits chaudes, mousson / été très humide | 10 Continental à été chaud — E1 × H2, mousson |
+| Erevan | AM | 2223 / 2223 | 4 / 2 | 19.1 | -7.8 | 34.5 | 363 / 215 | E1 × H2 | — | 10 Continental à été chaud — E1 × H2 aride : continental à été chaud sec |
+| Pékin | CN | 2396 / 2396 | 5 / 3 | 22.6 | -7.1 | 32 | 586 / 551 | E1 × H2 | nuits chaudes | 10 Continental à été chaud — E1 × H2, sec l'hiver |
+| Dakar | SN | 3478 / 5501 | 12 / 12 | 25.5 | 18 | 31.3 | 393 / 390 | E0 × H0 | nuits > 24 °C, aride | 11 Tropical de plaine |
+| La Havane | CU | 3575 / 5563 | 12 / 12 | 24.5 | 19.3 | 32.4 | 1242 / 933 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 Tropical de plaine |
+| Rio de Janeiro | BR | 3558 / 5584 | 12 / 12 | 24.4 | 18.7 | 32.2 | 1069 / 817 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 Tropical de plaine |
+| Kinshasa | CD | 3419 / 5649 | 12 / 12 | 22.7 | 19.7 | 32.7 | 1482 / 1275 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 Tropical de plaine |
+| Honolulu | US | 3587 / 5696 | 12 / 12 | 24.2 | 19.3 | 31.6 | 416 / 148 | E0 × H0 | nuits > 24 °C | 11 Tropical de plaine — tropical sec |
+| Recife | BR | 3576 / 5846 | 12 / 12 | 23.3 | 20.7 | 31 | 2156 / 853 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 Tropical de plaine |
+| Dar es Salaam | TZ | 3684 / 5930 | 12 / 12 | 24.9 | 19.1 | 32.8 | 1117 / 860 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 Tropical de plaine |
+| Abidjan | CI | 3604 / 5975 | 12 / 12 | 24.9 | 22.1 | 32.4 | 1691 / 764 | E0 × H0 | nuits > 24 °C | 11 Tropical de plaine |
+| Papeete | PF | 3603 / 6042 | 12 / 12 | 23.4 | 21.1 | 31.9 | 2075 / 1651 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 Tropical de plaine |
+| Panama | PA | 3690 / 6254 | 12 / 12 | 22.9 | 21.4 | 33.4 | 1959 / 1525 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 Tropical de plaine |
+| Manaus | BR | 3785 / 6352 | 12 / 12 | 24.6 | 23.6 | 34.1 | 2362 / 998 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 Tropical de plaine |
+| Lagos | NG | 3887 / 6439 | 12 / 12 | 26.1 | 23.8 | 32.2 | 1703 / 516 | E0 × H0 | nuits > 24 °C | 11 Tropical de plaine |
+| Accra | GH | 3944 / 6487 | 12 / 12 | 25.4 | 22.9 | 33 | 799 / 331 | E0 × H0 | nuits > 24 °C | 11 Tropical de plaine |
+| Kuala Lumpur | MY | 3858 / 6497 | 12 / 12 | 25 | 23.8 | 33.7 | 2847 / 1521 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 Tropical de plaine |
+| Colombo | LK | 3901 / 6549 | 12 / 12 | 26.2 | 23.1 | 32 | 2397 / 1621 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 Tropical de plaine |
+| Hô Chi Minh-Ville | VN | 3986 / 6650 | 12 / 12 | 26.4 | 23.1 | 34.9 | 1970 / 1763 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 Tropical de plaine |
+| Jakarta | ID | 3956 / 6651 | 12 / 12 | 25.8 | 25.2 | 33.4 | 1933 / 650 | E0 × H0 | nuits > 24 °C | 11 Tropical de plaine |
+| Manille | PH | 4111 / 6793 | 12 / 12 | 27 | 23.9 | 33.8 | 2243 / 1961 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 Tropical de plaine |
+| Bangkok | TH | 4160 / 6919 | 12 / 12 | 27.2 | 23.2 | 35.7 | 1702 / 1550 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 Tropical de plaine |
+| Canton | CN | 3539 / 4541 | 10 / 7 | 25.8 | 10.6 | 33.3 | 1950 / 1671 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 Subtropical chaud à hiver doux |
+| Monterrey | MX | 3553 / 4711 | 10 / 7 | 23.5 | 10 | 36.1 | 677 / 546 | E1 × H0 | nuits chaudes | 12 Subtropical chaud à hiver doux |
+| Asunción | PY | 3337 / 4740 | 12 / 7 | 23.1 | 13.6 | 34 | 1462 / 1091 | E1 × H0 | nuits chaudes, mousson / été très humide | 12 Subtropical chaud à hiver doux |
+| Taipei | TW | 3604 / 4879 | 12 / 8 | 26.6 | 14.2 | 34.8 | 1901 / 1411 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 Subtropical chaud à hiver doux |
+| Hong Kong | HK | 3634 / 4949 | 12 / 8 | 26.9 | 14.6 | 31.6 | 2431 / 2216 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 Subtropical chaud à hiver doux |
+| Hanoï | VN | 3682 / 4991 | 12 / 9 | 26.6 | 13.8 | 34.9 | 1600 / 1444 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 Subtropical chaud à hiver doux |
+| Nouméa | NC | 3247 / 4994 | 12 / 10 | 24 | 17.5 | 29.9 | 1004 / 660 | E1 × H0 | nuits > 24 °C | 12 Subtropical chaud à hiver doux |
+| Santa Cruz (BO) | BO | 2895 / 5411 | 12 / 9 | 22.8 | 16.1 | 31.7 | 1151 / 542 | E1 × H0 | nuits chaudes | 12 Subtropical chaud à hiver doux |
+| Lahore | PK | 4326 / 5434 | 9 / 7 | 27.4 | 7.6 | 38.9 | 674 / 576 | E1 × H0 | nuits > 24 °C, chaleur extrême | 12 Subtropical chaud à hiver doux — idem |
+| Delhi | IN | 4356 / 5563 | 9 / 7 | 27.7 | 7.5 | 39.9 | 774 / 703 | E1 × H0 | nuits > 24 °C, chaleur extrême | 12 Subtropical chaud à hiver doux — hiver 7 °C, été 40 °C, mousson |
+| Dacca | BD | 3995 / 5830 | 12 / 9 | 26.5 | 13.3 | 33.9 | 1990 / 1882 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 Subtropical chaud à hiver doux |
+| Chiang Mai | TH | 3780 / 5902 | 12 / 9 | 24.5 | 15.7 | 36.7 | 1139 / 1043 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 Subtropical chaud à hiver doux |
+| Mérida (MX) | MX | 3986 / 6248 | 12 / 9 | 22.8 | 16.9 | 36.7 | 997 / 822 | E1 × H0 | nuits chaudes, mousson / été très humide | 12 Subtropical chaud à hiver doux |
+| Calcutta | IN | 4248 / 6303 | 12 / 10 | 27.1 | 14.3 | 35.5 | 1813 / 1699 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 Subtropical chaud à hiver doux |
+| Yangon | MM | 3823 / 6335 | 12 / 10 | 24 | 16.6 | 37.7 | 2841 / 2757 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 Subtropical chaud à hiver doux |
+| Mumbai | IN | 4002 / 6458 | 12 / 11 | 27 | 16.9 | 34.1 | 2502 / 2489 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 Subtropical chaud à hiver doux |
+| Téhéran | IR | 3067 / 3112 | 6 / 4 | 25.1 | 0.8 | 35.3 | 300 / 86 | E1 × H1 | nuits > 24 °C | 13 Aride et désertique — aride, 1 200 m, hiver frais |
+| Lima | PE | 2557 / 3824 | 12 / 5 | 21 | 15.3 | 28 | 6 / 2 | E1 × H0 | nuits chaudes, aride | 13 Aride et désertique — aride frais : brouillard, 6 mm de pluie, jamais chaud |
+| Marrakech | MA | 3162 / 3896 | 7 / 3 | 21.1 | 5.9 | 37.7 | 221 / 81 | E1 × H0 | nuits chaudes, aride | 13 Aride et désertique |
+| Le Caire | EG | 3551 / 4585 | 9 / 6 | 24.3 | 10.1 | 35 | 25 / 2 | E1 × H0 | nuits > 24 °C, aride | 13 Aride et désertique |
+| Riyad | SA | 4958 / 6146 | 9 / 7 | 29.5 | 7.2 | 43.6 | 100 / 31 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 Aride et désertique |
+| Karachi | PK | 4356 / 6247 | 12 / 8 | 28.6 | 12 | 35.7 | 318 / 292 | E1 × H0 | nuits > 24 °C, aride | 13 Aride et désertique |
+| Dubaï | AE | 4751 / 6291 | 12 / 9 | 30.4 | 14.3 | 42.1 | 95 / 10 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 Aride et désertique |
+| Cusco | PE | 574 / 1254 | 0 / 0 | 8 | 1.2 | 22.3 | 728 / 134 | E4 × H1 | — | 14 Tropical d'altitude — 3 400 m, gel possible |
+| Bogota | CO | 853 / 1432 | 0 / 0 | 9.6 | 6.4 | 20.2 | 877 / 541 | T × H0 | nuits fraîches | 14 Tropical d'altitude — nuits 9 °C toute l'année : nouaison difficile |
+| Quito | EC | 917 / 1509 | 0 / 0 | 9 | 8.1 | 21.6 | 1100 / 565 | T × H0 | nuits fraîches | 14 Tropical d'altitude — idem |
+| Kunming | CN | 1951 / 2216 | 7 / 0 | 17.6 | 4 | 25.4 | 991 / 892 | E2 × H1 | mousson / été très humide | 14 Tropical d'altitude — printemps éternel mais hiver à 4 °C |
+| Addis-Abeba | ET | 1561 / 2583 | 2 / 0 | 12.2 | 7.5 | 25.8 | 1056 / 931 | T × H0 | nuits fraîches, mousson / été très humide | 14 Tropical d'altitude — 2 350 m, nuits 7-12 |
+| Curitiba | BR | 2081 / 2830 | 7 / 0 | 17.8 | 9.3 | 27.2 | 1631 / 1093 | T × H0 | mousson / été très humide | 14 Tropical d'altitude — 900 m |
+| Mexico | MX | 1962 / 2948 | 6 / 0 | 13.8 | 8.5 | 27.5 | 847 / 795 | T × H0 | nuits fraîches | 14 Tropical d'altitude — 2 250 m, nuits 8-14 |
+| Harare | ZW | 1433 / 3067 | 7 / 0 | 15.8 | 6.5 | 28.8 | 841 / 99 | T × H0 | — | 14 Tropical d'altitude — normales 1961-1990 |
+| Antananarivo | MG | 2422 / 3499 | 9 / 0 | 17.5 | 10.7 | 27.1 | 1171 / 1132 | T × H0 | mousson / été très humide | 14 Tropical d'altitude |
+| Nairobi | KE | 2238 / 3571 | 11 / 0 | 15.4 | 11.9 | 28 | 749 / 565 | T × H0 | — | 14 Tropical d'altitude — printemps éternel |
+| Windhoek | NA | 2655 / 3601 | 8 / 0 | 17.2 | 6.2 | 31.3 | 378 / 372 | T × H0 | — | 14 Tropical d'altitude — semi-aride d'altitude |
+| Guatemala | GT | 2259 / 3623 | 12 / 0 | 17.1 | 13.4 | 28.4 | 1354 / 1308 | T × H0 | mousson / été très humide | 14 Tropical d'altitude |
+| São Paulo | BR | 2522 / 3712 | 12 / 4 | 19.6 | 12.8 | 29 | 1594 / 1316 | E1 × H0 | mousson / été très humide | 14 Tropical d'altitude — 800 m |
+| Guadalajara | MX | 2674 / 4014 | 9 / 0 | 17.2 | 10.6 | 31.9 | 1013 / 958 | T × H0 | mousson / été très humide | 14 Tropical d'altitude |
+| Brasília | BR | 2366 / 4147 | 12 / 6 | 18.5 | 13.9 | 29.1 | 1479 / 373 | E1 × H0 | — | 14 Tropical d'altitude — 1 100 m, saison sèche |
+| Lusaka | ZM | 2309 / 4208 | 10 / 2 | 18.3 | 10.5 | 31.5 | 757 / 35 | E1 × H0 | — | 14 Tropical d'altitude |
+| Kampala | UG | 2537 / 4238 | 12 / 0 | 17.5 | 16 | 28.6 | 1204 / 763 | T × H0 | — | 14 Tropical d'altitude — équateur à 1 200 m |
+| Oaxaca | MX | 2900 / 4564 | 9 / 0 | 16.7 | 10.3 | 34.9 | 853 / 811 | T × H0 | mousson / été très humide | 14 Tropical d'altitude |
+| San José (CR) | CR | 2687 / 4598 | 12 / 12 | 19.2 | 18.3 | 30.3 | 1971 / 1772 | E0 × H0 | mousson / été très humide | 14 Tropical d'altitude — 1 100 m, tropical doux |
+| Medellín | CO | 2837 / 4766 | 12 / 1 | 18 | 17.4 | 28.7 | 2238 / 1126 | E1 × H0 | mousson / été très humide | 14 Tropical d'altitude — printemps éternel |
+
+Ce que le reste du monde impose à la typologie ([climate-zones.md](climate-zones.md) v4) :
+
+- **Deux cas d'été nouveaux.** E0 « tropical de plaine » : aucun mois où la nuit descend sous
+  18 °C (Bangkok, Lagos, Manaus, La Havane, Honolulu) — pas de saison thermique, la saison est
+  celle des pluies, le piment pousse toute l'année et vit plusieurs ans. T « tropical d'altitude » :
+  jamais de gel mais jamais chaud (Bogotá : nuits à 6-10 °C toute l'année, Mexico 8-14, Nairobi
+  12-15, São Paulo 13-20) — croissance continue mais lente, nouaison difficile quand les nuits
+  restent sous 12 °C ; c'est le berceau des *Capsicum* et l'un des climats **difficiles** du monde.
+- **Un axe eau.** L'aridité (pluie annuelle < 300 mm ou ≥ 9 mois secs : Riyad, Dubaï, Le Caire,
+  Marrakech, Téhéran, Karachi, Lima, Phoenix) et la mousson (≥ 800 mm sur la saison chaude : Mumbai,
+  Dacca, Hong Kong, Séoul, Katmandou, Kinshasa) ne changent pas la case thermique mais changent tous
+  les conseils d'arrosage, de substrat et de maladies : modificateurs « aride » et « mousson ».
+- **La chaleur extrême** (Tx ≥ 38 °C : Delhi, Lahore, Riyad, Dubaï, Phoenix, Las Vegas) s'ajoute aux
+  nuits > 24 °C comme modificateur : ombrage et calendrier décalé (culture d'hiver).
+- **Quatre zones de plus** (11 à 14) : tropical de plaine, subtropical chaud à hiver doux (Canton,
+  Hong Kong, Taipei, Hanoï, Mumbai, Delhi, Monterrey, Asunción — été à nuits > 24 °C, hiver à 10-17 °C
+  sans gel), aride et désertique, tropical d'altitude. Les dix premières zones absorbent le reste :
+  Moscou, Kazan, Novossibirsk, Vladivostok en 8 ; Harbin, Shenyang, Almaty, Ürümqi en 7 ; Pékin, Séoul,
+  Erevan en 10 ; Istanbul, Shanghai, Wuhan, Chengdu, Busan, Krasnodar, Tbilissi en 2 ; Tel Aviv,
+  Beyrouth, Tunis, Alger, Casablanca, Izmir en 1 ; Erzurum, Lhassa, La Paz en 9.

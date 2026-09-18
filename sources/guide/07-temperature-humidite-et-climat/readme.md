@@ -1,6 +1,6 @@
 # 7. Température, humidité et climat
 
-38 pages du plan (docs/content/guide-plan.md §2.7). Un dossier par page ; chaque readme dit ce que la page doit contenir et liste les fiches brouillon présentes.
+42 pages du plan (docs/content/guide-plan.md §2.7). Un dossier par page ; chaque readme dit ce que la page doit contenir et liste les fiches brouillon présentes.
 
 | Page | Niveau | Portée | Fiches |
 | --- | --- | --- | --- |
@@ -29,7 +29,7 @@
 | [Après un gel : la plante est-elle perdue ?](apres-un-gel-la-plante-est-elle-perdue/readme.md) | 1 | ★ |  |
 | [Dernières gelées](dernieres-gelees/readme.md) | 1 | ★ |  |
 | [Altitude et saison](altitude-et-saison/readme.md) | 2 | ★ |  |
-| [Les zones de culture du piment dans le monde tempéré : dix climats](les-zones-de-culture-du-piment-dans-le-monde-tempere-dix-climats/readme.md) | 1 | 🌶 |  |
+| [Les zones de culture du piment dans le monde : quatorze climats](les-zones-de-culture-du-piment-dans-le-monde-quatorze-climats/readme.md) | 1 | 🌶 |  |
 | [Cultiver en climat méditerranéen littoral (Nice, Palerme, Athènes, Split)](cultiver-en-climat-mediterraneen-littoral-nice-palerme-athenes-split/readme.md) | 1 | 🌶 |  |
 | [Cultiver en climat subtropical humide et méditerranéen intérieur (Marseille, Rome, Madrid, plaine du Pô, New York)](cultiver-en-climat-subtropical-humide-et-mediterraneen-interieur-marseille-rome-madrid-plaine-du-po-new-york/readme.md) | 1 | 🌶 |  |
 | [Cultiver en climat océanique à été doux (Bordeaux, Pays basque, Galice, Nantes)](cultiver-en-climat-oceanique-a-ete-doux-bordeaux-pays-basque-galice-nantes/readme.md) | 1 | 🌶 |  |
@@ -40,5 +40,9 @@
 | [Cultiver en climat nordique et continental frais (Scandinavie, Baltique, Prairies, Québec, Maritimes)](cultiver-en-climat-nordique-et-continental-frais-scandinavie-baltique-prairies-quebec-maritimes/readme.md) | 1 | 🌶 |  |
 | [Cultiver en climat subarctique et subpolaire (Laponie, Islande, Écosse du nord, Alaska)](cultiver-en-climat-subarctique-et-subpolaire-laponie-islande-ecosse-du-nord-alaska/readme.md) | 2 | 🌶 |  |
 | [Cultiver en climat continental à été chaud (Chicago, Kansas City, St. Louis)](cultiver-en-climat-continental-a-ete-chaud-chicago-kansas-city-st-louis/readme.md) | 1 | 🌶 |  |
+| [Cultiver en climat tropical de plaine (Bangkok, Lagos, Manaus, La Havane)](cultiver-en-climat-tropical-de-plaine-bangkok-lagos-manaus-la-havane/readme.md) | 1 | 🌶 |  |
+| [Cultiver en climat subtropical chaud à hiver doux (Canton, Hong Kong, Delhi, Monterrey, Houston)](cultiver-en-climat-subtropical-chaud-a-hiver-doux-canton-hong-kong-delhi-monterrey-houston/readme.md) | 1 | 🌶 |  |
+| [Cultiver en climat aride et désertique (Le Caire, Riyad, Phoenix, Marrakech)](cultiver-en-climat-aride-et-desertique-le-caire-riyad-phoenix-marrakech/readme.md) | 1 | 🌶 |  |
+| [Cultiver en climat tropical d'altitude (Mexico, Bogotá, Nairobi, São Paulo)](cultiver-en-climat-tropical-d-altitude-mexico-bogota-nairobi-sao-paulo/readme.md) | 1 | 🌶 |  |
 | [Ma région mois par mois : le calendrier climatique](ma-region-mois-par-mois-le-calendrier-climatique/readme.md) | 1 | 🌶 |  |
 | [Réussir le piment en climat frais : les règles d'or](reussir-le-piment-en-climat-frais-les-regles-d-or/readme.md) | 1 | 🌶 |  |

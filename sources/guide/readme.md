@@ -1,6 +1,6 @@
 # Arborescence du guide
 
-Reproduction du plan docs/content/guide-plan.md (729 pages en 32 domaines, 24 collections) avec, dans chaque dossier, un readme.md qui dit ce que la page doit contenir et liste les fiches brouillon présentes. Généré par scripts/build-guide-tree.mjs ; les fiches ont été rangées par scripts/sort-draft-cards.mjs.
+Reproduction du plan docs/content/guide-plan.md (733 pages en 32 domaines, 24 collections) avec, dans chaque dossier, un readme.md qui dit ce que la page doit contenir et liste les fiches brouillon présentes. Généré par scripts/build-guide-tree.mjs ; les fiches ont été rangées par scripts/sort-draft-cards.mjs.
 
 - [1. Bases](01-bases/readme.md) — 25 pages
 - [2. Graines et germination](02-graines-et-germination/readme.md) — 38 pages
@@ -8,7 +8,7 @@ Reproduction du plan docs/content/guide-plan.md (729 pages en 32 domaines, 24 co
 - [4. Racines](04-racines/readme.md) — 9 pages
 - [5. Contenants et rempotage](05-contenants-et-rempotage/readme.md) — 14 pages
 - [6. Lumière](06-lumiere/readme.md) — 25 pages
-- [7. Température, humidité et climat](07-temperature-humidite-et-climat/readme.md) — 38 pages
+- [7. Température, humidité et climat](07-temperature-humidite-et-climat/readme.md) — 42 pages
 - [8. Eau et arrosage](08-eau-et-arrosage/readme.md) — 25 pages
 - [9. pH et EC](09-ph-et-ec/readme.md) — 21 pages
 - [10. Nutrition](10-nutrition/readme.md) — 44 pages
