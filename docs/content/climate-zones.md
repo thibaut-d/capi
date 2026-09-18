@@ -18,17 +18,18 @@ Sur 50 villes de Palerme à Fairbanks (normales 1991-2020, Wikipédia citant les
 - **L'été sépare tout.** Deux grandeurs suffisent : la **chaleur des nuits de juillet** (Tn) et la
   **somme de chaleur** de la saison (degrés-jours base 10 °C, avril-octobre, notés GDD10). Elles
   forment des paliers nets :
-  - GDD10 < 700 et Tn juillet < 12 °C : Reykjavik 113, Tromsø 190, Whitehorse 298, Rovaniemi 447,
-    Fairbanks 521, Inverness 661 — aucun mois de nuits douces ;
-  - 700-1 250 : Anchorage, Winnipeg, Oslo, Helsinki, Plymouth, Dublin, Gap, Amsterdam, Stockholm,
-    Brest, Copenhague, Varsovie, Innsbruck, Épinal, Berlin, Montréal, Le Puy, Bruxelles — Tn juillet
-    12-14,5 °C (sauf Montréal, 16,7) ;
-  - 1 250-1 900 : Munich, Aurillac, Londres, Minneapolis, Toronto, Strasbourg, Francfort,
-    Clermont-Ferrand, Chambéry, Saint-Jacques, Prague, Budapest, Paris, Biarritz, Bordeaux, Lyon
-    (1 874) — Tn juillet 13-18,5 °C ;
-  - **trou net entre 1 874 (Lyon) et 2 210 (Milan)** ;
-  - ≥ 2 200 : Milan, Bologne, Nice, Rome, Barcelone, Marseille, Madrid, Split, Palerme, Athènes —
-    Tn juillet ≥ 19 °C.
+  (valeurs recalculées sur les douze moyennes mensuelles, [climate-reference-cities.md](climate-reference-cities.md) § recalcul) :
+  - GDD10 < 700 et Tn juillet < 12 °C : Reykjavik 81, Tromsø 112, Whitehorse 313, Rovaniemi 345,
+    Anchorage 394, Inverness 512, Fairbanks 533 — aucun mois de nuits douces ;
+  - 700-1 250 : Helsinki 693 (deux mois de nuits ≥ 12), Oslo, Dublin, Stockholm, Copenhague,
+    Plymouth, Winnipeg, Brest, Amsterdam, Épinal, Bruxelles, Le Puy, Varsovie, Berlin, Munich,
+    Londres, Innsbruck, Aurillac 1 177 — Tn juillet 12-15 °C ;
+  - 1 250-1 950 : Kiev, Montréal, Francfort, Strasbourg, Gap, Clermont-Ferrand, Minneapolis, Prague,
+    Chambéry, Toronto, Saint-Jacques, Paris, Bucarest, Budapest, Biarritz, Lyon, Bordeaux, Vienne,
+    Belgrade 1 932 — Tn juillet 13,8-18,4 °C ;
+  - **trou net entre 1 932 (Belgrade) et 2 106 (Milan)** ;
+  - ≥ 2 100 : Milan, Bologne, Nice, Madrid, Marseille, Barcelone, Rome, Split, Palerme, Athènes
+    3 034 — Tn juillet ≥ 19 °C.
 - **Deux façons d'avoir « peu de chaleur »** qui n'appellent pas la même réponse : l'été **long mais
   frais** de l'océanique (Brest : 200 jours sans gel mais Tn juillet 13 °C — c'est la chaleur qui
   manque, pas le temps) et l'été **chaud mais court** du continental (Montréal : Tn juillet 16,7 °C,
@@ -76,10 +77,10 @@ reconnaît. Exemples tirés du jeu de villes.
 | --- | --- | --- | --- | --- |
 | 1 | **Méditerranéen littoral** | E1 × H0 | Nice, Palerme, Athènes, Split, Malaga | chaleur, eau, coup de soleil ; hivernage dehors possible |
 | 2 | **Méditerranéen intérieur et subtropical humide** | E1 × H1 | Marseille, Rome, Barcelone, Madrid (steppique : eau), Milan, Bologne (plaine du Pô : brouillard, hiver froid) | été chaud, mais gel l'hiver : rentrer ou annuelle ; Pô = humidité |
-| 3 | **Océanique à été doux** | E2 × H1, humide | Bordeaux, Biarritz, Saint-Jacques, Londres, Nantes | précoces et mi-saison ; humidité et maladies ; Espelette est ici |
-| 4 | **Tempéré de plaine** | E2 × H1 | Paris, Lyon, Strasbourg, Francfort, Munich, Prague, Clermont-Ferrand ; variante continentale sèche : Vienne, Budapest, Belgrade, Bucarest | la saison courte classique : sol à 15-16 °C, gelées tardives, récolte avant la première gelée |
-| 5 | **Océanique frais** | E3 × H1, humide, « long mais frais » | Brest, Plymouth, Dublin, Amsterdam, Bruxelles, Copenhague | la chaleur manque : abri passif, mur, précoces tolérantes aux nuits fraîches |
-| 6 | **Moyenne montagne** | E3 × H1-H2, altitude | Le Puy, Aurillac, Gap, Innsbruck, Épinal, Chambéry (limite E2) | nuits fraîches tout l'été, gel tardif : cloche, tunnel, pots, précoces ; écarts énormes entre stations |
+| 3 | **Océanique à été doux** | E2 × H1, humide | Bordeaux, Biarritz, Saint-Jacques, Nantes | précoces et mi-saison ; humidité et maladies ; Espelette est ici |
+| 4 | **Tempéré de plaine** | E2 × H1 | Paris, Lyon, Strasbourg, Francfort, Prague, Clermont-Ferrand, Chambéry ; variante continentale sèche : Vienne, Budapest, Belgrade, Bucarest | la saison courte classique : sol à 15-16 °C, gelées tardives, récolte avant la première gelée |
+| 5 | **Océanique frais** | E3 × H1, humide, « long mais frais » | Brest, Plymouth, Dublin, Amsterdam, Bruxelles, Copenhague, Londres (1 131) | la chaleur manque : abri passif, mur, précoces tolérantes aux nuits fraîches |
+| 6 | **Moyenne montagne** | E3 × H1-H2, altitude | Le Puy, Aurillac, Épinal, Innsbruck, Munich (plateau bavarois, 520 m), Gap (1 369 mais nuits à 13,8 °C) | nuits fraîches tout l'été, gel tardif : cloche, tunnel, pots, précoces ; écarts énormes entre stations |
 | 7 | **Continental à été chaud et court** | E2 « chaud mais court » × H2, jours longs | Montréal, Québec, Ottawa, Toronto, Minneapolis, Burlington ; en Europe seulement Kiev et l'est | démarrage très précoce, plantation 14 j après le gel, tunnel ×3-6, précoces vigoureuses |
 | 8 | **Nordique** | E3 × H2, jours longs | Helsinki, Stockholm, Oslo, Varsovie, Tallinn, Winnipeg, Berlin (limite) | été court et frais, jours de 17-19 h : serre courante, précoces seulement, modèle Fatalii |
 | 9 | **Subarctique et subpolaire** | E4 × H1-H2 | Rovaniemi, Tromsø, Fairbanks, Anchorage, Whitehorse, Reykjavik, Inverness | intérieur ou serre ; dehors en pot par beau temps ; jamais de pleine terre |
@@ -114,9 +115,10 @@ la zone 2 avec un mot sur l'eau.
 
 ## 5. Ce qui reste incertain
 
-- Les GDD10 des villes sont **estimés** depuis les moyennes mensuelles (modèle sinusoïdal), pas
-  mesurés ; les seuils du § 2 sont donc des ordres de grandeur à recalculer sur les normales
-  quotidiennes quand le pipeline de données existera.
+- Les GDD10 des villes sont calculés sur les douze moyennes mensuelles (recalcul du 2026-09-18,
+  qui a corrigé de −100 à −350 le modèle à deux points sur les climats océaniques et nordiques) ;
+  ils restent des approximations mensuelles, à recalculer sur les normales quotidiennes quand le
+  pipeline de données existera. Les seuils du § 2 tiennent après recalcul.
 - Les jours sans gel ne sont mesurés que pour 10 villes sur 50.
 - Les degrés-jours du piment par stade (OSU) sont probablement en °F-jours : à convertir avant
   toute comparaison avec nos GDD10 en °C.

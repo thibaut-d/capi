@@ -200,3 +200,82 @@ sur la nécessité de corriger par l'altitude station par station plutôt que pa
   locales italiennes) et pour les données SMHI (Suède, rapportées CC BY 4.0 mais non confirmées par
   fetch direct — cohérent avec le constat déjà fait dans
   [climate-data-notes.md](climate-data-notes.md)).
+
+## Recalcul sur les douze moyennes mensuelles (2026-09-18)
+
+Le modèle sinusoïdal à deux points surestimait la somme de chaleur des climats océaniques et
+nordiques (il prolonge l'été symétriquement autour de juillet, alors que ces climats ont des
+printemps froids) : jusqu'à −300 GDD pour Stockholm, Copenhague, Dublin, Anchorage. Les colonnes
+`gdd_base10_avr_oct_12moyennes` et `mois_tn_sup_12C_12moyennes` du CSV sont désormais calculées
+sur les **douze moyennes mensuelles** (Tmoy quand la page la donne, sinon (Tx + Tn)/2) lues dans
+le tableau de normales de la page Wikipédia indiquée (`page_12moyennes`), 1991-2020 quand la page
+propose plusieurs stations ; les anciennes valeurs sont conservées dans `gdd_modele_2points` et
+`mois_modele_2points`. Formule : GDD10 = Σ(avril→octobre) max(0, Tmoy(mois) − 10) × jours du mois ;
+mois Tn ≥ 12 = nombre de mois dont la Tn moyenne mesurée atteint 12 °C. Quatre villes ajoutées
+(Bucarest, Kiev, Belgrade, Vienne) pour la vérification du sous-cas « chaud mais court ». Écarts
+de station à noter : Gap (page EN, station de vallée : Tn juillet 13,8 contre 11,4 sur la page FR),
+Londres (Heathrow 1991-2020 : 14,2 contre 13,2), Oslo (Blindern : 13,4 contre 12,5).
+
+| Ville | GDD10 (2 points → 12 moyennes) | mois Tn ≥ 12 | Tn juil. | Tn mois froid | Cases | Page lue |
+| --- | --- | --- | --- | --- | --- | --- |
+| Reykjavik | 113 → **81** | 0 | 9.1 | -1.9 | E4 × H1 | Template:Reykjavík weatherbox |
+| Tromso | 190 → **112** | 0 | 9 | -5.6 | E4 × H2 | Tromsø |
+| Whitehorse | 298 → **313** | 0 | 8.5 | -18.9 | E4 × H2 | Template:Whitehorse weatherbox |
+| Rovaniemi | 447 → **345** | 0 | 11.8 | -13.5 | E4 × H2 | Rovaniemi |
+| Anchorage | 746 → **394** | 0 | 11.6 | -11.7 | E4 × H2 | Template:Anchorage weatherbox |
+| Inverness | 661 → **512** | 0 | 11.3 | 1.3 | E4 × H1 | Inverness |
+| Fairbanks | 521 → **533** | 0 | 11.7 | -27.3 | E4 × H2 | Fairbanks, Alaska |
+| Helsinki | 878 → **693** | 2 | 14.5 | -6.3 | E3 × H2 | Helsinki |
+| Oslo | 828 → **703** | 2 | 13.4 | -4.7 | E3 × H1 | Oslo |
+| Dublin | 1071 → **806** | 2 | 13.5 | 4.1 | E3 × H1 | Dublin (Tmoy = (Tx+Tn)/2) |
+| Stockholm | 1117 → **816** | 2 | 14.8 | -3.2 | E3 × H1 | Stockholm |
+| Copenhague | 1140 → **852** | 2 | 14.3 | 0.7 | E3 × H1 | Copenhagen |
+| Plymouth | 1025 → **870** | 2 | 13.2 | 3.9 | E3 × H1 | Plymouth |
+| Winnipeg | 763 → **910** | 1 | 13.2 | -21.2 | E3 × H2 | Template:Winnipeg weatherbox |
+| Brest | 1121 → **935** | 2 | 13.1 | 4.3 | E3 × H1 | Brest, France |
+| Amsterdam | 1114 → **975** | 2 | 13.5 | 1 | E3 × H1 | Amsterdam |
+| Épinal | 1200 → **1048** | 2 | 13.2 | -0.9 | E3 × H1 | Épinal |
+| Bruxelles | 1241 → **1060** | 3 | 14.1 | 1.4 | E3 × H1 | Brussels |
+| Le Puy-en-Velay | 1208 → **1061** | 2 | 12.4 | -1.4 | E3 × H1 | Le Puy-en-Velay |
+| Varsovie | 1144 → **1067** | 3 | 14.5 | -4 | E3 × H1 | Warsaw |
+| Berlin | 1201 → **1082** | 2 | 14 | -2.2 | E3 × H1 | Berlin |
+| Munich | 1270 → **1106** | 3 | 14.7 | -1.8 | E3 × H1 | Munich |
+| Londres | 1395 → **1131** | 3 | 14.2 | 2.7 | E3 × H1 | Template:London weatherbox |
+| Innsbruck | 1185 → **1149** | 3 | 13.1 | -4.5 | E3 × H1 | Innsbruck |
+| Aurillac | 1315 → **1177** | 2 | 13.5 | -0.4 | E3 × H1 | Aurillac |
+| Kiev | — → **1288** | 3 | 16.7 | -5.5 | E2 × H2 | Kyiv |
+| Montréal | 1206 → **1306** | 3 | 17.9 | -12.4 | E2 × H2 | Climate of Montreal |
+| Francfort | 1491 → **1339** | 3 | 14.8 | 0.4 | E2 × H1 | Frankfurt |
+| Strasbourg | 1489 → **1354** | 3 | 14.9 | -0.2 | E2 × H1 | Strasbourg |
+| Gap | 1084 → **1369** | 2 | 13.8 | -1.4 | E2 × H1 | Gap, Hautes-Alpes |
+| Clermont-Ferrand | 1529 → **1379** | 3 | 14.5 | 0.6 | E2 × H1 | Clermont-Ferrand |
+| Minneapolis | 1465 → **1449** | 3 | 17.8 | -13.6 | E2 × H2 | FR Minneapolis |
+| Prague | 1630 → **1455** | 4 | 16.6 | -0.5 | E2 × H1 | Prague |
+| Chambéry | 1587 → **1464** | 3 | 15 | -0.7 | E2 × H1 | Chambéry |
+| Toronto | 1477 → **1464** | 4 | 18.1 | -6.7 | E2 × H2 | Template:Toronto weatherbox |
+| Saint-Jacques-de-Compostelle | 1596 → **1479** | 4 | 14.4 | 5.4 | E2 × H0 | Santiago de Compostela |
+| Paris | 1708 → **1583** | 4 | 16 | 3.4 | E2 × H1 | Climate of Paris |
+| Bucarest | — → **1599** | 3 | 15.6 | -5 | E2 × H1 | Bucharest |
+| Budapest | 1662 → **1623** | 4 | 16.7 | -2.5 | E2 × H1 | Budapest |
+| Biarritz | 1732 → **1660** | 4 | 16.9 | 4.9 | E2 × H1 | Biarritz |
+| Lyon | 1874 → **1697** | 4 | 17 | 1.1 | E2 × H1 | Lyon |
+| Bordeaux | 1848 → **1745** | 4 | 16.2 | 3.6 | E2 × H1 | Bordeaux |
+| Vienne | — → **1748** | 5 | 17.7 | -0.1 | E2 × H1 | Vienna |
+| Belgrade | — → **1932** | 5 | 18.4 | -0.7 | E2 × H1 | Belgrade |
+| Milan | 2210 → **2106** | 5 | 19.3 | -0.4 | E1 × H1 | Template:Milan weatherbox |
+| Bologne | 2229 → **2134** | 5 | 19.1 | -0.5 | E1 × H1 | Bologna |
+| Nice | 2363 → **2159** | 6 | 20.8 | 5.8 | E1 × H0 | Nice |
+| Madrid | 2552 → **2211** | 4 | 19.5 | 3 | E1 × H1 | Climate of Madrid |
+| Marseille | 2431 → **2242** | 6 | 19.7 | 3.6 | E1 × H1 | Marseille |
+| Barcelone | 2414 → **2266** | 6 | 20.8 | 5.5 | E1 × H0 | Barcelona |
+| Rome | 2399 → **2370** | 6 | 19.3 | 3.2 | E1 × H1 | Rome |
+| Split | 2819 → **2496** | 6 | 22.8 | 5.9 | E1 × H0 | Split, Croatia |
+| Palerme | 2936 → **2722** | 8 | 22.5 | 8.9 | E1 × H0 | Palermo |
+| Athènes | 2994 → **3034** | 8 | 24.2 | 7.1 | E1 × H0 | Athens |
+
+Ce que le recalcul change : le trou entre E2 et E1 tient (Belgrade 1 932 → Milan 2 106) ; le seuil
+E3/E2 à 1 250 fait basculer **Londres (1 131), Munich (1 106), Innsbruck (1 149) et Aurillac (1 177)
+en E3** — cohérent avec la pratique (serre recommandée à Londres et en Bavière) ; Helsinki (693)
+tombe sous 700 mais garde deux mois de nuits ≥ 12 °C et reste E3 par la règle « GDD ≥ 700 ou Tn
+juillet ≥ 12 » ; Anchorage (394) rejoint franchement E4 ; Winnipeg monte à 910 (son été continental
+court mais net) ; Gap monte à 1 369 mais avec des nuits à 13,8 °C reste une ville de montagne.
