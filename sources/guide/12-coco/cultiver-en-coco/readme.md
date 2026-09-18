@@ -2,7 +2,7 @@
 
 Domaine 12 — Coco · niveau 1 (débutant, l'enfant) · portée universelle (toute plante, bloc « pour le piment »)
 
-Présente la coco comme un substrat léger fait de fibre de noix de coco, qui retient bien l'eau et l'air mais ne nourrit presque pas la plante : tout l'engrais doit être apporté à chaque arrosage. Message clé pour l'enfant : la coco est comme un pot vide qu'on nourrit soi-même. Forme : PICTO + comparaison rapide avec le terreau en une phrase.
+Présente la coco comme un substrat léger fait de fibre de noix de coco, qui retient bien l'eau et l'air mais ne nourrit presque pas la plante : tout l'engrais vient de l'arrosage. Message clé pour l'enfant : la coco est comme un pot vide qu'on nourrit soi-même. Dit aussi qu'on la mélange presque toujours à de la perlite (la coco 100 % pure donne les plus petits fruits chez le poivron) et qu'il existe des cocos « prêtes » déjà enrichies (Coco Kaya de Biobizz : coco + tourbe + perlite + engrais léger, bio), plus simples pour débuter. Forme : PICTO + comparaison rapide avec le terreau en une phrase.
 
 ## Fiches brouillon (3)
 

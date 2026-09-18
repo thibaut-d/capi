@@ -2,7 +2,7 @@
 
 Domaine 12 — Coco · niveau 1 (débutant, l'enfant) · portée universelle (toute plante, bloc « pour le piment »)
 
-En coco, on arrose plus souvent qu'en terreau, en petites quantités, en laissant toujours un peu d'eau ressortir par le fond du pot (le runoff). Message clé pour l'enfant : la coco a soif souvent mais un peu à chaque fois. Forme : PICTO + geste illustré (eau qui sort par le fond) + repère de fréquence.
+En coco, on arrose plus souvent qu'en terreau, en petites quantités, en laissant toujours 10-20 % de l'eau ressortir par le fond (le drainage ou runoff) — jusqu'à 25-30 % en culture intensive. Introduit le « dryback » : ce n'est pas le nombre d'arrosages qui compte, c'est qu'un léger ressuyage ait lieu entre deux, sans jamais laisser sécher complètement. Message clé pour l'enfant : la coco a soif souvent mais un peu à chaque fois, et l'eau doit ressortir. Forme : PICTO + geste illustré (eau qui sort par le fond) + repère de fréquence.
 
 ## Fiches brouillon (2)
 

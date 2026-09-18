@@ -42,6 +42,58 @@ produits (Canna, Biobizz) et un fabricant pour ses tableaux d'application (Terra
 Voir aussi `sources/guide/10-nutrition/sources.md` pour la fiche produit Plagron Cocos A+B (dosage
 détaillé) et Terra Aquatica (tableaux d'application par substrat, dont coco).
 
+## Recherche ciblée coco — lot 1, pratique (2026-09-18)
+
+Recherche centrée sur la pratique générale de la culture en coco pour un amateur (pot, arrosage
+à la main ou goutte-à-goutte) : les 10 URL déjà citées plus haut n'ont pas été répétées, la
+recherche est allée plus loin sur les mêmes sites (Coco For Cannabis, Canna) et a ouvert de
+nouveaux sites : fabricants (Plagron, Atami, Terra Aquatica), Grow Weed Easy, un forum anglophone
+(Percy's Grow Room, RollItUp), deux sites/forums allemands de piments (Pepperworld,
+Chili-Pepper.de), un forum finlandais (Chilifoorumi.fi), un semencier sud-africain (Chillihead),
+deux sites cannabis sur les symptômes d'arrosage (Budsites, WeedSeedsExpress), une extension
+universitaire (NC State), deux études en accès libre CC BY 4.0 sur l'irrigation en coco (concombre,
+tomate — pas le piment) et trois vidéos YouTube. 26 sources nouvelles au total, 1 PDF enregistré
+(tableau de dosage Canna). Sites du périmètre demandé restés sans résultat exploitable : GHE/Hesi
+(pages produit trouvées mais redondantes avec Terra Aquatica/Plagron, non citées), Biobizz (déjà
+cité en lot précédent), UMass et UF/IFAS (ouverts, contenu trop général pour être cité au niveau
+page, résumé ci-dessous) ; the Hot Pepper, Pepperfriends, Peperonciniamoci et Reddit r/HotPeppers
+bloquent ou n'exposent pas de contenu exploitable aux agents (403, cookie/consentement, ou pas de
+résultat indexé) ; le PDF « Chillies Coco Care Sheet » (irp-cdn.multiscreensite.com) est en 403.
+
+### Guides et articles (niveau domaine, pas assez ciblés pour une seule page)
+
+- [Growing Media and Nutrition — New England Vegetable Management Guide](https://nevegetable.org/vegetable-transplant-production/growing-media-and-nutrition) — UMass Amherst (extension), anglais, fiche technique
+  · Droits : **inspiration seule** (© 2026 University of Massachusetts Amherst)
+  · Ce qu'on y prend : la coco (« shredded coconut husks ») est un composant courant et accepté en bio des substrats sans sol pour semis maraîchers ; dosage d'engrais croissant avec la maturité (50-100 ppm N jeunes semis → 200 ppm N à chaque arrosage ou 300 ppm N/semaine en alternance avec de l'eau claire).
+- [ENH1359/EP623 — Common Media Used in Hydroponics](https://ask.ifas.ufl.edu/publication/EP623) — UF/IFAS Extension, anglais, fiche technique (2024)
+  · Droits : **inspiration seule** (© 2024 University of Florida)
+  · Ce qu'on y prend : deux textures de coco (grossière = meilleur drainage/aération ; fine = meilleure rétention d'eau), pH 5,5-6,8, rinçage nécessaire avant usage (sels des zones de production), CEC modérée, non réutilisable en circuit fermé/recirculant (risque de colmatage).
+
+### Vidéos
+
+- [Transplanting Peppers into Coco Coir Slabs — Hydroponic Greenhouse Drip Irrigation & Nutrients](https://www.youtube.com/watch?v=kQM_yM6WIeo) — chaîne *Brookview Farms*, anglais, vidéo (13/04/2026)
+  · Droits : **inspiration seule** (© Brookview Farms / YouTube)
+  · Pages : « Cultiver en coco »
+  · Ce qu'on y prend : transplantation de plants de piment dans des plaques de coco compressées en système goutte-à-goutte, avec rinçage du système avant mise en culture.
+- [Growing Sweet Peppers in Coconut Coir: Journey from Seed to Harvest](https://www.youtube.com/watch?v=NNQnMTj1Qc4) — chaîne *Tikki O.*, anglais, vidéo (20/11/2018)
+  · Droits : **inspiration seule** (© Tikki O. / YouTube)
+  · Pages : « Cultiver en coco »
+  · Ce qu'on y prend : suivi complet d'un poivron doux cultivé en coco en petit contenant, de la graine à la récolte.
+- [The 3 Biggest Mistakes When Growing With Coco](https://www.youtube.com/watch?v=oo7CH9eLQD4) — chaîne *Dude Grows - Grow Talk*, anglais, vidéo (19/12/2025)
+  · Droits : **inspiration seule** (© Dude Grows Show / YouTube)
+  · Pages : « Cultiver en coco », « Coco trop humide », « Coco trop sèche »
+  · Ce qu'on y prend : angle « erreurs fréquentes du débutant en coco », complémentaire des articles écrits sur le même sujet.
+
+### Sites ouverts sans citation retenue
+
+Google Hydroponics Europe (GHE)/Terra Aquatica et Hesi ont des pages produit et des fiches de
+dosage comparables à celles déjà citées (Plagron, Canna, Terra Aquatica DualPart Coco) — non
+dupliquées ici. `digitalcommons.usu.edu` (comparatif coco/tourbe, Utah State) répond en 403 aux
+agents. Reddit (r/HotPeppers) n'est pas indexé par la recherche web disponible pour des posts
+précis sur l'arrosage coco+piment ; TheHotPepper.com et Peperonciniamoci.it bloquent l'accès
+automatisé (403 / connexion refusée) ; Pepperfriends.com n'expose qu'une page de consentement
+cookies aux agents non authentifiés.
+
 ## Bibliographie maîtresse ChatGPT, lot 2 (2026-09-18)
 
 Publications remontées par le propriétaire ; DOI résolus via CrossRef, notices lues via PubMed quand elles y sont ; les éditeurs (ScienceDirect, Wiley) bloquent les robots, le texte intégral n'a pas été relu ici sauf mention.
@@ -49,3 +101,112 @@ Publications remontées par le propriétaire ; DOI résolus via CrossRef, notice
 - [Tuckeldoe, Maluleke & Adriaanse 2023 — The effect of coconut coir substrate on the yield and nutritional quality of sweet peppers (*Capsicum annuum*) varieties](https://www.nature.com/articles/s41598-023-29914-0) — *Scientific Reports* 13 : 2742, anglais, étude ★★★ · [DOI 10.1038/s41598-023-29914-0](https://doi.org/10.1038/s41598-023-29914-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9931708/) · Niveau A (preuve primaire)
   · Droits : **réutilisable** (Scientific Reports, CC BY 4.0)
   · Ce qu'on y prend (notice PubMed) : deux saisons (2021-2022), deux cultivars (Sondela, Ilanga), coco fertiguée vs sol limoneux en serre ; la combinaison coco × Ilanga donne le plus de fruits ; vitamines, phénols, flavonoïdes, Cu, Fe, Zn plus élevés en coco. Pour « Coco ou terre ? » — en rappelant que c'est une serre sud-africaine fertiguée.
+
+## Recherche ciblée coco — lot 4, mèches et faible entretien (2026-09-18)
+
+Systèmes à faible entretien en coco : mèches (wick), sub-irrigation, AutoPot, Blumat, table à marée, et le cas de l'étagère basse (30 cm) alimentée par mèches. Détail des sources dans les `sources.md` de page : `12-coco/culture-en-coco-par-meches/`, `12-coco/concevoir-une-alimentation-par-meches-sous-une-etagere-basse/`, `12-coco/table-a-maree-pour-la-coco-pas-pour-la-terre/`, `12-coco/arroser-en-coco/`, `12-coco/coco-trop-humide/`, et côté domaine 8 : `08-eau-et-arrosage/reserve-d-eau-meches-et-ollas/`, `08-eau-et-arrosage/autopot-et-sub-irrigation/`, `08-eau-et-arrosage/partir-en-vacances/`.
+
+Deux niveaux A ajoutés : Montesano et al. 2015 (*Frontiers in Plant Science*, CC BY 4.0, tomate en sub-irrigation — stratification des sels EC du bas vers le haut du substrat, chiffrée) et Felipe & Bareng 2022 (*Plant Science Today*, CC BY 4.0, laitue en irrigation par mèche — ROI économique 41,9 % sur trois cycles). L'étude de référence sur les wicking beds (Semananda, Ward & Myers 2016, Horticulturae, DOI confirmé via CrossRef) reste inaccessible en lecture directe — MDPI bloque systématiquement WebFetch et curl (403) ; citée via un résumé secondaire ouvert (wickingbeds.com.au).
+
+Constat le plus important : **Coco For Cannabis déconseille explicitement d'utiliser un système par mèche/capillarité pure (dont Blumat) avec de l'engrais** — sans mouvement d'eau ni runoff, la solution nutritive finit par brûler la plante ou boucher le système ; le site recommande l'eau claire dans une mèche pure, ou un vrai goutte-à-goutte si on veut fertiguer à chaque arrosage. À vérifier avant de valider les fiches brouillon qui montrent un pot à mèches directement alimenté en Coco A+B.
+
+## Recherche ciblée coco — lot 3, nutrition (2026-09-18)
+
+Nourrir en coco : engrais, EC/pH par stade, CalMag, eau, rinçage. Détail par page dans
+`fertiliser-en-coco/sources.md`, `ec-en-coco/sources.md`, `ph-en-coco/sources.md`,
+`tamponner-la-coco/sources.md`, `rincer-la-coco/sources.md`, et côté nutrition dans
+`sources/guide/10-nutrition/fiches-produit-et-dosages-plagron-cocos-a-b/sources.md` et
+`sources/guide/10-nutrition/calmag/sources.md`. Chaque URL ouverte et lue avec WebFetch ; 4 PDF de
+tableaux de culture officiels enregistrés hors git (Canna, Plagron, Atami, Terra Aquatica).
+
+Neuf gammes coco passées en revue pour leurs propres produits (Canna, Plagron, Biobizz, Hesi, Atami
+B'Cuzz, Terra Aquatica/GHE, Advanced Nutrients, House & Garden, Aptus) : dosages A+B tous dans le même
+ordre de grandeur (0,5-4 ml/L par partie selon le stade), mais **aucune cible pH ou EC universelle** —
+pH cible varie de 5,2-6,2 (Canna) à 5,5-5,8 (Atami) à 5,8-6,3 (House & Garden) ; EC cible varie de
+1,0-2,2 (Atami) à 1,2-3,2+ (repères indépendants Coco For Cannabis/Athena). Biobizz n'a pas de position
+officielle explicite trouvée sur l'usage de Bio·Grow/Bio·Bloom/Fish·Mix en coco au-delà de « compatible
+avec tous les substrats, dont la coco » — pas de mise en garde ni de protocole coco spécifique
+contrairement à Terra/Plagron/Canna qui ont des gammes coco dédiées ; à vérifier plus avant si la page
+veut trancher « peut-on nourrir bio en coco ? ».
+
+Le CalMag n'est pas qu'un geste ponctuel de tamponnage : plusieurs fabricants (Coco For Cannabis,
+Atami) insistent pour en ajouter à *chaque* arrosage en coco, car le substrat continue de dégrader et
+d'exposer de nouveaux sites d'échange cationique même une fois tamponné au départ — nuance qui manque
+au plan actuel (« traitement initial puis rinçage »).
+
+Le « rinçage »/flush pré-récolte (arrêt des engrais, eau claire les derniers jours) est distinct du
+drainage/runoff régulier à chaque arrosage : la science (essai Rx Green, position officielle Plagron)
+ne trouve **aucun effet démontré** du flush pré-récolte sur le rendement, la qualité ou le goût — à ne
+pas confondre avec le drainage de 10-20 % à chaque arrosage, dont l'intérêt est lui prouvé sur poivron
+en coco (Wamser et al. 2017, PLOS ONE, EC de substrat > 1,5 dS/m sans drainage = rendement en baisse).
+
+Études primaires nouvelles sur poivron en substrat inerte/coco : Ding et al. 2022 (*Plants*, EC
+optimale 2,9 dS/m, dégâts nets au-delà de 5,8 dS/m sur semis), Wamser et al. 2017 (*PLOS ONE*, coco,
+drainage 10-20 % et EC de substrat), Pimentel-Pujols et al. 2026 (*Foods*, coco vs balle de riz
+carbonisée, la coco pure donne les fruits les plus petits de l'essai à dose égale).
+
+Sources cherchées mais non retenues : Athena (support.athenaag.com renvoie 403, athenaag.com/nutrients
+404 — pas de page officielle ouverte avec succès, malgré des repères EC/PPM par stade largement
+recopiés sur des sites tiers) ; Hesi (pas de domaine fabricant officiel résolu par l'agent — hesigarden
+introuvable — seule une page revendeur a pu être ouverte) ; l'étude Heliyon 2023 sur la salinité NaCl du
+poivron doux (© Elsevier, non open access malgré son indexation PMC) et la ratio NH₄:NO₃ 25:75
+(*Agronomy* 2019, doi 10.3390/agronomy9110683, mdpi.com renvoie 403) n'ont pas pu être ouvertes
+directement — reprises uniquement via un résumé PubMed ou un article secondaire (HortiDaily), donc en
+inspiration seule dans les pages concernées plutôt qu'en réutilisable malgré des licences CC BY
+probables en amont.
+
+## Recherche ciblée coco — lot 2, science (2026-09-18)
+
+La science de la fibre de coco comme substrat : propriétés physico-chimiques du produit brut (CEC,
+Na/K/Cl, pH, porosité, rétention d'eau), le tamponnage et le « Ca/Mg lock », coco vs tourbe vs laine
+de roche vs perlite, réutilisation et vieillissement, durabilité, normes (RHP). Détail par page dans
+`comprendre-la-fibre-de-coco/sources.md`, `tamponner-la-coco/sources.md`, `ph-en-coco/sources.md`,
+`ec-en-coco/sources.md`, `coco-et-perlite/sources.md`, `reutiliser-la-coco/sources.md`,
+`preparer-la-coco/sources.md`. 11 sources nouvelles ouvertes et lues avec WebFetch (dont 6 études
+niveau A, 2 institutions niveau B, PubMed consulté pour confirmer droits/DOI), 3 images Wikimedia
+Commons (CC BY 3.0 / CC BY-SA 3.0). Recherche menée via CrossRef/DOI, ISHS (Acta Horticulturae),
+Frontiers, PMC, RHS, RHP, BioResources (NC State) ; PubMed lui-même n'indexe pas la littérature sur
+les substrats horticoles (hors périmètre biomédical), donc peu utilisé pour ce lot en dehors d'une
+vérification de citation (poivron NFT, Roosta et al. 2026, *Scientific Reports*, hors sujet pH — non
+retenu ici).
+
+**Ce qu'est « Coco Kaya »** (cité dans plusieurs fiches brouillon) : ce n'est pas un substrat coco pur
+ni « sans perlite » comme l'affirme une fiche — [Coco·Kaya](https://biobizz.com/rastorganic/food-for-plants/coco-kaya/)
+est un produit Biobizz de la marque Juju Royal (co-développé avec Julian Marley), **coco + tourbe +
+perlite + engrais léger**, prêt à l'emploi, certifié bio (Control Union). À corriger dans les fiches
+de `coco-et-perlite/`.
+
+**Conclusions qui doivent changer ce que le guide affirme :**
+
+1. **Le coco n'est pas « pauvre » en CEC, il est mal chargé.** Noguera et al. 1997 (*Acta Hortic.* 450)
+   mesurent une CEC de 73-117 meq/100 g sur coco du commerce — comparable à un terreau, pas un substrat
+   inerte au sens strict. Le vrai problème n'est pas l'absence de capacité d'échange mais le fait
+   qu'elle est saturée en potassium indigène plutôt qu'en calcium/magnésium — à reformuler dans
+   « Comprendre la fibre de coco » (le readme actuel parle de « CEC faible », ce qui est inexact).
+2. **Le coco ne devient pas hydrophobe au séchage — contrairement à la tourbe.** Plusieurs sources
+   convergent (RHS, littérature sur les agents mouillants) : c'est la tourbe qui devient difficile à
+   réhumidifier une fois desséchée, le coco reste hydrophile même sec grâce à sa lignine. Le readme
+   du domaine mentionne « hydrophobie au séchage » comme propriété à couvrir : c'est trompeur pour le
+   coco spécifiquement, à corriger ou nuancer (le risque de dryback existe mais n'est pas de
+   l'hydrophobie).
+3. **Le tamponnage n'est pas optionnel mais n'est pas non plus une opération unique.** Au-delà du
+   mécanisme d'échange déjà documenté (Ca/Mg déplacent K/Na, confirmé par forpeatssake.com avec des
+   chiffres avant/après CEC 225→308 meq/kg), un coco déjà tamponné continue de se dégrader et
+   d'exposer de nouveaux sites d'échange (voir lot 3, CalMag à chaque arrosage) — le tamponnage
+   initial est nécessaire mais insuffisant seul.
+4. **La réutilisation est justifiée scientifiquement, à une condition sanitaire précise.** Woznicki et
+   al. 2024 montre un rendement comparable sur 3 cycles en coco réutilisée (meilleur maintien que la
+   tourbe ou la fibre de bois) ; mais Boix-Ruiz et al. 2018 et McGehee & Raudales 2021 montrent que
+   des sacs réutilisés d'une culture malade deviennent une source directe d'inoculum (*Fusarium*,
+   *Pythium*). Le message actuel du readme (« rincer, retamponner, vérifier l'absence de ravageurs »)
+   est donc justifié par les données, mais il manque la nuance : le risque dépend entièrement de
+   l'état sanitaire de la culture précédente, pas d'un vieillissement du substrat en soi.
+5. **La coco pure n'est pas toujours le meilleur choix face à un mélange coco+perlite (ou autre
+   agrégat) pour le poivron.** Pimentel-Pujols et al. 2026 (*Foods*) trouve la fibre de coco pure
+   moins productive qu'un mélange 50/50 coco + balle de riz carbonisée sur poivron en serre, à cause
+   d'un drainage trop rapide créant un stress hydrique intermittent — argument scientifique direct
+   (pas juste une préférence de confort d'arrosage) pour le ratio coco+perlite déjà donné dans le plan
+   (70-80 % coco / 20-30 % perlite), à citer comme tel plutôt que comme une simple recommandation
+   pratique. Sur tomate en revanche, Xiong et al. 2017 trouve la coco pure *supérieure* à la laine de
+   roche et à la tourbe-vermiculite — la réponse dépend donc de la culture, pas d'une règle générale
+   « toujours mélanger ».

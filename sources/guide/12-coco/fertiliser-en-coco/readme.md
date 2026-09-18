@@ -2,7 +2,7 @@
 
 Domaine 12 — Coco · niveau 1 (débutant, l'enfant) · portée universelle (toute plante, bloc « pour le piment »)
 
-En coco, contrairement au terreau, il faut apporter presque 100 % des nutriments dès le premier arrosage car le substrat n'en fournit quasiment aucun lui-même. Message clé pour l'enfant : ici, on nourrit à chaque fois, pas seulement de temps en temps. Forme : PICTO + comparaison visuelle coco vs terreau sur la fréquence de nutrition.
+En coco, contrairement au terreau, il faut apporter presque 100 % des nutriments dès le premier arrosage car le substrat n'en fournit quasiment aucun : engrais coco A+B à chaque arrosage, avec CalMag systématique (la coco continue de capter Ca et Mg après le tamponnage). Les cocos pré-enrichies (Coco Kaya) laissent deux à trois semaines de répit. Nourrir en bio dans la coco est possible mais peu documenté par les fabricants (Biobizz : « compatible », sans protocole). Message clé pour l'enfant : ici, on nourrit à chaque fois, pas seulement de temps en temps. Forme : PICTO + comparaison visuelle coco vs terreau sur la fréquence de nutrition, puis tableau EC par stade.
 
 ## Fiches brouillon (1)
 

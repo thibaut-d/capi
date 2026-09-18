@@ -329,7 +329,7 @@ Légende des listes : `Titre · niveau · portée`.
 ### 2.12 Coco
 
 - Cultiver en coco ✎ · 1 · ★
-- Comprendre la fibre de coco ✎ · 2 · ★
+- Comprendre la fibre de coco ✎ · 2 · ★ — *CEC élevée mais saturée en K/Na, pas « faible » ; ne devient pas hydrophobe en séchant*
 - Coco et perlite ✎ · 1 · ★
 - Préparer la coco ✎ · 2 · ★
 - Tamponner la coco · 3 · ★
@@ -339,8 +339,8 @@ Légende des listes : `Titre · niveau · portée`.
 - Arroser en coco ✎ · 1 · ★
 - Fréquence d'arrosage en coco · 2 · ★
 - Mesurer le runoff ✎ · 2 · ★
-- Rincer la coco · 2 · ★
-- Culture en coco par mèches ✎ · 2 · ★
+- Rincer la coco · 2 · ★ — *distinguer drainage régulier (prouvé) et flush pré-récolte (aucune preuve)*
+- Culture en coco par mèches ✎ · 2 · ★ — *réservoir à l'eau claire, engrais par le dessus : les fiches brouillon qui mettent Coco A+B dans le réservoir sont à contredire (recherche coco du 2026-09-18)*
 - Concevoir une alimentation par mèches sous une étagère basse ◇ ✎ · 2 · ★
 - Table à marée : pour la coco, pas pour la terre ◇ · 2 · ★
 - Coco trop humide · 1 · ★

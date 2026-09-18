@@ -2,6 +2,6 @@
 
 Domaine 12 — Coco · niveau 2 (confirmé) · portée universelle (toute plante, bloc « pour le piment »)
 
-Explique pourquoi la table à marée (inondation périodique du plateau puis évacuation) convient à la coco, qui draine vite, mais pas à la terre classique, qui retient trop l'eau et risque l'asphyxie racinaire. Message clé : le bon système dépend du substrat, pas seulement du confort d'arrosage. Forme : comparaison à deux colonnes coco vs terre.
+Explique pourquoi la table à marée (inondation périodique du plateau puis évacuation) convient aux substrats qui drainent — billes d'argile, coco coupée à 50-65 % de perlite — et pas à la terre, qui retient trop l'eau et asphyxie les racines. Précise que la coco pure retient trop pour les cycles rapides prévus pour l'argile : espacer nettement les inondations ou ajouter de la perlite ; sels à surveiller en surface. Message clé : le bon système dépend du substrat, pas seulement du confort d'arrosage. Forme : comparaison à deux colonnes coco vs terre.
 
 *Aucune fiche brouillon pour cette page.*

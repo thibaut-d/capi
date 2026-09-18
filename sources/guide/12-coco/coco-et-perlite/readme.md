@@ -2,7 +2,7 @@
 
 Domaine 12 — Coco · niveau 1 (débutant, l'enfant) · portée universelle (toute plante, bloc « pour le piment »)
 
-Montre pourquoi on mélange souvent de la perlite à la coco pure : ça ajoute de l'air autour des racines et limite les excès d'humidité. Proportion courante : environ 70-80 % coco pour 20-30 % perlite. Message clé pour l'enfant : la perlite, ce sont les petites billes blanches qui font respirer les racines. Forme : PICTO + illustration du mélange en proportions.
+Montre pourquoi on mélange de la perlite à la coco : ça ajoute de l'air autour des racines et limite les excès d'humidité. Proportion courante : 70 % coco / 30 % perlite (jusqu'à 50-65 % de perlite pour une table à marée). Dit que la coco 100 % pure a donné le rendement le plus bas sur poivron dans une étude 2026, mais que la règle n'est pas universelle (sur tomate, la coco pure bat la laine de roche). Message clé pour l'enfant : la perlite, ce sont les petites billes blanches qui font respirer les racines. Forme : PICTO + illustration du mélange en proportions.
 
 ## Fiches brouillon (2)
 

@@ -2,7 +2,7 @@
 
 Domaine 12 — Coco · niveau 3 (expert) · portée universelle (toute plante, bloc « pour le piment »)
 
-Le « buffering » consiste à saturer la coco en calcium et magnésium avant usage, car son potassium naturel occupe sinon les sites d'échange et bloque l'absorption ultérieure de Ca/Mg par la plante. Message clé expert : traitement au CalMag à forte dose pendant quelques heures, puis rinçage. Forme : étapes numérotées avec dosage indicatif, niveau expert.
+Le « buffering » consiste à saturer la coco en calcium et magnésium avant usage, car son potassium et son sodium occupent les sites d'échange et bloqueraient l'absorption de Ca/Mg. Protocole : trempage 8-24 h dans une solution de nitrate de calcium ou de CalMag à forte dose, puis rinçage. Message clé expert : le tamponnage initial est nécessaire mais pas suffisant — la coco continue à exposer de nouveaux sites en se dégradant, d'où le CalMag à chaque arrosage (voir « Fertiliser en coco »). Forme : étapes numérotées avec dosage indicatif, niveau expert.
 
 ## Fiches brouillon (3)
 

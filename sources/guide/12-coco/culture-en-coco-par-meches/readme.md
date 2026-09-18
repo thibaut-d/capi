@@ -2,7 +2,9 @@
 
 Domaine 12 — Coco · niveau 2 (confirmé) · portée universelle (toute plante, bloc « pour le piment »)
 
-Présente le système par mèches (wick) : une mèche absorbante relie le pot à un réservoir de solution nutritive et l'apporte en continu par capillarité, sans pompe. Message clé : une méthode passive, économe en matériel, adaptée aux petits volumes. Forme : schéma du montage (réservoir, mèche, pot) + liste des avantages/limites.
+*réservoir à l'eau claire, engrais par le dessus : les fiches brouillon qui mettent Coco A+B dans le réservoir sont à contredire (recherche coco du 2026-09-18)*
+
+Présente le système par mèches (wick) : 2 à 4 mèches de coton, nylon ou feutre (0,5-2 cm de diamètre, 10-13 cm immergées) relient le pot à un réservoir et apportent l'eau en continu par capillarité, sans pompe ; la remontée capillaire plafonne vers 20 cm. Règle clé : réservoir à l'eau claire, engrais apporté par le dessus à intervalle (un système capillaire sans drainage accumule les sels en surface, EC deux fois plus haute en haut qu'en bas) et rinçage par le dessus de temps en temps. Message clé : une méthode passive, économe, adaptée aux petits volumes, à condition de ne pas mettre l'engrais dans le réservoir. Forme : schéma du montage + liste des avantages / limites.
 
 ## Fiches brouillon (6)
 

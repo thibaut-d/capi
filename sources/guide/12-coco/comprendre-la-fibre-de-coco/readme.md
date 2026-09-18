@@ -2,7 +2,9 @@
 
 Domaine 12 — Coco · niveau 2 (confirmé) · portée universelle (toute plante, bloc « pour le piment »)
 
-Explique ce qu'est la fibre de coco (coir) : un sous-produit de la noix de coco, substrat inerte à structure fine qui retient bien l'eau tout en laissant passer l'air. Message clé expert : sa capacité d'échange cationique (CEC) faible signifie peu de réserve naturelle en calcium/magnésium. Forme : schéma en coupe + définition courte du terme CEC.
+*CEC élevée mais saturée en K/Na, pas « faible » ; ne devient pas hydrophobe en séchant*
+
+Explique ce qu'est la fibre de coco (coir) : sous-produit de la noix de coco (pith, fibres, chips), substrat inerte à structure fine qui retient l'eau tout en laissant passer l'air, et qui, contrairement à la tourbe, ne devient pas hydrophobe en séchant. Message clé expert : sa capacité d'échange cationique est élevée (73-117 meq/100 g) mais saturée de potassium et de sodium à l'origine — c'est pour ça qu'elle vole le calcium et le magnésium tant qu'on ne l'a pas tamponnée. Mentionne la certification RHP et les mentions « lavée / tamponnée / basse EC ». Forme : schéma en coupe + définition courte de la CEC.
 
 ## Fiches brouillon (4)
 
