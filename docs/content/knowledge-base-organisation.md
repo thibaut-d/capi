@@ -1,6 +1,6 @@
 # Organisation de la base de connaissances : lecture critique et proposition
 
-Date : 2026-09-17. Répond à [ideas/catalogue_organisation_ideas.md](../../ideas/catalogue_organisation_ideas.md)
+Date : 2026-09-17. Répond à `ideas/catalogue_organisation_ideas.md` (supprimé le 2026-09-18 après intégration)
 (32 rubriques, ≈ 600 pages, ≈ 110 variétés). Remplace le [plan en 21 chapitres](guide-outline.md)
 du matin, qui devient obsolète. Statut : lecture critique ; le plan officiel qui en découle est [guide-plan.md](guide-plan.md).
 
