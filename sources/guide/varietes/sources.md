@@ -617,3 +617,61 @@ inversement.
 - **Ne vendent pas de graines** (produits transformés ou plants seulement) : Peperita (Bibbona, Toscane, bio, 18 piments), Chili Klaus (Aarhus), Cascina Beneficio (Piémont, 150 variétés cultivées, pas de graines en ligne), Dartmoor Chilli Farm (Devon, ne vend pas de graines), Sárréti ChiliFarm (Hongrie, renvoie vers ZFW Hortiservice), Hot-Chili-Shop.de (ne vend plus de graines, renvoie vers Chili-Shop24).
 - **Revendeurs sans production propre affichée**, non retenus : enGraineToi (FR, 33 piments), Samenchilishop (DE, Kallmünz), Vida Picante (ES, page en erreur), El Holandés Picante (blog argentin, pas européen), Chilimánia / Chilimag (HU), Impecta, Lindbloms, Kings Seeds, Suttons, Thompson & Morgan et autres généralistes.
 - **Trous** : aucun producteur-semencier de piment repéré au Portugal, en Espagne continentale (hors Semillas.de aux Canaries), en Norvège, en Hongrie ni en Autriche ; Finlande = Fatalii seul (les autres boutiques finlandaises revendent Fatalii).
+
+## Superhots ♨ (2026-09-19)
+
+Ajout au backlog (guide-plan.md, annexe A) des superhots majeurs à l'ouverture du domaine 33.
+Chaque URL a été ouverte et lue ; le détail des cas médicaux et des défis est dans
+`33-superhots/sources.md`. Règle pour ces fiches : le chiffre SHU porte toujours son niveau de
+preuve (`chili.scovilleEvidence`) — mesuré · annoncé par le sélectionneur · indicatif vendeur.
+
+- [Wikipédia — Pepper X](https://en.wikipedia.org/wiki/Pepper_X) — encyclopédie collaborative (anglais)
+  · Droits : **réutilisable (CC BY-SA 4.0)**
+  · Pages : « pepper-x » (identity/origin/scovilleShu) — fiche d'information seulement, sans verdict de culture
+  · Ce qu'on y prend : Ed Currie, record Guinness 2023 à 2,693 M SHU (moyenne), Carolina Reaper × piment
+    reçu d'un ami ; « aucun test indépendant » ; le fruit replié augmente la surface de placenta.
+
+- [PuckerButt — FAQ](https://puckerbuttpeppercompany.com/pages/faq) — site du sélectionneur (États-Unis, anglais)
+  · Droits : **inspiration seule** (© 2026 PuckerButt Pepper Company)
+  · Pages : « pepper-x » (availability)
+  · Ce qu'on y prend : « We do not sell Pepper X seeds. Pepper X is a patented variety » — la fiche doit
+    dire qu'aucune graine authentique n'est en vente et renvoyer vers « Acheter des graines de superhot ».
+
+- [Pepper Geek — Pepper X](https://peppergeek.com/pepper-x/) — blog de cultivateurs (États-Unis, anglais)
+  · Droits : **inspiration seule** (© 2026 Pepper Geek)
+  · Pages : « pepper-x » (scovilleShu evidence)
+  · Ce qu'on y prend : test à Winthrop University pour Guinness ; doutes exprimés par Troy Primo et Johnny
+    Scoville ; la marque déposée couvre « pepper seeds for planting », donc une diffusion future n'est pas exclue.
+
+- [Wikipédia — Trinidad Scorpion Butch T](https://en.wikipedia.org/wiki/Trinidad_Scorpion_Butch_T_pepper) — encyclopédie collaborative (anglais)
+  · Droits : **réutilisable (CC BY-SA 4.0)**
+  · Pages : « trinidad-scorpion-butch-t » (identity/origin/scovilleShu)
+  · Ce qu'on y prend : 1 463 700 SHU (mars 2011, record trois ans), lignée Butch Taylor (Zydeco Farms,
+    Mississippi) multipliée par The Hippy Seed Company (Australie) ; *C. chinense*, 1 000 000–1 463 700.
+
+- [Wikipédia — Ghost pepper](https://en.wikipedia.org/wiki/Ghost_pepper) — encyclopédie collaborative (anglais)
+  · Droits : **réutilisable (CC BY-SA 4.0)**
+  · Pages : « bhut-jolokia », « naga-morich » (identity/origin/scovilleShu)
+  · Ce qu'on y prend : 1 001 304 SHU par HPLC (NMSU), record 2007 ; Assam, Manipur, Nagaland ; *C. chinense*
+    avec introgression *C. frutescens* ; usage culinaire réel (curry, pickles, porc, poisson fermenté).
+
+- [Wikipédia — Trinidad Moruga scorpion](https://en.wikipedia.org/wiki/Trinidad_Moruga_scorpion) — relue le 2026-09-19 (déjà citée ci-dessus)
+  · Ce qu'on y prend en plus : 1 207 764 SHU en moyenne (NMSU 2012), jamais certifié Guinness — `scovilleEvidence = measured` mais pas « record ».
+
+- [Spicy Exchange — T-Rex Peppers](https://spicyexchange.com/peppers/t-rex-peppers/) — site spécialisé (États-Unis, anglais)
+  · Droits : **inspiration seule** (© 2026 Spicy Exchange, Singer Consulting LLC)
+  · Pages : « t-rex » (identity/lineage/scovilleShu)
+  · Ce qu'on y prend : Trinidad Douglah × Bhutlah, *C. chinense*, formes Yellow / Chocolate / Red, 1–1,5 M SHU
+    sans méthode de mesure ni sélectionneur nommé → `scovilleEvidence = vendorEstimate` ; goût fruité, pas agrumé.
+    Les catalogues (Pepper Joe's, Bounty Hunter, NC Pepper Seeds, Tyler Farms) donnent les mêmes fourchettes
+    par couleur (Yellow > 1 M, Red 1–1,25 M, Chocolate > 1,5 M) — non lus un par un, chiffres à traiter comme repris.
+
+### Ce qui manque — superhots
+
+- Aucune source lue pour 7 Pot Primo, Primotalii, 7 Pot Douglah, Brain Strain, Bubblegum, Chocolate
+  Bhutlah, Naga Viper, Dorset Naga, Infinity, Armageddon F1, Komodo Dragon, Apocalypse Scorpion, Red
+  Savina : noms ajoutés au backlog d'après les fiches brouillon (« Top 20 », « Top 5 superhots ») et la
+  chronologie des records ; à sourcer avant rédaction (Fatalii.net pour Primotalii, Tozer pour
+  Armageddon, Wikipédia pour Red Savina, Naga Viper, Infinity, Dorset Naga).
+- Dragon's Breath : gardé « à vérifier » — seule la page Wikipédia a été lue, qui dit que le chiffre
+  n'a jamais été certifié.
