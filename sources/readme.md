@@ -13,3 +13,31 @@ final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `d
 
 Voir aussi `ideas/` (boîte d'entrée du propriétaire) et
 [docs/content/sources-catalogue.md](../docs/content/sources-catalogue.md) (catalogue des sites de référence).
+
+## Format des fichiers `sources.md`
+
+Un `sources.md` par domaine (`sources/guide/<NN-domaine>/sources.md`) et, quand une source est
+précise, un `sources.md` dans le dossier de la page. Ne jamais modifier les `readme.md` (générés).
+
+```markdown
+# Sources — <domaine ou page>
+
+## Guides et articles
+- [Titre de la page](https://url) — site, langue, type (article / guide / fiche technique / vidéo / étude)
+  · Droits : **inspiration seule** (© site) | **réutilisable** (CC BY 4.0, attribution « … ») | domaine public
+  · Pages : « Titre de page du plan », « … »
+  · Ce qu'on y prend : une ligne.
+
+## Documents (PDF)
+- [Titre](https://url) — éditeur, année, langue · Droits : … · Fichier : `nom.pdf` (dans ce dossier, hors git) · Pages : …
+
+## Images
+- [Description](https://commons.wikimedia.org/…) — auteur · **Licence : CC BY-SA 4.0** (réutilisable avec attribution) | CC0 | domaine public | © (inspiration seule)
+  · Pages : … · Usage : illustration de … / référence de style pour Codex
+```
+
+Règles : chaque URL a été ouverte et lue (pas d'URL devinée) ; les droits sont ceux affichés par
+la page ou la licence du site, sinon « inspiration seule » ; on privilégie les sources primaires
+(universités, instituts, extension services, fabricants pour leurs produits, jardiniers reconnus
+pour l'expérience) ; les images réutilisables viennent de Wikimedia Commons, Flickr CC, Unsplash,
+USDA/NASA (domaine public) ; une source couvrant plusieurs pages est listée au niveau du domaine.
