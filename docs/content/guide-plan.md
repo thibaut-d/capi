@@ -348,7 +348,7 @@ Légende des listes : `Titre · niveau · portée`.
 ### 2.12 Coco
 
 - Cultiver en coco ✎ · 1 · ★
-- Comprendre la fibre de coco ✎ · 2 · ★ — *CEC élevée mais saturée en K/Na, pas « faible » ; ne devient pas hydrophobe en séchant*
+- Comprendre la fibre de coco ✎ · 2 · ★ — *CEC variable selon l'origine et la méthode de mesure (21-117 meq selon les études), toujours saturée en K/Na au départ ; ne devient pas hydrophobe en séchant, mais un coco à fond sec se réhumecte en plusieurs passes*
 - Coco et perlite ✎ · 1 · ★
 - Préparer la coco ✎ · 2 · ★
 - Tamponner la coco · 3 · ★

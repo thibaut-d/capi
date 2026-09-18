@@ -69,3 +69,20 @@ tableaux de dosage alternatifs. Chaque URL ouverte et lue avec WebFetch.
   · Droits : **inspiration seule** (fiche/tableau © Terra Aquatica, librement téléchargeable)
   · Fichier : `terra-aquatica-tripart.pdf` (dans ce dossier, hors git)
   · Ce qu'on y prend : dosages progressifs par phase pour le même système TriPart utilisé en terre, hydro et coco (0,5 ml/L en enracinement jusqu'à 2,4 ml/L de Bloom en pleine floraison, Final Part en fin de cycle) — montre qu'un même 3-parts peut couvrir plusieurs substrats avec juste un ajustement de dose.
+
+## Recherche ciblée coco — lot 5, approfondissement (2026-09-19)
+
+Angle : ce que le coco fait *lui-même* à l'engrais (immobilisation d'azote, potassium indigène), et la
+preuve par l'échec d'une coco nourrie comme du terreau.
+
+- [Handreck 1993, *Comm. Soil Sci. Plant Anal.* 24:349-363](https://doi.org/10.1080/00103629309368804) — voir la fiche complète dans `comprendre-la-fibre-de-coco/sources.md` · Niveau A
+  · Ce qu'on y prend pour cette page : la fibre de coco fraîche **immobilise de l'azote** (≈ 10 mg/L de substrat et par semaine à ajouter par rapport à une tourbe) ; à l'inverse elle apporte du **potassium** en quantité, donc un engrais coco peut être moins riche en K ; ajouter Ca, S, Cu, Fe. Explique pourquoi les gammes « Coco A+B » diffèrent des gammes hydro : plus de Ca/Mg, N un peu plus haut en début de culture, K un peu plus bas.
+- [Owen & Lopez 2015, Purdue HO-255-W](https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf) — voir la fiche complète dans `comprendre-la-fibre-de-coco/sources.md` · Niveau B
+  · Ce qu'on y prend pour cette page : confirmation institutionnelle de l'immobilisation d'azote soluble plus forte en coco qu'en tourbe (retours de producteurs), d'où la consigne d'ajuster la fertilisation « culture par culture » — et de nourrir dès le premier arrosage, même sur un coco déjà tamponné.
+- [Thiessen, Fields & Abdi 2024 — Physical Properties and Crop Performance of Four Substrate Fibers in Greenhouse Petunia Production](https://doi.org/10.3390/horticulturae10030279) — *Horticulturae* 10(3):279, USA (Louisiana State), anglais, étude ★★★ · Niveau A (résumé lu, hors piment)
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Ce qu'on y prend : coco, fibre de bois, bagasse et tourbe dans une base d'écorce, fertigués à 100, 200 ou 300 ppm N — la fibre de bois et la bagasse demandent plus d'azote (immobilisation), **le coco s'est contenté de 100 ppm N** sans pénalité, avec un pH stable là où bois et bagasse ont fait monter le pH. Nuance par rapport à Handreck 1993 : l'immobilisation d'azote du coco *moderne* (lavé, vieilli) est modeste — ne pas surdoser l'azote « par précaution ».
+- [Altema, Wessel-Beaver & Linares Ramírez 2022, *J. Agric. Univ. P.R.* 106(1):15-32](https://doi.org/10.46429/jaupr.v106i1.21048) — voir la fiche complète dans `cultiver-en-coco/sources.md` · Niveau A (texte lu)
+  · Ce qu'on y prend pour cette page : la démonstration par l'absurde — coco pure nourrie **100 ml de solution toutes les trois semaines** (régime terreau) : floraison retardée de ≈ 20 jours, plants plus courts, rendement le plus bas de l'essai sur *C. chinense*. Le premier message de la page (« engrais à chaque arrosage, jamais d'eau seule ») n'est pas une préférence de cannabiculteur, c'est ce qui sépare une coco productive d'une coco qui échoue.
+- [Yeo et al. 2023, *Horticulturae* 9(4):412](https://doi.org/10.3390/horticulturae9040412) — voir la fiche complète dans `cultiver-en-coco/sources.md` · Niveau A · CC BY 4.0
+  · Ce qu'on y prend pour cette page : une formule nutritive **conçue pour le coco** (NIHHS-Coir1) bat la formule hydroponique générique de +5,3 à +8,7 % de rendement commercialisable sur paprika — l'argument « engrais spécial coco » a une preuve indépendante des fabricants.

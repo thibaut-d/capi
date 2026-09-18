@@ -2,7 +2,7 @@
 
 Domaine 12 — Coco · niveau 2 (confirmé) · portée universelle (toute plante, bloc « pour le piment »)
 
-Donne des repères de fréquence d'arrosage en coco selon la taille du pot, la lumière et le stade : plusieurs fois par jour en petit pot sous forte lumière, une fois par jour ou moins en gros volume ; repère de recherche : arroser quand le substrat redescend vers 70 % de sa capacité de rétention. Message clé : la coco sèche vite en petit volume, et les cycles sec / détrempé répétés retardent surtout les jeunes plants de piment. Forme : tableau croisant taille de pot et fréquence indicative.
+Donne des repères de fréquence d'arrosage en coco selon la taille du pot, la lumière et le stade : plusieurs fois par jour en petit pot sous forte lumière, une fois par jour ou moins en gros volume ; repère de recherche : arroser quand le substrat redescend vers 70 % de sa capacité de rétention. Repère de recherche sur paprika : au-delà d'un arrosage par « dose » de soleil avec drainage, multiplier les arrosages n'a rien changé au rendement (Ta 2012) — ce qui compte est de ne jamais laisser sécher et de drainer, pas le compte exact ; l'humidité de substrat la plus productive est 70-85 % (Shin & Son 2015). Message clé : la coco sèche vite en petit volume, et les cycles sec / détrempé répétés retardent surtout les jeunes plants de piment. Forme : tableau croisant taille de pot et fréquence indicative.
 
 ## Fiches brouillon (1)
 

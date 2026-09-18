@@ -236,3 +236,101 @@ Aucune littérature coréenne anglophone sur la « wick culture » commerciale (
 être retrouvée malgré une recherche ciblée par revue (Korean Journal of Horticultural Science and
 Technology, Horticulture Environment and Biotechnology) et institution (RDA) ; seule une étude coréenne
 sur une ornementale en pot (Son et al. 2006, Seoul National University) a été trouvée.
+
+## Recherche ciblée coco — lot 5, approfondissement (2026-09-19)
+
+Objectif : combler les angles restés minces après les lots 1-4 — études primaires sur *Capsicum* en
+coco (au-delà de Tuckeldoe, Wamser, Pimentel-Pujols), littérature fondatrice sur la physico-chimie
+du coco brut (variabilité entre origines, azote, chlore), comportement du coco sec (réhumectation),
+maladies racinaires en coco, empreinte environnementale, et sources de praticiens en français et en
+espagnol. Recherche via Consensus (Semantic Scholar/Scopus), PubMed, CrossRef (DOI et licences),
+Unpaywall, Europe PMC ; texte intégral lu quand un PDF ouvert existait (3 PDF enregistrés hors git :
+Toboso-Chavero 2021, Altema 2022, Purdue HO-255-W), sinon résumé seul — MDPI et ASHS bloquent
+toujours l'accès direct (403 ; le texte de Yeo 2023 a pu être lu via un proxy de lecture, pas celui de
+Camposeco 2018), Springer n'expose que le résumé. 31 sources nouvelles (17 études niveau A,
+3 institutions niveau B, 11 fabricants/praticiens niveau D), placées page par page dans les
+`sources.md` de : `cultiver-en-coco/`, `comprendre-la-fibre-de-coco/`, `tamponner-la-coco/`,
+`coco-et-perlite/`, `coco-trop-seche/`, `coco-trop-humide/`, `fertiliser-en-coco/`, `ec-en-coco/`,
+`ph-en-coco/`, `frequence-d-arrosage-en-coco/`, `mesurer-le-runoff/`, `rincer-la-coco/`,
+`preparer-la-coco/`, `reutiliser-la-coco/`, `culture-en-coco-par-meches/`, et côté domaine 1 :
+`01-bases/copier-une-technique-d-un-autre-substrat-les-pieges/`.
+
+**Ce qui doit changer ou se préciser dans le guide :**
+
+1. **Deux nouvelles preuves directes « coco > sol » sur poivron, et une contre-preuve instructive.**
+   Camposeco-Montejo et al. 2018 (*Agronomy*, CC BY, Mexique) : en serre, le poivron en fibre de coco
+   donne **+85 % de rendement par plante et +55 % de fruits** par rapport au sol, greffé ou non.
+   Yeo et al. 2023 (*Horticulturae*, CC BY, Corée) : la production hivernale de paprika en dalles de
+   coco (chips:poussière 5:5) en circuit fermé est une pratique de référence, pilotée à pH 5,8-6,0 et
+   EC 2,0-3,5 dS/m selon le stade. À l'inverse, Altema et al. 2022 (Univ. Porto Rico, texte intégral
+   lu) : des *Capsicum chinense* en coco pure **nourris comme du terreau** (100 ml d'engrais toutes les
+   3 semaines, sans tamponnage) fleurissent 2,5 semaines plus tard et produisent nettement moins que
+   dans un terreau tourbe-perlite — la meilleure illustration scientifique disponible du message
+   « la coco n'est pas de la terre » et du piège « copier la technique du terreau ».
+2. **Le coco brut est un produit variable, pas une matière standard.** Abad et al. 2002 (13 cocos
+   d'Asie, d'Amérique et d'Afrique) : salinité de 39 à 597 mS/m selon l'origine (×15), CEC 31,7-95,4
+   cmol/kg, K et P très élevés, Na et Cl souvent élevés, Ca/Mg/N faibles. Handreck 1993 mesure une
+   CEC bien plus basse (21-30 meq/L) que Noguera 1997 — les valeurs de CEC dépendent de la méthode et
+   de l'origine ; le guide doit dire « CEC variable, saturée en K/Na » plutôt qu'un chiffre unique.
+   Conséquence pratique : deux briques bon marché de lots différents peuvent demander des rinçages très
+   différents — mesurer l'EC de l'eau de rinçage reste le seul contrôle fiable.
+3. **Le tamponnage Ca/Mg a une preuve d'efficacité dès 2001.** de Kreij & van Leeuwen 2001 (recherche
+   néerlandaise) : les échecs de croissance en coco aux Pays-Bas étaient des carences Ca/Mg dues au
+   K/Na du coco ; après lavage dans une solution Ca+Mg (« treated coir »), quatre plantes en pot
+   poussent aussi bien qu'en tourbe. C'est l'origine du coco « lavé et tamponné » du commerce.
+4. **« Le coco ne devient pas hydrophobe » est vrai mais à nuancer.** Michel, Jackson & Fonteno 2021
+   et Bartley et al. 2023 confirment que le coco reste hydrophile là où la tourbe devient hydrophobe
+   (10-30 % de coco dans une tourbe suffit à corriger sa réhumectation). Mais Fonteno, Fields &
+   Jackson 2013 montrent qu'un coco **très sec (≈ 15 % d'humidité massique)** capte beaucoup moins
+   d'eau au premier arrosage et n'atteint jamais sa saturation sans agent mouillant ; à 30 % il ne
+   capte que 20 % de son volume au premier passage. Message pour « coco trop sèche » : pas
+   d'hydrophobie vraie, mais un pot laissé sécher à fond se réhumecte mal en un seul arrosage — arroser
+   en plusieurs passes ou tremper.
+5. **Sans drainage du tout, le coco finit par pénaliser le fruit.** Choi, Choi & Lee 2013 (*Eur. J.
+   Hortic. Sci.*, tomate en coco, sonde FDR) : maintenir le substrat à 40-50 % d'eau supprime tout
+   effluent mais réduit la croissance et donne **24-26 % de fruits en pourriture apicale** ; 60-70 %
+   est nécessaire en plante adulte. Complète Wamser 2017 (poivron) et Montesano 2015 : un système sans
+   runoff (mèche, sub-irrigation) doit compenser par un substrat plus humide et un rinçage occasionnel.
+6. **Humidité de substrat cible chiffrée sur paprika.** Shin & Son 2015 (Corée) : parmi trois régimes
+   (50-85, 60-85, 70-85 % d'humidité de substrat), le plus humide (70-85 %) donne la meilleure
+   productivité et garde l'EC de substrat sous 4,5 dS/m ; la transpiration chute quand l'EC monte ou
+   quand l'humidité baisse. Ta et al. 2012 : en circuit ouvert avec 20-30 % de drainage, la
+   *fréquence* d'irrigation n'a pas changé le rendement du paprika — ce qui compte est le drainage,
+   pas le nombre d'arrosages (à condition qu'il y en ait au moins un par jour de plein soleil).
+7. **Maladies racinaires : le coco n'est ni protecteur ni dangereux en soi.** Hyder, Sims & Wegulo
+   2009 : une suspension de coco *non stérilisée* inhibe *Phytophthora capsici* et *Fusarium solani*
+   in vitro, l'effet disparaît après stérilisation (donc microbien, pas chimique). Mais DeGenring &
+   Poleatewich 2023 : en propagation, les plants élevés en coco ont eu **plus** de pourriture à
+   *Pythium* qu'en mousse ou en tourbe (jusqu'à 52 % de plus sur concombre). Le guide ne doit pas
+   promettre un effet suppressif ; il doit rappeler que l'excès d'eau en coco fine favorise *Pythium*.
+8. **Empreinte environnementale : le coco est le constituant le moins impactant quand il est
+   local ou côtier, avec un vrai coût social.** Toboso-Chavero et al. 2021 (CC BY, texte lu) : 70 kg
+   CO₂eq/m³ pour le coco contre 90 (tourbe blanche), 150 (tourbe noire) et jusqu'à 620 (perlite
+   expansée) dans les ACV comparables ; mais le coco cumule les pires scores sociaux (droits humains,
+   infrastructures, travail des enfants ≈ 19 % dans le pays étudié). Alejandre et al. 2026 (CC BY) :
+   en score unique multi-indicateurs le coco (9,0-10,5 mPt/m³) repasse *derrière* la tourbe blanche
+   (7,7) — le classement dépend de l'indicateur choisi. CTIFL/Grasselly 2009 (France) : 361 g
+   CO₂eq/kg de substrat coco Sri Lanka, soit 162-244 g/m² en usage unique, inférieur à la laine de
+   roche malgré le fret maritime.
+9. **Coco + agrégat : la science rejoint la pratique 70/30.** Gohardoust et al. 2020 (CC BY) et
+   Papadimitriou et al. 2024 caractérisent les mélanges coco/perlite : l'eau facilement disponible
+   augmente avec la part de coco, la conductivité hydraulique avec la perlite ; Jeong et al. 2025
+   (Corée) trouve qu'un coco *déjà utilisé* broyé et remélangé à 50 % de perlite donne le meilleur
+   rendement d'aubergine — argument pour recycler la coco en mélange plutôt qu'en pur. Projar
+   (Espagne) recommande pour le poivron professionnel 70 % fibre / 30 % chips en serre moyenne et
+   50/50 en serre high-tech.
+10. **Une voix dissidente respectée : ChilliChump déconseille la coco pour le piment** (« elle retient
+    trop l'eau, le piment aime sécher entre deux arrosages »). À citer dans « Choisir son mode de
+    culture » comme position de praticien, en face de Pepperworld et des études ci-dessus : le
+    désaccord porte en réalité sur le *pilotage* (arrosage fréquent avec runoff vs cycle sec/mouillé),
+    pas sur le substrat.
+
+Sources cherchées mais non retenues : Pellicer Botía & Pérez Gómez 2000 (*Agrícola Vergel* 227,
+poivron sur perlite, laine de roche et fibre de coco, Espagne) — notice Dialnet sans texte ni résumé ;
+Ko, Ahn & Son 2013 (*Hort. Sci. Technol.*, paprika ouvert vs fermé) — sur laine de roche, pas coco ;
+Shin et al. 2022 (*J. Bio-Environ. Control*, PDF lu) — porte sur le périlla, hors sujet ; The Hot
+Pepper « A guide to growing peppers in coco coir » (fil 59291) — 403 persistant ; Galuku « Bell pepper
+growing guide » — page promotionnelle, guide PDF derrière formulaire ; MAPAQ PSIH10-1-433 (Québec,
+irrigation sur coco à fort pouvoir tampon) — PDF déplacé, redirection vers l'accueil du ministère ;
+Van der Knaap et Dutch Plantin — pages produit sans chiffres exploitables (Dutch Plantin cité via
+HortiDaily à la place).

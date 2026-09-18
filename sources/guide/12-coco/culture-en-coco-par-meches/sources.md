@@ -397,3 +397,9 @@ commerciaux ou de forums (angles 2 et 3), pas d'articles évalués par les pairs
   Le système commercial « wick culture » coréen évoqué dans la commande semble soit documenté en coréen
   non indexé dans les bases anglophones consultées, soit surtout diffusé par la vulgarisation agricole
   (RDA) plutôt que par des articles de revue à comité de lecture.
+
+## Recherche ciblée coco — lot 5, approfondissement (2026-09-19)
+
+- [Choi, Choi & Lee 2013 — Non-drainage irrigation scheduling in coir substrate hydroponic system for tomato cultivation by a frequency domain reflectometry sensor](https://doi.org/10.1079/ejhs.2013/3930441) — *European Journal of Horticultural Science* 2013:132-143, Corée, anglais, étude ★★★ · Niveau A (résumé lu ; fiche complète dans `coco-trop-seche/sources.md`)
+  · Droits : **inspiration seule** (© Ulmer/ISHS)
+  · Ce qu'on y prend pour cette page : l'étude qui teste explicitement **la culture en coco sans aucun drainage** — le scénario d'un pot à mèche ou d'une sub-irrigation. Résultat : à 40-50 % d'humidité de substrat, zéro effluent mais croissance réduite et 24-26 % de fruits en pourriture apicale ; à 60-70 % la plante adulte va bien, mais le drainage réapparaît. Confirme, avec des chiffres, la mise en garde de Coco For Cannabis (lot 4) : une mèche nourrie en engrais et jamais rincée finit par manquer de calcium au fruit ; prévoir un rinçage par le haut périodique ou une humidité de substrat élevée.

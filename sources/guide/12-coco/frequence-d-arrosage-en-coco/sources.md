@@ -29,3 +29,13 @@
   · Droits : **inspiration seule** (fiche produit © Canna, librement téléchargeable depuis cannagardening.com)
   · Fichier : `canna-coco-grow-schedule.pdf` (dans ce dossier, hors git)
   · Ce qu'on y prend : tableau de dosage A+B par semaine de croissance/floraison sur substrat coco.
+
+## Recherche ciblée coco — lot 5, approfondissement (2026-09-19)
+
+- [Ta, Shin, Noh & Son 2012 — Transpiration, growth, and water use efficiency of paprika plants (*Capsicum annuum* L.) as affected by irrigation frequency](https://doi.org/10.1007/s13580-012-0095-2) — *Horticulture, Environment, and Biotechnology* 53(2):129-134, Corée (Seoul National University), anglais, étude ★★★ · Niveau A (résumé lu ; sur laine de roche, circuit ouvert — logique transposable au coco)
+  · Droits : **inspiration seule** (© KSHS / Springer)
+  · Ce qu'on y prend : la seule étude trouvée qui isole la **fréquence d'arrosage** sur *Capsicum* en substrat — arrosages déclenchés à 120 vs 160 J/cm² de rayonnement cumulé (≈ 25 % d'arrosages en plus dans le régime fréquent), drainage tenu à 20-30 % ; **surface foliaire, rendement commercialisable et efficience de l'eau identiques**. Conclusion pour la page : au-delà d'un seuil (ici au moins un arrosage par « dose » de soleil, avec drainage), multiplier les arrosages n'améliore rien ; ce qui compte est de ne jamais laisser sécher et de drainer à chaque fois, pas le compte exact d'arrosages par jour. Rassurant pour l'amateur à 1-2 arrosages/jour.
+- [Shin & Son 2015, *Hortic. Environ. Biotechnol.* 56(2):178-185](https://doi.org/10.1007/s13580-015-0154-6) — voir la fiche complète dans `coco-trop-humide/sources.md` · Niveau A
+  · Ce qu'on y prend pour cette page : piloter par l'**humidité du substrat** plutôt que par l'horloge — régime 70-85 % (arroser dès que le substrat descend à 70 % de sa capacité) = meilleure productivité du paprika et EC de substrat maîtrisée ; cohérent avec le seuil « 70 % » trouvé sur tomate en coco (Plants 2024, déjà cité ci-dessus). Repère commun à donner : arroser quand le pot a perdu ≈ 30 % de son eau, ce que l'amateur estime au poids du pot.
+- [Choi, Choi & Lee 2013, *Eur. J. Hortic. Sci.* 2013:132-143](https://doi.org/10.1079/ejhs.2013/3930441) — voir la fiche complète dans `coco-trop-seche/sources.md` · Niveau A · sur coco (tomate)
+  · Ce qu'on y prend pour cette page : à l'autre extrême, espacer les arrosages pour tenir le coco à 40-50 % d'humidité (zéro drainage) coûte 24-26 % de fruits en pourriture apicale en plante adulte — borne basse de la fréquence.

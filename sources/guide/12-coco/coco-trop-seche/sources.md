@@ -16,3 +16,22 @@
 - [Eure Erfahrungen mit Kokoserde](https://chili-pepper.de/threads/eure-erfahrungen-mit-kokoserde.591/) — Chili-Pepper.de (forum allemand de piments), allemand, discussion
   · Droits : **inspiration seule** (forum communautaire)
   · Ce qu'on y prend : un membre signale une difficulté fréquente chez le débutant — mal juger l'humidité de pastilles/blocs de coco compressés (aspect trompeur), ce qui peut mener à un sous-arrosage non détecté.
+
+## Recherche ciblée coco — lot 5, approfondissement (2026-09-19)
+
+Trois travaux du même groupe (Fonteno, Jackson, NC State ; Michel, Agrocampus Ouest) sur la
+réhumectation des substrats secs : ils confirment que le coco ne devient pas hydrophobe comme la
+tourbe, mais nuancent — **un coco vraiment sec se réhumecte mal en un seul arrosage**.
+
+- [Fonteno, Fields & Jackson 2013 — A pragmatic approach to wettability and hydration of horticultural substrates](https://doi.org/10.17660/actahortic.2013.1013.15) — *Acta Horticulturae* 1013:139-146, USA (NC State), anglais, étude ★★★ · Niveau A (texte partiel lu via Consensus)
+  · Droits : **inspiration seule** (© ISHS)
+  · Ce qu'on y prend : dix arrosages successifs de 200 ml sur des cylindres de coco, tourbe, écorce et sable à trois humidités de départ (45, 30, 15 % en masse). Coco à 45 % : capte > 60 % de son volume dès le premier arrosage. **Coco à 30 % : seulement ≈ 20 % du volume au premier passage**, puis +8-10 % par arrosage. **Coco à 15 % : n'atteint jamais la saturation des autres traitements sans agent mouillant.** La tourbe à 15 % est trop hydrophobe pour être mesurée. Traduction pour la page : un pot de coco laissé sécher « à fond » ne se rattrape pas avec un seul arrosage normal — arroser en deux ou trois passes espacées de quelques minutes, ou tremper le pot.
+- [Michel, Jackson & Fonteno 2021 — The use of coir for reducing risks of peat-based substrate hydrophobicity](https://doi.org/10.17660/actahortic.2021.1305.59) — *Acta Horticulturae* 1305:449-454, France/USA, anglais, étude ★★★ · Niveau A (résumé lu)
+  · Droits : **inspiration seule** (© ISHS)
+  · Ce qu'on y prend : angles de contact et tests d'efficacité d'hydratation sur tourbe, coco et mélanges 90:10, 80:20, 70:30 — la tourbe passe d'hydrophile à hydrophobe à mesure qu'elle sèche, **le coco reste hydrophile** ; ajouter 10-30 % de coco à une tourbe améliore sa réhumectation (moins qu'un agent mouillant, mais sans additif). Confirme le message du readme (« ne devient pas hydrophobe ») — avec la limite de Fonteno 2013 ci-dessus.
+- [Bartley, Yap, Jackson, Fonteno, Boyette & Chaves-Cordoba 2023 — Quantifying the Sorptive Behavior of Traditional Horticultural Substrate Components Based on Initial Hydraulic Conditioning](https://doi.org/10.21273/hortsci16698-22) — *HortScience* 58(1):79-83, USA, anglais, étude ★★★ · Niveau A (résumé lu ; ASHS bloque l'agent)
+  · Droits : **réutilisable avec restrictions** (CC BY-NC-ND 4.0 — pas d'usage commercial, pas de modification)
+  · Ce qu'on y prend : coco, tourbe et écorce à 33, 50 et 66 % d'humidité, deux cycles d'hydratation — **coco et écorce quasi insensibles** à l'humidité de départ et au cycle sec/mouillé ; la tourbe perd 21,5 % (en volume) de sa capacité maximale après un cycle, trois fois plus que tout autre traitement ; **15 % de coco suffisent à améliorer l'hydratation d'une tourbe**. Bon chiffre pour « coco vs terreau » côté arrosage.
+- [Choi, Choi & Lee 2013 — Non-drainage irrigation scheduling in coir substrate hydroponic system for tomato cultivation by a frequency domain reflectometry sensor](https://doi.org/10.1079/ejhs.2013/3930441) — *European Journal of Horticultural Science* 2013:132-143 (volume non renseigné par CrossRef), Corée, anglais, étude ★★★ · Niveau A (résumé lu, hors piment)
+  · Droits : **inspiration seule** (© Ulmer/ISHS)
+  · Ce qu'on y prend : tomates en coco pilotées à la sonde d'humidité **sans aucun drainage** — à 40-50 % d'eau dans le substrat, plus aucun effluent mais croissance significativement réduite et **24-26 % de fruits atteints de pourriture apicale** ; à 60 % le drainage s'arrête de lui-même en plante adulte ; recommandation : 40-50 % en jeune plant puis 60-70 %. Chiffre concret de ce que coûte une coco maintenue « trop sèche » pour économiser l'eau — la nécrose apicale (calcium) est le premier symptôme, avant le flétrissement.

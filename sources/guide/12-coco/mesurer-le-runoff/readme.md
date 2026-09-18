@@ -2,7 +2,7 @@
 
 Domaine 12 — Coco · niveau 2 (confirmé) · portée universelle (toute plante, bloc « pour le piment »)
 
-Montre comment récolter et mesurer l'eau qui ressort du pot après arrosage (le runoff) pour en lire le pH et l'EC, et les comparer à ce qui a été apporté. Message clé : cette comparaison est le meilleur indicateur de ce qui se passe vraiment dans le pot. Forme : étapes numérotées illustrées avec récipient de collecte.
+Montre comment récolter et mesurer l'eau qui ressort du pot après arrosage (le runoff) pour en lire le pH et l'EC, et les comparer à ce qui a été apporté. Situer les 10-20 % de l'amateur : la recherche sur paprika travaille à 20-30 % de drain (Ta 2012), le professionnel en coco vise le drain le plus bas possible par la précision des doses (HortiDaily 2020), et le zéro drainage coûte 24-26 % de fruits en pourriture apicale (Choi 2013) — le runoff est une soupape, pas un gaspillage. Message clé : cette comparaison est le meilleur indicateur de ce qui se passe vraiment dans le pot. Forme : étapes numérotées illustrées avec récipient de collecte.
 
 ## Fiches brouillon (1)
 
