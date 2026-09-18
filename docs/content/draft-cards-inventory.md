@@ -20,6 +20,26 @@ chartes cohabitent : la charte crème / pinceau (majoritaire, celle du produit),
 « enfant » à cadres colorés (carences, protocoles), et des essais « graffiti / street-art »
 à écarter. Quelques titres portent des caractères parasites de génération (à ignorer).
 
+## 0. Descriptions structurées (2026-09-18)
+
+Chacune des 727 fiches en périmètre a une **description JSON** dans
+[draft-cards/](draft-cards/README.md) (schéma dans le README, index par famille dans
+[draft-cards/index.md](draft-cards/index.md)), écrite par des sous-agents Claude Sonnet à partir de
+l'image : titre lu, charte, famille, page du plan devinée, sections avec type de bloc et items
+PICTO + MOT-CLÉ + VALEUR, images, densité de texte, messages clés, à garder / à éviter, problèmes.
+Six images de `tmp/` ont été écartées parce qu'elles ne sont pas des fiches piment (trois photos
+personnelles, une page de garde scolaire, deux variantes d'un logo de mascotte sportive) — à
+déplacer hors de `tmp/`.
+
+Ce que les 727 descriptions disent en chiffres : densité **faible ou très faible pour 454 fiches**,
+moyenne pour 211, élevée pour 62 (les fiches variété à paragraphes et quelques tableaux) — la
+cible du produit est « très faible / faible ». Par famille : 234 fiches variété (≈ 60 variétés,
+Carolina Reaper décliné une trentaine de fois), 84 diagnostic, 57 collections, 52 nutrition, 32
+coco, 26 sol vivant, 26 pH/EC. Les agents ont signalé dans `issues` une centaine de quasi-doublons
+(mêmes prompts régénérés), un gabarit vide (« Piment XXXXX »), des coquilles de génération
+(« CAROLNA », « Chaparita », « proxoquer »), quelques valeurs douteuses (SHU, hauteurs) et des
+fiches qui parlent de poivrons — tous à lire comme des indices, pas comme du contenu.
+
 ## 1. Ce que les brouillons apportent au design system
 
 | Format vu | Fiches | Bloc à créer |
