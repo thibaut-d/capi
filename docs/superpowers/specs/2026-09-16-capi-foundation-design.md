@@ -262,7 +262,7 @@ partagées, définition d'une culture, pipeline de rédaction — est dans
 Le guide est **un livre à lire** : une entrée de l'app parmi d'autres (plant doctor, mes emplacements
 de culture, choisir mon piment, suivre mes cultures…), pas l'organisation de l'app, et il reste
 **secondaire par rapport au planificateur** (vision §18). Son plan officiel est
-[docs/content/guide-plan.md](../../content/guide-plan.md) (v1.4 : 725 pages en 32 domaines,
+[docs/content/guide-plan.md](../../content/guide-plan.md) (v1.4 : 728 pages en 32 domaines,
 parcours, collections, câblage, lots de rédaction), issu du plan en 32 rubriques du propriétaire
 et de sa [lecture critique](../../content/knowledge-base-organisation.md). Le plan est un
 inventaire : tout est `planned` jusqu'à rédaction ; on n'invente pas de contenu pour remplir.

@@ -110,13 +110,13 @@ est du contenu : `content/refs/dli.json`.
 | Chemin | L'utilisateur donne | Dérivation |
 | --- | --- | --- |
 | dates connues | dernière gelée, première gelée | `seasonWindow` direct [measured] |
-| position de l'appareil | autorisation GPS, arrondie à ~10 km, **jamais transmise** | `climateZone` (six zones du guide : méditerranéen nord, océanique doux, tempéré continental, moyenne montagne, nordique continental, subarctique) dérivée de la carte Köppen-Geiger (Beck et al. 2018, CC BY, 1 km, embarquée en grille réduite) + altitude + latitude ; puis, quand elles existent, normales nationales ouvertes `content/refs/climate/<pays>.json` (station la plus proche) → dates de gelées typiques, jours de gel, mois à nuits > 12 °C, degrés-jours [spec] ; sinon la zone seule [estimated] |
+| position de l'appareil | autorisation GPS, arrondie à ~10 km, **jamais transmise** | deux **cases climatiques** — été E1-E4 (Tn de juillet et degrés-jours base 10 avril-octobre : ≥ 2 000 / 1 250-2 000 / 700-1 250 / < 700) et hiver H0-H2 (Tn du mois le plus froid : > 5 / −5 à +5 / < −5 °C) — plus les modificateurs humidité-lumière, jours longs, altitude ; calculées depuis les normales nationales ouvertes `content/refs/climate/<pays>.json` (station la plus proche corrigée de l'altitude, −0,6 °C par 100 m) [computed], sinon depuis la carte Köppen-Geiger (Beck 2023, CC BY 4.0, grille réduite Europe + Canada) + latitude + altitude [estimated]. La `climateZone` (neuf zones nommées, [climate-zones.md](../../content/climate-zones.md)) en découle et sert au guide ; le moteur n'utilise que les cases, les modificateurs et les dates de gel |
 | code postal, ville ou région | « 63 », « Gand », « Québec » | même chaîne : centroïde → zone, altitude demandée à part (« ~800 m ») [spec] |
 | altitude | m | corrige la saison : −1 semaine par 150 m au-dessus de 400 m (règle à sourcer ; les normales par station donnent la vraie pente locale) |
 | exposition et protection | plein sud, mur, vent, serre (hauteur, ventilation, chauffée ?) | ajuste `tempRangeC` (mur sud +2 °C nuit ; serre froide : +3 semaines chaque bout de saison, surchauffe estivale signalée) [estimated] |
 | « je ne sais pas » | — | `unknown` ; le moteur ne juge pas la saison et le dit |
 
-Le guide et le moteur raisonnent par **zone climatique**, pas par pays ni par région (décision du 2026-09-18 : aucune page régionale). La France sert de premier jeu de normales. **Source retenue (2026-09-18)** : le CSV
+Le guide et le moteur raisonnent par **cases et zones climatiques**, pas par pays ni par région (décision du 2026-09-18 : aucune page régionale ; typologie affinée sur 50 villes de référence, [climate-zones.md](../../content/climate-zones.md)). La France sert de premier jeu de normales. **Source retenue (2026-09-18)** : le CSV
 quotidien « Données climatologiques de base » de Météo-France sur data.gouv.fr, Licence Ouverte
 Etalab 2.0 (réutilisation commerciale permise), station × jour ; un script du dépôt l'agrège en
 normales 1991-2020 par station (dates moyennes de dernière et première gelée, jours de gel, mois à

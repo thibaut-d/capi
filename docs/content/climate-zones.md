@@ -1,0 +1,124 @@
+# Zones climatiques du guide : la typologie affinée
+
+Version 2 — 2026-09-18. Remplace la typologie en six zones du même jour. Fondée sur deux notes :
+[climate-typology-notes.md](climate-typology-notes.md) (systèmes de zonage, seuils du piment) et
+[climate-reference-cities.md](climate-reference-cities.md) (50 villes de référence chiffrées,
+[CSV](climate-reference-cities.csv)). Sources de données embarquables :
+[climate-data-notes.md](climate-data-notes.md).
+
+## 1. Ce que les chiffres montrent
+
+Sur 50 villes de Palerme à Fairbanks (normales 1991-2020, Wikipédia citant les services nationaux) :
+
+- **L'hiver ne sépare presque rien.** Winnipeg (−21 °C en janvier) est plus froid que cinq des sept
+  villes « subarctiques » ; Le Puy (−1,4 °C) est plus doux que Berlin. Partout dans le périmètre du
+  guide, sauf sur le littoral méditerranéen, il gèle : le piment se rentre ou se cultive en annuelle.
+  L'hiver ne dit pas *si* on rentre, il dit *comment* (véranda hors gel suffit, ou intérieur chauffé
+  obligatoire).
+- **L'été sépare tout.** Deux grandeurs suffisent : la **chaleur des nuits de juillet** (Tn) et la
+  **somme de chaleur** de la saison (degrés-jours base 10 °C, avril-octobre, notés GDD10). Elles
+  forment des paliers nets :
+  - GDD10 < 700 et Tn juillet < 12 °C : Reykjavik 113, Tromsø 190, Whitehorse 298, Rovaniemi 447,
+    Fairbanks 521, Inverness 661 — aucun mois de nuits douces ;
+  - 700-1 250 : Anchorage, Winnipeg, Oslo, Helsinki, Plymouth, Dublin, Gap, Amsterdam, Stockholm,
+    Brest, Copenhague, Varsovie, Innsbruck, Épinal, Berlin, Montréal, Le Puy, Bruxelles — Tn juillet
+    12-14,5 °C (sauf Montréal, 16,7) ;
+  - 1 250-1 900 : Munich, Aurillac, Londres, Minneapolis, Toronto, Strasbourg, Francfort,
+    Clermont-Ferrand, Chambéry, Saint-Jacques, Prague, Budapest, Paris, Biarritz, Bordeaux, Lyon
+    (1 874) — Tn juillet 13-18,5 °C ;
+  - **trou net entre 1 874 (Lyon) et 2 210 (Milan)** ;
+  - ≥ 2 200 : Milan, Bologne, Nice, Rome, Barcelone, Marseille, Madrid, Split, Palerme, Athènes —
+    Tn juillet ≥ 19 °C.
+- **Deux façons d'avoir « peu de chaleur »** qui n'appellent pas la même réponse : l'été **long mais
+  frais** de l'océanique (Brest : 200 jours sans gel mais Tn juillet 13 °C — c'est la chaleur qui
+  manque, pas le temps) et l'été **chaud mais court** du continental (Montréal : Tn juillet 16,7 °C,
+  mais gel jusqu'en mai et dès octobre — c'est le temps qui manque, pas la chaleur).
+- **L'altitude fait tout à latitude égale** : Gap (44° N, 735 m) a moins de nuits douces que Oslo.
+  Aucun système de zonage ne gère l'altitude nativement ; l'app la prend en entrée.
+- **Deux modificateurs** ne changent pas la case mais changent les conseils : l'humidité et le
+  manque de lumière (ensoleillement < 1 800 h, pluie d'été > 200 mm : maladies, faible DLI) ; les
+  jours longs (latitude > 55° : croissance estivale rapide, floraison parfois perturbée par la
+  lumière continue).
+
+## 2. La grille
+
+**Axe été** — ce qu'on peut faire mûrir (repères : nouaison quasi nulle quand la nuit reste
+< 15,5 °C, Ontario ; première récolte mûre autour de 1 000 degrés-jours °C base 10-11 après
+plantation, OSU EM 9305 — unités à revérifier dans la source, qui travaille en °F) :
+
+| Case | GDD10 avril-octobre | Tn juillet | Ce que ça impose |
+| --- | --- | --- | --- |
+| **E1 — Été chaud** | ≥ 2 000 | ≥ 19 °C | toute variété, y compris tardives et *C. chinense* ; le problème devient la chaleur (> 32-35 °C) et l'eau |
+| **E2 — Été tempéré** | 1 250-2 000 | 13-18 °C | précoces et mi-saison (60-85 jours après plantation) ; tardives seulement sous abri ou en pot rentré |
+| **E3 — Été court ou frais** | 700-1 250 | 12-14,5 °C | précoces seulement (≤ 70 jours), abri fortement conseillé, fruits récoltés verts en fin de saison |
+| **E4 — Été insuffisant** | < 700 | < 12 °C | intérieur ou serre ; dehors en pot par beau temps seulement |
+
+Sous-cas de E2/E3 : **« chaud mais court »** (Tn juillet ≥ 16 °C mais < 160 jours sans gel :
+Québec, Ontario, Minnesota) — précoces mais vigoureuses, croissance rapide, tunnel qui multiplie le
+rendement par 3 à 6 ; **« long mais frais »** (> 180 jours sans gel mais Tn juillet ≤ 14 °C :
+Bretagne, Irlande, Angleterre de l'ouest) — la chaleur manque, pas les semaines : mur, serre froide,
+pots sombres.
+
+**Axe hiver** — comment on passe l'hiver :
+
+| Case | Tn du mois le plus froid | Ce que ça impose |
+| --- | --- | --- |
+| **H0 — Hors gel** | > 5 °C, gel exceptionnel | le piment peut rester dehors sous voile ; pérenne en pleine terre possible |
+| **H1 — Gel modéré** | −5 à +5 °C | rentrer les pots (véranda hors gel suffit) ou cultiver en annuelle ; pleine terre = annuelle |
+| **H2 — Hiver rigoureux** | < −5 °C | rentrer obligatoire, en intérieur chauffé et éclairé ; la saison dehors est bornée par deux gels francs |
+
+## 3. Les neuf zones du guide
+
+Une zone = une case été × une case hiver × ses modificateurs, avec un nom que l'utilisateur
+reconnaît. Exemples tirés du jeu de villes.
+
+| # | Zone | Cases | Villes de référence | Le problème du piment |
+| --- | --- | --- | --- | --- |
+| 1 | **Méditerranéen littoral** | E1 × H0 | Nice, Palerme, Athènes, Split, Malaga | chaleur, eau, coup de soleil ; hivernage dehors possible |
+| 2 | **Méditerranéen intérieur et subtropical humide** | E1 × H1 | Marseille, Rome, Barcelone, Madrid (steppique : eau), Milan, Bologne (plaine du Pô : brouillard, hiver froid) | été chaud, mais gel l'hiver : rentrer ou annuelle ; Pô = humidité |
+| 3 | **Océanique à été doux** | E2 × H1, humide | Bordeaux, Biarritz, Saint-Jacques, Londres, Nantes | précoces et mi-saison ; humidité et maladies ; Espelette est ici |
+| 4 | **Tempéré de plaine** | E2 × H1 | Paris, Lyon, Strasbourg, Francfort, Munich, Prague, Budapest, Clermont-Ferrand | la saison courte classique : sol à 15-16 °C, gelées tardives, récolte avant la première gelée |
+| 5 | **Océanique frais** | E3 × H1, humide, « long mais frais » | Brest, Plymouth, Dublin, Amsterdam, Bruxelles, Copenhague | la chaleur manque : abri passif, mur, précoces tolérantes aux nuits fraîches |
+| 6 | **Moyenne montagne** | E3 × H1-H2, altitude | Le Puy, Aurillac, Gap, Innsbruck, Épinal, Chambéry (limite E2) | nuits fraîches tout l'été, gel tardif : cloche, tunnel, pots, précoces ; écarts énormes entre stations |
+| 7 | **Continental à été chaud et court** | E2 « chaud mais court » × H2, jours longs | Montréal, Québec, Ottawa, Toronto, Minneapolis, Burlington | démarrage très précoce, plantation 14 j après le gel, tunnel ×3-6, précoces vigoureuses |
+| 8 | **Nordique** | E3 × H2, jours longs | Helsinki, Stockholm, Oslo, Varsovie, Tallinn, Winnipeg, Berlin (limite) | été court et frais, jours de 17-19 h : serre courante, précoces seulement, modèle Fatalii |
+| 9 | **Subarctique et subpolaire** | E4 × H1-H2 | Rovaniemi, Tromsø, Fairbanks, Anchorage, Whitehorse, Reykjavik, Inverness | intérieur ou serre ; dehors en pot par beau temps ; jamais de pleine terre |
+
+Ce que la version 1 mélangeait : « tempéré continental » réunissait Paris (Cfb, hiver doux) et
+Munich/Prague (limite Dfb) — même case été, ils restent ensemble ; « nordique continental » réunissait
+Helsinki (été frais) et Toronto (été chaud) — séparés en 7 et 8 ; « méditerranéen nord » réunissait
+Nice (hors gel) et Milan (gel, brouillard) — séparés en 1 et 2 ; « océanique doux » réunissait
+Bordeaux (E2) et Brest (E3) — séparés en 3 et 5 ; « subarctique » incluait Reykjavik et Inverness,
+qui sont subpolaires océaniques (hiver doux, été insuffisant) — même case, nom élargi.
+
+Hors périmètre, à signaler sans page : Canaries, Andalousie littorale, Californie (E1 × H0 sans
+saison courte) ; steppes intérieures (Madrid, Anatolie : E1 avec contrainte hydrique) traitées dans
+la zone 2 avec un mot sur l'eau.
+
+## 4. Comment l'app classe un emplacement
+
+1. Position (GPS arrondi, code postal ou ville) + altitude saisie ou dérivée.
+2. Si des **normales** existent pour le pays (voir [climate-data-notes.md](climate-data-notes.md)) :
+   station la plus proche corrigée de l'altitude (−0,6 °C par 100 m) → Tn juillet, Tn du mois le
+   plus froid, GDD10, jours sans gel → cases E et H par les seuils du § 2 → zone. Confiance
+   `computed`.
+3. Sinon : sous-type Köppen-Geiger (Beck 2023) + latitude + altitude → zone par correspondance
+   (Csa littoral → 1 ; Csa/Cfa/BSk intérieur → 2 ; Cfb sud et Cfa frais → 3 ou 4 selon
+   l'ensoleillement ; Cfb nord et côtier → 5 ; Cfb/Dfb au-dessus de 600 m → 6 ; Dfa → 7 ; Dfb →
+   8 ; Dfc, Cfc, ET → 9). Confiance `estimated`, et l'app dit ce qui la ferait passer en
+   `computed` : ses dates de gel.
+4. L'utilisateur peut corriger la zone ; ses dates de dernière et première gelée priment toujours
+   sur la table (confiance `measured`).
+5. Le moteur n'utilise pas le nom de la zone : il utilise les cases E et H, les modificateurs et
+   les dates de gel. La zone sert au guide (page, parcours contextuel, collections).
+
+## 5. Ce qui reste incertain
+
+- Les GDD10 des villes sont **estimés** depuis les moyennes mensuelles (modèle sinusoïdal), pas
+  mesurés ; les seuils du § 2 sont donc des ordres de grandeur à recalculer sur les normales
+  quotidiennes quand le pipeline de données existera.
+- Les jours sans gel ne sont mesurés que pour 10 villes sur 50.
+- Les degrés-jours du piment par stade (OSU) sont probablement en °F-jours : à convertir avant
+  toute comparaison avec nos GDD10 en °C.
+- Le sous-cas « chaud mais court » repose sur quatre villes nord-américaines ; à vérifier sur
+  Budapest, Bucarest, Kiev (E2 continental européen).
