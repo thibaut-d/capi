@@ -1,6 +1,6 @@
 # 24. Maladies, ravageurs, lutte
 
-41 pages du plan (docs/content/guide-plan.md §2.24). Un dossier par page ; chaque readme dit ce que la page doit contenir et liste les fiches brouillon présentes.
+42 pages du plan (docs/content/guide-plan.md §2.24). Un dossier par page ; chaque readme dit ce que la page doit contenir et liste les fiches brouillon présentes.
 
 | Page | Niveau | Portée | Fiches |
 | --- | --- | --- | --- |
@@ -32,6 +32,7 @@
 | [Vers gris](vers-gris/readme.md) | 1 | ★ |  |
 | [Cicadelles](cicadelles/readme.md) | 2 | ★ |  |
 | [Sphinx et grosses chenilles](sphinx-et-grosses-chenilles/readme.md) | 1 | ★ |  |
+| [Picudo del chile (charançon du piment)](picudo-del-chile-charancon-du-piment/readme.md) | 2 | 🌶 |  |
 | [Prévenir plutôt que guérir](prevenir-plutot-que-guerir/readme.md) | 1 | ★ |  |
 | [Mettre un nouveau plant en quarantaine](mettre-un-nouveau-plant-en-quarantaine/readme.md) | 1 | ★ |  |
 | [Hygiène du matériel](hygiene-du-materiel/readme.md) | 1 | ★ |  |

@@ -147,3 +147,67 @@ Aloni 2001, Rylski & Spigelman 1986, Nguyen & Lantzke 2022 — non recitées ici
 - **Sicile (peperoncino de plein champ) et Calabre** : aucune source institutionnelle ou universitaire ouverte avec des chiffres précis de culture ; seules des pages grand public italiennes généralistes sur les variétés traditionnelles (diavolicchio, sigaretta, naso di cane) ont été trouvées, sans détail agronomique. Gap confirmé.
 - **Université de Naples, Sicile (Palerme mis à part), IVIA (pages officielles)** : plusieurs URL institutionnelles espagnoles/italiennes retournent des erreurs (page supprimée, 403) — seules les reprises secondaires (A en Verde) ou les fiches encyclopédiques ont pu être vérifiées.
 - **Andalousie** : le protocole officiel de la Junta de Andalucía (`ProtocolosCampos_Pimiento.pdf`, 92 pages) a été ouvert et lu par extraction de texte, mais porte presque exclusivement sur les seuils de développement des ravageurs et maladies (ex. *Frankliniella*, *Phytophthora* : plage 15-26 °C) plutôt que sur la conduite climatique de la culture — pas assez ciblé pour être cité en détail ici, non enregistré dans ce dossier (fichier volumineux, contenu hors sujet).
+
+## Recherche ciblée — Turuçu (Rio Grande do Sul, Brésil) et Mendoza/Salta/Catamarca (Argentine) (2026-09-19)
+
+Volet Amérique latine de la campagne « été chaud, hiver avec gel modéré » (cette page couvre bien
+Turuçu/RS et Mendoza — voir zone 2 de `docs/content/climate-zones.md` — malgré son titre historique
+« méditerranéen nord » hérité d'une version antérieure du plan). En portugais et espagnol :
+Embrapa Clima Temperado (Turuçu, capitale nationale brésilienne de la pimenta rouge), INTA Salta/
+Cerrillos (ají picante), INTA/Horticultura Argentina (ají del monte sauvage, Catamarca), Encalilla
+(pimentón, Tucumán). Chaque URL a été ouverte (WebFetch ou `pdftotext` après `curl`) avant citation.
+
+### Brésil — Turuçu, Rio Grande do Sul
+
+- [Economia da produção de pimenta vermelha no município de Turuçu-RS](https://www.infoteca.cnptia.embrapa.br/bitstream/doc/744954/1/boletim19.pdf) — Madail, Schneid, Sima & Wendt, Embrapa Clima Temperado, Boletim de Pesquisa e Desenvolvimento nº 19, portugais, étude institutionnelle, novembre 2005
+  · Droits : **inspiration seule** (© Embrapa, Lei nº 9.610, reproduction non autorisée)
+  · Fichier : `embrapa-boletim19-economia-pimenta-turucu-rs.pdf` (dans ce dossier, hors git)
+  · Ce qu'on y prend : Turuçu (198 km de Porto Alegre, climat **tempéré, précipitation annuelle 1 300 mm**, sol podzolique rouge) est la « **Capital Nacional da Pimenta Vermelha** », culture centenaire de la pimenta **dedo-de-moça** (*Capsicum baccatum* var. *pendulum*, aussi dite pimenta chifre-de-veado ou calabresa selon l'usage) ; en 1998 la pimenta était la principale source de revenu de **150 familles**, tombé à **50 producteurs** en 2004-2005 (500 000 kg/an) à cause des difficultés d'accès au marché et de **l'anthracnose**, cause de pertes significatives ; rentabilité ≈ **R$ 5 000/ha** ; petites exploitations (jusqu'à 2 ha) à main-d'œuvre intensive, jusqu'à 30 t/ha ; le Rio Grande do Sul est le 5ᵉ État producteur brésilien derrière Minas Gerais, Goiás, São Paulo et Ceará ; débouché historique vers le marché argentin (in natura) et européen (transformé, entreprises du Minas Gerais).
+  · Pages : « Cultiver en climat subtropical humide et méditerranéen intérieur » (Porto Alegre/Turuçu), varietes/dedo-de-moca.
+
+- [Produção de pimenta é marca do pequeno município gaúcho de Turuçu](https://www.jornaldocomercio.com/mapa-economico/regiao-sul/2025/07/1208997-producao-de-pimenta-e-marca-do-pequeno-municipio-gaucho-de-turucu.html) — Jornal do Comércio (Porto Alegre), Brésil, portugais, article de presse, juillet 2025 · Niveau E (presse régionale)
+  · Droits : © Jornal do Comércio — **inspiration seule** (page renvoyée en erreur 404 lors de la vérification, titre et date confirmés par la recherche indexée uniquement — **non ouverte avec succès, à ne citer que comme piste**)
+  · Ce qu'on y prend : confirme la persistance en 2025 de l'identité « ville de la pimenta » de Turuçu, vingt ans après le boletim Embrapa ci-dessus.
+  · Pages : « Cultiver en climat subtropical humide et méditerranéen intérieur » (Porto Alegre/Turuçu).
+
+- [Frio intenso: Epagri reforça práticas recomendadas para mitigar prejuízos nos cultivos](https://www.epagri.sc.gov.br/previsao-de-frio-intenso-conheca-as-praticas-recomendadas-pela-epagri-para-mitigar-prejuizos-nos-cultivos/) — Epagri (Empresa de Pesquisa Agropecuária e Extensão Rural de Santa Catarina), Brésil, portugais, communiqué institutionnel
+  · Droits : © Epagri 1996-2026 — **inspiration seule** (contenu de l'article non chargé au fetch, seule la page de navigation a pu être lue — **non citée en détail, gap noté ci-dessous**)
+  · Pages : « Cultiver en climat subtropical humide et méditerranéen intérieur » (Santa Catarina).
+
+### Argentine — Salta, Catamarca (INTA)
+
+- [En Salta, el ají picante atrae a científicos y productores](https://intainforma.inta.gob.ar/en-salta-el-aji-picante-atrae-a-cientificos-y-productores/) — INTA Informa, Argentine, espagnol, article institutionnel, 25 juin 2018
+  · Droits : © INTA — **inspiration seule**
+  · Ce qu'on y prend : les **Valles Templados de Salta** (vallée de Sianca, prolongement vers Jujuy) sont l'écosystème naturel de l'ají à moudre (pimentón) ; environ **600 ha** en production, culture complémentaire du tabac pour petits et moyens producteurs horticoles ; l'INTA et l'Université nationale de Salta collaborent depuis 2014 sur un **jardin d'introduction d'ají picante** (station expérimentale de Cerrillos, 100 matériels de germoplasme conservés et évalués) pour développer des semences enregistrées — inexistantes à ce jour en Argentine — stables en couleur, saveur, piquant et rendement (Rosa Mintzer, INTA Salta ; Norberto Bonini, UNSa).
+  · Pages : « Cultiver en climat subtropical humide et méditerranéen intérieur » (Mendoza/Salta).
+
+- [El Inta logró un nuevo pimiento muy rendidor](https://www.todoagro.com.ar/el-inta-logro-un-nuevo-pimiento-muy-rendidor/) — TodoAgro, Argentine, espagnol, article de presse agricole, 25 juin 2013
+  · Droits : © 2002-2026 todoagro.com.ar — **inspiration seule**
+  · Ce qu'on y prend : nouvelle variété INTA **« Encalilla Alargado »** pour pimentón (poivron à paprika), développée sur 8 ans au Campo Demostrativo de Encalilla (vallée Calchaquí, Tucumán) ; rendement traditionnel **2 000-2 500 kg de matière sèche/ha**, jusqu'à **6 000 kg/ha** avec goutte-à-goutte et fertirrigation — pas moins qu'un doublement/triplement du rendement par l'irrigation localisée ; profite à environ **1 200 petits producteurs** des vallées Calchaquíes (Salta, Catamarca, Tucumán) ; conçue aussi pour faciliter la récolte mécanisée.
+  · Pages : « Cultiver en climat subtropical humide et méditerranéen intérieur » (Mendoza/Salta, variétés).
+
+- [Colecta de germoplasma y caracterización ecológica de Ají del Monte (*Capsicum chacoense* Hunz.) en el Valle Central de Catamarca, Argentina](https://www.horticulturaar.com.ar/es/articulos/colecta-de-germoplasma-y-caracterizacion-ecologica-de-aji-del-monte-capsicum-chacoense-hunz-en-el-valle-central-de-catamarca-argentina.html) — Murúa, Peralta, Vignale, Rotzen & Sosa, *Horticultura Argentina* 44(114):56-70, Argentine, espagnol, étude ★★★, 2025 · Niveau A (preuve primaire)
+  · Droits : **réutilisable pour usage non commercial** (CC BY-NC 2.5 Argentina)
+  · Ce qu'on y prend : la vallée centrale de Catamarca a un **climat aride de sierras et bolsons, température moyenne annuelle 19,8 °C, pluie annuelle 400 mm** (province phytogéographique du Chaco aride) ; population sauvage d'ají del monte (*C. chacoense*, dit aussi ají putaparió/ke-huí/uchiquita/cumbarí) collectée entre **492 et 805 m** d'altitude, densité moyenne **17,2 plants/ha**, associée à 83 % à l'algarrobo et au mistol, orientée préférentiellement au sud-est/sud-ouest ; **20 populations collectées sur cinq départements**, 12 graines/fruit en moyenne, poids de mille graines 4,47 g. Première caractérisation écologique chiffrée d'un *Capsicum* sauvage argentin en zone aride/semi-aride, utile pour documenter l'ají del monte comme piste de tolérance à la sécheresse.
+  · Pages : « Cultiver en climat subtropical humide et méditerranéen intérieur » (Mendoza), sources/guide/varietes.
+
+- [Ají Putaparió / Ají del Monte (*Capsicum chacoense*)](https://www.ecoregistros.org/sheet/Capsicum-chacoense) — EcoRegistros, Argentine, espagnol, base naturaliste participative
+  · Droits : **inspiration seule** (photos et fiches sous droits variables selon contributeur, non détaillé pour l'espèce)
+  · Ce qu'on y prend : confirme la large distribution de *C. chacoense* dans le Chaco aride argentin (Jujuy, Salta, Santiago del Estero, Tucumán, Catamarca, La Rioja, Chaco, Formosa, Corrientes, Santa Fe, Córdoba, San Luis) ; port compact 30-60 cm, annuel en climat froid, fruit rond/triangulaire ≈ 2,5 cm, vert puis rouge/jaune ; nom vernaculaire lié au piquant très relevé (« puta parió »).
+  · Pages : sources/guide/varietes (ají del monte / putaparió).
+
+## Non retenu / gaps identifiés (volet Amérique latine)
+
+- **Epagri (Santa Catarina)** : la page institutionnelle de conseils contre le froid intense a été
+  identifiée mais son contenu détaillé n'a pas pu être chargé au fetch (page de navigation seule
+  reçue) — non citée en détail, à rouvrir spécifiquement pour les pratiques d'hivernage du piment en
+  Serra Catarinense (900-1 500 m, 150-180 jours sans gel).
+- **UFV (Minas Gerais)** : un projet 2024 d'amélioration génétique participative du piment mené par
+  Agustin Zsögön (Zona da Mata, programme Participa Minas) a été repéré par recherche mais aucune
+  page institutionnelle UFV détaillée n'a été ouverte dans ce lot — à distinguer de Turuçu, qui est
+  dans le Rio Grande do Sul et non dans le Minas Gerais malgré une possible confusion dans le brief
+  de mission.
+- **Misiones (Argentine, subtropical humide sans saison sèche)** : aucune source INTA spécifique à
+  l'ají n'a été trouvée pour cette province dans le budget alloué — seules des généralités sur la
+  pression phytosanitaire du climat subtropical humide misionero ont été retrouvées, non assez
+  ciblées pour être citées.

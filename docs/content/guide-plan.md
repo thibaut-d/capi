@@ -743,6 +743,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Vers gris ◆ · 1 · ★
 - Cicadelles ◆ · 2 · ★
 - Sphinx et grosses chenilles ◆ · 1 · ★
+- Picudo del chile (charançon du piment) ◈ · 2 · 🌶 — *Anthonomus eugenii, seuil 5 % / 1 adulte pour 200 plantes, Amériques*
 - Prévenir plutôt que guérir · 1 · ★
 - Mettre un nouveau plant en quarantaine · 1 · ★
 - Hygiène du matériel · 1 · ★
@@ -1006,7 +1007,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | **4 — Les setups du propriétaire** | parcours Étagère LED, Coco, Baie vitrée, Bac et pot dehors, Pleine terre climat tempéré, Peu d'arrosage — on écrit ce qu'on peut vérifier | 60 |
 | **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 450 |
 
-Total de l'inventaire : **733 pages** et **60 termes**. Le lot 1 conditionne le verdict
+Total de l'inventaire : **734 pages** et **60 termes**. Le lot 1 conditionne le verdict
 expliqué et « ce qui manque pour affiner » ; il précède toute fiche variété au-delà de la première.
 
 ## 7. Outils de l'app (pas des pages)

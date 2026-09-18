@@ -232,6 +232,249 @@ dupliquer). Résumé des variétés nouvellement documentées avec un chiffre ex
   247,6) — à ne **pas** classer comme « saison courte » malgré sa tolérance au froid ; c'est une plante à
   cycle très long qui a besoin d'un été frais mais long.
 
+## Variétés des Andes et du Pacifique (2026-09-19)
+
+Volet 2 de la campagne Amérique latine (Colombie, Venezuela, Équateur, Pérou, Bolivie, Chili),
+axé sur les variétés et écotypes propres à la façade andine et pacifique. Détail complet, droits
+et méthode dans les `sources.md` de domaine cités entre parenthèses ; cette section rassemble les
+traits (espèce, SHU, précocité, hauteur) directement exploitables pour des fiches variété.
+
+- **Ají amarillo / mirasol** (*Capsicum baccatum* var. *pendulum*) — le piment le plus consommé du
+  Pérou, cultivé sur toute la côte et intensivement au nord de Lima ; ~30 000-50 000 SHU ; récolte
+  minimale à 120 jours (vert → orange). Sources : [Universidad Nacional Agraria La Molina — essai
+  floraison/production de semence](https://repositorio.lamolina.edu.pe/items/b4a908ce-e786-4a48-ab83-76eacb92d2c9)
+  (thèse/mémoire, Niveau B, contenu non extractible en détail dans le budget alloué — page consultée
+  mais métadonnées seules confirmées) ; [Wikipédia ES — Ají amarillo](https://es.wikipedia.org/wiki/Aj%C3%AD_amarillo)
+  (CC BY-SA 4.0). Voir `07-…/cultiver-en-climat-aride-et-desertique-…/sources.md` (côte péruvienne).
+- **Ají panca** (*C. baccatum*, séché-fumé) — saveur douce et fumée, culture de la côte centrale du
+  Pérou, utilisé en assaisonnement plutôt que frais. Source : Infobae Pérou (« Día del ají peruano »,
+  inspiration seule) — voir `07-…/cultiver-en-climat-aride-et-desertique-…/sources.md`.
+- **Ají limo** (*C. baccatum*, parfois classé *C. chinense* selon l'accession — étude UNALM 2024
+  citée par recoupement moteur, trois accessions du nord du Pérou identifiées comme *C. chinense*
+  plutôt que *baccatum*) — petit, très piquant, cultivé depuis ~400 av. J.-C., pilier du ceviche ;
+  sur la côte nord, préféré en dés pour sa tenue face au citron. Amateur : [Ecosiembra — Cultivo de
+  ají limo](http://ecosiembra.blogspot.com/2012/11/cultivo-de-aji-limo.html) (Lima, Niveau E) — fenêtre
+  thermique 18-28 °C, première récolte à 3 mois.
+- **Ají mochero** — écotype local de Trujillo (côte nord), préféré pour le ceviche trujillano ;
+  aucune fiche variétale technique trouvée au-delà de la presse généraliste (Infobae, inspiration
+  seule) — gap à combler.
+- **Ají charapita** (*Capsicum frutescens*, Amazonie péruvienne, Iquitos/Ucayali/Loreto/Madre de
+  Dios) — fruit rond, ~0,5-1 cm ; caractérisation quantitative publiée : poids 0,517-1,924 g,
+  longueur 6,68-13,32 mm, diamètre 10,33-17,17 mm, 16,22-32,72 graines/fruit ([Iglesias Cruz 2020,
+  *Ciencia Amazónica*, CC BY-NC 4.0](https://ojs.ucp.edu.pe/index.php/cienciaamazonica/article/view/295)) ;
+  cycle 90-120 jours, germination optimale 25-30 °C. Voir `07-…/cultiver-en-climat-tropical-de-plaine-…/sources.md`.
+- **Ají chuncho** (Cusco, souvent confondu commercialement avec le charapita) — arbuste compact
+  vivace, fleurs multiples en bouquet terminal, petit fruit rouge à maturité, ~30 000-50 000 SHU
+  selon les fiches commerciales recoupées (Specialty Produce, Backyard Gardener — inspiration
+  seule, non vérifié par une étude) ; classification d'espèce incertaine dans les sources ouvertes
+  (*C. frutescens* selon certaines fiches) — à traiter avec prudence tant qu'aucune étude primaire
+  n'a été trouvée.
+- **Rocoto d'Arequipa et de Cusco** (*Capsicum pubescens*) — collection nationale péruvienne de
+  296-332 accessions (INIA Arequipa) ; cycle 207-296 jours (moyenne 247,6), capsaïcinoïdes
+  428-5 057 µg/g soit 6 814-83 961 SHU selon l'accession ([Salas-Zeta et al. 2026, *Plants*, CC BY 4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC12845375/),
+  déjà cité en détail dans `07-…/cultiver-en-climat-tropical-d-altitude-…/sources.md`) ; optimum
+  altitudinal variable selon le terroir (2 400 m manuel INIA national, 2 500-3 500 m à Cusco selon
+  la presse spécialisée, essai scientifique conduit à seulement 1 296 m à Arequipa en zone aride
+  irriguée — voir `07-…/cultiver-en-climat-aride-et-desertique-…/sources.md`).
+- **Ají dulce vénézuélien** (*Capsicum chinense*, cultivars **Rosita, Pepón, Llanero**) —
+  caractérisation phénotypique sur 53 caractères, 22 discriminants (tige, forme/poids/longueur/
+  largeur du fruit, jours à floraison, durée de fructification) ; essai mené à La Vigía, État de
+  Lara, 705 m ([Quevedo & Laurentin 2020, *Agronomía Mesoamericana*, CC BY-NC-ND 4.0](https://www.redalyc.org/journal/437/43764233015/html/)).
+  Voir `07-…/cultiver-en-climat-subtropical-chaud-…/sources.md`.
+- **Ají tabasco et cayena du Valle del Cauca** (Colombie, *C. frutescens*/*annuum* selon le type) —
+  rendements de terrain rares et chiffrés : jusqu'à **40 t/ha (tabasco)** et **80 t/ha (cayena)**
+  ([Hugo Restrepo y Cía](https://hugorestrepo.com/mejor-aji-para-el-valle-del-cauca/), inspiration
+  seule) ; programme de sélection de plantes mères et isolement reproductif au Ceunp (Universidad
+  Nacional, Palmira). Voir `07-…/cultiver-en-climat-tropical-de-plaine-…/sources.md`.
+- **Ají dulce topito et « AGROSAVIA Tropical »** (Colombie, région Caraïbe, *Capsicum sinense* =
+  *chinense*) — variété institutionnelle homologuée par AGROSAVIA, rendement moyen **31 t/ha**,
+  fruit triangulaire ~6,8 g (6,3 × 2,7 cm), port homogène limitant tuteurage et traitements
+  ([fiche AGROSAVIA](https://www.agrosavia.co/productos-y-servicios/oferta-tecnol%C3%B3gica/l%C3%ADnea-agr%C3%ADcola/hortalizas-y-plantas-arom%C3%A1ticas/material-reproductivo/765-agrosavia-tropical-variedad-de-aj%C3%AD-dulce-tipo-topito),
+  inspiration seule, © AGROSAVIA).
+- **Ají cacho de cabra** (Chili, *Capsicum annuum*, Araucanía/Biobío) — type paprika allongé,
+  péricarpe fin (1-3 mm), rouge foncé brillant à maturité, matière première du merkén ; conservé
+  par des familles paysannes de la zone centrale (Villa Prat, Palmilla) pour la forme
+  caractéristique de son fruit ([RIVAR 2022](https://www.scielo.cl/pdf/rivar/v9n26/0719-4994-rivar-9-26-89.pdf) ;
+  [INIA Chile, Boletín 411](https://biblioteca.inia.cl/server/api/core/bitstreams/1ec919c9-41fa-4f86-b44d-e26d5d00e0e6/content)).
+  Voir `07-…/cultiver-en-climat-tempere-de-plaine-…/sources.md`.
+- **Ají cristal** (Chili, *Capsicum baccatum*) — deux écotypes distincts sous le même nom
+  commercial : **Cristal Antiguo** (port 1-1,5 m, fruit 9-11 cm, 4 lobes) et **Cristal Criollo**
+  (port 0,6-0,8 m, fruit 10,7-11,9 cm, 3 lobes) ; ~30 000 SHU, consommé jeune (« ají verde ») dans
+  le chancho en piedra et le pebre ([Biodiversidad Alimentaria Chile](https://www.biodiversidadalimentaria.cl/aji/),
+  contenu protégé, inspiration seule).
+- **Chileno negro** (Chili, zone centrale) — variété locale valorisée pour la carnosité de son
+  fruit, conservée à Palmilla/Villa Prat aux côtés du cacho de cabra ; aucune fiche technique
+  séparée trouvée au-delà de l'étude RIVAR ci-dessus.
+- **Ulupica** (*Capsicum cardenasii*, syn. régional *C. eximium*) — espèce sauvage bolivienne des
+  vallées interandines (Aiquile, Comarapa, Villamontes, 2 000-2 500 m), considérée comme
+  l'ancêtre génétique de nombreux ajíes andins ; arbuste vivace ~100 cm, fruits ~1 cm, **~30 000 SHU**,
+  auto-incompatible ([Publiagro 2025](https://publiagro.com.bo/2025/09/ulupica-capsicum-cardenasii-manejo-agronomico-del-ancestral-aji-boliviano/)).
+  Voir `29-botanique/autres-especes-rustiques-eximium-cardenasii-chacoense/sources.md`.
+- ***Capsicum chacoense* sauvage** (Bolivie/Paraguay/Argentine) — pungence mesurée 24 372-31 890 SHU
+  au Paraguay ([Coronel et al. 2022, CC BY](https://pmc.ncbi.nlm.nih.gov/articles/PMC8993580/)) ;
+  densité de population sauvage mesurée en Argentine à seulement 17,2 plantes/ha, espèce jugée à
+  risque d'érosion génétique ([Murúa et al. 2025, *Horticultura Argentina*, CC BY-NC 2.5](https://www.horticulturaar.com.ar/es/articulos/colecta-de-germoplasma-y-caracterizacion-ecologica-de-aji-del-monte-capsicum-chacoense-hunz-en-el-valle-central-de-catamarca-argentina.html)).
+  Voir `29-botanique/especes-sauvages-de-capsicum/sources.md`.
+- **Poivron/pimiento hydroponique de Cuenca (Équateur)** — trois variétés de *C. annuum* comparées
+  sous serre : **Tropical Irazú** (meilleure performance, 19 440 kg/ha), Marconi, Cubanelle
+  ([mémoire Universidad de Cuenca](https://rest-dspace.ucuenca.edu.ec/server/api/core/bitstreams/a2efddfb-4b30-4835-9f81-d0b937a2bd1d/content),
+  Niveau B). Voir `07-…/cultiver-en-climat-tropical-d-altitude-…/sources.md`.
+
+### Ce qui manque — variétés andines et pacifiques
+
+- Aucune fiche SHU mesurée en laboratoire trouvée pour l'**ají mochero** (Trujillo) ni pour l'**ají
+  chuncho** (Cusco) — seules des estimations commerciales non vérifiées circulent.
+- La classification d'espèce de l'**ají limo** varie selon l'accession (baccatum vs chinense selon
+  une étude UNALM 2024 repérée par recoupement, non ouverte en texte intégral) — à ne pas présenter
+  comme une espèce unique sans nuance.
+
+## Variétés du Mexique et d'Amérique centrale (2026-09-19)
+
+Volet Mexique/Amérique centrale/Caraïbes de la campagne Amérique latine. Détail complet, droits et
+méthode dans les `sources.md` de domaine cités entre parenthèses ; le chile manzano (SNICS,
+Chapingo, CONABIO) et le chile cobanero (MAGA/DIGEGR) sont déjà détaillés ailleurs dans ce fichier
+et dans `07-…/cultiver-en-climat-tropical-d-altitude-…/sources.md`, non repris ici.
+
+- **Poblano** (*Capsicum annuum*, Puebla) — doux, **1 000-1 500 SHU**, fruit 3-6 po × 2-3 po
+  (7,5-15 cm × 5-7,5 cm), plante ≈ 0,64 m, **cycle ≈ 200 jours du semis à la récolte**, germination
+  dès 18 °C de sol ; séché = chile ancho ; chile relleno, mole, chiles en nogada. Source :
+  [Wikipédia EN — Poblano](https://en.wikipedia.org/wiki/Poblano) (CC BY-SA 4.0). Voir
+  `07-…/cultiver-en-climat-tropical-d-altitude-…/sources.md`.
+- **Jalapeño** (*C. annuum*) — **3 000-10 000 SHU** (valeur de référence citée par comparaison dans
+  plusieurs sources porto-ricaines et mexicaines) ; rendement mesuré **5 289,7 kg/ha** en plein
+  champ sous fertirrigation pilotée par tensiomètre (120 kPa, 341,6 kg N/ha, 130 kg K/ha), Chapingo/
+  Texcoco, 2 250 m ([Báez et al. 2002, *Terra Latinoamericana*](https://www.redalyc.org/pdf/573/57320214.pdf),
+  niveau A). Premier type de chile produit au Mexique par tonnage (773 292 t en 2025, SIAP). Voir
+  `07-…/cultiver-en-climat-tropical-d-altitude-…/sources.md` et `07-…/cultiver-en-climat-subtropical-chaud-…/sources.md`.
+- **Serrano** (*C. annuum*, origine sierras de Puebla/Hidalgo/État de Mexico) — **10 000-25 000 SHU**,
+  fruit 3-5 cm × 1 cm, **75 jours de la plantation à la maturité**, germination 9-12 jours à
+  20-30 °C ; production actuelle concentrée à Sinaloa, Zacatecas, Chihuahua (zone aride/nord).
+  Source : [Wikipédia ES — Chile serrano](https://es.wikipedia.org/wiki/Chile_serrano) (CC BY-SA 4.0).
+- **Chile de árbol** (*C. annuum*, Jalisco/Nayarit) — **15 000-30 000 SHU**, fruit 5-7,5 cm ×
+  0,65-1 cm, vire du vert au rouge vif ; température de croissance **10-32 °C, optimum ≈ 24 °C**.
+  Source : [Wikipédia EN — Chile de árbol](https://en.wikipedia.org/wiki/Chile_de_%C3%A1rbol)
+  (CC BY-SA 4.0). Voir `07-…/cultiver-en-climat-aride-et-desertique-…/sources.md`.
+- **Guajillo / mirasol** (*C. annuum*, landrace du nord-centre, Zacatecas grand producteur) — frais
+  = mirasol, séché = guajillo, deuxième chile séché le plus utilisé en cuisine mexicaine ;
+  **2 500-5 000 SHU** en moyenne (jusqu'à 15 000 selon les conditions de culture), ~7-10 cm, peau
+  fine brun-rougeâtre ; variante guajillo puya plus petite et plus piquante. Source :
+  [Wikipédia EN — Guajillo chili](https://en.wikipedia.org/wiki/Guajillo_chili) (CC BY-SA 4.0).
+- **Piquín / chiltepín** (*Capsicum annuum* var. *glabriusculum*, Sonora et basses terres tropicales
+  jusqu'au sud des États-Unis) — sauvage, arbuste vivace ~1 m (jusqu'à 3 m), **35-50 ans de vie** en
+  zone sans gel ; petit fruit rond < 2 cm, **30 000-60 000 SHU**, goût citronné et noisette ;
+  germination difficile (~15 %) ; commercial jusqu'à 10× le prix des autres chiles ; rendement en
+  serre 2,34× supérieur à la cueillette sous couvert de mesquite ; protégé par la NOM-059-SEMARNAT-2010.
+  Sources : [Wikipédia EN — Pequin pepper](https://en.wikipedia.org/wiki/Pequin_pepper),
+  [Capsicum annuum var. glabriusculum](https://en.wikipedia.org/wiki/Capsicum_annuum_var._glabriusculum)
+  (CC BY-SA 4.0), [SciELO Chili 2020](https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-34292020000300077)
+  (niveau A). Voir `07-…/cultiver-en-climat-aride-et-desertique-…/sources.md`.
+- **Chile huacle** (*C. annuum*, Cañada d'Oaxaca) — l'un des chiles les plus rares du Mexique,
+  ~3 000 SHU, ingrédient historique du mole negro oaxaqueño ; **résistance génétique documentée au
+  Phytophthora capsici sur trois lignées** (deux gènes dominants sur l'une, un seul sur les deux
+  autres — [Palma-Martínez et al. 2017, *Revista Fitotecnia Mexicana*](https://revfitotecnia.mx/index.php/RFM/article/view/172),
+  niveau A). Voir `07-…/cultiver-en-climat-tropical-d-altitude-…/sources.md`.
+- **Chile guaque** (*C. annuum* var. *annuum*, hautes terres centrales du Guatemala, San Andrés
+  Itzapa/Chimaltenango) — piquant modéré, très aromatique, récolté et consommé **immature de
+  couleur noirâtre**, ingrédient du plat traditionnel « cherepe ». Source :
+  [Spanish Academy Antigüeña](https://www.spanishacademyantiguena.com/blog/2022/10/23/chile-guaque-guatemala/),
+  inspiration seule.
+- **Chile huerta** et **chile de caballo** (Guatemala, hautes terres centrales et occidentales,
+  Verapaces) — le chile huerta, cultivé en climat froid/tempéré, est né en jardin familial
+  d'autoconsommation ; le chile de caballo (= « siete caldos », « porrón ») est la **même espèce que
+  le chile manzano mexicain** (*Capsicum pubescens*) sous un nom local différent. Source :
+  [Guatemala.com](https://www.guatemala.com/aprende/cultura-guatemalteca/general/tipos-de-chile-guatemala),
+  inspiration seule.
+- **Habanero de la péninsule du Yucatán** (*Capsicum chinense*) — **200 000-300 000 SHU**, fruit
+  1-6 cm/4-20 g ; **dénomination d'origine mexicaine** depuis 2010 (Campeche, Quintana Roo, Yucatán),
+  seuil officiel > **12,5 mg de capsaïcine/g de poids sec** à pleine maturité (NOM-189-SCFI-2017) ;
+  origine probable sud-américaine, introduit via Cuba (d'où le nom). Sources :
+  [DOF 2010](https://dof.gob.mx/nota_detalle.php?codigo=5145315&fecha=04/06/2010) (domaine public),
+  [Wikipédia ES](https://es.wikipedia.org/wiki/Chile_habanero_de_Yucat%C3%A1n) (CC BY-SA 4.0). Voir
+  `07-…/cultiver-en-climat-subtropical-chaud-…/sources.md`.
+- **Chile dulce / chile panameño / ají chombo** (*C. chinense*, Costa Rica/Panama/Nicaragua) —
+  doux, apprécié pour l'arôme plus que le piquant ; se développe en zone chaude mais aussi
+  au-dessus de 1 000 m avec moins de pression parasitaire ; nommé **chile panameño** au Costa Rica,
+  **ají chombo** au Panama. Au Nicaragua (« chiltoma »), variétés locales **Criolla de tres cantos**
+  (fruit à trois côtés, écorce épaisse résistante au transport, semis toute l'année) et **Criolla de
+  cocina** (vallée de Sébaco, excellent rendement, écorce fine ne supportant pas le stockage).
+  Sources : blogs amateurs centraméricains (niveau E, inspiration seule), [manuel UNA Nicaragua](https://cenida.una.edu.ni/relectronicos/renf01j61.pdf)
+  (niveau B). Voir `07-…/cultiver-en-climat-tropical-de-plaine-…/sources.md`.
+- **Scotch Bonnet** (*C. chinense*, Jamaïque) — culture d'export non traditionnelle majeure ;
+  espacement 90 cm × 90 cm, **360 kg/semaine/0,4 ha sous goutte-à-goutte pendant 4-5 mois**, récolte
+  dès 12 semaines après transplantation ; les **maladies virales (PVY, TEV, transmises par
+  pucerons)** sont le facteur le plus limitant, contrôlées par culture-barrière de maïs dense.
+  Source : [MOA Jamaica, *Growing Scotch Bonnet Pepper in Jamaica*](https://www.moa.gov.jm/sites/default/files/pdfs/Scotch-Bonnet-Production.pdf)
+  (niveau B/institutionnel). Voir `07-…/cultiver-en-climat-tropical-de-plaine-…/sources.md`.
+- **Ají cachucha / ají dulce / ají gustoso** (*C. chinense*, Cuba/République dominicaine/Porto
+  Rico) — très doux, **0-500 SHU** ; à Porto Rico, cinq cultivars développés par l'Estación
+  Experimental Agrícola de l'UPR (**Encanto, Pasión, Carnaval, Bonanza, Amanecer**), port arbustif
+  jusqu'à 1,2 m, **5 lb de fruits/plante, rendement moyen 350 quintaux/acre**, production dès 80
+  jours après transplantation ; **piquant mesuré très faible** — Pasión 80 SHU, Bonanza 49,
+  Amanecer 46, Carnaval 34, contre 3 000-10 000 pour le jalapeño ; ravageur principal le picudo
+  (*Anthonomus eugenii*), jusqu'à 50 % de pertes économiques. Sources :
+  [Wikipédia EN — Ají dulce](https://en.wikipedia.org/wiki/Aj%C3%AD_dulce) (CC BY-SA 4.0),
+  [UPRM Hoja Informativa HORT-02-17](https://www.uprm.edu/hortalizasygranosbasicos/wp-content/uploads/sites/330/2021/03/Hoja-Informativa_Aji-Dulce-Rev.Nov_.2017.pdf)
+  (niveau B/institutionnel). Voir `07-…/cultiver-en-climat-tropical-de-plaine-…/sources.md`.
+
+### Ce qui manque — variétés du Mexique et d'Amérique centrale
+
+- Aucun guide technique INIFAP complet (CIRSE 2001, folleto n°13) sur le habanero n'a pu être
+  ouvert malgré une existence confirmée — gap sur les chiffres agronomiques officiels mexicains.
+- Aucune fiche SHU de laboratoire trouvée pour le **chile guaque** ni le **chile huerta**
+  guatémaltèques, ni pour le **piment bouc haïtien** — seules des sources culinaires/culturelles
+  documentent ces variétés, pas d'étude agronomique primaire.
+- Le **chile de caballo** guatémaltèque et le **chile manzano** mexicain sont la même espèce
+  (*C. pubescens*) sous des noms locaux différents — à relier explicitement plutôt que traiter
+  comme deux entrées indépendantes du catalogue.
+
 ### Hiérarchie des sources (à reprendre dans « D'où viennent nos données ? »)
 
 A — preuve primaire (études expérimentales) : température, PPFD, rendement, nutrition, germination, eau, pollinisation. B — autorité institutionnelle : Kew, USDA GRIN, IPK, INRAE, FAO, EMBRAPA. C — documentation spécialisée : Pepperfriends (sauvages, accessions, photos). D — obtenteurs et semenciers : Fatalii, Tummelsta, Kokopelli. E — horticulture et communauté : Pepper Geek, forums, Reddit — pour découvrir une hypothèse, jamais seul pour créer une règle du moteur.
+
+## Variétés du Brésil et du cône Sud (2026-09-19)
+
+Recherche ciblée sur les variétés brésiliennes (Embrapa, SciELO/*Horticultura Brasileira*, IAC,
+Ceagesp) et sur les *Capsicum* sauvages/traditionnels du cône Sud (Argentine, Paraguay, Uruguay),
+en portugais et espagnol. Détail complet, calendriers et droits dans les `sources.md` des pages de
+zone `07-temperature-humidite-et-climat/cultiver-en-climat-{tropical-de-plaine-…, subtropical-chaud-…,
+subtropical-humide-…, mediterraneen-littoral-…, tropical-d-altitude-…}` — non recité intégralement
+ici, seule la synthèse variétale.
+
+### Brésil — cultivars et types régionaux
+
+- **BRS Moema** (biquinho, *C. chinense*) — Embrapa Hortaliças, 2009 : port uniforme, très productif, fruit **sans piquant** (proche de 0 SHU), **résistant** au nématode à galles (*Meloidogyne javanica*) et au virus de la mosaïque jaune du piment (PepYMV) ; l'une des trois cultivars Embrapa (avec BRS Mari et BRS Seriema) mises à l'honneur par une série de timbres des Correios brésiliens sur les « Pimentas brasileiras ». Sources : [Portal Embrapa — BRS Moema](https://www.embrapa.br/en/agencia-de-informacao-tecnologica/cultivos/pimenta/pre-producao/caracteristicas/cultivares/brs-moema), [Pimentas brasileiras inspiram série de selos dos Correios](https://www.embrapa.br/en/busca-de-noticias/-/noticia/6344698/pimentas-brasileiras-inspiram-serie-de-selos-dos-correios) · Droits : **inspiration seule** (© Embrapa, Lei nº 9.610).
+- **BRS Mari** (dedo-de-moça, *C. baccatum* var. *pendulum*) — Carvalho, Ribeiro, Henz & Reifschneider, *Horticultura Brasileira* 27(2), 2009, Embrapa Hortaliças, Brasília : teneur en capsaïcine ≈ **90 000 SHU**, rendement jusqu'à **35 t/ha en six mois**, récolte dès **70 j** après repiquage, port intermédiaire (≈ 90 cm × 1,25 m), hautement résistante PepYMV et nématode à galles, modérément résistante mildiou/tache bactérienne/anthracnose ; fruit pendant 6,0 × 1,4 cm. Source : [SciELO — BRS Mari](https://www.scielo.br/j/hb/a/GGmKjPnfFLJ56WZcvRwMyRJ/?lang=pt) · Droits : **réutilisable, usage non commercial** (CC BY-NC 4.0).
+- **Dedo-de-moça** (*C. baccatum* var. *pendulum*) — type le plus consommé du Sud/Sud-Est brésilien, cycle **120-150 jours**, culture historique centenaire à **Turuçu, RS** (« Capital Nacional da Pimenta Vermelha ») ; sensible à l'**anthracnose**, principale cause de perte de production constatée sur le terrain. Sources : [Embrapa boletim 19, Turuçu-RS](https://www.infoteca.cnptia.embrapa.br/bitstream/doc/744954/1/boletim19.pdf) (inspiration seule, © Embrapa), [Ceagesp — pimenta vermelha](https://ceagesp.gov.br/guia-ceagesp/pimenta-vermelha/) (inspiration seule).
+- **Pimenta de cheiro** (*C. chinense*) — la plus « brésilienne » des pimentas, culture et consommation dominantes en région Nord (Amazonie) ; à Belém, PA, port compact (1,40 m × 1,65 m), fruit rond jaune intense, arôme fort ; nécessite taille + fumure organique + irrigation combinées (PAI) pour maintenir la production après le premier cycle de récolte (sinon chute de 2 333 g à 621 g/plante en moyenne sur trois cycles). Neuf accessions de germoplasme IAC (Campinas, SP) montrent une **forte variabilité de piquant (18,8-71,5 mg/g de capsaïcine)**, l'accession IAC 1552 « Murupi » culminant devant des types Scotch Bonnet et Fidalga (habanero). Sources : [Embrapa ComTec 167](https://www.infoteca.cnptia.embrapa.br/bitstream/doc/388759/1/ComTec167.pdf) (inspiration seule), [IAC — Domenico 2011](https://www.iac.sp.gov.br/areadoinstituto/posgraduacao/repositorio/storage/teses_dissertacoes/pb1215009.pdf) (inspiration seule), [IRRIGA/UNESP 2024](https://revistas.fca.unesp.br/index.php/irriga/article/view/4769) (CC BY-NC-ND 4.0).
+- **Murupi** (*C. chinense*) — jaune, arôme proche des pimentas de cheiro et de bode, cultivée en Amazonas et Pará ; l'accession IAC 1552 « Murupi » cultivée hors de son aire amazonienne (Campinas, SP) montre le **plus fort taux de capsaïcine** parmi neuf accessions testées, devant des types habanero. Sources : [Embrapa — Pimenta-murupi](https://www.embrapa.br/en/busca-de-publicacoes/-/publicacao/1014760/pimenta-murupi-capsicum-spp) (inspiration seule), IAC — Domenico 2011 (ci-dessus).
+- **Cumari / Cumari-do-Pará / Cumariguaçu** (*C. baccatum* var. *baccatum* ou *praetermissum* pour la cumari « vraie », *C. chinense* pour la cumari-do-Pará) — petits fruits ronds/ovales, très piquants, cumari-do-Pará jaune à maturité ; distincte de la « cumari verdadeira » du Sud-Est. Source : [Ceagesp — planche des 22 variétés](https://ceagesp.gov.br/wp-content/uploads/2021/02/Variedades-Pimenta.pdf) (inspiration seule, © Ceagesp).
+- **Malagueta** (*C. frutescens*) — l'une des plus consommées et cultivées du Brésil, surtout Minas Gerais, Goiás et Sergipe ; 50 000-100 000 SHU. Sources : [Wikipédia PT — Pimenta](https://pt.wikipedia.org/wiki/Pimenta) (CC BY-SA 4.0), [Malagueta pepper — Wikipedia EN](https://en.wikipedia.org/wiki/Malagueta_pepper) (CC BY-SA 4.0).
+- **Pimenta bode** (*C. chinense*) — Goiás et Nordeste (Bahia), tolère la sécheresse du sertão avec irrigation d'appoint (culture toute l'année possible dans le Centre-Ouest hors contrainte thermique) ; en pot/plate-bande, veut chaleur, forte lumière et sol drainant ; production 90-120 j après germination. Sources : [Aprenda a cultivar pimenta bode em vaso ou canteiro, *Estado de Minas*](https://www.em.com.br/emfoco/2025/12/31/gosta-de-pimenta-aprenda-a-cultivar-pimenta-bode-em-vaso-ou-canteiro/) (inspiration seule, © Diários Associados, 31 déc. 2025), [Embrapa — Clima](https://www.agencia.cnptia.embrapa.br/gestor/pimenta/arvore/CONT000gn08zc7m02wx5ok0liq1mqdaw0w4t.html) (inspiration seule).
+- **Biquinho** (*C. chinense*) — 0-1 000 SHU, arôme floral, exige une chaleur constante (le froid stagne la croissance et réduit le croquant du fruit) ; récolte 3-4 mois après plantation. Sources : [Wikipédia PT — Pimenta](https://pt.wikipedia.org/wiki/Pimenta) (CC BY-SA 4.0), Ceagesp — planche des 22 variétés (ci-dessus).
+- **Cultivars IAC historiques** (poivron/pimentão, *C. annuum*) — Agronômico 4 (1968), Agronômico 11 (1972), IAC Ubatuba (1987, résistant aux acariens et au virus Y) : programme de sélection brésilien ancien, distinct des cultivars BRS d'Embrapa. Source : [IAC — Cultivares](https://www.iac.sp.gov.br/cultivares/inicio/resultados_quantitativos_view.php?pesquisa=Pimenta) (inspiration seule).
+
+### Argentine, Paraguay, Uruguay — variétés et types sauvages
+
+- **Ají del monte / ají putaparió / ke-huí / ají cumbarí** (*Capsicum chacoense* Hunz.) — piment sauvage annuel à pérenne du Chaco aride argentin (Jujuy, Salta, Santiago del Estero, Tucumán, Catamarca, La Rioja, Chaco, Formosa, Corrientes, Santa Fe, Córdoba, San Luis), aussi présent en Bolivie et au Paraguay ; port compact 30-60 cm, fruit rond/triangulaire ≈ 2,5 cm, vert puis rouge/jaune ; nom vernaculaire (« puta parió ») évoquant le piquant. Caractérisation écologique 2025 (Catamarca, vallée centrale) : climat aride 19,8 °C/400 mm de pluie annuelle, altitude de collecte **492-805 m**, densité **17,2 plants/ha**, associé à l'algarrobo/mistol à 83 %. Sources : [Horticultura Argentina 44(114), 2025](https://www.horticulturaar.com.ar/es/articulos/colecta-de-germoplasma-y-caracterizacion-ecologica-de-aji-del-monte-capsicum-chacoense-hunz-en-el-valle-central-de-catamarca-argentina.html) (CC BY-NC 2.5 Argentina, niveau A), [EcoRegistros](https://www.ecoregistros.org/sheet/Capsicum-chacoense) (inspiration seule).
+- **Pimiento para pimentón « Encalilla Alargado »** (*C. annuum*) — INTA, vallée Calchaquí (Tucumán), 8 ans de sélection : rendement traditionnel 2 000-2 500 kg matière sèche/ha, jusqu'à **6 000 kg/ha** sous goutte-à-goutte/fertirrigation, conçue pour faciliter la récolte mécanisée ; profite à ≈ 1 200 petits producteurs de Salta/Catamarca/Tucumán. Source : [TodoAgro, 2013](https://www.todoagro.com.ar/el-inta-logro-un-nuevo-pimiento-muy-rendidor/) (inspiration seule).
+- **Ají picante de Salta** (*C. annuum*, à moudre/pimentón) — Valles Templados de Salta (vallée de Sianca), ≈ 600 ha, culture complémentaire du tabac ; jardin d'introduction variétale INTA Cerrillos (100 matériels conservés depuis 2014) en partenariat avec l'UNSa, absence à ce jour de semences enregistrées stables en Argentine. Source : [INTA Informa, 2018](https://intainforma.inta.gob.ar/en-salta-el-aji-picante-atrae-a-cientificos-y-productores/) (inspiration seule).
+- **Locote** (pimentão/*C. annuum*, Paraguay) — climat chaud-humide 20-30 °C, densité jusqu'à 1 × 1 m, récolte novembre-avril. Source : [Tecseed — Locote](https://tecseed.com.br/es/culturas/pimentao) (inspiration seule).
+- **Ají criollo/malagueta paraguayen** — variétés traditionnelles conservées par les producteurs (San Pedro, General Aquino, Guajayvi, Caacupé, San Juan Bautista Misiones), introduction récente de jalapeño et habanero, essai IPTA de 4 variétés chinoises en cours. Source : [ABC Rural, 2025](https://www.abc.com.py/negocios/abc-campo/2025/07/12/aji-picante-en-el-paladar-y-dificil-en-el-campo/) (inspiration seule).
+- **Morrón** (poivron, *C. annuum*, Uruguay) — rendement commercial sous serre de l'ordre de 94 t/ha d'après une recherche indexée (source primaire INIA non ouverte avec succès, **à revérifier**). Source : [INIA Informa n° 3, 2019](https://www.inia.uy/sites/default/files/publications/2024-10/INIA-Informa-n3-junio-julio-2019-En-Uruguay-es-posible-producir-morrones-en-invernaculo.pdf) (inspiration seule, non lu en intégralité).
+
+### Images Wikimedia Commons (licence lue par fichier)
+
+- [File:Pimenta de cheiro.JPG](https://commons.wikimedia.org/wiki/File:Pimenta_de_cheiro.JPG) — Onjacktallcuca · **Licence : domaine public** · Usage : illustrer la pimenta de cheiro (*C. chinense*) amazonienne.
+- [File:Capsicum chinese Biquinho-Amarelo Košice-BotGar 20210904.jpg](https://commons.wikimedia.org/wiki/File:Capsicum_chinese_Biquinho-Amarelo_Ko%C5%A1ice-BotGar_20210904.jpg) — Zenwort · **Licence : CC BY-SA 4.0** (réutilisable avec attribution) · Usage : illustrer le biquinho jaune.
+- [File:Sayaca Tanager feeding on malagueta peppers.jpg](https://commons.wikimedia.org/wiki/File:Sayaca_Tanager_feeding_on_malagueta_peppers.jpg) — Alex Popovkin, Bahia, Brazil · **Licence : CC BY 2.0** (réutilisable avec attribution) · Usage : illustrer la malagueta (*C. frutescens*) en situation réelle à Bahia, avec un oiseau se nourrissant des fruits — bon visuel pour la page Nordeste/Bahia.
+
+### Ce qui manque ou contredit nos pages — 8 points
+
+1. **La pimenta de cheiro amazonienne ne « tient » pas sans intervention active** : sans taille, fumure et irrigation combinées, la production s'effondre après le premier cycle de récolte (2 333 → 621 g/plante en moyenne sur trois cycles, Embrapa Amazônia Oriental 2006) — un régime d'entretien plus exigeant que ce que suggère l'image d'une pérenne amazonienne « increvable ».
+2. **Le murupi peut être plus piquant que des habanero de référence** : l'accession IAC 1552 « Murupi » dépasse en capsaïcine (jusqu'à 71,5 mg/g) des accessions « Scotch Bonnet » et « Fidalga » (type habanero) dans le même essai (IAC, Campinas, 2011) — à corriger si une fiche présente le murupi comme modérément piquant par défaut.
+3. **BRS Mari est officiellement chiffrée à 90 000 SHU**, un niveau de piquant du dedo-de-moça nettement supérieur aux dedo-de-moça « génériques » (souvent classés doux à moyens dans les fiches grand public) — à distinguer clairement des dedo-de-moça traditionnels non améliorés.
+4. **Turuçu, capitale nationale brésilienne de la pimenta, est en déclin mesuré** : 150 familles productrices en 1998 contre seulement 50 en 2004-2005, l'anthracnose étant explicitement citée comme cause de pertes de production — un fait économique et phytosanitaire absent d'une présentation purement folklorique de cette ville.
+5. **Le rocoto/locoto n'est pas le piment andin ou sud-américain le plus fort** (déjà noté dans la campagne tropicale d'altitude) : PROINPA Bolivie documente 220 000 SHU maximum pour le locoto contre 1 050 000 SHU-équivalent pour une accession de *C. chinense* de la même collection — l'ají del monte (*C. chacoense*) et les types chinense amazoniens/brésiliens dépassent largement le rocoto en piquant.
+6. **L'ají del monte argentin (*C. chacoense*) est un piment sauvage documenté scientifiquement (2025, CC BY-NC), pas une simple curiosité de bord de route** : germoplasme collecté sur 20 populations et cinq départements de Catamarca, avec des données écologiques précises (altitude, densité, espèces associées) — matériau exploitable pour une fiche variété rigoureuse plutôt qu'une simple mention anecdotique du nom « puta parió ».
+7. **Aucune variété paraguayenne ou uruguayenne n'a de fiche technique institutionnelle ouverte et chiffrée** dans le budget de cette recherche (IPTA et INIA Uruguay tous deux inaccessibles en accès direct pour leurs publications sur l'ají/morrón) — à traiter avec prudence, ces deux pays restant les moins bien documentés du cône Sud pour l'instant.
+8. **Le jardinage amateur du piment en pot au Brésil et en Argentine converge sur les mêmes repères malgré des climats différents** : semis en fin d'hiver/entrée du printemps, seuil de 18 °C avant sortie, pot ≥ 20-30 cm de profondeur, récolte fréquente pour prolonger la production — mais seul le Brésil documente une culture en pot **toute l'année** (Rio, climat tropical de plaine E0) alors que l'Argentine (Buenos Aires, zone méditerranéenne littorale H0 mais avec un hiver frais net) traite le piment comme une culture de printemps-été qu'on peut simplement protéger, pas faire fructifier en hiver.

@@ -147,3 +147,57 @@ Aloni 2001, Rylski & Spigelman 1986, Nguyen & Lantzke 2022 — non recitées ici
 - **Sicile (peperoncino de plein champ) et Calabre** : aucune source institutionnelle ou universitaire ouverte avec des chiffres précis de culture ; seules des pages grand public italiennes généralistes sur les variétés traditionnelles (diavolicchio, sigaretta, naso di cane) ont été trouvées, sans détail agronomique. Gap confirmé.
 - **Université de Naples, Sicile (Palerme mis à part), IVIA (pages officielles)** : plusieurs URL institutionnelles espagnoles/italiennes retournent des erreurs (page supprimée, 403) — seules les reprises secondaires (A en Verde) ou les fiches encyclopédiques ont pu être vérifiées.
 - **Andalousie** : le protocole officiel de la Junta de Andalucía (`ProtocolosCampos_Pimiento.pdf`, 92 pages) a été ouvert et lu par extraction de texte, mais porte presque exclusivement sur les seuils de développement des ravageurs et maladies (ex. *Frankliniella*, *Phytophthora* : plage 15-26 °C) plutôt que sur la conduite climatique de la culture — pas assez ciblé pour être cité en détail ici, non enregistré dans ce dossier (fichier volumineux, contenu hors sujet).
+
+## Recherche ciblée — Buenos Aires (Argentine) et Montevideo (Uruguay) (2026-09-19)
+
+Volet Brésil et cône Sud de la campagne Amérique latine, en espagnol : cette page couvre bien
+Buenos Aires et Montevideo (zone 1 « méditerranéen littoral », voir la table des 14 zones de
+`docs/content/climate-zones.md`) malgré son titre historique « méditerranéen nord ». Recherche sur
+INIA Uruguay (morrón sous serre), ProHuerta/INTA (huerta agroécologique urbaine), et le jardinage
+amateur en pot à Buenos Aires. Chaque URL a été ouverte avant citation.
+
+### Uruguay — Montevideo (INIA, morrón)
+
+- [En Uruguay es posible producir morrones en invernáculo](https://www.inia.uy/sites/default/files/publications/2024-10/INIA-Informa-n3-junio-julio-2019-En-Uruguay-es-posible-producir-morrones-en-invernaculo.pdf) — *INIA Informa* n° 3, INIA Uruguay, espagnol, bulletin institutionnel, juin-juillet 2019
+  · Droits : © INIA Uruguay — **inspiration seule** (le PDF n'a pas pu être ouvert avec succès dans ce lot — erreur de format au fetch et au téléchargement direct ; titre et sujet confirmés par le moteur de recherche, contenu résumé par recoupement uniquement, **à rouvrir avant toute citation ferme d'un chiffre**)
+  · Ce qu'on y prend (par recoupement, non lu en texte intégral) : la recherche indexée confirme un rendement commercial moyen de l'ordre de **94 t/ha en serre** pour le morrón (pimiento) en Uruguay — chiffre à revérifier directement dans le document avant usage.
+  · Pages : « Cultiver en climat méditerranéen littoral » (Montevideo).
+
+- [Las hortalizas en Uruguay](https://www.infoagro.com/hortalizas/hortalizas_uruguay.htm) — Infoagro, portail hispanophone d'agronomie, espagnol, fiche pays
+  · Droits : © Infoagro — **inspiration seule**
+  · Ce qu'on y prend : la recherche horticole uruguayenne est développée principalement à l'**INIA** et à la Faculté d'agronomie de l'UDELAR ; l'INIA a sa direction nationale au parc technologique du LATU et des stations expérimentales à Canelones, Colonia, Tacuarembó, Treinta y Tres et Salto ; les prix se forment principalement au **Mercado Modelo de Montevideo**, plaque tournante nationale du commerce de légumes.
+  · Pages : « Cultiver en climat méditerranéen littoral » (Montevideo).
+
+### Argentine — Buenos Aires (ProHuerta, huerta urbaine amateur)
+
+- [Manual de la huerta agroecológica](https://repositorio.inta.gob.ar/bitstream/handle/20.500.12123/15106/INTA_ProHuerta_Manual_de_la_huerta_agroecol%C3%B3gica.pdf?sequence=1&isAllowed=y) — Programme ProHuerta (INTA / Ministère du Développement social argentin), Argentine, espagnol, manuel technique institutionnel
+  · Droits : **inspiration seule** (© INTA/ProHuerta ; PDF non ouvert avec succès dans ce lot — erreur de connexion répétée au fetch, titre et existence confirmés par la recherche, **non cité en détail, à rouvrir**)
+  · Ce qu'on y prend (par recoupement) : ProHuerta est un programme public conjoint INTA/Développement social, actif dans tout le pays y compris la région métropolitaine de Buenos Aires, promouvant les huertas familiales, scolaires et communautaires agroécologiques ; les kits de semences distribués comprennent plus de 18 espèces dont le **pimiento** ; assistance technique, éducation alimentaire et environnementale, appui à la commercialisation de proximité.
+  · Pages : « Cultiver en climat méditerranéen littoral » (Buenos Aires).
+
+- [Diez consejos para armar tu huerta urbana en invierno](https://buenosaires.gob.ar/gcaba_historico/noticias/diez-consejos-para-armar-tu-huerta-urbana-en-invierno-que-plantar-y-como-hacerlo) — Gobierno de la Ciudad Autónoma de Buenos Aires (GCBA), Argentine, espagnol, article institutionnel, 23 juin 2022
+  · Droits : **réutilisable** (licence Creative Commons Reconocimiento 2.5 Argentina)
+  · Ce qu'on y prend : conseils d'hiver pour la huerta urbaine porteña — orientation nord-est, minimum 6 h de soleil, pots de 30-40 cm pour les légumes à racine profonde (tomate, chou), drainage au fond, arrosage le matin ; **l'ají/pimiento n'est pas spécifiquement traité comme culture d'hiver** dans ce guide (recommandé plutôt : laitue, blette, scarole, radis, épinard, haricot mange-tout) — confirme en creux que le piment n'est pas une culture d'hiver à Buenos Aires malgré son climat H0 sans gel.
+  · Pages : « Cultiver en climat méditerranéen littoral » (Buenos Aires).
+
+- [¿Cómo cultivar ají picante en casa?](https://infoagro.com.ar/el-cultivo-del-aji-en-casa/) — Infoagro Argentina, espagnol, guide de jardinage amateur
+  · Droits : **inspiration seule** (© Infoagro Argentina)
+  · Ce qu'on y prend : l'ají picante pousse et fructifie sans problème en pleine terre comme en pot à Buenos Aires, plein soleil ou mi-ombre avec de nombreuses heures de lumière, sol fertile bien drainé ; en cas de gelée forte (rare en zone H0 mais possible), protéger au paillis ou rentrer le pot dans un lieu abrité.
+  · Pages : « Cultiver en climat méditerranéen littoral » (Buenos Aires, culture en pot).
+
+- [👉 Cómo cultivar ají en casa | Huerta de primavera-verano](https://altahuerta.com/aji-chile/) — Alta Huerta, Argentine, espagnol, guide de jardinage amateur
+  · Droits : **inspiration seule** (© Alta Huerta)
+  · Ce qu'on y prend : semis conseillé **de la fin de l'hiver au début de l'été**, repiquage quand le plant atteint 10 cm et 4-6 vraies feuilles ; seuil de **18 °C minimum** avant transplantation en extérieur ; « ama el sol y el calor » (aime le soleil et la chaleur), au moins 6 h de lumière directe ; culture en grand pot ou pleine terre, espacement 40-50 cm ; dans les régions froides, démarrage à l'intérieur sous abri avant sortie une fois les températures suffisantes.
+  · Pages : « Cultiver en climat méditerranéen littoral » (Buenos Aires, culture en pot).
+
+- [Como germinar semillas de ají chile picante](https://www.locosxelpicante.com/como-germinar/) — Locos x el Picante, Argentine, espagnol, site marchand spécialisé piment fort avec conseils de culture
+  · Droits : **inspiration seule** (© Locos x el Picante ; site commercial, pas un forum communautaire malgré son nom évocateur)
+  · Ce qu'on y prend : trempage des graines 4 h dans une infusion de camomille à 50/50 avec de l'eau à 40 °C pour lever la dormance ; semis à 5 mm de profondeur, pointe vers le bas ; méthode du « double gobelet » (drainage dans le gobelet intérieur, réserve d'eau dans l'extérieur) ; maintien à **18 °C**, astuce d'hiver argentin : poser les gobelets près d'un routeur/modem pour la chaleur constante ; germination des variétés exotiques **3 à 4 semaines** ; arrosage uniquement au brumisateur fin pour ne pas déplacer les graines.
+  · Pages : « Cultiver en climat méditerranéen littoral » (Buenos Aires, culture amateur, hivernage/semis d'hiver).
+
+### Non retenu / gaps identifiés (volet Buenos Aires/Montevideo)
+
+- **INIA Uruguay** : le bulletin *INIA Informa* n° 3 (2019) sur les morrones sous serre n'a pas pu être ouvert avec succès (erreur de format au téléchargement et au fetch, malgré deux tentatives) — cité en « inspiration seule » sur la seule base du titre et d'un chiffre recoupé par un moteur de recherche (94 t/ha), **à revérifier impérativement avant toute citation ferme dans le contenu final**.
+- **Ají catalán (Uruguay)** : aucune source institutionnelle ou horticole distincte n'a été trouvée pour ce type variétal spécifiquement uruguayen dans le budget alloué — gap confirmé, à rechercher spécifiquement (« ají catalán Uruguay variedad »).
+- **ProHuerta, manuel complet** : le PDF institutionnel (INTA) existe et est cité par de nombreuses sources secondaires mais n'a pas pu être ouvert directement dans ce lot (erreur de connexion répétée) — contenu résumé par recoupement uniquement.
+- **Forum dédié à la huerta de Buenos Aires** : aucun forum actif et distinct d'un site marchand n'a été trouvé (Locos x el Picante est une boutique en ligne avec conseils, pas une communauté) — à rechercher spécifiquement dans une prochaine passe (groupes Facebook « Huerta en Buenos Aires », sous-forums locaux).

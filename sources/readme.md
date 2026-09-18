@@ -18,6 +18,13 @@ final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `d
   sans photo libre : œdème, tiges violettes, chute des fleurs, carence en phosphore, anthracnose ;
   sites toujours inaccessibles aux agents : Haifa, Kew POWO, Pepperlovers, Chilli Seed Bank, MIGRO,
   Bugwood (NC), forums thehotpepper.
+  Campagnes ciblées du 2026-09-18 au 2026-09-19 (sol vivant, coco, mèches, pleine terre, zones
+  climatiques, tropical d'altitude, Amérique centrale et du Sud) : au 2026-09-19, **608 fichiers,
+  ≈ 1 560 URL distinctes, 85 PDF** hors git. L'étude latino-américaine (≈ 110 sources, 14 PDF,
+  8 photos Commons) est synthétisée dans
+  [docs/content/latin-america-notes.md](../docs/content/latin-america-notes.md) ; ses trous :
+  Équateur (INIAP), Salvador, Honduras, Haïti, Panama, Cuba, République dominicaine, Paraguay,
+  Uruguay, Misiones, Patagonie ; PDF INIFAP et FIA illisibles ; SciELO Colombie refusé.
 
 Voir aussi `ideas/` (boîte d'entrée du propriétaire) et
 [docs/content/sources-catalogue.md](../docs/content/sources-catalogue.md) (catalogue des sites de référence).

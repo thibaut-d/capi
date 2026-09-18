@@ -17,6 +17,23 @@
   · Pages : « Espèces sauvages de Capsicum »
   · Ce qu'on y prend : les espèces sauvages sont peu représentées dans les banques de gènes européennes malgré leur intérêt.
 
+## Recherche ciblée — Andes et Pacifique, *Capsicum chacoense* (2026-09-19)
+
+Volet 2 de la campagne Amérique latine (Colombie, Venezuela, Équateur, Pérou, Bolivie, Chili) :
+*C. chacoense* est l'espèce sauvage progénitrice putative du complexe Annuum, distribuée de la
+Bolivie au Paraguay et au nord de l'Argentine (région du Chaco). Chaque URL a été ouverte avant
+citation.
+
+- [Coronel, Mereles, Caballero & Alvarenga 2022 — Crushed *Capsicum chacoense* Hunz Fruits: A Food Native Resource of Paraguay with Antioxidant and Anthelmintic Activity](https://pmc.ncbi.nlm.nih.gov/articles/PMC8993580/) — *International Journal of Food Science*, Paraguay, anglais, étude ★★★ · Niveau A (preuve primaire)
+  · Droits : **réutilisable** (CC BY)
+  · Ce qu'on y prend : fruits récoltés à l'état sauvage dans le département d'Alto Paraguay (Chaco central, climat aride, sol salin) ; **pungence 24 372-31 890 SHU** (capsaïcine 98,80-131,85 mg/100 g, dihydrocapsaïcine 63,68-80,75 mg/100 g) — un des rares chiffres SHU mesurés en laboratoire pour cette espèce plutôt qu'estimés ; composés phénoliques totaux 517-543 mg EAG/100 g, activité antioxydante notable, activité anthelminthique confirmée sur *Eisenia foetida* ; potassium exceptionnellement élevé (1 708-1 733 mg/100 g, ratio K/Na 25:1).
+  · Pages : « Espèces sauvages de Capsicum », *C. chacoense*.
+
+- [Murúa, Peralta, Vignale, Rotzen & Sosa 2025 — Colecta de germoplasma y caracterización ecológica de Ají del Monte (*Capsicum chacoense* Hunz.) en el Valle Central de Catamarca, Argentina](https://www.horticulturaar.com.ar/es/articulos/colecta-de-germoplasma-y-caracterizacion-ecologica-de-aji-del-monte-capsicum-chacoense-hunz-en-el-valle-central-de-catamarca-argentina.html) — *Horticultura Argentina* 44(114):56-70, Argentine, espagnol, étude ★★★ · Niveau A (preuve primaire)
+  · Droits : **réutilisable** (CC BY-NC 2.5 Argentine)
+  · Ce qu'on y prend : prospection de cinq départements de la vallée centrale de Catamarca (zone aride, ~400 mm/an, température moyenne 19,8 °C), altitude des sites de collecte **492-805 m** ; l'espèce pousse en sous-bois associée à l'algarrobo (*Neltuma* spp.) et au mistol (*Sarcomphalus mistol*) dans 83 % des cas, orientation préférentielle sud-est/sud-ouest (lumière du matin, évitement du soleil de midi) ; densité de population mesurée **17,2 plantes/ha** (jugée moyenne-basse), 12 graines/fruit en moyenne, poids de mille graines 4,47 g ; les auteurs alertent sur un **risque d'érosion génétique** lié à la cueillette sauvage et recommandent un programme de domestication et de conservation — première mesure de densité de population publiée pour cette espèce.
+  · Pages : « Espèces sauvages de Capsicum », *C. chacoense*.
+
 ## Apports de la bibliothèque ChatGPT (2026-09-18)
 
 Sources remontées par le propriétaire depuis ses recherches ChatGPT ; chaque URL a été rouverte ici avant citation (paramètre `utm_source=chatgpt.com` retiré).

@@ -735,3 +735,227 @@ physiologie du piment. Le PDF KALRO Kenya reste introuvable en accès direct (tr
 infructueuse de cette campagne). Le PDF ICTA Guatemala et le PDF de l'étude Fert Madagascar ne
 contenaient qu'une fraction de texte extractible (le reste étant des images scannées) : seule la
 partie lisible a été citée.
+
+## Étude Amérique latine — Andes et Pacifique (2026-09-19)
+
+Volet 2 de la campagne Amérique latine (le volet 1, Mexique/Amérique centrale/Cône Sud, est cité
+plus haut dans ce fichier et dans les pages de zone concernées). Ce volet couvre la Colombie, le
+Venezuela, l'Équateur, le Pérou, la Bolivie et le Chili — la totalité de la façade andine et
+pacifique du sous-continent. ~38 sources nouvelles ouvertes et lues avant citation (WebFetch),
+réparties dans cinq `sources.md` de zone (aride et désertique/Lima, tropical de plaine, subtropical
+chaud, tropical d'altitude, tempéré de plaine/Chili central), les deux `sources.md` d'espèces
+sauvages de botanique (*C. chacoense*, ulupica/*C. cardenasii*/*C. eximium*) et la section
+« Variétés des Andes et du Pacifique » de `../varietes/sources.md`. Budget : 34 WebSearch (léger
+dépassement du plafond de 35 non atteint en réalité, mais proche), ~40 WebFetch directs plus 7 PDF
+récupérés au `curl`/`pdftotext` faute d'extraction WebFetch fiable (INIA Chili, RIVAR, Agrosavia
+ají dulce, Universidad de Cuenca, origin-GI Ají Chuquisaqueño ; deux autres PDF téléchargés —
+FIA merkén, Wild Capsicum Amboró — se sont révélés illisibles même après extraction, non cités en
+détail). Deux images Wikimedia Commons avec licence lue par fichier (ají amarillo péruvien CC
+BY-SA 4.0, rocoto relleno arequipeño CC BY 2.0).
+
+**Sources par pays et niveau** (A = preuve primaire/SciELO/CrossRef, B = institution, C =
+documentation spécialisée, E = amateur/praticien) :
+
+- **Pérou** : le mieux documenté du volet — 4 niveau A (Frontiers 2025 rocoto Arequipa CC BY,
+  Ciencia Amazónica charapita CC BY-NC, PMC Nepal/PNAS déjà cités en volet 1), niveau B dense
+  (INIA, SENASA, Andina, Agraria.pe), 3 amateurs Lima (Ecosiembra ×2, Jardines y huertos).
+- **Bolivie** : 1 niveau A (SciELO Bolivie, Villa Carmen/Yotala, CC BY 4.0), niveau B riche
+  (Fundación Valles, Correo del Sur, origin-GI/Fundación Valles, Publiagro ulupica), aucun niveau E
+  trouvé.
+- **Colombie** : 1 niveau A non lu en intégral (SciELO Colombie inaccessible, connexion refusée à
+  répétition — gap technique, pas un blocage anti-robot confirmé), niveau B fort (AGROSAVIA ×3,
+  Hugo Restrepo y Cía, URT gouvernemental), 1 média spécialisé (TVAgro/YouTube).
+- **Équateur** : le plus faible du volet — 1 seule source exploitable au-delà de Wikipédia/presse
+  culturelle (mémoire universitaire Universidad de Cuenca, niveau B), **aucune fiche technique
+  INIAP dédiée au piment trouvée** malgré une institution explicitement visée.
+- **Venezuela** : 1 niveau A (Redalyc, CC BY-NC-ND 4.0, État de Lara), le reste en recoupement
+  encyclopédique (Wikipédia) ; aucune source pour Maracaibo ni Mérida spécifiquement.
+- **Chili** : le plus riche en niveau A du volet — RIVAR (Universidad de Santiago, patrimoine
+  paysan), PMC *Foods* 2022 (aflatoxines merkén, CC BY 4.0) — plus niveau B dense (INIA Boletín
+  411, ODEPA, Redagrícola/INIA La Platina, Slow Food, Cacho Cabra Chile).
+
+**Verdict de documentation par pays** : Pérou et Chili sont **bien documentés** (littérature
+académique + institutions actives + amateurs identifiables) ; Bolivie et Colombie sont
+**correctement documentées côté institutionnel** mais sans aucun retour de jardinage amateur
+trouvé ; le Venezuela est **documenté par un seul point d'étude** (Lara, pas les régions demandées
+par la mission) ; l'Équateur est **le point faible du volet**, avec l'institution nationale
+(INIAP) explicitement muette sur le piment dans les pages ouvertes.
+
+**Huit faits qui manquent ou contredisent nos pages actuelles** :
+
+1. Le rocoto n'est pas qu'une espèce de fraîcheur d'altitude : un essai 2025 (CC BY) le cultive
+   avec succès à **1 274 m dans le désert côtier péruvien** (0,11 mm de pluie/an, irrigation
+   stricte), avec un paillage plastique qui réduit l'irrigation de moitié — à ajouter à la page
+   aride et désertique, pas seulement à la page tropicale d'altitude.
+2. L'optimum altitudinal du rocoto **n'est pas un chiffre unique** : 2 400 m (manuel national INIA),
+   2 500-3 500 m à Cusco (presse spécialisée), 1 296 m dans l'essai scientifique le plus récent —
+   nos pages devraient présenter une fourchette selon le terroir, pas un optimum unique.
+3. **Le rocoto n'est pas le piment andin le plus fort** : 220 000 SHU maximum documenté contre
+   1 050 000 SHU-équivalent pour une accession bolivienne de *C. chinense* dans la même collection
+   PROINPA — à corriger si une fiche affirme le contraire.
+4. **L'ulupica (*C. cardenasii*) est cultivable**, pas seulement cueillie à l'état sauvage : gestion
+   agronomique documentée (Bolivie, 2 000-2 500 m, ~30 000 SHU, auto-incompatible, germination 3-4
+   semaines à 20 °C) — nuance à ajouter à la fiche espèce sauvage, qui la présente actuellement
+   comme purement sauvage.
+5. **Le fumage en « zarandas »** (claies de coligue sur foyer d'adobe, Palmilla, Chili, née dans les
+   années 1950 pour éviter la pourriture par la pluie) est une technique patrimoniale non
+   documentée jusqu'ici dans nos pages chiliennes, à distinguer du séchage en « canchas » (aires
+   plates, préhispanique, Villa Prat).
+6. **La commercialisation, pas la culture, est le point critique de contamination du merkén** :
+   aucune toxine sur les gousses fraîches, mais aflatoxine B1 dans 75 % des merkén de producteurs
+   et ochratoxine A dans 100 % des échantillons de marché (PMC 2022, CC BY 4.0) — à ajouter comme
+   nuance de sécurité alimentaire si une fiche merkén/cacho de cabra est créée.
+7. **Le Valle del Cauca colombien atteint des rendements exceptionnels et rarement cités
+   ailleurs** : jusqu'à 40 t/ha pour l'ají tabasco et 80 t/ha pour le cayena, en culture continue
+   toute l'année (climat E0) — chiffres à comparer aux rendements sous serre déjà cités pour
+   d'autres régions du guide.
+8. **L'Équateur est un angle mort institutionnel confirmé** : sept stations expérimentales INIAP
+   couvrant tout le pays, mais aucune fiche technique piment/ají trouvée en accès direct — à ne pas
+   présumer une documentation équatorienne équivalente à celle du Pérou ou du Chili dans une future
+   rédaction de contenu.
+
+## Étude Amérique latine — Mexique, Amérique centrale, Caraïbes (2026-09-19)
+
+Volet 1 de la campagne Amérique latine : le cœur de la culture mondiale du piment — Mexique
+(basses terres du Yucatán/Tabasco, altiplano de Puebla/Chapingo, Nord aride de Chihuahua/Sonora),
+Chiapas et hautes terres du Guatemala, Salvador, Honduras, Nicaragua, Costa Rica, et les Caraïbes
+(Cuba, République dominicaine, Porto Rico, Jamaïque, Haïti, Panama). ~40 sources ouvertes et lues
+avant citation (WebSearch/WebFetch), 6 PDF lus via `pdftotext` après `curl` quand WebFetch ne
+décodait pas le flux compressé, réparties dans les quatre `sources.md` de zone concernées
+(tropical de plaine, subtropical chaud à hiver doux, aride et désertique, tropical d'altitude —
+qui portait déjà 55 sources d'une campagne précédente sur ce volet, complétée ici) et
+`../varietes/sources.md`. Budget : ~30 WebSearch, ~50 WebFetch/curl sur ce volet.
+
+**Sources par pays et niveau** (A = preuve primaire/SciELO/thèse, B = institution, C = documentation
+spécialisée, E = amateur) :
+
+- **Mexique** : le mieux documenté — niveau A dense (*Revista Fitotecnia Mexicana* ×2 résistance
+  Phytophthora chile huacle/Puebla, *Revista Mexicana de Fitopatología* CC BY-NC Jalisco/Michoacán,
+  *Polibotánica* CC BY-NC Tabasco, *Terra Latinoamericana* fertirriego jalapeño, SciELO Chili
+  chiltepín), niveau B institutionnel (INIFAP, SIAP/SADER, CONABIO, DOF, Intagri), encyclopédique
+  (Wikipédia ES/EN pour poblano, serrano, chile de árbol, guajillo, piquín, habanero), aucun niveau E
+  mexicain trouvé cette fois (le volet précédent en avait déjà documenté).
+- **Guatemala** : 1 niveau A/B (mémoire CUNORI/USAC, Camotán-Chiquimula), niveau B (MAGA ×2),
+  encyclopédique/culturel (Spanish Academy Antigüeña, Guatemala.com) pour les hautes terres —
+  aucune source sur le chile guaque/chile huerta au-delà du niveau culturel.
+- **Nicaragua** : 1 manuel technique universitaire complet (UNA/CENIDA, calendrier pluvial détaillé)
+  — le meilleur calendrier de semis par saison des pluies trouvé sur tout le volet.
+  Costa Rica : 2 mémoires CATIE (niveau A/B, Turrialba). El Salvador et Honduras : **lacunes
+  documentaires confirmées**, seuls des articles de presse institutionnelle ouverts.
+- **Caraïbes** : Jamaïque bien documentée (manuel MOA/FAO complet, niveau B/institutionnel) ; Porto
+  Rico bien documenté (UPRM, niveau A/B, fiche + thèse) ; Cuba et République dominicaine documentées
+  seulement par recoupement encyclopédique (Wikipédia) et une page IDIAF sans détail (le PDF CEDAF
+  trouvé est un scan sans couche de texte, illisible) ; **Haïti : aucune source agronomique trouvée**,
+  seulement des pages culinaires.
+- **Panama** : aucune source institutionnelle trouvée, seulement deux blogs amateurs/culinaires
+  (niveau E) confirmant le nom local (chile panameño/ají chombo).
+
+**Verdict de documentation par pays** : **Mexique bien documenté** (académique + institutionnel,
+lacune uniquement sur les guides INIFAP habanero complets) ; **Nicaragua et Jamaïque bien
+documentés côté institutionnel** malgré des recherches courtes ; **Porto Rico bien documenté**
+(programme variétal universitaire actif et publié) ; **Guatemala partiellement documenté** (bases
+et culture oui, agronomie chiffrée des hautes terres non) ; **Costa Rica documenté par des mémoires
+anciens** (CATIE, 1989-1990) plutôt que par une littérature récente ; **El Salvador, Honduras et
+Haïti sont les angles morts confirmés** de ce volet ; **Panama et Cuba/RD documentés seulement par
+recoupement**, sans source agronomique primaire propre.
+
+**Sept faits qui manquent ou contredisent nos pages de zone actuelles** :
+
+1. **Le picudo del chile (*Anthonomus eugenii*) est un ravageur transversal à tout le Mexique et
+   aux Caraïbes**, pas propre à une seule zone climatique — seuil d'action 5 % d'infestation ou
+   1 adulte/200 plantes, 5-8 générations/an, jusqu'à 100 % de pertes en fructification, et jusqu'à
+   50 % de pertes documentées sur l'ají dulce portoricain — à documenter une fois au niveau
+   transversal plutôt que de le refaire zone par zone.
+2. **La dénomination d'origine du chile habanero de Yucatán a un seuil chimique officiel précis** —
+   plus de 12,5 mg de capsaïcine/g de poids sec à pleine maturité (DOF/NOM-189-SCFI-2017) — plus
+   rigoureux que le simple intervalle SHU (200 000-300 000) actuellement utilisable pour la fiche.
+3. **Le calendrier nicaraguayen de la chiltoma est calé sur trois régimes pluviaux nommés** —
+   « primera » (mai-juin), « postrera » (août-septembre), et une culture sous irrigation en saison
+   sèche — un modèle de calendrier tripartite à réutiliser pour toute l'Amérique centrale plutôt
+   qu'un simple « saison des pluies » générique.
+4. **Les cultivars portoricains d'ají dulce sont beaucoup moins piquants que le jalapeño de
+   référence** — 34 à 80 SHU mesurés (Pasión, Bonanza, Amanecer, Carnaval) contre 3 000-10 000 SHU
+   pour le jalapeño — un écart chiffré rarement documenté aussi précisément pour un piment doux
+   caribéen, utile pour toute fiche « piments doux tropicaux ».
+5. **Les maladies virales transmises par pucerons (PVY, TEV), pas la chaleur ni l'humidité, sont
+   désignées comme le facteur le plus limitant pour le Scotch Bonnet jamaïcain** — contrôlées par
+   une culture-barrière de maïs semé dense (15 × 15 cm) autour du champ, technique absente de nos
+   pages actuelles sur les ravageurs/maladies tropicales.
+6. **Le chile de caballo guatémaltèque et le chile manzano mexicain sont la même espèce**
+   (*Capsicum pubescens*) sous des noms locaux différents (« siete caldos », « porrón ») — à relier
+   explicitement dans le catalogue de variétés plutôt que traiter comme deux entrées indépendantes.
+7. **Le rendement du jalapeño en altitude mexicaine dépend fortement du pilotage de l'irrigation
+   par tension du sol** — 5 289,7 kg/ha à 120 kPa contre un rendement moindre à d'autres tensions
+   testées (Chapingo/Texcoco, 2 250 m) — un exemple chiffré de fertirrigation pilotée par
+   tensiomètre, technique transférable au Nord aride mexicain et absente de nos pages actuelles.
+
+## Étude Amérique latine — Brésil et cône Sud (2026-09-19)
+
+Troisième volet de la campagne Amérique latine (après tropical d'altitude andin/mexicain et
+Colombie/Venezuela/Pérou) : Brésil (Embrapa Hortaliças, Amazônia Oriental/Ocidental, IAC, ESALQ/USP,
+Ceagesp, UFV), Argentine (INTA Salta/Cerrillos, Horticultura Argentina), Paraguay (ABC Rural, IPTA),
+Uruguay (INIA) et jardinage amateur en portugais/espagnol. Détail complet, chiffres, PDF et images
+dans `cultiver-en-climat-tropical-de-plaine-bangkok-lagos-manaus-la-havane/sources.md` (Manaus/Belém),
+`cultiver-en-climat-subtropical-chaud-a-hiver-doux-canton-hong-kong-delhi-monterrey-houston/sources.md`
+(Asunción), `cultiver-en-climat-subtropical-humide-et-mediterraneen-interieur-…/sources.md`
+(Turuçu/RS, Mendoza/Salta/Catamarca), `cultiver-en-climat-mediterraneen-littoral-nice-palerme-athenes-split/sources.md`
+(Buenos Aires, Montevideo) et `cultiver-en-climat-tropical-d-altitude-mexico-bogota-nairobi-sao-paulo/sources.md`
+(São Paulo, Brasília, Minas Gerais, Cerrado) ; section variétale dans `../varietes/sources.md`
+§ « Variétés du Brésil et du cône Sud ». Budget : ~21 WebSearch, ~35 WebFetch, 3 PDF récupérés au
+curl, 3 images Wikimedia Commons avec licence lue par fichier.
+
+**Verdict de documentation par pays.** **Bien documenté** : le Brésil, grâce à Embrapa (Amazônia
+Oriental et Ocidental, Hortaliças) et à SciELO/*Horticultura Brasileira* (CC BY-NC), complétés par
+l'IAC (mémoire de master en accès libre) et Ceagesp (planches variétales et calendriers de marché) —
+seule la commercialisation régionale du Centre-Ouest (CEASA Goiânia) reste en recoupement indirect,
+faute de page dédiée ouverte. **Moyennement documenté** : l'Argentine, avec INTA Salta/Cerrillos
+(ají picante, pimentón) et une étude niveau A en CC BY-NC sur l'ají del monte sauvage de Catamarca,
+mais aucune institution n'a documenté Misiones (subtropical humide) ni la Patagonie horticole au-delà
+d'une mention générale de serre/tunnel. **Mal documenté** : le Paraguay (aucune fiche IPTA en accès
+direct, seule la presse agricole ABC Rural couvre le sujet) et l'Uruguay (le seul document INIA
+identifié sur les morrones sous serre n'a pas pu être ouvert avec succès malgré deux tentatives — à
+rouvrir avant toute citation ferme d'un chiffre de rendement).
+
+### Ce qui manque ou contredit nos pages — 7 points
+
+1. **Turuçu, la « Capital Nacional da Pimenta Vermelha » brésilienne, n'est pas en Minas Gerais mais
+   dans le Rio Grande do Sul** (climat tempéré, 1 300 mm de pluie annuelle, sol podzolique rouge) —
+   à corriger si un contenu reprend l'association implicite Turuçu/Minas Gerais ; le Minas Gerais a
+   son propre foyer piment (projet UFV de sélection participative, Zona da Mata), distinct.
+2. **La pimenta de cheiro amazonienne (*C. chinense*) exige un entretien actif pour rester
+   productive** : sans taille + fumure organique + irrigation combinées, la production s'effondre
+   après le premier cycle de récolte (2 333 → 621 g/plante en moyenne sur trois cycles mesurés à
+   Belém, PA) — nuance absente d'une image de pérenne amazonienne autosuffisante.
+3. **Le murupi peut dépasser en piquant des types habanero de référence** : une accession IAC
+   (Campinas, SP) atteint 71,5 mg/g de capsaïcine, devançant des accessions « Scotch Bonnet » et
+   « Fidalga » dans le même essai — à ne pas classer le murupi comme modérément piquant par défaut.
+4. **BRS Mari (dedo-de-moça améliorée par Embrapa) atteint ≈ 90 000 SHU**, très au-dessus du
+   dedo-de-moça traditionnel non amélioré généralement présenté comme doux à moyen dans les fiches
+   grand public — distinction variétale à ne pas gommer.
+5. **L'ají del monte argentin (*Capsicum chacoense*, dit aussi ají putaparió) est documenté
+   scientifiquement (Horticultura Argentina 2025, CC BY-NC)**, pas seulement une anecdote de bord de
+   route du Chaco aride : germoplasme collecté sur 20 populations dans cinq départements de
+   Catamarca, avec données écologiques précises (492-805 m, 17,2 plants/ha, association à 83 % avec
+   l'algarrobo/mistol) — matériau exploitable pour une fiche variété rigoureuse.
+6. **L'irrigation localisée multiplie le rendement du pimentón argentin par 2 à 3** : la variété
+   INTA « Encalilla Alargado » passe de 2 000-2 500 kg/ha (méthode traditionnelle) à 6 000 kg/ha
+   sous goutte-à-goutte et fertirrigation, dans les vallées Calchaquíes (Salta/Catamarca/Tucumán) —
+   chiffre concret à opposer à un conseil générique « irriguer davantage ».
+7. **Le jardinage amateur du piment en pot converge sur les mêmes repères au Brésil et en Argentine
+   malgré des climats différents** (semis fin d'hiver/entrée du printemps, seuil 18 °C avant sortie,
+   pot ≥ 20-30 cm, récolte fréquente), mais seul le Brésil (Rio, climat tropical de plaine E0)
+   documente une production **toute l'année** — l'Argentine (Buenos Aires, méditerranéen littoral H0
+   mais hiver frais net) traite le piment comme une culture de printemps-été qu'on protège l'hiver,
+   pas qu'on fait fructifier.
+
+### Ce qui n'a pas pu être vérifié
+
+Le bulletin *INIA Informa* n° 3 (2019, Uruguay) sur les morrones sous serre et le *Manual de la
+huerta agroecológica* de ProHuerta (INTA Argentine) ont tous deux résisté à l'ouverture directe
+(erreurs de format/connexion répétées) — cités en « inspiration seule » sur la seule base du titre
+et d'un recoupement par moteur de recherche, **à rouvrir avant toute citation ferme d'un chiffre**.
+Aucune source institutionnelle ou universitaire n'a été trouvée pour Misiones (Argentine, ají en
+climat subtropical humide sans saison sèche) ni pour la Patagonie horticole (Neuquén/Bariloche) au-delà
+d'une mention générale de serre/tunnel gagnant 4-6 semaines de saison — gap à combler par une
+recherche ciblée ultérieure. Le Jornal do Comércio (Porto Alegre, 2025) sur Turuçu a renvoyé une
+erreur 404 au moment de la vérification — cité uniquement par son titre et sa date indexés.

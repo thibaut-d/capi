@@ -22,6 +22,26 @@
   · Pages : « Autres espèces rustiques : eximium, cardenasii, chacoense »
   · Ce qu'on y prend : C. eximium et C. cardenasii forment un clade proche de pubescens, utilisés comme ressource génétique de rusticité.
 
+## Recherche ciblée — Andes et Pacifique, ulupica bolivienne (2026-09-19)
+
+Volet 2 de la campagne Amérique latine. L'ulupica désigne en Bolivie plusieurs espèces sauvages à
+fleurs violettes proches du rocoto (*C. cardenasii*, *C. eximium*) ; les noms vernaculaires
+varient énormément selon les sources et les régions. Chaque URL a été ouverte avant citation.
+
+- [Ulupica (*Capsicum cardenasii*): manejo agronómico del ancestral ají boliviano](https://publiagro.com.bo/2025/09/ulupica-capsicum-cardenasii-manejo-agronomico-del-ancestral-aji-boliviano/) — Publiagro, Bolivie, espagnol, article agronomique, 3 septembre 2025
+  · Droits : **inspiration seule** (© Publiagro)
+  · Ce qu'on y prend : espèce endémique des zones et vallées interandines de Bolivie (**Aiquile, Comarapa, Villamontes**), altitude moyenne **2 000-2 500 m**, saisons sèches modérées, chaleur douce ; surnommée « mère de tous les ajíes » ; arbuste vivace ligneux ~100 cm de haut, 60 cm de large, petites baies rouges (~1 cm), ~12 fruits/plante, **~30 000 SHU**, auto-incompatible (pollinisation croisée obligatoire) ; germination 3-4 semaines à ~20 °C, sol humifère bien drainé légèrement acide (pH 5,5-5,6) ; usages traditionnels — llajua (sauce), médecine populaire (douleur, inflammation) ; **cultivable** en gestion spécialisée malgré son statut d'espèce sauvage.
+  · Pages : « Autres espèces rustiques : eximium, cardenasii, chacoense », `capsicum-cardenasii` (si fiche dédiée), ulupica.
+
+- [PROINPA — Ají : Descubriendo el potencial de la diversidad genética para la generación de ingresos](https://www.proinpa.org/web/wp-content/uploads/2019/12/ficha-aj%C3%AD.pdf) — Fundación PROINPA, Bolivie, espagnol, fiche institutionnelle (déjà citée dans `07-…/cultiver-en-climat-tropical-d-altitude-…/sources.md`, non reproduite ici)
+  · Ce qu'on y prend (rappel ciblé espèces sauvages) : en Bolivie, quatre espèces cultivées commercialement (locoto, ají dulce, ají picante, ají peruano/páprika) coexistent avec des espèces sauvages spontanées — **ulupicas, arivivi et cumbaro** — dont l'ulupica est explicitement présentée comme l'ancêtre génétique de nombreuses espèces de piment.
+  · Pages : « Autres espèces rustiques », ulupica.
+
+- [SIB (Sistema de Información de Biodiversidad, Administración de Parques Nacionales) — *Capsicum eximium*](https://sib.gob.ar/especies/capsicum-eximium) — Argentine, espagnol, fiche taxonomique institutionnelle
+  · Droits : **inspiration seule** (licence non explicitement affichée ; portail public de l'administration argentine des parcs nationaux)
+  · Ce qu'on y prend : aire de répartition continue **du nord de la Bolivie au nord de l'Argentine** (provinces de Jujuy, Salta, Tucumán) ; noms vernaculaires « ulapuca », « ulupica » également utilisés côté argentin, confirmant le chevauchement de noms avec *C. cardenasii* côté bolivien ; fruits « très piquants », utilisés en assaisonnement ou en marinade.
+  · Pages : « Autres espèces rustiques », *C. eximium*.
+
 ## Apports de la bibliothèque ChatGPT (2026-09-18)
 
 Sources remontées par le propriétaire depuis ses recherches ChatGPT ; chaque URL a été rouverte ici avant citation (paramètre `utm_source=chatgpt.com` retiré).

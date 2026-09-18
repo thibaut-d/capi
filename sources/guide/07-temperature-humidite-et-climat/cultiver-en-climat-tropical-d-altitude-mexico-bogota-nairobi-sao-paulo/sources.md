@@ -351,3 +351,241 @@ www.reddit.com ») — aucune source Reddit citée, conformément à la consigne
 5. **La zone effective de culture du piment en Éthiopie (1 100-1 800 m, jusqu'à 2 000 m maximum, EIAR/MoARD)** est plus basse que l'altitude d'Addis-Abeba (2 350 m) utilisée comme ville de référence « variante fraîche » dans `docs/content/climate-reference-cities.md` — les vraies zones de production éthiopiennes se situent probablement plus près de la variante douce (14-18 °C) que de la variante froide illustrée par la capitale elle-même.
 6. **Le besoin en eau du rocoto est chiffré à 800-1 000 mm/an avec goutte-à-goutte calé sur les stades phénologiques** (INIA Pérou 2023) — un chiffre concret à préférer au conseil générique « irriguer en saison sèche » du brief.
 7. **Le chile cobanero guatémaltèque n'a pas une altitude unique** : 1 200-1 600 m dans les Verapaces contre 1 600-2 200 m dans les hauts plateaux centraux et occidentaux (MAGA/DIGEGR 2023) — et des rendements officiels très modestes (2,4 à 7,7 qq/ha de grain sec selon le département), à ne pas présenter comme un exemple de rendement élevé.
+
+## Recherche ciblée — São Paulo, Brasília, Minas Gerais, Cerrado (2026-09-19)
+
+Volet Brésil de la campagne Amérique latine, en portugais : instituts de recherche de la variante
+« tropical d'altitude » brésilienne (São Paulo ~800 m, Brasília ~1 100 m) — IAC, ESALQ/USP, UFV
+(Minas Gerais), calendrier du Cerrado (saison sèche), commercialisation (Ceagesp). Chaque URL a été
+ouverte (WebFetch ou `pdftotext` après `curl`) avant citation.
+
+### São Paulo — IAC et ESALQ/USP
+
+- [Caracterização agronômica e pungência em pimenta (Capsicum chinense Jacq.)](https://www.iac.sp.gov.br/areadoinstituto/posgraduacao/repositorio/storage/teses_dissertacoes/pb1215009.pdf) — Carolina Iatesta Domenico (orientation Arlete Marchi Tavares de Melo), Instituto Agronômico (IAC), Campinas, SP, portugais, mémoire de master, juin 2011 · Fichier : `iac-domenico-2011-pimenta-de-cheiro-pungencia.pdf` (dans ce dossier, hors git) · Niveau A (preuve primaire institutionnelle)
+  · Droits : **inspiration seule** (dépôt institutionnel IAC, licence non affichée)
+  · Ce qu'on y prend : neuf accessions de *Capsicum chinense* (Banque de germoplasme IAC) évaluées à Campinas, SP (janvier-octobre 2010, altitude ≈ 680 m) : l'accession **IAC 1646 « Scotch Bonnet »** la plus productive (**566,7 g/plante**), plus grande largeur (2,4 cm) et masse fraîche (7,7 g) de fruit ; **IAC 1641** aux fruits les plus longs (7,7 cm) ; **IAC 1643** la plus précoce (anthèse de la première fleur à **75 jours** après semis) ; hauteur de plante **0,59-0,76 m** (port compact) à **0,85-1,13 m** (port dressé) ; teneur en capsaïcine (UPLC) de **18,8 à 71,5 mg/g de fruit frais** sauf deux accessions douces, l'accession **IAC 1552 « Murupi »** culminant devant IAC 1646 « Scotch Bonnet » et IAC 1644 « Fidalga » (type habanero) — preuve chiffrée que le murupi amazonien peut dépasser en piquant des types chinense réputés très forts, cultivé ici hors de son aire d'origine amazonienne, en climat tropical d'altitude pauliste.
+  · Pages : « Cultiver en climat tropical d'altitude » (São Paulo), sources/guide/varietes (murupi, cumari).
+
+- [Efluente tratado de laticínio é eficaz na irrigação de pimenta Maria Bonita](https://jornal.usp.br/podcast/efluente-tratado-de-laticinio-e-eficaz-na-irrigacao-de-pimenta-maria-bonita/) — Juliana de Fátima Vizú (orientation Fabricio Rossi), *Jornal da USP* relayant une thèse ESALQ/USP, Piracicaba, SP, portugais, article institutionnel, 2026
+  · Droits : « A reprodução de materiais e fotografias é livre mediante a citação do Jornal da USP e do autor » — **réutilisable avec attribution**
+  · Ce qu'on y prend : culture protégée (sous serre) de la pimenta 'Maria Bonita' à Piracicaba, en succession d'engrais vert ; l'irrigation à l'effluent traité de laiterie **couvre 100 % du besoin azoté** de la plante et donne une production supérieure (quantité et masse de fruits) à l'irrigation conventionnelle à l'eau ; l'engrais vert réduit l'acidité du sol et augmente la matière organique.
+  · Pages : « Cultiver en climat tropical d'altitude » (São Paulo, ESALQ).
+
+- [IAC — Cultivares (recherche « Pimenta »)](https://www.iac.sp.gov.br/cultivares/inicio/resultados_quantitativos_view.php?pesquisa=Pimenta) — Instituto Agronômico (IAC), Campinas, SP, portugais, base institutionnelle de cultivars homologués
+  · Droits : **inspiration seule** (© IAC/Agência Paulista de Tecnologia dos Agronegócios)
+  · Ce qu'on y prend : trois cultivars historiques de piment/poivron homologués par l'IAC — **Agronômico 4** (1968, gros fruits, saveur agréable), **Agronômico 11** (1972, fruits allongés et doux), **IAC Ubatuba** (1987, résistance aux acariens et au virus de la mosaïque Y) — confirme un programme d'amélioration variétale brésilien ancien et continu, distinct des cultivars BRS d'Embrapa.
+  · Pages : « Cultiver en climat tropical d'altitude » (São Paulo), sources/guide/varietes.
+
+### Brasília, Cerrado — calendrier de saison sèche et cultivars BRS
+
+- [BRS Mari: nova cultivar de pimenta dedo-de-moça para processamento](https://www.scielo.br/j/hb/a/GGmKjPnfFLJ56WZcvRwMyRJ/?lang=pt) — Carvalho, Ribeiro, Henz & Reifschneider, *Horticultura Brasileira* 27(2), Embrapa Hortaliças (Brasília, DF), portugais, étude ★★★, 2009 · Niveau A (preuve primaire, revue scientifique)
+  · Droits : **réutilisable, usage non commercial** (CC BY-NC 4.0, SciELO Brasil)
+  · Ce qu'on y prend : nouvelle cultivar dedo-de-moça (*C. baccatum*) développée à Brasília, DF (≈ 1 100 m) — teneur en capsaïcine ≈ **90 000 SHU** (nettement plus piquante que les cultivars comparables) ; rendement jusqu'à **35 t/ha en six mois** en conditions du Brésil central ; récolte dès **70 jours** après repiquage ; port intermédiaire (≈ 90 cm de haut, 1,25 m de large) ; **hautement résistante** au virus de la mosaïque jaune du piment (PepYMV) et au nématode à galles, **modérément résistante** au mildiou, à la tache bactérienne et à l'anthracnose ; fruit pendant allongé 6,0 × 1,4 cm, vert clair virant au rouge intense.
+  · Pages : « Cultiver en climat tropical d'altitude » (Brasília), sources/guide/varietes.
+
+- [Cultivares e adubação de pimentão no cerrado](https://ciorganicos.com.br/biblioteca/cultivares-e-adubacao-de-pimentao-no-cerrado/) — Centro de Inteligência em Orgânicos, relayant un essai Embrapa Hortaliças, Brasília, DF, portugais, article de synthèse
+  · Droits : **inspiration seule** (© Centro de Inteligência em Orgânicos)
+  · Ce qu'on y prend : essai en agriculture biologique sur la culture du pimentão **en saison sèche/hiver du Cerrado** — l'hybride **Magali-R** ressort comme le plus productif en conditions de plein champ organique à Brasília, confirmant que le Cerrado autorise une culture d'hiver irriguée en dehors de la saison des pluies (contrairement au calendrier pluvial du Nordeste et de l'Amazonie).
+  · Pages : « Cultiver en climat tropical d'altitude » (Brasília, Cerrado, calendrier de saison sèche).
+
+- Résumé de calendrier régional Centre-Ouest (Goiânia, Cerrado), d'après une synthèse Embrapa/CEASA
+  Goiânia consultée par recherche indexée (non ouverte en page unique dédiée, agrégée à partir de
+  plusieurs pages Embrapa Ageitec « clima »/« plantio » déjà citées au niveau du domaine) : les types
+  De Cheiro, Bode Vermelha, Bode Amarela, Cumari do Pará et Malagueta peuvent être cultivés **toute
+  l'année avec irrigation d'appoint en saison sèche** dans le Centre-Ouest ; à Catalão (GO), le
+  jalapeño se sème **février-mars** avec repiquage au champ à partir d'avril ; à la CEASA de Goiânia,
+  la **période de moindre offre et de prix élevés correspond à juillet-août-septembre** (creux de la
+  saison sèche). Niveau de confiance plus faible (synthèse indexée, pas une page unique lue en
+  intégralité) — à confirmer par une lecture directe d'une page CEASA-GO ou Embrapa Cerrados si
+  besoin d'un chiffre ferme.
+  · Pages : « Cultiver en climat tropical d'altitude » (Brasília/Cerrado, calendrier).
+
+### Minas Gerais — UFV, programme participatif
+
+- [UFV lidera projeto de melhoramento genético participativo de pimentas para fortalecer a agricultura sustentável em Minas Gerais](https://panoramamt.com.br/agronegocio/ufv-lidera-projeto-de-melhoramento-genetico-participativo-de-pimentas-para-fortalecer-a-agricultura-sustentavel-em-minas-gerais/) — Panorama MT, relayant un projet de l'Universidade Federal de Viçosa (UFV), Brésil, portugais, article de presse spécialisée
+  · Droits : **inspiration seule** (© Panorama MT)
+  · Ce qu'on y prend : projet 2024 mené par le Pr Agustin Zsögön (UFV), intégré au programme « Participa Minas » (édit 01/2024), pour sélectionner et développer des variétés de piment mieux adaptées aux conditions de culture de la **Zona da Mata** de Minas Gerais (relief vallonné, ≈ 650-750 m, climat tropical d'altitude) ; matériel évalué issu de la banque de germoplasme légumier de l'UFV et d'Embrapa Hortaliças, analyses agronomiques, physiologiques, métaboliques et génétiques pour identifier des caractères d'intérêt pour agriculteurs et marché.
+  · Pages : « Cultiver en climat tropical d'altitude » (Minas Gerais).
+
+### Commercialisation — Ceagesp (São Paulo)
+
+- [Pimenta Vermelha (dedo de moça)](https://ceagesp.gov.br/guia-ceagesp/pimenta-vermelha/) — Ceagesp (Companhia de Entrepostos e Armazéns Gerais de São Paulo), portugais, guide institutionnel de marché
+  · Droits : © Ceagesp — **inspiration seule**
+  · Ce qu'on y prend : origines principales de la pimenta vermelha (dedo-de-moça) commercialisée à São Paulo — **Ribeirão Branco, Ibiúna et São Miguel Arcanjo (SP)** ; plus de 115 grossistes actifs (septembre 2025), volumes de quelques kilos à plus de 300 t/mois ; catégories de marché suivies : Diversas, Vermelha, Cambuci, Verde Americana, Dedo de Moça, Verde, Malagueta/Malaguetão.
+  · Pages : « Cultiver en climat tropical d'altitude » (São Paulo), sources/guide/varietes.
+
+- [Principais variedades de pimenta comercializadas na Ceagesp](https://ceagesp.gov.br/wp-content/uploads/2021/02/Variedades-Pimenta.pdf) — Ceagesp, illustrations Bertoldo Borges Filho, portugais, planche botanique institutionnelle · Fichier : `ceagesp-variedades-pimenta.pdf` (dans ce dossier, hors git)
+  · Droits : © Ceagesp — **inspiration seule**
+  · Ce qu'on y prend : planche comparative de **22 variétés** commercialisées à São Paulo (Americana, Bico, Biquinho, Cambuci, Cheiro Doce, Chilena, Cumari, Cumari do Pará, Cumariguaçu, Dedo de Moça, Esporão, Fidalga, Habanero, Jalapeño, Malagueta, Murupi, Olho de Boi, Olho de Peixe, Pimenta de Bode, Pimenta de Jales, Pimenta verde, Scotch Bonnet), avec pour chacune l'arôme (léger à très fort), la pungence (très basse à très haute), la forme du fruit et de l'apex, et la couleur de peau — table de référence unique pour distinguer visuellement les variétés brésiliennes de marché, utile pour illustrer sources/guide/varietes.
+  · Pages : « Cultiver en climat tropical d'altitude » (São Paulo), sources/guide/varietes.
+
+### Non retenu / gaps identifiés (volet São Paulo/Brasília/Minas Gerais)
+
+- **Pages Embrapa Ageitec « Clima », « Cultivares » et « Plantio »** (agencia-de-informacao-tecnologica/cultivos/pimenta) : plusieurs tentatives de fetch n'ont renvoyé que la structure de navigation du portail (contenu chargé en JavaScript, non capturé par l'outil) — non citées en détail malgré leur pertinence évidente pour les calendriers régionaux ; seules les pages liées trouvées par une autre voie (SciELO, presse, PDF direct) ont pu être exploitées.
+- **CEASA-GO (Goiânia)** : aucune page de calendrier de commercialisation propre à Goiânia n'a été ouverte directement — le repère « juillet-septembre = creux de prix » vient d'une synthèse de recherche indexée, pas d'une page CEASA-GO lue en intégralité ; à confirmer.
+- **UFV (Minas Gerais)** : seul un article de presse relayant le projet a pu être ouvert ; aucune page institutionnelle UFV (viçosa.ufv.br) dédiée n'a été trouvée dans le budget alloué.
+
+## Recherche ciblée — Andes et Pacifique, volet 2 : vallées interandines de Bolivie et d'Équateur, Cusco (2026-09-19)
+
+Deuxième campagne Amérique latine (Colombie, Venezuela, Équateur, Pérou, Bolivie, Chili) : cette
+section complète l'angle 1 ci-dessus (déjà riche pour le Pérou/la Bolivie institutionnels) avec
+les **vallées interandines boliviennes** (Cochabamba, Sucre/Chuquisaca, Tarija, 1 500-3 000 m,
+locoto/ají rojo), la **Sierra équatorienne** (Cuenca) et un complément sur le **rocoto de Cusco**.
+Le Pérou côtier aride (Ica, Trujillo, rocoto d'Arequipa au sens SENASA/INIA) et l'Amazonie
+(charapita, Iquitos) sont traités dans les pages « aride et désertique » et « tropical de plaine »
+respectivement — voir leurs `sources.md`. Chaque URL a été ouverte avant citation.
+
+### Bolivie — vallées de Cochabamba, Sucre, Tarija, Chuquisaca (locoto, ají rojo)
+
+- [Romero 2017 — Manejo técnico de accesiones de ají (*Capsicum* spp) en el Centro de Innovación e Investigación de Villa Carmen Municipio de Yotala](https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2225-87872017000100005) — *Revista Ciencia, Tecnología e Innovación*, Bolivie, espagnol, étude ★★★ · Niveau A (preuve primaire)
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Ce qu'on y prend : essai à **Villa Carmen, municipe de Yotala, département de Chuquisaca, 2 536 m** ; 18 accessions boliviennes d'ají plus 6 variétés mexicaines de chile, toutes *Capsicum spp.* ; techniques de gestion documentées — **taille de régénération à 10 cm** pour prolonger le cycle productif, isolement floral par sachets papier contre le croisement indésiré, irrigation gravitaire au sillon hebdomadaire, buttage, tuteurage, traitements phytosanitaires hebdomadaires ; l'accession la plus performante (A396) a produit **96 rejets et 165 fruits**, beaucoup d'accessions n'ont donné aucun rejet — grande hétérogénéité d'adaptation au sein d'une même collection.
+  · Pages : « Cultiver en climat tropical d'altitude » (Bolivie, vallées interandines), 29-botanique.
+
+- [Chuquisaca aporta con el 81,7% del ají que se produce en el país](https://correodelsur.com/local/20220710/chuquisaca-aporta-con-el-81-7-del-aji-que-se-produce-en-el-pais.html) — Correo del Sur, Bolivie, espagnol, article de presse, 10 juillet 2022
+  · Droits : **inspiration seule** (© Correo del Sur)
+  · Ce qu'on y prend : Chuquisaca produit **81,7 % de l'ají déshydraté bolivien** (2 346 t sur 2 871 t nationales), Tarija loin derrière ; **Padilla** est le grand centre de production (siège de la Fête nationale de l'ají), **Monteagudo** doit accueillir une usine de transformation ; deux variétés citées, **ají rojo** (50 Bs/kg) et **ají amarillo** (55 Bs/kg) ; marchés domestiques Villa Montes (40 %), Sucre (25 %), Potosí, La Paz, Camiri, Santa Cruz ; export historique vers le Canada (jusqu'en 2016), la Chine et la Corée du Sud, aujourd'hui suspendu face à la concurrence péruvienne.
+  · Pages : « Cultiver en climat tropical d'altitude » (Bolivie, Chuquisaca), ají-rojo.
+
+- [AJÍ CHUQUISAQUEÑO](https://www.origin-gi.com/wp-content/uploads/2022/02/1.-aji-chiquisaqueno-2.pdf) — origin-GI.com (base mondiale des indications géographiques), citant la Fundación Valles, Bolivie, espagnol, fiche synthétique · Fichier : `origin-gi-aji-chuquisaqueno.pdf` (dans ce dossier, hors git)
+  · Droits : **inspiration seule** (source secondaire relayant Fundación Valles)
+  · Ce qu'on y prend : la Bolivie est un des berceaux ancestraux de l'ají (genre *Capsicum*, 20 à 30 espèces selon la fiche) ; la plus forte concentration de cultures d'ají (**Capsicum pendulum** = *baccatum*) se trouve à Chuquisaca, siège annuel de la Fiesta del Ají Chuquisaqueño ; offre totale d'ají déshydraté en gousse en Bolivie **4 000 t/an, dont 53 % importées** ; chaîne de valeur chiffrée — 815 000 US$ de valeur totale, répartis entre fournisseurs d'intrants (1,45 %), producteurs (34,70 %), intermédiaires (12,5 %), transformateurs (4,51 %), grossistes (32,84 %) et détaillants (14,00 %).
+  · Pages : « Cultiver en climat tropical d'altitude » (Bolivie, Chuquisaca), ají-rojo.
+
+- [Fundación Valles — Ají](https://fundacionvalles.org/programas-y-proyectos/aji/) — Fundación Valles (ONG bolivienne de développement agricole), espagnol, page institutionnelle
+  · Droits : **inspiration seule** (© Fundación Valles)
+  · Ce qu'on y prend : programme actif depuis 2001 dans **8 municipes** (1 à Cochabamba, 6 à Tarija, 1 à La Paz — hors Chuquisaca malgré sa production dominante) ; quatre axes — amélioration de la semence (collecte de germoplasme, validation de variétés exotiques), efficacité culturale (paquets technologiques participatifs, emballage), ouverture de marchés, gains de productivité (transformation, déshydratation industrielle) ; formation à la lutte contre la maladie de la « chorrera » ; résultats cités : **911 bénéficiaires sur 9 projets, 75 % d'adoption technologique, +82 % de revenu moyen**.
+  · Pages : « Cultiver en climat tropical d'altitude » (Bolivie, Cochabamba/Tarija/La Paz), ravageurs.
+
+- [Nuevos atributos de la diversidad de ají en Bolivia](https://www.proinpa.org/publico/Informe_compendio_2011_2014/nuevos%20atributos%20de%20la%20diversidad%20de%20aji.pdf) — PROINPA (déjà cité en angle 1, non reproduit) ; recoupé ici par [Locoto (rocoto) pepper cultivation in Bolivia — discussion Facebook Pepper Growing](https://www.facebook.com/groups/peppergrowing/posts/858686457993298/), non ouvrable (contenu de groupe privé) — **non cité**, signalé pour transparence.
+  · Ce qu'on y prend (rappel) : les vallées interandines (1 500-3 000 m) centrées sur Cochabamba, Sucre et Tarija sont décrites comme « le cœur agricole de la production alimentaire bolivienne » par plusieurs sources secondaires convergentes (encyclopédiques, non académiques) — recoupement géographique, pas une preuve primaire nouvelle.
+  · Pages : « Cultiver en climat tropical d'altitude » (Bolivie, vallées interandines).
+
+### Équateur — Sierra (Cuenca)
+
+- [Evaluación de la producción del cultivo hidropónico de 3 variedades de pimiento (*Capsicum annuum*), bajo invernadero en la solución nutritiva La Molina](https://rest-dspace.ucuenca.edu.ec/server/api/core/bitstreams/a2efddfb-4b30-4835-9f81-d0b937a2bd1d/content) — thèse d'ingénierie agronomique, Universidad de Cuenca, Équateur, espagnol, 2011-2012 · Fichier : `ucuenca-hidroponia-pimiento-tesis.pdf` (dans ce dossier, hors git) · Niveau B (mémoire universitaire)
+  · Droits : **inspiration seule** (dépôt institutionnel, licence non précisée)
+  · Ce qu'on y prend : essai de 8 mois sous serre à la Faculté des sciences agropécuaires de **Cuenca** (≈ 2 550 m), comparant trois variétés de poivron — **Tropical Irazú, Marconi, Cubanelle** — en hydroponie sur substrat inerte (balle de riz + biochar 1:1), fertirrigation quotidienne, solution nutritive « La Molina » (importée du Pérou). Tropical Irazú se détache nettement : **19 440 kg/ha**, ratio bénéfice/coût 1,30, variété recommandée pour la Sierra équatorienne. Un des rares essais agronomiques chiffrés trouvés pour Cuenca spécifiquement.
+  · Pages : « Cultiver en climat tropical d'altitude » (Équateur, Cuenca).
+
+- [El ají, excluido e infaltable en nuestra mesa](https://www.revistachiu.com/art/el-aji-ecuador) — Revista Chiú, Équateur, espagnol, article culturel/gastronomique
+  · Droits : **inspiration seule** (© Revista Chiú)
+  · Ce qu'on y prend : contraste culinaire régional équatorien — sur la côte l'ají est allongé au vinaigre de banane plantain, en Sierra on le prépare avec de la tomate de arbre (tree tomato) ou des chochos (lupins) ; l'« ají criollo », rouge ou jaune, est le type le plus courant à l'échelle du pays, avec de nombreuses variétés locales sous des noms distincts.
+  · Pages : « Cultiver en climat tropical d'altitude » (Équateur, Sierra vs côte).
+
+- [INIAP — Instituto Nacional de Investigaciones Agropecuarias](https://www.iniap.gob.ec/) — institution équatorienne, espagnol, site institutionnel
+  · Droits : **inspiration seule** (© INIAP)
+  · Ce qu'on y prend : INIAP dispose de sept stations expérimentales couvrant Côte, Sierra et Amazonie (Oriente) ; aucune fiche technique dédiée à l'ají/piment n'a été trouvée en accès direct dans le budget alloué (contrairement au manioc ou à la fruticulture, bien documentés sur le site) — gap confirmé pour une institution pourtant explicitement visée par la mission.
+  · Pages : « Cultiver en climat tropical d'altitude » (Équateur, gap institutionnel).
+
+### Pérou — complément rocoto de Cusco
+
+- [Investigación agropecuaria conservación: INIA Arequipa](https://revistalombriz.com.pe/investigacion-agropecuaria-inia-arequipa/) et [INIA Arequipa investigó 200 variedades de rocoto](https://andina.pe/agencia/noticia-inia-arequipa-investigo-200-variedades-rocoto-para-promover-su-cultivo-255349.aspx) (déjà cité dans `../cultiver-en-climat-aride-et-desertique-…/sources.md`, non reproduit)
+  · Ce qu'on y prend (complément Cusco) : Cusco représente environ **2,14 % de la production nationale de rocoto (1 431 t)**, loin derrière Pasco (84,4 %) selon les chiffres relayés par la presse spécialisée péruvienne ; culture idéale entre **2 500 et 3 500 m** où le rayonnement solaire et la pression atmosphérique plus basse favoriseraient le développement du fruit — fourchette plus haute que l'optimum national de 2 400 m retenu par le manuel INIA (déjà cité en angle 1), signe que l'optimum varie selon la région productrice.
+  · Pages : « Cultiver en climat tropical d'altitude » (Pérou, Cusco), rocoto.
+
+### Ce qui manque ou contredit le brief — volet 2, 6 points
+
+1. **Aucune source dédiée à Huancayo n'a été trouvée** malgré plusieurs requêtes ciblées — contrairement à Cochabamba, Sucre et Tarija (Bolivie) ou Cusco (Pérou), la vallée du Mantaro ne ressort dans aucune source institutionnelle ou de presse spécialisée sur le piment dans le budget alloué ; gap à signaler explicitement plutôt que d'extrapoler depuis les données boliviennes.
+2. **Le programme national bolivien de développement de l'ají (Fundación Valles) ne couvre pas Chuquisaca**, pourtant responsable de 81,7 % de la production nationale — ses 8 municipes d'intervention sont à Cochabamba (1), Tarija (6) et La Paz (1) ; ne pas présumer que Chuquisaca bénéficie du même accompagnement technique que les zones où opère la fondation.
+3. **Aucune fiche technique INIAP dédiée au piment/ají n'a été trouvée**, malgré une institution explicitement visée par la mission et sept stations expérimentales couvrant tout le pays — à la différence de l'INIA péruvien ou de PROINPA en Bolivie, l'Équateur reste la lacune institutionnelle la plus nette de ce volet.
+4. **L'optimum altitudinal du rocoto diffère selon la région péruvienne citée** : 2 400 m (manuel national INIA), 2 500-3 500 m (rocoto de Cusco selon la presse spécialisée), 1 296 m pour l'essai scientifique le plus récent (Salas-Zeta et al. 2026, déjà cité) — à présenter comme une fourchette variable selon le terroir plutôt qu'un chiffre unique.
+5. **La technique de taille de régénération à 10 cm de hauteur** (Villa Carmen, Yotala, Chuquisaca, CC BY) prolonge le cycle productif des accessions d'ají bolivien — absente des manuels agronomiques péruviens déjà cités, potentiellement transposable au rocoto en pot pour une culture pluriannuelle.
+6. **L'essai hydroponique de Cuenca (Tropical Irazú, 19 440 kg/ha) est un mémoire universitaire, pas une publication institutionnelle** — à ne pas présenter avec le même niveau de confiance qu'un chiffre INIA/INIAP officiel malgré sa précision apparente ; aucune réplication trouvée dans le budget alloué.
+
+## Étude Amérique latine — l'Altiplano mexicain et les hautes terres du Guatemala (2026-09-19)
+
+Volet Mexique/Guatemala de l'étude latino-américaine : Puebla (poblano/jalapeño/serrano de plein
+champ), Chapingo/Colegio de Postgraduados (Estado de México, ≈ 2 250 m), et les hautes terres
+guatémaltèques (chile guaque, chile huerta, chile de caballo). SNICS chile manzano (Chapingo),
+CONABIO chile manzano, MAGA chile cobanero et ICTA Guatemala sont déjà cités plus haut dans ce
+fichier et non repris ici. Le Nord aride mexicain (Chihuahua, Sonora) et la Yucatán/statistiques
+nationales sont traités respectivement dans `../cultiver-en-climat-aride-et-desertique-…/sources.md`
+et `../cultiver-en-climat-subtropical-chaud-a-hiver-doux-…/sources.md` ; les Caraïbes/Panama/
+basses-terres centraméricaines dans `../cultiver-en-climat-tropical-de-plaine-…/sources.md`.
+
+### Puebla — poblano, jalapeño, serrano de plein champ
+
+- [Poblano](https://en.wikipedia.org/wiki/Poblano) — Wikipédia, anglais, encyclopédie
+  · Droits : **réutilisable** (CC BY-SA 4.0, attribution « Wikipédia »)
+  · Ce qu'on y prend : *Capsicum annuum* originaire de Puebla, séché = chile ancho ; **1 000-1 500 SHU**, fruit 3-6 po × 2-3 po, hauteur de plante ≈ 25 po (0,64 m) ; **cycle ≈ 200 jours du semis à la récolte**, germination dès 18 °C de sol ; usages emblématiques chile relleno, mole, chiles en nogada.
+  · Pages : « Cultiver en climat tropical d'altitude » (Puebla) ; `varietes/sources.md`.
+
+- [Chile serrano](https://es.wikipedia.org/wiki/Chile_serrano) — Wikipédia, espagnol, encyclopédie
+  · Droits : **réutilisable** (CC BY-SA 4.0, attribution « Wikipédia »)
+  · Ce qu'on y prend : origine dans les **sierras de Puebla, Hidalgo et de l'État de Mexico** ; aujourd'hui principalement produit à Sinaloa, Zacatecas, Chihuahua ; 3-5 cm × 1 cm, **10 000-25 000 SHU** ; **75 jours de la plantation à la maturité**, germination 9-12 jours à 20-30 °C.
+  · Pages : « Cultiver en climat tropical d'altitude » (origine) et « Cultiver en climat aride et désertique » (production actuelle) ; `varietes/sources.md`.
+
+- [Reyes-Tena, Rodríguez-Alvarado, Fernández-Pavía, Pedraza-Santos, Larsen & Vázquez-Marrufo 2021 — Caracterización morfológica de aislados de *Phytophthora capsici* provenientes de Jalisco y Michoacán, México](https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S0185-33092021000100105) — *Revista Mexicana de Fitopatología* 39(1), Mexique, espagnol, étude ★★★, 2021 · Niveau A (preuve primaire) — déjà détaillée dans `../cultiver-en-climat-aride-et-desertique-…/sources.md`, non reproduite ici, citée par renvoi pour l'altiplano Jalisco/Michoacán.
+  · Pages : « Cultiver en climat tropical d'altitude » (Jalisco, Michoacán, maladies).
+
+- [Morán-Bañuelos, Aguilar-Rincón, Corona-Torres & Zavaleta-Mejía 2010 — Resistencia a *Phytophthora capsici* Leo. de chiles nativos del sur de Puebla, México](https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S0187-73802010000500006) — *Revista Fitotecnia Mexicana* 33, numéro spécial 4, Mexique, espagnol, étude ★★★, 2010 · Niveau A (preuve primaire)
+  · Droits : **réutilisable** (CC BY-NC 3.0)
+  · Ce qu'on y prend : 29 populations natives de chile du sud de Puebla évaluées en serre (incidence, nécrose à la base de la tige, aspect général) ; **différences significatives entre populations**, certains matériaux locaux possèdent des mécanismes de défense exploitables en sélection — confirme un réservoir génétique de résistance non exploré dans les variétés commerciales.
+  · Pages : « Cultiver en climat tropical d'altitude » (Puebla, maladies, Phytophthora capsici).
+
+- [Palma-Martínez, Aguilar-Rincón, Corona-Torres & Gómez-Rodríguez 2017 — Resistencia a *Phytophthora capsici* Leo. en líneas de chile huacle (*Capsicum annuum* L.)](https://revfitotecnia.mx/index.php/RFM/article/view/172) — *Revista Fitotecnia Mexicana* 40(3), Mexique, espagnol, étude ★★★, 2017 · Niveau A (preuve primaire)
+  · Droits : **inspiration seule** (licence non confirmée sur cette page de revue)
+  · Ce qu'on y prend : trois lignées de chile huacle (Oaxaca) analysées par croisements et populations F2 — la lignée 34.1 porte **deux gènes dominants de résistance**, les lignées 33.3 et 35.3 un seul chacune (ratios de ségrégation 3:1 et 15:1 confirmés) ; matériel génétique directement exploitable pour la sélection variétale contre le Phytophthora en altitude.
+  · Pages : « Cultiver en climat tropical d'altitude » (Oaxaca, chile huacle, maladies) ; `varietes/sources.md`.
+
+- [Espinoza-Castillo, Aragón-Sánchez, Aragón-García, Rodríguez-Leyva & Rivera-Landa 2023 — Monitoreo y fluctuación poblacional de parasitoides del picudo del chile *Anthonomus eugenii* en una zona productora de Puebla, México](https://www.redalyc.org/journal/575/57577576014/) — *Acta Zoológica Mexicana*, Mexique, espagnol, étude ★★★, 2023 · Niveau A (preuve primaire) — détaillée dans `../cultiver-en-climat-subtropical-chaud-a-hiver-doux-…/sources.md`, citée par renvoi ici pour le contexte Puebla.
+  · Pages : « Cultiver en climat tropical d'altitude » (Puebla, picudo del chile).
+
+- [Manejo Integrado del Picudo del Chile](https://www.intagri.com/articulos/fitosanidad/manejo-integrado-del-picudo-del-chile) — Intagri S.C., Mexique, espagnol — déjà détaillée dans `../cultiver-en-climat-subtropical-chaud-a-hiver-doux-…/sources.md`, citée par renvoi (seuils d'action, cycle biologique, 5-8 générations/an, jusqu'à 100 % de pertes en fructification).
+  · Pages : « Cultiver en climat tropical d'altitude » (transversal, ravageur majeur du chile mexicain de plein champ).
+
+### Chapingo / Colegio de Postgraduados (Texcoco, Estado de México, ≈ 2 250 m)
+
+- [Báez, Tijerina Chávez, Sánchez García, Aceves Navarro, Escalante Estrada & Martínez Garza 2002 — Producción de chile jalapeño con fertirriego como función de la tensión de humedad del suelo, nutrición nitrogenada y potásica](https://www.redalyc.org/pdf/573/57320214.pdf) — *Terra Latinoamericana* 20(2):209-215, Colegio de Postgraduados, Montecillo-Texcoco, Mexique, espagnol, étude ★★★, 2002 · Niveau A (preuve primaire)
+  · Droits : **réutilisable** (Redalyc, accès libre ; licence précise de la revue non confirmée en détail)
+  · Fichier : `baez-et-al-2002-terra-latinoamericana-jalapeno-fertirriego.pdf` (dans ce dossier, hors git ; lu via `pdftotext`)
+  · Ce qu'on y prend : essai en plein champ à **2 250 m** (Colegio de Postgraduados) sur un Haplustoll ; rendement maximal **5 289,7 kg/ha** à une tension d'humidité du sol de **120 kPa**, 341,6 kg N/ha et 130 kg K/ha ; le meilleur compromis rendement/qualité (fruits notés 1 à 10) est obtenu à **90 kPa, 390 kg N/ha, 90 kg K/ha** — démontre que le pilotage de l'irrigation par tensiomètre plutôt qu'à calendrier fixe change significativement le rendement du jalapeño en altitude.
+  · Pages : « Cultiver en climat tropical d'altitude » (Chapingo/Texcoco, irrigation).
+
+- [Qué nos aportan los chiles — Biodiversidad Mexicana](https://www.biodiversidad.gob.mx/diversidad/alimentos/que-nos-aportan/N_chiles) — CONABIO, Mexique, espagnol, page institutionnelle
+  · Droits : **domaine public** (contenu gouvernemental mexicain, biodiversidad.gob.mx)
+  · Ce qu'on y prend : le Mexique compte une **grande variété de chiles cultivés dans différentes régions, dont la plupart n'ont pas encore été caractérisés scientifiquement** — élément biocultuel de l'alimentation mésoaméricaine depuis les civilisations précolombiennes ; teneurs notables en vitamine C (frais), vitamine E, acide folique ; le piquant (capsaïcinoïdes) mesuré en unités Scoville varie considérablement selon la variété.
+  · Pages : « Cultiver en climat tropical d'altitude » (transversal Mexique, biodiversité).
+
+- [Morales Valenzuela & Villegas Ramírez 2025 — Etnobotánica de los chiles silvestres en dos comunidades ch'oles de Tacotalpa, Tabasco, México](https://www.scielo.org.mx/scielo.php?script=sci_arttext_plus&pid=S1405-27682025000200441&lng=es&tlng=es&nrm=iso) — *Polibotánica* n° 60, Mexique, espagnol, étude ★★★, 2025 · Niveau A (preuve primaire)
+  · Droits : **réutilisable, usage non commercial** (CC BY-NC 4.0)
+  · Ce qu'on y prend : huit morphotypes de chiles sauvages (*C. annuum*, *C. frutescens*) documentés dans deux communautés ch'oles — les plus consommés sont **amashito, picopaloma, blanco et garbanzo**, usages alimentaire, médicinal et rituel ; alerte sur la destruction de l'habitat naturel menaçant ces ressources génétiques. Bien que Tabasco soit une basse terre (non l'altiplano), l'étude est classée ici comme référence ethnobotanique transversale du pays faute de doublon pertinent.
+  · Pages : « Cultiver en climat tropical de plaine » (Tabasco) et transversal Mexique (diversité sauvage).
+
+### Guatemala — hautes terres (chile guaque, chile huerta, chile de caballo)
+
+- [Chile Guaque Guatemala](https://www.spanishacademyantiguena.com/blog/2022/10/23/chile-guaque-guatemala/) — Spanish Academy Antigüeña, Guatemala, espagnol, article culturel/culinaire
+  · Droits : **inspiration seule** (© Spanish Academy Antigüeña)
+  · Ce qu'on y prend : le chile guaque (*Capsicum annuum* var. *annuum*) est cultivé dans les **hautes terres centrales** du Guatemala, emblématique de San Andrés Itzapa (département de Chimaltenango, ≈ 1 800-2 000 m) ; récolté et consommé à l'état **immature, de couleur noirâtre**, utilisé pour le plat traditionnel « cherepe » ; piquant modéré, aromatique.
+  · Pages : « Cultiver en climat tropical d'altitude » (Guatemala, chile guaque) ; `varietes/sources.md`.
+
+- [Los tipos de chile que existen en Guatemala](https://www.guatemala.com/aprende/cultura-guatemalteca/general/tipos-de-chile-guatemala) — Guatemala.com, espagnol, article de vulgarisation
+  · Droits : **inspiration seule** (© Guatemala.com)
+  · Ce qu'on y prend : **chile huerta**, cultivé en climat froid/tempéré des hautes terres centrales (départements de Guatemala, Chimaltenango, Sacatepéquez), à l'origine cultivé en jardins familiaux (« huerta ») pour l'autoconsommation, aujourd'hui aussi vendu en marché local ; **chile de caballo** (= chile manzano/siete caldos/porrón), distribué dans les hautes terres centrales et occidentales, notamment les Verapaces — même espèce (*C. pubescens*) déjà documentée pour le Mexique (chile manzano) via SNICS/CONABIO plus haut dans ce fichier.
+  · Pages : « Cultiver en climat tropical d'altitude » (Guatemala, chile huerta/chile de caballo) ; `varietes/sources.md`.
+
+- [Conozca el cultivo de chile pimiento](https://www.maga.gob.gt/conozca-el-cultivo-de-chile-pimiento/) — MAGA, Guatemala, espagnol — déjà détaillée dans `../cultiver-en-climat-tropical-de-plaine-…/sources.md` (plage de température 18-30 °C), citée par renvoi pour l'altiplano.
+  · Pages : « Cultiver en climat tropical d'altitude » (Guatemala, généralités MAGA).
+
+### Costa Rica — San José et les hautes terres (renvoi)
+
+- [Evaluación de resistencia de cultivares criollos de chile dulce a *Phytophthora capsici*](https://repositorio.catie.ac.cr/handle/11554/1971) et [Umbrales de acción para el control químico de la mosca del chile dulce *Neosilba* sp.](https://repositorio.catie.ac.cr/handle/11554/5614) — CATIE, Turrialba, Costa Rica — déjà détaillées dans `../cultiver-en-climat-tropical-de-plaine-…/sources.md` (Turrialba ≈ 600 m, à la frontière basse de l'altitude), citées par renvoi pour le Costa Rica.
+  · Pages : « Cultiver en climat tropical d'altitude » (Costa Rica, maladies/ravageurs du chile dulce).
+
+## Images (complément Mexique/Guatemala)
+
+- [Mercado de Xochimilco - Chiles jalapeños.jpg](https://commons.wikimedia.org/wiki/File:Mercado_de_Xochimilco_-_Chiles_jalape%C3%B1os.jpg) — ProtoplasmaKid, 2014 · **Licence : CC BY-SA 4.0** (réutilisable avec attribution) — déjà citée dans `../cultiver-en-climat-tropical-de-plaine-…/sources.md`.
+  · Pages : « Cultiver en climat tropical d'altitude » (marché mexicain, Mexico/Puebla).
+
+- [Association culturale maïs-Haricot-Courge dans la région du Mixtepec au Mexique.JPG](https://commons.wikimedia.org/wiki/File:Association_culturale_ma%C3%AFs-Haricot-Courge_dans_la_r%C3%A9gion_du_Mixtepec_au_Mexique.JPG) — Isabelle Fragnière, 2007 · **Licence : CC BY-SA 3.0** (réutilisable avec attribution) — déjà citée dans `../cultiver-en-climat-tropical-de-plaine-…/sources.md`.
+  · Pages : « Cultiver en climat tropical d'altitude » (Oaxaca, milpa) · Usage : illustrer la milpa d'altitude (maïs-haricot-courge-chile).
+
+### Ce qui manque ou contredit le brief — volet Mexique/Guatemala, 6 points
+
+1. **Le poblano a un cycle très long (≈ 200 jours semis-récolte, Wikipédia)** comparé au serrano (75 jours plantation-maturité) — deux variétés emblématiques du même altiplano n'ont pas du tout la même exigence de longueur de saison ; à ne pas traiter comme interchangeables dans un calendrier unique « Puebla ».
+2. **Le picudo del chile (Anthonomus eugenii) est un ravageur transversal à toutes les zones mexicaines du guide** (Nord aride, Yucatán, altiplano), pas propre à une seule région — seuil d'action à 5 % d'infestation ou 1 adulte/200 plantes, jusqu'à 100 % de pertes en fructification s'il n'est pas géré ; à documenter une seule fois au niveau transversal plutôt que redondant par zone.
+3. **Le chile de caballo guatémaltèque est la même espèce que le chile manzano mexicain déjà documenté (*Capsicum pubescens*)**, mais sous un nom local différent (aussi « siete caldos », « porrón ») — à relier explicitement dans le catalogue de variétés plutôt que de les traiter comme deux entrées indépendantes.
+4. **Aucun guide technique complet INIFAP sur le chile habanero (CIRSE 2001, folleto n°13) n'a pu être localisé en PDF accessible**, malgré leur existence confirmée par la recherche (titres, éditeurs, années) — gap à combler par une recherche ciblée directement sur les portails régionaux INIFAP (CIRSE, Yucatán).
+5. **Le chile huaque (Oaxaca) porte une résistance génétique documentée au Phytophthora capsici sur trois lignées distinctes** (deux gènes dominants sur l'une, un seul sur les deux autres) — matériel génétique concret pour toute page qui traiterait de la sélection variétale contre cette maladie, à ne pas laisser au niveau générique « choisir une variété résistante ».
+6. **Les guides institutionnels centraméricains (CENTA El Salvador, DICTA Honduras) sur le chile dulce restent des lacunes documentaires** malgré des recherches ciblées répétées — seuls des articles de presse/actualité institutionnelle ont pu être ouverts (voir le détail des gaps dans `../cultiver-en-climat-tropical-de-plaine-…/sources.md`) ; ne pas présumer l'existence d'un paquet technologique DICTA/CENTA équivalent à celui d'INTA Nicaragua ou du CATIE costaricien.

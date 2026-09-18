@@ -7,6 +7,7 @@ Vues calculées sur les fiches variétés (docs/content/guide-plan.md §4) : jam
 | [Piments pour petits pots](piments-pour-petits-pots/readme.md) | `scores.smallContainer ≥ 4`, tri `smallContainer` |
 | [Piments pour étagère basse](piments-pour-etagere-basse/readme.md) | `plant.heightCm.min ≤ 50` ou `traits.pruningTolerance = high`, tri hauteur |
 | [Piments pour lumière limitée](piments-pour-lumiere-limitee/readme.md) | `traits.lightNeed ∈ {low, medium}` |
+| [Piments qui produisent derrière une fenêtre, sans LED ⌂](piments-qui-produisent-derriere-une-fenetre-sans-led/readme.md) | `evidence.windowProduction.grade ∈ {A, B, C}`, tri grade puis nombre d'événements F/N/G/M démontrés ; l'intro dit le statut : « observés chez des cultivateurs, pas classés » ; chaque carte montre le grade, la chaîne F/N/G/M, `winterEvidence` et la réserve ([window-production-notes.md](window-production-notes.md)) — jamais une liste écrite à la main, jamais un grade déduit d'un vendeur |
 | [Piments pour saison courte](piments-pour-saison-courte/readme.md) | `traits.shortSeason ≥ medium`, tri `earliness` |
 | [Piments pour nuits fraîches (océanique, montagne)](piments-pour-nuits-fraiches-oceanique-montagne/readme.md) | `traits.coldTolerance ≥ medium` (tolérance aux nuits fraîches, variétale et continue — Rajametov 2021), tri `earliness` |
 | [Piments pour climat méditerranéen (chaleur et sécheresse)](piments-pour-climat-mediterraneen-chaleur-et-secheresse/readme.md) | `traits.heatTolerance ≥ medium` et `traits.droughtTolerance ≥ medium` |

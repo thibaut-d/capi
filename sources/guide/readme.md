@@ -1,6 +1,6 @@
 # Arborescence du guide
 
-Reproduction du plan docs/content/guide-plan.md (733 pages en 32 domaines, 24 collections) avec, dans chaque dossier, un readme.md qui dit ce que la page doit contenir et liste les fiches brouillon présentes. Généré par scripts/build-guide-tree.mjs ; les fiches ont été rangées par scripts/sort-draft-cards.mjs.
+Reproduction du plan docs/content/guide-plan.md (734 pages en 32 domaines, 25 collections) avec, dans chaque dossier, un readme.md qui dit ce que la page doit contenir et liste les fiches brouillon présentes. Généré par scripts/build-guide-tree.mjs ; les fiches ont été rangées par scripts/sort-draft-cards.mjs.
 
 - [1. Bases](01-bases/readme.md) — 25 pages
 - [2. Graines et germination](02-graines-et-germination/readme.md) — 38 pages
@@ -25,7 +25,7 @@ Reproduction du plan docs/content/guide-plan.md (733 pages en 32 domaines, 24 co
 - [21. Cuisine](21-cuisine/readme.md) — 19 pages
 - [22. Sécurité](22-securite/readme.md) — 11 pages
 - [23. Diagnostic : lire la plante](23-diagnostic-lire-la-plante/readme.md) — 51 pages
-- [24. Maladies, ravageurs, lutte](24-maladies-ravageurs-lutte/readme.md) — 41 pages
+- [24. Maladies, ravageurs, lutte](24-maladies-ravageurs-lutte/readme.md) — 42 pages
 - [25. Matériel et équipement](25-materiel-et-equipement/readme.md) — 16 pages
 - [26. Reproduction, bouturage, hybridation](26-reproduction-bouturage-hybridation/readme.md) — 24 pages
 - [27. Science du piquant](27-science-du-piquant/readme.md) — 11 pages

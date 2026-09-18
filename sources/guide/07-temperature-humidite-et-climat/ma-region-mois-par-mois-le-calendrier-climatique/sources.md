@@ -188,6 +188,114 @@ elle aussi, jamais d'une URL devinée. Synthèse chiffrée et recommandation dan
   · Droits : **réutilisable — CC BY 4.0**, confirmée sur la page (« Share … even commercially », « Adapt … even commercially »), attribution à Meteostat **et** aux fournisseurs météorologiques d'origine requise
   · Granularité : agrégat de stations mondiales + Meteostat's propre interpolation, quotidien/horaire, séries longues · Format : bibliothèque Python, API JSON, interface de données en masse · **Embarquable : oui**, à condition de vérifier que les fournisseurs amont cités (services météo nationaux agrégés) n'ont pas de restriction plus stricte que Meteostat lui-même pour les pays où ce serait le cas (ex. si des données Infoclimat ou d'autres sources restreintes au commercial transitent par Meteostat)
 
+## Données climatiques ouvertes — Amérique latine (2026-09-19)
+
+Inventaire complémentaire pour l'Amérique latine (Mexique à l'Argentine/Uruguay/Paraguay), même
+méthode que ci-dessus : chaque URL a été ouverte avec WebFetch avant citation ; quand le fetch a
+échoué (403, certificat auto-signé, erreur serveur non standard) c'est noté explicitement et rien
+n'est cité sans confirmation, sauf mention explicite « rapporté par recherche, non confirmé par
+fetch direct ». Synthèse et recommandation dans
+[docs/content/climate-data-notes.md](../../../../docs/content/climate-data-notes.md) section
+« Amérique latine (2026-09-19) ».
+
+### F. Pays par pays
+
+- **Mexique — SMN/CONAGUA** — [Normales Climatológicas por Estado](https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado?estado=df) ★★
+  · Droits : page ouverte et confirmée — **aucune licence affichée sur la page elle-même** (juste des liens génériques « Términos y Condiciones » non détaillés). Le cadre général « Términos de libre uso » de datos.gob.mx (dit familièrement « Libre Uso MX »), trouvé par recherche, permet explicitement l'exploitation commerciale et les jeux dérivés avec attribution obligatoire (nom du jeu, sigle de l'administration, lien, date de consultation) — mais **aucun jeu de données SMN précis n'a pu être ouvert sur datos.gob.mx** (recherche de dataset bloquée / 403 au fetch), donc le lien entre ce cadre légal et les normales climatologiques réelles n'est pas confirmé.
+  · Granularité : >5 000 stations climatologiques (≈2 800 actives), normales mentionnées 1981-2010 sur les pages annexes vues (pas de confirmation directe des normales 1991-2020 en CSV) · Format : interface web par État, pas de téléchargement en masse identifié sur la page consultée · **Embarquable : à reconfirmer** (licence probable mais jeu précis non localisé)
+
+- **Guatemala — INSIVUMEH** — [insivumeh.gob.gt](https://insivumeh.gob.gt/) ★
+  · Droits : page d'accueil ouverte et confirmée — aucune section de données ouvertes, aucune licence identifiée. Accès aux données via une application mobile (Mi Clima GT) et des bulletins PDF, pas de jeu structuré téléchargeable trouvé.
+  · **Embarquable : non**, aucun portail de données ouvertes identifié
+
+- **Costa Rica — IMN** — [Atlas Climatológico](https://www.imn.ac.cr/atlas-climatologico) et [page d'accueil](https://www.imn.ac.cr/) ★
+  · Droits : les deux pages ont été ouvertes et confirmées — aucune licence ni condition de réutilisation affichée sur l'Atlas lui-même (lien générique « Términos de uso y políticas de privacidad » en pied de page, contenu non détaillé sur les pages consultées)
+  · Granularité : Atlas basé sur la période 1961-1980 (ancienne, pas 1991-2020), format GIS/images à l'échelle 1:1 600 000 · **Embarquable : non** (période datée, pas de licence, pas de téléchargement structuré)
+
+- **Cuba — INSMET** ★
+  · Droits : **aucun portail de données ouvertes identifié** par la recherche (institution, prévisions, bulletins PDF seulement) ; aucune URL de téléchargement de données structurées trouvée à ouvrir au fetch. **Embarquable : non**
+
+- **République dominicaine — ONAMET/INDOMET** — portail [datos.gob.do](https://datos.gob.do/dataset?q=onamet) ★
+  · Droits : **non confirmé par fetch direct** — les deux tentatives (page organisation `datos.gob.do/organization/oficina-nacional-de-meteorologia-onamet` et liste de jeux `?q=onamet`) ont renvoyé une erreur serveur non standard (473) au fetch. Une recherche rapporte des jeux température/humidité/précipitations 2018-2025 publiés par l'INDOMET sur ce portail, mais ni la licence ni le format n'ont pu être vérifiés directement.
+  · **Embarquable : à reconfirmer**, portail difficile d'accès pour un agent automatisé
+
+- **Colombie — IDEAM** — [section données ouvertes IDEAM](https://www.ideam.gov.co/transparencia/datos-abiertos/seccion-de-datos-abiertos) et [conditions du portail datos.gov.co](https://herramientas.datos.gov.co/terminos) ★★★
+  · Droits : **réutilisable** — la page IDEAM confirme (fetch direct) que ses données sont de « l'information publique disposée dans des formats permettant son usage et sa réutilisation sous licence ouverte et sans restrictions légales », sans nommer la licence précise ; la page générale des conditions d'utilisation du portail datos.gov.co (fetch direct, confirmée) précise le cadre réel : gouverné par la **Loi 1712 de 2014** sur la transparence, réutilisation explicitement permise « pour tout type d'activité commerciale ou non commerciale », attribution obligatoire (« Fuente: Portal de Datos Abiertos www.datos.gov.co »), interdiction de dénaturer le sens des données. Ce cadre couvre les jeux IDEAM publiés sur le portail (température ambiante de l'air, catalogue national des stations, données hydrométéorologiques brutes).
+  · Granularité : réseau de stations IDEAM (catalogue national), séries CSV/JSON via Socrata · **Embarquable : oui**
+
+- **Venezuela — INAMEH** — [inameh.gob.ve/web](http://www.inameh.gob.ve/web/) ★
+  · Droits : page ouverte (certificat SSL auto-signé signalé par l'outil de fetch — accès non sécurisé), aucune section données ouvertes ni licence identifiée sur les pages accessibles par ailleurs. **Embarquable : non**
+
+- **Équateur — INAMHI** — [datosabiertos.gob.ec](https://datosabiertos.gob.ec/dataset/?organization=instituto-nacional-de-meteorologia-e-hidrologia-inamhi) ★
+  · Droits : **non confirmé par fetch direct** — la page organisation INAMHI a renvoyé une erreur 403 au fetch. Une recherche rapporte que le portail équatorien utilise en principe une licence CC BY pour ses jeux (politique nationale de données ouvertes), mais **aucune page de licence ni aucun jeu INAMHI précis n'a pu être ouvert et lu directement** pour le confirmer.
+  · **Embarquable : à reconfirmer**
+
+- **Pérou — SENAMHI** — [Datos hidrometeorológicos de libre acceso](https://www.datosabiertos.gob.pe/dataset/datos-hidrometeorol%C3%B3gicos-de-libre-acceso) ★★
+  · Droits : page ouverte et confirmée — la fiche de métadonnées affiche explicitement **« License Not Specified »**. Piège à noter : le nom du jeu (« libre acceso ») suggère une réutilisation libre, mais la licence elle-même est absente.
+  · Format : téléchargement et consultation de données hydrométéorologiques, granularité et format précis non détaillés sur la page · **Embarquable : non** en l'état (licence absente malgré l'accès public)
+
+- **Bolivie — SENAMHI** — [senamhi.gob.bo](https://senamhi.gob.bo/) ★
+  · Droits : page d'accueil ouverte et confirmée — aucune section de données ouvertes ni licence identifiée (liens « Términos y condiciones de uso » en pied de page, contenu non détaillé sur la page consultée). **Embarquable : non**
+
+- **Chili — DMC/Meteochile** — [Portal de Servicios Climáticos](https://climatologia.meteochile.gob.cl/) ★★
+  · Droits : page ouverte et confirmée — les données sont dites « d'accès et d'usage public », avec demande explicite de citer la Dirección Meteorológica de Chile comme source ; **aucune mention explicite d'autorisation de réutilisation commerciale ou de redistribution de produits dérivés**.
+  · Granularité : réseau de stations automatiques et conventionnelles, normales par station (1991-2020 mentionné par une recherche complémentaire, non revu en détail sur la page), services JSON/CSV · **Embarquable : partiel** — accès public confirmé, statut commercial à clarifier directement avec la DMC avant embarquement produit
+
+- **Argentine — SMN** — [smn.gob.ar](https://www.smn.gob.ar/) et [page de téléchargement](https://www.smn.gob.ar/descarga-de-datos) ★★
+  · Droits : **non confirmé par fetch direct** — toutes les tentatives de fetch (page d'accueil, page de téléchargement) ont renvoyé une erreur 403 (portail bloquant les agents automatisés). Plusieurs résultats de recherche concordants rapportent que le contenu de smn.gob.ar est sous **licence Creative Commons Attribution 2.5 Argentine (CC BY 2.5 AR)**, réutilisation libre avec attribution obligatoire de la source. **À revérifier dès que le site cesse de bloquer le fetch** — ne pas embarquer sur la seule foi de la recherche.
+  · **Embarquable : probable mais non confirmé**
+
+- **Uruguay — INUMET** — [Licencia de Datos Abiertos - Uruguay](https://www.gub.uy/agencia-reguladora-compras-estatales/datos-y-estadisticas/datos/licencia-datos-abiertos) et [catalogue INUMET](https://catalogodatos.gub.uy/dataset/?organization=inumet) ★★★
+  · Droits : **réutilisable** — la page de licence ouverte et confirmée autorise explicitement que les données ouvertes soient « vendues, reproduites, distribuées, publiées, traduites, adaptées, transformées, communiquées ou mises à disposition du public », fusionnées avec des données propriétaires tierces, et intégrées à des produits et applications commerciaux internes et externes ; attribution obligatoire (source, référence à la licence, jeu de données utilisé). Le catalogue `catalogodatos.gub.uy` (ouvert et confirmé) liste 7 jeux météorologiques INUMET sous cette licence (température de l'air, insolation, précipitations ponctuelles, pression atmosphérique, direction/intensité du vent, etc.), publiés depuis 2022-2024 dans le cadre du projet « Datos Abiertos para la Acción Climática ».
+  · Granularité : **limitée pour l'instant aux stations de Carrasco et Melilla** (réseau en expansion annoncée), quotidien · Format : CSV/JSON/XLSX/XML · **Embarquable : oui**, mais couverture station très réduite à ce jour
+
+- **Paraguay — DMH/DINAC** — [meteorologia.gov.py](https://www.meteorologia.gov.py/) ★
+  · Droits : page d'accueil ouverte et confirmée — aucune section de données ouvertes ni licence identifiée ; accès aux données semble se faire sur demande directe (contacts e-mail publiés). **Embarquable : non**
+
+- **Brésil — INMET** — [Normais Climatológicas do Brasil 1991-2020](https://portal.inmet.gov.br/normais) ★★
+  · Droits : page ouverte et confirmée — **aucune licence ni condition de réutilisation n'est affichée sur cette page**, malgré la richesse et la qualité du jeu (piège potentiel : ne pas supposer une réutilisation libre sans l'avoir vérifiée ailleurs, par exemple sur les pages générales « dados abertos »/LAI du gouvernement brésilien, non explorées dans cette passe).
+  · Granularité : stations conventionnelles nationales, période 1991-2020, variables complètes (Tx/Tn, précipitations, humidité, insolation, pression, vent, évapotranspiration) · Format : fichiers Excel (.xlsx) et cartes · **Embarquable : à reconfirmer** (licence non trouvée)
+
+### G. Portails régionaux
+
+- **CIIFEN** (Centro Internacional para la Investigación del Fenómeno de El Niño, Guayaquil) ★
+  · Non fetché directement (aucune page de licence identifiée à ouvrir). Une recherche rapporte que sept bases de données grillées ont été remises en 2023 aux services météorologiques de six pays (Venezuela, Colombie, Équateur, Pérou, Bolivie, Chili) avec un accès ouvert au public annoncé à partir de 2024, sans condition de licence trouvée. **Inspiration seule, non embarquable en l'état.**
+- **CRC-SAS** (Centro Regional del Clima para el Sur de América del Sur — Argentine, Brésil, Paraguay, Uruguay, Bolivie, Chili) ★
+  · Non fetché directement. Une recherche rapporte un système SISSA (sissa.crc-sas.org) avec des données grillées quotidiennes 2000-2019 (corrigées 2010-2019) pour la sécheresse et l'agriculture, sans licence trouvée. **Inspiration seule, non embarquable en l'état.**
+
+### H. Jeux dérivés mondiaux (complément Amérique latine)
+
+- **CHELSA — climatologies 1981-2010** et **AgERA5 / ERA5-Land (Copernicus)** — déjà documentés dans la section « A. Cartes de zone mondiales » ci-dessus (CC0 et CC-BY respectivement) : couvrent l'Amérique latine comme le reste du monde, c'est le filet recommandé faute de source nationale fiable.
+- **TerraClimate** — [climatologylab.org/terraclimate.html](https://www.climatologylab.org/terraclimate.html) ★★
+  · Droits : page ouverte et confirmée — **aucune licence n'est affichée sur la page elle-même**. Des résultats de recherche rapportent un statut CC0/domaine public, **non confirmé par ce fetch direct** — à revérifier avant tout embarquement.
+  · Granularité : grille ~4 km (1/24°), mensuel de 1958 à aujourd'hui + scénarios de projection · Format : netCDF (THREDDS/OPeNDAP/Google Earth Engine) · **Embarquable : à reconfirmer**
+- **CRU TS** (Climatic Research Unit, UEA) — [climateknowledgeportal.worldbank.org/metadata](https://climateknowledgeportal.worldbank.org/metadata) ★
+  · Droits : fetch direct en échec (403). Des résultats de recherche mentionnent une licence Open Government Licence/Open Database License pour la donnée d'origine UEA et une licence CC BY 4.0 pour sa redistribution via le Climate Change Knowledge Portal de la Banque mondiale — **ni l'une ni l'autre confirmée par fetch direct**. Moins prioritaire qu'AgERA5/ERA5-Land déjà confirmés en CC-BY.
+- **WorldClim** — hors périmètre (licence non commerciale, déjà exclu dans la section mondiale).
+
+### Conclusion pratique — Amérique latine (2026-09-19)
+
+Sur 15 pays vérifiés, **deux seulement ont une source nationale confirmée par fetch direct comme
+réutilisable commercialement** : **Colombie** (IDEAM via datos.gov.co, Loi 1712/2014) et **Uruguay**
+(INUMET via catalogodatos.gub.uy, Licencia de Datos Abiertos), ce dernier avec une couverture encore
+très limitée (2 stations). L'**Argentine** a probablement un cadre équivalent (CC BY 2.5 AR, rapporté
+par plusieurs sources concordantes) mais smn.gob.ar bloque systématiquement le fetch automatisé (403)
+et n'a pas pu être confirmé. Le **Chili** publie ses données en accès public avec attribution demandée
+mais sans trancher explicitement l'usage commercial. Les **onze autres pays** (Mexique, Guatemala,
+Costa Rica, Cuba, République dominicaine, Venezuela, Équateur, Pérou, Bolivie, Paraguay, Brésil)
+n'ont **aucune source nationale confirmée comme réutilisable commercialement** — soit parce
+qu'aucun portail de données ouvertes n'existe (Guatemala, Cuba, Bolivie, Paraguay, Venezuela), soit
+parce que la licence est explicitement absente sur le jeu consulté (Pérou : « License Not Specified »
+malgré le nom « libre acceso » — un vrai piège ; Brésil : le jeu INMET le plus riche de la région,
+Normais 1991-2020, n'affiche aucune licence), soit parce que le jeu ou la page de licence n'a pas pu
+être ouvert par un agent automatisé (Mexique, République dominicaine, Équateur). Pour ces onze pays,
+le filet recommandé est le même que pour l'Europe : **Köppen-Geiger Beck et al. 2023 (CC BY 4.0)**
+pour `climateZone`, et **AgERA5 ou ERA5-Land (Copernicus, CC-BY)** calculés hors ligne pour les
+normales dérivées (Tn/Tx, jours de gel, degrés-jours base 10 °C). Les portails régionaux CIIFEN et
+CRC-SAS restent une piste d'inspiration mais aucune condition de licence n'a été trouvée. Détail et
+recommandation complète dans
+[docs/content/climate-data-notes.md](../../../../docs/content/climate-data-notes.md).
+
 ### Conclusion pratique (2026-09-18)
 
 **Aucune source unique** ne couvre proprement Europe + Canada hors ligne et sans serveur ; la
