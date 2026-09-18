@@ -2,7 +2,7 @@
 
 Domaine 13 — Living soil et no-till · niveau 2 (confirmé) · portée universelle (toute plante, bloc « pour le piment »)
 
-Donne la recette d'un mélange de sol vivant : une base organique (tourbe ou coco, compost), un élément d'aération (perlite, pouzzolane), des amendements pour l'azote, le phosphore, le potassium et le calcium/magnésium, et une part de biologie (lombricompost, inoculants). Forme : recette avec proportions par catégorie d'ingrédient.
+Recette de base pour un bac de piment, en volumes simples : un tiers compost ou lombricompost mûr, un tiers aération (perlite, pouzzolane, lave), un tiers tourbe ou coco ou terre, plus les amendements de fond (kelp, basalte, gypse, neem, luzerne, orge malté : doses en g/L du catalogue). Prévient que les recettes chiffrées par pied cube viennent du cannabis (cycle court, réamendé à chaque récolte) et sont trop riches pour un piment ; cuisson 10-15 jours sans dépasser 71 °C. Forme : recette avec quantités, puis étapes numérotées.
 
 ## Fiches brouillon (3)
 

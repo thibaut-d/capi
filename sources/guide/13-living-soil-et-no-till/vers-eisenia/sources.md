@@ -11,5 +11,19 @@
   · Droits : **réutilisable** (CC BY 2.0)
   · Ce qu'on y prend : 1 livre de vers rouges par pied carré de surface de bac pour démarrer.
 
+## Ajouts — recherche ciblée lot 1 (2026-09-18)
+
+- [The complete mitochondrial DNA sequences of two sibling species of lumbricid earthworms, *Eisenia fetida* and *Eisenia andrei*](https://pmc.ncbi.nlm.nih.gov/articles/PMC9848864/) — Csuzdi, Koo, Hong ; *ZooKeys*, 2022
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Ce qu'on y prend : confirmation scientifique que *Eisenia fetida* et *Eisenia andrei* sont deux espèces génétiquement distinctes (85,8 % de similarité nucléotidique hors régions non codantes), et non deux noms pour la même espèce comme on le lit souvent — utile pour une fiche précise sur « quel ver utiliser ».
+
+- [Top 5 Differences Between Eisenia fetida and Eisenia andrei](https://mimisworms.com/red-wigglers/top-5-differences-between-eisenia-fetida-and-eisenia-andrei/) — Mimis Worms (US), anglais, article (Samantha Flowers)
+  · Droits : **inspiration seule** (© 2026 Mimis Worms)
+  · Ce qu'on y prend : différences pratiques pour le choix — *E. fetida* rayures pâles façon tigre, plus tolérant aux conditions changeantes (bon pour débutant) ; *E. andrei* rouge uniforme, croissance et reproduction légèrement plus rapides en conditions stables ; les deux conviennent au lombricompostage domestique.
+
 ## Images
 - [File:Compost with earthworms (8261570159).jpg](https://commons.wikimedia.org/wiki/File:Compost_with_earthworms_(8261570159).jpg) — photo Wolfgang Berger · **Licence : CC BY 2.0**
+
+- [File:Eisenia foetida R.H. (3).JPG](https://commons.wikimedia.org/wiki/File:Eisenia_foetida_R.H._(3).JPG) — photo Rob Hille, 19/02/2014
+  · **Licence : CC BY-SA 3.0** (réutilisable avec attribution)
+  · Usage : gros plan d'un individu *Eisenia foetida* (= *fetida*), utile pour une fiche espèce d'identification.

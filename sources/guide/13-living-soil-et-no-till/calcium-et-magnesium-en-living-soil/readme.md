@@ -2,6 +2,6 @@
 
 Domaine 13 — Living soil et no-till · niveau 3 (expert) · portée universelle (toute plante, bloc « pour le piment »)
 
-Compare les sources de calcium et magnésium : gypse (calcium et soufre, sans effet sur le pH, utile en sol argileux), dolomie (calcium et magnésium, fait monter le pH, réservée aux sols acides), coquilles d'œufs (très lent, effet sur plusieurs années). Forme : tableau comparatif avec effet sur le pH.
+Ce que le calcium et le magnésium font dans un sol vivant (structure, chlorophylle, transport vers les fruits), d'où ils viennent (gypse, dolomie, coquilles d'huître, lombricompost, langbeinite) et comment lire un manque. Dit clairement qu'il n'existe pas de ratio Ca:Mg idéal à viser (le modèle des « ratios de saturation » n'a pas de preuve, Kopittke & Menzies 2007) : on apporte des quantités suffisantes de chacun. Forme : deux fiches élément côte à côte, puis liste des apports avec doses.
 
 *Aucune fiche brouillon pour cette page.*

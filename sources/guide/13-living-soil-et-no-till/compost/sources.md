@@ -14,6 +14,34 @@
   · Droits : **réutilisable** (CC BY 2.0)
   · Ce qu'on y prend : ratio 2:1 bruns/verts, test de l'éponge essorée pour l'humidité (40–60 %), tableau de dépannage (odeur, chauffe, nuisibles).
 
+### Lot 2 (2026-09-18) — amendements de la nature
+
+- [Municipal Yard Waste Composting — Composting Ingredients (Fact Sheet 2)](https://www.compost.css.cornell.edu/Factsheets/FS2.html) — Cornell Waste Management Institute, anglais, fiche technique (Tom Richard)
+  · Droits : **inspiration seule** (© Cornell University, citer auteur et source)
+  · Ce qu'on y prend : classement pratique des ingrédients (tontes 19:1, déchets alimentaires 15:1 comme accélérateurs riches en azote ; feuilles 40–80:1 comme matière carbonée lente) et l'exemple de mélange correcteur.
+
+### Lot 4 (2026-09-18) — suppression des maladies, thé de compost
+
+- [Garcia et al. 2004, *Bioresource Technology* 95(2):215-221](https://doi.org/10.1016/j.biortech.2004.02.006) — CEBAS-CSIC (Espagne), anglais, essai en laboratoire (microcosme)
+  · PubMed PMID 15246447 · Droits : **inspiration seule** (résumé lu via PubMed, © Elsevier)
+  · Ce qu'on y prend : sur poivron et pois, un compost **stabilisé** réduit les dégâts de *Pythium ultimum* de 63,8 % (témoin) à 24,7 %, et protège aussi contre *Phytophthora* sp. — un compost non mûr (boue simplement séchée) fait beaucoup moins bien (47,6 %). Preuve directe, sur poivron, que le degré de maturité du compost conditionne son effet suppresseur de maladie, pas seulement sa présence.
+  · Pages : « Compost », « Jaunissement en sol vivant : eau, biologie ou azote ? »
+
+- [Neher & Weicht 2018, *Journal of Visualized Experiments* 140](https://doi.org/10.3791/58767) — University of Vermont (US), anglais, protocole vidéo (méthode)
+  · PubMed PMID 30417880, PMC6235617 · Droits : **inspiration seule** (résumé lu via PubMed, © JoVE, pas de licence libre)
+  · Ce qu'on y prend : un test de compétition sur boîte de Pétri pour comparer la capacité de différents composts à ralentir *Rhizoctonia solani* — confirme méthodologiquement que « tous les composts ne se valent pas » contre les maladies fongiques du sol (corrèle avec *Fusarium*, *Phytophthora*, *Pythium*).
+  · Pages : « Compost »
+
+- [Chalker-Scott — « The Myth of Compost Tea Revisited »](https://s3.wp.wsu.edu/uploads/sites/403/2015/03/compost-tea-2.pdf) — Washington State University Extension (US), anglais, fiche horticole
+  · Droits : **inspiration seule** (PDF ouvert, texte non extrait automatiquement par l'outil ; contenu recoupé via une recherche web citant l'auteure et le titre exact)
+  · Ce qu'on y prend : Linda Chalker-Scott (horticultrice urbaine WSU, spécialiste des mythes de jardinage) conclut que la recherche **ne soutient pas** l'affirmation qu'un thé de compost artisanal, brassé de façon aérobie, supprime les maladies foliaires ou raciculaires de façon fiable.
+  · Pages : « Compost »
+
+- [Pavlis — « Dr. Elaine Ingham and The Soil Food Web School »](https://www.gardenmyths.com/dr-elaine-ingham-and-the-soil-food-web-school/) — gardenmyths.com, Robert Pavlis (horticulteur, auteur de livres de vulgarisation scientifique), anglais, article critique
+  · Droits : **inspiration seule** (© Garden Myths, aucune licence libre)
+  · Ce qu'on y prend : le thé de compost change la composition du microbiome du sol de l'ordre de **~1 %**, sans qu'on sache si c'est dans le bon sens ; le ratio champignons/bactéries n'est pas un levier universel prouvé (il découle plutôt de la végétation en place) ; la régénération complète d'un sol en une seule saison n'est pas soutenue par la littérature. À citer pour nuancer les affirmations les plus fortes du courant « soil food web » (Elaine Ingham) reprises par certains sites cannabis/living soil du catalogue.
+  · Pages : « Compost », « Vie biologique du sol »
+
 ## Documents (PDF)
 - [Backyard Composting Cheatsheet](https://rodaleinstitute.org/wp-content/uploads/Backyard-Composting-Cheatsheet-Rodale-Institute.pdf) — Rodale Institute, anglais
   · Droits : **inspiration seule** (© Rodale Institute)

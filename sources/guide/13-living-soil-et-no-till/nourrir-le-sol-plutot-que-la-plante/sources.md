@@ -1,0 +1,25 @@
+# Sources — Nourrir le sol plutôt que la plante
+
+Revue ciblée du 2026-09-18 (PubMed, CrossRef). Les publications suivantes sont détaillées dans
+`../rapport-carbone-azote/sources.md` et `../vermicompost/sources.md` ; reprises ici pour le message
+central de la page (« on nourrit le sol, pas la plante directement »).
+
+## Publications (niveau A)
+
+- [Geisseler et al. 2021, *Journal of Environmental Quality* 50(6):1325-1338](https://doi.org/10.1002/jeq2.20295) — UC Davis, anglais, modélisation (113 jeux de données)
+  · PubMed PMID 34664278 · Droits : **inspiration seule** (résumé lu via PubMed, © ASA-CSSA-SSSA)
+  · Ce qu'on y prend : preuve chiffrée du principe « anticiper les apports » du readme — un compost mûr ou un vermicompost libère moins de 10 % de son azote total en 100 jours, alors qu'un guano ou une farine de plumes en libèrent 60-70 % sur la même période. C'est la différence physique entre « nourrir le sol » (matières lentes, réserve) et « nourrir la plante » (matières rapides, proches d'un engrais minéral) — la page peut s'appuyer sur ce contraste chiffré plutôt que rester à l'image seule.
+  · Pages : « Nourrir le sol plutôt que la plante », « Rapport carbone / azote »
+
+- [Arancon et al. 2004, *Bioresource Technology* 93(2):139-144](https://doi.org/10.1016/j.biortech.2003.10.015) — Ohio State University, anglais, essai en serre
+  · PubMed PMID 15051075 · Droits : **inspiration seule** (résumé lu via PubMed, © Elsevier)
+  · Ce qu'on y prend : le gain de rendement du poivron sous vermicompost n'est pas corrélé à l'azote minéral disponible dans le substrat — illustre concrètement l'idée du readme que N-P-K « changent de forme » et que la vie du sol (structure, microbiome, substances de croissance) contribue au résultat indépendamment du taux d'azote brut.
+  · Pages : « Nourrir le sol plutôt que la plante »
+
+## Ce que ça change dans le plan
+
+Le message clé du readme (« le living soil libère les nutriments progressivement… N, P, K ne
+disparaissent pas, ils changent de forme ») est cohérent avec ces deux études. Le seul ajustement à
+apporter : ne pas laisser penser que la vitesse de libération est uniforme d'une matière à l'autre —
+elle va de quelques semaines (guano, farine de plumes, compost jeune) à plusieurs mois (vermicompost,
+compost mûr), ce qui justifie d'autant plus le principe d'anticipation déjà présent dans le plan.

@@ -363,7 +363,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Nourrir le sol plutôt que la plante ✎ · 1 · ★
 - Vie biologique du sol · 2 · ★
 - Construire un living soil ✎ · 2 · ★
-- Choisir le volume du bac · 2 · ★
+- Choisir le volume du bac · 2 · ★ — *le grand volume espace surtout les réamendements (KIS), pas seulement l'eau*
 - Démarrer un living soil · 2 · ★
 - Arroser un living soil ✎ · 1 · ★
 - La règle des 5–10 % d'arrosage ◆ · 1 · ★
@@ -410,7 +410,7 @@ Légende des listes : `Titre · niveau · portée`.
 - Living soil sur dalle béton · 2 · ★
 - Living soil en pleine terre · 2 · ★
 - No-till · 2 · ★
-- Sol vivant et hivernage : garder le même sol et la même plante ◇ · 2 · 🌶
+- Sol vivant et hivernage : garder le même sol et la même plante ◇ · 2 · 🌶 — *à trancher avec sources : la pratique piment dominante rempote en terreau neuf ; la page pose les deux options et leurs risques (recherche sol vivant du 2026-09-18)*
 - Sol vivant en intérieur : moucherons, humidité, odeurs ◇ · 1 · ★
 
 ### 2.14 Hydroponie
