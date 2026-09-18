@@ -8,6 +8,9 @@ Vues calculées sur les fiches variétés (docs/content/guide-plan.md §4) : jam
 | [Piments pour étagère basse](piments-pour-etagere-basse/readme.md) | `plant.heightCm.min ≤ 50` ou `traits.pruningTolerance = high`, tri hauteur |
 | [Piments pour lumière limitée](piments-pour-lumiere-limitee/readme.md) | `traits.lightNeed ∈ {low, medium}` |
 | [Piments pour saison courte](piments-pour-saison-courte/readme.md) | `traits.shortSeason ≥ medium`, tri `earliness` |
+| [Piments pour nuits fraîches (océanique, montagne)](piments-pour-nuits-fraiches-oceanique-montagne/readme.md) | `traits.coldTolerance ≥ medium` (tolérance aux nuits fraîches, variétale et continue — Rajametov 2021), tri `earliness` |
+| [Piments pour climat méditerranéen (chaleur et sécheresse)](piments-pour-climat-mediterraneen-chaleur-et-secheresse/readme.md) | `traits.heatTolerance ≥ medium` et `traits.droughtTolerance ≥ medium` |
+| [Piments pour jours longs et été court (nordique)](piments-pour-jours-longs-et-ete-court-nordique/readme.md) | `traits.shortSeason = high` et `scores.earliness ≥ 4` ; intro : « ce qui compte, c'est de fleurir avant août » |
 | [Piments pour gros bacs](piments-pour-gros-bacs/readme.md) | `plant.heightCm.max ≥ 100`, `scores.productivity ≥ 4` |
 | [Piments pour bonchi](piments-pour-bonchi/readme.md) | `traits.pruningTolerance = high`, `traits.perennial` |
 | [Piments qui supportent la sécheresse](piments-qui-supportent-la-secheresse/readme.md) | `traits.droughtTolerance ≥ medium` |

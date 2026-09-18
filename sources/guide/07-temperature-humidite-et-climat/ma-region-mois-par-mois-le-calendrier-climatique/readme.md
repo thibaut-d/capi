@@ -2,8 +2,8 @@
 
 Domaine 7 — Température, humidité et climat · niveau 1 (débutant, l'enfant) · portée piment
 
-*page calculée depuis `refs/climate-fr.json` et la position de l'utilisateur*
+*page calculée : zone climatique (carte Köppen-Geiger + altitude) et normales nationales ouvertes (`refs/climate/`) quand elles existent, sinon les dates de gel données par l'utilisateur*
 
-Page calculée qui affiche, mois par mois, les repères climatiques de la région de l'utilisateur : dates moyennes de dernière et première gelée, nombre de jours de gel, mois où les nuits dépassent 12-15 °C, degrés-jours cumulés (base 10 °C). Données embarquées : le CSV quotidien Météo-France sur data.gouv.fr (Licence Ouverte Etalab 2.0, usage commercial permis, station par jour) agrégé par nous en normales par station puis par département × bande d'altitude — les fiches FICHECLIM ne sont pas redistribuables. L'écart entre stations d'une même région est montré (Le Puy 104 jours de gel par an, Aurillac 71, Clermont-Ferrand 56). Message principal : un calendrier personnalisé plutôt que générique, avec sa source. Forme attendue : calendrier visuel mois par mois.
+Page calculée qui affiche, mois par mois, les repères climatiques de l'emplacement de l'utilisateur : sa zone (six zones du guide, trouvée depuis la position et l'altitude via la carte Köppen-Geiger, modifiable), dates moyennes de dernière et première gelée, jours de gel, mois où les nuits dépassent 12-15 °C, degrés-jours (base 10 °C). Données : normales nationales ouvertes quand elles existent (France : CSV Météo-France sur data.gouv.fr, Licence Ouverte Etalab 2.0 ; autres pays selon leur licence, voir refs/climate/), sinon les dates de gel saisies par l'utilisateur ; la station la plus proche et la source sont affichées. Forme : calendrier visuel mois par mois.
 
 *Aucune fiche brouillon pour cette page.*

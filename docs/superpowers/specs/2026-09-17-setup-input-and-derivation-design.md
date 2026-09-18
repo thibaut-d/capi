@@ -110,18 +110,20 @@ est du contenu : `content/refs/dli.json`.
 | Chemin | L'utilisateur donne | Dérivation |
 | --- | --- | --- |
 | dates connues | dernière gelée, première gelée | `seasonWindow` direct [measured] |
-| position de l'appareil | autorisation GPS, arrondie à ~10 km, **jamais transmise** | table `content/refs/climate-fr.json` : par département × bande d'altitude → dates de gelées typiques, semaines favorables, été chaud/tempéré, nuits fraîches [spec] |
-| code postal ou département | « 63 » | même table, altitude demandée à part (« ~800 m ») [spec] |
+| position de l'appareil | autorisation GPS, arrondie à ~10 km, **jamais transmise** | `climateZone` (six zones du guide : méditerranéen nord, océanique doux, tempéré continental, moyenne montagne, nordique continental, subarctique) dérivée de la carte Köppen-Geiger (Beck et al. 2018, CC BY, 1 km, embarquée en grille réduite) + altitude + latitude ; puis, quand elles existent, normales nationales ouvertes `content/refs/climate/<pays>.json` (station la plus proche) → dates de gelées typiques, jours de gel, mois à nuits > 12 °C, degrés-jours [spec] ; sinon la zone seule [estimated] |
+| code postal, ville ou région | « 63 », « Gand », « Québec » | même chaîne : centroïde → zone, altitude demandée à part (« ~800 m ») [spec] |
 | altitude | m | corrige la saison : −1 semaine par 150 m au-dessus de 400 m (règle à sourcer ; les normales par station donnent la vraie pente locale) |
 | exposition et protection | plein sud, mur, vent, serre (hauteur, ventilation, chauffée ?) | ajuste `tempRangeC` (mur sud +2 °C nuit ; serre froide : +3 semaines chaque bout de saison, surchauffe estivale signalée) [estimated] |
 | « je ne sais pas » | — | `unknown` ; le moteur ne juge pas la saison et le dit |
 
-Départ : la France par département × bande d'altitude. **Source retenue (2026-09-18)** : le CSV
+Le guide et le moteur raisonnent par **zone climatique**, pas par pays ni par région (décision du 2026-09-18 : aucune page régionale). La France sert de premier jeu de normales. **Source retenue (2026-09-18)** : le CSV
 quotidien « Données climatologiques de base » de Météo-France sur data.gouv.fr, Licence Ouverte
 Etalab 2.0 (réutilisation commerciale permise), station × jour ; un script du dépôt l'agrège en
 normales 1991-2020 par station (dates moyennes de dernière et première gelée, jours de gel, mois à
-nuits > 12 °C, degrés-jours base 10 °C) puis par département × bande d'altitude vers
-`climate-fr.json`, avec la station la plus proche affichée à l'utilisateur. Les fiches FICHECLIM
+nuits > 12 °C, degrés-jours base 10 °C) vers
+`refs/climate/fr.json`, avec la station la plus proche affichée à l'utilisateur ; les autres pays suivent le
+même format à partir de leurs données ouvertes (DWD, Met Office, AEMET, ECCC, NOAA… licences à
+vérifier une à une). Les fiches FICHECLIM
 de Météo-France ne sont pas redistribuables et Infoclimat restreint l'usage commercial : ni l'une
 ni l'autre n'est embarquée. L'écart intra-régional est réel (Le Puy 104 jours de gel par an,
 Aurillac 71, Clermont-Ferrand 56) : la bande d'altitude n'est pas facultative. Une source en ligne
@@ -164,7 +166,7 @@ brutes : ils gardent la forme et l'unité d'origine. Trois ajouts au schéma :
 
 Les **référentiels** sont du contenu validé en CI : `content/refs/media.json` (produits →
 catégorie + composition), `content/refs/lamps.json` (modèles → W, η, couverture, PPFD),
-`content/refs/dli.json` (DLI mensuel par latitude), `content/refs/climate-fr.json` (département ×
+`content/refs/dli.json` (DLI mensuel par latitude), `content/refs/climate/<pays>.json` (zone ×
 altitude → saison), `content/refs/ingredients.json` (ingrédients de mélange → propriétés). Ils
 grandissent par ajout ; une entrée cite sa source.
 

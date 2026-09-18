@@ -1,6 +1,6 @@
 # Plan officiel du guide de la culture des piments
 
-Version 1.3 — 2026-09-18 (v1.0 le 2026-09-17 ; v1.1 intègre la [revue des sources](sources-catalogue.md), ajouts marqués ◆ ; v1.2 complète les modes de culture exotiques, ajouts marqués ◇ ; v1.3 comble les trous révélés par le tri des [fiches brouillon](draft-cards-inventory.md), ajouts marqués ◈). Document de référence pour `content/pages/`, `content/paths/` et
+Version 1.4 — 2026-09-18 (v1.3 le même jour ; v1.4 ajoute la typologie des zones climatiques à la place de toute page régionale, marquée ◈ ; v1.0 le 2026-09-17 ; v1.1 intègre la [revue des sources](sources-catalogue.md), ajouts marqués ◆ ; v1.2 complète les modes de culture exotiques, ajouts marqués ◇ ; v1.3 comble les trous révélés par le tri des [fiches brouillon](draft-cards-inventory.md), ajouts marqués ◈). Document de référence pour `content/pages/`, `content/paths/` et
 `content/collections/`. Retravaillé à partir du plan en 32 rubriques (fichier `ideas/catalogue_organisation_ideas.md`, supprimé le 2026-09-18 après intégration)
 du propriétaire, du plan en 21 chapitres (obsolète) et de la [lecture critique](knowledge-base-organisation.md).
 Il se conforme à la [vision](../product/vision.md) : le guide est un livre secondaire par rapport au
@@ -211,8 +211,15 @@ Légende des listes : `Titre · niveau · portée`.
 - Après un gel : la plante est-elle perdue ? ◇ · 1 · ★
 - Dernières gelées · 1 · ★
 - Altitude et saison · 2 · ★
-- Ma région mois par mois : le calendrier climatique ◈ ✎ · 1 · 🌶 — *page calculée depuis `refs/climate-fr.json` et la position de l'utilisateur*
-- Réussir le piment en climat frais : les règles d'or ◈ ✎ · 1 · 🌶
+- Les zones de culture du piment en Europe et au Canada : six climats ◈ · 1 · 🌶 — *La typologie du guide, à la place de toute page régionale : méditerranéen nord, océanique doux, tempéré continental, moyenne montagne, nordique continental, subarctique — chacune définie par ses jours sans gel, ses nuits d'été, sa lumière et sa chaleur ; l'app classe l'emplacement depuis sa position et son altitude*
+- Cultiver en climat méditerranéen nord (sud de la France, Italie, Espagne) ◈ · 1 · 🌶 — *180-220 jours sans gel, étés au-dessus de 30 °C, sécheresse : le problème n'est pas la saison mais la chaleur (coup de soleil, chute des fleurs au-dessus de 32 °C, pourriture apicale), l'eau et l'ombrage de juillet ; hivernage dehors possible sous protection, deux vagues de récolte*
+- Cultiver en climat océanique doux (Bretagne, Angleterre, Belgique, Pays basque) ◈ · 1 · 🌶 — *Longue saison sans gel mais étés frais et humides, nuits à 12-15 °C, lumière modeste : ce qui manque, c'est la chaleur, pas les semaines — mur au sud, serre froide ou tunnel, variétés tolérantes aux nuits fraîches, vigilance mildiou et botrytis*
+- Cultiver en climat tempéré continental (Île-de-France, Alsace, Allemagne, Suisse, Autriche) ◈ · 1 · 🌶 — *150-190 jours sans gel, étés chauds, gelées tardives : la saison courte classique — semer tôt en intérieur, planter quand le sol atteint 15-16 °C, protéger au départ, récolter avant la première gelée*
+- Cultiver en moyenne montagne (Massif central, Vosges, Jura, Préalpes) ◈ · 1 · 🌶 — *100-140 jours sans gel et des nuits fraîches tout l'été : cloche et tunnel, pots qu'on rentre, variétés précoces et tolérantes aux nuits fraîches, murs et masse thermique ; les jours de gel doublent d'une station à l'autre d'une même région (Le Puy 104, Clermont 56)*
+- Cultiver en climat nordique continental (Scandinavie du sud, Baltique, Québec, Ontario) ◈ · 1 · 🌶 — *100-150 jours sans gel mais des jours très longs et un été chaud : démarrage très précoce en intérieur, serre courante, croissance estivale rapide, récolte concentrée — le modèle Fatalii et les guides de l'Ontario*
+- Cultiver en climat subarctique (nord de la Finlande et de la Norvège, Alaska) ◈ · 2 · 🌶 — *Moins de 100 jours sans gel : le piment se cultive en intérieur ou en serre, dehors seulement en pot par beau temps ; les variétés très précoces et compactes, la lumière d'appoint et le retour à l'intérieur en fin d'été*
+- Ma région mois par mois : le calendrier climatique ◈ ✎ · 1 · 🌶 — *page calculée : zone climatique (carte Köppen-Geiger + altitude) et normales nationales ouvertes (`refs/climate/`) quand elles existent, sinon les dates de gel données par l'utilisateur*
+- Réussir le piment en climat frais : les règles d'or ◈ ✎ · 1 · 🌶 — *vaut pour les zones océanique, montagne, nordique et subarctique*
 
 ### 2.8 Eau et arrosage
 
@@ -930,6 +937,9 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | Piments pour étagère basse | `plant.heightCm.min ≤ 50` ou `traits.pruningTolerance = high`, tri hauteur |
 | Piments pour lumière limitée | `traits.lightNeed ∈ {low, medium}` |
 | Piments pour saison courte | `traits.shortSeason ≥ medium`, tri `earliness` |
+| Piments pour nuits fraîches (océanique, montagne) ◈ | `traits.coldTolerance ≥ medium` (tolérance aux nuits fraîches, variétale et continue — Rajametov 2021), tri `earliness` |
+| Piments pour climat méditerranéen (chaleur et sécheresse) ◈ | `traits.heatTolerance ≥ medium` et `traits.droughtTolerance ≥ medium` |
+| Piments pour jours longs et été court (nordique) ◈ | `traits.shortSeason = high` et `scores.earliness ≥ 4` ; intro : « ce qui compte, c'est de fleurir avant août » |
 | Piments pour gros bacs | `plant.heightCm.max ≥ 100`, `scores.productivity ≥ 4` |
 | Piments pour bonchi | `traits.pruningTolerance = high`, `traits.perennial` |
 | Piments qui supportent la sécheresse | `traits.droughtTolerance ≥ medium` |
@@ -983,7 +993,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | **4 — Les setups du propriétaire** | parcours Étagère LED, Coco, Baie vitrée, Bac et pot dehors, Pleine terre climat tempéré, Peu d'arrosage — on écrit ce qu'on peut vérifier | 60 |
 | **5 — Le reste** | par demande, par saison, par retour des utilisateurs | ≈ 450 |
 
-Total de l'inventaire : **718 pages** et **60 termes**. Le lot 1 conditionne le verdict
+Total de l'inventaire : **725 pages** et **60 termes**. Le lot 1 conditionne le verdict
 expliqué et « ce qui manque pour affiner » ; il précède toute fiche variété au-delà de la première.
 
 ## 7. Outils de l'app (pas des pages)
