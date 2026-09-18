@@ -1,4 +1,4 @@
-# Cultiver en climat continental à été chaud et court (Québec, Ontario, Minnesota)
+# Cultiver en climat continental à été chaud et court (Montréal, Ontario, Grands Lacs, Minnesota)
 
 Domaine 7 — Température, humidité et climat · niveau 1 (débutant, l'enfant) · portée piment
 

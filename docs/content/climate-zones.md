@@ -1,6 +1,6 @@
 # Zones climatiques du guide : la typologie affinée
 
-Version 2 — 2026-09-18. Remplace la typologie en six zones du même jour. Fondée sur deux notes :
+Version 3 — 2026-09-18 (v2 le même jour : neuf zones sur les villes européennes ; v3 : dix zones après extension à 53 villes du Canada et des États-Unis). Fondée sur deux notes :
 [climate-typology-notes.md](climate-typology-notes.md) (systèmes de zonage, seuils du piment) et
 [climate-reference-cities.md](climate-reference-cities.md) (50 villes de référence chiffrées,
 [CSV](climate-reference-cities.csv)). Sources de données embarquables :
@@ -49,10 +49,16 @@ plantation, OSU EM 9305 — unités à revérifier dans la source, qui travaille
 
 | Case | GDD10 avril-octobre | Tn juillet | Ce que ça impose |
 | --- | --- | --- | --- |
-| **E1 — Été chaud** | ≥ 2 000 | ≥ 19 °C | toute variété, y compris tardives et *C. chinense* ; le problème devient la chaleur (> 32-35 °C) et l'eau |
-| **E2 — Été tempéré** | 1 250-2 000 | 13-18 °C | précoces et mi-saison (60-85 jours après plantation) ; tardives seulement sous abri ou en pot rentré |
-| **E3 — Été court ou frais** | 700-1 250 | 12-14,5 °C | précoces seulement (≤ 70 jours), abri fortement conseillé, fruits récoltés verts en fin de saison |
-| **E4 — Été insuffisant** | < 700 | < 12 °C | intérieur ou serre ; dehors en pot par beau temps seulement |
+| **E1 — Été chaud** | ≥ 2 000, ou ≥ 1 800 avec Tn juillet ≥ 19 °C | typiquement ≥ 19 °C (Sacramento : 15) | toute variété, y compris tardives et *C. chinense* ; le problème devient la chaleur (> 32-35 °C) et l'eau |
+| **E2 — Été tempéré** | 1 250-2 000 | typiquement 13-18 °C | précoces et mi-saison (60-85 jours après plantation) ; tardives seulement sous abri ou en pot rentré |
+| **E3 — Été court ou frais** | 700-1 250 | typiquement 12-15 °C | précoces seulement (≤ 70 jours), abri fortement conseillé, fruits récoltés verts en fin de saison |
+| **E4 — Été insuffisant** | < 700, ou < 1 000 avec Tn juillet < 12 °C | < 12 °C | intérieur ou serre ; dehors en pot par beau temps seulement |
+
+La température des nuits de juillet ne fait pas la case (révision du 2026-09-18 après les villes
+nord-américaines : Sacramento mûrit tout avec des nuits à 15 °C grâce à ses journées à 33 °C) ; elle
+est un **modificateur** : « nuits fraîches » sous 15 °C (nouaison plus lente, fruits déformés,
+choisir des variétés tolérantes), « nuits chaudes » à partir de 21 °C (pollen stérile au-dessus de
+24 °C la nuit, Ontario).
 
 Sous-cas de E2/E3 : **« chaud mais court »** (Tn juillet ≥ 16 °C mais < 160 jours sans gel :
 Québec, Ontario, Minnesota) — précoces mais vigoureuses, croissance rapide, tunnel qui multiplie le
@@ -68,7 +74,7 @@ pots sombres.
 | **H1 — Gel modéré** | −5 à +5 °C | rentrer les pots (véranda hors gel suffit) ou cultiver en annuelle ; pleine terre = annuelle |
 | **H2 — Hiver rigoureux** | < −5 °C | rentrer obligatoire, en intérieur chauffé et éclairé ; la saison dehors est bornée par deux gels francs |
 
-## 3. Les neuf zones du guide
+## 3. Les dix zones du guide
 
 Une zone = une case été × une case hiver × ses modificateurs, avec un nom que l'utilisateur
 reconnaît. Exemples tirés du jeu de villes.
@@ -76,14 +82,15 @@ reconnaît. Exemples tirés du jeu de villes.
 | # | Zone | Cases | Villes de référence | Le problème du piment |
 | --- | --- | --- | --- | --- |
 | 1 | **Méditerranéen littoral** | E1 × H0 | Nice, Palerme, Athènes, Split, Malaga | chaleur, eau, coup de soleil ; hivernage dehors possible |
-| 2 | **Méditerranéen intérieur et subtropical humide** | E1 × H1 | Marseille, Rome, Barcelone, Madrid (steppique : eau), Milan, Bologne (plaine du Pô : brouillard, hiver froid) | été chaud, mais gel l'hiver : rentrer ou annuelle ; Pô = humidité |
-| 3 | **Océanique à été doux** | E2 × H1, humide | Bordeaux, Biarritz, Saint-Jacques, Nantes | précoces et mi-saison ; humidité et maladies ; Espelette est ici |
-| 4 | **Tempéré de plaine** | E2 × H1 | Paris, Lyon, Strasbourg, Francfort, Prague, Clermont-Ferrand, Chambéry ; variante continentale sèche : Vienne, Budapest, Belgrade, Bucarest | la saison courte classique : sol à 15-16 °C, gelées tardives, récolte avant la première gelée |
-| 5 | **Océanique frais** | E3 × H1, humide, « long mais frais » | Brest, Plymouth, Dublin, Amsterdam, Bruxelles, Copenhague, Londres (1 131) | la chaleur manque : abri passif, mur, précoces tolérantes aux nuits fraîches |
-| 6 | **Moyenne montagne** | E3 × H1-H2, altitude | Le Puy, Aurillac, Épinal, Innsbruck, Munich (plateau bavarois, 520 m), Gap (1 369 mais nuits à 13,8 °C) | nuits fraîches tout l'été, gel tardif : cloche, tunnel, pots, précoces ; écarts énormes entre stations |
-| 7 | **Continental à été chaud et court** | E2 « chaud mais court » × H2, jours longs | Montréal, Québec, Ottawa, Toronto, Minneapolis, Burlington ; en Europe seulement Kiev et l'est | démarrage très précoce, plantation 14 j après le gel, tunnel ×3-6, précoces vigoureuses |
-| 8 | **Nordique** | E3 × H2, jours longs | Helsinki, Stockholm, Oslo, Varsovie, Tallinn, Winnipeg, Berlin (limite) | été court et frais, jours de 17-19 h : serre courante, précoces seulement, modèle Fatalii |
-| 9 | **Subarctique et subpolaire** | E4 × H1-H2 | Rovaniemi, Tromsø, Fairbanks, Anchorage, Whitehorse, Reykjavik, Inverness | intérieur ou serre ; dehors en pot par beau temps ; jamais de pleine terre |
+| 2 | **Subtropical humide et méditerranéen intérieur** | E1 × H1 | Marseille, Rome, Barcelone, Madrid (steppique : eau), Milan, Bologne (plaine du Pô) ; New York, Philadelphie, Washington, Sacramento, Albuquerque ; variante chaude : Atlanta, Charlotte, Raleigh, Nashville | été chaud, mais gel l'hiver : rentrer ou annuelle ; humidité (Pô, côte est) ou eau (Madrid, Sacramento) |
+| 3 | **Océanique à été doux** | E2 × H1, humide | Bordeaux, Biarritz, Saint-Jacques, Nantes ; Portland (Oregon) | précoces et mi-saison ; humidité et maladies ; Espelette est ici |
+| 4 | **Tempéré de plaine** | E2 × H1 | Paris, Lyon, Strasbourg, Francfort, Prague, Clermont-Ferrand, Chambéry, Boston ; variante continentale sèche : Vienne, Budapest, Belgrade, Bucarest, Boise | la saison courte classique : sol à 15-16 °C, gelées tardives, récolte avant la première gelée |
+| 5 | **Océanique frais** | E3 × H0-H1, humide, « long mais frais » | Brest, Plymouth, Dublin, Amsterdam, Bruxelles, Copenhague, Londres ; Seattle, Vancouver, Victoria, San Francisco (E3 × H0, le cas extrême) | la chaleur manque : abri passif, mur, précoces tolérantes aux nuits fraîches |
+| 6 | **Moyenne montagne** | E3 × H1-H2, altitude | Le Puy, Aurillac, Épinal, Innsbruck, Munich (plateau bavarois, 520 m), Gap (1 369 mais nuits à 13,8 °C) ; Kelowna, Spokane (plateaux secs à nuits fraîches) | nuits fraîches tout l'été, gel tardif : cloche, tunnel, pots, précoces ; écarts énormes entre stations |
+| 7 | **Continental à été chaud et court** | E2 × H2 | Montréal, Ottawa, Toronto, Minneapolis, Burlington, Detroit, Cleveland, Milwaukee, Pittsburgh, Buffalo, Billings, Denver (1 600 m) ; en Europe seulement Kiev et l'est | démarrage très précoce, plantation 14 j après le gel, tunnel ×3-6, précoces vigoureuses |
+| 8 | **Nordique et continental frais** | E3 × H2 (jours longs en Scandinavie) | Helsinki, Stockholm, Oslo, Varsovie, Tallinn, Berlin (limite) ; Winnipeg, Regina, Saskatoon, Edmonton, Québec, Halifax, Fargo, Duluth, Portland (Maine) | été court et frais, jours de 17-19 h : serre courante, précoces seulement, modèle Fatalii |
+| 9 | **Subarctique et subpolaire** | E4 × H1-H2 | Rovaniemi, Tromsø, Fairbanks, Anchorage, Whitehorse, Reykjavik, Inverness ; Calgary (1 045 m), Thunder Bay, St. John's, Yellowknife | intérieur ou serre ; dehors en pot par beau temps ; jamais de pleine terre |
+| 10 | **Continental à été chaud** | E1 × H2 | Chicago, Kansas City, St. Louis, Omaha, Salt Lake City ; en Europe : sud de l'Ukraine, nord de la Bulgarie (à vérifier) | toute variété mûrit dehors (nuits 20-22 °C), mais rentrer obligatoire en intérieur chauffé ; gel jusqu'en avril, dès octobre |
 
 Ce que la version 1 mélangeait : « tempéré continental » réunissait Paris (Cfb, hiver doux) et
 Munich/Prague (limite Dfb) — même case été, ils restent ensemble ; « nordique continental » réunissait
@@ -92,9 +99,10 @@ Nice (hors gel) et Milan (gel, brouillard) — séparés en 1 et 2 ; « océaniq
 Bordeaux (E2) et Brest (E3) — séparés en 3 et 5 ; « subarctique » incluait Reykjavik et Inverness,
 qui sont subpolaires océaniques (hiver doux, été insuffisant) — même case, nom élargi.
 
-Hors périmètre, à signaler sans page : Canaries, Andalousie littorale, Californie (E1 × H0 sans
-saison courte) ; steppes intérieures (Madrid, Anatolie : E1 avec contrainte hydrique) traitées dans
-la zone 2 avec un mot sur l'eau.
+Hors périmètre, à signaler sans page : Canaries, Andalousie littorale, Los Angeles et San Diego
+(E1 × H0 : zone 1 sans saison courte), Houston, La Nouvelle-Orléans, Miami, Dallas, Phoenix, Las
+Vegas (subtropical chaud, tropical, désert) ; steppes intérieures (Madrid, Anatolie, Albuquerque :
+E1 avec contrainte hydrique) traitées dans la zone 2 avec un mot sur l'eau.
 
 ## 4. Comment l'app classe un emplacement
 

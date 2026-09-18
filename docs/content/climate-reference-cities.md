@@ -279,3 +279,91 @@ en E3** — cohérent avec la pratique (serre recommandée à Londres et en Bavi
 tombe sous 700 mais garde deux mois de nuits ≥ 12 °C et reste E3 par la règle « GDD ≥ 700 ou Tn
 juillet ≥ 12 » ; Anchorage (394) rejoint franchement E4 ; Winnipeg monte à 910 (son été continental
 court mais net) ; Gap monte à 1 369 mais avec des nuits à 13,8 °C reste une ville de montagne.
+
+## Extension au Canada et aux États-Unis (2026-09-18)
+
+53 villes ajoutées, mêmes métriques, douze moyennes mensuelles des tableaux Wikipédia (normales
+1991-2020 ECCC / NOAA, tables en °F converties). Elles testent la typologie hors d'Europe et font
+apparaître des combinaisons que l'Europe ne montre pas.
+
+| Ville | Pays | GDD10 | mois Tn ≥ 12 | Tn juil. | Tx juil. | Tn mois froid | Cases | Modificateurs | Zone | Remarque |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Yellowknife | CA | 474 | 1 | 12.6 | 21.5 | -29.4 | E4 × H2 | — | 9 Subarctique et subpolaire |  |
+| St. John's | CA | 496 | 1 | 11.2 | 20.9 | -8.4 | E4 × H2 | — | 9 Subarctique et subpolaire |  |
+| Calgary | CA | 562 | 0 | 10.2 | 23.5 | -13.5 | E4 × H2 | — | 9 Subarctique et subpolaire | E4 malgré 51° N : altitude 1 045 m, chinook |
+| Thunder Bay | CA | 684 | 0 | 11 | 24.9 | -19.2 | E4 × H2 | — | 9 Subarctique et subpolaire | E4 limite |
+| Edmonton | CA | 743 | 1 | 12.6 | 23.5 | -14.7 | E3 × H2 | nuits fraîches | 8 Nordique et continental frais |  |
+| Regina | CA | 792 | 0 | 11.6 | 25.6 | -20 | E4 × H2 | — | 8 Nordique et continental frais | nuits < 12 °C |
+| Victoria (BC) | CA | 796 | 1 | 11.9 | 20.6 | 3.6 | E4 × H1 | — | 5 Océanique frais | nuits fraîches, gel rare |
+| Québec | CA | 850 | 2 | 13.5 | 25.9 | -17.7 | E3 × H2 | nuits fraîches | 8 Nordique et continental frais |  |
+| Duluth | US | 856 | 2 | 14.4 | 24.5 | -14.6 | E3 × H2 | nuits fraîches | 8 Nordique et continental frais |  |
+| Saskatoon | CA | 862 | 1 | 12.6 | 25.3 | -19 | E3 × H2 | nuits fraîches | 8 Nordique et continental frais |  |
+| Halifax | CA | 886 | 2 | 14.2 | 24.2 | -10.1 | E3 × H2 | nuits fraîches | 8 Nordique et continental frais | maritime : hiver −10 mais été frais |
+| Vancouver | CA | 941 | 2 | 13.9 | 22.4 | 1.2 | E3 × H1 | nuits fraîches | 5 Océanique frais |  |
+| Kelowna | CA | 997 | 0 | 11.3 | 28.5 | -6.3 | E4 × H2 | — | 6 Moyenne montagne | vallée : journées chaudes, nuits 11 °C |
+| Ottawa | CA | 1192 | 3 | 15.4 | 27 | -14.3 | E3 × H2 | — | 7 Continental à été chaud et court | GDD 1 192 : limite E3/E2, hiver −14 |
+| Portland (ME) | US | 1201 | 3 | 16.2 | 26.4 | -9.1 | E3 × H2 | — | 8 Nordique et continental frais | E3 limite (1 201) |
+| Spokane | US | 1205 | 2 | 14.2 | 29.1 | -4.3 | E3 × H1 | nuits fraîches | 6 Moyenne montagne | plateau sec, nuits 14 °C |
+| San Francisco | US | 1205 | 4 | 12.4 | 19.1 | 8.1 | E3 × H0 | nuits fraîches | 5 Océanique frais | E3 × H0 : long mais frais, hivernage dehors possible — le cas extrême |
+| Seattle | US | 1222 | 3 | 13.8 | 25.2 | 2.8 | E3 × H1 | nuits fraîches | 5 Océanique frais |  |
+| Fargo | US | 1241 | 3 | 15.2 | 27.8 | -17.1 | E3 × H2 | — | 8 Nordique et continental frais | E3 limite (1 241), hiver −17 |
+| Billings | US | 1297 | 2 | 15.2 | 30.7 | -7.8 | E2 × H2 | — | 7 Continental à été chaud et court |  |
+| Buffalo | US | 1394 | 4 | 17.3 | 26.8 | -7.2 | E2 × H2 | — | 7 Continental à été chaud et court |  |
+| Burlington (VT) | US | 1397 | 3 | 16.9 | 28 | -10.6 | E2 × H2 | — | 7 Continental à été chaud et court |  |
+| Portland (OR) | US | 1501 | 4 | 14.7 | 27.7 | 2.3 | E2 × H1 | nuits fraîches | 3 Océanique à été doux |  |
+| Milwaukee | US | 1501 | 4 | 18.2 | 27.7 | -8.2 | E2 × H2 | — | 7 Continental à été chaud et court |  |
+| Boston | US | 1596 | 4 | 18.9 | 27.8 | -4.9 | E2 × H1 | — | 4 Tempéré de plaine | E2 haut × H1 |
+| Detroit | US | 1611 | 4 | 18 | 28.7 | -7.1 | E2 × H2 | — | 7 Continental à été chaud et court |  |
+| Pittsburgh | US | 1623 | 4 | 17.4 | 28.3 | -5.9 | E2 × H2 | — | 7 Continental à été chaud et court |  |
+| Denver | US | 1709 | 3 | 16.6 | 33 | -6.3 | E2 × H2 | — | 7 Continental à été chaud et court | E2 × H2 à 1 600 m, journées chaudes |
+| Cleveland | US | 1715 | 4 | 18.5 | 28.7 | -5.4 | E2 × H2 | — | 7 Continental à été chaud et court | E2 haut |
+| Boise | US | 1726 | 3 | 16.6 | 33.7 | -3.7 | E2 × H1 | — | 4 Tempéré de plaine | variante sèche |
+| Chicago | US | 1862 | 4 | 20.1 | 29.6 | -6.9 | E1 × H2 | — | 10 Continental à été chaud | E1 par les nuits (20 °C) malgré 1 862 |
+| Omaha | US | 1972 | 4 | 20 | 31.2 | -9.3 | E1 × H2 | — | 10 Continental à été chaud |  |
+| Salt Lake City | US | 2014 | 4 | 20.1 | 34.4 | -4.3 | E1 × H1 | — | 10 Continental à été chaud | E1 limite (2 014) × H1 limite (−4,3) |
+| New York | US | 2037 | 5 | 21.2 | 29.4 | -2.3 | E1 × H1 | nuits chaudes | 2 Subtropical humide et méditerranéen intérieur | subtropical humide |
+| Philadelphie | US | 2143 | 5 | 20.9 | 31 | -3.3 | E1 × H1 | — | 2 Subtropical humide et méditerranéen intérieur | subtropical humide |
+| San Diego | US | 2175 | 9 | 18.9 | 24.1 | 9.9 | E1 × H0 | — | 1 Méditerranéen littoral |  |
+| Albuquerque | US | 2271 | 4 | 19.2 | 32.9 | -3.1 | E1 × H1 | — | 2 Subtropical humide et méditerranéen intérieur | haute altitude sèche |
+| Sacramento | US | 2314 | 4 | 15.1 | 33.7 | 3.6 | E1 × H1 | — | 2 Subtropical humide et méditerranéen intérieur | E1 par la somme de chaleur, nuits 15 °C : grande amplitude |
+| Nashville | US | 2357 | 5 | 19.4 | 32.2 | -2.7 | E1 × H1 | — | 2 Subtropical humide et méditerranéen intérieur | subtropical chaud |
+| Kansas City | US | 2363 | 5 | 22.2 | 32.3 | -5.4 | E1 × H2 | nuits chaudes | 10 Continental à été chaud |  |
+| Los Angeles | US | 2371 | 7 | 18.2 | 27.8 | 9 | E1 × H0 | — | 1 Méditerranéen littoral |  |
+| St. Louis | US | 2397 | 5 | 21.7 | 32 | -4.6 | E1 × H1 | nuits chaudes | 10 Continental à été chaud | H1 limite |
+| Washington | US | 2470 | 5 | 22.4 | 32 | -1.1 | E1 × H1 | nuits chaudes | 2 Subtropical humide et méditerranéen intérieur | subtropical humide |
+| Raleigh | US | 2546 | 5 | 21.2 | 32.7 | -0.1 | E1 × H1 | nuits chaudes | 2 Subtropical humide et méditerranéen intérieur | subtropical chaud |
+| Charlotte | US | 2552 | 5 | 21.1 | 32.4 | -0.1 | E1 × H1 | nuits chaudes | 2 Subtropical humide et méditerranéen intérieur | subtropical chaud |
+| Oklahoma City | US | 2562 | 5 | 21.3 | 33.9 | -2.8 | E1 × H1 | nuits chaudes | 2 Subtropical humide et méditerranéen intérieur | subtropical chaud, H1 |
+| Atlanta | US | 2772 | 6 | 22.1 | 32.3 | 2 | E1 × H1 | nuits chaudes | 2 Subtropical humide et méditerranéen intérieur | subtropical chaud |
+| Dallas | US | 3390 | 7 | 25.4 | 36.1 | 3.3 | E1 × H1 | nuits chaudes | hors périmètre | hors périmètre : subtropical chaud sans saison courte |
+| La Nouvelle-Orléans | US | 3413 | 9 | 24.7 | 33 | 7.8 | E1 × H0 | nuits chaudes | hors périmètre | hors périmètre |
+| Houston | US | 3484 | 9 | 24.8 | 33.8 | 7.8 | E1 × H0 | nuits chaudes | hors périmètre | hors périmètre |
+| Miami | US | 3749 | 12 | 25.3 | 32.6 | 16.1 | E1 × H0 | nuits chaudes | hors périmètre | hors périmètre : tropical |
+| Las Vegas | US | 3767 | 7 | 27.8 | 40.3 | 4.2 | E1 × H1 | nuits chaudes | hors périmètre | hors périmètre : désert |
+| Phoenix | US | 4304 | 9 | 29.2 | 41.4 | 7.4 | E1 × H0 | nuits chaudes | hors périmètre | hors périmètre : désert |
+
+Ce que l'Amérique du Nord ajoute :
+
+- **Une combinaison absente d'Europe : été chaud × hiver rigoureux** (E1 × H2) — Chicago (nuits de
+  juillet 20 °C, janvier −7), Kansas City (22 / −5), St. Louis, Omaha, Salt Lake City. Toute variété
+  mûrit dehors, mais le plant se rentre obligatoirement en intérieur chauffé : c'est une **dixième
+  zone, « continental à été chaud »**, qui n'a pas d'équivalent européen (au mieux le sud de l'Ukraine
+  et le nord de la Bulgarie).
+- **La nuit de juillet n'est pas un critère de case, c'est un modificateur.** Sacramento (GDD 2 314,
+  nuits 15 °C) et Boise (1 726, nuits 16,6) ont des journées à 33 °C : la somme de chaleur suffit à
+  tout faire mûrir, les nuits fraîches jouent sur la nouaison et la forme des fruits, pas sur la
+  case. À l'inverse, Chicago atteint E1 par ses nuits à 20 °C malgré 1 862 GDD (avril froid). Règle
+  révisée : E1 = GDD ≥ 2 000, ou GDD ≥ 1 800 avec Tn juillet ≥ 19 °C ; « nuits fraîches » = Tn
+  juillet < 15 °C, « nuits chaudes » = ≥ 21 °C.
+- **Le sous-cas « chaud mais court » est confirmé et peuplé** : Detroit, Cleveland, Milwaukee,
+  Pittsburgh, Buffalo, Burlington, Billings, Denver (à 1 600 m), Ottawa (limite) — E2 × H2 partout.
+- **San Francisco est le cas extrême du « long mais frais »** : E3 × H0 — jamais de gel, mais des
+  nuits de juillet à 12,4 °C et 1 205 GDD ; le piment y est réputé difficile. La zone océanique
+  fraîche admet donc un hiver H0.
+- **Les Prairies et l'Est canadien** (Regina, Saskatoon, Edmonton, Winnipeg, Québec, Halifax,
+  Fargo, Duluth, Portland ME) sont E3 × H2 sans les jours longs scandinaves : la zone 8 devient
+  « nordique et continental frais ». Calgary (562, nuits 10 °C à 1 045 m), Thunder Bay, St. John's
+  et Yellowknife sont E4.
+- **Hors périmètre** (ni saison courte ni hiver) : Houston, La Nouvelle-Orléans, Miami, Dallas,
+  Phoenix, Las Vegas ; le Sud-Est subtropical (Atlanta, Charlotte, Raleigh, Nashville, Oklahoma City)
+  est E1 × H1 et rejoint la zone 2, dont le nom s'élargit à « subtropical humide ».
