@@ -135,7 +135,7 @@ existe ; rien n'est affiché vide.
 
 | # | Section | Image | Contenu | Bornes |
 | --- | --- | --- | --- | --- |
-| 1 | **Héros** | photo héros | nom en très grand, espèce en petit, accroche manuscrite, badge de particularité | 1 image, 1 accroche, 1 badge |
+| 1 | **Héros** | photo héros (pastille **CC** discrète et cliquable : auteur, licence, lien — sur chaque image de la fiche) | nom en très grand, espèce en petit, sous-titre, accroche manuscrite, badge de particularité | 1 image, 1 accroche, 1 badge |
 | 2 | **Identité** | — | 4 cartes : espèce · origine · créée par (ou « type traditionnel ») · particularité ; + une ligne **statut** : « Courante — 7 semenciers » / « Spécialité de Tummelsta » / « Rare » | 4 cartes + 1 ligne |
 | 3 | **Le piment** (notes) | — | 2 lignes : ❤️ goût, 🌶 force (avec son ancre : « comme un cayenne ») — picto, libellé, 5 pictos, note, microphrase | 2 lignes |
 | 3 bis | **La culture** (notes) | — | 5 lignes : ⚡ précocité, 🌱 facilité, 🧺 productivité, 🪴 petit pot (volume racinaire), ✂️ **taillé court** (reste productif tenu bas — bonchi, étagère ; « ~ » quand la note vient de l'espèce et de la taille des fruits, sans observation) | 5 lignes |
@@ -145,14 +145,14 @@ existe ; rien n'est affiché vide.
 | 7 | **Culture** | — | lumière · chaleur · froid · **saison courte** (trait universel : « ☀️ Été court : adapté ✓ ») · **dehors chez toi** ◦ (seulement avec la localisation du profil : « 🏡 Dehors chez toi (Lyon, été chaud) : ✅ mûrit avant l'automne — estimé », calculé par le moteur sur un extérieur implicite, § 4.2) · eau (tolérance sécheresse) · **graines : se ressème conforme ✅ / F1 ✗ / en sélection ⚠️** | 6-7 lignes |
 | 8 | **Calendrier** | frise | v1 : frise générique « jours après repiquage » (0 → premières fleurs → premiers fruits → pleine récolte) tirée de la maturité ; convertie en dates (« repique après le 15 mai, fruits fin août ») dès que la **localisation du profil** est connue (dates de gel de la station de référence), affinée par le setup | 1 frise |
 | 9 | **Ça résiste à quoi ?** ◦ | — | axes prouvés seulement : sécheresse, sol lourd, froid, canicule, peu de lumière, sol pauvre, vent, gel, taille ; chaque ligne porte « observé » ou « estimé » | ≤ 5 lignes visibles, le reste en détails |
-| 10 | **Observé** ◦ | — | par scénario avec preuve : « Derrière une fenêtre sans LED : fruits mûrs — observé (B), un cultivateur, pays de Galles » | 1 carte par scénario |
+| 10 | **Observé** ◦ | — | par scénario avec preuve : « Derrière une fenêtre sans LED : fruits mûrs — observé (B), un cultivateur, pays de Galles » — *à la maquette : le gel rejoint la section 9, celle-ci ne garde que les modes de production testés et devient « Testé en vrai »* | 1 carte par scénario |
 | 11 | **Points forts** / **Faiblesses** | feuille | carte verte puis carte rouge | 3-5 + 3-5 |
 | 12 | **Conseils** | — | 3-5 microphrases à picto | 3-5 |
 | 13 | **Formes et proches** ◦ | vignettes | « Existe aussi en : Chocolate, Mustard, White » (formes) · « À comparer avec : 7 Pot Primo, Trinidad Moruga » (lignée, voisins) | 2 rangées |
 | 14 | **Chez toi** ◦ | — | **seulement si un setup existe** : une grande carte par setup — nom du lieu, ✅✅⚠️, une microphrase, la confiance (« estimé : indique la hauteur de ton étagère ») ; sans setup : un lien « Crée ton setup pour savoir si ça pousse chez toi ». Placée ici parce qu'elle s'allonge avec le nombre de setups | 1 carte par setup |
 | 15 | **Où trouver des graines** | logos ou noms | 3 semenciers **classés par règle** (§ 4.1) + « et N autres ›» ; mention « classés pour la France · changer ›» | 3 cartes |
 | 16 | **Clôture** | fleur ou feuille | la phrase de fin (« Plus qu'un piment, une légende ! ») | 1 phrase |
-| 17 | **Sources** | — | un dernier lien « Sources ›» ; les autres détails sont sous leur section | 1 lien |
+| 17 | **Sources** | — | un dernier lien « Sources ›» ; les autres détails sont sous leur section ; **fiche courte** : une ligne qui dit pourquoi (« variété rare — un seul semencier, aucune source indépendante ») et un mail de contact « Tu la cultives ? Dis-nous ce que tu as vu » | 1 lien + 1 ligne |
 
 ### 4.2 La localisation du lecteur (décision du 2026-09-19)
 
@@ -169,6 +169,11 @@ plus proche corrigée de l'altitude → cases climatiques → zone, [climate-zon
 
 **Altitude** : déduite du point ; demandée (« ~ 400 / 800 / 1 200 m ? ») seulement si le relief
 autour du point varie beaucoup — « le 63 » couvre Clermont (350 m) et le Sancy (1 000 m).
+
+**Moteur minimal v1** (décision du 2026-09-19) : la localisation est capturée dès la v1 ; **sous
+LED, tout peut marcher** — verdict ✅ par défaut pour tout setup LED, que hauteur et pot nuanceront
+plus tard ; **dehors**, cases climatiques × saison courte / maturation. Tant que le moteur complet
+n'existe pas, les sections qui en dépendent restent ◦.
 
 Ce que la localisation donne à la fiche, sans aucun setup : la ligne « **Dehors chez toi** » (le
 moteur juge un extérieur implicite : cases climatiques × traits saison courte, maturation,

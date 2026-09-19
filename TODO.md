@@ -60,15 +60,22 @@ technique. Le schéma Zod vient en dernier et exécute un design de données val
    lecteurs. Les maquettes précèdent le schéma.
 5. [ ] Échelle **force sur 5 ← SHU** (validée : neuf paliers, borne basse) et règle du **niveau
    courant / spécialité / rare**, écrites dans `crops/chili.json` en langage clair avant d'être
-   codées. **Puis le barème des six autres notes** (goût, précocité, facilité, productivité, petit
-   pot, taillé court) : ce que vaut chaque palier, avec deux variétés de référence par palier —
-   sans ce barème, 300 fiches écrites par des agents dérivent et le comparateur ment.
-5 bis. [ ] **Fiche minimale publiable** : quelles sections sont obligatoires pour sortir une fiche
-   (proposition : héros, identité, les sept notes, en chiffres, fruit, culture, forts/faiblesses,
-   où trouver, sources), et un indicateur de complétude dans les détails (« fiche complète » /
-   « fiche courte : N sections manquantes »). **Attribution des images** (Commons : auteur et
-   licence) affichée sous l'image ou dans Sources — obligatoire, pas optionnel. Dire dans la fiche
-   v1 que pastille, calendrier en dates, Dehors chez toi et Chez toi arrivent avec le moteur.
+   codées. **Barème des autres notes**, un par un et chacun dans son fil : le **goût** est en
+   cours de finalisation (fil séparé, 2026-09-19) ; la **facilité de culture** suit, même
+   méthode ; puis précocité, productivité, petit pot, taillé court — ce que vaut chaque palier,
+   avec deux variétés de référence par palier, avant la première fiche pilote.
+5 bis. [ ] **Fiche courte assumée** : pas de minimum pour publier ; une fiche pauvre **dit
+   pourquoi** (« variété rare — un seul semencier, aucune source indépendante », « sélection
+   récente », « exclusivité ») et renvoie aux sources ; **mail de contact** (mailto, pas de
+   backend) « Tu la cultives ? Dis-nous ce que tu as vu ». **Pastille CC** discrète et cliquable
+   sur chaque image (auteur, licence, lien) — obligatoire. **Moteur minimal v1** : la localisation
+   est capturée dès maintenant ; sous LED tout peut marcher (verdict ✅ par défaut, hauteur et pot
+   plus tard) ; dehors, cases climatiques × saison courte / maturation ; les sections qui en
+   dépendent restent ◦ tant que le moteur n'existe pas.
+5 ter. [ ] À trancher à la maquette : fusionner le **gel** dans « Ça résiste à quoi ? » (toutes
+   les tolérances, grade compris) et réduire « Observé » aux modes de production testés (fenêtre,
+   taillé court), renommé « Testé en vrai » — pour que le lecteur ne lise pas deux fois la même
+   chose.
 6. [ ] Seulement alors : schéma Zod `packages/content/schemas/variety.ts` (tronc commun + bloc
    `chili` + `market` + `forms` + `aliases` + `highlights`) et `content/suppliers.json`
    (référentiel des semenciers : id, nom, pays, type producteur/revendeur/marketplace, `groupId`,
