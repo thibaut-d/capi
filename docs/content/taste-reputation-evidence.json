@@ -1289,6 +1289,30 @@
       "publisher": "PepperScale",
       "rights": "inspiration seule",
       "sellsSeeds": false
+    },
+    {
+      "id": "aas-aji-rico",
+      "url": "https://all-americaselections.org/product/pepper-aji-rico/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "aas-cayennetta",
+      "url": "https://all-americaselections.org/product/pepper-cayennetta/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "aas-giant-marconi",
+      "url": "https://all-americaselections.org/product/pepper-giant-marconi/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
     }
   ],
   "observations": [
@@ -4367,6 +4391,51 @@
         "smoky"
       ],
       "quote": "They have a sweet, fruity flavor typical of many super-hot peppers, but underneath it is a light smokiness as well",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-rico-aas",
+      "cultivarId": "aji-rico-f1",
+      "sourceId": "aas-aji-rico",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "Crispy and thin-walled with a warm level of heat. Perfect eaten fresh or cooked at mature green or ripe red stage.",
+      "limits": "jury AAS 2017 ; vague",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-cayennetta-aas",
+      "cultivarId": "cayennetta-f1",
+      "sourceId": "aas-cayennetta",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "Excellent pepper flavor that outshone all the comparison varieties … excellent tasting mildly spicy pepper",
+      "limits": "jury AAS 2012 ; vague mais comparatif (contre les variétés témoins)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-marconi-aas",
+      "cultivarId": "marconi",
+      "sourceId": "aas-giant-marconi",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "form": "fresh",
+      "variant": "Giant Marconi F1",
+      "scope": "lineage",
+      "descriptors": [
+        "sweet"
+      ],
+      "quote": "Good when eaten green, tastes super sweet when red",
       "verified": true,
       "reviewedOn": "2026-09-19"
     }

@@ -84,6 +84,28 @@
     },
     {
       "estimated": false,
+      "cultivarId": "aji-rico-f1",
+      "grade": "A",
+      "score": 4,
+      "label": "Précoce",
+      "days": 73,
+      "spread": [
+        73,
+        73
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 73 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": null,
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-aji-rico-aas"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": false,
       "cultivarId": "aleppo-halaby",
       "grade": "D",
       "score": 3,
@@ -262,6 +284,30 @@
       "missing": [
         "un essai officiel ou une étude chiffrée",
         "2 source(s) indépendante(s) chiffrée(s)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "cayennetta-f1",
+      "grade": "A",
+      "score": 4,
+      "label": "Précoce",
+      "days": 69,
+      "spread": [
+        69,
+        69
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 69 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "base non dite",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-cayennetta-aas"
+      ],
+      "missing": [
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
       ]
     },
     {
@@ -564,6 +610,30 @@
       "missing": [
         "un essai officiel ou une étude chiffrée",
         "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "marconi",
+      "grade": "A",
+      "score": 4,
+      "label": "Précoce",
+      "days": 72,
+      "spread": [
+        72,
+        72
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 72 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "base non dite",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-marconi-aas"
+      ],
+      "missing": [
         "une source qui dit sa base (semis ou plantation, vert ou mûr)"
       ]
     },
@@ -1000,27 +1070,27 @@
     {
       "estimated": false,
       "cultivarId": "scotch-bonnet",
-      "grade": "D",
+      "grade": "C",
       "score": 2,
-      "label": "Tardif (annoncé)",
-      "days": 105,
+      "label": "Tardif",
+      "days": 104,
       "spread": [
-        105,
-        105
+        104,
+        104
       ],
-      "vendorOnly": true,
+      "vendorOnly": false,
       "fromTendency": false,
-      "why": "2 — Tardif · ≈ 105 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
-      "caveat": "chiffre de vendeur seulement (Fatalii Seeds), souvent optimiste ; base non dite",
-      "independentPublishers": 0,
-      "numericObservations": 1,
+      "why": "2 — Tardif · ≈ 104 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "une seule source indépendante (Ministry of Agriculture (Jamaïque) / FAO) ; vert→mûr +20",
+      "independentPublishers": 1,
+      "numericObservations": 2,
       "observations": [
-        "obs-earl-scotch-bonnet-fatalii"
+        "obs-earl-scotch-bonnet-fatalii",
+        "obs-earl-scotch-bonnet-moa"
       ],
       "missing": [
         "un essai officiel ou une étude chiffrée",
-        "2 source(s) indépendante(s) chiffrée(s)",
-        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+        "1 source(s) indépendante(s) chiffrée(s)"
       ]
     },
     {

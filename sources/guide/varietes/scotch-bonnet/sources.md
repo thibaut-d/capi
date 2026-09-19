@@ -47,3 +47,6 @@ encadrée par le ministère de l'Agriculture jamaïcain (souche « MoA »). *Cap
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [PepperScale — scotch-bonnet-pepper](https://www.pepperscale.com/scotch-bonnet-pepper/) — PepperScale, anglais, fiche variété (inspiration seule) : « sweet tropical fruit over a tomato-like base, with apple and cherry the notes people reach for most often » ; 100 000-350 000 SHU.
 - [Scotch Bonnet vs Habanero](https://peppergeek.com/scotch-bonnet-vs-habanero/) — Pepper Geek, anglais (inspiration seule) : « Scotch bonnet peppers have a strong citrus note, very similar to fresh squeezed lemon » ; l'auteur préfère « the citrusy aroma and flavor of yellow scotch bonnets ».
+
+## Axe précocité (2026-09-19)
+- Manuel MoA/FAO (déjà cité ci-dessus) : « Harvesting usually starts about 12 weeks after transplanting », fruits « full green colour, or with a blush of yellow/orange » → 84 j vert, ≈ 104 j mûr après conversion (plein champ tropical).

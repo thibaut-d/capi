@@ -19,3 +19,6 @@ Ce qu'on retient : Piment italien géant jusqu'à 30 cm, sucré, paroi moyenne ;
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Marconi — Sweet and mild ».
+
+## Axes précocité et goût (2026-09-19)
+- [Pepper Giant Marconi F1](https://all-americaselections.org/product/pepper-giant-marconi/) — All-America Selections, anglais, fiche de lauréat 2001 (inspiration seule) : 72 j depuis la plantation, 75 cm, Seminis ; juges « Good when eaten green, tastes super sweet when red » — hybride de la lignée, entré avec la portée « lignée ».

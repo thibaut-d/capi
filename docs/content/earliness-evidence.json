@@ -406,6 +406,38 @@
       "publisher": "ChilliChump Seeds",
       "rights": "inspiration seule",
       "sellsSeeds": true
+    },
+    {
+      "id": "aas-aji-rico",
+      "url": "https://all-americaselections.org/product/pepper-aji-rico/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "aas-cayennetta",
+      "url": "https://all-americaselections.org/product/pepper-cayennetta/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "aas-giant-marconi",
+      "url": "https://all-americaselections.org/product/pepper-giant-marconi/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "moa-jamaica-scotch-bonnet",
+      "url": "https://www.moa.gov.jm/sites/default/files/pdfs/Scotch-Bonnet-Production.pdf",
+      "type": "institution",
+      "publisher": "Ministry of Agriculture (Jamaïque) / FAO",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
     }
   ],
   "observations": [
@@ -917,6 +949,65 @@
       "from": "transplant",
       "to": "ripe",
       "quote": "floraison 90–150 jours après repiquage, fruits mûrs 2–3 mois plus tard (120–180 jours) (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-aji-rico-aas",
+      "cultivarId": "aji-rico-f1",
+      "sourceId": "aas-aji-rico",
+      "signal": "O",
+      "independent": true,
+      "daysMin": 70,
+      "daysMax": 75,
+      "from": "transplant",
+      "to": "ripe",
+      "quote": "50-55 days (mature green); 70-75 days (ripe red) — from transplant",
+      "limits": "AAS 2017, PanAmerican Seed ; « matures early for short-season production »",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-cayennetta-aas",
+      "cultivarId": "cayennetta-f1",
+      "sourceId": "aas-cayennetta",
+      "signal": "O",
+      "independent": true,
+      "days": 69,
+      "from": "transplant",
+      "to": "harvest",
+      "quote": "69 days (from transplant); 97 days (from seed sowing)",
+      "limits": "AAS 2012, Floranova ; base vert/mûr non dite",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-marconi-aas",
+      "cultivarId": "marconi",
+      "sourceId": "aas-giant-marconi",
+      "signal": "O",
+      "independent": true,
+      "days": 72,
+      "from": "transplant",
+      "to": "harvest",
+      "variant": "Giant Marconi F1 (hybride Seminis, AAS 2001)",
+      "scope": "lineage",
+      "quote": "72 days (from transplant)",
+      "limits": "hybride de la lignée Marconi, pas la population Red/Golden",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-scotch-bonnet-moa",
+      "cultivarId": "scotch-bonnet",
+      "sourceId": "moa-jamaica-scotch-bonnet",
+      "signal": "P",
+      "independent": true,
+      "days": 84,
+      "from": "transplant",
+      "to": "green",
+      "quote": "Harvesting usually starts about 12 weeks after transplanting. The fruits must be harvested when they are a full green colour, or with a blush of yellow/orange",
+      "limits": "manuel de production, Jamaïque, plein champ tropical",
       "verified": true,
       "reviewedOn": "2026-09-19"
     }
