@@ -1718,3 +1718,15 @@ désormais aussi la limite E3/E4 (600-760 GDD).
 5. **La Thaïlande hors Bangkok** : l'Isan et le Nord (Udon Thani, Chiang Rai) ont un hiver à
    14-17 °C la nuit — zone 12 à saison fraîche, celle des poivrons et *C. annuum* « au frais » de
    Sukhothai et Chiang Mai signalés par le STDF.
+
+
+## Sélectionneurs et cultivateurs reconnus (2026-09-19)
+
+11 villes ajoutées au plus près des obtenteurs et semenciers dont la localisation a été vérifiée
+(préfixe SÉLECTIONNEURS) : Rock Hill (Fort Mill, PuckerButt), Weymouth (Sea Spring, Dorset),
+Salisbury (Simpson's, Wiltshire), El Cajon (Refining Fire, Lakeside), Friedrichshafen (Kressbronn,
+Pepperworld), Trenton (Cross Country, Hunterdon ; Rutgers), Foix (Kokopelli, Le Mas-d'Azil), Baton
+Rouge (Zydeco Farms, Woodville ; Avery Island), Springfield MO (Baker Creek, Mansfield), Tezpur (bhut
+jolokia), College Station (Texas A&M) — 1 147 villes. Baton Rouge et College Station rangées en 12
+(golfe du Mexique) plutôt qu'en 1. Lecture et conséquences dans
+[breeders-geography-notes.md](breeders-geography-notes.md).

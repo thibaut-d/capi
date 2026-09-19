@@ -864,3 +864,51 @@ Ce que les catalogues apprennent :
   500-1 000) : la forme du jalapeño pour les poppers sans la brûlure.
 - Inaccessibles ou sans intérêt ici : Semillas.de n'a plus que 15 variétés (Tolli's Sweet Pepper, NuMex
   Suave Orange) ; Kitazawa (Manganji) répond 404 aux agents ; Baker Creek n'a été lue que pour Manganji.
+
+## Géographie des sélectionneurs (2026-09-19)
+
+Localisation vérifiée des obtenteurs, semenciers et cultivateurs reconnus, pour
+[docs/content/breeders-geography-notes.md](../../../docs/content/breeders-geography-notes.md)
+(une variété est sélectionnée dans un climat). 16 URL ouvertes ; les sites déjà au catalogue des
+créateurs ne sont cités que pour la localisation.
+
+- [PuckerButt Pepper Company — About us](https://puckerbuttpeppercompany.com/pages/about-us) — site de l'entreprise, anglais ★ · Niveau D
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : adresse « 1376 Broadcloth St STE #102, Fort Mill, SC 29715 » — Ed Currie sélectionne en Caroline du Sud (zone 2).
+- [Sea Spring Seeds](https://www.seaspringseeds.co.uk/) et [About Michael and Joy Michaud](https://seaspringseeds.co.uk/about-michael-and-joy-michaud/) — semencier, Dorset, anglais ★★ · Niveau D
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : « All varieties are tried, tested and tasted by us on our nursery in West Dorset » ; « the Dorset Naga tunnel » ; Sea Spring Seeds créée pour répondre à la demande de graines de Dorset Naga.
+- [Welsh Dragon Chilli](https://welshdragonchilli.weebly.com/) — Chris Fowler, pays de Galles du Sud ★★ · Niveau D
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : « In Wales my plants sail through the winter in the polytunnel » — sélection et hivernage sous tunnel en zone 5.
+- [Fatalii Seeds — About us](https://fataliiseeds.net/about-us/) et [fatalii.net](https://fatalii.net/) — Finlande ★★ · Niveau D
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : pays seulement (« located in Finland », conditionnement certifié UE) ; ville non publiée.
+- [PepperPark GmbH — Impressum](https://pepperworld.com/impressum/) et [Notizen aus der neuen Heimat von Harald und Renate](https://pepperworld.com/notizen-aus-der-neuen-heimat-von-harald-und-renate/) — Pepperworld, allemand ★★ · Niveau D
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : entreprise à Brême (Hastedter Heerstr. 76) ; « Nach zehn Jahren in Kressbronn am Bodensee » les fondateurs ont déménagé en janvier 2014 à Bardolino (lac de Garde), bac de 1 000 L, « im Winter nicht mal Frost ».
+- [SpiceQuest — Jim Duffy](https://spicequestlabs.com/pages/jim-duffy) — profil, anglais ★ · Niveau E
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : « Location: Lakeside, California, USA » (comté de San Diego).
+- [The Hippy Seed Company — About us](https://www.thehippyseedcompany.com/pages/about-us) — Sydney, NSW ★ · Niveau D
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : « chillies grown and carefully selected on our Sydney farm », ex-Umina, fondée en 1998 par Neil Smith, 600 variétés.
+- [Cross Country Nurseries](https://www.chileplants.com/) — pépinière, New Jersey ★★ · Niveau D
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : « rural Hunterdon County, New Jersey » ; 400 types de piments et poivrons en plants ; depuis 1997.
+- [ChilliChump — About](https://chillichump.com/about/) — Lincolnshire ★★ · Niveau D
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : « In 2021 Caroline and I made the move to Lincolnshire » ; serres et tunnels automatisés, hydro.
+- [Simpson's Seeds](https://www.simpsonsseeds.co.uk/) — Horningsham, Wiltshire ★ · Niveau D
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : adresse Keepers Yard, Chapel Street, Horningsham, Warminster BA12 7LU ; spécialité tomates, piments, poivrons.
+- [Kokopelli (association) — Wikipédia FR](https://fr.wikipedia.org/wiki/Kokopelli_(association)) ★ · Niveau E
+  · Droits : **réutilisable** (CC BY-SA 4.0)
+  · Ce qu'on y prend : « Basée pendant plus de dix ans à Alès, dans le Gard, Kokopelli s'installe en août 2013 au Mas-d'Azil en Ariège » ; le site kokopelli-semences.fr refuse les robots.
+- [Trinidad Scorpion Butch T pepper — Wikipédia EN](https://en.wikipedia.org/wiki/Trinidad_Scorpion_Butch_T_pepper) et [Trinidad Moruga scorpion — Wikipédia EN](https://en.wikipedia.org/wiki/Trinidad_Moruga_scorpion) ★ · Niveau E
+  · Droits : **réutilisable** (CC BY-SA 4.0)
+  · Ce qu'on y prend : Butch Taylor, « owner of Zydeco Farms in Woodville/Crosby, Mississippi », 1 463 700 SHU mesurés en mars 2011 ; Moruga Scorpion créé par Wahid Ogeer à Moruga, identifié en 2012 par le Chile Pepper Institute (Paul Bosland), 1 207 764 SHU en moyenne.
+- [Pepperfriends](https://www.pepperfriends.org/) — association italienne ★ · Niveau E
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : pas de localisation publiée sur la page d'accueil.
+- Non ouverts (sites sans adresse ou inaccessibles) : The Chilli Factory (pages about/contact sans adresse), Pepper Geek (« apartment closet » seulement), Khang Starr, Tummelsta.
