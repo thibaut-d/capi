@@ -1080,3 +1080,514 @@ centrale se range sans surprise : Bichkek en 7 (chaud mais court, 1 944 GDD à l
 Douchanbé en 2, Achgabat en 13 ; Pyongyang en 10 comme Séoul. (4) Les micro-États européens
 suivent leur vallée : Vaduz en 5, Andorre-la-Vieille en 6 (1 023 m, nuits 11 °C), Saint-Marin en 4,
 Monaco en 1. (5) Le Golfe se confirme : Manama et Abou Dabi ont des nuits d'août à 30-31 °C.
+
+
+## Toutes les grandes villes non capitales (2026-09-19)
+
+Vérification demandée : les grandes villes non capitales (New York, Marseille…) sont-elles là ?
+Contrôle contre GeoNames `cities15000` (CC BY 4.0) : seuil de 300 000 habitants dans les pays de
+marché (Europe de l'Ouest et du Nord, Amérique du Nord, Australie, Nouvelle-Zélande, Japon, Corée,
+Pologne, Tchéquie) et de 1,5 million ailleurs, 332 manquantes dont beaucoup de banlieues et
+d'arrondissements (Brooklyn, Iztapalapa, Mississauga, Pudong, arrondissements de Tokyo…) écartés
+au profit de villes climatiquement distinctes ; liste complétée à la main par les villes moyennes
+qui comptent pour le marché (France, Allemagne, Royaume-Uni, Italie, Espagne, Canada, États-Unis)
+et par les villes qui ancrent un climat (Darwin, Alice Springs, Baguio, Da Lat, Ooty, Gilgit,
+Tamanrasset, Salalah, Davos, Briançon…). **433 villes ajoutées, préfixe GRANDE VILLE — 1 050
+villes de référence.** Six sans tableau climatique : Dalian, Sokoto, Enugu, Charleston, Porto
+Velho, Akureyri.
+
+Corrections manuelles après lecture (23) : Vichy et Linz en 4 (intérieur continental, pas
+océanique) ; Darjeeling en 6 (E2 à 2 045 m sous 2 400 mm) ; Ooty en 14 (T fraîche à 2 240 m) ;
+Dehradun, Pokhara, Jacksonville, Orlando, Tampa, Austin, Resistencia, Salto, Nelspruit en 12
+(E1 × H0 à mousson ou hiver frais que la règle « nuits ≥ 24 ou hiver ≥ 10 » rangeait à tort en
+littoral méditerranéen) ; Ndola, Bulawayo, Aguascalientes, Abha en 14 (plateaux à amplitude
+8-9,4 : limite T) ; Messine, Héraklion, Patras, Haïfa en 1 (littoral méditerranéen chaud, pas
+« subtropical à hiver doux ») ; Djeddah en 13 et Djibouti corrigée de 11 en 13 (E0 par les nuits,
+mais désert : tout dépend de l'eau) ; Eureka en 9 (côte brumeuse, 650 GDD).
+
+Répartition des 433 : zone 2 : 71 ; 5 : 64 ; 12 : 49 ; 4 : 39 ; 11 : 36 ; 14 : 33 ; 13 : 26 ;
+7 : 25 ; 8, 9 : 19 ; 1 : 16 ; 6 : 14 ; 3, 10 : 11.
+
+### Ce que ces 433 villes apprennent
+
+1. **La France se coupe en deux le long d'une diagonale Cherbourg-Belfort.** Au nord et à l'est
+   (Le Havre, Troyes, Lorient, Quimper, Saint-Brieuc, Cherbourg, Dunkerque, Calais, Valenciennes,
+   Charleville, Nevers, Chartres, Belfort) : zone 5. Au sud et au centre (Le Mans, Mulhouse, La
+   Rochelle, Bourges, Colmar, Mâcon, Vichy, Montluçon, Périgueux, Agen, Albi, Carcassonne,
+   Angoulême, Auxerre) : zone 4. Puis Béziers et Arles en 2, Toulon et Bastia en 1, Tarbes en 3,
+   Rodez et Briançon en 6. Avec les 21 villes de la passe « marché », la France a maintenant
+   70 villes de référence : assez pour une carte par département.
+2. **L'Allemagne est un pays de zones 5 et 8**, pas 4 : seules Mannheim et Karlsruhe (fossé
+   rhénan) atteignent la zone 4 ; Dortmund, Brême, Münster, Kiel, Rostock, Magdebourg, Erfurt,
+   Ratisbonne, Wurtzbourg, Kassel, Sarrebruck, Bielefeld, Düsseldorf sont en 5 (E3 × H1,
+   950-1 200 GDD). Cela explique la culture allemande du piment sous serre et en intérieur
+   (Hot-Pain, Chilihead77) : dehors, l'été ne suffit pas.
+3. **Le Royaume-Uni au sud de Sheffield est en 5** (Southampton, Brighton, Reading, Oxford,
+   Cambridge, Liverpool, Hull, York, Swansea, Coventry, Nottingham), **au nord en 9** (Leicester
+   par sa station, Newcastle, Aberdeen, Dundee : 450-640 GDD).
+4. **Les États-Unis intérieurs sont en 7** (Columbus, Des Moines, Madison, Grand Rapids, Albany,
+   Hartford, Providence, Colorado Springs) ou en 10 (Indianapolis, Wichita) ; le Sud en 2
+   (Memphis, Louisville, Tulsa, Richmond, Little Rock, Baltimore, Virginia Beach, Lubbock,
+   Amarillo) ; la Floride en 12 ; l'Ouest montagneux en 6 (Rapid City, Cheyenne, Helena, Missoula,
+   Bozeman, Bend) ou 13 (El Paso, Palm Springs, Bakersfield).
+5. **La Chine se lit du sud au nord** : Fujian et Guangdong en 12 (Xiamen, Fuzhou, Shenzhen) ;
+   Yangzi en 2 avec nuits > 24 °C et mousson (Hangzhou, Nankin, Ningbo, Nanchang, Hefei) ; plaine
+   du Nord en 10 (Tianjin, Shijiazhuang, Taiyuan) ; Mandchourie et Mongolie-Intérieure en 7
+   (Changchun, Jilin, Hohhot, Baotou, Yinchuan, Lanzhou). Le Japon hors Hokkaido est en 2 (Kyoto,
+   Kumamoto, Okayama, Kanazawa, Nagasaki…), Akita en 4, Asahikawa en 8. La Corée se partage entre
+   2 (Daegu, Gwangju, Jeonju, Jeju) et 10 (Daejeon, Cheongju, Wonju, Chuncheon).
+6. **La plaine du Gange est la zone 12 la plus dure** : Jaipur, Kanpur, Lucknow, Ludhiana, Bhopal,
+   Nagpur (43 °C) cumulent chaleur extrême, mousson et un hiver à 6-9 °C — trois contraintes, une
+   seule fenêtre (octobre-mars).
+7. **Les plateaux africains sont la case T par défaut** : 33 villes en zone 14 dont Lubumbashi,
+   Goma, Bukavu, Kisumu, Eldoret, Arusha, Mwanza, Mekele, Bahir Dar, Jimma, Bamenda, Huambo,
+   Lubango, Antsirabe, Gulu, Mbarara, Hargeisa — de l'Éthiopie à l'Angola, à 1 100-2 250 m, avec
+   une saison des pluies et des nuits de 12 à 19 °C. C'est le climat de centaines de millions de
+   personnes, et celui où le piment se cultive à longueur d'année sans serre.
+8. **Le Moyen-Orient d'altitude est continental et sec** : Mashhad, Ispahan, Chiraz, Tabriz,
+   Quetta, Gilgit, Gaziantep, Diyarbakır, Konya, Kayseri, Van — E1 × H1-H2 avec 130-600 mm : été
+   irrigué comme à Delicias, hiver à −2/−10 °C. Zones 2, 10 ou 13 selon l'eau et le froid.
+9. **Les côtes sans saison tempérées** se confirment (Gqeberha, Santa Barbara, Iquique) et les
+   hautes terres tropicales d'Asie rejoignent la case T : Baguio (1 500 m, 3 800 mm), Da Lat,
+   Nuwara Eliya, Ooty, Mount Hagen.
+
+<details>
+<summary>Tableau des 433 villes</summary>
+
+| Ville | Pays | Alt. | GDD été | Tn chaud | Tx chaud | Tn froid | P an / mois secs | Cases | Modificateurs | Zone | Note |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Tianjin | CN | 11 | 2458 | 23.6 (Jul) | 31.6 | -6.5 | 521 / 6 | E1 × H2 | nuits chaudes | 10 | port du Nord, 14 M |
+| Hangzhou | CN | 12 | 2933 | 25.6 (Jul) | 34 | 2.2 | 1492 / 0 | E1 × H1 | nuits > 24 °C, mousson / été très humide | 2 | delta du Yangzi, 12 M |
+| Nankin | CN | 22 | 2777 | 25.1 (Jul) | 32.4 | 0 | 1144 / 0 | E1 × H1 | nuits > 24 °C, mousson / été très humide | 2 | Yangzi, un des « quatre fours » de Chine |
+| Jinan | CN | 32 | 2561 | 23.3 (Jul) | 32 | -4.6 | 670 / 6 | E1 × H1 | nuits chaudes | 2 | Shandong |
+| Qingdao | CN | 16 | 2105 | 23.4 (Aug) | 28.7 | -2.4 | 686 / 4 | E1 × H1 | nuits chaudes | 2 | Shandong, côte |
+| Xiamen | CN | 12 | 3246 | 25.6 (Jul) | 32.5 | 10.5 | 1301 / 0 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | Fujian, côte subtropicale |
+| Fuzhou | CN | 14 | 3256 | 26 (Jul) | 34.6 | 8.8 | 1442 / 0 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | Fujian |
+| Taiyuan | CN | 795 | 1837 | 19.1 (Jul) | 30.3 | -10.2 | 431 / 7 | E1 × H2 | altitude | 10 | Shanxi, 800 m, plateau de lœss |
+| Lanzhou | CN | 1521 | 1717 | 17.9 (Jul) | 30.2 | -8.4 | 309 / 7 | E2 × H2 | altitude | 7 | Gansu, 1 520 m, aride |
+| Hohhot | CN | 1051 | 1477 | 17.4 (Jul) | 29.1 | -15.3 | 411 / 7 | E2 × H2 | altitude | 7 | Mongolie-Intérieure, 1 050 m |
+| Ningbo | CN | 15 | 2918 | 25.8 (Jul) | 33.9 | 2.9 | 1528 / 0 | E1 × H1 | nuits > 24 °C, mousson / été très humide | 2 | Zhejiang, côte |
+| Nanchang | CN | 20 | 3140 | 26.4 (Jul) | 33.7 | 3.5 | 1704 / 0 | E1 × H1 | nuits > 24 °C, mousson / été très humide | 2 | Jiangxi, « four » |
+| Hefei | CN | 24 | 2835 | 25.4 (Jul) | 32.6 | -0.1 | 1043 / 0 | E1 × H1 | nuits > 24 °C | 2 | Anhui |
+| Shijiazhuang | CN | 77 | 2598 | 23.5 (Jul) | 32.5 | -5.2 | 531 / 7 | E1 × H2 | nuits chaudes | 10 | Hebei |
+| Wenzhou | CN | 10 | 3012 | 25.6 (Jul) | 33.3 | 5.9 | 1736 / 0 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | Zhejiang, côte |
+| Yinchuan | CN | 1117 | 1766 | 18.6 (Jul) | 30.6 | -12.1 | 194 / 10 | E2 × H2 | aride, altitude | 7 | Ningxia, 1 100 m, aride irrigué |
+| Baotou | CN | 1064 | 1593 | 18.2 (Jul) | 30.2 | -16 | 307 / 8 | E2 × H2 | altitude | 7 | Mongolie-Intérieure, steppe |
+| Guilin | CN | 141 | 3188 | 25.2 (Jul) | 32.8 | 6.1 | 1988 / 0 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | Guangxi, karst humide |
+| Jilin | CN | 188 | 1441 | 18.9 (Jul) | 28.1 | -20.8 | 688 / 5 | E2 × H2 | — | 7 | Mandchourie, −20 °C |
+| Shenzhen | CN | 4 | 3640 | 26.6 (Jul) | 32.3 | 13 | 1933 / 1 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | delta des Perles, 17 M |
+| Changchun | CN | 206 | 1532 | 19.7 (Jul) | 28.1 | -18.6 | 634 / 7 | E2 × H2 | — | 7 | Jilin, Mandchourie |
+| Ahmedabad | IN | 56 | 4474 | 27.7 (Jun) | 39 | 12.4 | 784 / 8 | E1 × H0 | nuits > 24 °C, chaleur extrême | 12 | Gujarat, chaleur extrême |
+| Surat | IN | 20 | 4169 | 27.4 (May) | 35.7 | 15.2 | 1243 / 7 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | Gujarat, côte |
+| Pune | IN | 554 | 3585 | 23.1 (Jun) | 32 | 11.2 | 841 / 7 | E1 × H0 | nuits chaudes | 12 | Deccan à 560 m |
+| Jaipur | IN | 435 | 4343 | 27.9 (Jun) | 39.7 | 8.4 | 600 / 8 | E1 × H0 | nuits > 24 °C, chaleur extrême | 12 | Rajasthan, semi-aride |
+| Kanpur | IN | 137 | 4239 | 27.4 (Jun) | 39.2 | 8 | 851 / 7 | E1 × H0 | nuits > 24 °C, chaleur extrême | 12 | plaine du Gange |
+| Lucknow | IN | 126 | 4254 | 26.7 (Jun) | 38.3 | 7.8 | 861 / 8 | E1 × H0 | nuits > 24 °C, chaleur extrême | 12 | plaine du Gange |
+| Nagpur | IN | 319 | 4272 | 28.1 (May) | 43.1 | 13.2 | 1151 / 7 | E1 × H0 | nuits > 24 °C, chaleur extrême, mousson / été très humide | 12 | centre de l'Inde, 45 °C |
+| Coimbatore | IN | 411 | 3851 | 24.1 (Apr) | 36.4 | 19.2 | 618 / 5 | E0 × H0 | nuits > 24 °C | 11 | Tamil Nadu, 410 m, doux |
+| Vadodara | IN | 46 | 4411 | 27.6 (Jun) | 37.3 | 13.2 | 1002 / 8 | E1 × H0 | nuits > 24 °C, chaleur extrême, mousson / été très humide | 12 | Gujarat |
+| Bhopal | IN | 523 | 3996 | 26.6 (May) | 41.1 | 10.6 | 1101 / 7 | E1 × H0 | nuits > 24 °C, chaleur extrême, mousson / été très humide | 12 | Madhya Pradesh, 520 m |
+| Patna | IN | 53 | 4233 | 26.7 (Jun) | 36.4 | 9.2 | 1079 / 6 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | Bihar, Gange |
+| Ludhiana | IN | 256 | 4012 | 26.3 (Jul) | 34.4 | 5.7 | 752 / 7 | E1 × H0 | nuits > 24 °C, chaleur extrême | 12 | Pendjab, hiver frais, été 45 °C |
+| Visakhapatnam | IN | 24 | 4122 | 27.8 (May) | 33.3 | 20.5 | 1113 / 5 | E0 × H0 | nuits > 24 °C | 11 | côte d'Andhra |
+| Amritsar | IN | 244 | 3981 | 25.7 (Jul) | 35 | 3.8 | 689 / 6 | E1 × H1 | nuits > 24 °C, chaleur extrême | 2 | Pendjab, hiver à 4 °C |
+| Dehradun | IN | 664 | 3482 | 23.6 (Jul) | 30.6 | 6.6 | 2162 / 2 | E1 × H0 | nuits chaudes, mousson / été très humide, altitude | 12 | piémont himalayen, 640 m |
+| Ooty | IN | 2242 | 1150 | 11.8 (May) | 22.8 | 6.5 | 1157 / 3 | T x H0 | nuits fraîches, altitude | 14 (limite) | Nilgiris, 2 240 m, tropical d'altitude |
+| Darjeeling | IN | 2045 | 1530 | 13.5 (Aug) | 19.9 | 1.7 | 2373 / 5 | E2 × H1 | nuits fraîches, mousson / été très humide, altitude | 6 | 2 000 m, mousson |
+| Peshawar | PK | 340 | 4040 | 26.8 (Jul) | 37.4 | 4.6 | 541 / 5 | E1 × H1 | nuits > 24 °C, chaleur extrême | 2 | Khyber, hiver frais |
+| Faisalabad | PK | 186 | 4281 | 27.3 (Jul) | 37.3 | 4.7 | 403 / 8 | E1 × H1 | nuits > 24 °C, chaleur extrême | 2 | Pendjab pakistanais, 47 °C |
+| Multan | PK | 126 | 4635 | 29.2 (Jul) | 39 | 5.7 | 231 / 9 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | Pendjab sud, chaleur extrême |
+| Quetta | PK | 1683 | 2882 | 21.6 (Jul) | 36.8 | -1.9 | 300 / 7 | E1 × H1 | nuits chaudes, altitude | 2 | Baloutchistan, 1 680 m, continental sec |
+| Gilgit | PK | 1467 | 2549 | 18.2 (Jul) | 36.2 | -2.7 | 133 / 12 | E1 × H1 | aride, altitude | 13 | Karakoram, 1 500 m |
+| Chittagong | BD | 10 | 3916 | 25.6 (Jun) | 31.8 | 14.2 | 2964 / 3 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | port, mousson |
+| Sylhet | BD | 26 | 3706 | 25.3 (Jul) | 32.2 | 9.8 | 4003 / 3 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | 4 000 mm |
+| Khulna | BD | 8 | 4062 | 26.4 (Jun) | 33.5 | 12.4 | 1808 / 2 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | delta |
+| Kandy | LK | 500 | 3167 | 20 (Apr) | 30 | 18 | 1840 / 0 | E0 × H0 | mousson / été très humide | 11 | 500 m, doux |
+| Nuwara Eliya | LK | 1868 | 1397 | 13.8 (Jun) | 19.2 | 10.2 | 1839 / 0 | T × H0 | nuits fraîches, mousson / été très humide, altitude | 14 | 1 870 m, tropical d'altitude frais |
+| Pokhara | NP | 1008 | 3198 | 22.4 (Jul) | 30.4 | 7.1 | 3868 / 3 | E1 × H0 | nuits chaudes, mousson / été très humide, altitude | 12 | 800 m, 4 000 mm |
+| Kyoto | JP | 50 | 2628 | 24.7 (Aug) | 33.7 | 1.5 | 1523 / 0 | E1 × H1 | nuits > 24 °C, mousson / été très humide | 2 | Kansai, Manganji et Fushimi |
+| Kumamoto | JP | 9 | 2777 | 24.8 (Aug) | 33.3 | 1.6 | 2007 / 0 | E1 × H1 | nuits > 24 °C, mousson / été très humide | 2 | Kyushu |
+| Okayama | JP | 5 | 2539 | 24.6 (Aug) | 33.3 | 0.1 | 1143 / 0 | E1 × H1 | nuits > 24 °C | 2 | mer intérieure, sec |
+| Shizuoka | JP | 23 | 2578 | 24.2 (Aug) | 31.3 | 2.1 | 2327 / 0 | E1 × H1 | nuits > 24 °C, mousson / été très humide | 2 | Pacifique, doux |
+| Kanazawa | JP | -1 | 2322 | 24.1 (Aug) | 31.3 | 1 | 2402 / 0 | E1 × H1 | nuits > 24 °C, mousson / été très humide | 2 | mer du Japon, neige |
+| Utsunomiya | JP | 137 | 2196 | 22.5 (Aug) | 30.9 | -2.2 | 1525 / 0 | E1 × H1 | nuits chaudes, mousson / été très humide | 2 | Tochigi, piment santaka |
+| Matsuyama | JP | 28 | 2634 | 24.6 (Aug) | 32.6 | 2.6 | 1405 / 0 | E1 × H1 | nuits > 24 °C, mousson / été très humide | 2 | Shikoku |
+| Nagasaki | JP | 15 | 2701 | 25.3 (Aug) | 31.9 | 4 | 1895 / 0 | E1 × H1 | nuits > 24 °C, mousson / été très humide | 2 | Kyushu ouest |
+| Toyama | JP | 11 | 2249 | 23.2 (Aug) | 31.4 | 0.1 | 2374 / 0 | E1 × H1 | nuits chaudes, mousson / été très humide | 2 | mer du Japon |
+| Miyazaki | JP | 11 | 2740 | 24.5 (Aug) | 31.6 | 3 | 2626 / 0 | E1 × H1 | nuits > 24 °C, mousson / été très humide | 2 | Kyushu sud, humide et chaud |
+| Asahikawa | JP | 121 | 1152 | 16.9 (Aug) | 26.6 | -11.8 | 1105 / 0 | E3 × H2 | — | 8 (limite) | Hokkaido intérieur, −8 °C |
+| Akita | JP | 14 | 1799 | 21.6 (Aug) | 29.2 | -2.1 | 1742 / 0 | E2 × H1 | nuits chaudes, mousson / été très humide | 4 | Tohoku, neige |
+| Takamatsu | JP | 17 | 2683 | 25.1 (Aug) | 33 | 2.1 | 1150 / 0 | E1 × H1 | nuits > 24 °C | 2 | Shikoku, sec |
+| Koriyama | JP | 236 | 1827 | 20.7 (Aug) | 29.4 | -2.5 | 1143 / 1 | E1 × H1 | — | 2 | Fukushima intérieur |
+| Daegu | KR | 45 | 2416 | 23.1 (Aug) | 31.3 | -2.9 | 1081 / 4 | E1 × H1 | nuits chaudes, mousson / été très humide | 2 | la ville la plus chaude de Corée |
+| Daejeon | KR | 58 | 2190 | 22.5 (Aug) | 30.3 | -5.5 | 1351 / 2 | E1 × H2 | nuits chaudes, mousson / été très humide | 10 | centre |
+| Gwangju | KR | 47 | 2312 | 23.2 (Aug) | 30.9 | -2.7 | 1381 / 0 | E1 × H1 | nuits chaudes, mousson / été très humide | 2 | sud-ouest |
+| Jeonju | KR | 44 | 2273 | 22.9 (Aug) | 31.3 | -4.3 | 1299 / 1 | E1 × H1 | nuits chaudes, mousson / été très humide | 2 | Jeolla |
+| Jeju | KR | 19 | 2435 | 24.8 (Aug) | 30.1 | 3.7 | 1502 / 0 | E1 × H1 | nuits > 24 °C, mousson / été très humide | 2 | île subtropicale |
+| Cheongju | KR | 49 | 2223 | 22.6 (Aug) | 30.6 | -5.8 | 1232 / 3 | E1 × H2 | nuits chaudes, mousson / été très humide | 10 | Chungbuk (Goesan) |
+| Pohang | KR | 5 | 2288 | 23.3 (Aug) | 29.5 | -1.5 | 1192 / 1 | E1 × H1 | nuits chaudes, mousson / été très humide | 2 | côte est |
+| Wonju | KR | 133 | 2034 | 21.5 (Aug) | 30.3 | -8 | 1299 / 3 | E1 × H2 | nuits chaudes, mousson / été très humide | 10 | Gangwon |
+| Chuncheon | KR | 92 | 1957 | 21.3 (Jul) | 29.3 | -9.3 | 1341 / 3 | E1 × H2 | nuits chaudes, mousson / été très humide | 10 | Gangwon, −10 °C |
+| Taichung | TW | 91 | 3627 | 25.5 (Jul) | 33.3 | 13.4 | 1763 / 2 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | centre-ouest |
+| Tainan | TW | 26 | 3807 | 26.7 (Jul) | 33.1 | 14.5 | 1742 / 5 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | sud-ouest |
+| Hualien | TW | 13 | 3499 | 25.6 (Jul) | 32.4 | 15.8 | 2031 / 0 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | côte est |
+| Medan | ID | 26 | 3733 | 24.4 (May) | 32.8 | 23.4 | 2235 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Sumatra-Nord |
+| Palembang | ID | 5 | 3585 | 24.2 (May) | 32.6 | 23 | 2661 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Sumatra-Sud |
+| Semarang | ID | 18 | 3764 | 25.3 (May) | 32.9 | 23.3 | 2215 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Java-Centre |
+| Makassar | ID | 6 | 3839 | 25.4 (May) | 32.4 | 24 | 3086 / 1 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Sulawesi |
+| Denpasar | ID | 33 | 3805 | 25.3 (Nov) | 31.6 | 23.8 | 1742 / 2 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Bali |
+| Yogyakarta | ID | 110 | 3538 | 23 (Apr) | 31.5 | 20.6 | 2157 / 2 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | Java-Centre |
+| Pontianak | ID | 2 | 3423 | 23.7 (May) | 32.4 | 23 | 2934 / 0 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | équateur exact, Bornéo |
+| Malang | ID | 452 | 2951 | 21.5 (Jan) | 27.1 | 18.7 | 2274 / 2 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | Java-Est, 450 m |
+| Davao | PH | 13 | 3953 | 25 (May) | 32.7 | 23.7 | 1836 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Mindanao |
+| Baguio | PH | 1493 | 2133 | 16.5 (Jun) | 24.3 | 13 | 3824 / 2 | T × H0 | mousson / été très humide, altitude | 14 | 1 500 m, ville d'été des Philippines |
+| Iloilo | PH | 8 | 3867 | 25.1 (May) | 33.1 | 22.7 | 1954 / 2 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Visayas |
+| Haiphong | VN | 12 | 3539 | 25.9 (Jul) | 32.1 | 14.2 | 1679 / 3 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | delta du fleuve Rouge |
+| Da Nang | VN | 11 | 3859 | 26 (Jun) | 34.5 | 19.3 | 2209 / 2 | E0 × H0 | nuits > 24 °C | 11 | centre |
+| Hué | VN | 8 | 3792 | 25.3 (Jun) | 34.7 | 17.5 | 2926 / 0 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | centre, 3 000 mm |
+| Da Lat | VN | 1483 | 1889 | 16.4 (Jun) | 23.6 | 11.7 | 1809 / 2 | T × H0 | mousson / été très humide, altitude | 14 | 1 500 m, hauts plateaux |
+| Khon Kaen | TH | 167 | 3903 | 25.1 (May) | 34.9 | 18.1 | 1231 / 4 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Isan |
+| Phuket | TH | 28 | 3958 | 26.3 (Apr) | 34.2 | 24.9 | 2272 / 1 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Andaman |
+| Mandalay | MM | 83 | 4404 | 26.3 (Jun) | 35.6 | 14.2 | 894 / 4 | E1 × H0 | nuits > 24 °C, chaleur extrême | 12 | zone sèche |
+| Kota Kinabalu | MY | 5 | 3797 | 24.7 (May) | 33.1 | 23.5 | 2718 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Sabah |
+| Ibadan | NG | 181 | 3524 | 24.1 (Mar) | 34.8 | 22.2 | 1449 / 2 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | forêt-savane |
+| Port Harcourt | NG | 16 | 3570 | 23.5 (Mar) | 33.2 | 21.3 | 2287 / 2 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | delta du Niger |
+| Kaduna | NG | 626 | 3459 | 23.1 (Apr) | 36.1 | 15.2 | 1325 / 5 | E1 × H0 | nuits chaudes, mousson / été très humide, altitude | 12 | savane, piment |
+| Maiduguri | NG | 325 | 4299 | 26.6 (May) | 40.1 | 13 | 699 / 7 | E1 × H0 | nuits > 24 °C, chaleur extrême | 12 | sahélien |
+| Lubumbashi | CD | 1260 | 2412 | 16 (Jan) | 26 | 8 | 1238 / 5 | T × H0 | mousson / été très humide, altitude | 14 | 1 260 m, Katanga |
+| Kisangani | CD | 400 | 3209 | 21 (Jan) | 31 | 19 | 1704 / 0 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | équateur, forêt |
+| Goma | CD | 1518 | 2113 | 14.7 (Apr) | 25.4 | 13.1 | 1192 / 1 | T × H0 | nuits fraîches, altitude | 14 | 1 500 m, Kivu |
+| Bukavu | CD | 1631 | 2196 | 15.7 (May) | 24.9 | 13.8 | 1317 / 2 | T × H0 | mousson / été très humide, altitude | 14 | 1 500 m, Kivu |
+| Mombasa | KE | 20 | 3738 | 24.8 (Mar) | 33.3 | 20.9 | 1073 / 1 | E0 × H0 | nuits > 24 °C | 11 | côte |
+| Kisumu | KE | 1174 | 2980 | 19.1 (Apr) | 28.3 | 17.6 | 1388 / 0 | T × H0 | altitude | 14 | lac Victoria, 1 130 m |
+| Eldoret | KE | 2095 | 1485 | 12 (Oct) | 23.1 | 9.9 | 1103 / 1 | T × H0 | nuits fraîches, mousson / été très humide, altitude | 14 | 2 100 m |
+| Arusha | TZ | 1415 | 1818 | 13 (Apr) | 25 | 8 | 1180 / 3 | T × H0 | nuits fraîches, altitude | 14 | 1 400 m |
+| Mwanza | TZ | 1144 | 2774 | 18.4 (Apr) | 28.5 | 15.6 | 1115 / 3 | T × H0 | altitude | 14 | lac Victoria |
+| Zanzibar | TZ | 14 | 3771 | 24.5 (Jan) | 32.6 | 21 | 1650 / 0 | E0 × H0 | nuits > 24 °C | 11 | île |
+| Dire Dawa | ET | 1204 | 3726 | 22.6 (Jun) | 35.6 | 14.6 | 792 / 4 | E1 × H0 | nuits chaudes, altitude | 12 | 1 200 m, chaud |
+| Mekele | ET | 2250 | 1831 | 13.4 (May) | 26.8 | 8.9 | 601 / 7 | T × H0 | nuits fraîches, altitude | 14 | 2 250 m, Tigré |
+| Bahir Dar | ET | 1799 | 2252 | 15.4 (May) | 29.2 | 8.8 | 1428 / 6 | T × H0 | mousson / été très humide, altitude | 14 | 1 800 m, lac Tana |
+| Jimma | ET | 1719 | 2148 | 13.8 (Aug) | 25 | 7.7 | 1543 / 0 | T × H0 | nuits fraîches, mousson / été très humide, altitude | 14 | 1 780 m, humide |
+| Fès | MA | 410 | 2539 | 18.3 (Aug) | 35.1 | 3.7 | 488 / 4 | E1 × H1 | — | 2 | intérieur, continental |
+| Tanger | MA | 20 | 2247 | 19.1 (Aug) | 28.6 | 8.8 | 736 / 4 | E1 × H0 | — | 1 | détroit |
+| Oujda | MA | 549 | 2575 | 19.4 (Aug) | 34.8 | 4.3 | 271 / 8 | E1 × H1 | aride | 13 | est, semi-aride |
+| Oran | DZ | 118 | 2620 | 21 (Aug) | 32.4 | 5.4 | 355 / 5 | E1 × H0 | nuits chaudes | 1 | côte ouest |
+| Constantine | DZ | 574 | 2380 | 18.5 (Aug) | 34.6 | 2.3 | 502 / 3 | E1 × H1 | — | 2 | 600 m |
+| Tamanrasset | DZ | 1320 | 3679 | 23.4 (Jul) | 36.1 | 4.9 | 58 / 12 | E1 × H1 | nuits chaudes, aride, altitude | 13 | Hoggar, 1 320 m, désert |
+| Sfax | TN | 8 | 3024 | 23.3 (Aug) | 33.4 | 6.8 | 217 / 11 | E1 × H0 | nuits chaudes, aride | 13 | côte sèche |
+| Louxor | EG | 89 | 4526 | 25.7 (Jul) | 41.4 | 7.1 | 8 / 12 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | Haute-Égypte |
+| Tamale | GH | 196 | 3674 | 26.2 (Mar) | 38.9 | 19.5 | 1074 / 4 | E0 × H0 | nuits > 24 °C, chaleur extrême, mousson / été très humide | 11 | savane nord |
+| Saint-Louis (SN) | SN | 8 | 3711 | 25.1 (Aug) | 32.1 | 16.1 | 272 / 9 | E1 × H0 | nuits > 24 °C, aride | 13 | nord, côte |
+| Tombouctou | ML | 274 | 4747 | 27.3 (Jun) | 41.6 | 13 | 183 / 10 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | Sahara |
+| Garoua | CM | 199 | 3963 | 26.4 (Apr) | 39.5 | 17.3 | 997 / 5 | E1 × H0 | nuits > 24 °C, chaleur extrême, mousson / été très humide | 12 | nord, savane |
+| Bamenda | CM | 1258 | 2099 | 16.7 (Apr) | 25.6 | 13.1 | 2260 / 3 | T × H0 | mousson / été très humide, altitude | 14 | 1 260 m |
+| Huambo | AO | 1716 | 2105 | 14.4 (Jan) | 24.9 | 7.8 | 1398 / 5 | T × H0 | nuits fraîches, mousson / été très humide, altitude | 14 | 1 700 m |
+| Lubango | AO | 1760 | 1972 | 13.4 (Sep) | 28.2 | 7.9 | 909 / 5 | T × H0 | nuits fraîches, mousson / été très humide, altitude | 14 | 1 760 m |
+| Beira | MZ | 6 | 3580 | 24.6 (Jan) | 31.4 | 16.9 | 1594 / 1 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | côte, cyclones |
+| Nampula | MZ | 431 | 3342 | 22.5 (Jan) | 31.2 | 16.6 | 1072 / 6 | E1 × H0 | nuits chaudes, mousson / été très humide | 12 | nord |
+| Ndola | ZM | 1307 | 2718 | 17.5 (Nov) | 30.7 | 6.1 | 1128 / 7 | E1 × H0 | mousson / été très humide, altitude | 14 | Copperbelt, 1 270 m |
+| Bulawayo | ZW | 1348 | 2336 | 16.5 (Jan) | 27.7 | 7.2 | 575 / 5 | E1 × H0 | altitude | 14 | 1 350 m, sec |
+| Toamasina | MG | 12 | 3358 | 23.2 (Jan) | 30.7 | 17.3 | 3198 / 0 | E1 × H0 | nuits chaudes, mousson / été très humide | 12 | côte est humide |
+| Antsirabe | MG | 1513 | 2043 | 15.3 (Jan) | 24.9 | 6.7 | 1247 / 5 | T × H0 | mousson / été très humide, altitude | 14 | 1 500 m, frais |
+| Gulu | UG | 1104 | 2717 | 18 (Mar) | 30.7 | 16.3 | 1539 / 2 | T × H0 | mousson / été très humide, altitude | 14 | nord |
+| Mbarara | UG | 1422 | 2419 | 17.2 (Feb) | 28.1 | 15.8 | 773 / 2 | T × H0 | altitude | 14 | 1 400 m |
+| Hargeisa | SO | 1330 | 2944 | 17.7 (May) | 30.5 | 11.6 | 412 / 5 | T × H0 | altitude | 14 | 1 330 m, semi-aride |
+| Port-Soudan | SD | 10 | 4858 | 30.5 (Aug) | 42.7 | 19.2 | 81 / 12 | E0 × H0 | nuits > 24 °C, chaleur extrême, aride | 11 | mer Rouge |
+| Gqeberha (Port Elizabeth) | ZA | 61 | 2071 | 17.6 (Feb) | 26.1 | 7.9 | 591 / 0 | T × H0 | — | 14 | côte sud |
+| Bloemfontein | ZA | 1396 | 2167 | 15.1 (Jan) | 30.8 | -2.3 | 535 / 5 | E1 × H1 | altitude | 2 | 1 400 m, gel |
+| Kimberley | ZA | 1224 | 2640 | 17.3 (Jan) | 32.7 | 1.4 | 404 / 5 | E1 × H1 | altitude | 2 | 1 200 m, semi-aride |
+| Nelspruit | ZA | 660 | 2636 | 19 (Jan) | 29 | 6 | 767 / 5 | E1 × H0 | altitude | 12 | Lowveld, subtropical |
+| Djeddah | SA | 7 | 4566 | 28.6 (Aug) | 38.7 | 18.8 | 60 / 12 | E0 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | mer Rouge, humide |
+| Abha | SA | 2228 | 2550 | 17.8 (Jul) | 31 | 7.9 | 295 / 7 | E1 × H0 | aride, altitude | 14 | 2 270 m, Asir, pluies d'été |
+| Médine | SA | 620 | 5186 | 30.5 (Aug) | 43.8 | 12.1 | 60 / 12 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride, altitude | 13 | désert |
+| Aden | YE | 7 | 4485 | 28.8 (Jun) | 36.6 | 22.6 | 37 / 12 | E0 × H0 | nuits > 24 °C, aride | 11 | côte torride |
+| Salalah | OM | 13 | 3756 | 27.6 (Jun) | 31.9 | 19.3 | 99 / 12 | E0 × H0 | nuits > 24 °C, aride | 11 | mousson khareef |
+| Mossoul | IQ | 228 | 3826 | 25.4 (Jul) | 43.4 | 2.6 | 357 / 6 | E1 × H1 | nuits > 24 °C, chaleur extrême | 2 | nord |
+| Erbil | IQ | 429 | 3842 | 26.5 (Jul) | 42.4 | 2.9 | 420 / 6 | E1 × H1 | nuits > 24 °C, chaleur extrême | 2 | Kurdistan |
+| Mashhad | IR | 980 | 2617 | 20.9 (Jul) | 35.3 | -1.8 | 246 / 8 | E1 × H1 | aride, altitude | 13 | 980 m, continental |
+| Ispahan | IR | 1578 | 3002 | 21.7 (Jul) | 37.6 | -2.8 | 186 / 10 | E1 × H1 | nuits chaudes, aride, altitude | 13 | 1 580 m, aride |
+| Tabriz | IR | 1396 | 2223 | 20.1 (Jul) | 33.6 | -5.3 | 259 / 9 | E1 × H2 | aride, altitude | 10 | 1 350 m, hiver froid |
+| Chiraz | IR | 1545 | 3217 | 20.6 (Jul) | 38.7 | -0.2 | 324 / 7 | E1 × H1 | chaleur extrême, altitude | 2 | 1 500 m |
+| Bandar Abbas | IR | 9 | 4631 | 30.7 (Jul) | 38.4 | 12 | 170 / 9 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | Golfe, humide |
+| Rasht | IR | 4 | 2419 | 21.8 (Jul) | 30.5 | 3.8 | 1383 / 0 | E1 × H1 | nuits chaudes | 2 | Caspienne, humide |
+| Alep | SY | 401 | 3147 | 22.8 (Jul) | 36.8 | 2.4 | 314 / 7 | E1 × H1 | nuits chaudes | 2 | piment d'Alep (Halaby) |
+| Bursa | TR | 155 | 2165 | 18.7 (Aug) | 31.7 | 1.7 | 719 / 2 | E1 × H1 | — | 2 | kapya |
+| Gaziantep | TR | 842 | 2676 | 22.1 (Jul) | 36 | 0.4 | 602 / 4 | E1 × H1 | nuits chaudes, altitude | 2 | 29 % du piment séché turc |
+| Diyarbakır | TR | 674 | 2848 | 21.7 (Jul) | 38.9 | -2 | 499 / 4 | E1 × H1 | nuits chaudes, chaleur extrême, altitude | 2 | sud-est, 40 °C |
+| Konya | TR | 1030 | 1783 | 17.2 (Aug) | 30.9 | -3.9 | 325 / 7 | E2 × H1 | altitude | 4 | plateau anatolien, 1 000 m |
+| Trabzon | TR | 39 | 2022 | 21.2 (Aug) | 28.1 | 4.6 | 902 / 0 | E1 × H1 | nuits chaudes | 2 | mer Noire, humide |
+| Kayseri | TR | 1054 | 1557 | 13.5 (Jul) | 31.3 | -5.4 | 408 / 4 | E2 × H2 | nuits fraîches, altitude | 7 | 1 050 m, continental |
+| Van | TR | 1708 | 1480 | 16.2 (Aug) | 28.8 | -6 | 410 / 4 | E2 × H2 | altitude | 7 | 1 730 m, lac |
+| Haïfa | IL | 101 | 3191 | 25.1 (Aug) | 31.6 | 10 | 542 / 7 | E1 × H0 | nuits > 24 °C | 1 | côte |
+| Eilat | IL | 63 | 4344 | 27.4 (Aug) | 40 | 10.4 | 24 / 12 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | désert, mer Rouge |
+| Aqaba | JO | 46 | 4402 | 26.7 (Aug) | 41.1 | 9.6 | 29 / 12 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | mer Rouge |
+| Jacksonville | US | 5 | 3193 | 22.7 (Aug) | 32.6 | 5.8 | 1356 / 0 | E1 × H0 | nuits chaudes, mousson / été très humide | 12 | Floride nord |
+| Austin | US | 149 | 3469 | 23.9 (Aug) | 36.6 | 5.4 | 921 / 0 | E1 × H0 | nuits chaudes | 12 | Texas central |
+| Columbus (OH) | US | 235 | 1874 | 18.6 (Jul) | 29.7 | -5.6 | 1056 / 0 | E2 × H2 | — | 7 | Midwest |
+| Indianapolis | US | 218 | 1930 | 19.1 (Jul) | 29.6 | -6.2 | 1108 / 0 | E1 × H2 | — | 10 | Midwest |
+| El Paso | US | 1133 | 3174 | 22.8 (Jul) | 35.4 | 1.3 | 223 / 9 | E1 × H1 | nuits chaudes, aride, altitude | 13 | désert de Chihuahua |
+| Memphis | US | 78 | 2901 | 23.1 (Jul) | 33.3 | 0.7 | 1395 / 0 | E1 × H1 | nuits chaudes | 2 | Mississippi |
+| Louisville | US | 142 | 2462 | 21.6 (Jul) | 31.7 | -2.3 | 1228 / 0 | E1 × H1 | nuits chaudes | 2 | Ohio |
+| Colorado Springs | US | 1832 | 1377 | 14.6 (Jul) | 30.3 | -7.5 | 404 / 6 | E2 × H2 | nuits fraîches, altitude | 7 | 1 830 m |
+| Virginia Beach | US | 3 | 2603 | 22.7 (Jul) | 31.9 | 0.9 | 1249 / 0 | E1 × H1 | nuits chaudes | 2 | côte atlantique |
+| Tampa | US | 1 | 3639 | 24.9 (Aug) | 32.9 | 11.6 | 1257 / 0 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | Floride ouest |
+| Tulsa | US | 220 | 2733 | 22.8 (Jul) | 34.2 | -2.2 | 1040 / 0 | E1 × H1 | nuits chaudes | 2 | plaines |
+| Wichita | US | 396 | 2418 | 21.3 (Jul) | 33.7 | -5.3 | 871 / 1 | E1 × H2 | nuits chaudes | 10 | plaines |
+| Orlando | US | 30 | 3439 | 23.2 (Aug) | 33.1 | 9.7 | 1307 / 0 | E1 × H0 | nuits chaudes, mousson / été très humide | 12 | Floride centrale |
+| Cincinnati | US | 191 | 1975 | 18.8 (Jul) | 30 | -4.9 | 1150 / 0 | E2 × H1 | — | 4 | Ohio |
+| Reno | US | 1373 | 1796 | 15.8 (Jul) | 34.4 | -3.5 | 187 / 11 | E2 × H1 | aride, altitude | 4 | 1 370 m, désert froid |
+| Richmond | US | 64 | 2350 | 20.7 (Jul) | 31.9 | -1.8 | 1156 / 0 | E1 × H1 | — | 2 | Virginie |
+| Little Rock | US | 102 | 2688 | 21.8 (Jul) | 33.2 | -0.6 | 1281 / 0 | E1 × H1 | nuits chaudes | 2 | Sud |
+| Des Moines | US | 266 | 1790 | 19.1 (Jul) | 29.8 | -10.1 | 928 / 1 | E2 × H2 | — | 7 | Corn Belt |
+| Madison | US | 267 | 1356 | 16.4 (Jul) | 27.8 | -11.2 | 943 / 0 | E2 × H2 | — | 7 | Wisconsin |
+| Grand Rapids | US | 195 | 1480 | 16.9 (Jul) | 28.4 | -7.4 | 1001 / 0 | E2 × H2 | — | 7 | Michigan |
+| Albany | US | 45 | 1488 | 16.9 (Jul) | 28.8 | -8.9 | 1033 / 0 | E2 × H2 | — | 7 | État de New York |
+| Hartford | US | 18 | 1592 | 17.4 (Jul) | 29.6 | -7.3 | 1195 / 0 | E2 × H2 | — | 7 | Nouvelle-Angleterre |
+| Providence | US | 2 | 1612 | 18.4 (Jul) | 28.7 | -5.5 | 1208 / 0 | E2 × H2 | — | 7 | Nouvelle-Angleterre |
+| Sioux Falls | US | 448 | 1518 | 17.4 (Jul) | 29.6 | -13.1 | 707 / 3 | E2 × H2 | — | 7 | Dakota |
+| Rapid City | US | 988 | 1246 | 14.7 (Jul) | 30.2 | -10.7 | 443 / 5 | E3 × H2 | nuits fraîches, altitude | 6 (limite) | Black Hills |
+| Cheyenne | US | 1856 | 1076 | 13.4 (Jul) | 28.9 | -7.7 | 391 / 6 | E3 × H2 | nuits fraîches, altitude | 6 (limite) | 1 850 m |
+| Helena | US | 1237 | 1089 | 12.8 (Jul) | 30.1 | -10.3 | 290 / 10 | E3 × H2 | nuits fraîches, aride, altitude | 6 (limite) | Montana |
+| Missoula | US | 978 | 951 | 10.8 (Jul) | 29.7 | -7.9 | 358 / 9 | E3 × H2 | nuits fraîches, aride, altitude | 6 | Rocheuses |
+| Bozeman | US | 1468 | 835 | 10.9 (Jul) | 27.8 | -9.7 | 509 / 3 | E3 × H2 | nuits fraîches, altitude | 6 | 1 460 m |
+| Bend | US | 1106 | 845 | 9.2 (Jul) | 28.8 | -4.8 | 268 / 9 | E3 × H1 | nuits fraîches, aride, altitude | 6 | Oregon sec, 1 100 m |
+| Eugene | US | 131 | 1187 | 10.9 (Jul) | 28.9 | 1.3 | 1037 / 2 | E3 × H1 | nuits fraîches | 5 (limite) | Willamette |
+| Eureka | US | 12 | 650 | 11.7 (Aug) | 17.8 | 4.4 | 1026 / 4 | E4 × H1 | nuits fraîches | 9 | côte brumeuse |
+| Santa Barbara | US | 15 | 1887 | 15.7 (Aug) | 25.4 | 7.8 | 482 / 7 | T × H0 | — | 14 | côte |
+| Palm Springs | US | 146 | 4170 | 26.6 (Aug) | 42.3 | 7.9 | 117 / 12 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | désert |
+| Juneau | US | 17 | 302 | 10.1 (Jul) | 17.8 | -4.6 | 1702 / 0 | E4 × H1 | nuits fraîches, mousson / été très humide, jours longs | 9 | Alaska côtier |
+| Bakersfield | US | 123 | 3013 | 21.8 (Jul) | 36.8 | 4.2 | 162 / 11 | E1 × H1 | nuits chaudes, aride | 13 | vallée de San Joaquin |
+| Lubbock | US | 976 | 2642 | 20.6 (Jul) | 34.1 | -2.7 | 466 / 5 | E1 × H1 | altitude | 2 | Panhandle, 980 m |
+| Amarillo | US | 1118 | 2350 | 19.1 (Jul) | 33.8 | -3.9 | 499 / 4 | E1 × H1 | altitude | 2 | Panhandle |
+| Baltimore | US | 10 | 2109 | 19.8 (Jul) | 31.6 | -3.7 | 1143 / 0 | E1 × H1 | — | 2 | Chesapeake |
+| London (ON) | CA | 252 | 1216 | 15.3 (Jul) | 26.6 | -9.1 | 1012 / 0 | E3 × H2 | — | 8 (limite) | sud-ouest ontarien |
+| Kitchener | CA | 336 | 1069 | 13.7 (Jul) | 26.6 | -10.3 | 851 / 0 | E3 × H2 | nuits fraîches | 8 (limite) | Ontario |
+| Windsor (ON) | CA | 190 | 1565 | 18 (Jul) | 28.3 | -7.1 | 954 / 0 | E2 × H2 | — | 7 | le plus chaud du Canada |
+| Sudbury | CA | 266 | 877 | 13.4 (Jul) | 25 | -17.5 | 912 / 0 | E3 × H2 | nuits fraîches | 8 | Bouclier |
+| Kamloops | CA | 414 | 1306 | 14.5 (Jul) | 29.3 | -5.7 | 278 / 10 | E2 × H2 | nuits fraîches, aride | 7 (limite) | vallée sèche |
+| Prince George | CA | 578 | 473 | 9.1 (Jul) | 22.6 | -11.7 | 590 / 1 | E4 × H2 | nuits fraîches | 9 | nord de la C.-B. |
+| Lethbridge | CA | 907 | 788 | 10.5 (Jul) | 26.3 | -12.1 | 373 / 7 | E3 × H2 | nuits fraîches, altitude | 6 | chinook, 930 m |
+| Fredericton | CA | 110 | 932 | 13.4 (Jul) | 25.9 | -14.6 | 1095 / 0 | E3 × H2 | nuits fraîches | 8 | Nouveau-Brunswick |
+| Charlottetown | CA | 14 | 785 | 14.1 (Jul) | 23.3 | -12.1 | 1158 / 0 | E3 × H2 | nuits fraîches | 8 | Île-du-Prince-Édouard |
+| Saint John (NB) | CA | 30 | 662 | 11.6 (Jul) | 23 | -13.2 | 1271 / 0 | E4 × H2 | nuits fraîches | 9 | Fundy, brumeux |
+| Ciudad Juárez | MX | 1124 | 3181 | 22.7 (Jul) | 36.3 | 1.1 | 218 / 9 | E1 × H1 | nuits chaudes, aride, altitude | 13 | désert de Chihuahua |
+| Torreón | MX | 1124 | 3406 | 20.8 (Jun) | 35.4 | 6.8 | 206 / 11 | E1 × H0 | aride, altitude | 13 | Comarca Lagunera, chile |
+| Mexicali | MX | 4 | 4268 | 27.3 (Aug) | 43.1 | 7.2 | 70 / 12 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | 50 °C |
+| Acapulco | MX | 10 | 3920 | 25.1 (Jun) | 32.1 | 23.2 | 1435 / 6 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Pacifique |
+| Morelia | MX | 1917 | 2096 | 13.4 (Jun) | 28.4 | 5.2 | 804 / 6 | T × H0 | nuits fraîches, altitude | 14 | 1 900 m |
+| Aguascalientes | MX | 1885 | 2519 | 16.7 (Jun) | 30.2 | 5.8 | 546 / 7 | E1 × H0 | altitude | 14 | 1 880 m |
+| Durango | MX | 1880 | 2335 | 15.2 (Jun) | 31.8 | 2.1 | 530 / 7 | E1 × H1 | altitude | 2 | 1 880 m, chile seco |
+| Villahermosa | MX | 10 | 3996 | 23.9 (Jun) | 34.6 | 19.3 | 1094 / 2 | E0 × H0 | nuits chaudes | 11 | Tabasco, 2 000 mm |
+| Saltillo | MX | 1578 | 2474 | 16.9 (Jul) | 29.4 | 4.9 | 326 / 8 | E1 × H1 | altitude | 2 | 1 600 m, sec |
+| Mazatlán | MX | 1 | 3732 | 25.5 (Jul) | 32.8 | 14.9 | 800 / 6 | E1 × H0 | nuits > 24 °C | 12 | Pacifique |
+| Valencia (VE) | VE | 547 | 3316 | 22.4 (May) | 32.5 | 20 | 1405 / 1 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | 500 m |
+| Teresina | BR | 87 | 3929 | 23.7 (Nov) | 36.4 | 20.8 | 1329 / 5 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | la plus chaude du Brésil |
+| Natal | BR | 32 | 3656 | 24.7 (Dec) |  | 21 | 1691 / 3 | E0 × H0 | nuits > 24 °C | 11 | Nordeste, alizés |
+| Vitória | BR | 16 | 3376 | 24.4 (Feb) | 32 | 19.6 | 1384 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | côte |
+| Londrina | BR | 605 | 2907 | 20.2 (Jan) | 30 | 11.7 | 1583 / 0 | T × H0 | mousson / été très humide, altitude | 14 | Paraná, 600 m |
+| Ribeirão Preto | BR | 554 | 3090 | 19.7 (Jan) | 30 | 12.8 | 1396 / 3 | T × H0 | mousson / été très humide | 14 | São Paulo intérieur |
+| Uberlândia | BR | 867 | 2850 | 19.6 (Jan) | 29.4 | 13.9 | 1606 / 3 | T × H0 | mousson / été très humide, altitude | 14 | Minas, 870 m |
+| Palmas | BR | 271 | 3540 | 23.4 (Sep) | 37.3 | 19.6 | 1750 / 3 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | Cerrado chaud |
+| Bahía Blanca | AR | 20 | 2002 | 16.3 (Jan) | 31.2 | 2.4 | 639 / 0 | E1 × H1 | — | 2 | pampa sud, vent |
+| Resistencia | AR | 45 | 3058 | 21.2 (Jan) | 33.4 | 9.4 | 1393 / 1 | E1 × H0 | nuits chaudes, mousson / été très humide | 12 | Chaco, 45 °C |
+| Río Gallegos | AR | 1 | 329 | 7.4 (Jan) | 20 | -2.3 | 277 / 11 | E4 × H1 | nuits fraîches, aride | 9 | Patagonie sud |
+| Iquique | CL | 15 | 2149 | 18.9 (Jan) | 25.4 | 13.9 | 1 / 12 | T × H0 | aride | 14 | désert côtier |
+| Ciudad del Este | PY | 197 | 3110 | 21.4 (Jan) | 32.5 | 11.4 | 1855 / 0 | E1 × H0 | nuits chaudes, mousson / été très humide | 12 | Paraná |
+| Salto (UY) | UY | 52 | 2630 | 19.1 (Jan) | 32.2 | 7.1 | 1386 / 0 | E1 × H0 | mousson / été très humide | 12 | nord chaud |
+| Dortmund | DE | 96 | 904 | 13 (Jul) | 22 | -1 | 865 / 0 | E3 × H1 | nuits fraîches | 5 | Ruhr |
+| Brême | DE | 17 | 923 | 12.9 (Jul) | 23.6 | -0.5 | 670 / 0 | E3 × H1 | nuits fraîches | 5 | nord |
+| Münster | DE | 64 | 987 | 13.4 (Jul) | 24.2 | 0 | 736 / 0 | E3 × H1 | nuits fraîches | 5 | Westphalie |
+| Mannheim | DE | 100 | 1320 | 14.6 (Jul) | 26.7 | 0.2 | 640 / 0 | E2 × H1 | nuits fraîches | 4 (limite) | fossé rhénan, chaud |
+| Karlsruhe | DE | 118 | 1333 | 15 (Jul) | 27 | -0.3 | 750 / 0 | E2 × H1 | — | 4 (limite) | la plus chaude d'Allemagne avec Fribourg |
+| Kiel | DE | 7 | 821 | 13.1 (Aug) | 22.1 | -0.4 | 756 / 0 | E3 × H1 | nuits fraîches | 5 | Baltique |
+| Rostock | DE | 18 | 944 | 15 (Jul) | 22 | -0.2 | 614 / 0 | E3 × H1 | — | 5 | Baltique |
+| Magdebourg | DE | 47 | 1054 | 13.6 (Jul) | 25 | -1.4 | 515 / 2 | E3 × H1 | nuits fraîches | 5 (limite) | sec, Elbe |
+| Erfurt | DE | 194 | 895 | 12.8 (Jul) | 23.6 | -2.5 | 535 / 2 | E3 × H1 | nuits fraîches | 5 | Thuringe |
+| Ratisbonne | DE | 341 | 1045 | 13.4 (Jul) | 26.1 | -2.9 | 657 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Danube |
+| Wurtzbourg | DE | 204 | 1112 | 14.1 (Jul) | 25.5 | -1.4 | 574 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Franconie viticole |
+| Kassel | DE | 164 | 905 | 13.3 (Jul) | 23.6 | -1.6 | 707 / 0 | E3 × H1 | nuits fraîches | 5 | Hesse nord |
+| Sarrebruck | DE | 195 | 966 | 13.4 (Jul) | 24.2 | -1 | 861 / 0 | E3 × H1 | nuits fraîches | 5 | Sarre |
+| Bielefeld | DE | 111 | 932 | 12 (Aug) | 24 | -0.2 | 867 / 0 | E3 × H1 | nuits fraîches | 5 | Westphalie |
+| Düsseldorf | DE | 42 | 1131 | 14 (Jul) | 24.7 | 0.5 | 751 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Rhin |
+| Sheffield | UK | 75 | 791 | 12.8 (Jul) | 21.4 | 2.2 | 832 / 0 | E3 × H1 | nuits fraîches | 5 | Pennines |
+| Liverpool | UK | 30 | 803 | 13.5 (Jul) | 20 | 2.7 | 825 / 0 | E3 × H1 | nuits fraîches | 5 | Mersey |
+| Leicester | UK | 65 | 638 | 10.8 (Jul) | 21.6 | 0.5 | 685 / 0 | E4 × H1 | nuits fraîches | 9 | Midlands |
+| Coventry | UK | 89 | 827 | 12.6 (Jul) | 22 | 1.8 | 698 / 0 | E3 × H1 | nuits fraîches | 5 | Midlands |
+| Nottingham | UK | 46 | 772 | 12.4 (Jul) | 21.5 | 1.7 | 716 / 0 | E3 × H1 | nuits fraîches | 5 | Midlands |
+| Reading | UK | 51 | 917 | 12.9 (Jul) | 22.7 | 2.1 | 658 / 0 | E3 × H1 | nuits fraîches | 5 | Tamise |
+| Hull | UK | 8 | 846 | 12.7 (Jul) | 22 | 2.1 | 693 / 0 | E3 × H1 | nuits fraîches | 5 | Humber |
+| Newcastle | UK | 54 | 588 | 11.3 (Jul) | 20.2 | 1.3 | 676 / 0 | E4 × H1 | nuits fraîches | 9 | Tyne |
+| Aberdeen | UK | 13 | 450 | 11 (Jul) | 18.5 | 0.9 | 833 / 0 | E4 × H1 | nuits fraîches, jours longs | 9 | Écosse nord-est |
+| Southampton | UK | 19 | 1076 | 14 (Aug) | 22.5 | 3 | 819 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | côte sud |
+| Brighton | UK | 29 | 923 | 13.3 (Jul) | 21.2 | 3.1 | 681 / 0 | E3 × H1 | nuits fraîches | 5 | côte sud |
+| York | UK | 17 | 735 | 12.1 (Jul) | 21.4 | 1.2 | 634 / 0 | E3 × H1 | nuits fraîches | 5 | Yorkshire |
+| Oxford | UK | 72 | 956 | 13.1 (Jul) | 23.1 | 2.3 | 682 / 0 | E3 × H1 | nuits fraîches | 5 | Tamise |
+| Cambridge | UK | 12 | 932 | 12.6 (Jul) | 23.3 | 1.7 | 569 / 0 | E3 × H1 | nuits fraîches | 5 | le plus sec du pays |
+| Swansea | UK | 18 | 892 | 14.2 (Aug) | 19.7 | 4.1 | 1022 / 0 | E3 × H1 | nuits fraîches | 5 | Galles |
+| Dundee | UK | 77 | 521 | 11 (Jul) | 19.4 | 0.7 | 749 / 0 | E4 × H1 | nuits fraîches, jours longs | 9 | Écosse est |
+| Le Havre | FR | 5 | 1091 | 15.6 (Aug) | 21.2 | 3.9 | 790 / 0 | E3 × H1 | — | 5 (limite) | estuaire |
+| Toulon | FR | 12 | 2272 | 20.2 (Aug) | 29.8 | 6.3 | 633 / 3 | E1 × H0 | — | 1 | Var, littoral |
+| Le Mans | FR | 65 | 1363 | 14.6 (Jul) | 26 | 2.2 | 693 / 0 | E2 × H1 | nuits fraîches | 4 | Sarthe |
+| Mulhouse | FR | 238 | 1272 | 14.2 (Jul) | 26.4 | -0.8 | 764 / 0 | E2 × H1 | nuits fraîches | 4 (limite) | Alsace sud |
+| La Rochelle | FR | 13 | 1528 | 16.4 (Jul) | 24.6 | 4.1 | 754 / 0 | E2 × H1 | — | 4 | Atlantique |
+| Troyes | FR | 106 | 1183 | 13.4 (Jul) | 26.2 | 0.3 | 645 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Champagne sud |
+| Bourges | FR | 144 | 1376 | 14.8 (Jul) | 26.2 | 1.4 | 743 / 0 | E2 × H1 | nuits fraîches | 4 | centre |
+| Lorient | FR | 10 | 1112 | 13.6 (Jul) | 22.5 | 3.8 | 943 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Bretagne sud |
+| Quimper | FR | 13 | 1051 | 13.6 (Jul) | 21.8 | 4.1 | 1214 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Finistère |
+| Saint-Brieuc | FR | 96 | 935 | 13.2 (Aug) | 21.6 | 3.6 | 757 / 0 | E3 × H1 | nuits fraîches | 5 | Côtes-d'Armor |
+| Cherbourg | FR | 6 | 837 | 13.4 (Aug) | 20.2 | 3.6 | 940 / 0 | E3 × H1 | nuits fraîches | 5 | Cotentin |
+| Dunkerque | FR | 5 | 1113 | 15.8 (Aug) | 21.7 | 3.4 | 691 / 0 | E3 × H1 | — | 5 (limite) | mer du Nord |
+| Colmar | FR | 193 | 1336 | 14.4 (Jul) | 26.7 | -0.8 | 595 / 0 | E2 × H1 | nuits fraîches | 4 (limite) | la plus sèche de France |
+| Belfort | FR | 362 | 1058 | 13.8 (Jul) | 24.5 | -1.5 | 1122 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | trouée |
+| Mâcon | FR | 208 | 1507 | 15.9 (Jul) | 27.1 | 0.7 | 834 / 0 | E2 × H1 | — | 4 | Saône |
+| Vichy | FR | 266 | 1290 | 13.6 (Jul) | 26.8 | -0.1 | 769 / 0 | E2 × H1 | nuits fraîches | 4 (limite) | Allier |
+| Montluçon | FR | 208 | 1351 | 13.8 (Jul) | 27.4 | 0.1 | 637 / 0 | E2 × H1 | nuits fraîches | 4 | Allier |
+| Périgueux | FR | 101 | 1422 | 14.3 (Jul) | 27 | 1.1 | 870 / 0 | E2 × H1 | nuits fraîches | 4 | Dordogne |
+| Agen | FR | 57 | 1718 | 15.7 (Jul) | 28 | 2.3 | 708 / 0 | E2 × H1 | — | 4 | Garonne |
+| Rodez | FR | 627 | 1147 | 13.4 (Jul) | 25.7 | -0.5 | 869 / 0 | E3 × H1 | nuits fraîches, altitude | 6 (limite) | Aveyron, 630 m |
+| Albi | FR | 177 | 1761 | 16.1 (Jul) | 28.8 | 1.7 | 734 / 0 | E2 × H1 | — | 4 | Tarn |
+| Tarbes | FR | 316 | 1425 | 15.1 (Jul) | 25.2 | 1.1 | 1081 / 0 | E2 × H1 | — | 3 | piémont |
+| Carcassonne | FR | 113 | 1868 | 17.3 (Jul) | 28.8 | 3.5 | 665 / 0 | E2 × H1 | — | 4 | Aude |
+| Béziers | FR | 66 | 2089 | 17.9 (Jul) | 30.9 | 3.6 | 585 / 3 | E1 × H1 | — | 2 | Hérault |
+| Arles | FR | 24 | 2036 | 18 (Jul) | 29.8 | 3.4 | 570 / 3 | E1 × H1 | — | 2 | Camargue |
+| Briançon | FR | 1326 | 751 | 10.5 (Jul) | 24.8 | -5 | 759 / 0 | E3 × H1 | nuits fraîches, altitude | 6 | 1 326 m, la plus haute ville de France |
+| Bastia | FR | 1 | 2171 | 19.8 (Aug) | 29.8 | 5.1 | 817 / 2 | E1 × H0 | — | 1 | Corse nord |
+| Angoulême | FR | 105 | 1577 | 15.3 (Jul) | 27.2 | 2.5 | 815 / 0 | E2 × H1 | — | 4 | Charente |
+| Auxerre | FR | 120 | 1348 | 14.6 (Jul) | 26.4 | 1.3 | 685 / 0 | E2 × H1 | nuits fraîches | 4 (limite) | Yonne |
+| Nevers | FR | 192 | 1180 | 13.1 (Jul) | 26 | 0.2 | 784 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Nièvre |
+| Chartres | FR | 158 | 1162 | 13.5 (Jul) | 25.2 | 1.5 | 606 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Beauce |
+| Calais | FR | 6 | 947 | 13.6 (Aug) | 22.2 | 2.7 | 737 / 0 | E3 × H1 | nuits fraîches | 5 | Manche |
+| Valenciennes | FR | 29 | 1067 | 13.5 (Jul) | 24 | 1.3 | 694 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Nord |
+| Charleville-Mézières | FR | 151 | 886 | 11.8 (Jul) | 24.1 | -0.6 | 928 / 0 | E3 × H1 | nuits fraîches | 5 | Ardennes |
+| Gênes | IT | 19 | 2272 | 21.8 (Aug) | 28.3 | 6 | 1040 / 1 | E1 × H0 | nuits chaudes | 1 | Ligurie |
+| Catane | IT | 7 | 2997 | 22.3 (Aug) | 35.5 | 6.3 | 484 / 5 | E1 × H0 | nuits chaudes | 1 | Sicile est |
+| Trieste | IT | 2 | 2189 | 21.2 (Aug) | 29.1 | 4.2 | 950 / 0 | E1 × H1 | nuits chaudes | 2 | bora |
+| Vérone | IT | 59 | 2061 | 18.9 (Jul) | 30.4 | -0.5 | 831 / 0 | E1 × H1 | — | 2 | Vénétie |
+| Parme | IT | 57 | 2168 | 19.1 (Jul) | 31.6 | -0.4 | 774 / 1 | E1 × H1 | — | 2 | Émilie |
+| Pérouse | IT | 493 | 1905 | 17 (Aug) | 30.9 | 1 | 805 / 0 | E2 × H1 | — | 4 | Ombrie, 490 m |
+| Ancône | IT | 16 | 2355 | 21.8 (Aug) | 29.6 | 4.4 | 709 / 0 | E1 × H1 | nuits chaudes | 2 | Adriatique |
+| Pescara | IT | 4 | 1957 | 18.6 (Jul) | 28.4 | 3.6 | 685 / 0 | E2 × H1 | — | 4 | Abruzzes côte |
+| Reggio de Calabre | IT | 31 | 2590 | 22.2 (Aug) | 31.1 | 8.4 | 547 / 4 | E1 × H0 | nuits chaudes | 1 | détroit |
+| Trente | IT | 194 | 1770 | 17.4 (Jul) | 29.4 | -2.1 | 936 / 0 | E2 × H1 | — | 4 | Alpes |
+| Aoste | IT | 583 | 1532 | 15.5 (Jul) | 28.8 | -3.4 | 414 / 6 | E2 × H1 | — | 4 | 580 m |
+| L'Aquila | IT | 714 | 1483 | 14.2 (Jul) | 29 | -1.8 | 702 / 0 | E2 × H1 | nuits fraîches, altitude | 4 | 720 m, Apennin |
+| Lecce | IT | 49 | 2312 | 19 (Aug) | 32.2 | 3.6 | 639 / 3 | E1 × H1 | — | 2 | Pouilles |
+| Sassari | IT | 225 | 1915 | 18.9 (Aug) | 27.8 | 6 | 696 / 3 | E2 × H0 | — | 3 | Sardaigne |
+| Messine | IT | 3 | 2777 | 24.7 (Aug) | 31.4 | 9.7 | 949 / 2 | E1 × H0 | nuits > 24 °C | 1 | Sicile |
+| Malaga | ES | 22 | 2654 | 22 (Aug) | 31.5 | 7.9 | 506 / 5 | E1 × H0 | nuits chaudes | 1 | Costa del Sol |
+| Alicante | ES | 18 | 2620 | 21.8 (Aug) | 31.1 | 6.7 | 285 / 9 | E1 × H0 | nuits chaudes, aride | 13 | Levant sec |
+| Cordoue | ES | 117 | 2831 | 19.6 (Aug) | 37 | 3.7 | 573 / 3 | E1 × H1 | — | 2 | la plus chaude d'Europe |
+| Grenade (ES) | ES | 689 | 2208 | 17.7 (Jul) | 34.2 | 1.2 | 353 / 4 | E1 × H1 | altitude | 2 | 680 m |
+| Badajoz | ES | 192 | 2538 | 17.7 (Aug) | 35 | 3.6 | 429 / 4 | E1 × H1 | — | 2 | Estrémadure |
+| Salamanque | ES | 698 | 1462 | 12.5 (Jul) | 30.6 | -0.8 | 355 / 6 | E2 × H1 | nuits fraîches, altitude | 4 | 800 m, meseta |
+| Burgos | ES | 863 | 1143 | 11.8 (Aug) | 28 | -0.6 | 546 / 2 | E3 × H1 | nuits fraîches, altitude | 6 (limite) | 860 m, froid |
+| Vitoria | ES | 525 | 1152 | 12.5 (Aug) | 25.9 | 1.1 | 749 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Álava |
+| Saint-Sébastien | ES | 10 | 1800 | 17.8 (Aug) | 25.9 | 5.4 | 1747 / 0 | E2 × H0 | — | 3 | Cantabrique |
+| Oviedo | ES | 237 | 1332 | 15 (Aug) | 23.7 | 4.7 | 1028 / 0 | E2 × H1 | — | 4 (limite) | Asturies |
+| Santander | ES | 1 | 1586 | 17.8 (Aug) | 23.3 | 7.7 | 1074 / 0 | E2 × H0 | — | 3 | Cantabrique |
+| Vigo | ES | 86 | 1537 | 15 (Aug) | 25.2 | 5.6 | 1695 / 0 | E2 × H0 | — | 3 | Galice sud |
+| Santa Cruz de Tenerife | ES | 10 | 2879 | 22.3 (Aug) | 29.3 | 15.4 | 220 / 8 | E1 × H0 | nuits chaudes, aride | 13 | Canaries |
+| Faro | PT | 24 | 2427 | 19.9 (Aug) | 29.2 | 8.3 | 455 / 5 | E1 × H0 | — | 1 | Algarve |
+| Coimbra | PT | 59 | 1964 | 16 (Aug) | 28.6 | 5.2 | 866 / 3 | E2 × H0 | — | 3 | centre |
+| Braga | PT | 190 | 1733 | 14.9 (Jul) | 27.8 | 4.3 | 1449 / 1 | E2 × H1 | nuits fraîches | 4 | nord humide |
+| Évora | PT | 242 | 2268 | 16 (Aug) | 33.5 | 4.5 | 596 / 3 | E1 × H1 | — | 2 | Alentejo |
+| Łódź | PL | 214 | 997 | 13.6 (Jul) | 24.9 | -4 | 578 / 0 | E3 × H1 | nuits fraîches | 5 | centre |
+| Poznań | PL | 69 | 1058 | 14.1 (Jul) | 25.2 | -2.9 | 549 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | ouest |
+| Szczecin | PL | 149 | 984 | 13.8 (Jul) | 24.3 | -1.8 | 567 / 0 | E3 × H1 | nuits fraîches | 5 | Baltique |
+| Lublin | PL | 184 | 957 | 13.6 (Jul) | 24.5 | -4.9 | 601 / 0 | E3 × H1 | nuits fraîches | 5 | est |
+| Białystok | PL | 135 | 859 | 12.6 (Jul) | 24.3 | -5.4 | 610 / 0 | E3 × H2 | nuits fraîches | 8 | nord-est froid |
+| Katowice | PL | 276 | 997 | 13.4 (Jul) | 24.9 | -4.3 | 723 / 0 | E3 × H1 | nuits fraîches | 5 | Silésie |
+| Rzeszów | PL | 209 | 1036 | 13.5 (Jul) | 25.6 | -4.7 | 652 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | sud-est |
+| Eindhoven | NL | 22 | 1024 | 12.9 (Jul) | 24 | 0.3 | 750 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | sud |
+| Groningue | NL | 16 | 831 | 12.2 (Jul) | 22.7 | -0.1 | 805 / 0 | E3 × H1 | nuits fraîches | 5 | nord |
+| Maastricht | NL | 56 | 1039 | 13.8 (Jul) | 23.8 | 0.5 | 757 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Limbourg |
+| Gand | BE | 10 | 1015 | 13.4 (Jul) | 23.4 | 1.1 | 876 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Flandre |
+| Charleroi | BE | 136 | 993 | 13.4 (Jul) | 23.6 | 0.6 | 870 / 0 | E3 × H1 | nuits fraîches | 5 | Hainaut |
+| Bruges | BE | 5 | 993 | 13.7 (Jul) | 22.5 | 1.4 | 869 / 0 | E3 × H1 | nuits fraîches | 5 | côte |
+| Arlon | BE | 421 | 828 | 12.2 (Jul) | 23.3 | -1.5 | 1105 / 0 | E3 × H1 | nuits fraîches | 5 | Ardenne |
+| Linz | AT | 266 | 1375 | 15.2 (Jul) | 25.2 | -1.8 | 840 / 0 | E2 × H1 | — | 4 | Danube |
+| Klagenfurt | AT | 446 | 1266 | 13.9 (Jul) | 26.2 | -5.6 | 943 / 1 | E2 × H2 | nuits fraîches | 7 (limite) | Carinthie, brouillard |
+| Coire | CH | 601 | 1109 | 14.3 (Jul) | 25.3 | -2.1 | 852 / 0 | E3 × H1 | nuits fraîches, altitude | 6 (limite) | Grisons |
+| Davos | CH | 1560 | 197 | 7.7 (Aug) | 18.2 | -9 | 1046 / 0 | E4 × H2 | nuits fraîches, altitude | 9 | 1 560 m |
+| Saint-Gall | CH | 670 | 788 | 13.6 (Jul) | 21.7 | -2.3 | 1433 / 0 | E3 × H1 | nuits fraîches, mousson / été très humide, altitude | 6 | 670 m, pluies |
+| Lucerne | CH | 435 | 1079 | 14.6 (Jul) | 24.9 | -1.7 | 1291 / 0 | E3 × H1 | nuits fraîches, mousson / été très humide | 5 (limite) | lac |
+| Turku | FI | 22 | 596 | 12.5 (Jul) | 22.6 | -7.1 | 684 / 0 | E4 × H2 | nuits fraîches, jours longs | 9 | sud-ouest |
+| Jyväskylä | FI | 109 | 470 | 11.2 (Jul) | 22 | -11.5 | 623 / 0 | E4 × H2 | nuits fraîches, jours longs | 9 | centre |
+| Kuopio | FI | 90 | 559 | 13.7 (Jul) | 21.8 | -11.8 | 619 / 1 | E3 × H2 | nuits fraîches, jours longs | 8 | lacs |
+| Uppsala | SE | 20 | 642 | 12.5 (Jul) | 22.7 | -6.2 | 576 / 1 | E4 × H2 | nuits fraîches, jours longs | 9 | centre |
+| Umeå | SE | 24 | 413 | 10.7 (Jul) | 20.8 | -11 | 635 / 0 | E4 × H2 | nuits fraîches, jours longs | 9 | nord |
+| Kiruna | SE | 579 | 173 | 9.1 (Jul) | 18.5 | -16.8 | 493 / 5 | E4 × H2 | nuits fraîches, jours longs | 9 | Laponie |
+| Stavanger | NO | 15 | 644 | 13 (Aug) | 20 | 0.5 | 1256 / 0 | E3 × H1 | nuits fraîches, jours longs | 5 | sud-ouest |
+| Bodø | NO | 13 | 238 | 10.8 (Jul) | 16.9 | -3.2 | 1117 / 0 | E4 × H1 | nuits fraîches, jours longs | 9 | cercle polaire |
+| Kristiansand | NO | 12 | 613 | 12 (Jul) | 21.1 | -2.9 | 1382 / 0 | E4 × H1 | nuits fraîches, jours longs | 9 | sud |
+| Aalborg | DK | 10 | 726 | 13.2 (Jul) | 21.1 | -1.1 | 598 / 1 | E3 × H1 | nuits fraîches, jours longs | 5 | nord |
+| Odense | DK | 17 | 834 | 13.6 (Aug) | 21.6 | 0.1 | 561 / 0 | E3 × H1 | nuits fraîches, jours longs | 5 | Fionie |
+| Galway | IE | 10 | 702 | 12.9 (Jul) | 19.5 | 3.5 | 1156 / 0 | E3 × H1 | nuits fraîches | 5 | ouest |
+| Limerick | IE | 7 | 723 | 12.6 (Jul) | 19.5 | 3.3 | 1020 / 0 | E3 × H1 | nuits fraîches | 5 | Shannon |
+| Ostrava | CZ | 211 | 1104 | 13.9 (Jul) | 25.4 | -3.7 | 673 / 2 | E3 × H1 | nuits fraîches | 5 (limite) | Silésie |
+| Plzeň | CZ | 310 | 877 | 11.5 (Jul) | 26.1 | -4.2 | 526 / 2 | E3 × H1 | nuits fraîches | 5 | ouest |
+| Košice | SK | 205 | 1290 | 14.8 (Jul) | 26.6 | -4.8 | 613 / 3 | E2 × H1 | nuits fraîches | 4 (limite) | est |
+| Debrecen | HU | 124 | 1538 | 16 (Jul) | 27.8 | -3.6 | 543 / 1 | E2 × H1 | — | 4 | grande plaine |
+| Pécs | HU | 155 | 1565 | 16.5 (Jul) | 27.7 | -2.4 | 671 / 0 | E2 × H1 | — | 4 | sud, le plus chaud |
+| Cluj | RO | 352 | 1168 | 14.2 (Jul) | 26.7 | -5.2 | 620 / 2 | E3 × H2 | nuits fraîches | 8 (limite) | Transylvanie |
+| Timișoara | RO | 90 | 1654 | 16.3 (Jul) | 29.7 | -3 | 604 / 0 | E2 × H1 | — | 4 | Banat |
+| Iași | RO | 95 | 1513 | 16.3 (Jul) | 29 | -5.1 | 548 / 2 | E2 × H2 | — | 7 | Moldavie roumaine |
+| Constanța | RO | 25 | 1829 | 19.9 (Aug) | 27.9 | -1.2 | 467 / 1 | E1 × H1 | — | 2 | mer Noire |
+| Varna | BG | 83 | 1771 | 19.2 (Aug) | 29.4 | -0.5 | 516 / 1 | E2 × H1 | — | 4 | mer Noire |
+| Rijeka | HR | 12 | 2086 | 20 (Aug) | 30 | 3.3 | 1592 / 0 | E1 × H1 | — | 2 | Kvarner |
+| Osijek | HR | 87 | 1446 | 14.8 (Jul) | 27.6 | -3.3 | 655 / 0 | E2 × H1 | nuits fraîches | 4 | Slavonie |
+| Novi Sad | RS | 79 | 1675 | 16.1 (Jul) | 28.8 | -2.5 | 676 / 0 | E2 × H1 | — | 4 | Voïvodine |
+| Niš | RS | 194 | 1984 | 17.2 (Jul) | 31.2 | -1.5 | 613 / 0 | E2 × H1 | — | 4 | sud |
+| Héraklion | GR | 40 | 2767 | 25.1 (Aug) | 28.3 | 10.5 | 319 / 6 | E1 × H0 | nuits > 24 °C | 1 | Crète |
+| Patras | GR | 10 | 2853 | 25.2 (Aug) | 31.5 | 9.4 | 686 / 4 | E1 × H0 | nuits > 24 °C | 1 | Péloponnèse |
+| Ioannina | GR | 468 | 2015 | 15.3 (Aug) | 31 | 0.2 | 1089 / 0 | E1 × H1 | — | 2 | Épire, 480 m |
+| Lviv | UA | 284 | 984 | 13.7 (Jul) | 24.7 | -5.7 | 769 / 0 | E3 × H2 | nuits fraîches | 8 | ouest |
+| Dnipro | UA | 120 | 1480 | 17.1 (Jul) | 29.1 | -6.1 | 569 / 0 | E2 × H2 | — | 7 | steppe |
+| Nijni Novgorod | RU | 120 | 909 | 15.1 (Jul) | 24.9 | -11.1 | 665 / 0 | E3 × H2 | jours longs | 8 | Volga |
+| Samara | RU | 107 | 1257 | 16.8 (Jul) | 27.3 | -12.5 | 549 / 0 | E2 × H2 | — | 7 (limite) | Volga |
+| Rostov-sur-le-Don | RU | 54 | 1658 | 17.9 (Jul) | 30.2 | -5.2 | 604 / 0 | E2 × H2 | — | 7 | sud |
+| Oufa | RU | 158 | 939 | 13.5 (Jul) | 26 | -16.8 | 577 / 0 | E3 × H2 | nuits fraîches | 8 | Oural |
+| Perm | RU | 149 | 670 | 13.2 (Jul) | 24 | -15.8 | 690 / 0 | E3 × H2 | nuits fraîches, jours longs | 8 | Oural |
+| Volgograd | RU | 42 | 1698 | 19.5 (Jul) | 30.7 | -8.1 | 390 / 4 | E2 × H2 | — | 7 | steppe sèche |
+| Voronej | RU | 148 | 1215 | 15.6 (Jul) | 27.2 | -8.5 | 572 / 0 | E3 × H2 | — | 8 (limite) | terres noires |
+| Krasnoïarsk | RU | 182 | 691 | 13.7 (Jul) | 25.2 | -19.2 | 507 / 4 | E3 × H2 | nuits fraîches, jours longs | 8 | Sibérie |
+| Omsk | RU | 90 | 859 | 14 (Jul) | 24.9 | -21 | 418 / 5 | E3 × H2 | nuits fraîches | 8 | Sibérie ouest |
+| Tcheliabinsk | RU | 232 | 850 | 14.5 (Jul) | 25.2 | -19 | 430 / 6 | E3 × H2 | nuits fraîches, jours longs | 8 | Oural |
+| Sotchi | RU | 28 | 1976 | 20.7 (Aug) | 28.6 | 3.7 | 1651 / 0 | E1 × H1 | — | 2 | subtropical humide |
+| Kaliningrad | RU | 2 | 886 | 13.9 (Jul) | 23.5 | -3.5 | 816 / 0 | E3 × H1 | nuits fraîches | 5 | Baltique |
+| Arkhangelsk | RU | 10 | 406 | 11.5 (Jul) | 22.1 | -15.2 | 636 / 0 | E4 × H2 | nuits fraîches, jours longs | 9 | mer Blanche |
+| Ioujno-Sakhalinsk | RU | 48 | 571 | 13.5 (Aug) | 22.3 | -17.2 | 882 / 0 | E3 × H2 | nuits fraîches | 8 | Sakhaline |
+| Petropavlovsk-Kamtchatski | RU | 166 | 229 | 11.1 (Aug) | 17.5 | -8.9 | 1178 / 0 | E4 × H2 | nuits fraîches | 9 | Kamtchatka |
+| Astrakhan | RU | -12 | 1936 | 19.9 (Jul) | 32.6 | -6.5 | 231 / 12 | E1 × H2 | aride | 10 | delta de la Volga, sec |
+| Chimkent | KZ | 520 | 2250 | 18.6 (Jul) | 34.1 | -4.8 | 614 / 4 | E1 × H1 | — | 2 | sud |
+| Gold Coast | AU | 12 | 2897 | 21.9 (Jan) | 28.9 | 12 | 1259 / 0 | E1 × H0 | nuits chaudes | 12 | Queensland sud |
+| Newcastle (AU) | AU | 48 | 2354 | 20.1 (Jan) | 25.7 | 9.4 | 1029 / 0 | E1 × H0 | — | 1 | NSW |
+| Townsville | AU | 15 | 3650 | 24.7 (Jan) | 31.9 | 14 | 1096 / 6 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | tropical sec |
+| Cairns | AU | 7 | 3598 | 24.1 (Feb) | 31.5 | 17.2 | 1958 / 2 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | tropical humide |
+| Darwin | AU | 31 | 4011 | 25.5 (Dec) | 33 | 19.3 | 1832 / 5 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | mousson |
+| Alice Springs | AU | 583 | 3425 | 22.3 (Jan) | 37.1 | 3.9 | 275 / 8 | E1 × H1 | nuits chaudes, aride | 13 | désert central |
+| Geelong | AU | 23 | 1668 | 14.8 (Jan) | 26 | 6.4 | 509 / 2 | E2 × H0 | nuits fraîches | 3 | Victoria |
+| Wollongong | AU | 29 | 2099 | 18.1 (Feb) | 25.8 | 8.4 | 1320 / 0 | E1 × H0 | — | 1 | NSW côte |
+| Bendigo | AU | 221 | 1790 | 14.4 (Feb) | 29.6 | 2.7 | 505 / 1 | E2 × H1 | nuits fraîches | 4 | Victoria intérieur |
+| Rockhampton | AU | 13 | 3401 | 22.7 (Jan) | 32.6 | 10.6 | 717 / 2 | E1 × H0 | nuits chaudes | 12 | tropique |
+| Mackay | AU | 11 | 3278 | 23.2 (Feb) | 30.3 | 11.4 | 1550 / 1 | E1 × H0 | nuits chaudes, mousson / été très humide | 12 | canne |
+| Mount Gambier | AU | 41 | 1372 | 12.3 (Feb) | 26 | 5.6 | 721 / 1 | E2 × H0 | nuits fraîches | 3 | sud frais |
+| Albury | AU | 165 | 2087 | 16.7 (Jan) | 30.9 | 4.1 | 703 / 0 | E1 × H1 | — | 2 | Murray |
+| Broome | AU | 10 | 4098 | 26.6 (Dec) | 33.9 | 13.7 | 630 / 8 | E1 × H0 | nuits > 24 °C | 12 | Kimberley |
+| Kalgoorlie | AU | 387 | 2626 | 18.2 (Jan) | 33.6 | 5 | 264 / 11 | E1 × H1 | aride | 13 | désert |
+| Tauranga | NZ | 18 | 1600 | 15.8 (Feb) | 24.4 | 6.3 | 1202 / 0 | E2 × H0 | — | 3 | Bay of Plenty |
+| Napier | NZ | 6 | 1547 | 14.7 (Jan) | 24.7 | 4.8 | 790 / 0 | E2 × H1 | nuits fraîches | 4 | Hawke's Bay, sec |
+| Nelson (NZ) | NZ | 11 | 1219 | 13.7 (Jan) | 22.5 | 2.6 | 976 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | le plus ensoleillé |
+| Palmerston North | NZ | 34 | 1209 | 13.6 (Feb) | 23.2 | 4.7 | 983 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Manawatu |
+| Whangarei | NZ | 7 | 1730 | 16.4 (Feb) | 24.7 | 8.1 | 1289 / 0 | E2 × H0 | — | 3 | Northland subtropical |
+| Lae | PG | 44 | 3685 | 24.3 (Jan) | 31.5 | 22.3 | 4433 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | côte très humide |
+| Mount Hagen | PG | 1728 | 1804 | 15 (Jan) | 22 | 14 | 2045 / 0 | T × H0 | mousson / été très humide, altitude | 14 | 1 700 m, hautes terres |
+| George Town (Penang) | MY | 5 | 3830 | 25.3 (May) | 32.1 | 24.3 | 2331 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Penang |
+| Birmingham (Alabama) | US | 190 | 2827 | 22.3 (Jul) | 32.8 | 1.6 | 1439 / 0 | E1 × H1 | nuits chaudes | 2 | Sud profond |
+| Hamilton (Ontario) | CA | 100 | 1185 | 15.2 (Jul) | 26.6 | -9.2 | 902 / 0 | E3 × H2 | — | 8 (limite) | Niagara |
+| Hamilton (Nouvelle-Zélande) | NZ | 40 | 1360 | 13.1 (Feb) | 25.1 | 3.8 | 1124 / 0 | E2 × H1 | nuits fraîches | 3 | Waikato |
+| San Juan (Argentine) | AR | 650 | 2804 | 19.8 (Jan) | 35.1 | 0.3 | 91 / 12 | E1 × H1 | aride, altitude | 13 | aride, vignes |
+| Valencia (Espagne) | ES | 15 | 2623 | 22.5 (Aug) | 30.6 | 7.5 | 459 / 3 | E1 × H0 | nuits chaudes | 1 | Levant |
+| León (Espagne) | ES | 840 | 1164 | 12.3 (Aug) | 27.1 | -0.7 | 496 / 3 | E3 × H1 | nuits fraîches, altitude | 6 (limite) | 840 m, meseta nord |
+
+</details>
