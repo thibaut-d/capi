@@ -72,3 +72,22 @@ Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices
   · Pages : « Liège et stries sur les fruits (corking) », « Croissance du fruit », « Conserver des piments frais »
   · Ce qu'on y prend : Cohen (Volcani, oral, thème 4) — comparaison NuMex Garnet (peau intacte) / Vezena Slatka (peau craquelée) : la variété qui craque a une cuticule **plus épaisse** (plus de monomères de cutine, acides hydroxycinnamiques), des cellules épidermiques moins denses et très grandes, et accumule des polyphénols de type lignine sans former le périderme subérisé habituel ; le craquellement dégrade la qualité en conservation, d'autant plus que la température est basse. À retenir contre l'intuition « peau fine = peau qui craque ».
 
+## Bibliographie maîtresse, lot 4 — thèmes vides (2026-09-19)
+
+Recherche directe PubMed + Crossref à partir des équipes du catalogue des institutions ; DOI résolus, résumés lus (Crossref, Semantic Scholar, page de l'éditeur), droits notés. Les éditeurs (Elsevier, Taylor & Francis) refusent les robots : « résumé non lu » quand c'est le cas.
+
+### Maturation, couleur et température
+
+- [Pola, Sugaya & Photchanachai 2020 — Influence of postharvest temperatures on carotenoid biosynthesis and phytochemicals in mature green chili](https://doi.org/10.3390/antiox9030203) — *Antioxidants* 9:203, KMUTT (Thaïlande) et Tsukuba, anglais, étude ★★★
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Maturation », « Changement de couleur », « Que faire des fruits verts en fin de saison ? », « Pourquoi un fruit tarde à mûrir »
+  · Ce qu'on y prend : piment 'Takanotsume' récolté vert mûr et gardé à **30 °C : rouge intense, chlorophylle dégradée vite, gènes Psy/Lcyb/CrtZ/Ccs activés ; à 20 °C : orange-rouge seulement**, Psy réprimé ; phénols et vitamine C plus hauts à 30 °C. Règle chiffrée pour « finir de mûrir à l'intérieur » : chaud (≈ 30 °C) rougit, tiède (20 °C) reste orange.
+- [Mao et al. 2025 — Red LED light accelerates capsanthin accumulation and fruit ripening in pre-harvest pepper](https://doi.org/10.3389/fpls.2025.1680730) — *Frontiers in Plant Science* 16:1680730, Chine, anglais, étude ★★★
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Accélérer la maturation en fin de saison », « Changement de couleur », « Lumière en fructification »
+  · Ce qu'on y prend : fruits 'Zunla-1' au stade vert (30 jours après floraison) sous LED rouge : virage de couleur et capsanthine accélérés par rapport au blanc, gène CCS le plus réactif (pic à 38 jours). Un levier de fin de saison sous lampe : du rouge sur les fruits, pas seulement sur les feuilles.
+- [Tian et al. 2014 — Effects of drought stress on capsanthin during fruit development and ripening in pepper](https://doi.org/10.1016/j.agwat.2014.02.007) — *Agricultural Water Management* 137:46-51, Northwest A&F (Gong), anglais, étude ★★
+  · Droits : © Elsevier — **inspiration seule** (résumé non lu ; titre et DOI résolus)
+  · Pages : « Changement de couleur », « Piquant et conditions de culture »
+  · Ce qu'on y prend : le déficit hydrique modifie l'accumulation de capsanthine pendant le développement et la maturation — à relire à la main avant de chiffrer ; complète Zamljen 2020 (eau × capsaïcinoïdes).
+

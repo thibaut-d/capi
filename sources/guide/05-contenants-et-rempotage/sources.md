@@ -69,3 +69,25 @@ Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices
 - [Dodd, He, Turnbull et al. 2000 — The influence of supra-optimal root-zone temperatures on growth and stomatal conductance in *Capsicum annuum* L.](https://doi.org/10.1093/jexbot/51.343.239) — *Journal of Experimental Botany* 51(343), Singapour, anglais ★★★ · [PubMed](https://pubmed.ncbi.nlm.nih.gov/10938830/) · Niveau A (preuve primaire)
   · Droits : © OUP — **inspiration seule** (notice PubMed lue)
   · Ce qu'on y prend : racines à **20 °C constants** vs racines à la température ambiante fluctuante **25-40 °C** (aéroponie) : à 20 °C plus de feuilles, plus de surface foliaire, plus de matière sèche ; le passage à 25-40 °C réduit croissance, potentiel hydrique et conductance stomatique et **divise la conductivité hydraulique racinaire par 5 en 23 jours**. La preuve derrière « le pot qui chauffe au soleil ».
+
+## Bibliographie maîtresse, lot 4 — thèmes vides (2026-09-19)
+
+Recherche directe PubMed + Crossref à partir des équipes du catalogue des institutions ; DOI résolus, résumés lus (Crossref, Semantic Scholar, page de l'éditeur), droits notés. Les éditeurs (Elsevier, Taylor & Francis) refusent les robots : « résumé non lu » quand c'est le cas.
+
+### Volume de pot, cellule de semis
+
+- [Weston 1988 — Effect of flat cell size, transplant age, and production site on growth and yield of pepper transplants](https://doi.org/10.21273/hortsci.23.4.709) — *HortScience* 23:709-711, Kentucky, anglais, étude ★★★
+  · Droits : **réutilisable** (CC BY-NC-ND 4.0)
+  · Pages : « Le premier rempotage », « Quel volume de pot ? », « Pot minimum ou pot recommandé ? », « Endurcir un plant »
+  · Ce qu'on y prend : 'Yolo Wonder' en plaques de cinq tailles de cellule : les grandes cellules (39,5 cm³) donnent des plants plus hauts, plus feuillus, et un **rendement précoce supérieur, mais pas un rendement total supérieur** ; des plants de 60 jours produisent plus tôt que ceux de 30-50 jours. Règle : la cellule de semis décide de la précocité, pas de la récolte finale — et un plant plus âgé au repiquage gagne du temps.
+- [De Grazia, Tittonell & Chiesa 2002 — Pepper transplant growth as affected by growing medium compression and cell size](https://doi.org/10.1051/agro:2002028) — *Agronomie* 22:503-509, Buenos Aires, anglais, étude ★★
+  · Droits : © INRA / EDP Sciences — **inspiration seule** (résumé non lu : site fermé aux robots ; DOI résolu)
+  · Pages : « Le premier rempotage », « Rempoter sans stresser la plante »
+  · Ce qu'on y prend : compression du substrat et taille de cellule agissent ensemble sur la croissance du plant — à relire ; rappel utile que tasser le terreau d'une petite cellule coûte de la croissance.
+- [Kulkarni & Phalke 2009 — Evaluating variability of root size system and its constitutive traits in hot pepper under water stress](https://doi.org/10.1016/j.scienta.2008.10.007) — *Scientia Horticulturae* 120:159-166, Inde, anglais, étude ★★
+  · Droits : © Elsevier — **inspiration seule** (résumé non lu ; DOI résolu, 60 citations)
+  · Pages : « Quel volume de pot ? », « Pas assez d'eau »
+  · Ce qu'on y prend : la taille du système racinaire varie fortement **entre variétés** de piment fort et conditionne la tolérance au manque d'eau — la pièce « volume racinaire × variété » manquait ; à relire pour chiffrer.
+
+Déjà cités pour ce thème (§ 3 ter du catalogue) : Zakaria 2020 (restriction racinaire, photosynthèse, source/puits), Wen et al. 2026 (revue restriction du volume racinaire, Heuvelink), Dodd 2000 (racines chaudes) — le thème n'est plus vide, mais l'essai « même variété, cinq volumes de pot, rendement » reste à trouver.
+

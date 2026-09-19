@@ -353,3 +353,12 @@ growing guide » — page promotionnelle, guide PDF derrière formulaire ; MAPAQ
 irrigation sur coco à fort pouvoir tampon) — PDF déplacé, redirection vers l'accueil du ministère ;
 Van der Knaap et Dutch Plantin — pages produit sans chiffres exploitables (Dutch Plantin cité via
 HortiDaily à la place).
+
+## Bibliographie maîtresse, lot 4 — thèmes vides (2026-09-19)
+
+Recherche directe PubMed + Crossref à partir des équipes du catalogue des institutions ; DOI résolus, résumés lus (Crossref, Semantic Scholar, page de l'éditeur), droits notés. Les éditeurs (Elsevier, Taylor & Francis) refusent les robots : « résumé non lu » quand c'est le cas.
+
+### Coco et perlite comparés
+
+Recherche PubMed + Crossref « coir / perlite / rockwool × sweet pepper » le 2026-09-19 : rien de nouveau au-delà de ce qui est déjà cité (Tuckeldoe 2023 coco vs sol ; Qaryouti 2023 laine de roche vs déchet de palmier ; Wamser 2017 drainage en substrat ; Xiong 2017, Woznicki 2024, McGehee & Raudales 2021, Montesano 2015). L'essai « coco pure vs coco + 30 % perlite » sur piment n'existe pas dans les bases ouvertes ; les comparaisons publiées portent sur concombre (Schon & Compton 1997, HortTechnology) et myrtille (Kingston 2020, HortScience). Règle pour la page « Coco et perlite » : s'appuyer sur les propriétés physiques mesurées des mélanges (porosité d'air, rétention) et le dire — pas sur un essai piment.
+

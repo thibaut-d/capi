@@ -453,3 +453,25 @@ Ce qui ressort :
 ### Tentés sans succès
 
 - RHS « overwintering chillies » : 404 ; The Hot Pepper (deux fils LST) : 403 ; ChilePeppers.com : certificat expiré, contourné en lecture directe.
+
+## Bibliographie maîtresse, lot 4 — thèmes vides (2026-09-19)
+
+Recherche directe PubMed + Crossref à partir des équipes du catalogue des institutions ; DOI résolus, résumés lus (Crossref, Semantic Scholar, page de l'éditeur), droits notés. Les éditeurs (Elsevier, Taylor & Francis) refusent les robots : « résumé non lu » quand c'est le cas.
+
+### Hivernage, pérennité, rabattage
+
+- [Riga 2008 — Ratoon cropping technique combined with pluriannual character improves soilless pepper fruit yield](https://doi.org/10.5424/sjar/2008063-343) — *Spanish Journal of Agricultural Research* 6:430-433, Neiker (Pays basque), anglais, note courte ★★★
+  · Droits : revue en accès libre (licence non affichée par Crossref) — **inspiration seule**
+  · Pages : « Hiverner un piment », « Taille d'hivernage », « Préparer l'hivernage », « Taille et rendement »
+  · Ce qu'on y prend : poivrons hors-sol **rabattus tous les six mois pendant deux ans** (trois tailles, plants de deux ans à la fin) : production commercialisable **+27 %** par rapport à des jeunes plants replantés à chaque cycle, sans plus de fruits invendables ; économies d'énergie, de plants et de substrat ; limites : virus transmis mécaniquement, santé des racines. La preuve que le piment est une vivace qu'on peut rabattre — exactement ce que fait l'hivernage.
+- [Rady et al. 2024 — Potassium silicate and vinasse enhance biometric characteristics of perennial sweet pepper under greenhouse conditions](https://doi.org/10.1038/s41598-024-61454-z) — *Scientific Reports* 14:11248, Alexandrie (Égypte), anglais, étude ★★
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Hiverner un piment », « Lumière et arrosage en hiver »
+  · Ce qu'on y prend : poivron conduit en **pérenne sur deux saisons** 2018-2020 sous serre ; la question posée est celle de l'hivernage : garder l'équilibre végétatif / fructifère d'une plante à racines superficielles sur une saison prolongée ; silicate de potassium 0,5 g/L + vinasse 3 L/m³ = plus de biomasse, de surface foliaire et de rendement. On en garde le fait, pas la recette.
+- [Carrillo-Montoya & Vargas-Rojas 2023 — Rendimiento, características morfológicas y calidad del chile dulce bajo dos densidades de siembra y tipos de podas](https://doi.org/10.15517/am.2023.53659) — *Agronomía Mesoamericana* 34, Costa Rica, espagnol, étude ★★
+  · Droits : **réutilisable** (CC BY-NC-ND 4.0)
+  · Pages : « Taille de formation », « Taille et rendement »
+  · Ce qu'on y prend : densité × type de taille sur poivron en Amérique centrale ; complète Orozco-Orozco 2021 (déjà cité) : l'effet de la taille dépend du milieu.
+
+Ce qui manque encore : un essai « plante hivernée vs semis de l'année » en climat tempéré (précocité, rendement de la deuxième année) — la littérature traite le rabattage en serre, pas l'hivernage en appartement ; les témoignages des créateurs (catalogue) restent la seule source pour la pratique amateur.
+

@@ -110,3 +110,27 @@ Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices
 - [Choi et al. 2023 — Development of a speed breeding protocol with flowering gene investigation in pepper](https://pmc.ncbi.nlm.nih.gov/articles/PMC10569693/) — *Frontiers in Plant Science* 14, Corée, anglais ★★ · [DOI 10.3389/fpls.2023.1151765](https://doi.org/10.3389/fpls.2023.1151765) · Niveau A (preuve primaire)
   · Droits : **réutilisable** (CC BY 4.0)
   · Ce qu'on y prend (résumé lu) : le piment est de jour neutre ; avec une **photopériode de 20 h et un ratio R:FR de 0,3**, la première récolte arrive 75 jours plus tôt (95 vs 170 jours après repiquage). Pour « photopériode » : allonger le jour accélère, ne bloque pas la floraison.
+
+## Bibliographie maîtresse, lot 4 — thèmes vides (2026-09-19)
+
+Recherche directe PubMed + Crossref à partir des équipes du catalogue des institutions ; DOI résolus, résumés lus (Crossref, Semantic Scholar, page de l'éditeur), droits notés. Les éditeurs (Elsevier, Taylor & Francis) refusent les robots : « résumé non lu » quand c'est le cas.
+
+### Photopériode
+
+- [Yamamoto, Misumi & Nawata 2008 — Effects of photoperiod on vegetative growth, flowering and fruiting of *C. frutescens* and *C. annuum* in Japan](https://doi.org/10.2525/ecb.46.39) — *Environment Control in Biology* 46:39-47, Kyoto, anglais, étude ★★★
+  · Droits : © JSABEES — **inspiration seule** (texte intégral libre sur J-STAGE)
+  · Pages : « Photopériode », « Durée d'éclairage », « Différences entre espèces »
+  · Ce qu'on y prend : photopériodes de 6, 9, 12 et 24 h : *C. annuum* 'Takanotsume' pousse, fleurit et noue **d'autant mieux que le jour est long** (jusqu'à 24 h : plus de fleurs, plus de fruits, meilleure nouaison) ; deux lignées de *C. frutescens* des îles Bonin et Ryukyu, elles, ne forment d'abord pas de boutons sous 24 h et l'une ne fleurit jamais — des piments d'îles tropicales peuvent être **sensibles à la photopériode** (jours courts). Règle : le piment cultivé est neutre ou favorisé par le jour long ; certains *frutescens* tropicaux non.
+- [Rylski 1972 — Effect of the early environment on flowering in pepper](https://doi.org/10.21273/jashs.97.5.648) — *J. Amer. Soc. Hort. Sci.* 97:648-651, Volcani, anglais, étude ★★★
+  · Droits : **réutilisable** (CC BY-NC-ND 4.0)
+  · Pages : « Photopériode », « Température du sol », « Stress dû au froid »
+  · Ce qu'on y prend : la température, pas la longueur du jour, commande la floraison : l'intervalle levée → floraison s'allonge quand la température baisse, et le nombre de feuilles avant la première fleur ne dépend pas de la photopériode ; sol à 10 °C = développement retardé, 17 °C = normal, racines freinées dès 30 °C. La preuve historique du « piment indifférent au jour ».
+- [Choi et al. 2023 — Development of a speed breeding protocol with flowering gene investigation in pepper](https://doi.org/10.3389/fpls.2023.1151765) — *Frontiers in Plant Science* 14:1151765, Seoul National University (Kang), anglais, étude ★★★
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Photopériode », « Rouge lointain et étirement », « Durée d'éclairage »
+  · Ce qu'on y prend : photopériode de **20 h** + rouge lointain (R:FR 0,3) : première récolte 75 jours plus tôt (95 contre 170 jours après repiquage) ; en serre, 20 h et R:FR 3,8 bouclent un cycle graine à graine en 110 jours ; gènes GI et FT activés. Confirme qu'un jour long accélère le piment et que le rouge lointain hâte la floraison — le contraire d'une plante de jour court.
+- [Nájera et al. 2025 — Influence of continuous and pulsed light on the yield and phytochemical composition of *C. annuum* 'Padrón'](https://doi.org/10.1002/jsfa.70161) — *J. Sci. Food Agric.* 106:283-291, Murcie (CEBAS-CSIC), anglais, étude ★★
+  · Droits : **réutilisable** (CC BY-NC-ND 4.0)
+  · Pages : « Durée d'éclairage », « Quelle puissance de LED ? », « Lumière en fructification »
+  · Ce qu'on y prend : sous 14 h/10 h, spectre complet ou lumière pulsée : plants plus trapus et fruits plus riches en phénols ; mais **rendement et antioxydants plus élevés sous bleu + rouge simple** ; la lumière pulsée réduit l'énergie. À citer avec la réserve « Padrón, intérieur, une variété ».
+

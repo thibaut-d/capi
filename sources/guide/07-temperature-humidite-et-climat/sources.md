@@ -1199,3 +1199,43 @@ PJTAU.
   · Droits : **réutilisable** (GeoNutzV / CC BY 4.0, mention « Deutscher Wetterdienst »)
   · Ce qu'on y prend : normales 1991-2020 de 52 villes allemandes par `scripts/dwd-normals.mjs` → [climate-normals-de.json](../../../docs/content/climate-normals-de.json). Pièges : certaines stations n'ont que le vent (Friedrichshafen, Bochum), noms avec Land en dernière colonne, valeurs manquantes −999.
   · Pages : pages de zone allemandes (5, 4, 6), brief de la zone 5, moteur.
+
+## Bibliographie maîtresse, lot 4 — thèmes vides (2026-09-19)
+
+Recherche directe PubMed + Crossref à partir des équipes du catalogue des institutions ; DOI résolus, résumés lus (Crossref, Semantic Scholar, page de l'éditeur), droits notés. Les éditeurs (Elsevier, Taylor & Francis) refusent les robots : « résumé non lu » quand c'est le cas.
+
+### VPD et humidité de l'air
+
+- [Shamshiri et al. 2018 — Review of optimum temperature, humidity, and vapour pressure deficit for greenhouse tomato](https://doi.org/10.1515/intag-2017-0005) — *International Agrophysics* 32:287-302, anglais, revue de synthèse (tomate, 409 citations) ★★★
+  · Droits : **réutilisable** (CC BY-NC-ND 4.0 : citer, ne pas modifier, pas d'usage commercial du texte) — on réécrit
+  · Pages : « VPD », « Humidité de l'air », « Déshumidifier, humidifier »
+  · Ce qu'on y prend : la seule synthèse chiffrée « optimal / marginal / échec » pour température, humidité et VPD par stade, sur tomate : c'est la base de la page VPD (portée ★ universelle), à annoncer comme telle ; les seuils piment viennent des entrées suivantes.
+- [Zhang et al. 2017 — Vapour pressure deficit control in relation to water transport and water productivity in greenhouse tomato](https://doi.org/10.1038/srep43461) — *Scientific Reports* 7:43461, anglais, étude (tomate) ★★★
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « VPD », « Comment la plante utilise l'eau »
+  · Ce qu'on y prend : réduire le VPD (brumisation) augmente la conductance stomatique, la photosynthèse et l'efficience de l'eau : la plante « ferme » moins ; transposition au piment à signaler.
+- [Gázquez et al. 2008 — Effects of vapour pressure deficit and radiation on the transpiration rate of a greenhouse sweet pepper crop](https://doi.org/10.17660/actahortic.2008.797.36) — *Acta Horticulturae* 797, Almería (Espagne), anglais, étude ★★★
+  · Droits : © ISHS — **inspiration seule** (résumé libre sur actahort.org)
+  · Pages : « VPD », « Combien arroser ? », « Le pot qui chauffe au soleil »
+  · Ce qu'on y prend : poivron de serre en climat semi-aride : brumisation déclenchée **au-dessus de 1,5 kPa** de VPD, ou blanchiment du toit (−30 % de rayonnement) ; la transpiration se modélise comme A·f(LAI)·rayonnement + B·f(LAI)·VPD — deux leviers pour l'arrosage : la lumière reçue et la sécheresse de l'air.
+- [Goto et al. 2021 — Leaf water potential, stomatal conductance and chlorophyll under soil water, VPD and radiation in chili pepper (*C. chinense*)](https://doi.org/10.1016/j.scienta.2021.109943) — *Scientia Horticulturae* 281:109943, Kagoshima, anglais, étude ★★★
+  · Droits : © Elsevier — **inspiration seule** (résumé lu via Semantic Scholar)
+  · Pages : « VPD », « Pas assez d'eau », « Trop d'eau »
+  · Ce qu'on y prend : gradient sec → engorgé sur sable : potentiel hydrique et conductance chutent avec le stress du sol ; la plante compense une surface foliaire réduite par plus de chlorophylle ; VPD élevé et fort rayonnement **s'additionnent** au stress du sol — un pot sec par temps sec et lumineux cumule trois stress.
+- [Elad et al. 2007 — Effect of microclimate on *Leveillula taurica* powdery mildew of sweet pepper](https://doi.org/10.1094/PHYTO-97-7-0813) — *Phytopathology* 97:813-824, Volcani (Israël), anglais, étude ★★★
+  · Droits : © APS — **inspiration seule** (résumé libre)
+  · Pages : « Humidité et maladies », « Oïdium », « Déshumidifier, humidifier »
+  · Ce qu'on y prend : germination des conidies 10-37 °C, optimum 20 °C et **75-85 % HR** ; colonisation optimale 15-25 °C ; épidémie liée aux longues périodes à 10-15 °C avec HR diurne 85-95 % et HR nocturne élevée ; chauffer la nuit et fermer les parois le jour a réduit la maladie ; un passage à un climat chaud de jour a **stoppé** l'épidémie. Règle : l'oïdium du piment est une maladie de serre fraîche et humide.
+- [Saure 2014 — Why calcium deficiency is not the cause of blossom-end rot in tomato and pepper fruit](https://doi.org/10.1016/j.scienta.2014.05.020) — *Scientia Horticulturae* 174:151-154, anglais, revue ★★★
+  · Droits : **réutilisable** (CC BY-NC-ND 4.0)
+  · Pages : « Humidité et floraison », « Carence en calcium », « Pourriture apicale »
+  · Ce qu'on y prend : la carence en Ca²⁺ du fruit est une **conséquence** de la nécrose apicale, pas sa cause : les vraies causes sont les stress (sel, sécheresse, forte lumière, chaleur, ammonium) qui créent un stress oxydatif et la mort cellulaire ; les gibbérellines aggravent, l'ABA protège. À écrire avec prudence : contredit la vulgarisation courante, mais 83 citations.
+- [Tadesse et al. 2001 — Relative humidity around the fruit influences the mineral composition and incidence of blossom-end rot in sweet pepper fruit](https://doi.org/10.1080/14620316.2001.11511319) — *J. Hortic. Sci. Biotechnol.* 76:9-16, Massey (Nouvelle-Zélande), anglais, étude ★★
+  · Droits : © Taylor & Francis — **inspiration seule** (résumé non lu : site fermé aux robots ; titre et DOI résolus)
+  · Pages : « Humidité et floraison », « Pourriture apicale »
+  · Ce qu'on y prend : le titre suffit à la règle : l'humidité **autour du fruit** change sa composition minérale et l'incidence de BER — à relire à la main avant de chiffrer.
+- [Aleemullah, Haigh & Holford 2000 — Anthesis, anther dehiscence, pistil receptivity and fruit development in the Longum group of *C. annuum*](https://doi.org/10.1071/EA99038) — *Australian Journal of Experimental Agriculture* 40:755-762, anglais, étude ★★★
+  · Droits : © CSIRO — **inspiration seule** (résumé libre)
+  · Pages : « Vibrer les fleurs », « Polliniser à la main », « Comment une fleur devient un fruit »
+  · Ce qu'on y prend : l'anthèse a lieu surtout le matin (second pic l'après-midi), son heure de départ dépend de la longueur du jour ; les anthères s'ouvrent **1 h après** l'ouverture d'une fleur ouverte avant 17 h, sinon le lendemain matin ; le pistil est réceptif de 5 jours avant à 3 jours après l'anthèse, maximum le jour même ; la taille du bouton prédit le nombre de jours avant ouverture. Règle : vibrer ou polliniser le matin, sur fleur ouverte du jour.
+
