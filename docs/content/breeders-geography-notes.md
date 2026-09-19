@@ -89,7 +89,7 @@ localisations non vérifiables sont marquées « non localisé ».
 
 ## 4. Ce que ça change dans le plan
 
-- Fiches variétés : le champ  existe (structure v2) et le backlog est pré-rempli dans [variety-selected-at.json](variety-selected-at.json) — 24 variétés d'obtenteur localisé, 100 variétés de terroir (climat = région de culture traditionnelle), 52 F1 ou sélections industrielles « unknown » à afficher comme non documentées ; ajouter le champ « sélectionné à / zone d'origine » (déjà prévu comme
+- Fiches variétés : le champ `identity.selectedAt` existe (structure v2) et le backlog est pré-rempli dans [variety-selected-at.json](variety-selected-at.json) — 24 variétés d'obtenteur localisé, 100 variétés de terroir (climat = région de culture traditionnelle), 52 F1 ou sélections industrielles « unknown » à afficher comme non documentées ; ajouter le champ « sélectionné à / zone d'origine » (déjà prévu comme
   *terroir* dans [variety-card-structure.md](variety-card-structure.md) : à renseigner par ce
   tableau) et lire « précoce » et « productif » relativement à cette zone.
 - Collections : « Sélectionnées sous tunnel britannique » (zone 5), « Sélectionnées en serre
