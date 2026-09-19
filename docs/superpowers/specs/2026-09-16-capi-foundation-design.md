@@ -5,6 +5,12 @@ Date : 2026-09-16. **Révision 2 du 2026-09-18 : web d'abord.** Le premier forma
 monorepo, en réutilisant contenu, moteur et jetons de design. Les sections 2, 3, 5, 7, 8, 9, 10 et
 12 ont été révisées en conséquence ; les modèles de contenu (4), de setup et le contrat du moteur
 (11) ne changent pas. Contexte de la décision : [ideas/README.md](../../../ideas/README.md).
+**Révision 3 du 2026-09-19 : le catalogue.** La section 4.2 est mise à jour d'après les décisions
+du propriétaire — couverture de toutes les variétés du commerce, trois niveaux de fiche (carte,
+fiche longue, détails), bloc `market` (semenciers, stabilité, variété propre), règle de
+regroupement, référentiel des semenciers ; détail dans
+[variety-card-structure.md](../../content/variety-card-structure.md) v3 et chantiers dans
+[TODO.md](../../../TODO.md). Le reste de la spec ne change pas.
 Statut : validé par le propriétaire section par section en conversation, en attente de relecture
 du document écrit.
 
@@ -234,9 +240,29 @@ partagées, définition d'une culture, pipeline de rédaction — est dans
 2026-09-17 à partir des prompts du propriétaire ([recherche](../../content/prompts/variety-research.md),
 [fiche visuelle](../../content/prompts/variety-visual-card.md)). Ce qui compte pour l'architecture :
 
-- **Deux niveaux dans une fiche** : le *visuel* (notes, chiffres, microphrases — obligatoire) et le
-  *détail* (justification de chaque note, provenance documenté/estimé, sources — derrière « En savoir
-  plus »). Une seule source de vérité, un seul fichier `content/varieties/<id>.json`.
+- **Trois niveaux dans une fiche** (v3) : la *carte* (résumé pour les listes, comparatifs et
+  résultats de recherche : goût sur 5, arômes, SHU, hauteur, jours avant fruits, particularités —
+  une projection de la fiche, jamais un second fichier), la *fiche longue* (format webtoon, une
+  colonne, sections empilées, lisible au pouce — obligatoire et complète) et les *détails* (derrière
+  un bouton par section : justifications, provenance documenté/estimé, semenciers trouvés,
+  stabilité, sources). Une seule source de vérité, un seul fichier `content/varieties/<id>.json`.
+- **Couverture** (v3) : le catalogue liste **toutes les variétés du commerce des graines**
+  (semenciers-producteurs et grands revendeurs, Europe et Royaume-Uni d'abord), pour qu'une
+  recherche sur n'importe quel nom donne une réponse honnête — fiche, alias d'une autre fiche, ou
+  « pas dans le catalogue », jamais une fiche inventée. Exclus seulement les piments obscurs
+  impossibles à obtenir ou tenus par des particuliers. Le catalogue distingue les variétés
+  **courantes** des **spécialités** d'un semencier ; ce niveau est calculé, pas saisi.
+- **Bloc `market`** (v3) : `suppliers[]` (qui la produit, avec rôle obtenteur / producteur /
+  revendeur, URL ouverte et datée), `stability` (`stable`, `f1`, `selection` + génération,
+  `unstable`, `landrace`, `unknown`), `proprietary` + `breeder` (variété propre d'un semencier —
+  ce qui n'implique pas l'exclusivité : les semenciers reprennent les variétés qui marchent),
+  `tier` dérivé. Descriptif : n'entre ni dans les scores ni dans le moteur. Les identifiants de
+  semenciers renvoient à un référentiel `content/suppliers.json`.
+- **Regroupement** (v3) : une fiche par lignée ; les formes proches (couleur du fruit ou de la
+  fleur, nom commercial d'un autre vendeur) sont des `forms[]` de la même fiche, indexées par la
+  recherche avec les `aliases[]` ; une fiche séparée seulement quand la forme apporte un trait,
+  un aspect ou une histoire (Black Pearl et Psychedelic Black Pearl : oui ; deux flexuosum à fleurs
+  de couleurs différentes : non).
 - **Six gros scores** pour le piment (goût, force, précocité, facilité, productivité, petit pot),
   définis par la culture (`crops/chili.json`), de 1 à 5 par pas de 0,5, chacun avec une microphrase
   et une justification. **La force n'est jamais un bonus** : score descriptif, confronté à la

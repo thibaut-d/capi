@@ -4,7 +4,8 @@ Référence pour le schéma Zod (`src/content/schemas/variety.ts`), pour l'écra
 quiconque rédige une variété. Version 2, établie le 2026-09-17 à partir de la
 [vision produit](../product/vision.md) (§4 à §7), des deux prompts du propriétaire
 ([recherche](prompts/variety-research.md), [fiche visuelle](prompts/variety-visual-card.md)) et des
-fiches de référence dans [docs/design/reference/](../design/reference/). Peut évoluer ; le schéma
+fiches de référence dans [docs/design/reference/](../design/reference/) ; **version 3 le
+2026-09-19** (périmètre du catalogue, trois niveaux, bloc `market`). Peut évoluer ; le schéma
 Zod est la version exécutable et les deux se mettent à jour dans le même commit.
 
 **Ce qui a changé entre la v1 (matin du 2026-09-17) et la v2** : le bloc « modes de culture »
@@ -22,16 +23,77 @@ une fenêtre sans LED ([window-production-notes.md](window-production-notes.md))
 score ni un verdict : le moteur reste seul à juger, mais il peut s'appuyer sur une preuve directe
 quand elle existe, et l'écran dit alors « observé » plutôt que « estimé ».
 
-## 1. Deux niveaux dans une même fiche
+**Révision v3 (2026-09-19, décisions du propriétaire)** : le catalogue vise **toutes les variétés
+du commerce des graines** et une réponse honnête à n'importe quelle recherche (§ 0) ; une fiche
+existe en **trois niveaux** — carte, fiche longue, détails repliés (§ 1) ; un bloc **`market`**
+dit qui produit la variété, si elle est stabilisée et si c'est une variété propre d'un semencier
+(§ 4, § 4.6) ; la règle de regroupement des variétés proches est écrite (§ 0.3). Les deux chantiers
+qui en découlent sont dans [TODO.md](../../TODO.md).
 
-| Niveau | Source | Contenu | Affichage |
-| --- | --- | --- | --- |
-| **Visuel** | « Données visuelles consolidées » | scores, chiffres, microphrases, pictos | la fiche telle qu'elle défile, lisible en quelques secondes |
-| **Expert** | analyse sourcée | justification de chaque score, valeurs précises (PPFD, températures, Scoville), provenance documenté/estimé, sources | derrière « Mode expert » ou un geste sur une ligne ; jamais dans le flux principal |
+## 0. Périmètre du catalogue et regroupement
 
-Principe de la vision : *simple au premier regard, détaillé à la demande.* Le niveau visuel est
-obligatoire et complet ; le niveau expert est facultatif champ par champ, avec un avertissement du
-validateur pour un score sans justification.
+### 0.1 Ce que le catalogue couvre
+
+Le catalogue liste **toutes les variétés existantes dans le commerce des graines** — semenciers-
+producteurs et grands revendeurs d'Europe et du Royaume-Uni d'abord (recensés dans
+`sources/guide/varietes/sources.md`, meilleures ventes dans [seed-bestsellers.json](seed-bestsellers.json)),
+puis d'Amérique du Nord et d'Australie. Le but : qu'un utilisateur puisse chercher **n'importe quel
+piment** et obtenir une réponse honnête — la fiche, ou « nous ne la connaissons pas », ou « c'est
+un autre nom de X », jamais une fiche inventée.
+
+On **exclut seulement** les piments obscurs impossibles à obtenir (aucun vendeur, disponibilité
+épisodique sur un forum) et les lignées créées et maintenues par des particuliers sans passer par
+un semencier. Une variété instable ou en cours de sélection (F3, F4…) vendue par un semencier est
+**dans** le catalogue, avec sa stabilité dite noir sur blanc.
+
+### 0.2 Courant ou spécialité
+
+Chaque fiche dit **qui produit la variété** (`market.suppliers`, rôle de chacun : obtenteur,
+producteur, revendeur) et le catalogue en dérive un niveau :
+
+- **courante** : produite par au moins trois semenciers indépendants, ou dans les meilleures ventes
+  d'au moins deux producteurs ;
+- **spécialité** : produite par un ou deux semenciers, souvent son obtenteur ;
+- **rare** : une seule source, disponibilité irrégulière.
+
+**Créée par ≠ disponible seulement chez.** Les semenciers reprennent les variétés des autres quand
+elles marchent (Sugar Rush Peach, Aji Charapita, Peppapeach). `market.proprietary` dit seulement
+qu'un semencier l'a sélectionnée et nommée ; la liste des fournisseurs dit où on la trouve. Le
+niveau n'est jamais écrit à la main : il est calculé à partir des fournisseurs et des ventes.
+
+### 0.3 Regrouper les variétés vraiment proches
+
+**Une fiche par lignée.** Les formes qui ne diffèrent que par un détail — couleur du fruit, couleur
+de la fleur, taille légèrement différente, nom commercial d'un autre vendeur — sont des **formes**
+(`forms[]`) de la même fiche, listées dans la fiche longue (« existe aussi en jaune, rouge, orange »)
+et indexées pour la recherche. Une **fiche séparée** n'est justifiée que si la forme apporte
+vraiment quelque chose : un trait, un aspect, une histoire, un usage.
+
+- Oui : **Black Pearl** et **Psychedelic Black Pearl** (Tummelsta) — le feuillage panaché change la
+  plante et sa culture.
+- Non : deux lignées de *C. flexuosum* tenues par un passionné, différentes par la couleur des
+  fleurs — une fiche, deux formes.
+- Les couleurs d'Aji Fantasy, de Sugar Rush ou de Carolina Reaper : une fiche par lignée avec ses
+  formes ; Sugar Rush Peach et Aji Fantasy Stripey gardent leur fiche (histoire et goût propres).
+
+`lineage` (§ 4.1) reste le lien entre fiches de la même famille quand deux fiches se justifient ;
+`forms[]` absorbe tout le reste. Le validateur exige un `parent` par famille et refuse une fiche
+`variant` sans `differs` renseigné.
+
+## 1. Trois niveaux dans une même fiche
+
+| Niveau | Contenu | Où on le voit |
+| --- | --- | --- |
+| **Carte** (« carte Pokémon ») | photo, nom, espèce, **goût sur 5**, arômes en pictos, **piquant en SHU**, **hauteur**, **jours avant les premiers fruits**, une ou deux particularités, niveau courant/spécialité | listes, résultats de recherche, comparatifs, recommandations, « Mes graines » |
+| **Fiche longue** (webtoon) | les sections 1 à 9 du § 3, empilées sur une seule colonne, lisibles au pouce sur mobile : scores, plante, fruits, goût, culture et verdicts, forces/faiblesses, conseils | l'écran de la variété |
+| **Détails** (repliés) | derrière un bouton par section : justification de chaque score, valeurs précises (PPFD, températures, Scoville), provenance documenté/estimé, **semenciers trouvés et leur rôle, stabilité, formes, alias**, sources | jamais dans le flux principal |
+
+Principe de la vision : *simple au premier regard, détaillé à la demande.* La carte est dérivée de
+la fiche (jamais un second fichier) ; la fiche longue est obligatoire et complète ; les détails sont
+facultatifs champ par champ, avec un avertissement du validateur pour un score sans justification.
+Un même contenu n'est jamais saisi deux fois : `card` n'existe pas dans le JSON, c'est une
+projection (`name`, `images.hero`, `scores.taste`, `taste.aromas.tags`, `chili.scovilleShu`,
+`plant.heightCm`, `traits.maturationDays`, `highlights`, `market.tier`).
 
 ## 2. Lisibilité d'abord
 
@@ -53,7 +115,7 @@ jamais un bloc de 3 lignes ; quand c'est trop dense, on enlève et on allonge. J
 | 7 | **Culture** | traits universels en PICTO + VALEUR : lumière, froid, chaleur, saison courte, pot recommandé, maturation, taille acceptée ; **si l'utilisateur a des setups, le verdict du moteur par setup** (« Étagère LED : très adaptée ✅✅⚠️ ») | 5 à 7 lignes + verdicts |
 | 8 | **Points forts / faiblesses** | carte verte puis carte rouge, l'une sous l'autre | 3 à 5 chacune |
 | 9 | **Conseils** | 3 à 5 conseils de culture en microphrases à picto | 3 à 5 |
-| 10 | **Mode expert et sources** | identité complète, reproduction, Scoville précis, températures, justifications, provenance, sources | replié |
+| 10 | **Détails et sources** | identité complète, reproduction, Scoville précis, températures, justifications, provenance, **semenciers, stabilité, formes et alias**, sources | replié, un bouton par bloc |
 
 ## 4. Le modèle de données
 
@@ -77,6 +139,8 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   "images": { "hero": "carolina-reaper/hero.webp", "plant": "carolina-reaper/plant.webp",
               "fruit": "carolina-reaper/fruit.webp", "fruitCut": "carolina-reaper/fruit-cut.webp" },
   "annotations": [{ "image": "hero", "text": { "fr": "Une forme unique !" } }],
+  "highlights": [{ "icon": "trophy", "text": { "fr": "Ancien record du monde" } }],   // 1 à 2 particularités, pour la carte ; à défaut, strengths[0]
+  "aliases": ["HP22B", "Reaper"],               // autres noms du commerce et orthographes, indexés par la recherche, jamais affichés comme titre
 
   // 3 — Gros scores (axes définis par content/crops/chili.json ; ici les six du piment)
   "scores": {
@@ -177,6 +241,24 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   "closing": { "fr": "Plus qu'un piment, une légende !" },
   "sources": [{ "title": "PuckerButt Pepper Company", "url": "https://…", "supports": ["identity", "scovilleShu"] }],
 
+  // 10 bis — Marché : qui la produit, stabilité, variété propre (§ 4.6) ; `tier` est dérivé
+  "market": {
+    "stability": "stable",                        // stable | f1 | selection | unstable | landrace | unknown
+    "generation": null,                           // "F4" quand stability = selection (ce que le vendeur annonce)
+    "proprietary": true,                          // sélectionnée et nommée par un semencier (variété « maison »)
+    "breeder": { "name": "PuckerButt Pepper Company", "supplierId": "puckerbutt" },
+    "suppliers": [
+      { "id": "puckerbutt", "role": "breeder",  "url": "https://…", "seen": "2026-09-19" },   // breeder | producer | reseller
+      { "id": "fatalii",    "role": "producer", "url": "https://…", "seen": "2026-09-19", "bestsellerRank": 10 },
+      { "id": "chili-food", "role": "reseller", "url": "https://…", "seen": "2026-09-19" }
+    ],
+    "tier": "common"                              // common | specialty | rare — calculé (§ 0.2), le validateur refuse une valeur incohérente
+  },
+  "forms": [                                      // formes mineures regroupées dans cette fiche (§ 0.3)
+    { "name": "Carolina Reaper Chocolate", "color": "chocolate", "suppliers": ["fatalii", "chilibaron"] },
+    { "name": "Carolina Reaper Mustard",   "color": "yellow",    "suppliers": ["fatalii"] }
+  ],
+
   // Bloc propre au piment (crop === "chili")
   "chili": {
     "species": "chinense",                          // annuum | chinense | baccatum | frutescens | pubescens | flexuosum | eximium | cardenasii | chacoense | praetermissum | other
@@ -209,6 +291,15 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   change : couleur, taille…). Les fiches d'une même famille partagent leur culture ; l'écran
   propose « les autres couleurs » et le comparateur les rapproche. Le validateur exige exactement
   un `parent` par famille.
+- **`market`** (§ 4.6) : `suppliers` non vide pour toute fiche publiée (au moins une source
+  commerciale ouverte et datée) ; `stability` obligatoire, `unknown` autorisé et affiché tel quel ;
+  `tier` calculé par le validateur à partir de `suppliers` et des meilleures ventes, une valeur
+  écrite à la main qui ne correspond pas fait échouer la validation ; `proprietary = true` exige
+  `breeder`. Les identifiants de `suppliers[].id` renvoient au référentiel `content/suppliers.json`
+  (nom, pays, type, zones d'expédition, URL du catalogue).
+- **`forms`** et **`aliases`** : indexés par la recherche ; une recherche sur une forme ouvre la
+  fiche parente avec la forme mise en avant ; une recherche sur un nom inconnu répond « pas dans le
+  catalogue » avec les fiches les plus proches, jamais une fiche vide.
 - **`text` / `tags`** : `text` s'affiche, `tags` filtrent et recommandent, jamais affichés tels
   quels.
 - **`strengths` / `weaknesses`** : 3 à 5 ; **`tips`** : 3 à 5 ; `icon` du jeu du design system.
@@ -323,6 +414,24 @@ communes, puis propres à chaque scénario :
 - Le moteur, pour un setup de ce mode, combine dans cet ordre : preuve directe A-C → plausibilité
   D par les traits → jamais E seul ; le verdict dit laquelle des trois parle. Le comparateur montre
   grade et chaîne F/N/G/M côte à côte et ne départage pas deux B par un chiffre.
+
+### 4.6 Le bloc `market` : dire honnêtement d'où vient la graine
+
+- **`stability`** — `stable` : population fixée, se ressème conforme ; `f1` : hybride, ne se
+  ressème pas conforme (le sachet le dit) ; `selection` : en cours de stabilisation, avec la
+  génération annoncée (`generation`, ex. « F4 ») ; `unstable` : variabilité reconnue par les vendeurs
+  eux-mêmes (Big Black Mama) ; `landrace` : population locale variable par nature (Rawit, Kashmiri,
+  gochu coréen) ; `unknown` : rien de fiable — affiché « stabilité inconnue », jamais deviné.
+- **`proprietary`** et **`breeder`** — vrai pour une sélection maison nommée par un semencier
+  (Sugar Rush Peach → Welsh Dragon Chilli ; Psychedelic Black Pearl → Tummelsta ; CC Piri Piri →
+  ChilliChump). N'implique **pas** l'exclusivité : la liste `suppliers` fait foi.
+- **`suppliers[]`** — chaque entrée est une URL ouverte et datée (`seen`), avec le rôle
+  (`breeder`, `producer` = cultive ses graines, `reseller`) et, si connu, le rang dans le tri
+  « meilleures ventes » du vendeur. C'est la matière du niveau « courant / spécialité / rare » et de
+  la section « Où trouver des graines » des détails. Les fournisseurs viennent du recensement de
+  `sources/guide/varietes/sources.md` et de [seed-bestsellers.json](seed-bestsellers.json).
+- Ce bloc est **descriptif** : il n'entre ni dans les scores ni dans le moteur. Il sert la recherche
+  (réponse honnête), les listes (badge « spécialité de … ») et la fiche (« produite par », « stable »).
 
 ## 5. Le pipeline de rédaction
 
