@@ -68,8 +68,10 @@ maquettes des trois niveaux ; prompts mis à jour ; structure v3 amendée si la 
   « inconnu » ? Proposition : oui, sans fiche.
 - Hybrides F1 des grands semenciers généralistes (Apache, Cayennetta, Armageddon) : même fiche que
   les populations, avec `stability = f1` ; ou une mention « ne se ressème pas » dans la carte ?
-- La carte affiche-t-elle la force en SHU ou en score sur 5 ? Décision du propriétaire : SHU. À
-  confirmer pour l'enfant lecteur (un chiffre à six zéros).
+- ~~Force en SHU ou en score sur 5 sur la carte ?~~ **Tranché le 2026-09-19 : score sur 5,
+  normalisé depuis le SHU par une échelle unique dans `crops/chili.json` ; le SHU va dans les
+  détails pour le lecteur averti.** À faire dans l'étape 2 : écrire l'échelle (bornes SHU → 1 à 5
+  par pas de 0,5) et la faire vérifier par le validateur.
 
 ---
 

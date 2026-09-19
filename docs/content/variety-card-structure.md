@@ -84,7 +84,7 @@ vraiment quelque chose : un trait, un aspect, une histoire, un usage.
 
 | Niveau | Contenu | Où on le voit |
 | --- | --- | --- |
-| **Carte** (« carte Pokémon ») | photo, nom, espèce, **goût sur 5**, arômes en pictos, **piquant en SHU**, **hauteur**, **jours avant les premiers fruits**, une ou deux particularités, niveau courant/spécialité | listes, résultats de recherche, comparatifs, recommandations, « Mes graines » |
+| **Carte** (« carte Pokémon ») | photo, nom, espèce, **goût sur 5**, **force sur 5** (le SHU reste dans les détails, pour le lecteur averti), arômes en pictos, **hauteur**, **jours avant les premiers fruits**, une ou deux particularités, niveau courant/spécialité | listes, résultats de recherche, comparatifs, recommandations, « Mes graines » |
 | **Fiche longue** (webtoon) | les sections 1 à 9 du § 3, empilées sur une seule colonne, lisibles au pouce sur mobile : scores, plante, fruits, goût, culture et verdicts, forces/faiblesses, conseils | l'écran de la variété |
 | **Détails** (repliés) | derrière un bouton par section : justification de chaque score, valeurs précises (PPFD, températures, Scoville), provenance documenté/estimé, **semenciers trouvés et leur rôle, stabilité, formes, alias**, sources | jamais dans le flux principal |
 
@@ -92,8 +92,10 @@ Principe de la vision : *simple au premier regard, détaillé à la demande.* La
 la fiche (jamais un second fichier) ; la fiche longue est obligatoire et complète ; les détails sont
 facultatifs champ par champ, avec un avertissement du validateur pour un score sans justification.
 Un même contenu n'est jamais saisi deux fois : `card` n'existe pas dans le JSON, c'est une
-projection (`name`, `images.hero`, `scores.taste`, `taste.aromas.tags`, `chili.scovilleShu`,
-`plant.heightCm`, `traits.maturationDays`, `highlights`, `market.tier`).
+projection (`name`, `images.hero`, `scores.taste`, `scores.heat`, `taste.aromas.tags`,
+`plant.heightCm`, `traits.maturationDays`, `highlights`, `market.tier`). Le score de force est
+la lecture normalisée du SHU (échelle définie dans `crops/chili.json`, la même pour toutes les
+fiches) ; `chili.scovilleShu` n'apparaît que dans les détails.
 
 ## 2. Lisibilité d'abord
 
