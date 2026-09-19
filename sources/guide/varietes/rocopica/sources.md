@@ -1,5 +1,14 @@
 # Sources — rocopica
 
+## Identité (2026-09-19)
+
+Hybride interspécifique *C. cardenasii* × *C. pubescens* (Fatalii, Finlande), fertile parce que les deux
+espèces sont du même clade et s'hybrident déjà dans la nature (Palombo et al. 2024, ci-dessous) ;
+« Rocopica Cross Large » = Rocopica × rocoto. Aucune photo libre trouvée sur Commons (2026-09-19).
+
+- [Palombo et al. 2024](https://www.frontiersin.org/articles/10.3389/fpls.2024.1353991/full) — *Front. Plant Sci.* ★★★ · CC BY · hybrides naturels rocoto × cardenasii confirmés en Bolivie : le Rocopica reproduit un croisement qui existe déjà.
+- Parents : [capsicum-cardenasii/sources.md](../capsicum-cardenasii/sources.md), [rocoto-canario/sources.md](../rocoto-canario/sources.md).
+
 ## Axe « gel » (`FROST_SURVIVAL`, 2026-09-19)
 
 Synthèse dans [frost-tolerance-notes.md](../../../../docs/content/frost-tolerance-notes.md), observations dans

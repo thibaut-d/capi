@@ -1,5 +1,20 @@
 # Sources — chiltepin
 
+## Identité et biologie (2026-09-19)
+
+Chiltepin / tepin / chile piquín sauvage = *Capsicum annuum* var. *glabriusculum* (Dunal) Heiser &
+Pickersgill, l'ancêtre sauvage du piment cultivé. Fiche à prévoir dans le backlog « espèces sauvages ».
+
+- [Barboza et al. 2022 — *C. annuum* var. *glabriusculum* (Plazi)](https://tb.plazi.org/GgServer/html/CB90C56DE0B72D576A574508828F1411) — PhytoKeys 200, CC BY 4.0 ★★★ · le taxon le plus répandu du genre, du sud des États-Unis au nord de la Bolivie et du Brésil ; niveau de la mer à ≈ 2 500 m ; ombre, bords de routes et de ruisseaux ; cultivé pour l'autoconsommation et échappé ; adventice signalée en Australie orientale.
+- [Kraft et al. 2014 — Multiple lines of evidence for the origin of domesticated chili pepper in Mexico](https://pmc.ncbi.nlm.nih.gov/articles/PMC4035960/) — *PNAS* 111:6165, [DOI 10.1073/pnas.1308933111](https://doi.org/10.1073/pnas.1308933111) ★★★ · Droits : **inspiration seule** · populations sauvages : « median annual average temperature of 24 °C … between 20 °C and 26 °C for 90% of the locations » ; premier prédicteur de l'aire = température moyenne du trimestre le plus froid (53 %) ; domestication au centre-est du Mexique (Tehuacán).
+- [Martínez-Ainsworth et al. 2023 — Fluctuation of ecological niches along chile pepper's domestication gradient](https://pmc.ncbi.nlm.nih.gov/articles/PMC10682905/) — *Ecology and Evolution* 13:e10731 ★★ · CC BY · les sauvages tolèrent le désert, mais sont « notably excluded » des hautes altitudes où poussent les races locales ; sauvages et semi-sauvages les plus menacés par le réchauffement.
+- [Capsicum annuum var. glabriusculum](https://en.wikipedia.org/wiki/Capsicum_annuum_var._glabriusculum) — Wikipédia, CC BY-SA 4.0 ★ · arbuste vivace de ~1 m (jusqu'à 3 m), 35-50 ans « in areas without hard frost » ; Texas, Arizona, Louisiane, Floride, Bahamas, Caraïbes, Mexique, Amérique centrale, Colombie.
+
+## Images
+- [Bird peppers (Capsicum annuum var. glabriusculum) growing in a pot](https://commons.wikimedia.org/wiki/File:Bird_peppers_(Capsicum_annuum_var._glabriusculum)_growing_in_a_pot.jpg) — 999real · **Licence : CC0** · Pages : « Photo (fiche variété) » · plant en pot, fruits dressés.
+- [Capsicum annuum glabriusculum 10zz](https://commons.wikimedia.org/wiki/File:Capsicum_annuum_glabriusculum_10zz.jpg) — David J. Stang, US National Arboretum · **Licence : CC BY-SA 4.0** · plante entière.
+- [Capsicum annuum var. glabriusculum (panneau)](https://commons.wikimedia.org/wiki/File:Capsicum_annuum_var._glabriusculum.jpg) — Schubbay · CC BY-SA 4.0 · panneau de jardin botanique, référence de style seulement.
+
 ## Axe « gel » (`FROST_SURVIVAL`, 2026-09-19)
 
 Synthèse dans [frost-tolerance-notes.md](../../../../docs/content/frost-tolerance-notes.md), observations dans

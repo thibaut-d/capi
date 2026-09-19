@@ -18,59 +18,646 @@
     "verified = la page a été ouverte et lue le 2026-09-19 ; secondHand = l'observation est rapportée par un tiers (fil de forum citant un autre cultivateur, article de presse) ; on garde l'observation avec ce drapeau, on ne la promeut pas au-dessus de B."
   ],
   "enums": {
-    "outcome": ["aliveAboveGround", "regrewFromBase", "damagedSurvived", "died", "unknown"],
-    "grade": ["A", "B", "C", "D", "E"],
-    "setting": ["ground", "raisedBed", "potOutdoors", "potSheltered", "unheatedGreenhouse", "garage", "chamber", "habitat", "unknown"],
-    "sourceType": ["forum", "growLog", "blog", "nursery", "institution", "paper", "thesis", "monograph", "press", "encyclopedia"]
+    "outcome": [
+      "aliveAboveGround",
+      "regrewFromBase",
+      "damagedSurvived",
+      "died",
+      "unknown"
+    ],
+    "grade": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "setting": [
+      "ground",
+      "raisedBed",
+      "potOutdoors",
+      "potSheltered",
+      "unheatedGreenhouse",
+      "garage",
+      "chamber",
+      "habitat",
+      "unknown"
+    ],
+    "sourceType": [
+      "forum",
+      "growLog",
+      "blog",
+      "nursery",
+      "institution",
+      "paper",
+      "thesis",
+      "monograph",
+      "press",
+      "encyclopedia"
+    ]
   },
   "sources": [
-    { "id": "hotpain-flex-experiment", "url": "https://chiliforum.hot-pain.de/threads/wie-winterhart-ist-c-flexuosum-das-experiment.34346/", "type": "forum", "grower": "Anfänger2013 et 7 membres", "country": "DE", "year": "2018-2021", "read": true, "pagesRead": [1, 6, 9, 10, 11] },
-    { "id": "hotpain-flex-hybrids", "url": "https://chiliforum.hot-pain.de/threads/c-flexuosum-x-c-pubescens-c-flexuosum-x-c-baccatum-begrenzt-winterharte-chili.33258/page-11", "type": "forum", "grower": "Anfänger2013", "country": "DE", "year": "2017-2018", "read": true },
-    { "id": "hotpain-rocoto-cold", "url": "https://chiliforum.hot-pain.de/threads/rocotos-locotos-wieviel-kaelte-vertragen-sie.32599/", "type": "forum", "grower": "Günter, Phrik, Harald13, Hangu, Micky6686, 60N", "country": "DE", "year": 2017, "read": true },
-    { "id": "chilipepperde-winterhart", "url": "https://chili-pepper.de/threads/sind-chilis-winterhart.3514/", "type": "forum", "grower": "chili-pepper.de", "country": "DE", "year": 2023, "read": true },
-    { "id": "ospb-flexuosum", "url": "https://opensourceplantbreeding.org/forum/index.php?topic=451.0", "type": "forum", "grower": "Michalina Hunter", "country": "CA", "year": "2019-2021", "read": true },
-    { "id": "fjpower-flexuosum", "url": "https://fjpower.forumgratuit.org/t12946-capsicum-flexuosum", "type": "forum", "grower": "Vinci", "country": "FR", "year": "2021-2022", "read": true },
-    { "id": "tropicalfruitforum-flexuosum", "url": "https://www.tropicalfruitforum.com/index.php?topic=45157.0", "type": "forum", "grower": "Vinci, nullroar", "country": "FR/US", "year": 2021, "read": true },
-    { "id": "gardening-forums-wild", "url": "https://www.gardening-forums.com/threads/wild-peppers-very-cold-tolerant-and-hardy.23681/", "type": "forum", "grower": "WildTomatoGuy", "country": "US", "year": 2021, "read": true },
-    { "id": "permies-cold-hardy", "url": "https://permies.com/t/150022/Cold-hardy-chili", "type": "forum", "grower": "Phil Stevens, Patrick Marchand, Mike Barkley", "country": "US", "year": null, "read": true },
-    { "id": "scirpidiella-flexuosum", "url": "https://unusualediblesandtheirwildrelatives.blogspot.com/2018/02/hardy-chili-capsicum-flexuosum.html", "type": "blog", "grower": "I. Ziółkowska & W. M. Szymański", "country": "PL", "year": 2018, "read": true },
-    { "id": "smallisland-february-fire", "url": "https://www.smallislandseedco.com/product-page/cold-hardy-chili-pepper-seeds-capsicum-flexuosum-aka-february-fire", "type": "nursery", "grower": "Small Island Seed Co", "country": "CA", "year": null, "read": true },
-    { "id": "cicada-flexuosum", "url": "https://cicadaseeds.ca/products/cold-hardy-chili-pepper-seeds-capsicum-01802", "type": "nursery", "grower": "Cicada Seeds", "country": "CA", "year": null, "read": true },
-    { "id": "hrseeds-flexuosum", "url": "https://www.hrseeds.com/product-page/hardy-chili-pepper-capsicum-flexuosum", "type": "nursery", "grower": "HR Seeds", "country": "US", "year": null, "read": true },
-    { "id": "fatalii-flexuosum-ml", "url": "https://fataliiseeds.net/product/capsicum-flexuosum/", "type": "nursery", "grower": "Fatalii Seeds", "country": "FI", "year": null, "read": true },
-    { "id": "saveurs-vivaces-flexuosum", "url": "https://saveursvivaces.com/product/piment-rustique/", "type": "nursery", "grower": "Saveurs Vivaces", "country": "FR", "year": null, "read": true },
-    { "id": "pepperfriends-flexuosum-002", "url": "https://www.pepperfriends.org/dbpf/capsicum-flexuosum_002.asp", "type": "growLog", "grower": "Pepperfriends", "country": "IT", "year": null, "read": true },
-    { "id": "ilmanifesto-dalzovo", "url": "https://ilmanifesto.it/luomo-che-coltiva-i-peperoni", "type": "press", "grower": "Claudio Dal Zovo (cité)", "country": "IT", "year": 2020, "read": false },
-    { "id": "plazi-barboza-flexuosum", "url": "https://tb.plazi.org/GgServer/html/7BFABB1DD1DF04964EE34D810FD8D1E3", "type": "monograph", "grower": "Barboza et al. 2022", "country": null, "year": 2022, "read": true },
-    { "id": "plazi-barboza-pubescens", "url": "https://tb.plazi.org/GgServer/html/70EEF32D59F72F60B94181F34E4C5D06", "type": "monograph", "grower": "Barboza et al. 2022", "country": null, "year": 2022, "read": true },
-    { "id": "plazi-barboza-eximium", "url": "https://tb.plazi.org/GgServer/html/07CA9BDE2F00F855A8BD20B01E1B6E6A", "type": "monograph", "grower": "Barboza et al. 2022", "country": null, "year": 2022, "read": true },
-    { "id": "plazi-barboza-cardenasii", "url": "https://tb.plazi.org/GgServer/html/CB6B71641CDE48B86F84580BDC5C65D5", "type": "monograph", "grower": "Barboza et al. 2022", "country": null, "year": 2022, "read": true },
-    { "id": "plazi-barboza-chacoense", "url": "https://tb.plazi.org/GgServer/html/1F7BC30180C643E1ADCEE3FBD6B5282D", "type": "monograph", "grower": "Barboza et al. 2022", "country": null, "year": 2022, "read": true },
-    { "id": "plazi-barboza-glabriusculum", "url": "https://tb.plazi.org/GgServer/html/CB90C56DE0B72D576A574508828F1411", "type": "monograph", "grower": "Barboza et al. 2022", "country": null, "year": 2022, "read": true },
-    { "id": "plazi-barboza-tovarii", "url": "https://tb.plazi.org/GgServer/html/EC1823953BBADA7B5156B910F23479FD", "type": "monograph", "grower": "Barboza et al. 2022", "country": null, "year": 2022, "read": true },
-    { "id": "plazi-barboza-rhomboideum", "url": "https://tb.plazi.org/GgServer/html/3FF6BDB5A6D4C9CF7C933035A9E6A124", "type": "monograph", "grower": "Barboza et al. 2022", "country": null, "year": 2022, "read": true },
-    { "id": "ptwiki-fom", "url": "https://pt.wikipedia.org/wiki/Floresta_ombr%C3%B3fila_mista", "type": "encyclopedia", "grower": null, "country": "BR", "year": null, "read": true },
-    { "id": "gao-2022-cold", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9224482/", "type": "paper", "grower": "Gao et al. 2022", "country": "CN", "year": 2022, "read": true },
-    { "id": "salas-zeta-2026", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12845375/", "type": "paper", "grower": "Salas-Zeta et al. 2026", "country": "PE", "year": 2026, "read": true },
-    { "id": "villasenor-2022-manzano", "url": "https://rinacional.tecnm.mx/jspui/handle/TecNM/4453", "type": "thesis", "grower": "M. I. Villaseñor Villa, TecNM Valle de Morelia", "country": "MX", "year": 2022, "read": true },
-    { "id": "espinosa-2010-manzano", "url": "https://repositorio.chapingo.edu.mx/items/2a36a8be-f35f-43cb-89ad-78a6bcb97314", "type": "thesis", "grower": "L. E. Espinosa Torres, Chapingo", "country": "MX", "year": 2010, "read": true },
-    { "id": "pikantista-temperatur", "url": "https://pikantista.com/es/pages/plantas-de-chile-temperatura", "type": "nursery", "grower": "Pikantista", "country": "DE", "year": null, "read": true },
-    { "id": "sandia-manzano-2018", "url": "https://www.sandiaseed.com/blogs/news/a-pepper-for-partial-shade-cooler-weather", "type": "nursery", "grower": "Sandia Seed Company", "country": "US", "year": 2018, "read": true },
-    { "id": "sandia-light-frost-2024", "url": "https://www.sandiaseed.com/blogs/news/can-peppers-withstand-a-light-frost", "type": "nursery", "grower": "Sandia Seed Company", "country": "US", "year": 2024, "read": true },
-    { "id": "sdsu-frost-tolerance", "url": "https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables", "type": "institution", "grower": "Rhoda Burrows, SDSU Extension", "country": "US", "year": 2023, "read": true },
-    { "id": "peppergeek-rocoto", "url": "https://peppergeek.com/rocoto-peppers/", "type": "blog", "grower": "Pepper Geek", "country": "US", "year": null, "read": true },
-    { "id": "chili-plant-rocoto", "url": "https://chili-plant.com/chilli-varieties/rocoto-plants/", "type": "blog", "grower": "Chili-Plant.com", "country": "DE", "year": null, "read": true },
-    { "id": "elholandes-invierno", "url": "https://elholandespicante.com/plantas/chiles-y-ajies/chiles-que-soportan-el-invierno/", "type": "blog", "grower": "El Holandés Picante", "country": "AR", "year": null, "read": true },
-    { "id": "growingchillies-rocoto", "url": "https://growingchilliesbook.com/2015/10/26/rocoto-capsicum-pubescens/", "type": "blog", "grower": "Jason Nickels", "country": "GB", "year": 2015, "read": true },
-    { "id": "fao-ecocrop-pubescens", "url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=4183", "type": "institution", "grower": "FAO", "country": null, "year": null, "read": true },
-    { "id": "nss-del-rio", "url": "https://www.nativeseeds.org/pages/del-rio-chiltepin", "type": "nursery", "grower": "Native Seeds/SEARCH", "country": "US", "year": null, "read": true },
-    { "id": "gitg-chiltepin", "url": "https://growinginthegarden.com/how-to-grow-chiltepin-arizonas-native-wild-pepper/", "type": "blog", "grower": "Growing in the Garden (Arizona)", "country": "US", "year": null, "read": true },
-    { "id": "enwiki-glabriusculum", "url": "https://en.wikipedia.org/wiki/Capsicum_annuum_var._glabriusculum", "type": "encyclopedia", "grower": null, "country": null, "year": null, "read": true },
-    { "id": "publiagro-ulupica", "url": "https://publiagro.com.bo/2025/09/ulupica-capsicum-cardenasii-manejo-agronomico-del-ancestral-aji-boliviano/", "type": "press", "grower": "Publiagro", "country": "BO", "year": 2025, "read": true },
-    { "id": "fatalii-cardenasii-eximium", "url": "https://fatalii.net/chile_peppers-species-c_cardenasii_c_eximium/", "type": "growLog", "grower": "Fatalii", "country": "FI", "year": null, "read": true },
-    { "id": "pepperfriends-cardenasii", "url": "https://www.pepperfriends.org/dbpf/capsicum-cardenasii_001.asp", "type": "growLog", "grower": "Pepperfriends", "country": "IT", "year": null, "read": true },
-    { "id": "fatalii-rocopica-large", "url": "https://fataliiseeds.net/product/rocopica-cross-large/", "type": "nursery", "grower": "Fatalii Seeds", "country": "FI", "year": null, "read": true },
-    { "id": "agrihortico-eximium", "url": "https://www.agrihortico.com/capsicum-eximium-a-wild-chile-pepper-species/", "type": "blog", "grower": "Agrihortico", "country": null, "year": null, "read": true }
+    {
+      "id": "hotpain-flex-experiment",
+      "url": "https://chiliforum.hot-pain.de/threads/wie-winterhart-ist-c-flexuosum-das-experiment.34346/",
+      "type": "forum",
+      "grower": "Anfänger2013 et 7 membres",
+      "country": "DE",
+      "year": "2018-2021",
+      "read": true,
+      "pagesRead": [
+        1,
+        6,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "hotpain-flex-hybrids",
+      "url": "https://chiliforum.hot-pain.de/threads/c-flexuosum-x-c-pubescens-c-flexuosum-x-c-baccatum-begrenzt-winterharte-chili.33258/page-11",
+      "type": "forum",
+      "grower": "Anfänger2013",
+      "country": "DE",
+      "year": "2017-2018",
+      "read": true
+    },
+    {
+      "id": "hotpain-rocoto-cold",
+      "url": "https://chiliforum.hot-pain.de/threads/rocotos-locotos-wieviel-kaelte-vertragen-sie.32599/",
+      "type": "forum",
+      "grower": "Günter, Phrik, Harald13, Hangu, Micky6686, 60N",
+      "country": "DE",
+      "year": 2017,
+      "read": true
+    },
+    {
+      "id": "chilipepperde-winterhart",
+      "url": "https://chili-pepper.de/threads/sind-chilis-winterhart.3514/",
+      "type": "forum",
+      "grower": "chili-pepper.de",
+      "country": "DE",
+      "year": 2023,
+      "read": true
+    },
+    {
+      "id": "ospb-flexuosum",
+      "url": "https://opensourceplantbreeding.org/forum/index.php?topic=451.0",
+      "type": "forum",
+      "grower": "Michalina Hunter",
+      "country": "CA",
+      "year": "2019-2021",
+      "read": true
+    },
+    {
+      "id": "fjpower-flexuosum",
+      "url": "https://fjpower.forumgratuit.org/t12946-capsicum-flexuosum",
+      "type": "forum",
+      "grower": "Vinci",
+      "country": "FR",
+      "year": "2021-2022",
+      "read": true
+    },
+    {
+      "id": "tropicalfruitforum-flexuosum",
+      "url": "https://www.tropicalfruitforum.com/index.php?topic=45157.0",
+      "type": "forum",
+      "grower": "Vinci, nullroar",
+      "country": "FR/US",
+      "year": 2021,
+      "read": true
+    },
+    {
+      "id": "gardening-forums-wild",
+      "url": "https://www.gardening-forums.com/threads/wild-peppers-very-cold-tolerant-and-hardy.23681/",
+      "type": "forum",
+      "grower": "WildTomatoGuy",
+      "country": "US",
+      "year": 2021,
+      "read": true
+    },
+    {
+      "id": "permies-cold-hardy",
+      "url": "https://permies.com/t/150022/Cold-hardy-chili",
+      "type": "forum",
+      "grower": "Phil Stevens, Patrick Marchand, Mike Barkley",
+      "country": "US",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "scirpidiella-flexuosum",
+      "url": "https://unusualediblesandtheirwildrelatives.blogspot.com/2018/02/hardy-chili-capsicum-flexuosum.html",
+      "type": "blog",
+      "grower": "I. Ziółkowska & W. M. Szymański",
+      "country": "PL",
+      "year": 2018,
+      "read": true
+    },
+    {
+      "id": "smallisland-february-fire",
+      "url": "https://www.smallislandseedco.com/product-page/cold-hardy-chili-pepper-seeds-capsicum-flexuosum-aka-february-fire",
+      "type": "nursery",
+      "grower": "Small Island Seed Co",
+      "country": "CA",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "cicada-flexuosum",
+      "url": "https://cicadaseeds.ca/products/cold-hardy-chili-pepper-seeds-capsicum-01802",
+      "type": "nursery",
+      "grower": "Cicada Seeds",
+      "country": "CA",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "hrseeds-flexuosum",
+      "url": "https://www.hrseeds.com/product-page/hardy-chili-pepper-capsicum-flexuosum",
+      "type": "nursery",
+      "grower": "HR Seeds",
+      "country": "US",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "fatalii-flexuosum-ml",
+      "url": "https://fataliiseeds.net/product/capsicum-flexuosum/",
+      "type": "nursery",
+      "grower": "Fatalii Seeds",
+      "country": "FI",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "saveurs-vivaces-flexuosum",
+      "url": "https://saveursvivaces.com/product/piment-rustique/",
+      "type": "nursery",
+      "grower": "Saveurs Vivaces",
+      "country": "FR",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "pepperfriends-flexuosum-002",
+      "url": "https://www.pepperfriends.org/dbpf/capsicum-flexuosum_002.asp",
+      "type": "growLog",
+      "grower": "Pepperfriends",
+      "country": "IT",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "ilmanifesto-dalzovo",
+      "url": "https://ilmanifesto.it/luomo-che-coltiva-i-peperoni",
+      "type": "press",
+      "grower": "Claudio Dal Zovo (cité)",
+      "country": "IT",
+      "year": 2020,
+      "read": false
+    },
+    {
+      "id": "plazi-barboza-flexuosum",
+      "url": "https://tb.plazi.org/GgServer/html/7BFABB1DD1DF04964EE34D810FD8D1E3",
+      "type": "monograph",
+      "grower": "Barboza et al. 2022",
+      "country": null,
+      "year": 2022,
+      "read": true
+    },
+    {
+      "id": "plazi-barboza-pubescens",
+      "url": "https://tb.plazi.org/GgServer/html/70EEF32D59F72F60B94181F34E4C5D06",
+      "type": "monograph",
+      "grower": "Barboza et al. 2022",
+      "country": null,
+      "year": 2022,
+      "read": true
+    },
+    {
+      "id": "plazi-barboza-eximium",
+      "url": "https://tb.plazi.org/GgServer/html/07CA9BDE2F00F855A8BD20B01E1B6E6A",
+      "type": "monograph",
+      "grower": "Barboza et al. 2022",
+      "country": null,
+      "year": 2022,
+      "read": true
+    },
+    {
+      "id": "plazi-barboza-cardenasii",
+      "url": "https://tb.plazi.org/GgServer/html/CB6B71641CDE48B86F84580BDC5C65D5",
+      "type": "monograph",
+      "grower": "Barboza et al. 2022",
+      "country": null,
+      "year": 2022,
+      "read": true
+    },
+    {
+      "id": "plazi-barboza-chacoense",
+      "url": "https://tb.plazi.org/GgServer/html/1F7BC30180C643E1ADCEE3FBD6B5282D",
+      "type": "monograph",
+      "grower": "Barboza et al. 2022",
+      "country": null,
+      "year": 2022,
+      "read": true
+    },
+    {
+      "id": "plazi-barboza-glabriusculum",
+      "url": "https://tb.plazi.org/GgServer/html/CB90C56DE0B72D576A574508828F1411",
+      "type": "monograph",
+      "grower": "Barboza et al. 2022",
+      "country": null,
+      "year": 2022,
+      "read": true
+    },
+    {
+      "id": "plazi-barboza-tovarii",
+      "url": "https://tb.plazi.org/GgServer/html/EC1823953BBADA7B5156B910F23479FD",
+      "type": "monograph",
+      "grower": "Barboza et al. 2022",
+      "country": null,
+      "year": 2022,
+      "read": true
+    },
+    {
+      "id": "plazi-barboza-rhomboideum",
+      "url": "https://tb.plazi.org/GgServer/html/3FF6BDB5A6D4C9CF7C933035A9E6A124",
+      "type": "monograph",
+      "grower": "Barboza et al. 2022",
+      "country": null,
+      "year": 2022,
+      "read": true
+    },
+    {
+      "id": "ptwiki-fom",
+      "url": "https://pt.wikipedia.org/wiki/Floresta_ombr%C3%B3fila_mista",
+      "type": "encyclopedia",
+      "grower": null,
+      "country": "BR",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "gao-2022-cold",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9224482/",
+      "type": "paper",
+      "grower": "Gao et al. 2022",
+      "country": "CN",
+      "year": 2022,
+      "read": true
+    },
+    {
+      "id": "salas-zeta-2026",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12845375/",
+      "type": "paper",
+      "grower": "Salas-Zeta et al. 2026",
+      "country": "PE",
+      "year": 2026,
+      "read": true
+    },
+    {
+      "id": "villasenor-2022-manzano",
+      "url": "https://rinacional.tecnm.mx/jspui/handle/TecNM/4453",
+      "type": "thesis",
+      "grower": "M. I. Villaseñor Villa, TecNM Valle de Morelia",
+      "country": "MX",
+      "year": 2022,
+      "read": true
+    },
+    {
+      "id": "espinosa-2010-manzano",
+      "url": "https://repositorio.chapingo.edu.mx/items/2a36a8be-f35f-43cb-89ad-78a6bcb97314",
+      "type": "thesis",
+      "grower": "L. E. Espinosa Torres, Chapingo",
+      "country": "MX",
+      "year": 2010,
+      "read": true
+    },
+    {
+      "id": "pikantista-temperatur",
+      "url": "https://pikantista.com/es/pages/plantas-de-chile-temperatura",
+      "type": "nursery",
+      "grower": "Pikantista",
+      "country": "DE",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "sandia-manzano-2018",
+      "url": "https://www.sandiaseed.com/blogs/news/a-pepper-for-partial-shade-cooler-weather",
+      "type": "nursery",
+      "grower": "Sandia Seed Company",
+      "country": "US",
+      "year": 2018,
+      "read": true
+    },
+    {
+      "id": "sandia-light-frost-2024",
+      "url": "https://www.sandiaseed.com/blogs/news/can-peppers-withstand-a-light-frost",
+      "type": "nursery",
+      "grower": "Sandia Seed Company",
+      "country": "US",
+      "year": 2024,
+      "read": true
+    },
+    {
+      "id": "sdsu-frost-tolerance",
+      "url": "https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables",
+      "type": "institution",
+      "grower": "Rhoda Burrows, SDSU Extension",
+      "country": "US",
+      "year": 2023,
+      "read": true
+    },
+    {
+      "id": "peppergeek-rocoto",
+      "url": "https://peppergeek.com/rocoto-peppers/",
+      "type": "blog",
+      "grower": "Pepper Geek",
+      "country": "US",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "chili-plant-rocoto",
+      "url": "https://chili-plant.com/chilli-varieties/rocoto-plants/",
+      "type": "blog",
+      "grower": "Chili-Plant.com",
+      "country": "DE",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "elholandes-invierno",
+      "url": "https://elholandespicante.com/plantas/chiles-y-ajies/chiles-que-soportan-el-invierno/",
+      "type": "blog",
+      "grower": "El Holandés Picante",
+      "country": "AR",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "growingchillies-rocoto",
+      "url": "https://growingchilliesbook.com/2015/10/26/rocoto-capsicum-pubescens/",
+      "type": "blog",
+      "grower": "Jason Nickels",
+      "country": "GB",
+      "year": 2015,
+      "read": true
+    },
+    {
+      "id": "fao-ecocrop-pubescens",
+      "url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=4183",
+      "type": "institution",
+      "grower": "FAO",
+      "country": null,
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "nss-del-rio",
+      "url": "https://www.nativeseeds.org/pages/del-rio-chiltepin",
+      "type": "nursery",
+      "grower": "Native Seeds/SEARCH",
+      "country": "US",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "gitg-chiltepin",
+      "url": "https://growinginthegarden.com/how-to-grow-chiltepin-arizonas-native-wild-pepper/",
+      "type": "blog",
+      "grower": "Growing in the Garden (Arizona)",
+      "country": "US",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "enwiki-glabriusculum",
+      "url": "https://en.wikipedia.org/wiki/Capsicum_annuum_var._glabriusculum",
+      "type": "encyclopedia",
+      "grower": null,
+      "country": null,
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "publiagro-ulupica",
+      "url": "https://publiagro.com.bo/2025/09/ulupica-capsicum-cardenasii-manejo-agronomico-del-ancestral-aji-boliviano/",
+      "type": "press",
+      "grower": "Publiagro",
+      "country": "BO",
+      "year": 2025,
+      "read": true
+    },
+    {
+      "id": "fatalii-cardenasii-eximium",
+      "url": "https://fatalii.net/chile_peppers-species-c_cardenasii_c_eximium/",
+      "type": "growLog",
+      "grower": "Fatalii",
+      "country": "FI",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "pepperfriends-cardenasii",
+      "url": "https://www.pepperfriends.org/dbpf/capsicum-cardenasii_001.asp",
+      "type": "growLog",
+      "grower": "Pepperfriends",
+      "country": "IT",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "fatalii-rocopica-large",
+      "url": "https://fataliiseeds.net/product/rocopica-cross-large/",
+      "type": "nursery",
+      "grower": "Fatalii Seeds",
+      "country": "FI",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "agrihortico-eximium",
+      "url": "https://www.agrihortico.com/capsicum-eximium-a-wild-chile-pepper-species/",
+      "type": "blog",
+      "grower": "Agrihortico",
+      "country": null,
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "palombo-2026-review",
+      "url": "https://doi.org/10.1007/s10722-026-02874-w",
+      "type": "paper",
+      "grower": "Palombo, Scaldaferro & Carrizo García 2026 (préprint EcoEvoRxiv lu)",
+      "country": "AR",
+      "year": 2026,
+      "read": true
+    },
+    {
+      "id": "palombo-2024-locoto",
+      "url": "https://www.frontiersin.org/articles/10.3389/fpls.2024.1353991/full",
+      "type": "paper",
+      "grower": "Palombo, Weiss-Schneeweiss & Carrizo García 2024",
+      "country": "AR",
+      "year": 2024,
+      "read": true
+    },
+    {
+      "id": "hernandez-2025-reynolito",
+      "url": "https://doi.org/10.35196/rfm.2025.1.93",
+      "type": "paper",
+      "grower": "Hernández-Hernández, Pérez-Grajales, Rodríguez-Pérez & Peña-Lomelí 2025 (Chapingo)",
+      "country": "MX",
+      "year": 2025,
+      "read": true
+    },
+    {
+      "id": "serna-lagunes-2020-niche",
+      "url": "https://doi.org/10.35196/rfm.2020.4.389",
+      "type": "paper",
+      "grower": "Serna-Lagunes et al. 2020 (Universidad Veracruzana)",
+      "country": "MX",
+      "year": 2020,
+      "read": true
+    },
+    {
+      "id": "agnello-2024-rootstock",
+      "url": "https://doi.org/10.1016/j.scienta.2024.113008",
+      "type": "paper",
+      "grower": "Agnello, Mauro, Cannata, Puglisi & Giuffrida 2024 (Catane)",
+      "country": "IT",
+      "year": 2024,
+      "read": false
+    },
+    {
+      "id": "ji-2020-introgression",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8570733/",
+      "type": "paper",
+      "grower": "Ji, Li, Su, Li & Guo 2020",
+      "country": "CN",
+      "year": 2020,
+      "read": true
+    },
+    {
+      "id": "rajametov-2022-lcd",
+      "url": "https://doi.org/10.18619/2072-9146-2022-1-5-11",
+      "type": "paper",
+      "grower": "Rajametov et al. 2022 (NIHHS, Corée)",
+      "country": "KR",
+      "year": 2022,
+      "read": true
+    },
+    {
+      "id": "rajametov-2021-night",
+      "url": "https://doi.org/10.3390/agronomy11101986",
+      "type": "paper",
+      "grower": "Rajametov et al. 2021 (NIHHS, Corée)",
+      "country": "KR",
+      "year": 2021,
+      "read": true
+    },
+    {
+      "id": "lee-2026-gwas",
+      "url": "https://doi.org/10.1186/s12870-026-09438-1",
+      "type": "paper",
+      "grower": "Lee, Kim, Kwon, Jeong, Jeong & Kang 2026 (Séoul)",
+      "country": "KR",
+      "year": 2026,
+      "read": true
+    },
+    {
+      "id": "kraft-2014-origin",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4035960/",
+      "type": "paper",
+      "grower": "Kraft et al. 2014",
+      "country": "MX",
+      "year": 2014,
+      "read": true
+    },
+    {
+      "id": "martinez-ainsworth-2023-niche",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10682905/",
+      "type": "paper",
+      "grower": "Martínez-Ainsworth et al. 2023",
+      "country": "MX",
+      "year": 2023,
+      "read": true
+    },
+    {
+      "id": "capao-2022-freezing",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9456136/",
+      "type": "paper",
+      "grower": "Genome-wide PAO family, IJMS 2022",
+      "country": "CN",
+      "year": 2022,
+      "read": true
+    },
+    {
+      "id": "capf1-2004-freezing",
+      "url": "https://doi.org/10.1104/pp.104.042903",
+      "type": "paper",
+      "grower": "CaPF1, Plant Physiology 2004",
+      "country": "KR",
+      "year": 2004,
+      "read": false
+    },
+    {
+      "id": "camyb80-2024",
+      "url": "https://doi.org/10.1093/hr/uhae219",
+      "type": "paper",
+      "grower": "CaMYB80, Horticulture Research 2024",
+      "country": "CN",
+      "year": 2024,
+      "read": false
+    },
+    {
+      "id": "tewksbury-2008-chacoense",
+      "url": "https://doi.org/10.1073/pnas.0802691105",
+      "type": "paper",
+      "grower": "Tewksbury et al. 2008",
+      "country": "BO",
+      "year": 2008,
+      "read": false
+    },
+    {
+      "id": "jarret-2005-flexuosum-gis",
+      "url": "https://doi.org/10.1007/s10722-003-6020-x",
+      "type": "paper",
+      "grower": "Jarvis, Williams, Williams, Guarino, Caballero & Mottram 2005",
+      "country": "PY",
+      "year": 2005,
+      "read": true
+    },
+    {
+      "id": "vanzonneveld-2015-screening",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0134663",
+      "type": "paper",
+      "grower": "van Zonneveld et al. 2015 (Bioversity)",
+      "country": "BO/PE",
+      "year": 2015,
+      "read": true
+    },
+    {
+      "id": "enwiki-chacoense",
+      "url": "https://en.wikipedia.org/wiki/Capsicum_chacoense",
+      "type": "encyclopedia",
+      "grower": null,
+      "country": null,
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "enwiki-cardenasii",
+      "url": "https://en.wikipedia.org/wiki/Capsicum_cardenasii",
+      "type": "encyclopedia",
+      "grower": null,
+      "country": null,
+      "year": null,
+      "read": true
+    }
   ],
   "observations": [
     {
@@ -78,7 +665,9 @@
       "cultivar": "Capsicum flexuosum (sélection Anfänger2013)",
       "cultivarId": "capsicum-flexuosum",
       "species": "flexuosum",
-      "sourceIds": ["hotpain-flex-experiment"],
+      "sourceIds": [
+        "hotpain-flex-experiment"
+      ],
       "grower": "Anfänger2013",
       "country": "DE",
       "place": "Oberursel (Hesse)",
@@ -102,7 +691,9 @@
       "cultivar": "Capsicum flexuosum",
       "cultivarId": "capsicum-flexuosum",
       "species": "flexuosum",
-      "sourceIds": ["hotpain-flex-experiment"],
+      "sourceIds": [
+        "hotpain-flex-experiment"
+      ],
       "grower": "Anfänger2013",
       "country": "DE",
       "place": "Oberursel (Hesse)",
@@ -126,7 +717,9 @@
       "cultivar": "Capsicum flexuosum",
       "cultivarId": "capsicum-flexuosum",
       "species": "flexuosum",
-      "sourceIds": ["hotpain-flex-experiment"],
+      "sourceIds": [
+        "hotpain-flex-experiment"
+      ],
       "grower": "Bluesman",
       "country": "DE",
       "place": null,
@@ -148,7 +741,9 @@
       "cultivar": "Capsicum flexuosum",
       "cultivarId": "capsicum-flexuosum",
       "species": "flexuosum",
-      "sourceIds": ["hotpain-flex-experiment"],
+      "sourceIds": [
+        "hotpain-flex-experiment"
+      ],
       "grower": "Iguana-Tinte",
       "country": "DE",
       "place": null,
@@ -170,7 +765,9 @@
       "cultivar": "Capsicum flexuosum",
       "cultivarId": "capsicum-flexuosum",
       "species": "flexuosum",
-      "sourceIds": ["hotpain-flex-experiment"],
+      "sourceIds": [
+        "hotpain-flex-experiment"
+      ],
       "grower": "Kiwi58",
       "country": "DE",
       "place": null,
@@ -193,7 +790,11 @@
       "cultivar": "Capsicum flexuosum (USDA PI 631154 / GRIF 15020)",
       "cultivarId": "capsicum-flexuosum",
       "species": "flexuosum",
-      "sourceIds": ["hotpain-flex-experiment", "ilmanifesto-dalzovo", "pepperfriends-flexuosum-002"],
+      "sourceIds": [
+        "hotpain-flex-experiment",
+        "ilmanifesto-dalzovo",
+        "pepperfriends-flexuosum-002"
+      ],
       "grower": "Claudio Dal Zovo",
       "country": "IT",
       "place": "Caldiero / Vérone",
@@ -215,7 +816,9 @@
       "cultivar": "Capsicum flexuosum",
       "cultivarId": "capsicum-flexuosum",
       "species": "flexuosum",
-      "sourceIds": ["ospb-flexuosum"],
+      "sourceIds": [
+        "ospb-flexuosum"
+      ],
       "grower": "Michalina Hunter",
       "country": "CA",
       "place": "centre de l'île de Vancouver (Colombie-Britannique)",
@@ -238,7 +841,10 @@
       "cultivar": "Capsicum flexuosum",
       "cultivarId": "capsicum-flexuosum",
       "species": "flexuosum",
-      "sourceIds": ["fjpower-flexuosum", "tropicalfruitforum-flexuosum"],
+      "sourceIds": [
+        "fjpower-flexuosum",
+        "tropicalfruitforum-flexuosum"
+      ],
       "grower": "Vinci",
       "country": "FR",
       "place": "Aquitaine (zone 8b, région de Bordeaux)",
@@ -260,7 +866,9 @@
       "cultivar": "Capsicum flexuosum",
       "cultivarId": "capsicum-flexuosum",
       "species": "flexuosum",
-      "sourceIds": ["gardening-forums-wild"],
+      "sourceIds": [
+        "gardening-forums-wild"
+      ],
       "grower": "WildTomatoGuy",
       "country": "US",
       "place": "Springfield, Illinois (zone 6a-b)",
@@ -282,7 +890,9 @@
       "cultivar": "Capsicum flexuosum",
       "cultivarId": "capsicum-flexuosum",
       "species": "flexuosum",
-      "sourceIds": ["cicada-flexuosum"],
+      "sourceIds": [
+        "cicada-flexuosum"
+      ],
       "grower": "Cicada Seeds",
       "country": "CA",
       "place": "Errington, île de Vancouver",
@@ -304,7 +914,9 @@
       "cultivar": "Capsicum flexuosum 'February Fire'",
       "cultivarId": "capsicum-flexuosum",
       "species": "flexuosum",
-      "sourceIds": ["smallisland-february-fire"],
+      "sourceIds": [
+        "smallisland-february-fire"
+      ],
       "grower": "Small Island Seed Co",
       "country": "CA",
       "place": "île de Vancouver (Nanaimo / Mill Bay)",
@@ -326,7 +938,9 @@
       "cultivar": "Capsicum flexuosum (fleur verte, 2n = 24)",
       "cultivarId": "capsicum-flexuosum",
       "species": "flexuosum",
-      "sourceIds": ["hrseeds-flexuosum"],
+      "sourceIds": [
+        "hrseeds-flexuosum"
+      ],
       "grower": "HR Seeds",
       "country": "US",
       "place": null,
@@ -348,7 +962,9 @@
       "cultivar": "Capsicum flexuosum « piment rustique »",
       "cultivarId": "capsicum-flexuosum",
       "species": "flexuosum",
-      "sourceIds": ["saveurs-vivaces-flexuosum"],
+      "sourceIds": [
+        "saveurs-vivaces-flexuosum"
+      ],
       "grower": "Saveurs Vivaces",
       "country": "FR",
       "place": null,
@@ -370,7 +986,9 @@
       "cultivar": "Capsicum flexuosum",
       "cultivarId": "capsicum-flexuosum",
       "species": "flexuosum",
-      "sourceIds": ["pepperfriends-flexuosum-002"],
+      "sourceIds": [
+        "pepperfriends-flexuosum-002"
+      ],
       "grower": "cultivateur finlandais non nommé",
       "country": "FI",
       "place": null,
@@ -392,7 +1010,9 @@
       "cultivar": "Capsicum flexuosum",
       "cultivarId": "capsicum-flexuosum",
       "species": "flexuosum",
-      "sourceIds": ["scirpidiella-flexuosum"],
+      "sourceIds": [
+        "scirpidiella-flexuosum"
+      ],
       "grower": "I. Ziółkowska & W. M. Szymański",
       "country": "PL",
       "place": null,
@@ -414,7 +1034,10 @@
       "cultivar": "Capsicum flexuosum",
       "cultivarId": "capsicum-flexuosum",
       "species": "flexuosum",
-      "sourceIds": ["plazi-barboza-flexuosum", "ptwiki-fom"],
+      "sourceIds": [
+        "plazi-barboza-flexuosum",
+        "ptwiki-fom"
+      ],
       "grower": "Barboza et al. 2022",
       "country": "BR/PY/AR",
       "place": "Minas Gerais, Paraná, Rio Grande do Sul, Santa Catarina, São Paulo ; Paraguay oriental ; Misiones et Corrientes",
@@ -436,7 +1059,9 @@
       "cultivar": "Rocoto (divers)",
       "cultivarId": "rocoto-canario",
       "species": "pubescens",
-      "sourceIds": ["hotpain-rocoto-cold"],
+      "sourceIds": [
+        "hotpain-rocoto-cold"
+      ],
       "grower": "Günter",
       "country": "DE",
       "place": null,
@@ -458,7 +1083,9 @@
       "cultivar": "Rocoto Rojos",
       "cultivarId": "rocoto-canario",
       "species": "pubescens",
-      "sourceIds": ["hotpain-rocoto-cold"],
+      "sourceIds": [
+        "hotpain-rocoto-cold"
+      ],
       "grower": "Phrik",
       "country": "DE",
       "place": null,
@@ -480,7 +1107,9 @@
       "cultivar": "Rocoto Natalia, Rocoto Gigante de los Incas",
       "cultivarId": "rocoto-canario",
       "species": "pubescens",
-      "sourceIds": ["hotpain-rocoto-cold"],
+      "sourceIds": [
+        "hotpain-rocoto-cold"
+      ],
       "grower": "Hangu",
       "country": "DE",
       "place": null,
@@ -502,7 +1131,9 @@
       "cultivar": "Rocoto Marlene, Rote Riesen, Red Giant ; Baumchili Orange Locoto",
       "cultivarId": "rocoto-canario",
       "species": "pubescens",
-      "sourceIds": ["hotpain-rocoto-cold"],
+      "sourceIds": [
+        "hotpain-rocoto-cold"
+      ],
       "grower": "Micky6686",
       "country": "DE",
       "place": null,
@@ -525,7 +1156,9 @@
       "cultivar": "Rocoto (général)",
       "cultivarId": "rocoto-canario",
       "species": "pubescens",
-      "sourceIds": ["hotpain-rocoto-cold"],
+      "sourceIds": [
+        "hotpain-rocoto-cold"
+      ],
       "grower": "60N",
       "country": "FI",
       "place": null,
@@ -547,7 +1180,9 @@
       "cultivar": "Rocoto",
       "cultivarId": "rocoto-canario",
       "species": "pubescens",
-      "sourceIds": ["chilipepperde-winterhart"],
+      "sourceIds": [
+        "chilipepperde-winterhart"
+      ],
       "grower": "chili-pepper.de",
       "country": "DE",
       "place": null,
@@ -570,7 +1205,9 @@
       "cultivar": "Rocoto",
       "cultivarId": "rocoto-canario",
       "species": "pubescens",
-      "sourceIds": ["pikantista-temperatur"],
+      "sourceIds": [
+        "pikantista-temperatur"
+      ],
       "grower": "Pikantista",
       "country": "DE",
       "place": null,
@@ -592,7 +1229,9 @@
       "cultivar": "Manzano / Orange Rocoto",
       "cultivarId": "rocoto-canario",
       "species": "pubescens",
-      "sourceIds": ["sandia-manzano-2018"],
+      "sourceIds": [
+        "sandia-manzano-2018"
+      ],
       "grower": "Sandia Seed Company",
       "country": "US",
       "place": "Nouveau-Mexique",
@@ -614,7 +1253,9 @@
       "cultivar": "Chile manzano",
       "cultivarId": "rocoto-canario",
       "species": "pubescens",
-      "sourceIds": ["villasenor-2022-manzano"],
+      "sourceIds": [
+        "villasenor-2022-manzano"
+      ],
       "grower": "M. I. Villaseñor Villa (TecNM Valle de Morelia)",
       "country": "MX",
       "place": "Michoacán, plein champ",
@@ -636,7 +1277,9 @@
       "cultivar": "Capsicum pubescens HNUCP0001 vs C. chinense HNUCC0001",
       "cultivarId": "rocoto-canario",
       "species": "pubescens",
-      "sourceIds": ["gao-2022-cold"],
+      "sourceIds": [
+        "gao-2022-cold"
+      ],
       "grower": "Gao et al. 2022",
       "country": "CN",
       "place": "chambre climatique",
@@ -658,7 +1301,11 @@
       "cultivar": "Capsicum pubescens",
       "cultivarId": "rocoto-canario",
       "species": "pubescens",
-      "sourceIds": ["plazi-barboza-pubescens", "salas-zeta-2026", "fao-ecocrop-pubescens"],
+      "sourceIds": [
+        "plazi-barboza-pubescens",
+        "salas-zeta-2026",
+        "fao-ecocrop-pubescens"
+      ],
       "grower": "Barboza et al. 2022",
       "country": "BO/PE",
       "place": "Andes, du Colombie à la Bolivie ; Mexique (Michoacán, Puebla, État de Mexico) ; Indonésie > 1 400 m",
@@ -680,7 +1327,12 @@
       "cultivar": "Rocoto (général)",
       "cultivarId": "rocoto-canario",
       "species": "pubescens",
-      "sourceIds": ["peppergeek-rocoto", "chili-plant-rocoto", "elholandes-invierno", "growingchillies-rocoto"],
+      "sourceIds": [
+        "peppergeek-rocoto",
+        "chili-plant-rocoto",
+        "elholandes-invierno",
+        "growingchillies-rocoto"
+      ],
       "grower": "blogs spécialisés (Pepper Geek, Chili-Plant.com, El Holandés Picante, Jason Nickels)",
       "country": "US/DE/AR/GB",
       "place": null,
@@ -702,7 +1354,9 @@
       "cultivar": "Chiltepin (C. annuum var. glabriusculum)",
       "cultivarId": "chiltepin",
       "species": "annuum",
-      "sourceIds": ["permies-cold-hardy"],
+      "sourceIds": [
+        "permies-cold-hardy"
+      ],
       "grower": "Phil Stevens",
       "country": "US",
       "place": "canyon des Tumacácori (≈ 1 370 m) et Tucson, Arizona",
@@ -724,7 +1378,9 @@
       "cultivar": "Tepin",
       "cultivarId": "chiltepin",
       "species": "annuum",
-      "sourceIds": ["hotpain-rocoto-cold"],
+      "sourceIds": [
+        "hotpain-rocoto-cold"
+      ],
       "grower": "Harald13",
       "country": "DE",
       "place": null,
@@ -746,7 +1402,11 @@
       "cultivar": "Chiltepin Del Rio (Texas)",
       "cultivarId": "chiltepin",
       "species": "annuum",
-      "sourceIds": ["nss-del-rio", "gitg-chiltepin", "enwiki-glabriusculum"],
+      "sourceIds": [
+        "nss-del-rio",
+        "gitg-chiltepin",
+        "enwiki-glabriusculum"
+      ],
       "grower": "Native Seeds/SEARCH ; Growing in the Garden",
       "country": "US",
       "place": "Sonora / Arizona / Texas",
@@ -768,7 +1428,9 @@
       "cultivar": "C. annuum var. glabriusculum",
       "cultivarId": "chiltepin",
       "species": "annuum",
-      "sourceIds": ["plazi-barboza-glabriusculum"],
+      "sourceIds": [
+        "plazi-barboza-glabriusculum"
+      ],
       "grower": "Barboza et al. 2022",
       "country": "US/MX/…",
       "place": "du sud des États-Unis au nord de la Bolivie et du Brésil",
@@ -790,7 +1452,10 @@
       "cultivar": "Capsicum eximium (ulupica)",
       "cultivarId": "capsicum-eximium",
       "species": "eximium",
-      "sourceIds": ["plazi-barboza-eximium", "agrihortico-eximium"],
+      "sourceIds": [
+        "plazi-barboza-eximium",
+        "agrihortico-eximium"
+      ],
       "grower": "Barboza et al. 2022",
       "country": "BO/AR",
       "place": "La Paz à Tarija ; Jujuy, Salta, Tucumán",
@@ -812,7 +1477,12 @@
       "cultivar": "Capsicum cardenasii (ulupica)",
       "cultivarId": "capsicum-cardenasii",
       "species": "cardenasii",
-      "sourceIds": ["plazi-barboza-cardenasii", "publiagro-ulupica", "fatalii-cardenasii-eximium", "pepperfriends-cardenasii"],
+      "sourceIds": [
+        "plazi-barboza-cardenasii",
+        "publiagro-ulupica",
+        "fatalii-cardenasii-eximium",
+        "pepperfriends-cardenasii"
+      ],
       "grower": "Barboza et al. 2022 ; Publiagro ; Fatalii ; Pepperfriends",
       "country": "BO",
       "place": "hautes terres de La Paz",
@@ -834,7 +1504,9 @@
       "cultivar": "Rocopica (C. cardenasii × C. pubescens) et Rocopica Cross Large",
       "cultivarId": "rocopica",
       "species": "hybrid",
-      "sourceIds": ["fatalii-rocopica-large"],
+      "sourceIds": [
+        "fatalii-rocopica-large"
+      ],
       "grower": "Fatalii Seeds",
       "country": "FI",
       "place": null,
@@ -856,7 +1528,9 @@
       "cultivar": "Capsicum chacoense (Putapario, cobincho)",
       "cultivarId": "putapario",
       "species": "chacoense",
-      "sourceIds": ["plazi-barboza-chacoense"],
+      "sourceIds": [
+        "plazi-barboza-chacoense"
+      ],
       "grower": "Barboza et al. 2022",
       "country": "AR/BO/PY",
       "place": "Gran Chaco, jusqu'aux vallées interandines",
@@ -878,7 +1552,9 @@
       "cultivar": "Capsicum tovarii",
       "cultivarId": "capsicum-tovarii",
       "species": "tovarii",
-      "sourceIds": ["plazi-barboza-tovarii"],
+      "sourceIds": [
+        "plazi-barboza-tovarii"
+      ],
       "grower": "Barboza et al. 2022",
       "country": "PE",
       "place": "bassin du río Mantaro (Junín, Huancavelica)",
@@ -900,7 +1576,9 @@
       "cultivar": "Capsicum rhomboideum",
       "cultivarId": null,
       "species": "rhomboideum",
-      "sourceIds": ["plazi-barboza-rhomboideum"],
+      "sourceIds": [
+        "plazi-barboza-rhomboideum"
+      ],
       "grower": "Barboza et al. 2022",
       "country": "MX à PE",
       "place": null,
@@ -922,7 +1600,12 @@
       "cultivar": "Capsicum cultivés (annuum, baccatum, chinense, frutescens)",
       "cultivarId": null,
       "species": "annuum",
-      "sourceIds": ["sdsu-frost-tolerance", "sandia-light-frost-2024", "chilipepperde-winterhart", "pikantista-temperatur"],
+      "sourceIds": [
+        "sdsu-frost-tolerance",
+        "sandia-light-frost-2024",
+        "chilipepperde-winterhart",
+        "pikantista-temperatur"
+      ],
       "grower": "SDSU Extension ; Sandia Seed ; chili-pepper.de ; Pikantista",
       "country": "US/DE",
       "place": null,
@@ -938,6 +1621,299 @@
       "secondHand": false,
       "quote": "Peppers … No Frost Tolerance … should be protected from frost or harvested before even a light frost (SDSU) ; a light frost will likely kill the plant or at least heavily damage the leaves (Sandia) ; annuum et baccatum morts à −7 °C en serre froide (chili-pepper.de).",
       "limits": "la règle de base : un piment cultivé meurt ou est gravement abîmé dès 0 °C ; c'est le point de comparaison de toute la collection."
+    },
+    {
+      "id": "obs-pubescens-palombo-2026-frostfree",
+      "cultivar": "Capsicum pubescens",
+      "cultivarId": "rocoto-canario",
+      "species": "pubescens",
+      "sourceIds": [
+        "palombo-2026-review"
+      ],
+      "grower": "Palombo, Scaldaferro & Carrizo García 2026",
+      "country": "AR",
+      "place": "revue (Córdoba)",
+      "winter": null,
+      "setting": "habitat",
+      "protection": null,
+      "minTempC": null,
+      "durationDays": null,
+      "plants": null,
+      "outcome": "unknown",
+      "grade": "C",
+      "verified": true,
+      "secondHand": false,
+      "quote": "unique adaptation to mid- to high-altitude, cool montane environments, where it thrives under frost-free conditions and marked thermal amplitudes (Bosland and Votava 2012). Optimal growth occurs between 16 and 24 ºC at elevations around 2,400 m, with a sharp decline in physiological performance above 30 °C.",
+      "limits": "revue : reprend Bosland & Votava 2012 ; « frost-free » = la référence scientifique dit non au gel ; pérenne 10 ans et plus ; 90-120 j de la pollinisation au fruit mûr."
+    },
+    {
+      "id": "obs-manzano-reynolito-2025",
+      "cultivar": "Chile manzano (Reynolito, Mayito, Grajales St.)",
+      "cultivarId": "rocoto-manzano",
+      "species": "pubescens",
+      "sourceIds": [
+        "hernandez-2025-reynolito"
+      ],
+      "grower": "Hernández-Hernández et al. 2025 (Chapingo)",
+      "country": "MX",
+      "place": "Puebla, Michoacán, Veracruz, État de Mexico ; 1 700-2 200 m",
+      "winter": null,
+      "setting": "ground",
+      "protection": null,
+      "minTempC": null,
+      "durationDays": null,
+      "plants": null,
+      "outcome": "unknown",
+      "grade": "C",
+      "verified": true,
+      "secondHand": false,
+      "quote": "se produce en zonas templadas a frías, principalmente entre 1700 y 2200 msnm, en asociación con árboles frutales y maderables, pero no es tolerante a heladas.",
+      "limits": "affirmation institutionnelle (programme d'amélioration Chapingo depuis 1994) sans essai de gel ; Reynolito = tardive (floraison 121 j après repiquage, fruit mûr 230 j), Mayito = précoce ; 120 t/ha/an sous serre."
+    },
+    {
+      "id": "obs-pubescens-serna-2020-niche",
+      "cultivar": "Capsicum pubescens (44 accessions semi-domestiquées du Veracruz)",
+      "cultivarId": "rocoto-manzano",
+      "species": "pubescens",
+      "sourceIds": [
+        "serna-lagunes-2020-niche"
+      ],
+      "grower": "Serna-Lagunes et al. 2020",
+      "country": "MX",
+      "place": "Veracruz (Coscomatepec, Calcahualco…), 1 332-2 592 m",
+      "winter": null,
+      "setting": "habitat",
+      "protection": null,
+      "minTempC": null,
+      "durationDays": null,
+      "plants": 44,
+      "outcome": "unknown",
+      "grade": "D",
+      "verified": true,
+      "secondHand": false,
+      "quote": "C. pubescens achieves good growth and development in temperate zones with high rainfall; however, the presence of low temperatures and frost at higher altitudes may limit its distribution. … average annual temperature between 5 to 18 °C, while in the coldest month between -3 to 18 °C.",
+      "limits": "modèle MaxEnt (pluie annuelle 43,9 %, potassium 23 %, altitude 22,3 %, température moyenne 10,7 %) : le gel apparaît comme limite haute de l'aire, pas comme tolérance ; les −3 °C sont une moyenne régionale du mois le plus froid, pas un minimum survécu."
+    },
+    {
+      "id": "obs-pubescens-agnello-2024-rootstock",
+      "cultivar": "Capsicum pubescens CP 2, CP 3, CP 4 et C. baccatum CB 5, CB 9 (accessions d'altitude)",
+      "cultivarId": "rocoto-canario",
+      "species": "pubescens",
+      "sourceIds": [
+        "agnello-2024-rootstock",
+        "palombo-2026-review"
+      ],
+      "grower": "Agnello et al. 2024 (Catane)",
+      "country": "IT",
+      "place": "chambre de culture puis serre commerciale",
+      "winter": null,
+      "setting": "chamber",
+      "protection": null,
+      "minTempC": 5,
+      "durationDays": 28,
+      "plants": null,
+      "outcome": "aliveAboveGround",
+      "grade": "E",
+      "verified": false,
+      "secondHand": false,
+      "quote": "suboptimal (15–5 °C for 12 h/day) … CP 2 and CP 3 outperformed ‘Capsifort’ for plant biomass under suboptimal temperature … CB 9 and CP 3 consistently proved positive performance on ‘Tiberio’.",
+      "limits": "résumé seul (Elsevier bloque le texte) ; 15/5 °C = froid non gélif ; preuve pour coldTolerance et pour l'idée « rocoto porte-greffe de printemps », pas pour le gel."
+    },
+    {
+      "id": "obs-annuum-ji-2020-ca157",
+      "cultivar": "poivron CA157 (« wild-type », donneur) × CA52 (cultivé), lignée CL122",
+      "cultivarId": null,
+      "species": "annuum",
+      "sourceIds": [
+        "ji-2020-introgression"
+      ],
+      "grower": "Ji et al. 2020",
+      "country": "CN",
+      "place": "chambre",
+      "winter": null,
+      "setting": "chamber",
+      "protection": null,
+      "minTempC": 4,
+      "durationDays": 14,
+      "plants": null,
+      "outcome": "damagedSurvived",
+      "grade": "E",
+      "verified": true,
+      "secondHand": false,
+      "quote": "After 3 days at 4 °C, CA52 showed severe wilting, while CA157 and CL122 displayed only slight leaf curling … No temperatures below 0 °C were tested.",
+      "limits": "tolérance au froid non gélif (4 °C) chez un poivron ; 22 lignées d'introgression meilleures que le parent cultivé ; rien sous 0 °C."
+    },
+    {
+      "id": "obs-annuum-rajametov-2020-2022",
+      "cultivar": "21 accessions de piment (PE-J-2 tolérante, Neokgwang sensible)",
+      "cultivarId": null,
+      "species": "annuum",
+      "sourceIds": [
+        "rajametov-2022-lcd",
+        "rajametov-2021-night"
+      ],
+      "grower": "Rajametov et al. 2020-2022 (NIHHS, Corée)",
+      "country": "KR",
+      "place": "chambre",
+      "winter": null,
+      "setting": "chamber",
+      "protection": null,
+      "minTempC": 5,
+      "durationDays": 25,
+      "plants": null,
+      "outcome": "damagedSurvived",
+      "grade": "E",
+      "verified": true,
+      "secondHand": false,
+      "quote": "seedlings 38 days old with 3-4 true leaf stage … maintained at 5 °C … for 25 days ; LT stress can be divided into chilling stress (0–20 °C) and freezing stress (< 0 °C) ; pepper and tomato may suffer from cold injury and reduce productivity within 0–15 °C.",
+      "limits": "criblage de plantules à 5 °C ; la tolérance au stade plantule ne prédit pas celle du plant adulte (2022) ; Rajametov 2021 (39 accessions, nuits froides) est le dossier coldTolerance du guide, pas un dossier gel."
+    },
+    {
+      "id": "obs-annuum-lee-2026-gwas",
+      "cultivar": "192 accessions de C. annuum (collection noyau)",
+      "cultivarId": null,
+      "species": "annuum",
+      "sourceIds": [
+        "lee-2026-gwas"
+      ],
+      "grower": "Lee et al. 2026 (Séoul)",
+      "country": "KR",
+      "place": null,
+      "winter": null,
+      "setting": "unknown",
+      "protection": null,
+      "minTempC": null,
+      "durationDays": null,
+      "plants": 192,
+      "outcome": "unknown",
+      "grade": "E",
+      "verified": true,
+      "secondHand": false,
+      "quote": "We phenotyped 192 pepper accessions from a core collection for cold tolerance using a visual survival score (Surv) and a newly developed composite cold-tolerance index (CTI). Both CTI (h² = 0.55) and Surv (h² = 0.53) showed moderate heritability … GWAS identified 13 candidate genomic regions.",
+      "limits": "plants adultes, score 1 (mort) à 9 ; la température du stress n'est pas dans le résumé ni la page lue ; C. annuum seulement ; montre que la tolérance au froid est polygénique et héritable — pas de rusticité."
+    },
+    {
+      "id": "obs-annuum-molecular-freezing-elsewhere",
+      "cultivar": "gènes de C. annuum (CaPF1, CaPAO2/4, CaMYB80, CaNAC76, CaCAD1) testés en plantes modèles",
+      "cultivarId": null,
+      "species": "annuum",
+      "sourceIds": [
+        "capao-2022-freezing",
+        "capf1-2004-freezing",
+        "camyb80-2024"
+      ],
+      "grower": "littérature moléculaire 2004-2025",
+      "country": "CN/KR",
+      "place": "Arabidopsis, tabac, pomme de terre, pin",
+      "winter": null,
+      "setting": "chamber",
+      "protection": null,
+      "minTempC": -8,
+      "durationDays": null,
+      "plants": null,
+      "outcome": "unknown",
+      "grade": "E",
+      "verified": true,
+      "secondHand": false,
+      "quote": "We further used Arabidopsis as a model to carry out chilling (4 °C) and freezing (−8 °C) treatments … almost all WT plants died, whereas [CaPAO] transgenic plants survived (IJMS 2022) ; CaPF1 confers pathogen and freezing tolerance in Arabidopsis (2004).",
+      "limits": "les seuls essais sous 0 °C de cette littérature sont faits sur Arabidopsis ou tabac exprimant un gène de piment ; aucun essai de congélation sur un Capsicum entier n'a été trouvé (PubMed « Capsicum freezing tolerance » : 7 résultats, tous de ce type)."
+    },
+    {
+      "id": "obs-chiltepin-kraft-2014-niche",
+      "cultivar": "C. annuum var. glabriusculum (populations sauvages du Mexique)",
+      "cultivarId": "chiltepin",
+      "species": "annuum",
+      "sourceIds": [
+        "kraft-2014-origin"
+      ],
+      "grower": "Kraft et al. 2014",
+      "country": "MX",
+      "place": "Mexique",
+      "winter": null,
+      "setting": "habitat",
+      "protection": null,
+      "minTempC": null,
+      "durationDays": null,
+      "plants": null,
+      "outcome": "unknown",
+      "grade": "D",
+      "verified": true,
+      "secondHand": false,
+      "quote": "a median annual average temperature of 24 °C and between 20 °C and 26 °C for 90% of the locations … mean temperature of the coldest quarter (53 %) [premier prédicteur].",
+      "limits": "niche climatique : le chiltepin sauvage est une plante de climat chaud dont l'aire est bornée par la température du trimestre froid — l'inverse d'une plante rustique ; les populations les plus froides sont sur les hauts plateaux du centre."
+    },
+    {
+      "id": "obs-chiltepin-martinez-2023-niche",
+      "cultivar": "C. annuum sauvage vs races locales (Mexique)",
+      "cultivarId": "chiltepin",
+      "species": "annuum",
+      "sourceIds": [
+        "martinez-ainsworth-2023-niche"
+      ],
+      "grower": "Martínez-Ainsworth et al. 2023",
+      "country": "MX",
+      "place": "Mexique",
+      "winter": null,
+      "setting": "habitat",
+      "protection": null,
+      "minTempC": null,
+      "durationDays": null,
+      "plants": null,
+      "outcome": "unknown",
+      "grade": "D",
+      "verified": true,
+      "secondHand": false,
+      "quote": "Wild and commercial varieties could grow in desert conditions, while landraces could not … Landraces were also found at higher elevations where wilds were notably excluded.",
+      "limits": "modèles de niche (MaxEnt, WorldClim) : les sauvages sont exclus des hautes altitudes froides que les races locales occupent."
+    },
+    {
+      "id": "obs-ulupicas-palombo-2024",
+      "cultivar": "C. eximium, C. cardenasii, C. eshbaughii (ulupicas)",
+      "cultivarId": "capsicum-eximium",
+      "species": "eximium",
+      "sourceIds": [
+        "palombo-2024-locoto",
+        "palombo-2026-review"
+      ],
+      "grower": "Palombo et al. 2024, 2026",
+      "country": "BO/AR",
+      "place": "Andes centrales",
+      "winter": null,
+      "setting": "habitat",
+      "protection": null,
+      "minTempC": null,
+      "durationDays": null,
+      "plants": null,
+      "outcome": "unknown",
+      "grade": "D",
+      "verified": true,
+      "secondHand": false,
+      "quote": "C. eximium and C. cardenasii distribute across the Central Andes with a wide altitudinal gradient (ca. 1000-3000 m) … from the Yungas rainforest to the dry valleys ; natural hybrids between either C. pubescens and C. eximium or C. pubescens and C. cardenasii ; C. cardenasii … restricted to the dry valleys of Luribay … at 2,400–3,000 m … classified as Endangered.",
+      "limits": "aucune mention de froid ni de gel pour les ulupicas dans ces deux travaux ; hybridation naturelle avec le rocoto = même clade, pas plus rustique."
+    },
+    {
+      "id": "obs-flex-jarret-2005-habitat",
+      "cultivar": "Capsicum flexuosum (Paraguay)",
+      "cultivarId": "capsicum-flexuosum",
+      "species": "flexuosum",
+      "sourceIds": [
+        "jarret-2005-flexuosum-gis"
+      ],
+      "grower": "Jarvis et al. 2005",
+      "country": "PY",
+      "place": "sud-est du Paraguay",
+      "winter": null,
+      "setting": "habitat",
+      "protection": null,
+      "minTempC": null,
+      "durationDays": null,
+      "plants": null,
+      "outcome": "unknown",
+      "grade": "D",
+      "verified": true,
+      "secondHand": false,
+      "quote": "a prediction of the species' geographic distribution based on the climate at previous collection points, (2) the distribution of forest margins (the species' natural habitat) … Six new populations were found.",
+      "limits": "résumé seul (Springer payant) ; confirme l'habitat de lisière forestière ; les variables climatiques du modèle ne sont pas dans le résumé."
     }
   ],
   "varieties": [
@@ -948,10 +1924,31 @@
       "documentationState": "A",
       "frostTolerance": "hardy",
       "minObservedC": -22,
-      "reliableRangeC": [-5, -12],
+      "reliableRangeC": [
+        -5,
+        -12
+      ],
       "regrowthFromBase": true,
       "deciduous": true,
-      "observationIds": ["obs-flex-hotpain-2021-survivor", "obs-flex-hotpain-2019-2020", "obs-flex-hotpain-bluesman-2018", "obs-flex-hotpain-iguana-2018", "obs-flex-hotpain-kiwi58-died-2021", "obs-flex-dalzovo-verona", "obs-flex-hunter-vancouver-island", "obs-flex-vinci-aquitaine", "obs-flex-wildtomatoguy-illinois", "obs-flex-cicada-claim", "obs-flex-smallisland-claim", "obs-flex-hrseeds-claim", "obs-flex-saveurs-vivaces-claim", "obs-flex-pepperfriends-finland", "obs-flex-scirpidiella-poland", "obs-flex-barboza-habitat"],
+      "observationIds": [
+        "obs-flex-hotpain-2021-survivor",
+        "obs-flex-hotpain-2019-2020",
+        "obs-flex-hotpain-bluesman-2018",
+        "obs-flex-hotpain-iguana-2018",
+        "obs-flex-hotpain-kiwi58-died-2021",
+        "obs-flex-dalzovo-verona",
+        "obs-flex-hunter-vancouver-island",
+        "obs-flex-vinci-aquitaine",
+        "obs-flex-wildtomatoguy-illinois",
+        "obs-flex-cicada-claim",
+        "obs-flex-smallisland-claim",
+        "obs-flex-hrseeds-claim",
+        "obs-flex-saveurs-vivaces-claim",
+        "obs-flex-pepperfriends-finland",
+        "obs-flex-scirpidiella-poland",
+        "obs-flex-barboza-habitat",
+        "obs-flex-jarret-2005-habitat"
+      ],
       "caveat": "Seule espèce du genre avec des survies répétées et indépendantes sous −5 à −12 °C (Allemagne, Italie, île de Vancouver, Aquitaine) ; sous −20 °C, un seul plant sur 22 (Hesse, février 2021). Les lignées diffèrent, les jeunes plants meurent plus, la partie aérienne repart souvent du collet ; sol sec et abri de pluie reviennent dans tous les succès. Les −15 °C des pépinières sont des affirmations, pas des mesures."
     },
     {
@@ -961,11 +1958,31 @@
       "documentationState": "B",
       "frostTolerance": "light",
       "minObservedC": -2,
-      "reliableRangeC": [0, -2],
+      "reliableRangeC": [
+        0,
+        -2
+      ],
       "regrowthFromBase": false,
       "deciduous": false,
-      "observationIds": ["obs-rocoto-hotpain-guenter-2017", "obs-rocoto-hotpain-phrik-2017", "obs-rocoto-hotpain-hangu-2017", "obs-rocoto-hotpain-micky-garage-2017", "obs-rocoto-hotpain-60n-2017", "obs-rocoto-chilipepperde-2023-died", "obs-rocoto-pikantista", "obs-manzano-sandia-2018", "obs-manzano-villasenor-2022", "obs-pubescens-gao-2022-chilling", "obs-pubescens-barboza-habitat", "obs-rocoto-blogs-light-frost"],
-      "caveat": "Une nuit de gel léger passe souvent (plant lignifié, sol sec, abri) ; deux ou trois nuits tuent ; au Mexique les gelées précoces sont une contrainte de production du manzano. Le « −5 °C » circule dans des publications, Pikantista mesure −0,8 °C. Sa vraie force est le froid non gélif (nuits à 5-10 °C, 4 °C en chambre sans flétrir) : c'est coldTolerance = high, frostTolerance = light au mieux."
+      "observationIds": [
+        "obs-rocoto-hotpain-guenter-2017",
+        "obs-rocoto-hotpain-phrik-2017",
+        "obs-rocoto-hotpain-hangu-2017",
+        "obs-rocoto-hotpain-micky-garage-2017",
+        "obs-rocoto-hotpain-60n-2017",
+        "obs-rocoto-chilipepperde-2023-died",
+        "obs-rocoto-pikantista",
+        "obs-manzano-sandia-2018",
+        "obs-manzano-villasenor-2022",
+        "obs-pubescens-gao-2022-chilling",
+        "obs-pubescens-barboza-habitat",
+        "obs-rocoto-blogs-light-frost",
+        "obs-pubescens-palombo-2026-frostfree",
+        "obs-pubescens-agnello-2024-rootstock",
+        "obs-manzano-reynolito-2025",
+        "obs-pubescens-serna-2020-niche"
+      ],
+      "caveat": "Une nuit de gel léger passe souvent (plant lignifié, sol sec, abri) ; deux ou trois nuits tuent ; au Mexique les gelées précoces sont une contrainte de production du manzano. Le « −5 °C » circule dans des publications, Pikantista mesure −0,8 °C. Sa vraie force est le froid non gélif (nuits à 5-10 °C, 4 °C en chambre sans flétrir) : c'est coldTolerance = high, frostTolerance = light au mieux. La science confirme : « thrives under frost-free conditions » (Bosland & Votava 2012 via Palombo 2026), « no es tolerante a heladas » (Chapingo 2025), le gel borne l'aire du manzano au Veracruz (Serna-Lagunes 2020)."
     },
     {
       "cultivarId": "chiltepin",
@@ -974,11 +1991,21 @@
       "documentationState": "B",
       "frostTolerance": "light",
       "minObservedC": -7,
-      "reliableRangeC": [0, -4],
+      "reliableRangeC": [
+        0,
+        -4
+      ],
       "regrowthFromBase": true,
       "deciduous": true,
-      "observationIds": ["obs-chiltepin-stevens-arizona", "obs-tepin-hotpain-harald13", "obs-chiltepin-nss-not-frost-tolerant", "obs-chiltepin-barboza-habitat"],
-      "caveat": "Le feuillage gèle dès le premier gel ; la souche repart au printemps dans un climat où les gels sont brefs et le sol ne gèle pas (Arizona, Texas, sous plante-mère). Native Seeds/SEARCH le dit explicitement « not frost tolerant ». En Europe, une nuit à −4 °C a été survécue en pot ; un hiver entier dehors n'est documenté nulle part."
+      "observationIds": [
+        "obs-chiltepin-stevens-arizona",
+        "obs-tepin-hotpain-harald13",
+        "obs-chiltepin-nss-not-frost-tolerant",
+        "obs-chiltepin-barboza-habitat",
+        "obs-chiltepin-kraft-2014-niche",
+        "obs-chiltepin-martinez-2023-niche"
+      ],
+      "caveat": "Le feuillage gèle dès le premier gel ; la souche repart au printemps dans un climat où les gels sont brefs et le sol ne gèle pas (Arizona, Texas, sous plante-mère). Native Seeds/SEARCH le dit explicitement « not frost tolerant ». En Europe, une nuit à −4 °C a été survécue en pot ; un hiver entier dehors n'est documenté nulle part. Niche climatique : plante de climat chaud (médiane 24 °C annuels), exclue des hautes altitudes froides (Kraft 2014, Martínez-Ainsworth 2023)."
     },
     {
       "cultivarId": "capsicum-eximium",
@@ -990,7 +2017,10 @@
       "reliableRangeC": null,
       "regrowthFromBase": null,
       "deciduous": null,
-      "observationIds": ["obs-eximium-barboza-habitat"],
+      "observationIds": [
+        "obs-eximium-barboza-habitat",
+        "obs-ulupicas-palombo-2024"
+      ],
       "caveat": "Cité par le plan comme rustique : aucune observation de gel survécu trouvée. Vallées sèches de 1 000 à 3 000 m ; un blog sans source le dit non tolérant au gel. À laisser hors collection tant qu'un cultivateur ne documente pas un hiver."
     },
     {
@@ -1003,7 +2033,10 @@
       "reliableRangeC": null,
       "regrowthFromBase": null,
       "deciduous": null,
-      "observationIds": ["obs-cardenasii-habitat"],
+      "observationIds": [
+        "obs-cardenasii-habitat",
+        "obs-ulupicas-palombo-2024"
+      ],
       "caveat": "2 400-3 000 m près de La Paz, mais sur des versants « chauds et secs » ; toutes les sources de culture demandent un environnement sans gel. Plausibilité d'altitude, pas de preuve."
     },
     {
@@ -1016,7 +2049,9 @@
       "reliableRangeC": null,
       "regrowthFromBase": null,
       "deciduous": null,
-      "observationIds": ["obs-rocopica-no-data"],
+      "observationIds": [
+        "obs-rocopica-no-data"
+      ],
       "caveat": "Hybride commercial (Fatalii) sans donnée de gel ; hérite au mieux du gel léger du rocoto."
     },
     {
@@ -1029,7 +2064,9 @@
       "reliableRangeC": null,
       "regrowthFromBase": null,
       "deciduous": null,
-      "observationIds": ["obs-chacoense-habitat"],
+      "observationIds": [
+        "obs-chacoense-habitat"
+      ],
       "caveat": "La fiche brouillon annonce une résistance au froid « étonnante » sans source ; le Chaco gèle l'hiver mais l'espèce y vit en sous-bois. À documenter avant d'écrire quoi que ce soit."
     },
     {
@@ -1042,8 +2079,34 @@
       "reliableRangeC": null,
       "regrowthFromBase": null,
       "deciduous": null,
-      "observationIds": ["obs-tovarii-habitat"],
+      "observationIds": [
+        "obs-tovarii-habitat"
+      ],
       "caveat": "Vallée sèche et chaude du Mantaro : rien ne suggère une tolérance au gel."
+    },
+    {
+      "cultivarId": "rocoto-manzano",
+      "cultivar": "Manzano (C. pubescens, forme mexicaine)",
+      "species": "pubescens",
+      "documentationState": "B",
+      "frostTolerance": "light",
+      "minObservedC": -2,
+      "reliableRangeC": [
+        0,
+        -2
+      ],
+      "regrowthFromBase": false,
+      "deciduous": false,
+      "observationIds": [
+        "obs-manzano-sandia-2018",
+        "obs-manzano-villasenor-2022",
+        "obs-manzano-reynolito-2025",
+        "obs-pubescens-serna-2020-niche",
+        "obs-pubescens-palombo-2026-frostfree",
+        "obs-rocoto-hotpain-guenter-2017",
+        "obs-rocoto-pikantista"
+      ],
+      "caveat": "Même dossier que la lignée rocoto (une nuit de gel léger, pas un hiver), avec en plus la littérature mexicaine : cultivé entre 1 300 et 2 600 m dans des régions où le mois le plus froid descend à −3 °C en moyenne, « no es tolerante a heladas » (Chapingo 2025), gelées précoces combattues au voile (Villaseñor 2022), gel = limite haute de l'aire (Serna-Lagunes 2020)."
     }
   ],
   "falseFriends": [
@@ -1058,19 +2121,38 @@
   ],
   "negativeResults": [
     {
-      "observationIds": ["obs-flex-hotpain-kiwi58-died-2021", "obs-flex-hotpain-2021-survivor"],
+      "observationIds": [
+        "obs-flex-hotpain-kiwi58-died-2021",
+        "obs-flex-hotpain-2021-survivor"
+      ],
       "verified": true,
       "summary": "Hiver 2020-21 en Allemagne (vague de froid < −20 °C, février) : 21 flexuosum sur 22 morts chez Anfänger2013, 2 sur 2 chez Kiwi58. Le survivant unique est l'exception, pas la règle."
     },
     {
-      "observationIds": ["obs-rocoto-chilipepperde-2023-died"],
+      "observationIds": [
+        "obs-rocoto-chilipepperde-2023-died"
+      ],
       "verified": true,
       "summary": "Un rocoto en serre froide survit aux premières nuits de gel avec dégâts, puis meurt après des semaines sous 10 °C : la survie au gel bref ne dit rien de la survie à un hiver."
     },
     {
-      "observationIds": ["obs-chiltepin-nss-not-frost-tolerant"],
+      "observationIds": [
+        "obs-chiltepin-nss-not-frost-tolerant"
+      ],
       "verified": true,
       "summary": "Des peuplements sauvages de chiltepin ont été tués par des gels précoces extrêmes (Native Seeds/SEARCH) : la repousse de souche n'est pas garantie."
     }
-  ]
+  ],
+  "scienceSummary": {
+    "updated": "2026-09-19",
+    "searched": "PubMed (Capsicum freezing tolerance : 7 ; Capsicum flexuosum : 0 ; species cold tolerance pubescens : 1), Consensus (3 requêtes), OpenAlex (12 requêtes titre/résumé), Plazi (8 traitements Barboza 2022)",
+    "findings": [
+      "Aucun essai de congélation (< 0 °C) sur un Capsicum entier n'existe dans la littérature indexée ; les essais « freezing » portent sur Arabidopsis, tabac, pomme de terre ou pin exprimant un gène de piment.",
+      "La tolérance au froid non gélif est bien étudiée chez C. annuum (criblages à 4-5 °C, GWAS sur 192 accessions, lignées d'introgression) et confirmée chez C. pubescens (Gao 2022 à 4 °C ; Agnello 2024, porte-greffes à 15/5 °C).",
+      "Pour C. pubescens, la référence scientifique dit « frost-free » (Bosland & Votava 2012 repris par Palombo 2026), « no es tolerante a heladas » (Chapingo 2025), et le gel borne son aire (Serna-Lagunes 2020).",
+      "Pour C. flexuosum, la science décrit l'habitat (lisières, 30-1 300 m, forêt à araucarias) et la reproduction (parthénocarpie, auto-incompatibilité) mais n'a jamais mesuré la tolérance au gel : les seules données sont celles des cultivateurs (grade A par réplication).",
+      "Pour les ulupicas (eximium, cardenasii), la science donne l'altitude (1 000-3 000 m) et l'hybridation avec le rocoto, jamais le gel.",
+      "Pour le chiltepin, les modèles de niche le décrivent comme plante de climat chaud bornée par le trimestre froid et exclue des hautes altitudes."
+    ]
+  }
 }

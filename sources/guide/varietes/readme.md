@@ -150,6 +150,7 @@ Fiches brouillon par variété. La structure cible d'une fiche variété est dé
 | [rocopica](rocopica/readme.md) | 0 |
 | [rocotillo](rocotillo/readme.md) | 1 |
 | [rocoto-canario](rocoto-canario/readme.md) | 3 |
+| [rocoto-de-seda](rocoto-de-seda/readme.md) | 0 |
 | [rocoto-manzano](rocoto-manzano/readme.md) | 0 |
 | [rocoto-mini-red](rocoto-mini-red/readme.md) | 1 |
 | [rocoto-montufar](rocoto-montufar/readme.md) | 1 |

@@ -13,10 +13,12 @@ gel · Dernières gelées). Les observations structurées sont dans
 ## 0. Statut : une espèce documentée, une lignée nuancée, le reste est de la plausibilité
 
 Il n'existe **aucune étude scientifique de tolérance au gel** (températures négatives) chez
-*Capsicum*. La littérature mesure le froid non gélif (4 °C en chambre, nuits à 10 °C) et cartographie
-les altitudes d'origine ; tout ce qui concerne le gel proprement dit vient de cultivateurs, de forums,
-de pépinières et de deux thèses mexicaines sur la protection du manzano. Ce que ces sources disent,
-une fois relues (47 URL, 43 lues, 4 inaccessibles ou illisibles) :
+*Capsicum* — vérifié le 2026-09-19 sur PubMed, Consensus, OpenAlex et Plazi (§ 9). La littérature
+mesure le froid non gélif (4-5 °C en chambre, nuits à 10 °C), cartographie les altitudes et les niches
+d'origine, et — pour le rocoto — dit explicitement « frost-free » et « no es tolerante a heladas » ;
+tout ce qui concerne la survie à un gel vient de cultivateurs, de forums, de pépinières et de deux
+thèses mexicaines sur la protection du manzano. Ce que ces sources disent, une fois relues (66 URL,
+61 lues, 5 résumés seuls ou inaccessibles) :
 
 - **Capsicum flexuosum** est la seule espèce du genre avec des **survies répétées et indépendantes
   sous −5 à −12 °C** (Allemagne, Italie, île de Vancouver, Aquitaine), une **survie mesurée sous
@@ -145,8 +147,10 @@ jeune, ou d'une autre lignée, ferait de même. Réserves à recopier : lignée,
 et la germination (4 à 10 semaines, parfois un an ; auto-incompatibilité : deux plants).
 
 Contexte écologique (D) : Sud du Brésil, Paraguay oriental, Misiones ; 30-1 300 m ; sous-bois et
-lisières, y compris la forêt ombrophile mixte (araucarias) des plateaux à gelées. Nom vernaculaire
-« pimenta-braba », « cumbari ».
+lisières, y compris la forêt ombrophile mixte (araucarias) des plateaux à gelées (Barboza 2022 ;
+Jarvis 2005 : « forest margins »). Nom vernaculaire « pimenta-braba », « cumbari ». Note : Onus &
+Pickersgill 2004 (incompatibilité unilatérale), cité dans la fiche variété, **ne contient pas**
+*C. flexuosum* — relu le 2026-09-19.
 
 ### 6.2 *Capsicum pubescens* — rocoto, manzano, toute la lignée — grade B, `frostTolerance = light`
 
@@ -260,7 +264,81 @@ Preset « Vivace au jardin » (`constraints[frost]`, `objectives[perennial]`) : 
 `evidence.frostSurvival` d'abord, puis sur `frostTolerance` ; il dit toujours **quelle** preuve parle,
 et pour le rocoto il ajoute la contrainte de durée (une nuit).
 
-## 9. Ce qu'il manque
+## 9. Ce que dit la littérature scientifique (relecture du 2026-09-19)
+
+Requêtes : PubMed « Capsicum freezing tolerance » (7 résultats), « Capsicum flexuosum » (0),
+« Capsicum species cold tolerance pubescens » (1) ; Consensus (3 requêtes, 3 résultats chacune) ;
+OpenAlex (12 requêtes titre-résumé) ; Plazi TreatmentBank (8 traitements de Barboza et al. 2022) ;
+PMC pour les textes intégraux. Fiches source dans la [feuille de la page](../../sources/guide/07-temperature-humidite-et-climat/resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment/sources.md),
+§ « Science, second passage ».
+
+### 9.1 Personne n'a congelé un piment
+
+Les sept articles PubMed qui contiennent « freezing » et « Capsicum » testent un **gène de piment dans une
+autre plante** : CaPF1 dans *Arabidopsis* (2004), la pomme de terre (2008) et le pin (2006) ; CBF3 de
+poivron dans le tabac (2011) ; CaPAO2/CaPAO4 dans *Arabidopsis* à −8 °C (2022, texte intégral lu :
+« almost all WT plants died, whereas the leaves of some transgenic plants were normal ») ; CaMYB80,
+CaNAC76, CaCAD1 (2024-2025) travaillent à 4 °C sur le piment lui-même. Aucun essai sous 0 °C sur un
+*Capsicum* entier. La distinction de Rajametov 2022 est la bonne : « chilling stress (0–20 °C) and
+freezing stress (< 0 °C) » — la science du piment s'arrête à la première.
+
+### 9.2 Le froid non gélif est bien étudié, surtout chez *C. annuum*
+
+- **Criblages de plantules** : Rajametov et al. 2020 — 21 accessions, 38 jours, 3-4 feuilles, 5 °C
+  pendant 25 jours ; PE-J-2 tolérante, Neokgwang sensible ; en 2022 les mêmes auteurs montrent que la
+  tolérance au stade plantule **ne prédit pas** celle du plant adulte. Rajametov et al. 2021 (39
+  accessions, nuits froides) reste le dossier `coldTolerance` du guide.
+- **Lignées d'introgression** : Ji et al. 2020 — poivron « sauvage » CA157 résistant à 4 °C, 22
+  lignées meilleures que le parent cultivé CA52, CL122 égale CA157 ; rien sous 0 °C.
+- **Génomique** : Lee et al. 2026 — 192 accessions de *C. annuum*, score de survie 1-9 sur plants
+  adultes, héritabilité ≈ 0,55, 13 régions candidates (TRM9, CAP1, PP2A-2) : trait **polygénique,
+  héritable, à petits effets** — de quoi sélectionner une tolérance au froid, pas une rusticité.
+
+### 9.3 *C. pubescens* : tolérant au froid, pas au gel — la science est nette
+
+- Gao et al. 2022 : HNUCP0001 sans flétrissement après 12 h à 4 °C, *C. chinense* meurt (§ 6.2).
+- Agnello et al. 2024 (Catane) : accessions **d'altitude** de *C. pubescens* (CP 2, CP 3, CP 4) et
+  *C. baccatum* (CB 5, CB 9) comme porte-greffes ; à 15/5 °C pendant 28 jours, CP 2 et CP 3 font plus
+  de biomasse que le porte-greffe commercial ‘Capsifort’ ; ‘Tiberio’/CP 3 photosynthétise mieux ;
+  rendements commerciaux équivalents en serre. Une piste concrète pour le guide (rocoto comme
+  porte-greffe de printemps frais), et zéro degré négatif.
+- Palombo, Scaldaferro & Carrizo García 2026 (revue, *Genet. Resour. Crop Evol.*, préprint lu) :
+  « thrives under **frost-free** conditions and marked thermal amplitudes (Bosland and Votava 2012).
+  Optimal growth occurs between 16 and 24 ºC at elevations around 2,400 m, with a sharp decline …
+  above 30 °C » ; pérenne 10 ans et plus ; 90-120 jours de la pollinisation au fruit mûr ; cultivé
+  depuis plus d'un siècle en montagne indonésienne, au Tibet et à Nagano.
+- Hernández-Hernández, Pérez-Grajales et al. 2025 (Chapingo, *Rev. Fitotec. Mex.*) : le manzano « se
+  produce en zonas templadas a frías, principalmente entre 1700 y 2200 msnm … pero **no es tolerante a
+  heladas** » ; deux variétés enregistrées au SNICS — Mayito (précoce, titre 3290) et Reynolito
+  (tardive, titre 3291, floraison 121 j après repiquage, fruit mûr 230 j).
+- Serna-Lagunes et al. 2020 (Veracruz, *Rev. Fitotec. Mex.*, CC BY) : 44 accessions semi-domestiquées
+  entre 1 332 et 2 592 m, modèle MaxEnt (pluie 43,9 %, potassium 23 %, altitude 22,3 %, température
+  10,7 %) : « the presence of low temperatures and **frost at higher altitudes may limit its
+  distribution** » ; régions à mois le plus froid entre −3 et 18 °C de moyenne. Le gel est la
+  **borne haute** de l'aire du manzano, pas une tolérance.
+
+### 9.4 *C. flexuosum* : la science décrit, elle ne mesure pas
+
+Barboza et al. 2022 (habitat, 30-1 300 m, lisières, forêt à araucarias), Jarvis et al. 2005 (mission
+de collecte au Paraguay guidée par SIG : « forest margins (the species' natural habitat) », six
+populations nouvelles), Carrizo García 2011 (parthénocarpie, tubes polliniques). **Aucune publication
+ne mesure sa tolérance au gel** ; PubMed ne connaît pas l'espèce. Les grades A du § 6.1 tiennent donc
+entièrement sur la réplication indépendante entre cultivateurs — c'est dit sur la fiche.
+
+### 9.5 Ulupicas et chiltepin : altitude et niche, jamais le gel
+
+- Palombo et al. 2024 (*Front. Plant Sci.*) : *C. eximium* et *C. cardenasii* « ca. 1000-3000 m »,
+  des Yungas aux vallées sèches ; hybrides naturels avec le rocoto ; origine probable du rocoto sur
+  les hauts plateaux du centre-ouest bolivien. Palombo 2026 : *C. cardenasii* restreint aux vallées
+  sèches de Luribay (2 400-3 000 m), **En danger** ; *C. eshbaughii* endémique de Florida (Santa Cruz),
+  En danger. Rien sur le froid. van Zonneveld et al. 2015 (criblage Bolivie-Pérou, PLoS ONE) : idem.
+- Kraft et al. 2014 (*PNAS*) : chiltepin sauvage « median annual average temperature of 24 °C »,
+  premier prédicteur de l'aire = **température du trimestre le plus froid (53 %)**. Martínez-Ainsworth
+  et al. 2023 (*Ecol. Evol.*) : les sauvages tolèrent le désert mais sont « notably excluded » des hautes
+  altitudes où poussent les races locales. Un chiltepin est une plante de climat chaud qui repart de
+  souche, pas une plante rustique.
+
+## 10. Ce qu'il manque
 
 - Le compte rendu original de Claudio Dal Zovo (Vérone, −12 °C, deux hivers) : cité de seconde main
   ; le PDF Pepperfriends « Wild Capsicum of Brazil » est illisible pour l'agent, l'article du
@@ -269,8 +347,13 @@ et pour le rocoto il ajoute la contrainte de durée (une nuit).
   – what survives outdoors by variety », « cold tolerance capsicum pubescens », « Capsicum
   flexuosum ») : 403 pour l'agent, à ouvrir à la main.
 - Le manuel UTTT du chile manzano (Valle del Mezquital, PDF > 10 Mo) et la thèse BUAP « El manejo del
-  chile cera » : contiendraient les seuils mexicains (« no tolerante a heladas », 1 700-2 200 m) — non
-  relus.
+  chile cera » restent non relus, mais la phrase qu'on leur prêtait (« no es tolerante a heladas »,
+  1 700-2 200 m) est maintenant lue dans Hernández-Hernández et al. 2025 (§ 9.3).
+- Le texte intégral d'Agnello 2024 (origine et altitude exacte des accessions CP 2-4) : Elsevier
+  bloque ; résumé seul. Le protocole de froid de Lee 2026 (température, durée) : pas dans la page lue.
+- Un essai de congélation contrôlé (−2, −5, −10 °C, plants lignifiés vs jeunes) sur flexuosum,
+  rocoto et chiltepin : personne ne l'a fait ; c'est la seule chose qui ferait passer le rocoto de B
+  à A ou le sortirait de la collection.
 - Un hiver documenté de *C. eximium* ou *C. cardenasii* chez un cultivateur européen.
 - Un flexuosum **en pot** sous −10 °C : toutes les survies profondes sont en massif, en serre froide
   ou de seconde main.

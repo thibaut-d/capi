@@ -1,5 +1,19 @@
 # Sources — capsicum-cardenasii
 
+## Identité et biologie (2026-09-19)
+
+*Capsicum cardenasii* Heiser & P.G.Sm. — l'« ulupica » des hautes terres de La Paz, endémique étroite
+**En danger**, fleurs violettes pendantes, fruits de 6-8 mm très piquants ; parent du Rocopica (× rocoto).
+
+- [Barboza et al. 2022 — *C. cardenasii* (Plazi)](https://tb.plazi.org/GgServer/html/CB6B71641CDE48B86F84580BDC5C65D5) — PhytoKeys 200, CC BY 4.0 ★★★ · endémique des hautes terres de La Paz (une récolte à Tarija, probablement introduite) ; versants chauds et secs des vallées interandines, entre cactus et *Cassia*, 2 400-3 000 m ; cultivé sur de petites fermes ; « ulupica », aymara « uaika ».
+- [Palombo, Scaldaferro & Carrizo García 2026](https://doi.org/10.1007/s10722-026-02874-w) — *Genet. Resour. Crop Evol.* (préprint lu) ★★★ · « narrowly endemic species restricted to the dry valleys of Luribay (Loayza Prov., La Paz Dept.) at 2,400–3,000 m … classified as **Endangered** ».
+- [Palombo et al. 2024](https://www.frontiersin.org/articles/10.3389/fpls.2024.1353991/full) — *Front. Plant Sci.* ★★★ · CC BY · hybrides naturels rocoto × cardenasii ; gradient 1 000-3 000 m avec eximium.
+- [Capsicum cardenasii](https://en.wikipedia.org/wiki/Capsicum_cardenasii) — Wikipédia, CC BY-SA 4.0 ★ · vivace ligneuse de 60-90 cm ; ~30 000 SHU ; « requires a cool, freeze free environment » ; résistance au TMV rapportée (Pickersgill 1997) ; proche de *C. eximium*.
+
+## Images
+- [Ulupica Capsicum cardenasii](https://commons.wikimedia.org/wiki/File:Ulupica_Capsicum_cardenasii.jpg) — Caeschfloh, Tarija (Bolivie) · **Licence : CC0** · Pages : « Photo (fiche variété) » · rameau avec fruits verts de 6-8 mm, plante de 3 m.
+- [Fleur de *C. cardenasii* (Silchar, Assam)](https://commons.wikimedia.org/wiki/File:Ulupica_Capdicum_cardenasii_IMG_20210517_142741-01.jpg) — Bishalsonar47 · **Licence : CC BY-SA 4.0** · fleur violette en gros plan (cultivée en Inde).
+
 ## Axe « gel » (`FROST_SURVIVAL`, 2026-09-19)
 
 Synthèse dans [frost-tolerance-notes.md](../../../../docs/content/frost-tolerance-notes.md), observations dans

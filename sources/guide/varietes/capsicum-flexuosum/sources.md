@@ -81,3 +81,9 @@ canicule, pas d'observation de sol trempé, et une écologie (30-1 300 m, sud du
 2022) qui ne laisse pas présumer de tolérance à la sécheresse. Dans la grille des axes, flexuosum
 reste donc : gel **A** · nuits fraîches **B** (froid non gélif, notes gel) · sécheresse, canicule,
 sol trempé, sol pauvre : *non documentés*. Ne pas la présenter comme « increvable » en général.
+
+### Science, second passage (2026-09-19)
+
+- PubMed ne connaît pas l'espèce (« Capsicum flexuosum » : 0 résultat) ; OpenAlex : Jarvis 2005, Carrizo García 2011 (déjà cité), Barboza 2005 et 2022, cytogénétique. **Aucune publication ne mesure sa tolérance au gel.**
+- [Jarvis, Williams, Williams, Guarino, Caballero & Mottram 2005 — Use of GIS for optimizing a collecting mission for a rare wild pepper (*Capsicum flexuosum* Sendtn.) in Paraguay](https://doi.org/10.1007/s10722-003-6020-x) — *Genet. Resour. Crop Evol.* 52:671-682 ★★ · Droits : © Springer — **inspiration seule** (résumé lu) · modèle climat + lisières forestières (« the species' natural habitat ») + routes ; six populations nouvelles au sud-est du Paraguay ; c'est l'origine des accessions USDA (PI 631154 / GRIF 15020) des fiches Pepperfriends.
+- Correction : [Onus & Pickersgill 2004](https://pmc.ncbi.nlm.nih.gov/articles/PMC4242164/) (*Ann. Bot.* 94:289), cité plus haut comme complément de Carrizo García 2011, **ne contient pas *C. flexuosum*** (11 espèces, complexe pubescens) — relu sur PMC le 2026-09-19.

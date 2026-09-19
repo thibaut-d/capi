@@ -1158,7 +1158,7 @@ Naga · Infinity · Red Savina (record 1994–2007) · Armageddon F1 · Komodo D
 **Capsicum frutescens** : Jindungo · Limon Chile · Short Yellow Tabasco · Sili-a-top · Malagueta ✓
 (ajout 2026-09-19 : piment du monde lusophone, base du piri-piri, Arche du goût).
 
-**Capsicum pubescens** : Rocoto (Canario, de Seda, Mini Red, Montúfar, Orange CAP 867, Turbo Pube, Manzano — la forme mexicaine, sous laquelle les gelées sont documentées).
+**Capsicum pubescens** : Rocoto (Canario, de Seda, Mini Red, Montúfar, Orange CAP 867, Turbo Pube, Manzano — la forme mexicaine, sous laquelle les gelées sont documentées : « no es tolerante a heladas », Chapingo 2025).
 
 **Espèces sauvages et rustiques** : Capsicum flexuosum (accessions à sourcer ; seule espèce rustique
 documentée, grade A) · Capsicum eximium · Capsicum cardenasii · Capsicum chacoense · Capsicum praetermissum ·

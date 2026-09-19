@@ -1,5 +1,22 @@
 # Sources — rocoto-manzano
 
+## Identité et biologie (2026-09-19)
+
+Chile manzano / chile cera / perón = *C. pubescens* au Mexique (Puebla, Michoacán, Veracruz, État de
+Mexico, Chiapas, Oaxaca), fruits en pomme jaunes (« manzano ») ou rouges, cultivé de 1 300 à 2 600 m sous
+arbres fruitiers ; programme d'amélioration de Chapingo depuis 1994.
+
+- [Hernández-Hernández, Pérez-Grajales, Rodríguez-Pérez & Peña-Lomelí 2025 — Reynolito: nueva variedad de chile manzano](https://doi.org/10.35196/rfm.2025.1.93) — *Rev. Fitotec. Mex.* 48(1):93-95, Chapingo ★★★ · Droits : accès libre — **inspiration seule** · « zonas templadas a frías, principalmente entre 1700 y 2200 msnm … no es tolerante a heladas » ; 7-8 t/ha au champ, 70-80 sous serre ; variétés SNICS Grajales St. (2012), Mayito (précoce, titre 3290), Reynolito (tardive, titre 3291 ; floraison 121 j, fruit mûr 230 j après repiquage ; fruit carré jaune clair > 100 g, péricarpe > 6 mm, 4 loges ; 120 t/ha/an sous serre) ; 2 870 t exportées vers les États-Unis en 2024.
+- [Serna-Lagunes et al. 2020 — Ecological niche of semidomesticated populations of *C. pubescens* from Veracruz](https://doi.org/10.35196/rfm.2020.4.389) — *Rev. Fitotec. Mex.* 43(4) ★★★ · CC BY · 44 accessions entre 1 332 et 2 592 m ; associé au café, bananier, pommier, pêcher, avocatier ; sols volcaniques riches en K ; « frost at higher altitudes may limit its distribution ».
+- [Palombo, Scaldaferro & Carrizo García 2026](https://doi.org/10.1007/s10722-026-02874-w) — revue *Genet. Resour. Crop Evol.* (préprint lu) ★★★ · noms mexicains, optimum 16-24 °C, « frost-free », pérenne 10 ans, 90-120 j de la pollinisation au fruit mûr.
+- [Barboza et al. 2022 — *C. pubescens* (Plazi)](https://tb.plazi.org/GgServer/html/70EEF32D59F72F60B94181F34E4C5D06) — CC BY 4.0 ★★★ · « Mexico : Jalapeño, Perón, Manzano, Ciruelo (Laborde et al. 1982), Chile cera (Veracruz) ».
+- Pérez-Grajales et al. 2004 — Physiological characterization of manzano hot pepper landraces, *J. Amer. Soc. Hort. Sci.* 129:88-92, [DOI 10.21273/JASHS.129.1.0088](https://doi.org/10.21273/JASHS.129.1.0088) · **non relu** (ASHS 403) ; cité par Chapingo 2025 pour les rendements.
+
+## Images
+- [Fruits de *Capsicum pubescens* : Chile de Seda (haut), Chile manzano / Rocoto canario (bas)](https://commons.wikimedia.org/wiki/File:Capsicum_pubescens_fruit.jpg) — Carstor · **Licence : CC BY-SA 2.5** · Pages : « Photo (fiche variété) » · la seule photo Commons qui nomme le manzano.
+- [Rocotos du Pérou](https://commons.wikimedia.org/wiki/File:01_rocoto_perupair.jpg) — JoeCarrasco · CC BY-SA 3.0 / GFDL · paire de rocotos rouges (forme voisine).
+- [Fleur de *C. pubescens* CAP 217](https://commons.wikimedia.org/wiki/File:Capsicum_pubescens_flower.jpg) — Lrothc · CC BY-SA 2.5 · fleur violette de la lignée.
+
 ## Axe « gel » (`FROST_SURVIVAL`, 2026-09-19)
 
 Synthèse dans [frost-tolerance-notes.md](../../../../docs/content/frost-tolerance-notes.md), observations dans
