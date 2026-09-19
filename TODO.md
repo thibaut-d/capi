@@ -58,8 +58,17 @@ technique. Le schéma Zod vient en dernier et exécute un design de données val
 4. [ ] **Maquettes** des trois niveaux (Figma ou captures Playwright) : carte dans une liste, fiche
    longue au défilement, un bloc de détails ouvert ; vérification par le propriétaire avec les deux
    lecteurs. Les maquettes précèdent le schéma.
-5. [ ] Échelle **force sur 5 ← SHU** (bornes, pas de 0,5) et règle du **niveau courant /
-   spécialité / rare**, écrites dans `crops/chili.json` en langage clair avant d'être codées.
+5. [ ] Échelle **force sur 5 ← SHU** (validée : neuf paliers, borne basse) et règle du **niveau
+   courant / spécialité / rare**, écrites dans `crops/chili.json` en langage clair avant d'être
+   codées. **Puis le barème des six autres notes** (goût, précocité, facilité, productivité, petit
+   pot, taillé court) : ce que vaut chaque palier, avec deux variétés de référence par palier —
+   sans ce barème, 300 fiches écrites par des agents dérivent et le comparateur ment.
+5 bis. [ ] **Fiche minimale publiable** : quelles sections sont obligatoires pour sortir une fiche
+   (proposition : héros, identité, les sept notes, en chiffres, fruit, culture, forts/faiblesses,
+   où trouver, sources), et un indicateur de complétude dans les détails (« fiche complète » /
+   « fiche courte : N sections manquantes »). **Attribution des images** (Commons : auteur et
+   licence) affichée sous l'image ou dans Sources — obligatoire, pas optionnel. Dire dans la fiche
+   v1 que pastille, calendrier en dates, Dehors chez toi et Chez toi arrivent avec le moteur.
 6. [ ] Seulement alors : schéma Zod `packages/content/schemas/variety.ts` (tronc commun + bloc
    `chili` + `market` + `forms` + `aliases` + `highlights`) et `content/suppliers.json`
    (référentiel des semenciers : id, nom, pays, type producteur/revendeur/marketplace, `groupId`,
@@ -200,21 +209,23 @@ qu'un « 4 » veuille dire la même chose sur toutes les fiches. Premier axe : `
   dans [taste-scores.json](docs/content/taste-scores.json) ; grade A-E affiché à côté du score.
 - Une source unique ne fait jamais un 4 ; pas de source = « non noté », jamais un 3 par défaut ;
   les vendeurs ne sont jamais indépendants ; les brouillons ChatGPT ne comptent jamais.
-- Ancres à score fixé (charapita 5, Espelette 4, Habanero Orange 4, Jimmy Nardello 4,
-  Diavolicchio 3) ; le script échoue si une ancre bouge.
+- Ancres à score fixé (charapita 5, Espelette 5, Habanero Orange 4, Jimmy Nardello 4,
+  Diavolicchio 3 ; proposées : Black Pearl 2, NuMex Twilight 1) ; le script échoue si une ancre bouge.
+- Un 5 exige un signal officiel ou sensoriel (grade A) ; un avis négatif seul donne 1.
 - Règles et vocabulaire : [taste-reputation-notes.md](docs/content/taste-reputation-notes.md) ;
   structure de fiche § 3.1 et § 4.5 (`evidence.tasteReputation`).
 
 **Étapes.**
 1. [x] Axe, données (61 observations, 29 fiches), script, notes, structure v3.1, brief de la page
    « Comment sont calculées les notes ».
-2. [ ] Relever à la main les descripteurs des radars INIA (p. 92-131) pour charapita, amarillo,
-   limo, rocotos.
-3. [ ] Lire des signaux **négatifs** (Black Pearl, ornementales NuMex, Thai Hot, Cayenne standard)
-   pour poser les ancres 1 et 2.
-4. [ ] Entrer en observations les sources de goût déjà lues par d'autres sessions (campagne
-   « piments doux » : Wikipédia Espelette « sweet, fruity, berry-like », Sea Spring Piquillo…) —
-   une par `sources.md` de variété.
+2. [x] Radars INIA lus en image (PyMuPDF, pages 93-131) : descripteurs entrés pour charapita,
+   amarillo, limo, rocotos ; le limo rouge n'est pas citronné pour le panel (notes § 7).
+3. [~] Signaux **négatifs** : Black Pearl (2, ancre proposée) et NuMex Twilight (1, ancre proposée)
+   lus ; reste Thai Hot, Cayenne standard, autres ornementales. **Le propriétaire confirme ou
+   corrige les deux ancres proposées.**
+4. [~] Sources déjà lues par d'autres sessions : Wikipédia Espelette et Jimmy Nardello relues et
+   entrées (Espelette passe à 5 A) ; reste la campagne « piments doux » (Sea Spring, Tummelsta,
+   CoqHot = V) — une observation par `sources.md` de variété.
 5. [ ] Étendre aux 78 fiches à brouillon : pour chacune, au moins une source indépendante ou
    « non noté ».
 6. [ ] Schéma Zod : `scores.taste` refusé s'il diffère de `taste-scores.json` ; `aromaTag` fermé.
