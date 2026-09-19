@@ -696,6 +696,24 @@
       "country": "GB",
       "year": null,
       "read": true
+    },
+    {
+      "id": "fatalii-cgn19198",
+      "url": "https://fataliiseeds.net/product/cgn-19198/",
+      "type": "nursery",
+      "grower": "Fatalii Seeds",
+      "country": "FI",
+      "year": null,
+      "read": true
+    },
+    {
+      "id": "pepperfriends-cgn19198",
+      "url": "https://www.pepperfriends.org/dbpf/cgn19198_001.asp?param=1",
+      "type": "growLog",
+      "grower": "Pepperfriends",
+      "country": "IT",
+      "year": null,
+      "read": true
     }
   ],
   "observations": [
@@ -2026,6 +2044,31 @@
       "secondHand": false,
       "quote": "from the Atlantic Forest … to xerophytic forests in the Cerrado and Caatinga … between (35-) 100 and 1,300 m elevation (Barboza) ; « very low yield under northern european conditions » (Chilli Guru).",
       "limits": "aucune donnée de gel ; espèce de plaine et de Cerrado, le contraire d'un indice de rusticité ; nom du backlog « praetermissum » = C. rabenii dans la monographie."
+    },
+    {
+      "id": "obs-cgn19198-fatalii-claim",
+      "cultivar": "CGN 19198 (Capsicum sp., Bolivie ; eximium selon Pepperfriends)",
+      "cultivarId": null,
+      "species": "eximium",
+      "sourceIds": [
+        "fatalii-cgn19198",
+        "pepperfriends-cgn19198"
+      ],
+      "grower": "Fatalii Seeds ; Pepperfriends",
+      "country": "FI/IT",
+      "place": null,
+      "winter": null,
+      "setting": "unknown",
+      "protection": null,
+      "minTempC": null,
+      "durationDays": null,
+      "plants": null,
+      "outcome": "unknown",
+      "grade": "C",
+      "verified": true,
+      "secondHand": false,
+      "quote": "It tolerates cold very well. It grows best outdoors, even here in Finland (Fatalii) ; Pepperfriends : Bolivie, C. eximium, 2n = 24, arbuste de 1,7 × 2 m, productivité faible, pour collectionneurs.",
+      "limits": "« dehors en Finlande » = saison d'été, pas d'hivernage ; froid non gélif au mieux ; la fiche brouillon « Chasse aux piments résistants au gel » le note « gel réel inconnu », ce qui est exact."
     }
   ],
   "varieties": [
@@ -2282,6 +2325,19 @@
       "Pour C. flexuosum, la science décrit l'habitat (lisières, 30-1 300 m, forêt à araucarias) et la reproduction (parthénocarpie, auto-incompatibilité) mais n'a jamais mesuré la tolérance au gel : les seules données sont celles des cultivateurs (grade A par réplication).",
       "Pour les ulupicas (eximium, cardenasii), la science donne l'altitude (1 000-3 000 m) et l'hybridation avec le rocoto, jamais le gel.",
       "Pour le chiltepin, les modèles de niche le décrivent comme plante de climat chaud bornée par le trimestre froid et exclue des hautes altitudes."
+    ]
+  },
+  "draftCardCheck": {
+    "card": "sources/guide/collections/e286e945-9a5f-4e49-a16b-c9f186329b8f.json (« Chasse aux piments résistants au gel », 8 candidats)",
+    "checked": "2026-09-19",
+    "verdicts": [
+      "1. C. flexuosum PI631154/GRIF15020 « −10 °C crédible, −12 °C observé, 5/5 » : cohérent avec le grade A (−5 à −13 °C répliqués), à compléter par « 1 sur 22 sous −20 °C » et la réserve lignée/âge/sol.",
+      "2-3. C. flexuosum NMCA50030/PBC1991 et NMCA50034/PBC1992 « très rustique probable, 4/5 » : accessions non documentées par une seule observation ; ne pas les distinguer de l'espèce.",
+      "4. CGN19198 « froid excellent, gel réel inconnu, 4/5 » : exact sur le fond (froid non gélif, Fatalii), mais 4/5 est trop haut pour une affirmation de vendeur sans hiver — grade C.",
+      "5. Putapario « −2 à −5 °C possible sous protection, 3/5 » : aucune source ; la fiche brouillon Putapario elle-même (« certains plants ont survécu à de légers gels ») n'a pas de cultivateur identifiable — grade D, à retirer du classement.",
+      "6. CAP215 microcarpum (C. baccatum var. baccatum) « −5 °C à tester, 3/5 » : aucune donnée de gel trouvée (thehotpepper, Fatalii : croissance lente, arbre de 2 m, centaines de fruits) — D.",
+      "7-8. Cardenasii, Eximium « froid oui, gel non démontré, 2/5 » : exact — D.",
+      "« Aucun Capsicum sûr à −20 °C » : exact ; « outsiders prometteurs −3 à −5 °C sous serre froide » : ne repose sur rien pour chacoense et baccatum, et le rocoto (absent de la carte) est le seul « outsider » documenté (une nuit)."
     ]
   }
 }

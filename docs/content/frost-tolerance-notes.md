@@ -236,6 +236,16 @@ sèche et chaude du Mantaro, 850-2 500 m ; rien.
   low yield under northern european conditions » (Chilli Guru) ; aucune source ne parle de gel —
   `frostTolerance = none`, à retirer de l'étiquette « rustique ».
 
+### 6.7 La fiche brouillon « Chasse aux piments résistants au gel », relue
+
+Huit candidats classés par « confiance ». Verdict (détail dans le JSON, `draftCardCheck`) : flexuosum
+5/5 juste ; deux accessions NMCA/PBC de flexuosum sans aucune observation propre ; CGN 19198 (*C.
+eximium* bolivien selon Pepperfriends) « tolerates cold very well … grows best outdoors, even here in
+Finland » chez Fatalii = été finlandais, pas hiver — C, pas 4/5 ; Putapario « −2 à −5 °C sous
+protection » et CAP 215 (*C. baccatum*) « −5 °C à tester » sans source — D ; cardenasii et eximium
+« gel non démontré » exact. Le rocoto, seul outsider documenté, n'y figure pas. La carte ne sert pas
+de base à la collection.
+
 ## 7. La règle de base : un piment cultivé meurt à 0 °C
 
 SDSU Extension classe les poivrons et piments en « No Frost Tolerance : à protéger ou à récolter

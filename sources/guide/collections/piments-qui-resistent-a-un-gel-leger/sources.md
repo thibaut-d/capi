@@ -32,3 +32,10 @@ grade, le minimum observé, « repart de la souche » et la réserve ; jamais un
 jamais un −15 °C déduit d'une pépinière. Référence de lecture : un piment cultivé meurt dès 0 °C
 ([SDSU Extension](https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables),
 [Sandia Seed](https://www.sandiaseed.com/blogs/news/can-peppers-withstand-a-light-frost)).
+
+## Fiche brouillon confrontée (2026-09-19)
+
+La fiche brouillon **« Chasse aux piments résistants au gel »** (`e286e945-…json`, 8 candidats classés par
+confiance) a été relue contre l'axe ; verdicts détaillés dans `frost-tolerance-evidence.json` → `draftCardCheck`.
+En résumé : flexuosum 5/5 juste (mais ajouter « 1 sur 22 sous −20 °C ») ; CGN 19198 « froid excellent, gel
+inconnu » exact mais surnoté (affirmation de vendeur — [Fatalii](https://fataliiseeds.net/product/cgn-19198/) : « tolerates cold very well … grows best outdoors, even here in Finland », c'est l'été ; [Pepperfriends](https://www.pepperfriends.org/dbpf/cgn19198_001.asp?param=1) : *C. eximium* de Bolivie, pour collectionneurs) ; Putapario « −2 à −5 °C » et CAP 215 « −5 °C à tester » ne reposent sur aucune source ; cardenasii et eximium « gel non démontré » exact. Le rocoto, seul « outsider » documenté (une nuit), manque à la carte. La collection finale ne reprend pas ce classement : elle se calcule sur `evidence.frostSurvival`.
