@@ -35,6 +35,8 @@ final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `d
   ≈ 45 URL, 25 producteurs qui cultivent leurs graines + 12 grands revendeurs, zones d'expédition
   post-Brexit) : `guide/varietes/sources.md` et catalogue § 3 quater ; inaccessibles :
   Pepperworld Hot Shop, seminka-chilli.cz, mopeppers.at.
+  Meilleures ventes de onze de ces producteurs (tri « popularité » lu, 2026-09-19) :
+  `docs/content/seed-bestsellers.json` + notes ; 91 lignées ajoutées au backlog (plan v1.10, ✪).
   Ouverture du domaine **33. Superhots** (2026-09-19, 16 URL lues) : définition du mot, chronologie
   des records, niveau de preuve des chiffres SHU, défis des réseaux et cas médicaux, graine qui pique
   déjà : `guide/33-superhots/sources.md` ; superhots majeurs ajoutés au backlog des variétés
