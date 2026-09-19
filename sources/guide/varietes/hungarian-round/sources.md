@@ -1,0 +1,17 @@
+# Sources — hungarian-round
+
+« Round of Hungary » / Hungarian Round : poivron-cerise aplati et côtelé, chair épaisse et sucrée,
+0 SHU, 55 j (vert) / 75 j (rouge) après plantation ; type pimento à farcir. *Capsicum annuum*.
+Origine hongroise revendiquée par le nom, mais la lignée commerciale vient d'un semencier suisse
+(Zollinger) : climat de naissance « terroir » zone 4 (grande plaine hongroise) à confirmer.
+
+## Guides et articles
+- [Round of Hungary — Johnny's Selected Seeds](https://www.johnnyseeds.com/vegetables/peppers/sweet-peppers/round-of-hungary-organic-cherry-pepper-seed-2393G.html) — semencier, anglais
+  · Droits : **inspiration seule**
+  · Pages : fiche variété, « Piments doux à intérêt gustatif » (à farcir)
+  · Ce qu'on y prend : 55/75 jours ; globe côtelé aplati 5-6 × 8-9 cm ; « very thick, sweet, delicious flesh » ; pimento cheese ; variété obtenue de Zollinger (Suisse), pollinisation libre.
+- [Round of Hungary — Pepper Joe's](https://pepperjoe.com/products/round-of-hungary-pepper-seeds) — revendeur (non ouvert ; 0 SHU dans les extraits)
+  · Droits : **inspiration seule**
+
+## À chercher
+Une source hongroise (Szentesi cherry ?) ; photo libre.

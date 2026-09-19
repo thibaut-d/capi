@@ -632,7 +632,8 @@
    "confidence": "terroir",
    "place": "île de Margarita, Venezuela",
    "refCity": "Maracaibo",
-   "zone": 11
+   "zone": 11,
+   "note": "IGP du 27 août 2026 (SAPI)"
   },
   {
    "slug": "scotch-bonnet",
@@ -884,11 +885,16 @@
   {
    "slug": "apache-f1",
    "confidence": "unknown",
-   "note": "F1 de semencier industriel, lieu de sélection non public"
+   "note": "au catalogue Floranova 2024-25 selon les extraits de recherche (non ouvert) : probablement Norfolk, à confirmer"
   },
   {
    "slug": "cayennetta-f1",
-   "confidence": "unknown"
+   "confidence": "breeder",
+   "breederId": "floranova",
+   "refCity": "Norwich",
+   "zone": 5,
+   "environment": "greenhouse",
+   "note": "Floranova, Norfolk (AAS 2012) — F1 dont le lieu de sélection est connu"
   },
   {
    "slug": "inferno",
@@ -922,7 +928,12 @@
   },
   {
    "slug": "basket-of-fire",
-   "confidence": "unknown"
+   "confidence": "breeder",
+   "breederId": "floranova",
+   "refCity": "Norwich",
+   "zone": 5,
+   "environment": "greenhouse",
+   "note": "Floranova / Vegetalis (Greenhouse Grower 2011)"
   },
   {
    "slug": "prairie-fire",
@@ -1025,7 +1036,8 @@
   },
   {
    "slug": "aji-lemon-horn",
-   "confidence": "unknown"
+   "confidence": "unknown",
+   "note": "aucune source : probable artefact des fiches brouillon, à retirer"
   },
   {
    "slug": "aji-mango",
@@ -1049,7 +1061,8 @@
   },
   {
    "slug": "jamy",
-   "confidence": "unknown"
+   "confidence": "unknown",
+   "note": "aucune source : probable artefact des fiches brouillon, à retirer"
   },
   {
    "slug": "starfish",
@@ -1061,7 +1074,8 @@
   },
   {
    "slug": "peron",
-   "confidence": "unknown"
+   "confidence": "unknown",
+   "note": "aucune source : probable artefact des fiches brouillon, à retirer"
   },
   {
    "slug": "apricot-apple",
@@ -1109,7 +1123,11 @@
   },
   {
    "slug": "san-felipe",
-   "confidence": "unknown"
+   "confidence": "terroir",
+   "place": "San Felipe Pueblo, Rio Grande, Nouveau-Mexique",
+   "refCity": "Santa Fe",
+   "zone": 7,
+   "note": "landrace NMSU CR-679"
   }
  ]
 }

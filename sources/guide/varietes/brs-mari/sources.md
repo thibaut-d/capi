@@ -1,0 +1,17 @@
+# Sources — brs-mari
+
+Cultivar Embrapa Hortaliças (2009) de type dedo-de-moça, *Capsicum baccatum* var. *pendulum*,
+issu de la population CNPH 0039 (collection 1980) par six cycles de sélection massale ; fruits
+pendants 6 × 1,4 cm rouge intense ; **≈ 90 000 SHU**, bien plus que les dedo-de-moça courants ;
+35 t/ha en six mois au Centre-Ouest, récolte 70 jours après plantation ; destiné aux flocons
+« calabresa » et aux sauces. Climat de naissance : zone 14 (Brasília, Cerrado d'altitude).
+
+## Guides et articles
+- [BRS Mari: nova cultivar de pimenta dedo-de-moça para processamento](https://www.scielo.br/j/hb/a/GGmKjPnfFLJ56WZcvRwMyRJ/?lang=pt) — Carvalho, Ribeiro, Henz & Reifschneider, *Horticultura Brasileira*, décembre 2009, portugais · Niveau A (description de cultivar)
+  · Droits : **réutilisable sans usage commercial** (CC BY-NC 4.0) — à citer, ne pas republier dans l'app
+  · Pages : fiche variété, « Nées entre 1 000 et 2 500 m », « Sécher des piments » (flocons)
+  · Ce qu'on y prend : population CNPH 0039 « introduced into the Capsicum germplasm collection of Embrapa Hortaliças in 1980 » ; six cycles de sélection ; fruits ≈ 6,0 × 1,4 cm, paroi 1,7 mm ; « approximately 90,000 Scoville Heat Units » ; 35 t/ha en six mois ; 70 jours après repiquage ; usage frais, sauce, flocons « calabresa ».
+- La page produit Embrapa (busca-de-solucoes-tecnologicas) renvoie 410 Gone le 2026-09-19.
+
+## À chercher
+Photo libre (Embrapa © ) ; disponibilité des graines hors Brésil.
