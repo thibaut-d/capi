@@ -14,3 +14,7 @@ l'Inde criblées contre l'anthracnose ; huit génotypes hautement résistants au
 CC0218, pas des variétés du commerce). À citer pour l'axe « pluie et humidité » : la landrace de
 l'Assam (2 000-3 000 mm) contient de la résistance, mais une graine « Bhut Jolokia » achetée n'en
 garantit aucune. Détail dans `../../01-bases/les-piments-increvables-qui-resiste-a-quoi/sources.md`, 11.5.
+
+## Axe « réputation gustative » (2026-09-19)
+
+Score dérivé **3 C**. [Bhut jolokia](https://en.wikipedia.org/wiki/Bhut_jolokia) — Wikipédia, anglais (CC BY-SA 4.0) : « used in both fresh and dried forms to heat up curries, pickles and chutneys » (Assam), « Raja mirja (King chili) » au Nagaland ; 855 000 SHU (DRL 2000), 1 041 427 SHU (HPLC 2004) ; aucun descripteur aromatique dans l'article.

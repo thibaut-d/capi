@@ -10,3 +10,15 @@
     fruits fins de 5–7 cm virant du vert à l'orange mangue, goût sucré et nettement mangue avec une pointe
     d'agrume, arôme qui persiste même séché et moulu, usages en salsas/marinades/sauces piquantes fruitées,
     niveau de difficulté 1 (facile).
+
+## Axe « réputation gustative » (2026-09-19)
+
+Score dérivé **2 C « Correct », avis partagés** — c'est la fiche brouillon la mieux notée en goût (5/5) et le résultat le plus bas des classiques : les seules sources indépendantes sont deux forums allemands, l'un enthousiaste, l'autre négatif, et les deux disent que la sélection (Pepperlover) n'est pas stable — les formes divergent en goût et en piquant.
+
+- [Aji Mango](https://chiliforum.hot-pain.de/threads/aji-mango.28997/) — Hot-Pain.de, allemand, fil de forum
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : Bluesman : « Sehr milde Sorte mit schlechtem Geschmack » (récolte vert à pêche) ; Sue, autre forme : « deutlich schärfer … mit mittel ausgeprägtem Aroma, nicht beißend oder seifig » ; oophag : « die Kreuzung ganz offensichtlich noch nicht stabil, weshalb es inzwischen verschiedenste Formen gibt » ; obtention Pepperlover, *C. baccatum*.
+- [Aji Mango](https://chili-pepper.de/threads/aji-mango.2615/) — Chili-Pepper.de, allemand, fil de forum
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : Bernd : « Sehr süßes und fruchtiges Aroma ».
+- thehotpepper.com (fils « Aji Mango » et « Which is the original? ») : **403**, l'extrait de recherche parle d'un parfum de mangue et d'un goût de mandarine sans note savonneuse — non citable.

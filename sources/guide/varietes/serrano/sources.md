@@ -14,3 +14,7 @@ le pollen jusqu'à ~42 °C (Reddy & Kakani 2007, Scientia Horticulturae 112:130)
 mondiale de résistance et sert de porte-greffe (Pérez-Reyes et al. 2025 : 0 % d'incidence contre 70 %).
 Réserve : CM-334 est un gros préleveur de phosphore (Pereira-Dias 2020), donc pas un piment de sol
 pauvre. Détail dans `../../01-bases/les-piments-increvables-qui-resiste-a-quoi/sources.md`.
+
+## Axe « réputation gustative » (2026-09-19)
+
+Score dérivé **3 C**. [Serrano pepper](https://en.wikipedia.org/wiki/Serrano_pepper) — Wikipédia, anglais (CC BY-SA 4.0) : « typically eaten raw and have a bright and biting flavor that is notably hotter than the jalapeño pepper » ; pico de gallo, salsa (« particularly fleshy ») ; Puebla et Hidalgo ; 10 000-25 000 SHU.

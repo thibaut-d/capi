@@ -15,3 +15,10 @@
 NMCA 10652, tolère malgré l'accumulation de Na⁺/Cl⁻ ; fiche Texas A&M El Paso 2018), **saison
 courte D** (65 j, vendeurs) et facilité. Détail et grades dans
 `../../01-bases/les-piments-increvables-qui-resiste-a-quoi/sources.md`, section 11.
+
+## Axe « réputation gustative » (2026-09-19)
+
+Score dérivé **4 B** (deux sources indépendantes concordantes).
+
+- [Jalapeño](https://en.wikipedia.org/wiki/Jalape%C3%B1o) — Wikipédia, anglais (CC BY-SA 4.0) : « In Mexico, jalapeños are used in many forms such as in salsa, pico de gallo, or grilled jalapeños » ; « Chipotles are smoked ripe jalapeños » ; 4 000-8 500 SHU ; nom de Xalapa (conserve inventée par Vicente Jiménez), pas cultivé là-bas.
+- [Jalapeño Peppers](https://www.pepperscale.com/jalapeno-peppers/) — PepperScale, anglais (inspiration seule) : vert « Bright, grassy, and vegetal, with a faint bitterness and a crisp snap » ; rouge « sweetens, rounds out, and sheds most of its bitter edge » ; 2 500-8 000 SHU.

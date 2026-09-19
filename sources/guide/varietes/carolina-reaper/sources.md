@@ -7,3 +7,7 @@
   · Ce qu'on y prend : fruits rouges bosselés à queue de scorpion, bien identifiables — la catégorie
     Commons « Capsicum chinense 'Carolina Reaper' » contient 25 fichiers si une variante est utile
     (ex. File:Mature_Carolina_Reaper.jpg pour une photo de plante).
+
+## Axe « réputation gustative » (2026-09-19)
+
+Score dérivé **3 C**. [Carolina Reaper](https://en.wikipedia.org/wiki/Carolina_Reaper) — Wikipédia, anglais (CC BY-SA 4.0) : « described as having a fruity taste, with the initial bite being sweet and then immediately turning to molten lava » ; record Guinness 2017 (1 641 183 SHU en moyenne de lot) jusqu'à Pepper X en 2023. Pepper Geek (carolina-reaper) : page renvoyée en image, illisible pour l'agent.

@@ -15,3 +15,7 @@ La fiche brouillon de l'app indique « AAS Winner 2022 » dans plusieurs cartes 
 
 ## Images
 - Aucune photo Wikimedia Commons trouvée pour QuickFire dans le budget de recherche imparti (recherche sur Commons sans résultat). Les photos des fiches AAS et Tozer Seeds sont sous copyright de leurs sites respectifs, inspiration seule.
+
+## Axe « réputation gustative » (2026-09-19)
+
+Score dérivé **3 C** : le jury AAS (relu le 2026-09-19) dit « The entry has the heat and flavor I would expect from a Thai dish » et « The mature fruit had a good flavor and was darn hot » — un avis indépendant, pas de descripteur aromatique ; Tozer est l'obtenteur (vendeur, ne compte pas).

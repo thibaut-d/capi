@@ -17,3 +17,7 @@ Ce qu'on retient : Le chinense doux préféré de Fatalii : chair épaisse, jute
   · Droits : **inspiration seule (© Fataliiseeds.net)**
   · Pages : fiche « Habanero Mellow », « Chinense et baccatum sans piquant »
   · Ce qu'on y prend : classé « Mild » par Fatalii ; C. chinense ; extrait : « Introducing the Habanero, Mellow —a truly special habanero-related chili that offers an exquisite combination of mild heat and an intensely aromatic, juicy profile. With its thick, fleshy pods and just a hint of warmth , this variety delivers one of the best-tasting experiences for mild Capsicum chinense peppers. Perfect for those who appreciate full-bodied… »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Score dérivé **2 D** : seul Fatalii (vendeur-obtenteur, variété « still in development ») en parle ; aucune source indépendante trouvée le 2026-09-19 (recherche « Habanero Mellow » : que la fiche Fatalii et une marque de sauce homonyme). La fiche brouillon la classe #1 en goût ; le catalogue ne pourra afficher que « Correct — seuls des semenciers en parlent » tant qu'un cultivateur ou un site indépendant ne l'a pas goûtée.

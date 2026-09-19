@@ -132,11 +132,16 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-09-19 — ne pas éditer
 | aji-amarillo | A | 4 | Très bon | 2 | sweet, fruity, vegetal, tropical, smoky | — | 1 éditeur(s) indépendant(s) de plus pour +1 |
 | aji-charapita | A | 5 | Exceptionnel | 3 | apple, fruity, vegetal, citrus | — | — |
 | aji-limo | A | 4 | Très bon | 2 | citrus, vegetal, herbal, fruity | — | 1 éditeur(s) indépendant(s) de plus pour +1 |
+| aji-mango | C | 2 | Correct | 1 (−1) | sweet, fruity, tropical, citrus | une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
 | aleppo-halaby | B | 4 | Très bon | 2 | fruity, cumin, tomato | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus pour +1 |
+| apache | D | 2 | Correct | 0 | — | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
 | bahamian-goat | C | 3 | Bon | 1 | fruity, citrus, floral | une seule source indépendante (Pepper Geek) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| bhut-jolokia | C | 3 | Bon | 1 | — | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
 | biquinho-yellow | C | 3 | Bon | 1 | sweet | une seule source indépendante (Embrapa Hortaliças) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
 | bishops-crown | D | 2 | Correct | 0 | sweet, apple | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus pour +1 |
 | black-pearl | C | 2 | Correct | 1 (−1) | sweet, citrus | une seule source indépendante (PepperScale) ; pas de panel ni d'appellation ; avis négatif : Illinois Country Living (L. A. Jackson, 2014) | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| carolina-reaper | C | 3 | Bon | 1 | fruity, sweet | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| cayenne | E | — | non noté | 0 | — | aucune source indépendante lue : non noté | signal O ou S ; descripteurs aromatiques |
 | chiltepin | B | 4 | Très bon | 2 | smoky | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus pour +1 |
 | corno-di-toro | D | 2 | Correct | 0 | sweet | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus pour +1 |
 | cumari-do-para | D | 2 | Correct | 0 | — | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
@@ -146,7 +151,10 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-09-19 — ne pas éditer
 | fatalii | C | 3 | Bon | 1 | fruity, citrus | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
 | fish-pepper | C | 3 | Bon | 1 | — | une seule source indépendante (Slow Food Foundation (Ark of Taste)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
 | habanero-chocolate | C | 3 | Bon | 1 | fruity, sweet, earthy, smoky | une seule source indépendante (PepperScale) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| habanero-mellow | D | 2 | Correct | 0 | — | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
 | habanero-orange | A | 4 | Très bon | 2 | floral, fruity, citrus | — | 1 éditeur(s) indépendant(s) de plus pour +1 |
+| jalapeno | B | 4 | Très bon | 2 | vegetal, sweet | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus pour +1 |
+| jalapeno-pot-a-peno | C | 3 | Bon | 1 | sweet | une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
 | jimmy-nardello | B | 4 | Très bon | 3 | sweet, fruity, smoky | 3 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; un signal O ou S pour 5 |
 | lemon-drop-aji-limon | C | 3 | Bon | 1 | citrus | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
 | malagueta | C | 3 | Bon | 1 | — | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
@@ -155,8 +163,11 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-09-19 — ne pas éditer
 | pimiento-de-padron | A | 4 | Très bon | 1 | sweet | un seul éditeur indépendant (EUR-Lex (document unique AOP)), même s'il est de premier rang | 2 éditeur(s) indépendant(s) de plus pour +1 |
 | piquillo-de-lodosa | A | 4 | Très bon | 2 | sweet, smoky | — | 1 éditeur(s) indépendant(s) de plus pour +1 |
 | poblano-ancho | C | 3 | Bon | 1 | earthy | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| prairie-fire | E | — | non noté | 0 | — | aucune source indépendante lue : non noté | signal O ou S ; descripteurs aromatiques |
+| quickfire | C | 3 | Bon | 1 | — | une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
 | rocoto-canario | A | 4 | Très bon | 2 | cucumber, sweet, vegetal | — | 1 éditeur(s) indépendant(s) de plus pour +1 |
 | scotch-bonnet | C | 3 | Bon | 1 | sweet, fruity, citrus, smoky | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| serrano | C | 3 | Bon | 1 | — | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
 | sugar-rush-peach | C | 3 | Bon | 1 | sweet, fruity, vegetal, tropical | une seule source indépendante (Pepper Geek) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
 | trinidad-perfume | C | 3 | Bon | 1 | citrus, smoky, tropical, melon | une seule source indépendante (Chili Pepper Madness) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
 | urfa-biber | C | 3 | Bon | 1 | smoky, raisin, chocolate, sweet | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |

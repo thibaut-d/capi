@@ -91,6 +91,36 @@
       ]
     },
     {
+      "cultivarId": "aji-mango",
+      "grade": "C",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "G",
+        "V"
+      ],
+      "why": "2 — Correct · cultivateur (Chili-Pepper.de (forum)) · semencier (Fatalii Seeds)",
+      "caveat": "une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
+      "descriptors": [
+        "sweet",
+        "fruity",
+        "tropical",
+        "citrus"
+      ],
+      "independentPublishers": 1,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-aji-mango-hotpain-bluesman",
+        "obs-taste-aji-mango-hotpain-sue",
+        "obs-taste-aji-mango-chilipepperde",
+        "obs-taste-aji-mango-fatalii"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
       "cultivarId": "aleppo-halaby",
       "grade": "B",
       "score": 4,
@@ -119,6 +149,29 @@
       ]
     },
     {
+      "cultivarId": "apache",
+      "grade": "D",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "V"
+      ],
+      "why": "2 — Correct · semencier (Growseed)",
+      "caveat": "seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine",
+      "descriptors": [],
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-apache-rhs",
+        "obs-taste-apache-growseed"
+      ],
+      "missing": [
+        "signal O ou S",
+        "3 éditeur(s) indépendant(s) de plus pour +1",
+        "descripteurs aromatiques"
+      ]
+    },
+    {
       "cultivarId": "bahamian-goat",
       "grade": "C",
       "score": 3,
@@ -141,6 +194,28 @@
       "missing": [
         "signal O ou S",
         "2 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "bhut-jolokia",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-bhut-jolokia-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "descripteurs aromatiques"
       ]
     },
     {
@@ -216,6 +291,49 @@
       "missing": [
         "signal O ou S",
         "2 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "carolina-reaper",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "sweet"
+      ],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-carolina-reaper-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "cayenne",
+      "grade": "E",
+      "score": null,
+      "label": null,
+      "signals": [],
+      "why": "non noté",
+      "caveat": "aucune source indépendante lue : non noté",
+      "descriptors": [],
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-cayenne-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "descripteurs aromatiques"
       ]
     },
     {
@@ -440,6 +558,28 @@
       ]
     },
     {
+      "cultivarId": "habanero-mellow",
+      "grade": "D",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "V"
+      ],
+      "why": "2 — Correct · semencier (Fatalii Seeds)",
+      "caveat": "seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine",
+      "descriptors": [],
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-habanero-mellow-fatalii"
+      ],
+      "missing": [
+        "signal O ou S",
+        "3 éditeur(s) indépendant(s) de plus pour +1",
+        "descripteurs aromatiques"
+      ]
+    },
+    {
       "cultivarId": "habanero-orange",
       "grade": "A",
       "score": 4,
@@ -466,6 +606,55 @@
       ],
       "missing": [
         "1 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "jalapeno",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "E"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "vegetal",
+        "sweet"
+      ],
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-jalapeno-wiki",
+        "obs-taste-jalapeno-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "jalapeno-pot-a-peno",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (All-America Selections (jury d'essais indépendants))",
+      "caveat": "une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet"
+      ],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-pot-a-peno-aas"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
       ]
     },
     {
@@ -663,6 +852,47 @@
       ]
     },
     {
+      "cultivarId": "prairie-fire",
+      "grade": "E",
+      "score": null,
+      "label": null,
+      "signals": [],
+      "why": "non noté",
+      "caveat": "aucune source indépendante lue : non noté",
+      "descriptors": [],
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-prairie-fire-realseeds"
+      ],
+      "missing": [
+        "signal O ou S",
+        "descripteurs aromatiques"
+      ]
+    },
+    {
+      "cultivarId": "quickfire",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (All-America Selections (jury d'essais indépendants))",
+      "caveat": "une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-quickfire-aas"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "descripteurs aromatiques"
+      ]
+    },
+    {
       "cultivarId": "rocoto-canario",
       "grade": "A",
       "score": 4,
@@ -715,6 +945,28 @@
       "missing": [
         "signal O ou S",
         "2 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "serrano",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-serrano-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "descripteurs aromatiques"
       ]
     },
     {
