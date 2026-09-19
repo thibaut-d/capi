@@ -72,10 +72,9 @@ technique. Le schéma Zod vient en dernier et exécute un design de données val
    est capturée dès maintenant ; sous LED tout peut marcher (verdict ✅ par défaut, hauteur et pot
    plus tard) ; dehors, cases climatiques × saison courte / maturation ; les sections qui en
    dépendent restent ◦ tant que le moteur n'existe pas.
-5 ter. [ ] À trancher à la maquette : fusionner le **gel** dans « Ça résiste à quoi ? » (toutes
-   les tolérances, grade compris) et réduire « Observé » aux modes de production testés (fenêtre,
-   taillé court), renommé « Testé en vrai » — pour que le lecteur ne lise pas deux fois la même
-   chose.
+5 ter. [x] **Tranché le 2026-09-19** : le **gel** rejoint « Ça résiste à quoi ? » (toutes les
+   tolérances, chacune avec son grade) ; « Observé » ne garde que les modes de production testés
+   (fenêtre sans LED, tenu à 30 cm) et s'appelle « **Testé en vrai** ».
 6. [ ] Seulement alors : schéma Zod `packages/content/schemas/variety.ts` (tronc commun + bloc
    `chili` + `market` + `forms` + `aliases` + `highlights`) et `content/suppliers.json`
    (référentiel des semenciers : id, nom, pays, type producteur/revendeur/marketplace, `groupId`,
@@ -119,11 +118,14 @@ piment » / « La culture ».
   producteurs et revendeurs à catalogue propre, jamais les places de marché ; un groupe à
   plusieurs enseignes compte une fois (`groupId` dans `suppliers.json`).** À faire dans l'étape 7 :
   le validateur ignore les entrées `marketplace` et dédoublonne par `groupId`.
-- Les piments obscurs connus mais exclus : une liste `excluded.json` (nom, raison) pour que la
-  recherche puisse répondre « connu, non listé : introuvable dans le commerce » plutôt que
-  « inconnu » ? Proposition : oui, sans fiche.
-- Hybrides F1 des grands semenciers généralistes (Apache, Cayennetta, Armageddon) : même fiche que
-  les populations, avec `stability = f1` ; ou une mention « ne se ressème pas » dans la carte ?
+- ~~Piments obscurs connus mais exclus~~ **Tranché le 2026-09-19 : oui, une liste
+  `excluded.json` (nom, raison : aucun vendeur / lignée de particulier / doublon → lien, date) ET
+  une fiche minimale « information seulement » pour chacun**, sur le modèle de Pepper X : héros,
+  identité, la raison de l'absence de graines, sources ; pas de notes, pas de « Où trouver ». La
+  recherche répond « connue, introuvable dans le commerce » et ouvre cette fiche.
+- ~~Hybrides F1~~ **Tranché le 2026-09-19 : même fiche que les autres, `stability = f1`, ligne
+  Culture « graines : hybride F1, ne se ressème pas conforme ❌ » et un petit « F1 » après le nom
+  sur la carte.**
 - ~~Force en SHU ou en score sur 5 sur la carte ?~~ **Tranché le 2026-09-19 : score sur 5,
   normalisé depuis le SHU par une échelle unique dans `crops/chili.json` ; le SHU va dans les
   détails pour le lecteur averti.** À faire dans l'étape 5 : écrire l'échelle (bornes SHU → 1 à 5
@@ -191,14 +193,20 @@ un dossier de sources par fiche prévue ; liste des exclusions ; note de synthè
 qui copie qui, trous géographiques).
 
 **Questions ouvertes.**
-- Jusqu'où descendre chez Chili Food (≈ 3 000 références) : lignées seulement, ou aussi les
-  formes ? Proposition : lignées et formes nommées, pas les mélanges ni les kits.
-- Les variétés vendues seulement en plants (Rühlemann's, Chilibaron plants) comptent-elles comme
-  disponibles ? Proposition : oui, avec `role = producer` et une mention « plants seulement ».
-- Amérique du Nord et Australie : relever tout, ou seulement les obtenteurs des variétés déjà
-  présentes en Europe ? Proposition : les obtenteurs d'abord, le reste après le premier lot.
-- Les sites bloqués aux agents (Pepperworld, seminka-chilli.cz, Kokopelli) : relevé à la main par
-  le propriétaire, ou export de leur sitemap ?
+- ~~Profondeur chez Chili Food et les gros revendeurs~~ **Tranché le 2026-09-19 : lignées et
+  formes nommées (Carolina Reaper Chocolate compte), jamais les mélanges ni les kits.**
+- ~~Variétés vendues seulement en plants~~ **Tranché le 2026-09-19 : elles comptent comme
+  disponibles**, fournisseur en rôle producteur avec un drapeau `plantsOnly`, mention « disponible
+  en plant chez X (pas de graines) » ; elles comptent pour le niveau courant/spécialité.
+- ~~Amérique du Nord et Australie~~ **Tranché le 2026-09-19 : les obtenteurs d'abord** (PuckerButt,
+  Pepper Joe's, Refining Fire, Baker Creek, Hippy Seed Company, Chilli Seed Bank) pour l'origine,
+  la stabilité et l'histoire des variétés déjà présentes en Europe ; le relevé complet de leurs
+  catalogues après le premier lot européen.
+- ~~Sites bloqués aux agents~~ **Tranché le 2026-09-19 : voies de contournement légitimes dans
+  l'ordre — sitemap.xml et flux produits publics, archive Wayback, cache de recherche, pages produit
+  atteintes via un moteur de recherche ; si rien ne passe, le semencier est noté « inaccessible aux
+  agents » dans `suppliers.json`, ses variétés viennent des autres vendeurs, on retente à chaque
+  campagne. Jamais de relevé à la main par le propriétaire (AGENTS.md § 5).**
 
 ---
 

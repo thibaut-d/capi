@@ -52,7 +52,11 @@ un autre nom de X », jamais une fiche inventée.
 On **exclut seulement** les piments obscurs impossibles à obtenir (aucun vendeur, disponibilité
 épisodique sur un forum) et les lignées créées et maintenues par des particuliers sans passer par
 un semencier. Une variété instable ou en cours de sélection (F3, F4…) vendue par un semencier est
-**dans** le catalogue, avec sa stabilité dite noir sur blanc.
+**dans** le catalogue, avec sa stabilité dite noir sur blanc. Les exclus connus ont une **fiche
+minimale « information seulement »** (`excluded.json` + fiche sans notes ni fournisseurs, comme
+Pepper X) pour que la recherche réponde « connue, introuvable dans le commerce ». Les **hybrides
+F1** sont des fiches complètes avec `stability = f1` et un « F1 » visible sur la carte. Une variété
+vendue **seulement en plants** compte comme disponible (`suppliers[].plantsOnly = true`).
 
 ### 0.2 Courant ou spécialité
 

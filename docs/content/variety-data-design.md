@@ -119,6 +119,12 @@ La carte est **une projection** de la fiche, jamais saisie à part. Deux densit�
 **Carte compacte** (listes longues, recherche) : photo, nom, espèce, force et goût en pictos,
 hauteur, jours, badge courant/spécialité, verdict du lieu courant s'il existe. Une ligne et demie.
 
+Sur les deux cartes, un petit **« F1 »** suit le nom d'un hybride (décision du 2026-09-19) : qui
+veut garder ses graines le voit avant d'ouvrir la fiche. Les variétés **exclues du catalogue**
+(aucun vendeur, lignée de particulier) ont une **fiche minimale « information seulement »** sur le
+modèle de Pepper X — héros, identité, la raison de l'absence de graines, sources ; ni notes, ni
+« Où trouver » — que la recherche ouvre avec la mention « connue, introuvable dans le commerce ».
+
 Ce que la carte **ne montre pas** : SHU brut, pot, lumière, origine, obtenteur, sources. Tout cela
 est à un tap.
 
@@ -144,8 +150,8 @@ existe ; rien n'est affiché vide.
 | 6 | **Le fruit** | fruit + coupe | couleur (avec la séquence vert → rouge) · taille (avec repère : petit pois, pièce, main) · forme · arômes · brûlure (arrivée, durée) · usages | 2 images + 6 lignes |
 | 7 | **Culture** | — | lumière · chaleur · froid · **saison courte** (trait universel : « ☀️ Été court : adapté ✓ ») · **dehors chez toi** ◦ (seulement avec la localisation du profil : « 🏡 Dehors chez toi (Lyon, été chaud) : ✅ mûrit avant l'automne — estimé », calculé par le moteur sur un extérieur implicite, § 4.2) · eau (tolérance sécheresse) · **graines : se ressème conforme ✅ / F1 ✗ / en sélection ⚠️** | 6-7 lignes |
 | 8 | **Calendrier** | frise | v1 : frise générique « jours après repiquage » (0 → premières fleurs → premiers fruits → pleine récolte) tirée de la maturité ; convertie en dates (« repique après le 15 mai, fruits fin août ») dès que la **localisation du profil** est connue (dates de gel de la station de référence), affinée par le setup | 1 frise |
-| 9 | **Ça résiste à quoi ?** ◦ | — | axes prouvés seulement : sécheresse, sol lourd, froid, canicule, peu de lumière, sol pauvre, vent, gel, taille ; chaque ligne porte « observé » ou « estimé » | ≤ 5 lignes visibles, le reste en détails |
-| 10 | **Observé** ◦ | — | par scénario avec preuve : « Derrière une fenêtre sans LED : fruits mûrs — observé (B), un cultivateur, pays de Galles » — *à la maquette : le gel rejoint la section 9, celle-ci ne garde que les modes de production testés et devient « Testé en vrai »* | 1 carte par scénario |
+| 9 | **Ça résiste à quoi ?** ◦ | — | toutes les tolérances prouvées, **gel compris** : sécheresse, sol lourd, froid, canicule, peu de lumière, sol pauvre, vent, gel (« survit à −12 °C, repart du pied — observé A »), taille ; chaque ligne porte son grade ou « estimé » | ≤ 5 lignes visibles, le reste en détails |
+| 10 | **Testé en vrai** ◦ | — | seulement les modes de production testés : « Derrière une fenêtre sans LED : fruits mûrs — observé (B), un cultivateur, pays de Galles », « Tenu à 25 cm en bonchi, fruits sur la repousse — observé (B) » | 1 carte par mode |
 | 11 | **Points forts** / **Faiblesses** | feuille | carte verte puis carte rouge | 3-5 + 3-5 |
 | 12 | **Conseils** | — | 3-5 microphrases à picto | 3-5 |
 | 13 | **Formes et proches** ◦ | vignettes | « Existe aussi en : Chocolate, Mustard, White » (formes) · « À comparer avec : 7 Pot Primo, Trinidad Moruga » (lignée, voisins) | 2 rangées |
@@ -218,7 +224,7 @@ Pour tenir cette discrétion, **cinq liens au lieu de huit**, chacun sous une se
 | **Le piment / La culture** (un lien sous chaque écran de notes) | pour chaque note : la justification ; les chiffres précis qui la portent — SHU en fourchette avec « mesuré HPLC » / « chiffre vendeur » / « ~ estimé », PPFD min, températures nuit/jour, jours à maturité depuis semis et depuis repiquage, volumes ; pour « taillé court » : le levier (génétique / pot / taille), la hauteur observée, le coût (« + 2 à 4 semaines avant la première récolte ») |
 | **Chez toi** | la liste complète ✅ ⚠️ ❌ par critère, avec la valeur du setup et le trait de la variété |
 | **Identité** | stabilité en clair (« population fixée », « hybride F1 », « sélection en cours, F4 annoncée par Fatalii », « instable : les vendeurs le disent », « type traditionnel variable ») ; obtenteur et année ; variété propre ✓/✗ ; famille et formes ; autres noms ; doublons connus ; espèce et incertitudes taxonomiques ; reproduction (autofertile, allogamie, auto-incompatible) |
-| **Observé / Ça résiste à quoi** | chaque observation : qui, où, quand, conditions, ce qui a été vu, grade, réserve — un seul lien pour les deux sections quand elles sont contiguës |
+| **Ça résiste à quoi / Testé en vrai** | chaque observation : qui, où, quand, conditions, ce qui a été vu, grade, réserve — un seul lien pour les deux sections quand elles sont contiguës |
 | **Où trouver des graines** | tous les semenciers : rôle (obtenteur / producteur / revendeur), pays, expédie vers l'UE / le Royaume-Uni, rang dans ses meilleures ventes, date de lecture, lien ; la règle du statut (« courante = ≥ 3 semenciers ») |
 
 Les **sources** ne sont pas un sixième lien : chaque bloc de détails se termine par ses sources
@@ -423,6 +429,9 @@ La note utilise la **borne basse** de la fourchette retenue (la plus prudente) ;
     étagère), distincte de « Petit pot » ; les notes sont scindées en deux écrans, « Le piment »
     (goût, force) et « La culture » (précocité, facilité, productivité, petit pot, taillé court) ;
     « ~ » quand la note vient de l'espèce sans observation.
+12. **Exclus et F1** — fiche minimale « information seulement » pour chaque variété connue mais
+    exclue (liste `excluded.json` + fiche sans notes) ; hybrides F1 : même fiche, `stability = f1`,
+    « F1 » sur la carte. **Gel** dans « Ça résiste à quoi ? », « Observé » devient « Testé en vrai ».
 
 ## 9. Aller plus loin que la fiche ChatGPT
 
