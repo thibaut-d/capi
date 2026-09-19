@@ -22,3 +22,8 @@ pas ce cultivar.
 **Ce que ça change pour la fiche** : la mention « température minimale de 10 °C » de la fiche brouillon
 n'est retrouvée nulle part ; garder « précoce, fleurit tôt, montagne » (Kokopelli) et « saveur variable »
 (landrace non fixée, formes de 7 à 15 cm).
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [New Mexico Native Chile Pepper](https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/new-mexico-native-chile-pepper/) — Slow Food Foundation (Ark of Taste), anglais ; réutilisable sans modification, non commercial, citer la source : landraces natives (Chimayó, Dixon, Velarde…) : « The flavor and heat varies depending upon where and how it was grown » — neutre.

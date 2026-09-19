@@ -50,3 +50,8 @@ le dossier vaut pour toute la lignée *C. pubescens* (observations `obs-rocoto-*
 - [Agnello, Mauro, Cannata, Puglisi & Giuffrida 2024 — High-altitude accessions of *C. baccatum* and *C. pubescens* as rootstocks to enhance suboptimal-temperature tolerance of pepper](https://doi.org/10.1016/j.scienta.2024.113008) — *Scientia Horticulturae* ★★★ · résumé seul · 15/5 °C pendant 28 j : CP 2 et CP 3 > ‘Capsifort’ en biomasse ; ‘Tiberio’/CP 3 photosynthèse supérieure ; rendements équivalents en serre — le rocoto comme porte-greffe de printemps frais (page Greffer ?).
 - [Palombo et al. 2024](https://www.frontiersin.org/articles/10.3389/fpls.2024.1353991/full) — *Front. Plant Sci.* ★★★ · CC BY · origine probable sur les hauts plateaux du centre-ouest bolivien ; hybrides naturels avec *eximium* et *cardenasii* ; pas d'ancêtre direct identifié.
 - Mexique (manzano) : Chapingo 2025 « no es tolerante a heladas », Serna-Lagunes 2020 « frost … may limit its distribution » — voir [rocoto-manzano/sources.md](../rocoto-manzano/sources.md).
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Entdeckung des Jahres / Flop des Jahres 2014](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2014.23127/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : 60N (découverte) « Canario — schmeckt in allen erdenklichen Formen sehr lecker » — première source propre au cultivar.

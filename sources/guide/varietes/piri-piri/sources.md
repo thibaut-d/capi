@@ -13,3 +13,8 @@ Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/cont
   · Droits : **inspiration seule** (© Stay Spicy Ltd)
   · Pages : « Origine, culture »
   · Ce qu'on y prend : souche rapportée du Mozambique ; gousses un peu plus grosses que le piri-piri standard, chair et fruité, niveau 4/10 ; 1,2–1,5 m en bonnes conditions ; poulet piri-piri, séché en flocons ; germination rapide et fiable (avis 10/10 à 5 étoiles).
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Piri piri](https://en.wikipedia.org/wiki/Piri_piri) — Wikipédia, anglais (CC BY-SA 4.0) : *C. frutescens*, 50 000-175 000 SHU ; sauce portugaise et sud-africaine (Angola, Mozambique, Nando's) — rôle culinaire, pas de descripteur.

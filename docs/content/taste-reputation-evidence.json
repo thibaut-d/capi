@@ -27,7 +27,8 @@
     "form = ce que la source a goûté : fresh (cru, mûr) · green (cueilli vert) · dried (séché, poudre, flocons) · cooked (rôti, frit, sauce) · unspecified. Le script en dérive reputedForm : si la majorité des avis positifs indépendants portent sur dried ou cooked, l'écran dit « réputé séché » / « réputé cuisiné » ; un fruit cru peut décevoir.",
     "variant = la forme cultivée dont parle la source (couleur, lignée, accession) quand elle est dite. Deux observations de polarité ou de descripteurs différents sur des variants différents → la fiche dit « selon la forme », jamais une moyenne (décision 2026-09-19).",
     "lineageFallbacks = fiches sans observation qui affichent le score d'un proche parent, marqué estimated: true et « estimé d'après <parent> » ; jamais pour une espèce hétérogène (baccatum), oui pour les rocotos (décision 2026-09-19). Un fallback disparaît dès que la fiche a sa propre observation.",
-    "precision (dérivée par le script, jamais saisie) : precise = au moins un descripteur du vocabulaire, ou signal O / S ; vague = jugement nu (« délicieux », « good flavor », « tasty »). Le vague compte pour la présence (grade, base du score) ; le +1 des trois éditeurs exige qu'au moins l'un d'eux soit précis ; une fiche qui n'a que des avis vagues plafonne à 3 (décision 2026-09-19 : garder toutes les sources, réserver l'excellence aux sources qui décrivent)."
+    "precision (dérivée par le script, jamais saisie) : precise = au moins un descripteur du vocabulaire, ou signal O / S ; vague = jugement nu (« délicieux », « good flavor », « tasty »). Le vague compte pour la présence (grade, base du score) ; le +1 des trois éditeurs exige qu'au moins l'un d'eux soit précis ; une fiche qui n'a que des avis vagues plafonne à 3 (décision 2026-09-19 : garder toutes les sources, réserver l'excellence aux sources qui décrivent).",
+    "scope (facultatif, défaut cultivar) : species = la source parle de l'espèce (Wikipédia C. pubescens, accessions INIA de rocoto) · lineage = d'un type ou d'une lignée (bird's eye pour Thai Hot, New Mexico chile pour Anaheim). Ces observations comptent pour le grade et la base du score, jamais pour le +1 des trois éditeurs, qui exige des sources parlant de ce cultivar. Un score hérité par filiation est plafonné à 4 (décision 2026-09-19)."
   ],
   "enums": {
     "signal": [
@@ -75,6 +76,11 @@
     "precision": [
       "precise",
       "vague"
+    ],
+    "scope": [
+      "cultivar",
+      "species",
+      "lineage"
     ]
   },
   "anchors": [
@@ -1114,6 +1120,134 @@
       "publisher": "Hot-Pain.de (forum)",
       "rights": "inspiration seule",
       "sellsSeeds": false
+    },
+    {
+      "id": "hotpain-aji-delight",
+      "url": "https://chiliforum.hot-pain.de/threads/aji-delight.37822/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "hotpain-aji-finlandia",
+      "url": "https://chiliforum.hot-pain.de/threads/aji-finlandia.28996/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "hotpain-baccatum-auswahl",
+      "url": "https://chiliforum.hot-pain.de/threads/suche-hilfe-bei-baccatum-sortenauswahl.39594/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "chilipepperde-aji-jobito",
+      "url": "https://chili-pepper.de/threads/aji-jobito.2218/",
+      "type": "forum",
+      "publisher": "Chili-Pepper.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "hotpain-entdeckung-flop-2014",
+      "url": "https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2014.23127/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "hotpain-aji-norteno",
+      "url": "https://chiliforum.hot-pain.de/threads/aji-norteno.32331/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "hotpain-baccatum-liga",
+      "url": "https://chiliforum.hot-pain.de/threads/die-baccatum-liga.24744/page-3",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-guajillo",
+      "url": "https://en.wikipedia.org/wiki/Guajillo_chili",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-cascabel",
+      "url": "https://en.wikipedia.org/wiki/Cascabel_chili",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-anaheim",
+      "url": "https://en.wikipedia.org/wiki/Anaheim_pepper",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-madame-jeanette",
+      "url": "https://en.wikipedia.org/wiki/Madame_Jeanette",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-piri-piri",
+      "url": "https://en.wikipedia.org/wiki/Piri_piri",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-chilhuacle",
+      "url": "https://en.wikipedia.org/wiki/Chilhuacle",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "ark-chilhuacle",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/chilhuacle/",
+      "type": "heritage",
+      "publisher": "Slow Food Foundation (Ark of Taste)",
+      "rights": "réutilisable sans modification, non commercial, citer la source",
+      "sellsSeeds": false
+    },
+    {
+      "id": "ark-beaver-dam",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/beaver-dam-pepper/",
+      "type": "heritage",
+      "publisher": "Slow Food Foundation (Ark of Taste)",
+      "rights": "réutilisable sans modification, non commercial, citer la source",
+      "sellsSeeds": false
+    },
+    {
+      "id": "ark-nm-native",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/new-mexico-native-chile-pepper/",
+      "type": "heritage",
+      "publisher": "Slow Food Foundation (Ark of Taste)",
+      "rights": "réutilisable sans modification, non commercial, citer la source",
+      "sellsSeeds": false
     }
   ],
   "observations": [
@@ -2063,7 +2197,8 @@
       "limits": "espèce entière, rattaché provisoirement à la première fiche rocoto ; à dupliquer sur chaque fiche pubescens quand elles existent",
       "verified": true,
       "reviewedOn": "2026-09-19",
-      "form": "unspecified"
+      "form": "unspecified",
+      "scope": "species"
     },
     {
       "id": "obs-taste-rocoto-inia",
@@ -2080,7 +2215,8 @@
       "limits": "radar p. 129 lu en image (rocoto amarillo 45-Villa Rica) : dulce ≈ 5, pimiento ≈ 5, frutal/hierba/manzana ≈ 4, orégano ≈ 2 ; rocoto rojo p. 131 plus bas (dulce/pimiento/hierba ≈ 4) ; accessions de Villa Rica, pas le cultivar Canario",
       "verified": true,
       "reviewedOn": "2026-09-19",
-      "form": "fresh"
+      "form": "fresh",
+      "scope": "species"
     },
     {
       "id": "obs-taste-espelette-wiki",
@@ -2673,7 +2809,8 @@
       "quote": "These chilis are highly valued for their fruity taste and extreme spiciness",
       "limits": "article sur le bird's eye en général ; Thai Hot est un cultivar de ce type",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "scope": "lineage"
     },
     {
       "id": "obs-taste-scotch-bonnet-pepperscale",
@@ -2856,7 +2993,8 @@
       "quote": "some solid heat and a fruity, lightly earthy flavor",
       "limits": "page générique « Thai pepper »",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "scope": "lineage"
     },
     {
       "id": "obs-taste-peppadew-pepperscale",
@@ -3621,6 +3759,427 @@
       "limits": "lignée Aji Fantasy, forme blanche",
       "verified": true,
       "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-delight-hotpain-pos",
+      "cultivarId": "aji-delight",
+      "sourceId": "hotpain-aji-delight",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "fresh",
+      "descriptors": [
+        "sweet",
+        "fruity"
+      ],
+      "quote": "Bhut-Head : sehr süßes und fruchtiges Baccatum-Aroma, nicht seifig — Patrick83 : eine Süße entwickelt, die ich so noch von keiner Capsicum kenne (bei längerer Reife)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-delight-hotpain-neg",
+      "cultivarId": "aji-delight",
+      "sourceId": "hotpain-aji-delight",
+      "signal": "G",
+      "polarity": "-",
+      "independent": true,
+      "form": "fresh",
+      "descriptors": [],
+      "quote": "balkonpepper : einfach nur genascht fand ich sie völlig nichtssagend (reif, ungekocht) — aber süß und fast karamellartig das Aroma (vollreif gedörrt)",
+      "limits": "le même membre la trouve caramel une fois séchée : réputation liée à la maturité et au séchage",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-finlandia-hotpain",
+      "cultivarId": "aji-finlandia",
+      "sourceId": "hotpain-aji-finlandia",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [
+        "fruity"
+      ],
+      "quote": "oophag : mild fruchtig und lang anhaltend",
+      "limits": "fiche de sortenliste rédigée par un membre",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-finlandia-hotpain-2014",
+      "cultivarId": "aji-finlandia",
+      "sourceId": "hotpain-entdeckung-flop-2014",
+      "signal": "G",
+      "polarity": "-",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "Pusztablume (flop 2014) : Geschmack gar nicht meins",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-golden-hotpain",
+      "cultivarId": "aji-golden",
+      "sourceId": "hotpain-baccatum-auswahl",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "Andi_Reas : Mein absoluter Liebling unter den Baccaten war die Aji Golden",
+      "limits": "vague",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-amarillo-hotpain-auswahl",
+      "cultivarId": "aji-amarillo",
+      "sourceId": "hotpain-baccatum-auswahl",
+      "signal": "G",
+      "polarity": "0",
+      "independent": true,
+      "form": "fresh",
+      "descriptors": [],
+      "quote": "Andi_Reas : Geschmack … war ohne Plazenta gut, mit waren sie mir zu seifig",
+      "limits": "bon sans placenta, savonneux avec",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-fantasy-hotpain-auswahl",
+      "cultivarId": "aji-fantasy-stripey",
+      "sourceId": "hotpain-baccatum-auswahl",
+      "signal": "G",
+      "polarity": "-",
+      "independent": true,
+      "form": "unspecified",
+      "variant": "forme blanche",
+      "descriptors": [],
+      "quote": "Andi_Reas : Aji Fantasy White — geschmacklich fand ich sie aber wirklich nicht besonders, eher fad/flach",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-sugar-rush-peach-hotpain-auswahl",
+      "cultivarId": "sugar-rush-peach",
+      "sourceId": "hotpain-baccatum-auswahl",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "CubaLibero : Geschmacklich der Hammer, trägt gut und viel und war recht früh reif",
+      "limits": "vague",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-cristal-hotpain-auswahl-pos",
+      "cultivarId": "aji-cristal",
+      "sourceId": "hotpain-baccatum-auswahl",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "green",
+      "descriptors": [],
+      "quote": "Chiliricky : Die ist auch im zwischenreifen Stadium zu essen, meiner Meinung nach sogar am leckersten",
+      "limits": "vague",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-cristal-hotpain-auswahl-neg",
+      "cultivarId": "aji-cristal",
+      "sourceId": "hotpain-baccatum-auswahl",
+      "signal": "G",
+      "polarity": "-",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "timmey : Ich kann dir davon abraten, mochte sie gar nicht",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-trepadeira-hotpain-auswahl",
+      "cultivarId": "trepadeira-werner",
+      "sourceId": "hotpain-baccatum-auswahl",
+      "signal": "G",
+      "polarity": "0",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "timmey : hat einen ganz eigenen Geschmack (mag auch nicht jeder, hab ich mir sagen lassen)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-lemon-drop-hotpain-auswahl",
+      "cultivarId": "lemon-drop-aji-limon",
+      "sourceId": "hotpain-baccatum-auswahl",
+      "signal": "G",
+      "polarity": "0",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "Mütze : Am Geschmack scheiden sich die Geister. Der eine liebt sie, der andere kann sie nicht ausstehen",
+      "limits": "avis partagés rapportés",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-jobito-chilipepperde",
+      "cultivarId": "aji-jobito",
+      "sourceId": "chilipepperde-aji-jobito",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [
+        "sweet",
+        "fruity"
+      ],
+      "quote": "Bernd : süß und fruchtig, leicht nach chinense",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-minas-gerais-hotpain-2014",
+      "cultivarId": "aji-minas-gerais",
+      "sourceId": "hotpain-entdeckung-flop-2014",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "Kanoni (Entdeckung 2014) : eine der leckersten Baccatums",
+      "limits": "vague",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-rocoto-canario-hotpain-2014",
+      "cultivarId": "rocoto-canario",
+      "sourceId": "hotpain-entdeckung-flop-2014",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "60N (Entdeckung 2014) : Canario — schmeckt in allen erdenklichen Formen sehr lecker",
+      "limits": "vague ; première source propre au cultivar Canario",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-trepadeira-hotpain-2014",
+      "cultivarId": "trepadeira-werner",
+      "sourceId": "hotpain-entdeckung-flop-2014",
+      "signal": "G",
+      "polarity": "-",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "Kanoni, Feuerkopf (Flop 2014) : wirkt fast wie künstlich parfümiert",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-trepadeira-hotpain-liga",
+      "cultivarId": "trepadeira-werner",
+      "sourceId": "hotpain-baccatum-liga",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "Bluesman : Sehr aromatisch. Die baccatum ich selbst habe in meine Liste als No1",
+      "limits": "vague",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-norteno-hotpain",
+      "cultivarId": "aji-norteno",
+      "sourceId": "hotpain-aji-norteno",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [
+        "apple"
+      ],
+      "quote": "sebastianblei : grüner Apfel, ohne Bitterkeit",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-starfish-hotpain-liga",
+      "cultivarId": "starfish",
+      "sourceId": "hotpain-baccatum-liga",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [
+        "apple"
+      ],
+      "quote": "Bluesman : Apfelgeschmack",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-bishops-crown-hotpain-liga",
+      "cultivarId": "bishops-crown",
+      "sourceId": "hotpain-baccatum-liga",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "fresh",
+      "descriptors": [],
+      "quote": "Martini1710 : Bishops Crown / Nepalese Bell — frisch super geschmeckt",
+      "limits": "vague ; même forum que le fil dédié",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-guajillo-wiki",
+      "cultivarId": "guajillo",
+      "sourceId": "wiki-guajillo",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "form": "dried",
+      "descriptors": [
+        "sweet",
+        "fruity"
+      ],
+      "quote": "generally defined as sweet and somewhat fruity … carne adobada, pambazos, mole",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-cascabel-wiki",
+      "cultivarId": "cascabel",
+      "sourceId": "wiki-cascabel",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "form": "dried",
+      "descriptors": [
+        "nutty",
+        "smoky"
+      ],
+      "quote": "Toasted and ground, the cascabel has a nutty, smoky and slightly woody flavour",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-anaheim-wiki",
+      "cultivarId": "anaheim",
+      "sourceId": "wiki-anaheim",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "form": "cooked",
+      "descriptors": [
+        "sweet",
+        "smoky"
+      ],
+      "quote": "The flavor of New Mexico green chile has been described as lightly pungent, similar to an onion, or like garlic with a subtly sweet, spicy, crisp, and smoky taste",
+      "limits": "article « New Mexico chile » : Anaheim = lignée californienne du type (Ortega, 1894)",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "scope": "lineage"
+    },
+    {
+      "id": "obs-taste-madame-jeanette-wiki",
+      "cultivarId": "madame-jeanette",
+      "sourceId": "wiki-madame-jeanette",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [
+        "fruity",
+        "tropical"
+      ],
+      "quote": "Its flavour is described as fruity, with hints of mango and pineapple … used in almost all facets of Surinamese cuisine",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-piri-piri-wiki",
+      "cultivarId": "piri-piri",
+      "sourceId": "wiki-piri-piri",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "form": "cooked",
+      "descriptors": [],
+      "quote": "a very hot sauce made with red chilli peppers … popular in Angola, Namibia, Mozambique, and South Africa",
+      "limits": "rôle culinaire (sauce), pas de descripteur",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "scope": "lineage"
+    },
+    {
+      "id": "obs-taste-chilhuacle-wiki",
+      "cultivarId": "chilhuacle-negro",
+      "sourceId": "wiki-chilhuacle",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "form": "dried",
+      "descriptors": [],
+      "quote": "The most famous use for the chilhuacle is in mole negro, a Oaxacan dish made with chocolate, spices, toasted chilhuacle negro, and burnt tortillas",
+      "limits": "rôle culinaire, pas de descripteur",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-chilhuacle-ark",
+      "cultivarId": "chilhuacle-negro",
+      "sourceId": "ark-chilhuacle",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "form": "dried",
+      "descriptors": [],
+      "quote": "dried in the traditional way, by laying them out on the rocky hillsides under direct sunlight, which contributes to their unique flavor characteristics … black chilhuacle is used to prepare the famous mole negro",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-beaver-dam-ark",
+      "cultivarId": "beaver-dam",
+      "sourceId": "ark-beaver-dam",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "form": "fresh",
+      "descriptors": [],
+      "quote": "The crunchy fruits are mildly hot and when seeded, they hold an excellent flavor",
+      "limits": "Hussli, 1929 selon Slow Food (1912 selon Wikipédia)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-canoncito-ark",
+      "cultivarId": "canoncito-new-mexico",
+      "sourceId": "ark-nm-native",
+      "signal": "P",
+      "polarity": "0",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "The flavor and heat varies depending upon where and how it was grown … sometimes called the Chimayo, Dixon, or Velarde",
+      "limits": "fiche sur les landraces natives du Nouveau-Mexique en général (Cañoncito en est une) ; pas de jugement",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "scope": "lineage"
     }
   ],
   "lineageFallbacks": [
@@ -3647,6 +4206,48 @@
       "fromCultivarId": "rocoto-canario",
       "decided": "2026-09-19",
       "why": "idem"
+    },
+    {
+      "cultivarId": "rocoto-manzano",
+      "fromCultivarId": "rocoto-canario",
+      "decided": "2026-09-19",
+      "why": "observations d'espèce rattachées à rocoto-canario"
+    },
+    {
+      "cultivarId": "rocoto-de-seda",
+      "fromCultivarId": "rocoto-canario",
+      "decided": "2026-09-19",
+      "why": "observations d'espèce rattachées à rocoto-canario"
+    },
+    {
+      "cultivarId": "rocoto-san-isidro",
+      "fromCultivarId": "rocoto-canario",
+      "decided": "2026-09-19",
+      "why": "observations d'espèce rattachées à rocoto-canario"
+    },
+    {
+      "cultivarId": "rocoto-peru",
+      "fromCultivarId": "rocoto-canario",
+      "decided": "2026-09-19",
+      "why": "observations d'espèce rattachées à rocoto-canario"
+    },
+    {
+      "cultivarId": "rocoto-m2",
+      "fromCultivarId": "rocoto-canario",
+      "decided": "2026-09-19",
+      "why": "observations d'espèce rattachées à rocoto-canario"
+    },
+    {
+      "cultivarId": "rocoto-cap-1492",
+      "fromCultivarId": "rocoto-canario",
+      "decided": "2026-09-19",
+      "why": "observations d'espèce rattachées à rocoto-canario"
+    },
+    {
+      "cultivarId": "rocoto-vasco-strain",
+      "fromCultivarId": "rocoto-canario",
+      "decided": "2026-09-19",
+      "why": "observations d'espèce rattachées à rocoto-canario"
     }
   ]
 }

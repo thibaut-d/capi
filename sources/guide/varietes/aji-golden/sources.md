@@ -15,3 +15,8 @@
   · Pages : « Aji Golden »
   · Ce qu'on y prend : contexte d'espèce — origine andine (dont Pérou), cite le Lemon Drop (ají limón/ají
     limo) comme cultivar apparenté, saveur citronnée/fruitée typique des ajis.
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Suche Hilfe bei baccatum Sortenauswahl](https://chiliforum.hot-pain.de/threads/suche-hilfe-bei-baccatum-sortenauswahl.39594/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Andi_Reas « Mein absoluter Liebling unter den Baccaten war die Aji Golden ».

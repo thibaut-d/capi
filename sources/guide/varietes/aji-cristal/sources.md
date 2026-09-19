@@ -28,3 +28,4 @@ Aucune observation derrière une fenêtre dans le corpus : la variété est ici 
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Sortenbewertung: Eure Tops und Flops der Saison 2020](https://chiliforum.hot-pain.de/threads/sortenbewertung-eure-tops-und-flops-der-saison-2020.39157/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Chiliricky (top) « unterschiedliche Geschmäcker und Schärfe » — vague ; première observation de la fiche.
+- [Suche Hilfe bei baccatum Sortenauswahl](https://chiliforum.hot-pain.de/threads/suche-hilfe-bei-baccatum-sortenauswahl.39594/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Chiliricky « im zwischenreifen Stadium … am leckersten » ; timmey « Ich kann dir davon abraten, mochte sie gar nicht » — avis partagés.

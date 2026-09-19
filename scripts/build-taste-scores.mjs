@@ -11,7 +11,8 @@
 //   grade  A = un signal O ou S · B = ≥ 2 éditeurs indépendants positifs · C = 1 · D = V seulement · E = rien
 //   score  base = meilleur signal positif (O,S,P → 4 ; E,G → 3 ; V → 2) ; +1 si ≥ 3 éditeurs indépendants
 //          positifs ; −1 par éditeur indépendant négatif ; borné [1,5] ; ≤ 3 si grade C ou D ; null si E ;
-//          ≤ 4 si grade ≠ A (un 5 exige O ou S) ; aucun positif mais un négatif indépendant → 1
+//          ≤ 4 si grade ≠ A (un 5 exige O ou S) ; aucun positif mais un négatif indépendant → 1 ;
+//          scope species/lineage : compte pour le grade et la base, pas pour le +1 ; score hérité (fallback) ≤ 4
 //   label  5 Exceptionnel · 4 Très bon · 3 Bon · 2 Correct · 1 Pour le piquant
 //   précision (dérivée) : précise = descripteur du vocabulaire ou signal O/S ; vague sinon. Le vague compte pour le
 //          grade et la base, mais : +1 seulement si au moins un des avis est précis ; que du vague → ≤ 3. Rien n'est refusé pour imprécision.
@@ -92,6 +93,7 @@ function derive(cultivarId, obs) {
   const hasStrong = positive.some((o) => o.signal === 'O' || o.signal === 'S');
   const precisePos = indepPos.filter((o) => o.precision === 'precise');
   const nPrecise = publishers(precisePos).size;
+  const nCultivar = publishers(indepPos.filter((o) => (o.scope || 'cultivar') === 'cultivar')).size;   // les sources d'espèce ne font pas le +1
 
   let grade;
   if (hasStrong) grade = 'A';
@@ -106,7 +108,7 @@ function derive(cultivarId, obs) {
   if (!positive.length && nNeg) score = 1;
   else if (grade !== 'E') {
     score = Math.max(...positive.map((o) => BASE[o.signal]));
-    if (nPos >= 3 && nPrecise >= 1) score += 1;             // le +1 demande au moins un avis précis parmi les trois
+    if (nCultivar >= 3 && nPrecise >= 1) score += 1;        // le +1 demande trois éditeurs parlant de ce cultivar, dont un précis
 
     score -= nNeg;
     score = Math.max(1, Math.min(5, score));
@@ -153,7 +155,7 @@ function derive(cultivarId, obs) {
 
   const missing = [];
   if (!hasStrong) missing.push('signal O ou S');
-  if (nPos < 3 && score !== null && score < 5 && positive.length) missing.push(`${3 - nPos} éditeur(s) indépendant(s) de plus pour +1`);
+  if (nCultivar < 3 && score !== null && score < 5 && positive.length) missing.push(`${3 - nCultivar} éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1`);
   if (!hasStrong && nPos >= 3 && score === 4) missing.push('un signal O ou S pour 5');
   if (!descriptors.length) missing.push('descripteurs aromatiques');
   if (nPos && !nPrecise) missing.push('un avis précis (arômes nommés) : les avis vagues plafonnent à 3');
@@ -175,9 +177,10 @@ for (const f of ev.lineageFallbacks || []) {
   if (byVariety.has(f.cultivarId)) continue;                 // la fiche a ses propres observations : le fallback s'efface
   const parent = results.find((r) => r.cultivarId === f.fromCultivarId);
   if (!parent) { err(`lineageFallback ${f.cultivarId} : parent ${f.fromCultivarId} sans observation`); continue; }
+  const inherited = parent.score === null ? null : Math.min(parent.score, 4);   // un score hérité n'est jamais « exceptionnel »
   results.push({
-    ...parent, cultivarId: f.cultivarId, estimated: true, estimatedFrom: f.fromCultivarId,
-    label: parent.label ? `Estimé — ${parent.label}` : null,
+    ...parent, cultivarId: f.cultivarId, estimated: true, estimatedFrom: f.fromCultivarId, score: inherited,
+    label: inherited ? `Estimé — ${LABELS[inherited]}` : null,
     why: `estimé d'après ${f.fromCultivarId} : ${parent.why}`,
     caveat: `${parent.caveat ? parent.caveat + ' ; ' : ''}aucune source propre à cette fiche, score hérité de ${f.fromCultivarId}`,
     observations: [], missing: ['une observation propre à cette fiche'],

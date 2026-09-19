@@ -27,3 +27,8 @@ Ce qu'on retient : Chinense vénézuélien sans piquant (≈ 500 SHU), tout l'ar
   · Droits : **inspiration seule (© 2026 TummelstaChili)**
   · Pages : fiche « Aji Jobito », « Chinense et baccatum sans piquant »
   · Ce qu'on y prend : Sweet and aromatic Venezuelan chili without heat - all the chinense flavor for beginners! ; 500 SHU annoncés ; Capsicum chinense ; extrait : « Aji Jobita is a rare and distinctive chili from Venezuela that offers all the wonderful aroma of Capsicum chinense – completely without the intense heat normally associated with this species. The variety originates from the Cumana region in Venezuela, specifically from the town of Mariguitar, where… »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Aji Jobito](https://chili-pepper.de/threads/aji-jobito.2218/) — Chili-Pepper.de, allemand, fil de forum (inspiration seule) : Bernd « süß und fruchtig, leicht nach chinense ».

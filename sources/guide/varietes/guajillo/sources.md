@@ -10,3 +10,8 @@ Ce qu'on retient : Le second piment séché du Mexique après l'ancho : mirasol 
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Guajillo (Mirasol) », « Piments doux à sécher et à moudre »
   · Ce qu'on y prend : résumé lu : « A guajillo chili or guajillo chile or chile guaco or mirasol chile is a landrace variety of the species Capsicum annuum with a mirasol chile fruit type. Mirasol is used to refer to the fresh pepper, and the term guajillo is used for the dry form, which is the second-most common dried chili in Mexican cuisine. The Mexican state of Zacatecas is one of the main producers of… »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Guajillo chili](https://en.wikipedia.org/wiki/Guajillo_chili) — Wikipédia, anglais (CC BY-SA 4.0) : « generally defined as sweet and somewhat fruity » ; carne adobada, pambazos, mole ; 2 500-5 000 SHU (forme séchée).

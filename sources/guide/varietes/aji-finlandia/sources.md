@@ -24,3 +24,9 @@ Jukka Kilpinen) ; elle indique seulement que Fatalii sélectionne cette lignée 
 fixer la forme idéale. Le lien avec la Finlande vient du nom de la variété et du pays d'exploitation du
 semencier (Fatalii Seeds), pas d'une déclaration explicite sur la page — à traiter comme une déduction, pas
 un fait sourcé.
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Aji Finlandia](https://chiliforum.hot-pain.de/threads/aji-finlandia.28996/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : oophag « mild fruchtig und lang anhaltend ».
+- [Entdeckung des Jahres / Flop des Jahres 2014](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2014.23127/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Pusztablume (flop) « Geschmack gar nicht meins ».

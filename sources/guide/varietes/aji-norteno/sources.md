@@ -10,3 +10,8 @@
     reprend plus vigoureusement la deuxième année si hivernée, fruits longs et fins de 8–10 cm légèrement
     froissés, portés en nombre, goût sucré et fruité avec une pointe de pomme verte, usage traditionnel péruvien
     en pâtes, salsas, marinades ou simplement haché sur poisson grillé, niveau de difficulté 1 (très facile).
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Aji Norteno](https://chiliforum.hot-pain.de/threads/aji-norteno.32331/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : sebastianblei « grüner Apfel, ohne Bitterkeit ».

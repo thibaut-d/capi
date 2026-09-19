@@ -14,3 +14,8 @@ Ce qu'on retient : Cascabel : petit piment rond mirasol séché qui « sonne » 
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Cascabel · Cascabella », « Piments doux à sécher et à moudre »
   · Ce qu'on y prend : résumé lu : « The cascabel chili, also known as the rattle chili, is one of the Mirasol cultivars of the species Capsicum annuum. The "rattle" and "bell" designations describe the tendency of loose seeds to rattle inside a dried cascabel when shaken. Fresh cascabel, which is 2–3 cm in diameter, is also known by the alias bola chili or chile bola. The pigmentation of the fresh chilis blends… »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Cascabel chili](https://en.wikipedia.org/wiki/Cascabel_chili) — Wikipédia, anglais (CC BY-SA 4.0) : « Toasted and ground, the cascabel has a nutty, smoky and slightly woody flavour » ; 1 500-2 500 SHU.

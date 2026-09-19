@@ -169,7 +169,9 @@ preuves par un script, avec un **grade** (état de la documentation, A-E) et une
   (`variant`). La réserve affiche « réputé séché, pas cru » quand la réputation vient du produit
   transformé, et « profil différent selon la forme » quand deux formes divergent — jamais une
   moyenne.
-- **Filiation** : une fiche sans observation peut afficher le score d'un proche parent, marqué
+- **Portée** : une source d'espèce ou de lignée (`scope`) compte pour le grade, jamais pour le +1,
+  réservé aux sources qui parlent du cultivar.
+- **Filiation** : une fiche sans observation peut afficher le score d'un proche parent (plafonné à 4), marqué
   `estimated: true` et « estimé d'après X » (`lineageFallbacks`) — oui pour les rocotos, non pour
   un profil d'espèce hétérogène (baccatum). Disparaît dès qu'une observation propre existe.
 - **Force (`heat`)** : pas de fichier de preuves — le score est une tranche de `chili.scovilleShu`

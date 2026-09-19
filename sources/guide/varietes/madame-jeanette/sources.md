@@ -13,3 +13,8 @@ Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/cont
   · Droits : **inspiration seule** (© Peperhof)
   · Pages : « Identité »
   · Ce qu'on y prend : forme rouge, *C. chinense*, 125 000–325 000 SHU, plant ≈ 1 m, 15 graines ; Peperhof vend aussi la jaune et deux croisements (× Devil's Tongue White, Serrano × Madame Jeanette).
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Madame Jeanette](https://en.wikipedia.org/wiki/Madame_Jeanette) — Wikipédia, anglais (CC BY-SA 4.0) : « Its flavour is described as fruity, with hints of mango and pineapple » ; « used in almost all facets of Surinamese cuisine » ; 125 000-325 000 SHU.

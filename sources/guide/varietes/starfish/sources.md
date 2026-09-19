@@ -22,3 +22,8 @@ Ce qu'on retient : L'étoile de mer brésilienne : bords non piquants au goût d
   · Droits : **inspiration seule (© 2026 TummelstaChili)**
   · Pages : fiche « Starfish (Brazilian Starfish) », « Chinense et baccatum sans piquant »
   · Ce qu'on y prend : Unique starfish-shaped chili from Brazil with fruity apple flavor - beautiful and delicious! ; 20 000 SHU annoncés ; Capsicum baccatum ; extrait : « Brazilian Starfish is one of the most visually striking chili varieties in existence, with fruits that look exactly like small starfish complete with distinct radiating ribs. This heirloom variety originates from Brazil where it has been cultivated for generations by traditional farmers who valued… »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Die Baccatum Liga (p. 3)](https://chiliforum.hot-pain.de/threads/die-baccatum-liga.24744/page-3) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Bluesman « Apfelgeschmack ».

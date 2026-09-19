@@ -14,3 +14,9 @@ Ce qu'on retient : Le piment rare de la Cañada d'Oaxaca, ≈ 1 850 SHU, notes d
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Chilhuacle Negro », « Piments doux à sécher et à moudre »
   · Ce qu'on y prend : résumé lu : « The chile huacle or chilhuacle pepper is a variety of Capsicum annuum produced in the Cañada region of Oaxaca, Mexico. Now one of the rarest chiles in Mexico, the chilhuacle is also one of the original peppers used in Oaxacan mole recipes, particularly mole negro but including other dishes such as chileajo, chanfaina, clemole and chile caldo. The chilhuacle pepper comes in… »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Chilhuacle](https://en.wikipedia.org/wiki/Chilhuacle) — Wikipédia, anglais (CC BY-SA 4.0) : « The most famous use for the chilhuacle is in mole negro » ; ~3 000 SHU ; formes negro, rojo, amarillo.
+- [Chilhuacle](https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/chilhuacle/) — Slow Food Foundation (Ark of Taste), anglais ; réutilisable sans modification, non commercial, citer la source : séché au soleil sur les pentes rocheuses « which contributes to their unique flavor characteristics » ; menacé par les viroses et les coûts.

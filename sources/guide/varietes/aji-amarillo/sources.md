@@ -48,3 +48,4 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 - [PepperScale — aji-amarillo](https://www.pepperscale.com/aji-amarillo/) — PepperScale, anglais, fiche variété (inspiration seule) : « a clean, sunny taste; hints of tropical fruit; and a slightly raisiny finish » ; 30 000-50 000 SHU.
 - [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Aji Amarillo — fruity notes ».
 Score dérivé passé à **5 A** (panel INIA + trois éditeurs indépendants).
+- [Suche Hilfe bei baccatum Sortenauswahl](https://chiliforum.hot-pain.de/threads/suche-hilfe-bei-baccatum-sortenauswahl.39594/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Andi_Reas « ohne Plazenta gut, mit waren sie mir zu seifig » (neutre).

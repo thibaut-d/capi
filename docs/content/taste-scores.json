@@ -63,7 +63,8 @@
         "obs-taste-aji-amarillo-wiki",
         "obs-taste-aji-amarillo-fatalii",
         "obs-taste-aji-amarillo-pepperscale",
-        "obs-taste-aji-amarillo-peppergeek"
+        "obs-taste-aji-amarillo-peppergeek",
+        "obs-taste-aji-amarillo-hotpain-auswahl"
       ],
       "missing": [],
       "estimated": false
@@ -93,7 +94,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -138,13 +139,13 @@
     {
       "cultivarId": "aji-cristal",
       "grade": "C",
-      "score": 3,
-      "label": "Bon",
+      "score": 2,
+      "label": "Correct",
       "signals": [
         "G"
       ],
-      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "why": "2 — Correct · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
       "descriptors": [],
       "freeDescriptors": [],
       "reputedForm": null,
@@ -152,15 +153,48 @@
       "precisePublishers": 0,
       "vaguePublishers": 1,
       "independentPublishers": 1,
-      "negativePublishers": 0,
+      "negativePublishers": 1,
       "observations": [
-        "obs-taste-aji-cristal-hotpain-2020"
+        "obs-taste-aji-cristal-hotpain-2020",
+        "obs-taste-aji-cristal-hotpain-auswahl-pos",
+        "obs-taste-aji-cristal-hotpain-auswahl-neg"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "aji-delight",
+      "grade": "C",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "G"
+      ],
+      "why": "2 — Correct · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
+      "descriptors": [
+        "sweet",
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-aji-delight-hotpain-pos",
+        "obs-taste-aji-delight-hotpain-neg"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -189,7 +223,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -216,13 +250,103 @@
       "negativePublishers": 1,
       "observations": [
         "obs-taste-aji-fantasy-cpde2019",
-        "obs-taste-aji-fantasy-hotpain-2020"
+        "obs-taste-aji-fantasy-hotpain-2020",
+        "obs-taste-aji-fantasy-hotpain-auswahl"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "aji-finlandia",
+      "grade": "C",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "G"
+      ],
+      "why": "2 — Correct · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
+      "descriptors": [
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-aji-finlandia-hotpain",
+        "obs-taste-aji-finlandia-hotpain-2014"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "aji-golden",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-golden-hotpain"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "aji-jobito",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Chili-Pepper.de (forum))",
+      "caveat": "une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-jobito-chilipepperde"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -261,7 +385,7 @@
         "obs-taste-aji-limo-fatalii"
       ],
       "missing": [
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -300,7 +424,65 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "aji-minas-gerais",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-minas-gerais-hotpain-2014"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "aji-norteno",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "apple"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-norteno-hotpain"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -329,7 +511,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -361,7 +543,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -395,7 +577,37 @@
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "anaheim",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru",
+      "descriptors": [
+        "sweet",
+        "smoky"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": "cooked",
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-anaheim-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -423,7 +635,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "3 éditeur(s) indépendant(s) de plus pour +1",
+        "3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques"
       ],
       "estimated": false
@@ -457,7 +669,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -470,23 +682,23 @@
         "P",
         "G"
       ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia, Slow Food Foundation (Ark of Taste)) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 0,
-      "vaguePublishers": 2,
-      "independentPublishers": 2,
+      "vaguePublishers": 3,
+      "independentPublishers": 3,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-beaver-dam-wiki",
-        "obs-taste-beaver-dam-hotpain-top10"
+        "obs-taste-beaver-dam-hotpain-top10",
+        "obs-taste-beaver-dam-ark"
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
@@ -515,7 +727,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
@@ -547,7 +759,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
       "estimated": false
@@ -579,11 +791,12 @@
         "obs-taste-bishops-crown-wiki",
         "obs-taste-bishops-crown-fatalii",
         "obs-taste-bishops-crown-hotpain-top10",
-        "obs-taste-bishops-crown-hotpain"
+        "obs-taste-bishops-crown-hotpain",
+        "obs-taste-bishops-crown-hotpain-liga"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -615,7 +828,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -642,9 +855,34 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "canoncito-new-mexico",
+      "grade": "E",
+      "score": null,
+      "label": null,
+      "signals": [],
+      "why": "non noté",
+      "caveat": "aucune source indépendante lue : non noté",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 0,
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-canoncito-ark"
+      ],
+      "missing": [
+        "signal O ou S",
+        "descripteurs aromatiques"
       ],
       "estimated": false
     },
@@ -674,7 +912,37 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "cascabel",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru",
+      "descriptors": [
+        "nutty",
+        "smoky"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": "dried",
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-cascabel-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -728,7 +996,37 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "chilhuacle-negro",
+      "grade": "B",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia, Slow Food Foundation (Ark of Taste))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé séché, pas cru",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": "dried",
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 2,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-chilhuacle-wiki",
+        "obs-taste-chilhuacle-ark"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
@@ -760,7 +1058,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -794,7 +1092,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -821,7 +1119,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
@@ -851,7 +1149,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "3 éditeur(s) indépendant(s) de plus pour +1",
+        "3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques"
       ],
       "estimated": false
@@ -917,7 +1215,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -1015,7 +1313,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
@@ -1049,6 +1347,36 @@
       "estimated": false
     },
     {
+      "cultivarId": "guajillo",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru",
+      "descriptors": [
+        "sweet",
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": "dried",
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-guajillo-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ],
+      "estimated": false
+    },
+    {
       "cultivarId": "guindilla-de-ibarra",
       "grade": "C",
       "score": 3,
@@ -1071,7 +1399,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
@@ -1142,7 +1470,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -1169,7 +1497,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "3 éditeur(s) indépendant(s) de plus pour +1",
+        "3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques"
       ],
       "estimated": false
@@ -1242,7 +1570,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -1305,7 +1633,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -1369,7 +1697,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
@@ -1405,7 +1733,8 @@
         "obs-taste-lemon-drop-fatalii",
         "obs-taste-lemon-drop-pepperscale",
         "obs-taste-lemon-drop-cpde2019",
-        "obs-taste-lemon-drop-hotpain-top10"
+        "obs-taste-lemon-drop-hotpain-top10",
+        "obs-taste-lemon-drop-hotpain-auswahl"
       ],
       "missing": [
         "signal O ou S",
@@ -1438,7 +1767,37 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "madame-jeanette",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "tropical"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-madame-jeanette-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -1466,7 +1825,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
@@ -1497,7 +1856,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -1526,7 +1885,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -1558,7 +1917,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -1613,7 +1972,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -1644,7 +2003,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -1675,7 +2034,7 @@
         "obs-taste-padron-hotpain-2020"
       ],
       "missing": [
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -1708,7 +2067,36 @@
         "obs-taste-piquillo-tradewinds"
       ],
       "missing": [
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "piri-piri",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": "cooked",
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-piri-piri-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
       "estimated": false
     },
@@ -1798,7 +2186,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
@@ -1811,9 +2199,10 @@
       "label": "Très bon",
       "signals": [
         "S",
-        "P"
+        "P",
+        "G"
       ],
-      "why": "4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia)",
+      "why": "4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
       "caveat": null,
       "descriptors": [
         "cucumber",
@@ -1824,28 +2213,30 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 2,
-      "vaguePublishers": 0,
-      "independentPublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-rocoto-wiki",
-        "obs-taste-rocoto-inia"
+        "obs-taste-rocoto-inia",
+        "obs-taste-rocoto-canario-hotpain-2014"
       ],
       "missing": [
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
     {
-      "cultivarId": "rocoto-mini-red",
+      "cultivarId": "rocoto-cap-1492",
       "grade": "A",
       "score": 4,
       "label": "Estimé — Très bon",
       "signals": [
         "S",
-        "P"
+        "P",
+        "G"
       ],
-      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia)",
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
       "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
       "descriptors": [
         "cucumber",
@@ -1856,8 +2247,132 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 2,
-      "vaguePublishers": 0,
-      "independentPublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
+      "negativePublishers": 0,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimated": true,
+      "estimatedFrom": "rocoto-canario"
+    },
+    {
+      "cultivarId": "rocoto-de-seda",
+      "grade": "A",
+      "score": 4,
+      "label": "Estimé — Très bon",
+      "signals": [
+        "S",
+        "P",
+        "G"
+      ],
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "descriptors": [
+        "cucumber",
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
+      "negativePublishers": 0,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimated": true,
+      "estimatedFrom": "rocoto-canario"
+    },
+    {
+      "cultivarId": "rocoto-m2",
+      "grade": "A",
+      "score": 4,
+      "label": "Estimé — Très bon",
+      "signals": [
+        "S",
+        "P",
+        "G"
+      ],
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "descriptors": [
+        "cucumber",
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
+      "negativePublishers": 0,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimated": true,
+      "estimatedFrom": "rocoto-canario"
+    },
+    {
+      "cultivarId": "rocoto-manzano",
+      "grade": "A",
+      "score": 4,
+      "label": "Estimé — Très bon",
+      "signals": [
+        "S",
+        "P",
+        "G"
+      ],
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "descriptors": [
+        "cucumber",
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
+      "negativePublishers": 0,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimated": true,
+      "estimatedFrom": "rocoto-canario"
+    },
+    {
+      "cultivarId": "rocoto-mini-red",
+      "grade": "A",
+      "score": 4,
+      "label": "Estimé — Très bon",
+      "signals": [
+        "S",
+        "P",
+        "G"
+      ],
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "descriptors": [
+        "cucumber",
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
       "negativePublishers": 0,
       "observations": [],
       "missing": [
@@ -1873,9 +2388,10 @@
       "label": "Estimé — Très bon",
       "signals": [
         "S",
-        "P"
+        "P",
+        "G"
       ],
-      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia)",
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
       "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
       "descriptors": [
         "cucumber",
@@ -1886,8 +2402,8 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 2,
-      "vaguePublishers": 0,
-      "independentPublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
       "negativePublishers": 0,
       "observations": [],
       "missing": [
@@ -1903,9 +2419,10 @@
       "label": "Estimé — Très bon",
       "signals": [
         "S",
-        "P"
+        "P",
+        "G"
       ],
-      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia)",
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
       "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
       "descriptors": [
         "cucumber",
@@ -1916,8 +2433,70 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 2,
-      "vaguePublishers": 0,
-      "independentPublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
+      "negativePublishers": 0,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimated": true,
+      "estimatedFrom": "rocoto-canario"
+    },
+    {
+      "cultivarId": "rocoto-peru",
+      "grade": "A",
+      "score": 4,
+      "label": "Estimé — Très bon",
+      "signals": [
+        "S",
+        "P",
+        "G"
+      ],
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "descriptors": [
+        "cucumber",
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
+      "negativePublishers": 0,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimated": true,
+      "estimatedFrom": "rocoto-canario"
+    },
+    {
+      "cultivarId": "rocoto-san-isidro",
+      "grade": "A",
+      "score": 4,
+      "label": "Estimé — Très bon",
+      "signals": [
+        "S",
+        "P",
+        "G"
+      ],
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "descriptors": [
+        "cucumber",
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
       "negativePublishers": 0,
       "observations": [],
       "missing": [
@@ -1933,9 +2512,10 @@
       "label": "Estimé — Très bon",
       "signals": [
         "S",
-        "P"
+        "P",
+        "G"
       ],
-      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia)",
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
       "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
       "descriptors": [
         "cucumber",
@@ -1946,8 +2526,39 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 2,
-      "vaguePublishers": 0,
-      "independentPublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
+      "negativePublishers": 0,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimated": true,
+      "estimatedFrom": "rocoto-canario"
+    },
+    {
+      "cultivarId": "rocoto-vasco-strain",
+      "grade": "A",
+      "score": 4,
+      "label": "Estimé — Très bon",
+      "signals": [
+        "S",
+        "P",
+        "G"
+      ],
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "descriptors": [
+        "cucumber",
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
       "negativePublishers": 0,
       "observations": [],
       "missing": [
@@ -2026,7 +2637,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
@@ -2062,7 +2673,36 @@
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "starfish",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "apple"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-starfish-hotpain-liga"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -2096,7 +2736,8 @@
         "obs-taste-sugar-rush-peach-fatalii",
         "obs-taste-sugar-rush-peach-peppergeek-list",
         "obs-taste-sugar-rush-peach-hotpain",
-        "obs-taste-sugar-rush-peach-chilipepperde"
+        "obs-taste-sugar-rush-peach-chilipepperde",
+        "obs-taste-sugar-rush-peach-hotpain-auswahl"
       ],
       "missing": [
         "signal O ou S",
@@ -2127,7 +2768,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
@@ -2162,7 +2803,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -2194,7 +2835,38 @@
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "trepadeira-werner",
+      "grade": "C",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "G"
+      ],
+      "why": "2 — Correct · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-trepadeira-hotpain-auswahl",
+        "obs-taste-trepadeira-hotpain-2014",
+        "obs-taste-trepadeira-hotpain-liga"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
       "estimated": false
     },
@@ -2224,7 +2896,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -2260,7 +2932,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -2295,7 +2967,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     }

@@ -12,3 +12,10 @@
 
 ## Images
 - Aucune photo Wikimedia Commons trouvée pour cette variété dans le budget de recherche imparti. Les photos des fiches Fatalii Seeds et Baker Creek sont sous copyright de leurs sites respectifs, inspiration seule.
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Suche Hilfe bei baccatum Sortenauswahl](https://chiliforum.hot-pain.de/threads/suche-hilfe-bei-baccatum-sortenauswahl.39594/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : timmey « hat einen ganz eigenen Geschmack (mag auch nicht jeder) ».
+- [Entdeckung des Jahres / Flop des Jahres 2014](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2014.23127/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Kanoni, Feuerkopf (flop) « wirkt fast wie künstlich parfümiert ».
+- [Die Baccatum Liga (p. 3)](https://chiliforum.hot-pain.de/threads/die-baccatum-liga.24744/page-3) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Bluesman « Sehr aromatisch … in meine Liste als No1 » — la variété qui divise le plus.
