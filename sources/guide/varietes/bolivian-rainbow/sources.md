@@ -13,3 +13,13 @@ Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/cont
   · Droits : **inspiration seule** (© 2024 Sea Spring Farm)
   · Pages : « Cultiver derrière une baie vitrée », « Choisir son pot »
   · Ce qu'on y prend : « beastly hot and stunningly beautiful », ≈ 62 000 SHU annoncés ; petit buisson, feuilles et fleurs violettes ; sans tuteur en pot de 1–3 L, plus gros pot = plus gros plant ; « sunny windowsills and conservatories » ; ≈ 15 graines.
+
+<!-- window-production:start -->
+
+## Production derrière une fenêtre sans LED ⌂
+
+Candidat **secondaire** de l'axe `WINDOW_NATURAL_LIGHT_PRODUCTION` ([window-production-notes.md](../../../../docs/content/window-production-notes.md) § 7) — état de la documentation : **D**, pas une note. recommandés (Mayachili, hot-pain 7960) pour balcon et fenêtre, sans expérience.
+
+Aucune observation derrière une fenêtre dans le corpus : la variété est ici comme **candidate** (grade D : plausibilité horticole — compacte, précoce, petits fruits), pas comme variété documentée. Pas de bloc `evidence.windowProduction` tant qu'aucune observation A-C n'existe ; le moteur dérive la plausibilité des traits et l'écran affiche « estimé ».
+
+<!-- window-production:end -->

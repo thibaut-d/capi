@@ -2,9 +2,9 @@
 sans LED » de chaque variété qui a des observations dans docs/content/window-production-evidence.json.
 
 Idempotent : la section est délimitée par des balises et remplacée à chaque exécution. Crée le
-dossier, un readme.md minimal (même format que scripts/build-guide-tree.mjs) et un sources.md si la
-variété est dans la shortlist et n'a pas encore de dossier. Les candidats secondaires ne reçoivent la
-section que si leur dossier existe déjà.
+dossier, un readme.md minimal (même format que scripts/build-guide-tree.mjs) et un sources.md pour
+chaque variété de la shortlist, chaque candidat secondaire et chaque case study (champ `slugs` du
+JSON), même sans observation : la fin du guide liste toutes les variétés disponibles.
 
 Usage : python scripts/window-evidence-variety-sources.py
 """
@@ -81,12 +81,25 @@ def section(entry, obs, kind):
                      f"{' → '.join(EVENTS[k] for k in entry['bestChain']) if entry['bestChain'] else 'aucune'} ; "
                      f"hiver : {WINTER[entry['winterEvidence']]}.")
         lines += ['', f"**Réserve à recopier avec le grade :** {entry['caveat']}", '']
+    
+    elif kind == 'caseStudy':
+        lines.append(f"**Case study / preuve propre à un génotype** de l'axe `WINDOW_NATURAL_LIGHT_PRODUCTION` ([window-production-notes.md](../../../../docs/content/window-production-notes.md) § 8) — "
+                     f"exclu de la shortlist : {entry['note']}")
+        lines.append('')
     else:
         lines.append(f"Candidat **secondaire** de l'axe `WINDOW_NATURAL_LIGHT_PRODUCTION` ([window-production-notes.md](../../../../docs/content/window-production-notes.md) § 7) — "
                      f"état de la documentation : **{entry['documentationState']}**, pas une note." + (f" {entry['note']}." if entry.get('note') else ''))
         lines.append('')
+    ids = entry.get('observationIds') or []
+    if not ids:
+        lines.append(f"Aucune observation derrière une fenêtre dans le corpus : la variété est ici comme **candidate** (grade "
+                     f"{entry.get('documentationState', 'D')} : {'recommandation de producteur ou de cultivateur expérimenté' if entry.get('documentationState') == 'C' else 'plausibilité horticole — compacte, précoce, petits fruits'}), "
+                     f"pas comme variété documentée. Pas de bloc `evidence.windowProduction` tant qu'aucune observation A-C n'existe ; "
+                     f"le moteur dérive la plausibilité des traits et l'écran affiche « estimé ».")
+        lines += ['', END]
+        return '\n'.join(lines)
     lines.append("Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../docs/content/variety-card-structure.md)) : "
-                 f"`grade` = {entry['documentationState']}, `observations` = {', '.join('`' + i + '`' for i in entry['observationIds'])}.")
+                 f"`grade` = {entry.get('documentationState', 'B')}, `observations` = {', '.join('`' + i + '`' for i in ids)}.")
     lines += ['', '### Observations', '']
     for o in obs:
         neg = ' — **contre-exemple**' if o.get('negative') else ''
@@ -134,20 +147,14 @@ def upsert(slug, text, create_ok, title):
     return status
 
 
-for entry in d['shortlist']:
-    slug = SLUGS.get(entry['cultivarId'], entry['cultivarId'])
-    obs = [obs_by_id[i] for i in entry['observationIds']]
-    print(slug, '->', upsert(slug, section(entry, obs, 'shortlist'), True, entry['cultivar']))
+def run(entries, kind):
+    for entry in entries:
+        ids = entry.get('observationIds') or []
+        obs = [obs_by_id[i] for i in ids]
+        for slug in entry['slugs']:
+            print(slug, '->', upsert(slug, section(entry, obs, kind), True, entry['cultivar']))
 
-for entry in d['secondaryCandidates']:
-    ids = entry.get('observationIds') or []
-    if not ids:
-        continue
-    cids = {obs_by_id[i].get('cultivarId') for i in ids} - {None}
-    if len(cids) != 1:
-        continue
-    slug = SLUGS.get(next(iter(cids)), next(iter(cids)))
-    obs = [obs_by_id[i] for i in ids]
-    r = upsert(slug, section(entry, obs, 'secondary'), False, entry['cultivar'])
-    if not r.startswith('skip'):
-        print(slug, '->', r)
+
+run(d['shortlist'], 'shortlist')
+run(d['secondaryCandidates'], 'secondary')
+run(d['caseStudies'], 'caseStudy')

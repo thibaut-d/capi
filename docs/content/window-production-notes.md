@@ -461,8 +461,10 @@ Conservées comme hypothèses, chacune avec ce qui la soutient et ce qui manque 
   dossier `sources/guide/varietes/<slug>/sources.md`, générée depuis le JSON par
   `scripts/window-evidence-variety-sources.py` (à relancer après toute mise à jour des données) :
   grade, chaîne, réserve, observations et sources — c'est ce que l'agent qui rédige la fiche
-  recopie dans `evidence.windowProduction`. Les douze de la shortlist ont un dossier ; les
-  secondaires seulement si leur dossier existait déjà.
+  recopie dans `evidence.windowProduction`. **Toutes** les variétés de l'axe ont un dossier — les
+  douze de la shortlist, les 46 candidats secondaires et le case study (champ `slugs` du JSON) —
+  y compris celles sans observation, qui portent alors un paragraphe « candidate, pas documentée » :
+  la fin du guide liste toutes les variétés disponibles.
 - Les deux pages « baie vitrée » portent une section **« Les limites, dites franchement »** :
   une douzaine de variétés documentées seulement, presque toutes à petits fruits et souvent chez un
   seul cultivateur ; tout dépend de la fenêtre (orientation, heures de soleil direct, latitude,

@@ -25,3 +25,13 @@ Ce qu'on retient : Baccatum précoce pour climats tempérés, « mild, super tas
   · Droits : **inspiration seule (© 2026 TummelstaChili)**
   · Pages : fiche « Champion », « Chinense et baccatum sans piquant »
   · Ce qu'on y prend : Mild baccatum variety with fruity flavor – early maturing and perfect for temperate climates! ; 7 500 SHU annoncés ; Capsicum baccatum ; extrait : « Champion is a chili that truly lives up to its name by being a master at maturing early in temperate climates where many other baccatum varieties might struggle. The variety belongs to the species Capsicum baccatum , a species originating in South America’s Andes region where it has been an… »
+
+<!-- window-production:start -->
+
+## Production derrière une fenêtre sans LED ⌂
+
+Candidat **secondaire** de l'axe `WINDOW_NATURAL_LIGHT_PRODUCTION` ([window-production-notes.md](../../../../docs/content/window-production-notes.md) § 7) — état de la documentation : **D**, pas une note.
+
+Aucune observation derrière une fenêtre dans le corpus : la variété est ici comme **candidate** (grade D : plausibilité horticole — compacte, précoce, petits fruits), pas comme variété documentée. Pas de bloc `evidence.windowProduction` tant qu'aucune observation A-C n'existe ; le moteur dérive la plausibilité des traits et l'écran affiche « estimé ».
+
+<!-- window-production:end -->
