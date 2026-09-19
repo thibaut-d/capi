@@ -44,3 +44,8 @@ Ce qu'on retient : La corne de taureau italienne : fruits de 20-25 cm, chair ép
   · Droits : **inspiration seule (© 2026 TummelstaChili)**
   · Pages : fiche « Corno di Toro (Rosso, Giallo, Chocolat) », « Piments doux à rôtir et à farcir »
   · Ce qu'on y prend : Italian bull horn pepper with zero heat – sweet flavor and thick, juicy flesh for grilling! ; 250 SHU annoncés ; Capsicum annuum
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : trekkinggips le met dans son top 10 (« Corno di Torro »).

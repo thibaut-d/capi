@@ -30,3 +30,5 @@ productive et haute. Lignée : même famille que Sugar Rush Amarillo / Cream / S
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Sugar Rush — Sweet and fruity ».
 (la liste ne précise pas la forme ; même éditeur que la fiche dédiée déjà comptée).
+- [Sugar Rush Peach](https://chiliforum.hot-pain.de/threads/sugar-rush-peach.34460/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Oswin « fruchtiger leicht an chinensen erinnernder Geschmack ».
+- [Sugar Rush Peach](https://chili-pepper.de/threads/sugar-rush-peach.2283/) — Chili-Pepper.de, allemand, fil de forum (inspiration seule) : D.B. « Super Aroma, erinnert wirklich an Pfirsich! » ; mph « fruchtig-süßer Geschmack bei mittlerer Schärfe ».

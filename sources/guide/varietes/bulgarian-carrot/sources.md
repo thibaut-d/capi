@@ -30,3 +30,8 @@ Hot Wax au rouge ; hauteur 45-60 cm (compact, bon en pot) ; SHU 5 000-30 000 (la
 fort ») ; le trait « climat frais » vient des semenciers du nord (Fedco, Frosty Garden déjà cité) mais
 Kokopelli conseille l'abri en climat frais et Renee's exige 13 °C la nuit : « précoce » oui, « tolérant
 aux nuits fraîches » non documenté.
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [2019: Welche Sorten waren Top und welche ein Flop?](https://chili-pepper.de/threads/2019-welche-sorten-waren-top-und-welche-ein-flop.1237/) — Chili-Pepper.de, allemand, fil de forum (inspiration seule) : TDD3 (top) « Lecker, knackig, mittlere Schärfe ».

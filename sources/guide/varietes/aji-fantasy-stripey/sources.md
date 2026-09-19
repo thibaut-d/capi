@@ -21,3 +21,8 @@ Note : la fiche produit Fatalii Seeds confirme que l'Aji Fantasy Stripey est bie
 sélectionneur finlandais Mr. Fatalii, comme le supposaient les fiches brouillon ; elle ne donne toutefois pas
 le nom civil (Jukka Kilpinen) ni de biographie du sélectionneur — aucune source fiable trouvée pour ce point
 dans le budget de recherche imparti.
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [2019: Welche Sorten waren Top und welche ein Flop?](https://chili-pepper.de/threads/2019-welche-sorten-waren-top-und-welche-ein-flop.1237/) — Chili-Pepper.de, allemand, fil de forum (inspiration seule) : TDD3 (top) « Aji Fantasy — Lecker, hoher Ertrag, tolles weißes cremefarbenes Aussehen » (forme crème de la lignée, pas la Stripey).

@@ -18,3 +18,8 @@ Ce qu'on retient : Le poblano qui mûrit brun-chocolat, séché en mulato pour l
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Mulato (Ancho Mulato · Mulato Isleño) », « Piments doux à sécher et à moudre »
   · Ce qu'on y prend : résumé lu : « The mulato pepper is the dried form of a variety of the poblano pepper. Mulatos are poblanos that ripen to a dark brown when fully mature. Other poblano varieties ripen to a red color, are harvested somewhat earlier, and when dried are called ancho peppers. »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [2019: Welche Sorten waren Top und welche ein Flop?](https://chili-pepper.de/threads/2019-welche-sorten-waren-top-und-welche-ein-flop.1237/) — Chili-Pepper.de, allemand, fil de forum (inspiration seule) : Papadopulus (top) « Mulato Isleno — braune c. Annuum … Kakao-Geschmack ».

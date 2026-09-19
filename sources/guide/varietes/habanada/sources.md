@@ -49,3 +49,4 @@ Ce qu'on retient : L'habanero sans piquant de Michael Mazourek (Cornell, 2007-20
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Habanada](https://en.wikipedia.org/wiki/Habanada) — Wikipédia, anglais (CC BY-SA 4.0) : « It keeps the floral, fruity aroma of the habanero but has effectively no pungency ».
 - [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Habanada — Sweet and floral (similar to habanero) ».
+- [2019: Welche Sorten waren Top und welche ein Flop?](https://chili-pepper.de/threads/2019-welche-sorten-waren-top-und-welche-ein-flop.1237/) — Chili-Pepper.de, allemand, fil de forum (inspiration seule) : Papadopulus (top) « große, hübsch orangene c. Chinense mit Maximum Aroma und Null Schärfe ».

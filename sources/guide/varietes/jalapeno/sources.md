@@ -22,3 +22,4 @@ Score dérivé **4 B** (deux sources indépendantes concordantes).
 
 - [Jalapeño](https://en.wikipedia.org/wiki/Jalape%C3%B1o) — Wikipédia, anglais (CC BY-SA 4.0) : « In Mexico, jalapeños are used in many forms such as in salsa, pico de gallo, or grilled jalapeños » ; « Chipotles are smoked ripe jalapeños » ; 4 000-8 500 SHU ; nom de Xalapa (conserve inventée par Vicente Jiménez), pas cultivé là-bas.
 - [Jalapeño Peppers](https://www.pepperscale.com/jalapeno-peppers/) — PepperScale, anglais (inspiration seule) : vert « Bright, grassy, and vegetal, with a faint bitterness and a crisp snap » ; rouge « sweetens, rounds out, and sheds most of its bitter edge » ; 2 500-8 000 SHU.
+- [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : une forme de jalapeño (Early, Concho, Purple, brown) dans cinq top 10.

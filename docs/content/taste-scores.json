@@ -6,6 +6,31 @@
   "rule": "scores.taste = ce fichier ; ne jamais éditer à la main",
   "scores": [
     {
+      "cultivarId": "7-pot-bubblegum",
+      "grade": "C",
+      "score": 1,
+      "label": "Pour le piquant",
+      "signals": [],
+      "why": "1 — Pour le piquant · avis négatif seulement (Chili-Pepper.de (forum))",
+      "caveat": "un seul avis indépendant, négatif (Chili-Pepper.de (forum))",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 0,
+      "independentPublishers": 0,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-7-pot-bubblegum-cpde2019"
+      ],
+      "missing": [
+        "signal O ou S",
+        "descripteurs aromatiques"
+      ],
+      "estimated": false
+    },
+    {
       "cultivarId": "aji-amarillo",
       "grade": "A",
       "score": 5,
@@ -138,6 +163,35 @@
       "estimated": false
     },
     {
+      "cultivarId": "aji-fantasy-stripey",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Chili-Pepper.de (forum))",
+      "caveat": "une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-fantasy-cpde2019"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ],
+      "estimated": false
+    },
+    {
       "cultivarId": "aji-limo",
       "grade": "A",
       "score": 4,
@@ -246,14 +300,15 @@
     },
     {
       "cultivarId": "aji-pineapple",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
-        "E"
+        "E",
+        "G"
       ],
-      "why": "3 — Bon · site spécialisé (Pepper Geek)",
-      "caveat": "une seule source indépendante (Pepper Geek) ; pas de panel ni d'appellation",
+      "why": "3 — Bon · site spécialisé (Pepper Geek) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "fruity",
         "floral"
@@ -262,15 +317,16 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 1,
-      "vaguePublishers": 0,
-      "independentPublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-aji-pineapple-peppergeek"
+        "obs-taste-aji-pineapple-peppergeek",
+        "obs-taste-aji-pineapple-hotpain-top10"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "1 éditeur(s) indépendant(s) de plus pour +1"
       ],
       "estimated": false
     },
@@ -339,14 +395,15 @@
     },
     {
       "cultivarId": "bahamian-goat",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
-        "E"
+        "E",
+        "G"
       ],
-      "why": "3 — Bon · site spécialisé (Pepper Geek)",
-      "caveat": "une seule source indépendante (Pepper Geek) ; pas de panel ni d'appellation",
+      "why": "3 — Bon · site spécialisé (Pepper Geek) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "fruity",
         "citrus",
@@ -356,42 +413,45 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 1,
-      "vaguePublishers": 0,
-      "independentPublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-bahamian-goat-peppergeek"
+        "obs-taste-bahamian-goat-peppergeek",
+        "obs-taste-bahamian-goat-hotpain-top10"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "1 éditeur(s) indépendant(s) de plus pour +1"
       ],
       "estimated": false
     },
     {
       "cultivarId": "beaver-dam",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
-        "P"
+        "P",
+        "G"
       ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
-      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 0,
-      "vaguePublishers": 1,
-      "independentPublishers": 1,
+      "vaguePublishers": 2,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-beaver-dam-wiki"
+        "obs-taste-beaver-dam-wiki",
+        "obs-taste-beaver-dam-hotpain-top10"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "1 éditeur(s) indépendant(s) de plus pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
@@ -459,14 +519,15 @@
     },
     {
       "cultivarId": "bishops-crown",
-      "grade": "D",
-      "score": 2,
-      "label": "Correct",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
       "signals": [
+        "G",
         "V"
       ],
-      "why": "2 — Correct · semencier (Fatalii Seeds)",
-      "caveat": "seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine",
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum)) · semencier (Fatalii Seeds)",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
       "descriptors": [
         "sweet",
         "apple"
@@ -475,16 +536,18 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 0,
-      "vaguePublishers": 0,
-      "independentPublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-bishops-crown-wiki",
-        "obs-taste-bishops-crown-fatalii"
+        "obs-taste-bishops-crown-fatalii",
+        "obs-taste-bishops-crown-hotpain-top10"
       ],
       "missing": [
         "signal O ou S",
-        "3 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
       "estimated": false
     },
@@ -517,6 +580,35 @@
       "missing": [
         "signal O ou S",
         "2 éditeur(s) indépendant(s) de plus pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "bulgarian-carrot",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Chili-Pepper.de (forum))",
+      "caveat": "une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-bulgarian-carrot-cpde2019"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
       "estimated": false
     },
@@ -638,14 +730,15 @@
     },
     {
       "cultivarId": "corno-di-toro",
-      "grade": "D",
-      "score": 2,
-      "label": "Correct",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
       "signals": [
+        "G",
         "V"
       ],
-      "why": "2 — Correct · semencier (Association Kokopelli)",
-      "caveat": "seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine",
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum)) · semencier (Association Kokopelli)",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
       "descriptors": [
         "sweet"
       ],
@@ -653,15 +746,46 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 0,
-      "vaguePublishers": 0,
-      "independentPublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-corno-di-toro-kokopelli"
+        "obs-taste-corno-di-toro-kokopelli",
+        "obs-taste-corno-di-toro-hotpain-top10"
       ],
       "missing": [
         "signal O ou S",
-        "3 éditeur(s) indépendant(s) de plus pour +1"
+        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "criolla-sella",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-criolla-sella-hotpain-top10"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
       "estimated": false
     },
@@ -766,10 +890,11 @@
       "label": "Exceptionnel",
       "signals": [
         "O",
-        "P"
+        "P",
+        "G"
       ],
-      "why": "5 — Exceptionnel · cahier des charges officiel (EUR-Lex (document unique AOP)) · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Wikipédia)",
-      "caveat": "réputé séché, pas cru",
+      "why": "5 — Exceptionnel · cahier des charges officiel (EUR-Lex (document unique AOP)) · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": null,
       "descriptors": [
         "fruity",
         "smoky",
@@ -778,16 +903,17 @@
         "berry"
       ],
       "freeDescriptors": [],
-      "reputedForm": "dried",
+      "reputedForm": null,
       "variants": [],
       "precisePublishers": 3,
-      "vaguePublishers": 0,
-      "independentPublishers": 3,
+      "vaguePublishers": 1,
+      "independentPublishers": 4,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-espelette-eurlex",
         "obs-taste-espelette-ark",
-        "obs-taste-espelette-wiki"
+        "obs-taste-espelette-wiki",
+        "obs-taste-espelette-hotpain-top10"
       ],
       "missing": [],
       "estimated": false
@@ -799,10 +925,11 @@
       "label": "Très bon",
       "signals": [
         "P",
-        "E"
+        "E",
+        "G"
       ],
-      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale)",
-      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "fruity",
         "citrus",
@@ -813,16 +940,17 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 2,
-      "vaguePublishers": 0,
-      "independentPublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-fatalii-wiki",
-        "obs-taste-fatalii-pepperscale"
+        "obs-taste-fatalii-pepperscale",
+        "obs-taste-fatalii-hotpain-top10"
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "un signal O ou S pour 5"
       ],
       "estimated": false
     },
@@ -916,10 +1044,11 @@
       "label": "Très bon",
       "signals": [
         "P",
-        "E"
+        "E",
+        "G"
       ],
-      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (Pepper Geek)",
-      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (Pepper Geek) · cultivateur (Chili-Pepper.de (forum))",
+      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "floral",
         "fruity",
@@ -929,16 +1058,17 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 2,
-      "vaguePublishers": 0,
-      "independentPublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-habanada-wiki",
-        "obs-taste-habanada-peppergeek"
+        "obs-taste-habanada-peppergeek",
+        "obs-taste-habanada-cpde2019"
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "un signal O ou S pour 5"
       ],
       "estimated": false
     },
@@ -1081,10 +1211,11 @@
       "label": "Très bon",
       "signals": [
         "P",
-        "E"
+        "E",
+        "G"
       ],
-      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale)",
-      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "vegetal",
         "sweet"
@@ -1093,16 +1224,17 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 1,
-      "vaguePublishers": 1,
-      "independentPublishers": 2,
+      "vaguePublishers": 2,
+      "independentPublishers": 3,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-jalapeno-wiki",
-        "obs-taste-jalapeno-pepperscale"
+        "obs-taste-jalapeno-pepperscale",
+        "obs-taste-jalapeno-hotpain-top10"
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "un signal O ou S pour 5"
       ],
       "estimated": false
     },
@@ -1142,10 +1274,11 @@
       "label": "Très bon",
       "signals": [
         "P",
-        "E"
+        "E",
+        "G"
       ],
-      "why": "4 — Très bon · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Wikipédia) · site spécialisé (PepperScale, Pepper Geek)",
-      "caveat": "4 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Wikipédia) · site spécialisé (PepperScale, Pepper Geek) · cultivateur (Chili-Pepper.de (forum))",
+      "caveat": "5 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "sweet",
         "fruity",
@@ -1155,14 +1288,15 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 3,
-      "vaguePublishers": 1,
-      "independentPublishers": 4,
+      "vaguePublishers": 2,
+      "independentPublishers": 5,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-jimmy-nardello-ark",
         "obs-taste-jimmy-nardello-pepperscale",
         "obs-taste-jimmy-nardello-wiki",
-        "obs-taste-jimmy-nardello-peppergeek"
+        "obs-taste-jimmy-nardello-peppergeek",
+        "obs-taste-jimmy-nardello-cpde2019"
       ],
       "missing": [
         "signal O ou S",
@@ -1207,10 +1341,11 @@
       "signals": [
         "P",
         "E",
+        "G",
         "V"
       ],
-      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale) · semencier (Fatalii Seeds)",
-      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale) · cultivateur (Chili-Pepper.de (forum), Hot-Pain.de (forum)) · semencier (Fatalii Seeds)",
+      "caveat": "4 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "citrus",
         "sweet",
@@ -1219,18 +1354,20 @@
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 2,
-      "vaguePublishers": 0,
-      "independentPublishers": 2,
+      "precisePublishers": 3,
+      "vaguePublishers": 1,
+      "independentPublishers": 4,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-lemon-drop-wiki",
         "obs-taste-lemon-drop-fatalii",
-        "obs-taste-lemon-drop-pepperscale"
+        "obs-taste-lemon-drop-pepperscale",
+        "obs-taste-lemon-drop-cpde2019",
+        "obs-taste-lemon-drop-hotpain-top10"
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "un signal O ou S pour 5"
       ],
       "estimated": false
     },
@@ -1315,6 +1452,35 @@
       "negativePublishers": 0,
       "observations": [
         "obs-taste-marconi-peppergeek"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "mulato",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Chili-Pepper.de (forum))",
+      "caveat": "une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "chocolate"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-mulato-cpde2019"
       ],
       "missing": [
         "signal O ou S",
@@ -1439,10 +1605,11 @@
       "score": 4,
       "label": "Très bon",
       "signals": [
-        "O"
+        "O",
+        "G"
       ],
-      "why": "4 — Très bon · cahier des charges officiel (EUR-Lex (document unique AOP))",
-      "caveat": "un seul éditeur indépendant (EUR-Lex (document unique AOP)), même s'il est de premier rang",
+      "why": "4 — Très bon · cahier des charges officiel (EUR-Lex (document unique AOP)) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": null,
       "descriptors": [
         "sweet"
       ],
@@ -1450,14 +1617,15 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 1,
-      "vaguePublishers": 0,
-      "independentPublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-padron-eurlex"
+        "obs-taste-padron-eurlex",
+        "obs-taste-padron-hotpain-top10"
       ],
       "missing": [
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "1 éditeur(s) indépendant(s) de plus pour +1"
       ],
       "estimated": false
     },
@@ -1849,15 +2017,16 @@
     },
     {
       "cultivarId": "sugar-rush-peach",
-      "grade": "C",
-      "score": 3,
-      "label": "Bon",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
       "signals": [
         "E",
+        "G",
         "V"
       ],
-      "why": "3 — Bon · site spécialisé (Pepper Geek) · semencier (Fatalii Seeds)",
-      "caveat": "une seule source indépendante (Pepper Geek) ; pas de panel ni d'appellation",
+      "why": "4 — Très bon · site spécialisé (Pepper Geek) · cultivateur (Hot-Pain.de (forum), Chili-Pepper.de (forum)) · semencier (Fatalii Seeds)",
+      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "sweet",
         "fruity",
@@ -1867,18 +2036,20 @@
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 1,
+      "precisePublishers": 3,
       "vaguePublishers": 0,
-      "independentPublishers": 1,
+      "independentPublishers": 3,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-sugar-rush-peach-peppergeek",
         "obs-taste-sugar-rush-peach-fatalii",
-        "obs-taste-sugar-rush-peach-peppergeek-list"
+        "obs-taste-sugar-rush-peach-peppergeek-list",
+        "obs-taste-sugar-rush-peach-hotpain",
+        "obs-taste-sugar-rush-peach-chilipepperde"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "un signal O ou S pour 5"
       ],
       "estimated": false
     },
@@ -2008,33 +2179,37 @@
     },
     {
       "cultivarId": "trinidad-perfume",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
-        "E"
+        "E",
+        "G"
       ],
-      "why": "3 — Bon · site spécialisé (Chili Pepper Madness)",
-      "caveat": "une seule source indépendante (Chili Pepper Madness) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru",
+      "why": "3 — Bon · site spécialisé (Chili Pepper Madness) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "citrus",
         "smoky",
         "tropical",
-        "melon"
+        "melon",
+        "fruity"
       ],
       "freeDescriptors": [],
-      "reputedForm": "cooked",
+      "reputedForm": null,
       "variants": [],
-      "precisePublishers": 1,
+      "precisePublishers": 2,
       "vaguePublishers": 0,
-      "independentPublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-trinidad-perfume-cpm"
+        "obs-taste-trinidad-perfume-cpm",
+        "obs-taste-trinidad-perfume-hotpain",
+        "obs-taste-trinidad-perfume-hotpain-top10"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "1 éditeur(s) indépendant(s) de plus pour +1"
       ],
       "estimated": false
     },

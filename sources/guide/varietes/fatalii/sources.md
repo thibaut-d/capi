@@ -46,3 +46,4 @@ Règles : jamais « produit en hiver » à partir d'une recommandation de vendeu
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [PepperScale — fatalii-pepper](https://www.pepperscale.com/fatalii-pepper/) — PepperScale, anglais, fiche variété (inspiration seule) : « Fruity, sweet, and citrusy … more than a hint of lemon and lime … peppery » ; 125 000-400 000 SHU.
+- [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : airball met Fatalii Brown dans son top 10.

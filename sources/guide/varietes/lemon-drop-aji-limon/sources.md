@@ -61,3 +61,5 @@ Règles : jamais « produit en hiver » à partir d'une recommandation de vendeu
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [PepperScale — lemon-drop-pepper](https://www.pepperscale.com/lemon-drop-pepper/) — PepperScale, anglais, fiche variété (inspiration seule) : « a definite citrus taste … to some, it's very much like lemon … sometimes more fruity or like fresh lemongrass » ; 15 000-30 000 SHU.
+- [2019: Welche Sorten waren Top und welche ein Flop?](https://chili-pepper.de/threads/2019-welche-sorten-waren-top-und-welche-ein-flop.1237/) — Chili-Pepper.de, allemand, fil de forum (inspiration seule) : TDD3 (top) « Hoher Ertrag aber scharf … Zitrusparfüm ähnlicher Geruch ».
+- [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : dans le top 10 de trois membres (Meteora 360, airball, trekkinggips).

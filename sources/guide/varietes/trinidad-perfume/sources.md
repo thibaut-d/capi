@@ -41,3 +41,5 @@ Ce qu'on retient : Chinense de Trinité : le parfum de l'habanero sans la force,
   · Droits : **inspiration seule (© 2026 TummelstaChili)**
   · Pages : fiche « Trinidad Perfume », « Chinense et baccatum sans piquant »
   · Ce qu'on y prend : Caribbean aroma chili without heat – all the flavor of Capsicum chinense with no burn! ; 250 SHU annoncés ; Capsicum chinense ; extrait : « Trinidad Perfume is a remarkable chili from Trinidad and Tobago that breaks all the rules for its species. Despite belonging to Capsicum chinense – the same species as the brutally hot Trinidad Scorpion and Carolina Reaper – Trinidad Perfume is almost entirely without heat. »
+- [Trinidad Perfume (C. chinense)](https://chiliforum.hot-pain.de/threads/trinidad-perfume-c-chinense.24854/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : clappingmarkey « Unscheinbar im Geruch, sehr fruchtiger und frischer Geschmack. Wenig ausgeprägtes Chinensearoma, aber sehr lecker. »
+- [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : trekkinggips la met dans son top 10.

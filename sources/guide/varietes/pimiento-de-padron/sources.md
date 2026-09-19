@@ -49,3 +49,4 @@ Ce qu'on retient : Le piment à frire galicien : cueilli vert à 3-5 cm, poêlé
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Padrón (Pimiento de Padrón) », « Piments à frire »
   · Ce qu'on y prend : résumé lu : « Padrón pepper, also called Herbón pepper, is a landrace variety of pepper from the municipality of Padrón in northwestern Spain. »
+- [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : trekkinggips et baum89 le mettent dans leur top 10.

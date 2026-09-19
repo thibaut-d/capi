@@ -23,3 +23,4 @@ Ce qu'on retient : Héritage hongrois arrivé à Beaver Dam (Wisconsin) en 1912 
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - Wikipédia « Beaver Dam pepper » (déjà citée ci-dessus) entrée comme observation : Arche du goût, festival annuel — la fiche Slow Food elle-même reste à lire.
+- [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : baum89 le met dans son top 10.

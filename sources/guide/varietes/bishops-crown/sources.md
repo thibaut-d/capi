@@ -24,3 +24,8 @@ Synonymes : Christmas Bell, Bishop's Hat, ubatuba cambuci. *Capsicum baccatum* v
   · **Licence : CC BY-SA 4.0** · Usage : fruit sur pied, fond noir (fiche variété).
 - [File:Pimiento campanilla.jpg](https://commons.wikimedia.org/wiki/File:Pimiento_campanilla.jpg) — Retama (2006)
   · **Licence : CC BY-SA 3.0** · Usage : « variedad tradicional española » — atteste l'ancrage en Espagne.
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : airball la met dans son top 10 ; motif non dit.

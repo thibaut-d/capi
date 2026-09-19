@@ -13,3 +13,8 @@
   · Pages : « Identité (mode expert) »
   · Ce qu'on y prend : confirme Criolla Sella comme cultivar reconnu de Capsicum baccatum, cité aux côtés d'ají
     amarillo et ají limón — situe la variété dans la même famille que le Aji Amarillo péruvien traditionnel.
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : trekkinggips la met dans son top 10.
