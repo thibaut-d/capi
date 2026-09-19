@@ -345,3 +345,111 @@ ne pas tailler ? ») :
   · Relue : oui · Droits : inspiration seule
   · Prend position : la taille « no es necesaria », le piment est buissonnant, « plus grand = plus de fruits » ; seul geste conseillé : retirer la **première fleur** (« flor del rey ») ; couper par temps sec ; tester sur un plant
   · Grade D. Page : « Quand ne pas tailler ? »
+
+## Cinquième campagne (2026-09-19) — conduite (LST, tuteurage, palissage, filet, supercropping) et hivernage (préparer, tailler, lumière et eau, ravageurs, reprise, plusieurs années, rajeunir, pied mère)
+
+Audit des 27 pages du domaine : après les campagnes 3 et 4, neuf pages avaient 0 à 2 fiches et
+aucun renvoi. Cette campagne les renforce avec 14 sources (11 relues dont une étude de niveau A,
+4 vidéos consignées sur métadonnées, 2 fils bloqués notés pour mémoire). Chaque page concernée
+reçoit un pointeur et les fiches qui la regardent.
+
+Ce qui ressort :
+
+- **Un piment rabattu très bas repart et produit plus qu'un jeune plant** : Riga 2008 (niveau A,
+  serre, poivron) — rabattu au 2ᵉ nœud au-dessus de la première fourche tous les six mois, deux
+  ans, + 11 à + 27 % de production commercialisable par rapport à des plants neufs ; les premières
+  fleurs après rabattage donnent des fruits déformés. C'est la base de « Rajeunir un vieux pied »
+  et de « Cultiver plusieurs années ».
+- **Deux façons d'hiverner**, et tous les guides les décrivent : chaude et lumineuse (12-20 °C,
+  taille légère) ou froide et sombre (≈ 10 °C, rabattue en Y, presque sans eau, moins de
+  pucerons) — Pepperworld, Chilli King, ChilePeppers.com. Repères convergents : 10-15 °C, arrosage
+  toutes les 2-3 semaines, aucun engrais, reprise mi-février à mars, **2-4 semaines d'avance** sur un
+  semis.
+- **Espèces** : *pubescens* (rocotos) les plus rustiques, puis *baccatum* et *frutescens*, les
+  *annuum* derniers (Nickels 2016, Chilli King) ; la productivité baisse après 2-3 ans sauf
+  sauvages et rocotos (Pepperworld) ; deux logiques d'hivernage coexistent — gagner du temps sur
+  un lent (habanero, naga) ou garder un pied productif (jalapeño, serrano, cerise).
+- **Pucerons d'hiver** : ils viennent sur la repousse tendre après une taille sévère ; « keine
+  Blätter, keine Blattläuse » (défoliation complète + froid + peu d'eau), savon, jet d'eau,
+  isolement, exposition au frais ; jeter une plante virosée.
+- **Conduite** : le piment ramifié se soutient par plusieurs lignes horizontales (tissage
+  floridien = système espagnol), pas par une ficelle unique ; tuteur posé avant plantation,
+  attaches lâches au-dessus d'un nœud ; le LST a peu de sources dédiées au piment et le
+  **supercropping aucune** — ChilePeppers.com montre qu'un pliage sévère sur jalapeño jeune ne
+  crée pas de branches durables (un départ domine, deux semaines de retard).
+
+### Étude
+
+- [Ratoon cropping technique combined with pluriannual character improves soilless pepper (Capsicum annuum L.) fruit yield](https://sjar.revistas.csic.es/index.php/sjar/article/view/343) — P. Riga (NEIKER, Pays basque), *Spanish Journal of Agricultural Research* 6(3):430-433, 2008 · anglais · étude ★★★ · Niveau A
+  · Relue : oui (PDF via Dialnet, copié dans `rajeunir-un-vieux-pied/ratoon-cropping-soilless-pepper-sjar-2008.pdf`, hors git) · Droits : revue en libre accès (INIA), licence non affichée sur le PDF → faits citables, texte non repris
+  · Protocole : poivron local 'Derio' en laine de roche, serre chauffée (15-18 °C nuit / 18-20 °C jour), 1,7 plant/m² ; **plantes rabattues « just beyond the second node above the first fork of the main stem »** tous les six mois pendant deux ans (trois tailles, plantes de deux ans à la fin), **4 à 6 tiges de repousse gardées**, comparées à de jeunes plants replantés à chaque cycle ; 3 blocs × 48 plants
+  · Résultats : les plantes rabattues produisent **plus** que les jeunes à chaque cycle — + 25 %, + 11 %, + 27 % de production commercialisable (94 à 218 fruits par plant selon le cycle ; 1 100 g/m² en automne, 2 600 g/m² au printemps) ; **les premières fleurs après le rabattage donnent des fruits déformés, non commercialisables** (parthénocarpiques, source-puits), mais le taux global de déchets n'est pas différent (24-33 %) ; limites : transmission mécanique de virus, santé des racines ; Unander 1991 avait trouvé + 25 % en plein champ
+  · Ce qu'on en tire : la meilleure preuve du corpus qu'un piment **rabattu très bas repart et produit davantage** qu'un jeune plant — base des pages « Rajeunir un vieux pied », « Cultiver un piment plusieurs années », « Taille d'hivernage », et du geste n° 7 de l'axe « tenir bas » (rabattre après une vague de récolte) ; à nuancer : poivron, serre chauffée, jamais en dormance
+
+### Guides
+
+- [Chilipflanzen überwintern (Crash-Kurs Teil 6)](https://pepperworld.com/chilipflanzen-ueberwintern/) — Günter Schaub, Pepperworld (Allemagne), mis à jour oct. 2025 · allemand · guide ★★★
+  · Relue : oui · Droits : inspiration seule
+  · Position : hiverner surtout les variétés rares, lentes ou hybrides non fixées ; pour Serrano ou Jalapeño, resemer est plus simple. **Deux méthodes** : chaude (12-20 °C, lumineux, tailler 5-10 cm des branches, arroser peu, pas d'engrais) et **froide-sombre (≈ 10 °C, rabattre en Y aux fourches, très peu d'eau, moins de ravageurs)** ; retirer tous les fruits ; tailler les racines au rempotage ; reprise de l'arrosage mi-février, bois mort coupé fin février-début mars
+  · Ravageurs : « Blattläuse » prospèrent en intérieur l'hiver — pulvérisation d'ail, neem, isolement
+  · Durée : la plupart des variétés donnent plus la deuxième année, **la productivité baisse après 2-3 ans** ; exceptions : sauvages (Chiltepin documenté à 35 ans et plus) et Rocoto
+
+- [How to Overwinter Chilli Plants — The Complete Guide](https://www.thechilliking.com/growing/over-wintering/) — The Chilli King (Royaume-Uni) · anglais · guide ★★
+  · Relue : oui · Droits : inspiration seule
+  · Deux voies : **taille sévère à 10-15 cm de tige** ou **dormance naturelle sans taille** (« a much larger, more branched plant than the hard-pruned version », mais plus de place) ; plantes saines seulement ; rempoter en terreau frais, racines réduites si besoin ; **10-15 °C**, lampe si le local est sombre ; **arroser toutes les 2-3 semaines**, laisser sécher ; aucun engrais l'hiver, mi-dose au redémarrage
+  · Espèces : les *pubescens* « tend to fare better » ; les lents (habaneros, nagas) sont ceux qui gagnent le plus à l'hivernage
+  · Reprise : fin février en intérieur, mars-avril en serre ; fruits **2-4 semaines plus tôt** qu'un jeune plant
+
+- [Overwintering Chilli Plants — Some practical examples](https://growingchilliesbook.com/2016/02/29/overwintering-chilli-plants-some-practical-examples/) — Jason Nickels (auteur de *Growing Chillies*), 2016-02-29 · anglais · journal ★★
+  · Relue : oui · Droits : inspiration seule
+  · Cas fin février : **Rocoto (*pubescens*) le plus rustique** (serre : bon, taillé en janvier ; pot dehors : tiges vertes ; pleine terre : mort, sol mouillé et vent) ; *baccatum* mitigé (Aji Limón sain, un autre mort au collet) ; **Piri Piri (*frutescens*) deuxième hiver, tiges vertes jusqu'à 1 m**, gros pot isolant ; Padrón (*annuum*) de 2 m en serre : incertain
+  · Leçons : l'intérieur donne « very good chance of survival », serre et dehors sont durs même en hiver doux ; les jours courts stressent quelle que soit la température ; rocotos, baccatum, ajis > annuum ; gros pot = racines protégées
+
+- [How to Overwinter Pepper Plants For Bigger Yields](https://www.ruralsprout.com/overwinter-pepper-plants/) — Valerie Hilal, Rural Sprout, 2023-09-07 · anglais · guide ★
+  · Relue : oui · Droits : inspiration seule
+  · Rabattre en **« V » ou « Y »** : tige principale et deux branches, chaque branche « to one or two nodes, which is where next year's growth will start » ; racines nettoyées et raccourcies, terreau neuf ; **13-18 °C, 2-4 h de lumière indirecte**, arrosage tous les 7-14 jours ; en mars, fenêtre sud chaude : premières feuilles en 10-12 jours ; récolte un mois plus tôt l'année suivante ; poivrons et variétés italiennes surtout
+
+- [Overwintering Pepper Plants](https://chilepeppers.com/p/growing/second-year-pepper-plants/) — ChilePeppers.com (Atlanta, États-Unis) · anglais · guide et retours ★★
+  · Relue : oui (certificat expiré, page lue en clair) · Droits : inspiration seule
+  · « Second year pepper plants are usually highly productive » et fleurissent plus tôt ; plante de 4 ans en photo. Trois façons : plante entière à une fenêtre sud (perd beaucoup de feuilles les premières semaines) ; **réduction en pot de 10 cm (20 cm pour les grandes), racines coupées, tige rabattue à 15-20 cm sans feuilles : 10-30 % de pertes, repousse en 1-2 semaines** ; garage frais quasi dormant (une jalapeño sur trois a survécu, très productive ensuite)
+  · Ravageurs : **les pucerons attaquent la repousse rapide après une taille sévère** ; laisser les plantes au frais dehors avant de rentrer, savon insecticide deux jours avant ; en cas d'attaque : isoler, jet d'eau, savon, exposer au frais (« it isn't a good environment for aphids »), tailler la repousse infestée ; jeter une plante virosée
+  · Reprise : après les gelées et les périodes < 7 °C ; rempoter ou compost + poudre d'os ; **pas de soleil direct d'après-midi la première semaine** (brûlure, la plante refait ses feuilles en 1-2 semaines)
+
+- [Topping and Bending Pepper Plants](https://chilepeppers.com/p/growing/topping-or-bending-pepper-plants/) — ChilePeppers.com · anglais · retour d'expérience ★★
+  · Relue : oui (certificat expiré, page lue en clair) · Droits : inspiration seule
+  · Jalapeños étêtés **et pliés** plusieurs fois « without success » : plusieurs départs apparaissent sur la partie pliée, **puis un seul domine et refait la même fourche que la plante intacte, avec deux semaines de retard** ; leurs jalapeños font leur première fourche à 30 cm puis tous les 10-15 cm, 10-20 fruits par plant ; ils soupçonnent d'avoir agi trop tôt (25-30 cm, avant la première fourche) et d'avoir plié trop fort des plants immatures ; projet : réessayer sur plants établis, en pot, pleine lumière, coupe juste sous la première fourche (ce qu'ils font à l'hivernage « avec de bons résultats »)
+  · Ce qu'on en tire : un pliage sévère sur plant jeune ne crée pas forcément de branches durables ; plier **modérément**, sur une plante établie, et attacher — c'est le LST, pas le supercropping
+
+- [How To Stake Pepper Plants (The Right Way)](https://peppergeek.com/staking-pepper-plants/) — Pepper Geek, 2020-07-02, mis à jour 2024-11-19 · anglais · guide ★★★
+  · Relue : oui · Droits : inspiration seule
+  · Qui : poivrons (le poids des fruits plie les tiges), ghost et habanero « top-heavy with fruits » ; quoi : tuteur bambou ou bois à 5-8 cm du pied, **posé avant la plantation** (un gros tuteur planté après abîme les racines), cage à tomates « more useful for pepper plants (especially bushy varieties or types with heavy fruits) » ; comment : attacher **lâche**, « just above a node on the main stem », vérifier après un ou deux jours ; en pot, tuteur jusqu'au fond
+
+- [The Florida Weave: The Easy Trick for Fast, Cheap & Easy Tomato Supports](https://www.ruralsprout.com/florida-weave/) et [Easy Methods to Secure Your Plants to a Trellis](https://www.bootstrapfarmer.com/blogs/backyard-gardening/easy-methods-to-secure-your-plants-to-a-trellis) — Rural Sprout ; Bootstrap Farmer · anglais · guides ★
+  · Relues : non (extraits) ; le tissage floridien (piquets tous les 60-90 cm, ficelle passée alternativement devant et derrière chaque plant, une ligne tous les 15-25 cm de croissance) est donné pour tomates déterminées, aubergines **et poivrons** ; pour le piment, ramifié, la ficelle unique ne suffit pas : plusieurs lignes horizontales « sandwichent » les branches — c'est le système « espagnol » de Jovicich 2004 à l'échelle du jardin
+
+### Forums
+
+- [Überwinterung trotz Blattläuse?](https://chiliforum.hot-pain.de/threads/ueberwinterung-trotz-blattlaeuse.10266/) — Hot-Pain.de, oct.-nov. 2011 · allemand · forum ★★
+  · Relue : oui · Droits : inspiration seule
+  · Habbi Metal : retirer presque tout le feuillage après récolte, substrat pas trop humide ; orange_hot : un insecticide systémique homologué (Calypso) a suffi ; **LadyS : plante trempée tête en bas dans l'eau savonneuse tiède, rempotée en terreau neuf, quatre semaines sans retour** ; Chili Chris : délai avant récolte ; **hero : « keine Blätter, keine Blattläuse »** — une plante d'hivernage n'a pas besoin de feuilles, la défoliation complète élimine les pucerons, moins d'humidité en dormance
+
+- [LST for pepper plants — is there a point to it?](https://thehotpepper.com/threads/lst-for-pepper-plants-is-there-a-point-to-it.71930/) et [Low Stress training](https://thehotpepper.com/threads/low-stress-training.21007/) — The Hot Pepper, forum · anglais
+  · Relues : non (403) ; titres consignés pour mémoire — le premier pose exactement la question de la page
+
+### Vidéos (métadonnées et descriptions ; transcriptions inaccessibles à l'agent)
+
+- [The Hard Truth About Overwintering Pepper Plants](https://www.youtube.com/watch?v=ajCnQhkZw0w) — Pepper Geek, vidéo, 2025-12-14, 7 min, ≈ 95 000 vues · anglais ★★
+  · Visionnée : non (transcription inaccessible) ; titre et date : le même auteur qui a fait le tutoriel de 2021 (« Overwintering Peppers — Keep Your Plants Alive for Years », ≈ 918 000 vues) revient avec des « hard truths » — à lire avec la position de Pepperworld (baisse après 2-3 ans) et son article déjà fiché
+- [I Overwintered Pepper Plants For 5 YEARS…And THIS Happened!](https://www.youtube.com/watch?v=G9sYgmHy5sU) — The Millennial Gardener, vidéo, 2025-10-03, 20 min, ≈ 220 000 vues · anglais ★
+  · Visionnée : non ; description : « I overwintered pepper plants for 5 years » ; variétés qu'il juge adaptées à l'hivernage : cerise (doux et fort), jalapeño, serrano, Sweet Banana, Blazing Banana, pepperoncini — tous *annuum* à cycle court, ce qui contredit en apparence la règle « hiverner les lents » (Chilli King, Pepperworld) : deux logiques (gagner du temps sur un lent / garder un pied productif)
+- [How to Overwinter Pepper Plants for Huge Pepper Harvests!](https://www.youtube.com/watch?v=tlxVLKEMM1g) — Jack's Pepper Patch, vidéo, 2023-01-19, 7 min, ≈ 1,2 M de vues · anglais ★
+  · Visionnée : non ; description : **9 plantes sur 10 ont passé l'hiver** l'année précédente ; « cool temperatures, little light, and only occasional watering when completely dry » ; neem avant la rentrée, pots de 4 L
+- [Un-Overwintering Pepper Plants — Coming Out Of Hibernation](https://www.youtube.com/watch?v=_xKqnl4kRA8) — Pepper Geek, vidéo, 2022-04-17, 7 min · anglais ★★
+  · Visionnée : non ; chapitres : quand commencer la transition, passage sous lampe, un mois plus tard — la reprise au printemps en images
+
+- [Low Stress Training (LST) Chillies & Peppers](https://www.youtube.com/watch?v=ws-ryg65E_o) — VinceSamios, vidéo, 2012-06-01, ≈ 14 000 vues · anglais ★
+  · Visionnée : non (transcription inaccessible à l'agent) ; description : « LST comes from the naughty world of cannabis growers … the practice of training branches in a certain direction with strings or stakes » ; une des rares vidéos LST dédiées au piment
+
+### Tentés sans succès
+
+- RHS « overwintering chillies » : 404 ; The Hot Pepper (deux fils LST) : 403 ; ChilePeppers.com : certificat expiré, contourné en lecture directe.
