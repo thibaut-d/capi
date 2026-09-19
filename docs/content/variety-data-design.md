@@ -4,8 +4,8 @@ Chantier 1, étapes 2 et 3 ([TODO.md](../../TODO.md)). Établi le 2026-09-19 à 
 mobiles ChatGPT du dossier ([docs/design/reference/](../design/reference/) : Carolina Reaper longue
 v1-v4 et série en six écrans, Aji Charapita, QuickFire F1), de la [charte](prompts/visual-charter.md),
 du [prompt de fiche visuelle](prompts/variety-visual-card.md) et de la
-[structure v3](variety-card-structure.md). **Brouillon soumis au propriétaire** ; les décisions à
-prendre sont en § 8. Ce document précède le schéma ([AGENTS.md](../../AGENTS.md) § 1) : le schéma
+[structure v3](variety-card-structure.md). **Décisions prises par le propriétaire le 2026-09-19**
+(§ 8) ; le document fait foi pour les maquettes (étape 4) et le schéma v4 (étape 6). Ce document précède le schéma ([AGENTS.md](../../AGENTS.md) § 1) : le schéma
 v4 en découlera, pas l'inverse.
 
 ## 1. Ce qu'on garde des fiches ChatGPT, ce qu'on change
@@ -41,13 +41,12 @@ preuves, le calendrier, les conseils — tous absents du prompt.
 **Où le prompt était meilleur, et ce qu'on reprend** :
 
 1. **Les quatre modes de culture** (« Baie vitrée ⭐⭐ 2/5 — production limitée ») donnaient une
-   réponse immédiate, sans compte ni setup. « Chez toi » est plus juste mais vide pour un visiteur
-   — et la PWA est le canal d'acquisition. **Correction** : sans setup, « Chez toi » affiche les
-   verdicts du moteur sur **quatre setups préréglés** aux mêmes noms — *Été court dehors*, *Fenêtre
-   sans LED*, *Taillé court*, *LED / tente* — définis dans `content/setups/presets.json`. Ce ne
-   sont pas des notes écrites à la main (la vision l'interdit) : c'est le moteur qui tourne sur des
-   presets, et le verdict dit « pour un setup type ». Dès que l'utilisateur a un setup, les siens
-   remplacent les presets.
+   réponse immédiate, sans compte ni setup. On **renonce** à cette lecture immédiate (décision 1) :
+   on ne sait si ça pousse chez le lecteur que s'il a décrit son lieu, et écrire « Chez toi » sans
+   rien savoir serait un mensonge. Sans setup, la fiche montre un lien « Crée ton setup pour savoir
+   si ça pousse chez toi » ; avec un ou plusieurs setups, la section « Chez toi » affiche un verdict
+   par setup, vers la fin de la fiche (elle s'allonge avec le nombre de setups). Ce que la fiche
+   ChatGPT donnait par quatre notes figées, l'app le donne par un verdict vrai, ou pas du tout.
 2. **« Informations clés » en quatre gros chiffres** (hauteur, maturation, pot minimum, pot
    recommandé) : le meilleur écran du prompt pour la compréhension rapide. **Correction** : écran
    **« En chiffres »** rétabli après « Chez toi » ; hauteur et pots n'apparaissent plus ailleurs.
@@ -138,22 +137,37 @@ existe ; rien n'est affiché vide.
 | 1 | **Héros** | photo héros | nom en très grand, espèce en petit, accroche manuscrite, badge de particularité | 1 image, 1 accroche, 1 badge |
 | 2 | **Identité** | — | 4 cartes : espèce · origine · créée par (ou « type traditionnel ») · particularité ; + une ligne **statut** : « Courante — 7 semenciers » / « Spécialité de Tummelsta » / « Rare » | 4 cartes + 1 ligne |
 | 3 | **Évaluations** | — | 6 lignes : goût, force, précocité, facilité, productivité, petit pot — picto, libellé, 5 pictos, note, microphrase | 6 lignes |
-| 4 | **Chez toi** | — | une grande carte par setup : nom, ✅✅⚠️, une microphrase (« Production limitée ») ; **sans setup, les quatre presets** Été court dehors · Fenêtre sans LED · Taillé court · LED / tente, verdicts calculés par le moteur, sous-titre « pour un setup type » | ≤ 4 cartes |
-| 5 | **En chiffres** | — | quatre grandes cartes, valeurs énormes : 🌿 hauteur · ⏱ maturation (jours après repiquage) · 🪴 pot minimum · 🪴 pot recommandé ; « ~ » devant une estimation | 4 cartes |
-| 6 | **La plante** | plante entière ; plant en pot à l'échelle (main ou pot 10 L) | largeur · port · vit plusieurs années ✓/✗ · accepte la taille | 2 images + 4 lignes |
-| 7 | **Le fruit** | fruit + coupe | couleur (avec la séquence vert → rouge) · taille · forme · arômes · brûlure (arrivée, durée) · usages | 2 images + 6 lignes |
-| 8 | **Culture** | — | lumière · chaleur · froid · saison courte · eau (tolérance sécheresse) · **graines : se ressème conforme ✅ / F1 ✗ / en sélection ⚠️** | 6 lignes |
-| 9 | **Calendrier** ◦ | frise | semis → repiquage → premières fleurs → premiers fruits → dernière récolte, calée sur la zone climatique de l'utilisateur ; sinon frise générique « jours après repiquage » | 1 frise |
-| 10 | **Ça résiste à quoi ?** ◦ | — | axes prouvés seulement : sécheresse, sol lourd, froid, canicule, peu de lumière, sol pauvre, vent, gel, taille ; chaque ligne porte « observé » ou « estimé » | ≤ 5 lignes visibles, le reste en détails |
-| 11 | **Observé** ◦ | — | par scénario avec preuve : « Derrière une fenêtre sans LED : fruits mûrs — observé (B), un cultivateur, pays de Galles » | 1 carte par scénario |
-| 12 | **Points forts** / **Faiblesses** | feuille | carte verte puis carte rouge | 3-5 + 3-5 |
-| 13 | **Conseils** | — | 3-5 microphrases à picto | 3-5 |
-| 14 | **Formes et proches** ◦ | vignettes | « Existe aussi en : Chocolate, Mustard, White » (formes) · « À comparer avec : 7 Pot Primo, Trinidad Moruga » (lignée, voisins) | 2 rangées |
-| 15 | **Où trouver des graines** | logos ou noms | 3 semenciers en tête (producteurs d'abord, rang de vente si connu, pays, expédie vers toi ✓) + « et 5 autres → » | 3 cartes |
+| 4 | **En chiffres** | — | quatre grandes cartes, valeurs énormes : 🌿 hauteur · ⏱ maturation (jours après repiquage) · 🪴 pot minimum · 🪴 pot recommandé ; « ~ » devant une estimation ; repère d'échelle à côté de la hauteur (§ 9) | 4 cartes |
+| 5 | **La plante** | plante entière ; plant en pot à l'échelle (main ou pot 10 L) | largeur · port · vit plusieurs années ✓/✗ · accepte la taille | 2 images + 4 lignes |
+| 6 | **Le fruit** | fruit + coupe | couleur (avec la séquence vert → rouge) · taille (avec repère : petit pois, pièce, main) · forme · arômes · brûlure (arrivée, durée) · usages | 2 images + 6 lignes |
+| 7 | **Culture** | — | lumière · chaleur · froid · saison courte · eau (tolérance sécheresse) · **graines : se ressème conforme ✅ / F1 ✗ / en sélection ⚠️** | 6 lignes |
+| 8 | **Calendrier** | frise | v1 : frise générique « jours après repiquage » (0 → premières fleurs → premiers fruits → pleine récolte) tirée de la maturité ; convertie en dates (« repique en mai, fruits fin août ») quand le moteur climatique connaît le setup | 1 frise |
+| 9 | **Ça résiste à quoi ?** ◦ | — | axes prouvés seulement : sécheresse, sol lourd, froid, canicule, peu de lumière, sol pauvre, vent, gel, taille ; chaque ligne porte « observé » ou « estimé » | ≤ 5 lignes visibles, le reste en détails |
+| 10 | **Observé** ◦ | — | par scénario avec preuve : « Derrière une fenêtre sans LED : fruits mûrs — observé (B), un cultivateur, pays de Galles » | 1 carte par scénario |
+| 11 | **Points forts** / **Faiblesses** | feuille | carte verte puis carte rouge | 3-5 + 3-5 |
+| 12 | **Conseils** | — | 3-5 microphrases à picto | 3-5 |
+| 13 | **Formes et proches** ◦ | vignettes | « Existe aussi en : Chocolate, Mustard, White » (formes) · « À comparer avec : 7 Pot Primo, Trinidad Moruga » (lignée, voisins) | 2 rangées |
+| 14 | **Chez toi** ◦ | — | **seulement si un setup existe** : une grande carte par setup — nom du lieu, ✅✅⚠️, une microphrase, la confiance (« estimé : indique la hauteur de ton étagère ») ; sans setup : un lien « Crée ton setup pour savoir si ça pousse chez toi ». Placée ici parce qu'elle s'allonge avec le nombre de setups | 1 carte par setup |
+| 15 | **Où trouver des graines** | logos ou noms | 3 semenciers **classés par règle** (§ 4.1) + « et N autres ›» ; mention « classés pour la France · changer ›» | 3 cartes |
 | 16 | **Clôture** | fleur ou feuille | la phrase de fin (« Plus qu'un piment, une légende ! ») | 1 phrase |
 | 17 | **Sources** | — | un dernier lien « Sources ›» ; les autres détails sont sous leur section | 1 lien |
 
-Longueur : 17 écrans au maximum, souvent 12. C'est plus long que les images ChatGPT (qui
+### 4.1 Classer les semenciers affichés
+
+Jamais écrit dans la fiche : calculé à l'affichage à partir de `market.suppliers` et du référentiel
+`suppliers.json` (pays, `shipsTo`, type). Ce qu'on sait du lecteur : le **pays** — déduit de la
+localisation déjà saisie pour le climat de son setup ; sans setup, une question unique « Tu es
+où ? » posée à la première ouverture de cette section (pays, stocké en local, jamais envoyé) ; sans
+réponse, « Europe entière ». Ordre :
+
+1. **expédie chez le lecteur** (pays dans `shipsTo`) — sinon relégué aux détails avec « n'expédie
+   pas vers la France » ;
+2. **rôle** : obtenteur s'il vend, puis producteurs, puis revendeurs à catalogue propre ;
+3. **proximité** : même pays avant le reste de l'UE ou du Royaume-Uni ;
+4. **rang de vente** chez le semencier, s'il est connu ;
+5. alphabétique.
+
+Longueur : 17 écrans au maximum, souvent 12 (sans preuves, sans setup, sans formes : 12). C'est plus long que les images ChatGPT (qui
 compressent tout en un) et c'est voulu : **on n'enlève pas d'information, on l'étale**. Règle de
 chaque section, reprise du prompt : si c'est trop dense — supprime le secondaire, transforme en
 mots-clés, agrandis, allonge ; ne réduis jamais la police.
@@ -197,10 +211,8 @@ lumière]
 Caroline du Sud, USA · créée par Ed Currie (PuckerButt) · record 2013-2023 · **Courante — 7
 semenciers, n° 1 chez quatre d'entre eux** · Évaluations : goût 4 « fruité et intense », force 5
 « extrême », précocité 2 « cycle long », facilité 3 « demande de l'attention », productivité 4,
-petit pot 3 « possible avec taille » · Chez toi : Étagère LED 60 cm ✅✅⚠️ « lumière ✓, hauteur ✓ avec
-pincement, cycle long ⚠️ » (visiteur sans setup : Été court dehors ⚠️ « démarrage très précoce
-obligatoire » · Fenêtre sans LED ⚠️ « production limitée » · Taillé court ✅ · LED / tente ✅✅) · En
-chiffres : 60-100 cm · 100-120 j · 5 L · 10-15 L · La plante : 40-70 cm de large · buisson étalé ·
+petit pot 3 « possible avec taille » · En chiffres : 60-100 cm (repère : jusqu'à la taille d'un enfant de 6 ans) · 100-120 j · 5 L ·
+10-15 L · La plante : 40-70 cm de large · buisson étalé ·
 vivace ✓ · taille acceptée ✓ · Le fruit : vert → rouge vif · 2-5 cm · bosselé, queue de scorpion · fruité, sucré,
 cannelle, chocolat · brûlure lente et très longue · sauces, poudre, flocons (très petites
 quantités) · Culture : lumière forte · chaleur ✓ · nuits fraîches ✗ · saison courte ✗ · pot 5 L mini,
@@ -211,8 +223,11 @@ productivité · accepte la taille · idéale sous LED · Faiblesses : cycle lon
 peu fiable en été court · fruits souvent verts en fin de saison · gants obligatoires · Conseils :
 démarre tôt (février) · pince pour rester compact · récolte échelonnée · sèche les surplus ·
 Formes : Chocolate, Mustard, White, Peach, Yellow · À comparer : 7 Pot Primo, Trinidad Moruga
-Scorpion, Pepper X (graines non diffusées) · Où trouver : Fatalii (producteur, FI, n° 10), Red
-Dragon (producteur, UK, n° 1, expédie monde), CoqHot (producteur, FR, n° 1) · et 4 autres · Clôture
+Scorpion, Pepper X (graines non diffusées) · Chez toi (lecteur avec un setup) : Étagère LED 60 cm ✅✅⚠️ « lumière ✓, hauteur ✓ avec
+pincement, cycle long ⚠️ — estimé : indique la hauteur de ton étagère » ; (visiteur) « Crée ton
+setup pour savoir si ça pousse chez toi ›» · Où trouver (lecteur en France) : CoqHot (producteur,
+FR, n° 1), Fatalii (producteur, FI, n° 10, expédie UE), Semillas.de (producteur, ES, expédie UE) ·
+et 4 autres — Red Dragon (UK, n° 1) relégué : expédie hors UE avec droits de douane · Clôture
 « Plus qu'un piment, une légende ! »
 
 **Détails** — Pourquoi ces notes : goût 4 « fruité et complexe mais la brûlure masque tout au-delà
@@ -282,8 +297,8 @@ tout : Tummelsta seul ; Black Pearl (la parente) chez 6 semenciers · Sources : 
 **Ce que le tableau des questions ajoute à la structure v3** :
 
 - `highlights` porte aussi le badge héros (un seul objet, `badge` disparaît).
-- Section « Chez toi » : rien à stocker dans la fiche, tout vient du moteur ; les quatre presets
-  vivent dans `content/setups/presets.json` (même modèle qu'un setup utilisateur) ; mais la fiche doit exposer chaque
+- Section « Chez toi » : rien à stocker dans la fiche, tout vient du moteur et des setups de
+  l'utilisateur ; pas de presets ; mais la fiche doit exposer chaque
   trait avec une microphrase de raison réutilisable par le verdict (`traits.*.why` devient
   obligatoire pour les traits qui pèsent dans le verdict : lumière, froid, hauteur, pot).
 - Ligne « graines : se ressème » : dérivée de `market.stability` + `chili.reproduction.selfFertile`,
@@ -293,7 +308,9 @@ tout : Tummelsta seul ; Black Pearl (la parente) chez 6 semenciers · Sources : 
 - « Formes et proches » : `forms[]` (structure v3) + `related[]` (nouveau, 2-4 ids « à comparer
   avec », saisis) ; les formes ont besoin d'une vignette (`forms[].image`, optionnel).
 - « Où trouver des graines » : `market.suppliers[]` avec `shipsTo` venant du référentiel
-  `suppliers.json`, pas de la fiche.
+  `suppliers.json`, pas de la fiche ; classement par règle (§ 4.1) ; **pays du lecteur** = donnée
+  utilisateur locale (`profile.country`, déduit du setup ou demandé une fois).
+- Calendrier v1 : `traits.maturationDays` + `flowerDays` suffisent à la frise générique.
 - Séquence de couleur du fruit : `fruit.color.sequence` (nouveau, ex. `["green", "orange", "red"]`),
   utile pour Rawit, Bolivian Rainbow, NuMex Twilight.
 - `subtitle` (une ligne : ce que c'est — « Le petit joyau d'Amazonie ») à côté de `tagline`
@@ -335,30 +352,26 @@ QuickFire 35-50 k = 3, Reaper = 5) et avec la définition ♨ des superhots (≥
 La note utilise la **borne basse** de la fourchette retenue (la plus prudente) ; la microphrase
 (« Extrême », « Fort », « Doux ») est fixe par score, l'enfant lit le mot, l'expert ouvre le SHU.
 
-## 8. Décisions à prendre (propriétaire)
+## 8. Décisions prises (propriétaire, 2026-09-19)
 
-1. **Ordre des sections** de la fiche longue (§ 4) — en particulier : « Chez toi » en position 4,
-   juste après les notes, ou en fin de fiche ? *Proposition : position 4, c'est la question n° 3.*
-2. **Carte pleine** : deux notes (goût, force) ou les six en miniature ? *Proposition : deux + les
-   quatre autres en pictos minuscules sur une ligne dans le comparatif seulement.*
-3. **« Où trouver des graines » dans la fiche longue** (3 semenciers) ou seulement dans les
-   détails ? *Proposition : dans la fiche, c'est la question n° 8 et le badge « spécialité de »
-   n'a de sens que si on voit qui.*
-4. **Calendrier** dans la première version, ou après le moteur climatique ? *Proposition : frise
-   générique « jours après repiquage » dès la v1, calée sur le climat quand le moteur le permet.*
-5. **Échelle SHU → force** (§ 7) : bornes et « borne basse » à confirmer.
-6. **Goût 2,5 pour une ornementale** : on note le goût honnêtement (Psychedelic 2,5) même si la
-   variété n'est pas faite pour ça, ou on affiche « ornementale, goût non noté » ? *Proposition :
-   noter honnêtement, avec la microphrase qui le dit.*
-7. **Images par fiche** : cinq (héros, plante, fruit, coupe, fleur) ou sept (+ plant en pot à
-   l'échelle, jeune plant) ? *Proposition : cinq obligatoires, deux optionnelles ; TODO-IMAGES
-   s'en charge.*
-8. **Presets « Chez toi »** pour le visiteur sans setup (§ 1 bis) : les quatre modes historiques
-   calculés par le moteur, ou rien avant qu'il crée un setup ? *Proposition : les quatre presets —
-   c'est ce qui rendait les fiches ChatGPT intuitives, et le calcul respecte la vision.*
-
-Après validation : maquettes des trois niveaux (étape 4), puis échelle et règle du niveau en
-langage clair (étape 5), puis seulement le schéma v4 (étape 6).
+1. **« Chez toi »** — seulement si un setup existe ; sinon un lien « Crée ton setup » (un ou
+   plusieurs) ; placée vers la fin de la fiche (elle s'allonge avec les setups). Pas de presets, pas
+   de question en place.
+2. **Carte pleine** — deux notes : goût et force ; les quatre autres restent dans la fiche (le
+   comparatif peut ajouter une ligne de mini-pictos).
+3. **« Où trouver des graines »** — dans la fiche, trois semenciers classés par règle (§ 4.1) ;
+   pays du lecteur déduit du setup, sinon demandé une fois, sinon Europe entière.
+4. **Calendrier** — frise générique « jours après repiquage » dès la v1, convertie en dates quand
+   le moteur climatique connaît le setup.
+5. **Échelle SHU → force** — les neuf paliers du § 7, borne basse de la fourchette.
+6. **Goût des ornementales** — noté honnêtement, avec la microphrase qui le dit.
+7. **Images** — cinq obligatoires (héros, plante, fruit, coupe, fleur), deux optionnelles (plant en
+   pot à l'échelle, jeune plant).
+8. **Presets « Chez toi »** — sans objet après la décision 1.
+9. **§ 9** — retenues : ancre de force, repères d'échelle, mini-carte d'origine, « ~ » sur les
+   notes (les quatre qui touchent aux données). Non retenues pour l'instant : lecture à voix haute,
+   glossaire au tap, en-tête collant, typographie dyslexie — à reprendre dans la spec du design
+   system, pas dans ce chantier.
 
 ## 9. Aller plus loin que la fiche ChatGPT
 
@@ -377,13 +390,13 @@ Huit améliorations que ni la fiche image ni le design ci-dessus ne faisaient, p
 | --- | --- | --- | --- |
 | 1 | **Ancre de comparaison sur la force** : « 🌶 3/5 — comme un cayenne », « 5/5 — 50 × un jalapeño ». Une ancre fixe par palier de l'échelle SHU → force (§ 7), jamais saisie par fiche | carte, Évaluations | D (table d'ancres dans `crops/chili.json`) |
 | 2 | **Repères d'échelle** : la taille du fruit à côté d'un petit pois / d'une pièce / d'une main, la hauteur à côté d'une silhouette d'enfant ou d'un pot de 10 L ; un picto de référence par unité, toujours le même | En chiffres, Le fruit, La plante | D (paliers de référence dans le design system, dérivés des valeurs) |
-| 3 | **Lecture à voix haute par section** : bouton discret, Web Speech API, hors ligne ; lit la microphrase et la valeur, pas les détails | toutes les sections | UI |
-| 4 | **Glossaire au tap** : mot technique souligné discrètement (allogamie, repiquage, SHU, landrace) → bulle de deux lignes tirée du domaine 32 du guide | toutes les sections | UI (+ ids de glossaire dans le contenu) |
-| 5 | **En-tête collant** au défilement : nom, force, goût toujours visibles sur 12-17 écrans | fiche longue | UI |
+| 3 | **Lecture à voix haute par section** : bouton discret, Web Speech API, hors ligne ; lit la microphrase et la valeur, pas les détails | toutes les sections | UI — *non retenue pour l'instant* |
+| 4 | **Glossaire au tap** : mot technique souligné discrètement (allogamie, repiquage, SHU, landrace) → bulle de deux lignes tirée du domaine 32 du guide | toutes les sections | UI — *non retenue pour l'instant* |
+| 5 | **En-tête collant** au défilement : nom, force, goût toujours visibles sur 12-17 écrans | fiche longue | UI — *non retenue pour l'instant* |
 | 6 | **Mini-carte d'origine** : un point sur une carte muette à côté de « Amazonie péruvienne » | Identité | D (`identity.originPoint` lat/lon, optionnel ; image statique) |
 | 7 | **« ~ » aussi sur les notes** : une note fondée sur une estimation (Rapidité 2/5 sans maturité mesurée) porte le ~, comme un chiffre | Évaluations, carte | D (`estimated[]` accepte `scores.*`) |
-| 8 | **Typographie dyslexie** : capitales réservées aux titres de section courts (la marque, sur coup de pinceau), jamais aux valeurs ni aux noms dans le corps ; police pensée pour la dyslexie (Atkinson Hyperlegible ou Lexend), interlignage large, pas d'italique | design system | UI |
+| 8 | **Typographie dyslexie** : capitales réservées aux titres de section courts (la marque, sur coup de pinceau), jamais aux valeurs ni aux noms dans le corps ; police pensée pour la dyslexie (Atkinson Hyperlegible ou Lexend), interlignage large, pas d'italique | design system | UI — *non retenue pour l'instant* |
 
-Les quatre D entrent dans le bilan du modèle v4 (§ 7) ; les quatre UI vont dans la spec du design
-system ([spec socle § 6](../superpowers/specs/2026-09-16-capi-foundation-design.md)) et dans les
-maquettes de l'étape 4.
+Décision 9 : les quatre **D** sont retenues et entrent dans le modèle v4 (§ 7) ; les quatre **UI**
+ne sont pas retenues pour l'instant — elles restent notées ici pour la spec du design system
+([spec socle § 6](../superpowers/specs/2026-09-16-capi-foundation-design.md)), hors de ce chantier.
