@@ -39,3 +39,20 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », complémen
 - [Cantliffe et al. 2004 — Density, container and trellis system, greenhouse bell pepper](https://doi.org/10.21273/HORTTECH.14.4.0507) — *HortTechnology* 14(4) · © résumé lu · Niveau A
   · Ce qu'on y prend ici : en serre, sacs et pots équivalents ; la densité de plantation pilote le rendement au m².
 
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [Schindler et al. 2019 — Arthropod communities on green roofs over three years](https://doi.org/10.7717/peerj.6445) — *PeerJ* 7:e6445, PMC6430103 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : un bac dehors se peuple seul depuis son voisinage : ×8 d'arthropodes en trois ans sur substrat neuf, dominés par collemboles, acariens, fourmis, pucerons, sciarides.
+
+- [Pillbugs and Sowbugs](https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/) — UC IPM · inspiration seule
+  · Ce qu'on y prend ici : cloportes attendus sous le paillis : décomposeurs, mais garder les fruits bas hors du contact du sol.
+
+- [Insectary Plants](https://ipm.ucanr.edu/environmental-protection-and-pesticide-stewardship/insectary-plants/) — UC IPM · et [Sweet Alyssum](https://ucanr.edu/blog/uc-master-gardeners-diggin-it-slo/article/sweet-alyssum) — UC Master Gardeners · inspiration seule
+  · Ce qu'on y prend ici : une bordure d'alysse qui retombe du bac nourrit syrphes, coccinelles, chrysopes et micro-guêpes.
+
+- [Li et al. 2021 — Intercropping rosemary with sweet pepper reduces major pest densities without impacting natural enemies](https://doi.org/10.3390/insects12010074) — *Insects* 12(1):74, PMC7830198 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : un pied de romarin au bord du bac : thrips, pucerons et aleurodes réduits sans gêner *Orius* ni *Encarsia* (serre, poivron).
+

@@ -37,3 +37,17 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier co
 - [Li et al. 2025 — Continuous cropping duration alters green pepper root exudates, rhizosphere feedback inhibition](https://doi.org/10.3390/agronomy15082010) — *Agronomy* 15(8) · CC BY 4.0 · Niveau A
   · Ce qu'on y prend ici : signes d'un sol de piment fatigué par la monoculture : pH qui baisse, EC qui monte, diversité fongique en chute, racines moins vigoureuses — mesurables avant la perte de rendement.
 
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [Soil Biology Primer](https://www.envirothonpa.org/wp-content/uploads/2014/04/7-Soil-Biology-Primer.pdf) — Ingham et al., USDA NRCS · domaine public · fichier `13-living-soil-et-no-till/vie-biologique-du-sol/usda-nrcs-soil-biology-primer.pdf` (hors git)
+  · Ce qu'on y prend ici : les nombres attendus d'un sol vivant (bactéries, protozoaires) et la lecture bactérien / fongique par les groupes de protozoaires présents.
+
+- [Jardibiodiv — Collemboles](https://ephytia.inrae.fr/fr/C/25145/jardibiodiv-Collemboles-arthropleones) et [Cloportes](https://ephytia.inrae.fr/fr/C/25151/jardibiodiv-Cloportes) — Université de Lorraine / INRAE Ephytia · inspiration seule
+  · Ce qu'on y prend ici : voir sauter des collemboles et trouver des cloportes sous le paillis = signes visibles d'un sol qui décompose ; la fiche dit lesquels et pourquoi.
+
+- [Living Soil Indoors: Guidance for Stable Systems](https://gardenculturemagazine.com/living-soil-indoors-guidance/) — Gareth Hopcroft, Garden Culture Magazine, 2026 · inspiration seule
+  · Ce qu'on y prend ici : les signes d'un bac qui déraille : explosion de collemboles ou de cloportes après un apport massif, staphylins dans la canopée, botrytis sous paillis épais.
+

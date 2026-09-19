@@ -34,3 +34,11 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [Converting to No-Till by the Experts](https://www.cannabisfabricpots.com/blog/converting-to-no-till-by-the-experts/) — Cannabis Fabric Pots, 2018 · inspiration seule
   · Ce qu'on y prend ici : « nourrir le sol, le sol nourrit la plante » : eau seule la plupart des jours, un apport par semaine dehors.
 
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [Bonkowski 2004 — Protozoa and plant growth: the microbial loop in soil revisited](https://doi.org/10.1111/j.1469-8137.2004.01066.x) — *New Phytologist* 162 · © résumé lu · Niveau B
+  · Ce qu'on y prend ici : le fondement : la plante exsude du carbone, les bactéries le mangent, les protozoaires mangent les bactéries et relâchent l'azote près des racines — nourrir le sol, c'est nourrir cette boucle.
+

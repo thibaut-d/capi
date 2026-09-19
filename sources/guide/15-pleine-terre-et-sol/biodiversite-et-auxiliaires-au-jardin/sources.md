@@ -37,3 +37,17 @@
 - [Slug in VanDusen Botanical Garden](https://commons.wikimedia.org/wiki/File:Slug_in_VanDusen_Botanical_Garden.jpg) — Job (photo Gregory Badon) · **Licence : CC BY-SA 3.0 / GFDL 1.2+** (réutilisable avec attribution)
   · Pages : « Biodiversité et auxiliaires au jardin », « Le coin négligé : cultiver sans s'en occuper »
   · Usage : référence de style pour illustrer un ravageur propre au plein champ (limace).
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [Insectary Plants](https://ipm.ucanr.edu/environmental-protection-and-pesticide-stewardship/insectary-plants/) — UC IPM · et [Sweet Alyssum](https://ucanr.edu/blog/uc-master-gardeners-diggin-it-slo/article/sweet-alyssum) — UC Master Gardeners · inspiration seule
+  · Ce qu'on y prend ici : définition et preuves des plantes insectaires (UC IPM) ; l'alysse comme plante à syrphes, coccinelles, chrysopes et micro-guêpes.
+
+- [Schindler et al. 2019 — Arthropod communities on green roofs over three years](https://doi.org/10.7717/peerj.6445) — *PeerJ* 7:e6445, PMC6430103 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : colonisation spontanée d'un substrat neuf : ×8 d'arthropodes et 259 espèces en trois ans sur des toits, l'emplacement comptant plus que le substrat.
+
+- [Jardibiodiv — Collemboles](https://ephytia.inrae.fr/fr/C/25145/jardibiodiv-Collemboles-arthropleones) et [Cloportes](https://ephytia.inrae.fr/fr/C/25151/jardibiodiv-Cloportes) — Université de Lorraine / INRAE Ephytia · inspiration seule
+  · Ce qu'on y prend ici : Jardibiodiv : protocole participatif et 28 fiches pour reconnaître la faune de surface d'un jardin ou d'un bac.
+

@@ -49,3 +49,11 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier co
 - [BuildASoil Cover Crop Blend](https://buildasoil.com/products/clover-cover-crop-blend-12-seed-60-percent-clover) — BuildASoil, fiche produit · inspiration seule
   · Ce qu'on y prend ici : faucher en surface, laisser sur place, couvrir de carton pour accélérer ; laisser 8-15 cm de pousse avant de faucher.
 
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [Living Soil Indoors: Guidance for Stable Systems](https://gardenculturemagazine.com/living-soil-indoors-guidance/) — Gareth Hopcroft, Garden Culture Magazine, 2026 · inspiration seule
+  · Ce qu'on y prend ici : un chop and drop massif = pic d'activité biologique, explosion de détritivores (collemboles, cloportes) et faim d'azote temporaire ; doser.
+

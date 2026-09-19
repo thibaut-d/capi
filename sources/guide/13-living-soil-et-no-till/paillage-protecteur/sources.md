@@ -23,3 +23,14 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », complémen
 - [Gürbüz et al. 2024 — Organic mulch materials, thickness and yield in *Capsicum annuum*](https://doi.org/10.21597/jist.1326729) — *J. Inst. Sci. Technol.* 14(1) · accès libre · Niveau A
   · Ce qu'on y prend ici : l'épaisseur compte : 15 cm de paillis testé, bien au-delà des 2-5 cm habituels en bac.
 
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [Pillbugs and Sowbugs](https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/) — UC IPM · inspiration seule
+  · Ce qu'on y prend ici : le paillis organique abrite les cloportes ; là où ils abîment semis et fruits bas, UC IPM conseille bac surélevé, paillis plastique et arrosage matinal.
+
+- [Living Soil Indoors: Guidance for Stable Systems](https://gardenculturemagazine.com/living-soil-indoors-guidance/) — Gareth Hopcroft, Garden Culture Magazine, 2026 · inspiration seule
+  · Ce qu'on y prend ici : un paillis trop épais retient trop d'humidité, coupe l'air et favorise le botrytis en intérieur.
+

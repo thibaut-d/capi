@@ -36,3 +36,14 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier co
 - [Comment avoir un terreau vivant dans une jardinière ?](https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/) — Fahima Mosbah, Jardinons Sol Vivant, 2021 (lu via Wayback) · inspiration seule
   · Ce qu'on y prend ici : la version balcon francophone : « rendre au terreau ce qu'il nous a donné » — lasagne en pot, compostage de surface, compost à moitié mûr, jamais de pot vide.
 
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [Soil Biology Primer](https://www.envirothonpa.org/wp-content/uploads/2014/04/7-Soil-Biology-Primer.pdf) — Ingham et al., USDA NRCS · domaine public · fichier `13-living-soil-et-no-till/vie-biologique-du-sol/usda-nrcs-soil-biology-primer.pdf` (hors git)
+  · Ce qu'on y prend ici : le réseau trophique du sol en six étages (bactéries, champignons, protozoaires, nématodes, arthropodes, vers) avec ses ordres de grandeur — la définition institutionnelle du « vivant » du sol vivant.
+
+- [Bonkowski 2004 — Protozoa and plant growth: the microbial loop in soil revisited](https://doi.org/10.1111/j.1469-8137.2004.01066.x) — *New Phytologist* 162 · © résumé lu · Niveau B
+  · Ce qu'on y prend ici : ce sont les brouteurs de bactéries qui rendent l'azote à la plante : le « vivant » utile est en grande partie invisible.
+

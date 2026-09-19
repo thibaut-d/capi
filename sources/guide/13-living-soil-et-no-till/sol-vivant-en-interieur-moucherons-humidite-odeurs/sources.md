@@ -29,3 +29,20 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [BuildASoil No-Till Living Soil Bundle](https://buildasoil.com/products/buildasoil-no-till-living-soil-bundle) — BuildASoil, fiche produit · inspiration seule
   · Ce qu'on y prend ici : le kit no-till standard inclut un Bti (Aquabac) contre les sciarides : le problème est attendu, pas exceptionnel.
 
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [Living Soil Indoors: Guidance for Stable Systems](https://gardenculturemagazine.com/living-soil-indoors-guidance/) — Gareth Hopcroft, Garden Culture Magazine, 2026 · inspiration seule
+  · Ce qu'on y prend ici : contre les sciarides en bac vivant : *Steinernema feltiae* (rapide) puis *Stratiolaelaps* (long terme) ; les staphylins marchent mais mangent les top-dressings et montent dans la canopée.
+
+- [*Stratiolaelaps scimitus*](https://en.wikipedia.org/wiki/Stratiolaelaps_scimitus) — Wikipédia EN · CC BY-SA 4.0
+  · Ce qu'on y prend ici : l'acarien prédateur du sol : 13 mm de surface, 5 proies par jour, persiste sans sciarides ; « ne tolère pas l'eau stagnante » — un bac noyé le perd.
+
+- [Rove Beetle *Dalotia coriaria*](https://www.arbico-organics.com/product/rove-beetle-atheta-coriaria-dalotia-coriaria/beneficial-insects-predators-parasites) — ARBICO Organics · et [Atheta-System](https://www.biobest.com/products/atheta-system) — Biobest · inspiration seule
+  · Ce qu'on y prend ici : cycle 21 jours à 21 °C, 50-80 % d'humidité, 10-20 par m² ; adultes ailés qui recolonisent.
+
+- [Springtails](https://ipm.ucanr.edu/home-and-landscape/springtails/) — UC IPM · inspiration seule
+  · Ce qu'on y prend ici : les collemboles ne sont pas des sciarides : sauteurs, inoffensifs sur plantes adultes, signe d'un substrat humide et riche.
+

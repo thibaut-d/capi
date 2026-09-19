@@ -62,3 +62,17 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier co
 - [Evans — Greenhouse substrates: physical properties](https://greenhouse.hosted.uark.edu/Unit07/Section02.html) — University of Arkansas · inspiration seule
   · Ce qu'on y prend ici : cibles physiques : 10-20 % d'air, 50-65 % d'eau ; un 60 L saturé pèse 40-50 kg — à savoir avant de le poser sur un plancher ou de vouloir le déplacer.
 
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [Living Soil Indoors: Guidance for Stable Systems](https://gardenculturemagazine.com/living-soil-indoors-guidance/) — Gareth Hopcroft, Garden Culture Magazine, 2026 · inspiration seule
+  · Ce qu'on y prend ici : en intérieur, préférer nématodes *Steinernema* et *Stratiolaelaps* aux communautés complexes ; staphylins qui grimpent, couverts qui hébergent thrips et acariens, paillis épais et botrytis.
+
+- [Rove Beetle *Dalotia coriaria*](https://www.arbico-organics.com/product/rove-beetle-atheta-coriaria-dalotia-coriaria/beneficial-insects-predators-parasites) — ARBICO Organics · et [Atheta-System](https://www.biobest.com/products/atheta-system) — Biobest · inspiration seule
+  · Ce qu'on y prend ici : staphylin *Dalotia* : 1-2 par pied carré, 21 jours de cycle à 21 °C, s'établit durablement ; mange aussi les collemboles.
+
+- [*Stratiolaelaps scimitus*](https://en.wikipedia.org/wiki/Stratiolaelaps_scimitus) — Wikipédia EN · CC BY-SA 4.0
+  · Ce qu'on y prend ici : *Stratiolaelaps* : vit dans les 13 mm de surface, jusqu'à 5 proies par jour, survit sans proie sur algues et débris — le prédateur qui reste.
+

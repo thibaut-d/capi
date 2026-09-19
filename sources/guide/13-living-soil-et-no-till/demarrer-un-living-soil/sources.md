@@ -36,3 +36,11 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier co
 - [Living Soil richtig anwenden: die komplette Anleitung](https://www.couple-of-plants.de/post/living-soil-anleitung) — Couple of Plants (DE), 2026 · inspiration seule
   · Ce qu'on y prend ici : 1-4 semaines de repos après recharge avant de replanter ; replanter trop tôt est une des six erreurs listées.
 
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [Schindler et al. 2019 — Arthropod communities on green roofs over three years](https://doi.org/10.7717/peerj.6445) — *PeerJ* 7:e6445, PMC6430103 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : la faune d'un bac neuf vient des intrants non stérilisés (compost, mottes) et du voisinage ; compter deux-trois saisons pour une communauté stable dehors.
+

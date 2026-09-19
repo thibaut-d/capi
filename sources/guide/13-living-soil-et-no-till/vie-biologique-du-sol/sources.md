@@ -48,3 +48,38 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », complémen
 - [Graber et al. 2010 — Biochar impact on pepper and tomato in soilless media](https://doi.org/10.1007/s11104-010-0544-6) — *Plant and Soil* 337 · © résumé lu · Niveau A
   · Ce qu'on y prend ici : 16 des 20 isolats bactériens de la rhizosphère sous biochar sont des promoteurs de croissance ou agents de biocontrôle connus : le biochar comme habitat microbien plutôt que comme engrais.
 
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [Living Soil Indoors: Guidance for Stable Systems](https://gardenculturemagazine.com/living-soil-indoors-guidance/) — Gareth Hopcroft, Garden Culture Magazine, 2026 · inspiration seule
+  · Ce qu'on y prend ici : l'écosystème d'un bac intérieur vu par un praticien : staphylins non sélectifs (mangent collemboles et top-dressings), collemboles et cloportes utiles sauf en explosion, couverts qui hébergent thrips et acariens, « ajouter de la complexité = ajouter des variables ».
+
+- [Soil Biology Primer](https://www.envirothonpa.org/wp-content/uploads/2014/04/7-Soil-Biology-Primer.pdf) — Ingham et al., USDA NRCS · domaine public · fichier `13-living-soil-et-no-till/vie-biologique-du-sol/usda-nrcs-soil-biology-primer.pdf` (hors git)
+  · Ce qu'on y prend ici : ordres de grandeur : 10⁸-10⁹ bactéries et 10³-10⁶ protozoaires par cuillère à café ; les protozoaires libèrent l'azote en mangeant les bactéries ; six chapitres pour nommer chaque étage du réseau.
+
+- [Bonkowski 2004 — Protozoa and plant growth: the microbial loop in soil revisited](https://doi.org/10.1111/j.1469-8137.2004.01066.x) — *New Phytologist* 162 · © résumé lu · Niveau B
+  · Ce qu'on y prend ici : la boucle microbienne : les protozoaires qui broutent les bactéries libèrent l'azote et pilotent l'architecture racinaire — les brouteurs nourrissent la plante, pas les bactéries elles-mêmes.
+
+- [Jardibiodiv — Collemboles](https://ephytia.inrae.fr/fr/C/25145/jardibiodiv-Collemboles-arthropleones) et [Cloportes](https://ephytia.inrae.fr/fr/C/25151/jardibiodiv-Cloportes) — Université de Lorraine / INRAE Ephytia · inspiration seule
+  · Ce qu'on y prend ici : fiches françaises pour nommer collemboles (fongivores, microporosités, régulation des champignons) et cloportes (détritivores, digèrent la cellulose, aiment le calcaire) qu'on voit « dans un pot ».
+
+- [Springtails](https://ipm.ucanr.edu/home-and-landscape/springtails/) — UC IPM · inspiration seule
+  · Ce qu'on y prend ici : collemboles : habitat = sol amendé de compost et paillis organiques ; petits trous sur semis seulement, jamais sur plantes adultes.
+
+- [Pillbugs and Sowbugs](https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/) — UC IPM · inspiration seule
+  · Ce qu'on y prend ici : cloportes : décomposeurs importants, mais grignotent semis, jeunes racines et fruits au contact du sol ; réduire humidité et litière en surface si pullulation.
+
+- [Gange 2000 — Arbuscular mycorrhizal fungi, Collembola and plant growth](https://doi.org/10.1016/S0169-5347(00)01940-6) — *Trends Ecol. Evol.* 15(9) · © résumé lu · Niveau B
+  · Ce qu'on y prend ici : collemboles et mycorhizes : broutage léger stimule, broutage intense réduit — dépendance à la densité.
+
+- [Thakur et al. 2015 — Cascading effects of belowground predators on plant communities are density-dependent](https://doi.org/10.1002/ece3.1597) — *Ecology and Evolution* 5(19), PMC4667818 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : acarien prédateur lâché à forte densité en microcosme : biomasse des monocultures en baisse (les collemboles broutés ne minéralisent plus).
+
+- [Partsch, Milcu & Scheu 2006 — Decomposers (Lumbricidae, Collembola) affect plant performance](https://doi.org/10.1890/0012-9658(2006)87[2548:DLCAPP]2.0.CO;2) — *Ecology* 87(10) · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : vers et collemboles n'agissent pas sur les mêmes plantes ni par les mêmes voies (vers → pousses de graminées ; collemboles → azote des légumineuses).
+
+- [Schindler et al. 2019 — Arthropod communities on green roofs over three years](https://doi.org/10.7717/peerj.6445) — *PeerJ* 7:e6445, PMC6430103 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : un substrat neuf dehors passe de 250 à 2 000 arthropodes par placette en trois ans, dominés par collemboles, acariens, fourmis, pucerons et sciarides ; c'est l'emplacement qui décide.
+

@@ -47,6 +47,13 @@ racinaire), Zhang 2024 (engrais vert + biochar : +27 à +73 %), notices Blumat e
 Vivant (lasagne en pot, via Wayback), Couple of Plants (DE : 30-50 L, vers dès 30-50 L), Terralba (kit
 200 L = 8-12 L par plant).
 
+L'écosystème d'un bac (lot 6, 2026-09-19, même fichier) : Hopcroft / Garden Culture 2026 (staphylins non
+sélectifs, explosions de collemboles, couverts qui hébergent thrips), USDA Soil Biology Primer (domaine
+public, ordres de grandeur), Bonkowski 2004 (boucle microbienne), Jardibiodiv INRAE (fiches FR collemboles,
+cloportes), UC IPM (collemboles, cloportes, plantes insectaires), Gange 2000 et Thakur 2015 (effets
+dépendants de la densité), Partsch 2006, fiches *Dalotia* et *Stratiolaelaps*, Schindler 2019 (colonisation
+d'un substrat neuf : ×8 en trois ans), Li 2021 (romarin-poivron, CC BY), Brito 2021 (basilic-piment).
+
 À explorer ensuite (non parcourus) : Percy's Grow Room (forum, recettes living soil), ILGM
 (guides débutants), GrowDiaries (journaux), Zamnesia (hydro piment), Cannoptikum (conduite),
 BudTrainer (LST).

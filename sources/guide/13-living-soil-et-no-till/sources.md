@@ -838,3 +838,130 @@ ScienceDirect renvoie une page vide au robot malgré le statut « bronze OA » ;
   · Droits : **inspiration seule** (© BuildASoil)
   · Pages : « Couverts végétaux », « Chop and drop », « Plantes amendantes »
   · Ce qu'on y prend : douze espèces (trèfles blanc nain, rouge, incarnat, mélilot ; vesces velue et commune ; pois fourrager ; lentille ; niébé ; sarrasin ; millet ; lin) ; **semis ≈ 6 g (½ c. à s.) par pied carré, 12-15 g en semis dense ; un pot de 19 L ≈ 1 pied carré** ; deux usages : **entre deux cycles** (semer après récolte ou sous-semer avant, laisser 8-15 cm, faucher deux semaines avant de replanter) ou **paillis vivant, à semer seulement quand la culture principale « pousse déjà vigoureusement »** pour éviter la compétition ; faucher en surface et laisser sur place, couvrir de carton pour accélérer. BuildASoil dit lui-même que le couvert semé trop tôt concurrence la plante — cohérent avec SDSU 2023, Leslie 2024, Pfeiffer 2015.
+
+## Recherche ciblée sol vivant — lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Demande du propriétaire : des sources sur **le bac comme écosystème** — qui vit dedans au-delà des
+microbes et des vers, comment ça se met en place, ce qui s'introduit (« clean-up crew », prédateurs
+du sol), ce qui arrive tout seul, et l'étage aérien (plantes compagnes, plantes à auxiliaires).
+18 sources, toutes lues (WebFetch ou curl ; deux résumés via OpenAlex/CrossRef quand l'éditeur
+bloque) ; deux PDF hors git : `vie-biologique-du-sol/usda-nrcs-soil-biology-primer.pdf` (domaine
+public) et `15-pleine-terre-et-sol/plantes-compagnes/rvads-2021-brito-aromatiques-piment-consorcio.pdf`.
+Les API OpenAlex et Semantic Scholar ont plafonné (429) en cours de route : quatre résumés de
+microcosmes n'ont pu être relus qu'en extraits de moteur de recherche, signalé à chaque fois.
+
+Ce qu'on retient (cinq points pour les pages) :
+
+1. **Un bac n'est pas un écosystème fermé, c'est un écosystème qui se colonise.** Sur des toits
+   végétalisés neufs (Schindler 2019), la faune passe de 250 à 2 000 individus par placette en
+   trois ans, dominée par collemboles, acariens, fourmis, pucerons et sciarides ; les colons arrivent
+   par l'air, par les mottes et par le substrat non stérilisé. Un bac extérieur se peuple seul ; un
+   bac intérieur ne reçoit que ce qu'on y met (compost, lombricompost, mottes) — et ce qu'on y met
+   vient avec ses sciarides.
+2. **La boucle microbienne est le moteur, pas les « bestioles » visibles.** Bonkowski 2004 : les
+   protozoaires qui broutent les bactéries de la rhizosphère libèrent l'azote et, surtout, pilotent
+   l'architecture racinaire ; le Soil Biology Primer donne les ordres de grandeur (10⁸-10⁹
+   bactéries, 10³-10⁶ protozoaires par cuillère à café de sol fertile). La partie invisible fait le
+   travail ; les collemboles et cloportes sont la partie visible d'un sol qui fonctionne, pas sa cause.
+3. **Les décomposeurs sont utiles en nombre modéré et gênants en explosion.** Collemboles : à faible
+   densité ils stimulent mycorhizes et croissance, à forte densité ils les réduisent (Gange 2000,
+   Thakur 2015) ; cloportes et collemboles en surnombre grignotent semis et radicelles (UC IPM,
+   Hopcroft 2026). Le déclencheur des explosions est toujours le même : trop de matière fraîche
+   d'un coup (chop and drop massif, top-dressing protéiné, paillis épais et détrempé).
+4. **Les prédateurs introduits ne sont pas sélectifs.** Les staphylins *Dalotia* mangent aussi les
+   collemboles et les top-dressings au poisson ou à l'os, et grimpent dans la canopée en surnombre ;
+   les acariens *Stratiolaelaps* mangent les collemboles ; un acarien prédateur à forte densité a
+   réduit la biomasse des monocultures en microcosme (Thakur 2015). Nématodes *Steinernema* et
+   *Stratiolaelaps* restent « plus prévisibles qu'une communauté complexe » (Hopcroft 2026).
+   « Ajouter de la complexité, c'est ajouter des variables à gérer. »
+5. **L'étage aérien fait partie du bac.** Romarin en bordure de poivron sous serre : thrips,
+   pucerons et aleurodes nettement réduits sans toucher aux auxiliaires (Li 2021, CC BY) ; basilic
+   et coriandre en consorcio changent surtout la fréquentation des pollinisateurs (Brito 2021) ; les
+   plantes insectaires (alysse, ombellifères) nourrissent syrphes et parasitoïdes (UC IPM). Dans un
+   bac de 60 L, une bordure d'alysse ou un pied de basilic est le compagnon prouvé ; les listes
+   classiques restent du folklore (page « Plantes compagnes », domaine 15).
+
+### Le concept et ses limites
+
+- [Living Soil Indoors: Guidance for Stable Systems](https://gardenculturemagazine.com/living-soil-indoors-guidance/) — Gareth Hopcroft (Ecothrive), *Garden Culture Magazine* n° 70, anglais, article (08/06/2026) ★★
+  · Droits : **inspiration seule** (© Garden Culture Magazine)
+  · Pages : « Vie biologique du sol », « Living soil en bac intérieur », « Sol vivant en intérieur : moucherons, humidité, odeurs », « Couverts végétaux », « Chop and drop », « Les erreurs du débutant », 24-maladies (auxiliaires, sciarides)
+  · Ce qu'on y prend : le meilleur texte trouvé sur l'écosystème d'un bac intérieur, écrit par un acteur du sol vivant qui en connaît les ratés — **staphylins introduits contre sciarides et thrips « observés en train de manger les top-dressings au frass, à la farine de poisson ou d'os »**, et grimpant dans la canopée quand ils sont nombreux ; nématodes *Steinernema feltiae* (action rapide) et acariens *Stratiolaelaps* (suppression longue) « plus prévisibles » ; **collemboles et cloportes bénéfiques en nombre normal, mais un excès de matière fraîche déclenche des explosions et, sous pression, ils grignotent les radicelles des transplants** ; vers : redistribuent les nutriments sur plusieurs cycles, lents ; **couverts : hébergent thrips et acariens dans la strate basse, concurrencent l'azote en volume confiné, dérèglent l'humidité** ; chop and drop massif = pic d'activité, explosion de détritivores, faim d'azote temporaire ; paillis épais = trop d'humidité, moins d'air, botrytis. Phrase à garder : « ajouter de la complexité augmente le nombre de variables à gérer ».
+
+- [Soil Biology Primer](https://www.envirothonpa.org/wp-content/uploads/2014/04/7-Soil-Biology-Primer.pdf) — Elaine R. Ingham et al., USDA Natural Resources Conservation Service / Soil and Water Conservation Society, anglais, brochure (34 p., 1999-2000) ★★★ (référence institutionnelle) · Niveau B (synthèse)
+  · Droits : **domaine public** (œuvre du gouvernement fédéral américain ; l'édition SWCS imprimée est sous copyright, le texte NRCS en ligne ne l'est pas) · Fichier : `vie-biologique-du-sol/usda-nrcs-soil-biology-primer.pdf` (hors git) · [Page NRCS « Soil Food Web »](https://www.blogs.nrcs.usda.gov/wps/portal/nrcs/detailfull/soils/health/biology/?cid=nrcs142p2_053868)
+  · Pages : « Vie biologique du sol », « Reconnaître un sol en bonne santé », « Qu'est-ce que le living soil », « Vers Eisenia », glossaire
+  · Ce qu'on y prend : la description canonique du réseau trophique du sol en six chapitres (bactéries, champignons, protozoaires, nématodes, arthropodes, vers) avec les ordres de grandeur : **100 millions à 1 milliard de bactéries par cuillère à café de sol productif** (« autant de masse que deux vaches par acre »), **1 000 à 1 million de protozoaires par cuillère à café** selon la fertilité, protozoaires qui « libèrent l'excès d'azote en mangeant les bactéries », sols forestiers à dominante fongique (amibes à thèque, ciliés) contre sols bactériens (flagellés, amibes nues) ; arthropodes = broyeurs qui ouvrent la matière aux microbes ; vers = premiers en biomasse. C'est le texte d'origine d'Ingham, à utiliser pour les faits comptés, pas pour les recommandations commerciales du Soil Food Web School (voir la critique Garden Myths déjà citée).
+
+- [Bonkowski 2004 — Protozoa and plant growth: the microbial loop in soil revisited](https://doi.org/10.1111/j.1469-8137.2004.01066.x) — *New Phytologist* 162(3):617-631, Allemagne, anglais, revue ★★★ (≈ 880 citations) · Niveau B (synthèse de preuves primaires)
+  · Droits : © New Phytologist Trust / Wiley, hybride — **inspiration seule** (résumé complet lu via OpenAlex, l'éditeur renvoie 403)
+  · Pages : « Vie biologique du sol », « Nourrir le sol plutôt que la plante », « Mycorhizes et champignons du sol »
+  · Ce qu'on y prend : la « boucle microbienne » — la plante exsude du carbone, les rhizobactéries s'en nourrissent, **les protozoaires broutent les bactéries et relâchent les nutriments** (l'azote surtout) ; mais la revue va plus loin : **l'effet des rhizobactéries sur l'architecture racinaire est largement piloté par les protozoaires brouteurs**, avec un effet « en contraste net » avec celui des mycorhizes ; l'architecture racinaire étant la clé de l'efficacité en eau et en nutriments, la microfaune est un levier de croissance à part entière. Le fondement scientifique de « nourrir le sol » : ce sont les brouteurs, pas les bactéries elles-mêmes, qui nourrissent la plante.
+
+### La faune du sol en pot : décomposeurs
+
+- [Collemboles arthropléones](https://ephytia.inrae.fr/fr/C/25145/jardibiodiv-Collemboles-arthropleones) et [Cloportes](https://ephytia.inrae.fr/fr/C/25151/jardibiodiv-Cloportes) — fiches Jardibiodiv, Apolline Auclerc, Laboratoire Sols et Environnement (Université de Lorraine / INRAE), sur Ephytia INRAE, français, fiches d'identification ★★★ · [présentation HAL](https://hal.univ-lorraine.fr/hal-02972200)
+  · Droits : **inspiration seule** (© INRAE Ephytia, licence non affichée ; textes courts, à reformuler)
+  · Pages : « Vie biologique du sol », « Reconnaître un sol en bonne santé », « Vers Eisenia » (voisinage), glossaire, 15-biodiversité et auxiliaires
+  · Ce qu'on y prend : la source francophone de référence pour nommer ce qu'on voit sauter « dans votre compost ou encore dans un pot » — collemboles : sans ailes, furca pour sauter, collophore ventral pour s'hydrater, **fongivores et saprophages (champignons, algues, bactéries des végétaux en décomposition)**, mues toute la vie, parthénogenèse fréquente, proies des acariens, coléoptères et fourmis, « rôle essentiel pour la fertilité : microporosités, dégradation de la matière organique, dissémination et régulation des bactéries et champignons » ; cloportes : crustacés à sept paires de pattes, œufs portés dans une poche ventrale ≈ 40 jours, maturité à un an, vivent ≈ 2 ans, **détritivores capables de digérer la cellulose grâce à leur microflore intestinale**, lucifuges, **préfèrent les milieux calcaires** (squelette) — *Porcellio scaber* et *Oniscus asellus* au jardin ; « inoffensifs, ils accélèrent la décomposition en fragmentant les végétaux ». Vingt-huit fiches au même format (staphylins, carabes, acariens, vers…) pour un futur « qui vit dans mon bac ».
+
+- [Springtails](https://ipm.ucanr.edu/home-and-landscape/springtails/) — UC Statewide IPM Program, anglais, fiche ★★★
+  · Droits : **inspiration seule** (© 1996-2026 UC Regents)
+  · Pages : « Vie biologique du sol », « Sol vivant en intérieur : moucherons, humidité, odeurs », 03-jeunes plants
+  · Ce qu'on y prend : ≈ 1,5 mm, sautent de plusieurs centimètres, pondent en groupes dans le sol humide riche en matière organique ; **« sol amendé de compost, litière, paillis organiques »** = leur habitat, donc un bac vivant en a toujours ; mangent végétaux en décomposition, champignons, moisissures, algues ; **certaines espèces creusent de petits trous ronds dans feuilles et racines de semis**, « rarement assez pour justifier un traitement », plantes adultes indemnes ; gestion = moins d'humidité et de matière organique en excès, drainage. Rassurer sur les collemboles, sauf au stade semis.
+
+- [Pillbugs and Sowbugs](https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/) — UC Statewide IPM Program, anglais, fiche ★★★
+  · Droits : **inspiration seule** (© 1996-2026 UC Regents)
+  · Pages : « Vie biologique du sol », « Paillage protecteur », « Living soil en bac extérieur », 19-fructification (fruits au contact du sol)
+  · Ce qu'on y prend : crustacés (Isopoda), 8-19 mm, vivent 2-5 ans, « décomposeurs importants de la matière organique » ; **mais abîment à l'occasion « semis, jeunes racines, feuilles basses et fruits ou légumes touchant le sol »** ; besoin d'humidité, cachés sous litière ; gestion = réduire matière en décomposition et humidité en surface, arroser le matin, **bacs surélevés et paillis plastique plutôt qu'organique là où ils pullulent**. Le compromis à expliquer : le paillis qui nourrit le bac nourrit aussi les cloportes ; garder les fruits bas hors du sol.
+
+- [Gange 2000 — Arbuscular mycorrhizal fungi, Collembola and plant growth](https://doi.org/10.1016/S0169-5347(00)01940-6) — *Trends in Ecology & Evolution* 15(9):369-372, Royaume-Uni, anglais, revue courte ★★★ · Niveau B
+  · Droits : © Elsevier — **inspiration seule** (résumé lu en extraits de moteur de recherche, éditeur en 403, API OpenAlex saturée)
+  · Pages : « Mycorhizes et champignons du sol », « Vie biologique du sol »
+  · Ce qu'on y prend : la revue de référence sur le broutage des mycorhizes par les collemboles — **à forte densité le broutage réduit l'activité mycorhizienne, à faible densité il la stimule** (libération des nutriments des hyphes sénescents, repousse fongique) et augmente directement la productivité de la plante ; la relation est **dépendante de la densité**, pas linéaire. La raison biologique du point 3 : un bac avec « quelques » collemboles va mieux qu'un bac sans, et moins bien qu'un bac qui en grouille.
+
+- [Thakur, Herrmann, Steinauer, Rennoch, Cesarz & Eisenhauer 2015 — Cascading effects of belowground predators on plant communities are density-dependent](https://doi.org/10.1002/ece3.1597) — *Ecology and Evolution* 5(19), Allemagne (iDiv), anglais, étude ★★★ · [PMC4667818](https://pmc.ncbi.nlm.nih.gov/articles/PMC4667818/) · Niveau A (microcosmes)
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Vie biologique du sol », 24-auxiliaires : acariens prédateurs
+  · Ce qu'on y prend : microcosmes avec **l'acarien prédateur *Hypoaspis aculeifer*** (du même groupe que le *Stratiolaelaps* vendu contre les sciarides) à deux densités, collemboles comme proies, quatre communautés végétales ; **à forte densité de prédateur, la biomasse aérienne des monocultures de graminée et de légumineuse baisse** (les collemboles broutés ne minéralisent plus), alors qu'en mélange d'espèces les graminées en profitent ; nitrification en hausse seulement sous légumineuses. Preuve directe qu'un prédateur du sol lâché « en masse » dans un bac monospécifique peut coûter de la croissance en cassant le maillon collembole.
+
+- [Partsch, Milcu & Scheu 2006 — Decomposers (Lumbricidae, Collembola) affect plant performance in model grasslands of different diversity](https://doi.org/10.1890/0012-9658(2006)87[2548:DLCAPP]2.0.CO;2) — *Ecology* 87(10):2548-2558, Allemagne, anglais, étude ★★★ · Niveau A (microcosmes en serre)
+  · Droits : © Ecological Society of America / Wiley — **inspiration seule** (résumé lu en extraits, éditeur en 403)
+  · Pages : « Vers Eisenia », « Vie biologique du sol », « Couverts végétaux »
+  · Ce qu'on y prend : vers de terre et collemboles croisés avec 1 à 8 espèces de plantes en microcosmes ; **les vers augmentent la biomasse des graminées et surtout des pousses (ratio pousses/racines en hausse)** ; les collemboles modifient l'acquisition d'azote des légumineuses (enrichissement ¹⁵N des pousses de sainfoin, probablement via les nodosités). Les deux groupes n'agissent pas sur les mêmes plantes ni par les mêmes voies : un « couvert de trèfle + vers » n'est pas un simple cumul.
+
+### Les prédateurs qu'on introduit
+
+- [Rove Beetle *Dalotia coriaria*](https://www.arbico-organics.com/product/rove-beetle-atheta-coriaria-dalotia-coriaria/beneficial-insects-predators-parasites) — ARBICO Organics (US, revendeur d'auxiliaires), anglais, fiche produit ★ · [Atheta-System](https://www.biobest.com/products/atheta-system) — Biobest (Belgique), anglais, fiche produit ★★ (producteur)
+  · Droits : **inspiration seule** (© 2026 ARBICO Organics ; © 2026 Biobest)
+  · Pages : 24-auxiliaires : acariens prédateurs et parasitoïdes, 24-moucherons du terreau, « Sol vivant en intérieur : moucherons, humidité, odeurs », « Living soil en bac intérieur »
+  · Ce qu'on y prend : staphylin prédateur généraliste du sol, larves et adultes chasseurs, **proies : larves de sciarides, mouches de rivage, pupes de thrips, collemboles, pucerons des racines** ; cycle ≈ 21 jours à 21 °C, actif de 13 à 32 °C, 50-80 % d'humidité ; **1-2 individus par pied carré** (≈ 10-20/m²) sur le substrat, s'établit durablement (adultes ailés, colonisation rapide), pas de diapause sous abri ; compatible nématodes et *Stratiolaelaps* ; fonctionne « en terreau, coco, laine de roche ». À lire avec Hopcroft 2026 : les collemboles sont sur la liste des proies.
+
+- [*Stratiolaelaps scimitus*](https://en.wikipedia.org/wiki/Stratiolaelaps_scimitus) — Wikipédia (EN), anglais, encyclopédie ★★
+  · Droits : **réutilisable** (CC BY-SA 4.0, attribution « Wikipedia »)
+  · Pages : 24-auxiliaires : acariens prédateurs et parasitoïdes, 24-moucherons du terreau, « Sol vivant en intérieur : moucherons, humidité, odeurs »
+  · Ce qu'on y prend : l'ex-*Hypoaspis miles* — **vit dans les 13 mm de surface du sol**, nymphes et adultes mangent jusqu'à 5 proies par jour (pupes de sciarides, collemboles, pupes de thrips), jusqu'à 3 œufs par femelle et par jour, œuf → adulte en 10-34 jours selon la chaleur ; **survit sans proie sur algues et débris végétaux** (d'où sa persistance dans un bac vivant), adapté aux serres humides mais « ne tolère pas l'eau stagnante ». Le prédateur « d'entretien » d'un bac : il reste quand les sciarides sont parties.
+
+### Comment un bac se peuple
+
+- [Schindler, Vasl, Blaustein, Gurevich, Kadas & Seifan 2019 — Fine-scale substrate heterogeneity does not affect arthropod communities on green roofs](https://doi.org/10.7717/peerj.6445) — *PeerJ* 7:e6445, Israël, anglais, étude ★★★ · [PMC6430103](https://pmc.ncbi.nlm.nih.gov/articles/PMC6430103/) · Niveau A (trois toits, trois ans)
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Living soil en bac extérieur », « Vie biologique du sol », « Démarrer un living soil », 15-biodiversité et auxiliaires
+  · Ce qu'on y prend : le meilleur analogue publié d'un « bac neuf dehors » — substrat artificiel sur toit, suivi trois ans : **250 ± 21 arthropodes par placette la première année, 1 080 la deuxième, 2 000 la troisième, 259 espèces au total** ; groupes dominants **collemboles, acariens, fourmis, pucerons et sciarides** ; l'hétérogénéité fine du substrat ne change rien, **c'est l'emplacement (le toit) qui décide de la communauté** ; les mottes et le substrat non stérilisé apportent les premiers colons. Traduction : un bac extérieur se colonise tout seul en deux-trois saisons, depuis son voisinage ; un bac intérieur ne recevra que ce qui entre avec les intrants.
+
+### L'étage aérien : plantes compagnes et plantes à auxiliaires
+
+- [Li, Zhang, Wu et al. 2021 — Intercropping rosemary (*Rosmarinus officinalis*) with sweet pepper (*Capsicum annuum*) reduces major pest population densities without impacting natural enemy populations](https://doi.org/10.3390/insects12010074) — *Insects* 12(1):74, Zhejiang Academy of Agricultural Sciences (Chine), anglais, étude ★★★ · [PMC7830198](https://pmc.ncbi.nlm.nih.gov/articles/PMC7830198/) · Niveau A (serre, douze placettes)
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : 15-plantes compagnes, 24-pucerons, 24-thrips, 24-aleurodes, « Living soil en bac extérieur », 16-environnements (serre)
+  · Ce qu'on y prend : serre de 45 × 15 m, placettes de poivron seul contre poivron bordé de romarin à 30 cm ; **thrips (*Frankliniella intonsa*), pucerons (*Myzus persicae*) et aleurodes (*Bemisia tabaci*) nettement moins denses** avec le romarin, **sans effet sur la punaise prédatrice *Orius sauteri* ni sur le parasitoïde *Encarsia formosa*** ; pas de rendement mesuré ; conclusion : associer romarin et lâchers d'auxiliaires. La seule association « prouvée sur piment » trouvée avec un dispositif propre — un pied de romarin au bord du bac.
+
+- [Brito, Togni & Venzon 2021 — Aromatic plants and chili pepper intercropping as a pest management strategy](https://doi.org/10.18378/rvads.v16i4.8439) — *Revista Verde de Agroecologia e Desenvolvimento Sustentável* 16(4):345-350, Pará (Brésil), anglais/portugais, étude ★★ · Niveau A (blocs randomisés, cinq répétitions)
+  · Droits : accès libre (Dialnet), licence de la revue non affichée dans le PDF — **inspiration seule** · Fichier : `15-pleine-terre-et-sol/plantes-compagnes/rvads-2021-brito-aromatiques-piment-consorcio.pdf` (hors git)
+  · Pages : 15-plantes compagnes, 18-pollinisation
+  · Ce qu'on y prend : *Capsicum frutescens* en consorcio avec basilic et coriandre, comptages hebdomadaires d'arthropodes par groupe fonctionnel, fruits et fruits percés par plante ; **seule l'abondance des pollinisateurs diffère significativement entre traitements** ; les auteurs concluent prudemment que l'association « peut favoriser » les ennemis naturels. Le contre-exemple honnête : le basilic à côté du piment attire des pollinisateurs, mais l'effet anti-ravageurs n'est pas démontré ici.
+
+- [Insectary Plants](https://ipm.ucanr.edu/environmental-protection-and-pesticide-stewardship/insectary-plants/) — UC Statewide IPM Program, anglais, fiche ★★★ · [Sweet Alyssum](https://ucanr.edu/blog/uc-master-gardeners-diggin-it-slo/article/sweet-alyssum) — UC Master Gardeners (San Luis Obispo), anglais, billet ★★
+  · Droits : **inspiration seule** (© UC Regents)
+  · Pages : 15-plantes compagnes, 15-biodiversité et auxiliaires, 24-auxiliaires : coccinelles, chrysopes, « Living soil en bac extérieur »
+  · Ce qu'on y prend : définition — « plantes cultivées pour attirer, nourrir et abriter parasitoïdes et prédateurs » (nectar et pollen pour les adultes) ; en bordure ou en touffes intercalées ; **l'alysse (*Lobularia maritima*) attire syrphes, coccinelles, chrysopes et micro-guêpes**, avec l'essai californien laitue-alysse-syrphes contre pucerons comme preuve de terrain ; « laissez-la retomber d'une jardinière ou d'un panier suspendu » ; précaution : éviter les espèces qui hébergent les ravageurs ou maladies de la culture. Le compagnon de bac le plus simple à recommander.

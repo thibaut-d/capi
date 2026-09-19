@@ -39,3 +39,11 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier co
 - [Comment avoir un terreau vivant dans une jardinière ?](https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/) — Fahima Mosbah, Jardinons Sol Vivant, 2021 (lu via Wayback) · inspiration seule
   · Ce qu'on y prend ici : laisser le sol nu quelques semaines au printemps pour qu'il se réchauffe avant de pailler — l'erreur inverse du paillage permanent en climat frais.
 
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [Living Soil Indoors: Guidance for Stable Systems](https://gardenculturemagazine.com/living-soil-indoors-guidance/) — Gareth Hopcroft, Garden Culture Magazine, 2026 · inspiration seule
+  · Ce qu'on y prend ici : trop de matière fraîche d'un coup, paillis trop épais et détrempé, auxiliaires lâchés « au cas où » : les trois façons de déséquilibrer l'écosystème d'un bac.
+

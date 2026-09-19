@@ -57,3 +57,17 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier co
 - [Comment avoir un terreau vivant dans une jardinière ?](https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/) — Fahima Mosbah, Jardinons Sol Vivant, 2021 (lu via Wayback) · inspiration seule
   · Ce qu'on y prend ici : vers ajoutés en option dans la « lasagne en pot » ; adresses de dons de vers (plus2vers.com).
 
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [Partsch, Milcu & Scheu 2006 — Decomposers (Lumbricidae, Collembola) affect plant performance](https://doi.org/10.1890/0012-9658(2006)87[2548:DLCAPP]2.0.CO;2) — *Ecology* 87(10) · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : en microcosme, les vers augmentent surtout la biomasse des pousses de graminées (ratio pousses/racines en hausse) ; effet distinct de celui des collemboles.
+
+- [Living Soil Indoors: Guidance for Stable Systems](https://gardenculturemagazine.com/living-soil-indoors-guidance/) — Gareth Hopcroft, Garden Culture Magazine, 2026 · inspiration seule
+  · Ce qu'on y prend ici : les vers redistribuent les nutriments d'un bac no-till sur plusieurs cycles : utile, mais lent.
+
+- [Soil Biology Primer](https://www.envirothonpa.org/wp-content/uploads/2014/04/7-Soil-Biology-Primer.pdf) — Ingham et al., USDA NRCS · domaine public · fichier `13-living-soil-et-no-till/vie-biologique-du-sol/usda-nrcs-soil-biology-primer.pdf` (hors git)
+  · Ce qu'on y prend ici : chapitre « earthworms » : premiers en biomasse parmi les invertébrés du sol, tonnes de turricules par acre et par an.
+

@@ -52,3 +52,14 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier co
 - [BuildASoil Cover Crop Blend](https://buildasoil.com/products/clover-cover-crop-blend-12-seed-60-percent-clover) — BuildASoil, fiche produit · inspiration seule
   · Ce qu'on y prend ici : semis ≈ 6 g par pied carré (un pot de 19 L ≈ 1 pied carré), 12-15 g en dense ; paillis vivant à semer seulement quand la culture pousse déjà vigoureusement ; entre deux cycles, faucher deux semaines avant de replanter.
 
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [Living Soil Indoors: Guidance for Stable Systems](https://gardenculturemagazine.com/living-soil-indoors-guidance/) — Gareth Hopcroft, Garden Culture Magazine, 2026 · inspiration seule
+  · Ce qu'on y prend ici : les couverts d'un bac intérieur hébergent thrips et acariens dans la strate basse, concurrencent l'azote et dérèglent l'humidité — un praticien du living soil qui les déconseille en pot.
+
+- [Partsch, Milcu & Scheu 2006 — Decomposers (Lumbricidae, Collembola) affect plant performance](https://doi.org/10.1890/0012-9658(2006)87[2548:DLCAPP]2.0.CO;2) — *Ecology* 87(10) · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : collemboles et légumineuses : les collemboles modifient l'acquisition d'azote des légumineuses (via les nodosités) — le couvert de trèfle interagit avec la faune du bac.
+

@@ -28,3 +28,14 @@
   · **Licence : CC BY 3.0 US**
   · Pages : Thrips
   · Usage : comparaison de deux espèces de thrips sur la même photo.
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [Li et al. 2021 — Intercropping rosemary with sweet pepper reduces major pest densities without impacting natural enemies](https://doi.org/10.3390/insects12010074) — *Insects* 12(1):74, PMC7830198 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : romarin en bordure de poivron : *Frankliniella intonsa* nettement moins dense, sans effet sur *Orius sauteri*.
+
+- [Living Soil Indoors: Guidance for Stable Systems](https://gardenculturemagazine.com/living-soil-indoors-guidance/) — Gareth Hopcroft, Garden Culture Magazine, 2026 · inspiration seule
+  · Ce qu'on y prend ici : les couverts denses au pied des plantes en bac hébergent thrips et acariens : un couvert peut entretenir le problème.
+

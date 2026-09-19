@@ -19,3 +19,20 @@
   · **Licence : CC BY-SA 4.0**
   · Pages : Auxiliaires : acariens prédateurs et parasitoïdes
   · Usage : vidéo d'un acarien prédateur chassant un puceron du laiteron — pas une photo statique, mais seul document vivant trouvé avec licence réutilisable ; une capture d'écran pourrait servir d'illustration.
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [*Stratiolaelaps scimitus*](https://en.wikipedia.org/wiki/Stratiolaelaps_scimitus) — Wikipédia EN · CC BY-SA 4.0
+  · Ce qu'on y prend ici : *Stratiolaelaps scimitus* (ex-*Hypoaspis miles*) : 13 mm de surface du sol, 5 proies/jour, 3 œufs/jour, 10-34 jours œuf-adulte, survit sans proie, pas d'eau stagnante.
+
+- [Rove Beetle *Dalotia coriaria*](https://www.arbico-organics.com/product/rove-beetle-atheta-coriaria-dalotia-coriaria/beneficial-insects-predators-parasites) — ARBICO Organics · et [Atheta-System](https://www.biobest.com/products/atheta-system) — Biobest · inspiration seule
+  · Ce qu'on y prend ici : le staphylin *Dalotia coriaria* comme complément : larves de sciarides, pupes de thrips, pucerons des racines ; 1-2 par pied carré ; compatible nématodes et *Stratiolaelaps*.
+
+- [Thakur et al. 2015 — Cascading effects of belowground predators on plant communities are density-dependent](https://doi.org/10.1002/ece3.1597) — *Ecology and Evolution* 5(19), PMC4667818 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : un acarien prédateur du même groupe (*Hypoaspis aculeifer*) lâché à forte densité a réduit la croissance des monocultures en microcosme en cassant le maillon collembole : doser.
+
+- [Living Soil Indoors: Guidance for Stable Systems](https://gardenculturemagazine.com/living-soil-indoors-guidance/) — Gareth Hopcroft, Garden Culture Magazine, 2026 · inspiration seule
+  · Ce qu'on y prend ici : retour de terrain : nématodes et *Stratiolaelaps* « plus prévisibles » que staphylins en sol vivant (ces derniers mangent aussi les top-dressings).
+

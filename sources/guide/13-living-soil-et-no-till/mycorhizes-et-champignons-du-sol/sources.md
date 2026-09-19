@@ -57,3 +57,14 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », complémen
 - [Graber et al. 2010 — Biochar impact on pepper and tomato in soilless media](https://doi.org/10.1007/s11104-010-0544-6) — *Plant and Soil* 337 · © résumé lu · Niveau A
   · Ce qu'on y prend ici : le biochar déplace la communauté microbienne de la rhizosphère vers des promoteurs de croissance et agents de biocontrôle chez le piment.
 
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [Gange 2000 — Arbuscular mycorrhizal fungi, Collembola and plant growth](https://doi.org/10.1016/S0169-5347(00)01940-6) — *Trends Ecol. Evol.* 15(9) · © résumé lu · Niveau B
+  · Ce qu'on y prend ici : les collemboles broutent les hyphes mycorhiziens : à faible densité ça stimule (nutriments des hyphes sénescents, repousse), à forte densité ça réduit l'activité mycorhizienne.
+
+- [Bonkowski 2004 — Protozoa and plant growth: the microbial loop in soil revisited](https://doi.org/10.1111/j.1469-8137.2004.01066.x) — *New Phytologist* 162 · © résumé lu · Niveau B
+  · Ce qu'on y prend ici : l'effet des protozoaires sur les racines est « en contraste net » avec celui des mycorhizes : deux leviers différents de l'architecture racinaire.
+

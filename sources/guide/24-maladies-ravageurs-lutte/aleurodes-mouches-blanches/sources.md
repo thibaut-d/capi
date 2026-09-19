@@ -20,3 +20,11 @@
   · **Licence : domaine public**
   · Pages : Aleurodes (mouches blanches)
   · Usage : macrophoto nette d'adultes, source USDA sans ambiguïté de droits.
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [Li et al. 2021 — Intercropping rosemary with sweet pepper reduces major pest densities without impacting natural enemies](https://doi.org/10.3390/insects12010074) — *Insects* 12(1):74, PMC7830198 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : romarin en bordure de poivron : *Bemisia tabaci* nettement moins abondant, parasitoïde *Encarsia formosa* non affecté.
+

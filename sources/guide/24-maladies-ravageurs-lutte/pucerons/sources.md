@@ -19,3 +19,14 @@
   · **Licence : variable par fichier** (structured data CC0, texte non structuré CC BY-SA 4.0)
   · Pages : Pucerons
   · Usage : macrophotos/gros plans du puceron vert du pêcher (pas forcément sur piment) pour varier l'illustration ; vérifier la licence de chaque fichier avant usage — non descendu au fichier faute de budget de requêtes restant.
+
+## Ajouts — recherche ciblée lot 6, l'écosystème d'un bac de culture (2026-09-19)
+
+Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.md`, section « lot 6 ». Ici : ce qui sert à cette page.
+
+- [Li et al. 2021 — Intercropping rosemary with sweet pepper reduces major pest densities without impacting natural enemies](https://doi.org/10.3390/insects12010074) — *Insects* 12(1):74, PMC7830198 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : romarin en bordure (30 cm) de poivron sous serre : densités de *Myzus persicae* nettement réduites, auxiliaires intacts (CC BY).
+
+- [Insectary Plants](https://ipm.ucanr.edu/environmental-protection-and-pesticide-stewardship/insectary-plants/) — UC IPM · et [Sweet Alyssum](https://ucanr.edu/blog/uc-master-gardeners-diggin-it-slo/article/sweet-alyssum) — UC Master Gardeners · inspiration seule
+  · Ce qu'on y prend ici : alysse en bordure : syrphes dont chaque larve mange des dizaines de pucerons par jour (essai californien sur laitue).
+
