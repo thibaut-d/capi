@@ -6,3 +6,54 @@
   · Pages : « Photo (fiche variété) »
   · Ce qu'on y prend : fruit jaune-cireux typique, bonne photo de référence pour la forme et la
     couleur.
+
+
+## Recherche variétés de climat frais (2026-09-19)
+
+La variété-étalon du climat tempéré : primée par la RHS en serre non chauffée, sélectionnée par
+Johnny's pour le Maine, « surtout en climat frais » chez Kokopelli. Sept sources ouvertes ; les
+chiffres divergent surtout sur le piquant (1 000 à 15 000 SHU selon la source) et la hauteur.
+
+## Fiches techniques (semenciers)
+
+- [Hungarian Hot Wax — Organic Pepper Seed](https://www.johnnyseeds.com/vegetables/peppers/hot-peppers/hungarian-hot-wax-organic-pepper-seed-3092G.html) — Johnny's Selected Seeds (Maine, États-Unis), anglais, fiche produit ★★★
+  · Droits : **inspiration seule** (© Johnny's Selected Seeds)
+  · Ce qu'on y prend : **58 jours au stade jaune pâle, 83 jours au rouge** depuis le repiquage ; fruit lisse et effilé de **14 × 4 cm** ; souche « spécifiquement sélectionnée pour les climats frais et humides », trois cycles d'amélioration depuis 2015 pour un port dressé (les lots du commerce étaient « mous ») ; bonne en pot.
+
+- [Hungarian Hot Wax Hot Pepper](https://fedcoseeds.com/seeds/hungarian-hot-wax-hot-pepper-3837) — Fedco Seeds (Maine), anglais, fiche produit ★★★
+  · Droits : **inspiration seule** (© 2026 Fedco Seeds)
+  · Ce qu'on y prend : **68 jours** ; 4 × 14 cm ; **5 000-10 000 SHU** ; « noue même par temps frais » ; anecdote d'un producteur du Maine dont les plants ont survécu à un gel de printemps après plantation et produit en août ; « originaire de Hongrie, 1941 » ; usages : rellenos, pickles à trois stades de couleur.
+
+- [Hot Hungarian Wax Pepper Seeds](https://www.ufseeds.com/product/hot-hungarian-wax-pepper-seeds/PEHHW.html) — Urban Farmer (Indiana), anglais, fiche produit ★★
+  · Droits : **inspiration seule** (© Urban Farmer LLC)
+  · Ce qu'on y prend : 72 jours ; fruits de 13 cm ; **5 000-15 000 SHU** ; plante dressée de **90 cm** ; semis 8-10 semaines avant la dernière gelée.
+
+- [Hungarian Hot Wax — Fort, précoce](https://kokopelli-semences.com/en/p/hungarian-hot-wax-fort-early-pepper) — Association Kokopelli (France), anglais/français, fiche produit ★★
+  · Droits : **inspiration seule** (© Kokopelli)
+  · Ce qu'on y prend : « très facile à cultiver, **surtout en climat frais** », classée précoce ; fruits 14-18 cm jaune → rouge ; plante **60-100 cm** ; semis février-avril sous abri, récolte juin-octobre ; variété ancienne de Hongrie.
+
+## Essais et distinctions
+
+- [Capsicum annuum 'Hungarian Hot Wax'](https://www.rhs.org.uk/plants/236718/capsicum-annuum-hungarian-hot-wax/details) — Royal Horticultural Society (UK), anglais, fiche plante ★★★
+  · Droits : **inspiration seule** (© RHS)
+  · Ce qu'on y prend : **Award of Garden Merit** ; rusticité **H1C** (dehors l'été, minimum 5-10 °C) ; 0,5-1 m de haut, 0,1-0,5 m de large ; fruits coniques jusqu'à 10 cm jaune → orange → rouge ; à cultiver au mieux sous serre ou fenêtre, dehors après les gelées en situation ensoleillée et abritée ; pincer à 20 cm.
+
+- [Chilli pepper Trial Results 2023](https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/chilli-peppers) — RHS, anglais, résultats d'essai ★★★ (déjà cité dans « Réussir le piment en climat frais »)
+  · Ce qu'on y prend : AGM de 2006 **reconfirmé en 2023** en tunnels et serre non chauffés (Bridgewater, Rosemoor, Wisley) — « précoce, excellent rendement », **85 × 60 cm** en pot de 7,5 L ; semis début février, pot final fin mai.
+
+- [AGM Plants — Fruit and Vegetables (décembre 2024)](https://www.rhs.org.uk/plants/pdfs/agm-lists/agm-fruit-and-vegetables.pdf) — RHS, anglais, liste officielle ★★★
+  · Droits : **inspiration seule** (© RHS) · Fichier : `../rhs-agm-fruit-and-vegetables-2024-12.pdf` (hors git)
+  · Ce qu'on y prend : la liste complète des piments AGM avec l'année et le code H1c — 'Hungarian Hot Wax' **06**, aux côtés d'Apache, Fuego, Prairie Fire, Demon Red, Filius Blue, Fresno, Caribbean Antillais (06), Hot Thai, Basket of Fire, Bolivian Rainbow, Krakatoa, Loco (13), Pot Black (14), Radiance, Reggae, Spangles (23).
+
+## Encyclopédie
+
+- [Hungarian wax pepper](https://en.wikipedia.org/wiki/Hungarian_wax_pepper) — Wikipédia (en), anglais
+  · Droits : **réutilisable** (CC BY-SA 4.0)
+  · Ce qu'on y prend : **1 000-15 000 SHU** (fourchette basse plus large que celle des semenciers) ; 10-15 cm ; récolté jaune avant maturité ; à distinguer du banana pepper ; cultivars hongrois apparentés (Szentesi, TV, Bogyiszlói ≈ 10 000 SHU).
+
+**Ce que ça change pour la fiche** : précocité chiffrée 58-72 jours (jaune) et ≈ 83 (rouge) ; hauteur
+60-100 cm (pas compact — la fiche brouillon a raison) ; piquant 5 000-15 000 SHU (Wikipédia descend à
+1 000) ; le trait « nuits fraîches » est documenté par deux semenciers de climat frais (Maine) et un
+essai (RHS) mais sous abri ou en situation abritée, jamais « plein champ nu » — même statut que Nigel's
+Outdoors. **Le dossier `bulgarian-hot-wax` désigne très probablement la même variété** : aucune variété
+distincte de ce nom n'a été trouvée chez un semencier (voir ce dossier).

@@ -12,9 +12,10 @@ final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `d
   **498 fichiers, 585 URL distinctes** toutes ouvertes et lues avant citation, 30 PDF enregistrés
   hors git, droits notés pour chaque entrée ; 66 variétés sur 78 avec au moins une source ; ~120
   photos Wikimedia Commons / USDA citées au niveau du fichier avec leur licence (symptômes,
-  ravageurs, fleurs, variétés, planches anciennes). Restes : 11 variétés rares sans source
-  (aji-minas-gerais, aji-pineapple, aji-russian-yellow, alma-paprika, apricot-apple,
-  bulgarian-hot-wax, guindilla-amarilla, inferno, putapario, thai-hot-compact, westlandia) ; pages
+  ravageurs, fleurs, variétés, planches anciennes). Restes : 7 variétés rares sans source
+  (aji-minas-gerais, aji-pineapple, aji-russian-yellow, apricot-apple, guindilla-amarilla, inferno,
+  putapario, thai-hot-compact ; alma-paprika et westlandia sourcés le 2026-09-19, bulgarian-hot-wax
+  identifié comme doublon probable de hungarian-hot-wax) ; pages
   sans photo libre : œdème, tiges violettes, chute des fleurs, carence en phosphore, anthracnose ;
   sites toujours inaccessibles aux agents : Haifa, Kew POWO, Pepperlovers, Chilli Seed Bank, MIGRO,
   Bugwood (NC), forums thehotpepper.
@@ -48,6 +49,12 @@ final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `d
   phosphore > 85 %), limons battants, mythes du sable et du gypse (Chalker-Scott) — synthèse dans
   [docs/content/short-season-notes.md](../docs/content/short-season-notes.md). Au 2026-09-19 soir :
   **620 fichiers, ≈ 1 820 URL distinctes, 103 PDF** hors git (toutes campagnes du jour confondues).
+  Variétés **réputées pour le climat tempéré frais** (2026-09-19, 33 URL) : Hungarian Hot Wax (1 → 9
+  sources, RHS AGM 2006 reconfirmé 2023), De Bresse (calendrier de plein champ bressan, contradictions
+  de taille de fruit), Bulgarian Carrot, Koral (obtenteur PNOS, Pologne), Hot Portugal, Gabi Hot Wax,
+  Alma Paprika, Westlandia, Canoncito, Cascabella, Prairie Fire ; liste AGM RHS déc. 2024 enregistrée
+  (PDF) ; 25 candidates hors catalogue (Apache, Hot Thai, Fuego, Nigel's Outdoors, Early Green
+  Jalapeño, Black Hungarian, Lemon Drop…) dans `guide/varietes/sources.md`.
   Revue des **créateurs et passionnés** (2026-09-19) : ≈ 45 chaînes YouTube, blogs et forums ouverts
   et mesurés (abonnés, vidéos, ancienneté, climat ; chaînes lues par `scripts/yt-channel.sh`),
   catalogue dans [docs/content/creators-catalogue.md](../docs/content/creators-catalogue.md) ; entrées

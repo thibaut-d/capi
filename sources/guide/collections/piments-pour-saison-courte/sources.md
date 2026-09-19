@@ -107,3 +107,14 @@ de source trouvée pour une variété alsacienne traditionnelle (aucune variét�
 des essais récents de producteurs alsaciens). La liste hongroise/bulgare reste mince : une seule variété
 bulgare documentée (Kurtovska Kapia) et pas de variété hongroise avec fiche ouverte lue en entier
 (Southern Exposure a renvoyé une page vide au moment de la recherche).
+
+
+## Variétés du catalogue avec précocité sourcée (2026-09-19)
+
+Passage sur les dossiers de variétés « réputées pour le climat frais » — détail dans
+`sources/guide/varietes/<slug>/sources.md` et tableau récapitulatif dans `sources/guide/varietes/sources.md`
+(section « Variétés réputées pour le climat tempéré frais »). Chiffres depuis le repiquage :
+
+- **Bulgarian Carrot** 66-68 j (Renee's Garden, Fedco) · **Hungarian Hot Wax** 58-72 j jaune, 83 j rouge (Johnny's, Fedco, Urban Farmer) · **Hot Portugal** 70 j (Harris, Hudson Valley, Uprising) · **Koral** 60-90 j (Impecta, TOG) · **Gabi Hot Wax** ≈ 75 j (pepperseeds.eu) · **Alma Paprika** 80 j (Sandia) · **De Bresse** : plantation fin mai, récolte fin août-septembre en Bresse (office de tourisme Bourg-en-Bresse) — le seul repère de plein champ français.
+- Distinctions : RHS AGM (liste déc. 2024, PDF dans `varietes/`) pour Hungarian Hot Wax et Prairie Fire (2006) ; essai RHS 2023 en tunnels non chauffés.
+- **Rayés de la collection** faute de source : Alma Paprika (« climat frais » non documenté, mi-saison), Cascabella (mi-saison, serre conseillée).

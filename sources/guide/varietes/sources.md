@@ -676,3 +676,157 @@ preuve (`chili.scovilleEvidence`) — mesuré · annoncé par le sélectionneur 
   Armageddon, Wikipédia pour Red Savina, Naga Viper, Infinity, Dorset Naga).
 - Dragon's Breath : gardé « à vérifier » — seule la page Wikipédia a été lue, qui dit que le chiffre
   n'a jamais été certifié.
+
+## Réputation gustative (2026-09-19)
+
+Campagne « piments qui ont bonne réputation en goût » : deux signaux externes, jamais les fiches
+brouillon ChatGPT — **(P)** reconnaissance patrimoniale ou gastronomique (AOP/DOP/IGP, dénomination
+d'origine mexicaine, Arche du goût Slow Food, cuisine de référence) et **(C)** consensus des cultivateurs
+pour la saveur (Fatalii Seeds, Pepper Geek, PepperScale, Chili Pepper Madness, Seed Savers). Chaque
+`sources.md` de variété dit lequel des deux il apporte. Forums inaccessibles aux agents (reddit.com
+bloqué explicitement, thehotpepper.com déjà noté) : le « consensus cultivateurs » repose sur des
+sites éditoriaux et des semenciers, pas sur des sondages — à dire dans la fiche.
+
+**Variétés traitées** (dossier `varietes/<slug>/sources.md`) : nouveaux dossiers — jimmy-nardello (P),
+poblano-ancho (P), aleppo-halaby (P), urfa-biber (P), piquillo-de-lodosa (P), peperone-di-senise (P),
+diavolicchio-calabrese (P, à cadrer), corno-di-toro (P), aji-amarillo (P + C), lemon-drop-aji-limon (C),
+bishops-crown (C), sugar-rush-peach (C), habanero-orange (P + C), habanero-chocolate (C),
+scotch-bonnet (P + manuel MoA), fatalii (C), bahamian-goat (C), datil (P + C), cumari-do-para (C + P),
+aji-limo (P + C), malagueta (P) ; dossiers existants complétés — aji-charapita (P + deux études),
+trinidad-perfume (C), fish-pepper (P), pimiento-de-padron (P, DOP), espelette-gorria (P, AOP),
+biquinho-yellow (P, Embrapa), chiltepin (P). Ajoutés au backlog du plan (Annexe A) : Aleppo, Urfa
+biber, Diavolicchio calabrese, Ají Amarillo, Lemon Drop, Bishop's Crown, Sugar Rush Peach, Habanero
+(Orange, Chocolate), Scotch Bonnet MoA, Ají Limo, Malagueta.
+
+**Non retenus** (réputation réelle mais hors périmètre d'une fiche cultivable) : Ñora et Ají Panca
+(déjà au backlog comme piments à sécher, réputation liée au produit séché plus qu'au fruit), Guajillo /
+Pasilla / Mulato (idem), Peach Bhut et 7 Pot Brain Strain (réputation « goût » réelle chez les
+superhots mais pas de source éditoriale lue), Pimenta de Neyde (ornementale).
+
+### Sources transversales
+
+- [Ark of Taste — Slow Food Foundation](https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/) — Slow Food Foundation, anglais/italien, catalogue patrimonial
+  · Droits : **réutilisable sans modification, non commercial, en citant la source** (« The text from
+    these descriptions may be used, without modifications and citing the source, for non-commercial
+    purposes in line with the Slow Food philosophy », répété sur chaque fiche)
+  · Pages : « Lignée / histoire » de toutes les fiches concernées, « Par origine géographique »
+  · Ce qu'on y prend : fiches lues — Jimmy Nardello, Datil, Fish Pepper, Piment d'Espelette, Aleppo,
+    Charapita, Cumari, Malagueta (Amazonie péruvienne), Chiltepin (Yucatán) ; repérées mais non lues —
+    New Mexico Native (Chimayó), Chilhuacle, Ayuyo, La Vera paprika, Naito, Cacho de Cabra (déjà citée
+    en 07), Beaver Dam, Kurtovska Kapia (déjà citée), Piñeira. Critère d'entrée = produit menacé et
+    lié à un territoire, pas un classement de goût — mais la fiche décrit toujours le profil aromatique.
+- [EUR-Lex — documents uniques des AOP/IGP](https://eur-lex.europa.eu/) — Office des publications de l'UE, toutes langues, textes officiels
+  · Droits : **réutilisable** (mention de la source)
+  · Ce qu'on y prend : Piment d'Espelette (2013/C 57/06), Pemento de Herbón (2009/C 307/09) — la
+    description organoleptique officielle (« fruité et/ou grillé », « sweet taste, sometimes mildly
+    spicy ») est la meilleure formulation « neutre » pour le bloc Goût et arômes. Registre eAmbrosia
+    (`ec.europa.eu/agriculture/eambrosia`) : application JS, illisible pour les agents — passer par
+    EUR-Lex ou les ministères (BOE, MAPA, MASAF).
+- [Ajíes Nativos Peruanos — Caracterización agro-morfológica, químico-nutricional y sensorial](https://repositorio.inia.gob.pe/handle/20.500.12955/1039) — Quispe Jacobo F. E., Rojas R., Patel K., Ruíz C., Calderón R., Ascencios E., Marcelo Salvador M. ; Universidad Peruana Cayetano Heredia / INIA, juin 2016, espagnol, livre 136 p.
+  · Droits : **réutilisable** (CC BY 4.0, `dc.rights.uri` du dépôt INIA, accès ouvert)
+  · Fichier : `quispe-2016-ajies-nativos-peruanos.pdf` (dans ce dossier, hors git ; PDF obtenu via l'API
+    DSpace du dépôt, la page HTML expire pour les agents)
+  · Pages : « Goût et arômes » des fiches ají amarillo, ají limo, charapita, rocotos ; « Comment sont
+    calculées les notes des variétés ? » (exemple de panel entraîné)
+  · Ce qu'on y prend : 50 accessions (Huaral/INIA, Chincha, Pucallpa, Villa Rica) ; panel QDA de 12
+    juges formés en 10 mois, notes en cabine sous lumière colorée pour masquer la couleur ; descripteurs
+    d'arôme cítrico, frutal, hierba, manzana, maracuyá, orégano et de saveur acidez, dulce, pimiento,
+    tomate (tableau 4, plages 0,3-8,2) ; capsaïcinoïdes mesurés séparément pulpe / placenta+graines ;
+    SHU frais et sec par accession (0-24 400 frais) ; profils en radar par variété (graphiques, non
+    extractibles en texte). Message clé de l'équipe UPCH dans la presse : « nuestros ajíes no se destacan
+    tanto por su picor pero sí por su aroma y sabor » ([Agraria.pe](https://agraria.pe/noticias/presentan-libro-sobre-ajies-nativos-peruanos-11769), inspiration seule).
+- [Declaración de protección de la DO « Chile Habanero de la Península de Yucatán »](https://dof.gob.mx/nota_detalle.php?codigo=5145315&fecha=04/06/2010) — DOF / IMPI, Mexique, 2010, espagnol, texte officiel
+  · Droits : **texte officiel** (citer) · Ce qu'on y prend : voir `habanero-orange/sources.md` ; seule
+    dénomination d'origine d'un piment frais hors Europe lue dans cette campagne (avec Yahualica,
+    non lue).
+- [Dynamic evolution of pungency and aroma profiles in eight pepper cultivars of three Capsicum species at different fruit maturation](https://pmc.ncbi.nlm.nih.gov/articles/PMC13544332/) — Wu Z. et al., *Food Chemistry: X*, 2026, anglais, étude
+  · Droits : **réutilisable** (CC BY-NC-ND, accès ouvert)
+  · Pages : « Goût et arômes » (mode expert), « Reconnaître un piment mûr », « Quand cueillir pour le goût »
+  · Ce qu'on y prend : *C. chinense* riche en terpènes, *C. frutescens* en esters (72-74 %, « persistent
+    fruity notes »), *C. annuum* plus diversifié mais moins concentré ; en mûrissant, les composés
+    « verts » (hexanal) baissent et les volatils sucrés/fruités s'accumulent → « early-harvest fruits
+    are suitable for fresh consumption and pickling because of their grassy notes », « fully ripe fruits
+    are optimal for sauce, oil, and spice production ».
+- [Integrated volatile and non-volatile metabolomics reveal aroma chemotypes in Capsicum cultivars](https://pmc.ncbi.nlm.nih.gov/articles/PMC13319683/) — He L. et al., *Food Chemistry: X*, 2026, anglais, étude
+  · Droits : **réutilisable** (CC BY-NC)
+  · Ce qu'on y prend : trois chimiotypes d'arôme sur quatre *C. annuum* chinois — norisoprénoïdes-
+    sesquiterpènes, monoterpénoïdes-floral, aldéhydes C9-vert ; 452 volatils identifiés — utile pour
+    expliquer pourquoi « fruité », « floral » et « vert » sont des familles chimiques distinctes.
+- [12 Types of Peppers to Grow In Your Garden](https://seedsavers.org/12-types-of-peppers-to-grow-in-your-garden/) — Seed Savers Exchange, anglais, guide
+  · Droits : **inspiration seule** (© Seed Savers Exchange) · Ce qu'on y prend : typologie par usage
+    (frying, poblano, shishito, habanero…) ; le shop SSE (fiches variétés détaillées, « favorite among
+    chefs ») renvoie 403 aux agents.
+- [Growing Scotch Bonnet pepper in Jamaica](https://www.moa.gov.jm/sites/default/files/pdfs/Scotch-Bonnet-Production.pdf) — Ministry of Agriculture (Jamaïque) / FAO, ~2002, anglais, manuel (voir `scotch-bonnet/sources.md`)
+  · Droits : **inspiration seule** · certificat TLS invalide pour WebFetch, récupéré avec `curl -k`.
+
+### Sources tentées sans succès
+- reddit.com (r/HotPeppers, sondages « best tasting ») : **domaine bloqué pour les agents** (refus explicite
+  de l'API de recherche) ; thehotpepper.com déjà inaccessible — aucun sondage de cultivateurs lisible.
+- shop.seedsavers.org (fiches Jimmy Nardello) : 403. pepperscale.com : 404 sur bahamian-goat-pepper,
+  calabrian-chili, corno-di-toro-pepper (URL devinées d'après le schéma du site, non citées).
+- repositorio.inia.gob.pe (pages HTML) : timeout ; l'API DSpace `/server/api/core/items/<uuid>` répond.
+- ojs.ucp.edu.pe (Ciencia Amazónica) : le PDF se télécharge mais la licence n'est pas dans le fichier.
+- snakeriverseeds.com (Piquillo) : 404 ; sandiaseed.com : pages produit sans description lisible.
+
+
+## Variétés réputées pour le climat tempéré frais (2026-09-19)
+
+Recherche demandée par le propriétaire : « les variétés comme Hungarian Hot Wax ou Bresse réputées pour
+ces climats », avec vérification que leurs dossiers de sources sont remplis. 33 URL ouvertes ; les
+fiches variété du catalogue enrichies sont listées ci-dessous avec le nombre de sources après passage
+(détail dans chaque `varietes/<slug>/sources.md`). Fichier enregistré hors git :
+`rhs-agm-fruit-and-vegetables-2024-12.pdf` (liste officielle RHS, décembre 2024).
+
+### A. Dans le catalogue — dossiers remplis
+
+| Fiche | Sources | Précocité sourcée | Réputation « frais » : qui le dit | Réserve |
+| --- | --- | --- | --- | --- |
+| **hungarian-hot-wax** | 1 → 8 | 58-72 j jaune, 83 j rouge (Johnny's, Fedco, Urban Farmer) | RHS AGM 2006 reconfirmé 2023 (serre non chauffée) ; Johnny's (souche pour climat frais et humide) ; Fedco (« noue par temps frais ») ; Kokopelli (« surtout en climat frais ») | sous abri ou situation abritée ; 60-100 cm |
+| **bulgarian-hot-wax** | 0 → note | — | — | **aucune variété de ce nom trouvée : doublon probable de Hungarian Hot Wax** |
+| **de-bresse** | 1 → 5 | plantation fin mai → récolte fin août-sept. en Bresse (office de tourisme) ; 100-130 j du semis (Semailles) | plein champ bressan depuis le XVIᵉ (Wikipédia) ; Kokopelli « climats chauds et frais » | fruit 4-6 cm (Kokopelli) ou 10-12 cm (Semailles) ; une fiche le dit *frutescens* (erreur) |
+| **bulgarian-carrot** | 1 → 4 | 66-68 j (Renee's, Fedco) | Fedco (Maine), Frosty Garden (Alaska) | Renee's : nuits > 13 °C ; Kokopelli : abri en climat frais |
+| **gabi-hot-wax** | 1 → 2 | ≈ 75 j (pepperseeds.eu) | deux vendeurs : « productif même dehors par temps frais » | gros fruits, 1,5 × Hungarian |
+| **koral** | 1 → 4 | 60 j (Impecta), 70-90 j (TOG), mi-précoce (PNOS) | vendu en Pologne (obtenteur PNOS) et en Suède (Impecta) | Impecta : « emplacement chaud ou serre » |
+| **hot-portugal** | 1 → 5 | 70 j (Harris, Hudson Valley, Uprising) | Uprising (WA) : « excellent pour les climats frais » ; Hudson Valley : « mûrit vite en saison courte » | piquant 5 000-50 000 SHU, variable |
+| **alma-paprika** | 0 → 2 | 80 j (Sandia) | **personne** — la fiche brouillon l'affirme sans source | 0-500 SHU ; mi-saison |
+| **westlandia** | 0 → 1 | — | Sluis Garden : serre non chauffée ou dehors abrité | jours et SHU non trouvés |
+| **canoncito-new-mexico** | 1 → 2 | « fleurit très tôt » (Kokopelli) | Kokopelli : « régions fraîches ou montagneuses » | « 10 °C minimum » de la fiche brouillon non retrouvé |
+| **cascabella** | 0 → 1 | mi-saison (Kokopelli) | **personne** — Kokopelli conseille la serre en climat frais | « très précoce » de la fiche brouillon contredit |
+| **prairie-fire** | 1 → 3 | — | RHS AGM 2006 | compact d'étagère, pas de plein champ |
+| aji-finlandia, champion, siberian-indoor-pepper, quickfire | déjà 2 (Fatalii, RHS/AAS) | — | Fatalii (Finlande) pour les deux baccatum ; AAS pour QuickFire | inchangés |
+
+### B. Réputées pour ces climats mais absentes du catalogue — candidates
+
+Chacune avec la source qui fonde la réputation ; toutes déjà ouvertes dans cette campagne ou la
+précédente (« Réussir le piment en climat frais », « Saison courte »).
+
+- **Apache F1** — RHS AGM 2006 reconfirmé 2023, « compact et buissonnant », 65 × 60 cm ([essai RHS 2023](https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/chilli-peppers)). Le piment de patio britannique par excellence.
+- **Hot Thai** — RHS AGM 2013 reconfirmé, « très compact et ornemental », 60 × 65 cm (même essai).
+- **Fuego** — RHS AGM 2006 reconfirmé, « beaucoup de fruits de taille régulière », 95 × 55 cm (même essai).
+- **Radiance, Reggae, Spangles** — AGM 2023 : Radiance jaune « fort et sucré » 80 × 55 ; Reggae patio 75 × 70 ; Spangles (*C. baccatum*) violet → rouge, « ornemental, solide et buissonnant » 70 × 70.
+- **Basket of Fire, Bolivian Rainbow, Krakatoa, Loco** (AGM 2013), **Pot Black** (2014), **Demon Red, Filius Blue, Fresno, Caribbean Antillais** (2006) — [liste AGM RHS déc. 2024](https://www.rhs.org.uk/plants/pdfs/agm-lists/agm-fruit-and-vegetables.pdf) ; 'Etna' et 'Navaho' **rayés** en 2023 (sensibilité aux ravageurs, irrégularité).
+- **Nigel's Outdoors Chilli** — Real Seeds : « mûrit rouge dehors sans protection, même au pays de Galles », fruits en coin de 5 cm, doux à moyen ([Real Seeds](https://realseeds.co.uk/hotpeppers.html)).
+- **Early Green Jalapeño** — Real Seeds : « enfin un jalapeño qui mûrit au Royaume-Uni », 60 cm.
+- **Black Hungarian** — Real Seeds : « très fort et précoce », buissons de 30-60 cm chargés de fruits noirs.
+- **Palivec, Kristian, Pyramid** (variétés tchèques chez Real Seeds) — Palivec corne de chèvre productif 60 cm ; Kristian jaune ≈ 55 000 SHU, 60 cm ; Pyramid 30 cm.
+- **Lemon Drop (Ají Limón)** — Real Seeds : mûrit « début d'automne » au pays de Galles, 60 cm, citronné très fort — le baccatum de climat frais britannique, déjà repéré dans l'axe fenêtre (Overclockers Birmingham).
+- **Alberto's Locoto** — Real Seeds : *C. pubescens* de 60-90 cm, feuilles duveteuses, fruits pendants de 4 cm — rocoto « court » pour saison britannique.
+- **Early Jalapeño** (Johnny's, 60/80 j) et **Ace F1** (Johnny's, 50/70 j, « pour les jardiniers du nord ») — déjà documentés dans `collections/piments-pour-saison-courte/sources.md`.
+- **Gorria** (Espelette) — au catalogue sous `espelette-gorria` ; seuil 9 °C (Biperduna) ; vendu par Impecta en Suède.
+- **Doux des Landes, Anglet, Kurtovska Kapia** — voir la section « Variétés pour saison courte » ci-dessus.
+
+### C. Ce qui contredit les fiches brouillon
+
+1. **Bulgarian Hot Wax** n'existe pas comme variété documentée → doublon de Hungarian Hot Wax.
+2. **Alma Paprika** « bonne tenue en climat frais » : aucune source ; c'est un paprika doux mi-saison (80 j).
+3. **Cascabella** « très précoce » : Kokopelli dit mi-saison et conseille la serre en climat frais.
+4. **Canoncito** « 10 °C minimum » : non retrouvé.
+5. **De Bresse** : deux tailles de fruit incompatibles (4-6 vs 10-12 cm) et une fiche revendeur en *frutescens* — trancher par Wikipédia + Kokopelli (*annuum*, plus court que l'Espelette).
+6. **Hungarian Hot Wax** : la RHS le prime **sous serre non chauffée** et le conseille « dehors en situation abritée » — la réputation « fiable en extérieur » vaut pour l'extérieur abrité, comme Nigel's Outdoors.
+
+### D. Sources tentées sans succès
+
+Ferme de Sainte Marthe (fiche Bresse, 404 ; la copie Promesse de fleurs est réduite aux menus) ;
+Everwilde (Hungarian Wax, 403 — l'extrait de recherche donnait « aussi connu sous le nom de Bulgarian »,
+non vérifié) ; Adaptive Seeds (Gabi Hot Wax, 503) ; Wild Garden Seed (Canoncito, page disparue) ; Seed
+Savers Exchange (Alma Paprika, redirection vers la catégorie) ; Baker Creek non tenté (403 connu).

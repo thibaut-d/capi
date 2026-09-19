@@ -1,0 +1,15 @@
+
+# Sources — westlandia
+
+## Recherche variétés de climat frais (2026-09-19)
+
+Première source de la fiche : une variété néerlandaise de cayenne, vendue en bio par les semenciers
+des Pays-Bas — le nom renvoie au Westland (région serricole), déduction non sourcée.
+
+- [Cayenne Pepper Westlandia](https://www.sluisgarden.com/product/cayenne-pepper-westlandia/) — Sluis Garden (Pays-Bas), anglais, fiche produit ★★
+  · Droits : **inspiration seule** (© Sluis Garden)
+  · Ce qu'on y prend : cayenne bio (certification SKAL) ; plante **≈ 75 cm** ; **≈ 25 fruits par plant** ; piquant **4/5** ; semis à 21 °C, levée ≈ 14 jours ; « repiquer en **serre non chauffée ou dehors en situation chaude et abritée** » ; 25 graines par sachet.
+
+Sources tentées : seedsfromholland.co.uk (redirige vers allezadenkopen.nl, 404) ; Pepperworld Hot Shop
+(inaccessible aux robots, voir readme des sources). Jours à maturité et SHU chiffrés restent à trouver ;
+la fiche brouillon annonce 15 000-30 000 SHU, cohérent avec un cayenne mais non sourcé.

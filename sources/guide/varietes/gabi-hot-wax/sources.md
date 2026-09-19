@@ -13,3 +13,18 @@ Note : jours à maturité précis, hauteur/port de la plante et origine/lignée 
 précisés par cette source ; à compléter si une deuxième source (Baker Creek, Pepper Joe's, Fatalii) est
 trouvée lors d'une prochaine campagne — budget de recherche de ce lot épuisé avant d'avoir pu tenter
 d'autres semenciers pour cette variété.
+
+
+## Recherche variétés de climat frais (2026-09-19)
+
+- [Gabi Hot Wax chili seeds](https://pepperseeds.eu/gabi-hot-wax/) — Pepperseeds.eu (Europe), anglais, fiche produit ★★
+  · Droits : **inspiration seule** (© Pepperseeds.eu)
+  · Ce qu'on y prend : ressemble au Hungarian Hot Wax mais **1,5 fois plus grand** ; piquant doux, comparable à un pepperoncini au stade vert ; « **extrêmement productif, même dehors par temps frais** » ; jaune-citron → orange → rouge ; **≈ 75 jours du rempotage à la récolte** ; usage vert sauté, mûr en paprika.
+
+Sources tentées sans succès : Adaptive Seeds (Oregon, « variété commerciale hongroise, 50-80 % plus grosse
+que les autres wax, productive même sans arrosage et par temps frais » d'après l'extrait de recherche —
+page en 503, non citée avant relecture).
+
+**Ce que ça change pour la fiche** : 75 jours, gros fruits lourds (la fiche brouillon a raison : pas pour
+30 cm) ; le trait « frais » est répété par deux vendeurs indépendants — même statut que Hungarian Hot Wax,
+dont c'est une sélection à gros fruits.

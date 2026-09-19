@@ -149,6 +149,23 @@ sol chaud, lésion brune au collet qui monte.
 9. **Collections** : « piments pour sol lourd » n'existe pas et ne devrait pas exister tant que le
    trait n'est pas renseigné ; « rocotos » gagne un argument (Ou 2011) à présenter comme indice.
 
+## 4 bis. Les variétés qui portent cette réputation
+
+Passage du soir sur les dossiers de sources des variétés « de climat frais » (tableau complet dans
+`sources/guide/varietes/sources.md`, section du 2026-09-19). Ce qui tient : **Hungarian Hot Wax**
+(58-72 j jaune, 83 j rouge ; RHS AGM 2006 reconfirmé 2023 en serre non chauffée ; souche Johnny's pour
+climat frais et humide ; « noue par temps frais », Fedco), **Bulgarian Carrot** (66-68 j, 45 cm, mais
+nuits > 13 °C), **Hot Portugal** (70 j, « excellent pour les climats frais », Uprising), **De Bresse**
+(plein champ bressan depuis le XVIᵉ, plantation fin mai → récolte fin août-septembre : ≈ 90-100 j en
+zone 4), **Koral** (obtenteur PNOS, Pologne ; 60 j chez Impecta, Suède), **Gabi Hot Wax** (75 j, deux
+vendeurs « productif dehors par temps frais »). Ce qui ne tient pas : Alma Paprika et Cascabella
+(« climat frais » et « très précoce » des fiches brouillon sans source, mi-saison chez Sandia et
+Kokopelli) ; **Bulgarian Hot Wax** n'est pas une variété documentée (doublon de Hungarian Hot Wax).
+Réserve générale : même la RHS prime ces variétés **sous abri non chauffé** et les conseille dehors « en
+situation abritée » — « fiable en extérieur » veut dire extérieur abrité. Candidates hors catalogue :
+Apache, Hot Thai, Fuego (AGM), Nigel's Outdoors, Early Green Jalapeño, Black Hungarian, Lemon Drop,
+Alberto's Locoto (Real Seeds, pays de Galles).
+
 ## 5. Trous assumés
 
 - Aucune étude d'engorgement du piment **en sol froid** (15 °C) : les quatre sont en été ou en serre

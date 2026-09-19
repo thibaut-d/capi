@@ -18,3 +18,25 @@ hot, round fruit, ornamental ») correspondait mieux au profil mais a renvoyé u
 de la vérification et n'a donc pas pu être ouverte ni citée. Jours à maturité précis, hauteur/port de la
 plante et origine/obtenteur détaillé restent à confirmer avec une deuxième source lors d'une prochaine
 campagne.
+
+
+## Recherche variétés de climat frais (2026-09-19)
+
+L'origine et l'obtenteur sont trouvés : **Koral est une variété polonaise** (PNOS, Ożarów Mazowiecki),
+vendue en Suède par Impecta — deux catalogues de pays froids.
+
+- [Papryka czereśniowa KORAL](https://pnos.pl/pl/p/Papryka-czeresniowa-KORAL-0%2C5g/9268) — PNOS (Przedsiębiorstwo Nasiennictwa Ogrodniczego i Szkółkarstwa, Pologne), polonais, fiche du producteur ★★★
+  · Droits : **inspiration seule** (© PNOS)
+  · Ce qu'on y prend : piment « cerise » à **fruits sphériques de 2-2,5 cm** comme des perles de corail (d'où le nom) ; **mi-précoce** (*średnio wczesna*) ; **35 000 SHU** ; semis mi-mars à mi-avril, récolte août-octobre ; « idéal en pot sur balcon et terrasse » ; 170-200 graines/g.
+
+- [Körsbärspaprika 'Korál'](https://www.impecta.se/froer/gronsaker/korsbarspaprika-koral) — Impecta Fröhandel (Suède), suédois, fiche produit ★★
+  · Droits : **inspiration seule** (© Impecta)
+  · Ce qu'on y prend : plante **50 cm** ; fruits ronds charnus de 2-3 cm, vert → rouge, récoltables à tout stade ; **30 000 SHU** ; **60 jours** ; récolte juillet-octobre ; semis février-mars à 20-25 °C, « emplacement chaud, serre ou équivalent » ; présent au catalogue suédois (avec un phénotype « Orange Koral ») — signal de vente pour climat nordique, pas une preuve de plein champ.
+
+- [Seeds of CHILLI PEPPER Koral](https://theoriginalgarden.com/p/seeds/vegetables/fruit-vegetables/capsicum-annuum-chilli-pepper-koral) — The Original Garden (Valence, Espagne), anglais, fiche produit ★
+  · Droits : **inspiration seule** (© Frutos y Semillas del Bosque)
+  · Ce qu'on y prend : « très très fort » ; **70-90 jours** ; espacement 50 × 40 cm ; culture en pot possible.
+
+**Ce que ça change pour la fiche** : hauteur 50 cm (compact confirmé), 60-90 jours selon la source,
+30 000-35 000 SHU (la fiche brouillon dit 30 000-40 000), origine Pologne (PNOS) — la mention « Semo »
+de Seemnemaailm est probablement le distributeur tchèque, pas l'obtenteur.

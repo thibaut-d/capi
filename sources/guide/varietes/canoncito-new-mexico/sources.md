@@ -6,3 +6,19 @@
   · Pages : « Photo (fiche variété) »
   · Ce qu'on y prend : piment vert allongé du groupe New Mexico chile (dont Cañoncito fait partie) —
     photo générique du groupe, pas du cultivar précis.
+
+
+## Recherche variétés de climat frais (2026-09-19)
+
+- [Canoncito New Mexico — Fort, précoce](https://kokopelli-semences.com/en/p/canoncito-new-mexico-fort-early-pepper) — Kokopelli (France), fiche produit ★★
+  · Droits : **inspiration seule** (© Kokopelli)
+  · Ce qu'on y prend : variété paysanne (*landrace*) de la région de Cañoncito près de Santa Fe ; « **adaptée aux régions fraîches ou montagneuses**, fleurit très tôt en saison » ; fruits de **7-15 cm** de forme variable, vert → rouge, « fort » ; semis février-avril à 20-25 °C, récolte juin-octobre (2-4 mois après semis) ; pérenne si rentrée en pot l'hiver.
+
+Sources tentées : Wild Garden Seed (Oregon) — page produit disparue (« Product not found ») ; l'extrait de
+recherche (« très tolérant au froid et au gel, finit très vite », landrace de Dixon NM) n'est donc pas
+cité. Atlas Obscura et la NMSU décrivent les landraces du nord du Nouveau-Mexique en général (Chimayó),
+pas ce cultivar.
+
+**Ce que ça change pour la fiche** : la mention « température minimale de 10 °C » de la fiche brouillon
+n'est retrouvée nulle part ; garder « précoce, fleurit tôt, montagne » (Kokopelli) et « saveur variable »
+(landrace non fixée, formes de 7 à 15 cm).
