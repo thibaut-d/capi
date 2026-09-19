@@ -1194,3 +1194,8 @@ PJTAU.
   · Droits : **réutilisable** (Licence Ouverte / Open Licence 2.0 Etalab, réutilisation commerciale permise avec mention « Météo-France »)
   · Ce qu'on y prend : TN, TX, TM, RR quotidiens par station ; normales 1991-2020 recalculées pour 76 villes françaises par `scripts/meteofrance-normals.mjs` (GDD10 quotidien, gel, dates de gelées) → [climate-normals-fr.json](../../../docs/content/climate-normals-fr.json). Attention : nommage des fichiers `Q_<dept>_previous-1950-2024_RR-T-Vent.csv.gz`, Corse = `20`, 10-250 Mo décompressés par département.
   · Pages : toutes les pages de zone françaises, « Ma région mois par mois », moteur (spec dérivation § 3.5).
+
+- [DWD Climate Data Center — observations quotidiennes (climate/daily/kl/historical)](https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/) — Deutscher Wetterdienst, allemand, jeu de données (un zip par station, TN/TX/TM/RR quotidiens, liste `KL_Tageswerte_Beschreibung_Stationen.txt`) ★★★ · Niveau B
+  · Droits : **réutilisable** (GeoNutzV / CC BY 4.0, mention « Deutscher Wetterdienst »)
+  · Ce qu'on y prend : normales 1991-2020 de 52 villes allemandes par `scripts/dwd-normals.mjs` → [climate-normals-de.json](../../../docs/content/climate-normals-de.json). Pièges : certaines stations n'ont que le vent (Friedrichshafen, Bochum), noms avec Land en dernière colonne, valeurs manquantes −999.
+  · Pages : pages de zone allemandes (5, 4, 6), brief de la zone 5, moteur.

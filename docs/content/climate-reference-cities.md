@@ -1853,3 +1853,92 @@ appliquer), Briançon (Le Monêtier, 1 459 m, à 13 km : +0,8 °C), Périgueux (
    canoniques du moteur (spec dérivation § 3.5) depuis une source commercialement réutilisable ;
    reste à l'étendre au DWD (Allemagne), à HadUK-Grid (Royaume-Uni) et aux fichiers ECCC pour
    trancher Leeds, Glasgow et le Québec régional de la même façon.
+
+
+## Normales quotidiennes DWD pour les 52 villes allemandes (2026-09-19)
+
+Même exercice pour l'Allemagne avec les observations quotidiennes du DWD (opendata.dwd.de,
+`climate/daily/kl/historical`, CC BY 4.0 / GeoNutzV) par `scripts/dwd-normals.mjs` : station
+nommée ou la plus proche couvrant 1991-2020 dans un rayon de 30 km. Résultats dans
+[climate-normals-de.json](climate-normals-de.json) ; CSV mis à jour (gel mesuré, GDD quotidien,
+station) ; Mayence, Siegen et List (Sylt), sans tableau Wikipédia, entrent dans l'inventaire
+directement depuis le DWD — **1 150 villes**. Coblence et Friedrichshafen : aucune station de
+température à moins de 35 km sur la période (Friedrichshafen 01490 ne mesure que le vent ;
+Constance sert de référence au Bodensee).
+
+| Ville | Station (alt., distance) | GDD DWD quotidien | GDD DWD mensuel | Cases | Tn mois chaud | Tn mois froid | Gel (j/an) | Dernière → première gelée (sans gel) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Aix-la-Chapelle | Heinsberg-Schleiden (57 m, 29 km) | **1134** | 1053 | E3 × H1 | 13.5 | 0.7 | 52.4 | 15 avr. → 8 nov. (207 j) |
+| Augsbourg | Augsburg (462 m, 7 km) | **987** | 905 | E3 × H1 | 12.2 | -3.2 | 104.2 | 27 avr. → 18 oct. (174 j) |
+| Bayreuth | Heinersreuth-Vollhof (350 m, 5 km) | **975** | 897 | E3 × H1 | 12 | -3 | 102.3 | 1 mai → 13 oct. (165 j) |
+| Berlin | Berlin-Tempelhof (48 m, 6 km) | **1273** | 1175 | E3 × H1 | 15.1 | -1.4 | 69.3 | 6 avr. → 4 nov. (212 j) |
+| Bielefeld | Salzuflen, Bad (135 m, 18 km) | **1025** | 922 | E3 × H1 | 13.4 | -0.2 | 59.1 | 21 avr. → 3 nov. (197 j) |
+| Brunswick | Braunschweig (81 m, 6 km) | **1077** | 976 | E3 × H1 | 13.6 | -0.7 | 65 | 17 avr. → 31 oct. (197 j) |
+| Brême | Bremen (4 m, 4 km) | **1014** | 922 | E3 × H1 | 12.9 | -0.5 | 66.3 | 26 avr. → 28 oct. (185 j) |
+| Chemnitz | Chemnitz (416 m, 5 km) | **996** | 887 | E3 × H1 | 13.6 | -2.3 | 84 | 18 avr. → 31 oct. (196 j) |
+| Cologne | Köln/Bonn (91 m, 16 km) | **1152** | 1065 | E3 × H1 | 13.3 | 0 | 62.2 | 26 avr. → 27 oct. (184 j) |
+| Constance | Konstanz (428 m, 5 km) | **1241** | 1147 | E3 × H1 | 15 | -1 | 67.5 | 7 avr. → 13 nov. (219 j) |
+| Cottbus | Cottbus (69 m, 2 km) | **1218** | 1108 | E3 × H1 | 13.8 | -2.1 | 85.8 | 22 avr. → 20 oct. (181 j) |
+| Dortmund | Essen-Bredeney (150 m, 37 km) | **1117** | 1025 | E3 × H1 | 14.3 | 0.6 | 46.8 | 3 avr. → 10 nov. (221 j) |
+| Dresde | Dresden-Klotzsche (228 m, 9 km) | **1166** | 1054 | E3 × H1 | 14.3 | -2 | 78.1 | 16 avr. → 29 oct. (196 j) |
+| Düsseldorf | Düsseldorf (37 m, 7 km) | **1204** | 1129 | E3 × H1 | 14 | 0.5 | 53.1 | 17 avr. → 3 nov. (200 j) |
+| Erfurt | Erfurt-Weimar (317 m, 5 km) | **989** | 895 | E3 × H1 | 12.8 | -2.5 | 89.6 | 24 avr. → 22 oct. (181 j) |
+| Francfort | Frankfurt/Main (100 m, 15 km) | **1339** | 1267 | E2 × H1 | 14.8 | -0.5 | 65.8 | 16 avr. → 1 nov. (199 j) |
+| Freudenstadt | Freudenstadt (797 m, 1 km) | **747** | 635 | E4 × H1 | 11.9 | -2.9 | 105.8 | 29 avr. → 22 oct. (176 j) |
+| Fribourg-en-Brisgau | Freiburg (237 m, 4 km) | **1415** | 1348 | E2 × H1 | 15.2 | -0.2 | 64.3 | 5 avr. → 8 nov. (217 j) |
+| Garmisch-Partenkirchen | Garmisch-Partenkirchen (719 m, 3 km) | **812** | 728 | E3 × H2 | 11.2 | -5.8 | 134 | 28 avr. → 16 oct. (171 j) |
+| Görlitz | Görlitz (239 m, 3 km) | **1087** | 985 | E3 × H1 | 13.4 | -2.8 | 87.3 | 19 avr. → 23 oct. (188 j) |
+| Göttingen | Göttingen (167 m, 4 km) | **971** | 880 | E3 × H1 | 11.9 | -1.4 | 77.3 | 30 avr. → 19 oct. (172 j) |
+| Halle | Leipzig/Halle (131 m, 19 km) | **1164** | 1062 | E3 × H1 | 14.1 | -1.8 | 77 | 15 avr. → 27 oct. (195 j) |
+| Hambourg | Hamburg-Fuhlsbüttel (11 m, 9 km) | **999** | 911 | E3 × H1 | 13.3 | -0.5 | 67.1 | 25 avr. → 28 oct. (186 j) |
+| Hanovre | Hannover (55 m, 11 km) | **1070** | 972 | E3 × H1 | 13.3 | -0.5 | 65.9 | 22 avr. → 29 oct. (190 j) |
+| Heidelberg | Mannheim (98 m, 14 km) | **1388** | 1322 | E2 × H1 | 14.6 | -0.7 | 66.4 | 14 avr. → 3 nov. (204 j) |
+| Hof | Hof (565 m, 3 km) | **811** | 722 | E3 × H1 | 12 | -3.8 | 110.5 | 29 avr. → 18 oct. (173 j) |
+| Karlsruhe | Waghäusel-Kirrlach (105 m, 28 km) | **1420** | 1355 | E2 × H1 | 15.3 | -0.4 | 61.7 | 12 avr. → 4 nov. (206 j) |
+| Kassel | Wesertal-Lippoldsberg (167 m, 34 km) | **953** | 872 | E3 × H1 | 12.9 | -1.2 | 76 | 25 avr. → 27 oct. (184 j) |
+| Kempten | Kempten (705 m, 2 km) | **851** | 763 | E3 × H1 | 12 | -4.6 | 118.1 | 30 avr. → 17 oct. (170 j) |
+| Kiel | Kiel-Holtenau (28 m, 6 km) | **884** | 823 | E3 × H1 | 13 | -0.3 | 58.7 | 27 avr. → 6 nov. (193 j) |
+| Leipzig | Leipzig-Holzhausen (138 m, 6 km) | **1194** | 1089 | E3 × H1 | 14.2 | -1.4 | 71.2 | 14 avr. → 30 oct. (199 j) |
+| List (Sylt) | List auf Sylt (25 m, 0 km) | **872** | 820 | E3 × H1 | 15.1 | 0.5 | 42.9 | 20 mars → 23 nov. (248 j) |
+| Lunebourg | Boizenburg (45 m, 24 km) | **1012** | 929 | E3 × H1 | 13.3 | -1 | 69.6 | 18 avr. → 4 nov. (200 j) |
+| Magdebourg | Magdeburg (79 m, 4 km) | **1156** | 1054 | E3 × H1 | 13.6 | -1.4 | 73.7 | 16 avr. → 29 oct. (196 j) |
+| Mannheim | Mannheim (98 m, 7 km) | **1388** | 1322 | E2 × H1 | 14.6 | -0.7 | 66.4 | 14 avr. → 3 nov. (204 j) |
+| Mayence | Mainz-Lerchenberg (ZDF) (199 m, 6 km) | **1327** | 1267 | E2 × H1 | 15.3 | 0 | 53.7 | 3 avr. → 7 nov. (218 j) |
+| Munich | München-Stadt (515 m, 4 km) | **1218** | 1105 | E3 × H1 | 14.7 | -1.8 | 75 | 6 avr. → 7 nov. (215 j) |
+| Münster | Münster/Osnabrück (48 m, 20 km) | **1085** | 990 | E3 × H1 | 13.4 | 0 | 62.3 | 24 avr. → 31 oct. (190 j) |
+| Nuremberg | Nürnberg (314 m, 6 km) | **1142** | 1046 | E3 × H1 | 13.3 | -2.5 | 92.4 | 29 avr. → 17 oct. (171 j) |
+| Oldenbourg | Friesoythe-Altenoythe (6 m, 22 km) | **1009** | 924 | E3 × H1 | 13.3 | 0.2 | 55.3 | 22 avr. → 6 nov. (198 j) |
+| Osnabrück | Alfhausen (64 m, 25 km) | **993** | 900 | E3 × H1 | 12.7 | -0.1 | 63 | 20 avr. → 31 oct. (194 j) |
+| Passau | Aldersbach-Kramersepp (374 m, 29 km) | **1138** | 1053 | E3 × H1 | 13.1 | -3.6 | 98.2 | 18 avr. → 22 oct. (187 j) |
+| Ratisbonne | Regensburg (365 m, 3 km) | **1135** | 1048 | E3 × H1 | 13.4 | -2.9 | 93.3 | 23 avr. → 21 oct. (181 j) |
+| Rostock | Rostock-Warnemünde (5 m, 11 km) | **1002** | 939 | E3 × H1 | 15 | -0.2 | 48.6 | 26 mars → 21 nov. (240 j) |
+| Sarrebruck | Saarbrücken-Ensheim (319 m, 9 km) | **1069** | 966 | E3 × H1 | 13.4 | -1 | 72.1 | 13 avr. → 28 oct. (199 j) |
+| Schwerin | Schwerin (59 m, 2 km) | **1004** | 921 | E3 × H1 | 13.8 | -1.1 | 67.2 | 13 avr. → 6 nov. (207 j) |
+| Siegen | Dillenburg (314 m, 23 km) | **898** | 819 | E3 × H1 | 11.6 | -2.3 | 94.8 | 2 mai → 17 oct. (168 j) |
+| Stuttgart | Stuttgart (Schnarrenberg) (314 m, 6 km) | **1288** | 1201 | E3 × H1 | 15 | -0.6 | 62.3 | 6 avr. → 5 nov. (213 j) |
+| Trèves | Trier-Petrisberg (261 m, 1 km) | **1124** | 1027 | E3 × H1 | 13.8 | -0.4 | 63.7 | 12 avr. → 3 nov. (205 j) |
+| Ulm | Merklingen (687 m, 21 km) | **787** | 699 | E4 × H1 | 11.4 | -3.8 | 116.9 | 1 mai → 18 oct. (170 j) |
+| Wurtzbourg | Würzburg (268 m, 3 km) | **1205** | 1108 | E3 × H1 | 14.1 | -1.4 | 73.4 | 16 avr. → 31 oct. (198 j) |
+
+### Ce que le DWD montre
+
+1. **Berlin, Dresde, Stuttgart et Munich ne sont pas en zone 8.** Sur 1991-2020 leur mois le
+   plus froid est à −0,6/−2 °C la nuit (H1, pas H2) et leur somme de chaleur reste en E3 sur la
+   méthode mensuelle (Berlin 1 175, Stuttgart 1 201, Munich 1 105, Dresde 1 054) : E3 × H1 =
+   **zone 5, variante continentale** — reclassées dans le CSV. L'Allemagne n'a **aucune** ville
+   en zone 8 ; seuls Garmisch (−5,8 °C) atteint H2 et Kempten (−4,6) s'en approche, tous deux en
+   zone 6. La zone 8 reste scandinave, balte, polonaise et canadienne.
+2. **Le fossé rhénan est confirmé comme la seule zone 4 allemande**, et elle est plus large que
+   prévu : Karlsruhe (Waghäusel) 1 355, Fribourg 1 348, Mannheim-Heidelberg 1 322, Francfort et
+   Mayence 1 267 en GDD mensuel — cinq villes en E2, toutes sur le Rhin ou le Main. Le reste du
+   pays est entre 700 (Ulm-Merklingen à 687 m) et 1 200.
+3. **Le gel allemand est plus long et plus tardif que le français** à latitude égale : dernière
+   gelée moyenne le 16 avril à Francfort, le 25 avril à Hambourg, le 29 avril à Nuremberg, le
+   1er mai à Bayreuth et Ulm, le 2 mai à Siegen — contre le 24 février à Paris, le 6 mars à
+   Bordeaux, le 7 avril à Rouen. Jours sans gel : 165-220 en Allemagne (Rostock 240, Sylt 248
+   par la mer) contre 190-320 en France. C'est la mesure de « l'Allemagne, pays de la zone 5 ».
+4. **La mer Baltique est le climat allemand le plus doux en gel et le plus pauvre en chaleur**
+   (Rostock : 49 jours de gel, 240 sans gel, 1 002 GDD ; Kiel 884 GDD) — l'équivalent de la
+   Bretagne, la lumière en moins.
+5. **Même écart quotidien / mensuel qu'en France** (+7 à +12 % ici, le printemps allemand étant
+   plus contrasté) : les seuils restent calibrés en mensuel.

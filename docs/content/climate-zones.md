@@ -101,7 +101,7 @@ reconnaît. Exemples tirés du jeu de villes.
 | 5 | **Océanique frais** | E3 × H0-H1, humide, « long mais frais » | Brest, Plymouth, Dublin, Amsterdam, Bruxelles, Lille, Copenhague, Londres, Manchester, Hambourg, Cologne ; Seattle, Vancouver, Victoria, San Francisco (E3 × H0) ; Sud : Hobart, Launceston, Ballarat, Wellington, Christchurch, Dunedin, Concepción, Temuco (nuits 9 °C) | la chaleur manque : abri passif, mur, précoces tolérantes aux nuits fraîches |
 | 6 | **Moyenne montagne** | E3 × H1-H2, altitude | Le Puy, Aurillac, Épinal, Innsbruck, Munich et Zurich (plateaux, 520-560 m), Gap (1 369 mais nuits à 13,8 °C) ; Kelowna, Spokane (plateaux secs à nuits fraîches) | nuits fraîches tout l'été, gel tardif : cloche, tunnel, pots, précoces ; écarts énormes entre stations |
 | 7 | **Continental à été chaud et court** | E2 × H2 | Montréal, Ottawa, Toronto, Minneapolis, Burlington, Detroit, Cleveland, Milwaukee, Pittsburgh, Buffalo, Billings, Denver (1 600 m) ; Sapporo, Morioka (Hokkaido, nord du Honshu) ; en Europe seulement Kiev et l'est | démarrage très précoce, plantation 14 j après le gel, tunnel ×3-6, précoces vigoureuses |
-| 8 | **Nordique et continental frais** | E3 × H2 (jours longs en Scandinavie) | Helsinki, Stockholm, Oslo, Malmö, Varsovie, Cracovie, Gdańsk, Riga, Vilnius, Tallinn, Berlin, Dresde, Stuttgart, Luxembourg ; Winnipeg, Regina, Saskatoon, Edmonton, Québec, Halifax, Fargo, Duluth, Portland (Maine) | été court et frais, jours de 17-19 h : serre courante, précoces seulement, modèle Fatalii |
+| 8 | **Nordique et continental frais** | E3 × H2 (jours longs en Scandinavie) | Helsinki, Stockholm, Oslo, Malmö, Varsovie, Cracovie, Gdańsk, Riga, Vilnius, Tallinn, Luxembourg (Berlin, Dresde, Stuttgart, Munich reclassés en 5 le 2026-09-19 : H1 sur les normales DWD 1991-2020) ; Winnipeg, Regina, Saskatoon, Edmonton, Québec, Halifax, Fargo, Duluth, Portland (Maine) | été court et frais, jours de 17-19 h : serre courante, précoces seulement, modèle Fatalii |
 | 9 | **Subarctique et subpolaire** | E4 × H1-H2 | Rovaniemi, Oulu, Luleå, Tromsø, Trondheim, Bergen, Reykjavik, Inverness, Édimbourg, Belfast, Cork, Fairbanks, Anchorage, Whitehorse ; Calgary (1 045 m), Thunder Bay, St. John's, Yellowknife ; Sud : Puerto Montt, Invercargill, Queenstown, Bariloche, Punta Arenas, Ushuaia | intérieur ou serre ; dehors en pot par beau temps ; jamais de pleine terre |
 | 10 | **Continental à été chaud** | E1 × H2 | Chicago, Kansas City, St. Louis, Omaha, Salt Lake City ; Pékin, Séoul (mousson), Erevan (aride) ; en Europe : sud de l'Ukraine | toute variété mûrit dehors (nuits 20-22 °C), mais rentrer obligatoire en intérieur chauffé ; gel jusqu'en avril, dès octobre |
 | 11 | **Tropical de plaine** | E0 | Bangkok, Hô Chi Minh-Ville, Manille, Jakarta, Singapour, Kuala Lumpur, Colombo, Chennai, Lagos, Abidjan, Accra, Kinshasa, Dar es Salaam, Dakar, Panama, La Havane, Manaus, Recife, Rio, Honolulu, Papeete, Miami | pas de saison froide : semer selon les pluies, plante pérenne, chaleur et humidité (nuits > 24 °C, pollen), ravageurs et virus toute l'année ; ombrage, drainage |
@@ -206,8 +206,10 @@ sans saison (Canaries, Madère, Açores, Namib) rejoignent la case T.
   françaises ([climate-normals-fr.json](climate-normals-fr.json)) : les GDD quotidiens dépassent les
   GDD mensuels de 3 à 9 % (la case E2 commence vers 1 300 en quotidien), aucune ville ne change de
   case au-delà de la marge, la bande 1 150-1 350 contient douze villes et le gel est désormais
-  mesuré (Cherbourg 306 jours sans gel, Le Puy 150, Briançon 109). Reste à faire pareil avec DWD,
-  HadUK-Grid et ECCC.
+  mesuré (Cherbourg 306 jours sans gel, Le Puy 150, Briançon 109). Fait pour l'Allemagne le même jour avec le DWD
+  ([climate-normals-de.json](climate-normals-de.json)) : Berlin, Dresde, Stuttgart, Munich sont H1 → zone 5
+  et non 8 ; le fossé rhénan est la seule zone 4 allemande ; dernière gelée moyenne fin avril dans
+  la moitié du pays. Reste HadUK-Grid et ECCC.
 - ~~Les degrés-jours du piment par stade (OSU) sont probablement en °F-jours : à convertir avant
   toute comparaison avec nos GDD10 en °C.~~ **Vérifié le 2026-09-19** : le modèle EM 9305 est en
   °F-jours (seuil bas 52 °F, haut 100 °F, sinus simple, depuis la transplantation) ; converti,
