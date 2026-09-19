@@ -114,3 +114,11 @@ Sources remontées par le propriétaire depuis ses recherches ChatGPT ; chaque U
   · Droits : articles CC BY · Ce qu'on y prend : la monographie Capsicum et les descriptions d'espèces nouvelles (ex. *C. tovarii*, espèces brésiliennes).
 - [PubMed](https://pubmed.ncbi.nlm.nih.gov/) et [PubMed Central](https://pmc.ncbi.nlm.nih.gov/) — NIH/NLM, anglais ★★★
   · Droits : notices domaine public ; articles selon leur licence · Ce qu'on y prend : remonter aux publications originales plutôt qu'aux articles horticoles de seconde main (voir les études CC BY citées dans nutrition, lumière, pollinisation, science du piquant).
+
+## EUCARPIA 2026, livre des résumés (2026-09-19)
+
+- [Book of Abstracts, 19th EUCARPIA Meeting on Genetics and Breeding of Capsicum and Eggplant](https://cdn.aanmelderusercontent.nl/i/doc/98be6383222141c8434ab8eb5b380f8a) — Gabriëls, Tikunov, Caarls, Bovy & Bai (éd.), Wageningen University & Research, 20-23 septembre 2026, anglais, résumés de congrès (non relus par les pairs) ★★
+  · Droits : © EUCARPIA / WUR — **inspiration seule** (« quotation … with full reference ») · Fichier : `31-a-propos-de-ce-guide/d-ou-viennent-nos-donnees/eucarpia-2026-capsicum-eggplant-abstracts.pdf` (hors git, 113 p.)
+  · Pages : « Les espèces cultivées », « Différences entre espèces », « Espèces sauvages de Capsicum »
+  · Ce qu'on y prend : Kondo, Matsushima et al. (Shinshu / Kyoto / Kindai, poster 14) — **Dalle Khursani**, piment népalais de tradition, est un allotétraploïde rare (2n = 4x = 48) confirmé par cytométrie et observation des chromosomes ; RAD-seq sur 54 accessions pour retrouver ses deux parents parmi les cinq espèces domestiquées. Vergnano (Turin, oral) — caractérisation à grande échelle du germoplasme Capsicum : diversité, domestication et **erreurs d'étiquetage taxonomique** fréquentes dans les collections. Adhikari & Lefebvre (INRAE GAFL, oral) — le piment d'Espelette AOP : 575 plantes génotypées (15 K SNP) et 708 phénotypées chez 23 producteurs sur ≈ 299 ha, première étude de la diversité interne de la population.
+

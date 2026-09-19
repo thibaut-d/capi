@@ -130,3 +130,11 @@ Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices
 - [Marcelis et al. 2004](https://academic.oup.com/jxb/article/55/406/2261/585850) — *J. Exp. Bot.* 55:2261, inspiration seule
   · Pages : « Premières fleurs : les garder ou les retirer », « Fleur fécondée ou fleur perdue »
   · Ce qu'on y prend : 4 fruits précoces gardés = 100 % d'avortement des fleurs suivantes (8 % sans) ; 80 % de feuilles retirées = 8 → 29 % ; densité triplée = 69 → 86 %. Réponse sourcée à « garder ou retirer les premières fleurs » : en faible lumière, les retirer libère la nouaison suivante.
+
+## EUCARPIA 2026, livre des résumés (2026-09-19)
+
+- [Book of Abstracts, 19th EUCARPIA Meeting on Genetics and Breeding of Capsicum and Eggplant](https://cdn.aanmelderusercontent.nl/i/doc/98be6383222141c8434ab8eb5b380f8a) — Gabriëls, Tikunov, Caarls, Bovy & Bai (éd.), Wageningen University & Research, 20-23 septembre 2026, anglais, résumés de congrès (non relus par les pairs) ★★
+  · Droits : © EUCARPIA / WUR — **inspiration seule** (« quotation … with full reference ») · Fichier : `31-a-propos-de-ce-guide/d-ou-viennent-nos-donnees/eucarpia-2026-capsicum-eggplant-abstracts.pdf` (hors git, 113 p.)
+  · Pages : « Comment une fleur devient un fruit », « Fleur fécondée ou fleur perdue ? », « Différences entre espèces »
+  · Ce qu'on y prend : Gisberts et al. (BASF | Nunhems, poster 6) — le caractère « plusieurs fleurs par nœud » bien connu chez *C. chinense* a été cartographié (QTL) puis introgressé dans des lignées élites de *C. annuum* malgré incompatibilité, distorsion de ségrégation, stérilité hybride et **liaison avec le piquant** ; hybrides F1 quasi-isogéniques : +15-25 % de rendement total. Explique pourquoi un habanero fait des bouquets de fleurs et un poivron une seule ; et pourquoi les obtenteurs de poivrons courent après ce gène.
+

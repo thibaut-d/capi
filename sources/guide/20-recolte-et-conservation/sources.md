@@ -47,3 +47,11 @@
   · **Licence : variable par fichier** (CC BY, CC BY-SA ou domaine public selon la page de chaque fichier — à vérifier individuellement)
   · Pages : « Sécher des piments », « Reconnaître un piment parfaitement sec »
   · Usage : fichiers comme « Chillies drying in Kathmandu.jpg » ou « Red chili peppers drying on a footbridge.jpg » pour illustrer le séchage en extérieur, après vérification de la licence du fichier retenu.
+
+## EUCARPIA 2026, livre des résumés (2026-09-19)
+
+- [Book of Abstracts, 19th EUCARPIA Meeting on Genetics and Breeding of Capsicum and Eggplant](https://cdn.aanmelderusercontent.nl/i/doc/98be6383222141c8434ab8eb5b380f8a) — Gabriëls, Tikunov, Caarls, Bovy & Bai (éd.), Wageningen University & Research, 20-23 septembre 2026, anglais, résumés de congrès (non relus par les pairs) ★★
+  · Droits : © EUCARPIA / WUR — **inspiration seule** (« quotation … with full reference ») · Fichier : `31-a-propos-de-ce-guide/d-ou-viennent-nos-donnees/eucarpia-2026-capsicum-eggplant-abstracts.pdf` (hors git, 113 p.)
+  · Pages : « Après la récolte : refroidir et stocker », « Conserver des piments frais »
+  · Ce qu'on y prend : Mpokigwa, Goldshmidt et al. (Volcani, poster 7) — trois équipes de l'ARO ont bâti une échelle quantitative de dégâts du froid après **4 semaines à 4 °C** et criblé 50 puis 200 accessions de la collection G2P-SOL : la sensibilité au froid post-récolte est fortement variable entre variétés (objectif : édition du génome). Confirme la règle de la page : le poivron se garde à 7-10 °C, pas dans un frigo à 4 °C, et certaines variétés le supportent mieux que d'autres.
+

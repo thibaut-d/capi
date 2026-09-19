@@ -52,3 +52,10 @@ génétique et le piquant, INRAE Avignon pour les résistances, WorldVeg pour le
 - [EUCARPIA — section Légumes, publications du groupe Capsicum & Eggplant](https://www.eucarpia.eu/vegetables) — EUCARPIA, anglais, actes de congrès 2000-2023 ★★★
   · Droits : © EUCARPIA (inspiration seule) · Ce qu'on y prend : la communauté européenne des sélectionneurs de piment existe et se réunit ([19e réunion, Wageningen, 20-23 septembre 2026](https://event.wur.nl/eucarpia2026/home)) ; à nommer si la page parle de « qui fait la recherche ».
 
+## Documents (PDF)
+
+- [Book of Abstracts, 19th EUCARPIA Meeting on Genetics and Breeding of Capsicum and Eggplant](https://cdn.aanmelderusercontent.nl/i/doc/98be6383222141c8434ab8eb5b380f8a) — Gabriëls, Tikunov, Caarls, Bovy & Bai (éd.), Wageningen University & Research, 20-23 septembre 2026, anglais, résumés de congrès (non relus par les pairs) ★★
+  · Droits : © EUCARPIA / WUR — **inspiration seule** (« quotation … with full reference ») · Fichier : `31-a-propos-de-ce-guide/d-ou-viennent-nos-donnees/eucarpia-2026-capsicum-eggplant-abstracts.pdf` (hors git, 113 p.)
+  · Pages : « D'où viennent nos données ? » (nommer la communauté), et sept domaines (voir le catalogue des institutions, § 3.8)
+  · Ce qu'on y prend : la liste des équipes européennes actives en 2026 et de leurs sujets ; dépouillé dans docs/content/research-institutions-catalogue.md § 3.8.
+

@@ -140,3 +140,11 @@ existent aussi en PDF (`ipm.ucanr.edu/PDF/PESTNOTES/`), non explorés faute de b
   · **Licence : variable par fichier**
   · Pages : « Botrytis », « Virus (TMV, TSWV) », « Pucerons »
   · Usage : voir détail dans `sources/guide/23-diagnostic-lire-la-plante/sources.md`.
+
+## EUCARPIA 2026, livre des résumés (2026-09-19)
+
+- [Book of Abstracts, 19th EUCARPIA Meeting on Genetics and Breeding of Capsicum and Eggplant](https://cdn.aanmelderusercontent.nl/i/doc/98be6383222141c8434ab8eb5b380f8a) — Gabriëls, Tikunov, Caarls, Bovy & Bai (éd.), Wageningen University & Research, 20-23 septembre 2026, anglais, résumés de congrès (non relus par les pairs) ★★
+  · Droits : © EUCARPIA / WUR — **inspiration seule** (« quotation … with full reference ») · Fichier : `31-a-propos-de-ce-guide/d-ou-viennent-nos-donnees/eucarpia-2026-capsicum-eggplant-abstracts.pdf` (hors git, 113 p.)
+  · Pages : « Pucerons », « Aleurodes (mouches blanches) », « Oïdium », « Thrips », « Le rocoto : lent, frileux de la chaleur, increvable en automne »
+  · Ce qu'on y prend : Kloth (WUR entomologie, oral, thème 7) — le puceron vert *Myzus persicae*, génotype MLG-R peu sensible au pymétrozine et au flonicamide, a colonisé la plupart des serres néerlandaises de poivron ; les espèces à corolle violette (*C. pubescens*, *C. eximium*, *C. cardenasii*) résistent nettement mieux que *C. annuum*, résistance associée à des trichomes glandulaires absents chez annuum → un argument de plus pour le rocoto au jardin. Zanirato, Caarls & Bai (poster 44) — résilience naturelle large à pucerons et aleurodes chez *C. annuum*. De Wildt, Wolters & Bai (poster 43) — *Leveillula taurica* résiste déjà à certains fongicides ; accessions résistantes identifiées, F2 en cours. Bovio, Tikunov & Caarls (poster 1) — chimiotypes du fruit liés à la résistance à un thrips invasif.
+

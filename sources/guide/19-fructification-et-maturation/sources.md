@@ -64,3 +64,11 @@ Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices
 - [Pashkovskiy et al. 2023 — Post-harvest red- and far-red-light irradiation and low temperature induce the accumulation of carotenoids, capsaicinoids, and ascorbic acid in *Capsicum annuum* green pepper fruit](https://pmc.ncbi.nlm.nih.gov/articles/PMC10137640/) — *Foods* 12(8) : 1715, anglais ★★ · [DOI 10.3390/foods12081715](https://doi.org/10.3390/foods12081715) · Niveau A (preuve primaire)
   · Droits : **réutilisable** (CC BY 4.0)
   · Ce qu'on y prend (résumé lu) : des fruits verts récoltés, brièvement éclairés en rouge (660 nm) / rouge lointain (730 nm) puis gardés au frais, **accumulent caroténoïdes, capsaïcinoïdes et vitamine C** (phytochromes). Piste pour « que faire des fruits verts en fin de saison ? » : lumière + fraîcheur.
+
+## EUCARPIA 2026, livre des résumés (2026-09-19)
+
+- [Book of Abstracts, 19th EUCARPIA Meeting on Genetics and Breeding of Capsicum and Eggplant](https://cdn.aanmelderusercontent.nl/i/doc/98be6383222141c8434ab8eb5b380f8a) — Gabriëls, Tikunov, Caarls, Bovy & Bai (éd.), Wageningen University & Research, 20-23 septembre 2026, anglais, résumés de congrès (non relus par les pairs) ★★
+  · Droits : © EUCARPIA / WUR — **inspiration seule** (« quotation … with full reference ») · Fichier : `31-a-propos-de-ce-guide/d-ou-viennent-nos-donnees/eucarpia-2026-capsicum-eggplant-abstracts.pdf` (hors git, 113 p.)
+  · Pages : « Liège et stries sur les fruits (corking) », « Croissance du fruit », « Conserver des piments frais »
+  · Ce qu'on y prend : Cohen (Volcani, oral, thème 4) — comparaison NuMex Garnet (peau intacte) / Vezena Slatka (peau craquelée) : la variété qui craque a une cuticule **plus épaisse** (plus de monomères de cutine, acides hydroxycinnamiques), des cellules épidermiques moins denses et très grandes, et accumule des polyphénols de type lignine sans former le périderme subérisé habituel ; le craquellement dégrade la qualité en conservation, d'autant plus que la température est basse. À retenir contre l'intuition « peau fine = peau qui craque ».
+

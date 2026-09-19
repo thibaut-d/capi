@@ -1181,3 +1181,11 @@ PJTAU.
 
 - [de Swart 2007 — Potential for breeding sweet pepper adapted to cooler growing conditions](https://edepot.wur.nl/121891) — thèse Wageningen, déjà citée dans « Cultiver en climat océanique frais » (PDF `wur-breeding-cooler-pepper.pdf`)
   · Ce qu'on y prend, rappel : c'est la source qui manquait à la liste des « trous » du matin sur l'**été frais le jour** — régime 17,3/14,7 °C contre 21,1/18,7 : taux de croissance relatif −41 % en moyenne (−20 % pour *C. pubescens* PI 585265, −46 % pour les poivrons commerciaux). L'été breton ou irlandais coûte de la croissance, pas seulement de la nouaison.
+
+## EUCARPIA 2026, livre des résumés (2026-09-19)
+
+- [Book of Abstracts, 19th EUCARPIA Meeting on Genetics and Breeding of Capsicum and Eggplant](https://cdn.aanmelderusercontent.nl/i/doc/98be6383222141c8434ab8eb5b380f8a) — Gabriëls, Tikunov, Caarls, Bovy & Bai (éd.), Wageningen University & Research, 20-23 septembre 2026, anglais, résumés de congrès (non relus par les pairs) ★★
+  · Droits : © EUCARPIA / WUR — **inspiration seule** (« quotation … with full reference ») · Fichier : `31-a-propos-de-ce-guide/d-ou-viennent-nos-donnees/eucarpia-2026-capsicum-eggplant-abstracts.pdf` (hors git, 113 p.)
+  · Pages : « Stress dû à la chaleur », « Température et pollen », « Fleur fécondée ou fleur perdue ? »
+  · Ce qu'on y prend : deux loci de tolérance à la chaleur, et deux mécanismes : Barchenger (WorldVeg, oral, thème 3) — RIL AVPP1346 × AVPP9905 évaluées sous chaleur dans plusieurs sites d'Asie, un locus majeur sur le chromosome 3 associé au taux de nouaison **et** à une moindre perte de viabilité du pollen ; Yamazaki (Kindai, oral) — QTL sur le chromosome 6 en serre chaude, sans effet sur la germination du pollen mais feuilles plus fraîches, conductance stomatique et transpiration plus élevées : la tolérance passe aussi par le refroidissement de la plante. Martina et al. (Turin, poster 18) — trois génotypes G2P-SOL sous chaleur contrôlée : le tolérant garde sa photosynthèse stable et continue de reprogrammer sa transcription tard dans le stress. À écrire au niveau 3 seulement : « la tolérance à la chaleur est génétique, variable, et mesurée d'abord par le taux de nouaison ».
+

@@ -237,6 +237,40 @@ génomes dans deux bases. Pages ouvertes le 2026-09-19.
 | [ISHS — Acta Horticulturae](https://ishs.org/symposium/) | symposia horticoles ; 576 travaux du corpus y sont publiés | cultures sous abri, post-récolte, pratiques | © ISHS, résumés libres |
 | [Chile Pepper Institute (NMSU)](https://cpi.nmsu.edu/) — New Mexico Chile Conference | congrès annuel de la filière du Nouveau-Mexique | déjà au catalogue | site de la conférence injoignable (§ 6) |
 
+### 3.8 EUCARPIA 2026 — ce que dit le livre des résumés (dépouillé le 2026-09-19)
+
+Le [livre des résumés](https://cdn.aanmelderusercontent.nl/i/doc/98be6383222141c8434ab8eb5b380f8a)
+de la 19e réunion (Wageningen, 20-23 septembre 2026 ; 113 pages, PDF hors git dans
+`sources/guide/31-a-propos-de-ce-guide/d-ou-viennent-nos-donnees/`) donne la photographie la plus
+fraîche de la recherche européenne : 7 thèmes, 8 conférences invitées, 27 communications orales,
+45 posters, plus de 150 participants annoncés.
+
+- **Qui pèse** (pages de résumés où l'institution signe) : Wageningen 17, UPV-COMAV Valence 17,
+  Turin 13, CREA 9, Hongrie (Budapest, obtenteurs) 7, INRAE 6, Kindai 4, Maritsa (Bulgarie) 4,
+  WorldVeg 4, IMIDA Murcie 4, Inde 4, Kyoto 3, Kasetsart 3 ; puis Cornell, Volcani, Seoul (Kang en
+  keynote), Radboud, Nara, UC Davis, IPK, Portugal, Serbie, Tchéquie, Roumanie, Turquie, Bénin.
+  Les **obtenteurs privés** financent (Enza Zaden or ; Rijk Zwaan, Limagrain, Syngenta argent ;
+  Bayer, Takii bronze), siègent au comité scientifique (Limagrain, Rijk Zwaan, Enza) et présentent
+  peu (BASF | Nunhems, Fytagoras). Comité scientifique : Lefebvre (INRAE), Barchi (Turin), Tripodi
+  (CREA), Barchenger (WorldVeg), Prohens (UPV), Tringovska (Maritsa) + l'équipe WUR.
+- **Thèmes** : ressources génétiques (pangénome Capsicum, core collection reséquencée, projet
+  **EuroPepLand** — collection trans-européenne de variétés paysannes portée par un large consortium, Tripodi et Lefebvre en tête), édition du
+  génome, **stress abiotiques** (nouaison sous chaleur : deux loci, chr. 3 WorldVeg et chr. 6 Kindai ;
+  sécheresse : variétés espagnoles et bulgares), qualité et métabolomique (arôme, capsaïcinoïdes,
+  craquellement de la peau, UV-B), phénotypage et GWAS, résistances aux maladies (Phytophthora,
+  bégomovirus *pepy-1* / *Pepy-2*, *Leveillula*, nématodes *Me1* contourné, *Xanthomonas* résistant
+  au cuivre en Hongrie), résistances aux insectes (pucerons, aleurodes, thrips ; espèces à corolle
+  violette).
+- **Ce qui est passé dans les `sources.md`** (grade B, résumés non relus par les pairs) : chaleur
+  et nouaison (07), déficit hydrique modéré vs sévère sur cinq variétés espagnoles (08), plusieurs
+  fleurs par nœud (18), craquellement de la peau (19), dégâts du froid à 4 °C (20), pucerons et
+  corolles violettes, *Leveillula* (24), Dalle Khursani allotétraploïde, Espelette, erreurs
+  d'étiquetage des collections (29).
+- **Ce qu'il confirme pour ce catalogue** : Wageningen, Valence, Turin, INRAE Avignon et WorldVeg
+  sont bien le noyau européen ; la Hongrie et la Bulgarie, invisibles dans les classements OpenAlex,
+  y sont très présentes (paprika, kapia) ; le Japon (Kindai, Kyoto, Shinshu) est le pôle non
+  européen le plus actif après Taïwan.
+
 ## 4. Les auteurs les plus prolifiques (OpenAlex, jeux de données exclus)
 
 Travaux Capsicum = travaux du corpus signés (tout / depuis 2016) ; « total » = tous sujets. Le

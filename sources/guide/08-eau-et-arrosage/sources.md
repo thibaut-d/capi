@@ -90,3 +90,11 @@ Publications remontées par le propriétaire ; DOI résolus via CrossRef, notice
 - [Ricardez-Miranda, Lagunes-Espinoza et al. 2021 — Water restriction during the vegetative and reproductive stages of *Capsicum annuum* var. *glabriusculum*, and its effect on growth, secondary metabolites and fruit yield](https://doi.org/10.1016/j.scienta.2021.110129) — *Scientia Horticulturae* 285, anglais, étude ★★★ · Niveau A (preuve primaire)
   · Droits : © Elsevier — **inspiration seule** (titre confirmé via CrossRef ; texte non relu)
   · Ce qu'on y prend (note du propriétaire) : chiltepin/tepin à 50 % de la capacité au champ pendant la phase végétative → environ **−61 % de fruits**. Le piment sauvage « résistant à la sécheresse » n'est pas productif sous stress.
+
+## EUCARPIA 2026, livre des résumés (2026-09-19)
+
+- [Book of Abstracts, 19th EUCARPIA Meeting on Genetics and Breeding of Capsicum and Eggplant](https://cdn.aanmelderusercontent.nl/i/doc/98be6383222141c8434ab8eb5b380f8a) — Gabriëls, Tikunov, Caarls, Bovy & Bai (éd.), Wageningen University & Research, 20-23 septembre 2026, anglais, résumés de congrès (non relus par les pairs) ★★
+  · Droits : © EUCARPIA / WUR — **inspiration seule** (« quotation … with full reference ») · Fichier : `31-a-propos-de-ce-guide/d-ou-viennent-nos-donnees/eucarpia-2026-capsicum-eggplant-abstracts.pdf` (hors git, 113 p.)
+  · Pages : « Combien arroser ? », « Pas assez d'eau », « Drybacks : laisser sécher entre deux arrosages », « Piquant et conditions de culture », « Stress et piquant »
+  · Ce qu'on y prend : Jiménez-Pérez & Rodríguez-Burruezo (UPV-COMAV, poster 29) — cinq variétés traditionnelles espagnoles (Bola, Najerano, Padrón, Piquillo, Blanco de Villena) en bio, 2024-2025, à 100 / 75 / 60 % de la dose d'eau : à 75 % le poids des fruits ne bouge pas (Piquillo +51 % en 2024) alors qu'à 60 % il chute (−52 % en moyenne en 2025) ; sucres totaux 31-63 g/kg, **+19 % sous déficit modéré** (Piquillo +45 %) ; caroténoïdes +10 % à 75 %, −26 % à 60 %. Todorova (Maritsa, Plovdiv, poster 38) — 15 cultivars bulgares à 50 % d'eau sous tunnel : effet fort sur tous les caractères de production de graines, interaction génotype × eau seulement sur la productivité en graines. Règle sourcée pour le moteur : le déficit modéré (≈ 75 %) concentre sans coûter, le déficit sévère (≈ 60 %) coûte.
+
