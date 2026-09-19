@@ -771,3 +771,208 @@ Zacatecas et San Luis Potosí en 14 par amplitude faible malgré des gelées d'h
 en 14 (côte sans saison à 34° N) ; Toowoomba en 1. Neuf bassins sans tableau Wikipedia (Guntur,
 Warangal, Mirpur Khas, Garut, Berastagi, Kalocsa, Hosaena, Tzaneen) remplacés par la ville voisine
 ou laissés à documenter (Berastagi, Kalocsa).
+
+
+## Marché, passionnés, consommation, défis (2026-09-19)
+
+Après les bassins de production, quatre autres familles de lieux « intéressants » manquaient à
+l'inventaire. 120 villes ajoutées, **547 villes de référence** au total, chacune préfixée dans la
+remarque du CSV par sa famille :
+
+- **MARCHÉ** (34) : densification du premier marché de l'app, francophone — 21 villes françaises
+  de plus (Rennes → Perpignan), Wallonie et Flandre, Suisse romande et alémanique (Lausanne, Berne,
+  Bâle, Lugano, Sion), Québec régional (Sherbrooke, Trois-Rivières, Saguenay, Rimouski) et
+  l'Acadie (Moncton).
+- **PASSIONNÉS** (22) : là où vivent les communautés de cultivateurs amateurs recensées dans
+  [creators-catalogue.md](creators-catalogue.md) — Angleterre (Bristol, Devon-Dorset, Midlands,
+  Yorkshire, Norwich), Écosse, pays de Galles, Allemagne (Leipzig, Nuremberg, Hanovre, Fribourg,
+  Augsbourg pour Chilihead77), Pologne, Tchéquie, Autriche, Finlande (Tampere), Suède
+  (Göteborg), Danemark (Aarhus), Pays-Bas, La Réunion (Passion Piment), Canaries (Semillas La
+  Palma) ; Maquiné (Chilli Brothers, Rio Grande do Sul) sans tableau climatique.
+- **CONSOMMATION** (24) : les régions où le piment est un légume quotidien et qui n'étaient pas
+  encore là — Thimphou (Bhoutan, record de consommation par tête), Guiyang, Chongqing, Nanning,
+  Xi'an, Kochi (Kerala), Trinidad, Barbade, Maurice, Cap-Vert, Cameroun (Yaoundé, Douala), Mali,
+  Burkina, Cambodge, Laos, Taïwan du Sud, Visayas, Surabaya, San Antonio, Tucson (chiltepín),
+  Santa Fe, Antigua Guatemala.
+- **DÉFI** (40) : les cas extrêmes qui testent la grille — chaleur du Golfe et du Sahel (Koweït,
+  Bagdad, Bassorah, Doha, Mascate, Jacobabad, Assouan, Khartoum, Niamey, Djibouti, Ahvaz, Yuma),
+  froid et nuit polaire (Iakoutsk, Norilsk, Mourmansk, Iqaluit, Nuuk, Astana, Tchita), îles sans
+  été ou sans saison (Tórshavn, Lerwick, Stanley, Açores, Madère, Bermudes), altitude continentale
+  ou tropicale (Kaboul, Leh, Sanaa, Asmara, Flagstaff, Xining, Shimla), mousson extrême
+  (Cherrapunji), désert brumeux (Walvis Bay), Pacifique et océan Indien (Suva, Port Moresby,
+  Malé), Caspienne et Levant (Bakou, Amman), Est européen (Minsk, Kharkiv, Odessa).
+
+| Famille | Ville | Pays | Alt. | GDD été | Tn chaud | Tx chaud | Tn froid | P an / mois secs | Cases | Modificateurs | Zone | Pourquoi |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MARCHÉ | Rennes | FR | 40 | 1253 | 13.8 (Aug) | 24.7 | 2.9 | 691 / 0 | E2 × H1 | nuits fraîches | 4 (limite) | Bretagne intérieure, marché francophone |
+| MARCHÉ | Caen | FR | 25 | 1027 | 13.3 (Aug) | 23.2 | 2.8 | 740 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Normandie, marché francophone |
+| MARCHÉ | Rouen | FR | 30 | 999 | 13.1 (Aug) | 23.4 | 1.6 | 847 / 0 | E3 × H1 | nuits fraîches | 5 | Normandie, vallée de Seine |
+| MARCHÉ | Amiens | FR | 30 | 1070 | 13.4 (Jul) | 23.9 | 1.6 | 647 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Picardie |
+| MARCHÉ | Reims | FR | 85 | 1085 | 13 (Jul) | 25.2 | 0.6 | 602 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Champagne |
+| MARCHÉ | Metz | FR | 170 | 1217 | 14.4 (Jul) | 25.8 | 0 | 714 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Lorraine |
+| MARCHÉ | Nancy | FR | 210 | 1189 | 14.2 (Jul) | 25.8 | -0.2 | 746 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Lorraine |
+| MARCHÉ | Besançon | FR | 310 | 1272 | 14.7 (Jul) | 25.7 | 0.1 | 1157 / 0 | E2 × H1 | nuits fraîches | 3 (limite) | Franche-Comté (Le blog à Dupdup, Haute-Saône) |
+| MARCHÉ | Orléans | FR | 110 | 1232 | 13.6 (Jul) | 25.8 | 1.3 | 635 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Val de Loire |
+| MARCHÉ | Tours | FR | 55 | 1339 | 14.4 (Jul) | 25.9 | 2.3 | 678 / 0 | E2 × H1 | nuits fraîches | 4 (limite) | Val de Loire |
+| MARCHÉ | Angers | FR | 50 | 1363 | 14.3 (Jul) | 25.8 | 2.9 | 709 / 0 | E2 × H1 | nuits fraîches | 4 | Anjou |
+| MARCHÉ | Poitiers | FR | 120 | 1305 | 13.8 (Jul) | 26.1 | 1.5 | 695 / 0 | E2 × H1 | nuits fraîches | 4 (limite) | Poitou |
+| MARCHÉ | Limoges | FR | 300 | 1232 | 14.8 (Aug) | 24.4 | 1.7 | 1018 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Limousin, plateau humide |
+| MARCHÉ | Saint-Étienne | FR | 520 | 1355 | 14.4 (Jul) | 26.9 | 0.2 | 728 / 0 | E2 × H1 | nuits fraîches | 4 | Loire, 520 m |
+| MARCHÉ | Annecy | FR | 450 | 1293 | 14.4 (Jul) | 26.5 | -1.4 | 1211 / 0 | E2 × H1 | nuits fraîches | 3 (limite) | Savoie, lac |
+| MARCHÉ | Valence | FR | 125 | 1733 | 15.9 (Jul) | 29.4 | 1 | 874 / 0 | E2 × H1 | — | 4 | Vallée du Rhône, mistral |
+| MARCHÉ | Avignon | FR | 25 | 2095 | 18 (Jul) | 31.5 | 1.9 | 649 / 1 | E1 × H1 | — | 2 | Provence intérieure, mistral |
+| MARCHÉ | Nîmes | FR | 40 | 2183 | 18.9 (Jul) | 31.5 | 3.2 | 734 / 0 | E1 × H1 | — | 2 | Languedoc |
+| MARCHÉ | Montpellier | FR | 30 | 2101 | 19.3 (Jul) | 29.5 | 3.3 | 639 / 1 | E1 × H1 | — | 2 | Languedoc littoral |
+| MARCHÉ | Perpignan | FR | 40 | 2174 | 19.7 (Jul) | 29.5 | 4.8 | 578 / 3 | E1 × H1 | — | 2 | Roussillon, tramontane |
+| MARCHÉ | Pau | FR | 200 | 1620 | 15.8 (Jul) | 25.9 | 2.4 | 1094 / 0 | E2 × H1 | — | 3 | Béarn, piémont pyrénéen (Espelette proche) |
+| MARCHÉ | Liège | BE | 65 | 1149 | 14.5 (Jul) | 24.1 | 1.1 | 854 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Wallonie |
+| MARCHÉ | Namur | BE | 80 | 959 | 13 (Jul) | 23.7 | 0.2 | 820 / 0 | E3 × H1 | nuits fraîches | 5 | Wallonie |
+| MARCHÉ | Anvers | BE | 8 | 1094 | 14.2 (Jul) | 23.6 | 1.2 | 853 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Flandre |
+| MARCHÉ | Lausanne | CH | 495 | 1284 | 16.2 (Jul) | 25 | 0.7 | 1132 / 0 | E2 × H1 | — | 4 (limite) | Léman, Suisse romande |
+| MARCHÉ | Berne | CH | 540 | 962 | 13 (Jul) | 24.6 | -2.9 | 1022 / 0 | E3 × H1 | nuits fraîches | 5 | Plateau suisse |
+| MARCHÉ | Bâle | CH | 260 | 1333 | 15 (Jul) | 26 | 1 | 842 / 0 | E2 × H1 | — | 3 (limite) | Fossé rhénan, le plus chaud de Suisse |
+| MARCHÉ | Lugano | CH | 270 | 1678 | 18 (Jul) | 27.3 | 1.2 | 1567 / 0 | E2 × H1 | mousson / été très humide | 4 | Tessin, sud des Alpes |
+| MARCHÉ | Sion | CH | 490 | 1302 | 14.5 (Jul) | 27.4 | -3 | 583 / 0 | E2 × H1 | nuits fraîches | 4 (limite) | Valais, vallée sèche intra-alpine |
+| MARCHÉ | Sherbrooke | CA | 150 | 758 | 11.7 (Jul) | 24.6 | -17.9 | 1100 / 0 | E3 × H2 | nuits fraîches | 8 | Estrie, Québec |
+| MARCHÉ | Trois-Rivières | CA | 50 | 1133 | 16.7 (Jul) | 25.1 | -14.1 | 1101 / 0 | E3 × H2 | — | 8 (limite) | Mauricie, Québec |
+| MARCHÉ | Saguenay | CA | 150 | 770 | 12.9 (Jul) | 24.5 | -20.4 | 928 / 0 | E3 × H2 | nuits fraîches | 8 | Saguenay–Lac-Saint-Jean |
+| MARCHÉ | Rimouski | CA | 30 | 788 | 13.7 (Jul) | 23.5 | -14.6 | 965 / 0 | E3 × H2 | nuits fraîches | 8 | Bas-Saint-Laurent |
+| MARCHÉ | Moncton | CA | 70 | 910 | 13.7 (Jul) | 25.3 | -13.1 | 1124 / 0 | E3 × H2 | nuits fraîches | 8 | Acadie, Nouveau-Brunswick |
+| PASSIONNÉS | Bristol | UK | 11 | 907 | 13.4 (Jul) | 21.7 | 2.4 | 820 / 0 | E3 × H1 | nuits fraîches | 5 | Clifton Chilli Club, 789 K abonnés |
+| PASSIONNÉS | Exeter | UK | 30 | 843 | 12.1 (Jul) | 21.8 | 2.4 | 830 / 0 | E3 × H1 | nuits fraîches | 5 | Devon-Dorset : South Devon Chilli Farm, Sea Spring Seeds (Dorset Naga) |
+| PASSIONNÉS | Birmingham | UK | 140 | 748 | 12.1 (Jul) | 21.5 | 1.6 | 809 / 0 | E3 × H1 | nuits fraîches | 5 | Midlands, marché anglais |
+| PASSIONNÉS | Leeds | UK | 60 | 524 | 10.5 (Aug) | 19.9 | 0.2 | 660 / 0 | E4 × H1 | nuits fraîches | 9 | Yorkshire, marché anglais |
+| PASSIONNÉS | Glasgow | UK | 20 | 640 | 12.1 (Jul) | 19.8 | 2.1 | 1263 / 0 | E4 × H1 | nuits fraîches, jours longs | 9 | Écosse de l'Ouest, marché |
+| PASSIONNÉS | Cardiff | UK | 10 | 922 | 13.1 (Jul) | 21.8 | 2.5 | 1203 / 0 | E3 × H1 | nuits fraîches | 5 | Pays de Galles (Welsh Dragon Chilli) |
+| PASSIONNÉS | Norwich | UK | 10 | 840 | 12.7 (Jul) | 21.7 | 1.7 | 684 / 0 | E3 × H1 | nuits fraîches | 5 | East Anglia, le plus sec et ensoleillé du Royaume-Uni |
+| PASSIONNÉS | Leipzig | DE | 115 | 1064 | 14.1 (Jul) | 25 | -1.8 | 532 / 1 | E3 × H1 | nuits fraîches | 5 (limite) | Saxe, marché allemand |
+| PASSIONNÉS | Nuremberg | DE | 310 | 1045 | 13.3 (Jul) | 25.1 | -2.5 | 600 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Franconie |
+| PASSIONNÉS | Hanovre | DE | 55 | 978 | 13.3 (Jul) | 23.9 | -0.5 | 627 / 0 | E3 × H1 | nuits fraîches | 5 | Basse-Saxe |
+| PASSIONNÉS | Fribourg-en-Brisgau | DE | 280 | 1400 | 15.2 (Jul) | 26.4 | 0.2 | 878 / 0 | E2 × H1 | — | 3 | la ville la plus chaude d'Allemagne |
+| PASSIONNÉS | Augsbourg | DE | 490 | 905 | 12.2 (Jul) | 24.2 | -3.2 | 750 / 0 | E3 × H1 | nuits fraîches | 5 | Bavière (Chilihead77 à Egenhofen), plateau |
+| PASSIONNÉS | Wrocław | PL | 120 | 1088 | 13.9 (Jul) | 25.6 | -3.3 | 541 / 3 | E3 × H1 | nuits fraîches | 5 (limite) | Silésie, marché polonais |
+| PASSIONNÉS | Brno | CZ | 240 | 1268 | 14.9 (Jul) | 26.5 | -3.5 | 513 / 3 | E2 × H1 | nuits fraîches | 4 (limite) | Moravie |
+| PASSIONNÉS | Salzbourg | AT | 425 | 1128 | 13.8 (Jul) | 24.3 | -3.6 | 1194 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Alpes du Nord, pluies |
+| PASSIONNÉS | Tampere | FI | 90 | 559 | 12.2 (Jul) | 22.5 | -9.1 | 582 / 1 | E4 × H2 | nuits fraîches, jours longs | 9 | Chilifoorumi, deuxième ville finlandaise |
+| PASSIONNÉS | Göteborg | SE | 10 | 861 | 14.5 (Jul) | 22.5 | -1.6 | 912 / 0 | E3 × H1 | nuits fraîches, jours longs | 5 | Suède de l'Ouest |
+| PASSIONNÉS | Aarhus | DK | 10 | 696 | 12.5 (Aug) | 21 | -0.9 | 674 / 0 | E4 × H1 | nuits fraîches, jours longs | 9 | Jutland (Chili Klaus) |
+| PASSIONNÉS | Utrecht | NL | 5 | 953 | 13 (Jul) | 23.1 | 0.7 | 850 / 0 | E3 × H1 | nuits fraîches | 5 | Pays-Bas intérieur |
+| PASSIONNÉS | Saint-Denis (Réunion) | RE | 20 | 3351 | 23.7 (Feb) | 30.3 | 18.2 | 1530 / 0 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | Passion Piment, plein air tropical |
+| PASSIONNÉS | Las Palmas | ES | 10 | 2753 | 21.9 (Aug) | 27.8 | 15.2 | — / — | T × H0 | nuits chaudes | 14 | Canaries (Semillas La Palma), sans saison |
+| CONSOMMATION | Thimphou | BT | 2320 | 1970 | 16.5 (Jul) | 27 | -2.2 | 609 / 6 | E2 × H1 | altitude | 4 | Bhoutan : le piment comme légume (ema datshi), record de consommation par tête |
+| CONSOMMATION | Guiyang | CN | 1100 | 2063 | 20.2 (Jul) | 27.7 | 1.9 | 1128 / 3 | E1 × H1 | mousson / été très humide, altitude | 2 | Guizhou, cuisine acide-pimentée |
+| CONSOMMATION | Chongqing | CN | 260 | 3008 | 25.4 (Jul) | 33.7 | 6.4 | 1152 / 3 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | hot pot, cuisine du Sichuan |
+| CONSOMMATION | Nanning | CN | 75 | 3456 | 25.2 (Jul) | 32.8 | 10 | 1286 / 0 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | Guangxi, subtropical |
+| CONSOMMATION | Xi'an | CN | 400 | 2311 | 21.7 (Jul) | 32.8 | -4.4 | 672 / 5 | E1 × H1 | nuits chaudes | 2 | Shaanxi, huile pimentée |
+| CONSOMMATION | Kochi | IN | 5 | 3772 | 24.7 (Apr) | 34.4 | 20.6 | 2954 / 2 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Kerala, côte de Malabar, mousson |
+| CONSOMMATION | Port of Spain | TT | 10 | 3904 | 24.3 (May) | 32.7 | 22.1 | 1801 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Trinidad : Moruga Scorpion, pimento, culture C. chinense |
+| CONSOMMATION | Bridgetown | BB | 10 | 3785 | 25.2 (Jun) | 30.7 | 23 | 1260 / 0 | E0 × H0 | nuits > 24 °C | 11 | Barbade, Bajan pepper sauce |
+| CONSOMMATION | Port-Louis | MU | 10 | 3573 | 24.1 (Jan) | 31.5 | 19.1 | 711 / 6 | E0 × H0 | nuits > 24 °C | 11 | Maurice, piment confit |
+| CONSOMMATION | Praia | CV | 30 | 3474 | 24.4 (Sep) | 30.8 | 19.5 | 177 / 10 | E0 × H0 | nuits > 24 °C, aride | 11 | Cap-Vert, tropical aride |
+| CONSOMMATION | Yaoundé | CM | 750 | 2986 | 19.8 (Feb) | 31.7 | 18.9 | 1508 / 2 | E0 × H0 | mousson / été très humide, altitude | 11 | Cameroun (16 kha de sec), plateau |
+| CONSOMMATION | Douala | CM | 13 | 3588 | 24.4 (Jan) | 32.8 | 23.3 | 3604 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Cameroun, côte très humide |
+| CONSOMMATION | Bamako | ML | 350 | 3984 | 25.2 (May) | 37.9 | 16.8 | 947 / 6 | E1 × H0 | nuits > 24 °C, chaleur extrême, mousson / été très humide | 12 | Mali, sahélien |
+| CONSOMMATION | Ouagadougou | BF | 300 | 4217 | 27.4 (Apr) | 40 | 17.1 | 818 / 5 | E1 × H0 | nuits > 24 °C, chaleur extrême | 12 | Burkina, sahélien |
+| CONSOMMATION | Phnom Penh | KH | 12 | 4034 | 25.6 (May) | 34.8 | 21.8 | 1412 / 2 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Cambodge (14 kha de sec) |
+| CONSOMMATION | Vientiane | LA | 170 | 3866 | 25.4 (Jun) | 32.6 | 18.2 | 1660 / 4 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Laos (11 kha), jeow |
+| CONSOMMATION | Kaohsiung | TW | 10 | 3856 | 26.7 (Jul) | 32.7 | 16.2 | 1968 / 4 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | Taïwan du Sud |
+| CONSOMMATION | Cebu | PH | 20 | 3989 | 26 (May) | 32.8 | 24 | 1685 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Visayas, siling labuyo |
+| CONSOMMATION | Surabaya | ID | 5 | 3822 | 25.4 (Nov) | 33.5 | 22.8 | 2125 / 1 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Java-Est, sambal |
+| CONSOMMATION | San Antonio | US | 200 | 3399 | 23.8 (Aug) | 35.6 | 5 | 822 / 0 | E1 × H1 | nuits chaudes | 2 | Tex-Mex |
+| CONSOMMATION | Tucson | US | 730 | 3594 | 24.6 (Jul) | 37.9 | 4.7 | 269 / 9 | E1 × H1 | nuits > 24 °C, chaleur extrême, aride, altitude | 13 | Sonora, chiltepín sauvage, mousson d'été |
+| CONSOMMATION | Santa Fe | US | 2130 | 1300 | 12.8 (Jul) | 29.9 | -8 | 325 / 8 | E2 × H2 | nuits fraîches, altitude | 7 (limite) | cuisine du Nouveau-Mexique à 2 130 m |
+| CONSOMMATION | Antigua Guatemala | GT | 1530 | 1926 | 15.3 (Jun) | 23.6 | 10.8 | 1065 / 6 | T × H0 | mousson / été très humide, altitude | 14 | hautes terres mayas |
+| DÉFI | Koweït | KW | 10 | 5069 | 30.4 (Jul) | 46.6 | 7.6 | 116 / 11 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | chaleur extrême du Golfe |
+| DÉFI | Bagdad | IQ | 34 | 4397 | 26.9 (Jul) | 44.7 | 4.7 | 125 / 12 | E1 × H1 | nuits > 24 °C, chaleur extrême, aride | 13 | Mésopotamie, 44 °C, hiver frais |
+| DÉFI | Bassorah | IQ | 5 | 5146 | 30.7 (Jul) | 47 | 8.3 | 131 / 12 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | chaleur et humidité du Chatt-el-Arab |
+| DÉFI | Doha | QA | 10 | 5109 | 32.1 (Jul) | 42.4 | 14.8 | 77 / 12 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | Golfe, nuits à 30 °C |
+| DÉFI | Mascate | OM | 10 | 4693 | 30.4 (Jun) | 39.4 | 16.7 | 73 / 12 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | Oman, chaleur humide |
+| DÉFI | Jacobabad | PK | 55 | 4925 | 30 (Jun) | 44.3 | 8.1 | 222 / 9 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | une des villes les plus chaudes du monde |
+| DÉFI | Assouan | EG | 195 | 4790 | 27.9 (Aug) | 41.9 | 10 | 2 / 12 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | Haute-Égypte, hyperaride |
+| DÉFI | Khartoum | SD | 380 | 4955 | 28.2 (Jun) | 41.5 | 16.1 | 120 / 11 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | Soudan, désert chaud à pluies d'été |
+| DÉFI | Niamey | NE | 210 | 4587 | 28.3 (May) | 40.7 | 16.9 | 554 / 8 | E1 × H0 | nuits > 24 °C, chaleur extrême | 12 | Niger (14 kha), sahélien chaud |
+| DÉFI | Djibouti | DJ | 10 | 4854 | 31.4 (Jul) | 42.1 | 21.8 | 157 / 12 | E0 × H0 | nuits > 24 °C, chaleur extrême, aride | 11 | désert côtier chaud et humide |
+| DÉFI | Ahvaz | IR | 20 | 5002 | 30.1 (Jul) | 46.7 | 8 | 219 / 9 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | Khouzistan, records de chaleur |
+| DÉFI | Yuma | US | 40 | 4244 | 28.4 (Aug) | 41.3 | 8.2 | 83 / 12 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | la ville la plus ensoleillée, maraîchage d'hiver |
+| DÉFI | Iakoutsk | RU | 100 | 691 | 13.1 (Jul) | 25.8 | -39.8 | 235 / 8 | E3 × H2 | nuits fraîches, aride, jours longs | 8 | −40 °C l'hiver, été chaud et court, jours longs |
+| DÉFI | Norilsk | RU | 90 | 192 | 10.7 (Jul) | 19 | -30 | 467 / 2 | E4 × H2 | nuits fraîches, jours longs | 9 | arctique industriel |
+| DÉFI | Mourmansk | RU | 50 | 146 | 9.6 (Jul) | 17.7 | -12.7 | 529 / 3 | E4 × H2 | nuits fraîches, jours longs | 9 | arctique océanique |
+| DÉFI | Iqaluit | CA | 30 | 0 | 4.2 (Jul) | 12 | -31 | 361 / 7 | E4 × H2 | nuits fraîches, jours longs | 9 | Nunavut, serres communautaires |
+| DÉFI | Nuuk | GL | 20 | 0 | 4.5 (Aug) | 10.2 | -10.9 | 848 / 0 | E4 × H2 | nuits fraîches, jours longs | 9 | Groenland |
+| DÉFI | Astana | KZ | 350 | 1116 | 14.9 (Jul) | 26.6 | -18.7 | 337 / 8 | E3 × H2 | nuits fraîches | 8 (limite) | steppe : −15 °C l'hiver, été chaud |
+| DÉFI | Tchita | RU | 680 | 718 | 12.7 (Jul) | 26.7 | -30.4 | 341 / 8 | E3 × H2 | nuits fraîches, altitude | 8 | Transbaïkalie, continental extrême |
+| DÉFI | Tórshavn | FO | 30 | 62 | 9.3 (Aug) | 13.3 | 1.6 | 1399 / 0 | E4 x H1 | nuits fraîches, jours longs, gel occasionnel | 9 | Féroé : jamais chaud, jamais froid |
+| DÉFI | Lerwick | UK | 10 | 191 | 10.5 (Aug) | 14.7 | 1.8 | 1252 / 0 | E4 × H1 | nuits fraîches, jours longs | 9 | Shetland, vent et fraîcheur |
+| DÉFI | Stanley | FK | 10 | 0 | 5.4 (Feb) | 14 | -1.2 | 543 / 0 | E4 × H1 | nuits fraîches | 9 | Malouines, subpolaire venteux |
+| DÉFI | Ponta Delgada | PT | 30 | 2133 | 19.9 (Aug) | 26 | 12.1 | 988 / 1 | E1 × H0 | — | 14 | Açores, océanique subtropical sans saison |
+| DÉFI | Funchal | PT | 25 | 2445 | 20.7 (Aug) | 26.8 | 13.9 | 574 / 5 | T × H0 | — | 14 | Madère, éternel printemps |
+| DÉFI | Hamilton (Bermudes) | BM | 10 | 3142 | 25.2 (Aug) | 30.1 | 15.4 | 1454 / 0 | E1 × H0 | nuits > 24 °C | 12 | Bermudes, océanique subtropical |
+| DÉFI | Kaboul | AF | 1790 | 2023 | 17.7 (Jul) | 32.1 | -5.5 | 346 / 8 | E1 × H2 | altitude | 10 | 1 790 m, continental sec : hiver −7, été 32 |
+| DÉFI | Leh | IN | 3500 | 1258 | 15.9 (Jul) | 28.5 | -13.1 | 106 / 12 | E2 × H2 | aride, altitude | 7 (limite) | Ladakh, 3 500 m, désert froid, serres solaires |
+| DÉFI | Sanaa | YE | 2250 | 1722 | 13.4 (Jul) | 26.6 | 3 | 265 / 9 | T × H1 | nuits fraîches, aride, altitude, gel occasionnel | 14 | 2 250 m sous les tropiques, aride |
+| DÉFI | Asmara | ER | 2325 | 1381 | 10.8 (Jul) | 21.6 | 4.3 | 519 / 7 | T × H1 | nuits fraîches, altitude, gel occasionnel | 14 | 2 325 m, printemps perpétuel semi-aride |
+| DÉFI | Flagstaff | US | 2100 | 885 | 10.8 (Jul) | 27.8 | -8.4 | 521 / 3 | E3 × H2 | nuits fraîches, altitude | 6 | 2 100 m, gelées jusqu'en juin |
+| DÉFI | Xining | CN | 2275 | 742 | 11.6 (Jul) | 25.1 | -14.6 | 418 / 7 | E3 × H2 | nuits fraîches, altitude | 6 | Qinghai, 2 275 m, continental |
+| DÉFI | Shimla | IN | 2200 | 1519 | 15.1 (Jun) | 23.8 | 1.7 | 1487 / 2 | E2 × H1 | mousson / été très humide, altitude | 3 | Himalaya, 2 200 m, mousson |
+| DÉFI | Cherrapunji | IN | 1300 | 2199 | 18.2 (Aug) | 23.6 | 6.6 | 11176 / 2 | E1 × H0 | mousson / été très humide, altitude | 14 | 11 000 mm de pluie par an |
+| DÉFI | Walvis Bay | NA | 5 | 1341 | 15.5 (Feb) | 20.3 | 10.1 | 13 / 12 | T × H0 | aride | 14 | Namib : désert côtier brumeux et frais |
+| DÉFI | Suva | FJ | 5 | 3658 | 24.6 (Jan) | 31.1 | 21.3 | 2992 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Fidji, tropical très humide |
+| DÉFI | Port Moresby | PG | 35 | 3691 | 23.7 (Jan) | 32.1 | 22.4 | 899 / 5 | E0 × H0 | nuits chaudes | 11 | Papouasie, tropical à saison sèche |
+| DÉFI | Malé | MV | 2 | 4032 | 27.1 (Apr) | 31.9 | 25.5 | 1983 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | atoll, sans terre |
+| DÉFI | Bakou | AZ | -20 | 2279 | 22.9 (Jul) | 30.5 | 2.7 | 274 / 7 | E1 × H1 | nuits chaudes, aride | 13 | Caspienne, semi-aride venteux |
+| DÉFI | Amman | JO | 800 | 2810 | 20.8 (Jul) | 32.7 | 4.2 | 233 / 8 | E1 × H1 | aride, altitude | 13 | plateau semi-aride à 800 m |
+| DÉFI | Minsk | BY | 220 | 936 | 14.4 (Jul) | 24.3 | -6.3 | 686 / 0 | E3 × H2 | nuits fraîches | 8 | Biélorussie, marché russophone |
+| DÉFI | Kharkiv | UA | 150 | 1358 | 16.6 (Jul) | 27.4 | -6.8 | 519 / 0 | E2 × H2 | — | 7 | Ukraine de l'Est, continental |
+| DÉFI | Odessa | UA | 40 | 1634 | 19.1 (Jul) | 27.9 | -2.7 | 470 / 1 | E2 × H1 | — | 4 | mer Noire, steppe |
+
+Corrections manuelles après lecture : Tórshavn en 9 (amplitude 7 °C mais 62 GDD — la case T exige
+désormais Tn du mois chaud ≥ 12 °C) ; Cherrapunji et Ponta Delgada en 14 (subtropical d'altitude à
+mousson extrême, côte sans saison) ; Tchita en 8 (continental extrême, pas une montagne) ; Djibouti
+reste en 11 (E0 aride à 31 °C la nuit). Répartition des 120 : zone 5 : 25 ; 11 : 16 ; 13 : 13 ;
+4 : 12 ; 9 : 11 ; 8 : 9 ; 14 : 8 ; 2, 12 : 7 ; 3 : 6 ; 7 : 3 ; 6 : 2 ; 10 : 1.
+
+### Ce que ces 120 villes apprennent
+
+1. **Le nord et l'est de la France sont à la limite E2/E3.** Caen, Rouen, Amiens, Reims, Metz,
+   Nancy, Orléans, Limoges tombent en E3 (1 000-1 230 GDD, nuits 13-15 °C) — zone 5 — quand
+   Paris, Rennes, Tours, Angers, Poitiers, Saint-Étienne passent E2 de justesse (1 250-1 360).
+   Le seuil 1 250 coupe le premier marché de l'app en deux à 100 GDD près : le guide doit traiter
+   les zones 4 et 5 comme un continuum (« saison courte » vs « saison courte et fraîche ») et
+   l'app doit afficher la marge (« E3 limite E2 ») plutôt qu'un verdict sec. Sur douze moyennes
+   mensuelles, l'incertitude est de l'ordre de ±100 GDD.
+2. **La zone 5 a une variante continentale** qui n'est pas océanique : Metz, Nancy, Reims,
+   Leipzig, Nuremberg, Wrocław, Augsbourg, Salzbourg, Berne — E3 × H1, mêmes sommes (950-1 220
+   GDD) que Caen ou Bristol, mais journées à 25-26 °C, nuits 12-14 °C, hivers à −2/−4 °C et
+   moins d'humidité. Même case, mêmes gestes (abri passif, précoces), mais plus de soleil et de
+   contraste jour-nuit : à nommer dans le brief comme la « variante continentale sèche » de la
+   zone 4.
+3. **Le Québec régional est en zone 8, pas 7** : Sherbrooke, Saguenay, Rimouski, Moncton ont des
+   nuits de juillet à 12-14 °C et 760-910 GDD (E3 × H2), Trois-Rivières 1 133. Seuls Montréal et
+   Ottawa sont « chaud mais court ». Pour les Québécois hors Montréal, le modèle est finlandais
+   (serre, précoces), pas ontarien.
+4. **Le Royaume-Uni du Nord est en E4** : Leeds (524 GDD, nuits 10,5 °C) et Glasgow (640) sont
+   subpolaires par la somme, comme Aarhus (696) — à la limite E3/E4 pour Aarhus, franc pour Leeds
+   (station probablement en hauteur : à vérifier avec HadUK-Grid). Bristol, Cardiff, Norwich,
+   Exeter restent E3 avec 840-920 GDD : l'Angleterre du Sud est un pays de tunnel, le Nord un pays
+   de serre.
+5. **Le pays qui mange le plus de piment a un climat de zone 4** : Thimphou (2 320 m) fait 1 970 GDD
+   avec des nuits de 16,5 °C et un hiver à −2 °C — comme Lyon ou Genève. La culture du piment-légume
+   y est une culture d'été de plein champ, séchée sur les toits : l'exemple que la zone 4 « fait »
+   du piment sans serre quand le ciel est clair.
+6. **Le Golfe est hors de tout calendrier d'été** : Koweït, Bassorah, Doha, Mascate, Ahvaz ont des
+   nuits de mois chaud à 30-32 °C et des maxima à 42-47 °C ; seule la fenêtre d'hiver (nuits 8-17 °C)
+   est cultivable, en plein air ou sous ombrière — le calendrier de la zone 13 « culture d'hiver »
+   s'y applique sans exception, et il rejoint celui de la zone 12 sahélienne (Bamako, Ouagadougou,
+   Niamey : saison sèche fraîche de novembre à février).
+7. **Les cas polaires sont tous « intérieur ou serre »** : Iqaluit et Nuuk ont 0 GDD, Norilsk 192,
+   Mourmansk 146, Tórshavn 62, Lerwick 191, Stanley 0 — aucune culture dehors, même en pot ;
+   Iakoutsk (691 GDD, nuits 13 °C, jours de 20 h, −40 °C l'hiver) et Astana (1 116) sont des cas de
+   serre d'été à démarrage intérieur, comme Rovaniemi.
+8. **Les côtes sans saison sont plus nombreuses que prévu** : Las Palmas, Funchal, Ponta Delgada,
+   Walvis Bay rejoignent Lima, La Serena, Antofagasta, Oxnard dans la case T — jamais froid,
+   jamais chaud, croissance continue, nouaison lente ; le brief de la zone 14 doit les citer comme
+   variante « côte » à part entière (poivron sans chaleur, C. pubescens et C. baccatum à l'aise).
+9. **Trois altitudes continentales sans case propre** : Kaboul (E1 × H2 à 1 790 m : zone 10 avec
+   modificateur altitude), Leh (E2 × H2 à 3 500 m, désert froid : zone 7, serres solaires
+   passives du Ladakh), Santa Fe (E2 × H2 à 2 130 m, nuits 13 °C). La grille les absorbe avec le
+   modificateur altitude ; leur point commun est le gel radiatif jusque tard et l'air sec.

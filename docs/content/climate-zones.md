@@ -52,7 +52,7 @@ plantation — OSU EM 9305, modèle en °F-jours base 52 °F, relu et converti l
 | Case | GDD10 des sept mois centrés sur l'été (avril-octobre au nord, octobre-avril au sud) | Tn du mois le plus chaud (juillet ou août au nord, janvier ou février au sud) | Ce que ça impose |
 | --- | --- | --- | --- |
 | **E0 — Tropical de plaine** | (tous les mois Tn ≥ 18 °C) | ≥ 18 °C toute l'année | pas de saison thermique : culture toute l'année, plante pérenne ; la saison est celle des pluies ; chaleur, humidité, ravageurs |
-| **T — Sans saison thermique, sans chaleur** (tropical d'altitude, côtes à courant froid) | amplitude annuelle des moyennes < 8 °C, Tn du mois chaud ≤ 22 °C, Tn du mois froid ≥ 0 °C, moins de 12 mois à Tn ≥ 18 | fraîche < 14 °C · douce 14-18 · chaude 18-22 | croissance continue mais lente ; nouaison difficile en variante fraîche (Bogotá, Quito, Mexico, Toluca, Pasto) ; gel radiatif occasionnel au-dessus de 2 500 m ; le berceau des Capsicum |
+| **T — Sans saison thermique, sans chaleur** (tropical d'altitude, côtes à courant froid) | amplitude annuelle des moyennes < 8 °C, Tn du mois chaud entre 12 et 22 °C, Tn du mois froid ≥ 0 °C, moins de 12 mois à Tn ≥ 18 (Tórshavn, amplitude 7 °C mais 62 GDD, reste E4) | fraîche < 14 °C · douce 14-18 · chaude 18-22 | croissance continue mais lente ; nouaison difficile en variante fraîche (Bogotá, Quito, Mexico, Toluca, Pasto) ; gel radiatif occasionnel au-dessus de 2 500 m ; le berceau des Capsicum |
 | **E1 — Été chaud** | ≥ 2 000, ou ≥ 1 800 avec Tn du mois chaud ≥ 19 °C | typiquement ≥ 19 °C (Sacramento : 15) | toute variété, y compris tardives et *C. chinense* ; le problème devient la chaleur (> 32-35 °C) et l'eau |
 | **E2 — Été tempéré** | 1 250-2 000 | typiquement 13-18 °C | précoces et mi-saison (60-85 jours après plantation) ; tardives seulement sous abri ou en pot rentré |
 | **E3 — Été court ou frais** | 700-1 250 | typiquement 12-15 °C | précoces seulement (≤ 70 jours), abri fortement conseillé, fruits récoltés verts en fin de saison |
@@ -159,7 +159,7 @@ c'est le **calendrier**, et il change partout dans l'app, pas seulement dans la 
 
 ## 6. Densité des villes de référence et priorités
 
-Le jeu de 427 villes (297 en v4, puis 56 latino-américaines et 71 bassins de production) est volontairement plus dense là où la culture est difficile et où sont les
+Le jeu de 547 villes (297 en v4, puis 56 latino-américaines, 71 bassins de production et 120 villes de marché, de passionnés, de consommation et de défi) est volontairement plus dense là où la culture est difficile et où sont les
 clients : Europe (103 villes), Amérique du Nord (53), Japon et Corée, hémisphère Sud tempéré (30).
 Le reste du monde (98) suffit à ancrer les zones 11 à 14 et à tester la grille. Priorités de
 rédaction du guide, par difficulté × clients : zones 5, 6, 8, 9 (la chaleur manque) et 7, 10, 4
@@ -180,6 +180,18 @@ Agadir, Arava ; été irrigué à nuits ≤ 21 °C à Delicias, Hatch, Fresno) e
 est un bassin commercial (Java-Ouest, Sud éthiopien, Zacatecas). Un contre-exemple à nos seuils :
 Kunri (Sindh) cultive le dundicut à 40 °C / 26 °C la nuit.
 
+**Marché, passionnés, consommation, défis (2026-09-19).** 120 villes de plus — 547 au total —
+en quatre familles préfixées dans le CSV : MARCHÉ (France régionale, Wallonie, Suisse, Québec
+régional, Acadie), PASSIONNÉS (villes des communautés de [creators-catalogue.md](creators-catalogue.md)),
+CONSOMMATION (Bhoutan, Chine intérieure, Kerala, Caraïbes, Sahel, Indochine, Sud-Ouest américain)
+et DÉFI (Golfe, Sahel, Arctique, îles sans été, altitudes continentales, mousson extrême, désert
+brumeux). Enseignements dans [climate-reference-cities.md](climate-reference-cities.md) : le nord
+et l'est de la France sont à la limite E2/E3 (± 100 GDD) — zones 4 et 5 à traiter en continuum et
+marge affichée ; la zone 5 a une variante continentale (Metz, Nancy, Leipzig, Nuremberg) ; le
+Québec régional est en zone 8 ; Leeds et Glasgow sont E4 ; Thimphou (Bhoutan) est en zone 4 ; le
+Golfe n'a qu'une fenêtre d'hiver ; les cas polaires sont tous « intérieur ou serre » ; les côtes
+sans saison (Canaries, Madère, Açores, Namib) rejoignent la case T.
+
 ## 7. Ce qui reste incertain
 
 - Les GDD10 des villes sont calculés sur les douze moyennes mensuelles (recalcul du 2026-09-18,
@@ -187,6 +199,10 @@ Kunri (Sindh) cultive le dundicut à 40 °C / 26 °C la nuit.
   ils restent des approximations mensuelles, à recalculer sur les normales quotidiennes quand le
   pipeline de données existera. Les seuils du § 2 tiennent après recalcul.
 - Les jours sans gel ne sont mesurés que pour 10 villes sur 50.
+- **Le seuil E2/E3 (1 250 GDD) coupe le nord de la France** (Orléans 1 232, Metz 1 217, Rennes
+  1 253, Poitiers 1 305) et Leeds tombe en E4 (524) avec une station peut-être en hauteur : à
+  recalculer sur les normales quotidiennes Météo-France et HadUK-Grid avant de figer les pages ;
+  d'ici là, le CSV marque « limite E2/E3 » et l'app doit afficher la marge.
 - ~~Les degrés-jours du piment par stade (OSU) sont probablement en °F-jours : à convertir avant
   toute comparaison avec nos GDD10 en °C.~~ **Vérifié le 2026-09-19** : le modèle EM 9305 est en
   °F-jours (seuil bas 52 °F, haut 100 °F, sinus simple, depuis la transplantation) ; converti,
