@@ -146,6 +146,17 @@ ni l'autre n'est embarquée. L'écart intra-régional est réel (Le Puy 104 jour
 Aurillac 71, Clermont-Ferrand 56) : la bande d'altitude n'est pas facultative. Une source en ligne
 (Open-Meteo) reste une option ultérieure.
 
+**Climat de naissance de la variété (2026-09-19).** Chaque fiche porte (zone Capi et environnement où la variété a été sélectionnée — obtenteur localisé ou terroir,
+[breeders-geography.json](../../content/breeders-geography.json),
+[variety-selected-at.json](../../content/variety-selected-at.json)). Le moteur compare la **case
+été** du lieu de sélection à celle du setup, jamais les zones par leur nom : si la case été du setup
+est plus faible d'un cran ou plus (E3 chez l'utilisateur, E1 chez l'obtenteur), le verdict ajoute
+« sélectionnée dans un climat plus chaud : comptez plus long » et allonge  d'une
+marge affichée [spec] ; si la sélection s'est faite sous tunnel en case E3 (Dorset, pays de Galles)
+ou en serre nordique (E3-E4), c'est un atout nommé pour les setups abrités des cases E3-E4 ;
+ (F1 industriels) n'ajoute rien et la fiche dit « lieu de sélection non documenté ».
+Le nom de l'obtenteur et son climat restent en mode expert.
+
 ### 3.6 Sol en pleine terre
 
 | Chemin | L'utilisateur donne | Dérivation |
