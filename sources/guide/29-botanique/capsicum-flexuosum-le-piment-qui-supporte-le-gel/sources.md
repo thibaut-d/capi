@@ -42,3 +42,13 @@ Publications remontées par le propriétaire ; DOI résolus via CrossRef, notice
 - [Pepperfriends — *Capsicum flexuosum* (fiche 002, Alto Paraná, Paraguay, PI631154/GRIF15020)](https://www.pepperfriends.org/dbpf/capsicum-flexuosum_002.asp) — association Pepperfriends, italien ★★★
   · Droits : **inspiration seule** (© Pepperfriends)
   · Ce qu'on y prend : 2n = 24 ; graines noires très dures, germination lente (15-30 jours), **préférer 18-25 °C plutôt que 25-30 °C** ; plantule lente mais robuste ; fruits de 5-10 mm, vert olive → orange → rouge ; parthénocarpie possible en plante isolée, meilleure nouaison avec plusieurs plants (pollinisation croisée) ; plante de 80-100 × 40-60 cm avec rejets racinaires ; « résistance au gel exceptionnelle », **−20 °C rapporté en Finlande** — témoignage à garder séparé des données expérimentales, et protéger l'hiver reste conseillé.
+
+## Axe « gel » (`FROST_SURVIVAL`, 2026-09-19)
+
+Le dossier de preuves de cette page est celui de la fiche variété : [capsicum-flexuosum/sources.md](../../varietes/capsicum-flexuosum/sources.md)
+(observations de cultivateurs gradées, affirmations de pépinières, science), synthétisé dans
+[frost-tolerance-notes.md § 6.1 et § 9.4](../../../../docs/content/frost-tolerance-notes.md) et structuré dans
+[frost-tolerance-evidence.json](../../../../docs/content/frost-tolerance-evidence.json). Ce que la page doit dire :
+survies répliquées entre −5 et −13 °C (Hesse, île de Vancouver 6/6, Vérone, Aquitaine, Royaume-Uni),
+−22 °C une fois sur 22 plants ; caduque, repart du collet ; lignée, âge, sol sec, abri ; aucune mesure
+scientifique de gel n'existe (PubMed : 0 résultat pour l'espèce) ; le −25 °C finlandais est une rumeur.

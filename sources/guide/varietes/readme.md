@@ -55,6 +55,7 @@ Fiches brouillon par variété. La structure cible d'une fiche variété est dé
 | [capsicum-chinense](capsicum-chinense/readme.md) | 1 |
 | [capsicum-eximium](capsicum-eximium/readme.md) | 0 |
 | [capsicum-flexuosum](capsicum-flexuosum/readme.md) | 2 |
+| [capsicum-praetermissum](capsicum-praetermissum/readme.md) | 0 |
 | [capsicum-tovarii](capsicum-tovarii/readme.md) | 1 |
 | [carolina-reaper](carolina-reaper/readme.md) | 51 |
 | [cascabel](cascabel/readme.md) | 0 |

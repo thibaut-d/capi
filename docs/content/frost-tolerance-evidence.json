@@ -215,7 +215,8 @@
       "grower": "Claudio Dal Zovo (cité)",
       "country": "IT",
       "year": 2020,
-      "read": false
+      "read": true,
+      "note": "lu via Wayback (capture 2023-06-10)"
     },
     {
       "id": "plazi-barboza-flexuosum",
@@ -657,6 +658,44 @@
       "country": null,
       "year": null,
       "read": true
+    },
+    {
+      "id": "thp-flexuosum-76776",
+      "url": "https://thehotpepper.com/threads/capsicum-flexuosum.76776/",
+      "type": "forum",
+      "grower": "ChilliCrosser, Englander",
+      "country": "GB",
+      "year": 2023,
+      "read": true,
+      "note": "lu via Wayback (capture 2024-03-02)"
+    },
+    {
+      "id": "usda-fs-chiltepin",
+      "url": "https://www.fs.usda.gov/wildflowers/beauty/Sky_Islands/plants/Capsicum_annuum/index.shtml",
+      "type": "institution",
+      "grower": "USDA Forest Service",
+      "country": "US",
+      "year": null,
+      "read": true,
+      "note": "lu via Wayback (capture 2026-04-08)"
+    },
+    {
+      "id": "plazi-barboza-rabenii",
+      "url": "https://tb.plazi.org/GgServer/html/B7BEA4F83FE9D795C51AEC7FF5636F98",
+      "type": "monograph",
+      "grower": "Barboza et al. 2022",
+      "country": "BR",
+      "year": 2022,
+      "read": true
+    },
+    {
+      "id": "chilliguru-praetermissum",
+      "url": "https://chilliguru.uk/species/praetermissum.html",
+      "type": "blog",
+      "grower": "The Chilli Guru",
+      "country": "GB",
+      "year": null,
+      "read": true
     }
   ],
   "observations": [
@@ -791,25 +830,25 @@
       "cultivarId": "capsicum-flexuosum",
       "species": "flexuosum",
       "sourceIds": [
-        "hotpain-flex-experiment",
         "ilmanifesto-dalzovo",
+        "hotpain-flex-experiment",
         "pepperfriends-flexuosum-002"
       ],
       "grower": "Claudio Dal Zovo",
       "country": "IT",
       "place": "Caldiero / Vérone",
       "winter": "deux hivers (années non précisées)",
-      "setting": "potOutdoors",
-      "protection": "aucune",
-      "minTempC": -12,
+      "setting": "unknown",
+      "protection": "aucune (« all'aperto e senza alcuna protezione »)",
+      "minTempC": -13,
       "durationDays": null,
       "plants": null,
       "outcome": "damagedSurvived",
       "grade": "B",
       "verified": true,
       "secondHand": true,
-      "quote": "plants survived two winters outdoor (in pots), with temperatures down to -12°C (cité en ouverture du fil Hot-Pain) ; l'article du Manifesto (2020, non relu : titre seul accessible) parle de −13 °C sans protection.",
-      "limits": "rapporté de seconde main ; le compte rendu original de Dal Zovo n'a pas été retrouvé (PDF Pepperfriends illisible) ; en pot."
+      "quote": "Il Manifesto (15 oct. 2020, lu) : « Capsicum flexuosum, unica specie di peperoncino che resiste al gelo e che in Italia ha superato, all'aperto e senza alcuna protezione, inverni con punte di -13°C, ma si hanno notizie che in Finlandia sia resistito anche a temperature fino a -25°C » ; le fil Hot-Pain cite le même cultivateur : deux hivers en pots jusqu'à −12 °C.",
+      "limits": "presse (propos rapportés de Dal Zovo) + citation de seconde main sur un forum ; pots ou pleine terre non précisé dans l'article ; le −25 °C finlandais reste une rumeur (« si hanno notizie »)."
     },
     {
       "id": "obs-flex-hunter-vancouver-island",
@@ -1914,6 +1953,79 @@
       "secondHand": false,
       "quote": "a prediction of the species' geographic distribution based on the climate at previous collection points, (2) the distribution of forest margins (the species' natural habitat) … Six new populations were found.",
       "limits": "résumé seul (Springer payant) ; confirme l'habitat de lisière forestière ; les variables climatiques du modèle ne sont pas dans le résumé."
+    },
+    {
+      "id": "obs-flex-chillicrosser-uk",
+      "cultivar": "Capsicum flexuosum",
+      "cultivarId": "capsicum-flexuosum",
+      "species": "flexuosum",
+      "sourceIds": [
+        "thp-flexuosum-76776"
+      ],
+      "grower": "ChilliCrosser",
+      "country": "GB",
+      "place": null,
+      "winter": "plusieurs hivers (jusqu'en 2022-23)",
+      "setting": "unknown",
+      "protection": null,
+      "minTempC": null,
+      "durationDays": null,
+      "plants": null,
+      "outcome": "regrewFromBase",
+      "grade": "B",
+      "verified": true,
+      "secondHand": false,
+      "quote": "Some icy pictures for you from last year and some more recent ones of those plants coming back this year … C. flexuosum isn't indestructible, it takes damage to leaves and branches but it's root ball is pretty tough … all mine have always self-pollinated just fine.",
+      "limits": "Royaume-Uni, plusieurs années, températures non chiffrées ; photos de plants givrés puis repartis ; contredit l'auto-incompatibilité annoncée par les vendeurs ; croisements interspécifiques : graines F1 jamais viables."
+    },
+    {
+      "id": "obs-chiltepin-usda-fs",
+      "cultivar": "Chiltepin (Sky Islands, Arizona)",
+      "cultivarId": "chiltepin",
+      "species": "annuum",
+      "sourceIds": [
+        "usda-fs-chiltepin"
+      ],
+      "grower": "USDA Forest Service",
+      "country": "US",
+      "place": "Sky Islands, Arizona",
+      "winter": null,
+      "setting": "habitat",
+      "protection": "sous arbustes, près des rochers",
+      "minTempC": null,
+      "durationDays": null,
+      "plants": null,
+      "outcome": "unknown",
+      "grade": "C",
+      "verified": true,
+      "secondHand": false,
+      "quote": "The plants are often found under larger shrubs on near rocks where they receive some protection from frost.",
+      "limits": "fiche institutionnelle : la protection contre le gel vient du microsite, pas de la plante."
+    },
+    {
+      "id": "obs-praetermissum-habitat",
+      "cultivar": "Capsicum praetermissum (= C. rabenii Sendtn. selon Barboza 2022)",
+      "cultivarId": "capsicum-praetermissum",
+      "species": "rabenii",
+      "sourceIds": [
+        "plazi-barboza-rabenii",
+        "chilliguru-praetermissum"
+      ],
+      "grower": "Barboza et al. 2022 ; The Chilli Guru",
+      "country": "BR/PY",
+      "place": "Bahia à Rio Grande do Sul, Paraguay central",
+      "winter": null,
+      "setting": "habitat",
+      "protection": null,
+      "minTempC": null,
+      "durationDays": null,
+      "plants": null,
+      "outcome": "unknown",
+      "grade": "D",
+      "verified": true,
+      "secondHand": false,
+      "quote": "from the Atlantic Forest … to xerophytic forests in the Cerrado and Caatinga … between (35-) 100 and 1,300 m elevation (Barboza) ; « very low yield under northern european conditions » (Chilli Guru).",
+      "limits": "aucune donnée de gel ; espèce de plaine et de Cerrado, le contraire d'un indice de rusticité ; nom du backlog « praetermissum » = C. rabenii dans la monographie."
     }
   ],
   "varieties": [
@@ -1947,7 +2059,8 @@
         "obs-flex-pepperfriends-finland",
         "obs-flex-scirpidiella-poland",
         "obs-flex-barboza-habitat",
-        "obs-flex-jarret-2005-habitat"
+        "obs-flex-jarret-2005-habitat",
+        "obs-flex-chillicrosser-uk"
       ],
       "caveat": "Seule espèce du genre avec des survies répétées et indépendantes sous −5 à −12 °C (Allemagne, Italie, île de Vancouver, Aquitaine) ; sous −20 °C, un seul plant sur 22 (Hesse, février 2021). Les lignées diffèrent, les jeunes plants meurent plus, la partie aérienne repart souvent du collet ; sol sec et abri de pluie reviennent dans tous les succès. Les −15 °C des pépinières sont des affirmations, pas des mesures."
     },
@@ -2003,7 +2116,8 @@
         "obs-chiltepin-nss-not-frost-tolerant",
         "obs-chiltepin-barboza-habitat",
         "obs-chiltepin-kraft-2014-niche",
-        "obs-chiltepin-martinez-2023-niche"
+        "obs-chiltepin-martinez-2023-niche",
+        "obs-chiltepin-usda-fs"
       ],
       "caveat": "Le feuillage gèle dès le premier gel ; la souche repart au printemps dans un climat où les gels sont brefs et le sol ne gèle pas (Arizona, Texas, sous plante-mère). Native Seeds/SEARCH le dit explicitement « not frost tolerant ». En Europe, une nuit à −4 °C a été survécue en pot ; un hiver entier dehors n'est documenté nulle part. Niche climatique : plante de climat chaud (médiane 24 °C annuels), exclue des hautes altitudes froides (Kraft 2014, Martínez-Ainsworth 2023)."
     },
@@ -2107,6 +2221,21 @@
         "obs-rocoto-pikantista"
       ],
       "caveat": "Même dossier que la lignée rocoto (une nuit de gel léger, pas un hiver), avec en plus la littérature mexicaine : cultivé entre 1 300 et 2 600 m dans des régions où le mois le plus froid descend à −3 °C en moyenne, « no es tolerante a heladas » (Chapingo 2025), gelées précoces combattues au voile (Villaseñor 2022), gel = limite haute de l'aire (Serna-Lagunes 2020)."
+    },
+    {
+      "cultivarId": "capsicum-praetermissum",
+      "cultivar": "Capsicum praetermissum (= C. rabenii)",
+      "species": "rabenii",
+      "documentationState": "D",
+      "frostTolerance": "none",
+      "minObservedC": null,
+      "reliableRangeC": null,
+      "regrowthFromBase": null,
+      "deciduous": null,
+      "observationIds": [
+        "obs-praetermissum-habitat"
+      ],
+      "caveat": "Listé par le backlog parmi les « espèces sauvages et rustiques » : c'est un baccatum sauvage de plaine (35-1 300 m, Cerrado, Caatinga, Mata Atlântica), « very low yield » en Europe du Nord ; aucune source ne parle de gel."
     }
   ],
   "falseFriends": [

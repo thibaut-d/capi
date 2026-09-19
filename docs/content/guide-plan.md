@@ -1163,7 +1163,8 @@ Naga · Infinity · Red Savina (record 1994–2007) · Armageddon F1 · Komodo D
 **Capsicum pubescens** : Rocoto (Canario, de Seda, Mini Red, Montúfar, Orange CAP 867, Turbo Pube, Manzano — la forme mexicaine, sous laquelle les gelées sont documentées : « no es tolerante a heladas », Chapingo 2025).
 
 **Espèces sauvages et rustiques** : Capsicum flexuosum (accessions à sourcer ; seule espèce rustique
-documentée, grade A) · Capsicum eximium · Capsicum cardenasii · Capsicum chacoense · Capsicum praetermissum ·
+documentée, grade A) · Capsicum eximium · Capsicum cardenasii · Capsicum chacoense · Capsicum praetermissum (= C. rabenii
+selon Barboza 2022, baccatum sauvage de plaine, pas rustique) ·
 Capsicum tovarii · Putapario (chacoense) · Chiltepin (annuum var. glabriusculum ; repart de la souche) ·
 Rocopica (cardenasii × pubescens, Fatalii, à vérifier). Hors flexuosum, rocoto et chiltepin, « rustique » est
 une étiquette du backlog, pas une preuve : voir [frost-tolerance-notes.md](frost-tolerance-notes.md) § 8.

@@ -130,7 +130,8 @@ Le « Capsicum flexuosum » d'une pépinière n'est pas celui d'une autre.
 | `obs-flex-hotpain-bluesman-2018` | Allemagne, nov. 2018 | serre non chauffée | −5 °C une nuit | vivant, les autres variétés mortes |
 | `obs-flex-hotpain-iguana-2018` | Allemagne, 2018 | oublié dehors sur la pelouse | « sous zéro », plusieurs jours | repousse et fleurit ; ses chiltepins ont gelé |
 | `obs-flex-hunter-vancouver-island` | île de Vancouver, 2019-21 | serre non chauffée, sol sec | **−10 °C** | **6 plants sur 6**, deux hivers, repousse des racines |
-| `obs-flex-dalzovo-verona` | Vérone, deux hivers | pots dehors, sans protection | −12 °C (−13 °C selon la presse) | survie (seconde main) |
+| `obs-flex-dalzovo-verona` | Vérone (Caldiero), plusieurs hivers | dehors « senza alcuna protezione » | **−13 °C** (*Il Manifesto* 2020, lu) ; −12 °C en pots, deux hivers (cité sur Hot-Pain) | survie |
+| `obs-flex-chillicrosser-uk` | Royaume-Uni, plusieurs hivers | non précisé | non chiffré (photos de givre) | plants qui repartent chaque année ; feuilles et branches abîmées, « root ball pretty tough » ; autofertile chez lui |
 | `obs-flex-vinci-aquitaine` | Aquitaine, 2021-22 | pleine terre, sans protection | non mesuré | « passé l'hiver sans encombre », redémarré |
 | `obs-flex-wildtomatoguy-illinois` | Illinois, nov. 2021 | pleine terre | −2 °C | vivant, fruits récoltables après la gelée qui a tout tué |
 
@@ -138,7 +139,8 @@ Affirmations sans observation (grade C) : Cicada Seeds −15 °C / zone 7 ; Smal
 −12 à −15 °C « for extended periods » ; Saveurs Vivaces −15 °C ; HR Seeds −9 °C ; Pepperfriends
 −20 °C « rapporté en Finlande » ; *Il Manifesto* −25 °C en Finlande ; blog polonais −10 à −15 °C.
 Elles sont toutes **au-dessus** de ce que les observations directes établissent avec réplication
-(−5 à −12 °C) et **en dessous** du cas unique de Hesse. On les cite comme affirmations.
+(−5 à −13 °C) et **en dessous** du cas unique de Hesse. On les cite comme affirmations. Le « −25 °C en
+Finlande » est, dans l'article même qui le popularise, une rumeur (« si hanno notizie »).
 
 Lecture : l'espèce est **caduque** (feuilles perdues en hiver, repousse en mai), la partie aérienne
 meurt souvent et la plante **repart du collet** ; un plant de deux ans en massif drainé, sous un
@@ -229,6 +231,10 @@ sèche et chaude du Mantaro, 850-2 500 m ; rien.
 - **Bulgarian Carrot** « adapted to cooler northern climates » : été frais, pas gel.
 - **« Piments rustiques » des vendeurs** (*C. rhomboideum*, *C. lanceolatum*…) : aucune preuve ;
   *rhomboideum* vit en fourrés xérophytes de 250 à 3 000 m.
+- ***C. praetermissum*** (backlog « espèces sauvages et rustiques ») : Barboza 2022 le range dans
+  *C. rabenii*, un baccatum sauvage de plaine (35-1 300 m, Cerrado, Caatinga, Mata Atlântique), « very
+  low yield under northern european conditions » (Chilli Guru) ; aucune source ne parle de gel —
+  `frostTolerance = none`, à retirer de l'étiquette « rustique ».
 
 ## 7. La règle de base : un piment cultivé meurt à 0 °C
 
@@ -340,12 +346,12 @@ entièrement sur la réplication indépendante entre cultivateurs — c'est dit 
 
 ## 10. Ce qu'il manque
 
-- Le compte rendu original de Claudio Dal Zovo (Vérone, −12 °C, deux hivers) : cité de seconde main
-  ; le PDF Pepperfriends « Wild Capsicum of Brazil » est illisible pour l'agent, l'article du
-  *Manifesto* (2020) n'affiche que son titre.
-- Les fils thehotpepper.com (« Cold tolerant varieties to grow outside as perennials », « Overwintering
-  – what survives outdoors by variety », « cold tolerance capsicum pubescens », « Capsicum
-  flexuosum ») : 403 pour l'agent, à ouvrir à la main.
+- Le compte rendu original de Claudio Dal Zovo : l'article du *Manifesto* (2020) est maintenant lu via
+  la Wayback Machine (−13 °C dehors sans protection, propos rapportés) ; le PDF Pepperfriends « Wild
+  Capsicum of Brazil » reste illisible pour l'agent.
+- Trois fils thehotpepper.com (« Cold tolerant varieties to grow outside as perennials », « Overwintering
+  – what survives outdoors by variety », « cold tolerance capsicum pubescens ») : 403 et aucune capture
+  Wayback ; le fil « Capsicum flexuosum » (2023) a été lu par capture.
 - Le manuel UTTT du chile manzano (Valle del Mezquital, PDF > 10 Mo) et la thèse BUAP « El manejo del
   chile cera » restent non relus, mais la phrase qu'on leur prêtait (« no es tolerante a heladas »,
   1 700-2 200 m) est maintenant lue dans Hernández-Hernández et al. 2025 (§ 9.3).

@@ -50,3 +50,16 @@ Sources remontées par le propriétaire depuis ses recherches ChatGPT ; chaque U
   · Droits : **inspiration seule** (© Pepperfriends ; photos des membres)
   · Ce qu'on y prend : des dizaines d'espèces sauvages et d'accessions documentées avec numéros PI/GRIF, description botanique, observations de culture et beaucoup de photos (fleurs face/revers, fruits, port) — bien plus riche que n'importe quelle boutique. Graines disponibles via l'association.
 - Welsh Dragon Chilli (voir la page flexuosum) propose aussi *C. friburgense*, *C. schottianum*, *C. chacoense*.
+
+## Axe « gel » : le contenu de la page est inversé (2026-09-19)
+
+Après relecture de 70 sources ([frost-tolerance-notes.md § 6.4-6.5 et § 9.5](../../../../docs/content/frost-tolerance-notes.md)),
+**aucune observation d'un plant d'*eximium*, de *cardenasii*, de *chacoense* (ni de *praetermissum* = *C.
+rabenii*) ayant survécu à une température négative n'existe**. Barboza 2022 : *eximium* 1 000-3 000 m en
+vallées sèches, *cardenasii* 2 400-3 000 m sur versants « chauds et secs » (En danger, Palombo 2026),
+*chacoense* 50-2 700 m en sous-bois du Chaco, *rabenii* 35-1 300 m ; Palombo 2024 : hybrides naturels
+rocoto × ulupicas ; Agrihortico : *eximium* « not tolerant of frost » ; Wikipédia : *cardenasii*
+« requires a cool, freeze free environment ». La page garde son titre pour la recherche mais explique
+pourquoi altitude ≠ rusticité. Dossiers par espèce : [capsicum-eximium](../../varietes/capsicum-eximium/sources.md),
+[capsicum-cardenasii](../../varietes/capsicum-cardenasii/sources.md), [putapario](../../varietes/putapario/sources.md)
+(*chacoense*), [capsicum-praetermissum](../../varietes/capsicum-praetermissum/sources.md), [rocopica](../../varietes/rocopica/sources.md).

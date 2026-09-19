@@ -3,8 +3,8 @@
 Collection calculée sur les preuves de l'axe `FROST_SURVIVAL` (2026-09-19) :
 [frost-tolerance-notes.md](../../../../docs/content/frost-tolerance-notes.md) (synthèse, grades,
 valeurs de `traits.frostTolerance` par fiche) et
-[frost-tolerance-evidence.json](../../../../docs/content/frost-tolerance-evidence.json) (51
-observations, 66 sources dont 19 travaux scientifiques, 9 dossiers variétés). La fiche source complète, une entrée par URL, est
+[frost-tolerance-evidence.json](../../../../docs/content/frost-tolerance-evidence.json) (54
+observations, 70 sources dont 19 travaux scientifiques, 10 dossiers variétés). La fiche source complète, une entrée par URL, est
 dans [Résister à un gel léger — sources.md](../../07-temperature-humidite-et-climat/resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment/sources.md).
 
 Requête proposée : `evidence.frostSurvival.grade ∈ {A, B}`, tri par grade puis `minObservedC`.
@@ -20,7 +20,8 @@ Sortent de la collection malgré le plan initial (grade D, aucune observation) :
 [capsicum-eximium](../../varietes/capsicum-eximium/sources.md),
 [capsicum-cardenasii](../../varietes/capsicum-cardenasii/sources.md),
 [rocopica](../../varietes/rocopica/sources.md), [putapario](../../varietes/putapario/sources.md)
-(*C. chacoense*), [capsicum-tovarii](../../varietes/capsicum-tovarii/sources.md). Faux amis :
+(*C. chacoense*), [capsicum-praetermissum](../../varietes/capsicum-praetermissum/sources.md) (= *C. rabenii*),
+[capsicum-tovarii](../../varietes/capsicum-tovarii/sources.md). Faux amis :
 [siberian-indoor-pepper](../../varietes/siberian-indoor-pepper/sources.md), Bulgarian Carrot.
 
 La littérature scientifique (notes § 9) ne contient aucun essai sous 0 °C sur un Capsicum entier :

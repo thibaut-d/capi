@@ -26,11 +26,11 @@ final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `d
   [docs/content/latin-america-notes.md](../docs/content/latin-america-notes.md) ; ses trous :
   Équateur (INIAP), Salvador, Honduras, Haïti, Panama, Cuba, République dominicaine, Paraguay,
   Uruguay, Misiones, Patagonie ; PDF INIFAP et FIA illisibles ; SciELO Colombie refusé.
-  Axe « gel » du 2026-09-19 (`FROST_SURVIVAL`, 66 URL dont 19 travaux scientifiques, 61 relues, 5 PDF) : synthèse dans
-  [docs/content/frost-tolerance-notes.md](../docs/content/frost-tolerance-notes.md), 51 observations gradées A-E dans
+  Axe « gel » du 2026-09-19 (`FROST_SURVIVAL`, 70 URL dont 19 travaux scientifiques, 67 relues, 5 PDF) : synthèse dans
+  [docs/content/frost-tolerance-notes.md](../docs/content/frost-tolerance-notes.md), 54 observations gradées A-E dans
   [frost-tolerance-evidence.json](../docs/content/frost-tolerance-evidence.json) ; fiche source de la page « Résister à un
   gel léger », fiches variétés flexuosum, rocotos + manzano + de Seda, chiltepin, eximium, cardenasii, rocopica, putapario,
-  tovarii (identité, science, photos Commons) ; acquis scientifique : aucun essai sous 0 °C sur un Capsicum entier, rocoto
+  praetermissum (= *C. rabenii*), tovarii (identité, science, photos Commons) ; acquis scientifique : aucun essai sous 0 °C sur un Capsicum entier, rocoto
   « frost-free » (Palombo 2026) et « no es tolerante a heladas » (Chapingo 2025) ; trous : fils thehotpepper (403), article
   *Il Manifesto* et PDF Pepperfriends de Dal Zovo (Vérone, −12 °C), manuel UTTT et thèse BUAP (illisibles), texte
   intégral d'Agnello 2024 et protocole de Lee 2026.

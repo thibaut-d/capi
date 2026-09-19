@@ -63,3 +63,5 @@ Mexique et d'Amérique centrale » dans `../sources.md`.
   · **Licence : CC BY-SA 4.0** · Usage : plant en collection botanique (fiche variété).
 - [File:20171014 - Capsicum annuum var. glabriusculum - 1.jpg](https://commons.wikimedia.org/wiki/File:20171014_-_Capsicum_annuum_var._glabriusculum_-_1.jpg) — Zinnmann (2017, Wilhelma, Stuttgart)
   · **Licence : CC BY-SA 3.0** · Usage : fruits (alternative).
+
+- [USDA Forest Service — Chiltepine or Bird Pepper (Sky Islands)](https://www.fs.usda.gov/wildflowers/beauty/Sky_Islands/plants/Capsicum_annuum/index.shtml) — capture Wayback 2026-04-08 · Relue : oui — `obs-chiltepin-usda-fs` · domaine public probable · « often found under larger shrubs on near rocks where they receive some protection from frost » ; fruits dressés, dispersés par les oiseaux. (Remplace la ligne « non relue » ci-dessus.)
