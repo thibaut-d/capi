@@ -108,7 +108,7 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
 2. [ ] **Relever les grands revendeurs** pour la disponibilité et les noms : Pepperworld (600+,
    à la main), Chili Food (≈ 3 000 : espèces et lignées seulement, pas chaque couleur),
    Capsicums.fr, The Chilli Pepper Co., Simpson's, Bjarne's, Peperzaden.nl, Magic Garden Seeds ;
-   puis Amérique du Nord (Pepper Joe's, Refining Fire, Baker Creek, PuckerButt, Semillas ×) et
+   puis Amérique du Nord (Pepper Joe's, Refining Fire, Baker Creek, PuckerButt) et
    Australie (Hippy Seed Company, Chilli Seed Bank) pour les obtenteurs d'origine.
 3. [ ] **Normaliser en lignées** : étendre `scripts/seed-bestsellers-gap.mjs` (règles `ALIASES`) en
    un `scripts/seed-catalogues-lineages.mjs` qui ramène chaque nom vendeur à une lignée, liste ses
