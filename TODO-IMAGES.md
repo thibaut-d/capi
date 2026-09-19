@@ -1,5 +1,7 @@
 # TODO — Images à produire (pour ChatGPT Codex)
 
+Point d'entrée Codex : [TODO-CODEX.md](TODO-CODEX.md) (images + Reddit). Ce fichier reste la liste des images.
+
 Liste des images à générer ou à trouver. Le pipeline, les formats et le manifeste sont décrits dans
 [docs/content/images.md](docs/content/images.md) ; la charte visuelle dans
 [docs/content/prompts/visual-charter.md](docs/content/prompts/visual-charter.md) ; les fiches de

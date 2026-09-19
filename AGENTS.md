@@ -36,7 +36,7 @@ moteur, honnêteté sur la provenance), il n'entre pas dans le modèle.
 | [docs/content/guide-plan.md](docs/content/guide-plan.md) | **Le plan du guide** et, en annexe A, le backlog des variétés. |
 | [docs/content/sources-catalogue.md](docs/content/sources-catalogue.md) et [sources/readme.md](sources/readme.md) | **Les sources** : quels sites, quelle fiabilité, quel format, quels droits. |
 | [TODO.md](TODO.md) | **Les chantiers** : but, décisions prises (on ne les rediscute pas), étapes, questions ouvertes. |
-| [TODO-IMAGES.md](TODO-IMAGES.md) | **Les images à produire** (Codex). |
+| [TODO-CODEX.md](TODO-CODEX.md) | **Ce qui est sous-traité à Codex** : images ([TODO-IMAGES.md](TODO-IMAGES.md), la liste) et lecture de Reddit pour l'axe goût. |
 | `docs/content/*-notes.md` + `*-evidence.json` | **Les preuves** par axe (fenêtre sans LED, taille compacte, gel, climats, meilleures ventes…). |
 
 En cas de conflit : vision > spec > structure de fiche > plan > notes. Une décision du propriétaire

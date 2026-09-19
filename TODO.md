@@ -234,10 +234,12 @@ qu'un « 4 » veuille dire la même chose sur toutes les fiches. Premier axe : `
 4. [~] Sources déjà lues par d'autres sessions : Wikipédia Espelette et Jimmy Nardello relues et
    entrées (Espelette passe à 5 A) ; reste la campagne « piments doux » (Sea Spring, Tummelsta,
    CoqHot = V) — une observation par `sources.md` de variété.
-5. [ ] Étendre aux 78 fiches à brouillon : pour chacune, au moins une source indépendante ou
+5. [ ] **Sous-traité à Codex** : témoignages Reddit (signal G) pour les grades E/D/C et les
+   classiques sans observation — brief complet dans [TODO-CODEX.md](TODO-CODEX.md) § 2.
+6. [ ] Étendre aux 78 fiches à brouillon : pour chacune, au moins une source indépendante ou
    « non noté ».
-6. [ ] Schéma Zod : `scores.taste` refusé s'il diffère de `taste-scores.json` ; `aromaTag` fermé.
-7. [ ] Même traitement pour `heat` (SHU mesuré HPLC vs annoncé), `earliness`, `ease`,
+7. [ ] Schéma Zod : `scores.taste` refusé s'il diffère de `taste-scores.json` ; `aromaTag` fermé.
+8. [ ] Même traitement pour `heat` (SHU mesuré HPLC vs annoncé), `earliness`, `ease`,
    `productivity`, `smallContainer` — un fichier de preuves par axe.
 
 **Questions ouvertes.**

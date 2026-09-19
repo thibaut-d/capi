@@ -1,0 +1,120 @@
+# TODO — Travaux sous-traités à ChatGPT Codex
+
+Point d'entrée unique pour Codex. Deux chantiers, parce que Codex a deux capacités que Claude Code
+n'a pas ici : **générer des images** et **lire Reddit** (Reddit bloque les robots d'Anthropic, pas
+ceux d'OpenAI — vérifié par le propriétaire le 2026-09-19).
+
+Règles communes ([AGENTS.md](AGENTS.md)) : `git status` avant de commiter, `git add` explicite de ses
+fichiers, jamais `git add -A` ; les décisions vont dans le document d'autorité concerné ; on ne
+demande jamais au propriétaire de lire ou mesurer quelque chose à notre place.
+
+---
+
+## 1. Images à produire
+
+Liste, format des entrées et pipeline : [TODO-IMAGES.md](TODO-IMAGES.md) (inchangé, c'est la
+liste de travail). Charte : [docs/content/prompts/visual-charter.md](docs/content/prompts/visual-charter.md).
+Statut `todo` → `done` dans ce fichier-là, manifeste `src/content/images.json` quand le socle existera.
+
+Photos manquantes signalées par la campagne « réputation gustative » (2026-09-19, aucune image libre
+sur Wikimedia Commons) : Jimmy Nardello (fruit sur pied), Aleppo et Urfa biber (fruit frais, pas les
+flocons), Corno di Toro, Diavolicchio calabrese, Bahamian Goat, Cumari do Pará (jaune), Ají Limo,
+Habanero Mellow, QuickFire, Pot-a-Peño. À ajouter à TODO-IMAGES.md au format prévu quand les fiches
+seront rédigées.
+
+---
+
+## 2. Reddit : témoignages de goût pour l'axe `TASTE_REPUTATION`
+
+### Pourquoi
+
+La note de goût d'une fiche n'est plus écrite à la main : elle est **calculée** à partir de sources
+lues, une observation par source, dans
+[docs/content/taste-reputation-evidence.json](docs/content/taste-reputation-evidence.json) ; règles
+et vocabulaire dans [docs/content/taste-reputation-notes.md](docs/content/taste-reputation-notes.md) ;
+score dérivé par `node scripts/build-taste-scores.mjs`. Ce qui manque le plus : des **cultivateurs
+identifiés qui décrivent ce qu'ils ont goûté** (signal **G**). Reddit (r/HotPeppers, r/spicy,
+r/gardening, r/Chilli) en est plein ; Claude Code ne peut pas y aller.
+
+### Ce que Codex fait
+
+1. Pour chaque variété de la liste ci-dessous, chercher sur Reddit des fils où des gens **l'ont
+   cultivée et goûtée** (pas « je viens d'acheter des graines », pas des questions). Requêtes utiles :
+   `"<nom>" taste`, `"<nom>" flavor`, `"<nom>" review`, `best tasting pepper`, `most flavorful`,
+   `overrated pepper`, `disappointing flavor`.
+2. Pour chaque avis retenu, ajouter **une source** (le fil) dans `sources[]` et **une observation**
+   (l'avis) dans `observations[]` du JSON, au format ci-dessous. Un fil peut porter plusieurs
+   observations (un pseudo = une observation). **Les avis négatifs comptent autant que les positifs**
+   : c'est ce qui tient la distribution — les chercher activement.
+3. Compléter le `sources/guide/varietes/<slug>/sources.md` de la variété : une entrée par fil, dans
+   la section `## Axe « réputation gustative »` (créer la section si elle manque ; ne jamais toucher
+   les `readme.md`, ils sont générés).
+4. Lancer `node scripts/build-taste-scores.mjs` : il valide (citation ≤ 240 caractères, tag hors
+   vocabulaire, source inconnue, vendeur marqué indépendant → refus), régénère
+   `docs/content/taste-scores.json` et le tableau de `taste-reputation-notes.md`. **S'il échoue sur
+   une ancre** (« ancre X : attendu N, dérivé M »), ne pas modifier l'ancre : noter le cas dans le
+   commit et laisser le propriétaire décider.
+5. Commit : `git add` des fichiers touchés seulement ; message qui liste les variétés et le nombre
+   d'observations ; `git push -u origin main`.
+
+### Format d'une source (fil Reddit)
+
+```json
+{ "id": "reddit-hotpeppers-<mot-clé>-<année>", "url": "https://www.reddit.com/r/HotPeppers/comments/…",
+  "type": "forum", "publisher": "Reddit r/HotPeppers", "rights": "inspiration seule", "sellsSeeds": false }
+```
+
+### Format d'une observation (un avis)
+
+```json
+{ "id": "obs-taste-<slug>-reddit-<pseudo>", "cultivarId": "<slug>", "sourceId": "reddit-hotpeppers-<…>",
+  "signal": "G", "polarity": "+", "independent": true,
+  "descriptors": ["fruity", "citrus"],
+  "quote": "citation exacte, ≤ 240 caractères, dans la langue d'origine",
+  "limits": "ce qui relativise : forme cultivée, conditions, si le pseudo vend des graines (→ independent false, signal V)",
+  "verified": true, "reviewedOn": "AAAA-MM-JJ" }
+```
+
+- `polarity` : `+` le goût est un motif de culture · `0` description sans jugement · `−` « bland »,
+  « just heat », « not worth the space », « grown for looks ».
+- `descriptors` : uniquement les tags de la table § 3 de `taste-reputation-notes.md`
+  (`fruity`, `citrus`, `tropical`, `floral`, `sweet`, `smoky`, `earthy`, `vegetal`, `herbal`,
+  `chocolate`, `nutty`, `berry`, `apple`, `melon`, `cucumber`, `raisin`, `tomato`, `cumin`, `hay`,
+  `cinnamon`). Un mot qui ne rentre dans aucune ligne → pas de tag, on le laisse dans la citation.
+- `cultivarId` = le slug du dossier `sources/guide/varietes/<slug>/`. Si la variété n'a pas de
+  dossier, en créer un avec un `sources.md` (pas de `readme.md`).
+- Une observation par **pseudo** ; un pseudo qui vend des graines ou une sauce = `signal: "V"`,
+  `independent: false`.
+- Ne jamais compter un post qui rapporte l'avis de quelqu'un d'autre (« my friend says ») —
+  le signaler dans `limits` ou l'ignorer.
+
+### Liste de travail (état au 2026-09-19, du plus urgent au moins urgent)
+
+**Non notés ou vendeurs seuls** (grade E/D — une seule vraie source suffit à les débloquer) :
+`prairie-fire` · `cayenne` · `habanero-mellow` (Fatalii) · `apache` · `bishops-crown`
+(« Bishop's Crown », « Christmas Bell ») · `corno-di-toro` · `cumari-do-para`.
+
+**Une seule source indépendante** (grade C — la deuxième fait passer à B, la troisième donne +1) :
+`aji-mango` (avis partagés en Allemagne : la sélection est-elle stable ?) · `bahamian-goat` ·
+`sugar-rush-peach` · `trinidad-perfume` · `habanero-chocolate` · `fatalii` · `scotch-bonnet` (MoA en
+particulier) · `lemon-drop-aji-limon` · `jalapeno-pot-a-peno` · `quickfire` · `carolina-reaper` ·
+`bhut-jolokia` · `serrano` · `poblano-ancho` · `peperone-di-senise` · `urfa-biber` · `malagueta` ·
+`fish-pepper` · `biquinho-yellow` · `black-pearl` (ancre 2 : chercher aussi les avis négatifs) ·
+`numex-twilight` (ancre 1 : idem).
+
+**Classiques du backlog sans aucune observation** (créer le dossier si besoin) : Aji Cristal,
+Aji Fantasy, Aji Pineapple, Sugar Rush Amarillo / Stripey, 7 Pot Yellow, Trinidad Moruga Scorpion,
+Naga Morich, Hungarian Hot Wax, Bulgarian Carrot, Thai Hot, Shishito, Peppadew, Rocotos (Canario,
+Mini Red, Montúfar), Aji Habanero, Aji Jobito, Aji Delight, Habanada, Peach Bhut, 7 Pot Brain Strain.
+
+**Fils généraux à dépouiller** (chaque avis va sur la variété qu'il concerne) : « best tasting
+pepper you've grown », « most flavorful chinense / baccatum », « overrated peppers », « peppers
+not worth growing again », « superhots that actually taste good ».
+
+### Ce qu'on ne fait pas
+
+- Pas de note écrite à la main, nulle part : la note sort du script.
+- Pas de citation de plus de 240 caractères, pas de reformulation présentée comme citation.
+- Pas de « verified: true » sans avoir ouvert le fil.
+- Pas de modification des `anchors`, des `rules`, du vocabulaire `aromaTag` ni du script sans
+  décision datée du propriétaire.
