@@ -22,3 +22,8 @@ Ce qu'on retient : Long piment mexicain de 15-25 cm, vert sombre puis presque no
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Chilaca (Pasilla séché · Pasilla Bajío) », « Piments doux à sécher et à moudre »
   · Ce qu'on y prend : résumé lu : « The pasilla chile or chile negro is the dried form of the chilaca chili pepper, a long and narrow member of the species Capsicum annuum. Named for its dark, wrinkled skin, it is a mild to hot, rich-flavored chile. As dried, it is generally 6 to 8 inches long and 1 to 1+1⁄2 inches in diameter. »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- Wikipédia « Pasilla » (déjà citée ci-dessus) entrée comme observation (forme séchée) : « a mild to hot, rich-flavored chile ».

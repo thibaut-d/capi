@@ -41,3 +41,8 @@ Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../
 Règles : jamais « produit en hiver » à partir d'une recommandation de vendeur ; « fruits mûrs en décembre » ≠ nouaison hivernale ; une fenêtre est un budget lumineux (orientation, heures de soleil direct, latitude, saison) — le verdict est celui du moteur pour le setup de l'utilisateur, la preuve ci-dessus est ce qu'il a le droit d'afficher comme « observé ».
 
 <!-- window-production:end -->
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [PepperScale — fatalii-pepper](https://www.pepperscale.com/fatalii-pepper/) — PepperScale, anglais, fiche variété (inspiration seule) : « Fruity, sweet, and citrusy … more than a hint of lemon and lime … peppery » ; 125 000-400 000 SHU.

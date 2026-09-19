@@ -10,3 +10,4 @@
 ## Axe « réputation gustative » (2026-09-19)
 
 **Non noté** (grade E) : [Cayenne pepper](https://en.wikipedia.org/wiki/Cayenne_pepper) — Wikipédia (CC BY-SA 4.0) ne dit rien du goût (« hot chili pepper », « generally dried and ground », 30 000-50 000 SHU, la poudre du commerce mélange souvent plusieurs piments). Une source indépendante avec un descripteur reste à lire.
+- [PepperScale — cayenne-pepper](https://www.pepperscale.com/cayenne-pepper/) — PepperScale, anglais, fiche variété (inspiration seule) : « Tastes plainly, cleanly peppery, with a touch of sweetness and a faint bitter edge » ; 30 000-50 000 SHU — description neutre, polarité 0 : toujours non noté.

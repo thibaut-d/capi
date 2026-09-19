@@ -32,3 +32,8 @@ Ce qu'on retient : Le piment indien de la couleur : rouge profond, ≈ 1 500 SHU
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Kashmiri », « Piments doux à sécher et à moudre »
   · Ce qu'on y prend : résumé lu : « Kashmiri red chillies or Kashmiri laal mirch are characterized by their ability to give a dark red colour to food and add flavour, while not allowing the food to become too pungent or spicy. »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- Wikipédia « Kashmiri red chilli » (déjà citée ci-dessus) entrée comme observation (forme séchée) : « add flavour, while not allowing the food to become too pungent ».

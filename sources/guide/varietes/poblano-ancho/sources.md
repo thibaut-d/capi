@@ -62,3 +62,9 @@ Ce qu'on retient : Le piment de Puebla : frais pour les chiles rellenos, séché
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Poblano (Ancho séché · Ancho Grande · Ancho 101 · Poblano Black) », « Piments doux à sécher et à moudre »
   · Ce qu'on y prend : résumé lu : « The poblano is a mild chili pepper originating in Puebla, Mexico. Dried, it is called ancho or chile ancho, from the Spanish word ancho (wide). Stuffed fresh and roasted, it is popular in chiles rellenos poblanos. »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [PepperScale — poblano-pepper](https://www.pepperscale.com/poblano-pepper/) — PepperScale, anglais, fiche variété (inspiration seule) : « mildness of their flavor … ideal for stuffing because of the sturdiness of their walls ».
+- [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Poblano — Sweet and smoky ».

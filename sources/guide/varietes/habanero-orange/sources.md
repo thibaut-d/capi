@@ -55,3 +55,9 @@ Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../
 Règles : jamais « produit en hiver » à partir d'une recommandation de vendeur ; « fruits mûrs en décembre » ≠ nouaison hivernale ; une fenêtre est un budget lumineux (orientation, heures de soleil direct, latitude, saison) — le verdict est celui du moteur pour le setup de l'utilisateur, la preuve ci-dessus est ce qu'il a le droit d'afficher comme « observé ».
 
 <!-- window-production:end -->
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [PepperScale — habanero-pepper](https://www.pepperscale.com/habanero-pepper/) — PepperScale, anglais, fiche variété (inspiration seule) : « a bright tropical sweetness under the heat … fruity, sweet, smoky » ; 100 000-350 000 SHU.
+- [Scotch Bonnet vs Habanero](https://peppergeek.com/scotch-bonnet-vs-habanero/) — Pepper Geek (inspiration seule) : « Habanero peppers are floral and smoky, with a decent amount of fruitiness (especially when ripe) ». Score dérivé passé à **5 A** (ancre relevée le 2026-09-19).

@@ -8,36 +8,67 @@
     {
       "cultivarId": "aji-amarillo",
       "grade": "A",
-      "score": 4,
-      "label": "Très bon",
+      "score": 5,
+      "label": "Exceptionnel",
       "signals": [
         "S",
         "P",
+        "E",
         "V"
       ],
-      "why": "4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · semencier (Fatalii Seeds)",
+      "why": "5 — Exceptionnel · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale, Pepper Geek) · semencier (Fatalii Seeds)",
       "caveat": null,
       "descriptors": [
         "sweet",
         "fruity",
         "vegetal",
         "tropical",
+        "smoky",
+        "raisin"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 4,
+      "vaguePublishers": 0,
+      "independentPublishers": 4,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-amarillo-inia",
+        "obs-taste-aji-amarillo-wiki",
+        "obs-taste-aji-amarillo-fatalii",
+        "obs-taste-aji-amarillo-pepperscale",
+        "obs-taste-aji-amarillo-peppergeek"
+      ],
+      "missing": [],
+      "estimated": false
+    },
+    {
+      "cultivarId": "aji-cachucha",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [
         "smoky"
       ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 2,
+      "precisePublishers": 1,
       "vaguePublishers": 0,
-      "independentPublishers": 2,
+      "independentPublishers": 1,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-aji-amarillo-inia",
-        "obs-taste-aji-amarillo-wiki",
-        "obs-taste-aji-amarillo-fatalii"
+        "obs-taste-aji-cachucha-wiki"
       ],
       "missing": [
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
       ],
       "estimated": false
     },
@@ -48,29 +79,62 @@
       "label": "Exceptionnel",
       "signals": [
         "S",
-        "P"
+        "P",
+        "E"
       ],
-      "why": "5 — Exceptionnel · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Ciencia Amazónica (Iquitos), Universidad Científica del Perú)",
+      "why": "5 — Exceptionnel · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Ciencia Amazónica (Iquitos), Universidad Científica del Perú) · site spécialisé (Pepper Geek)",
       "caveat": null,
       "descriptors": [
         "apple",
         "fruity",
         "vegetal",
-        "citrus"
+        "citrus",
+        "floral"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 2,
+      "independentPublishers": 4,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-charapita-inia",
+        "obs-taste-aji-charapita-ark",
+        "obs-taste-aji-charapita-iglesias",
+        "obs-taste-aji-charapita-peppergeek",
+        "obs-taste-aji-charapita-peppergeek-list"
+      ],
+      "missing": [],
+      "estimated": false
+    },
+    {
+      "cultivarId": "aji-dulce",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "smoky"
       ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 1,
-      "vaguePublishers": 2,
-      "independentPublishers": 3,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-aji-charapita-inia",
-        "obs-taste-aji-charapita-ark",
-        "obs-taste-aji-charapita-iglesias"
+        "obs-taste-aji-dulce-wiki"
       ],
-      "missing": [],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ],
       "estimated": false
     },
     {
@@ -144,6 +208,65 @@
         "obs-taste-aji-mango-hotpain-sue",
         "obs-taste-aji-mango-chilipepperde",
         "obs-taste-aji-mango-fatalii"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "aji-panca",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru",
+      "descriptors": [
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": "dried",
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-panca-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "aji-pineapple",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E"
+      ],
+      "why": "3 — Bon · site spécialisé (Pepper Geek)",
+      "caveat": "une seule source indépendante (Pepper Geek) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "floral"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-pineapple-peppergeek"
       ],
       "missing": [
         "signal O ou S",
@@ -242,6 +365,35 @@
       "missing": [
         "signal O ou S",
         "2 éditeur(s) indépendant(s) de plus pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "beaver-dam",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-beaver-dam-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
       "estimated": false
     },
@@ -406,7 +558,9 @@
       "signals": [],
       "why": "non noté",
       "caveat": "aucune source indépendante lue : non noté",
-      "descriptors": [],
+      "descriptors": [
+        "sweet"
+      ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
@@ -415,11 +569,40 @@
       "independentPublishers": 0,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-cayenne-wiki"
+        "obs-taste-cayenne-wiki",
+        "obs-taste-cayenne-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "chilaca",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": "dried",
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-chilaca-wiki"
       ],
       "missing": [
         "signal O ou S",
-        "descripteurs aromatiques"
+        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
       "estimated": false
     },
@@ -517,28 +700,31 @@
       "score": 4,
       "label": "Très bon",
       "signals": [
-        "P"
+        "P",
+        "E"
       ],
-      "why": "4 — Très bon · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Wikipédia)",
-      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Wikipédia) · site spécialisé (PepperScale)",
+      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "sweet",
-        "fruity"
+        "fruity",
+        "tropical"
       ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 1,
+      "precisePublishers": 2,
       "vaguePublishers": 1,
-      "independentPublishers": 2,
+      "independentPublishers": 3,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-datil-ark",
-        "obs-taste-datil-wiki"
+        "obs-taste-datil-wiki",
+        "obs-taste-datil-pepperscale"
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "un signal O ou S pour 5"
       ],
       "estimated": false
     },
@@ -608,31 +794,35 @@
     },
     {
       "cultivarId": "fatalii",
-      "grade": "C",
-      "score": 3,
-      "label": "Bon",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
       "signals": [
-        "P"
+        "P",
+        "E"
       ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
-      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "fruity",
-        "citrus"
+        "citrus",
+        "sweet",
+        "earthy"
       ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 1,
+      "precisePublishers": 2,
       "vaguePublishers": 0,
-      "independentPublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-fatalii-wiki"
+        "obs-taste-fatalii-wiki",
+        "obs-taste-fatalii-pepperscale"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "1 éditeur(s) indépendant(s) de plus pour +1"
       ],
       "estimated": false
     },
@@ -662,6 +852,93 @@
         "2 éditeur(s) indépendant(s) de plus pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "friggitello",
+      "grade": "E",
+      "score": null,
+      "label": null,
+      "signals": [],
+      "why": "non noté",
+      "caveat": "aucune source indépendante lue : non noté",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 0,
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-friggitello-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "descripteurs aromatiques"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "guindilla-de-ibarra",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": "cooked",
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-guindilla-ibarra-eswiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "habanada",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "E"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (Pepper Geek)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "floral",
+        "fruity",
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 0,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-habanada-wiki",
+        "obs-taste-habanada-peppergeek"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus pour +1"
       ],
       "estimated": false
     },
@@ -730,35 +1007,70 @@
     {
       "cultivarId": "habanero-orange",
       "grade": "A",
-      "score": 4,
-      "label": "Très bon",
+      "score": 5,
+      "label": "Exceptionnel",
       "signals": [
         "O",
         "P",
+        "E",
         "V"
       ],
-      "why": "4 — Très bon · cahier des charges officiel (DOF / IMPI (declaración DO)) · patrimoine ou cuisine de référence (Wikipédia) · semencier (Fatalii Seeds, Seed Savers Exchange)",
+      "why": "5 — Exceptionnel · cahier des charges officiel (DOF / IMPI (declaración DO)) · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale, Pepper Geek) · semencier (Fatalii Seeds, Seed Savers Exchange)",
       "caveat": null,
       "descriptors": [
         "floral",
         "fruity",
-        "citrus"
+        "citrus",
+        "tropical",
+        "sweet",
+        "smoky"
       ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 2,
+      "precisePublishers": 4,
       "vaguePublishers": 0,
-      "independentPublishers": 2,
+      "independentPublishers": 4,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-habanero-orange-dof",
         "obs-taste-habanero-orange-wiki",
         "obs-taste-habanero-orange-fatalii",
-        "obs-taste-habanero-orange-seedsavers"
+        "obs-taste-habanero-orange-seedsavers",
+        "obs-taste-habanero-orange-pepperscale",
+        "obs-taste-habanero-orange-peppergeek"
+      ],
+      "missing": [],
+      "estimated": false
+    },
+    {
+      "cultivarId": "hungarian-hot-wax",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E"
+      ],
+      "why": "3 — Bon · site spécialisé (PepperScale)",
+      "caveat": "une seule source indépendante (PepperScale) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "vegetal",
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-hungarian-wax-wiki",
+        "obs-taste-hungarian-wax-pepperscale"
       ],
       "missing": [
-        "1 éditeur(s) indépendant(s) de plus pour +1"
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
       ],
       "estimated": false
     },
@@ -832,24 +1144,25 @@
         "P",
         "E"
       ],
-      "why": "4 — Très bon · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Wikipédia) · site spécialisé (PepperScale)",
-      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé cuisiné, pas cru",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Wikipédia) · site spécialisé (PepperScale, Pepper Geek)",
+      "caveat": "4 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "sweet",
         "fruity",
         "smoky"
       ],
       "freeDescriptors": [],
-      "reputedForm": "cooked",
+      "reputedForm": null,
       "variants": [],
-      "precisePublishers": 2,
+      "precisePublishers": 3,
       "vaguePublishers": 1,
-      "independentPublishers": 3,
+      "independentPublishers": 4,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-jimmy-nardello-ark",
         "obs-taste-jimmy-nardello-pepperscale",
-        "obs-taste-jimmy-nardello-wiki"
+        "obs-taste-jimmy-nardello-wiki",
+        "obs-taste-jimmy-nardello-peppergeek"
       ],
       "missing": [
         "signal O ou S",
@@ -858,18 +1171,81 @@
       "estimated": false
     },
     {
-      "cultivarId": "lemon-drop-aji-limon",
+      "cultivarId": "kashmiri",
       "grade": "C",
       "score": 3,
       "label": "Bon",
       "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": "dried",
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-kashmiri-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "lemon-drop-aji-limon",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
         "P",
+        "E",
         "V"
       ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · semencier (Fatalii Seeds)",
-      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale) · semencier (Fatalii Seeds)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
-        "citrus"
+        "citrus",
+        "sweet",
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 0,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-lemon-drop-wiki",
+        "obs-taste-lemon-drop-fatalii",
+        "obs-taste-lemon-drop-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "lesya",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E"
+      ],
+      "why": "3 — Bon · site spécialisé (Pepper Geek)",
+      "caveat": "une seule source indépendante (Pepper Geek) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet"
       ],
       "freeDescriptors": [],
       "reputedForm": null,
@@ -879,8 +1255,7 @@
       "independentPublishers": 1,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-lemon-drop-wiki",
-        "obs-taste-lemon-drop-fatalii"
+        "obs-taste-lesya-peppergeek"
       ],
       "missing": [
         "signal O ou S",
@@ -915,6 +1290,60 @@
         "2 éditeur(s) indépendant(s) de plus pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "marconi",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E"
+      ],
+      "why": "3 — Bon · site spécialisé (Pepper Geek)",
+      "caveat": "une seule source indépendante (Pepper Geek) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-marconi-peppergeek"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "naga-morich",
+      "grade": "E",
+      "score": null,
+      "label": null,
+      "signals": [],
+      "why": "non noté",
+      "caveat": "aucune source indépendante lue : non noté",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 0,
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-naga-morich-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "descripteurs aromatiques"
       ],
       "estimated": false
     },
@@ -970,6 +1399,37 @@
       "missing": [
         "signal O ou S",
         "2 éditeur(s) indépendant(s) de plus pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "peppadew",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "E"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé cuisiné, pas cru",
+      "descriptors": [
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": "cooked",
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 0,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-peppadew-wiki",
+        "obs-taste-peppadew-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus pour +1"
       ],
       "estimated": false
     },
@@ -1036,33 +1496,38 @@
     },
     {
       "cultivarId": "poblano-ancho",
-      "grade": "C",
-      "score": 3,
-      "label": "Bon",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
       "signals": [
         "P",
+        "E",
         "V"
       ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · semencier (Seed Savers Exchange)",
-      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale, Pepper Geek) · semencier (Seed Savers Exchange)",
+      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé cuisiné, pas cru",
       "descriptors": [
-        "earthy"
+        "earthy",
+        "sweet",
+        "smoky"
       ],
       "freeDescriptors": [],
       "reputedForm": "cooked",
       "variants": [],
-      "precisePublishers": 1,
-      "vaguePublishers": 0,
-      "independentPublishers": 1,
+      "precisePublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-poblano-wiki",
         "obs-taste-poblano-seedsavers",
-        "obs-taste-poblano-cpi"
+        "obs-taste-poblano-cpi",
+        "obs-taste-poblano-pepperscale",
+        "obs-taste-poblano-peppergeek"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "un signal O ou S pour 5"
       ],
       "estimated": false
     },
@@ -1274,36 +1739,47 @@
     },
     {
       "cultivarId": "scotch-bonnet",
-      "grade": "C",
-      "score": 3,
-      "label": "Bon",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
       "signals": [
         "P",
+        "E",
         "V"
       ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · semencier (Fatalii Seeds)",
-      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale, Pepper Geek) · semencier (Fatalii Seeds)",
+      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation ; profil différent selon la forme (type (jaune-orange à rouge) / Safi (rouge) / jaune)",
       "descriptors": [
         "sweet",
         "fruity",
         "citrus",
-        "smoky"
+        "smoky",
+        "tropical",
+        "tomato",
+        "apple",
+        "berry"
       ],
       "freeDescriptors": [],
       "reputedForm": null,
-      "variants": [],
-      "precisePublishers": 1,
+      "variants": [
+        "type (jaune-orange à rouge)",
+        "Safi (rouge)",
+        "jaune"
+      ],
+      "precisePublishers": 3,
       "vaguePublishers": 0,
-      "independentPublishers": 1,
+      "independentPublishers": 3,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-scotch-bonnet-wiki",
         "obs-taste-scotch-bonnet-fatalii",
-        "obs-taste-scotch-bonnet-moa"
+        "obs-taste-scotch-bonnet-moa",
+        "obs-taste-scotch-bonnet-pepperscale",
+        "obs-taste-scotch-bonnet-peppergeek"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1"
+        "un signal O ou S pour 5"
       ],
       "estimated": false
     },
@@ -1326,13 +1802,48 @@
       "independentPublishers": 1,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-serrano-wiki"
+        "obs-taste-serrano-wiki",
+        "obs-taste-serrano-pepperscale"
       ],
       "missing": [
         "signal O ou S",
         "2 éditeur(s) indépendant(s) de plus pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "shishito",
+      "grade": "B",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E"
+      ],
+      "why": "3 — Bon · site spécialisé (PepperScale, Pepper Geek)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "smoky",
+        "vegetal",
+        "citrus"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-shishito-wiki",
+        "obs-taste-shishito-pepperscale",
+        "obs-taste-shishito-peppergeek"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus pour +1"
       ],
       "estimated": false
     },
@@ -1362,7 +1873,132 @@
       "negativePublishers": 0,
       "observations": [
         "obs-taste-sugar-rush-peach-peppergeek",
-        "obs-taste-sugar-rush-peach-fatalii"
+        "obs-taste-sugar-rush-peach-fatalii",
+        "obs-taste-sugar-rush-peach-peppergeek-list"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "sweet-banana",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-sweet-banana-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "tabasco",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "E"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "smoky",
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-tabasco-wiki",
+        "obs-taste-tabasco-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "thai-hot",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "E"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "earthy"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 0,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-thai-hot-birds-eye-wiki",
+        "obs-taste-thai-hot-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus pour +1"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "trinidad-moruga-scorpion",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-moruga-wiki"
       ],
       "missing": [
         "signal O ou S",

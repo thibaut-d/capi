@@ -24,3 +24,9 @@ productive et haute. Lignée : même famille que Sugar Rush Amarillo / Cream / S
 - [File:Sugar Rush Peach pepper (Capsicum baccatum).jpg](https://commons.wikimedia.org/wiki/File:Sugar_Rush_Peach_pepper_(Capsicum_baccatum).jpg) — LlewellynTheLast (2026)
   · **Licence : CC BY-SA 4.0** · Usage : gousses mûres (fiche variété) ; la légende Commons confirme
     « bred by Chris Fowler in Wales ».
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Sugar Rush — Sweet and fruity ».
+(la liste ne précise pas la forme ; même éditeur que la fiche dédiée déjà comptée).

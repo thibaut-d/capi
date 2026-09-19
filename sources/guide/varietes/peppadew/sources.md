@@ -21,3 +21,9 @@ Ce qu'on retient : Le petit piment rond sud-africain des pickles Peppadew (marqu
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Malawi Peppadew », « Chinense et baccatum sans piquant »
   · Ce qu'on y prend : résumé lu : « Peppadew is a trademarked brand name registered to South African food company Peppadew International (Pty) Ltd. The word is commonly used to refer to a pickled version of the Juanita pepper. »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [PepperScale — peppadew](https://www.pepperscale.com/peppadew/) — PepperScale, anglais, fiche variété (inspiration seule) : « A little bit sweet, a little bit spicy, and quite a bit of pickled tang » ; 1 100-1 200 SHU ; marque, graines non diffusées.
+- [Peppadew](https://en.wikipedia.org/wiki/Peppadew) — Wikipédia, anglais (CC BY-SA 4.0) : « sweet and spicy pickled pepper … plant breeders' rights were applied for and obtained ».

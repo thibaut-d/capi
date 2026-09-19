@@ -36,3 +36,10 @@ Ce qu'on retient : Le piment à frire japonais : fruits plissés de 5-9 cm cueil
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Shishito », « Piments à frire »
   · Ce qu'on y prend : résumé lu : « Shishito pepper is a popular, normally mild East Asian pepper variety of the species Capsicum annuum. »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [PepperScale — shishito-pepper](https://www.pepperscale.com/shishito-pepper/) — PepperScale, anglais, fiche variété (inspiration seule) : « Sweet, slightly smoky, and very mild … grassy and citrusy with a slight hint of smokiness » ; 50-200 SHU.
+- [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Shishito — Savory, crunchy ».
+- [Shishito](https://en.wikipedia.org/wiki/Shishito) — Wikipédia, anglais (CC BY-SA 4.0) : « a popular, normally mild East Asian pepper variety ».

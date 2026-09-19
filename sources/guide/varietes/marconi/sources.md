@@ -14,3 +14,8 @@ Ce qu'on retient : Piment italien géant jusqu'à 30 cm, sucré, paroi moyenne ;
   · Droits : **inspiration seule (© 2026 TummelstaChili)**
   · Pages : fiche « Marconi (Red, Golden) », « Piments doux à rôtir et à farcir »
   · Ce qu'on y prend : 000 SHU annoncés ; Capsicum annuum
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Marconi — Sweet and mild ».

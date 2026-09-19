@@ -60,3 +60,9 @@ erreur de nom sur les images ChatGPT, confirmée par le propriétaire le 2026-09
 nom chez un semencier ni dans une encyclopédie). Elles ont été rangées ici (alias dans
 `scripts/sort-draft-cards.mjs`) ; leurs messages — « fiable en extérieur et pour les étés variables », « la
 taille améliore la production », goût simple 3/5 — s'ajoutent à ceux de la fiche d'origine.
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [PepperScale — hungarian-wax-pepper](https://www.pepperscale.com/hungarian-wax-pepper/) — PepperScale, anglais, fiche variété (inspiration seule) : « The dominant notes are a bright tang and a crisp, fresh vegetal snap, rounded out by a light sweetness and just a whisper of bitterness » ; 5 000-10 000 SHU.
+- [Hungarian wax pepper](https://en.wikipedia.org/wiki/Hungarian_wax_pepper) — Wikipédia, anglais (CC BY-SA 4.0) : « many home gardeners pickle these whole or sliced in rings ».

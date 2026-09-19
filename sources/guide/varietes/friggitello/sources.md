@@ -14,3 +14,8 @@ Ce qu'on retient : Le piment à frire italien (Toscane, Campanie), aussi vendu �
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Friggitello », « Piments à frire »
   · Ce qu'on y prend : résumé lu : « Friggitello is a sweet Italian chili pepper of the species Capsicum annuum. It is also known as the "Golden Greek pepper", "Sweet Italian pepper", or "Tuscan pepper". In the United States they may be called "pepperoncini"; they are quite distinct from Italian peperoncini, which are hot Italian chili peppers. Friggitello is mild with a slight heat and a hint of bitterness, and… »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- Wikipédia « Friggitello » (déjà citée ci-dessus) entrée comme observation, polarité neutre : « mild with a slight heat and a hint of bitterness » — non noté tant qu'une source ne dit pas que le goût est un motif de culture.

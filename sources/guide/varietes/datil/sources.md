@@ -24,3 +24,8 @@ similar habanero »). *Capsicum chinense*, 100 000-300 000 SHU.
   · **Licence : CC BY-SA 4.0** · Usage : « true heirloom datil pepper » photographié à la ferme (fiche variété).
 - [File:Datil.jpg](https://commons.wikimedia.org/wiki/File:Datil.jpg) — Paullassiter (2010)
   · **Licence : CC BY-SA 3.0** · Usage : alternative.
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [PepperScale — datil-pepper](https://www.pepperscale.com/datil-pepper/) — PepperScale, anglais, fiche variété (inspiration seule) : « Sweet and fruity, with a tropical lean … clean compared to relatives, lacking the smoke or earth found in habaneros » ; 100 000-300 000 SHU.

@@ -51,3 +51,5 @@ frutal ≈ 5, hierba ≈ 5, cítrico ≈ 4,5, maracuyá ≈ 4, orégano ≈ 3,5,
 verte plus qu'agrume, très peu sucré. Page 123, « Charapita rojo » : profil plus plat (frutal ≈ 5,
 le reste 3-4,5). Observation `obs-taste-aji-charapita-inia` : descripteurs `apple`, `fruity`,
 `vegetal`, `citrus`.
+- [Aji Charapita Peppers](https://peppergeek.com/aji-charapita-peppers/) — Pepper Geek, anglais, guide (inspiration seule) : « the aji charapita has a fruity, floral flavor. They are some of the most delicious peppers you can grow! … juicy and fruity with very little bitterness » ; démonte le mythe des 25 000 $ (séché ≈ 10 $/oz).
+- [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Aji Charapita — Floral, fruity ».

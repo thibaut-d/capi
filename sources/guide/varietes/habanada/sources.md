@@ -43,3 +43,9 @@ Ce qu'on retient : L'habanero sans piquant de Michael Mazourek (Cornell, 2007-20
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Habanada », « Chinense et baccatum sans piquant »
   · Ce qu'on y prend : résumé lu : « Habanada is a heatless variety of habanero pepper bred by the plant breeder Michael Mazourek at Cornell University. It keeps the floral, fruity aroma of the habanero but has effectively no pungency, and has been described as the first heatless habanero. »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Habanada](https://en.wikipedia.org/wiki/Habanada) — Wikipédia, anglais (CC BY-SA 4.0) : « It keeps the floral, fruity aroma of the habanero but has effectively no pungency ».
+- [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Habanada — Sweet and floral (similar to habanero) ».

@@ -41,3 +41,9 @@ encadrée par le ministère de l'Agriculture jamaïcain (souche « MoA »). *Cap
   · **Licence : CC BY-SA 4.0** · Usage : fruit jaune sur pied (fiche variété).
 - [File:Capsicum chinense Scotch Bonnet 2zz.jpg](https://commons.wikimedia.org/wiki/File:Capsicum_chinense_Scotch_Bonnet_2zz.jpg) — David J. Stang (2006, US National Arboretum)
   · **Licence : CC BY-SA 4.0** · Usage : plant en collection botanique.
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [PepperScale — scotch-bonnet-pepper](https://www.pepperscale.com/scotch-bonnet-pepper/) — PepperScale, anglais, fiche variété (inspiration seule) : « sweet tropical fruit over a tomato-like base, with apple and cherry the notes people reach for most often » ; 100 000-350 000 SHU.
+- [Scotch Bonnet vs Habanero](https://peppergeek.com/scotch-bonnet-vs-habanero/) — Pepper Geek, anglais (inspiration seule) : « Scotch bonnet peppers have a strong citrus note, very similar to fresh squeezed lemon » ; l'auteur préfère « the citrusy aroma and flavor of yellow scotch bonnets ».

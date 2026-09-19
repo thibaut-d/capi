@@ -18,3 +18,8 @@ Ce qu'on retient : Le cachucha cubain (Wikipédia le rattache à l'ají dulce) e
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Aji Cachucha · Fairytale Cachucha », « Chinense et baccatum sans piquant »
   · Ce qu'on y prend : résumé lu : « Ají dulce, ají cachucha, quechucha, ajicito, or ají gustoso is any of a variety of sweet perennial peppers found in Latin America and the Caribbean. It is most widely known in Cuba, Jamaica, Puerto Rico, Dominican Republic and Venezuela, where it refers to a specific native variety of Capsicum chinense that is related to the habanero but with a much milder, smoky flavor. In… »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- Wikipédia « Ají dulce » (déjà citée ci-dessus) entrée comme observation pour le nom cubain.

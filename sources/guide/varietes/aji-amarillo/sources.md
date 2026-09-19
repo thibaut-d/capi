@@ -41,3 +41,10 @@ Page 93, accession « Ají amarillo 17-ICA », radar lu en image : dulce ≈ 7, 
 manzana et hierba ≈ 4,5, maracuyá ≈ 4, cítrico / tomate / acidez ≈ 3, orégano ≈ 3,5. Le « fruité
 doux » péruvien est d'abord **sucré** ; 800 SHU frais sur cette accession. Observation
 `obs-taste-aji-amarillo-inia` : descripteurs `sweet`, `fruity`, `vegetal`.
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [PepperScale — aji-amarillo](https://www.pepperscale.com/aji-amarillo/) — PepperScale, anglais, fiche variété (inspiration seule) : « a clean, sunny taste; hints of tropical fruit; and a slightly raisiny finish » ; 30 000-50 000 SHU.
+- [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Aji Amarillo — fruity notes ».
+Score dérivé passé à **5 A** (panel INIA + trois éditeurs indépendants).

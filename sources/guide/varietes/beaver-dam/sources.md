@@ -18,3 +18,8 @@ Ce qu'on retient : Héritage hongrois arrivé à Beaver Dam (Wisconsin) en 1912 
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Beaver Dam », « Piments doux à rôtir et à farcir »
   · Ce qu'on y prend : résumé lu : « The Beaver Dam pepper is a Capsicum annuum cultivar derived from seeds brought to Beaver Dam, Wisconsin, by Hungarian immigrant Joe Hussli in 1912. It is listed in the Slow Food Foundation's "Ark of Taste", and is the subject of an annual festival held in Beaver Dam each September. »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- Wikipédia « Beaver Dam pepper » (déjà citée ci-dessus) entrée comme observation : Arche du goût, festival annuel — la fiche Slow Food elle-même reste à lire.

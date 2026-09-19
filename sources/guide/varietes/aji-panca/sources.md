@@ -14,3 +14,8 @@ Ce qu'on retient : Le piment séché péruvien des anticuchos : notes de baies f
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Aji Panca », « Piments doux à sécher et à moudre »
   · Ce qu'on y prend : résumé lu : « Ají panca, Peruvian red pepper, is a variety of Capsicum chinense grown in Peru and used in Peruvian cuisine. It is commonly grown on the coast of Peru and measures 3 to 5 in long and 1 to 1.5 in across. It has thick flesh and fruity overtones, turning deep red to burgundy when ripe. It is commonly sun-dried at the farms and sold dry. It is very mild and if deseeded and… »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- Wikipédia « Ají panca » (déjà citée ci-dessus) entrée comme observation (forme séchée) : « thick flesh and fruity overtones ».

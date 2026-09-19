@@ -14,3 +14,8 @@ Ce qu'on retient : Piment doux ukrainien en cœur pointu de 8-10 cm, chair très
   · Droits : **inspiration seule (© CoqHot, tous droits réservés)**
   · Pages : fiche « Lesya », « Piments doux à rôtir et à farcir »
   · Ce qu'on y prend : Un poivron ukrainien doux, charnu et plein de saveurs ; 0 SHU ; origine Ukraine ; plants de 50 à 70 cm ; Capsicum annuum ; extrait : « Le poivron Lesya est un piment doux originaire d’ Ukraine , développé pour sa résistance, sa productivité et sa qualité gustative. Très populaire dans les potagers d’ Europe de l’Est , il a conquis les jardiniers pour ses fruits généreux et sa culture facile,… »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Lesya — Sweet and juicy ».
