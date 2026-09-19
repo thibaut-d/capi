@@ -100,8 +100,9 @@ des pictos, petit, comme ⌂ B pour la fenêtre.
 - **Ancres** (`anchors` du JSON) : variétés de référence dont le score attendu est fixé par
   décision datée. Le script **échoue** si une ancre bouge. Aujourd'hui : Aji Charapita 5, Espelette 5
   (relevée de 4 à 5 le 2026-09-19 quand la troisième source indépendante a été lue — le garde-fou a
-  bien arrêté le build avant), Habanero Orange 4, Jimmy Nardello 4, Diavolicchio 3, et deux ancres
-  **proposées** par l'agent, à confirmer par le propriétaire : Black Pearl 2 (PepperScale la trouve
+  bien arrêté le build avant), Habanero Orange 4, Jimmy Nardello 4, Diavolicchio 3, Black Pearl 2 et NuMex Twilight 1 — les deux
+  dernières proposées par l'agent et **confirmées par le propriétaire le 2026-09-19** (« on pourra
+  toujours recalibrer à l'usage ») : Black Pearl 2 (PepperScale la trouve
   « pleasant », un article de catégorie la range parmi les ornementales « bred more for looks than
   taste » — la note personnelle du propriétaire « goût correct » n'est pas une source), NuMex
   Twilight 1 (« salty … bitter … not the most flavorful »).

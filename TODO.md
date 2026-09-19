@@ -210,7 +210,8 @@ qu'un « 4 » veuille dire la même chose sur toutes les fiches. Premier axe : `
 - Une source unique ne fait jamais un 4 ; pas de source = « non noté », jamais un 3 par défaut ;
   les vendeurs ne sont jamais indépendants ; les brouillons ChatGPT ne comptent jamais.
 - Ancres à score fixé (charapita 5, Espelette 5, Habanero Orange 4, Jimmy Nardello 4,
-  Diavolicchio 3 ; proposées : Black Pearl 2, NuMex Twilight 1) ; le script échoue si une ancre bouge.
+  Diavolicchio 3, Black Pearl 2, NuMex Twilight 1 — toutes confirmées le 2026-09-19) ; le script
+  échoue si une ancre bouge ; recalibrage à l'usage par décision datée.
 - Un 5 exige un signal officiel ou sensoriel (grade A) ; un avis négatif seul donne 1.
 - Règles et vocabulaire : [taste-reputation-notes.md](docs/content/taste-reputation-notes.md) ;
   structure de fiche § 3.1 et § 4.5 (`evidence.tasteReputation`).
@@ -221,8 +222,8 @@ qu'un « 4 » veuille dire la même chose sur toutes les fiches. Premier axe : `
 2. [x] Radars INIA lus en image (PyMuPDF, pages 93-131) : descripteurs entrés pour charapita,
    amarillo, limo, rocotos ; le limo rouge n'est pas citronné pour le panel (notes § 7).
 3. [~] Signaux **négatifs** : Black Pearl (2, ancre proposée) et NuMex Twilight (1, ancre proposée)
-   lus ; reste Thai Hot, Cayenne standard, autres ornementales. **Le propriétaire confirme ou
-   corrige les deux ancres proposées.**
+   lus, ancres **confirmées par le propriétaire le 2026-09-19** (recalibrage possible à l'usage) ;
+   reste Thai Hot, Cayenne standard, autres ornementales.
 4. [~] Sources déjà lues par d'autres sessions : Wikipédia Espelette et Jimmy Nardello relues et
    entrées (Espelette passe à 5 A) ; reste la campagne « piments doux » (Sea Spring, Tummelsta,
    CoqHot = V) — une observation par `sources.md` de variété.
