@@ -10,3 +10,8 @@ Ce qu'on retient : Petit baccatum péruvien aux couleurs changeantes, fruité, 1
   · Droits : **inspiration seule (© CoqHot, tous droits réservés)**
   · Pages : fiche « Aji Ayuyo », « Chinense et baccatum sans piquant »
   · Ce qu'on y prend : Un petit piment aux couleurs changeantes et au goût fruité ; 1 000 à 2 000 SHU ; origine Pérou ; plants de 80 à 120 cm ; Capsicum baccatum ; extrait : « Le piment Aji Ayuyo est une ancienne variété traditionnelle de Capsicum baccatum originaire du Pérou . Longtemps cultivé dans les jardins familiaux sud-américains, il est apprécié pour sa grande productivité, ses couleurs changeantes et son caractère… »
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Ajíes Nativos Peruanos (INIA/UPCH 2016)](https://repositorio.inia.gob.pe/handle/20.500.12955/1039) — CC BY 4.0, fichier `../quispe-2016-ajies-nativos-peruanos.pdf` : accession 97-PER 007038 (Huaral), *C. chinense*, 4 800 SHU frais ; radar p. 33 : dulce ≈ 5, hierba ≈ 5, le reste 4-4,5 — doux-herbacé, plat.

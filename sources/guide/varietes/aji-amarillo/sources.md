@@ -49,3 +49,4 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 - [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Aji Amarillo — fruity notes ».
 Score dérivé passé à **5 A** (panel INIA + trois éditeurs indépendants).
 - [Suche Hilfe bei baccatum Sortenauswahl](https://chiliforum.hot-pain.de/threads/suche-hilfe-bei-baccatum-sortenauswahl.39594/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Andi_Reas « ohne Plazenta gut, mit waren sie mir zu seifig » (neutre).
+- [Ajíes Nativos Peruanos (INIA/UPCH 2016)](https://repositorio.inia.gob.pe/handle/20.500.12955/1039) — CC BY 4.0, fichier `../quispe-2016-ajies-nativos-peruanos.pdf` : deuxième accession, « Ají escabeche » 193-PER 017686 (Huaral), 5 000 SHU frais ; radar p. 43 : dulce ≈ 5, le reste ≈ 4,5 — confirme le sucré dominant.

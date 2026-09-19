@@ -18,3 +18,4 @@ garantit aucune. Détail dans `../../01-bases/les-piments-increvables-qui-resist
 ## Axe « réputation gustative » (2026-09-19)
 
 Score dérivé **3 C**. [Bhut jolokia](https://en.wikipedia.org/wiki/Bhut_jolokia) — Wikipédia, anglais (CC BY-SA 4.0) : « used in both fresh and dried forms to heat up curries, pickles and chutneys » (Assam), « Raja mirja (King chili) » au Nagaland ; 855 000 SHU (DRL 2000), 1 041 427 SHU (HPLC 2004) ; aucun descripteur aromatique dans l'article.
+- [PepperScale — ghost-pepper](https://www.pepperscale.com/ghost-pepper/) — PepperScale, anglais (inspiration seule) : « a sweet, fruity flavor typical of many super-hot peppers, but underneath it is a light smokiness as well » ; 855 000-1 041 427 SHU.

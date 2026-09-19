@@ -11,3 +11,8 @@ Candidat **secondaire** de l'axe `WINDOW_NATURAL_LIGHT_PRODUCTION` ([window-prod
 Aucune observation derrière une fenêtre dans le corpus : la variété est ici comme **candidate** (grade D : plausibilité horticole — compacte, précoce, petits fruits), pas comme variété documentée. Pas de bloc `evidence.windowProduction` tant qu'aucune observation A-C n'existe ; le moteur dérive la plausibilité des traits et l'écran affiche « estimé ».
 
 <!-- window-production:end -->
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [PepperScale — cherry-bomb-pepper](https://www.pepperscale.com/cherry-bomb-pepper/) — PepperScale, anglais (inspiration seule) : « There's a sweetness to Cherry Bomb peppers that's quite delectable » ; 2 500-5 000 SHU ; à farcir, à mariner.

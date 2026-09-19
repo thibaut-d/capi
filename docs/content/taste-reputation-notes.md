@@ -164,7 +164,9 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-09-19 — ne pas éditer
 | Fiche | Grade | Score | Label | Éditeurs indép. (précis / vagues) | Forme | Descripteurs | Réserve | Il manque |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 7-pot-bubblegum | C | 1 | Pour le piquant | 0 (0 / 0) (−1) | — | — | un seul avis indépendant, négatif (Chili-Pepper.de (forum)) | signal O ou S ; descripteurs aromatiques |
+| 7-pot-yellow | C | 3 | Bon | 1 (1 / 0) | — | fruity, nutty, tropical | une seule source indépendante (PepperScale) ; pas de panel ni d'appellation | signal O ou S ; 3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | aji-amarillo | A | 5 | Exceptionnel | 4 (4 / 0) | — | sweet, fruity, vegetal, tropical, smoky, raisin | — | — |
+| aji-ayuyo | E | — | non noté | 0 (0 / 0) | — | sweet, vegetal | 1 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté | signal O ou S |
 | aji-cachucha | C | 3 | Bon | 1 (1 / 0) | — | smoky | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | aji-charapita | A | 5 | Exceptionnel | 5 (2 / 3) | — | apple, fruity, vegetal, citrus, floral | — | — |
 | aji-cristal | C | 2 | Correct | 1 (0 / 1) (−1) | — | — | une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
@@ -174,6 +176,7 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-09-19 — ne pas éditer
 | aji-finlandia | C | 2 | Correct | 1 (1 / 0) (−1) | — | fruity | une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | aji-golden | C | 3 | Bon | 1 (0 / 1) | — | — | une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | aji-jobito | C | 3 | Bon | 1 (1 / 0) | — | sweet, fruity | une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
+| aji-largo | E | — | non noté | 0 (0 / 0) | — | sweet, vegetal | 1 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté | signal O ou S |
 | aji-limo | A | 4 | Très bon | 2 (2 / 0) | — | citrus, vegetal, herbal, fruity | profil différent selon la forme (toutes couleurs / rouge (accession 20-ICA) / jaune) | 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | aji-mango | C | 2 | Correct | 1 (1 / 0) (−1) | — | sweet, fruity, tropical, citrus | une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; profil différent selon la forme (forme pêche, courte / forme longue, plus piquante) | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | aji-minas-gerais | C | 3 | Bon | 1 (0 / 1) | — | — | une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
@@ -185,15 +188,16 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-09-19 — ne pas éditer
 | apache | D | 2 | Correct | 0 (0 / 0) | — | — | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques |
 | bahamian-goat | B | 3 | Bon | 2 (1 / 1) | — | fruity, citrus, floral | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | beaver-dam | B | 3 | Bon | 3 (0 / 3) | — | — | 3 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
-| bhut-jolokia | C | 3 | Bon | 1 (0 / 1) | cooked | — | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
+| bhut-jolokia | B | 4 | Très bon | 2 (1 / 1) | — | sweet, fruity, smoky | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | biquinho-yellow | C | 3 | Bon | 1 (0 / 1) | — | sweet | une seule source indépendante (Embrapa Hortaliças) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | bishops-crown | C | 3 | Bon | 1 (1 / 0) | — | sweet, apple, fruity | une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | black-pearl | C | 2 | Correct | 1 (1 / 0) (−1) | — | sweet, citrus | une seule source indépendante (PepperScale) ; pas de panel ni d'appellation ; avis négatif : Illinois Country Living (L. A. Jackson, 2014) | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | bulgarian-carrot | C | 3 | Bon | 1 (0 / 1) | — | — | une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
-| canoncito-new-mexico | E | — | non noté | 0 (0 / 0) | — | — | aucune source indépendante lue : non noté | signal O ou S ; descripteurs aromatiques |
+| canoncito-new-mexico | E | — | non noté | 0 (0 / 0) | — | — | 1 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté | signal O ou S ; descripteurs aromatiques |
 | carolina-reaper | C | 3 | Bon | 1 (1 / 0) | — | fruity, sweet | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | cascabel | C | 3 | Bon | 1 (1 / 0) | dried | nutty, smoky | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
-| cayenne | E | — | non noté | 0 (0 / 0) | — | sweet | aucune source indépendante lue : non noté | signal O ou S |
+| cayenne | E | — | non noté | 0 (0 / 0) | — | sweet | 2 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté | signal O ou S |
+| cherry-bomb | C | 3 | Bon | 1 (1 / 0) | — | sweet | une seule source indépendante (PepperScale) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | chilaca | C | 3 | Bon | 1 (0 / 1) | dried | — | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | chilhuacle-negro | B | 3 | Bon | 2 (0 / 2) | dried | — | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé séché, pas cru | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | chiltepin | B | 4 | Très bon | 2 (1 / 1) | — | smoky | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
@@ -202,10 +206,12 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-09-19 — ne pas éditer
 | cumari-do-para | D | 2 | Correct | 0 (0 / 0) | — | — | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques |
 | datil | B | 4 | Très bon | 3 (2 / 1) | — | sweet, fruity, tropical | 3 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; un signal O ou S pour 5 |
 | diavolicchio-calabrese | B | 3 | Bon | 2 (2 / 0) | — | fruity, smoky | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
+| dorset-naga | C | 3 | Bon | 1 (1 / 0) | — | sweet, floral, fruity | une seule source indépendante (PepperScale) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | espelette-gorria | A | 5 | Exceptionnel | 4 (3 / 1) | — | fruity, smoky, hay, sweet, berry | — | — |
 | fatalii | B | 4 | Très bon | 3 (2 / 1) | — | fruity, citrus, sweet, earthy | 3 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; un signal O ou S pour 5 |
 | fish-pepper | C | 3 | Bon | 1 (0 / 1) | — | — | une seule source indépendante (Slow Food Foundation (Ark of Taste)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
-| friggitello | E | — | non noté | 0 (0 / 0) | — | vegetal | aucune source indépendante lue : non noté | signal O ou S |
+| friggitello | E | — | non noté | 0 (0 / 0) | — | vegetal | 2 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté | signal O ou S |
+| gernika | C | 3 | Bon | 1 (0 / 1) | — | — | une seule source indépendante (Interempresas (Víctor Comas, 2012)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | guajillo | C | 3 | Bon | 1 (1 / 0) | dried | sweet, fruity | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | guindilla-de-ibarra | C | 3 | Bon | 1 (0 / 1) | cooked | — | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | habanada | B | 4 | Très bon | 3 (2 / 1) | — | floral, fruity, sweet | 3 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; un signal O ou S pour 5 |
@@ -231,20 +237,20 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-09-19 — ne pas éditer
 | piquillo-de-lodosa | A | 4 | Très bon | 2 (2 / 0) | cooked | sweet, smoky | réputé cuisiné, pas cru | 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | piri-piri | C | 3 | Bon | 1 (0 / 1) | cooked | — | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru | signal O ou S ; 3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | poblano-ancho | B | 4 | Très bon | 3 (2 / 1) | cooked | earthy, sweet, smoky | 3 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé cuisiné, pas cru | signal O ou S ; un signal O ou S pour 5 |
-| prairie-fire | E | — | non noté | 0 (0 / 0) | — | — | aucune source indépendante lue : non noté | signal O ou S ; descripteurs aromatiques |
+| prairie-fire | E | — | non noté | 0 (0 / 0) | — | — | 2 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté | signal O ou S ; descripteurs aromatiques |
 | quickfire | C | 3 | Bon | 1 (0 / 1) | — | — | une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
-| rocoto-canario | A | 4 | Très bon | 3 (2 / 1) | — | cucumber, sweet, vegetal | — | 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
-| rocoto-cap-1492 *(estimé)* | A | 4 | Estimé — Très bon | 3 (2 / 1) | — | cucumber, sweet, vegetal | aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
-| rocoto-de-seda *(estimé)* | A | 4 | Estimé — Très bon | 3 (2 / 1) | — | cucumber, sweet, vegetal | aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
-| rocoto-m2 *(estimé)* | A | 4 | Estimé — Très bon | 3 (2 / 1) | — | cucumber, sweet, vegetal | aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
-| rocoto-manzano *(estimé)* | A | 4 | Estimé — Très bon | 3 (2 / 1) | — | cucumber, sweet, vegetal | aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
-| rocoto-mini-red *(estimé)* | A | 4 | Estimé — Très bon | 3 (2 / 1) | — | cucumber, sweet, vegetal | aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
-| rocoto-montufar *(estimé)* | A | 4 | Estimé — Très bon | 3 (2 / 1) | — | cucumber, sweet, vegetal | aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
-| rocoto-orange-cap-867 *(estimé)* | A | 4 | Estimé — Très bon | 3 (2 / 1) | — | cucumber, sweet, vegetal | aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
-| rocoto-peru *(estimé)* | A | 4 | Estimé — Très bon | 3 (2 / 1) | — | cucumber, sweet, vegetal | aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
-| rocoto-san-isidro *(estimé)* | A | 4 | Estimé — Très bon | 3 (2 / 1) | — | cucumber, sweet, vegetal | aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
-| rocoto-turbo-pube *(estimé)* | A | 4 | Estimé — Très bon | 3 (2 / 1) | — | cucumber, sweet, vegetal | aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
-| rocoto-vasco-strain *(estimé)* | A | 4 | Estimé — Très bon | 3 (2 / 1) | — | cucumber, sweet, vegetal | aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
+| rocoto-canario | B | 4 | Très bon | 2 (1 / 1) | — | cucumber, sweet, vegetal | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
+| rocoto-cap-1492 *(estimé)* | B | 4 | Estimé — Très bon | 2 (1 / 1) | — | cucumber, sweet, vegetal | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
+| rocoto-de-seda *(estimé)* | B | 4 | Estimé — Très bon | 2 (1 / 1) | — | cucumber, sweet, vegetal | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
+| rocoto-m2 *(estimé)* | B | 4 | Estimé — Très bon | 2 (1 / 1) | — | cucumber, sweet, vegetal | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
+| rocoto-manzano *(estimé)* | B | 4 | Estimé — Très bon | 2 (1 / 1) | — | cucumber, sweet, vegetal | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
+| rocoto-mini-red *(estimé)* | B | 4 | Estimé — Très bon | 2 (1 / 1) | — | cucumber, sweet, vegetal | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
+| rocoto-montufar *(estimé)* | B | 4 | Estimé — Très bon | 2 (1 / 1) | — | cucumber, sweet, vegetal | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
+| rocoto-orange-cap-867 *(estimé)* | B | 4 | Estimé — Très bon | 2 (1 / 1) | — | cucumber, sweet, vegetal | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
+| rocoto-peru *(estimé)* | B | 4 | Estimé — Très bon | 2 (1 / 1) | — | cucumber, sweet, vegetal | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
+| rocoto-san-isidro *(estimé)* | B | 4 | Estimé — Très bon | 2 (1 / 1) | — | cucumber, sweet, vegetal | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
+| rocoto-turbo-pube *(estimé)* | B | 4 | Estimé — Très bon | 2 (1 / 1) | — | cucumber, sweet, vegetal | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
+| rocoto-vasco-strain *(estimé)* | B | 4 | Estimé — Très bon | 2 (1 / 1) | — | cucumber, sweet, vegetal | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
 | scotch-bonnet | B | 4 | Très bon | 3 (3 / 0) | — | sweet, fruity, citrus, smoky, tropical, tomato, apple, berry | 3 sources indépendantes concordantes, pas de panel ni d'appellation ; profil différent selon la forme (type (jaune-orange à rouge) / Safi (rouge) / jaune) | signal O ou S ; un signal O ou S pour 5 |
 | serrano | C | 3 | Bon | 1 (0 / 1) | — | — | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | shishito | B | 3 | Bon | 2 (1 / 1) | — | sweet, smoky, vegetal, citrus | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
@@ -262,14 +268,20 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-09-19 — ne pas éditer
 
 ## 7. Ce que les radars INIA disent (lus en image le 2026-09-19, pages 93, 107, 121, 123, 129, 131)
 
-Échelle 0-10, panel QDA de 12 juges ; on retient comme descripteur tout axe ≥ 5.
+Échelle 0-10, panel QDA de 12 juges ; on retient comme descripteur tout axe ≥ 5, et l'observation
+n'est **positive** que si un axe atteint 6 — un profil plat (ayuyo, largo, panca, rocotos : tout ≤ 5)
+est neutre : mesuré, mais sans dominante à annoncer.
 
 | Accession | Dominantes (≈) | Tags | À retenir |
 | --- | --- | --- | --- |
 | Ají amarillo 17-ICA | dulce 7, frutal 6, pimiento 5 ; manzana/hierba 4,5 | sweet, fruity, vegetal | 800 SHU frais : le « fruité doux » du Pérou est d'abord sucré |
 | Ají limo rojo 20-ICA | pimiento 6, hierba 6 ; orégano/tomate 4,5 ; **cítrico 2,5** | vegetal, herbal | le panel **ne retrouve pas** l'agrume que les vendeurs annoncent (Fatalii « intense citrusy » sur la forme jaune) — la fiche doit dire « selon la forme » |
 | Charapita amarillo 26-Pucallpa | manzana 7, frutal 5, hierba 5, cítrico 4,5 ; dulce 1,5 | apple, fruity, vegetal, citrus | pomme verte plus qu'agrume ; charapita rojo (p. 123) plus plat |
-| Rocoto amarillo 45-Villa Rica | dulce 5, pimiento 5 ; frutal/hierba/manzana 4 | sweet, vegetal | le « concombre » de Wikipédia n'est pas un descripteur du panel |
+| Rocoto amarillo 45-Villa Rica | dulce 5, pimiento 5 ; frutal/hierba/manzana 4 | sweet, vegetal | le « concombre » de Wikipédia n'est pas un descripteur du panel ; profil plat → neutre |
+| Ají escabeche 193-PER (Huaral) | dulce 5 ; pimiento/frutal/hierba/tomate 4,5 | sweet | seconde accession d'ají amarillo, même verdict : sucré d'abord |
+| Ají ayuyo 97-PER (Huaral, *chinense*) | dulce 5, hierba 5 ; le reste 4-4,5 | sweet, vegetal | plat → neutre |
+| Ají largo 206-PER (Huaral, *baccatum*) | dulce 5, pimiento 5 ; frutal/manzana 4,5 | sweet, vegetal | plat → neutre |
+| Ají panca (Huaral frais, Ica frais et séché) | frais : tout ≤ 4,5, dulce 2 ; séché : dulce 4, frutal 4 | — | le fumé/raisin du panca n'est pas un axe du panel → neutre |
 
 ## 8. Décisions du propriétaire hors périmètre (2026-09-19)
 

@@ -31,6 +31,37 @@
       "estimated": false
     },
     {
+      "cultivarId": "7-pot-yellow",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E"
+      ],
+      "why": "3 — Bon · site spécialisé (PepperScale)",
+      "caveat": "une seule source indépendante (PepperScale) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "nutty",
+        "tropical"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-7-pot-yellow-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ],
+      "estimated": false
+    },
+    {
       "cultivarId": "aji-amarillo",
       "grade": "A",
       "score": 5,
@@ -64,9 +95,37 @@
         "obs-taste-aji-amarillo-fatalii",
         "obs-taste-aji-amarillo-pepperscale",
         "obs-taste-aji-amarillo-peppergeek",
-        "obs-taste-aji-amarillo-hotpain-auswahl"
+        "obs-taste-aji-amarillo-hotpain-auswahl",
+        "obs-taste-aji-amarillo-inia-escabeche"
       ],
       "missing": [],
+      "estimated": false
+    },
+    {
+      "cultivarId": "aji-ayuyo",
+      "grade": "E",
+      "score": null,
+      "label": null,
+      "signals": [],
+      "why": "non noté",
+      "caveat": "1 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté",
+      "descriptors": [
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 0,
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-ayuyo-inia"
+      ],
+      "missing": [
+        "signal O ou S"
+      ],
       "estimated": false
     },
     {
@@ -351,6 +410,33 @@
       "estimated": false
     },
     {
+      "cultivarId": "aji-largo",
+      "grade": "E",
+      "score": null,
+      "label": null,
+      "signals": [],
+      "why": "non noté",
+      "caveat": "1 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté",
+      "descriptors": [
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 0,
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-largo-inia"
+      ],
+      "missing": [
+        "signal O ou S"
+      ],
+      "estimated": false
+    },
+    {
       "cultivarId": "aji-limo",
       "grade": "A",
       "score": 4,
@@ -507,7 +593,8 @@
       "independentPublishers": 1,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-aji-panca-wiki"
+        "obs-taste-aji-panca-wiki",
+        "obs-taste-aji-panca-inia"
       ],
       "missing": [
         "signal O ou S",
@@ -706,30 +793,34 @@
     },
     {
       "cultivarId": "bhut-jolokia",
-      "grade": "C",
-      "score": 3,
-      "label": "Bon",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
       "signals": [
-        "P"
+        "P",
+        "E"
       ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
-      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru",
-      "descriptors": [],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "fruity",
+        "smoky"
+      ],
       "freeDescriptors": [],
-      "reputedForm": "cooked",
+      "reputedForm": null,
       "variants": [],
-      "precisePublishers": 0,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-bhut-jolokia-wiki"
+        "obs-taste-bhut-jolokia-wiki",
+        "obs-taste-bhut-jolokia-pepperscale"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
-        "descripteurs aromatiques",
-        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -868,7 +959,7 @@
       "label": null,
       "signals": [],
       "why": "non noté",
-      "caveat": "aucune source indépendante lue : non noté",
+      "caveat": "1 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté",
       "descriptors": [],
       "freeDescriptors": [],
       "reputedForm": null,
@@ -953,7 +1044,7 @@
       "label": null,
       "signals": [],
       "why": "non noté",
-      "caveat": "aucune source indépendante lue : non noté",
+      "caveat": "2 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté",
       "descriptors": [
         "sweet"
       ],
@@ -970,6 +1061,35 @@
       ],
       "missing": [
         "signal O ou S"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "cherry-bomb",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E"
+      ],
+      "why": "3 — Bon · site spécialisé (PepperScale)",
+      "caveat": "une seule source indépendante (PepperScale) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-cherry-bomb-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
@@ -1220,6 +1340,37 @@
       "estimated": false
     },
     {
+      "cultivarId": "dorset-naga",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E"
+      ],
+      "why": "3 — Bon · site spécialisé (PepperScale)",
+      "caveat": "une seule source indépendante (PepperScale) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "floral",
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-dorset-naga-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ],
+      "estimated": false
+    },
+    {
       "cultivarId": "espelette-gorria",
       "grade": "A",
       "score": 5,
@@ -1326,7 +1477,7 @@
       "label": null,
       "signals": [],
       "why": "non noté",
-      "caveat": "aucune source indépendante lue : non noté",
+      "caveat": "2 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté",
       "descriptors": [
         "vegetal"
       ],
@@ -1343,6 +1494,35 @@
       ],
       "missing": [
         "signal O ou S"
+      ],
+      "estimated": false
+    },
+    {
+      "cultivarId": "gernika",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Interempresas (Víctor Comas, 2012))",
+      "caveat": "une seule source indépendante (Interempresas (Víctor Comas, 2012)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-gernika-interempresas"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ],
       "estimated": false
     },
@@ -2144,7 +2324,7 @@
       "label": null,
       "signals": [],
       "why": "non noté",
-      "caveat": "aucune source indépendante lue : non noté",
+      "caveat": "2 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté",
       "descriptors": [],
       "freeDescriptors": [],
       "reputedForm": null,
@@ -2194,16 +2374,15 @@
     },
     {
       "cultivarId": "rocoto-canario",
-      "grade": "A",
+      "grade": "B",
       "score": 4,
       "label": "Très bon",
       "signals": [
-        "S",
         "P",
         "G"
       ],
-      "why": "4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
-      "caveat": null,
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "cucumber",
         "sweet",
@@ -2212,9 +2391,9 @@
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 2,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 3,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-rocoto-wiki",
@@ -2222,22 +2401,22 @@
         "obs-taste-rocoto-canario-hotpain-2014"
       ],
       "missing": [
+        "signal O ou S",
         "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ],
       "estimated": false
     },
     {
       "cultivarId": "rocoto-cap-1492",
-      "grade": "A",
+      "grade": "B",
       "score": 4,
       "label": "Estimé — Très bon",
       "signals": [
-        "S",
         "P",
         "G"
       ],
-      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario",
       "descriptors": [
         "cucumber",
         "sweet",
@@ -2246,9 +2425,9 @@
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 2,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 3,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [],
       "missing": [
@@ -2259,16 +2438,15 @@
     },
     {
       "cultivarId": "rocoto-de-seda",
-      "grade": "A",
+      "grade": "B",
       "score": 4,
       "label": "Estimé — Très bon",
       "signals": [
-        "S",
         "P",
         "G"
       ],
-      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario",
       "descriptors": [
         "cucumber",
         "sweet",
@@ -2277,9 +2455,9 @@
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 2,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 3,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [],
       "missing": [
@@ -2290,16 +2468,15 @@
     },
     {
       "cultivarId": "rocoto-m2",
-      "grade": "A",
+      "grade": "B",
       "score": 4,
       "label": "Estimé — Très bon",
       "signals": [
-        "S",
         "P",
         "G"
       ],
-      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario",
       "descriptors": [
         "cucumber",
         "sweet",
@@ -2308,9 +2485,9 @@
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 2,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 3,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [],
       "missing": [
@@ -2321,16 +2498,15 @@
     },
     {
       "cultivarId": "rocoto-manzano",
-      "grade": "A",
+      "grade": "B",
       "score": 4,
       "label": "Estimé — Très bon",
       "signals": [
-        "S",
         "P",
         "G"
       ],
-      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario",
       "descriptors": [
         "cucumber",
         "sweet",
@@ -2339,9 +2515,9 @@
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 2,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 3,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [],
       "missing": [
@@ -2352,16 +2528,15 @@
     },
     {
       "cultivarId": "rocoto-mini-red",
-      "grade": "A",
+      "grade": "B",
       "score": 4,
       "label": "Estimé — Très bon",
       "signals": [
-        "S",
         "P",
         "G"
       ],
-      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario",
       "descriptors": [
         "cucumber",
         "sweet",
@@ -2370,9 +2545,9 @@
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 2,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 3,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [],
       "missing": [
@@ -2383,16 +2558,15 @@
     },
     {
       "cultivarId": "rocoto-montufar",
-      "grade": "A",
+      "grade": "B",
       "score": 4,
       "label": "Estimé — Très bon",
       "signals": [
-        "S",
         "P",
         "G"
       ],
-      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario",
       "descriptors": [
         "cucumber",
         "sweet",
@@ -2401,9 +2575,9 @@
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 2,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 3,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [],
       "missing": [
@@ -2414,16 +2588,15 @@
     },
     {
       "cultivarId": "rocoto-orange-cap-867",
-      "grade": "A",
+      "grade": "B",
       "score": 4,
       "label": "Estimé — Très bon",
       "signals": [
-        "S",
         "P",
         "G"
       ],
-      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario",
       "descriptors": [
         "cucumber",
         "sweet",
@@ -2432,9 +2605,9 @@
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 2,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 3,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [],
       "missing": [
@@ -2445,16 +2618,15 @@
     },
     {
       "cultivarId": "rocoto-peru",
-      "grade": "A",
+      "grade": "B",
       "score": 4,
       "label": "Estimé — Très bon",
       "signals": [
-        "S",
         "P",
         "G"
       ],
-      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario",
       "descriptors": [
         "cucumber",
         "sweet",
@@ -2463,9 +2635,9 @@
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 2,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 3,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [],
       "missing": [
@@ -2476,16 +2648,15 @@
     },
     {
       "cultivarId": "rocoto-san-isidro",
-      "grade": "A",
+      "grade": "B",
       "score": 4,
       "label": "Estimé — Très bon",
       "signals": [
-        "S",
         "P",
         "G"
       ],
-      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario",
       "descriptors": [
         "cucumber",
         "sweet",
@@ -2494,9 +2665,9 @@
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 2,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 3,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [],
       "missing": [
@@ -2507,16 +2678,15 @@
     },
     {
       "cultivarId": "rocoto-turbo-pube",
-      "grade": "A",
+      "grade": "B",
       "score": 4,
       "label": "Estimé — Très bon",
       "signals": [
-        "S",
         "P",
         "G"
       ],
-      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario",
       "descriptors": [
         "cucumber",
         "sweet",
@@ -2525,9 +2695,9 @@
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 2,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 3,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [],
       "missing": [
@@ -2538,16 +2708,15 @@
     },
     {
       "cultivarId": "rocoto-vasco-strain",
-      "grade": "A",
+      "grade": "B",
       "score": 4,
       "label": "Estimé — Très bon",
       "signals": [
-        "S",
         "P",
         "G"
       ],
-      "why": "estimé d'après rocoto-canario : 4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "why": "estimé d'après rocoto-canario : 4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; aucune source propre à cette fiche, score hérité de rocoto-canario",
       "descriptors": [
         "cucumber",
         "sweet",
@@ -2556,9 +2725,9 @@
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 2,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 3,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [],
       "missing": [

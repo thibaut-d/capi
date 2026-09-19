@@ -28,7 +28,8 @@
     "variant = la forme cultivée dont parle la source (couleur, lignée, accession) quand elle est dite. Deux observations de polarité ou de descripteurs différents sur des variants différents → la fiche dit « selon la forme », jamais une moyenne (décision 2026-09-19).",
     "lineageFallbacks = fiches sans observation qui affichent le score d'un proche parent, marqué estimated: true et « estimé d'après <parent> » ; jamais pour une espèce hétérogène (baccatum), oui pour les rocotos (décision 2026-09-19). Un fallback disparaît dès que la fiche a sa propre observation.",
     "precision (dérivée par le script, jamais saisie) : precise = au moins un descripteur du vocabulaire, ou signal O / S ; vague = jugement nu (« délicieux », « good flavor », « tasty »). Le vague compte pour la présence (grade, base du score) ; le +1 des trois éditeurs exige qu'au moins l'un d'eux soit précis ; une fiche qui n'a que des avis vagues plafonne à 3 (décision 2026-09-19 : garder toutes les sources, réserver l'excellence aux sources qui décrivent).",
-    "scope (facultatif, défaut cultivar) : species = la source parle de l'espèce (Wikipédia C. pubescens, accessions INIA de rocoto) · lineage = d'un type ou d'une lignée (bird's eye pour Thai Hot, New Mexico chile pour Anaheim). Ces observations comptent pour le grade et la base du score, jamais pour le +1 des trois éditeurs, qui exige des sources parlant de ce cultivar. Un score hérité par filiation est plafonné à 4 (décision 2026-09-19)."
+    "scope (facultatif, défaut cultivar) : species = la source parle de l'espèce (Wikipédia C. pubescens, accessions INIA de rocoto) · lineage = d'un type ou d'une lignée (bird's eye pour Thai Hot, New Mexico chile pour Anaheim). Ces observations comptent pour le grade et la base du score, jamais pour le +1 des trois éditeurs, qui exige des sources parlant de ce cultivar. Un score hérité par filiation est plafonné à 4 (décision 2026-09-19).",
+    "Radars INIA (panel QDA, échelle 0-10) : une accession est positive (+) seulement si au moins un descripteur atteint 6 (amarillo dulce 7, charapita manzana 7, limo pimiento/hierba 6) ; un profil plat (tout ≤ 5 : ayuyo, largo, panca, rocotos) est neutre (0) — mesuré, mais sans dominante à annoncer. Règle du 2026-09-19."
   ],
   "enums": {
     "signal": [
@@ -1248,6 +1249,46 @@
       "publisher": "Slow Food Foundation (Ark of Taste)",
       "rights": "réutilisable sans modification, non commercial, citer la source",
       "sellsSeeds": false
+    },
+    {
+      "id": "interempresas-gernika",
+      "url": "https://www.interempresas.net/Distribucion-Hortofruticola/Articulos/78217-Pimiento-de-Gernika-(%27Gernikako-Piperra%27).html",
+      "type": "press",
+      "publisher": "Interempresas (Víctor Comas, 2012)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "pepperscale-7-pot",
+      "url": "https://www.pepperscale.com/7-pot-pepper/",
+      "type": "editorial",
+      "publisher": "PepperScale",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "pepperscale-dorset-naga",
+      "url": "https://www.pepperscale.com/dorset-naga/",
+      "type": "editorial",
+      "publisher": "PepperScale",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "pepperscale-cherry-bomb",
+      "url": "https://www.pepperscale.com/cherry-bomb-pepper/",
+      "type": "editorial",
+      "publisher": "PepperScale",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "pepperscale-ghost",
+      "url": "https://www.pepperscale.com/ghost-pepper/",
+      "type": "editorial",
+      "publisher": "PepperScale",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
     }
   ],
   "observations": [
@@ -2205,14 +2246,14 @@
       "cultivarId": "rocoto-canario",
       "sourceId": "inia-2016",
       "signal": "S",
-      "polarity": "+",
+      "polarity": "0",
       "independent": true,
       "descriptors": [
         "sweet",
         "vegetal"
       ],
       "quote": "Rocoto amarillo (C. pubescens) 45-Villa Rica … 2 300 SHU fruto fresco … perfil sensorial p. 128",
-      "limits": "radar p. 129 lu en image (rocoto amarillo 45-Villa Rica) : dulce ≈ 5, pimiento ≈ 5, frutal/hierba/manzana ≈ 4, orégano ≈ 2 ; rocoto rojo p. 131 plus bas (dulce/pimiento/hierba ≈ 4) ; accessions de Villa Rica, pas le cultivar Canario",
+      "limits": "radar p. 129 lu en image (rocoto amarillo 45-Villa Rica) : dulce ≈ 5, pimiento ≈ 5, frutal/hierba/manzana ≈ 4, orégano ≈ 2 ; rocoto rojo p. 131 plus bas (dulce/pimiento/hierba ≈ 4) ; accessions de Villa Rica, pas le cultivar Canario ; aucun descripteur ≥ 6 sur le radar : profil mesuré mais sans dominante, polarité neutre",
       "verified": true,
       "reviewedOn": "2026-09-19",
       "form": "fresh",
@@ -4180,6 +4221,154 @@
       "verified": true,
       "reviewedOn": "2026-09-19",
       "scope": "lineage"
+    },
+    {
+      "id": "obs-taste-aji-ayuyo-inia",
+      "cultivarId": "aji-ayuyo",
+      "sourceId": "inia-2016",
+      "signal": "S",
+      "polarity": "0",
+      "independent": true,
+      "form": "fresh",
+      "descriptors": [
+        "sweet",
+        "vegetal"
+      ],
+      "quote": "AJÍ AYUYO Capsicum chinense 97-PER 007038 (Huaral) … 4 800 SHU fruto fresco",
+      "limits": "radar p. 33 lu en image : dulce ≈ 5, hierba ≈ 5, acidez/pimiento/frutal ≈ 4,5, tomate/cítrico/manzana ≈ 4 — profil plat, doux-herbacé ; aucun descripteur ≥ 6 sur le radar : profil mesuré mais sans dominante, polarité neutre",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-largo-inia",
+      "cultivarId": "aji-largo",
+      "sourceId": "inia-2016",
+      "signal": "S",
+      "polarity": "0",
+      "independent": true,
+      "form": "fresh",
+      "descriptors": [
+        "sweet",
+        "vegetal"
+      ],
+      "quote": "AJÍ LARGO Capsicum baccatum 206-PER 017699 (Huaral) … 3 500 SHU fruto fresco",
+      "limits": "radar p. 45 lu en image : dulce ≈ 5, pimiento ≈ 5, frutal/manzana ≈ 4,5, hierba/cítrico/tomate/acidez ≈ 4 ; aucun descripteur ≥ 6 sur le radar : profil mesuré mais sans dominante, polarité neutre",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-panca-inia",
+      "cultivarId": "aji-panca",
+      "sourceId": "inia-2016",
+      "signal": "S",
+      "polarity": "0",
+      "independent": true,
+      "form": "dried",
+      "descriptors": [],
+      "quote": "AJÍ PANCA Capsicum chinense 354-PER 017847 (Huaral, fresco) 1 500 SHU ; 48-ICA (fresco) 1 800 SHU ; 49-ICA (seco)",
+      "limits": "radars p. 59 (frais : tout ≤ 4,5, dulce ≈ 2) et p. 115 (séché : dulce ≈ 4, frutal ≈ 4, le reste ≤ 3,5) : profil bas sur les dix descripteurs du panel — le fumé/raisin du panca n'est pas un axe du panel ; polarité neutre",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-amarillo-inia-escabeche",
+      "cultivarId": "aji-amarillo",
+      "sourceId": "inia-2016",
+      "signal": "S",
+      "polarity": "+",
+      "independent": true,
+      "form": "fresh",
+      "variant": "escabeche (Huaral)",
+      "descriptors": [
+        "sweet"
+      ],
+      "quote": "AJÍ ESCABECHE Capsicum baccatum 193-PER 017686 (Huaral) … 5 000 SHU fruto fresco",
+      "limits": "radar p. 43 lu en image : dulce ≈ 5, pimiento/frutal/hierba/tomate ≈ 4,5 — confirme le « sucré d'abord » de l'accession de Chincha ; même source que obs-taste-aji-amarillo-inia (ne change pas le nombre d'éditeurs)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-gernika-interempresas",
+      "cultivarId": "gernika",
+      "sourceId": "interempresas-gernika",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "form": "green",
+      "descriptors": [],
+      "quote": "su excelente sabor y finura han cautivado los paladares más exigentes … recolectándose el pimiento en verde y en estado muy tierno para su consumo en frito … referencia para la alta restauración de toda España",
+      "limits": "article de presse sur l'IGP (2012) ; le pliego de condiciones (Euskadi, MAPA) n'a pas été lu — signal O non attribué",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-7-pot-yellow-pepperscale",
+      "cultivarId": "7-pot-yellow",
+      "sourceId": "pepperscale-7-pot",
+      "signal": "E",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "scope": "lineage",
+      "descriptors": [
+        "fruity",
+        "nutty",
+        "tropical"
+      ],
+      "quote": "It's fruity like a habanero pepper with a hint of nuttiness too … a delicious Caribbean-like tropical flavor",
+      "limits": "page sur le 7 Pot en général (rouge, Yellow, Douglah, Brain Strain…)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-dorset-naga-pepperscale",
+      "cultivarId": "dorset-naga",
+      "sourceId": "pepperscale-dorset-naga",
+      "signal": "E",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [
+        "sweet",
+        "floral",
+        "fruity"
+      ],
+      "quote": "It's a sweet pepper (like the ghost pepper) with a floral fruitiness",
+      "limits": "Sea Spring Seeds (Michaud), sélection de Naga Morich",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-cherry-bomb-pepperscale",
+      "cultivarId": "cherry-bomb",
+      "sourceId": "pepperscale-cherry-bomb",
+      "signal": "E",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [
+        "sweet"
+      ],
+      "quote": "There's a sweetness to Cherry Bomb peppers that's quite delectable. It pairs well with cheeses and savory meats",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-bhut-jolokia-pepperscale",
+      "cultivarId": "bhut-jolokia",
+      "sourceId": "pepperscale-ghost",
+      "signal": "E",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [
+        "sweet",
+        "fruity",
+        "smoky"
+      ],
+      "quote": "They have a sweet, fruity flavor typical of many super-hot peppers, but underneath it is a light smokiness as well",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
     }
   ],
   "lineageFallbacks": [

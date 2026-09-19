@@ -125,7 +125,7 @@ function derive(cultivarId, obs) {
   });
 
   let caveat = null;
-  if (grade === 'E') caveat = 'aucune source indépendante lue : non noté';
+  if (grade === 'E') caveat = usable.length ? `${usable.length} source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté` : 'aucune source indépendante lue : non noté';
   else if (grade === 'D') caveat = 'seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine';
   else if (grade === 'C' && !positive.length) caveat = `un seul avis indépendant, négatif (${[...publishers(indepNeg)][0]})`;
   else if (grade === 'C') caveat = `une seule source indépendante (${[...publishers(indepPos)][0]}) ; pas de panel ni d'appellation`;
