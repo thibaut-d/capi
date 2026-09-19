@@ -177,8 +177,17 @@ preuves par un script, avec un **grade** (état de la documentation, A-E) et une
 - **Force (`heat`)** : pas de fichier de preuves — le score est une tranche de `chili.scovilleShu`
   et la fourchette SHU s'affiche à côté ; mesuré vs annoncé se dit dans les détails.
 - **Note personnelle** de l'utilisateur, séparée de la note catalogue : hors MVP.
-- Précocité, facilité, productivité, petit pot gardent pour l'instant la saisie avec `why` ; ils
-  suivront le même schéma, chacun avec son fichier de preuves.
+- **Précocité** (`scores.earliness`, 2026-09-19) : même mécanique, deuxième axe — définition
+  « jours entre la plantation et le premier fruit mûr », chaque source garde son chiffre et sa base
+  (semis / plantation, vert / mûr), conversions fixes et marquées (−60 j semis→plantation, +20 j
+  vert→mûr), médiane des sources indépendantes sinon des vendeurs (« annoncé », grade D), bandes
+  ≤ 65 / 80 / 95 / 110 j → 5 … 1 ; chiffres douteux gardés au dossier mais écartés ; données dans
+  [earliness-evidence.json](earliness-evidence.json), règle dans [earliness-notes.md](earliness-notes.md),
+  bloc `evidence.earliness` (`grade`, `days`, `spread`, `vendorOnly`, `observations`, `caveat`).
+  `traits.maturationDays` reste le chiffre affiché ; il est désormais rempli depuis `days` du
+  fichier généré, base `transplant`.
+- Facilité, productivité, petit pot gardent pour l'instant la saisie avec `why` ; ils suivront le
+  même schéma (chantier 4 du TODO), le moteur commun `scripts/lib/evidence-engine.mjs` étant en place.
 
 ## 4. Le modèle de données
 

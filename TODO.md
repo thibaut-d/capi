@@ -287,7 +287,10 @@ revus une fois après la première passe Reddit.
 - Codex n'intervient que pour Reddit et les images ; la collecte est faite par Claude Code.
 
 **Axes à traiter, et ce qui existe déjà.**
-1. [ ] **Précocité** (`earliness`) — le plus objectif : jours à maturité depuis semis ou repiquage,
+1. [~] **Précocité** (`earliness`) — axe ouvert le 2026-09-19 : `earliness-evidence.json` (39
+   observations reprises des `sources.md`, 32 fiches + 11 rocotos par filiation), script, notes,
+   ancres QuickFire 5 / Pot-a-Peño 5 / rocoto Manzano 1 ; presque tout est « annoncé » (vendeurs) —
+   reste la collecte indépendante (lauréats AAS, essais, growlogs datés). Le plus objectif : jours à maturité depuis semis ou repiquage,
    avec la base (semis / repiquage / floraison) toujours dite ; sources : essais AAS et RHS,
    semenciers (chiffres à confronter entre eux), observations de cultivateurs datées. Des chiffres
    sont déjà dans les `sources.md` (Hungarian Hot Wax 58-83 j, QuickFire 65 j, Pot-a-Peño 45-65 j).
@@ -309,7 +312,7 @@ revus une fois après la première passe Reddit.
 
 **Étapes.**
 1. [ ] Finir la passe de données goût (chantier 3, étapes 4-6) et revoir ses seuils une fois.
-2. [ ] Généraliser le script : un moteur commun (validation, grade, ancres, tableau généré) et une
-   règle par axe, plutôt que cinq copies.
+2. [x] Moteur commun `scripts/lib/evidence-engine.mjs` (validation, grade, ancres, filiation, tableau
+   généré) ; `build-taste-scores.mjs` et `build-earliness-scores.mjs` ne portent que leur règle.
 3. [ ] Un axe à la fois, dans l'ordre ci-dessus : définition en une phrase, types de sources,
    règle, ancres, puis collecte.

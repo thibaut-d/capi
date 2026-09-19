@@ -1,0 +1,992 @@
+{
+  "axis": "EARLINESS",
+  "title": {
+    "fr": "Précocité : combien de jours entre la plantation et le premier fruit mûr"
+  },
+  "version": 1,
+  "updated": "2026-09-19",
+  "status": "exploratory",
+  "notes": "docs/content/earliness-notes.md",
+  "sourceSheets": "sources/guide/varietes/<slug>/sources.md",
+  "derived": "docs/content/earliness-scores.json (généré par scripts/build-earliness-scores.mjs, jamais édité à la main)",
+  "definition": {
+    "fr": "Précocité = nombre de jours entre la plantation (repiquage) et le premier fruit mûr, en conditions normales. Une seule base pour toutes les fiches ; chaque source garde son chiffre et sa base, le script convertit."
+  },
+  "rules": [
+    "Une observation = une source lue, une variété, un chiffre (days, ou daysMin + daysMax) avec sa base (from : sowing | transplant | unspecified ; to : green | ripe | harvest = « jours à la récolte » sans précision), ou à défaut une tendance (early | mid | late). Citation ≤ 400 caractères. Rien n'est refusé pour imprécision : base absente → unspecified / harvest, signalée.",
+    "Normalisation vers plantation → mûr (décision 2026-09-19) : from sowing → −60 j ; to green → +20 j ; harvest → +0 avec la réserve « base non dite ». Une valeur convertie est marquée dans conversions ; une fourchette compte par son milieu.",
+    "Valeur retenue = médiane des chiffres normalisés des sources indépendantes ; s'il n'y en a aucune, médiane des vendeurs, label suffixé « (annoncé) », grade D — les chiffres de vendeurs sont utiles mais optimistes.",
+    "Bandes (jours plantation → mûr) : ≤ 65 → 5 Très précoce · 66-80 → 4 Précoce · 81-95 → 3 Mi-saison · 96-110 → 2 Tardif · > 110 → 1 Très tardif.",
+    "grade = état de la documentation : A = un essai officiel (O : AAS, RHS) ou une étude (S) chiffrés · B = ≥ 2 éditeurs indépendants chiffrés · C = un seul · D = vendeurs seuls, ou tendance sans chiffre · E = rien.",
+    "signal : O essai officiel · S étude / thèse · P institution, encyclopédie, patrimoine · E site spécialisé · G cultivateur avec dates · V semencier (jamais indépendant).",
+    "caveat (dérivé) : source unique, vendeurs seuls, écart > 15 j entre sources (« de X à Y j selon les sources »), conversions appliquées, base non dite.",
+    "Les ancres fixent le score attendu de variétés de référence ; le script échoue si une ancre bouge. Filiation (lineageFallbacks) : score hérité, plafonné à 4.",
+    "verified = la page a été ouverte et lue par un agent de ce dépôt ; les chiffres relevés par une session précédente dans le sources.md de la variété sont repris avec la mention « (résumé de la fiche) » dans la citation.",
+    "doubtful (saisi, avec la raison dans limits) : un chiffre incohérent avec les autres sources ou avec une base ambiguë est gardé au dossier mais écarté de la médiane, et la réserve le dit. Le script écarte aussi tout chiffre < 40 j après conversion. Un 5 obtenu par conversion depuis le semis est plafonné à 4 (décision 2026-09-19)."
+  ],
+  "enums": {
+    "signal": [
+      "O",
+      "S",
+      "P",
+      "E",
+      "G",
+      "V"
+    ],
+    "from": [
+      "sowing",
+      "transplant",
+      "unspecified"
+    ],
+    "to": [
+      "green",
+      "ripe",
+      "harvest"
+    ],
+    "tendency": [
+      "early",
+      "mid",
+      "late"
+    ],
+    "grade": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "scope": [
+      "cultivar",
+      "species",
+      "lineage"
+    ],
+    "sourceType": [
+      "official",
+      "paper",
+      "book",
+      "heritage",
+      "encyclopedia",
+      "institution",
+      "editorial",
+      "blog",
+      "forum",
+      "seedVendor",
+      "press"
+    ]
+  },
+  "anchors": [
+    {
+      "cultivarId": "quickfire",
+      "expectedScore": 5,
+      "decided": "2026-09-19",
+      "why": "jury AAS : 50 j après plantation — la référence du très précoce"
+    },
+    {
+      "cultivarId": "jalapeno-pot-a-peno",
+      "expectedScore": 5,
+      "decided": "2026-09-19",
+      "why": "jury AAS : 60-65 j au rouge après plantation → 63 j, sous la barre des 65 : un jalapeño très précoce (ancre posée à 5 après le premier calcul, 2026-09-19)"
+    },
+    {
+      "cultivarId": "rocoto-manzano",
+      "expectedScore": 1,
+      "decided": "2026-09-19",
+      "why": "étude Chapingo 2025 : 230 j après repiquage — la référence du très tardif"
+    }
+  ],
+  "sources": [
+    {
+      "id": "aas-quickfire",
+      "url": "https://all-americaselections.org/product/pepper-quickfire/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "aas-pot-a-peno",
+      "url": "https://all-americaselections.org/product/pepper-pot-a-peno/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "rhs-chilli-trial-2023",
+      "url": "https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/chilli-peppers",
+      "type": "institution",
+      "publisher": "RHS (essai variétal 2023)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "rfm-2025-reynolito",
+      "url": "https://doi.org/10.35196/rfm.2025.1.93",
+      "type": "paper",
+      "publisher": "Revista Fitotecnia Mexicana (Chapingo), 2025",
+      "rights": "accès libre, inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-poblano",
+      "url": "https://en.wikipedia.org/wiki/Poblano",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-bishops-crown",
+      "url": "https://en.wikipedia.org/wiki/Bishop%27s_crown",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "ark-charapita",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/charapita-pepper/",
+      "type": "heritage",
+      "publisher": "Slow Food Foundation (Ark of Taste)",
+      "rights": "réutilisable sans modification, non commercial, citer la source",
+      "sellsSeeds": false
+    },
+    {
+      "id": "ark-jimmy-nardello",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/jimmy-nardellos-sweet-italian-frying-pepper/",
+      "type": "heritage",
+      "publisher": "Slow Food Foundation (Ark of Taste)",
+      "rights": "réutilisable sans modification, non commercial, citer la source",
+      "sellsSeeds": false
+    },
+    {
+      "id": "peppergeek-black-pearl",
+      "url": "https://peppergeek.com/black-pearl-pepper/",
+      "type": "editorial",
+      "publisher": "Pepper Geek",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "tozer-quickfire",
+      "url": "https://www.tozerseeds.com/product/chilli-pepper-quickfire/",
+      "type": "seedVendor",
+      "publisher": "Tozer Seeds (obtenteur)",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-aji-delight",
+      "url": "https://fataliiseeds.net/product/aji-delight/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-aji-mango",
+      "url": "https://fataliiseeds.net/product/aji-mango/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-bangalore",
+      "url": "https://fataliiseeds.net/product/bangalore-whippets-tail/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-buena-mulata",
+      "url": "https://fataliiseeds.net/product/buena_mulata/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-scotch-bonnet-safi",
+      "url": "https://fataliiseeds.net/product/scotch-bonnet-safi/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-trepadeira",
+      "url": "https://fataliiseeds.net/product/trepadeira-werner/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "truelove-aleppo",
+      "url": "https://trueloveseeds.com/products/aleppo-pepper",
+      "type": "seedVendor",
+      "publisher": "Truelove Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "pepperjoe-alma",
+      "url": "https://pepperjoe.com/products/alma-paprika",
+      "type": "seedVendor",
+      "publisher": "Pepper Joe's",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "renees-bulgarian-carrot",
+      "url": "https://www.reneesgarden.com/products/bulgarian-carrot",
+      "type": "seedVendor",
+      "publisher": "Renee's Garden",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "kokopelli-bulgarian-carrot",
+      "url": "https://kokopelli-semences.com/en/p/bulgarian-carrot-very-strong-mid-season-pepper",
+      "type": "seedVendor",
+      "publisher": "Association Kokopelli",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "kokopelli-corno-di-toro",
+      "url": "https://kokopelli-semences.com/en/p/corno-di-toro-rosso-sweet-bell-pepper-mid-season-pepper",
+      "type": "seedVendor",
+      "publisher": "Association Kokopelli",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "tummelsta-corbaci",
+      "url": "https://tummelstachili.com/capsicum-annuum/corbaci/",
+      "type": "seedVendor",
+      "publisher": "Tummelsta Chili",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "tummelsta-nadapeno",
+      "url": "https://tummelstachili.com/capsicum-annuum/jalapeno-tam/",
+      "type": "seedVendor",
+      "publisher": "Tummelsta Chili",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "tummelsta-peachadew",
+      "url": "https://tummelstachili.com/product/peachadew/",
+      "type": "seedVendor",
+      "publisher": "Tummelsta Chili",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "semaille-de-bresse",
+      "url": "https://www.semaille.com/fr/piment-fort/826-piment-de-la-bresse-5415166011183.html",
+      "type": "seedVendor",
+      "publisher": "Semailles",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "pepperseeds-gabi",
+      "url": "https://pepperseeds.eu/gabi-hot-wax/",
+      "type": "seedVendor",
+      "publisher": "Pepperseeds.eu",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "row7-habanada",
+      "url": "https://www.row7seeds.com/products/habanada-pepper",
+      "type": "seedVendor",
+      "publisher": "Row 7 Seed Company",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "harris-hot-portugal",
+      "url": "https://www.harrisseeds.com/products/00670-pepper-hot-portugal",
+      "type": "seedVendor",
+      "publisher": "Harris Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "trueleaf-hot-portugal",
+      "url": "https://trueleafmarket.com/products/pepper-seeds-hot-hot-portugal-organic",
+      "type": "seedVendor",
+      "publisher": "True Leaf Market",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "johnnys-hhw",
+      "url": "https://www.johnnyseeds.com/vegetables/peppers/hot-peppers/hungarian-hot-wax-organic-pepper-seed-3092G.html",
+      "type": "seedVendor",
+      "publisher": "Johnny's Selected Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fedco-hhw",
+      "url": "https://fedcoseeds.com/seeds/hungarian-hot-wax-hot-pepper-3837",
+      "type": "seedVendor",
+      "publisher": "Fedco Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "impecta-koral",
+      "url": "https://www.impecta.se/froer/gronsaker/korsbarspaprika-koral",
+      "type": "seedVendor",
+      "publisher": "Impecta Fröhandel",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "originalgarden-koral",
+      "url": "https://theoriginalgarden.com/p/seeds/vegetables/fruit-vegetables/capsicum-annuum-chilli-pepper-koral",
+      "type": "seedVendor",
+      "publisher": "The Original Garden",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "rareseeds-manganji",
+      "url": "https://www.rareseeds.com/pepper-sweet-manganji",
+      "type": "seedVendor",
+      "publisher": "Baker Creek Heirloom Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "tradewinds-piquillo",
+      "url": "https://www.tradewindsfruit.com/piquillo-pepper-seeds",
+      "type": "seedVendor",
+      "publisher": "Tradewinds Fruit",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "cpi-poblano",
+      "url": "https://chilepepperinstitute.ecwid.com/Poblano-p616747130",
+      "type": "seedVendor",
+      "publisher": "Chile Pepper Institute (boutique)",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "sowdiverse-rawit",
+      "url": "https://sowdiverse.ie/products/rawit-chilli-pepper-heirloom",
+      "type": "seedVendor",
+      "publisher": "Sow Diverse",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "reddragon-urfa",
+      "url": "https://www.reddragonseeds.co.uk/shop/urfa-biber-seeds/",
+      "type": "seedVendor",
+      "publisher": "Red Dragon Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "chillichump-kashmiri",
+      "url": "https://chillichumpseeds.com/product/kashmiri-mirch/",
+      "type": "seedVendor",
+      "publisher": "ChilliChump Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    }
+  ],
+  "observations": [
+    {
+      "id": "obs-earl-quickfire-aas",
+      "cultivarId": "quickfire",
+      "sourceId": "aas-quickfire",
+      "signal": "O",
+      "independent": true,
+      "days": 50,
+      "from": "transplant",
+      "to": "harvest",
+      "quote": "65 days from seed; 50 days from transplant",
+      "limits": "jury AAS 2022 ; « mature fruit » dans les commentaires des juges",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-quickfire-tozer",
+      "cultivarId": "quickfire",
+      "sourceId": "tozer-quickfire",
+      "signal": "V",
+      "independent": false,
+      "days": 50,
+      "from": "sowing",
+      "to": "harvest",
+      "quote": "récolte possible dès 50 jours après semis (résumé de la fiche Tozer)",
+      "limits": "obtenteur ; 50 j depuis le semis contredit l'AAS (65 j semis / 50 j plantation) — la conversion donne −10 j, aberrant",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "doubtful": true
+    },
+    {
+      "id": "obs-earl-pot-a-peno-aas",
+      "cultivarId": "jalapeno-pot-a-peno",
+      "sourceId": "aas-pot-a-peno",
+      "signal": "O",
+      "independent": true,
+      "daysMin": 60,
+      "daysMax": 65,
+      "from": "transplant",
+      "to": "ripe",
+      "quote": "Days to harvest: 45-50 days (green fruit); 60-65 days (red fruit)",
+      "limits": "jury AAS 2021 ; la base « from transplant » est la convention AAS",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-hhw-rhs",
+      "cultivarId": "hungarian-hot-wax",
+      "sourceId": "rhs-chilli-trial-2023",
+      "signal": "P",
+      "independent": true,
+      "tendency": "early",
+      "quote": "Early variety with excellent yield of good-sized fruit that is held well",
+      "limits": "essai RHS 2023, pas de chiffre",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-rocoto-manzano-rfm",
+      "cultivarId": "rocoto-manzano",
+      "sourceId": "rfm-2025-reynolito",
+      "signal": "S",
+      "independent": true,
+      "days": 230,
+      "from": "transplant",
+      "to": "ripe",
+      "quote": "floraison 121 j, fruit mûr 230 j après repiquage (variété Reynolito, Chapingo)",
+      "limits": "variété Reynolito, zones tempérées du Mexique ; cycle typique du pubescens",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-poblano-wiki",
+      "cultivarId": "poblano-ancho",
+      "sourceId": "wiki-poblano",
+      "signal": "P",
+      "independent": true,
+      "days": 200,
+      "from": "sowing",
+      "to": "ripe",
+      "quote": "Poblanos require approximately 200 days from seed to maturity",
+      "limits": "200 j depuis le semis (≈ 140 j après plantation) est très au-dessus de tous les semenciers (65 j vert) et sans source dans l'article : écarté de la médiane, gardé au dossier",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "doubtful": true
+    },
+    {
+      "id": "obs-earl-poblano-cpi",
+      "cultivarId": "poblano-ancho",
+      "sourceId": "cpi-poblano",
+      "signal": "V",
+      "independent": false,
+      "days": 65,
+      "from": "transplant",
+      "to": "green",
+      "quote": "Matures in approximately 65 days … typically harvested while green",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-bishops-crown-wiki",
+      "cultivarId": "bishops-crown",
+      "sourceId": "wiki-bishops-crown",
+      "signal": "P",
+      "independent": true,
+      "daysMin": 90,
+      "daysMax": 100,
+      "to": "ripe",
+      "quote": "The peppers mature from pale green to red within 90-100 days",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-charapita-ark",
+      "cultivarId": "aji-charapita",
+      "sourceId": "ark-charapita",
+      "signal": "P",
+      "independent": true,
+      "daysMin": 60,
+      "daysMax": 120,
+      "from": "transplant",
+      "to": "harvest",
+      "quote": "produces fruit 60-120 days after transplanting",
+      "limits": "fourchette très large",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-jimmy-nardello-ark",
+      "cultivarId": "jimmy-nardello",
+      "sourceId": "ark-jimmy-nardello",
+      "signal": "P",
+      "independent": true,
+      "daysMin": 80,
+      "daysMax": 90,
+      "to": "ripe",
+      "quote": "It matures in 80-90 days",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-black-pearl-peppergeek",
+      "cultivarId": "black-pearl",
+      "sourceId": "peppergeek-black-pearl",
+      "signal": "E",
+      "independent": true,
+      "days": 100,
+      "to": "ripe",
+      "quote": "take 100 days or longer (cité dans la fiche source)",
+      "limits": "cité de seconde main dans le sources.md, à relire sur la page",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-aji-delight-fatalii",
+      "cultivarId": "aji-delight",
+      "sourceId": "fatalii-aji-delight",
+      "signal": "V",
+      "independent": false,
+      "daysMin": 80,
+      "daysMax": 85,
+      "to": "ripe",
+      "quote": "80–85 jours à maturité (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-aji-mango-fatalii",
+      "cultivarId": "aji-mango",
+      "sourceId": "fatalii-aji-mango",
+      "signal": "V",
+      "independent": false,
+      "daysMin": 80,
+      "daysMax": 90,
+      "from": "transplant",
+      "to": "ripe",
+      "quote": "80–90 jours à maturité depuis le repiquage (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-bangalore-fatalii",
+      "cultivarId": "bangalore-whippet-s-tail",
+      "sourceId": "fatalii-bangalore",
+      "signal": "V",
+      "independent": false,
+      "daysMin": 70,
+      "daysMax": 90,
+      "to": "ripe",
+      "quote": "maturité environ 70–90 jours (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-buena-mulata-fatalii",
+      "cultivarId": "buena-mulata",
+      "sourceId": "fatalii-buena-mulata",
+      "signal": "V",
+      "independent": false,
+      "daysMin": 75,
+      "daysMax": 80,
+      "to": "ripe",
+      "quote": "quick to ripen, ≈ 75–80 jours",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-scotch-bonnet-fatalii",
+      "cultivarId": "scotch-bonnet",
+      "sourceId": "fatalii-scotch-bonnet-safi",
+      "signal": "V",
+      "independent": false,
+      "daysMin": 90,
+      "daysMax": 120,
+      "to": "ripe",
+      "variant": "Safi",
+      "quote": "matures in 90-120 days",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-trepadeira-fatalii",
+      "cultivarId": "trepadeira-werner",
+      "sourceId": "fatalii-trepadeira",
+      "signal": "V",
+      "independent": false,
+      "days": 100,
+      "to": "ripe",
+      "quote": "cycle d'environ 100 jours jusqu'à maturité (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-aleppo-truelove",
+      "cultivarId": "aleppo-halaby",
+      "sourceId": "truelove-aleppo",
+      "signal": "V",
+      "independent": false,
+      "daysMin": 80,
+      "daysMax": 90,
+      "to": "ripe",
+      "quote": "80-90 days to reach full red color",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-alma-pepperjoe",
+      "cultivarId": "alma-paprika",
+      "sourceId": "pepperjoe-alma",
+      "signal": "V",
+      "independent": false,
+      "daysMin": 70,
+      "daysMax": 79,
+      "to": "harvest",
+      "quote": "70-79 jours (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-bulgarian-carrot-renees",
+      "cultivarId": "bulgarian-carrot",
+      "sourceId": "renees-bulgarian-carrot",
+      "signal": "V",
+      "independent": false,
+      "days": 66,
+      "from": "transplant",
+      "to": "ripe",
+      "quote": "66 jours après repiquage (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-bulgarian-carrot-kokopelli",
+      "cultivarId": "bulgarian-carrot",
+      "sourceId": "kokopelli-bulgarian-carrot",
+      "signal": "V",
+      "independent": false,
+      "tendency": "mid",
+      "quote": "mid-season pepper (titre de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-corno-di-toro-kokopelli",
+      "cultivarId": "corno-di-toro",
+      "sourceId": "kokopelli-corno-di-toro",
+      "signal": "V",
+      "independent": false,
+      "tendency": "mid",
+      "quote": "Mid-Season",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-corbaci-tummelsta",
+      "cultivarId": "corbaci",
+      "sourceId": "tummelsta-corbaci",
+      "signal": "V",
+      "independent": false,
+      "days": 75,
+      "to": "harvest",
+      "quote": "75 days",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-nadapeno-tummelsta",
+      "cultivarId": "nadapeno",
+      "sourceId": "tummelsta-nadapeno",
+      "signal": "V",
+      "independent": false,
+      "days": 70,
+      "to": "harvest",
+      "quote": "70 days",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-peppapeach-tummelsta",
+      "cultivarId": "peppapeach",
+      "sourceId": "tummelsta-peachadew",
+      "signal": "V",
+      "independent": false,
+      "daysMin": 75,
+      "daysMax": 90,
+      "to": "harvest",
+      "quote": "75–90 jours (résumé de la fiche Peachadew)",
+      "limits": "fiche « Peachadew » = Peppapeach chez Tummelsta",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-de-bresse-semaille",
+      "cultivarId": "de-bresse",
+      "sourceId": "semaille-de-bresse",
+      "signal": "V",
+      "independent": false,
+      "daysMin": 100,
+      "daysMax": 130,
+      "from": "sowing",
+      "to": "ripe",
+      "quote": "100-130 jours de culture (depuis le semis)",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "doubtful": true,
+      "limits": "« 100-130 jours de culture » : si c'est depuis le semis, la conversion donne 55 j après plantation, incompatible avec le « mi-saison » de Kokopelli ; base ambiguë, écarté de la médiane"
+    },
+    {
+      "id": "obs-earl-gabi-pepperseeds",
+      "cultivarId": "gabi-hot-wax",
+      "sourceId": "pepperseeds-gabi",
+      "signal": "V",
+      "independent": false,
+      "days": 75,
+      "from": "transplant",
+      "to": "harvest",
+      "quote": "≈ 75 jours du rempotage à la récolte (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-habanada-row7",
+      "cultivarId": "habanada",
+      "sourceId": "row7-habanada",
+      "signal": "V",
+      "independent": false,
+      "days": 100,
+      "to": "ripe",
+      "quote": "maturité 100 jours (70 jours pour les fruits verts) (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-hot-portugal-harris",
+      "cultivarId": "hot-portugal",
+      "sourceId": "harris-hot-portugal",
+      "signal": "V",
+      "independent": false,
+      "days": 70,
+      "to": "harvest",
+      "quote": "70 jours (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-hot-portugal-trueleaf",
+      "cultivarId": "hot-portugal",
+      "sourceId": "trueleaf-hot-portugal",
+      "signal": "V",
+      "independent": false,
+      "daysMin": 60,
+      "daysMax": 85,
+      "to": "harvest",
+      "quote": "60-85 jours (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-hhw-johnnys",
+      "cultivarId": "hungarian-hot-wax",
+      "sourceId": "johnnys-hhw",
+      "signal": "V",
+      "independent": false,
+      "days": 83,
+      "from": "transplant",
+      "to": "ripe",
+      "quote": "58 jours au stade jaune pâle, 83 jours au rouge depuis le repiquage (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-hhw-fedco",
+      "cultivarId": "hungarian-hot-wax",
+      "sourceId": "fedco-hhw",
+      "signal": "V",
+      "independent": false,
+      "days": 68,
+      "to": "harvest",
+      "quote": "68 jours (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-koral-impecta",
+      "cultivarId": "koral",
+      "sourceId": "impecta-koral",
+      "signal": "V",
+      "independent": false,
+      "days": 60,
+      "to": "harvest",
+      "quote": "60 jours (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-koral-originalgarden",
+      "cultivarId": "koral",
+      "sourceId": "originalgarden-koral",
+      "signal": "V",
+      "independent": false,
+      "daysMin": 70,
+      "daysMax": 90,
+      "to": "harvest",
+      "quote": "70-90 jours (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-manganji-rareseeds",
+      "cultivarId": "manganji",
+      "sourceId": "rareseeds-manganji",
+      "signal": "V",
+      "independent": false,
+      "daysMin": 80,
+      "daysMax": 90,
+      "to": "harvest",
+      "quote": "80-90 jours (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-piquillo-tradewinds",
+      "cultivarId": "piquillo-de-lodosa",
+      "sourceId": "tradewinds-piquillo",
+      "signal": "V",
+      "independent": false,
+      "days": 85,
+      "to": "ripe",
+      "quote": "matures in 85 days",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-rawit-sowdiverse",
+      "cultivarId": "rawit",
+      "sourceId": "sowdiverse-rawit",
+      "signal": "V",
+      "independent": false,
+      "daysMin": 70,
+      "daysMax": 80,
+      "to": "harvest",
+      "quote": "70–80 jours (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-urfa-reddragon",
+      "cultivarId": "urfa-biber",
+      "sourceId": "reddragon-urfa",
+      "signal": "V",
+      "independent": false,
+      "daysMin": 70,
+      "daysMax": 90,
+      "to": "harvest",
+      "quote": "approximately 70-90 days",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-earl-kashmiri-chillichump",
+      "cultivarId": "kashmiri",
+      "sourceId": "chillichump-kashmiri",
+      "signal": "V",
+      "independent": false,
+      "daysMin": 120,
+      "daysMax": 180,
+      "from": "transplant",
+      "to": "ripe",
+      "quote": "floraison 90–150 jours après repiquage, fruits mûrs 2–3 mois plus tard (120–180 jours) (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    }
+  ],
+  "lineageFallbacks": [
+    {
+      "cultivarId": "rocoto-canario",
+      "fromCultivarId": "rocoto-manzano",
+      "decided": "2026-09-19",
+      "why": "cycle de l'espèce pubescens documenté sur la variété Reynolito (Chapingo)"
+    },
+    {
+      "cultivarId": "rocoto-mini-red",
+      "fromCultivarId": "rocoto-manzano",
+      "decided": "2026-09-19",
+      "why": "cycle de l'espèce pubescens documenté sur la variété Reynolito (Chapingo)"
+    },
+    {
+      "cultivarId": "rocoto-montufar",
+      "fromCultivarId": "rocoto-manzano",
+      "decided": "2026-09-19",
+      "why": "cycle de l'espèce pubescens documenté sur la variété Reynolito (Chapingo)"
+    },
+    {
+      "cultivarId": "rocoto-orange-cap-867",
+      "fromCultivarId": "rocoto-manzano",
+      "decided": "2026-09-19",
+      "why": "cycle de l'espèce pubescens documenté sur la variété Reynolito (Chapingo)"
+    },
+    {
+      "cultivarId": "rocoto-turbo-pube",
+      "fromCultivarId": "rocoto-manzano",
+      "decided": "2026-09-19",
+      "why": "cycle de l'espèce pubescens documenté sur la variété Reynolito (Chapingo)"
+    },
+    {
+      "cultivarId": "rocoto-de-seda",
+      "fromCultivarId": "rocoto-manzano",
+      "decided": "2026-09-19",
+      "why": "cycle de l'espèce pubescens documenté sur la variété Reynolito (Chapingo)"
+    },
+    {
+      "cultivarId": "rocoto-san-isidro",
+      "fromCultivarId": "rocoto-manzano",
+      "decided": "2026-09-19",
+      "why": "cycle de l'espèce pubescens documenté sur la variété Reynolito (Chapingo)"
+    },
+    {
+      "cultivarId": "rocoto-peru",
+      "fromCultivarId": "rocoto-manzano",
+      "decided": "2026-09-19",
+      "why": "cycle de l'espèce pubescens documenté sur la variété Reynolito (Chapingo)"
+    },
+    {
+      "cultivarId": "rocoto-m2",
+      "fromCultivarId": "rocoto-manzano",
+      "decided": "2026-09-19",
+      "why": "cycle de l'espèce pubescens documenté sur la variété Reynolito (Chapingo)"
+    },
+    {
+      "cultivarId": "rocoto-cap-1492",
+      "fromCultivarId": "rocoto-manzano",
+      "decided": "2026-09-19",
+      "why": "cycle de l'espèce pubescens documenté sur la variété Reynolito (Chapingo)"
+    },
+    {
+      "cultivarId": "rocoto-vasco-strain",
+      "fromCultivarId": "rocoto-manzano",
+      "decided": "2026-09-19",
+      "why": "cycle de l'espèce pubescens documenté sur la variété Reynolito (Chapingo)"
+    }
+  ]
+}
