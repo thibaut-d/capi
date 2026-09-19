@@ -60,7 +60,7 @@ a une réponse à un niveau précis ; ce tableau est la source de tout le reste.
 | Q23 | Vous ne l'avez pas ? | tous | recherche | « pas dans le catalogue » + proches, ou « connue, introuvable dans le commerce » | recherche |
 
 Ce que le tableau dit : **huit questions tiennent sur la carte** (Q1-Q7, Q9 en badge), la fiche
-longue en couvre neuf de plus, les détails servent cinq questions d'expert, la recherche deux.
+longue en couvre neuf de plus, les détails servent cinq questions d'expert (derrière des liens discrets, § 5), la recherche deux.
 Aucune question ne demande un paragraphe.
 
 ## 3. Niveau 1 — la carte
@@ -118,26 +118,33 @@ existe ; rien n'est affiché vide.
 | 13 | **Formes et proches** ◦ | vignettes | « Existe aussi en : Chocolate, Mustard, White » (formes) · « À comparer avec : 7 Pot Primo, Trinidad Moruga » (lignée, voisins) | 2 rangées |
 | 14 | **Où trouver des graines** | logos ou noms | 3 semenciers en tête (producteurs d'abord, rang de vente si connu, pays, expédie vers toi ✓) + « et 5 autres → » | 3 cartes |
 | 15 | **Clôture** | fleur ou feuille | la phrase de fin (« Plus qu'un piment, une légende ! ») | 1 phrase |
-| 16 | **Détails et sources** | — | les boutons du niveau 3 | boutons |
+| 16 | **Sources** | — | un dernier lien « Sources ›» ; les autres détails sont sous leur section | 1 lien |
 
 Longueur : 16 écrans au maximum, souvent 12. C'est plus long que les images ChatGPT (qui
 compressent tout en un) et c'est voulu : **on n'enlève pas d'information, on l'étale**.
 
 ## 5. Niveau 3 — les détails
 
-Un bouton par bloc, ouvert sous la section concernée (jamais une autre page), texte plus petit
-autorisé (lecteur averti), toujours structuré.
+**Règle de discrétion** (propriétaire, 2026-09-19) : les détails ne doivent pas se voir. Pas de
+gros boutons, pas de cartes « En savoir plus » : un **petit lien gris en fin de section**, toujours
+le même mot (« Détails ›»), même taille de texte que les microphrases, jamais de picto. Il s'ouvre
+sous la section, en place, texte plus petit autorisé (lecteur averti), se referme d'un tap. Sur la
+carte : aucun lien. Un lecteur qui n'en veut pas ne les remarque pas ; l'expert sait qu'il est
+toujours au même endroit.
 
-| Bouton | Sous | Contenu |
-| --- | --- | --- |
-| **Pourquoi ces notes ?** | Évaluations | pour chaque score : la justification (`why`), et si un chiffre la porte, le chiffre |
-| **Chiffres précis** | Évaluations, Culture | SHU en fourchette avec « mesuré HPLC » / « chiffre vendeur » / « ~ estimé » ; PPFD min ; températures nuit/jour ; jours à maturité depuis semis et depuis repiquage ; volumes |
-| **Comment le moteur a jugé** | Chez toi | la liste complète ✅ ⚠️ ❌ par critère, avec la valeur du setup et le trait de la variété |
-| **Où trouver des graines — tout** | Où trouver | tous les semenciers : rôle (obtenteur / producteur / revendeur), pays, expédie vers l'UE / le Royaume-Uni, rang dans ses meilleures ventes, date de lecture, lien ; la règle du statut (« courante = ≥ 3 semenciers ») |
-| **Stabilité et lignée** | Identité | stabilité en clair (« population fixée », « hybride F1 », « sélection en cours, F4 annoncée par Fatalii », « instable : les vendeurs le disent », « type traditionnel variable ») ; obtenteur et année ; variété propre ✓/✗ ; famille et formes ; autres noms (alias) ; doublons connus (« vendu aussi comme… ») |
-| **Preuves** | Observé, Ça résiste | chaque observation : qui, où, quand, conditions, ce qui a été vu, grade, réserve |
-| **Botanique** | Identité, Le fruit | espèce et incertitudes taxonomiques (Charapita : *chinense* ou *frutescens* ?), reproduction (autofertile, allogamie possible, auto-incompatible), synonymes botaniques |
-| **Sources** | Clôture | toutes les sources, chacune avec ce qu'elle soutient (`supports`) et ses droits |
+Pour tenir cette discrétion, **cinq liens au lieu de huit**, chacun sous une seule section :
+
+| Lien (« Détails ›») sous | Contenu |
+| --- | --- |
+| **Évaluations** | pour chaque note : la justification ; les chiffres précis qui la portent — SHU en fourchette avec « mesuré HPLC » / « chiffre vendeur » / « ~ estimé », PPFD min, températures nuit/jour, jours à maturité depuis semis et depuis repiquage, volumes |
+| **Chez toi** | la liste complète ✅ ⚠️ ❌ par critère, avec la valeur du setup et le trait de la variété |
+| **Identité** | stabilité en clair (« population fixée », « hybride F1 », « sélection en cours, F4 annoncée par Fatalii », « instable : les vendeurs le disent », « type traditionnel variable ») ; obtenteur et année ; variété propre ✓/✗ ; famille et formes ; autres noms ; doublons connus ; espèce et incertitudes taxonomiques ; reproduction (autofertile, allogamie, auto-incompatible) |
+| **Observé / Ça résiste à quoi** | chaque observation : qui, où, quand, conditions, ce qui a été vu, grade, réserve — un seul lien pour les deux sections quand elles sont contiguës |
+| **Où trouver des graines** | tous les semenciers : rôle (obtenteur / producteur / revendeur), pays, expédie vers l'UE / le Royaume-Uni, rang dans ses meilleures ventes, date de lecture, lien ; la règle du statut (« courante = ≥ 3 semenciers ») |
+
+Les **sources** ne sont pas un sixième lien : chaque bloc de détails se termine par ses sources
+(ce qu'elles soutiennent, leurs droits), et la clôture de la fiche porte un dernier « Sources ›»
+qui liste tout. Une fiche sans preuve ni setup n'a donc que **trois** liens visibles.
 
 ## 6. Trois exemples remplis à la main
 
