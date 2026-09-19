@@ -68,3 +68,34 @@ Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../
 Règles : jamais « produit en hiver » à partir d'une recommandation de vendeur ; « fruits mûrs en décembre » ≠ nouaison hivernale ; une fenêtre est un budget lumineux (orientation, heures de soleil direct, latitude, saison) — le verdict est celui du moteur pour le setup de l'utilisateur, la preuve ci-dessus est ce qu'il a le droit d'afficher comme « observé ».
 
 <!-- window-production:end -->
+
+## Axe « piments increvables » (2026-09-19)
+
+Tête d'affiche « increvable ET comestible » de la page « Les piments increvables :
+qui résiste à quoi ? » depuis le troisième passage de recherche (2026-09-19). Fiches complètes dans
+[`../../01-bases/les-piments-increvables-qui-resiste-a-quoi/sources.md`](../../01-bases/les-piments-increvables-qui-resiste-a-quoi/sources.md)
+(sections 3 et 12) et, pour la fenêtre, dans
+`../../16-environnements/produire-des-fruits-derriere-une-baie-vitree/sources.md` (obs-apache-*).
+
+## Ce que les sources soutiennent
+
+| Trait | Valeur proposée | Preuve | Grade |
+| --- | --- | --- | --- |
+| `lightNeed` | medium (produit à la fenêtre, « braucht wenig Licht ») | Fazer 2009 (Hot-Pain 2107) ; RHS « sunny windowsill » ; imacari : production continue sur fenêtre depuis octobre (hot-pain 20197) | B |
+| `coldTolerance` | medium (« kühles Wetter macht ihr nichts aus ») | Fazer 2009 | B |
+| `lowFertilityTolerance` | medium (sans engrais : jaunit mais produit) | Fazer 2009 | B |
+| `waterloggingTolerance` | medium (deux plants « abgesoffen » sous forte pluie, repartis) | Fazer 2009 — un épisode, pas un sol trempé permanent | B |
+| vent | tient (« trotzen gut dem Wind ») | Der_Tobi 2011, trois plants de jardinerie | B |
+| `smallContainer` | très bon : 1-5 L, produit tenue à 20 cm | Sea Spring Seeds ; Fazer 2009 | B/C |
+| `scores.productivity` | élevé : 20-50 fruits par plant (Fazer), 148 fruits sur trois plants au 28 juillet (Der_Tobi) | Hot-Pain 2107 | B |
+| `droughtTolerance` | **non documenté** | aucune observation d'oubli d'arrosage | — |
+| `heatTolerance` | non documenté | — | — |
+| piquant | ≈ 65 000 SHU « not tested by Sea Spring Seeds » ; 5-6/10 (Fazer) | vendeur, forum | D |
+| goût | piment ordinaire, chair fine, utilisable vert ou rouge | Sea Spring ; Fazer | C |
+
+Réserve : deux « Apache F1 » différents chez Kiepenkerl (« Balkonpaprika » et « Topfpeperoni », formes
+de fruit différentes — Der_Tobi 2011) ; le nom recouvre peut-être deux hybrides.
+
+## Photos
+
+À trouver (Commons : rechercher « Capsicum annuum Apache »).

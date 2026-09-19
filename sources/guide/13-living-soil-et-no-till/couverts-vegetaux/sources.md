@@ -84,3 +84,27 @@ Fiche complète et tableau des verdicts dans `15-pleine-terre-et-sol/plantes-com
 - [Hefner et al. 2026 — Rye mulch vs clover living mulch](https://doi.org/10.1007/s11104-026-08491-x) — *Plant and Soil* · © communiqué lu · Niveau A
   · Ce qu'on y prend ici : seigle mort = rendements stables, trèfle vivant = baisse ; mécanismes : azote minéral, eau, sol plus froid — le point qui compte pour un piment.
 
+
+## Pratique du propriétaire à documenter sur la page (2026-09-19)
+
+Technique décrite par le propriétaire : dans un bac de 40 × 40 (≈ 64 L), **trèfle nain semé avant le
+piment** ; à la plantation, on arrache un rond de 20 cm au centre et on pose le trèfle arraché en
+paillis ; le piment au milieu ; plus tard la canopée couvre le bac et le trèfle s'efface.
+
+Lecture au regard des sources de cette page (à reprendre tel quel dans le brief, sans trancher) :
+- ce qu'elle règle : pas de contact racinaire les 2-3 premières semaines (les seules où le plant ne
+  souffre de rien, NeSmith 1992) ; sol couvert et paillis immédiat dès le jour 1 ;
+- ce qu'elle ne règle pas : la compétition mesurée est un **budget d'eau et d'azote partagé**, pas un
+  contact de racines (Tarrant 2024 : −41 à −54 % avec le trèfle à 60-90 cm du rang ; SDSU 2023 :
+  perte malgré bande nue ou toile dans le rang) ; le rond nu = 20 % de la surface, le trèfle transpire
+  sur 80 % et ses racines sont sous le rond dès la semaine 2, celles du piment y arrivent vers la
+  semaine 4 (Weaver & Bruner 1927) ; sol plus froid sous couvert au printemps (Hefner 2026), atténué
+  par le rond nu ;
+- incertain : « le trèfle meurt à l'ombre » — le trèfle blanc nain est l'espèce des vergers parce
+  qu'il **tolère l'ombre** ; attendre un éclaircissement, pas une mort ; l'azote fixé ne revient au
+  piment qu'à la décomposition ;
+- pourquoi ça peut marcher en bac et pas au champ : l'eau et l'azote se compensent à l'arrosoir et au
+  top-dressing — différence jamais testée ;
+- deux gestes qui la sécurisent : rond nu de 30 cm plutôt que 20 ; **faucher le trèfle à sa floraison**
+  (azote maximal, PSU) plutôt qu'attendre la canopée ;
+- le test qui tranche : deux bacs identiques, avec et sans, pesés avant arrosage.

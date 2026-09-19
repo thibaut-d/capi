@@ -1,8 +1,9 @@
 # Sources — Les piments increvables : qui résiste à quoi ? (axe `HARDY_VARIETIES`)
 
-Recherche ciblée du 2026-09-19 en deux passages : **91 URL ouvertes ou tentées, 68 lues** (page, PDF ou
-abstract complet via curl, WebFetch, Semantic Scholar, Consensus), 23 bloquées ou non lues. Le second
-passage (section 11) élargit aux **landraces anciennes** et aux **hybrides et porte-greffes spécialisés**. Question posée : *pour chaque axe de résistance, quelles variétés tiennent, avec
+Recherche ciblée du 2026-09-19 en trois passages : **102 URL ouvertes ou tentées, 78 lues** (page, PDF ou
+abstract complet via curl, WebFetch, Semantic Scholar, Consensus), 24 bloquées ou non lues. Le second
+passage (section 11) élargit aux **landraces anciennes** et aux **hybrides et porte-greffes spécialisés** ;
+le troisième (section 12) aux **observations de cultivateurs** sur les forums germanophones et finlandais. Question posée : *pour chaque axe de résistance, quelles variétés tiennent, avec
 quelle preuve — et que valent-elles au goût ?* Synthèse et règles dans
 [hardy-varieties-notes.md](../../../../docs/content/hardy-varieties-notes.md). Fiches par variété :
 [Black Pearl](../../varietes/black-pearl/sources.md), [Capsicum flexuosum](../../varietes/capsicum-flexuosum/sources.md).
@@ -418,3 +419,56 @@ ce stress n'est pas celui qu'on croit (les landraces des régions sèches sont i
 | Nématodes | Carolina Wonder, Charleston Belle, Carolina Cayenne (gène *N*) ; réserve > 28 °C de sol | A |
 | Virus | codes ISF (Tm, TSWV 0, PVY, Xcv 1-10) ; *Tsw* contourné par des souches et par la chaleur | C |
 | Anthracnose (pluie) | landraces de Bhut Jolokia résistantes ; *C. baccatum* PBC80/81 | B / D |
+
+## 12. Troisième passage — forums germanophones et finlandais : les « oubliées » (2026-09-19)
+
+11 URL de plus (10 lues). Objectif : des **observations de cultivateurs** (grade B) sur ce qu'un amateur
+européen achète vraiment, dans un stress réel — oubli d'arrosage, pluie continue, argile, peu de
+lumière, pas d'engrais. Les forums anglophones (thehotpepper, garden.org) restent bloqués ; Hot-Pain
+et chili-pepper.de passent.
+
+- [Hot-Pain — « Apache (Capsicum annuum) », description de sorte](https://chiliforum.hot-pain.de/threads/apache-capsicum-annuum.2107/) — forum · Fazer (Heiko), puis Der_Tobi (test « Baumarktpflanzen 2011 ») · 2009 et 2011 · allemand ★★★
+  · Relue : oui · Ce qu'on y prend : **« Die Apache ist eine Pflanze die einem fast alle Fehler verzeiht. Sie brauch wenig Licht, kühles Wetter macht ihr nichts aus. Ich hatte meine nicht gedüngt und somit wurden ihre Blätter gelb, auch sind mir 2 Apache durch starken Regen richtig abgesoffen, aber das alles steckte die Pflanze locker wech und produzierte fleißig Früchte »** ; ≤ 50 cm, produit même tenue à 20 cm ; « würde sogar in einem Joghurtbecher abgehen » ; 20-50 fruits, 40-60 j de maturation. Der_Tobi 2011 : trois plants Kiepenkerl à 2,99 € en pot de 3 L, **58 puis 148 fruits sur trois plants** au 28 juillet, « sehr robust, trotzen gut dem Wind », sans lumière artificielle ; deux « Apache F1 » différents chez Kiepenkerl (Balkonpaprika / Topfpeperoni). La seule observation du dépôt qui couvre à la fois **peu de lumière, froid, pas d'engrais, pluie et ennoyage** sur une variété du commerce.
+  · Axes : peu de lumière **B** ; nuits fraîches **B** ; sol pauvre (sans engrais, jaunit mais produit) **B** ; pluie et ennoyage bref **B** ; vent **B** ; petit pot **B** — Apache devient la tête d'affiche « increvable ET comestible » à côté de Black Pearl
+
+- [Hot-Pain — « Erfahrungswerte Royal Black »](https://chiliforum.hot-pain.de/threads/erfahrungswerte-royal-black.20427/) — forum · Günter, airball, Cloudybay, IlmJoe · février 2014 · allemand ★★
+  · Relue : oui · Ce qu'on y prend : Günter : « relativ problemlos », « 2012 ein echter Massenträger », « Zierchili… nicht zuviel vom Geschmack her versprechen » ; airball : contre l'avis commun, **baies mûres « fantastisch », vertes « fürchterlich »**, excellente poudre, mais « enorme Menge an Kernen » ; Cloudybay : « fürs Auge » ; **IlmJoe : les annuum noirs (Black Pearl chez lui) foncent avec les UV, que les vitres filtrent — donc moins noirs en intérieur**. Royal Black est le parent de Black Pearl.
+  · Axes : facilité **B** ; goût : partagé (mûr seulement) **B** ; lumière : le noir demande les UV du dehors **B**
+
+- [Hot-Pain — « Pimientos de Padrón und Lehmboden »](https://chiliforum.hot-pain.de/threads/pimientos-de-padron-und-lehmboden.21278/) — forum · Anfänger2013, mph, Chili Olli, Alexander_Hicks, hotShot · avril 2014 · allemand ★★
+  · Relue : oui · Ce qu'on y prend : bloc d'argile compacte 2 × 5 m « où rien ne pousse » ; consensus : **pas sans préparation** (« Reiner Lehmboden ist zu streng mit Wurzeln »), compost ou sacs de terreau à incorporer, ou pots posés dessus ; Alexander_Hicks (vendeur, sols argileux lourds) : « Chilis wachsen tatsächlich in jedem Dreck » mais avec travail du sol, et il mélange 20-30 % d'argile tamisée dans ses substrats ; Anfänger2013 plante une **Sibirische Hauspaprika** hivernée directement dans l'argile comme test (issue non rapportée). « Chilis wachsen auf jedem Dreck » jugé « etwas übertrieben » par l'auteur.
+  · Axes : sol argileux compact : *personne sans travail du sol* **B**
+
+- [Hot-Pain — « Wo wachsen und gedeihen die Chilis am besten? »](https://chiliforum.hot-pain.de/threads/wo-wachsen-und-gedeihen-die-chilis-am-besten.20844/) — forum · Alexander_Hicks, hotShot, baum89, mph · mars 2014 · allemand ★★
+  · Relue : oui · Ce qu'on y prend : Alexander_Hicks : « Das kommt stark auf die Sorte drauf an. Manche Sorten haben sich über die Zeit auf bestimmte Bodentypen gewöhnt » ; en pot, plus d'argile = **moins d'arrosage nécessaire**, développement identique « wenn es nicht gerade die ganze Zeit geregnet hat », mais « bei extrem viel Regen… schneller ein Luftproblem » ; hotShot : chinense en argile « 400 % plus petits » ; baum89 : argile = fertile mais mal aérée, lente à se réchauffer, battante, trop humide « gerade C. chinense » ; **les chinense en pleine terre allemande « klappt eher nicht so gut », sol trop froid → pots**. La contradiction argile est résolue : l'argile aide au sec, tue sous pluie continue, et les chinense sont les premiers à en souffrir.
+  · Axes : sol lourd **B** (mécanisme : eau retenue vs air) ; chinense = contre-indiqués en pleine terre fraîche **B**
+
+- [Hot-Pain — « Eure Tops und Flops der Chili-Saison 2025 »](https://chiliforum.hot-pain.de/threads/eure-tops-und-flops-der-chili-saison-2025.44995/) — forum · KölnKräuter, B.A. Buracus, Barbarossa616, KlausP, AbsoluteBeginner · décembre 2025 · allemand ★★★
+  · Relue : oui · Ce qu'on y prend : **été 2025 « sehr verregnet » sur une terre de massif « drainagearm »** (Cologne) — ont quand même bien produit : **Aji Omnicolor, Aji Angelo (« heftiger Ertrag »), Tazmanian Black, Aji Panca**, Warthog, Reaper, Habaneros, Fatalii ; KlausP (plein champ) : Aji Amarillo « erstaunlich früh », Aji Panca mûr, Aji Charapón fiable, **rocotos (4 sortes) tous très tardifs**, Aji Mochero et Aji Limo peu germés ; AbsoluteBeginner : **Serrano Tampiqueño le plus productif, hivernée encore plus**, Jamy tardive mais énorme, **Ciliegia Piccante « geht immer gut, recht früh und zuverlässig »** ; Barbarossa616 (plein champ) : toutes les variantes white et peach ont échoué sauf Bhut Jolokia White, coup de froid début octobre ; leçon commune : « ich würde es jetzt eher mir selbst (durch falsche Bedingungen) anlasten als der Sorte ». Les *baccatum* et Serrano sortent gagnants d'un été pluvieux allemand.
+  · Axes : pluie continue + sol peu drainé **B** : baccatum (Omnicolor, Angelo, Panca, Amarillo), Serrano Tampiqueño, Ciliegia Piccante ; *contre* : rocotos (tardifs), sélections white/peach
+
+- [Hot-Pain — « Eure Dauerbrenner und Lieblingssorten »](https://chiliforum.hot-pain.de/threads/eure-dauerbrenner-und-lieblingssorten.34935/) — forum · Stefan94, Gyric, Klappspaten · juillet 2018 · allemand ★★
+  · Relue : oui (page 1) · Ce qu'on y prend : Lemon Drop et Jalapeño Orange Spice « recht pflegeleicht », Lemon Drop « ordentlicher Ertrag » ; **Lotah Bih (*C. frutescens*) : « in nem 1l Topf bleibt sie schön klein und macht trotzdem viele, kleine, scharfe Beeren », > 100 fruits en cuisine ; en grand pot 1,6-1,8 m** ; Bhut Jolokia « strain 2 » produit en continu en cuisine mais « brauchen wie die meisten Superhots gute Bedingungen ».
+  · Axes : petit pot **B** : Lotah Bih (1 L) ; facilité **B** : Lemon Drop
+
+- [Hot-Pain — « Welche Sorten als Zierchili für den Tisch »](https://chiliforum.hot-pain.de/threads/welche-sorten-als-zierchili-fuer-den-tisch.27007/) — forum · Chilihexe, Habbi Metal, Hangu, Deichhippie · novembre 2015 · allemand ★
+  · Relue : oui · Ce qu'on y prend : compactes pour la table : Bolivian Rainbow, Purple Tiger, NuMex Twilight, Habanero White (Bullet), Wuschel (sorte du forum, « extrem kompakt »), Blackbird (feuillage presque noir), Basket of Fire, Loco, Bird's Eye Baby, NuMex Halloween, Candlelight ; Habbi Metal : la White Bullet fait 1 m de large en 7,5 L — la taille dépend du pot autant que de la variété.
+  · Axes : petit pot **C** (liste de recommandations)
+
+- [Hot-Pain — « Basket of Fire überdüngt? »](https://chiliforum.hot-pain.de/threads/basket-of-fire-ueberduengt.34429/) — forum · SpicyFishsauce, chil-i-thom · mai-juin 2018 · allemand ★
+  · Relue : oui · Ce qu'on y prend : deux Basket of Fire sur rebord de fenêtre, 20 g d'engrais retard sur des plants de 10-18 cm, bords de feuilles jaunes puis **récupération** ; en juin une seule fleur, pots < 4 L. Une observation de surdosage supporté, rien sur la sécheresse.
+  · Axes : excès d'engrais toléré **B** (anecdote)
+
+- [Chilinkasvatusta (Juha Pihlajamäki) — « Chilin kastelu »](https://chiliblogi.blogspot.com/2016/05/chilin-kastelu.html) — blog finlandais · 2016-05-30 · finnois ★★
+  · Relue : oui · Ce qu'on y prend : « Todella usein chili kuolee ennemminkin liikakasteluun, kun kuivuuteen » (le piment meurt bien plus souvent de trop d'eau que de sécheresse) ; **un Habanero laissé flétrir se redresse en une heure après 3 L d'eau** ; arrosage suivant à une ou deux semaines, quand les feuilles pendent. Le flétrissement n'est pas la mort : un chinense en pot récupère d'un oubli.
+  · Axes : oubli d'arrosage (récupération) **B** (Habanero, une observation)
+
+- [Chilifoorumi.fi](https://chilifoorumi.fi/index.php) et [Suomen Chiliyhdistys — Vinkkejä taimikasvatukseen](https://www.chiliyhdistys.fi/fi/vinkkeja-kevaiseen-taimikasvatukseen-osa-2/) — forum et association · finnois · Relues : **non** (rien de spécifique aux variétés résistantes dans les résultats ; le forum demande une recherche interne). À creuser avec les mots *kestävä*, *kuivuus*, *unohtui kastella*.
+
+### 12.1 Ce que ce passage change
+
+- **Apache** est la meilleure « increvable comestible » documentée : une description de sorte du forum (2009) couvre cinq stress en une phrase, un test comparatif (2011) mesure le rendement et la tenue au vent. Elle prend la place que la fiche brouillon donnait à Black Pearl pour le « coin négligé » — Black Pearl garde le feuillage noir et le décoratif.
+- **L'argile a une réponse nuancée** : plus d'argile = moins d'arrosage au sec, asphyxie sous pluie continue ; les *chinense* sont les premiers touchés et n'ont rien à faire en pleine terre fraîche ; un bloc compact ne se plante pas sans travail du sol. La page « Sol argileux » peut reprendre ce mécanisme tel quel.
+- **Été pluvieux 2025** : les *baccatum* (Omnicolor, Angelo, Panca, Amarillo), Serrano Tampiqueño et Ciliegia Piccante produisent quand même ; rocotos tardifs, sélections white/peach ratées. Première liste « pluie et humidité » du dépôt à grade B.
+- **Le flétrissement se rattrape** : Habanero redressé en une heure (Finlande), Basket of Fire remise d'un surdosage. La page peut dire « une feuille qui pend n'est pas une plante morte » — avec le chiltepin en pot (7 j = stress sévère) comme borne haute.
+- **Le noir des ornementales demande les UV** : derrière une vitre, Black Pearl et Royal Black restent plus verts (IlmJoe). Détail utile pour la fiche et l'axe fenêtre.

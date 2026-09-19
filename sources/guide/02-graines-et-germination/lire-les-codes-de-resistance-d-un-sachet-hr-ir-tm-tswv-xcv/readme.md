@@ -1,0 +1,9 @@
+# Lire les codes de résistance d'un sachet : HR, IR, Tm, TSWV, Xcv…
+
+Domaine 2 — Graines et germination · niveau 2 (confirmé) · portée piment
+
+*une résistance = un pathogène + une race, jamais « résistant » tout court ; les limites (Tsw contourné par des souches et par la chaleur, gène N des nématodes qui faiblit au-dessus de 28 °C de sol) ; sources UF/IFAS CV130 et codes ISF ([hardy-varieties-notes.md](hardy-varieties-notes.md) § 5)*
+
+Explique ce que veulent dire les codes de résistance imprimés sur un sachet ou une fiche d'hybride : le niveau (HR haute résistance, IR résistance intermédiaire, T tolérance — définitions ISF), puis le pathogène et sa race (Tm 0-3 tobamovirus dont TMV et PMMoV ; TSWV 0 ; PVY 0/1/1.2 ; TEV ; PepMoV ; Xcv 1-10 tache bactérienne ; Pc Phytophthora capsici ; Lt oïdium Leveillula ; Ma/Mi/Mj nématodes). Message principal : une résistance = un pathogène + une race, jamais « résistant » tout court, et jamais « résistant à la négligence ». Dit les limites que la recherche documente : le gène Tsw (TSWV 0) est contourné par des souches en Italie, en Espagne et en Australie et cède au-dessus de ~30 °C ; le gène N des nématodes (Carolina Wonder, Charleston Belle, Carolina Cayenne) faiblit dans un sol à 28-32 °C ; la résistance polygénique à Phytophthora de CM-334 est partielle sous forte pression et se transmet surtout par la greffe. Pour le jardinier : quand ça vaut la peine (sol infesté année après année, virus récurrents, nématodes du Sud) et quand ça ne change rien (arrosage, froid, lumière). Informations clés : tableau des codes avec le nom courant de la maladie ; deux exemples de lignes de catalogue décodées (UF/IFAS CV130). Forme attendue : tableau code → maladie → ce que ça protège, puis encart « ce que ça ne protège pas ».
+
+*Aucune fiche brouillon pour cette page.*

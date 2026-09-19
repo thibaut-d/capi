@@ -6,7 +6,7 @@ Note de synthèse du 2026-09-19. Axe documentaire transversal `HARDY_VARIETIES` 
 `droughtTolerance`, `heatTolerance`, `waterloggingTolerance`, `lowFertilityTolerance`, `lightNeed`
 des fiches variétés ([structure v2](variety-card-structure.md)). Fiches source, une par URL :
 [`sources/guide/01-bases/les-piments-increvables-qui-resiste-a-quoi/sources.md`](../../sources/guide/01-bases/les-piments-increvables-qui-resiste-a-quoi/sources.md)
-(91 URL, 68 lues, en deux passages). L'axe gel a sa propre note : [frost-tolerance-notes.md](frost-tolerance-notes.md).
+(102 URL, 78 lues, en trois passages). L'axe gel a sa propre note : [frost-tolerance-notes.md](frost-tolerance-notes.md).
 
 ## 0. Statut : la réputation « increvable » est un mélange de trois choses
 
@@ -110,23 +110,43 @@ Ce que le passage ajoute variété par variété (grade) :
 
 Conséquences pour le guide :
 
-- **Ajouter l'axe « sel et eau dure »** (`saltTolerance`) : c'est le seul stress du second passage
-  avec des variétés du commerce et un seuil chiffré (3 dS m⁻¹) — utile pour l'eau de puits, les bords
-  de mer et les arrosages à l'eau très calcaire. À décider par le propriétaire avant de toucher au
-  schéma.
+- **Axe « sel et eau dure »** (`saltTolerance`, seuil `maxEcDsM`) : ajouté au schéma et au plan (v1.16)
+  avec la collection « Piments pour eau dure ou salée » — le seul stress du second passage avec des
+  variétés du commerce et un seuil chiffré (3 dS m⁻¹).
 - **Le sol trempé a une réponse partielle** : greffer sur CM-334 protège du *Phytophthora* (le tueur
   des sols mouillés) sans rien changer à l'asphyxie. La page « Sol argileux » peut renvoyer à la
   greffe pour le jardinier qui perd ses plants chaque année au même endroit.
 - **Le rocoto devient un porte-greffe** : sa tolérance aux nuits fraîches se transmet à un poivron
   greffé (Agnello 2024). Idée de page pour le domaine Reproduction (« Greffer un piment : pourquoi,
   sur quoi »), à proposer.
-- **Une page « Lire les codes de résistance d'un sachet »** (HR, IR, T ; Tm, TSWV, Xcv…) manque au
-  domaine Graines ; le tableau UF/IFAS et le PDF Enza Zaden en sont la base.
+- **Page « Lire les codes de résistance d'un sachet »** (HR, IR, T ; Tm, TSWV, Xcv…) ajoutée au domaine
+  Graines (v1.16) ; le tableau UF/IFAS et le PDF Enza Zaden en sont la base. Les preuves de porte-greffes
+  sont versées au brief de « Greffer un piment : pourquoi et quand » (page déjà au plan).
 - Early Jalapeño est le seul cultivar présent sur trois axes (sel A, saison courte D, facilité) ;
   Serrano sur deux avec preuve A (canicule, *Phytophthora* via CM-334). Ce sont les meilleurs
   candidats « increvables ET bons » du catalogue actuel.
 
-## 6. Ce qui reste à faire
+## 6. Troisième passage : ce que les cultivateurs ont vu (forums germanophones, Finlande)
+
+Section 12 des sources (11 URL, 10 lues). Premières observations de grade B sur des variétés qu'un
+amateur européen achète, dans un stress réel :
+
+| Stress vécu | Variétés qui ont tenu (B) | Source |
+| --- | --- | --- |
+| Peu de lumière + froid + pas d'engrais + pluie/ennoyage bref + vent | **Apache** — « verzeiht fast alle Fehler », 148 fruits sur trois plants de jardinerie à 2,99 € | Hot-Pain, Fazer 2009 ; Der_Tobi 2011 |
+| Été 2025 très pluvieux, terre de massif peu drainée | **Aji Omnicolor, Aji Angelo, Aji Panca, Aji Amarillo** (baccatum), **Serrano Tampiqueño**, **Ciliegia Piccante** ; rocotos tardifs, white/peach ratés | Hot-Pain, Tops & Flops 2025 |
+| Oubli d'arrosage en pot | Habanero flétri redressé en une heure ; Basket of Fire remise d'un surdosage d'engrais | Chilinkasvatusta 2016 ; Hot-Pain 2018 |
+| Pot de 1 L | **Lotah Bih** (frutescens) > 100 fruits ; Apache « im Joghurtbecher » | Hot-Pain 2018, 2009 |
+| Argile compacte | *personne* sans travail du sol ; plus d'argile en pot = moins d'arrosage au sec mais asphyxie sous pluie ; chinense les premiers touchés, à garder en pot en climat frais | Hot-Pain 2014 (deux fils) |
+| Feuillage noir en intérieur | Black Pearl et Royal Black restent plus verts derrière une vitre (UV filtrés) | Hot-Pain, IlmJoe 2014 |
+
+Conséquence : **Apache** rejoint Black Pearl en tête de la page — Black Pearl pour le décoratif et la
+survie, Apache pour « increvable ET comestible » (65 000 SHU, goût de piment ordinaire, AGM RHS). La
+grille « pluie et humidité » n'est plus vide : les *baccatum* et Serrano y entrent avec un été
+allemand réel comme preuve. Et la page peut dire qu'une plante flétrie se rattrape, avec la borne du
+chiltepin en pot (sept jours = stress sévère).
+
+## 7. Ce qui reste à faire
 
 - Lire en bibliothèque les trois HortScience bloqués (Stommel 2005, Niu 2006, Gajanayake 2011) pour
   les chiffres par cultivar.
@@ -134,7 +154,7 @@ Conséquences pour le guide :
 - Chercher des retours datés de cultivateurs sur Black Olive, Purple Flash, Calico, Basket of Fire,
   Apache dans un vrai stress (oubli de trois semaines, argile, mi-ombre) — aujourd'hui aucun.
 - Décider si `lowFertilityTolerance` se remplit au phosphore seul (Pereira-Dias) ou attend une mesure
-  azote ; décider l'ajout de `saltTolerance`.
+  azote.
 - Lire les trois sources bloquées du second passage : Kumar-Lin-Ebert (AVRDC), HortScience 1998 (Carolina
   Wonder), l'essai thaï d'anthracnose ; retrouver les résistances des porte-greffes européens (Terrano,
   Robusto, Capsifort) chez leurs obtenteurs.

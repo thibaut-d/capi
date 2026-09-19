@@ -1,6 +1,6 @@
 # 2. Graines et germination
 
-38 pages du plan (docs/content/guide-plan.md §2.2). Un dossier par page ; chaque readme dit ce que la page doit contenir et liste les fiches brouillon présentes.
+39 pages du plan (docs/content/guide-plan.md §2.2). Un dossier par page ; chaque readme dit ce que la page doit contenir et liste les fiches brouillon présentes.
 
 | Page | Niveau | Portée | Fiches |
 | --- | --- | --- | --- |
@@ -42,3 +42,4 @@
 | [Tester la viabilité d'un lot](tester-la-viabilite-d-un-lot/readme.md) | 2 | ★ |  |
 | [Lire un sachet de graines](lire-un-sachet-de-graines/readme.md) | 1 | ★ |  |
 | [F1, lignée stable, variété population : ce que dit le sachet](f1-lignee-stable-variete-population-ce-que-dit-le-sachet/readme.md) | 2 | ★ |  |
+| [Lire les codes de résistance d'un sachet : HR, IR, Tm, TSWV, Xcv…](lire-les-codes-de-resistance-d-un-sachet-hr-ir-tm-tswv-xcv/readme.md) | 2 | 🌶 |  |
