@@ -39,3 +39,11 @@ Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.m
 - [Living Soil Indoors: Guidance for Stable Systems](https://gardenculturemagazine.com/living-soil-indoors-guidance/) — Gareth Hopcroft, Garden Culture Magazine, 2026 · inspiration seule
   · Ce qu'on y prend ici : les couverts denses au pied des plantes en bac hébergent thrips et acariens : un couvert peut entretenir le problème.
 
+
+## Ajouts — recherche ciblée plantes compagnes réellement utiles et engrais verts (2026-09-19)
+
+Fiche complète et tableau des verdicts dans `15-pleine-terre-et-sol/plantes-compagnes/sources.md`. Ici : ce qui sert à cette page.
+
+- [Ben Issa et al. 2016 — Which companion plants affect the performance of green peach aphid? Testing of 12 candidate plants](https://doi.org/10.1111/eea.12473) — *Entomol. Exp. Appl.* 160(2) · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : sur poivron, aucune des douze plantes odorantes n'a été testée contre les thrips ici ; sur tomate, les œillets d'Inde n'ont eu aucun effet sur les thrips (Conboy 2019) — le romarin reste la seule compagne mesurée contre les thrips du poivron (Li 2021).
+

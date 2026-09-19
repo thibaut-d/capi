@@ -51,3 +51,17 @@ Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.m
 - [Jardibiodiv — Collemboles](https://ephytia.inrae.fr/fr/C/25145/jardibiodiv-Collemboles-arthropleones) et [Cloportes](https://ephytia.inrae.fr/fr/C/25151/jardibiodiv-Cloportes) — Université de Lorraine / INRAE Ephytia · inspiration seule
   · Ce qu'on y prend ici : Jardibiodiv : protocole participatif et 28 fiches pour reconnaître la faune de surface d'un jardin ou d'un bac.
 
+
+## Ajouts — recherche ciblée plantes compagnes réellement utiles et engrais verts (2026-09-19)
+
+Fiche complète et tableau des verdicts dans `15-pleine-terre-et-sol/plantes-compagnes/sources.md`. Ici : ce qui sert à cette page.
+
+- [The Myth of Companion Plantings](https://s3.wp.wsu.edu/uploads/sites/403/2015/03/companion-plantings.pdf) — Linda Chalker-Scott, WSU · inspiration seule · fichier `15-pleine-terre-et-sol/plantes-compagnes/wsu-chalker-scott-myth-of-companion-plantings.pdf` (hors git)
+  · Ce qu'on y prend ici : ce qui est documenté : les associations diversifiées attirent et retiennent prédateurs et parasitoïdes et brouillent la recherche de l'hôte ; ce qui ne l'est pas : les listes « amis / ennemis ».
+
+- [Buckwheat](https://www.sare.org/publications/managing-cover-crops-profitably/nonlegume-cover-crops/buckwheat/) — SARE, *Managing Cover Crops Profitably* · diffusion libre
+  · Ce qu'on y prend ici : sarrasin : fleurit en trois semaines, ≥ 20 jours de fleurs pour syrphes, guêpes parasites, punaises pirates et coccinelles — l'engrais vert insectaire.
+
+- [Pas encore un autre article sur le compagnonnage ! (ce que la science en dit)](https://jardinierparesseux.com/pas-encore-un-autre-article-sur-le-compagnonnage-ou-ce-que-la-science-en-dit/) — Audrey Martel, Jardinier paresseux, 2026 · et [Compagnonnage végétal : mythe ou réalité ?](https://jardinierparesseux.com/2016/06/03/compagnonnage-vegetal-mythe-ou-realite/) — Larry Hodgson, 2016 · inspiration seule
+  · Ce qu'on y prend ici : la diversité est le seul effet général qui tient ; « compagnonnage logique » (hauteur, ombre, fleurs, aneth et tanaisie pour les prédateurs).
+

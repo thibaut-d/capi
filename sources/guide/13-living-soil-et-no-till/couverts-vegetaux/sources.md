@@ -63,3 +63,17 @@ Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.m
 - [Partsch, Milcu & Scheu 2006 — Decomposers (Lumbricidae, Collembola) affect plant performance](https://doi.org/10.1890/0012-9658(2006)87[2548:DLCAPP]2.0.CO;2) — *Ecology* 87(10) · © résumé lu · Niveau A
   · Ce qu'on y prend ici : collemboles et légumineuses : les collemboles modifient l'acquisition d'azote des légumineuses (via les nodosités) — le couvert de trèfle interagit avec la faune du bac.
 
+
+## Ajouts — recherche ciblée plantes compagnes réellement utiles et engrais verts (2026-09-19)
+
+Fiche complète et tableau des verdicts dans `15-pleine-terre-et-sol/plantes-compagnes/sources.md`. Ici : ce qui sert à cette page.
+
+- [Buckwheat](https://www.sare.org/publications/managing-cover-crops-profitably/nonlegume-cover-crops/buckwheat/) — SARE, *Managing Cover Crops Profitably* · diffusion libre
+  · Ce qu'on y prend ici : le sarrasin comme couvert d'été entre deux piments : 3 semaines pour fleurir, 2-3 t MS/acre en 6-8 semaines, à faucher 7-10 jours après le début de floraison, mobilise le phosphore, gèle au premier gel.
+
+- [Krueger et al. — Marigolds (*Tagetes* spp.) for nematode management, ENY-056](https://ask.ifas.ufl.edu/publication/ng045) — UF IFAS Extension · inspiration seule
+  · Ce qu'on y prend ici : les œillets d'Inde comme engrais vert anti-nématodes d'un cycle entier (racines vivantes, densité < 18 cm, deux mois), enfouis ensuite — pas comme couvert sous le piment.
+
+- [Kahn 2010 — Intercropping for field production of peppers](https://doi.org/10.21273/HORTTECH.20.3.530) — *HortTechnology* 20(3) · © résumé lu · Niveau B
+  · Ce qu'on y prend ici : « aucune recommandation générale ne peut être faite » pour l'intercropping du piment : chaque couple se juge sur sa preuve.
+

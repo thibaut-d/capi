@@ -54,6 +54,13 @@ cloportes), UC IPM (collemboles, cloportes, plantes insectaires), Gange 2000 et 
 dépendants de la densité), Partsch 2006, fiches *Dalotia* et *Stratiolaelaps*, Schindler 2019 (colonisation
 d'un substrat neuf : ×8 en trois ans), Li 2021 (romarin-poivron, CC BY), Brito 2021 (basilic-piment).
 
+Plantes compagnes réellement utiles (2026-09-19, `15-pleine-terre-et-sol/plantes-compagnes/sources.md`,
+tableau des verdicts) : Chalker-Scott (mythe), revue INRAE Avignon Ben-Issa 2017 (CC BY) et ses deux
+études sur poivron (Ben Issa 2016 : romarin et *Tagetes* efficaces, **thym, sarriette, menthe sans effet** ;
+Ben Issa 2017 : romarin efficace à 0,5 m, nul à 2,5 m), Conboy 2019 (œillets d'Inde / aleurodes, CC BY),
+IFAS ENY-056 (œillets / nématodes : pré-culture seulement), Kahn 2010, Jardinier paresseux (2016, 2026),
+SARE sarrasin.
+
 À explorer ensuite (non parcourus) : Percy's Grow Room (forum, recettes living soil), ILGM
 (guides débutants), GrowDiaries (journaux), Zamnesia (hydro piment), Cannoptikum (conduite),
 BudTrainer (LST).

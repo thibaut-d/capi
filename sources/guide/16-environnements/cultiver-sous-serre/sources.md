@@ -35,3 +35,14 @@ Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices
 - [Colored Sweet Pepper Varieties for High Tunnel Production](https://vegcropshotline.org/article/colored-sweet-pepper-varieties-for-high-tunnel-production/) — Purdue University Vegetable Crops Hotline (Indiana), anglais, rapport d'essai ★★★
   · Droits : **inspiration seule** (© 2026 Purdue University)
   · Ce qu'on y prend : essai 2018, 10 variétés de poivron coloré en tunnel haut non chauffé ; Chesapeake en tête (17,2 fruits/plant), récolte étalée sur 35 jours, **aucune pourriture apicale observée sous tunnel** dans cet essai.
+
+## Ajouts — recherche ciblée plantes compagnes réellement utiles et engrais verts (2026-09-19)
+
+Fiche complète et tableau des verdicts dans `15-pleine-terre-et-sol/plantes-compagnes/sources.md`. Ici : ce qui sert à cette page.
+
+- [Conboy et al. 2019 — French marigolds protect tomato from glasshouse whiteflies through airborne limonene](https://doi.org/10.1371/journal.pone.0213071) — *PLoS ONE* 14(3), PMC6396911 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : sous serre, œillets d'Inde plantés dès le départ avec les tomates : aleurodes ralentis ; inutile après infestation.
+
+- [Ben Issa, Gautier & Gomez 2017 — Neighbouring companion plants and aphid populations on sweet pepper under greenhouse conditions](https://doi.org/10.1111/afe.12199) — *Agric. For. Entomol.* 19(2) · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : sous serre, romarin à 0,5 m des poivrons : moins de pucerons ; effet nul à 2,5 m.
+

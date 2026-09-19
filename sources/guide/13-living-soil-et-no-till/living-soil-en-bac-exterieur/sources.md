@@ -56,3 +56,14 @@ Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.m
 - [Li et al. 2021 — Intercropping rosemary with sweet pepper reduces major pest densities without impacting natural enemies](https://doi.org/10.3390/insects12010074) — *Insects* 12(1):74, PMC7830198 · CC BY 4.0 · Niveau A
   · Ce qu'on y prend ici : un pied de romarin au bord du bac : thrips, pucerons et aleurodes réduits sans gêner *Orius* ni *Encarsia* (serre, poivron).
 
+
+## Ajouts — recherche ciblée plantes compagnes réellement utiles et engrais verts (2026-09-19)
+
+Fiche complète et tableau des verdicts dans `15-pleine-terre-et-sol/plantes-compagnes/sources.md`. Ici : ce qui sert à cette page.
+
+- [Ben Issa, Gautier & Gomez 2017 — Neighbouring companion plants and aphid populations on sweet pepper under greenhouse conditions](https://doi.org/10.1111/afe.12199) — *Agric. For. Entomol.* 19(2) · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : la distance qui rend le compagnonnage crédible en bac : romarin efficace à 0,5 m du poivron, nul à 2,5 m — un pied de romarin ou de lavande dans le bac ou à côté.
+
+- [Conboy et al. 2019 — French marigolds protect tomato from glasshouse whiteflies through airborne limonene](https://doi.org/10.1371/journal.pone.0213071) — *PLoS ONE* 14(3), PMC6396911 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : un œillet d'Inde au pied dès la plantation ralentit les aleurodes ; ajouté après coup, presque rien.
+
