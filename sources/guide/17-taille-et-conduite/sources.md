@@ -171,3 +171,177 @@ Ce que la campagne change pour le domaine :
 - Par espèce : *annuum* à petits fruits = candidats ; *chinense* à petits fruits = bonne tolérance,
   repousse lente, plusieurs fleurs par nœud ; *baccatum* = entre-nœuds longs, le plus dur à tenir
   bas ; gros poivrons = non.
+
+## Quatrième campagne (2026-09-19) — guides de taille du piment
+
+Recherche ciblée sur les **guides de taille** (praticiens, vulgarisation institutionnelle,
+semenciers, vidéos), en anglais, français, allemand et espagnol. 23 sources : 16 pages relues,
+7 vidéos consignées sur métadonnées et description (non visionnées). Complète la troisième campagne
+(études et observations, [taille-pour-limiter-la-hauteur/sources.md](taille-pour-limiter-la-hauteur/sources.md)).
+Une fiche par URL : auteur, date, gestes décrits avec leurs repères, ce que le guide prend
+position **pour** et **contre**, droits.
+
+Ce qui ressort de la lecture croisée (à reporter dans les pages « Pourquoi tailler ? » et « Quand
+ne pas tailler ? ») :
+
+- **Le consensus des praticiens s'est inversé en dix ans.** Khang Starr (2015, 1,5 M de vues) et
+  Pepper Geek (2020) ont popularisé l'étêtage ; Pepper Geek (2024, « I stopped pruning »), Sandia
+  Seed (2025), Peter Pech (Bratislava, 2021) et l'extension du Minnesota (2016) disent aujourd'hui
+  que ça **ne rapporte pas plus de fruits** et coûte 1-3 semaines. Personne ne dit que ça nuit à la
+  plante : la question est le temps disponible.
+- **Trois gestes font l'unanimité** : retirer les **premières fleurs** d'un jeune plant (la
+  « Königsblüte » allemande, le « pinch early blossoms » américain, Fatalii) ; **effeuiller le bas**
+  (15-20 cm de tige nue) contre les éclaboussures et les limaces ; **étêter en fin de saison**
+  (3-4 semaines avant les gelées) pour finir de mûrir.
+- **Deux gestes divisent** : l'étêtage précoce (oui pour petits fruits et saison longue, non pour
+  poivrons et saison courte — Savvy Gardening, Epic Gardening, Chilli King, podcast) et le retrait
+  des « gourmands » (Savvy : oui sur gros fruits ; chili-balkon.de et selbstversorger.de : **non**,
+  le piment n'est pas une tomate, ses pousses latérales portent les fruits).
+- **Les repères de hauteur pour étêter varient du simple au triple** : 1-2,5 cm de pointe sur un
+  plant de 15-20 cm (Chilli King, Epic), au-dessus du 3ᵉ-4ᵉ nœud (Pepper Geek), à 25-30 cm sous le
+  nœud du haut (Zamnesia, chili-balkon), à 30 cm (RHS, Illinois Extension : rabattre à la deuxième
+  paire de feuilles), 40-50 cm (chili-shop24). Pour tenir un plant sous 30 cm, seul le premier
+  repère convient.
+- **Espèces** : Chilli King déconseille d'étêter les superhots lents (Habanero, Naga, Reaper) ;
+  Peter Pech a vu ses *baccatum* (dont **Aji Fantasy**) et Caramel Bhut Jolokia ramifier très bien
+  après étêtage, les *annuum* ramifiant déjà seuls ; chili-balkon.de juge la taille **obligatoire**
+  sur *frutescens* (Tabasco) et sur les *baccatum* de 1,5 m.
+
+### Guides anglophones
+
+- [Should You Prune Pepper Plants? The Surprising Timing Trick…](https://savvygardening.com/pruning-pepper-plants/) — Jessica Walliser, Savvy Gardening, mis à jour 2026-05-08 · anglais · guide ★★
+  · Relue : oui · Droits : © Savvy Gardening → inspiration seule
+  · Gestes : retirer le point de croissance très tôt (« ½ to 1 inch of growth »), utile aux petits fruits (shishito, thaï), risque d'arrêt sur poivron ; retirer les fleurs **2-3 semaines après plantation** ; former à quelques tiges ; effeuiller le bas sur 15-20 cm ; retirer chaque semaine les feuilles jaunes ou tachées ; gourmands seulement sur gros fruits ; fin de saison, **étêter 3-4 semaines avant les gelées** (7-15 cm de chaque branche) et dégager les fruits
+  · Prend position : pour une taille légère et graduée ; hygiène (désinfecter, jours secs, gants pour les fumeurs — TMV)
+  · Limites : aucune donnée ; grade C. Pages : « Pourquoi tailler ? », « Défoliation », « Taille et précocité »
+
+- [How to Pinch Your Pepper Plants for a Better Crop](https://www.epicgardening.com/pinch-pepper-plants/) — Madison Moulton, Epic Gardening, 2026-04-10 · anglais · guide ★★
+  · Relue : oui · Droits : © Epic Gardening → inspiration seule
+  · Gestes : pincer la pointe (≈ 2,5 cm) « just above an upper set of leaves » quand le plant fait 15-20 cm, quelques jours après la plantation ; fleurs retirées sous 20 cm et pendant 2-3 semaines après plantation ; fleurs tardives retirées pour finir les fruits
+  · Prend position : oui pour jalapeño, shishito, habanero ; non pour poivron, poblano, cubanelle ; « delays harvest by approximately two weeks » ; en région fraîche, « you may be better off with a reduced yield »
+  · Grade C. Pages : « Pincement », « Quand ne pas tailler ? »
+
+- [How to Prune Pepper Plants To Increase Your Harvest](https://www.epicgardening.com/prune-pepper-plants/) — Jerad Bryant, Epic Gardening, 2025-07-31 · anglais · guide ★★
+  · Relue : oui · Droits : inspiration seule
+  · Gestes : à la plantation, pincer les pointes et jusqu'à un tiers des feuilles ; en été, éclaircir les feuilles extérieures pour mûrir l'intérieur (**jamais plus d'un tiers**) ; en automne, taille sévère pour finir les fruits
+  · Prend position : les buissonnants naturels (Shishito, Ají Dulce) se taillent pour la forme seulement ; les dressés (Early Jalapeño, poivron) pour ramifier ; pas de taille sous quatre feuilles, ni sur plant stressé, ni en saison < 3 mois
+  · Grade C. Pages : « Défoliation », « Quand ne pas tailler ? »
+
+- [We Tested Pruning Peppers To See If It Doubled Our Harvests](https://www.youtube.com/watch?v=54kVkJ9nTG0) — Epic Gardening (Jacques), vidéo, 2025-07-19, 7 min, ≈ 580 000 vues · anglais ★★
+  · Visionnée : non (métadonnées et description) — deux jalapeños côte à côte, un seul étêté jeune ; résultat à extraire de la vidéo
+  · Grade B potentiel (comparaison appariée). Page : « Taille et rendement » — **à visionner**
+
+- [Pruning Pepper Plants 101: Is It Even Necessary?](https://www.youtube.com/watch?v=BGyYyiU-1xI) — Epic Gardening, vidéo, ≈ 2020, ≈ 1,7 M de vues · anglais ★
+  · Visionnée : non ; la vidéo de référence grand public sur le sujet, à confronter à la précédente
+
+- [I Stopped Pruning My Peppers…And This Happened](https://www.youtube.com/watch?v=j1eWBIfhR3A) — Pepper Geek, vidéo, 2024-05-19, 9 min, ≈ 203 000 vues · anglais ★★★
+  · Visionnée : non (description et chapitres : « Why we don't prune peppers (anymore) », « Types of pruning we DO recommend »)
+  · Ce qu'on garde : la même équipe qui a fait le tutoriel de 2020 (ci-dessous, ≈ 496 000 vues, désormais précédé d'un avertissement « We no longer prune our pepper plants! ») a renoncé faute de gain de rendement ; elle recommande encore l'effeuillage du bas et la taille d'hivernage
+  · Grade C. Pages : « Pourquoi tailler ? », « Quand ne pas tailler ? »
+
+- [Pruning Pepper Plants — How To Prune Peppers For Bigger Harvests](https://www.youtube.com/watch?v=uPKFbFvg6pw) — Pepper Geek, vidéo, 2020-04-10, 5 min · anglais ★★
+  · Visionnée : non ; méthode de l'article déjà fiché (3ᵉ-4ᵉ nœud, 15-20 cm) ; conservée pour l'avertissement ajouté a posteriori
+
+- [Topping Pepper Plants & Two Months Results](https://www.youtube.com/watch?v=z8PMd-VNCYc) — Khang Starr, vidéo, 2015-06-17, ≈ 1,57 M de vues · anglais ★★
+  · Visionnée : non ; la vidéo qui a popularisé l'étêtage chez les amateurs (résultats à deux mois, plants en hydro de comptoir) ; à visionner pour le protocole
+  · Grade B faible. Page : « Topping »
+
+- [Does Topping Peppers Increase Yields & Growth?](https://www.youtube.com/watch?v=6tDd8it3lCQ) — MIgardener, vidéo, 2023-06-16, 12 min, ≈ 76 000 vues · anglais ★
+  · Visionnée : non ; Michigan (saison courte) ; à visionner
+
+- [Pruned Vs UnPruned Pepper Plant](https://www.youtube.com/watch?v=EIo6Wz3ApFw) — Advanced Basics, vidéo, 2020-10-10, 2 min, ≈ 272 000 vues · anglais ★
+  · Visionnée : non ; description : deux serranos, taille à 45 jours, comparaison 6 semaines plus tard — comparaison appariée courte, à visionner
+
+- [Why Topping Pepper Plants Doesn't Always Work (7 Week Update)](https://www.youtube.com/watch?v=ACS0xnlHJhQ) — Rooted at Home, vidéo, 2017-07-02 · anglais ★
+  · Visionnée : non ; titre contre-exemple, à visionner
+
+- [How to Pinch Out Chilli Plants](https://www.thechilliking.com/how-to-pinch-out-chilli-plants/) — The Chilli King (Royaume-Uni) · anglais · guide ★★
+  · Relue : oui · Droits : inspiration seule
+  · Gestes : pincer « the very top centimetre or so, cutting just above the highest set of leaves » à 3-5 paires de vraies feuilles, 15-20 cm, avant les boutons ; alternative « middle-ground » : retirer les premières fleurs
+  · Prend position : oui pour les *annuum* (Cayenne, Hungarian Hot Wax), les précoces semés tôt, les plants de fenêtre à garder compacts ; **non pour les superhots lents (Habanero, Naga, Reaper)**, les semis tardifs (après mars), les nains ornementaux ; « 1-3 week setback », saison britannique courte
+  · Grade C. Pages : « Pincement », « Taille pour limiter la hauteur », « Quand ne pas tailler ? »
+
+- [When to Top Pepper Plants](https://www.sandiaseed.com/blogs/news/when-to-top-pepper-plants) — Sandia Seed Company (Nouveau-Mexique), 2025-04-21 · anglais · semencier ★★
+  · Relue : oui · Droits : inspiration seule
+  · Prend position : **contre** l'étêtage pour la plupart — « topping pepper plants does not necessarily result in more peppers than their un-topped counterparts » ; si on le fait : 15-20 cm, 6-8 paires de feuilles, **en intérieur sous lampe, plusieurs semaines avant l'endurcissement** ; préfère pincer les premières fleurs ; exceptions : saison longue, vent, **culture en pot en intérieur avec hauteur à gérer**
+  · Grade C. Pages : « Topping », « Quand ne pas tailler ? », « Taille pour limiter la hauteur »
+
+- [Topping chili pepper plants for higher yield](https://unluckypete.com/2015/04/chili-plant-topping/) — Peter Pech, Bratislava, 2015-04-03 (commentaires jusqu'en 2021) · anglais · journal de culture ★★
+  · Relue : oui · Droits : inspiration seule
+  · Protocole : 13 variétés × 2 plants, tige coupée **sous la première fourche** le 18 mars 2015 — *chinense* : Cheiro Roxa, Caramel Bhut Jolokia, Chocolate Scotch Bonnet, Fatalii, Pimenta de Neyde ; *baccatum* : Aji Rico, Aji Habanero, **Fatalii Gourmet Aji Fantasy**, Quintisho ; *annuum* : Super Chili, Bolivian Rainbow, Fire Flame
+  · Résultats : meilleure ramification chez Caramel Bhut Jolokia, Aji Rico et les *baccatum* ; les *annuum* « branch naturally », gain peu visible ; la plus grêle (Aji Habanero) la plus lente à repartir ; « not all varieties respond to topping in the same way » ; en 2021 l'auteur a **abandonné l'étêtage systématique**
+  · Grade B (une saison, pas de témoin apparié, pas de récolte chiffrée). Pages : « Topping », « Taille de formation » ; pour l'axe « tenir bas » : un *baccatum* Aji Fantasy ramifie bien après étêtage — ce qui manque ensuite, c'est de tenir ses longues pousses
+
+- [Topping Pepper Plants — Ask Extension](https://ask.extension.org/kb/faq.php?id=740168) et [Should I top off my pepper plants to get a higher yield?](https://ask.extension.org/kb/faq.php?id=333053) — Julie Weisenhorn, University of Minnesota Extension, 2016-06-16 · anglais · institution ★★★
+  · Relues : la seconde oui · Droits : inspiration seule
+  · Prend position : « Our growing season is shorter … topping them could compromise yield » ; la publication officielle UMN sur tomates-poivrons-aubergines **ne mentionne pas** l'étêtage ; retirer des fleurs peut grossir les fruits restants
+  · Grade C institutionnel. Page : « Quand ne pas tailler ? »
+
+- [Pruning tomatoes and peppers for healthier plants and a stronger harvest](https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2021-05-17-pruning-tomatoes-and-peppers-healthier-plants-and) — Nick Frillman, Illinois Extension, 2021-05-17 · anglais · institution ★★
+  · Relue : oui · Droits : inspiration seule
+  · Gestes : à 30 cm, « prune or pinch off the leaves, flowers, fruits, and stem down to the second set of leaves » pour un port trapu et une tige forte ; à 60 cm, effeuiller les 30 cm du bas ; **superhots (*chinense*) : effeuiller seulement 15-20 cm** pour garder la croissance du haut
+  · Grade C ; aucune étude citée ; recommandation plus sévère que les autres. Pages : « Topping », « Défoliation »
+
+- [How to grow chilli peppers](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — RHS · anglais · institution ★★★
+  · Relue : oui · Droits : inspiration seule
+  · Gestes : « Pinching out the growing tip of chilli plants is not usually needed to ensure a good crop, but can be done once plants reach around 30cm (1ft) tall to produce a bigger crop of smaller fruits » — peut retarder la fructification ; tuteurer les grandes variétés (tiges cassantes) ; pot final 22 cm ; fenêtre : variétés compactes de 20-30 cm ; récolter vert pour relancer la floraison
+  · Grade C. Pages : « Pincement », « Tuteurage », « Taille et rendement »
+
+- [How to Prune Hot Pepper Plants](https://www.zamnesia.com/us/blog-prune-hot-pepper-plants-n2581) — Adam Parsons, Zamnesia, 2022-07-08 (mod. 2025-12-19) ; version française [zamnesia.fr](https://www.zamnesia.fr/blog-tailler-plants-de-piments-n2581) · guide ★
+  · Relue : oui (version anglaise) · Droits : inspiration seule ; site de graines de cannabis, vocabulaire à traduire
+  · Gestes : début de saison à 25-30 cm, « cut off the top shoots below the topmost node », pincer les premières fleurs ; en floraison, dégager les fruits, effeuiller le bas ; fin de saison, exposer les fruits
+  · Grade D. Pages : « Topping », « Défoliation »
+
+### Guides francophones
+
+- [Pourquoi et comment pincer les légumes d'été](https://www.gerbeaud.com/jardin/fiches/legumes-taille.php) — Isabelle C., Gerbeaud, actualisé 2021-10-26 · français · fiche ★★
+  · Relue : oui · Droits : inspiration seule (Gerbeaud, SNHF)
+  · Gestes (poivron-piment) : pincer en juin-été au-dessus d'une feuille ou d'une fleur ; garder **3-4 tiges latérales** ; objectif « accélérer l'apparition des fruits » et « moins de fruits, mais plus beaux » ; met en garde : « demande du travail et peut fragiliser les plantes », évaluer le besoin avant
+  · Grade C. Pages : « Taille et précocité », « Quand ne pas tailler ? » — la logique maraîchère française (calibre et précocité) est l'inverse de la logique « plus de petits fruits » des guides anglophones : à dire tel quel
+
+- [Le pincement des légumes](https://www.mon-jardin-potager.com/guide-pratique/le-pincement-des-legumes/) — Mon Jardin Potager · français · guide ★
+  · Relue : oui · Droits : inspiration seule
+  · Gestes : quand « les premiers et les seconds fruits sont bien formés », pincer les rameaux secondaires au-dessus de la feuille qui suit le dernier fruit ; **en climat frais, étêter la tige principale quand le pied porte 12-15 fruits** — arrête la nouaison, favorise le mûrissement
+  · Grade C. Pages : « Taille et précocité », « Taille pour limiter la hauteur » (variante : pincer au-dessus du dernier fruit)
+
+- [Comment tailler la plante de piment](https://royalchili.com/fr/content/21-comment-tailler-la-plante-de-piment) — RoyalChili (Italie), aussi en [espagnol](https://royalchili.com/es/content/21-como-podar-la-planta-de-chile) · français · vendeur ★
+  · Relue : oui · Droits : inspiration seule
+  · Gestes : au printemps, retirer « les parties (sous le premier nœud) qui forment un Y et les points des branches principales » ; taille de nettoyage des branches sèches ou à l'ombre ; ciseaux à l'alcool ; coupes nettes « à quelques centimètres du fût » ; ne pas mouiller 2-3 jours, cuivre
+  · Grade D (traduction approximative, gestes peu précis). Page : « Rajeunir un vieux pied »
+
+- [Piment en intérieur : guide complet](https://nephalie.fr/cultiver-du-piment-en-interieur-du-semis-a-la-recolte/) — déjà fiché (troisième campagne) : pincer les pointes des variétés vigoureuses, retirer quelques fleurs
+
+### Guides germanophones
+
+- [Beschneiden der Chili und Paprika](https://www.chili-balkon.de/anzucht/beschneiden.htm) — Chili-Balkon.de · allemand · guide ★★
+  · Relue : oui · Droits : inspiration seule
+  · Gestes : « nach dem sie eine Höhe von ca. 30 cm erreicht haben, die Spitze oberhalb eines Knotens abgeschnitten » ; **« die Seitentriebe in den Blattachseln n i c h t entfernt! »** ; après hivernage, fin février, rabattre « auf den 1. Knoten nach einer Verzweigung »
+  · Espèces : taille **obligatoire** sur *frutescens* (Tabasco) et sur les *baccatum* de 1,5 m et plus (Escabeche, Dedo de Moça) ; utile sur certains *annuum* (Anaheim, Ancho, Pasilla) ; **deux récoltes par an** possibles sur Czechoslovakian Black et Jalapeño en rabattant après la première fructification
+  · Grade C. Pages : « Topping », « Rajeunir un vieux pied », « Reprise au printemps » ; pour l'axe « tenir bas » : la seule source qui dit *quelles espèces exigent* la taille
+
+- [Paprika und Chili richtig ausgeizen](https://www.selbstversorger.de/paprika-chili-ausgeizen/) — Selbstversorger.de, ≈ 2019 · allemand · guide ★★
+  · Relue : oui · Droits : inspiration seule
+  · Prend position : le retrait des gourmands « à la tomate » est **contesté** — « der natürliche Wuchs ohne bewiesenen Effekt beeinflusst » ; les pousses latérales du piment sont fertiles ; préférer un rabattage d'ensemble pour contrôler la taille ; **retirer la Königsblüte** (fleur terminale de la première fourche) a un effet « nahezu gesichert » sur la ramification
+  · Grade C. Pages : « Pincement », « Quand ne pas tailler ? »
+
+- [Chili-Pflanzen schneiden & richtig ausgeizen](https://www.beetliebe.de/blog/chili-ausgeizen/) — Mirco Radtke, Beetliebe.de, 2025-12-22 · allemand · guide ★
+  · Relue : oui · Droits : inspiration seule
+  · Gestes : éclaircir les pousses mal placées pour aérer (surtout Jalapeño, moisissures) ; pousses tendres aux doigts, lignifiées aux ciseaux ; intervenir sur une plante « sichtbar wächst und stabil wirkt », pas après rempotage ni en canicule ; hivernage : ne garder que la charpente, 10-15 °C
+  · Grade D. Pages : « Défoliation », « Taille d'hivernage »
+
+- [Chili-Pflanzen zurückschneiden](https://www.chili-shop24.de/chili-pflanzen-zurueckschneiden) — Chili-Shop24 · allemand · vendeur ★
+  · Relue : non (extrait) : étêter les pousses filantes à partir de **40-50 cm**, toujours au-dessus d'un nœud ; hivernage : tige principale rabattue à 30-40 cm au-dessus du pot
+  · Grade D. Page : « Taille d'hivernage »
+
+### Guides hispanophones
+
+- [Cultivo de Chile Habanero](https://www.intagri.com/articulos/hortalizas/cultivo-de-chile-habanero) — Equipo Editorial INTAGRI (Mexique), 2022 · espagnol · vulgarisation agronomique ★★★
+  · Relue : oui · Droits : inspiration seule
+  · Gestes (production) : « poda baja temprana por debajo de la primera horqueta » pour éviter une nouaison trop précoce qui affaiblit ; serre : **système hollandais à 3 tiges** tutorées ; « los tallos secundarios se deben capar o despuntar después de 3 o 4 nudos productivos », puis supprimés après récolte ; plein champ : système espagnol
+  · Rendements : 10,8-26,5 t/ha en plein champ, > 40 t/ha en abri
+  · Grade C professionnel — la version *chinense* du système « V » : **pincer un latéral après 3-4 nœuds fructifères**, puis le retirer une fois récolté. Pages : « Palissage », « Taille de formation », « Taille pour limiter la hauteur »
+
+- [Podar las plantas de chile y pimiento](https://chili-plants.com/es/cuidado-plantas-chile/poda-plantas-chile/) — Chili-Plants.com · espagnol · guide ★
+  · Relue : oui · Droits : inspiration seule
+  · Prend position : la taille « no es necesaria », le piment est buissonnant, « plus grand = plus de fruits » ; seul geste conseillé : retirer la **première fleur** (« flor del rey ») ; couper par temps sec ; tester sur un plant
+  · Grade D. Page : « Quand ne pas tailler ? »

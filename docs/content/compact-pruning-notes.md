@@ -305,12 +305,39 @@ un *chinense* en intérieur et « 1-2 semaines » en général), un nombre de fr
   brouillon (pincer tôt, ouvrir les branches, couper peu mais souvent) et les repères 10-12 cm /
   22-25 cm / 27 cm, qui sont **cohérents** avec le corpus mais restent des repères de praticien.
 
+## 9 bis. Complément du 2026-09-19 : les guides de taille
+
+Une quatrième campagne a relu 16 guides de praticiens (anglais, français, allemand, espagnol) et
+consigné 7 vidéos non visionnées ([sources du domaine 17](../../sources/guide/17-taille-et-conduite/sources.md),
+« quatrième campagne »). Ce que ça change ici :
+
+- **Le consensus a tourné** : Pepper Geek (2024), Sandia Seed (2025), Peter Pech (2021) ont
+  abandonné l'étêtage systématique faute de gain de rendement. Aucun ne dit que ça nuit — ça
+  coûte du temps. Notre cas est justement l'exception que Sandia Seed nomme : « growing peppers
+  indoors in containers needing height management ».
+- **Peter Pech, Bratislava 2015** (13 variétés × 2, étêtées sous la première fourche) : **Aji
+  Fantasy (*baccatum*) a très bien ramifié**, comme les autres *baccatum* et Caramel Bhut Jolokia ;
+  les *annuum* ramifient déjà seuls ; la plus grêle (Aji Habanero) est la plus lente à repartir.
+  Ça nuance le § 6.A : le *baccatum* n'a pas de mal à **ramifier**, il a du mal à **rester court**.
+- **Chilli King** déconseille l'étêtage des superhots lents (Habanero, Naga, Reaper) — cohérent
+  avec la réserve du § 6.A sur le Reaper.
+- **chili-balkon.de** : on ne retire jamais les pousses des aisselles (elles portent les fruits),
+  et la taille est *obligatoire* sur Tabasco et sur les *baccatum* de 1,5 m.
+- **INTAGRI** (habanero en serre, système hollandais à 3 tiges) : pincer un latéral après 3-4 nœuds
+  fructifères, le retirer une fois récolté — la règle de **rotation des branches** qui manquait au
+  geste n° 7.
+- Les repères d'étêtage des guides vont de « 1 cm de pointe à 15 cm » à « 40-50 cm » : pour rester
+  sous 30 cm, seul le premier a un sens, ce que la page dira explicitement.
+
 ## 10. Ce qu'il manque
 
 - **L'observation de terrain** : journal de l'étagère du salon, par plante — date et hauteur de
   chaque pincement, jours avant redébourrement, fleurs, nouaisons, fruits mûrs, PPFD au niveau de la
   canopée. C'est la seule façon de passer de D à B pour Charapita, Fantasy Stripey et Reaper, et de
   produire le premier chiffre de « délai de repousse sous LED ».
+- Visionner les comparaisons appariées filmées (Epic Gardening 2025, deux jalapeños ; Advanced
+  Basics 2020, deux serranos ; Executive Gardener 2021, shishitos ; Khang Starr 2015) et en tirer
+  des observations B.
 - Relire les dix sources non ouvertes, en priorité : The Hot Pepper 78364 (jalapeños étêtés,
   chiffres à confirmer), Scotch Bonnet 2018 (auteurs, chiffres), Coon 2017 (hauteurs de 25
   ornementaux), ASEJ 2025 (hauteur de coupe), Frontiers 2022 (fleurs par nœud).

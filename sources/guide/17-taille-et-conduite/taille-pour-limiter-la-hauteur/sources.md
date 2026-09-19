@@ -248,3 +248,14 @@ Trois PDF sont dans ce dossier (hors git) : `acharya-2022-pinching-chilli-rjoas.
 
 - **Étagère du salon** (150 × 40 × 45 cm, LED, coco et mèches) — [setups-from-the-field.md](../../../../docs/content/setups-from-the-field.md) · quatre piments taillés à 30 cm : Aji Charapita (*chinense*), Aji Fantasy Stripey (*baccatum*), Carolina Reaper (*chinense*), QuickFire F1 (*annuum*) — `obs-field-shelf-2026`
   · Statut : **en cours, aucun résultat consigné**. C'est la seule observation du corpus qui teste exactement le scénario (taille à 30 cm + production sous LED) ; à documenter comme le journal Spicemad de l'axe fenêtre : date de chaque pincement, hauteur, nombre de fleurs, nouaisons, fruits mûrs, par plante
+
+## 8. Guides de taille (quatrième campagne, 2026-09-19)
+
+Fiches complètes dans [../sources.md](../sources.md). Ce qui concerne cette page :
+
+- **Repères d'étêtage divergents** : 1-2,5 cm de pointe à 15-20 cm (Chilli King, Epic Gardening), 3ᵉ-4ᵉ nœud (Pepper Geek), 25-30 cm sous le nœud du haut (Zamnesia, chili-balkon.de), 30 cm à la deuxième paire de feuilles (Illinois Extension), 40-50 cm (chili-shop24). Sous 30 cm, seul le premier convient.
+- **Sandia Seed** nomme l'exception où l'étêtage garde son sens : « growing peppers indoors in containers needing height management » — et conseille de le faire **sous lampe, plusieurs semaines avant la sortie**.
+- **Peter Pech (Bratislava, 2015)** : Aji Fantasy (*baccatum*) étêté sous la première fourche a « excellemment » ramifié ; Aji Habanero, grêle, le plus lent à repartir ; les *annuum* ramifient seuls. **Chilli King** : ne pas étêter les superhots lents (Reaper).
+- **chili-balkon.de** : ne jamais retirer les pousses latérales des aisselles (ce sont elles qui portent) ; taille obligatoire sur Tabasco et sur les *baccatum* de 1,5 m.
+- **INTAGRI (habanero en serre)** : pincer un latéral « después de 3 o 4 nudos productivos » puis le retirer une fois récolté — la règle de rotation des branches à transposer sous étagère.
+- **Mon Jardin Potager** : en climat frais, pincer au-dessus de la feuille qui suit le dernier fruit — la variante « on garde le fruit, on coupe au-dessus » du geste n° 5 des notes.

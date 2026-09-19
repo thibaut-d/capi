@@ -27,3 +27,7 @@ Publications remontées par le propriétaire ; DOI résolus via CrossRef, notice
 - [Parniani & Haghighi 2022 — The effect of adjusting fruit loading by pruning on the yield and quality of sweet pepper in low light conditions](https://doi.org/10.1016/j.sajb.2022.03.001) — *South African Journal of Botany* 147, anglais, étude ★★ · Niveau A (preuve primaire)
   · Droits : © Elsevier — **inspiration seule** (titre confirmé via CrossRef ; texte non relu)
   · Ce qu'on y prend (note du propriétaire) : compare 6 000 et 14 000 lux et plusieurs charges en fruits ; pertinent pour le scénario baie vitrée / étagère à lumière limitée — en gardant que lux ≠ PPFD et qu'il s'agit de poivron.
+
+## Guides de taille (2026-09-19)
+
+Voir la quatrième campagne dans [../sources.md](../sources.md) (« guides de taille du piment », 2026-09-19) : RHS (« not usually needed … a bigger crop of smaller fruits », peut retarder) ; Sandia Seed (pas plus de fruits) ; Pepper Geek 2024 (« little overall gain ») ; Peter Pech, 13 variétés étêtées à Bratislava (ramification variable selon l'espèce, étêtage abandonné en 2021) ; trois vidéos de comparaison appariée à visionner : Epic Gardening 2025 (deux jalapeños), Advanced Basics 2020 (deux serranos), Executive Gardener 2021 (shishitos à 60 jours).
