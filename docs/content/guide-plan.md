@@ -1110,7 +1110,8 @@ Hungarian Round (500, cerise à farcir) · Aji Monagre (Équateur, à vérifier 
 Bolivian Rainbow Sweet Giant (F6, sélection Fatalii) · Tangerine Dream (ornemental doux, 50 SHU) ;
 à sécher et moudre — Feher Ozon (paprika hongrois, 500) · Žitava Sweet Paprika (Slovaquie, Real
 Seeds) · Rezha Macedonian (1 200-5 000) · Lombardo (250-750, pickles) · Chilhuacle Negro (Oaxaca,
-mole negro, 1 850) · Costeño Amarillo (Oaxaca, 1 500) · Cascabella (3 500, cône jaune des pickles).
+mole negro, 1 850) · Costeño Amarillo (Oaxaca, 1 500) · Cascabella (3 500, cône jaune des pickles) ·
+Piment de Bresse (poivre rouge de Romenay, 1 500-2 500, CoqHot ; dossier `de-bresse`).
 Réputation gustative ✓ (ajout 2026-09-19, sources dans `sources/guide/varietes/<slug>/sources.md`) :
 Aleppo (Halaby ; Arche du goût, épice turco-syrienne) · Urfa biber (Isot ; fumé-raisin par « sweating »)
 · Diavolicchio calabrese (à cadrer : « peperoncino calabrese » couvre plusieurs variétés). Déjà listés et
@@ -1126,7 +1127,8 @@ Relevés dans les catalogues ✿✿ (2026-09-19) : Dedo de Moça Sweet Ají (Rea
 Achard (La Réunion, 1 500-2 500 ; *baccatum* chez Tummelsta, *chinense* chez CoqHot) · Peachadew
 (Chris Fowler, 1 000-3 000) · Uba Tuba (Brésil, 300) · Pequante (cerise creuse à farcir, Fatalii) ·
 Aji Ayuyo (Pérou, 1 000-2 000) · Aji Calabaza (800-2 000) · Mad Hatter F1 (PanAmerican, AAS 2017,
-750 ; couronne d'évêque douce).
+750 ; couronne d'évêque douce) · Peppapeach Stripey (Matt Layton, Refining Fire Chiles, 2021 ; 1 000-1 500,
+pêche rayé de rouge — distinct du Peppapeach de Chris Fowler listé ci-dessous).
 Réputation gustative ✓ (ajout 2026-09-19) : Ají Amarillo (pilier de la cuisine péruvienne, « Flavor of
 the Year » McCormick 2025 ; 800 SHU frais sur l'accession INIA 2016) · Lemon Drop (Ají Limón, *baccatum*
 jaune ; ≠ Ají Limo) · Bishop's Crown (Christmas Bell ; ailes douces, cœur piquant) · Sugar Rush Peach
