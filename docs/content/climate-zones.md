@@ -159,7 +159,7 @@ c'est le **calendrier**, et il change partout dans l'app, pas seulement dans la 
 
 ## 6. Densité des villes de référence et priorités
 
-Le jeu de 1 050 villes (297 en v4, puis 56 latino-américaines, 71 bassins de production, 120 villes de marché, de passionnés, de consommation et de défi, les 70 capitales manquantes — toutes les capitales des 194 États sont couvertes — et 433 grandes villes non capitales : plus de 300 000 habitants dans les pays de marché, 1,5 million ailleurs, plus les villes moyennes françaises, allemandes, britanniques, italiennes, espagnoles et nord-américaines) est volontairement plus dense là où la culture est difficile et où sont les
+Le jeu de 1 129 villes (297 en v4, puis 56 latino-américaines, 71 bassins de production, 120 villes de marché, de passionnés, de consommation et de défi, les 70 capitales manquantes — toutes les capitales des 194 États sont couvertes — et 433 grandes villes non capitales, puis 79 villes de densification des pays « fans de piment » (Allemagne 49, Royaume-Uni 56) : plus de 300 000 habitants dans les pays de marché, 1,5 million ailleurs, plus les villes moyennes françaises, allemandes, britanniques, italiennes, espagnoles et nord-américaines) est volontairement plus dense là où la culture est difficile et où sont les
 clients : Europe (103 villes), Amérique du Nord (53), Japon et Corée, hémisphère Sud tempéré (30).
 Le reste du monde (98) suffit à ancrer les zones 11 à 14 et à tester la grille. Priorités de
 rédaction du guide, par difficulté × clients : zones 5, 6, 8, 9 (la chaleur manque) et 7, 10, 4

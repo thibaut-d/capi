@@ -1591,3 +1591,130 @@ Répartition des 433 : zone 2 : 71 ; 5 : 64 ; 12 : 49 ; 4 : 39 ; 11 : 36 ; 14 : 
 | León (Espagne) | ES | 840 | 1164 | 12.3 (Aug) | 27.1 | -0.7 | 496 / 3 | E3 × H1 | nuits fraîches, altitude | 6 (limite) | 840 m, meseta nord |
 
 </details>
+
+
+## Densité dans les pays « fans de piment » (2026-09-19)
+
+Question : les pays où la communauté des cultivateurs amateurs est la plus dense (Allemagne du
+forum Hot-Pain, Royaume-Uni des chilli festivals, Pays-Bas, Hongrie, pays nordiques de Fatalii
+et de Chilifoorumi, Tchéquie, Thaïlande) ont-ils assez de villes de référence ? Bilan avant cette
+passe : Allemagne 27, Royaume-Uni 30, Pays-Bas 6, Hongrie 4, Finlande 7, Suède 7, Norvège 7,
+Danemark 4, Tchéquie 4, Thaïlande 5. **79 villes ajoutées — 1 129 villes de référence** ; après :
+Allemagne 49, Royaume-Uni 56, Pays-Bas 9, Hongrie 9, Finlande 11, Suède 13, Norvège 8, Danemark 6,
+Tchéquie 7, Thaïlande 10. Choix : les climats *extrêmes* de chaque pays plutôt que les banlieues —
+Allgäu et Haute-Franconie (Kempten, Hof : la « Sibérie bavaroise »), Forêt-Noire, lac de
+Constance, vallées viticoles du Rhin et de la Moselle, Lusace ; Cornouailles, Scilly, île de Wight,
+Jersey, île de Man, Hébrides, Orcades, Caithness, Highlands, Irlande du Nord ; Gotland, Bornholm,
+Jämtland, Carélie. Six sans tableau : Mayence, Siegen, Sylt, Middelbourg, Zwolle, Ålesund.
+
+| Ville | Pays | Alt. | GDD été | Tn chaud | Tx chaud | Tn froid | P an / mois secs | Cases | Modificateurs | Zone | Note |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Kempten | DE | 674 | 763 | 12 (Jul) | 23.2 | -4.6 | 1224 / 0 | E3 × H1 | nuits fraîches, altitude | 6 | Allgäu, la région la plus froide d'Allemagne habitée |
+| Garmisch-Partenkirchen | DE | 708 | 730 | 11.2 (Jul) | 23.4 | -5.8 | 1373 / 0 | E3 × H2 | nuits fraîches, mousson / été très humide, altitude | 6 (limite) | Alpes bavaroises |
+| Passau | DE | 312 | 984 | 13.6 (Jul) | 24 | -3.7 | 876 / 0 | E3 × H1 | nuits fraîches | 5 | Basse-Bavière, Danube |
+| Bayreuth | DE | 340 | 885 | 11.1 (Jul) | 25 | -4.4 | 597 / 0 | E3 × H1 | nuits fraîches | 5 | Haute-Franconie, froide |
+| Hof | DE | 495 | 724 | 12 (Jul) | 22.4 | -3.8 | 713 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | « Sibérie bavaroise » |
+| Ulm | DE | 478 | 895 | 13.2 (Jul) | 23.3 | -3 | 733 / 0 | E3 × H1 | nuits fraîches | 5 | plateau souabe |
+| Constance | DE | 405 | 1149 | 15 (Jul) | 25.7 | -1 | 834 / 0 | E3 × H1 | — | 5 (limite) | lac de Constance, microclimat doux |
+| Heidelberg | DE | 114 | 1351 | 15.7 (Jul) | 26 | 0 | 724 / 0 | E2 × H1 | — | 4 | fossé rhénan |
+| Trèves | DE | 137 | 1027 | 13.7 (Jul) | 25.2 | -0.4 | 745 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Moselle, vignes |
+| Coblence | DE | 65 | 1103 | 13.8 (Jul) | 25.2 | -0.3 | 637 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | confluent Rhin-Moselle |
+| Aix-la-Chapelle | DE | 173 | 1012 | 14.4 (Jul) | 23.7 | 0.8 | 810 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Eifel, océanique |
+| Osnabrück | DE | 63 | 978 | 13.6 (Jul) | 23.7 | -0.3 | 865 / 0 | E3 × H1 | nuits fraîches | 5 | Basse-Saxe ouest |
+| Oldenbourg | DE | 7 | 1045 | 13.4 (Jul) | 23.2 | -0.3 | 813 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | plaine du Nord |
+| Lunebourg | DE | 17 | 809 | 12.3 (Jul) | 21.9 | -2.2 | 610 / 0 | E3 × H1 | nuits fraîches | 5 | lande |
+| Brunswick | DE | 75 | 975 | 13.6 (Jul) | 23.9 | -0.7 | 615 / 0 | E3 × H1 | nuits fraîches | 5 | Basse-Saxe est |
+| Göttingen | DE | 150 | 880 | 11.9 (Jul) | 24 | -1.4 | 621 / 0 | E3 × H1 | nuits fraîches | 5 | Basse-Saxe sud |
+| Schwerin | DE | 38 | 923 | 13.8 (Jul) | 23.3 | -1.1 | 633 / 0 | E3 × H1 | nuits fraîches | 5 | Mecklembourg |
+| Chemnitz | DE | 300 | 889 | 13.6 (Aug) | 23.2 | -2.3 | 733 / 0 | E3 × H1 | nuits fraîches | 5 | Saxe, Erzgebirge |
+| Halle | DE | 88 | 1064 | 14.1 (Jul) | 25 | -1.8 | 532 / 1 | E3 × H1 | nuits fraîches | 5 (limite) | Saxe-Anhalt, sec |
+| Cottbus | DE | 75 | 1107 | 13.8 (Jul) | 25.6 | -2.1 | 566 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Lusace, continental |
+| Görlitz | DE | 200 | 984 | 13.4 (Jul) | 24.2 | -2.8 | 646 / 0 | E3 × H1 | nuits fraîches | 5 | frontière polonaise |
+| Freudenstadt | DE | 728 | 635 | 11.9 (Jul) | 21.5 | -2.9 | 1548 / 0 | E4 × H1 | nuits fraîches, altitude | 6 (limite) | Forêt-Noire |
+| Stoke-on-Trent | UK | 120 | 637 | 11.8 (Jul) | 20.2 | 1.4 | 828 / 0 | E4 × H1 | nuits fraîches | 9 (limite) | Midlands nord |
+| Middlesbrough | UK | 15 | 595 | 10.9 (Jul) | 20.6 | 1 | 596 / 0 | E4 × H1 | nuits fraîches | 9 | Tees |
+| Carlisle | UK | 20 | 628 | 11.9 (Jul) | 19.8 | 1.8 | 919 / 0 | E4 × H1 | nuits fraîches | 9 (limite) | Cumbria |
+| Blackpool | UK | 10 | 742 | 13 (Aug) | 19.5 | 2.2 | 887 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | côte du Lancashire |
+| Chester | UK | 25 | 757 | 12.1 (Jul) | 21.1 | 1.8 | 729 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Cheshire |
+| Shrewsbury | UK | 70 | 683 | 11.5 (Jul) | 21.1 | 1.2 | 683 / 0 | E4 × H1 | nuits fraîches | 9 (limite) | Shropshire |
+| Gloucester | UK | 15 | 969 | 13.4 (Jul) | 23.2 | 2.3 | 867 / 0 | E3 × H1 | nuits fraîches | 5 | Severn |
+| Bournemouth | UK | 10 | 855 | 12.1 (Jul) | 22.2 | 1.6 | 877 / 0 | E3 × H1 | nuits fraîches | 5 | côte du Dorset |
+| Portsmouth | UK | 5 | 972 | 13.7 (Aug) | 21.8 | 2.7 | 768 / 0 | E3 × H1 | nuits fraîches | 5 | côte sud |
+| Margate | UK | 10 | 840 | 13.7 (Aug) | 21.9 | 1.9 | 613 / 0 | E3 × H1 | nuits fraîches | 5 | Kent, le plus ensoleillé |
+| Ipswich | UK | 10 | 873 | 12.3 (Jul) | 23.2 | 0.8 | 568 / 0 | E3 × H1 | nuits fraîches | 5 | Suffolk |
+| Peterborough | UK | 10 | 809 | 12.3 (Jul) | 22.1 | 1.4 | 614 / 0 | E3 × H1 | nuits fraîches | 5 | Fens |
+| Lincoln | UK | 20 | 803 | 12.7 (Jul) | 21.6 | 1.6 | 615 / 0 | E3 × H1 | nuits fraîches | 5 | Lincolnshire |
+| Milton Keynes | UK | 80 | 812 | 12 (Aug) | 22.1 | 1.5 | 653 / 0 | E3 × H1 | nuits fraîches | 5 | Buckinghamshire |
+| Torquay | UK | 10 | 932 | 13.6 (Jul) | 21.1 | 4 | 1079 / 0 | E3 × H1 | nuits fraîches | 5 | Riviera anglaise |
+| Penzance | UK | 10 | 806 | 13.1 (Aug) | 20.1 | 4.4 | 1094 / 0 | E3 × H1 | nuits fraîches | 5 | Cornouailles, presque sans gel |
+| Îles Scilly | UK | 10 | 892 | 14.3 (Aug) | 19.7 | 6.3 | 879 / 0 | E3 × H0 | nuits fraîches | 5 | le climat le plus doux du Royaume-Uni |
+| Newport (Île de Wight) | UK | 20 | 897 | 15.1 (Aug) | 19.9 | 4.3 | 725 / 0 | E3 × H1 | — | 5 | île de Wight |
+| Saint-Hélier | JE | 10 | 956 | 14.3 (Aug) | 20.6 | 3.8 | 866 / 0 | E3 × H1 | nuits fraîches | 5 | Jersey, îles Anglo-Normandes |
+| Douglas (Man) | IM | 10 | 650 | 12.7 (Aug) | 18.2 | 3.9 | 883 / 0 | E4 × H1 | nuits fraîches | 9 (limite) | île de Man |
+| Stornoway | UK | 10 | 343 | 11 (Aug) | 16.4 | 2.4 | 1236 / 0 | E4 × H1 | nuits fraîches, jours longs | 9 | Hébrides |
+| Kirkwall | UK | 10 | 298 | 10.5 (Aug) | 16.2 | 2.1 | 1049 / 0 | E4 × H1 | nuits fraîches, jours longs | 9 | Orcades |
+| Fort William | UK | 10 | 454 | 10.8 (Jul) | 18.5 | 1 | 1504 / 0 | E4 × H1 | nuits fraîches, jours longs | 9 | Highlands ouest, 2 000 mm |
+| Perth (Écosse) | UK | 20 | 576 | 11.2 (Jul) | 20.1 | 0.5 | 865 / 0 | E4 × H1 | nuits fraîches, jours longs | 9 | Écosse centrale |
+| Wick | UK | 10 | 288 | 10.4 (Aug) | 16.3 | 1.4 | 793 / 0 | E4 × H1 | nuits fraîches, jours longs | 9 | nord de l'Écosse |
+| Aberystwyth | UK | 10 | 663 | 11.7 (Jul) | 19.9 | 2.1 | 1242 / 0 | E4 × H1 | nuits fraîches | 9 (limite) | côte galloise |
+| Derry | UK | 10 | 594 | 11.7 (Jul) | 18.9 | 2.5 | 861 / 0 | E4 × H1 | nuits fraîches | 9 | Irlande du Nord ouest |
+| Armagh | UK | 60 | 625 | 11.8 (Jul) | 19.7 | 2 | 824 / 0 | E4 × H1 | nuits fraîches | 9 (limite) | Irlande du Nord |
+| Enschede | NL | 40 | 901 | 12.1 (Jul) | 23.6 | -0.2 | 784 / 0 | E3 × H1 | nuits fraîches | 5 | Twente, est |
+| Arnhem | NL | 20 | 926 | 12.6 (Jul) | 23.4 | 0 | 868 / 0 | E3 × H1 | nuits fraîches | 5 | Gueldre |
+| Leeuwarden | NL | 2 | 831 | 12.9 (Jul) | 21.4 | 0.3 | 829 / 0 | E3 × H1 | nuits fraîches | 5 | Frise |
+| Miskolc | HU | 130 | 1433 | 16 (Jul) | 28.1 | -3.9 | 644 / 1 | E2 × H1 | — | 4 | nord-est hongrois |
+| Győr | HU | 115 | 1458 | 15.6 (Jul) | 28.2 | -2.7 | 570 / 1 | E2 × H1 | — | 4 | nord-ouest |
+| Kecskemét | HU | 120 | 1535 | 15.7 (Jul) | 28.4 | -3.3 | 540 / 2 | E2 × H1 | — | 4 | grande plaine, paprika |
+| Nyíregyháza | HU | 115 | 1452 | 15.6 (Jul) | 27.8 | -3.6 | 546 / 2 | E2 × H1 | — | 4 | est |
+| Szombathely | HU | 215 | 1326 | 14.8 (Jul) | 27.3 | -3.1 | 613 / 2 | E2 × H1 | nuits fraîches | 4 (limite) | ouest, piémont alpin |
+| Lahti | FI | 100 | 517 | 11.7 (Jul) | 23.1 | -9.8 | 638 / 1 | E4 × H2 | nuits fraîches, jours longs | 9 | sud finlandais |
+| Joensuu | FI | 80 | 513 | 12.5 (Jul) | 21.9 | -12.2 | 616 / 0 | E4 × H2 | nuits fraîches, jours longs | 9 | Carélie |
+| Vaasa | FI | 5 | 477 | 12 (Jul) | 21.1 | -9.1 | 512 / 3 | E4 × H2 | nuits fraîches, jours longs | 9 | côte ouest, ensoleillée |
+| Lappeenranta | FI | 100 | 599 | 13.2 (Jul) | 22.4 | -9.6 | 611 / 1 | E3 × H2 | nuits fraîches, jours longs | 8 (limite) | sud-est |
+| Linköping | SE | 50 | 693 | 12 (Jul) | 22.9 | -4.7 | 605 / 2 | E4 × H1 | nuits fraîches, jours longs | 9 (limite) | Östergötland |
+| Örebro | SE | 30 | 748 | 12.3 (Jul) | 23.5 | -5 | 678 / 0 | E3 × H1 | nuits fraîches, jours longs | 5 (limite) | centre |
+| Karlstad | SE | 50 | 565 | 11.5 (Jul) | 22 | -6 | 700 / 0 | E4 × H2 | nuits fraîches, jours longs | 9 | Värmland, le plus ensoleillé |
+| Sundsvall | SE | 10 | 510 | 11.7 (Jul) | 21.7 | -10.4 | 601 / 1 | E4 × H2 | nuits fraîches, jours longs | 9 | Norrland côtier |
+| Visby | SE | 20 | 681 | 13.2 (Jul) | 21.6 | -2.6 | 533 / 3 | E3 × H1 | nuits fraîches, jours longs | 5 (limite) | Gotland |
+| Östersund | SE | 310 | 366 | 11.1 (Jul) | 19.5 | -8.8 | 534 / 3 | E4 × H2 | nuits fraîches, jours longs | 9 | Jämtland, intérieur |
+| Lillehammer | NO | 180 | 443 | 11.3 (Jul) | 21.9 | -8.7 | 716 / 0 | E4 × H2 | nuits fraîches, jours longs | 9 | vallée intérieure |
+| Esbjerg | DK | 10 | 683 | 12.5 (Jul) | 20.4 | -0.2 | 822 / 0 | E4 × H1 | nuits fraîches, jours longs | 9 (limite) | Jutland ouest |
+| Rønne | DK | 10 | 800 | 14.9 (Aug) | 21 | -0.2 | 489 / 1 | E3 × H1 | nuits fraîches, jours longs | 5 | Bornholm |
+| Olomouc | CZ | 220 | 1180 | 14 (Jul) | 26.3 | -4.3 | 532 / 4 | E3 × H1 | nuits fraîches | 5 (limite) | Moravie |
+| České Budějovice | CZ | 385 | 1018 | 13.2 (Jul) | 26 | -3.5 | 659 / 3 | E3 × H1 | nuits fraîches | 5 (limite) | Bohême du Sud |
+| Liberec | CZ | 375 | 843 | 12 (Jul) | 23.6 | -3.9 | 846 / 0 | E3 × H1 | nuits fraîches | 5 | Bohême du Nord, montagnes |
+| Udon Thani | TH | 180 | 3936 | 25.1 (Jun) | 33.6 | 16.7 | 1445 / 4 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | Isan nord |
+| Nakhon Ratchasima | TH | 190 | 3992 | 25.4 (May) | 35.4 | 19.2 | 1123 / 4 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Isan, bassin de piment oiseau |
+| Hat Yai | TH | 10 | 3739 | 24.1 (May) | 34.1 | 22 | 1756 / 1 | E0 × H0 | nuits > 24 °C | 11 | sud, très humide |
+| Chiang Rai | TH | 390 | 3594 | 24 (Jun) | 32.5 | 13.8 | 1723 / 3 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | nord, hiver frais |
+| Sukhothai | TH | 50 | 4127 | 24.9 (Jun) | 33.8 | 18.2 | 1298 / 5 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | C. annuum et poivron « au frais » |
+
+Correction manuelle : Freudenstadt (Forêt-Noire, 730 m, 635 GDD) en 6 plutôt que 9. Le CSV marque
+désormais aussi la limite E3/E4 (600-760 GDD).
+
+### Ce que la densification apprend
+
+1. **L'Allemagne entière tient dans trois cases.** Zone 4 : seulement le fossé rhénan (Mannheim,
+   Karlsruhe, Heidelberg, Fribourg). Zone 5 : tout le reste des plaines et collines, de Passau à
+   Schwerin, avec 720-1 150 GDD et des nuits de juillet à 11-15 °C — Hof, Bayreuth, Lunebourg et
+   Göttingen sont sous 900 GDD. Zone 6 : Allgäu, Alpes, Forêt-Noire. Il n'y a pas de zone 8 en
+   Allemagne hors Berlin-Dresde-Stuttgart (H2 par leur station). Pour le guide : l'Allemagne est
+   « le pays de la zone 5 », et le brief de la zone 5 doit parler allemand autant qu'anglais.
+2. **Le Royaume-Uni se lit en trois bandes** : la côte sud et le sud-ouest en 5 avec un hiver
+   presque sans gel (Torquay, Penzance, Scilly : Tn froid 4-6 °C — hivernage dehors possible,
+   mais 800-930 GDD seulement, le plant survit sans mûrir) ; les Midlands, le Nord et le pays de
+   Galles à la limite E3/E4 (Stoke, Shrewsbury, Carlisle, Middlesbrough, Aberystwyth : 595-683
+   GDD) ; l'Écosse et l'Ulster en 9 franc (Stornoway 343, Kirkwall 298, Wick 288 GDD : rien
+   dehors). Margate, « la plus ensoleillée », ne dépasse pas 840 GDD : au Royaume-Uni la serre
+   n'est pas une option mais la règle, ce que confirment Sea Spring Seeds et South Devon Chilli
+   Farm (tunnels).
+3. **La Hongrie est homogène** : Miskolc, Győr, Kecskemét, Nyíregyháza, Szombathely comme Budapest
+   et Szeged, 1 330-1 540 GDD, nuits 15-16 °C, hivers à −3/−4 °C — la « variante continentale
+   sèche » de la zone 4 sur tout le pays, d'où le paprika.
+4. **Les pays nordiques se coupent au cercle de 700 GDD** : Örebro, Visby, Rønne, Lappeenranta
+   passent E3 (600-800) ; Lahti, Joensuu, Vaasa, Karlstad, Sundsvall, Östersund, Lillehammer
+   restent E4 (370-570) — tous avec des jours de 18-20 h. Le modèle Fatalii (serre non chauffée +
+   démarrage intérieur) est le seul qui vaille des deux côtés de la ligne.
+5. **La Thaïlande hors Bangkok** : l'Isan et le Nord (Udon Thani, Chiang Rai) ont un hiver à
+   14-17 °C la nuit — zone 12 à saison fraîche, celle des poivrons et *C. annuum* « au frais » de
+   Sukhothai et Chiang Mai signalés par le STDF.

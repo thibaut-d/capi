@@ -9,7 +9,7 @@ const FRMON = { Jan: 'janv.', Feb: 'févr.', Mar: 'mars', Apr: 'avr.', May: 'mai
 const all = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')).filter(c => !c.missing);
 const over = process.argv[3] ? JSON.parse(fs.readFileSync(process.argv[3], 'utf8')) : {};
 const existing = new Set(fs.readFileSync(CSV, 'utf8').split('\n').slice(1).filter(Boolean).map(l => l.split(';')[0]));
-const boundary = c => (c.E === 'E3' && c.gdd >= 1000) ? ' — limite E2/E3 (1 000-1 250 GDD)' : (c.E === 'E2' && c.gdd < 1350 ? ' — limite E2/E3' : '');
+const boundary = c => (c.E === 'E3' && c.gdd >= 1000) ? ' — limite E2/E3 (1 000-1 250 GDD)' : (c.E === 'E2' && c.gdd < 1350 ? ' — limite E2/E3' : (c.E === 'E4' && c.gdd >= 600 ? ' — limite E3/E4 (600-700 GDD)' : (c.E === 'E3' && c.gdd < 760 ? ' — limite E3/E4' : '')));
 const r1 = v => (v == null ? '' : (Math.round(v * 10) / 10).toString());
 const csvq = s => '"' + String(s).replace(/"/g, "'").replace(/;/g, ',') + '"';
 const rows = []; const byZone = {};
