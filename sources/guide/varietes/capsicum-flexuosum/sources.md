@@ -70,3 +70,14 @@ Affirmations (grade C, à citer comme telles) : [Cicada Seeds](https://cicadasee
 Écologie (grade D) : [Barboza et al. 2022 (Plazi)](https://tb.plazi.org/GgServer/html/7BFABB1DD1DF04964EE34D810FD8D1E3), CC BY 4.0 — Misiones et Corrientes, Paraguay oriental, Brésil (MG, PR, RS, SC, SP) ; sous-bois et lisières de forêts, dont la forêt ombrophile mixte à araucarias ; 30-1 300 m ; fleurit presque toute l'année ; « pimenta-braba », « cumbari ». La [forêt ombrophile mixte](https://pt.wikipedia.org/wiki/Floresta_ombr%C3%B3fila_mista) (CC BY-SA) a des hivers froids à gelées, neige occasionnelle et températures négatives.
 
 Points de fiche : caduque, repart du collet, lignée variable (8 origines chez Anfänger2013, « des différences de rusticité »), jeunes plants plus fragiles, sol sec et abri de pluie dans tous les succès ; hybridation baccatum × flexuosum possible en mère baccatum ([Hot-Pain, projet hybrides](https://chiliforum.hot-pain.de/threads/c-flexuosum-x-c-pubescens-c-flexuosum-x-c-baccatum-begrenzt-winterharte-chili.33258/page-11)), rocoto × flexuosum échoué.
+
+## Axe « piments increvables » (2026-09-19)
+
+Flexuosum est l'exemple de la page « Les piments increvables : qui résiste à quoi ? » pour **un seul
+axe : le gel** (grade A, ci-dessus). La recherche de la page
+([`../../01-bases/les-piments-increvables-qui-resiste-a-quoi/sources.md`](../../01-bases/les-piments-increvables-qui-resiste-a-quoi/sources.md),
+section 9) n'a trouvé **aucune preuve** pour les autres axes : pas de mesure de sécheresse ni de
+canicule, pas d'observation de sol trempé, et une écologie (30-1 300 m, sud du Brésil humide, Barboza
+2022) qui ne laisse pas présumer de tolérance à la sécheresse. Dans la grille des axes, flexuosum
+reste donc : gel **A** · nuits fraîches **B** (froid non gélif, notes gel) · sécheresse, canicule,
+sol trempé, sol pauvre : *non documentés*. Ne pas la présenter comme « increvable » en général.
