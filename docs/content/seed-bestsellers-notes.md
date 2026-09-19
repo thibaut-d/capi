@@ -135,6 +135,13 @@ confirmer : le prompt de recherche tranchera.
   lignées présentes chez au moins deux producteurs (16 fiches prioritaires, Habanero en tête), ✪
   pour les autres (75 lignées, espèce à confirmer). `scripts/seed-bestsellers-gap.mjs --top 24`
   ne renvoie plus aucune lignée sans fiche.
+- Dossiers de sources créés pour les 13 lignées ✪✪ qui n'en avaient pas (rawit, kashmiri, piri-piri,
+  madame-jeanette, ring-of-fire, peppapeach, numex-twilight, buena-mulata, bolivian-rainbow,
+  peter-pepper, korean-gochu, spaghetti, big-black-mama) : une à trois fiches produit lues chez les
+  semenciers où la variété est en tête de tri, avec les chiffres vendeurs et leurs contradictions
+  (Rawit 50 000–400 000 SHU, Bolivian Rainbow 20 000–62 000). Habanero, Aji Amarillo et Bishop's
+  Crown avaient été créés le même jour par la campagne « réputation gustative » (plan v1.11).
+  `sources/guide/varietes/readme.md` est à regénérer (`node scripts/build-guide-tree.mjs sources/guide`).
 - Aucune page ni collection nouvelle : la collection « Les incontournables » (si elle est créée un
   jour) doit être **calculée** sur un champ de la fiche (ex. `market.euBestsellerCount`), jamais
   écrite à la main — règle du plan §1.

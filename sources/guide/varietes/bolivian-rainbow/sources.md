@@ -1,0 +1,15 @@
+# Sources — bolivian-rainbow
+
+Piment d'ornement comestible bolivien : plant compact 40–60 cm à feuillage et fleurs teintés de violet, petits fruits dressés 2 cm qui passent du violet au crème, jaune, orange et rouge — plusieurs couleurs en même temps. *Capsicum annuum*. Le piquant diverge fortement selon le vendeur (20 000–30 000 SHU chez ChiliLovers, ≈ 62 000 chez Sea Spring) : à trancher.
+
+Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/content/seed-bestsellers.json`) : ChiliLovers n° 6, Sea Spring n° 16 ; CoqHot n° 96.
+
+## Guides et articles
+- [Bolivian Rainbow](https://chililovers.nu/produkt/bolivian-rainbow/) — ChiliLovers.nu (Heat & Smoke AB), Suède, suédois, fiche semence
+  · Droits : **inspiration seule** (© 2026 Heat & Smoke AB)
+  · Pages : « Identité », « Piments d'ornement », « Semer »
+  · Ce qu'on y prend : *C. annuum*, 20 000–30 000 SHU ; fruits ≈ 2 cm dressés, « lila, grädde, gult, orange » puis rouge ; 40–60 cm, compact ; Bolivie ; goût « frisk och något pepprig », pickles, sauces froides ; semis février–avril à 25–30 °C puis ≈ 20 °C après la deuxième paire de feuilles ; pot et rebord de fenêtre.
+- [Bolivian Rainbow](https://seaspringseeds.co.uk/growing-information/bolivian-rainbow/) — Sea Spring Seeds, Dorset, anglais, fiche de culture
+  · Droits : **inspiration seule** (© 2024 Sea Spring Farm)
+  · Pages : « Cultiver derrière une baie vitrée », « Choisir son pot »
+  · Ce qu'on y prend : « beastly hot and stunningly beautiful », ≈ 62 000 SHU annoncés ; petit buisson, feuilles et fleurs violettes ; sans tuteur en pot de 1–3 L, plus gros pot = plus gros plant ; « sunny windowsills and conservatories » ; ≈ 15 graines.

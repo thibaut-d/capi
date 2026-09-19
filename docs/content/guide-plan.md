@@ -1150,7 +1150,7 @@ une étiquette du backlog, pas une preuve : voir [frost-tolerance-notes.md](fros
 « popularité » chez onze producteurs, données dans [seed-bestsellers.json](seed-bestsellers.json),
 synthèse dans [seed-bestsellers-notes.md](seed-bestsellers-notes.md)). Les lignées déjà listées
 ci-dessus ne sont pas répétées ; ✪✪ = en tête de tri chez au moins deux semenciers (fiche
-prioritaire), ✪ = chez un seul ; l'espèce reste à confirmer par le prompt de recherche.
+prioritaire ; dossier de sources créé dans `sources/guide/varietes/<slug>/` avec les fiches produit des semenciers concernés), ✪ = chez un seul ; l'espèce reste à confirmer par le prompt de recherche.
 
 *Capsicum annuum* ✪✪ : Rawit (3 semenciers) · Kashmiri (3) · Ring of Fire (2) · NuMex Twilight (2) ·
 Buena Mulata (2) · Bolivian Rainbow (2) · Peter Pepper (2) · Korean Gochu (Kimchi, Gochugaru) (2) ·
