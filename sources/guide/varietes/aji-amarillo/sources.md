@@ -1,0 +1,36 @@
+# Sources — aji-amarillo
+
+Réputation gustative : gastronomique de premier plan — « trinité » de la cuisine péruvienne (ají de
+gallina, causa, papa a la huancaína), « Flavor of the Year » McCormick 2025 ; profil fruité (fruit de la
+passion, mangue), fumé et « café » une fois séché (mirasol). *Capsicum baccatum*, 30 000-50 000 SHU.
+Voir aussi « Variétés des Andes et du Pacifique » dans `../sources.md`.
+
+## Guides et articles
+- [Ají amarillo](https://en.wikipedia.org/wiki/Aj%C3%AD_amarillo) — Wikipédia, anglais, encyclopédie
+  · Droits : **réutilisable** (CC BY-SA 4.0, attribution « Wikipedia contributors »)
+  · Pages : « Identité, goût et arômes, usages (fiche variété) »
+  · Ce qu'on y prend : *C. baccatum* du Pérou ; mûrit orange doré malgré le nom ; « fruity, often compared
+    to passion fruit and mango », 30 000-50 000 SHU ; « holy trinity » avec ail et oignon rouge ; ají de
+    gallina, papa a la huancaína, lomo saltado ; séché = ají mirasol (« raisin-like sweetness ») ;
+    McCormick « Flavor of the Year » en janvier 2025.
+- [Aji Amarillo](https://fataliiseeds.net/product/aji-amarillo/) — Fatalii Seeds, anglais, fiche semence
+  · Droits : **inspiration seule** (© Fataliiseeds.net)
+  · Pages : « Culture, goût et arômes (fiche variété) »
+  · Ce qu'on y prend : gousses épaisses 10-12 cm, orange vif ; « fresh, fruity flavor with smoky
+    undertones », arôme « coffee-like » une fois séché ; très productif mais **lent à mûrir** (challenge 1,
+    « easy but slow ») — à croiser avec `traits.maturationDays` et la collection saison courte.
+
+## Documents (PDF)
+- [Ajíes Nativos Peruanos — Caracterización agro-morfológica, químico-nutricional y sensorial](https://repositorio.inia.gob.pe/handle/20.500.12955/1039) — Quispe Jacobo, Rojas, Patel, Ruíz, Calderón, Ascencios, Marcelo Salvador ; UPCH / INIA, 2016, espagnol, 136 p.
+  · Droits : **réutilisable** (CC BY 4.0 déclaré dans le dépôt INIA, `dc.rights.uri`)
+  · Fichier : `../quispe-2016-ajies-nativos-peruanos.pdf` (hors git)
+  · Ce qu'on y prend : accession « Ají amarillo 17-ICA » (Chincha) : plant 122 cm, 27 fruits/plant,
+    1,0 kg/plant, fruit 122 × 32 mm, 38,8 g ; capsaïcinoïdes **absents de la pulpe** (traces), tout dans
+    placenta et graines (175 µg/g) ; **800 SHU en frais, 5 500 séché** sur cette accession — bien plus doux
+    que le chiffre grand public ; profil sensoriel (radar) p. 92-93.
+
+## Images
+- [File:Aji amarillo fruits.jpg](https://commons.wikimedia.org/wiki/File:Aji_amarillo_fruits.jpg) — Frozenmadness (2023)
+  · **Licence : CC BY-SA 4.0** (réutilisable avec attribution)
+  · Usage : fruits mûrs (fiche variété). Catégorie Commons « Capsicum baccatum var. pendulum 'Ají amarillo' »
+    (10 fichiers : marché de Lamas, pâte en bocal, fruit coupé) pour des alternatives.

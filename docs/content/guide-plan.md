@@ -1,6 +1,6 @@
 # Plan officiel du guide de la culture des piments
 
-Version 1.10 — 2026-09-19 (v1.10 ajoute les meilleures ventes des semenciers-producteurs européens et britanniques, marquées ✪ dans l'annexe A : tri « popularité » lu chez onze producteurs ([seed-bestsellers.json](seed-bestsellers.json), [seed-bestsellers-notes.md](seed-bestsellers-notes.md)), 136 lignées en tête de tri dont 91 sans fiche prévue — Habanero classique, Aji Amarillo, Rawit, Kashmiri, Piri Piri en tête des manques ; v1.9 ajoute les piments doux à intérêt gustatif (≤ 5 000 SHU, hors poivrons), marqués ✿ : sept pages dans Cuisine, le parcours « Piments doux et gourmands », une collection calculée sur un nouveau champ `chili.bellPepper`, vingt-huit variétés ajoutées au backlog (à frire, à rôtir, à sécher, chinense et baccatum sans piquant) ; v1.8 le même jour ajoute l'axe « piments increvables », marqué ⚒ : une page « qui résiste à quoi ? » qui sépare les axes de résistance (manque d'eau, sol lourd, froid, canicule, peu de lumière, sol pauvre, vent et pluie, gel, taille et petit pot) au lieu d'un score global, pose la question du goût des ornementales coriaces (Black Pearl : belle, increvable, goût correct), quatre collections par axe, deux traits ajoutés au schéma (`waterloggingTolerance`, `lowFertilityTolerance`) ; v1.7 le même jour ajoute l'axe « tenir bas et produire », marqué ✂ : bloc `evidence.compactPruning`, collection « étagère basse » triée par levier, page « Taille pour limiter la hauteur » réécrite d'après [compact-pruning-notes.md](compact-pruning-notes.md) ; v1.6 le même jour ajoute le domaine « Superhots », marqué ♨ : ce que le mot veut dire, la course au record, les défis et faux records des réseaux, la graine qui pique déjà, le rappel que le piquant n'est pas tout ; le parcours « Superhots en sécurité » composé, deux collections, les superhots majeurs ajoutés au backlog des variétés — sources dans `sources/guide/33-superhots/sources.md` ; v1.5 ajoute l'axe « production derrière une fenêtre sans LED », marqué ⌂ : une collection sur preuves, le parcours Baie vitrée réordonné, la page « Produire des fruits derrière une baie vitrée » réécrite d'après [window-production-notes.md](window-production-notes.md) ; v1.4 le 2026-09-18 ; v1.3 le même jour ; v1.4 ajoute la typologie des zones climatiques à la place de toute page régionale, marquée ◈, affinée en dix zones sur données puis étendue au monde entier en quatorze zones le 2026-09-19 ([climate-zones.md](climate-zones.md)) ; v1.0 le 2026-09-17 ; v1.1 intègre la [revue des sources](sources-catalogue.md), ajouts marqués ◆ ; v1.2 complète les modes de culture exotiques, ajouts marqués ◇ ; v1.3 comble les trous révélés par le tri des [fiches brouillon](draft-cards-inventory.md), ajouts marqués ◈). Document de référence pour `content/pages/`, `content/paths/` et
+Version 1.11 — 2026-09-19 (v1.11 marque ✓ dans l'annexe A les variétés à réputation gustative établie — signal patrimonial (AOP/DOP/IGP, DO mexicaine, Arche du goût Slow Food) ou consensus des cultivateurs pour la saveur — et en ajoute onze au backlog (Aleppo, Urfa biber, Diavolicchio, Ají Amarillo, Lemon Drop, Bishop's Crown, Sugar Rush Peach, Habanero Orange et Chocolate, Ají Limo, Malagueta) ; sources par variété dans `sources/guide/varietes/<slug>/sources.md` et section « Réputation gustative » de `sources/guide/varietes/sources.md` ; v1.10 ajoute les meilleures ventes des semenciers-producteurs européens et britanniques, marquées ✪ dans l'annexe A : tri « popularité » lu chez onze producteurs ([seed-bestsellers.json](seed-bestsellers.json), [seed-bestsellers-notes.md](seed-bestsellers-notes.md)), 136 lignées en tête de tri dont 91 sans fiche prévue — Habanero classique, Aji Amarillo, Rawit, Kashmiri, Piri Piri en tête des manques ; v1.9 ajoute les piments doux à intérêt gustatif (≤ 5 000 SHU, hors poivrons), marqués ✿ : sept pages dans Cuisine, le parcours « Piments doux et gourmands », une collection calculée sur un nouveau champ `chili.bellPepper`, vingt-huit variétés ajoutées au backlog (à frire, à rôtir, à sécher, chinense et baccatum sans piquant) ; v1.8 le même jour ajoute l'axe « piments increvables », marqué ⚒ : une page « qui résiste à quoi ? » qui sépare les axes de résistance (manque d'eau, sol lourd, froid, canicule, peu de lumière, sol pauvre, vent et pluie, gel, taille et petit pot) au lieu d'un score global, pose la question du goût des ornementales coriaces (Black Pearl : belle, increvable, goût correct), quatre collections par axe, deux traits ajoutés au schéma (`waterloggingTolerance`, `lowFertilityTolerance`) ; v1.7 le même jour ajoute l'axe « tenir bas et produire », marqué ✂ : bloc `evidence.compactPruning`, collection « étagère basse » triée par levier, page « Taille pour limiter la hauteur » réécrite d'après [compact-pruning-notes.md](compact-pruning-notes.md) ; v1.6 le même jour ajoute le domaine « Superhots », marqué ♨ : ce que le mot veut dire, la course au record, les défis et faux records des réseaux, la graine qui pique déjà, le rappel que le piquant n'est pas tout ; le parcours « Superhots en sécurité » composé, deux collections, les superhots majeurs ajoutés au backlog des variétés — sources dans `sources/guide/33-superhots/sources.md` ; v1.5 ajoute l'axe « production derrière une fenêtre sans LED », marqué ⌂ : une collection sur preuves, le parcours Baie vitrée réordonné, la page « Produire des fruits derrière une baie vitrée » réécrite d'après [window-production-notes.md](window-production-notes.md) ; v1.4 le 2026-09-18 ; v1.3 le même jour ; v1.4 ajoute la typologie des zones climatiques à la place de toute page régionale, marquée ◈, affinée en dix zones sur données puis étendue au monde entier en quatorze zones le 2026-09-19 ([climate-zones.md](climate-zones.md)) ; v1.0 le 2026-09-17 ; v1.1 intègre la [revue des sources](sources-catalogue.md), ajouts marqués ◆ ; v1.2 complète les modes de culture exotiques, ajouts marqués ◇ ; v1.3 comble les trous révélés par le tri des [fiches brouillon](draft-cards-inventory.md), ajouts marqués ◈). Document de référence pour `content/pages/`, `content/paths/` et
 `content/collections/`. Retravaillé à partir du plan en 32 rubriques (fichier `ideas/catalogue_organisation_ideas.md`, supprimé le 2026-09-18 après intégration)
 du propriétaire, du plan en 21 chapitres (obsolète) et de la [lecture critique](knowledge-base-organisation.md).
 Il se conforme à la [vision](../product/vision.md) : le guide est un livre secondaire par rapport au
@@ -1100,18 +1100,33 @@ Lodosa · Cubanelle · Sweet Banana · Lipstick · Sweet Cherry · Piment doux d
 d'Anglet · Kapia ; à sécher et à moudre — Alma Paprika · Szegedi (paprika hongrois) · Peperone di
 Senise · Ñora · Guindilla de Ibarra ; mexicains doux — Poblano (Ancho séché) · Chilaca (Pasilla
 séché) · Mulato · Anaheim · Cascabel · Guajillo. Padrón et Espelette, déjà listés, en font partie.
+Réputation gustative ✓ (ajout 2026-09-19, sources dans `sources/guide/varietes/<slug>/sources.md`) :
+Aleppo (Halaby ; Arche du goût, épice turco-syrienne) · Urfa biber (Isot ; fumé-raisin par « sweating »)
+· Diavolicchio calabrese (à cadrer : « peperoncino calabrese » couvre plusieurs variétés). Déjà listés et
+sourcés pour le goût : Jimmy Nardello, Poblano, Piquillo de Lodosa (DOP), Peperone di Senise (IGP),
+Corno di Toro, Padrón (DOP Herbón), Espelette (AOP), Fish Pepper (Arche du goût).
 
 **Capsicum baccatum** : Aji Cristal · Aji Delight · Aji Fantasy (Stripey, Yellow, Red, Orange,
 White) · Aji Finlandia · Aji Golden · Aji Lemon Horn · Aji Mango · Aji Minas Gerais · Aji Norteño ·
 Aji Pineapple · Aji Rico F1 · Aji Russian Yellow · Blondie · Champion · Inca Red Drop · Jamy · Aji Panca ✿ (doux, séché, Pérou) ·
-Starfish (Red, Yellow) · Sugar Rush (Amarillo, Cream, Stripey) · Trepadeira Werner · Jamaican Bell ·
+Starfish (Red, Yellow) · Sugar Rush (Amarillo, Cream, Stripey, Peach ✓) · Trepadeira Werner · Jamaican Bell ·
 Malawi Peppadew · Criolla Sella · Madre Vieja (à vérifier) · Peron (à vérifier) · Apricot Apple (à vérifier).
+Réputation gustative ✓ (ajout 2026-09-19) : Ají Amarillo (pilier de la cuisine péruvienne, « Flavor of
+the Year » McCormick 2025 ; 800 SHU frais sur l'accession INIA 2016) · Lemon Drop (Ají Limón, *baccatum*
+jaune ; ≠ Ají Limo) · Bishop's Crown (Christmas Bell ; ailes douces, cœur piquant) · Sugar Rush Peach
+(Chris Fowler, Welsh Dragon Chilli).
 
 **Capsicum chinense** : Aji Charapita ✎ · Aji Dulce Amarillo · Aji Habanero · Aji Jobito · Aji
 Margariteño · Aji Mochero · Bahamian Goat · Bico Roxa · Biquinho (Red, Yellow) · Bhut Jolokia ·
 Carolina Reaper ✎ · Chupetinho White · Cumari do Pará · Datil · Fatalii · Habanero Mellow · Naga
 Morich · Scotch Bonnet · Trinidad Perfume · Rocotillo (à vérifier) · Habanada ✿ (déplacé d'*annuum* : habanero
 sans piquant, sélection Cornell) · Aji Dulce ✿ (rouge, Venezuela) · Aji Cachucha ✿ (Cuba).
+Réputation gustative ✓ (ajout 2026-09-19) : Habanero (Orange — DO « Chile Habanero de la Península de
+Yucatán », 2010 ; Chocolate — terreux-fumé, alias Congo Black ; lignée de Habanero Mellow et Habanada) ·
+Scotch Bonnet MoA (souche du ministère de l'Agriculture jamaïcain, manuel MoA/FAO sourcé) · Ají Limo
+(*chinense* du ceviche, ≠ Lemon Drop ; Aji Mochero en est un écotype). Déjà listés et sourcés pour le
+goût : Aji Charapita (les sources péruviennes primaires le classent *C. frutescens* — espèce à trancher),
+Bahamian Goat, Cumari do Pará, Datil (Arche du goût), Fatalii, Trinidad Perfume, Biquinho (BRS Moema, Embrapa).
 Superhots ♨ (≥ 1 000 000 SHU, tous *chinense*) : Pepper X (fiche d'information seulement : variété
 brevetée, graines non diffusées par PuckerButt — toute graine vendue sous ce nom est fausse) ·
 Trinidad Moruga Scorpion ✎ · Trinidad Scorpion Butch T · 7 Pot (Yellow ✎, Primo, Douglah, Brain
@@ -1120,7 +1135,8 @@ Chocolate ; Douglah × Bhutlah, chiffres vendeurs seulement) · Chocolate Bhutla
 Naga · Infinity · Red Savina (record 1994–2007) · Armageddon F1 · Komodo Dragon · Dragon's Breath
 (à vérifier : 2,48 M SHU annoncés en 2017, jamais certifiés) · Apocalypse Scorpion.
 
-**Capsicum frutescens** : Jindungo · Limon Chile · Short Yellow Tabasco · Sili-a-top.
+**Capsicum frutescens** : Jindungo · Limon Chile · Short Yellow Tabasco · Sili-a-top · Malagueta ✓
+(ajout 2026-09-19 : piment du monde lusophone, base du piri-piri, Arche du goût).
 
 **Capsicum pubescens** : Rocoto (Canario, de Seda, Mini Red, Montúfar, Orange CAP 867, Turbo Pube, Manzano — la forme mexicaine, sous laquelle les gelées sont documentées).
 
@@ -1146,12 +1162,13 @@ vérifier). Doux ✿ : Petit Marseillais · Petit Cévenol · Lesya (Rouge, Jaun
 (Chocolate Cherry) · Boldog Hungarian Spice Paprika (paprika de Kalocsa).
 
 *Capsicum baccatum* ✪✪ : Aji Amarillo (4 semenciers ; l'ají escabeche péruvien, à ne pas confondre
-avec Sugar Rush Amarillo) · Bishop's Crown (Bishop's Hat, Campanilla) (2) · Peppapeach (Chris Fowler ;
-Peachadew) (2). ✪ : Aji Orchid · Aji Ahuachapan · Icicle (Istapp, sélection Tummelsta) · Bolivian
+avec Sugar Rush Amarillo — listé ci-dessus ✓) · Bishop's Crown (Bishop's Hat, Campanilla) (2 ; listé
+ci-dessus ✓) · Peppapeach (Chris Fowler ; Peachadew) (2). ✪ : Aji Orchid · Aji Ahuachapan · Icicle (Istapp, sélection Tummelsta) · Bolivian
 Bumpy (Carmen) · Aji Lilly Teolinda (à vérifier) · Clavo Peach (à vérifier).
 
 *Capsicum chinense* ✪✪ : Habanero (Orange, Red, Chocolate, White, Big Sun, Paper Lantern, Peruvian
-Red, Lemon, Mustard, Cotton Candy) — 7 semenciers, la lignée classique manquait au backlog · Madame
+Red, Lemon, Mustard, Cotton Candy) — 7 semenciers, la lignée classique manquait au backlog (Orange et
+Chocolate listés ci-dessus ✓, sources dans `sources/guide/varietes/habanero-orange/` et `habanero-chocolate/`) · Madame
 Jeanette (2) · Big Black Mama (Big Yellow, Big Red, Big Mustard) (2). ✪ : Zebrange (à vérifier) ·
 Pimenta Lisa · Pimenta da Dog (à vérifier) · Pimenta Bela Purple (à vérifier) · Pimenta Puma · Pimenta de
 Cheiro do Pará · Saco de Velho · Raj's Wiri Wiri · Hainan Yellow Lantern · Ecuadorian Brown · Burkina

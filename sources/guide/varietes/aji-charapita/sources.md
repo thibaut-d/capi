@@ -7,3 +7,39 @@
   · Ce qu'on y prend : petits fruits ronds jaune-orangé sur pied, photographiés à Iquitos (Pérou),
     zone d'origine de la variété. Deux autres photos de la même série existent dans la même catégorie
     Commons si une image alternative est nécessaire.
+
+## Axe « réputation gustative » (2026-09-19)
+
+Gastronomique et patrimonial : piment emblématique de la cuisine amazonienne péruvienne (juane, tacacho,
+cecina), fiche Arche du goût Slow Food ; la légende du « piment le plus cher du monde » (25 000-35 000 $/kg)
+circule surtout chez les vendeurs de graines et n'est étayée par aucune série de prix — à ne pas reprendre
+sans réserve. **Espèce : les sources péruviennes primaires classent le charapita en *Capsicum frutescens*,
+pas *chinense*** (voir aussi « Variétés des Andes et du Pacifique » dans `../sources.md`).
+
+### Guides et articles
+- [Charapita chili pepper — Ark of Taste](https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/charapita-pepper/) — Slow Food Foundation, anglais, fiche patrimoniale
+  · Droits : **réutilisable sans modification, non commercial, en citant la source**
+  · Pages : « Lignée / histoire, usages (fiche variété) »
+  · Ce qu'on y prend : Ucayali, Loreto, Madre de Dios (Iquitos, Pucallpa) ; « small yellow pea » ; plant
+    ~1 m, fruits 60-120 jours après repiquage ; « one of the hottest chilies in Peru » ; frais, fermenté,
+    séché ou à l'huile/vinaigre ; ají de cocona, patarashca, juane ; peu connu hors de sa région.
+
+### Documents (PDF)
+- [Variabilidad del fruto en el ecotipo ají « charapita » (Capsicum frutescens L.) de la Amazonía peruana](http://dx.doi.org/10.22386/ca.v8i2.295) — Iglesias Cruz, A. C. ; *Ciencia Amazónica (Iquitos)* 8(2), 167-184, 2020, espagnol, article original
+  · Droits : **licence non affichée dans le PDF** (revue universitaire en libre accès) → citer, ne pas reproduire
+  · Fichier : `iglesias-2020-charapita-variabilidad-fruto.pdf` (dans ce dossier, hors git)
+  · Pages : « Identité (espèce), fruits, goût et arômes (fiche variété) »
+  · Ce qu'on y prend : « gran demanda en el mercado nacional e internacional para uso en gastronomía y
+    salud, debido a características únicas de sabor, aroma, picor y contenido de vitamina C » ; espèce
+    reclassée de *baccatum* en *frutescens* par Michael Nee (Field Museum) ; dix collections en casa de
+    malla : forme presque ronde ou aplatie, immature vert clair ou foncé, mûr jaune-orange (8) ou rouge (2),
+    poids 0,517-1,924 g, longueur 6,7-13,3 mm, diamètre 10,3-17,2 mm, 16-33 graines/fruit ; vitamine C
+    98-183 mg/100 g selon les études citées ; exportations de saumure et de sauce charapita-cocona vers
+    New York et New Jersey.
+- [Ajíes Nativos Peruanos — Caracterización agro-morfológica, químico-nutricional y sensorial](https://repositorio.inia.gob.pe/handle/20.500.12955/1039) — Quispe Jacobo et al., UPCH / INIA, 2016, espagnol
+  · Droits : **réutilisable** (CC BY 4.0) · Fichier : `../quispe-2016-ajies-nativos-peruanos.pdf` (hors git)
+  · Ce qu'on y prend : accession « Charapita amarillo 26-Pucallpa » classée *C. frutescens* : plant 106 cm,
+    port intermédiaire compact, 127 fruits/plant, 0,1 kg/plant, fruit presque rond 6,4 × 9,0 mm, 0,3 g ;
+    vitamine C 156 mg/100 g ; **5 100 SHU frais / 22 700 séché** (338,6 µg/g de capsaïcinoïdes — bien
+    en dessous des 30 000-50 000 SHU des fiches brouillon) ; profil sensoriel (radar) p. 120-121 ;
+    accession « Charapita rojo » p. 122-123.

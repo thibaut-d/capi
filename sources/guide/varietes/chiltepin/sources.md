@@ -21,3 +21,30 @@ documenté nulle part ». Observations `obs-chiltepin-*`, `obs-tepin-hotpain-har
 - [Barboza et al. 2022 — *C. annuum* var. *glabriusculum* (Plazi)](https://tb.plazi.org/GgServer/html/CB90C56DE0B72D576A574508828F1411) — CC BY 4.0 ★★★ · du sud des États-Unis au nord de la Bolivie et du Brésil, du niveau de la mer à ≈ 2 500 m, en ombre (bords de routes, ruisseaux) ; cultivé et échappé.
 - [Capsicum annuum var. glabriusculum](https://en.wikipedia.org/wiki/Capsicum_annuum_var._glabriusculum) — Wikipédia, CC BY-SA 4.0 ★ · « In areas without hard frost in winter, plants can live 35 – 50 years » ; aucune source citée pour le gel.
 - Non relue : [USDA Forest Service — Chiltepine or Bird Pepper (Sky Islands)](https://www.fs.usda.gov/wildflowers/beauty/Sky_Islands/plants/Capsicum_annuum/index.shtml) · **403** · devrait décrire les plantes nourricières et l'altitude en Arizona.
+
+## Axe « réputation gustative » (2026-09-19)
+
+Piment sauvage récolté en Sonora (Arche du goût Slow Food pour la population du Yucatán), piment natif
+officiel du Texas (1997) ; chaleur « arrebatado » (vive et brève) et note fumée. Voir aussi « Variétés du
+Mexique et d'Amérique centrale » dans `../sources.md`.
+
+### Guides et articles
+- [Capsicum annuum var. glabriusculum](https://en.wikipedia.org/wiki/Capsicum_annuum_var._glabriusculum) — Wikipédia, anglais, encyclopédie
+  · Droits : **réutilisable** (CC BY-SA 4.0, attribution « Wikipedia contributors »)
+  · Pages : « Identité, goût et arômes, culture (fiche variété) », « Espèces sauvages et rustiques »
+  · Ce qu'on y prend : chiltepín (nahuatl « chile puce »), bird pepper ; Texas, Arizona, Floride,
+    Mexique, Amérique centrale, Colombie, surtout désert de Sonora ; 20 000-140 000 SHU, pic de
+    piquant sur fruit vert ~40 jours après floraison ; chaleur « arrebatado » (rapide, violente, brève),
+    à distinguer du pequín domestiqué ; piment natif officiel du Texas (1997) ; ~50 t/an récoltées en
+    nature au Sonora ; arbuste pérenne ~1 m (jusqu'à 3 m), 35-50 ans hors gel, sols drainés.
+- [Chiltepin — Ark of Taste](https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/chiltepin/) — Slow Food Foundation, anglais, fiche patrimoniale
+  · Droits : **réutilisable sans modification, non commercial, en citant la source**
+  · Ce qu'on y prend : population du Quintana Roo et du Yucatán, sauvage en forêt basse ; « very small
+    and extremely hot », « distinctly smoky flavor », salsas ; cueillette familiale de septembre à début
+    octobre ; menacé par l'urbanisation et les variétés commerciales.
+
+### Images
+- [File:Capsicum annuum glabriusculum 10zz.jpg](https://commons.wikimedia.org/wiki/File:Capsicum_annuum_glabriusculum_10zz.jpg) — David J. Stang (2006, US National Arboretum)
+  · **Licence : CC BY-SA 4.0** · Usage : plant en collection botanique (fiche variété).
+- [File:20171014 - Capsicum annuum var. glabriusculum - 1.jpg](https://commons.wikimedia.org/wiki/File:20171014_-_Capsicum_annuum_var._glabriusculum_-_1.jpg) — Zinnmann (2017, Wilhelma, Stuttgart)
+  · **Licence : CC BY-SA 3.0** · Usage : fruits (alternative).

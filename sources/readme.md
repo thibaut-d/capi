@@ -38,6 +38,15 @@ final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `d
   Pepperworld Hot Shop, seminka-chilli.cz, mopeppers.at.
   Meilleures ventes de onze de ces producteurs (tri « popularité » lu, 2026-09-19) :
   `docs/content/seed-bestsellers.json` + notes ; 91 lignées ajoutées au backlog (plan v1.10, ✪).
+  **Réputation gustative** (2026-09-19, ≈ 60 URL lues, 4 PDF dont le livre INIA/UPCH 2016 en CC BY 4.0
+  avec panel sensoriel entraîné sur 50 ajíes péruviens) : 21 nouveaux dossiers `guide/varietes/<slug>/`
+  (Jimmy Nardello, Poblano, Aleppo, Urfa, Piquillo, Senise, Diavolicchio, Corno di Toro, Ají Amarillo,
+  Lemon Drop, Bishop's Crown, Sugar Rush Peach, Habanero Orange et Chocolate, Scotch Bonnet, Fatalii,
+  Bahamian Goat, Datil, Cumari do Pará, Ají Limo, Malagueta) et 7 complétés (charapita, Trinidad Perfume,
+  Fish Pepper, Padrón, Espelette, Biquinho, chiltepin) ; signaux patrimoniaux (AOP/DOP/IGP via EUR-Lex et
+  BOE, DO habanero du Yucatán via DOF, Arche du goût Slow Food) et cultivateurs ; onze variétés ajoutées
+  au backlog (plan v1.11, ✓). Inaccessibles : reddit.com (bloqué), shop.seedsavers.org (403), pages HTML
+  du dépôt INIA (timeout, API DSpace OK), eAmbrosia (application JS).
   Ouverture du domaine **33. Superhots** (2026-09-19, 16 URL lues) : définition du mot, chronologie
   des records, niveau de preuve des chiffres SHU, défis des réseaux et cas médicaux, graine qui pique
   déjà : `guide/33-superhots/sources.md` ; superhots majeurs ajoutés au backlog des variétés

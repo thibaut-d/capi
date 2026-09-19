@@ -1,0 +1,26 @@
+# Sources — bishops-crown
+
+Réputation gustative : cultivateurs — les « ailes » douces et croquantes (pomme, acidulé) se mangent
+crues, le cœur seul pique ; aussi une variété traditionnelle espagnole (« pimiento campanilla »).
+Synonymes : Christmas Bell, Bishop's Hat, ubatuba cambuci. *Capsicum baccatum* var. *pendulum*,
+5 000-30 000 SHU.
+
+## Guides et articles
+- [Bishop's crown](https://en.wikipedia.org/wiki/Bishop%27s_crown) — Wikipédia, anglais, encyclopédie
+  · Droits : **réutilisable** (CC BY-SA 4.0, attribution « Wikipedia contributors »)
+  · Pages : « Identité, goût et arômes (fiche variété) »
+  · Ce qu'on y prend : forme à trois côtés ; plant 90-120 cm, 30-50 fruits ~4 cm ; 90-100 jours ;
+    « the body of the peppers have very little heat, with the wings being sweet and mild » ; chair fine
+    et croquante, usage frais.
+- [Bishop's Hat](https://fataliiseeds.net/product/bishops-hat/) — Fatalii Seeds, anglais, fiche semence
+  · Droits : **inspiration seule** (© 2026 Fataliiseeds.net)
+  · Pages : « Goût et arômes, culture (fiche variété) »
+  · Ce qu'on y prend : ailes « apple-like, tangy sweetness » à manger crues, couronne centrale piquante ;
+    piquant très variable d'un fruit à l'autre, monte au rouge ; pickles, escabèche, salade, poudre ;
+    plant ~120 cm ouvert, 30-50 fruits de 4-7 cm ; challenge 1.
+
+## Images
+- [File:Bishop's crown fruit on plant.jpg](https://commons.wikimedia.org/wiki/File:Bishop's_crown_fruit_on_plant.jpg) — Rouibi Dhia Eddine Nadjm (2020)
+  · **Licence : CC BY-SA 4.0** · Usage : fruit sur pied, fond noir (fiche variété).
+- [File:Pimiento campanilla.jpg](https://commons.wikimedia.org/wiki/File:Pimiento_campanilla.jpg) — Retama (2006)
+  · **Licence : CC BY-SA 3.0** · Usage : « variedad tradicional española » — atteste l'ancrage en Espagne.

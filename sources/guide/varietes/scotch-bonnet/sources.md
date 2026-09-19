@@ -1,0 +1,43 @@
+# Sources — scotch-bonnet
+
+Réputation gustative : gastronomique — pilier de la cuisine jamaïcaine et caribéenne (jerk), « sweeter
+flavour profile, often described as fruity or citrus-like » face à l'habanero ; culture d'exportation
+encadrée par le ministère de l'Agriculture jamaïcain (souche « MoA »). *Capsicum chinense*,
+100 000-350 000 SHU.
+
+## Guides et articles
+- [Scotch bonnet](https://en.wikipedia.org/wiki/Scotch_bonnet) — Wikipédia, anglais, encyclopédie
+  · Droits : **réutilisable** (CC BY-SA 4.0, attribution « Wikipedia contributors »)
+  · Pages : « Identité, goût et arômes, usages, lignée (fiche variété) »
+  · Ce qu'on y prend : *C. chinense*, bassin amazonien → Caraïbes par les Taïnos ; 100 000-350 000 SHU ;
+    « sweeter flavour profile, often described as fruity or citrus-like » et forme plus trapue que
+    l'habanero ; jerk, currys, soupes ; jaune-orange à rouge, forme chocolat ; la souche « MoA » est
+    promue commercialement par le ministère de l'Agriculture de Jamaïque.
+- [Scotch Bonnet Safi](https://fataliiseeds.net/product/scotch-bonnet-safi/) — Fatalii Seeds, anglais, fiche semence
+  · Droits : **inspiration seule** (© 2026 Fataliiseeds.net)
+  · Pages : « Culture (fiche variété) »
+  · Ce qu'on y prend : forme « tam o' shanter », vert → rouge profond ; « sweet, smoky undertone » ;
+    chaud et humide, 90-120 jours, bons rendements ; challenge 1.
+- Souche MoA (Ministry of Agriculture) : fiches semenciers vues en extrait de recherche seulement
+  (SeedWise, Bohica, White Hot Peppers — « true Scotch Bonnet type for commercial growing », mangue /
+  ananas / pomme, 250 000-350 000 SHU, plant 60-90 cm) ; à ouvrir avant citation.
+
+## Documents (PDF)
+- [Growing Scotch Bonnet pepper in Jamaica](https://www.moa.gov.jm/sites/default/files/pdfs/Scotch-Bonnet-Production.pdf) — Ministry of Agriculture (Research and Development, Bodles) avec la FAO, Jamaïque, ~2002 (projet FAO mai 2000-décembre 2001), anglais, manuel de production
+  · Droits : **inspiration seule** (publication gouvernementale sans licence affichée ; certificat TLS
+    invalide pour les agents, téléchargé via curl -k)
+  · Fichier : `moa-jamaica-growing-scotch-bonnet.pdf` (dans ce dossier, hors git)
+  · Pages : « Culture (fiche variété) », « Maladies et ravageurs », « Récolte »
+  · Ce qu'on y prend : « one of our competitive non-traditional export crops » ; graines ≥ 85 % de
+    germination et 96 % de pureté ; pépinière à ≥ 200 m de tout autre solanacée ; levée 7-12 jours ;
+    endurcissement 5-7 jours ; espacement 90 × 90-150 cm ; floraison ~40 jours après repiquage ; récolte
+    à partir de ~12 semaines après repiquage, fruits « full green or with a blush of yellow/orange » ;
+    3 000 plants/0,4 ha → ~360 kg/semaine pendant 4-5 mois ; conservation 2-5 jours à 25-27 °C, 10 jours
+    au frais ; ravageurs et virus (TEV, PVY par pucerons, broad mite, gall midge, budworm), barrières de
+    maïs, fusariose. Pas de description gustative dans le manuel.
+
+## Images
+- [File:Scotch bonnet chili pepper.jpg](https://commons.wikimedia.org/wiki/File:Scotch_bonnet_chili_pepper.jpg) — Temaciejewski (2014)
+  · **Licence : CC BY-SA 4.0** · Usage : fruit jaune sur pied (fiche variété).
+- [File:Capsicum chinense Scotch Bonnet 2zz.jpg](https://commons.wikimedia.org/wiki/File:Capsicum_chinense_Scotch_Bonnet_2zz.jpg) — David J. Stang (2006, US National Arboretum)
+  · **Licence : CC BY-SA 4.0** · Usage : plant en collection botanique.

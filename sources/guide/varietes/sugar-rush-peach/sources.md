@@ -1,0 +1,26 @@
+# Sources — sugar-rush-peach
+
+Réputation gustative : cultivateurs — sélection récente de Chris Fowler (Welsh Dragon Chilli, pays de
+Galles) issue d'un croisement accidentel, « intensely fruity and sweet before the heat », très
+productive et haute. Lignée : même famille que Sugar Rush Amarillo / Cream / Stripey (dossiers
+`../sugar-rush-amarillo/`, `../sugar-rush-stripey/`). *Capsicum baccatum* ; piquant annoncé de 10 000
+à 100 000 SHU selon les sites — chiffre à traiter comme estimé.
+
+## Guides et articles
+- [Sugar Rush, Peach](https://fataliiseeds.net/product/sugar-rush-peach/) — Fatalii Seeds, anglais, fiche semence
+  · Droits : **inspiration seule** (© 2026 Fataliiseeds.net)
+  · Pages : « Lignée, culture (fiche variété) »
+  · Ce qu'on y prend : Chris Fowler, sélection de plusieurs phénotypes d'un « accidental cross »
+    probablement Jamy × Kalaidoskop ; « very tasty and medium hot » ; la version Peach est « much
+    smaller than the other versions » ; challenge 1.
+- [Sugar Rush Peach Peppers](https://peppergeek.com/sugar-rush-peach-peppers/) — Pepper Geek, anglais, guide de culture
+  · Droits : **inspiration seule** (© 2026 Pepper Geek)
+  · Pages : « Goût et arômes, culture (fiche variété) »
+  · Ce qu'on y prend : Welsh Dragon Chilli, pollinisation libre, découverte accidentelle ; « sweet &
+    fruity », « slightly vegetal undertone », fruits tropicaux ; ~10 000-20 000 SHU (serrano) ; plant
+    jusqu'à 1,5 m et plus, ~40 gros fruits/plant en conditions idéales, tuteur ; **long à mûrir**.
+
+## Images
+- [File:Sugar Rush Peach pepper (Capsicum baccatum).jpg](https://commons.wikimedia.org/wiki/File:Sugar_Rush_Peach_pepper_(Capsicum_baccatum).jpg) — LlewellynTheLast (2026)
+  · **Licence : CC BY-SA 4.0** · Usage : gousses mûres (fiche variété) ; la légende Commons confirme
+    « bred by Chris Fowler in Wales ».
