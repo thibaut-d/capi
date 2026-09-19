@@ -61,3 +61,14 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [Subcool's Super Soil Step-by-Step](https://hightimes.com/news/subcools-super-soil-step-by-step/) — High Times, 2009 · inspiration seule
   · Ce qu'on y prend ici : le super soil de Subcool comme point de comparaison historique des kits « eau seule ».
 
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [Panier culture sol vivant universel (200 L)](https://terralba.eu/en/shop/nouveau-panier-culture-sol-vivant-universel-plantes-et-potagers-1274) — Terralba, fiche produit · inspiration seule
+  · Ce qu'on y prend ici : contenu exact du panier 200 L Terralba et sa cible 16-24 plants (8-12 L par plant) — à comparer aux kits BuildASoil pensés pour 57 L par plant.
+
+- [Living Soil / Super Soil / No Till — Rezepte](https://chiligrow.de/living-soil-super-soil-no-till-rezepte-indoor-und-outdoor/) — ChiliGrow.de (DE, site cannabis), 2025 · inspiration seule
+  · Ce qu'on y prend ici : un growshop allemand vend le super soil de Subcool traduit (8 kg) à côté d'une recette de réutilisation : les deux écoles côte à côte.
+

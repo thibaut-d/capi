@@ -45,3 +45,14 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », complémen
 - [Jing et al. 2023 — *Perionyx excavatus* and *Eisenia fetida* in pots of *Capsicum chinense*](https://doi.org/10.1038/s41598-023-45288-9) — *Scientific Reports* 13, PMC10616193 · CC BY 4.0 · Niveau A
   · Ce qu'on y prend ici : vers en pot de 5 L par temps chaud : Eisenia n'a pas aidé ; réserver les vers aux grands bacs tempérés.
 
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [AutoPot Grow Guide 2024](https://autopot-usa.com/wp-content/uploads/2024_02_AutoPot-Grow-Guide-2024_WEB.pdf) — AutoPot USA · inspiration seule · fichier `arroser-un-living-soil/autopot-grow-guide-2024.pdf` (hors git)
+  · Ce qu'on y prend ici : AutoPot : 50 % d'aération, 2,5-5 cm de marge, système fermé les 10-14 premiers jours, complément liquide organique après 5-7 semaines.
+
+- [Tropf-Blumat — User manual](https://www.blumat.com/storage/app/media/tropf/manual/Tropf-Blumat_user_manual_EN.pdf) et [Installation and positioning](https://blumat.com/en/tropf-blumat/installation-positioning) — Blumat GmbH · inspiration seule · fichier `blumat/blumat-tropf-user-manual-en.pdf` (hors git)
+  · Ce qu'on y prend ici : un Blumat par plante, Maxi dès 30 cm de substrat, réservoir 1 m au-dessus : les chiffres pour un bac intérieur automatisé.
+

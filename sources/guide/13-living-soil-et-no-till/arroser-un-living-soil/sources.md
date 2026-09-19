@@ -32,3 +32,14 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », complémen
 - [Hernández-Aranda et al. 2021 — Crop-residue mat mulch for pepper in dry season](https://doi.org/10.3390/agronomy11061173) — *Agronomy* 11(6) · CC BY 4.0 · Niveau A
   · Ce qu'on y prend ici : sous paillis, la plante supporte mieux une irrigation réduite (plus de fleurs et de fruits qu'à nu au même régime).
 
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [Tropf-Blumat — User manual](https://www.blumat.com/storage/app/media/tropf/manual/Tropf-Blumat_user_manual_EN.pdf) et [Installation and positioning](https://blumat.com/en/tropf-blumat/installation-positioning) — Blumat GmbH · inspiration seule · fichier `blumat/blumat-tropf-user-manual-en.pdf` (hors git)
+  · Ce qu'on y prend ici : réservoir au moins 0,5 m (idéalement 1 m) au-dessus des capteurs ; un capteur arrose 20-25 cm de rayon ; Maxi à partir de 30 cm de profondeur.
+
+- [AutoPot Grow Guide 2024](https://autopot-usa.com/wp-content/uploads/2024_02_AutoPot-Grow-Guide-2024_WEB.pdf) — AutoPot USA · inspiration seule · fichier `arroser-un-living-soil/autopot-grow-guide-2024.pdf` (hors git)
+  · Ce qu'on y prend ici : le fabricant de sub-irrigation demande 50 % de perlite/billes, une couche drainante de 2,5 cm max et 10-14 jours d'enracinement avant d'ouvrir le système (XL/XXL) ; « les sols organiques s'épuisent après 5-7 semaines » — la logique substrat + engrais, pas sol vivant.
+

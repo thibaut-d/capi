@@ -71,3 +71,17 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », complémen
 - [Campiglia, Radicetti & Mancinelli 2012 — Pepper mulched with hairy vetch and oat residues](https://doi.org/10.1016/j.cropro.2011.09.016) — *Crop Protection* 33 · © résumé lu · Niveau A
   · Ce qu'on y prend ici : le couvert qui convient au piment est un couvert d'hiver couché avant plantation, pas un trèfle vivant à ses pieds.
 
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [Riga 2008 — Ratoon cropping combined with pluriannual character, soilless pepper](https://doi.org/10.5424/sjar/2008063-343) — *Span. J. Agric. Res.* 6(3) · CC BY 4.0 · fichier `sol-vivant-et-hivernage-garder-le-meme-sol-et-la-meme-plante/sjar-2008-riga-ratoon-pepper.pdf` (hors git) · Niveau A
+  · Ce qu'on y prend ici : le piment est pérenne : rabattu et gardé deux ans, il produit 27 % de plus que des plants neufs — une différence de fond avec le cannabis annuel.
+
+- [Li et al. 2025 — Continuous cropping duration alters green pepper root exudates, rhizosphere feedback inhibition](https://doi.org/10.3390/agronomy15082010) — *Agronomy* 15(8) · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : mais le piment sécrète en monoculture un exsudat qui dégrade sa propre rhizosphère (−42 % à six ans) : rotation ou couvert entre deux piments.
+
+- [Living Soil richtig anwenden: die komplette Anleitung](https://www.couple-of-plants.de/post/living-soil-anleitung) — Couple of Plants (DE), 2026 · inspiration seule
+  · Ce qu'on y prend ici : « tomates, chilis et poivrons en profitent massivement » : 30-50 L optimal, vers seulement à partir de 30-50 L.
+

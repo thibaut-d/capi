@@ -36,3 +36,17 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », complémen
 - [Urrestarazu, Mazuela & Martínez 2008 — Substrate reutilization, melon and tomato](https://doi.org/10.1080/01904160802405420) — *J. Plant Nutrition* 31(11) · © résumé lu · Niveau A
   · Ce qu'on y prend ici : substrats réutilisés 265-530 jours : les propriétés changent mais ne limitent pas le rendement si les apports sont ajustés à ce que le substrat est devenu.
 
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [Li et al. 2025 — Continuous cropping duration alters green pepper root exudates, rhizosphere feedback inhibition](https://doi.org/10.3390/agronomy15082010) — *Agronomy* 15(8) · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : pots de sol ayant porté du poivron 0, 1, 2 et 6 ans : à six ans, −42 % de rendement, −32 % de photosynthèse, sol acidifié, diversité fongique en baisse — l'« obstacle de monoculture » du piment existe ; « rien » n'est pas la réponse si le bac ne porte que du piment.
+
+- [Zhang et al. 2024 — Green manure rotation + biochar in continuous cropping of peppers](https://doi.org/10.3390/plants13233387) — *Plants* 13(23), PMC11644829 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : engrais vert en rotation + biochar : +27 à +73 % de rendement sur piment en monoculture, N-P-K du sol +18 à +62 % — la recette pour remettre un bac fatigué d'accord.
+
+- [Okada & Araki 2024 — Perennial cultivation of green pepper: pest suppression, ecosystem development, yield](https://doi.org/10.1016/j.apsoil.2024.105563) — *Applied Soil Ecology* 202 · © résumé partiel · Niveau A
+  · Ce qu'on y prend ici : à l'inverse, la plante gardée en pérenne (pas arrachée) fait baisser les nématodes à galles et mûrit l'écosystème du sol.
+

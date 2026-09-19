@@ -25,3 +25,14 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [Organic Soil: A Closer Look at No-Dig Gardening](https://gardenculturemagazine.com/living-organic-soil-3/) — Garden Culture Magazine, 2023 · inspiration seule
   · Ce qu'on y prend ici : 7-10 jours d'échauffement après remélange avec compost frais, avant de replanter.
 
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [Comment avoir un terreau vivant dans une jardinière ?](https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/) — Fahima Mosbah, Jardinons Sol Vivant, 2021 (lu via Wayback) · inspiration seule
+  · Ce qu'on y prend ici : faire la lasagne à l'automne (feuilles mortes disponibles, sol encore doux), ou l'hiver en attendant le printemps pour planter.
+
+- [Living Soil richtig anwenden: die komplette Anleitung](https://www.couple-of-plants.de/post/living-soil-anleitung) — Couple of Plants (DE), 2026 · inspiration seule
+  · Ce qu'on y prend ici : 1-4 semaines de repos après recharge avant de replanter ; replanter trop tôt est une des six erreurs listées.
+

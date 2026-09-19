@@ -79,3 +79,17 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », complémen
 - [Graber et al. 2010 — Biochar impact on pepper and tomato in soilless media](https://doi.org/10.1007/s11104-010-0544-6) — *Plant and Soil* 337 · © résumé lu · Niveau A
   · Ce qu'on y prend ici : biochar 1-5 % : plus de feuilles, de fleurs et de fruits chez le piment, sans effet nutritionnel ni hydrique — par la microbiologie de la rhizosphère ; la référence des « 5 % de biochar chargé ».
 
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [Comment avoir un terreau vivant dans une jardinière ?](https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/) — Fahima Mosbah, Jardinons Sol Vivant, 2021 (lu via Wayback) · inspiration seule
+  · Ce qu'on y prend ici : la « lasagne en pot » (couches carbonées / azotées équilibrées, pot ≥ 25-30 cm) comme alternative francophone au mélange tourbe-compost-aération.
+
+- [Growing chili peppers in pots: bio-intensive guide](https://www.biogarden365.com/en/growing-chili-peppers-in-pots-biointensive-growing-guide-step-by-step/) — BioGarden365, 2026 · inspiration seule
+  · Ce qu'on y prend ici : recette bio-intensive simple : 50 % terreau / 30 % compost mûr / 20 % perlite ou vermiculite + guano en granulés.
+
+- [Zhang et al. 2024 — Green manure rotation + biochar in continuous cropping of peppers](https://doi.org/10.3390/plants13233387) — *Plants* 13(23), PMC11644829 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : biochar + engrais vert : le duo qui tient un sol de piment sur la durée.
+

@@ -385,7 +385,8 @@ Magazine, Cannabis Fabric Pots, High Times (recette super soil originale), quatr
 science (restriction racinaire chez *Capsicum*, réutilisation d'un substrat organique sur quatre
 cycles, paillis vivant de trèfle sous piment), et trois sources no-dig / francophones. **47 sources
 nouvelles**, une de plus relue (The Complete System), **puis 13 études de plus** via Consensus une fois le
-compte connecté (sous-section « Complément science » en fin de lot : 60 sources au total). Toutes les URL ont été ouvertes et lues
+compte connecté (sous-section « Complément science »), **puis 12 sources de plus** sans Consensus (même sol
+pluriannuel, Blumat/AutoPot chiffrés, sources DE/FR) : 72 sources au total sur ce lot. Toutes les URL ont été ouvertes et lues
 (WebFetch ou curl) ; les études sous © sont citées sur résumé lu (Consensus / CrossRef), signalé
 à chaque fois. Un PDF enregistré hors git : `no-till/uw-extension-strader-organic-no-till-garden-techniques.pdf`
 (UW Extension, 11 Mo) ; le PDF CC BY de Mejia Guerra 2018 n'a pas pu être téléchargé (PMC et Europe
@@ -662,7 +663,7 @@ Ce qu'on retient pour les pages (les cinq points qui changent le contenu) :
 
 ### Non lus ou inaccessibles (tracés pour ne pas les rouvrir)
 
-- [Comment avoir un terreau vivant dans une jardinière ?](https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/) — Jardinons Sol Vivant (France) : 503 à deux reprises (site indisponible), à réessayer — a priori la meilleure source francophone sur le sujet.
+- [Comment avoir un terreau vivant dans une jardinière ?](https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/) — Jardinons Sol Vivant (France) : 503 à quatre reprises ; **finalement lu via la Wayback Machine**, fiche dans le dernier complément ci-dessous.
 - [Container planting: intuition vs. reality](https://gardenprofessors.com/container-planting-intuition-vs-reality/) — Garden Professors (Linda Chalker-Scott, WSU) : 403 au robot.
 - Forums Reddit (r/HotPeppers « living soil ») : domaine fermé aux agents ; forums thehotpepper toujours inaccessibles.
 - Pages BuildASoil vidéo (Go Pro Gardening no-till 1-6, SIP no-till) et pages vides (Radicle grow bag, Build a Blumat, Soil Mineral Balancing 101 = simple lien vers les feuilles de calcul de Steve Solomon) : listées ci-dessus, sans contenu texte exploitable.
@@ -739,3 +740,79 @@ est déjà cité sur la page « Vermicompost » et n'est pas repris.
   · Droits : **réutilisable** (CC BY 4.0, MDPI)
   · Pages : « Choisir le volume du bac », « Living soil en bac extérieur »
   · Ce qu'on y prend : pots noirs, blancs ou à auto-taille (air pruning), écorce seule ou écorce + tourbe 4:1 ; **la zone racinaire des pots noirs reste au-dessus de 38 °C et 46 °C 15-17 % plus longtemps** que les blancs ou les pots aérés ; les pots blancs + tourbe donnent les plus grandes plantes (plus d'eau retenue). Deux leviers gratuits pour un bac dehors : la couleur claire et la part de tourbe/compost.
+
+### Complément sans Consensus : même sol pluriannuel, arrosage automatisé chiffré, sources DE/FR (2026-09-19)
+
+Troisième passe, sur les angles restés minces : le piment gardé plusieurs années dans le même
+sol (ratoon, culture pérenne, « obstacle de monoculture »), les chiffres d'installation Blumat et
+AutoPot, et les sources allemandes et françaises de sol vivant en pot. 12 sources, dont la source
+francophone qui était en 503 (récupérée via la Wayback Machine) ; deux PDF enregistrés hors git
+(`blumat/blumat-tropf-user-manual-en.pdf`, `arroser-un-living-soil/autopot-grow-guide-2024.pdf`,
+`sol-vivant-et-hivernage-garder-le-meme-sol-et-la-meme-plante/sjar-2008-riga-ratoon-pepper.pdf`).
+
+Ce que ça change : **garder le même piment dans le même sol plusieurs années est payant
+(ratoon +27 %, culture pérenne = moins de nématodes) mais la monoculture longue de piment
+dégrade la rhizosphère (−42 % de rendement à six ans en pot, par accumulation d'un exsudat
+racinaire) et se rattrape par engrais vert + biochar** — donc, pour la page « un sol qui produit
+depuis cinq ans », le conseil n'est pas « rien » mais « rotation ou couvert + biochar tous les
+quelques cycles ».
+
+- [Riga 2008 — Ratoon cropping technique combined with pluriannual character improves soilless pepper (*Capsicum annuum* L.) fruit yield](https://doi.org/10.5424/sjar/2008063-343) — *Spanish Journal of Agricultural Research* 6(3):430-433, NEIKER (Pays basque), anglais, communication courte ★★★ · Niveau A (deux ans)
+  · Droits : **réutilisable** (CC BY 4.0, CSIC) · Fichier : `sol-vivant-et-hivernage-garder-le-meme-sol-et-la-meme-plante/sjar-2008-riga-ratoon-pepper.pdf` (hors git, texte lu)
+  · Pages : « Sol vivant et hivernage : garder le même sol et la même plante », « Sol vivant pour piments », 17-taille-et-conduite (rabattage)
+  · Ce qu'on y prend : poivron 'Derio' sur laine de roche, serre chauffée (15/18 °C nuit/jour mini), **plants rabattus juste au-dessus du deuxième nœud tous les six mois pendant deux ans** (trois rabattages) contre replantation de jeunes plants à chaque cycle ; **+27 % de production commercialisable** pour les plants rabattus (p < 0,03), même taux de fruits non commercialisables ; économies de chauffage, de plants et de substrat ; réserves : transmission mécanique de virus, santé des racines. « Sous climat adapté, *Capsicum* est un petit arbuste pérenne qui vit dix ans ou plus » (Bosland 1996, cité). L'argument scientifique de l'hivernage-rabattage.
+
+- [Okada & Araki 2024 — Perennial cultivation of green pepper provides pest suppression, ecosystem development and high crop yield](https://doi.org/10.1016/j.apsoil.2024.105563) — *Applied Soil Ecology* 202:105563, Japon, anglais, étude ★★★ · Niveau A
+  · Droits : © Elsevier — **inspiration seule** (résumé partiel lu via extraits de moteur de recherche, l'éditeur renvoie 403 ; à relire si accès)
+  · Pages : « Sol vivant et hivernage », « Un sol qui produit depuis cinq ans », « Vie biologique du sol »
+  · Ce qu'on y prend : poivron planté puis **hiverné sous tunnel chauffé** et cultivé en pérenne, contre culture annuelle replantée ; question testée : la densité de nématodes à galles (ravageur majeur du sol) est-elle plus basse en culture pérenne ? avec mesure des communautés microbiennes et de nématodes comme indicateurs de « développement de l'écosystème » ; le titre annonce suppression du ravageur, écosystème plus mature et rendement élevé. Cité pour le principe (ne pas arracher = un sol qui mûrit), chiffres à récupérer.
+
+- [Li, Lian, Zhang, Yao, Lin, Hong, Wu & Li 2025 — Continuous cropping duration alters green pepper root exudate composition and triggers rhizosphere feedback inhibition](https://doi.org/10.3390/agronomy15082010) — *Agronomy* 15(8):2010, Chine, anglais, étude ★★★ · Niveau A
+  · Droits : **réutilisable** (CC BY 4.0, MDPI) — résumé complet lu via CrossRef (le site MDPI renvoie 403 au robot)
+  · Pages : « Un sol qui produit depuis cinq ans : que faire ? », « Sol vivant et hivernage », « Sol vivant pour piments », « Reconnaître un sol en bonne santé »
+  · Ce qu'on y prend : expériences en pot avec des sols ayant porté du poivron **0, 1, 2 et 6 ans de suite** ; à six ans, **photosynthèse −32 %, chlorophylle −12 %, hauteur −24 %, rendement −42 %** ; cause identifiée : un exsudat racinaire (3,4-diméthylbenzaldéhyde) qui s'accumule avec les années, acidifie le sol, augmente l'EC, fait chuter les Proteobacteria et la diversité fongique et inhibe les racines ; remèdes évoqués : rotation, amendements. Le « continuous cropping obstacle » du piment est documenté : un bac vivant qui ne porte que du piment pendant des années n'est pas « rien à faire ».
+
+- [Zhang, Liu, Gu, Wei, Liu & Gou 2024 — Green manure rotation combined with biochar application improves yield and economic stability of continuous cropping of peppers in Southwest China](https://doi.org/10.3390/plants13233387) — *Plants* 13(23):3387, Chine, anglais, étude ★★★ · [PMC11644829](https://pmc.ncbi.nlm.nih.gov/articles/PMC11644829/) · Niveau A
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Un sol qui produit depuis cinq ans », « Couverts végétaux », « Chop and drop », « Construire un living soil » (biochar)
+  · Ce qu'on y prend : sur piment en monoculture, **engrais vert en rotation + biochar : +27 à +73 % de rendement frais** contre le témoin en continu, +25 % par rapport à l'engrais vert seul et +37 % par rapport au biochar seul ; azote, phosphore, potassium du sol +18 à +62 % ; sucres réducteurs et vitamine C des fruits en hausse. La réponse pratique à Li 2025 : un couvert d'hiver retourné (ou chop and drop) et du biochar remettent un bac « fatigué » d'accord.
+
+- [Tropf-Blumat — User manual (EN)](https://www.blumat.com/storage/app/media/tropf/manual/Tropf-Blumat_user_manual_EN.pdf) et [Installation and positioning](https://blumat.com/en/tropf-blumat/installation-positioning) — Blumat GmbH (Autriche), anglais, notice fabricant (14 p.) ★★ (source primaire produit)
+  · Droits : **inspiration seule** (© 2026 Blumat GmbH & Co. KG) · Fichier : `blumat/blumat-tropf-user-manual-en.pdf` (hors git)
+  · Pages : « Blumat », « Arrosage piloté par capteurs », « Arroser un living soil », « Living soil en bac intérieur »
+  · Ce qu'on y prend : les chiffres officiels — **au moins un capteur par plante ou par pot, un capteur arrose un rayon de 20-25 cm** (schéma : 1 pour Ø 25 cm, 2 pour Ø 40-50 cm, 3 pour ≈ 100 cm) ; capteur à **10-15 cm du pied**, cône entièrement enterré, 8 cm de tube goutteur vers la plante ; **Tropf-Blumat Maxi à partir de 30 cm de hauteur de substrat** (« la surface tend à rester sèche » — d'où le paillis) ; réservoir : **niveau d'eau au moins 0,5 m au-dessus des capteurs, 1 m recommandé, 14 m max**, cuve opaque avec filtre ; sur robinet : réducteur à 1 bar (6 bar max en entrée), jusqu'à 250 capteurs, plantes de −3 à +4 m ; réglage : ouvrir jusqu'au goutte-à-goutte, refermer jusqu'à une goutte, puis un quart de tour de plus, contrôler plusieurs jours ; 15 min de trempage avant pose, sol bien arrosé avant ; capteurs à revérifier tous les 6-8 mois en usage continu, cônes à poncer, réducteur hors gel. L'arrosage passe par le tube, pas par le cône : le cône ne sert qu'à mesurer.
+
+- [AutoPot Grow Guide 2024](https://autopot-usa.com/wp-content/uploads/2024_02_AutoPot-Grow-Guide-2024_WEB.pdf) — AutoPot Watering Systems USA, anglais, guide fabricant (9 p.) ★★ (source primaire produit)
+  · Droits : **inspiration seule** (© AutoPot) · Fichier : `arroser-un-living-soil/autopot-grow-guide-2024.pdf` (hors git)
+  · Pages : « Arroser un living soil », « Living soil en bac intérieur », « Olla automatique » (famille sub-irrigation)
+  · Ce qu'on y prend : le fabricant lui-même demande un substrat « absorbant, léger, aéré et drainant » — **idéalement 50 % de perlite ou billes d'argile** avec terreau ou coco, couche drainante de 2,5 cm max au fond, « la tourbe seule se compacte » ; remplir à 2,5-5 cm du bord ; **ne pas allumer le système avant 10-14 jours d'enracinement pour les pots XL/XXL** (19-49 L), un seul arrosage par le haut au départ ; « les sols organiques, bactéries et tablettes à libération lente s'épuisent après 5-7 semaines » selon la plante et le pot, d'où un complément liquide organique en fin de cycle (AQUAvalve5 accepte les organiques liquides) ; pas de rinçage nécessaire. À confronter au living soil de BuildASoil et Ecothrive : AutoPot pense « substrat + engrais », pas « sol qui nourrit ».
+
+- [Nouveau Panier culture sol vivant universel : plantes et potagers](https://terralba.eu/en/shop/nouveau-panier-culture-sol-vivant-universel-plantes-et-potagers-1274) — Terralba (France), français, fiche produit ★
+  · Droits : **inspiration seule** (© Terralba)
+  · Pages : « Sol vivant premium : kits », « Acheter ses amendements », « Choisir le volume du bac »
+  · Ce qu'on y prend : le panier « 200 L » = 10 kg de lombricompost, 1 kg de guano de poule (croissance), 2 kg de guano de chauve-souris (floraison), 1 kg de frass de ver de farine, 5 kg de basalte, 2 kg de zéolithe, 500 g de sel d'Epsom, 500 ml de mélasse, **pour 16-24 plants ou 20 m² de potager** ; au fond de chaque pot, une poignée de basalte + une poignée de zéolithe ; arrosage « tous les 2-3 jours à l'eau déchlorée + mélasse » ; luzerne en pellets comme paillis nutritif en option. Note : 200 L pour 16-24 plants, c'est **8-12 L par plant** — le kit français raisonne petit pot, à l'opposé des 45-60 L des sites living soil ; à signaler sur la page kits.
+
+- [Comment avoir un terreau vivant dans une jardinière ?](https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/) — Fahima Mosbah (PotagerBalcon.fr) pour Jardinons Sol Vivant (Gilles Domenech), français, article invité (19/02/2021, 39 commentaires) ★★
+  · Droits : **inspiration seule** (© Jardinons Sol Vivant / PotagerBalcon) — site en 503 depuis deux jours, texte lu via la [copie Wayback Machine](https://web.archive.org/web/2025/https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/)
+  · Pages : « Qu'est-ce que le living soil », « Sol vivant à petit budget », « Construire un living soil », « Compost », « Démarrer un living soil », « Le sol vivant, méthode paresseuse »
+  · Ce qu'on y prend : la version balcon francophone — **« lasagne en pot »** (couches alternées carbonées : feuilles, brindilles, paille, carton sans encre / azotées : épluchures, fins de marché, tonte) dans un **pot de 25-30 cm de diamètre minimum**, vers de terre en option (plus2vers.com), à faire à l'automne ; entretien : humidité constante sans noyer, paillis organique (mais **laisser le sol nu quelques semaines au printemps pour qu'il se réchauffe**), jamais de pot vide (adventices, engrais verts), **compostage de surface** sous paillis contre moucherons et odeurs, **compost à moitié mûr** plutôt que mûr (« déjà décomposé, il n'apporte aucune vie »), lombricompost ou bokashi ; recharger la lasagne quand elle s'affaisse, compost 1-2 fois par an, thé de compost 1:10 ; « rendre au terreau ce qu'il nous a donné » ; en commentaire, l'autrice n'a jamais vu de faim d'azote avec cette méthode.
+
+- [Living Soil richtig anwenden: die komplette Anleitung](https://www.couple-of-plants.de/post/living-soil-anleitung) — Kim Immanuel Krämer, Couple of Plants (Allemagne, fabricant), allemand, guide (21/06/2026, màj 10/09/2026) ★★
+  · Droits : **inspiration seule** (© Couple of Plants)
+  · Pages : « Choisir le volume du bac », « Vers Eisenia », « Réamender un living soil », « La règle des 5-10 % », « Les erreurs du débutant », « Sol vivant pour piments »
+  · Ce qu'on y prend : **15-20 L minimum par plante, 20 L et plus recommandé, 30-50 L optimal** ; **vers de terre utiles seulement à partir de ≈ 30-50 L et surtout en bac** (« en 15-20 L ils souffrent des variations d'humidité et de température ») ; arrosage 5-10 % du volume (20 L → 1-2 L), jamais de drainage, eau reposée 24 h ; recharge entre deux cycles : ReMineral 1-2 g/L, Grow Shot 2-4 g/L dès le cycle 2, thé de compost 2-3 jours après, **1-4 semaines de repos**, racines laissées en place ; « les gros consommateurs — tomates, chilis, poivrons — en profitent massivement » ; six erreurs : sur-arrosage, eau chlorée, trop de produits en même temps, replanter trop tôt, pot trop petit, rincer. Le complément de Terralba en Europe germanophone, avec les mêmes chiffres que BuildASoil/Ecothrive.
+
+- [Living Soil / Super Soil / No Till — Rezepte, Indoor und Outdoor](https://chiligrow.de/living-soil-super-soil-no-till-rezepte-indoor-und-outdoor/) — Michael R., ChiliGrow (MIT GmbH, Allemagne, growshop), allemand, article (12/10/2023, màj 04/07/2025) ★
+  · Droits : **inspiration seule** (© MIT GmbH)
+  · Pages : « Réamender un living soil », « Sol vivant premium : kits », « Construire un living soil »
+  · Ce qu'on y prend : malgré son nom, un site cannabis ; trois recettes chiffrées dont la **recette 3 « réutiliser un vieux terreau » : 60 L de vieux sol + 10 L de lombricompost + 1,5 L de fientes de poule en granulés + 75 ml de poudre de roche + 50 ml de chaux d'algues, 2 semaines de repos minimum** ; recette 1 « HMP » (par 10 L : 150 g de fientes, 0,5 L de lombricompost, 50 g de poudre de roche, 20 g de dolomie, 1,5 L de coco, mycorhizes ; 2-4 semaines) ; super soil 8 kg (traduction de Subcool) ; « ne jamais laisser sécher, toujours humide mais pas mouillé », Blumat recommandé ; mélasse 1 c. à c./L.
+
+- [Chili Plants: optimal pot size](https://chili-plant.com/chili-care/chili-plants-pot-size/) — Chili-Plant.com (site allemand traduit), anglais, guide ★
+  · Droits : **inspiration seule** (© Chili-Plant.com)
+  · Pages : « Choisir le volume du bac », « Sol vivant en petit pot : possible ? »
+  · Ce qu'on y prend : le repère germanophone classique **« 10 L » pour la plupart des variétés** (Bhut Jolokia, habanero, tabasco), 1 L pour les ornementales naines ; rempoter par paliers de 3-5 cm, seulement en croissance ; « la racine du chili pousse étroite et en profondeur » → pot profond ; exemple 15 cm de pot ≈ 50 cm de plante, 28 cm ≈ 1,5 m dans les mêmes conditions ; « trop peu de place déclenche une fructification précoce et maigre » (cohérent avec NeSmith 1992 et Xu 2001).
+
+- [Growing chili peppers in pots: bio-intensive growing guide](https://www.biogarden365.com/en/growing-chili-peppers-in-pots-biointensive-growing-guide-step-by-step/) — BioGarden365 (Hongrie), anglais, guide (2026) ★
+  · Droits : **inspiration seule** (© 2026 BioGarden365)
+  · Pages : « Choisir le volume du bac », « Construire un living soil », « Sol vivant et hivernage »
+  · Ce qu'on y prend : tailles par variété — doux et jalapeño 7-10 L, cayenne et Thaï 5-8 L, **habanero et Reaper 10-15 L**, ornementaux 3-5 L ; recette « bio-intensive » **50 % terreau / 30 % compost mûr / 20 % perlite ou vermiculite** + guano ou fientes en granulés ; arrosage par le bas 30 min ; hivernage : rabattre d'un tiers, 12-15 °C lumineux, « les plants hivernés fleurissent des semaines plus tôt » ; pots géotextiles recommandés.

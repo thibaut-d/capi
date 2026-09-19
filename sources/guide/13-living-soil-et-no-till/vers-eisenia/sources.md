@@ -46,3 +46,14 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », complémen
 - [Jing et al. 2023 — *Perionyx excavatus* and *Eisenia fetida* in pots of *Capsicum chinense*](https://doi.org/10.1038/s41598-023-45288-9) — *Scientific Reports* 13, PMC10616193 · CC BY 4.0 · Niveau A
   · Ce qu'on y prend ici : 10 vers dans un pot de 5 L de *C. chinense* à 28-35 °C : *Eisenia fetida* a fait moins bien que le témoin sans ver (9,2 contre 13,9 g de fruits par semaine), le ver tropical *Perionyx* +26 % — l'espèce, la chaleur et le volume comptent, Eisenia est un ver de compost.
 
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [Living Soil richtig anwenden: die komplette Anleitung](https://www.couple-of-plants.de/post/living-soil-anleitung) — Couple of Plants (DE), 2026 · inspiration seule
+  · Ce qu'on y prend ici : vers de terre recommandés seulement à partir de ≈ 30-50 L et surtout en bac : en 15-20 L ils souffrent des variations d'humidité et de température.
+
+- [Comment avoir un terreau vivant dans une jardinière ?](https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/) — Fahima Mosbah, Jardinons Sol Vivant, 2021 (lu via Wayback) · inspiration seule
+  · Ce qu'on y prend ici : vers ajoutés en option dans la « lasagne en pot » ; adresses de dons de vers (plus2vers.com).
+

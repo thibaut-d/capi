@@ -41,7 +41,11 @@ par cinq) ; complément Consensus de 13 études : Xu 2001 (9 / 18 / 33 L chez le
 2004, Campiglia 2012 (couvert d'hiver couché = 100 kg N/ha), Leslie 2024 et Pfeiffer 2015 (paillis
 vivants), Gürbüz 2024, Hernández-Aranda 2021 et El-Mogy 2026 (paillis), Jing 2023 (Eisenia en pot de
 5 L : contre-productif), Urrestarazu 2008, Graber 2010 (biochar), Million 2022 (pot tissu : +66 % d'eau,
-−6 °C) et Witcher 2020 (pot noir).
+−6 °C) et Witcher 2020 (pot noir) ; troisième passe : Riga 2008 (piment rabattu deux ans : +27 %),
+Okada & Araki 2024 (poivron pérenne), Li 2025 (six ans de piment dans le même sol : −42 %, exsudat
+racinaire), Zhang 2024 (engrais vert + biochar : +27 à +73 %), notices Blumat et AutoPot, Jardinons Sol
+Vivant (lasagne en pot, via Wayback), Couple of Plants (DE : 30-50 L, vers dès 30-50 L), Terralba (kit
+200 L = 8-12 L par plant).
 
 À explorer ensuite (non parcourus) : Percy's Grow Room (forum, recettes living soil), ILGM
 (guides débutants), GrowDiaries (journaux), Zamnesia (hydro piment), Cannoptikum (conduite),

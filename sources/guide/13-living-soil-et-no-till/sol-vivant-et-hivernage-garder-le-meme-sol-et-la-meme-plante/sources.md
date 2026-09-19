@@ -21,3 +21,23 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [Can You Reuse Potting Soil?](https://growhotpeppers.com/can-you-reuse-potting-soil/) — Grow Hot Peppers, 2015/2025 · inspiration seule
   · Ce qu'on y prend ici : les sites piment ne réutilisent jamais un sol qui a porté un plant malade ou infesté : le vrai risque de l'hivernage dans le même sol.
 
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [Riga 2008 — Ratoon cropping combined with pluriannual character, soilless pepper](https://doi.org/10.5424/sjar/2008063-343) — *Span. J. Agric. Res.* 6(3) · CC BY 4.0 · fichier `sol-vivant-et-hivernage-garder-le-meme-sol-et-la-meme-plante/sjar-2008-riga-ratoon-pepper.pdf` (hors git) · Niveau A
+  · Ce qu'on y prend ici : poivron rabattu au-dessus du deuxième nœud tous les six mois pendant deux ans : +27 % de production commercialisable par rapport à des plants neufs ; réserves : virus transmis mécaniquement, santé des racines.
+
+- [Okada & Araki 2024 — Perennial cultivation of green pepper: pest suppression, ecosystem development, yield](https://doi.org/10.1016/j.apsoil.2024.105563) — *Applied Soil Ecology* 202 · © résumé partiel · Niveau A
+  · Ce qu'on y prend ici : poivron hiverné sous tunnel et cultivé en pérenne : moins de nématodes à galles, communautés microbiennes et de nématodes plus mûres, rendement élevé (résumé partiel).
+
+- [Li et al. 2025 — Continuous cropping duration alters green pepper root exudates, rhizosphere feedback inhibition](https://doi.org/10.3390/agronomy15082010) — *Agronomy* 15(8) · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : le revers : un sol qui ne porte que du poivron pendant six ans perd 42 % de rendement par accumulation d'un exsudat racinaire — garder la plante, oui, mais faire tourner ou amender.
+
+- [Living Soil richtig anwenden: die komplette Anleitung](https://www.couple-of-plants.de/post/living-soil-anleitung) — Couple of Plants (DE), 2026 · inspiration seule
+  · Ce qu'on y prend ici : racines laissées en place, recharge 1-2 g/L + 2-4 g/L, 1-4 semaines de repos avant de replanter.
+
+- [Growing chili peppers in pots: bio-intensive guide](https://www.biogarden365.com/en/growing-chili-peppers-in-pots-biointensive-growing-guide-step-by-step/) — BioGarden365, 2026 · inspiration seule
+  · Ce qu'on y prend ici : hivernage : rabattre d'un tiers, 12-15 °C lumineux ; les plants hivernés fleurissent des semaines plus tôt.
+

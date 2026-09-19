@@ -58,3 +58,20 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », complémen
 - [Urrestarazu, Mazuela & Martínez 2008 — Substrate reutilization, melon and tomato](https://doi.org/10.1080/01904160802405420) — *J. Plant Nutrition* 31(11) · © résumé lu · Niveau A
   · Ce qu'on y prend ici : réutiliser oui, à condition d'adapter les apports au substrat vieilli — le pourquoi de l'analyse avant réamendement.
 
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [Living Soil richtig anwenden: die komplette Anleitung](https://www.couple-of-plants.de/post/living-soil-anleitung) — Couple of Plants (DE), 2026 · inspiration seule
+  · Ce qu'on y prend ici : recharge chiffrée : minéraux 1-2 g/L, amendement de croissance 2-4 g/L dès le cycle 2, thé de compost après 2-3 jours, 1-4 semaines de repos, racines laissées.
+
+- [Living Soil / Super Soil / No Till — Rezepte](https://chiligrow.de/living-soil-super-soil-no-till-rezepte-indoor-und-outdoor/) — ChiliGrow.de (DE, site cannabis), 2025 · inspiration seule
+  · Ce qu'on y prend ici : recette « vieux terreau » : 60 L de vieux sol + 10 L de lombricompost + 1,5 L de fientes en granulés + 75 ml de poudre de roche + 50 ml de chaux d'algues, 2 semaines de repos.
+
+- [Panier culture sol vivant universel (200 L)](https://terralba.eu/en/shop/nouveau-panier-culture-sol-vivant-universel-plantes-et-potagers-1274) — Terralba, fiche produit · inspiration seule
+  · Ce qu'on y prend ici : doses du kit français par 200 L : 10 kg de lombricompost, 1 + 2 kg de guanos, 1 kg de frass, 5 kg de basalte, 2 kg de zéolithe, 500 g d'Epsom.
+
+- [Li et al. 2025 — Continuous cropping duration alters green pepper root exudates, rhizosphere feedback inhibition](https://doi.org/10.3390/agronomy15082010) — *Agronomy* 15(8) · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : au-delà de quelques cycles de piment seul, réamender ne suffit pas : rotation ou engrais vert contre l'exsudat accumulé.
+

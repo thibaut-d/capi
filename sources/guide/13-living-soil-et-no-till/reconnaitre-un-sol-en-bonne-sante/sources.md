@@ -29,3 +29,11 @@ d'ammoniaque) est déjà le bon niveau de simplicité pour un public débutant �
 critique du modèle « soil food web » qui pousse vers des indicateurs trop techniques (microscopie,
 ratios) sans preuve solide. Rien à corriger, un contre-argument prêt si la page est un jour tirée vers
 plus de complexité.
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [Li et al. 2025 — Continuous cropping duration alters green pepper root exudates, rhizosphere feedback inhibition](https://doi.org/10.3390/agronomy15082010) — *Agronomy* 15(8) · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : signes d'un sol de piment fatigué par la monoculture : pH qui baisse, EC qui monte, diversité fongique en chute, racines moins vigoureuses — mesurables avant la perte de rendement.
+

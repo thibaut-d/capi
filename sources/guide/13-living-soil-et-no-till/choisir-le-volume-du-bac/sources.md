@@ -74,3 +74,23 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », complémen
 - [Witcher, Pickens & Blythe 2020 — Container type, substrate and root zone temperature](https://doi.org/10.3390/horticulturae6020022) — *Horticulturae* 6(2) · CC BY 4.0 · Niveau A
   · Ce qu'on y prend ici : pot noir : zone racinaire au-dessus de 38-46 °C nettement plus longtemps qu'un pot blanc ou aéré ; tourbe dans le mélange = plus d'eau retenue, plus grandes plantes.
 
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [Living Soil richtig anwenden: die komplette Anleitung](https://www.couple-of-plants.de/post/living-soil-anleitung) — Couple of Plants (DE), 2026 · inspiration seule
+  · Ce qu'on y prend ici : Europe germanophone : 15-20 L minimum, 20 L et plus recommandé, 30-50 L optimal ; vers utiles seulement à partir de 30-50 L.
+
+- [Chili plants: optimal pot size](https://chili-plant.com/chili-care/chili-plants-pot-size/) — Chili-Plant.com (DE) · inspiration seule
+  · Ce qu'on y prend ici : le repère chili allemand « 10 L » et « racine étroite et profonde » → pot profond ; 15 cm de pot ≈ 50 cm de plante, 28 cm ≈ 1,5 m.
+
+- [Growing chili peppers in pots: bio-intensive guide](https://www.biogarden365.com/en/growing-chili-peppers-in-pots-biointensive-growing-guide-step-by-step/) — BioGarden365, 2026 · inspiration seule
+  · Ce qu'on y prend ici : par variété : doux et jalapeño 7-10 L, cayenne 5-8 L, habanero et Reaper 10-15 L, ornementaux 3-5 L.
+
+- [Panier culture sol vivant universel (200 L)](https://terralba.eu/en/shop/nouveau-panier-culture-sol-vivant-universel-plantes-et-potagers-1274) — Terralba, fiche produit · inspiration seule
+  · Ce qu'on y prend ici : le kit français « 200 L pour 16-24 plants » = 8-12 L par plant, à l'opposé des 45-60 L des sites living soil.
+
+- [Comment avoir un terreau vivant dans une jardinière ?](https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/) — Fahima Mosbah, Jardinons Sol Vivant, 2021 (lu via Wayback) · inspiration seule
+  · Ce qu'on y prend ici : en jardinière, 25-30 cm de diamètre minimum ; « plus grands ils seront, plus l'entretien sera facilité ».
+

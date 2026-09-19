@@ -38,3 +38,11 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », complémen
 - [Pfeiffer, Silva & Colquhoun 2015 — Living mulch cover crops in small-scale applications](https://doi.org/10.1017/S1742170515000253) — *Renew. Agric. Food Syst.* 31(4) · © résumé lu · Niveau A
   · Ce qu'on y prend ici : à petite échelle, quatre paillis vivants (sarrasin, pois, trèfles) sous poivron = plus de travail et moins de rendement par compétition.
 
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [Zhang et al. 2024 — Green manure rotation + biochar in continuous cropping of peppers](https://doi.org/10.3390/plants13233387) — *Plants* 13(23), PMC11644829 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : un engrais vert en rotation (retourné ou couché avant le piment) + biochar lève l'obstacle de monoculture : +27 à +73 % de rendement.
+

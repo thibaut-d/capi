@@ -45,3 +45,14 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », complémen
 - [Xu, Wolf & Kafkafi 2001 — Nutrient concentration × container volume, sweet pepper](https://doi.org/10.1081/PLN-100104974) — *J. Plant Nutrition* 24(3) · © résumé lu · Niveau A
   · Ce qu'on y prend ici : le petit pot (9 L) se refroidit plus la nuit et pousse la plante à fleurir tôt et court.
 
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [Living Soil richtig anwenden: die komplette Anleitung](https://www.couple-of-plants.de/post/living-soil-anleitung) — Couple of Plants (DE), 2026 · inspiration seule
+  · Ce qu'on y prend ici : en 15-20 L, pas de vers (variations d'humidité et de température) ; le petit pot se gère en recharge et arrosage serré.
+
+- [Chili plants: optimal pot size](https://chili-plant.com/chili-care/chili-plants-pot-size/) — Chili-Plant.com (DE) · inspiration seule
+  · Ce qu'on y prend ici : 10 L est le plancher germanophone classique pour un chili, avec un pot profond plutôt que large.
+

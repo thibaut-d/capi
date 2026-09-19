@@ -22,3 +22,14 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [6 principes pour maintenir le sol de vos pots de fleurs vivant](https://lepotagerminimaliste.fr/6-principes-maintenir-sol-pots-fleurs-vivant/) — Le Potager Minimaliste · inspiration seule
   · Ce qu'on y prend ici : six principes tenables en pot : eau, C/N, paillage, apports continus, culture permanente, non-agir.
 
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [Comment avoir un terreau vivant dans une jardinière ?](https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/) — Fahima Mosbah, Jardinons Sol Vivant, 2021 (lu via Wayback) · inspiration seule
+  · Ce qu'on y prend ici : recharger la lasagne quand elle s'affaisse, compost 1-2 fois par an, paillis quand il s'amincit : l'entretien tient en trois gestes.
+
+- [Riga 2008 — Ratoon cropping combined with pluriannual character, soilless pepper](https://doi.org/10.5424/sjar/2008063-343) — *Span. J. Agric. Res.* 6(3) · CC BY 4.0 · fichier `sol-vivant-et-hivernage-garder-le-meme-sol-et-la-meme-plante/sjar-2008-riga-ratoon-pepper.pdf` (hors git) · Niveau A
+  · Ce qu'on y prend ici : ne pas arracher : un piment rabattu et gardé produit plus qu'un plant neuf.
+

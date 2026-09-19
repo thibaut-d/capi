@@ -31,3 +31,11 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [6 principes pour maintenir le sol de vos pots de fleurs vivant](https://lepotagerminimaliste.fr/6-principes-maintenir-sol-pots-fleurs-vivant/) — Le Potager Minimaliste · inspiration seule
   · Ce qu'on y prend ici : apports continus gratuits en pot : épluchures sous le paillis, compostage de surface, purins.
 
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [Comment avoir un terreau vivant dans une jardinière ?](https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/) — Fahima Mosbah, Jardinons Sol Vivant, 2021 (lu via Wayback) · inspiration seule
+  · Ce qu'on y prend ici : presque sans achat : lasagne en pot (feuilles, carton sans encre, épluchures, fins de marché), vers donnés, compostage de surface sous paillis, thé de compost 1:10.
+

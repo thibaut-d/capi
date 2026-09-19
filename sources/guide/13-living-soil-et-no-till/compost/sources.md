@@ -62,3 +62,11 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [Charles Dowding — No Dig FAQs](https://charlesdowding.co.uk/blogs/no-dig-resources/faqs) — Charles Dowding · inspiration seule
   · Ce qu'on y prend ici : compost mûr : on sème et plante dedans ; livré chaud (50-60 °C) ou immature, il fait plus de mal que de bien.
 
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [Comment avoir un terreau vivant dans une jardinière ?](https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/) — Fahima Mosbah, Jardinons Sol Vivant, 2021 (lu via Wayback) · inspiration seule
+  · Ce qu'on y prend ici : utiliser le compost à moitié mûr en pot : mûr, « déjà décomposé, il n'apporte aucune vie » ; lombricompostage ou bokashi pour l'obtenir vite sur un balcon.
+

@@ -28,3 +28,14 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [Charles Dowding — No Dig FAQs](https://charlesdowding.co.uk/blogs/no-dig-resources/faqs) — Charles Dowding · inspiration seule
   · Ce qu'on y prend ici : compost livré encore chaud, compost immature qui sèche tous les jours, tamiser, fourcher.
 
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [Living Soil richtig anwenden: die komplette Anleitung](https://www.couple-of-plants.de/post/living-soil-anleitung) — Couple of Plants (DE), 2026 · inspiration seule
+  · Ce qu'on y prend ici : six erreurs allemandes : sur-arrosage, eau chlorée, trop de produits à la fois, replanter trop tôt après recharge, pot trop petit, rincer.
+
+- [Comment avoir un terreau vivant dans une jardinière ?](https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/) — Fahima Mosbah, Jardinons Sol Vivant, 2021 (lu via Wayback) · inspiration seule
+  · Ce qu'on y prend ici : laisser le sol nu quelques semaines au printemps pour qu'il se réchauffe avant de pailler — l'erreur inverse du paillage permanent en climat frais.
+

@@ -35,3 +35,11 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », complémen
 - [Leslie et al. 2024 — Strip-tillage and winter cover crops in organic pepper](https://doi.org/10.1016/j.cropro.2024.106714) — *Crop Protection* 182 · © résumé lu · Niveau A
   · Ce qu'on y prend ici : un couvert laissé vivant coûte du rendement la première année ; le rouleau-crimpeur (couvert couché) fait partie des conduites testées.
 
+
+## Ajouts — lot 5, complément sans Consensus : même sol pluriannuel, arrosage automatisé, DE/FR (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier complément.
+
+- [Zhang et al. 2024 — Green manure rotation + biochar in continuous cropping of peppers](https://doi.org/10.3390/plants13233387) — *Plants* 13(23), PMC11644829 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : l'engrais vert entre deux piments, incorporé ou couché, est ce qui remet un sol de monoculture d'accord (+27 à +73 %).
+
