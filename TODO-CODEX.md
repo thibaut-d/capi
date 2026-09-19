@@ -131,7 +131,7 @@ r/gardening, r/Chilli) en est plein ; Claude Code ne peut pas y aller.
 ### Liste de travail (état au 2026-09-19, du plus urgent au moins urgent)
 
 **Non notés ou vendeurs seuls** (grade E/D — une seule vraie source suffit à les débloquer) :
-`prairie-fire` · `cayenne` · `habanero-mellow` (Fatalii) · `apache` · `bishops-crown`
+`prairie-fire` · `cayenne` · `habanero-mellow` (Fatalii) · `apache-f1` · `bishops-crown`
 (« Bishop's Crown », « Christmas Bell ») · `corno-di-toro` · `cumari-do-para`.
 
 **Une seule source indépendante** (grade C — la deuxième fait passer à B, la troisième donne +1) :
