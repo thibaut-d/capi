@@ -1,6 +1,6 @@
 # 1. Bases
 
-26 pages du plan (docs/content/guide-plan.md §2.1). Un dossier par page ; chaque readme dit ce que la page doit contenir et liste les fiches brouillon présentes.
+27 pages du plan (docs/content/guide-plan.md §2.1). Un dossier par page ; chaque readme dit ce que la page doit contenir et liste les fiches brouillon présentes.
 
 | Page | Niveau | Portée | Fiches |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | [Comparer les setups : place, coût, temps, bio, rendement](comparer-les-setups-place-cout-temps-bio-rendement/readme.md) | 1 | ★ |  |
 | [Les erreurs classiques de setup](les-erreurs-classiques-de-setup/readme.md) | 1 | ★ |  |
 | [Copier une technique d'un autre substrat : les pièges](copier-une-technique-d-un-autre-substrat-les-pieges/readme.md) | 2 | ★ |  |
+| [Du cannabis au piment : même tente, autre plante](du-cannabis-au-piment-meme-tente-autre-plante/readme.md) | 1 | 🌶 |  |
 | [Retour d'expérience : de la tente dans le dressing au bac sol vivant](retour-d-experience-de-la-tente-dans-le-dressing-au-bac-sol-vivant/readme.md) | 1 | 🌶 |  |
 | [Retour d'expérience : quatre piments sur l'étagère du salon](retour-d-experience-quatre-piments-sur-l-etagere-du-salon/readme.md) | 1 | 🌶 |  |
 | [Chez les passionnés : comment ils cultivent (Pepper Geek, ChilliChump, Fatalii, BuildASoil, Dowding, le Potager du Paresseux…)](chez-les-passionnes-comment-ils-cultivent-pepper-geek-chillichump-fatalii-buildasoil-dowding-le-potager-du-paresseux/readme.md) | 1 | ★ |  |
