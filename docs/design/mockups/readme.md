@@ -1,0 +1,15 @@
+# Maquettes — fiche variété (étape 4 du chantier 1)
+
+Maquettes HTML statiques, mobile 390 px, rendues en PNG par `node scripts/render-mockups.mjs`
+(Playwright installé dans `tmp/pw`, hors git). Elles mettent en forme
+[variety-data-design.md](../../content/variety-data-design.md) avec la charte « crème-pinceau »
+des fiches de référence ; les photos sont des aplats de couleur (droits), les pictos des emoji.
+
+| Fichier | Niveau | Ce qu'on vérifie |
+| --- | --- | --- |
+| `variete-cartes.html` → `.png` | 1 · carte | carte pleine (Reaper, Rawit), cartes compactes, badge F1, spécialité, pastille « dehors chez toi », fiche « introuvable », réponse « pas dans le catalogue » |
+| `variete-fiche-longue.html` → `.png` | 2 · fiche longue | les 17 sections dans l'ordre décidé, un « Détails ˅ » ouvert sous La culture, « Chez toi » avec un setup, semenciers classés pour la France |
+| `variete-fiche-minimale.html` → `.png` | fiche « information seulement » | Pepper X : identité, pourquoi pas de graines, ce qu'on sait, pas de notes |
+
+Ce ne sont pas des écrans finaux : pas de police dyslexie, pas d'interaction, pas de vraies images.
+Elles servent à juger l'ordre, la densité et la lisibilité sur téléphone.

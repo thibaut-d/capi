@@ -1,0 +1,150 @@
+/* Maquette Capi — charte « crème-pinceau » des fiches de référence, rendue en code.
+   Mobile 390 px, une colonne, gros textes. Les images sont des aplats de couleur (droits). */
+:root {
+  --cream: #f6f1e6; --ink: #1c1a17; --muted: #6b665c; --card: #ffffff;
+  --accent: #d92b1f; --accent-2: #f2a900; --green: #2e8b3d; --red: #d23b2e;
+  --line: #e8e0d0; --shadow: 0 2px 6px rgba(40, 30, 10, .08);
+  --radius: 18px;
+}
+* { box-sizing: border-box; }
+html { background: #ddd; }
+body {
+  margin: 0 auto; width: 390px; background: var(--cream); color: var(--ink);
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 19px; line-height: 1.35;
+  -webkit-font-smoothing: antialiased;
+}
+.screen { padding: 16px 14px 40px; }
+h1, h2, h3 { margin: 0; line-height: 1.05; }
+
+/* Titres de section sur coup de pinceau */
+.brush {
+  display: inline-block; margin: 26px 0 12px; padding: 6px 14px 7px; color: #fff;
+  background: var(--accent); font-weight: 900; font-size: 21px; letter-spacing: .5px;
+  text-transform: uppercase; transform: skew(-6deg, -1.5deg); border-radius: 4px 10px 4px 12px;
+}
+.brush.green { background: var(--green); } .brush.red { background: var(--red); }
+.brush.soft { background: #4d4437; }
+.section { margin-bottom: 6px; }
+.section-note { color: var(--muted); font-size: 15px; margin: -6px 0 10px 2px; }
+
+/* Cartes d'information */
+.card { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 14px 16px; margin-bottom: 10px; }
+.row { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.row:last-child { border-bottom: 0; }
+.row .ico { font-size: 28px; width: 38px; text-align: center; flex: none; }
+.row .kw { font-weight: 800; font-size: 19px; flex: 0 1 auto; min-width: 110px; }
+.row .kw small { display: block; font-weight: 600; color: var(--muted); font-size: 15px; }
+.row .val { font-weight: 800; font-size: 21px; text-align: right; flex: 1; }
+.row .val small { display: block; font-weight: 600; color: var(--muted); font-size: 14px; }
+.row.big .val { font-size: 26px; }
+.row.stack { flex-wrap: wrap; }
+.row.stack .val { flex: 1 0 100%; text-align: left; padding-left: 50px; font-size: 18px; }
+.row.stack .val small { text-align: left; }
+.row.stack .chips span { display: inline-block; background: #f1ebdc; border-radius: 999px; padding: 3px 10px; margin: 3px 4px 0 0; font-size: 16px; }
+
+/* Notes sur 5 */
+.score { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto 50px; column-gap: 10px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.score:last-child { border-bottom: 0; }
+.score .ico { font-size: 30px; text-align: center; grid-row: 1 / span 2; }
+.score .lab { display: contents; }
+.score .lab b { grid-column: 2; grid-row: 1; font-size: 19px; white-space: nowrap; }
+.score .lab span { grid-column: 2 / 5; grid-row: 2; color: var(--muted); font-size: 15px; font-weight: 600; margin-top: 2px; }
+.score .pips { grid-column: 3; grid-row: 1; font-size: 16px; letter-spacing: -1px; white-space: nowrap; }
+.score .pips .off { opacity: .22; }
+.score .num { grid-column: 4; grid-row: 1; font-weight: 900; font-size: 21px; text-align: right; white-space: nowrap; }
+.score .num .tilde { color: var(--muted); font-weight: 700; }
+
+/* Grandes cartes chiffres */
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.bigcard { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 14px 12px; text-align: center; }
+.bigcard .ico { font-size: 34px; }
+.bigcard .kw { font-weight: 700; color: var(--muted); font-size: 15px; margin-top: 4px; }
+.bigcard .val { font-weight: 900; font-size: 27px; line-height: 1.1; margin-top: 4px; }
+.bigcard .ref { font-size: 14px; color: var(--muted); margin-top: 6px; }
+
+/* Images (aplats) */
+.img { position: relative; border-radius: var(--radius); box-shadow: var(--shadow); display: flex; align-items: flex-end; justify-content: center; color: #fff; font-weight: 800; text-shadow: 0 1px 4px rgba(0,0,0,.5); }
+.img.hero { height: 400px; border-radius: 0 0 28px 28px; margin: -16px -14px 0; align-items: flex-start; justify-content: flex-start; }
+.img.wide { height: 210px; margin-bottom: 10px; }
+.img.half { height: 170px; }
+.img .cc { position: absolute; right: 10px; bottom: 10px; background: rgba(255,255,255,.85); color: #444; font-size: 12px; font-weight: 800; border-radius: 12px; padding: 2px 8px; text-shadow: none; }
+.img .caption { padding: 10px 14px; font-size: 15px; }
+.g-red { background: linear-gradient(160deg, #c0392b, #7a1e14 70%, #3d2b1f); }
+.g-green { background: linear-gradient(160deg, #6ea04a, #2f6a2a 70%, #1c3c1a); }
+.g-yellow { background: linear-gradient(160deg, #f5c542, #c9891c 70%, #6b4b10); }
+.g-dark { background: linear-gradient(160deg, #4a3a5a, #1f1a26 70%, #0e0b12); }
+.g-map { background: linear-gradient(160deg, #cfe3d6, #9fc7b2); color: #244; }
+
+/* Héros */
+.hero-text { position: absolute; left: 14px; top: 16px; right: 14px; }
+.species { font-size: 14px; letter-spacing: 3px; text-transform: uppercase; color: #fff; font-weight: 700; opacity: .95; }
+.name { font-size: 46px; font-weight: 900; line-height: .95; color: #fff; text-transform: uppercase; }
+.name em { font-style: normal; color: var(--accent-2); }
+.subtitle { font-size: 18px; font-weight: 700; color: #fff; margin-top: 8px; }
+.tagline { font-family: "Segoe Script", "Comic Sans MS", cursive; font-size: 22px; line-height: 1.15; color: #fff; margin-top: 14px; transform: rotate(-3deg); display: inline-block; background: rgba(0,0,0,.25); padding: 4px 12px; border-radius: 8px; max-width: 230px; }
+.badge { position: absolute; right: 14px; bottom: 40px; width: 104px; height: 104px; border-radius: 50%; background: var(--accent); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; font-weight: 900; text-align: center; line-height: 1; box-shadow: 0 4px 10px rgba(0,0,0,.25); }
+.badge b { font-size: 24px; } .badge small { font-size: 11px; font-weight: 700; margin-top: 4px; }
+.annot { position: absolute; left: 16px; bottom: 16px; max-width: 220px; line-height: 1.1; font-family: "Segoe Script", cursive; font-size: 17px; color: #fff; }
+
+/* Statut, pastilles, liens */
+.status { display: inline-block; background: #efe6cf; color: #5a4a1e; font-weight: 800; font-size: 15px; padding: 5px 12px; border-radius: 999px; }
+.status.spec { background: #e6e0f5; color: #3f2f7a; }
+.status.rare { background: #f7dcd5; color: #7a2418; }
+.chip { display: inline-block; font-weight: 800; font-size: 15px; padding: 4px 10px; border-radius: 999px; background: #e9f3e6; color: #22591f; }
+.chip.warn { background: #fff1d6; color: #7a4a00; } .chip.bad { background: #fbe0dc; color: #8a1f14; }
+.f1 { display: inline-block; font-size: 12px; font-weight: 900; border: 2px solid currentColor; border-radius: 6px; padding: 0 5px; margin-left: 6px; vertical-align: middle; }
+.details-link { display: block; text-align: right; color: #8a8378; font-size: 15px; font-weight: 700; margin: 2px 6px 6px 0; }
+.details { background: #fbf8f1; border: 1px dashed #d9cfb8; border-radius: 14px; padding: 12px 14px; font-size: 15px; color: #3d3831; margin-bottom: 12px; }
+.details h4 { margin: 8px 0 4px; font-size: 15px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); }
+.details p { margin: 4px 0; }
+.details .src { color: var(--muted); font-size: 14px; }
+.list { list-style: none; margin: 0; padding: 0; }
+.list li { display: flex; gap: 10px; padding: 8px 0; font-weight: 700; font-size: 19px; border-bottom: 1px solid var(--line); }
+.list li:last-child { border-bottom: 0; }
+.list li .ico { font-size: 24px; width: 32px; text-align: center; flex: none; }
+.card.good { background: #eef7ea; } .card.bad { background: #fbeae7; }
+
+/* Frise calendrier */
+.timeline { position: relative; display: flex; justify-content: space-between; align-items: flex-start; gap: 4px; padding: 8px 4px 2px; }
+.timeline::before { content: ""; position: absolute; left: 30px; right: 30px; top: 16px; height: 4px; background: #e6d9b8; }
+.timeline .step { flex: 1; text-align: center; position: relative; }
+.timeline .step .dot { width: 18px; height: 18px; border-radius: 50%; background: var(--accent-2); margin: 0 auto 6px; border: 3px solid #fff; box-shadow: 0 0 0 2px var(--accent-2); }
+.timeline .step .d { font-weight: 900; font-size: 16px; min-height: 40px; display: flex; align-items: flex-start; justify-content: center; line-height: 1.1; }
+.timeline .step .t { font-size: 13px; color: var(--muted); font-weight: 700; line-height: 1.15; }
+.timeline .bar { display: none; }
+
+/* Cartes fournisseurs / setups */
+.supplier { display: flex; gap: 12px; align-items: center; }
+.supplier .logo { width: 54px; height: 54px; border-radius: 12px; background: #eee5cf; display: flex; align-items: center; justify-content: center; font-weight: 900; color: #6b5a2a; flex: none; }
+.supplier .who b { display: block; font-size: 19px; }
+.supplier .who span { font-size: 15px; color: var(--muted); font-weight: 600; }
+.closing { text-align: center; font-family: "Segoe Script", cursive; font-size: 26px; margin: 26px 0 8px; }
+.brand { text-align: center; letter-spacing: 3px; font-size: 13px; font-weight: 800; color: var(--muted); }
+.thin { font-size: 15px; color: var(--muted); }
+a { color: inherit; }
+
+/* Liste de cartes */
+.search { display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 999px; box-shadow: var(--shadow); padding: 12px 16px; font-size: 18px; color: var(--muted); margin-bottom: 14px; }
+.vcard { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 12px; margin-bottom: 12px; }
+.vcard .top { display: flex; gap: 12px; }
+.vcard .thumb { width: 118px; height: 118px; border-radius: 14px; flex: none; }
+.vcard .ttl { flex: 1; min-width: 0; }
+.vcard .ttl h2 { font-size: 24px; font-weight: 900; text-transform: uppercase; line-height: 1; }
+.vcard .ttl .sp { font-size: 13px; color: var(--muted); letter-spacing: 1.5px; text-transform: uppercase; font-weight: 700; margin: 4px 0 6px; }
+.vcard .mini { display: flex; align-items: center; gap: 8px; padding: 6px 0 0; font-size: 17px; }
+.vcard .mini .ico { font-size: 22px; width: 28px; text-align: center; }
+.vcard .mini .pips { font-size: 14px; white-space: nowrap; letter-spacing: -1px; }
+.vcard .mini .pips .off { opacity: .22; }
+.vcard .mini b { margin-left: auto; font-size: 18px; }
+.vcard .mini .anchor { color: var(--muted); font-size: 13px; font-weight: 600; margin-left: 6px; white-space: nowrap; }
+.vcard .facts { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 10px; font-weight: 700; font-size: 16px; }
+.vcard .facts span .ico { margin-right: 4px; }
+.vcard .foot { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; align-items: center; }
+.vcard.compact { padding: 10px 12px; }
+.vcard.compact .thumb { width: 64px; height: 64px; }
+.vcard.compact .ttl h2 { font-size: 20px; }
+.vcard.compact .mini { padding: 2px 0 0; font-size: 15px; gap: 6px; }
+.vcard.compact .mini .pips { font-size: 11px; }
+.vcard.compact .mini { white-space: nowrap; }
+.own { font-size: 14px; font-weight: 800; color: #3f6f2a; }
+.h-list { font-size: 15px; color: var(--muted); font-weight: 700; margin: 6px 0 10px; }
