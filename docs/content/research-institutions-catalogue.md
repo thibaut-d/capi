@@ -121,6 +121,50 @@ University 84, Hasanuddin 80, Andalas 79, University of Agriculture Faisalabad 7
 University 74, Zhejiang University 73, Universidade Federal da Paraíba 72, CSK HPKV Palampur 72,
 Fujian Agriculture and Forestry University 72, ICAR 69, Jember 69.
 
+## 2 bis. Les pays dispersés — premier repérage par PubMed (2026-09-19, à confirmer par OpenAlex)
+
+Aucune institution de Turquie, d'Iran, de Hongrie, d'Australie, d'Allemagne ou du Royaume-Uni
+n'entre dans le top 60 OpenAlex : leur production est éclatée. En attendant le second passage
+OpenAlex par pays, voici ce que donnent les **affiliations des 8 675 notices PubMed** (depuis 2014
+surtout ; biais biomédical : la pharmacologie de la capsaïcine et la chimie alimentaire y pèsent
+lourd, d'où la colonne « bruit »). Les noms sont ceux de PubMed (« Nom Initiales ») ; les
+institutions sont à ouvrir avant citation.
+
+| Pays | Notices | Groupes horticoles repérés (institution — auteur — sujet) | Bruit à ignorer |
+| --- | --- | --- | --- |
+| Japon | 318 | [Kindai](https://www.kindai.ac.jp/) (Koeda S — bégomovirus *pepy-1*, *Pepy-2*, *Ey-1* ; Yamazaki A — nouaison sous chaleur) · [Kyoto](https://www.kyoto-u.ac.jp/) (Tanaka Y — capsaïcinoïdes, fruits sans graines) · [Shinshu](https://www.shinshu-u.ac.jp/) (Kondo F, Matsushima K — p-AMT, Dalle Khursani) · Nagano AJ (Nagoya, RAD-seq) · Iwate Biotechnology Research Center (7) · [NARO](https://www.naro.go.jp/) | Kochi, Josai, Shizuoka, écoles de pharmacie : capsinoïdes et capsaïcine en pharmacologie (Kobata K) |
+| Italie | 283 | [Naples Federico II](https://www.unina.it/) (16 ; D'Agostino N, Cardi T) · [Turin DISAFA](https://www.disafa.unito.it/) (Barchi L, Portis E, Acquadro A, Comino C) · [CREA](https://www.crea.gov.it/) Pontecagnano et Montanaso (Tripodi P, Toppino L, Rotino GL) · Calabria (10) · Florence (9) · Bologne (8) | Messine (Mondello L, Dugo P, Giuffrida D) : chromatographie des caroténoïdes ; Piva A : zootechnie |
+| Allemagne | 278 | [Forschungszentrum Jülich IBG-2](https://www.fz-juelich.de/) (Wiese-Klinkenberg A, Genzel F — métabolites du piment sous LED / UV, Usadel B — bio-informatique) · Tübingen (Lahaye T — gène *Bs3* contre *Xanthomonas*) · [Hohenheim](https://www.uni-hohenheim.de/) (9) · [Bonn](https://www.uni-bonn.de/) (10 ; McCool C — robotique) · TU Munich (10) · MPI Golm (Fernie AR — métabolomique) · Jena / iDiv (van Dam NM — plante-insecte) · Halle (6) | Wuppertal (Vetter W) : chimie alimentaire |
+| Pakistan | 191 | [Haripur](https://www.uoh.edu.pk/) (Khan A — familles de gènes de stress, avec NWAFU) · [UAF Faisalabad](https://www.uaf.edu.pk/) (13) · Islamia Univ. Bahawalpur (17) · Bahauddin Zakariya (15) · Univ. of the Punjab (16) | Ashraf M, Hussain A : revues de stress générales |
+| Turquie | 169 | [Harran](https://www.harran.edu.tr/) (25 ; Kaya C — stress salin et hydrique, nutrition) · [Atatürk](https://www.atauni.edu.tr/) / Erzurum (Yildirim E, Turan M, Ekinci M — biostimulants, froid, PGPR) · [Akdeniz](https://www.akdeniz.edu.tr/) (7) · Erciyes, Fırat · Kahramanmaraş (Korkmaz A — priming, § 4 bis) · AARI İzmir (poster EUCARPIA 2026, gènes de résistance aux virus) | Yeditepe (9) : pharmacologie ; Sahin K : zootechnie |
+| Australie | 158 | [Western Sydney — National Vegetable Protected Cropping Centre](https://www.westernsydney.edu.au/) (Chen ZH, Ghannoum O, Tissue DT, Cazzonelli CI — **physiologie du poivron de serre**, lumière, CO₂) · [Queensland](https://www.uq.edu.au/) (13 ; Dietzgen RG — virus) · Melbourne (Taylor PWJ — anthracnose) · Agriculture Victoria (Constable FE — virus) · Tasmanie (7) | — |
+| Arabie saoudite | 157 | [King Saud](https://ksu.edu.sa) (63 ; Ahmad P, Alyemeni MN — stress salin, biostimulants ; Al-Babili S, KAUST — caroténoïdes) | beaucoup de collaborations de complaisance : vérifier le laboratoire d'origine |
+| Royaume-Uni | 152 | Natural History Museum (Knapp S — taxonomie des Solanacées) · Royal Holloway (Fraser PD, Enfissi EMA — caroténoïdes) · Rothamsted (7) · Nottingham (6) · Reading (Pickersgill, § 4 bis) · Lancaster (Dodd, § 4 bis) | Harper Adams (Pirgozliev V — volaille) ; médecine |
+| Égypte | 125 | Alexandria (16), Zagazig (15), Cairo (14), Al-Azhar (11), Ain Shams (8) — agronomie, biostimulants, ravageurs ; Hassanien 2022 (Heliyon, ombrage) déjà cité | zootechnie (Abd El-Hack ME, El-Saadony MT) |
+| Iran | 111 | [Isfahan University of Technology](https://iut.ac.ir/) (Haghighi M — charge en fruits, lumière, § 4 bis) · [Tehran](https://ut.ac.ir/) (8) · Tarbiat Modares (7) · Mohaghegh Ardabili (6) · Islamic Azad (12, dispersé) | médecine (Tehran UMS), nanoparticules (Iranbakhsh A) |
+| Thaïlande | 106 | [Kasetsart](https://www.ku.ac.th/) (17 ; Mongkolporn O — anthracnose, Havananda T, Luengwilai K) · [Khon Kaen](https://www.kku.ac.th/) (11 ; Techawongstien S — piquant et eau) · Chiang Mai (17) · KMUTT (Photchanachai S — post-récolte) · BIOTEC (5) | Mahidol (10) : pharmacologie |
+| Pologne | 98 | SGGW Varsovie (11 ; Sobczak 2021 déjà cité — LED) · Lublin (Materska M — capsaïcinoïdes et antioxydants) · Bydgoszcz (Nowaczyk, Olszewska — § 4) · Institut national d'horticulture Skierniewice (4) | transformation alimentaire (Rybak K, Nowacka M) |
+| Canada | 97 | AAFC Harrow (4 ; Hao X, Lanoue J — § 4 bis) · Guelph (9) · McGill (10) · Alberta (7) | Laval (Tremblay A — nutrition, capsaïcine et satiété) |
+| Hongrie | 81 | [MATE](https://www.mate.hu/) (14 ; Csilléry G, Szamosi C — mutants, kapia, oïdium *pmr1*) · Plant Protection Institute HUN-REN (11 ; Salánki K — virus ; Kolozsváriné Nagy J — *Xanthomonas* résistant au cuivre) · ABC Gödöllő (Kaló P) · [Szeged](https://www.u-szeged.hu/) (Gyalai — pollinisation manuelle, déjà cité) · obtenteurs (Zatykó L, Taller D) | Pécs (Mózsik G) : gastro-entérologie |
+| Belgique | 79 | [Ghent](https://www.ugent.be/) (28) · ILVO (5) · [KU Leuven](https://www.kuleuven.be/) (Lievens B, Jacquemyn H — microbes du nectar et pollinisation ; Holsteens — § 4 bis) · Biobest (Wäckers F — auxiliaires) | — |
+| Malaisie | 62 | [Universiti Putra Malaysia](https://upm.edu.my/) (17 ; Rafii MY — sélection de *cili*, Ismail MR) | — |
+| Afrique du Sud | 58 | ARC (Maboko MM — **hydroponie du poivron**, Soundy P) · North-West (Mamphogoro TP — microbiome) · KwaZulu-Natal (7) | — |
+| Argentine | 57 | [IMBIV, CONICET-UNC](https://imbiv.conicet.unc.edu.ar/) (Barboza GE, Carrizo García C, Scaldaferro MA — taxonomie, cytogénétique, § 4 bis) · Buenos Aires (5) · La Plata (3) · INTA (2) | — |
+| Bangladesh | 53 | Sher-e-Bangla AU (7), Gazipur AU (5), BSMRAU (4) — agronomie tropicale humide | — |
+| Nigeria | 49 | Ibadan (9), Ilorin (7), FUTA (6), OAU (5) — 744 travaux OpenAlex mais 49 notices PubMed : presque tout est en revues locales | Oboh G : biochimie nutritionnelle |
+| Tchéquie | 48 | Mendel Brno (6) · Haná / Olomouc (Novák O — hormones) · Charles (6) | Datta R : sol |
+| Éthiopie | 42 | Jimma (4), Addis Ababa (4), Bahir Dar, Haramaya, Hawassa (3 chacune) ; EIAR injoignable (§ 6) | — |
+| Grèce | 38 | [Agricultural University of Athens](https://www2.aua.gr/en) (10 ; Ntatsi G, Savvas D — hydroponie, § 4 bis) · Thessalie (9) · Benaki (3) | — |
+| Chili | 30 | La Frontera (8 ; Cornejo P — mycorhizes) · PUCV (4) · Talca, Concepción | (« Chile Pepper Institute » retiré du compte) |
+| Bulgarie | 24 | [Maritsa](https://izk-maritsa.org/) (7 ; Todorova V, Tringovska I, Pasev G) · CPSBB Plovdiv (Gechev T, Alseekh S — métabolomique) | — |
+| Colombie, Serbie, Pérou, Costa Rica, Vietnam | 23, 19, 17, 15, 10 | UN Colombia · Belgrade, Novi Sad · INIA Pérou (3) · UCR (Madrigal-Valverde M) · VAST | trop peu pour classer |
+
+Lecture : les pôles **utiles au guide** que le top 60 ne montrait pas sont Western Sydney
+(physiologie du poivron sous serre), Jülich (métabolites sous LED / UV), Kindai-Kyoto-Shinshu
+(génétique japonaise), Harran et Erzurum (stress et biostimulants), Kasetsart-Khon Kaen, MATE et
+l'institut de protection des plantes hongrois, l'ARC sud-africain (hydroponie), l'IMBIV argentin ;
+le reste est soit biomédical, soit en revues locales hors PubMed (Nigeria, Égypte, Éthiopie).
+
 ## 3. Où aller selon le sujet
 
 Les mêmes institutions, regroupées par ce qu'elles savent faire, avec les auteurs à chercher
