@@ -18,3 +18,6 @@ britannique) — un F1 industriel dont on connaît le lieu, ce qui est rare.
 
 ## À chercher
 SHU mesuré ; la fiche Thompson & Morgan (403 pour les robots) ; photo libre.
+
+## Axes précocité et goût (2026-09-19)
+- [Pepper Cayennetta F1](https://all-americaselections.org/product/pepper-cayennetta/) — All-America Selections, anglais, fiche de lauréat (inspiration seule) : 69 j depuis la plantation (97 depuis le semis) ; 60 cm ; juges « Excellent pepper flavor that outshone all the comparison varieties ».
