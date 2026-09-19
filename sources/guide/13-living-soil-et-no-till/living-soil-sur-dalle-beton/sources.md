@@ -35,3 +35,9 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [Grassroots Living Soil Beds](https://buildasoil.com/products/grassroots-living-soil-beds) — BuildASoil / Grassroots, fiche produit · inspiration seule
   · Ce qu'on y prend ici : bacs tissu doublés de 46 cm de haut avec 10 cm de tissu respirant en bas : le drainage se fait par la bande basse, pas par le sol.
 
+
+## Ajouts — lot 5, quatrième passe : racines, physique du substrat, semis de couvert (2026-09-19)
+
+- [Evans — Greenhouse substrates: physical properties](https://greenhouse.hosted.uark.edu/Unit07/Section02.html) — University of Arkansas · inspiration seule
+  · Ce qu'on y prend ici : poids à prévoir : ≈ 0,6-0,85 kg par litre de substrat saturé (200 L ≈ 130-170 kg) ; un bac plus haut draine mieux à substrat égal.
+

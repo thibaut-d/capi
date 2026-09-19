@@ -56,3 +56,9 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier co
 - [Tropf-Blumat — User manual](https://www.blumat.com/storage/app/media/tropf/manual/Tropf-Blumat_user_manual_EN.pdf) et [Installation and positioning](https://blumat.com/en/tropf-blumat/installation-positioning) — Blumat GmbH · inspiration seule · fichier `blumat/blumat-tropf-user-manual-en.pdf` (hors git)
   · Ce qu'on y prend ici : un Blumat par plante, Maxi dès 30 cm de substrat, réservoir 1 m au-dessus : les chiffres pour un bac intérieur automatisé.
 
+
+## Ajouts — lot 5, quatrième passe : racines, physique du substrat, semis de couvert (2026-09-19)
+
+- [Evans — Greenhouse substrates: physical properties](https://greenhouse.hosted.uark.edu/Unit07/Section02.html) — University of Arkansas · inspiration seule
+  · Ce qu'on y prend ici : cibles physiques : 10-20 % d'air, 50-65 % d'eau ; un 60 L saturé pèse 40-50 kg — à savoir avant de le poser sur un plancher ou de vouloir le déplacer.
+

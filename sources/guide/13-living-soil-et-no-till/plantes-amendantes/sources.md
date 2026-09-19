@@ -16,3 +16,9 @@ Revue du 2026-09-18 (lot 2, amendements de la nature).
 
 Notre fiche « plantes amendantes » (readme) ne mentionne pas encore la vesce, la fève ni le
 sainfoin comme légumineuses possibles à côté du trèfle et de la luzerne ; à ajouter.
+
+## Ajouts — lot 5, quatrième passe : racines, physique du substrat, semis de couvert (2026-09-19)
+
+- [BuildASoil Cover Crop Blend](https://buildasoil.com/products/clover-cover-crop-blend-12-seed-60-percent-clover) — BuildASoil, fiche produit · inspiration seule
+  · Ce qu'on y prend ici : les douze espèces du mélange de couvert BuildASoil (trèfles, vesces, pois, lentille, niébé, sarrasin, millet, lin) — liste de candidates pour un couvert en bac.
+

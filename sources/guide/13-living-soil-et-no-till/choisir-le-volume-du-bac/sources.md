@@ -94,3 +94,12 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier co
 - [Comment avoir un terreau vivant dans une jardinière ?](https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/) — Fahima Mosbah, Jardinons Sol Vivant, 2021 (lu via Wayback) · inspiration seule
   · Ce qu'on y prend ici : en jardinière, 25-30 cm de diamètre minimum ; « plus grands ils seront, plus l'entretien sera facilité ».
 
+
+## Ajouts — lot 5, quatrième passe : racines, physique du substrat, semis de couvert (2026-09-19)
+
+- [Weaver & Bruner 1927 — Root Development of Vegetable Crops, chap. XXVIII : Pepper](https://soilandhealth.org/wp-content/uploads/01aglibrary/010137veg.roots/010137ch28.html) — McGraw-Hill · domaine public · Niveau A
+  · Ce qu'on y prend ici : poivron en pleine terre : 45 cm de rayon et 60 cm de profondeur à six semaines, 75-90 cm de rayon et 90-120 cm de profondeur en fructification — aucun pot n'est « trop grand ».
+
+- [Evans — Greenhouse substrates: physical properties](https://greenhouse.hosted.uark.edu/Unit07/Section02.html) — University of Arkansas · inspiration seule
+  · Ce qu'on y prend ici : substrat tourbe : 0,09-0,16 kg/L à sec, 50-70 % d'eau à capacité → ≈ 0,6-0,85 kg par litre saturé (60 L ≈ 40-50 kg) ; un bac plus haut = plus d'air, moins d'eau retenue.
+

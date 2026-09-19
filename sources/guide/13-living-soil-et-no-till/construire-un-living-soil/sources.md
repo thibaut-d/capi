@@ -93,3 +93,9 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier co
 - [Zhang et al. 2024 — Green manure rotation + biochar in continuous cropping of peppers](https://doi.org/10.3390/plants13233387) — *Plants* 13(23), PMC11644829 · CC BY 4.0 · Niveau A
   · Ce qu'on y prend ici : biochar + engrais vert : le duo qui tient un sol de piment sur la durée.
 
+
+## Ajouts — lot 5, quatrième passe : racines, physique du substrat, semis de couvert (2026-09-19)
+
+- [Evans — Greenhouse substrates: physical properties](https://greenhouse.hosted.uark.edu/Unit07/Section02.html) — University of Arkansas · inspiration seule
+  · Ce qu'on y prend ici : cibles de laboratoire pour juger un mélange : porosité 70-90 %, air 10-20 % (80 % tourbe + 20 % perlite ≈ 10 % seulement), eau 50-65 % — d'où le tiers d'aération des recettes living soil.
+

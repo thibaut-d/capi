@@ -56,3 +56,9 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier co
 - [Chili plants: optimal pot size](https://chili-plant.com/chili-care/chili-plants-pot-size/) — Chili-Plant.com (DE) · inspiration seule
   · Ce qu'on y prend ici : 10 L est le plancher germanophone classique pour un chili, avec un pot profond plutôt que large.
 
+
+## Ajouts — lot 5, quatrième passe : racines, physique du substrat, semis de couvert (2026-09-19)
+
+- [Weaver & Bruner 1927 — Root Development of Vegetable Crops, chap. XXVIII : Pepper](https://soilandhealth.org/wp-content/uploads/01aglibrary/010137veg.roots/010137ch28.html) — McGraw-Hill · domaine public · Niveau A
+  · Ce qu'on y prend ici : à 24 jours, le poivron a déjà 38 cm d'étalement et 43 cm de profondeur de racines : le petit pot bride dès le premier mois.
+

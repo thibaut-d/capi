@@ -43,3 +43,9 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », dernier co
 - [Zhang et al. 2024 — Green manure rotation + biochar in continuous cropping of peppers](https://doi.org/10.3390/plants13233387) — *Plants* 13(23), PMC11644829 · CC BY 4.0 · Niveau A
   · Ce qu'on y prend ici : l'engrais vert entre deux piments, incorporé ou couché, est ce qui remet un sol de monoculture d'accord (+27 à +73 %).
 
+
+## Ajouts — lot 5, quatrième passe : racines, physique du substrat, semis de couvert (2026-09-19)
+
+- [BuildASoil Cover Crop Blend](https://buildasoil.com/products/clover-cover-crop-blend-12-seed-60-percent-clover) — BuildASoil, fiche produit · inspiration seule
+  · Ce qu'on y prend ici : faucher en surface, laisser sur place, couvrir de carton pour accélérer ; laisser 8-15 cm de pousse avant de faucher.
+

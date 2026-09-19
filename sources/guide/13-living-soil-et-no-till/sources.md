@@ -386,7 +386,8 @@ science (restriction racinaire chez *Capsicum*, réutilisation d'un substrat org
 cycles, paillis vivant de trèfle sous piment), et trois sources no-dig / francophones. **47 sources
 nouvelles**, une de plus relue (The Complete System), **puis 13 études de plus** via Consensus une fois le
 compte connecté (sous-section « Complément science »), **puis 12 sources de plus** sans Consensus (même sol
-pluriannuel, Blumat/AutoPot chiffrés, sources DE/FR) : 72 sources au total sur ce lot. Toutes les URL ont été ouvertes et lues
+pluriannuel, Blumat/AutoPot chiffrés, sources DE/FR), et 3 sources en quatrième passe (racines du piment 1927,
+physique du substrat, semis de couvert) : **75 sources au total sur ce lot**. Toutes les URL ont été ouvertes et lues
 (WebFetch ou curl) ; les études sous © sont citées sur résumé lu (Consensus / CrossRef), signalé
 à chaque fois. Un PDF enregistré hors git : `no-till/uw-extension-strader-organic-no-till-garden-techniques.pdf`
 (UW Extension, 11 Mo) ; le PDF CC BY de Mejia Guerra 2018 n'a pas pu être téléchargé (PMC et Europe
@@ -816,3 +817,24 @@ quelques cycles ».
   · Droits : **inspiration seule** (© 2026 BioGarden365)
   · Pages : « Choisir le volume du bac », « Construire un living soil », « Sol vivant et hivernage »
   · Ce qu'on y prend : tailles par variété — doux et jalapeño 7-10 L, cayenne et Thaï 5-8 L, **habanero et Reaper 10-15 L**, ornementaux 3-5 L ; recette « bio-intensive » **50 % terreau / 30 % compost mûr / 20 % perlite ou vermiculite** + guano ou fientes en granulés ; arrosage par le bas 30 min ; hivernage : rabattre d'un tiers, 12-15 °C lumineux, « les plants hivernés fleurissent des semaines plus tôt » ; pots géotextiles recommandés.
+
+### Quatrième passe : racines du piment, physique du substrat, semis de couvert en pot (2026-09-19)
+
+Trois sources courtes qui manquaient aux pages « volume du bac » et « couverts », plus une tentative
+supplémentaire (échouée) sur Okada & Araki 2024 : OpenAlex et Semantic Scholar ne donnent pas le résumé,
+ScienceDirect renvoie une page vide au robot malgré le statut « bronze OA » ; à lire à la main.
+
+- [Weaver & Bruner 1927 — Root Development of Vegetable Crops, chap. XXVIII : Pepper](https://soilandhealth.org/wp-content/uploads/01aglibrary/010137veg.roots/010137ch28.html) — McGraw-Hill, 351 p., University of Nebraska, anglais, monographie (excavations complètes de systèmes racinaires) ★★★ (classique) · Niveau A (observation directe)
+  · Droits : **domaine public** (1927, États-Unis) — texte intégral en ligne (Soil and Health Library)
+  · Pages : « Choisir le volume du bac », « Sol vivant en petit pot : possible ? », 04-racines
+  · Ce qu'on y prend : poivron 'Large Bell' à Norman (Oklahoma), déterré à trois stades — **24 jours après transplantation : 38 cm d'étalement latéral, 43 cm de profondeur**, 54-76 latérales ; **6 semaines (plant de 20 cm) : 45 cm de rayon, 60 cm de profondeur**, 40-60 latérales fortes ; **plant fructifère de 50 cm en juillet : 75-90 cm de rayon, 90-120 cm de profondeur**, ≈ 90 racines très ramifiées ; « un pivot fort et de très nombreuses latérales profusément ramifiées ». En pleine terre, un piment adulte occupe donc ≈ 1 m³ : aucun pot n'est « trop grand », et la forme large-et-profonde justifie les bacs de 40-46 cm de haut.
+
+- [Evans — Greenhouse substrates, unit 7 : physical properties](https://greenhouse.hosted.uark.edu/Unit07/Section02.html) — Michael R. Evans, University of Arkansas (Department of Horticulture), anglais, cours universitaire en ligne ★★★
+  · Droits : **inspiration seule** (© University of Arkansas, cours public)
+  · Pages : « Choisir le volume du bac », « Living soil sur dalle béton », « Living soil en bac intérieur », « Construire un living soil »
+  · Ce qu'on y prend : les cibles physiques d'un substrat de conteneur — **masse volumique sèche 0,09-0,16 g/cm³ pour les mélanges tourbe / tourbe-écorce**, porosité totale 70-90 %, **air 10-20 %** (80 % tourbe + 20 % perlite ≈ 10 % d'air en pot de 10 cm), **capacité en eau 50-65 % en volume** (68-70 % pour les mélanges courants) ; « un conteneur plus bas retient plus d'eau et moins d'air, un plus haut l'inverse, à substrat égal ». Chiffre dérivé pour le guide : **un bac saturé pèse ≈ 0,6-0,85 kg par litre de substrat** (sec 0,1-0,16 + eau 0,5-0,7), soit ≈ 40-50 kg pour 60 L, 130-170 kg pour 200 L — à dire sur les pages balcon et dalle.
+
+- [BuildASoil Cover Crop Blend — 12 seeds, 60 % clover](https://buildasoil.com/products/clover-cover-crop-blend-12-seed-60-percent-clover) — BuildASoil, anglais, fiche produit ★
+  · Droits : **inspiration seule** (© BuildASoil)
+  · Pages : « Couverts végétaux », « Chop and drop », « Plantes amendantes »
+  · Ce qu'on y prend : douze espèces (trèfles blanc nain, rouge, incarnat, mélilot ; vesces velue et commune ; pois fourrager ; lentille ; niébé ; sarrasin ; millet ; lin) ; **semis ≈ 6 g (½ c. à s.) par pied carré, 12-15 g en semis dense ; un pot de 19 L ≈ 1 pied carré** ; deux usages : **entre deux cycles** (semer après récolte ou sous-semer avant, laisser 8-15 cm, faucher deux semaines avant de replanter) ou **paillis vivant, à semer seulement quand la culture principale « pousse déjà vigoureusement »** pour éviter la compétition ; faucher en surface et laisser sur place, couvrir de carton pour accélérer. BuildASoil dit lui-même que le couvert semé trop tôt concurrence la plante — cohérent avec SDSU 2023, Leslie 2024, Pfeiffer 2015.
