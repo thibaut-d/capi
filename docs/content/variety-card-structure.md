@@ -193,8 +193,13 @@ preuves par un script, avec un **grade** (état de la documentation, A-E) et une
   tenu ≤ 35 cm par la taille, fruits sur la repousse), « tient bas sans taille » donne 4, une hauteur
   par le pot ne compte pas, sans observation la note vient de l'espèce et de la taille du fruit et
   s'affiche avec **~** ([pruning-notes.md](pruning-notes.md)).
-- Facilité, productivité, petit pot gardent pour l'instant la saisie avec `why` ; ils suivront le
-  même schéma (chantier 4 du TODO), le moteur commun `scripts/lib/evidence-engine.mjs` étant en place.
+- **Petit pot** (`scores.smallContainer`, quatrième axe, 2026-09-19) : le plus petit pot avec fruits
+  mûrs observé chez un cultivateur (≤ 2 L → 5, ≤ 5 → 4, ≤ 10 → 3, ≤ 20 → 2, sinon 1) ; observations
+  reprises des axes fenêtre et taille compacte, fruits sans maturité dite ≤ 3, recommandations ≤ 3
+  « annoncé », sans observation estimation d'espèce avec **~** ([small-container-notes.md](small-container-notes.md),
+  `scripts/build-small-container-scores.mjs`). `traits.potMinL` reste le chiffre affiché, rempli depuis `potL`.
+- Facilité et productivité gardent pour l'instant la saisie avec `why` ; ils suivront le même schéma
+  (chantier 4 du TODO), le moteur commun `scripts/lib/evidence-engine.mjs` étant en place.
 
 ## 4. Le modèle de données
 

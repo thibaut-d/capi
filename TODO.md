@@ -310,9 +310,10 @@ revus une fois après la première passe Reddit.
    [compact-pruning-notes.md](docs/content/compact-pruning-notes.md) : `heightHeldCm`, `heightLever`,
    `fruitAfterPruning`) ; il manque la règle qui en dérive un score et la distinction « tient sans
    taille » / « supporte la taille » / « produit après taille ».
-3. [ ] **Petit pot** (`smallContainer`) — en partie dérivable de la taille et de `heightCm` ; preuves
-   propres : fruits mûrs obtenus en pot ≤ N litres (observations fenêtre et taille compacte en ont
-   déjà : volume de pot dans `window-production-evidence.json`).
+3. [~] **Petit pot** (`smallContainer`) — ouvert le 2026-09-19 : `small-container-evidence.json`
+   (alias, ancres), `build-small-container-scores.mjs` sur les 35 observations à volume de pot des
+   axes fenêtre et taille compacte + estimations d'espèce ; 95 fiches dont 22 observées (Spicemad
+   surtout) ; reste la collecte de growlogs « pot + fruits mûrs » et un référentiel unique des slugs.
 4. [ ] **Productivité** — rarement chiffrée hors essais (RHS « lot of fruit for the size of plant »,
    AAS, manuel MoA 360 kg/semaine/0,4 ha) ; définir l'unité (fruits par plant, kg par plant, ou
    relatif à la taille du plant) avant de collecter.

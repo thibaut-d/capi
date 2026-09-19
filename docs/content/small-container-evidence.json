@@ -1,0 +1,28 @@
+{
+  "axis": "SMALL_CONTAINER",
+  "title": { "fr": "Petit pot : des fruits mûrs dans combien de litres ?" },
+  "version": 1,
+  "updated": "2026-09-19",
+  "status": "exploratory",
+  "notes": "docs/content/small-container-notes.md",
+  "evidenceFrom": "docs/content/window-production-evidence.json (observations avec potL) et docs/content/compact-pruning-evidence.json (hauteur par le pot) ; ce fichier ajoute les alias de slugs, les observations propres à l'axe et les ancres. Les estimations par espèce viennent de pruning-evidence.json › estimates.",
+  "derived": "docs/content/small-container-scores.json (généré par scripts/build-small-container-scores.mjs, jamais édité à la main)",
+  "definition": { "fr": "Petit pot = le plus petit volume de pot dans lequel la variété a donné des fruits mûrs, observé chez un cultivateur. Le volume, pas la hauteur (taillé court) ni la lumière (fenêtre)." },
+  "rules": [
+    "Les observations sont celles des axes fenêtre (potL + chaîne F/N/G/M) et taille compacte (potL + hauteur) ; ce fichier ne les copie pas. Une observation compte si elle a un volume de pot et un grade A ou B (cultivateur identifié) ; C (recommandation de producteur, hauteur d'essai) donne au plus 3 « annoncé ».",
+    "Valeur retenue = le plus petit pot avec fruits MÛRS (M = true, ou fruits comptés). Bandes : ≤ 2 L → 5 · ≤ 5 L → 4 · ≤ 10 L → 3 · ≤ 20 L → 2 · au-delà ou aucune → 1.",
+    "Fruits vus mais maturité non documentée (G sans M) : la bande du plus petit pot, plafonnée à 3, réserve « maturité non vue ».",
+    "Sans observation : estimation par espèce et taille de fruit (pruning-evidence.json › estimates), marquée ~ : annuum petits fruits 4 · annuum moyens 3 · annuum gros 2 · chinense 3 · baccatum 2 · frutescens petits fruits 4 · pubescens 1.",
+    "grade = meilleur grade des observations qui ont compté ; D quand seule l'estimation parle. Une observation hors scénario fenêtre (balcon vitré, serre) compte ici : le pot est le pot.",
+    "Les ancres fixent le score attendu ; le script échoue si une ancre bouge."
+  ],
+  "enums": { "grade": ["A", "B", "C", "D", "E"] },
+  "aliases": { "orange-habanero": "habanero-orange", "chocolate-habanero": "habanero-chocolate", "aji-limon": "lemon-drop-aji-limon" },
+  "observations": [],
+  "anchors": [
+    { "cultivarId": "capsicum-annuum-var-minimum", "expectedScore": 5, "decided": "2026-09-19", "why": "1 L de terre pendant plusieurs années, fruits mûrs, hiverne (jolokiachello, Hot-Pain)" },
+    { "cultivarId": "habanero-orange", "expectedScore": 4, "decided": "2026-09-19", "why": "≈ 30 fruits en 5 L sur une fenêtre de chambre (Spicemad 2021)" },
+    { "cultivarId": "rocoto-peru", "expectedScore": 3, "decided": "2026-09-19", "why": "plante de 4-5 ans en 6,5 L sans rempotage, 50 fruits (Tampere) — un rocoto peut produire en 6,5 L, même si l'espèce est réputée gourmande" },
+    { "cultivarId": "aji-amarillo", "expectedScore": 2, "decided": "2026-09-19", "why": "estimation baccatum à gros fruits (~), aucune observation en pot" }
+  ]
+}
