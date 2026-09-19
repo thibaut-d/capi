@@ -70,8 +70,12 @@ final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `d
   dans `01-bases/chez-les-passionnes…/sources.md`, `14-hydroponie`, `26-reproduction…`, `30-histoire`.
   Inaccessibles : fil YouTubers de thehotpepper, reddit, Chilli Seed Bank, thechileman.org, kcdgarden.
 
-Voir aussi `ideas/` (boîte d'entrée du propriétaire) et
-[docs/content/sources-catalogue.md](../docs/content/sources-catalogue.md) (catalogue des sites de référence).
+Voir aussi `ideas/` (boîte d'entrée du propriétaire),
+[docs/content/sources-catalogue.md](../docs/content/sources-catalogue.md) (catalogue des sites de référence),
+[docs/content/creators-catalogue.md](../docs/content/creators-catalogue.md) (chaînes, blogs, forums) et
+[docs/content/research-institutions-catalogue.md](../docs/content/research-institutions-catalogue.md)
+(institutions et auteurs prolifiques sur Capsicum, bibliométrie OpenAlex + PubMed du 2026-09-19 :
+qui interroger avant d'écrire une règle chiffrée).
 
 ## Format des fichiers `sources.md`
 

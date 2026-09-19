@@ -29,3 +29,24 @@ Publications remontées par le propriétaire ; DOI résolus via CrossRef, notice
 ### Hiérarchie des sources (à reprendre dans « D'où viennent nos données ? »)
 
 A — preuve primaire (études expérimentales) : température, PPFD, rendement, nutrition, germination, eau, pollinisation. B — autorité institutionnelle : Kew, USDA GRIN, IPK, INRAE, FAO, EMBRAPA. C — documentation spécialisée : Pepperfriends (sauvages, accessions, photos). D — obtenteurs et semenciers : Fatalii, Tummelsta, Kokopelli. E — horticulture et communauté : Pepper Geek, forums, Reddit — pour découvrir une hypothèse, jamais seul pour créer une règle du moteur.
+
+## Paysage de la recherche sur Capsicum (2026-09-19)
+
+Bibliométrie OpenAlex (65 600 travaux) et PubMed (8 675 notices), relue à la main :
+[docs/content/research-institutions-catalogue.md](../../../../docs/content/research-institutions-catalogue.md)
+(institutions par sujet, 60 auteurs les plus prolifiques avec ORCID et travail le plus cité) ;
+données brutes dans `docs/content/capsicum-research-landscape.json` et `capsicum-research-pubmed.json`.
+
+À dire dans la page, en une phrase par idée : la recherche sur le piment est mondiale (États-Unis,
+Chine, Inde, Indonésie, Mexique, Brésil, Corée, Espagne en tête) ; nos règles chiffrées viennent
+d'équipes identifiées (Wageningen et Volcani pour la serre et la nouaison, Seoul et NMSU pour la
+génétique et le piquant, INRAE Avignon pour les résistances, WorldVeg pour le tropical) ; une donnée
+« documentée » renvoie à une publication lue, une donnée « estimée » à un recoupement d'observations.
+
+- [OpenAlex](https://openalex.org/) — index ouvert des publications, données CC0, API publique ★★★
+  · Droits : CC0 (données) · Ce qu'on y prend : comptages par institution, pays, auteur ; identifiants
+  d'auteurs et ORCID ; le site web refuse les robots (403), l'API répond (budget quotidien anonyme).
+- [Alain Palloix, in memoriam (HAL INRAE)](https://hal.inrae.fr/hal-02632608) — INRAE, 2016, anglais ★★★
+  · Droits : © (inspiration seule) · Ce qu'on y prend : rappel que l'école française du piment (Avignon)
+  a fondé la génétique des résistances ; à citer si la page nomme des équipes.
+

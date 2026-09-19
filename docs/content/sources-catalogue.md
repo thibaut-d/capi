@@ -182,6 +182,38 @@ Cheyney, Edible Ornamentals ; Peperita, Chili Klaus, Cascina Beneficio, Dartmoor
 vendent pas de graines. Trous : Portugal, Espagne continentale, Norvège, Hongrie, Autriche.
 Correction : The Hippy Seed Company est australien, pas britannique.
 
+### 3 quater. Institutions et auteurs prolifiques — paysage bibliométrique (2026-09-19)
+
+Annuaire complet dans [research-institutions-catalogue.md](research-institutions-catalogue.md)
+(données : [capsicum-research-landscape.json](capsicum-research-landscape.json) via OpenAlex, 65 600
+travaux ; [capsicum-research-pubmed.json](capsicum-research-pubmed.json) via PubMed, 8 675 notices).
+Sert à savoir *qui* interroger avant d'écrire une règle ; les publications elles-mêmes restent à
+citer une par une (§ 3 ter). Les quinze institutions les plus prolifiques et les auteurs à chercher :
+
+| Institution | Travaux (tout / 2016+) | Auteurs à chercher | Pour quelles pages |
+| --- | --- | --- | --- |
+| [Seoul National University](https://www.snu.ac.kr) | 432 / 182 | B.-C. Kang, D. Choi, J.-K. Kwon, J. E. Son | génome, piquant, froid, LED et environnement contrôlé |
+| [IPB University](https://www.ipb.ac.id) (Bogor) | 331 / 261 | M. Syukur, A. Maharijaya, S. H. Hidayat | piment en climat équatorial humide, bégomovirus |
+| [University of Florida](https://hort.ifas.ufl.edu/) | 326 / 104 | D. Cantliffe, D. Seal, P. Stansly, J. Jones | germination à froid, thrips, tache bactérienne |
+| [NMSU — Chile Pepper Institute](https://cpi.nmsu.edu/) | 306 / 125 | P. Bosland, D. Lozada, S. Walker, S. Sanogo | sélection, Scoville, Phytophthora, fiches H-2xx |
+| [ARO Volcani](https://www.agri.gov.il/en/) | 254 / — | I. Paran, B. Aloni, E. Fallik | nouaison sous chaleur, *Pun1*, post-récolte |
+| [Embrapa Hortaliças](https://www.embrapa.br/web/hortalicas/pimenta) | 250 / 135 | F. Reifschneider, S. Carvalho, C. Ribeiro | variétés brésiliennes, *frutescens* |
+| [Colegio de Postgraduados](https://www.colpos.mx/) | 248 / 161 | T. Corona-Torres, E. Zavaleta-Mejía | agronomie mexicaine (jalapeño, serrano) |
+| [Wageningen](https://www.wur.nl/) | 245 / 134 | E. Heuvelink, L. Marcelis, A. Bovy | chute des fleurs, charge en fruits, serre, lumière |
+| [RDA — NIHHS](https://www.nihhs.go.kr/) | 244 / 155 | N.-Y. Ro, M.-C. Cho | ressources génétiques coréennes |
+| [USDA-ARS](https://www.ars.usda.gov/) | 238 / 84 | J. Stommel, R. Jarret, R. Fery, J. Thies | ornementaux, GRIN, nématodes |
+| [INIFAP](https://www.gob.mx/inifap) | 236 / 128 | M. Ramírez-Meráz, M. González-Chavira | variétés et itinéraires mexicains |
+| [Northwest A&F University](https://nwafu.edu.cn/) | 184 / 120 | Z.-H. Gong, A. Khan | stress thermique et froid |
+| [Hunan Agricultural University](https://www.hunau.edu.cn/) | 171 / 137 | X. Zou, Z. Liu, L. Ou | couleur et maturation du fruit |
+| [INRAE GAFL](https://gafl.paca.hub.inrae.fr/) | 111 / — | V. Lefebvre, B. Moury, A. Palloix († 2016) | résistances, virus, collection française |
+| [World Vegetable Center](https://www.worldveg.org/) | 103 / 72 | D. Barchenger, S. Kumar | sélection tropicale, Phytophthora, collection |
+
+Aussi indispensables malgré un volume moindre : UENF et UFPB (R. Rodrigues, E. et M. do Rêgo :
+*baccatum*, ornementaux en pot), UPV-COMAV (A. Rodríguez-Burruezo : variétés méditerranéennes),
+CINVESTAV (N. Ochoa-Alejo : biosynthèse des capsaïcinoïdes), CSIC-EEZ (J. M. Palma, F. J. Corpas :
+maturation, froid), Kasetsart / Khon Kaen (anthracnose, piquant × eau), Shinshu / NARO (piments doux
+p-AMT), Universidad Nacional de Córdoba (G. Barboza : taxonomie).
+
 ## 4. Sources francophones
 
 | Source | Fiabilité | Couvre bien | Ce qu'on en prend | Prudence |
