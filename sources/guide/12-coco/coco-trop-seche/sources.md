@@ -40,3 +40,8 @@ tourbe, mais nuancent — **un coco vraiment sec se réhumecte mal en un seul ar
 
 - [Betancourt-Flores & Soto-Bravo 2026, *Agronomía Mesoamericana* 37](https://doi.org/10.15517/9vvdjh52) — voir la fiche complète dans `frequence-d-arrosage-en-coco/sources.md` · Niveau A · CC BY-NC-ND 4.0 · **poivron en dalles de coco**
   · Ce qu'on y prend pour cette page : le seuil chiffré de « trop sèche » pour un poivron en coco — laisser le substrat perdre 32 % de son eau (≈ 53 % d'humidité volumique, 7,5 kPa) réduit surface foliaire, matière sèche et rendement (4,10 contre 4,94 kg/plante) ; à 22 % (≈ 61 %) rien n'est perdu. Le pot « très léger » du message enfant correspond à ce troisième palier.
+
+### Complément lot 5 — sans Consensus (2026-09-19)
+
+- [Quesada Roldán 2015, *Agronomía Costarricense* 39(1):25-36](https://doi.org/10.15517/rac.v39i1.19542) — voir la fiche complète dans `arroser-en-coco/sources.md` · Niveau A · CC BY-NC-ND 4.0 · poivron sur dalles de coco
+  · Ce qu'on y prend pour cette page : le manque d'eau en coco se lit d'abord **sur le fruit** (pourriture apicale, première cause de rejet) et par une floraison plus précoce, avant les feuilles qui pendent ; −30 % d'eau par rapport au besoin suffit à faire chuter rendement et qualité chez deux hybrides.

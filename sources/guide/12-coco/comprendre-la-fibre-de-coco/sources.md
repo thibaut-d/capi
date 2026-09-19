@@ -67,3 +67,9 @@
 - [Coir: common forms and applications of coco](https://www.cannagardening.com/articles/coir-common-forms-and-applications-coco) — Canna Gardening USA (Nico Hill, 09/10/2019), anglais, article fabricant ★★ · Niveau D
   · Droits : **inspiration seule** (© 2026 CANNA)
   · Ce qu'on y prend : les trois grades — **pith/poussière** (rétention d'eau, semis, mais compaction si trop fine), **fibre grossière** (poches d'air, capillarité), **chips** (aération maximale, « efficacité d'un substrat inerte type laine de roche tout en restant organique ») ; courbe de désorption : le coco lâche son eau plus vite que la tourbe, moins vite que la laine de roche ; position Canna « coco pur et non amendé » pour ne pas dérégler sa CEC et son tampon calcique. Vocabulaire des grades utile pour le schéma en coupe de la page.
+
+### Complément lot 5 — sans Consensus (2026-09-19)
+
+- [Soto Bravo & Betancourt Flores 2022 — Evaluación de metodologías para determinar las características físicas de un sustrato de fibra de coco](https://doi.org/10.15517/rac.v46i2.52044) — *Agronomía Costarricense* 46(2), Costa Rica (UCR), espagnol, étude ★★★ · Niveau A (page lue)
+  · Droits : **réutilisable avec restrictions** (CC BY-NC-ND 4.0)
+  · Ce qu'on y prend : valeurs de référence mesurées sur une fibre de coco commerciale par trois méthodes (porosimètre, conteneur in situ, bac à sable) — **porosité totale ≈ 91,7 %, capacité en air 15-16 %, eau facilement disponible 23,6 %** ; le bac à sable est la méthode de référence (courbe de libération eau/air). Chiffres à mettre en regard de l'« idéal » de de Boodt & Verdonck 1972 (air 20-30 %, EFD 20-30 %) : la coco pure est un peu juste en air, ce qui justifie l'agrégat.
