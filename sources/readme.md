@@ -49,7 +49,7 @@ final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `d
   BOE, DO habanero du Yucatán via DOF, Arche du goût Slow Food) et cultivateurs ; onze variétés ajoutées
   au backlog (plan v1.11, ✓). Inaccessibles : reddit.com (bloqué), shop.seedsavers.org (403), pages HTML
   du dépôt INIA (timeout, API DSpace OK), eAmbrosia (application JS). Ces sources sont reprises en
-  **61 observations typées** dans [docs/content/taste-reputation-evidence.json](../docs/content/taste-reputation-evidence.json)
+  **200 observations typées** (au soir du 2026-09-19, 89 fiches, 145 sources) dans [docs/content/taste-reputation-evidence.json](../docs/content/taste-reputation-evidence.json)
   (axe `TASTE_REPUTATION`), d'où `scripts/build-taste-scores.mjs` dérive `scores.taste` avec grade
   et réserve ([taste-reputation-notes.md](../docs/content/taste-reputation-notes.md)) : toute
   nouvelle source de goût lue doit y entrer, une observation par URL.

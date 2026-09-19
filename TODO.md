@@ -250,8 +250,11 @@ qu'un « 4 » veuille dire la même chose sur toutes les fiches. Premier axe : `
    CoqHot = V) — une observation par `sources.md` de variété.
 5. [ ] **Sous-traité à Codex** : témoignages Reddit (signal G) pour les grades E/D/C et les
    classiques sans observation — brief complet dans [TODO-CODEX.md](TODO-CODEX.md) § 2.
-6. [ ] Étendre aux 78 fiches à brouillon : pour chacune, au moins une source indépendante ou
-   « non noté ».
+6. [~] Étendre aux fiches à brouillon : au 2026-09-19 (soir), 89 fiches avec observation, 11
+   rocotos par filiation, 200 observations, 145 sources (six passes : Wikipédia, PepperScale, Pepper
+   Geek, forums allemands Hot-Pain / Chili-Pepper.de, Arche du goût, radars INIA) ; reste ~120
+   dossiers sans avis, surtout les variétés propres de semenciers (Fatalii, Tummelsta, CoqHot) et
+   les rares — pour celles-là, Reddit (Codex) est la seule piste hors vendeurs.
 7. [ ] Schéma Zod : `scores.taste` refusé s'il diffère de `taste-scores.json` ; `aromaTag` fermé.
 7 bis. [ ] Pictos des vingt arômes + mots d'enfant : [TODO-CODEX.md](TODO-CODEX.md) § 1.
 8. [ ] Même traitement pour `heat` (SHU mesuré HPLC vs annoncé), `earliness`, `ease`,
