@@ -81,7 +81,10 @@ Voir aussi `ideas/` (boîte d'entrée du propriétaire),
 [docs/content/creators-catalogue.md](../docs/content/creators-catalogue.md) (chaînes, blogs, forums) et
 [docs/content/research-institutions-catalogue.md](../docs/content/research-institutions-catalogue.md)
 (institutions et auteurs prolifiques sur Capsicum, bibliométrie OpenAlex + PubMed du 2026-09-19 :
-qui interroger avant d'écrire une règle chiffrée).
+qui interroger avant d'écrire une règle chiffrée) et
+[docs/content/veille-piment.md](../docs/content/veille-piment.md) (qui surveiller et par quel canal
+pour faire vivre l'application : requêtes, labos, entreprises, congrès, flux ; digest par
+`scripts/veille-piment.mjs`).
 
 ## Format des fichiers `sources.md`
 

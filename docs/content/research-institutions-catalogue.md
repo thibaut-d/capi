@@ -36,6 +36,8 @@ chaque classement ; « — » = hors de ce classement, pas zéro. Chaque page d'
 ouverte par `curl` ; celles qui refusent les robots sont en § 6. `openalex.org` renvoie 403 aux
 robots mais l'API a confirmé chaque identifiant lié ; les profils ORCID répondent.
 
+**Pour la veille** (qui surveiller, par quel canal, entreprises et congrès compris) : [veille-piment.md](veille-piment.md).
+
 **Règle d'usage.** Ce catalogue est un *annuaire*, pas une bibliographie : rien ici ne se cite
 directement dans `sources[]`. Il sert à orienter une recherche (« qui a travaillé la nouaison sous
 chaleur ? » → Volcani, WUR, Texas A&M ; « le piquant selon l'eau ? » → NMSU, Khon Kaen, Isfahan)
