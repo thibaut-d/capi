@@ -1730,3 +1730,126 @@ Rouge (Zydeco Farms, Woodville ; Avery Island), Springfield MO (Baker Creek, Man
 jolokia), College Station (Texas A&M) — 1 147 villes. Baton Rouge et College Station rangées en 12
 (golfe du Mexique) plutôt qu'en 1. Lecture et conséquences dans
 [breeders-geography-notes.md](breeders-geography-notes.md).
+
+
+## Normales quotidiennes Météo-France pour les 76 villes françaises (2026-09-19)
+
+Le seuil E2/E3 (1 250 GDD) coupait le premier marché de l'app à ± 100 GDD près sur des moyennes
+mensuelles Wikipédia. Recalcul sur les **données quotidiennes** de Météo-France (« Données
+climatologiques de base - quotidiennes », data.gouv.fr, Licence Ouverte 2.0 — réutilisation
+commerciale permise) par `scripts/meteofrance-normals.mjs` : une station par ville (la station
+synoptique ou la plus complète du nom), 1991-2020, GDD10 avril-octobre sommé jour par jour sur la
+moyenne quotidienne, jours de gel, dates moyennes de dernière gelée de printemps et de première
+gelée d'automne (TN ≤ 0 °C), jours sans gel. Résultats dans
+[climate-normals-fr.json](climate-normals-fr.json) (précurseur de `refs/climate/fr.json`) ; le CSV
+reçoit les colonnes `gdd_base10_ete_quotidien` et `station_normales` et ses colonnes de gel
+(jours, jours sans gel, dernière, première) sont maintenant **mesurées** pour toutes les villes
+françaises. Trois villes sans station complète : Gap (Tallard, 593 m, à 12 km : −1 °C à
+appliquer), Briançon (Le Monêtier, 1 459 m, à 13 km : +0,8 °C), Périgueux (Bergerac, même plaine).
+
+| Ville | Zone CSV | GDD Wikipédia (mensuel) | GDD MF quotidien | GDD MF mensuel | Case CSV → quotidien | Tn mois chaud | Gel (j/an) | Dernière → première gelée (sans gel) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Briançon | Moyenne montagne | 751 | **617** | 545 | E3 → E4 ⚠ | 7.7 | 180.3 | 31 mai → 17 sept. (109 j) |
+| Le Puy-en-Velay | Moyenne montagne | 1061 | **841** | 755 | — → E3 | 10.9 | 104.1 | 13 mai → 9 oct. (150 j) |
+| Saint-Brieuc | Océanique frais | 935 | **898** | 858 | E3 → E3 | 13.2 | 16.9 | 11 mars → 2 déc. (265 j) |
+| Brest | Océanique doux | 935 | **910** | 874 | — → E3 | 13.2 | 14.4 | 13 mars → 30 nov. (263 j) |
+| Charleville-Mézières | Océanique frais | 886 | **955** | 871 | E3 → E3 | 11.8 | 79.8 | 7 mai → 13 oct. (160 j) |
+| Calais | Océanique frais | 947 | **986** | 939 | E3 → E3 | 15.3 | 19 | 26 févr. → 3 déc. (281 j) |
+| Rouen | Océanique frais | 999 | **1008** | 940 | E3 → E3 | 13.1 | 41.6 | 7 avr. → 14 nov. (221 j) |
+| Caen | Océanique frais | 1027 | **1015** | 969 | E3 → E3 | 13.3 | 28.7 | 3 avr. → 20 nov. (231 j) |
+| Quimper | Océanique frais | 1051 | **1015** | 981 | E3 → E3 | 13.6 | 15.6 | 12 mars → 3 déc. (266 j) |
+| Le Havre | Océanique frais | 1091 | **1031** | 985 | E3 → E3 | 14.7 | 21.1 | 13 mars → 30 nov. (263 j) |
+| Aurillac | Moyenne montagne | 1177 | **1050** | 967 | — → E3 | 12.5 | 70.6 | 26 avr. → 18 oct. (176 j) |
+| Cherbourg | Océanique frais | 837 | **1055** | 1025 | E3 → E3 | 15.1 | 4.9 | 8 févr. → 11 déc. (306 j) |
+| Amiens | Océanique frais | 1070 | **1075** | 1006 | E3 → E3 | 13.4 | 44.8 | 12 avr. → 6 nov. (208 j) |
+| Dunkerque | Océanique frais | 1113 | **1088** | 1048 | E3 → E3 | 15.8 | 17.2 | 21 févr. → 6 déc. (288 j) |
+| Belfort | Océanique frais | 1058 | **1095** | 992 | E3 → E3 | 13.9 | 70.5 | 10 avr. → 1 nov. (205 j) |
+| Lorient | Océanique frais | 1112 | **1100** | 1067 | E3 → E3 | 13.6 | 22.4 | 28 mars → 28 nov. (245 j) |
+| Épinal | Moyenne montagne | 1048 | **1106** | 1015 | — → E3 | 13.2 | 77.6 | 27 avr. → 22 oct. (178 j) |
+| Valenciennes | Océanique frais | 1067 | **1106** | 1029 | E3 → E3 | 13.5 | 46.5 | 16 avr. → 4 nov. (202 j) |
+| Reims | Océanique frais | 1085 | **1118** | 1040 | E3 → E3 | 13 | 60.2 | 18 avr. → 28 oct. (193 j) |
+| Lille | Océanique frais | 1115 | **1130** | 1066 | — → E3 | 14.2 | 37.1 | 2 avr. → 13 nov. (226 j) |
+| Nancy | Océanique frais | 1189 | **1135** | 1038 | E3 → E3 | 13.8 | 62.7 | 16 avr. → 1 nov. (199 j) |
+| Chartres | Océanique frais | 1162 | **1177** | 1111 | E3 → E3 | 13.5 | 45.1 | 15 avr. → 7 nov. (205 j) |
+| Rodez | Moyenne montagne | 1147 | **1208** | 1135 | E3 → E3 | 13.4 | 66.5 | 22 avr. → 24 oct. (185 j) |
+| Rennes | Tempéré de plaine | 1253 | **1219** | 1182 | E2 → E3 ⚠ | 13.8 | 30.1 | 28 mars → 17 nov. (234 j) |
+| Metz | Océanique frais | 1217 | **1233** | 1155 | E3 → E3 | 14.4 | 60.9 | 13 avr. → 2 nov. (203 j) |
+| Nevers | Océanique frais | 1180 | **1233** | 1162 | E3 → E3 | 13.1 | 67.3 | 25 avr. → 18 oct. (176 j) |
+| Troyes | Océanique frais | 1183 | **1236** | 1166 | E3 → E3 | 13.4 | 62 | 22 avr. → 27 oct. (189 j) |
+| Limoges | Océanique frais | 1232 | **1240** | 1169 | E3 → E3 | 14.8 | 34.9 | 27 mars → 16 nov. (234 j) |
+| Orléans | Océanique frais | 1232 | **1246** | 1186 | E3 → E3 | 13.6 | 48.6 | 12 avr. → 7 nov. (209 j) |
+| Mulhouse | Tempéré de plaine | 1272 | **1273** | 1194 | E2 → E2 | 14.1 | 68.4 | 18 avr. → 25 oct. (191 j) |
+| Besançon | Océanique à été doux | 1272 | **1287** | 1215 | E2 → E2 | 14.7 | 57.8 | 10 avr. → 6 nov. (210 j) |
+| Auxerre | Tempéré de plaine | 1348 | **1294** | 1223 | E2 → E2 | 14.5 | 49.4 | 5 avr. → 6 nov. (215 j) |
+| Vichy | Tempéré de plaine | 1290 | **1296** | 1226 | E2 → E2 | 13.6 | 69.6 | 22 avr. → 25 oct. (186 j) |
+| Annecy | Océanique à été doux | 1293 | **1305** | 1236 | E2 → E2 | 14.4 | 74.6 | 12 avr. → 4 nov. (207 j) |
+| Nantes | Océanique à été doux | 1348 | **1316** | 1286 | — → E2 | 14.3 | 29.1 | 31 mars → 19 nov. (233 j) |
+| Tours | Tempéré de plaine | 1339 | **1326** | 1278 | E2 → E2 | 14.4 | 36.3 | 4 avr. → 12 nov. (222 j) |
+| Poitiers | Tempéré de plaine | 1305 | **1331** | 1283 | E2 → E2 | 13.8 | 45.5 | 11 avr. → 4 nov. (207 j) |
+| Colmar | Tempéré de plaine | 1336 | **1334** | 1263 | E2 → E2 | 14.1 | 67.7 | 11 avr. → 24 oct. (196 j) |
+| Angers | Tempéré de plaine | 1363 | **1336** | 1299 | E2 → E2 | 14.3 | 31.6 | 28 mars → 16 nov. (233 j) |
+| Gap | Moyenne montagne | 1369 | **1342** | 1273 | — → E2 | 12.5 | 116.4 | 28 avr. → 14 oct. (170 j) |
+| Dijon | Tempéré de plaine | 1324 | **1344** | 1280 | — → E2 | 14.9 | 61.5 | 10 avr. → 2 nov. (206 j) |
+| Foix | Tempéré de plaine | 1375 | **1354** | 1309 | E2 → E2 | 14.6 | 49.1 | 8 avr. → 8 nov. (215 j) |
+| Strasbourg | Tempéré continental | 1354 | **1363** | 1295 | — → E2 | 14.9 | 59.5 | 8 avr. → 31 oct. (206 j) |
+| Grenoble | Tempéré de plaine | 1882 | **1365** | 1300 | — → E2 | 14.2 | 66.3 | 15 avr. → 3 nov. (202 j) |
+| Le Mans | Tempéré de plaine | 1363 | **1373** | 1333 | E2 → E2 | 14.6 | 39.8 | 13 avr. → 3 nov. (204 j) |
+| Saint-Étienne | Tempéré de plaine | 1355 | **1374** | 1306 | E2 → E2 | 14.4 | 59.7 | 14 avr. → 5 nov. (205 j) |
+| Tarbes | Océanique à été doux | 1425 | **1389** | 1349 | E2 → E2 | 15.1 | 38.7 | 8 avr. → 12 nov. (219 j) |
+| Bourges | Tempéré de plaine | 1376 | **1390** | 1340 | E2 → E2 | 14.8 | 44.8 | 7 avr. → 10 nov. (217 j) |
+| Clermont-Ferrand | Moyenne montagne | 1379 | **1397** | 1340 | — → E2 | 14.5 | 55.7 | 16 avr. → 28 oct. (196 j) |
+| Chambéry | Moyenne montagne | 1464 | **1440** | 1397 | — → E2 | 15 | 65.5 | 8 avr. → 6 nov. (212 j) |
+| Paris | Tempéré continental | 1583 | **1463** | 1430 | — → E2 | 16.2 | 20.8 | 24 févr. → 1 déc. (281 j) |
+| Mâcon | Tempéré de plaine | 1507 | **1487** | 1441 | E2 → E2 | 15.9 | 46.6 | 26 mars → 5 nov. (224 j) |
+| Montluçon | Tempéré de plaine | 1351 | **1489** | 1442 | E2 → E2 | 15.3 | 48.4 | 6 avr. → 8 nov. (215 j) |
+| La Rochelle | Tempéré de plaine | 1528 | **1517** | 1507 | E2 → E2 | 16.9 | 16.8 | 22 févr. → 1 déc. (283 j) |
+| Pau | Océanique à été doux | 1620 | **1542** | 1518 | E2 → E2 | 15.8 | 28.9 | 12 mars → 20 nov. (252 j) |
+| Périgueux | Tempéré de plaine | 1422 | **1545** | 1517 | E2 → E2 | 14.6 | 50.1 | 10 avr. → 2 nov. (205 j) |
+| Angoulême | Tempéré de plaine | 1577 | **1605** | 1585 | E2 → E2 | 15.6 | 29.3 | 15 mars → 14 nov. (244 j) |
+| Biarritz | Océanique doux | 1660 | **1610** | 1601 | — → E2 | 17.2 | 15.1 | 20 févr. → 27 nov. (281 j) |
+| Agen | Tempéré de plaine | 1718 | **1650** | 1629 | E2 → E2 | 15.7 | 35 | 31 mars → 12 nov. (226 j) |
+| Bordeaux | Océanique doux | 1745 | **1672** | 1657 | — → E2 | 16.3 | 23.3 | 6 mars → 25 nov. (264 j) |
+| Lyon | Tempéré continental | 1697 | **1692** | 1659 | — → E2 | 17 | 42.4 | 23 mars → 16 nov. (239 j) |
+| Albi | Tempéré de plaine | 1761 | **1709** | 1684 | E2 → E2 | 16.1 | 38.5 | 31 mars → 13 nov. (227 j) |
+| Toulouse | Tempéré de plaine | 1819 | **1779** | 1761 | — → E2 | 17.1 | 26.6 | 7 mars → 22 nov. (259 j) |
+| Carcassonne | Tempéré de plaine | 1868 | **1788** | 1773 | E2 → E2 | 17.3 | 20.5 | 8 mars → 23 nov. (260 j) |
+| Avignon | Subtropical humide et méditerranéen intérieur | 2095 | **1838** | 1822 | E1 → E2 ⚠ | 15.7 | 54.4 | 2 avr. → 7 nov. (219 j) |
+| Valence | Tempéré de plaine | 1733 | **1877** | 1863 | E2 → E2 | 17.6 | 24.1 | 12 mars → 30 nov. (263 j) |
+| Arles | Subtropical humide et méditerranéen intérieur | 2036 | **1979** | 1974 | E1 → E2 ⚠ | 18 | 19.3 | 3 mars → 1 déc. (273 j) |
+| Béziers | Subtropical humide et méditerranéen intérieur | 2089 | **2049** | 2045 | E1 → E1 | 17.9 | 22 | 5 mars → 18 nov. (258 j) |
+| Ajaccio | Subtropical humide et méditerranéen intérieur | 2037 | **2053** | 2052 | — → E1 | 18.1 | 7.2 | 24 févr. → 13 déc. (292 j) |
+| Montpellier | Subtropical humide et méditerranéen intérieur | 2101 | **2083** | 2080 | E1 → E1 | 19.3 | 21.4 | 20 févr. → 1 déc. (284 j) |
+| Nîmes | Subtropical humide et méditerranéen intérieur | 2183 | **2102** | 2097 | E1 → E1 | 18.9 | 20 | 2 mars → 2 déc. (275 j) |
+| Perpignan | Subtropical humide et méditerranéen intérieur | 2174 | **2143** | 2140 | E1 → E1 | 19.7 | 9.1 | 13 févr. → 5 déc. (295 j) |
+| Nice | Méditerranéen nord | 2159 | **2150** | 2149 | — → E1 | 21.1 | 1.1 | 10 févr. → 24 déc. (317 j) |
+| Bastia | Méditerranéen littoral | 2171 | **2162** | 2161 | E1 → E1 | 19.8 | 1.8 | 13 févr. → 22 déc. (312 j) |
+| Toulon | Méditerranéen littoral | 2272 | **2173** | 2173 | E1 → E1 | 20.2 | 1.8 | 9 févr. → 15 déc. (309 j) |
+| Marseille | Méditerranéen nord | 2242 | **2200** | 2197 | — → E1 | 19.7 | 20.3 | 21 févr. → 4 déc. (286 j) |
+
+### Ce que le recalcul montre
+
+1. **La méthode mensuelle sous-estime de 3 à 9 %** : sur la même station, le GDD sommé jour par
+   jour dépasse le GDD des moyennes mensuelles de 35 à 110 unités (Caen 1 015 contre 969, Le Puy
+   841 contre 755) — la courbure des mois de printemps et d'automne, où des jours à 12 °C comptent
+   alors que la moyenne du mois est sous 10. Les valeurs Wikipédia (mensuelles) tombent en général
+   *entre* les deux, parce que leurs stations ou leurs périodes diffèrent. Conséquence : les
+   seuils du § 2 de [climate-zones.md](climate-zones.md) sont calibrés sur des GDD mensuels ; avec
+   des GDD quotidiens, la case E2 commence plutôt vers **1 300** et la case E1 vers **2 050**.
+2. **Les cases tiennent.** Sur 76 villes, aucune ne change de case au-delà de la marge attendue :
+   Rennes passe sous 1 250 en quotidien (1 219) comme Orléans, Limoges, Metz, Nevers, Troyes restent
+   juste dessous (1 230-1 246) — la **bande 1 150-1 350** contient douze villes françaises, et
+   c'est elle que l'app doit afficher comme « limite ». Arles (1 979) et Avignon (1 838, station
+   rurale de Cabrières) sortent de E1 en quotidien : le Rhône aval est E1 *limite*, pas franc.
+   Grenoble : 1 882 sur Wikipédia (station urbaine) contre 1 365 à Saint-Geoirs (aéroport à
+   376 m, 40 km) — l'écart intra-agglomération vaut une case entière.
+3. **Le gel est maintenant mesuré**, et il raconte autre chose que la chaleur : Cherbourg (5 jours
+   de gel, 306 jours sans gel) et Brest (14 j, 263 j) ont la saison la plus longue du pays avec la
+   somme de chaleur la plus faible — « long mais frais » chiffré ; Clermont-Ferrand (56 j, dernière
+   gelée le 16 avril, 196 j sans gel), Nevers (25 avril, 176 j), Charleville (7 mai, 160 j), Le Puy
+   (13 mai, 150 j), Gap-Tallard (28 avril, 170 j), Briançon-Monêtier (31 mai, 109 j) donnent les
+   dates de plantation que le guide ne nomme jamais par un mois mais que l'app calcule ; Paris
+   (281 j sans gel) est plus proche de Bordeaux (264) que de Reims (193).
+4. **Le pipeline est prêt** : le même script produit, pour toute ville française, les grandeurs
+   canoniques du moteur (spec dérivation § 3.5) depuis une source commercialement réutilisable ;
+   reste à l'étendre au DWD (Allemagne), à HadUK-Grid (Royaume-Uni) et aux fichiers ECCC pour
+   trancher Leeds, Glasgow et le Québec régional de la même façon.

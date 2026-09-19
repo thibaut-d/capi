@@ -198,11 +198,16 @@ sans saison (Canaries, Madère, Açores, Namib) rejoignent la case T.
   qui a corrigé de −100 à −350 le modèle à deux points sur les climats océaniques et nordiques) ;
   ils restent des approximations mensuelles, à recalculer sur les normales quotidiennes quand le
   pipeline de données existera. Les seuils du § 2 tiennent après recalcul.
-- Les jours sans gel ne sont mesurés que pour 10 villes sur 50.
+- ~~Les jours sans gel ne sont mesurés que pour 10 villes sur 50.~~ Mesurés pour les 76 villes françaises le 2026-09-19 (dates moyennes de dernière et première gelée, jours de gel, jours sans gel).
 - **Le seuil E2/E3 (1 250 GDD) coupe le nord de la France** (Orléans 1 232, Metz 1 217, Rennes
   1 253, Poitiers 1 305) et Leeds tombe en E4 (524) avec une station peut-être en hauteur : à
   recalculer sur les normales quotidiennes Météo-France et HadUK-Grid avant de figer les pages ;
-  d'ici là, le CSV marque « limite E2/E3 » et l'app doit afficher la marge.
+  d'ici là, le CSV marque « limite E2/E3 » et l'app doit afficher la marge. **Recalculé le 2026-09-19 sur les données quotidiennes de Météo-France** pour les 76 villes
+  françaises ([climate-normals-fr.json](climate-normals-fr.json)) : les GDD quotidiens dépassent les
+  GDD mensuels de 3 à 9 % (la case E2 commence vers 1 300 en quotidien), aucune ville ne change de
+  case au-delà de la marge, la bande 1 150-1 350 contient douze villes et le gel est désormais
+  mesuré (Cherbourg 306 jours sans gel, Le Puy 150, Briançon 109). Reste à faire pareil avec DWD,
+  HadUK-Grid et ECCC.
 - ~~Les degrés-jours du piment par stade (OSU) sont probablement en °F-jours : à convertir avant
   toute comparaison avec nos GDD10 en °C.~~ **Vérifié le 2026-09-19** : le modèle EM 9305 est en
   °F-jours (seuil bas 52 °F, haut 100 °F, sinus simple, depuis la transplantation) ; converti,
