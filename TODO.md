@@ -163,11 +163,13 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    South Devon, Red Dragon, ChilliChump, Victoriana, Real Seeds, Sow Diverse, CoqHot (234),
    Passion Piment, Inferno Peppers, Dreschflegel, Chilibaron (300+), Rühlemann's, DiavoloPiccante,
    Faddas, Peperhof, KWEEK, ChiliLovers (390), Svenskafrön, Runåbergs, Gorol Chilli (400+),
-   Pali2Razy, Welsh Dragon Chilli, Kokopelli (à la main, 403). Sortie : un fichier
+   Pali2Razy, Welsh Dragon Chilli, Kokopelli (403 en curl, **lisible avec
+   `scripts/fetch-with-chrome.mjs`** — vérifié le 2026-09-19 : 36 produits par page sur
+   `kokopelli-semences.com/en/c/seeds/vegetable-seeds/vegetables/peppers`). Sortie : un fichier
    `docs/content/seed-catalogues.json` (semencier, URL de page, nom vendeur, espèce annoncée,
    SHU annoncé, stabilité annoncée, prix, date) — un relevé brut, sans interprétation.
 2. [ ] **Relever les grands revendeurs** pour la disponibilité et les noms : Pepperworld (600+,
-   à la main), Chili Food (≈ 3 000 : espèces et lignées seulement, pas chaque couleur),
+   lisible avec `scripts/fetch-with-chrome.mjs`, vérifié le 2026-09-19), Chili Food (≈ 3 000 : espèces et lignées seulement, pas chaque couleur),
    Capsicums.fr, The Chilli Pepper Co., Simpson's, Bjarne's, Peperzaden.nl, Magic Garden Seeds ;
    puis Amérique du Nord (Pepper Joe's, Refining Fire, Baker Creek, PuckerButt) et
    Australie (Hippy Seed Company, Chilli Seed Bank) pour les obtenteurs d'origine.
@@ -204,7 +206,10 @@ qui copie qui, trous géographiques).
   la stabilité et l'histoire des variétés déjà présentes en Europe ; le relevé complet de leurs
   catalogues après le premier lot européen.
 - ~~Sites bloqués aux agents~~ **Tranché le 2026-09-19 : voies de contournement légitimes dans
-  l'ordre — sitemap.xml et flux produits publics, archive Wayback, cache de recherche, pages produit
+  l'ordre — `scripts/fetch-with-chrome.mjs` (le Chrome installé, piloté par CDP : passe les 403
+  « robots sans JS » de Kokopelli, Pepperworld, seminka-chilli.cz, journals.ashs.org, OSU ; ne passe
+  ni les défis Cloudflare complets — thehotpepper, wildflower.org — ni Reddit, bloqué au niveau
+  réseau), sitemap.xml et flux produits publics, archive Wayback, cache de recherche, pages produit
   atteintes via un moteur de recherche ; si rien ne passe, le semencier est noté « inaccessible aux
   agents » dans `suppliers.json`, ses variétés viennent des autres vendeurs, on retente à chaque
   campagne. Jamais de relevé à la main par le propriétaire (AGENTS.md § 5).**

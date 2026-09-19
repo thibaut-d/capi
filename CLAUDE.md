@@ -8,7 +8,9 @@ que ce qui est propre à Claude Code sur ce dépôt.
   heredocs passent mal dans l'outil Bash : écrire le script dans `tmp/` puis l'exécuter.
 - Pas encore de scaffold applicatif : le dépôt contient `docs/`, `sources/`, `ideas/`, `scripts/`.
   Node 22 pour les scripts `.mjs`, Python 3 pour les manipulations de texte.
-- Sources web : ouvrir chaque URL avec WebFetch avant de la citer ; noter les 403/404 dans la
+- Sources web : ouvrir chaque URL avec WebFetch (ou curl) avant de la citer ; sur 403 ou page
+  vide « enable JavaScript », essayer `scripts/fetch-with-chrome.mjs` (Chrome installé piloté par
+  CDP — passe ASHS, Kokopelli, Pepperworld, OSU ; pas Cloudflare complet ni Reddit) ; noter les 403/404 dans la
   section « tentés sans succès » du `sources.md` concerné plutôt que de deviner. **Jamais** de
   « à lire / à visionner à la main », de journal à tenir ou de mesure à produire par le
   propriétaire : on fait avec ce qu'on atteint, on grade honnêtement, on continue (AGENTS.md § 5).

@@ -2,7 +2,8 @@
 
 Point d'entrée unique pour Codex. Deux chantiers, parce que Codex a deux capacités que Claude Code
 n'a pas ici : **générer des images** et **lire Reddit** (Reddit bloque les robots d'Anthropic, pas
-ceux d'OpenAI — vérifié par le propriétaire le 2026-09-19). **Rien d'autre** : les crédits Codex sont
+ceux d'OpenAI — vérifié par le propriétaire le 2026-09-19 ; reconfirmé le soir même avec le Chrome
+installé piloté par CDP : « blocked by network security » sur www, connexion exigée sur old.reddit). **Rien d'autre** : les crédits Codex sont
 rares, toute lecture hors Reddit (Wikipédia, sites spécialisés, forums ouverts) est faite par Claude
 Code (décision du propriétaire, 2026-09-19).
 

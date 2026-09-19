@@ -156,7 +156,7 @@ chiltepin en pot (sept jours = stress sévère).
   Pearl le tube pollinique le plus court des douze. Oklahoma Proven : « slightly drought tolerant but
   grow best when regular moisture is available ».
 - Restent fermés même au Chrome piloté : Wildflower Center et thehotpepper (défi Cloudflare complet),
-  garden.org et Academia (connexion). À ouvrir à la main si on y tient.
+  garden.org et Academia (connexion). Notés « tentés sans succès » ; on fait sans (AGENTS.md § 5).
 - Chercher des retours datés de cultivateurs sur Black Olive, Purple Flash, Calico, Basket of Fire,
   Apache dans un vrai stress (oubli de trois semaines, argile, mi-ombre) — aujourd'hui aucun.
 - Décider si `lowFertilityTolerance` se remplit au phosphore seul (Pereira-Dias) ou attend une mesure

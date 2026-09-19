@@ -198,7 +198,8 @@ l'international.
 | [Gorol Chilli](https://www.gorolchilli.cz/) (Beskides, CZ) · [Pali2Razy](https://pali2razy.pl/nasiona-chilli/) (PL) | ★★★ / ★ | 400+ variétés de production propre en isolement, 1 500 testées, tests virologiques annuels ; graines maison de superhots | Europe centrale continentale | Pali2Razy petit et peu documenté |
 | Revendeurs à grand catalogue : [Pepperworld Hot Shop](https://pepperworld.com/25-jahre-pepperworld-hot-shop-von-der-idee-zur-institution/) (600+, Zoschke) · [Chili Food](https://www.chili-shop24.de/chili-zucht/chili-samen/) (≈ 3 000) · [Magic Garden Seeds](https://www.magicgardenseeds.com/) · [Capsicums.fr](https://www.capsicums.fr/graines-plants-de-piments/) (200+) · [The Chilli Pepper Co.](https://www.chileseeds.co.uk/) · [World of Chillies](https://www.worldofchillies.com/chilli-seeds/) · [Simpson's Seeds](https://www.simpsonsseeds.co.uk/) · [Bjarne's](https://www.barney.dk/produkt-kategori/chili-froe/) (983) · [Peperzaden.nl](https://peperzaden.nl/) · [Vreeken's](https://www.vreeken.nl/) (1926) | ★ / ★★ | noms commerciaux, disponibilité par pays, classements par piquant et par espèce | repérer un nom de cultivar, vérifier qu'une variété se trouve en Europe | pas des producteurs ; la boutique Pepperworld renvoie 403 aux agents |
 
-Inaccessibles ou hors sujet : `seminka-chilli.cz` (Novopacká chilli farma, 403), `mopeppers.at`, Upton
+Inaccessibles ou hors sujet : `seminka-chilli.cz` (Novopacká chilli farma, 403 en curl — **lisible avec
+`scripts/fetch-with-chrome.mjs`**, vérifié le 2026-09-19, catalogue à relever), `mopeppers.at`, Upton
 Cheyney, Edible Ornamentals ; Peperita, Chili Klaus, Cascina Beneficio, Dartmoor Chilli Farm ne
 vendent pas de graines. Trous : Portugal, Espagne continentale, Norvège, Hongrie, Autriche.
 Correction : The Hippy Seed Company est australien, pas britannique.

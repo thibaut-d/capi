@@ -276,8 +276,8 @@ stade, autre espèce).
 | ~~Oklahoma Proven — ornamental pepper cultivars~~ | lue | fait |
 | garden.org — Black Pearl (25 données, 2 commentaires) | avis de jardiniers (IL, WA) | **connexion requise** (« Sign in to see them »), pas un blocage de robot |
 | Acta Hort 1185_35 | criblage multivarié de cultivars résistants à la sécheresse | accès refusé |
-| Lady Bird Johnson Wildflower Center — chiltepin | eau, ombre, sol | défi Cloudflare complet, même avec Chrome piloté (headless et fenêtre réelle) — à ouvrir à la main |
-| thehotpepper.com — fils « most robust, vigorous » (19744), « best pepper to grow » (72716) | retours de cultivateurs | Cloudflare bloque Chrome piloté — à ouvrir à la main |
+| Lady Bird Johnson Wildflower Center — chiltepin | eau, ombre, sol | défi Cloudflare complet, même avec Chrome piloté (headless et fenêtre réelle) — tenté sans succès, on fait sans |
+| thehotpepper.com — fils « most robust, vigorous » (19744), « best pepper to grow » (72716) | retours de cultivateurs | Cloudflare bloque Chrome piloté — tenté sans succès, on fait sans |
 | Kumar, Lin & Ebert (AVRDC) sur Academia | lignées PBC/AVPP | connexion requise |
 | Acta Hort 1185_35 | criblage sécheresse | payant |
 
