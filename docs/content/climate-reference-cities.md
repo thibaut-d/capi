@@ -976,3 +976,107 @@ reste en 11 (E0 aride à 31 °C la nuit). Répartition des 120 : zone 5 : 25 ; 1
    modificateur altitude), Leh (E2 × H2 à 3 500 m, désert froid : zone 7, serres solaires
    passives du Ladakh), Santa Fe (E2 × H2 à 2 130 m, nuits 13 °C). La grille les absorbe avec le
    modificateur altitude ; leur point commun est le gel radiatif jusque tard et l'air sec.
+
+
+## Toutes les capitales (2026-09-19)
+
+Vérification demandée : l'inventaire contient-il au moins la capitale de chaque pays ? Contrôle
+contre la liste des 194 États indépendants ou membres de l'ONU (jeu de données
+[mledoze/countries](https://github.com/mledoze/countries), ODbL, capitales et codes ISO) : 66
+capitales manquaient, presque toutes de petits États insulaires, d'Afrique centrale et
+occidentale, des Balkans, d'Asie centrale et du Golfe ; plus 7 capitales officielles que
+l'inventaire remplaçait par la capitale économique (Abuja, Pretoria, Dodoma, Yamoussoukro, Rabat,
+Abou Dabi, Islamabad). **70 villes ajoutées, préfixe CAPITALE — 617 villes de référence.** Trois
+capitales sans tableau climatique sur Wikipédia sont couvertes par une ville équivalente :
+Porto-Novo (Cotonou, 30 km), Yaren (Nauru : atoll équatorial comme Tarawa et Majuro), Naypyidaw
+(Magway, même zone sèche centrale) ; le Vatican est Rome. Scripts versionnés :
+`scripts/climate-city-classify.mjs` (lecture des tableaux Wikipédia et classement) et
+`scripts/climate-city-append.mjs` (ajout au CSV avec corrections manuelles).
+
+| Ville | Pays | Alt. | GDD été | Tn chaud | Tx chaud | Tn froid | P an / mois secs | Cases | Modificateurs | Zone | Pays |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Luanda | AO | 6 | 3634 | 25.3 (Mar) | 31 | 19.4 | 405 / 6 | E0 × H0 | nuits > 24 °C | 11 | Angola |
+| Tirana | AL | 110 | 2345 | 18.3 (Jul) | 32.2 | 2.2 | 1152 / 0 | E1 × H1 | — | 2 | Albanie |
+| Andorre-la-Vieille | AD | 1023 | 901 | 11.4 (Jul) | 26.2 | -2.5 | 813 / 0 | E3 × H1 | nuits fraîches, altitude | 6 | Andorre, 1 023 m |
+| Saint John's (AG) | AG | 10 | 3776 | 25.5 (Aug) | 31.2 | 22.2 | 1049 / 0 | E0 × H0 | nuits > 24 °C | 11 | Antigua-et-Barbuda |
+| Gitega | BI | 1700 | 2471 | 16.5 (Apr) | 26.4 | 15.3 | 1259 / 1 | T × H0 | mousson / été très humide, altitude | 14 | Burundi, 1 700 m |
+| Bujumbura | BI | 780 | 2942 | 19.5 (Oct) | 29.7 | 17.1 | 922 / 3 | T × H0 | altitude | 14 | Burundi, ancienne capitale, lac Tanganyika |
+| Cotonou | BJ | 5 | 3710 | 26.8 (Mar) | 32.3 | 24.1 | 1341 / 2 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Bénin, capitale économique |
+| Manama | BH | 5 | 4723 | 31.5 (Aug) | 39.6 | 14.5 | 94 / 12 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | Bahreïn, Golfe |
+| Nassau | BS | 5 | 3735 | 25 (Jul) | 32.7 | 18.2 | 1425 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Bahamas |
+| Sarajevo | BA | 550 | 1400 | 14.3 (Aug) | 28.3 | -2.9 | 949 / 0 | E2 × H1 | nuits fraîches | 4 | Bosnie (24 kt de piment sec), vallée à 550 m |
+| Belmopan | BZ | 75 | 3815 | 23.8 (Jun) | 32.7 | 19.1 | 1930 / 0 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | Belize |
+| Bandar Seri Begawan | BN | 10 | 3800 | 22.8 (Apr) | 34.5 | 22.1 | 3071 / 0 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | Brunei |
+| Gaborone | BW | 1010 | 3105 | 19.9 (Jan) | 32.6 | 4.3 | 488 / 6 | E1 × H1 | altitude | 2 | Botswana, semi-aride à 1 000 m |
+| Bangui | CF | 370 | 3338 | 22.6 (Mar) | 34.7 | 18.2 | 1459 / 2 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | Centrafrique |
+| Brazzaville | CG | 320 | 3456 | 22.9 (Mar) | 32.5 | 19.5 | 1495 / 3 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | Congo |
+| Moroni | KM | 10 | 3471 | 23.4 (Jan) | 30.4 | 18.4 | 2700 / 0 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | Comores |
+| Roseau | DM | 10 | 3800 | 24.5 (Jun) | 31.8 | 21.6 | 1760 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Dominique |
+| Palikir | FM | 50 | 3464 | 23.9 (Feb) | 30 | 21.7 | 4778 / 0 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | Micronésie (Pohnpei) |
+| Libreville | GA | 10 | 3463 | 23.9 (Jan) | 30.6 | 21.7 | 2740 / 3 | E0 × H0 | nuits chaudes | 11 | Gabon, équateur |
+| Conakry | GN | 10 | 3619 | 24.6 (Apr) | 32.3 | 22.3 | 3730 / 5 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Guinée (88 kha de piment), côte à 3 800 mm |
+| Banjul | GM | 5 | 3740 | 24.1 (Oct) | 33.6 | 18.3 | 909 / 7 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Gambie |
+| Bissau | GW | 10 | 3788 | 23.5 (Oct) | 32.3 | 18.3 | 1532 / 7 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | Guinée-Bissau |
+| Malabo | GQ | 20 | 3384 | 24.1 (Mar) | 31.3 | 22.7 | 1869 / 1 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Guinée équatoriale (Bioko) |
+| Saint George's | GD | 10 | 3840 | 25.4 (May) | 30.8 | 23.3 | 1152 / 1 | E0 × H0 | nuits > 24 °C | 11 | Grenade |
+| Georgetown | GY | 0 | 3669 | 22.8 (May) | 30.9 | 21.1 | 2639 / 0 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | Guyana (wiri wiri) |
+| Bichkek | KG | 800 | 1944 | 18.4 (Jul) | 32.4 | -7.1 | 447 / 4 | E2 × H2 | altitude | 7 | Kirghizistan, 800 m, continental |
+| Tarawa | KI | 3 | 3926 | 25.5 (May) | 30.8 | 25.1 | 2053 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Kiribati, atoll équatorial |
+| Basseterre | KN | 10 | 3911 | 25.7 (Aug) | 31.2 | 22.8 | 900 / 0 | E0 × H0 | nuits > 24 °C | 11 | Saint-Christophe-et-Niévès |
+| Monrovia | LR | 10 | 3445 | 23.9 (Mar) | 31.9 | 22.8 | 4561 / 1 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | Liberia, 5 000 mm |
+| Tripoli | LY | 10 | 3234 | 23 (Aug) | 34 | 9.2 | 318 / 7 | E1 × H0 | nuits chaudes | 1 | Libye |
+| Castries | LC | 10 | 3843 | 25.3 (Jun) | 30.8 | 23 | 1829 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Sainte-Lucie |
+| Vaduz | LI | 455 | 1161 | 14.6 (Jul) | 24.9 | -2 | 940 / 0 | E3 × H1 | nuits fraîches | 5 (limite) | Liechtenstein, vallée du Rhin |
+| Maseru | LS | 1600 | 1907 | 14.7 (Jan) | 28.3 | -1 | 786 / 5 | E2 × H1 | nuits fraîches, altitude | 4 | Lesotho, 1 600 m, gel d'hiver |
+| Monaco | MC | 50 | 2119 | 21.4 (Aug) | 26.9 | 7.4 | 744 / 2 | E1 × H0 | nuits chaudes | 1 | Monaco (≈ Nice) |
+| Chișinău | MD | 85 | 1587 | 17.9 (Jul) | 28.4 | -4.2 | 555 / 0 | E2 × H1 | — | 4 | Moldavie, continental |
+| Majuro | MH | 3 | 3852 | 25.8 (May) | 30.2 | 25.6 | 3334 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Îles Marshall, atoll |
+| Skopje | MK | 240 | 1887 | 16.3 (Jul) | 32 | -3.3 | 484 / 1 | E2 × H1 | — | 4 | Macédoine du Nord (236 kt de poivron) |
+| Podgorica | ME | 40 | 2646 | 21.8 (Aug) | 34.5 | 2.2 | 1693 / 0 | E1 × H1 | nuits chaudes | 2 | Monténégro, la capitale la plus chaude des Balkans |
+| Maputo | MZ | 50 | 3233 | 22.9 (Feb) | 31.4 | 14.1 | 842 / 3 | E1 × H0 | nuits chaudes | 12 | Mozambique, piri-piri |
+| Nouakchott | MR | 5 | 3803 | 24.5 (Sep) | 34.6 | 14.5 | 113 / 10 | E1 × H0 | nuits > 24 °C, aride | 13 | Mauritanie, désert côtier |
+| Islamabad | PK | 540 | 3785 | 24.9 (Jul) | 35.4 | 3.6 | 1261 / 2 | E1 × H1 | nuits > 24 °C, chaleur extrême, mousson / été très humide | 2 | Pakistan, piémont himalayen, mousson |
+| Koror | PW | 10 | 3785 | 25.1 (Oct) | 30.6 | 24.5 | 3750 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Palaos (Ngerulmud) |
+| Pyongyang | KP | 30 | 1945 | 21.5 (Aug) | 29.6 | -9.8 | 936 / 4 | E1 × H2 | nuits chaudes | 10 | Corée du Nord (25 kha de piment) |
+| Kigali | RW | 1500 | 2477 | 16.6 (May) | 26.3 | 15.4 | 953 / 2 | T × H0 | altitude | 14 | Rwanda, 1 500 m, akabanga |
+| Honiara | SB | 10 | 3687 | 23.5 (Jan) | 31.6 | 22 | 1961 / 0 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | Îles Salomon |
+| Freetown | SL | 25 | 3665 | 24.8 (Apr) | 31.2 | 23 | 4433 / 3 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Sierra Leone (19 kha), 3 000 mm |
+| Saint-Marin | SM | 650 | 1673 | 19.7 (Jul) | 27.4 | 2.1 | 750 / 0 | E2 × H1 | altitude | 4 | Saint-Marin, 650 m |
+| Mogadiscio | SO | 10 | 3634 | 25.6 (Apr) | 32.2 | 23 | 429 / 5 | E0 × H0 | nuits > 24 °C | 11 | Somalie, côte semi-aride équatoriale |
+| Djouba | SS | 550 | 3722 | 25.6 (Mar) | 38.9 | 21.1 | 1075 / 3 | E0 × H0 | nuits > 24 °C, chaleur extrême | 11 | Soudan du Sud |
+| São Tomé | ST | 10 | 3215 | 22.6 (Mar) | 30.2 | 20.4 | 885 / 4 | E0 × H0 | nuits chaudes | 11 | São Tomé-et-Príncipe |
+| Paramaribo | SR | 3 | 3913 | 25.1 (Sep) | 32 | 23.2 | 2136 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Suriname (Madame Jeanette) |
+| Mbabane | SZ | 1240 | 1949 | 15.3 (Jan) | 25.6 | 5.7 | 1040 / 4 | T × H0 | mousson / été très humide, altitude | 14 | Eswatini (Lobamba), 1 240 m |
+| Victoria (Seychelles) | SC | 10 | 3741 | 25.9 (May) | 30.9 | 24.3 | 2454 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Seychelles |
+| Damas | SY | 680 | 2562 | 18.6 (Jul) | 37.8 | 0.8 | 125 / 12 | E1 × H1 | aride, altitude | 13 | Syrie (Alep = Halaby), semi-aride à 680 m |
+| N'Djaména | TD | 300 | 4430 | 27 (May) | 41.2 | 14.8 | 510 / 8 | E1 × H0 | nuits > 24 °C, chaleur extrême | 12 | Tchad, sahélien |
+| Lomé | TG | 10 | 3744 | 25.9 (Mar) | 33.4 | 23.4 | 830 / 4 | E0 × H0 | nuits > 24 °C | 11 | Togo (8,5 kha de sec) |
+| Douchanbé | TJ | 800 | 2457 | 18.9 (Jul) | 36.4 | -0.9 | 618 / 5 | E1 × H1 | altitude | 2 | Tadjikistan, 800 m, continental sec |
+| Achgabat | TM | 220 | 3195 | 24.5 (Jul) | 38.4 | -0.1 | 208 / 10 | E1 × H1 | nuits > 24 °C, chaleur extrême, aride | 13 | Turkménistan, désert continental |
+| Dili | TL | 10 | 3769 | 24.2 (Dec) | 32 | 21.1 | 779 / 6 | E0 × H0 | nuits > 24 °C | 11 | Timor oriental |
+| Nuku'alofa | TO | 5 | 3278 | 23.7 (Feb) | 29.9 | 18.1 | 1721 / 0 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | Tonga |
+| Funafuti | TV | 2 | 3866 | 25.9 (Jun) | 30.6 | 25.3 | 3514 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Tuvalu, atoll |
+| Kingstown | VC | 10 | 3476 | 25.6 (Sep) | 27.7 | 23.7 | 1142 / 0 | E0 × H0 | nuits > 24 °C | 11 | Saint-Vincent-et-les-Grenadines |
+| Port-Vila | VU | 10 | 3279 | 23 (Feb) | 31.2 | 18 | 2339 / 0 | E0 × H0 | nuits chaudes, mousson / été très humide | 11 | Vanuatu |
+| Apia | WS | 5 | 3720 | 24.6 (Feb) | 30.8 | 23.4 | 3090 / 0 | E0 × H0 | nuits > 24 °C, mousson / été très humide | 11 | Samoa |
+| Abuja | NG | 480 | 3601 | 24.4 (Apr) | 35.6 | 17.7 | 1421 / 5 | E1 × H0 | nuits > 24 °C, mousson / été très humide | 12 | Nigeria, capitale (Lagos = capitale économique) |
+| Pretoria | ZA | 1340 | 2519 | 18 (Jan) | 29 | 4.6 | 662 / 5 | E1 × H1 | altitude | 2 | Afrique du Sud, capitale administrative, 1 340 m |
+| Dodoma | TZ | 1120 | 2996 | 19.3 (Jan) | 29.7 | 14.2 | 595 / 7 | T × H0 | altitude | 14 | Tanzanie, capitale, plateau semi-aride |
+| Yamoussoukro | CI | 210 | 3313 | 21.8 (Mar) | 35.5 | 18.9 | 1174 / 2 | E0 × H0 | nuits chaudes | 11 | Côte d'Ivoire, capitale (27 kha de piment sec) |
+| Rabat | MA | 50 | 2213 | 18.3 (Aug) | 27.8 | 7.2 | 522 / 5 | E1 × H0 | — | 1 | Maroc, capitale |
+| Abou Dabi | AE | 10 | 4821 | 30.2 (Aug) | 43.4 | 13.8 | 50 / 12 | E1 × H0 | nuits > 24 °C, chaleur extrême, aride | 13 | Émirats, capitale |
+
+Corrections manuelles : Sarajevo (vallée continentale à 550 m) et Maseru (1 600 m, comme
+Johannesburg) en zone 4 plutôt que 3. Répartition : zone 11 : 39 ; 2 : 6 ; 4 et 13 et 14 : 5 ;
+1 et 12 : 3 ; 5, 6, 7, 10 : 1.
+
+Ce que ces capitales apprennent : (1) **39 des 70 sont en zone 11** — les petits États insulaires
+(Caraïbes, Pacifique, océan Indien) et l'Afrique équatoriale sont tous E0, avec des nuits à
+22-26 °C toute l'année et souvent plus de 2 000 mm (Palikir 4 778, Monrovia 4 561, Freetown
+4 433, Conakry 3 730) : la contrainte est l'humidité, pas la chaleur. (2) Les capitales
+d'altitude d'Afrique de l'Est et australe (Gitega 1 700 m, Kigali 1 500, Bujumbura 780, Dodoma
+1 120, Mbabane 1 240) sont toutes en case T, Bujumbura et Dodoma en variante chaude. (3) L'Asie
+centrale se range sans surprise : Bichkek en 7 (chaud mais court, 1 944 GDD à la limite de E1),
+Douchanbé en 2, Achgabat en 13 ; Pyongyang en 10 comme Séoul. (4) Les micro-États européens
+suivent leur vallée : Vaduz en 5, Andorre-la-Vieille en 6 (1 023 m, nuits 11 °C), Saint-Marin en 4,
+Monaco en 1. (5) Le Golfe se confirme : Manama et Abou Dabi ont des nuits d'août à 30-31 °C.
