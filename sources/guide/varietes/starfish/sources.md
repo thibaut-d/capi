@@ -7,3 +7,18 @@
   · Ce qu'on y prend : fruits en forme de chapeau d'évêque / étoile à différents stades de maturation —
     Starfish et Bishop's Crown désignent le même type de fruit (Capsicum baccatum var. pendulum).
     Même fichier que jamaican-bell.
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Chinense et baccatum sans piquant** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 0 sur les bords, jusqu'à 20 000 au cœur SHU. Espèce : *Capsicum baccatum*.
+
+Ce qu'on retient : L'étoile de mer brésilienne : bords non piquants au goût de pomme, cœur qui pique (Fatalii) ; Tummelsta annonce 20 000 SHU au centre — doux seulement si l'on évite le placenta.
+
+- [Starfish — Fatalii Seeds](https://fataliiseeds.net/product/starfish/) — Fatalii Seeds (Jukka Kilpinen), Finlande, anglais, fiche produit semencier-sélectionneur
+  · Droits : **inspiration seule (© Fataliiseeds.net)**
+  · Pages : fiche « Starfish (Brazilian Starfish) », « Chinense et baccatum sans piquant »
+  · Ce qu'on y prend : classé « Mild » par Fatalii ; C. baccatum ; extrait : « Extraordinary chili pepper plant from Brazil: the center of things weird and wonderful in chili. The wonderment begins with the plant itself. Huge leaves up to 30 cm long. It also grows very fast and it can grow VERY tall, 3-4 m height isn’t uncommon at all! The fruit is not less spectacular: it is non-pungent with sweet, very strong and pleasant apple… »
+- [Brazilian Starfish — Tummelsta Chili](https://tummelstachili.com/capsicum-baccatum/brazilian-starfish/) — Tummelsta Chili, Suède, anglais (site multilingue), fiche produit semencier-producteur
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : fiche « Starfish (Brazilian Starfish) », « Chinense et baccatum sans piquant »
+  · Ce qu'on y prend : Unique starfish-shaped chili from Brazil with fruity apple flavor - beautiful and delicious! ; 20 000 SHU annoncés ; Capsicum baccatum ; extrait : « Brazilian Starfish is one of the most visually striking chili varieties in existence, with fruits that look exactly like small starfish complete with distinct radiating ribs. This heirloom variety originates from Brazil where it has been cultivated for generations by traditional farmers who valued… »

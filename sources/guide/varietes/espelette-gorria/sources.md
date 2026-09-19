@@ -28,3 +28,22 @@ brûlant ».
   · Droits : **réutilisable sans modification, non commercial, en citant la source**
   · Ce qu'on y prend : « intense aroma, dominated by fruity and grilled notes, sometimes complemented
     by a hint of freshly cut hay », piquant modéré ; frais, en corde, en poudre ; arrivé au XVI^e siècle.
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Piments doux à sécher et à moudre** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 1 000 – 5 000 SHU. Espèce : *Capsicum annuum*.
+
+Ce qu'on retient : AOP basque : 1 000-5 000 SHU (CoqHot 1 000-5 000, Tummelsta ≈ 2 000), séché en corde puis moulu ; la limite haute de la section.
+
+- [Gorria — CoqHot](https://www.coqhot.com/shop/gorria/) — CoqHot, région nantaise, français, fiche produit semencier-producteur (graines reproduites en France)
+  · Droits : **inspiration seule (© CoqHot, tous droits réservés)**
+  · Pages : fiche « Espelette (Gorria) », « Piments doux à sécher et à moudre »
+  · Ce qu'on y prend : 1 000 – 5 000 SHU ; origine France ; plants de 60 à 90 cm ; Capsicum annuum ; extrait : « Le piment Gorria , ou Ezpeletako biperra en basque, est une variété ancienne cultivée dans le département des Pyrénées-Atlantiques . Originaire d’Amérique du Sud, il est introduit au Pays basque entre le XVIe et le XVIIe siècle. D’abord utilisé en médecine,… »
+- [Espelette — Tummelsta Chili](https://tummelstachili.com/capsicum-annuum/espelette/) — Tummelsta Chili, Suède, anglais (site multilingue), fiche produit semencier-producteur
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : fiche « Espelette (Gorria) », « Piments doux à sécher et à moudre »
+  · Ce qu'on y prend : Classic French PDO chili with mild smoky flavor - the Basque spice for authentic piperade and béarnaise! ; 2 000 SHU annoncés ; Capsicum annuum ; extrait : « Espelette is one of Europe’s most renowned and appreciated chili varieties, originating from the small Basque village of Espelette in southern France. This classic variety has been cultivated in the region for centuries and is so significant to the local cultural heritage that in 1999 it became the… »
+- [Espelette pepper — Wikipédia (en)](https://en.wikipedia.org/wiki/Espelette_pepper) — Wikipédia, anglais, encyclopédie
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : fiche « Espelette (Gorria) », « Piments doux à sécher et à moudre »
+  · Ce qu'on y prend : résumé lu : « The Espelette pepper is a variety of Capsicum annuum that is cultivated in the French commune of Espelette, Pyrénées-Atlantiques, traditionally the northern territory of the Basque people. On 1 June 2000, it was classified as an AOC product and was confirmed as a PDO product on 22 August 2002. Its flavor is described as sweet, fruity, and berry-like with a mild heat. »

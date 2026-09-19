@@ -1,0 +1,12 @@
+# Sources — Pequante
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Chinense et baccatum sans piquant** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : très doux SHU. Espèce : *Capsicum baccatum*.
+
+Ce qu'on retient : Petit piment cerise creux de 3 cm, très doux, celui des antipasti farcis ; bonsaï possible (Fatalii).
+
+- [Pequante — Fatalii Seeds](https://fataliiseeds.net/product/pequante/) — Fatalii Seeds (Jukka Kilpinen), Finlande, anglais, fiche produit semencier-sélectionneur
+  · Droits : **inspiration seule (© Fataliiseeds.net)**
+  · Pages : fiche « Pequante », « Chinense et baccatum sans piquant »
+  · Ce qu'on y prend : classé « Mild » par Fatalii ; C. baccatum ; extrait : « Small, round, and hollow almost by design — these are the little cherry-shaped peppers that turn up stuffed on antipasto boards, and growing your own is the only way to get them fresh. The pods are roughly 3 cm across , thick-skinned and juicy, ripening green through orange to a bright red, and the natural cavity means they are ready to fill without any… »

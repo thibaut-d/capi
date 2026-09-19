@@ -6,3 +6,18 @@
   · Pages : « Photo (fiche variété) »
   · Ce qu'on y prend : trois fruits Peppadew (Capsicum baccatum var. pendulum), photo nette montrant
     la couleur rouge et la forme ronde caractéristique.
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Chinense et baccatum sans piquant** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : ≈ 1 250 SHU. Espèce : *Capsicum baccatum*.
+
+Ce qu'on retient : Le petit piment rond sud-africain des pickles Peppadew (marque déposée) : ≈ 1 250 SHU, sucré, à farcir (Tummelsta).
+
+- [Malawi Peppadew — Tummelsta Chili](https://tummelstachili.com/capsicum-baccatum/malawi-peppadew/) — Tummelsta Chili, Suède, anglais (site multilingue), fiche produit semencier-producteur
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : fiche « Malawi Peppadew », « Chinense et baccatum sans piquant »
+  · Ce qu'on y prend : Sweet African mini pepper with mild heat - perfect for pickling and antipasti! ; 1 250 SHU annoncés ; Capsicum baccatum
+- [Peppadew — Wikipédia (en)](https://en.wikipedia.org/wiki/Peppadew) — Wikipédia, anglais, encyclopédie
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : fiche « Malawi Peppadew », « Chinense et baccatum sans piquant »
+  · Ce qu'on y prend : résumé lu : « Peppadew is a trademarked brand name registered to South African food company Peppadew International (Pty) Ltd. The word is commonly used to refer to a pickled version of the Juanita pepper. »

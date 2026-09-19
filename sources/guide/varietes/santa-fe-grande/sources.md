@@ -1,0 +1,20 @@
+# Sources — Santa Fe Grande (Güero)
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Piments doux à rôtir et à farcir** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 500 – 700 (jusqu'à 2 000 selon les sources) SHU. Espèce : *Capsicum annuum*.
+
+Ce qu'on retient : Le « yellow hot » du Nouveau-Mexique : cône de 8 cm jaune puis rouge, 500-700 SHU (Tummelsta) mais « medium » chez Sea Spring ; salsas fraîches et rôtissage.
+
+- [Santa Fe Grande — Tummelsta Chili](https://tummelstachili.com/capsicum-annuum/santa-fe-grande/) — Tummelsta Chili, Suède, anglais (site multilingue), fiche produit semencier-producteur
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : fiche « Santa Fe Grande (Güero) », « Piments doux à rôtir et à farcir »
+  · Ce qu'on y prend : Mild New Mexico classic with sweet flavor - perfect for roasting and fresh salsas! ; 650 SHU annoncés ; Capsicum annuum ; extrait : « Santa Fe Grande is a classic American chili variety with roots in the legendary New Mexico region. The variety takes its name from the city of Santa Fe, capital of New Mexico and a center for the unique food culture of the American Southwest. »
+- [Santa fe Grande — Sea Spring Seeds](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/santa-fe-grande-chilli-seed/) — Sea Spring Seeds (Michael et Joy Michaud), Dorset, anglais, fiche produit semencier-obtenteur
+  · Droits : **inspiration seule (© Sea Spring Seeds)**
+  · Pages : fiche « Santa Fe Grande (Güero) », « Piments doux à rôtir et à farcir »
+  · Ce qu'on y prend : catégorie « vegetable-type » (gros fruit, chair épaisse, plus doux que les piments-épices) ; heat level : medium (approx ; extrait : « Additional information Description Capsicum annuum An oldie but a goodie, this American, vegetable type chilli has been around for years. But don’t let its age fool you: it can still compete with the newer varieties of chilli on both… »
+- [Santa Fe Grande — Wikipédia (en)](https://en.wikipedia.org/wiki/Santa_Fe_Grande) — Wikipédia, anglais, encyclopédie
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : fiche « Santa Fe Grande (Güero) », « Piments doux à rôtir et à farcir »
+  · Ce qu'on y prend : résumé lu : « The Santa Fe Grande is a New Mexico chile pepper, also known as "Yellow hot chili pepper" and the "Güero chili pepper", is a very prolific cultivar used in the Southwestern United States. The plants are resistant to tobacco mosaic virus. »

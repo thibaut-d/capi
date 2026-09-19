@@ -10,3 +10,18 @@
     just plain awesome taste »), meilleure saveur cueillie juste avant complète maturation (virage vers le
     jaune-orangé), cultivée régulièrement depuis les années 2000, distincte des types « Bishop's Hat » classiques.
     Ne précise pas l'origine géographique ni les jours à maturité.
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Chinense et baccatum sans piquant** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : faible à modéré, à vérifier SHU. Espèce : *Capsicum baccatum*.
+
+Ce qu'on retient : Baccatum précoce pour climats tempérés, « mild, super tasty », meilleur cueilli au virage jaune-orange (Fatalii) ; Tummelsta donne 7 500 SHU — limite haute.
+
+- [Champion — Fatalii Seeds](https://fataliiseeds.net/product/champion/) — Fatalii Seeds (Jukka Kilpinen), Finlande, anglais, fiche produit semencier-sélectionneur
+  · Droits : **inspiration seule (© Fataliiseeds.net)**
+  · Pages : fiche « Champion », « Chinense et baccatum sans piquant »
+  · Ce qu'on y prend : classé « Mild » par Fatalii ; C. baccatum ; difficulté 1 ; extrait : « A mild, super tasty variety we have grown since early 2000’s almost every year except for the past few years. Has only a mild pungency. The taste is best when used just before fully maturing. Just pick these pods just when start to turn into yellowish orange and you’ll be amazed of the taste. One of the greatest mild varieties when picked at the right time!… »
+- [Champion — Tummelsta Chili](https://tummelstachili.com/capsicum-baccatum/champion/) — Tummelsta Chili, Suède, anglais (site multilingue), fiche produit semencier-producteur
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : fiche « Champion », « Chinense et baccatum sans piquant »
+  · Ce qu'on y prend : Mild baccatum variety with fruity flavor – early maturing and perfect for temperate climates! ; 7 500 SHU annoncés ; Capsicum baccatum ; extrait : « Champion is a chili that truly lives up to its name by being a master at maturing early in temperate climates where many other baccatum varieties might struggle. The variety belongs to the species Capsicum baccatum , a species originating in South America’s Andes region where it has been an… »

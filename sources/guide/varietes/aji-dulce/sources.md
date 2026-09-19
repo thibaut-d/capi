@@ -1,0 +1,12 @@
+# Sources — Aji Dulce (rouge, Venezuela)
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Chinense et baccatum sans piquant** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 0 – 1 000 SHU. Espèce : *Capsicum chinense*.
+
+Ce qu'on retient : Le piment doux des cuisines vénézuélienne, cubaine et portoricaine (sofrito) : forme d'habanero, arôme d'habanero, peu ou pas de capsaïcine ; synonymes ají cachucha, ajicito, ají gustoso.
+
+- [Ají dulce — Wikipédia (en)](https://en.wikipedia.org/wiki/Aj%C3%AD_dulce) — Wikipédia, anglais, encyclopédie
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : fiche « Aji Dulce (rouge, Venezuela) », « Chinense et baccatum sans piquant »
+  · Ce qu'on y prend : résumé lu : « Ají dulce, ají cachucha, quechucha, ajicito, or ají gustoso is any of a variety of sweet perennial peppers found in Latin America and the Caribbean. It is most widely known in Cuba, Jamaica, Puerto Rico, Dominican Republic and Venezuela, where it refers to a specific native variety of Capsicum chinense that is related to the habanero but with a much milder, smoky flavor. In… »

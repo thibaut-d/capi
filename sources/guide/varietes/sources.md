@@ -830,3 +830,37 @@ Ferme de Sainte Marthe (fiche Bresse, 404 ; la copie Promesse de fleurs est réd
 Everwilde (Hungarian Wax, 403 — l'extrait de recherche donnait « aussi connu sous le nom de Bulgarian »,
 non vérifié) ; Adaptive Seeds (Gabi Hot Wax, 503) ; Wild Garden Seed (Canoncito, page disparue) ; Seed
 Savers Exchange (Alma Paprika, redirection vers la catégorie) ; Baker Creek non tenté (403 connu).
+
+
+## Piments doux dans les catalogues des semenciers-producteurs (campagne du 2026-09-19)
+
+Objectif : repérer, chez les semenciers réputés, les variétés très douces (≤ 5 000 SHU, hors poivrons)
+à intérêt gustatif, et donner à chacune un dossier `varietes/<slug>/sources.md`. Méthode : lecture
+de la catégorie « Mild » de Fatalii Seeds (3 pages, 28 produits), du filtre « Mild (1-2) » de
+Tummelsta Chili (`?hetta=1-2`, 89 produits ; sitemap `sitemap-products.xml`, 906 URL), de la
+boutique complète de CoqHot (210 fiches, la force « Doux » et l'échelle Scoville sont sur chaque
+fiche), de la catégorie « vegetable-type » de Sea Spring Seeds (26 fiches, « heat level » indiqué) et
+de la page « Sweet peppers » de Real Seeds ; puis relecture des fiches produit retenues (script
+`tmp/`, hors git). Résultat : **85 variétés** avec dossier de sources ; 36 fiches CoqHot, 15 Fatalii,
+59 Tummelsta, 11 Sea Spring, 3 Real Seeds, 36 résumés Wikipédia (CC BY-SA), 4 pages tierces
+(Baker Creek, Pepper Joe's, Kokopelli, ICEX) — toutes ouvertes et lues. Droits : catalogues en
+« inspiration seule », Wikipédia réutilisable.
+
+Ce que les catalogues apprennent :
+- Les forces annoncées divergent d'un vendeur à l'autre pour la même lignée : Alma Paprika (500-3 000
+  contre 2 000-10 000 chez Pepper Joe's), Blondie (« mild » partout, 40 000 SHU chez Tummelsta),
+  Chupetinho (60 000 chez Tummelsta), Champion (7 500), Santa Fe Grande (« medium » chez Sea Spring).
+  La fiche variété garde la fourchette la plus basse documentée et note la contradiction ; `scovilleEvidence`
+  reste `vendorEstimate`.
+- Trois lignées « habanero sans piquant » distinctes : Habanada (Cornell, 2007-2015), NuMex Suave
+  (NMSU) et les sélections de semenciers (Habanero Mild Orange et Pink Habanero chez Fatalii, Habanero
+  El Remo chez Tummelsta) ; plus Sweet Bonnet (Scotch Bonnet doux) et Moruga Sweet (mutation du
+  Moruga Scorpion). Elles vont dans la page « Chinense et baccatum sans piquant ».
+- Le patrimoine français doux est chez CoqHot : Petit Marseillais, Sucette de Provence, Piment de
+  Bresse, Piment végétarien (Antilles), Achard (La Réunion), Gorria.
+- Deux espèces disputées : Achard (*baccatum* chez Tummelsta, *chinense* chez CoqHot) et Aji Panca
+  (*baccatum* chez Tummelsta, *chinense* sur Wikipédia) — à trancher par le prompt de recherche.
+- Les jalapeños doux forment une famille à part (Nadapeño 0 SHU, TAM Mild 1 000-2 250, Jalapeño Sweet
+  500-1 000) : la forme du jalapeño pour les poppers sans la brûlure.
+- Inaccessibles ou sans intérêt ici : Semillas.de n'a plus que 15 variétés (Tolli's Sweet Pepper, NuMex
+  Suave Orange) ; Kitazawa (Manganji) répond 404 aux agents ; Baker Creek n'a été lue que pour Manganji.

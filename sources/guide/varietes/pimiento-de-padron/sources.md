@@ -26,3 +26,26 @@ goût sucré, parfois légèrement piquant — les producteurs éliminent les pl
   · Droits : **inspiration seule** (© MAPA)
   · Ce qu'on y prend : Consejo Regulador à Padrón, autorité AGACAL, pliego de condiciones en vigueur
     depuis le 1^er juillet 2009 (PDF MAPA, non téléchargé).
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Piments à frire** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 500 – 2 500 (jusqu'à 5 000 sur les fruits mûrs ou stressés) SHU. Espèce : *Capsicum annuum*.
+
+Ce qu'on retient : Le piment à frire galicien : cueilli vert à 3-5 cm, poêlé au gros sel, un fruit sur dix pique (« uns pican e outros non »). Précoce, très productif, à cueillir souvent.
+
+- [Padron — CoqHot](https://www.coqhot.com/shop/padron/) — CoqHot, région nantaise, français, fiche produit semencier-producteur (graines reproduites en France)
+  · Droits : **inspiration seule (© CoqHot, tous droits réservés)**
+  · Pages : fiche « Padrón (Pimiento de Padrón) », « Piments à frire »
+  · Ce qu'on y prend : Le piment espagnol incontournable pour les tapas ; 1 000 – 2 500 SHU ; origine Espagne ; plants de 80 à 120 cm ; Capsicum annuum ; extrait : « Originaire de la région de Galice, au nord-ouest de l’ Espagne , le Piment de Padrón (ou Pimiento de Padrón) est cultivé depuis le XVIIe siècle dans le village du même nom. Introduit par des moines franciscains revenus des Amériques, il s’est imposé comme une… »
+- [Pimiento de Padron — Tummelsta Chili](https://tummelstachili.com/capsicum-annuum/pimiento-de-padron/) — Tummelsta Chili, Suède, anglais (site multilingue), fiche produit semencier-producteur
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : fiche « Padrón (Pimiento de Padrón) », « Piments à frire »
+  · Ce qu'on y prend : Spanish tapas classic where some bite back - grill and enjoy chili roulette! ; 1 500 SHU annoncés ; Capsicum annuum ; extrait : « Pimiento de Padrón is one of the world’s most famous tapas chilis with a fascinating characteristic: most fruits are mild and sweet, but now and then you encounter one that bites back properly. The Galician saying “Os pementos de Padrón, uns pican e outros non” – roughly “Padrón peppers, some are… »
+- [Padron — Sea Spring Seeds](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/pimiento-de-padron-chilli-seed/) — Sea Spring Seeds (Michael et Joy Michaud), Dorset, anglais, fiche produit semencier-obtenteur
+  · Droits : **inspiration seule (© Sea Spring Seeds)**
+  · Pages : fiche « Padrón (Pimiento de Padrón) », « Piments à frire »
+  · Ce qu'on y prend : catégorie « vegetable-type » (gros fruit, chair épaisse, plus doux que les piments-épices) ; heat level : mild ; extrait : « Additional information Description Capsicum annuum Though traditionally picked at the immature stage, if allowed to ripen the fruit turn red and are good for use as a cooking chilli. Popular in Spain as a tapas, Padron is a mangetout… »
+- [Padrón pepper — Wikipédia (en)](https://en.wikipedia.org/wiki/Padr%C3%B3n_pepper) — Wikipédia, anglais, encyclopédie
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : fiche « Padrón (Pimiento de Padrón) », « Piments à frire »
+  · Ce qu'on y prend : résumé lu : « Padrón pepper, also called Herbón pepper, is a landrace variety of pepper from the municipality of Padrón in northwestern Spain. »

@@ -28,3 +28,22 @@ chez Seed Savers Exchange). Piment doux à frire, *Capsicum annuum*.
 - Aucune photo libre du fruit trouvée sur Commons (recherche 2026-09-19 : seule une quiche « made with
   jimmy nardello peppers », CC BY-SA 4.0, Fitzhenrymort 2021 — inutilisable comme photo de variété).
   À chercher sur Flickr CC ou à faire produire par Codex.
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Piments doux à rôtir et à farcir** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 0 – 100 SHU. Espèce : *Capsicum annuum*.
+
+Ce qu'on retient : Le piment à frire italo-américain (Ruoti, Basilicate → Connecticut, 1887) : fruits fins de 20-25 cm, paroi mince, très sucrés poêlés à l'huile d'olive ; Arche du goût Slow Food.
+
+- [Jimmy Nardello — CoqHot](https://www.coqhot.com/shop/jimmy-nardello/) — CoqHot, région nantaise, français, fiche produit semencier-producteur (graines reproduites en France)
+  · Droits : **inspiration seule (© CoqHot, tous droits réservés)**
+  · Pages : fiche « Jimmy Nardello », « Piments doux à rôtir et à farcir »
+  · Ce qu'on y prend : Un héritage italien au goût délicieusement sucré ; 0 SHU ; origine Italie ; plants de 50 à 80 cm ; Capsicum annuum ; extrait : « Le poivron Jimmy Nardello est une variété ancienne originaire de la région de la Basilicate, dans le sud de l’ Italie , une terre réputée pour sa tradition de culture de poivrons. Il a vu le jour dans le jardin de Giuseppe et Angella Nardiello au XIXe siècle.… »
+- [Jimmy Nardello — Tummelsta Chili](https://tummelstachili.com/capsicum-annuum/jimmy-nardello/) — Tummelsta Chili, Suède, anglais (site multilingue), fiche produit semencier-producteur
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : fiche « Jimmy Nardello », « Piments doux à rôtir et à farcir »
+  · Ce qu'on y prend : Famous Italian frying pepper from 1887 – sweet, mild, and perfect for frying in olive oil! ; 100 SHU annoncés ; Capsicum annuum ; extrait : « Jimmy Nardello is not just a pepper – it is a living piece of food history stretching back to 1887 and the small village of Ruoti in the Basilicata region of southern Italy, where the variety was treasured by local families. The Nardello family brought the precious seeds with them when they… »
+- [Jimmy Nardello Pepper — Wikipédia (en)](https://en.wikipedia.org/wiki/Jimmy_Nardello_Pepper) — Wikipédia, anglais, encyclopédie
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : fiche « Jimmy Nardello », « Piments doux à rôtir et à farcir »
+  · Ce qu'on y prend : résumé lu : « Jimmy Nardello is an heirloom sweet pepper cultivar of the species Capsicum annuum. It produces long, thin-walled, tapering fruit that ripen from green to red and are valued for frying. »

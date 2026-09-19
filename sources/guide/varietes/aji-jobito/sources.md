@@ -16,3 +16,14 @@
   · Ce qu'on y prend : contexte d'espèce — buissons vivaces compacts, fleurs blanches à cinq pétales,
     constriction annulaire du calice caractéristique, deux fleurs ou plus par nœud (contrairement à
     Capsicum annuum) ; cite « Fatalii » parmi les cultivars notables de l'espèce.
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Chinense et baccatum sans piquant** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : ≈ 500 SHU. Espèce : *Capsicum chinense*.
+
+Ce qu'on retient : Chinense vénézuélien sans piquant (≈ 500 SHU), tout l'arôme de l'espèce pour les débutants (Tummelsta, orthographié Jobita).
+
+- [Aji Jobita — Tummelsta Chili](https://tummelstachili.com/capsicum-chinense/aji-jobita/) — Tummelsta Chili, Suède, anglais (site multilingue), fiche produit semencier-producteur
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : fiche « Aji Jobito », « Chinense et baccatum sans piquant »
+  · Ce qu'on y prend : Sweet and aromatic Venezuelan chili without heat - all the chinense flavor for beginners! ; 500 SHU annoncés ; Capsicum chinense ; extrait : « Aji Jobita is a rare and distinctive chili from Venezuela that offers all the wonderful aroma of Capsicum chinense – completely without the intense heat normally associated with this species. The variety originates from the Cumana region in Venezuela, specifically from the town of Mariguitar, where… »

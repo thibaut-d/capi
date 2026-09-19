@@ -1,0 +1,12 @@
+# Sources — Aji Calabaza
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Chinense et baccatum sans piquant** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 800 – 2 000 SHU. Espèce : *Capsicum baccatum*.
+
+Ce qu'on retient : Baccatum en forme de petite citrouille, doux et parfumé, 800-2 000 SHU (CoqHot).
+
+- [Aji Calabaza — CoqHot](https://www.coqhot.com/shop/aji-calabaza/) — CoqHot, région nantaise, français, fiche produit semencier-producteur (graines reproduites en France)
+  · Droits : **inspiration seule (© CoqHot, tous droits réservés)**
+  · Pages : fiche « Aji Calabaza », « Chinense et baccatum sans piquant »
+  · Ce qu'on y prend : Un piment en forme de petite citrouille, doux et parfumé ; 800 à 2 000 SHU ; origine États-Unis ; plants de 90 à 150 cm ; Capsicum baccatum ; extrait : « Voici le piment Aji Calabaza , une variété créée en 2014 par Pepperlover aux États-Unis . Son nom signifie « citrouille » en espagnol, en référence directe à la forme et à la couleur de ses fruits. La plante, vigoureuse, peut atteindre près de 1,50 m de haut… »

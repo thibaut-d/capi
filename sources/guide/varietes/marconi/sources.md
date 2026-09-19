@@ -1,0 +1,16 @@
+# Sources — Marconi (Red, Golden)
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Piments doux à rôtir et à farcir** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 0 – 100 SHU. Espèce : *Capsicum annuum*.
+
+Ce qu'on retient : Piment italien géant jusqu'à 30 cm, sucré, paroi moyenne ; à griller ; Tummelsta le dit primé.
+
+- [Marconi Red — Tummelsta Chili](https://tummelstachili.com/capsicum-annuum/marconi-red/) — Tummelsta Chili, Suède, anglais (site multilingue), fiche produit semencier-producteur
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : fiche « Marconi (Red, Golden) », « Piments doux à rôtir et à farcir »
+  · Ce qu'on y prend : Award-winning Italian giant pepper with sweet flavor – up to 30 cm long fruits perfect for grilling! ; 100 SHU annoncés ; Capsicum annuum ; extrait : « Marconi Red is an impressive Italian giant pepper that got its name from the famous Italian physicist and inventor Guglielmo Marconi, a fitting tribute for such an exceptional variety. This variety won the prestigious All-American Selections award in 2001 under the name ‘Giant Marconi’ for its… »
+- [Marconi Golden — Tummelsta Chili](https://tummelstachili.com/capsicum-annuum/marconi-golden/) — Tummelsta Chili, Suède, anglais (site multilingue), fiche produit semencier-producteur
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : fiche « Marconi (Red, Golden) », « Piments doux à rôtir et à farcir »
+  · Ce qu'on y prend : 000 SHU annoncés ; Capsicum annuum

@@ -46,3 +46,18 @@ Ce qui est solide : *annuum*, 1 500-2 500 SHU, plein champ bressan avec **planta
 fin août-septembre** — c'est-à-dire ≈ 90-100 jours de la plantation au rouge dans un climat tempéré de
 plaine (Bourg-en-Bresse ≈ zone 4), le meilleur repère de précocité réelle dont on dispose pour une
 variété française.
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Piments doux à sécher et à moudre** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 1 500 – 2 500 SHU. Espèce : *Capsicum annuum*.
+
+Ce qu'on retient : Le piment de Bresse séché et moulu (« poivre rouge »), 1 500-2 500 SHU chez CoqHot, terroir de Romenay.
+
+- [Piment de Bresse — CoqHot](https://www.coqhot.com/shop/piment-de-bresse/) — CoqHot, région nantaise, français, fiche produit semencier-producteur (graines reproduites en France)
+  · Droits : **inspiration seule (© CoqHot, tous droits réservés)**
+  · Pages : fiche « Piment de Bresse (poivre rouge de Romenay) », « Piments doux à sécher et à moudre »
+  · Ce qu'on y prend : Le joyau épicé du terroir français ; 1 500 – 2 500 SHU ; origine France ; plants de 60 à 80 cm ; Capsicum annuum ; extrait : « Le Piment de Bresse est une ancienne variété française originaire de la région de la Bresse, entre l’Ain, la Saône-et-Loire et le Jura. Longtemps cultivé dans les potagers paysans, ce piment rustique a failli disparaître avant d’être réintroduit par des… »
+- [Piment de Bresse — Wikipédia (fr)](https://fr.wikipedia.org/wiki/Piment_de_Bresse) — Wikipédia, français, encyclopédie
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : fiche « Piment de Bresse (poivre rouge de Romenay) », « Piments doux à sécher et à moudre »
+  · Ce qu'on y prend : résumé lu : « Le piment de Bresse, aussi appelé poivre rouge de Romenay ou poivre rouge de Bresse, est un piment rouge cultivé dans la Bresse. Plus rond et plus court que le piment d'Espelette, il est considéré comme un peu plus piquant que ce dernier mais pourtant avec le même classement de 4/10 sur l'échelle simplifiée de Scoville. »

@@ -15,3 +15,14 @@
   · Pages : « Aji Delight »
   · Ce qu'on y prend : contexte d'espèce — origine andine, arbuste vivace, saveur citronnée/fruitée typique
     des ajis, fourchette de piquant très variable selon cultivar (certains quasi sans piquant, comme le Peppadew).
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Chinense et baccatum sans piquant** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 0 SHU. Espèce : *Capsicum baccatum*.
+
+Ce qu'on retient : Baccatum « genuinely heatless » : sucré, aromatique, pointe de pomme, fruits rouges en balle ; séché et moulu, donne un paprika doux parfumé (Fatalii).
+
+- [Aji Delight — Fatalii Seeds](https://fataliiseeds.net/product/aji-delight/) — Fatalii Seeds (Jukka Kilpinen), Finlande, anglais, fiche produit semencier-sélectionneur
+  · Droits : **inspiration seule (© Fataliiseeds.net)**
+  · Pages : fiche « Aji Delight », « Chinense et baccatum sans piquant »
+  · Ce qu'on y prend : classé « Mild » par Fatalii ; C. baccatum ; difficulté 1 ; extrait : « A baccatum with all of the family’s fruitiness and none of the heat — a genuinely heatless chili, confirmed by every source that has measured it. The pods ripen green to a bright red, bullet-shaped and crisp, and you can eat them like a sweet pepper. The flavour is what makes it interesting rather than merely mild: sweet, aromatic, with a hint of apple, and… »

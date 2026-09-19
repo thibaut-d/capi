@@ -1,0 +1,12 @@
+# Sources — Aji Ayuyo
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Chinense et baccatum sans piquant** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 1 000 – 2 000 SHU. Espèce : *Capsicum baccatum*.
+
+Ce qu'on retient : Petit baccatum péruvien aux couleurs changeantes, fruité, 1 000-2 000 SHU (CoqHot).
+
+- [Aji Ayuyo — CoqHot](https://www.coqhot.com/shop/aji-ayuyo/) — CoqHot, région nantaise, français, fiche produit semencier-producteur (graines reproduites en France)
+  · Droits : **inspiration seule (© CoqHot, tous droits réservés)**
+  · Pages : fiche « Aji Ayuyo », « Chinense et baccatum sans piquant »
+  · Ce qu'on y prend : Un petit piment aux couleurs changeantes et au goût fruité ; 1 000 à 2 000 SHU ; origine Pérou ; plants de 80 à 120 cm ; Capsicum baccatum ; extrait : « Le piment Aji Ayuyo est une ancienne variété traditionnelle de Capsicum baccatum originaire du Pérou . Longtemps cultivé dans les jardins familiaux sud-américains, il est apprécié pour sa grande productivité, ses couleurs changeantes et son caractère… »

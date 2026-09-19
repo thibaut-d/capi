@@ -17,3 +17,14 @@ Première source de la fiche. La réputation « bonne tenue en climat frais » d
 2 000-3 000 SHU et des hauteurs de 30 à 90 cm — garder « 0-500 SHU, presque un poivron » (Sandia, cohérent
 avec la fiche brouillon « très peu piquant ») et signaler la variabilité. 80 jours au rouge = mi-saison,
 pas précoce : en zone E3, récolte au stade blanc-orange.
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Piments doux à sécher et à moudre** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 500 – 3 000 (jusqu'à 10 000 selon Pepper Joe's) SHU. Espèce : *Capsicum annuum*.
+
+Ce qu'on retient : Paprika hongrois rond (« alma » = pomme), ivoire puis rouge, chair épaisse, séché et moulu ; les forces annoncées divergent (Pepper Joe's 2 000-10 000, autres 500-3 000) — à vérifier.
+
+- [Alma Paprika Pepper Seeds](https://pepperjoe.com/products/alma-paprika) — Pepper Joe's, États-Unis, anglais, fiche produit
+  · Droits : **inspiration seule (© 2026 Pepper Joe's)**
+  · Pages : fiche « Alma Paprika », « Piments doux à sécher et à moudre »
+  · Ce qu'on y prend : Hongrie ; fruit rond de 5 cm, chair épaisse, ivoire → rouge ; 70-79 jours ; plant de 90 cm ; annoncé 2 000-10 000 SHU — plus haut que les autres sources (500-3 000).

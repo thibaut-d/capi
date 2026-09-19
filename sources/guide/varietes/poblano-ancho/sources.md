@@ -31,3 +31,34 @@ d'Amérique centrale » de `../sources.md`.
 - [File:"Chilequeso", taco de chile poblano con queso.jpg](https://commons.wikimedia.org/wiki/File:%22Chilequeso%22%2C_taco_de_chile_poblano_con_queso.jpg) — ProtoplasmaKid (2020)
   · **Licence : CC BY 4.0**
   · Usage : page cuisine (poblano au fromage).
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Piments doux à sécher et à moudre** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 1 000 – 2 000 SHU. Espèce : *Capsicum annuum*.
+
+Ce qu'on retient : Le piment de Puebla : frais pour les chiles rellenos, séché rouge-brun en ancho pour le mole ; 1 000-2 000 SHU ; Poblano Black à feuillage noir chez CoqHot.
+
+- [Poblano — CoqHot](https://www.coqhot.com/shop/poblano/) — CoqHot, région nantaise, français, fiche produit semencier-producteur (graines reproduites en France)
+  · Droits : **inspiration seule (© CoqHot, tous droits réservés)**
+  · Pages : fiche « Poblano (Ancho séché · Ancho Grande · Ancho 101 · Poblano Black) », « Piments doux à sécher et à moudre »
+  · Ce qu'on y prend : Le fameux piment Ancho Mexicain ; 1 000 – 1 500 SHU ; origine Mexique ; plants de 60 à 90 cm ; Capsicum annuum ; extrait : « Originaire de la région de Puebla, au Mexique , le piment Poblano est l’un des piliers de la gastronomie mexicaine. Il est cultivé depuis des siècles et tire son nom de ses racines géographiques (« Poblano » signifiant « de Puebla »). Séché, il devient le… »
+- [Poblano Black — CoqHot](https://www.coqhot.com/shop/poblano-black/) — CoqHot, région nantaise, français, fiche produit semencier-producteur (graines reproduites en France)
+  · Droits : **inspiration seule (© CoqHot, tous droits réservés)**
+  · Pages : fiche « Poblano (Ancho séché · Ancho Grande · Ancho 101 · Poblano Black) », « Piments doux à sécher et à moudre »
+  · Ce qu'on y prend : Une variété rare au feuillage noir intense et aux fruits d’un noir profond ; 1 000 – 1 500 SHU ; origine Mexique ; plants de 80 à 100 cm ; Capsicum annuum ; extrait : « Le piment Poblano Black est une variation spectaculaire du piment Poblano originaire de Puebla, au Mexique . Ce cultivar se démarque par son feuillage réellement noir, très décoratif, et ses fruits noirs à l’état immature, qui prennent une belle teinte rouge… »
+- [Poblano — Tummelsta Chili](https://tummelstachili.com/capsicum-annuum/poblano/) — Tummelsta Chili, Suède, anglais (site multilingue), fiche produit semencier-producteur
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : fiche « Poblano (Ancho séché · Ancho Grande · Ancho 101 · Poblano Black) », « Piments doux à sécher et à moudre »
+  · Ce qu'on y prend : Mexican classic that becomes ancho when dried – perfect for chiles rellenos and mole! ; 1 500 SHU annoncés ; Capsicum annuum ; extrait : « Poblano is one of the most significant chili varieties in Mexican cuisine with a history stretching back to Aztec times. The variety originates from the state of Puebla in central Mexico, from which it also takes its name. »
+- [Ancho Grande — Tummelsta Chili](https://tummelstachili.com/capsicum-annuum/ancho-grande/) — Tummelsta Chili, Suède, anglais (site multilingue), fiche produit semencier-producteur
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : fiche « Poblano (Ancho séché · Ancho Grande · Ancho 101 · Poblano Black) », « Piments doux à sécher et à moudre »
+  · Ce qu'on y prend : Classic Mexican ancho chili with mild heat – perfect for mole, stuffed peppers, and roasted dishes! ; 1 750 SHU annoncés ; Capsicum annuum ; extrait : « Ancho Grande is one of Mexico’s most significant and historically important chili varieties with a heritage stretching back to pre-Columbian times when the Aztec and Maya civilizations cultivated similar peppers. The variety originates from the Puebla region in Mexico, where it has been cultivated… »
+- [Ancho 101 — Tummelsta Chili](https://tummelstachili.com/capsicum-annuum/ancho-101/) — Tummelsta Chili, Suède, anglais (site multilingue), fiche produit semencier-producteur
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : fiche « Poblano (Ancho séché · Ancho Grande · Ancho 101 · Poblano Black) », « Piments doux à sécher et à moudre »
+  · Ce qu'on y prend : Classic Mexican poblano with mild heat and thick flesh - perfect for chiles rellenos and mole! ; 1 500 SHU annoncés ; Capsicum annuum
+- [Poblano — Wikipédia (en)](https://en.wikipedia.org/wiki/Poblano) — Wikipédia, anglais, encyclopédie
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : fiche « Poblano (Ancho séché · Ancho Grande · Ancho 101 · Poblano Black) », « Piments doux à sécher et à moudre »
+  · Ce qu'on y prend : résumé lu : « The poblano is a mild chili pepper originating in Puebla, Mexico. Dried, it is called ancho or chile ancho, from the Spanish word ancho (wide). Stuffed fresh and roasted, it is popular in chiles rellenos poblanos. »

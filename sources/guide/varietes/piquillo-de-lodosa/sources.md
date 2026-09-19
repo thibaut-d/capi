@@ -33,3 +33,22 @@ Espagne en 1987, en Europe en 1996) ; « sabor dulce », arrière-goût de grill
   · **Licence : CC BY-SA 2.0** · Usage : fruits (fiche variété).
 - [File:Tapa de pimientos del piquillo rellenos.jpg](https://commons.wikimedia.org/wiki/File:Tapa_de_pimientos_del_piquillo_rellenos.jpg) — Juan Emilio Prades Bel (2020)
   · **Licence : CC BY-SA 4.0** · Usage : page cuisine (farcis).
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Piments doux à rôtir et à farcir** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 500 – 1 000 SHU. Espèce : *Capsicum annuum*.
+
+Ce qu'on retient : AOP navarraise : petit fruit triangulaire de 7-10 cm, rôti à la flamme, pelé à la main et mis en conserve ; presque sans piquant ; vendu par Sea Spring.
+
+- [Piquillo — Sea Spring Seeds](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/piquillo/) — Sea Spring Seeds (Michael et Joy Michaud), Dorset, anglais, fiche produit semencier-obtenteur
+  · Droits : **inspiration seule (© Sea Spring Seeds)**
+  · Pages : fiche « Piquillo de Lodosa », « Piments doux à rôtir et à farcir »
+  · Ce qu'on y prend : catégorie « vegetable-type » (gros fruit, chair épaisse, plus doux que les piments-épices) ; heat level : very mild (approx ; extrait : « Additional information Description Capsicum annuum The delicious, almost heatless fruit of this Spanish import turn from green to red as they mature. When eaten red, the thick flesh has a silky smooth texture and moreish sweet taste seldom… »
+- [Piquillo pepper — Wikipédia (en)](https://en.wikipedia.org/wiki/Piquillo_pepper) — Wikipédia, anglais, encyclopédie
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : fiche « Piquillo de Lodosa », « Piments doux à rôtir et à farcir »
+  · Ce qu'on y prend : résumé lu : « The piquillo pepper is a variety of chili pepper known for having a sweet taste with little to no heat. The fruits are about 7 cm long and grow productively in pots. They are traditionally grown in Northern Spain near the town of Lodosa. The name ‘piquillo’ is derived from the Spanish word for "little beak". »
+- [Pimiento del piquillo — Wikipédia (es)](https://es.wikipedia.org/wiki/Pimiento_del_piquillo) — Wikipédia, espagnol, encyclopédie
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : fiche « Piquillo de Lodosa », « Piments doux à rôtir et à farcir »
+  · Ce qu'on y prend : résumé lu : « El pimiento del piquillo o pimiento de piquillo es una variedad de pimiento originaria y de la Comunidad Foral de Navarra (España). Su producción está centrada en torno a la localidad de Lodosa, de donde toma su nombre la denominación de origen protegida Piquillo de Lodosa, si bien esta abarca también a otros municipios de la Ribera estellesa como Andosilla, Azagra, Cárcar,… »

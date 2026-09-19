@@ -25,3 +25,18 @@ et de la poudre « zafaran ». *Capsicum annuum*, doux.
   · **Licence : CC BY-SA 3.0** · Usage : serte de peperoni cruschi (page séchage).
 - [File:Peperoni secchi.jpg](https://commons.wikimedia.org/wiki/File:Peperoni_secchi.jpg) — Gabriele De Giovanni (2007)
   · **Licence : CC BY 3.0** · Usage : séchage sur un rebord de fenêtre à Tursi.
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Piments doux à sécher et à moudre** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 0 SHU. Espèce : *Capsicum annuum*.
+
+Ce qu'on retient : IGP de Basilicate : corne fine séchée en corde puis frite en « peperone crusco » croustillant ; sans piquant.
+
+- [Peperone di Senise — Wikipédia (it)](https://it.wikipedia.org/wiki/Peperone_di_Senise) — Wikipédia, italien, encyclopédie
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : fiche « Peperone di Senise (crusco) », « Piments doux à sécher et à moudre »
+  · Ce qu'on y prend : résumé lu : « Il peperone di Senise è una varietà di peperone tipica dell'omonimo comune in provincia di Potenza. »
+- [Peperone crusco — Wikipédia (en)](https://en.wikipedia.org/wiki/Peperone_crusco) — Wikipédia, anglais, encyclopédie
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : fiche « Peperone di Senise (crusco) », « Piments doux à sécher et à moudre »
+  · Ce qu'on y prend : résumé lu : « The peperone crusco, also known as crusco pepper outside Italy, is a typical product of the Basilicata region of Italy. »

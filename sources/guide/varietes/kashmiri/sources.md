@@ -17,3 +17,18 @@ Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/cont
   · Droits : **inspiration seule** (© 2026 South Devon Chilli Farm)
   · Pages : « Identité, cuisine »
   · Ce qu'on y prend : 1 000–2 000 SHU, 10 × 2 cm, rouge profond, ≈ 1 m ; « usually dried when red », réhydraté et mixé en pâte de curry ; pot 5–10 L.
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Piments doux à sécher et à moudre** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 1 000 – 2 000 SHU. Espèce : *Capsicum annuum*.
+
+Ce qu'on retient : Le piment indien de la couleur : rouge profond, ≈ 1 500 SHU, séché et moulu pour tandoori et curry (Tummelsta) ; germe à 20-25 °C.
+
+- [Kashmiri — Tummelsta Chili](https://tummelstachili.com/capsicum-annuum/kashmiri/) — Tummelsta Chili, Suède, anglais (site multilingue), fiche produit semencier-producteur
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : fiche « Kashmiri », « Piments doux à sécher et à moudre »
+  · Ce qu'on y prend : Classic Indian spice chili with deep red color and mild heat - perfect for tandoori and curry dishes! ; 1 500 SHU annoncés ; Capsicum annuum ; extrait : « Kashmiri is a well-known Indian chili that takes its name from the beautiful Kashmir region in northern India. This variety has a fascinating history stretching back to the early 1700s when chili peppers were first introduced to Kashmir via trade routes from Portugal and Spain. »
+- [Kashmiri red chilli — Wikipédia (en)](https://en.wikipedia.org/wiki/Kashmiri_red_chilli) — Wikipédia, anglais, encyclopédie
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : fiche « Kashmiri », « Piments doux à sécher et à moudre »
+  · Ce qu'on y prend : résumé lu : « Kashmiri red chillies or Kashmiri laal mirch are characterized by their ability to give a dark red colour to food and add flavour, while not allowing the food to become too pungent or spicy. »

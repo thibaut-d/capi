@@ -24,3 +24,22 @@
 
 Note : jours à maturité, hauteur/port précis de la plante et Scoville exact non recoupés avec une deuxième
 source semencière (ex. Baker Creek) faute de budget de recherche restant dans ce lot.
+
+## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
+
+Classement dans le guide : **Chinense et baccatum sans piquant** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 0 – 100 SHU. Espèce : *Capsicum chinense*.
+
+Ce qu'on retient : L'habanero sans piquant de Michael Mazourek (Cornell, 2007-2015) : arômes floraux et de melon, fruits orange effilés ; vendu par CoqHot, Tummelsta et Row 7.
+
+- [Habanada — CoqHot](https://www.coqhot.com/shop/habanada/) — CoqHot, région nantaise, français, fiche produit semencier-producteur (graines reproduites en France)
+  · Droits : **inspiration seule (© CoqHot, tous droits réservés)**
+  · Pages : fiche « Habanada », « Chinense et baccatum sans piquant »
+  · Ce qu'on y prend : Toute la saveur d’un Habanero, sans la brûlure ; 0 SHU ; origine États-Unis ; plants de 50 à 70 cm ; Capsicum chinense ; extrait : « Le piment Habanada est une variété récente et originale, développée par le sélectionneur Michael Mazourek à l’université Cornell aux États-Unis . Son objectif : capturer l’arôme intense et fruité du Habanero sans aucune chaleur. Résultat : un piment zéro… »
+- [Habanada — Tummelsta Chili](https://tummelstachili.com/capsicum-chinense/habanada/) — Tummelsta Chili, Suède, anglais (site multilingue), fiche produit semencier-producteur
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : fiche « Habanada », « Chinense et baccatum sans piquant »
+  · Ce qu'on y prend : All habanero flavor without heat - scientifically developed for heat-sensitive flavor lovers! ; 100 SHU annoncés ; Capsicum chinense ; extrait : « Habanada represents a true breakthrough in chili breeding – a habanero that tastes exactly as it should but without any noticeable heat. The variety was developed in 2007 by Professor Michael Mazourek at Cornell University in New York and was officially released in 2014. »
+- [Habanada — Wikipédia (en)](https://en.wikipedia.org/wiki/Habanada) — Wikipédia, anglais, encyclopédie
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : fiche « Habanada », « Chinense et baccatum sans piquant »
+  · Ce qu'on y prend : résumé lu : « Habanada is a heatless variety of habanero pepper bred by the plant breeder Michael Mazourek at Cornell University. It keeps the floral, fruity aroma of the habanero but has effectively no pungency, and has been described as the first heatless habanero. »
