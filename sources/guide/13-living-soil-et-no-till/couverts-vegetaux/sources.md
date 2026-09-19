@@ -77,3 +77,10 @@ Fiche complète et tableau des verdicts dans `15-pleine-terre-et-sol/plantes-com
 - [Kahn 2010 — Intercropping for field production of peppers](https://doi.org/10.21273/HORTTECH.20.3.530) — *HortTechnology* 20(3) · © résumé lu · Niveau B
   · Ce qu'on y prend ici : « aucune recommandation générale ne peut être faite » pour l'intercropping du piment : chaque couple se juge sur sa preuve.
 
+
+- [Tarrant et al. 2024 — Between-bed management in organic plasticulture: weed control, soil health, yield tradeoffs](https://doi.org/10.3389/fsufs.2024.1276415) — *Front. Sustain. Food Syst.* 8 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : poivron −41 à −54 % avec un paillis vivant confiné entre les planches (eau et azote), 69 % des 13 études antérieures en perte ; retarder le semis du couvert, préférer graminées d'été aux trèfles.
+
+- [Hefner et al. 2026 — Rye mulch vs clover living mulch](https://doi.org/10.1007/s11104-026-08491-x) — *Plant and Soil* · © communiqué lu · Niveau A
+  · Ce qu'on y prend ici : seigle mort = rendements stables, trèfle vivant = baisse ; mécanismes : azote minéral, eau, sol plus froid — le point qui compte pour un piment.
+

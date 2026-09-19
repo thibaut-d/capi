@@ -53,13 +53,41 @@ git : `wsu-chalker-scott-myth-of-companion-plantings.pdf` (dans ce dossier).
 | **Thym** | **non démontré** (contre pucerons) | Ben Issa 2016 : le thym, la sarriette, la menthe poivrée et l'inule **n'ont pas modifié la performance des pucerons** ; Chalker-Scott : « les aromatiques comme *Mentha* ont eu peu ou pas d'effet » ; seul le thymol en huile essentielle agit (labo) | à garder pour la cuisine, pas comme protection |
 | **Capucine** « piège à pucerons » | folklore, non démontré | aucune étude contrôlée trouvée ; Hodgson 2016 : elle attire les pucerons plutôt que de les détourner | — |
 | **Maïs, aubergine en plante-piège** | prouvé au champ (Malaisie) | Hussein & Samad 1993 (cité) : moins d'*Aphis gossypii* et de virus sur piment | pleine terre, pas bac |
-| **Haricot / trèfle au pied du piment** | contre-productif en bac | SDSU 2023, Leslie 2024, Pfeiffer 2015 (lot 5) : compétition ; Hopcroft 2026 : abritent thrips | engrais vert **entre** deux cycles, oui ; **pendant**, non |
+| **Trèfle vivant sous / autour du piment** | contre-productif **tant que le piment s'installe** (semé avant ou avec le plant) ; non testé sous un buisson déjà établi | SDSU 2023 (−80 % de fruits « Fancy », même avec bande nue ou toile), Tarrant 2024 (**−41 à −54 % de rendement de poivron** avec le trèfle seulement *entre* les planches paillées), Leslie 2024 (perte en année 1, nulle en année 2), Pfeiffer 2015 ; Hefner 2026 et Tarrant 2024 : mécanismes = azote minéral, eau, **sol plus froid** | engrais vert **entre** deux cycles, oui ; sous-semis **une fois le buisson vigoureux**, plausible mais sans preuve (c'est le conseil BuildASoil) |
 
 Règles générales retenues : (1) l'effet est **olfactif et de proximité** — au-delà de 1,5 m il n'y a
 plus rien, ce qui rend le compagnonnage plus pertinent en bac qu'au jardin ; (2) il ralentit une
 colonisation, il ne guérit pas une infestation ; (3) la diversité en soi (polyculture) est le seul
 effet général documenté (Chalker-Scott, Hodgson) ; (4) « aucune recommandation générale ne peut
 être faite » pour l'intercropping du piment (Kahn 2010) — chaque couple se juge sur sa preuve.
+
+### Trèfle contre buisson de piment : ce que les essais mesurent vraiment
+
+Objection légitime du propriétaire : « de la compétition entre des trèfles et un buisson de piment ? »
+Réponse honnête : aucune étude ne compare un trèfle semé sous un piment adulte. Ce qui est mesuré,
+c'est toujours **un jeune plant transplanté dans (ou à côté d') un trèfle déjà vigoureux**, et là
+la perte est lourde et répétée — et elle ne vient pas seulement des racines qui se touchent :
+Tarrant 2024 perd 41-54 % de poivron avec le trèfle confiné *entre* des planches paillées de
+plastique, par **eau** (humidité du sol plus basse) et **azote** (moins d'azote foliaire) ; Hefner
+2026 ajoute le **sol plus froid** sous trèfle, ce qui compte pour un piment qui veut du sol chaud
+jusqu'en juin. Trois choses en découlent pour le guide : (1) le piment est lent et petit pendant
+six semaines (Weaver & Bruner 1927 : 38 cm de racines à 24 jours, contre un trèfle qui couvre déjà
+tout), c'est là que tout se joue ; (2) l'azote du trèfle n'arrive au piment qu'une fois le trèfle
+coupé et décomposé, pas pendant qu'il vit ; (3) en bac, le volume d'eau et d'azote est fini, donc
+la compétition est plus nette qu'au champ, pas moins. Le sous-semis tardif sous un buisson établi,
+fauché régulièrement, est plausible (Tarrant 2024 propose justement « retarder l'établissement du
+paillis vivant » ; BuildASoil vend son mélange avec la même consigne) — mais c'est une hypothèse
+raisonnable, pas un résultat.
+
+- [Tarrant, Brainard, Tiemann & Hayden 2024 — Weed control, soil health, and yield tradeoffs of between-bed management strategies in organic plasticulture vegetable production](https://doi.org/10.3389/fsufs.2024.1276415) — *Frontiers in Sustainable Food Systems* 8:1276415, Michigan State University, anglais, étude ★★★ · Niveau A (deux ans, poivron et courge)
+  · Droits : **réutilisable** (CC BY 4.0, Frontiers)
+  · Pages : « Plantes compagnes », 13-couverts végétaux, 13-chop and drop, 24-pucerons (non)
+  · Ce qu'on y prend : sur 13 études antérieures comparant paillis vivant et binage entre planches plastiquées, **les rendements de légumes baissent dans 69 % des cas** ; ici **poivron −41 à −54 % en 2017** avec le paillis vivant entre les planches (courge indemne), corrélé à une humidité du sol plus basse, moins d'azote foliaire et à la biomasse trèfle + adventices ; pistes : retarder le semis du paillis vivant, garder une période nue critique, préférer les graminées annuelles d'été aux trèfles et aux graminées d'hiver.
+
+- [Hefner et al. 2026 — Rye mulch vs clover living mulch in vegetable production](https://doi.org/10.1007/s11104-026-08491-x) — *Plant and Soil*, Leibniz-Institut für Gemüse- und Zierpflanzenbau (IGZ, Allemagne), anglais, étude ★★★ · Niveau A · lu via le [communiqué phys.org](https://phys.org/news/2026-04-rye-mulch-stabilizes-vegetable-yields.html) (article Springer non ouvert au robot)
+  · Droits : © Springer — **inspiration seule** (communiqué lu)
+  · Pages : « Plantes compagnes », 13-couverts végétaux, 13-paillage nutritif
+  · Ce qu'on y prend : chou et céleri-rave ; strip-till + **paillis de seigle mort = rendements stables**, **paillis vivant de trèfle = rendements en baisse significative** ; trois mécanismes nommés : **moins d'azote minéral, bilan hydrique modifié, sol plus froid** ; « les systèmes à paillis vivant ne s'évaluent pas indépendamment du site et du système ». Le couvert mort (seigle, vesce couchée de Campiglia 2012) fait ce que le couvert vivant promet, sans le prix.
 
 ### Le cadre : ce qui est mythe et pourquoi
 
