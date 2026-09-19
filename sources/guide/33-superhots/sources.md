@@ -127,3 +127,132 @@ des superhots eux-mêmes sont dans `varietes/sources.md` § « Superhots ».
 - Une source française grand public sur les défis (au-delà de l'ANSES et de Futura, déjà cités en 22).
 - Une mesure HPLC publiée pour T-Rex, 7 Pot Bubblegum, Chocolate Bhutlah : à ce jour, chiffres vendeurs seulement.
 - La chronologie « YouTube » elle-même (dates des vagues de défis, chaînes) : le catalogue des créateurs (`docs/content/creators-catalogue.md`) pourra la fournir.
+
+## Études, mesures de laboratoire et certifications (seconde campagne, 2026-09-19)
+
+Ce qu'on cherchait : des chiffres SHU **mesurés** (HPLC, laboratoire nommé, essai répliqué) et
+les certifications Guinness, pour distinguer dans les fiches « mesuré » de « annoncé ». Toutes les
+URL ci-dessous ont été ouvertes et lues ; un PDF est enregistré dans ce dossier (hors git).
+
+### Ce qu'on retient en plus
+
+- **Le seul essai répliqué publié sur Bhut Jolokia** (NMSU, Las Cruces, 2005, 5 répétitions,
+  25 fruits mûrs sur ≥ 10 plants par répétition, HPLC, ppm × 16) : **1 001 304 SHU** ; dans le même
+  essai, Red Savina ne fait que **248 556** (contre 577 000 revendiqués, jamais vérifiés) et
+  l'habanero orange 357 729. Deux laboratoires commerciaux ont confirmé (927 199 et 879 953 SHU) —
+  un même lot varie déjà de 10 % d'un laboratoire à l'autre.
+- **Le seul essai répliqué publié sur les superhots** (NMSU 2012) donne des **moyennes** :
+  Trinidad Moruga Scorpion > 1,2 M · Chocolate 7-pot ≈ 1,17 M · 7-pot > 1,06 M · Trinidad Scorpion
+  ≈ 1,03 M · Bhut Jolokia ≈ 1,02 M ; deux plants individuels de Moruga ont dépassé 2 M. C'est la
+  différence entre un record (le meilleur fruit) et une moyenne (ce qu'on récolte).
+- **Pourquoi un superhot est superhot** (NMSU 2015) : des vésicules à capsaïcinoïdes apparaissent
+  aussi sur la paroi interne du fruit, pas seulement sur le placenta — « une mutation jamais vue
+  chez les piments sauvages » (Bosland).
+- **Carolina Reaper = la teneur la plus élevée** parmi 21 cultivars dosés en Slovénie (Zamljen
+  2021, 7 334 mg/100 g MS), devant Bhut Jolokia ; les *chinense* font 3,5 à 5 fois plus que les
+  *annuum* et *baccatum*.
+- **Les chiffres bougent aussi par la méthode** : ASTA 21.3 (ppm × 16) ; variation « d'un facteur
+  10 ou plus » au sein d'une variété selon lignée, climat, sol ; jusqu'à ± 50 % entre laboratoires ;
+  correction du facteur de réponse annoncée par l'ASTA en 2026 (− 5,6 à 5,8 % sur tous les SHU).
+- **Guinness** : Red Savina 1994–2006 (chiffre jamais vérifié) → Bhut Jolokia 2007 → Infinity
+  (deux semaines, février 2011, 1 067 286, Warwick Crop Centre, critiqué : un seul test, lignée non
+  stabilisée) → Naga Viper (2011, 1 382 118, hybride triple instable) → Butch T (1er mars 2011,
+  1 463 700) → Carolina Reaper (2013, 1 569 300 ; recertifié 2017 à 1 641 183) → Pepper X (16 octobre
+  2023, 2 693 000, Winthrop University, quatre années d'échantillons). Guinness a reçu 25 candidatures
+  entre 2007 et 2012.
+- **Deuxième cas de RCVS, chez un enfant** : garçon de 15 ans en bonne santé, un Reaper mangé par
+  défi, deux jours plus tard céphalée « la pire de sa vie » à l'entraînement de football, **infarctus
+  cérébelleux** à l'IRM, rétrécissements artériels multiples ; guéri sans séquelle à trois mois
+  (Radiology Case Reports, 2020). À mettre en tête de « Le défi du piment : pourquoi on dit non ».
+
+### Études
+
+- [‘Bhut Jolokia’—The World’s Hottest Known Chile Pepper is a Putative Naturally Occurring Interspecific Hybrid](https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-bhutjolokiahortsciart_0.pdf) — Bosland & Baral, *HortScience* 42(2):222–224, 2007, anglais, étude (copie PDF hébergée par UC Davis ASI ; page ASHS en 403)
+  · Droits : **inspiration seule** (© ASHS)
+  · Fichier : `bosland-baral-2007-bhut-jolokia-hortscience.pdf` (dans ce dossier, hors git ; texte extrait et lu)
+  · Pages : « Qu'est-ce qu'un superhot ? », « La course au record », « Pourquoi le chiffre SHU d'un superhot est toujours flou », fiche « bhut-jolokia »
+  · Ce qu'on y prend : protocole (Leyendecker, 2005, blocs aléatoires, 5 répétitions, 25 fruits sur ≥ 10 plants, séchage, HPLC méthode courte de Collins 1995, ppm × 16) ; **Bhut Jolokia 1 001 304 SHU, Red Savina 248 556, habanero orange 357 729** ; validation par Southwest Bio-Labs (927 199) et Ag-Biotech (879 953) ; graine reçue en 2001, plusieurs années pour avoir assez de semences (mauvaise nouaison) ; RAPD : *C. chinense* avec introgression de *C. frutescens*.
+
+- [World's Hottest Chile Pepper Discovered](https://www.sciencedaily.com/releases/2007/10/071026162420.htm) — ScienceDaily, communiqué NMSU du 28 octobre 2007, anglais
+  · Droits : **inspiration seule** (© ScienceDaily / NMSU)
+  · Pages : « La course au record »
+  · Ce qu'on y prend : annonce de la reconnaissance Guinness, « one million SHU » contre 577 000 pour Red Savina, citations de Bosland (« you give up the ghost when you eat it »).
+
+- [‘Trinidad Moruga Scorpion’ Pepper is the World’s Hottest Measured Chile Pepper at More Than Two Million Scoville Heat Units](https://www.growingproduce.com/vegetables/the-hottest-pepper-on-earth/) — Bosland, Coon & Reeves, *HortTechnology* 22(4):534–538, 2012, DOI 10.21273/HORTTECH.22.4.534 ; lu à travers l'article de Growing Produce (15 février 2012) qui reprend les résultats, la page ASHS étant en 403
+  · Droits : **inspiration seule** (© Meister Media / ASHS)
+  · Pages : « Les superhots qui comptent », « Pourquoi le chiffre SHU d'un superhot est toujours flou », fiches « trinidad-moruga-scorpion », « 7-pot », « bhut-jolokia »
+  · Ce qu'on y prend : cinq variétés en essai répliqué à Las Cruces ; **moyennes** Moruga > 1,2 M, Chocolate 7-pot ≈ 1,17 M, 7-pot > 1,06 M, Trinidad Scorpion ≈ 1,03 M, Bhut Jolokia ≈ 1,02 M ; **deux plants de Moruga > 2 M** (première confirmation au-dessus de deux millions) ; fruits mûrs pris au hasard sur plusieurs plants, séchés, broyés ; « établir la moyenne des superhots, ce qui n'avait jamais été fait scientifiquement » (Bosland).
+
+- [Novel Formation of Ectopic (Nonplacental) Capsaicinoid Secreting Vesicles on Fruit Walls Explains the Morphological Mechanism for Super-hot Chile Peppers](https://www.labmanager.com/researchers-investigate-how-super-hot-peppers-pack-their-powerful-punch-10538) — Bosland, Coon & Cooke, *J. Amer. Soc. Hort. Sci.* 140(3):253–256, 2015 ; lu à travers l'article de Lab Manager (2016) qui rapporte l'étude (ResearchGate et Eurekamag en 403)
+  · Droits : **inspiration seule** (© Lab Manager / ASHS)
+  · Pages : « Qu'est-ce qu'un superhot ? », « Où se trouve la capsaïcine ? »
+  · Ce qu'on y prend : en microscopie à fluorescence, un jalapeño ne « brille » que sur le placenta, les superhots (Trinidad Moruga Scorpion) sur toute la paroi interne du fruit ; vésicules accessoires sur le péricarpe = mécanisme morphologique du million de SHU ; « une mutation génétique, jamais vue chez les piments sauvages ».
+
+- [Influence of intra and inter species variation in chilies (Capsicum spp.) on metabolite composition of three fruit segments](https://pmc.ncbi.nlm.nih.gov/articles/PMC7925605/) — Zamljen, Jakopič, Hudina, Veberič & Slatnar, *Scientific Reports*, 2 mars 2021, anglais, étude
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Les superhots qui comptent », « Une graine de superhot pique déjà », « Cultiver un superhot : ce qui change », fiches « carolina-reaper », « bhut-jolokia », « naga-morich », « 7-pot-primo »
+  · Ce qu'on y prend : 21 cultivars de 4 espèces dont 7 superhots (Carolina Reaper, Bhut Jolokia, Borg 9, 7 Pot Primo Yellow, Naga Morich, Moruga Scorpion Yellow, Jay's Scorpion Peach) ; **Carolina Reaper = teneur totale la plus élevée, 7 334 mg/100 g MS** ; *chinense* 3,5 à 5 fois plus riches que *annuum* et *baccatum* ; placenta > péricarpe > graines dans toutes les espèces ; graines = 35–50 % de matière sèche (elles retiennent ce qui les enduit).
+
+- [An unusual cause of thunderclap headache after eating the hottest pepper in the world – “The Carolina Reaper”](https://pmc.ncbi.nlm.nih.gov/articles/PMC5893965/) — Boddhula, Boddhula, Gunasekaran & Bischof, *BMJ Case Reports*, 9 avril 2018, DOI 10.1136/bcr-2017-224085 (PubMed 29632122), anglais, cas clinique
+  · Droits : **inspiration seule** (© BMJ Publishing Group 2018, pas d'usage commercial)
+  · Pages : « Le défi du piment : pourquoi on dit non »
+  · Ce qu'on y prend : homme de 34 ans sans antécédent, un Reaper en concours, hauts-le-cœur puis douleur nucale et occipitale, céphalées en coup de tonnerre répétées ; angio-scanner : rétrécissements multifocaux (carotide interne, cérébrales moyennes et postérieures) ; résolution complète à cinq semaines ; premier cas de RCVS attribué à un piment.
+
+- [Fear the reaper: reversible cerebrovascular vasoconstriction syndrome after hot pepper ingestion](https://pmc.ncbi.nlm.nih.gov/articles/PMC7136587/) — Taylor, Kelly & Nichols, *Radiology Case Reports* 15(6):641–643, 2020, DOI 10.1016/j.radcr.2020.02.025 (PubMed 32280392), anglais, cas clinique
+  · Droits : **réutilisable sans modification ni usage commercial** (CC BY-NC-ND)
+  · Pages : « Le défi du piment : pourquoi on dit non », « Piments forts et enfants »
+  · Ce qu'on y prend : **garçon de 15 ans** en bonne santé, un Carolina Reaper mangé par défi ; deux jours plus tard, céphalée « en bande, la pire de sa vie » à l'entraînement, vomissements, tension jusqu'à 199/98 ; IRM : **infarctus cérébelleux droit** et œdème cortical frontal, angio-IRM : rétrécissements segmentaires multiples (RCVS) ; guéri sans séquelle à trois mois. Les auteurs demandent d'évoquer le RCVS devant toute céphalée sévère après un piment « ultra-fort ».
+
+- [Esophageal Rupture After Ghost Pepper Ingestion](https://doi.org/10.1016/j.jemermed.2016.05.061) — Arens et al., *The Journal of Emergency Medicine*, 2016, DOI 10.1016/j.jemermed.2016.05.061 (PubMed 27693067), anglais, cas clinique (résumé lu via PubMed ; texte intégral payant)
+  · Droits : **inspiration seule** (© Elsevier)
+  · Pages : « Le défi du piment : pourquoi on dit non »
+  · Ce qu'on y prend : homme de 47 ans, concours au Ghost pepper, vomissements violents puis douleur thoracique et abdominale ; syndrome de Boerhaave (rupture spontanée de l'œsophage) ; « à notre connaissance, aucun effet indésirable grave du Bhut Jolokia n'avait été rapporté » — première publication.
+
+### Certifications et méthode de mesure
+
+- [Pepper X dethrones Carolina Reaper as world’s hottest chilli pepper](https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706) — Guinness World Records, 16 octobre 2023, anglais, annonce officielle
+  · Droits : **inspiration seule** (© Guinness World Records Limited)
+  · Pages : « La course au record », « Les superhots qui comptent », fiche « pepper-x »
+  · Ce qu'on y prend : **2 693 000 SHU en moyenne**, calcul par Winthrop University (Caroline du Sud) sur des spécimens de quatre années ; Ed Currie, PuckerButt ; Reaper précédent à 1,64 M ; « ce ne sont pas les graines qui piquent, la capsaïcine est dans le placenta ». C'est la seule page Guinness lisible : la page du record renvoie un gabarit vide.
+
+- [Hottest chili pepper](https://en.wikipedia.org/wiki/Hottest_chili_pepper) — Wikipédia (anglais), encyclopédie
+  · Droits : **réutilisable** (CC BY-SA 4.0)
+  · Pages : « La course au record »
+  · Ce qu'on y prend : tableau des titulaires Guinness avec valeurs (Ghost 2007 1 001 000 · Infinity 2011 1 176 182 · Naga Viper 2011 1 382 000 · Butch T 2011 1 463 700 · Reaper 2013 1 569 300 · Pepper X 2023 2 693 000 ; Moruga 2012 1 200 000 jamais certifié) ; **25 candidatures reçues par Guinness entre 2007 et 2012** ; « scandales, accusations de triche, menaces de mort » — le contexte de la page sur les réseaux.
+
+- [Red Savina pepper](https://en.wikipedia.org/wiki/Red_Savina_pepper) — Wikipédia (anglais), encyclopédie
+  · Droits : **réutilisable** (CC BY-SA 4.0)
+  · Pages : « La course au record », « Pourquoi le chiffre SHU d'un superhot est toujours flou », fiche « red-savina »
+  · Ce qu'on y prend : record Guinness 1994–2006 sur un chiffre « upwards of 577 000 » **jamais vérifié officiellement** ; l'essai NMSU 2005 donne 248 556 en moyenne, ≈ 500 000 pour les meilleurs échantillons ; sélection Frank Garcia (GNS Spices, Walnut, Californie), méthode de sélection non publiée, protection PVP jusqu'en 2011.
+
+- [Infinity chili](https://en.wikipedia.org/wiki/Infinity_chili) — Wikipédia (anglais), encyclopédie
+  · Droits : **réutilisable** (CC BY-SA 4.0)
+  · Pages : « La course au record », « Pourquoi le chiffre SHU d'un superhot est toujours flou », fiche « infinity »
+  · Ce qu'on y prend : Nicholas Woods (Fire Foods, Royaume-Uni), 1 067 286 SHU mesurés par le Crop Centre de l'université de Warwick (mars 2010), record Guinness **deux semaines** en février 2011, détrôné le 1er mars 2011 par Butch T ; critique des chercheurs : un seul test ne fait pas un « plus fort du monde », cinq ans ne suffisent pas à stabiliser un cultivar.
+
+- [Naga Viper pepper](https://en.wikipedia.org/wiki/Naga_Viper_pepper) — Wikipédia (anglais), encyclopédie
+  · Droits : **réutilisable** (CC BY-SA 4.0)
+  · Pages : « La course au record », « Acheter des graines de superhot », fiche « naga-viper »
+  · Ce qu'on y prend : Gerald Fowler (Chilli Pepper Company, Cark, Cumbria), 1 382 118 SHU, record 2011 ; **hybride triple instable** Naga Morich × Bhut Jolokia × Trinidad Scorpion — l'exemple à donner pour « les graines d'un record ne redonnent pas le record ».
+
+- [Scoville scale](https://en.wikipedia.org/wiki/Scoville_scale) — Wikipédia (anglais), encyclopédie *(déjà citée en 27 ; relue pour la méthode)*
+  · Droits : **réutilisable** (CC BY-SA 4.0)
+  · Pages : « Pourquoi le chiffre SHU d'un superhot est toujours flou », « Scoville et HPLC »
+  · Ce qu'on y prend : conversion HPLC → SHU par **ppm × 16** (norme ASTA 1985 ; certains utilisent 15) ; « les valeurs de piquant d'un piment sont variables, d'un facteur 10 ou plus » (lignée, climat, humidité, sol) ; **jusqu'à ± 50 % entre laboratoires** ; le palais se désensibilise après quelques échantillons (limite de la méthode organoleptique).
+
+- [Rethinking Heat: An Accuracy Update to the Scoville Heat Units (SHU) Methodology (ASTA Method 21.3)](https://astaspice.org/resources/presentation-rethinking-heat-an-accuracy-update-to-the-scoville-heat-units-shu-methodology-asta-method-21-3) — American Spice Trade Association, présentation de Leonard Fong (Analytical Methods Subcommittee), réunion annuelle 2026, anglais
+  · Droits : **inspiration seule** (© ASTA)
+  · Pages : « Pourquoi le chiffre SHU d'un superhot est toujours flou », « Scoville et HPLC »
+  · Ce qu'on y prend : la méthode 21.3 (HPLC) est la référence de l'industrie ; correction du facteur de réponse de la capsaïcine qui **abaisse tous les SHU d'environ 5,6 à 5,8 %**, adoption étalée sur cinq ans — même « mesuré », un chiffre dépend de la version de la méthode.
+
+- [Method — Southwest Bio-Labs Scoville Heat](https://scovilleheatlab.com/method) — Southwest Bio-Labs (Las Cruces, Nouveau-Mexique), anglais, page de méthode d'un laboratoire commercial
+  · Droits : **inspiration seule** (© 2018 Southwest Bio-Labs)
+  · Pages : « Pourquoi le chiffre SHU d'un superhot est toujours flou », « Scoville et HPLC »
+  · Ce qu'on y prend : HPLC selon ASTA 21.3, broyage/purée, extraction, dosage des trois capsaïcinoïdes majeurs, doublons et échantillons de contrôle, essais d'aptitude trimestriels ASTA — c'est l'un des deux laboratoires qui ont validé le Bhut Jolokia en 2007.
+
+### Sources tentées sans succès (seconde campagne)
+
+- ASHS (journals.ashs.org) : HortScience 2007 et HortTechnology 2012 en 403 — les deux articles sont lus via le PDF UC Davis et Growing Produce.
+- ScienceDirect : Lozada, Coon, Guzman & Bosland 2021, « Heat profiles of 'superhot' and New Mexican type chile peppers », *Scientia Horticulturae* 283:110088 — 403 ; d'après le résumé indexé, HPLC sur Bhut Jolokia, Carolina Reaper, Trinidad Scorpion et Trinidad Moruga Scorpion, avec l'idée d'utiliser la teneur en capsaïcinoïdes comme marqueur taxonomique des superhots ; **valeurs non lues, à retenter** (c'est la seule mesure universitaire publiée du Reaper).
+- ResearchGate, Eurekamag, Semantic Scholar (page vide), Farm Progress, CNN (451), Nature (redirection), PubMed (bandeau cookies) — contournés par PMC, Growing Produce, Lab Manager, Wikipédia.
+- O'Hara 2025, « Note on pepper pungency and environmental stress », *JSFA Reports* (Wiley) — 403 ; à retenter pour « Stress et piquant ».
