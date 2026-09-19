@@ -255,3 +255,50 @@ qu'un « 4 » veuille dire la même chose sur toutes les fiches. Premier axe : `
 - Faut-il un score « goût » différent pour le fruit frais et pour le produit séché (Urfa, Aleppo,
   Senise : la réputation vient du procédé) ? Proposition : un descripteur `dried` sur l'observation,
   et l'écran qui dit « réputé séché ».
+
+---
+
+## Chantier 4 — Normaliser les autres axes comme le goût
+
+**But.** Chaque score affiché (précocité, productivité, facilité, petit pot, taille) sort d'un fichier
+de preuves et d'une règle publique, avec un grade A-E et une réserve, comme `scores.taste`
+(chantier 3). Aucun score saisi à la main, sur aucun axe. Décision du propriétaire du 2026-09-19 :
+à faire **après** la passe de données sur le goût ; le goût sert de gabarit et ses seuils seront
+revus une fois après la première passe Reddit.
+
+**Décisions prises.**
+- Même architecture par axe : `docs/content/<axe>-evidence.json` (observations typées, sources,
+  règles, ancres), `scripts/build-<axe>-scores.mjs`, `<axe>-notes.md`, bloc `evidence.<axe>` sur la
+  fiche ; le validateur refuse un score qui diffère du fichier généré.
+- Rien n'est refusé pour imprécision : le script classe précis / vague, le vague compte pour la
+  présence, pas pour l'excellence.
+- Force : pas d'axe de preuves, la fourchette SHU affichée suffit (décision 2026-09-19).
+- Codex n'intervient que pour Reddit et les images ; la collecte est faite par Claude Code.
+
+**Axes à traiter, et ce qui existe déjà.**
+1. [ ] **Précocité** (`earliness`) — le plus objectif : jours à maturité depuis semis ou repiquage,
+   avec la base (semis / repiquage / floraison) toujours dite ; sources : essais AAS et RHS,
+   semenciers (chiffres à confronter entre eux), observations de cultivateurs datées. Des chiffres
+   sont déjà dans les `sources.md` (Hungarian Hot Wax 58-83 j, QuickFire 65 j, Pot-a-Peño 45-65 j).
+2. [ ] **Taille** (`pruningTolerance`, à transformer en score) — « peut-on tailler ce piment, et
+   produit-il encore après ? » : l'axe de preuves existe déjà
+   ([compact-pruning-evidence.json](docs/content/compact-pruning-evidence.json),
+   [compact-pruning-notes.md](docs/content/compact-pruning-notes.md) : `heightHeldCm`, `heightLever`,
+   `fruitAfterPruning`) ; il manque la règle qui en dérive un score et la distinction « tient sans
+   taille » / « supporte la taille » / « produit après taille ».
+3. [ ] **Petit pot** (`smallContainer`) — en partie dérivable de la taille et de `heightCm` ; preuves
+   propres : fruits mûrs obtenus en pot ≤ N litres (observations fenêtre et taille compacte en ont
+   déjà : volume de pot dans `window-production-evidence.json`).
+4. [ ] **Productivité** — rarement chiffrée hors essais (RHS « lot of fruit for the size of plant »,
+   AAS, manuel MoA 360 kg/semaine/0,4 ha) ; définir l'unité (fruits par plant, kg par plant, ou
+   relatif à la taille du plant) avant de collecter.
+5. [ ] **Facilité** — le plus subjectif ; à construire à partir des autres axes (froid, saison courte,
+   maladies, exigence lumineuse, taille) plus des témoignages « facile / capricieux », jamais d'une
+   opinion isolée.
+
+**Étapes.**
+1. [ ] Finir la passe de données goût (chantier 3, étapes 4-6) et revoir ses seuils une fois.
+2. [ ] Généraliser le script : un moteur commun (validation, grade, ancres, tableau généré) et une
+   règle par axe, plutôt que cinq copies.
+3. [ ] Un axe à la fois, dans l'ordre ci-dessus : définition en une phrase, types de sources,
+   règle, ancres, puis collecte.

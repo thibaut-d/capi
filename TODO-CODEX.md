@@ -2,7 +2,9 @@
 
 Point d'entrée unique pour Codex. Deux chantiers, parce que Codex a deux capacités que Claude Code
 n'a pas ici : **générer des images** et **lire Reddit** (Reddit bloque les robots d'Anthropic, pas
-ceux d'OpenAI — vérifié par le propriétaire le 2026-09-19).
+ceux d'OpenAI — vérifié par le propriétaire le 2026-09-19). **Rien d'autre** : les crédits Codex sont
+rares, toute lecture hors Reddit (Wikipédia, sites spécialisés, forums ouverts) est faite par Claude
+Code (décision du propriétaire, 2026-09-19).
 
 Règles communes ([AGENTS.md](AGENTS.md)) : `git status` avant de commiter, `git add` explicite de ses
 fichiers, jamais `git add -A` ; les décisions vont dans le document d'autorité concerné ; on ne
