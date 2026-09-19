@@ -912,3 +912,7 @@ créateurs ne sont cités que pour la localisation.
   · Droits : **inspiration seule**
   · Ce qu'on y prend : pas de localisation publiée sur la page d'accueil.
 - Non ouverts (sites sans adresse ou inaccessibles) : The Chilli Factory (pages about/contact sans adresse), Pepper Geek (« apartment closet » seulement), Khang Starr, Tummelsta.
+
+- [Habanada — Wikipédia EN](https://en.wikipedia.org/wiki/Habanada) ★ · Niveau E · **réutilisable** (CC BY-SA 4.0) — Michael Mazourek, Cornell ; mutation de champ sans piquant venue du Nouveau-Mexique, sélection ≈ 2001-2015. Pages : fiche Habanada, breeders-geography.json (cornell).
+- [Black Pearl : beauty with a bite — USDA ARS (2006)](https://www.ars.usda.gov/news-events/news/research-news/2006/black-pearl-beauty-with-a-bite/) ★★ · Niveau B · **réutilisable** (domaine public, œuvre fédérale) — John Stommel et Robert Griesbach, Beltsville (Maryland), lauréat All-America Selections 2006 ; partenariat PanAmerican Seed (Elburn, Illinois). Pages : fiche Black Pearl, breeders-geography.json (usda-ars-beltsville, panamerican).
+- [Fatalii — Wikipédia EN](https://en.wikipedia.org/wiki/Fatalii) ★ · Niveau E · **réutilisable** (CC BY-SA 4.0) — « thought to have developed in Central Africa ». Pages : fiche Fatalii (origine régionale).
