@@ -91,6 +91,25 @@ fruitées montent à maturité) — sources dans `sources/guide/varietes/sources
    affiché avec le score, jamais séparément.
 5. **`why`** assemblé (« 4 — Très bon · cahier des charges officiel (EUR-Lex) · patrimoine (Slow
    Food) »), jamais rédigé.
+6. **Forme goûtée** (`form` sur l'observation : `fresh` cru mûr · `green` cueilli vert · `dried` ·
+   `cooked` · `unspecified`) : si la majorité des avis positifs indépendants portent sur du séché ou
+   du cuisiné, la réserve dit **« réputé séché, pas cru »** (Urfa, Aleppo, Espelette, Senise) ou
+   « réputé cuisiné » (Piquillo, Poblano, Jimmy Nardello frit). Décision 2026-09-19 : un jardinier
+   qui croque un Urfa frais doit savoir pourquoi il ne retrouve pas la note.
+7. **Vert ou mûr** : même champ (`green`). Les notes vertes baissent et les fruitées montent à
+   maturité (Wu et al. 2026) ; conseil générique de fiche : « pour le goût, cueillir mûr », sauf
+   variétés réputées vertes (Padrón, jalapeño, Pot-a-Peño).
+8. **Selon la forme** (`variant` sur l'observation : couleur, lignée, accession) : deux avis de
+   polarité opposée, ou aux descripteurs sans recouvrement, sur des formes différentes → la réserve
+   dit **« profil différent selon la forme (rouge / jaune) »**, jamais une moyenne. Cas fondateurs :
+   ají limo (rouge végétal-herbacé pour le panel INIA, jaune citronné pour les vendeurs), Aji Mango
+   (sélection instable : forme pêche « schlechter Geschmack », forme longue « mittel ausgeprägtes
+   Aroma »).
+9. **Filiation** (`lineageFallbacks`) : une fiche sans observation peut afficher le score d'un
+   proche parent, marqué `estimated: true`, label « Estimé — … », réserve « score hérité de X ».
+   Décision 2026-09-19 : oui pour les rocotos (espèce homogène : Mini Red, Montúfar, Orange CAP 867,
+   Turbo Pube héritent de rocoto-canario), **non pour un « profil baccatum » global** (trop
+   hétérogène). Le fallback disparaît dès que la fiche a une observation à elle.
 
 Un 4 A (Espelette) et un 3 C (Bahamian Goat) ne se ressemblent plus : le grade s'affiche à côté
 des pictos, petit, comme ⌂ B pour la fenêtre.
@@ -127,50 +146,54 @@ du plafond.
 
 _Généré par `scripts/build-taste-scores.mjs` le 2026-09-19 — ne pas éditer._
 
-| Fiche | Grade | Score | Label | Éditeurs indép. | Descripteurs | Réserve | Il manque |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| aji-amarillo | A | 4 | Très bon | 2 | sweet, fruity, vegetal, tropical, smoky | — | 1 éditeur(s) indépendant(s) de plus pour +1 |
-| aji-charapita | A | 5 | Exceptionnel | 3 | apple, fruity, vegetal, citrus | — | — |
-| aji-limo | A | 4 | Très bon | 2 | citrus, vegetal, herbal, fruity | — | 1 éditeur(s) indépendant(s) de plus pour +1 |
-| aji-mango | C | 2 | Correct | 1 (−1) | sweet, fruity, tropical, citrus | une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
-| aleppo-halaby | B | 4 | Très bon | 2 | fruity, cumin, tomato | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus pour +1 |
-| apache | D | 2 | Correct | 0 | — | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
-| bahamian-goat | C | 3 | Bon | 1 | fruity, citrus, floral | une seule source indépendante (Pepper Geek) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
-| bhut-jolokia | C | 3 | Bon | 1 | — | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
-| biquinho-yellow | C | 3 | Bon | 1 | sweet | une seule source indépendante (Embrapa Hortaliças) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
-| bishops-crown | D | 2 | Correct | 0 | sweet, apple | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus pour +1 |
-| black-pearl | C | 2 | Correct | 1 (−1) | sweet, citrus | une seule source indépendante (PepperScale) ; pas de panel ni d'appellation ; avis négatif : Illinois Country Living (L. A. Jackson, 2014) | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
-| carolina-reaper | C | 3 | Bon | 1 | fruity, sweet | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
-| cayenne | E | — | non noté | 0 | — | aucune source indépendante lue : non noté | signal O ou S ; descripteurs aromatiques |
-| chiltepin | B | 4 | Très bon | 2 | smoky | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus pour +1 |
-| corno-di-toro | D | 2 | Correct | 0 | sweet | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus pour +1 |
-| cumari-do-para | D | 2 | Correct | 0 | — | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
-| datil | B | 4 | Très bon | 2 | sweet, fruity | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus pour +1 |
-| diavolicchio-calabrese | B | 3 | Bon | 2 | fruity, smoky | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus pour +1 |
-| espelette-gorria | A | 5 | Exceptionnel | 3 | fruity, smoky, hay, sweet, berry | — | — |
-| fatalii | C | 3 | Bon | 1 | fruity, citrus | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
-| fish-pepper | C | 3 | Bon | 1 | — | une seule source indépendante (Slow Food Foundation (Ark of Taste)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
-| habanero-chocolate | C | 3 | Bon | 1 | fruity, sweet, earthy, smoky | une seule source indépendante (PepperScale) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
-| habanero-mellow | D | 2 | Correct | 0 | — | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
-| habanero-orange | A | 4 | Très bon | 2 | floral, fruity, citrus | — | 1 éditeur(s) indépendant(s) de plus pour +1 |
-| jalapeno | B | 4 | Très bon | 2 | vegetal, sweet | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus pour +1 |
-| jalapeno-pot-a-peno | C | 3 | Bon | 1 | sweet | une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
-| jimmy-nardello | B | 4 | Très bon | 3 | sweet, fruity, smoky | 3 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; un signal O ou S pour 5 |
-| lemon-drop-aji-limon | C | 3 | Bon | 1 | citrus | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
-| malagueta | C | 3 | Bon | 1 | — | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
-| numex-twilight | C | 1 | Pour le piquant | 0 (−1) | — | un seul avis indépendant, négatif (Spicy Exchange) | signal O ou S ; descripteurs aromatiques |
-| peperone-di-senise | C | 3 | Bon | 1 | sweet | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
-| pimiento-de-padron | A | 4 | Très bon | 1 | sweet | un seul éditeur indépendant (EUR-Lex (document unique AOP)), même s'il est de premier rang | 2 éditeur(s) indépendant(s) de plus pour +1 |
-| piquillo-de-lodosa | A | 4 | Très bon | 2 | sweet, smoky | — | 1 éditeur(s) indépendant(s) de plus pour +1 |
-| poblano-ancho | C | 3 | Bon | 1 | earthy | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
-| prairie-fire | E | — | non noté | 0 | — | aucune source indépendante lue : non noté | signal O ou S ; descripteurs aromatiques |
-| quickfire | C | 3 | Bon | 1 | — | une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
-| rocoto-canario | A | 4 | Très bon | 2 | cucumber, sweet, vegetal | — | 1 éditeur(s) indépendant(s) de plus pour +1 |
-| scotch-bonnet | C | 3 | Bon | 1 | sweet, fruity, citrus, smoky | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
-| serrano | C | 3 | Bon | 1 | — | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
-| sugar-rush-peach | C | 3 | Bon | 1 | sweet, fruity, vegetal, tropical | une seule source indépendante (Pepper Geek) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
-| trinidad-perfume | C | 3 | Bon | 1 | citrus, smoky, tropical, melon | une seule source indépendante (Chili Pepper Madness) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
-| urfa-biber | C | 3 | Bon | 1 | smoky, raisin, chocolate, sweet | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| Fiche | Grade | Score | Label | Éditeurs indép. | Forme | Descripteurs | Réserve | Il manque |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| aji-amarillo | A | 4 | Très bon | 2 | — | sweet, fruity, vegetal, tropical, smoky | — | 1 éditeur(s) indépendant(s) de plus pour +1 |
+| aji-charapita | A | 5 | Exceptionnel | 3 | — | apple, fruity, vegetal, citrus | — | — |
+| aji-limo | A | 4 | Très bon | 2 | — | citrus, vegetal, herbal, fruity | profil différent selon la forme (toutes couleurs / rouge (accession 20-ICA) / jaune) | 1 éditeur(s) indépendant(s) de plus pour +1 |
+| aji-mango | C | 2 | Correct | 1 (−1) | — | sweet, fruity, tropical, citrus | une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; profil différent selon la forme (forme pêche, courte / forme longue, plus piquante) | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| aleppo-halaby | B | 4 | Très bon | 2 | dried | fruity, cumin, tomato | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé séché, pas cru | signal O ou S ; 1 éditeur(s) indépendant(s) de plus pour +1 |
+| apache | D | 2 | Correct | 0 | — | — | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
+| bahamian-goat | C | 3 | Bon | 1 | — | fruity, citrus, floral | une seule source indépendante (Pepper Geek) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| bhut-jolokia | C | 3 | Bon | 1 | cooked | — | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
+| biquinho-yellow | C | 3 | Bon | 1 | — | sweet | une seule source indépendante (Embrapa Hortaliças) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| bishops-crown | D | 2 | Correct | 0 | — | sweet, apple | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus pour +1 |
+| black-pearl | C | 2 | Correct | 1 (−1) | — | sweet, citrus | une seule source indépendante (PepperScale) ; pas de panel ni d'appellation ; avis négatif : Illinois Country Living (L. A. Jackson, 2014) | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| carolina-reaper | C | 3 | Bon | 1 | — | fruity, sweet | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| cayenne | E | — | non noté | 0 | — | — | aucune source indépendante lue : non noté | signal O ou S ; descripteurs aromatiques |
+| chiltepin | B | 4 | Très bon | 2 | — | smoky | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus pour +1 |
+| corno-di-toro | D | 2 | Correct | 0 | — | sweet | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus pour +1 |
+| cumari-do-para | D | 2 | Correct | 0 | — | — | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
+| datil | B | 4 | Très bon | 2 | — | sweet, fruity | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus pour +1 |
+| diavolicchio-calabrese | B | 3 | Bon | 2 | — | fruity, smoky | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus pour +1 |
+| espelette-gorria | A | 5 | Exceptionnel | 3 | dried | fruity, smoky, hay, sweet, berry | réputé séché, pas cru | — |
+| fatalii | C | 3 | Bon | 1 | — | fruity, citrus | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| fish-pepper | C | 3 | Bon | 1 | — | — | une seule source indépendante (Slow Food Foundation (Ark of Taste)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
+| habanero-chocolate | C | 3 | Bon | 1 | — | fruity, sweet, earthy, smoky | une seule source indépendante (PepperScale) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| habanero-mellow | D | 2 | Correct | 0 | — | — | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
+| habanero-orange | A | 4 | Très bon | 2 | — | floral, fruity, citrus | — | 1 éditeur(s) indépendant(s) de plus pour +1 |
+| jalapeno | B | 4 | Très bon | 2 | — | vegetal, sweet | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus pour +1 |
+| jalapeno-pot-a-peno | C | 3 | Bon | 1 | — | sweet | une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| jimmy-nardello | B | 4 | Très bon | 3 | cooked | sweet, fruity, smoky | 3 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé cuisiné, pas cru | signal O ou S ; un signal O ou S pour 5 |
+| lemon-drop-aji-limon | C | 3 | Bon | 1 | — | citrus | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| malagueta | C | 3 | Bon | 1 | cooked | — | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
+| numex-twilight | C | 1 | Pour le piquant | 0 (−1) | — | — | un seul avis indépendant, négatif (Spicy Exchange) | signal O ou S ; descripteurs aromatiques |
+| peperone-di-senise | C | 3 | Bon | 1 | dried | sweet | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| pimiento-de-padron | A | 4 | Très bon | 1 | — | sweet | un seul éditeur indépendant (EUR-Lex (document unique AOP)), même s'il est de premier rang | 2 éditeur(s) indépendant(s) de plus pour +1 |
+| piquillo-de-lodosa | A | 4 | Très bon | 2 | cooked | sweet, smoky | réputé cuisiné, pas cru | 1 éditeur(s) indépendant(s) de plus pour +1 |
+| poblano-ancho | C | 3 | Bon | 1 | cooked | earthy | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| prairie-fire | E | — | non noté | 0 | — | — | aucune source indépendante lue : non noté | signal O ou S ; descripteurs aromatiques |
+| quickfire | C | 3 | Bon | 1 | — | — | une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
+| rocoto-canario | A | 4 | Très bon | 2 | — | cucumber, sweet, vegetal | — | 1 éditeur(s) indépendant(s) de plus pour +1 |
+| rocoto-mini-red *(estimé)* | A | 4 | Estimé — Très bon | 2 | — | cucumber, sweet, vegetal | aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
+| rocoto-montufar *(estimé)* | A | 4 | Estimé — Très bon | 2 | — | cucumber, sweet, vegetal | aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
+| rocoto-orange-cap-867 *(estimé)* | A | 4 | Estimé — Très bon | 2 | — | cucumber, sweet, vegetal | aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
+| rocoto-turbo-pube *(estimé)* | A | 4 | Estimé — Très bon | 2 | — | cucumber, sweet, vegetal | aucune source propre à cette fiche, score hérité de rocoto-canario | une observation propre à cette fiche |
+| scotch-bonnet | C | 3 | Bon | 1 | — | sweet, fruity, citrus, smoky | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| serrano | C | 3 | Bon | 1 | — | — | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 ; descripteurs aromatiques |
+| sugar-rush-peach | C | 3 | Bon | 1 | — | sweet, fruity, vegetal, tropical | une seule source indépendante (Pepper Geek) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| trinidad-perfume | C | 3 | Bon | 1 | cooked | citrus, smoky, tropical, melon | une seule source indépendante (Chili Pepper Madness) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
+| urfa-biber | C | 3 | Bon | 1 | dried | smoky, raisin, chocolate, sweet | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru | signal O ou S ; 2 éditeur(s) indépendant(s) de plus pour +1 |
 
 <!-- taste-scores:end -->
 
@@ -185,7 +208,72 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-09-19 — ne pas éditer
 | Charapita amarillo 26-Pucallpa | manzana 7, frutal 5, hierba 5, cítrico 4,5 ; dulce 1,5 | apple, fruity, vegetal, citrus | pomme verte plus qu'agrume ; charapita rojo (p. 123) plus plat |
 | Rocoto amarillo 45-Villa Rica | dulce 5, pimiento 5 ; frutal/hierba/manzana 4 | sweet, vegetal | le « concombre » de Wikipédia n'est pas un descripteur du panel |
 
-## 8. Ouvert
+## 8. Décisions du propriétaire hors périmètre (2026-09-19)
+
+- **Note personnelle de l'utilisateur** (« le catalogue dit 4, toi tu as mis 2 ») : hors MVP — pas
+  de communauté pour la faire vivre. À reprendre quand il y aura des utilisateurs.
+- **Force (`heat`)** : pas de pipeline de preuves séparé — la fourchette SHU affichée à côté du score
+  répond à la question ; le score de force est une tranche de `chili.scovilleShu` (dérivé, trivial).
+  La différence mesuré / annoncé (charapita 5 100 mesuré contre 50 000 annoncé) se dit dans les
+  détails, pas dans la note.
+
+## 9. Texte de la page « Comment sont calculées les notes des variétés ? »
+
+Rédigé le 2026-09-19 pour être publié tel quel dès qu'un écran existe (transparence : décision du
+propriétaire). Deux niveaux, comme toutes les pages.
+
+### Version courte (niveau 1, l'enfant)
+
+**La note de goût dit combien de gens sérieux ont goûté ce piment et l'ont aimé. Pas si toi tu
+l'aimeras.**
+
+- On ne note pas nous-mêmes. On cherche des gens qui ont goûté et qui ne vendent pas les graines :
+  un jury officiel, une appellation (AOP), une encyclopédie, un site spécialisé, un jardinier qui
+  raconte.
+- Chaque source lue compte une fois. Plus il y en a, plus la note peut monter. Une seule source ne
+  fait jamais plus de 3 étoiles. Les 5 étoiles demandent un jury ou une appellation.
+- Les vendeurs de graines ne comptent pas : ils disent toujours « délicieux ».
+- Si personne de sérieux n'a rien écrit, on affiche **« non noté »**, pas un 3 pour faire joli.
+- La petite lettre à côté (A, B, C…) dit à quel point on est sûr. **A** = très sûr. **C** = une
+  seule source. Un « 3 C » n'est pas un piment moyen : c'est un piment dont une seule personne a
+  parlé.
+- Exemples : Piment d'Espelette **5 A** (appellation + Slow Food + encyclopédie). Bahamian Goat
+  **3 C** (un seul site sérieux l'a goûté, il l'adore). Aji Mango **2 C** (un jardinier adore, un
+  autre dit « mauvais goût », et la variété n'est pas stable).
+
+### Version détaillée (niveau 2-3)
+
+**Ce que la note mesure.** L'*intérêt gustatif* : à quel point des sources indépendantes, qui ne
+vendent pas la graine, disent que cette variété vaut d'être cultivée pour sa saveur. Pas la force
+(elle a son propre score et sa fourchette Scoville), pas l'usage, pas un goût personnel.
+
+**Les sources et leur poids.** Cahier des charges officiel (AOP, DOP, IGP, dénomination d'origine)
+et panel de dégustation entraîné : les plus solides. Patrimoine (Arche du goût Slow Food),
+institution, rôle établi dans une cuisine de référence : solides. Site spécialisé indépendant,
+cultivateur identifié qui décrit sa dégustation : comptent, un cran en dessous. Fiche de semencier :
+ne compte que si elle donne des arômes précis, et jamais comme source indépendante. Fiches générées
+par une IA : jamais.
+
+**Le calcul, public et reproductible.** Chaque source lue devient une observation (URL, citation
+exacte, type, arômes dans un vocabulaire fermé de vingt mots). Un script en dérive : le **grade**
+(A : appellation ou panel ; B : deux sources indépendantes ; C : une seule ; D : vendeurs seuls ;
+E : rien) ; le **score** (base selon la meilleure source, +1 à partir de trois sources
+indépendantes concordantes, −1 par avis négatif indépendant, plafond 3 avec une seule source,
+plafond 4 sans appellation ni panel, « non noté » sans source) ; la **réserve** (« une seule source »,
+« réputé séché, pas cru », « profil différent selon la forme »). Le libellé (Exceptionnel, Très
+bon, Bon, Correct, Pour le piquant) et la justification sont assemblés, jamais rédigés.
+
+**Ce que ça ne dit pas.** Une note basse avec un grade C ou D ne veut pas dire « mauvais » : elle
+veut dire « pas encore documenté ». Certaines variétés sont réputées pour leur forme séchée ou
+cuisinée (Urfa, Aleppo, Espelette, Piquillo) : la réserve le dit, et le fruit cru peut décevoir.
+Quand une variété existe en plusieurs formes qui ne goûtent pas pareil (ají limo rouge et jaune), la
+fiche le dit plutôt que de faire une moyenne. Une fiche sans source peut afficher le score d'un
+proche parent, étiqueté « estimé » (les rocotos).
+
+**Où vérifier.** Toutes les observations, leurs URL et le script sont dans le dépôt du projet
+(`taste-reputation-evidence.json`, `build-taste-scores.mjs`). Chaque fiche montre ses sources.
+
+## 10. Ouvert
 
 - Premiers signaux négatifs lus (Black Pearl, NuMex Twilight) ; à étendre : Thai Hot, Cayenne
   « standard », autres ornementales NMSU — la distribution est encore mince en bas.

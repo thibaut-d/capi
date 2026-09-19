@@ -13,7 +13,8 @@
 //          positifs ; −1 par éditeur indépendant négatif ; borné [1,5] ; ≤ 3 si grade C ou D ; null si E ;
 //          ≤ 4 si grade ≠ A (un 5 exige O ou S) ; aucun positif mais un négatif indépendant → 1
 //   label  5 Exceptionnel · 4 Très bon · 3 Bon · 2 Correct · 1 Pour le piquant
-//   caveat obligatoire si grade ≤ B ou un seul éditeur indépendant
+//   caveat obligatoire si grade ≤ B ou un seul éditeur indépendant ; + « réputé séché / cuisiné » (form)
+//          et « selon la forme » (variant) ; fiches sans observation : score hérité d'un parent (lineageFallbacks), estimated: true
 
 import { promises as fs } from 'node:fs';
 
@@ -62,6 +63,7 @@ for (const o of ev.observations) {
   if (s.sellsSeeds && o.independent) err(`${o.id} : ${s.publisher} vend des graines, independent doit être false`);
   if (o.signal === 'V' && o.polarity === '+' && !(o.descriptors || []).length && !o.limits) err(`${o.id} : un V positif sans descripteur doit dire pourquoi dans limits`);
   for (const d of o.descriptors || []) if (!AROMA.has(d)) err(`${o.id} : descripteur « ${d} » hors vocabulaire aromaTag (${[...AROMA].join(', ')})`);
+  if (!ev.enums.form.includes(o.form)) err(`${o.id} : form ${o.form} hors enum (${ev.enums.form.join(', ')})`);
 }
 
 // --- Dérivation ------------------------------------------------------------------------------------
@@ -117,6 +119,26 @@ function derive(cultivarId, obs) {
   else if (nPos === 1) caveat = `un seul éditeur indépendant (${[...publishers(indepPos)][0]}), même s'il est de premier rang`;
   if (indepNeg.length && positive.length) caveat = `${caveat ? caveat + ' ; ' : ''}avis négatif : ${[...publishers(indepNeg)].join(', ')}`;
 
+  // Forme goûtée : si la majorité des avis positifs indépendants portent sur du séché ou du cuisiné,
+  // la fiche le dit — un fruit cru peut décevoir.
+  const formCount = {};
+  for (const o of indepPos) formCount[o.form] = (formCount[o.form] || 0) + 1;
+  const known = Object.entries(formCount).filter(([f]) => f !== 'unspecified');
+  let reputedForm = null;
+  if (known.length) {
+    const [top, n] = known.sort((a, b) => b[1] - a[1])[0];
+    if ((top === 'dried' || top === 'cooked') && n * 2 > indepPos.length) reputedForm = top;
+  }
+  // Formes cultivées : des avis qui divergent sur des formes différentes → « selon la forme », jamais une moyenne.
+  const variants = [...new Set(usable.filter((o) => o.variant).map((o) => o.variant))];
+  const withVariant = usable.filter((o) => o.variant);
+  const polarityDiffers = new Set(withVariant.map((o) => o.polarity)).size > 1;
+  const sets = withVariant.filter((o) => (o.descriptors || []).length).map((o) => new Set(o.descriptors));
+  const disjoint = sets.some((a, i) => sets.some((b, k) => k > i && ![...a].some((d) => b.has(d))));
+  const variantConflict = variants.length >= 2 && (polarityDiffers || disjoint);
+  if (reputedForm) caveat = `${caveat ? caveat + ' ; ' : ''}réputé ${reputedForm === 'dried' ? 'séché' : 'cuisiné'}, pas cru`;
+  if (variantConflict) caveat = `${caveat ? caveat + ' ; ' : ''}profil différent selon la forme (${variants.join(' / ')})`;
+
   const missing = [];
   if (!hasStrong) missing.push('signal O ou S');
   if (nPos < 3 && score !== null && score < 5 && positive.length) missing.push(`${3 - nPos} éditeur(s) indépendant(s) de plus pour +1`);
@@ -126,12 +148,28 @@ function derive(cultivarId, obs) {
   return {
     cultivarId, grade, score, label: score ? LABELS[score] : null, signals,
     why: score ? `${score} — ${LABELS[score]} · ${whyParts.length ? whyParts.join(' · ') : 'avis négatif seulement (' + [...publishers(indepNeg)].join(', ') + ')'}` : 'non noté',
-    caveat, descriptors, independentPublishers: nPos, negativePublishers: nNeg,
-    observations: usable.map((o) => o.id), missing,
+    caveat, descriptors, reputedForm, variants: variantConflict ? variants : [],
+    independentPublishers: nPos, negativePublishers: nNeg,
+    observations: usable.map((o) => o.id), missing, estimated: false,
   };
 }
 
-const results = [...byVariety.entries()].map(([id, obs]) => derive(id, obs)).sort((a, b) => a.cultivarId.localeCompare(b.cultivarId));
+const results = [...byVariety.entries()].map(([id, obs]) => derive(id, obs));
+
+// --- Filiation : fiche sans observation → score du proche parent, marqué « estimé » ----------------
+for (const f of ev.lineageFallbacks || []) {
+  if (byVariety.has(f.cultivarId)) continue;                 // la fiche a ses propres observations : le fallback s'efface
+  const parent = results.find((r) => r.cultivarId === f.fromCultivarId);
+  if (!parent) { err(`lineageFallback ${f.cultivarId} : parent ${f.fromCultivarId} sans observation`); continue; }
+  results.push({
+    ...parent, cultivarId: f.cultivarId, estimated: true, estimatedFrom: f.fromCultivarId,
+    label: parent.label ? `Estimé — ${parent.label}` : null,
+    why: `estimé d'après ${f.fromCultivarId} : ${parent.why}`,
+    caveat: `${parent.caveat ? parent.caveat + ' ; ' : ''}aucune source propre à cette fiche, score hérité de ${f.fromCultivarId}`,
+    observations: [], missing: ['une observation propre à cette fiche'],
+  });
+}
+results.sort((a, b) => a.cultivarId.localeCompare(b.cultivarId));
 
 // --- Ancres -----------------------------------------------------------------------------------------
 for (const a of ev.anchors || []) {
@@ -147,14 +185,14 @@ if (errors.length) {
 
 // --- Sorties -----------------------------------------------------------------------------------------
 const table = [
-  '| Fiche | Grade | Score | Label | Éditeurs indép. | Descripteurs | Réserve | Il manque |',
-  '| --- | --- | --- | --- | --- | --- | --- | --- |',
-  ...results.map((r) => `| ${r.cultivarId} | ${r.grade} | ${r.score ?? '—'} | ${r.label ?? 'non noté'} | ${r.independentPublishers}${r.negativePublishers ? ` (−${r.negativePublishers})` : ''} | ${r.descriptors.join(', ') || '—'} | ${r.caveat ?? '—'} | ${r.missing.join(' ; ') || '—'} |`),
+  '| Fiche | Grade | Score | Label | Éditeurs indép. | Forme | Descripteurs | Réserve | Il manque |',
+  '| --- | --- | --- | --- | --- | --- | --- | --- | --- |',
+  ...results.map((r) => `| ${r.cultivarId}${r.estimated ? ' *(estimé)*' : ''} | ${r.grade} | ${r.score ?? '—'} | ${r.label ?? 'non noté'} | ${r.independentPublishers}${r.negativePublishers ? ` (−${r.negativePublishers})` : ''} | ${r.reputedForm ?? '—'} | ${r.descriptors.join(', ') || '—'} | ${r.caveat ?? '—'} | ${r.missing.join(' ; ') || '—'} |`),
 ].join('\n');
 console.log(table);
 const dist = {};
-for (const r of results) dist[r.score ?? 'non noté'] = (dist[r.score ?? 'non noté'] || 0) + 1;
-console.log(`\n${results.length} fiches · ${ev.observations.length} observations · ${ev.sources.length} sources · distribution : ${Object.entries(dist).map(([k, v]) => `${k} → ${v}`).join(', ')}`);
+for (const r of results.filter((x) => !x.estimated)) dist[r.score ?? 'non noté'] = (dist[r.score ?? 'non noté'] || 0) + 1;
+console.log(`\n${results.filter((x) => !x.estimated).length} fiches (+ ${results.filter((x) => x.estimated).length} estimées par filiation) · ${ev.observations.length} observations · ${ev.sources.length} sources · distribution : ${Object.entries(dist).map(([k, v]) => `${k} → ${v}`).join(', ')}`);
 
 if (CHECK) { console.log('✓ --check : données valides, ancres stables'); process.exit(0); }
 

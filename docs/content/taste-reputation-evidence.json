@@ -23,7 +23,10 @@
     "label (dérivé) : 5 Exceptionnel · 4 Très bon · 3 Bon · 2 Correct · 1 Pour le piquant.",
     "caveat (dérivé, obligatoire si grade ≤ B ou si un seul éditeur indépendant porte le score) : dit ce qui manque, s'affiche avec le score, jamais séparément.",
     "Les ancres (anchors) fixent le score attendu de variétés de référence ; le script échoue si une ancre bouge. Une ancre ne se change que par décision datée du propriétaire.",
-    "verified = la page a été ouverte et lue à la date reviewedOn par un agent de ce dépôt ; une URL vue seulement dans un extrait de moteur de recherche n'entre pas ici."
+    "verified = la page a été ouverte et lue à la date reviewedOn par un agent de ce dépôt ; une URL vue seulement dans un extrait de moteur de recherche n'entre pas ici.",
+    "form = ce que la source a goûté : fresh (cru, mûr) · green (cueilli vert) · dried (séché, poudre, flocons) · cooked (rôti, frit, sauce) · unspecified. Le script en dérive reputedForm : si la majorité des avis positifs indépendants portent sur dried ou cooked, l'écran dit « réputé séché » / « réputé cuisiné » ; un fruit cru peut décevoir.",
+    "variant = la forme cultivée dont parle la source (couleur, lignée, accession) quand elle est dite. Deux observations de polarité ou de descripteurs différents sur des variants différents → la fiche dit « selon la forme », jamais une moyenne (décision 2026-09-19).",
+    "lineageFallbacks = fiches sans observation qui affichent le score d'un proche parent, marqué estimated: true et « estimé d'après <parent> » ; jamais pour une espèce hétérogène (baccatum), oui pour les rocotos (décision 2026-09-19). Un fallback disparaît dès que la fiche a sa propre observation."
   ],
   "enums": {
     "signal": [
@@ -60,6 +63,13 @@
       "seedVendor",
       "press",
       "draft"
+    ],
+    "form": [
+      "fresh",
+      "green",
+      "dried",
+      "cooked",
+      "unspecified"
     ]
   },
   "anchors": [
@@ -763,7 +773,8 @@
       ],
       "quote": "an almost uncanny sweet, fruity flavor … when fried this fruity raw flavor becomes perfectly creamy and soft",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "cooked"
     },
     {
       "id": "obs-taste-jimmy-nardello-pepperscale",
@@ -779,7 +790,8 @@
       ],
       "quote": "sweet, fruity, and candy-like with smoky notes that develop when cooked or dried",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-poblano-wiki",
@@ -794,7 +806,8 @@
       "quote": "popular in chiles rellenos poblanos … chiles en nogada … mole",
       "limits": "rôle culinaire établi ; le profil aromatique n'est pas décrit par l'encyclopédie",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "cooked"
     },
     {
       "id": "obs-taste-poblano-seedsavers",
@@ -808,7 +821,8 @@
       ],
       "quote": "rich, earthy flavor",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-poblano-cpi",
@@ -820,7 +834,8 @@
       "descriptors": [],
       "quote": "thick walls … perfect for stuffing … when they are dried they are called Chile Ancho",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-aleppo-wiki",
@@ -836,7 +851,8 @@
       ],
       "quote": "fruity and mild, cumin-like undertones … sweetness, roundness and perfume … the third most commonly used spice in Turkish cuisine",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "dried"
     },
     {
       "id": "obs-taste-aleppo-ark",
@@ -851,7 +867,8 @@
       ],
       "quote": "delicate but very fruity cumin notes",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "dried"
     },
     {
       "id": "obs-taste-aleppo-truelove",
@@ -867,7 +884,8 @@
       ],
       "quote": "reminiscent of sundried tomatoes and with a hint of cumin",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "dried"
     },
     {
       "id": "obs-taste-urfa-wiki",
@@ -884,7 +902,8 @@
       "quote": "smoky, raisin-like taste … reminiscent of wine, tobacco or chocolate",
       "limits": "profil obtenu par le séchage-sweating, pas sur fruit frais",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "dried"
     },
     {
       "id": "obs-taste-urfa-tradewinds",
@@ -899,7 +918,8 @@
       ],
       "quote": "smoky and sweet tangy flavor",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "dried"
     },
     {
       "id": "obs-taste-urfa-reddragon",
@@ -914,7 +934,8 @@
       ],
       "quote": "rich, smoky flavour with a hint of sweetness",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "dried"
     },
     {
       "id": "obs-taste-piquillo-boe",
@@ -930,7 +951,8 @@
       "quote": "Color: Rojo fuerte. Sabor dulce. … asados a llama directa, pelados, descorazados",
       "limits": "l'arrière-goût de grillé vient du procédé DOP, pas du fruit cru",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "cooked"
     },
     {
       "id": "obs-taste-piquillo-wiki",
@@ -944,7 +966,8 @@
       ],
       "quote": "sweet taste with little to no heat … commonly stuffed … served as tapas",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "cooked"
     },
     {
       "id": "obs-taste-piquillo-tradewinds",
@@ -958,7 +981,8 @@
       ],
       "quote": "unique spicy-sweet flavor with low to no heat",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-senise-wiki",
@@ -973,7 +997,8 @@
       "quote": "sweet taste … thin flesh and low water content … Since 1996 … protected geographical indication",
       "limits": "IGP citée par l'encyclopédie ; le disciplinare officiel n'a pas été lu (signal O non attribué)",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "dried"
     },
     {
       "id": "obs-taste-diavolicchio-cpm",
@@ -989,7 +1014,8 @@
       "quote": "fruity and smoky taste … amazing, fruity aroma",
       "limits": "la source parle du « peperoncino calabrese » collectif",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-diavolicchio-mcg",
@@ -1003,7 +1029,8 @@
       ],
       "quote": "a slightly fruity flavor alongside bold heat",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-corno-di-toro-kokopelli",
@@ -1017,7 +1044,8 @@
       ],
       "quote": "highly appreciated flavor, perfect for stuffing",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-aji-amarillo-inia",
@@ -1034,7 +1062,8 @@
       "quote": "al Ají Amarillo (C. baccatum) en el Ají de Gallina … 800 SHU fruto fresco, capsaicinoides en pulpa: trazas",
       "limits": "radar p. 93 lu en image (échelle 0-10) : dulce ≈ 7, frutal ≈ 6, pimiento ≈ 5, hierba/manzana ≈ 4,5, maracuyá ≈ 4, cítrico/tomate/acidez ≈ 3 ; accession 17-ICA",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "fresh"
     },
     {
       "id": "obs-taste-aji-amarillo-wiki",
@@ -1049,7 +1078,8 @@
       ],
       "quote": "fruity, often compared to passion fruit and mango … holy trinity … McCormick named ají amarillo its Flavor of the Year in January 2025",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-aji-amarillo-fatalii",
@@ -1064,7 +1094,8 @@
       ],
       "quote": "fresh, fruity flavor with smoky undertones … a distinctive coffee-like aroma when dried",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "fresh"
     },
     {
       "id": "obs-taste-lemon-drop-wiki",
@@ -1078,7 +1109,8 @@
       ],
       "quote": "a hot, citrus-like, lemon-flavored pepper … popular seasoning in Peru",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-lemon-drop-fatalii",
@@ -1092,7 +1124,8 @@
       ],
       "quote": "hot, non-sweet, slightly lemon-flavored … a very good, different tasting alternative to Cayenne",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-bishops-crown-wiki",
@@ -1107,7 +1140,8 @@
       "quote": "the body of the peppers have very little heat, with the wings being sweet and mild",
       "limits": "description sans jugement de valeur",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "fresh"
     },
     {
       "id": "obs-taste-bishops-crown-fatalii",
@@ -1122,7 +1156,8 @@
       ],
       "quote": "apple-like, tangy sweetness suitable for raw consumption, while the central crown provides significant heat",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "fresh"
     },
     {
       "id": "obs-taste-sugar-rush-peach-peppergeek",
@@ -1139,7 +1174,8 @@
       ],
       "quote": "sweet & fruity … a very fresh, slightly vegetal undertone … hints of tropical fruit",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-sugar-rush-peach-fatalii",
@@ -1152,7 +1188,8 @@
       "quote": "very tasty and medium hot",
       "limits": "pas de descripteur : ne compte que comme présence",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-habanero-orange-dof",
@@ -1167,7 +1204,8 @@
       ],
       "quote": "aroma característico que es capaz de ser discernido entre otras especies de chiles … no existe ningún guiso picante en la tradición culinaria de la Península de Yucatán en la que el chile habanero no se utilice",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-habanero-orange-wiki",
@@ -1182,7 +1220,8 @@
       ],
       "quote": "prized for their heat, flavor, and floral aroma … an integral part of Yucatecan food",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-habanero-orange-fatalii",
@@ -1195,7 +1234,8 @@
       "quote": "a true beauty with a bite to match and flavor to almost die for",
       "limits": "pas de descripteur",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-habanero-orange-seedsavers",
@@ -1210,7 +1250,8 @@
       ],
       "quote": "distinctive fruity, almost citrus flavor",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-habanero-chocolate-pepperscale",
@@ -1227,7 +1268,8 @@
       ],
       "quote": "fruity sweetness with distinctive earthy and smoky undertones",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-habanero-chocolate-fatalii",
@@ -1240,7 +1282,8 @@
       "quote": "a true classic with a lot of aroma",
       "limits": "pas de descripteur",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "dried"
     },
     {
       "id": "obs-taste-scotch-bonnet-wiki",
@@ -1256,7 +1299,9 @@
       ],
       "quote": "a sweeter flavour profile, often described as fruity or citrus-like … a staple of Caribbean cuisine, especially Jamaican",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified",
+      "variant": "type (jaune-orange à rouge)"
     },
     {
       "id": "obs-taste-scotch-bonnet-fatalii",
@@ -1272,7 +1317,9 @@
       "quote": "a sweet, smoky undertone",
       "limits": "souche Safi, pas MoA",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified",
+      "variant": "Safi (rouge)"
     },
     {
       "id": "obs-taste-scotch-bonnet-moa",
@@ -1285,7 +1332,8 @@
       "quote": "Scotch Bonnet pepper remains one of our competitive non-traditional export crops",
       "limits": "manuel de production : aucune description gustative",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-fatalii-wiki",
@@ -1300,7 +1348,9 @@
       ],
       "quote": "fruity, citrus taste with intense heat that builds … the white version is lighter and more citrusy",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified",
+      "variant": "jaune (blanche : « lighter and more citrusy »)"
     },
     {
       "id": "obs-taste-bahamian-goat-peppergeek",
@@ -1316,7 +1366,8 @@
       ],
       "quote": "fruity and citrusy, with obvious notes of lemon … comparable to common habanero peppers but with superior flavor",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-datil-ark",
@@ -1329,7 +1380,8 @@
       "quote": "the traditional centerpiece of Old Florida cuisine",
       "limits": "pas de descripteur aromatique dans la fiche",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-datil-wiki",
@@ -1344,7 +1396,8 @@
       ],
       "quote": "sweeter and fruitier than the similar habanero, with an aromatic quality",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-cumari-fatalii",
@@ -1357,7 +1410,8 @@
       "quote": "absolutely great tasting … like chili pepper powder made for kings",
       "limits": "pas de descripteur",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "dried"
     },
     {
       "id": "obs-taste-cumari-ark",
@@ -1370,7 +1424,8 @@
       "quote": "small rounded fruits … red color … strong pungency",
       "limits": "fiche sur la cumari sauvage rouge du Goiás, pas la cumari-do-Pará jaune : ne compte pas pour cette fiche",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-aji-limo-eswiki",
@@ -1384,7 +1439,9 @@
       ],
       "quote": "variedad de ají picante que destaca por ser aromática … comúnmente usado en la preparación del ceviche",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "fresh",
+      "variant": "toutes couleurs"
     },
     {
       "id": "obs-taste-aji-limo-inia",
@@ -1400,7 +1457,9 @@
       "quote": "encontramos al Ají Limo (C. chinense) en nuestro emblemático Cebiche",
       "limits": "radar p. 107 lu en image : pimiento ≈ 6, hierba ≈ 6, orégano ≈ 4,5, tomate ≈ 4,5, dulce/frutal ≈ 4, cítrico ≈ 2,5 — le panel ne retrouve PAS l agrume annoncé par les vendeurs sur cette accession rouge 20-ICA ; 5 800 SHU frais",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "fresh",
+      "variant": "rouge (accession 20-ICA)"
     },
     {
       "id": "obs-taste-aji-limo-fatalii",
@@ -1415,7 +1474,9 @@
       ],
       "quote": "intense citrusy aroma, crisp texture, and above medium heat",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "fresh",
+      "variant": "jaune"
     },
     {
       "id": "obs-taste-malagueta-wiki",
@@ -1428,7 +1489,8 @@
       "quote": "widely used in the Portuguese-speaking world … piri-piri sauce made from malagueta peppers",
       "limits": "rôle culinaire, pas de descripteur aromatique",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "cooked"
     },
     {
       "id": "obs-taste-malagueta-ark",
@@ -1441,7 +1503,8 @@
       "quote": "a very sharp flavor",
       "limits": "fiche sur l'ají malagueta de l'Amazonie péruvienne : autre matériel sous le même nom",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-chiltepin-wiki",
@@ -1454,7 +1517,8 @@
       "quote": "the heat is called arrebatado — rapid or violent — sharp and immediate but not long-lasting … official native pepper of Texas (1997)",
       "limits": "caractère de chaleur, pas d'arôme",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-chiltepin-ark",
@@ -1468,7 +1532,8 @@
       ],
       "quote": "a very small and extremely hot pepper … with a distinctly smoky flavor",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "cooked"
     },
     {
       "id": "obs-taste-aji-charapita-inia",
@@ -1486,7 +1551,9 @@
       "quote": "Charapita amarillo (C. frutescens) 26-Pucallpa … 5 100 SHU fruto fresco … perfil sensorial p. 120",
       "limits": "radar p. 121 lu en image : manzana ≈ 7, frutal ≈ 5, hierba ≈ 5, cítrico ≈ 4,5, maracuyá ≈ 4, dulce/tomate ≈ 1,5 ; charapita rojo p. 123 plus plat (frutal ≈ 5, le reste 3-4,5) ; presse UPCH : « nuestros ajíes no se destacan tanto por su picor pero sí por su aroma y sabor »",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "fresh",
+      "variant": "jaune (rouge p. 123 : profil plus plat)"
     },
     {
       "id": "obs-taste-aji-charapita-ark",
@@ -1498,7 +1565,8 @@
       "descriptors": [],
       "quote": "used fresh, fermented, dried, or preserved … ají de cocona, patarascha, juane",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-aji-charapita-iglesias",
@@ -1511,7 +1579,8 @@
       "quote": "gran demanda en el mercado nacional e internacional para uso en gastronomía y salud, debido a características únicas de sabor, aroma, picor y contenido de vitamina C",
       "limits": "étude morphologique ; l'affirmation gustative est le cadrage de l'article, pas une mesure",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-trinidad-perfume-cpm",
@@ -1528,7 +1597,8 @@
       ],
       "quote": "a mild citrus-like taste, similar to a typical hot habanero, but with smoky undertones … hints of pineapple, papaya, and melon",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "cooked"
     },
     {
       "id": "obs-taste-fish-pepper-ark",
@@ -1540,7 +1610,8 @@
       "descriptors": [],
       "quote": "bright in color and crunchy, with a hot and bold flavor",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-padron-eurlex",
@@ -1554,7 +1625,8 @@
       ],
       "quote": "aroma of moderate intensity, sweet taste, sometimes mildly spicy",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "green"
     },
     {
       "id": "obs-taste-espelette-eurlex",
@@ -1570,7 +1642,8 @@
       ],
       "quote": "une intensité olfactive dominée par les arômes de fruité et/ou grillé … un piquant fort mais non brûlant",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "dried"
     },
     {
       "id": "obs-taste-espelette-ark",
@@ -1586,7 +1659,8 @@
       ],
       "quote": "an intense aroma, dominated by fruity and grilled notes, sometimes complemented by a hint of freshly cut hay",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "dried"
     },
     {
       "id": "obs-taste-biquinho-embrapa",
@@ -1599,7 +1673,8 @@
       "quote": "absence of pungency … aromatic … crispy … appeals to consumers who value aroma and flavor but avoid pungency",
       "limits": "cultivar BRS Moema du groupe biquinho, pas la lignée jaune précise",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-biquinho-santos",
@@ -1614,7 +1689,8 @@
       "quote": "as linhagens 37701 e 313605 obtiveram maior preferência sensorial … aroma doce, gosto doce e firmeza não foram observados diferenças",
       "limits": "test de préférence entre trois biquinhos, pas un jugement absolu",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-rocoto-wiki",
@@ -1629,7 +1705,8 @@
       "quote": "an unusual cucumber aroma profile … rocoto relleno",
       "limits": "espèce entière, rattaché provisoirement à la première fiche rocoto ; à dupliquer sur chaque fiche pubescens quand elles existent",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-rocoto-inia",
@@ -1645,7 +1722,8 @@
       "quote": "Rocoto amarillo (C. pubescens) 45-Villa Rica … 2 300 SHU fruto fresco … perfil sensorial p. 128",
       "limits": "radar p. 129 lu en image (rocoto amarillo 45-Villa Rica) : dulce ≈ 5, pimiento ≈ 5, frutal/hierba/manzana ≈ 4, orégano ≈ 2 ; rocoto rojo p. 131 plus bas (dulce/pimiento/hierba ≈ 4) ; accessions de Villa Rica, pas le cultivar Canario",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "fresh"
     },
     {
       "id": "obs-taste-espelette-wiki",
@@ -1661,7 +1739,8 @@
       ],
       "quote": "Its flavor is described as sweet, fruity, and berry-like with a mild heat.",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-jimmy-nardello-wiki",
@@ -1674,7 +1753,8 @@
       "quote": "long, thin-walled, tapering fruit that ripen from green to red and are valued for frying … listed on the Ark of Taste of the Slow Food movement",
       "limits": "rôle culinaire, pas de descripteur aromatique",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "cooked"
     },
     {
       "id": "obs-taste-black-pearl-pepperscale",
@@ -1690,7 +1770,8 @@
       "quote": "a sweetness here similar to what you get from a ripened red bell pepper … It has a pleasant flavor that goes beyond neutral or peppery",
       "limits": "la source présente Black Pearl comme l exception parmi les ornementales",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "fresh"
     },
     {
       "id": "obs-taste-black-pearl-wiki",
@@ -1705,7 +1786,8 @@
       "quote": "Though technically edible (the flavor has a citrus undertone with a slow burn) … it is considered an ornamental plant",
       "limits": "USDA-ARS (Griesbach & Stommel), AAS 2006 pour la beauté",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-black-pearl-icl",
@@ -1718,7 +1800,8 @@
       "quote": "designated as ornamental, meaning that, although edible, they were bred more for looks than taste … Explosive Ember and Black Pearl",
       "limits": "jugement de catégorie (ornementales) appliqué nommément à Black Pearl",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-numex-twilight-spicyexchange",
@@ -1730,7 +1813,8 @@
       "descriptors": [],
       "quote": "surprisingly salty at first taste, and then you ll notice a bright and bitter flavor … not the most flavorful, but its moderate heat and stunning colors make up for it",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "fresh"
     },
     {
       "id": "obs-taste-numex-twilight-texassuperstar",
@@ -1743,7 +1827,8 @@
       "quote": "A hot ornamental pepper … hot, edible peppers … suitable for growing in pots or containers",
       "limits": "aucune phrase sur le goût",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-pot-a-peno-aas",
@@ -1758,7 +1843,8 @@
       "quote": "Love the mild heat, not overbearing to eat fresh … Taste was good and ease of harvest was great … Ripen to red for a sweet, spicy flavor",
       "limits": "jury d'essais AAS 2021 (juges bénévoles, pas un panel sensoriel entraîné) ; obtenteur PanAmerican Seed",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "green"
     },
     {
       "id": "obs-taste-quickfire-aas",
@@ -1771,7 +1857,8 @@
       "quote": "The entry has the heat and flavor I would expect from a Thai dish … The mature fruit had a good flavor and was darn hot",
       "limits": "jury AAS 2022 ; « good flavor » sans descripteur ; obtenteur Tozer",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-aji-mango-hotpain-bluesman",
@@ -1784,7 +1871,9 @@
       "quote": "Sehr milde Sorte mit schlechtem Geschmack",
       "limits": "récolte vert à pêche ; oophag : « die Kreuzung ganz offensichtlich noch nicht stabil » — les formes divergent",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified",
+      "variant": "forme pêche, courte"
     },
     {
       "id": "obs-taste-aji-mango-hotpain-sue",
@@ -1797,7 +1886,9 @@
       "quote": "deutlich schärfer … mit mittel ausgeprägtem Aroma, nicht beißend oder seifig",
       "limits": "autre forme (rencontre d'Oberursel) ; description sans jugement",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified",
+      "variant": "forme longue, plus piquante"
     },
     {
       "id": "obs-taste-aji-mango-chilipepperde",
@@ -1813,7 +1904,8 @@
       "quote": "Sehr süßes und fruchtiges Aroma",
       "limits": "un seul membre (Bernd), une phrase",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-aji-mango-fatalii",
@@ -1830,7 +1922,8 @@
       "quote": "goût sucré et nettement mangue avec une pointe d'agrume, arôme qui persiste même séché et moulu (résumé de la fiche Fatalii)",
       "limits": "résumé français de la fiche vendeur, lu par une session précédente",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-habanero-mellow-fatalii",
@@ -1843,7 +1936,8 @@
       "quote": "an intensely aromatic, juicy profile … this variety delivers one of the best-tasting experiences for mild Capsicum chinense peppers",
       "limits": "vendeur-obtenteur, variété « still in development » ; aucun descripteur précis ; aucune source indépendante trouvée",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-apache-rhs",
@@ -1856,7 +1950,8 @@
       "quote": "Compact and bushy. Strong habit with a lot of fruit for the size of plant",
       "limits": "AGM 2006 reconfirmé 2023 ; l'essai RHS n'évalue pas la saveur (habit, abondance, uniformité, peau, maladies)",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-apache-growseed",
@@ -1869,7 +1964,8 @@
       "quote": "The fruits are medium-hot and tasty … great tasting",
       "limits": "« tasty » sans descripteur",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-prairie-fire-realseeds",
@@ -1882,7 +1978,8 @@
       "quote": "compact bush, white fruit ripening yellow then red, extremely hot, good in pots (résumé de la fiche)",
       "limits": "aucune phrase sur le goût ; l'AGM RHS n'évalue pas la saveur",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-jalapeno-wiki",
@@ -1895,7 +1992,8 @@
       "quote": "In Mexico, jalapeños are used in many forms such as in salsa, pico de gallo, or grilled jalapeños … Chipotles are smoked ripe jalapeños",
       "limits": "rôle culinaire, pas de descripteur",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-jalapeno-pepperscale",
@@ -1910,7 +2008,8 @@
       ],
       "quote": "Bright, grassy, and vegetal, with a faint bitterness and a crisp snap … [red] sweetens, rounds out, and sheds most of its bitter edge",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "green"
     },
     {
       "id": "obs-taste-serrano-wiki",
@@ -1922,7 +2021,8 @@
       "descriptors": [],
       "quote": "They are typically eaten raw and have a bright and biting flavor that is notably hotter than the jalapeño pepper … commonly used in making pico de gallo and salsa",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "fresh"
     },
     {
       "id": "obs-taste-carolina-reaper-wiki",
@@ -1937,7 +2037,8 @@
       ],
       "quote": "The Reaper has been described as having a fruity taste, with the initial bite being sweet and then immediately turning to molten lava",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
     },
     {
       "id": "obs-taste-bhut-jolokia-wiki",
@@ -1950,7 +2051,8 @@
       "quote": "It is used in both fresh and dried forms to heat up curries, pickles and chutneys … Raja mirja (King chili)",
       "limits": "rôle culinaire (Assam, Nagaland), pas de descripteur",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "cooked"
     },
     {
       "id": "obs-taste-cayenne-wiki",
@@ -1963,7 +2065,34 @@
       "quote": "The fruits are generally dried and ground to make the powdered spice of the same name",
       "limits": "aucune phrase sur le goût",
       "verified": true,
-      "reviewedOn": "2026-09-19"
+      "reviewedOn": "2026-09-19",
+      "form": "unspecified"
+    }
+  ],
+  "lineageFallbacks": [
+    {
+      "cultivarId": "rocoto-mini-red",
+      "fromCultivarId": "rocoto-canario",
+      "decided": "2026-09-19",
+      "why": "observations d'espèce (Wikipédia C. pubescens, panel INIA rocoto amarillo/rojo) rattachées à rocoto-canario"
+    },
+    {
+      "cultivarId": "rocoto-montufar",
+      "fromCultivarId": "rocoto-canario",
+      "decided": "2026-09-19",
+      "why": "idem"
+    },
+    {
+      "cultivarId": "rocoto-orange-cap-867",
+      "fromCultivarId": "rocoto-canario",
+      "decided": "2026-09-19",
+      "why": "idem"
+    },
+    {
+      "cultivarId": "rocoto-turbo-pube",
+      "fromCultivarId": "rocoto-canario",
+      "decided": "2026-09-19",
+      "why": "idem"
     }
   ]
 }

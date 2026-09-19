@@ -157,8 +157,19 @@ preuves par un script, avec un **grade** (état de la documentation, A-E) et une
   [taste-reputation-notes.md](taste-reputation-notes.md) § 4.
 - **Ancres** : quelques variétés de référence ont un score attendu fixé par décision datée ; le
   script échoue si une ancre bouge.
-- Les autres scores (force, précocité, facilité, productivité, petit pot) gardent pour l'instant
-  la saisie avec `why` ; ils suivront le même schéma, chacun avec son fichier de preuves.
+- **Forme et variante** (décisions 2026-09-19) : chaque observation dit ce qui a été goûté
+  (`form` : cru mûr, vert, séché, cuisiné) et, si la source le dit, quelle forme cultivée
+  (`variant`). La réserve affiche « réputé séché, pas cru » quand la réputation vient du produit
+  transformé, et « profil différent selon la forme » quand deux formes divergent — jamais une
+  moyenne.
+- **Filiation** : une fiche sans observation peut afficher le score d'un proche parent, marqué
+  `estimated: true` et « estimé d'après X » (`lineageFallbacks`) — oui pour les rocotos, non pour
+  un profil d'espèce hétérogène (baccatum). Disparaît dès qu'une observation propre existe.
+- **Force (`heat`)** : pas de fichier de preuves — le score est une tranche de `chili.scovilleShu`
+  et la fourchette SHU s'affiche à côté ; mesuré vs annoncé se dit dans les détails.
+- **Note personnelle** de l'utilisateur, séparée de la note catalogue : hors MVP.
+- Précocité, facilité, productivité, petit pot gardent pour l'instant la saisie avec `why` ; ils
+  suivront le même schéma, chacun avec son fichier de preuves.
 
 ## 4. Le modèle de données
 
@@ -269,6 +280,9 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
       "signals": ["O", "P"],                        // types de signaux positifs présents (§ 3.1)
       "independentPublishers": 2,                   // éditeurs indépendants (ne vendent pas la graine) positifs
       "descriptors": ["fruity", "smoky", "hay"],    // union des descripteurs sourcés, ⊆ aromaTag ; alimente taste.aromas.tags
+      "reputedForm": "dried",                       // dried | cooked | null — la réputation vient du produit transformé
+      "variants": [],                               // formes qui divergent (« rouge », « jaune ») quand la réserve dit « selon la forme »
+      "estimated": false,                           // true + estimatedFrom quand le score est hérité d'un parent (lineageFallbacks)
       "observations": ["obs-taste-espelette-eurlex", "obs-taste-espelette-ark"],   // ids de taste-reputation-evidence.json
       "caveat": null                                // généré ; obligatoire si grade ≤ B ou un seul éditeur indépendant
     }

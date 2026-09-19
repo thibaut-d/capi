@@ -22,6 +22,35 @@ flocons), Corno di Toro, Diavolicchio calabrese, Bahamian Goat, Cumari do Pará 
 Habanero Mellow, QuickFire, Pot-a-Peño. À ajouter à TODO-IMAGES.md au format prévu quand les fiches
 seront rédigées.
 
+### Pictogrammes des arômes (vocabulaire `aromaTag`, décision 2026-09-19)
+
+Vingt pictos pleins, même famille graphique que le design system, un par tag, avec le mot d'enfant
+qui s'affiche dessous. Format : SVG monochrome + variante colorée ; chemin `src/assets/aromas/<tag>.svg`
+(à confirmer quand le socle existera). Le mot d'enfant est le libellé français, jamais le tag.
+
+| Tag | Mot d'enfant | Picto (idée) |
+| --- | --- | --- |
+| `fruity` | fruité | une grappe / un fruit générique |
+| `citrus` | citron | quartier de citron |
+| `tropical` | mangue-ananas | tranche d'ananas |
+| `floral` | fleur | fleur simple |
+| `sweet` | sucré | morceau de sucre ou goutte de miel |
+| `smoky` | fumé | volute de fumée |
+| `earthy` | terre | motte de terre |
+| `vegetal` | herbe fraîche / poivron | brin d'herbe |
+| `herbal` | herbes (origan) | branche d'origan |
+| `chocolate` | chocolat | carré de chocolat |
+| `nutty` | noisette | noisette |
+| `berry` | fruits rouges | baie |
+| `apple` | pomme | pomme |
+| `melon` | melon | tranche de melon |
+| `cucumber` | concombre | rondelle de concombre |
+| `raisin` | raisin sec | raisin sec |
+| `tomato` | tomate | tomate |
+| `cumin` | cumin | graine de cumin |
+| `hay` | foin coupé | botte de foin |
+| `cinnamon` | cannelle | bâton de cannelle |
+
 ---
 
 ## 2. Reddit : témoignages de goût pour l'axe `TASTE_REPUTATION`
@@ -69,12 +98,17 @@ r/gardening, r/Chilli) en est plein ; Claude Code ne peut pas y aller.
 ```json
 { "id": "obs-taste-<slug>-reddit-<pseudo>", "cultivarId": "<slug>", "sourceId": "reddit-hotpeppers-<…>",
   "signal": "G", "polarity": "+", "independent": true,
+  "form": "fresh", "variant": "jaune",
   "descriptors": ["fruity", "citrus"],
   "quote": "citation exacte, ≤ 240 caractères, dans la langue d'origine",
   "limits": "ce qui relativise : forme cultivée, conditions, si le pseudo vend des graines (→ independent false, signal V)",
   "verified": true, "reviewedOn": "AAAA-MM-JJ" }
 ```
 
+- `form` (obligatoire) : ce que la personne a goûté — `fresh` (cru, mûr), `green` (cueilli vert),
+  `dried` (séché, poudre, flocons), `cooked` (sauce, rôti, frit), `unspecified` si le post ne le dit
+  pas. `variant` (facultatif) : la forme cultivée si elle est dite (« yellow », « chocolate », « the
+  long pheno »).
 - `polarity` : `+` le goût est un motif de culture · `0` description sans jugement · `−` « bland »,
   « just heat », « not worth the space », « grown for looks ».
 - `descriptors` : uniquement les tags de la table § 3 de `taste-reputation-notes.md`

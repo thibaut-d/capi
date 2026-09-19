@@ -220,6 +220,12 @@ qu'un « 4 » veuille dire la même chose sur toutes les fiches. Premier axe : `
   Diavolicchio 3, Black Pearl 2, NuMex Twilight 1 — toutes confirmées le 2026-09-19) ; le script
   échoue si une ancre bouge ; recalibrage à l'usage par décision datée.
 - Un 5 exige un signal officiel ou sensoriel (grade A) ; un avis négatif seul donne 1.
+- `form` (cru / vert / séché / cuisiné) et `variant` sur chaque observation : « réputé séché, pas
+  cru », « profil différent selon la forme » ; filiation (`lineageFallbacks`) pour les rocotos,
+  étiquetée « estimé », pas de profil d'espèce global pour les baccatum.
+- Hors MVP : note personnelle de l'utilisateur (pas de communauté). Force : pas de pipeline, la
+  fourchette SHU à côté du score suffit.
+- Texte de la page « Comment sont calculées les notes » rédigé (notes § 9), à publier tel quel.
 - Règles et vocabulaire : [taste-reputation-notes.md](docs/content/taste-reputation-notes.md) ;
   structure de fiche § 3.1 et § 4.5 (`evidence.tasteReputation`).
 
@@ -239,6 +245,7 @@ qu'un « 4 » veuille dire la même chose sur toutes les fiches. Premier axe : `
 6. [ ] Étendre aux 78 fiches à brouillon : pour chacune, au moins une source indépendante ou
    « non noté ».
 7. [ ] Schéma Zod : `scores.taste` refusé s'il diffère de `taste-scores.json` ; `aromaTag` fermé.
+7 bis. [ ] Pictos des vingt arômes + mots d'enfant : [TODO-CODEX.md](TODO-CODEX.md) § 1.
 8. [ ] Même traitement pour `heat` (SHU mesuré HPLC vs annoncé), `earliness`, `ease`,
    `productivity`, `smallContainer` — un fichier de preuves par axe.
 
