@@ -47,3 +47,10 @@ Ce qu'on retient : AOP basque : 1 000-5 000 SHU (CoqHot 1 000-5 000, Tummelsta �
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Espelette (Gorria) », « Piments doux à sécher et à moudre »
   · Ce qu'on y prend : résumé lu : « The Espelette pepper is a variety of Capsicum annuum that is cultivated in the French commune of Espelette, Pyrénées-Atlantiques, traditionally the northern territory of the Basque people. On 1 June 2000, it was classified as an AOC product and was confirmed as a PDO product on 22 August 2002. Its flavor is described as sweet, fruity, and berry-like with a mild heat. »
+
+## Cahier des charges AOP (axe « piments increvables », 2026-09-19)
+
+- [INAO — Cahier des charges de l'appellation d'origine « Piment d'Espelette »](https://extranet.inao.gouv.fr/fichier/cdcpimentdespelette.pdf) — réglementaire, français ★★★★ — **lu** (PDF copié dans `../../01-bases/les-piments-increvables-qui-resiste-a-quoi/`)
+  · Droits : texte réglementaire, citable
+  · Ce qu'on y prend pour la fiche : type variétal (herbacée annuelle ≤ 80 cm, fruit pendant conique rouge à trois loges), semences « Gorria ou variété locale répondant au type variétal », semences de la ferme autorisées (sélection massale) ; **plantation du 1er avril au 15 juillet en pleine terre, culture sous abri interdite** ; 60 × 40 cm minimum, 10 000-30 000 pieds/ha ; **irrigation interdite au-delà d'un mois après plantation** (dérogation en sécheresse persistante) ; voile non tissé contre le gel du 1er avril au 31 mai et après le 25 octobre ; traitements systématiques interdits ; récolte jusqu'aux gelées, au plus tard le 1er décembre.
+  · Traits : `droughtTolerance` en pleine terre de climat océanique humide **C** (conduite sans irrigation imposée) ; `frostTolerance = none` (voile obligatoire) ; culture dehors sous pluie basque = tolérance à l'humidité **C**. Détail dans la section 11.2 des sources de la page « Les piments increvables ».

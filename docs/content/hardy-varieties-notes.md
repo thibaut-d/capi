@@ -6,7 +6,7 @@ Note de synthèse du 2026-09-19. Axe documentaire transversal `HARDY_VARIETIES` 
 `droughtTolerance`, `heatTolerance`, `waterloggingTolerance`, `lowFertilityTolerance`, `lightNeed`
 des fiches variétés ([structure v2](variety-card-structure.md)). Fiches source, une par URL :
 [`sources/guide/01-bases/les-piments-increvables-qui-resiste-a-quoi/sources.md`](../../sources/guide/01-bases/les-piments-increvables-qui-resiste-a-quoi/sources.md)
-(57 URL, 42 lues). L'axe gel a sa propre note : [frost-tolerance-notes.md](frost-tolerance-notes.md).
+(91 URL, 68 lues, en deux passages). L'axe gel a sa propre note : [frost-tolerance-notes.md](frost-tolerance-notes.md).
 
 ## 0. Statut : la réputation « increvable » est un mélange de trois choses
 
@@ -71,7 +71,62 @@ reste vide tant que `scores.taste` n'est pas renseigné par la fiche.
 - Les variétés de sélection non disponibles (JO109, ZHC2, SRC-517, BD-10906…) se citent pour dire
   « la tolérance est variétale et se mesure », jamais comme recommandation d'achat.
 
-## 4. Ce qui reste à faire
+## 5. Second passage : landraces anciennes et hybrides spécialisés
+
+Le premier passage cherchait les ornementales « increvables ». Le second (34 URL, 26 lues, section 11
+des sources) cherche ce que les **variétés de terroir** sélectionnées dans un climat dur et les
+**hybrides ou porte-greffes** créés pour un stress précis apportent de plus. Trois leçons :
+
+1. **Une landrace tient le stress de son terroir, et un seul.** GanZi, pérenne du Sichuan, reste
+   intacte à 4 °C quand l'annuelle flétrit en 24 h (Zhang 2022, A) ; les Bhut Jolokia de l'Assam
+   contiennent de la résistance à l'anthracnose (Dwivedi 2022, B) ; Byadagi Kaddi pousse en sol noir
+   pluvial (GI, C) ; Espelette/Gorria est conduite **sans irrigation** au-delà d'un mois après
+   plantation, en pleine terre, sous abri interdit (INAO, C). Aucune n'est « increvable » ailleurs.
+2. **Une landrace d'une région sèche n'est pas résistante à la sécheresse : elle est irriguée.** Le
+   piment d'Alep a été détruit par la sécheresse 2007-2010 (Nabhan 2010) ; Urfa est récolté sous
+   40-50 °C mais rien ne documente sa nouaison sous canicule. Ne pas déduire une tolérance d'une
+   origine.
+3. **Les hybrides « résistants » le sont à une maladie codée sur le sachet.** HR/IR + pathogène +
+   race (Tm 0-3, TSWV 0, PVY 0-1.2, Xcv 1-10, Pc, Ma/Mi/Mj) — et ces résistances ont des limites :
+   *Tsw* est contourné par des souches en Italie et en Espagne et cède au-delà de ~30 °C ; le gène *N*
+   des nématodes faiblit dans un sol à 28-32 °C (UC IPM), même si le désert californien ne l'a pas
+   cassé (Aguiar 2014). Un hybride « résistant » n'est pas un hybride qui pardonne la négligence.
+
+Ce que le passage ajoute variété par variété (grade) :
+
+| Stress | Variétés du commerce | Lignées et porte-greffes (pro ou collection) |
+| --- | --- | --- |
+| **Sel, eau dure** — axe proposé `saltTolerance` | Early Jalapeño, Santa Fe Grande, NuMex Sweet (A, Niu 2010) ; seuil ≤ 3 dS m⁻¹ (A, Baath 2016) ; **Habanero** 28 % de survie à 4,1 dS m⁻¹ | NMCA 10652, 3441 |
+| Peu d'arrosage, pleine terre humide | Espelette / Gorria (C, cahier des charges) | — |
+| Sécheresse mesurée | Dalle Khursani modéré (B) | Arka Lohit, LCA-334 (B, Inde) |
+| Nuits fraîches | rien de nouveau chez les paprikas hongrois (Darina, Édesalma, Rekord : pas de différence, Rácz 2023) | GanZi (A) ; porte-greffes d'altitude *C. pubescens* CP 3 et *C. baccatum* CB 9 (A, Agnello 2024) |
+| Saison courte | Ace (B, CSU 2019-2023), Early Jalapeño (D) | — |
+| Canicule | Serrano (A), Takanotsume (A) ; **Cheongyang sensible** (A, Rajametov 2021) | NW Bigarim (A) ; porte-greffes A57, TERMABER®, NIBER® (A, Gisbert-Mullor 2023-2026) |
+| Sol infesté (*Phytophthora*) | — | CM-334 (Serrano Criollo de Morelos) en porte-greffe : 0 % contre 70 % (A) ; PR 920-922 (A) ; commerciaux Terrano, Robusto, Snooker, Capsifort (D, extraits) |
+| Flétrissement bactérien | — | Konesian Hot (A), PR 920-922 (A), lignées AVRDC MC4, MC5, PBC631 |
+| Nématodes | Carolina Wonder, Charleston Belle, Carolina Cayenne (A, gène *N*) | — |
+| Virus | hybrides codés Tm / TSWV 0 / PVY (C) | *Tsw* de *C. chinense* PI 152225 |
+| Anthracnose (pluie) | — | landraces de Bhut Jolokia (B) ; *C. baccatum* PBC80/81 (D) |
+
+Conséquences pour le guide :
+
+- **Ajouter l'axe « sel et eau dure »** (`saltTolerance`) : c'est le seul stress du second passage
+  avec des variétés du commerce et un seuil chiffré (3 dS m⁻¹) — utile pour l'eau de puits, les bords
+  de mer et les arrosages à l'eau très calcaire. À décider par le propriétaire avant de toucher au
+  schéma.
+- **Le sol trempé a une réponse partielle** : greffer sur CM-334 protège du *Phytophthora* (le tueur
+  des sols mouillés) sans rien changer à l'asphyxie. La page « Sol argileux » peut renvoyer à la
+  greffe pour le jardinier qui perd ses plants chaque année au même endroit.
+- **Le rocoto devient un porte-greffe** : sa tolérance aux nuits fraîches se transmet à un poivron
+  greffé (Agnello 2024). Idée de page pour le domaine Reproduction (« Greffer un piment : pourquoi,
+  sur quoi »), à proposer.
+- **Une page « Lire les codes de résistance d'un sachet »** (HR, IR, T ; Tm, TSWV, Xcv…) manque au
+  domaine Graines ; le tableau UF/IFAS et le PDF Enza Zaden en sont la base.
+- Early Jalapeño est le seul cultivar présent sur trois axes (sel A, saison courte D, facilité) ;
+  Serrano sur deux avec preuve A (canicule, *Phytophthora* via CM-334). Ce sont les meilleurs
+  candidats « increvables ET bons » du catalogue actuel.
+
+## 6. Ce qui reste à faire
 
 - Lire en bibliothèque les trois HortScience bloqués (Stommel 2005, Niu 2006, Gajanayake 2011) pour
   les chiffres par cultivar.
@@ -79,4 +134,7 @@ reste vide tant que `scores.taste` n'est pas renseigné par la fiche.
 - Chercher des retours datés de cultivateurs sur Black Olive, Purple Flash, Calico, Basket of Fire,
   Apache dans un vrai stress (oubli de trois semaines, argile, mi-ombre) — aujourd'hui aucun.
 - Décider si `lowFertilityTolerance` se remplit au phosphore seul (Pereira-Dias) ou attend une mesure
-  azote.
+  azote ; décider l'ajout de `saltTolerance`.
+- Lire les trois sources bloquées du second passage : Kumar-Lin-Ebert (AVRDC), HortScience 1998 (Carolina
+  Wonder), l'essai thaï d'anthracnose ; retrouver les résistances des porte-greffes européens (Terrano,
+  Robusto, Capsifort) chez leurs obtenteurs.

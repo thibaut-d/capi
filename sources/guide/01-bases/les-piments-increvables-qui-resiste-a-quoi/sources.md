@@ -1,7 +1,8 @@
 # Sources — Les piments increvables : qui résiste à quoi ? (axe `HARDY_VARIETIES`)
 
-Recherche ciblée du 2026-09-19 : **57 URL ouvertes ou tentées, 42 lues** (page, PDF ou abstract
-complet via curl, WebFetch, Semantic Scholar, Consensus), 15 bloquées ou non lues. Question posée : *pour chaque axe de résistance, quelles variétés tiennent, avec
+Recherche ciblée du 2026-09-19 en deux passages : **91 URL ouvertes ou tentées, 68 lues** (page, PDF ou
+abstract complet via curl, WebFetch, Semantic Scholar, Consensus), 23 bloquées ou non lues. Le second
+passage (section 11) élargit aux **landraces anciennes** et aux **hybrides et porte-greffes spécialisés**. Question posée : *pour chaque axe de résistance, quelles variétés tiennent, avec
 quelle preuve — et que valent-elles au goût ?* Synthèse et règles dans
 [hardy-varieties-notes.md](../../../../docs/content/hardy-varieties-notes.md). Fiches par variété :
 [Black Pearl](../../varietes/black-pearl/sources.md), [Capsicum flexuosum](../../varietes/capsicum-flexuosum/sources.md).
@@ -274,3 +275,146 @@ stade, autre espèce).
 | Acta Hort 1185_35 | criblage multivarié de cultivars résistants à la sécheresse | accès refusé |
 | Lady Bird Johnson Wildflower Center — chiltepin | eau, ombre, sol | Cloudflare |
 | thehotpepper.com — fils « most robust, vigorous » (19744), « best pepper to grow » (72716) | retours de cultivateurs | Cloudflare |
+
+## 11. Second passage — landraces anciennes et hybrides spécialisés (2026-09-19)
+
+34 URL de plus (26 lues). Question : *les variétés de terroir sélectionnées pendant des siècles dans un
+climat dur, et les hybrides ou porte-greffes créés pour un stress précis, tiennent-ils mieux que les
+ornementales « increvables » ?* Réponse courte : oui, mais **chacun pour un seul stress**, et souvent
+ce stress n'est pas celui qu'on croit (les landraces des régions sèches sont irriguées ; les hybrides
+« résistants » le sont à une maladie codée sur le sachet, pas à la négligence).
+
+### 11.1 Sel et eau dure : un axe qui manquait
+
+- [Niu, Rodriguez, Call, Bosland, Ulery & Acosta 2010 — Responses of eight chile peppers to saline water irrigation](https://consensus.app/papers/details/49de99d78d51553fa7e9da5bc36288ef/) — article · Scientia Horticulturae 126:215-222 · Texas A&M El Paso et NMSU · anglais ★★★★
+  · Relue : abstract complet · Ce qu'on y prend : champ, sol sablo-limoneux, eau à 0,82 / 2,5 / 4,1 dS m⁻¹ ; à 4,1 : survie **100 % pour l'accession NMCA 10652**, puis **'Early Jalapeno'**, 'NuMex Sweet', 'Pimienta De Chiera', 'Santa Fe Grande', 'Golden Treasure', 'NuMex Joe E. Parker' ; **'Habanero' 28 % de survie**, −92 % de biomasse, −86 % de fruits ; 'Santa Fe Grande' et NMCA 10652 perdent le moins de fruits (−19 %, −26 %). Les sensibles accumulent Na⁺ et/ou Cl⁻ dans les feuilles, sauf Early Jalapeno qui tolère malgré l'accumulation.
+  · Axes : **sel A** : Early Jalapeño, Santa Fe Grande ; *contre* : Habanero (chinense)
+
+- [Texas A&M AgriLife El Paso — Evaluation of salt tolerance of chile peppers (fiche projet, PDF)](https://agrilife.org/elpaso/files/2018/06/06-Evaluation-of-Salt-Tolerance-of-Chile-Peppers.pdf) — institution · Genhua Niu & Youping Sun · 2018-07-05 · anglais ★★★
+  · Relue : oui (PDF, copie `niu-sun-tamu-el-paso-salt-tolerance-chile-peppers-2018.pdf`) · Ce qu'on y prend : « Genotype variations in salt tolerance in over 20 varieties were found. Early Jalapeno was found to be one of the salt tolerant genotypes while Habanero was salt sensitive » ; mécanismes : ajustement osmotique, exclusion partielle de Na⁺/Cl⁻ ; les sels s'accumulent en surface du sol avec le temps.
+  · Axes : sel **C** (résumé institutionnel de A)
+
+- [Baath, Shukla, Bosland, Steiner & Walker 2016 — Irrigation water salinity influences at various growth stages of *Capsicum annuum*](https://consensus.app/papers/details/a46d27fbdc915194a90d48d12bd2d38f/) — article · Agricultural Water Management · NMSU · anglais ★★★★
+  · Relue : abstract complet · Ce qu'on y prend : cinq cultivars (AZ 1904, NuMex Joe E. Parker, NuMex Sandia Select, LB 25, 3441) à 0,6 / 3 / 5 / 8 dS m⁻¹ ; la germination finale n'est pas touchée mais retardée ; levée et croissance touchées dès **≥ 3 dS m⁻¹** ; **« the selected chile pepper cultivars can be irrigated up to an irrigation water salinity level of ≤ 3 dS/m »** ; 3441 le plus tolérant. Seuil à retenir pour l'eau du robinet ou de puits.
+  · Axes : sel **A** (seuil 3 dS m⁻¹)
+
+- [Prodhan et al. 2024 — Morpho-physiological response of salt-tolerant chili genotypes under saline conditions](https://consensus.app/papers/details/8dccbd44aeb5544faaf1e7c1686e477a/) — article · Bangladesh ★ · Relue : abstract · huit génotypes codés (G4 tolérant) à 3/6/9 dS m⁻¹ ; sans variété nommée. Axes : sel **E**
+
+### 11.2 Landraces de climat sec : irriguées, pas « résistantes »
+
+- [INAO — Cahier des charges de l'AOP « Piment d'Espelette »](https://extranet.inao.gouv.fr/fichier/cdcpimentdespelette.pdf) — réglementaire · INAO · s.d. (commission permanente) · français ★★★★
+  · Relue : **oui** (PDF, copie `inao-cahier-des-charges-piment-d-espelette.pdf`)
+  · Ce qu'on y prend : aire du Labourd fermée par un « vaste cirque » de sommets « prépondérant sur les conditions climatiques locales » ; variété **Gorria** « ou semences de variété locale répondant au type variétal » ; « Les producteurs peuvent utiliser les semences provenant de leur exploitation » (sélection à la ferme) ; plantation du 1er avril au 15 juillet, **pleine terre, culture sous abri interdite** ; **« Au-delà d'une période maximale d'un mois à compter du début de la plantation… l'irrigation est interdite »** sauf dérogation en sécheresse persistante ; voile non tissé contre le gel du 1er avril au 31 mai et après le 25 octobre ; traitements systématiques interdits ; récolte échelonnée jusqu'aux gelées. Une landrace conduite **sans irrigation en climat océanique humide** : c'est le vrai « peu d'arrosage » documenté, en pleine terre, avec le climat basque comme condition.
+  · Axes : peu d'arrosage en pleine terre (climat humide) **C** ; pluie et humidité **C** (culture obligatoirement dehors) ; gel : *voile obligatoire* (pas de tolérance)
+
+- [Grist — Drought drives Middle Eastern pepper farmers out of business (Gary Nabhan)](https://grist.org/article/2010-01-15-drought-drives-middle-eastern-peppers/) — presse · 2010-01-15 · anglais ★★
+  · Relue : oui · Ce qu'on y prend : pluies à 30-40 % de la normale depuis 2007 en Turquie, nord de la Syrie et Irak ; 160 villages abandonnés près d'Alep, 200 000 ruraux partis ; **aucune affirmation de tolérance à la sécheresse du piment d'Alep** — la sécheresse a détruit la culture. Une landrace d'une région sèche est une plante *irriguée* dans une région sèche.
+  · Axes : sécheresse : *contre le mythe « landrace du désert »* **B**
+
+- [Wikipedia — Urfa biber](https://en.wikipedia.org/wiki/Urfa_biber) — encyclopédie · CC BY-SA ★ · Relue : oui · Ce qu'on y prend : landrace de Şanlıurfa, récolte d'août à octobre sous **40-50 °C** ; 7 500 SHU ; séchage-« sudation » traditionnel. Rien sur l'eau ni la tolérance : la chaleur est celle de la récolte, pas une preuve de nouaison sous canicule. Axes : canicule **D**
+- [Wikipedia — Aleppo pepper](https://en.wikipedia.org/wiki/Aleppo_pepper) et [Know the Pepper — Aleppo](https://knowthepepper.com/peppers/aleppo/) — Relues : non (extraits) · « stable landrace, adapted to the local Mediterranean climate » : claim générique. Axes : **D**
+
+- [Origin-GI — Byadagi chilli (dossier d'indication géographique, PDF)](https://www.origin-gi.com/wp-content/uploads/2017/01/128-byadagi-chilli.pdf) — dossier officiel · Karnataka · anglais ★★★
+  · Relue : oui (PDF) · Ce qu'on y prend : « grown on black cotton soil with pH 5.4-6.8 » ; type **Kaddi** « suitable under rain fed conditions » et « reasonably resistant to pests and diseases », type **Dabbi** « more susceptible » ; district de Haveri. Une landrace *pluviale* (mousson) en sol noir à forte rétention — mais rien de mesuré.
+  · Axes : sol lourd à forte rétention + pluvial **C** (Byadagi Kaddi) ; maladies **C**
+
+- [Ramana, Manivannan, Upadhyay & Umadevi 2025 — Leaf ionome signatures as drought tolerance indicators in chilli](https://pmc.ncbi.nlm.nih.gov/articles/PMC12661429/) — article · Frontiers in Plant Science · Inde · CC BY ★★★
+  · Relue : oui · Ce qu'on y prend : huit cultivars indiens sous PEG 0-20 % en hydroponie, 30 j ; **'Arka Lohit'** le plus tolérant, **'LCA-334'** très tolérant, **'Dalle Khursani'** (chinense du Sikkim/Népal) modéré ; 'LCA-353' « did not survive » à 20 %, 'Arka Mohini', 'G4', 'CA-960', 'LCA-625' sensibles. Cultivars indiens disponibles en Inde seulement ; Dalle Khursani se trouve chez les collectionneurs.
+  · Axes : sécheresse **B** (Arka Lohit, LCA-334) ; Dalle Khursani **B** modéré
+
+### 11.3 Landraces de climat froid ou d'altitude
+
+- [Zhang et al. 2022 — Transcriptome and metabolome analyses reveal molecular responses of two pepper cultivars to cold stress](https://pmc.ncbi.nlm.nih.gov/articles/PMC8981722/) — article · Frontiers in Plant Science · Chine · CC BY ★★★
+  · Relue : oui · Ce qu'on y prend : 45 matériels criblés ; **'GanZi' (GZ), variété pérenne résistante au froid** (Ganzi, Sichuan, plateau tibétain oriental) contre 'XianSheng' (XS), annuelle sensible ; à 4 °C, XS s'enroule à 6 h et flétrit à 24 h, **GZ « grew normally with no leaf symptoms after 24 h »** ; proline et SOD plus élevées chez GZ. Non disponible hors Chine, mais preuve qu'une landrace pérenne de montagne tient un froid non gélif que l'annuelle ne tient pas.
+  · Axes : nuits fraîches / froid non gélif **A** (GanZi)
+
+- [Rácz, Czégény, Kutyáncsánin, Nagy, Hideg & Csepregi 2023 — Fight against cold: photosynthetic and antioxidant responses of different bell pepper cultivars to cold stress](https://link.springer.com/article/10.1007/s42977-023-00182-3) — article · Biologia Futura · Hongrie ★★★
+  · Relue : abstract (curl) · Ce qu'on y prend : trois poivrons hongrois ('Darina', 'Édesalma', 'Rekord') passés de 25/20 à **15/10 °C** ; **« despite their differences, the tested pepper varieties did not show different cold responses »**. La réputation « paprika hongrois = résistant au froid » n'est pas soutenue ici.
+  · Axes : nuits fraîches : *pas de différence* **B**
+
+- [Agnello et al. 2024 — High-altitude accessions of *Capsicum baccatum* and *C. pubescens* as rootstocks to enhance suboptimal-temperature tolerance of pepper](https://consensus.app/papers/details/e9aa1cc50c33591f9b558efe29e0135a/) — article · Scientia Horticulturae · Italie · anglais ★★★★
+  · Relue : abstract complet · Ce qu'on y prend : accessions d'altitude CB 5, CB 9 (*baccatum*) et CP 2, CP 3, CP 4 (*pubescens*) comme **porte-greffes** contre le porte-greffe commercial 'Capsifort' ; 28 j à 15/5 °C : CP 3 meilleure photosynthèse, CP 2 et CP 3 plus de biomasse que Capsifort ; greffon 'Tiberio' sur CB 9 ou CP 3 : fluorescence et photosynthèse supérieures, proline réduite ; en serre commerciale, mêmes rendements commercialisables. **Le rocoto comme racines pour un poivron de saison fraîche** : la tolérance au froid de *pubescens* passe par la greffe.
+  · Axes : nuits fraîches **A** (porte-greffe pubescens/baccatum)
+
+- [Kang et al. 2022 — Integrated transcriptomic and metabolomic analyses of cold-tolerant and cold-sensitive pepper species](https://pmc.ncbi.nlm.nih.gov/articles/PMC9224482/) — article · IJMS · CC BY ★★ · Relue : abstract · Ce qu'on y prend : *C. pubescens* = espèce tolérante de référence dans la comparaison ; trois modules de gènes liés au froid. Axes : froid non gélif **E** (pubescens)
+
+- [Salas-Zeta et al. 2026 — Comprehensive morpho-functional profiling of Peruvian Andean *C. pubescens* germplasm](https://pmc.ncbi.nlm.nih.gov/articles/PMC12845375/) — article · Plants 15(2):288 · CC BY ★★★
+  · Relue : oui · Ce qu'on y prend : 78 accessions de rocoto de six régions (Arequipa, Ayacucho, Cajamarca, Huánuco, La Libertad, Puno) évaluées à Santa Rita (1 296 m, 19,2 °C de moyenne, 28,7 % d'humidité) ; huit génotypes supérieurs (PER1002988, PER1002877…). Rien sur le froid ; utile pour dire que le rocoto est une *population* variable, pas une variété.
+  · Axes : — (diversité)
+
+- [Colorado State University — Five years of research reveals top tomato and pepper varieties for Northern Colorado](https://engagement.source.colostate.edu/five-years-of-research-reveals-top-tomato-and-pepper-varieties-for-northern-colorado/) — institution · CSU Extension Master Gardeners, Larimer County · 2019-2023 · anglais ★★★
+  · Relue : oui · Ce qu'on y prend : 15 poivrons ; **'Ace' le plus précoce** les deux années, 'Olympus' le plus productif ; saison courte, grêle de juillet 2019 : « growing early-maturing varieties may allow the plants to recover ». Précocité = résistance à la saison courte, pas au froid.
+  · Axes : saison courte **B** (Ace)
+
+- [Oregon State University Extension — EC 1227 Grow your own peppers](https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers) — institution · anglais ★★★
+  · Relue : oui · Ce qu'on y prend : « California Wonder and Yolo Wonder are two of the most dependable producers in Oregon » ; Anaheim College 64, NuMex Conquistador, Ancho, Carmen, Hungarian Wax ; nuits 60-70 °F, « Blossoms may not set fruit if temperatures are below these ranges » ; +15-20 j de maturation en Oregon ; voile, paillage plastique ou serre au-delà de 120 j. Recommandations, pas de mesure.
+  · Axes : climat frais **C**
+
+- [Sandia Seed — Early Jalapeño (short season, cool climate)](https://www.sandiaseed.com/products/early-jalapeno) et [Northern Homestead — Growing peppers in a cold climate](https://northernhomestead.com/growing-peppers-in-cold-climate/) — vendeur et blog · Relues : non (extraits) · Early Jalapeño 65 j « ideal for cooler climates » ; Hero, Mulato Isleño, Paper Dragon, Serrano « surprisingly productive even in cool summers ». Axes : climat frais **D** — à croiser : Early Jalapeño est aussi tolérant au sel (Niu 2010) et Serrano à la canicule (Reddy 2007) : le seul cultivar présent sur trois axes.
+
+### 11.4 Chaleur : landraces, hybrides et porte-greffes thermotolérants
+
+- [Rajametov, Yang, Cho, Chae & Jeong 2021 — Heat-tolerant hot pepper exhibits constant photosynthesis via increased transpiration rate, high proline content and fast recovery in heat stress condition](https://pmc.ncbi.nlm.nih.gov/articles/PMC8275607/) — article · Scientific Reports · Corée · CC BY ★★★★
+  · Relue : oui · Ce qu'on y prend : 42 °C jour et nuit pendant 10 j ; **'NW Bigarim' tolérant**, **'Chyung Yang' (Cheongyang) sensible** — photosynthèse effondrée à 7 j chez CY, stable chez NB grâce à une transpiration plus forte (refroidissement) ; proline en hausse continue chez NB ; NB retrouve sa hauteur à 56 j, CY à 70 j. Le piment standard coréen n'est donc pas thermotolérant.
+  · Axes : canicule (végétatif) **A** : NW Bigarim ; *contre* : Cheongyang
+
+- [Wikipedia — Cheongyang chili pepper](https://en.wikipedia.org/wiki/Cheongyang_chili_pepper) — Relue : oui · hybride des années 1980 (Yoo Il-Woong, Jeju × Thai), droits passés à Monsanto ; 10 000 SHU. Un « hybride spécialisé » pour le piquant et l'été coréen, pas pour la chaleur extrême (voir ci-dessus).
+
+- [Gisbert-Mullor et al. 2023 — Rootstock-mediated physiological and fruit set responses in pepper under heat stress](https://consensus.app/papers/details/6488be23a8955d32bd0a0f96ceca27be/) et [Gisbert-Mullor et al. 2026 — Grafting onto thermotolerant hybrid rootstocks enhances heat stress tolerance in sweet pepper](https://consensus.app/papers/details/536fb6d594545ecdba8c1ee03d33c541/) — articles · Scientia Horticulturae · Valence (UPV) · anglais ★★★★
+  · Relues : abstracts complets · Ce qu'on y prend : serre à 38/22 °C contre 28/22 ; porte-greffe **A57** tolérant : moins de fuite d'électrolytes, plus de proline dans les anthères, **meilleure germination du pollen et meilleure nouaison** que le non greffé ; porte-greffes hybrides commerciaux **NIBER®** et **TERMABER®** : TERMABER augmente le rendement commercialisable sous chaleur en réduisant la nécrose apicale. La chaleur se combat aussi par les racines.
+  · Axes : canicule (nouaison) **A** (porte-greffes A57, TERMABER)
+
+- [Fumia et al. 2023 — Exploration of high-throughput data for heat tolerance selection in *Capsicum annuum*](https://consensus.app/papers/details/b4a83f47b73455f7a1838daef3c40786/) — article · The Plant Phenome Journal · projet G2P-SOL ★★ · Relue : abstract · 33 génotypes de la core collection prometteurs pour la chaleur, non nommés dans l'abstract. Axes : **E**
+- [Usmani et al. 2024 — Genetic diversity analysis for heat stress tolerance in chili](https://consensus.app/papers/details/84afc684389a5f33aecb6fad73dc8d93/) — préprint bioRxiv · Pakistan ★ · Relue : abstract · 785 génotypes au champ, tolérants codés. Axes : **E**
+
+### 11.5 Maladies du sol et de l'air : ce que « résistant » veut dire sur un sachet
+
+- [Pérez-Reyes, Leyva-Mir, Pérez-Grajales, Martínez-Damián & Castro-Brindis 2025 — Resistance to *Phytophthora capsici* in manzano chili grafted onto CM-334](https://www.scielo.org.mx/scielo.php?script=sci_arttext_plus&pid=S0185-33092025000200008&lng=en) — article · Revista Mexicana de Fitopatología 43(2) · espagnol/anglais ★★★★
+  · Relue : oui · Ce qu'on y prend : rocoto/manzano ('Maruca', 'Jhos', 'Dali') greffé sur la landrace **Serrano Criollo de Morelos 334 (CM-334)** en sol naturellement infesté : **70 % d'incidence chez les non greffés (morts en 14 j), 0 % chez les greffés**, −2 % de rendement seulement ; production pluriannuelle (4 cycles et plus). CM-334 est *la* source mondiale de résistance polygénique à *P. capsici* (12 QTL, majeur sur le chromosome 5).
+  · Axes : pourriture du collet / sol infesté **A** (CM-334 en porte-greffe) — c'est aussi une réponse partielle à « sol qui reste trempé » : le pathogène de l'eau stagnante, pas l'asphyxie
+
+- [Jang, Yang, Cho, Um, Ko & Chun 2012 — Effect of grafting on growth and incidence of Phytophthora blight and bacterial wilt of pepper](https://link.springer.com/article/10.1007/s13580-012-0074-7) — article · Horticulture, Environment, and Biotechnology · Corée ★★★
+  · Relue : abstract (curl) · Ce qu'on y prend : greffon 'Nokkwang' sur cinq porte-greffes commerciaux ('Kataguruma', 'Konesianhot', 'Koregon PR-380', 'PR-power', 'Tantan') et neuf lignées ; **'PR 920', 'PR 921', 'PR 922'** résistants aux deux maladies sans perte de rendement ni de qualité ; rendement le plus élevé sur 'Konesianhot'.
+  · Axes : Phytophthora + flétrissement bactérien **A** (porte-greffes coréens)
+
+- [Lee et al. 2022 — QTL mapping for resistance to bacterial wilt caused by two isolates of *Ralstonia solanacearum* in chili pepper](https://pmc.ncbi.nlm.nih.gov/articles/PMC9229654/) — article · CC BY ★★★ · Relue : oui · **'Konesian Hot'** (F1 coréen) fortement résistant à trois isolats ; QTL sur 5, 6, 7, 8, 9, 10 ; accessions résistantes citées : MC4, MC5, HC10, PBC066, PBC631 (AVRDC). Axes : flétrissement bactérien **A** (Konesian Hot)
+
+- [Aguiar, Bachie & Ploeg 2014 — Response of resistant and susceptible bell pepper to a Southern California *Meloidogyne incognita* population](https://pmc.ncbi.nlm.nih.gov/articles/PMC4284086/) — article · Journal of Nematology · CC ★★★
+  · Relue : oui · Ce qu'on y prend : **'Carolina Wonder' « virtually free of root galls »**, 'Charleston Belle' intermédiaire, 'Crusader', 'Baron', 'Sweet Mini Pepper' très galeux (−17 à −50 % de rendement) ; rendement des résistants intact ; pas de rupture de résistance sous le désert californien (contrairement aux craintes > 28 °C).
+  · Axes : nématodes **A** (Carolina Wonder, Charleston Belle — gène *N*, USDA Charleston 1997)
+
+- [UC IPM — Peppers : Nematodes](https://ipm.ucanr.edu/agriculture/peppers/nematodes/) — institution · anglais ★★★ · Relue : oui · « Charleston Belle », « Carolina Wonder », **« Carolina Cayenne » (piment fort résistant)** ; « Under high soil temperature conditions (82-90 °F) the level of resistance may decrease ». Axes : nématodes **C** ; réserve chaleur du sol
+- [WorldVeg / HortScience 1998 — 'Carolina Wonder' and 'Charleston Belle': southern root-knot nematode-resistant bell peppers](https://worldveg.tind.io/record/26740?ln=en) — Relue : **non** (403) ; attendu : parents Yolo Wonder B et Keystone Resistant Giant, gène *N*, 63-70 j.
+
+- [UF/IFAS EDIS — Chapter 13. Pepper Production (Vegetable Production Handbook of Florida)](https://edis.ifas.ufl.edu/publication/CV130) — institution · anglais ★★★★
+  · Relue : oui (curl) · Ce qu'on y prend : la **clé des codes** (R, IR, HR, T ; Xcv races 1-10, TMV, PVY, TSWV, Pc, Tm, TEV, PepMo, ToM) et une liste de poivrons hybrides avec leurs résistances (Antebellum « R to Xcv 1-10 and TMV 0; IR to TSWV », Aristotle, Autry, Blitz, Boca, Green Machine, Nitro S10 « IR to Pc, TSWV, Xcv 0-10 », Placepack, Provider…). C'est le modèle de lecture d'un sachet : une résistance = un pathogène + une race.
+  · Axes : maladies **C** (catalogue institutionnel)
+
+- [Enza Zaden — Resistances (codes ISF, PDF)](https://www.enzazaden.com/us/-/media/files/enza-zaden/general/usa/resistances.pdf) — semencier · anglais ★★ · Relue : oui (PDF, copie `enza-zaden-resistances-codes-usa.pdf`) · « HR: High Resistance | IR: Intermediate Resistance | T: Tolerance » ; codes piment : PepMoV, PepYMV, PVY 0/1/1.2, TEV, Tm 0-3 (tobamovirus), TSWV 0, Xcv 1-10, Pc, Lt (*Leveillula*), Ma/Mi/Mj (nématodes). Axes : maladies **C**
+
+- [Tsw — TSWV resistance from *C. chinense* PI 152225](https://link.springer.com/article/10.1023/A:1002997522379) et [Two field isolates of TSWV overcome the hypersensitive response… PI152225](https://pubmed.ncbi.nlm.nih.gov/30841085/) — articles · Relues : non (extraits de recherche) · gène dominant *Tsw* introgressé dans la plupart des hybrides ; **contourné par des souches en Italie, Espagne, Australie, et « broken by high temperatures »** — un « HR TSWV 0 » ne vaut que pour la souche 0 et sous 30 °C. Axes : virus **C** avec réserve
+
+- [Dwivedi, Tirkey, Katoch & Prasad 2022 — Evaluation of resistance against anthracnose in chilli landraces from north-eastern India](https://www.cambridge.org/core/journals/plant-genetic-resources/article/abs/evaluation-of-resistance-against-anthracnose-colletotrichum-capsici-and-c-gloeosporioides-in-chilli-landraces-collected-from-the-northeastern-region-of-india/CE82E170233F4C8D4290AB6F77F8268B) — article · Plant Genetic Resources 19(6) ★★★ · Relue : abstract (curl) · 24 landraces de **Bhut Jolokia** et 7 cultivars ; huit génotypes (CC0164, CC0165, CC0191, CC0192, CC0202, CC0206, CC0209, CC0218) hautement résistants au champ. La landrace la plus humide du monde (Assam, 2 000-3 000 mm) contient de la résistance à l'anthracnose ; les codes ne sont pas des variétés du commerce.
+  · Axes : pluie / anthracnose **B** (Bhut Jolokia, certaines populations)
+
+- [PMC3770561 — Differential resistances to anthracnose in *Capsicum baccatum*](https://ncbi.nlm.nih.gov/pmc/articles/PMC3770561) et [TJAS — Field resistance of chilli cultivars against anthracnose (Thaïlande)](https://www.thaiscience.info/journals/Article/TJAS/10899361.pdf) — Relues : non (le PDF thaï renvoie une page HTML vide) · *C. baccatum* (PBC80, PBC81) est la source classique de résistance à l'anthracnose introgressée par l'AVRDC. Axes : **D** tant que non lus
+
+- [Kumar, Lin & Ebert — Pepper germplasm dissemination by AVRDC](https://www.academia.edu/69947054/) — Relue : **non** (403). Attendu : lignées PBC / AVPP tolérantes à la chaleur et résistantes (flétrissement bactérien, anthracnose, virus) distribuées aux programmes nationaux.
+
+### 11.6 Ce que ce passage ajoute à la grille
+
+| Axe | Ajout | Grade |
+| --- | --- | --- |
+| **Sel, eau dure** (nouvel axe proposé : `saltTolerance`) | Early Jalapeño, Santa Fe Grande, NuMex Sweet ; seuil ≤ 3 dS m⁻¹ ; Habanero très sensible | A |
+| Peu d'arrosage en pleine terre | Espelette / Gorria : irrigation interdite au-delà d'un mois (climat océanique humide) | C |
+| Sécheresse (mythe) | Alep, Urfa : landraces *irriguées* de régions sèches, détruites par la sécheresse 2007-2010 | B (contre) |
+| Sécheresse (mesure) | Arka Lohit, LCA-334 (Inde) ; Dalle Khursani modéré | B |
+| Sol lourd pluvial | Byadagi Kaddi en sol noir, pluvial | C |
+| Nuits fraîches | GanZi (landrace pérenne du Sichuan) ; porte-greffes *pubescens* CP 3 / *baccatum* CB 9 ; paprikas hongrois : pas de différence | A / A / B |
+| Saison courte | Ace (CSU), Early Jalapeño (D) | B / D |
+| Canicule | NW Bigarim (A), Cheongyang sensible (A) ; porte-greffes A57, TERMABER (A) | A |
+| Sol infesté (*Phytophthora*) | CM-334 en porte-greffe : 0 % contre 70 % ; porte-greffes coréens PR 920-922 | A |
+| Flétrissement bactérien | Konesian Hot, PR 920-922 | A |
+| Nématodes | Carolina Wonder, Charleston Belle, Carolina Cayenne (gène *N*) ; réserve > 28 °C de sol | A |
+| Virus | codes ISF (Tm, TSWV 0, PVY, Xcv 1-10) ; *Tsw* contourné par des souches et par la chaleur | C |
+| Anthracnose (pluie) | landraces de Bhut Jolokia résistantes ; *C. baccatum* PBC80/81 | B / D |
