@@ -281,6 +281,11 @@ un *chinense* en intérieur et « 1-2 semaines » en général), un nombre de fr
 
 ## 9. Ce que le moteur et le catalogue en font
 
+**Décision du 2026-09-19** : l'aptitude devient aussi une **note visible**, `pruning` (« taillé
+court »), septième axe de `crops/chili.json`, distincte de « petit pot » ; barème et règle du « ~ »
+dans [variety-data-design.md § 7](variety-data-design.md). Le trait `pruningTolerance` et le bloc
+`evidence.compactPruning` ci-dessous en sont la provenance.
+
 - Le trait **`traits.pruningTolerance`** (low / medium / high) reste la valeur universelle de la
   fiche ; cet axe lui donne une **provenance** : `high` s'appuie sur B (Charapita, Limón, Black
   Prince…) ou sur l'espèce (E) ; le validateur signale un `high` sans observation ni justification.

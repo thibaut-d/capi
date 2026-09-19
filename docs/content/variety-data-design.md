@@ -137,7 +137,8 @@ existe ; rien n'est affiché vide.
 | --- | --- | --- | --- | --- |
 | 1 | **Héros** | photo héros | nom en très grand, espèce en petit, accroche manuscrite, badge de particularité | 1 image, 1 accroche, 1 badge |
 | 2 | **Identité** | — | 4 cartes : espèce · origine · créée par (ou « type traditionnel ») · particularité ; + une ligne **statut** : « Courante — 7 semenciers » / « Spécialité de Tummelsta » / « Rare » | 4 cartes + 1 ligne |
-| 3 | **Évaluations** | — | 6 lignes : goût, force, précocité, facilité, productivité, petit pot — picto, libellé, 5 pictos, note, microphrase | 6 lignes |
+| 3 | **Le piment** (notes) | — | 2 lignes : ❤️ goût, 🌶 force (avec son ancre : « comme un cayenne ») — picto, libellé, 5 pictos, note, microphrase | 2 lignes |
+| 3 bis | **La culture** (notes) | — | 5 lignes : ⚡ précocité, 🌱 facilité, 🧺 productivité, 🪴 petit pot (volume racinaire), ✂️ **taillé court** (reste productif tenu bas — bonchi, étagère ; « ~ » quand la note vient de l'espèce et de la taille des fruits, sans observation) | 5 lignes |
 | 4 | **En chiffres** | — | quatre grandes cartes, valeurs énormes : 🌿 hauteur · ⏱ maturation (jours après repiquage) · 🪴 pot minimum · 🪴 pot recommandé ; « ~ » devant une estimation ; repère d'échelle à côté de la hauteur (§ 9) | 4 cartes |
 | 5 | **La plante** | plante entière ; plant en pot à l'échelle (main ou pot 10 L) | largeur · port · vit plusieurs années ✓/✗ · accepte la taille | 2 images + 4 lignes |
 | 6 | **Le fruit** | fruit + coupe | couleur (avec la séquence vert → rouge) · taille (avec repère : petit pois, pièce, main) · forme · arômes · brûlure (arrivée, durée) · usages | 2 images + 6 lignes |
@@ -209,7 +210,7 @@ Pour tenir cette discrétion, **cinq liens au lieu de huit**, chacun sous une se
 
 | Lien (« Détails ›») sous | Contenu |
 | --- | --- |
-| **Évaluations** | pour chaque note : la justification ; les chiffres précis qui la portent — SHU en fourchette avec « mesuré HPLC » / « chiffre vendeur » / « ~ estimé », PPFD min, températures nuit/jour, jours à maturité depuis semis et depuis repiquage, volumes |
+| **Le piment / La culture** (un lien sous chaque écran de notes) | pour chaque note : la justification ; les chiffres précis qui la portent — SHU en fourchette avec « mesuré HPLC » / « chiffre vendeur » / « ~ estimé », PPFD min, températures nuit/jour, jours à maturité depuis semis et depuis repiquage, volumes ; pour « taillé court » : le levier (génétique / pot / taille), la hauteur observée, le coût (« + 2 à 4 semaines avant la première récolte ») |
 | **Chez toi** | la liste complète ✅ ⚠️ ❌ par critère, avec la valeur du setup et le trait de la variété |
 | **Identité** | stabilité en clair (« population fixée », « hybride F1 », « sélection en cours, F4 annoncée par Fatalii », « instable : les vendeurs le disent », « type traditionnel variable ») ; obtenteur et année ; variété propre ✓/✗ ; famille et formes ; autres noms ; doublons connus ; espèce et incertitudes taxonomiques ; reproduction (autofertile, allogamie, auto-incompatible) |
 | **Observé / Ça résiste à quoi** | chaque observation : qui, où, quand, conditions, ce qui a été vu, grade, réserve — un seul lien pour les deux sections quand elles sont contiguës |
@@ -233,9 +234,10 @@ lumière]
 
 **Fiche longue** — Héros « Petit fruit, énorme sensation ! », badge 1,6 M SHU · Identité : chinense ·
 Caroline du Sud, USA · créée par Ed Currie (PuckerButt) · record 2013-2023 · **Courante — 7
-semenciers, n° 1 chez quatre d'entre eux** · Évaluations : goût 4 « fruité et intense », force 5
-« extrême », précocité 2 « cycle long », facilité 3 « demande de l'attention », productivité 4,
-petit pot 3 « possible avec taille » · En chiffres : 60-100 cm (repère : jusqu'à la taille d'un enfant de 6 ans) · 100-120 j · 5 L ·
+semenciers, n° 1 chez quatre d'entre eux** · Le piment : goût 4 « fruité et intense », force 5
+« extrême — 50 × un jalapeño » · La culture : précocité 2 « cycle long », facilité 3 « demande de
+l'attention », productivité 4, petit pot 3 « possible avec taille », ~taillé court 3 « tolère la
+coupe, repousse lente » · En chiffres : 60-100 cm (repère : jusqu'à la taille d'un enfant de 6 ans) · 100-120 j · 5 L ·
 10-15 L · La plante : 40-70 cm de large · buisson étalé ·
 vivace ✓ · taille acceptée ✓ · Le fruit : vert → rouge vif · 2-5 cm · bosselé, queue de scorpion · fruité, sucré,
 cannelle, chocolat · brûlure lente et très longue · sauces, poudre, flocons (très petites
@@ -271,8 +273,9 @@ possible, auto-incompatible non · Sources : PuckerButt, Guinness, Winthrop, Fat
 **Fiche longue** — Héros « Le piment-oiseau du sambal », pas de badge · Identité : annuum (à
 confirmer : plusieurs types) · Indonésie, Asie du Sud-Est · **type traditionnel, pas d'obtenteur** ·
 noms : cabe rawit, cili padi, siling labuyo · **Courante — 3 producteurs en tête de ventes** ·
-Évaluations : goût 3,5, force 4 « très fort », précocité 4 « rapide », facilité 4 « robuste »,
-productivité 5 « des centaines de fruits », petit pot 4 · La plante : 60-100 cm · dressé, touffu ·
+Le piment : goût 3,5, force 4 « très fort » · La culture : précocité 4 « rapide », facilité 4
+« robuste », productivité 5 « des centaines de fruits », petit pot 4, ~taillé court 4 « petits
+fruits, annuum : candidat de premier rang » · La plante : 60-100 cm · dressé, touffu ·
 supporte les coups de frais et de chaud (Fatalii) · Le fruit : vert → orange → rouge · 2-4 cm ·
 effilé, dressé · vert = herbacé, rouge = plus fruité · brûlure rapide et nette · sambal, soupes,
 riz frit, cru avec les fritures · Culture : lumière forte · chaleur ✓ · sol ≥ 22 °C au repiquage
@@ -299,8 +302,9 @@ après repiquage · 🎨 Feuillage panaché noir, violet et blanc
 **Fiche longue** — Héros « Black Pearl en habit de fête », badge « Spécialité Tummelsta » ·
 Identité : annuum · Suède, sélection Tummelsta (à sourcer : date) à partir de Black Pearl (AAS
 2006, PanAmerican Seed) · particularité : feuillage panaché · **Spécialité — 1 producteur** ·
-Évaluations : goût 2,5 « on la plante pour la regarder », force 3, précocité 3, facilité 3 « la
-panachure demande de la lumière », productivité 3, petit pot 4,5 · La plante : 40-60 cm · compact ·
+Le piment : goût 2,5 « on la plante pour la regarder », force 3 · La culture : précocité 3,
+facilité 3 « la panachure demande de la lumière », productivité 3, petit pot 4,5, taillé court 4
+« tient bas sans taille ; observé en bonchi » · La plante : 40-60 cm · compact ·
 feuilles noires, violettes et blanches · Le fruit : noir → rouge · 1-1,5 cm · rond, dressé ·
 végétal, peu d'arôme · brûlure vive et courte · ornemental, séché · Culture : lumière forte
 (la panachure pâlit à l'ombre) · pot 3 L mini · **graines : sélection en cours ⚠️ — la panachure
@@ -344,6 +348,13 @@ tout : Tummelsta seul ; Black Pearl (la parente) chez 6 semenciers · Sources : 
   (l'accroche — « Petit fruit, grand caractère ! »).
 - Du § 9 : table d'ancres de force dans `crops/chili.json`, paliers de repères d'échelle,
   `identity.originPoint`, `estimated[]` étendu aux notes.
+- **Septième note `pruning`** (« taillé court ») dans `crops/chili.json` : axe universel (réponse de la
+  plante à la taille, pas du lieu), valeurs 5 = observé productif ≤ 30 cm (grade A/B) · 4 = petits
+  fruits + tolérance haute sans observation (~) · 3 = tolère la coupe, repousse lente (*chinense*
+  petits fruits) · 2 = entre-nœuds longs ou fruits moyens (*baccatum*) · 1 = gros fruits, rocotos ;
+  le validateur exige une observation B pour un 5 et marque « ~ » toute note dérivée de l'espèce ;
+  `smallContainer` (volume) reste distinct. Les notes s'affichent en deux écrans : « Le piment »
+  (goût, force) et « La culture » (les cinq autres), jamais plus de cinq lignes par écran.
 - Note goût avec contradictions : `chili.scovilleShu` porte `basis` (`measured` / `vendor` /
   `estimated`) et, si plusieurs chiffres vendeurs, `vendorRanges[]` affichés tels quels.
 
@@ -403,6 +414,10 @@ La note utilise la **borne basse** de la fourchette retenue (la plus prudente) ;
     chemins dès la v1 (détection auto, grande ville proche, code postal) ; altitude déduite,
     demandée seulement en zone montagneuse ; ligne « Dehors chez toi », pastille sur la carte et
     calendrier en dates dès que la localisation est connue, sans setup.
+11. **Note « Taillé court »** — septième note, axe universel (reste productif tenu bas : bonchi,
+    étagère), distincte de « Petit pot » ; les notes sont scindées en deux écrans, « Le piment »
+    (goût, force) et « La culture » (précocité, facilité, productivité, petit pot, taillé court) ;
+    « ~ » quand la note vient de l'espèce sans observation.
 
 ## 9. Aller plus loin que la fiche ChatGPT
 
