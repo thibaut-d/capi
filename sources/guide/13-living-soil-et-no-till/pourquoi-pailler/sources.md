@@ -15,3 +15,14 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [The Complete System](https://buildasoil.com/pages/the-complete-system) — BuildASoil (relu) · inspiration seule
   · Ce qu'on y prend ici : « ne jamais laisser sécher le sol ni le top-dressing » : le paillis est ce qui rend la règle tenable.
 
+
+## Ajouts — lot 5, complément science via Consensus (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », complément Consensus.
+
+- [Hernández-Aranda et al. 2021 — Crop-residue mat mulch for pepper in dry season](https://doi.org/10.3390/agronomy11061173) — *Agronomy* 11(6) · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : le paillis comme tampon thermique et hydrique chiffré sous poivron (18 °C sous paillis, 26,8 °C dans l'air).
+
+- [Gürbüz et al. 2024 — Organic mulch materials, thickness and yield in *Capsicum annuum*](https://doi.org/10.21597/jist.1326729) — *J. Inst. Sci. Technol.* 14(1) · accès libre · Niveau A
+  · Ce qu'on y prend ici : sol plus frais et plus humide sous tous les paillis organiques que sur sol nu, avec des rendements en hausse.
+

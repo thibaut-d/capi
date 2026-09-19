@@ -21,3 +21,14 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [What Is a Perched Water Table?](https://www.gardenmyths.com/perched-water-table/) — Robert Pavlis, Garden Myths, 2024 · inspiration seule
   · Ce qu'on y prend ici : la couche saturée du fond est normale et ne dépend pas de la forme du pot ; c'est la finesse des particules (tourbe, compost) qui la fait monter.
 
+
+## Ajouts — lot 5, complément science via Consensus (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », complément Consensus.
+
+- [Million & Yeager 2022 — Fabric containers vs plastic: irrigation demand and leachate](https://doi.org/10.21273/HORTSCI16570-22) — *HortScience* 57(7) · CC BY-NC-ND 4.0 · Niveau A
+  · Ce qu'on y prend ici : chiffre pour le tissu : +66 % d'irrigation par rapport au plastique à volume égal (18 L, 31 semaines).
+
+- [Hernández-Aranda et al. 2021 — Crop-residue mat mulch for pepper in dry season](https://doi.org/10.3390/agronomy11061173) — *Agronomy* 11(6) · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : sous paillis, la plante supporte mieux une irrigation réduite (plus de fleurs et de fruits qu'à nu au même régime).
+

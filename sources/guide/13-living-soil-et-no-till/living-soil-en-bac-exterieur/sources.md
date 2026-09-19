@@ -25,3 +25,17 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [Converting to No-Till by the Experts](https://www.cannabisfabricpots.com/blog/converting-to-no-till-by-the-experts/) — Cannabis Fabric Pots, 2018 · inspiration seule
   · Ce qu'on y prend ici : grands pots tissu (≈ 246 L) conservés d'une saison à l'autre ; nourrir une fois par semaine dehors, eau seule le reste du temps.
 
+
+## Ajouts — lot 5, complément science via Consensus (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », complément Consensus.
+
+- [Witcher, Pickens & Blythe 2020 — Container type, substrate and root zone temperature](https://doi.org/10.3390/horticulturae6020022) — *Horticulturae* 6(2) · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : dehors, un bac noir garde sa zone racinaire au-dessus de 38-46 °C bien plus longtemps qu'un bac clair : couleur claire ou habillage du bac.
+
+- [Million & Yeager 2022 — Fabric containers vs plastic: irrigation demand and leachate](https://doi.org/10.21273/HORTSCI16570-22) — *HortScience* 57(7) · CC BY-NC-ND 4.0 · Niveau A
+  · Ce qu'on y prend ici : pot tissu au soleil : 6 °C de moins dans le substrat, mais deux tiers d'eau en plus.
+
+- [Cantliffe et al. 2004 — Density, container and trellis system, greenhouse bell pepper](https://doi.org/10.21273/HORTTECH.14.4.0507) — *HortTechnology* 14(4) · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : en serre, sacs et pots équivalents ; la densité de plantation pilote le rendement au m².
+

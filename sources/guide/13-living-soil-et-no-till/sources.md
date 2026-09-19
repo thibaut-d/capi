@@ -384,7 +384,8 @@ Magazine, Cannabis Fabric Pots, High Times (recette super soil originale), quatr
 (Pepper Geek, Sandia Seed, Grow Hot Peppers, Elm Dirt), Consensus + CrossRef + Europe PMC pour la
 science (restriction racinaire chez *Capsicum*, réutilisation d'un substrat organique sur quatre
 cycles, paillis vivant de trèfle sous piment), et trois sources no-dig / francophones. **47 sources
-nouvelles**, une de plus relue (The Complete System). Toutes les URL ont été ouvertes et lues
+nouvelles**, une de plus relue (The Complete System), **puis 13 études de plus** via Consensus une fois le
+compte connecté (sous-section « Complément science » en fin de lot : 60 sources au total). Toutes les URL ont été ouvertes et lues
 (WebFetch ou curl) ; les études sous © sont citées sur résumé lu (Consensus / CrossRef), signalé
 à chaque fois. Un PDF enregistré hors git : `no-till/uw-extension-strader-organic-no-till-garden-techniques.pdf`
 (UW Extension, 11 Mo) ; le PDF CC BY de Mejia Guerra 2018 n'a pas pu être téléchargé (PMC et Europe
@@ -665,3 +666,76 @@ Ce qu'on retient pour les pages (les cinq points qui changent le contenu) :
 - [Container planting: intuition vs. reality](https://gardenprofessors.com/container-planting-intuition-vs-reality/) — Garden Professors (Linda Chalker-Scott, WSU) : 403 au robot.
 - Forums Reddit (r/HotPeppers « living soil ») : domaine fermé aux agents ; forums thehotpepper toujours inaccessibles.
 - Pages BuildASoil vidéo (Go Pro Gardening no-till 1-6, SIP no-till) et pages vides (Radicle grow bag, Build a Blumat, Soil Mineral Balancing 101 = simple lien vers les feuilles de calcul de Steve Solomon) : listées ci-dessus, sans contenu texte exploitable.
+
+### Complément science via Consensus (compte connecté le 2026-09-19) : 13 études de plus
+
+Huit requêtes Consensus supplémentaires (volume de pot, lombricompost en pot, paillis vivant sous
+piment, paillis organiques, vers en pot, réutilisation de substrat, biologie de substrat, pots
+tissu) ; DOI et licences résolus via CrossRef ; Jing 2023 lu en texte intégral (Europe PMC XML),
+les autres sur résumé complet. Arancon 2004 (lombricompost 40 % → +45 % de fruits chez le poivron)
+est déjà cité sur la page « Vermicompost » et n'est pas repris.
+
+- [Xu, Wolf & Kafkafi 2001 — Interactive effect of nutrient concentration and container volume on flowering, fruiting, and nutrient uptake of sweet pepper](https://doi.org/10.1081/PLN-100104974) — *Journal of Plant Nutrition* 24(3):479-501, Israël, anglais, étude ★★★ · Niveau A
+  · Droits : © Taylor & Francis — **inspiration seule** (résumé complet lu via Consensus)
+  · Pages : « Choisir le volume du bac », « Sol vivant pour piments »
+  · Ce qu'on y prend : la seule étude trouvée avec des **volumes de grand conteneur : 9, 18 et 33 L**, croisés avec trois concentrations de nutriments, poivron 'Hazera 1195' en hydroponie, saison automne-hiver ; en 9 L, la zone racinaire descend à **14,1 °C la nuit contre 16,3-16,6 °C en 18 et 33 L** (le petit pot se refroidit plus) ; petit pot + solution faible = floraison précoce et courte, nouaison et maturation précoces ; le grand conteneur avec solution concentrée **retarde la floraison mais donne plus de fruits noués et un rendement total plus élevé, à condition de laisser la plante produire longtemps**. Traduction pour le guide : le grand bac est un pari sur la durée de saison — inutile si on arrête en septembre, payant si on hiverne ou sous abri.
+
+- [Cantliffe, Shaw, Jovicich, Rodriguez, Secker & Karchi 2004 — Fruit yield and quality of greenhouse-grown bell pepper as influenced by density, container, and trellis system](https://doi.org/10.21273/HORTTECH.14.4.0507) — *HortTechnology* 14(4):507-513, Floride, anglais, étude ★★★ · Niveau A
+  · Droits : © ASHS — **inspiration seule** (résumé lu via Consensus)
+  · Pages : « Choisir le volume du bac », « Living soil en bac extérieur »
+  · Ce qu'on y prend : poivron en serre, hors-sol, en sacs plats ou en pots de pépinière, à 1,5-3,8 plants/m² ; **rendement commercialisable identique en sacs et en pots**, hausse linéaire avec la densité mais nouaison par plante en baisse ; ne pas tailler double la part de gros fruits (+38 %) et **divise par deux la pourriture apicale** par rapport aux plants conduits à deux tiges. Le contenant compte moins que la densité et la conduite : un argument pour les bacs partagés (plusieurs piments par bac) face au « un pot par plante ».
+
+- [Leslie, Hooks et al. 2024 — Influence of strip-tillage and winter cover crops on weeds and yield in organic pepper](https://doi.org/10.1016/j.cropro.2024.106714) — *Crop Protection* 182:106714, Maryland, anglais, étude ★★★ · Niveau A (deux saisons)
+  · Droits : © Elsevier — **inspiration seule** (résumé lu via Consensus)
+  · Pages : « Couverts végétaux », « No-till », « Chop and drop »
+  · Ce qu'on y prend : poivron bio en quatre conduites — labour, no-till, strip-till après rouleau, strip-till avec **paillis vivant de trèfle rouge entre les rangs** ; le paillis vivant est le meilleur contre les adventices de l'inter-rang, mais **le labour a donné le meilleur rendement en année 1** (rendements égaux en année 2) ; conclusion des auteurs : « la compétition entre le trèfle et la culture doit être minimisée ». Confirme SDSU 2023 avec un cran de nuance : la pénalité s'estompe la deuxième année.
+
+- [Campiglia, Radicetti & Mancinelli 2012 — Weed control strategies and yield response in a pepper crop mulched with hairy vetch and oat residues](https://doi.org/10.1016/j.cropro.2011.09.016) — *Crop Protection* 33:65-73, Italie centrale, anglais, étude ★★★ (71 citations) · Niveau A (deux ans)
+  · Droits : © Elsevier — **inspiration seule** (résumé lu via Consensus)
+  · Pages : « Couverts végétaux », « Chop and drop », « Paillage nutritif », « Paillage avec des plantes séchées »
+  · Ce qu'on y prend : la version qui marche du couvert sous piment — **couvert d'hiver (vesce velue, avoine, mélange) semé à l'automne, couché en mai, et le piment planté dans le paillis mort** ; 5,3-7,1 t/ha de matière sèche, **56 kg N/ha (avoine) à 179 kg N/ha (vesce) apportés** ; sous vesce ou vesce + avoine, **rendement égal au témoin désherbé et fertilisé à 100 kg N/ha**, sans engrais ; l'avoine est le meilleur anti-adventices. Le modèle « couvert → chop and drop avant plantation → paillis nutritif » plutôt que le trèfle vivant.
+
+- [Pfeiffer, Silva & Colquhoun 2015 — Living mulch cover crops for weed control in small-scale applications](https://doi.org/10.1017/S1742170515000253) — *Renewable Agriculture and Food Systems* 31(4):309-317, Wisconsin, anglais, étude ★★★ · Niveau A (deux ans)
+  · Droits : © Cambridge University Press — **inspiration seule** (résumé lu via Consensus)
+  · Pages : « Couverts végétaux », « Chop and drop »
+  · Ce qu'on y prend : sarrasin, pois, trèfle incarnat et trèfle rouge comme paillis vivants sur petite surface bio, poivron transplanté dedans, tonte entre rangs et désherbage manuel tous les 10-14 jours ; **plus de travail que le témoin cultivé, et rendements de légumes plus bas** par compétition (aggravée par la sécheresse et le stock de graines d'adventices) ; le paillis vivant supprime bien les adventices, mais « à petite échelle » il ne remplace pas le paillage mort. Troisième étude qui pointe dans le même sens que SDSU 2023 et Leslie 2024.
+
+- [Gürbüz, Kahramanoğlu et al. 2024 — Performance of some organic mulch materials for weed suppression, soil conditions and yield in *Capsicum annuum* cultivation](https://doi.org/10.21597/jist.1326729) — *Journal of the Institute of Science and Technology* (Iğdır) 14(1):18-38, Turquie, anglais, étude ★★ · Niveau A (un an)
+  · Droits : revue universitaire turque en accès libre (licence non affichée dans la notice) — **inspiration seule**
+  · Pages : « Choisir son paillage », « Paillage protecteur », « Pourquoi pailler »
+  · Ce qu'on y prend : trois paillis (herbe, papier déchiqueté, paille de blé) à **5, 10 et 15 cm** sous piment ; plus c'est épais, moins d'annuelles ; le papier à 15 cm donne le meilleur rendement ; **sol plus frais et plus humide sous tous les paillis** que sur sol nu. Chiffre utile : 15 cm, c'est beaucoup plus que les 2-5 cm habituels en bac — à discuter.
+
+- [Hernández-Aranda et al. 2021 — Characterization and use of a crop-residue-based mat mulch in the production of pepper during dry season](https://doi.org/10.3390/agronomy11061173) — *Agronomy* 11(6):1173, anglais, étude ★★ · Niveau A
+  · Droits : **réutilisable** (CC BY 4.0, MDPI)
+  · Pages : « Paillage protecteur », « Pourquoi pailler », « Arroser un living soil »
+  · Ce qu'on y prend : natte de paillis (rachis de bananier + paille de riz) sous poivron en saison sèche, deux régimes d'irrigation ; **sol à 18 °C sous paillis quand l'air est à 26,8 °C, −95 % d'adventices**, plus de fleurs et de fruits, surtout sous irrigation réduite ; P, Zn et Cu foliaires en hausse. Le paillis comme tampon thermique et hydrique, chiffré.
+
+- [El-Mogy et al. 2026 — Application of partially composted organic materials as mulch improves soil fertility, weed suppression, and agro-physiological properties of colored pepper grown under greenhouse conditions](https://doi.org/10.1002/nzc2.70130) — *New Zealand Journal of Crop and Horticultural Science* 54(1), Université du Caire, anglais, étude ★★ · Niveau A
+  · Droits : © Wiley — **inspiration seule** (résumé lu via Consensus)
+  · Pages : « Paillage nutritif », « Choisir son paillage », « Top-dressing »
+  · Ce qu'on y prend : paillis **partiellement compostés** (paille de riz, sciure, taille d'olivier, *Dodonaea*, fientes) contre binage, désherbant et témoin, poivron de couleur sous serre ; tous les paillis organiques augmentent carbone, matière organique, azote et nutriments disponibles, photosynthèse, rendement et vitamine C ; **la paille de riz partiellement compostée fait le mieux**. Un « paillis nutritif » testé : mi-compost, mi-paillis, exactement la couche compost + paille de BuildASoil.
+
+- [Jing, Kakati, Ao & Kiewhuo 2023 — Augmentation of plant biomass productivity using epigeic earthworm *Perionyx excavatus* and *Eisenia fetida* as soil nutrient facilitators](https://doi.org/10.1038/s41598-023-45288-9) — *Scientific Reports* 13:18648, Nagaland (Inde), anglais, étude ★★ · [PMC10616193](https://pmc.ncbi.nlm.nih.gov/articles/PMC10616193/) · Niveau A (mais 3 répétitions)
+  · Droits : **réutilisable** (CC BY 4.0) — texte intégral lu via Europe PMC
+  · Pages : « Vers Eisenia », « Sol vivant en petit pot : possible ? », « Living soil en bac intérieur »
+  · Ce qu'on y prend : la seule étude trouvée de **vers vivants dans un pot de piment** — *Capsicum chinense* (Naga) en **pots de 5 L, 10 vers par pot**, 150 g de bouse semi-décomposée en surface, serre à 28-34,6 °C, humidité du sol 40-50 % ; récolte hebdomadaire de fruits mûrs **17,6 g avec *P. excavatus*, 13,9 g sans ver, 9,2 g avec *E. fetida*** — dans ces conditions (chaud, petit pot, sol minéral), Eisenia a fait **moins bien que le témoin**, alors que le ver tropical a fait +26 % et +71 % de fruits ; carbone, P et K du sol en hausse avec les deux espèces. Ne pas promettre qu'« ajouter des vers » suffit : l'espèce, la température et le volume comptent, et Eisenia est un ver de compost, pas un ver de pot chaud.
+
+- [Urrestarazu, Mazuela & Martínez 2008 — Effect of substrate reutilization on yield and properties of melon and tomato crops](https://doi.org/10.1080/01904160802405420) — *Journal of Plant Nutrition* 31(11):2031-2043, Almería, anglais, étude ★★★ · Niveau A
+  · Droits : © Taylor & Francis — **inspiration seule** (résumé lu via Consensus)
+  · Pages : « Un sol qui produit depuis cinq ans », « Réamender un living soil »
+  · Ce qu'on y prend : compost de résidus de serre et coques d'amande réutilisés comme substrats hors-sol contre laine de roche, sur melon et tomate ; les propriétés physiques et chimiques changent nettement à la réutilisation, **mais ne deviennent pas limitantes si on ajuste la fertigation aux propriétés du substrat** ; compost acceptable après au moins **265 jours** de réutilisation, coques d'amande après **530 jours**. Le message pour le bac vivant : réutiliser, oui, mais en adaptant les apports à ce que le substrat est devenu (d'où l'analyse).
+
+- [Graber et al. 2010 — Biochar impact on development and productivity of pepper and tomato grown in fertigated soilless media](https://doi.org/10.1007/s11104-010-0544-6) — *Plant and Soil* 337:481-496, Israël (Volcani), anglais, étude ★★★ (classique, > 800 citations) · Niveau A
+  · Droits : © Springer — **inspiration seule** (résumé lu via Consensus)
+  · Pages : « Construire un living soil », « Vie biologique du sol », « Mycorhizes et champignons du sol »
+  · Ce qu'on y prend : **biochar de bois pauvre en nutriments à 1-5 % en poids** dans un mélange coco:tuf sous fertigation optimale — chez le piment, surface foliaire, nœuds, boutons, fleurs et fruits tous en hausse ; chez la tomate, plus grand mais pas plus de fruits ; **l'effet ne passe ni par la nutrition (feuilles identiques) ni par la rétention d'eau**, mais par un basculement des microbes de la rhizosphère (16 des 20 isolats = promoteurs de croissance ou agents de biocontrôle connus) ou par hormèse de composés du biochar à faible dose. La référence pour justifier les « 5 % de biochar chargé » de BuildASoil 2017.
+
+- [Million & Yeager 2022 — Fabric containers increased irrigation demand but decreased leachate loss of nitrogen and phosphorus compared with conventional plastic containers](https://doi.org/10.21273/HORTSCI16570-22) — *HortScience* 57(7):743-749, Floride, anglais, étude ★★★ · Niveau A (deux essais de 31 semaines)
+  · Droits : **réutilisable** (CC BY-NC-ND 4.0)
+  · Pages : « Choisir le volume du bac », « Living soil en bac intérieur », « Living soil en bac extérieur », « Arroser un living soil »
+  · Ce qu'on y prend : pots tissu contre plastique de **18 L** (houx nain, écorce-tourbe, engrais enrobé) — **température maximale du substrat 6 °C plus basse** en tissu (à 3 cm de la paroi sud-ouest), **66 % d'eau d'irrigation en plus** pour compenser l'évaporation par les flancs, 30 % d'azote et 47 % de phosphore en moins dans les lixiviats, plantes +8-12 % dans un essai sur deux. Le chiffre qui manquait pour dire « un pot tissu boit deux tiers de plus » — et la raison des doublures MoistureLock en sol vivant.
+
+- [Witcher, Pickens & Blythe 2020 — Container type and substrate affect root zone temperature and growth of 'Green Giant' arborvitae](https://doi.org/10.3390/horticulturae6020022) — *Horticulturae* 6(2):22, Tennessee/Alabama, anglais, étude ★★ · Niveau A
+  · Droits : **réutilisable** (CC BY 4.0, MDPI)
+  · Pages : « Choisir le volume du bac », « Living soil en bac extérieur »
+  · Ce qu'on y prend : pots noirs, blancs ou à auto-taille (air pruning), écorce seule ou écorce + tourbe 4:1 ; **la zone racinaire des pots noirs reste au-dessus de 38 °C et 46 °C 15-17 % plus longtemps** que les blancs ou les pots aérés ; les pots blancs + tourbe donnent les plus grandes plantes (plus d'eau retenue). Deux leviers gratuits pour un bac dehors : la couleur claire et la part de tourbe/compost.

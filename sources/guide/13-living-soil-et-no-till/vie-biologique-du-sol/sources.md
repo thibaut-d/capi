@@ -40,3 +40,11 @@ avec leur rôle : c'est un cadre solide et non controversé. Le point de vigilan
 vocabulaire à éviter : ne pas présenter le « ratio champignons/bactéries » comme une donnée que
 l'amateur peut piloter (ce n'est pas un consensus scientifique), et rappeler que les inoculants du
 commerce sont souvent des souches génériques, pas forcément adaptées à la culture ni au sol visés.
+
+## Ajouts — lot 5, complément science via Consensus (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », complément Consensus.
+
+- [Graber et al. 2010 — Biochar impact on pepper and tomato in soilless media](https://doi.org/10.1007/s11104-010-0544-6) — *Plant and Soil* 337 · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : 16 des 20 isolats bactériens de la rhizosphère sous biochar sont des promoteurs de croissance ou agents de biocontrôle connus : le biochar comme habitat microbien plutôt que comme engrais.
+

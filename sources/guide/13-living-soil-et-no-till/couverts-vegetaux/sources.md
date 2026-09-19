@@ -24,3 +24,17 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [BuildASoil No-Till Living Soil Bundle](https://buildasoil.com/products/buildasoil-no-till-living-soil-bundle) — BuildASoil, fiche produit · inspiration seule
   · Ce qu'on y prend ici : le mélange de couvert (450 g pour 1-12 plants) fait partie du kit no-till standard : à présenter, avec la réserve ci-dessus pour le piment.
 
+
+## Ajouts — lot 5, complément science via Consensus (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », complément Consensus.
+
+- [Leslie et al. 2024 — Strip-tillage and winter cover crops in organic pepper](https://doi.org/10.1016/j.cropro.2024.106714) — *Crop Protection* 182 · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : paillis vivant de trèfle rouge entre rangs de poivron : meilleur contre les adventices, mais rendement inférieur au labour en année 1, égal en année 2 ; « minimiser la compétition trèfle / culture ».
+
+- [Campiglia, Radicetti & Mancinelli 2012 — Pepper mulched with hairy vetch and oat residues](https://doi.org/10.1016/j.cropro.2011.09.016) — *Crop Protection* 33 · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : la version qui marche : couvert d'hiver (vesce velue + avoine) couché en mai, piment planté dans le paillis mort — 56-179 kg N/ha apportés, rendement égal au témoin fertilisé à 100 kg N/ha.
+
+- [Pfeiffer, Silva & Colquhoun 2015 — Living mulch cover crops in small-scale applications](https://doi.org/10.1017/S1742170515000253) — *Renew. Agric. Food Syst.* 31(4) · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : à petite échelle, quatre paillis vivants (sarrasin, pois, trèfles) sous poivron = plus de travail et moins de rendement par compétition.
+

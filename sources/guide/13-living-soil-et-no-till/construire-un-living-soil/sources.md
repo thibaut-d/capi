@@ -71,3 +71,11 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [Why TLO? Dissecting the Rev Mix Line by Line](https://buildasoil.com/blogs/news/9885098-why-tlo-dissecting-the-rev-mix-line-by-line) — BuildASoil, 2013 · inspiration seule
   · Ce qu'on y prend ici : le mix TLO du Rev et sa critique : dolomie (excès de Mg), sous-produits d'abattoir, trop d'ingrédients.
 
+
+## Ajouts — lot 5, complément science via Consensus (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », complément Consensus.
+
+- [Graber et al. 2010 — Biochar impact on pepper and tomato in soilless media](https://doi.org/10.1007/s11104-010-0544-6) — *Plant and Soil* 337 · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : biochar 1-5 % : plus de feuilles, de fleurs et de fruits chez le piment, sans effet nutritionnel ni hydrique — par la microbiologie de la rhizosphère ; la référence des « 5 % de biochar chargé ».
+

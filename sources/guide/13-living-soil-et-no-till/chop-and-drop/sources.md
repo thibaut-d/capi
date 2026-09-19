@@ -24,3 +24,14 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [Organic Soil: A Closer Look at No-Dig Gardening](https://gardenculturemagazine.com/living-organic-soil-3/) — Garden Culture Magazine, 2023 · inspiration seule
   · Ce qu'on y prend ici : couverts (trèfle, pois, millet, vesce, sarrasin) coupés dès qu'ils sont établis pour nourrir les microbes.
 
+
+## Ajouts — lot 5, complément science via Consensus (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », complément Consensus.
+
+- [Campiglia, Radicetti & Mancinelli 2012 — Pepper mulched with hairy vetch and oat residues](https://doi.org/10.1016/j.cropro.2011.09.016) — *Crop Protection* 33 · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : couper le couvert avant de planter et le laisser en paillis : c'est ce chop and drop-là qui nourrit le piment sans le concurrencer.
+
+- [Leslie et al. 2024 — Strip-tillage and winter cover crops in organic pepper](https://doi.org/10.1016/j.cropro.2024.106714) — *Crop Protection* 182 · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : un couvert laissé vivant coûte du rendement la première année ; le rouleau-crimpeur (couvert couché) fait partie des conduites testées.
+

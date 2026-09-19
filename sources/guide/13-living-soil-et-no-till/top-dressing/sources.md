@@ -39,3 +39,11 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [Top Dressing: How to Feed Your Living Soil](https://ecothrive.co.uk/blogs/living-soil-academy/top-dressing-how-to-feed-your-living-soil) — Ecothrive Living Soil School, 28/03/2026 · inspiration seule
   · Ce qu'on y prend ici : prémélanger 15-30 g d'amendement dans 100-200 ml de sol, incorporer sur 2-4 cm ; vitesses de libération : jours (insectes, sang), 1 semaine (frass, os), 2-3 semaines (luzerne, algues, neem) ; garder de la marge en haut du pot.
 
+
+## Ajouts — lot 5, complément science via Consensus (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », complément Consensus.
+
+- [El-Mogy et al. 2026 — Partially composted organic mulches under greenhouse colored pepper](https://doi.org/10.1002/nzc2.70130) — *NZ J. Crop Hortic. Sci.* 54(1) · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : un paillis partiellement composté fait office de top-dressing continu : plus d'azote et de nutriments disponibles, plus de rendement.
+

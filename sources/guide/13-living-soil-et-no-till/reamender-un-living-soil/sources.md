@@ -50,3 +50,11 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [Mejia Guerra, Salas Sanjuán & López 2018 — Organic substrates during four crop cycles in soilless containers](https://doi.org/10.1002/fsn3.757) — *Food Sci. Nutr.* 6(8), PMC6261231 · CC BY 4.0 · Niveau A
   · Ce qu'on y prend ici : sur quatre cycles, cations et anions du substrat descendent sous les optima : le réamendement n'est pas optionnel.
 
+
+## Ajouts — lot 5, complément science via Consensus (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », complément Consensus.
+
+- [Urrestarazu, Mazuela & Martínez 2008 — Substrate reutilization, melon and tomato](https://doi.org/10.1080/01904160802405420) — *J. Plant Nutrition* 31(11) · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : réutiliser oui, à condition d'adapter les apports au substrat vieilli — le pourquoi de l'analyse avant réamendement.
+

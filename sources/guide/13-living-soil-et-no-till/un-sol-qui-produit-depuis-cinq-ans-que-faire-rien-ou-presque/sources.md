@@ -28,3 +28,11 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [Mejia Guerra, Salas Sanjuán & López 2018 — Organic substrates during four crop cycles in soilless containers](https://doi.org/10.1002/fsn3.757) — *Food Sci. Nutr.* 6(8), PMC6261231 · CC BY 4.0 · Niveau A
   · Ce qu'on y prend ici : quatre cycles successifs en conteneur mesurés : propriétés physiques et enzymatiques maintenues avec 40 % de lombricompost, mais la chimie baisse → réapporter.
 
+
+## Ajouts — lot 5, complément science via Consensus (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », complément Consensus.
+
+- [Urrestarazu, Mazuela & Martínez 2008 — Substrate reutilization, melon and tomato](https://doi.org/10.1080/01904160802405420) — *J. Plant Nutrition* 31(11) · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : substrats réutilisés 265-530 jours : les propriétés changent mais ne limitent pas le rendement si les apports sont ajustés à ce que le substrat est devenu.
+

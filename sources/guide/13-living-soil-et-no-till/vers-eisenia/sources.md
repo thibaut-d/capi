@@ -38,3 +38,11 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [Converting to No-Till by the Experts](https://www.cannabisfabricpots.com/blog/converting-to-no-till-by-the-experts/) — Cannabis Fabric Pots, 2018 · inspiration seule
   · Ce qu'on y prend ici : vers rouges ajoutés lors de la conversion d'un pot pour réduire les futurs besoins d'amendement.
 
+
+## Ajouts — lot 5, complément science via Consensus (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », complément Consensus.
+
+- [Jing et al. 2023 — *Perionyx excavatus* and *Eisenia fetida* in pots of *Capsicum chinense*](https://doi.org/10.1038/s41598-023-45288-9) — *Scientific Reports* 13, PMC10616193 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : 10 vers dans un pot de 5 L de *C. chinense* à 28-35 °C : *Eisenia fetida* a fait moins bien que le témoin sans ver (9,2 contre 13,9 g de fruits par semaine), le ver tropical *Perionyx* +26 % — l'espèce, la chaleur et le volume comptent, Eisenia est un ver de compost.
+

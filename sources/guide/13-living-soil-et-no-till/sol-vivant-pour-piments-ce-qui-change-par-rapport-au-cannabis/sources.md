@@ -60,3 +60,14 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [Lang & Barnes 2023 — Clover cover crops as a living mulch for pepper production, 2022 results](https://extension.sdstate.edu/clover-cover-crops-living-mulch-pepper-production-eastern-south-dakota-2022-preliminary-results) — SDSU Extension · inspiration seule · Niveau A
   · Ce qu'on y prend ici : le couvert vivant sous piment coûte du rendement : le piment est petit et lent au départ, contrairement au cannabis.
 
+
+## Ajouts — lot 5, complément science via Consensus (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », complément Consensus.
+
+- [Xu, Wolf & Kafkafi 2001 — Nutrient concentration × container volume, sweet pepper](https://doi.org/10.1081/PLN-100104974) — *J. Plant Nutrition* 24(3) · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : chez le poivron, le grand conteneur ne paie que si la plante produit longtemps : hivernage ou abri, sinon 18 L suffisent.
+
+- [Campiglia, Radicetti & Mancinelli 2012 — Pepper mulched with hairy vetch and oat residues](https://doi.org/10.1016/j.cropro.2011.09.016) — *Crop Protection* 33 · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : le couvert qui convient au piment est un couvert d'hiver couché avant plantation, pas un trèfle vivant à ses pieds.
+

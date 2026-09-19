@@ -34,3 +34,14 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [Wen et al. 2025 — Revisiting plant responses to root volume restriction (sweet pepper)](https://doi.org/10.1111/ppl.70716) — *Physiologia Plantarum* 178(1) · © résumé lu · Niveau A
   · Ce qu'on y prend ici : 0,3 L contre 4,8 L : −35 % de biomasse chez le poivron, par perte de surface foliaire.
 
+
+## Ajouts — lot 5, complément science via Consensus (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », complément Consensus.
+
+- [Jing et al. 2023 — *Perionyx excavatus* and *Eisenia fetida* in pots of *Capsicum chinense*](https://doi.org/10.1038/s41598-023-45288-9) — *Scientific Reports* 13, PMC10616193 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : à 5 L et par temps chaud, ajouter des Eisenia n'a rien apporté (moins de fruits que sans ver) ; ne pas compter sur les vers pour sauver un petit pot.
+
+- [Xu, Wolf & Kafkafi 2001 — Nutrient concentration × container volume, sweet pepper](https://doi.org/10.1081/PLN-100104974) — *J. Plant Nutrition* 24(3) · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : le petit pot (9 L) se refroidit plus la nuit et pousse la plante à fleurir tôt et court.
+

@@ -34,3 +34,14 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [How To Water Living Soil — Over Water vs. Under Water](https://buildasoil.com/blogs/news/how-to-water-living-soil-over-water-vs-under-water) — BuildASoil, 2020 · inspiration seule
   · Ce qu'on y prend ici : en intérieur, arroser à l'allumage des lampes, à heure fixe ; échelle 1-10 entre 3 et 7.
 
+
+## Ajouts — lot 5, complément science via Consensus (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », complément Consensus.
+
+- [Million & Yeager 2022 — Fabric containers vs plastic: irrigation demand and leachate](https://doi.org/10.21273/HORTSCI16570-22) — *HortScience* 57(7) · CC BY-NC-ND 4.0 · Niveau A
+  · Ce qu'on y prend ici : un pot tissu demande 66 % d'eau en plus qu'un plastique de même volume : en intérieur, c'est aussi 66 % d'humidité évaporée dans la pièce.
+
+- [Jing et al. 2023 — *Perionyx excavatus* and *Eisenia fetida* in pots of *Capsicum chinense*](https://doi.org/10.1038/s41598-023-45288-9) — *Scientific Reports* 13, PMC10616193 · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : vers en pot de 5 L par temps chaud : Eisenia n'a pas aidé ; réserver les vers aux grands bacs tempérés.
+

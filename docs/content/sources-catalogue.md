@@ -37,7 +37,11 @@ pots 45-60 L, réamendement des 15-25 cm du haut, arrosage 5-10 % / 40-80 mbar, 
 Times (super soil de Subcool, 2009), Grassroots / Happy Hydro (pots tissu doublés) ; côté science :
 NeSmith 1992, Zakaria 2020-2021, Wen 2025 (restriction racinaire chez *Capsicum*), Mejia Guerra 2018
 (substrat organique réutilisé quatre cycles), SDSU 2023 (trèfle vivant sous piment : rendement divisé
-par cinq).
+par cinq) ; complément Consensus de 13 études : Xu 2001 (9 / 18 / 33 L chez le poivron), Cantliffe
+2004, Campiglia 2012 (couvert d'hiver couché = 100 kg N/ha), Leslie 2024 et Pfeiffer 2015 (paillis
+vivants), Gürbüz 2024, Hernández-Aranda 2021 et El-Mogy 2026 (paillis), Jing 2023 (Eisenia en pot de
+5 L : contre-productif), Urrestarazu 2008, Graber 2010 (biochar), Million 2022 (pot tissu : +66 % d'eau,
+−6 °C) et Witcher 2020 (pot noir).
 
 À explorer ensuite (non parcourus) : Percy's Grow Room (forum, recettes living soil), ILGM
 (guides débutants), GrowDiaries (journaux), Zamnesia (hydro piment), Cannoptikum (conduite),

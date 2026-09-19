@@ -49,3 +49,11 @@ gain est réel mais **modeste** en sol déjà fertile (quelques % de biomasse, p
 varie **selon l'espèce de mycorhize** inoculée (toutes ne se valent pas contre les maladies
 racinaires), et la « péremption » dépend surtout d'un repiquage régulier de la souche plutôt que d'une
 date fixe sur l'emballage.
+
+## Ajouts — lot 5, complément science via Consensus (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », complément Consensus.
+
+- [Graber et al. 2010 — Biochar impact on pepper and tomato in soilless media](https://doi.org/10.1007/s11104-010-0544-6) — *Plant and Soil* 337 · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : le biochar déplace la communauté microbienne de la rhizosphère vers des promoteurs de croissance et agents de biocontrôle chez le piment.
+

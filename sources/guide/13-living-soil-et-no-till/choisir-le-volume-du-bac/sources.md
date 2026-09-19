@@ -57,3 +57,20 @@ Fiche complète (droits, auteur, date, tout ce qu'on en prend) dans le `sources.
 - [What Is a Perched Water Table?](https://www.gardenmyths.com/perched-water-table/) — Robert Pavlis, Garden Myths, 2024 · inspiration seule
   · Ce qu'on y prend ici : la couche saturée du fond a la même épaisseur quel que soit le pot : un bac plus haut a proportionnellement plus de sol aéré ; le gravier au fond ne sert à rien.
 
+
+## Ajouts — lot 5, complément science via Consensus (2026-09-19)
+
+Fiche complète dans le `sources.md` du domaine, section « lot 5 », complément Consensus.
+
+- [Xu, Wolf & Kafkafi 2001 — Nutrient concentration × container volume, sweet pepper](https://doi.org/10.1081/PLN-100104974) — *J. Plant Nutrition* 24(3) · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : 9 / 18 / 33 L chez le poivron : le 9 L descend à 14 °C la nuit contre 16 °C en 18-33 L ; le grand conteneur retarde la floraison mais donne plus de fruits si la saison est longue.
+
+- [Cantliffe et al. 2004 — Density, container and trellis system, greenhouse bell pepper](https://doi.org/10.21273/HORTTECH.14.4.0507) — *HortTechnology* 14(4) · © résumé lu · Niveau A
+  · Ce qu'on y prend ici : sacs plats et pots donnent le même rendement en serre ; c'est la densité et la conduite qui comptent — argument pour les bacs partagés.
+
+- [Million & Yeager 2022 — Fabric containers vs plastic: irrigation demand and leachate](https://doi.org/10.21273/HORTSCI16570-22) — *HortScience* 57(7) · CC BY-NC-ND 4.0 · Niveau A
+  · Ce qu'on y prend ici : pot tissu de 18 L : substrat 6 °C plus frais mais 66 % d'eau en plus qu'en plastique.
+
+- [Witcher, Pickens & Blythe 2020 — Container type, substrate and root zone temperature](https://doi.org/10.3390/horticulturae6020022) — *Horticulturae* 6(2) · CC BY 4.0 · Niveau A
+  · Ce qu'on y prend ici : pot noir : zone racinaire au-dessus de 38-46 °C nettement plus longtemps qu'un pot blanc ou aéré ; tourbe dans le mélange = plus d'eau retenue, plus grandes plantes.
+
