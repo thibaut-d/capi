@@ -1,7 +1,7 @@
 # Sources — Les piments increvables : qui résiste à quoi ? (axe `HARDY_VARIETIES`)
 
-Recherche ciblée du 2026-09-19 en trois passages : **102 URL ouvertes ou tentées, 78 lues** (page, PDF ou
-abstract complet via curl, WebFetch, Semantic Scholar, Consensus), 24 bloquées ou non lues. Le second
+Recherche ciblée du 2026-09-19 en trois passages : **102 URL ouvertes ou tentées, 83 lues** (page, PDF ou
+abstract complet via curl, WebFetch, Semantic Scholar, Consensus), 19 bloquées ou non lues (cinq récupérées après coup avec `scripts/fetch-with-chrome.mjs`, qui pilote le Chrome installé). Le second
 passage (section 11) élargit aux **landraces anciennes** et aux **hybrides et porte-greffes spécialisés** ;
 le troisième (section 12) aux **observations de cultivateurs** sur les forums germanophones et finlandais. Question posée : *pour chaque axe de résistance, quelles variétés tiennent, avec
 quelle preuve — et que valent-elles au goût ?* Synthèse et règles dans
@@ -51,9 +51,9 @@ stade, autre espèce).
   · Axes : canicule (feuillage, affichage) **C** ; humidité **C** ; sol lourd : *contre-indication* (drainé demandé) ; pH large **C**
 
 - [Stommel & Griesbach 2005 — *Capsicum annuum* L. 'Black Pearl'](https://doi.org/10.21273/HORTSCI.40.5.1571) — article · HortScience 40(5):1571-1573 · anglais ★★★★
-  · Relue : **abstract seulement** (Semantic Scholar) ; le PDF ashs.org renvoie une page vide aux robots
-  · Ce qu'on y prend : lignée F8 vraie de semence ; parent '86 Arboretum-1' introduit par Thomas Barksdale à la banque de gènes de Beltsville depuis un jardin de démonstration de l'USNA (1986) ; « intended for ornamental applications ». Le corps de l'article contient les exigences culturales — à lire en bibliothèque avant d'écrire la fiche variété.
-  · Axes : origine ; grade — (à lire)
+  · Relue : **oui, en entier** (PDF récupéré avec `scripts/fetch-with-chrome.mjs` ; copie `../../varietes/black-pearl/stommel-griesbach-2005-hortscience-black-pearl.pdf`)
+  · Ce qu'on y prend : F8 vraie de semence ; 'Royal Black' = plante buissonnante au feuillage panaché vert-blanc-pourpre, dont un ségrégant 94C27 à feuillage pourpre uni et fruits pendants type Tabasco a servi de mère ; '86 Arboretum-1' (Thomas Barksdale, jardin de démonstration USNA 1986) = petite plante compacte à grappes de petits fruits ronds rouges ; sélection successive pour l'intensité de l'anthocyane jusqu'au noir ; essais Elburn IL (heat zone 5), Beltsville MD (zone 7), Apollo Beach FL (zone 10) puis AAS 2004 ; données 2004 de Beltsville : 45 cm de large × 31 cm de haut à 80 j, fruits 1,6 cm, **fruits noirs pleins en ≈ 60 j, rouges en ≈ 80 j après plantation, puis 4-6 semaines de mûrissement** ; « Fruit are extremely pungent… Scoville pungency units were not determined » ; **« foliar pigmentation is reduced under short day, low light conditions »** ; « Plants grow poorly in the 5 to 15 °C range and are frost susceptible » ; optimum jusqu'à 32 °C ; **« Plants prefer a well-drained loam or sandy loam soil with some organic matter and a pH range of 7.0 to 8.5. Satisfactory drainage reduces the incidence of infection by soilborne diseases such as phytophthora root rot »** (d'où le « pH 7-8,5 » du vendeur). L'introduction reprend l'attribut générique « heat and drought tolerance » des ornementaux sans le mesurer. **Rien sur la sécheresse de Black Pearl elle-même.**
+  · Axes : lumière (le noir demande jours longs et forte lumière) **A** ; froid : *contre* (5-15 °C) **C** ; sol lourd : *contre* (drainage vs Phytophthora) **C** ; pH 7-8,5 **C** ; sécheresse : *non revendiquée par l'obtenteur*
 
 - [Ornamental Pepper Black Pearl — All-America Selections](https://all-americaselections.org/product/ornamental-pepper-black-pearl/) — organisme d'essais et de promotion · AAS · 2006 · anglais ★★
   · Relue : oui
@@ -71,12 +71,13 @@ stade, autre espèce).
   · Axes : canicule + humidité **C** ; sécheresse : *non revendiquée* ; sol pauvre : *non revendiquée*
 
 - [Niu, Rodriguez & Wang 2006 — Impact of Drought and Temperature on Growth and Leaf Gas Exchange of Six Bedding Plant Species Under Greenhouse Conditions](https://doi.org/10.21273/HORTSCI.41.6.1408) — article · HortScience 41(6):1408-1411 · Texas A&M · anglais ★★★★
-  · Relue : **abstract complet** (Semantic Scholar) ; PDF bloqué
-  · Ce qu'on y prend : la seule **mesure** de sécheresse sur Black Pearl. Serre, six annuelles de massif dont *C. annuum* 'Black Pearl' ; sécheresse = ré-irrigation à ≈ 18 % d'humidité volumique contre 25 % ; **« Dry weight of agastache, ornamental pepper, and vinca was unaffected by drought »** ; photosynthèse, transpiration et conductance baissent linéairement de 25 à 10 % d'humidité chez toutes ; photosynthèse en baisse de 20 à 40 °C chez toutes ; le pétunia est le plus sensible. Limites : déficit modéré, une saison, serre, pas de rendement en fruits.
+  · Relue : **oui, en entier** (PDF via `scripts/fetch-with-chrome.mjs` ; copie `../../varietes/black-pearl/niu-rodriguez-wang-2006-hortscience-drought-temperature-bedding-plants.pdf`)
+  · Ce qu'on y prend : la seule **mesure** de sécheresse sur Black Pearl. Les six espèces ont été choisies parce que « potentially drought and heat tolerant (B. Liu, PanAmerican Seed Co., pers. comm., Oct. 2004) » — la réputation vient de l'obtenteur commercial, puis est testée ; la sécheresse = ré-arrosage à ≈ 18 % d'humidité volumique « to allow for the majority of the plants to exhibit signs of slight drought stress (mild wilting) » ; Black Pearl **au stade végétatif** pendant les mesures ; Table 1 : poids sec 4,2 g (témoin) contre 4,0 g (sécheresse), hauteur 25,6 contre 26,5 cm, différences non significatives. Serre, six annuelles de massif dont *C. annuum* 'Black Pearl' ; sécheresse = ré-irrigation à ≈ 18 % d'humidité volumique contre 25 % ; **« Dry weight of agastache, ornamental pepper, and vinca was unaffected by drought »** ; photosynthèse, transpiration et conductance baissent linéairement de 25 à 10 % d'humidité chez toutes ; photosynthèse en baisse de 20 à 40 °C chez toutes ; le pétunia est le plus sensible. Limites : déficit modéré, une saison, serre, pas de rendement en fruits.
   · Axes : sécheresse **B** (biomasse maintenue sous déficit modéré)
 
 - [Gajanayake, Reddy, Shankle & Arancibia 2011 — Screening Ornamental Pepper Cultivars for Temperature Tolerance Using Pollen and Physiological Parameters](https://doi.org/10.21273/HORTSCI.46.6.878) — article · HortScience 46(6):878-884 · Mississippi State · anglais ★★★★
-  · Relue : **abstract complet** (Semantic Scholar) ; PDF bloqué ; thèse source : [Gajanayake 2010, Mississippi State (td/3866)](https://scholarsjunction.msstate.edu/td/3866/) (abstract lu)
+  · Relue : **oui, texte intégral** (page HTML rendue par `scripts/fetch-with-chrome.mjs` ; les tableaux sont des images) ; thèse source : [Gajanayake 2010, Mississippi State (td/3866)](https://scholarsjunction.msstate.edu/td/3866/) (abstract lu)
+  · Détails du texte : pots de 1 L en serre à 25/22 °C, 30 plants par cultivar, engrais 20-10-20 à 200 mg N/L, PAR > 1 150 µmol ; viabilité du pollen de 56 % ('Salsa Yellow') à 91 % ('Thai Hot', 'Chilly Chili') ; **longueur maximale du tube pollinique de 478 µm ('Black Pearl', la plus faible) à 1 348 µm ('Thai Hot')** ; cardinales moyennes 11,8 / 26,8 / 41,2 °C pour la germination ; indice de stabilité de la chlorophylle de 61 % ('Red Missile') à 87 % ('Thai Hot') ; refroidissement du couvert de −3,74 °C ('Sangria', le meilleur) à −1,96 °C ('Medusa') ; « Lower temperatures are tolerated by ornamental pepper plants as… » (plante végétative) ; rappel : nouaison maximale avec minima diurnes de 18-21 °C.
   · Ce qu'on y prend : 12 cultivars ornementaux, pollen in vitro de 10 à 45 °C + thermostabilité membranaire, stabilité de la chlorophylle, dépression de température du couvert. **Sensibles à la chaleur : 'Black Pearl', 'Red Missile', 'Salsa Yellow'** ; intermédiaires : 'Calico', 'Purple Flash', 'Sangria', 'Variegata' ; **tolérants : 'Chilly Chili', 'Medusa', 'Thai Hot', 'Explosive Ember', 'Treasures Red'**. Tolérants au froid : 'Red Missile', 'Salsa Yellow'. Le classement est reproductif (pollen) : il dit qui **noue** sous canicule, pas qui garde ses feuilles.
   · Axes : canicule (nouaison) **A** pour les cinq tolérants, et **contre** Black Pearl ; nuits fraîches **B** pour Red Missile et Salsa Yellow
 
@@ -149,8 +150,9 @@ stade, autre espèce).
   · Relue : abstract et introduction (Semantic Scholar) · Ce qu'on y prend : « ease of propagation from seed, relatively short cropping time, **heat and drought tolerance**, and excellent keeping quality are valuable attributes of ornamental peppers » — c'est le sélectionneur qui parle des ornementaux en général, sans mesure ; NuMex Mirasol 3-4 ft, Holiday Cheer compact ; tradition du « Christmas pepper » jusqu'aux années 1960.
   · Axes : sécheresse et canicule **D** (claim de sélectionneur, générique)
 
-- [Oklahoma State University — Oklahoma Proven : Ornamental Pepper Cultivars](https://extension.okstate.edu/programs/oklahoma-proven/plant-profiles/ornamental-pepper-cultivars) — institution · anglais
-  · Relue : **non** (Cloudflare, 403 en curl et WebFetch) · Attendu : cultivars retenus par le programme Oklahoma Proven (chaleur et vent des plaines) — à ouvrir dans un navigateur.
+- [Oklahoma State University — Oklahoma Proven : Ornamental Pepper Cultivars](https://extension.okstate.edu/programs/oklahoma-proven/plant-profiles/ornamental-pepper-cultivars) — institution · OSU Extension · s.d. · anglais ★★★
+  · Relue : **oui** (Chrome headless) · Ce qu'on y prend : « Ornamental pepper is a beautiful and tough annual » ; **« Ornamental peppers are heat and slightly drought tolerant but grow best when regular moisture is available. Plants also benefit from regular feeding throughout the growing season »** ; « relatively pest free requiring very little maintenance » ; plein soleil, sol « average, well-drained » ; galerie : Black Hawk, Purple Flash, Sedona Sun. Le programme des plaines (chaleur, vent) dit « *slightly* drought tolerant » et demande de l'eau et de l'engrais réguliers — la formulation la plus honnête trouvée chez une institution.
+  · Axes : canicule **C** ; sécheresse : *légère seulement* **C** ; sol pauvre : *contre* (engrais régulier) **C**
 
 - [RHS — *Capsicum annuum* 'Basket of Fire'](https://www.rhs.org.uk/plants/329575/i-capsicum-annuum-i-basket-of-fire/details) — institution · RHS · s.d. · anglais ★★★
   · Relue : oui · Ce qu'on y prend : AGM ; 0,1-0,5 m ; plein soleil, sud ou ouest, abrité ; sol drainé « moist but well-drained » ; H1C ; « perfect for containers and hanging baskets ». **Aucune** mention de sécheresse malgré la réputation « suspension = sec » ; la fiche brouillon lui prête « chaleur extrême, faible humidité » sans source.
@@ -268,14 +270,16 @@ stade, autre espèce).
 
 | Source | Pourquoi | Statut |
 | --- | --- | --- |
-| Stommel & Griesbach 2005 HortScience (PDF) | exigences culturales de l'obtenteur | ashs.org bloque les robots |
-| Gajanayake et al. 2011 HortScience (PDF) | tableau des CTRI par cultivar | idem |
-| Niu et al. 2006 HortScience (PDF) | chiffres de biomasse de Black Pearl | idem |
-| Oklahoma Proven — ornamental pepper cultivars | cultivars retenus pour les plaines | Cloudflare |
-| garden.org — Black Pearl (25 données, 2 commentaires) | avis de jardiniers (IL, WA) | texte brouillé pour les robots |
+| ~~Stommel & Griesbach 2005 HortScience (PDF)~~ | lu en entier le 2026-09-19 avec `scripts/fetch-with-chrome.mjs` | fait |
+| ~~Gajanayake et al. 2011 HortScience~~ | texte intégral lu ; les tableaux par cultivar restent des images | fait |
+| ~~Niu et al. 2006 HortScience (PDF)~~ | lu en entier | fait |
+| ~~Oklahoma Proven — ornamental pepper cultivars~~ | lue | fait |
+| garden.org — Black Pearl (25 données, 2 commentaires) | avis de jardiniers (IL, WA) | **connexion requise** (« Sign in to see them »), pas un blocage de robot |
 | Acta Hort 1185_35 | criblage multivarié de cultivars résistants à la sécheresse | accès refusé |
-| Lady Bird Johnson Wildflower Center — chiltepin | eau, ombre, sol | Cloudflare |
-| thehotpepper.com — fils « most robust, vigorous » (19744), « best pepper to grow » (72716) | retours de cultivateurs | Cloudflare |
+| Lady Bird Johnson Wildflower Center — chiltepin | eau, ombre, sol | défi Cloudflare complet, même avec Chrome piloté (headless et fenêtre réelle) — à ouvrir à la main |
+| thehotpepper.com — fils « most robust, vigorous » (19744), « best pepper to grow » (72716) | retours de cultivateurs | Cloudflare bloque Chrome piloté — à ouvrir à la main |
+| Kumar, Lin & Ebert (AVRDC) sur Academia | lignées PBC/AVPP | connexion requise |
+| Acta Hort 1185_35 | criblage sécheresse | payant |
 
 ## 11. Second passage — landraces anciennes et hybrides spécialisés (2026-09-19)
 
@@ -385,7 +389,9 @@ ce stress n'est pas celui qu'on croit (les landraces des régions sèches sont i
   · Axes : nématodes **A** (Carolina Wonder, Charleston Belle — gène *N*, USDA Charleston 1997)
 
 - [UC IPM — Peppers : Nematodes](https://ipm.ucanr.edu/agriculture/peppers/nematodes/) — institution · anglais ★★★ · Relue : oui · « Charleston Belle », « Carolina Wonder », **« Carolina Cayenne » (piment fort résistant)** ; « Under high soil temperature conditions (82-90 °F) the level of resistance may decrease ». Axes : nématodes **C** ; réserve chaleur du sol
-- [WorldVeg / HortScience 1998 — 'Carolina Wonder' and 'Charleston Belle': southern root-knot nematode-resistant bell peppers](https://worldveg.tind.io/record/26740?ln=en) — Relue : **non** (403) ; attendu : parents Yolo Wonder B et Keystone Resistant Giant, gène *N*, 63-70 j.
+- [Fery, Dukes & Thies 1998 — 'Carolina Wonder' and 'Charleston Belle': southern root-knot nematode-resistant bell peppers](https://worldveg.tind.io/record/26740?ln=en) — notice de sortie · HortScience 33(5):900-902 (résumé de la notice WorldVeg) · anglais ★★★
+  · Relue : oui (Chrome headless, résumé) · Ce qu'on y prend : rétrocroisements récurrents, sortie 1997 ; homozygotes pour le gène *N* ; parents récurrents **Yolo Wonder B** et **Keystone Resistant Giant**, même aspect et même précocité ; port compact, 63-70 j de la plantation à la première récolte ; rendements égaux aux parents au champ ; « recommended for use by home gardeners and commercial growers ».
+  · Axes : nématodes **A** (notice d'obtenteur)
 
 - [UF/IFAS EDIS — Chapter 13. Pepper Production (Vegetable Production Handbook of Florida)](https://edis.ifas.ufl.edu/publication/CV130) — institution · anglais ★★★★
   · Relue : oui (curl) · Ce qu'on y prend : la **clé des codes** (R, IR, HR, T ; Xcv races 1-10, TMV, PVY, TSWV, Pc, Tm, TEV, PepMo, ToM) et une liste de poivrons hybrides avec leurs résistances (Antebellum « R to Xcv 1-10 and TMV 0; IR to TSWV », Aristotle, Autry, Blitz, Boca, Green Machine, Nitro S10 « IR to Pc, TSWV, Xcv 0-10 », Placepack, Provider…). C'est le modèle de lecture d'un sachet : une résistance = un pathogène + une race.

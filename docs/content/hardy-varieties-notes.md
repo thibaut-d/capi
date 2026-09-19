@@ -6,7 +6,7 @@ Note de synthèse du 2026-09-19. Axe documentaire transversal `HARDY_VARIETIES` 
 `droughtTolerance`, `heatTolerance`, `waterloggingTolerance`, `lowFertilityTolerance`, `lightNeed`
 des fiches variétés ([structure v2](variety-card-structure.md)). Fiches source, une par URL :
 [`sources/guide/01-bases/les-piments-increvables-qui-resiste-a-quoi/sources.md`](../../sources/guide/01-bases/les-piments-increvables-qui-resiste-a-quoi/sources.md)
-(102 URL, 78 lues, en trois passages). L'axe gel a sa propre note : [frost-tolerance-notes.md](frost-tolerance-notes.md).
+(102 URL, 83 lues, en trois passages). L'axe gel a sa propre note : [frost-tolerance-notes.md](frost-tolerance-notes.md).
 
 ## 0. Statut : la réputation « increvable » est un mélange de trois choses
 
@@ -148,9 +148,15 @@ chiltepin en pot (sept jours = stress sévère).
 
 ## 7. Ce qui reste à faire
 
-- Lire en bibliothèque les trois HortScience bloqués (Stommel 2005, Niu 2006, Gajanayake 2011) pour
-  les chiffres par cultivar.
-- Ouvrir dans un navigateur Oklahoma Proven, garden.org, Wildflower Center, thehotpepper (Cloudflare).
+- ~~Les trois HortScience~~ : lus en entier le 2026-09-19 avec `scripts/fetch-with-chrome.mjs` (Chrome
+  installé, piloté par CDP). Ils confirment le brief : l'obtenteur ne revendique pas la sécheresse, exige
+  un sol drainé à pH 7-8,5, dit que le noir pâlit en faible lumière et que la plante pousse mal de 5 à
+  15 °C ; Niu 2006 mesure 4,2 → 4,0 g de biomasse sous « mild wilting » au stade végétatif, sur des
+  espèces proposées par Pan American comme « potentially drought tolerant » ; Gajanayake donne à Black
+  Pearl le tube pollinique le plus court des douze. Oklahoma Proven : « slightly drought tolerant but
+  grow best when regular moisture is available ».
+- Restent fermés même au Chrome piloté : Wildflower Center et thehotpepper (défi Cloudflare complet),
+  garden.org et Academia (connexion). À ouvrir à la main si on y tient.
 - Chercher des retours datés de cultivateurs sur Black Olive, Purple Flash, Calico, Basket of Fire,
   Apache dans un vrai stress (oubli de trois semaines, argile, mi-ombre) — aujourd'hui aucun.
 - Décider si `lowFertilityTolerance` se remplit au phosphore seul (Pereira-Dias) ou attend une mesure
