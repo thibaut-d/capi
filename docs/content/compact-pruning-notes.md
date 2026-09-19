@@ -19,8 +19,7 @@ chose** : des plants de plein champ pincés une ou deux fois pour multiplier les
 poivrons de serre palissés à 2-3 m et taillés à deux tiges, des ornementaux nains évalués en pot de
 10 cm. **Aucune étude relue ne tient un piment à une hauteur cible de 30 cm par pincements répétés
 et ne mesure ce qu'il produit.** Les seules observations directes de ce scénario viennent de
-forums (bonchi, « Chillipflanzen klein halten »), de journaux de culture — et de l'étagère du
-salon, qui n'a encore rien consigné.
+forums (bonchi, « Chillipflanzen klein halten ») et de journaux de culture.
 
 Règles de rédaction qui en découlent :
 
@@ -145,7 +144,7 @@ petits fruits.
 
 ## 6. Ce que disent les sources, par variété
 
-### 6.A Les quatre de l'étagère du salon (`obs-field-shelf-2026`, en cours)
+### 6.A Les quatre de l'étagère du salon (setup de référence, [setups-from-the-field.md](setups-from-the-field.md))
 
 **QuickFire F1** — *C. annuum*, Tozer, AAS 2022
 
@@ -329,20 +328,21 @@ consigné 7 vidéos non visionnées ([sources du domaine 17](../../sources/guide
 - Les repères d'étêtage des guides vont de « 1 cm de pointe à 15 cm » à « 40-50 cm » : pour rester
   sous 30 cm, seul le premier a un sens, ce que la page dira explicitement.
 
-## 10. Ce qu'il manque
+## 10. État de la documentation et suite
 
-- **L'observation de terrain** : journal de l'étagère du salon, par plante — date et hauteur de
-  chaque pincement, jours avant redébourrement, fleurs, nouaisons, fruits mûrs, PPFD au niveau de la
-  canopée. C'est la seule façon de passer de D à B pour Charapita, Fantasy Stripey et Reaper, et de
-  produire le premier chiffre de « délai de repousse sous LED ».
-- Visionner les comparaisons appariées filmées (Epic Gardening 2025, deux jalapeños ; Advanced
-  Basics 2020, deux serranos ; Executive Gardener 2021, shishitos ; Khang Starr 2015) et en tirer
-  des observations B.
-- Relire les dix sources non ouvertes, en priorité : The Hot Pepper 78364 (jalapeños étêtés,
-  chiffres à confirmer), Scotch Bonnet 2018 (auteurs, chiffres), Coon 2017 (hauteurs de 25
-  ornementaux), ASEJ 2025 (hauteur de coupe), Frontiers 2022 (fleurs par nœud).
-- Des hauteurs chiffrées pour Basket of Fire, Demon Red, Medusa, Bonsai-Chili, Stumpy (Sea Spring).
-- Des observations **francophones** : aucune du lot ne décrit une taille à hauteur.
-- Rien sur *C. pubescens* et presque rien sur *C. frutescens*.
-- Une mesure de ce que coûte réellement chaque pincement sous LED (jours), et de ce que rapporte un
-  plant de 30 cm (fruits, grammes) — pour remplacer « probable » par « mesuré ».
+La preuve directe sur ce scénario reste de grade **D** pour Charapita, Fantasy Stripey et Reaper,
+**C** pour QuickFire. C'est suffisant pour concevoir : le moteur affiche « estimé » et le coût de
+la taille, la page dit le statut, et les fiches se corrigeront si des données arrivent — d'où
+qu'elles viennent. Aucune étape de cet axe n'attend une observation de terrain ni un travail du
+propriétaire.
+
+Ce que les agents peuvent encore faire, quand l'occasion se présente :
+
+- retenter les sources bloquées par un autre chemin (miroir, version auteur, notice de revue) :
+  The Hot Pepper 78364, Scotch Bonnet 2018, Coon 2017, ASEJ 2025, Frontiers 2022 ;
+- chiffrer les hauteurs de Basket of Fire, Demon Red, Medusa, Bonsai-Chili, Stumpy sur les fiches
+  des semenciers (Sea Spring, Chilli Workshop) ;
+- ajouter *C. pubescens* et *C. frutescens* si une source les traite ;
+- si une transcription des comparaisons filmées (Epic Gardening 2025, Advanced Basics 2020, Khang
+  Starr 2015) devient accessible à l'agent, en tirer des observations B ; sinon elles restent des
+  fiches de métadonnées, ce qui suffit.

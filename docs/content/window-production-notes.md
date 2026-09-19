@@ -477,7 +477,11 @@ Conservées comme hypothèses, chacune avec ce qui la soutient et ce qui manque 
 
 ## 13. Ce qu'il manque
 
-- Relire à la main les 14 sources inaccessibles à l'agent, en priorité : Gartenforum 2013-2014
+Rien ici n'attend un travail du propriétaire (AGENTS.md § 5) : les points ci-dessous sont des
+pistes pour un agent, quand un chemin d'accès s'ouvre ; en attendant, les grades restent ce qu'ils
+sont et l'app se conçoit avec.
+
+- 14 sources inaccessibles à l'agent (403, connexion requise), à retenter par un autre chemin : Gartenforum 2013-2014
   (fenêtre sans lumière artificielle, 2013-2014), Overclockers p. 19 (Aji Limón Birmingham),
   Puutarha.net (deux pages), Alys Fowler (Guardian 2012 et 2015), Chefkoch (SHP pérenne), Reddit.
 - Chilivaari : lire les billets de février-mars 2013 pour savoir si les lampes de chantier
@@ -492,7 +496,7 @@ Conservées comme hypothèses, chacune avec ce qui la soutient et ce qui manque 
   rapportent que de l'hivernage de survie — le vide francophone est constaté, pas seulement
   supposé. Restent Piments & Cie et les groupes Facebook (inaccessibles à l'agent).
 - Une seule mesure de DLI derrière une fenêtre domestique avec production observée : aucune dans le
-  corpus. À produire nous-mêmes (téléphone + [mesurer le PPFD](../../sources/guide/06-lumiere/mesurer-le-ppfd-avec-son-telephone/readme.md)).
+  corpus ; le champ reste `null` et le moteur affiche « estimé ».
 - Des observations **françaises** : Inferno Peppers (page intérieur, non relue) est la seule.
 - Des cultivateurs indépendants pour Malawi Bird's Eye, Mako Akokosrade, Peruvian White Habanero,
   Purple Tiger, Cayenne Gold, SHP (maturation).

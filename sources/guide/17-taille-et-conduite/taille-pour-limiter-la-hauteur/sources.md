@@ -244,10 +244,10 @@ Trois PDF sont dans ce dossier (hors git) : `acharya-2022-pinching-chilli-rjoas.
 - [Topping Pepper Plants — Should You Do It?](https://thehomesteadingrd.com/topping-pepper-plants/) et [Everything you need to know about topping your pepper plants](https://spicyexchange.com/topping-pepper-plants/) — blogs · anglais ★
   · Relues : non ; même consensus que le podcast (petits fruits oui, poivrons non, retard 2-3 semaines) ; grade **D**
 
-## 7. Observation de terrain à produire
+## 7. Setup de référence
 
 - **Étagère du salon** (150 × 40 × 45 cm, LED, coco et mèches) — [setups-from-the-field.md](../../../../docs/content/setups-from-the-field.md) · quatre piments taillés à 30 cm : Aji Charapita (*chinense*), Aji Fantasy Stripey (*baccatum*), Carolina Reaper (*chinense*), QuickFire F1 (*annuum*) — `obs-field-shelf-2026`
-  · Statut : **en cours, aucun résultat consigné**. C'est la seule observation du corpus qui teste exactement le scénario (taille à 30 cm + production sous LED) ; à documenter comme le journal Spicemad de l'axe fenêtre : date de chaque pincement, hauteur, nombre de fleurs, nouaisons, fruits mûrs, par plante
+  · Le cas concret qui a motivé l'axe ; consigné comme setup (grade D), pas comme observation : on ne demande pas de journal, on conçoit avec la documentation ci-dessus
 
 ## 8. Guides de taille (quatrième campagne, 2026-09-19)
 

@@ -160,7 +160,7 @@ Les pages « Pincement », « Topping », « Taille de formation » et « Condui
 Ce que la campagne change pour le domaine :
 
 - **Aucune étude ne tient un piment à 30 cm et ne mesure sa production** : tout ce qu'on a de direct
-  vient de forums (bonchi, Hot-Pain) et de l'étagère du salon, qui reste à journaliser.
+  vient de forums (bonchi, Hot-Pain) ; on conçoit avec ça.
 - Les essais de pincement (Népal 2022-2023, *annuum*) sont convergents : un pincement multiplie les
   branches, **deux pincements** davantage (+ 69 % de rendement en plein champ), pas avant 30 jours,
   et chaque geste retarde la floraison (≈ 10 jours par double pincement, 2-4 semaines de retard de
@@ -229,10 +229,10 @@ ne pas tailler ? ») :
 
 - [We Tested Pruning Peppers To See If It Doubled Our Harvests](https://www.youtube.com/watch?v=54kVkJ9nTG0) — Epic Gardening (Jacques), vidéo, 2025-07-19, 7 min, ≈ 580 000 vues · anglais ★★
   · Visionnée : non (métadonnées et description) — deux jalapeños côte à côte, un seul étêté jeune ; résultat à extraire de la vidéo
-  · Grade B potentiel (comparaison appariée). Page : « Taille et rendement » — **à visionner**
+  · Grade B potentiel (comparaison appariée) ; transcription inaccessible à l'agent (pistes de sous-titres vides sans jeton). Page : « Taille et rendement »
 
 - [Pruning Pepper Plants 101: Is It Even Necessary?](https://www.youtube.com/watch?v=BGyYyiU-1xI) — Epic Gardening, vidéo, ≈ 2020, ≈ 1,7 M de vues · anglais ★
-  · Visionnée : non ; la vidéo de référence grand public sur le sujet, à confronter à la précédente
+  · Visionnée : non ; la vidéo de référence grand public sur le sujet
 
 - [I Stopped Pruning My Peppers…And This Happened](https://www.youtube.com/watch?v=j1eWBIfhR3A) — Pepper Geek, vidéo, 2024-05-19, 9 min, ≈ 203 000 vues · anglais ★★★
   · Visionnée : non (description et chapitres : « Why we don't prune peppers (anymore) », « Types of pruning we DO recommend »)
@@ -243,17 +243,17 @@ ne pas tailler ? ») :
   · Visionnée : non ; méthode de l'article déjà fiché (3ᵉ-4ᵉ nœud, 15-20 cm) ; conservée pour l'avertissement ajouté a posteriori
 
 - [Topping Pepper Plants & Two Months Results](https://www.youtube.com/watch?v=z8PMd-VNCYc) — Khang Starr, vidéo, 2015-06-17, ≈ 1,57 M de vues · anglais ★★
-  · Visionnée : non ; la vidéo qui a popularisé l'étêtage chez les amateurs (résultats à deux mois, plants en hydro de comptoir) ; à visionner pour le protocole
+  · Visionnée : non ; la vidéo qui a popularisé l'étêtage chez les amateurs (résultats à deux mois, plants en hydro de comptoir) ; transcription inaccessible à l'agent
   · Grade B faible. Page : « Topping »
 
 - [Does Topping Peppers Increase Yields & Growth?](https://www.youtube.com/watch?v=6tDd8it3lCQ) — MIgardener, vidéo, 2023-06-16, 12 min, ≈ 76 000 vues · anglais ★
-  · Visionnée : non ; Michigan (saison courte) ; à visionner
+  · Visionnée : non ; Michigan (saison courte)
 
 - [Pruned Vs UnPruned Pepper Plant](https://www.youtube.com/watch?v=EIo6Wz3ApFw) — Advanced Basics, vidéo, 2020-10-10, 2 min, ≈ 272 000 vues · anglais ★
-  · Visionnée : non ; description : deux serranos, taille à 45 jours, comparaison 6 semaines plus tard — comparaison appariée courte, à visionner
+  · Visionnée : non ; description : deux serranos, taille à 45 jours, comparaison 6 semaines plus tard — comparaison appariée courte
 
 - [Why Topping Pepper Plants Doesn't Always Work (7 Week Update)](https://www.youtube.com/watch?v=ACS0xnlHJhQ) — Rooted at Home, vidéo, 2017-07-02 · anglais ★
-  · Visionnée : non ; titre contre-exemple, à visionner
+  · Visionnée : non ; titre contre-exemple
 
 - [How to Pinch Out Chilli Plants](https://www.thechilliking.com/how-to-pinch-out-chilli-plants/) — The Chilli King (Royaume-Uni) · anglais · guide ★★
   · Relue : oui · Droits : inspiration seule

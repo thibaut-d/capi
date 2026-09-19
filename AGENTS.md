@@ -65,6 +65,18 @@ prise en conversation est reportée dans le document concerné le jour même, da
 
 ## 5. Travail et dépôt
 
+- **Capi est un projet à côté, fait par les agents.** Règle du 2026-09-19, posée par le
+  propriétaire : il ne passe pas de temps à relire des sources, à chercher des URL, à copier-coller,
+  à visionner des vidéos, à tenir un journal de culture ni à mesurer quoi que ce soit pour
+  alimenter le guide. **On fait avec ce qu'on a et ce qu'on peut atteindre**, on le dit
+  honnêtement (grade, statut « non relue », « à confirmer »), et on avance. On ne propose jamais
+  une étape qui dépend du temps du propriétaire (« à visionner à la main », « à lire à la main »,
+  « journal à tenir », « mesure à produire », « attendre une saison ») ; on ne conçoit pas non plus
+  l'application en attendant une observation de terrain — l'app se conçoit avec la
+  documentation disponible et se corrigera quand des données arriveront, de n'importe où. Une
+  source inaccessible à l'agent est notée comme telle dans le `sources.md`, sans consigne
+  d'action pour un humain.
+
 - Après validation d'une décision par le propriétaire : plan → réalisation → commit → push sans
   redemander à chaque étape ; on rend compte à la fin. On ne demande que ce qui exige son téléphone
   ou une vraie décision produit.
