@@ -35,3 +35,23 @@ et de Habanada. *Capsicum chinense*, 100 000-350 000 SHU.
 - [File:Orange and Chocolate Habanero peppers.jpg](https://commons.wikimedia.org/wiki/File:Orange_and_Chocolate_Habanero_peppers.jpg) — Jacopo Werther (2016)
   · **Licence : CC BY-SA 4.0** · Usage : comparaison orange / chocolate (les deux fiches).
 - Voir aussi `../habanero-mellow/sources.md` (File:Orange habanero.jpg, Eric Polk).
+
+<!-- window-production:start -->
+
+## Production derrière une fenêtre sans LED ⌂
+
+Candidat **secondaire** de l'axe `WINDOW_NATURAL_LIGHT_PRODUCTION` ([window-production-notes.md](../../../../docs/content/window-production-notes.md) § 7) — état de la documentation : **B**, pas une note.
+
+Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../docs/content/variety-card-structure.md)) : `grade` = B, `observations` = `obs-orange-habanero-spicemad-2021`.
+
+### Observations
+
+- `obs-orange-habanero-spicemad-2021` — Spicemad, North Wales, GB · grade B
+  · Chaîne : floraison → nouaison → grossissement → maturité ; rien en période sombre
+  · Conditions : fenêtre · orientation non dite · sans lumière artificielle · pot 5 L · mois 7 · 30 fruits
+  · Limites : 5 L fenêtre de chambre, ≈ 30 fruits, premiers mûrs, nouveaux boutons ; 2024 fenêtre 5 L « bit of a runt » ; 2025 fenêtre de chambre 5 L puis serre
+  · Source : [Spicemad — growLog, 2021](https://www.spicemad.com/2021/08/chilli-plant-update-4th-august-2021.html) · Droits : **inspiration seule** · relue : oui
+
+Règles : jamais « produit en hiver » à partir d'une recommandation de vendeur ; « fruits mûrs en décembre » ≠ nouaison hivernale ; une fenêtre est un budget lumineux (orientation, heures de soleil direct, latitude, saison) — le verdict est celui du moteur pour le setup de l'utilisateur, la preuve ci-dessus est ce qu'il a le droit d'afficher comme « observé ».
+
+<!-- window-production:end -->

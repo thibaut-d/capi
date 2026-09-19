@@ -47,3 +47,23 @@ Ce qu'on retient : Le piment à frire italo-américain (Ruoti, Basilicate → Co
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Jimmy Nardello », « Piments doux à rôtir et à farcir »
   · Ce qu'on y prend : résumé lu : « Jimmy Nardello is an heirloom sweet pepper cultivar of the species Capsicum annuum. It produces long, thin-walled, tapering fruit that ripen from green to red and are valued for frying. »
+
+<!-- window-production:start -->
+
+## Production derrière une fenêtre sans LED ⌂
+
+Candidat **secondaire** de l'axe `WINDOW_NATURAL_LIGHT_PRODUCTION` ([window-production-notes.md](../../../../docs/content/window-production-notes.md) § 7) — état de la documentation : **B**, pas une note.
+
+Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../docs/content/variety-card-structure.md)) : `grade` = B, `observations` = `obs-jimmy-nardello-steph`.
+
+### Observations
+
+- `obs-jimmy-nardello-steph` — Steph S, Newfoundland, CA · grade B
+  · Chaîne : floraison → nouaison → grossissement ; rien en période sombre
+  · Conditions : fenêtre · orientation non dite · sans lumière artificielle
+  · Limites : « decent performance in low light/cool conditions » sur fenêtre sans lumière d'appoint ; pas de chiffres
+  · Source : [Steph S — forum, 2023](https://opensourceplantbreeding.org/forum/index.php?topic=816.15) · Droits : **inspiration seule** · relue : oui
+
+Règles : jamais « produit en hiver » à partir d'une recommandation de vendeur ; « fruits mûrs en décembre » ≠ nouaison hivernale ; une fenêtre est un budget lumineux (orientation, heures de soleil direct, latitude, saison) — le verdict est celui du moteur pour le setup de l'utilisateur, la preuve ci-dessus est ce qu'il a le droit d'afficher comme « observé ».
+
+<!-- window-production:end -->

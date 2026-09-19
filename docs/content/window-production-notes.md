@@ -457,6 +457,18 @@ Conservées comme hypothèses, chacune avec ce qui la soutient et ce qui manque 
   écrite à la main ; l'intro rappelle le statut documentaire.
 - Le comparateur montre le grade et la chaîne F/N/G/M côte à côte ; deux B ne se départagent pas
   par un chiffre.
+- Chaque variété observée a une section « Production derrière une fenêtre sans LED » dans son
+  dossier `sources/guide/varietes/<slug>/sources.md`, générée depuis le JSON par
+  `scripts/window-evidence-variety-sources.py` (à relancer après toute mise à jour des données) :
+  grade, chaîne, réserve, observations et sources — c'est ce que l'agent qui rédige la fiche
+  recopie dans `evidence.windowProduction`. Les douze de la shortlist ont un dossier ; les
+  secondaires seulement si leur dossier existait déjà.
+- Les deux pages « baie vitrée » portent une section **« Les limites, dites franchement »** :
+  une douzaine de variétés documentées seulement, presque toutes à petits fruits et souvent chez un
+  seul cultivateur ; tout dépend de la fenêtre (orientation, heures de soleil direct, latitude,
+  saison, année) ; en hiver la plupart ne font rien, quelques-unes nouent, peu mûrissent ; fruits
+  plus petits et moins nombreux qu'en serre ; pot trop grand et chaleur derrière la vitre sont des
+  causes d'échec aussi fréquentes que l'ombre.
 - Les pages pédagogiques (« Survivre ou produire », « Produire des fruits derrière une baie
   vitrée ») s'appuient sur les cas relus (Sweet Banana, Rocoto Peru, Spicemad) pour montrer F, N,
   G, M comme quatre marches distinctes.

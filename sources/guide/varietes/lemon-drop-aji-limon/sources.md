@@ -28,3 +28,31 @@ Ne pas confondre avec l'ají limo (*C. chinense*, rouge, dossier `../aji-limo/`)
   · **Licence : CC BY-SA 3.0** · Usage : fleur de baccatum (taches vertes/jaunes) — page « Reconnaître l'espèce ».
 - [File:Dried lemon drop peppers on white background.jpg](https://commons.wikimedia.org/wiki/File:Dried_lemon_drop_peppers_on_white_background.jpg) — Teknad (2017)
   · **Licence : CC BY-SA 4.0** · Usage : fruits séchés (page séchage).
+
+<!-- window-production:start -->
+
+## Production derrière une fenêtre sans LED ⌂
+
+Variété de la **shortlist documentaire** (groupe `longSeason`) de l'axe `WINDOW_NATURAL_LIGHT_PRODUCTION` — [window-production-notes.md](../../../../docs/content/window-production-notes.md) § 6, données dans [window-production-evidence.json](../../../../docs/content/window-production-evidence.json). État de la documentation : **B** (A preuve directe forte · B preuve directe limitée · C recommandation · D plausibilité · E preuve indirecte) — **pas une note**. Meilleure chaîne démontrée : floraison → nouaison → grossissement → maturité ; hiver : rien en période sombre.
+
+**Réserve à recopier avec le grade :** Le cas de Birmingham (≈ 30 fruits mûrs fin mai après hivernage) n'a pas été relu. Ne pas confondre avec Aji Mochero « Limón ».
+
+Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../docs/content/variety-card-structure.md)) : `grade` = B, `observations` = `obs-aji-lemon-spicemad-2021`, `obs-aji-limon-birmingham-2021`.
+
+### Observations
+
+- `obs-aji-lemon-spicemad-2021` — Spicemad, North Wales, GB · grade B
+  · Chaîne : floraison → nouaison ; rien en période sombre
+  · Conditions : fenêtre · orientation non dite · sans lumière artificielle · pot 3 L · mois 7
+  · Limites : 3 L en fenêtre de chambre (une autre plante en serre, 7 L) ; « never disappoints » ; chaîne complète non détaillée
+  · Source : [Spicemad — growLog, 2021](https://www.spicemad.com/2021/08/chilli-plant-update-4th-august-2021.html) · Droits : **inspiration seule** · relue : oui
+
+- `obs-aji-limon-birmingham-2021` — Birmingham, GB · grade B — *non vérifié, d'après le brief*
+  · Chaîne : floraison → nouaison → grossissement → maturité ; rien en période sombre
+  · Conditions : fenêtre · orientation non dite · éclairage non précisé · plante hivernée · mois 2, 3, 4, 5 · 30 fruits
+  · Limites : À VÉRIFIER (accès refusé) : d'après le brief, plante hivernée sur fenêtre, taillée et rempotée en février, ≈ 30 fruits mûrs récoltés fin mai
+  · Source : [forum — forum, 2021](https://forums.overclockers.co.uk/threads/2021-season-chilli-growing.18913547/page-19) · Droits : **inspiration seule** · relue : non
+
+Règles : jamais « produit en hiver » à partir d'une recommandation de vendeur ; « fruits mûrs en décembre » ≠ nouaison hivernale ; une fenêtre est un budget lumineux (orientation, heures de soleil direct, latitude, saison) — le verdict est celui du moteur pour le setup de l'utilisateur, la preuve ci-dessus est ce qu'il a le droit d'afficher comme « observé ».
+
+<!-- window-production:end -->

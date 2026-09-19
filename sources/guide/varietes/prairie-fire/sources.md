@@ -14,3 +14,32 @@
   · Ce qu'on y prend : 'Prairie Fire' porte l'**Award of Garden Merit depuis 2006** (code H1c : dehors l'été, minimum 5-10 °C) — la seule distinction institutionnelle d'un piment compact d'étagère du catalogue.
 - [The Real Seed Catalogue — Hot Peppers](https://realseeds.co.uk/hotpeppers.html) — Real Seeds (pays de Galles), anglais
   · Ce qu'on y prend : « buisson compact, fruits blancs mûrissant jaune puis rouge, extrêmement forts, bon en pot » — vendu par un producteur gallois qui cultive ses propres graines.
+
+<!-- window-production:start -->
+
+## Production derrière une fenêtre sans LED ⌂
+
+Variété de la **shortlist documentaire** (groupe `compactWindow`) de l'axe `WINDOW_NATURAL_LIGHT_PRODUCTION` — [window-production-notes.md](../../../../docs/content/window-production-notes.md) § 6, données dans [window-production-evidence.json](../../../../docs/content/window-production-evidence.json). État de la documentation : **C** (A preuve directe forte · B preuve directe limitée · C recommandation · D plausibilité · E preuve indirecte) — **pas une note**. Meilleure chaîne démontrée : aucune ; hiver : rien en période sombre.
+
+**Réserve à recopier avec le grade :** Recommandation RHS (AGM) ≠ démonstration F/N/M hivernale ; plantes chargées et hivernage : brief, non relus.
+
+Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../docs/content/variety-card-structure.md)) : `grade` = C, `observations` = `obs-prairie-fire-rhs`, `obs-prairie-fire-lucero96`.
+
+### Observations
+
+- `obs-prairie-fire-rhs` — RHS, GB · grade C
+  · Chaîne : aucun événement daté ; rien en période sombre
+  · Conditions : fenêtre · sud · éclairage non précisé
+  · Citation : « Best grown inside on a sunny windowsill or in a greenhouse, but can be grown outside once all danger of frost has passed »
+  · Limites : recommandation (AGM), pas une observation F/N/G/M ; ≤ 30 cm, nombreux petits fruits
+  · Source : [RHS — institution](https://www.rhs.org.uk/plants/346584/capsicum-annuum-prairie-fire/details) · Droits : **inspiration seule** · relue : oui
+
+- `obs-prairie-fire-lucero96` — Lucero96, DE · grade B
+  · Chaîne : aucun événement daté ; rien en période sombre
+  · Conditions : fenêtre · orientation non dite · éclairage non précisé
+  · Limites : cultive sur fenêtre jusqu'à l'été ; « scharf aber trotzdem mit Aroma und klein bleibend » ; aucune chaîne datée
+  · Source : [Lucero96, Keahn, imuvrini, sebastianblei — forum](https://chiliforum.hot-pain.de/threads/chili-auf-fensterbank-empfehlungen-und-inspirationen-gesucht.37007/) · Droits : **inspiration seule** · relue : oui
+
+Règles : jamais « produit en hiver » à partir d'une recommandation de vendeur ; « fruits mûrs en décembre » ≠ nouaison hivernale ; une fenêtre est un budget lumineux (orientation, heures de soleil direct, latitude, saison) — le verdict est celui du moteur pour le setup de l'utilisateur, la preuve ci-dessus est ce qu'il a le droit d'afficher comme « observé ».
+
+<!-- window-production:end -->

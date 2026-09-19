@@ -1,0 +1,70 @@
+# Sources — Apache F1
+
+Dossier ouvert le 2026-09-19 par l'axe « fenêtre sans LED » ; les autres angles (identité, goût, culture générale) restent à documenter.
+
+<!-- window-production:start -->
+
+## Production derrière une fenêtre sans LED ⌂
+
+Variété de la **shortlist documentaire** (groupe `lowLightWinter`) de l'axe `WINDOW_NATURAL_LIGHT_PRODUCTION` — [window-production-notes.md](../../../../docs/content/window-production-notes.md) § 6, données dans [window-production-evidence.json](../../../../docs/content/window-production-evidence.json). État de la documentation : **B** (A preuve directe forte · B preuve directe limitée · C recommandation · D plausibilité · E preuve indirecte) — **pas une note**. Meilleure chaîne démontrée : floraison → nouaison → grossissement → maturité ; hiver : fruits mûrs en période sombre.
+
+**Réserve à recopier avec le grade :** Quatre témoignages indépendants : forum Charles Dowding (GB, hivernée, fruits mûris de novembre à mai sans lampe) ; HatchChileFestival (Munich, fenêtre NORD, hivernée, fleurs en février et nouaison début mars, sans lampe — confirmé p. 4) ; Clef (fleurs et fruits en hiver) ; ami d'imacari (seconde main). Dossier le mieux répliqué, candidat A ; aucune orientation connue pour les cas complets ; le fil 1295 est un balcon vitré ; RHS = grade C.
+
+Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../docs/content/variety-card-structure.md)) : `grade` = B, `observations` = `obs-apache-rhs`, `obs-apache-clef-winter`, `obs-apache-hatch-munich-window`, `obs-apache-werner-glazed-balcony`, `obs-apache-north-window-munich`, `obs-apache-dowding-winter-2013`, `obs-apache-imacari-friend`.
+
+### Observations
+
+- `obs-apache-rhs` — RHS, GB · grade C
+  · Chaîne : aucun événement daté ; rien en période sombre
+  · Conditions : fenêtre · sud · éclairage non précisé
+  · Citation : « Best grown inside on a sunny windowsill or in a greenhouse »
+  · Limites : recommandation (AGM), sud ou ouest ; pas une observation
+  · Source : [RHS — institution](https://www.rhs.org.uk/plants/236719/capsicum-annuum-apache/details) · Droits : **inspiration seule** · relue : oui
+
+- `obs-apache-clef-winter` — Clef, DE · grade B
+  · Chaîne : floraison → nouaison ; nouaison en période sombre
+  · Conditions : fenêtre · orientation non dite · éclairage non précisé · mois 12, 1, 2
+  · Citation : « Auch im Winter blühen sie und bekommen Früchte »
+  · Limites : un cultivateur ; orientation, LED, pot, mois précis inconnus ; même phrase pour Cayenne Gold et Purple Tiger
+  · Source : [Clef, BioJolokia, mph, Germon — forum](https://chiliforum.hot-pain.de/threads/welche-sorte-ist-besonders-gut-fuer-die-fensterbank.16466/) · Droits : **inspiration seule** · relue : oui
+
+- `obs-apache-hatch-munich-window` — HatchChileFestival, München, DE · grade B
+  · Chaîne : aucun événement daté ; rien en période sombre
+  · Conditions : fenêtre · orientation non dite · éclairage non précisé · pot 4 L
+  · Limites : 27 cm, port étalé, « peu exigeante » sur fenêtre ; Dropselmops : trop large pour sa fenêtre, morte à la taille d'hivernage
+  · Source : [mph, HatchChileFestival, Lauser, Chris12345, Dropselmops — forum, 2020](https://chili-pepper.de/threads/chilisorten-fuer-die-fensterbank-indoor.1639/) · Droits : **inspiration seule** · relue : oui
+
+- `obs-apache-werner-glazed-balcony` — Werner, München, DE · grade B — *hors scénario, contexte seulement*
+  · Chaîne : floraison → nouaison → grossissement → maturité ; rien en période sombre
+  · Conditions : balcon vitré (hors scénario) · orientation non dite · sans lumière artificielle · pot 4 L · 71 fruits · 95.5 g
+  · Citation : « trug sie dieses Jahr: 71 Beeren mit 95.5 Gramm »
+  · Limites : HORS SCÉNARIO : balcon vitré, nuits ≈ 5 °C ; conservé pour le contexte munichois ; « Die Größe war gut für die Fensterbank »
+  · Source : [Werner (HatchChileFestival) — forum, 2019](https://chili-pepper.de/threads/hatch-in-muenchen-2019-2020-weihnachtsernte.1295/) · Droits : **inspiration seule** · relue : oui
+  · Source : [Werner, Andi_Reas, Dropselmops, M+Y — forum, 2020](https://chili-pepper.de/threads/hatch-in-muenchen-2019-2020-weihnachtsernte.1295/page-11) · Droits : **inspiration seule** · relue : oui
+  · Source : [Werner — forum, 2020](https://chili-pepper.de/threads/hatch-in-muenchen-2019-2020-weihnachtsernte.1295/page-13) · Droits : **inspiration seule** · relue : oui
+
+- `obs-apache-north-window-munich` — HatchChileFestival, München, DE · grade B
+  · Chaîne : floraison → nouaison ; nouaison en période sombre
+  · Conditions : fenêtre · nord · sans lumière artificielle · plante hivernée · mois 2, 3
+  · Citation : « die den ganzen Winter über auf den Fensterbrettern gehabt. Zu blühen angefangen haben die vor ca. 4 Wochen … fruchteln auch schon »
+  · Limites : CONFIRMÉ (p. 4, 7 mars 2020) : trois Apache hivernées sur rebord de fenêtre NORD (lumière réfléchie par les immeubles), sans lumière artificielle, en fleur depuis début février et « fruchteln auch schon » (nouent déjà) début mars ; G et M non suivis dans ces pages ; Habanero Orange hivernés en fleur, var. minimum seulement en boutons
+  · Source : [HatchChileFestival — forum, 2020](https://chili-pepper.de/threads/2beers-saison-2020-die-vorstellung-beginnt.1283/page-3) · Droits : **inspiration seule** · relue : oui
+  · Source : [HatchChileFestival — forum, 2020](https://chili-pepper.de/threads/2beers-saison-2020-die-vorstellung-beginnt.1283/page-4) · Droits : **inspiration seule** · relue : oui
+
+- `obs-apache-dowding-winter-2013` — membre du forum Charles Dowding, GB · grade B
+  · Chaîne : floraison → nouaison → grossissement → maturité ; fruits mûrs en période sombre
+  · Conditions : fenêtre · orientation non dite · sans lumière artificielle · plante hivernée · mois 11, 12, 1, 2, 3, 4, 5
+  · Citation : « Trimmed chilli's that over wintered carried on fruiting and produced a fair crop of small but strong fruit over winter, which even ripened! »
+  · Limites : taillées aux 2/3 en septembre 2013, « still covered in flowers », nouvelle vague mûrie de novembre 2013 à mai 2014 ; orientation non dite ; une plante déplacée sur la fenêtre de salle de bain a donné une première vague « bigger and more plentiful ». Chaîne complète sur l'hiver probable (fullCycle), mais la date exacte des nouaisons hivernales n'est pas donnée : conservé en fruitMaturation
+  · Source : [membre du forum Charles Dowding — forum, 2013](https://forum.charlesdowding.co.uk/community/topic/chilli-trimming/) · Droits : **inspiration seule** · relue : oui
+
+- `obs-apache-imacari-friend` — ami d'imacari (rapporté), DE · grade B
+  · Chaîne : floraison → nouaison → grossissement → maturité ; fruits mûrs en période sombre
+  · Conditions : fenêtre · orientation non dite · éclairage non précisé · mois 10, 11, 12, 1, 2, 3
+  · Citation : « Klein, buschig und 'ne Unmenge an Früchten »
+  · Limites : témoignage de seconde main : culture toute l'année sur fenêtre à partir d'octobre avec production continue ; aucune condition précisée
+  · Source : [imacari, Cloudybay, Habbi Metal — forum](https://chiliforum.hot-pain.de/threads/suche-klein-buschig-und-scharf-fuer-den-balkon.20197/) · Droits : **inspiration seule** · relue : oui
+
+Règles : jamais « produit en hiver » à partir d'une recommandation de vendeur ; « fruits mûrs en décembre » ≠ nouaison hivernale ; une fenêtre est un budget lumineux (orientation, heures de soleil direct, latitude, saison) — le verdict est celui du moteur pour le setup de l'utilisateur, la preuve ci-dessus est ce qu'il a le droit d'afficher comme « observé ».
+
+<!-- window-production:end -->

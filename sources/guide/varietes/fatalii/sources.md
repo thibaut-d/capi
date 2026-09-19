@@ -21,3 +21,23 @@ de la chaleur), variété qui a donné son nom au sélectionneur finlandais Fata
   · **Licence : CC BY 3.0** · Usage : fruits avec mètre ruban (échelle réelle).
 - [File:Peperoncino Fatalii.jpg](https://commons.wikimedia.org/wiki/File:Peperoncino_Fatalii.jpg) — Marcos gringo (2017)
   · **Licence : CC BY-SA 4.0** · Usage : alternative.
+
+<!-- window-production:start -->
+
+## Production derrière une fenêtre sans LED ⌂
+
+Candidat **secondaire** de l'axe `WINDOW_NATURAL_LIGHT_PRODUCTION` ([window-production-notes.md](../../../../docs/content/window-production-notes.md) § 7) — état de la documentation : **B**, pas une note.
+
+Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../docs/content/variety-card-structure.md)) : `grade` = B, `observations` = `obs-fatalii-spicemad-2024`.
+
+### Observations
+
+- `obs-fatalii-spicemad-2024` — Spicemad, North Wales, GB · grade B
+  · Chaîne : floraison → nouaison → grossissement → maturité ; rien en période sombre
+  · Conditions : fenêtre · orientation non dite · sans lumière artificielle · pot 5 L · mois 8 · 25 fruits
+  · Limites : « first successful window cultivation; previously required greenhouse » ; 4 mûrs mi-août ; une saison
+  · Source : [Spicemad — growLog, 2024](https://www.spicemad.com/2024/08/chilli-plant-update-18th-august-2024.html) · Droits : **inspiration seule** · relue : oui
+
+Règles : jamais « produit en hiver » à partir d'une recommandation de vendeur ; « fruits mûrs en décembre » ≠ nouaison hivernale ; une fenêtre est un budget lumineux (orientation, heures de soleil direct, latitude, saison) — le verdict est celui du moteur pour le setup de l'utilisateur, la preuve ci-dessus est ce qu'il a le droit d'afficher comme « observé ».
+
+<!-- window-production:end -->

@@ -24,3 +24,41 @@ fiche, avec la valeur proposée pour `traits.frostTolerance` et le bloc `evidenc
 et la faible lumière (fiches ci-dessus). **Aucune source ne lui attribue une survie sous 0 °C** :
 `frostTolerance = none`, hors collection « gel léger ». Voir `falseFriends` dans
 [frost-tolerance-evidence.json](../../../../docs/content/frost-tolerance-evidence.json).
+
+<!-- window-production:start -->
+
+## Production derrière une fenêtre sans LED ⌂
+
+Variété de la **shortlist documentaire** (groupe `lowLightWinter`) de l'axe `WINDOW_NATURAL_LIGHT_PRODUCTION` — [window-production-notes.md](../../../../docs/content/window-production-notes.md) § 6, données dans [window-production-evidence.json](../../../../docs/content/window-production-evidence.json). État de la documentation : **B** (A preuve directe forte · B preuve directe limitée · C recommandation · D plausibilité · E preuve indirecte) — **pas une note**. Meilleure chaîne démontrée : floraison → nouaison → grossissement → maturité ; hiver : fruits qui grossissent en période sombre.
+
+**Réserve à recopier avec le grade :** enibas 2009 : > 80 fruits VERTS en février, maturation hivernale non démontrée ; Abramis (≥ 5 saisons) : récolte de juillet à décembre sur rebord, LED non mentionnée ; ORF et mph : recommandation. Piquant et goût jugés modestes.
+
+Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../docs/content/variety-card-structure.md)) : `grade` = B, `observations` = `obs-shp-enibas-2009`, `obs-shp-mph-description`, `obs-shp-abramis-multi-year`.
+
+### Observations
+
+- `obs-shp-enibas-2009` — enibas, DE · grade B
+  · Chaîne : floraison → nouaison → grossissement ; fruits qui grossissent en période sombre
+  · Conditions : fenêtre · orientation non dite · sans lumière artificielle · plante hivernée · mois 12, 1, 2 · 80 fruits
+  · Citation : « Braucht keine zusätzliche Beleuchtung, nicht mal einen direkten Fensterplatz. »
+  · Limites : > 80 fruits VERTS en février : M hivernal non documenté ; « pas même une place directe à la fenêtre » ; un cultivateur, 2009
+  · Source : [enibas — forum, 2009](https://chiliforum.hot-pain.de/threads/sibirischer-hauspaprika-capsicum-annuum.1940/) · Droits : **inspiration seule** · relue : oui
+
+- `obs-shp-mph-description` — mph, DE · grade C
+  · Chaîne : aucun événement daté ; rien en période sombre
+  · Conditions : fenêtre · orientation non dite · éclairage non précisé · pot 5 L
+  · Citation : « Gut für den Anbau auf der Fensterbank »
+  · Limites : fiche descriptive d'un cultivateur expérimenté (50-60 cm, ≥ 5 L, ≈ 2 mois de maturation) ; pas un journal
+  · Source : [mph — forum](https://chili-pepper.de/threads/sibirische-hauspaprika.127/) · Droits : **inspiration seule** · relue : oui
+  · Source : [mph, HatchChileFestival, Lauser, Chris12345, Dropselmops — forum, 2020](https://chili-pepper.de/threads/chilisorten-fuer-die-fensterbank-indoor.1639/) · Droits : **inspiration seule** · relue : oui
+
+- `obs-shp-abramis-multi-year` — Abramis (Heiko), DE · grade B
+  · Chaîne : floraison → nouaison → grossissement → maturité ; fruits mûrs en période sombre
+  · Conditions : fenêtre · orientation non dite · éclairage non précisé · pot 2 L · mois 7, 8, 9, 10, 11, 12
+  · Citation : « Die Pflanze ist für die Fensterbankhaltung optimiert. »
+  · Limites : 4-5 plantes par mètre de rebord en pots XL à basilic, semis en février, récolte de juillet à décembre, floraison continue jusqu'en novembre, ≥ 5 saisons (lignée stable) ; aucune LED mentionnée mais non exclue ; hivernage pas encore tenté ; piquant 7/10, goût jugé peu distinctif par un autre membre
+  · Source : [Abramis (Heiko), Südhanggriller — forum](https://www.grillsportverein.de/forum/threads/sibirischer-hauspaprika-mein-favorit.278675/) · Droits : **inspiration seule** · relue : oui
+
+Règles : jamais « produit en hiver » à partir d'une recommandation de vendeur ; « fruits mûrs en décembre » ≠ nouaison hivernale ; une fenêtre est un budget lumineux (orientation, heures de soleil direct, latitude, saison) — le verdict est celui du moteur pour le setup de l'utilisateur, la preuve ci-dessus est ce qu'il a le droit d'afficher comme « observé ».
+
+<!-- window-production:end -->
