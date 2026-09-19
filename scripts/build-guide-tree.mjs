@@ -31,12 +31,12 @@ for (const l of plan.split('\n')) {
   if (l.startsWith('## ')) { dom = null; inCollections = l.startsWith('## 4.'); continue; }
   const m = dom && l.match(/^- (.+?) · ([123]) · (★|🌶)(.*)$/);
   if (m) {
-    const title = m[1].replace(/[◆◇◈✎⌂♨✂⚒✿☘]/g, '').replace(/\s+/g, ' ').trim();
+    const title = m[1].replace(/[◆◇◈✎⌂♨✂⚒✿☘⚑]/g, '').replace(/\s+/g, ' ').trim();
     const page = { slug: slugify(title), title, level: +m[2], scope: m[3], note: m[4].replace(/^\s*—\s*/, '').replace(/\*/g, '').trim() };
     dom.pages.push(page); pages.push(page);
   }
   const c = inCollections && l.match(/^\| (.+?) \| (.+?) \|$/);
-  if (c && c[1] !== 'Collection' && !c[1].startsWith('---')) collections.push({ title: c[1].replace(/[◆◇◈⌂♨✂⚒✿☘*]/g, '').trim(), query: c[2].trim() });
+  if (c && c[1] !== 'Collection' && !c[1].startsWith('---')) collections.push({ title: c[1].replace(/[◆◇◈⌂♨✂⚒✿☘⚑*]/g, '').trim(), query: c[2].trim() });
 }
 
 // Résumés attendus (docs/content/guide-plan-pages.json : [{domain, slug, summary}]).

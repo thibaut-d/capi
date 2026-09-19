@@ -284,7 +284,14 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   "identity": {
     "origin":    { "fr": "Caroline du Sud, USA" },
     "breeder":   { "fr": "Ed Currie" },
-    "highlight": { "fr": "Ancien record mondial 2013 – 2023" }
+    "highlight": { "fr": "Ancien record mondial 2013 – 2023" },
+    "selectedAt": {                               // où la variété a été sélectionnée — son climat de naissance (breeders-geography.json)
+      "breederId": "puckerbutt",                  // renvoie à breeders-geography.json
+      "place": { "fr": "Fort Mill, Caroline du Sud" },
+      "refCity": "Rock Hill",                     // ville de climate-reference-cities.csv
+      "zone": 2,                                  // zone Capi 1-14 du lieu de sélection
+      "environment": "mixed"                      // field | tunnel | greenhouse | indoor | mixed | unknown
+    }
   },
   "lineage": { "family": "aji-fantasy", "role": "variant", "differs": { "fr": "Fruits jaunes" } },   // optionnel : lignée partagée (Aji Fantasy ×5, Sugar Rush ×3, Rocoto ×6)
   "summary": { "fr": "Une plante exigeante, mais incroyablement gratifiante." },
@@ -337,6 +344,14 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
 - **`plant.heightCm`** est la hauteur *naturelle* ; la hauteur atteignable avec taille est une
   dérivation du moteur (`heightCm.min` et `pruningTolerance`), jamais un champ.
 - **`estimated`** : chemins de `traits` qui sont des estimations ; l'écran préfixe « ~ ».
+- **`identity.selectedAt`** : le climat où la variété est née. `zone` et `environment`
+  sont lus par le moteur : « précoce », « productive », « 90 jours » sont *relatifs à cette zone*.
+  Si la case été de l'utilisateur est plus faible que celle du lieu de sélection (E3 chez
+  l'utilisateur, E1 chez l'obtenteur), la fiche affiche « sélectionnée dans un climat plus chaud :
+  comptez plus long » ; si l'obtenteur sélectionne sous tunnel en zone 5 (Dorset Naga, Welsh
+  Dragon), la fiche le dit comme un atout pour les zones 5, 6, 8. Référentiel des lieux :
+  [breeders-geography.json](breeders-geography.json), lecture dans
+  [breeders-geography-notes.md](breeders-geography-notes.md). `unknown` autorisé et affiché.
 - **`lineage`** : `family` (slug partagé), `role` `parent` ou `variant`, `differs` (ce qui
   change : couleur, taille…). Les fiches d'une même famille partagent leur culture ; l'écran
   propose « les autres couleurs » et le comparateur les rapproche. Le validateur exige exactement
