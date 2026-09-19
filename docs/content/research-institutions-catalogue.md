@@ -222,6 +222,21 @@ en prend : la culture du piment en climat équatorial humide (zones tropicales d
 [typologie climatique](climate-zones.md)), avec prudence — revues locales en indonésien, peu relues,
 rarement en accès libre lisible.
 
+### 3.7 Réseaux, congrès et bases de données — là où la communauté se retrouve ★★★
+
+Aucune institution ne « possède » le piment : la communauté se voit dans deux congrès et publie ses
+génomes dans deux bases. Pages ouvertes le 2026-09-19.
+
+| Réseau | Ce que c'est | Ce qu'on en prend pour Capi | Prudence |
+| --- | --- | --- | --- |
+| [EUCARPIA — groupe de travail Capsicum & Eggplant](https://www.eucarpia.eu/vegetables) (section Légumes, présidée par Yuling Bai, Wageningen) | la réunion européenne des sélectionneurs de piment, tous les trois ans ; les **actes de 2000 à 2023** sont téléchargeables sur la page publications (XIe réunion 2000 → XVIIIe 2023) ; **19e réunion à Wageningen du 20 au 23 septembre 2026** ([site WUR](https://event.wur.nl/eucarpia2026/home), organisée par Suzan Gabriëls, livre des résumés en ligne : ressources génétiques, édition du génome, stress abiotiques, qualité et métabolomique, phénotypage, résistances) | qui travaille sur quoi *en ce moment* en Europe ; le livre des résumés 2026 est la photographie la plus fraîche du domaine | actes © EUCARPIA ; résumés non relus par les pairs |
+| [International Pepper Conference](https://www.worldveg.org/pepper-conference/) | le congrès mondial, historiquement nord-américain (NMSU, Texas, Floride…), 27e édition à **Bangkok du 19 au 22 janvier 2026**, portée par WorldVeg | réseau américain + asiatique ; programmes des éditions passées pour repérer les équipes | site de l'édition seulement, pas d'archive centrale ouverte |
+| *Capsicum and Eggplant Newsletter* (Turin) | le bulletin historique du groupe EUCARPIA, archivé sur la [page publications](https://www.eucarpia.eu/vegetables) (numéros 1999-2004 en ligne) | descriptions de variétés et d'accessions d'avant l'ère génomique | ancien, à recouper |
+| [Sol Genomics Network — Capsicum](https://solgenomics.net/organism/Capsicum_annuum/genome) (Boyce Thompson Institute) | génomes de référence CM334, Zunla-1, *C. chinense*, *C. baccatum* ; outils BLAST, cartes | vérifier un gène cité (Pun1, MYB31, p-AMT) avant de l'écrire | outil de biologiste |
+| [PepperHub](http://pepperhub.hzau.edu.cn/) (Huazhong Agricultural University) | expression des gènes du piment par tissu et stade | idem, côté expression | http seulement |
+| [ISHS — Acta Horticulturae](https://ishs.org/symposium/) | symposia horticoles ; 576 travaux du corpus y sont publiés | cultures sous abri, post-récolte, pratiques | © ISHS, résumés libres |
+| [Chile Pepper Institute (NMSU)](https://cpi.nmsu.edu/) — New Mexico Chile Conference | congrès annuel de la filière du Nouveau-Mexique | déjà au catalogue | site de la conférence injoignable (§ 6) |
+
 ## 4. Les auteurs les plus prolifiques (OpenAlex, jeux de données exclus)
 
 Travaux Capsicum = travaux du corpus signés (tout / depuis 2016) ; « total » = tous sujets. Le
@@ -311,6 +326,52 @@ BC 80, Hwang BK 74, Lee SC 71, Rodrigues R 56, Palma JM 48, Palloix A 47, Corpas
 Paran I 39, Moury B 38, Gomes VM 38, Lim CW 49, Gong ZH 60. Les Chinois « Wang Y, Li X, Zhang Y »
 en tête du comptage PubMed sont des agrégats d'homonymes, sans valeur.
 
+## 4 bis. Les spécialistes à faible volume mais décisifs pour une page
+
+Le classement par volume rate ceux qui n'ont écrit *que* le papier qui compte. Ceux-ci sont les
+auteurs des publications de niveau A déjà retenues au [catalogue de sources](sources-catalogue.md)
+(§ 3 ter), plus quelques références de domaine ; l'institution est celle de leur dernière notice
+PubMed ou de leur page vérifiée. « PubMed » = notices Capsicum/pepper à leur nom (0 = revues
+horticoles non indexées, pas absence de travaux).
+
+| Auteur | Institution | La référence pour | Publication | PubMed |
+| --- | --- | --- | --- | --- |
+| Ep Heuvelink, Leo Marcelis, Arnaud Bovy | [Wageningen — Horticulture & Product Physiology](https://www.wur.nl/en/chair-groups/horticulture-and-product-physiology-group) | chute des fleurs, source/puits, BER, lumière en serre | Marcelis 1997, 2004 ; Heuvelink 2001 (§ 4) | 8 / 6 / 7 |
+| Suzan Gabriëls, Yuling Bai, Roeland Voorrips | [Wageningen — Plant Breeding](https://www.plantbreeding.wur.nl/) | résistances, EUCARPIA 2026 | actes EUCARPIA | 1 / — / 9 |
+| Benjamin Aloni, Elazar Fallik | ARO Volcani | nouaison sous chaleur, éthylène ; post-récolte | Aloni 2001, Physiol. Plant. (§ 3 ter) | 2 / 5 |
+| Asher Bar-Tal | ARO Volcani | azote, magnésium, BER en hors-sol | Bar-Tal 2001 I et II, HortScience (§ 3 ter) | 0 |
+| Alvin Markhart (Erickson & Markhart) | University of Minnesota | 33 °C → pollen et nouaison | Erickson & Markhart 2002 (§ 3 ter) | 0 |
+| H. Chris Wien | Cornell | ombrage → chute des fleurs, éthylène | Wien, Turner & Yang 1989 (§ 3 ter) | 0 |
+| Ian Dodd | [Lancaster Environment Centre](https://www.lancaster.ac.uk/lec/) | racines chaudes, conductivité hydraulique, ABA | Dodd 2000 (§ 3 ter) | 2 |
+| Dimitrios Savvas (avec Ropokis) | [Agricultural University of Athens](https://www2.aua.gr/en) | concentrations d'absorption en hydroponie fermée | Ropokis 2018, 2021 (§ 3 ter) | 3 |
+| Xiuming Hao, Jason Lanoue | Agriculture et Agroalimentaire Canada, Harrow (Ontario) | LED, lumière verte, éclairage continu du poivron de serre | Lanoue 2022 ×2 (§ 3 ter) | 15 / 2 |
+| Bruce Bugbee | [Utah State University](https://www.usu.edu/) — Crop Physiology Lab | PPFD, DLI, efficacité des lampes (pas piment-spécifique) | déjà au catalogue (§ 1) | 2 |
+| Marita Cantwell | UC Davis Postharvest Center | conservation après récolte, fiches produit | fiche « bell pepper » (site refuse les robots) | 0 |
+| Maryam Haghighi | [Isfahan University of Technology](https://iut.ac.ir/) | charge en fruits et lumière, chute des fleurs | Parniani & Haghighi 2022 ; Moosavi & Haghighi 2024 (§ 3 ter) | 4 |
+| Ahmet Korkmaz | [Kahramanmaraş Sütçü İmam University](https://www.ksu.edu.tr/) | priming des graines à basse température | Korkmaz & Korkmaz 2009 (§ 3 ter) | 4 |
+| Ángeles Calatayud, Consuelo Penella | [IVIA](https://ivia.gva.es/es/) (Valence) | porte-greffes, sel, stress | Penella 2016 (§ 3 ter) | 13 / 5 |
+| Oreto Fayos, Ana Garcés-Claver | [CITA Aragón](https://cita-aragon.es/) | capsaïcinoïdes au fil de la maturation | Fayos 2017, Molecules (§ 3 ter) | 5 / 10 |
+| K. Raja Reddy, Vijaya Gopal Kakani | [Mississippi State University](https://www.msstate.edu/) | sensibilité du pollen à la chaleur | Reddy & Kakani 2007 (§ 3 ter) | 0 |
+| Katherine Chiou | [University of Alabama](https://www.ua.edu/) (anthropologie) | domestication en basses terres | Chiou 2024, PNAS (§ 3 ter) | 2 |
+| Kraig Kraft, Paul Gepts | UC Davis | origine de la domestication (Mexique) | [Kraft 2014, PNAS](https://doi.org/10.1073/pnas.1308933111) | 2 |
+| Joshua Tewksbury, Gary Nabhan | [Future Earth](https://futureearth.org/) (Boulder) ; Arizona | écologie du piquant : chiltepin, oiseaux, champignons | [Tewksbury & Nabhan 2001, Nature](https://doi.org/10.1038/35086653) ; [Tewksbury 2008, PNAS](https://doi.org/10.1073/pnas.0802691105) | 9 / 2 |
+| Barbara Pickersgill | [University of Reading](https://www.reading.ac.uk/) (émérite) | croisements entre espèces, complexes | Onus & Pickersgill 2004 (§ 3 ter) | 2 |
+| Gloria Barboza, Carolina Carrizo García | [IMBIV, CONICET-UNC](https://imbiv.conicet.unc.edu.ar/) (Córdoba) | monographie des 43 espèces, *C. flexuosum* | Barboza 2022 ; Carrizo García 2011 (§ 3 ter) | 8 / 5 |
+| Paul Taylor, Orarat Mongkolporn | University of Melbourne ; [Kasetsart](https://www.ku.ac.th/) | anthracnose, *C. baccatum* résistant | [Mongkolporn & Taylor 2018, Plant Pathol.](https://doi.org/10.1111/ppa.12850) | 10 / 7 |
+| Sherzod Rajametov | RDA NIHHS | 39 accessions sous nuits fraîches | Rajametov 2021 (§ 3 ter) | 1 |
+| Tilen Zamljen | [Université de Ljubljana, Biotechnique](https://www.bf.uni-lj.si/) | déficit hydrique × capsaïcinoïdes | Zamljen 2020 (§ 3 ter) | 6 |
+| Kristof Holsteens | [KU Leuven](https://www.kuleuven.be/) | verre diffusant, serre | Holsteens 2020 (§ 3 ter) | 1 |
+| Rosa Raudales (McGehee & Raudales) | [UConn](https://uconn.edu/) | coco, substrats, irrigation | McGehee & Raudales 2021 (§ 3 ter) | 0 |
+| Robert Jarret | USDA-ARS Griffin | curateur de la collection Capsicum de GRIN | GRIN (§ 3.4) | 8 |
+| Lawrence Kenyon | World Vegetable Center | virus des piments tropicaux | § 3.1 | 8 |
+| Michael Mazourek | Cornell | Habanada (habanero sans piquant), sélection biologique | § 3.1 ; fiche variété Habanada | 16 |
+| Allen Van Deynze | UC Davis | génome, marqueurs | § 3.1 | 18 |
+
+Absents de PubMed et d'OpenAlex mais présents dans nos sources : les auteurs des fiches
+d'extension (NMSU H-240, UC IPM, OSU, Cornell), des catalogues de semenciers (Fatalii, Tummelsta)
+et des chaînes du [catalogue des créateurs](creators-catalogue.md) — leur grade est celui de leur
+support, pas de leur nom.
+
 ## 5. Ce que ce catalogue change pour le guide
 
 - **Pages de physiologie et de conduite** (lumière, température, nouaison, chute des fleurs,
@@ -340,7 +401,7 @@ UNAM (`unam.mx`, l'Instituto de Biología répond), University of Turin (`unito.
 Texas A&M AgriLife (`aggie-horticulture`, `vfic`), UC Davis Plant Sciences, UAS Bangalore (406),
 Dr YSP UHF (`https` muet, `http` redirige), CSK HPKV (`hillagric.ac.in`), ARC Égypte, EIAR
 Éthiopie, IIVR Varanasi, COMAV (`comav.upv.es` muet, la page UPV répond), Brawijaya et Padjadjaran
-(403), Instituto Tecnológico de Mérida, `openalex.org` (403 aux robots, API ouverte). Pour ceux-là
+(403), Instituto Tecnológico de Mérida, `openalex.org` (403 aux robots, API ouverte), Agriculture et Agroalimentaire Canada (pages de centres introuvables), Utah State Crop Physiology Lab (`cpl.usu.edu` muet), UC Davis Postharvest Center (403), New Mexico Chile Conference, University of Melbourne (403). Pour ceux-là
 le lien va vers la page OpenAlex de l'institution ou vers l'entité mère. Les auteurs sans ORCID
 (Palloix, Nowaczyk, B.-D. Kim, Sujiprihati, Schuster, Yoon, Fery, Matsunaga, Madhavi Reddy) sont
 liés à leur page OpenAlex.

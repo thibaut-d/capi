@@ -49,4 +49,6 @@ génétique et le piquant, INRAE Avignon pour les résistances, WorldVeg pour le
 - [Alain Palloix, in memoriam (HAL INRAE)](https://hal.inrae.fr/hal-02632608) — INRAE, 2016, anglais ★★★
   · Droits : © (inspiration seule) · Ce qu'on y prend : rappel que l'école française du piment (Avignon)
   a fondé la génétique des résistances ; à citer si la page nomme des équipes.
+- [EUCARPIA — section Légumes, publications du groupe Capsicum & Eggplant](https://www.eucarpia.eu/vegetables) — EUCARPIA, anglais, actes de congrès 2000-2023 ★★★
+  · Droits : © EUCARPIA (inspiration seule) · Ce qu'on y prend : la communauté européenne des sélectionneurs de piment existe et se réunit ([19e réunion, Wageningen, 20-23 septembre 2026](https://event.wur.nl/eucarpia2026/home)) ; à nommer si la page parle de « qui fait la recherche ».
 

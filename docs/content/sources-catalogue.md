@@ -230,6 +230,15 @@ CINVESTAV (N. Ochoa-Alejo : biosynthèse des capsaïcinoïdes), CSIC-EEZ (J. M. 
 maturation, froid), Kasetsart / Khon Kaen (anthracnose, piquant × eau), Shinshu / NARO (piments doux
 p-AMT), Universidad Nacional de Córdoba (G. Barboza : taxonomie).
 
+Réseaux (§ 3.7 du catalogue) : le **groupe EUCARPIA Capsicum & Eggplant** (actes 2000-2023 en
+ligne ; [19e réunion à Wageningen, 20-23 septembre 2026](https://event.wur.nl/eucarpia2026/home),
+livre des résumés disponible) et l'**International Pepper Conference** (27e, Bangkok, janvier 2026,
+WorldVeg) ; génomes sur [Sol Genomics Network](https://solgenomics.net/organism/Capsicum_annuum/genome).
+Et les spécialistes à faible volume mais décisifs pour une page (Marcelis, Aloni, Bar-Tal,
+Markhart, Wien, Dodd, Savvas, Hao, Bugbee, Cantwell, Haghighi, Korkmaz, Calatayud, Fayos, Reddy,
+Chiou, Kraft, Tewksbury, Pickersgill, Barboza, Taylor & Mongkolporn…) sont en § 4 bis, avec leur
+institution vérifiée et la publication déjà retenue ici.
+
 ## 4. Sources francophones
 
 | Source | Fiabilité | Couvre bien | Ce qu'on en prend | Prudence |
