@@ -300,8 +300,12 @@ revus une fois après la première passe Reddit.
    avec la base (semis / repiquage / floraison) toujours dite ; sources : essais AAS et RHS,
    semenciers (chiffres à confronter entre eux), observations de cultivateurs datées. Des chiffres
    sont déjà dans les `sources.md` (Hungarian Hot Wax 58-83 j, QuickFire 65 j, Pot-a-Peño 45-65 j).
-2. [ ] **Taille** (`pruningTolerance`, à transformer en score) — « peut-on tailler ce piment, et
-   produit-il encore après ? » : l'axe de preuves existe déjà
+2. [~] **Taille** (`scores.pruning`, « taillé court ») — ouvert le 2026-09-19 :
+   `pruning-evidence.json` (rattachement des 24 observations existantes aux fiches + 83 estimations
+   espèce × taille de fruit), `build-pruning-scores.mjs`, `pruning-notes.md` ; barème de
+   variety-data-design § 7 ; aucun 5 (il faut un plant tenu ≤ 35 cm par la taille avec fruits, B) ;
+   reste la collecte (bonchi et étagère : Hot-Pain, Fatalii, Spicemad) et la relecture des trois
+   observations « verified: false ». L'axe de preuves existait déjà
    ([compact-pruning-evidence.json](docs/content/compact-pruning-evidence.json),
    [compact-pruning-notes.md](docs/content/compact-pruning-notes.md) : `heightHeldCm`, `heightLever`,
    `fruitAfterPruning`) ; il manque la règle qui en dérive un score et la distinction « tient sans

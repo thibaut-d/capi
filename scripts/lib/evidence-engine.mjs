@@ -4,7 +4,7 @@
 // regroupement par fiche, dérivation, filiation, ancres, tableau généré, fichiers de sortie.
 //
 //   runAxis({
-//     evidencePath, outPath, notesPath, generator,        chemins et nom du script appelant
+//     evidencePath | evidence, outPath, notesPath, generator,   chemins (ou objet déjà assemblé) et nom du script appelant
 //     prepare(o, source, ev, err),                        normalise / valide une observation (champs propres à l'axe)
 //     derive(cultivarId, obs, ctx),                       la règle : { grade, score, label, why, caveat, missing, ... }
 //     inherit(parent, fallback),                          ce qu'une fiche sans observation hérite d'un parent (facultatif)
@@ -26,7 +26,7 @@ export const today = () => new Date().toISOString().slice(0, 10);
 
 export async function runAxis(cfg) {
   const CHECK = process.argv.includes('--check');
-  const ev = JSON.parse(await fs.readFile(cfg.evidencePath, 'utf8'));
+  const ev = cfg.evidence || JSON.parse(await fs.readFile(cfg.evidencePath, 'utf8'));   // evidence : objet déjà assemblé (axe qui lit plusieurs fichiers)
   const errors = [];
   const err = (m) => errors.push(m);
 

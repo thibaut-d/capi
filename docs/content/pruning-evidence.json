@@ -1,0 +1,546 @@
+{
+  "axis": "PRUNING",
+  "title": {
+    "fr": "Taillé court : peut-on tailler ce piment, et produit-il encore après ?"
+  },
+  "version": 1,
+  "updated": "2026-09-19",
+  "status": "exploratory",
+  "notes": "docs/content/pruning-notes.md",
+  "evidenceFrom": "docs/content/compact-pruning-evidence.json (les observations vivent là ; ce fichier les rattache aux fiches et porte les estimations par espèce)",
+  "derived": "docs/content/pruning-scores.json (généré par scripts/build-pruning-scores.mjs, jamais édité à la main)",
+  "definition": {
+    "fr": "Taillé court = réponse de la plante à la taille : peut-on la tenir basse par la coupe, et noue-t-elle encore des fruits sur la repousse ? Un axe universel (la plante, pas le lieu), distinct de « petit pot » (le volume)."
+  },
+  "rules": [
+    "Les observations sont celles de compact-pruning-evidence.json (axe LOW_CANOPY_PRUNED_PRODUCTION) ; ce fichier ne les copie pas, il les rattache à une ou plusieurs fiches (observationMap : id d'observation → slugs) et ajoute les estimations par espèce et taille de fruit (estimates).",
+    "Barème (variety-data-design.md § 7, décision 2026-09-19) : 5 = observé productif ≤ 35 cm par la taille (grade A ou B, fruits noués sur la repousse) · 4 = taille tolérée avec fruits (B, hauteur non tenue) ou plante qui tient ≤ 35 cm sans taille (C, hauteur d'essai), ou annuum à petits fruits sans observation (~) · 3 = tolère la coupe, repousse lente (chinense à petits ou moyens fruits ~), ou taille avec fruits mais récolte réduite (B) · 2 = entre-nœuds longs ou fruits moyens (baccatum ~, annuum moyen ~) · 1 = gros fruits, rocotos (~).",
+    "Un score dérivé de l'espèce (estimates) est marqué tilde: true et affiché « ~ » ; le validateur exige une observation B pour un 5. Les études E (pincement en champ, hauteur libre) ne donnent jamais plus que l'estimation d'espèce ; elles la confortent (annuum à petits fruits : rendement égal ou supérieur après pincement).",
+    "grade = meilleur grade des observations rattachées (A observé plusieurs saisons · B un cultivateur · C hauteur d'essai ou de prix · D plausibilité · E essai de pincement hauteur libre) ; sans observation : D (estimation).",
+    "Une observation de hauteur par le pot seul (heightLever = pot) ne prouve pas la tolérance à la taille : elle compte pour la présence et la réserve, pas pour le score.",
+    "Les ancres fixent le score attendu de variétés de référence ; le script échoue si une ancre bouge."
+  ],
+  "enums": {
+    "grade": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "species": [
+      "annuum",
+      "chinense",
+      "baccatum",
+      "frutescens",
+      "pubescens",
+      "other",
+      "unknown"
+    ],
+    "fruitSize": [
+      "small",
+      "medium",
+      "large",
+      "unknown"
+    ]
+  },
+  "observationMap": {
+    "obs-acharya-2022-double-pinch": [],
+    "obs-aryal-2023-pinch-30dat": [],
+    "obs-asej-2025-late-pinch": [],
+    "obs-horttech-2015-pinch-ornamental": [],
+    "obs-jovicich-2004-v-vs-spanish": [],
+    "obs-scotch-bonnet-pruning": [
+      "scotch-bonnet"
+    ],
+    "obs-numex-1994-pot-height": [
+      "numex-twilight"
+    ],
+    "obs-wittmann-2025-dwarf-vif": [],
+    "obs-rhs-2023-apache-65": [
+      "apache"
+    ],
+    "obs-cpde-1639-apache-27": [
+      "apache"
+    ],
+    "obs-aas-2022-quickfire": [
+      "quickfire"
+    ],
+    "obs-aas-2021-pot-a-peno": [
+      "jalapeno-pot-a-peno"
+    ],
+    "obs-aas-2012-cayennetta": [
+      "cayennetta-f1"
+    ],
+    "obs-peppergeek-topping-setback": [],
+    "obs-fatalii-bonchi-yield": [],
+    "obs-hotpain-tabasco-25cm": [
+      "tabasco"
+    ],
+    "obs-hotpain-bonsai-chili-3x": [],
+    "obs-cpde-baccatum-long-internodes": [
+      "lemon-drop-aji-limon"
+    ],
+    "obs-cpde-golden-limon-8d": [
+      "golden-limon"
+    ],
+    "obs-hotpain-black-prince-bonchi": [],
+    "obs-hotpain-charapita-5l-50cm": [
+      "aji-charapita"
+    ],
+    "obs-growingfruit-vtj-topped": [],
+    "obs-thp-jalapeno-topped-minus40": [
+      "early-jalapeno",
+      "jalapeno"
+    ],
+    "obs-field-shelf-2026": [
+      "aji-charapita",
+      "aji-fantasy-stripey",
+      "carolina-reaper",
+      "quickfire"
+    ]
+  },
+  "estimates": [
+    {
+      "cultivarId": "quickfire",
+      "species": "annuum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "apache",
+      "species": "annuum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "prairie-fire",
+      "species": "annuum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "numex-twilight",
+      "species": "annuum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "black-pearl",
+      "species": "annuum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "psychedelic-black-pearl",
+      "species": "annuum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "thai-hot",
+      "species": "annuum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "thai-hot-compact",
+      "species": "annuum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "siberian-indoor-pepper",
+      "species": "annuum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "chiltepin",
+      "species": "annuum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "fish-pepper",
+      "species": "annuum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "demon-red",
+      "species": "annuum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "basket-of-fire",
+      "species": "annuum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "koral",
+      "species": "annuum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "pimiento-de-padron",
+      "species": "annuum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "shishito",
+      "species": "annuum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "cayennetta-f1",
+      "species": "annuum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "jalapeno-pot-a-peno",
+      "species": "annuum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "jalapeno",
+      "species": "annuum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "early-jalapeno",
+      "species": "annuum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "serrano",
+      "species": "annuum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "cayenne",
+      "species": "annuum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "hungarian-hot-wax",
+      "species": "annuum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "bulgarian-carrot",
+      "species": "annuum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "hot-portugal",
+      "species": "annuum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "espelette-gorria",
+      "species": "annuum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "de-bresse",
+      "species": "annuum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "aleppo-halaby",
+      "species": "annuum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "urfa-biber",
+      "species": "annuum",
+      "fruitSize": "large"
+    },
+    {
+      "cultivarId": "poblano-ancho",
+      "species": "annuum",
+      "fruitSize": "large"
+    },
+    {
+      "cultivarId": "corno-di-toro",
+      "species": "annuum",
+      "fruitSize": "large"
+    },
+    {
+      "cultivarId": "marconi",
+      "species": "annuum",
+      "fruitSize": "large"
+    },
+    {
+      "cultivarId": "jimmy-nardello",
+      "species": "annuum",
+      "fruitSize": "large"
+    },
+    {
+      "cultivarId": "piquillo-de-lodosa",
+      "species": "annuum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "peperone-di-senise",
+      "species": "annuum",
+      "fruitSize": "large"
+    },
+    {
+      "cultivarId": "anaheim",
+      "species": "annuum",
+      "fruitSize": "large"
+    },
+    {
+      "cultivarId": "aji-charapita",
+      "species": "chinense",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "habanero-orange",
+      "species": "chinense",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "habanero-chocolate",
+      "species": "chinense",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "habanero-mellow",
+      "species": "chinense",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "habanada",
+      "species": "chinense",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "scotch-bonnet",
+      "species": "chinense",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "fatalii",
+      "species": "chinense",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "datil",
+      "species": "chinense",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "bahamian-goat",
+      "species": "chinense",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "trinidad-perfume",
+      "species": "chinense",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "biquinho-yellow",
+      "species": "chinense",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "cumari-do-para",
+      "species": "chinense",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "aji-limo",
+      "species": "chinense",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "aji-jobito",
+      "species": "chinense",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "aji-dulce",
+      "species": "chinense",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "madame-jeanette",
+      "species": "chinense",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "golden-limon",
+      "species": "chinense",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "carolina-reaper",
+      "species": "chinense",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "bhut-jolokia",
+      "species": "chinense",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "naga-morich",
+      "species": "chinense",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "trinidad-moruga-scorpion",
+      "species": "chinense",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "7-pot-yellow",
+      "species": "chinense",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "dorset-naga",
+      "species": "chinense",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "lemon-drop-aji-limon",
+      "species": "baccatum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "aji-amarillo",
+      "species": "baccatum",
+      "fruitSize": "large"
+    },
+    {
+      "cultivarId": "aji-mango",
+      "species": "baccatum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "aji-cristal",
+      "species": "baccatum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "aji-fantasy-stripey",
+      "species": "baccatum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "aji-delight",
+      "species": "baccatum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "aji-pineapple",
+      "species": "baccatum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "bishops-crown",
+      "species": "baccatum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "sugar-rush-peach",
+      "species": "baccatum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "sugar-rush-amarillo",
+      "species": "baccatum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "sugar-rush-stripey",
+      "species": "baccatum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "starfish",
+      "species": "baccatum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "trepadeira-werner",
+      "species": "baccatum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "criolla-sella",
+      "species": "baccatum",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "aji-norteno",
+      "species": "baccatum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "aji-golden",
+      "species": "baccatum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "aji-finlandia",
+      "species": "baccatum",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "tabasco",
+      "species": "frutescens",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "malagueta",
+      "species": "frutescens",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "piri-piri",
+      "species": "frutescens",
+      "fruitSize": "small"
+    },
+    {
+      "cultivarId": "rocoto-canario",
+      "species": "pubescens",
+      "fruitSize": "large"
+    },
+    {
+      "cultivarId": "rocoto-manzano",
+      "species": "pubescens",
+      "fruitSize": "large"
+    },
+    {
+      "cultivarId": "rocoto-mini-red",
+      "species": "pubescens",
+      "fruitSize": "medium"
+    },
+    {
+      "cultivarId": "rocoto-montufar",
+      "species": "pubescens",
+      "fruitSize": "large"
+    }
+  ],
+  "anchors": [
+    {
+      "cultivarId": "quickfire",
+      "expectedScore": 4,
+      "decided": "2026-09-19",
+      "why": "tient à 15 cm sans taille (AAS, C) : taillé court sans effort, mais aucune preuve de taille → pas de 5"
+    },
+    {
+      "cultivarId": "aji-charapita",
+      "expectedScore": 3,
+      "decided": "2026-09-19",
+      "why": "chinense à petits fruits (~) ; les observations rattachées (50 cm en 5 L par le pot, étagère du propriétaire tenue à 30 cm en D) ne prouvent pas la production après taille"
+    },
+    {
+      "cultivarId": "lemon-drop-aji-limon",
+      "expectedScore": 2,
+      "decided": "2026-09-19",
+      "why": "baccatum, entre-nœuds longs (B, Chili-Pepper.de) : le plus difficile à tenir bas"
+    },
+    {
+      "cultivarId": "poblano-ancho",
+      "expectedScore": 1,
+      "decided": "2026-09-19",
+      "why": "gros fruits : un fruit de 100 g sur un plant de 30 cm n'a pas de sens"
+    }
+  ]
+}

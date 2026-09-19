@@ -186,6 +186,13 @@ preuves par un script, avec un **grade** (état de la documentation, A-E) et une
   bloc `evidence.earliness` (`grade`, `days`, `spread`, `vendorOnly`, `observations`, `caveat`).
   `traits.maturationDays` reste le chiffre affiché ; il est désormais rempli depuis `days` du
   fichier généré, base `transplant`.
+- **Taillé court** (`scores.pruning`, septième axe, 2026-09-19) : barème de
+  [variety-data-design.md § 7](variety-data-design.md) exécuté par `scripts/build-pruning-scores.mjs`
+  sur les observations de [compact-pruning-evidence.json](compact-pruning-evidence.json) rattachées
+  aux fiches par [pruning-evidence.json](pruning-evidence.json) ; 5 exige une observation B (plant
+  tenu ≤ 35 cm par la taille, fruits sur la repousse), « tient bas sans taille » donne 4, une hauteur
+  par le pot ne compte pas, sans observation la note vient de l'espèce et de la taille du fruit et
+  s'affiche avec **~** ([pruning-notes.md](pruning-notes.md)).
 - Facilité, productivité, petit pot gardent pour l'instant la saisie avec `why` ; ils suivront le
   même schéma (chantier 4 du TODO), le moteur commun `scripts/lib/evidence-engine.mjs` étant en place.
 
