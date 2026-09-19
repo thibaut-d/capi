@@ -10,7 +10,8 @@ Il s'appuie sur trois inventaires déjà faits : les [institutions et auteurs](r
 
 **Outil.** `node scripts/veille-piment.mjs [jours]` imprime un digest markdown de ce qui est paru
 depuis N jours : PubMed (requête ci-dessous), Crossref (revues non indexées par PubMed), bioRxiv
-(prépublications, catégorie *plant biology*), puis les flux RSS des revues, blogs et chaînes YouTube
+(prépublications, catégorie *plant biology*), les mots-clés en langue locale des grands pays
+producteurs (§ 7 : *cabai*, *chilli*, *biber*, *pimiento*, *chile habanero*, *pimentão*, *ớt*, *辣椒*), puis les flux RSS des revues, blogs et chaînes YouTube
 listés plus bas. Sans clé ni dépendance ; ≈ 2 minutes pour 30 jours. Testé le 2026-09-19 : 50
 notices PubMed, 59 articles Crossref, 1 prépublication (un spray d'ARN double brin qui éteint VAMT
 et pousse le habanero vers les capsinoïdes), 50 vidéos et billets.
@@ -169,6 +170,49 @@ historique, sélection amateur, super-hots), r/HotPeppers et r/pepperbreeding (R
 robots), Chilifoorumi (Finlande), forums allemands. Les passionnés vont vite mais restent de grade E :
 une hypothèse à recouper, jamais une règle.
 
+## 7. Littérature des grands pays producteurs (hors PubMed)
+
+La Chine produit la moitié des piments du monde, l'Indonésie, l'Inde, le Mexique, la Turquie et
+l'Espagne suivent ; leur recherche est en partie en langue locale, dans des revues que PubMed
+n'indexe pas et qu'OpenAlex ne voit qu'à moitié. Ce qui suit dit, pays par pays, **où chercher et
+avec quel mot**, et ce que le script couvre déjà. Chaque portail a été ouvert le 2026-09-19 ; les
+comptes Crossref et DOAJ sont ceux de ce jour.
+
+**Deux leviers transversaux d'abord.** (1) [Crossref](https://api.crossref.org/works?query.title=cabai&rows=1)
+indexe les titres en langue locale dès que la revue a des DOI : *cabai* 3 315 titres (417 sur douze
+mois), *chilli* 4 138 (560), *pimentão* 467, *biber* 411, *pimiento* 283, *辣椒* 103, *ớt* 61 — le
+script interroge ces mots chaque mois (section « Grands pays producteurs »). (2) [DOAJ](https://doaj.org/api/search/articles/cabai?pageSize=1)
+(revues en accès libre, API ouverte) : *chilli* 834 articles, *cabai* 498, *biber* 425, *pimiento*
+262, *pimentão* 214, *辣椒* 38. Le coréen, le japonais et le thaï n'y sont pratiquement pas :
+pour eux, seuls les portails nationaux servent. [AGRIS (FAO)](https://agris.fao.org/search/en?q=capsicum)
+agrège les bibliothèques agricoles nationales en toutes langues (≈ 400 000 notices par an) ; son
+moteur répond aux robots, pas d'API : à utiliser en complément, une fois par trimestre.
+
+| Pays | Mots-clés | Où chercher (vérifié) | Revues à connaître | Couverture par le script |
+| --- | --- | --- | --- | --- |
+| **Chine** | 辣椒 (piment), 甜椒 / 彩椒 (poivron), 辣椒素 (capsaïcine), 抗病 (résistance) | [CNKI](https://www.cnki.net/) (abonnement, moteur fermé aux robots ; [version internationale](https://oversea.cnki.net/)) · [Wanfang](https://www.wanfangdata.com.cn/) · [plateforme des revues agricoles CAAS](https://www.agrijournal.com.cn/) · Google Scholar avec `辣椒` (indexe les résumés CNKI) · Baidu Scholar (captcha) | *辣椒杂志* — [Journal of China Capsicum](https://c.wanfangdata.com.cn/magazine/ljzz) (Changsha, Hunan AAS, trimestriel, ISSN 1672-4542, **la seule revue au monde consacrée au piment**, rédacteur en chef Zou Xuexiao) · *中国蔬菜* China Vegetables ([site](https://www.cnveg.org/)) · *园艺学报* Acta Horticulturae Sinica ([site](https://www.ahs.ac.cn/)) · en anglais : Horticultural Plant Journal (CAAS), Horticulture Research (Nanjing), [Vegetable Research](https://www.maxapress.com/vegres) | faible : Crossref 辣椒 103 titres, 0 sur le dernier mois ; l'essentiel de la production chinoise de premier plan sort en anglais (PubMed la voit) ; le reste demande CNKI à la main |
+| **Corée** | 고추 (piment), 파프리카 (poivron), 고추 역병 (Phytophthora), 탄저병 (anthracnose) | [KCI](https://www.kci.go.kr/) (index national, résumés anglais, recherche par formulaire) · [ScienceON](https://scienceon.kisti.re.kr/) · [RISS](https://www.riss.kr/) | *원예과학기술지* — [Horticultural Science and Technology](https://www.hst-j.org/) (KSHS, résumés anglais, libre) · résumés des congrès KSHS (한국원예학회 학술발표요지 : 132 travaux dans OpenAlex) · publications de la [RDA NIHHS](https://www.nihhs.go.kr/) | nulle en coréen (Crossref 0, DOAJ 0) ; la génétique coréenne (SNU, Chung-Ang, Gyeongsang) publie en anglais et PubMed la couvre bien (Corée = 3e pays sur PubMed) |
+| **Indonésie** | cabai, cabai rawit (*C. frutescens*), cabai merah / keriting, cabe | [Jurnal Hortikultura Indonesia](https://journal.ipb.ac.id/index.php/jhi/search/search?query=cabai) (IPB, recherche ouverte) · [Jurnal Agronomi Indonesia](https://journal.ipb.ac.id/index.php/jurnalagronomi/search/search?query=cabai) · Garuda et SINTA (portails nationaux, injoignables le 2026-09-19) · IOP Conference Series (280 travaux du corpus : actes indonésiens) | Jurnal Hortikultura (BRIN, ex-Balitsa) ; les revues d'agronomie des universités (Brawijaya, Gadjah Mada, Syiah Kuala…) | **bonne** : 11 titres Crossref sur le dernier mois (agronomie, maladies, deep learning sur feuilles), 498 dans DOAJ ; qualité inégale, à recouper |
+| **Inde** | chilli, chilli leaf curl, bell pepper / capsicum (poivron), byadgi, guntur | [ICAR e-publications](https://epubs.icar.org.in/) (Indian Journal of Horticulture, Indian Journal of Agricultural Sciences) · [Journal of Horticultural Sciences](https://jhs.iihr.res.in/) (IIHR) · [KrishiKosh](https://krishikosh.egranth.ac.in/) (thèses) | Vegetable Science (ISVS), Indian Journal of Horticulture, IJCMAS (222 travaux du corpus) | **bonne** : *chilli* 40 titres Crossref sur le dernier mois ; beaucoup de post-récolte et d'agroalimentaire, filtrer |
+| **Mexique** et Amérique latine | chile habanero, jalapeño, serrano, poblano, pimiento morrón, chile de árbol ; ají, rocoto (Andes) | [Redalyc](https://www.redalyc.org/) (JS, libre) · [SciELO](https://www.scielo.org/) (moteur fermé aux robots, à la main) · [LA Referencia](https://www.lareferencia.info/) (640 travaux du corpus) | [Revista Chapingo Serie Horticultura](https://revistas.chapingo.mx/horticultura/) · [Revista Fitotecnia Mexicana](https://revfitotecnia.mx/index.php/RFM) · [Agrociencia](https://agrociencia-colpos.org/index.php/agrociencia) (Colpos) · Revista Mexicana de Ciencias Agrícolas (INIFAP, site muet) ; voir l'[étude Amérique latine](latin-america-notes.md) | moyenne : *pimiento* 283 titres Crossref, « chile » inutilisable seul (le pays) → le script cherche *chile habanero / jalapeño / serrano / poblano* |
+| **Brésil** | pimentão (poivron), pimenta (attention : pimenta-do-reino = poivre), Capsicum, pimenta biquinho, dedo-de-moça | [SciELO Brasil — Horticultura Brasileira](https://www.scielo.br/j/hb/) (136 travaux du corpus) · [Alice, dépôt Embrapa](https://www.alice.cnptia.embrapa.br/) · [actualités Embrapa Hortaliças](https://www.embrapa.br/web/hortalicas/noticias) | Horticultura Brasileira, Revista Brasileira de Fruticultura, revues d'universités (UENF, UFV, UFPB) | **bonne** : *pimentão* 467 titres Crossref, 3 sur le dernier mois ; 214 dans DOAJ |
+| **Turquie** | biber, kırmızı biber, kapya, sivri biber, biber bitkisi | [DergiPark](https://dergipark.org.tr/) (portail national, 143 travaux du corpus ; recherche derrière un captcha) · [Turkish Journal of Agriculture and Forestry](https://journals.tubitak.gov.tr/agriculture/) (TÜBİTAK) | revues des universités (Harran, Akdeniz, Çukurova, Atatürk) | moyenne : *biber* 411 titres Crossref (surtout en anglais, résumés turcs), 425 dans DOAJ ; « Biber » en allemand = castor, filtrer |
+| **Espagne** | pimiento, pimentón, ñora, padrón, piquillo, guindilla | [Dialnet](https://dialnet.unirioja.es/buscar/documentos?querysDismax.DOCUMENTAL_TODO=pimiento) (2 077 documents « pimiento », libre) · [COMAV-UPV](https://www.upv.es/entidades/COMAV/) · [CITA](https://cita-aragon.es/) · [IVIA](https://ivia.gva.es/es/) · [IMIDA](https://www.imida.es/) | Horticulturae et Agronomy (les Espagnols y publient en anglais), Actas de Horticultura (SECH) | moyenne : *pimiento* 2 titres Crossref sur le dernier mois ; Dialnet à la main |
+| **Japon** | トウガラシ (piment), ピーマン (poivron), シシトウ, 万願寺, 辛味 (piquant) | [J-STAGE](https://www.jstage.jst.go.jp/result/global/-char/ja?globalSearchKey=%E3%83%88%E3%82%A6%E3%82%AC%E3%83%A9%E3%82%B7) (2 513 résultats トウガラシ, 4 300 ピーマン ; libre, répond aux robots) · [CiNii](https://cir.nii.ac.jp/all?q=%E3%83%88%E3%82%A6%E3%82%AC%E3%83%A9%E3%82%B7) · dépôts institutionnels IRDB (355 travaux du corpus) | [The Horticulture Journal](https://www.jstage.jst.go.jp/browse/hortj/-char/en) (anglais) · [園芸学研究](https://www.jstage.jst.go.jp/browse/hrj/-char/ja) (Horticultural Research, japonais) · [J. Jpn. Soc. Hort. Sci.](https://www.jstage.jst.go.jp/browse/jjshs1/-char/en) (archives) | nulle en japonais par Crossref/DOAJ ; J-STAGE à la main (recherche stable, URL ci-contre) |
+| **Thaïlande, Vietnam** | พริก (phrik), พริกขี้หนู (piment oiseau) ; ớt, ớt hiểm | [ThaiJO](https://www.tci-thaijo.org/) (moteur à la main) · [Vietnam Journals Online](https://vjol.info.vn/) (limite les robots) · [Kasetsart](https://www.ku.ac.th/), [Khon Kaen](https://www.kku.ac.th/) | Kasetsart Journal (Natural Science), Songklanakarin J. Sci. Technol. (en anglais) | faible : *ớt* 61 titres Crossref ; le thaï n'apparaît nulle part → portails à la main |
+| **Afrique** (Nigeria, Égypte, Éthiopie, Ghana) | capsicum, chilli, pepper (l'anglais domine) ; shatta (Égypte) | [AJOL](https://www.ajol.info/index.php/ajol/search/search?query=capsicum) (295 articles « capsicum », libre) · Egyptian Knowledge Bank (`journals.ekb.eg`, limite les robots) · WorldVeg Afrique (Bénin, Tanzanie) | revues des universités (Ibadan, Alexandria, Jimma) | moyenne : Nigeria 744 travaux OpenAlex mais 49 notices PubMed — AJOL comble une partie |
+| **Hongrie, Bulgarie, Balkans** | paprika, fűszerpaprika (paprika d'épice), kapia ; пипер, чушки (bulgare) | actes EUCARPIA ([page publications](https://www.eucarpia.eu/vegetables)) · [MATE](https://www.mate.hu/) · [Maritsa](https://izk-maritsa.org/) | Acta Agraria Debreceniensis, Bulgarian Journal of Agricultural Science (en anglais) | moyenne : la production balkanique est en anglais dans des revues locales que Crossref voit |
+
+**Ce qu'il faut retenir.** Pour la Chine et la Corée, la recherche de premier plan sort **en anglais**
+(PubMed et Crossref la voient) ; ce qui reste en langue locale est de la vulgarisation, des essais
+variétaux régionaux et des rapports de stations — utile pour les variétés et les itinéraires
+(*辣椒杂志*, KSHS), pas pour les règles du moteur. Pour l'Indonésie, l'Inde, le Brésil et la Turquie,
+Crossref suffit à voir passer les titres ; la lecture reste à faire (indonésien, portugais, turc :
+les résumés sont presque toujours bilingues). Le Japon et la Thaïlande demandent une visite
+trimestrielle de J-STAGE et ThaiJO. Le service payant qui couvre tout cela d'un coup est
+**CAB Abstracts** ([CABI Digital Library](https://www.cabidigitallibrary.org/), 403 aux robots) —
+à envisager si la veille devient un poste de travail.
+
 ## 6. Ce qui manque encore
 
 - Les alertes Google Scholar et PubMed sont à créer à la main avec un compte : le script ne les
@@ -177,5 +221,5 @@ une hypothèse à recouper, jamais une règle.
   manuel par trimestre suffit.
 - Aucune veille sur les brevets (Espacenet, classe A01H sur Capsicum) : utile si l'application
   décrit des résistances ou des types de fruits protégés — à ajouter si le besoin apparaît.
-- La littérature chinoise (CNKI), coréenne (KCI) et indonésienne (Garuda) reste hors de portée
-  des requêtes ci-dessus.
+- La littérature en langue locale est traitée au § 7 ; restent hors de portée automatique le
+  chinois (CNKI), le coréen (KCI), le japonais (J-STAGE) et le thaï : visites à la main.

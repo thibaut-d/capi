@@ -64,6 +64,35 @@ try {
   for (const p of found) li(`[${p.title}](https://doi.org/${p.doi}) — ${p.authors.split(';').slice(0, 3).join(';')}, ${p.date}`);
 } catch (e) { li(`bioRxiv indisponible : ${e.message}`); }
 
+// --- Grands pays producteurs : mots-clés en langue locale (Crossref + DOAJ) ------------------------------
+// Ce que PubMed ne voit pas : revues indonésiennes, indiennes, turques, mexicaines, brésiliennes, vietnamiennes.
+// Les portails chinois, coréens, japonais et thaïs n'ont pas d'API ouverte : voir veille-piment.md § 7.
+const LOCAL = [
+  ['Indonésie — cabai', 'cabai', /\bcabai|\bcabe\b/i],
+  ['Inde — chilli', 'chilli', /\bchil+i\b/i],
+  ['Turquie — biber', 'biber', /\bbiber/i],
+  ['Espagne — pimiento', 'pimiento', /pimiento/i],
+  ['Mexique — chile habanero, jalapeño, serrano, poblano', 'chile habanero jalapeño', /\bchiles?\b.*(habanero|jalape|serrano|poblano|manzano|piqu[ií]n|ancho|de árbol)|(habanero|jalape|serrano|poblano).*\bchiles?\b/i],
+  ['Brésil — pimentão, pimenta', 'pimentão', /piment[aã]o|\bpimentas?\b/i],
+  ['Vietnam — ớt', 'ớt', /\bớt\b/i],
+  ['Chine — 辣椒', '辣椒', /辣椒/],
+];
+h('Grands pays producteurs — Crossref par mot-clé local, puis DOAJ');
+for (const [name, q, rx] of LOCAL) {
+  const doajTerm = /^(chile|ớt)/.test(q) ? null : q.split(' ')[0]; // « chile » (le pays) et « ớt » (trop court) bruitent DOAJ
+  try {
+    const p = new URLSearchParams({ 'query.title': q, filter: `from-pub-date:${iso(since)}`, rows: 40, sort: 'published', order: 'desc', select: 'DOI,title,container-title,published' });
+    const items = (await json(`https://api.crossref.org/works?${p}`)).message.items.filter((w) => rx.test(w.title?.[0] || ''));
+    let doaj = null;
+    if (doajTerm) try { doaj = (await json(`https://doaj.org/api/search/articles/${encodeURIComponent(doajTerm)}?pageSize=1`)).total; } catch { /* DOAJ optionnel */ }
+    out.push(`
+**${name}** — ${items.length} titres Crossref depuis ${iso(since)}${doaj !== null ? ` ; DOAJ : ${doaj} articles au total pour « ${doajTerm} »` : ''}`);
+    for (const w of items.slice(0, 12)) li(`[${w.title[0]}](https://doi.org/${w.DOI}) — *${w['container-title']?.[0] ?? ''}* ${w.published?.['date-parts']?.[0]?.join('-') ?? ''}`);
+  } catch (e) { out.push(`
+**${name}** — indisponible (${e.message.slice(0, 60)})`); }
+  await sleep(1000);
+}
+
 // --- Flux RSS / Atom : revues, blogs, chaînes YouTube ------------------------------------------------
 const FEEDS = [
   ['Scientia Horticulturae', 'https://rss.sciencedirect.com/publication/science/03044238', true],
