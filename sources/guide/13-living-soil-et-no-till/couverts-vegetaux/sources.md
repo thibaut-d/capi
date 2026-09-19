@@ -87,24 +87,33 @@ Fiche complète et tableau des verdicts dans `15-pleine-terre-et-sol/plantes-com
 
 ## Pratique du propriétaire à documenter sur la page (2026-09-19)
 
-Technique décrite par le propriétaire : dans un bac de 40 × 40 (≈ 64 L), **trèfle nain semé avant le
-piment** ; à la plantation, on arrache un rond de 20 cm au centre et on pose le trèfle arraché en
-paillis ; le piment au milieu ; plus tard la canopée couvre le bac et le trèfle s'efface.
+Technique décrite par le propriétaire, **en bac intérieur sous LED, avec des vers dans le bac** :
+dans un bac de 40 × 40 (≈ 64 L), **trèfle nain semé avant le piment** ; à la plantation, on arrache
+un rond de 20 cm au centre et on pose le trèfle arraché en paillis ; le piment au milieu ; quand la
+canopée couvre le bac, le trèfle s'étiole faute de lumière (sous LED il n'en reste presque rien ; au
+pire on l'arrache) et les vers le rendent au sol.
 
-Lecture au regard des sources de cette page (à reprendre tel quel dans le brief, sans trancher) :
-- ce qu'elle règle : pas de contact racinaire les 2-3 premières semaines (les seules où le plant ne
-  souffre de rien, NeSmith 1992) ; sol couvert et paillis immédiat dès le jour 1 ;
-- ce qu'elle ne règle pas : la compétition mesurée est un **budget d'eau et d'azote partagé**, pas un
-  contact de racines (Tarrant 2024 : −41 à −54 % avec le trèfle à 60-90 cm du rang ; SDSU 2023 :
-  perte malgré bande nue ou toile dans le rang) ; le rond nu = 20 % de la surface, le trèfle transpire
-  sur 80 % et ses racines sont sous le rond dès la semaine 2, celles du piment y arrivent vers la
-  semaine 4 (Weaver & Bruner 1927) ; sol plus froid sous couvert au printemps (Hefner 2026), atténué
-  par le rond nu ;
-- incertain : « le trèfle meurt à l'ombre » — le trèfle blanc nain est l'espèce des vergers parce
-  qu'il **tolère l'ombre** ; attendre un éclaircissement, pas une mort ; l'azote fixé ne revient au
-  piment qu'à la décomposition ;
-- pourquoi ça peut marcher en bac et pas au champ : l'eau et l'azote se compensent à l'arrosoir et au
-  top-dressing — différence jamais testée ;
-- deux gestes qui la sécurisent : rond nu de 30 cm plutôt que 20 ; **faucher le trèfle à sa floraison**
-  (azote maximal, PSU) plutôt qu'attendre la canopée ;
-- le test qui tranche : deux bacs identiques, avec et sans, pesés avant arrosage.
+Lecture au regard des sources de cette page — la technique répond à trois problèmes documentés :
+1. **« Grand bac, petite plante = noyade »**, l'erreur n° 1 de tous les praticiens cités (BuildASoil
+   2020, Garden Culture 2023, Couple of Plants 2026) : pendant six semaines un plant de 15 cm ne
+   consomme presque rien dans 64 L ; le trèfle est le consommateur d'eau qui manque et tamponne le
+   sur-arrosage. La « compétition pour l'eau » des essais au champ (Tarrant 2024, SDSU 2023) est ici
+   un avantage, parce que le problème du bac est l'excès, pas le manque.
+2. **Sol nu au démarrage** : couvert dès le jour 1, paillis immédiat avec le trèfle arraché.
+3. **Azote au bon moment** : trèfle à C:N ≈ 15 (PSU : < 20 = libération rapide) ; avec des vers, le
+   trèfle qui meurt progressivement à la fermeture de la canopée est minéralisé en quelques semaines,
+   au moment où le buisson est le plus gros et fructifie ; libération étalée parce que la mort du
+   couvert l'est aussi.
+
+Réserves à garder sur la page :
+- technique **de bac intérieur sous LED** (lumière directionnelle, canopée qui coupe tout au sol) ;
+  **dehors au soleil**, le trèfle blanc nain persiste sous un piment (espèce des vergers, tolère
+  l'ombre), l'avantage « pompe » devient un coût en été → **faucher à la floraison** (azote maximal)
+  ou arracher ;
+- pas de contact racinaire les 2-3 premières semaines grâce au rond nu ; ensuite les racines se
+  mêlent (Weaver & Bruner 1927 : 38 cm d'étalement du piment à 24 jours), ce qui n'est un problème
+  que si l'eau ou l'azote manquent — en bac on compense à l'arrosoir et au top-dressing ;
+- sol un peu plus frais sous couvert (Hefner 2026) : sans objet sous LED en pièce chauffée, à
+  surveiller dehors au printemps ;
+- non testé en essai contrôlé : le présenter comme pratique du propriétaire avec son mécanisme, pas
+  comme résultat ; le test qui tranche reste deux bacs identiques, avec et sans, pesés avant arrosage.
