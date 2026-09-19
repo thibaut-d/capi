@@ -125,7 +125,8 @@ est à un tap.
 Champs de la fiche projetés : `name`, `chili.species`, `images.hero`, `scores.taste`,
 `scores.heat`, `taste.aromas.tags` (3 max), `plant.heightCm`, `plant.habit`,
 `traits.maturationDays`, `highlights` (1-2), `market.tier` (+ `market.breeder.name` pour
-« Spécialité de … »), verdicts du moteur, état dans Mes graines.
+« Spécialité de … »), verdicts du moteur (par setup, ou pastille « dehors chez toi » dès que la
+localisation du profil est connue, § 4.2), état dans Mes graines.
 
 ## 4. Niveau 2 — la fiche longue
 
@@ -140,8 +141,8 @@ existe ; rien n'est affiché vide.
 | 4 | **En chiffres** | — | quatre grandes cartes, valeurs énormes : 🌿 hauteur · ⏱ maturation (jours après repiquage) · 🪴 pot minimum · 🪴 pot recommandé ; « ~ » devant une estimation ; repère d'échelle à côté de la hauteur (§ 9) | 4 cartes |
 | 5 | **La plante** | plante entière ; plant en pot à l'échelle (main ou pot 10 L) | largeur · port · vit plusieurs années ✓/✗ · accepte la taille | 2 images + 4 lignes |
 | 6 | **Le fruit** | fruit + coupe | couleur (avec la séquence vert → rouge) · taille (avec repère : petit pois, pièce, main) · forme · arômes · brûlure (arrivée, durée) · usages | 2 images + 6 lignes |
-| 7 | **Culture** | — | lumière · chaleur · froid · saison courte · eau (tolérance sécheresse) · **graines : se ressème conforme ✅ / F1 ✗ / en sélection ⚠️** | 6 lignes |
-| 8 | **Calendrier** | frise | v1 : frise générique « jours après repiquage » (0 → premières fleurs → premiers fruits → pleine récolte) tirée de la maturité ; convertie en dates (« repique en mai, fruits fin août ») quand le moteur climatique connaît le setup | 1 frise |
+| 7 | **Culture** | — | lumière · chaleur · froid · **saison courte** (trait universel : « ☀️ Été court : adapté ✓ ») · **dehors chez toi** ◦ (seulement avec la localisation du profil : « 🏡 Dehors chez toi (Lyon, été chaud) : ✅ mûrit avant l'automne — estimé », calculé par le moteur sur un extérieur implicite, § 4.2) · eau (tolérance sécheresse) · **graines : se ressème conforme ✅ / F1 ✗ / en sélection ⚠️** | 6-7 lignes |
+| 8 | **Calendrier** | frise | v1 : frise générique « jours après repiquage » (0 → premières fleurs → premiers fruits → pleine récolte) tirée de la maturité ; convertie en dates (« repique après le 15 mai, fruits fin août ») dès que la **localisation du profil** est connue (dates de gel de la station de référence), affinée par le setup | 1 frise |
 | 9 | **Ça résiste à quoi ?** ◦ | — | axes prouvés seulement : sécheresse, sol lourd, froid, canicule, peu de lumière, sol pauvre, vent, gel, taille ; chaque ligne porte « observé » ou « estimé » | ≤ 5 lignes visibles, le reste en détails |
 | 10 | **Observé** ◦ | — | par scénario avec preuve : « Derrière une fenêtre sans LED : fruits mûrs — observé (B), un cultivateur, pays de Galles » | 1 carte par scénario |
 | 11 | **Points forts** / **Faiblesses** | feuille | carte verte puis carte rouge | 3-5 + 3-5 |
@@ -151,6 +152,29 @@ existe ; rien n'est affiché vide.
 | 15 | **Où trouver des graines** | logos ou noms | 3 semenciers **classés par règle** (§ 4.1) + « et N autres ›» ; mention « classés pour la France · changer ›» | 3 cartes |
 | 16 | **Clôture** | fleur ou feuille | la phrase de fin (« Plus qu'un piment, une légende ! ») | 1 phrase |
 | 17 | **Sources** | — | un dernier lien « Sources ›» ; les autres détails sont sous leur section | 1 lien |
+
+### 4.2 La localisation du lecteur (décision du 2026-09-19)
+
+Une **donnée de profil**, saisie une fois — pas à l'ouverture de l'app, mais la première fois
+qu'une fiche, une liste ou le calendrier peut s'en servir —, stockée en local, dans la
+sauvegarde, jamais envoyée. Chaque setup en hérite ; un setup peut la surcharger (le potager chez
+les parents). Trois chemins, tous vers la chaîne déjà spécifiée (position → station de normales la
+plus proche corrigée de l'altitude → cases climatiques → zone, [climate-zones.md § 5](climate-zones.md)) :
+
+1. **détection auto** — API du navigateur, arrondie à ~10 km, proposée en premier ;
+2. **grande ville proche** — recherche parmi les 1 050 villes de référence du dépôt, hors ligne ;
+3. **code postal** — La Poste (France, Licence Ouverte) et GeoNames (par pays, CC BY), chargés à
+   la demande.
+
+**Altitude** : déduite du point ; demandée (« ~ 400 / 800 / 1 200 m ? ») seulement si le relief
+autour du point varie beaucoup — « le 63 » couvre Clermont (350 m) et le Sancy (1 000 m).
+
+Ce que la localisation donne à la fiche, sans aucun setup : la ligne « **Dehors chez toi** » (le
+moteur juge un extérieur implicite : cases climatiques × traits saison courte, maturation,
+tolérances), la **pastille ☀️✅ / ⚠️ / ❌ sur la carte** (listes et recommandations personnelles
+avant tout setup) et le **calendrier en dates**. Chaque verdict porte sa confiance et ce qui
+l'affinerait (« indique tes dates de gel ») ; la zone est corrigeable. La ligne universelle « Été
+court : adapté ✓ » reste affichée : c'est la variété ; « Dehors chez toi » est le lecteur.
 
 ### 4.1 Classer les semenciers affichés
 
@@ -310,7 +334,10 @@ tout : Tummelsta seul ; Black Pearl (la parente) chez 6 semenciers · Sources : 
 - « Où trouver des graines » : `market.suppliers[]` avec `shipsTo` venant du référentiel
   `suppliers.json`, pas de la fiche ; classement par règle (§ 4.1) ; **pays du lecteur** = donnée
   utilisateur locale (`profile.country`, déduit du setup ou demandé une fois).
-- Calendrier v1 : `traits.maturationDays` + `flowerDays` suffisent à la frise générique.
+- Calendrier v1 : `traits.maturationDays` + `flowerDays` suffisent à la frise générique ; les
+  dates viennent de la localisation du profil (§ 4.2), pas de la fiche.
+- « Dehors chez toi » : rien dans la fiche ; `profile.location` (position, altitude, confiance,
+  zone corrigée) côté utilisateur, moteur sur un setup extérieur implicite.
 - Séquence de couleur du fruit : `fruit.color.sequence` (nouveau, ex. `["green", "orange", "red"]`),
   utile pour Rawit, Bolivian Rainbow, NuMex Twilight.
 - `subtitle` (une ligne : ce que c'est — « Le petit joyau d'Amazonie ») à côté de `tagline`
@@ -372,6 +399,10 @@ La note utilise la **borne basse** de la fourchette retenue (la plus prudente) ;
    notes (les quatre qui touchent aux données). Non retenues pour l'instant : lecture à voix haute,
    glossaire au tap, en-tête collant, typographie dyslexie — à reprendre dans la spec du design
    system, pas dans ce chantier.
+10. **Localisation** (§ 4.2) — donnée de profil saisie une fois, héritée par les setups ; trois
+    chemins dès la v1 (détection auto, grande ville proche, code postal) ; altitude déduite,
+    demandée seulement en zone montagneuse ; ligne « Dehors chez toi », pastille sur la carte et
+    calendrier en dates dès que la localisation est connue, sans setup.
 
 ## 9. Aller plus loin que la fiche ChatGPT
 

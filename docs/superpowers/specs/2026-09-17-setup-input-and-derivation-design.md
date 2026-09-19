@@ -107,6 +107,14 @@ est du contenu : `content/refs/dli.json`.
 
 ### 3.5 Climat et saison (extérieur, serre)
 
+**Révision du 2026-09-19** : la position et l'altitude sont d'abord une **donnée de profil**
+saisie une fois (détection auto, grande ville proche parmi les villes de référence, ou code
+postal ; altitude déduite, demandée seulement en zone montagneuse) ; chaque setup en hérite et
+peut la surcharger. La chaîne de dérivation ci-dessous ne change pas. Sans setup, la fiche variété
+s'en sert déjà (« Dehors chez toi », calendrier en dates) — voir
+[variety-data-design.md § 4.2](../../content/variety-data-design.md).
+
+
 | Chemin | L'utilisateur donne | Dérivation |
 | --- | --- | --- |
 | dates connues | dernière gelée, première gelée | `seasonWindow` direct [measured] |

@@ -92,7 +92,9 @@ toi » seulement avec un setup, vers la fin, sinon un lien ; carte = goût + for
 classés par règle avec le pays du lecteur (setup → question unique → Europe) ; calendrier générique
 dès la v1 ; échelle SHU → force en neuf paliers, borne basse ; goût des ornementales noté ; cinq
 images obligatoires + deux optionnelles ; retenues du § 9 : ancre de force, repères d'échelle,
-mini-carte d'origine, ~ sur les notes.
+mini-carte d'origine, ~ sur les notes ; **localisation** = donnée de profil saisie une fois (auto,
+ville proche, code postal ; altitude demandée seulement en montagne), héritée par les setups, qui
+donne « Dehors chez toi », la pastille sur la carte et le calendrier en dates sans setup (§ 4.2).
 
 **Questions ouvertes.**
 - ~~Seuils du niveau `tier` : qui compte dans « ≥ 3 semenciers » ?~~ **Tranché le 2026-09-19 :
