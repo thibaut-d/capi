@@ -296,6 +296,10 @@ tout : Tummelsta seul ; Black Pearl (la parente) chez 6 semenciers · Sources : 
   `suppliers.json`, pas de la fiche.
 - Séquence de couleur du fruit : `fruit.color.sequence` (nouveau, ex. `["green", "orange", "red"]`),
   utile pour Rawit, Bolivian Rainbow, NuMex Twilight.
+- `subtitle` (une ligne : ce que c'est — « Le petit joyau d'Amazonie ») à côté de `tagline`
+  (l'accroche — « Petit fruit, grand caractère ! »).
+- Du § 9 : table d'ancres de force dans `crops/chili.json`, paliers de repères d'échelle,
+  `identity.originPoint`, `estimated[]` étendu aux notes.
 - Note goût avec contradictions : `chili.scovilleShu` porte `basis` (`measured` / `vendor` /
   `estimated`) et, si plusieurs chiffres vendeurs, `vendorRanges[]` affichés tels quels.
 
@@ -355,3 +359,31 @@ La note utilise la **borne basse** de la fourchette retenue (la plus prudente) ;
 
 Après validation : maquettes des trois niveaux (étape 4), puis échelle et règle du niveau en
 langage clair (étape 5), puis seulement le schéma v4 (étape 6).
+
+## 9. Aller plus loin que la fiche ChatGPT
+
+Relecture du 2026-09-19 d'une fiche récente (Aji Charapita, charte « crème-pinceau »). Ce qu'elle
+fait bien est déjà dans les sections 3 à 5 : espèce en petites capitales au-dessus du nom, nom en
+deux couleurs, **sous-titre** (« Le petit joyau d'Amazonie ») *et* accroche manuscrite — on ajoute
+`subtitle` à la fiche —, annotation sur la photo, « Créateur : landrace traditionnelle (pas
+d'obtenteur) » dans la case elle-même, clôture de marque. Ce qu'elle fait moins bien, nos bornes
+l'évitent : modes et forts/faiblesses côte à côte, cinq cartes serrées sur une ligne avec un
+sous-texte minuscule, capitales partout.
+
+Huit améliorations que ni la fiche image ni le design ci-dessus ne faisaient, par ordre d'impact.
+**D** = touche aux données (champ ou dérivation), **UI** = pure interface.
+
+| # | Amélioration | Où | Type |
+| --- | --- | --- | --- |
+| 1 | **Ancre de comparaison sur la force** : « 🌶 3/5 — comme un cayenne », « 5/5 — 50 × un jalapeño ». Une ancre fixe par palier de l'échelle SHU → force (§ 7), jamais saisie par fiche | carte, Évaluations | D (table d'ancres dans `crops/chili.json`) |
+| 2 | **Repères d'échelle** : la taille du fruit à côté d'un petit pois / d'une pièce / d'une main, la hauteur à côté d'une silhouette d'enfant ou d'un pot de 10 L ; un picto de référence par unité, toujours le même | En chiffres, Le fruit, La plante | D (paliers de référence dans le design system, dérivés des valeurs) |
+| 3 | **Lecture à voix haute par section** : bouton discret, Web Speech API, hors ligne ; lit la microphrase et la valeur, pas les détails | toutes les sections | UI |
+| 4 | **Glossaire au tap** : mot technique souligné discrètement (allogamie, repiquage, SHU, landrace) → bulle de deux lignes tirée du domaine 32 du guide | toutes les sections | UI (+ ids de glossaire dans le contenu) |
+| 5 | **En-tête collant** au défilement : nom, force, goût toujours visibles sur 12-17 écrans | fiche longue | UI |
+| 6 | **Mini-carte d'origine** : un point sur une carte muette à côté de « Amazonie péruvienne » | Identité | D (`identity.originPoint` lat/lon, optionnel ; image statique) |
+| 7 | **« ~ » aussi sur les notes** : une note fondée sur une estimation (Rapidité 2/5 sans maturité mesurée) porte le ~, comme un chiffre | Évaluations, carte | D (`estimated[]` accepte `scores.*`) |
+| 8 | **Typographie dyslexie** : capitales réservées aux titres de section courts (la marque, sur coup de pinceau), jamais aux valeurs ni aux noms dans le corps ; police pensée pour la dyslexie (Atkinson Hyperlegible ou Lexend), interlignage large, pas d'italique | design system | UI |
+
+Les quatre D entrent dans le bilan du modèle v4 (§ 7) ; les quatre UI vont dans la spec du design
+system ([spec socle § 6](../superpowers/specs/2026-09-16-capi-foundation-design.md)) et dans les
+maquettes de l'étape 4.
