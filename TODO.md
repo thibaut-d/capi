@@ -37,7 +37,8 @@ technique. Le schéma Zod vient en dernier et exécute un design de données val
 **Étapes.**
 1. [ ] Relire [variety-card-structure.md](docs/content/variety-card-structure.md) v3 avec le
    propriétaire.
-2. [ ] **Design des données utiles à l'utilisateur** — un document court,
+2. [~] **Design des données utiles à l'utilisateur** — brouillon rédigé le 2026-09-19 dans
+   [docs/content/variety-data-design.md](docs/content/variety-data-design.md), sept décisions en attente (§ 8) — un document court,
    `docs/content/variety-data-design.md`, avant tout schéma :
    - les **questions** que se pose chaque lecteur devant une variété (l'enfant : « c'est fort ?
      c'est bon ? ça pousse chez moi ? » ; l'expert : « quelle espèce, quel SHU mesuré, stable ou
@@ -51,7 +52,7 @@ technique. Le schéma Zod vient en dernier et exécute un design de données val
      tels qu'ils s'afficheraient aux trois niveaux — texte et pictos, pas de JSON ;
    - la liste des champs de la structure v3 **sans usage utilisateur identifié** : ils sortent du
      modèle.
-3. [ ] **Architecture de l'information** : ordre et regroupement des sections aux trois niveaux,
+3. [~] **Architecture de l'information** (proposée dans le même document, § 3-5) : ordre et regroupement des sections aux trois niveaux,
    ce qui est visible d'emblée et ce qui est replié, les mots employés (vocabulaire des deux
    lecteurs, i18n), les liens entre fiches (lignée, formes, alias) et vers le guide.
 4. [ ] **Maquettes** des trois niveaux (Figma ou captures Playwright) : carte dans une liste, fiche

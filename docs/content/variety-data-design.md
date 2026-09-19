@@ -1,0 +1,309 @@
+# Design des données d'une fiche variété — ce qui sert au lecteur, à quel niveau
+
+Chantier 1, étapes 2 et 3 ([TODO.md](../../TODO.md)). Établi le 2026-09-19 à partir des fiches
+mobiles ChatGPT du dossier ([docs/design/reference/](../design/reference/) : Carolina Reaper longue
+v1-v4 et série en six écrans, Aji Charapita, QuickFire F1), de la [charte](prompts/visual-charter.md),
+du [prompt de fiche visuelle](prompts/variety-visual-card.md) et de la
+[structure v3](variety-card-structure.md). **Brouillon soumis au propriétaire** ; les décisions à
+prendre sont en § 8. Ce document précède le schéma ([AGENTS.md](../../AGENTS.md) § 1) : le schéma
+v4 en découlera, pas l'inverse.
+
+## 1. Ce qu'on garde des fiches ChatGPT, ce qu'on change
+
+Les fiches images ont fixé ce qui marche : **une colonne, une grande carte par information, PICTO +
+MOT-CLÉ + VALEUR**, cinq notes en pictos répétés (❤️❤️❤️❤️🤍 4/5), une accroche manuscrite, un
+badge (« 1,6 M SHU — ancien record du monde »), une photo héros puis une photo du fruit coupé, des
+points forts verts et des faiblesses rouges, une phrase de clôture. On les garde telles quelles.
+
+Ce qui change, parce que l'app n'a pas les limites d'une image :
+
+| Dans les images | Dans l'app | Pourquoi |
+| --- | --- | --- |
+| Une seule image de ≈ 2 000 px, tout doit tenir | **Longueur libre** : une section = un écran, on défile | Le lecteur dyslexique lit une chose à la fois ; plus long, plus gros, moins dense |
+| Section « Modes de culture » notée 2/5, 4/5… | **« Chez toi »** : le verdict du moteur par setup de l'utilisateur, avec ses raisons ; sans setup, un appel « dis-nous où tu cultives » | La vision interdit les verdicts figés ; les traits sont universels, le verdict est personnel |
+| « Créé par Ed Currie » | **Identité + marché** : obtenteur, stabilité, *qui la produit aujourd'hui*, courante ou spécialité | Réponse honnête à « c'est quoi, c'est stable, où je l'achète » |
+| Une fiche par image, pas de lien entre fiches | **Formes et proches** : « existe aussi en Chocolate, Mustard », « à comparer avec 7 Pot Primo » | Regroupement par lignée (structure § 0.3) |
+| Rien sur la provenance des chiffres | **Détails** derrière chaque section : pourquoi cette note, chiffre mesuré ou estimé, sources | L'expert vérifie ; l'enfant n'est pas gêné |
+| Une seule photo du fruit | **Cinq à sept images** : héros, plante entière, fruit, coupe, fleur, plant en pot à l'échelle, jeune plant | Chaque section a son image |
+| Pas de calendrier | **Calendrier** semis → repiquage → fleurs → premiers fruits, calé sur le climat de l'utilisateur | « Quand ? » est la question n° 1 après « c'est fort ? » |
+| Notes fixes « 4/5 » | Les mêmes notes, **avec une microphrase** (« Fruité et intense ») et, dans les détails, la justification | Déjà dans la série 2/6, à généraliser |
+
+## 2. Les lecteurs et leurs questions
+
+Deux lecteurs ([vision § 2](../product/vision.md)), trois situations. Chaque question ci-dessous
+a une réponse à un niveau précis ; ce tableau est la source de tout le reste.
+
+| # | Question | Qui | Situation | Réponse (forme) | Niveau |
+| --- | --- | --- | --- | --- | --- |
+| Q1 | C'est fort ? | enfant, expert | liste, sachet en main | force sur 5 en pictos + mot (« Extrême ») | carte |
+| Q2 | C'est bon ? Ça a quel goût ? | enfant, expert | liste, choix | goût sur 5 + 2-3 arômes en pictos (fruité • fumé) | carte |
+| Q3 | Ça pousse chez moi ? Sur mon étagère ? | tous | choix, planification | verdict par setup ✅ / ⚠️ / ❌ avec 1 raison | carte (si setups), fiche « Chez toi » |
+| Q4 | C'est grand comment ? | tous | choix, place disponible | hauteur en cm (fourchette) + port en picto | carte |
+| Q5 | J'aurai des fruits quand ? | tous | choix, calendrier | jours avant premiers fruits + calendrier | carte (jours), fiche (calendrier) |
+| Q6 | Qu'est-ce qu'elle a de spécial ? | tous | liste, découverte | 1-2 particularités (« ancien record du monde », « feuillage noir ») | carte |
+| Q7 | C'est courant ou une rareté ? | tous | découverte, achat | badge « Courante » / « Spécialité de Tummelsta » / « Rare » | carte |
+| Q8 | Où j'achète les graines ? | tous | achat | 3 semenciers en tête + « et N autres », zones d'expédition | fiche, détails |
+| Q9 | Je peux garder mes graines ? | tous | fin de saison | « Se ressème conforme ✅ » / « Hybride F1 ❌ » / « En sélection F4 ⚠️ » | fiche |
+| Q10 | C'est quelle espèce, d'où ça vient, qui l'a créée ? | expert, enfant curieux | fiche | espèce, origine, obtenteur, année | fiche (identité) |
+| Q11 | Il lui faut quoi ? (lumière, chaleur, pot, eau) | tous | culture | traits en PICTO + VALEUR | fiche (culture) |
+| Q12 | Ça résiste à quoi ? | tous | culture difficile | tolérances (froid, chaleur, sécheresse, sol lourd…) — seulement si prouvé | fiche (culture), détails (preuve) |
+| Q13 | Ça marche vraiment derrière ma fenêtre / taillé à 30 cm / dehors l'hiver ? | expert | doute | « Observé » avec grade et réserve, ou « estimé » | fiche (preuves), détails |
+| Q14 | Elle ressemble à quoi, le fruit, la plante, la fleur ? | tous | découverte | images | fiche |
+| Q15 | Quels conseils ? Quels pièges ? | tous | culture | 3-5 conseils, 3-5 faiblesses | fiche |
+| Q16 | Il existe d'autres couleurs ? Des proches ? | tous | découverte, comparaison | formes, lignée, « à comparer avec » | fiche |
+| Q17 | Pourquoi 4/5 et pas 3 ? | expert | doute | justification par score | détails |
+| Q18 | Le SHU exact ? Mesuré ou estimé ? PPFD, températures ? | expert | vérification | valeurs précises, ~ si estimé | détails |
+| Q19 | D'où vient l'info ? | expert | vérification | sources par affirmation | détails |
+| Q20 | Elle est stable ? C'est une vraie variété ou un nom de vendeur ? | expert | achat, doute | stabilité, génération, obtenteur, alias, doublons | fiche (un mot), détails (tout) |
+| Q21 | Autofertile ? Se croise ? | expert | reproduction | reproduction | détails |
+| Q22 | Je la connais sous un autre nom | tous | recherche | la recherche répond « autre nom de X » | recherche |
+| Q23 | Vous ne l'avez pas ? | tous | recherche | « pas dans le catalogue » + proches, ou « connue, introuvable dans le commerce » | recherche |
+
+Ce que le tableau dit : **huit questions tiennent sur la carte** (Q1-Q7, Q9 en badge), la fiche
+longue en couvre neuf de plus, les détails servent cinq questions d'expert, la recherche deux.
+Aucune question ne demande un paragraphe.
+
+## 3. Niveau 1 — la carte
+
+La carte est **une projection** de la fiche, jamais saisie à part. Deux densités du même objet :
+
+**Carte pleine** (comparatif, recommandations, « Mes graines », résultat unique) :
+
+```
+┌────────────────────────────────────────┐
+│ [photo héros carrée]   CAROLINA REAPER  │
+│                        Capsicum chinense│
+│                        ● Courante       │
+│ ❤️ Goût     ❤️❤️❤️❤️🤍  4/5  Fruité et intense │
+│ 🌶 Force    🌶🌶🌶🌶🌶  5/5  Extrême          │
+│ 👃 Arômes   🍑 fruité • 🍬 sucré • 🔥 fumé     │
+│ 📏 Hauteur  60 – 100 cm   🌿 buisson étalé    │
+│ ⏱ Fruits   ~110 jours après repiquage         │
+│ 🏆 Ancien record du monde 2013 – 2023          │
+│ [si setups] Étagère LED ✅ très adaptée · Balcon ⚠️ tardif │
+│ [Mes graines : ★ intéressé  ·  ✓ j'en ai]     │
+└────────────────────────────────────────┘
+```
+
+**Carte compacte** (listes longues, recherche) : photo, nom, espèce, force et goût en pictos,
+hauteur, jours, badge courant/spécialité, verdict du lieu courant s'il existe. Une ligne et demie.
+
+Ce que la carte **ne montre pas** : SHU brut, pot, lumière, origine, obtenteur, sources. Tout cela
+est à un tap.
+
+Champs de la fiche projetés : `name`, `chili.species`, `images.hero`, `scores.taste`,
+`scores.heat`, `taste.aromas.tags` (3 max), `plant.heightCm`, `plant.habit`,
+`traits.maturationDays`, `highlights` (1-2), `market.tier` (+ `market.breeder.name` pour
+« Spécialité de … »), verdicts du moteur, état dans Mes graines.
+
+## 4. Niveau 2 — la fiche longue
+
+Ordre proposé, une section = un écran. Les sections marquées ◦ n'apparaissent que si la donnée
+existe ; rien n'est affiché vide.
+
+| # | Section | Image | Contenu | Bornes |
+| --- | --- | --- | --- | --- |
+| 1 | **Héros** | photo héros | nom en très grand, espèce en petit, accroche manuscrite, badge de particularité | 1 image, 1 accroche, 1 badge |
+| 2 | **Identité** | — | 4 cartes : espèce · origine · créée par (ou « type traditionnel ») · particularité ; + une ligne **statut** : « Courante — 7 semenciers » / « Spécialité de Tummelsta » / « Rare » | 4 cartes + 1 ligne |
+| 3 | **Évaluations** | — | 6 lignes : goût, force, précocité, facilité, productivité, petit pot — picto, libellé, 5 pictos, note, microphrase | 6 lignes |
+| 4 | **Chez toi** ◦ | — | un verdict par setup de l'utilisateur : nom du lieu, ✅✅⚠️, une raison par picto ; sans setup : « Dis-nous où tu cultives » | 1 carte par setup |
+| 5 | **La plante** | plante entière ; plant en pot à l'échelle (main ou pot 10 L) | hauteur · largeur · port · vit plusieurs années ✓/✗ · accepte la taille | 2 images + 5 lignes |
+| 6 | **Le fruit** | fruit + coupe | couleur (avec la séquence vert → rouge) · taille · forme · arômes · brûlure (arrivée, durée) · usages | 2 images + 6 lignes |
+| 7 | **Culture** | — | lumière · chaleur · froid · saison courte · pot mini / recommandé · eau (tolérance sécheresse) · **graines : se ressème conforme ✅ / F1 ✗ / en sélection ⚠️** | 7-8 lignes |
+| 8 | **Calendrier** ◦ | frise | semis → repiquage → premières fleurs → premiers fruits → dernière récolte, calée sur la zone climatique de l'utilisateur ; sinon frise générique « jours après repiquage » | 1 frise |
+| 9 | **Ça résiste à quoi ?** ◦ | — | axes prouvés seulement : sécheresse, sol lourd, froid, canicule, peu de lumière, sol pauvre, vent, gel, taille ; chaque ligne porte « observé » ou « estimé » | 0-9 lignes |
+| 10 | **Observé** ◦ | — | par scénario avec preuve : « Derrière une fenêtre sans LED : fruits mûrs — observé (B), un cultivateur, pays de Galles » | 1 carte par scénario |
+| 11 | **Points forts** / **Faiblesses** | feuille | carte verte puis carte rouge | 3-5 + 3-5 |
+| 12 | **Conseils** | — | 3-5 microphrases à picto | 3-5 |
+| 13 | **Formes et proches** ◦ | vignettes | « Existe aussi en : Chocolate, Mustard, White » (formes) · « À comparer avec : 7 Pot Primo, Trinidad Moruga » (lignée, voisins) | 2 rangées |
+| 14 | **Où trouver des graines** | logos ou noms | 3 semenciers en tête (producteurs d'abord, rang de vente si connu, pays, expédie vers toi ✓) + « et 5 autres → » | 3 cartes |
+| 15 | **Clôture** | fleur ou feuille | la phrase de fin (« Plus qu'un piment, une légende ! ») | 1 phrase |
+| 16 | **Détails et sources** | — | les boutons du niveau 3 | boutons |
+
+Longueur : 16 écrans au maximum, souvent 12. C'est plus long que les images ChatGPT (qui
+compressent tout en un) et c'est voulu : **on n'enlève pas d'information, on l'étale**.
+
+## 5. Niveau 3 — les détails
+
+Un bouton par bloc, ouvert sous la section concernée (jamais une autre page), texte plus petit
+autorisé (lecteur averti), toujours structuré.
+
+| Bouton | Sous | Contenu |
+| --- | --- | --- |
+| **Pourquoi ces notes ?** | Évaluations | pour chaque score : la justification (`why`), et si un chiffre la porte, le chiffre |
+| **Chiffres précis** | Évaluations, Culture | SHU en fourchette avec « mesuré HPLC » / « chiffre vendeur » / « ~ estimé » ; PPFD min ; températures nuit/jour ; jours à maturité depuis semis et depuis repiquage ; volumes |
+| **Comment le moteur a jugé** | Chez toi | la liste complète ✅ ⚠️ ❌ par critère, avec la valeur du setup et le trait de la variété |
+| **Où trouver des graines — tout** | Où trouver | tous les semenciers : rôle (obtenteur / producteur / revendeur), pays, expédie vers l'UE / le Royaume-Uni, rang dans ses meilleures ventes, date de lecture, lien ; la règle du statut (« courante = ≥ 3 semenciers ») |
+| **Stabilité et lignée** | Identité | stabilité en clair (« population fixée », « hybride F1 », « sélection en cours, F4 annoncée par Fatalii », « instable : les vendeurs le disent », « type traditionnel variable ») ; obtenteur et année ; variété propre ✓/✗ ; famille et formes ; autres noms (alias) ; doublons connus (« vendu aussi comme… ») |
+| **Preuves** | Observé, Ça résiste | chaque observation : qui, où, quand, conditions, ce qui a été vu, grade, réserve |
+| **Botanique** | Identité, Le fruit | espèce et incertitudes taxonomiques (Charapita : *chinense* ou *frutescens* ?), reproduction (autofertile, allogamie possible, auto-incompatible), synonymes botaniques |
+| **Sources** | Clôture | toutes les sources, chacune avec ce qu'elle soutient (`supports`) et ses droits |
+
+## 6. Trois exemples remplis à la main
+
+Valeurs illustratives, tirées des fiches de référence et des dossiers de sources ; « (à sourcer) »
+marque ce qui reste à établir. Le but est de voir la forme, pas de fixer les chiffres.
+
+### 6.1 Carolina Reaper — une courante, superhot, histoire connue
+
+**Carte** — photo · CAROLINA REAPER · *Capsicum chinense* · ● Courante · ❤️ 4/5 Fruité et intense ·
+🌶 5/5 Extrême · 🍑 fruité 🍬 sucré 🔥 fumé · 📏 60-100 cm, buisson étalé · ⏱ ~110 j après
+repiquage · 🏆 Ancien record du monde 2013-2023 · [Étagère LED ✅ · Balcon nord ❌ pas assez de
+lumière]
+
+**Fiche longue** — Héros « Petit fruit, énorme sensation ! », badge 1,6 M SHU · Identité : chinense ·
+Caroline du Sud, USA · créée par Ed Currie (PuckerButt) · record 2013-2023 · **Courante — 7
+semenciers, n° 1 chez quatre d'entre eux** · Évaluations : goût 4 « fruité et intense », force 5
+« extrême », précocité 2 « cycle long », facilité 3 « demande de l'attention », productivité 4,
+petit pot 3 « possible avec taille » · Chez toi : Étagère LED 60 cm ✅✅⚠️ « lumière ✓, hauteur ✓ avec
+pincement, cycle long ⚠️ » · La plante : 60-100 cm · 40-70 cm · buisson étalé · vivace ✓ · taille
+acceptée ✓ · Le fruit : vert → rouge vif · 2-5 cm · bosselé, queue de scorpion · fruité, sucré,
+cannelle, chocolat · brûlure lente et très longue · sauces, poudre, flocons (très petites
+quantités) · Culture : lumière forte · chaleur ✓ · nuits fraîches ✗ · saison courte ✗ · pot 5 L mini,
+10-15 L conseillé · eau régulière · **graines : se ressème conforme ✅** · Calendrier (zone
+tempérée, repiquage fin mai) : semis février · repiquage mai · fleurs juillet · premiers fruits
+mûrs fin août-septembre · Points forts : piquant exceptionnel · arômes complexes · bonne
+productivité · accepte la taille · idéale sous LED · Faiblesses : cycle long · beaucoup de chaleur ·
+peu fiable en été court · fruits souvent verts en fin de saison · gants obligatoires · Conseils :
+démarre tôt (février) · pince pour rester compact · récolte échelonnée · sèche les surplus ·
+Formes : Chocolate, Mustard, White, Peach, Yellow · À comparer : 7 Pot Primo, Trinidad Moruga
+Scorpion, Pepper X (graines non diffusées) · Où trouver : Fatalii (producteur, FI, n° 10), Red
+Dragon (producteur, UK, n° 1, expédie monde), CoqHot (producteur, FR, n° 1) · et 4 autres · Clôture
+« Plus qu'un piment, une légende ! »
+
+**Détails** — Pourquoi ces notes : goût 4 « fruité et complexe mais la brûlure masque tout au-delà
+d'une pointe » ; précocité 2 « 100-120 j après repiquage, chinense tardif » · Chiffres : 1,4-2,2 M
+SHU (mesuré, Winthrop University 2013 ; record Guinness 1 641 183 en moyenne) ; PPFD ≥ 400 ;
+nuits ≥ 12 °C · Où trouver — tout : 7 producteurs + 3 revendeurs, tableau · Stabilité : population
+fixée (à sourcer : générations F8+ annoncées par PuckerButt) ; obtenteur Ed Currie, 2013 ; variété
+propre ✓ (PuckerButt) mais produite partout ; alias HP22B, « Reaper » ; formes listées · Preuves :
+fenêtre sans LED, grade B, deux saisons (pays de Galles) · Botanique : autofertile, allogamie
+possible, auto-incompatible non · Sources : PuckerButt, Guinness, Winthrop, Fatalii, fiches vendeurs.
+
+### 6.2 Rawit — un type traditionnel de cuisine, chiffres contradictoires
+
+**Carte** — photo · RAWIT · *Capsicum annuum* · ● Courante · ❤️ 3,5/5 Vif et net · 🌶 4/5 Très fort ·
+🌿 herbacé 🍋 vif · 📏 60-100 cm, dressé · ⏱ ~75 j après repiquage · 🍲 Le piment du sambal
+
+**Fiche longue** — Héros « Le piment-oiseau du sambal », pas de badge · Identité : annuum (à
+confirmer : plusieurs types) · Indonésie, Asie du Sud-Est · **type traditionnel, pas d'obtenteur** ·
+noms : cabe rawit, cili padi, siling labuyo · **Courante — 3 producteurs en tête de ventes** ·
+Évaluations : goût 3,5, force 4 « très fort », précocité 4 « rapide », facilité 4 « robuste »,
+productivité 5 « des centaines de fruits », petit pot 4 · La plante : 60-100 cm · dressé, touffu ·
+supporte les coups de frais et de chaud (Fatalii) · Le fruit : vert → orange → rouge · 2-4 cm ·
+effilé, dressé · vert = herbacé, rouge = plus fruité · brûlure rapide et nette · sambal, soupes,
+riz frit, cru avec les fritures · Culture : lumière forte · chaleur ✓ · sol ≥ 22 °C au repiquage
+(Sow Diverse) · saison courte ✓ (70-80 j) · pot 5 L mini · **graines : type traditionnel, se
+ressème mais varie d'un lot à l'autre ⚠️** · Calendrier · Points forts : productif · rapide ·
+robuste · le goût de la cuisine indonésienne · Faiblesses : très petits fruits à récolter · le
+piquant annoncé varie du simple au quadruple selon le vendeur · Conseils : récolte vert pour le
+sambal ijo, rouge pour le sambal oelek · Formes : — · À comparer : Bird's Eye thaï, Piri Piri, Thai
+Hot · Où trouver : Fatalii (n° 4), Peperhof (n° 2), Sow Diverse (n° 4, Irlande, cultivé en serre)
+
+**Détails** — Chiffres : SHU **50 000-100 000 (Fatalii) · 100 000-350 000 (Peperhof) · jusqu'à
+400 000 (Sow Diverse)** — chiffres vendeurs, aucune mesure ; la note 4 prend la fourchette basse
+commune, la réserve est affichée · Stabilité : **type traditionnel (landrace)** : le nom couvre
+plusieurs petits piments dressés, dont des *frutescens* ; ce que vend chaque semencier n'est pas
+forcément le même piment · Sources : Fatalii, Peperhof, Sow Diverse (fiches vendeurs, D) ; à
+compléter par une source B (institut indonésien ou WorldVeg).
+
+### 6.3 Psychedelic Black Pearl — une spécialité, forme d'une lignée courante
+
+**Carte** — photo (feuillage panaché) · PSYCHEDELIC BLACK PEARL · *Capsicum annuum* · ● Spécialité
+de Tummelsta · ❤️ 2,5/5 Correct, sans plus · 🌶 3/5 Fort · 🌿 végétal · 📏 40-60 cm, compact · ⏱ ~80 j
+après repiquage · 🎨 Feuillage panaché noir, violet et blanc
+
+**Fiche longue** — Héros « Black Pearl en habit de fête », badge « Spécialité Tummelsta » ·
+Identité : annuum · Suède, sélection Tummelsta (à sourcer : date) à partir de Black Pearl (AAS
+2006, PanAmerican Seed) · particularité : feuillage panaché · **Spécialité — 1 producteur** ·
+Évaluations : goût 2,5 « on la plante pour la regarder », force 3, précocité 3, facilité 3 « la
+panachure demande de la lumière », productivité 3, petit pot 4,5 · La plante : 40-60 cm · compact ·
+feuilles noires, violettes et blanches · Le fruit : noir → rouge · 1-1,5 cm · rond, dressé ·
+végétal, peu d'arôme · brûlure vive et courte · ornemental, séché · Culture : lumière forte
+(la panachure pâlit à l'ombre) · pot 3 L mini · **graines : sélection en cours ⚠️ — la panachure
+ne ressort pas sur tous les plants (à sourcer : ce que dit Tummelsta)** · Ça résiste à quoi :
+chaleur et humidité ✓ observé (lignée Black Pearl) · sécheresse : estimé · Points forts : la plus
+belle des ornementales · compacte · Faiblesses : goût quelconque · panachure instable · exige la
+lumière · Formes : — · **Lignée : Black Pearl (fiche parente) → « voir Black Pearl »** · À comparer :
+Purple Flash, NuMex Twilight, Bolivian Rainbow · Où trouver : Tummelsta (obtenteur-producteur, SE,
+n° 30 de ses ventes, expédie UE)
+
+**Détails** — Stabilité : sélection en cours, génération annoncée (à sourcer) ; variété propre ✓
+Tummelsta ; famille `black-pearl`, rôle variant, différence « feuillage panaché » · Où trouver —
+tout : Tummelsta seul ; Black Pearl (la parente) chez 6 semenciers · Sources : Tummelsta, AAS
+(pour Black Pearl), notes « piments increvables ».
+
+## 7. Bilan pour le modèle v4
+
+**Ce que le tableau des questions ajoute à la structure v3** :
+
+- `highlights` porte aussi le badge héros (un seul objet, `badge` disparaît).
+- Section « Chez toi » : rien à stocker, tout vient du moteur ; mais la fiche doit exposer chaque
+  trait avec une microphrase de raison réutilisable par le verdict (`traits.*.why` devient
+  obligatoire pour les traits qui pèsent dans le verdict : lumière, froid, hauteur, pot).
+- Ligne « graines : se ressème » : dérivée de `market.stability` + `chili.reproduction.selfFertile`,
+  pas un champ.
+- Calendrier : dérivé de `traits.maturationDays` (+ `flowerDays`, nouveau, jours avant premières
+  fleurs, optionnel) et de la zone climatique de l'utilisateur ; pas de champ « mois ».
+- « Formes et proches » : `forms[]` (structure v3) + `related[]` (nouveau, 2-4 ids « à comparer
+  avec », saisis) ; les formes ont besoin d'une vignette (`forms[].image`, optionnel).
+- « Où trouver des graines » : `market.suppliers[]` avec `shipsTo` venant du référentiel
+  `suppliers.json`, pas de la fiche.
+- Séquence de couleur du fruit : `fruit.color.sequence` (nouveau, ex. `["green", "orange", "red"]`),
+  utile pour Rawit, Bolivian Rainbow, NuMex Twilight.
+- Note goût avec contradictions : `chili.scovilleShu` porte `basis` (`measured` / `vendor` /
+  `estimated`) et, si plusieurs chiffres vendeurs, `vendorRanges[]` affichés tels quels.
+
+**Champs de la v3 sans usage identifié** (à retirer ou à fondre) :
+
+| Champ | Verdict |
+| --- | --- |
+| `badge` | fondu dans `highlights[0]` |
+| `summary` (mode expert) | retiré : aucune question n'y mène ; `closing` suffit |
+| `accent` | conservé mais **dérivé** de `fruit.color.tags[0]`, plus saisi |
+| `annotations` | conservé (la note manuscrite sur la photo est une des choses qui marchent) |
+| `access` | conservé (modèle économique) mais hors de ce document |
+| `level` (1-3) | conservé pour le guide ; sur une fiche variété, aucune question ne l'utilise → optionnel, non affiché |
+| `plant.decorative` | conservé : classement « plus décoratifs » et Q6 |
+| `identity.highlight` | doublon de `highlights` → retiré |
+
+**Échelle force ← SHU** (décision du 2026-09-19 : score sur 5 sur la carte, SHU dans les détails),
+proposition à valider — bornes cohérentes avec les fiches de référence (Charapita 30-50 k = 3,
+QuickFire 35-50 k = 3, Reaper = 5) et avec la définition ♨ des superhots (≥ 1 M = 5) :
+
+| Score | SHU (borne basse de la fourchette) | Repère |
+| --- | --- | --- |
+| 1 | 0 – 1 000 | poivron, Habanada, Peppapeach |
+| 1,5 | 1 000 – 2 500 | Kashmiri, Padrón (avant la surprise) |
+| 2 | 2 500 – 10 000 | Jalapeño, gochu coréen, Spaghetti |
+| 2,5 | 10 000 – 30 000 | Serrano, Peter Pepper |
+| 3 | 30 000 – 60 000 | Cayenne, Charapita, Tabasco |
+| 3,5 | 60 000 – 100 000 | Ring of Fire, Rawit (bas) |
+| 4 | 100 000 – 350 000 | Habanero, Scotch Bonnet, Madame Jeanette, Fatalii |
+| 4,5 | 350 000 – 1 000 000 | Bhut Jolokia, Naga Morich |
+| 5 | ≥ 1 000 000 | superhots ♨ |
+
+La note utilise la **borne basse** de la fourchette retenue (la plus prudente) ; la microphrase
+(« Extrême », « Fort », « Doux ») est fixe par score, l'enfant lit le mot, l'expert ouvre le SHU.
+
+## 8. Décisions à prendre (propriétaire)
+
+1. **Ordre des sections** de la fiche longue (§ 4) — en particulier : « Chez toi » en position 4,
+   juste après les notes, ou en fin de fiche ? *Proposition : position 4, c'est la question n° 3.*
+2. **Carte pleine** : deux notes (goût, force) ou les six en miniature ? *Proposition : deux + les
+   quatre autres en pictos minuscules sur une ligne dans le comparatif seulement.*
+3. **« Où trouver des graines » dans la fiche longue** (3 semenciers) ou seulement dans les
+   détails ? *Proposition : dans la fiche, c'est la question n° 8 et le badge « spécialité de »
+   n'a de sens que si on voit qui.*
+4. **Calendrier** dans la première version, ou après le moteur climatique ? *Proposition : frise
+   générique « jours après repiquage » dès la v1, calée sur le climat quand le moteur le permet.*
+5. **Échelle SHU → force** (§ 7) : bornes et « borne basse » à confirmer.
+6. **Goût 2,5 pour une ornementale** : on note le goût honnêtement (Psychedelic 2,5) même si la
+   variété n'est pas faite pour ça, ou on affiche « ornementale, goût non noté » ? *Proposition :
+   noter honnêtement, avec la microphrase qui le dit.*
+7. **Images par fiche** : cinq (héros, plante, fruit, coupe, fleur) ou sept (+ plant en pot à
+   l'échelle, jeune plant) ? *Proposition : cinq obligatoires, deux optionnelles ; TODO-IMAGES
+   s'en charge.*
+
+Après validation : maquettes des trois niveaux (étape 4), puis échelle et règle du niveau en
+langage clair (étape 5), puis seulement le schéma v4 (étape 6).
