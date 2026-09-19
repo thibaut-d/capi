@@ -30,6 +30,14 @@ dit qui produit la variété, si elle est stabilisée et si c'est une variété 
 (§ 4, § 4.6) ; la règle de regroupement des variétés proches est écrite (§ 0.3). Les deux chantiers
 qui en découlent sont dans [TODO.md](../../TODO.md).
 
+**Révision v3.1 (2026-09-19, décision du propriétaire)** : le score **`scores.taste` n'est plus
+saisi, il est dérivé** — axe `TASTE_REPUTATION`, observations sourcées et typées dans
+[taste-reputation-evidence.json](taste-reputation-evidence.json), règle de calcul et vocabulaire
+dans [taste-reputation-notes.md](taste-reputation-notes.md), scores générés dans
+[taste-scores.json](taste-scores.json) par `scripts/build-taste-scores.mjs` ; le bloc
+`evidence.tasteReputation` (§ 4.5) porte le grade et la réserve ; `label` et `why` du score sont
+assemblés, jamais rédigés (§ 3.1). Le même traitement est la cible des autres scores.
+
 ## 0. Périmètre du catalogue et regroupement
 
 ### 0.1 Ce que le catalogue couvre
@@ -125,6 +133,32 @@ jamais un bloc de 3 lignes ; quand c'est trop dense, on enlève et on allonge. J
 | 9 | **Conseils** | 3 à 5 conseils de culture en microphrases à picto | 3 à 5 |
 | 10 | **Détails et sources** | identité complète, reproduction, Scoville précis, températures, justifications, provenance, **semenciers, stabilité, formes et alias**, sources | replié, un bouton par bloc |
 
+### 3.1 D'où vient un score (règle générale, appliquée au goût d'abord)
+
+Un score n'est jamais l'avis de l'agent qui remplit la fiche. Il est **dérivé** d'un fichier de
+preuves par un script, avec un **grade** (état de la documentation, A-E) et une **réserve**
+(`caveat`) affichés à côté des pictos. Premier axe traité, décision du 2026-09-19 : **le goût**.
+
+- **Définition** : intérêt gustatif = à quel point des sources indépendantes, qui ne vendent pas la
+  graine, disent que la variété vaut d'être cultivée pour sa saveur. Pas la force, pas l'usage, pas
+  un goût personnel.
+- **Entrée** : une observation par source lue — signal typé (O officiel, S sensoriel, P patrimonial,
+  E éditorial, G cultivateur, V vendeur ; les brouillons D ne comptent jamais), polarité, citation
+  courte, descripteurs pris dans `aromaTag` — dans
+  [taste-reputation-evidence.json](taste-reputation-evidence.json).
+- **Sortie** : `scores.taste.score`, `label` (liste fermée : Exceptionnel, Très bon, Bon, Correct,
+  Pour le piquant), `why` assemblé, `evidence.tasteReputation` (§ 4.5) — tout vient de
+  [taste-scores.json](taste-scores.json) ; le validateur refusera une fiche dont le score diffère.
+- **Calcul** : grade A si un signal O ou S, B si deux éditeurs indépendants, C si un seul, D si
+  vendeurs seuls, E sinon ; base 4 (O, S, P), 3 (E, G), 2 (V) ; +1 à partir de trois éditeurs
+  indépendants ; −1 par avis négatif indépendant ; plafond 3 si C ou D ; **pas de score si E**,
+  l'écran dit « non noté » — jamais un 3 par défaut. Détail dans
+  [taste-reputation-notes.md](taste-reputation-notes.md) § 4.
+- **Ancres** : quelques variétés de référence ont un score attendu fixé par décision datée ; le
+  script échoue si une ancre bouge.
+- Les autres scores (force, précocité, facilité, productivité, petit pot) gardent pour l'instant
+  la saisie avec `why` ; ils suivront le même schéma, chacun avec son fichier de preuves.
+
 ## 4. Le modèle de données
 
 Conventions : `L` = texte localisé `{ fr: string, en?, de?, es?, it? }` (`fr` obligatoire) ;
@@ -152,7 +186,7 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
 
   // 3 — Gros scores (axes définis par content/crops/chili.json ; ici les six du piment)
   "scores": {
-    "taste":          { "score": 4, "label": { "fr": "Fruité et intense" },      "why": { "fr": "…" } },
+    "taste":          { "score": 4, "label": { "fr": "Très bon" }, "why": { "fr": "4 — Très bon · cahier des charges officiel (EUR-Lex) · patrimoine (Slow Food)" } },   // dérivé de taste-scores.json (§ 3.1) : score, label fermé et why assemblé ; jamais saisi
     "heat":           { "score": 5, "label": { "fr": "Extrême" },                "why": { "fr": "…" } },
     "earliness":      { "score": 2, "label": { "fr": "Cycle long" },             "why": { "fr": "…" } },
     "ease":           { "score": 3, "label": { "fr": "Demande de l'attention" }, "why": { "fr": "…" } },
@@ -227,6 +261,14 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
       "regrowthFromBase": true,                     // partie aérienne morte, repousse du collet ou des racines
       "observations": ["obs-flex-hotpain-2021-survivor", "obs-flex-hunter-vancouver-island"],   // ids de frost-tolerance-evidence.json
       "caveat": { "fr": "Un plant sur 22 sous −20 °C ; selon la lignée, l'âge, un sol sec et un abri" }
+    },
+    "tasteReputation": {
+      "grade": "A",                                 // A | B | C | D | E — état de la documentation, dérivé
+      "signals": ["O", "P"],                        // types de signaux positifs présents (§ 3.1)
+      "independentPublishers": 2,                   // éditeurs indépendants (ne vendent pas la graine) positifs
+      "descriptors": ["fruity", "smoky", "hay"],    // union des descripteurs sourcés, ⊆ aromaTag ; alimente taste.aromas.tags
+      "observations": ["obs-taste-espelette-eurlex", "obs-taste-espelette-ark"],   // ids de taste-reputation-evidence.json
+      "caveat": null                                // généré ; obligatoire si grade ≤ B ou un seul éditeur indépendant
     }
   },
 
@@ -330,7 +372,7 @@ renommage.
 | `colorTag` | `red`, `orange`, `yellow`, `green`, `purple`, `chocolate`, `white`, `peach`, `black` | commune |
 | `useTag` | `fresh`, `cooked`, `sauce`, `powder`, `flakes`, `oil`, `pickles`, `drying`, `ornamental` | commune |
 | `accent` | `red`, `orange`, `yellow`, `green`, `purple`, `brown`, `white` | commune |
-| `aromaTag` (piment) | `fruity`, `floral`, `sweet`, `citrus`, `tropical`, `smoky`, `vegetal`, `earthy`, `herbal`, `chocolate`, `cinnamon`, `nutty` | `chili` |
+| `aromaTag` (piment) | `fruity`, `floral`, `sweet`, `citrus`, `tropical`, `smoky`, `vegetal`, `earthy`, `herbal`, `chocolate`, `cinnamon`, `nutty`, `berry`, `apple`, `melon`, `cucumber`, `raisin`, `tomato`, `cumin`, `hay` (ajouts 2026-09-19, table de traduction dans [taste-reputation-notes.md](taste-reputation-notes.md) § 3 ; le script `build-taste-scores.mjs` lit cette ligne comme vocabulaire de référence) | `chili` |
 | `shapeTag` (piment) | `elongated`, `round`, `wrinkled`, `scorpionTail`, `lantern`, `cone`, `bell`, `cherry`, `pod` | `chili` |
 | `species` (piment) | `annuum`, `chinense`, `baccatum`, `frutescens`, `pubescens`, `flexuosum`, `eximium`, `cardenasii`, `chacoense`, `praetermissum`, `other` | `chili` |
 | `burnOnset` / `burnDuration` | `fast`, `slow` / `short`, `long` | `chili` |
@@ -392,7 +434,11 @@ culture qu'il documente ; le premier est `windowProduction` (mode `WINDOW_NATURA
 `LOW_CANOPY_PRUNED_PRODUCTION`, [compact-pruning-notes.md](compact-pruning-notes.md)), le troisième
 `frostSurvival` (axe `FROST_SURVIVAL`, [frost-tolerance-notes.md](frost-tolerance-notes.md) : `grade`,
 `minObservedC`, `reliableRangeC`, `regrowthFromBase`, `observations`, `caveat` ; données dans
-[frost-tolerance-evidence.json](frost-tolerance-evidence.json)). Règles
+[frost-tolerance-evidence.json](frost-tolerance-evidence.json)), le quatrième `tasteReputation`
+(axe `TASTE_REPUTATION`, [taste-reputation-notes.md](taste-reputation-notes.md) : `grade`, `signals`,
+`independentPublishers`, `descriptors`, `observations`, `caveat` ; données dans
+[taste-reputation-evidence.json](taste-reputation-evidence.json) — c'est le seul scénario qui
+**produit un score** (§ 3.1), parce qu'une réputation n'est pas un verdict de culture). Règles
 communes, puis propres à chaque scénario :
 
 - **`grade`** : le meilleur grade disponible dans les observations liées (A preuve directe forte ·
@@ -419,6 +465,11 @@ communes, puis propres à chaque scénario :
   RHS / AAS / NMSU d'une variété **non taillée**) et s'affiche comme « tient sans taille », jamais
   comme « supporte la taille ». Le trait `pruningTolerance = high` doit pouvoir citer une observation
   B ou une justification par l'espèce ; le validateur avertit sinon.
+- **`tasteReputation`** n'a ni `events` ni verdict de moteur : le grade dit combien de sources
+  indépendantes ont été lues, `signals` lesquelles (O officiel, S sensoriel, P patrimonial, E éditorial,
+  G cultivateur), `descriptors` ce qu'elles disent, et `scores.taste` en est dérivé (§ 3.1). Un
+  bloc absent = grade E = « non noté ». Le comparateur montre grade et score côte à côte et ne
+  départage pas deux 4 par un chiffre.
 - Le moteur, pour un setup de ce mode, combine dans cet ordre : preuve directe A-C → plausibilité
   D par les traits → jamais E seul ; le verdict dit laquelle des trois parle. Le comparateur montre
   grade et chaîne F/N/G/M côte à côte et ne départage pas deux B par un chiffre.

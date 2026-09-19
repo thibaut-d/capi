@@ -183,3 +183,47 @@ qui copie qui, trous géographiques).
   présentes en Europe ? Proposition : les obtenteurs d'abord, le reste après le premier lot.
 - Les sites bloqués aux agents (Pepperworld, seminka-chilli.cz, Kokopelli) : relevé à la main par
   le propriétaire, ou export de leur sitemap ?
+
+---
+
+## Chantier 3 — Scores dérivés des preuves (le goût d'abord)
+
+**But.** Qu'un score affiché sur une fiche ne soit jamais l'avis de l'agent qui l'a remplie, et
+qu'un « 4 » veuille dire la même chose sur toutes les fiches. Premier axe : `scores.taste`.
+
+**Décisions prises (2026-09-19).**
+- Définition affichée : intérêt gustatif = à quel point des sources indépendantes, qui ne vendent
+  pas la graine, disent que la variété vaut d'être cultivée pour sa saveur.
+- Une observation par source lue, signal typé O / S / P / E / G / V, polarité, citation, descripteurs
+  dans `aromaTag` : [taste-reputation-evidence.json](docs/content/taste-reputation-evidence.json).
+- Score, label (liste fermée), `why` et `caveat` **dérivés** par `scripts/build-taste-scores.mjs`
+  dans [taste-scores.json](docs/content/taste-scores.json) ; grade A-E affiché à côté du score.
+- Une source unique ne fait jamais un 4 ; pas de source = « non noté », jamais un 3 par défaut ;
+  les vendeurs ne sont jamais indépendants ; les brouillons ChatGPT ne comptent jamais.
+- Ancres à score fixé (charapita 5, Espelette 4, Habanero Orange 4, Jimmy Nardello 4,
+  Diavolicchio 3) ; le script échoue si une ancre bouge.
+- Règles et vocabulaire : [taste-reputation-notes.md](docs/content/taste-reputation-notes.md) ;
+  structure de fiche § 3.1 et § 4.5 (`evidence.tasteReputation`).
+
+**Étapes.**
+1. [x] Axe, données (61 observations, 29 fiches), script, notes, structure v3.1, brief de la page
+   « Comment sont calculées les notes ».
+2. [ ] Relever à la main les descripteurs des radars INIA (p. 92-131) pour charapita, amarillo,
+   limo, rocotos.
+3. [ ] Lire des signaux **négatifs** (Black Pearl, ornementales NuMex, Thai Hot, Cayenne standard)
+   pour poser les ancres 1 et 2.
+4. [ ] Entrer en observations les sources de goût déjà lues par d'autres sessions (campagne
+   « piments doux » : Wikipédia Espelette « sweet, fruity, berry-like », Sea Spring Piquillo…) —
+   une par `sources.md` de variété.
+5. [ ] Étendre aux 78 fiches à brouillon : pour chacune, au moins une source indépendante ou
+   « non noté ».
+6. [ ] Schéma Zod : `scores.taste` refusé s'il diffère de `taste-scores.json` ; `aromaTag` fermé.
+7. [ ] Même traitement pour `heat` (SHU mesuré HPLC vs annoncé), `earliness`, `ease`,
+   `productivity`, `smallContainer` — un fichier de preuves par axe.
+
+**Questions ouvertes.**
+- Un signal P tiré d'une seule phrase de Wikipédia (« popular in chiles rellenos ») vaut-il autant
+  qu'une fiche Arche du goût ? Aujourd'hui oui (base 4, mais plafonné à 3 tant qu'il est seul).
+- Faut-il un score « goût » différent pour le fruit frais et pour le produit séché (Urfa, Aleppo,
+  Senise : la réputation vient du procédé) ? Proposition : un descripteur `dried` sur l'observation,
+  et l'écran qui dit « réputé séché ».

@@ -48,7 +48,11 @@ final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `d
   Fish Pepper, Padrón, Espelette, Biquinho, chiltepin) ; signaux patrimoniaux (AOP/DOP/IGP via EUR-Lex et
   BOE, DO habanero du Yucatán via DOF, Arche du goût Slow Food) et cultivateurs ; onze variétés ajoutées
   au backlog (plan v1.11, ✓). Inaccessibles : reddit.com (bloqué), shop.seedsavers.org (403), pages HTML
-  du dépôt INIA (timeout, API DSpace OK), eAmbrosia (application JS).
+  du dépôt INIA (timeout, API DSpace OK), eAmbrosia (application JS). Ces sources sont reprises en
+  **61 observations typées** dans [docs/content/taste-reputation-evidence.json](../docs/content/taste-reputation-evidence.json)
+  (axe `TASTE_REPUTATION`), d'où `scripts/build-taste-scores.mjs` dérive `scores.taste` avec grade
+  et réserve ([taste-reputation-notes.md](../docs/content/taste-reputation-notes.md)) : toute
+  nouvelle source de goût lue doit y entrer, une observation par URL.
   Ouverture du domaine **33. Superhots** (2026-09-19, 16 URL lues) : définition du mot, chronologie
   des records, niveau de preuve des chiffres SHU, défis des réseaux et cas médicaux, graine qui pique
   déjà : `guide/33-superhots/sources.md` ; superhots majeurs ajoutés au backlog des variétés

@@ -1,0 +1,641 @@
+{
+  "axis": "TASTE_REPUTATION",
+  "generatedFrom": "docs/content/taste-reputation-evidence.json",
+  "generatedOn": "2026-09-19",
+  "generator": "scripts/build-taste-scores.mjs",
+  "rule": "scores.taste = ce fichier ; ne jamais éditer à la main",
+  "scores": [
+    {
+      "cultivarId": "aji-amarillo",
+      "grade": "A",
+      "score": 4,
+      "label": "Très bon",
+      "why": "4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · semencier (Fatalii Seeds)",
+      "caveat": null,
+      "descriptors": [
+        "fruity",
+        "tropical",
+        "smoky"
+      ],
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-amarillo-inia",
+        "obs-taste-aji-amarillo-wiki",
+        "obs-taste-aji-amarillo-fatalii"
+      ],
+      "missing": [
+        "1 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "aji-charapita",
+      "grade": "A",
+      "score": 5,
+      "label": "Exceptionnel",
+      "why": "5 — Exceptionnel · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Ciencia Amazónica (Iquitos), Universidad Científica del Perú)",
+      "caveat": null,
+      "descriptors": [],
+      "independentPublishers": 3,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-charapita-inia",
+        "obs-taste-aji-charapita-ark",
+        "obs-taste-aji-charapita-iglesias"
+      ],
+      "missing": [
+        "descripteurs aromatiques"
+      ]
+    },
+    {
+      "cultivarId": "aji-limo",
+      "grade": "A",
+      "score": 4,
+      "label": "Très bon",
+      "why": "4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · semencier (Fatalii Seeds)",
+      "caveat": null,
+      "descriptors": [
+        "citrus",
+        "fruity"
+      ],
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-limo-eswiki",
+        "obs-taste-aji-limo-inia",
+        "obs-taste-aji-limo-fatalii"
+      ],
+      "missing": [
+        "1 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "aleppo-halaby",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia, Slow Food Foundation (Ark of Taste)) · semencier (Truelove Seeds)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "cumin",
+        "tomato"
+      ],
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aleppo-wiki",
+        "obs-taste-aleppo-ark",
+        "obs-taste-aleppo-truelove"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "bahamian-goat",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "why": "3 — Bon · site spécialisé (Pepper Geek)",
+      "caveat": "une seule source indépendante (Pepper Geek) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "citrus",
+        "floral"
+      ],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-bahamian-goat-peppergeek"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "biquinho-yellow",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Embrapa Hortaliças)",
+      "caveat": "une seule source indépendante (Embrapa Hortaliças) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet"
+      ],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-biquinho-embrapa",
+        "obs-taste-biquinho-santos"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "bishops-crown",
+      "grade": "D",
+      "score": 2,
+      "label": "Correct",
+      "why": "2 — Correct · semencier (Fatalii Seeds)",
+      "caveat": "seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine",
+      "descriptors": [
+        "sweet",
+        "apple"
+      ],
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-bishops-crown-wiki",
+        "obs-taste-bishops-crown-fatalii"
+      ],
+      "missing": [
+        "signal O ou S",
+        "3 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "chiltepin",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia, Slow Food Foundation (Ark of Taste))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "smoky"
+      ],
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-chiltepin-wiki",
+        "obs-taste-chiltepin-ark"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "corno-di-toro",
+      "grade": "D",
+      "score": 2,
+      "label": "Correct",
+      "why": "2 — Correct · semencier (Association Kokopelli)",
+      "caveat": "seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine",
+      "descriptors": [
+        "sweet"
+      ],
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-corno-di-toro-kokopelli"
+      ],
+      "missing": [
+        "signal O ou S",
+        "3 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "cumari-do-para",
+      "grade": "D",
+      "score": 2,
+      "label": "Correct",
+      "why": "2 — Correct · semencier (Fatalii Seeds)",
+      "caveat": "seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine",
+      "descriptors": [],
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-cumari-fatalii",
+        "obs-taste-cumari-ark"
+      ],
+      "missing": [
+        "signal O ou S",
+        "3 éditeur(s) indépendant(s) de plus pour +1",
+        "descripteurs aromatiques"
+      ]
+    },
+    {
+      "cultivarId": "datil",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Wikipédia)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "fruity"
+      ],
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-datil-ark",
+        "obs-taste-datil-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "diavolicchio-calabrese",
+      "grade": "B",
+      "score": 3,
+      "label": "Bon",
+      "why": "3 — Bon · site spécialisé (Chili Pepper Madness, My Chilli Garden)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "smoky"
+      ],
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-diavolicchio-cpm",
+        "obs-taste-diavolicchio-mcg"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "espelette-gorria",
+      "grade": "A",
+      "score": 4,
+      "label": "Très bon",
+      "why": "4 — Très bon · cahier des charges officiel (EUR-Lex (document unique AOP)) · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste))",
+      "caveat": null,
+      "descriptors": [
+        "fruity",
+        "smoky",
+        "hay"
+      ],
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-espelette-eurlex",
+        "obs-taste-espelette-ark"
+      ],
+      "missing": [
+        "1 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "fatalii",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "citrus"
+      ],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-fatalii-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "fish-pepper",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste))",
+      "caveat": "une seule source indépendante (Slow Food Foundation (Ark of Taste)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-fish-pepper-ark"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "descripteurs aromatiques"
+      ]
+    },
+    {
+      "cultivarId": "habanero-chocolate",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "why": "3 — Bon · site spécialisé (PepperScale) · semencier (Fatalii Seeds)",
+      "caveat": "une seule source indépendante (PepperScale) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "sweet",
+        "earthy",
+        "smoky"
+      ],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-habanero-chocolate-pepperscale",
+        "obs-taste-habanero-chocolate-fatalii"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "habanero-orange",
+      "grade": "A",
+      "score": 4,
+      "label": "Très bon",
+      "why": "4 — Très bon · cahier des charges officiel (DOF / IMPI (declaración DO)) · patrimoine ou cuisine de référence (Wikipédia) · semencier (Fatalii Seeds, Seed Savers Exchange)",
+      "caveat": null,
+      "descriptors": [
+        "floral",
+        "fruity",
+        "citrus"
+      ],
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-habanero-orange-dof",
+        "obs-taste-habanero-orange-wiki",
+        "obs-taste-habanero-orange-fatalii",
+        "obs-taste-habanero-orange-seedsavers"
+      ],
+      "missing": [
+        "1 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "jimmy-nardello",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste)) · site spécialisé (PepperScale)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "fruity",
+        "smoky"
+      ],
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-jimmy-nardello-ark",
+        "obs-taste-jimmy-nardello-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "lemon-drop-aji-limon",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · semencier (Fatalii Seeds)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "citrus"
+      ],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-lemon-drop-wiki",
+        "obs-taste-lemon-drop-fatalii"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "malagueta",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-malagueta-wiki",
+        "obs-taste-malagueta-ark"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "descripteurs aromatiques"
+      ]
+    },
+    {
+      "cultivarId": "peperone-di-senise",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet"
+      ],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-senise-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "pimiento-de-padron",
+      "grade": "A",
+      "score": 4,
+      "label": "Très bon",
+      "why": "4 — Très bon · cahier des charges officiel (EUR-Lex (document unique AOP))",
+      "caveat": "un seul éditeur indépendant (EUR-Lex (document unique AOP)), même s'il est de premier rang",
+      "descriptors": [
+        "sweet"
+      ],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-padron-eurlex"
+      ],
+      "missing": [
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "piquillo-de-lodosa",
+      "grade": "A",
+      "score": 4,
+      "label": "Très bon",
+      "why": "4 — Très bon · cahier des charges officiel (BOE (documento único DOP)) · patrimoine ou cuisine de référence (Wikipédia) · semencier (Tradewinds Fruit)",
+      "caveat": null,
+      "descriptors": [
+        "sweet",
+        "smoky"
+      ],
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-piquillo-boe",
+        "obs-taste-piquillo-wiki",
+        "obs-taste-piquillo-tradewinds"
+      ],
+      "missing": [
+        "1 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "poblano-ancho",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · semencier (Seed Savers Exchange)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "earthy"
+      ],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-poblano-wiki",
+        "obs-taste-poblano-seedsavers",
+        "obs-taste-poblano-cpi"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "rocoto-canario",
+      "grade": "A",
+      "score": 4,
+      "label": "Très bon",
+      "why": "4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": null,
+      "descriptors": [
+        "cucumber"
+      ],
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-rocoto-wiki",
+        "obs-taste-rocoto-inia"
+      ],
+      "missing": [
+        "1 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "scotch-bonnet",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · semencier (Fatalii Seeds)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "fruity",
+        "citrus",
+        "smoky"
+      ],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-scotch-bonnet-wiki",
+        "obs-taste-scotch-bonnet-fatalii",
+        "obs-taste-scotch-bonnet-moa"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "sugar-rush-peach",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "why": "3 — Bon · site spécialisé (Pepper Geek) · semencier (Fatalii Seeds)",
+      "caveat": "une seule source indépendante (Pepper Geek) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "fruity",
+        "vegetal",
+        "tropical"
+      ],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-sugar-rush-peach-peppergeek",
+        "obs-taste-sugar-rush-peach-fatalii"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "trinidad-perfume",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "why": "3 — Bon · site spécialisé (Chili Pepper Madness)",
+      "caveat": "une seule source indépendante (Chili Pepper Madness) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "citrus",
+        "smoky",
+        "tropical",
+        "melon"
+      ],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-trinidad-perfume-cpm"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    },
+    {
+      "cultivarId": "urfa-biber",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · semencier (Tradewinds Fruit, Red Dragon Seeds)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "smoky",
+        "raisin",
+        "chocolate",
+        "sweet"
+      ],
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-urfa-wiki",
+        "obs-taste-urfa-tradewinds",
+        "obs-taste-urfa-reddragon"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1"
+      ]
+    }
+  ]
+}

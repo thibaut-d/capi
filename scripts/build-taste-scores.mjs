@@ -1,0 +1,169 @@
+#!/usr/bin/env node
+// Dérive le score « intérêt gustatif » (scores.taste) de chaque variété à partir des observations
+// de docs/content/taste-reputation-evidence.json. Le score n'est jamais saisi : il sort d'ici.
+//
+//   node scripts/build-taste-scores.mjs            valide, calcule, écrit docs/content/taste-scores.json,
+//                                                   met à jour le tableau généré de taste-reputation-notes.md
+//   node scripts/build-taste-scores.mjs --check    valide et compare seulement (sortie 1 si une ancre bouge
+//                                                   ou si le fichier de données est invalide)
+//
+// Règles (copie exécutable de taste-reputation-evidence.json › rules) :
+//   grade  A = un signal O ou S · B = ≥ 2 éditeurs indépendants positifs · C = 1 · D = V seulement · E = rien
+//   score  base = meilleur signal positif (O,S,P → 4 ; E,G → 3 ; V → 2) ; +1 si ≥ 3 éditeurs indépendants
+//          positifs ; −1 par éditeur indépendant négatif ; borné [1,5] ; ≤ 3 si grade C ou D ; null si E
+//   label  5 Exceptionnel · 4 Très bon · 3 Bon · 2 Correct · 1 Pour le piquant
+//   caveat obligatoire si grade ≤ B ou un seul éditeur indépendant
+
+import { promises as fs } from 'node:fs';
+
+const EVIDENCE = 'docs/content/taste-reputation-evidence.json';
+const OUT = 'docs/content/taste-scores.json';
+const NOTES = 'docs/content/taste-reputation-notes.md';
+const STRUCTURE = 'docs/content/variety-card-structure.md';
+const CHECK = process.argv.includes('--check');
+
+const BASE = { O: 4, S: 4, P: 4, E: 3, G: 3, V: 2 };
+const LABELS = { 5: 'Exceptionnel', 4: 'Très bon', 3: 'Bon', 2: 'Correct', 1: 'Pour le piquant' };
+const SIGNAL_NAME = { O: 'cahier des charges officiel', S: 'panel sensoriel / étude', P: 'patrimoine ou cuisine de référence', E: 'site spécialisé', G: 'cultivateur', V: 'semencier', D: 'brouillon' };
+
+const ev = JSON.parse(await fs.readFile(EVIDENCE, 'utf8'));
+const errors = [];
+const err = (m) => errors.push(m);
+
+// --- Vocabulaire aromaTag : lu dans la structure de fiche (§ 4.2), source unique de vérité ------------
+const structure = await fs.readFile(STRUCTURE, 'utf8');
+const aromaLine = structure.split('\n').find((l) => l.startsWith('| `aromaTag`'));
+const AROMA = new Set([...(aromaLine || '').matchAll(/`([a-z]+)`/g)].map((m) => m[1]).filter((t) => t !== 'aromaTag' && t !== 'chili'));
+if (!AROMA.size) err(`vocabulaire aromaTag introuvable dans ${STRUCTURE}`);
+
+// --- Validation -----------------------------------------------------------------------------------
+const sources = new Map();
+for (const s of ev.sources) {
+  if (sources.has(s.id)) err(`source dupliquée : ${s.id}`);
+  for (const k of ['url', 'type', 'publisher', 'rights']) if (!s[k]) err(`source ${s.id} : champ ${k} manquant`);
+  if (!ev.enums.sourceType.includes(s.type)) err(`source ${s.id} : type ${s.type} hors enum`);
+  if (typeof s.sellsSeeds !== 'boolean') err(`source ${s.id} : sellsSeeds manquant`);
+  sources.set(s.id, s);
+}
+const seen = new Set();
+for (const o of ev.observations) {
+  if (seen.has(o.id)) err(`observation dupliquée : ${o.id}`);
+  seen.add(o.id);
+  const s = sources.get(o.sourceId);
+  if (!s) { err(`${o.id} : sourceId inconnu ${o.sourceId}`); continue; }
+  if (!ev.enums.signal.includes(o.signal)) err(`${o.id} : signal ${o.signal} hors enum`);
+  if (!ev.enums.polarity.includes(o.polarity)) err(`${o.id} : polarity ${o.polarity} hors enum`);
+  if (o.verified !== true) err(`${o.id} : verified doit être true (source ouverte et lue)`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(o.reviewedOn || '')) err(`${o.id} : reviewedOn manquant`);
+  if (!o.quote || o.quote.length > 240) err(`${o.id} : quote absente ou > 240 caractères`);
+  if (!o.cultivarId) err(`${o.id} : cultivarId manquant`);
+  if (o.signal === 'V' && o.independent) err(`${o.id} : un signal V n'est jamais indépendant`);
+  if (s.sellsSeeds && o.independent) err(`${o.id} : ${s.publisher} vend des graines, independent doit être false`);
+  if (o.signal === 'V' && o.polarity === '+' && !(o.descriptors || []).length && !o.limits) err(`${o.id} : un V positif sans descripteur doit dire pourquoi dans limits`);
+  for (const d of o.descriptors || []) if (!AROMA.has(d)) err(`${o.id} : descripteur « ${d} » hors vocabulaire aromaTag (${[...AROMA].join(', ')})`);
+}
+
+// --- Dérivation ------------------------------------------------------------------------------------
+const byVariety = new Map();
+for (const o of ev.observations) {
+  if (!byVariety.has(o.cultivarId)) byVariety.set(o.cultivarId, []);
+  byVariety.get(o.cultivarId).push(o);
+}
+
+function derive(cultivarId, obs) {
+  const usable = obs.filter((o) => o.signal !== 'D');
+  const positive = usable.filter((o) => o.polarity === '+');
+  const indepPos = positive.filter((o) => o.independent);
+  const indepNeg = usable.filter((o) => o.independent && o.polarity === '-');
+  const publishers = (list) => new Set(list.map((o) => sources.get(o.sourceId).publisher));
+  const nPos = publishers(indepPos).size;
+  const nNeg = publishers(indepNeg).size;
+  const hasStrong = positive.some((o) => o.signal === 'O' || o.signal === 'S');
+
+  let grade;
+  if (hasStrong) grade = 'A';
+  else if (nPos >= 2) grade = 'B';
+  else if (nPos === 1) grade = 'C';
+  else if (positive.length) grade = 'D';
+  else grade = 'E';
+
+  let score = null;
+  if (grade !== 'E') {
+    score = Math.max(...positive.map((o) => BASE[o.signal]));
+    if (nPos >= 3) score += 1;
+    score -= nNeg;
+    score = Math.max(1, Math.min(5, score));
+    if (grade === 'C' || grade === 'D') score = Math.min(score, 3);   // une source unique ne fait jamais un 4
+  }
+
+  const descriptors = [...new Set(usable.flatMap((o) => o.descriptors || []))];
+  const signals = [...new Set(positive.map((o) => o.signal))].sort((a, b) => 'OSPEGV'.indexOf(a) - 'OSPEGV'.indexOf(b));
+  const whyParts = signals.map((s) => {
+    const pubs = [...publishers(positive.filter((o) => o.signal === s))];
+    return `${SIGNAL_NAME[s]} (${pubs.join(', ')})`;
+  });
+
+  let caveat = null;
+  if (grade === 'E') caveat = 'aucune source indépendante lue : non noté';
+  else if (grade === 'D') caveat = 'seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine';
+  else if (grade === 'C') caveat = `une seule source indépendante (${[...publishers(indepPos)][0]}) ; pas de panel ni d'appellation`;
+  else if (grade === 'B') caveat = `${nPos} sources indépendantes concordantes, pas de panel ni d'appellation`;
+  else if (nPos === 1) caveat = `un seul éditeur indépendant (${[...publishers(indepPos)][0]}), même s'il est de premier rang`;
+  if (indepNeg.length) caveat = `${caveat ? caveat + ' ; ' : ''}avis négatif : ${[...publishers(indepNeg)].join(', ')}`;
+
+  const missing = [];
+  if (!hasStrong) missing.push('signal O ou S');
+  if (nPos < 3 && score !== null && score < 5) missing.push(`${3 - nPos} éditeur(s) indépendant(s) de plus pour +1`);
+  if (!descriptors.length) missing.push('descripteurs aromatiques');
+
+  return {
+    cultivarId, grade, score, label: score ? LABELS[score] : null,
+    why: score ? `${score} — ${LABELS[score]} · ${whyParts.join(' · ')}` : 'non noté',
+    caveat, descriptors, independentPublishers: nPos, negativePublishers: nNeg,
+    observations: usable.map((o) => o.id), missing,
+  };
+}
+
+const results = [...byVariety.entries()].map(([id, obs]) => derive(id, obs)).sort((a, b) => a.cultivarId.localeCompare(b.cultivarId));
+
+// --- Ancres -----------------------------------------------------------------------------------------
+for (const a of ev.anchors || []) {
+  const r = results.find((x) => x.cultivarId === a.cultivarId);
+  if (!r) { err(`ancre ${a.cultivarId} : aucune observation`); continue; }
+  if (r.score !== a.expectedScore) err(`ancre ${a.cultivarId} : attendu ${a.expectedScore}, dérivé ${r.score} (${r.grade}) — décision datée du propriétaire requise pour bouger`);
+}
+
+if (errors.length) {
+  console.error(`✗ ${errors.length} erreur(s) :\n- ` + errors.join('\n- '));
+  process.exit(1);
+}
+
+// --- Sorties -----------------------------------------------------------------------------------------
+const table = [
+  '| Fiche | Grade | Score | Label | Éditeurs indép. | Descripteurs | Réserve | Il manque |',
+  '| --- | --- | --- | --- | --- | --- | --- | --- |',
+  ...results.map((r) => `| ${r.cultivarId} | ${r.grade} | ${r.score ?? '—'} | ${r.label ?? 'non noté'} | ${r.independentPublishers}${r.negativePublishers ? ` (−${r.negativePublishers})` : ''} | ${r.descriptors.join(', ') || '—'} | ${r.caveat ?? '—'} | ${r.missing.join(' ; ') || '—'} |`),
+].join('\n');
+console.log(table);
+const dist = {};
+for (const r of results) dist[r.score ?? 'non noté'] = (dist[r.score ?? 'non noté'] || 0) + 1;
+console.log(`\n${results.length} fiches · ${ev.observations.length} observations · ${ev.sources.length} sources · distribution : ${Object.entries(dist).map(([k, v]) => `${k} → ${v}`).join(', ')}`);
+
+if (CHECK) { console.log('✓ --check : données valides, ancres stables'); process.exit(0); }
+
+await fs.writeFile(OUT, JSON.stringify({
+  axis: ev.axis, generatedFrom: EVIDENCE, generatedOn: new Date().toISOString().slice(0, 10), generator: 'scripts/build-taste-scores.mjs',
+  rule: 'scores.taste = ce fichier ; ne jamais éditer à la main',
+  scores: results,
+}, null, 2) + '\n');
+
+try {
+  const notes = await fs.readFile(NOTES, 'utf8');
+  const start = '<!-- taste-scores:start -->'; const end = '<!-- taste-scores:end -->';
+  if (notes.includes(start) && notes.includes(end)) {
+    const block = `${start}\n\n_Généré par \`scripts/build-taste-scores.mjs\` le ${new Date().toISOString().slice(0, 10)} — ne pas éditer._\n\n${table}\n\n${end}`;
+    const next = notes.slice(0, notes.indexOf(start)) + block + notes.slice(notes.indexOf(end) + end.length);
+    await fs.writeFile(NOTES, next);
+  }
+} catch { /* notes absentes : on ne crée rien */ }
+console.log(`✓ ${OUT} écrit`);
