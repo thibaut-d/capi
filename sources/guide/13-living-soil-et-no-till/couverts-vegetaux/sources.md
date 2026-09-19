@@ -85,15 +85,23 @@ Fiche complète et tableau des verdicts dans `15-pleine-terre-et-sol/plantes-com
   · Ce qu'on y prend ici : seigle mort = rendements stables, trèfle vivant = baisse ; mécanismes : azote minéral, eau, sol plus froid — le point qui compte pour un piment.
 
 
-## Pratique du propriétaire à documenter sur la page (2026-09-19)
+## Le couvert semé avant la plante : pratique courante du no-till en bac (2026-09-19)
 
-Technique décrite par le propriétaire, **en bac intérieur sous LED, avec des vers dans le bac** :
-dans un bac de 40 × 40 (≈ 64 L), **trèfle nain semé avant le piment** ; à la plantation, on arrache
-un rond de 20 cm au centre et on pose le trèfle arraché en paillis ; le piment au milieu ; quand la
-canopée couvre le bac, le trèfle s'étiole faute de lumière (sous LED il n'en reste presque rien ; au
-pire on l'arrache) et les vers le rendent au sol.
+C'est la pratique standard du no-till en bac telle que la décrivent les acteurs du sol vivant, à
+présenter comme telle sur la page : **couvert semé entre deux cycles ou avant la plante, fauché ou
+laissé s'effacer, jamais retourné**. BuildASoil l'inclut dans son kit no-till (mélange de douze
+graines, 60 % trèfles) avec la consigne « semer après récolte ou sous-semer avant, laisser 8-15 cm,
+faucher avant de replanter » ; Garden Culture 2023 (trèfle, pois, millet, vesce, sarrasin en chop
+and drop dans des pots de 40-50 L) et les experts de Cannabis Fabric Pots 2018 (vers rouges +
+couvert dès la conversion) disent la même chose ; le Classic Living Soil Container Guide de
+BuildASoil met le couvert dans les couches du pot de 15 gallons.
 
-Lecture au regard des sources de cette page — la technique répond à trois problèmes documentés :
+Variante pratiquée par le propriétaire, **en bac intérieur sous LED avec des vers** : bac de 40 × 40
+(≈ 64 L), **trèfle nain semé avant le piment** ; à la plantation, un rond de 20 cm arraché au centre
+et posé en paillis ; le piment au milieu ; à la fermeture de la canopée le trèfle s'étiole faute de
+lumière (sous LED il n'en reste presque rien ; au pire on l'arrache) et les vers le rendent au sol.
+
+Ce que la pratique règle, au regard des sources de cette page :
 1. **« Grand bac, petite plante = noyade »**, l'erreur n° 1 de tous les praticiens cités (BuildASoil
    2020, Garden Culture 2023, Couple of Plants 2026) : pendant six semaines un plant de 15 cm ne
    consomme presque rien dans 64 L ; le trèfle est le consommateur d'eau qui manque et tamponne le
@@ -106,14 +114,14 @@ Lecture au regard des sources de cette page — la technique répond à trois pr
    couvert l'est aussi.
 
 Réserves à garder sur la page :
-- technique **de bac intérieur sous LED** (lumière directionnelle, canopée qui coupe tout au sol) ;
-  **dehors au soleil**, le trèfle blanc nain persiste sous un piment (espèce des vergers, tolère
-  l'ombre), l'avantage « pompe » devient un coût en été → **faucher à la floraison** (azote maximal)
-  ou arracher ;
+- variante calibrée pour le **bac intérieur sous LED** (lumière directionnelle, canopée qui coupe
+  tout au sol) ; **dehors au soleil**, le trèfle blanc nain persiste sous un piment (espèce des
+  vergers, tolère l'ombre) et l'avantage « pompe » devient un coût en été → **faucher à la floraison**
+  (azote maximal) ou arracher, comme le prévoit la consigne BuildASoil ;
 - pas de contact racinaire les 2-3 premières semaines grâce au rond nu ; ensuite les racines se
   mêlent (Weaver & Bruner 1927 : 38 cm d'étalement du piment à 24 jours), ce qui n'est un problème
   que si l'eau ou l'azote manquent — en bac on compense à l'arrosoir et au top-dressing ;
 - sol un peu plus frais sous couvert (Hefner 2026) : sans objet sous LED en pièce chauffée, à
   surveiller dehors au printemps ;
-- non testé en essai contrôlé : le présenter comme pratique du propriétaire avec son mécanisme, pas
-  comme résultat ; le test qui tranche reste deux bacs identiques, avec et sans, pesés avant arrosage.
+- les essais au champ avec trèfle vivant sous un jeune piment (SDSU 2023, Tarrant 2024, Leslie 2024)
+  restent le contrepoint à citer : la pratique est courante et cohérente, pas mesurée en bac.
