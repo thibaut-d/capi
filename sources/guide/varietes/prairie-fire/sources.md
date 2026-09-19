@@ -47,3 +47,4 @@ Règles : jamais « produit en hiver » à partir d'une recommandation de vendeu
 ## Axe « réputation gustative » (2026-09-19)
 
 **Non noté** (grade E) : aucune source indépendante lue ne décrit le goût — la fiche RHS et l'AGM ne jugent pas la saveur, Real Seeds (vendeur) dit « extremely hot, good in pots » sans parler du goût. À chercher : un cultivateur qui l'a goûté.
+- [Prairie Fire (Capsicum annuum)](https://chiliforum.hot-pain.de/threads/prairie-fire-capsicum-annuum.1957/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Schnobster « Allerdings schmecken sie auch nicht übel. Sind aber verdammt scharf. » — « pas mauvais » : polarité neutre, toujours non noté.

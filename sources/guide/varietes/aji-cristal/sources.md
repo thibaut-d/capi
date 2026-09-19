@@ -23,3 +23,8 @@ Candidat **secondaire** de l'axe `WINDOW_NATURAL_LIGHT_PRODUCTION` ([window-prod
 Aucune observation derrière une fenêtre dans le corpus : la variété est ici comme **candidate** (grade D : plausibilité horticole — compacte, précoce, petits fruits), pas comme variété documentée. Pas de bloc `evidence.windowProduction` tant qu'aucune observation A-C n'existe ; le moteur dérive la plausibilité des traits et l'écran affiche « estimé ».
 
 <!-- window-production:end -->
+
+## Axe « réputation gustative » (2026-09-19)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Sortenbewertung: Eure Tops und Flops der Saison 2020](https://chiliforum.hot-pain.de/threads/sortenbewertung-eure-tops-und-flops-der-saison-2020.39157/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Chiliricky (top) « unterschiedliche Geschmäcker und Schärfe » — vague ; première observation de la fiche.

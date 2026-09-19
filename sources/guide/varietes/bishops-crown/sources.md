@@ -29,3 +29,4 @@ Synonymes : Christmas Bell, Bishop's Hat, ubatuba cambuci. *Capsicum baccatum* v
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : airball la met dans son top 10 ; motif non dit.
+- [Bishop's Crown](https://chiliforum.hot-pain.de/threads/bishop-s-crown.29800/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : titan « sehr süß, angenehm, typisch Baccatum. Null Säure. Richtung reifer roter Apfel. » ; dejowag « Deutlich fruchtiger als capsicum annuum Sorten » ; Oswin, tiède sur le piquant (« direkter und schneidender »). Première source indépendante précise : score dérivé 3 C.

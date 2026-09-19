@@ -105,9 +105,10 @@
       "signals": [
         "S",
         "P",
-        "E"
+        "E",
+        "G"
       ],
-      "why": "5 — Exceptionnel · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Ciencia Amazónica (Iquitos), Universidad Científica del Perú) · site spécialisé (Pepper Geek)",
+      "why": "5 — Exceptionnel · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Ciencia Amazónica (Iquitos), Universidad Científica del Perú) · site spécialisé (Pepper Geek) · cultivateur (Hot-Pain.de (forum))",
       "caveat": null,
       "descriptors": [
         "apple",
@@ -120,17 +121,47 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 2,
-      "vaguePublishers": 2,
-      "independentPublishers": 4,
+      "vaguePublishers": 3,
+      "independentPublishers": 5,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-aji-charapita-inia",
         "obs-taste-aji-charapita-ark",
         "obs-taste-aji-charapita-iglesias",
         "obs-taste-aji-charapita-peppergeek",
-        "obs-taste-aji-charapita-peppergeek-list"
+        "obs-taste-aji-charapita-peppergeek-list",
+        "obs-taste-aji-charapita-hotpain-2020"
       ],
       "missing": [],
+      "estimated": false
+    },
+    {
+      "cultivarId": "aji-cristal",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-cristal-hotpain-2020"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ],
       "estimated": false
     },
     {
@@ -165,23 +196,27 @@
     {
       "cultivarId": "aji-fantasy-stripey",
       "grade": "C",
-      "score": 3,
-      "label": "Bon",
+      "score": 2,
+      "label": "Correct",
       "signals": [
         "G"
       ],
-      "why": "3 — Bon · cultivateur (Chili-Pepper.de (forum))",
-      "caveat": "une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation",
+      "why": "2 — Correct · cultivateur (Chili-Pepper.de (forum))",
+      "caveat": "une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; profil différent selon la forme (forme crème / blanche / forme blanche)",
       "descriptors": [],
       "freeDescriptors": [],
       "reputedForm": null,
-      "variants": [],
+      "variants": [
+        "forme crème / blanche",
+        "forme blanche"
+      ],
       "precisePublishers": 0,
       "vaguePublishers": 1,
       "independentPublishers": 1,
-      "negativePublishers": 0,
+      "negativePublishers": 1,
       "observations": [
-        "obs-taste-aji-fantasy-cpde2019"
+        "obs-taste-aji-fantasy-cpde2019",
+        "obs-taste-aji-fantasy-hotpain-2020"
       ],
       "missing": [
         "signal O ou S",
@@ -530,24 +565,25 @@
       "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
       "descriptors": [
         "sweet",
-        "apple"
+        "apple",
+        "fruity"
       ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 0,
-      "vaguePublishers": 1,
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
       "independentPublishers": 1,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-bishops-crown-wiki",
         "obs-taste-bishops-crown-fatalii",
-        "obs-taste-bishops-crown-hotpain-top10"
+        "obs-taste-bishops-crown-hotpain-top10",
+        "obs-taste-bishops-crown-hotpain"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1",
-        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+        "2 éditeur(s) indépendant(s) de plus pour +1"
       ],
       "estimated": false
     },
@@ -731,32 +767,34 @@
     {
       "cultivarId": "corno-di-toro",
       "grade": "C",
-      "score": 3,
-      "label": "Bon",
+      "score": 2,
+      "label": "Correct",
       "signals": [
         "G",
         "V"
       ],
-      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum)) · semencier (Association Kokopelli)",
-      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "why": "2 — Correct · cultivateur (Hot-Pain.de (forum)) · semencier (Association Kokopelli)",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
       "descriptors": [
-        "sweet"
+        "sweet",
+        "vegetal"
       ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 0,
-      "vaguePublishers": 1,
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
       "independentPublishers": 1,
-      "negativePublishers": 0,
+      "negativePublishers": 1,
       "observations": [
         "obs-taste-corno-di-toro-kokopelli",
-        "obs-taste-corno-di-toro-hotpain-top10"
+        "obs-taste-corno-di-toro-hotpain-top10",
+        "obs-taste-corno-di-toro-hotpain-pos",
+        "obs-taste-corno-di-toro-hotpain-neg"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus pour +1",
-        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+        "2 éditeur(s) indépendant(s) de plus pour +1"
       ],
       "estimated": false
     },
@@ -991,7 +1029,9 @@
       "signals": [],
       "why": "non noté",
       "caveat": "aucune source indépendante lue : non noté",
-      "descriptors": [],
+      "descriptors": [
+        "vegetal"
+      ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
@@ -1000,11 +1040,11 @@
       "independentPublishers": 0,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-friggitello-wiki"
+        "obs-taste-friggitello-wiki",
+        "obs-taste-friggitello-hotpain"
       ],
       "missing": [
-        "signal O ou S",
-        "descripteurs aromatiques"
+        "signal O ou S"
       ],
       "estimated": false
     },
@@ -1143,9 +1183,10 @@
         "O",
         "P",
         "E",
+        "G",
         "V"
       ],
-      "why": "5 — Exceptionnel · cahier des charges officiel (DOF / IMPI (declaración DO)) · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale, Pepper Geek) · semencier (Fatalii Seeds, Seed Savers Exchange)",
+      "why": "5 — Exceptionnel · cahier des charges officiel (DOF / IMPI (declaración DO)) · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale, Pepper Geek) · cultivateur (Hot-Pain.de (forum)) · semencier (Fatalii Seeds, Seed Savers Exchange)",
       "caveat": null,
       "descriptors": [
         "floral",
@@ -1158,9 +1199,9 @@
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 4,
+      "precisePublishers": 5,
       "vaguePublishers": 0,
-      "independentPublishers": 4,
+      "independentPublishers": 5,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-habanero-orange-dof",
@@ -1168,7 +1209,8 @@
         "obs-taste-habanero-orange-fatalii",
         "obs-taste-habanero-orange-seedsavers",
         "obs-taste-habanero-orange-pepperscale",
-        "obs-taste-habanero-orange-peppergeek"
+        "obs-taste-habanero-orange-peppergeek",
+        "obs-taste-habanero-orange-hotpain-2020"
       ],
       "missing": [],
       "estimated": false
@@ -1490,26 +1532,33 @@
     },
     {
       "cultivarId": "naga-morich",
-      "grade": "E",
-      "score": null,
-      "label": null,
-      "signals": [],
-      "why": "non noté",
-      "caveat": "aucune source indépendante lue : non noté",
-      "descriptors": [],
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "smoky"
+      ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 0,
+      "precisePublishers": 1,
       "vaguePublishers": 0,
-      "independentPublishers": 0,
+      "independentPublishers": 1,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-naga-morich-wiki"
+        "obs-taste-naga-morich-wiki",
+        "obs-taste-naga-morich-hotpain",
+        "obs-taste-naga-morich-hotpain-2020"
       ],
       "missing": [
         "signal O ou S",
-        "descripteurs aromatiques"
+        "2 éditeur(s) indépendant(s) de plus pour +1"
       ],
       "estimated": false
     },
@@ -1622,7 +1671,8 @@
       "negativePublishers": 0,
       "observations": [
         "obs-taste-padron-eurlex",
-        "obs-taste-padron-hotpain-top10"
+        "obs-taste-padron-hotpain-top10",
+        "obs-taste-padron-hotpain-2020"
       ],
       "missing": [
         "1 éditeur(s) indépendant(s) de plus pour +1"
@@ -1716,7 +1766,8 @@
       "independentPublishers": 0,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-prairie-fire-realseeds"
+        "obs-taste-prairie-fire-realseeds",
+        "obs-taste-prairie-fire-hotpain"
       ],
       "missing": [
         "signal O ou S",

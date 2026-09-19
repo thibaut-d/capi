@@ -19,3 +19,4 @@ Ce qu'on retient : Le piment à frire italien (Toscane, Campanie), aussi vendu �
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - Wikipédia « Friggitello » (déjà citée ci-dessus) entrée comme observation, polarité neutre : « mild with a slight heat and a hint of bitterness » — non noté tant qu'une source ne dit pas que le goût est un motif de culture.
+- [Friggitello](https://chiliforum.hot-pain.de/threads/friggitello.28888/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : mph « ähnlich Paprika » — description, pas de jugement : toujours non noté.

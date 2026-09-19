@@ -12,3 +12,5 @@
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Naga Morich](https://en.wikipedia.org/wiki/Naga_Morich) — Wikipédia, anglais (CC BY-SA 4.0) : « one of the hottest known naturally occurring chilli peppers and measures 800,000 SHU ».
 Aucune phrase sur le goût : non noté.
+- [Naga Morich](https://chiliforum.hot-pain.de/threads/naga-morich.29274/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Scoville Sachse « süß herbe Geschmacksnote mit leichten Untertönen von geräuchertem Holz ».
+- [Sortenbewertung: Eure Tops und Flops der Saison 2020](https://chiliforum.hot-pain.de/threads/sortenbewertung-eure-tops-und-flops-der-saison-2020.39157/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : ownagi (flop) « geschmacklich nicht mit Dragon's Breath vergleichbar » (relatif, polarité neutre).

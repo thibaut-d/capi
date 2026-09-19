@@ -53,3 +53,4 @@ le reste 3-4,5). Observation `obs-taste-aji-charapita-inia` : descripteurs `appl
 `vegetal`, `citrus`.
 - [Aji Charapita Peppers](https://peppergeek.com/aji-charapita-peppers/) — Pepper Geek, anglais, guide (inspiration seule) : « the aji charapita has a fruity, floral flavor. They are some of the most delicious peppers you can grow! … juicy and fruity with very little bitterness » ; démonte le mythe des 25 000 $ (séché ≈ 10 $/oz).
 - [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Aji Charapita — Floral, fruity ».
+- [Sortenbewertung: Eure Tops und Flops der Saison 2020](https://chiliforum.hot-pain.de/threads/sortenbewertung-eure-tops-und-flops-der-saison-2020.39157/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : OnkelBob (top) « Aji Charapita Yellow — fantastischem Aroma ».

@@ -49,3 +49,4 @@ Ce qu'on retient : La corne de taureau italienne : fruits de 20-25 cm, chair ép
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : trekkinggips le met dans son top 10 (« Corno di Torro »).
+- [Corno di Toro Giallo](https://chiliforum.hot-pain.de/threads/corno-di-toro-giallo.29009/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Bhut-Head « sehr angenehmes, süßes Paprikaaroma … aromatisch und süß » ; KorTex, négatif « flach-herber Geschmack … fadem bis hin zu muffigem Geschmack » — avis partagés dans le même fil.

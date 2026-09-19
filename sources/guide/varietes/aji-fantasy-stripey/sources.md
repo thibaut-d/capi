@@ -26,3 +26,4 @@ dans le budget de recherche imparti.
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [2019: Welche Sorten waren Top und welche ein Flop?](https://chili-pepper.de/threads/2019-welche-sorten-waren-top-und-welche-ein-flop.1237/) — Chili-Pepper.de, allemand, fil de forum (inspiration seule) : TDD3 (top) « Aji Fantasy — Lecker, hoher Ertrag, tolles weißes cremefarbenes Aussehen » (forme crème de la lignée, pas la Stripey).
+- [Sortenbewertung: Eure Tops und Flops der Saison 2020](https://chiliforum.hot-pain.de/threads/sortenbewertung-eure-tops-und-flops-der-saison-2020.39157/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : timmey (flop) « Aji White Fantasy — außer der Farbe nicht viel zu bieten » — forme blanche ; avec le « lecker » de TDD3 sur la forme crème (2019), la fiche dira « selon la forme ».
