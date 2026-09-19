@@ -198,8 +198,20 @@ preuves par un script, avec un **grade** (état de la documentation, A-E) et une
   reprises des axes fenêtre et taille compacte, fruits sans maturité dite ≤ 3, recommandations ≤ 3
   « annoncé », sans observation estimation d'espèce avec **~** ([small-container-notes.md](small-container-notes.md),
   `scripts/build-small-container-scores.mjs`). `traits.potMinL` reste le chiffre affiché, rempli depuis `potL`.
-- Facilité et productivité gardent pour l'instant la saisie avec `why` ; ils suivront le même schéma
-  (chantier 4 du TODO), le moteur commun `scripts/lib/evidence-engine.mjs` étant en place.
+- **Productivité** (`scores.productivity`, 2026-09-19, définition d'agent à valider) : fruits par plant
+  sur une saison, jugés selon la classe de taille du fruit (petits ≥ 100 / moyens ≥ 40 / gros ≥ 15 → 5…),
+  médiane des comptages indépendants (INIA, growlogs de l'axe fenêtre), vendeurs « annoncé » ≤ 4,
+  tendances sans chiffre 4 / 2 ; contexte (plein champ, pot) gardé en réserve, jamais converti
+  ([productivity-notes.md](productivity-notes.md)).
+- **Facilité** (`scores.ease`, 2026-09-19, définition d'agent à valider) : note **composée** — base par
+  espèce (annuum 4, baccatum 4, frutescens 3, chinense 3, pubescens 2), −1 si précocité ≤ 2 non
+  estimée ni annoncée, ±1 par majorité de témoignages indépendants (prix AGM / AAS comptent +), 5 exige
+  deux éditeurs favorables, note d'espèce seule marquée **~** ; la réserve cite « ce qui peut mal
+  tourner » ([ease-notes.md](ease-notes.md)). Le froid et la lumière restent des traits du moteur, pas
+  des composantes de la facilité.
+- Les six axes de `crops/chili.json` (goût, force, précocité, facilité, productivité, petit pot) plus
+  le septième (taillé court) ont donc chacun leur provenance ; la force seule reste une tranche de SHU
+  sans fichier de preuves.
 
 ## 4. Le modèle de données
 

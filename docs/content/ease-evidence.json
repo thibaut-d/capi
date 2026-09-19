@@ -1,0 +1,651 @@
+{
+  "axis": "EASE",
+  "title": {
+    "fr": "Facilité : ce qui peut mal tourner avec cette variété"
+  },
+  "version": 1,
+  "updated": "2026-09-19",
+  "status": "exploratory",
+  "notes": "docs/content/ease-notes.md",
+  "evidenceFrom": "ce fichier (témoignages) + docs/content/earliness-scores.json (cycle long) + pruning-evidence.json › estimates (espèce)",
+  "derived": "docs/content/ease-scores.json (généré par scripts/build-ease-scores.mjs, jamais édité à la main)",
+  "definition": {
+    "fr": "Facilité = à quel point la variété pardonne : germination, cycle, rusticité aux à-coups, maladies. Décision d'agent du 2026-09-19, à valider : une note composée (espèce + cycle + témoignages), jamais une opinion isolée ; l'espèce donne la base, le cycle long retire, les témoignages indépendants ajoutent ou retirent."
+  },
+  "rules": [
+    "Base par espèce (~) : annuum 4 · baccatum 4 · frutescens 3 · chinense 3 · pubescens 2 · sauvages 2. Cycle : précocité 1 ou 2 (earliness-scores.json, ni estimée ni « annoncée » par des vendeurs seuls) → −1.",
+    "Témoignages (signal O essai / P institution / E site / G cultivateur / V vendeur) avec polarité : + (« facile », « unkompliziert », « pardonne », prix de mérite AGM/AAS qui juge la fiabilité) ou − (« zickig », « capricieux », « sensible aux à-coups », maladies récurrentes, germination difficile). Un manuel de production commerciale (ravageurs, viroses) n'est pas un témoignage de difficulté pour un jardinier : non compté. Une majorité d'éditeurs indépendants positifs → +1 ; négatifs → −1 ; vendeurs seuls (« difficulté 1 ») → rien, mais notés « annoncé facile ».",
+    "Borné [1, 5] ; 5 exige au moins deux éditeurs indépendants positifs. grade : B = ≥ 2 témoignages indépendants · C = 1 · D = vendeurs seuls · E = rien (note d'espèce seule, marquée ~).",
+    "Les ancres fixent le score attendu ; le script échoue si elles bougent."
+  ],
+  "enums": {
+    "signal": [
+      "O",
+      "S",
+      "P",
+      "E",
+      "G",
+      "V"
+    ],
+    "polarity": [
+      "+",
+      "-"
+    ],
+    "grade": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ]
+  },
+  "sources": [
+    {
+      "id": "inia-2016",
+      "url": "https://repositorio.inia.gob.pe/handle/20.500.12955/1039",
+      "type": "book",
+      "publisher": "INIA / Universidad Peruana Cayetano Heredia",
+      "rights": "CC BY 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "rhs-chilli-trial-2023",
+      "url": "https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/chilli-peppers",
+      "type": "institution",
+      "publisher": "RHS (essai variétal 2023)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "aas-quickfire",
+      "url": "https://all-americaselections.org/product/pepper-quickfire/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "aas-pot-a-peno",
+      "url": "https://all-americaselections.org/product/pepper-pot-a-peno/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "aas-aji-rico",
+      "url": "https://all-americaselections.org/product/pepper-aji-rico/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "aas-cayennetta",
+      "url": "https://all-americaselections.org/product/pepper-cayennetta/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "aas-giant-marconi",
+      "url": "https://all-americaselections.org/product/pepper-giant-marconi/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-lemon-drop",
+      "url": "https://en.wikipedia.org/wiki/Lemon_drop_pepper",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-bishops-crown",
+      "url": "https://en.wikipedia.org/wiki/Bishop%27s_crown",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "peppergeek-sugar-rush-peach",
+      "url": "https://peppergeek.com/sugar-rush-peach-peppers/",
+      "type": "editorial",
+      "publisher": "Pepper Geek",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "peppergeek-bahamian-goat",
+      "url": "https://peppergeek.com/bahamian-goat-pepper/",
+      "type": "editorial",
+      "publisher": "Pepper Geek",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "chilipepperde-top-flop-2019",
+      "url": "https://chili-pepper.de/threads/2019-welche-sorten-waren-top-und-welche-ein-flop.1237/",
+      "type": "forum",
+      "publisher": "Chili-Pepper.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "hotpain-top-flop-2020",
+      "url": "https://chiliforum.hot-pain.de/threads/sortenbewertung-eure-tops-und-flops-der-saison-2020.39157/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "hotpain-entdeckung-flop-2014",
+      "url": "https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2014.23127/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "hotpain-baccatum-auswahl",
+      "url": "https://chiliforum.hot-pain.de/threads/suche-hilfe-bei-baccatum-sortenauswahl.39594/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "moa-jamaica-scotch-bonnet",
+      "url": "https://www.moa.gov.jm/sites/default/files/pdfs/Scotch-Bonnet-Production.pdf",
+      "type": "institution",
+      "publisher": "Ministry of Agriculture (Jamaïque) / FAO",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "growseed-apache",
+      "url": "https://www.growseed.co.uk/vegetables/chilli-and-pepper-seeds/apache-f1.html",
+      "type": "seedVendor",
+      "publisher": "Growseed",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "tummelsta-corbaci",
+      "url": "https://tummelstachili.com/capsicum-annuum/corbaci/",
+      "type": "seedVendor",
+      "publisher": "Tummelsta Chili",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-aji-amarillo",
+      "url": "https://fataliiseeds.net/product/aji-amarillo/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-lemon-drop",
+      "url": "https://fataliiseeds.net/product/lemon-drop/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-aji-limo-yellow",
+      "url": "https://fataliiseeds.net/product/aji-limo-yellow/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-cumari-do-para",
+      "url": "https://fataliiseeds.net/product/cumari-do-para/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-habanero-orange",
+      "url": "https://fataliiseeds.net/product/habanero-orange/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-habanero-chocolate",
+      "url": "https://fataliiseeds.net/product/habanero-chocolate/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-scotch-bonnet-safi",
+      "url": "https://fataliiseeds.net/product/scotch-bonnet-safi/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "sowdiverse-rawit",
+      "url": "https://sowdiverse.ie/products/rawit-chilli-pepper-heirloom",
+      "type": "seedVendor",
+      "publisher": "Sow Diverse",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "truelove-aleppo",
+      "url": "https://trueloveseeds.com/products/aleppo-pepper",
+      "type": "seedVendor",
+      "publisher": "Truelove Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "mychilligarden-diavolicchio",
+      "url": "https://mychilligarden.com/diavolicchio-calabrese/",
+      "type": "blog",
+      "publisher": "My Chilli Garden",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "hotpain-aji-delight",
+      "url": "https://chiliforum.hot-pain.de/threads/aji-delight.37822/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "peppergeek-aji-charapita",
+      "url": "https://peppergeek.com/aji-charapita-peppers/",
+      "type": "editorial",
+      "publisher": "Pepper Geek",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "fatalii-aji-delight",
+      "url": "https://fataliiseeds.net/product/aji-delight/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-sugar-rush-peach",
+      "url": "https://fataliiseeds.net/product/sugar-rush-peach/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-bishops-hat",
+      "url": "https://fataliiseeds.net/product/bishops-hat/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fedco-hhw",
+      "url": "https://fedcoseeds.com/seeds/hungarian-hot-wax-hot-pepper-3837",
+      "type": "seedVendor",
+      "publisher": "Fedco Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "renees-bulgarian-carrot",
+      "url": "https://www.reneesgarden.com/products/bulgarian-carrot",
+      "type": "seedVendor",
+      "publisher": "Renee's Garden",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    }
+  ],
+  "observations": [
+    {
+      "id": "obs-ease-quickfire-aas",
+      "cultivarId": "quickfire",
+      "sourceId": "aas-quickfire",
+      "signal": "O",
+      "independent": true,
+      "quote": "AAS Winner 2022 : essai anonyme par des juges indépendants, meilleur que la variété témoin",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "+"
+    },
+    {
+      "id": "obs-ease-pot-a-peno-aas",
+      "cultivarId": "jalapeno-pot-a-peno",
+      "sourceId": "aas-pot-a-peno",
+      "signal": "O",
+      "independent": true,
+      "quote": "AAS Winner 2021 ; « ease of harvest was great »",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "+"
+    },
+    {
+      "id": "obs-ease-aji-rico-aas",
+      "cultivarId": "aji-rico-f1",
+      "sourceId": "aas-aji-rico",
+      "signal": "O",
+      "independent": true,
+      "quote": "AAS Winner 2017 ; « matures early for short-season production »",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "+"
+    },
+    {
+      "id": "obs-ease-cayennetta-aas",
+      "cultivarId": "cayennetta-f1",
+      "sourceId": "aas-cayennetta",
+      "signal": "O",
+      "independent": true,
+      "quote": "AAS Winner 2012 : « very easy to grow »",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "+"
+    },
+    {
+      "id": "obs-ease-marconi-aas",
+      "cultivarId": "marconi",
+      "sourceId": "aas-giant-marconi",
+      "signal": "O",
+      "independent": true,
+      "quote": "AAS Winner 2001 (Giant Marconi F1)",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "+",
+      "scope": "lineage"
+    },
+    {
+      "id": "obs-ease-apache-rhs",
+      "cultivarId": "apache-f1",
+      "sourceId": "rhs-chilli-trial-2023",
+      "signal": "O",
+      "independent": true,
+      "quote": "RHS AGM 2006 reconfirmé 2023 : port, abondance, uniformité, peau, maladies",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "+"
+    },
+    {
+      "id": "obs-ease-hhw-rhs",
+      "cultivarId": "hungarian-hot-wax",
+      "sourceId": "rhs-chilli-trial-2023",
+      "signal": "O",
+      "independent": true,
+      "quote": "RHS AGM 2006 reconfirmé 2023 : « Consistent plants with healthy leaves »",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "+"
+    },
+    {
+      "id": "obs-ease-thai-hot-rhs",
+      "cultivarId": "thai-hot",
+      "sourceId": "rhs-chilli-trial-2023",
+      "signal": "O",
+      "independent": true,
+      "quote": "Hot Thai : AGM 2013 reconfirmé 2023",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "+",
+      "scope": "lineage",
+      "limits": "cultivar « Hot Thai », lignée Thai Hot"
+    },
+    {
+      "id": "obs-ease-sugar-rush-peach-peppergeek",
+      "cultivarId": "sugar-rush-peach",
+      "sourceId": "peppergeek-sugar-rush-peach",
+      "signal": "E",
+      "independent": true,
+      "quote": "prolific production, beautiful appearance, sweet-spicy flavor profile, and relative ease of cultivation",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "+"
+    },
+    {
+      "id": "obs-ease-bahamian-goat-peppergeek",
+      "cultivarId": "bahamian-goat",
+      "sourceId": "peppergeek-bahamian-goat",
+      "signal": "E",
+      "independent": true,
+      "quote": "may face fungal disease challenges due to tight leaf clustering and poor airflow … require extended ripening time",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "-"
+    },
+    {
+      "id": "obs-ease-charapita-peppergeek",
+      "cultivarId": "aji-charapita",
+      "sourceId": "peppergeek-aji-charapita",
+      "signal": "E",
+      "independent": true,
+      "quote": "tiny pod size and labor-intensive cultivation",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "-",
+      "limits": "récolte fastidieuse plus que culture difficile"
+    },
+    {
+      "id": "obs-ease-aji-delight-hotpain",
+      "cultivarId": "aji-delight",
+      "sourceId": "hotpain-aji-delight",
+      "signal": "G",
+      "independent": true,
+      "quote": "Patrick83 : eine Süße entwickelt … bei längerer Reife (il faut attendre)",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "-",
+      "limits": "maturité longue à attendre pour le goût"
+    },
+    {
+      "id": "obs-ease-trepadeira-hotpain-2014",
+      "cultivarId": "trepadeira-werner",
+      "sourceId": "hotpain-entdeckung-flop-2014",
+      "signal": "G",
+      "independent": true,
+      "quote": "Kanoni, Feuerkopf (flop 2014) : ewig benötigt, winzige Beeren (résumé)",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "-"
+    },
+    {
+      "id": "obs-ease-rocoto-brown-hotpain-2014",
+      "cultivarId": "rocoto-canario",
+      "sourceId": "hotpain-entdeckung-flop-2014",
+      "signal": "G",
+      "independent": true,
+      "quote": "60N (flop 2014) : Rocoto Brown — super zickige Mimose",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "-",
+      "scope": "species",
+      "limits": "Rocoto Brown, pas Canario ; 60N met Canario en découverte la même année (« sehr lecker »)"
+    },
+    {
+      "id": "obs-ease-aji-amarillo-hotpain-2020",
+      "cultivarId": "aji-amarillo",
+      "sourceId": "hotpain-top-flop-2020",
+      "signal": "G",
+      "independent": true,
+      "quote": "OnkelBob (flop 2020) : Aji Amarillo Yellow — Dauert zu lange bis sie reif werden",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "-"
+    },
+    {
+      "id": "obs-ease-aji-dulce-hotpain-2020",
+      "cultivarId": "aji-dulce",
+      "sourceId": "hotpain-top-flop-2020",
+      "signal": "G",
+      "independent": true,
+      "quote": "napoli (flop 2020) : Aji Dulce Rojo — super langsames Wachstum",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "-"
+    },
+    {
+      "id": "obs-ease-carolina-reaper-cpde2019",
+      "cultivarId": "carolina-reaper",
+      "sourceId": "chilipepperde-top-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Mark (flop 2019) : Ertrag dieses Jahr ziemlich schlecht",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "-",
+      "limits": "une saison"
+    },
+    {
+      "id": "obs-ease-rawit-sowdiverse",
+      "cultivarId": "rawit",
+      "sourceId": "sowdiverse-rawit",
+      "signal": "V",
+      "independent": false,
+      "quote": "en Irlande : serre ou coin abrité, sol ≥ 22 °C, sensible aux à-coups (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "-"
+    },
+    {
+      "id": "obs-ease-aleppo-truelove",
+      "cultivarId": "aleppo-halaby",
+      "sourceId": "truelove-aleppo",
+      "signal": "V",
+      "independent": false,
+      "quote": "One grower noted excellent performance with minimal disease issues",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "+"
+    },
+    {
+      "id": "obs-ease-aji-delight-fatalii",
+      "cultivarId": "aji-delight",
+      "sourceId": "fatalii-aji-delight",
+      "signal": "V",
+      "independent": false,
+      "quote": "difficulté 1 (facile)",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "+"
+    },
+    {
+      "id": "obs-ease-sugar-rush-peach-fatalii",
+      "cultivarId": "sugar-rush-peach",
+      "sourceId": "fatalii-sugar-rush-peach",
+      "signal": "V",
+      "independent": false,
+      "quote": "Challenge level 1 (very easy to grow)",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "+"
+    },
+    {
+      "id": "obs-ease-bishops-crown-fatalii",
+      "cultivarId": "bishops-crown",
+      "sourceId": "fatalii-bishops-hat",
+      "signal": "V",
+      "independent": false,
+      "quote": "Challenge level 1 (easy to grow)",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "+"
+    },
+    {
+      "id": "obs-ease-lemon-drop-fatalii",
+      "cultivarId": "lemon-drop-aji-limon",
+      "sourceId": "fatalii-lemon-drop",
+      "signal": "V",
+      "independent": false,
+      "quote": "baccatum : the easiest and most successful plants for home growers and beginners",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "+"
+    },
+    {
+      "id": "obs-ease-habanero-orange-fatalii",
+      "cultivarId": "habanero-orange",
+      "sourceId": "fatalii-habanero-orange",
+      "signal": "V",
+      "independent": false,
+      "quote": "Challenge level 1 (Very easy to grow)",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "+"
+    },
+    {
+      "id": "obs-ease-hhw-fedco",
+      "cultivarId": "hungarian-hot-wax",
+      "sourceId": "fedco-hhw",
+      "signal": "V",
+      "independent": false,
+      "quote": "noue même par temps frais ; plants ayant survécu à un gel de printemps (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "+"
+    },
+    {
+      "id": "obs-ease-bulgarian-carrot-renees",
+      "cultivarId": "bulgarian-carrot",
+      "sourceId": "renees-bulgarian-carrot",
+      "signal": "V",
+      "independent": false,
+      "quote": "nuits > 13 °C exigées (résumé de la fiche)",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "-"
+    },
+    {
+      "id": "obs-ease-diavolicchio-mcg",
+      "cultivarId": "diavolicchio-calabrese",
+      "sourceId": "mychilligarden-diavolicchio",
+      "signal": "E",
+      "independent": true,
+      "quote": "suitable for small gardens or container cultivation … proper care yields bountiful harvests",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "polarity": "+"
+    }
+  ],
+  "anchors": [
+    {
+      "cultivarId": "hungarian-hot-wax",
+      "expectedScore": 4,
+      "decided": "2026-09-19",
+      "why": "annuum (4) + AGM RHS (+1) mais un 5 exige deux éditeurs indépendants favorables : 4 tant que le second manque — ancre posée après le premier calcul"
+    },
+    {
+      "cultivarId": "aji-amarillo",
+      "expectedScore": 3,
+      "decided": "2026-09-19",
+      "why": "baccatum (4), témoignage « dauert zu lange » (−1) ; passera à 2 quand une précocité non estimée (≤ 2) sera mesurée"
+    },
+    {
+      "cultivarId": "rocoto-canario",
+      "expectedScore": 1,
+      "decided": "2026-09-19",
+      "why": "pubescens (2), cycle très long (−1), « zickige Mimose » sur l'espèce (−1) → borné à 1"
+    }
+  ]
+}

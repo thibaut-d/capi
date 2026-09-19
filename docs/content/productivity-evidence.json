@@ -1,0 +1,646 @@
+{
+  "axis": "PRODUCTIVITY",
+  "title": {
+    "fr": "Productivité : combien de fruits par plant sur une saison"
+  },
+  "version": 1,
+  "updated": "2026-09-19",
+  "status": "exploratory",
+  "notes": "docs/content/productivity-notes.md",
+  "evidenceFrom": "docs/content/window-production-evidence.json (fruitCount) + ce fichier ; classe de taille de fruit dans pruning-evidence.json › estimates",
+  "derived": "docs/content/productivity-scores.json (généré par scripts/build-productivity-scores.mjs, jamais édité à la main)",
+  "definition": {
+    "fr": "Productivité = nombre de fruits par plant sur une saison, jugé selon la classe de taille du fruit (un charapita à 120 billes et un poblano à 12 fruits sont tous deux productifs). Décision d'agent du 2026-09-19, à valider par le propriétaire : on ne compte pas en kilos, qui pénalisent les petits fruits que les jardiniers de Capi cultivent."
+  },
+  "rules": [
+    "Une observation = une source, une variété, un nombre de fruits par plant (fruitCount, ou fruitMin + fruitMax) ou une tendance (high | low). Contexte : field (plein champ), pot (avec volume si connu), greenhouse, unknown — dit dans la réserve, pas converti.",
+    "Bandes par classe de taille de fruit (pruning-evidence.json › estimates) — petits : ≥ 100 → 5 · ≥ 50 → 4 · ≥ 25 → 3 · ≥ 10 → 2 · < 10 → 1 ; moyens : ≥ 40 · ≥ 25 · ≥ 12 · ≥ 5 ; gros : ≥ 15 · ≥ 10 · ≥ 5 · ≥ 2. Valeur retenue = médiane des chiffres indépendants (A/B, études, essais), sinon des vendeurs (« annoncé », plafond 4).",
+    "Sans chiffre : tendance. Indépendante (« hoher Ertrag », « very productive », jury AAS « plentiful ») → 4 ; « peu productif », « Ertrag 0 » → 2 ; vendeur seul → 3 « annoncé ». Un chiffre de plein champ (INIA) est gardé tel quel avec la réserve « plein champ ».",
+    "grade : A = étude ou essai chiffré · B = cultivateur chiffré · C = tendance indépendante ou chiffre de recommandation · D = vendeurs seuls · E = rien. Ancres : le script échoue si elles bougent."
+  ],
+  "enums": {
+    "signal": [
+      "O",
+      "S",
+      "P",
+      "E",
+      "G",
+      "V"
+    ],
+    "tendency": [
+      "high",
+      "low"
+    ],
+    "context": [
+      "field",
+      "pot",
+      "greenhouse",
+      "window",
+      "unknown"
+    ],
+    "grade": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ]
+  },
+  "sources": [
+    {
+      "id": "inia-2016",
+      "url": "https://repositorio.inia.gob.pe/handle/20.500.12955/1039",
+      "type": "book",
+      "publisher": "INIA / Universidad Peruana Cayetano Heredia",
+      "rights": "CC BY 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "rhs-chilli-trial-2023",
+      "url": "https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/chilli-peppers",
+      "type": "institution",
+      "publisher": "RHS (essai variétal 2023)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "aas-quickfire",
+      "url": "https://all-americaselections.org/product/pepper-quickfire/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "aas-pot-a-peno",
+      "url": "https://all-americaselections.org/product/pepper-pot-a-peno/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "aas-aji-rico",
+      "url": "https://all-americaselections.org/product/pepper-aji-rico/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "aas-cayennetta",
+      "url": "https://all-americaselections.org/product/pepper-cayennetta/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "aas-giant-marconi",
+      "url": "https://all-americaselections.org/product/pepper-giant-marconi/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-lemon-drop",
+      "url": "https://en.wikipedia.org/wiki/Lemon_drop_pepper",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-bishops-crown",
+      "url": "https://en.wikipedia.org/wiki/Bishop%27s_crown",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "peppergeek-sugar-rush-peach",
+      "url": "https://peppergeek.com/sugar-rush-peach-peppers/",
+      "type": "editorial",
+      "publisher": "Pepper Geek",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "peppergeek-bahamian-goat",
+      "url": "https://peppergeek.com/bahamian-goat-pepper/",
+      "type": "editorial",
+      "publisher": "Pepper Geek",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "chilipepperde-top-flop-2019",
+      "url": "https://chili-pepper.de/threads/2019-welche-sorten-waren-top-und-welche-ein-flop.1237/",
+      "type": "forum",
+      "publisher": "Chili-Pepper.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "hotpain-top-flop-2020",
+      "url": "https://chiliforum.hot-pain.de/threads/sortenbewertung-eure-tops-und-flops-der-saison-2020.39157/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "hotpain-entdeckung-flop-2014",
+      "url": "https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2014.23127/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "hotpain-baccatum-auswahl",
+      "url": "https://chiliforum.hot-pain.de/threads/suche-hilfe-bei-baccatum-sortenauswahl.39594/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "moa-jamaica-scotch-bonnet",
+      "url": "https://www.moa.gov.jm/sites/default/files/pdfs/Scotch-Bonnet-Production.pdf",
+      "type": "institution",
+      "publisher": "Ministry of Agriculture (Jamaïque) / FAO",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "growseed-apache",
+      "url": "https://www.growseed.co.uk/vegetables/chilli-and-pepper-seeds/apache-f1.html",
+      "type": "seedVendor",
+      "publisher": "Growseed",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "tummelsta-corbaci",
+      "url": "https://tummelstachili.com/capsicum-annuum/corbaci/",
+      "type": "seedVendor",
+      "publisher": "Tummelsta Chili",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-aji-amarillo",
+      "url": "https://fataliiseeds.net/product/aji-amarillo/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-lemon-drop",
+      "url": "https://fataliiseeds.net/product/lemon-drop/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-aji-limo-yellow",
+      "url": "https://fataliiseeds.net/product/aji-limo-yellow/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-cumari-do-para",
+      "url": "https://fataliiseeds.net/product/cumari-do-para/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-habanero-orange",
+      "url": "https://fataliiseeds.net/product/habanero-orange/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-habanero-chocolate",
+      "url": "https://fataliiseeds.net/product/habanero-chocolate/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-scotch-bonnet-safi",
+      "url": "https://fataliiseeds.net/product/scotch-bonnet-safi/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "sowdiverse-rawit",
+      "url": "https://sowdiverse.ie/products/rawit-chilli-pepper-heirloom",
+      "type": "seedVendor",
+      "publisher": "Sow Diverse",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "truelove-aleppo",
+      "url": "https://trueloveseeds.com/products/aleppo-pepper",
+      "type": "seedVendor",
+      "publisher": "Truelove Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "mychilligarden-diavolicchio",
+      "url": "https://mychilligarden.com/diavolicchio-calabrese/",
+      "type": "blog",
+      "publisher": "My Chilli Garden",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    }
+  ],
+  "observations": [
+    {
+      "id": "obs-prod-charapita-inia",
+      "cultivarId": "aji-charapita",
+      "sourceId": "inia-2016",
+      "signal": "S",
+      "independent": true,
+      "quote": "Charapita amarillo 26-Pucallpa : 127 frutos por planta, 0,1 kg ; Charapita rojo : 111 frutos",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "fruitCount": 127,
+      "context": "field",
+      "limits": "plein champ tropical (Pucallpa), plants de 106 cm"
+    },
+    {
+      "id": "obs-prod-aji-limo-inia",
+      "cultivarId": "aji-limo",
+      "sourceId": "inia-2016",
+      "signal": "S",
+      "independent": true,
+      "quote": "Ají limo 20-ICA : 81 frutos por planta, 0,3 kg",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "fruitCount": 81,
+      "context": "field"
+    },
+    {
+      "id": "obs-prod-aji-amarillo-inia",
+      "cultivarId": "aji-amarillo",
+      "sourceId": "inia-2016",
+      "signal": "S",
+      "independent": true,
+      "quote": "Ají amarillo 17-ICA : 27 frutos por planta, 1,0 kg ; escabeche 193-PER : 28 frutos, 0,6 kg",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "fruitCount": 27,
+      "context": "field"
+    },
+    {
+      "id": "obs-prod-rocoto-inia",
+      "cultivarId": "rocoto-canario",
+      "sourceId": "inia-2016",
+      "signal": "S",
+      "independent": true,
+      "quote": "Rocoto amarillo 45-Villa Rica : 26 frutos, 2,3 kg ; rocoto rojo : 34 frutos, 4,4 kg",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "fruitCount": 30,
+      "context": "field",
+      "scope": "species",
+      "limits": "accessions de Villa Rica, pas le cultivar Canario ; gros fruits de 90 g"
+    },
+    {
+      "id": "obs-prod-lemon-drop-wiki",
+      "cultivarId": "lemon-drop-aji-limon",
+      "sourceId": "wiki-lemon-drop",
+      "signal": "P",
+      "independent": true,
+      "quote": "a single plant can produce over 100 fruits annually",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "fruitCount": 100,
+      "context": "unknown"
+    },
+    {
+      "id": "obs-prod-bishops-crown-wiki",
+      "cultivarId": "bishops-crown",
+      "sourceId": "wiki-bishops-crown",
+      "signal": "P",
+      "independent": true,
+      "quote": "The plant reaches 3-4 feet tall and produces 30-50 pods",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "fruitMin": 30,
+      "fruitMax": 50,
+      "context": "unknown"
+    },
+    {
+      "id": "obs-prod-sugar-rush-peach-peppergeek",
+      "cultivarId": "sugar-rush-peach",
+      "sourceId": "peppergeek-sugar-rush-peach",
+      "signal": "E",
+      "independent": true,
+      "quote": "upwards of 40 large peppers per plant in ideal growing conditions",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "fruitCount": 40,
+      "context": "unknown"
+    },
+    {
+      "id": "obs-prod-bahamian-goat-peppergeek",
+      "cultivarId": "bahamian-goat",
+      "sourceId": "peppergeek-bahamian-goat",
+      "signal": "E",
+      "independent": true,
+      "quote": "These vigorous plants produce abundantly",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-quickfire-aas",
+      "cultivarId": "quickfire",
+      "sourceId": "aas-quickfire",
+      "signal": "O",
+      "independent": true,
+      "quote": "compact, bushy, sturdy … Growers can harvest peppers for at least three months (Tozer, fiche d'obtenteur)",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high",
+      "limits": "pas de chiffre ; jury AAS"
+    },
+    {
+      "id": "obs-prod-pot-a-peno-aas",
+      "cultivarId": "jalapeno-pot-a-peno",
+      "sourceId": "aas-pot-a-peno",
+      "signal": "O",
+      "independent": true,
+      "quote": "Plentiful small, green jalapeño fruits … Taste was good and ease of harvest was great",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-apache-rhs",
+      "cultivarId": "apache-f1",
+      "sourceId": "rhs-chilli-trial-2023",
+      "signal": "O",
+      "independent": true,
+      "quote": "Compact and bushy. Strong habit with a lot of fruit for the size of plant",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-hhw-rhs",
+      "cultivarId": "hungarian-hot-wax",
+      "sourceId": "rhs-chilli-trial-2023",
+      "signal": "O",
+      "independent": true,
+      "quote": "Early variety with excellent yield of good-sized fruit that is held well",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-lemon-drop-cpde2019",
+      "cultivarId": "lemon-drop-aji-limon",
+      "sourceId": "chilipepperde-top-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "TDD3 : Hoher Ertrag aber scharf",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-aji-fantasy-cpde2019",
+      "cultivarId": "aji-fantasy-stripey",
+      "sourceId": "chilipepperde-top-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "TDD3 : Aji Fantasy — Lecker, hoher Ertrag",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high",
+      "variant": "forme crème"
+    },
+    {
+      "id": "obs-prod-carolina-reaper-cpde2019",
+      "cultivarId": "carolina-reaper",
+      "sourceId": "chilipepperde-top-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Mark (flop) : Carolina Reaper — Ertrag dieses Jahr ziemlich schlecht",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "low",
+      "limits": "une saison, un cultivateur"
+    },
+    {
+      "id": "obs-prod-sugar-rush-peach-hotpain",
+      "cultivarId": "sugar-rush-peach",
+      "sourceId": "hotpain-baccatum-auswahl",
+      "signal": "G",
+      "independent": true,
+      "quote": "CubaLibero : trägt gut und viel und war recht früh reif",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-aji-finlandia-hotpain-2014",
+      "cultivarId": "aji-finlandia",
+      "sourceId": "hotpain-entdeckung-flop-2014",
+      "signal": "G",
+      "independent": true,
+      "quote": "oophag (fiche) : trägt früh und gut",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-habanero-orange-hotpain-2020",
+      "cultivarId": "habanero-orange",
+      "sourceId": "hotpain-top-flop-2020",
+      "signal": "G",
+      "independent": true,
+      "quote": "Oswin (top 2020) : sehr scharfe chinense mit viel duft",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high",
+      "limits": "top de saison, motif goût et rendement mêlés"
+    },
+    {
+      "id": "obs-prod-scotch-bonnet-moa",
+      "cultivarId": "scotch-bonnet",
+      "sourceId": "moa-jamaica-scotch-bonnet",
+      "signal": "P",
+      "independent": true,
+      "quote": "3000 plants per 0.4 ha … an average yield of 360 kg of fruits per week is expected for at least four to five months",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high",
+      "context": "field",
+      "limits": "rendement de champ (≈ 120 g/plant/semaine sur 4-5 mois ≈ 2-2,5 kg/plant), pas un comptage"
+    },
+    {
+      "id": "obs-prod-apache-growseed",
+      "cultivarId": "apache-f1",
+      "sourceId": "growseed-apache",
+      "signal": "V",
+      "independent": false,
+      "quote": "capable of producing over 100 pods in a single growing season",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "fruitCount": 100,
+      "context": "unknown"
+    },
+    {
+      "id": "obs-prod-corbaci-tummelsta",
+      "cultivarId": "corbaci",
+      "sourceId": "tummelsta-corbaci",
+      "signal": "V",
+      "independent": false,
+      "quote": "extremely productive with up to 100 fruits per plant",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "fruitCount": 100,
+      "context": "unknown"
+    },
+    {
+      "id": "obs-prod-aji-amarillo-fatalii",
+      "cultivarId": "aji-amarillo",
+      "sourceId": "fatalii-aji-amarillo",
+      "signal": "V",
+      "independent": false,
+      "quote": "Highly productive plants that are slow to mature",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-lemon-drop-fatalii",
+      "cultivarId": "lemon-drop-aji-limon",
+      "sourceId": "fatalii-lemon-drop",
+      "signal": "V",
+      "independent": false,
+      "quote": "produces lots of bright yellow fruit even in non-ideal home conditions",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-aji-limo-fatalii",
+      "cultivarId": "aji-limo",
+      "sourceId": "fatalii-aji-limo-yellow",
+      "signal": "V",
+      "independent": false,
+      "quote": "Highly productive, thrives in containers or open ground",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-cumari-fatalii",
+      "cultivarId": "cumari-do-para",
+      "sourceId": "fatalii-cumari-do-para",
+      "signal": "V",
+      "independent": false,
+      "quote": "Bright yellow pods produced in very large quantities",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-habanero-orange-fatalii",
+      "cultivarId": "habanero-orange",
+      "sourceId": "fatalii-habanero-orange",
+      "signal": "V",
+      "independent": false,
+      "quote": "the plants are super prolific",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-habanero-chocolate-fatalii",
+      "cultivarId": "habanero-chocolate",
+      "sourceId": "fatalii-habanero-chocolate",
+      "signal": "V",
+      "independent": false,
+      "quote": "Compact and prolific, producing abundant brown pods",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-scotch-bonnet-fatalii",
+      "cultivarId": "scotch-bonnet",
+      "sourceId": "fatalii-scotch-bonnet-safi",
+      "signal": "V",
+      "independent": false,
+      "quote": "matures in 90-120 days with good yields",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-aleppo-truelove",
+      "cultivarId": "aleppo-halaby",
+      "sourceId": "truelove-aleppo",
+      "signal": "V",
+      "independent": false,
+      "quote": "Produces abundant red peppers on productive plants",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-diavolicchio-mcg",
+      "cultivarId": "diavolicchio-calabrese",
+      "sourceId": "mychilligarden-diavolicchio",
+      "signal": "E",
+      "independent": true,
+      "quote": "A compact, bushy variety that produces abundantly throughout the growing season",
+      "verified": true,
+      "reviewedOn": "2026-09-19",
+      "tendency": "high"
+    }
+  ],
+  "anchors": [
+    {
+      "cultivarId": "aji-charapita",
+      "expectedScore": 5,
+      "decided": "2026-09-19",
+      "why": "127 fruits par plant mesurés (INIA, plein champ) sur des petits fruits"
+    },
+    {
+      "cultivarId": "aji-amarillo",
+      "expectedScore": 5,
+      "decided": "2026-09-19",
+      "why": "27 gros fruits, 1 kg par plant mesurés en plein champ (INIA) : dans la bande haute des gros fruits — ancre posée après le premier calcul"
+    },
+    {
+      "cultivarId": "carolina-reaper",
+      "expectedScore": 2,
+      "decided": "2026-09-19",
+      "why": "un seul avis, négatif (« Ertrag ziemlich schlecht »)"
+    }
+  ]
+}

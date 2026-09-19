@@ -314,16 +314,24 @@ revus une fois après la première passe Reddit.
    (alias, ancres), `build-small-container-scores.mjs` sur les 35 observations à volume de pot des
    axes fenêtre et taille compacte + estimations d'espèce ; 95 fiches dont 22 observées (Spicemad
    surtout) ; reste la collecte de growlogs « pot + fruits mûrs » et un référentiel unique des slugs.
-4. [ ] **Productivité** — rarement chiffrée hors essais (RHS « lot of fruit for the size of plant »,
-   AAS, manuel MoA 360 kg/semaine/0,4 ha) ; définir l'unité (fruits par plant, kg par plant, ou
-   relatif à la taille du plant) avant de collecter.
-5. [ ] **Facilité** — le plus subjectif ; à construire à partir des autres axes (froid, saison courte,
-   maladies, exigence lumineuse, taille) plus des témoignages « facile / capricieux », jamais d'une
-   opinion isolée.
+4. [~] **Productivité** — ouvert le 2026-09-19 : unité choisie par l'agent = fruits par plant jugés
+   par classe de taille de fruit (pas les kilos) ; `productivity-evidence.json` (30 observations : INIA,
+   AAS, RHS, forums, vendeurs) + comptages de l'axe fenêtre ; 32 fiches dont 16 comptées ;
+   ancres Charapita 5, Ají amarillo 5, Carolina Reaper 2. **À valider par le propriétaire.**
+5. [~] **Facilité** — ouvert le 2026-09-19 : note composée (base espèce, −1 cycle long, ±1 témoignages
+   indépendants, prix AGM/AAS comptent +) ; `ease-evidence.json` (27 témoignages), 99 fiches dont 18
+   avec témoignage ; ancres Hungarian Hot Wax 4, Ají amarillo 3, Rocoto Canario 1. **Base par espèce
+   et règle à valider par le propriétaire.**
 
 **Étapes.**
 1. [ ] Finir la passe de données goût (chantier 3, étapes 4-6) et revoir ses seuils une fois.
 2. [x] Moteur commun `scripts/lib/evidence-engine.mjs` (validation, grade, ancres, filiation, tableau
    généré) ; `build-taste-scores.mjs` et `build-earliness-scores.mjs` ne portent que leur règle.
-3. [ ] Un axe à la fois, dans l'ordre ci-dessus : définition en une phrase, types de sources,
-   règle, ancres, puis collecte.
+3. [x] Un axe à la fois, dans l'ordre ci-dessus : les cinq sont ouverts le 2026-09-19 avec leur
+   définition, leur règle, leurs ancres et une première collecte reprise des axes existants.
+4. [ ] Passe de validation du propriétaire sur les définitions d'agent (productivité en fruits par
+   classe de taille ; facilité composée ; bases par espèce) puis gel des seuils.
+5. [ ] Référentiel unique des identifiants de fiches (alias `orange-habanero` → `habanero-orange`,
+   `aji-limon` → `lemon-drop-aji-limon`, `apache` fusionné dans `apache-f1`) avant le schéma Zod.
+6. [ ] Collectes ciblées : précocité indépendante (lauréats AAS, essais), taille observée (bonchi,
+   étagère), petit pot et productivité (Erntethreads avec pot et comptage), facilité (tops et flops).

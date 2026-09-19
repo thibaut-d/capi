@@ -61,6 +61,7 @@ _Généré par `scripts/build-small-container-scores.mjs` le 2026-09-19 — ne p
 | aji-mochero | B | 4 | Petit pot | 5 L | 4 — Petit pot · fruits mûrs en 5 L (Spicemad) | plus petit pot vu (4 L) sans fruits mûrs documentés |
 | aji-norteno | D | 2 ~ | Gros pot ~ | — | 2~ — Gros pot · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | aji-pineapple | D | 2 ~ | Gros pot ~ | — | 2~ — Gros pot · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
+| aji-rico-f1 | D | 2 ~ | Gros pot ~ | — | 2~ — Gros pot · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | aleppo-halaby | D | 3 ~ | Pot moyen ~ | — | 3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | anaheim | D | 2 ~ | Gros pot ~ | — | 2~ — Gros pot · estimé d'après l'espèce et la taille du fruit (annuum, fruits large) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | apache-f1 | B | 4 | Petit pot | 4 L | 4 — Petit pot · fruits mûrs en 4 L (Werner (HatchChileFestival), 71 fruits) | — |
@@ -77,12 +78,14 @@ _Généré par `scripts/build-small-container-scores.mjs` le 2026-09-19 — ne p
 | cayenne | D | 3 ~ | Pot moyen ~ | — | 3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | cayennetta-f1 | D | 3 ~ | Pot moyen ~ | — | 3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | chiltepin | D | 4 ~ | Petit pot ~ | — | 4~ — Petit pot · estimé d'après l'espèce et la taille du fruit (annuum, fruits small) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
+| corbaci | D | 2 ~ | Gros pot ~ | — | 2~ — Gros pot · estimé d'après l'espèce et la taille du fruit (annuum, fruits large) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | corno-di-toro | D | 2 ~ | Gros pot ~ | — | 2~ — Gros pot · estimé d'après l'espèce et la taille du fruit (annuum, fruits large) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | criolla-sella | D | 2 ~ | Gros pot ~ | — | 2~ — Gros pot · estimé d'après l'espèce et la taille du fruit (baccatum, fruits small) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | cumari-do-para | D | 3 ~ | Pot moyen ~ | — | 3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (chinense, fruits small) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | datil | D | 3 ~ | Pot moyen ~ | — | 3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (chinense, fruits small) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | de-bresse | D | 3 ~ | Pot moyen ~ | — | 3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | demon-red | C | 3 | Pot moyen (annoncé) | 2.5 L | 3 — Pot moyen · recommandé en 2.5 L (The Chilli King) | recommandation, pas une observation : « annoncé » |
+| diavolicchio-calabrese | D | 4 ~ | Petit pot ~ | — | 4~ — Petit pot · estimé d'après l'espèce et la taille du fruit (annuum, fruits small) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | dorset-naga | B | 4 | Petit pot | 5 L | 4 — Petit pot · fruits mûrs en 5 L (Spicemad, 35 fruits) | — |
 | early-jalapeno | D | 3 ~ | Pot moyen ~ | — | 3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | espelette-gorria | D | 3 ~ | Pot moyen ~ | — | 3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
@@ -119,6 +122,7 @@ _Généré par `scripts/build-small-container-scores.mjs` le 2026-09-19 — ne p
 | prairie-fire | D | 4 ~ | Petit pot ~ | — | 4~ — Petit pot · estimé d'après l'espèce et la taille du fruit (annuum, fruits small) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | psychedelic-black-pearl | D | 4 ~ | Petit pot ~ | — | 4~ — Petit pot · estimé d'après l'espèce et la taille du fruit (annuum, fruits small) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | quickfire | D | 4 ~ | Petit pot ~ | — | 4~ — Petit pot · estimé d'après l'espèce et la taille du fruit (annuum, fruits small) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
+| rawit | D | 4 ~ | Petit pot ~ | — | 4~ — Petit pot · estimé d'après l'espèce et la taille du fruit (annuum, fruits small) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | ring-of-fire | B | 4 | Petit pot | 5 L | 4 — Petit pot · fruits mûrs en 5 L (Spicemad) | — |
 | rocoto-canario | D | 1 ~ | Bac ou pleine terre ~ | — | 1~ — Bac ou pleine terre · estimé d'après l'espèce et la taille du fruit (pubescens, fruits large) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | rocoto-manzano | D | 1 ~ | Bac ou pleine terre ~ | — | 1~ — Bac ou pleine terre · estimé d'après l'espèce et la taille du fruit (pubescens, fruits large) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
