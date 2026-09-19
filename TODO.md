@@ -36,8 +36,8 @@ détails sont des projections.
    propriétaire ; trancher les questions ouvertes ci-dessous.
 2. [ ] Écrire le schéma Zod `packages/content/schemas/variety.ts` (tronc commun + bloc `chili` +
    `market` + `forms` + `aliases` + `highlights`) et `content/suppliers.json` (référentiel des
-   semenciers : id, nom, pays, type producteur/revendeur, zones d'expédition, URL du catalogue,
-   date de dernière lecture) — à partir de `sources/guide/varietes/sources.md` et de
+   semenciers : id, nom, pays, type producteur/revendeur/marketplace, `groupId`, zones
+   d'expédition, URL du catalogue, date de dernière lecture) — à partir de `sources/guide/varietes/sources.md` et de
    [seed-bestsellers.json](docs/content/seed-bestsellers.json).
 3. [ ] Écrire le validateur : `tier` calculé et vérifié, `proprietary ⇒ breeder`, un `parent` par
    `lineage.family`, `variant ⇒ differs`, ids de `suppliers` existants, `evidence` cohérent,
@@ -61,8 +61,10 @@ détails sont des projections.
 maquettes des trois niveaux ; prompts mis à jour ; structure v3 amendée si la pratique l'exige.
 
 **Questions ouvertes.**
-- Seuils du niveau `tier` : « ≥ 3 semenciers » compte-t-il les revendeurs ou seulement les
-  producteurs ? Proposition : producteurs et revendeurs à catalogue propre, pas les places de marché.
+- ~~Seuils du niveau `tier` : qui compte dans « ≥ 3 semenciers » ?~~ **Tranché le 2026-09-19 :
+  producteurs et revendeurs à catalogue propre, jamais les places de marché ; un groupe à
+  plusieurs enseignes compte une fois (`groupId` dans `suppliers.json`).** À faire dans l'étape 3 :
+  le validateur ignore les entrées `marketplace` et dédoublonne par `groupId`.
 - Les piments obscurs connus mais exclus : une liste `excluded.json` (nom, raison) pour que la
   recherche puisse répondre « connu, non listé : introuvable dans le commerce » plutôt que
   « inconnu » ? Proposition : oui, sans fiche.

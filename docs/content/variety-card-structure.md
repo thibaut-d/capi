@@ -51,10 +51,16 @@ un semencier. Une variété instable ou en cours de sélection (F3, F4…) vendu
 Chaque fiche dit **qui produit la variété** (`market.suppliers`, rôle de chacun : obtenteur,
 producteur, revendeur) et le catalogue en dérive un niveau :
 
-- **courante** : produite par au moins trois semenciers indépendants, ou dans les meilleures ventes
+- **courante** : vendue par au moins trois semenciers indépendants, ou dans les meilleures ventes
   d'au moins deux producteurs ;
-- **spécialité** : produite par un ou deux semenciers, souvent son obtenteur ;
+- **spécialité** : vendue par un ou deux semenciers, souvent son obtenteur ;
 - **rare** : une seule source, disponibilité irrégulière.
+
+Comptent dans le seuil (décision du 2026-09-19) : les **producteurs** (`role = producer` ou
+`breeder`) et les **revendeurs à catalogue propre** (`role = reseller`, semencier référencé dans
+`content/suppliers.json` avec `type = reseller`) ; **pas les places de marché** (eBay, Allegro,
+Etsy, Amazon), qui ne sont jamais des fournisseurs. Un même groupe sous deux enseignes compte une
+fois (`suppliers.json` porte un `groupId`).
 
 **Créée par ≠ disponible seulement chez.** Les semenciers reprennent les variétés des autres quand
 elles marchent (Sugar Rush Peach, Aji Charapita, Peppapeach). `market.proprietary` dit seulement
