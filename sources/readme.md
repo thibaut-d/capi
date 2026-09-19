@@ -25,6 +25,12 @@ final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `d
   [docs/content/latin-america-notes.md](../docs/content/latin-america-notes.md) ; ses trous :
   Équateur (INIAP), Salvador, Honduras, Haïti, Panama, Cuba, République dominicaine, Paraguay,
   Uruguay, Misiones, Patagonie ; PDF INIFAP et FIA illisibles ; SciELO Colombie refusé.
+  Axe « gel » du 2026-09-19 (`FROST_SURVIVAL`, 47 URL, 43 relues) : synthèse dans
+  [docs/content/frost-tolerance-notes.md](../docs/content/frost-tolerance-notes.md), 39 observations gradées A-E dans
+  [frost-tolerance-evidence.json](../docs/content/frost-tolerance-evidence.json) ; fiche source de la page « Résister à un
+  gel léger », fiches variétés flexuosum, rocotos + manzano, chiltepin, eximium, cardenasii, rocopica, putapario, tovarii ;
+  trous : fils thehotpepper (403), article *Il Manifesto* et PDF Pepperfriends de Dal Zovo (Vérone, −12 °C), manuel UTTT
+  et thèse BUAP du chile manzano (illisibles).
   Recensement des **semenciers-producteurs de piment en Europe et au Royaume-Uni** (2026-09-19,
   ≈ 45 URL, 25 producteurs qui cultivent leurs graines + 12 grands revendeurs, zones d'expédition
   post-Brexit) : `guide/varietes/sources.md` et catalogue § 3 quater ; inaccessibles :

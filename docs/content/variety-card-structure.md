@@ -114,7 +114,7 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   "traits": {
     "lightNeed":        { "level": "high",   "ppfdMin": 400,  "why": { "fr": "…" } },   // low | medium | high | veryHigh
     "coldTolerance":    { "level": "low",    "minNightC": 12,  "why": { "fr": "…" } },   // low | medium | high — nuits fraîches
-    "frostTolerance":   { "level": "none",   "minC": 2 },                                  // none | light (≈ −2 °C bref) | moderate (≈ −5 °C bref) — gel
+    "frostTolerance":   { "level": "none",   "minC": 2 },                                  // none | light (≈ −2 °C, une nuit) | moderate (≈ −5 °C bref) | hardy (vivace de pleine terre, repart du collet après −10 °C) — gel
     "heatTolerance":    { "level": "medium", "maxDayC": 35 },                             // low | medium | high
     "shortSeason":      { "level": "low" },                                               // capacité à mûrir en saison courte
     "maturationDays":   { "range": [100, 120], "from": "transplant" },                     // sowing | transplant
@@ -147,6 +147,14 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
       "fruitAfterPruning": true,                    // fleurs nouées ou fruits sur la repousse qui suit la taille
       "observations": ["obs-cpde-golden-limon-8d"], // ids de compact-pruning-evidence.json
       "caveat": { "fr": "Un cultivateur, bonchi ; repousse en 8 jours, production non chiffrée" }
+    },
+    "frostSurvival": {
+      "grade": "A",                                 // A | B | C | D | E — meilleur grade disponible
+      "minObservedC": -22,                          // minimum survécu au moins une fois
+      "reliableRangeC": [-5, -12],                  // plage où la survie est répliquée par des cultivateurs indépendants
+      "regrowthFromBase": true,                     // partie aérienne morte, repousse du collet ou des racines
+      "observations": ["obs-flex-hotpain-2021-survivor", "obs-flex-hunter-vancouver-island"],   // ids de frost-tolerance-evidence.json
+      "caveat": { "fr": "Un plant sur 22 sous −20 °C ; selon la lignée, l'âge, un sol sec et un abri" }
     }
   },
 
@@ -250,8 +258,11 @@ renommage.
 }
 ```
 
-`frostTolerance` est distinct de `coldTolerance` : le premier dit si la plante survit à un gel bref
-(flexuosum, certains pubescens), le second si elle produit avec des nuits fraîches. Les traits
+`frostTolerance` est distinct de `coldTolerance` : le premier dit si la plante survit à un gel
+(flexuosum = `hardy` ; rocoto et chiltepin = `light`, une nuit ; tout le reste = `none`), le second si elle
+produit avec des nuits fraîches (rocoto = `high`). Les valeurs par fiche et leurs preuves sont dans
+[frost-tolerance-notes.md](frost-tolerance-notes.md) § 8 ; le bloc `evidence.frostSurvival` (§ 4.5) porte
+le grade, le minimum observé et la réserve. Les traits
 `droughtTolerance`, `lateSeason`, `frostTolerance` et `diseaseResistance` alimentent les collections
 « peu d'arrosage », « automne tardif » et « résistants » du [plan du guide](guide-plan.md).
 `waterloggingTolerance` et `lowFertilityTolerance` complètent la grille des **axes de résistance**
@@ -279,7 +290,10 @@ l'utilisateur, et dans les recommandations depuis un emplacement.
 `evidence` est optionnel et **par scénario**. Chaque scénario est une clé nommée d'après le mode de
 culture qu'il documente ; le premier est `windowProduction` (mode `WINDOW_NATURAL_LIGHT_PRODUCTION`,
 [window-production-notes.md](window-production-notes.md)), le deuxième `compactPruning` (mode
-`LOW_CANOPY_PRUNED_PRODUCTION`, [compact-pruning-notes.md](compact-pruning-notes.md)). Règles
+`LOW_CANOPY_PRUNED_PRODUCTION`, [compact-pruning-notes.md](compact-pruning-notes.md)), le troisième
+`frostSurvival` (axe `FROST_SURVIVAL`, [frost-tolerance-notes.md](frost-tolerance-notes.md) : `grade`,
+`minObservedC`, `reliableRangeC`, `regrowthFromBase`, `observations`, `caveat` ; données dans
+[frost-tolerance-evidence.json](frost-tolerance-evidence.json)). Règles
 communes, puis propres à chaque scénario :
 
 - **`grade`** : le meilleur grade disponible dans les observations liées (A preuve directe forte ·

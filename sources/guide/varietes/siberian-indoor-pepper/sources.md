@@ -12,3 +12,15 @@
 
 ## Images
 - Aucune photo Wikimedia Commons trouvée pour cette variété dans le budget de recherche imparti. Les photos des fiches Magic Garden Seeds et SpiceGarden sont sous copyright de leurs sites respectifs, inspiration seule.
+
+## Axe « gel » (`FROST_SURVIVAL`, 2026-09-19)
+
+Synthèse dans [frost-tolerance-notes.md](../../../../docs/content/frost-tolerance-notes.md), observations dans
+[frost-tolerance-evidence.json](../../../../docs/content/frost-tolerance-evidence.json) (identifiants `obs-*`), fiche source complète, une entrée
+par URL, dans [Résister à un gel léger — sources.md](../../07-temperature-humidite-et-climat/resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment/sources.md). Ci-dessous : ce qui concerne cette
+fiche, avec la valeur proposée pour `traits.frostTolerance` et le bloc `evidence.frostSurvival`.
+
+**Faux ami** : le nom évoque la Sibérie, mais c'est un *C. annuum* compact sélectionné pour l'intérieur
+et la faible lumière (fiches ci-dessus). **Aucune source ne lui attribue une survie sous 0 °C** :
+`frostTolerance = none`, hors collection « gel léger ». Voir `falseFriends` dans
+[frost-tolerance-evidence.json](../../../../docs/content/frost-tolerance-evidence.json).

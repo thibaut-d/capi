@@ -1,0 +1,17 @@
+# Sources — rocopica
+
+## Axe « gel » (`FROST_SURVIVAL`, 2026-09-19)
+
+Synthèse dans [frost-tolerance-notes.md](../../../../docs/content/frost-tolerance-notes.md), observations dans
+[frost-tolerance-evidence.json](../../../../docs/content/frost-tolerance-evidence.json) (identifiants `obs-*`), fiche source complète, une entrée
+par URL, dans [Résister à un gel léger — sources.md](../../07-temperature-humidite-et-climat/resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment/sources.md). Ci-dessous : ce qui concerne cette
+fiche, avec la valeur proposée pour `traits.frostTolerance` et le bloc `evidence.frostSurvival`.
+
+**Fiche à prévoir** (hybride *C. cardenasii* × *C. pubescens*, obtention Fatalii, Finlande ; « Rocopica
+Cross, Large » = Rocopica × rocoto). **Valeur proposée** : `frostTolerance = none` (au mieux `light`
+par héritage du rocoto, sans preuve), `coldTolerance = high` par les parents ; pas de bloc
+`evidence`. Observation `obs-rocopica-no-data`.
+
+- [Rocopica Cross, Large](https://fataliiseeds.net/product/rocopica-cross-large/) — Fatalii Seeds, fiche produit ★ · Droits : **inspiration seule** · « a cross between Rocopica (C cardenasii x C. pubescens) and Rocoto (C. pubescens) » ; difficulté 2 (longue saison), plus rapide qu'un rocoto, gros fruits, chair épaisse mais moins que le rocoto, très productif ; **aucune mention de gel ni d'hivernage**.
+- [Scirpidiella's Plants — Rocopica, Ulupica Large](http://unusualediblesandtheirwildrelatives.blogspot.com/2018/02/rocopica-ulupica-large-capsicum.html) — blog, Pologne, 2018 · **non relue** · d'après l'extrait : arbuste semi-persistant de ~1 m en deux ans, fleurs violettes, fruits rouges de 1-2 cm, juteux.
+- Contexte : la lignée *pubescens* survit une nuit de gel léger, pas un hiver ([rocoto-canario/sources.md](../rocoto-canario/sources.md)) ; *C. cardenasii* n'a aucune donnée de gel ([capsicum-cardenasii/sources.md](../capsicum-cardenasii/sources.md)).

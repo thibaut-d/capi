@@ -8,3 +8,16 @@
     réalité souvent classé Capsicum chinense (parenté avec le groupe Ají/Habanero des Caraïbes), pas
     trouvé séparément sur Commons ; photo utilisée à titre de repère visuel de la famille des piments
     ronds sud-américains, à corriger si une meilleure source est trouvée.
+
+## Axe « gel » (`FROST_SURVIVAL`, 2026-09-19)
+
+Synthèse dans [frost-tolerance-notes.md](../../../../docs/content/frost-tolerance-notes.md), observations dans
+[frost-tolerance-evidence.json](../../../../docs/content/frost-tolerance-evidence.json) (identifiants `obs-*`), fiche source complète, une entrée
+par URL, dans [Résister à un gel léger — sources.md](../../07-temperature-humidite-et-climat/resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment/sources.md). Ci-dessous : ce qui concerne cette
+fiche, avec la valeur proposée pour `traits.frostTolerance` et le bloc `evidence.frostSurvival`.
+
+**Valeur proposée** : si la fiche confirme *C. pubescens* (« à vérifier » dans le plan), reprendre le
+dossier gel de la lignée dans [rocoto-canario/sources.md](../rocoto-canario/sources.md)
+(`frostTolerance = light`, grade B) ; si c'est un *C. chinense* ou *baccatum* (plusieurs vendeurs
+appellent « Rocotillo » un petit piment en forme de chapeau), `frostTolerance = none`. Aucune source
+propre à Rocotillo sur le gel.

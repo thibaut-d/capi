@@ -852,7 +852,7 @@ référencées par le parcours Science.)*
 - Capsicum pubescens · 1 · 🌶
 - Le rocoto : lent, frileux de la chaleur, increvable en automne ◇ ✎ · 1 · 🌶
 - Capsicum flexuosum : le piment qui supporte le gel ◇ ✎ · 2 · 🌶
-- Autres espèces rustiques : eximium, cardenasii, chacoense ◇ · 3 · 🌶
+- Autres espèces rustiques : eximium, cardenasii, chacoense ◇ · 3 · 🌶 — *titre à garder pour la recherche, contenu inversé : espèces d'altitude ou de climat sec, aucune observation de gel survécu (relecture 2026-09-19, [frost-tolerance-notes.md](frost-tolerance-notes.md) § 6.4) ; la page explique pourquoi altitude ≠ rusticité*
 - Espèces sauvages de Capsicum · 2 · 🌶
 - Les piments sauvages dans la nature : chiltepin, où et comment ils poussent ◇ · 1 · 🌶
 - Les oiseaux, disperseurs des piments sauvages ◇ · 1 · 🌶
@@ -1009,7 +1009,7 @@ Chaque collection = requête sur les traits et scores de la [structure v2](varie
 | Piments pour mini-hydro de comptoir | `scores.smallContainer ≥ 4` et `plant.heightCm.max ≤ 40` ; intro : « compacts, pas forcément les meilleurs : tout dépend de ce qu'on cherche » |
 | Piments pour automne tardif | `traits.lateSeason ≥ medium` et `traits.coldTolerance ≥ medium` ; intro : « lents, mais ils tiennent en septembre et octobre quand les autres s'arrêtent — rocotos en tête » |
 | Les plus précoces · les plus productifs · les plus faciles · les plus compacts · les plus grands · les plus résistants au froid · les plus décoratifs | tri sur l'axe ou le trait |
-| Piments qui résistent à un gel léger | `traits.frostTolerance ∈ {light, moderate}` — flexuosum, certains pubescens, eximium ; intro : « rustique ≠ tropical » *(trait à ajouter)* |
+| Piments qui résistent à un gel léger | `evidence.frostSurvival.grade ∈ {A, B}`, tri grade puis `minObservedC` — aujourd'hui flexuosum (A, −5 à −12 °C répliqués, −22 °C une fois), la lignée rocoto / manzano (B, une nuit de gel léger) et chiltepin (B, repart de la souche) ; eximium, cardenasii, chacoense, tovarii en sortent (aucune observation) ; intro : « rustique ≠ tropical d'altitude », « une nuit ≠ un hiver » ; chaque carte montre grade, minimum observé, « repart de la souche » et la réserve ([frost-tolerance-notes.md](frost-tolerance-notes.md)) — jamais une liste écrite à la main, jamais un −15 °C déduit d'une pépinière |
 | Doux et fruités · agrumes · tropicaux · sucrés · fumés · à manger frais | `taste.aromas.tags ∋ …` ; `taste.uses.tags ∋ fresh` |
 | Doux · modérés · forts · très forts · superhots | tranches de `chili.scovilleShu` ♨ : doux < 2 500 · modérés 2 500–30 000 · forts 30 000–100 000 · très forts 100 000–1 000 000 · superhots ≥ 1 000 000 (seuil d'usage, pas une norme : voir « Qu'est-ce qu'un superhot ? ») |
 | Superhots compacts pour étagère LED ♨ | `chili.scovilleShu.range.min ≥ 1 000 000` et `scores.smallContainer ≥ 3` et `traits.pruningTolerance ≥ medium`, tri `taste` ; intro : « le Reaper reste la référence, mais d'autres tiennent mieux sous 30 cm » — c'est le « Top 5 superhots » des fiches brouillon, calculé au lieu d'être écrit |
@@ -1122,10 +1122,12 @@ Naga · Infinity · Red Savina (record 1994–2007) · Armageddon F1 · Komodo D
 
 **Capsicum frutescens** : Jindungo · Limon Chile · Short Yellow Tabasco · Sili-a-top.
 
-**Capsicum pubescens** : Rocoto (Canario, de Seda, Mini Red, Montúfar, Orange CAP 867, Turbo Pube).
+**Capsicum pubescens** : Rocoto (Canario, de Seda, Mini Red, Montúfar, Orange CAP 867, Turbo Pube, Manzano — la forme mexicaine, sous laquelle les gelées sont documentées).
 
-**Espèces sauvages et rustiques** : Capsicum flexuosum (accessions à sourcer) · Capsicum eximium ·
-Capsicum cardenasii · Capsicum chacoense · Capsicum praetermissum · Capsicum tovarii · Putapario
-(chacoense) · Chiltepin (annuum var. glabriusculum).
+**Espèces sauvages et rustiques** : Capsicum flexuosum (accessions à sourcer ; seule espèce rustique
+documentée, grade A) · Capsicum eximium · Capsicum cardenasii · Capsicum chacoense · Capsicum praetermissum ·
+Capsicum tovarii · Putapario (chacoense) · Chiltepin (annuum var. glabriusculum ; repart de la souche) ·
+Rocopica (cardenasii × pubescens, Fatalii, à vérifier). Hors flexuosum, rocoto et chiltepin, « rustique » est
+une étiquette du backlog, pas une preuve : voir [frost-tolerance-notes.md](frost-tolerance-notes.md) § 8.
 
 Retiré : « Habanero Mix » (mélange de graines, pas une variété).

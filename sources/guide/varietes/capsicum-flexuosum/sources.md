@@ -42,3 +42,31 @@ Publications remontées par le propriétaire ; DOI résolus via CrossRef, notice
 - [Pepperfriends — *Capsicum flexuosum* (fiche 002, Alto Paraná, Paraguay, PI631154/GRIF15020)](https://www.pepperfriends.org/dbpf/capsicum-flexuosum_002.asp) — association Pepperfriends, italien ★★★
   · Droits : **inspiration seule** (© Pepperfriends)
   · Ce qu'on y prend : 2n = 24 ; graines noires très dures, germination lente (15-30 jours), **préférer 18-25 °C plutôt que 25-30 °C** ; plantule lente mais robuste ; fruits de 5-10 mm, vert olive → orange → rouge ; parthénocarpie possible en plante isolée, meilleure nouaison avec plusieurs plants (pollinisation croisée) ; plante de 80-100 × 40-60 cm avec rejets racinaires ; « résistance au gel exceptionnelle », **−20 °C rapporté en Finlande** — témoignage à garder séparé des données expérimentales, et protéger l'hiver reste conseillé.
+
+## Axe « gel » (`FROST_SURVIVAL`, 2026-09-19)
+
+Synthèse dans [frost-tolerance-notes.md](../../../../docs/content/frost-tolerance-notes.md), observations dans
+[frost-tolerance-evidence.json](../../../../docs/content/frost-tolerance-evidence.json) (identifiants `obs-*`), fiche source complète, une entrée
+par URL, dans [Résister à un gel léger — sources.md](../../07-temperature-humidite-et-climat/resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment/sources.md). Ci-dessous : ce qui concerne cette
+fiche, avec la valeur proposée pour `traits.frostTolerance` et le bloc `evidence.frostSurvival`.
+
+**Valeur proposée** : `frostTolerance = hardy` (nouveau niveau, notes § 1), `minC = -10` (réplicable),
+`perennial = true` ; `evidence.frostSurvival` : grade **A**, `minObservedC = -22`,
+`reliableRangeC = [-5, -12]`, `regrowthFromBase = true`, réserve : « lignée, âge, sol sec, abri ; un
+plant sur 22 sous −20 °C ». Observations `obs-flex-*` (16). Résumé des preuves directes :
+
+| Où, quand | Conditions | Minimum | Issue |
+| --- | --- | --- | --- |
+| Oberursel (Hesse), 2020-21 — [Hot-Pain](https://chiliforum.hot-pain.de/threads/wie-winterhart-ist-c-flexuosum-das-experiment.34346/) | massif surélevé 25 cm sous sapin, peu de neige, aucune protection | < −20 °C, 4 jours (« −22 °C ») | 1 survivant sur 22, repousse du collet ; Kiwi58 : 2 morts sur 2 |
+| Hesse, 2019-20 — Hot-Pain | pots abrités sous conifère, pots emboîtés dans l'eau | doux, non mesuré | la plupart survivent, repoussent par la base |
+| Allemagne, nov. 2018 — Hot-Pain (Bluesman) | serre non chauffée | −5 °C | vivant, autres variétés mortes |
+| Île de Vancouver, 2019-21 — [OSPB (M. Hunter)](https://opensourceplantbreeding.org/forum/index.php?topic=451.0) | serre non chauffée, sol sec | −10 °C | 6 sur 6, deux hivers, repousse des racines |
+| Vérone, deux hivers — Dal Zovo (seconde main, [Hot-Pain](https://chiliforum.hot-pain.de/threads/wie-winterhart-ist-c-flexuosum-das-experiment.34346/), [Il Manifesto](https://ilmanifesto.it/luomo-che-coltiva-i-peperoni) non relu) | pots dehors | −12 / −13 °C | survie |
+| Aquitaine, 2021-22 — [FJ Power (Vinci)](https://fjpower.forumgratuit.org/t12946-capsicum-flexuosum) | pleine terre, sans protection | non mesuré | « sans encombre », redémarré |
+| Illinois, nov. 2021 — [Gardening Forums](https://www.gardening-forums.com/threads/wild-peppers-very-cold-tolerant-and-hardy.23681/) | pleine terre | −2 °C | vivant, fruits récoltables |
+
+Affirmations (grade C, à citer comme telles) : [Cicada Seeds](https://cicadaseeds.ca/products/cold-hardy-chili-pepper-seeds-capsicum-01802) −15 °C / zone 7, jeunes plants qui meurent au sol et repartent des racines ; [Small Island Seed Co « February Fire »](https://www.smallislandseedco.com/product-page/cold-hardy-chili-pepper-seeds-capsicum-flexuosum-aka-february-fire) −12 à −15 °C, caduque, feuilles perdues en mars, auto-infertile (deux plants), germination 4-10 semaines ; [HR Seeds](https://www.hrseeds.com/product-page/hardy-chili-pepper-capsicum-flexuosum) −9 °C, germination jusqu'à un an ; [Scirpidiella's Plants (Pologne)](https://unusualediblesandtheirwildrelatives.blogspot.com/2018/02/hardy-chili-capsicum-flexuosum.html) −10 à −15 °C ; Saveurs Vivaces −15 °C et Pepperfriends « −20 °C en Finlande » (déjà ci-dessus) ; [Fatalii Seeds (Monteiro Lobato)](https://fataliiseeds.net/product/capsicum-flexuosum/) « unique cold tolerance » sans chiffre.
+
+Écologie (grade D) : [Barboza et al. 2022 (Plazi)](https://tb.plazi.org/GgServer/html/7BFABB1DD1DF04964EE34D810FD8D1E3), CC BY 4.0 — Misiones et Corrientes, Paraguay oriental, Brésil (MG, PR, RS, SC, SP) ; sous-bois et lisières de forêts, dont la forêt ombrophile mixte à araucarias ; 30-1 300 m ; fleurit presque toute l'année ; « pimenta-braba », « cumbari ». La [forêt ombrophile mixte](https://pt.wikipedia.org/wiki/Floresta_ombr%C3%B3fila_mista) (CC BY-SA) a des hivers froids à gelées, neige occasionnelle et températures négatives.
+
+Points de fiche : caduque, repart du collet, lignée variable (8 origines chez Anfänger2013, « des différences de rusticité »), jeunes plants plus fragiles, sol sec et abri de pluie dans tous les succès ; hybridation baccatum × flexuosum possible en mère baccatum ([Hot-Pain, projet hybrides](https://chiliforum.hot-pain.de/threads/c-flexuosum-x-c-pubescens-c-flexuosum-x-c-baccatum-begrenzt-winterharte-chili.33258/page-11)), rocoto × flexuosum échoué.

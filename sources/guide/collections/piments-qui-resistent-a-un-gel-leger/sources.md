@@ -1,0 +1,30 @@
+# Sources — Piments qui résistent à un gel léger
+
+Collection calculée sur les preuves de l'axe `FROST_SURVIVAL` (2026-09-19) :
+[frost-tolerance-notes.md](../../../../docs/content/frost-tolerance-notes.md) (synthèse, grades,
+valeurs de `traits.frostTolerance` par fiche) et
+[frost-tolerance-evidence.json](../../../../docs/content/frost-tolerance-evidence.json) (39
+observations, 47 sources, 8 dossiers variétés). La fiche source complète, une entrée par URL, est
+dans [Résister à un gel léger — sources.md](../../07-temperature-humidite-et-climat/resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment/sources.md).
+
+Requête proposée : `evidence.frostSurvival.grade ∈ {A, B}`, tri par grade puis `minObservedC`.
+Aujourd'hui, elle renvoie :
+
+| Fiche | Grade | Minimum observé | Ce que ça veut dire |
+| --- | --- | --- | --- |
+| [capsicum-flexuosum](../../varietes/capsicum-flexuosum/sources.md) | A | −22 °C (1 sur 22) ; −5 à −12 °C répliqués | vivace caduque de pleine terre, repart du collet ; selon la lignée, l'âge et le sol |
+| [rocoto-canario](../../varietes/rocoto-canario/sources.md) et la lignée rocoto / [manzano](../../varietes/rocoto-manzano/sources.md) | B | −2 °C, une nuit | une nuit de gel passe, pas un hiver ; sa force est le froid non gélif |
+| [chiltepin](../../varietes/chiltepin/sources.md) | B | −7 °C (souche), −4 °C (une nuit, feuillage perdu) | le feuillage gèle, la souche repart si le sol ne gèle pas |
+
+Sortent de la collection malgré le plan initial (grade D, aucune observation) :
+[capsicum-eximium](../../varietes/capsicum-eximium/sources.md),
+[capsicum-cardenasii](../../varietes/capsicum-cardenasii/sources.md),
+[rocopica](../../varietes/rocopica/sources.md), [putapario](../../varietes/putapario/sources.md)
+(*C. chacoense*), [capsicum-tovarii](../../varietes/capsicum-tovarii/sources.md). Faux amis :
+[siberian-indoor-pepper](../../varietes/siberian-indoor-pepper/sources.md), Bulgarian Carrot.
+
+Intro attendue : « rustique ≠ tropical d'altitude » et « une nuit ≠ un hiver » ; chaque carte montre le
+grade, le minimum observé, « repart de la souche » et la réserve ; jamais une liste écrite à la main,
+jamais un −15 °C déduit d'une pépinière. Référence de lecture : un piment cultivé meurt dès 0 °C
+([SDSU Extension](https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables),
+[Sandia Seed](https://www.sandiaseed.com/blogs/news/can-peppers-withstand-a-light-frost)).
