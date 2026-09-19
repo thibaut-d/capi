@@ -353,7 +353,7 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   comptez plus long » ; si l'obtenteur sélectionne sous tunnel en zone 5 (Dorset Naga, Welsh
   Dragon), la fiche le dit comme un atout pour les zones 5, 6, 8. Référentiel des lieux :
   [breeders-geography.json](breeders-geography.json), lecture dans
-  [breeders-geography-notes.md](breeders-geography-notes.md). `unknown` autorisé et affiché.
+  [breeders-geography-notes.md](breeders-geography-notes.md). `unknown` autorisé et affiché. Pré-remplissage du backlog dans [variety-selected-at.json](variety-selected-at.json) (176 variétés : 24 « breeder », 100 « terroir », 52 « unknown »).
 - **`lineage`** : `family` (slug partagé), `role` `parent` ou `variant`, `differs` (ce qui
   change : couleur, taille…). Les fiches d'une même famille partagent leur culture ; l'écran
   propose « les autres couleurs » et le comparateur les rapproche. Le validateur exige exactement
