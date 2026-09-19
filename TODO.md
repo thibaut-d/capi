@@ -31,39 +31,65 @@ détails sont des projections.
 - Réponse honnête : `aliases[]` et `forms[]` indexés ; nom inconnu → « pas dans le catalogue » +
   fiches les plus proches ; jamais de fiche vide ou inventée.
 
+**Ordre imposé** ([AGENTS.md](AGENTS.md) § 1) : UX → architecture de l'information → design →
+technique. Le schéma Zod vient en dernier et exécute un design de données validé.
+
 **Étapes.**
 1. [ ] Relire [variety-card-structure.md](docs/content/variety-card-structure.md) v3 avec le
-   propriétaire ; trancher les questions ouvertes ci-dessous.
-2. [ ] Écrire le schéma Zod `packages/content/schemas/variety.ts` (tronc commun + bloc `chili` +
-   `market` + `forms` + `aliases` + `highlights`) et `content/suppliers.json` (référentiel des
-   semenciers : id, nom, pays, type producteur/revendeur/marketplace, `groupId`, zones
-   d'expédition, URL du catalogue, date de dernière lecture) — à partir de `sources/guide/varietes/sources.md` et de
-   [seed-bestsellers.json](docs/content/seed-bestsellers.json).
-3. [ ] Écrire le validateur : `tier` calculé et vérifié, `proprietary ⇒ breeder`, un `parent` par
+   propriétaire.
+2. [ ] **Design des données utiles à l'utilisateur** — un document court,
+   `docs/content/variety-data-design.md`, avant tout schéma :
+   - les **questions** que se pose chaque lecteur devant une variété (l'enfant : « c'est fort ?
+     c'est bon ? ça pousse chez moi ? » ; l'expert : « quelle espèce, quel SHU mesuré, stable ou
+     pas, qui la vend, d'où vient le chiffre ? ») ;
+   - pour chaque question, **l'information qui y répond**, sa forme (score, valeur, picto,
+     microphrase, liste), son **niveau** (carte / fiche longue / détails) et son **usage**
+     (affichage, recherche, filtre, comparaison, verdict du moteur, honnêteté sur la provenance) ;
+   - ce qui est **saisi**, ce qui est **calculé** (score de force depuis le SHU, niveau
+     courant/spécialité depuis les fournisseurs, hauteur avec taille), ce qui est **cité** ;
+   - trois **exemples réels remplis à la main** (Carolina Reaper, Rawit, Psychedelic Black Pearl)
+     tels qu'ils s'afficheraient aux trois niveaux — texte et pictos, pas de JSON ;
+   - la liste des champs de la structure v3 **sans usage utilisateur identifié** : ils sortent du
+     modèle.
+3. [ ] **Architecture de l'information** : ordre et regroupement des sections aux trois niveaux,
+   ce qui est visible d'emblée et ce qui est replié, les mots employés (vocabulaire des deux
+   lecteurs, i18n), les liens entre fiches (lignée, formes, alias) et vers le guide.
+4. [ ] **Maquettes** des trois niveaux (Figma ou captures Playwright) : carte dans une liste, fiche
+   longue au défilement, un bloc de détails ouvert ; vérification par le propriétaire avec les deux
+   lecteurs. Les maquettes précèdent le schéma.
+5. [ ] Échelle **force sur 5 ← SHU** (bornes, pas de 0,5) et règle du **niveau courant /
+   spécialité / rare**, écrites dans `crops/chili.json` en langage clair avant d'être codées.
+6. [ ] Seulement alors : schéma Zod `packages/content/schemas/variety.ts` (tronc commun + bloc
+   `chili` + `market` + `forms` + `aliases` + `highlights`) et `content/suppliers.json`
+   (référentiel des semenciers : id, nom, pays, type producteur/revendeur/marketplace, `groupId`,
+   zones d'expédition, URL du catalogue, date de dernière lecture) — à partir de
+   `sources/guide/varietes/sources.md` et de [seed-bestsellers.json](docs/content/seed-bestsellers.json).
+   La structure v3 est amendée dans le même commit si le design l'a fait bouger.
+7. [ ] Validateur : `tier` calculé et vérifié (producteurs + revendeurs à catalogue propre,
+   dédoublonnés par `groupId`, jamais les marketplaces), `proprietary ⇒ breeder`, un `parent` par
    `lineage.family`, `variant ⇒ differs`, ids de `suppliers` existants, `evidence` cohérent,
    avertissement pour un score sans `why`.
-4. [ ] Définir la projection **carte** (fonction pure dans `packages/domain`, testée) et la
-   projection **détails** ; le comparateur et les listes ne lisent que la carte.
-5. [ ] Maquettes des trois niveaux (Figma ou captures Playwright) : carte dans une liste, fiche
-   longue au défilement, un bloc de détails ouvert. Vérifier la lisibilité par les deux lecteurs
-   (enfant dyslexique, adulte expert).
-6. [ ] Mettre à jour le [prompt de recherche](docs/content/prompts/variety-research.md) pour qu'il
+8. [ ] Projections **carte** et **détails** (fonctions pures dans `packages/domain`, testées) ; le
+   comparateur et les listes ne lisent que la carte.
+9. [ ] Mettre à jour le [prompt de recherche](docs/content/prompts/variety-research.md) pour qu'il
    produise directement le JSON v3 (traits universels, `market`, `forms`, `aliases`) et le
    [prompt de fiche visuelle](docs/content/prompts/variety-visual-card.md) pour la carte.
-7. [ ] Convertir cinq fiches pilotes de familles différentes (Carolina Reaper, Aji Charapita,
-   Rocoto Turbo Pube, Black Pearl + Psychedelic Black Pearl, Rawit) et faire passer
-   `npm run validate:content`.
-8. [ ] Écrire la recherche : index sur `name`, `aliases`, `forms[].name`, tolérant aux accents et
-   aux fautes ; réponse « pas dans le catalogue » avec les plus proches ; tests sur vingt requêtes
-   réelles (noms vendeurs, fautes, synonymes).
+10. [ ] Cinq fiches pilotes de familles différentes (Carolina Reaper, Aji Charapita, Rocoto Turbo
+    Pube, Black Pearl + Psychedelic Black Pearl, Rawit), `npm run validate:content` qui passe, rendu
+    vérifié par capture.
+11. [ ] Recherche : index sur `name`, `aliases`, `forms[].name`, tolérant aux accents et aux
+    fautes ; réponse « pas dans le catalogue » avec les plus proches ; tests sur vingt requêtes
+    réelles (noms vendeurs, fautes, synonymes).
 
-**Livrables.** Schéma Zod + validateur + tests ; `content/suppliers.json` ; cinq fiches pilotes ;
-maquettes des trois niveaux ; prompts mis à jour ; structure v3 amendée si la pratique l'exige.
+**Livrables.** `variety-data-design.md` (questions → informations → niveaux → usages, trois
+exemples remplis) ; maquettes des trois niveaux ; échelle SHU → force et règle du niveau ; schéma
+Zod + validateur + tests ; `content/suppliers.json` ; cinq fiches pilotes ; prompts mis à jour ;
+structure v3 amendée si le design l'exige.
 
 **Questions ouvertes.**
 - ~~Seuils du niveau `tier` : qui compte dans « ≥ 3 semenciers » ?~~ **Tranché le 2026-09-19 :
   producteurs et revendeurs à catalogue propre, jamais les places de marché ; un groupe à
-  plusieurs enseignes compte une fois (`groupId` dans `suppliers.json`).** À faire dans l'étape 3 :
+  plusieurs enseignes compte une fois (`groupId` dans `suppliers.json`).** À faire dans l'étape 7 :
   le validateur ignore les entrées `marketplace` et dédoublonne par `groupId`.
 - Les piments obscurs connus mais exclus : une liste `excluded.json` (nom, raison) pour que la
   recherche puisse répondre « connu, non listé : introuvable dans le commerce » plutôt que
@@ -72,7 +98,7 @@ maquettes des trois niveaux ; prompts mis à jour ; structure v3 amendée si la 
   les populations, avec `stability = f1` ; ou une mention « ne se ressème pas » dans la carte ?
 - ~~Force en SHU ou en score sur 5 sur la carte ?~~ **Tranché le 2026-09-19 : score sur 5,
   normalisé depuis le SHU par une échelle unique dans `crops/chili.json` ; le SHU va dans les
-  détails pour le lecteur averti.** À faire dans l'étape 2 : écrire l'échelle (bornes SHU → 1 à 5
+  détails pour le lecteur averti.** À faire dans l'étape 5 : écrire l'échelle (bornes SHU → 1 à 5
   par pas de 0,5) et la faire vérifier par le validateur.
 
 ---

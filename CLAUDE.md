@@ -1,0 +1,18 @@
+# CLAUDE.md — spécificités Claude Code
+
+Lis d'abord [AGENTS.md](AGENTS.md) : la méthode, l'autorité des documents et la règle **penser
+utilisateur (UX → architecture de l'information → design) avant technique**. Ce fichier n'ajoute
+que ce qui est propre à Claude Code sur ce dépôt.
+
+- Windows 11, PowerShell ; le Bash Git est disponible pour les scripts POSIX courts. Les longs
+  heredocs passent mal dans l'outil Bash : écrire le script dans `tmp/` puis l'exécuter.
+- Pas encore de scaffold applicatif : le dépôt contient `docs/`, `sources/`, `ideas/`, `scripts/`.
+  Node 22 pour les scripts `.mjs`, Python 3 pour les manipulations de texte.
+- Sources web : ouvrir chaque URL avec WebFetch avant de la citer ; noter les 403/404 dans la
+  section « tentés sans succès » du `sources.md` concerné plutôt que de deviner.
+- Mémoire de session : les décisions du propriétaire vont dans le document d'autorité concerné le
+  jour même (voir AGENTS.md § 2), pas seulement dans la mémoire de l'agent.
+- Sessions parallèles fréquentes : `git status` avant de commiter, `git add` explicite de ses
+  fichiers, jamais `git add -A`.
+- Skills superpowers : brainstorming → spec → plan par feature ; pour un chantier de contenu ou de
+  modèle, le « brainstorming » commence par les questions utilisateur, jamais par le schéma.
