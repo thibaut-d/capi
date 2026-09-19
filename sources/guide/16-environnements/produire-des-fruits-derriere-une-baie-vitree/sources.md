@@ -1,6 +1,6 @@
 # Sources — Produire des fruits derrière une baie vitrée (axe `WINDOW_NATURAL_LIGHT_PRODUCTION`)
 
-Recherche du 2026-09-19 : 97 URL (83 relues, 14 non) sur la **production de fruits derrière une fenêtre ou une baie
+Recherche du 2026-09-19 : 97 URL de la liste initiale (83 relues, 14 non) + 14 sources trouvées lors d'une troisième passe (§ 8) sur la **production de fruits derrière une fenêtre ou une baie
 vitrée ordinaire, sans éclairage artificiel**. Synthèse et règles dans
 [window-production-notes.md](../../../../docs/content/window-production-notes.md) ; observations
 structurées dans [window-production-evidence.json](../../../../docs/content/window-production-evidence.json)
@@ -764,3 +764,111 @@ expérimenté) y recommande les mêmes compactes. « Limón » chinense chez mph
   · F-N-G-M : sans objet
   · LED : sans objet
   · Limites : **hors sujet** pour cet axe ; conservé pour l'identité des génotypes Bonita / Ori
+
+## 8. Sources trouvées lors de la troisième passe (hors liste initiale, 2026-09-19)
+
+Cherchées pour fermer des questions ouvertes : nouaison des Apache en fenêtre nord, éclairage du
+cellier de Tampere, contre-exemples orphelins (Kashmiri Mirch, Panamanian, Rocoto M1), témoignages
+francophones, seuils de lumière pour la nouaison.
+
+- [2beers Saison 2020 — page 4](https://chili-pepper.de/threads/2beers-saison-2020-die-vorstellung-beginnt.1283/page-4) — forum · HatchChileFestival (Munich) · 7 mars 2020 · allemand ★★
+  · Relue : oui — `obs-apache-north-window-munich`
+  · Cultivars : **Apache ×3 hivernées sur rebord de fenêtre NORD : « die den ganzen Winter über auf den Fensterbrettern gehabt. Zu blühen angefangen haben die vor ca. 4 Wochen … fruchteln auch schon »** (tout l'hiver sur les rebords, en fleur depuis ≈ 4 semaines, nouent déjà) ; Habanero Orange hivernés en fleur depuis ≈ 2 semaines ; var. minimum : boutons minuscules
+  · Environnement : fenêtre nord, lumière réfléchie par les immeubles, aucune lumière artificielle
+  · F-N-G-M : F (février) + **N (début mars)** ; G, M non suivis
+  · LED : non
+  · Limites : ferme la question laissée ouverte par la page 3 ; un cultivateur
+
+- [Chilivaari — janvier 2013](https://chilivaari.blogspot.com/2013/01/) — blog · Chilivaari, Tampere · 2013 · finnois ★★
+  · Relue : oui — `obs-rocoto-peru-tampere-2012`
+  · Cultivars : Rocoto Peru « viihtyy varaston kylmässä varastohuoneessa » (se plaît dans le cellier froid), fruits verts et rouges, pas de floraison ; **Aji Cristal sous des « työmaalamppujen » (lampes de chantier) dans le cellier**
+  · Environnement : cellier < 20 °C avec fenêtre, **lampes de chantier présentes en janvier 2013** — alors que le 25 décembre 2012 le blog écrivait « isot ikkunat, mutta ei minkäänlaista keinovaloa »
+  · F-N-G-M : G + M en janvier, mais éclairage partiel possible
+  · LED : oui (lampes de chantier) à partir de janvier au moins
+  · Limites : la maturation de janvier-février du Rocoto Peru n'est plus une preuve « lumière naturelle seule » ; celle jusqu'à Noël l'est explicitement
+
+- [Kashmiri Mirch](https://chiliforum.hot-pain.de/threads/kashmiri-mirch.26355/) — forum · Anfänger2013, Günter, Cloudybay, Philipp_Haecki · 2015 · allemand ★★
+  · Relue : oui — `obs-kashmiri-mirch-south-window-drop`
+  · Cultivars : **Kashmiri Mirch — Anfänger2013 : « Trotz perfekter Bestäubung vertrocknen viele Blüten und setzen nicht an », en intérieur derrière des fenêtres sud** ; Günter : « nur Blütenabwurf, kein Fruchtansatz » en serre au départ, fructifie dehors ; Cloudybay : 10 fruits en 7 L sur balcon au soleil du matin seulement ; Philipp_Haecki : semis sous tubes puis fenêtre à partir de fin février
+  · Environnement : fenêtres sud, serre, balcon
+  · F-N-G-M : F sans N (négatif)
+  · LED : mixte
+  · Limites : c'est LA source du contre-exemple Kashmiri Mirch ; cycle très long (6-9 mois)
+
+- [Welche Chilipflanze für die Fensterbank ?](https://chiliforum.hot-pain.de/threads/welche-chilipflanze-fuer-die-fensterbank.6481/) — forum · DieWalze, stefan1333, Habbi Metal · nov.-déc. 2010 · allemand
+  · Relue : oui
+  · Cultivars : recommandations (annuum pour fenêtre ordinaire ; chinense seulement sud / sud-ouest ; Sibirischer Paprika « sans lumière artificielle ») ; un semis de décembre sur fenêtre sud-ouest annoncé comme donnant des « recht dünn Spargeln »
+  · Environnement : fenêtres
+  · F-N-G-M : aucune réussite documentée
+  · LED : non (refusée par le demandeur)
+  · Limites : grade D
+
+- [Fensterbank-Chilis](https://green-24.de/forum/fensterbank-chilis-t7336.html) — forum jardinage · inconnu · s.d. · allemand ★
+  · Relue : oui — `obs-riot-east-window-green24`
+  · Cultivars : **Riot — fenêtre EST de cuisine, plante hivernée, ≈ 40 fruits sur deux plantes en une saison**, « perfekt für die Fensterbank geeignet weil sie schön klein bleiben » ; jeunes plants sur fenêtre ouest ; pollinisation au coton-tige tous les 1-2 jours
+  · Environnement : fenêtres est et ouest
+  · F-N-G-M : F + N + G + M (mois non dits)
+  · LED : « recommandée » en général, non utilisée pour ce cas semble-t-il
+  · Limites : anonyme, saison imprécise
+
+- [Sammlung : Rocotos die indoor Früchte bilden](https://chiliforum.hot-pain.de/threads/sammlung-rocotos-die-indoor-fruechte-bilden-rocotos-die-keine-nachtabkuehlung-benoetigen.25361/) — forum · collectif · s.d. · allemand ★★
+  · Relue : oui — `obs-rocoto-san-isidro-indoor-window`, `obs-rocotos-no-set-indoor`
+  · Cultivars : nouent en intérieur — **San Isidro (« waren die ersten 20 Früchte schon indoor dran »)**, Rocoto de Seda, CAP 1492, Vasco-Strain (mûri en 3 L), Pi 614001 (rarement) ; **ne nouent pas — Rote Riesen #57, Marlene SLP (« eindeutig nicht für den Indooranbau geeignet »), Manzano Rojo**
+  · Environnement : intérieur (fenêtre ou lampe non toujours précisé)
+  · F-N-G-M : N par génotype
+  · LED : mixte
+  · Limites : documente le phénomène « un génotype noue, l'autre pas » (le « M1 / M2 » du brief) sur d'autres noms
+
+- [Rocoto-Test : Südfenster versus Kunstlicht — page 2](https://chiliforum.hot-pain.de/threads/rocoto-test-suedfenster-vers-kunstlicht.37996/page-2) — forum · Hexenfeuer · 2020 · allemand ★★
+  · Relue : oui — `obs-rocoto-gelber-riese-south-window-test`
+  · Cultivars : Rocoto Gelber Riese ×2 (fenêtre sud vs lampe) + Pico Mucho ; semis novembre 2019 ; en octobre 2020 **la plante de fenêtre a des fruits plus gros et est plus avancée que celle sous lampe** ; ≈ 50 % des fruits mûrissent ; « Kunstlicht ist nicht notwendig, wenn man früh genug anfängt »
+  · Environnement : fenêtre sud « fraîche » ; séjour extérieur estival non précisé (page 1 à lire)
+  · F-N-G-M : F + N + G + M partiel
+  · LED : comparaison
+  · Limites : l'auteur abandonne les rocotos ; une saison
+
+- [Piment en hiver](https://www.aujardin.org/viewtopic.php?t=115800) — forum · pfff777, Pic Saint-Loup · s.d. · français ★
+  · Relue : oui — `obs-pic-saint-loup-south-window-january`
+  · Cultivars : non précisé — **« sur ma fenetre plein sud en pot ,en interieur temperature maison 18dgré, j'ai eu des piments jusqu' a janvier »**, puis « resté vert sans fleurs » jusqu'en mai dehors
+  · Environnement : fenêtre plein sud, 18 °C, Hérault
+  · F-N-G-M : G + M jusqu'en janvier (fruits noués avant) ; pas de N hivernal
+  · LED : non
+  · Limites : première observation française ; variété inconnue
+
+- [Piments font des fleurs, pas de fruits](https://www.aujardin.org/viewtopic.php?start=&t=158869) — forum · abcd (Alsace), Christianne · s.d. · français ★
+  · Relue : oui — `obs-alsace-trinidad-flower-drop`
+  · Cultivars : Trinidad (chinense) en pots, appartement sans balcon, « plein soleil derrière la fenêtre », > 30 °C le jour l'été, chauffage au sol ; **des centaines de fleurs, toutes tombées** ; causes évoquées : engrais, plantes trop petites, lumière, chaleur
+  · Environnement : fenêtre, été
+  · F-N-G-M : F sans N (négatif)
+  · LED : non
+  · Limites : contre-exemple français, chaleur derrière vitre
+
+- [Piments en pots l'hiver](https://www.jardins-du-nord.fr/viewtopic.php?t=4191) — forum · auroreg (Hainaut) · octobre 2011 · français
+  · Relue : oui
+  · Cultivars : un plant rentré avec des fruits verts, « je vais faire comme si de rien était » — intention seulement, aucun résultat ; un autre membre hiverne sous lampe en cave
+  · F-N-G-M : rien · LED : non · Limites : sans valeur probante
+
+- [Far-red light-enhanced apical dominance stimulates flower and fruit abortion in sweet pepper](https://pmc.ncbi.nlm.nih.gov/articles/PMC11142340/) — article · Chen, Marcelis, Offringa, Kohlen, Heuvelink (Wageningen) · 2024 · *Plant Physiology* 195(2) 924 · [DOI 10.1093/plphys/kiae088](https://doi.org/10.1093/plphys/kiae088) ★★★
+  · Relue : oui — `obs-chen-2024-far-red-abortion`
+  · Cultivars : poivron
+  · Environnement : LED 122-195 µmol·m⁻²·s⁻¹ ± rouge lointain 52-64 µmol
+  · F-N-G-M : « flower and fruit abortion can reach up to 70% to 80% » ; le rouge lointain renforce la dominance apicale (auxine) et l'avortement par compétition pour les assimilats
+  · LED : oui (essai)
+  · Limites : grade E ; hypothèse pour la fenêtre : lumière réfléchie ou filtrée par des feuillages = enrichie en rouge lointain
+
+- [Challenges and solutions in hand pollination for hybrid pepper seed production: a review](https://pubmed.ncbi.nlm.nih.gov/42029760/) — revue · Gyalai, Kedves, Kedves, Kónya, Kovács (Szeged) · 2026 · *Planta* 263(6) · [DOI 10.1007/s00425-026-05012-z](https://doi.org/10.1007/s00425-026-05012-z) ★★★
+  · Relue : oui (résumé via PubMed) — `obs-gyalai-2026-review`
+  · Cultivars : C. annuum
+  · Environnement : revue des stress (température > 32 °C, intensité et spectre lumineux, humidité)
+  · F-N-G-M : « Reduced assimilate availability (source-sink competition) and the hormonal dominance of developing fruits further intensify abortion, in protected cultivation potentially leading to cyclic fruit-set patterns »
+  · LED : sans objet
+  · Limites : grade E ; explique la nouaison cyclique d'une plante rentrée chargée
+
+- [Abortion of reproductive organs in sweet pepper: a review](https://www.researchgate.net/publication/40851698_Abortion_of_reproductive_organs_in_sweet_pepper_Capsicum_annuum_L_A_review) — revue · Wubs, Heuvelink, Marcelis · 2009 · *J. Hortic. Sci. Biotechnol.* 84(5) 467-475
+  · Relue : non (référence connue, à ouvrir via la revue)
+  · Limites : grade E ; la revue de référence sur l'avortement des fleurs et fruits du poivron (lumière, température, charge en fruits)
+
+- [Causes of flower bud abortion](https://gpnmag.com/article/causes-of-flower-bud-abortion/) — presse professionnelle · Greenhouse Product News · s.d. · anglais
+  · Relue : non — **HTTP 403** ; extrait du moteur de recherche seulement : « low-light induced flower bud abortion only occurs under a low daily light integral (for example, less than 6 mol·m–2·d–1) and thus, only occurs during the winter »
+  · Limites : ordre de grandeur pour cultures ornementales de serre, à confirmer avant de citer ; grade E
+
