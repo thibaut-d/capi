@@ -64,7 +64,7 @@ const slugify = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/₃/g
 function varietyKey(title) {
   const head = title.split(/[—–\-:/(|]/)[0].replace(/^(fiche|infographie|guide)\s+(du|de la|de|d')\s+piment\s+/i, '').trim();
   const k = slugify(head);
-  const aliases = { 'aji-chaparita': 'aji-charapita', 'carolna-reaper': 'carolina-reaper', 'quickfire-f1': 'quickfire', 'thai-compact': 'thai-hot-compact', 'thai-hot': 'thai-hot', 'habanero-mellow': 'habanero-mellow', 'piment-xxxxx-xxxxx': '_gabarit-vide' };
+  const aliases = { 'aji-chaparita': 'aji-charapita', 'carolna-reaper': 'carolina-reaper', 'quickfire-f1': 'quickfire', 'thai-compact': 'thai-hot-compact', 'thai-hot': 'thai-hot', 'habanero-mellow': 'habanero-mellow', 'piment-xxxxx-xxxxx': '_gabarit-vide', 'bulgarian-hot-wax': 'hungarian-hot-wax' /* erreur de nom sur trois fiches ChatGPT, confirmée par le propriétaire le 2026-09-19 */ };
   return aliases[k] || k || '_sans-nom';
 }
 

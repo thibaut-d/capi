@@ -55,5 +55,8 @@ chiffres divergent surtout sur le piquant (1 000 à 15 000 SHU selon la source) 
 60-100 cm (pas compact — la fiche brouillon a raison) ; piquant 5 000-15 000 SHU (Wikipédia descend à
 1 000) ; le trait « nuits fraîches » est documenté par deux semenciers de climat frais (Maine) et un
 essai (RHS) mais sous abri ou en situation abritée, jamais « plein champ nu » — même statut que Nigel's
-Outdoors. **Le dossier `bulgarian-hot-wax` désigne très probablement la même variété** : aucune variété
-distincte de ce nom n'a été trouvée chez un semencier (voir ce dossier).
+Outdoors. **Les trois fiches brouillon titrées « Bulgarian Hot Wax » sont des fiches de cette variété** :
+erreur de nom sur les images ChatGPT, confirmée par le propriétaire le 2026-09-19 (aucune variété de ce
+nom chez un semencier ni dans une encyclopédie). Elles ont été rangées ici (alias dans
+`scripts/sort-draft-cards.mjs`) ; leurs messages — « fiable en extérieur et pour les étés variables », « la
+taille améliore la production », goût simple 3/5 — s'ajoutent à ceux de la fiche d'origine.

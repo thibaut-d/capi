@@ -15,7 +15,7 @@ final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `d
   ravageurs, fleurs, variétés, planches anciennes). Restes : 7 variétés rares sans source
   (aji-minas-gerais, aji-pineapple, aji-russian-yellow, apricot-apple, guindilla-amarilla, inferno,
   putapario, thai-hot-compact ; alma-paprika et westlandia sourcés le 2026-09-19, bulgarian-hot-wax
-  identifié comme doublon probable de hungarian-hot-wax) ; pages
+  fusionné dans hungarian-hot-wax — erreur de nom des fiches, confirmée) ; pages
   sans photo libre : œdème, tiges violettes, chute des fleurs, carence en phosphore, anthracnose ;
   sites toujours inaccessibles aux agents : Haifa, Kew POWO, Pepperlovers, Chilli Seed Bank, MIGRO,
   Bugwood (NC), forums thehotpepper.

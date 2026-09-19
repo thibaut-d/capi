@@ -782,7 +782,7 @@ fiches variété du catalogue enrichies sont listées ci-dessous avec le nombre 
 | Fiche | Sources | Précocité sourcée | Réputation « frais » : qui le dit | Réserve |
 | --- | --- | --- | --- | --- |
 | **hungarian-hot-wax** | 1 → 8 | 58-72 j jaune, 83 j rouge (Johnny's, Fedco, Urban Farmer) | RHS AGM 2006 reconfirmé 2023 (serre non chauffée) ; Johnny's (souche pour climat frais et humide) ; Fedco (« noue par temps frais ») ; Kokopelli (« surtout en climat frais ») | sous abri ou situation abritée ; 60-100 cm |
-| **bulgarian-hot-wax** | 0 → note | — | — | **aucune variété de ce nom trouvée : doublon probable de Hungarian Hot Wax** |
+| ~~bulgarian-hot-wax~~ | fusionné | — | — | **erreur de nom confirmée par le propriétaire : les 3 fiches sont des Hungarian Hot Wax, dossier fusionné** |
 | **de-bresse** | 1 → 5 | plantation fin mai → récolte fin août-sept. en Bresse (office de tourisme) ; 100-130 j du semis (Semailles) | plein champ bressan depuis le XVIᵉ (Wikipédia) ; Kokopelli « climats chauds et frais » | fruit 4-6 cm (Kokopelli) ou 10-12 cm (Semailles) ; une fiche le dit *frutescens* (erreur) |
 | **bulgarian-carrot** | 1 → 4 | 66-68 j (Renee's, Fedco) | Fedco (Maine), Frosty Garden (Alaska) | Renee's : nuits > 13 °C ; Kokopelli : abri en climat frais |
 | **gabi-hot-wax** | 1 → 2 | ≈ 75 j (pepperseeds.eu) | deux vendeurs : « productif même dehors par temps frais » | gros fruits, 1,5 × Hungarian |
@@ -817,7 +817,7 @@ précédente (« Réussir le piment en climat frais », « Saison courte »).
 
 ### C. Ce qui contredit les fiches brouillon
 
-1. **Bulgarian Hot Wax** n'existe pas comme variété documentée → doublon de Hungarian Hot Wax.
+1. **Bulgarian Hot Wax** n'existe pas : erreur de nom sur trois fiches ChatGPT, confirmée par le propriétaire → fusionnées dans `hungarian-hot-wax` (alias `bulgarian-hot-wax → hungarian-hot-wax` dans `scripts/sort-draft-cards.mjs`).
 2. **Alma Paprika** « bonne tenue en climat frais » : aucune source ; c'est un paprika doux mi-saison (80 j).
 3. **Cascabella** « très précoce » : Kokopelli dit mi-saison et conseille la serre en climat frais.
 4. **Canoncito** « 10 °C minimum » : non retrouvé.

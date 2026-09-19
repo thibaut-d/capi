@@ -160,7 +160,8 @@ nuits > 13 °C), **Hot Portugal** (70 j, « excellent pour les climats frais »,
 zone 4), **Koral** (obtenteur PNOS, Pologne ; 60 j chez Impecta, Suède), **Gabi Hot Wax** (75 j, deux
 vendeurs « productif dehors par temps frais »). Ce qui ne tient pas : Alma Paprika et Cascabella
 (« climat frais » et « très précoce » des fiches brouillon sans source, mi-saison chez Sandia et
-Kokopelli) ; **Bulgarian Hot Wax** n'est pas une variété documentée (doublon de Hungarian Hot Wax).
+Kokopelli) ; **Bulgarian Hot Wax** n'existe pas — erreur de nom de trois fiches, confirmée par le propriétaire, dossier
+fusionné dans Hungarian Hot Wax.
 Réserve générale : même la RHS prime ces variétés **sous abri non chauffé** et les conseille dehors « en
 situation abritée » — « fiable en extérieur » veut dire extérieur abrité. Candidates hors catalogue :
 Apache, Hot Thai, Fuego (AGM), Nigel's Outdoors, Early Green Jalapeño, Black Hungarian, Lemon Drop,
