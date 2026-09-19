@@ -34,3 +34,10 @@ Voir aussi « Variétés des Andes et du Pacifique » dans `../sources.md`.
   · **Licence : CC BY-SA 4.0** (réutilisable avec attribution)
   · Usage : fruits mûrs (fiche variété). Catégorie Commons « Capsicum baccatum var. pendulum 'Ají amarillo' »
     (10 fichiers : marché de Lamas, pâte en bocal, fruit coupé) pour des alternatives.
+
+## Lecture des radars INIA (2026-09-19)
+
+Page 93, accession « Ají amarillo 17-ICA », radar lu en image : dulce ≈ 7, frutal ≈ 6, pimiento ≈ 5,
+manzana et hierba ≈ 4,5, maracuyá ≈ 4, cítrico / tomate / acidez ≈ 3, orégano ≈ 3,5. Le « fruité
+doux » péruvien est d'abord **sucré** ; 800 SHU frais sur cette accession. Observation
+`obs-taste-aji-amarillo-inia` : descripteurs `sweet`, `fruity`, `vegetal`.

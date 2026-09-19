@@ -10,7 +10,8 @@
 // Règles (copie exécutable de taste-reputation-evidence.json › rules) :
 //   grade  A = un signal O ou S · B = ≥ 2 éditeurs indépendants positifs · C = 1 · D = V seulement · E = rien
 //   score  base = meilleur signal positif (O,S,P → 4 ; E,G → 3 ; V → 2) ; +1 si ≥ 3 éditeurs indépendants
-//          positifs ; −1 par éditeur indépendant négatif ; borné [1,5] ; ≤ 3 si grade C ou D ; null si E
+//          positifs ; −1 par éditeur indépendant négatif ; borné [1,5] ; ≤ 3 si grade C ou D ; null si E ;
+//          ≤ 4 si grade ≠ A (un 5 exige O ou S) ; aucun positif mais un négatif indépendant → 1
 //   label  5 Exceptionnel · 4 Très bon · 3 Bon · 2 Correct · 1 Pour le piquant
 //   caveat obligatoire si grade ≤ B ou un seul éditeur indépendant
 
@@ -85,15 +86,19 @@ function derive(cultivarId, obs) {
   else if (nPos >= 2) grade = 'B';
   else if (nPos === 1) grade = 'C';
   else if (positive.length) grade = 'D';
+  else if (nNeg >= 2) grade = 'B';        // aucun avis positif, mais des avis négatifs indépendants : noté 1
+  else if (nNeg === 1) grade = 'C';
   else grade = 'E';
 
   let score = null;
-  if (grade !== 'E') {
+  if (!positive.length && nNeg) score = 1;
+  else if (grade !== 'E') {
     score = Math.max(...positive.map((o) => BASE[o.signal]));
     if (nPos >= 3) score += 1;
     score -= nNeg;
     score = Math.max(1, Math.min(5, score));
     if (grade === 'C' || grade === 'D') score = Math.min(score, 3);   // une source unique ne fait jamais un 4
+    if (grade !== 'A') score = Math.min(score, 4);                    // un 5 exige un signal officiel ou sensoriel
   }
 
   const descriptors = [...new Set(usable.flatMap((o) => o.descriptors || []))];
@@ -106,19 +111,21 @@ function derive(cultivarId, obs) {
   let caveat = null;
   if (grade === 'E') caveat = 'aucune source indépendante lue : non noté';
   else if (grade === 'D') caveat = 'seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine';
+  else if (grade === 'C' && !positive.length) caveat = `un seul avis indépendant, négatif (${[...publishers(indepNeg)][0]})`;
   else if (grade === 'C') caveat = `une seule source indépendante (${[...publishers(indepPos)][0]}) ; pas de panel ni d'appellation`;
   else if (grade === 'B') caveat = `${nPos} sources indépendantes concordantes, pas de panel ni d'appellation`;
   else if (nPos === 1) caveat = `un seul éditeur indépendant (${[...publishers(indepPos)][0]}), même s'il est de premier rang`;
-  if (indepNeg.length) caveat = `${caveat ? caveat + ' ; ' : ''}avis négatif : ${[...publishers(indepNeg)].join(', ')}`;
+  if (indepNeg.length && positive.length) caveat = `${caveat ? caveat + ' ; ' : ''}avis négatif : ${[...publishers(indepNeg)].join(', ')}`;
 
   const missing = [];
   if (!hasStrong) missing.push('signal O ou S');
-  if (nPos < 3 && score !== null && score < 5) missing.push(`${3 - nPos} éditeur(s) indépendant(s) de plus pour +1`);
+  if (nPos < 3 && score !== null && score < 5 && positive.length) missing.push(`${3 - nPos} éditeur(s) indépendant(s) de plus pour +1`);
+  if (!hasStrong && nPos >= 3 && score === 4) missing.push('un signal O ou S pour 5');
   if (!descriptors.length) missing.push('descripteurs aromatiques');
 
   return {
-    cultivarId, grade, score, label: score ? LABELS[score] : null,
-    why: score ? `${score} — ${LABELS[score]} · ${whyParts.join(' · ')}` : 'non noté',
+    cultivarId, grade, score, label: score ? LABELS[score] : null, signals,
+    why: score ? `${score} — ${LABELS[score]} · ${whyParts.length ? whyParts.join(' · ') : 'avis négatif seulement (' + [...publishers(indepNeg)].join(', ') + ')'}` : 'non noté',
     caveat, descriptors, independentPublishers: nPos, negativePublishers: nNeg,
     observations: usable.map((o) => o.id), missing,
   };

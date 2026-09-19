@@ -32,3 +32,12 @@ Voir aussi « Variétés des Andes et du Pacifique » dans `../sources.md`.
 ## Images
 - Aucune photo libre trouvée sous « Aji limo » sur Commons (2026-09-19 ; la recherche renvoie la planche
   Jacquin 1776 de *C. chinense*, domaine public, utilisable en illustration d'espèce). À produire par Codex.
+
+## Lecture des radars INIA (2026-09-19)
+
+Page 107 du livre INIA/UPCH 2016 (`../quispe-2016-ajies-nativos-peruanos.pdf`), radar lu en image :
+accession « Ají limo 20-ICA » (rouge) — pimiento ≈ 6, hierba ≈ 6, orégano ≈ 4,5, tomate ≈ 4,5,
+dulce ≈ 4, frutal ≈ 4, **cítrico ≈ 2,5**. Le panel entraîné ne retrouve pas l'agrume que les
+vendeurs annoncent sur la forme jaune (Fatalii « intense citrusy aroma ») : la fiche doit dire
+« selon la forme », et le descripteur `citrus` reste porté par Wikipédia ES et le vendeur, pas par
+la mesure. Observation `obs-taste-aji-limo-inia` mise à jour (descripteurs `vegetal`, `herbal`).

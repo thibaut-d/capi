@@ -43,3 +43,11 @@ pas *chinense*** (voir aussi « Variétés des Andes et du Pacifique » dans `..
     vitamine C 156 mg/100 g ; **5 100 SHU frais / 22 700 séché** (338,6 µg/g de capsaïcinoïdes — bien
     en dessous des 30 000-50 000 SHU des fiches brouillon) ; profil sensoriel (radar) p. 120-121 ;
     accession « Charapita rojo » p. 122-123.
+
+## Lecture des radars INIA (2026-09-19)
+
+Page 121, accession « Charapita amarillo 26-Pucallpa », radar lu en image : **manzana ≈ 7**,
+frutal ≈ 5, hierba ≈ 5, cítrico ≈ 4,5, maracuyá ≈ 4, orégano ≈ 3,5, dulce et tomate ≈ 1,5 — pomme
+verte plus qu'agrume, très peu sucré. Page 123, « Charapita rojo » : profil plus plat (frutal ≈ 5,
+le reste 3-4,5). Observation `obs-taste-aji-charapita-inia` : descripteurs `apple`, `fruity`,
+`vegetal`, `citrus`.

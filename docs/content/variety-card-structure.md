@@ -151,8 +151,9 @@ preuves par un script, avec un **grade** (état de la documentation, A-E) et une
   [taste-scores.json](taste-scores.json) ; le validateur refusera une fiche dont le score diffère.
 - **Calcul** : grade A si un signal O ou S, B si deux éditeurs indépendants, C si un seul, D si
   vendeurs seuls, E sinon ; base 4 (O, S, P), 3 (E, G), 2 (V) ; +1 à partir de trois éditeurs
-  indépendants ; −1 par avis négatif indépendant ; plafond 3 si C ou D ; **pas de score si E**,
-  l'écran dit « non noté » — jamais un 3 par défaut. Détail dans
+  indépendants ; −1 par avis négatif indépendant ; plafond 3 si C ou D ; plafond 4 si le grade
+  n'est pas A (un 5 exige un cahier des charges ou un panel) ; avis négatif seul → 1 ; **pas de
+  score si E**, l'écran dit « non noté » — jamais un 3 par défaut. Détail dans
   [taste-reputation-notes.md](taste-reputation-notes.md) § 4.
 - **Ancres** : quelques variétés de référence ont un score attendu fixé par décision datée ; le
   script échoue si une ancre bouge.
@@ -231,6 +232,7 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
     "droughtTolerance": { "level": "low" },                                               // low | medium | high — « peu d'arrosage »
     "waterloggingTolerance": { "level": "low", "why": { "fr": "…" } },                    // low | medium | high — sol lourd, argileux, pot qui reste trempé ; optionnel, absent si rien ne le prouve
     "lowFertilityTolerance": { "level": "medium", "why": { "fr": "…" } },                 // low | medium | high — sol pauvre, jamais d'engrais, petit volume ; optionnel, absent si rien ne le prouve
+    "saltTolerance":    { "level": "medium", "maxEcDsM": 3, "why": { "fr": "…" } },        // low | medium | high — eau dure ou salée ; seuil d'EC de l'eau d'arrosage en dS/m ; optionnel, absent si rien ne le prouve
     "lateSeason":       { "level": "medium" },                                            // low | medium | high — continue de mûrir en automne frais (rocotos : high)
     "diseaseResistance": { "tags": ["tmv"], "note": { "fr": "Résistant au TMV" } },       // optionnel ; tags : tmv, tswv, phytophthora, bacterialSpot, nematodes
     "perennial":        { "value": true }                                                  // peut vivre plusieurs années
@@ -421,7 +423,7 @@ produit avec des nuits fraîches (rocoto = `high`). Les valeurs par fiche et leu
 le grade, le minimum observé et la réserve. Les traits
 `droughtTolerance`, `lateSeason`, `frostTolerance` et `diseaseResistance` alimentent les collections
 « peu d'arrosage », « automne tardif » et « résistants » du [plan du guide](guide-plan.md).
-`waterloggingTolerance` et `lowFertilityTolerance` complètent la grille des **axes de résistance**
+`waterloggingTolerance`, `lowFertilityTolerance` et `saltTolerance` complètent la grille des **axes de résistance**
 de la page « Les piments increvables : qui résiste à quoi ? » : une variété est tolérante *à quelque
 chose*, jamais « résistante » en général — il n'existe pas de score global de robustesse, et un
 niveau n'est renseigné que si une observation ou une publication le soutient (une jauge « sécheresse

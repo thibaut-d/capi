@@ -74,3 +74,26 @@ Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../
 Règles : jamais « produit en hiver » à partir d'une recommandation de vendeur ; « fruits mûrs en décembre » ≠ nouaison hivernale ; une fenêtre est un budget lumineux (orientation, heures de soleil direct, latitude, saison) — le verdict est celui du moteur pour le setup de l'utilisateur, la preuve ci-dessus est ce qu'il a le droit d'afficher comme « observé ».
 
 <!-- window-production:end -->
+
+## Axe « réputation gustative » (2026-09-19)
+
+Entrée dans `docs/content/taste-reputation-evidence.json` : un avis indépendant positif, un avis de
+catégorie négatif qui la nomme, une encyclopédie neutre → score dérivé **2 C « Correct »**, ancre
+proposée (la note du propriétaire « goût correct » dans le plan v1.8 n'est pas une source).
+
+### Guides et articles
+- [Black Pearl Pepper](https://www.pepperscale.com/black-pearl-pepper/) — PepperScale, anglais, fiche variété
+  · Droits : **inspiration seule** (© PepperScale)
+  · Pages : « Goût et arômes (fiche variété) », « Les piments increvables : goût des ornementales »
+  · Ce qu'on y prend : « a sweetness here similar to what you get from a ripened red bell pepper »,
+    « lightly citrusy at times », « It has a pleasant flavor that goes beyond neutral or peppery » —
+    présentée comme l'exception parmi les ornementales ; 10 000-30 000 SHU ; AAS 2006.
+- [Black Pearl pepper](https://en.wikipedia.org/wiki/Black_Pearl_pepper) — Wikipédia, anglais, encyclopédie
+  · Droits : **réutilisable** (CC BY-SA 4.0)
+  · Ce qu'on y prend : USDA-ARS (Griesbach & Stommel), AAS 2006 ; « though technically edible (the
+    flavor has a citrus undertone with a slow burn) … it is considered an ornamental plant » ;
+    10 000-30 000 SHU ; 35-45 cm.
+- [Hot peppers: edible and ornamental!](https://icl.coop/hot-peppers-edible-ornamental/) — Illinois Country Living, L. A. Jackson, 2014, anglais, article
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : les ornementales « were bred more for looks than taste », Black Pearl citée
+    nommément — le signal négatif de la fiche.

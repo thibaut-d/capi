@@ -34,3 +34,25 @@ Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../
 Règles : jamais « produit en hiver » à partir d'une recommandation de vendeur ; « fruits mûrs en décembre » ≠ nouaison hivernale ; une fenêtre est un budget lumineux (orientation, heures de soleil direct, latitude, saison) — le verdict est celui du moteur pour le setup de l'utilisateur, la preuve ci-dessus est ce qu'il a le droit d'afficher comme « observé ».
 
 <!-- window-production:end -->
+
+## Axe « réputation gustative » (2026-09-19)
+
+Entrée dans `docs/content/taste-reputation-evidence.json` comme **signal négatif** : la seule source indépendante lue dit que le goût est secondaire (score dérivé 1 C, ancre proposée).
+
+### Guides et articles
+- [Numex Twilight Peppers: A beautiful ornamental with a salty taste](https://spicyexchange.com/peppers/numex-twilight/) — Spicy Exchange, anglais, fiche variété (2023)
+  · Droits : **inspiration seule** (© Spicy Exchange, Singer Consulting LLC)
+  · Pages : « Goût et arômes (fiche variété) », « Les piments increvables : goût des ornementales »
+  · Ce qu'on y prend : « The flavor is surprisingly salty at first taste, and then you'll notice a
+    bright and bitter flavor » ; « not the most flavorful, but its moderate heat and stunning colors
+    make up for it » ; « cultivated as ornamental peppers, not edible peppers » ; 30 000-50 000 SHU ;
+    créée à NMSU (préfixe NuMex).
+- ['NuMex Twilight' Ornamental Pepper](https://texassuperstar.com/numex-twilight-ornamental-pepper/) — Texas Superstar (Texas A&M AgriLife), anglais, fiche de plante recommandée
+  · Droits : **inspiration seule** (© 2023)
+  · Pages : « Culture (fiche variété) », collections petits pots / décoratifs
+  · Ce qu'on y prend : « a hot ornamental pepper », violet → jaune → orange → rouge, « suitable for
+    growing in pots or containers », « hot, edible peppers » ; aucune phrase sur le goût.
+- Contexte de catégorie : [Hot peppers: edible and ornamental!](https://icl.coop/hot-peppers-edible-ornamental/) — Illinois Country Living, L. A. Jackson, 2014 (inspiration seule) : les ornementales sont « bred more for looks than taste » (cite Explosive Ember et Black Pearl, pas Twilight).
+
+### Sources tentées sans succès
+- Fiche NMSU / Chile Pepper Institute de la variété : non cherchée dans cette passe (à faire pour l'obtenteur et l'année).

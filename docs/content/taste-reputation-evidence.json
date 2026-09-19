@@ -1,6 +1,8 @@
 {
   "axis": "TASTE_REPUTATION",
-  "title": { "fr": "Intérêt gustatif : ce que des sources indépendantes disent du goût d'une variété" },
+  "title": {
+    "fr": "Intérêt gustatif : ce que des sources indépendantes disent du goût d'une variété"
+  },
   "version": 1,
   "updated": "2026-09-19",
   "status": "exploratory",
@@ -17,146 +19,1613 @@
     "polarity : + = la source dit que le goût est un motif de culture · 0 = la source décrit sans juger, ou parle d'un autre matériel sous le même nom · − = la source dit que le goût est ordinaire ou secondaire (« cultivé pour la couleur », « pour le piquant seulement »).",
     "descriptors : tags du vocabulaire fermé aromaTag (variety-card-structure.md § 4.2), traduits depuis la source par la table de taste-reputation-notes.md § 3 ; jamais un mot libre.",
     "grade = état de la documentation, même échelle que les autres axes : A = au moins un signal O ou S · B = au moins deux sources indépendantes positives d'éditeurs distincts · C = une seule source indépendante positive · D = signaux V seulement · E = rien, ou brouillons seuls.",
-    "score (dérivé, jamais saisi) : base = meilleur signal positif (O, S, P → 4 ; E, G → 3 ; V → 2) ; +1 si au moins trois éditeurs indépendants positifs distincts ; −1 par éditeur indépendant de polarité − ; borné à [1, 5] ; plafond 3 si grade C ou D (une source indépendante unique ne fait jamais un 4) ; pas de score si grade E (« non noté »).",
+    "score (dérivé, jamais saisi) : base = meilleur signal positif (O, S, P → 4 ; E, G → 3 ; V → 2) ; +1 si au moins trois éditeurs indépendants positifs distincts ; −1 par éditeur indépendant de polarité − ; borné à [1, 5] ; plafond 3 si grade C ou D (une source indépendante unique ne fait jamais un 4) ; plafond 4 si grade ≠ A (un 5 exige un cahier des charges ou un panel) ; pas de score si grade E (« non noté ») ; une variété sans source positive mais avec au moins un avis négatif indépendant est notée 1 (grade C ou B selon le nombre d éditeurs).",
     "label (dérivé) : 5 Exceptionnel · 4 Très bon · 3 Bon · 2 Correct · 1 Pour le piquant.",
     "caveat (dérivé, obligatoire si grade ≤ B ou si un seul éditeur indépendant porte le score) : dit ce qui manque, s'affiche avec le score, jamais séparément.",
     "Les ancres (anchors) fixent le score attendu de variétés de référence ; le script échoue si une ancre bouge. Une ancre ne se change que par décision datée du propriétaire.",
     "verified = la page a été ouverte et lue à la date reviewedOn par un agent de ce dépôt ; une URL vue seulement dans un extrait de moteur de recherche n'entre pas ici."
   ],
   "enums": {
-    "signal": ["O", "S", "P", "E", "G", "V", "D"],
-    "polarity": ["+", "0", "-"],
-    "grade": ["A", "B", "C", "D", "E"],
-    "sourceType": ["official", "paper", "book", "heritage", "encyclopedia", "institution", "editorial", "blog", "forum", "seedVendor", "press", "draft"]
+    "signal": [
+      "O",
+      "S",
+      "P",
+      "E",
+      "G",
+      "V",
+      "D"
+    ],
+    "polarity": [
+      "+",
+      "0",
+      "-"
+    ],
+    "grade": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "sourceType": [
+      "official",
+      "paper",
+      "book",
+      "heritage",
+      "encyclopedia",
+      "institution",
+      "editorial",
+      "blog",
+      "forum",
+      "seedVendor",
+      "press",
+      "draft"
+    ]
   },
   "anchors": [
-    { "cultivarId": "aji-charapita", "expectedScore": 5, "decided": "2026-09-19", "why": "panel INIA + Arche du goût + étude : le cas d'école du goût avant le piquant" },
-    { "cultivarId": "espelette-gorria", "expectedScore": 4, "decided": "2026-09-19", "why": "AOP avec description organoleptique + Arche du goût : deux éditeurs indépendants ; passera à 5 quand un troisième (Wikipédia EN « sweet, fruity, berry-like », lu par une autre session) sera entré comme observation — l'ancre sera alors relevée par décision datée" },
-    { "cultivarId": "habanero-orange", "expectedScore": 4, "decided": "2026-09-19", "why": "DO du Yucatán + rôle culinaire ; un seul éditeur indépendant de plus manque pour 5" },
-    { "cultivarId": "jimmy-nardello", "expectedScore": 4, "decided": "2026-09-19", "why": "Arche du goût + un site éditorial ; pas de panel" },
-    { "cultivarId": "diavolicchio-calabrese", "expectedScore": 3, "decided": "2026-09-19", "why": "deux sites éditoriaux, aucun signal patrimonial lu, nom collectif à cadrer" }
+    {
+      "cultivarId": "aji-charapita",
+      "expectedScore": 5,
+      "decided": "2026-09-19",
+      "why": "panel INIA + Arche du goût + étude : le cas d'école du goût avant le piquant"
+    },
+    {
+      "cultivarId": "espelette-gorria",
+      "expectedScore": 5,
+      "decided": "2026-09-19",
+      "why": "AOP avec description organoleptique + Arche du goût + Wikipédia : trois éditeurs indépendants et un signal O — relevée de 4 à 5 le 2026-09-19 quand la troisième source a été lue"
+    },
+    {
+      "cultivarId": "habanero-orange",
+      "expectedScore": 4,
+      "decided": "2026-09-19",
+      "why": "DO du Yucatán + rôle culinaire ; un seul éditeur indépendant de plus manque pour 5"
+    },
+    {
+      "cultivarId": "jimmy-nardello",
+      "expectedScore": 4,
+      "decided": "2026-09-19",
+      "why": "Arche du goût + un site éditorial ; pas de panel"
+    },
+    {
+      "cultivarId": "diavolicchio-calabrese",
+      "expectedScore": 3,
+      "decided": "2026-09-19",
+      "why": "deux sites éditoriaux, aucun signal patrimonial lu, nom collectif à cadrer"
+    },
+    {
+      "cultivarId": "black-pearl",
+      "expectedScore": 2,
+      "decided": "2026-09-19",
+      "proposed": true,
+      "why": "un site spécialisé positif, un avis de catégorie négatif nommément : « correct » — proposée par l agent, à confirmer par le propriétaire (sa propre note « goût correct » n est pas une source)"
+    },
+    {
+      "cultivarId": "numex-twilight",
+      "expectedScore": 1,
+      "decided": "2026-09-19",
+      "proposed": true,
+      "why": "ornementale NMSU, seul avis indépendant négatif (« salty … bitter … not the most flavorful ») — ancre du 1, proposée"
+    }
   ],
   "sources": [
-    { "id": "ark-jimmy-nardello", "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/jimmy-nardellos-sweet-italian-frying-pepper/", "type": "heritage", "publisher": "Slow Food Foundation (Ark of Taste)", "rights": "réutilisable sans modification, non commercial, citer la source", "sellsSeeds": false },
-    { "id": "ark-datil", "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/datil-pepper/", "type": "heritage", "publisher": "Slow Food Foundation (Ark of Taste)", "rights": "réutilisable sans modification, non commercial, citer la source", "sellsSeeds": false },
-    { "id": "ark-fish-pepper", "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/fish-pepper/", "type": "heritage", "publisher": "Slow Food Foundation (Ark of Taste)", "rights": "réutilisable sans modification, non commercial, citer la source", "sellsSeeds": false },
-    { "id": "ark-espelette", "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/farmers-espelette-chilli/", "type": "heritage", "publisher": "Slow Food Foundation (Ark of Taste)", "rights": "réutilisable sans modification, non commercial, citer la source", "sellsSeeds": false },
-    { "id": "ark-aleppo", "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/aleppo-chili-pepper/", "type": "heritage", "publisher": "Slow Food Foundation (Ark of Taste)", "rights": "réutilisable sans modification, non commercial, citer la source", "sellsSeeds": false },
-    { "id": "ark-charapita", "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/charapita-pepper/", "type": "heritage", "publisher": "Slow Food Foundation (Ark of Taste)", "rights": "réutilisable sans modification, non commercial, citer la source", "sellsSeeds": false },
-    { "id": "ark-cumari", "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/cumari-chili/", "type": "heritage", "publisher": "Slow Food Foundation (Ark of Taste)", "rights": "réutilisable sans modification, non commercial, citer la source", "sellsSeeds": false },
-    { "id": "ark-malagueta", "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/malagueta-chili-pepper/", "type": "heritage", "publisher": "Slow Food Foundation (Ark of Taste)", "rights": "réutilisable sans modification, non commercial, citer la source", "sellsSeeds": false },
-    { "id": "ark-chiltepin", "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/chiltepin/", "type": "heritage", "publisher": "Slow Food Foundation (Ark of Taste)", "rights": "réutilisable sans modification, non commercial, citer la source", "sellsSeeds": false },
-    { "id": "eurlex-espelette", "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:52013XC0227(02)", "type": "official", "publisher": "EUR-Lex (document unique AOP)", "rights": "réutilisable, mention de la source", "sellsSeeds": false },
-    { "id": "eurlex-herbon", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52009XC1218(07)", "type": "official", "publisher": "EUR-Lex (document unique AOP)", "rights": "réutilisable, mention de la source", "sellsSeeds": false },
-    { "id": "boe-piquillo", "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2008-39163", "type": "official", "publisher": "BOE (documento único DOP)", "rights": "texte officiel, citer", "sellsSeeds": false },
-    { "id": "dof-habanero", "url": "https://dof.gob.mx/nota_detalle.php?codigo=5145315&fecha=04/06/2010", "type": "official", "publisher": "DOF / IMPI (declaración DO)", "rights": "texte officiel, citer", "sellsSeeds": false },
-    { "id": "inia-2016", "url": "https://repositorio.inia.gob.pe/handle/20.500.12955/1039", "type": "book", "publisher": "INIA / Universidad Peruana Cayetano Heredia", "rights": "CC BY 4.0", "sellsSeeds": false, "note": "Quispe Jacobo et al., 2016 : 50 accessions, panel QDA de 12 juges, profils sensoriels en radar, capsaïcinoïdes mesurés" },
-    { "id": "agraria-inia-2016", "url": "https://agraria.pe/noticias/presentan-libro-sobre-ajies-nativos-peruanos-11769", "type": "press", "publisher": "Agraria.pe", "rights": "inspiration seule", "sellsSeeds": false },
-    { "id": "iglesias-2020", "url": "http://dx.doi.org/10.22386/ca.v8i2.295", "type": "paper", "publisher": "Ciencia Amazónica (Iquitos), Universidad Científica del Perú", "rights": "licence non affichée dans le PDF", "sellsSeeds": false },
-    { "id": "embrapa-brs-moema", "url": "https://www.embrapa.br/en/busca-de-solucoes-tecnologicas/-/produto-servico/418/pimenta-brs-moema", "type": "institution", "publisher": "Embrapa Hortaliças", "rights": "tous droits réservés (Lei 9.610)", "sellsSeeds": false },
-    { "id": "embrapa-santos-biquinho", "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1116640/1/PAVALIACAOFISICOQUIMICAESENSORIALDECULTIVARESDEPIMENTA.pdf", "type": "paper", "publisher": "UFSCar / Embrapa (dépôt Alice)", "rights": "licence non affichée", "sellsSeeds": false },
-    { "id": "moa-jamaica-scotch-bonnet", "url": "https://www.moa.gov.jm/sites/default/files/pdfs/Scotch-Bonnet-Production.pdf", "type": "institution", "publisher": "Ministry of Agriculture (Jamaïque) / FAO", "rights": "inspiration seule", "sellsSeeds": false },
-    { "id": "wiki-poblano", "url": "https://en.wikipedia.org/wiki/Poblano", "type": "encyclopedia", "publisher": "Wikipédia", "rights": "CC BY-SA 4.0", "sellsSeeds": false },
-    { "id": "wiki-aleppo", "url": "https://en.wikipedia.org/wiki/Aleppo_pepper", "type": "encyclopedia", "publisher": "Wikipédia", "rights": "CC BY-SA 4.0", "sellsSeeds": false },
-    { "id": "wiki-urfa", "url": "https://en.wikipedia.org/wiki/Urfa_biber", "type": "encyclopedia", "publisher": "Wikipédia", "rights": "CC BY-SA 4.0", "sellsSeeds": false },
-    { "id": "wiki-piquillo", "url": "https://en.wikipedia.org/wiki/Piquillo_pepper", "type": "encyclopedia", "publisher": "Wikipédia", "rights": "CC BY-SA 4.0", "sellsSeeds": false },
-    { "id": "wiki-senise", "url": "https://en.wikipedia.org/wiki/Peperone_di_Senise", "type": "encyclopedia", "publisher": "Wikipédia", "rights": "CC BY-SA 4.0", "sellsSeeds": false },
-    { "id": "wiki-aji-amarillo", "url": "https://en.wikipedia.org/wiki/Aj%C3%AD_amarillo", "type": "encyclopedia", "publisher": "Wikipédia", "rights": "CC BY-SA 4.0", "sellsSeeds": false },
-    { "id": "wiki-lemon-drop", "url": "https://en.wikipedia.org/wiki/Lemon_drop_pepper", "type": "encyclopedia", "publisher": "Wikipédia", "rights": "CC BY-SA 4.0", "sellsSeeds": false },
-    { "id": "wiki-bishops-crown", "url": "https://en.wikipedia.org/wiki/Bishop%27s_crown", "type": "encyclopedia", "publisher": "Wikipédia", "rights": "CC BY-SA 4.0", "sellsSeeds": false },
-    { "id": "wiki-scotch-bonnet", "url": "https://en.wikipedia.org/wiki/Scotch_bonnet", "type": "encyclopedia", "publisher": "Wikipédia", "rights": "CC BY-SA 4.0", "sellsSeeds": false },
-    { "id": "wiki-fatalii", "url": "https://en.wikipedia.org/wiki/Fatalii", "type": "encyclopedia", "publisher": "Wikipédia", "rights": "CC BY-SA 4.0", "sellsSeeds": false },
-    { "id": "wiki-datil", "url": "https://en.wikipedia.org/wiki/Datil_pepper", "type": "encyclopedia", "publisher": "Wikipédia", "rights": "CC BY-SA 4.0", "sellsSeeds": false },
-    { "id": "wiki-habanero", "url": "https://en.wikipedia.org/wiki/Habanero", "type": "encyclopedia", "publisher": "Wikipédia", "rights": "CC BY-SA 4.0", "sellsSeeds": false },
-    { "id": "eswiki-aji-limo", "url": "https://es.wikipedia.org/wiki/Aj%C3%AD_limo", "type": "encyclopedia", "publisher": "Wikipédia", "rights": "CC BY-SA 4.0", "sellsSeeds": false },
-    { "id": "wiki-malagueta", "url": "https://en.wikipedia.org/wiki/Malagueta_pepper", "type": "encyclopedia", "publisher": "Wikipédia", "rights": "CC BY-SA 4.0", "sellsSeeds": false },
-    { "id": "wiki-chiltepin", "url": "https://en.wikipedia.org/wiki/Capsicum_annuum_var._glabriusculum", "type": "encyclopedia", "publisher": "Wikipédia", "rights": "CC BY-SA 4.0", "sellsSeeds": false },
-    { "id": "wiki-pubescens", "url": "https://en.wikipedia.org/wiki/Capsicum_pubescens", "type": "encyclopedia", "publisher": "Wikipédia", "rights": "CC BY-SA 4.0", "sellsSeeds": false },
-    { "id": "pepperscale-jimmy-nardello", "url": "https://www.pepperscale.com/jimmy-nardello-pepper/", "type": "editorial", "publisher": "PepperScale", "rights": "inspiration seule", "sellsSeeds": false },
-    { "id": "pepperscale-chocolate-habanero", "url": "https://www.pepperscale.com/chocolate-habanero/", "type": "editorial", "publisher": "PepperScale", "rights": "inspiration seule", "sellsSeeds": false },
-    { "id": "peppergeek-bahamian-goat", "url": "https://peppergeek.com/bahamian-goat-pepper/", "type": "editorial", "publisher": "Pepper Geek", "rights": "inspiration seule", "sellsSeeds": false },
-    { "id": "peppergeek-sugar-rush-peach", "url": "https://peppergeek.com/sugar-rush-peach-peppers/", "type": "editorial", "publisher": "Pepper Geek", "rights": "inspiration seule", "sellsSeeds": false },
-    { "id": "cpm-calabrian", "url": "https://www.chilipeppermadness.com/chili-pepper-types/calabrian-chili/", "type": "editorial", "publisher": "Chili Pepper Madness", "rights": "inspiration seule", "sellsSeeds": false },
-    { "id": "cpm-trinidad-perfume", "url": "https://www.chilipeppermadness.com/chili-pepper-types/sweet-mild-chili-peppers/trinidad-perfume-chili-peppers/", "type": "editorial", "publisher": "Chili Pepper Madness", "rights": "inspiration seule", "sellsSeeds": false },
-    { "id": "mychilligarden-diavolicchio", "url": "https://mychilligarden.com/diavolicchio-calabrese/", "type": "blog", "publisher": "My Chilli Garden", "rights": "inspiration seule", "sellsSeeds": false },
-    { "id": "seedsavers-12-types", "url": "https://seedsavers.org/12-types-of-peppers-to-grow-in-your-garden/", "type": "seedVendor", "publisher": "Seed Savers Exchange", "rights": "inspiration seule", "sellsSeeds": true },
-    { "id": "cpi-poblano", "url": "https://chilepepperinstitute.ecwid.com/Poblano-p616747130", "type": "seedVendor", "publisher": "Chile Pepper Institute (boutique)", "rights": "inspiration seule", "sellsSeeds": true },
-    { "id": "truelove-aleppo", "url": "https://trueloveseeds.com/products/aleppo-pepper", "type": "seedVendor", "publisher": "Truelove Seeds", "rights": "inspiration seule", "sellsSeeds": true },
-    { "id": "tradewinds-urfa", "url": "https://www.tradewindsfruit.com/capsicum-annuum-urfa-biber-pepper-seeds", "type": "seedVendor", "publisher": "Tradewinds Fruit", "rights": "inspiration seule", "sellsSeeds": true },
-    { "id": "reddragon-urfa", "url": "https://www.reddragonseeds.co.uk/shop/urfa-biber-seeds/", "type": "seedVendor", "publisher": "Red Dragon Seeds", "rights": "inspiration seule", "sellsSeeds": true },
-    { "id": "tradewinds-piquillo", "url": "https://www.tradewindsfruit.com/piquillo-pepper-seeds", "type": "seedVendor", "publisher": "Tradewinds Fruit", "rights": "inspiration seule", "sellsSeeds": true },
-    { "id": "kokopelli-corno-di-toro", "url": "https://kokopelli-semences.com/en/p/corno-di-toro-rosso-sweet-bell-pepper-mid-season-pepper", "type": "seedVendor", "publisher": "Association Kokopelli", "rights": "inspiration seule", "sellsSeeds": true },
-    { "id": "fatalii-aji-amarillo", "url": "https://fataliiseeds.net/product/aji-amarillo/", "type": "seedVendor", "publisher": "Fatalii Seeds", "rights": "inspiration seule", "sellsSeeds": true },
-    { "id": "fatalii-lemon-drop", "url": "https://fataliiseeds.net/product/lemon-drop/", "type": "seedVendor", "publisher": "Fatalii Seeds", "rights": "inspiration seule", "sellsSeeds": true },
-    { "id": "fatalii-bishops-hat", "url": "https://fataliiseeds.net/product/bishops-hat/", "type": "seedVendor", "publisher": "Fatalii Seeds", "rights": "inspiration seule", "sellsSeeds": true },
-    { "id": "fatalii-sugar-rush-peach", "url": "https://fataliiseeds.net/product/sugar-rush-peach/", "type": "seedVendor", "publisher": "Fatalii Seeds", "rights": "inspiration seule", "sellsSeeds": true },
-    { "id": "fatalii-habanero-orange", "url": "https://fataliiseeds.net/product/habanero-orange/", "type": "seedVendor", "publisher": "Fatalii Seeds", "rights": "inspiration seule", "sellsSeeds": true },
-    { "id": "fatalii-habanero-chocolate", "url": "https://fataliiseeds.net/product/habanero-chocolate/", "type": "seedVendor", "publisher": "Fatalii Seeds", "rights": "inspiration seule", "sellsSeeds": true },
-    { "id": "fatalii-scotch-bonnet-safi", "url": "https://fataliiseeds.net/product/scotch-bonnet-safi/", "type": "seedVendor", "publisher": "Fatalii Seeds", "rights": "inspiration seule", "sellsSeeds": true },
-    { "id": "fatalii-cumari-do-para", "url": "https://fataliiseeds.net/product/cumari-do-para/", "type": "seedVendor", "publisher": "Fatalii Seeds", "rights": "inspiration seule", "sellsSeeds": true },
-    { "id": "fatalii-aji-limo-yellow", "url": "https://fataliiseeds.net/product/aji-limo-yellow/", "type": "seedVendor", "publisher": "Fatalii Seeds", "rights": "inspiration seule", "sellsSeeds": true }
+    {
+      "id": "ark-jimmy-nardello",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/jimmy-nardellos-sweet-italian-frying-pepper/",
+      "type": "heritage",
+      "publisher": "Slow Food Foundation (Ark of Taste)",
+      "rights": "réutilisable sans modification, non commercial, citer la source",
+      "sellsSeeds": false
+    },
+    {
+      "id": "ark-datil",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/datil-pepper/",
+      "type": "heritage",
+      "publisher": "Slow Food Foundation (Ark of Taste)",
+      "rights": "réutilisable sans modification, non commercial, citer la source",
+      "sellsSeeds": false
+    },
+    {
+      "id": "ark-fish-pepper",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/fish-pepper/",
+      "type": "heritage",
+      "publisher": "Slow Food Foundation (Ark of Taste)",
+      "rights": "réutilisable sans modification, non commercial, citer la source",
+      "sellsSeeds": false
+    },
+    {
+      "id": "ark-espelette",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/farmers-espelette-chilli/",
+      "type": "heritage",
+      "publisher": "Slow Food Foundation (Ark of Taste)",
+      "rights": "réutilisable sans modification, non commercial, citer la source",
+      "sellsSeeds": false
+    },
+    {
+      "id": "ark-aleppo",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/aleppo-chili-pepper/",
+      "type": "heritage",
+      "publisher": "Slow Food Foundation (Ark of Taste)",
+      "rights": "réutilisable sans modification, non commercial, citer la source",
+      "sellsSeeds": false
+    },
+    {
+      "id": "ark-charapita",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/charapita-pepper/",
+      "type": "heritage",
+      "publisher": "Slow Food Foundation (Ark of Taste)",
+      "rights": "réutilisable sans modification, non commercial, citer la source",
+      "sellsSeeds": false
+    },
+    {
+      "id": "ark-cumari",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/cumari-chili/",
+      "type": "heritage",
+      "publisher": "Slow Food Foundation (Ark of Taste)",
+      "rights": "réutilisable sans modification, non commercial, citer la source",
+      "sellsSeeds": false
+    },
+    {
+      "id": "ark-malagueta",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/malagueta-chili-pepper/",
+      "type": "heritage",
+      "publisher": "Slow Food Foundation (Ark of Taste)",
+      "rights": "réutilisable sans modification, non commercial, citer la source",
+      "sellsSeeds": false
+    },
+    {
+      "id": "ark-chiltepin",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/chiltepin/",
+      "type": "heritage",
+      "publisher": "Slow Food Foundation (Ark of Taste)",
+      "rights": "réutilisable sans modification, non commercial, citer la source",
+      "sellsSeeds": false
+    },
+    {
+      "id": "eurlex-espelette",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:52013XC0227(02)",
+      "type": "official",
+      "publisher": "EUR-Lex (document unique AOP)",
+      "rights": "réutilisable, mention de la source",
+      "sellsSeeds": false
+    },
+    {
+      "id": "eurlex-herbon",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52009XC1218(07)",
+      "type": "official",
+      "publisher": "EUR-Lex (document unique AOP)",
+      "rights": "réutilisable, mention de la source",
+      "sellsSeeds": false
+    },
+    {
+      "id": "boe-piquillo",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2008-39163",
+      "type": "official",
+      "publisher": "BOE (documento único DOP)",
+      "rights": "texte officiel, citer",
+      "sellsSeeds": false
+    },
+    {
+      "id": "dof-habanero",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5145315&fecha=04/06/2010",
+      "type": "official",
+      "publisher": "DOF / IMPI (declaración DO)",
+      "rights": "texte officiel, citer",
+      "sellsSeeds": false
+    },
+    {
+      "id": "inia-2016",
+      "url": "https://repositorio.inia.gob.pe/handle/20.500.12955/1039",
+      "type": "book",
+      "publisher": "INIA / Universidad Peruana Cayetano Heredia",
+      "rights": "CC BY 4.0",
+      "sellsSeeds": false,
+      "note": "Quispe Jacobo et al., 2016 : 50 accessions, panel QDA de 12 juges, profils sensoriels en radar, capsaïcinoïdes mesurés"
+    },
+    {
+      "id": "agraria-inia-2016",
+      "url": "https://agraria.pe/noticias/presentan-libro-sobre-ajies-nativos-peruanos-11769",
+      "type": "press",
+      "publisher": "Agraria.pe",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "iglesias-2020",
+      "url": "http://dx.doi.org/10.22386/ca.v8i2.295",
+      "type": "paper",
+      "publisher": "Ciencia Amazónica (Iquitos), Universidad Científica del Perú",
+      "rights": "licence non affichée dans le PDF",
+      "sellsSeeds": false
+    },
+    {
+      "id": "embrapa-brs-moema",
+      "url": "https://www.embrapa.br/en/busca-de-solucoes-tecnologicas/-/produto-servico/418/pimenta-brs-moema",
+      "type": "institution",
+      "publisher": "Embrapa Hortaliças",
+      "rights": "tous droits réservés (Lei 9.610)",
+      "sellsSeeds": false
+    },
+    {
+      "id": "embrapa-santos-biquinho",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1116640/1/PAVALIACAOFISICOQUIMICAESENSORIALDECULTIVARESDEPIMENTA.pdf",
+      "type": "paper",
+      "publisher": "UFSCar / Embrapa (dépôt Alice)",
+      "rights": "licence non affichée",
+      "sellsSeeds": false
+    },
+    {
+      "id": "moa-jamaica-scotch-bonnet",
+      "url": "https://www.moa.gov.jm/sites/default/files/pdfs/Scotch-Bonnet-Production.pdf",
+      "type": "institution",
+      "publisher": "Ministry of Agriculture (Jamaïque) / FAO",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-poblano",
+      "url": "https://en.wikipedia.org/wiki/Poblano",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-aleppo",
+      "url": "https://en.wikipedia.org/wiki/Aleppo_pepper",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-urfa",
+      "url": "https://en.wikipedia.org/wiki/Urfa_biber",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-piquillo",
+      "url": "https://en.wikipedia.org/wiki/Piquillo_pepper",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-senise",
+      "url": "https://en.wikipedia.org/wiki/Peperone_di_Senise",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-aji-amarillo",
+      "url": "https://en.wikipedia.org/wiki/Aj%C3%AD_amarillo",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-lemon-drop",
+      "url": "https://en.wikipedia.org/wiki/Lemon_drop_pepper",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-bishops-crown",
+      "url": "https://en.wikipedia.org/wiki/Bishop%27s_crown",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-scotch-bonnet",
+      "url": "https://en.wikipedia.org/wiki/Scotch_bonnet",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-fatalii",
+      "url": "https://en.wikipedia.org/wiki/Fatalii",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-datil",
+      "url": "https://en.wikipedia.org/wiki/Datil_pepper",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-habanero",
+      "url": "https://en.wikipedia.org/wiki/Habanero",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "eswiki-aji-limo",
+      "url": "https://es.wikipedia.org/wiki/Aj%C3%AD_limo",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-malagueta",
+      "url": "https://en.wikipedia.org/wiki/Malagueta_pepper",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-chiltepin",
+      "url": "https://en.wikipedia.org/wiki/Capsicum_annuum_var._glabriusculum",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-pubescens",
+      "url": "https://en.wikipedia.org/wiki/Capsicum_pubescens",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "pepperscale-jimmy-nardello",
+      "url": "https://www.pepperscale.com/jimmy-nardello-pepper/",
+      "type": "editorial",
+      "publisher": "PepperScale",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "pepperscale-chocolate-habanero",
+      "url": "https://www.pepperscale.com/chocolate-habanero/",
+      "type": "editorial",
+      "publisher": "PepperScale",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "peppergeek-bahamian-goat",
+      "url": "https://peppergeek.com/bahamian-goat-pepper/",
+      "type": "editorial",
+      "publisher": "Pepper Geek",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "peppergeek-sugar-rush-peach",
+      "url": "https://peppergeek.com/sugar-rush-peach-peppers/",
+      "type": "editorial",
+      "publisher": "Pepper Geek",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "cpm-calabrian",
+      "url": "https://www.chilipeppermadness.com/chili-pepper-types/calabrian-chili/",
+      "type": "editorial",
+      "publisher": "Chili Pepper Madness",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "cpm-trinidad-perfume",
+      "url": "https://www.chilipeppermadness.com/chili-pepper-types/sweet-mild-chili-peppers/trinidad-perfume-chili-peppers/",
+      "type": "editorial",
+      "publisher": "Chili Pepper Madness",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "mychilligarden-diavolicchio",
+      "url": "https://mychilligarden.com/diavolicchio-calabrese/",
+      "type": "blog",
+      "publisher": "My Chilli Garden",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "seedsavers-12-types",
+      "url": "https://seedsavers.org/12-types-of-peppers-to-grow-in-your-garden/",
+      "type": "seedVendor",
+      "publisher": "Seed Savers Exchange",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "cpi-poblano",
+      "url": "https://chilepepperinstitute.ecwid.com/Poblano-p616747130",
+      "type": "seedVendor",
+      "publisher": "Chile Pepper Institute (boutique)",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "truelove-aleppo",
+      "url": "https://trueloveseeds.com/products/aleppo-pepper",
+      "type": "seedVendor",
+      "publisher": "Truelove Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "tradewinds-urfa",
+      "url": "https://www.tradewindsfruit.com/capsicum-annuum-urfa-biber-pepper-seeds",
+      "type": "seedVendor",
+      "publisher": "Tradewinds Fruit",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "reddragon-urfa",
+      "url": "https://www.reddragonseeds.co.uk/shop/urfa-biber-seeds/",
+      "type": "seedVendor",
+      "publisher": "Red Dragon Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "tradewinds-piquillo",
+      "url": "https://www.tradewindsfruit.com/piquillo-pepper-seeds",
+      "type": "seedVendor",
+      "publisher": "Tradewinds Fruit",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "kokopelli-corno-di-toro",
+      "url": "https://kokopelli-semences.com/en/p/corno-di-toro-rosso-sweet-bell-pepper-mid-season-pepper",
+      "type": "seedVendor",
+      "publisher": "Association Kokopelli",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-aji-amarillo",
+      "url": "https://fataliiseeds.net/product/aji-amarillo/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-lemon-drop",
+      "url": "https://fataliiseeds.net/product/lemon-drop/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-bishops-hat",
+      "url": "https://fataliiseeds.net/product/bishops-hat/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-sugar-rush-peach",
+      "url": "https://fataliiseeds.net/product/sugar-rush-peach/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-habanero-orange",
+      "url": "https://fataliiseeds.net/product/habanero-orange/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-habanero-chocolate",
+      "url": "https://fataliiseeds.net/product/habanero-chocolate/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-scotch-bonnet-safi",
+      "url": "https://fataliiseeds.net/product/scotch-bonnet-safi/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-cumari-do-para",
+      "url": "https://fataliiseeds.net/product/cumari-do-para/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "fatalii-aji-limo-yellow",
+      "url": "https://fataliiseeds.net/product/aji-limo-yellow/",
+      "type": "seedVendor",
+      "publisher": "Fatalii Seeds",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "wiki-espelette",
+      "url": "https://en.wikipedia.org/wiki/Espelette_pepper",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-jimmy-nardello",
+      "url": "https://en.wikipedia.org/wiki/Jimmy_Nardello_Pepper",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "wiki-black-pearl",
+      "url": "https://en.wikipedia.org/wiki/Black_Pearl_pepper",
+      "type": "encyclopedia",
+      "publisher": "Wikipédia",
+      "rights": "CC BY-SA 4.0",
+      "sellsSeeds": false
+    },
+    {
+      "id": "pepperscale-black-pearl",
+      "url": "https://www.pepperscale.com/black-pearl-pepper/",
+      "type": "editorial",
+      "publisher": "PepperScale",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "icl-ornamental-peppers",
+      "url": "https://icl.coop/hot-peppers-edible-ornamental/",
+      "type": "press",
+      "publisher": "Illinois Country Living (L. A. Jackson, 2014)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "spicyexchange-numex-twilight",
+      "url": "https://spicyexchange.com/peppers/numex-twilight/",
+      "type": "editorial",
+      "publisher": "Spicy Exchange",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "texassuperstar-numex-twilight",
+      "url": "https://texassuperstar.com/numex-twilight-ornamental-pepper/",
+      "type": "institution",
+      "publisher": "Texas Superstar (Texas A&M AgriLife)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    }
   ],
   "observations": [
-    { "id": "obs-taste-jimmy-nardello-ark", "cultivarId": "jimmy-nardello", "sourceId": "ark-jimmy-nardello", "signal": "P", "polarity": "+", "independent": true, "descriptors": ["sweet", "fruity"], "quote": "an almost uncanny sweet, fruity flavor … when fried this fruity raw flavor becomes perfectly creamy and soft", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-jimmy-nardello-pepperscale", "cultivarId": "jimmy-nardello", "sourceId": "pepperscale-jimmy-nardello", "signal": "E", "polarity": "+", "independent": true, "descriptors": ["sweet", "fruity", "smoky"], "quote": "sweet, fruity, and candy-like with smoky notes that develop when cooked or dried", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-poblano-wiki", "cultivarId": "poblano-ancho", "sourceId": "wiki-poblano", "signal": "P", "polarity": "+", "independent": true, "descriptors": ["earthy"], "quote": "popular in chiles rellenos poblanos … chiles en nogada … mole", "limits": "rôle culinaire établi ; le profil aromatique n'est pas décrit par l'encyclopédie", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-poblano-seedsavers", "cultivarId": "poblano-ancho", "sourceId": "seedsavers-12-types", "signal": "V", "polarity": "+", "independent": false, "descriptors": ["earthy"], "quote": "rich, earthy flavor", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-poblano-cpi", "cultivarId": "poblano-ancho", "sourceId": "cpi-poblano", "signal": "V", "polarity": "0", "independent": false, "descriptors": [], "quote": "thick walls … perfect for stuffing … when they are dried they are called Chile Ancho", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-aleppo-wiki", "cultivarId": "aleppo-halaby", "sourceId": "wiki-aleppo", "signal": "P", "polarity": "+", "independent": true, "descriptors": ["fruity", "cumin", "tomato"], "quote": "fruity and mild, cumin-like undertones … sweetness, roundness and perfume … the third most commonly used spice in Turkish cuisine", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-aleppo-ark", "cultivarId": "aleppo-halaby", "sourceId": "ark-aleppo", "signal": "P", "polarity": "+", "independent": true, "descriptors": ["fruity", "cumin"], "quote": "delicate but very fruity cumin notes", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-aleppo-truelove", "cultivarId": "aleppo-halaby", "sourceId": "truelove-aleppo", "signal": "V", "polarity": "+", "independent": false, "descriptors": ["fruity", "tomato", "cumin"], "quote": "reminiscent of sundried tomatoes and with a hint of cumin", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-urfa-wiki", "cultivarId": "urfa-biber", "sourceId": "wiki-urfa", "signal": "P", "polarity": "+", "independent": true, "descriptors": ["smoky", "raisin", "chocolate"], "quote": "smoky, raisin-like taste … reminiscent of wine, tobacco or chocolate", "limits": "profil obtenu par le séchage-sweating, pas sur fruit frais", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-urfa-tradewinds", "cultivarId": "urfa-biber", "sourceId": "tradewinds-urfa", "signal": "V", "polarity": "+", "independent": false, "descriptors": ["smoky", "sweet"], "quote": "smoky and sweet tangy flavor", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-urfa-reddragon", "cultivarId": "urfa-biber", "sourceId": "reddragon-urfa", "signal": "V", "polarity": "+", "independent": false, "descriptors": ["smoky", "sweet"], "quote": "rich, smoky flavour with a hint of sweetness", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-piquillo-boe", "cultivarId": "piquillo-de-lodosa", "sourceId": "boe-piquillo", "signal": "O", "polarity": "+", "independent": true, "descriptors": ["sweet", "smoky"], "quote": "Color: Rojo fuerte. Sabor dulce. … asados a llama directa, pelados, descorazados", "limits": "l'arrière-goût de grillé vient du procédé DOP, pas du fruit cru", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-piquillo-wiki", "cultivarId": "piquillo-de-lodosa", "sourceId": "wiki-piquillo", "signal": "P", "polarity": "+", "independent": true, "descriptors": ["sweet"], "quote": "sweet taste with little to no heat … commonly stuffed … served as tapas", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-piquillo-tradewinds", "cultivarId": "piquillo-de-lodosa", "sourceId": "tradewinds-piquillo", "signal": "V", "polarity": "+", "independent": false, "descriptors": ["sweet"], "quote": "unique spicy-sweet flavor with low to no heat", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-senise-wiki", "cultivarId": "peperone-di-senise", "sourceId": "wiki-senise", "signal": "P", "polarity": "+", "independent": true, "descriptors": ["sweet"], "quote": "sweet taste … thin flesh and low water content … Since 1996 … protected geographical indication", "limits": "IGP citée par l'encyclopédie ; le disciplinare officiel n'a pas été lu (signal O non attribué)", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-diavolicchio-cpm", "cultivarId": "diavolicchio-calabrese", "sourceId": "cpm-calabrian", "signal": "E", "polarity": "+", "independent": true, "descriptors": ["fruity", "smoky"], "quote": "fruity and smoky taste … amazing, fruity aroma", "limits": "la source parle du « peperoncino calabrese » collectif", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-diavolicchio-mcg", "cultivarId": "diavolicchio-calabrese", "sourceId": "mychilligarden-diavolicchio", "signal": "E", "polarity": "+", "independent": true, "descriptors": ["fruity"], "quote": "a slightly fruity flavor alongside bold heat", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-corno-di-toro-kokopelli", "cultivarId": "corno-di-toro", "sourceId": "kokopelli-corno-di-toro", "signal": "V", "polarity": "+", "independent": false, "descriptors": ["sweet"], "quote": "highly appreciated flavor, perfect for stuffing", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-aji-amarillo-inia", "cultivarId": "aji-amarillo", "sourceId": "inia-2016", "signal": "S", "polarity": "+", "independent": true, "descriptors": ["fruity"], "quote": "al Ají Amarillo (C. baccatum) en el Ají de Gallina … 800 SHU fruto fresco, capsaicinoides en pulpa: trazas", "limits": "profil sensoriel en radar p. 92-93, descripteurs non extractibles en texte ; accession 17-ICA", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-aji-amarillo-wiki", "cultivarId": "aji-amarillo", "sourceId": "wiki-aji-amarillo", "signal": "P", "polarity": "+", "independent": true, "descriptors": ["fruity", "tropical"], "quote": "fruity, often compared to passion fruit and mango … holy trinity … McCormick named ají amarillo its Flavor of the Year in January 2025", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-aji-amarillo-fatalii", "cultivarId": "aji-amarillo", "sourceId": "fatalii-aji-amarillo", "signal": "V", "polarity": "+", "independent": false, "descriptors": ["fruity", "smoky"], "quote": "fresh, fruity flavor with smoky undertones … a distinctive coffee-like aroma when dried", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-lemon-drop-wiki", "cultivarId": "lemon-drop-aji-limon", "sourceId": "wiki-lemon-drop", "signal": "P", "polarity": "+", "independent": true, "descriptors": ["citrus"], "quote": "a hot, citrus-like, lemon-flavored pepper … popular seasoning in Peru", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-lemon-drop-fatalii", "cultivarId": "lemon-drop-aji-limon", "sourceId": "fatalii-lemon-drop", "signal": "V", "polarity": "+", "independent": false, "descriptors": ["citrus"], "quote": "hot, non-sweet, slightly lemon-flavored … a very good, different tasting alternative to Cayenne", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-bishops-crown-wiki", "cultivarId": "bishops-crown", "sourceId": "wiki-bishops-crown", "signal": "P", "polarity": "0", "independent": true, "descriptors": ["sweet"], "quote": "the body of the peppers have very little heat, with the wings being sweet and mild", "limits": "description sans jugement de valeur", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-bishops-crown-fatalii", "cultivarId": "bishops-crown", "sourceId": "fatalii-bishops-hat", "signal": "V", "polarity": "+", "independent": false, "descriptors": ["apple", "sweet"], "quote": "apple-like, tangy sweetness suitable for raw consumption, while the central crown provides significant heat", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-sugar-rush-peach-peppergeek", "cultivarId": "sugar-rush-peach", "sourceId": "peppergeek-sugar-rush-peach", "signal": "E", "polarity": "+", "independent": true, "descriptors": ["sweet", "fruity", "vegetal", "tropical"], "quote": "sweet & fruity … a very fresh, slightly vegetal undertone … hints of tropical fruit", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-sugar-rush-peach-fatalii", "cultivarId": "sugar-rush-peach", "sourceId": "fatalii-sugar-rush-peach", "signal": "V", "polarity": "+", "independent": false, "descriptors": [], "quote": "very tasty and medium hot", "limits": "pas de descripteur : ne compte que comme présence", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-habanero-orange-dof", "cultivarId": "habanero-orange", "sourceId": "dof-habanero", "signal": "O", "polarity": "+", "independent": true, "descriptors": ["floral", "fruity"], "quote": "aroma característico que es capaz de ser discernido entre otras especies de chiles … no existe ningún guiso picante en la tradición culinaria de la Península de Yucatán en la que el chile habanero no se utilice", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-habanero-orange-wiki", "cultivarId": "habanero-orange", "sourceId": "wiki-habanero", "signal": "P", "polarity": "+", "independent": true, "descriptors": ["floral", "fruity"], "quote": "prized for their heat, flavor, and floral aroma … an integral part of Yucatecan food", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-habanero-orange-fatalii", "cultivarId": "habanero-orange", "sourceId": "fatalii-habanero-orange", "signal": "V", "polarity": "+", "independent": false, "descriptors": [], "quote": "a true beauty with a bite to match and flavor to almost die for", "limits": "pas de descripteur", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-habanero-orange-seedsavers", "cultivarId": "habanero-orange", "sourceId": "seedsavers-12-types", "signal": "V", "polarity": "+", "independent": false, "descriptors": ["fruity", "citrus"], "quote": "distinctive fruity, almost citrus flavor", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-habanero-chocolate-pepperscale", "cultivarId": "habanero-chocolate", "sourceId": "pepperscale-chocolate-habanero", "signal": "E", "polarity": "+", "independent": true, "descriptors": ["fruity", "sweet", "earthy", "smoky"], "quote": "fruity sweetness with distinctive earthy and smoky undertones", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-habanero-chocolate-fatalii", "cultivarId": "habanero-chocolate", "sourceId": "fatalii-habanero-chocolate", "signal": "V", "polarity": "+", "independent": false, "descriptors": [], "quote": "a true classic with a lot of aroma", "limits": "pas de descripteur", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-scotch-bonnet-wiki", "cultivarId": "scotch-bonnet", "sourceId": "wiki-scotch-bonnet", "signal": "P", "polarity": "+", "independent": true, "descriptors": ["sweet", "fruity", "citrus"], "quote": "a sweeter flavour profile, often described as fruity or citrus-like … a staple of Caribbean cuisine, especially Jamaican", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-scotch-bonnet-fatalii", "cultivarId": "scotch-bonnet", "sourceId": "fatalii-scotch-bonnet-safi", "signal": "V", "polarity": "+", "independent": false, "descriptors": ["sweet", "smoky"], "quote": "a sweet, smoky undertone", "limits": "souche Safi, pas MoA", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-scotch-bonnet-moa", "cultivarId": "scotch-bonnet", "sourceId": "moa-jamaica-scotch-bonnet", "signal": "P", "polarity": "0", "independent": true, "descriptors": [], "quote": "Scotch Bonnet pepper remains one of our competitive non-traditional export crops", "limits": "manuel de production : aucune description gustative", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-fatalii-wiki", "cultivarId": "fatalii", "sourceId": "wiki-fatalii", "signal": "P", "polarity": "+", "independent": true, "descriptors": ["fruity", "citrus"], "quote": "fruity, citrus taste with intense heat that builds … the white version is lighter and more citrusy", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-bahamian-goat-peppergeek", "cultivarId": "bahamian-goat", "sourceId": "peppergeek-bahamian-goat", "signal": "E", "polarity": "+", "independent": true, "descriptors": ["fruity", "citrus", "floral"], "quote": "fruity and citrusy, with obvious notes of lemon … comparable to common habanero peppers but with superior flavor", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-datil-ark", "cultivarId": "datil", "sourceId": "ark-datil", "signal": "P", "polarity": "+", "independent": true, "descriptors": [], "quote": "the traditional centerpiece of Old Florida cuisine", "limits": "pas de descripteur aromatique dans la fiche", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-datil-wiki", "cultivarId": "datil", "sourceId": "wiki-datil", "signal": "P", "polarity": "+", "independent": true, "descriptors": ["sweet", "fruity"], "quote": "sweeter and fruitier than the similar habanero, with an aromatic quality", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-cumari-fatalii", "cultivarId": "cumari-do-para", "sourceId": "fatalii-cumari-do-para", "signal": "V", "polarity": "+", "independent": false, "descriptors": [], "quote": "absolutely great tasting … like chili pepper powder made for kings", "limits": "pas de descripteur", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-cumari-ark", "cultivarId": "cumari-do-para", "sourceId": "ark-cumari", "signal": "P", "polarity": "0", "independent": true, "descriptors": [], "quote": "small rounded fruits … red color … strong pungency", "limits": "fiche sur la cumari sauvage rouge du Goiás, pas la cumari-do-Pará jaune : ne compte pas pour cette fiche", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-aji-limo-eswiki", "cultivarId": "aji-limo", "sourceId": "eswiki-aji-limo", "signal": "P", "polarity": "+", "independent": true, "descriptors": ["citrus"], "quote": "variedad de ají picante que destaca por ser aromática … comúnmente usado en la preparación del ceviche", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-aji-limo-inia", "cultivarId": "aji-limo", "sourceId": "inia-2016", "signal": "S", "polarity": "+", "independent": true, "descriptors": [], "quote": "encontramos al Ají Limo (C. chinense) en nuestro emblemático Cebiche", "limits": "profil sensoriel en radar p. 106-107 ; 5 800 SHU frais sur l'accession 20-ICA", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-aji-limo-fatalii", "cultivarId": "aji-limo", "sourceId": "fatalii-aji-limo-yellow", "signal": "V", "polarity": "+", "independent": false, "descriptors": ["citrus", "fruity"], "quote": "intense citrusy aroma, crisp texture, and above medium heat", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-malagueta-wiki", "cultivarId": "malagueta", "sourceId": "wiki-malagueta", "signal": "P", "polarity": "+", "independent": true, "descriptors": [], "quote": "widely used in the Portuguese-speaking world … piri-piri sauce made from malagueta peppers", "limits": "rôle culinaire, pas de descripteur aromatique", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-malagueta-ark", "cultivarId": "malagueta", "sourceId": "ark-malagueta", "signal": "P", "polarity": "0", "independent": true, "descriptors": [], "quote": "a very sharp flavor", "limits": "fiche sur l'ají malagueta de l'Amazonie péruvienne : autre matériel sous le même nom", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-chiltepin-wiki", "cultivarId": "chiltepin", "sourceId": "wiki-chiltepin", "signal": "P", "polarity": "+", "independent": true, "descriptors": [], "quote": "the heat is called arrebatado — rapid or violent — sharp and immediate but not long-lasting … official native pepper of Texas (1997)", "limits": "caractère de chaleur, pas d'arôme", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-chiltepin-ark", "cultivarId": "chiltepin", "sourceId": "ark-chiltepin", "signal": "P", "polarity": "+", "independent": true, "descriptors": ["smoky"], "quote": "a very small and extremely hot pepper … with a distinctly smoky flavor", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-aji-charapita-inia", "cultivarId": "aji-charapita", "sourceId": "inia-2016", "signal": "S", "polarity": "+", "independent": true, "descriptors": [], "quote": "Charapita amarillo (C. frutescens) 26-Pucallpa … 5 100 SHU fruto fresco … perfil sensorial p. 120", "limits": "radar non extractible ; presse UPCH : « nuestros ajíes no se destacan tanto por su picor pero sí por su aroma y sabor »", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-aji-charapita-ark", "cultivarId": "aji-charapita", "sourceId": "ark-charapita", "signal": "P", "polarity": "+", "independent": true, "descriptors": [], "quote": "used fresh, fermented, dried, or preserved … ají de cocona, patarascha, juane", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-aji-charapita-iglesias", "cultivarId": "aji-charapita", "sourceId": "iglesias-2020", "signal": "P", "polarity": "+", "independent": true, "descriptors": [], "quote": "gran demanda en el mercado nacional e internacional para uso en gastronomía y salud, debido a características únicas de sabor, aroma, picor y contenido de vitamina C", "limits": "étude morphologique ; l'affirmation gustative est le cadrage de l'article, pas une mesure", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-trinidad-perfume-cpm", "cultivarId": "trinidad-perfume", "sourceId": "cpm-trinidad-perfume", "signal": "E", "polarity": "+", "independent": true, "descriptors": ["citrus", "smoky", "tropical", "melon"], "quote": "a mild citrus-like taste, similar to a typical hot habanero, but with smoky undertones … hints of pineapple, papaya, and melon", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-fish-pepper-ark", "cultivarId": "fish-pepper", "sourceId": "ark-fish-pepper", "signal": "P", "polarity": "+", "independent": true, "descriptors": [], "quote": "bright in color and crunchy, with a hot and bold flavor", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-padron-eurlex", "cultivarId": "pimiento-de-padron", "sourceId": "eurlex-herbon", "signal": "O", "polarity": "+", "independent": true, "descriptors": ["sweet"], "quote": "aroma of moderate intensity, sweet taste, sometimes mildly spicy", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-espelette-eurlex", "cultivarId": "espelette-gorria", "sourceId": "eurlex-espelette", "signal": "O", "polarity": "+", "independent": true, "descriptors": ["fruity", "smoky", "hay"], "quote": "une intensité olfactive dominée par les arômes de fruité et/ou grillé … un piquant fort mais non brûlant", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-espelette-ark", "cultivarId": "espelette-gorria", "sourceId": "ark-espelette", "signal": "P", "polarity": "+", "independent": true, "descriptors": ["fruity", "smoky", "hay"], "quote": "an intense aroma, dominated by fruity and grilled notes, sometimes complemented by a hint of freshly cut hay", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-biquinho-embrapa", "cultivarId": "biquinho-yellow", "sourceId": "embrapa-brs-moema", "signal": "P", "polarity": "+", "independent": true, "descriptors": [], "quote": "absence of pungency … aromatic … crispy … appeals to consumers who value aroma and flavor but avoid pungency", "limits": "cultivar BRS Moema du groupe biquinho, pas la lignée jaune précise", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-biquinho-santos", "cultivarId": "biquinho-yellow", "sourceId": "embrapa-santos-biquinho", "signal": "S", "polarity": "0", "independent": true, "descriptors": ["sweet"], "quote": "as linhagens 37701 e 313605 obtiveram maior preferência sensorial … aroma doce, gosto doce e firmeza não foram observados diferenças", "limits": "test de préférence entre trois biquinhos, pas un jugement absolu", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-rocoto-wiki", "cultivarId": "rocoto-canario", "sourceId": "wiki-pubescens", "signal": "P", "polarity": "+", "independent": true, "descriptors": ["cucumber"], "quote": "an unusual cucumber aroma profile … rocoto relleno", "limits": "espèce entière, rattaché provisoirement à la première fiche rocoto ; à dupliquer sur chaque fiche pubescens quand elles existent", "verified": true, "reviewedOn": "2026-09-19" },
-    { "id": "obs-taste-rocoto-inia", "cultivarId": "rocoto-canario", "sourceId": "inia-2016", "signal": "S", "polarity": "+", "independent": true, "descriptors": [], "quote": "Rocoto amarillo (C. pubescens) 45-Villa Rica … 2 300 SHU fruto fresco … perfil sensorial p. 128", "limits": "accession de Villa Rica, pas le cultivar Canario", "verified": true, "reviewedOn": "2026-09-19" }
+    {
+      "id": "obs-taste-jimmy-nardello-ark",
+      "cultivarId": "jimmy-nardello",
+      "sourceId": "ark-jimmy-nardello",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "sweet",
+        "fruity"
+      ],
+      "quote": "an almost uncanny sweet, fruity flavor … when fried this fruity raw flavor becomes perfectly creamy and soft",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-jimmy-nardello-pepperscale",
+      "cultivarId": "jimmy-nardello",
+      "sourceId": "pepperscale-jimmy-nardello",
+      "signal": "E",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "sweet",
+        "fruity",
+        "smoky"
+      ],
+      "quote": "sweet, fruity, and candy-like with smoky notes that develop when cooked or dried",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-poblano-wiki",
+      "cultivarId": "poblano-ancho",
+      "sourceId": "wiki-poblano",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "earthy"
+      ],
+      "quote": "popular in chiles rellenos poblanos … chiles en nogada … mole",
+      "limits": "rôle culinaire établi ; le profil aromatique n'est pas décrit par l'encyclopédie",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-poblano-seedsavers",
+      "cultivarId": "poblano-ancho",
+      "sourceId": "seedsavers-12-types",
+      "signal": "V",
+      "polarity": "+",
+      "independent": false,
+      "descriptors": [
+        "earthy"
+      ],
+      "quote": "rich, earthy flavor",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-poblano-cpi",
+      "cultivarId": "poblano-ancho",
+      "sourceId": "cpi-poblano",
+      "signal": "V",
+      "polarity": "0",
+      "independent": false,
+      "descriptors": [],
+      "quote": "thick walls … perfect for stuffing … when they are dried they are called Chile Ancho",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aleppo-wiki",
+      "cultivarId": "aleppo-halaby",
+      "sourceId": "wiki-aleppo",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "fruity",
+        "cumin",
+        "tomato"
+      ],
+      "quote": "fruity and mild, cumin-like undertones … sweetness, roundness and perfume … the third most commonly used spice in Turkish cuisine",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aleppo-ark",
+      "cultivarId": "aleppo-halaby",
+      "sourceId": "ark-aleppo",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "fruity",
+        "cumin"
+      ],
+      "quote": "delicate but very fruity cumin notes",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aleppo-truelove",
+      "cultivarId": "aleppo-halaby",
+      "sourceId": "truelove-aleppo",
+      "signal": "V",
+      "polarity": "+",
+      "independent": false,
+      "descriptors": [
+        "fruity",
+        "tomato",
+        "cumin"
+      ],
+      "quote": "reminiscent of sundried tomatoes and with a hint of cumin",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-urfa-wiki",
+      "cultivarId": "urfa-biber",
+      "sourceId": "wiki-urfa",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "smoky",
+        "raisin",
+        "chocolate"
+      ],
+      "quote": "smoky, raisin-like taste … reminiscent of wine, tobacco or chocolate",
+      "limits": "profil obtenu par le séchage-sweating, pas sur fruit frais",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-urfa-tradewinds",
+      "cultivarId": "urfa-biber",
+      "sourceId": "tradewinds-urfa",
+      "signal": "V",
+      "polarity": "+",
+      "independent": false,
+      "descriptors": [
+        "smoky",
+        "sweet"
+      ],
+      "quote": "smoky and sweet tangy flavor",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-urfa-reddragon",
+      "cultivarId": "urfa-biber",
+      "sourceId": "reddragon-urfa",
+      "signal": "V",
+      "polarity": "+",
+      "independent": false,
+      "descriptors": [
+        "smoky",
+        "sweet"
+      ],
+      "quote": "rich, smoky flavour with a hint of sweetness",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-piquillo-boe",
+      "cultivarId": "piquillo-de-lodosa",
+      "sourceId": "boe-piquillo",
+      "signal": "O",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "sweet",
+        "smoky"
+      ],
+      "quote": "Color: Rojo fuerte. Sabor dulce. … asados a llama directa, pelados, descorazados",
+      "limits": "l'arrière-goût de grillé vient du procédé DOP, pas du fruit cru",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-piquillo-wiki",
+      "cultivarId": "piquillo-de-lodosa",
+      "sourceId": "wiki-piquillo",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "sweet"
+      ],
+      "quote": "sweet taste with little to no heat … commonly stuffed … served as tapas",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-piquillo-tradewinds",
+      "cultivarId": "piquillo-de-lodosa",
+      "sourceId": "tradewinds-piquillo",
+      "signal": "V",
+      "polarity": "+",
+      "independent": false,
+      "descriptors": [
+        "sweet"
+      ],
+      "quote": "unique spicy-sweet flavor with low to no heat",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-senise-wiki",
+      "cultivarId": "peperone-di-senise",
+      "sourceId": "wiki-senise",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "sweet"
+      ],
+      "quote": "sweet taste … thin flesh and low water content … Since 1996 … protected geographical indication",
+      "limits": "IGP citée par l'encyclopédie ; le disciplinare officiel n'a pas été lu (signal O non attribué)",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-diavolicchio-cpm",
+      "cultivarId": "diavolicchio-calabrese",
+      "sourceId": "cpm-calabrian",
+      "signal": "E",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "fruity",
+        "smoky"
+      ],
+      "quote": "fruity and smoky taste … amazing, fruity aroma",
+      "limits": "la source parle du « peperoncino calabrese » collectif",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-diavolicchio-mcg",
+      "cultivarId": "diavolicchio-calabrese",
+      "sourceId": "mychilligarden-diavolicchio",
+      "signal": "E",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "fruity"
+      ],
+      "quote": "a slightly fruity flavor alongside bold heat",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-corno-di-toro-kokopelli",
+      "cultivarId": "corno-di-toro",
+      "sourceId": "kokopelli-corno-di-toro",
+      "signal": "V",
+      "polarity": "+",
+      "independent": false,
+      "descriptors": [
+        "sweet"
+      ],
+      "quote": "highly appreciated flavor, perfect for stuffing",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-amarillo-inia",
+      "cultivarId": "aji-amarillo",
+      "sourceId": "inia-2016",
+      "signal": "S",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "sweet",
+        "fruity",
+        "vegetal"
+      ],
+      "quote": "al Ají Amarillo (C. baccatum) en el Ají de Gallina … 800 SHU fruto fresco, capsaicinoides en pulpa: trazas",
+      "limits": "radar p. 93 lu en image (échelle 0-10) : dulce ≈ 7, frutal ≈ 6, pimiento ≈ 5, hierba/manzana ≈ 4,5, maracuyá ≈ 4, cítrico/tomate/acidez ≈ 3 ; accession 17-ICA",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-amarillo-wiki",
+      "cultivarId": "aji-amarillo",
+      "sourceId": "wiki-aji-amarillo",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "fruity",
+        "tropical"
+      ],
+      "quote": "fruity, often compared to passion fruit and mango … holy trinity … McCormick named ají amarillo its Flavor of the Year in January 2025",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-amarillo-fatalii",
+      "cultivarId": "aji-amarillo",
+      "sourceId": "fatalii-aji-amarillo",
+      "signal": "V",
+      "polarity": "+",
+      "independent": false,
+      "descriptors": [
+        "fruity",
+        "smoky"
+      ],
+      "quote": "fresh, fruity flavor with smoky undertones … a distinctive coffee-like aroma when dried",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-lemon-drop-wiki",
+      "cultivarId": "lemon-drop-aji-limon",
+      "sourceId": "wiki-lemon-drop",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "citrus"
+      ],
+      "quote": "a hot, citrus-like, lemon-flavored pepper … popular seasoning in Peru",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-lemon-drop-fatalii",
+      "cultivarId": "lemon-drop-aji-limon",
+      "sourceId": "fatalii-lemon-drop",
+      "signal": "V",
+      "polarity": "+",
+      "independent": false,
+      "descriptors": [
+        "citrus"
+      ],
+      "quote": "hot, non-sweet, slightly lemon-flavored … a very good, different tasting alternative to Cayenne",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-bishops-crown-wiki",
+      "cultivarId": "bishops-crown",
+      "sourceId": "wiki-bishops-crown",
+      "signal": "P",
+      "polarity": "0",
+      "independent": true,
+      "descriptors": [
+        "sweet"
+      ],
+      "quote": "the body of the peppers have very little heat, with the wings being sweet and mild",
+      "limits": "description sans jugement de valeur",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-bishops-crown-fatalii",
+      "cultivarId": "bishops-crown",
+      "sourceId": "fatalii-bishops-hat",
+      "signal": "V",
+      "polarity": "+",
+      "independent": false,
+      "descriptors": [
+        "apple",
+        "sweet"
+      ],
+      "quote": "apple-like, tangy sweetness suitable for raw consumption, while the central crown provides significant heat",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-sugar-rush-peach-peppergeek",
+      "cultivarId": "sugar-rush-peach",
+      "sourceId": "peppergeek-sugar-rush-peach",
+      "signal": "E",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "sweet",
+        "fruity",
+        "vegetal",
+        "tropical"
+      ],
+      "quote": "sweet & fruity … a very fresh, slightly vegetal undertone … hints of tropical fruit",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-sugar-rush-peach-fatalii",
+      "cultivarId": "sugar-rush-peach",
+      "sourceId": "fatalii-sugar-rush-peach",
+      "signal": "V",
+      "polarity": "+",
+      "independent": false,
+      "descriptors": [],
+      "quote": "very tasty and medium hot",
+      "limits": "pas de descripteur : ne compte que comme présence",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-habanero-orange-dof",
+      "cultivarId": "habanero-orange",
+      "sourceId": "dof-habanero",
+      "signal": "O",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "floral",
+        "fruity"
+      ],
+      "quote": "aroma característico que es capaz de ser discernido entre otras especies de chiles … no existe ningún guiso picante en la tradición culinaria de la Península de Yucatán en la que el chile habanero no se utilice",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-habanero-orange-wiki",
+      "cultivarId": "habanero-orange",
+      "sourceId": "wiki-habanero",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "floral",
+        "fruity"
+      ],
+      "quote": "prized for their heat, flavor, and floral aroma … an integral part of Yucatecan food",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-habanero-orange-fatalii",
+      "cultivarId": "habanero-orange",
+      "sourceId": "fatalii-habanero-orange",
+      "signal": "V",
+      "polarity": "+",
+      "independent": false,
+      "descriptors": [],
+      "quote": "a true beauty with a bite to match and flavor to almost die for",
+      "limits": "pas de descripteur",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-habanero-orange-seedsavers",
+      "cultivarId": "habanero-orange",
+      "sourceId": "seedsavers-12-types",
+      "signal": "V",
+      "polarity": "+",
+      "independent": false,
+      "descriptors": [
+        "fruity",
+        "citrus"
+      ],
+      "quote": "distinctive fruity, almost citrus flavor",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-habanero-chocolate-pepperscale",
+      "cultivarId": "habanero-chocolate",
+      "sourceId": "pepperscale-chocolate-habanero",
+      "signal": "E",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "fruity",
+        "sweet",
+        "earthy",
+        "smoky"
+      ],
+      "quote": "fruity sweetness with distinctive earthy and smoky undertones",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-habanero-chocolate-fatalii",
+      "cultivarId": "habanero-chocolate",
+      "sourceId": "fatalii-habanero-chocolate",
+      "signal": "V",
+      "polarity": "+",
+      "independent": false,
+      "descriptors": [],
+      "quote": "a true classic with a lot of aroma",
+      "limits": "pas de descripteur",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-scotch-bonnet-wiki",
+      "cultivarId": "scotch-bonnet",
+      "sourceId": "wiki-scotch-bonnet",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "sweet",
+        "fruity",
+        "citrus"
+      ],
+      "quote": "a sweeter flavour profile, often described as fruity or citrus-like … a staple of Caribbean cuisine, especially Jamaican",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-scotch-bonnet-fatalii",
+      "cultivarId": "scotch-bonnet",
+      "sourceId": "fatalii-scotch-bonnet-safi",
+      "signal": "V",
+      "polarity": "+",
+      "independent": false,
+      "descriptors": [
+        "sweet",
+        "smoky"
+      ],
+      "quote": "a sweet, smoky undertone",
+      "limits": "souche Safi, pas MoA",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-scotch-bonnet-moa",
+      "cultivarId": "scotch-bonnet",
+      "sourceId": "moa-jamaica-scotch-bonnet",
+      "signal": "P",
+      "polarity": "0",
+      "independent": true,
+      "descriptors": [],
+      "quote": "Scotch Bonnet pepper remains one of our competitive non-traditional export crops",
+      "limits": "manuel de production : aucune description gustative",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-fatalii-wiki",
+      "cultivarId": "fatalii",
+      "sourceId": "wiki-fatalii",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "fruity",
+        "citrus"
+      ],
+      "quote": "fruity, citrus taste with intense heat that builds … the white version is lighter and more citrusy",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-bahamian-goat-peppergeek",
+      "cultivarId": "bahamian-goat",
+      "sourceId": "peppergeek-bahamian-goat",
+      "signal": "E",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "fruity",
+        "citrus",
+        "floral"
+      ],
+      "quote": "fruity and citrusy, with obvious notes of lemon … comparable to common habanero peppers but with superior flavor",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-datil-ark",
+      "cultivarId": "datil",
+      "sourceId": "ark-datil",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [],
+      "quote": "the traditional centerpiece of Old Florida cuisine",
+      "limits": "pas de descripteur aromatique dans la fiche",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-datil-wiki",
+      "cultivarId": "datil",
+      "sourceId": "wiki-datil",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "sweet",
+        "fruity"
+      ],
+      "quote": "sweeter and fruitier than the similar habanero, with an aromatic quality",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-cumari-fatalii",
+      "cultivarId": "cumari-do-para",
+      "sourceId": "fatalii-cumari-do-para",
+      "signal": "V",
+      "polarity": "+",
+      "independent": false,
+      "descriptors": [],
+      "quote": "absolutely great tasting … like chili pepper powder made for kings",
+      "limits": "pas de descripteur",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-cumari-ark",
+      "cultivarId": "cumari-do-para",
+      "sourceId": "ark-cumari",
+      "signal": "P",
+      "polarity": "0",
+      "independent": true,
+      "descriptors": [],
+      "quote": "small rounded fruits … red color … strong pungency",
+      "limits": "fiche sur la cumari sauvage rouge du Goiás, pas la cumari-do-Pará jaune : ne compte pas pour cette fiche",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-limo-eswiki",
+      "cultivarId": "aji-limo",
+      "sourceId": "eswiki-aji-limo",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "citrus"
+      ],
+      "quote": "variedad de ají picante que destaca por ser aromática … comúnmente usado en la preparación del ceviche",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-limo-inia",
+      "cultivarId": "aji-limo",
+      "sourceId": "inia-2016",
+      "signal": "S",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "vegetal",
+        "herbal"
+      ],
+      "quote": "encontramos al Ají Limo (C. chinense) en nuestro emblemático Cebiche",
+      "limits": "radar p. 107 lu en image : pimiento ≈ 6, hierba ≈ 6, orégano ≈ 4,5, tomate ≈ 4,5, dulce/frutal ≈ 4, cítrico ≈ 2,5 — le panel ne retrouve PAS l agrume annoncé par les vendeurs sur cette accession rouge 20-ICA ; 5 800 SHU frais",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-limo-fatalii",
+      "cultivarId": "aji-limo",
+      "sourceId": "fatalii-aji-limo-yellow",
+      "signal": "V",
+      "polarity": "+",
+      "independent": false,
+      "descriptors": [
+        "citrus",
+        "fruity"
+      ],
+      "quote": "intense citrusy aroma, crisp texture, and above medium heat",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-malagueta-wiki",
+      "cultivarId": "malagueta",
+      "sourceId": "wiki-malagueta",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [],
+      "quote": "widely used in the Portuguese-speaking world … piri-piri sauce made from malagueta peppers",
+      "limits": "rôle culinaire, pas de descripteur aromatique",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-malagueta-ark",
+      "cultivarId": "malagueta",
+      "sourceId": "ark-malagueta",
+      "signal": "P",
+      "polarity": "0",
+      "independent": true,
+      "descriptors": [],
+      "quote": "a very sharp flavor",
+      "limits": "fiche sur l'ají malagueta de l'Amazonie péruvienne : autre matériel sous le même nom",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-chiltepin-wiki",
+      "cultivarId": "chiltepin",
+      "sourceId": "wiki-chiltepin",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [],
+      "quote": "the heat is called arrebatado — rapid or violent — sharp and immediate but not long-lasting … official native pepper of Texas (1997)",
+      "limits": "caractère de chaleur, pas d'arôme",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-chiltepin-ark",
+      "cultivarId": "chiltepin",
+      "sourceId": "ark-chiltepin",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "smoky"
+      ],
+      "quote": "a very small and extremely hot pepper … with a distinctly smoky flavor",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-charapita-inia",
+      "cultivarId": "aji-charapita",
+      "sourceId": "inia-2016",
+      "signal": "S",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "apple",
+        "fruity",
+        "vegetal",
+        "citrus"
+      ],
+      "quote": "Charapita amarillo (C. frutescens) 26-Pucallpa … 5 100 SHU fruto fresco … perfil sensorial p. 120",
+      "limits": "radar p. 121 lu en image : manzana ≈ 7, frutal ≈ 5, hierba ≈ 5, cítrico ≈ 4,5, maracuyá ≈ 4, dulce/tomate ≈ 1,5 ; charapita rojo p. 123 plus plat (frutal ≈ 5, le reste 3-4,5) ; presse UPCH : « nuestros ajíes no se destacan tanto por su picor pero sí por su aroma y sabor »",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-charapita-ark",
+      "cultivarId": "aji-charapita",
+      "sourceId": "ark-charapita",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [],
+      "quote": "used fresh, fermented, dried, or preserved … ají de cocona, patarascha, juane",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-charapita-iglesias",
+      "cultivarId": "aji-charapita",
+      "sourceId": "iglesias-2020",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [],
+      "quote": "gran demanda en el mercado nacional e internacional para uso en gastronomía y salud, debido a características únicas de sabor, aroma, picor y contenido de vitamina C",
+      "limits": "étude morphologique ; l'affirmation gustative est le cadrage de l'article, pas une mesure",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-trinidad-perfume-cpm",
+      "cultivarId": "trinidad-perfume",
+      "sourceId": "cpm-trinidad-perfume",
+      "signal": "E",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "citrus",
+        "smoky",
+        "tropical",
+        "melon"
+      ],
+      "quote": "a mild citrus-like taste, similar to a typical hot habanero, but with smoky undertones … hints of pineapple, papaya, and melon",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-fish-pepper-ark",
+      "cultivarId": "fish-pepper",
+      "sourceId": "ark-fish-pepper",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [],
+      "quote": "bright in color and crunchy, with a hot and bold flavor",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-padron-eurlex",
+      "cultivarId": "pimiento-de-padron",
+      "sourceId": "eurlex-herbon",
+      "signal": "O",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "sweet"
+      ],
+      "quote": "aroma of moderate intensity, sweet taste, sometimes mildly spicy",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-espelette-eurlex",
+      "cultivarId": "espelette-gorria",
+      "sourceId": "eurlex-espelette",
+      "signal": "O",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "fruity",
+        "smoky",
+        "hay"
+      ],
+      "quote": "une intensité olfactive dominée par les arômes de fruité et/ou grillé … un piquant fort mais non brûlant",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-espelette-ark",
+      "cultivarId": "espelette-gorria",
+      "sourceId": "ark-espelette",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "fruity",
+        "smoky",
+        "hay"
+      ],
+      "quote": "an intense aroma, dominated by fruity and grilled notes, sometimes complemented by a hint of freshly cut hay",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-biquinho-embrapa",
+      "cultivarId": "biquinho-yellow",
+      "sourceId": "embrapa-brs-moema",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [],
+      "quote": "absence of pungency … aromatic … crispy … appeals to consumers who value aroma and flavor but avoid pungency",
+      "limits": "cultivar BRS Moema du groupe biquinho, pas la lignée jaune précise",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-biquinho-santos",
+      "cultivarId": "biquinho-yellow",
+      "sourceId": "embrapa-santos-biquinho",
+      "signal": "S",
+      "polarity": "0",
+      "independent": true,
+      "descriptors": [
+        "sweet"
+      ],
+      "quote": "as linhagens 37701 e 313605 obtiveram maior preferência sensorial … aroma doce, gosto doce e firmeza não foram observados diferenças",
+      "limits": "test de préférence entre trois biquinhos, pas un jugement absolu",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-rocoto-wiki",
+      "cultivarId": "rocoto-canario",
+      "sourceId": "wiki-pubescens",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "cucumber"
+      ],
+      "quote": "an unusual cucumber aroma profile … rocoto relleno",
+      "limits": "espèce entière, rattaché provisoirement à la première fiche rocoto ; à dupliquer sur chaque fiche pubescens quand elles existent",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-rocoto-inia",
+      "cultivarId": "rocoto-canario",
+      "sourceId": "inia-2016",
+      "signal": "S",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "sweet",
+        "vegetal"
+      ],
+      "quote": "Rocoto amarillo (C. pubescens) 45-Villa Rica … 2 300 SHU fruto fresco … perfil sensorial p. 128",
+      "limits": "radar p. 129 lu en image (rocoto amarillo 45-Villa Rica) : dulce ≈ 5, pimiento ≈ 5, frutal/hierba/manzana ≈ 4, orégano ≈ 2 ; rocoto rojo p. 131 plus bas (dulce/pimiento/hierba ≈ 4) ; accessions de Villa Rica, pas le cultivar Canario",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-espelette-wiki",
+      "cultivarId": "espelette-gorria",
+      "sourceId": "wiki-espelette",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "sweet",
+        "fruity",
+        "berry"
+      ],
+      "quote": "Its flavor is described as sweet, fruity, and berry-like with a mild heat.",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-jimmy-nardello-wiki",
+      "cultivarId": "jimmy-nardello",
+      "sourceId": "wiki-jimmy-nardello",
+      "signal": "P",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [],
+      "quote": "long, thin-walled, tapering fruit that ripen from green to red and are valued for frying … listed on the Ark of Taste of the Slow Food movement",
+      "limits": "rôle culinaire, pas de descripteur aromatique",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-black-pearl-pepperscale",
+      "cultivarId": "black-pearl",
+      "sourceId": "pepperscale-black-pearl",
+      "signal": "E",
+      "polarity": "+",
+      "independent": true,
+      "descriptors": [
+        "sweet",
+        "citrus"
+      ],
+      "quote": "a sweetness here similar to what you get from a ripened red bell pepper … It has a pleasant flavor that goes beyond neutral or peppery",
+      "limits": "la source présente Black Pearl comme l exception parmi les ornementales",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-black-pearl-wiki",
+      "cultivarId": "black-pearl",
+      "sourceId": "wiki-black-pearl",
+      "signal": "P",
+      "polarity": "0",
+      "independent": true,
+      "descriptors": [
+        "citrus"
+      ],
+      "quote": "Though technically edible (the flavor has a citrus undertone with a slow burn) … it is considered an ornamental plant",
+      "limits": "USDA-ARS (Griesbach & Stommel), AAS 2006 pour la beauté",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-black-pearl-icl",
+      "cultivarId": "black-pearl",
+      "sourceId": "icl-ornamental-peppers",
+      "signal": "E",
+      "polarity": "-",
+      "independent": true,
+      "descriptors": [],
+      "quote": "designated as ornamental, meaning that, although edible, they were bred more for looks than taste … Explosive Ember and Black Pearl",
+      "limits": "jugement de catégorie (ornementales) appliqué nommément à Black Pearl",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-numex-twilight-spicyexchange",
+      "cultivarId": "numex-twilight",
+      "sourceId": "spicyexchange-numex-twilight",
+      "signal": "E",
+      "polarity": "-",
+      "independent": true,
+      "descriptors": [],
+      "quote": "surprisingly salty at first taste, and then you ll notice a bright and bitter flavor … not the most flavorful, but its moderate heat and stunning colors make up for it",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-numex-twilight-texassuperstar",
+      "cultivarId": "numex-twilight",
+      "sourceId": "texassuperstar-numex-twilight",
+      "signal": "P",
+      "polarity": "0",
+      "independent": true,
+      "descriptors": [],
+      "quote": "A hot ornamental pepper … hot, edible peppers … suitable for growing in pots or containers",
+      "limits": "aucune phrase sur le goût",
+      "verified": true,
+      "reviewedOn": "2026-09-19"
+    }
   ]
 }
