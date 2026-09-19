@@ -157,6 +157,9 @@ preuves par un script, avec un **grade** (état de la documentation, A-E) et une
   [taste-reputation-notes.md](taste-reputation-notes.md) § 4.
 - **Ancres** : quelques variétés de référence ont un score attendu fixé par décision datée ; le
   script échoue si une ancre bouge.
+- **Précis ou vague** (décision 2026-09-19) : toute source lue entre, même un « délicieux » nu ;
+  le script la classe précise (arôme nommé, cahier des charges, panel) ou vague. Le vague compte
+  pour la présence, pas pour l'excellence : le +1 exige un avis précis, que du vague plafonne à 3.
 - **Forme et variante** (décisions 2026-09-19) : chaque observation dit ce qui a été goûté
   (`form` : cru mûr, vert, séché, cuisiné) et, si la source le dit, quelle forme cultivée
   (`variant`). La réserve affiche « réputé séché, pas cru » quand la réputation vient du produit

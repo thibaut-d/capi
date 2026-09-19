@@ -78,8 +78,8 @@ r/gardening, r/Chilli) en est plein ; Claude Code ne peut pas y aller.
 3. Compléter le `sources/guide/varietes/<slug>/sources.md` de la variété : une entrée par fil, dans
    la section `## Axe « réputation gustative »` (créer la section si elle manque ; ne jamais toucher
    les `readme.md`, ils sont générés).
-4. Lancer `node scripts/build-taste-scores.mjs` : il valide (citation ≤ 240 caractères, tag hors
-   vocabulaire, source inconnue, vendeur marqué indépendant → refus), régénère
+4. Lancer `node scripts/build-taste-scores.mjs` : il valide (pas d'URL, pas de citation, source
+   inconnue, vendeur marqué indépendant → refus ; l'imprécision n'est jamais refusée), régénère
    `docs/content/taste-scores.json` et le tableau de `taste-reputation-notes.md`. **S'il échoue sur
    une ancre** (« ancre X : attendu N, dérivé M »), ne pas modifier l'ancre : noter le cas dans le
    commit et laisser le propriétaire décider.
@@ -100,12 +100,13 @@ r/gardening, r/Chilli) en est plein ; Claude Code ne peut pas y aller.
   "signal": "G", "polarity": "+", "independent": true,
   "form": "fresh", "variant": "jaune",
   "descriptors": ["fruity", "citrus"],
-  "quote": "citation exacte, ≤ 240 caractères, dans la langue d'origine",
+  "quote": "citation exacte, ≤ 400 caractères, dans la langue d'origine",
+  "freeDescriptors": ["buttery"],
   "limits": "ce qui relativise : forme cultivée, conditions, si le pseudo vend des graines (→ independent false, signal V)",
   "verified": true, "reviewedOn": "AAAA-MM-JJ" }
 ```
 
-- `form` (obligatoire) : ce que la personne a goûté — `fresh` (cru, mûr), `green` (cueilli vert),
+- `form` (si on le sait, sinon omettre) : ce que la personne a goûté — `fresh` (cru, mûr), `green` (cueilli vert),
   `dried` (séché, poudre, flocons), `cooked` (sauce, rôti, frit), `unspecified` si le post ne le dit
   pas. `variant` (facultatif) : la forme cultivée si elle est dite (« yellow », « chocolate », « the
   long pheno »).
@@ -114,7 +115,9 @@ r/gardening, r/Chilli) en est plein ; Claude Code ne peut pas y aller.
 - `descriptors` : uniquement les tags de la table § 3 de `taste-reputation-notes.md`
   (`fruity`, `citrus`, `tropical`, `floral`, `sweet`, `smoky`, `earthy`, `vegetal`, `herbal`,
   `chocolate`, `nutty`, `berry`, `apple`, `melon`, `cucumber`, `raisin`, `tomato`, `cumin`, `hay`,
-  `cinnamon`). Un mot qui ne rentre dans aucune ligne → pas de tag, on le laisse dans la citation.
+  `cinnamon`). Un mot qui ne rentre dans aucune ligne → le mettre dans `freeDescriptors` (gardé,
+  non compté). **Un avis vague (« so good », « great flavor ») entre quand même**, avec
+  `descriptors: []` : il compte pour la présence, pas pour l'excellence.
 - `cultivarId` = le slug du dossier `sources/guide/varietes/<slug>/`. Si la variété n'a pas de
   dossier, en créer un avec un `sources.md` (pas de `readme.md`).
 - Une observation par **pseudo** ; un pseudo qui vend des graines ou une sauce = `signal: "V"`,
@@ -148,7 +151,7 @@ not worth growing again », « superhots that actually taste good ».
 ### Ce qu'on ne fait pas
 
 - Pas de note écrite à la main, nulle part : la note sort du script.
-- Pas de citation de plus de 240 caractères, pas de reformulation présentée comme citation.
+- Pas de citation de plus de 400 caractères, pas de reformulation présentée comme citation.
 - Pas de « verified: true » sans avoir ouvert le fil.
 - Pas de modification des `anchors`, des `rules`, du vocabulaire `aromaTag` ni du script sans
   décision datée du propriétaire.

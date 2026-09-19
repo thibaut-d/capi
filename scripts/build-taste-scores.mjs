@@ -13,6 +13,8 @@
 //          positifs ; −1 par éditeur indépendant négatif ; borné [1,5] ; ≤ 3 si grade C ou D ; null si E ;
 //          ≤ 4 si grade ≠ A (un 5 exige O ou S) ; aucun positif mais un négatif indépendant → 1
 //   label  5 Exceptionnel · 4 Très bon · 3 Bon · 2 Correct · 1 Pour le piquant
+//   précision (dérivée) : précise = descripteur du vocabulaire ou signal O/S ; vague sinon. Le vague compte pour le
+//          grade et la base, mais : +1 seulement si au moins un des avis est précis ; que du vague → ≤ 3. Rien n'est refusé pour imprécision.
 //   caveat obligatoire si grade ≤ B ou un seul éditeur indépendant ; + « réputé séché / cuisiné » (form)
 //          et « selon la forme » (variant) ; fiches sans observation : score hérité d'un parent (lineageFallbacks), estimated: true
 
@@ -57,13 +59,19 @@ for (const o of ev.observations) {
   if (!ev.enums.polarity.includes(o.polarity)) err(`${o.id} : polarity ${o.polarity} hors enum`);
   if (o.verified !== true) err(`${o.id} : verified doit être true (source ouverte et lue)`);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(o.reviewedOn || '')) err(`${o.id} : reviewedOn manquant`);
-  if (!o.quote || o.quote.length > 240) err(`${o.id} : quote absente ou > 240 caractères`);
+  if (!o.quote) err(`${o.id} : quote absente (une phrase suffit, même vague)`);
+  if (o.quote && o.quote.length > 400) err(`${o.id} : quote > 400 caractères — couper avec …`);
   if (!o.cultivarId) err(`${o.id} : cultivarId manquant`);
   if (o.signal === 'V' && o.independent) err(`${o.id} : un signal V n'est jamais indépendant`);
   if (s.sellsSeeds && o.independent) err(`${o.id} : ${s.publisher} vend des graines, independent doit être false`);
-  if (o.signal === 'V' && o.polarity === '+' && !(o.descriptors || []).length && !o.limits) err(`${o.id} : un V positif sans descripteur doit dire pourquoi dans limits`);
-  for (const d of o.descriptors || []) if (!AROMA.has(d)) err(`${o.id} : descripteur « ${d} » hors vocabulaire aromaTag (${[...AROMA].join(', ')})`);
+  // Descripteurs : ceux du vocabulaire comptent ; les autres sont gardés dans freeDescriptors, jamais perdus, jamais comptés.
+  const kept = []; const free = [...(o.freeDescriptors || [])];
+  for (const d of o.descriptors || []) (AROMA.has(d) ? kept : free).push(d);
+  o.descriptors = kept; if (free.length) o.freeDescriptors = free;
+  if (!o.form) o.form = 'unspecified';
   if (!ev.enums.form.includes(o.form)) err(`${o.id} : form ${o.form} hors enum (${ev.enums.form.join(', ')})`);
+  // Précision, dérivée : précise = descripteur du vocabulaire, ou signal O / S ; vague = jugement nu (« délicieux », « good flavor »).
+  o.precision = (kept.length || o.signal === 'O' || o.signal === 'S') ? 'precise' : 'vague';
 }
 
 // --- Dérivation ------------------------------------------------------------------------------------
@@ -82,6 +90,8 @@ function derive(cultivarId, obs) {
   const nPos = publishers(indepPos).size;
   const nNeg = publishers(indepNeg).size;
   const hasStrong = positive.some((o) => o.signal === 'O' || o.signal === 'S');
+  const precisePos = indepPos.filter((o) => o.precision === 'precise');
+  const nPrecise = publishers(precisePos).size;
 
   let grade;
   if (hasStrong) grade = 'A';
@@ -96,11 +106,13 @@ function derive(cultivarId, obs) {
   if (!positive.length && nNeg) score = 1;
   else if (grade !== 'E') {
     score = Math.max(...positive.map((o) => BASE[o.signal]));
-    if (nPos >= 3) score += 1;
+    if (nPos >= 3 && nPrecise >= 1) score += 1;             // le +1 demande au moins un avis précis parmi les trois
+
     score -= nNeg;
     score = Math.max(1, Math.min(5, score));
     if (grade === 'C' || grade === 'D') score = Math.min(score, 3);   // une source unique ne fait jamais un 4
     if (grade !== 'A') score = Math.min(score, 4);                    // un 5 exige un signal officiel ou sensoriel
+    if (!nPrecise) score = Math.min(score, 3);                        // que des avis vagues (« délicieux ») : jamais plus de 3
   }
 
   const descriptors = [...new Set(usable.flatMap((o) => o.descriptors || []))];
@@ -144,11 +156,13 @@ function derive(cultivarId, obs) {
   if (nPos < 3 && score !== null && score < 5 && positive.length) missing.push(`${3 - nPos} éditeur(s) indépendant(s) de plus pour +1`);
   if (!hasStrong && nPos >= 3 && score === 4) missing.push('un signal O ou S pour 5');
   if (!descriptors.length) missing.push('descripteurs aromatiques');
+  if (nPos && !nPrecise) missing.push('un avis précis (arômes nommés) : les avis vagues plafonnent à 3');
 
   return {
     cultivarId, grade, score, label: score ? LABELS[score] : null, signals,
     why: score ? `${score} — ${LABELS[score]} · ${whyParts.length ? whyParts.join(' · ') : 'avis négatif seulement (' + [...publishers(indepNeg)].join(', ') + ')'}` : 'non noté',
-    caveat, descriptors, reputedForm, variants: variantConflict ? variants : [],
+    caveat, descriptors, freeDescriptors: [...new Set(usable.flatMap((o) => o.freeDescriptors || []))],
+    reputedForm, variants: variantConflict ? variants : [], precisePublishers: nPrecise, vaguePublishers: nPos - nPrecise,
     independentPublishers: nPos, negativePublishers: nNeg,
     observations: usable.map((o) => o.id), missing, estimated: false,
   };
@@ -185,9 +199,9 @@ if (errors.length) {
 
 // --- Sorties -----------------------------------------------------------------------------------------
 const table = [
-  '| Fiche | Grade | Score | Label | Éditeurs indép. | Forme | Descripteurs | Réserve | Il manque |',
+  '| Fiche | Grade | Score | Label | Éditeurs indép. (précis / vagues) | Forme | Descripteurs | Réserve | Il manque |',
   '| --- | --- | --- | --- | --- | --- | --- | --- | --- |',
-  ...results.map((r) => `| ${r.cultivarId}${r.estimated ? ' *(estimé)*' : ''} | ${r.grade} | ${r.score ?? '—'} | ${r.label ?? 'non noté'} | ${r.independentPublishers}${r.negativePublishers ? ` (−${r.negativePublishers})` : ''} | ${r.reputedForm ?? '—'} | ${r.descriptors.join(', ') || '—'} | ${r.caveat ?? '—'} | ${r.missing.join(' ; ') || '—'} |`),
+  ...results.map((r) => `| ${r.cultivarId}${r.estimated ? ' *(estimé)*' : ''} | ${r.grade} | ${r.score ?? '—'} | ${r.label ?? 'non noté'} | ${r.independentPublishers} (${r.precisePublishers} / ${r.vaguePublishers})${r.negativePublishers ? ` (−${r.negativePublishers})` : ''} | ${r.reputedForm ?? '—'} | ${r.descriptors.join(', ') || '—'} | ${r.caveat ?? '—'} | ${r.missing.join(' ; ') || '—'} |`),
 ].join('\n');
 console.log(table);
 const dist = {};

@@ -13,7 +13,7 @@
     "fr": "Intérêt gustatif = à quel point des sources indépendantes, qui ne vendent pas la graine, disent que cette variété vaut d'être cultivée pour sa saveur. Pas « sucré », pas « j'aime », pas la force (axe heat), pas l'usage."
   },
   "rules": [
-    "Une observation = une source lue, une variété, un signal typé, une citation courte (≤ 240 caractères) dans la langue de la source. Champ absent = la source ne le dit pas ; on ne déduit jamais.",
+    "Une observation = une source lue, une variété, un signal typé, une citation (≤ 400 caractères, dans la langue de la source). Champ absent = la source ne le dit pas ; on ne déduit jamais. Rien n'est refusé pour imprécision : une source vague entre telle quelle (form absent → unspecified, descripteurs hors vocabulaire → freeDescriptors, gardés mais non comptés).",
     "signal : O = description organoleptique d'un cahier des charges officiel (AOP/DOP/IGP/DO) · S = panel sensoriel entraîné ou étude publiée · P = reconnaissance patrimoniale ou rôle établi dans une cuisine de référence, sourcé hors vendeur (Arche du goût, encyclopédie, institution) · E = site éditorial spécialisé indépendant avec profil décrit · G = cultivateur identifié, dégustation décrite · V = fiche semencier, comptée seulement si elle donne des descripteurs précis, jamais un « délicieux » · D = fiche brouillon ChatGPT, ne compte jamais.",
     "independent = l'éditeur ne vend pas la graine de cette variété. Les signaux V ne sont jamais indépendants ; une institution qui tient une boutique de graines (Chile Pepper Institute) est traitée comme V pour cette variété.",
     "polarity : + = la source dit que le goût est un motif de culture · 0 = la source décrit sans juger, ou parle d'un autre matériel sous le même nom · − = la source dit que le goût est ordinaire ou secondaire (« cultivé pour la couleur », « pour le piquant seulement »).",
@@ -26,7 +26,8 @@
     "verified = la page a été ouverte et lue à la date reviewedOn par un agent de ce dépôt ; une URL vue seulement dans un extrait de moteur de recherche n'entre pas ici.",
     "form = ce que la source a goûté : fresh (cru, mûr) · green (cueilli vert) · dried (séché, poudre, flocons) · cooked (rôti, frit, sauce) · unspecified. Le script en dérive reputedForm : si la majorité des avis positifs indépendants portent sur dried ou cooked, l'écran dit « réputé séché » / « réputé cuisiné » ; un fruit cru peut décevoir.",
     "variant = la forme cultivée dont parle la source (couleur, lignée, accession) quand elle est dite. Deux observations de polarité ou de descripteurs différents sur des variants différents → la fiche dit « selon la forme », jamais une moyenne (décision 2026-09-19).",
-    "lineageFallbacks = fiches sans observation qui affichent le score d'un proche parent, marqué estimated: true et « estimé d'après <parent> » ; jamais pour une espèce hétérogène (baccatum), oui pour les rocotos (décision 2026-09-19). Un fallback disparaît dès que la fiche a sa propre observation."
+    "lineageFallbacks = fiches sans observation qui affichent le score d'un proche parent, marqué estimated: true et « estimé d'après <parent> » ; jamais pour une espèce hétérogène (baccatum), oui pour les rocotos (décision 2026-09-19). Un fallback disparaît dès que la fiche a sa propre observation.",
+    "precision (dérivée par le script, jamais saisie) : precise = au moins un descripteur du vocabulaire, ou signal O / S ; vague = jugement nu (« délicieux », « good flavor », « tasty »). Le vague compte pour la présence (grade, base du score) ; le +1 des trois éditeurs exige qu'au moins l'un d'eux soit précis ; une fiche qui n'a que des avis vagues plafonne à 3 (décision 2026-09-19 : garder toutes les sources, réserver l'excellence aux sources qui décrivent)."
   ],
   "enums": {
     "signal": [
@@ -70,6 +71,10 @@
       "dried",
       "cooked",
       "unspecified"
+    ],
+    "precision": [
+      "precise",
+      "vague"
     ]
   },
   "anchors": [
