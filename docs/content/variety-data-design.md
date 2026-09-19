@@ -28,6 +28,38 @@ Ce qui change, parce que l'app n'a pas les limites d'une image :
 | Pas de calendrier | **Calendrier** semis → repiquage → fleurs → premiers fruits, calé sur le climat de l'utilisateur | « Quand ? » est la question n° 1 après « c'est fort ? » |
 | Notes fixes « 4/5 » | Les mêmes notes, **avec une microphrase** (« Fruité et intense ») et, dans les détails, la justification | Déjà dans la série 2/6, à généraliser |
 
+### 1 bis. Face à la chaîne ChatGPT (prompt de recherche + prompt de fiche visuelle)
+
+Comparaison faite le 2026-09-19 sur les deux prompts du propriétaire
+([recherche](prompts/variety-research.md), [fiche visuelle](prompts/variety-visual-card.md)).
+
+**Où le design gagne** : un niveau résumé (la carte) que l'image n'a pas ; les détails discrets
+qui servent l'expert sans gêner l'enfant ; documenté / estimé / chiffre vendeur **affichés** et
+non seulement demandés au rédacteur ; le marché, la stabilité (« se ressème ✅ »), les formes, les
+preuves, le calendrier, les conseils — tous absents du prompt.
+
+**Où le prompt était meilleur, et ce qu'on reprend** :
+
+1. **Les quatre modes de culture** (« Baie vitrée ⭐⭐ 2/5 — production limitée ») donnaient une
+   réponse immédiate, sans compte ni setup. « Chez toi » est plus juste mais vide pour un visiteur
+   — et la PWA est le canal d'acquisition. **Correction** : sans setup, « Chez toi » affiche les
+   verdicts du moteur sur **quatre setups préréglés** aux mêmes noms — *Été court dehors*, *Fenêtre
+   sans LED*, *Taillé court*, *LED / tente* — définis dans `content/setups/presets.json`. Ce ne
+   sont pas des notes écrites à la main (la vision l'interdit) : c'est le moteur qui tourne sur des
+   presets, et le verdict dit « pour un setup type ». Dès que l'utilisateur a un setup, les siens
+   remplacent les presets.
+2. **« Informations clés » en quatre gros chiffres** (hauteur, maturation, pot minimum, pot
+   recommandé) : le meilleur écran du prompt pour la compréhension rapide. **Correction** : écran
+   **« En chiffres »** rétabli après « Chez toi » ; hauteur et pots n'apparaissent plus ailleurs.
+3. **La règle de simplification** du prompt — *supprime les informations secondaires, transforme
+   en mots-clés, agrandis les blocs, allonge la fiche, ne réduis jamais la police* — devient la
+   règle de chaque section, avec des bornes strictes sur les sections nouvelles (≤ 4 setups, ≤ 3
+   semenciers, ≤ 5 résistances visibles ; le reste derrière « Détails ›»).
+
+**Ce qu'on assume** : 12 à 16 écrans au lieu d'une image. Qui veut tout voir défile plus ; les
+trois premiers écrans répondent déjà aux questions principales, la carte y répond avant même
+d'ouvrir la fiche.
+
 ## 2. Les lecteurs et leurs questions
 
 Deux lecteurs ([vision § 2](../product/vision.md)), trois situations. Chaque question ci-dessous
@@ -106,22 +138,25 @@ existe ; rien n'est affiché vide.
 | 1 | **Héros** | photo héros | nom en très grand, espèce en petit, accroche manuscrite, badge de particularité | 1 image, 1 accroche, 1 badge |
 | 2 | **Identité** | — | 4 cartes : espèce · origine · créée par (ou « type traditionnel ») · particularité ; + une ligne **statut** : « Courante — 7 semenciers » / « Spécialité de Tummelsta » / « Rare » | 4 cartes + 1 ligne |
 | 3 | **Évaluations** | — | 6 lignes : goût, force, précocité, facilité, productivité, petit pot — picto, libellé, 5 pictos, note, microphrase | 6 lignes |
-| 4 | **Chez toi** ◦ | — | un verdict par setup de l'utilisateur : nom du lieu, ✅✅⚠️, une raison par picto ; sans setup : « Dis-nous où tu cultives » | 1 carte par setup |
-| 5 | **La plante** | plante entière ; plant en pot à l'échelle (main ou pot 10 L) | hauteur · largeur · port · vit plusieurs années ✓/✗ · accepte la taille | 2 images + 5 lignes |
-| 6 | **Le fruit** | fruit + coupe | couleur (avec la séquence vert → rouge) · taille · forme · arômes · brûlure (arrivée, durée) · usages | 2 images + 6 lignes |
-| 7 | **Culture** | — | lumière · chaleur · froid · saison courte · pot mini / recommandé · eau (tolérance sécheresse) · **graines : se ressème conforme ✅ / F1 ✗ / en sélection ⚠️** | 7-8 lignes |
-| 8 | **Calendrier** ◦ | frise | semis → repiquage → premières fleurs → premiers fruits → dernière récolte, calée sur la zone climatique de l'utilisateur ; sinon frise générique « jours après repiquage » | 1 frise |
-| 9 | **Ça résiste à quoi ?** ◦ | — | axes prouvés seulement : sécheresse, sol lourd, froid, canicule, peu de lumière, sol pauvre, vent, gel, taille ; chaque ligne porte « observé » ou « estimé » | 0-9 lignes |
-| 10 | **Observé** ◦ | — | par scénario avec preuve : « Derrière une fenêtre sans LED : fruits mûrs — observé (B), un cultivateur, pays de Galles » | 1 carte par scénario |
-| 11 | **Points forts** / **Faiblesses** | feuille | carte verte puis carte rouge | 3-5 + 3-5 |
-| 12 | **Conseils** | — | 3-5 microphrases à picto | 3-5 |
-| 13 | **Formes et proches** ◦ | vignettes | « Existe aussi en : Chocolate, Mustard, White » (formes) · « À comparer avec : 7 Pot Primo, Trinidad Moruga » (lignée, voisins) | 2 rangées |
-| 14 | **Où trouver des graines** | logos ou noms | 3 semenciers en tête (producteurs d'abord, rang de vente si connu, pays, expédie vers toi ✓) + « et 5 autres → » | 3 cartes |
-| 15 | **Clôture** | fleur ou feuille | la phrase de fin (« Plus qu'un piment, une légende ! ») | 1 phrase |
-| 16 | **Sources** | — | un dernier lien « Sources ›» ; les autres détails sont sous leur section | 1 lien |
+| 4 | **Chez toi** | — | une grande carte par setup : nom, ✅✅⚠️, une microphrase (« Production limitée ») ; **sans setup, les quatre presets** Été court dehors · Fenêtre sans LED · Taillé court · LED / tente, verdicts calculés par le moteur, sous-titre « pour un setup type » | ≤ 4 cartes |
+| 5 | **En chiffres** | — | quatre grandes cartes, valeurs énormes : 🌿 hauteur · ⏱ maturation (jours après repiquage) · 🪴 pot minimum · 🪴 pot recommandé ; « ~ » devant une estimation | 4 cartes |
+| 6 | **La plante** | plante entière ; plant en pot à l'échelle (main ou pot 10 L) | largeur · port · vit plusieurs années ✓/✗ · accepte la taille | 2 images + 4 lignes |
+| 7 | **Le fruit** | fruit + coupe | couleur (avec la séquence vert → rouge) · taille · forme · arômes · brûlure (arrivée, durée) · usages | 2 images + 6 lignes |
+| 8 | **Culture** | — | lumière · chaleur · froid · saison courte · eau (tolérance sécheresse) · **graines : se ressème conforme ✅ / F1 ✗ / en sélection ⚠️** | 6 lignes |
+| 9 | **Calendrier** ◦ | frise | semis → repiquage → premières fleurs → premiers fruits → dernière récolte, calée sur la zone climatique de l'utilisateur ; sinon frise générique « jours après repiquage » | 1 frise |
+| 10 | **Ça résiste à quoi ?** ◦ | — | axes prouvés seulement : sécheresse, sol lourd, froid, canicule, peu de lumière, sol pauvre, vent, gel, taille ; chaque ligne porte « observé » ou « estimé » | ≤ 5 lignes visibles, le reste en détails |
+| 11 | **Observé** ◦ | — | par scénario avec preuve : « Derrière une fenêtre sans LED : fruits mûrs — observé (B), un cultivateur, pays de Galles » | 1 carte par scénario |
+| 12 | **Points forts** / **Faiblesses** | feuille | carte verte puis carte rouge | 3-5 + 3-5 |
+| 13 | **Conseils** | — | 3-5 microphrases à picto | 3-5 |
+| 14 | **Formes et proches** ◦ | vignettes | « Existe aussi en : Chocolate, Mustard, White » (formes) · « À comparer avec : 7 Pot Primo, Trinidad Moruga » (lignée, voisins) | 2 rangées |
+| 15 | **Où trouver des graines** | logos ou noms | 3 semenciers en tête (producteurs d'abord, rang de vente si connu, pays, expédie vers toi ✓) + « et 5 autres → » | 3 cartes |
+| 16 | **Clôture** | fleur ou feuille | la phrase de fin (« Plus qu'un piment, une légende ! ») | 1 phrase |
+| 17 | **Sources** | — | un dernier lien « Sources ›» ; les autres détails sont sous leur section | 1 lien |
 
-Longueur : 16 écrans au maximum, souvent 12. C'est plus long que les images ChatGPT (qui
-compressent tout en un) et c'est voulu : **on n'enlève pas d'information, on l'étale**.
+Longueur : 17 écrans au maximum, souvent 12. C'est plus long que les images ChatGPT (qui
+compressent tout en un) et c'est voulu : **on n'enlève pas d'information, on l'étale**. Règle de
+chaque section, reprise du prompt : si c'est trop dense — supprime le secondaire, transforme en
+mots-clés, agrandis, allonge ; ne réduis jamais la police.
 
 ## 5. Niveau 3 — les détails
 
@@ -163,8 +198,10 @@ Caroline du Sud, USA · créée par Ed Currie (PuckerButt) · record 2013-2023 �
 semenciers, n° 1 chez quatre d'entre eux** · Évaluations : goût 4 « fruité et intense », force 5
 « extrême », précocité 2 « cycle long », facilité 3 « demande de l'attention », productivité 4,
 petit pot 3 « possible avec taille » · Chez toi : Étagère LED 60 cm ✅✅⚠️ « lumière ✓, hauteur ✓ avec
-pincement, cycle long ⚠️ » · La plante : 60-100 cm · 40-70 cm · buisson étalé · vivace ✓ · taille
-acceptée ✓ · Le fruit : vert → rouge vif · 2-5 cm · bosselé, queue de scorpion · fruité, sucré,
+pincement, cycle long ⚠️ » (visiteur sans setup : Été court dehors ⚠️ « démarrage très précoce
+obligatoire » · Fenêtre sans LED ⚠️ « production limitée » · Taillé court ✅ · LED / tente ✅✅) · En
+chiffres : 60-100 cm · 100-120 j · 5 L · 10-15 L · La plante : 40-70 cm de large · buisson étalé ·
+vivace ✓ · taille acceptée ✓ · Le fruit : vert → rouge vif · 2-5 cm · bosselé, queue de scorpion · fruité, sucré,
 cannelle, chocolat · brûlure lente et très longue · sauces, poudre, flocons (très petites
 quantités) · Culture : lumière forte · chaleur ✓ · nuits fraîches ✗ · saison courte ✗ · pot 5 L mini,
 10-15 L conseillé · eau régulière · **graines : se ressème conforme ✅** · Calendrier (zone
@@ -245,7 +282,8 @@ tout : Tummelsta seul ; Black Pearl (la parente) chez 6 semenciers · Sources : 
 **Ce que le tableau des questions ajoute à la structure v3** :
 
 - `highlights` porte aussi le badge héros (un seul objet, `badge` disparaît).
-- Section « Chez toi » : rien à stocker, tout vient du moteur ; mais la fiche doit exposer chaque
+- Section « Chez toi » : rien à stocker dans la fiche, tout vient du moteur ; les quatre presets
+  vivent dans `content/setups/presets.json` (même modèle qu'un setup utilisateur) ; mais la fiche doit exposer chaque
   trait avec une microphrase de raison réutilisable par le verdict (`traits.*.why` devient
   obligatoire pour les traits qui pèsent dans le verdict : lumière, froid, hauteur, pot).
 - Ligne « graines : se ressème » : dérivée de `market.stability` + `chili.reproduction.selfFertile`,
@@ -311,6 +349,9 @@ La note utilise la **borne basse** de la fourchette retenue (la plus prudente) ;
 7. **Images par fiche** : cinq (héros, plante, fruit, coupe, fleur) ou sept (+ plant en pot à
    l'échelle, jeune plant) ? *Proposition : cinq obligatoires, deux optionnelles ; TODO-IMAGES
    s'en charge.*
+8. **Presets « Chez toi »** pour le visiteur sans setup (§ 1 bis) : les quatre modes historiques
+   calculés par le moteur, ou rien avant qu'il crée un setup ? *Proposition : les quatre presets —
+   c'est ce qui rendait les fiches ChatGPT intuitives, et le calcul respecte la vision.*
 
 Après validation : maquettes des trois niveaux (étape 4), puis échelle et règle du niveau en
 langage clair (étape 5), puis seulement le schéma v4 (étape 6).
