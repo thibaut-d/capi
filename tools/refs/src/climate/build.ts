@@ -18,16 +18,24 @@ function split(line: string): string[] {
   return f;
 }
 
+// Number(x) || null collapse un 0 réel (altitude, tn froid, GDD…) en null : 0 est falsy en JS.
+// On distingue explicitement « case vide » de « zéro mesuré ».
+export function num(x: string | undefined): number | null {
+  if (x === undefined || x.trim() === '') return null;
+  const n = Number(x);
+  return Number.isFinite(n) ? n : null;
+}
+
 export function buildCities(): string {
-  const lines = readFileSync(CSV, 'utf8').split('\n').filter(Boolean);
+  const lines = readFileSync(CSV, 'utf8').split('\n').map((l) => l.replace(/\r$/, '')).filter(Boolean);
   const head = split(lines[0]!);
   const ix = (k: string) => head.indexOf(k);
   const rows = lines.slice(1).map(split).map((f) => ({
     name: f[ix('ville')], country: f[ix('pays')], zone: f[ix('zone_capi_groupe_initial')],
-    lat: Number(f[ix('latitude_N')]) || null, alt: Number(f[ix('altitude_m')]) || null,
-    tnWarm: Number(f[ix('tn_mois_chaud_C')]) || null, tnCold: Number(f[ix('tmin_moyen_mois_froid_C')]) || null,
-    gdd: Number(f[ix('gdd_base10_ete_12moyennes')]) || null, gddDaily: Number(f[ix('gdd_base10_ete_quotidien')]) || null,
-    frostFreeDays: Number(f[ix('jours_sans_gel_mesures')]) || null, cases: f[ix('cases')], modifiers: f[ix('modificateurs')]?.split(', ').filter(Boolean) ?? [],
+    lat: num(f[ix('latitude_N')]), alt: num(f[ix('altitude_m')]),
+    tnWarm: num(f[ix('tn_mois_chaud_C')]), tnCold: num(f[ix('tmin_moyen_mois_froid_C')]),
+    gdd: num(f[ix('gdd_base10_ete_12moyennes')]), gddDaily: num(f[ix('gdd_base10_ete_quotidien')]),
+    frostFreeDays: num(f[ix('jours_sans_gel_mesures')]), cases: f[ix('cases')], modifiers: f[ix('modificateurs')]?.split(', ').filter(Boolean) ?? [],
     hemisphere: f[ix('hemisphere')],
   }));
   const validated = z.array(referenceCitySchema).parse(rows);
