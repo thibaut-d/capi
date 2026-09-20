@@ -3,6 +3,7 @@ import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
 import pagefind from 'astro-pagefind';
+import AstroPWA from '@vite-pwa/astro';
 
 const site = 'https://capi.example'; // remplacé par le domaine quand il existe
 
@@ -16,6 +17,46 @@ export default defineConfig({
     // `/app/**` est l'application (noindex) : rien à indexer non plus.
     sitemap({ filter: (page) => page !== `${site}/` && !page.startsWith(`${site}/app/`), i18n: { defaultLocale: 'fr', locales: { fr: 'fr-FR', en: 'en-GB' } } }),
     pagefind(),
+    // Pré-cache limité à l'app, l'index léger et la tranche verticale (spec § 2.2) : jamais les
+    // milliers de pages du guide/des variétés. `navigateFallback` ne s'applique qu'à `/app/**`
+    // (allowlist) pour ne jamais détourner une navigation vers une page statique hors ligne.
+    AstroPWA({
+      registerType: 'autoUpdate',
+      manifest: {
+        name: 'Capi',
+        short_name: 'Capi',
+        lang: 'fr',
+        start_url: '/app',
+        scope: '/',
+        display: 'standalone',
+        background_color: '#F4EFE6',
+        theme_color: '#D2261C',
+        icons: [
+          { src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+          { src: '/icons/maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+        ],
+      },
+      workbox: {
+        navigateFallback: '/app',
+        navigateFallbackAllowlist: [/^\/app/],
+        globPatterns: [
+          'app/**/*.{html,js,css}',
+          'fr/index.html',
+          'en/index.html',
+          'fr/varietes/carolina-reaper/index.html',
+          'fr/guide/**/*.html',
+          'pagefind/**',
+          'fonts/*.woff2',
+          'varieties.index.json',
+          '_astro/*.{js,css}',
+        ],
+        runtimeCaching: [
+          { urlPattern: ({ url }) => url.pathname.startsWith('/images/'), handler: 'StaleWhileRevalidate', options: { cacheName: 'images' } },
+          { urlPattern: ({ url }) => /^\/(fr|en)\/varietes\//.test(url.pathname), handler: 'StaleWhileRevalidate', options: { cacheName: 'varieties' } },
+        ],
+      },
+    }),
   ],
   i18n: { defaultLocale: 'fr', locales: ['fr', 'en'], routing: { prefixDefaultLocale: true } },
 });

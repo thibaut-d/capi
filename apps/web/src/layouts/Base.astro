@@ -24,6 +24,7 @@ const preloaded = ['atkinson-hyperlegible-400', 'anton-400', 'permanent-marker-4
     {!noindex && <link rel="alternate" hreflang="x-default" href={new URL(getRelativeLocaleUrl('fr', path), Astro.site).href} />}
     <link rel="manifest" href="/manifest.webmanifest" />
     {preloaded.map((f) => <link rel="preload" as="font" type="font/woff2" crossorigin href={`/fonts/${f}.woff2`} />)}
+    <script>import '../pwa';</script>
   </head>
   <body>
     <main data-pagefind-body={indexable ? true : undefined}>

@@ -1,4 +1,5 @@
 /// <reference types="astro/client" />
+/// <reference types="vite-plugin-pwa/client" />
 
 // `astro-pagefind@2` expose son composant de recherche via `astro-pagefind/components/Search.astro`
 // (export par défaut). TypeScript ne sait pas typer un `.astro` importé depuis un sous-chemin de
