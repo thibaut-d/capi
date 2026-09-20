@@ -19,5 +19,8 @@ britannique) — un F1 industriel dont on connaît le lieu, ce qui est rare.
 ## À chercher
 SHU mesuré ; la fiche Thompson & Morgan (403 pour les robots) ; photo libre.
 
-## Axes précocité et goût (2026-09-19)
+## Axes précocité et goût (2026-09-20)
 - [Pepper Cayennetta F1](https://all-americaselections.org/product/pepper-cayennetta/) — All-America Selections, anglais, fiche de lauréat (inspiration seule) : 69 j depuis la plantation (97 depuis le semis) ; 60 cm ; juges « Excellent pepper flavor that outshone all the comparison varieties ».
+- [Your favorite chili to grow & eat?](https://www.reddit.com/r/HotPeppers/comments/1s0ygb3/your_favorite_chili_to_grow_eat/) — Reddit r/HotPeppers (inspiration seule) : grzllyyep cite Cayennetta comme son équilibre parfait de piquant et de portion ; avis bref, sans arôme ni préparation.
+
+Score gustatif dérivé : **3 B — Bon**. Deux sources indépendantes positives, mais encore vagues.

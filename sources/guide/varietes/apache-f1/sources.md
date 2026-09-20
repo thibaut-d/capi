@@ -102,7 +102,7 @@ de fruit différentes — Der_Tobi 2011) ; le nom recouvre peut-être deux hybri
 
 ## Identité, goût et taille (2026-09-19, dossier « apache » fusionné ici)
 
-Apache F1, *Capsicum annuum*, hybride compact britannique (RHS AGM 2006, reconfirmé 2023), 70 000-80 000 SHU annoncés. Dossier ouvert pour l'axe `TASTE_REPUTATION` le 2026-09-19 ; score dérivé **3 C — Bon** depuis le témoignage Reddit lu le 2026-09-20. L'AGM ne juge pas la saveur et l'unique avis indépendant reste vague.
+Apache F1, *Capsicum annuum*, hybride compact britannique (RHS AGM 2006, reconfirmé 2023), 70 000-80 000 SHU annoncés. Dossier ouvert pour l'axe `TASTE_REPUTATION` le 2026-09-19 ; score dérivé **3 B — Bon** depuis deux témoignages Reddit indépendants lus le 2026-09-20. L'AGM ne juge pas la saveur et les deux avis restent vagues.
 
 ### Guides et articles
 - [Chilli pepper Trial Results](https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/chilli-peppers) — RHS, anglais, résultats d'essai 2023
@@ -121,6 +121,7 @@ Apache F1, *Capsicum annuum*, hybride compact britannique (RHS AGM 2006, reconfi
 
 ### Témoignage Reddit lu le 2026-09-20
 - [Whatever pepper varieties are recommended and get the most upvotes I will buy](https://www.reddit.com/r/HotPeppers/comments/1tono6v/whatever_pepper_varieties_are_recommended_and_get/) — Reddit r/HotPeppers, anglais, fil de forum (inspiration seule) : ShinraJosh1991 cultive Apache F1 depuis plusieurs années et le dit toujours son piment préféré pour garnir une pizza ; avis positif mais sans descripteur aromatique.
+- [What's the best tasting pepper regardless of heat?](https://www.reddit.com/r/PepperLovers/comments/1fdqc7r/whats_the_best_tasting_pepper_regardless_of_heat/) — Reddit r/PepperLovers, anglais, fil de forum (inspiration seule) : Freedive-Spearo loue la saveur d'un plant vendu comme « Apache » et le succès de la sauce préparée avec ; l'identité F1 n'est toutefois pas démontrée et les autres ingrédients de la sauce sont inconnus.
 
 ## Tops et flops des forums allemands (2026-09-20)
 

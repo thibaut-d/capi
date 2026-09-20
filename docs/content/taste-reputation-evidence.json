@@ -1738,6 +1738,46 @@
       "publisher": "Reddit r/GustoItalia",
       "rights": "inspiration seule",
       "sellsSeeds": false
+    },
+    {
+      "id": "reddit-hotpeppers-favorite-grow-eat-2026",
+      "url": "https://www.reddit.com/r/HotPeppers/comments/1s0ygb3/your_favorite_chili_to_grow_eat/",
+      "type": "forum",
+      "publisher": "Reddit r/HotPeppers",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "reddit-hotpeppers-compact-varieties-2024",
+      "url": "https://www.reddit.com/r/HotPeppers/comments/1af0b7j/best_compact_24_or_under_varieties/",
+      "type": "forum",
+      "publisher": "Reddit r/HotPeppers",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "reddit-hotpeppers-present-id-2019",
+      "url": "https://www.reddit.com/r/HotPeppers/comments/dwrw3k/got_these_as_a_present_but_no_idea_what_they_are/",
+      "type": "forum",
+      "publisher": "Reddit r/HotPeppers",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "reddit-pepperlovers-best-tasting-2024",
+      "url": "https://www.reddit.com/r/PepperLovers/comments/1fdqc7r/whats_the_best_tasting_pepper_regardless_of_heat/",
+      "type": "forum",
+      "publisher": "Reddit r/PepperLovers",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "reddit-hotpeppers-aji-fantasy-ripe-2026",
+      "url": "https://www.reddit.com/r/HotPeppers/comments/1v5r139/how_long_until_ajis_are_ripe/",
+      "type": "forum",
+      "publisher": "Reddit r/HotPeppers",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
     }
   ],
   "observations": [
@@ -5841,6 +5881,83 @@
       "quote": "Per me non sono nulla di speciale, uno degli alimenti lucani più sopravvalutati [...] personalmente non li ritengo niente di che ne come snack ne nei sughi o sbriciolati nei piatti o come ingrediente in generale...",
       "limits": "contre-avis après plusieurs dégustations en Basilicate ; porte sur les peperoni cruschi sans certification variétale explicitée",
       "scope": "lineage",
+      "verified": true,
+      "reviewedOn": "2026-09-20"
+    },
+    {
+      "id": "obs-taste-cayennetta-f1-reddit-grzllyyep",
+      "cultivarId": "cayennetta-f1",
+      "sourceId": "reddit-hotpeppers-favorite-grow-eat-2026",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "Cayenetta is perfect heat and portion for me",
+      "limits": "préférence personnelle très brève ; orthographe « Cayenetta » dans le commentaire ; aucun descripteur aromatique ni mode de consommation",
+      "verified": true,
+      "reviewedOn": "2026-09-20"
+    },
+    {
+      "id": "obs-taste-jalapeno-pot-a-peno-reddit-mwagner36143",
+      "cultivarId": "jalapeno-pot-a-peno",
+      "sourceId": "reddit-hotpeppers-compact-varieties-2024",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "fresh",
+      "descriptors": [
+        "sweet"
+      ],
+      "quote": "I absolutely love my pot-a-peno plant! I will never grow another regular jalapeño as long as I live. [...] If you like jalapeños this is the way to go they’re just as hot if not more so and they ripen to a sweet red as well.",
+      "limits": "avis mêlant goût et qualités de la plante ; le caractère sucré concerne expressément le fruit mûr rouge",
+      "verified": true,
+      "reviewedOn": "2026-09-20"
+    },
+    {
+      "id": "obs-taste-trepadeira-werner-reddit-zafarmer",
+      "cultivarId": "trepadeira-werner",
+      "sourceId": "reddit-hotpeppers-present-id-2019",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "fresh",
+      "descriptors": [
+        "sweet"
+      ],
+      "quote": "These ended up tasting really nice. It's quite sweet for a few seconds and then the heat builds, not too much though.",
+      "limits": "identification rétrospective par photo : l'auteur confirme ensuite que le fruit de gauche ressemble à Trepadeira Werner ; l'autre fruit est Masquerade",
+      "verified": true,
+      "reviewedOn": "2026-09-20"
+    },
+    {
+      "id": "obs-taste-apache-f1-reddit-freedive-spearo",
+      "cultivarId": "apache-f1",
+      "sourceId": "reddit-pepperlovers-best-tasting-2024",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "cooked",
+      "descriptors": [],
+      "quote": "There’s a little pepper plant I bought at the farmers market once and they’re called Apache peppers. Wonderful flavor with mild heat [...] Made hot sauce with them and gave out bottles for gifts and people couldn’t get enough.",
+      "limits": "plante achetée sous le nom Apache, sans preuve qu'il s'agisse bien de l'hybride F1 ; éloge lié surtout à une sauce dont les autres ingrédients ne sont pas précisés",
+      "verified": true,
+      "reviewedOn": "2026-09-20"
+    },
+    {
+      "id": "obs-taste-aji-fantasy-reddit-ocelotthis9319",
+      "cultivarId": "aji-fantasy-stripey",
+      "sourceId": "reddit-hotpeppers-aji-fantasy-ripe-2026",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "fresh",
+      "variant": "Aji Fantasy, forme crème / jaune",
+      "descriptors": [
+        "sweet"
+      ],
+      "quote": "Okay I just tried one, the flavour is very unique. Quite tangy and definitely sweet. [...] If you’ve ever had an unusually hot jalapeno I would say it’s on that level.",
+      "limits": "lignée Aji Fantasy, pas la sélection Stripey ; maturité du fruit encore discutée dans le fil ; « tangy » n'a pas d'équivalent dans le vocabulaire aromatique fermé",
       "verified": true,
       "reviewedOn": "2026-09-20"
     }
