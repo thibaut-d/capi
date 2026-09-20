@@ -15,7 +15,10 @@ Ce qu'on retient : La piparra basque du Gilda : cueillie verte, fine, 1 500 SHU 
   · Pages : fiche « Guindilla de Ibarra (piparra) », « Piments doux à sécher et à moudre »
   · Ce qu'on y prend : résumé lu : « La guindilla de Ibarra o piparra de Ibarra, es un ecotipo de guindilla elaborado en el País Vasco en la zona de Ibarra (Guipúzcoa) y es un producto de reconocida fama entre los consumidores por su sabor y ternura. Generalmente la piparra se consume encurtida, pero durante los meses de verano se ha popularizado comerla frita. Por otro lado, desde hace algunos años también están… »
 
-## Axe « réputation gustative » (2026-09-19)
+## Axe « réputation gustative » (2026-09-20)
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - Wikipédia ES « Guindilla de Ibarra » (déjà citée ci-dessus) entrée comme observation : « producto de reconocida fama entre los consumidores por su sabor y ternura ».
+- [Guindilla / Piparras Pepper Seeds Online?](https://www.reddit.com/r/gardening/comments/1q1ifjw/guindilla_piparras_pepper_seeds_online/) — Reddit r/gardening (inspiration seule) : Severe_Gap1161 dit pouvoir manger un bocal de piparras Matiz en une fois et cherche à les cultiver pour les préparer lui-même ; avis sur le produit mariné, pas encore sur sa propre récolte.
+
+Score dérivé : **3 B — Bon**. Deux sources indépendantes confirment l'attrait de la forme marinée ; le cru reste non documenté.

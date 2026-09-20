@@ -40,3 +40,11 @@ Ce qu'on retient : IGP de Basilicate : corne fine séchée en corde puis frite e
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Peperone di Senise (crusco) », « Piments doux à sécher et à moudre »
   · Ce qu'on y prend : résumé lu : « The peperone crusco, also known as crusco pepper outside Italy, is a typical product of the Basilicata region of Italy. »
+
+## Axe « réputation gustative » (2026-09-20)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Peperone di Senise](https://en.wikipedia.org/wiki/Peperone_di_Senise) — Wikipédia, anglais (CC BY-SA 4.0) : goût doux, chair fine et peu aqueuse ; forme séchée à l'origine du peperone crusco.
+- [Peperoni cruschi: ce li vogliono far piacere per forza!](https://www.reddit.com/r/GustoItalia/comments/1n31qew/peperoni_cruschi_ce_li_vogliono_far_piacere_per/) — Reddit r/GustoItalia (inspiration seule) : oneharmlesskitty ne les recommande pas seuls en snack mais les juge très bons en cuisine ; zenaboy, après plusieurs dégustations en Basilicate, les trouve au contraire surévalués dans tous les usages. Le fil parle de cruschi sans certification variétale explicite : observations de lignée.
+
+Score dérivé : **3 B — Bon**. Deux sources positives indépendantes, mais un contre-avis net et une incertitude sur la certification des produits goûtés.

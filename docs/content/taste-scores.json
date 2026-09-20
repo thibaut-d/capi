@@ -363,30 +363,31 @@
     {
       "estimated": false,
       "cultivarId": "aji-golden",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
         "G"
       ],
-      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
-      "descriptors": [],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum), Reddit r/Peppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "nutty"
+      ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 0,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-aji-golden-hotpain"
+        "obs-taste-aji-golden-hotpain",
+        "obs-taste-aji-golden-reddit-fuckingfuriousfire"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
-        "descripteurs aromatiques",
-        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {
@@ -1676,28 +1677,30 @@
     {
       "estimated": false,
       "cultivarId": "gernika",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
-        "P"
+        "P",
+        "G"
       ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (Interempresas (Víctor Comas, 2012))",
-      "caveat": "une seule source indépendante (Interempresas (Víctor Comas, 2012)) ; pas de panel ni d'appellation",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Interempresas (Víctor Comas, 2012)) · cultivateur (Reddit r/vegetablegardening)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 0,
-      "vaguePublishers": 1,
-      "independentPublishers": 1,
+      "vaguePublishers": 2,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-gernika-interempresas"
+        "obs-taste-gernika-interempresas",
+        "obs-taste-gernika-reddit-upstairsgeneral"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ]
@@ -1737,28 +1740,30 @@
     {
       "estimated": false,
       "cultivarId": "guindilla-de-ibarra",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
-        "P"
+        "P",
+        "G"
       ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
-      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Reddit r/gardening)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé cuisiné, pas cru",
       "descriptors": [],
       "freeDescriptors": [],
       "reputedForm": "cooked",
       "variants": [],
       "precisePublishers": 0,
-      "vaguePublishers": 1,
-      "independentPublishers": 1,
+      "vaguePublishers": 2,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-guindilla-ibarra-eswiki"
+        "obs-taste-guindilla-ibarra-eswiki",
+        "obs-taste-guindilla-ibarra-reddit-severe-gap1161"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ]
@@ -2176,29 +2181,32 @@
     {
       "estimated": false,
       "cultivarId": "malagueta",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
-        "P"
+        "P",
+        "G"
       ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
-      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Reddit r/hotsauce",
       "descriptors": [],
       "freeDescriptors": [],
-      "reputedForm": "cooked",
+      "reputedForm": null,
       "variants": [],
       "precisePublishers": 0,
-      "vaguePublishers": 1,
-      "independentPublishers": 1,
-      "negativePublishers": 0,
+      "vaguePublishers": 2,
+      "independentPublishers": 2,
+      "negativePublishers": 1,
       "observations": [
         "obs-taste-malagueta-wiki",
-        "obs-taste-malagueta-ark"
+        "obs-taste-malagueta-ark",
+        "obs-taste-malagueta-reddit-big-grab-6489",
+        "obs-taste-malagueta-reddit-netfatality"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ]
@@ -2326,26 +2334,29 @@
     {
       "estimated": false,
       "cultivarId": "peperone-di-senise",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
-        "P"
+        "P",
+        "G"
       ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
-      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Reddit r/GustoItalia)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Reddit r/GustoItalia",
       "descriptors": [
         "sweet"
       ],
       "freeDescriptors": [],
-      "reputedForm": "dried",
+      "reputedForm": null,
       "variants": [],
       "precisePublishers": 1,
-      "vaguePublishers": 0,
-      "independentPublishers": 1,
-      "negativePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 1,
       "observations": [
-        "obs-taste-senise-wiki"
+        "obs-taste-senise-wiki",
+        "obs-taste-peperone-di-senise-reddit-oneharmlesskitty",
+        "obs-taste-peperone-di-senise-reddit-zenaboy"
       ],
       "missing": [
         "signal O ou S",

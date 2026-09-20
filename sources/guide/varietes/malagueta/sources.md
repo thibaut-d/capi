@@ -25,3 +25,12 @@ mentionnée avec Wikipédia PT).
   · **Licence : CC BY 2.0** · Usage : fruits dressés sur pied avec un tangara (déjà cité au niveau transversal).
 - [File:Pimenta malagueta.jpg](https://commons.wikimedia.org/wiki/File:Pimenta_malagueta.jpg) — João José da Silva Pereira (2024)
   · **Licence : CC BY-SA 3.0** · Usage : fruits (fiche variété).
+
+## Axe « réputation gustative » (2026-09-20)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Malagueta pepper](https://en.wikipedia.org/wiki/Malagueta_pepper) — Wikipédia, anglais (CC BY-SA 4.0) : usage largement attesté dans le monde lusophone et dans la sauce piri-piri, sans descripteur aromatique.
+- [Malagueta plant starts](https://www.reddit.com/r/HotPeppers/comments/1kzbx4y/malagueta_plant_starts/) — Reddit r/HotPeppers (inspiration seule) : Big-Grab-6489 dit être tombé sous le charme de son goût et cherche des plants pour la cultiver.
+- [Look what I found! You guys ever seen this before?](https://www.reddit.com/r/hotsauce/comments/1i3m7y7/look_what_i_found_you_guys_ever_seen_this_before/) — Reddit r/hotsauce (inspiration seule) : netfatality livre le contre-avis « So bitter and just strange » ; forme consommée non précisée.
+
+Score dérivé : **3 B — Bon**. Deux sources positives indépendantes, avec un contre-avis gustatif explicite.
