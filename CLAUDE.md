@@ -4,8 +4,11 @@ Lis d'abord [AGENTS.md](AGENTS.md) : la méthode, l'autorité des documents et l
 utilisateur (UX → architecture de l'information → design) avant technique**. Ce fichier n'ajoute
 que ce qui est propre à Claude Code sur ce dépôt.
 
-- Windows 11, PowerShell ; le Bash Git est disponible pour les scripts POSIX courts. Les longs
-  heredocs passent mal dans l'outil Bash : écrire le script dans `tmp/` puis l'exécuter.
+- Windows 11, PowerShell ; le Bash Git est disponible pour les scripts POSIX courts. **Ne jamais
+  écrire un script par heredoc dans l'outil Bash** : il transforme les `\b`, `\d`, `\s` des
+  expressions régulières en caractères de contrôle invisibles (incident du 2026-09-20 : frontières
+  de mot perdues, 276 faux dossiers). Écrire tout script ou fichier avec l'outil Write, puis
+  l'exécuter.
 - Pas encore de scaffold applicatif : le dépôt contient `docs/`, `sources/`, `ideas/`, `scripts/`.
   Node 22 pour les scripts `.mjs`, Python 3 pour les manipulations de texte.
 - Sources web : ouvrir chaque URL avec WebFetch (ou curl) avant de la citer ; sur 403 ou page
