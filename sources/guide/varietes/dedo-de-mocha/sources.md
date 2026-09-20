@@ -15,3 +15,11 @@ Ce qu'on retient : Baccatum sans piquant (une pointe sur les plants stressés), 
 
 Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
 - [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : Patrick83 (découverte) « Dedo de Moça — Top Aroma, angenehme Schärfe, hoher Ertrag ».
+
+## Axe « réputation gustative » (2026-09-20)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : Patrick83 cite l'arôme, le piquant agréable et le rendement parmi les qualités de sa découverte.
+- [What is the most delicious pepper in your opinion?](https://www.reddit.com/r/HotPeppers/comments/1gm17qe/what_is_the_most_delicious_pepper_in_your_opinion/) — Reddit r/HotPeppers (inspiration seule) : Orbit_Jet juge les Dedo de Moça « super tasty », avec un piquant qui ne masque pas les autres saveurs. Observation de lignée : la sélection douce Sweet Ají n'est pas identifiée.
+
+Score dérivé : **3 B — Bon**. Deux sources indépendantes positives, mais sans descripteur aromatique précis et sans confirmation propre à la sélection douce.

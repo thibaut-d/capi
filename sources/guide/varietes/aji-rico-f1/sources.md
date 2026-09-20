@@ -15,5 +15,8 @@ flavor and warm heat level », 50-55 j (vert) / 70-75 j (rouge) après plantatio
 ## À chercher
 SHU mesuré ; parentage ; photo libre.
 
-## Axes précocité et goût (2026-09-19)
+## Axes précocité et goût (2026-09-20)
 - [Pepper Aji Rico F1](https://all-americaselections.org/product/pepper-aji-rico/) — All-America Selections, anglais, fiche de lauréat (inspiration seule) : 50-55 j vert / 70-75 j rouge depuis la plantation ; 75-90 cm ; « The first of its kind: a hybrid hot pepper from the Capsicum baccatum species that matures early for short-season production » ; juges « Crispy and thin-walled with a warm level of heat ».
+- [Which variety of hot peppers that you grew this year will you definitely grow again?](https://www.reddit.com/r/HotPeppers/comments/17ci5e6/which_variety_of_hot_peppers_that_you_grew_this/) — Reddit r/HotPeppers (inspiration seule) : esobofh, après une saison à Vancouver, le décrit comme très savoureux, croquant et charnu, et veut le reconduire chaque année.
+
+Score gustatif dérivé : **3 B — Bon**. Deux sources indépendantes positives, mais aucun arôme du vocabulaire fermé n'est encore nommé.

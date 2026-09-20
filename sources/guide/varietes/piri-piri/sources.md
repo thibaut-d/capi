@@ -14,7 +14,10 @@ Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/cont
   · Pages : « Origine, culture »
   · Ce qu'on y prend : souche rapportée du Mozambique ; gousses un peu plus grosses que le piri-piri standard, chair et fruité, niveau 4/10 ; 1,2–1,5 m en bonnes conditions ; poulet piri-piri, séché en flocons ; germination rapide et fiable (avis 10/10 à 5 étoiles).
 
-## Axe « réputation gustative » (2026-09-19)
+## Axe « réputation gustative » (2026-09-20)
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Piri piri](https://en.wikipedia.org/wiki/Piri_piri) — Wikipédia, anglais (CC BY-SA 4.0) : *C. frutescens*, 50 000-175 000 SHU ; sauce portugaise et sud-africaine (Angola, Mozambique, Nando's) — rôle culinaire, pas de descripteur.
+- [Which pepper variety should I grow?](https://www.reddit.com/r/HotPeppers/comments/gqfsms/which_pepper_variety_should_i_grow/) — Reddit r/HotPeppers (inspiration seule) : Sunkohra le recommande séché, en sauce ou frais avec de la viande, et juge son goût « amazing ». Observation de lignée, sans souche précisée.
+
+Score dérivé : **3 B — Bon**. Deux sources indépendantes confirment l'intérêt culinaire, sans descripteur aromatique précis.
