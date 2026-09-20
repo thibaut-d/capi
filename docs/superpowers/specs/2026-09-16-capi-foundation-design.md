@@ -11,6 +11,14 @@ fiche longue, détails), bloc `market` (semenciers, stabilité, variété propre
 regroupement, référentiel des semenciers ; détail dans
 [variety-card-structure.md](../../content/variety-card-structure.md) v3 et chantiers dans
 [TODO.md](../../../TODO.md). Le reste de la spec ne change pas.
+**Révision 4 du 2026-09-20 : la stack à l'échelle du contenu réel.** Relecture technique validée par
+le propriétaire : contenu servi en deux niveaux (index léger + fiches à la demande) et pré-cache
+limité ; Cloudflare Workers avec assets statiques plutôt que Pages ; collections de contenu Astro
+(Content Layer) sur nos schémas Zod ; routage i18n natif d'Astro pour les pages statiques ; les
+pipelines de données deviennent `tools/refs` avec leurs sorties dans `packages/content/refs` ;
+recherche Pagefind, sitemap et images OG ; accessibilité mesurée (axe, Lighthouse) et police
+lisible ; restes de la révision 1 retirés du § 1 ; `de` avant `es`. Sections touchées : 1, 2.2,
+3.1-3.3, 7, 8, 9, 13.
 Statut : validé par le propriétaire section par section en conversation, en attente de relecture
 du document écrit.
 
@@ -56,7 +64,8 @@ il est réutilisable par un site ou un générateur de fiches sans changement.
 Contraintes de produit décidées le 2026-09-16 :
 
 - **Internationalisé dès la première chaîne.** Langues dans l'ordre : `fr`, puis `en`, `de`, `es`,
-  `it`. Le socle livre `fr` complet et `en` partiel pour prouver le mécanisme.
+  `it` — `de` avant `es` depuis le 2026-09-20 (Allemagne : zone 5 et culture domestique du
+  cannabis légale, [cannabis-legal-markets-notes.md](../../content/cannabis-legal-markets-notes.md)). Le socle livre `fr` complet et `en` partiel pour prouver le mécanisme.
 - **Le contenu éditorial vit dans le repo**, en JSON validé par Zod, embarqué au build. La base
   locale ne contient que les données utilisateur.
 - **Sauvegarde sans serveur** : export/import manuel d'une archive (téléchargement / partage de
@@ -92,8 +101,8 @@ Contraintes de produit décidées le 2026-09-16 :
   où le contenu ou les données en dépendent, et vaut `chili` pour l'instant** — voir section 4.6.
   Aucun nom de table, de route, de clé i18n, de type ou de composant ne dit « piment » quand il veut
   dire « plante cultivée ».
-- **Android d'abord, iOS ensuite**, sans Mac (EAS Build). Testé sur Expo Go pendant le socle.
-- **100 % React Native / Expo**, aucun module natif Kotlin ou Swift écrit pour ce projet.
+- **PWA d'abord** (révision 2) ; l'application mobile suit, Android puis iOS sans Mac (EAS Build),
+  100 % React Native / Expo, aucun module natif Kotlin ou Swift écrit pour ce projet.
 - Codé par Claude Code. **ChatGPT Codex est le second agent**, en charge des illustrations et, à
   l'occasion, de code sur la partie illustration de l'app ; `AGENTS.md` est le contrat commun,
   `TODO-IMAGES.md` sa liste de travail. Les images de contenu viennent de deux sources seulement :
@@ -130,14 +139,17 @@ sont que des couches de rendu.
 | --- | --- | --- |
 | Cadre | **Astro** (sortie statique) | Contenu d'abord, 0 Ko de JavaScript par défaut : les ~700 pages du guide et les fiches variétés sont du HTML indexable par Google, partageable par URL, léger sur mobile. C'est le canal d'acquisition |
 | Interactivité | **Îlots React 19** (`client:load` / `client:visible`) sur les pages de contenu ; **application React montée sous `/app/*`** avec **TanStack Router** pour le planificateur (Mes graines, emplacements, plants, journal, doctor) | Le catalogue est un site, le planificateur est une app ; Astro sert les deux |
-| PWA | **@vite-pwa/astro** (Workbox) : manifeste, service worker, pré-cache du contenu et de l'app, `stale-while-revalidate` pour les images | Installable, hors ligne pour l'essentiel |
+| PWA | **@vite-pwa/astro** (Workbox) : manifeste, service worker ; **pré-cache de l'application, de l'index de contenu et des pages déjà visitées** — jamais des milliers de pages ; `stale-while-revalidate` pour les images et les fiches | Installable, hors ligne pour l'essentiel |
+| Recherche | **Pagefind** (index statique généré au build) pour le guide ; l'index léger du catalogue (§ 3.3) consommé par un îlot pour les filtres | Zéro serveur ; 754 pages cherchables |
+| SEO et partage | `@astrojs/sitemap` (multilingue), images Open Graph générées au build (satori) pour les fiches et les pages | Le catalogue indexé est le canal d'acquisition |
 | Données utilisateur | **IndexedDB via Dexie** (+ `dexie-react-hooks` pour la réactivité) | Le seul stockage structuré durable du navigateur ; export/import ZIP (`fflate`) et synchro facultative par Google Drive appData plus tard |
 | Styles | CSS natif (variables générées depuis `packages/tokens`), pas de framework utilitaire | Identité forte, peu de variantes ; les fiches ne sont pas Material |
 | SVG | Inline (Astro) et composants React | Coups de pinceau, pictos pleins |
-| Polices | Fichiers locaux, `font-display: swap`, préchargées par Astro | |
+| Polices | Fichiers locaux, `font-display: swap`, préchargées par Astro ; police de lecture choisie pour la lisibilité (**Atkinson Hyperlegible** ou **Luciole**, conçues et évaluées pour ça, plutôt qu'OpenDyslexic dont les preuves sont faibles) — décision définitive au socle, sur capture | Lecteur dyslexique |
+| Accessibilité | **axe** dans Playwright et budget **Lighthouse** (performance, accessibilité, SEO, PWA) en CI | « Lisibilité d'abord » est vérifié, pas déclaré |
 | Photos | `<input type="file" capture>`, stockées en Blob dans IndexedDB, réduites côté client ; facultatives et signalées « effaçables avec les données du navigateur » ; jamais hébergées par nous | Vision §19 et ideas/pwa.md |
 | Partage | Web Share API (`navigator.share`) avec repli « copier le lien » ; cartes rendues en image par `html-to-image` | |
-| Hébergement | **Cloudflare Pages** (site) + **Cloudflare R2** (images de contenu via CDN) ; domaine à choisir | Coût ≈ 0 au lancement |
+| Hébergement | **Cloudflare Workers avec assets statiques** (site) + **Cloudflare R2** (images de contenu via CDN) ; domaine à choisir | Coût ≈ 0 au lancement ; Cloudflare oriente les nouveaux projets vers Workers plutôt que Pages, et le petit backend de la feature 13 (droits, Stripe) vit au même endroit (Workers + KV ou D1) |
 | Analytique | Aucune au lancement ; au plus Cloudflare Web Analytics (sans cookie) | |
 
 ### 2.3 Mobile — ensuite (`apps/mobile`)
@@ -166,7 +178,8 @@ comme repli si un seul routeur devient nécessaire), Tailwind, un backend au lan
 capi/
 ├── packages/
 │   ├── content/              # Contenu éditorial : données validées, pas de code métier
-│   │   ├── crops/, varieties/, pages/, paths/, collections/, glossary/, doctor/, setups/, refs/
+│   │   ├── crops/, varieties/, pages/, paths/, collections/, glossary/, doctor/, setups/
+│   │   ├── refs/             # données de référence produites par tools/refs : climate/ (villes, normales), scores, preuves
 │   │   ├── schemas/          # Zod : le contrat de chaque type de contenu
 │   │   ├── images.json       # manifeste des images (chemin R2, crédits, licence)
 │   │   └── src/index.ts      # charge + valide tout ; expose des collections typées
@@ -189,6 +202,7 @@ capi/
 │   └── mobile/               # Expo (plus tard) : app/ (routes), src/{db,features,ui,services,i18n}
 ├── tools/
 │   ├── validate-content/     # Zod + références croisées + images ; utilisé en CI
+│   ├── refs/                 # pipelines de données (climat Météo-France / DWD / …, scores dérivés des preuves, arbre du guide) → packages/content/refs ; testés
 │   └── book/                 # plus tard : JSON → PDF KDP
 ├── sources/  docs/  ideas/  scripts/
 ├── AGENTS.md  CLAUDE.md  TODO.md  SPEC.md  README.md
@@ -204,6 +218,10 @@ violation fait échouer le gate.
    là, testable en Vitest pur.
 2. **`packages/content` est de la donnée.** Le code n'y lit rien directement : il passe par
    `content/src/index.ts`, qui expose des collections déjà validées et typées par inférence Zod.
+   Sur le web, les pages Astro utilisent les **collections de contenu d'Astro (Content Layer,
+   loaders `glob`/`file`) déclarées avec les mêmes schémas Zod** — une seule source de vérité,
+   `getCollection` typé, cache de build et références croisées gratuits ; `content/src/index.ts`
+   reste l'entrée du domaine, de `/app` et du mobile.
 3. **`packages/tokens` ne connaît aucune plateforme** : des valeurs et des SVG, rendus en CSS par
    `apps/web` et en `StyleSheet` par `apps/mobile`.
 4. **Les apps implémentent les interfaces de `domain/repo`** (Dexie sur le web, Drizzle sur mobile)
@@ -215,8 +233,11 @@ violation fait échouer le gate.
 
 Sur le web : à la construction, Astro lit `packages/content` et génère une page HTML par page de
 guide, par variété, par collection et par parcours (avec `generateStaticParams` équivalent :
-`getStaticPaths`). À l'exécution, l'application `/app` lit le même contenu (bundle JSON, mis en
-cache par le service worker) + les tables utilisateur (Dexie, `useLiveQuery`) → `domain/`
+`getStaticPaths`). À l'exécution, l'application `/app` lit le même contenu **en deux niveaux** : un **index
+léger** (identifiant, nom, espèce, traits et scores nécessaires au moteur et aux filtres —
+quelques centaines de Ko, mis en cache par le service worker) et des **fiches complètes chargées à
+la demande**, un fichier par variété et par langue ; jamais tout le catalogue dans un bundle
++ les tables utilisateur (Dexie, `useLiveQuery`) → `domain/`
 calcule → les écrans React composent avec `ui/`. Zustand porte uniquement ce qui n'est ni contenu
 ni persistant en base : langue choisie, filtres courants, préférences d'affichage.
 
@@ -591,10 +612,12 @@ l'agent livre, demande une capture, le propriétaire commente, l'agent itère. U
 
 ## 7. Internationalisation
 
-- i18next initialisé une fois par app, langue par défaut celle du navigateur / de l'appareil si
-  supportée, sinon `fr`. Changement de langue dans les réglages, persisté par Zustand. Sur le web,
-  les pages de contenu sont **générées par langue** (`/fr/guide/…`, `/en/guide/…`) pour être
-  indexées séparément, avec `hreflang` ; l'application `/app` change de langue à chaud.
+- Sur le web, les pages de contenu sont **générées par langue** (`/fr/guide/…`, `/en/guide/…`)
+  par le **routage i18n natif d'Astro** (`i18n` de la config : locales, `defaultLocale: 'fr'`,
+  repli vers `fr`, `hreflang` et sitemap multilingue fournis) ; i18next n'est utilisé que par
+  l'application `/app` (et par le mobile), initialisé une fois, langue par défaut celle du
+  navigateur / de l'appareil si supportée, sinon `fr`, changement de langue à chaud dans les
+  réglages, persisté par Zustand.
 - Chaînes d'interface dans `src/i18n/locales/<lang>.json`, organisées par feature. **Aucune chaîne
   visible en dur dans un composant ou un écran** — c'est la règle la plus facile à casser, une
   chaîne à la fois ; elle s'applique dès la première ligne de code UI.
@@ -628,7 +651,8 @@ ADR initiaux :
 6. **Web d'abord, en monorepo** (2026-09-18) — la PWA est le canal d'acquisition (catalogue indexé,
    URL partageables, zéro store, coût ≈ 0) ; Astro + îlots React plutôt qu'Expo web (pas de PWA de
    première classe, runtime RNW sur chaque page) ; contenu, moteur et jetons partagés avec l'app
-   mobile qui suit.
+   mobile qui suit. Complété le 2026-09-20 : hébergement sur Cloudflare Workers (assets statiques)
+   plutôt que Pages.
 
 ### 8.1 Quality gate
 
@@ -639,8 +663,10 @@ pnpm lint                 # eslint sur tous les paquets : règles de couches
 pnpm typecheck            # tsc --noEmit, strict, par paquet
 pnpm test                 # vitest (packages/*, apps/web) ; jest-expo pour apps/mobile quand elle existe
 pnpm validate:content     # tools/validate-content : Zod + références croisées + images + licences
+pnpm build:refs           # tools/refs : régénère packages/content/refs (climat, scores) et échoue si la sortie diffère du commit
 pnpm --filter web build   # astro build : la sortie statique doit se construire sans avertissement
-pnpm --filter web e2e     # playwright : parcours de la tranche verticale
+pnpm --filter web e2e     # playwright : parcours de la tranche verticale + axe sur chaque page visitée
+pnpm --filter web lighthouse  # budgets performance / accessibilité / SEO / PWA sur la fiche et /app
 ```
 
 La même séquence tourne en GitHub Actions (`.github/workflows/ci.yml`) à chaque push.
@@ -666,11 +692,16 @@ Une fiche, un formulaire, toutes les couches traversées une fois — sur le web
 3. **Contenu** : schémas Zod (`common`, `enums`, `crop`, `variety`, `page`, `path`,
    `collection`, `glossary`, `doctor`), `content/src/index.ts`, `crops/chili.json`,
    `carolina-reaper.json` avec ses images (manifeste + licence), le parcours « Commencer » avec ses
-   pages en `planned`, un terme de glossaire, `tools/validate-content`.
+   pages en `planned`, un terme de glossaire, `tools/validate-content` ; `tools/refs` avec le
+   premier pipeline migré depuis `scripts/` (villes de référence et normales climatiques →
+   `refs/climate/`), testé, et la commande `pnpm build:refs`.
 4. **Fiche et guide, statiques** : `/fr/varietes/carolina-reaper` rendue par Astro depuis le JSON
    validé, avec sa version `/en/…` pour prouver la localisation ; `/fr/guide` (parcours) et
    `/fr/guide/[parcours]` (pages, grisées si `planned`) dérivées de `content/paths/`. C'est la
-   preuve du design ; validée par capture (Playwright) et par Lighthouse (performance, SEO, PWA).
+   preuve du design ; validée par capture (Playwright), par axe et par Lighthouse (performance,
+   accessibilité, SEO, PWA). Les pages sont produites depuis les collections de contenu Astro
+   (Content Layer sur nos schémas Zod), le routage i18n natif et `@astrojs/sitemap` ; Pagefind
+   indexe le guide.
 5. **Application et base** : `/app` monte l'application React (TanStack Router, `client:only`) ;
    Dexie avec la table `setups` (version 1) derrière `SetupRepo` ; schéma Zod du document `Setup`
    (`domain/setup/schema.ts`) ; `SetupForm` minimal (nom, `location.kind`, `environment.kind`, une
@@ -679,8 +710,9 @@ Une fiche, un formulaire, toutes les couches traversées une fois — sur le web
 6. **Domaine** : les deux premières fonctions pures du moteur (section 11), testées :
    `usablePlantHeightCm(setup)` et `checkHeight(variety, setup, pruning)` ; plus le schéma qui
    refuse `volumeL` en pleine terre.
-7. **PWA** : manifeste, icônes, service worker qui pré-cache l'app et le contenu de la tranche ;
-   l'app s'installe et `/app` s'ouvre hors ligne avec ses setups.
+7. **PWA** : manifeste, icônes, service worker qui pré-cache l'application, l'index léger du
+   contenu et les pages de la tranche (pas plus) ; `navigator.storage.persist()` demandé ; l'app
+   s'installe et `/app` s'ouvre hors ligne avec ses setups.
 8. **État** : store Zustand de langue, persisté ; réglage dans `/app/reglages`.
 9. **Tests** : validation du contenu (et un fixture invalide rejeté), `usablePlantHeightCm` et
    `checkHeight` (dont « donnée manquante » et « refuse »), schéma `Setup` (document invalide
@@ -777,6 +809,9 @@ Freemium à déblocage simple, pas d'abonnement obligatoire (vision §21). Ce qu
 - **La progression** : comment l'app adapte ce qu'elle montre au lecteur (réglage de niveau,
   parcours d'apprentissage, blocs repliés, quiz ou pas). Décidé : le contenu porte un `level`, le
   niveau détail des fiches est la couche experte, et rien n'est caché à qui veut voir.
+- **Position → zone climatique hors ligne** : la table des villes de référence (≈ 150 Ko) est
+  embarquée ; le raster Köppen ne l'est pas — grille grossière embarquée ou Worker, à trancher
+  dans la feature 6.
 - **Les entrées de premier niveau de l'app** (quels onglets, quel accueil, dans quel ordre). Le
   propriétaire y réfléchira ; les onglets de la section 3.1 sont un échafaudage provisoire pour
   atteindre les écrans du socle. Ce qui est décidé : le guide est un livre, une entrée parmi

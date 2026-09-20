@@ -343,3 +343,51 @@ revus une fois après la première passe Reddit.
    Pot-a-Peño) ; Texas A&M pour les jalapeños (75-85 j) ; premier bonchi d'habanero refructifiant (4).
    Reste : essais universitaires chiffrés (Purdue derrière Cloudflare), Erntethreads avec pot et
    comptage, growlogs de bonchi avec hauteur tenue — et les fils Reddit (Codex).
+
+---
+
+## Chantier 0 — Socle technique (tranche verticale)
+
+**But.** Prouver toutes les couches une fois, sur le web, avec la stack de la
+[spec socle](docs/superpowers/specs/2026-09-16-capi-foundation-design.md) révision 4 (2026-09-20).
+**Décisions prises** : monorepo pnpm ; `packages/content` (JSON + Zod), `packages/domain` (TS pur),
+`packages/tokens` ; `apps/web` en Astro statique + îlots React 19, application sous `/app/*` avec
+TanStack Router, PWA via @vite-pwa/astro, Dexie ; collections de contenu Astro sur nos schémas Zod ;
+routage i18n natif d'Astro ; contenu en deux niveaux (index léger + fiches à la demande) ;
+Pagefind, sitemap, images OG ; axe + Lighthouse dans le gate ; Cloudflare Workers (assets
+statiques) + R2 ; `de` avant `es`. Plan d'implémentation :
+[2026-09-20-foundation-vertical-slice.md](docs/superpowers/plans/2026-09-20-foundation-vertical-slice.md).
+
+**Étapes** (spec § 9).
+1. [ ] Scaffold du monorepo, TypeScript strict, ESLint (règles de couches), Prettier, Vitest, Astro + React + PWA, CI.
+2. [ ] `packages/tokens` → variables CSS ; composants de la fiche dans `apps/web/src/ui`, police de lecture choisie sur capture.
+3. [ ] `packages/content` : schémas Zod, `crops/chili.json`, `carolina-reaper.json` + images et licences, parcours « Commencer », un terme de glossaire, `tools/validate-content` ; `tools/refs` avec le pipeline climat migré depuis `scripts/`, `pnpm build:refs`.
+4. [ ] Fiche `/fr/varietes/carolina-reaper` et `/en/…`, `/fr/guide` et `/fr/guide/[parcours]` depuis les collections Astro ; sitemap, Pagefind, images OG ; capture Playwright, axe, Lighthouse.
+5. [ ] `/app` : TanStack Router, Dexie (`setups` v1) derrière `SetupRepo`, schéma `Setup`, `SetupForm` minimal, liste réactive, un modèle de setup.
+6. [ ] `packages/domain` : `usablePlantHeightCm`, `checkHeight`, refus de `volumeL` en pleine terre — testés.
+7. [ ] PWA : manifeste, icônes, service worker (app + index + pages de la tranche), `navigator.storage.persist()`, hors ligne vérifié.
+8. [ ] Store Zustand de langue persisté, `/app/reglages`.
+9. [ ] Tests de la spec § 9.9 (contenu, domaine, dépôt sur fake-indexeddb, `RatingRow`, `SetupForm`, parcours Playwright hors ligne).
+10. [ ] `AGENTS.md`, `CLAUDE.md`, `SPEC.md`, `README.md`, six ADR, déploiement Cloudflare Workers de `main`.
+
+**Questions ouvertes.** Nom public et domaine (non bloquant : URL de prévisualisation) ; police
+définitive (Atkinson Hyperlegible ou Luciole) ; position → zone hors ligne (feature 6).
+
+## Chantier 5 — Pipelines de données (`tools/refs`)
+
+**But.** Toute donnée de référence du moteur ou des fiches est produite par un script testé, depuis
+une source dont la licence permet la réutilisation commerciale, et vit dans `packages/content/refs`.
+**Décisions prises** : jamais WorldClim, E-OBS, Open-Meteo, FICHECLIM, Infoclimat ; normales
+nationales ouvertes quand elles existent, ERA5-Land / AgERA5 sinon ; les scores des fiches
+(goût, précocité, petit pot, productivité, facilité) sont dérivés des preuves par script, jamais
+saisis ([chantiers 3 et 4](#chantier-3--scores-dérivés-des-preuves-le-goût-dabord)).
+
+**Étapes.**
+1. [x] Villes de référence : 1 150 villes classées (`scripts/climate-city-classify.mjs`, `-append.mjs`), [climate-reference-cities.csv](docs/content/climate-reference-cities.csv).
+2. [x] Normales quotidiennes France (Météo-France, Licence Ouverte 2.0) : `scripts/meteofrance-normals.mjs` → [climate-normals-fr.json](docs/content/climate-normals-fr.json), 76 villes.
+3. [x] Normales quotidiennes Allemagne (DWD, CC BY 4.0) : `scripts/dwd-normals.mjs` → [climate-normals-de.json](docs/content/climate-normals-de.json), 51 villes ; Berlin, Dresde, Stuttgart, Munich reclassés en zone 5.
+4. [ ] Royaume-Uni : séries mensuelles « historic station data » du Met Office (OGL) ou HadUK-Grid (compte CEDA) — trancher Leeds, Glasgow, Midlands.
+5. [ ] Canada : fichiers ECCC / AAFC (Licence du gouvernement ouvert) — trancher le Québec régional et les Prairies.
+6. [ ] Filet mondial : normales ERA5-Land / AgERA5 calculées hors ligne pour les villes sans source nationale ; jamais le raster embarqué.
+7. [ ] Migration de `scripts/` vers `tools/refs` (package.json, Vitest, `pnpm build:refs` qui échoue si la sortie diffère du commit) — avec le chantier 0, étape 3.
+8. [ ] Sorties dans `packages/content/refs/climate/` : `cities.json` (index léger des villes de référence, cases, modificateurs), `fr.json`, `de.json`… ; `variety-selected-at.json` et `breeders-geography.json` rejoignent `refs/`.
