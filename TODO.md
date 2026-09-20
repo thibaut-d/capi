@@ -55,10 +55,10 @@ technique. Le schéma Zod vient en dernier et exécute un design de données val
 3. [x] **Architecture de l'information** (même document, § 3-5, validée le 2026-09-19) : ordre et regroupement des sections aux trois niveaux,
    ce qui est visible d'emblée et ce qui est replié, les mots employés (vocabulaire des deux
    lecteurs, i18n), les liens entre fiches (lignée, formes, alias) et vers le guide.
-4. [~] **Maquettes** des trois niveaux — premier jet le 2026-09-19 dans
-   [docs/design/mockups/](docs/design/mockups/readme.md) (HTML mobile 390 px + PNG par Playwright) :
-   liste de cartes, fiche longue Carolina Reaper avec un « Détails » ouvert, fiche minimale Pepper X.
-   Reste : vérification par le propriétaire avec les deux lecteurs, corrections.
+4. [x] **Maquettes** des trois niveaux — [docs/design/mockups/](docs/design/mockups/readme.md)
+   (HTML mobile 390 px + ordinateur 1 280 px, PNG par Playwright) : liste de cartes, fiche longue
+   Carolina Reaper avec un « Détails » ouvert, fiche minimale Pepper X. **Validées par le
+   propriétaire le 2026-09-20** (mobile et ordinateur : colonne inchangée, sommaire et rail).
 5. [ ] Échelle **force sur 5 ← SHU** (validée : neuf paliers, borne basse) et règle du **niveau
    courant / spécialité / rare**, écrites dans `crops/chili.json` en langage clair avant d'être
    codées. **Barème des autres notes**, un par un et chacun dans son fil : le **goût** est en
