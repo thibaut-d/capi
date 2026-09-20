@@ -20,3 +20,8 @@ Ce qu'on retient : Le piment séché péruvien des anticuchos : notes de baies f
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - Wikipédia « Ají panca » (déjà citée ci-dessus) entrée comme observation (forme séchée) : « thick flesh and fruity overtones ».
 - [Ajíes Nativos Peruanos (INIA/UPCH 2016)](https://repositorio.inia.gob.pe/handle/20.500.12955/1039) — CC BY 4.0, fichier `../quispe-2016-ajies-nativos-peruanos.pdf` : trois accessions (Huaral frais 1 500 SHU, Ica frais 1 800 SHU, Ica séché) ; radars p. 59 et 115 : profil bas partout (dulce ≈ 2 frais, ≈ 4 séché) — le panel n'a pas d'axe fumé/raisin, d'où une polarité neutre.
+
+## Tops et flops des forums allemands (2026-09-20)
+
+Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
+- [Eure Tops und Flops der Chili-Saison 2025](https://chiliforum.hot-pain.de/threads/eure-tops-und-flops-der-chili-saison-2025.44995/) — Hot-Pain.de (inspiration seule) : KölnKräuter (top) « tolle Kombination aus Farbe und Geschmack » ; KlausP « sind reif geworden was uns auch nicht immer gelingt ».

@@ -37,3 +37,8 @@ Ce qu'on retient : Le piment indien de la couleur : rouge profond, ≈ 1 500 SHU
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - Wikipédia « Kashmiri red chilli » (déjà citée ci-dessus) entrée comme observation (forme séchée) : « add flavour, while not allowing the food to become too pungent ».
+
+## Tops et flops des forums allemands (2026-09-20)
+
+Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
+- [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : Kali F. Storch (découverte) « Wundervoll sattes Dunkelrot, tatsächlich eine Spur Rauch-Aroma ».

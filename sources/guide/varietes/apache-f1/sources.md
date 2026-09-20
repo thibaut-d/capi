@@ -118,3 +118,8 @@ Apache F1, *Capsicum annuum*, hybride compact britannique (RHS AGM 2006, reconfi
 
 ### Sources tentées sans succès
 - Suttons, Thompson & Morgan (fiches Apache F1) : **403**. Forum growfruitandveg.co.uk « Chilli reviews » : **403** — l'extrait annonce « flavour very good » sans qu'on puisse lire qui le dit.
+
+## Tops et flops des forums allemands (2026-09-20)
+
+Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
+- [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : BeefTikkaMasala (flop) « zu unpraktisch » (épépinage des petits fruits).

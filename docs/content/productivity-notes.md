@@ -53,30 +53,39 @@ _Généré par `scripts/build-productivity-scores.mjs` le 2026-09-20 — ne pas 
 | aji-guaguao | B | 3 | Correct | 15 | unknown | 3 — Correct · ≈ 15 fruits par plant (Spicemad), fruits unknown | — |
 | aji-limo | A | 4 | Productif | 81 | small | 4 — Productif · ≈ 81 fruits par plant (INIA / Universidad Peruana Cayetano Heredia), fruits small | plein champ (INIA) : un plant en pot fera moins |
 | aleppo-halaby | D | 3 | Correct (annoncé) | — | medium | 3 — Correct · « productif » de vendeur seulement (Truelove Seeds) | aucun comptage, seulement une tendance ; chiffre ou avis de vendeur, souvent optimiste |
+| anaheim | B | 5 | Très productif | 15 | large | 5 — Très productif · ≈ 15 fruits par plant (Hot-Pain.de (forum)), fruits large | — |
 | apache-f1 | B | 4 | Productif | 71 | small | 4 — Productif · ≈ 71 fruits par plant (Werner (HatchChileFestival)), fruits small | — |
 | bahamian-goat | C | 4 | Productif | — | small | 4 — Productif · tendance « productif » (Pepper Geek) | aucun comptage, seulement une tendance |
 | bishops-crown | B | 5 | Très productif | 40 | medium | 5 — Très productif · ≈ 40 fruits par plant (Wikipédia), fruits medium | — |
 | black-pearl | B | 2 | Peu productif | 20 | small | 2 — Peu productif · ≈ 20 fruits par plant (mph, HatchChileFestival, Lauser, Chris12345, Dropselmops), fruits small | — |
-| carolina-reaper | C | 2 | Peu productif | — | medium | 2 — Peu productif · tendance « peu productif » (Chili-Pepper.de (forum)) | aucun comptage, seulement une tendance |
+| carolina-reaper | C | 2 | Peu productif | — | medium | 2 — Peu productif · tendance « peu productif » (Chili-Pepper.de (forum), Hot-Pain.de (forum)) | aucun comptage, seulement une tendance |
+| cayenne | C | 4 | Productif | — | medium | 4 — Productif · tendance « productif » (Chili-Pepper.de (forum)) | aucun comptage, seulement une tendance |
 | corbaci | D | 4 | Productif (annoncé) | 100 | large | 4 — Productif · ≈ 100 fruits par plant (vendeur), fruits large | chiffre ou avis de vendeur, souvent optimiste |
 | cumari-do-para | D | 3 | Correct (annoncé) | — | small | 3 — Correct · « productif » de vendeur seulement (Fatalii Seeds) | aucun comptage, seulement une tendance ; chiffre ou avis de vendeur, souvent optimiste |
+| dedo-de-mocha | C | 4 | Productif | — | unknown | 4 — Productif · tendance « productif » (Hot-Pain.de (forum)) | aucun comptage, seulement une tendance |
 | diavolicchio-calabrese | C | 4 | Productif | — | small | 4 — Productif · tendance « productif » (My Chilli Garden) | aucun comptage, seulement une tendance |
 | dorset-naga | B | 4 | Productif | 35 | medium | 4 — Productif · ≈ 35 fruits par plant (Spicemad), fruits medium | — |
 | early-jalapeno | B | 1 | Avare | 3 | medium | 1 — Avare · ≈ 3 fruits par plant (chilifoorumi-7929-p2), fruits medium | — |
 | fatalii | B | 3 | Correct | 25 | small | 3 — Correct · ≈ 25 fruits par plant (Spicemad), fruits small | — |
-| habanero-chocolate | D | 3 | Correct (annoncé) | — | small | 3 — Correct · « productif » de vendeur seulement (Fatalii Seeds) | aucun comptage, seulement une tendance ; chiffre ou avis de vendeur, souvent optimiste |
+| habanero-chocolate | B | 1 | Avare | 5 | small | 1 — Avare · ≈ 5 fruits par plant (Chili-Pepper.de (forum)), fruits small | — |
 | habanero-orange | B | 3 | Correct | 30 | small | 3 — Correct · ≈ 30 fruits par plant (Spicemad), fruits small | — |
 | hungarian-hot-wax | C | 4 | Productif | — | medium | 4 — Productif · tendance « productif » (RHS (essai variétal 2023)) | aucun comptage, seulement une tendance |
+| jalapeno | C | 2 | Peu productif | — | medium | 2 — Peu productif · tendance « peu productif » (Chili-Pepper.de (forum)) | aucun comptage, seulement une tendance |
 | jalapeno-pot-a-peno | C | 4 | Productif | — | medium | 4 — Productif · tendance « productif » (All-America Selections (jury d'essais indépendants)) | aucun comptage, seulement une tendance |
-| lemon-drop-aji-limon | B | 5 | Très productif | 100 | small | 5 — Très productif · ≈ 100 fruits par plant (Wikipédia), fruits small | — |
+| kashmiri | C | 4 | Productif | — | unknown | 4 — Productif · tendance « productif » (Hot-Pain.de (forum)) | aucun comptage, seulement une tendance |
+| lemon-drop-aji-limon | B | 5 | Très productif | 550 | small | 5 — Très productif · ≈ 550 fruits par plant (Wikipédia, Chili-Pepper.de (forum)), fruits small | — |
 | mako-akokosrade | B | 2 | Peu productif | 20 | small | 2 — Peu productif · ≈ 20 fruits par plant (Spicemad), fruits small | — |
+| pink-tiger | B | 1 | Avare | 4 | unknown | 1 — Avare · ≈ 4 fruits par plant (Chili-Pepper.de (forum)), fruits unknown | — |
 | quickfire | C | 4 | Productif | — | small | 4 — Productif · tendance « productif » (All-America Selections (jury d'essais indépendants)) | aucun comptage, seulement une tendance |
 | riot | B | 5 | Très productif | 40 | unknown | 5 — Très productif · ≈ 40 fruits par plant (green24-7336), fruits unknown | — |
 | rocoto-canario | C | 5 | Très productif | 30 | large | 5 — Très productif · ≈ 30 fruits par plant (INIA / Universidad Peruana Cayetano Heredia), fruits large | plein champ (INIA) : un plant en pot fera moins ; chiffre de l'espèce, pas du cultivar |
 | rocoto-peru | B | 5 | Très productif | 50 | large | 5 — Très productif · ≈ 50 fruits par plant (Chilivaari), fruits large | — |
-| scotch-bonnet | C | 4 | Productif | — | small | 4 — Productif · tendance « productif » (Ministry of Agriculture (Jamaïque) / FAO) | aucun comptage, seulement une tendance |
+| santa-fe-grande | C | 4 | Productif | — | unknown | 4 — Productif · tendance « productif » (Hot-Pain.de (forum)) | aucun comptage, seulement une tendance |
+| scotch-bonnet | C | 4 | Productif | — | small | 4 — Productif · tendance « productif » (Ministry of Agriculture (Jamaïque) / FAO, Hot-Pain.de (forum)) | aucun comptage, seulement une tendance |
+| serrano | B | 3 | Correct | 20 | medium | 3 — Correct · ≈ 20 fruits par plant (Chili-Pepper.de (forum)), fruits medium | — |
 | siberian-indoor-pepper | B | 4 | Productif | 80 | small | 4 — Productif · ≈ 80 fruits par plant (enibas), fruits small | — |
 | sugar-rush-peach | B | 5 | Très productif | 40 | medium | 5 — Très productif · ≈ 40 fruits par plant (Pepper Geek), fruits medium | — |
+| sugar-rush-stripey | B | 2 | Peu productif | 6 | medium | 2 — Peu productif · ≈ 6 fruits par plant (Chili-Pepper.de (forum)), fruits medium | — |
 | sweet-banana | B | 1 | Avare | 2 | unknown | 1 — Avare · ≈ 2 fruits par plant (Inca), fruits unknown | — |
 
 <!-- productivity-scores:end -->

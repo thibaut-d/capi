@@ -64,3 +64,9 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 - [2019: Welche Sorten waren Top und welche ein Flop?](https://chili-pepper.de/threads/2019-welche-sorten-waren-top-und-welche-ein-flop.1237/) — Chili-Pepper.de, allemand, fil de forum (inspiration seule) : TDD3 (top) « Hoher Ertrag aber scharf … Zitrusparfüm ähnlicher Geruch ».
 - [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : dans le top 10 de trois membres (Meteora 360, airball, trekkinggips).
 - [Suche Hilfe bei baccatum Sortenauswahl](https://chiliforum.hot-pain.de/threads/suche-hilfe-bei-baccatum-sortenauswahl.39594/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Mütze « Am Geschmack scheiden sich die Geister ».
+
+## Tops et flops des forums allemands (2026-09-20)
+
+Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
+- [2018: Welche Sorten waren top und welche ein Flop?](https://chili-pepper.de/threads/2018-welche-sorten-waren-top-und-welche-ein-flop.783/) — Chili-Pepper.de (inspiration seule) : Lemon Dropper (top) « Guter Ertrag und aromatische Beeren » ; Lauser « Absoluter Gewinner », ≈ 1000 baies.
+- [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : Kali F. Storch (flop) « Ziemlich dünner Geschmack » — un avis négatif de plus sur le goût.

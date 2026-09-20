@@ -29,7 +29,8 @@
     "lineageFallbacks = fiches sans observation qui affichent le score d'un proche parent, marqué estimated: true et « estimé d'après <parent> » ; jamais pour une espèce hétérogène (baccatum), oui pour les rocotos (décision 2026-09-19). Un fallback disparaît dès que la fiche a sa propre observation.",
     "precision (dérivée par le script, jamais saisie) : precise = au moins un descripteur du vocabulaire, ou signal O / S ; vague = jugement nu (« délicieux », « good flavor », « tasty »). Le vague compte pour la présence (grade, base du score) ; le +1 des trois éditeurs exige qu'au moins l'un d'eux soit précis ; une fiche qui n'a que des avis vagues plafonne à 3 (décision 2026-09-19 : garder toutes les sources, réserver l'excellence aux sources qui décrivent).",
     "scope (facultatif, défaut cultivar) : species = la source parle de l'espèce (Wikipédia C. pubescens, accessions INIA de rocoto) · lineage = d'un type ou d'une lignée (bird's eye pour Thai Hot, New Mexico chile pour Anaheim). Ces observations comptent pour le grade et la base du score, jamais pour le +1 des trois éditeurs, qui exige des sources parlant de ce cultivar. Un score hérité par filiation est plafonné à 4 (décision 2026-09-19).",
-    "Radars INIA (panel QDA, échelle 0-10) : une accession est positive (+) seulement si au moins un descripteur atteint 6 (amarillo dulce 7, charapita manzana 7, limo pimiento/hierba 6) ; un profil plat (tout ≤ 5 : ayuyo, largo, panca, rocotos) est neutre (0) — mesuré, mais sans dominante à annoncer. Règle du 2026-09-19."
+    "Radars INIA (panel QDA, échelle 0-10) : une accession est positive (+) seulement si au moins un descripteur atteint 6 (amarillo dulce 7, charapita manzana 7, limo pimiento/hierba 6) ; un profil plat (tout ≤ 5 : ayuyo, largo, panca, rocotos) est neutre (0) — mesuré, mais sans dominante à annoncer. Règle du 2026-09-19.",
+    "Avis négatif isolé (décision 2026-09-20, cas Espelette : un « schmeckt mir nicht » face à l'AOP, Slow Food et Wikipédia) : les éditeurs négatifs ne retirent un point que s'ils sont au moins la moitié des éditeurs positifs ; sinon l'avis reste dans la réserve."
   ],
   "enums": {
     "signal": [
@@ -1311,6 +1312,38 @@
       "url": "https://all-americaselections.org/product/pepper-giant-marconi/",
       "type": "institution",
       "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "hotpain-tops-flops-2025",
+      "url": "https://chiliforum.hot-pain.de/threads/eure-tops-und-flops-der-chili-saison-2025.44995/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "chilipepperde-tops-flops-2023",
+      "url": "https://chili-pepper.de/threads/gibt-es-schon-tops-und-flops-2023.3753/",
+      "type": "forum",
+      "publisher": "Chili-Pepper.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "chilipepperde-tops-flops-2018",
+      "url": "https://chili-pepper.de/threads/2018-welche-sorten-waren-top-und-welche-ein-flop.783/",
+      "type": "forum",
+      "publisher": "Chili-Pepper.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "hotpain-entdeckung-flop-2019",
+      "url": "https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
       "rights": "inspiration seule",
       "sellsSeeds": false
     }
@@ -4438,6 +4471,250 @@
       "quote": "Good when eaten green, tastes super sweet when red",
       "verified": true,
       "reviewedOn": "2026-09-19"
+    },
+    {
+      "id": "obs-taste-aji-omnicolor-hp2025",
+      "cultivarId": "aji-omnicolor",
+      "sourceId": "hotpain-tops-flops-2025",
+      "signal": "G",
+      "independent": true,
+      "quote": "KölnKräuter (top) : diese genial fruchtig-saftigen Naschchilis … optisch ist es auch ein Traum",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "+",
+      "descriptors": [
+        "fruity"
+      ]
+    },
+    {
+      "id": "obs-taste-aji-panca-hp2025",
+      "cultivarId": "aji-panca",
+      "sourceId": "hotpain-tops-flops-2025",
+      "signal": "G",
+      "independent": true,
+      "quote": "KölnKräuter (top) : tolle Kombination aus Farbe und Geschmack",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "+",
+      "descriptors": []
+    },
+    {
+      "id": "obs-taste-sugar-rush-stripey-hp2025",
+      "cultivarId": "sugar-rush-stripey",
+      "sourceId": "hotpain-tops-flops-2025",
+      "signal": "G",
+      "independent": true,
+      "quote": "Barbarossa616 (top) : viel Ertrag und super Aroma",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "+",
+      "descriptors": []
+    },
+    {
+      "id": "obs-taste-lemon-drop-cpde2018",
+      "cultivarId": "lemon-drop-aji-limon",
+      "sourceId": "chilipepperde-tops-flops-2018",
+      "signal": "G",
+      "independent": true,
+      "quote": "Lemon Dropper (top) : Guter Ertrag und aromatische Beeren — Lauser : Absoluter Gewinner",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "+",
+      "descriptors": []
+    },
+    {
+      "id": "obs-taste-lemon-drop-hp2019-neg",
+      "cultivarId": "lemon-drop-aji-limon",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Kali F. Storch (flop) : Ziemlich dünner Geschmack",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "-",
+      "descriptors": []
+    },
+    {
+      "id": "obs-taste-cayenne-cpde2018",
+      "cultivarId": "cayenne",
+      "sourceId": "chilipepperde-tops-flops-2018",
+      "signal": "G",
+      "independent": true,
+      "quote": "Lemon Dropper (top) : Cayenne — Guter Ertrag und aromatische Beeren",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "+",
+      "descriptors": [],
+      "limits": "cayenne générique"
+    },
+    {
+      "id": "obs-taste-habanero-orange-hp2019",
+      "cultivarId": "habanero-orange",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Alphabet (Entdeckung) : Exzellente Aromen — HatchChileFestival : absoluten Lieblinge",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "+",
+      "descriptors": []
+    },
+    {
+      "id": "obs-taste-scotch-bonnet-hp2019",
+      "cultivarId": "scotch-bonnet",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Alphabet (Entdeckung) : Sehr viele Beeren und toller Geschmack",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "+",
+      "descriptors": []
+    },
+    {
+      "id": "obs-taste-fatalii-hp2019",
+      "cultivarId": "fatalii",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Mr.Fuego (Entdeckung) : Hoher Ertrag, Guter Geschmack, Sehr scharf",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "+",
+      "descriptors": []
+    },
+    {
+      "id": "obs-taste-bishops-crown-hp2019",
+      "cultivarId": "bishops-crown",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "HatchChileFestival (Entdeckung) : Glockenpepperoni — überhaupt nicht seifig, Fleisch fast ohne Schärfe, fruchtig",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "+",
+      "descriptors": [
+        "fruity"
+      ],
+      "form": "fresh"
+    },
+    {
+      "id": "obs-taste-kashmiri-hp2019",
+      "cultivarId": "kashmiri",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Kali F. Storch (Entdeckung) : Wundervoll sattes Dunkelrot, tatsächlich eine Spur Rauch-Aroma",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "+",
+      "descriptors": [
+        "smoky"
+      ],
+      "form": "dried"
+    },
+    {
+      "id": "obs-taste-espelette-hp2019-neg",
+      "cultivarId": "espelette-gorria",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "timmey (flop) : Gorria — schmeckt mir persönlich nicht so sehr",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "-",
+      "descriptors": []
+    },
+    {
+      "id": "obs-taste-santa-fe-grande-hp2019",
+      "cultivarId": "santa-fe-grande",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Bhut-Head (Top) : Santa Fee Grande — Schärfe, Geschmack, Ertrag",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "+",
+      "descriptors": []
+    },
+    {
+      "id": "obs-taste-aji-cachucha-hp2019",
+      "cultivarId": "aji-cachucha",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Bhut-Head (Top) : Aji Cachucha Purple Splotched — sehr lecker und aromatisch",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "+",
+      "descriptors": [],
+      "variant": "Purple Splotched"
+    },
+    {
+      "id": "obs-taste-dedo-de-moca-hp2019",
+      "cultivarId": "dedo-de-mocha",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Patrick83 (Entdeckung) : Dedo de Moça — Top Aroma, angenehme Schärfe, hoher Ertrag",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "+",
+      "descriptors": []
+    },
+    {
+      "id": "obs-taste-anaheim-hp2019",
+      "cultivarId": "anaheim",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Chirpy (Entdeckung) : guter Ertrag an beiden Pflanzen ~ 15 große Früchte",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "0",
+      "descriptors": [],
+      "limits": "rendement, pas de phrase de goût"
+    },
+    {
+      "id": "obs-taste-rocoto-mini-red-cpde2018-neg",
+      "cultivarId": "rocoto-mini-red",
+      "sourceId": "chilipepperde-tops-flops-2018",
+      "signal": "G",
+      "independent": true,
+      "quote": "Christopher84 (flop) : Mini Rocoto — Mies säuerlicher Geschmack",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "-",
+      "descriptors": [],
+      "variant": "Mini Rocoto",
+      "limits": "« Mini Rocoto » du commerce, pas forcément la lignée Mini Red"
+    },
+    {
+      "id": "obs-taste-rocoto-canario-hp2019-neg",
+      "cultivarId": "rocoto-canario",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Alphabet (flop) : Rocoto Giant — Sehr späte Früchte, geschmacklich unterirdisch und extrem hart ; Anfänger2013 (flop) : Mini Rocoto PI 387838 — recht wenig Aroma",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "-",
+      "descriptors": [],
+      "scope": "species",
+      "limits": "autres rocotos (Giant, PI 387838) ; Anfänger2013 met Locoto de la Noni en découverte (« sehr aromatische Rocoto »)"
+    },
+    {
+      "id": "obs-taste-jalapeno-hp2019",
+      "cultivarId": "jalapeno",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "HatchChileFestival (Entdeckung) : Tex-Mex Jalapeno — überraschend gut, dickfleischig, aromatisch, saftig",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "+",
+      "descriptors": [],
+      "variant": "Tex-Mex"
     }
   ],
   "lineageFallbacks": [

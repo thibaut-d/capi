@@ -64,6 +64,7 @@ _Généré par `scripts/build-earliness-scores.mjs` le 2026-09-20 — ne pas éd
 
 | Fiche | Grade | Score | Label | Jours plantation→mûr | Écart | Sources indép. / chiffres | Réserve | Il manque |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| aji-amarillo | C | 4 | Précoce | — | — | 0 / 0 | aucun chiffre, seulement une tendance (« early ») | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) |
 | aji-charapita | C | 3 | Mi-saison | 90 | 90-90 | 1 / 1 | une seule source indépendante (Slow Food Foundation (Ark of Taste)) ; base non dite | un essai officiel ou une étude chiffrée ; 1 source(s) indépendante(s) chiffrée(s) ; une source qui dit sa base (semis ou plantation, vert ou mûr) |
 | aji-delight | D | 3 | Mi-saison (annoncé) | 83 | 83-83 | 0 / 1 | chiffre de vendeur seulement (Fatalii Seeds), souvent optimiste ; base non dite | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) ; une source qui dit sa base (semis ou plantation, vert ou mûr) |
 | aji-mango | D | 3 | Mi-saison (annoncé) | 85 | 85-85 | 0 / 1 | chiffre de vendeur seulement (Fatalii Seeds), souvent optimiste | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) |

@@ -43,10 +43,10 @@ _Généré par `scripts/build-ease-scores.mjs` le 2026-09-20 — ne pas éditer.
 | Fiche | Grade | Score | Label | Pourquoi | Réserve |
 | --- | --- | --- | --- | --- | --- |
 | 7-pot-yellow | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
-| aji-amarillo | C | 3 | Demande de l'attention | 3 — Demande de l'attention · espèce baccatum (4) · témoignages indépendants défavorables (Hot-Pain.de (forum)) −1 | un seul témoignage indépendant (Hot-Pain.de (forum)) ; ce qui peut mal tourner : OnkelBob (flop 2020) : Aji Amarillo Yellow — Dauert zu lange bis sie reif werden |
+| aji-amarillo | B | 4 | Facile | 4 — Facile · espèce baccatum (4) · témoignages partagés (±0) | avis partagés (1 pour, 1 contre) ; ce qui peut mal tourner : OnkelBob (flop 2020) : Aji Amarillo Yellow — Dauert zu lange bis sie reif werden |
 | aji-charapita | C | 2 | Délicat | 2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Pepper Geek) −1 | un seul témoignage indépendant (Pepper Geek) ; ce qui peut mal tourner : tiny pod size and labor-intensive cultivation |
 | aji-cristal | E | 4 ~ | Facile ~ | 4~ — Facile · espèce baccatum (4) | note d'espèce (~) |
-| aji-delight | C | 3 | Demande de l'attention | 3 — Demande de l'attention · espèce baccatum (4) · témoignages indépendants défavorables (Hot-Pain.de (forum)) −1 | un seul témoignage indépendant (Hot-Pain.de (forum)) ; ce qui peut mal tourner : Patrick83 : eine Süße entwickelt … bei längerer Reife (il faut attendre) |
+| aji-delight | B | 4 | Facile | 4 — Facile · espèce baccatum (4) · témoignages partagés (±0) | avis partagés (1 pour, 1 contre) ; ce qui peut mal tourner : Patrick83 : eine Süße entwickelt … bei längerer Reife (il faut attendre) |
 | aji-dulce | C | 2 | Délicat | 2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Hot-Pain.de (forum)) −1 | un seul témoignage indépendant (Hot-Pain.de (forum)) ; ce qui peut mal tourner : napoli (flop 2020) : Aji Dulce Rojo — super langsames Wachstum |
 | aji-fantasy-stripey | E | 4 ~ | Facile ~ | 4~ — Facile · espèce baccatum (4) | note d'espèce (~) |
 | aji-finlandia | E | 4 ~ | Facile ~ | 4~ — Facile · espèce baccatum (4) | note d'espèce (~) |
@@ -60,8 +60,8 @@ _Généré par `scripts/build-ease-scores.mjs` le 2026-09-20 — ne pas éditer.
 | aji-pineapple | E | 4 ~ | Facile ~ | 4~ — Facile · espèce baccatum (4) | note d'espèce (~) |
 | aji-rico-f1 | C | 4 | Facile | 4 — Facile · espèce baccatum (4) · témoignages indépendants favorables (All-America Selections (jury d'essais indépendants)) +1 | un seul témoignage indépendant (All-America Selections (jury d'essais indépendants)) |
 | aleppo-halaby | D | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~), « facile » annoncé par le vendeur |
-| anaheim | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
-| apache-f1 | C | 4 | Facile | 4 — Facile · espèce annuum (4) · témoignages indépendants favorables (RHS (essai variétal 2023)) +1 | un seul témoignage indépendant (RHS (essai variétal 2023)) |
+| anaheim | C | 3 | Demande de l'attention | 3 — Demande de l'attention · espèce annuum (4) · témoignages indépendants défavorables (Chili-Pepper.de (forum)) −1 | un seul témoignage indépendant (Chili-Pepper.de (forum)) ; ce qui peut mal tourner : Lauser (flop) : total anfällig für Blütenendfäule |
+| apache-f1 | B | 4 | Facile | 4 — Facile · espèce annuum (4) · témoignages partagés (±0) | avis partagés (1 pour, 1 contre) ; ce qui peut mal tourner : BeefTikkaMasala (flop) : zu unpraktisch (épépinage) |
 | aribibi-gusano | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
 | bahamian-goat | C | 2 | Délicat | 2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Pepper Geek) −1 | un seul témoignage indépendant (Pepper Geek) ; ce qui peut mal tourner : may face fungal disease challenges due to tight leaf clustering and poor airflow |
 | basket-of-fire | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
@@ -71,7 +71,7 @@ _Généré par `scripts/build-ease-scores.mjs` le 2026-09-20 — ne pas éditer.
 | black-pearl | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce annuum (4) · cycle long (précocité 2) −1 | note d'espèce (~) |
 | bulgarian-carrot | D | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~), réserve du vendeur |
 | capsicum-annuum-var-minimum | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
-| carolina-reaper | C | 2 | Délicat | 2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Chili-Pepper.de (forum)) −1 | un seul témoignage indépendant (Chili-Pepper.de (forum)) ; ce qui peut mal tourner : Mark (flop 2019) : Ertrag dieses Jahr ziemlich schlecht |
+| carolina-reaper | B | 2 | Délicat | 2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Chili-Pepper.de (forum), Hot-Pain.de (forum)) −1 | ce qui peut mal tourner : Mark (flop 2019) : Ertrag dieses Jahr ziemlich schlecht / torky (flop) : mieser Ertrag … sehr viel Platzbedarf |
 | cayenne | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
 | cayennetta-f1 | C | 4 | Facile | 4 — Facile · espèce annuum (4) · témoignages indépendants favorables (All-America Selections (jury d'essais indépendants)) +1 | un seul témoignage indépendant (All-America Selections (jury d'essais indépendants)) |
 | chiltepin | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
@@ -86,17 +86,17 @@ _Généré par `scripts/build-ease-scores.mjs` le 2026-09-20 — ne pas éditer.
 | dorset-naga | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
 | early-jalapeno | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
 | espelette-gorria | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
-| fatalii | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
+| fatalii | C | 2 | Délicat | 2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Hot-Pain.de (forum)) −1 | un seul témoignage indépendant (Hot-Pain.de (forum)) ; ce qui peut mal tourner : Patrick83 (flop) : Fatalii Gourmet Jigsaw, Fatalii White — schwierige Keimung |
 | fish-pepper | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
 | golden-limon | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
-| habanada | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
+| habanada | C | 2 | Délicat | 2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Chili-Pepper.de (forum)) −1 | un seul témoignage indépendant (Chili-Pepper.de (forum)) ; ce qui peut mal tourner : reteP (flop) : kommt … nicht so richtig voran, die mickert so vor sich hin |
 | habanero-chocolate | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
 | habanero-mellow | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
 | habanero-orange | D | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~), « facile » annoncé par le vendeur |
 | hot-portugal | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
 | hungarian-hot-wax | C | 4 | Facile | 4 — Facile · espèce annuum (4) · témoignages indépendants favorables (RHS (essai variétal 2023)) +1 | un seul témoignage indépendant (RHS (essai variétal 2023)) |
 | inca-red-drop | E | 4 ~ | Facile ~ | 4~ — Facile · espèce baccatum (4) | note d'espèce (~) |
-| jalapeno | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
+| jalapeno | C | 3 | Demande de l'attention | 3 — Demande de l'attention · espèce annuum (4) · témoignages indépendants défavorables (Chili-Pepper.de (forum)) −1 | un seul témoignage indépendant (Chili-Pepper.de (forum)) ; ce qui peut mal tourner : Lauser (flop) : schlechter Ertrag von einer Gärtnerei-Pflanze |
 | jalapeno-m | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
 | jalapeno-pot-a-peno | C | 4 | Facile | 4 — Facile · espèce annuum (4) · témoignages indépendants favorables (All-America Selections (jury d'essais indépendants)) +1 | un seul témoignage indépendant (All-America Selections (jury d'essais indépendants)) |
 | jimmy-nardello | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
@@ -115,13 +115,13 @@ _Généré par `scripts/build-ease-scores.mjs` le 2026-09-20 — ne pas éditer.
 | pimiento-de-padron | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
 | piquillo-de-lodosa | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
 | piri-piri | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce frutescens (3) | note d'espèce (~) |
-| poblano-ancho | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
+| poblano-ancho | C | 3 | Demande de l'attention | 3 — Demande de l'attention · espèce annuum (4) · témoignages indépendants défavorables (Chili-Pepper.de (forum)) −1 | un seul témoignage indépendant (Chili-Pepper.de (forum)) ; ce qui peut mal tourner : Lauser (flop) : Früchte platzen (résumé) |
 | prairie-fire | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
 | psychedelic-black-pearl | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
 | quickfire | C | 4 | Facile | 4 — Facile · espèce annuum (4) · témoignages indépendants favorables (All-America Selections (jury d'essais indépendants)) +1 | un seul témoignage indépendant (All-America Selections (jury d'essais indépendants)) |
 | rawit | D | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~), réserve du vendeur |
 | ring-of-fire | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
-| rocoto-canario | C | 1 | Pour experts | 1 — Pour experts · espèce pubescens (2) · témoignages indépendants défavorables (Hot-Pain.de (forum)) −1 | un seul témoignage indépendant (Hot-Pain.de (forum)) ; ce qui peut mal tourner : 60N (flop 2014) : Rocoto Brown — super zickige Mimose |
+| rocoto-canario | C | 1 | Pour experts | 1 — Pour experts · espèce pubescens (2) · témoignages indépendants défavorables (Hot-Pain.de (forum)) −1 | un seul témoignage indépendant (Hot-Pain.de (forum)) ; ce qui peut mal tourner : 60N (flop 2014) : Rocoto Brown — super zickige Mimose / KlausP (flop) : Rocoto (4 Sorten) — waren alle sehr spät dran / Patrick83 (flop) : Alle 4 Rocotos haben erst sehr spät angefangen Früchte anzuse |
 | rocoto-manzano | E | 1 ~ | Pour experts ~ | 1~ — Pour experts · espèce pubescens (2) · cycle long (précocité 1) −1 | note d'espèce (~) |
 | rocoto-mini-red | E | 2 ~ | Délicat ~ | 2~ — Délicat · espèce pubescens (2) | note d'espèce (~) |
 | rocoto-montufar | E | 2 ~ | Délicat ~ | 2~ — Délicat · espèce pubescens (2) | note d'espèce (~) |

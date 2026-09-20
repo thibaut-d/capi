@@ -17,7 +17,8 @@
       "caveat": "plein champ (INIA) : un plant en pot fera moins",
       "observations": [
         "obs-prod-aji-amarillo-inia",
-        "obs-prod-aji-amarillo-fatalii"
+        "obs-prod-aji-amarillo-fatalii",
+        "obs-prod-aji-amarillo-hp2025"
       ],
       "missing": []
     },
@@ -120,6 +121,21 @@
     },
     {
       "estimated": false,
+      "cultivarId": "anaheim",
+      "grade": "B",
+      "score": 5,
+      "count": 15,
+      "size": "large",
+      "label": "Très productif",
+      "why": "5 — Très productif · ≈ 15 fruits par plant (Hot-Pain.de (forum)), fruits large",
+      "caveat": null,
+      "observations": [
+        "obs-prod-anaheim-hp2019"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": false,
       "cultivarId": "apache-f1",
       "grade": "B",
       "score": 4,
@@ -190,10 +206,29 @@
       "count": null,
       "size": "medium",
       "label": "Peu productif",
-      "why": "2 — Peu productif · tendance « peu productif » (Chili-Pepper.de (forum))",
+      "why": "2 — Peu productif · tendance « peu productif » (Chili-Pepper.de (forum), Hot-Pain.de (forum))",
       "caveat": "aucun comptage, seulement une tendance",
       "observations": [
-        "obs-prod-carolina-reaper-cpde2019"
+        "obs-prod-carolina-reaper-cpde2019",
+        "obs-prod-carolina-reaper-cpde2018-neg",
+        "obs-prod-carolina-reaper-hp2019-neg"
+      ],
+      "missing": [
+        "un comptage de fruits par plant par une source indépendante"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "cayenne",
+      "grade": "C",
+      "score": 4,
+      "count": null,
+      "size": "medium",
+      "label": "Productif",
+      "why": "4 — Productif · tendance « productif » (Chili-Pepper.de (forum))",
+      "caveat": "aucun comptage, seulement une tendance",
+      "observations": [
+        "obs-prod-cayenne-cpde2018"
       ],
       "missing": [
         "un comptage de fruits par plant par une source indépendante"
@@ -228,6 +263,23 @@
       "caveat": "aucun comptage, seulement une tendance ; chiffre ou avis de vendeur, souvent optimiste",
       "observations": [
         "obs-prod-cumari-fatalii"
+      ],
+      "missing": [
+        "un comptage de fruits par plant par une source indépendante"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "dedo-de-mocha",
+      "grade": "C",
+      "score": 4,
+      "count": null,
+      "size": "unknown",
+      "label": "Productif",
+      "why": "4 — Productif · tendance « productif » (Hot-Pain.de (forum))",
+      "caveat": "aucun comptage, seulement une tendance",
+      "observations": [
+        "obs-prod-dedo-de-moca-hp2019"
       ],
       "missing": [
         "un comptage de fruits par plant par une source indépendante"
@@ -291,6 +343,7 @@
       "why": "3 — Correct · ≈ 25 fruits par plant (Spicemad), fruits small",
       "caveat": null,
       "observations": [
+        "obs-prod-fatalii-hp2019",
         "obs-fatalii-spicemad-2024@prod"
       ],
       "missing": []
@@ -298,19 +351,18 @@
     {
       "estimated": false,
       "cultivarId": "habanero-chocolate",
-      "grade": "D",
-      "score": 3,
-      "count": null,
+      "grade": "B",
+      "score": 1,
+      "count": 5,
       "size": "small",
-      "label": "Correct (annoncé)",
-      "why": "3 — Correct · « productif » de vendeur seulement (Fatalii Seeds)",
-      "caveat": "aucun comptage, seulement une tendance ; chiffre ou avis de vendeur, souvent optimiste",
+      "label": "Avare",
+      "why": "1 — Avare · ≈ 5 fruits par plant (Chili-Pepper.de (forum)), fruits small",
+      "caveat": null,
       "observations": [
-        "obs-prod-habanero-chocolate-fatalii"
+        "obs-prod-habanero-chocolate-fatalii",
+        "obs-prod-habanero-chocolate-cpde2018-neg"
       ],
-      "missing": [
-        "un comptage de fruits par plant par une source indépendante"
-      ]
+      "missing": []
     },
     {
       "estimated": false,
@@ -325,6 +377,7 @@
       "observations": [
         "obs-prod-habanero-orange-hotpain-2020",
         "obs-prod-habanero-orange-fatalii",
+        "obs-prod-habanero-orange-cpde2023",
         "obs-orange-habanero-spicemad-2021@prod"
       ],
       "missing": []
@@ -341,6 +394,23 @@
       "caveat": "aucun comptage, seulement une tendance",
       "observations": [
         "obs-prod-hhw-rhs"
+      ],
+      "missing": [
+        "un comptage de fruits par plant par une source indépendante"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "jalapeno",
+      "grade": "C",
+      "score": 2,
+      "count": null,
+      "size": "medium",
+      "label": "Peu productif",
+      "why": "2 — Peu productif · tendance « peu productif » (Chili-Pepper.de (forum))",
+      "caveat": "aucun comptage, seulement une tendance",
+      "observations": [
+        "obs-prod-jalapeno-cpde2018-neg"
       ],
       "missing": [
         "un comptage de fruits par plant par une source indépendante"
@@ -365,18 +435,36 @@
     },
     {
       "estimated": false,
+      "cultivarId": "kashmiri",
+      "grade": "C",
+      "score": 4,
+      "count": null,
+      "size": "unknown",
+      "label": "Productif",
+      "why": "4 — Productif · tendance « productif » (Hot-Pain.de (forum))",
+      "caveat": "aucun comptage, seulement une tendance",
+      "observations": [
+        "obs-prod-kashmiri-hp2019"
+      ],
+      "missing": [
+        "un comptage de fruits par plant par une source indépendante"
+      ]
+    },
+    {
+      "estimated": false,
       "cultivarId": "lemon-drop-aji-limon",
       "grade": "B",
       "score": 5,
-      "count": 100,
+      "count": 550,
       "size": "small",
       "label": "Très productif",
-      "why": "5 — Très productif · ≈ 100 fruits par plant (Wikipédia), fruits small",
+      "why": "5 — Très productif · ≈ 550 fruits par plant (Wikipédia, Chili-Pepper.de (forum)), fruits small",
       "caveat": null,
       "observations": [
         "obs-prod-lemon-drop-wiki",
         "obs-prod-lemon-drop-cpde2019",
-        "obs-prod-lemon-drop-fatalii"
+        "obs-prod-lemon-drop-fatalii",
+        "obs-prod-lemon-drop-cpde2018"
       ],
       "missing": []
     },
@@ -392,6 +480,21 @@
       "caveat": null,
       "observations": [
         "obs-mako-spicemad-2020@prod"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": false,
+      "cultivarId": "pink-tiger",
+      "grade": "B",
+      "score": 1,
+      "count": 4,
+      "size": "unknown",
+      "label": "Avare",
+      "why": "1 — Avare · ≈ 4 fruits par plant (Chili-Pepper.de (forum)), fruits unknown",
+      "caveat": null,
+      "observations": [
+        "obs-prod-pink-tiger-cpde2023-neg"
       ],
       "missing": []
     },
@@ -461,21 +564,55 @@
     },
     {
       "estimated": false,
+      "cultivarId": "santa-fe-grande",
+      "grade": "C",
+      "score": 4,
+      "count": null,
+      "size": "unknown",
+      "label": "Productif",
+      "why": "4 — Productif · tendance « productif » (Hot-Pain.de (forum))",
+      "caveat": "aucun comptage, seulement une tendance",
+      "observations": [
+        "obs-prod-santa-fe-grande-hp2019"
+      ],
+      "missing": [
+        "un comptage de fruits par plant par une source indépendante"
+      ]
+    },
+    {
+      "estimated": false,
       "cultivarId": "scotch-bonnet",
       "grade": "C",
       "score": 4,
       "count": null,
       "size": "small",
       "label": "Productif",
-      "why": "4 — Productif · tendance « productif » (Ministry of Agriculture (Jamaïque) / FAO)",
+      "why": "4 — Productif · tendance « productif » (Ministry of Agriculture (Jamaïque) / FAO, Hot-Pain.de (forum))",
       "caveat": "aucun comptage, seulement une tendance",
       "observations": [
         "obs-prod-scotch-bonnet-moa",
-        "obs-prod-scotch-bonnet-fatalii"
+        "obs-prod-scotch-bonnet-fatalii",
+        "obs-prod-scotch-bonnet-hp2019"
       ],
       "missing": [
         "un comptage de fruits par plant par une source indépendante"
       ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "serrano",
+      "grade": "B",
+      "score": 3,
+      "count": 20,
+      "size": "medium",
+      "label": "Correct",
+      "why": "3 — Correct · ≈ 20 fruits par plant (Chili-Pepper.de (forum)), fruits medium",
+      "caveat": null,
+      "observations": [
+        "obs-prod-serrano-hp2025",
+        "obs-prod-serrano-cpde2018-neg"
+      ],
+      "missing": []
     },
     {
       "estimated": false,
@@ -505,6 +642,22 @@
       "observations": [
         "obs-prod-sugar-rush-peach-peppergeek",
         "obs-prod-sugar-rush-peach-hotpain"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": false,
+      "cultivarId": "sugar-rush-stripey",
+      "grade": "B",
+      "score": 2,
+      "count": 6,
+      "size": "medium",
+      "label": "Peu productif",
+      "why": "2 — Peu productif · ≈ 6 fruits par plant (Chili-Pepper.de (forum)), fruits medium",
+      "caveat": null,
+      "observations": [
+        "obs-prod-sugar-rush-stripey-hp2025",
+        "obs-prod-sugar-rush-stripey-cpde2023-neg"
       ],
       "missing": []
     },

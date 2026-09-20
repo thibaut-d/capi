@@ -31,3 +31,8 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 - [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : airball la met dans son top 10 ; motif non dit.
 - [Bishop's Crown](https://chiliforum.hot-pain.de/threads/bishop-s-crown.29800/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : titan « sehr süß, angenehm, typisch Baccatum. Null Säure. Richtung reifer roter Apfel. » ; dejowag « Deutlich fruchtiger als capsicum annuum Sorten » ; Oswin, tiède sur le piquant (« direkter und schneidender »). Première source indépendante précise : score dérivé 3 C.
 - [Die Baccatum Liga (p. 3)](https://chiliforum.hot-pain.de/threads/die-baccatum-liga.24744/page-3) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Martini1710 « frisch super geschmeckt ».
+
+## Tops et flops des forums allemands (2026-09-20)
+
+Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
+- [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : HatchChileFestival (découverte) « Glockenpepperoni — überhaupt nicht seifig, Fleisch fast ohne Schärfe, fruchtig ».

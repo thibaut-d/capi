@@ -11,3 +11,9 @@
 ## Axe « réputation gustative » (2026-09-19)
 
 Score dérivé **3 C**. [Carolina Reaper](https://en.wikipedia.org/wiki/Carolina_Reaper) — Wikipédia, anglais (CC BY-SA 4.0) : « described as having a fruity taste, with the initial bite being sweet and then immediately turning to molten lava » ; record Guinness 2017 (1 641 183 SHU en moyenne de lot) jusqu'à Pepper X en 2023. Pepper Geek (carolina-reaper) : page renvoyée en image, illisible pour l'agent.
+
+## Tops et flops des forums allemands (2026-09-20)
+
+Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
+- [2018: Welche Sorten waren top und welche ein Flop?](https://chili-pepper.de/threads/2018-welche-sorten-waren-top-und-welche-ein-flop.783/) — Chili-Pepper.de (inspiration seule) : Hanno1896 (flop) : rendement insuffisant.
+- [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : torky (flop) « mieser Ertrag mit kleinen Früchten bei gleichzeitig sehr viel Platzbedarf » (forme brune).

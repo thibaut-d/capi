@@ -50,3 +50,8 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 
 ## Axe précocité (2026-09-19)
 - Manuel MoA/FAO (déjà cité ci-dessus) : « Harvesting usually starts about 12 weeks after transplanting », fruits « full green colour, or with a blush of yellow/orange » → 84 j vert, ≈ 104 j mûr après conversion (plein champ tropical).
+
+## Tops et flops des forums allemands (2026-09-20)
+
+Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
+- [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : Alphabet (découverte) « Sehr viele Beeren und toller Geschmack ».

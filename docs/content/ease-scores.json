@@ -24,19 +24,18 @@
     {
       "estimated": false,
       "cultivarId": "aji-amarillo",
-      "grade": "C",
-      "score": 3,
+      "grade": "B",
+      "score": 4,
       "tilde": false,
       "species": "baccatum",
-      "label": "Demande de l'attention",
-      "why": "3 — Demande de l'attention · espèce baccatum (4) · témoignages indépendants défavorables (Hot-Pain.de (forum)) −1",
-      "caveat": "un seul témoignage indépendant (Hot-Pain.de (forum)) ; ce qui peut mal tourner : OnkelBob (flop 2020) : Aji Amarillo Yellow — Dauert zu lange bis sie reif werden",
+      "label": "Facile",
+      "why": "4 — Facile · espèce baccatum (4) · témoignages partagés (±0)",
+      "caveat": "avis partagés (1 pour, 1 contre) ; ce qui peut mal tourner : OnkelBob (flop 2020) : Aji Amarillo Yellow — Dauert zu lange bis sie reif werden",
       "observations": [
-        "obs-ease-aji-amarillo-hotpain-2020"
+        "obs-ease-aji-amarillo-hotpain-2020",
+        "obs-ease-aji-amarillo-hp2025"
       ],
-      "missing": [
-        "une précocité non estimée pour juger le cycle"
-      ]
+      "missing": []
     },
     {
       "estimated": false,
@@ -72,16 +71,17 @@
     {
       "estimated": false,
       "cultivarId": "aji-delight",
-      "grade": "C",
-      "score": 3,
+      "grade": "B",
+      "score": 4,
       "tilde": false,
       "species": "baccatum",
-      "label": "Demande de l'attention",
-      "why": "3 — Demande de l'attention · espèce baccatum (4) · témoignages indépendants défavorables (Hot-Pain.de (forum)) −1",
-      "caveat": "un seul témoignage indépendant (Hot-Pain.de (forum)) ; ce qui peut mal tourner : Patrick83 : eine Süße entwickelt … bei längerer Reife (il faut attendre)",
+      "label": "Facile",
+      "why": "4 — Facile · espèce baccatum (4) · témoignages partagés (±0)",
+      "caveat": "avis partagés (1 pour, 1 contre) ; ce qui peut mal tourner : Patrick83 : eine Süße entwickelt … bei längerer Reife (il faut attendre)",
       "observations": [
         "obs-ease-aji-delight-hotpain",
-        "obs-ease-aji-delight-fatalii"
+        "obs-ease-aji-delight-fatalii",
+        "obs-ease-aji-delight-cpde2023"
       ],
       "missing": [
         "une précocité non estimée pour juger le cycle"
@@ -300,31 +300,33 @@
     {
       "estimated": false,
       "cultivarId": "anaheim",
-      "grade": "E",
-      "score": 4,
-      "tilde": true,
+      "grade": "C",
+      "score": 3,
+      "tilde": false,
       "species": "annuum",
-      "label": "Facile ~",
-      "why": "4~ — Facile · espèce annuum (4)",
-      "caveat": "note d'espèce (~)",
-      "observations": [],
+      "label": "Demande de l'attention",
+      "why": "3 — Demande de l'attention · espèce annuum (4) · témoignages indépendants défavorables (Chili-Pepper.de (forum)) −1",
+      "caveat": "un seul témoignage indépendant (Chili-Pepper.de (forum)) ; ce qui peut mal tourner : Lauser (flop) : total anfällig für Blütenendfäule",
+      "observations": [
+        "obs-ease-anaheim-cpde2018"
+      ],
       "missing": [
-        "un témoignage indépendant (facile / capricieux)",
         "une précocité non estimée pour juger le cycle"
       ]
     },
     {
       "estimated": false,
       "cultivarId": "apache-f1",
-      "grade": "C",
+      "grade": "B",
       "score": 4,
       "tilde": false,
       "species": "annuum",
       "label": "Facile",
-      "why": "4 — Facile · espèce annuum (4) · témoignages indépendants favorables (RHS (essai variétal 2023)) +1",
-      "caveat": "un seul témoignage indépendant (RHS (essai variétal 2023))",
+      "why": "4 — Facile · espèce annuum (4) · témoignages partagés (±0)",
+      "caveat": "avis partagés (1 pour, 1 contre) ; ce qui peut mal tourner : BeefTikkaMasala (flop) : zu unpraktisch (épépinage)",
       "observations": [
-        "obs-ease-apache-rhs"
+        "obs-ease-apache-rhs",
+        "obs-ease-apache-hp2019"
       ],
       "missing": [
         "une précocité non estimée pour juger le cycle"
@@ -480,15 +482,16 @@
     {
       "estimated": false,
       "cultivarId": "carolina-reaper",
-      "grade": "C",
+      "grade": "B",
       "score": 2,
       "tilde": false,
       "species": "chinense",
       "label": "Délicat",
-      "why": "2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Chili-Pepper.de (forum)) −1",
-      "caveat": "un seul témoignage indépendant (Chili-Pepper.de (forum)) ; ce qui peut mal tourner : Mark (flop 2019) : Ertrag dieses Jahr ziemlich schlecht",
+      "why": "2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Chili-Pepper.de (forum), Hot-Pain.de (forum)) −1",
+      "caveat": "ce qui peut mal tourner : Mark (flop 2019) : Ertrag dieses Jahr ziemlich schlecht / torky (flop) : mieser Ertrag … sehr viel Platzbedarf",
       "observations": [
-        "obs-ease-carolina-reaper-cpde2019"
+        "obs-ease-carolina-reaper-cpde2019",
+        "obs-ease-carolina-reaper-hp2019"
       ],
       "missing": [
         "une précocité non estimée pour juger le cycle"
@@ -720,16 +723,17 @@
     {
       "estimated": false,
       "cultivarId": "fatalii",
-      "grade": "E",
-      "score": 3,
-      "tilde": true,
+      "grade": "C",
+      "score": 2,
+      "tilde": false,
       "species": "chinense",
-      "label": "Demande de l'attention ~",
-      "why": "3~ — Demande de l'attention · espèce chinense (3)",
-      "caveat": "note d'espèce (~)",
-      "observations": [],
+      "label": "Délicat",
+      "why": "2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Hot-Pain.de (forum)) −1",
+      "caveat": "un seul témoignage indépendant (Hot-Pain.de (forum)) ; ce qui peut mal tourner : Patrick83 (flop) : Fatalii Gourmet Jigsaw, Fatalii White — schwierige Keimung",
+      "observations": [
+        "obs-ease-fatalii-hp2019"
+      ],
       "missing": [
-        "un témoignage indépendant (facile / capricieux)",
         "une précocité non estimée pour juger le cycle"
       ]
     },
@@ -768,16 +772,17 @@
     {
       "estimated": false,
       "cultivarId": "habanada",
-      "grade": "E",
-      "score": 3,
-      "tilde": true,
+      "grade": "C",
+      "score": 2,
+      "tilde": false,
       "species": "chinense",
-      "label": "Demande de l'attention ~",
-      "why": "3~ — Demande de l'attention · espèce chinense (3)",
-      "caveat": "note d'espèce (~)",
-      "observations": [],
+      "label": "Délicat",
+      "why": "2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Chili-Pepper.de (forum)) −1",
+      "caveat": "un seul témoignage indépendant (Chili-Pepper.de (forum)) ; ce qui peut mal tourner : reteP (flop) : kommt … nicht so richtig voran, die mickert so vor sich hin",
+      "observations": [
+        "obs-ease-habanada-cpde2023"
+      ],
       "missing": [
-        "un témoignage indépendant (facile / capricieux)",
         "une précocité non estimée pour juger le cycle"
       ]
     },
@@ -884,16 +889,17 @@
     {
       "estimated": false,
       "cultivarId": "jalapeno",
-      "grade": "E",
-      "score": 4,
-      "tilde": true,
+      "grade": "C",
+      "score": 3,
+      "tilde": false,
       "species": "annuum",
-      "label": "Facile ~",
-      "why": "4~ — Facile · espèce annuum (4)",
-      "caveat": "note d'espèce (~)",
-      "observations": [],
+      "label": "Demande de l'attention",
+      "why": "3 — Demande de l'attention · espèce annuum (4) · témoignages indépendants défavorables (Chili-Pepper.de (forum)) −1",
+      "caveat": "un seul témoignage indépendant (Chili-Pepper.de (forum)) ; ce qui peut mal tourner : Lauser (flop) : schlechter Ertrag von einer Gärtnerei-Pflanze",
+      "observations": [
+        "obs-ease-jalapeno-cpde2018"
+      ],
       "missing": [
-        "un témoignage indépendant (facile / capricieux)",
         "une précocité non estimée pour juger le cycle"
       ]
     },
@@ -1187,16 +1193,17 @@
     {
       "estimated": false,
       "cultivarId": "poblano-ancho",
-      "grade": "E",
-      "score": 4,
-      "tilde": true,
+      "grade": "C",
+      "score": 3,
+      "tilde": false,
       "species": "annuum",
-      "label": "Facile ~",
-      "why": "4~ — Facile · espèce annuum (4)",
-      "caveat": "note d'espèce (~)",
-      "observations": [],
+      "label": "Demande de l'attention",
+      "why": "3 — Demande de l'attention · espèce annuum (4) · témoignages indépendants défavorables (Chili-Pepper.de (forum)) −1",
+      "caveat": "un seul témoignage indépendant (Chili-Pepper.de (forum)) ; ce qui peut mal tourner : Lauser (flop) : Früchte platzen (résumé)",
+      "observations": [
+        "obs-ease-poblano-cpde2018"
+      ],
       "missing": [
-        "un témoignage indépendant (facile / capricieux)",
         "une précocité non estimée pour juger le cycle"
       ]
     },
@@ -1290,9 +1297,11 @@
       "species": "pubescens",
       "label": "Pour experts",
       "why": "1 — Pour experts · espèce pubescens (2) · témoignages indépendants défavorables (Hot-Pain.de (forum)) −1",
-      "caveat": "un seul témoignage indépendant (Hot-Pain.de (forum)) ; ce qui peut mal tourner : 60N (flop 2014) : Rocoto Brown — super zickige Mimose",
+      "caveat": "un seul témoignage indépendant (Hot-Pain.de (forum)) ; ce qui peut mal tourner : 60N (flop 2014) : Rocoto Brown — super zickige Mimose / KlausP (flop) : Rocoto (4 Sorten) — waren alle sehr spät dran / Patrick83 (flop) : Alle 4 Rocotos haben erst sehr spät angefangen Früchte anzuse",
       "observations": [
-        "obs-ease-rocoto-brown-hotpain-2014"
+        "obs-ease-rocoto-brown-hotpain-2014",
+        "obs-ease-rocoto-hp2025",
+        "obs-ease-rocoto-hp2019"
       ],
       "missing": [
         "une précocité non estimée pour juger le cycle"

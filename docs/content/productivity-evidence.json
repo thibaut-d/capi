@@ -270,6 +270,38 @@
       "publisher": "My Chilli Garden",
       "rights": "inspiration seule",
       "sellsSeeds": false
+    },
+    {
+      "id": "hotpain-tops-flops-2025",
+      "url": "https://chiliforum.hot-pain.de/threads/eure-tops-und-flops-der-chili-saison-2025.44995/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "chilipepperde-tops-flops-2023",
+      "url": "https://chili-pepper.de/threads/gibt-es-schon-tops-und-flops-2023.3753/",
+      "type": "forum",
+      "publisher": "Chili-Pepper.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "chilipepperde-tops-flops-2018",
+      "url": "https://chili-pepper.de/threads/2018-welche-sorten-waren-top-und-welche-ein-flop.783/",
+      "type": "forum",
+      "publisher": "Chili-Pepper.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "hotpain-entdeckung-flop-2019",
+      "url": "https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
     }
   ],
   "observations": [
@@ -621,6 +653,230 @@
       "verified": true,
       "reviewedOn": "2026-09-19",
       "tendency": "high"
+    },
+    {
+      "id": "obs-prod-sugar-rush-stripey-hp2025",
+      "cultivarId": "sugar-rush-stripey",
+      "sourceId": "hotpain-tops-flops-2025",
+      "signal": "G",
+      "independent": true,
+      "quote": "Barbarossa616 : viel Ertrag und super Aroma",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-aji-amarillo-hp2025",
+      "cultivarId": "aji-amarillo",
+      "sourceId": "hotpain-tops-flops-2025",
+      "signal": "G",
+      "independent": true,
+      "quote": "KlausP : erstaunlich früh dran, und viele",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-serrano-hp2025",
+      "cultivarId": "serrano",
+      "sourceId": "hotpain-tops-flops-2025",
+      "signal": "G",
+      "independent": true,
+      "quote": "AbsoluteBeginner : Serrano Tampiqueño — am ertragreichsten",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "tendency": "high",
+      "variant": "Tampiqueño"
+    },
+    {
+      "id": "obs-prod-serrano-cpde2018-neg",
+      "cultivarId": "serrano",
+      "sourceId": "chilipepperde-tops-flops-2018",
+      "signal": "G",
+      "independent": true,
+      "quote": "Lauser (flop) : maximal 20 kleine Beeren (résumé)",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "fruitCount": 20,
+      "context": "unknown",
+      "limits": "un cultivateur, une saison"
+    },
+    {
+      "id": "obs-prod-lemon-drop-cpde2018",
+      "cultivarId": "lemon-drop-aji-limon",
+      "sourceId": "chilipepperde-tops-flops-2018",
+      "signal": "G",
+      "independent": true,
+      "quote": "Lauser : Absoluter Gewinner — ≈ 1000 Beeren geerntet (résumé) ; Lemon Dropper : Guter Ertrag",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "fruitCount": 1000,
+      "context": "unknown",
+      "limits": "chiffre arrondi d'un cultivateur"
+    },
+    {
+      "id": "obs-prod-cayenne-cpde2018",
+      "cultivarId": "cayenne",
+      "sourceId": "chilipepperde-tops-flops-2018",
+      "signal": "G",
+      "independent": true,
+      "quote": "Lemon Dropper : Guter Ertrag und aromatische Beeren",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-habanero-chocolate-cpde2018-neg",
+      "cultivarId": "habanero-chocolate",
+      "sourceId": "chilipepperde-tops-flops-2018",
+      "signal": "G",
+      "independent": true,
+      "quote": "Lemon Dropper (flop) : nur 5 Beeren trotz großer Pflanze (résumé)",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "fruitCount": 5,
+      "context": "unknown",
+      "limits": "un cultivateur, une saison"
+    },
+    {
+      "id": "obs-prod-carolina-reaper-cpde2018-neg",
+      "cultivarId": "carolina-reaper",
+      "sourceId": "chilipepperde-tops-flops-2018",
+      "signal": "G",
+      "independent": true,
+      "quote": "Hanno1896 (flop) : zu wenig Ertrag (résumé)",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "tendency": "low"
+    },
+    {
+      "id": "obs-prod-carolina-reaper-hp2019-neg",
+      "cultivarId": "carolina-reaper",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "torky (flop) : mieser Ertrag mit kleinen Früchten bei gleichzeitig sehr viel Platzbedarf",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "tendency": "low",
+      "variant": "brune"
+    },
+    {
+      "id": "obs-prod-anaheim-hp2019",
+      "cultivarId": "anaheim",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Chirpy : guter Ertrag an beiden Pflanzen ~ 15 große Früchte",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "fruitCount": 15,
+      "context": "unknown"
+    },
+    {
+      "id": "obs-prod-jalapeno-cpde2018-neg",
+      "cultivarId": "jalapeno",
+      "sourceId": "chilipepperde-tops-flops-2018",
+      "signal": "G",
+      "independent": true,
+      "quote": "Lauser (flop) : schlechter Ertrag von einer Gärtnerei-Pflanze (résumé)",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "tendency": "low",
+      "limits": "plant de jardinerie, une saison"
+    },
+    {
+      "id": "obs-prod-habanero-orange-cpde2023",
+      "cultivarId": "habanero-orange",
+      "sourceId": "chilipepperde-tops-flops-2023",
+      "signal": "G",
+      "independent": true,
+      "quote": "Delta : rote Habanero — schon ein Pfund Ernte gebracht und immer noch voll hängt",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "tendency": "high",
+      "variant": "rouge"
+    },
+    {
+      "id": "obs-prod-sugar-rush-stripey-cpde2023-neg",
+      "cultivarId": "sugar-rush-stripey",
+      "sourceId": "chilipepperde-tops-flops-2023",
+      "signal": "G",
+      "independent": true,
+      "quote": "Delta (flop) : Sugar Rush Peach Striped — Nur 6 Beeren und noch keine reif bisher",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "fruitCount": 6,
+      "context": "unknown",
+      "limits": "une saison, un cultivateur"
+    },
+    {
+      "id": "obs-prod-pink-tiger-cpde2023-neg",
+      "cultivarId": "pink-tiger",
+      "sourceId": "chilipepperde-tops-flops-2023",
+      "signal": "G",
+      "independent": true,
+      "quote": "PaulinaFK (flop) : Hat ganze 4 Früchte gemacht",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "fruitCount": 4,
+      "context": "unknown"
+    },
+    {
+      "id": "obs-prod-scotch-bonnet-hp2019",
+      "cultivarId": "scotch-bonnet",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Alphabet : Sehr viele Beeren und toller Geschmack",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-fatalii-hp2019",
+      "cultivarId": "fatalii",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Mr.Fuego : Hoher Ertrag, Guter Geschmack, Sehr scharf",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-dedo-de-moca-hp2019",
+      "cultivarId": "dedo-de-mocha",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Patrick83 : Top Aroma, angenehme Schärfe, hoher Ertrag",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-santa-fe-grande-hp2019",
+      "cultivarId": "santa-fe-grande",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Bhut-Head : Schärfe, Geschmack, Ertrag",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "tendency": "high"
+    },
+    {
+      "id": "obs-prod-kashmiri-hp2019",
+      "cultivarId": "kashmiri",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Kali F. Storch (Entdeckung) — sattes Dunkelrot, Rauch-Aroma",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "tendency": "high",
+      "limits": "découverte de l'année, rendement non chiffré"
     }
   ],
   "anchors": [

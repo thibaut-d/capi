@@ -31,3 +31,8 @@ Ce qu'on retient : Baccatum « genuinely heatless » : sucré, aromatique, point
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Aji Delight](https://chiliforum.hot-pain.de/threads/aji-delight.37822/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Bhut-Head « sehr süßes und fruchtiges Baccatum-Aroma, nicht seifig » ; Patrick83 « eine Süße entwickelt, die ich so noch von keiner Capsicum kenne » ; balkonpepper, négatif cru (« völlig nichtssagend ») mais « süß und fast karamellartig » séché.
+
+## Tops et flops des forums allemands (2026-09-20)
+
+Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
+- [Gibt es schon Tops und Flops 2023?](https://chili-pepper.de/threads/gibt-es-schon-tops-und-flops-2023.3753/) — Chili-Pepper.de (inspiration seule) : reteP (top) « beeindruckt mit ihrem schnellen Wachstum ».

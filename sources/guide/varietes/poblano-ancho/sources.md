@@ -68,3 +68,8 @@ Ce qu'on retient : Le piment de Puebla : frais pour les chiles rellenos, séché
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [PepperScale — poblano-pepper](https://www.pepperscale.com/poblano-pepper/) — PepperScale, anglais, fiche variété (inspiration seule) : « mildness of their flavor … ideal for stuffing because of the sturdiness of their walls ».
 - [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Poblano — Sweet and smoky ».
+
+## Tops et flops des forums allemands (2026-09-20)
+
+Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
+- [2018: Welche Sorten waren top und welche ein Flop?](https://chili-pepper.de/threads/2018-welche-sorten-waren-top-und-welche-ein-flop.783/) — Chili-Pepper.de (inspiration seule) : Lauser (flop) : fruits qui éclatent.

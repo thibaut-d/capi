@@ -62,3 +62,9 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 - [PepperScale — habanero-pepper](https://www.pepperscale.com/habanero-pepper/) — PepperScale, anglais, fiche variété (inspiration seule) : « a bright tropical sweetness under the heat … fruity, sweet, smoky » ; 100 000-350 000 SHU.
 - [Scotch Bonnet vs Habanero](https://peppergeek.com/scotch-bonnet-vs-habanero/) — Pepper Geek (inspiration seule) : « Habanero peppers are floral and smoky, with a decent amount of fruitiness (especially when ripe) ». Score dérivé passé à **5 A** (ancre relevée le 2026-09-19).
 - [Sortenbewertung: Eure Tops und Flops der Saison 2020](https://chiliforum.hot-pain.de/threads/sortenbewertung-eure-tops-und-flops-der-saison-2020.39157/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Oswin (top) « sehr scharfe chinense mit viel duft schön fruchtig aromatisch ».
+
+## Tops et flops des forums allemands (2026-09-20)
+
+Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
+- [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : Alphabet « Exzellente Aromen », HatchChileFestival « absoluten Lieblinge ».
+- [Gibt es schon Tops und Flops 2023?](https://chili-pepper.de/threads/gibt-es-schon-tops-und-flops-2023.3753/) — Chili-Pepper.de (inspiration seule) : Delta « rote Habanero — schon ein Pfund Ernte gebracht und immer noch voll hängt ».

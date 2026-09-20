@@ -10,7 +10,8 @@
 // Règle (copie exécutable de taste-reputation-evidence.json › rules) :
 //   grade  A = un signal O ou S · B = ≥ 2 éditeurs indépendants positifs · C = 1 · D = V seulement · E = rien
 //   score  base = meilleur signal positif (O,S,P → 4 ; E,G → 3 ; V → 2) ; +1 si ≥ 3 éditeurs indépendants
-//          parlant de ce cultivar (scope) dont un précis ; −1 par éditeur indépendant négatif ; borné [1,5] ;
+//          parlant de ce cultivar (scope) dont un précis ; −1 par éditeur indépendant négatif, sauf s'ils sont moins
+//          de la moitié des positifs (avis isolé : réserve seulement) ; borné [1,5] ;
 //          ≤ 3 si grade C ou D ; ≤ 4 si grade ≠ A ; ≤ 3 si que du vague ; aucun positif mais un négatif → 1 ;
 //          null si E ; score hérité (filiation) ≤ 4
 //   label  5 Exceptionnel · 4 Très bon · 3 Bon · 2 Correct · 1 Pour le piquant
@@ -76,7 +77,7 @@ await runAxis({
     else if (grade !== 'E') {
       score = Math.max(...positive.map((o) => BASE[o.signal]));
       if (nCultivar >= 3 && nPrecise >= 1) score += 1;        // trois éditeurs parlant de ce cultivar, dont un précis
-      score -= nNeg;
+      if (nNeg * 2 >= nPos) score -= nNeg;                    // un avis négatif isolé face à ≥ 3 positifs reste en réserve, ne retire rien
       score = Math.max(1, Math.min(5, score));
       if (grade === 'C' || grade === 'D') score = Math.min(score, 3);   // une source unique ne fait jamais un 4
       if (grade !== 'A') score = Math.min(score, 4);                    // un 5 exige un signal officiel ou sensoriel

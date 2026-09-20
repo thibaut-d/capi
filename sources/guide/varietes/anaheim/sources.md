@@ -31,3 +31,9 @@ Ce qu'on retient : Le piment vert de Californie et du Nouveau-Mexique : 15-20 cm
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Anaheim pepper (New Mexico chile)](https://en.wikipedia.org/wiki/Anaheim_pepper) — Wikipédia, anglais (CC BY-SA 4.0) : « lightly pungent, similar to an onion, or like garlic with a subtly sweet, spicy, crisp, and smoky taste » ; Ortega 1894, NM No. 9 (García, 1913) ; Anaheim 500-2 500 SHU.
+
+## Tops et flops des forums allemands (2026-09-20)
+
+Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
+- [2018: Welche Sorten waren top und welche ein Flop?](https://chili-pepper.de/threads/2018-welche-sorten-waren-top-und-welche-ein-flop.783/) — Chili-Pepper.de (inspiration seule) : Lauser (flop) « total anfällig für Blütenendfäule ».
+- [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : Chirpy (découverte) « guter Ertrag an beiden Pflanzen ~ 15 große Früchte ».

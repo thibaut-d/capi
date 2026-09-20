@@ -319,6 +319,38 @@
       "publisher": "Renee's Garden",
       "rights": "inspiration seule",
       "sellsSeeds": true
+    },
+    {
+      "id": "hotpain-tops-flops-2025",
+      "url": "https://chiliforum.hot-pain.de/threads/eure-tops-und-flops-der-chili-saison-2025.44995/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "chilipepperde-tops-flops-2023",
+      "url": "https://chili-pepper.de/threads/gibt-es-schon-tops-und-flops-2023.3753/",
+      "type": "forum",
+      "publisher": "Chili-Pepper.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "chilipepperde-tops-flops-2018",
+      "url": "https://chili-pepper.de/threads/2018-welche-sorten-waren-top-und-welche-ein-flop.783/",
+      "type": "forum",
+      "publisher": "Chili-Pepper.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "hotpain-entdeckung-flop-2019",
+      "url": "https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
     }
   ],
   "observations": [
@@ -626,6 +658,133 @@
       "verified": true,
       "reviewedOn": "2026-09-19",
       "polarity": "+"
+    },
+    {
+      "id": "obs-ease-rocoto-hp2025",
+      "cultivarId": "rocoto-canario",
+      "sourceId": "hotpain-tops-flops-2025",
+      "signal": "G",
+      "independent": true,
+      "quote": "KlausP (flop) : Rocoto (4 Sorten) — waren alle sehr spät dran",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "-",
+      "scope": "species"
+    },
+    {
+      "id": "obs-ease-rocoto-hp2019",
+      "cultivarId": "rocoto-canario",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Patrick83 (flop) : Alle 4 Rocotos haben erst sehr spät angefangen Früchte anzusetzen ; HatchChileFestival : Rocotos wollten bei mir nicht",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "-",
+      "scope": "species"
+    },
+    {
+      "id": "obs-ease-habanada-cpde2023",
+      "cultivarId": "habanada",
+      "sourceId": "chilipepperde-tops-flops-2023",
+      "signal": "G",
+      "independent": true,
+      "quote": "reteP (flop) : kommt … nicht so richtig voran, die mickert so vor sich hin",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "-"
+    },
+    {
+      "id": "obs-ease-aji-delight-cpde2023",
+      "cultivarId": "aji-delight",
+      "sourceId": "chilipepperde-tops-flops-2023",
+      "signal": "G",
+      "independent": true,
+      "quote": "reteP (top) : beeindruckt mit ihrem schnellen Wachstum",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "+"
+    },
+    {
+      "id": "obs-ease-anaheim-cpde2018",
+      "cultivarId": "anaheim",
+      "sourceId": "chilipepperde-tops-flops-2018",
+      "signal": "G",
+      "independent": true,
+      "quote": "Lauser (flop) : total anfällig für Blütenendfäule",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "-"
+    },
+    {
+      "id": "obs-ease-poblano-cpde2018",
+      "cultivarId": "poblano-ancho",
+      "sourceId": "chilipepperde-tops-flops-2018",
+      "signal": "G",
+      "independent": true,
+      "quote": "Lauser (flop) : Früchte platzen (résumé)",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "-"
+    },
+    {
+      "id": "obs-ease-fatalii-hp2019",
+      "cultivarId": "fatalii",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "Patrick83 (flop) : Fatalii Gourmet Jigsaw, Fatalii White — schwierige Keimung",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "-",
+      "variant": "formes Jigsaw et White",
+      "limits": "Mr.Fuego met Fatalii (jaune) en découverte la même année"
+    },
+    {
+      "id": "obs-ease-apache-hp2019",
+      "cultivarId": "apache-f1",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "BeefTikkaMasala (flop) : zu unpraktisch (épépinage)",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "-",
+      "limits": "praticité en cuisine, pas culture"
+    },
+    {
+      "id": "obs-ease-aji-amarillo-hp2025",
+      "cultivarId": "aji-amarillo",
+      "sourceId": "hotpain-tops-flops-2025",
+      "signal": "G",
+      "independent": true,
+      "quote": "KlausP (top) : erstaunlich früh dran, und viele",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "+"
+    },
+    {
+      "id": "obs-ease-jalapeno-cpde2018",
+      "cultivarId": "jalapeno",
+      "sourceId": "chilipepperde-tops-flops-2018",
+      "signal": "G",
+      "independent": true,
+      "quote": "Lauser (flop) : schlechter Ertrag von einer Gärtnerei-Pflanze",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "-",
+      "limits": "plant de jardinerie"
+    },
+    {
+      "id": "obs-ease-carolina-reaper-hp2019",
+      "cultivarId": "carolina-reaper",
+      "sourceId": "hotpain-entdeckung-flop-2019",
+      "signal": "G",
+      "independent": true,
+      "quote": "torky (flop) : mieser Ertrag … sehr viel Platzbedarf",
+      "verified": true,
+      "reviewedOn": "2026-09-20",
+      "polarity": "-"
     }
   ],
   "anchors": [
@@ -637,9 +796,9 @@
     },
     {
       "cultivarId": "aji-amarillo",
-      "expectedScore": 3,
+      "expectedScore": 4,
       "decided": "2026-09-19",
-      "why": "baccatum (4), témoignage « dauert zu lange » (−1) ; passera à 2 quand une précocité non estimée (≤ 2) sera mesurée"
+      "why": "baccatum (4) ; avis partagés en Allemagne (« dauert zu lange » 2020 contre « erstaunlich früh dran » 2025) → ±0 ; ancre relevée le 2026-09-20"
     },
     {
       "cultivarId": "rocoto-canario",

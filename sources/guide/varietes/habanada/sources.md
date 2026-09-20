@@ -50,3 +50,8 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 - [Habanada](https://en.wikipedia.org/wiki/Habanada) — Wikipédia, anglais (CC BY-SA 4.0) : « It keeps the floral, fruity aroma of the habanero but has effectively no pungency ».
 - [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Habanada — Sweet and floral (similar to habanero) ».
 - [2019: Welche Sorten waren Top und welche ein Flop?](https://chili-pepper.de/threads/2019-welche-sorten-waren-top-und-welche-ein-flop.1237/) — Chili-Pepper.de, allemand, fil de forum (inspiration seule) : Papadopulus (top) « große, hübsch orangene c. Chinense mit Maximum Aroma und Null Schärfe ».
+
+## Tops et flops des forums allemands (2026-09-20)
+
+Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
+- [Gibt es schon Tops und Flops 2023?](https://chili-pepper.de/threads/gibt-es-schon-tops-und-flops-2023.3753/) — Chili-Pepper.de (inspiration seule) : reteP (flop) « kommt … nicht so richtig voran, die mickert so vor sich hin ».

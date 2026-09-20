@@ -55,3 +55,9 @@ le dossier vaut pour toute la lignée *C. pubescens* (observations `obs-rocoto-*
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Entdeckung des Jahres / Flop des Jahres 2014](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2014.23127/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : 60N (découverte) « Canario — schmeckt in allen erdenklichen Formen sehr lecker » — première source propre au cultivar.
+
+## Tops et flops des forums allemands (2026-09-20)
+
+Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
+- [Eure Tops und Flops der Chili-Saison 2025](https://chiliforum.hot-pain.de/threads/eure-tops-und-flops-der-chili-saison-2025.44995/) — Hot-Pain.de (inspiration seule) : KlausP (flop) « Rocoto (4 Sorten) — waren alle sehr spät dran ».
+- [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : Patrick83 (flop) « Alle 4 Rocotos haben erst sehr spät angefangen Früchte anzusetzen » ; HatchChileFestival « wollten bei mir nicht » ; Alphabet « Rocoto Giant — Sehr späte Früchte, geschmacklich unterirdisch » ; mais Anfänger2013 « Locoto de la Noni — Sehr aromatische Rocoto » et Sonix « Rocoto Doppelfrucht — Ertrag mega ». Espèce clivante : tardive partout, goût selon la lignée.

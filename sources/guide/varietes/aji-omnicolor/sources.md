@@ -7,3 +7,8 @@
   · Ce qu'on y prend : photo d'un panneau d'information botanique dédié à l'Aji Omnicolor (montre le
     nom et des fruits multicolores) — utile en référence, mais ce n'est pas une photo brute du fruit
     seul ; à recadrer ou à remplacer par une meilleure photo si trouvée plus tard.
+
+## Tops et flops des forums allemands (2026-09-20)
+
+Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
+- [Eure Tops und Flops der Chili-Saison 2025](https://chiliforum.hot-pain.de/threads/eure-tops-und-flops-der-chili-saison-2025.44995/) — Hot-Pain.de (inspiration seule) : KölnKräuter (top) « diese genial fruchtig-saftigen Naschchilis … optisch ist es auch ein Traum ».

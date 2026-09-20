@@ -19,3 +19,9 @@ pauvre. Détail dans `../../01-bases/les-piments-increvables-qui-resiste-a-quoi/
 
 Score dérivé **3 C**. [Serrano pepper](https://en.wikipedia.org/wiki/Serrano_pepper) — Wikipédia, anglais (CC BY-SA 4.0) : « typically eaten raw and have a bright and biting flavor that is notably hotter than the jalapeño pepper » ; pico de gallo, salsa (« particularly fleshy ») ; Puebla et Hidalgo ; 10 000-25 000 SHU.
 - [PepperScale — serrano-pepper](https://www.pepperscale.com/serrano-pepper/) — PepperScale, anglais, fiche variété (inspiration seule) : « a moderately hot pepper popular in Mexican cuisine » ; 10 000-23 000 SHU ; pas de description de goût.
+
+## Tops et flops des forums allemands (2026-09-20)
+
+Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
+- [2018: Welche Sorten waren top und welche ein Flop?](https://chili-pepper.de/threads/2018-welche-sorten-waren-top-und-welche-ein-flop.783/) — Chili-Pepper.de (inspiration seule) : Lauser (flop) : 20 petites baies maximum.
+- [Eure Tops und Flops der Chili-Saison 2025](https://chiliforum.hot-pain.de/threads/eure-tops-und-flops-der-chili-saison-2025.44995/) — Hot-Pain.de (inspiration seule) : AbsoluteBeginner (top) « Serrano Tampiqueño — am ertragreichsten ».

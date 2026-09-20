@@ -34,3 +34,8 @@ fiche, avec la valeur proposée pour `traits.frostTolerance` et le bloc `evidenc
 tuent ; le « −5 °C » est une affirmation de publication, Pikantista mesure −0,8 °C ; Gao 2022 confirme
 la tolérance au froid non gélif à 4 °C). Aucune source ne distingue ce cultivar des autres rocotos
 face au gel.
+
+## Tops et flops des forums allemands (2026-09-20)
+
+Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
+- [2018: Welche Sorten waren top und welche ein Flop?](https://chili-pepper.de/threads/2018-welche-sorten-waren-top-und-welche-ein-flop.783/) — Chili-Pepper.de (inspiration seule) : Christopher84 (flop) « Mini Rocoto — Mies säuerlicher Geschmack » (« Mini Rocoto » du commerce).

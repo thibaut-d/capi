@@ -55,3 +55,8 @@ Ce qu'on retient : AOP basque : 1 000-5 000 SHU (CoqHot 1 000-5 000, Tummelsta �
   · Ce qu'on y prend pour la fiche : type variétal (herbacée annuelle ≤ 80 cm, fruit pendant conique rouge à trois loges), semences « Gorria ou variété locale répondant au type variétal », semences de la ferme autorisées (sélection massale) ; **plantation du 1er avril au 15 juillet en pleine terre, culture sous abri interdite** ; 60 × 40 cm minimum, 10 000-30 000 pieds/ha ; **irrigation interdite au-delà d'un mois après plantation** (dérogation en sécheresse persistante) ; voile non tissé contre le gel du 1er avril au 31 mai et après le 25 octobre ; traitements systématiques interdits ; récolte jusqu'aux gelées, au plus tard le 1er décembre.
   · Traits : `droughtTolerance` en pleine terre de climat océanique humide **C** (conduite sans irrigation imposée) ; `frostTolerance = none` (voile obligatoire) ; culture dehors sous pluie basque = tolérance à l'humidité **C**. Détail dans la section 11.2 des sources de la page « Les piments increvables ».
 - [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Gorria dans le top 10 de Meteora 360 et airball.
+
+## Tops et flops des forums allemands (2026-09-20)
+
+Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
+- [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : timmey (flop) « Gorria — schmeckt mir persönlich nicht so sehr » — premier avis négatif.

@@ -23,3 +23,9 @@ Score dérivé **4 B** (deux sources indépendantes concordantes).
 - [Jalapeño](https://en.wikipedia.org/wiki/Jalape%C3%B1o) — Wikipédia, anglais (CC BY-SA 4.0) : « In Mexico, jalapeños are used in many forms such as in salsa, pico de gallo, or grilled jalapeños » ; « Chipotles are smoked ripe jalapeños » ; 4 000-8 500 SHU ; nom de Xalapa (conserve inventée par Vicente Jiménez), pas cultivé là-bas.
 - [Jalapeño Peppers](https://www.pepperscale.com/jalapeno-peppers/) — PepperScale, anglais (inspiration seule) : vert « Bright, grassy, and vegetal, with a faint bitterness and a crisp snap » ; rouge « sweetens, rounds out, and sheds most of its bitter edge » ; 2 500-8 000 SHU.
 - [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : une forme de jalapeño (Early, Concho, Purple, brown) dans cinq top 10.
+
+## Tops et flops des forums allemands (2026-09-20)
+
+Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
+- [2018: Welche Sorten waren top und welche ein Flop?](https://chili-pepper.de/threads/2018-welche-sorten-waren-top-und-welche-ein-flop.783/) — Chili-Pepper.de (inspiration seule) : Lauser (flop) : mauvais rendement d'un plant de jardinerie.
+- [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : HatchChileFestival (découverte) « Tex-Mex Jalapeno — überraschend gut, dickfleischig, aromatisch, saftig ».
