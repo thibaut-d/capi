@@ -4,7 +4,7 @@
     "fr": "Intérêt gustatif : ce que des sources indépendantes disent du goût d'une variété"
   },
   "version": 1,
-  "updated": "2026-09-19",
+  "updated": "2026-09-20",
   "status": "exploratory",
   "notes": "docs/content/taste-reputation-notes.md",
   "sourceSheets": "sources/guide/varietes/<slug>/sources.md",
@@ -1344,6 +1344,30 @@
       "url": "https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/",
       "type": "forum",
       "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "reddit-hotpeppers-prairie-fire-2021",
+      "url": "https://www.reddit.com/r/HotPeppers/comments/krsg9i/what_is_the_hottest_chilie_that_is_at_least/",
+      "type": "forum",
+      "publisher": "Reddit r/HotPeppers",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "reddit-hotpeppers-recommendations-2026",
+      "url": "https://www.reddit.com/r/HotPeppers/comments/1tono6v/whatever_pepper_varieties_are_recommended_and_get/",
+      "type": "forum",
+      "publisher": "Reddit r/HotPeppers",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "reddit-hotpeppers-cayenne-blossoms-2021",
+      "url": "https://www.reddit.com/r/HotPeppers/comments/m7ynkb/my_first_ever_pepper_plant_with_its_first_ever/",
+      "type": "forum",
+      "publisher": "Reddit r/HotPeppers",
       "rights": "inspiration seule",
       "sellsSeeds": false
     }
@@ -4715,6 +4739,48 @@
       "polarity": "+",
       "descriptors": [],
       "variant": "Tex-Mex"
+    },
+    {
+      "id": "obs-taste-prairie-fire-reddit-dave-100",
+      "cultivarId": "prairie-fire",
+      "sourceId": "reddit-hotpeppers-prairie-fire-2021",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "Prairie fire is hot, very tasty, and stays short and bushy, perfect for a windowsill!",
+      "limits": "avis gustatif positif mais vague ; le message ne précise pas la forme dégustée",
+      "verified": true,
+      "reviewedOn": "2026-09-20"
+    },
+    {
+      "id": "obs-taste-apache-f1-reddit-shinrajosh1991",
+      "cultivarId": "apache-f1",
+      "sourceId": "reddit-hotpeppers-recommendations-2026",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "Apache F1 is still after years of growing, my Favourite pepper for a pizza topping.",
+      "limits": "préférence répétée après plusieurs années de culture, sans descripteur ni forme de préparation précisée",
+      "verified": true,
+      "reviewedOn": "2026-09-20"
+    },
+    {
+      "id": "obs-taste-cayenne-reddit-kal1699",
+      "cultivarId": "cayenne",
+      "sourceId": "reddit-hotpeppers-cayenne-blossoms-2021",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "dried",
+      "descriptors": [],
+      "quote": "Home grown cayenne is so much better than from the store. I like to dry mine and use them as crushed red pepper, but there's a lot that can be done with them.",
+      "limits": "cayenne générique ; préférence nette mais sans descripteur aromatique",
+      "verified": true,
+      "reviewedOn": "2026-09-20"
     }
   ],
   "lineageFallbacks": [

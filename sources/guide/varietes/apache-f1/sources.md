@@ -102,7 +102,7 @@ de fruit différentes — Der_Tobi 2011) ; le nom recouvre peut-être deux hybri
 
 ## Identité, goût et taille (2026-09-19, dossier « apache » fusionné ici)
 
-Apache F1, *Capsicum annuum*, hybride compact britannique (RHS AGM 2006, reconfirmé 2023), 70 000-80 000 SHU annoncés. Dossier ouvert pour l'axe `TASTE_REPUTATION` le 2026-09-19 ; score dérivé **2 D** — l'AGM ne juge pas la saveur, seuls des vendeurs disent « tasty ».
+Apache F1, *Capsicum annuum*, hybride compact britannique (RHS AGM 2006, reconfirmé 2023), 70 000-80 000 SHU annoncés. Dossier ouvert pour l'axe `TASTE_REPUTATION` le 2026-09-19 ; score dérivé **3 C — Bon** depuis le témoignage Reddit lu le 2026-09-20. L'AGM ne juge pas la saveur et l'unique avis indépendant reste vague.
 
 ### Guides et articles
 - [Chilli pepper Trial Results](https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/chilli-peppers) — RHS, anglais, résultats d'essai 2023
@@ -118,6 +118,9 @@ Apache F1, *Capsicum annuum*, hybride compact britannique (RHS AGM 2006, reconfi
 
 ### Sources tentées sans succès
 - Suttons, Thompson & Morgan (fiches Apache F1) : **403**. Forum growfruitandveg.co.uk « Chilli reviews » : **403** — l'extrait annonce « flavour very good » sans qu'on puisse lire qui le dit.
+
+### Témoignage Reddit lu le 2026-09-20
+- [Whatever pepper varieties are recommended and get the most upvotes I will buy](https://www.reddit.com/r/HotPeppers/comments/1tono6v/whatever_pepper_varieties_are_recommended_and_get/) — Reddit r/HotPeppers, anglais, fil de forum (inspiration seule) : ShinraJosh1991 cultive Apache F1 depuis plusieurs années et le dit toujours son piment préféré pour garnir une pizza ; avis positif mais sans descripteur aromatique.
 
 ## Tops et flops des forums allemands (2026-09-20)
 
