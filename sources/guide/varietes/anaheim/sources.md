@@ -27,10 +27,14 @@ Ce qu'on retient : Le piment vert de Californie et du Nouveau-Mexique : 15-20 cm
   · Pages : fiche « Anaheim (NuMex Joe E. Parker) », « Piments doux à sécher et à moudre »
   · Ce qu'on y prend : résumé lu : « New Mexico chile or New Mexican chile, is a cultivar group of the chile pepper from the US state of New Mexico, first grown by Pueblo and Hispano communities throughout Santa Fe de Nuevo México. These landrace chile plants were used to develop the modern New Mexico chile peppers by horticulturist Fabián García and his students, including Roy Nakayama, at what is now New Mexico… »
 
-## Axe « réputation gustative » (2026-09-19)
+## Axe « réputation gustative » (2026-09-20)
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Anaheim pepper (New Mexico chile)](https://en.wikipedia.org/wiki/Anaheim_pepper) — Wikipédia, anglais (CC BY-SA 4.0) : « lightly pungent, similar to an onion, or like garlic with a subtly sweet, spicy, crisp, and smoky taste » ; Ortega 1894, NM No. 9 (García, 1913) ; Anaheim 500-2 500 SHU.
+- [Less hot but more flavor](https://www.reddit.com/r/HotPeppers/comments/oo9pfn/less_hot_but_more_flavor/) — Reddit r/HotPeppers (inspiration seule) : regaphysics, qui cultive Anaheim et Poblano, trouve l'Anaheim « a little bland and mild compared to my poblano », tout en le jugeant plus productif.
+- [Tastiest peppers, in your opinion?](https://www.reddit.com/r/HotPeppers/comments/1kmtbvk/tastiest_peppers_in_your_opinion/) — Reddit r/HotPeppers (inspiration seule) : Puzzleheaded-Gap740 a cultivé des Anaheim dans le Midwest et les a trouvés « amazing » ; son hypothèse sur l'effet du basilic et de l'ail cultivés dans le même pot n'est pas retenue comme fait.
+
+Score dérivé : **3 B — Bon**. Deux avis indépendants positifs, avec un contre-avis comparatif négatif.
 
 ## Tops et flops des forums allemands (2026-09-20)
 

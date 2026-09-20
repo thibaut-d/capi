@@ -27,10 +27,13 @@ Ce qu'on retient : Baccatum « genuinely heatless » : sucré, aromatique, point
   · Pages : fiche « Aji Delight », « Chinense et baccatum sans piquant »
   · Ce qu'on y prend : classé « Mild » par Fatalii ; C. baccatum ; difficulté 1 ; extrait : « A baccatum with all of the family’s fruitiness and none of the heat — a genuinely heatless chili, confirmed by every source that has measured it. The pods ripen green to a bright red, bullet-shaped and crisp, and you can eat them like a sweet pepper. The flavour is what makes it interesting rather than merely mild: sweet, aromatic, with a hint of apple, and… »
 
-## Axe « réputation gustative » (2026-09-19)
+## Axe « réputation gustative » (2026-09-20)
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Aji Delight](https://chiliforum.hot-pain.de/threads/aji-delight.37822/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Bhut-Head « sehr süßes und fruchtiges Baccatum-Aroma, nicht seifig » ; Patrick83 « eine Süße entwickelt, die ich so noch von keiner Capsicum kenne » ; balkonpepper, négatif cru (« völlig nichtssagend ») mais « süß und fast karamellartig » séché.
+- [What are your favorite unique peppers to grow?](https://www.reddit.com/r/gardening/comments/1867hse/what_are_your_favorite_unique_peppers_to_grow/) — Reddit r/gardening (inspiration seule) : Illbeintheorchard en cultive depuis plusieurs années et juge qu'il donne une pâte de piment « amazing ».
+
+Score dérivé : **2 B — Correct**. L'avis positif sur la pâte renforce l'intérêt transformé, tandis que le contre-avis cru reste conservé.
 
 ## Tops et flops des forums allemands (2026-09-20)
 

@@ -33,3 +33,11 @@ Aucune observation derrière une fenêtre dans le corpus : la variété est ici 
 
 Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
 - [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : Bhut-Head (top) « Schärfe, Geschmack, Ertrag ».
+
+## Axe « réputation gustative » (2026-09-20)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : Bhut-Head la classe parmi ses découvertes pour le piquant, le goût et le rendement.
+- [Favorite peppers you've had/grown?](https://www.reddit.com/r/HotPeppers/comments/1sr93gu/favorite_peppers_youve_had_grown/) — Reddit r/HotPeppers (inspiration seule) : LifeIsButADream11111 lui trouve « a great smokiness ».
+
+Score dérivé : **3 B — Bon**. Deux sources indépendantes positives ; la seconde précise un caractère fumé.
