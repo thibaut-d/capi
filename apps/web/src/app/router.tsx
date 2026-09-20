@@ -9,7 +9,7 @@ function Shell() {
   return (
     <div className="app stack">
       <nav className="app-nav" aria-label={t('app.title')}>
-        <Link to="/app">{t('app.setups')}</Link>
+        <Link to="/app" activeOptions={{ exact: true }}>{t('app.setups')}</Link>
         <Link to="/app/reglages">{t('app.settings')}</Link>
       </nav>
       <Outlet />

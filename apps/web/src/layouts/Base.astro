@@ -20,8 +20,8 @@ const preloaded = ['atkinson-hyperlegible-400', 'anton-400', 'permanent-marker-4
     <title>{title}</title>
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex" />}
-    {locales.map((l) => <link rel="alternate" hreflang={l} href={new URL(getRelativeLocaleUrl(l, path), Astro.site).href} />)}
-    <link rel="alternate" hreflang="x-default" href={new URL(getRelativeLocaleUrl('fr', path), Astro.site).href} />
+    {!noindex && locales.map((l) => <link rel="alternate" hreflang={l} href={new URL(getRelativeLocaleUrl(l, path), Astro.site).href} />)}
+    {!noindex && <link rel="alternate" hreflang="x-default" href={new URL(getRelativeLocaleUrl('fr', path), Astro.site).href} />}
     <link rel="manifest" href="/manifest.webmanifest" />
     {preloaded.map((f) => <link rel="preload" as="font" type="font/woff2" crossorigin href={`/fonts/${f}.woff2`} />)}
   </head>

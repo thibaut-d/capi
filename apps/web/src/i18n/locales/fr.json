@@ -2,8 +2,8 @@
   "app": { "title": "Mon jardin", "setups": "Mes lieux de culture", "newSetup": "Nouveau lieu", "settings": "Réglages", "empty": "Aucun lieu pour l'instant." },
   "setupForm": {
     "name": "Nom", "location": "Lieu", "environment": "Environnement", "light": "Lumière", "container": "Contenant", "volumeL": "Volume (L)", "submit": "Enregistrer",
-    "fromModel": "Partir d'un modèle", "noModel": "Aucun",
-    "errors": { "name": "Donne un nom", "volumeGround": "Pas de volume en pleine terre", "invalid": "Valeur invalide" }
+    "fromModel": "Partir d'un modèle", "noModel": "Aucun", "fromModelKept": "Les détails du modèle (hauteurs, lampe) sont conservés",
+    "errors": { "name": "Donne un nom", "nameLong": "80 caractères maximum", "volumeGround": "Pas de volume en pleine terre", "invalid": "Valeur invalide", "save": "Impossible d'enregistrer" }
   },
   "kinds": {
     "location": { "indoor": "Intérieur", "outdoor": "Extérieur", "livingRoom": "Salon", "kitchen": "Cuisine", "garage": "Garage", "window": "Fenêtre", "terrace": "Terrasse", "balcony": "Balcon", "garden": "Jardin", "frontYard": "Devant la maison", "greenhouse": "Serre" },

@@ -2,8 +2,8 @@
   "app": { "title": "My garden", "setups": "My growing places", "newSetup": "New place", "settings": "Settings", "empty": "No place yet." },
   "setupForm": {
     "name": "Name", "location": "Location", "environment": "Environment", "light": "Light", "container": "Container", "volumeL": "Volume (L)", "submit": "Save",
-    "fromModel": "Start from a model", "noModel": "None",
-    "errors": { "name": "Give it a name", "volumeGround": "No volume in open ground", "invalid": "Invalid value" }
+    "fromModel": "Start from a model", "noModel": "None", "fromModelKept": "The model's details (heights, lamp) are kept",
+    "errors": { "name": "Give it a name", "nameLong": "80 characters maximum", "volumeGround": "No volume in open ground", "invalid": "Invalid value", "save": "Could not save" }
   },
   "kinds": {
     "location": { "indoor": "Indoors", "outdoor": "Outdoors", "livingRoom": "Living room", "kitchen": "Kitchen", "garage": "Garage", "window": "Window", "terrace": "Terrace", "balcony": "Balcony", "garden": "Garden", "frontYard": "Front yard", "greenhouse": "Greenhouse" },
