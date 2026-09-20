@@ -379,16 +379,16 @@ statiques) + R2 ; `de` avant `es`. Plan d'implémentation :
 [2026-09-20-foundation-vertical-slice.md](docs/superpowers/plans/2026-09-20-foundation-vertical-slice.md).
 
 **Étapes** (spec § 9).
-1. [ ] Scaffold du monorepo, TypeScript strict, ESLint (règles de couches), Prettier, Vitest, Astro + React + PWA, CI.
-2. [ ] `packages/tokens` → variables CSS ; composants de la fiche dans `apps/web/src/ui`, police de lecture choisie sur capture.
-3. [ ] `packages/content` : schémas Zod, `crops/chili.json`, `carolina-reaper.json` + images et licences, parcours « Commencer », un terme de glossaire, `tools/validate-content` ; `tools/refs` avec le pipeline climat migré depuis `scripts/`, `pnpm build:refs`.
-4. [ ] Fiche `/fr/varietes/carolina-reaper` et `/en/…`, `/fr/guide` et `/fr/guide/[parcours]` depuis les collections Astro ; sitemap, Pagefind, images OG ; capture Playwright, axe, Lighthouse.
-5. [ ] `/app` : TanStack Router, Dexie (`setups` v1) derrière `SetupRepo`, schéma `Setup`, `SetupForm` minimal, liste réactive, un modèle de setup.
-6. [ ] `packages/domain` : `usablePlantHeightCm`, `checkHeight`, refus de `volumeL` en pleine terre — testés.
-7. [ ] PWA : manifeste, icônes, service worker (app + index + pages de la tranche), `navigator.storage.persist()`, hors ligne vérifié.
-8. [ ] Store Zustand de langue persisté, `/app/reglages`.
-9. [ ] Tests de la spec § 9.9 (contenu, domaine, dépôt sur fake-indexeddb, `RatingRow`, `SetupForm`, parcours Playwright hors ligne).
-10. [ ] `AGENTS.md`, `CLAUDE.md`, `SPEC.md`, `README.md`, six ADR, déploiement Cloudflare Workers de `main`.
+1. [x] Scaffold du monorepo, TypeScript strict, ESLint (règles de couches), Prettier, Vitest, Astro + React + PWA, CI.
+2. [x] `packages/tokens` → variables CSS ; composants de la fiche dans `apps/web/src/ui`, police de lecture choisie sur capture.
+3. [x] `packages/content` : schémas Zod, `crops/chili.json`, `carolina-reaper.json` + images et licences, parcours « Commencer », un terme de glossaire, `tools/validate-content` ; `tools/refs` avec le pipeline climat migré depuis `scripts/`, `pnpm build:refs`.
+4. [x] Fiche `/fr/varietes/carolina-reaper` et `/en/…`, `/fr/guide` et `/fr/guide/[parcours]` depuis les collections Astro ; sitemap, Pagefind, images OG ; capture Playwright, axe, Lighthouse.
+5. [x] `/app` : TanStack Router, Dexie (`setups` v1) derrière `SetupRepo`, schéma `Setup`, `SetupForm` minimal, liste réactive, un modèle de setup.
+6. [x] `packages/domain` : `usablePlantHeightCm`, `checkHeight`, refus de `volumeL` en pleine terre — testés.
+7. [x] PWA : manifeste, icônes, service worker (app + index + pages de la tranche), `navigator.storage.persist()`, hors ligne vérifié.
+8. [x] Store Zustand de langue persisté, `/app/reglages`.
+9. [x] Tests de la spec § 9.9 (contenu, domaine, dépôt sur fake-indexeddb, `RatingRow`, `SetupForm`, parcours Playwright hors ligne).
+10. [x] `AGENTS.md`, `CLAUDE.md`, `SPEC.md`, `README.md`, six ADR, déploiement Cloudflare Workers de `main`.
 
 **Questions ouvertes.** Nom public et domaine (non bloquant : URL de prévisualisation) ; police
 définitive (Atkinson Hyperlegible ou Luciole) ; position → zone hors ligne (feature 6).

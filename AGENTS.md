@@ -89,3 +89,87 @@ prise en conversation est reportée dans le document concerné le jour même, da
   dépôt.
 - Les scripts jetables vont dans `tmp/` (hors git) ; les scripts qui servent deux fois vont dans
   `scripts/` avec un commentaire d'usage.
+
+## 6. Architecture et règles de dépendance
+
+Monorepo pnpm ([spec socle](docs/superpowers/specs/2026-09-16-capi-foundation-design.md) § 3) :
+`packages/content` (données), `packages/domain` (logique pure), `packages/tokens` (jetons),
+`apps/web` (Astro statique + îlots React, application sous `/app`), `tools/validate-content`,
+`tools/refs`. Cinq règles, vérifiées par ESLint (`eslint.config.js`) et par les `dependencies`
+de chaque paquet ; une violation fait échouer le gate.
+
+1. **`packages/domain` n'importe rien de React, du DOM, d'Astro, de Dexie ni d'Expo.** Tout ce qui
+   décide (verdict, dérivation, format d'archive) est là, testé en Vitest pur.
+2. **`packages/content` est de la donnée.** Le code passe par `content/src/index.ts` (tout, validé)
+   ou `content/src/index-light.ts` (index léger) ; les pages Astro passent par les collections
+   déclarées dans `apps/web/src/content.config.ts` sur les mêmes schémas Zod.
+3. **`packages/tokens` ne connaît aucune plateforme** : des valeurs, rendues en CSS par `apps/web`
+   (`packages/tokens/dist/tokens.css`).
+4. **Les apps implémentent les interfaces de `domain/repo`** (`DexieSetupRepo` sur le web) et ne
+   contiennent aucune règle métier ; les pages Astro ne font que du rendu.
+5. **`apps/web/src/ui` ne connaît ni la base, ni le contenu, ni les écrans** : `RatingRow` reçoit
+   un entier, pas une variété.
+
+## 7. i18n obligatoire
+
+- Pages de contenu générées par langue par le routage i18n natif d'Astro (`/fr/…`, `/en/…`,
+  `defaultLocale: 'fr'`, `hreflang` et sitemap multilingues) ; i18next seulement dans `/app`,
+  langue persistée par le store `apps/web/src/app/store/lang.ts`.
+- **Aucune chaîne visible en dur** dans un écran ou un composant : `apps/web/src/i18n/locales/<lang>.json`
+  pour l'interface (`react/jsx-no-literals` sur `src/app/**` le vérifie), champs localisés
+  (`{ fr, en? }`) pour le contenu. `fr` obligatoire, les autres langues optionnelles avec repli.
+- Identifiants, énumérations, clés : jamais localisés (§ 4). Dates et nombres via `Intl`.
+
+## 8. Contenu = données validées
+
+- Un fichier JSON par fiche, page, parcours, terme, modèle de setup dans `packages/content/` ;
+  le contrat est dans `packages/content/schemas/*.ts` (Zod). Le schéma et
+  [variety-card-structure.md](docs/content/variety-card-structure.md) changent dans le même commit.
+- `pnpm validate:content` (`tools/validate-content`) vérifie Zod, références croisées, images et
+  licences (`packages/content/images.json`) ; un fixture invalide doit être rejeté.
+- Données de référence (climat, scores) : produites par `tools/refs` dans `packages/content/refs/`,
+  jamais éditées à la main ; `pnpm build:refs` échoue si la sortie diffère du commit.
+- Deux niveaux à l'exécution : l'index léger (`/varieties.index.json`, pré-caché) et les fiches
+  complètes à la demande ; jamais tout le catalogue dans un bundle.
+
+## 9. Quality gate
+
+Depuis la racine, chaque commande séparément, **chaque code de sortie lu** — jamais une chaîne
+`a; b; c` dont on ne regarde que la fin :
+
+```
+pnpm lint                    # règles de couches
+pnpm typecheck               # tsc strict par paquet, astro check
+pnpm test                    # vitest : packages/*, tools/*, apps/web
+pnpm validate:content        # Zod + références + images + licences
+pnpm build:refs              # tools/refs, échoue si refs/ diffère
+pnpm --filter web build      # astro build
+pnpm --filter web e2e        # playwright + axe sur chaque page visitée
+pnpm --filter web lighthouse # budgets : performance ≥ 90, accessibilité ≥ 95, SEO ≥ 90
+```
+
+La même séquence tourne dans `.github/workflows/ci.yml` à chaque push ; on ne coche une case de
+`TODO.md` que quand les huit sont à 0. Pas de `--no-verify`, pas de test désactivé pour passer.
+
+## 10. Git
+
+- `git status` avant de commiter ; `git add` **des chemins explicites**, jamais `-A`, `.`, ni
+  `commit -am` (§ 5 : plusieurs sessions sur `main`).
+- Message en français, descriptif (quoi et pourquoi, lisible dans six mois) ; aucune mention de
+  modèle dans le message, hormis la ligne de signature imposée par l'outil.
+- Commit et push à chaque étape autonome ; pas de branche sauf demande. Aucun secret, jeton ni
+  identifiant de compte dans le dépôt.
+
+## 11. ADR
+
+Chaque décision structurante a un fichier court dans [docs/decisions/](docs/decisions/) :
+Contexte / Décision / Conséquences, daté, numéroté. On n'édite pas un ADR accepté : on en écrit un
+nouveau qui le remplace et on le dit dans les deux. Les six premiers couvrent la stack (spec § 8).
+
+## 12. Deux agents
+
+- **Claude Code** : code, contenu, données, documents — tout ce qui est dans ce dépôt.
+- **Codex** : les images ([TODO-IMAGES.md](TODO-IMAGES.md), une entrée par image : chemin,
+  taille, style, prompt, statut) et la lecture de Reddit pour l'axe goût ([TODO-CODEX.md](TODO-CODEX.md)).
+  Codex ne touche pas aux données ni aux schémas ; chaque image livrée reçoit son entrée dans
+  `packages/content/images.json`, validée en CI.

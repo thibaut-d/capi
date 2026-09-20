@@ -1,0 +1,74 @@
+# SPEC.md — le produit
+
+État au 2026-09-20, à la livraison du socle. Ce fichier résume ; l'autorité reste dans les
+documents qu'il cite (AGENTS.md § 2). Une feature non spécifiée ne se construit pas par inférence :
+brainstorming → spec dans `docs/superpowers/specs/` → plan → réalisation, pour chacune.
+
+## Vision
+
+**« Décris où tu peux cultiver. Dis-moi ce que tu aimes et quelles graines tu as. Je te montre quoi
+planter, où et quand, et pourquoi. »** — [docs/product/vision.md](docs/product/vision.md)
+(propriétaire, 2026-09-17, verbatim). Capi répond à *quoi planter ? où ? quand ?* en croisant les
+espaces de culture décrits par l'utilisateur, le climat et la saison, les graines disponibles, les
+préférences et un catalogue structuré ; puis accompagne : Découvrir → Planifier → Planter →
+Suivre → Diagnostiquer → Partager. Hors ligne, sans serveur, tout local et explicable. Piments
+d'abord ; la notion de culture (`crop`) existe partout et vaut `chili` pour l'instant. Deux lecteurs
+en même temps : l'enfant dyslexique qui apprend et l'adulte expert qui vérifie — d'où une seule
+colonne, des microphrases, PICTO + MOT-CLÉ + VALEUR, le détail derrière un geste.
+
+## Les quinze features et leur état
+
+Numéros et noms de la [spec socle](docs/superpowers/specs/2026-09-16-capi-foundation-design.md)
+§ 1 (ordre de priorité du MVP, vision § 22). États : **socle** (livré par la tranche verticale),
+**spécifiée** (une spec existe, rien de construit), **awaiting specification**.
+
+| # | Feature | État | Ce qui existe |
+| --- | --- | --- | --- |
+| 1 | UX très visuelle et lisible (design system) | **socle** | `packages/tokens`, cinq polices locales, composants de la fiche dans `apps/web/src/ui` |
+| 2 | Catalogue : recherche, filtres, tris, classements, comparaison | awaiting specification | index léger `/varieties.index.json` ; Pagefind sur le guide (`/fr/recherche`) |
+| 3 | Mes graines : ❤️ ça m'intéresse / 📦 j'ai les graines | awaiting specification | — |
+| 4 | Setups de culture composables (lieux) | **socle partiel** + spécifiée | table `setups` v1 (Dexie), schéma `Setup` (`packages/domain/src/setup`), formulaire minimal, liste, un modèle (`packages/content/setups/`) ; specs [modèle](docs/superpowers/specs/2026-09-17-growing-setup-model-design.md) et [saisie / dérivation](docs/superpowers/specs/2026-09-17-setup-input-and-derivation-design.md) |
+| 5 | Emplacements : libre / en réflexion / planifié / planté ; candidats | awaiting specification | — |
+| 6 | Recommandations quoi / où / quand, expliquées | awaiting specification | contrat du moteur (spec § 11) ; `usablePlantHeightCm`, `checkHeight` dans `packages/domain/src/recommend` |
+| 7 | Fiches variétés (dix sections, mode expert) | **socle** | la fiche Carolina Reaper, `/fr/varietes/carolina-reaper` et `/en/…`, depuis `packages/content/varieties/` |
+| 8 | Plants, phases, suivi photo, timeline | awaiting specification | — |
+| 9 | Sauvegarde fiable : export/import, jamais derrière le paywall | awaiting specification | `navigator.storage.persist()` demandé |
+| 10 | Plant doctor | awaiting specification (secondaire) | — |
+| 11 | Guides : mini-guides visuels, puis le livre | **socle partiel** | parcours « Commencer » et ses pages `planned` (`/fr/guide`, `/fr/guide/commencer`), plan complet dans [guide-plan.md](docs/content/guide-plan.md) |
+| 12 | Partage externe | awaiting specification (secondaire) | — (images OG non livrées par le socle) |
+| 13 | Accès gratuit / payant | awaiting specification | champ `access` sur le contenu ; tout est gratuit |
+| 14 | Sauvegarde directe Google Drive / iCloud | awaiting specification (ultérieure) | — |
+| 15 | Assistant de setup : « quel setup pour moi ? » | spécifiée | [setup-advisor-design.md](docs/superpowers/specs/2026-09-17-setup-advisor-design.md) (contrat, pas d'écran) |
+
+## Le contenu
+
+- **Modèle** : [variety-card-structure.md](docs/content/variety-card-structure.md) (toutes les
+  variétés du commerce, une fiche par lignée, trois niveaux carte / fiche longue / détails, bloc
+  `market`) ; exécuté par `packages/content/schemas/` (Zod). Les scores (goût, précocité, taillé
+  court, petit pot, productivité, facilité) sont dérivés des preuves par axe
+  (`docs/content/*-evidence.json`, `*-notes.md`), jamais saisis.
+- **Deux niveaux à l'exécution** : un index léger (identifiant, nom, espèce, traits et scores du
+  moteur, pré-caché) et les fiches complètes chargées à la demande, une par variété et par langue.
+- **Localisé par champ** (`fr` obligatoire, puis `en`, `de`, `es`, `it`) ; pages statiques par
+  langue (`/fr/…`, `/en/…`).
+- **Guide** : [guide-plan.md](docs/content/guide-plan.md) ; pages, parcours, collections dans
+  `packages/content/`. **Images** : manifeste `packages/content/images.json`, règles dans
+  [images.md](docs/content/images.md), file d'attente `TODO-IMAGES.md` (Codex).
+- **Climat** : la typologie mondiale en quatorze zones, [climate-zones.md](docs/content/climate-zones.md),
+  villes de référence et normales dans `packages/content/refs/climate/` (produites par `tools/refs`).
+  Notes liées : [breeders-geography-notes.md](docs/content/breeders-geography-notes.md) (climat de
+  naissance des variétés), [pepper-production-regions.md](docs/content/pepper-production-regions.md),
+  [cannabis-legal-markets-notes.md](docs/content/cannabis-legal-markets-notes.md) (marchés déjà
+  équipés, `de` avant `es`).
+
+## Le design system
+
+- Référence visuelle : les fiches du propriétaire dans `docs/design/reference/` (papier crème,
+  bandeaux rouges au pinceau, titres condensés, annotations manuscrites, cartes blanches).
+- Jetons dans `packages/tokens` (couleurs, typo, espacements, rayons, ombres) → `dist/tokens.css` ;
+  polices locales dans `apps/web/public/fonts/` (Atkinson Hyperlegible pour le corps, Anton,
+  Permanent Marker, Caveat, Oswald — [licences](apps/web/public/fonts/LICENSES.md)).
+- Règle d'écriture : **PICTO + MOT-CLÉ + VALEUR** (`InfoRow` est la forme canonique), 3 à 5
+  informations par section, jamais un bloc de trois lignes, une seule colonne, textes
+  surdimensionnés ; quand c'est trop dense on enlève, on ne réduit jamais la police.
+- Mesuré : axe sans violation sur chaque page visitée, budgets Lighthouse (AGENTS.md § 9).

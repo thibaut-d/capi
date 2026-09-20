@@ -1,0 +1,47 @@
+// Budgets Lighthouse du gate (spec § 8.1) : la fiche Carolina Reaper et la coquille de l'application.
+// `staticDistDir` : lhci sert `dist/` lui-même (pas de preview à lancer). Les rapports restent locaux
+// (`.lighthouseci/`, ignoré par git) : rien n'est publié sur une URL publique.
+// Chrome : lhci prend le Chrome installé sur la machine ; sinon, `CHROME_PATH` vers un Chromium
+// (celui de Playwright convient : `pnpm --filter web exec playwright install chromium`).
+// Lighthouse 12 n'a plus de catégorie ni d'audit PWA : l'installabilité (manifeste, service worker,
+// hors ligne) est vérifiée par `e2e/app-offline.spec.ts`, pas ici.
+
+const budgets = {
+  'categories:performance': ['error', { minScore: 0.9 }],
+  'categories:accessibility': ['error', { minScore: 0.95 }],
+  'categories:seo': ['error', { minScore: 0.9 }],
+  'categories:best-practices': ['warn', { minScore: 0.9 }],
+};
+
+module.exports = {
+  ci: {
+    collect: {
+      staticDistDir: './dist',
+      url: [
+        'http://localhost/fr/varietes/carolina-reaper/index.html',
+        'http://localhost/app/index.html',
+      ],
+      settings: { preset: 'desktop' },
+    },
+    assert: {
+      assertMatrix: [
+        { matchingUrlPattern: '/fr/varietes/', assertions: budgets },
+        {
+          matchingUrlPattern: '/app/',
+          assertions: {
+            ...budgets,
+            // `/app` est `noindex` par conception (coquille de l'application, rien à indexer) : l'audit
+            // `is-crawlable` vaut 0 et pèse 4/10 de la catégorie, qui plafonne donc à 0,6. On garde le
+            // budget en avertissement et on exige à la place les audits SEO que la page peut tenir.
+            'categories:seo': ['warn', { minScore: 0.9 }],
+            'document-title': 'error',
+            'html-has-lang': 'error',
+            'meta-description': 'error',
+            viewport: 'error',
+          },
+        },
+      ],
+    },
+    upload: { target: 'filesystem', outputDir: './.lighthouseci' },
+  },
+};

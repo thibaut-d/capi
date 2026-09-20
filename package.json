@@ -12,6 +12,7 @@
     "test": "vitest run",
     "validate:content": "pnpm --filter @capi/validate-content run validate",
     "build:refs": "pnpm --filter @capi/refs run check",
+    "deploy": "pnpm --filter web build && wrangler deploy",
     "format": "prettier --write ."
   },
   "devDependencies": {
@@ -23,6 +24,7 @@
     "prettier": "^3.9.8",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.70.0",
-    "vitest": "^3.2.7"
+    "vitest": "^3.2.7",
+    "wrangler": "^4.135.0"
   }
 }
