@@ -3,7 +3,13 @@
 **Thunder Mountain Longhorn** — lignée relevée le 2026-09-20 dans les catalogues de **11 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : brown, chocolate.
 Espèce annoncée : *C. annuum* (13) — à confirmer. SHU annoncés : 20,000-50,000 Scoville · 2,000-5,000 Scoville · 30.000 SHU · 15.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom, sélection en cours.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : Type traditionnel du Guizhou (monts Leigong, « montagne du tonnerre »), Chine : gousses fines et tordues de 30 cm et plus, piquant modéré, sèche et se fume ; introduit en Europe via les collectionneurs, aujourd'hui chez 11 producteurs. Pas d'obtenteur.
+
+## Sources indépendantes (lues le 2026-09-21)
+- [Thunder Mountain Longhorn Pepper Seeds](https://www.tradewindsfruit.com/capsicum-annuum-thunder-mountain-longhorn-pepper-seeds) — Trade Winds Fruit, États-Unis, anglais, fiche semence (niveau D)
+  · Droits : **inspiration seule (© Trade Winds Fruit)**
+  · Pages : « Identité », « Le fruit »
+  · Ce qu'on y prend : *C. annuum* de montagne, Chine ; gousses de 30–38 cm (« 12-15 inches »), très fines, « an elongated cayenne » ; piquant faible ; population (open pollinated). Aucune source B/C trouvée : l'origine « Leigongshan, Guizhou » circule dans les catalogues sans référence — à garder au conditionnel.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Thunder Mountain Longhorn - C. annuum](https://www.barney.dk/products/thunder-mountain-longhorn-c-annuum) — Bjarne's frø og planter, Danemark, fiche semence
@@ -80,5 +86,5 @@ Espèce annoncée : *C. annuum* (13) — à confirmer. SHU annoncés : 20,000-50
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · « 2,000-5,000 Scoville » · type traditionnel / heirloom (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres — les sources ci-dessus sont de niveau E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

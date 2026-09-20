@@ -3,7 +3,17 @@
 **7 Pot Primo** — lignée relevée le 2026-09-20 dans les catalogues de **9 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolate, mustard, orange, red, yellow.
 Espèce annoncée : *C. chinense* (10) — à confirmer. SHU annoncés : 1,000,000 to 1,700,000 Scoville · 1 000 000 – 1 300 000 SHU · 1 200 000 – 1 500 000 SHU · 1 000 000 – 1 400 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée, sélection en cours.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : Obtention de Troy « Primo » Primeaux (Louisiane, ULL) : Naga Morich × Trinidad 7 Pot, croisement commencé vers 2005, lignée stable après plus de sept générations ; 1,47 M SHU mesurés (« one of the hottest peppers ever officially tested »), queue de scorpion, très productif. Des graines vendues avant stabilisation ont nourri la question de l'origine du Carolina Reaper.
+
+## Sources indépendantes (lues le 2026-09-21)
+- [7 Pot Primo Pepper — The Hottest Pepper In The World?](https://peppergeek.com/7-pot-primo-pepper/) — Pepper Geek, anglais, article horticole (niveau E)
+  · Droits : **inspiration seule (© Pepper Geek)**
+  · Pages : « Identité », « Comment naît une variété », « Culture »
+  · Ce qu'on y prend : Troy Primeaux, University of Louisiana at Lafayette, début des années 2000 ; Naga Morich × Trinidad 7 Pot ; « very consistent » ; « around 1,500,000 SHUs, making it one of the hottest peppers ever officially tested » ; fruits rouges 2,5–5 cm, forme « nuclear explosion's mushroom cloud » ; taille de plant comparable au Reaper ; graines à prendre chez l'obtenteur (isolement) ; graines vendues avant stabilisation → débat sur l'origine du Reaper.
+- [7 Pot Primo: Superhot Pepper Cross](https://www.chilipeppermadness.com/chili-pepper-types/7-pot-primo/) — Chili Pepper Madness, anglais, fiche encyclopédique (niveau E)
+  · Droits : **inspiration seule (© Chili Pepper Madness)**
+  · Pages : chiffres précis, « Le fruit »
+  · Ce qu'on y prend : 1 473 480 SHU ; croisement commencé vers 2005 ; « quite fruity taste, with a floral scent » ; queue de scorpion, peau bosselée ; formes orange et jaune ; « several dozen peppers per season ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [7 Pot Primo Orange - C. chinense](https://www.barney.dk/products/7-pot-primo-orange-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -68,5 +78,5 @@ Espèce annoncée : *C. chinense* (10) — à confirmer. SHU annoncés : 1,000,0
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 1,000,000 to 1,700,000 Scoville » · population fixée · forme « mustard » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres — les sources ci-dessus sont de niveau E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

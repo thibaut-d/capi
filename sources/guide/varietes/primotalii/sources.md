@@ -3,7 +3,13 @@
 **Primotalii** — lignée relevée le 2026-09-20 dans les catalogues de **10 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolat, chocolate, golden, golden mustard, mustard, red.
 Espèce annoncée : *C. chinense* (14) — à confirmer. SHU annoncés : 2,200,000 SHU · 1 800 000 – 2 200 000 SHU · 1 500 000 – 2 200 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : sélection en cours, instable, population fixée.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : Sélection britannique de Chris Saunders (croisement 2012) : 7 Pot Primo × Fatalii, *C. chinense*, longs dards apparus en F2 et fixés ; piquant annoncé au-delà de 2,2 M SHU sans mesure officielle ; peu productif. Variantes Chocolate et Golden stabilisées par Jim Morrow. Fatalii Seeds la vend en tête (n° 44 de ses ventes).
+
+## Sources indépendantes (lues le 2026-09-21)
+- [Primotalii Peppers — Hotter Than The Carolina Reaper?](https://peppergeek.com/primotalii-peppers/) — Pepper Geek, anglais, article horticole avec culture personnelle (niveau E)
+  · Droits : **inspiration seule (© Pepper Geek)**
+  · Pages : « Identité », « Comment naît une variété », « Testé en vrai », « Faiblesses »
+  · Ce qu'on y prend : Chris Saunders, croisement 2012, 7 Pot Primo × Fatalii ; dards longs sélectionnés dès la F2, « today the variety is considered stable » ; « likely has a Scoville rating above 2,200,000 SHUs » — aucune mesure officielle, base anecdotique (Johnny Scoville) ; gousses 5–8 cm × 1,3–2 cm, dard jusqu'à 2,5 cm, parois fines ; « floral and slightly fruity » ; **peu productif**, plants de l'auteur atteints de champignons, moins bons que 7 Pot Primo Orange et Reaper dans les mêmes conditions.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Primotalii red - C. chinense](https://www.barney.dk/products/primotalii-red-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -88,5 +94,5 @@ Espèce annoncée : *C. chinense* (14) — à confirmer. SHU annoncés : 2,200,0
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · instable · forme « chocolate » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres — les sources ci-dessus sont de niveau E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

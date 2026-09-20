@@ -3,7 +3,17 @@
 **Purple Ufo** — lignée relevée le 2026-09-20 dans les catalogues de **9 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (6) — à confirmer. SHU annoncés : 30,000-45,000 Scoville · 20 000 – 30 000 SHU · 10.000 – 30.000 SHU · 20.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée, sélection en cours.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : Ornementale comestible *C. annuum* en forme de soucoupe, violet → rouge, origine inconnue (États-Unis probable) ; le piquant diverge selon les sources — ≈ 10 000 SHU (Pepper Geek, dégustation) contre 30 000–45 000 (PepperScale) ; sucré et fruité à maturité, parois fines et croquantes, très précoce et productive.
+
+## Sources indépendantes (lues le 2026-09-21)
+- [Purple UFO Pepper — A Unique Hot Pepper Variety](https://peppergeek.com/purple-ufo-pepper/) — Pepper Geek, anglais, article horticole avec culture personnelle (niveau E)
+  · Droits : **inspiration seule (© Pepper Geek)**
+  · Pages : « Le fruit », « Culture », « Précocité »
+  · Ce qu'on y prend : *C. annuum* population ; ≈ 10 000 SHU (« a very hot jalapeño ») ; gousses en soucoupe, parois fines, croquantes, violet → rouge ; « mild and slightly vegetal » vert, « slightly sweet and fruity » mûr ; ≈ 75 cm, « some of the first pepper plants to start fruiting » ; pot de 20 L.
+- [Purple UFO Pepper Guide](https://pepperscale.com/purple-ufo-pepper/) — PepperScale, anglais, fiche encyclopédique (niveau E)
+  · Droits : **inspiration seule (© PepperScale, 2023)**
+  · Pages : chiffres précis
+  · Ce qu'on y prend : origine inconnue ; 30 000–45 000 SHU (médiane 37 500) ; violet → presque noir → rouge rubis, intérieur violacé ; « slightly sweet, fruity » ; farcir, mariner, sécher. **Écart d'un facteur 3 avec Pepper Geek** : à noter dans la fiche, pas à moyenner.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Purple Ufo - C. annuum](https://www.barney.dk/products/purple-ufo-c-annuum-2) — Bjarne's frø og planter, Danemark, fiche semence
@@ -44,5 +54,5 @@ Espèce annoncée : *C. annuum* (6) — à confirmer. SHU annoncés : 30,000-45,
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · « 30,000-45,000 Scoville » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres — les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

@@ -3,7 +3,13 @@
 **Bhut Orange Copenhagen** — lignée relevée le 2026-09-20 dans les catalogues de **8 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (5) — à confirmer. SHU annoncés : 800,000 Scoville · 1 000 000 SHU · 850.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : « BOC » : mutation orange du Bhut Jolokia stabilisée au Danemark (Copenhague ; les sites de commerce citent Søren Friis Larsen et l'année 1999 sans référence), *C. chinense*, 600 000–1 000 000 SHU annoncés, nettement plus citronnée et moins amère que le Bhut rouge ; 90–120 cm, 100–120 jours.
+
+## Sources indépendantes (lues le 2026-09-21)
+- [Bhut Orange Copenhagen](https://the.peppers-database.com/peppers/bhut-orange-copenhagen) — The Peppers Database, anglais, base de variétés (niveau E)
+  · Droits : **inspiration seule (© The Pepper Database, 2026)**
+  · Pages : « Identité », « Culture », chiffres
+  · Ce qu'on y prend : obtenu au Danemark à partir du Bhut Jolokia ; *C. chinense* ; 800 000–1 000 000 SHU ; 90–120 cm ; 100–120 jours ; gousses orange 5–8 cm ; « more pronounced citrus notes than red version » ; difficulté « expert ». L'obtenteur et l'année ne sont pas donnés ici : Søren Friis Larsen / 1999 restent des mentions de vendeurs.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Bhut Orange Copenhagen - Frø - C. chinense](https://www.barney.dk/products/bhut-orange-copenhagen-froe-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -40,5 +46,5 @@ Espèce annoncée : *C. chinense* (5) — à confirmer. SHU annoncés : 800,000 
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 800,000 Scoville » · population fixée (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres — les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

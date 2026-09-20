@@ -3,7 +3,17 @@
 **7 Pot Chaguanas** — lignée relevée le 2026-09-20 dans les catalogues de **8 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolate, red, yellow.
 Espèce annoncée : *C. chinense* (10) — à confirmer. SHU annoncés : 923,000-1,854,000 Scoville · 700,000-1,200,000 SHU · 750,000-1,050,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : Forme régionale du 7 Pot de Trinidad, nommée d'après la ville de Chaguanas : *C. chinense*, 800 000–1 000 000 SHU annoncés, plus fruité que le 7 Pot standard, gousses irrégulières très bosselées (plusieurs formes sur un même plant) ; formes Red (type), Yellow, Chocolate ; 90–120 jours.
+
+## Sources indépendantes (lues le 2026-09-21)
+- [7 Pot Chaguanas](https://pepperhead.com/shop/7-pot-chaguanas/) — PepperHead, États-Unis, anglais, fiche semence (niveau D)
+  · Droits : **inspiration seule (© PepperHead)**
+  · Pages : « Identité », « Le fruit »
+  · Ce qu'on y prend : « from the Islands of Trinidad and Tobago, specifically the village of Chaguanas » ; 800 000–1 000 000 SHU ; plus fruité que le 7 Pod ; « multiple pod variations on one plant » ; vert → rouge vif ; 90–120 jours.
+- [Trinidad 7 Pot Pepper: Caribbean Fire](https://pepperscale.com/7-pot-pepper/) — PepperScale, anglais, fiche encyclopédique (niveau E)
+  · Droits : **inspiration seule (© PepperScale, 2017/2022)**
+  · Pages : « Lignée » (famille 7 Pot)
+  · Ce qu'on y prend : famille 7 Pot de Trinidad : 1 000 000–1 200 000 SHU, « fruity » et « nutty » ; souches Jonah, Douglah, Chocolate, Yellow, Brain Strain — Chaguanas n'y est pas nommée : la fiche s'appuie sur les vendeurs pour la forme.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [7 Pot Chaguanas Red - C. chinense](https://www.barney.dk/products/7-pot-chaguanas-red-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -68,5 +78,5 @@ Espèce annoncée : *C. chinense* (10) — à confirmer. SHU annoncés : 923,000
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 750,000-1,050,000 Scoville » · forme « red » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres — les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

@@ -3,7 +3,13 @@
 **Purple Pumpkin** — lignée relevée le 2026-09-20 dans les catalogues de **8 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (6) — à confirmer. SHU annoncés : 5,000-8,000 Scoville · 30 000–50 000 SHU · 30,000 to 40,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : Ornementale comestible *C. annuum* aux fruits en mini-citrouilles dressées, violet → lavande → pêche → orange → rouge, plant compact et productif, 80–90 jours, doux à moyen (sous le jalapeño) ; obtenteur non documenté — Sea Spring (n° 21 de ses ventes) et sept autres producteurs la vendent.
+
+## Sources indépendantes (lues le 2026-09-21)
+- [Purple Pumpkin Pepper Seeds](https://www.secretseedcartel.com/products/purple-pumpkin-pepper-seeds) — Secret Seed Cartel, États-Unis, anglais, fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Secret Seed Cartel)**
+  · Pages : « Le fruit », « Précocité »
+  · Ce qu'on y prend : *C. annuum* ; 80–90 jours ; « compact and productive » ; « deep purple, maturing through multiple color stages » ; « sweet to mild pepper flavor ». Pas d'origine ni de SHU : une source B/C manque.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Purple Pumpkin](https://chililovers.nu/produkt/purple-pumpkin-2/) — ChiliLovers.nu (Heat & Smoke AB), Suède, fiche semence
@@ -40,5 +46,5 @@ Espèce annoncée : *C. annuum* (6) — à confirmer. SHU annoncés : 5,000-8,00
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · « 5,000-8,000 Scoville » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres — les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

@@ -3,7 +3,13 @@
 **Golden Nugget** — lignée relevée le 2026-09-20 dans les catalogues de **8 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : variegated.
 Espèce annoncée : *C. annuum* (5), *C. chinense* (1) — à confirmer. SHU annoncés : 20,000-50,000 Scoville · 30,000 to 50,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : Petite *C. annuum* d'ornement comestible au feuillage panaché de violet, fruits froissés violet → doré/orange « comme des pépites », 30 000–50 000 SHU annoncés ; origine locale de Pontiac (Michigan), date inconnue ; 80–85 jours. Sélections « CC Golden Nugget » (ChilliChump) et formes « variegated ».
+
+## Sources indépendantes (lues le 2026-09-21)
+- [Golden Nugget Pepper — Capsicum annuum](https://www.tradewindsfruit.com/content/golden-nugget-pepper.html) — Trade Winds Fruit, États-Unis, anglais, fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2013 Trade Winds Fruit)**
+  · Pages : « Identité », « La plante », « Le fruit »
+  · Ce qu'on y prend : « Locally cultivated, from Pontiac, Michigan, unknown date » ; feuillage « mildly variegated… patches of purple » ; « small, crinkled fruits that do almost seem to look like little gold nuggets » ; 80–85 jours ; « nice as an ornamental, but the fruits are edible too ». Le nom d'obtentrice « Martha Perry » circule chez des vendeurs sans source.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Golden Nugget - C. annuum](https://www.barney.dk/products/golden-nugget-c-annuum) — Bjarne's frø og planter, Danemark, fiche semence
@@ -40,5 +46,5 @@ Espèce annoncée : *C. annuum* (5), *C. chinense* (1) — à confirmer. SHU ann
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · « 20,000-50,000 Scoville » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres — les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

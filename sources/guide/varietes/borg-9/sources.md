@@ -3,7 +3,13 @@
 **Borg 9** — lignée relevée le 2026-09-20 dans les catalogues de **9 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolate, peach, red, yellow.
 Espèce annoncée : *C. chinense* (6) — à confirmer. SHU annoncés : 1,000,000-1,500,000 Scoville · 1 000 000 – 1 200 000 SHU · 1,200,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : Croisement britannique de Jon Harper : 7 Pot Bubblegum × Naglah (Bhut Jolokia × 7 Pot Douglah), *C. chinense*, nommé d'après Ernest Borgnine ou les Borg de Star Trek selon les versions ; plus de 1 M SHU annoncés **sans mesure officielle** ; formes Red, Chocolate, Peach, Yellow et la variante « Bleeding Borg 9 » (rouge qui remonte sur le calice), apparue plus tard chez d'autres cultivateurs.
+
+## Sources indépendantes (lues le 2026-09-21)
+- [Borg 9 Pepper Variants](https://www.superhotchiles.com/crosses-hybrid-peppers/borg-9-pepper-variants-peppers/) — Super Hot Chiles (Refining Fire Chiles, Jim Duffy), anglais, fiche de collection (niveau D/E)
+  · Droits : **inspiration seule (© Super Hot Chiles)**
+  · Pages : « Identité », « Comment naît une variété », « Stabilité »
+  · Ce qu'on y prend : obtenteur Jon Harper (Royaume-Uni) ; 7 Pot Bubblegum (Moruga × Yellow 7 Pot) croisé dans Naglah (Bhut Jolokia × 7 Pot Douglah) ; nom d'origine incertaine (Borgnine ou Borg) ; « No official testing has been done » ; variantes Red, Chocolate (réputé plus fort), Bleeding Borg 9 (jeune en 2015) ; plant ≈ 1,2 m.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Borg 9 Red Chilisamen](https://chilibaron.ch/produkt/borg-9-red-chilisamen-2/) — Chilibaron, Suisse, fiche semence
@@ -44,5 +50,5 @@ Espèce annoncée : *C. chinense* (6) — à confirmer. SHU annoncés : 1,000,00
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 1,000,000-1,500,000 Scoville » · population fixée · forme « peach » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres — les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

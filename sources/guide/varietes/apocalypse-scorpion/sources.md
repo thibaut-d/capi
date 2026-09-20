@@ -3,7 +3,13 @@
 **Apocalypse Scorpion** — lignée relevée le 2026-09-20 dans les catalogues de **9 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolat, chocolate, red.
 Espèce annoncée : *C. chinense* (5) — à confirmer. SHU annoncés : 1,200,000 to 1,450,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée, sélection en cours.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : Superhot italien de l'association AIASP (graines diffusées en 2015 pour financer sa banque de graines) : type scorpion, 1,3–1,6 M SHU annoncés sans certification, parenté supposée Reaper × Moruga × Bhut, encore instable selon PepperScale ; sucré, fruité et floral pour un extrême.
+
+## Sources indépendantes (lues le 2026-09-21)
+- [Apocalypse Scorpion Pepper Guide](https://pepperscale.com/apocalypse-scorpion-pepper/) — PepperScale, anglais, fiche encyclopédique (niveau E)
+  · Droits : **inspiration seule (© PepperScale, 2022)**
+  · Pages : « Identité », « Le fruit », « Stabilité »
+  · Ce qu'on y prend : hybride italien des membres de l'AIASP ; « 1,400,000+ » SHU d'après des premiers tests, **pas de certification, variété décrite comme instable** (« inconsistent traits across growing cycles ») ; parents non identifiés ; 5–8 cm, dard, peau bosselée, vert → rouge ; « sweet with fruity and floral notes » ; sauces extrêmes.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Apocalypse - C. chinense](https://www.barney.dk/products/apocalypse-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -52,5 +58,5 @@ Espèce annoncée : *C. chinense* (5) — à confirmer. SHU annoncés : 1,200,00
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 1,200,000 to 1,450,000 Scoville » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres — les sources ci-dessus sont de niveau E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

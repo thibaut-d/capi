@@ -3,7 +3,13 @@
 **Zebrange** — lignée relevée le 2026-09-20 dans les catalogues de **11 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. baccatum* (8), *C. annuum* (1) — à confirmer. SHU annoncés : 5,000-10,000 Scoville · 5 000 à 10 000 SHU · 5 000–10 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : instable.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : Sélection belge de Laurent Minet : Aji Fantasy White × Christmas Bell (Bishop's Crown), *C. baccatum*, fruits en cloche lobée rayés rouge sur orange, doux à moyen. Une origine « France » circule aussi : les attributions viennent des catalogues, pas d'un enregistrement.
+
+## Sources indépendantes (lues le 2026-09-21)
+- [Zebrange Chili](https://mychilligarden.com/zebrange-chili/) — My Chilli Garden, anglais, article horticole (niveau E)
+  · Droits : **inspiration seule (© My Chilli Garden, 2025)**
+  · Pages : « Identité », « Le fruit », « Comment naît une variété »
+  · Ce qu'on y prend : obtenteur Laurent Minet (Belgique) ; Aji Fantasy White × Christmas Bell ; *C. baccatum* ; 10 000–30 000 SHU ; fruits 4–7 cm, cloche lobée, vert → jaune crème → rayures rouges ; plant vigoureux 1,5–2 m, très productif ; « bright, fruity, slightly tropical » ; stabilité non discutée. Article de blog : à recouper avec la fiche de l'obtenteur si elle existe.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Zebrange - C. baccatum](https://www.barney.dk/products/zebrange-c-baccatum) — Bjarne's frø og planter, Danemark, fiche semence
@@ -56,5 +62,5 @@ Espèce annoncée : *C. baccatum* (8), *C. annuum* (1) — à confirmer. SHU ann
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. baccatum* · « 5,000-10,000 Scoville » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres — les sources ci-dessus sont de niveau E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
