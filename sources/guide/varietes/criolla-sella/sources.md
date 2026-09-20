@@ -18,3 +18,6 @@
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : trekkinggips la met dans son top 10.
+- [If you could only grow one type of chili for culinary use](https://www.reddit.com/r/HotPeppers/comments/1brbgzy/basic_question_if_you_could_only_grow_one_type_of/) — Reddit r/HotPeppers, `Character-Tomato-654`, anglais (inspiration seule) : Criolla Sella cultivée, séchée et moulue chaque année ; jugée exceptionnelle, avec une chaleur citronnée vive. Observation indépendante `obs-taste-criolla-sella-reddit-character-tomato-654`, relue le 2026-09-20.
+
+Score dérivé : **3 B — Bon** (deux sources indépendantes concordantes ; forme séchée précisée).

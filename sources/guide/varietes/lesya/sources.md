@@ -19,3 +19,6 @@ Ce qu'on retient : Piment doux ukrainien en cœur pointu de 8-10 cm, chair très
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Lesya — Sweet and juicy ».
+- [New seeds](https://www.reddit.com/r/HotPeppers/comments/1br6jyf/new_seeds/) — Reddit r/HotPeppers, `babaweird`, anglais (inspiration seule) : Lesya cultivée l'année précédente, aimée par deux personnes et resemée ; chair épaisse jugée adaptée au gril et au rôtissage. Observation indépendante `obs-taste-lesya-reddit-babaweird`, relue le 2026-09-20.
+
+Score dérivé : **3 B — Bon** (deux sources indépendantes concordantes).

@@ -15,3 +15,6 @@
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Aji Norteno](https://chiliforum.hot-pain.de/threads/aji-norteno.32331/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : sebastianblei « grüner Apfel, ohne Bitterkeit ».
+- [Aji Nortenos: my first ever harvest](https://www.reddit.com/r/HotPeppers/comments/1hgq2j3/aji_nortenos_my_first_ever_harvest_from_plants_i/) — Reddit r/HotPeppers, `janisthorn2`, anglais (inspiration seule) : variété cultivée, jugée savoureuse et utilisée dans une soupe de poivron rôti ; maturation très tardive. Observation indépendante `obs-taste-aji-norteno-reddit-janisthorn2`, relue le 2026-09-20.
+
+Score dérivé : **3 B — Bon** (deux sources indépendantes concordantes).

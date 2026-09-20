@@ -32,3 +32,7 @@ Ce qu'on retient : Chinense vénézuélien sans piquant (≈ 500 SHU), tout l'ar
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Aji Jobito](https://chili-pepper.de/threads/aji-jobito.2218/) — Chili-Pepper.de, allemand, fil de forum (inspiration seule) : Bernd « süß und fruchtig, leicht nach chinense ».
+- [Tasty peppers without being too spicy](https://www.reddit.com/r/HotPeppers/comments/j1jb96/tasty_peppers_without_being_too_spicy/) — Reddit r/HotPeppers, `L_Flay`, anglais (inspiration seule) : Aji Jobito cultivé et goûté cru, jugé très savoureux et sentant comme un superhot. Observation positive indépendante `obs-taste-aji-jobito-reddit-l-flay`, relue le 2026-09-20.
+- [Where's the heat Habanero](https://www.reddit.com/r/HotPeppers/comments/pcubxv/wheres_the_heathabanero_i_love_the_fruitiness_of/) — Reddit r/HotPeppers, `abandon_quest`, anglais (inspiration seule) : Aji Jobito essayé avec deux autres chinense doux et jugé, comme eux, presque sans goût. Observation négative indépendante `obs-taste-aji-jobito-reddit-abandon-quest`, relue le 2026-09-20.
+
+Score dérivé : **2 B — Correct** (deux éditeurs indépendants ; avis Reddit contradictoires).

@@ -59,3 +59,7 @@ Règles : jamais « produit en hiver » à partir d'une recommandation de vendeu
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - Wikipédia « Banana pepper » (déjà citée ci-dessus) entrée comme observation : « a mild, tangy taste ».
+- [I grew what the package said were jalapenos](https://www.reddit.com/r/HotPeppers/comments/16zzyos/i_grew_what_the_package_said_were_jalapenos_but_i/) — Reddit r/HotPeppers, `Contrariwise2`, anglais (inspiration seule) : graines mal étiquetées ayant donné des Sweet Banana ; goût apprécié, usages nombreux et variété prévue de nouveau. Observation indépendante `obs-taste-sweet-banana-reddit-contrariwise2`, relue le 2026-09-20.
+- [I bought this plant at Home Depot](https://www.reddit.com/r/HotPeppers/comments/idycyc/i_bought_this_plant_at_home_depot_a_few_months/) — Reddit r/HotPeppers, `felling_lost`, anglais (inspiration seule) : fruit d'un plant étiqueté Sweet Banana jugé sans saveur ; l'auteur reconnaît l'avoir peut-être cueilli trop tôt. Observation négative indépendante `obs-taste-sweet-banana-reddit-felling-lost`, relue le 2026-09-20.
+
+Score dérivé : **3 B — Bon** (deux éditeurs indépendants ; avis Reddit contradictoires et un fruit possiblement immature).
