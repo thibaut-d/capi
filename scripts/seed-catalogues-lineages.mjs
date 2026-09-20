@@ -1,0 +1,85 @@
+// Ramène les noms vendeurs de docs/content/seed-catalogues.json à des lignées (TODO chantier 2,
+// étape 3) : nettoyage des suffixes commerciaux, détection des formes (couleur, taille), regroupement,
+// comptage des semenciers par lignée, puis croisement avec variety-ids.json et l'annexe A du plan.
+// Sortie : docs/content/seed-catalogues-lineages.json + résumé sur la console. Les règles sont
+// grossières : relire la sortie avant de s'y fier (un nom mal coupé crée une fausse lignée).
+//   node scripts/seed-catalogues-lineages.mjs [--min N]   (N = semenciers minimum listés, défaut 1)
+import fs from 'node:fs';
+
+const min = Number(process.argv[process.argv.indexOf('--min') + 1]) || 1;
+const cat = JSON.parse(fs.readFileSync('docs/content/seed-catalogues.json', 'utf8'));
+const ids = JSON.parse(fs.readFileSync('docs/content/variety-ids.json', 'utf8')).ids;
+const plan = fs.readFileSync('docs/content/guide-plan.md', 'utf8');
+const annex = plan.slice(plan.indexOf('## Annexe A'));
+
+const fold = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/ß/g, 'ss').replace(/ø/g, 'o').replace(/æ/g, 'ae').replace(/[^a-z0-9]+/g, ' ').trim();
+
+// produits qui ne sont pas un sachet de graines d'une variété
+const NON_SEED = /\b(kit|pack|collection|mix|mixed|blandning|blanding|sauce|salsa|powder|pulver|flakes|dried|torkad|torret|fresh|frisch|farsk|frisk|plant[es]?|plante|planta|pflanze|gaveaeske|gift|godning|dunger|fertili|jord|soil|substrat|bok|book|gavekort|voucher|100g|200g|250g|500g|1kg|glas|jar|olie|oil|krydder|spice|chutney|ketchup|sirup|honning|honey|chokolade|chocolate bar|cadeau|coffret|kasse|box|t shirt|hoodie|mug|kopp|frobank|fropose|seed vault|chili vault)\b/;
+// suffixes commerciaux à retirer (plusieurs langues)
+const SUFFIX = /\b(chilli seeds?|chili seeds?|chilisamen|chili samen|samen|seeds?|semillas?|semi|semente|graines?|zaden|zaad|fro|froer|frön|fron|siemenet|nasiona|seminka|chilli pepper|chili pepper|hot pepper|sweet pepper|pepper|piment|peper|paprika|chili|chilli|oko|eko|bio|organic|okologisk|ekologisk|heirloom|c annuum|c chinense|c baccatum|c frutescens|c pubescens|capsicum annuum|capsicum chinense|capsicum baccatum|capsicum frutescens|capsicum pubescens|capsicum|annuum|chinense|baccatum|frutescens|pubescens|x)\b/g;
+// formes : couleur ou variante mineure en fin de nom
+const FORM = /\b(red|rouge|rood|rod|rot|rosso|rojo|roja|yellow|jaune|geel|gul|gelb|giallo|amarillo|amarilla|orange|oranje|naranja|arancio|chocolate|chocolat|choklad|schoko|brown|brun|braun|marron|marrone|white|blanc|wit|vit|weiss|bianco|blanco|peach|peche|persika|pfirsich|purple|violet|lila|paars|purpur|mustard|moutarde|senf|black|noir|svart|sort|schwarz|nero|negro|pink|rosa|rose|green|vert|groen|gron|grun|verde|caramel|cream|creme|gold|golden|large|xl|giant|mini|small|dwarf|compact|long|short|early|late|striped|stripey|variegated|f1|f2|f3|f4|f5|f6)\b/g;
+
+const nonSeed = []; const groups = new Map();
+for (const [sid, sup] of Object.entries(cat.suppliers)) {
+  for (const it of sup.items) {
+    let f = fold(it.name);
+    if (NON_SEED.test(f)) { nonSeed.push(it.name); continue; }
+    f = f.replace(SUFFIX, ' ').replace(/\s+/g, ' ').trim();
+    if (f.length < 3) continue;
+    // formes : on retire les mots de forme en fin de nom, tant qu'il reste une base
+    const forms = [];
+    let base = f;
+    for (let guard = 0; guard < 4; guard++) {
+      const m = base.match(/\s(\S+)$/);
+      if (!m) break;
+      const w = m[1];
+      if (!new RegExp(`^(${FORM.source.slice(3, -3)})$`).test(w)) break;
+      const rest = base.slice(0, m.index).trim();
+      if (rest.length < 3 || /^(aji|ají|pimenta|chile|capsicum)$/.test(rest)) break;   // « Aji Amarillo », « Pimenta Rosa » : le mot de couleur est le nom
+      forms.unshift(w); base = rest;
+    }
+    base = base.replace(/^(aji|ají) /, 'aji ').replace(/^chile /, '').trim();
+    const g = groups.get(base) || { key: base, suppliers: new Set(), names: new Set(), forms: new Set(), species: {}, shu: new Set(), urls: [] };
+    g.suppliers.add(sid); g.names.add(it.name);
+    if (forms.length) g.forms.add(forms.join(' '));
+    if (it.species) g.species[it.species] = (g.species[it.species] || 0) + 1;
+    if (it.shuText) g.shu.add(it.shuText);
+    if (g.urls.length < 3) g.urls.push(it.url);
+    groups.set(base, g);
+  }
+}
+
+// connu ? — par identifiant/alias de variety-ids.json, puis par l'annexe A
+const idKeys = new Map();
+for (const [id, v] of Object.entries(ids)) {
+  for (const k of [id, ...(v.aliases || []), v.name || '']) if (k) idKeys.set(fold(k).replace(SUFFIX, ' ').replace(/\s+/g, ' ').trim(), id);
+}
+const annexFold = fold(annex);
+// known : 'id' = même nom qu'un identifiant ou alias ; 'form' = tous les mots d'un identifiant sont
+// dans le nom (« de cayenne », « tam jalapeno », « brazilian starfish » → forme d'une lignée fichée) ;
+// 'annex' = cité dans l'annexe A ; 'none' = inconnu.
+const idTokens = [...idKeys].map(([k, id]) => [k.split(' ').filter((w) => w.length > 1), id, k]).filter(([t]) => t.length && t.join(' ').length > 4);
+const known = (key) => {
+  if (idKeys.has(key)) return { known: 'id', id: idKeys.get(key) };
+  const words = new Set(key.split(' '));
+  let best = null;
+  for (const [t, id, k] of idTokens) if (t.every((w) => words.has(w)) && (!best || k.length > best[1].length)) best = [id, k];
+  if (best) return { known: 'form', id: best[0] };
+  if (key.length > 4 && annexFold.includes(key)) return { known: 'annex', id: null };
+  return { known: 'none', id: null };
+};
+
+const rows = [...groups.values()].map((g) => {
+  const sp = Object.entries(g.species).sort((a, b) => b[1] - a[1])[0];
+  return { key: g.key, suppliers: [...g.suppliers].sort(), supplierCount: g.suppliers.size, names: [...g.names].slice(0, 6), forms: [...g.forms].sort(), species: sp ? sp[0] : null, shuSamples: [...g.shu].slice(0, 3), urls: g.urls, ...known(g.key) };
+}).sort((a, b) => b.supplierCount - a.supplierCount || a.key.localeCompare(b.key));
+
+fs.writeFileSync('docs/content/seed-catalogues-lineages.json', JSON.stringify({ $schema: 'seed-catalogues-lineages/v1', updated: cat.updated, method: 'Regroupement par règles (suffixes commerciaux retirés, formes couleur/taille détachées) ; known = id (variety-ids.json) | annex (annexe A du plan) | none. Relire avant usage.', nonSeedSkipped: nonSeed.length, lineages: rows }, null, 1));
+
+const by = (f) => rows.filter(f).length;
+console.log(`${rows.length} lignées (${nonSeed.length} produits hors graines ignorés) · connues par id : ${by((r) => r.known === 'id')} · formes d'un id : ${by((r) => r.known === 'form')} · par l'annexe A : ${by((r) => r.known === 'annex')} · inconnues : ${by((r) => r.known === 'none')}`);
+for (const n of [5, 4, 3, 2, 1]) console.log(`  inconnues chez ${n === 5 ? '≥ 5' : n} semenciers : ${by((r) => r.known === 'none' && (n === 5 ? r.supplierCount >= 5 : r.supplierCount === n))}`);
+console.log('\n== inconnues chez ≥ ' + Math.max(min, 2) + ' semenciers ==');
+for (const r of rows.filter((r) => r.known === 'none' && r.supplierCount >= Math.max(min, 2))) console.log(`${r.supplierCount}× ${r.key}${r.species ? ' (' + r.species + ')' : ''}${r.forms.length ? ' [' + r.forms.join(', ') + ']' : ''} — ${r.suppliers.join(' ')}`);

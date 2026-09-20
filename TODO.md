@@ -164,8 +164,12 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
   revendeurs (leurs catalogues recoupent les producteurs).
 
 **Étapes.**
-1. [ ] **Relever les catalogues complets des producteurs**, un par un, toutes pages (pas seulement
-   le tri popularité) : Fatalii, Tummelsta (≈ 500 lignes, 26 pages), Semillas.de, Sea Spring,
+1. [~] **Relever les catalogues complets des producteurs** — fait le 2026-09-20 pour les quinze
+   qui exposent un flux produits public (`scripts/survey-seed-catalogues.mjs` →
+   [seed-catalogues.json](docs/content/seed-catalogues.json), 5403 produits piment ; note
+   [seed-catalogues-notes.md](docs/content/seed-catalogues-notes.md)). Restent, par sitemap ou HTML :
+   Victoriana, Real Seeds, Passion Piment, Inferno, Dreschflegel, Rühlemann's, DiavoloPiccante,
+   Faddas, Gorol, Pali2Razy. Liste initiale, toutes pages (pas seulement le tri popularité) : Fatalii, Tummelsta (≈ 500 lignes, 26 pages), Semillas.de, Sea Spring,
    South Devon, Red Dragon, ChilliChump, Victoriana, Real Seeds, Sow Diverse, CoqHot (234),
    Passion Piment, Inferno Peppers, Dreschflegel, Chilibaron (300+), Rühlemann's, DiavoloPiccante,
    Faddas, Peperhof, KWEEK, ChiliLovers (390), Svenskafrön, Runåbergs, Gorol Chilli (400+),
@@ -179,11 +183,13 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    Capsicums.fr, The Chilli Pepper Co., Simpson's, Bjarne's, Peperzaden.nl, Magic Garden Seeds ;
    puis Amérique du Nord (Pepper Joe's, Refining Fire, Baker Creek, PuckerButt) et
    Australie (Hippy Seed Company, Chilli Seed Bank) pour les obtenteurs d'origine.
-3. [ ] **Normaliser en lignées** : étendre `scripts/seed-bestsellers-gap.mjs` (règles `ALIASES`) en
-   un `scripts/seed-catalogues-lineages.mjs` qui ramène chaque nom vendeur à une lignée, liste ses
-   formes et compte ses fournisseurs par rôle ; relire la sortie à la main (les règles créent de
-   fausses lignées). Décider pour chaque lignée : fiche, forme d'une fiche, ou exclue (avec raison).
-4. [ ] **Compléter l'annexe A** du plan avec toutes les lignées retenues, marquées par niveau
+3. [~] **Normaliser en lignées** — `scripts/seed-catalogues-lineages.mjs` écrit le 2026-09-20
+   ([seed-catalogues-lineages.json](docs/content/seed-catalogues-lineages.json) : 2466 lignées,
+   1655 inconnues dont 194 chez ≥ 3 producteurs). Reste : relire les regroupements (faux
+   découpages), décider pour chaque inconnue à 1-2 producteurs : fiche, forme, ou exclue.
+4. [~] **Compléter l'annexe A** — bloc ✪✪✪ ajouté le 2026-09-20 (194 lignées ≥ 3 producteurs,
+   plan v1.12) ; les autres inconnues sont au backlog par fichier. Reste : le regroupement des
+   entrées actuelles qui sont des formes. Consigne d'origine : toutes les lignées retenues, marquées par niveau
    (courante / spécialité / rare) et par obtenteur quand il est connu ; regrouper les entrées
    actuelles qui sont des formes (Aji Fantasy ×5, Rocoto ×6, Carolina Reaper ×n) selon § 0.3.
 5. [ ] **Créer les dossiers `sources/guide/varietes/<slug>/`** manquants avec un `sources.md`
