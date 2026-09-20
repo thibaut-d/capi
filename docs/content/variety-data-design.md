@@ -188,6 +188,22 @@ avant tout setup) et le **calendrier en dates**. Chaque verdict porte sa confian
 l'affinerait (« indique tes dates de gel ») ; la zone est corrigeable. La ligne universelle « Été
 court : adapté ✓ » reste affichée : c'est la variété ; « Dehors chez toi » est le lecteur.
 
+### 4.3 Sur ordinateur (décision du 2026-09-20)
+
+La colonne de lecture ne change pas : ~600 px (≈ 60 caractères par ligne), mêmes tailles de texte,
+jamais deux sections importantes côte à côte. **L'espace en plus va aux rails, pas au contenu.**
+
+- **< 700 px** : la fiche mobile telle quelle.
+- **700 – 1 100 px** : colonne de lecture centrée + **rail droit collant** avec la carte (niveau 1),
+  « ★ Mes graines » et « ⇄ Comparer » — le résumé reste sous les yeux pendant le défilement.
+- **≥ 1 100 px** : **sommaire collant à gauche** (les 17 sections, la courante surlignée — ce que
+  l'en-tête collant aurait fait sur mobile), colonne au centre, rail droit.
+- **Listes** : grille de cartes pleines sur 2-3 colonnes ; cartes compactes en liste de 840 px.
+- **Comparatif** : 2 à 4 cartes côte à côte, lignes alignées — c'est là que l'ordinateur sert.
+- **Détails** : toujours ouverts en place ; l'héros reste dans la colonne, jamais en pleine largeur.
+
+Maquette : `docs/design/mockups/*-desktop.png` (rendu 1 280 px, `capi-mockup-desktop.css`).
+
 ### 4.1 Classer les semenciers affichés
 
 Jamais écrit dans la fiche : calculé à l'affichage à partir de `market.suppliers` et du référentiel

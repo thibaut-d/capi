@@ -31,4 +31,14 @@ for (const f of files) {
   }
   console.log(`${f} → ${path.basename(out)} (${h} px de haut, ≈ ${Math.round(h / 844 * 10) / 10} écrans)`);
 }
+// ordinateur : deux captures par page (haut, puis milieu de fiche) à 1280 px
+const desk = await browser.newPage({ viewport: { width: 1280, height: 860 }, deviceScaleFactor: 1 });
+for (const f of files) {
+  await desk.goto(pathToFileURL(path.join(dir, f)).href);
+  await desk.waitForTimeout(200);
+  await desk.screenshot({ path: path.join(dir, f.replace(/\.html$/, '-desktop.png')) });
+  const h = await desk.evaluate(() => document.body.scrollHeight);
+  if (h > 2500) { await desk.evaluate(() => window.scrollTo(0, 2600)); await desk.waitForTimeout(100);
+    await desk.screenshot({ path: path.join(dir, f.replace(/\.html$/, '-desktop-2.png')) }); }
+}
 await browser.close();

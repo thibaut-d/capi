@@ -11,5 +11,9 @@ des fiches de référence ; les photos sont des aplats de couleur (droits), les 
 | `variete-fiche-longue.html` → `.png` | 2 · fiche longue | les 17 sections dans l'ordre décidé, un « Détails ˅ » ouvert sous La culture, « Chez toi » avec un setup, semenciers classés pour la France |
 | `variete-fiche-minimale.html` → `.png` | fiche « information seulement » | Pepper X : identité, pourquoi pas de graines, ce qu'on sait, pas de notes |
 
+Les mêmes pages rendues à 1 280 px (`*-desktop.png`, `capi-mockup-desktop.css`) montrent la
+version ordinateur : colonne de lecture inchangée, sommaire collant à gauche, carte résumé collante
+à droite, grille de cartes pour les listes ([design § 4.3](../../content/variety-data-design.md)).
+
 Ce ne sont pas des écrans finaux : pas de police dyslexie, pas d'interaction, pas de vraies images.
 Elles servent à juger l'ordre, la densité et la lisibilité sur téléphone.
