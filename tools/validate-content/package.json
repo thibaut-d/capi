@@ -6,7 +6,7 @@
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc --noEmit -p tsconfig.json",
-    "validate": "node -e \"console.log('not yet')\""
+    "validate": "tsx src/cli.ts"
   },
   "dependencies": {
     "@capi/content": "workspace:^",
