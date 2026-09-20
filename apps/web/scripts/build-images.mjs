@@ -1,0 +1,62 @@
+// Produit les WebP de apps/web/public/images/varieties/ à partir du manifeste packages/content/images.json.
+// Pour chaque image libre : interroge l'API Commons, vérifie que licence et auteur correspondent au
+// manifeste, télécharge l'original, convertit en WebP (côté le plus long ≤ 1 200 px, qualité 80).
+// Usage : pnpm --filter web images [--force]
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
+import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import sharp from 'sharp';
+
+const here = dirname(fileURLToPath(import.meta.url));
+const manifestPath = resolve(here, '../../../packages/content/images.json');
+const outRoot = resolve(here, '../public/images/varieties');
+const force = process.argv.includes('--force');
+const userAgent = 'capi-build-images/0.1 (https://github.com/thibautdeveraux/capi)';
+const MAX_SIDE = 1200;
+const QUALITY = 80;
+
+const licenseOf = { 'cc-by-sa-4.0': 'CC-BY-SA-4.0', 'cc-by-sa-3.0': 'CC-BY-SA-3.0', 'cc-by-4.0': 'CC-BY-4.0', 'cc-by-3.0': 'CC-BY-3.0', cc0: 'CC0', pd: 'public-domain' };
+const stripHtml = (s) => s.replace(/<[^>]+>/g, '').trim();
+
+async function commonsInfo(sourceUrl) {
+  const title = decodeURIComponent(new URL(sourceUrl).pathname.replace(/^\/wiki\//, ''));
+  const api = `https://commons.wikimedia.org/w/api.php?action=query&titles=${encodeURIComponent(title)}&prop=imageinfo&iiprop=url|extmetadata&format=json`;
+  const res = await fetch(api, { headers: { 'user-agent': userAgent } });
+  if (!res.ok) throw new Error(`${api} : HTTP ${res.status}`);
+  const json = await res.json();
+  const page = Object.values(json.query.pages)[0];
+  const info = page?.imageinfo?.[0];
+  if (!info) throw new Error(`${title} : pas d'imageinfo (fichier introuvable ?)`);
+  const meta = info.extmetadata ?? {};
+  return { url: info.url, license: licenseOf[(meta.License?.value ?? '').toLowerCase()] ?? meta.License?.value, author: stripHtml(meta.Artist?.value ?? '') };
+}
+
+const manifest = JSON.parse(await readFile(manifestPath, 'utf8'));
+const originals = new Map(); // sourceUrl → Buffer
+let failures = 0;
+for (const entry of manifest) {
+  const out = resolve(outRoot, entry.path);
+  if (existsSync(out) && !force) { console.log(`= ${entry.path} (présent)`); continue; }
+  if (entry.license === 'generated' || !entry.sourceUrl) { console.log(`- ${entry.path} : image générée, rien à télécharger`); continue; }
+  try {
+    if (!originals.has(entry.sourceUrl)) {
+      const info = await commonsInfo(entry.sourceUrl);
+      if (info.license !== entry.license) throw new Error(`licence Commons « ${info.license} » ≠ manifeste « ${entry.license} »`);
+      if (!entry.author.includes(info.author)) throw new Error(`auteur Commons « ${info.author} » ≠ manifeste « ${entry.author} »`);
+      const res = await fetch(info.url, { headers: { 'user-agent': userAgent } });
+      if (!res.ok) throw new Error(`${info.url} : HTTP ${res.status}`);
+      originals.set(entry.sourceUrl, Buffer.from(await res.arrayBuffer()));
+      console.log(`↓ ${entry.sourceUrl} — ${info.author} · ${info.license}`);
+    }
+    await mkdir(dirname(out), { recursive: true });
+    const webp = await sharp(originals.get(entry.sourceUrl)).rotate().resize({ width: MAX_SIDE, height: MAX_SIDE, fit: 'inside', withoutEnlargement: true }).webp({ quality: QUALITY }).toBuffer();
+    await writeFile(out, webp);
+    const { width, height } = await sharp(webp).metadata();
+    console.log(`✓ ${entry.path} ${width}×${height} ${(webp.length / 1024).toFixed(0)} Ko`);
+  } catch (err) {
+    failures += 1;
+    console.error(`✗ ${entry.path} : ${err instanceof Error ? err.message : String(err)}`);
+  }
+}
+process.exit(failures ? 1 : 0);

@@ -1,0 +1,17 @@
+---
+// Jumelle Astro de ui/react/RatingRow.tsx : même balisage, mêmes classes.
+type Props = { label: string; value: number; icon: string; outOf: string; max?: number };
+const { label, value, icon, outOf, max = 5 } = Astro.props;
+const shown = Number.isInteger(value) ? String(value) : value.toFixed(1).replace('.', ',');
+const rounded = Math.round(value);
+const dots = Array.from({ length: max }, (_, i) => i + 1 <= rounded);
+---
+
+<div class="rating-row" role="group" aria-label={`${label} ${shown}${outOf}`}>
+  <span class="rating-row__icon icon" aria-hidden="true" data-icon={icon}></span>
+  <span class="rating-row__label">{label}</span>
+  <span class="rating-row__icons" aria-hidden="true">
+    {dots.map((on) => <span data-testid="rating-icon" data-on={on ? 'true' : 'false'} class="rating-row__dot" style={`--dot-fill: ${on ? 'var(--color-accent-sun)' : 'var(--color-icon-off)'}`}></span>)}
+  </span>
+  <span class="rating-row__value">{shown}{outOf}</span>
+</div>

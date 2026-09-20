@@ -1,0 +1,85 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import { getCollection, getEntry } from 'astro:content';
+import { LANGS, pick, type Lang } from '@capi/content';
+import Base from '../../../layouts/Base.astro';
+import BrushBanner from '../../../ui/astro/BrushBanner.astro';
+import Card from '../../../ui/astro/Card.astro';
+import InfoRow from '../../../ui/astro/InfoRow.astro';
+import KeyPoints from '../../../ui/astro/KeyPoints.astro';
+import PageHeader from '../../../ui/astro/PageHeader.astro';
+import RatingRow from '../../../ui/astro/RatingRow.astro';
+import TintedPanel from '../../../ui/astro/TintedPanel.astro';
+import { t } from '../../../i18n/ui';
+
+export async function getStaticPaths() {
+  const varieties = await getCollection('varieties');
+  return LANGS.filter((l) => l === 'fr' || l === 'en').flatMap((lang) => varieties.map((v) => ({ params: { lang, id: v.id }, props: { variety: v.data } })));
+}
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { lang } = Astro.params as { lang: Lang };
+const { variety: v } = Astro.props;
+const crop = (await getEntry('crops', v.crop))!.data;
+const images = await getCollection('images');
+const hero = images.find((i) => i.data.path === v.images.hero)?.data;
+const T = t(lang);
+const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
+const axes = (screen: 'plant' | 'culture') => crop.scoreAxes.filter((a) => a.screen === screen);
+const img = (path: string) => `/images/varieties/${path}`;
+const alt = (path: string, fallback: string) => { const e = images.find((i) => i.data.path === path)?.data; return e ? p(e.alt) : fallback; };
+const name = p(v.name);
+// Dernier mot du nom en rouge brossé (« Carolina REAPER »), comme sur les maquettes.
+const words = name.split(' ');
+const titleAccent = words.length > 1 ? words[words.length - 1] : undefined;
+const annotation = v.annotations[0] ? p(v.annotations[0].text) : undefined;
+const credit = hero ? `${hero.author} · ${hero.license.replace(/^CC-/, 'CC ')}` : undefined;
+const range = ([a, b]: readonly [number, number]) => `${a}–${b}`;
+const score = (key: string) => v.scores[key as keyof typeof v.scores];
+---
+
+<Base lang={lang} title={name} description={p(v.subtitle)}>
+  <PageHeader
+    kicker={`Capsicum ${v.identity.species}`}
+    title={name}
+    subtitle={p(v.subtitle)}
+    image={img(v.images.hero)}
+    imageAlt={alt(v.images.hero, name)}
+    {...(hero ? { imageWidth: hero.width, imageHeight: hero.height } : {})}
+    {...(titleAccent ? { titleAccent } : {})}
+    {...(annotation ? { annotation } : {})}
+    {...(credit ? { credit } : {})}
+  />
+  {v.tagline && <p class="text-hand">{p(v.tagline)}</p>}
+  <Card>
+    <BrushBanner tone="red">{T('scoresPlant')}</BrushBanner>
+    {axes('plant').map((a) => { const s = score(a.key); return s ? <RatingRow label={p(a.label)} value={s.score} icon={a.icon} outOf={T('outOf')} /> : null; })}
+  </Card>
+  <Card>
+    <BrushBanner tone="red">{T('scoresCulture')}</BrushBanner>
+    {axes('culture').map((a) => { const s = score(a.key); return s ? <RatingRow label={p(a.label)} value={s.score} icon={a.icon} outOf={T('outOf')} /> : null; })}
+  </Card>
+  <Card>
+    <BrushBanner tone="red">{T('plant')}</BrushBanner>
+    <img src={img(v.images.plant)} alt={alt(v.images.plant, name)} loading="lazy" />
+    <InfoRow icon="ruler" label={T('height')} value={`${range(v.plant.heightCm.range)} cm`} />
+    <InfoRow icon="clock" label={T('days')} value={range(v.traits.maturationDays.range)} />
+    <InfoRow icon="pot" label={T('pot')} value={`${v.traits.potMinL.value} L`} />
+  </Card>
+  <Card>
+    <BrushBanner tone="red">{T('fruit')}</BrushBanner>
+    <img src={img(v.images.fruit)} alt={alt(v.images.fruit, p(v.fruit.color.text))} loading="lazy" />
+    <InfoRow icon="palette" label={p(v.fruit.color.text)} value={p(v.fruit.sizeCm.text)} />
+  </Card>
+  <Card>
+    <BrushBanner tone="red">{T('taste')}</BrushBanner>
+    <KeyPoints items={[{ icon: 'taste', text: p(v.taste.aromas.text) }, { icon: 'flame', text: p(v.taste.sensation.text) }, { icon: 'chef', text: p(v.taste.uses.text) }]} />
+  </Card>
+  {v.strengths.length > 0 && <TintedPanel tone="green" mark="check" items={v.strengths.map((s) => p(s.text))} />}
+  {v.weaknesses.length > 0 && <TintedPanel tone="red" mark="cross" items={v.weaknesses.map((s) => p(s.text))} />}
+  <Card>
+    <BrushBanner tone="green">{T('tips')}</BrushBanner>
+    <KeyPoints items={v.tips.map((x) => ({ icon: x.icon, text: p(x.text) }))} />
+  </Card>
+  <p class="text-hand">{p(v.summary)}</p>
+</Base>

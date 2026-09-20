@@ -1,0 +1,11 @@
+---
+// PICTO + MOT-CLÉ + VALEUR sur une ligne.
+type Props = { icon: string; label: string; value: string };
+const { icon, label, value } = Astro.props;
+---
+
+<div class="info-row">
+  <span class="icon" aria-hidden="true" data-icon={icon}></span>
+  <span class="info-row__label">{label}</span>
+  <span class="info-row__value">{value}</span>
+</div>

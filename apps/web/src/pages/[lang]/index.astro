@@ -1,0 +1,51 @@
+---
+import { getCollection } from 'astro:content';
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { pick, type Lang } from '@capi/content';
+import Base from '../../layouts/Base.astro';
+import BrushBanner from '../../ui/astro/BrushBanner.astro';
+import Card from '../../ui/astro/Card.astro';
+import Text from '../../ui/astro/Text.astro';
+import { t } from '../../i18n/ui';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
+}
+const { lang } = Astro.params as { lang: Lang };
+const T = t(lang);
+const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
+const varieties = (await getCollection('varieties')).sort((a, b) => p(a.data.name).localeCompare(p(b.data.name), lang));
+const paths = await getCollection('paths');
+---
+
+<Base lang={lang} title={T('siteName')} description={`${T('varieties')} · ${T('guide')}`}>
+  <header class="page-header">
+    <Text variant="display" as="h1">{T('siteName')}</Text>
+  </header>
+  <Card>
+    <BrushBanner tone="red">{T('varieties')}</BrushBanner>
+    <ul class="link-list">
+      {varieties.map((v) => (
+        <li>
+          <a href={getRelativeLocaleUrl(lang, `varietes/${v.id}`)}>
+            <span class="icon" aria-hidden="true" data-icon="pepper"></span>
+            <span>{p(v.data.name)}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </Card>
+  <Card>
+    <BrushBanner tone="green">{T('guide')}</BrushBanner>
+    <ul class="link-list">
+      {paths.map((path) => (
+        <li>
+          <a href={getRelativeLocaleUrl(lang, `guide/${path.id}`)}>
+            <span class="icon" aria-hidden="true" data-icon="book"></span>
+            <span>{p(path.data.title)}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </Card>
+</Base>

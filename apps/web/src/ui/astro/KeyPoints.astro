@@ -1,0 +1,15 @@
+---
+// Points clés : PICTO + texte court (+ valeur énorme si fournie), trois à cinq lignes.
+type Props = { items: { icon: string; text: string; value?: string }[] };
+const { items } = Astro.props;
+---
+
+<ul class="key-points">
+  {items.map((item) => (
+    <li class="key-points__item">
+      <span class="icon" aria-hidden="true" data-icon={item.icon}></span>
+      <span>{item.text}</span>
+      {item.value && <span class="key-points__value">{item.value}</span>}
+    </li>
+  ))}
+</ul>

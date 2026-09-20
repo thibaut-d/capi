@@ -1,5 +1,6 @@
 import tseslint from 'typescript-eslint';
 import importPlugin from 'eslint-plugin-import';
+import astro from 'eslint-plugin-astro';
 
 const noPlatformInDomain = {
   files: ['packages/domain/**/*.ts'],
@@ -35,6 +36,7 @@ const contentIsData = {
 export default tseslint.config(
   { ignores: ['**/dist/**', '**/.astro/**', 'node_modules/**', 'sources/**', 'docs/**', 'scripts/**', 'tmp*/**', '.dev/**'] },
   ...tseslint.configs.recommended,
+  ...astro.configs['flat/recommended'],
   { plugins: { import: importPlugin } },
   noPlatformInDomain,
   noPlatformInTokens,

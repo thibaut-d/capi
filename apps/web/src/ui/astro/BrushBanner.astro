@@ -1,0 +1,7 @@
+---
+// Titre de section « coup de pinceau » : fond rouge ou vert, police brush, texte du slot.
+type Props = { tone: 'red' | 'green' };
+const { tone } = Astro.props;
+---
+
+<h2 class={`brush-banner brush-banner--${tone}`}><slot /></h2>

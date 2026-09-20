@@ -1,0 +1,108 @@
+/* Polices locales (WOFF2, latin, OFL 1.1 — voir public/fonts/LICENSES.md). Familles = jetons @capi/tokens. */
+@font-face { font-family: 'Atkinson Hyperlegible'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/atkinson-hyperlegible-400.woff2') format('woff2'); }
+@font-face { font-family: 'Atkinson Hyperlegible'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/atkinson-hyperlegible-700.woff2') format('woff2'); }
+@font-face { font-family: 'Anton'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/anton-400.woff2') format('woff2'); }
+@font-face { font-family: 'Permanent Marker'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/permanent-marker-400.woff2') format('woff2'); }
+@font-face { font-family: 'Caveat'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/caveat-400-700.woff2') format('woff2'); }
+@font-face { font-family: 'Oswald'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/oswald-400-700.woff2') format('woff2'); }
+
+/* Base : une colonne, jamais deux. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--font-size-md);
+  line-height: 1.5; max-width: 40rem; margin: 0 auto; padding: var(--space-md);
+}
+img { max-width: 100%; height: auto; display: block; border-radius: var(--radius-md); }
+a { color: var(--color-brush-red); }
+p { margin: 0; }
+ul { margin: 0; padding: 0; list-style: none; }
+
+/* Texte : polices et tailles des jetons */
+.text-display { font-family: var(--font-display); font-size: var(--font-size-display); line-height: 1; text-transform: uppercase; letter-spacing: 0.01em; margin: 0; }
+.text-brush { font-family: var(--font-brush); font-size: var(--font-size-xl); line-height: 1.1; }
+.text-hand { font-family: var(--font-hand); font-size: var(--font-size-xl); line-height: 1.1; color: var(--color-ink); margin: var(--space-md) 0; }
+.text-kicker { font-family: var(--font-kicker); font-size: var(--font-size-sm); text-transform: uppercase; letter-spacing: 0.3em; color: var(--color-ink); }
+.text-title { font-family: var(--font-body); font-weight: 700; font-size: var(--font-size-lg); }
+.text-body { font-family: var(--font-body); font-size: var(--font-size-md); }
+.text-muted { font-family: var(--font-body); font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+
+/* Carte */
+.card { background: var(--color-surface); border-radius: var(--radius-md); box-shadow: var(--shadow-card); padding: var(--space-md); margin: var(--space-lg) 0; display: grid; gap: var(--space-sm); }
+
+/* En-tête de fiche */
+.page-header { display: grid; gap: var(--space-sm); margin-bottom: var(--space-lg); }
+.page-header__title { display: grid; }
+.page-header__accent { color: var(--color-brush-red); font-family: var(--font-brush); text-transform: none; }
+.page-header__figure { margin: var(--space-sm) 0 0; position: relative; }
+.page-header__credit { display: block; margin-top: var(--space-xs); text-align: right; }
+
+/* Bandeau brossé */
+.brush-banner {
+  display: inline-block; justify-self: start; font-family: var(--font-brush); font-size: var(--font-size-xl); line-height: 1.1; color: var(--color-surface);
+  padding: var(--space-xs) var(--space-md); border-radius: var(--radius-sm) var(--radius-md) var(--radius-sm) var(--radius-md); transform: rotate(-1.5deg); margin-bottom: var(--space-xs);
+  text-transform: uppercase;
+}
+.brush-banner--red { background: var(--color-brush-red); }
+.brush-banner--green { background: var(--color-leaf-green); }
+
+/* PICTO + MOT-CLÉ + VALEUR */
+.info-row { display: grid; grid-template-columns: 2rem 1fr auto; align-items: center; gap: var(--space-sm); font-size: var(--font-size-lg); }
+.info-row__label { font-weight: 700; }
+.info-row__value { font-family: var(--font-display); font-size: var(--font-size-value); line-height: 1; }
+
+/* Notes sur 5 */
+.rating-row { display: grid; grid-template-columns: 2rem 1fr auto auto; grid-template-areas: 'icon label dots value'; align-items: center; gap: var(--space-sm); font-size: var(--font-size-lg); }
+.rating-row__icon { grid-area: icon; }
+.rating-row__label { grid-area: label; font-weight: 700; }
+.rating-row__icons { grid-area: dots; display: inline-flex; }
+.rating-row__value { grid-area: value; }
+/* Téléphone : les pastilles passent sous le mot-clé, la valeur reste en bout de ligne. */
+@media (max-width: 30rem) {
+  .rating-row { grid-template-columns: 2rem 1fr auto; grid-template-areas: 'icon label value' '. dots value'; row-gap: 0; }
+}
+.rating-row__dot { width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--dot-fill); display: inline-block; margin-right: 4px; }
+.rating-row__value { font-family: var(--font-display); font-size: var(--font-size-value); line-height: 1; }
+
+/* Panneaux teintés (points forts / faibles) */
+.tinted-panel { border-radius: var(--radius-md); padding: var(--space-md); margin: var(--space-lg) 0; display: grid; gap: var(--space-sm); }
+.tinted-panel--green { background: color-mix(in srgb, var(--color-leaf-green) 12%, var(--color-surface)); }
+.tinted-panel--red { background: color-mix(in srgb, var(--color-brush-red) 10%, var(--color-surface)); }
+.tinted-panel__item { display: grid; grid-template-columns: 2rem 1fr; align-items: center; gap: var(--space-sm); font-size: var(--font-size-lg); font-weight: 700; }
+.tinted-panel__mark { width: 1.75rem; height: 1.75rem; border-radius: 50%; color: var(--color-surface); display: inline-grid; place-items: center; font-weight: 700; line-height: 1; }
+.tinted-panel__mark--check { background: var(--color-leaf-green); }
+.tinted-panel__mark--cross { background: var(--color-brush-red); }
+
+/* Points clés */
+.key-points { display: grid; gap: var(--space-sm); }
+.key-points__item { display: grid; grid-template-columns: 2rem 1fr auto; align-items: center; gap: var(--space-sm); font-size: var(--font-size-lg); }
+.key-points__value { font-family: var(--font-display); font-size: var(--font-size-value); line-height: 1; }
+
+/* Annotation manuscrite + flèche */
+.annotation { position: absolute; right: var(--space-sm); top: var(--space-sm); display: inline-grid; justify-items: end; gap: 0; font-family: var(--font-hand); font-size: var(--font-size-lg); line-height: 1; color: var(--color-ink); background: var(--color-surface); padding: var(--space-xs) var(--space-sm); border-radius: var(--radius-sm); transform: rotate(-4deg); max-width: 60%; }
+.annotation__arrow { width: 2.5rem; height: 1.5rem; }
+
+/* Pictogrammes : un mot-clé → un glyphe, jamais de texte lu par les lecteurs d'écran (aria-hidden posé par les composants). */
+.icon { display: inline-grid; place-items: center; width: 2rem; height: 2rem; font-size: 1.5rem; line-height: 1; }
+.icon::before { content: '•'; }
+.icon[data-icon='taste']::before { content: '❤️'; }
+.icon[data-icon='flame']::before { content: '🌶️'; }
+.icon[data-icon='clock']::before { content: '⚡'; }
+.icon[data-icon='leaf']::before { content: '🌱'; }
+.icon[data-icon='basket']::before { content: '🧺'; }
+.icon[data-icon='pot']::before { content: '🪴'; }
+.icon[data-icon='ruler']::before { content: '📏'; }
+.icon[data-icon='palette']::before { content: '🎨'; }
+.icon[data-icon='chef']::before { content: '🍴'; }
+.icon[data-icon='trophy']::before { content: '🏆'; }
+.icon[data-icon='hourglass']::before { content: '⏳'; }
+.icon[data-icon='sun']::before { content: '☀️'; }
+.icon[data-icon='scissors']::before { content: '✂️'; }
+.icon[data-icon='thermometer']::before { content: '🌡️'; }
+.icon[data-icon='droplet']::before { content: '💧'; }
+.icon[data-icon='book']::before { content: '📖'; }
+.icon[data-icon='pepper']::before { content: '🌶️'; }
+
+/* Listes de la page d'accueil */
+.link-list { display: grid; gap: var(--space-sm); }
+.link-list a { font-size: var(--font-size-lg); font-weight: 700; text-decoration: none; display: grid; grid-template-columns: 2rem 1fr; align-items: center; gap: var(--space-sm); color: var(--color-ink); }

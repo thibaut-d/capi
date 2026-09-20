@@ -1,0 +1,7 @@
+---
+type Variant = 'display' | 'brush' | 'hand' | 'kicker' | 'title' | 'body' | 'muted';
+type Props = { variant: Variant; as?: 'p' | 'span' | 'h1' | 'h2' | 'h3' | 'small' };
+const { variant, as: Tag = 'p' } = Astro.props;
+---
+
+<Tag class={`text-${variant}`}><slot /></Tag>
