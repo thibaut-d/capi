@@ -1,0 +1,48 @@
+---
+import { getCollection } from 'astro:content';
+import { pick, type Lang } from '@capi/content';
+import Base from '../../../../layouts/Base.astro';
+import Card from '../../../../ui/astro/Card.astro';
+import KeyPoints from '../../../../ui/astro/KeyPoints.astro';
+import PageHeader from '../../../../ui/astro/PageHeader.astro';
+import Text from '../../../../ui/astro/Text.astro';
+import TintedPanel from '../../../../ui/astro/TintedPanel.astro';
+import { t } from '../../../../i18n/ui';
+
+export async function getStaticPaths() {
+  const pages = await getCollection('pages');
+  return ['fr', 'en'].flatMap((lang) => pages.map((entry) => ({ params: { lang, id: entry.id }, props: { page: entry.data } })));
+}
+type Props = Awaited<ReturnType<typeof getStaticPaths>>[number]['props'];
+
+const { lang } = Astro.params as { lang: Lang };
+const { page } = Astro.props as Props;
+const T = t(lang);
+const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
+const planned = page.status === 'planned';
+---
+
+<Base lang={lang} title={p(page.title)} description={p(page.summary)} indexable={!planned}>
+  <PageHeader kicker={T('guide')} title={p(page.title)} subtitle={p(page.summary)} />
+  {planned ? (
+    <>
+      <p class="text-hand">{p(page.summary)}</p>
+      <span class="badge">{T('soon')}</span>
+    </>
+  ) : (
+    page.body.map((block) => (
+      <Card>
+        {block.kind === 'keyPoints' && (
+          <KeyPoints items={(block.items ?? []).map((item) => ({ icon: 'check', text: p(item) }))} />
+        )}
+        {block.kind === 'doDont' && (
+          <TintedPanel tone="green" mark="check" title={T('tips')} items={(block.items ?? []).map((item) => p(item))} />
+        )}
+        {(block.kind === 'text' || block.kind === 'callout') && block.text && <Text variant="body">{p(block.text)}</Text>}
+        {(block.kind === 'infoRow' || block.kind === 'stepFlow') && (
+          <KeyPoints items={(block.items ?? []).map((item) => ({ icon: 'arrow', text: p(item) }))} />
+        )}
+      </Card>
+    ))
+  )}
+</Base>

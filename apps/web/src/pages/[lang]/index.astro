@@ -22,6 +22,16 @@ const paths = await getCollection('paths');
   <header class="page-header">
     <Text variant="display" as="h1">{T('siteName')}</Text>
   </header>
+  <nav class="link-list">
+    <a href={getRelativeLocaleUrl(lang, 'guide')}>
+      <span class="icon" aria-hidden="true" data-icon="book"></span>
+      <span>{T('guide')}</span>
+    </a>
+    <a href={getRelativeLocaleUrl(lang, 'recherche')}>
+      <span class="icon" aria-hidden="true" data-icon="search"></span>
+      <span>{T('search')}</span>
+    </a>
+  </nav>
   <Card>
     <BrushBanner tone="red">{T('varieties')}</BrushBanner>
     <ul class="link-list">

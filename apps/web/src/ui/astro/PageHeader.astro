@@ -7,8 +7,8 @@ type Props = {
   title: string;
   titleAccent?: string; // mot du titre rendu en rouge brossé
   subtitle: string;
-  image: string;
-  imageAlt: string;
+  image?: string; // absente sur les pages sans illustration (guide, parcours)
+  imageAlt?: string;
   imageWidth?: number; // dimensions d'origine, pour réserver la place avant chargement
   imageHeight?: number;
   annotation?: string;
@@ -29,9 +29,11 @@ const after = accentIndex >= 0 && titleAccent ? title.slice(accentIndex + titleA
     {after && <span>{after}</span>}
   </h1>
   <Text variant="kicker" as="p">{subtitle}</Text>
-  <figure class="page-header__figure">
-    <img src={image} alt={imageAlt} width={imageWidth} height={imageHeight} fetchpriority="high" />
-    {annotation && <Annotation text={annotation} />}
-    {credit && <figcaption class="text-muted page-header__credit">{credit}</figcaption>}
-  </figure>
+  {image && (
+    <figure class="page-header__figure">
+      <img src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} fetchpriority="high" />
+      {annotation && <Annotation text={annotation} />}
+      {credit && <figcaption class="text-muted page-header__credit">{credit}</figcaption>}
+    </figure>
+  )}
 </header>

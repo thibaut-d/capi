@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content';
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { pick, type Lang } from '@capi/content';
+import Base from '../../../layouts/Base.astro';
+import Card from '../../../ui/astro/Card.astro';
+import Text from '../../../ui/astro/Text.astro';
+import { t } from '../../../i18n/ui';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
+}
+const { lang } = Astro.params as { lang: Lang };
+const T = t(lang);
+const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
+const paths = await getCollection('paths');
+---
+
+<Base lang={lang} title={T('paths')} description={T('paths')}>
+  <header class="page-header">
+    <Text variant="display" as="h1">{T('paths')}</Text>
+  </header>
+  <Card>
+    <ul class="link-list">
+      {paths.map((path) => (
+        <li>
+          <a href={getRelativeLocaleUrl(lang, `guide/${path.id}`)}>
+            <span class="icon" aria-hidden="true" data-icon="book"></span>
+            <span>{p(path.data.title)}</span>
+          </a>
+          <p class="text-body">{p(path.data.intro)}</p>
+        </li>
+      ))}
+    </ul>
+  </Card>
+</Base>

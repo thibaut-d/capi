@@ -103,7 +103,22 @@ ul { margin: 0; padding: 0; list-style: none; }
 .icon[data-icon='droplet']::before { content: '💧'; }
 .icon[data-icon='book']::before { content: '📖'; }
 .icon[data-icon='pepper']::before { content: '🌶️'; }
+.icon[data-icon='check']::before { content: '✓'; }
+.icon[data-icon='arrow']::before { content: '→'; }
+.icon[data-icon='search']::before { content: '🔎'; }
 
 /* Listes de la page d'accueil */
 .link-list { display: grid; gap: var(--space-sm); }
 .link-list a { font-size: var(--font-size-lg); font-weight: 700; text-decoration: none; display: grid; grid-template-columns: 2rem 1fr; align-items: center; gap: var(--space-sm); color: var(--color-ink); }
+
+/* Guide : étapes d'un parcours, grisées si planifiées */
+.step-list { display: grid; gap: var(--space-md); }
+.step-list__item[aria-disabled='true'] { opacity: 0.55; }
+.step-list__summary { margin-top: var(--space-xs); }
+
+/* Badge « bientôt » */
+.badge {
+  display: inline-block; margin-top: var(--space-xs); font-family: var(--font-kicker); font-size: var(--font-size-xs);
+  text-transform: uppercase; letter-spacing: 0.2em; color: var(--color-ink-muted);
+  background: color-mix(in srgb, var(--color-ink) 8%, var(--color-surface)); padding: 2px var(--space-xs); border-radius: var(--radius-sm);
+}

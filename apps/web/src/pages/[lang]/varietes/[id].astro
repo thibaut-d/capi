@@ -41,7 +41,7 @@ const range = ([a, b]: readonly [number, number]) => `${a}–${b}`;
 const score = (key: string) => v.scores[key as keyof typeof v.scores];
 ---
 
-<Base lang={lang} title={name} description={p(v.subtitle)}>
+<Base lang={lang} title={name} description={p(v.subtitle)} indexable>
   <PageHeader
     kicker={`Capsicum ${v.identity.species}`}
     title={name}

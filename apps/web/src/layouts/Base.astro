@@ -4,8 +4,8 @@ import type { Lang } from '@capi/content';
 import '@capi/tokens/tokens.css';
 import '../styles/global.css';
 
-type Props = { lang: Lang; title: string; description: string };
-const { lang, title, description } = Astro.props;
+type Props = { lang: Lang; title: string; description: string; indexable?: boolean };
+const { lang, title, description, indexable = false } = Astro.props;
 const locales = ['fr', 'en'] as const;
 // Chemin courant sans le préfixe de langue, pour pointer vers la même page dans chaque locale.
 const path = Astro.url.pathname.replace(new RegExp(`^/${lang}(?=/|$)`), '');
@@ -25,7 +25,7 @@ const preloaded = ['atkinson-hyperlegible-400', 'anton-400', 'permanent-marker-4
     {preloaded.map((f) => <link rel="preload" as="font" type="font/woff2" crossorigin href={`/fonts/${f}.woff2`} />)}
   </head>
   <body>
-    <main>
+    <main data-pagefind-body={indexable ? true : undefined}>
       <slot />
     </main>
   </body>

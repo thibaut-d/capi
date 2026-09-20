@@ -1,0 +1,19 @@
+---
+// Liste ordonnée des pages d'un parcours : titre + microphrase, lien seulement si publiée,
+// badge « bientôt » sinon. Props only — pas d'accès au contenu ni à ui.ts.
+type Step = { id: string; title: string; summary: string; planned: boolean; href: string };
+type Props = { steps: Step[]; soonLabel: string };
+const { steps, soonLabel } = Astro.props;
+---
+
+<ol class="step-list">
+  {steps.map((step) => (
+    <li class="step-list__item" aria-disabled={step.planned ? 'true' : undefined}>
+      {step.planned
+        ? <span class="text-title">{step.title}</span>
+        : <a class="text-title" href={step.href}>{step.title}</a>}
+      <p class="text-body step-list__summary">{step.summary}</p>
+      {step.planned && <span class="badge">{soonLabel}</span>}
+    </li>
+  ))}
+</ol>

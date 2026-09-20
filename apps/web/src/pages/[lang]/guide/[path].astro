@@ -1,0 +1,34 @@
+---
+import { getCollection } from 'astro:content';
+import { pick, type Lang } from '@capi/content';
+import Base from '../../../layouts/Base.astro';
+import PageHeader from '../../../ui/astro/PageHeader.astro';
+import StepList from '../../../ui/astro/StepList.astro';
+import { t } from '../../../i18n/ui';
+
+export async function getStaticPaths() {
+  const paths = await getCollection('paths');
+  return ['fr', 'en'].flatMap((lang) => paths.map((entry) => ({ params: { lang, path: entry.id }, props: { path: entry.data } })));
+}
+type Props = Awaited<ReturnType<typeof getStaticPaths>>[number]['props'];
+
+const { lang } = Astro.params as { lang: Lang };
+const { path } = Astro.props as Props;
+const T = t(lang);
+const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
+const pages = await getCollection('pages');
+const steps = path.pages
+  .map((id) => pages.find((entry) => entry.id === id)!.data)
+  .map((page) => ({
+    id: page.id,
+    title: p(page.title),
+    summary: p(page.summary),
+    planned: page.status === 'planned',
+    href: `/${lang}/guide/page/${page.id}`,
+  }));
+---
+
+<Base lang={lang} title={p(path.title)} description={p(path.intro)} indexable>
+  <PageHeader kicker={T('guide')} title={p(path.title)} subtitle={p(path.intro)} />
+  <StepList steps={steps} soonLabel={T('soon')} />
+</Base>
