@@ -5,6 +5,8 @@
   "type": "module",
   "exports": {
     ".": "./src/index.ts",
+    "./schemas": "./schemas/index.ts",
+    "./index-light": "./src/index-light.ts",
     "./*": "./src/*.ts"
   },
   "scripts": {

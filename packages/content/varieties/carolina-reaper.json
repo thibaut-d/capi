@@ -1,0 +1,96 @@
+{
+  "id": "carolina-reaper",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "level": 2,
+
+  "name": { "fr": "Carolina Reaper" },
+  "subtitle": { "fr": "Le piment légendaire" },
+  "tagline": { "fr": "Petit fruit, énorme sensation !" },
+  "images": {
+    "hero": "carolina-reaper/hero.webp",
+    "plant": "carolina-reaper/plant.webp",
+    "fruit": "carolina-reaper/fruit.webp",
+    "fruitCut": "carolina-reaper/fruit-cut.webp",
+    "flower": "carolina-reaper/flower.webp",
+    "potScale": null,
+    "seedling": null
+  },
+  "annotations": [{ "image": "hero", "text": { "fr": "Une forme unique !" } }],
+  "highlights": [{ "icon": "trophy", "text": { "fr": "Ancien record du monde" }, "value": "1,6 M SHU" }],
+  "aliases": ["HP22B", "Reaper"],
+  "related": ["7-pot-primo", "trinidad-moruga-scorpion", "pepper-x"],
+
+  "scores": {
+    "taste": { "score": 3, "label": { "fr": "Bon" }, "why": { "fr": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)" }, "grade": "C", "caveat": { "fr": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation" }, "estimated": false },
+    "heat": { "score": 5, "label": { "fr": "Extrême" }, "why": { "fr": "1,4–2,2 M SHU mesurés (Winthrop 2013)" }, "grade": "A", "caveat": null, "estimated": false },
+    "earliness": { "score": 2, "label": { "fr": "Cycle long" }, "why": { "fr": "Non mesuré pour cette variété : valeur de référence pour un chinense à gros fruits, cycle long" }, "grade": "B", "caveat": null, "estimated": true },
+    "ease": { "score": 2, "label": { "fr": "Délicat" }, "why": { "fr": "2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Chili-Pepper.de (forum), Hot-Pain.de (forum)) −1" }, "grade": "B", "caveat": { "fr": "ce qui peut mal tourner : Mark (flop 2019) : Ertrag dieses Jahr ziemlich schlecht / torky (flop) : mieser Ertrag … sehr viel Platzbedarf" }, "estimated": false },
+    "productivity": { "score": 2, "label": { "fr": "Peu productif" }, "why": { "fr": "2 — Peu productif · tendance « peu productif » (Chili-Pepper.de (forum), Hot-Pain.de (forum))" }, "grade": "C", "caveat": { "fr": "aucun comptage, seulement une tendance" }, "estimated": false },
+    "smallContainer": { "score": 3, "label": { "fr": "Pot moyen ~" }, "why": { "fr": "3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (chinense, fruits medium)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété" }, "estimated": false },
+    "pruning": { "score": 3, "label": { "fr": "Tolère la coupe ~" }, "why": { "fr": "3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits medium)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété" }, "estimated": false }
+  },
+
+  "plant": {
+    "heightCm": { "range": [60, 100], "note": { "fr": "Compact possible avec taille" } },
+    "widthCm": { "range": [40, 70] },
+    "habit": { "text": { "fr": "Buisson étalé" }, "tag": "bushy" },
+    "decorative": { "score": 4, "label": { "fr": "Fruits spectaculaires" } }
+  },
+
+  "fruit": {
+    "color": { "text": { "fr": "Rouge vif" }, "tags": ["red"], "sequence": ["green", "red"] },
+    "sizeCm": { "text": { "fr": "2 – 5 cm" }, "range": [2, 5] },
+    "shape": { "text": { "fr": "Bosselé, queue de scorpion" }, "tags": ["wrinkled", "scorpionTail"] }
+  },
+
+  "taste": {
+    "aromas": { "text": { "fr": "Fruité • sucré • fumé" }, "tags": ["fruity", "sweet", "smoky"] },
+    "sensation": { "text": { "fr": "Extrême • durable" } },
+    "uses": { "text": { "fr": "Sauces, poudre, huile" }, "tags": ["sauce", "powder", "oil"] }
+  },
+
+  "traits": {
+    "lightNeed": { "level": "high", "ppfdMin": 400, "why": { "fr": "Besoin de lumière intense pour grossir ses fruits et développer son piquant" } },
+    "coldTolerance": { "level": "low", "minNightC": 12, "why": { "fr": "Craint les nuits fraîches, originaire d'un climat chaud et humide" } },
+    "frostTolerance": { "level": "none", "minC": 2 },
+    "heatTolerance": { "level": "medium", "maxDayC": 35 },
+    "shortSeason": { "level": "low" },
+    "maturationDays": { "range": [100, 120], "from": "transplant" },
+    "rootVolume": { "level": "high" },
+    "potMinL": { "value": 5 },
+    "potRecommendedL": { "range": [10, 15] },
+    "pruningTolerance": { "level": "high", "note": { "fr": "Accepte bien la taille, repousse plus lentement qu'un annuum" } },
+    "droughtTolerance": { "level": "low" },
+    "lateSeason": { "level": "medium" },
+    "perennial": { "value": true }
+  },
+  "estimated": ["potMinL", "potRecommendedL", "lightNeed.ppfdMin"],
+
+  "strengths": [{ "icon": "trophy", "text": { "fr": "Piquant exceptionnel" } }],
+  "weaknesses": [{ "icon": "hourglass", "text": { "fr": "Cycle long" } }],
+
+  "tips": [
+    { "icon": "sun", "text": { "fr": "Démarre tôt, huit semaines avant la plantation" } },
+    { "icon": "scissors", "text": { "fr": "Pince pour rester compact" } },
+    { "icon": "thermometer", "text": { "fr": "Maintiens 25 °C au sol pour une germination régulière" } },
+    { "icon": "droplet", "text": { "fr": "Arrose modérément : n'aime pas les excès d'eau" } }
+  ],
+
+  "identity": {
+    "origin": { "fr": "Fort Mill, Caroline du Sud" },
+    "breeder": { "fr": "Ed Currie (PuckerButt Pepper Company)" },
+    "species": "chinense",
+    "selectedAt": { "breederId": "puckerbutt", "refCity": "Rock Hill", "zone": 2, "environment": "mixed" }
+  },
+  "closing": { "fr": "Plus qu'un piment, une légende !" },
+  "summary": { "fr": "Le piment le plus célèbre au monde pour son piquant extrême, difficile à cultiver mais spectaculaire en pot ou en pleine terre." },
+
+  "sources": [
+    { "title": "Carolina Reaper (Wikipédia, anglais)", "url": "https://en.wikipedia.org/wiki/Carolina_Reaper", "supports": ["scores.heat", "scores.taste"] },
+    { "title": "File:Carolina_Reaper_pepper_pods.jpg (Wikimedia Commons)", "url": "https://commons.wikimedia.org/wiki/File:Carolina_Reaper_pepper_pods.jpg", "supports": ["images"] },
+    { "title": "2018: Welche Sorten waren top und welche ein Flop? (Chili-Pepper.de)", "url": "https://chili-pepper.de/threads/2018-welche-sorten-waren-top-und-welche-ein-flop.783/", "supports": ["scores.productivity"] },
+    { "title": "Entdeckung des Jahres / Flop des Jahres 2019 (Hot-Pain.de)", "url": "https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/", "supports": ["scores.ease", "scores.productivity"] }
+  ]
+}

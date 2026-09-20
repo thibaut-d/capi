@@ -1,0 +1,12 @@
+import { z } from 'zod';
+export const LANGS = ['fr', 'en', 'de', 'es', 'it'] as const;
+export type Lang = (typeof LANGS)[number];
+export const localizedText = z.object({ fr: z.string().min(1), en: z.string().optional(), de: z.string().optional(), es: z.string().optional(), it: z.string().optional() });
+export type LocalizedText = z.infer<typeof localizedText>;
+export const id = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'identifiant en kebab-case');
+export const score = z.number().min(1).max(5).refine((v) => Number.isInteger(v * 2), 'pas de 0,5');
+export const range = z.tuple([z.number(), z.number()]).refine(([a, b]) => a <= b, 'min ≤ max');
+export const grade = z.enum(['A', 'B', 'C', 'D', 'E']);
+export const access = z.enum(['free', 'premium']);
+export const level = z.union([z.literal(1), z.literal(2), z.literal(3)]);
+export const crop = z.literal('chili'); // élargi quand une seconde culture arrive (spec § 4.6)
