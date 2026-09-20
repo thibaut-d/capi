@@ -25,3 +25,9 @@ dans `../sources.md`. *Capsicum chinense*, fort.
 - [File:Cumaris.jpg](https://commons.wikimedia.org/wiki/File:Cumaris.jpg) — Divinomar Severino (2016)
   · **Licence : CC BY-SA 4.0** — mais légende « Foto da Internet » : provenance douteuse, **ne pas utiliser**.
 - Pas d'autre photo libre identifiée (2026-09-19) — à produire par Codex.
+
+## Axe « réputation gustative » (2026-09-20)
+
+Score dérivé **3 C — Bon** : un cultivateur indépendant la cite parmi ses préférées de la saison, mais sans décrire son goût. Un avis précis et une deuxième source indépendante restent à trouver.
+
+- [Little bit of harvest… half the garden](https://www.reddit.com/r/PepperLovers/comments/cy66xb/little_bit_of_harvest_half_the_garden/) — Reddit r/PepperLovers, anglais, fil de forum (inspiration seule), ouvert le 2026-09-20 : Jayrseyshore_Peppers montre une récolte issue d'environ cent plants et cite Cumari do Pará parmi ses deux variétés préférées de la saison ; avis positif mais sans descripteur ni forme dégustée.

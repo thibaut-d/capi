@@ -20,4 +20,4 @@ Ce qu'on retient : Le chinense doux préféré de Fatalii : chair épaisse, jute
 
 ## Axe « réputation gustative » (2026-09-19)
 
-Score dérivé **2 D** : seul Fatalii (vendeur-obtenteur, variété « still in development ») en parle ; aucune source indépendante trouvée le 2026-09-19 (recherche « Habanero Mellow » : que la fiche Fatalii et une marque de sauce homonyme). La fiche brouillon la classe #1 en goût ; le catalogue ne pourra afficher que « Correct — seuls des semenciers en parlent » tant qu'un cultivateur ou un site indépendant ne l'a pas goûtée.
+Score dérivé **2 D** : seul Fatalii (vendeur-obtenteur, variété « still in development ») en parle ; aucune source indépendante trouvée les 2026-09-19 et 2026-09-20. Les recherches Reddit sur « Habanero Mellow », « Mellow Habanero » et Fatalii renvoient surtout à une marque japonaise de sauce homonyme, sans lien démontré avec ce cultivar : ces résultats ont été écartés. La fiche brouillon la classe #1 en goût ; le catalogue ne pourra afficher que « Correct — seuls des semenciers en parlent » tant qu'un cultivateur ou un site indépendant ne l'a pas goûtée.

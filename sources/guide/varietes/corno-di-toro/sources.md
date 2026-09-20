@@ -47,6 +47,7 @@ Ce qu'on retient : La corne de taureau italienne : fruits de 20-25 cm, chair ép
 
 ## Axe « réputation gustative » (2026-09-19)
 
-Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé **2 B — Correct** par `scripts/build-taste-scores.mjs`. Deux éditeurs indépendants sont positifs, mais l'avis négatif précis du fil Hot-Pain retire un point.
 - [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : trekkinggips le met dans son top 10 (« Corno di Torro »).
 - [Corno di Toro Giallo](https://chiliforum.hot-pain.de/threads/corno-di-toro-giallo.29009/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Bhut-Head « sehr angenehmes, süßes Paprikaaroma … aromatisch und süß » ; KorTex, négatif « flach-herber Geschmack … fadem bis hin zu muffigem Geschmack » — avis partagés dans le même fil.
+- [Favorite peppers you've had / grown](https://www.reddit.com/r/HotPeppers/comments/1sr93gu/favorite_peppers_youve_had_grown/) — Reddit r/HotPeppers, anglais, fil de forum (inspiration seule), ouvert le 2026-09-20 : slutmachine666 dit avoir cultivé et apprécié quelques Corno di Toro, mais nettement moins que Lipstick ; avis positif comparatif, forme non précisée.
