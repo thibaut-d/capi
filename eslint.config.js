@@ -8,6 +8,13 @@ const noPlatformInDomain = {
     'no-restricted-globals': ['error', 'window', 'document', 'navigator', 'localStorage', 'indexedDB'],
   },
 };
+const noPlatformInTokens = {
+  files: ['packages/tokens/**/*.ts'],
+  rules: {
+    'no-restricted-imports': ['error', { paths: ['react', 'react-dom', 'react-native', 'astro', 'dexie'], patterns: ['expo*'] }],
+    'no-restricted-globals': ['error', 'window', 'document', 'navigator'],
+  },
+};
 const contentIsData = {
   files: ['apps/**/*.{ts,tsx,astro}', 'packages/domain/**/*.ts'],
   rules: {
@@ -30,6 +37,7 @@ export default tseslint.config(
   ...tseslint.configs.recommended,
   { plugins: { import: importPlugin } },
   noPlatformInDomain,
+  noPlatformInTokens,
   contentIsData,
   // noHardcodedStrings,
 );
