@@ -1,5 +1,5 @@
 # Déploiement de la PWA sur Cloudflare Workers, en assets statiques (ADR 0006).
-# Le propriétaire fait `wrangler login` puis `pnpm deploy` une fois ; ensuite le job `deploy` de la CI
+# Le propriétaire fait `wrangler login` puis `pnpm run deploy` une fois ; ensuite le job `deploy` de la CI
 # (secret CLOUDFLARE_API_TOKEN) déploie chaque push sur main. Aucun identifiant de compte ici.
 name = "capi"
 compatibility_date = "2026-09-01"

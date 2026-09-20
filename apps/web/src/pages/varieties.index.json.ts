@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
-import { buildVarietyIndex } from '@capi/content/index-light';
+import { buildVarietyIndex } from '@capi/content';
 
 // Index léger des variétés, figé au build : le service worker le pré-cache et l'app hors ligne
 // s'appuie dessus pour lister les variétés sans le reste du contenu éditorial.

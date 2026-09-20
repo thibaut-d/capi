@@ -45,8 +45,11 @@ jobs:
         with: { node-version: 22, cache: pnpm }
       - run: pnpm install --frozen-lockfile
         if: env.HAS_CF_TOKEN == 'true'
+      # SITE : variable de dépôt GitHub (URL publique, hreflang et sitemap) ; vide → valeur d'attente d'astro.config.mjs.
       - run: pnpm --filter web build
         if: env.HAS_CF_TOKEN == 'true'
+        env:
+          SITE: ${{ vars.SITE }}
       - uses: cloudflare/wrangler-action@v3
         if: env.HAS_CF_TOKEN == 'true'
         with:

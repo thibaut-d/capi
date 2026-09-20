@@ -5,7 +5,9 @@ import sitemap from '@astrojs/sitemap';
 import pagefind from 'astro-pagefind';
 import AstroPWA from '@vite-pwa/astro';
 
-const site = 'https://capi.example'; // remplacé par le domaine quand il existe
+// URL publique du site (hreflang, sitemap, canoniques). En CI, la variable de dépôt GitHub `SITE`
+// (`https://<nom>.workers.dev` ou le domaine) la fournit ; vide ou absente → valeur d'attente.
+const site = process.env.SITE || 'https://capi.example';
 
 export default defineConfig({
   site,
@@ -49,6 +51,7 @@ export default defineConfig({
           'pagefind/**',
           'fonts/*.woff2',
           'varieties.index.json',
+          'app/models.json',
           '_astro/*.{js,css}',
         ],
         runtimeCaching: [

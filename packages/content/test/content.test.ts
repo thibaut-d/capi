@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { varietySchema } from '../schemas/variety';
-import { loadContent, getVariety, pick } from '../src/index';
-import { buildVarietyIndex } from '../src/index-light';
+import { pick, buildVarietyIndex } from '../src/index';
+import { loadContent, getVariety } from '../src/node';
 
 describe('contenu', () => {
   it('refuse une fiche sans fr ni id', () => {

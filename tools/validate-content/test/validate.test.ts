@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '@capi/content';
+import { loadContent } from '@capi/content/node';
 import { validateContent } from '../src/validate';
 
 const ok = { imageExists: () => true };

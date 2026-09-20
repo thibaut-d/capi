@@ -100,9 +100,11 @@ de chaque paquet ; une violation fait échouer le gate.
 
 1. **`packages/domain` n'importe rien de React, du DOM, d'Astro, de Dexie ni d'Expo.** Tout ce qui
    décide (verdict, dérivation, format d'archive) est là, testé en Vitest pur.
-2. **`packages/content` est de la donnée.** Le code passe par `content/src/index.ts` (tout, validé)
-   ou `content/src/index-light.ts` (index léger) ; les pages Astro passent par les collections
-   déclarées dans `apps/web/src/content.config.ts` sur les mêmes schémas Zod.
+2. **`packages/content` est de la donnée.** Le code lit `packages/content` par `@capi/content`
+   (entrée navigateur : `pick`, `LANGS`, types, index léger) et `@capi/content/node` (chargeur
+   fichiers, outils et tests) ; les pages Astro par les collections déclarées dans
+   `apps/web/src/content.config.ts` sur les mêmes schémas Zod. `apps/web` n'importe jamais
+   l'entrée `node`.
 3. **`packages/tokens` ne connaît aucune plateforme** : des valeurs, rendues en CSS par `apps/web`
    (`packages/tokens/dist/tokens.css`).
 4. **Les apps implémentent les interfaces de `domain/repo`** (`DexieSetupRepo` sur le web) et ne

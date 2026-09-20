@@ -60,12 +60,18 @@ capi/
 
 `main` se déploie sur Cloudflare Workers en assets statiques (`wrangler.toml`, ADR 0006).
 
-- Une fois, par le propriétaire : `pnpm exec wrangler login` puis `pnpm deploy` (construit le site et
-  publie sur l'URL `*.workers.dev`).
+- Une fois, par le propriétaire : `pnpm exec wrangler login` puis `pnpm run deploy` (construit le
+  site et publie sur l'URL `*.workers.dev` ; `run` est obligatoire, `pnpm deploy` seul est une
+  commande interne de pnpm).
 - Ensuite, le job `deploy` de la CI publie chaque push sur `main`, après le gate. Il a besoin du
   secret GitHub `CLOUDFLARE_API_TOKEN` (jeton « Edit Cloudflare Workers ») ; tant que le secret
   n'existe pas, ce job est sauté (toutes ses étapes passent en *skipped*, le job reste vert) et
   seul le gate compte.
+- URL publique : le propriétaire renseigne la variable de dépôt GitHub `SITE` (Settings → Secrets
+  and variables → Actions → Variables) avec l'URL réelle — `https://<nom>.workers.dev` ou le
+  domaine — pour que `hreflang`, canoniques et sitemap pointent vers le vrai site ; en local,
+  `SITE=https://… pnpm --filter web build` fait de même. Sans elle, `astro.config.mjs` retombe sur
+  `https://capi.example`.
 
 ## Licences
 
