@@ -114,3 +114,39 @@ Publications remontées par le propriétaire ; DOI résolus via CrossRef, notice
   · Droits : **inspiration seule** (© Khang Starr)
   · Pages : « Hydroponie dans une bouteille recyclée », « Kratky », « Bouturer un piment dans l'eau »
   · Ce qu'on y prend : l'hydro « avec des objets du quotidien » pour débutants ; à recouper, peu de mesures.
+
+## Bibliographie maîtresse, lot 5 — germination, eau, hydroponie (2026-09-20)
+
+Recherche directe PubMed + Crossref ; DOI résolus, résumés lus (Crossref, Semantic Scholar, éditeur) ; « résumé non lu » quand l'éditeur ferme aux robots.
+
+- [Tadesse, Nichols & Fisher 1999 — Nutrient conductivity effects on sweet pepper plants grown using a nutrient film technique](https://doi.org/10.1080/01140671.1999.9514102) — *New Zealand Journal of Crop and Horticultural Science* 27:239-247, Massey, anglais, étude ★★★
+  · Droits : © Taylor & Francis — **inspiration seule** (résumé libre)
+  · Pages : « EC en hydroponie », « EC trop élevée », « NFT », « Pourriture apicale »
+  · Ce qu'on y prend : NFT à EC **2, 4, 6, 8 et 10 mS/cm** (KCl ajouté) : plus l'EC monte, plus la pourriture apicale augmente, par blocage de l'absorption du Ca et accumulation de K et Mg dans le fruit ; un supplément de Ca à EC 10 réduit la BER. Règle : EC haute = BER, surtout pendant la croissance rapide du fruit.
+- [Ding et al. 2022 — Nutrient concentrations induced abiotic stresses to sweet pepper seedlings in hydroponic culture](https://doi.org/10.3390/plants11081098) — *Plants* 11:1098, Shanghai AAS, anglais, étude ★★★
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « EC en hydroponie », « EC trop basse », « EC trop élevée »
+  · Ce qu'on y prend : six EC sur jeunes plants : trop bas **et** trop haut réduisent hauteur, tige, poids sec et photosynthèse, avec montée du MDA et des enzymes antioxydantes ; l'excès nuit plus que le manque ; à forte EC l'activité racinaire chute et les minéraux n'augmentent plus. Une courbe en cloche, à dessiner.
+- [Roosta 2024 — The responses of pepper plants to nitrogen form and dissolved oxygen concentration of nutrient solution in hydroponics](https://doi.org/10.1186/s12870-024-04943-7) — *BMC Plant Biology* 24:281, Arak (Iran), anglais, étude ★★★
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Oxygénation de la solution », « DWC », « Kratky », « Solution nutritive »
+  · Ce qu'on y prend : oxygène dissous de **1,8 à 5,3 mg/L** × forme d'azote : l'ammonium réduit racines et pousses dès que l'oxygène manque ; avec du nitrate, le plus haut niveau d'oxygène augmente nettement la croissance racinaire. Règle : en DWC, bulleur + nitrate ; l'ammonium ne pardonne pas l'hypoxie.
+- [Roosta, Azizabadi & Mirdehghan 2026 — Response of three bell pepper cultivars to different nutrient solutions in NFT](https://doi.org/10.1038/s41598-026-59562-z) — *Scientific Reports* 16:28831, Arak, anglais, étude ★★
+  · Droits : **réutilisable** (CC BY-NC-ND 4.0)
+  · Pages : « Solution nutritive », « Préparer une solution nutritive », « NFT »
+  · Ce qu'on y prend : Hoagland vs solution néerlandaise vs solution USDA sur trois cultivars : l'interaction variété × solution est forte (Aranko +82 % de fruits avec l'USDA) — il n'y a pas *une* bonne recette, il y a une recette par variété.
+- [Ropokis et al. 2019 — Effects of temperature and grafting on yield, nutrient uptake, and water use efficiency of a hydroponic sweet pepper crop](https://doi.org/10.3390/agronomy9020110) — *Agronomy* 9:110, Athènes (Savvas), anglais, étude ★★★
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Température de la solution », « Greffer un piment : pourquoi et quand », « Stress dû au froid »
+  · Ce qu'on y prend : serre froide d'hiver : rendement **−50 %** (Sammy) et −33 % (Orangery) quelle que soit la greffe ; greffer sur Robusto ou Terrano rend +34-39 % par plus de fruits ; le froid dégrade aussi l'efficience de l'eau. Confirme Ropokis 2018 (concentrations d'absorption) et donne le coût du froid.
+- [Sheibanirad, Haghighi & Pessarakli 2023 — The effect of root zone temperature at low nitrogen level of nutrient solution on sweet pepper](https://doi.org/10.1080/01904167.2023.2220725) — *Journal of Plant Nutrition* 46:3983-4000, Isfahan, anglais, étude ★★
+  · Droits : © Taylor & Francis — **inspiration seule** (résumé lu via Semantic Scholar)
+  · Pages : « Température de la solution », « Température du sol »
+  · Ce qu'on y prend : racines à **15, 25 ou 35 °C** × azote 50-100 % : les jeunes plants souffrent surtout à 35 °C (croissance, photosynthèse), et le manque d'azote aggrave le froid à 15 °C ; 25 °C est l'optimum. Chiffre pour la page : solution entre 20 et 25 °C, jamais 35.
+- [Aji, Hatou & Morimoto 2020 — Modeling the dynamic response of plant growth to root zone temperature in hydroponic chili pepper](https://doi.org/10.3390/agriculture10060234) — *Agriculture* 10:234, Ehime (Japon), anglais, étude ★★
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Température de la solution »
+  · Ce qu'on y prend : croissance du piment mesurée en continu (cellule de charge) 60 jours sous différentes températures racinaires : la réponse est dynamique et modélisable — utile pour dire que la racine « sent » la température de la solution jour après jour.
+
+Déjà cités : Ropokis 2018 et 2021 (absorption, Ca de l'eau), Tuckeldoe 2023, Qaryouti 2023, Wamser 2017. Manque : pH optimal mesuré sur piment en hydroponie (les études sont sur basilic et laitue — Gillespie 2020, HortScience, pH 5,5-6,5 et *Pythium* sous 5) ; à traiter en portée ★.
+

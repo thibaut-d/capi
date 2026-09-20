@@ -77,3 +77,39 @@ Publications remontées par le propriétaire ; DOI résolus via CrossRef, notice
   · Droits : © Elsevier — **inspiration seule** (titre confirmé via CrossRef ; texte non relu)
   · Attention : la note du propriétaire annonçait « priming KNO₃ » ; le titre réel porte sur l'**acide 5-aminolévulinique (ALA)** en priming à basse température (15 °C). Le priming au KNO₃ du piment est documenté ailleurs (voir les études CC BY déjà citées dans ce domaine) — ne pas attribuer le KNO₃ à cette référence.
 - González et al. — température, GA₃ et lumière (4 à 35 °C, optimum 25-30 °C) : référence secondaire signalée par le propriétaire via eurekamag.com, qui bloque les robots (403) — **non vérifiée, non citée** tant que l'article original n'est pas retrouvé.
+
+## Bibliographie maîtresse, lot 5 — germination, eau, hydroponie (2026-09-20)
+
+Recherche directe PubMed + Crossref ; DOI résolus, résumés lus (Crossref, Semantic Scholar, éditeur) ; « résumé non lu » quand l'éditeur ferme aux robots.
+
+- [Demir et al. 2008 — Mean germination time of pepper seed lots predicts size and uniformity of seedlings](https://doi.org/10.15258/sst.2008.36.1.02) — *Seed Science and Technology* 36:21-30, Ankara, anglais, étude (70 citations) ★★★
+  · Droits : © ISTA — **inspiration seule** (résumé non lu : DOI résolu, notice Crossref)
+  · Pages : « Combien de temps pour germer ? », « Tester la viabilité d'un lot », « Germination trop lente »
+  · Ce qu'on y prend : le **temps moyen de germination** d'un lot prédit la taille et l'homogénéité des plants en mottes : un lot lent donne des plants petits et inégaux même s'il finit par lever. Règle : noter le jour de levée, pas seulement le pourcentage.
+- [Sallaku, Vuksani & Balliu 2020 — Seed germination and initial growth of pepper seedlings is influenced by environment temperature and priming method](https://doi.org/10.5296/jas.v8i4.17831) — *Journal of Agricultural Studies* 8(4), Tirana, anglais, étude ★★
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Température de germination », « Hydropriming », « Priming commercial »
+  · Ce qu'on y prend : à 18 °C contre 24 °C : l'**hydropriming (eau seule) n'apporte rien**, l'osmopriming au PEG (−0,15 MPa suffit) accélère la germination et la croissance surtout à température sous-optimale ; 48 h d'imbibition suffisent, 72 h n'ajoutent rien.
+- [Sundstrom & Edwards 1989 — Pepper seed respiration, germination, and seedling development following seed priming](https://doi.org/10.21273/hortsci.24.2.343) — *HortScience* 24:343-345, Louisiane, anglais, étude ★★★
+  · Droits : **réutilisable** (CC BY-NC-ND 4.0)
+  · Pages : « KNO₃ et germination », « Protocole KNO₃ : bain et cubes »
+  · Ce qu'on y prend : priming 144 h en KNO₃ 3 % aéré à 25 °C : jalapeño (*annuum*) germe **plus vite** (pas plus), hypocotyle en avance à 7 et 14 j ; tabasco (*frutescens*) germe plus et plus vite mais sa respiration est déprimée et le gain disparaît au champ. Règle : le KNO₃ accélère, il ne sauve pas un lot ; et *frutescens* ne réagit pas comme *annuum*.
+- [Gammoudi, Nagaz & Ferchichi 2021 — Hydrotime analysis of H₂O₂-priming and germination rate of *C. annuum* under NaCl and PEG stress](https://doi.org/10.1016/j.plaphy.2021.09.025) — *Plant Physiology and Biochemistry* 167:990-998, Médenine (Tunisie), anglais, étude ★★
+  · Droits : © Elsevier — **inspiration seule** (résumé lu via Semantic Scholar)
+  · Pages : « Eau oxygénée (H₂O₂) et germination », « Trempage des graines »
+  · Ce qu'on y prend : H₂O₂ à **1 ou 10 mM pendant 24 h à 25 °C** : germination plus rapide et plus homogène (constante d'hydrotemps plus basse, écart-type réduit), meilleure tolérance au sel ; pas d'effet sur le seuil hydrique sous PEG. La dose et la durée qui manquaient à la page H₂O₂.
+- [Zaghdoud et al. 2023 — Red LED light improves pepper seed radicle emergence and growth](https://doi.org/10.3390/ijms24054779) — *International Journal of Molecular Sciences* 24:4779, Carthagène, anglais, étude ★★★
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Lumière et germination », « Première lumière »
+  · Ce qu'on y prend : la LED rouge pendant la phase de sortie de la radicule accélère l'absorption d'eau (aquaporines PIP2) et la germination — la lumière n'est pas nécessaire au piment pour germer, mais le rouge ne nuit pas et hâte la radicule.
+- [Barchenger & Bosland 2016 — Exogenous applications of capsaicin inhibits seed germination of *C. annuum*](https://doi.org/10.1016/j.scienta.2016.03.009) — *Scientia Horticulturae* 203:29-31, NMSU, anglais, étude ★★★
+  · Droits : **réutilisable** (CC BY-NC-ND 4.0, texte intégral libre)
+  · Pages : « Pourquoi une graine ne germe pas ? », « Germination trop lente », « Extraire les graines »
+  · Ce qu'on y prend : 500 et 1 500 ppm de capsaïcine sur deux variétés douces : germination **réduite et retardée** — la capsaïcine du placenta explique sans doute la lenteur de certains piments forts. Règle pratique : bien séparer et rincer les graines des super-hots.
+- [Pola, Photchanachai & Sangsawad 2025 — Chemical composition and biochemical changes during fruit development on seed quality in hot chili](https://doi.org/10.1021/acsomega.5c05947) — *ACS Omega* 11:562-571, KMUTT (Thaïlande), anglais, étude ★★
+  · Droits : **réutilisable** (CC BY-NC-ND 4.0)
+  · Pages : « Choisir les fruits porte-graines », « Tester la viabilité d'un lot »
+  · Ce qu'on y prend : graines récoltées à 35, 45 et 50 jours après floraison : à **50 jours** poids de mille graines, pourcentage et vitesse de germination maximaux — récolter les porte-graines mûrs, pas colorés seulement.
+
+Déjà cités pour ce thème : Watkins & Cantliffe 1983 (endosperme et froid), Korkmaz 2009 (priming ALA à basse température), Karaca 2026 (priming proline), Cavero 1995 (maturité du fruit à l'extraction, § 3 ter). Manque encore : une courbe piment « température × jours de levée » de 15 à 35 °C dans une revue ouverte — le chiffre INRAE (25 j à 15 °C, 8 j à 25 °C) reste la référence.
+

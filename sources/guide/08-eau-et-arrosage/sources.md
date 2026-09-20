@@ -98,3 +98,26 @@ Publications remontées par le propriétaire ; DOI résolus via CrossRef, notice
   · Pages : « Combien arroser ? », « Pas assez d'eau », « Drybacks : laisser sécher entre deux arrosages », « Piquant et conditions de culture », « Stress et piquant »
   · Ce qu'on y prend : Jiménez-Pérez & Rodríguez-Burruezo (UPV-COMAV, poster 29) — cinq variétés traditionnelles espagnoles (Bola, Najerano, Padrón, Piquillo, Blanco de Villena) en bio, 2024-2025, à 100 / 75 / 60 % de la dose d'eau : à 75 % le poids des fruits ne bouge pas (Piquillo +51 % en 2024) alors qu'à 60 % il chute (−52 % en moyenne en 2025) ; sucres totaux 31-63 g/kg, **+19 % sous déficit modéré** (Piquillo +45 %) ; caroténoïdes +10 % à 75 %, −26 % à 60 %. Todorova (Maritsa, Plovdiv, poster 38) — 15 cultivars bulgares à 50 % d'eau sous tunnel : effet fort sur tous les caractères de production de graines, interaction génotype × eau seulement sur la productivité en graines. Règle sourcée pour le moteur : le déficit modéré (≈ 75 %) concentre sans coûter, le déficit sévère (≈ 60 %) coûte.
 
+## Bibliographie maîtresse, lot 5 — germination, eau, hydroponie (2026-09-20)
+
+Recherche directe PubMed + Crossref ; DOI résolus, résumés lus (Crossref, Semantic Scholar, éditeur) ; « résumé non lu » quand l'éditeur ferme aux robots.
+
+- [Sezen, Yazar & Eker 2006 — Effect of drip irrigation regimes on yield and quality of field grown bell pepper](https://doi.org/10.1016/j.agwat.2005.04.002) — *Agricultural Water Management* 81:115-131, Çukurova (Turquie), anglais, étude (255 citations : la référence) ★★★
+  · Droits : © Elsevier — **inspiration seule** (résumé non lu : site fermé aux robots ; DOI résolu)
+  · Pages : « Combien arroser ? », « Arroser en pleine terre », « Quand arroser ? »
+  · Ce qu'on y prend : la référence mondiale pour « fréquence et dose du goutte-à-goutte sur poivron de plein champ » ; à relire à la main pour les chiffres (intervalles, coefficient de remplacement de l'ETc).
+- [Abdelkhalik et al. 2019 — Effects of deficit irrigation on yield and irrigation water use efficiency of drip-irrigated sweet pepper under Mediterranean conditions](https://doi.org/10.1007/s00271-019-00655-1) — *Irrigation Science* 38:89-104, Valence (UPV), anglais, étude ★★★
+  · Droits : © Springer — **inspiration seule** (résumé non lu ; DOI résolu)
+  · Pages : « Combien arroser ? », « Pas assez d'eau »
+  · Ce qu'on y prend : irrigation déficitaire du poivron en Méditerranée : rendement et efficience de l'eau selon le taux de restriction et le stade — même sujet que Jiménez-Pérez 2026 (EUCARPIA : 75 % sans perte, 60 % coûte) ; à relire pour confirmer les seuils.
+- [Dorji, Behboudian & Zegbe-Domínguez 2005 — Water relations, growth, yield, and fruit quality of hot pepper under deficit irrigation and partial rootzone drying](https://doi.org/10.1016/j.scienta.2004.08.015) — *Scientia Horticulturae* 104:137-149, Massey (Nouvelle-Zélande), anglais, étude (250 citations) ★★★
+  · Droits : © Elsevier — **inspiration seule** (résumé non lu ; DOI résolu)
+  · Pages : « Combien arroser ? », « Drybacks : laisser sécher entre deux arrosages », « Piquant et conditions de culture »
+  · Ce qu'on y prend : la référence « déficit hydrique et dessèchement partiel des racines » sur piment fort : eau, croissance, rendement et qualité ; base de la règle « alterner un côté sec » pour les bacs à deux zones.
+- [Mohammed & Hussen 2023 — Influence of deficit irrigation levels on agronomic performance of pepper under drip, central Rift Valley of Ethiopia](https://doi.org/10.1371/journal.pone.0280639) — *PLoS ONE* 18:e0280639, anglais, étude ★★
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Combien arroser ? », « Pas assez d'eau », « Cultiver en climat tropical d'altitude (Mexico, Bogotá, Nairobi, São Paulo) »
+  · Ce qu'on y prend : sept niveaux de déficit (0 à 60 %) : l'irrigation pleine donne les plus grands plants, fruits et rendements ; à **20 % de déficit** le diamètre de tige, le nombre de fleurs et de fruits augmentent — le déficit léger compacte et fait fleurir, le déficit fort coûte du rendement.
+
+Déjà cités : Zamljen 2020, Jeeatid 2018, Ricardez-Miranda 2021 (eau × piquant), Báez 2002 (tensiomètre), Goto 2021 (lot 4). Manque : le coefficient cultural Kc du piment par stade (FAO-56) — source grade B à ajouter depuis la FAO.
+

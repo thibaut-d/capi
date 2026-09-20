@@ -114,3 +114,23 @@ Catalogue complet dans [docs/content/creators-catalogue.md](../../../docs/conten
   · Droits : **inspiration seule** (textes commerciaux, à recouper avant toute citation)
   · Pages : « Qui crée les variétés modernes ? », « Stabiliser un croisement »
   · Ce qu'on y prend : la carte des sélectionneurs amateurs (lignée Bubblegum BBG, calice saignant, série RB, série KS) et leurs traits recherchés.
+
+## Bibliographie maîtresse, lot 5 — germination, eau, hydroponie (2026-09-20)
+
+Recherche directe PubMed + Crossref ; DOI résolus, résumés lus (Crossref, Semantic Scholar, éditeur) ; « résumé non lu » quand l'éditeur ferme aux robots.
+
+- [Lotito & Quagliotti 1993 — The influence of storage temperature and moisture content on seed viability in pepper](https://doi.org/10.1051/agro:19930308) — *Agronomie* 13:231-234, Turin, anglais, étude ★★
+  · Droits : © INRA / EDP — **inspiration seule** (résumé non lu ; DOI résolu)
+  · Pages : « Conserver ses graines », « Conservation au réfrigérateur », « Combien de temps une graine reste viable ? »
+  · Ce qu'on y prend : la viabilité dépend du couple **température × teneur en eau** de la graine — le principe qu'il faut expliquer avant de donner une durée.
+- [Yıldırım, Öztürk & Demir 2021 — Vacuum versus open air storage for pepper seed longevity over 48 months](https://doi.org/10.16882/hortis.998078) — *Horticultural Studies* 38:110-115, Ankara, anglais, étude ★★
+  · Droits : revue en accès libre (licence non affichée) — **inspiration seule**
+  · Pages : « Conserver ses graines », « Conservation au réfrigérateur », « Sécher ses graines »
+  · Ce qu'on y prend : quatre variétés à **13 °C et 35 % HR** pendant 48 mois : la germination décline lentement ; sous vide (sans oxygène) elle reste supérieure à 48 mois, huile et sucres des graines se dégradent plus vite à l'air. Règle : sec, frais, et **sans air** (sachet sous vide ou bocal plein) pour passer trois ans.
+- [Bissoli et al. 2022 — Seed coat lignification level is crucial in *Capsicum* spp. seed longevity](https://doi.org/10.1111/ppl.13600) — *Physiologia Plantarum* 174:e13600 (2021), Valence (IBMCP-UPV), anglais, étude ★★★
+  · Droits : © Wiley — **inspiration seule** (résumé libre)
+  · Pages : « Combien de temps une graine reste viable ? », « Réveiller une vieille graine »
+  · Ce qu'on y prend : le piment vieillit mal par rapport aux autres Solanacées ; après vieillissement accéléré, *C. frutescens* puis *C. chinense* germent mieux que *C. annuum* (plus domestiqué) ; la longévité est corrélée à la **lignification du tégument**. Explique pourquoi une vieille graine de tabasco lève encore et pas celle du poivron.
+
+Déjà cité : Gyalai 2026 (pollinisation manuelle, réceptivité) ; Aleemullah 2000 (lot 4 : pistil réceptif −5 à +3 j). Manque toujours le taux d'allogamie mesuré par distance d'isolement : à chercher (Tanksley 1984, Pickersgill) au lot 6.
+
