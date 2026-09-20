@@ -18,6 +18,7 @@
 //   - un signal V (vendeur) n'est jamais indépendant ; un éditeur qui vend la graine non plus ;
 //   - les fiches sans observation listées dans lineageFallbacks héritent d'un parent, marquées estimated ;
 //   - une ancre (anchors) qui bouge fait échouer le build : décision datée du propriétaire requise ;
+//   - les cultivarId sont canonicalisés d'après docs/content/variety-ids.json (alias → slug du dossier) ;
 //   - --check valide et compare sans rien écrire.
 
 import { promises as fs } from 'node:fs';
@@ -29,6 +30,12 @@ export async function runAxis(cfg) {
   const ev = cfg.evidence || JSON.parse(await fs.readFile(cfg.evidencePath, 'utf8'));   // evidence : objet déjà assemblé (axe qui lit plusieurs fichiers)
   const errors = [];
   const err = (m) => errors.push(m);
+
+  // --- identifiants : canonicalisés d'après docs/content/variety-ids.json (alias → id du dossier) ------
+  const canon = await loadCanon();
+  for (const o of ev.observations || []) if (o.cultivarId) o.cultivarId = canon(o.cultivarId);
+  for (const a of ev.anchors || []) a.cultivarId = canon(a.cultivarId);
+  for (const f of ev.lineageFallbacks || []) { f.cultivarId = canon(f.cultivarId); f.fromCultivarId = canon(f.fromCultivarId); }
 
   // --- sources -----------------------------------------------------------------------------------
   const sources = new Map();
@@ -121,6 +128,15 @@ export async function runAxis(cfg) {
   } catch { /* notes absentes */ }
   console.log(`✓ ${cfg.outPath} écrit`);
   return results;
+}
+
+export async function loadCanon() {
+  try {
+    const reg = JSON.parse(await fs.readFile('docs/content/variety-ids.json', 'utf8'));
+    const map = new Map();
+    for (const [id, e] of Object.entries(reg.ids)) { map.set(id, id); for (const a of e.aliases || []) map.set(a, id); }
+    return (id) => map.get(id) || id;
+  } catch { return (id) => id; }
 }
 
 export const median = (xs) => { const s = [...xs].sort((a, b) => a - b); const m = Math.floor(s.length / 2); return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };

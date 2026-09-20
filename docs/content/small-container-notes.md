@@ -41,7 +41,7 @@ Le volume, rien d'autre : la hauteur est « taillé court », la lumière est «
 
 <!-- small-container-scores:start -->
 
-_Généré par `scripts/build-small-container-scores.mjs` le 2026-09-19 — ne pas éditer._
+_Généré par `scripts/build-small-container-scores.mjs` le 2026-09-20 — ne pas éditer._
 
 | Fiche | Grade | Score | Label | Plus petit pot (fruits mûrs) | Pourquoi | Réserve |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -98,6 +98,16 @@ vraiment quelque chose : un trait, un aspect, une histoire, un usage.
 `forms[]` absorbe tout le reste. Le validateur exige un `parent` par famille et refuse une fiche
 `variant` sans `differs` renseigné.
 
+### 0.4 Un seul identifiant par fiche (décision du 2026-09-20)
+
+L'identifiant d'une fiche est le **slug de son dossier** `sources/guide/varietes/<slug>/`, enregistré
+dans [variety-ids.json](variety-ids.json) avec son nom d'affichage et ses **alias** (les écritures
+rencontrées ailleurs : `orange-habanero` → `habanero-orange`, `apache` → `apache-f1`,
+`aji-limon` → `lemon-drop-aji-limon`). Les moteurs d'axes canonicalisent les alias à la lecture ;
+`scripts/check-variety-ids.mjs` refuse un identifiant inconnu dans un fichier de preuves ou de scores et
+signale les doublons probables ; `--sync` enregistre les dossiers nouveaux. Demain, `content/varieties/<id>.json`
+porte le même identifiant, et `aliases[]` de la fiche (§ 3) reprend ceux du référentiel.
+
 ## 1. Trois niveaux dans une même fiche
 
 | Niveau | Contenu | Où on le voit |

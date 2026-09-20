@@ -37,7 +37,8 @@ moteur, honnêteté sur la provenance), il n'entre pas dans le modèle.
 | [docs/content/sources-catalogue.md](docs/content/sources-catalogue.md) et [sources/readme.md](sources/readme.md) | **Les sources** : quels sites, quelle fiabilité, quel format, quels droits. |
 | [TODO.md](TODO.md) | **Les chantiers** : but, décisions prises (on ne les rediscute pas), étapes, questions ouvertes. |
 | [TODO-CODEX.md](TODO-CODEX.md) | **Ce qui est sous-traité à Codex** : images ([TODO-IMAGES.md](TODO-IMAGES.md), la liste) et lecture de Reddit pour l'axe goût. |
-| `docs/content/*-notes.md` + `*-evidence.json` | **Les preuves** par axe (fenêtre sans LED, taille compacte, gel, climats, meilleures ventes…). |
+| `docs/content/*-notes.md` + `*-evidence.json` | **Les preuves** par axe (fenêtre sans LED, taille compacte, gel, climats, meilleures ventes…) ; les six scores de la fiche (goût, précocité, taillé court, petit pot, productivité, facilité) en sont **dérivés** par `scripts/build-<axe>-scores.mjs` sur le moteur `scripts/lib/evidence-engine.mjs`, jamais saisis. |
+| [docs/content/variety-ids.json](docs/content/variety-ids.json) | **Les identifiants de fiches** : un slug par dossier `sources/guide/varietes/`, alias déclarés ; `scripts/check-variety-ids.mjs` avant tout commit qui cite une variété. |
 
 En cas de conflit : vision > spec > structure de fiche > plan > notes. Une décision du propriétaire
 prise en conversation est reportée dans le document concerné le jour même, datée.

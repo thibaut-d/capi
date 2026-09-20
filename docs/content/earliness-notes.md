@@ -60,7 +60,7 @@ le « mi-saison » de Kokopelli). Un 5 obtenu seulement par conversion depuis le
 
 <!-- earliness-scores:start -->
 
-_Généré par `scripts/build-earliness-scores.mjs` le 2026-09-19 — ne pas éditer._
+_Généré par `scripts/build-earliness-scores.mjs` le 2026-09-20 — ne pas éditer._
 
 | Fiche | Grade | Score | Label | Jours plantation→mûr | Écart | Sources indép. / chiffres | Réserve | Il manque |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

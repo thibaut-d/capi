@@ -121,8 +121,9 @@ r/gardening, r/Chilli) en est plein ; Claude Code ne peut pas y aller.
   `cinnamon`). Un mot qui ne rentre dans aucune ligne → le mettre dans `freeDescriptors` (gardé,
   non compté). **Un avis vague (« so good », « great flavor ») entre quand même**, avec
   `descriptors: []` : il compte pour la présence, pas pour l'excellence.
-- `cultivarId` = le slug du dossier `sources/guide/varietes/<slug>/`. Si la variété n'a pas de
-  dossier, en créer un avec un `sources.md` (pas de `readme.md`).
+- `cultivarId` = l'identifiant de [docs/content/variety-ids.json](docs/content/variety-ids.json) (= le slug
+  du dossier `sources/guide/varietes/<slug>/`). Si la variété n'y est pas, créer le dossier avec un
+  `sources.md` (pas de `readme.md`) puis `node scripts/check-variety-ids.mjs --sync`.
 - Une observation par **pseudo** ; un pseudo qui vend des graines ou une sauce = `signal: "V"`,
   `independent: false`.
 - Ne jamais compter un post qui rapporte l'avis de quelqu'un d'autre (« my friend says ») —

@@ -329,9 +329,11 @@ revus une fois après la première passe Reddit.
    généré) ; `build-taste-scores.mjs` et `build-earliness-scores.mjs` ne portent que leur règle.
 3. [x] Un axe à la fois, dans l'ordre ci-dessus : les cinq sont ouverts le 2026-09-19 avec leur
    définition, leur règle, leurs ancres et une première collecte reprise des axes existants.
-4. [ ] Passe de validation du propriétaire sur les définitions d'agent (productivité en fruits par
-   classe de taille ; facilité composée ; bases par espèce) puis gel des seuils.
-5. [ ] Référentiel unique des identifiants de fiches (alias `orange-habanero` → `habanero-orange`,
-   `aji-limon` → `lemon-drop-aji-limon`, `apache` fusionné dans `apache-f1`) avant le schéma Zod.
+4. [x] Définitions validées par le propriétaire le 2026-09-20 (productivité en fruits par classe de
+   taille ; facilité composée ; bases par espèce) ; seuils gelés jusqu'à recalibrage à l'usage.
+5. [x] Référentiel unique des identifiants (2026-09-20) : [variety-ids.json](docs/content/variety-ids.json)
+   (246 identifiants, alias, jumeaux acceptés), `scripts/check-variety-ids.mjs` (--sync), canonicalisation
+   dans le moteur ; reste à créer cinq dossiers cités sans dossier (aji-guaguao, candlelight-mutant,
+   lotha-bih, paprika-oro, rocoto-gelber-riese) et à corriger `kashmiri-mirch` dans l'axe fenêtre.
 6. [ ] Collectes ciblées : précocité indépendante (lauréats AAS, essais), taille observée (bonchi,
    étagère), petit pot et productivité (Erntethreads avec pot et comptage), facilité (tops et flops).

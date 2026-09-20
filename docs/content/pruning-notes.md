@@ -43,7 +43,7 @@ Drop 2~ (entre-nœuds longs observés) · Poblano 1~.
 
 <!-- pruning-scores:start -->
 
-_Généré par `scripts/build-pruning-scores.mjs` le 2026-09-19 — ne pas éditer._
+_Généré par `scripts/build-pruning-scores.mjs` le 2026-09-20 — ne pas éditer._
 
 | Fiche | Grade | Score | Label | Pourquoi | Réserve |
 | --- | --- | --- | --- | --- | --- |
