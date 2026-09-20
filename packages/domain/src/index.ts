@@ -1,1 +1,18 @@
-export const DOMAIN = 'capi-domain';
+export {
+  setupSchema,
+  LOCATION_KINDS,
+  ENVIRONMENT_KINDS,
+  LIGHT_KINDS,
+  CONTAINER_KINDS,
+  UNBOUNDED_ENVIRONMENTS,
+} from './setup/schema';
+export type { Setup } from './setup/schema';
+
+export { openEnum, isKnown } from './setup/openEnum';
+export type { Open } from './setup/openEnum';
+
+export { usablePlantHeightCm, checkHeight } from './recommend/height';
+export type { Check, CheckStatus, VarietyHeightTraits, Derived } from './recommend/types';
+
+export { setupRecordSchema } from './repo/setupRepo';
+export type { SetupRepo, SetupRecord } from './repo/setupRepo';

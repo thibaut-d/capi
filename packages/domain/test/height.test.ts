@@ -1,0 +1,60 @@
+import { describe, expect, it } from 'vitest';
+import { usablePlantHeightCm, checkHeight } from '../src/recommend/height';
+
+const shelf = {
+  schemaVersion: 1 as const,
+  environment: { kind: 'shelf', heightCm: 60 },
+  light: { sources: [{ kind: 'led', fixtureHeightCm: 4, distanceCm: 20 }] },
+  container: { kind: 'pot', volumeL: 10, heightCm: 22 },
+};
+const reaper = { heightCm: [60, 100] as [number, number], pruningTolerance: 'high' as const };
+const apache = { heightCm: [30, 45] as [number, number], pruningTolerance: 'medium' as const };
+
+describe('usablePlantHeightCm', () => {
+  it('soustrait pot, lampe et distance de la hauteur totale', () => {
+    expect(usablePlantHeightCm(shelf)).toEqual({ valueCm: 14, confidence: 'computed', missing: [] });
+  });
+  it('préfère la hauteur utile saisie', () => {
+    expect(
+      usablePlantHeightCm({ ...shelf, environment: { kind: 'shelf', heightCm: 60, usableHeightCm: 30 } }),
+    ).toMatchObject({ valueCm: 30, confidence: 'measured' });
+  });
+  it('nomme ce qui manque', () => {
+    expect(usablePlantHeightCm({ schemaVersion: 1, environment: { kind: 'shelf' } })).toEqual({
+      valueCm: Number.POSITIVE_INFINITY,
+      confidence: 'unknown',
+      missing: ['environment.heightCm'],
+    });
+  });
+  it('en plein air, la hauteur est illimitée', () => {
+    expect(usablePlantHeightCm({ schemaVersion: 1, environment: { kind: 'openAir' } })).toMatchObject({
+      valueCm: Number.POSITIVE_INFINITY,
+      confidence: 'computed',
+    });
+  });
+});
+
+describe('checkHeight', () => {
+  it('refuse un Reaper sur une étagère de 14 cm utiles, même taillé', () => {
+    expect(checkHeight(reaper, shelf, true)).toMatchObject({ status: 'no', reason: 'height.tooTall' });
+  });
+  it('accepte Apache dans 60 cm utiles avec marge', () => {
+    const tall = { ...shelf, environment: { kind: 'shelf', heightCm: 100 } };
+    expect(checkHeight(apache, tall, false)).toMatchObject({ status: 'ok', reason: 'height.fitsWithMargin' });
+  });
+  it('accepte Apache tout juste dans 50 cm utiles (fitsTight)', () => {
+    const tight = { ...shelf, environment: { kind: 'shelf', usableHeightCm: 50 } };
+    expect(checkHeight(apache, tight, false)).toMatchObject({ status: 'ok', reason: 'height.fitsTight' });
+  });
+  it('avertit quand ça passe seulement avec la taille', () => {
+    const mid = { ...shelf, environment: { kind: 'shelf', usableHeightCm: 70 } };
+    expect(checkHeight(reaper, mid, true)).toMatchObject({ status: 'warn', reason: 'height.fitsIfPruned' });
+    expect(checkHeight(reaper, mid, false)).toMatchObject({ status: 'no' });
+  });
+  it('dit quand la donnée manque au lieu de juger', () => {
+    expect(checkHeight(reaper, { schemaVersion: 1, environment: { kind: 'shelf' } }, false)).toMatchObject({
+      status: 'warn',
+      reason: 'height.unknown',
+    });
+  });
+});
