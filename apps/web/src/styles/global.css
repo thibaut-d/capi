@@ -137,6 +137,12 @@ ul { margin: 0; padding: 0; list-style: none; }
 .field__input:focus-visible { outline: 3px solid var(--color-accent-sun); outline-offset: 2px; }
 .field--invalid .field__input { border-color: var(--color-brush-red); }
 .field__error { color: var(--color-brush-red); font-weight: 700; }
+/* Groupe de boutons radio (réglages) : cases larges, faciles à toucher */
+.choice-group { border: 0; padding: 0; margin: 0; min-width: 0; }
+.choice-group legend { padding: 0; margin-bottom: var(--space-xs); }
+.choice { display: flex; align-items: center; gap: var(--space-sm); font-size: var(--font-size-lg); min-height: 3rem; }
+.choice input { width: 1.5rem; height: 1.5rem; accent-color: var(--color-brush-red); margin: 0; }
+.choice input:focus-visible { outline: 3px solid var(--color-accent-sun); outline-offset: 2px; }
 .button {
   display: inline-block; justify-self: start; font: inherit; font-size: var(--font-size-lg); font-weight: 700; text-decoration: none; cursor: pointer;
   color: var(--color-surface); background: var(--color-brush-red); border: 0; border-radius: var(--radius-md); padding: var(--space-sm) var(--space-md); min-height: 3rem;

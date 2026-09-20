@@ -9,6 +9,7 @@
     "preview": "astro preview",
     "test": "vitest run",
     "typecheck": "astro check",
+    "e2e": "playwright test",
     "images": "node scripts/build-images.mjs"
   },
   "dependencies": {
@@ -34,6 +35,8 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
+    "@axe-core/playwright": "^4.13.0",
+    "@playwright/test": "^1.63.0",
     "@testing-library/jest-dom": "^7.0.1",
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.7",

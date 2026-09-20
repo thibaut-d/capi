@@ -19,13 +19,15 @@ const { kicker, title, titleAccent, subtitle, image, imageAlt, imageWidth, image
 const accentIndex = titleAccent ? title.indexOf(titleAccent) : -1;
 const before = accentIndex >= 0 ? title.slice(0, accentIndex).trimEnd() : title;
 const after = accentIndex >= 0 && titleAccent ? title.slice(accentIndex + titleAccent.length).trimStart() : '';
+// Espaces explicites entre les mots du titre : la grille les ignore à l'écran, mais sans eux le
+// titre se lit « CarolinaReaper » (lecteurs d'écran, copie, tests).
 ---
 
 <header class="page-header">
   <Text variant="kicker" as="p">{kicker}</Text>
   <h1 class="text-display page-header__title">
-    {before && <span>{before}</span>}
-    {titleAccent && <span class="page-header__accent">{titleAccent}</span>}
+    {before && <span>{before}</span>}{before && titleAccent && ' '}
+    {titleAccent && <span class="page-header__accent">{titleAccent}</span>}{titleAccent && after && ' '}
     {after && <span>{after}</span>}
   </h1>
   <Text variant="kicker" as="p">{subtitle}</Text>

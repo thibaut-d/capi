@@ -1,0 +1,21 @@
+import AxeBuilder from '@axe-core/playwright';
+import { expect, test } from '@playwright/test';
+
+// Cinq pages représentatives : accueil, fiche variété, page de guide, app (liste) et formulaire.
+// `/app` est une île client:only : on attend le premier titre pour analyser l'écran rendu, pas la page vide.
+const PAGES: { url: string; ready: 'heading' | 'button' }[] = [
+  { url: '/fr/', ready: 'heading' },
+  { url: '/fr/varietes/carolina-reaper/', ready: 'heading' },
+  { url: '/fr/guide/commencer/', ready: 'heading' },
+  { url: '/app', ready: 'heading' },
+  { url: '/app/setups/nouveau', ready: 'button' },
+];
+
+for (const { url, ready } of PAGES) {
+  test(`axe : ${url}`, async ({ page }) => {
+    await page.goto(url);
+    await expect(page.getByRole(ready).first()).toBeVisible();
+    const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
+    expect(results.violations).toEqual([]);
+  });
+}

@@ -3,6 +3,9 @@ import { RouterProvider } from '@tanstack/react-router';
 import { I18nextProvider } from 'react-i18next';
 import { i18n } from './i18n';
 import { router } from './router';
+// Import du store de langue dès le démarrage : sa réhydratation depuis `capi.lang` rebascule i18next
+// sur la langue mémorisée avant le premier rendu des écrans.
+import './store/lang';
 
 /** Île React de /app : rendue uniquement côté client (client:only), la base et l'historique n'existent pas au build. */
 export function App() {
