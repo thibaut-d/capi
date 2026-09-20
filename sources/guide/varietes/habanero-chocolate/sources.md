@@ -50,6 +50,14 @@ Règles : jamais « produit en hiver » à partir d'une recommandation de vendeu
 
 <!-- window-production:end -->
 
+## Axe « réputation gustative » (2026-09-20)
+
+Score dérivé **3 B « Bon »** — deux éditeurs indépendants concordent ; le témoignage Reddit est positif mais vague, sans forme de consommation précisée.
+
+- [What are your favorite peppers to grow?](https://www.reddit.com/r/HotPeppers/comments/1lqvt69/what_are_your_favorite_peppers_to_grow/) — Reddit r/HotPeppers, anglais, témoignage de culture
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : Tom-Phalanx décrit le Chocolate Habanero comme sa variété de référence, parmi les meilleures qu'il ait cultivées pour le goût, et polyvalente ; forme consommée non précisée.
+
 ## Tops et flops des forums allemands (2026-09-20)
 
 Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).

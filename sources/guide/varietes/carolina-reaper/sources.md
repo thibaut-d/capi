@@ -10,7 +10,11 @@
 
 ## Axe « réputation gustative » (2026-09-19)
 
-Score dérivé **3 C**. [Carolina Reaper](https://en.wikipedia.org/wiki/Carolina_Reaper) — Wikipédia, anglais (CC BY-SA 4.0) : « described as having a fruity taste, with the initial bite being sweet and then immediately turning to molten lava » ; record Guinness 2017 (1 641 183 SHU en moyenne de lot) jusqu'à Pepper X en 2023. Pepper Geek (carolina-reaper) : page renvoyée en image, illisible pour l'agent.
+Score dérivé **4 B « Très bon »**. [Carolina Reaper](https://en.wikipedia.org/wiki/Carolina_Reaper) — Wikipédia, anglais (CC BY-SA 4.0) : « described as having a fruity taste, with the initial bite being sweet and then immediately turning to molten lava » ; record Guinness 2017 (1 641 183 SHU en moyenne de lot) jusqu'à Pepper X en 2023. Pepper Geek (carolina-reaper) : page renvoyée en image, illisible pour l'agent.
+
+- [What is your favorite superhot?](https://www.reddit.com/r/HotPeppers/comments/1nzxgbb/what_is_your_favorite_superhot/) — Reddit r/HotPeppers, anglais, témoignage de culture
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : JoBloShow dit aimer le goût de la Carolina Reaper ; parmi plusieurs sauces maison, celle à la Reaper est sa préférée, et la variété sera recultivée. Témoignage positif mais limité à un seul superhot cultivé ; forme cuite.
 
 ## Tops et flops des forums allemands (2026-09-20)
 

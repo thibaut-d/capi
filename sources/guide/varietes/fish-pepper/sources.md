@@ -9,6 +9,8 @@
 
 ## Axe « réputation gustative » (2026-09-19)
 
+Score dérivé **4 B « Très bon »** — deux éditeurs indépendants concordent ; les témoignages précis portent surtout sur la sauce, donc la réputation est qualifiée « cuisiné, pas cru ».
+
 Patrimonial : heirloom afro-américain de la baie de Chesapeake (avant 1870), fiche Arche du goût Slow
 Food ; « hot and bold flavor », piment des maisons à huîtres et à crabes.
 
@@ -20,3 +22,6 @@ Food ; « hot and bold flavor », piment des maisons à huîtres et à crabes.
     Philadelphia and Baltimore area » ; chaleur 3/5 ; « bright in color and crunchy, with a hot and bold
     flavor », salsas douces à moyennes ; usage traditionnel dans les oyster and crab houses de la
     Chesapeake.
+- [Fish pepper plant is looking beautiful so far](https://www.reddit.com/r/HotPeppers/comments/g0vwt2/fish_pepper_plant_is_looking_beautiful_so_far/) — Reddit r/HotPeppers, anglais, témoignages de culture
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : notinthislifetimebro décrit une saveur naturellement fumée et délicieuse dans sa sauce ; ninjamom66, qui en est à la deuxième génération de graines conservées, décrit les fruits mis en sauce comme assez forts et un peu fruités. Deux pseudos indépendants, forme cuite.

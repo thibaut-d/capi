@@ -13,7 +13,7 @@
 
 ## Axe « réputation gustative » (2026-09-19)
 
-Score dérivé **2 C « Correct », avis partagés** — c'est la fiche brouillon la mieux notée en goût (5/5) et le résultat le plus bas des classiques : les seules sources indépendantes sont deux forums allemands, l'un enthousiaste, l'autre négatif, et les deux disent que la sélection (Pepperlover) n'est pas stable — les formes divergent en goût et en piquant.
+Score dérivé **2 B « Correct », avis partagés** — deux éditeurs indépendants concordent désormais sur un intérêt gustatif, mais un avis négatif demeure et les forums signalent que la sélection (Pepperlover) n'est pas stable : les formes divergent en goût et en piquant.
 
 - [Aji Mango](https://chiliforum.hot-pain.de/threads/aji-mango.28997/) — Hot-Pain.de, allemand, fil de forum
   · Droits : **inspiration seule**
@@ -21,4 +21,7 @@ Score dérivé **2 C « Correct », avis partagés** — c'est la fiche brouillo
 - [Aji Mango](https://chili-pepper.de/threads/aji-mango.2615/) — Chili-Pepper.de, allemand, fil de forum
   · Droits : **inspiration seule**
   · Ce qu'on y prend : Bernd : « Sehr süßes und fruchtiges Aroma ».
+- [Aji Mango — my favorite so far](https://www.reddit.com/r/HotPeppers/comments/15xm44a/aji_mango_my_favorite_so_far/) — Reddit r/HotPeppers, anglais, témoignage de culture
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : Tmoto261, après culture, se dit surpris par la douceur des fruits et les recommande sans réserve ; graines Baker Creek, forme consommée non précisée.
 - thehotpepper.com (fils « Aji Mango » et « Which is the original? ») : **403**, l'extrait de recherche parle d'un parfum de mangue et d'un goût de mandarine sans note savonneuse — non citable.
