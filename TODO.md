@@ -335,5 +335,8 @@ revus une fois après la première passe Reddit.
    (246 identifiants, alias, jumeaux acceptés), `scripts/check-variety-ids.mjs` (--sync), canonicalisation
    dans le moteur ; reste à créer cinq dossiers cités sans dossier (aji-guaguao, candlelight-mutant,
    lotha-bih, paprika-oro, rocoto-gelber-riese) et à corriger `kashmiri-mirch` dans l'axe fenêtre.
-6. [ ] Collectes ciblées : précocité indépendante (lauréats AAS, essais), taille observée (bonchi,
-   étagère), petit pot et productivité (Erntethreads avec pot et comptage), facilité (tops et flops).
+6. [~] Collectes ciblées (2026-09-20) : tops et flops 2018 / 2019 / 2023 / 2025 des forums allemands
+   entrés dans quatre axes ; AAS épuisé pour le backlog (Aji Rico, Cayennetta, Giant Marconi, QuickFire,
+   Pot-a-Peño) ; Texas A&M pour les jalapeños (75-85 j) ; premier bonchi d'habanero refructifiant (4).
+   Reste : essais universitaires chiffrés (Purdue derrière Cloudflare), Erntethreads avec pot et
+   comptage, growlogs de bonchi avec hauteur tenue — et les fils Reddit (Codex).

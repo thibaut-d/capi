@@ -470,6 +470,14 @@
       "publisher": "Hot-Pain.de (forum)",
       "rights": "inspiration seule",
       "sellsSeeds": false
+    },
+    {
+      "id": "tamu-masabni-hot-peppers",
+      "url": "https://aggie-horticulture.tamu.edu/vegetable/wp-content/uploads/sites/10/2011/10/pepper-jalapeno.pdf",
+      "type": "institution",
+      "publisher": "Texas A&M AgriLife Extension (Masabni)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
     }
   ],
   "observations": [
@@ -1090,6 +1098,23 @@
       "reviewedOn": "2026-09-20",
       "tendency": "early",
       "limits": "croissance rapide, pas une date de récolte"
+    },
+    {
+      "id": "obs-earl-jalapeno-tamu",
+      "cultivarId": "jalapeno",
+      "sourceId": "tamu-masabni-hot-peppers",
+      "signal": "P",
+      "independent": true,
+      "days": 80,
+      "daysMin": 75,
+      "daysMax": 85,
+      "from": "transplant",
+      "to": "harvest",
+      "scope": "lineage",
+      "quote": "Harvest, days after planting : Direct seeded 110-120 days ; Transplants 75-85 days. Yields maximized by delaying harvest until 5-10% of fruit are red",
+      "limits": "guide « Jalapeño & other hot peppers » (Texas, plein champ commercial) : première récolte majoritairement verte, retardée pour le rendement ; portée type, pas cultivar",
+      "verified": true,
+      "reviewedOn": "2026-09-20"
     }
   ],
   "lineageFallbacks": [

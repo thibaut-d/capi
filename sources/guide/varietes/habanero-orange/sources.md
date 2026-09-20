@@ -68,3 +68,6 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
 - [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : Alphabet « Exzellente Aromen », HatchChileFestival « absoluten Lieblinge ».
 - [Gibt es schon Tops und Flops 2023?](https://chili-pepper.de/threads/gibt-es-schon-tops-und-flops-2023.3753/) — Chili-Pepper.de (inspiration seule) : Delta « rote Habanero — schon ein Pfund Ernte gebracht und immer noch voll hängt ».
+
+## Axe taillé court (2026-09-20)
+- [Die Seite für Bonchi](https://chiliforum.hot-pain.de/threads/die-seite-fur-bonchi.27147/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Sonix « Mein Habbi-Bonsai aus 2014 steht noch auf der Fensterbank und fängt schon wieder an zu tragen » — habanero (forme non dite) taillé en bonsaï, refructifie ; hauteur non donnée → 4 « taille avec fruits sur la repousse ».

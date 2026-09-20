@@ -54,6 +54,9 @@ for (const [obsId, slugs] of Object.entries(pr.observationMap)) {
     });
   }
 }
+// Observations propres à pruning-evidence.json (cas lus après la clôture de l'axe taille compacte).
+for (const s of pr.sources || []) sources.push({ ...s });
+for (const o of pr.observations || []) observations.push({ ...o, verified: o.verified === true, quote: (o.quote || o.id).slice(0, 400), caveat: o.limits || null });
 // Les fiches estimées sans observation reçoivent une observation « estimation » synthétique, source interne.
 sources.push({ id: 'estimate-species', url: 'docs/content/pruning-evidence.json', type: 'estimate', publisher: 'estimation par espèce et taille de fruit', rights: 'interne', sellsSeeds: false });
 const estimateOf = new Map(pr.estimates.map((e) => [e.cultivarId, e]));

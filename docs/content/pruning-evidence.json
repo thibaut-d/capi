@@ -18,7 +18,8 @@
     "Un score dérivé de l'espèce (estimates) est marqué tilde: true et affiché « ~ » ; le validateur exige une observation B pour un 5. Les études E (pincement en champ, hauteur libre) ne donnent jamais plus que l'estimation d'espèce ; elles la confortent (annuum à petits fruits : rendement égal ou supérieur après pincement).",
     "grade = meilleur grade des observations rattachées (A observé plusieurs saisons · B un cultivateur · C hauteur d'essai ou de prix · D plausibilité · E essai de pincement hauteur libre) ; sans observation : D (estimation).",
     "Une observation de hauteur par le pot seul (heightLever = pot) ne prouve pas la tolérance à la taille : elle compte pour la présence et la réserve, pas pour le score.",
-    "Les ancres fixent le score attendu de variétés de référence ; le script échoue si une ancre bouge."
+    "Les ancres fixent le score attendu de variétés de référence ; le script échoue si une ancre bouge.",
+    "observations (propres à ce fichier, mêmes champs que compact-pruning-evidence.json + cultivarId) : pour les cas lus après la clôture de l'axe taille compacte ; le script les fusionne avec observationMap."
   ],
   "enums": {
     "grade": [
@@ -621,6 +622,37 @@
       "expectedScore": 1,
       "decided": "2026-09-19",
       "why": "gros fruits : un fruit de 100 g sur un plant de 30 cm n'a pas de sens"
+    }
+  ],
+  "sources": [
+    {
+      "id": "hotpain-bonchi-seite",
+      "url": "https://chiliforum.hot-pain.de/threads/die-seite-fur-bonchi.27147/",
+      "type": "forum",
+      "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    }
+  ],
+  "observations": [
+    {
+      "id": "obs-prune-habanero-sonix-bonchi",
+      "cultivarId": "habanero-orange",
+      "sourceId": "hotpain-bonchi-seite",
+      "signal": "G",
+      "independent": true,
+      "grade": "B",
+      "heightLever": "pruning",
+      "heightHeldCm": null,
+      "fruitAfterPruning": true,
+      "yieldVsUnpruned": "unknown",
+      "species": "chinense",
+      "fruitSize": "small",
+      "scope": "lineage",
+      "quote": "Sonix : Mein Habbi-Bonsai aus 2014 steht noch auf der Fensterbank und fängt schon wieder an zu tragen",
+      "limits": "« Habbi » = habanero, forme non dite ; bonsaï de 2014 sur rebord de fenêtre, refructifie après taille ; hauteur non donnée",
+      "verified": true,
+      "reviewedOn": "2026-09-20"
     }
   ]
 }
