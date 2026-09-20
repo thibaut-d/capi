@@ -10,7 +10,9 @@
 ## Axe « réputation gustative » (2026-09-19)
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+Score dérivé **3 B « Bon »** — deux éditeurs indépendants concordent ; le témoignage Reddit exprime une préférence très forte, sans descripteur du vocabulaire fermé.
 - [Naga Morich](https://en.wikipedia.org/wiki/Naga_Morich) — Wikipédia, anglais (CC BY-SA 4.0) : « one of the hottest known naturally occurring chilli peppers and measures 800,000 SHU ».
-Aucune phrase sur le goût : non noté.
+Aucune phrase sur le goût dans cette source.
 - [Naga Morich](https://chiliforum.hot-pain.de/threads/naga-morich.29274/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Scoville Sachse « süß herbe Geschmacksnote mit leichten Untertönen von geräuchertem Holz ».
 - [Sortenbewertung: Eure Tops und Flops der Saison 2020](https://chiliforum.hot-pain.de/threads/sortenbewertung-eure-tops-und-flops-der-saison-2020.39157/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : ownagi (flop) « geschmacklich nicht mit Dragon's Breath vergleichbar » (relatif, polarité neutre).
+- [No superhot beats the flavour and aroma of the original Naga](https://www.reddit.com/r/HotPeppers/comments/xk7zbx/till_this_day_havent_come_across_a_single/) — Reddit r/HotPeppers, anglais, témoignage de culture (inspiration seule) : tedbck place le Naga au-dessus de tous les superhots goûtés ; les plants viennent de graines prélevées sur un fruit rapporté du Bangladesh par sa mère.

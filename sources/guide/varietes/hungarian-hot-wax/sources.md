@@ -64,5 +64,7 @@ taille améliore la production », goût simple 3/5 — s'ajoutent à ceux de la
 ## Axe « réputation gustative » (2026-09-19)
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+Score dérivé **3 B « Bon »** — deux éditeurs indépendants concordent ; le fruit frais passe d'un peu amer au vert à sucré comme un poivron à pleine maturité, avec un optimum gustatif signalé au jaune brillant.
 - [PepperScale — hungarian-wax-pepper](https://www.pepperscale.com/hungarian-wax-pepper/) — PepperScale, anglais, fiche variété (inspiration seule) : « The dominant notes are a bright tang and a crisp, fresh vegetal snap, rounded out by a light sweetness and just a whisper of bitterness » ; 5 000-10 000 SHU.
 - [Hungarian wax pepper](https://en.wikipedia.org/wiki/Hungarian_wax_pepper) — Wikipédia, anglais (CC BY-SA 4.0) : « many home gardeners pickle these whole or sliced in rings ».
+- [I don’t see a ton of love for Hungarian Hot Wax](https://www.reddit.com/r/HotPeppers/comments/1fgsxz3/i_dont_see_a_ton_of_love_for_hungarian_hot_wax/) — Reddit r/HotPeppers, anglais, témoignage de culture (inspiration seule) : InstructionOne633 les mange toujours frais et décrit l'évolution du goût selon la maturité, du vert un peu amer au rouge très sucré.

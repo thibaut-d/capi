@@ -34,4 +34,6 @@ aux nuits fraîches » non documenté.
 ## Axe « réputation gustative » (2026-09-19)
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+Score dérivé **3 B « Bon »** — deux éditeurs indépendants concordent ; l'avis Reddit est positif mais ne nomme aucun arôme.
 - [2019: Welche Sorten waren Top und welche ein Flop?](https://chili-pepper.de/threads/2019-welche-sorten-waren-top-und-welche-ein-flop.1237/) — Chili-Pepper.de, allemand, fil de forum (inspiration seule) : TDD3 (top) « Lecker, knackig, mittlere Schärfe ».
+- [This year's harvest so far](https://www.reddit.com/r/HotPeppers/comments/1fjqdm8/this_years_harvest_so_far_still_at_least_one/) — Reddit r/HotPeppers, anglais, témoignage de culture (inspiration seule) : Potential_Trifle_398 identifie sa récolte orange comme Bulgarian Carrot, juge le goût excellent et souligne la forte production sur une petite plante.

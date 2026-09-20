@@ -9,6 +9,8 @@ Note : aucune page Wikipédia dédiée trouvée pour le Biquinho (ni la variante
 
 ## Axe « réputation gustative » (2026-09-19)
 
+Score dérivé **3 B « Bon »** — deux éditeurs indépendants concordent ; l'avis Reddit porte explicitement sur le Biquinho jaune cru, mais décrit surtout une famille aromatique « chinense orange » plutôt qu'un arôme précis du vocabulaire fermé.
+
 Gastronomique et institutionnel : le groupe « biquinho » (*C. chinense* sans piquant, croquant,
 aromatique) a une cultivar officielle Embrapa, BRS Moema (2009) ; page « Chinense et baccatum sans
 piquant ».
@@ -28,3 +30,8 @@ piquant ».
     pas de différence de couleur, brillance, arôme sucré, goût sucré ni fermeté, mais les lignées plus
     croquantes et préférées ; BRS Moema plus riche en solides solubles (9,25 °Brix) et vitamine C ; fruits
     BRS Moema ~1,5 × 2,6 cm — la préférence semble liée à la taille et au croquant.
+
+### Témoignage de culture
+- [Anyone growing biquinho peppers out there?](https://www.reddit.com/r/HotPeppers/comments/w4dolm/anyone_growing_biquinho_peppers_out_there/) — Reddit r/HotPeppers, anglais, fil de forum
+  · Droits : **inspiration seule**
+  · Ce qu'on y prend : Fractal_Face cultive deux Biquinho jaunes et décrit le premier fruit cru comme ayant un fort profil « orange chinense », comparable aux habaneros orange, Fatalii et Trinidad Perfume ; première récolte seulement.
