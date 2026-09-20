@@ -50,9 +50,15 @@ importers:
 
   tools/refs:
     dependencies:
+      '@capi/content':
+        specifier: workspace:^
+        version: link:../../packages/content
       tsx:
         specifier: ^4.23.15
         version: 4.23.15
+      zod:
+        specifier: ^4.6.5
+        version: 4.6.5
 
   tools/validate-content:
     dependencies:

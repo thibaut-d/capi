@@ -1,0 +1,5263 @@
+{
+ "_about": "Normales 1991-2020 des villes allemandes de référence, calculées sur les observations quotidiennes du DWD (opendata.dwd.de, climate/daily/kl/historical, CC BY 4.0 / GeoNutzV, mention « Deutscher Wetterdienst ») par scripts/dwd-normals.mjs — mêmes grandeurs que climate-normals-fr.json. Coblence et Friedrichshafen : pas de station de température couvrant 1991-2020 à moins de 35 km (Friedrichshafen 01490 ne mesure que le vent) ; Friedrichshafen → Constance.",
+ "generated": "2026-09-19",
+ "cities": [
+  {
+   "name": "Francfort",
+   "station": "Frankfurt/Main",
+   "id": "01420",
+   "lat": 50.0259,
+   "lon": 8.5213,
+   "alt": 100,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -0.5,
+     "tx": 4.9,
+     "tm": 2.3,
+     "rr": 44
+    },
+    {
+     "tn": -0.4,
+     "tx": 6.6,
+     "tm": 3.1,
+     "rr": 38.5
+    },
+    {
+     "tn": 2.2,
+     "tx": 11.4,
+     "tm": 6.8,
+     "rr": 38.7
+    },
+    {
+     "tn": 5.4,
+     "tx": 16.5,
+     "tm": 11.1,
+     "rr": 36.6
+    },
+    {
+     "tn": 9.3,
+     "tx": 20.4,
+     "tm": 15.1,
+     "rr": 60.4
+    },
+    {
+     "tn": 12.8,
+     "tx": 23.9,
+     "tm": 18.5,
+     "rr": 55.4
+    },
+    {
+     "tn": 14.8,
+     "tx": 26.1,
+     "tm": 20.5,
+     "rr": 63.5
+    },
+    {
+     "tn": 14.4,
+     "tx": 25.7,
+     "tm": 20,
+     "rr": 61.4
+    },
+    {
+     "tn": 10.6,
+     "tx": 20.8,
+     "tm": 15.5,
+     "rr": 47.7
+    },
+    {
+     "tn": 6.7,
+     "tx": 14.8,
+     "tm": 10.7,
+     "rr": 50.4
+    },
+    {
+     "tn": 3.2,
+     "tx": 8.9,
+     "tm": 6.1,
+     "rr": 47.3
+    },
+    {
+     "tn": 0.4,
+     "tx": 5.5,
+     "tm": 3.1,
+     "rr": 54.5
+    }
+   ],
+   "tnWarm": 14.8,
+   "warmMonth": "juil.",
+   "txWarm": 26.1,
+   "tnCold": -0.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1339,
+   "gddYearDaily": 1361,
+   "gddSummerMonthly": 1267,
+   "frostDays": 65.8,
+   "lastSpringFrost": "16 avr.",
+   "firstAutumnFrost": "1 nov.",
+   "frostFreeDays": 199,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 598,
+   "rrWarmHalf": 325,
+   "dryMonths": 0,
+   "distanceKm": 15,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Frankfurt/Main 01420 à 15 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Munich",
+   "station": "München-Stadt",
+   "id": "03379",
+   "lat": 48.1632,
+   "lon": 11.5429,
+   "alt": 515,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -1.8,
+     "tx": 4,
+     "tm": 0.9,
+     "rr": 51.9
+    },
+    {
+     "tn": -1.4,
+     "tx": 5.6,
+     "tm": 1.9,
+     "rr": 45.5
+    },
+    {
+     "tn": 1.7,
+     "tx": 10.1,
+     "tm": 5.7,
+     "rr": 61.2
+    },
+    {
+     "tn": 5.3,
+     "tx": 15.2,
+     "tm": 10.2,
+     "rr": 56
+    },
+    {
+     "tn": 9.3,
+     "tx": 19.4,
+     "tm": 14.3,
+     "rr": 107
+    },
+    {
+     "tn": 12.9,
+     "tx": 22.9,
+     "tm": 17.8,
+     "rr": 120.9
+    },
+    {
+     "tn": 14.7,
+     "tx": 24.9,
+     "tm": 19.6,
+     "rr": 118.9
+    },
+    {
+     "tn": 14.5,
+     "tx": 24.7,
+     "tm": 19.4,
+     "rr": 116.5
+    },
+    {
+     "tn": 10.4,
+     "tx": 19.6,
+     "tm": 14.7,
+     "rr": 78.1
+    },
+    {
+     "tn": 6.5,
+     "tx": 14.5,
+     "tm": 10.1,
+     "rr": 66.9
+    },
+    {
+     "tn": 2.1,
+     "tx": 8.2,
+     "tm": 4.9,
+     "rr": 58.4
+    },
+    {
+     "tn": -0.8,
+     "tx": 4.8,
+     "tm": 1.8,
+     "rr": 58.5
+    }
+   ],
+   "tnWarm": 14.7,
+   "warmMonth": "juil.",
+   "txWarm": 24.9,
+   "tnCold": -1.8,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1218,
+   "gddYearDaily": 1236,
+   "gddSummerMonthly": 1105,
+   "frostDays": 75,
+   "lastSpringFrost": "6 avr.",
+   "firstAutumnFrost": "7 nov.",
+   "frostFreeDays": 215,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 940,
+   "rrWarmHalf": 597,
+   "dryMonths": 0,
+   "distanceKm": 4,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station München-Stadt 03379 à 4 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Berlin",
+   "station": "Berlin-Tempelhof",
+   "id": "00433",
+   "lat": 52.4676,
+   "lon": 13.402,
+   "alt": 48,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -1.4,
+     "tx": 3.6,
+     "tm": 1.2,
+     "rr": 47.7
+    },
+    {
+     "tn": -0.8,
+     "tx": 5.1,
+     "tm": 2.1,
+     "rr": 36
+    },
+    {
+     "tn": 1.4,
+     "tx": 9,
+     "tm": 5.2,
+     "rr": 40.5
+    },
+    {
+     "tn": 5.2,
+     "tx": 15.1,
+     "tm": 10.3,
+     "rr": 29.3
+    },
+    {
+     "tn": 9.3,
+     "tx": 19.6,
+     "tm": 14.7,
+     "rr": 51.3
+    },
+    {
+     "tn": 12.8,
+     "tx": 23.1,
+     "tm": 18,
+     "rr": 58.6
+    },
+    {
+     "tn": 15.1,
+     "tx": 25.2,
+     "tm": 20.2,
+     "rr": 71.6
+    },
+    {
+     "tn": 14.7,
+     "tx": 24.9,
+     "tm": 19.7,
+     "rr": 58.1
+    },
+    {
+     "tn": 10.9,
+     "tx": 19.9,
+     "tm": 15.2,
+     "rr": 46.6
+    },
+    {
+     "tn": 6.6,
+     "tx": 14,
+     "tm": 10.2,
+     "rr": 43.9
+    },
+    {
+     "tn": 2.7,
+     "tx": 8,
+     "tm": 5.4,
+     "rr": 41.7
+    },
+    {
+     "tn": -0.1,
+     "tx": 4.4,
+     "tm": 2.3,
+     "rr": 44.2
+    }
+   ],
+   "tnWarm": 15.1,
+   "warmMonth": "juil.",
+   "txWarm": 25.2,
+   "tnCold": -1.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1273,
+   "gddYearDaily": 1285,
+   "gddSummerMonthly": 1175,
+   "frostDays": 69.3,
+   "lastSpringFrost": "6 avr.",
+   "firstAutumnFrost": "4 nov.",
+   "frostFreeDays": 212,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 569,
+   "rrWarmHalf": 315,
+   "dryMonths": 1,
+   "distanceKm": 6,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Berlin-Tempelhof 00433 à 6 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Hambourg",
+   "station": "Hamburg-Fuhlsbüttel",
+   "id": "01975",
+   "lat": 53.6332,
+   "lon": 9.9881,
+   "alt": 11,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -0.5,
+     "tx": 4.2,
+     "tm": 2.1,
+     "rr": 66.7
+    },
+    {
+     "tn": -0.5,
+     "tx": 5.2,
+     "tm": 2.4,
+     "rr": 54.9
+    },
+    {
+     "tn": 1.1,
+     "tx": 8.7,
+     "tm": 4.9,
+     "rr": 56.7
+    },
+    {
+     "tn": 4,
+     "tx": 13.9,
+     "tm": 9.1,
+     "rr": 39.2
+    },
+    {
+     "tn": 7.6,
+     "tx": 18,
+     "tm": 13,
+     "rr": 57.8
+    },
+    {
+     "tn": 10.8,
+     "tx": 20.9,
+     "tm": 16,
+     "rr": 74.4
+    },
+    {
+     "tn": 13.3,
+     "tx": 23.2,
+     "tm": 18.3,
+     "rr": 81.8
+    },
+    {
+     "tn": 13.1,
+     "tx": 23,
+     "tm": 18,
+     "rr": 77.5
+    },
+    {
+     "tn": 10.1,
+     "tx": 18.8,
+     "tm": 14.4,
+     "rr": 64.7
+    },
+    {
+     "tn": 6.3,
+     "tx": 13.6,
+     "tm": 10,
+     "rr": 63
+    },
+    {
+     "tn": 2.9,
+     "tx": 8.2,
+     "tm": 5.7,
+     "rr": 61.1
+    },
+    {
+     "tn": 0.4,
+     "tx": 5,
+     "tm": 2.9,
+     "rr": 72.6
+    }
+   ],
+   "tnWarm": 13.3,
+   "warmMonth": "juil.",
+   "txWarm": 23.2,
+   "tnCold": -0.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 999,
+   "gddYearDaily": 1009,
+   "gddSummerMonthly": 911,
+   "frostDays": 67.1,
+   "lastSpringFrost": "25 avr.",
+   "firstAutumnFrost": "28 oct.",
+   "frostFreeDays": 186,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 771,
+   "rrWarmHalf": 396,
+   "dryMonths": 0,
+   "distanceKm": 9,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Hamburg-Fuhlsbüttel 01975 à 9 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Cologne",
+   "station": "Köln/Bonn",
+   "id": "02667",
+   "lat": 50.8645,
+   "lon": 7.1575,
+   "alt": 91,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": 0,
+     "tx": 5.9,
+     "tm": 3,
+     "rr": 61.7
+    },
+    {
+     "tn": 0.1,
+     "tx": 7.2,
+     "tm": 3.6,
+     "rr": 53.8
+    },
+    {
+     "tn": 2,
+     "tx": 11.4,
+     "tm": 6.7,
+     "rr": 55
+    },
+    {
+     "tn": 4.5,
+     "tx": 16.1,
+     "tm": 10.4,
+     "rr": 48.2
+    },
+    {
+     "tn": 8.1,
+     "tx": 19.7,
+     "tm": 14.1,
+     "rr": 62.1
+    },
+    {
+     "tn": 11.2,
+     "tx": 22.7,
+     "tm": 17.1,
+     "rr": 86.3
+    },
+    {
+     "tn": 13.3,
+     "tx": 24.9,
+     "tm": 19,
+     "rr": 87.4
+    },
+    {
+     "tn": 12.8,
+     "tx": 24.5,
+     "tm": 18.5,
+     "rr": 83.3
+    },
+    {
+     "tn": 9.7,
+     "tx": 20.4,
+     "tm": 14.8,
+     "rr": 66.9
+    },
+    {
+     "tn": 6.8,
+     "tx": 15.2,
+     "tm": 10.8,
+     "rr": 64.7
+    },
+    {
+     "tn": 3.5,
+     "tx": 9.8,
+     "tm": 6.7,
+     "rr": 63.5
+    },
+    {
+     "tn": 1,
+     "tx": 6.5,
+     "tm": 3.8,
+     "rr": 69.2
+    }
+   ],
+   "tnWarm": 13.3,
+   "warmMonth": "juil.",
+   "txWarm": 24.9,
+   "tnCold": 0,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1152,
+   "gddYearDaily": 1180,
+   "gddSummerMonthly": 1065,
+   "frostDays": 62.2,
+   "lastSpringFrost": "26 avr.",
+   "firstAutumnFrost": "27 oct.",
+   "frostFreeDays": 184,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 802,
+   "rrWarmHalf": 434,
+   "dryMonths": 0,
+   "distanceKm": 16,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Köln/Bonn 02667 à 16 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Dresde",
+   "station": "Dresden-Klotzsche",
+   "id": "01048",
+   "lat": 51.1278,
+   "lon": 13.7543,
+   "alt": 228,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -2,
+     "tx": 3,
+     "tm": 0.6,
+     "rr": 42.1
+    },
+    {
+     "tn": -1.5,
+     "tx": 4.5,
+     "tm": 1.5,
+     "rr": 32.7
+    },
+    {
+     "tn": 1.1,
+     "tx": 8.5,
+     "tm": 4.7,
+     "rr": 42.1
+    },
+    {
+     "tn": 4.8,
+     "tx": 14.3,
+     "tm": 9.7,
+     "rr": 36.3
+    },
+    {
+     "tn": 8.9,
+     "tx": 18.8,
+     "tm": 14,
+     "rr": 62.9
+    },
+    {
+     "tn": 12.3,
+     "tx": 22.2,
+     "tm": 17.3,
+     "rr": 62.6
+    },
+    {
+     "tn": 14.3,
+     "tx": 24.5,
+     "tm": 19.4,
+     "rr": 84.5
+    },
+    {
+     "tn": 14.1,
+     "tx": 24.2,
+     "tm": 19.1,
+     "rr": 80.1
+    },
+    {
+     "tn": 10.4,
+     "tx": 19.1,
+     "tm": 14.6,
+     "rr": 51.7
+    },
+    {
+     "tn": 6.5,
+     "tx": 13.5,
+     "tm": 9.8,
+     "rr": 49.9
+    },
+    {
+     "tn": 2.4,
+     "tx": 7.6,
+     "tm": 5,
+     "rr": 47.5
+    },
+    {
+     "tn": -0.7,
+     "tx": 4.1,
+     "tm": 1.7,
+     "rr": 44
+    }
+   ],
+   "tnWarm": 14.3,
+   "warmMonth": "juil.",
+   "txWarm": 24.5,
+   "tnCold": -2,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1166,
+   "gddYearDaily": 1178,
+   "gddSummerMonthly": 1054,
+   "frostDays": 78.1,
+   "lastSpringFrost": "16 avr.",
+   "firstAutumnFrost": "29 oct.",
+   "frostFreeDays": 196,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 636,
+   "rrWarmHalf": 378,
+   "dryMonths": 0,
+   "distanceKm": 9,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Dresden-Klotzsche 01048 à 9 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Stuttgart",
+   "station": "Stuttgart (Schnarrenberg)",
+   "id": "04928",
+   "lat": 48.8281,
+   "lon": 9.2,
+   "alt": 314,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -0.6,
+     "tx": 4.9,
+     "tm": 2.1,
+     "rr": 38.9
+    },
+    {
+     "tn": -0.3,
+     "tx": 6.6,
+     "tm": 3,
+     "rr": 32.6
+    },
+    {
+     "tn": 2.5,
+     "tx": 11,
+     "tm": 6.6,
+     "rr": 41
+    },
+    {
+     "tn": 5.7,
+     "tx": 15.6,
+     "tm": 10.7,
+     "rr": 35.9
+    },
+    {
+     "tn": 9.7,
+     "tx": 19.6,
+     "tm": 14.6,
+     "rr": 76.2
+    },
+    {
+     "tn": 13.1,
+     "tx": 23,
+     "tm": 18.1,
+     "rr": 74.8
+    },
+    {
+     "tn": 15,
+     "tx": 25.2,
+     "tm": 20,
+     "rr": 81.3
+    },
+    {
+     "tn": 14.7,
+     "tx": 25.1,
+     "tm": 19.7,
+     "rr": 71.8
+    },
+    {
+     "tn": 10.8,
+     "tx": 20.3,
+     "tm": 15.3,
+     "rr": 50.3
+    },
+    {
+     "tn": 7.1,
+     "tx": 15.1,
+     "tm": 10.7,
+     "rr": 53.4
+    },
+    {
+     "tn": 3,
+     "tx": 9.1,
+     "tm": 5.9,
+     "rr": 49.9
+    },
+    {
+     "tn": 0.3,
+     "tx": 5.6,
+     "tm": 2.9,
+     "rr": 49.7
+    }
+   ],
+   "tnWarm": 15,
+   "warmMonth": "juil.",
+   "txWarm": 25.2,
+   "tnCold": -0.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1288,
+   "gddYearDaily": 1313,
+   "gddSummerMonthly": 1201,
+   "frostDays": 62.3,
+   "lastSpringFrost": "6 avr.",
+   "firstAutumnFrost": "5 nov.",
+   "frostFreeDays": 213,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 655,
+   "rrWarmHalf": 390,
+   "dryMonths": 0,
+   "distanceKm": 6,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Stuttgart (Schnarrenberg) 04928 à 6 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Leipzig",
+   "station": "Leipzig-Holzhausen",
+   "id": "02928",
+   "lat": 51.3151,
+   "lon": 12.4462,
+   "alt": 138,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -1.4,
+     "tx": 3.9,
+     "tm": 1.3,
+     "rr": 43.5
+    },
+    {
+     "tn": -1.1,
+     "tx": 5.4,
+     "tm": 2.1,
+     "rr": 34.1
+    },
+    {
+     "tn": 1.4,
+     "tx": 9.5,
+     "tm": 5.3,
+     "rr": 44.6
+    },
+    {
+     "tn": 4.7,
+     "tx": 15.2,
+     "tm": 10,
+     "rr": 34.8
+    },
+    {
+     "tn": 8.7,
+     "tx": 19.6,
+     "tm": 14.2,
+     "rr": 57
+    },
+    {
+     "tn": 12.2,
+     "tx": 22.9,
+     "tm": 17.6,
+     "rr": 60.1
+    },
+    {
+     "tn": 14.2,
+     "tx": 25.2,
+     "tm": 19.6,
+     "rr": 84.5
+    },
+    {
+     "tn": 14,
+     "tx": 24.9,
+     "tm": 19.2,
+     "rr": 65.1
+    },
+    {
+     "tn": 10.2,
+     "tx": 19.8,
+     "tm": 14.8,
+     "rr": 54.6
+    },
+    {
+     "tn": 6.4,
+     "tx": 14.3,
+     "tm": 10.1,
+     "rr": 43.5
+    },
+    {
+     "tn": 2.6,
+     "tx": 8.3,
+     "tm": 5.4,
+     "rr": 47.9
+    },
+    {
+     "tn": -0.2,
+     "tx": 4.7,
+     "tm": 2.3,
+     "rr": 45.4
+    }
+   ],
+   "tnWarm": 14.2,
+   "warmMonth": "juil.",
+   "txWarm": 25.2,
+   "tnCold": -1.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1194,
+   "gddYearDaily": 1208,
+   "gddSummerMonthly": 1089,
+   "frostDays": 71.2,
+   "lastSpringFrost": "14 avr.",
+   "firstAutumnFrost": "30 oct.",
+   "frostFreeDays": 199,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 615,
+   "rrWarmHalf": 356,
+   "dryMonths": 0,
+   "distanceKm": 6,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Leipzig-Holzhausen 02928 à 6 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Nuremberg",
+   "station": "Nürnberg",
+   "id": "03668",
+   "lat": 49.503,
+   "lon": 11.0549,
+   "alt": 314,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -2.5,
+     "tx": 3.5,
+     "tm": 0.7,
+     "rr": 40
+    },
+    {
+     "tn": -2.3,
+     "tx": 5.3,
+     "tm": 1.5,
+     "rr": 32.8
+    },
+    {
+     "tn": 0.4,
+     "tx": 10,
+     "tm": 5.1,
+     "rr": 39.1
+    },
+    {
+     "tn": 3.5,
+     "tx": 15.4,
+     "tm": 9.7,
+     "rr": 32.9
+    },
+    {
+     "tn": 7.8,
+     "tx": 19.7,
+     "tm": 14.1,
+     "rr": 61.3
+    },
+    {
+     "tn": 11.4,
+     "tx": 23.2,
+     "tm": 17.5,
+     "rr": 64
+    },
+    {
+     "tn": 13.3,
+     "tx": 25.1,
+     "tm": 19.4,
+     "rr": 76.7
+    },
+    {
+     "tn": 12.8,
+     "tx": 24.9,
+     "tm": 18.9,
+     "rr": 59.5
+    },
+    {
+     "tn": 8.8,
+     "tx": 19.9,
+     "tm": 14.2,
+     "rr": 48.9
+    },
+    {
+     "tn": 5.1,
+     "tx": 14.1,
+     "tm": 9.4,
+     "rr": 49.4
+    },
+    {
+     "tn": 1.5,
+     "tx": 7.8,
+     "tm": 4.7,
+     "rr": 47.1
+    },
+    {
+     "tn": -1.3,
+     "tx": 4.1,
+     "tm": 1.5,
+     "rr": 48.8
+    }
+   ],
+   "tnWarm": 13.3,
+   "warmMonth": "juil.",
+   "txWarm": 25.1,
+   "tnCold": -2.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1142,
+   "gddYearDaily": 1151,
+   "gddSummerMonthly": 1046,
+   "frostDays": 92.4,
+   "lastSpringFrost": "29 avr.",
+   "firstAutumnFrost": "17 oct.",
+   "frostFreeDays": 171,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 600,
+   "rrWarmHalf": 343,
+   "dryMonths": 0,
+   "distanceKm": 6,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Nürnberg 03668 à 6 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Hanovre",
+   "station": "Hannover",
+   "id": "02014",
+   "lat": 52.4644,
+   "lon": 9.6779,
+   "alt": 55,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -0.5,
+     "tx": 4.4,
+     "tm": 2.1,
+     "rr": 52.6
+    },
+    {
+     "tn": -0.5,
+     "tx": 5.5,
+     "tm": 2.6,
+     "rr": 40.5
+    },
+    {
+     "tn": 1.3,
+     "tx": 9.3,
+     "tm": 5.3,
+     "rr": 44.8
+    },
+    {
+     "tn": 4.2,
+     "tx": 14.7,
+     "tm": 9.5,
+     "rr": 35.5
+    },
+    {
+     "tn": 7.8,
+     "tx": 18.6,
+     "tm": 13.5,
+     "rr": 52
+    },
+    {
+     "tn": 11.1,
+     "tx": 21.7,
+     "tm": 16.6,
+     "rr": 52.7
+    },
+    {
+     "tn": 13.3,
+     "tx": 23.9,
+     "tm": 18.7,
+     "rr": 68.2
+    },
+    {
+     "tn": 13.1,
+     "tx": 23.7,
+     "tm": 18.4,
+     "rr": 65.3
+    },
+    {
+     "tn": 9.9,
+     "tx": 19.4,
+     "tm": 14.5,
+     "rr": 52.1
+    },
+    {
+     "tn": 6.5,
+     "tx": 14,
+     "tm": 10.2,
+     "rr": 56.7
+    },
+    {
+     "tn": 3.2,
+     "tx": 8.5,
+     "tm": 6,
+     "rr": 51.6
+    },
+    {
+     "tn": 0.5,
+     "tx": 5.3,
+     "tm": 3,
+     "rr": 54.6
+    }
+   ],
+   "tnWarm": 13.3,
+   "warmMonth": "juil.",
+   "txWarm": 23.9,
+   "tnCold": -0.5,
+   "coldMonth": "févr.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1070,
+   "gddYearDaily": 1086,
+   "gddSummerMonthly": 972,
+   "frostDays": 65.9,
+   "lastSpringFrost": "22 avr.",
+   "firstAutumnFrost": "29 oct.",
+   "frostFreeDays": 190,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 627,
+   "rrWarmHalf": 326,
+   "dryMonths": 0,
+   "distanceKm": 11,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Hannover 02014 à 11 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Fribourg-en-Brisgau",
+   "station": "Freiburg",
+   "id": "01443",
+   "lat": 48.0232,
+   "lon": 7.8343,
+   "alt": 237,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -0.2,
+     "tx": 5.9,
+     "tm": 2.9,
+     "rr": 48.6
+    },
+    {
+     "tn": 0,
+     "tx": 7.7,
+     "tm": 3.8,
+     "rr": 49.1
+    },
+    {
+     "tn": 2.7,
+     "tx": 12.3,
+     "tm": 7.5,
+     "rr": 54.3
+    },
+    {
+     "tn": 5.6,
+     "tx": 16.8,
+     "tm": 11.2,
+     "rr": 66
+    },
+    {
+     "tn": 9.8,
+     "tx": 20.7,
+     "tm": 15.3,
+     "rr": 103.4
+    },
+    {
+     "tn": 13.3,
+     "tx": 24.4,
+     "tm": 18.9,
+     "rr": 87.9
+    },
+    {
+     "tn": 15.2,
+     "tx": 26.5,
+     "tm": 20.8,
+     "rr": 92.2
+    },
+    {
+     "tn": 14.9,
+     "tx": 26.2,
+     "tm": 20.4,
+     "rr": 83.3
+    },
+    {
+     "tn": 10.9,
+     "tx": 21.4,
+     "tm": 15.9,
+     "rr": 76.4
+    },
+    {
+     "tn": 7.3,
+     "tx": 15.9,
+     "tm": 11.4,
+     "rr": 80
+    },
+    {
+     "tn": 3.3,
+     "tx": 9.9,
+     "tm": 6.6,
+     "rr": 70.5
+    },
+    {
+     "tn": 0.6,
+     "tx": 6.8,
+     "tm": 3.8,
+     "rr": 66.9
+    }
+   ],
+   "tnWarm": 15.2,
+   "warmMonth": "juil.",
+   "txWarm": 26.5,
+   "tnCold": -0.2,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1415,
+   "gddYearDaily": 1460,
+   "gddSummerMonthly": 1348,
+   "frostDays": 64.3,
+   "lastSpringFrost": "5 avr.",
+   "firstAutumnFrost": "8 nov.",
+   "frostFreeDays": 217,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 878,
+   "rrWarmHalf": 509,
+   "dryMonths": 0,
+   "distanceKm": 4,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Freiburg 01443 à 4 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Augsbourg",
+   "station": "Augsburg",
+   "id": "00232",
+   "lat": 48.4253,
+   "lon": 10.9417,
+   "alt": 462,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -3.2,
+     "tx": 3,
+     "tm": -0.1,
+     "rr": 45.1
+    },
+    {
+     "tn": -3.2,
+     "tx": 4.8,
+     "tm": 0.7,
+     "rr": 34.1
+    },
+    {
+     "tn": -0.3,
+     "tx": 9.5,
+     "tm": 4.4,
+     "rr": 47.3
+    },
+    {
+     "tn": 2.8,
+     "tx": 14.5,
+     "tm": 8.8,
+     "rr": 45.8
+    },
+    {
+     "tn": 7.2,
+     "tx": 18.8,
+     "tm": 13.2,
+     "rr": 84.8
+    },
+    {
+     "tn": 10.7,
+     "tx": 22.2,
+     "tm": 16.6,
+     "rr": 90.4
+    },
+    {
+     "tn": 12.2,
+     "tx": 24.2,
+     "tm": 18.3,
+     "rr": 94.3
+    },
+    {
+     "tn": 11.9,
+     "tx": 24.1,
+     "tm": 18,
+     "rr": 91.8
+    },
+    {
+     "tn": 8,
+     "tx": 19.1,
+     "tm": 13.4,
+     "rr": 61.9
+    },
+    {
+     "tn": 4.6,
+     "tx": 13.6,
+     "tm": 8.9,
+     "rr": 52.9
+    },
+    {
+     "tn": 0.7,
+     "tx": 7.1,
+     "tm": 3.9,
+     "rr": 50.2
+    },
+    {
+     "tn": -2.2,
+     "tx": 3.7,
+     "tm": 0.8,
+     "rr": 49.7
+    }
+   ],
+   "tnWarm": 12.2,
+   "warmMonth": "juil.",
+   "txWarm": 24.2,
+   "tnCold": -3.2,
+   "coldMonth": "janv.",
+   "monthsTn12": 1,
+   "monthsTn18": 0,
+   "gddSummerDaily": 987,
+   "gddYearDaily": 992,
+   "gddSummerMonthly": 905,
+   "frostDays": 104.2,
+   "lastSpringFrost": "27 avr.",
+   "firstAutumnFrost": "18 oct.",
+   "frostFreeDays": 174,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 748,
+   "rrWarmHalf": 469,
+   "dryMonths": 0,
+   "distanceKm": 7,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Augsburg 00232 à 7 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Brême",
+   "station": "Bremen",
+   "id": "00691",
+   "lat": 53.0451,
+   "lon": 8.7981,
+   "alt": 4,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -0.5,
+     "tx": 4.6,
+     "tm": 2.2,
+     "rr": 58.4
+    },
+    {
+     "tn": -0.5,
+     "tx": 5.6,
+     "tm": 2.6,
+     "rr": 43.6
+    },
+    {
+     "tn": 1.1,
+     "tx": 9.3,
+     "tm": 5.2,
+     "rr": 45.6
+    },
+    {
+     "tn": 3.9,
+     "tx": 14.5,
+     "tm": 9.4,
+     "rr": 39.5
+    },
+    {
+     "tn": 7.5,
+     "tx": 18.3,
+     "tm": 13.2,
+     "rr": 49.8
+    },
+    {
+     "tn": 10.5,
+     "tx": 21.3,
+     "tm": 16.2,
+     "rr": 62.3
+    },
+    {
+     "tn": 12.9,
+     "tx": 23.6,
+     "tm": 18.4,
+     "rr": 75.2
+    },
+    {
+     "tn": 12.6,
+     "tx": 23.3,
+     "tm": 18,
+     "rr": 69.3
+    },
+    {
+     "tn": 9.6,
+     "tx": 19.3,
+     "tm": 14.3,
+     "rr": 58.3
+    },
+    {
+     "tn": 6,
+     "tx": 14,
+     "tm": 10,
+     "rr": 57.1
+    },
+    {
+     "tn": 2.8,
+     "tx": 8.6,
+     "tm": 5.8,
+     "rr": 51.2
+    },
+    {
+     "tn": 0.5,
+     "tx": 5.4,
+     "tm": 3.1,
+     "rr": 59.9
+    }
+   ],
+   "tnWarm": 12.9,
+   "warmMonth": "juil.",
+   "txWarm": 23.6,
+   "tnCold": -0.5,
+   "coldMonth": "févr.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1014,
+   "gddYearDaily": 1026,
+   "gddSummerMonthly": 922,
+   "frostDays": 66.3,
+   "lastSpringFrost": "26 avr.",
+   "firstAutumnFrost": "28 oct.",
+   "frostFreeDays": 185,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 670,
+   "rrWarmHalf": 354,
+   "dryMonths": 0,
+   "distanceKm": 4,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Bremen 00691 à 4 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Münster",
+   "station": "Münster/Osnabrück",
+   "id": "01766",
+   "lat": 52.1344,
+   "lon": 7.6969,
+   "alt": 48,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": 0,
+     "tx": 5.2,
+     "tm": 2.7,
+     "rr": 64.5
+    },
+    {
+     "tn": 0,
+     "tx": 6.2,
+     "tm": 3.1,
+     "rr": 49.2
+    },
+    {
+     "tn": 1.9,
+     "tx": 10.1,
+     "tm": 5.9,
+     "rr": 49.6
+    },
+    {
+     "tn": 4.6,
+     "tx": 15,
+     "tm": 9.9,
+     "rr": 40.5
+    },
+    {
+     "tn": 8.2,
+     "tx": 18.9,
+     "tm": 13.7,
+     "rr": 54.8
+    },
+    {
+     "tn": 11.2,
+     "tx": 21.8,
+     "tm": 16.6,
+     "rr": 63.4
+    },
+    {
+     "tn": 13.4,
+     "tx": 24.2,
+     "tm": 18.7,
+     "rr": 73.9
+    },
+    {
+     "tn": 13,
+     "tx": 23.7,
+     "tm": 18.3,
+     "rr": 78.5
+    },
+    {
+     "tn": 9.9,
+     "tx": 19.5,
+     "tm": 14.5,
+     "rr": 68.7
+    },
+    {
+     "tn": 6.6,
+     "tx": 14.4,
+     "tm": 10.4,
+     "rr": 63.1
+    },
+    {
+     "tn": 3.3,
+     "tx": 9.1,
+     "tm": 6.3,
+     "rr": 61.5
+    },
+    {
+     "tn": 0.9,
+     "tx": 5.8,
+     "tm": 3.5,
+     "rr": 67.8
+    }
+   ],
+   "tnWarm": 13.4,
+   "warmMonth": "juil.",
+   "txWarm": 24.2,
+   "tnCold": 0,
+   "coldMonth": "févr.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1085,
+   "gddYearDaily": 1104,
+   "gddSummerMonthly": 990,
+   "frostDays": 62.3,
+   "lastSpringFrost": "24 avr.",
+   "firstAutumnFrost": "31 oct.",
+   "frostFreeDays": 190,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 736,
+   "rrWarmHalf": 380,
+   "dryMonths": 0,
+   "distanceKm": 20,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Münster/Osnabrück 01766 à 20 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Mannheim",
+   "station": "Mannheim",
+   "id": "05906",
+   "lat": 49.5063,
+   "lon": 8.5584,
+   "alt": 98,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -0.7,
+     "tx": 5.3,
+     "tm": 2.4,
+     "rr": 41.9
+    },
+    {
+     "tn": -0.5,
+     "tx": 7.3,
+     "tm": 3.4,
+     "rr": 40.6
+    },
+    {
+     "tn": 2.1,
+     "tx": 12.2,
+     "tm": 7.1,
+     "rr": 42.3
+    },
+    {
+     "tn": 5.1,
+     "tx": 17.2,
+     "tm": 11.3,
+     "rr": 40.5
+    },
+    {
+     "tn": 9.2,
+     "tx": 21,
+     "tm": 15.3,
+     "rr": 67.6
+    },
+    {
+     "tn": 12.7,
+     "tx": 24.5,
+     "tm": 18.8,
+     "rr": 63.8
+    },
+    {
+     "tn": 14.6,
+     "tx": 26.7,
+     "tm": 20.7,
+     "rr": 71.2
+    },
+    {
+     "tn": 14.4,
+     "tx": 26.5,
+     "tm": 20.3,
+     "rr": 61.7
+    },
+    {
+     "tn": 10.6,
+     "tx": 21.6,
+     "tm": 15.8,
+     "rr": 50
+    },
+    {
+     "tn": 6.7,
+     "tx": 15.5,
+     "tm": 10.9,
+     "rr": 53
+    },
+    {
+     "tn": 2.8,
+     "tx": 9.3,
+     "tm": 6.2,
+     "rr": 52.9
+    },
+    {
+     "tn": 0.4,
+     "tx": 5.9,
+     "tm": 3.3,
+     "rr": 55
+    }
+   ],
+   "tnWarm": 14.6,
+   "warmMonth": "juil.",
+   "txWarm": 26.7,
+   "tnCold": -0.7,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1388,
+   "gddYearDaily": 1412,
+   "gddSummerMonthly": 1322,
+   "frostDays": 66.4,
+   "lastSpringFrost": "14 avr.",
+   "firstAutumnFrost": "3 nov.",
+   "frostFreeDays": 204,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 641,
+   "rrWarmHalf": 355,
+   "dryMonths": 0,
+   "distanceKm": 7,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Mannheim 05906 à 7 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Karlsruhe",
+   "station": "Waghäusel-Kirrlach",
+   "id": "05275",
+   "lat": 49.2445,
+   "lon": 8.5374,
+   "alt": 105,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -0.4,
+     "tx": 5.3,
+     "tm": 2.5,
+     "rr": 49.3
+    },
+    {
+     "tn": 0,
+     "tx": 7.3,
+     "tm": 3.5,
+     "rr": 43
+    },
+    {
+     "tn": 2.5,
+     "tx": 12.1,
+     "tm": 7.2,
+     "rr": 47.5
+    },
+    {
+     "tn": 5.6,
+     "tx": 17.3,
+     "tm": 11.4,
+     "rr": 40.8
+    },
+    {
+     "tn": 9.8,
+     "tx": 21.2,
+     "tm": 15.6,
+     "rr": 69.7
+    },
+    {
+     "tn": 13.3,
+     "tx": 24.8,
+     "tm": 19.1,
+     "rr": 64
+    },
+    {
+     "tn": 15.3,
+     "tx": 26.8,
+     "tm": 21,
+     "rr": 66.8
+    },
+    {
+     "tn": 14.8,
+     "tx": 26.6,
+     "tm": 20.4,
+     "rr": 55.5
+    },
+    {
+     "tn": 10.8,
+     "tx": 21.6,
+     "tm": 15.8,
+     "rr": 54.8
+    },
+    {
+     "tn": 7,
+     "tx": 15.7,
+     "tm": 11,
+     "rr": 57.9
+    },
+    {
+     "tn": 3.3,
+     "tx": 9.4,
+     "tm": 6.2,
+     "rr": 59.1
+    },
+    {
+     "tn": 0.7,
+     "tx": 5.9,
+     "tm": 3.3,
+     "rr": 62.4
+    }
+   ],
+   "tnWarm": 15.3,
+   "warmMonth": "juil.",
+   "txWarm": 26.8,
+   "tnCold": -0.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1420,
+   "gddYearDaily": 1447,
+   "gddSummerMonthly": 1355,
+   "frostDays": 61.7,
+   "lastSpringFrost": "12 avr.",
+   "firstAutumnFrost": "4 nov.",
+   "frostFreeDays": 206,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 671,
+   "rrWarmHalf": 352,
+   "dryMonths": 0,
+   "distanceKm": 28,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Waghäusel-Kirrlach 05275 à 28 km, 30 années complètes 1991-2020",
+   "note": "station Waghäusel-Kirrlach à 28 km (Karlsruhe fermée en 2008, Rheinstetten ouverte en 2008)"
+  },
+  {
+   "name": "Kiel",
+   "station": "Kiel-Holtenau",
+   "id": "02564",
+   "lat": 54.3776,
+   "lon": 10.1424,
+   "alt": 28,
+   "years": 21,
+   "monthly": [
+    {
+     "tn": -0.3,
+     "tx": 4.1,
+     "tm": 2,
+     "rr": 67.6
+    },
+    {
+     "tn": -0.3,
+     "tx": 4.7,
+     "tm": 2.3,
+     "rr": 50.5
+    },
+    {
+     "tn": 1.4,
+     "tx": 8.1,
+     "tm": 4.5,
+     "rr": 49.9
+    },
+    {
+     "tn": 3.9,
+     "tx": 12.7,
+     "tm": 8.1,
+     "rr": 39.7
+    },
+    {
+     "tn": 7.2,
+     "tx": 16.6,
+     "tm": 12,
+     "rr": 51.4
+    },
+    {
+     "tn": 10.5,
+     "tx": 19.8,
+     "tm": 15.3,
+     "rr": 65.7
+    },
+    {
+     "tn": 12.9,
+     "tx": 22.2,
+     "tm": 17.7,
+     "rr": 83.8
+    },
+    {
+     "tn": 13,
+     "tx": 22.1,
+     "tm": 17.6,
+     "rr": 77.3
+    },
+    {
+     "tn": 10.6,
+     "tx": 18.2,
+     "tm": 14.2,
+     "rr": 65.6
+    },
+    {
+     "tn": 7,
+     "tx": 13.2,
+     "tm": 10,
+     "rr": 71.1
+    },
+    {
+     "tn": 3.4,
+     "tx": 8,
+     "tm": 5.8,
+     "rr": 63.8
+    },
+    {
+     "tn": 0.9,
+     "tx": 4.9,
+     "tm": 3,
+     "rr": 70.4
+    }
+   ],
+   "tnWarm": 13,
+   "warmMonth": "août",
+   "txWarm": 22.1,
+   "tnCold": -0.3,
+   "coldMonth": "févr.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 884,
+   "gddYearDaily": 890,
+   "gddSummerMonthly": 823,
+   "frostDays": 58.7,
+   "lastSpringFrost": "27 avr.",
+   "firstAutumnFrost": "6 nov.",
+   "frostFreeDays": 193,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 763,
+   "rrWarmHalf": 383,
+   "dryMonths": 0,
+   "distanceKm": 6,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Kiel-Holtenau 02564 à 6 km, 21 années complètes 1991-2020"
+  },
+  {
+   "name": "Rostock",
+   "station": "Rostock-Warnemünde",
+   "id": "04271",
+   "lat": 54.1803,
+   "lon": 12.0808,
+   "alt": 5,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -0.2,
+     "tx": 3.8,
+     "tm": 1.9,
+     "rr": 46.2
+    },
+    {
+     "tn": 0.1,
+     "tx": 4.4,
+     "tm": 2.2,
+     "rr": 38.1
+    },
+    {
+     "tn": 1.8,
+     "tx": 7.3,
+     "tm": 4.4,
+     "rr": 39.2
+    },
+    {
+     "tn": 5.2,
+     "tx": 12.2,
+     "tm": 8.4,
+     "rr": 34.2
+    },
+    {
+     "tn": 9,
+     "tx": 16.4,
+     "tm": 12.5,
+     "rr": 49.7
+    },
+    {
+     "tn": 12.6,
+     "tx": 19.7,
+     "tm": 16,
+     "rr": 69.6
+    },
+    {
+     "tn": 15,
+     "tx": 22,
+     "tm": 18.4,
+     "rr": 69.8
+    },
+    {
+     "tn": 15,
+     "tx": 22.2,
+     "tm": 18.4,
+     "rr": 68.5
+    },
+    {
+     "tn": 12,
+     "tx": 18.5,
+     "tm": 15,
+     "rr": 56.4
+    },
+    {
+     "tn": 7.9,
+     "tx": 13.3,
+     "tm": 10.5,
+     "rr": 48.2
+    },
+    {
+     "tn": 4,
+     "tx": 8,
+     "tm": 6,
+     "rr": 45.7
+    },
+    {
+     "tn": 1.1,
+     "tx": 4.9,
+     "tm": 3,
+     "rr": 50.9
+    }
+   ],
+   "tnWarm": 15,
+   "warmMonth": "août",
+   "txWarm": 22.2,
+   "tnCold": -0.2,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1002,
+   "gddYearDaily": 1009,
+   "gddSummerMonthly": 939,
+   "frostDays": 48.6,
+   "lastSpringFrost": "26 mars",
+   "firstAutumnFrost": "21 nov.",
+   "frostFreeDays": 240,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 616,
+   "rrWarmHalf": 348,
+   "dryMonths": 0,
+   "distanceKm": 11,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Rostock-Warnemünde 04271 à 11 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Magdebourg",
+   "station": "Magdeburg",
+   "id": "03126",
+   "lat": 52.1029,
+   "lon": 11.5827,
+   "alt": 79,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -1.4,
+     "tx": 4,
+     "tm": 1.4,
+     "rr": 38.3
+    },
+    {
+     "tn": -1.1,
+     "tx": 5.4,
+     "tm": 2.1,
+     "rr": 26.1
+    },
+    {
+     "tn": 1.1,
+     "tx": 9.6,
+     "tm": 5.2,
+     "rr": 34.9
+    },
+    {
+     "tn": 4.3,
+     "tx": 15.4,
+     "tm": 9.9,
+     "rr": 27.8
+    },
+    {
+     "tn": 8.3,
+     "tx": 19.6,
+     "tm": 14.1,
+     "rr": 56.1
+    },
+    {
+     "tn": 11.4,
+     "tx": 22.7,
+     "tm": 17.2,
+     "rr": 51.8
+    },
+    {
+     "tn": 13.6,
+     "tx": 25,
+     "tm": 19.3,
+     "rr": 60.9
+    },
+    {
+     "tn": 13.4,
+     "tx": 24.9,
+     "tm": 19,
+     "rr": 59.4
+    },
+    {
+     "tn": 10,
+     "tx": 20.2,
+     "tm": 14.8,
+     "rr": 43.3
+    },
+    {
+     "tn": 6.1,
+     "tx": 14.4,
+     "tm": 10,
+     "rr": 40
+    },
+    {
+     "tn": 2.5,
+     "tx": 8.3,
+     "tm": 5.4,
+     "rr": 36.8
+    },
+    {
+     "tn": -0.3,
+     "tx": 4.8,
+     "tm": 2.3,
+     "rr": 39.5
+    }
+   ],
+   "tnWarm": 13.6,
+   "warmMonth": "juil.",
+   "txWarm": 25,
+   "tnCold": -1.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1156,
+   "gddYearDaily": 1168,
+   "gddSummerMonthly": 1054,
+   "frostDays": 73.7,
+   "lastSpringFrost": "16 avr.",
+   "firstAutumnFrost": "29 oct.",
+   "frostFreeDays": 196,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 515,
+   "rrWarmHalf": 299,
+   "dryMonths": 2,
+   "distanceKm": 4,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Magdeburg 03126 à 4 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Erfurt",
+   "station": "Erfurt-Weimar",
+   "id": "01270",
+   "lat": 50.9827,
+   "lon": 10.9613,
+   "alt": 317,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -2.5,
+     "tx": 2.7,
+     "tm": 0.2,
+     "rr": 25
+    },
+    {
+     "tn": -2.3,
+     "tx": 4.1,
+     "tm": 1,
+     "rr": 22.9
+    },
+    {
+     "tn": 0.3,
+     "tx": 8.4,
+     "tm": 4.2,
+     "rr": 36.3
+    },
+    {
+     "tn": 3.5,
+     "tx": 13.8,
+     "tm": 8.8,
+     "rr": 34.2
+    },
+    {
+     "tn": 7.4,
+     "tx": 17.7,
+     "tm": 12.9,
+     "rr": 63.9
+    },
+    {
+     "tn": 10.8,
+     "tx": 21.1,
+     "tm": 16.1,
+     "rr": 55.7
+    },
+    {
+     "tn": 12.8,
+     "tx": 23.6,
+     "tm": 18.3,
+     "rr": 80.8
+    },
+    {
+     "tn": 12.7,
+     "tx": 23.6,
+     "tm": 18.1,
+     "rr": 58.7
+    },
+    {
+     "tn": 9.1,
+     "tx": 18.7,
+     "tm": 13.8,
+     "rr": 45.8
+    },
+    {
+     "tn": 5.4,
+     "tx": 13.1,
+     "tm": 9.1,
+     "rr": 37.6
+    },
+    {
+     "tn": 1.6,
+     "tx": 7.2,
+     "tm": 4.4,
+     "rr": 41.1
+    },
+    {
+     "tn": -1.4,
+     "tx": 3.6,
+     "tm": 1.2,
+     "rr": 32.6
+    }
+   ],
+   "tnWarm": 12.8,
+   "warmMonth": "juil.",
+   "txWarm": 23.6,
+   "tnCold": -2.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 989,
+   "gddYearDaily": 998,
+   "gddSummerMonthly": 895,
+   "frostDays": 89.6,
+   "lastSpringFrost": "24 avr.",
+   "firstAutumnFrost": "22 oct.",
+   "frostFreeDays": 181,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 535,
+   "rrWarmHalf": 339,
+   "dryMonths": 2,
+   "distanceKm": 5,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Erfurt-Weimar 01270 à 5 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Ratisbonne",
+   "station": "Regensburg",
+   "id": "04104",
+   "lat": 49.0425,
+   "lon": 12.1019,
+   "alt": 365,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -2.9,
+     "tx": 2.3,
+     "tm": -0.4,
+     "rr": 48.3
+    },
+    {
+     "tn": -2.5,
+     "tx": 4.7,
+     "tm": 0.7,
+     "rr": 37.1
+    },
+    {
+     "tn": 0.5,
+     "tx": 10.3,
+     "tm": 4.9,
+     "rr": 43.6
+    },
+    {
+     "tn": 3.8,
+     "tx": 16.5,
+     "tm": 9.7,
+     "rr": 35.9
+    },
+    {
+     "tn": 8.1,
+     "tx": 20.7,
+     "tm": 14.2,
+     "rr": 60.2
+    },
+    {
+     "tn": 11.7,
+     "tx": 24.2,
+     "tm": 17.6,
+     "rr": 80
+    },
+    {
+     "tn": 13.4,
+     "tx": 26.1,
+     "tm": 19.3,
+     "rr": 76.9
+    },
+    {
+     "tn": 13.2,
+     "tx": 25.8,
+     "tm": 18.9,
+     "rr": 72
+    },
+    {
+     "tn": 9.2,
+     "tx": 20.3,
+     "tm": 14.1,
+     "rr": 49.9
+    },
+    {
+     "tn": 5.3,
+     "tx": 13.9,
+     "tm": 9,
+     "rr": 49
+    },
+    {
+     "tn": 1.5,
+     "tx": 6.9,
+     "tm": 4,
+     "rr": 48.1
+    },
+    {
+     "tn": -1.6,
+     "tx": 2.9,
+     "tm": 0.6,
+     "rr": 54.3
+    }
+   ],
+   "tnWarm": 13.4,
+   "warmMonth": "juil.",
+   "txWarm": 26.1,
+   "tnCold": -2.9,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1135,
+   "gddYearDaily": 1140,
+   "gddSummerMonthly": 1048,
+   "frostDays": 93.3,
+   "lastSpringFrost": "23 avr.",
+   "firstAutumnFrost": "21 oct.",
+   "frostFreeDays": 181,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 655,
+   "rrWarmHalf": 375,
+   "dryMonths": 0,
+   "distanceKm": 3,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Regensburg 04104 à 3 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Wurtzbourg",
+   "station": "Würzburg",
+   "id": "05705",
+   "lat": 49.7704,
+   "lon": 9.9576,
+   "alt": 268,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -1.4,
+     "tx": 3.8,
+     "tm": 1.2,
+     "rr": 40
+    },
+    {
+     "tn": -1.2,
+     "tx": 5.6,
+     "tm": 2,
+     "rr": 35.8
+    },
+    {
+     "tn": 1.6,
+     "tx": 10.4,
+     "tm": 5.8,
+     "rr": 40.2
+    },
+    {
+     "tn": 4.9,
+     "tx": 15.8,
+     "tm": 10.3,
+     "rr": 32.7
+    },
+    {
+     "tn": 8.9,
+     "tx": 19.9,
+     "tm": 14.4,
+     "rr": 57.3
+    },
+    {
+     "tn": 12.3,
+     "tx": 23.3,
+     "tm": 17.8,
+     "rr": 52.9
+    },
+    {
+     "tn": 14.1,
+     "tx": 25.5,
+     "tm": 19.7,
+     "rr": 65.8
+    },
+    {
+     "tn": 13.8,
+     "tx": 25.4,
+     "tm": 19.3,
+     "rr": 56.3
+    },
+    {
+     "tn": 10,
+     "tx": 20.4,
+     "tm": 14.8,
+     "rr": 47.2
+    },
+    {
+     "tn": 6.2,
+     "tx": 14.3,
+     "tm": 9.9,
+     "rr": 47.6
+    },
+    {
+     "tn": 2.4,
+     "tx": 8,
+     "tm": 5,
+     "rr": 46.2
+    },
+    {
+     "tn": -0.4,
+     "tx": 4.5,
+     "tm": 2,
+     "rr": 51.5
+    }
+   ],
+   "tnWarm": 14.1,
+   "warmMonth": "juil.",
+   "txWarm": 25.5,
+   "tnCold": -1.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1205,
+   "gddYearDaily": 1217,
+   "gddSummerMonthly": 1108,
+   "frostDays": 73.4,
+   "lastSpringFrost": "16 avr.",
+   "firstAutumnFrost": "31 oct.",
+   "frostFreeDays": 198,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 574,
+   "rrWarmHalf": 312,
+   "dryMonths": 0,
+   "distanceKm": 3,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Würzburg 05705 à 3 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Sarrebruck",
+   "station": "Saarbrücken-Ensheim",
+   "id": "04336",
+   "lat": 49.2128,
+   "lon": 7.1077,
+   "alt": 319,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -1,
+     "tx": 4,
+     "tm": 1.5,
+     "rr": 76.2
+    },
+    {
+     "tn": -0.8,
+     "tx": 5.7,
+     "tm": 2.3,
+     "rr": 65.2
+    },
+    {
+     "tn": 1.8,
+     "tx": 10.3,
+     "tm": 5.8,
+     "rr": 65.1
+    },
+    {
+     "tn": 4.7,
+     "tx": 14.9,
+     "tm": 9.7,
+     "rr": 50
+    },
+    {
+     "tn": 8.3,
+     "tx": 18.7,
+     "tm": 13.5,
+     "rr": 73.3
+    },
+    {
+     "tn": 11.5,
+     "tx": 22.1,
+     "tm": 16.8,
+     "rr": 63.5
+    },
+    {
+     "tn": 13.4,
+     "tx": 24.2,
+     "tm": 18.7,
+     "rr": 75.3
+    },
+    {
+     "tn": 13.2,
+     "tx": 24,
+     "tm": 18.3,
+     "rr": 71.1
+    },
+    {
+     "tn": 9.6,
+     "tx": 19.5,
+     "tm": 14.2,
+     "rr": 66.5
+    },
+    {
+     "tn": 6.4,
+     "tx": 14.1,
+     "tm": 10,
+     "rr": 74.1
+    },
+    {
+     "tn": 2.7,
+     "tx": 8.2,
+     "tm": 5.4,
+     "rr": 80.7
+    },
+    {
+     "tn": 0,
+     "tx": 4.7,
+     "tm": 2.4,
+     "rr": 99.8
+    }
+   ],
+   "tnWarm": 13.4,
+   "warmMonth": "juil.",
+   "txWarm": 24.2,
+   "tnCold": -1,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1069,
+   "gddYearDaily": 1082,
+   "gddSummerMonthly": 966,
+   "frostDays": 72.1,
+   "lastSpringFrost": "13 avr.",
+   "firstAutumnFrost": "28 oct.",
+   "frostFreeDays": 199,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 861,
+   "rrWarmHalf": 400,
+   "dryMonths": 0,
+   "distanceKm": 9,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Saarbrücken-Ensheim 04336 à 9 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Bielefeld",
+   "station": "Salzuflen, Bad",
+   "id": "04371",
+   "lat": 52.1042,
+   "lon": 8.7521,
+   "alt": 135,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -0.2,
+     "tx": 4.3,
+     "tm": 2.1,
+     "rr": 76.8
+    },
+    {
+     "tn": -0.1,
+     "tx": 5.5,
+     "tm": 2.6,
+     "rr": 58.6
+    },
+    {
+     "tn": 2,
+     "tx": 9.3,
+     "tm": 5.5,
+     "rr": 57.2
+    },
+    {
+     "tn": 4.9,
+     "tx": 14.3,
+     "tm": 9.6,
+     "rr": 45.8
+    },
+    {
+     "tn": 8.2,
+     "tx": 18.2,
+     "tm": 13.3,
+     "rr": 60
+    },
+    {
+     "tn": 11.2,
+     "tx": 21.1,
+     "tm": 16.2,
+     "rr": 70.6
+    },
+    {
+     "tn": 13.4,
+     "tx": 23.4,
+     "tm": 18.3,
+     "rr": 78.6
+    },
+    {
+     "tn": 13.4,
+     "tx": 23.2,
+     "tm": 18,
+     "rr": 79.7
+    },
+    {
+     "tn": 10.3,
+     "tx": 19,
+     "tm": 14.3,
+     "rr": 67.7
+    },
+    {
+     "tn": 6.9,
+     "tx": 13.8,
+     "tm": 10.1,
+     "rr": 67
+    },
+    {
+     "tn": 3.5,
+     "tx": 8.4,
+     "tm": 5.9,
+     "rr": 65.9
+    },
+    {
+     "tn": 0.7,
+     "tx": 5.1,
+     "tm": 2.9,
+     "rr": 75.3
+    }
+   ],
+   "tnWarm": 13.4,
+   "warmMonth": "juil.",
+   "txWarm": 23.4,
+   "tnCold": -0.2,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1025,
+   "gddYearDaily": 1040,
+   "gddSummerMonthly": 922,
+   "frostDays": 59.1,
+   "lastSpringFrost": "21 avr.",
+   "firstAutumnFrost": "3 nov.",
+   "frostFreeDays": 197,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 803,
+   "rrWarmHalf": 402,
+   "dryMonths": 0,
+   "distanceKm": 18,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Salzuflen, Bad 04371 à 18 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Düsseldorf",
+   "station": "Düsseldorf",
+   "id": "01078",
+   "lat": 51.296,
+   "lon": 6.7686,
+   "alt": 37,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": 0.5,
+     "tx": 6,
+     "tm": 3.4,
+     "rr": 61.5
+    },
+    {
+     "tn": 0.7,
+     "tx": 7.2,
+     "tm": 4,
+     "rr": 56.4
+    },
+    {
+     "tn": 2.6,
+     "tx": 11.1,
+     "tm": 6.9,
+     "rr": 54.1
+    },
+    {
+     "tn": 5,
+     "tx": 15.6,
+     "tm": 10.5,
+     "rr": 46.4
+    },
+    {
+     "tn": 8.7,
+     "tx": 19.4,
+     "tm": 14.3,
+     "rr": 61.1
+    },
+    {
+     "tn": 11.7,
+     "tx": 22.5,
+     "tm": 17.3,
+     "rr": 65.7
+    },
+    {
+     "tn": 14,
+     "tx": 24.7,
+     "tm": 19.4,
+     "rr": 73.2
+    },
+    {
+     "tn": 13.7,
+     "tx": 24.2,
+     "tm": 18.9,
+     "rr": 77
+    },
+    {
+     "tn": 10.7,
+     "tx": 20.1,
+     "tm": 15.3,
+     "rr": 60.3
+    },
+    {
+     "tn": 7.5,
+     "tx": 15.2,
+     "tm": 11.2,
+     "rr": 61.2
+    },
+    {
+     "tn": 3.9,
+     "tx": 10,
+     "tm": 7.1,
+     "rr": 63.8
+    },
+    {
+     "tn": 1.5,
+     "tx": 6.6,
+     "tm": 4.2,
+     "rr": 70
+    }
+   ],
+   "tnWarm": 14,
+   "warmMonth": "juil.",
+   "txWarm": 24.7,
+   "tnCold": 0.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1204,
+   "gddYearDaily": 1235,
+   "gddSummerMonthly": 1129,
+   "frostDays": 53.1,
+   "lastSpringFrost": "17 avr.",
+   "firstAutumnFrost": "3 nov.",
+   "frostFreeDays": 200,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 751,
+   "rrWarmHalf": 384,
+   "dryMonths": 0,
+   "distanceKm": 7,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Düsseldorf 01078 à 7 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Kempten",
+   "station": "Kempten",
+   "id": "02559",
+   "lat": 47.7233,
+   "lon": 10.3348,
+   "alt": 705,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -4.6,
+     "tx": 3.5,
+     "tm": -0.8,
+     "rr": 80.7
+    },
+    {
+     "tn": -4.5,
+     "tx": 4.9,
+     "tm": -0.1,
+     "rr": 73
+    },
+    {
+     "tn": -1,
+     "tx": 9.2,
+     "tm": 3.7,
+     "rr": 86.3
+    },
+    {
+     "tn": 2,
+     "tx": 13.7,
+     "tm": 7.7,
+     "rr": 74.3
+    },
+    {
+     "tn": 6.4,
+     "tx": 17.9,
+     "tm": 12.1,
+     "rr": 124.1
+    },
+    {
+     "tn": 10.3,
+     "tx": 21.4,
+     "tm": 15.7,
+     "rr": 145.7
+    },
+    {
+     "tn": 12,
+     "tx": 23.2,
+     "tm": 17.4,
+     "rr": 139.4
+    },
+    {
+     "tn": 11.7,
+     "tx": 23.1,
+     "tm": 17,
+     "rr": 146.9
+    },
+    {
+     "tn": 8,
+     "tx": 18.4,
+     "tm": 12.7,
+     "rr": 100.4
+    },
+    {
+     "tn": 4.3,
+     "tx": 14,
+     "tm": 8.6,
+     "rr": 81.3
+    },
+    {
+     "tn": -0.5,
+     "tx": 8,
+     "tm": 3.3,
+     "rr": 82
+    },
+    {
+     "tn": -3.6,
+     "tx": 4.2,
+     "tm": 0.1,
+     "rr": 90
+    }
+   ],
+   "tnWarm": 12,
+   "warmMonth": "juil.",
+   "txWarm": 23.2,
+   "tnCold": -4.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 851,
+   "gddYearDaily": 854,
+   "gddSummerMonthly": 763,
+   "frostDays": 118.1,
+   "lastSpringFrost": "30 avr.",
+   "firstAutumnFrost": "17 oct.",
+   "frostFreeDays": 170,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1224,
+   "rrWarmHalf": 731,
+   "dryMonths": 0,
+   "distanceKm": 2,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Kempten 02559 à 2 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Garmisch-Partenkirchen",
+   "station": "Garmisch-Partenkirchen",
+   "id": "01550",
+   "lat": 47.483,
+   "lon": 11.0621,
+   "alt": 719,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -5.8,
+     "tx": 3.2,
+     "tm": -2.1,
+     "rr": 77.3
+    },
+    {
+     "tn": -5,
+     "tx": 5.6,
+     "tm": -0.5,
+     "rr": 65
+    },
+    {
+     "tn": -1.7,
+     "tx": 10,
+     "tm": 3.5,
+     "rr": 90.3
+    },
+    {
+     "tn": 1.7,
+     "tx": 14.5,
+     "tm": 7.8,
+     "rr": 87.2
+    },
+    {
+     "tn": 5.9,
+     "tx": 18.4,
+     "tm": 12.1,
+     "rr": 143.4
+    },
+    {
+     "tn": 9.6,
+     "tx": 21.6,
+     "tm": 15.5,
+     "rr": 177.1
+    },
+    {
+     "tn": 11.2,
+     "tx": 23.4,
+     "tm": 17.1,
+     "rr": 172.6
+    },
+    {
+     "tn": 11,
+     "tx": 23,
+     "tm": 16.6,
+     "rr": 190.6
+    },
+    {
+     "tn": 7.5,
+     "tx": 18.7,
+     "tm": 12.5,
+     "rr": 115.4
+    },
+    {
+     "tn": 3.6,
+     "tx": 14.7,
+     "tm": 8.2,
+     "rr": 91.1
+    },
+    {
+     "tn": -1.1,
+     "tx": 8.3,
+     "tm": 2.7,
+     "rr": 79
+    },
+    {
+     "tn": -4.6,
+     "tx": 3.3,
+     "tm": -1.4,
+     "rr": 77.8
+    }
+   ],
+   "tnWarm": 11.2,
+   "warmMonth": "juil.",
+   "txWarm": 23.4,
+   "tnCold": -5.8,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 812,
+   "gddYearDaily": 814,
+   "gddSummerMonthly": 728,
+   "frostDays": 134,
+   "lastSpringFrost": "28 avr.",
+   "firstAutumnFrost": "16 oct.",
+   "frostFreeDays": 171,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1366,
+   "rrWarmHalf": 886,
+   "dryMonths": 0,
+   "distanceKm": 3,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Garmisch-Partenkirchen 01550 à 3 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Passau",
+   "station": "Aldersbach-Kramersepp",
+   "id": "00073",
+   "lat": 48.6183,
+   "lon": 13.062,
+   "alt": 374,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -3.6,
+     "tx": 2.4,
+     "tm": -0.6,
+     "rr": 54.7
+    },
+    {
+     "tn": -3,
+     "tx": 4.8,
+     "tm": 0.6,
+     "rr": 46.3
+    },
+    {
+     "tn": 0.3,
+     "tx": 10.2,
+     "tm": 4.9,
+     "rr": 56.9
+    },
+    {
+     "tn": 3.6,
+     "tx": 16,
+     "tm": 9.7,
+     "rr": 44.6
+    },
+    {
+     "tn": 8.3,
+     "tx": 20.5,
+     "tm": 14.4,
+     "rr": 81.1
+    },
+    {
+     "tn": 11.8,
+     "tx": 23.8,
+     "tm": 17.8,
+     "rr": 88
+    },
+    {
+     "tn": 13.1,
+     "tx": 25.7,
+     "tm": 19.2,
+     "rr": 91.3
+    },
+    {
+     "tn": 12.9,
+     "tx": 25.5,
+     "tm": 18.8,
+     "rr": 80.7
+    },
+    {
+     "tn": 8.9,
+     "tx": 20.3,
+     "tm": 14,
+     "rr": 64.2
+    },
+    {
+     "tn": 5,
+     "tx": 14.4,
+     "tm": 9.2,
+     "rr": 55.6
+    },
+    {
+     "tn": 1.3,
+     "tx": 7.3,
+     "tm": 4.1,
+     "rr": 53.9
+    },
+    {
+     "tn": -2,
+     "tx": 3.1,
+     "tm": 0.5,
+     "rr": 59.1
+    }
+   ],
+   "tnWarm": 13.1,
+   "warmMonth": "juil.",
+   "txWarm": 25.7,
+   "tnCold": -3.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1138,
+   "gddYearDaily": 1144,
+   "gddSummerMonthly": 1053,
+   "frostDays": 98.2,
+   "lastSpringFrost": "18 avr.",
+   "firstAutumnFrost": "22 oct.",
+   "frostFreeDays": 187,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 776,
+   "rrWarmHalf": 450,
+   "dryMonths": 0,
+   "distanceKm": 29,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Aldersbach-Kramersepp 00073 à 29 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Bayreuth",
+   "station": "Heinersreuth-Vollhof",
+   "id": "00320",
+   "lat": 49.9666,
+   "lon": 11.5198,
+   "alt": 350,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -3,
+     "tx": 2.8,
+     "tm": 0,
+     "rr": 58.4
+    },
+    {
+     "tn": -2.9,
+     "tx": 4.6,
+     "tm": 0.7,
+     "rr": 46
+    },
+    {
+     "tn": -0.3,
+     "tx": 9.4,
+     "tm": 4.3,
+     "rr": 48.6
+    },
+    {
+     "tn": 2.4,
+     "tx": 15.1,
+     "tm": 8.7,
+     "rr": 36.4
+    },
+    {
+     "tn": 6.6,
+     "tx": 19.4,
+     "tm": 13.2,
+     "rr": 61
+    },
+    {
+     "tn": 10.3,
+     "tx": 22.8,
+     "tm": 16.7,
+     "rr": 73.7
+    },
+    {
+     "tn": 12,
+     "tx": 24.8,
+     "tm": 18.3,
+     "rr": 87.3
+    },
+    {
+     "tn": 11.6,
+     "tx": 24.5,
+     "tm": 17.8,
+     "rr": 63.7
+    },
+    {
+     "tn": 7.8,
+     "tx": 19.6,
+     "tm": 13.2,
+     "rr": 62.7
+    },
+    {
+     "tn": 4.5,
+     "tx": 13.7,
+     "tm": 8.8,
+     "rr": 53
+    },
+    {
+     "tn": 1.2,
+     "tx": 7.2,
+     "tm": 4.1,
+     "rr": 56.8
+    },
+    {
+     "tn": -1.6,
+     "tx": 3.5,
+     "tm": 1,
+     "rr": 64.2
+    }
+   ],
+   "tnWarm": 12,
+   "warmMonth": "juil.",
+   "txWarm": 24.8,
+   "tnCold": -3,
+   "coldMonth": "janv.",
+   "monthsTn12": 1,
+   "monthsTn18": 0,
+   "gddSummerDaily": 975,
+   "gddYearDaily": 980,
+   "gddSummerMonthly": 897,
+   "frostDays": 102.3,
+   "lastSpringFrost": "1 mai",
+   "firstAutumnFrost": "13 oct.",
+   "frostFreeDays": 165,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 712,
+   "rrWarmHalf": 385,
+   "dryMonths": 0,
+   "distanceKm": 5,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Heinersreuth-Vollhof 00320 à 5 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Hof",
+   "station": "Hof",
+   "id": "02261",
+   "lat": 50.3123,
+   "lon": 11.876,
+   "alt": 565,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -3.8,
+     "tx": 1,
+     "tm": -1.3,
+     "rr": 55.3
+    },
+    {
+     "tn": -3.6,
+     "tx": 2.5,
+     "tm": -0.6,
+     "rr": 46
+    },
+    {
+     "tn": -0.8,
+     "tx": 6.9,
+     "tm": 2.8,
+     "rr": 49.3
+    },
+    {
+     "tn": 2.6,
+     "tx": 12.6,
+     "tm": 7.6,
+     "rr": 38.5
+    },
+    {
+     "tn": 6.7,
+     "tx": 16.9,
+     "tm": 11.9,
+     "rr": 58.8
+    },
+    {
+     "tn": 10,
+     "tx": 20.2,
+     "tm": 15.2,
+     "rr": 69.5
+    },
+    {
+     "tn": 12,
+     "tx": 22.4,
+     "tm": 17.2,
+     "rr": 86.6
+    },
+    {
+     "tn": 11.7,
+     "tx": 22.3,
+     "tm": 16.9,
+     "rr": 75.3
+    },
+    {
+     "tn": 8,
+     "tx": 17.3,
+     "tm": 12.4,
+     "rr": 61.4
+    },
+    {
+     "tn": 4.4,
+     "tx": 11.6,
+     "tm": 7.8,
+     "rr": 55.5
+    },
+    {
+     "tn": 0.6,
+     "tx": 5.5,
+     "tm": 2.9,
+     "rr": 54.7
+    },
+    {
+     "tn": -2.5,
+     "tx": 1.8,
+     "tm": -0.3,
+     "rr": 61.7
+    }
+   ],
+   "tnWarm": 12,
+   "warmMonth": "juil.",
+   "txWarm": 22.4,
+   "tnCold": -3.8,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 811,
+   "gddYearDaily": 813,
+   "gddSummerMonthly": 722,
+   "frostDays": 110.5,
+   "lastSpringFrost": "29 avr.",
+   "firstAutumnFrost": "18 oct.",
+   "frostFreeDays": 173,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 713,
+   "rrWarmHalf": 390,
+   "dryMonths": 0,
+   "distanceKm": 3,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Hof 02261 à 3 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Ulm",
+   "station": "Merklingen",
+   "id": "02814",
+   "lat": 48.5122,
+   "lon": 9.7644,
+   "alt": 687,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -3.8,
+     "tx": 2.1,
+     "tm": -0.9,
+     "rr": 73.4
+    },
+    {
+     "tn": -3.8,
+     "tx": 3.5,
+     "tm": -0.3,
+     "rr": 65.3
+    },
+    {
+     "tn": -0.9,
+     "tx": 7.8,
+     "tm": 3.3,
+     "rr": 75.4
+    },
+    {
+     "tn": 2.3,
+     "tx": 12.8,
+     "tm": 7.6,
+     "rr": 61.4
+    },
+    {
+     "tn": 6.3,
+     "tx": 16.9,
+     "tm": 11.7,
+     "rr": 96
+    },
+    {
+     "tn": 9.8,
+     "tx": 20.4,
+     "tm": 15.2,
+     "rr": 94.2
+    },
+    {
+     "tn": 11.4,
+     "tx": 22.4,
+     "tm": 16.9,
+     "rr": 102.5
+    },
+    {
+     "tn": 11.4,
+     "tx": 22.4,
+     "tm": 16.7,
+     "rr": 83
+    },
+    {
+     "tn": 7.6,
+     "tx": 17.5,
+     "tm": 12.3,
+     "rr": 69.2
+    },
+    {
+     "tn": 4.2,
+     "tx": 12.4,
+     "tm": 8,
+     "rr": 72.9
+    },
+    {
+     "tn": 0,
+     "tx": 6.3,
+     "tm": 3,
+     "rr": 71.9
+    },
+    {
+     "tn": -3,
+     "tx": 2.8,
+     "tm": -0.1,
+     "rr": 84
+    }
+   ],
+   "tnWarm": 11.4,
+   "warmMonth": "juil.",
+   "txWarm": 22.4,
+   "tnCold": -3.8,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 787,
+   "gddYearDaily": 790,
+   "gddSummerMonthly": 699,
+   "frostDays": 116.9,
+   "lastSpringFrost": "1 mai",
+   "firstAutumnFrost": "18 oct.",
+   "frostFreeDays": 170,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 949,
+   "rrWarmHalf": 506,
+   "dryMonths": 0,
+   "distanceKm": 21,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Merklingen 02814 à 21 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Constance",
+   "station": "Konstanz",
+   "id": "02712",
+   "lat": 47.6952,
+   "lon": 9.1307,
+   "alt": 428,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -1,
+     "tx": 3.9,
+     "tm": 1.2,
+     "rr": 45.8
+    },
+    {
+     "tn": -0.9,
+     "tx": 5.8,
+     "tm": 2.1,
+     "rr": 44.8
+    },
+    {
+     "tn": 2,
+     "tx": 11.1,
+     "tm": 6,
+     "rr": 50.6
+    },
+    {
+     "tn": 5.2,
+     "tx": 16,
+     "tm": 10.2,
+     "rr": 56.5
+    },
+    {
+     "tn": 9.5,
+     "tx": 20.3,
+     "tm": 14.5,
+     "rr": 89.2
+    },
+    {
+     "tn": 13.2,
+     "tx": 23.9,
+     "tm": 18.1,
+     "rr": 99.7
+    },
+    {
+     "tn": 15,
+     "tx": 25.7,
+     "tm": 19.9,
+     "rr": 96.3
+    },
+    {
+     "tn": 14.8,
+     "tx": 25.3,
+     "tm": 19.5,
+     "rr": 97.7
+    },
+    {
+     "tn": 11.1,
+     "tx": 20.3,
+     "tm": 15,
+     "rr": 69.4
+    },
+    {
+     "tn": 7.3,
+     "tx": 14.6,
+     "tm": 10.3,
+     "rr": 62.8
+    },
+    {
+     "tn": 2.9,
+     "tx": 8.2,
+     "tm": 5.2,
+     "rr": 57.5
+    },
+    {
+     "tn": -0.1,
+     "tx": 4.5,
+     "tm": 2,
+     "rr": 63.2
+    }
+   ],
+   "tnWarm": 15,
+   "warmMonth": "juil.",
+   "txWarm": 25.7,
+   "tnCold": -1,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1241,
+   "gddYearDaily": 1253,
+   "gddSummerMonthly": 1147,
+   "frostDays": 67.5,
+   "lastSpringFrost": "7 avr.",
+   "firstAutumnFrost": "13 nov.",
+   "frostFreeDays": 219,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 834,
+   "rrWarmHalf": 509,
+   "dryMonths": 0,
+   "distanceKm": 5,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Konstanz 02712 à 5 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Heidelberg",
+   "station": "Mannheim",
+   "id": "05906",
+   "lat": 49.5063,
+   "lon": 8.5584,
+   "alt": 98,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -0.7,
+     "tx": 5.3,
+     "tm": 2.4,
+     "rr": 41.9
+    },
+    {
+     "tn": -0.5,
+     "tx": 7.3,
+     "tm": 3.4,
+     "rr": 40.6
+    },
+    {
+     "tn": 2.1,
+     "tx": 12.2,
+     "tm": 7.1,
+     "rr": 42.3
+    },
+    {
+     "tn": 5.1,
+     "tx": 17.2,
+     "tm": 11.3,
+     "rr": 40.5
+    },
+    {
+     "tn": 9.2,
+     "tx": 21,
+     "tm": 15.3,
+     "rr": 67.6
+    },
+    {
+     "tn": 12.7,
+     "tx": 24.5,
+     "tm": 18.8,
+     "rr": 63.8
+    },
+    {
+     "tn": 14.6,
+     "tx": 26.7,
+     "tm": 20.7,
+     "rr": 71.2
+    },
+    {
+     "tn": 14.4,
+     "tx": 26.5,
+     "tm": 20.3,
+     "rr": 61.7
+    },
+    {
+     "tn": 10.6,
+     "tx": 21.6,
+     "tm": 15.8,
+     "rr": 50
+    },
+    {
+     "tn": 6.7,
+     "tx": 15.5,
+     "tm": 10.9,
+     "rr": 53
+    },
+    {
+     "tn": 2.8,
+     "tx": 9.3,
+     "tm": 6.2,
+     "rr": 52.9
+    },
+    {
+     "tn": 0.4,
+     "tx": 5.9,
+     "tm": 3.3,
+     "rr": 55
+    }
+   ],
+   "tnWarm": 14.6,
+   "warmMonth": "juil.",
+   "txWarm": 26.7,
+   "tnCold": -0.7,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1388,
+   "gddYearDaily": 1412,
+   "gddSummerMonthly": 1322,
+   "frostDays": 66.4,
+   "lastSpringFrost": "14 avr.",
+   "firstAutumnFrost": "3 nov.",
+   "frostFreeDays": 204,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 641,
+   "rrWarmHalf": 355,
+   "dryMonths": 0,
+   "distanceKm": 14,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Mannheim 05906 à 14 km, 30 années complètes 1991-2020",
+   "note": "station Mannheim à 14 km"
+  },
+  {
+   "name": "Trèves",
+   "station": "Trier-Petrisberg",
+   "id": "05100",
+   "lat": 49.7479,
+   "lon": 6.6583,
+   "alt": 261,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -0.4,
+     "tx": 4.5,
+     "tm": 2,
+     "rr": 63.5
+    },
+    {
+     "tn": -0.2,
+     "tx": 6.1,
+     "tm": 2.8,
+     "rr": 53
+    },
+    {
+     "tn": 2.2,
+     "tx": 10.8,
+     "tm": 6.2,
+     "rr": 51.3
+    },
+    {
+     "tn": 4.9,
+     "tx": 15.7,
+     "tm": 10,
+     "rr": 44.2
+    },
+    {
+     "tn": 8.6,
+     "tx": 19.7,
+     "tm": 13.9,
+     "rr": 66.7
+    },
+    {
+     "tn": 11.8,
+     "tx": 23,
+     "tm": 17.1,
+     "rr": 64.7
+    },
+    {
+     "tn": 13.8,
+     "tx": 25.2,
+     "tm": 19.1,
+     "rr": 73.6
+    },
+    {
+     "tn": 13.3,
+     "tx": 24.9,
+     "tm": 18.6,
+     "rr": 62
+    },
+    {
+     "tn": 10,
+     "tx": 20.4,
+     "tm": 14.5,
+     "rr": 60.4
+    },
+    {
+     "tn": 6.8,
+     "tx": 14.6,
+     "tm": 10.3,
+     "rr": 65.4
+    },
+    {
+     "tn": 3.3,
+     "tx": 8.6,
+     "tm": 5.8,
+     "rr": 62.2
+    },
+    {
+     "tn": 0.6,
+     "tx": 5.1,
+     "tm": 2.8,
+     "rr": 77.6
+    }
+   ],
+   "tnWarm": 13.8,
+   "warmMonth": "juil.",
+   "txWarm": 25.2,
+   "tnCold": -0.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1124,
+   "gddYearDaily": 1140,
+   "gddSummerMonthly": 1027,
+   "frostDays": 63.7,
+   "lastSpringFrost": "12 avr.",
+   "firstAutumnFrost": "3 nov.",
+   "frostFreeDays": 205,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 745,
+   "rrWarmHalf": 372,
+   "dryMonths": 0,
+   "distanceKm": 1,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Trier-Petrisberg 05100 à 1 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Aix-la-Chapelle",
+   "station": "Heinsberg-Schleiden",
+   "id": "02110",
+   "lat": 51.0411,
+   "lon": 6.1042,
+   "alt": 57,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": 0.7,
+     "tx": 5.9,
+     "tm": 3.4,
+     "rr": 56.2
+    },
+    {
+     "tn": 0.9,
+     "tx": 7.1,
+     "tm": 3.9,
+     "rr": 52.6
+    },
+    {
+     "tn": 2.7,
+     "tx": 11,
+     "tm": 6.7,
+     "rr": 48.6
+    },
+    {
+     "tn": 4.8,
+     "tx": 15.4,
+     "tm": 10.1,
+     "rr": 38.2
+    },
+    {
+     "tn": 8.6,
+     "tx": 19.3,
+     "tm": 14,
+     "rr": 52.9
+    },
+    {
+     "tn": 11.4,
+     "tx": 22.3,
+     "tm": 17,
+     "rr": 62.3
+    },
+    {
+     "tn": 13.5,
+     "tx": 24.4,
+     "tm": 18.9,
+     "rr": 66.1
+    },
+    {
+     "tn": 13.2,
+     "tx": 24.1,
+     "tm": 18.5,
+     "rr": 66
+    },
+    {
+     "tn": 10.3,
+     "tx": 20.1,
+     "tm": 14.9,
+     "rr": 54.8
+    },
+    {
+     "tn": 7.3,
+     "tx": 15.2,
+     "tm": 11,
+     "rr": 56
+    },
+    {
+     "tn": 3.9,
+     "tx": 9.9,
+     "tm": 6.9,
+     "rr": 55.7
+    },
+    {
+     "tn": 1.6,
+     "tx": 6.5,
+     "tm": 4.1,
+     "rr": 66
+    }
+   ],
+   "tnWarm": 13.5,
+   "warmMonth": "juil.",
+   "txWarm": 24.4,
+   "tnCold": 0.7,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1134,
+   "gddYearDaily": 1160,
+   "gddSummerMonthly": 1053,
+   "frostDays": 52.4,
+   "lastSpringFrost": "15 avr.",
+   "firstAutumnFrost": "8 nov.",
+   "frostFreeDays": 207,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 675,
+   "rrWarmHalf": 340,
+   "dryMonths": 0,
+   "distanceKm": 29,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Heinsberg-Schleiden 02110 à 29 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Osnabrück",
+   "station": "Alfhausen",
+   "id": "00078",
+   "lat": 52.4853,
+   "lon": 7.9125,
+   "alt": 64,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -0.1,
+     "tx": 4.7,
+     "tm": 2.4,
+     "rr": 82.9
+    },
+    {
+     "tn": -0.1,
+     "tx": 5.8,
+     "tm": 2.8,
+     "rr": 64.2
+    },
+    {
+     "tn": 1.6,
+     "tx": 9.6,
+     "tm": 5.5,
+     "rr": 62.7
+    },
+    {
+     "tn": 4.1,
+     "tx": 14.6,
+     "tm": 9.4,
+     "rr": 44.9
+    },
+    {
+     "tn": 7.7,
+     "tx": 18.5,
+     "tm": 13.3,
+     "rr": 55.1
+    },
+    {
+     "tn": 10.7,
+     "tx": 21.3,
+     "tm": 16.1,
+     "rr": 66.9
+    },
+    {
+     "tn": 12.7,
+     "tx": 23.6,
+     "tm": 18.1,
+     "rr": 80.4
+    },
+    {
+     "tn": 12.6,
+     "tx": 23.3,
+     "tm": 17.7,
+     "rr": 79.3
+    },
+    {
+     "tn": 9.6,
+     "tx": 19.2,
+     "tm": 14.1,
+     "rr": 71.4
+    },
+    {
+     "tn": 6.3,
+     "tx": 14.1,
+     "tm": 10,
+     "rr": 75.8
+    },
+    {
+     "tn": 3.2,
+     "tx": 8.7,
+     "tm": 6,
+     "rr": 71.5
+    },
+    {
+     "tn": 0.8,
+     "tx": 5.3,
+     "tm": 3.2,
+     "rr": 85
+    }
+   ],
+   "tnWarm": 12.7,
+   "warmMonth": "juil.",
+   "txWarm": 23.6,
+   "tnCold": -0.1,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 993,
+   "gddYearDaily": 1006,
+   "gddSummerMonthly": 900,
+   "frostDays": 63,
+   "lastSpringFrost": "20 avr.",
+   "firstAutumnFrost": "31 oct.",
+   "frostFreeDays": 194,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 838,
+   "rrWarmHalf": 398,
+   "dryMonths": 0,
+   "distanceKm": 25,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Alfhausen 00078 à 25 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Oldenbourg",
+   "station": "Friesoythe-Altenoythe",
+   "id": "01503",
+   "lat": 53.0643,
+   "lon": 7.902,
+   "alt": 6,
+   "years": 24,
+   "monthly": [
+    {
+     "tn": 0.2,
+     "tx": 4.8,
+     "tm": 2.6,
+     "rr": 64.6
+    },
+    {
+     "tn": 0.4,
+     "tx": 5.9,
+     "tm": 3,
+     "rr": 53.8
+    },
+    {
+     "tn": 1.8,
+     "tx": 9.3,
+     "tm": 5.3,
+     "rr": 53.3
+    },
+    {
+     "tn": 4.4,
+     "tx": 14.2,
+     "tm": 9.2,
+     "rr": 45.8
+    },
+    {
+     "tn": 8.2,
+     "tx": 18.2,
+     "tm": 13.2,
+     "rr": 56.6
+    },
+    {
+     "tn": 11.3,
+     "tx": 21,
+     "tm": 16.2,
+     "rr": 70.2
+    },
+    {
+     "tn": 13.3,
+     "tx": 23.4,
+     "tm": 18.3,
+     "rr": 77.3
+    },
+    {
+     "tn": 12.9,
+     "tx": 23.1,
+     "tm": 17.8,
+     "rr": 75.5
+    },
+    {
+     "tn": 10.1,
+     "tx": 19.4,
+     "tm": 14.3,
+     "rr": 71
+    },
+    {
+     "tn": 6.9,
+     "tx": 14.4,
+     "tm": 10.3,
+     "rr": 61.9
+    },
+    {
+     "tn": 3.5,
+     "tx": 8.8,
+     "tm": 6.1,
+     "rr": 61.9
+    },
+    {
+     "tn": 1.5,
+     "tx": 5.9,
+     "tm": 3.7,
+     "rr": 74.2
+    }
+   ],
+   "tnWarm": 13.3,
+   "warmMonth": "juil.",
+   "txWarm": 23.4,
+   "tnCold": 0.2,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1009,
+   "gddYearDaily": 1023,
+   "gddSummerMonthly": 924,
+   "frostDays": 55.3,
+   "lastSpringFrost": "22 avr.",
+   "firstAutumnFrost": "6 nov.",
+   "frostFreeDays": 198,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 767,
+   "rrWarmHalf": 396,
+   "dryMonths": 0,
+   "distanceKm": 22,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Friesoythe-Altenoythe 01503 à 22 km, 24 années complètes 1991-2020"
+  },
+  {
+   "name": "Lunebourg",
+   "station": "Boizenburg",
+   "id": "00591",
+   "lat": 53.3911,
+   "lon": 10.6878,
+   "alt": 45,
+   "years": 29,
+   "monthly": [
+    {
+     "tn": -1,
+     "tx": 3.5,
+     "tm": 1.3,
+     "rr": 55.7
+    },
+    {
+     "tn": -0.6,
+     "tx": 4.8,
+     "tm": 2.1,
+     "rr": 44.2
+    },
+    {
+     "tn": 1,
+     "tx": 8.4,
+     "tm": 4.5,
+     "rr": 47
+    },
+    {
+     "tn": 4.2,
+     "tx": 14.2,
+     "tm": 9.1,
+     "rr": 37.9
+    },
+    {
+     "tn": 7.9,
+     "tx": 18.6,
+     "tm": 13.2,
+     "rr": 52.2
+    },
+    {
+     "tn": 11,
+     "tx": 21.6,
+     "tm": 16.2,
+     "rr": 62.8
+    },
+    {
+     "tn": 13.3,
+     "tx": 23.9,
+     "tm": 18.4,
+     "rr": 79.2
+    },
+    {
+     "tn": 13.3,
+     "tx": 23.7,
+     "tm": 18.1,
+     "rr": 67.4
+    },
+    {
+     "tn": 10.2,
+     "tx": 19.2,
+     "tm": 14.3,
+     "rr": 51.5
+    },
+    {
+     "tn": 6.4,
+     "tx": 13.5,
+     "tm": 9.7,
+     "rr": 52.7
+    },
+    {
+     "tn": 2.6,
+     "tx": 7.5,
+     "tm": 5.1,
+     "rr": 49.6
+    },
+    {
+     "tn": 0.1,
+     "tx": 4.3,
+     "tm": 2.3,
+     "rr": 58
+    }
+   ],
+   "tnWarm": 13.3,
+   "warmMonth": "juil.",
+   "txWarm": 23.9,
+   "tnCold": -1,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1012,
+   "gddYearDaily": 1020,
+   "gddSummerMonthly": 929,
+   "frostDays": 69.6,
+   "lastSpringFrost": "18 avr.",
+   "firstAutumnFrost": "4 nov.",
+   "frostFreeDays": 200,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 657,
+   "rrWarmHalf": 351,
+   "dryMonths": 0,
+   "distanceKm": 24,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Boizenburg 00591 à 24 km, 29 années complètes 1991-2020"
+  },
+  {
+   "name": "Brunswick",
+   "station": "Braunschweig",
+   "id": "00662",
+   "lat": 52.2915,
+   "lon": 10.4464,
+   "alt": 81,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -0.7,
+     "tx": 4.1,
+     "tm": 1.8,
+     "rr": 50.3
+    },
+    {
+     "tn": -0.5,
+     "tx": 5.2,
+     "tm": 2.4,
+     "rr": 35.2
+    },
+    {
+     "tn": 1.5,
+     "tx": 9,
+     "tm": 5.2,
+     "rr": 43.2
+    },
+    {
+     "tn": 4.6,
+     "tx": 14.5,
+     "tm": 9.6,
+     "rr": 38.8
+    },
+    {
+     "tn": 8.3,
+     "tx": 18.5,
+     "tm": 13.5,
+     "rr": 54.8
+    },
+    {
+     "tn": 11.4,
+     "tx": 21.6,
+     "tm": 16.6,
+     "rr": 53.8
+    },
+    {
+     "tn": 13.6,
+     "tx": 23.9,
+     "tm": 18.7,
+     "rr": 70.6
+    },
+    {
+     "tn": 13.5,
+     "tx": 23.7,
+     "tm": 18.4,
+     "rr": 66.5
+    },
+    {
+     "tn": 10.2,
+     "tx": 19.3,
+     "tm": 14.5,
+     "rr": 51.1
+    },
+    {
+     "tn": 6.6,
+     "tx": 13.8,
+     "tm": 10.1,
+     "rr": 53.6
+    },
+    {
+     "tn": 3.1,
+     "tx": 8.2,
+     "tm": 5.7,
+     "rr": 48.1
+    },
+    {
+     "tn": 0.4,
+     "tx": 4.9,
+     "tm": 2.8,
+     "rr": 48.4
+    }
+   ],
+   "tnWarm": 13.6,
+   "warmMonth": "juil.",
+   "txWarm": 23.9,
+   "tnCold": -0.7,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1077,
+   "gddYearDaily": 1092,
+   "gddSummerMonthly": 976,
+   "frostDays": 65,
+   "lastSpringFrost": "17 avr.",
+   "firstAutumnFrost": "31 oct.",
+   "frostFreeDays": 197,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 614,
+   "rrWarmHalf": 336,
+   "dryMonths": 0,
+   "distanceKm": 6,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Braunschweig 00662 à 6 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Göttingen",
+   "station": "Göttingen",
+   "id": "01691",
+   "lat": 51.5002,
+   "lon": 9.9507,
+   "alt": 167,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -1.4,
+     "tx": 3.9,
+     "tm": 1.4,
+     "rr": 48.3
+    },
+    {
+     "tn": -1.2,
+     "tx": 5.2,
+     "tm": 2,
+     "rr": 37.5
+    },
+    {
+     "tn": 0.9,
+     "tx": 9.4,
+     "tm": 5.1,
+     "rr": 42.9
+    },
+    {
+     "tn": 3.1,
+     "tx": 14.7,
+     "tm": 9.1,
+     "rr": 35.3
+    },
+    {
+     "tn": 6.8,
+     "tx": 18.6,
+     "tm": 13,
+     "rr": 63.3
+    },
+    {
+     "tn": 9.8,
+     "tx": 21.6,
+     "tm": 15.9,
+     "rr": 65.3
+    },
+    {
+     "tn": 11.9,
+     "tx": 24,
+     "tm": 18,
+     "rr": 72.2
+    },
+    {
+     "tn": 11.8,
+     "tx": 24.1,
+     "tm": 17.9,
+     "rr": 64.3
+    },
+    {
+     "tn": 8.7,
+     "tx": 19.4,
+     "tm": 13.9,
+     "rr": 48.4
+    },
+    {
+     "tn": 5.7,
+     "tx": 13.9,
+     "tm": 9.6,
+     "rr": 48.3
+    },
+    {
+     "tn": 2.6,
+     "tx": 8.2,
+     "tm": 5.4,
+     "rr": 49.2
+    },
+    {
+     "tn": -0.2,
+     "tx": 4.7,
+     "tm": 2.4,
+     "rr": 47.3
+    }
+   ],
+   "tnWarm": 11.9,
+   "warmMonth": "juil.",
+   "txWarm": 24,
+   "tnCold": -1.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 971,
+   "gddYearDaily": 982,
+   "gddSummerMonthly": 880,
+   "frostDays": 77.3,
+   "lastSpringFrost": "30 avr.",
+   "firstAutumnFrost": "19 oct.",
+   "frostFreeDays": 172,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 622,
+   "rrWarmHalf": 349,
+   "dryMonths": 0,
+   "distanceKm": 4,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Göttingen 01691 à 4 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Schwerin",
+   "station": "Schwerin",
+   "id": "04625",
+   "lat": 53.6424,
+   "lon": 11.3871,
+   "alt": 59,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -1.1,
+     "tx": 3.3,
+     "tm": 1.2,
+     "rr": 55.6
+    },
+    {
+     "tn": -0.8,
+     "tx": 4.4,
+     "tm": 1.8,
+     "rr": 42.4
+    },
+    {
+     "tn": 1.1,
+     "tx": 8.2,
+     "tm": 4.4,
+     "rr": 44
+    },
+    {
+     "tn": 4.4,
+     "tx": 13.8,
+     "tm": 8.9,
+     "rr": 35.1
+    },
+    {
+     "tn": 8.1,
+     "tx": 18.1,
+     "tm": 13.1,
+     "rr": 46.7
+    },
+    {
+     "tn": 11.4,
+     "tx": 21,
+     "tm": 16.2,
+     "rr": 60.9
+    },
+    {
+     "tn": 13.8,
+     "tx": 23.3,
+     "tm": 18.4,
+     "rr": 75.4
+    },
+    {
+     "tn": 13.7,
+     "tx": 23.1,
+     "tm": 18.1,
+     "rr": 67.2
+    },
+    {
+     "tn": 10.6,
+     "tx": 18.8,
+     "tm": 14.3,
+     "rr": 52.2
+    },
+    {
+     "tn": 6.6,
+     "tx": 13.2,
+     "tm": 9.7,
+     "rr": 51
+    },
+    {
+     "tn": 2.9,
+     "tx": 7.5,
+     "tm": 5.2,
+     "rr": 48.3
+    },
+    {
+     "tn": 0.1,
+     "tx": 4.2,
+     "tm": 2.2,
+     "rr": 56.5
+    }
+   ],
+   "tnWarm": 13.8,
+   "warmMonth": "juil.",
+   "txWarm": 23.3,
+   "tnCold": -1.1,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1004,
+   "gddYearDaily": 1010,
+   "gddSummerMonthly": 921,
+   "frostDays": 67.2,
+   "lastSpringFrost": "13 avr.",
+   "firstAutumnFrost": "6 nov.",
+   "frostFreeDays": 207,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 635,
+   "rrWarmHalf": 338,
+   "dryMonths": 0,
+   "distanceKm": 2,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Schwerin 04625 à 2 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Chemnitz",
+   "station": "Chemnitz",
+   "id": "00853",
+   "lat": 50.7913,
+   "lon": 12.872,
+   "alt": 416,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -2.3,
+     "tx": 2.7,
+     "tm": 0.2,
+     "rr": 48.1
+    },
+    {
+     "tn": -2,
+     "tx": 3.7,
+     "tm": 0.8,
+     "rr": 38.9
+    },
+    {
+     "tn": 0.7,
+     "tx": 7.6,
+     "tm": 3.9,
+     "rr": 51.5
+    },
+    {
+     "tn": 4.4,
+     "tx": 13.1,
+     "tm": 8.7,
+     "rr": 40.7
+    },
+    {
+     "tn": 8.2,
+     "tx": 17.5,
+     "tm": 12.9,
+     "rr": 66
+    },
+    {
+     "tn": 11.4,
+     "tx": 20.8,
+     "tm": 16,
+     "rr": 72.8
+    },
+    {
+     "tn": 13.4,
+     "tx": 23.3,
+     "tm": 18.2,
+     "rr": 95.4
+    },
+    {
+     "tn": 13.6,
+     "tx": 23.2,
+     "tm": 18.1,
+     "rr": 89.9
+    },
+    {
+     "tn": 9.9,
+     "tx": 18.1,
+     "tm": 13.8,
+     "rr": 63.4
+    },
+    {
+     "tn": 6.1,
+     "tx": 12.9,
+     "tm": 9.2,
+     "rr": 57.8
+    },
+    {
+     "tn": 1.9,
+     "tx": 7.2,
+     "tm": 4.4,
+     "rr": 55.1
+    },
+    {
+     "tn": -1.1,
+     "tx": 3.7,
+     "tm": 1.2,
+     "rr": 53.2
+    }
+   ],
+   "tnWarm": 13.6,
+   "warmMonth": "août",
+   "txWarm": 23.2,
+   "tnCold": -2.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 996,
+   "gddYearDaily": 1004,
+   "gddSummerMonthly": 887,
+   "frostDays": 84,
+   "lastSpringFrost": "18 avr.",
+   "firstAutumnFrost": "31 oct.",
+   "frostFreeDays": 196,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 733,
+   "rrWarmHalf": 428,
+   "dryMonths": 0,
+   "distanceKm": 5,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Chemnitz 00853 à 5 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Halle",
+   "station": "Leipzig/Halle",
+   "id": "02932",
+   "lat": 51.4347,
+   "lon": 12.2396,
+   "alt": 131,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -1.8,
+     "tx": 3.6,
+     "tm": 1,
+     "rr": 33.4
+    },
+    {
+     "tn": -1.5,
+     "tx": 5,
+     "tm": 1.8,
+     "rr": 24.5
+    },
+    {
+     "tn": 1,
+     "tx": 9.1,
+     "tm": 4.9,
+     "rr": 36.5
+    },
+    {
+     "tn": 4.4,
+     "tx": 14.7,
+     "tm": 9.6,
+     "rr": 32
+    },
+    {
+     "tn": 8.5,
+     "tx": 19.1,
+     "tm": 13.9,
+     "rr": 51.2
+    },
+    {
+     "tn": 11.9,
+     "tx": 22.5,
+     "tm": 17.3,
+     "rr": 54.4
+    },
+    {
+     "tn": 14.1,
+     "tx": 25,
+     "tm": 19.5,
+     "rr": 75.8
+    },
+    {
+     "tn": 14,
+     "tx": 24.6,
+     "tm": 19.2,
+     "rr": 63.6
+    },
+    {
+     "tn": 10.2,
+     "tx": 19.7,
+     "tm": 14.8,
+     "rr": 50.5
+    },
+    {
+     "tn": 6.2,
+     "tx": 14.1,
+     "tm": 9.9,
+     "rr": 35.2
+    },
+    {
+     "tn": 2.3,
+     "tx": 8,
+     "tm": 5.1,
+     "rr": 40.4
+    },
+    {
+     "tn": -0.6,
+     "tx": 4.5,
+     "tm": 2,
+     "rr": 34.3
+    }
+   ],
+   "tnWarm": 14.1,
+   "warmMonth": "juil.",
+   "txWarm": 25,
+   "tnCold": -1.8,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1164,
+   "gddYearDaily": 1176,
+   "gddSummerMonthly": 1062,
+   "frostDays": 77,
+   "lastSpringFrost": "15 avr.",
+   "firstAutumnFrost": "27 oct.",
+   "frostFreeDays": 195,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 532,
+   "rrWarmHalf": 328,
+   "dryMonths": 1,
+   "distanceKm": 19,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Leipzig/Halle 02932 à 19 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Cottbus",
+   "station": "Cottbus",
+   "id": "00880",
+   "lat": 51.7759,
+   "lon": 14.3168,
+   "alt": 69,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -2.1,
+     "tx": 3.5,
+     "tm": 0.8,
+     "rr": 41.5
+    },
+    {
+     "tn": -1.7,
+     "tx": 5.3,
+     "tm": 1.7,
+     "rr": 34
+    },
+    {
+     "tn": 0.4,
+     "tx": 9.4,
+     "tm": 4.8,
+     "rr": 40.9
+    },
+    {
+     "tn": 3.9,
+     "tx": 15.7,
+     "tm": 10,
+     "rr": 30.6
+    },
+    {
+     "tn": 8.2,
+     "tx": 20.3,
+     "tm": 14.5,
+     "rr": 56.6
+    },
+    {
+     "tn": 11.8,
+     "tx": 23.6,
+     "tm": 17.9,
+     "rr": 53.1
+    },
+    {
+     "tn": 13.8,
+     "tx": 25.6,
+     "tm": 19.8,
+     "rr": 74.8
+    },
+    {
+     "tn": 13.4,
+     "tx": 25.4,
+     "tm": 19.3,
+     "rr": 63
+    },
+    {
+     "tn": 9.4,
+     "tx": 20.3,
+     "tm": 14.6,
+     "rr": 46.3
+    },
+    {
+     "tn": 5.5,
+     "tx": 14.4,
+     "tm": 9.8,
+     "rr": 40.5
+    },
+    {
+     "tn": 1.9,
+     "tx": 8.2,
+     "tm": 5.1,
+     "rr": 42.9
+    },
+    {
+     "tn": -0.7,
+     "tx": 4.4,
+     "tm": 1.9,
+     "rr": 41.9
+    }
+   ],
+   "tnWarm": 13.8,
+   "warmMonth": "juil.",
+   "txWarm": 25.6,
+   "tnCold": -2.1,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1218,
+   "gddYearDaily": 1230,
+   "gddSummerMonthly": 1108,
+   "frostDays": 85.8,
+   "lastSpringFrost": "22 avr.",
+   "firstAutumnFrost": "20 oct.",
+   "frostFreeDays": 181,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 566,
+   "rrWarmHalf": 324,
+   "dryMonths": 0,
+   "distanceKm": 2,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Cottbus 00880 à 2 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Görlitz",
+   "station": "Görlitz",
+   "id": "01684",
+   "lat": 51.1621,
+   "lon": 14.9506,
+   "alt": 239,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -2.8,
+     "tx": 2.2,
+     "tm": -0.2,
+     "rr": 44
+    },
+    {
+     "tn": -2.1,
+     "tx": 3.7,
+     "tm": 0.9,
+     "rr": 35.4
+    },
+    {
+     "tn": 0.4,
+     "tx": 8,
+     "tm": 4.1,
+     "rr": 48.5
+    },
+    {
+     "tn": 4,
+     "tx": 14.2,
+     "tm": 9.3,
+     "rr": 36.2
+    },
+    {
+     "tn": 8,
+     "tx": 18.7,
+     "tm": 13.6,
+     "rr": 59.1
+    },
+    {
+     "tn": 11.4,
+     "tx": 22,
+     "tm": 16.9,
+     "rr": 69.4
+    },
+    {
+     "tn": 13.4,
+     "tx": 24.2,
+     "tm": 18.9,
+     "rr": 89.1
+    },
+    {
+     "tn": 13.2,
+     "tx": 24.1,
+     "tm": 18.6,
+     "rr": 78.5
+    },
+    {
+     "tn": 9.6,
+     "tx": 18.8,
+     "tm": 14.1,
+     "rr": 54.6
+    },
+    {
+     "tn": 5.7,
+     "tx": 13.1,
+     "tm": 9.4,
+     "rr": 46
+    },
+    {
+     "tn": 1.9,
+     "tx": 7.2,
+     "tm": 4.6,
+     "rr": 42.8
+    },
+    {
+     "tn": -1.3,
+     "tx": 3.2,
+     "tm": 1,
+     "rr": 42.6
+    }
+   ],
+   "tnWarm": 13.4,
+   "warmMonth": "juil.",
+   "txWarm": 24.2,
+   "tnCold": -2.8,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1087,
+   "gddYearDaily": 1095,
+   "gddSummerMonthly": 985,
+   "frostDays": 87.3,
+   "lastSpringFrost": "19 avr.",
+   "firstAutumnFrost": "23 oct.",
+   "frostFreeDays": 188,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 646,
+   "rrWarmHalf": 387,
+   "dryMonths": 0,
+   "distanceKm": 3,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Görlitz 01684 à 3 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Freudenstadt",
+   "station": "Freudenstadt",
+   "id": "01468",
+   "lat": 48.4538,
+   "lon": 8.409,
+   "alt": 797,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -2.9,
+     "tx": 2.2,
+     "tm": -0.4,
+     "rr": 172.7
+    },
+    {
+     "tn": -2.9,
+     "tx": 3.3,
+     "tm": 0,
+     "rr": 138.2
+    },
+    {
+     "tn": -0.3,
+     "tx": 7.2,
+     "tm": 3.2,
+     "rr": 141.8
+    },
+    {
+     "tn": 2.7,
+     "tx": 11.9,
+     "tm": 7.1,
+     "rr": 85.3
+    },
+    {
+     "tn": 6.6,
+     "tx": 16,
+     "tm": 11.1,
+     "rr": 123.3
+    },
+    {
+     "tn": 10,
+     "tx": 19.6,
+     "tm": 14.6,
+     "rr": 103.5
+    },
+    {
+     "tn": 11.9,
+     "tx": 21.5,
+     "tm": 16.5,
+     "rr": 123.1
+    },
+    {
+     "tn": 11.8,
+     "tx": 21.4,
+     "tm": 16.3,
+     "rr": 105.4
+    },
+    {
+     "tn": 8.2,
+     "tx": 16.8,
+     "tm": 12.2,
+     "rr": 93.7
+    },
+    {
+     "tn": 5,
+     "tx": 12,
+     "tm": 8.2,
+     "rr": 125.8
+    },
+    {
+     "tn": 0.9,
+     "tx": 6.4,
+     "tm": 3.5,
+     "rr": 142.4
+    },
+    {
+     "tn": -1.8,
+     "tx": 3,
+     "tm": 0.5,
+     "rr": 192.9
+    }
+   ],
+   "tnWarm": 11.9,
+   "warmMonth": "juil.",
+   "txWarm": 21.5,
+   "tnCold": -2.9,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 747,
+   "gddYearDaily": 752,
+   "gddSummerMonthly": 635,
+   "frostDays": 105.8,
+   "lastSpringFrost": "29 avr.",
+   "firstAutumnFrost": "22 oct.",
+   "frostFreeDays": 176,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1548,
+   "rrWarmHalf": 634,
+   "dryMonths": 0,
+   "distanceKm": 1,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Freudenstadt 01468 à 1 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Mayence",
+   "station": "Mainz-Lerchenberg (ZDF)",
+   "id": "03137",
+   "lat": 49.9658,
+   "lon": 8.2049,
+   "alt": 199,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": 0,
+     "tx": 4.7,
+     "tm": 2.3,
+     "rr": 41.4
+    },
+    {
+     "tn": 0.2,
+     "tx": 6.4,
+     "tm": 3.1,
+     "rr": 39.6
+    },
+    {
+     "tn": 3.1,
+     "tx": 11.3,
+     "tm": 6.9,
+     "rr": 40.6
+    },
+    {
+     "tn": 6.3,
+     "tx": 16.4,
+     "tm": 11.2,
+     "rr": 38.1
+    },
+    {
+     "tn": 10.1,
+     "tx": 20.4,
+     "tm": 15.1,
+     "rr": 55.4
+    },
+    {
+     "tn": 13.3,
+     "tx": 23.8,
+     "tm": 18.5,
+     "rr": 52.8
+    },
+    {
+     "tn": 15.3,
+     "tx": 26,
+     "tm": 20.5,
+     "rr": 62.2
+    },
+    {
+     "tn": 14.9,
+     "tx": 25.7,
+     "tm": 19.9,
+     "rr": 51.1
+    },
+    {
+     "tn": 11.2,
+     "tx": 20.7,
+     "tm": 15.5,
+     "rr": 46
+    },
+    {
+     "tn": 7.3,
+     "tx": 14.5,
+     "tm": 10.6,
+     "rr": 51
+    },
+    {
+     "tn": 3.6,
+     "tx": 8.6,
+     "tm": 6,
+     "rr": 47.2
+    },
+    {
+     "tn": 0.9,
+     "tx": 5.3,
+     "tm": 3.1,
+     "rr": 55.3
+    }
+   ],
+   "tnWarm": 15.3,
+   "warmMonth": "juil.",
+   "txWarm": 26,
+   "tnCold": 0,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1327,
+   "gddYearDaily": 1349,
+   "gddSummerMonthly": 1267,
+   "frostDays": 53.7,
+   "lastSpringFrost": "3 avr.",
+   "firstAutumnFrost": "7 nov.",
+   "frostFreeDays": 218,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 579,
+   "rrWarmHalf": 306,
+   "dryMonths": 0,
+   "distanceKm": 6,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Mainz-Lerchenberg (ZDF) 03137 à 6 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Siegen",
+   "station": "Dillenburg",
+   "id": "00979",
+   "lat": 50.7364,
+   "lon": 8.2672,
+   "alt": 314,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": -2.2,
+     "tx": 3.7,
+     "tm": 0.8,
+     "rr": 77.2
+    },
+    {
+     "tn": -2.3,
+     "tx": 5.4,
+     "tm": 1.3,
+     "rr": 59.8
+    },
+    {
+     "tn": 0,
+     "tx": 9.9,
+     "tm": 4.6,
+     "rr": 59
+    },
+    {
+     "tn": 2.6,
+     "tx": 15.1,
+     "tm": 8.6,
+     "rr": 44.7
+    },
+    {
+     "tn": 6.3,
+     "tx": 19.1,
+     "tm": 12.7,
+     "rr": 62.4
+    },
+    {
+     "tn": 9.6,
+     "tx": 22.5,
+     "tm": 16,
+     "rr": 61.2
+    },
+    {
+     "tn": 11.6,
+     "tx": 24.7,
+     "tm": 17.9,
+     "rr": 77.9
+    },
+    {
+     "tn": 11.1,
+     "tx": 24.3,
+     "tm": 17.1,
+     "rr": 71.4
+    },
+    {
+     "tn": 7.9,
+     "tx": 19.5,
+     "tm": 13.1,
+     "rr": 65.2
+    },
+    {
+     "tn": 4.7,
+     "tx": 13.6,
+     "tm": 8.8,
+     "rr": 67.9
+    },
+    {
+     "tn": 1.7,
+     "tx": 7.7,
+     "tm": 4.6,
+     "rr": 68.7
+    },
+    {
+     "tn": -1,
+     "tx": 4.2,
+     "tm": 1.6,
+     "rr": 86.6
+    }
+   ],
+   "tnWarm": 11.6,
+   "warmMonth": "juil.",
+   "txWarm": 24.7,
+   "tnCold": -2.3,
+   "coldMonth": "févr.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 898,
+   "gddYearDaily": 903,
+   "gddSummerMonthly": 819,
+   "frostDays": 94.8,
+   "lastSpringFrost": "2 mai",
+   "firstAutumnFrost": "17 oct.",
+   "frostFreeDays": 168,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 802,
+   "rrWarmHalf": 383,
+   "dryMonths": 0,
+   "distanceKm": 23,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Dillenburg 00979 à 23 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "List (Sylt)",
+   "station": "List auf Sylt",
+   "id": "03032",
+   "lat": 55.011,
+   "lon": 8.4125,
+   "alt": 25,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": 0.7,
+     "tx": 4.1,
+     "tm": 2.5,
+     "rr": 50.1
+    },
+    {
+     "tn": 0.5,
+     "tx": 4,
+     "tm": 2.3,
+     "rr": 39
+    },
+    {
+     "tn": 2,
+     "tx": 6.5,
+     "tm": 4,
+     "rr": 37.5
+    },
+    {
+     "tn": 5,
+     "tx": 11.2,
+     "tm": 7.8,
+     "rr": 31.9
+    },
+    {
+     "tn": 8.8,
+     "tx": 15.2,
+     "tm": 11.7,
+     "rr": 36.2
+    },
+    {
+     "tn": 12,
+     "tx": 17.9,
+     "tm": 14.7,
+     "rr": 50.9
+    },
+    {
+     "tn": 14.6,
+     "tx": 20.4,
+     "tm": 17.2,
+     "rr": 59.1
+    },
+    {
+     "tn": 15.1,
+     "tx": 20.7,
+     "tm": 17.6,
+     "rr": 90
+    },
+    {
+     "tn": 12.6,
+     "tx": 17.5,
+     "tm": 14.8,
+     "rr": 78.1
+    },
+    {
+     "tn": 8.7,
+     "tx": 12.9,
+     "tm": 10.7,
+     "rr": 84
+    },
+    {
+     "tn": 4.7,
+     "tx": 8.3,
+     "tm": 6.6,
+     "rr": 72.8
+    },
+    {
+     "tn": 2,
+     "tx": 5.5,
+     "tm": 3.8,
+     "rr": 63.9
+    }
+   ],
+   "tnWarm": 15.1,
+   "warmMonth": "août",
+   "txWarm": 20.7,
+   "tnCold": 0.5,
+   "coldMonth": "févr.",
+   "monthsTn12": 4,
+   "monthsTn18": 0,
+   "gddSummerDaily": 872,
+   "gddYearDaily": 876,
+   "gddSummerMonthly": 820,
+   "frostDays": 42.9,
+   "lastSpringFrost": "20 mars",
+   "firstAutumnFrost": "23 nov.",
+   "frostFreeDays": 248,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 693,
+   "rrWarmHalf": 346,
+   "dryMonths": 0,
+   "distanceKm": 0,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station List auf Sylt 03032 à 0 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Dortmund",
+   "station": "Essen-Bredeney",
+   "id": "01303",
+   "lat": 51.4041,
+   "lon": 6.9677,
+   "alt": 150,
+   "years": 30,
+   "monthly": [
+    {
+     "tn": 0.6,
+     "tx": 5.1,
+     "tm": 2.9,
+     "rr": 84.8
+    },
+    {
+     "tn": 0.8,
+     "tx": 6.1,
+     "tm": 3.4,
+     "rr": 69.9
+    },
+    {
+     "tn": 3.1,
+     "tx": 10,
+     "tm": 6.4,
+     "rr": 65.6
+    },
+    {
+     "tn": 5.9,
+     "tx": 14.5,
+     "tm": 10.2,
+     "rr": 52.6
+    },
+    {
+     "tn": 9.2,
+     "tx": 18.2,
+     "tm": 13.8,
+     "rr": 67
+    },
+    {
+     "tn": 12,
+     "tx": 21.1,
+     "tm": 16.6,
+     "rr": 79.2
+    },
+    {
+     "tn": 14.3,
+     "tx": 23.5,
+     "tm": 18.7,
+     "rr": 85.6
+    },
+    {
+     "tn": 14.2,
+     "tx": 23,
+     "tm": 18.4,
+     "rr": 92.2
+    },
+    {
+     "tn": 11.3,
+     "tx": 19,
+     "tm": 14.9,
+     "rr": 74
+    },
+    {
+     "tn": 7.9,
+     "tx": 14.2,
+     "tm": 10.8,
+     "rr": 77.3
+    },
+    {
+     "tn": 4.3,
+     "tx": 9.1,
+     "tm": 6.7,
+     "rr": 80.4
+    },
+    {
+     "tn": 1.6,
+     "tx": 5.7,
+     "tm": 3.7,
+     "rr": 94
+    }
+   ],
+   "tnWarm": 14.3,
+   "warmMonth": "juil.",
+   "txWarm": 23.5,
+   "tnCold": 0.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1117,
+   "gddYearDaily": 1141,
+   "gddSummerMonthly": 1025,
+   "frostDays": 46.8,
+   "lastSpringFrost": "3 avr.",
+   "firstAutumnFrost": "10 nov.",
+   "frostFreeDays": 221,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 922,
+   "rrWarmHalf": 451,
+   "dryMonths": 0,
+   "distanceKm": 37,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Essen-Bredeney 01303 à 37 km, 30 années complètes 1991-2020",
+   "note": "station Essen-Bredeney (150 m) à 37 km : Bochum et Dortmund n'ont que du vent sur la période"
+  },
+  {
+   "name": "Kassel",
+   "station": "Wesertal-Lippoldsberg",
+   "id": "05279",
+   "lat": 51.6194,
+   "lon": 9.5749,
+   "alt": 167,
+   "years": 29,
+   "monthly": [
+    {
+     "tn": -1.2,
+     "tx": 3.7,
+     "tm": 1.4,
+     "rr": 73.5
+    },
+    {
+     "tn": -1.1,
+     "tx": 5.1,
+     "tm": 1.9,
+     "rr": 55.2
+    },
+    {
+     "tn": 1,
+     "tx": 9.4,
+     "tm": 5,
+     "rr": 56.5
+    },
+    {
+     "tn": 3.9,
+     "tx": 14.7,
+     "tm": 9.1,
+     "rr": 45.9
+    },
+    {
+     "tn": 7.7,
+     "tx": 18.7,
+     "tm": 13.1,
+     "rr": 62.2
+    },
+    {
+     "tn": 10.8,
+     "tx": 21.9,
+     "tm": 16.2,
+     "rr": 71.8
+    },
+    {
+     "tn": 12.9,
+     "tx": 23.9,
+     "tm": 18,
+     "rr": 81.1
+    },
+    {
+     "tn": 12.6,
+     "tx": 23.7,
+     "tm": 17.6,
+     "rr": 73.4
+    },
+    {
+     "tn": 9.3,
+     "tx": 19,
+     "tm": 13.6,
+     "rr": 63.3
+    },
+    {
+     "tn": 5.9,
+     "tx": 13.5,
+     "tm": 9.4,
+     "rr": 65.1
+    },
+    {
+     "tn": 2.7,
+     "tx": 7.9,
+     "tm": 5.3,
+     "rr": 70.7
+    },
+    {
+     "tn": -0.1,
+     "tx": 4.4,
+     "tm": 2.2,
+     "rr": 72.9
+    }
+   ],
+   "tnWarm": 12.9,
+   "warmMonth": "juil.",
+   "txWarm": 23.9,
+   "tnCold": -1.2,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 953,
+   "gddYearDaily": 963,
+   "gddSummerMonthly": 872,
+   "frostDays": 76,
+   "lastSpringFrost": "25 avr.",
+   "firstAutumnFrost": "27 oct.",
+   "frostFreeDays": 184,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 793,
+   "rrWarmHalf": 398,
+   "dryMonths": 0,
+   "distanceKm": 34,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Wesertal-Lippoldsberg 05279 à 34 km, 29 années complètes 1991-2020",
+   "note": "station Wesertal-Lippoldsberg à 34 km (Kassel 02532 fermée en 2013)"
+  }
+ ]
+}

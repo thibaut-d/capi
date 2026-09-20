@@ -4,11 +4,14 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "build": "tsx src/build.ts",
+    "check": "tsx src/build.ts --check",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit -p tsconfig.json",
-    "check": "node -e \"console.log('not yet')\""
+    "typecheck": "tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
-    "tsx": "^4.23.15"
+    "@capi/content": "workspace:^",
+    "tsx": "^4.23.15",
+    "zod": "^4.6.5"
   }
 }

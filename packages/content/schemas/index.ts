@@ -6,3 +6,4 @@ export * from './page';
 export * from './path';
 export * from './glossary';
 export * from './images';
+export * from './refs';
