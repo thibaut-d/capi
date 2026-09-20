@@ -393,6 +393,22 @@ statiques) + R2 ; `de` avant `es`. Plan d'implémentation :
 **Questions ouvertes.** Nom public et domaine (non bloquant : URL de prévisualisation) ; police
 définitive (Atkinson Hyperlegible ou Luciole) ; position → zone hors ligne (feature 6).
 
+**Livré le 2026-09-21** (commits 8350e29..052c3a5, revue finale propre). Actions du propriétaire :
+compte Cloudflare, `wrangler login`, `pnpm run deploy`, secret `CLOUDFLARE_API_TOKEN` et variable
+`SITE` dans GitHub ; choisir la police de lecture sur
+`apps/web/e2e/variety.spec.ts-snapshots/variety-fr-chromium-win32.png`.
+
+**Reliquats du socle** (relevés en revue, reportés — à prendre dans le chantier concerné) :
+- [ ] Schéma des pages : `doDont` sans polarité (une seule liste verte) — scinder `do`/`dont` avant la première page publiée ; résumés des pages planifiées = notes de planification affichées telles quelles, et deux fois.
+- [ ] Pages planifiées listées dans le sitemap et indexables (pas de `noindex`) alors qu'exclues de Pagefind.
+- [ ] Fiche : `highlights[0].value` (« 1,6 M SHU ») jamais rendu ; ligne fruit = couleur + taille (pas un fait) ; kicker « Capsicum other » pour `species: 'other'` ; points forts/faibles à 1 item (contenu) ; virgule décimale du RatingRow sur `/en/` (passer par `Intl`) ; jours sans unité.
+- [ ] Validateur : vérifier nom de fichier === `id` (les pages Astro lient par nom de fichier) ; doublons de `path` dans le manifeste d'images.
+- [ ] `/app` : pas de garde-fou d'erreur (écran d'erreur spec § 10) avant les tables de la feature 4/8 ; `client:only` sans repli ; `autoUpdate` recharge sans prévenir (ajouter `onNeedRefresh`) ; caches runtime sans expiration ; manifeste sans `id`/`description` ; `pagefind/**` pré-caché en entier (restreindre avant le chantier guide).
+- [ ] Outils : `packages/tokens/dist/tokens.css` commité sans `--check` ; `classify.ts` porté mais inutilisé tant que les normales ne sont pas générées dans `tools/refs` (chantier 5, étape 7) ; `playwright.config.ts`/`e2e/**` hors `astro check` ; capture Playwright sans référence Linux (`ignoreSnapshots` en CI).
+- [ ] Déploiement : `CLOUDFLARE_ACCOUNT_ID` si le jeton voit plusieurs comptes ; pas de `_headers` (CSP) ; le job deploy reconstruit au lieu de réutiliser l'artefact du gate ; `@vite-pwa/astro` déclare astro ≤ 5 (fonctionne avec 7 — revérifier à la prochaine montée).
+- [ ] Spec socle : § 8 dit « douze features » (quinze en § 1) ; § 8.1 cite un budget « PWA » que Lighthouse 12 n'a plus ; `schemas/collection.ts`, composants `Page`/`ModeCard`/`FactCard` du § 9.2 non construits (inutiles à la tranche).
+- [ ] AGENTS.md § 2 : ajouter les lignes SPEC.md / CLAUDE.md / README.md / `docs/decisions/` (texte du propriétaire, §§ 1–5 gelés).
+
 ## Chantier 5 — Pipelines de données (`tools/refs`)
 
 **But.** Toute donnée de référence du moteur ou des fiches est produite par un script testé, depuis
