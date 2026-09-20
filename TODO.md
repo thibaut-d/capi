@@ -193,7 +193,12 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    entrées actuelles qui sont des formes. Consigne d'origine : toutes les lignées retenues, marquées par niveau
    (courante / spécialité / rare) et par obtenteur quand il est connu ; regrouper les entrées
    actuelles qui sont des formes (Aji Fantasy ×5, Rocoto ×6, Carolina Reaper ×n) selon § 0.3.
-5. [ ] **Créer les dossiers `sources/guide/varietes/<slug>/`** manquants avec un `sources.md`
+5. [~] **Créer les dossiers `sources/guide/varietes/<slug>/`** — fait le 2026-09-20 pour les
+   **219 lignées vendues par ≥ 3 producteurs** (`scripts/build-catalogue-source-folders.mjs` : un
+   `sources.md` par lignée avec chaque fiche produit ouverte par le relevé, prix, espèce, SHU et
+   stabilité annoncés, niveau D ; identifiants et alias enregistrés dans `variety-ids.json` par
+   `check-variety-ids.mjs --sync`, 466 identifiants). Reste : les lignées à 1-2 producteurs (au
+   backlog par fichier), et la relecture des noms. Consigne d'origine : manquants avec un `sources.md`
    minimal mais réel : au moins une fiche produit ouverte par fournisseur relevé, la stabilité
    annoncée, la page de l'obtenteur si elle existe. Regénérer l'index
    (`node scripts/build-guide-tree.mjs sources/guide`).

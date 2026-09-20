@@ -1,0 +1,52 @@
+# Sources — pimenta-da-neyde
+
+**Pimenta da Neyde** — lignée relevée le 2026-09-20 dans les catalogues de **10 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). Courante par la règle du niveau (≥ 3 producteurs).
+Espèce annoncée : *C. chinense* (7), *C. annuum* (1) — à confirmer. SHU annoncés : 175,000 Scoville · 100 000 – 200 000 SHU · 200.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
+
+**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+
+## Fiches produit des semenciers (ouvertes par le relevé)
+- [Pimenta da Neyde - C chinense x C. annuum](https://www.barney.dk/products/pimenta-da-neyde-c-chinense-x-c-annuum) — Bjarne's frø og planter, Danemark, fiche semence
+  · Droits : **inspiration seule** (© Bjarne's frø og planter)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 5.00 · espèce annoncée *C. chinense* (lu par script le 2026-09-20).
+- [Pimenta da Neyde Chilisamen](https://chilibaron.ch/produkt/pimenta-da-neyde-chilisamen-2/) — Chilibaron, Suisse, fiche semence
+  · Droits : **inspiration seule** (© Chilibaron)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 4.90 CHF · espèce annoncée *C. chinense* (lu par script le 2026-09-20).
+- [Pimenta da Neyde](https://chililovers.nu/produkt/pimenta-da-neyde/) — ChiliLovers.nu (Heat & Smoke AB), Suède, fiche semence
+  · Droits : **inspiration seule** (© ChiliLovers.nu (Heat & Smoke AB))
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 49.00 SEK · espèce annoncée *C. chinense* · « 100 000 – 200 000 SHU » (lu par script le 2026-09-20).
+- [Pimenta da Neyde](https://www.coqhot.com/shop/pimenta-da-neyde/) — CoqHot, France, fiche semence
+  · Droits : **inspiration seule** (© CoqHot)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 3.00 EUR · espèce annoncée *C. chinense* (lu par script le 2026-09-20).
+- [Semi Pimenta da Neyde](https://diavolopiccante.it/semi-peperoncino/193-semi-pimenta-da-neyde.html) — DiavoloPiccante, Italie, fiche semence
+  · Droits : **inspiration seule** (© DiavoloPiccante)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 0,00 € · espèce annoncée *C. chinense* · « 200.000 SHU » (lu par script le 2026-09-20).
+- [Pimenta da Neyde](https://fataliiseeds.net/product/pimenta-da-neyde/) — Fatalii Seeds, Finlande, fiche semence
+  · Droits : **inspiration seule** (© Fatalii Seeds)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. chinense* (lu par script le 2026-09-20).
+- [Pimenta da Neyde •](https://www.gorolchilli.cz/eshop/pimenta-de-neyde) — Gorol Chilli, Tchéquie, fiche semence
+  · Droits : **inspiration seule** (© Gorol Chilli)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 69 Kč · espèce annoncée *C. annuum* (lu par script le 2026-09-20).
+- [Pimenta da Neyde Chilli Seeds](https://www.reddragonseeds.co.uk/shop/pimenta-da-neyde-chilli-seeds/) — Red Dragon Seeds, Royaume-Uni, fiche semence
+  · Droits : **inspiration seule** (© Red Dragon Seeds)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 3.99 GBP (lu par script le 2026-09-20).
+- [Pimenta da Neyde](https://xn--svenskafrn-mcb.se/produkt/pimenta-da-neyde/) — Svenskafrön.se, Suède, fiche semence
+  · Droits : **inspiration seule** (© Svenskafrön.se)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 59.00 SEK (lu par script le 2026-09-20).
+- [Pimenta da Neyde](https://tummelstachili.com/capsicum-chinense/pimenta-da-neyde/) — Tummelsta Chili, Suède, fiche semence
+  · Droits : **inspiration seule** (© Tummelsta Chili)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 175,000 Scoville » (lu par script le 2026-09-20).
+
+## À compléter
+- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

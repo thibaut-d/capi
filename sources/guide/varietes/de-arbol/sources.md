@@ -1,0 +1,32 @@
+# Sources — de-arbol
+
+**de Arbol** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). Courante par la règle du niveau (≥ 3 producteurs).
+Espèce annoncée : *C. annuum* (3) — à confirmer. SHU annoncés : 15,000-30,000 Scoville · 50 000 – 65 000 SHU · 25.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
+
+**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+
+## Fiches produit des semenciers (ouvertes par le relevé)
+- [Chile De Arbol](https://chililovers.nu/produkt/chile-de-arbol-2/) — ChiliLovers.nu (Heat & Smoke AB), Suède, fiche semence
+  · Droits : **inspiration seule** (© ChiliLovers.nu (Heat & Smoke AB))
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 42.00 SEK · espèce annoncée *C. annuum* · « 50 000 – 65 000 SHU » (lu par script le 2026-09-20).
+- [Semi Chile de Arbol](https://diavolopiccante.it/semi-peperoncino/250-semi-chile-de-arbol.html) — DiavoloPiccante, Italie, fiche semence
+  · Droits : **inspiration seule** (© DiavoloPiccante)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 0,00 € · espèce annoncée *C. annuum* · « 25.000 SHU » (lu par script le 2026-09-20).
+- [Chile de Arbol Chilli Seeds](https://www.reddragonseeds.co.uk/shop/chile-de-arbol-chilli-seeds/) — Red Dragon Seeds, Royaume-Uni, fiche semence
+  · Droits : **inspiration seule** (© Red Dragon Seeds)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 3.99 GBP (lu par script le 2026-09-20).
+- [De Arbol](https://xn--svenskafrn-mcb.se/produkt/de-arbol/) — Svenskafrön.se, Suède, fiche semence
+  · Droits : **inspiration seule** (© Svenskafrön.se)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 59.00 SEK (lu par script le 2026-09-20).
+- [De Arbol](https://tummelstachili.com/capsicum-annuum/de-arbol/) — Tummelsta Chili, Suède, fiche semence
+  · Droits : **inspiration seule** (© Tummelsta Chili)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · « 15,000-30,000 Scoville » · type traditionnel / heirloom (lu par script le 2026-09-20).
+
+## À compléter
+- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

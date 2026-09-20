@@ -91,8 +91,13 @@ lignée). Le fichier garde pour chaque lignée les noms d'origine, les URL et le
   trois producteurs, par espèce annoncée, avec le nombre de producteurs. Les 1461 autres
   inconnues sont au backlog **par le fichier** `seed-catalogues-lineages.json` (`known = none`),
   pas recopiées dans le plan : elles y entreront quand leur dossier de sources sera créé.
-- Dossiers de sources : **à créer** (étape 5 du chantier) — les URL produit du relevé sont déjà des
-  URL ouvertes et datées, un `sources.md` minimal par lignée peut être généré puis relu.
+- Dossiers de sources : **créés** le 2026-09-20 pour les 219 lignées à ≥ 3 producteurs
+  (`scripts/build-catalogue-source-folders.mjs`) — un `sources.md` par lignée qui liste chaque fiche
+  produit ouverte par le relevé (URL, date, prix, espèce, SHU, stabilité annoncés — niveau D) et dit
+  qu'aucune source indépendante n'a encore été lue (fiche courte assumée) ; identifiants enregistrés
+  dans `variety-ids.json` (466). La normalisation a été durcie avant génération : possessifs
+  (Jay's, Bishop's, Devil's), graphies (chiluacle, bengle naga, Jami), mots seuls génériques
+  écartés (« purple », « thai », « naga »…), formes courtes d'un identifiant reconnues (« padron »).
 
 ## 5. Limites et suites
 
