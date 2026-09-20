@@ -18,3 +18,6 @@ Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/cont
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Madame Jeanette](https://en.wikipedia.org/wiki/Madame_Jeanette) — Wikipédia, anglais (CC BY-SA 4.0) : « Its flavour is described as fruity, with hints of mango and pineapple » ; « used in almost all facets of Surinamese cuisine » ; 125 000-325 000 SHU.
+- [My first ripe Madame Jeanette in bright yellow](https://www.reddit.com/r/HotPeppers/comments/ipiv2c/my_first_ripe_madame_jeanette_in_bright_yellow/) — Reddit r/HotPeppers, `SSJSaeda`, anglais (inspiration seule) : premier fruit mûr d'un plant issu de graines de fruits du commerce ; l'auteur dit aimer son arôme sans le caractériser davantage. Observation indépendante `obs-taste-madame-jeanette-reddit-ssjsaeda`, relue le 2026-09-20.
+
+Score dérivé : **4 B — Très bon** (deux sources indépendantes concordantes).

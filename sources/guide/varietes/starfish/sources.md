@@ -27,3 +27,6 @@ Ce qu'on retient : L'étoile de mer brésilienne : bords non piquants au goût d
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Die Baccatum Liga (p. 3)](https://chiliforum.hot-pain.de/threads/die-baccatum-liga.24744/page-3) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Bluesman « Apfelgeschmack ».
+- [First haul this season](https://www.reddit.com/r/HotPeppers/comments/y25lal/first_haul_this_season/) — Reddit r/HotPeppers, `WhitherWander`, anglais (inspiration seule) : Brazilian Starfish favorite de la saison, douceur et niveau de piquant jugés parfaits ; plant cultivé en pleine terre. Observation indépendante `obs-taste-starfish-reddit-whitherwander`, relue le 2026-09-20.
+
+Score dérivé : **3 B — Bon** (deux sources indépendantes concordantes ; pomme et douceur documentées).

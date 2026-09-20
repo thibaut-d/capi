@@ -22,6 +22,14 @@ raréfié. *Capsicum annuum*, ~7 500 SHU.
   · Ce qu'on y prend : 5 000-10 000 SHU ; 70-90 jours ; rouge profond → presque noir ; le goût
     caractéristique vient du procédé post-récolte, pas du fruit frais — point à dire sur la fiche.
 
+## Axe « réputation gustative » (2026-09-20)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Urfa biber](https://en.wikipedia.org/wiki/Urfa_biber) — Wikipédia, anglais (CC BY-SA 4.0) : forme traditionnelle séchée et « sweated », fumée et rappelant le raisin.
+- [Has anyone grown this pepper or prepared their own Urfa Biber?](https://www.reddit.com/r/HotPeppers/comments/c9ux4n/has_anyone_grown_this_pepper_or_prepared_their/) — Reddit r/HotPeppers, `ManInTheIronPailMask`, anglais (inspiration seule) : culture passée puis quatre plants ; fruits généralement consommés frais, sans « sweating », aimés pour leurs notes fruitées, raisinées et fumées. Observation indépendante `obs-taste-urfa-biber-reddit-manintheironpailmask`, relue le 2026-09-20.
+
+Score dérivé : **4 B — Très bon** (deux sources indépendantes concordantes ; fruit frais et forme traditionnelle documentés séparément).
+
 ## Images
 - [File:Urfa pepper isot.jpg](https://commons.wikimedia.org/wiki/File:Urfa_pepper_isot.jpg) — E4024 (2016)
   · **Licence : CC BY-SA 4.0** · Usage : flocons d'isot servis dans un kebapçı d'Ankara (page cuisine / séchage).
