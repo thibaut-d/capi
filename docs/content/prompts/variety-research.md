@@ -7,6 +7,9 @@ variante de ce prompt produira directement le JSON de la fiche.
 
 Archivé le 2026-09-17, verbatim.
 
+**Remplacé le 2026-09-20 par [variety-research-v2.md](variety-research-v2.md)** (modèle v4 : plus de
+notes produites par l'agent, observations par axe, JSON des champs saisis). Conservé verbatim.
+
 ---
 
 Effectue une recherche Internet approfondie sur :

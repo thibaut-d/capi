@@ -79,6 +79,8 @@ technique. Le schéma Zod vient en dernier et exécute un design de données val
 6. [~] **Modèle v4 écrit** dans [variety-card-structure.md](docs/content/variety-card-structure.md)
    (2026-09-20 : JSON champ par champ, règles du validateur § 4.1, `crops/chili.json` avec sept
    axes, échelle SHU, ancres, repères d'échelle et règle du niveau § 4.3, référentiels § 4.7).
+   **Référentiel des semenciers écrit** : [docs/content/suppliers.json](docs/content/suppliers.json)
+   (50 entrées : 25 producteurs, revendeurs, places de marché, accès agent, zones d'expédition).
    Reste : le code — schéma Zod `packages/content/schemas/variety.ts` (tronc commun + bloc
    `chili` + `market` + `forms` + `aliases` + `highlights`) et `content/suppliers.json`
    (référentiel des semenciers : id, nom, pays, type producteur/revendeur/marketplace, `groupId`,
@@ -91,9 +93,10 @@ technique. Le schéma Zod vient en dernier et exécute un design de données val
    avertissement pour un score sans `why`.
 8. [ ] Projections **carte** et **détails** (fonctions pures dans `packages/domain`, testées) ; le
    comparateur et les listes ne lisent que la carte.
-9. [ ] Mettre à jour le [prompt de recherche](docs/content/prompts/variety-research.md) pour qu'il
-   produise directement le JSON v3 (traits universels, `market`, `forms`, `aliases`) et le
-   [prompt de fiche visuelle](docs/content/prompts/variety-visual-card.md) pour la carte.
+9. [x] Prompt de recherche **v2** écrit le 2026-09-20
+   ([variety-research-v2.md](docs/content/prompts/variety-research-v2.md)) : analyse sourcée,
+   observations par axe pour les fichiers de preuves, JSON v4 des champs saisis, jamais de note.
+   Le prompt de fiche visuelle reste archivé (l'app rend en code ; les maquettes font foi).
 10. [ ] Cinq fiches pilotes de familles différentes (Carolina Reaper, Aji Charapita, Rocoto Turbo
     Pube, Black Pearl + Psychedelic Black Pearl, Rawit), `npm run validate:content` qui passe, rendu
     vérifié par capture.
