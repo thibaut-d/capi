@@ -33,32 +33,35 @@
     {
       "estimated": false,
       "cultivarId": "7-pot-yellow",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
-        "E"
+        "E",
+        "G"
       ],
-      "why": "3 — Bon · site spécialisé (PepperScale)",
-      "caveat": "une seule source indépendante (PepperScale) ; pas de panel ni d'appellation",
+      "why": "3 — Bon · site spécialisé (PepperScale) · cultivateur (Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "fruity",
         "nutty",
-        "tropical"
+        "tropical",
+        "citrus"
       ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 1,
+      "precisePublishers": 2,
       "vaguePublishers": 0,
-      "independentPublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-7-pot-yellow-pepperscale"
+        "obs-taste-7-pot-yellow-pepperscale",
+        "obs-taste-7-pot-yellow-reddit-washedurhairlately"
       ],
       "missing": [
         "signal O ou S",
-        "3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {
@@ -200,32 +203,33 @@
     {
       "estimated": false,
       "cultivarId": "aji-cristal",
-      "grade": "C",
+      "grade": "B",
       "score": 2,
       "label": "Correct",
       "signals": [
         "G"
       ],
-      "why": "2 — Correct · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
-      "descriptors": [],
+      "why": "2 — Correct · cultivateur (Hot-Pain.de (forum), Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
+      "descriptors": [
+        "sweet"
+      ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 0,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 1,
       "observations": [
         "obs-taste-aji-cristal-hotpain-2020",
         "obs-taste-aji-cristal-hotpain-auswahl-pos",
-        "obs-taste-aji-cristal-hotpain-auswahl-neg"
+        "obs-taste-aji-cristal-hotpain-auswahl-neg",
+        "obs-taste-aji-cristal-reddit-mysterious-rest420"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
-        "descripteurs aromatiques",
-        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {
@@ -1178,14 +1182,15 @@
     {
       "estimated": false,
       "cultivarId": "cherry-bomb",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
-        "E"
+        "E",
+        "G"
       ],
-      "why": "3 — Bon · site spécialisé (PepperScale)",
-      "caveat": "une seule source indépendante (PepperScale) ; pas de panel ni d'appellation",
+      "why": "3 — Bon · site spécialisé (PepperScale) · cultivateur (Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "sweet"
       ],
@@ -1193,15 +1198,16 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 1,
-      "vaguePublishers": 0,
-      "independentPublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-cherry-bomb-pepperscale"
+        "obs-taste-cherry-bomb-pepperscale",
+        "obs-taste-cherry-bomb-reddit-dignansout"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {
@@ -2980,29 +2986,31 @@
     {
       "estimated": false,
       "cultivarId": "serrano",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
-        "P"
+        "P",
+        "G"
       ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
-      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 0,
-      "vaguePublishers": 1,
-      "independentPublishers": 1,
+      "vaguePublishers": 2,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-serrano-wiki",
-        "obs-taste-serrano-pepperscale"
+        "obs-taste-serrano-pepperscale",
+        "obs-taste-serrano-reddit-mattertechnical4911"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ]
@@ -3268,14 +3276,15 @@
     {
       "estimated": false,
       "cultivarId": "trinidad-moruga-scorpion",
-      "grade": "C",
-      "score": 3,
-      "label": "Bon",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
       "signals": [
-        "P"
+        "P",
+        "G"
       ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
-      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "fruity",
         "sweet"
@@ -3284,15 +3293,16 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 1,
-      "vaguePublishers": 0,
-      "independentPublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-moruga-wiki"
+        "obs-taste-moruga-wiki",
+        "obs-taste-trinidad-moruga-scorpion-reddit-byrdie55555"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {

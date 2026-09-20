@@ -17,8 +17,9 @@ pauvre. Détail dans `../../01-bases/les-piments-increvables-qui-resiste-a-quoi/
 
 ## Axe « réputation gustative » (2026-09-19)
 
-Score dérivé **3 C**. [Serrano pepper](https://en.wikipedia.org/wiki/Serrano_pepper) — Wikipédia, anglais (CC BY-SA 4.0) : « typically eaten raw and have a bright and biting flavor that is notably hotter than the jalapeño pepper » ; pico de gallo, salsa (« particularly fleshy ») ; Puebla et Hidalgo ; 10 000-25 000 SHU.
+Score dérivé **3 B « Bon »**. [Serrano pepper](https://en.wikipedia.org/wiki/Serrano_pepper) — Wikipédia, anglais (CC BY-SA 4.0) : « typically eaten raw and have a bright and biting flavor that is notably hotter than the jalapeño pepper » ; pico de gallo, salsa (« particularly fleshy ») ; Puebla et Hidalgo ; 10 000-25 000 SHU.
 - [PepperScale — serrano-pepper](https://www.pepperscale.com/serrano-pepper/) — PepperScale, anglais, fiche variété (inspiration seule) : « a moderately hot pepper popular in Mexican cuisine » ; 10 000-23 000 SHU ; pas de description de goût.
+- [Serrano Peppers super hot](https://www.reddit.com/r/HotPeppers/comments/1rsfd9a/serrano_peppers_super_hot/) — Reddit r/HotPeppers, anglais, témoignage de culture (inspiration seule) : MatterTechnical4911 a transformé sa première récolte en relish, jugée délicieuse, bien relevée et polyvalente ; avis cuisiné sans arôme précis.
 
 ## Tops et flops des forums allemands (2026-09-20)
 

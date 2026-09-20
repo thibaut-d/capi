@@ -27,5 +27,7 @@ Aucune observation derrière une fenêtre dans le corpus : la variété est ici 
 ## Axe « réputation gustative » (2026-09-19)
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+Score dérivé **2 B « Correct », avis partagés** — deux éditeurs indépendants apportent désormais un signal positif, mais l'avis négatif Hot-Pain maintient la pénalité ; le qualificatif sucré de Reddit porte sur l'ensemble des baccatum cultivés, pas seulement Ají Cristal.
 - [Sortenbewertung: Eure Tops und Flops der Saison 2020](https://chiliforum.hot-pain.de/threads/sortenbewertung-eure-tops-und-flops-der-saison-2020.39157/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Chiliricky (top) « unterschiedliche Geschmäcker und Schärfe » — vague ; première observation de la fiche.
 - [Suche Hilfe bei baccatum Sortenauswahl](https://chiliforum.hot-pain.de/threads/suche-hilfe-bei-baccatum-sortenauswahl.39594/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Chiliricky « im zwischenreifen Stadium … am leckersten » ; timmey « Ich kann dir davon abraten, mochte sie gar nicht » — avis partagés.
+- [Varieties I've grown — season 2023](https://www.reddit.com/r/HotPeppers/comments/18tolov/varieties_ive_grown_season_2023/) — Reddit r/HotPeppers, anglais, bilan de culture (inspiration seule) : Mysterious-Rest420 classe Ají Cristal dans ses « top », rapporte plus de 300 fruits sur le plant et décrit ses baccatum comme sucrés au goût inhabituel.
