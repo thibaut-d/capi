@@ -76,7 +76,10 @@ technique. Le schéma Zod vient en dernier et exécute un design de données val
 5 ter. [x] **Tranché le 2026-09-19** : le **gel** rejoint « Ça résiste à quoi ? » (toutes les
    tolérances, chacune avec son grade) ; « Observé » ne garde que les modes de production testés
    (fenêtre sans LED, tenu à 30 cm) et s'appelle « **Testé en vrai** ».
-6. [ ] Seulement alors : schéma Zod `packages/content/schemas/variety.ts` (tronc commun + bloc
+6. [~] **Modèle v4 écrit** dans [variety-card-structure.md](docs/content/variety-card-structure.md)
+   (2026-09-20 : JSON champ par champ, règles du validateur § 4.1, `crops/chili.json` avec sept
+   axes, échelle SHU, ancres, repères d'échelle et règle du niveau § 4.3, référentiels § 4.7).
+   Reste : le code — schéma Zod `packages/content/schemas/variety.ts` (tronc commun + bloc
    `chili` + `market` + `forms` + `aliases` + `highlights`) et `content/suppliers.json`
    (référentiel des semenciers : id, nom, pays, type producteur/revendeur/marketplace, `groupId`,
    zones d'expédition, URL du catalogue, date de dernière lecture) — à partir de

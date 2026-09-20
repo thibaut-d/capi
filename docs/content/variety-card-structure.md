@@ -4,8 +4,13 @@ Référence pour le schéma Zod (`src/content/schemas/variety.ts`), pour l'écra
 quiconque rédige une variété. Version 2, établie le 2026-09-17 à partir de la
 [vision produit](../product/vision.md) (§4 à §7), des deux prompts du propriétaire
 ([recherche](prompts/variety-research.md), [fiche visuelle](prompts/variety-visual-card.md)) et des
-fiches de référence dans [docs/design/reference/](../design/reference/) ; **version 3 le
-2026-09-19** (périmètre du catalogue, trois niveaux, bloc `market`). Peut évoluer ; le schéma
+fiches de référence dans [docs/design/reference/](../design/reference/) ; version 3 le
+2026-09-19 (périmètre du catalogue, trois niveaux, bloc `market`) ; **version 4 le 2026-09-20**
+(modèle complet après [variety-data-design.md](variety-data-design.md) : sept axes, `subtitle`,
+`highlights`, `related`, `forms[].image`, `fruit.color.sequence`, `flowerDays`, `originPoint`,
+`scovilleShu.basis`, `kind` info-only, `plantsOnly`, `estimated` sur les notes ; `badge`,
+`summary`, `identity.highlight`, `accent` saisi retirés ; règles du validateur § 4.1, définition
+de la culture § 4.3, référentiels § 4.7). C'est cette version que le schéma Zod exécutera. Peut évoluer ; le schéma
 Zod est la version exécutable et les deux se mettent à jour dans le même commit.
 
 **Ce qui a changé entre la v1 (matin du 2026-09-17) et la v2** : le bloc « modes de culture »
@@ -232,30 +237,35 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
 
 ```jsonc
 {
-  "id": "carolina-reaper",
+  "id": "carolina-reaper",                      // = slug du dossier de sources, référentiel variety-ids.json (§ 0.4)
   "crop": "chili",
-  "accent": "red",                              // red | orange | yellow | green | purple | brown | white
+  "kind": "variety",                            // variety | infoOnly — infoOnly : fiche « information seulement » d'une variété connue mais introuvable (§ 0.1) ; pas de scores, pas de market.suppliers, un bloc `unavailable`
   "access": "free",                             // free | premium (modèle économique, vision §21)
-  "level": 2,                                   // 1 débutant · 2 confirmé · 3 expert
+  "level": 2,                                   // optionnel, non affiché sur une fiche variété (sert au guide)
 
-  // 1–2 — Photo, nom, phrase courte
+  // 1–2 — Photo, nom, sous-titre, accroche
   "name": { "fr": "Carolina Reaper" },
-  "tagline": { "fr": "Petit fruit, énorme sensation !" },
-  "badge": { "value": "1,64 M SHU", "label": { "fr": "Ancien record mondial 2013 – 2023" } },
+  "subtitle": { "fr": "Le piment légendaire" },            // ce que c'est, une ligne (fiche Charapita : « Le petit joyau d'Amazonie »)
+  "tagline": { "fr": "Petit fruit, énorme sensation !" },   // l'accroche manuscrite
   "images": { "hero": "carolina-reaper/hero.webp", "plant": "carolina-reaper/plant.webp",
-              "fruit": "carolina-reaper/fruit.webp", "fruitCut": "carolina-reaper/fruit-cut.webp" },
+              "fruit": "carolina-reaper/fruit.webp", "fruitCut": "carolina-reaper/fruit-cut.webp",
+              "flower": "carolina-reaper/flower.webp",                       // les cinq obligatoires (décision 7)
+              "potScale": null, "seedling": null },                          // les deux optionnelles ; attribution (auteur, licence) dans le manifeste, pastille CC obligatoire à l'écran
   "annotations": [{ "image": "hero", "text": { "fr": "Une forme unique !" } }],
-  "highlights": [{ "icon": "trophy", "text": { "fr": "Ancien record du monde" } }],   // 1 à 2 particularités, pour la carte ; à défaut, strengths[0]
-  "aliases": ["HP22B", "Reaper"],               // autres noms du commerce et orthographes, indexés par la recherche, jamais affichés comme titre
+  "highlights": [{ "icon": "trophy", "text": { "fr": "Ancien record du monde" }, "value": "1,6 M SHU" }],   // 1 à 2 particularités ; highlights[0] est aussi le badge du héros (value optionnel) ; à défaut, strengths[0]
+  "aliases": ["HP22B", "Reaper"],               // autres noms du commerce et orthographes, indexés par la recherche, jamais affichés comme titre ; repris de variety-ids.json
+  "related": ["7-pot-primo", "trinidad-moruga-scorpion", "pepper-x"],   // 2 à 4 fiches « à comparer avec » (ids), saisies
 
-  // 3 — Gros scores (axes définis par content/crops/chili.json ; ici les six du piment)
+  // 3 — Notes (axes de content/crops/chili.json : sept pour le piment, affichées en deux écrans « Le piment » / « La culture »)
+  // Chaque note est DÉRIVÉE d'un fichier de preuves (§ 3.1) : score, label fermé, why assemblé, grade, caveat, estimated — jamais saisie.
   "scores": {
-    "taste":          { "score": 4, "label": { "fr": "Très bon" }, "why": { "fr": "4 — Très bon · cahier des charges officiel (EUR-Lex) · patrimoine (Slow Food)" } },   // dérivé de taste-scores.json (§ 3.1) : score, label fermé et why assemblé ; jamais saisi
-    "heat":           { "score": 5, "label": { "fr": "Extrême" },                "why": { "fr": "…" } },
-    "earliness":      { "score": 2, "label": { "fr": "Cycle long" },             "why": { "fr": "…" } },
-    "ease":           { "score": 3, "label": { "fr": "Demande de l'attention" }, "why": { "fr": "…" } },
-    "productivity":   { "score": 4, "label": { "fr": "Bonne production" },       "why": { "fr": "…" } },
-    "smallContainer": { "score": 3, "label": { "fr": "Possible avec taille" },   "why": { "fr": "…" } }
+    "taste":          { "score": 4, "label": { "fr": "Très bon" }, "why": { "fr": "4 — Très bon · cahier des charges officiel (EUR-Lex) · patrimoine (Slow Food)" }, "grade": "A", "caveat": null, "estimated": false },
+    "heat":           { "score": 5, "label": { "fr": "Extrême" }, "why": { "fr": "1,4–2,2 M SHU mesurés (Winthrop 2013)" }, "grade": "A", "caveat": null, "estimated": false },   // tranche de chili.scovilleShu par heatScale (§ 4.3) ; l'ancre (« 50 × un jalapeño ») vient de heatAnchors, pas de la fiche
+    "earliness":      { "score": 2, "label": { "fr": "Cycle long" },             "why": { "fr": "…" }, "grade": "B", "caveat": null, "estimated": false },
+    "ease":           { "score": 3, "label": { "fr": "Demande de l'attention" }, "why": { "fr": "…" }, "grade": "C", "caveat": { "fr": "Germination lente, exige 25 °C la nuit au semis" }, "estimated": false },
+    "productivity":   { "score": 4, "label": { "fr": "Bonne production" },       "why": { "fr": "…" }, "grade": "B", "caveat": null, "estimated": false },
+    "smallContainer": { "score": 3, "label": { "fr": "Possible avec taille" },   "why": { "fr": "…" }, "grade": "C", "caveat": null, "estimated": false },
+    "pruning":        { "score": 3, "label": { "fr": "Tolère la coupe, repousse lente" }, "why": { "fr": "Aucune observation ; chinense à petits fruits" }, "grade": "E", "caveat": { "fr": "+ 2 à 4 semaines avant la première récolte" }, "estimated": true }   // « ~3/5 » à l'écran
   },
 
   // 4 — La plante
@@ -268,7 +278,7 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
 
   // 5 — Les fruits
   "fruit": {
-    "color":  { "text": { "fr": "Rouge vif" },                 "tags": ["red"] },
+    "color":  { "text": { "fr": "Rouge vif" },                 "tags": ["red"], "sequence": ["green", "red"] },   // sequence : couleurs du fruit dans l'ordre, pour « vert → orange → rouge » (Rawit, Bolivian Rainbow)
     "sizeCm": { "text": { "fr": "2 – 5 cm" },                  "range": [2, 5] },
     "shape":  { "text": { "fr": "Bosselé, queue de scorpion" }, "tags": ["wrinkled", "scorpionTail"] }
   },
@@ -287,7 +297,8 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
     "frostTolerance":   { "level": "none",   "minC": 2 },                                  // none | light (≈ −2 °C, une nuit) | moderate (≈ −5 °C bref) | hardy (vivace de pleine terre, repart du collet après −10 °C) — gel
     "heatTolerance":    { "level": "medium", "maxDayC": 35 },                             // low | medium | high
     "shortSeason":      { "level": "low" },                                               // capacité à mûrir en saison courte
-    "maturationDays":   { "range": [100, 120], "from": "transplant" },                     // sowing | transplant
+    "maturationDays":   { "range": [100, 120], "from": "transplant" },                     // sowing | transplant — rempli depuis earliness-scores.json (§ 3.1)
+    "flowerDays":       { "range": [45, 60], "from": "transplant" },                        // optionnel ; premières fleurs, pour la frise du calendrier
     "rootVolume":       { "level": "high" },                                               // low | medium | high
     "potMinL":          { "value": 5 },
     "potRecommendedL":  { "range": [10, 15] },
@@ -300,7 +311,7 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
     "diseaseResistance": { "tags": ["tmv"], "note": { "fr": "Résistant au TMV" } },       // optionnel ; tags : tmv, tswv, phytophthora, bacterialSpot, nematodes
     "perennial":        { "value": true }                                                  // peut vivre plusieurs années
   },
-  "estimated": ["potMinL", "potRecommendedL", "lightNeed.ppfdMin"],
+  "estimated": ["potMinL", "potRecommendedL", "lightNeed.ppfdMin"],   // chemins de traits estimés ; les notes portent leur propre `estimated` ; l'écran préfixe « ~ » dans les deux cas
 
   // 7 bis — Preuves observées par scénario (optionnel ; § 4.5)
   "evidence": {
@@ -351,8 +362,9 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   // 10 — Mode expert
   "identity": {
     "origin":    { "fr": "Caroline du Sud, USA" },
+    "originPoint": { "lat": 35.0, "lon": -80.9 },   // optionnel ; un point sur la mini-carte muette (décision 9)
     "breeder":   { "fr": "Ed Currie" },
-    "highlight": { "fr": "Ancien record mondial 2013 – 2023" },
+    "breederYear": 2013,                            // optionnel
     "selectedAt": {                               // où la variété a été sélectionnée — son climat de naissance (breeders-geography.json)
       "breederId": "puckerbutt",                  // renvoie à breeders-geography.json
       "place": { "fr": "Fort Mill, Caroline du Sud" },
@@ -362,8 +374,7 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
     }
   },
   "lineage": { "family": "aji-fantasy", "role": "variant", "differs": { "fr": "Fruits jaunes" } },   // optionnel : lignée partagée (Aji Fantasy ×5, Sugar Rush ×3, Rocoto ×6)
-  "summary": { "fr": "Une plante exigeante, mais incroyablement gratifiante." },
-  "closing": { "fr": "Plus qu'un piment, une légende !" },
+  "closing": { "fr": "Plus qu'un piment, une légende !" },   // `summary` retiré en v4 : aucune question de lecteur n'y menait
   "sources": [{ "title": "PuckerButt Pepper Company", "url": "https://…", "supports": ["identity", "scovilleShu"] }],
 
   // 10 bis — Marché : qui la produit, stabilité, variété propre (§ 4.6) ; `tier` est dérivé
@@ -375,19 +386,21 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
     "suppliers": [
       { "id": "puckerbutt", "role": "breeder",  "url": "https://…", "seen": "2026-09-19" },   // breeder | producer | reseller
       { "id": "fatalii",    "role": "producer", "url": "https://…", "seen": "2026-09-19", "bestsellerRank": 10 },
-      { "id": "chili-food", "role": "reseller", "url": "https://…", "seen": "2026-09-19" }
+      { "id": "chili-food", "role": "reseller", "url": "https://…", "seen": "2026-09-19" },
+      { "id": "ruhlemanns",  "role": "producer", "url": "https://…", "seen": "2026-09-19", "plantsOnly": true }   // vendu en plants seulement : compte comme disponible, affiché « plants seulement »
     ],
     "tier": "common"                              // common | specialty | rare — calculé (§ 0.2), le validateur refuse une valeur incohérente
   },
   "forms": [                                      // formes mineures regroupées dans cette fiche (§ 0.3)
-    { "name": "Carolina Reaper Chocolate", "color": "chocolate", "suppliers": ["fatalii", "chilibaron"] },
+    { "name": "Carolina Reaper Chocolate", "color": "chocolate", "suppliers": ["fatalii", "chilibaron"], "image": "carolina-reaper/form-chocolate.webp" },   // image optionnelle (vignette)
     { "name": "Carolina Reaper Mustard",   "color": "yellow",    "suppliers": ["fatalii"] }
   ],
 
   // Bloc propre au piment (crop === "chili")
   "chili": {
     "species": "chinense",                          // annuum | chinense | baccatum | frutescens | pubescens | flexuosum | eximium | cardenasii | chacoense | praetermissum | other
-    "scovilleShu": { "range": [1400000, 2200000] },
+    "scovilleShu": { "range": [1400000, 2200000], "basis": "measured",          // measured (HPLC, publication) | vendor | estimated — affiché dans les détails, jamais sur la carte
+                     "vendorRanges": [{ "supplierId": "fatalii", "range": [1500000, 2200000] }] },   // chiffres vendeurs divergents, affichés tels quels (Rawit : 50 k–400 k)
     "bellPepper": false,                              // vrai pour un poivron (gros fruit à parois épaisses, sans capsaïcine) ; exclut de la collection « piments doux à intérêt gustatif » ✿
     "burn": { "onset": "slow", "duration": "long" },
     "reproduction": {
@@ -401,10 +414,22 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
 
 ### 4.1 Règles du schéma
 
-- **`scores`** : les clés sont celles de `content/crops/<crop>.json` (`axes`) ; toutes obligatoires ;
-  `score` est un `Score` ; `label` microphrase obligatoire ; `why` niveau expert, facultatif avec
-  avertissement. **La force n'est pas une qualité** : c'est un score descriptif, confronté à la
-  préférence de l'utilisateur, jamais additionné comme un bonus.
+- **`kind`** : `variety` (défaut) ou `infoOnly`. Une fiche `infoOnly` (variété connue mais
+  introuvable : Pepper X, lignées de particuliers) n'a ni `scores`, ni `market.suppliers`, ni
+  `tips` ; elle porte `unavailable: { reason: "patented" | "noVendor" | "privateLine" | "duplicate",
+  text: L, duplicateOf?: id }` et figure dans `excluded.json` (§ 4.7). La recherche l'ouvre avec
+  « connue, introuvable dans le commerce ».
+- **`scores`** : les clés sont celles de `content/crops/<crop>.json` (`axes`) — sept pour le
+  piment ; toutes obligatoires sur une fiche `variety`, mais une note **absente** est autorisée quand
+  son fichier de preuves ne donne rien (grade E sur le goût : « non noté », jamais un 3 par défaut).
+  `score` est un `Score` ; `label` vient de la liste fermée de l'axe ; `why`, `grade` (A-E),
+  `caveat`, `estimated` sont **générés** par le script de l'axe (§ 3.1) et le validateur refuse une
+  fiche dont une note diffère du fichier de scores. `estimated: true` s'affiche « ~ ». **La force
+  n'est pas une qualité** : c'est un score descriptif, confronté à la préférence de l'utilisateur,
+  jamais additionné comme un bonus ; il est la tranche de `chili.scovilleShu` par `heatScale`
+  (borne basse de la fourchette), et son ancre de comparaison vient de `heatAnchors` (§ 4.3).
+- **`subtitle`**, **`tagline`** : une ligne chacune ; **`highlights`** : 1 à 2, `highlights[0]`
+  sert de badge au héros ; **`related`** : 2 à 4 ids existants.
 - **`traits`** : chaque trait a un `level` (énumération) *et/ou* une valeur précise ; le niveau
   suffit au visuel, la valeur sert au moteur et au mode expert. `maturationDays.from` vaut
   `sowing` ou `transplant`. `potMinL` et `potRecommendedL` sont absents pour une culture qu'on ne
@@ -424,20 +449,29 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   change : couleur, taille…). Les fiches d'une même famille partagent leur culture ; l'écran
   propose « les autres couleurs » et le comparateur les rapproche. Le validateur exige exactement
   un `parent` par famille.
-- **`market`** (§ 4.6) : `suppliers` non vide pour toute fiche publiée (au moins une source
-  commerciale ouverte et datée) ; `stability` obligatoire, `unknown` autorisé et affiché tel quel ;
-  `tier` calculé par le validateur à partir de `suppliers` et des meilleures ventes, une valeur
-  écrite à la main qui ne correspond pas fait échouer la validation ; `proprietary = true` exige
-  `breeder`. Les identifiants de `suppliers[].id` renvoient au référentiel `content/suppliers.json`
-  (nom, pays, type, zones d'expédition, URL du catalogue).
+- **`market`** (§ 4.6) : `suppliers` non vide pour toute fiche `variety` publiée (au moins une
+  source commerciale ouverte et datée) ; `stability` obligatoire, `unknown` autorisé et affiché tel
+  quel ; `stability = f1` affiche « F1 » après le nom sur la carte et « ne se ressème pas conforme »
+  dans Culture ; `proprietary = true` exige `breeder`. **`tier` est calculé** par le validateur :
+  on compte les fournisseurs de type `producer` ou `reseller` du référentiel (jamais `marketplace`),
+  dédoublonnés par `groupId`, `plantsOnly` compris ; ≥ 3, ou présence dans les meilleures ventes
+  d'au moins deux producteurs → `common` ; 1-2 → `specialty` ; 1 seul avec `availability =
+  irregular` → `rare`. Une valeur écrite à la main qui ne correspond pas fait échouer la
+  validation. `suppliers[].id` renvoie à `content/suppliers.json` (§ 4.7).
 - **`forms`** et **`aliases`** : indexés par la recherche ; une recherche sur une forme ouvre la
   fiche parente avec la forme mise en avant ; une recherche sur un nom inconnu répond « pas dans le
   catalogue » avec les fiches les plus proches, jamais une fiche vide.
 - **`text` / `tags`** : `text` s'affiche, `tags` filtrent et recommandent, jamais affichés tels
   quels.
 - **`strengths` / `weaknesses`** : 3 à 5 ; **`tips`** : 3 à 5 ; `icon` du jeu du design system.
-- **`images`** : `hero`, `plant`, `fruit` obligatoires ; chemins relatifs à `assets/content/varieties/`,
-  chaque image inscrite au [manifeste](images.md).
+- **`images`** : `hero`, `plant`, `fruit`, `fruitCut`, `flower` obligatoires (décision 7),
+  `potScale` et `seedling` optionnels ; chemins relatifs à `assets/content/varieties/`, chaque image
+  inscrite au [manifeste](images.md) **avec auteur et licence** — le validateur refuse une image
+  sans attribution, l'écran affiche la pastille CC cliquable.
+- **`accent`** n'est plus saisi : dérivé de `fruit.color.tags[0]` par le design system.
+- **Fiche courte** : rien n'est exigé au-delà des obligatoires ci-dessus ; une section sans donnée
+  ne s'affiche pas, et la section Sources dit pourquoi la fiche est courte (`market.tier`,
+  nombre de sources) avec le mail de contact.
 - **`access`** : `free` ou `premium` ; le validateur vérifie qu'au moins N fiches sont `free`
   (N fixé par la feature « accès »). **`level`** : 1, 2 ou 3.
 - **Bloc de culture** : obligatoire, sa clé est la valeur de `crop` ; son schéma vient de la
@@ -467,8 +501,23 @@ renommage.
   "id": "chili",
   "name": { "fr": "Piments" },
   "icon": "chili",
-  "axes": ["taste", "heat", "earliness", "ease", "productivity", "smallContainer"],
+  "axes": ["taste", "heat", "earliness", "ease", "productivity", "smallContainer", "pruning"],   // sept axes (v4)
+  "axisGroups": { "pepper": ["taste", "heat"], "growing": ["earliness", "ease", "productivity", "smallContainer", "pruning"] },   // les deux écrans « Le piment » / « La culture »
   "axisMeta": { "heat": { "isPreferenceOnly": true } },   // jamais un bonus
+  "axisLabels": { "taste": ["Pour le piquant", "Correct", "Bon", "Très bon", "Exceptionnel"], "…": "listes fermées par axe, une par palier entier (§ 3.1)" },
+  "heatScale": [                                          // SHU (borne basse de la fourchette) → score de force (décision 5)
+    { "minShu": 0, "score": 1, "label": { "fr": "Doux" } },        { "minShu": 1000, "score": 1.5, "label": { "fr": "À peine piquant" } },
+    { "minShu": 2500, "score": 2, "label": { "fr": "Piquant léger" } }, { "minShu": 10000, "score": 2.5, "label": { "fr": "Piquant" } },
+    { "minShu": 30000, "score": 3, "label": { "fr": "Fort" } },      { "minShu": 60000, "score": 3.5, "label": { "fr": "Très fort" } },
+    { "minShu": 100000, "score": 4, "label": { "fr": "Brûlant" } },  { "minShu": 350000, "score": 4.5, "label": { "fr": "Extrême" } },
+    { "minShu": 1000000, "score": 5, "label": { "fr": "Superhot" } }
+  ],
+  "heatAnchors": { "1": "poivron", "1.5": "Padrón", "2": "jalapeño", "2.5": "serrano", "3": "cayenne", "3.5": "Ring of Fire", "4": "habanero", "4.5": "bhut jolokia", "5": "50 × un jalapeño" },   // ancres de comparaison (§ 9 du design), ids ou textes localisés
+  "scaleReferences": {                                    // repères d'échelle affichés à côté d'une valeur (§ 9 du design)
+    "fruitSizeCm": [{ "maxCm": 1.5, "ref": { "fr": "comme un petit pois" } }, { "maxCm": 3, "ref": { "fr": "comme une pièce de 2 €" } }, { "maxCm": 6, "ref": { "fr": "comme une grosse fraise" } }, { "maxCm": 12, "ref": { "fr": "comme une main" } }],
+    "plantHeightCm": [{ "maxCm": 40, "ref": { "fr": "sur un rebord de fenêtre" } }, { "maxCm": 100, "ref": { "fr": "jusqu'à la taille d'un enfant de 6 ans" } }, { "maxCm": 180, "ref": { "fr": "jusqu'à un adulte" } }]
+  },
+  "tierRule": { "commonMinSuppliers": 3, "commonMinBestsellerProducers": 2, "countTypes": ["producer", "reseller"] },   // § 0.2, décision du 2026-09-19
   "filters": ["heat", "taste", "earliness", "ease", "productivity", "heightCm", "smallContainer",
               "color", "decorative", "coldTolerance", "heatTolerance", "shortSeason"],
   "rankings": [
@@ -574,6 +623,26 @@ communes, puis propres à chaque scénario :
   `sources/guide/varietes/sources.md` et de [seed-bestsellers.json](seed-bestsellers.json).
 - Ce bloc est **descriptif** : il n'entre ni dans les scores ni dans le moteur. Il sert la recherche
   (réponse honnête), les listes (badge « spécialité de … ») et la fiche (« produite par », « stable »).
+
+### 4.7 Référentiels et données hors fiche (v4)
+
+- **`content/suppliers.json`** — les semenciers : `{ id, name, country, type: "producer" |
+  "reseller" | "marketplace", groupId?, shipsTo: ["FR", "EU", "UK", "WORLD"…], catalogUrl,
+  agentAccess: "ok" | "blocked", seen, note? }`. Construit depuis le recensement de
+  `sources/guide/varietes/sources.md` et de [seed-bestsellers.json](seed-bestsellers.json) ; sert
+  au calcul du niveau, au classement « Où trouver des graines » ([design § 4.1](variety-data-design.md))
+  et à la mention « expédie chez toi ».
+- **`content/excluded.json`** — les variétés connues mais exclues : `{ id, name, aliases[],
+  reason, duplicateOf?, seen }` ; chacune a sa fiche `kind: infoOnly` (§ 4.1). La recherche répond
+  « connue, introuvable dans le commerce », jamais « inconnue ».
+- **`variety-ids.json`** (§ 0.4) — identifiants et alias ; `aliases[]` de la fiche en est la
+  copie.
+- **Fichiers de preuves et de scores par axe** (§ 3.1, § 4.5) — `*-evidence.json` →
+  `*-scores.json` par script ; le validateur compare.
+- **Données utilisateur, jamais dans le contenu** : `profile.location` (position, altitude,
+  confiance, zone corrigée, pays — [design § 4.2](variety-data-design.md)), setups, Mes graines.
+  La fiche ne les connaît pas ; le moteur les croise à l'affichage (« Dehors chez toi », « Chez
+  toi », calendrier en dates, classement des semenciers).
 
 ## 5. Le pipeline de rédaction
 
