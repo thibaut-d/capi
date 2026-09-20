@@ -4,8 +4,8 @@ Chantier 2, étapes 1 et 3 ([TODO.md](../../TODO.md)). Relevé du 2026-09-20 par
 `scripts/survey-seed-catalogues.mjs` (flux produits publics des boutiques : API WooCommerce Store,
 Shopify `products.json` — lecture seule, la voie « flux produits publics » décidée le 2026-09-19),
 normalisé en lignées par `scripts/seed-catalogues-lineages.mjs`. Données :
-[seed-catalogues.json](seed-catalogues.json) (relevé brut, 5403 produits piment) et
-[seed-catalogues-lineages.json](seed-catalogues-lineages.json) (2466 lignées).
+[seed-catalogues.json](seed-catalogues.json) (relevé brut, 6604 produits piment, 23 semenciers) et
+[seed-catalogues-lineages.json](seed-catalogues-lineages.json) (3199 lignées).
 
 ## 1. Ce qui a été relevé
 
@@ -26,11 +26,26 @@ normalisé en lignées par `scripts/seed-catalogues-lineages.mjs`. Données :
 | sowdiverse | shopify | 481 | 40 |
 | bjarnes | shopify | 7864 | 1215 |
 | kweek | shopify | 676 | 27 |
+| victoriana | html | 85 | 85 |
+| passionpiment | html | 94 | 94 |
+| diavolo | html | 169 | 169 |
+| dreschflegel | html | 26 | 0 |
+| ruhlemanns | html | 35 | 35 |
+| gorol | html | 650 | 627 |
+| inferno | html | 48 | 48 |
+| pali2razy | html | 19 | 16 |
+| pepperworld | wayback | 127 | 127 |
 
-Quinze producteurs sur vingt-cinq exposent un flux public. Les dix autres (Victoriana, Real Seeds,
-Passion Piment, Inferno Peppers, Dreschflegel, Rühlemann's, DiavoloPiccante, Faddas, Gorol,
-Pali2Razy) et les revendeurs bloqués (Pepperworld, Kokopelli, seminka-chilli.cz) restent à relever
-par sitemap ou pages HTML — étape suivante.
+Quinze producteurs exposent un flux public (`survey-seed-catalogues.mjs`). Sept autres ont été
+relevés page par page depuis leur sitemap ou leur page de liste (`survey-seed-catalogues-html.mjs` :
+Victoriana, Passion Piment, DiavoloPiccante, Rühlemann's, Gorol, Inferno, Pali2Razy) et Pepperworld,
+qui bloque les agents, depuis les pages de liste archivées par la Wayback Machine
+(`survey-seed-catalogues-wayback.mjs` : 127 produits, archive d'octobre 2025, 8 pages sur 13 —
+**partiel**). Restent hors relevé : **Dreschflegel** (pages produit rendues en JavaScript, pas de
+titre ni de prix dans le HTML servi), **Real Seeds** (16 piments forts déjà listés dans
+seed-bestsellers.json), **Faddas** (boutique sans structure exploitable, ≈ 12 produits),
+**Kokopelli** (page de liste rendue en JavaScript), **seminka-chilli.cz** (403 et application
+JavaScript). Rühlemann's et Pali2Razy sont relevés sans prix (prix en JavaScript ; vente sur Allegro).
 
 Le relevé est **brut** : nom vendeur, URL, catégories, prix, disponibilité, et trois extractions par
 expression régulière sur le texte du vendeur — espèce annoncée, SHU annoncé, indice de stabilité
@@ -55,13 +70,12 @@ lignée). Le fichier garde pour chaque lignée les noms d'origine, les URL et le
 
 ## 3. Ce que ça dit
 
-- **2466 lignées** vendues par les quinze producteurs ; 174 correspondent à un identifiant du
-  référentiel, 488 sont des formes d'une lignée fichée, 149 sont citées dans l'annexe A
-  sans dossier, et **1655 sont inconnues du projet**.
-- Parmi les inconnues : **194 chez au moins trois producteurs** — par la règle du niveau
-  (structure § 0.2) ce sont des variétés *courantes*, et elles n'avaient pas de fiche ; 263 chez
-  deux (spécialités) ; 1198 chez un seul (spécialités ou raretés, dont beaucoup de sélections
-  maison de Tummelsta, Svenskafrön et Bjarne's).
+- **3199 lignées** vendues par les 23 semenciers relevés ; 176 correspondent à un identifiant du
+  référentiel, 695 sont des formes d'une lignée fichée, 361 sont citées dans l'annexe A (dont
+  les 194 du premier bloc ✪✪✪), et **1967 sont inconnues du projet**.
+- Parmi les inconnues : **31 chez au moins trois producteurs** (après les 194 du premier passage) ;
+  280 chez deux (spécialités) ; 1656 chez un seul (spécialités ou raretés, dont beaucoup de sélections
+  maison de Tummelsta, Svenskafrön, Gorol et Bjarne's).
 - Les gros catalogues nordiques (Tummelsta 618, Svenskafrön 657, ChiliLovers 451, Bjarne's 1 215)
   font la longue traîne ; Bjarne's est un revendeur danois à catalogue propre (Chili Klaus,
   producteurs danois) et compte comme tel.
@@ -73,7 +87,7 @@ lignée). Le fichier garde pour chaque lignée les noms d'origine, les URL et le
 
 ## 4. Ce qui a été fait dans le plan
 
-- Annexe A : bloc « Relevé des catalogues ✪✪✪ » — les 194 lignées inconnues vendues par au moins
+- Annexe A : bloc « Relevé des catalogues ✪✪✪ » — les 194 + 31 lignées inconnues vendues par au moins
   trois producteurs, par espèce annoncée, avec le nombre de producteurs. Les 1461 autres
   inconnues sont au backlog **par le fichier** `seed-catalogues-lineages.json` (`known = none`),
   pas recopiées dans le plan : elles y entreront quand leur dossier de sources sera créé.
@@ -82,7 +96,7 @@ lignée). Le fichier garde pour chaque lignée les noms d'origine, les URL et le
 
 ## 5. Limites et suites
 
-- Dix producteurs et trois revendeurs sans flux public restent à relever (sitemap, HTML).
+- Dreschflegel, Kokopelli et seminka-chilli.cz restent hors relevé (rendu JavaScript) ; Pepperworld est partiel (archive).
 - Espèce, SHU et stabilité extraits par règle : à valider fiche par fiche, jamais recopiés tels
   quels dans une fiche.
 - La normalisation crée des faux regroupements ; la relecture des 194 lignées ≥ 3 est faite dans
