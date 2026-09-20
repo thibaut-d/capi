@@ -22,3 +22,12 @@ tmp-*
 docs/design/mockups/*_slice-*.png
 
 .superpowers/
+
+# Monorepo (tâche 1)
+node_modules/
+dist/
+.astro/
+apps/web/dist/
+playwright-report/
+test-results/
+.lighthouseci/

@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "paths": {
+      "@capi/tokens": ["./packages/tokens/src/index.ts"],
+      "@capi/content": ["./packages/content/src/index.ts"],
+      "@capi/content/*": ["./packages/content/src/*"],
+      "@capi/domain": ["./packages/domain/src/index.ts"],
+      "@capi/domain/*": ["./packages/domain/src/*"]
+    }
+  }
+}

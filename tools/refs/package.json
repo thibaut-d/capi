@@ -1,0 +1,14 @@
+{
+  "name": "@capi/refs",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "check": "node -e \"console.log('not yet')\""
+  },
+  "dependencies": {
+    "tsx": "^4.23.15"
+  }
+}
