@@ -256,3 +256,19 @@ URL ci-dessous ont été ouvertes et lues ; un PDF est enregistré dans ce dossi
 - ScienceDirect : Lozada, Coon, Guzman & Bosland 2021, « Heat profiles of 'superhot' and New Mexican type chile peppers », *Scientia Horticulturae* 283:110088 — 403 ; d'après le résumé indexé, HPLC sur Bhut Jolokia, Carolina Reaper, Trinidad Scorpion et Trinidad Moruga Scorpion, avec l'idée d'utiliser la teneur en capsaïcinoïdes comme marqueur taxonomique des superhots ; **valeurs non lues, à retenter** (c'est la seule mesure universitaire publiée du Reaper).
 - ResearchGate, Eurekamag, Semantic Scholar (page vide), Farm Progress, CNN (451), Nature (redirection), PubMed (bandeau cookies) — contournés par PMC, Growing Produce, Lab Manager, Wikipédia.
 - O'Hara 2025, « Note on pepper pungency and environmental stress », *JSFA Reports* (Wiley) — 403 ; à retenter pour « Stress et piquant ».
+
+## Bibliographie maîtresse, lot 6 — allogamie, post-récolte, séchage, super-hots (2026-09-20)
+
+Recherche directe PubMed + Crossref ; DOI résolus, résumés lus (Crossref, Europe PMC, Semantic Scholar) ; « résumé non lu » quand l'éditeur ferme aux robots.
+
+- [Sweat et al. 2016 — Variability in capsaicinoid content and Scoville heat ratings of commercially grown jalapeño, habanero and Bhut Jolokia](https://doi.org/10.1016/j.foodchem.2016.04.135) — *Food Chemistry* 210:606-612, Arizona State, anglais, étude ★★★
+  · Droits : © Elsevier — **inspiration seule** (résumé libre via Europe PMC)
+  · Pages : « Pourquoi le chiffre SHU d'un superhot est toujours flou », « Pourquoi deux fruits de la même variété piquent différemment ? »
+  · Ce qu'on y prend : 100 fruits par variété (10 fournisseurs × 10) analysés un par un : le habanero suit une loi normale, le Bhut Jolokia une distribution asymétrique, le jalapeño **très** asymétrique ; chez le habanero la variation vient des fournisseurs, chez le jalapeño des fruits d'un même lot ; il faut ≥ 10 fruits pour capter la queue des plus forts. La démonstration statistique que « le SHU d'une variété » est une moyenne, jamais une promesse.
+- [Yap et al. 2021 — Plant growth and metabolic changes in 'Super Hot' chili fruit exposed to supplemental LED lights](https://doi.org/10.1016/j.plantsci.2021.110826) — *Plant Science* 305:110826, KMUTT (Thaïlande), anglais, étude ★★
+  · Droits : © Elsevier — **inspiration seule** (résumé lu via Semantic Scholar)
+  · Pages : « Cultiver un superhot : ce qui change », « Stress et piquant », « Lumière en fructification »
+  · Ce qu'on y prend : LED d'appoint rouge, bleue ou rouge+bleue en serre : la **bleue** augmente capsaïcine +43 % et dihydrocapsaïcine +56 % ; le rendement, lui, est le plus haut sans LED, puis bleu ; le haut de la canopée produit deux fois plus que le milieu. Un levier sourcé « plus de bleu = plus de piquant, pas plus de fruits ».
+
+Déjà cités : Bosland, Coon & Reeves 2012 (Moruga > 2 M SHU sur deux plants, forts effets d'environnement), Bosland & Baral 2007 (Bhut Jolokia hybride naturel). Manque : une mesure publiée de Carolina Reaper ou Pepper X hors Guinness — il n'y en a pas dans les bases ; le dire dans la page.
+

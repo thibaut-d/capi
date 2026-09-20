@@ -134,3 +134,22 @@ Recherche directe PubMed + Crossref ; DOI résolus, résumés lus (Crossref, Sem
 
 Déjà cité : Gyalai 2026 (pollinisation manuelle, réceptivité) ; Aleemullah 2000 (lot 4 : pistil réceptif −5 à +3 j). Manque toujours le taux d'allogamie mesuré par distance d'isolement : à chercher (Tanksley 1984, Pickersgill) au lot 6.
 
+## Bibliographie maîtresse, lot 6 — allogamie, post-récolte, séchage, super-hots (2026-09-20)
+
+Recherche directe PubMed + Crossref ; DOI résolus, résumés lus (Crossref, Europe PMC, Semantic Scholar) ; « résumé non lu » quand l'éditeur ferme aux robots.
+
+- [Tanksley 1984 — High rates of cross-pollination in chile pepper](https://doi.org/10.21273/hortsci.19.4.580) — *HortScience* 19:580-582, Nouveau-Mexique, anglais, étude (la référence, 48 citations) ★★★
+  · Droits : **réutilisable** (CC BY-NC-ND 4.0)
+  · Pages : « Hybridation accidentelle », « Isoler une fleur », « Préserver une variété », « Choisir les fruits porte-graines »
+  · Ce qu'on y prend : allogamie mesurée par isozymes sur 5 champs commerciaux pendant 2 ans : **42 % en moyenne, jusqu'à 91 % sur un plant**. Le piment n'est pas « autogame à 95 % » : sans isolement (voile, distance, ensachage), une graine de jardin est un croisement possible une fois sur deux là où les abeilles abondent.
+- [Raw 2000 — Foraging behaviour of wild bees at hot pepper flowers and its possible influence on cross pollination](https://doi.org/10.1006/anbo.1999.1090) — *Annals of Botany* 85:487-492, Brésil, anglais, étude ★★★
+  · Droits : © Oxford / Annals of Botany — **inspiration seule** (résumé non lu : site fermé aux robots ; DOI résolu)
+  · Pages : « Hybridation accidentelle », « Isoler une fleur »
+  · Ce qu'on y prend : les abeilles sauvages butinent les fleurs de piment et leur comportement (passage de plant en plant) explique les taux de croisement élevés — à relire pour les distances.
+- [Pérez-Martínez et al. 2022 — Genetic diversity, gene flow, and differentiation among wild, semiwild, and landrace chile pepper populations in Oaxaca](https://doi.org/10.1002/ajb2.16019) — *American Journal of Botany* 109:1157-1176, UNAM / Ohio State (Mercer, McHale), anglais, étude ★★★
+  · Droits : © Wiley — **inspiration seule** (résumé libre)
+  · Pages : « Préserver une variété », « Espèces sauvages de Capsicum », « Hybridation accidentelle »
+  · Ce qu'on y prend : 341 plantes, 28 populations : flux de gènes entre chiltepins sauvages et variétés paysannes le long de la côte, via jardins et petites fermes ; consanguinité plus forte chez les cultivés ; forte différenciation plaine / montagne. Le croisement accidentel n'est pas qu'un risque de jardin : il a façonné les variétés mexicaines.
+
+Avec Aleemullah 2000 (lot 4) et Gyalai 2026, la page « Hybridation accidentelle » a maintenant ses trois chiffres : réceptivité −5 à +3 j, allogamie 42 % (91 % max), abeilles sauvages en cause. Distance d'isolement chiffrée en mètres : toujours pas de source primaire piment — les 150-500 m des semenciers restent grade D.
+

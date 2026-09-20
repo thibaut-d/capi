@@ -55,3 +55,45 @@
   · Pages : « Après la récolte : refroidir et stocker », « Conserver des piments frais »
   · Ce qu'on y prend : Mpokigwa, Goldshmidt et al. (Volcani, poster 7) — trois équipes de l'ARO ont bâti une échelle quantitative de dégâts du froid après **4 semaines à 4 °C** et criblé 50 puis 200 accessions de la collection G2P-SOL : la sensibilité au froid post-récolte est fortement variable entre variétés (objectif : édition du génome). Confirme la règle de la page : le poivron se garde à 7-10 °C, pas dans un frigo à 4 °C, et certaines variétés le supportent mieux que d'autres.
 
+## Bibliographie maîtresse, lot 6 — allogamie, post-récolte, séchage, super-hots (2026-09-20)
+
+Recherche directe PubMed + Crossref ; DOI résolus, résumés lus (Crossref, Europe PMC, Semantic Scholar) ; « résumé non lu » quand l'éditeur ferme aux robots.
+
+### Conservation du frais
+
+- [Yeboah et al. 2023 — Postharvest quality improvement of bell pepper with forced-air precooling and modified atmosphere packaging](https://doi.org/10.3390/foods12213961) — *Foods* 12:3961, RDA (Corée), anglais, étude ★★★
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Après la récolte : refroidir et stocker », « Conserver des piments frais », « Vert ou mûr ? »
+  · Ce qu'on y prend : poivrons stockés à **11 °C et 95 % HR** : pré-refroidissement à air forcé + sachet polyéthylène 30 µm gardent poids, fermeté, couleur et sucres ; les fruits cueillis à 50 % de coloration varient plus entre traitements que ceux à 90 %, mais ont plus de phénols. Règle : refroidir vite, emballer, 10-12 °C.
+- [González-Aguilar et al. 2000 — Polyamines induced by hot water treatments reduce chilling injury and decay in pepper fruit](https://doi.org/10.1016/s0925-5214(99)00054-x) — *Postharvest Biology and Technology* 18:19-26, CIAD (Mexique) / USDA, anglais, étude (85 citations) ★★★
+  · Droits : © Elsevier — **inspiration seule** (résumé non lu ; DOI résolu)
+  · Pages : « Conserver des piments frais », « Après la récolte : refroidir et stocker »
+  · Ce qu'on y prend : un bain d'eau chaude avant stockage réduit les dégâts du froid et la pourriture — la preuve que le poivron souffre du frigo (chilling injury) et qu'on peut l'y préparer.
+- [Singh, Giri & Kotwaliwale 2014 — Shelf-life enhancement of green bell pepper under active modified atmosphere storage](https://doi.org/10.1016/j.fpsl.2014.03.001) — *Food Packaging and Shelf Life* 1:101-112, Inde, anglais, étude (85 citations) ★★
+  · Droits : © Elsevier — **inspiration seule** (résumé non lu ; DOI résolu)
+  · Pages : « Conserver des piments frais »
+  · Ce qu'on y prend : atmosphère modifiée active sur poivron vert : durée de vie prolongée — à relire pour les jours gagnés selon la température.
+
+### Séchage et poudre
+
+- [Krzykowski et al. 2024 — Drying of red chili pepper: process kinetics, color changes, carotenoid content and phenolic profile](https://doi.org/10.3390/molecules29215164) — *Molecules* 29:5164, Lublin, anglais, étude ★★★
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Sécher des piments », « Déshydrateur », « Faire de la poudre »
+  · Ce qu'on y prend : convectif, convectif-micro-ondes, sous vide et lyophilisation à 40-60 °C : la lyophilisation à 40 °C garde le plus de caroténoïdes, de capsaïcinoïdes et de couleur ; le micro-ondes à 60 °C en perd le plus. Pour l'amateur : déshydrateur **bas et long** (40-50 °C) plutôt que chaud et court.
+- [Maurya et al. 2018 — Effect of drying methods (microwave vacuum, freeze, hot air and sun drying) on five pepper cultivars](https://doi.org/10.1002/jsfa.8868) — *J. Sci. Food Agric.* 98:3492-3500, Inde, anglais, étude ★★★
+  · Droits : © SCI / Wiley — **inspiration seule** (résumé libre)
+  · Pages : « Sécher des piments », « Faire de la poudre », « Stocker les piments séchés »
+  · Ce qu'on y prend : séchage au soleil (35 °C, 74 % HR), air chaud 65 °C, micro-ondes sous vide, lyophilisation : le piquant conservé décroît dans l'ordre **lyophilisation > micro-ondes vide > air chaud > soleil** ; le soleil perd le plus de capsaïcine, de couleur et de vitamine C. Le séchage au soleil est le plus traditionnel et le moins conservateur.
+- [Yap et al. 2022 — Influence of hot air drying on capsaicinoids, phenolics, flavonoids and antioxidant activities of 'Super Hot' chilies](https://doi.org/10.7717/peerj.13423) — *PeerJ* 10:e13423, KMUTT (Thaïlande), anglais, étude ★★
+  · Droits : **réutilisable** (CC BY 4.0)
+  · Pages : « Sécher des piments », « Reconnaître un piment parfaitement sec »
+  · Ce qu'on y prend : four à 60-100 °C ou 120-160 °C jusqu'à 12-13 % d'humidité : les capsaïcinoïdes **mesurés par gramme sec** montent (jusqu'à ×6 à 120-160 °C — concentration par perte d'eau, pas synthèse), les phénols +38-51 %, les flavonoïdes baissent. Cible : 12-13 % d'humidité = cassant.
+- [Pérez-Gálvez, Hornero-Méndez & Mínguez-Mosquera 2004 — Changes in the carotenoid metabolism of Capsicum fruits during slow drying for paprika production](https://doi.org/10.1021/jf0350616) — *J. Agric. Food Chem.* 52:518-522, CSIC Séville, anglais, étude ★★★
+  · Droits : © ACS — **inspiration seule** (résumé libre via Europe PMC)
+  · Pages : « Sécher des piments », « Fumer des piments (chipotle) »
+  · Ce qu'on y prend : séchage lent « La Vera » (pimentón) modélisé : −20 % de caroténoïdes les premières 24 h, puis 5 jours de reprise de la synthèse, puis hausse nette sur 48 h (stress oxydatif-thermique, comme un sur-mûrissement) — un séchage lent et doux **fabrique** de la couleur, un séchage brutal la détruit.
+- [Hong, Lee & Rhim 2023 — Effects of packaging and temperature abuse on the quality of red pepper powder](https://doi.org/10.1007/s10068-023-01371-5) — *Food Science and Biotechnology* 32:1893-1900, Corée, anglais, étude ★★
+  · Droits : © Springer — **inspiration seule** (résumé libre via Europe PMC)
+  · Pages : « Stocker les piments séchés », « Faire de la poudre »
+  · Ce qu'on y prend : poudre de piment à **13-14 % d'humidité** dans un sachet barrière (PET/Al/PE) avec absorbeur d'humidité et d'oxygène : 5 mois à 25 °C et 14 jours à 40 °C sans perte de couleur, de capsaïcinoïdes ni de vitamine C. Règle : poudre bien sèche + sachet étanche opaque, pas le bocal en verre au soleil.
+
