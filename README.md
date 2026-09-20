@@ -63,8 +63,9 @@ capi/
 - Une fois, par le propriétaire : `pnpm exec wrangler login` puis `pnpm deploy` (construit le site et
   publie sur l'URL `*.workers.dev`).
 - Ensuite, le job `deploy` de la CI publie chaque push sur `main`, après le gate. Il a besoin du
-  secret GitHub `CLOUDFLARE_API_TOKEN` (jeton « Edit Cloudflare Workers ») ; tant qu'il n'existe
-  pas, ce job échoue et seul le gate compte.
+  secret GitHub `CLOUDFLARE_API_TOKEN` (jeton « Edit Cloudflare Workers ») ; tant que le secret
+  n'existe pas, ce job est sauté (toutes ses étapes passent en *skipped*, le job reste vert) et
+  seul le gate compte.
 
 ## Licences
 

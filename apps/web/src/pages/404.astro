@@ -1,0 +1,22 @@
+---
+// Page servie par Cloudflare Workers pour toute URL inconnue (`not_found_handling = "404-page"`
+// dans wrangler.toml) → `dist/404.html`. Une URL absente n'a pas de langue : la page reste en
+// français, hors du routage `[lang]`, et renvoie vers l'accueil `/fr/`.
+import Base from '../layouts/Base.astro';
+import Text from '../ui/astro/Text.astro';
+import { t } from '../i18n/ui';
+
+const T = t('fr');
+---
+
+<Base lang="fr" title={T('notFound')} description={T('notFound')} noindex>
+  <header class="page-header">
+    <Text variant="display" as="h1">{T('notFound')}</Text>
+  </header>
+  <nav class="link-list">
+    <a href="/fr/">
+      <span class="icon" aria-hidden="true" data-icon="pepper"></span>
+      <span>{T('backHome')}</span>
+    </a>
+  </nav>
+</Base>

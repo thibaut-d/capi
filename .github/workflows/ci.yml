@@ -26,20 +26,29 @@ jobs:
         if: failure()
         with: { name: lighthouse-report, path: apps/web/.lighthouseci }
 
-  # Déploiement de main sur Cloudflare Workers (assets statiques, wrangler.toml). Le job échoue tant que
-  # le secret CLOUDFLARE_API_TOKEN n'existe pas dans le dépôt GitHub (voir README « Déploiement »).
+  # Déploiement de main sur Cloudflare Workers (assets statiques, wrangler.toml). Tant que le secret
+  # CLOUDFLARE_API_TOKEN n'existe pas dans le dépôt GitHub, toutes les étapes sont sautées et le job
+  # reste vert (`secrets` n'est pas lisible dans un `if` de job, d'où l'env HAS_CF_TOKEN sur chaque étape).
   deploy:
     needs: gate
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
     runs-on: ubuntu-latest
+    env:
+      HAS_CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
     steps:
       - uses: actions/checkout@v4
+        if: env.HAS_CF_TOKEN == 'true'
       - uses: pnpm/action-setup@v4
+        if: env.HAS_CF_TOKEN == 'true'
       - uses: actions/setup-node@v4
+        if: env.HAS_CF_TOKEN == 'true'
         with: { node-version: 22, cache: pnpm }
       - run: pnpm install --frozen-lockfile
+        if: env.HAS_CF_TOKEN == 'true'
       - run: pnpm --filter web build
+        if: env.HAS_CF_TOKEN == 'true'
       - uses: cloudflare/wrangler-action@v3
+        if: env.HAS_CF_TOKEN == 'true'
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           command: deploy
