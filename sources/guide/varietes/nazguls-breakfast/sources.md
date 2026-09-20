@@ -1,7 +1,7 @@
 # Sources — nazguls-breakfast
 
-**Nazgul's Breakfast** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). Courante par la règle du niveau (≥ 3 producteurs).
-Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 800,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée, sélection en cours.
+**Nazguls Breakfast** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+Espèce annoncée : *C. chinense* (3) — à confirmer. SHU annoncés : 800,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée, sélection en cours.
 
 **Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
 
@@ -10,6 +10,10 @@ Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 800,000 
   · Droits : **inspiration seule** (© Gorol Chilli)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 119 Kč · espèce annoncée *C. chinense* · sélection en cours (lu par script le 2026-09-20).
+- [Nazgul&apos;s Breakfast - ISO](https://www.gorolchilli.cz/eshop/nazgul-s-breakfast-iso) — Gorol Chilli, Tchéquie, fiche semence
+  · Droits : **inspiration seule** (© Gorol Chilli)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 129 Kč · espèce annoncée *C. chinense* · sélection en cours (lu par script le 2026-09-20).
 - [Nazgul's Breakfast](https://peperhof.be/product/zaden-nazguls-breakfast/) — Peperhof, Belgique, fiche semence
   · Droits : **inspiration seule** (© Peperhof)
   · Pages : « Identité », « Où trouver des graines »

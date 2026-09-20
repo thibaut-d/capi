@@ -1,7 +1,7 @@
 # Sources — purple-death
 
-**Purple Death** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). Courante par la règle du niveau (≥ 3 producteurs). Formes vendues : f5.
-Espèce annoncée : *C. chinense* (3) — à confirmer. SHU annoncés : 1,500,000 Scoville · 1,150,000 SHU · 1,000,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : sélection en cours, population fixée.
+**Purple Death** — lignée relevée le 2026-09-20 dans les catalogues de **6 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : f5.
+Espèce annoncée : *C. chinense* (4) — à confirmer. SHU annoncés : 1,500,000 Scoville · 1,150,000 SHU · 1,000,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : sélection en cours, population fixée.
 
 **Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
 
@@ -10,6 +10,10 @@ Espèce annoncée : *C. chinense* (3) — à confirmer. SHU annoncés : 1,500,00
   · Droits : **inspiration seule** (© Fatalii Seeds)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. chinense* · « 1,500,000 Scoville » · sélection en cours · forme « f5 » (lu par script le 2026-09-20).
+- [Purple Death - ISO](https://www.gorolchilli.cz/eshop/purple-death-iso) — Gorol Chilli, Tchéquie, fiche semence
+  · Droits : **inspiration seule** (© Gorol Chilli)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 99 Kč · espèce annoncée *C. chinense* (lu par script le 2026-09-20).
 - [Purple Death Chilli Seeds](https://www.reddragonseeds.co.uk/shop/purple-death-chilli-seeds/) — Red Dragon Seeds, Royaume-Uni, fiche semence
   · Droits : **inspiration seule** (© Red Dragon Seeds)
   · Pages : « Identité », « Où trouver des graines »

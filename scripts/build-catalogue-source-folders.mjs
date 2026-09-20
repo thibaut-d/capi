@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const min = Number(process.argv[process.argv.indexOf('--min') + 1]) || 3;
+const min = Number(process.argv[process.argv.indexOf('--min') + 1]) || 1;   // décision du 2026-09-20 : une fiche pour toutes les lignées, la priorité suit le nombre de producteurs
 const L = JSON.parse(fs.readFileSync('docs/content/seed-catalogues-lineages.json', 'utf8'));
 const cat = JSON.parse(fs.readFileSync('docs/content/seed-catalogues.json', 'utf8'));
 const SUP = Object.fromEntries(JSON.parse(fs.readFileSync('docs/content/suppliers.json', 'utf8')).suppliers.map((s) => [s.id, s]));
@@ -18,8 +18,9 @@ const tc = (s) => s.replace(/\b([a-z])/g, (c) => c.toUpperCase()).replace(/\b(De
 
 let created = 0, skipped = 0;
 for (const r of L.lineages) {
-  if (!['none', 'annex'].includes(r.known) || r.supplierCount < min) continue;   // inconnues, ou citées dans l'annexe A sans dossier
+  if (r.known === 'form' || r.supplierCount < min) continue;   // les formes vont dans la fiche parente
   const slug = slugify(r.key);
+  if (r.known === 'id' && r.id !== slug) continue;              // même lignée qu'un identifiant écrit autrement : pas de doublon
   const dir = path.join('sources/guide/varietes', slug);
   if (fs.existsSync(dir)) { skipped++; continue; }
   const name = tc(r.key);
@@ -27,8 +28,9 @@ for (const r of L.lineages) {
   const shu = [...new Set(r.items.map((i) => i.shuText).filter(Boolean))];
   const stab = [...new Set(r.items.map((i) => i.stabilityHint).filter(Boolean))];
   const forms = r.forms.length ? ` Formes vendues : ${r.forms.join(', ')}.` : '';
+  const prio = r.supplierCount >= 3 ? '**Priorité 1 — courante** (≥ 3 producteurs)' : r.supplierCount === 2 ? '**Priorité 2 — spécialité** (2 producteurs)' : '**Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes)';
   const lines = [`# Sources — ${slug}`, '',
-    `**${name}** — lignée relevée le ${cat.updated} dans les catalogues de **${r.supplierCount} semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). Courante par la règle du niveau (≥ 3 producteurs).${forms}`,
+    `**${name}** — lignée relevée le ${cat.updated} dans les catalogues de **${r.supplierCount} semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). ${prio}.${forms}`,
     `Espèce annoncée : ${species.length ? species.map(([s, n]) => `*C. ${s}* (${n})`).join(', ') : 'non annoncée'} — à confirmer. SHU annoncés : ${shu.length ? shu.slice(0, 4).join(' · ') : 'aucun'} (chiffres vendeurs, niveau D). Stabilité annoncée : ${stab.length ? stab.map((s) => STAB[s] || s).join(', ') : 'rien de lisible'}.`,
     '', `**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.`,
     '', '## Fiches produit des semenciers (ouvertes par le relevé)'];

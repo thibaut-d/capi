@@ -157,6 +157,10 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
 
 **Décisions prises.**
 - Le périmètre est le commerce des graines, pas les banques de gènes ni les forums.
+- **Une fiche pour absolument toutes les variétés** (décision du 2026-09-20), sans seuil de
+  diffusion ; c'est un travail de longue haleine, donc la **rédaction suit la priorité** (1 courante
+  ≥ 3 producteurs · 2 spécialité · 3 rare), portée par `variety-ids.json` ; tout est listé dès
+  maintenant.
 - On liste par **lignée**, on regroupe les formes proches (§ 0.3 de la structure).
 - Chaque fiche prévue doit pouvoir dire : qui la produit (≥ 1 URL ouverte et datée), stabilité
   annoncée, variété propre ou non, courante ou spécialité.
@@ -193,8 +197,9 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    entrées actuelles qui sont des formes. Consigne d'origine : toutes les lignées retenues, marquées par niveau
    (courante / spécialité / rare) et par obtenteur quand il est connu ; regrouper les entrées
    actuelles qui sont des formes (Aji Fantasy ×5, Rocoto ×6, Carolina Reaper ×n) selon § 0.3.
-5. [~] **Créer les dossiers `sources/guide/varietes/<slug>/`** — fait le 2026-09-20 pour les
-   **219 lignées vendues par ≥ 3 producteurs** (`scripts/build-catalogue-source-folders.mjs` : un
+5. [x] **Créer les dossiers `sources/guide/varietes/<slug>/`** — fait le 2026-09-20 pour
+   **toutes les lignées relevées** (343 courantes, 266 spécialités, 1309 rares ; 1962 identifiants,
+   `variety-ids.json` porte la priorité de chacune). Premier passage : les 219 lignées vendues par ≥ 3 producteurs (`scripts/build-catalogue-source-folders.mjs` : un
    `sources.md` par lignée avec chaque fiche produit ouverte par le relevé, prix, espèce, SHU et
    stabilité annoncés, niveau D ; identifiants et alias enregistrés dans `variety-ids.json` par
    `check-variety-ids.mjs --sync`, 466 identifiants). Reste : les lignées à 1-2 producteurs (au

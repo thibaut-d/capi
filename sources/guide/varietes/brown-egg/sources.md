@@ -1,6 +1,6 @@
 # Sources — brown-egg
 
-**Brown Egg** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). Courante par la règle du niveau (≥ 3 producteurs).
+**Brown Egg** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (3), *C. pubescens* (1) — à confirmer. SHU annoncés : 10,000-25,000 Scoville · 10 000 à 30 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : sélection en cours.
 
 **Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.

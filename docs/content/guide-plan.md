@@ -1215,6 +1215,11 @@ Rios · Gasoline · Starfire Purple · Dame Blanche · Erotica · Fried Chicken 
 
 *Capsicum frutescens* ✪✪ : Piri Piri (African Bird's Eye ; Moz Piri Piri, Bahian Sauce) (2).
 
+**Toutes les lignées du commerce ont une fiche** (décision du 2026-09-20) : le backlog complet
+n'est plus recopié ici mais porté par [variety-ids.json](variety-ids.json) (1962 identifiants,
+un dossier de sources chacun, priorité 1 courante / 2 spécialité / 3 rare : 343 / 266 / 1309) ; ce qui
+suit liste les courantes ajoutées par le relevé.
+
 **Relevé des catalogues des producteurs ✪✪✪** (2026-09-20, quinze flux produits publics,
 5403 produits, [seed-catalogues-notes.md](seed-catalogues-notes.md)). Lignées **vendues par au
 moins trois producteurs** et absentes du projet — courantes par la règle du niveau, donc fiche

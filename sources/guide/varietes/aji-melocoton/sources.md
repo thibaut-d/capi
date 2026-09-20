@@ -1,7 +1,7 @@
 # Sources — aji-melocoton
 
-**Aji Melocoton** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). Courante par la règle du niveau (≥ 3 producteurs). Formes vendues : yellow.
-Espèce annoncée : *C. baccatum* (5) — à confirmer. SHU annoncés : 10,000-30,000 Scoville · 5 000 – 15 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom, sélection en cours.
+**Aji Melocoton** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : yellow.
+Espèce annoncée : *C. baccatum* (6) — à confirmer. SHU annoncés : 10,000-30,000 Scoville · 5 000 – 15 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom, sélection en cours.
 
 **Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
 
@@ -18,6 +18,10 @@ Espèce annoncée : *C. baccatum* (5) — à confirmer. SHU annoncés : 10,000-3
   · Droits : **inspiration seule** (© Gorol Chilli)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 79 Kč · espèce annoncée *C. baccatum* · sélection en cours (lu par script le 2026-09-20).
+- [Aji Melocoton - ISO](https://www.gorolchilli.cz/eshop/aji-melocoton-iso) — Gorol Chilli, Tchéquie, fiche semence
+  · Droits : **inspiration seule** (© Gorol Chilli)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 79 Kč · espèce annoncée *C. baccatum* (lu par script le 2026-09-20).
 - [Aji Melocoton Yellow](https://xn--svenskafrn-mcb.se/produkt/aji-melocoton-yellow/) — Svenskafrön.se, Suède, fiche semence
   · Droits : **inspiration seule** (© Svenskafrön.se)
   · Pages : « Identité », « Où trouver des graines »

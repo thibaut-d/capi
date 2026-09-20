@@ -91,7 +91,10 @@ lignée). Le fichier garde pour chaque lignée les noms d'origine, les URL et le
   trois producteurs, par espèce annoncée, avec le nombre de producteurs. Les 1461 autres
   inconnues sont au backlog **par le fichier** `seed-catalogues-lineages.json` (`known = none`),
   pas recopiées dans le plan : elles y entreront quand leur dossier de sources sera créé.
-- Dossiers de sources : **créés** le 2026-09-20 pour les 219 lignées à ≥ 3 producteurs
+- Décision du 2026-09-20 : **une fiche pour toutes les lignées**, la rédaction suivant la priorité
+  (1 courante ≥ 3 producteurs · 2 spécialité · 3 rare) écrite dans `variety-ids.json` — 343 / 266 / 1309,
+  1962 identifiants au total, 2608 lignées dont 709 formes rattachées à une fiche existante.
+- Dossiers de sources : **créés** le 2026-09-20 d'abord pour les 219 lignées à ≥ 3 producteurs, puis pour toutes
   (`scripts/build-catalogue-source-folders.mjs`) — un `sources.md` par lignée qui liste chaque fiche
   produit ouverte par le relevé (URL, date, prix, espèce, SHU, stabilité annoncés — niveau D) et dit
   qu'aucune source indépendante n'a encore été lue (fiche courte assumée) ; identifiants enregistrés

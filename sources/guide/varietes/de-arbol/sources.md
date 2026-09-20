@@ -1,6 +1,6 @@
 # Sources — de-arbol
 
-**de Arbol** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). Courante par la règle du niveau (≥ 3 producteurs).
+**de Arbol** — lignée relevée le 2026-09-20 dans les catalogues de **6 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (3) — à confirmer. SHU annoncés : 15,000-30,000 Scoville · 50 000 – 65 000 SHU · 25.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
 **Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
@@ -18,6 +18,10 @@ Espèce annoncée : *C. annuum* (3) — à confirmer. SHU annoncés : 15,000-30,
   · Droits : **inspiration seule** (© Red Dragon Seeds)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 3.99 GBP (lu par script le 2026-09-20).
+- [Chili 'De Arbol' (Saatgut)](https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/chili-de-arbol-saatgut) — Rühlemann's, Allemagne, fiche semence
+  · Droits : **inspiration seule** (© Rühlemann's)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : nom et disponibilité seulement (lu par script le 2026-09-20).
 - [De Arbol](https://xn--svenskafrn-mcb.se/produkt/de-arbol/) — Svenskafrön.se, Suède, fiche semence
   · Droits : **inspiration seule** (© Svenskafrön.se)
   · Pages : « Identité », « Où trouver des graines »

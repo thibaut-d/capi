@@ -1,7 +1,7 @@
 # Sources — primotalii
 
-**Primotalii** — lignée relevée le 2026-09-20 dans les catalogues de **10 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). Courante par la règle du niveau (≥ 3 producteurs). Formes vendues : chocolat, chocolate, golden, golden mustard, red.
-Espèce annoncée : *C. chinense* (12) — à confirmer. SHU annoncés : 2,200,000 SHU · 1 800 000 – 2 200 000 SHU · 1 500 000 – 2 200 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : sélection en cours, instable, population fixée.
+**Primotalii** — lignée relevée le 2026-09-20 dans les catalogues de **10 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolat, chocolate, golden, golden mustard, mustard, red.
+Espèce annoncée : *C. chinense* (14) — à confirmer. SHU annoncés : 2,200,000 SHU · 1 800 000 – 2 200 000 SHU · 1 500 000 – 2 200 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : sélection en cours, instable, population fixée.
 
 **Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
 
@@ -46,6 +46,14 @@ Espèce annoncée : *C. chinense* (12) — à confirmer. SHU annoncés : 2,200,0
   · Droits : **inspiration seule** (© Gorol Chilli)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 99 Kč · espèce annoncée *C. chinense* · sélection en cours · forme « red » (lu par script le 2026-09-20).
+- [Primotalii Mustard - ISO •](https://www.gorolchilli.cz/eshop/primotalii-mustard) — Gorol Chilli, Tchéquie, fiche semence
+  · Droits : **inspiration seule** (© Gorol Chilli)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 99 Kč · espèce annoncée *C. chinense* · forme « mustard » (lu par script le 2026-09-20).
+- [Primotalii Chocolate - ISO •](https://www.gorolchilli.cz/eshop/primotalii-chocolate-iso) — Gorol Chilli, Tchéquie, fiche semence
+  · Droits : **inspiration seule** (© Gorol Chilli)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 99 Kč · espèce annoncée *C. chinense* · forme « chocolate » (lu par script le 2026-09-20).
 - [Primotalii](https://peperhof.be/product/zaden-primotalii/) — Peperhof, Belgique, fiche semence
   · Droits : **inspiration seule** (© Peperhof)
   · Pages : « Identité », « Où trouver des graines »

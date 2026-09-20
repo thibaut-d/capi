@@ -1,7 +1,7 @@
 # Sources — brain-collapse
 
-**Brain Collapse** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). Courante par la règle du niveau (≥ 3 producteurs). Formes vendues : peach, red.
-Espèce annoncée : *C. chinense* (3) — à confirmer. SHU annoncés : 1,000,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée, sélection en cours.
+**Brain Collapse** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : peach, red.
+Espèce annoncée : *C. chinense* (4) — à confirmer. SHU annoncés : 1,000,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée, sélection en cours.
 
 **Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
 
@@ -10,6 +10,10 @@ Espèce annoncée : *C. chinense* (3) — à confirmer. SHU annoncés : 1,000,00
   · Droits : **inspiration seule** (© Gorol Chilli)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 99 Kč · espèce annoncée *C. chinense* · forme « peach » (lu par script le 2026-09-20).
+- [Brain Collapse Peach - ISO](https://www.gorolchilli.cz/eshop/brain-collapse-peach-iso) — Gorol Chilli, Tchéquie, fiche semence
+  · Droits : **inspiration seule** (© Gorol Chilli)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 109 Kč · espèce annoncée *C. chinense* · forme « peach » (lu par script le 2026-09-20).
 - [Brain Collapse](https://www.passionpiment.com/product-page/brain-strain) — Passion Piment — La Maison du Piment, France, fiche semence
   · Droits : **inspiration seule** (© Passion Piment — La Maison du Piment)
   · Pages : « Identité », « Où trouver des graines »

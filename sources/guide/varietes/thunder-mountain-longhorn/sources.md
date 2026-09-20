@@ -1,7 +1,7 @@
 # Sources — thunder-mountain-longhorn
 
-**Thunder Mountain Longhorn** — lignée relevée le 2026-09-20 dans les catalogues de **10 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). Courante par la règle du niveau (≥ 3 producteurs). Formes vendues : brown, chocolate.
-Espèce annoncée : *C. annuum* (10) — à confirmer. SHU annoncés : 20,000-50,000 Scoville · 2,000-5,000 Scoville · 30.000 SHU · 15.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom, sélection en cours.
+**Thunder Mountain Longhorn** — lignée relevée le 2026-09-20 dans les catalogues de **11 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : brown, chocolate.
+Espèce annoncée : *C. annuum* (13) — à confirmer. SHU annoncés : 20,000-50,000 Scoville · 2,000-5,000 Scoville · 30.000 SHU · 15.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom, sélection en cours.
 
 **Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
 
@@ -34,6 +34,18 @@ Espèce annoncée : *C. annuum* (10) — à confirmer. SHU annoncés : 20,000-50
   · Droits : **inspiration seule** (© Gorol Chilli)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 79 Kč · espèce annoncée *C. annuum* · sélection en cours · forme « brown » (lu par script le 2026-09-20).
+- [Thunder Cacho Brown - ISO](https://www.gorolchilli.cz/eshop/thunder-cacho-brown-iso) — Gorol Chilli, Tchéquie, fiche semence
+  · Droits : **inspiration seule** (© Gorol Chilli)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 89 Kč · espèce annoncée *C. annuum* · sélection en cours · forme « brown » (lu par script le 2026-09-20).
+- [Thunder Mountain Longhorn - ISO](https://www.gorolchilli.cz/eshop/thunder-mountain-longhorn-iso) — Gorol Chilli, Tchéquie, fiche semence
+  · Droits : **inspiration seule** (© Gorol Chilli)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 79 Kč · espèce annoncée *C. annuum* (lu par script le 2026-09-20).
+- [Achat graines piment Thunder Mountain Longhorn](https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-thunder-mountain-longhorn) — Inferno Peppers, France, fiche semence
+  · Droits : **inspiration seule** (© Inferno Peppers)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 3,90 € · espèce annoncée *C. annuum* · « 40 000 SHU » (lu par script le 2026-09-20).
 - [Thunder Mountain Longhorn Chocolate](https://peperhof.be/product/zaden-thunder-mountain-longhorn-chocolate/) — Peperhof, Belgique, fiche semence
   · Droits : **inspiration seule** (© Peperhof)
   · Pages : « Identité », « Où trouver des graines »

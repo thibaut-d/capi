@@ -1,6 +1,6 @@
 # Sources — apocalypse-scorpion
 
-**Apocalypse Scorpion** — lignée relevée le 2026-09-20 dans les catalogues de **9 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). Courante par la règle du niveau (≥ 3 producteurs). Formes vendues : chocolat, chocolate, red.
+**Apocalypse Scorpion** — lignée relevée le 2026-09-20 dans les catalogues de **9 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolat, chocolate, red.
 Espèce annoncée : *C. chinense* (5) — à confirmer. SHU annoncés : 1,200,000 to 1,450,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée, sélection en cours.
 
 **Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.

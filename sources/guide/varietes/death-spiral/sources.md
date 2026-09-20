@@ -1,6 +1,6 @@
 # Sources — death-spiral
 
-**Death Spiral** — lignée relevée le 2026-09-20 dans les catalogues de **8 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). Courante par la règle du niveau (≥ 3 producteurs).
+**Death Spiral** — lignée relevée le 2026-09-20 dans les catalogues de **9 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (5) — à confirmer. SHU annoncés : 1,300,000 to 1,400,000 SHU · 1 200 000 à 1 500 000 SHU · 1.000.000 Scoville · 1,300,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
 **Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
@@ -18,6 +18,10 @@ Espèce annoncée : *C. chinense* (5) — à confirmer. SHU annoncés : 1,300,00
   · Droits : **inspiration seule** (© CoqHot)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 4.00 EUR · espèce annoncée *C. chinense* · « 1 200 000 à 1 500 000 SHU » (lu par script le 2026-09-20).
+- [Graines de piment Death Spiral](https://www.passionpiment.com/product-page/death-spiral) — Passion Piment — La Maison du Piment, France, fiche semence
+  · Droits : **inspiration seule** (© Passion Piment — La Maison du Piment)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 4,49 € (lu par script le 2026-09-20).
 - [Death Spiral](https://peperhof.be/product/zaden-death-spiral/) — Peperhof, Belgique, fiche semence
   · Droits : **inspiration seule** (© Peperhof)
   · Pages : « Identité », « Où trouver des graines »

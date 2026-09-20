@@ -1,7 +1,7 @@
 # Sources — chi-chien
 
-**Chi Chien** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). Courante par la règle du niveau (≥ 3 producteurs).
-Espèce annoncée : *C. annuum* (3) — à confirmer. SHU annoncés : 40,000-70,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
+**Chi Chien** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+Espèce annoncée : *C. annuum* (4) — à confirmer. SHU annoncés : 40,000-70,000 Scoville · 30 000 – 60 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
 **Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
 
@@ -14,6 +14,10 @@ Espèce annoncée : *C. annuum* (3) — à confirmer. SHU annoncés : 40,000-70,
   · Droits : **inspiration seule** (© Chilibaron)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 4.90 CHF · espèce annoncée *C. annuum* (lu par script le 2026-09-20).
+- [Chi-Chien - ISO](https://www.gorolchilli.cz/eshop/chi-chien-iso) — Gorol Chilli, Tchéquie, fiche semence
+  · Droits : **inspiration seule** (© Gorol Chilli)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 59 Kč · espèce annoncée *C. annuum* · « 30 000 – 60 000 SHU » (lu par script le 2026-09-20).
 - [Chi-Chien](https://xn--svenskafrn-mcb.se/produkt/chi-chien/) — Svenskafrön.se, Suède, fiche semence
   · Droits : **inspiration seule** (© Svenskafrön.se)
   · Pages : « Identité », « Où trouver des graines »

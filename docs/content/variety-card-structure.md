@@ -63,6 +63,11 @@ Pepper X) pour que la recherche réponde « connue, introuvable dans le commerce
 F1** sont des fiches complètes avec `stability = f1` et un « F1 » visible sur la carte. Une variété
 vendue **seulement en plants** compte comme disponible (`suppliers[].plantsOnly = true`).
 
+**Toutes, dans l'ordre de la diffusion** (décision du 2026-09-20) : chaque lignée relevée dans le
+commerce a sa fiche, sans seuil — mais la rédaction suit la **priorité** portée par
+[variety-ids.json](variety-ids.json) : 1 = courante (≥ 3 producteurs), 2 = spécialité (2),
+3 = rare ou propre à un seul producteur. Lister tout n'empêche pas de commencer par ce qui compte.
+
 ### 0.2 Courant ou spécialité
 
 Chaque fiche dit **qui produit la variété** (`market.suppliers`, rôle de chacun : obtenteur,

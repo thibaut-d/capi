@@ -1,7 +1,7 @@
 # Sources — aji-challuaruro
 
-**Aji Challuaruro** — lignée relevée le 2026-09-20 dans les catalogues de **7 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). Courante par la règle du niveau (≥ 3 producteurs). Formes vendues : amarillo, rojo.
-Espèce annoncée : *C. baccatum* (6) — à confirmer. SHU annoncés : 50,000 to 100,000 Scoville · 10.000-30.000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom, population fixée.
+**Aji Challuaruro** — lignée relevée le 2026-09-20 dans les catalogues de **7 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : amarillo, rojo.
+Espèce annoncée : *C. baccatum* (7) — à confirmer. SHU annoncés : 50,000 to 100,000 Scoville · 10.000-30.000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom, population fixée.
 
 **Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
 
@@ -26,6 +26,10 @@ Espèce annoncée : *C. baccatum* (6) — à confirmer. SHU annoncés : 50,000 t
   · Droits : **inspiration seule** (© Gorol Chilli)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 59 Kč · espèce annoncée *C. baccatum* · forme « rojo » (lu par script le 2026-09-20).
+- [Aji Challuaruro Amarillo - ISO](https://www.gorolchilli.cz/eshop/aji-challuaruro-amarillo-iso) — Gorol Chilli, Tchéquie, fiche semence
+  · Droits : **inspiration seule** (© Gorol Chilli)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 69 Kč · espèce annoncée *C. baccatum* · forme « amarillo » (lu par script le 2026-09-20).
 - [AJI Challuaruro Chilli Seeds](https://www.reddragonseeds.co.uk/shop/aji-challuaruro-chilli-seeds/) — Red Dragon Seeds, Royaume-Uni, fiche semence
   · Droits : **inspiration seule** (© Red Dragon Seeds)
   · Pages : « Identité », « Où trouver des graines »

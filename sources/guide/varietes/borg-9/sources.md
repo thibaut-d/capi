@@ -1,7 +1,7 @@
 # Sources — borg-9
 
-**Borg 9** — lignée relevée le 2026-09-20 dans les catalogues de **8 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). Courante par la règle du niveau (≥ 3 producteurs). Formes vendues : chocolate, peach, red, yellow.
-Espèce annoncée : *C. chinense* (5) — à confirmer. SHU annoncés : 1,000,000-1,500,000 Scoville · 1 000 000 – 1 200 000 SHU · 1,200,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
+**Borg 9** — lignée relevée le 2026-09-20 dans les catalogues de **9 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolate, peach, red, yellow.
+Espèce annoncée : *C. chinense* (6) — à confirmer. SHU annoncés : 1,000,000-1,500,000 Scoville · 1 000 000 – 1 200 000 SHU · 1,200,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
 **Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
 
@@ -18,6 +18,10 @@ Espèce annoncée : *C. chinense* (5) — à confirmer. SHU annoncés : 1,000,00
   · Droits : **inspiration seule** (© DiavoloPiccante)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 0,00 € · espèce annoncée *C. chinense* · « 1,200,000 SHU » · forme « chocolate » (lu par script le 2026-09-20).
+- [Borg9 Yellow](https://fataliiseeds.net/product/borg9-yellow/) — Fatalii Seeds, Finlande, fiche semence
+  · Droits : **inspiration seule** (© Fatalii Seeds)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. chinense* · population fixée · forme « yellow » (lu par script le 2026-09-20).
 - [Borg 9](https://www.gorolchilli.cz/eshop/borg-9) — Gorol Chilli, Tchéquie, fiche semence
   · Droits : **inspiration seule** (© Gorol Chilli)
   · Pages : « Identité », « Où trouver des graines »
