@@ -43,7 +43,7 @@ for (const entry of manifest) {
     if (!originals.has(entry.sourceUrl)) {
       const info = await commonsInfo(entry.sourceUrl);
       if (info.license !== entry.license) throw new Error(`licence Commons « ${info.license} » ≠ manifeste « ${entry.license} »`);
-      if (!entry.author.includes(info.author)) throw new Error(`auteur Commons « ${info.author} » ≠ manifeste « ${entry.author} »`);
+      if (!info.author || !entry.author.includes(info.author)) throw new Error(`auteur Commons « ${info.author} » ≠ manifeste « ${entry.author} »`);
       const res = await fetch(info.url, { headers: { 'user-agent': userAgent } });
       if (!res.ok) throw new Error(`${info.url} : HTTP ${res.status}`);
       originals.set(entry.sourceUrl, Buffer.from(await res.arrayBuffer()));

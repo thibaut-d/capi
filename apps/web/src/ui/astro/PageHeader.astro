@@ -32,6 +32,6 @@ const after = accentIndex >= 0 && titleAccent ? title.slice(accentIndex + titleA
   <figure class="page-header__figure">
     <img src={image} alt={imageAlt} width={imageWidth} height={imageHeight} fetchpriority="high" />
     {annotation && <Annotation text={annotation} />}
-    {credit && <Text variant="muted" as="small"><span class="page-header__credit">{credit}</span></Text>}
+    {credit && <figcaption class="text-muted page-header__credit">{credit}</figcaption>}
   </figure>
 </header>

@@ -1,15 +1,19 @@
 ---
-// Liste courte sur fond teinté : coche verte (points forts) ou croix rouge (points faibles).
-type Props = { tone: 'red' | 'green'; items: string[]; mark: 'check' | 'cross' };
-const { tone, items, mark } = Astro.props;
+// Liste courte titrée sur fond teinté : coche verte (points forts) ou croix rouge (points faibles).
+import BrushBanner from './BrushBanner.astro';
+type Props = { tone: 'red' | 'green'; title: string; items: string[]; mark: 'check' | 'cross' };
+const { tone, title, items, mark } = Astro.props;
 const glyph = mark === 'check' ? '✓' : '✕';
 ---
 
-<ul class={`tinted-panel tinted-panel--${tone}`}>
-  {items.map((item) => (
-    <li class="tinted-panel__item">
-      <span class={`tinted-panel__mark tinted-panel__mark--${mark}`} aria-hidden="true">{glyph}</span>
-      <span>{item}</span>
-    </li>
-  ))}
-</ul>
+<section class={`tinted-panel tinted-panel--${tone}`}>
+  <BrushBanner tone={tone}>{title}</BrushBanner>
+  <ul class="tinted-panel__list">
+    {items.map((item) => (
+      <li class="tinted-panel__item">
+        <span class={`tinted-panel__mark tinted-panel__mark--${mark}`} aria-hidden="true">{glyph}</span>
+        <span>{item}</span>
+      </li>
+    ))}
+  </ul>
+</section>

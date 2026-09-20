@@ -8,6 +8,7 @@
     "jsxImportSource": "react",
     "types": ["@testing-library/jest-dom"]
   },
+  "//": "vitest.config.ts, astro.config.mjs et scripts/ restent hors include : @vitejs/plugin-react est typé contre Vite 8 (hissé par Astro) et vitest/config contre Vite 7, d'où une erreur de type purement déclarative ; ces fichiers sont exercés à l'exécution (test, build, images).",
   "include": [".astro/types.d.ts", "src/**/*"],
   "exclude": ["dist"]
 }

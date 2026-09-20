@@ -1,4 +1,4 @@
-/* Polices locales (WOFF2, latin, OFL 1.1 — voir public/fonts/LICENSES.md). Familles = jetons @capi/tokens. */
+/* Polices locales (WOFF2, latin ; OFL 1.1 sauf Permanent Marker en Apache 2.0 — voir public/fonts/LICENSES.md). Familles = jetons @capi/tokens. */
 @font-face { font-family: 'Atkinson Hyperlegible'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/atkinson-hyperlegible-400.woff2') format('woff2'); }
 @font-face { font-family: 'Atkinson Hyperlegible'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/atkinson-hyperlegible-700.woff2') format('woff2'); }
 @font-face { font-family: 'Anton'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/anton-400.woff2') format('woff2'); }
@@ -66,6 +66,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 /* Panneaux teintés (points forts / faibles) */
 .tinted-panel { border-radius: var(--radius-md); padding: var(--space-md); margin: var(--space-lg) 0; display: grid; gap: var(--space-sm); }
+.tinted-panel__list { display: grid; gap: var(--space-sm); }
 .tinted-panel--green { background: color-mix(in srgb, var(--color-leaf-green) 12%, var(--color-surface)); }
 .tinted-panel--red { background: color-mix(in srgb, var(--color-brush-red) 10%, var(--color-surface)); }
 .tinted-panel__item { display: grid; grid-template-columns: 2rem 1fr; align-items: center; gap: var(--space-sm); font-size: var(--font-size-lg); font-weight: 700; }

@@ -4,7 +4,7 @@ export function RatingRow({ label, value, icon, outOf, max = 5 }: RatingRowProps
   const shown = Number.isInteger(value) ? String(value) : value.toFixed(1).replace('.', ',');
   return (
     <div className="rating-row" role="group" aria-label={`${label} ${shown}${outOf}`}>
-      <span className="rating-row__icon" aria-hidden="true" data-icon={icon} />
+      <span className="rating-row__icon icon" aria-hidden="true" data-icon={icon} />
       <span className="rating-row__label">{label}</span>
       <span className="rating-row__icons" aria-hidden="true">
         {Array.from({ length: max }, (_, i) => (

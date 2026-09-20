@@ -9,6 +9,13 @@ describe('RatingRow', () => {
     expect(screen.getAllByTestId('rating-icon')).toHaveLength(5);
     expect(screen.getAllByTestId('rating-icon').filter((el) => el.dataset.on === 'true')).toHaveLength(4);
   });
+  it('porte la classe icon sur la cellule du pictogramme (le glyphe vient de .icon[data-icon]::before)', () => {
+    const { container } = render(<RatingRow label="Force" value={5} icon="flame" outOf="/5" />);
+    const host = container.querySelector('[data-icon]');
+    expect(host).not.toBeNull();
+    expect(host?.getAttribute('data-icon')).toBe('flame');
+    expect(host).toHaveClass('icon');
+  });
   it('accepte un demi-point', () => {
     render(<RatingRow label="Facilité" value={3.5} icon="leaf" outOf="/5" />);
     expect(screen.getByText('3,5/5')).toBeTruthy();

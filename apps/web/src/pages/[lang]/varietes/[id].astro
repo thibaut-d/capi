@@ -22,12 +22,15 @@ const { lang } = Astro.params as { lang: Lang };
 const { variety: v } = Astro.props;
 const crop = (await getEntry('crops', v.crop))!.data;
 const images = await getCollection('images');
-const hero = images.find((i) => i.data.path === v.images.hero)?.data;
+const entry = (path: string) => images.find((i) => i.data.path === path)?.data;
+const hero = entry(v.images.hero);
 const T = t(lang);
 const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
 const axes = (screen: 'plant' | 'culture') => crop.scoreAxes.filter((a) => a.screen === screen);
 const img = (path: string) => `/images/varieties/${path}`;
-const alt = (path: string, fallback: string) => { const e = images.find((i) => i.data.path === path)?.data; return e ? p(e.alt) : fallback; };
+const alt = (path: string, fallback: string) => { const e = entry(path); return e ? p(e.alt) : fallback; };
+// Dimensions d'origine du manifeste pour réserver la place (CLS) ; absentes si l'image n'y est pas.
+const size = (path: string) => { const e = entry(path); return e ? { width: e.width, height: e.height } : {}; };
 const name = p(v.name);
 // Dernier mot du nom en rouge brossé (« Carolina REAPER »), comme sur les maquettes.
 const words = name.split(' ');
@@ -61,22 +64,22 @@ const score = (key: string) => v.scores[key as keyof typeof v.scores];
   </Card>
   <Card>
     <BrushBanner tone="red">{T('plant')}</BrushBanner>
-    <img src={img(v.images.plant)} alt={alt(v.images.plant, name)} loading="lazy" />
+    <img src={img(v.images.plant)} alt={alt(v.images.plant, name)} {...size(v.images.plant)} loading="lazy" />
     <InfoRow icon="ruler" label={T('height')} value={`${range(v.plant.heightCm.range)} cm`} />
     <InfoRow icon="clock" label={T('days')} value={range(v.traits.maturationDays.range)} />
     <InfoRow icon="pot" label={T('pot')} value={`${v.traits.potMinL.value} L`} />
   </Card>
   <Card>
     <BrushBanner tone="red">{T('fruit')}</BrushBanner>
-    <img src={img(v.images.fruit)} alt={alt(v.images.fruit, p(v.fruit.color.text))} loading="lazy" />
+    <img src={img(v.images.fruit)} alt={alt(v.images.fruit, p(v.fruit.color.text))} {...size(v.images.fruit)} loading="lazy" />
     <InfoRow icon="palette" label={p(v.fruit.color.text)} value={p(v.fruit.sizeCm.text)} />
   </Card>
   <Card>
     <BrushBanner tone="red">{T('taste')}</BrushBanner>
     <KeyPoints items={[{ icon: 'taste', text: p(v.taste.aromas.text) }, { icon: 'flame', text: p(v.taste.sensation.text) }, { icon: 'chef', text: p(v.taste.uses.text) }]} />
   </Card>
-  {v.strengths.length > 0 && <TintedPanel tone="green" mark="check" items={v.strengths.map((s) => p(s.text))} />}
-  {v.weaknesses.length > 0 && <TintedPanel tone="red" mark="cross" items={v.weaknesses.map((s) => p(s.text))} />}
+  {v.strengths.length > 0 && <TintedPanel tone="green" title={T('strengths')} mark="check" items={v.strengths.map((s) => p(s.text))} />}
+  {v.weaknesses.length > 0 && <TintedPanel tone="red" title={T('weaknesses')} mark="cross" items={v.weaknesses.map((s) => p(s.text))} />}
   <Card>
     <BrushBanner tone="green">{T('tips')}</BrushBanner>
     <KeyPoints items={v.tips.map((x) => ({ icon: x.icon, text: p(x.text) }))} />
