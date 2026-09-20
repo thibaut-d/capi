@@ -18,6 +18,7 @@ describe('contenu', () => {
     expect(getVariety('carolina-reaper')?.crop).toBe('chili');
     expect(c.paths[0]?.id).toBe('commencer');
     expect(c.paths[0]?.pages.every((id) => c.pages.some((p) => p.id === id))).toBe(true);
+    expect(c.setups.map((s) => s.id)).toContain('etagere-led-coco');
   });
   it('retombe sur fr', () => {
     expect(pick({ fr: 'Piment', en: 'Pepper' }, 'de')).toBe('Piment');

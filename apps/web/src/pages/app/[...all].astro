@@ -1,0 +1,15 @@
+---
+import Base from '../../layouts/Base.astro';
+import { App } from '../../app/App';
+import { t } from '../../i18n/ui';
+
+// Une page HTML par route du routeur client, pour qu'un rechargement direct trouve son fichier.
+export function getStaticPaths() {
+  return [{ params: { all: undefined } }, { params: { all: 'setups/nouveau' } }, { params: { all: 'reglages' } }];
+}
+const T = t('fr');
+---
+
+<Base lang="fr" title={T('app')} description={T('app')} noindex>
+  <App client:only="react" />
+</Base>

@@ -4,8 +4,8 @@ import type { Lang } from '@capi/content';
 import '@capi/tokens/tokens.css';
 import '../styles/global.css';
 
-type Props = { lang: Lang; title: string; description: string; indexable?: boolean };
-const { lang, title, description, indexable = false } = Astro.props;
+type Props = { lang: Lang; title: string; description: string; indexable?: boolean; noindex?: boolean };
+const { lang, title, description, indexable = false, noindex = false } = Astro.props;
 const locales = ['fr', 'en'] as const;
 // Chemin courant sans le préfixe de langue, pour pointer vers la même page dans chaque locale.
 const path = Astro.url.pathname.replace(new RegExp(`^/${lang}(?=/|$)`), '');
@@ -19,6 +19,7 @@ const preloaded = ['atkinson-hyperlegible-400', 'anton-400', 'permanent-marker-4
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
     {locales.map((l) => <link rel="alternate" hreflang={l} href={new URL(getRelativeLocaleUrl(l, path), Astro.site).href} />)}
     <link rel="alternate" hreflang="x-default" href={new URL(getRelativeLocaleUrl('fr', path), Astro.site).href} />
     <link rel="manifest" href="/manifest.webmanifest" />

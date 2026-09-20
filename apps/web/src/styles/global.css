@@ -122,3 +122,23 @@ ul { margin: 0; padding: 0; list-style: none; }
   text-transform: uppercase; letter-spacing: 0.2em; color: var(--color-ink-muted);
   background: color-mix(in srgb, var(--color-ink) 8%, var(--color-surface)); padding: 2px var(--space-xs); border-radius: var(--radius-sm);
 }
+
+/* Application /app : une colonne, champs empilés, un libellé au-dessus de chaque champ. */
+.stack { display: grid; gap: var(--space-md); }
+.app-nav { display: flex; gap: var(--space-md); flex-wrap: wrap; font-weight: 700; }
+.app-nav a { color: var(--color-ink); }
+.app-nav a[aria-current='page'] { color: var(--color-brush-red); }
+.field { display: grid; gap: var(--space-xs); }
+.field__label { font-weight: 700; font-size: var(--font-size-lg); }
+.field__input {
+  font: inherit; font-size: var(--font-size-lg); color: var(--color-ink); background: var(--color-surface);
+  border: 2px solid color-mix(in srgb, var(--color-ink) 30%, var(--color-surface)); border-radius: var(--radius-sm); padding: var(--space-sm); min-height: 3rem; width: 100%;
+}
+.field__input:focus-visible { outline: 3px solid var(--color-accent-sun); outline-offset: 2px; }
+.field--invalid .field__input { border-color: var(--color-brush-red); }
+.field__error { color: var(--color-brush-red); font-weight: 700; }
+.button {
+  display: inline-block; justify-self: start; font: inherit; font-size: var(--font-size-lg); font-weight: 700; text-decoration: none; cursor: pointer;
+  color: var(--color-surface); background: var(--color-brush-red); border: 0; border-radius: var(--radius-md); padding: var(--space-sm) var(--space-md); min-height: 3rem;
+}
+.button:focus-visible { outline: 3px solid var(--color-accent-sun); outline-offset: 2px; }

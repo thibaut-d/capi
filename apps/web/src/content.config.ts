@@ -1,6 +1,6 @@
 import { defineCollection } from 'astro:content';
 import { file, glob } from 'astro/loaders';
-import { cropSchema, glossarySchema, imageEntrySchema, pageSchema, pathSchema, varietySchema } from '@capi/content/schemas';
+import { cropSchema, glossarySchema, imageEntrySchema, pageSchema, pathSchema, setupModelSchema, varietySchema } from '@capi/content/schemas';
 
 const base = '../../packages/content';
 // Le manifeste d'images est un tableau sans champ `id` : le chemin de l'image sert d'identifiant.
@@ -14,4 +14,5 @@ export const collections = {
   glossary: defineCollection({ loader: glob({ pattern: '*.json', base: `${base}/glossary` }), schema: glossarySchema }),
   crops: defineCollection({ loader: glob({ pattern: '*.json', base: `${base}/crops` }), schema: cropSchema }),
   images: defineCollection({ loader: file(`${base}/images.json`, { parser: withPathAsId }), schema: imageEntrySchema }),
+  setups: defineCollection({ loader: glob({ pattern: '*.json', base: `${base}/setups` }), schema: setupModelSchema }),
 };

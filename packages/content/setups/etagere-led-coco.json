@@ -1,0 +1,14 @@
+{
+  "id": "etagere-led-coco",
+  "name": { "fr": "Étagère LED en coco", "en": "LED shelf in coco" },
+  "description": {
+    "fr": "Une étagère de 60 cm sous une LED de 120 W, un pot de 10 L : le lieu de culture d'intérieur le plus courant pour un premier piment.",
+    "en": "A 60 cm shelf under a 120 W LED with a 10 L pot: the most common indoor growing place for a first pepper."
+  },
+  "blocks": {
+    "schemaVersion": 1,
+    "environment": { "kind": "shelf", "heightCm": 60 },
+    "light": { "sources": [{ "kind": "led", "powerW": 120, "fixtureHeightCm": 4, "distanceCm": 20 }] },
+    "container": { "kind": "pot", "volumeL": 10, "heightCm": 22 }
+  }
+}

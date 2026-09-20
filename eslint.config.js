@@ -1,6 +1,7 @@
 import tseslint from 'typescript-eslint';
 import importPlugin from 'eslint-plugin-import';
 import astro from 'eslint-plugin-astro';
+import react from 'eslint-plugin-react';
 
 const noPlatformInDomain = {
   files: ['packages/domain/**/*.ts'],
@@ -28,18 +29,18 @@ const contentIsData = {
     }],
   },
 };
-// const noHardcodedStrings = {
-//   files: ['apps/web/src/app/**/*.tsx'],
-//   rules: { 'react/jsx-no-literals': ['error', { noStrings: true, ignoreProps: true, allowedStrings: ['·', '—', '/', ':'] }] },
-// };
+const noHardcodedStrings = {
+  files: ['apps/web/src/app/**/*.tsx'],
+  rules: { 'react/jsx-no-literals': ['error', { noStrings: true, ignoreProps: true, allowedStrings: ['·', '—', '/', ':'] }] },
+};
 
 export default tseslint.config(
   { ignores: ['**/dist/**', '**/.astro/**', 'node_modules/**', 'sources/**', 'docs/**', 'scripts/**', 'tmp*/**', '.dev/**'] },
   ...tseslint.configs.recommended,
   ...astro.configs['flat/recommended'],
-  { plugins: { import: importPlugin } },
+  { plugins: { import: importPlugin, react } },
   noPlatformInDomain,
   noPlatformInTokens,
   contentIsData,
-  // noHardcodedStrings,
+  noHardcodedStrings,
 );
