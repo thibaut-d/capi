@@ -3,7 +3,13 @@
 **Pimenta Puma** — lignée relevée le 2026-09-20 dans les catalogues de **6 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : gold, yellow.
 Espèce annoncée : *C. chinense* (4) — à confirmer. SHU annoncés : 150,000 to 400,000 Scoville · 100,000-200,000 Scoville · 400.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : Croisement italien attribué à Pimenta de Neyde × Golden Habanero : *C. chinense* aux fruits allongés jaune-violet, ≈ 400 000 SHU annoncés, goût « unmistakably Habanero-esque » avec la profondeur de la Neyde ; plant haut et touffu, tiges violet-vert, fleurs blanches. Six producteurs européens ; obtenteur non nommé par les sources ouvertes.
+
+## Sources indépendantes (lues le 2026-09-21)
+- [Pimenta Puma](https://pepperjohnny.com/product/pimenta-puma) — Pepper Johnny's, anglais, fiche semence (niveau D)
+  · Droits : **inspiration seule (© Pepper Johnny's 2026)**
+  · Pages : « Identité », « Lignée », « Le fruit »
+  · Ce qu'on y prend : Italie ; « believed to be a cross between Pimenta de Neyde and Golden Habanero » ; *C. chinense* ; 400 000 SHU ; fruits allongés jaune-violet ; « unmistakably Habanero-esque » ; plant « tall and bushy », tiges violet-vert, fleurs blanches.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Pimenta Puma Chilisamen](https://chilibaron.ch/produkt/pimenta-puma-chilisamen-2/) — Chilibaron, Suisse, fiche semence
@@ -44,5 +50,5 @@ Espèce annoncée : *C. chinense* (4) — à confirmer. SHU annoncés : 150,000 
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 100,000-200,000 Scoville » · forme « gold » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

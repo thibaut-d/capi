@@ -3,7 +3,13 @@
 **Onza** — lignée relevée le 2026-09-20 dans les catalogues de **6 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : amarillo.
 Espèce annoncée : *C. annuum* (5) — à confirmer. SHU annoncés : 1,500-3,000 Scoville · 8 000 – 15 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : Chile de onza, piment régional de la Sierra de Juárez (Oaxaca, Mexique) : *C. annuum* à peau fine fait pour le séchage, gousses ≈ 5–7,5 × 1,5–2 cm vert → orange → rouge (forme roja) ou jaune (amarillo), 5 000–30 000 SHU (≈ 20 000 pour la roja), 85–120 jours, plant ≈ 90 cm ; soupes, sauces, poudres. Vendu en Europe comme « Chile de Onza » par six producteurs.
+
+## Sources indépendantes (lues le 2026-09-21)
+- [Cómo cultivar, plantar y cosechar el chile Onza](https://elholandespicante.com/plantas/chiles-y-ajies/onza/) — El Holandés Picante, espagnol, fiche de culture (niveau E)
+  · Droits : **inspiration seule (© El Holandés Picante)**
+  · Pages : « Identité », « Le fruit », « Culture », « Sécher »
+  · Ce qu'on y prend : Oaxaca, Mexique ; « cuenta con un pericarpio delgado por lo cual es muy bueno para el secado » ; 7,5 × 2 cm, vert → rouge ; 5 000–30 000 SHU ; plant 90 × 30 cm ; germination 18–32 °C ; 85–90 jours minimum. Le dictionnaire Larousse Cocina (« chile de onza », Sierra de Juárez) est fermé aux agents : cité d'après l'extrait.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Onza Amarillo - C. annuum](https://www.barney.dk/products/onza-amarillo-chilli) — Bjarne's frø og planter, Danemark, fiche semence
@@ -32,5 +38,5 @@ Espèce annoncée : *C. annuum* (5) — à confirmer. SHU annoncés : 1,500-3,00
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · « 1,500-3,000 Scoville » · type traditionnel / heirloom (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
