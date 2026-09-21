@@ -855,10 +855,10 @@ référencées par le parcours Science.)*
 - Le rocoto : lent, frileux de la chaleur, increvable en automne ◇ ✎ · 1 · 🌶
 - Capsicum flexuosum : le piment qui supporte le gel ◇ ✎ · 2 · 🌶
 - Autres espèces rustiques : eximium, cardenasii, chacoense ◇ · 3 · 🌶 — *titre à garder pour la recherche, contenu inversé : espèces d'altitude ou de climat sec, aucune observation de gel survécu (relecture 2026-09-19, [frost-tolerance-notes.md](frost-tolerance-notes.md) § 6.4) ; la page explique pourquoi altitude ≠ rusticité*
-- Espèces sauvages de Capsicum · 2 · 🌶
+- Espèces sauvages de Capsicum · 2 · 🌶 — *brief réécrit le 2026-09-21 d'après Barboza et al. 2022 : 43 espèces, 11 clades, une vingtaine achetables, 17 introuvables ; menace, piquant polymorphe, aucune rustique hors flexuosum*
 - Les piments sauvages dans la nature : chiltepin, où et comment ils poussent ◇ · 1 · 🌶
 - Les oiseaux, disperseurs des piments sauvages ◇ · 1 · 🌶
-- Cultiver un piment sauvage chez soi ◇ · 2 · 🌶
+- Cultiver un piment sauvage chez soi ◇ · 2 · 🌶 — *brief inversé le 2026-09-21 : « germination lente », « plante petite et rustique » étaient des idées reçues ; la page enseigne lumière de sous-bois, fruits caducs, plusieurs plants, hivernage hors gel*
 - Récolte sauvage et respect des populations ◇ · 2 · 🌶
 - Formes des fruits · 1 · 🌶
 - Couleurs des fruits · 1 · 🌶
