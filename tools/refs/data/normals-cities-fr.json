@@ -1,0 +1,388 @@
+{
+ "_about": "Villes françaises des normales (docs/content/climate-normals-fr.json) : département du fichier Météo-France Q_<dept> et regex sur NOM_USUEL de la station retenue le 2026-09-19 (climate-reference-cities.md § Normales quotidiennes Météo-France). Corse = 20. Trois villes sans station complète : Gap (Tallard), Briançon (Le Monêtier), Périgueux (Bergerac).",
+ "cities": [
+  {
+   "name": "Nice",
+   "dept": "06",
+   "station": "^NICE$"
+  },
+  {
+   "name": "Marseille",
+   "dept": "13",
+   "station": "^MARIGNANE$"
+  },
+  {
+   "name": "Brest",
+   "dept": "29",
+   "station": "^BREST-GUIPAVAS$"
+  },
+  {
+   "name": "Bordeaux",
+   "dept": "33",
+   "station": "^BORDEAUX-MERIGNAC$"
+  },
+  {
+   "name": "Biarritz",
+   "dept": "64",
+   "station": "^BIARRITZ-PAYS-BASQUE$"
+  },
+  {
+   "name": "Paris",
+   "dept": "75",
+   "station": "^PARIS-MONTSOURIS$"
+  },
+  {
+   "name": "Strasbourg",
+   "dept": "67",
+   "station": "^STRASBOURG-ENTZHEIM$"
+  },
+  {
+   "name": "Lyon",
+   "dept": "69",
+   "station": "^LYON-BRON$"
+  },
+  {
+   "name": "Clermont-Ferrand",
+   "dept": "63",
+   "station": "^CLERMONT-FD$"
+  },
+  {
+   "name": "Le Puy-en-Velay",
+   "dept": "43",
+   "station": "^LE PUY-LOUDES$"
+  },
+  {
+   "name": "Aurillac",
+   "dept": "15",
+   "station": "^AURILLAC$"
+  },
+  {
+   "name": "Chambéry",
+   "dept": "73",
+   "station": "^CHAMBERY-AIX$"
+  },
+  {
+   "name": "Épinal",
+   "dept": "88",
+   "station": "^EPINAL$"
+  },
+  {
+   "name": "Lille",
+   "dept": "59",
+   "station": "^LILLE-LESQUIN$"
+  },
+  {
+   "name": "Toulouse",
+   "dept": "31",
+   "station": "^TOULOUSE-BLAGNAC$"
+  },
+  {
+   "name": "Nantes",
+   "dept": "44",
+   "station": "^NANTES-BOUGUENAIS$"
+  },
+  {
+   "name": "Dijon",
+   "dept": "21",
+   "station": "^DIJON-LONGVIC$"
+  },
+  {
+   "name": "Grenoble",
+   "dept": "38",
+   "station": "^GRENOBLE-ST GEOIRS$"
+  },
+  {
+   "name": "Ajaccio",
+   "dept": "20",
+   "station": "^AJACCIO$"
+  },
+  {
+   "name": "Rennes",
+   "dept": "35",
+   "station": "^RENNES-ST JACQUES$"
+  },
+  {
+   "name": "Caen",
+   "dept": "14",
+   "station": "^CAEN-CARPIQUET$"
+  },
+  {
+   "name": "Rouen",
+   "dept": "76",
+   "station": "^ROUEN-BOOS$"
+  },
+  {
+   "name": "Amiens",
+   "dept": "80",
+   "station": "^AMIENS-GLISY$"
+  },
+  {
+   "name": "Reims",
+   "dept": "51",
+   "station": "^REIMS-COURCY$"
+  },
+  {
+   "name": "Metz",
+   "dept": "57",
+   "station": "^METZ-FRESCATY$"
+  },
+  {
+   "name": "Nancy",
+   "dept": "54",
+   "station": "^NANCY-OCHEY$"
+  },
+  {
+   "name": "Besançon",
+   "dept": "25",
+   "station": "^BESANCON$"
+  },
+  {
+   "name": "Orléans",
+   "dept": "45",
+   "station": "^ORLEANS$"
+  },
+  {
+   "name": "Tours",
+   "dept": "37",
+   "station": "^TOURS$"
+  },
+  {
+   "name": "Angers",
+   "dept": "49",
+   "station": "^BEAUCOUZE$"
+  },
+  {
+   "name": "Poitiers",
+   "dept": "86",
+   "station": "^POITIERS-BIARD$"
+  },
+  {
+   "name": "Limoges",
+   "dept": "87",
+   "station": "^LIMOGES-BELLEGARDE$"
+  },
+  {
+   "name": "Saint-Étienne",
+   "dept": "42",
+   "station": "^ST ETIENNE-BOUTHEON$"
+  },
+  {
+   "name": "Annecy",
+   "dept": "74",
+   "station": "^MEYTHET$"
+  },
+  {
+   "name": "Valence",
+   "dept": "26",
+   "station": "^MONTELIMAR$"
+  },
+  {
+   "name": "Avignon",
+   "dept": "84",
+   "station": "^CABRIERES D'AVIGNON$"
+  },
+  {
+   "name": "Nîmes",
+   "dept": "30",
+   "station": "^NIMES-COURBESSAC$"
+  },
+  {
+   "name": "Montpellier",
+   "dept": "34",
+   "station": "^MONTPELLIER-AEROPORT$"
+  },
+  {
+   "name": "Perpignan",
+   "dept": "66",
+   "station": "^PERPIGNAN$"
+  },
+  {
+   "name": "Pau",
+   "dept": "64",
+   "station": "^PAU-UZEIN$"
+  },
+  {
+   "name": "Le Havre",
+   "dept": "76",
+   "station": "^OCTEVILLE$"
+  },
+  {
+   "name": "Toulon",
+   "dept": "83",
+   "station": "^TOULON$"
+  },
+  {
+   "name": "Le Mans",
+   "dept": "72",
+   "station": "^LE MANS$"
+  },
+  {
+   "name": "Mulhouse",
+   "dept": "68",
+   "station": "^MULHOUSE$"
+  },
+  {
+   "name": "La Rochelle",
+   "dept": "17",
+   "station": "^LA ROCHELLE$"
+  },
+  {
+   "name": "Troyes",
+   "dept": "10",
+   "station": "^TROYES-BARBEREY$"
+  },
+  {
+   "name": "Bourges",
+   "dept": "18",
+   "station": "^BOURGES$"
+  },
+  {
+   "name": "Lorient",
+   "dept": "56",
+   "station": "^LORIENT-LANN BIHOUE$"
+  },
+  {
+   "name": "Quimper",
+   "dept": "29",
+   "station": "^QUIMPER$"
+  },
+  {
+   "name": "Saint-Brieuc",
+   "dept": "22",
+   "station": "^ST BRIEUC$"
+  },
+  {
+   "name": "Cherbourg",
+   "dept": "50",
+   "station": "^CHERBOURG-HOMET$"
+  },
+  {
+   "name": "Dunkerque",
+   "dept": "59",
+   "station": "^DUNKERQUE$"
+  },
+  {
+   "name": "Colmar",
+   "dept": "68",
+   "station": "^COLMAR-INRAE$"
+  },
+  {
+   "name": "Belfort",
+   "dept": "90",
+   "station": "^BELFORT$"
+  },
+  {
+   "name": "Mâcon",
+   "dept": "71",
+   "station": "^MACON$"
+  },
+  {
+   "name": "Vichy",
+   "dept": "03",
+   "station": "^VICHY-CHARMEIL$"
+  },
+  {
+   "name": "Montluçon",
+   "dept": "03",
+   "station": "^MONTLUCON$"
+  },
+  {
+   "name": "Agen",
+   "dept": "47",
+   "station": "^AGEN-LA GARENNE$"
+  },
+  {
+   "name": "Rodez",
+   "dept": "12",
+   "station": "^RODEZ-AVEYRON$"
+  },
+  {
+   "name": "Albi",
+   "dept": "81",
+   "station": "^ALBI$"
+  },
+  {
+   "name": "Tarbes",
+   "dept": "65",
+   "station": "^TARBES-LOURDES-PYRENEES$"
+  },
+  {
+   "name": "Carcassonne",
+   "dept": "11",
+   "station": "^CARCASSONNE$"
+  },
+  {
+   "name": "Béziers",
+   "dept": "34",
+   "station": "^BEZIERS-COURTADE$"
+  },
+  {
+   "name": "Arles",
+   "dept": "13",
+   "station": "^ARLES$"
+  },
+  {
+   "name": "Bastia",
+   "dept": "20",
+   "station": "^BASTIA$"
+  },
+  {
+   "name": "Angoulême",
+   "dept": "16",
+   "station": "^COGNAC$"
+  },
+  {
+   "name": "Auxerre",
+   "dept": "89",
+   "station": "^AUXERRE$"
+  },
+  {
+   "name": "Nevers",
+   "dept": "58",
+   "station": "^NEVERS-MARZY$"
+  },
+  {
+   "name": "Chartres",
+   "dept": "28",
+   "station": "^CHARTRES$"
+  },
+  {
+   "name": "Calais",
+   "dept": "62",
+   "station": "^BOULOGNE-SEM$"
+  },
+  {
+   "name": "Valenciennes",
+   "dept": "59",
+   "station": "^VALENCIENNES$"
+  },
+  {
+   "name": "Charleville-Mézières",
+   "dept": "08",
+   "station": "^CHARLEVILLE-MEZ$"
+  },
+  {
+   "name": "Foix",
+   "dept": "09",
+   "station": "^ST GIRONS$"
+  },
+  {
+   "name": "Gap",
+   "dept": "05",
+   "station": "^TALLARD$",
+   "note": "station Tallard (593 m) à 12 km ; Gap est à 740 m : soustraire ≈ 1 °C"
+  },
+  {
+   "name": "Briançon",
+   "dept": "05",
+   "station": "^LE MONETIER LES BAINS$",
+   "note": "station Le Monêtier-les-Bains (1 459 m) à 13 km ; Briançon est à 1 326 m : ajouter ≈ 0,8 °C"
+  },
+  {
+   "name": "Périgueux",
+   "dept": "24",
+   "station": "^BERGERAC$",
+   "note": "station Bergerac (49 m) à 40 km, même plaine"
+  }
+ ]
+}

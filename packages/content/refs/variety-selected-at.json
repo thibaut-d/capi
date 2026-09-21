@@ -1,0 +1,1133 @@
+{
+ "_about": "Pré-remplissage de identity.selectedAt pour le backlog des fiches variétés (guide-plan.md, annexe A). Trois niveaux de confiance : « breeder » = obtenteur ou semencier localisé dans breeders-geography.json (climat de sélection connu) ; « terroir » = variété de pays ou de terroir dont la région de culture traditionnelle est documentée (le climat de sélection est celui du terroir, ville de référence la plus proche) ; « unknown » = hybride F1 ou sélection industrielle dont le lieu de sélection n'est pas public — à afficher « non documenté », jamais à deviner. Zones = climate-zones.md, villes = climate-reference-cities.csv. À vérifier variété par variété lors de la rédaction des fiches (source dans sources/guide/varietes/<slug>/sources.md).",
+ "entries": [
+  {
+   "slug": "carolina-reaper",
+   "confidence": "breeder",
+   "breederId": "puckerbutt",
+   "refCity": "Rock Hill",
+   "zone": 2
+  },
+  {
+   "slug": "pepper-x",
+   "confidence": "breeder",
+   "breederId": "puckerbutt",
+   "refCity": "Rock Hill",
+   "zone": 2
+  },
+  {
+   "slug": "trinidad-scorpion-butch-t",
+   "confidence": "breeder",
+   "breederId": "zydeco-farms",
+   "refCity": "Baton Rouge",
+   "zone": 12
+  },
+  {
+   "slug": "trinidad-moruga-scorpion",
+   "confidence": "breeder",
+   "breederId": "wahid-ogeer",
+   "refCity": "Port of Spain",
+   "zone": 11
+  },
+  {
+   "slug": "dorset-naga",
+   "confidence": "breeder",
+   "breederId": "sea-spring",
+   "refCity": "Weymouth",
+   "zone": 5,
+   "environment": "tunnel"
+  },
+  {
+   "slug": "sugar-rush-peach",
+   "confidence": "breeder",
+   "breederId": "welsh-dragon",
+   "refCity": "Cardiff",
+   "zone": 5,
+   "environment": "tunnel"
+  },
+  {
+   "slug": "peppapeach",
+   "confidence": "breeder",
+   "breederId": "welsh-dragon",
+   "refCity": "Cardiff",
+   "zone": 5,
+   "environment": "tunnel"
+  },
+  {
+   "slug": "peachadew",
+   "confidence": "breeder",
+   "breederId": "welsh-dragon",
+   "refCity": "Cardiff",
+   "zone": 5,
+   "environment": "tunnel"
+  },
+  {
+   "slug": "peppapeach-stripey",
+   "confidence": "breeder",
+   "breederId": "refining-fire",
+   "refCity": "El Cajon",
+   "zone": 13,
+   "note": "Matt Layton chez Refining Fire Chiles, 2021"
+  },
+  {
+   "slug": "aji-fantasy-stripey",
+   "confidence": "breeder",
+   "breederId": "fatalii",
+   "refCity": "Helsinki",
+   "zone": 8,
+   "environment": "mixed",
+   "note": "toute la famille Aji Fantasy"
+  },
+  {
+   "slug": "aji-finlandia",
+   "confidence": "breeder",
+   "breederId": "fatalii",
+   "refCity": "Helsinki",
+   "zone": 8
+  },
+  {
+   "slug": "fatalii-gourmet-jigsaw",
+   "confidence": "breeder",
+   "breederId": "fatalii",
+   "refCity": "Helsinki",
+   "zone": 8
+  },
+  {
+   "slug": "bolivian-rainbow-sweet-giant",
+   "confidence": "breeder",
+   "breederId": "fatalii",
+   "refCity": "Helsinki",
+   "zone": 8,
+   "note": "F6, sélection Fatalii"
+  },
+  {
+   "slug": "pequante",
+   "confidence": "breeder",
+   "breederId": "fatalii",
+   "refCity": "Helsinki",
+   "zone": 8
+  },
+  {
+   "slug": "canoncito-new-mexico",
+   "confidence": "terroir",
+   "place": "Cañoncito, Nouveau-Mexique",
+   "refCity": "Santa Fe",
+   "zone": 7,
+   "note": "variété de village du nord du Nouveau-Mexique, 2 000 m"
+  },
+  {
+   "slug": "numex-twilight",
+   "confidence": "breeder",
+   "breederId": "nmsu-cpi",
+   "refCity": "Las Cruces",
+   "zone": 13
+  },
+  {
+   "slug": "numex-big-jim",
+   "confidence": "breeder",
+   "breederId": "nmsu-cpi",
+   "refCity": "Las Cruces",
+   "zone": 13
+  },
+  {
+   "slug": "tam-mild-jalapeno",
+   "confidence": "breeder",
+   "breederId": "texas-am",
+   "refCity": "College Station",
+   "zone": 12
+  },
+  {
+   "slug": "habanada",
+   "confidence": "breeder",
+   "place": "Cornell University, Ithaca, New York (Michael Mazourek)",
+   "refCity": "Syracuse",
+   "zone": 7,
+   "note": "Cornell (Mazourek) : mutation de champ du Nouveau-Mexique, sélection à Ithaca ≈ 2001-2015 (Wikipédia, vérifié 2026-09-19)",
+   "breederId": "cornell"
+  },
+  {
+   "slug": "black-pearl",
+   "confidence": "breeder",
+   "place": "USDA-ARS, Beltsville, Maryland (2006)",
+   "refCity": "Baltimore",
+   "zone": 2,
+   "note": "USDA-ARS Beltsville, Stommel & Griesbach, AAS 2006 (ars.usda.gov, vérifié 2026-09-19)",
+   "breederId": "usda-ars-beltsville"
+  },
+  {
+   "slug": "bhut-jolokia",
+   "confidence": "terroir",
+   "breederId": "tezpur-drl",
+   "place": "Assam, Nagaland, Manipur",
+   "refCity": "Tezpur",
+   "zone": 12
+  },
+  {
+   "slug": "naga-morich",
+   "confidence": "terroir",
+   "place": "Sylhet, Bangladesh",
+   "refCity": "Sylhet",
+   "zone": 12
+  },
+  {
+   "slug": "kashmiri",
+   "confidence": "terroir",
+   "place": "Cachemire",
+   "refCity": "Srinagar",
+   "zone": 2
+  },
+  {
+   "slug": "bangalore-whippet-s-tail",
+   "confidence": "terroir",
+   "place": "Karnataka",
+   "refCity": "Bangalore",
+   "zone": 14
+  },
+  {
+   "slug": "thai-hot",
+   "confidence": "terroir",
+   "place": "Thaïlande (prik kee noo)",
+   "refCity": "Bangkok",
+   "zone": 11
+  },
+  {
+   "slug": "shishito",
+   "confidence": "terroir",
+   "place": "Japon",
+   "refCity": "Tokyo",
+   "zone": 2
+  },
+  {
+   "slug": "fushimi-amanaga",
+   "confidence": "terroir",
+   "place": "Fushimi, Kyoto",
+   "refCity": "Kyoto",
+   "zone": 2
+  },
+  {
+   "slug": "manganji",
+   "confidence": "terroir",
+   "place": "Manganji, Kyoto",
+   "refCity": "Kyoto",
+   "zone": 2
+  },
+  {
+   "slug": "hontaka",
+   "confidence": "terroir",
+   "place": "Japon (takanotsume)",
+   "refCity": "Tokyo",
+   "zone": 2
+  },
+  {
+   "slug": "cheongyang",
+   "confidence": "breeder",
+   "breederId": "rda-korea",
+   "refCity": "Andong",
+   "zone": 10,
+   "note": "sélection 1983, Cheongsong + Yeongyang"
+  },
+  {
+   "slug": "espelette-gorria",
+   "confidence": "terroir",
+   "place": "Espelette, Pays basque (AOP)",
+   "refCity": "Biarritz",
+   "zone": 3
+  },
+  {
+   "slug": "piment-doux-des-landes",
+   "confidence": "terroir",
+   "place": "Landes",
+   "refCity": "Biarritz",
+   "zone": 3
+  },
+  {
+   "slug": "piment-d-anglet",
+   "confidence": "terroir",
+   "place": "Anglet, Pays basque",
+   "refCity": "Biarritz",
+   "zone": 3
+  },
+  {
+   "slug": "pimiento-de-padron",
+   "confidence": "terroir",
+   "place": "Herbón, Padrón, Galice (DOP)",
+   "refCity": "Saint-Jacques-de-Compostelle",
+   "zone": 3
+  },
+  {
+   "slug": "guindilla-de-ibarra",
+   "confidence": "terroir",
+   "place": "Ibarra, Guipuscoa",
+   "refCity": "Saint-Sébastien",
+   "zone": 3
+  },
+  {
+   "slug": "gernika",
+   "confidence": "terroir",
+   "place": "Gernika, Biscaye",
+   "refCity": "Bilbao",
+   "zone": 3
+  },
+  {
+   "slug": "piquillo-de-lodosa",
+   "confidence": "terroir",
+   "place": "Lodosa, Navarre (DOP)",
+   "refCity": "Pampelune",
+   "zone": 4
+  },
+  {
+   "slug": "nora",
+   "confidence": "terroir",
+   "place": "Murcie",
+   "refCity": "Murcia",
+   "zone": 13
+  },
+  {
+   "slug": "de-bresse",
+   "confidence": "terroir",
+   "place": "Romenay, Bresse",
+   "refCity": "Mâcon",
+   "zone": 4
+  },
+  {
+   "slug": "sucette-de-provence",
+   "confidence": "terroir",
+   "place": "Provence",
+   "refCity": "Avignon",
+   "zone": 2
+  },
+  {
+   "slug": "petit-marseillais",
+   "confidence": "terroir",
+   "place": "Marseille",
+   "refCity": "Marseille",
+   "zone": 2
+  },
+  {
+   "slug": "hungarian-hot-wax",
+   "confidence": "terroir",
+   "place": "Hongrie",
+   "refCity": "Szeged",
+   "zone": 4
+  },
+  {
+   "slug": "szegedi-paprika",
+   "confidence": "breeder",
+   "breederId": "kalocsa-szeged",
+   "refCity": "Szeged",
+   "zone": 4
+  },
+  {
+   "slug": "alma-paprika",
+   "confidence": "terroir",
+   "place": "Hongrie",
+   "refCity": "Szeged",
+   "zone": 4
+  },
+  {
+   "slug": "feher-ozon",
+   "confidence": "terroir",
+   "place": "Hongrie",
+   "refCity": "Szeged",
+   "zone": 4
+  },
+  {
+   "slug": "hungarian-round",
+   "confidence": "terroir",
+   "place": "Hongrie",
+   "refCity": "Szeged",
+   "zone": 4
+  },
+  {
+   "slug": "beaver-dam",
+   "confidence": "terroir",
+   "place": "Hongrie → Beaver Dam, Wisconsin (1912)",
+   "refCity": "Madison",
+   "zone": 7
+  },
+  {
+   "slug": "zitava-sweet-paprika",
+   "confidence": "terroir",
+   "place": "Žitava, Slovaquie",
+   "refCity": "Bratislava",
+   "zone": 4
+  },
+  {
+   "slug": "rezha-macedonian",
+   "confidence": "terroir",
+   "place": "Macédoine du Nord",
+   "refCity": "Strumica",
+   "zone": 2
+  },
+  {
+   "slug": "kapia",
+   "confidence": "terroir",
+   "place": "Bulgarie, Balkans",
+   "refCity": "Plovdiv",
+   "zone": 4
+  },
+  {
+   "slug": "bulgarian-carrot",
+   "confidence": "terroir",
+   "place": "Bulgarie",
+   "refCity": "Sofia",
+   "zone": 4
+  },
+  {
+   "slug": "sivri-biber",
+   "confidence": "terroir",
+   "place": "Turquie",
+   "refCity": "Bursa",
+   "zone": 2
+  },
+  {
+   "slug": "corbaci",
+   "confidence": "terroir",
+   "place": "Turquie",
+   "refCity": "Bursa",
+   "zone": 2
+  },
+  {
+   "slug": "aleppo-halaby",
+   "confidence": "terroir",
+   "place": "Alep, Syrie",
+   "refCity": "Alep",
+   "zone": 2
+  },
+  {
+   "slug": "urfa-biber",
+   "confidence": "terroir",
+   "place": "Şanlıurfa",
+   "refCity": "Şanlıurfa",
+   "zone": 2
+  },
+  {
+   "slug": "diavolicchio-calabrese",
+   "confidence": "terroir",
+   "place": "Calabre",
+   "refCity": "Lamezia Terme",
+   "zone": 1
+  },
+  {
+   "slug": "peperone-di-senise",
+   "confidence": "terroir",
+   "place": "Senise, Basilicate (IGP)",
+   "refCity": "Potenza",
+   "zone": 4,
+   "note": "Senise est à 300-500 m, plus chaud que Potenza"
+  },
+  {
+   "slug": "jimmy-nardello",
+   "confidence": "terroir",
+   "place": "Ruoti, Basilicate → Naugatuck, Connecticut",
+   "refCity": "Hartford",
+   "zone": 7
+  },
+  {
+   "slug": "corno-di-toro",
+   "confidence": "terroir",
+   "place": "Italie du Sud",
+   "refCity": "Naples",
+   "zone": 1
+  },
+  {
+   "slug": "marconi",
+   "confidence": "terroir",
+   "place": "Italie",
+   "refCity": "Naples",
+   "zone": 1
+  },
+  {
+   "slug": "friggitello",
+   "confidence": "terroir",
+   "place": "Campanie",
+   "refCity": "Naples",
+   "zone": 1
+  },
+  {
+   "slug": "lombardo",
+   "confidence": "terroir",
+   "place": "Italie du Nord",
+   "refCity": "Milan",
+   "zone": 2
+  },
+  {
+   "slug": "pequin-de-ischia",
+   "confidence": "terroir",
+   "place": "Ischia",
+   "refCity": "Naples",
+   "zone": 1
+  },
+  {
+   "slug": "pepperoncini",
+   "confidence": "terroir",
+   "place": "Grèce",
+   "refCity": "Athènes",
+   "zone": 1
+  },
+  {
+   "slug": "jalapeno",
+   "confidence": "terroir",
+   "place": "Xalapa, Veracruz (1 400 m) ; bassins actuels Chihuahua et Sinaloa",
+   "refCity": "Puebla",
+   "zone": 14,
+   "note": "le jalapeño commercial est sélectionné à Delicias (13) et Culiacán (12)"
+  },
+  {
+   "slug": "serrano",
+   "confidence": "terroir",
+   "place": "sierras de Puebla et Hidalgo",
+   "refCity": "Puebla",
+   "zone": 14
+  },
+  {
+   "slug": "poblano-ancho",
+   "confidence": "terroir",
+   "place": "Puebla",
+   "refCity": "Puebla",
+   "zone": 14
+  },
+  {
+   "slug": "chilaca",
+   "confidence": "terroir",
+   "place": "Bajío, Mexique central",
+   "refCity": "Querétaro",
+   "zone": 14
+  },
+  {
+   "slug": "mulato",
+   "confidence": "terroir",
+   "place": "Puebla, Guanajuato",
+   "refCity": "Puebla",
+   "zone": 14
+  },
+  {
+   "slug": "guajillo",
+   "confidence": "terroir",
+   "place": "Zacatecas",
+   "refCity": "Zacatecas",
+   "zone": 14
+  },
+  {
+   "slug": "cascabel",
+   "confidence": "terroir",
+   "place": "Zacatecas, Durango",
+   "refCity": "Zacatecas",
+   "zone": 14
+  },
+  {
+   "slug": "chilhuacle-negro",
+   "confidence": "terroir",
+   "place": "Cañada de Cuicatlán, Oaxaca",
+   "refCity": "Oaxaca",
+   "zone": 14
+  },
+  {
+   "slug": "costeno-amarillo",
+   "confidence": "terroir",
+   "place": "Oaxaca",
+   "refCity": "Oaxaca",
+   "zone": 14
+  },
+  {
+   "slug": "habanero-orange",
+   "confidence": "terroir",
+   "place": "Yucatán (DOP)",
+   "refCity": "Mérida (MX)",
+   "zone": 12
+  },
+  {
+   "slug": "habanero-chocolate",
+   "confidence": "terroir",
+   "place": "Yucatán, Caraïbes",
+   "refCity": "Mérida (MX)",
+   "zone": 12
+  },
+  {
+   "slug": "pequin",
+   "confidence": "terroir",
+   "place": "Nord-Est mexicain, Sonora (chiltepín sauvage)",
+   "refCity": "Hermosillo",
+   "zone": 13
+  },
+  {
+   "slug": "anaheim",
+   "confidence": "terroir",
+   "place": "Anaheim, Californie (1894, Emilio Ortega, depuis le Nouveau-Mexique)",
+   "refCity": "Los Angeles",
+   "zone": 1
+  },
+  {
+   "slug": "santa-fe-grande",
+   "confidence": "terroir",
+   "place": "Californie (Petoseed)",
+   "refCity": "Fresno",
+   "zone": 13
+  },
+  {
+   "slug": "cascabella",
+   "confidence": "terroir",
+   "place": "Californie",
+   "refCity": "Fresno",
+   "zone": 13
+  },
+  {
+   "slug": "fish-pepper",
+   "confidence": "terroir",
+   "place": "Baltimore, Chesapeake (Arche du goût)",
+   "refCity": "Baltimore",
+   "zone": 2
+  },
+  {
+   "slug": "datil",
+   "confidence": "terroir",
+   "place": "St. Augustine, Floride",
+   "refCity": "Jacksonville",
+   "zone": 12
+  },
+  {
+   "slug": "tabasco",
+   "confidence": "terroir",
+   "place": "Avery Island, Louisiane",
+   "refCity": "Baton Rouge",
+   "zone": 12
+  },
+  {
+   "slug": "rooster-spur",
+   "confidence": "terroir",
+   "place": "Mississippi",
+   "refCity": "Baton Rouge",
+   "zone": 12
+  },
+  {
+   "slug": "cubanelle",
+   "confidence": "terroir",
+   "place": "Cuba, Italie",
+   "refCity": "La Havane",
+   "zone": 11
+  },
+  {
+   "slug": "aji-cachucha",
+   "confidence": "terroir",
+   "place": "Cuba",
+   "refCity": "La Havane",
+   "zone": 11
+  },
+  {
+   "slug": "aji-dulce",
+   "confidence": "terroir",
+   "place": "Venezuela",
+   "refCity": "Caracas",
+   "zone": 14
+  },
+  {
+   "slug": "aji-dulce-amarillo",
+   "confidence": "terroir",
+   "place": "Venezuela",
+   "refCity": "Caracas",
+   "zone": 14
+  },
+  {
+   "slug": "aji-margariteno",
+   "confidence": "terroir",
+   "place": "île de Margarita, Venezuela",
+   "refCity": "Maracaibo",
+   "zone": 11,
+   "note": "IGP du 27 août 2026 (SAPI)"
+  },
+  {
+   "slug": "scotch-bonnet",
+   "confidence": "terroir",
+   "breederId": "cardi-uwi",
+   "place": "Jamaïque",
+   "refCity": "Kingston",
+   "zone": 11
+  },
+  {
+   "slug": "jamaican-bell",
+   "confidence": "terroir",
+   "place": "Jamaïque",
+   "refCity": "Kingston",
+   "zone": 11
+  },
+  {
+   "slug": "trinidad-perfume",
+   "confidence": "terroir",
+   "place": "Trinité",
+   "refCity": "Port of Spain",
+   "zone": 11
+  },
+  {
+   "slug": "bahamian-goat",
+   "confidence": "terroir",
+   "place": "Bahamas",
+   "refCity": "Nassau",
+   "zone": 11
+  },
+  {
+   "slug": "piment-vegetarien",
+   "confidence": "terroir",
+   "place": "Antilles françaises",
+   "refCity": "Bridgetown",
+   "zone": 11
+  },
+  {
+   "slug": "achard",
+   "confidence": "terroir",
+   "place": "La Réunion",
+   "refCity": "Saint-Denis (Réunion)",
+   "zone": 11
+  },
+  {
+   "slug": "malawi-birds-eye",
+   "confidence": "terroir",
+   "place": "Malawi",
+   "refCity": "Lilongwe",
+   "zone": 14
+  },
+  {
+   "slug": "peppadew",
+   "confidence": "terroir",
+   "place": "Malawi → Limpopo (Peppadew)",
+   "refCity": "Lilongwe",
+   "zone": 14
+  },
+  {
+   "slug": "aji-charapita",
+   "confidence": "terroir",
+   "place": "Amazonie péruvienne",
+   "refCity": "Iquitos",
+   "zone": 11
+  },
+  {
+   "slug": "aji-amarillo",
+   "confidence": "terroir",
+   "breederId": "inia-peru",
+   "place": "côte péruvienne",
+   "refCity": "Lima",
+   "zone": 14
+  },
+  {
+   "slug": "aji-panca",
+   "confidence": "terroir",
+   "place": "côte péruvienne",
+   "refCity": "Lima",
+   "zone": 14
+  },
+  {
+   "slug": "aji-limo",
+   "confidence": "terroir",
+   "place": "côte nord du Pérou",
+   "refCity": "Trujillo (PE)",
+   "zone": 14
+  },
+  {
+   "slug": "aji-mochero",
+   "confidence": "terroir",
+   "place": "Moche, La Libertad",
+   "refCity": "Trujillo (PE)",
+   "zone": 14
+  },
+  {
+   "slug": "aji-norteno",
+   "confidence": "terroir",
+   "place": "nord du Pérou",
+   "refCity": "Piura",
+   "zone": 13
+  },
+  {
+   "slug": "aji-ayuyo",
+   "confidence": "terroir",
+   "place": "Pérou",
+   "refCity": "Lima",
+   "zone": 14
+  },
+  {
+   "slug": "lemon-drop-aji-limon",
+   "confidence": "terroir",
+   "place": "Pérou",
+   "refCity": "Lima",
+   "zone": 14
+  },
+  {
+   "slug": "inca-red-drop",
+   "confidence": "terroir",
+   "place": "Pérou",
+   "refCity": "Lima",
+   "zone": 14
+  },
+  {
+   "slug": "rocoto",
+   "confidence": "terroir",
+   "breederId": "inia-peru",
+   "place": "Andes (Cusco, Arequipa)",
+   "refCity": "Arequipa",
+   "zone": 14,
+   "note": "famille rocoto (rocoto-peru, rocoto-manzano, rocoto-de-seda, rocoto-montufar, rocoto-san-isidro…) : même selectedAt sauf les sélections européennes (rocoto-turbo-pube, rocoto-vasco-strain, rocoto-canario : à documenter)"
+  },
+  {
+   "slug": "aji-cajamarca",
+   "confidence": "terroir",
+   "place": "Cajamarca, 2 750 m",
+   "refCity": "Huancayo",
+   "zone": 14
+  },
+  {
+   "slug": "criolla-sella",
+   "confidence": "terroir",
+   "place": "Bolivie",
+   "refCity": "Sucre",
+   "zone": 14
+  },
+  {
+   "slug": "bolivian-rainbow",
+   "confidence": "terroir",
+   "place": "Bolivie",
+   "refCity": "Cochabamba",
+   "zone": 14
+  },
+  {
+   "slug": "ecuador-purple",
+   "confidence": "terroir",
+   "place": "Équateur",
+   "refCity": "Quito",
+   "zone": 14
+  },
+  {
+   "slug": "aji-cristal",
+   "confidence": "terroir",
+   "place": "Chili central",
+   "refCity": "Santiago",
+   "zone": 4
+  },
+  {
+   "slug": "aconcagua",
+   "confidence": "terroir",
+   "place": "Argentine (nom du sommet ; région non documentée)",
+   "refCity": "Mendoza",
+   "zone": 2,
+   "note": "origine argentine annoncée par les catalogues, région non sourcée"
+  },
+  {
+   "slug": "cumari-do-para",
+   "confidence": "terroir",
+   "place": "Pará",
+   "refCity": "Belém",
+   "zone": 11
+  },
+  {
+   "slug": "biquinho",
+   "confidence": "breeder",
+   "breederId": "embrapa",
+   "refCity": "Brasília",
+   "zone": 14,
+   "note": "BRS Moema"
+  },
+  {
+   "slug": "brs-mari",
+   "confidence": "breeder",
+   "breederId": "embrapa",
+   "refCity": "Brasília",
+   "zone": 14
+  },
+  {
+   "slug": "dedo-de-mocha",
+   "confidence": "terroir",
+   "place": "Sud du Brésil",
+   "refCity": "Porto Alegre",
+   "zone": 2
+  },
+  {
+   "slug": "aji-minas-gerais",
+   "confidence": "terroir",
+   "place": "Minas Gerais",
+   "refCity": "Belo Horizonte",
+   "zone": 14
+  },
+  {
+   "slug": "trepadeira-werner",
+   "confidence": "terroir",
+   "place": "Brésil (Werner Mathi)",
+   "refCity": "Belo Horizonte",
+   "zone": 14,
+   "note": "origine brésilienne confirmée par les dossiers de sources, région non précisée"
+  },
+  {
+   "slug": "uba-tuba",
+   "confidence": "terroir",
+   "place": "Ubatuba, São Paulo",
+   "refCity": "São Paulo",
+   "zone": 14
+  },
+  {
+   "slug": "chupetinho",
+   "confidence": "terroir",
+   "place": "Minas Gerais, Brésil",
+   "refCity": "Belo Horizonte",
+   "zone": 14,
+   "note": "catalogue Tummelsta : « from Minas Gerais »"
+  },
+  {
+   "slug": "bishops-crown",
+   "confidence": "terroir",
+   "place": "Barbade, Brésil",
+   "refCity": "Bridgetown",
+   "zone": 11
+  },
+  {
+   "slug": "westlandia",
+   "confidence": "unknown",
+   "place": "Westland, Pays-Bas (ornemental)",
+   "refCity": "Rotterdam",
+   "zone": 5,
+   "note": "nom évoquant le Westland néerlandais, déduction non sourcée"
+  },
+  {
+   "slug": "apache-f1",
+   "confidence": "unknown",
+   "note": "au catalogue Floranova 2024-25 selon les extraits de recherche (non ouvert) : probablement Norfolk, à confirmer"
+  },
+  {
+   "slug": "cayennetta-f1",
+   "confidence": "breeder",
+   "breederId": "floranova",
+   "refCity": "Norwich",
+   "zone": 5,
+   "environment": "greenhouse",
+   "note": "Floranova, Norfolk (AAS 2012) — F1 dont le lieu de sélection est connu"
+  },
+  {
+   "slug": "inferno",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "quickfire",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "jalapeno-pot-a-peno",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "super-chilli",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "aji-rico-f1",
+   "confidence": "unknown",
+   "note": "PanAmerican Seed (Elburn, IL) : siège connu, lieu de sélection non public"
+  },
+  {
+   "slug": "mad-hatter-f1",
+   "confidence": "unknown",
+   "note": "PanAmerican Seed (Elburn, IL) : siège connu, lieu de sélection non public"
+  },
+  {
+   "slug": "cherry-bomb",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "basket-of-fire",
+   "confidence": "breeder",
+   "breederId": "floranova",
+   "refCity": "Norwich",
+   "zone": 5,
+   "environment": "greenhouse",
+   "note": "Floranova / Vegetalis (Greenhouse Grower 2011)"
+  },
+  {
+   "slug": "prairie-fire",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "demon-red",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "koral",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "aji-omnicolor",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "psychedelic-black-pearl",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "siberian-indoor-pepper",
+   "confidence": "unknown",
+   "note": "nom commercial, origine non documentée"
+  },
+  {
+   "slug": "thai-hot-compact",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "cayenne",
+   "confidence": "unknown",
+   "note": "nom générique, pas un terroir"
+  },
+  {
+   "slug": "cayenne-gold",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "purple-tiger",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "ring-of-fire",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "riot",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "stumpy",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "heat-n-neat",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "jasmina-white",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "chinese-pot-chilli",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "hot-portugal",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "guindilla-amarilla",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "black-hungarian",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "tangerine-dream",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "apple-crisp",
+   "confidence": "breeder",
+   "breederId": "sea-spring",
+   "refCity": "Weymouth",
+   "zone": 5,
+   "environment": "tunnel",
+   "note": "à confirmer : catalogue Sea Spring"
+  },
+  {
+   "slug": "aji-delight",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "aji-golden",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "aji-lemon-horn",
+   "confidence": "unknown",
+   "note": "aucune source : probable artefact des fiches brouillon, à retirer"
+  },
+  {
+   "slug": "aji-mango",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "aji-pineapple",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "aji-russian-yellow",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "blondie",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "champion",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "jamy",
+   "confidence": "unknown",
+   "note": "aucune source : probable artefact des fiches brouillon, à retirer"
+  },
+  {
+   "slug": "starfish",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "madre-vieja",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "peron",
+   "confidence": "unknown",
+   "note": "aucune source : probable artefact des fiches brouillon, à retirer"
+  },
+  {
+   "slug": "apricot-apple",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "aji-habanero",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "aji-jobito",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "bico-roxa",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "habanero-mellow",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "rocotillo",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "aji-monagre",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "fatalii",
+   "confidence": "terroir",
+   "place": "Afrique centrale (Wikipédia : « thought to have developed in Central Africa »)",
+   "refCity": "Bangui",
+   "zone": 11,
+   "note": "origine régionale seulement ; a donné son nom au semencier finlandais"
+  },
+  {
+   "slug": "aji-calabaza",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "citron",
+   "confidence": "unknown"
+  },
+  {
+   "slug": "san-felipe",
+   "confidence": "terroir",
+   "place": "San Felipe Pueblo, Rio Grande, Nouveau-Mexique",
+   "refCity": "Santa Fe",
+   "zone": 7,
+   "note": "landrace NMSU CR-679"
+  }
+ ]
+}

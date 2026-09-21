@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { climateNormalsSchema, referenceCitySchema } from '../schemas/refs';
+import { breedersGeographySchema, climateNormalsSchema, referenceCitySchema, varietySelectedAtFileSchema } from '../schemas/refs';
+import { loadRefs } from '../src/node';
 
 function load(path: string) {
   return JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8')) as unknown;
@@ -27,5 +28,51 @@ describe('refs/climate', () => {
     const de = climateNormalsSchema.parse(load('../refs/climate/de.json'));
     expect(de.cities.length).toBeGreaterThan(0);
     expect(de.cities).toHaveLength(normalsCount('de'));
+  });
+});
+
+// Incohérences connues des données (à vider au fil des corrections) : aucune au 2026-09-22.
+const KNOWN_MISSING_BREEDERS: string[] = [];
+const KNOWN_MISSING_CITIES: string[] = [];
+
+describe('refs sélectionneurs', () => {
+  const breeders = breedersGeographySchema.parse(load('../refs/breeders-geography.json'));
+  const selectedAt = varietySelectedAtFileSchema.parse(load('../refs/variety-selected-at.json'));
+  const cityNames = new Set(referenceCitySchema.array().parse(load('../refs/climate/cities.json')).map((c) => c.name));
+  it('breeders-geography : 39 obtenteurs, ids uniques, les six environnements décrits', () => {
+    expect(breeders.breeders.length).toBeGreaterThanOrEqual(39);
+    expect(new Set(breeders.breeders.map((b) => b.id)).size).toBe(breeders.breeders.length);
+    expect(Object.keys(breeders._environments).sort()).toEqual(['field', 'greenhouse', 'indoor', 'mixed', 'tunnel', 'unknown']);
+  });
+  it('variety-selected-at : slugs uniques ; « breeder » a un breederId, « terroir » une ville et une zone', () => {
+    const e = selectedAt.entries;
+    expect(new Set(e.map((x) => x.slug)).size).toBe(e.length);
+    for (const x of e) {
+      if (x.confidence === 'breeder') expect(x.breederId, x.slug).toBeDefined();
+      if (x.confidence === 'terroir') { expect(x.refCity, x.slug).toBeDefined(); expect(x.zone, x.slug).toBeDefined(); }
+    }
+  });
+  it('chaque breederId de variety-selected-at existe dans breeders-geography', () => {
+    const ids = new Set(breeders.breeders.map((b) => b.id));
+    const missing = selectedAt.entries.filter((x) => x.breederId !== undefined && !ids.has(x.breederId)).map((x) => `${x.slug} -> ${x.breederId}`);
+    expect(missing).toEqual(KNOWN_MISSING_BREEDERS);
+  });
+  it('chaque refCity des deux fichiers existe dans cities.json', () => {
+    const missing = [
+      ...breeders.breeders.filter((b) => !cityNames.has(b.refCity)).map((b) => `breeder ${b.id} -> ${b.refCity}`),
+      ...selectedAt.entries.filter((x) => x.refCity !== undefined && !cityNames.has(x.refCity)).map((x) => `${x.slug} -> ${x.refCity}`),
+    ];
+    expect(missing).toEqual(KNOWN_MISSING_CITIES);
+  });
+  it('la zone d’une entrée « breeder » est celle de son obtenteur', () => {
+    const byId = new Map(breeders.breeders.map((b) => [b.id, b]));
+    const off = selectedAt.entries.filter((x) => x.breederId !== undefined && x.zone !== undefined && byId.get(x.breederId)?.zone !== x.zone).map((x) => x.slug);
+    expect(off).toEqual([]);
+  });
+  it('loadRefs() renvoie les trois référentiels typés', () => {
+    const refs = loadRefs();
+    expect(refs.breeders).toHaveLength(breeders.breeders.length);
+    expect(refs.selectedAt).toHaveLength(selectedAt.entries.length);
+    expect(refs.cities).toHaveLength(csvRows);
   });
 });

@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '@capi/content/node';
+import { loadContent, loadRefs } from '@capi/content/node';
 import { validateContent } from '../src/validate';
 
-const ok = { imageExists: () => true };
+const ok = { imageExists: () => true, refs: loadRefs() };
 describe('validateContent', () => {
   it('accepte le contenu de la tranche', () => {
     expect(validateContent(loadContent(), ok).errors).toEqual([]);
@@ -16,12 +16,21 @@ describe('validateContent', () => {
     const c = loadContent();
     const noManifest = { ...c, images: [] };
     expect(validateContent(noManifest, ok).errors.join('\n')).toMatch(/carolina-reaper\/hero\.webp.*manifeste/);
-    expect(validateContent(c, { imageExists: () => false }).errors.join('\n')).toMatch(/fichier/);
+    expect(validateContent(c, { ...ok, imageExists: () => false }).errors.join('\n')).toMatch(/fichier/);
   });
   it('signale deux entrées de manifeste pour le même chemin', () => {
     const c = loadContent();
     const doubled = { ...c, images: [...c.images, { ...c.images[0]! }] };
     expect(validateContent(doubled, ok).errors.join('\n')).toMatch(new RegExp(`${c.images[0]!.path}.*double`));
+  });
+  it('signale un selectedAt.breederId absent de refs/breeders-geography.json en avertissement', () => {
+    const c = loadContent();
+    const v = c.varieties.find((x) => x.identity.selectedAt?.breederId !== undefined)!;
+    expect(validateContent(c, ok).warnings.some((w) => w.includes('breederId'))).toBe(false);   // puckerbutt existe
+    const broken = { ...c, varieties: [{ ...v, identity: { ...v.identity, selectedAt: { ...v.identity.selectedAt!, breederId: 'obtenteur-inconnu' } } }] };
+    const r = validateContent(broken, ok);
+    expect(r.warnings.join('\n')).toMatch(new RegExp(`${v.id} : selectedAt.breederId obtenteur-inconnu`));
+    expect(r.errors).toEqual([]);
   });
   it('signale un related vers une fiche absente en avertissement, pas en erreur', () => {
     const c = loadContent();

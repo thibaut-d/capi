@@ -1737,7 +1737,8 @@ jolokia), College Station (Texas A&M) — 1 147 villes. Baton Rouge et College S
 Le seuil E2/E3 (1 250 GDD) coupait le premier marché de l'app à ± 100 GDD près sur des moyennes
 mensuelles Wikipédia. Recalcul sur les **données quotidiennes** de Météo-France (« Données
 climatologiques de base - quotidiennes », data.gouv.fr, Licence Ouverte 2.0 — réutilisation
-commerciale permise) par `scripts/meteofrance-normals.mjs` : une station par ville (la station
+commerciale permise) par `scripts/meteofrance-normals.mjs` (depuis le 2026-09-22 : `tools/refs`,
+`pnpm --filter @capi/refs normals:fr`, voir la section du même jour) : une station par ville (la station
 synoptique ou la plus complète du nom), 1991-2020, GDD10 avril-octobre sommé jour par jour sur la
 moyenne quotidienne, jours de gel, dates moyennes de dernière gelée de printemps et de première
 gelée d'automne (TN ≤ 0 °C), jours sans gel. Résultats dans
@@ -1858,7 +1859,8 @@ appliquer), Briançon (Le Monêtier, 1 459 m, à 13 km : +0,8 °C), Périgueux (
 ## Normales quotidiennes DWD pour les 52 villes allemandes (2026-09-19)
 
 Même exercice pour l'Allemagne avec les observations quotidiennes du DWD (opendata.dwd.de,
-`climate/daily/kl/historical`, CC BY 4.0 / GeoNutzV) par `scripts/dwd-normals.mjs` : station
+`climate/daily/kl/historical`, CC BY 4.0 / GeoNutzV) par `scripts/dwd-normals.mjs` (depuis le
+2026-09-22 : `tools/refs`, `pnpm --filter @capi/refs normals:de`) : station
 nommée ou la plus proche couvrant 1991-2020 dans un rayon de 30 km. Résultats dans
 [climate-normals-de.json](climate-normals-de.json) ; CSV mis à jour (gel mesuré, GDD quotidien,
 station) ; Mayence, Siegen et List (Sylt), sans tableau Wikipédia, entrent dans l'inventaire
@@ -1942,3 +1944,33 @@ Constance sert de référence au Bodensee).
    Bretagne, la lumière en moins.
 5. **Même écart quotidien / mensuel qu'en France** (+7 à +12 % ici, le printemps allemand étant
    plus contrasté) : les seuils restent calibrés en mensuel.
+
+
+## Pipelines de normales portés dans `tools/refs` (2026-09-22)
+
+Les deux scripts historiques (`scripts/meteofrance-normals.mjs`, `scripts/dwd-normals.mjs` et leur
+cœur `scripts/lib/climate-normals.mjs`) sont retirés ; leur comportement vit désormais, testé, dans
+`tools/refs/src/climate/` : `normals.ts` (cœur pur, sans E/S), `sources/meteofrance.ts` et
+`sources/dwd.ts` (lecture des fichiers, choix de la station), `normals-cli.ts` (`pnpm --filter
+@capi/refs normals:fr|normals:de`, listes de villes dans `tools/refs/data/normals-cities-*.json`).
+Les listes de villes sont reconstituées depuis les sorties du 2026-09-19 : FR = département +
+nom exact de la station ; DE = nom exact de la station + coordonnées de la **ville** selon GeoNames
+(`cities15000.txt`, CC BY 4.0 ; List (Sylt) dans `cities500.txt`).
+
+Preuve d'équivalence, régénération complète des deux pays sur les caches locaux : **toutes les
+valeurs numériques sont identiques** (DE : 3 829 valeurs sur 51 villes ; FR : 5 779 valeurs sur
+76 villes). Deux écarts, expliqués et assumés :
+
+1. **DE, `distanceKm`** : 14 villes bougent de ± 1-2 km (les coordonnées GeoNames diffèrent
+   légèrement de celles saisies le 2026-09-19 ; List (Sylt) 0 → 2 km, la ville n'était pas
+   distinguée de sa station). Aucune station ne change.
+2. **FR, dates de gelées** : l'ancien script français tronquait le jour moyen de l'année
+   (`Date.UTC` avec un jour fractionnaire) alors que le cœur partagé — déjà utilisé pour
+   l'Allemagne — l'arrondit. 80 dates sur 152 avancent d'**exactement un jour** (Nice : première
+   gelée 24 → 25 déc. ; Bordeaux : 6 → 7 mars et 25 → 26 nov.). `frostFreeDays`, calculé sur les
+   moyennes non arrondies, ne bouge pas. Le CSV suit (`derniere_gelee_moyenne`,
+   `premiere_gelee_moyenne` de 60 villes françaises) ; les tableaux des deux sections du
+   2026-09-19 ci-dessus gardent les dates tronquées de l'époque. La clé `rrAprSep` du fichier
+   français devient `rrWarmHalf` (même somme avril-septembre, nom valable dans les deux
+   hémisphères), comme en Allemagne.
+

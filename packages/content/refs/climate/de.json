@@ -1,6 +1,6 @@
 {
- "_about": "Normales 1991-2020 des villes allemandes de référence, calculées sur les observations quotidiennes du DWD (opendata.dwd.de, climate/daily/kl/historical, CC BY 4.0 / GeoNutzV, mention « Deutscher Wetterdienst ») par scripts/dwd-normals.mjs — mêmes grandeurs que climate-normals-fr.json. Coblence et Friedrichshafen : pas de station de température couvrant 1991-2020 à moins de 35 km (Friedrichshafen 01490 ne mesure que le vent) ; Friedrichshafen → Constance.",
- "generated": "2026-09-19",
+ "_about": "Normales 1991-2020 des villes allemandes de référence, calculées sur les observations quotidiennes du DWD (opendata.dwd.de, climate/daily/kl/historical, CC BY 4.0 / GeoNutzV, mention « Deutscher Wetterdienst ») par tools/refs (src/climate/normals-cli.ts de, liste data/normals-cities-de.json) — mêmes grandeurs que climate-normals-fr.json. Coblence et Friedrichshafen : pas de station de température couvrant 1991-2020 à moins de 35 km (Friedrichshafen 01490 ne mesure que le vent) ; Friedrichshafen → Constance.",
+ "generated": "2026-09-21",
  "cities": [
   {
    "name": "Francfort",
@@ -720,8 +720,8 @@
    "rrYear": 655,
    "rrWarmHalf": 390,
    "dryMonths": 0,
-   "distanceKm": 6,
-   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Stuttgart (Schnarrenberg) 04928 à 6 km, 30 années complètes 1991-2020"
+   "distanceKm": 5,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Stuttgart (Schnarrenberg) 04928 à 5 km, 30 années complètes 1991-2020"
   },
   {
    "name": "Leipzig",
@@ -1132,8 +1132,8 @@
    "rrYear": 878,
    "rrWarmHalf": 509,
    "dryMonths": 0,
-   "distanceKm": 4,
-   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Freiburg 01443 à 4 km, 30 années complètes 1991-2020"
+   "distanceKm": 3,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Freiburg 01443 à 3 km, 30 années complètes 1991-2020"
   },
   {
    "name": "Augsbourg",
@@ -1338,8 +1338,8 @@
    "rrYear": 670,
    "rrWarmHalf": 354,
    "dryMonths": 0,
-   "distanceKm": 4,
-   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Bremen 00691 à 4 km, 30 années complètes 1991-2020"
+   "distanceKm": 3,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Bremen 00691 à 3 km, 30 années complètes 1991-2020"
   },
   {
    "name": "Münster",
@@ -1957,8 +1957,8 @@
    "rrYear": 515,
    "rrWarmHalf": 299,
    "dryMonths": 2,
-   "distanceKm": 4,
-   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Magdeburg 03126 à 4 km, 30 années complètes 1991-2020"
+   "distanceKm": 5,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Magdeburg 03126 à 5 km, 30 années complètes 1991-2020"
   },
   {
    "name": "Erfurt",
@@ -2369,8 +2369,8 @@
    "rrYear": 861,
    "rrWarmHalf": 400,
    "dryMonths": 0,
-   "distanceKm": 9,
-   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Saarbrücken-Ensheim 04336 à 9 km, 30 années complètes 1991-2020"
+   "distanceKm": 7,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Saarbrücken-Ensheim 04336 à 7 km, 30 années complètes 1991-2020"
   },
   {
    "name": "Bielefeld",
@@ -2472,8 +2472,8 @@
    "rrYear": 803,
    "rrWarmHalf": 402,
    "dryMonths": 0,
-   "distanceKm": 18,
-   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Salzuflen, Bad 04371 à 18 km, 30 années complètes 1991-2020"
+   "distanceKm": 17,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Salzuflen, Bad 04371 à 17 km, 30 années complètes 1991-2020"
   },
   {
    "name": "Düsseldorf",
@@ -2575,8 +2575,8 @@
    "rrYear": 751,
    "rrWarmHalf": 384,
    "dryMonths": 0,
-   "distanceKm": 7,
-   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Düsseldorf 01078 à 7 km, 30 années complètes 1991-2020"
+   "distanceKm": 8,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Düsseldorf 01078 à 8 km, 30 années complètes 1991-2020"
   },
   {
    "name": "Kempten",
@@ -2884,8 +2884,8 @@
    "rrYear": 776,
    "rrWarmHalf": 450,
    "dryMonths": 0,
-   "distanceKm": 29,
-   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Aldersbach-Kramersepp 00073 à 29 km, 30 années complètes 1991-2020"
+   "distanceKm": 28,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Aldersbach-Kramersepp 00073 à 28 km, 30 années complètes 1991-2020"
   },
   {
    "name": "Bayreuth",
@@ -3399,9 +3399,9 @@
    "rrYear": 641,
    "rrWarmHalf": 355,
    "dryMonths": 0,
-   "distanceKm": 14,
-   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Mannheim 05906 à 14 km, 30 années complètes 1991-2020",
-   "note": "station Mannheim à 14 km"
+   "distanceKm": 15,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Mannheim 05906 à 15 km, 30 années complètes 1991-2020",
+   "note": "station Mannheim à 15 km"
   },
   {
    "name": "Trèves",
@@ -3503,8 +3503,8 @@
    "rrYear": 745,
    "rrWarmHalf": 372,
    "dryMonths": 0,
-   "distanceKm": 1,
-   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Trier-Petrisberg 05100 à 1 km, 30 années complètes 1991-2020"
+   "distanceKm": 2,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Trier-Petrisberg 05100 à 2 km, 30 années complètes 1991-2020"
   },
   {
    "name": "Aix-la-Chapelle",
@@ -3812,8 +3812,8 @@
    "rrYear": 767,
    "rrWarmHalf": 396,
    "dryMonths": 0,
-   "distanceKm": 22,
-   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Friesoythe-Altenoythe 01503 à 22 km, 24 années complètes 1991-2020"
+   "distanceKm": 23,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Friesoythe-Altenoythe 01503 à 23 km, 24 années complètes 1991-2020"
   },
   {
    "name": "Lunebourg",
@@ -4327,8 +4327,8 @@
    "rrYear": 733,
    "rrWarmHalf": 428,
    "dryMonths": 0,
-   "distanceKm": 5,
-   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Chemnitz 00853 à 5 km, 30 années complètes 1991-2020"
+   "distanceKm": 6,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Chemnitz 00853 à 6 km, 30 années complètes 1991-2020"
   },
   {
    "name": "Halle",
@@ -4739,8 +4739,8 @@
    "rrYear": 1548,
    "rrWarmHalf": 634,
    "dryMonths": 0,
-   "distanceKm": 1,
-   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Freudenstadt 01468 à 1 km, 30 années complètes 1991-2020"
+   "distanceKm": 2,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station Freudenstadt 01468 à 2 km, 30 années complètes 1991-2020"
   },
   {
    "name": "Mayence",
@@ -5048,8 +5048,8 @@
    "rrYear": 693,
    "rrWarmHalf": 346,
    "dryMonths": 0,
-   "distanceKm": 0,
-   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station List auf Sylt 03032 à 0 km, 30 années complètes 1991-2020"
+   "distanceKm": 2,
+   "source": "DWD, tägliche Klimadaten (opendata.dwd.de, CC BY 4.0), Station List auf Sylt 03032 à 2 km, 30 années complètes 1991-2020"
   },
   {
    "name": "Dortmund",

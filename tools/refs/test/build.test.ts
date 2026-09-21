@@ -3,7 +3,8 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { num, run, type ClimatePaths } from '../src/climate/build';
+import { breedersGeographySchema, climateNormalsSchema, varietySelectedAtFileSchema } from '@capi/content/schemas';
+import { num, run, type RefsPaths } from '../src/climate/build';
 
 describe('num', () => {
   it('case vide -> null', () => { expect(num('')).toBeNull(); });
@@ -19,32 +20,45 @@ const CSV = [
   '',
 ].join('\r\n');
 const normals = (name: string) => JSON.stringify({ _about: `normales ${name}`, generated: '2026-09-21', cities: [{ name: 'Ville', missing: true }] }, null, 1) + '\n';
+const breeder = { id: 'puckerbutt', name: 'PuckerButt', type: 'breeder', place: 'Fort Mill', refCity: 'Rock Hill', zone: 2, environment: 'mixed', varieties: ['carolina-reaper'], verified: '2026-09-19', source: 'https://example.org' };
+const environments = { field: 'plein champ', tunnel: 'tunnel', greenhouse: 'serre', indoor: 'intérieur', mixed: 'plusieurs', unknown: 'non documenté' };
+const breeders = JSON.stringify({ _about: 'obtenteurs', _environments: environments, breeders: [breeder] }, null, 1) + '\n';
+const selectedAt = JSON.stringify({ _about: 'lieux', entries: [{ slug: 'carolina-reaper', confidence: 'breeder', breederId: 'puckerbutt', refCity: 'Rock Hill', zone: 2 }, { slug: 'x', confidence: 'unknown' }] }, null, 1) + '\n';
 
-describe('run : tout refs/climate', () => {
+describe('run : tout refs/', () => {
   let dir: string;
-  let paths: ClimatePaths;
+  let paths: RefsPaths;
   beforeEach(() => {
     dir = mkdtempSync(join(tmpdir(), 'capi-refs-'));
     const u = (f: string) => pathToFileURL(join(dir, f));
     writeFileSync(join(dir, 'cities.csv'), CSV);
     writeFileSync(join(dir, 'normals-fr.json'), normals('fr'));
     writeFileSync(join(dir, 'normals-de.json'), normals('de'));
+    writeFileSync(join(dir, 'breeders-geography.json'), breeders);
+    writeFileSync(join(dir, 'variety-selected-at.json'), selectedAt);
     paths = {
       cities: { src: u('cities.csv'), out: u('cities.json') },
-      normals: [{ name: 'fr', src: u('normals-fr.json'), out: u('fr.json') }, { name: 'de', src: u('normals-de.json'), out: u('de.json') }],
+      copies: [
+        { label: 'climate/fr.json', src: u('normals-fr.json'), out: u('fr.json'), schema: climateNormalsSchema },
+        { label: 'climate/de.json', src: u('normals-de.json'), out: u('de.json'), schema: climateNormalsSchema },
+        { label: 'breeders-geography.json', src: u('breeders-geography.json'), out: u('out-breeders.json'), schema: breedersGeographySchema },
+        { label: 'variety-selected-at.json', src: u('variety-selected-at.json'), out: u('out-selected-at.json'), schema: varietySelectedAtFileSchema },
+      ],
     };
     vi.spyOn(console, 'log').mockImplementation(() => {});
     vi.spyOn(console, 'error').mockImplementation(() => {});
   });
   afterEach(() => { vi.restoreAllMocks(); rmSync(dir, { recursive: true, force: true }); });
 
-  it('écrit cities.json, fr.json et de.json, puis --check passe', () => {
+  it('écrit cities.json, les normales et les référentiels sélectionneurs, puis --check passe', () => {
     expect(run(false, paths)).toBe(0);
     const cities = JSON.parse(readFileSync(join(dir, 'cities.json'), 'utf8')) as { name: string; alt: number | null }[];
     expect(cities).toHaveLength(1);
     expect(cities[0]).toMatchObject({ name: 'Nice', alt: 4 });
     expect(readFileSync(join(dir, 'fr.json'), 'utf8')).toBe(normals('fr'));
     expect(readFileSync(join(dir, 'de.json'), 'utf8')).toBe(normals('de'));
+    expect(readFileSync(join(dir, 'out-breeders.json'), 'utf8')).toBe(breeders);
+    expect(readFileSync(join(dir, 'out-selected-at.json'), 'utf8')).toBe(selectedAt);
     expect(run(true, paths)).toBe(0);
   });
   it('--check échoue si une sortie manque ou diffère de sa source', () => {
@@ -52,10 +66,21 @@ describe('run : tout refs/climate', () => {
     expect(run(false, paths)).toBe(0);
     writeFileSync(join(dir, 'de.json'), normals('de').replace('Ville', 'Autre'));
     expect(run(true, paths)).toBe(1);
+    expect(run(false, paths)).toBe(0);
+    writeFileSync(join(dir, 'out-breeders.json'), breeders.replace('puckerbutt', 'autre'));
+    expect(run(true, paths)).toBe(1);
   });
   it('refuse des normales invalides : la sortie correspondante reste absente', () => {
     writeFileSync(join(dir, 'normals-fr.json'), JSON.stringify({ cities: [] }));
     expect(() => run(false, paths)).toThrow();
     expect(() => readFileSync(join(dir, 'fr.json'))).toThrow();
+  });
+  it('refuse un référentiel sélectionneurs invalide (clé inconnue, zone hors 1-14)', () => {
+    writeFileSync(join(dir, 'breeders-geography.json'), breeders.replace('"zone": 2', '"zone": 15'));
+    expect(() => run(false, paths)).toThrow(/zone/);
+    writeFileSync(join(dir, 'breeders-geography.json'), breeders);
+    writeFileSync(join(dir, 'variety-selected-at.json'), selectedAt.replace('"confidence": "unknown"', '"confidence": "unknown", "ville": "x"'));
+    expect(() => run(false, paths)).toThrow(/ville/);
+    expect(() => readFileSync(join(dir, 'out-selected-at.json'))).toThrow();
   });
 });

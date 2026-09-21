@@ -415,7 +415,7 @@ compte Cloudflare, `wrangler login`, `pnpm run deploy`, secret `CLOUDFLARE_API_T
 - [x] `/app` : `ErrorBoundary` (écran d'erreur spec § 10) ; repli `client:only` ; caches runtime bornés (60 entrées / 30 j) ; manifeste avec `id`/`description` ; Pagefind pré-caché réduit au chargeur (index en cache d'exécution) — 2026-09-22.
 - [ ] `/app` : `autoUpdate` recharge sans prévenir (ajouter `onNeedRefresh`).
 - [x] Outils : `pnpm build:tokens` (`--check` sur `dist/tokens.css`) dans le gate et la CI ; `playwright.config.ts`/`e2e/**` typés par `tsconfig.e2e.json` — 2026-09-22.
-- [ ] Outils : `classify.ts` porté mais inutilisé tant que les normales ne sont pas générées dans `tools/refs` (chantier 5, étape 7) ; capture Playwright sans référence Linux (`ignoreSnapshots` en CI).
+- [ ] Outils : `classify.ts` porté mais inutilisé (les normales sont générées dans `tools/refs` depuis le 2026-09-22 ; brancher le classement des villes sur `refs/climate/*.json` reste à faire) ; capture Playwright sans référence Linux (`ignoreSnapshots` en CI).
 - [ ] Déploiement : `CLOUDFLARE_ACCOUNT_ID` si le jeton voit plusieurs comptes ; pas de `_headers` (CSP) ; le job deploy reconstruit au lieu de réutiliser l'artefact du gate ; `@vite-pwa/astro` déclare astro ≤ 5 (fonctionne avec 7 — revérifier à la prochaine montée).
 - [x] Spec socle : « quinze features » en § 8 ; plus de budget « PWA » (§§ 2.2, 8.1, 9.4) ; composants `Page`/`ModeCard`/`FactCard` et `schemas/collection.ts` notés non construits dans SPEC.md — révision 5, 2026-09-22.
 - [ ] AGENTS.md § 2 : ajouter les lignes SPEC.md / CLAUDE.md / README.md / `docs/decisions/` (texte du propriétaire, §§ 1–5 gelés).
@@ -431,10 +431,10 @@ saisis ([chantiers 3 et 4](#chantier-3--scores-dérivés-des-preuves-le-goût-da
 
 **Étapes.**
 1. [x] Villes de référence : 1 150 villes classées (`scripts/climate-city-classify.mjs`, `-append.mjs`), [climate-reference-cities.csv](docs/content/climate-reference-cities.csv).
-2. [x] Normales quotidiennes France (Météo-France, Licence Ouverte 2.0) : `scripts/meteofrance-normals.mjs` → [climate-normals-fr.json](docs/content/climate-normals-fr.json), 76 villes.
-3. [x] Normales quotidiennes Allemagne (DWD, CC BY 4.0) : `scripts/dwd-normals.mjs` → [climate-normals-de.json](docs/content/climate-normals-de.json), 51 villes ; Berlin, Dresde, Stuttgart, Munich reclassés en zone 5.
+2. [x] Normales quotidiennes France (Météo-France, Licence Ouverte 2.0) : `tools/refs` (`pnpm --filter @capi/refs normals:fr`, ex-`scripts/meteofrance-normals.mjs`) → [climate-normals-fr.json](docs/content/climate-normals-fr.json), 76 villes.
+3. [x] Normales quotidiennes Allemagne (DWD, CC BY 4.0) : `tools/refs` (`pnpm --filter @capi/refs normals:de`, ex-`scripts/dwd-normals.mjs`) → [climate-normals-de.json](docs/content/climate-normals-de.json), 51 villes ; Berlin, Dresde, Stuttgart, Munich reclassés en zone 5.
 4. [ ] Royaume-Uni : séries mensuelles « historic station data » du Met Office (OGL) ou HadUK-Grid (compte CEDA) — trancher Leeds, Glasgow, Midlands.
 5. [ ] Canada : fichiers ECCC / AAFC (Licence du gouvernement ouvert) — trancher le Québec régional et les Prairies.
 6. [ ] Filet mondial : normales ERA5-Land / AgERA5 calculées hors ligne pour les villes sans source nationale ; jamais le raster embarqué.
-7. [ ] Migration de `scripts/` vers `tools/refs` (package.json, Vitest, `pnpm build:refs` qui échoue si la sortie diffère du commit) — avec le chantier 0, étape 3.
-8. [ ] Sorties dans `packages/content/refs/climate/` : `cities.json` (index léger des villes de référence, cases, modificateurs), `fr.json`, `de.json`… ; `variety-selected-at.json` et `breeders-geography.json` rejoignent `refs/`.
+7. [x] Migration de `scripts/` vers `tools/refs` : cœur `src/climate/normals.ts`, sources `sources/{meteofrance,dwd}.ts`, CLI `normals-cli.ts`, listes `data/normals-cities-{fr,de}.json` (DE géolocalisé par GeoNames), 43 tests ; équivalence prouvée sur les caches (valeurs identiques ; dates de gelées FR arrondies au lieu de tronquées, `rrAprSep` → `rrWarmHalf`, voir climate-reference-cities.md 2026-09-22) ; `scripts/*-normals.mjs` retirés — 2026-09-22.
+8. [x] Sorties dans `packages/content/refs/climate/` : `cities.json` (index léger des villes de référence, cases, modificateurs), `fr.json`, `de.json` ; `variety-selected-at.json` et `breeders-geography.json` dans `refs/` (schémas `breederSchema`, `varietySelectedAtSchema`, copie + `--check`, cohérence `breederId`/`refCity` testée, `loadRefs()`, avertissement `validate:content` sur un `breederId` inconnu) — 2026-09-22. Reste : UK, Canada, filet ERA5 (étapes 4-6).

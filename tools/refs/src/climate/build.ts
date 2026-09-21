@@ -1,17 +1,24 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { z } from 'zod';
-import { climateNormalsSchema, referenceCitySchema } from '@capi/content/schemas';
+import { breedersGeographySchema, climateNormalsSchema, referenceCitySchema, varietySelectedAtFileSchema } from '@capi/content/schemas';
 
-/** Sources (docs/content) et sorties (packages/content/refs/climate) du pipeline climat. */
-export type ClimatePaths = {
+/**
+ * Sources (docs/content) et sorties (packages/content/refs) du pipeline : cities.json est construit
+ * depuis le CSV ; les `copies` sont recopiées à l'octet près après validation par leur schéma.
+ */
+export type RefsPaths = {
   cities: { src: URL; out: URL };
-  normals: { name: 'fr' | 'de'; src: URL; out: URL }[];
+  copies: { label: string; src: URL; out: URL; schema: z.ZodType }[];
 };
 const DOCS = new URL('../../../../docs/content/', import.meta.url);
-const REFS = new URL('../../../../packages/content/refs/climate/', import.meta.url);
-export const DEFAULT_PATHS: ClimatePaths = {
-  cities: { src: new URL('climate-reference-cities.csv', DOCS), out: new URL('cities.json', REFS) },
-  normals: (['fr', 'de'] as const).map((name) => ({ name, src: new URL(`climate-normals-${name}.json`, DOCS), out: new URL(`${name}.json`, REFS) })),
+const REFS = new URL('../../../../packages/content/refs/', import.meta.url);
+export const DEFAULT_PATHS: RefsPaths = {
+  cities: { src: new URL('climate-reference-cities.csv', DOCS), out: new URL('climate/cities.json', REFS) },
+  copies: [
+    ...(['fr', 'de'] as const).map((name) => ({ label: `climate/${name}.json`, src: new URL(`climate-normals-${name}.json`, DOCS), out: new URL(`climate/${name}.json`, REFS), schema: climateNormalsSchema })),
+    { label: 'breeders-geography.json', src: new URL('breeders-geography.json', DOCS), out: new URL('breeders-geography.json', REFS), schema: breedersGeographySchema },
+    { label: 'variety-selected-at.json', src: new URL('variety-selected-at.json', DOCS), out: new URL('variety-selected-at.json', REFS), schema: varietySelectedAtFileSchema },
+  ],
 };
 
 function split(line: string): string[] {
@@ -51,10 +58,10 @@ export function buildCities(csv: URL = DEFAULT_PATHS.cities.src): string {
   return JSON.stringify(validated, null, 1) + '\n';
 }
 
-/** Normales {fr,de} : copie à l'octet près de docs/content, validée avant d'être écrite. */
-export function buildNormals(src: URL): string {
+/** Copie à l'octet près d'un JSON de docs/content, validé par son schéma avant d'être écrit. */
+export function buildCopy(src: URL, schema: z.ZodType): string {
   const text = readFileSync(src, 'utf8');
-  climateNormalsSchema.parse(JSON.parse(text));
+  schema.parse(JSON.parse(text));
   return text;
 }
 
@@ -62,7 +69,7 @@ function sync(label: string, out: URL, next: string, check: boolean): number {
   if (check) {
     let current = '';
     try { current = readFileSync(out, 'utf8'); } catch { /* absent : différent */ }
-    if (current !== next) { console.error(`refs/climate/${label} diffère de docs/content : lancer pnpm --filter @capi/refs run build`); return 1; }
+    if (current !== next) { console.error(`refs/${label} diffère de docs/content : lancer pnpm --filter @capi/refs run build`); return 1; }
     console.log(`${label} à jour`);
     return 0;
   }
@@ -71,11 +78,11 @@ function sync(label: string, out: URL, next: string, check: boolean): number {
   return 0;
 }
 
-/** Régénère (ou, avec `check`, compare) tout refs/climate : cities.json depuis le CSV, fr.json et de.json depuis les normales. */
-export function run(check: boolean, paths: ClimatePaths = DEFAULT_PATHS): number {
+/** Régénère (ou, avec `check`, compare) tout refs/ : cities.json depuis le CSV, puis chaque copie validée. */
+export function run(check: boolean, paths: RefsPaths = DEFAULT_PATHS): number {
   const results = [
-    sync('cities.json', paths.cities.out, buildCities(paths.cities.src), check),
-    ...paths.normals.map((n) => sync(`${n.name}.json`, n.out, buildNormals(n.src), check)),
+    sync('climate/cities.json', paths.cities.out, buildCities(paths.cities.src), check),
+    ...paths.copies.map((c) => sync(c.label, c.out, buildCopy(c.src, c.schema), check)),
   ];
   return results.some((r) => r !== 0) ? 1 : 0;
 }

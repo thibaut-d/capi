@@ -11,6 +11,7 @@ import { pathSchema } from '../schemas/path';
 import { glossarySchema } from '../schemas/glossary';
 import { imagesManifestSchema } from '../schemas/images';
 import { setupModelSchema } from '../schemas/setup-model';
+import { breedersGeographySchema, referenceCitySchema, varietySelectedAtFileSchema, type Breeder, type ReferenceCity, type VarietySelectedAt } from '../schemas/refs';
 import type { Content } from './index';
 
 const root = new URL('../', import.meta.url);
@@ -42,4 +43,18 @@ export function loadContent(): Content {
   cache = content; return content;
 }
 export const getVariety = (id: string): Variety | undefined => loadContent().varieties.find((v) => v.id === id);
-export type { Content };
+
+/** Référentiels de packages/content/refs (produits par tools/refs, jamais édités à la main), validés par leurs schémas. */
+export type Refs = { breeders: Breeder[]; selectedAt: VarietySelectedAt[]; cities: ReferenceCity[] };
+let refsCache: Refs | undefined;
+export function loadRefs(): Refs {
+  if (refsCache) return refsCache;
+  const read = (f: string): unknown => JSON.parse(readFileSync(new URL(`refs/${f}`, root), 'utf8'));
+  const refs: Refs = {
+    breeders: breedersGeographySchema.parse(read('breeders-geography.json')).breeders,
+    selectedAt: varietySelectedAtFileSchema.parse(read('variety-selected-at.json')).entries,
+    cities: z.array(referenceCitySchema).parse(read('climate/cities.json')),
+  };
+  refsCache = refs; return refs;
+}
+export type { Content, Breeder, ReferenceCity, VarietySelectedAt };

@@ -20,8 +20,8 @@ export const referenceCitySchema = z.object({
 export type ReferenceCity = z.infer<typeof referenceCitySchema>;
 
 // packages/content/refs/climate/{fr,de}.json — normales 1991-2020 par ville, copiées depuis
-// docs/content/climate-normals-{fr,de}.json (scripts/meteofrance-normals.mjs, scripts/dwd-normals.mjs
-// via scripts/lib/climate-normals.mjs::normals()).
+// docs/content/climate-normals-{fr,de}.json, produits par tools/refs (src/climate/normals-cli.ts :
+// sources Météo-France et DWD, cœur src/climate/normals.ts::normals()).
 const monthlyEntrySchema = z.object({
   tn: z.number().nullable(),
   tx: z.number().nullable(),
@@ -34,7 +34,7 @@ const climateCityMissingSchema = z.looseObject({
   missing: z.literal(true),
 });
 
-const climateCityNormalsSchema = z.object({
+export const climateCityNormalsSchema = z.object({
   name: z.string(),
   dept: z.string().optional(),
   station: z.string(),
@@ -67,6 +67,7 @@ const climateCityNormalsSchema = z.object({
   source: z.string(),
   note: z.string().optional(),
 });
+export type ClimateCityNormals = z.infer<typeof climateCityNormalsSchema>;
 
 const climateCitySchema = z.union([climateCityMissingSchema, climateCityNormalsSchema]);
 
@@ -76,3 +77,52 @@ export const climateNormalsSchema = z.object({
   cities: z.array(climateCitySchema),
 });
 export type ClimateNormals = z.infer<typeof climateNormalsSchema>;
+
+// packages/content/refs/breeders-geography.json — obtenteurs, semenciers et institutions avec le
+// lieu où ils sélectionnent (docs/content/breeders-geography.json, notes dans
+// breeders-geography-notes.md). `zone` = zone Capi 1-14 de la ville de référence `refCity`
+// (refs/climate/cities.json). Objets stricts : une clé inconnue est une erreur, pas du bruit.
+export const selectionEnvironment = z.enum(['field', 'tunnel', 'greenhouse', 'indoor', 'mixed', 'unknown']);
+export const breederType = z.enum(['breeder', 'breeder-seed', 'grower', 'seed', 'nursery', 'institution']);
+export const breederSchema = z.strictObject({
+  id: z.string(),
+  name: z.string(),
+  type: breederType,
+  place: z.string(),
+  refCity: z.string(),
+  zone: z.number().int().min(1).max(14),
+  environment: selectionEnvironment,
+  varieties: z.array(z.string()),
+  verified: z.string(),
+  source: z.string(),
+  note: z.string().optional(),
+});
+export type Breeder = z.infer<typeof breederSchema>;
+export const breedersGeographySchema = z.strictObject({
+  _about: z.string(),
+  _environments: z.record(selectionEnvironment, z.string()),
+  breeders: z.array(breederSchema),
+});
+export type BreedersGeography = z.infer<typeof breedersGeographySchema>;
+
+// packages/content/refs/variety-selected-at.json — pré-remplissage de identity.selectedAt par
+// slug (docs/content/variety-selected-at.json) : « breeder » renvoie à breeders-geography.json,
+// « terroir » à une ville de référence (zone obligatoire), « unknown » s'affiche « non documenté »
+// même si une déduction non sourcée est notée (place/refCity restent optionnels).
+export const selectionConfidence = z.enum(['breeder', 'terroir', 'unknown']);
+export const varietySelectedAtSchema = z.strictObject({
+  slug: z.string(),
+  confidence: selectionConfidence,
+  breederId: z.string().optional(),
+  place: z.string().optional(),
+  refCity: z.string().optional(),
+  zone: z.number().int().min(1).max(14).optional(),
+  environment: selectionEnvironment.optional(),
+  note: z.string().optional(),
+});
+export type VarietySelectedAt = z.infer<typeof varietySelectedAtSchema>;
+export const varietySelectedAtFileSchema = z.strictObject({
+  _about: z.string(),
+  entries: z.array(varietySelectedAtSchema),
+});
+export type VarietySelectedAtFile = z.infer<typeof varietySelectedAtFileSchema>;

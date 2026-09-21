@@ -1,0 +1,418 @@
+{
+ "_about": "Villes allemandes des normales (docs/content/climate-normals-de.json) : regex sur Stationsname de la station DWD retenue le 2026-09-19 (climate-reference-cities.md § Normales quotidiennes DWD) ; lat/lon/alt = la ville selon GeoNames (cities15000.txt, CC BY 4.0, https://download.geonames.org/export/dump/ ; alt = colonne dem ; List (Sylt), 2 600 habitants, vient de cities500.txt), correspondance par nom ASCII et pays DE, geonameId conservé. Servent à la distance ville-station (distanceKm) et au choix de la station sans regex (≤ 30 km, pénalité d'altitude).",
+ "_note": "Coblence et Friedrichshafen : pas de station de température couvrant 1991-2020 à moins de 35 km (Friedrichshafen 01490 ne mesure que le vent) ; Friedrichshafen → Constance.",
+ "cities": [
+  {
+   "name": "Francfort",
+   "station": "^Frankfurt/Main$",
+   "lat": 50.11552,
+   "lon": 8.68417,
+   "alt": 113,
+   "geonameId": 2925533
+  },
+  {
+   "name": "Munich",
+   "station": "^München-Stadt$",
+   "lat": 48.13743,
+   "lon": 11.57549,
+   "alt": 524,
+   "geonameId": 2867714
+  },
+  {
+   "name": "Berlin",
+   "station": "^Berlin-Tempelhof$",
+   "lat": 52.52437,
+   "lon": 13.41053,
+   "alt": 43,
+   "geonameId": 2950159
+  },
+  {
+   "name": "Hambourg",
+   "station": "^Hamburg-Fuhlsbüttel$",
+   "lat": 53.55073,
+   "lon": 9.99302,
+   "alt": 9,
+   "geonameId": 2911298
+  },
+  {
+   "name": "Cologne",
+   "station": "^Köln/Bonn$",
+   "lat": 50.93333,
+   "lon": 6.95,
+   "alt": 58,
+   "geonameId": 2886242
+  },
+  {
+   "name": "Dresde",
+   "station": "^Dresden-Klotzsche$",
+   "lat": 51.05089,
+   "lon": 13.73832,
+   "alt": 116,
+   "geonameId": 2935022
+  },
+  {
+   "name": "Stuttgart",
+   "station": "^Stuttgart \\(Schnarrenberg\\)$",
+   "lat": 48.78232,
+   "lon": 9.17702,
+   "alt": 252,
+   "geonameId": 2825297
+  },
+  {
+   "name": "Leipzig",
+   "station": "^Leipzig-Holzhausen$",
+   "lat": 51.33962,
+   "lon": 12.37129,
+   "alt": 116,
+   "geonameId": 2879139
+  },
+  {
+   "name": "Nuremberg",
+   "station": "^Nürnberg$",
+   "lat": 49.45421,
+   "lon": 11.07752,
+   "alt": 300,
+   "geonameId": 2861650
+  },
+  {
+   "name": "Hanovre",
+   "station": "^Hannover$",
+   "lat": 52.37052,
+   "lon": 9.73322,
+   "alt": 57,
+   "geonameId": 2910831
+  },
+  {
+   "name": "Fribourg-en-Brisgau",
+   "station": "^Freiburg$",
+   "lat": 47.9959,
+   "lon": 7.85222,
+   "alt": 279,
+   "geonameId": 2925177
+  },
+  {
+   "name": "Augsbourg",
+   "station": "^Augsburg$",
+   "lat": 48.37154,
+   "lon": 10.89851,
+   "alt": 489,
+   "geonameId": 2954172
+  },
+  {
+   "name": "Brême",
+   "station": "^Bremen$",
+   "lat": 53.07582,
+   "lon": 8.80717,
+   "alt": 17,
+   "geonameId": 2944388
+  },
+  {
+   "name": "Münster",
+   "station": "^Münster/Osnabrück$",
+   "lat": 51.96236,
+   "lon": 7.62571,
+   "alt": 64,
+   "geonameId": 2867543
+  },
+  {
+   "name": "Mannheim",
+   "station": "^Mannheim$",
+   "lat": 49.4891,
+   "lon": 8.46694,
+   "alt": 100,
+   "geonameId": 2873891
+  },
+  {
+   "name": "Karlsruhe",
+   "station": "^Waghäusel-Kirrlach$",
+   "lat": 49.00937,
+   "lon": 8.40444,
+   "alt": 118,
+   "geonameId": 2892794,
+   "note": "station Waghäusel-Kirrlach à 28 km (Karlsruhe fermée en 2008, Rheinstetten ouverte en 2008)"
+  },
+  {
+   "name": "Kiel",
+   "station": "^Kiel-Holtenau$",
+   "lat": 54.32133,
+   "lon": 10.13489,
+   "alt": 7,
+   "geonameId": 2891122
+  },
+  {
+   "name": "Rostock",
+   "station": "^Rostock-Warnemünde$",
+   "lat": 54.0887,
+   "lon": 12.14049,
+   "alt": 18,
+   "geonameId": 2844588
+  },
+  {
+   "name": "Magdebourg",
+   "station": "^Magdeburg$",
+   "lat": 52.13129,
+   "lon": 11.63189,
+   "alt": 47,
+   "geonameId": 2874545
+  },
+  {
+   "name": "Erfurt",
+   "station": "^Erfurt-Weimar$",
+   "lat": 50.97734,
+   "lon": 11.03536,
+   "alt": 194,
+   "geonameId": 2929670
+  },
+  {
+   "name": "Ratisbonne",
+   "station": "^Regensburg$",
+   "lat": 49.01513,
+   "lon": 12.10161,
+   "alt": 341,
+   "geonameId": 2849483
+  },
+  {
+   "name": "Wurtzbourg",
+   "station": "^Würzburg$",
+   "lat": 49.79391,
+   "lon": 9.95121,
+   "alt": 204,
+   "geonameId": 2805615
+  },
+  {
+   "name": "Sarrebruck",
+   "station": "^Saarbrücken-Ensheim$",
+   "lat": 49.23262,
+   "lon": 7.00982,
+   "alt": 195,
+   "geonameId": 2842647
+  },
+  {
+   "name": "Bielefeld",
+   "station": "^Salzuflen, Bad$",
+   "lat": 52.03333,
+   "lon": 8.53333,
+   "alt": 111,
+   "geonameId": 2949186
+  },
+  {
+   "name": "Düsseldorf",
+   "station": "^Düsseldorf$",
+   "lat": 51.22319,
+   "lon": 6.77927,
+   "alt": 42,
+   "geonameId": 2934246
+  },
+  {
+   "name": "Kempten",
+   "station": "^Kempten$",
+   "lat": 47.72674,
+   "lon": 10.31389,
+   "alt": 681,
+   "geonameId": 2891621
+  },
+  {
+   "name": "Garmisch-Partenkirchen",
+   "station": "^Garmisch-Partenkirchen$",
+   "lat": 47.49209,
+   "lon": 11.09576,
+   "alt": 705,
+   "geonameId": 2922530
+  },
+  {
+   "name": "Passau",
+   "station": "^Aldersbach-Kramersepp$",
+   "lat": 48.5665,
+   "lon": 13.43122,
+   "alt": 366,
+   "geonameId": 2855328
+  },
+  {
+   "name": "Bayreuth",
+   "station": "^Heinersreuth-Vollhof$",
+   "lat": 49.94782,
+   "lon": 11.57893,
+   "alt": 338,
+   "geonameId": 2951825
+  },
+  {
+   "name": "Hof",
+   "station": "^Hof$",
+   "lat": 50.31297,
+   "lon": 11.91261,
+   "alt": 491,
+   "geonameId": 2902768
+  },
+  {
+   "name": "Ulm",
+   "station": "^Merklingen$",
+   "lat": 48.39841,
+   "lon": 9.99155,
+   "alt": 480,
+   "geonameId": 2820256
+  },
+  {
+   "name": "Constance",
+   "station": "^Konstanz$",
+   "lat": 47.66033,
+   "lon": 9.17582,
+   "alt": 402,
+   "geonameId": 2885679
+  },
+  {
+   "name": "Heidelberg",
+   "station": "^Mannheim$",
+   "lat": 49.40768,
+   "lon": 8.69079,
+   "alt": 115,
+   "geonameId": 2907911,
+   "note": "station Mannheim à 15 km"
+  },
+  {
+   "name": "Trèves",
+   "station": "^Trier-Petrisberg$",
+   "lat": 49.75565,
+   "lon": 6.63935,
+   "alt": 141,
+   "geonameId": 2821164
+  },
+  {
+   "name": "Aix-la-Chapelle",
+   "station": "^Heinsberg-Schleiden$",
+   "lat": 50.77664,
+   "lon": 6.08342,
+   "alt": 178,
+   "geonameId": 3247449
+  },
+  {
+   "name": "Osnabrück",
+   "station": "^Alfhausen$",
+   "lat": 52.27264,
+   "lon": 8.0498,
+   "alt": 69,
+   "geonameId": 2856883
+  },
+  {
+   "name": "Oldenbourg",
+   "station": "^Friesoythe-Altenoythe$",
+   "lat": 53.14039,
+   "lon": 8.21479,
+   "alt": 10,
+   "geonameId": 2857458
+  },
+  {
+   "name": "Lunebourg",
+   "station": "^Boizenburg$",
+   "lat": 53.25122,
+   "lon": 10.41548,
+   "alt": 12,
+   "geonameId": 2875115
+  },
+  {
+   "name": "Brunswick",
+   "station": "^Braunschweig$",
+   "lat": 52.26594,
+   "lon": 10.52673,
+   "alt": 72,
+   "geonameId": 2945024
+  },
+  {
+   "name": "Göttingen",
+   "station": "^Göttingen$",
+   "lat": 51.53443,
+   "lon": 9.93228,
+   "alt": 153,
+   "geonameId": 2918632
+  },
+  {
+   "name": "Schwerin",
+   "station": "^Schwerin$",
+   "lat": 53.62937,
+   "lon": 11.41316,
+   "alt": 48,
+   "geonameId": 2834282
+  },
+  {
+   "name": "Chemnitz",
+   "station": "^Chemnitz$",
+   "lat": 50.8357,
+   "lon": 12.92922,
+   "alt": 306,
+   "geonameId": 2940132
+  },
+  {
+   "name": "Halle",
+   "station": "^Leipzig/Halle$",
+   "lat": 51.48158,
+   "lon": 11.97947,
+   "alt": 114,
+   "geonameId": 2911522
+  },
+  {
+   "name": "Cottbus",
+   "station": "^Cottbus$",
+   "lat": 51.75769,
+   "lon": 14.32888,
+   "alt": 80,
+   "geonameId": 2939811
+  },
+  {
+   "name": "Görlitz",
+   "station": "^Görlitz$",
+   "lat": 51.15518,
+   "lon": 14.98853,
+   "alt": 210,
+   "geonameId": 2918987
+  },
+  {
+   "name": "Freudenstadt",
+   "station": "^Freudenstadt$",
+   "lat": 48.46695,
+   "lon": 8.41371,
+   "alt": 736,
+   "geonameId": 2924894
+  },
+  {
+   "name": "Mayence",
+   "station": "^Mainz-Lerchenberg \\(ZDF\\)$",
+   "lat": 49.98185,
+   "lon": 8.28008,
+   "alt": 125,
+   "geonameId": 2874225
+  },
+  {
+   "name": "Siegen",
+   "station": "^Dillenburg$",
+   "lat": 50.87481,
+   "lon": 8.02431,
+   "alt": 272,
+   "geonameId": 2832495
+  },
+  {
+   "name": "List (Sylt)",
+   "station": "^List auf Sylt$",
+   "lat": 55.01917,
+   "lon": 8.43132,
+   "alt": 1,
+   "geonameId": 2876837
+  },
+  {
+   "name": "Dortmund",
+   "station": "^Essen-Bredeney$",
+   "lat": 51.51494,
+   "lon": 7.466,
+   "alt": 96,
+   "geonameId": 2935517,
+   "note": "station Essen-Bredeney (150 m) à 37 km : Bochum et Dortmund n'ont que du vent sur la période"
+  },
+  {
+   "name": "Kassel",
+   "station": "^Wesertal-Lippoldsberg$",
+   "lat": 51.31667,
+   "lon": 9.5,
+   "alt": 164,
+   "geonameId": 2892518,
+   "note": "station Wesertal-Lippoldsberg à 34 km (Kassel 02532 fermée en 2013)"
+  }
+ ]
+}
