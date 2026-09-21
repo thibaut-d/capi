@@ -19,16 +19,15 @@ const { lang } = Astro.params as { lang: Lang };
 const { page } = Astro.props as Props;
 const T = t(lang);
 const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
+// Page planifiée : hors Pagefind (indexable=false), hors moteurs (noindex) et hors sitemap
+// (astro.config.mjs) ; son résumé n'est rendu qu'une fois, par le sous-titre du PageHeader.
 const planned = page.status === 'planned';
 ---
 
-<Base lang={lang} title={p(page.title)} description={p(page.summary)} indexable={!planned}>
+<Base lang={lang} title={p(page.title)} description={p(page.summary)} indexable={!planned} noindex={planned}>
   <PageHeader kicker={T('guide')} title={p(page.title)} subtitle={p(page.summary)} />
   {planned ? (
-    <>
-      <p class="text-hand">{p(page.summary)}</p>
-      <span class="badge">{T('soon')}</span>
-    </>
+    <span class="badge">{T('soon')}</span>
   ) : (
     page.body.map((block) => (
       <Card>

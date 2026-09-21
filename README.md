@@ -30,6 +30,7 @@ pnpm typecheck
 pnpm test
 pnpm validate:content
 pnpm build:refs
+pnpm build:tokens              # dist/tokens.css doit être à jour (pnpm --filter @capi/tokens build)
 pnpm --filter web build
 pnpm --filter web e2e          # une fois : pnpm --filter web exec playwright install chromium
 pnpm --filter web lighthouse   # Chrome installé, ou CHROME_PATH vers un Chromium
@@ -43,7 +44,7 @@ capi/
 │   ├── content/      données éditoriales validées : schemas/ (Zod), crops/, varieties/, pages/, paths/,
 │   │                 glossary/, setups/, images.json, refs/climate/ (produit par tools/refs), src/index.ts
 │   ├── domain/       logique pure, sans React ni DOM : setup/ (schéma), recommend/ (checkHeight), repo/
-│   └── tokens/       couleurs, typo, espacements → dist/tokens.css
+│   └── tokens/       couleurs, typo, espacements → dist/tokens.css (pnpm build:tokens vérifie)
 ├── apps/web/         Astro statique + PWA : src/pages/[lang]/ (fiche, guide, recherche), src/pages/app/
 │                     (l'application React : src/app/ — routeur, Dexie, écrans, i18n), src/ui/, src/i18n/,
 │                     public/ (polices, icônes, images), e2e/ (Playwright + axe), lighthouserc.cjs

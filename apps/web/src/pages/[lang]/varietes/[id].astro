@@ -39,11 +39,15 @@ const annotation = v.annotations[0] ? p(v.annotations[0].text) : undefined;
 const credit = hero ? `${hero.author} · ${hero.license.replace(/^CC-/, 'CC ')}` : undefined;
 const range = ([a, b]: readonly [number, number]) => `${a}–${b}`;
 const score = (key: string) => v.scores[key as keyof typeof v.scores];
+// Espèce inconnue ou hybride : pas de « Capsicum other » en kicker.
+const kicker = v.identity.species === 'other' ? T('speciesOther') : `Capsicum ${v.identity.species}`;
+// Faits saillants (1–2) : PICTO + fait + valeur énorme (« 1,6 M SHU »), juste sous l'en-tête.
+const highlights = v.highlights.map((h) => ({ icon: h.icon, text: p(h.text), ...(h.value ? { value: h.value } : {}) }));
 ---
 
 <Base lang={lang} title={name} description={p(v.subtitle)} indexable>
   <PageHeader
-    kicker={`Capsicum ${v.identity.species}`}
+    kicker={kicker}
     title={name}
     subtitle={p(v.subtitle)}
     image={img(v.images.hero)}
@@ -53,20 +57,21 @@ const score = (key: string) => v.scores[key as keyof typeof v.scores];
     {...(annotation ? { annotation } : {})}
     {...(credit ? { credit } : {})}
   />
+  <KeyPoints items={highlights} />
   {v.tagline && <p class="text-hand">{p(v.tagline)}</p>}
   <Card>
     <BrushBanner tone="red">{T('scoresPlant')}</BrushBanner>
-    {axes('plant').map((a) => { const s = score(a.key); return s ? <RatingRow label={p(a.label)} value={s.score} icon={a.icon} outOf={T('outOf')} /> : null; })}
+    {axes('plant').map((a) => { const s = score(a.key); return s ? <RatingRow label={p(a.label)} value={s.score} icon={a.icon} outOf={T('outOf')} locale={lang} /> : null; })}
   </Card>
   <Card>
     <BrushBanner tone="red">{T('scoresCulture')}</BrushBanner>
-    {axes('culture').map((a) => { const s = score(a.key); return s ? <RatingRow label={p(a.label)} value={s.score} icon={a.icon} outOf={T('outOf')} /> : null; })}
+    {axes('culture').map((a) => { const s = score(a.key); return s ? <RatingRow label={p(a.label)} value={s.score} icon={a.icon} outOf={T('outOf')} locale={lang} /> : null; })}
   </Card>
   <Card>
     <BrushBanner tone="red">{T('plant')}</BrushBanner>
     <img src={img(v.images.plant)} alt={alt(v.images.plant, name)} {...size(v.images.plant)} loading="lazy" />
     <InfoRow icon="ruler" label={T('height')} value={`${range(v.plant.heightCm.range)} cm`} />
-    <InfoRow icon="clock" label={T('days')} value={range(v.traits.maturationDays.range)} />
+    <InfoRow icon="clock" label={T('days')} value={`${range(v.traits.maturationDays.range)} ${T('daysUnit')}`} />
     <InfoRow icon="pot" label={T('pot')} value={`${v.traits.potMinL.value} L`} />
   </Card>
   <Card>

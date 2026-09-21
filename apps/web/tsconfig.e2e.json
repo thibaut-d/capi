@@ -1,0 +1,6 @@
+{
+  "extends": "./tsconfig.json",
+  "//": "Playwright et ses scénarios sont hors `astro check` (include src/**) : ce projet les type (pnpm --filter web typecheck).",
+  "compilerOptions": { "types": ["node"], "noEmit": true },
+  "include": ["e2e/**/*.ts", "playwright.config.ts"]
+}

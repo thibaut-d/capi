@@ -1,7 +1,8 @@
 import type { CSSProperties } from 'react';
-export type RatingRowProps = { label: string; value: number; icon: string; outOf: string; max?: number };
-export function RatingRow({ label, value, icon, outOf, max = 5 }: RatingRowProps) {
-  const shown = Number.isInteger(value) ? String(value) : value.toFixed(1).replace('.', ',');
+export type RatingRowProps = { label: string; value: number; icon: string; outOf: string; locale: string; max?: number };
+export function RatingRow({ label, value, icon, outOf, locale, max = 5 }: RatingRowProps) {
+  // Séparateur décimal de la langue de la page (« 3,5 » en fr, "3.5" en en), jamais codé en dur.
+  const shown = new Intl.NumberFormat(locale, { maximumFractionDigits: 1 }).format(value);
   return (
     <div className="rating-row" role="group" aria-label={`${label} ${shown}${outOf}`}>
       <span className="rating-row__icon icon" aria-hidden="true" data-icon={icon} />

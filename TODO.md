@@ -399,14 +399,17 @@ compte Cloudflare, `wrangler login`, `pnpm run deploy`, secret `CLOUDFLARE_API_T
 `apps/web/e2e/variety.spec.ts-snapshots/variety-fr-chromium-win32.png`.
 
 **Reliquats du socle** (relevés en revue, reportés — à prendre dans le chantier concerné) :
-- [ ] Schéma des pages : `doDont` sans polarité (une seule liste verte) — scinder `do`/`dont` avant la première page publiée ; résumés des pages planifiées = notes de planification affichées telles quelles, et deux fois.
-- [ ] Pages planifiées listées dans le sitemap et indexables (pas de `noindex`) alors qu'exclues de Pagefind.
-- [ ] Fiche : `highlights[0].value` (« 1,6 M SHU ») jamais rendu ; ligne fruit = couleur + taille (pas un fait) ; kicker « Capsicum other » pour `species: 'other'` ; points forts/faibles à 1 item (contenu) ; virgule décimale du RatingRow sur `/en/` (passer par `Intl`) ; jours sans unité.
-- [ ] Validateur : vérifier nom de fichier === `id` (les pages Astro lient par nom de fichier) ; doublons de `path` dans le manifeste d'images.
-- [ ] `/app` : pas de garde-fou d'erreur (écran d'erreur spec § 10) avant les tables de la feature 4/8 ; `client:only` sans repli ; `autoUpdate` recharge sans prévenir (ajouter `onNeedRefresh`) ; caches runtime sans expiration ; manifeste sans `id`/`description` ; `pagefind/**` pré-caché en entier (restreindre avant le chantier guide).
-- [ ] Outils : `packages/tokens/dist/tokens.css` commité sans `--check` ; `classify.ts` porté mais inutilisé tant que les normales ne sont pas générées dans `tools/refs` (chantier 5, étape 7) ; `playwright.config.ts`/`e2e/**` hors `astro check` ; capture Playwright sans référence Linux (`ignoreSnapshots` en CI).
+- [ ] Schéma des pages : `doDont` sans polarité (une seule liste verte) — scinder `do`/`dont` avant la première page publiée ; résumés des pages planifiées = notes de planification affichées telles quelles (rendu une seule fois depuis le 2026-09-22).
+- [x] Pages planifiées listées dans le sitemap et indexables (pas de `noindex`) alors qu'exclues de Pagefind — 2026-09-22 : `noindex` et filtre du sitemap (`src/lib/planned-pages.ts`).
+- [x] Fiche : `highlights[0].value` (« 1,6 M SHU ») rendu sous l'en-tête ; kicker « Espèce non précisée » pour `species: 'other'` ; RatingRow par `Intl` (« 3,5 » / "3.5") ; jours avec unité — 2026-09-22.
+- [ ] Fiche (contenu) : ligne fruit = couleur + taille (pas un fait) ; points forts/faibles à 1 item.
+- [x] Validateur : nom de fichier === `id` (`loadDir`) ; doublons de `path` dans le manifeste d'images — 2026-09-22.
+- [x] `/app` : `ErrorBoundary` (écran d'erreur spec § 10) ; repli `client:only` ; caches runtime bornés (60 entrées / 30 j) ; manifeste avec `id`/`description` ; Pagefind pré-caché réduit au chargeur (index en cache d'exécution) — 2026-09-22.
+- [ ] `/app` : `autoUpdate` recharge sans prévenir (ajouter `onNeedRefresh`).
+- [x] Outils : `pnpm build:tokens` (`--check` sur `dist/tokens.css`) dans le gate et la CI ; `playwright.config.ts`/`e2e/**` typés par `tsconfig.e2e.json` — 2026-09-22.
+- [ ] Outils : `classify.ts` porté mais inutilisé tant que les normales ne sont pas générées dans `tools/refs` (chantier 5, étape 7) ; capture Playwright sans référence Linux (`ignoreSnapshots` en CI).
 - [ ] Déploiement : `CLOUDFLARE_ACCOUNT_ID` si le jeton voit plusieurs comptes ; pas de `_headers` (CSP) ; le job deploy reconstruit au lieu de réutiliser l'artefact du gate ; `@vite-pwa/astro` déclare astro ≤ 5 (fonctionne avec 7 — revérifier à la prochaine montée).
-- [ ] Spec socle : § 8 dit « douze features » (quinze en § 1) ; § 8.1 cite un budget « PWA » que Lighthouse 12 n'a plus ; `schemas/collection.ts`, composants `Page`/`ModeCard`/`FactCard` du § 9.2 non construits (inutiles à la tranche).
+- [x] Spec socle : « quinze features » en § 8 ; plus de budget « PWA » (§§ 2.2, 8.1, 9.4) ; composants `Page`/`ModeCard`/`FactCard` et `schemas/collection.ts` notés non construits dans SPEC.md — révision 5, 2026-09-22.
 - [ ] AGENTS.md § 2 : ajouter les lignes SPEC.md / CLAUDE.md / README.md / `docs/decisions/` (texte du propriétaire, §§ 1–5 gelés).
 
 ## Chantier 5 — Pipelines de données (`tools/refs`)

@@ -19,6 +19,10 @@ pipelines de données deviennent `tools/refs` avec leurs sorties dans `packages/
 recherche Pagefind, sitemap et images OG ; accessibilité mesurée (axe, Lighthouse) et police
 lisible ; restes de la révision 1 retirés du § 1 ; `de` avant `es`. Sections touchées : 1, 2.2,
 3.1-3.3, 7, 8, 9, 13.
+**Révision 5 du 2026-09-22 : reliquats de la revue du socle.** § 8 : « quinze features » (comme en
+§ 1) ; § 8.1, § 2.2 et § 9.4 : plus de budget « PWA » dans Lighthouse (la catégorie n'existe plus en
+Lighthouse 12 ; l'installabilité et le hors-ligne sont prouvés par `e2e/app-offline.spec.ts`) ;
+§ 8.1 : `pnpm build:tokens` dans le gate.
 Statut : validé par le propriétaire section par section en conversation, en attente de relecture
 du document écrit.
 
@@ -146,7 +150,7 @@ sont que des couches de rendu.
 | Styles | CSS natif (variables générées depuis `packages/tokens`), pas de framework utilitaire | Identité forte, peu de variantes ; les fiches ne sont pas Material |
 | SVG | Inline (Astro) et composants React | Coups de pinceau, pictos pleins |
 | Polices | Fichiers locaux, `font-display: swap`, préchargées par Astro ; police de lecture choisie pour la lisibilité (**Atkinson Hyperlegible** ou **Luciole**, conçues et évaluées pour ça, plutôt qu'OpenDyslexic dont les preuves sont faibles) — décision définitive au socle, sur capture | Lecteur dyslexique |
-| Accessibilité | **axe** dans Playwright et budget **Lighthouse** (performance, accessibilité, SEO, PWA) en CI | « Lisibilité d'abord » est vérifié, pas déclaré |
+| Accessibilité | **axe** dans Playwright et budget **Lighthouse** (performance, accessibilité, SEO) en CI | « Lisibilité d'abord » est vérifié, pas déclaré |
 | Photos | `<input type="file" capture>`, stockées en Blob dans IndexedDB, réduites côté client ; facultatives et signalées « effaçables avec les données du navigateur » ; jamais hébergées par nous | Vision §19 et ideas/pwa.md |
 | Partage | Web Share API (`navigator.share`) avec repli « copier le lien » ; cartes rendues en image par `html-to-image` | |
 | Hébergement | **Cloudflare Workers avec assets statiques** (site) + **Cloudflare R2** (images de contenu via CDN) ; domaine à choisir | Coût ≈ 0 au lancement ; Cloudflare oriente les nouveaux projets vers Workers plutôt que Pages, et le petit backend de la feature 13 (droits, Stripe) vit au même endroit (Workers + KV ou D1) |
@@ -630,7 +634,7 @@ Modèle repris d'ideashards (`C:/code/ideashards`) et adapté.
 
 | Fichier | Autorité |
 | --- | --- |
-| `SPEC.md` | **Le produit.** Vision, les douze features avec leur état (*socle* / *spécifiée* / *awaiting specification*), modèle de contenu, design system. Une feature non spécifiée ne se construit pas par inférence. |
+| `SPEC.md` | **Le produit.** Vision, les quinze features avec leur état (*socle* / *spécifiée* / *awaiting specification*), modèle de contenu, design system. Une feature non spécifiée ne se construit pas par inférence. |
 | `AGENTS.md` | **La méthode.** Autorité des documents, règles de dépendance, i18n obligatoire, contenu = données validées, quality gate, git, ADR. Indépendant de l'outil. |
 | `CLAUDE.md` | **Spécificités Claude Code.** PowerShell, `pnpm`, aperçu web local et vérification visuelle par le propriétaire (Playwright pour les captures), Expo Go pour le mobile, skills superpowers (brainstorming → spec → plan par feature), sous-agents. |
 | `TODO.md` | **Le plan.** Une case par tâche ; section « Socle », puis une section par feature, mince tant qu'elle n'est pas attaquée. Cocher quand le gate passe. |
@@ -664,9 +668,10 @@ pnpm typecheck            # tsc --noEmit, strict, par paquet
 pnpm test                 # vitest (packages/*, apps/web) ; jest-expo pour apps/mobile quand elle existe
 pnpm validate:content     # tools/validate-content : Zod + références croisées + images + licences
 pnpm build:refs           # tools/refs : régénère packages/content/refs (climat, scores) et échoue si la sortie diffère du commit
+pnpm build:tokens         # packages/tokens : régénère tokens.css en mémoire et échoue si dist/tokens.css diffère
 pnpm --filter web build   # astro build : la sortie statique doit se construire sans avertissement
-pnpm --filter web e2e     # playwright : parcours de la tranche verticale + axe sur chaque page visitée
-pnpm --filter web lighthouse  # budgets performance / accessibilité / SEO / PWA sur la fiche et /app
+pnpm --filter web e2e     # playwright : parcours de la tranche verticale (dont l'installation et le hors-ligne de /app) + axe sur chaque page visitée
+pnpm --filter web lighthouse  # budgets performance / accessibilité / SEO sur la fiche et /app (plus de catégorie PWA depuis Lighthouse 12)
 ```
 
 La même séquence tourne en GitHub Actions (`.github/workflows/ci.yml`) à chaque push.
@@ -699,7 +704,7 @@ Une fiche, un formulaire, toutes les couches traversées une fois — sur le web
    validé, avec sa version `/en/…` pour prouver la localisation ; `/fr/guide` (parcours) et
    `/fr/guide/[parcours]` (pages, grisées si `planned`) dérivées de `content/paths/`. C'est la
    preuve du design ; validée par capture (Playwright), par axe et par Lighthouse (performance,
-   accessibilité, SEO, PWA). Les pages sont produites depuis les collections de contenu Astro
+   accessibilité, SEO). Les pages sont produites depuis les collections de contenu Astro
    (Content Layer sur nos schémas Zod), le routage i18n natif et `@astrojs/sitemap` ; Pagefind
    indexe le guide.
 5. **Application et base** : `/app` monte l'application React (TanStack Router, `client:only`) ;

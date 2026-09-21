@@ -12,6 +12,7 @@
     "test": "vitest run",
     "validate:content": "pnpm --filter @capi/validate-content run validate",
     "build:refs": "pnpm --filter @capi/refs run check",
+    "build:tokens": "pnpm --filter @capi/tokens run check",
     "deploy": "pnpm --filter web build && wrangler deploy",
     "format": "prettier --write ."
   },

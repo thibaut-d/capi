@@ -4,10 +4,13 @@ import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
 import pagefind from 'astro-pagefind';
 import AstroPWA from '@vite-pwa/astro';
+import { isGuidePageUrl, unpublishedPageIds } from './src/lib/planned-pages';
 
 // URL publique du site (hreflang, sitemap, canoniques). En CI, la variable de dépôt GitHub `SITE`
 // (`https://<nom>.workers.dev` ou le domaine) la fournit ; vide ou absente → valeur d'attente.
 const site = process.env.SITE || 'https://capi.example';
+// Pages de guide sans corps (status ≠ published) : rendues avec noindex, tenues hors du plan du site.
+const unpublished = new Set(unpublishedPageIds());
 
 export default defineConfig({
   site,
@@ -16,8 +19,12 @@ export default defineConfig({
     react(),
     // La racine `/` n'est qu'une redirection noindex vers /fr/ : hors plan du site, sinon l'intégration
     // la prend pour la version « locale par défaut » et double l'alternate fr-FR de chaque page.
-    // `/app/**` est l'application (noindex) : rien à indexer non plus.
-    sitemap({ filter: (page) => page !== `${site}/` && !page.startsWith(`${site}/app/`), i18n: { defaultLocale: 'fr', locales: { fr: 'fr-FR', en: 'en-GB' } } }),
+    // `/app/**` est l'application (noindex) : rien à indexer non plus. Les pages de guide planifiées
+    // sont exclues de même (noindex dans la page, voir src/lib/planned-pages.ts).
+    sitemap({
+      filter: (page) => page !== `${site}/` && !page.startsWith(`${site}/app/`) && !isGuidePageUrl(page, unpublished),
+      i18n: { defaultLocale: 'fr', locales: { fr: 'fr-FR', en: 'en-GB' } },
+    }),
     pagefind(),
     // Pré-cache limité à l'app, l'index léger et la tranche verticale (spec § 2.2) : jamais les
     // milliers de pages du guide/des variétés. `navigateFallback` ne s'applique qu'à `/app/**`
@@ -25,8 +32,10 @@ export default defineConfig({
     AstroPWA({
       registerType: 'autoUpdate',
       manifest: {
+        id: '/app',
         name: 'Capi',
         short_name: 'Capi',
+        description: 'Le compagnon du piment : fiches, guide, ton jardin.',
         lang: 'fr',
         start_url: '/app',
         scope: '/',
@@ -48,15 +57,22 @@ export default defineConfig({
           'en/index.html',
           'fr/varietes/carolina-reaper/index.html',
           'fr/guide/**/*.html',
-          'pagefind/**',
+          // Pagefind : le chargeur et l'interface seulement ; les fragments et index (par langue, des
+          // dizaines de fichiers qui grossissent avec le guide) passent par le cache d'exécution.
+          'pagefind/pagefind.js',
+          'pagefind/pagefind-ui.js',
+          'pagefind/pagefind-ui.css',
+          'pagefind/pagefind-entry.json',
           'fonts/*.woff2',
           'varieties.index.json',
           'app/models.json',
           '_astro/*.{js,css}',
         ],
+        // Caches bornés : 60 entrées / 30 jours, sinon images et fiches s'accumulent sans limite.
         runtimeCaching: [
-          { urlPattern: ({ url }) => url.pathname.startsWith('/images/'), handler: 'StaleWhileRevalidate', options: { cacheName: 'images' } },
-          { urlPattern: ({ url }) => /^\/(fr|en)\/varietes\//.test(url.pathname), handler: 'StaleWhileRevalidate', options: { cacheName: 'varieties' } },
+          { urlPattern: ({ url }) => url.pathname.startsWith('/images/'), handler: 'StaleWhileRevalidate', options: { cacheName: 'images', expiration: { maxEntries: 60, maxAgeSeconds: 30 * 24 * 3600 } } },
+          { urlPattern: ({ url }) => /^\/(fr|en)\/varietes\//.test(url.pathname), handler: 'StaleWhileRevalidate', options: { cacheName: 'varieties', expiration: { maxEntries: 60, maxAgeSeconds: 30 * 24 * 3600 } } },
+          { urlPattern: ({ url }) => url.pathname.startsWith('/pagefind/'), handler: 'StaleWhileRevalidate', options: { cacheName: 'pagefind', expiration: { maxEntries: 60, maxAgeSeconds: 30 * 24 * 3600 } } },
         ],
       },
     }),

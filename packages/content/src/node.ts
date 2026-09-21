@@ -14,12 +14,20 @@ import { setupModelSchema } from '../schemas/setup-model';
 import type { Content } from './index';
 
 const root = new URL('../', import.meta.url);
-export function loadDir<T>(dir: string, schema: z.ZodType<T>): T[] {
-  const url = new URL(`${dir}/`, root);
+/**
+ * Charge et valide chaque `*.json` d'un dossier. `dir` est relatif à packages/content (`varieties`)
+ * ou une URL absolue (tests). Le nom de fichier sans `.json` doit être égal à `data.id` : les pages
+ * Astro (collections `glob`) lient par nom de fichier, les outils par `id` — un écart casse les liens.
+ */
+export function loadDir<T extends { id: string }>(dir: string | URL, schema: z.ZodType<T>): T[] {
+  const url = typeof dir === 'string' ? new URL(`${dir}/`, root) : new URL(dir.href.endsWith('/') ? dir.href : `${dir.href}/`);
+  const label = typeof dir === 'string' ? dir : url.pathname.replace(/\/$/, '');
   return readdirSync(url).filter((f) => f.endsWith('.json')).sort().map((f) => {
     const raw = JSON.parse(readFileSync(new URL(f, url), 'utf8'));
     const r = schema.safeParse(raw);
-    if (!r.success) throw new Error(`${dir}/${f} : ${r.error.issues.map((i) => `${i.path.join('.')} — ${i.message}`).join(' ; ')}`);
+    if (!r.success) throw new Error(`${label}/${f} : ${r.error.issues.map((i) => `${i.path.join('.')} — ${i.message}`).join(' ; ')}`);
+    const stem = f.slice(0, -'.json'.length);
+    if (r.data.id !== stem) throw new Error(`${label}/${f} : le nom de fichier « ${stem} » diffère de l'id « ${r.data.id} »`);
     return r.data;
   });
 }

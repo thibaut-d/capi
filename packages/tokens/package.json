@@ -11,7 +11,8 @@
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc --noEmit -p tsconfig.json",
-    "build": "tsx scripts/build-css.ts"
+    "build": "tsx scripts/build-css.ts",
+    "check": "tsx scripts/build-css.ts --check"
   },
   "devDependencies": {
     "tsx": "^4.23.15"

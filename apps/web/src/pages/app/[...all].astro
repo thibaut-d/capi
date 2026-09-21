@@ -11,5 +11,8 @@ const T = t('fr');
 ---
 
 <Base lang="fr" title={T('app')} description={T('app')} noindex>
-  <App client:only="react" />
+  {/* Repli rendu dans le HTML statique tant que l'île n'est pas hydratée (client:only n'a rien au build). */}
+  <App client:only="react">
+    <p slot="fallback" class="text-muted">{T('loading')}</p>
+  </App>
 </Base>

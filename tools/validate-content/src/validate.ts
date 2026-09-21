@@ -3,6 +3,9 @@ export function validateContent(c: Content, opts: { imageExists: (path: string) 
   const errors: string[] = []; const warnings: string[] = [];
   const pageIds = new Set(c.pages.map((p) => p.id)); const varietyIds = new Set(c.varieties.map((v) => v.id));
   const manifest = new Map(c.images.map((i) => [i.path, i]));
+  // Deux entrées pour la même image : laquelle porte l'auteur et la licence ? On refuse.
+  const seen = new Set<string>();
+  for (const i of c.images) { if (seen.has(i.path)) errors.push(`images.json : chemin ${i.path} en double`); seen.add(i.path); }
   for (const p of c.paths) for (const id of p.pages) if (!pageIds.has(id)) errors.push(`parcours ${p.id} : page ${id} introuvable`);
   for (const v of c.varieties) {
     if (!c.crops.some((cr) => cr.id === v.crop)) errors.push(`variété ${v.id} : culture ${v.crop} inconnue`);

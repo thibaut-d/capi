@@ -18,6 +18,11 @@ describe('validateContent', () => {
     expect(validateContent(noManifest, ok).errors.join('\n')).toMatch(/carolina-reaper\/hero\.webp.*manifeste/);
     expect(validateContent(c, { imageExists: () => false }).errors.join('\n')).toMatch(/fichier/);
   });
+  it('signale deux entrées de manifeste pour le même chemin', () => {
+    const c = loadContent();
+    const doubled = { ...c, images: [...c.images, { ...c.images[0]! }] };
+    expect(validateContent(doubled, ok).errors.join('\n')).toMatch(new RegExp(`${c.images[0]!.path}.*double`));
+  });
   it('signale un related vers une fiche absente en avertissement, pas en erreur', () => {
     const c = loadContent();
     const r = validateContent(c, ok);

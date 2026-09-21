@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { RouterProvider } from '@tanstack/react-router';
 import { I18nextProvider } from 'react-i18next';
+import { ErrorBoundary } from './ErrorBoundary';
 import { i18n } from './i18n';
 import { router } from './router';
 // Import du store de langue dès le démarrage : sa réhydratation depuis `capi.lang` rebascule i18next
@@ -17,7 +18,9 @@ export function App() {
 
   return (
     <I18nextProvider i18n={i18n}>
-      <RouterProvider router={router} />
+      <ErrorBoundary>
+        <RouterProvider router={router} />
+      </ErrorBoundary>
     </I18nextProvider>
   );
 }

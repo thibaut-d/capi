@@ -8,7 +8,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "test": "vitest run",
-    "typecheck": "astro check",
+    "typecheck": "astro check && tsc --noEmit -p tsconfig.e2e.json",
     "e2e": "playwright test",
     "lighthouse": "lhci autorun",
     "images": "node scripts/build-images.mjs"

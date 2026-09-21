@@ -1,8 +1,9 @@
 ---
 // Jumelle Astro de ui/react/RatingRow.tsx : même balisage, mêmes classes.
-type Props = { label: string; value: number; icon: string; outOf: string; max?: number };
-const { label, value, icon, outOf, max = 5 } = Astro.props;
-const shown = Number.isInteger(value) ? String(value) : value.toFixed(1).replace('.', ',');
+type Props = { label: string; value: number; icon: string; outOf: string; locale: string; max?: number };
+const { label, value, icon, outOf, locale, max = 5 } = Astro.props;
+// Séparateur décimal de la langue de la page (« 3,5 » en fr, "3.5" en en), jamais codé en dur.
+const shown = new Intl.NumberFormat(locale, { maximumFractionDigits: 1 }).format(value);
 const rounded = Math.round(value);
 const dots = Array.from({ length: max }, (_, i) => i + 1 <= rounded);
 ---

@@ -1,10 +1,27 @@
 import { describe, expect, it } from 'vitest';
-import { readFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { glossarySchema } from '../schemas/glossary';
 import { varietySchema } from '../schemas/variety';
 import { pick, buildVarietyIndex } from '../src/index';
-import { loadContent, getVariety } from '../src/node';
+import { loadContent, getVariety, loadDir } from '../src/node';
 
 describe('contenu', () => {
+  it('refuse un fichier dont le nom diffère de son id', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'capi-content-'));
+    try {
+      const term = { term: { fr: 'Capsaïcine' }, definition: { fr: 'La molécule du piquant.' } };
+      writeFileSync(join(dir, 'capsaicine.json'), JSON.stringify({ id: 'capsaicine', ...term }));
+      writeFileSync(join(dir, 'mal-nomme.json'), JSON.stringify({ id: 'autre-id', ...term }));
+      expect(() => loadDir(pathToFileURL(dir), glossarySchema)).toThrow(/mal-nomme\.json.*autre-id/);
+      rmSync(join(dir, 'mal-nomme.json'));
+      expect(loadDir(pathToFileURL(dir), glossarySchema).map((g) => g.id)).toEqual(['capsaicine']);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
   it('refuse une fiche sans fr ni id', () => {
     const invalid = JSON.parse(readFileSync(new URL('../__fixtures__/invalid-variety.json', import.meta.url), 'utf8'));
     const r = varietySchema.safeParse(invalid);
