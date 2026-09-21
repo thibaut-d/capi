@@ -3,7 +3,13 @@
 **NuMex Pinata** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (3) — à confirmer. SHU annoncés : 45,000-52,000 Scoville · 5 000–8 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Jalapeño de la New Mexico State University (Votava & Bosland, **1998**), mutation spontanée d'Early Jalapeño : fruits qui passent par vert clair → jaune → orange → rouge, feuillage jaune-vert caractéristique, **52 000 SHU** mesurés par NMSU, goût de jalapeño classique. Les 5 000–8 000 SHU annoncés par un vendeur européen contredisent la source de l'obtenteur.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [The Chile Cultivars of New Mexico State University, 1913–2022 (Circular 706)](https://pubs.nmsu.edu/_circulars/CR706/index.html) — D. Coon, S. Walker, D. Lozada, I. Guzman, P. W. Bosland — New Mexico State University, circulaire institutionnelle de l'obtenteur (niveau B)
+  · Droits : **réutilisable avec citation (« may be freely reproduced with citation for educational purposes », NMSU 2023)**
+  · Pages : « Identité », « Histoire », « Le fruit », « Force »
+  · Ce qu'on y prend : « NuMex Piñata (1998) », E. J. Votava et P. W. Bosland ; type jalapeño ; 52 000 SHU ; « Immature fruit are light green and mature to yellow, orange, and finally red » ; feuillage jaunâtre ; « originated spontaneously » dans Early Jalapeno.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Numex Piñata Chilisamen](https://chilibaron.ch/produkt/numex-pinata-chilisamen-2/) — Chilibaron, Suisse, fiche semence
@@ -24,5 +30,5 @@ Espèce annoncée : *C. annuum* (3) — à confirmer. SHU annoncés : 45,000-52,
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · « 45,000-52,000 Scoville » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

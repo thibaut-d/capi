@@ -3,7 +3,13 @@
 **Lunchbox** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : orange, red, yellow.
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Série de mini-poivrons doux « snack » de Janika Eckert (Johnny's Selected Seeds, États-Unis), en trois couleurs (Orange, Red, Yellow) vendues séparément ou en mélange : *C. annuum* à pollinisation ouverte (pas un F1), fruits lisses de 5–7,5 × 2,5–4 cm très sucrés, 60 jours vert / 80 jours mûr, plants hauts et solides, productifs, adaptés au pot. Sans piquant.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Lunchbox Orange — Organic Snack Pepper Seed](https://www.johnnyseeds.com/vegetables/peppers/sweet-peppers/lunchbox-orange-organic-snack-pepper-seed-3030G.html) — Johnny's Selected Seeds (États-Unis, obtenteur), fiche de l'obtenteur (niveau C pour l'identité)
+  · Droits : **inspiration seule (© Johnny's Selected Seeds)**
+  · Pages : « Identité », « Le fruit », « Stabilité »
+  · Ce qu'on y prend : « Bred by Janika Eckert » ; OP ; 60 jours vert, 80 jours orange ; « 2 1/2-3" long by 1 1/2" wide », orange vif ; « tall, strong plants that yield well for snack-type peppers » ; « sweet and flavorful ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Paprika 'Lunchbox red'](https://kwekerijkweek.be/products/paprika-lunchbox-red-zaden) — Kwekerij KWEEK, Belgique, fiche semence
@@ -28,5 +34,5 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · forme « orange » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

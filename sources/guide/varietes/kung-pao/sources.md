@@ -3,7 +3,17 @@
 **Kung Pao** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (2) — à confirmer. SHU annoncés : 9,500 Scoville · 7000 - 12000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Hybride récent de type cayenne (*C. annuum*, vendu F1) pour la cuisine asiatique : fruits fins de 10–13 × 1,3 cm à parois très fines, vert → rouge vif, 7 000–12 000 SHU, goût terreux-poivré discret, excellents à sécher ; plant grand et touffu, tardif, gros rendement. Obtenteur non identifié (nom commercial américain).
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Kung Pao Pepper: Putting POW In Pao](https://pepperscale.com/kung-pao-pepper/) — PepperScale (États-Unis), fiche encyclopédique (niveau E)
+  · Droits : **inspiration seule (© PepperScale 2015–2022)**
+  · Pages : « Identité », « Le fruit », « Force », « En cuisine »
+  · Ce qu'on y prend : Asie ; « a recent hybrid chili » ; 7 000–12 000 SHU ; 10–13 cm, vert → rouge ; « very thin walls, making them excellent for drying » ; « subtle earthy and peppery flavor » ; sautés, Kung Pao chicken, poudre.
+- [Kung Pao Pepper Seeds](https://www.reimerseeds.com/kung-pao-pepper-seeds) — Reimer Seeds (États-Unis), fiche semence (niveau D) — **d'après l'extrait de recherche, page non ouverte**
+  · Droits : **inspiration seule**
+  · Pages : « Identité », « Stabilité »
+  · Ce qu'on y prend : « Kung Pao F1 » ; 12,5 × 1,3 cm ; parois fines ; tardif ; plant grand et touffu, gros rendement.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Kung Pao - C. annuum](https://www.barney.dk/products/kung-pao-c-annuum) — Bjarne's frø og planter, Danemark, fiche semence
@@ -24,5 +34,5 @@ Espèce annoncée : *C. annuum* (2) — à confirmer. SHU annoncés : 9,500 Scov
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · « 9,500 Scoville » · type traditionnel / heirloom (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

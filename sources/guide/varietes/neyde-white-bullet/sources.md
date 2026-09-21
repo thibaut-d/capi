@@ -3,7 +3,13 @@
 **Neyde White Bullet** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : f4.
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 50 000 – 80 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : sélection en cours.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Pimenta de Neyde × White Bullet Habanero (*C. chinense*), obtenteur non identifié : fruits violets → blancs à chair rose qui « saigne » à la coupe, goût habanero un peu amer et floral ; **hybride instable** (Scoville Republic), « très fort » sans chiffre (50 000–80 000 SHU chez les vendeurs européens) ; 120–150 jours après repiquage, plant moyen. Voir aussi Neyde Rose Bullet (CoqHot).
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Neyde White Bullet Chilli Seeds](https://scovillerepublic.com/product/neyde-white-bullet/) — Scoville Republic (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Scoville Republic)**
+  · Pages : « Identité », « Le fruit », « Stabilité »
+  · Ce qu'on y prend : Pimenta de Neyde × white bullet habanero ; *C. chinense* ; « Pods start out purple and mature to white », chair rose ; « reminiscent of habaneros, leans slightly bitter with floral notes » ; « Unstable Hybrid » ; 120–150 jours après repiquage.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Neyde White Bullet](https://chililovers.nu/produkt/neyde-white-bullet/) — ChiliLovers.nu (Heat & Smoke AB), Suède, fiche semence
@@ -24,5 +30,5 @@ Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 50 000 �
   · Ce qu'on y prend : prix 3.99 GBP (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

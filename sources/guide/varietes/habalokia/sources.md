@@ -3,7 +3,17 @@
 **Habalokia** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolate, peach, red, white, yellow.
 Espèce annoncée : *C. chinense* (5) — à confirmer. SHU annoncés : 700 000 – 1 000 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Nom générique des croisements **Habanero × Bhut Jolokia** (*C. chinense*), déclinés en rouge, chocolat, blanc, jaune… par plusieurs sélectionneurs (Semi Strani en Italie, Reimer aux États-Unis) — plutôt un type qu'une lignée unique. Fruits effilés lisses ou ridés de ~7 × 2,5 cm, 100+ jours, plant 90–120 cm ; force très dispersée : ~500 000 SHU (Semi Strani, rouge) à 800 000–1 000 000 (vendeurs européens). Stabilité variable selon la souche.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Habalokia Red Chili Seeds](https://www.semistrani.it/Habalokia-Red/en) — Semi Strani di Carlo Martini (Italie), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Semi Strani)**
+  · Pages : « Identité », « Force »
+  · Ce qu'on y prend : Bhut Jolokia × Habanero ; *C. chinense* ; « around 500,000 Shu » ; rouge, « tapered shape and smooth skin » ; goût entre Habanero Maya Red et Naga Morich.
+- [Habalokia Chocolate Pepper Seeds](https://www.reimerseeds.com/habalokia-chocolate-pepper-seeds) — Reimer Seeds (États-Unis), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Reimer Seeds)**
+  · Pages : « Identité », « Formes »
+  · Ce qu'on y prend : Habanero × Bhut Jolokia ; ~7,5 × 2,5 cm ; vert → brun chocolat ; 100+ jours ; 90–120 cm ; « open pollinated » ; ridé, « very hot », sauces.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Habalokia Red - C. Chinense](https://www.barney.dk/products/habalokia-red-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -36,5 +46,5 @@ Espèce annoncée : *C. chinense* (5) — à confirmer. SHU annoncés : 700 000 
   · Ce qu'on y prend : prix 3.99 GBP · forme « white » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

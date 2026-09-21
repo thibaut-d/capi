@@ -3,7 +3,13 @@
 **Nagabrain** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolate, mustard, yellow.
 Espèce annoncée : *C. chinense* (3) — à confirmer. SHU annoncés : 2 000 000 SHU · 1 000 000 – 1 300 000 SHU · 1.700.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : 7 Pot Brain Strain × Dorset Naga de Gary Montcalm (États-Unis) : *C. chinense* rouge (formes jaune et chocolat aussi vendues) à peau verruqueuse « en cervelle », fruits > 6 cm à parois fines ; 800 000–1 000 000+ SHU annoncés (jusqu'à 2 000 000 chez un vendeur — à afficher comme dispersion) ; plant 1,2 m (60 cm en pot), 89–100+ jours, des dizaines de fruits, hivernable, facile.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Red Naga Brain Pepper](https://www.hrseeds.com/product-page/red-naga-brain-pepper) — HR Seeds (États-Unis), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© 2015–2026 HR Seeds)**
+  · Pages : « Identité », « Le fruit », « Force », « Petit pot »
+  · Ce qu'on y prend : « created by Gary Montcalm an is a cross between a 7 Pot Brain Strain Pepper and a Dorset Naga Pepper » ; *C. chinense* ; « 800,000 to 1,000,000+ SHU » ; > 6 cm, « warty, brainy skin », parois fines ; vert → rouge ; 1,2 m (60 cm en pot) ; 89–100+ jours ; « easy grow », hivernable.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Nagabrain Chocolate](https://chililovers.nu/produkt/nagabrain-chocolate/) — ChiliLovers.nu (Heat & Smoke AB), Suède, fiche semence
@@ -32,5 +38,5 @@ Espèce annoncée : *C. chinense* (3) — à confirmer. SHU annoncés : 2 000 00
   · Ce qu'on y prend : prix 5.30 EUR · forme « yellow » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
