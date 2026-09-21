@@ -3,7 +3,13 @@
 **Aji White Fantasy** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. baccatum* (4) — à confirmer. SHU annoncés : 5,000 to 10,000 Scoville · 15 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : Forme blanche de l'Aji Fantasy de Fatalii (*C. baccatum*, sélection finlandaise de 5 ans et plus pour la productivité et un piquant bas à moyen, 10 000–15 000 SHU) ; la mutation blanche est attribuée à Peter Merle (Semillas La Palma, Canaries) par Specialty Produce — page 403 aux agents, citée d'après l'extrait. À rattacher à la fiche Aji Fantasy (forme) plutôt qu'à une fiche séparée, sauf si la couleur change la culture.
+
+## Sources indépendantes (lues le 2026-09-21)
+- [Aji Fantasy Peppers — A Super Productive Variety!](https://peppergeek.com/aji-fantasy-peppers/) — Pepper Geek, anglais, article horticole avec culture personnelle (niveau E)
+  · Droits : **inspiration seule (© Pepper Geek)**
+  · Pages : « Lignée », « Productivité »
+  · Ce qu'on y prend : « developed over a 5+ year period in Finland by Jukka Fatalii », objectifs « high productivity, delicious flavor, and a low-medium heat level » ; *C. baccatum* ; ≈ 10 000–15 000 SHU ; « over 100 peppers » sur un plant de l'auteur ; fruits blanc crème à maturité — l'article ne nomme pas Peter Merle.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Aji White Fantasy - C.baccatum](https://www.barney.dk/products/aji-white-fantasy-c-baccatum) — Bjarne's frø og planter, Danemark, fiche semence
@@ -28,5 +34,5 @@ Espèce annoncée : *C. baccatum* (4) — à confirmer. SHU annoncés : 5,000 to
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. baccatum* · « 5,000 to 10,000 Scoville » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

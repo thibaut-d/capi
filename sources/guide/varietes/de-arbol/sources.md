@@ -3,7 +3,13 @@
 **de Arbol** — lignée relevée le 2026-09-20 dans les catalogues de **6 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (3) — à confirmer. SHU annoncés : 15,000-30,000 Scoville · 50 000 – 65 000 SHU · 25.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : Chile de árbol (« du petit arbre »), *C. annuum* du Mexique : gousses fines de 5–7,5 cm vert → rouge vif, 15 000–30 000 SHU, piquant net et herbacé légèrement fumé ; séché, il garde sa couleur — base des salsas de table, huiles et poudres ; proche du cayenne et du piquín. Autres noms : bird's beak, rat's tail.
+
+## Sources indépendantes (lues le 2026-09-21)
+- [Chile de árbol](https://en.wikipedia.org/wiki/Chile_de_%C3%A1rbol) — Wikipédia, anglais, encyclopédie (niveau C)
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : « Identité », « Le fruit », « Cuisine »
+  · Ce qu'on y prend : Mexique ; *C. annuum* ; 5–7,5 cm × 0,65–1 cm ; 15 000–30 000 SHU ; vert → rouge vif ; « sharp, searing heat with a grassy, faintly smoky flavour » ; séché il reste rouge (couronnes décoratives) ; toasté et moulu en salsas, huiles, poudre ; proche du cayenne et du pequín.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Chile De Arbol](https://chililovers.nu/produkt/chile-de-arbol-2/) — ChiliLovers.nu (Heat & Smoke AB), Suède, fiche semence
@@ -32,5 +38,5 @@ Espèce annoncée : *C. annuum* (3) — à confirmer. SHU annoncés : 15,000-30,
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · « 15,000-30,000 Scoville » · type traditionnel / heirloom (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

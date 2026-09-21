@@ -3,7 +3,13 @@
 **California Wonder** — lignée relevée le 2026-09-20 dans les catalogues de **7 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : golden.
 Espèce annoncée : *C. annuum* (4) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : **Poivron** (`bellPepper`), pas un piment : le bloc classique américain introduit en 1928 en Californie (C. C. Morse d'après les sources de vulgarisation), population *C. annuum* à gros fruits carrés à quatre lobes, parois épaisses, vert → rouge ; 55 jours en vert, 72–90 mûr ; résistant au TMV et aux nématodes ; 13–21 fruits par plant. Fiche courte à écrire comme poivron de référence, hors collection « piments doux ».
+
+## Sources indépendantes (lues le 2026-09-21)
+- [California Wonder Pepper: Heirloom Sweet Bell Peppers](https://pepperdodo.com/california-wonder-pepper-sweet-bell-peppers/) — Pepperdodo, États-Unis, anglais, article de vulgarisation (niveau E)
+  · Droits : **inspiration seule (© 2023 Pepperdodo)**
+  · Pages : « Identité », « Le fruit », « Culture »
+  · Ce qu'on y prend : introduit en 1928, développé par des producteurs californiens ; *C. annuum* population ; fruits ≈ 10 cm, « thick and fleshy », blocs à quatre lobes ; vert ≈ 55 jours, mûr 72–90 jours ; « root knot nematodes » et « tobacco mosaic virus (TMV) » tolérés, pas de résistance au gel ; 13–21 fruits par plant. L'attribution à C. C. Morse vient des extraits de recherche, page non ouverte.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [California Wonder Golden](https://chililovers.nu/produkt/california-wonder-golden/) — ChiliLovers.nu (Heat & Smoke AB), Suède, fiche semence
@@ -36,5 +42,5 @@ Espèce annoncée : *C. annuum* (4) — à confirmer. SHU annoncés : aucun (chi
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · population fixée (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

@@ -3,7 +3,13 @@
 **7 Pot Douglah** — lignée relevée le 2026-09-20 dans les catalogues de **6 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolate.
 Espèce annoncée : *C. chinense* (4) — à confirmer. SHU annoncés : 1,853,986 SHU · 1 200 000 – 1 800 000 SHU · 1,050,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom, population fixée.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : Le 7 Pot brun de Trinidad — « dougla » désigne à Trinidad une personne d'ascendance mixte africaine et indienne — *C. chinense*, vert → brun chocolat, 923 889–1 853 986 SHU (médiane ≈ 1,39 M) selon PepperScale, fruité, sucré, terreux et noisette ; ≈ 5 cm, peau grêlée ; parent de Big Black Mama, Naglah, Borg 9, T-Rex.
+
+## Sources indépendantes (lues le 2026-09-21)
+- [7 Pot Douglah Guide](https://pepperscale.com/7-pot-douglah/) — PepperScale, anglais, fiche encyclopédique (niveau E)
+  · Droits : **inspiration seule (© PepperScale, 2017/2021)**
+  · Pages : « Identité », « Le fruit », « Lignée »
+  · Ce qu'on y prend : Trinidad ; nom du mot *dougla* ; *C. chinense* ; 923 889–1 853 986 SHU, médiane 1 388 938 ; « ages from green to a chocolate-brown » ; « fruitiness and nuttiness », sucré, terreux ; ≈ 5 cm, aspect grêlé de habanero.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [7 pot Douglah chocolate – C. chinense](https://www.barney.dk/products/7-pot-douglah-chocolate-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -32,5 +38,5 @@ Espèce annoncée : *C. chinense* (4) — à confirmer. SHU annoncés : 1,853,98
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 1,853,986 SHU » · type traditionnel / heirloom (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
