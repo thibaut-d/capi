@@ -3,7 +3,13 @@
 **Fresno** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : red, rod.
 Espèce annoncée : *C. annuum* (4) — à confirmer. SHU annoncés : 2 500 – 10 000 SHU · 10.000–30.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Piment *C. annuum* du groupe New Mexico créé par Clarence Brown Hamlin et diffusé en 1952 (Fresno, Californie) : ~5 cm, conique, pointe vers le haut, vert vif → orange → rouge, parois plus fines et souvent moins fort que le jalapeño qu'on lui confond, plus précoce ; 2 500–10 000 SHU. Vert pour salsas et pickles, rouge à farcir ; sèche mal.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Fresno chile](https://en.wikipedia.org/wiki/Fresno_chile) — Wikipédia (en), article encyclopédique (niveau E)
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : « Identité », « Histoire », « Le fruit », « Force », « En cuisine »
+  · Ce qu'on y prend : Clarence Brown Hamlin, 1952, nommé d'après Fresno ; *C. annuum*, groupe New Mexico ; ~50 mm × 25 mm, conique, « point-up » ; vert → orange → rouge ; 2 500–10 000 SHU ; « thinner walls, often has milder heat, and takes less time to mature » que le jalapeño ; ne sèche pas bien.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Fresno Rød - C.Annuum](https://www.barney.dk/products/fresno-rod-c-annuum) — Bjarne's frø og planter, Danemark, fiche semence
@@ -28,5 +34,5 @@ Espèce annoncée : *C. annuum* (4) — à confirmer. SHU annoncés : 2 500 – 
   · Ce qu'on y prend : prix 3.99 GBP (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

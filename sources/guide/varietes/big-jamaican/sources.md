@@ -3,7 +3,13 @@
 **Big Jamaican** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 300,000 to 350,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : *C. chinense* jamaïcain à gros fruits ridés de ~5 × 4 cm, vert citron → rouge sombre, plus fort qu'un habanero standard (300 000–350 000 SHU annoncés), goût plein et fruité ; plant compact (~60 cm) qui peut donner plus de cinquante fruits. Population traditionnelle ; obtenteur inconnu. HR Seeds (404) non ouvert ; seule la description reprise par les vendeurs est disponible (niveau D).
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Capsicum chinense Big Jamaican Red Habanero Pepper Seeds](https://www.amazon.com/Capsicum-chinense-Jamaican-Habanero-JAMAICAN/dp/B07C6VRDHF) — vendeur tiers sur Amazon, fiche marchande (niveau D) — **d'après l'extrait de recherche, page non ouverte**
+  · Droits : **inspiration seule**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « large fruited Capsicum chinense variety from Jamaica » ; « slightly wrinkled and brilliant red when ripe, lime green when immature » ; plant de ~60 cm, > 50 fruits de 5 × 4 cm ; « hotter than standard Habaneros », « full and fruity flavour ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Big Jamaican - C. chinense](https://www.barney.dk/products/big-jamaican-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -24,5 +30,5 @@ Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 300,000 
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 300,000 to 350,000 Scoville » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

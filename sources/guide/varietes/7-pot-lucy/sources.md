@@ -3,7 +3,13 @@
 **7 Pot Lucy** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (3) — à confirmer. SHU annoncés : 900 000 – 1 300 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée, sélection en cours.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Sœur du 7 Pot Katie : Naga Viper × 7 Pot Jonah, obtenue par Nick Duran (« Naga Nick », Yatton, Somerset, Royaume-Uni) et nommée d'après une de ses filles ; *C. chinense* rouge, parois plus épaisses que la plupart des superhots, goût proche du 7 Pot rouge ; 900 000–1 300 000 SHU annoncés — seul le Katie a un chiffre publié (1 590 000, vendeur). Stabilité non documentée par l'obtenteur.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Trinidad Scorpion 7 Pot Lucy Chilli Seeds](https://www.chileseeds.co.uk/shop/trinidad-scorpion-7-pot-lucy-chilli-seeds/) — The Chilli Pepper Company (Royaume-Uni, semencier du Naga Viper parent), fiche semence (niveau D)
+  · Droits : **inspiration seule (© The Chilli Pepper Company)**
+  · Pages : « Identité », « Force »
+  · Ce qu'on y prend : obtenteur Nick Duran alias Naga Nick ; « The Chilli Pepper Company's Naga Viper has been crossed with a 7 Pot Jonah to produce two varieties of chilli which are named 'Katie' and 'Lucy' after the developer's daughters » ; Yatton (North Somerset) ; chaleur 9/10 ; le Katie à 1 590 000 SHU (chiffre vendeur).
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [7 Pot Lucy](https://chililovers.nu/produkt/7-pot-lucy/) — ChiliLovers.nu (Heat & Smoke AB), Suède, fiche semence
@@ -24,5 +30,5 @@ Espèce annoncée : *C. chinense* (3) — à confirmer. SHU annoncés : 900 000 
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · population fixée (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

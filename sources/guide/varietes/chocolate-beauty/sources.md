@@ -3,7 +3,13 @@
 **Chocolate Beauty** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (2) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Poivron doux *C. annuum* américain à pollinisation ouverte : fruits blocky de ~8 × 10 cm à parois épaisses, vert → **brun chocolat** (puis rouge si on attend) à chair rouge brique, sans piquant ; 65–75 jours après repiquage, plant de 60–90 cm, précoce, bon rendement, tolère les nuits fraîches — utile en saison courte. Obtenteur non identifié (heirloom américain selon les vendeurs).
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Chocolate Beauty Bell Pepper](https://www.kitchengardenseeds.com/chocolate-beauty-bell-pepper.html) — John Scheepers Kitchen Garden Seeds (États-Unis), fiche semence (niveau D)
+  · Droits : **inspiration seule (© John Scheepers)**
+  · Pages : « Identité », « Le fruit », « Précocité »
+  · Ce qu'on y prend : 65–75 jours ; « 3" by 4" », blocky, parois épaisses ; vert → brun → rouge ; 60–90 cm ; pollinisation ouverte ; « need at least 10 weeks of hot weather ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Chocolate Beauty](https://chililovers.nu/produkt/chocolate-beauty/) — ChiliLovers.nu (Heat & Smoke AB), Suède, fiche semence
@@ -24,5 +30,5 @@ Espèce annoncée : *C. annuum* (2) — à confirmer. SHU annoncés : aucun (chi
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · type traditionnel / heirloom (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
