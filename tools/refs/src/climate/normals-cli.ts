@@ -1,5 +1,7 @@
 // Génère docs/content/climate-normals-{fr,de}.json depuis les listes tools/refs/data/normals-cities-*.json.
-// Usage : tsx src/climate/normals-cli.ts fr|de [--list] [--out chemin] [--dept 06,75]
+// Entrée en ligne de commande : normals-main.ts (`pnpm normals:fr|normals:de`) ; ce module n'a
+// aucun effet de bord à l'import (runFr/runDe sont appelables depuis un autre outil).
+// Usage : tsx src/climate/normals-main.ts fr|de [--list] [--out chemin] [--dept 06,75]
 //   fr : Météo-France, un CSV par département (cache tmp-mf/, 10-250 Mo chacun, un seul en mémoire) ;
 //        --list affiche par département les stations avec ≥ 25 ans de TN au lieu d'écrire ;
 //        --dept restreint aux départements donnés (preuve d'équivalence, jamais pour écrire dans docs/).
@@ -31,7 +33,8 @@ const ABOUT = {
 type Country = keyof typeof ABOUT;
 type City = ClimateNormals['cities'][number];
 export type Options = { list: boolean; out?: string; depts?: string[]; cacheDir?: string };
-const today = (): string => new Date().toISOString().slice(0, 10);
+/** Date locale du poste (AAAA-MM-JJ), comme la date des sections de climate-reference-cities.md. */
+const today = (): string => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 /** Note de la liste de villes (pourquoi cette station), recopiée telle quelle après `source`. */
 const note = (c: { note?: string | undefined }): { note?: string } => (c.note === undefined ? {} : { note: c.note });
 
@@ -47,6 +50,8 @@ export function runFr(o: Options): void {
   const parsedList = frCitiesSchema.parse(JSON.parse(readFileSync(new URL('normals-cities-fr.json', DATA), 'utf8')));
   const cities = o.depts ? parsedList.cities.filter((c) => o.depts!.includes(c.dept)) : parsedList.cities;
   if (o.depts && !o.out && !o.list) throw new Error('--dept sans --out écrirait un fichier partiel dans docs/content');
+  // Deux villes homonymes dans deux départements (p. ex. Saint-Denis 93 / 974) ne doivent pas s'écraser.
+  const key = (c: { name: string; dept: string }): string => `${c.name}|${c.dept}`;
   const results = new Map<string, City>();
   for (const dept of [...new Set(cities.map((c) => c.dept))]) {
     const mine = cities.filter((c) => c.dept === dept);
@@ -60,14 +65,14 @@ export function runFr(o: Options): void {
     }
     for (const c of mine) {
       const st = pickStation(parsed, c);
-      if (!st) { console.log('STATION?', c.name, c.dept, c.station); results.set(c.name, { name: c.name, missing: true }); continue; }
+      if (!st) { console.log('STATION?', c.name, c.dept, c.station); results.set(key(c), { name: c.name, missing: true }); continue; }
       const n = normals(st);
-      results.set(c.name, { name: c.name, dept: c.dept, ...n, source: `Météo-France, données climatologiques de base quotidiennes (data.gouv.fr, Licence Ouverte 2.0), station ${n.station} ${n.id}, ${n.years} années complètes 1991-2020`, ...note(c) });
+      results.set(key(c), { name: c.name, dept: c.dept, ...n, source: `Météo-France, données climatologiques de base quotidiennes (data.gouv.fr, Licence Ouverte 2.0), station ${n.station} ${n.id}, ${n.years} années complètes 1991-2020`, ...note(c) });
       console.log(line(c.name, n));
     }
   }
   if (o.list) return;
-  write('fr', cities.map((c) => results.get(c.name)!), parsedList._note, o.out);
+  write('fr', cities.map((c) => results.get(key(c))!), parsedList._note, o.out);
 }
 
 export function runDe(o: Options): void {
@@ -92,12 +97,3 @@ export function runDe(o: Options): void {
   if (o.list) return;
   write('de', out, _note, o.out);
 }
-
-const args = process.argv.slice(2);
-const flag = (name: string): string | undefined => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : undefined; };
-const country = args[0];
-const out = flag('--out'), dept = flag('--dept');
-const options: Options = { list: args.includes('--list'), ...(out !== undefined ? { out } : {}), ...(dept !== undefined ? { depts: dept.split(',') } : {}) };
-if (country === 'fr') runFr(options);
-else if (country === 'de') runDe(options);
-else { console.error('usage : tsx src/climate/normals-cli.ts fr|de [--list] [--out chemin] [--dept 06,75]'); process.exit(2); }

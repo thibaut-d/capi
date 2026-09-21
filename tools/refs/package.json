@@ -6,8 +6,8 @@
   "scripts": {
     "build": "tsx src/build.ts",
     "check": "tsx src/build.ts --check",
-    "normals:fr": "tsx src/climate/normals-cli.ts fr",
-    "normals:de": "tsx src/climate/normals-cli.ts de",
+    "normals:fr": "tsx src/climate/normals-main.ts fr",
+    "normals:de": "tsx src/climate/normals-main.ts de",
     "test": "vitest run",
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },

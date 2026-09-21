@@ -60,7 +60,6 @@ export const climateCityNormalsSchema = z.object({
   frostFreeDays: z.number().nullable(),
   yearsWithoutSpringFrost: z.number(),
   rrYear: z.number(),
-  rrAprSep: z.number().optional(),
   rrWarmHalf: z.number().optional(),
   dryMonths: z.number(),
   distanceKm: z.number().optional(),
