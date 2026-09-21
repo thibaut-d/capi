@@ -10,7 +10,8 @@ fiches de référence dans [docs/design/reference/](../design/reference/) ; vers
 `highlights`, `related`, `forms[].image`, `fruit.color.sequence`, `flowerDays`, `originPoint`,
 `scovilleShu.basis`, `kind` info-only, `plantsOnly`, `estimated` sur les notes ; `badge`,
 `summary`, `identity.highlight`, `accent` saisi retirés ; règles du validateur § 4.1, définition
-de la culture § 4.3, référentiels § 4.7). C'est cette version que le schéma Zod exécutera. Peut évoluer ; le schéma
+de la culture § 4.3, référentiels § 4.7) ; **v4.1 le 2026-09-21** : `identity.nameOrigin`
+optionnel (§ 4.1). C'est cette version que le schéma Zod exécutera. Peut évoluer ; le schéma
 Zod est la version exécutable et les deux se mettent à jour dans le même commit.
 
 **Ce qui a changé entre la v1 (matin du 2026-09-17) et la v2** : le bloc « modes de culture »
@@ -368,6 +369,7 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   "identity": {
     "origin":    { "fr": "Caroline du Sud, USA" },
     "originPoint": { "lat": 35.0, "lon": -80.9 },   // optionnel ; un point sur la mini-carte muette (décision 9)
+    "nameOrigin": { "fr": "« Reaper » : la Faucheuse, pour le choc du piquant" },   // optionnel (v4.1) ; ce que le nom veut dire, quand c'est su ou savoureux
     "breeder":   { "fr": "Ed Currie" },
     "breederYear": 2013,                            // optionnel
     "selectedAt": {                               // où la variété a été sélectionnée — son climat de naissance (breeders-geography.json)
@@ -442,6 +444,12 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
 - **`plant.heightCm`** est la hauteur *naturelle* ; la hauteur atteignable avec taille est une
   dérivation du moteur (`heightCm.min` et `pruningTolerance`), jamais un champ.
 - **`estimated`** : chemins de `traits` qui sont des estimations ; l'écran préfixe « ~ ».
+- **`identity.nameOrigin`** (décision du 2026-09-21) : optionnel, une ou deux lignes, **seulement
+  quand l'origine du nom est documentée ou vaut l'anecdote** (Putaparió : le juron « ¡puta que lo
+  parió! » que le piquant arrache, ASALE + Arca del Gusto chilien ; Carolina Reaper : la
+  Faucheuse). Une traduction d'usage, jamais littérale ; absent sinon — pas de « nom de
+  l'obtenteur » ni de « nom du lieu » remplis pour remplir. Affiché en mode expert (§ 3, bloc 10),
+  sourcé comme le reste de `identity`.
 - **`identity.selectedAt`** : le climat où la variété est née. `zone` et `environment`
   sont lus par le moteur : « précoce », « productive », « 90 jours » sont *relatifs à cette zone*.
   Si la case été de l'utilisateur est plus faible que celle du lieu de sélection (E3 chez

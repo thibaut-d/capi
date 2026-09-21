@@ -10,6 +10,39 @@ du Gran Chaco, polymorphe pour le piquant (0 à ~75 000 SHU), fruits de ~2,5 cm 
 - [van Zonneveld et al. 2015](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0134663) — *PLoS ONE* ★★ · CC BY · *C. chacoense* parmi les sauvages criblés en Bolivie-Pérou.
 - [Capsicum chacoense](https://en.wikipedia.org/wiki/Capsicum_chacoense) — Wikipédia, CC BY-SA 4.0 ★ · « compact perennial (annual in cooler climates) shrubs », 80 cm-1 m ; noms : tova, covincho (Paraguay), ají putaparió (Argentine), ají puta madre (Chili) ; 0-75 000 SHU.
 
+## Origine du nom (`identity.nameOrigin`, 2026-09-21)
+
+**Valeur proposée** : « Putaparió : le juron que le piquant arrache — *¡puta que lo parió!*, notre
+« putain de merde ! ». Grade **B** : le sens est attesté par un dictionnaire académique et un
+catalogue patrimonial officiel, mais aucun des deux ne date le nom ni ne cite un témoignage
+d'origine. Traduction d'usage, jamais littérale (« la pute qui l'a mis au monde » est le mot à
+mot, personne ne le dit ainsi en français).
+
+- [putaparió — Diccionario de americanismos (ASALE)](https://www.asale.org/damer/putapari%C3%B3) ★★★
+  · lu le 2026-09-21 · entrée : « *Ar:NO, Ur.* ají, planta ; ají, fruto » — nom populaire d'un ají
+  dans le **Nord-Ouest argentin et en Uruguay** ; le dictionnaire donne le mot, pas l'étymologie.
+- [Arca del Gusto — Chile (Consejo de la Cultura, 2014)](https://www.cultura.gob.cl/wp-content/uploads/2014/12/arca-del-gusto.pdf) ★★★
+  · PDF 204 p., p. 47, « Ají putaparió (*Capsicum chacoense* Hunz.) » : « variedad de ají pequeño
+  caracterizado por un sabor muy picante y utilizado principalmente como condimento […]
+  Originario de los valles nortinos, el putaparió **debe su nombre a la reacción que provoca en
+  los comensales que lo degustan**. Comunidades asociadas : Región de Arica y Parinacota, San
+  Miguel de Azapa. Alcance de mercado : regional. » — la seule source qui explique le nom, et
+  qui place le mot au **Chili** (vallée d'Azapa) alors que l'ASALE le place en Argentine et
+  Uruguay : le nom court toute la façade sud-andine, l'espèce aussi.
+- [Capsicum chacoense — Wikipédia EN](https://en.wikipedia.org/wiki/Capsicum_chacoense) — CC BY-SA 4.0 ★
+  · « ají putaparió » (Argentine), « ají puta madre » (Chili) : « these two latter appellations
+  make reference to its spicy flavor, which often provokes swearing when eating it » — même
+  logique pour les deux noms, et pour les étiquettes commerciales *Puta Madre* / *Hijo de Puta
+  Madre* (dossiers voisins, même espèce).
+- [Putapario — Pepperfriends](https://www.pepperfriends.org/dbpf/putapario_001.asp?param=1) ★
+  · lu le 2026-09-21 · confirme la vente de graines sous ce nom comme accession de *C. chacoense*
+  (2n = 24, photos fleur/fruits/plante) ; origine, piquant et nom **non renseignés**. Illustre que
+  « Putapario » est un nom vernaculaire d'espèce vendu comme s'il était une variété — pas de
+  sélection nommée derrière.
+
+À corriger dans la fiche brouillon : `Origine : Argentine (Putapario)` traite le nom comme un lieu.
+Origine = Gran Chaco (Barboza 2022, ci-dessus) ; le nom, lui, est un juron.
+
 ## Images
 - [Capsicum chacoense plant (en fleur)](https://commons.wikimedia.org/wiki/File:Capsicum_chacoense_plant.jpg) — Horticulturalist RJ · **Licence : CC BY-SA 4.0** · Pages : « Photo (fiche variété) ».
 - [Capsicum chacoense flower](https://commons.wikimedia.org/wiki/File:Capsicum_chacoense_flower.jpg) — Horticulturalist RJ · CC BY-SA 4.0 · fleur en gros plan.
