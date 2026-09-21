@@ -3,7 +3,13 @@
 **Aji Benito** — lignée relevée le 2026-09-20 dans les catalogues de **7 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. baccatum* (6) — à confirmer. SHU annoncés : 37,000 SHU · 1,000-5,000 Scoville · 15 000 – 25 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : *C. baccatum* de Bolivie, population : fruits de quelques centimètres à chair épaisse, « fruity sweetness » et piquant assez marqué, 80–90 jours ; aucun SHU publié (les vendeurs annoncent 20 000–50 000). Sept producteurs européens la vendent.
+
+## Sources indépendantes (lues le 2026-09-21)
+- [Aji Benito Pepper Seeds](https://www.tradewindsfruit.com/capsicum-baccatum-aji-benito-pepper-seeds) — Trade Winds Fruit, États-Unis, anglais, fiche semence (niveau D)
+  · Droits : **inspiration seule (© Trade Winds Fruit)**
+  · Pages : « Identité », « Le fruit », « Précocité »
+  · Ce qu'on y prend : « Originally from Bolivia » ; *C. baccatum* population ; fruits « up to a few inches long », chair épaisse ; « fruity sweetness » et « fairly hot heat » ; 80–90 jours.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Aji Benito – C. baccatum](https://www.barney.dk/products/aji-benito-c-baccatum) — Bjarne's frø og planter, Danemark, fiche semence
@@ -36,5 +42,5 @@ Espèce annoncée : *C. baccatum* (6) — à confirmer. SHU annoncés : 37,000 S
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. baccatum* · « 1,000-5,000 Scoville » · type traditionnel / heirloom (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres — les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

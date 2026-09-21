@@ -3,7 +3,13 @@
 **Aji Challuaruro** — lignée relevée le 2026-09-20 dans les catalogues de **7 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : amarillo, rojo.
 Espèce annoncée : *C. baccatum* (7) — à confirmer. SHU annoncés : 50,000 to 100,000 Scoville · 10.000-30.000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom, population fixée.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : *C. baccatum* var. *pendulum* des hauteurs du Pérou, cueilli sauvage et vendu sur les marchés ; gousses lisses de 10 cm, blanc osseux taché de violet → jaune profond, croquantes et sucrées ; plant de 1,5 m et plus (taillable à 90 cm). Piquant contradictoire : 500–2 000 SHU (HR Seeds) contre 20 000–50 000 chez d'autres vendeurs — à afficher tel quel.
+
+## Sources indépendantes (lues le 2026-09-21)
+- [Aji Challuaruro Amarillo Pepper](https://www.hrseeds.com/product-page/aji-challuaruro-amarillo-pepper) — HR Seeds, États-Unis, anglais, fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2015–2026 HRSeeds)**
+  · Pages : « Identité », « Le fruit », « La plante »
+  · Ce qu'on y prend : « This wild pepper originates from the highlands of Peru but is cultivated and sold in the street markets » ; *C. baccatum* var. *pendulum* ; 500–2 000 SHU ; gousses ≈ 10 cm, peau lisse, os → taches violettes → jaune profond ; plant > 1,5 m, taillable à ≈ 90 cm ; « smooth crunchy sweetness » ; gril, friture, pickles, séchage.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Aji Challuaruro - C.Baccatum](https://www.barney.dk/products/aji-challuaruro-c-baccatum) — Bjarne's frø og planter, Danemark, fiche semence
@@ -44,5 +50,5 @@ Espèce annoncée : *C. baccatum* (7) — à confirmer. SHU annoncés : 50,000 t
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. baccatum* · « 50,000 to 100,000 Scoville » · type traditionnel / heirloom · forme « amarillo » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres — les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

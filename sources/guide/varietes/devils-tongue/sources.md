@@ -3,7 +3,17 @@
 **Devils Tongue** — lignée relevée le 2026-09-20 dans les catalogues de **7 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolate, red, white, yellow.
 Espèce annoncée : *C. chinense* (10) — à confirmer. SHU annoncés : 125,000-500,000 Scoville · 100,000-350,000 Scoville · 100,000–300,000 Scoville · 500.000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : Trouvé dans les années 1990 dans un champ de habaneros d'une ferme amish de Pennsylvanie, *C. chinense* proche du Fatalii (plus lisse, plus petit) : gousses courbes en pointe « comme une langue », jaune-orange au type, formes rouge (plus sucrée et plus forte), chocolat et blanche ; 125 000–325 000 SHU (500 000+ annoncés pour la rouge par certains vendeurs), fruité et citronné.
+
+## Sources indépendantes (lues le 2026-09-21)
+- [Devil's Tongue Pepper Guide](https://pepperscale.com/devils-tongue-pepper/) — PepperScale, anglais, fiche encyclopédique (niveau E)
+  · Droits : **inspiration seule (© PepperScale, 2023)**
+  · Pages : « Identité », « Le fruit », « Formes »
+  · Ce qu'on y prend : « discovered by chance in an Amish country habanero patch during the 1990s » (États-Unis) ; *C. chinense* ; 125 000–325 000 SHU (médiane 225 000) ; jaune-orange au type, rouge « slightly hotter and sweeter », brune « more subtle, earthy » ; 5–8 cm, courbe et pointu ; fruité, agrumes, légèrement acidulé.
+- [Devil's Tongue Pepper: All About Them](https://www.chilipeppermadness.com/chili-pepper-types/hot-chili-pepper-types/devils-tongue-chili-peppers/) — Chili Pepper Madness, anglais, fiche encyclopédique (niveau E)
+  · Droits : **inspiration seule (© Chili Pepper Madness)**
+  · Pages : « Lignée », « Goût »
+  · Ce qu'on y prend : Pennsylvanie, fermier amish, parmi des habaneros ; ascendance incertaine, famille habanero ; ressemble au Fatalii « but features smoother skin and smaller size » ; 125 000–325 000 SHU ; vert → jaune vif ; un même plant porte parfois des gousses chocolat ou jaunes à côté des rouges ; « sweet, fruity flavor » ; remplace le habanero, poudre.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Devils Tongue Yellow – C. chinense](https://www.barney.dk/products/devils-tongue-yellow-c-chinense-2) — Bjarne's frø og planter, Danemark, fiche semence
@@ -72,5 +82,5 @@ Espèce annoncée : *C. chinense* (10) — à confirmer. SHU annoncés : 125,000
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 100,000–300,000 Scoville » · type traditionnel / heirloom · forme « yellow » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres — les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

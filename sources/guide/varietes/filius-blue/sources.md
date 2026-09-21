@@ -3,7 +3,17 @@
 **Filius Blue** — lignée relevée le 2026-09-20 dans les catalogues de **7 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (5) — à confirmer. SHU annoncés : 40,000-50,000 Scoville · 30 000 – 50 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : Ornementale comestible *C. annuum* compacte (≈ 45 cm, pérenne ligneuse en climat chaud), nommée pour ses fruits ovales bleu-violet qui mûrissent rouge ; « believed to have originated in Mexico » ; piquant de niveau cayenne, réputé plus fort jeune (bleu) que mûr selon les sources ; 80–90 jours.
+
+## Sources indépendantes (lues le 2026-09-21)
+- [Capsicum annuum 'Filius Blue'](https://florafinder.org/Species/Capsicum_annuum_Filius_Blue.php) — FloraFinder, anglais, fiche botanique de jardin (niveau E)
+  · Droits : **inspiration seule (© FloraFinder.org)**
+  · Pages : « Identité », « La plante », « Le fruit »
+  · Ce qu'on y prend : « named for the blue color of the young fruits, are believed to have originated in Mexico » ; jusqu'à 45 cm, très ramifié ; annuel en climat frais, « woody perennial » en climat chaud ; fruits ovales brillants 1,3–2 cm, bleu-violet → rouge.
+- [Filius Blue Hot Pepper Seeds](https://www.rareseeds.com/pepper-hot-filius-blue) — Baker Creek Heirloom Seeds, États-Unis, anglais, fiche semence (niveau D)
+  · Droits : **inspiration seule (© Baker Creek)**
+  · Pages : « Culture », « Piments d'ornement »
+  · Ce qu'on y prend : *C. annuum* ; plants compacts « with a wonderful bluish tinge » ; piquant comparable au cayenne, « may even increase as they ripen from blue to red » (d'autres sources disent l'inverse : plus fort jeune) ; 80–90 jours.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Filius Blue - C. annuum](https://www.barney.dk/products/filius-blue-c-annuum) — Bjarne's frø og planter, Danemark, fiche semence
@@ -36,5 +46,5 @@ Espèce annoncée : *C. annuum* (5) — à confirmer. SHU annoncés : 40,000-50,
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · « 40,000-50,000 Scoville » · type traditionnel / heirloom (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres — les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

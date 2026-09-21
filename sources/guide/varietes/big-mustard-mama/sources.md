@@ -3,7 +3,13 @@
 **Big Mustard Mama** — lignée relevée le 2026-09-20 dans les catalogues de **7 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (5) — à confirmer. SHU annoncés : 1 200 000 – 1 800 000 SHU · 1.000.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : sélection en cours.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-21)** : Variante moutarde de la lignée « Big Mama » de Troy Primeaux (Louisiane) : Naga Morich × 7 Pot Douglah, envoyée d'abord en rouge (« Big Red Mama Naga »), puis déclinée en jaune et chocolat/noir par d'autres cultivateurs (Jami Hendricks parmi les premiers) ; *C. chinense*, ≈ 1 M SHU annoncés, peau rugueuse et parois fines type Fatalii. Fiche à lier à Big Black Mama (lignée).
+
+## Sources indépendantes (lues le 2026-09-21)
+- [Big Yellow Mama Pepper Seeds](https://www.tyler-farms.com/big-yellow-mama-pepper-seeds/) — Tyler Farms, États-Unis, anglais, fiche semence (niveau D)
+  · Droits : **inspiration seule (© Tyler Farms)**
+  · Pages : « Lignée », « Le fruit »
+  · Ce qu'on y prend : Troy Primeaux, « crossing the 7 Pot Douglah and the Naga Morich » ; parente de Big Black Mama ; 750 000–1 000 000 SHU ; peau rugueuse, parois fines « similar to Fatalii » ; « fruity, citrus-like flavor » ; sauces citronnées, poudre. Bounty Hunter Seeds (403 aux agents) raconte les couleurs envoyées à Primeaux par Jami Hendricks — cité d'après l'extrait de recherche, page non ouverte.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Big Mustard Mama Chilisamen](https://chilibaron.ch/produkt/big-mustard-mama-chilisamen/) — Chilibaron, Suisse, fiche semence
@@ -40,5 +46,5 @@ Espèce annoncée : *C. chinense* (5) — à confirmer. SHU annoncés : 1 200 00
   · Ce qu'on y prend : prix 4.80 EUR (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres — les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
