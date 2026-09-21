@@ -3,7 +3,13 @@
 **The Beast** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : red.
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 1,500,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Carolina Reaper × Chocolate Nagabrain de Brian Seal (États-Unis) : *C. chinense* rouge (« The Beast Red ») aux fruits tourmentés de ~4 cm vert → rouge, fruité-poivré, 1 000 000–1 500 700 SHU annoncés (aucune mesure) ; plant compact de 60–120 cm à branches basses, fructifie la première année, 75–140+ jours, pérenne en pot de 4 L. À cuisiner, pas à croquer.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [The Beast Red Pepper](https://www.hrseeds.com/product-page/the-beast-red-pepper) — HR Seeds (États-Unis), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© 2015–2026 HR Seeds)**
+  · Pages : « Identité », « Le fruit », « Force », « Petit pot »
+  · Ce qu'on y prend : obtenteur Brian Seal (USA) ; Carolina Reaper × Chocolate Nagabrain ; *C. chinense* ; 1 000 000–1 500 700 SHU ; ~4,5 cm, « very gnarly », vert → rouge ; « fruity peppery taste », cuisson seulement ; 60–120 cm, branches basses ; 75–140+ jours ; pot de 4 L, pérenne.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [The Beast](https://www.gorolchilli.cz/eshop/the-beast) — Gorol Chilli, Tchéquie, fiche semence
@@ -24,5 +30,5 @@ Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 1,500,00
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 1,500,000 SHU » · population fixée · forme « red » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

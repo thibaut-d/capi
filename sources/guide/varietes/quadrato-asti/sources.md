@@ -3,7 +3,17 @@
 **Quadrato Asti** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : rosso.
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Poivron doux piémontais (*C. annuum*) de la Motta di Costigliole d'Asti, **Presidio Slow Food** depuis août 2021 : gros fruits carrés à 3–4 lobes de 12–15 cm et ~200 g, chair épaisse, jaune (« Giallo ») ou rouge (« Rosso »), très sucrés ; venu de Provence (« pèbroun » → « povron »), cultivé au moins depuis 1914, apogée dans les années 1960–70, presque disparu au profit du noisetier. Sans piquant ; population fixée.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Peperone Quadrato, piatto tipico della tradizione piemontese](https://visit.asti.it/en/scopri-asti/gusto/materie-prime/peperone-quadrato/) — Visit Asti (office de tourisme, Italie), fiche patrimoniale (niveau C)
+  · Droits : **inspiration seule (© Comune di Asti)**
+  · Pages : « Identité », « Histoire », « Le fruit »
+  · Ce qu'on y prend : Motta di Costigliole d'Asti, « little California » ; « The first evidence of cultivation dates to 1914 » ; quatre lobes ; chair épaisse ; jaune ou rouge ; « intense and sweet taste, derived from high sugar content » ; apogée années 1960–70 ; Presidio Slow Food août 2021.
+- [Peperone Quadrato d'Asti Giallo (Capsicum annuum)](https://www.cercatoridisemi.com/product-page/peperone-quadrato-d-asti-capsicum-annuum) — Cercatori di Semi (Italie), fiche semence (niveau D) — **d'après l'extrait de recherche, page non ouverte**
+  · Droits : **inspiration seule**
+  · Pages : « Le fruit »
+  · Ce qu'on y prend : fruit carré à 3–4 lobes, ~200 g, 12–15 cm de haut et de large ; deux couleurs, jaune et rouge ; origine provençale (« pèbroun » → « povron »).
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Paprika 'Quadrato d'Asti rosso'](https://kwekerijkweek.be/products/rode-blokpaprika-zaden) — Kwekerij KWEEK, Belgique, fiche semence
@@ -24,5 +34,5 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · type traditionnel / heirloom · forme « rosso » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

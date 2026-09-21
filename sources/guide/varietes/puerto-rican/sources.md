@@ -3,7 +3,13 @@
 **Puerto Rican** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : yellow.
 Espèce annoncée : *C. chinense* (3) — à confirmer. SHU annoncés : 100,000-250,000 Scoville · 100 000 – 200 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : La lignée vendue en Europe est le **Puerto Rican Yellow** : *C. chinense* portoricain à petits fruits lanterne de 2,5–4 cm vert → jaune (épaule violette au soleil), chaleur « basse pour un habanero » mais annoncée 90 000–425 000 SHU par HR Seeds (100 000–250 000 chez les vendeurs européens), sucré-citronné ; plant de 30–60 cm (~25 cm en pot), très productif, facile, 71–100+ jours, hivernable, population ouverte.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Puerto Rican Yellow Pepper](https://www.hrseeds.com/product-page/puerto-rican-yellow-pepper) — HR Seeds (États-Unis), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© 2015–2026 HR Seeds)**
+  · Pages : « Identité », « Le fruit », « Force », « Petit pot »
+  · Ce qu'on y prend : Porto Rico ; *C. chinense* ; 90 000–425 000 SHU ; ~2,5 cm, vert → jaune, épaule noire au soleil ; 30–60 cm (~25 cm en pot, ornemental) ; « very productive variety and easy to grow in northern climates » ; 71–100+ jours ; « open pollinated » ; pérenne en pot.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Puerto Rican Yellow](https://chililovers.nu/produkt/puerto-rican-yellow/) — ChiliLovers.nu (Heat & Smoke AB), Suède, fiche semence
@@ -24,5 +30,5 @@ Espèce annoncée : *C. chinense* (3) — à confirmer. SHU annoncés : 100,000-
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 100,000-250,000 Scoville » · type traditionnel / heirloom · forme « yellow » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

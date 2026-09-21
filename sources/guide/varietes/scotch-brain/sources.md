@@ -3,7 +3,13 @@
 **Scotch Brain** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : orange, red, yellow.
 Espèce annoncée : *C. chinense* (3) — à confirmer. SHU annoncés : 800 000–1 000 000 SHU · 700 000–900 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Scotch Bonnet × 7 Pot Yellow Brain Strain (*C. chinense*), obtenteur non crédité publiquement, stabilisé en Europe : fruits jaunes (formes orange et rouge aussi vendues) « balle de golf » bosselés, parfois à queue, placenta huileux ; 300 000–800 000 SHU (Hippy Seed) à 1 000 000 (vendeurs européens) ; fruité-citronné puis chaleur montante ; **« pas entièrement stable »** mais constant sur trois saisons selon Hippy Seed. Parent du Goat Brains.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Scotch Brain Chilli](https://thehippyseedcompany.com/product/scotch-brain-chilli/) — The Hippy Seed Company (Australie), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© The Hippy Seed Company)**
+  · Pages : « Identité », « Force », « Goût », « Stabilité »
+  · Ce qu'on y prend : « Hybrid of Scotch Bonnet and Yellow Brain Strain 7 pod » ; *C. chinense* ; « around 300,000 to 800,000 SHU » ; jaune chaud, bosselé, « golf ball-sized » ; fruité + goût chinense ; « While not entirely stable, the Scotch Brain Chilli has shown consistent performance over three seasons ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Scotch Brain Red](https://chililovers.nu/produkt/scotch-brain-red/) — ChiliLovers.nu (Heat & Smoke AB), Suède, fiche semence
@@ -28,5 +34,5 @@ Espèce annoncée : *C. chinense* (3) — à confirmer. SHU annoncés : 800 000�
   · Ce qu'on y prend : prix 3.99 GBP · forme « yellow » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
