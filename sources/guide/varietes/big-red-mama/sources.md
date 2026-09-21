@@ -3,7 +3,13 @@
 **Big Red Mama** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 1.000.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée, sélection en cours.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Variante rouge de la Big Black Mama de Troy Primeaux (*C. chinense*, Naga Morich × Douglah) ; ~1 000 000 SHU annoncés (750 000+ chez d'autres), plus fruité-citronné et moins fort que la noire ; **encore instable** (forme des fruits variable) selon Semi Strani. Obtenteur de la lignée mère : Troy Primeaux (7 Pot Primo).
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Big Red Mama Chili Seeds](https://www.semistrani.it/Big-Red-Mama-Hot-Chili-Pepper-Seeds) — Semi Strani di Carlo Martini (Italie), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Semi Strani)**
+  · Pages : « Identité », « Force », « Stabilité »
+  · Ce qu'on y prend : « red variant of the legendary Big Black Mama » de Troy Primeaux ; Naga Morich × Douglah ; ~1 M SHU ; fruits rouges ridés, productif ; « somewhat unstable », fruits plus ou moins allongés.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Big Red Mama - C. chinense](https://www.barney.dk/products/big-red-mama-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -28,5 +34,5 @@ Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 1.000.00
   · Ce qu'on y prend : prix 3.99 GBP (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

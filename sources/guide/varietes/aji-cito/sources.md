@@ -3,7 +3,13 @@
 **Aji Cito** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. baccatum* (3) — à confirmer. SHU annoncés : 100,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom, sélection en cours.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : *C. baccatum* des hauts plateaux péruviens, réputé le baccatum le plus fort du commerce (~100 000 SHU, chiffre attribué au Chile Pepper Institute de NMSU mais **non retrouvé sur une page NMSU** : niveau D). Fruits torpille 5 × 1 cm vert → orange, chair fine, notes de haricot et d'agrumes ; plant > 1 m même en pot. Obtenteur inconnu ; cinq producteurs européens. Chilipeppermadness (403) et HR Seeds (404) non ouverts.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Aji Cito](https://thehippyseedcompany.com/product/aji-cito/) — The Hippy Seed Company (Australie), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© The Hippy Seed Company)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « from the highlands of Peru » ; « 100,000 SHU according to the Chilli Pepper Institute at NMSU » ; torpille 5 × 1 cm vert → orange ; « bean & citrus » ; > 1 m en pot ; très productif.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Aji Cito Chilisamen](https://chilibaron.ch/produkt/aji-cito-chilisamen-2/) — Chilibaron, Suisse, fiche semence
@@ -28,5 +34,5 @@ Espèce annoncée : *C. baccatum* (3) — à confirmer. SHU annoncés : 100,000 
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. baccatum* · « 100,000 Scoville » · type traditionnel / heirloom (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

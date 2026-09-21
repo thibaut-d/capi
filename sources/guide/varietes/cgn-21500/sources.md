@@ -3,7 +3,13 @@
 **CGN 21500** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (4) — à confirmer. SHU annoncés : 80,000 to 120,000 SHU · 20 000–30 000 SHU · 400.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Accession de la banque de gènes CGN (Wageningen) : population traditionnelle brésilienne de *C. chinense* aussi vendue « Sunset Peach » / « Purple Peach », fruits de 1,5–2,5 cm vert → pêche avec des touches violettes (anthocyanes), doux-fruité-floral, ~100 000 SHU selon Pepper Geek mais 1 400–18 000 chez certains vendeurs — **contradiction majeure** à afficher. Plant 90–150 cm très ramifié dès la base, productif tardif.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [CGN 21500 Peppers](https://peppergeek.com/cgn-21500-peppers/) — Pepper Geek (États-Unis), article cultivateur (niveau E)
+  · Droits : **inspiration seule (© Pepper Geek 2021, mis à jour 2024)**
+  · Pages : « Identité », « Le fruit », « Force », « La plante »
+  · Ce qu'on y prend : population traditionnelle brésilienne cataloguée à la CGN Wageningen ; *C. chinense* type habanero ; ~100 000 SHU ; 2–2,5 cm × 1,3–2,5 cm ; « green to peach with purple accents (anthocyanins) » ; alias Sunset Peach / Purple Peach ; « sweet and fruity… slightly floral » ; 0,9–1,5 m, branches dès le bas, fruits tard en saison.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [CGN 21500 - C. chinense](https://www.barney.dk/products/cgn-21500-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -28,5 +34,5 @@ Espèce annoncée : *C. chinense* (4) — à confirmer. SHU annoncés : 80,000 t
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 80,000 to 120,000 SHU » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

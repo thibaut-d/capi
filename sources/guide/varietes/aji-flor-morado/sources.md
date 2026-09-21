@@ -3,7 +3,13 @@
 **Aji Flor Morado** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : stripey, stripey f4.
 Espèce annoncée : *C. baccatum* (4) — à confirmer. SHU annoncés : 30,000-50,000 Scoville · 10,000-40,000 Scoville · 30,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : sélection en cours, type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : *C. baccatum* semi-sauvage à **fleurs violettes** (« flor morado »), collecté au Brésil et introduit par Christopher Phillips (HR Seeds) ; population ouverte, 85–100 jours et plus, plant > 90 cm qui s'hiverne bien. Fruits ~5,7 cm vert → rouge, 20 000–40 000 SHU annoncés. Vendu aussi sous « Flor Morado » (regroupé par le relevé).
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Purple Flowered Baccatum Pepper (Aji Flor Morado)](https://www.hrseeds.com/product-page/purple-flowered-baccatum-pepper) — HR Seeds (États-Unis, introducteur), fiche semence de l'introducteur (niveau D)
+  · Droits : **inspiration seule (© HR Seeds)**
+  · Pages : « Identité », « La plante », « Le fruit »
+  · Ce qu'on y prend : « introduced by Christopher Phillips » ; Brésil ; fleurs violettes ; fruits 5,7 cm vert → rouge ; 20 000–40 000 SHU ; > 90 cm ; « open pollinated », semi-sauvage ; 85–100+ jours ; hivernage possible.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Aji Flor Morado](https://chillichumpseeds.com/s/aji-flor-morado/) — ChilliChump Seeds, Royaume-Uni, fiche semence
@@ -36,5 +42,5 @@ Espèce annoncée : *C. baccatum* (4) — à confirmer. SHU annoncés : 30,000-5
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. baccatum* · « 10,000-40,000 Scoville » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
