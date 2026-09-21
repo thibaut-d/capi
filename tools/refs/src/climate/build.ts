@@ -15,7 +15,7 @@ const REFS = new URL('../../../../packages/content/refs/', import.meta.url);
 export const DEFAULT_PATHS: RefsPaths = {
   cities: { src: new URL('climate-reference-cities.csv', DOCS), out: new URL('climate/cities.json', REFS) },
   copies: [
-    ...(['fr', 'de'] as const).map((name) => ({ label: `climate/${name}.json`, src: new URL(`climate-normals-${name}.json`, DOCS), out: new URL(`climate/${name}.json`, REFS), schema: climateNormalsSchema })),
+    ...(['fr', 'de', 'uk'] as const).map((name) => ({ label: `climate/${name}.json`, src: new URL(`climate-normals-${name}.json`, DOCS), out: new URL(`climate/${name}.json`, REFS), schema: climateNormalsSchema })),
     { label: 'breeders-geography.json', src: new URL('breeders-geography.json', DOCS), out: new URL('breeders-geography.json', REFS), schema: breedersGeographySchema },
     { label: 'variety-selected-at.json', src: new URL('variety-selected-at.json', DOCS), out: new URL('variety-selected-at.json', REFS), schema: varietySelectedAtFileSchema },
   ],

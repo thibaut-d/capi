@@ -29,6 +29,14 @@ describe('refs/climate', () => {
     expect(de.cities.length).toBeGreaterThan(0);
     expect(de.cities).toHaveLength(normalsCount('de'));
   });
+  it('valide les normales britanniques (résolution mensuelle : champs quotidiens null, villes sans station avec leur raison)', () => {
+    const uk = climateNormalsSchema.parse(load('../refs/climate/uk.json'));
+    expect(uk.cities).toHaveLength(normalsCount('uk'));
+    const found = uk.cities.filter((c) => !('missing' in c));
+    expect(found.length).toBeGreaterThan(0);
+    for (const c of found) expect(c).toMatchObject({ resolution: 'monthly', gddSummerDaily: null, lastSpringFrost: null, frostFreeDays: null });
+    for (const c of uk.cities) if ('missing' in c) expect(typeof c.reason).toBe('string');
+  });
 });
 
 // Incohérences connues des données (à vider au fil des corrections) : aucune au 2026-09-22.

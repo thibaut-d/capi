@@ -34,6 +34,7 @@ describe('run : tout refs/', () => {
     writeFileSync(join(dir, 'cities.csv'), CSV);
     writeFileSync(join(dir, 'normals-fr.json'), normals('fr'));
     writeFileSync(join(dir, 'normals-de.json'), normals('de'));
+    writeFileSync(join(dir, 'normals-uk.json'), normals('uk'));
     writeFileSync(join(dir, 'breeders-geography.json'), breeders);
     writeFileSync(join(dir, 'variety-selected-at.json'), selectedAt);
     paths = {
@@ -41,6 +42,7 @@ describe('run : tout refs/', () => {
       copies: [
         { label: 'climate/fr.json', src: u('normals-fr.json'), out: u('fr.json'), schema: climateNormalsSchema },
         { label: 'climate/de.json', src: u('normals-de.json'), out: u('de.json'), schema: climateNormalsSchema },
+        { label: 'climate/uk.json', src: u('normals-uk.json'), out: u('uk.json'), schema: climateNormalsSchema },
         { label: 'breeders-geography.json', src: u('breeders-geography.json'), out: u('out-breeders.json'), schema: breedersGeographySchema },
         { label: 'variety-selected-at.json', src: u('variety-selected-at.json'), out: u('out-selected-at.json'), schema: varietySelectedAtFileSchema },
       ],
@@ -57,6 +59,7 @@ describe('run : tout refs/', () => {
     expect(cities[0]).toMatchObject({ name: 'Nice', alt: 4 });
     expect(readFileSync(join(dir, 'fr.json'), 'utf8')).toBe(normals('fr'));
     expect(readFileSync(join(dir, 'de.json'), 'utf8')).toBe(normals('de'));
+    expect(readFileSync(join(dir, 'uk.json'), 'utf8')).toBe(normals('uk'));
     expect(readFileSync(join(dir, 'out-breeders.json'), 'utf8')).toBe(breeders);
     expect(readFileSync(join(dir, 'out-selected-at.json'), 'utf8')).toBe(selectedAt);
     expect(run(true, paths)).toBe(0);

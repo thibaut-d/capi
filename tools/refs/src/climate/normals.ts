@@ -8,8 +8,10 @@ export const MON = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', '
 /** Une journée d'observation : mois et jour 1-based, mesures absentes = null. */
 export type Day = { y: number; m: number; dd: number; tn: number | null; tx: number | null; tm: number | null; rr: number | null };
 export type StationDays = { id: string; name: string; lat: number; lon: number; alt: number; days: Day[] };
-/** Ce que calcule normals() : la ville, le département, la distance et la source sont ajoutés par la CLI. */
-export type Normals = Omit<ClimateCityNormals, 'name' | 'dept' | 'distanceKm' | 'source'>;
+/** Grandeurs communes aux deux résolutions : la ville, le département, la distance et la source sont ajoutées par la CLI. */
+export type NormalsBase = Omit<ClimateCityNormals, 'name' | 'dept' | 'distanceKm' | 'source' | 'resolution'>;
+/** Ce que calcule normals() sur des journées : les grandeurs quotidiennes sont toujours présentes. */
+export type Normals = NormalsBase & { gddSummerDaily: number; gddYearDaily: number; yearsWithoutSpringFrost: number };
 
 /** Jour de l'année (1er janvier = 1), années bissextiles comprises. */
 export function doy(y: number, m: number, dd: number): number {
@@ -92,6 +94,6 @@ export function normals(s: StationDays, { south = false }: { south?: boolean } =
 }
 
 /** Une ligne de journal par ville, pour lire le résultat d'un coup d'œil pendant la génération. */
-export function line(name: string, n: Normals): string {
+export function line(name: string, n: NormalsBase): string {
   return `${name.padEnd(20)} ${String(n.station).slice(0, 24).padEnd(24)} alt ${String(n.alt).padStart(4)} | tnW ${n.tnWarm} (${n.warmMonth}) txW ${n.txWarm} tnC ${n.tnCold} | GDD été quotidien ${n.gddSummerDaily} (mensuel ${n.gddSummerMonthly}) an ${n.gddYearDaily} | gel ${n.frostDays} j, dernière ${n.lastSpringFrost}, première ${n.firstAutumnFrost}, sans gel ${n.frostFreeDays} j | P ${n.rrYear} mm`;
 }

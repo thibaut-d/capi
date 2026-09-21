@@ -1974,3 +1974,111 @@ valeurs numériques sont identiques** (DE : 3 829 valeurs sur 51 villes ; FR : 5
    français devient `rrWarmHalf` (même somme avril-septembre, nom valable dans les deux
    hémisphères), comme en Allemagne.
 
+## Normales Met Office (Royaume-Uni) pour 22 des 58 villes britanniques (2026-09-22)
+
+**Source.** Les « historic station data » du Met Office
+([index](https://www.metoffice.gov.uk/research/climate/maps-and-data/historic-station-data),
+fichiers `…/pub/data/weather/uk/climate/stationdata/<station>data.txt`) : **37 stations**, séries
+**mensuelles** (moyenne des maxima `tmax`, des minima `tmin`, jours de gel sous abri `af`, pluie
+`rain`, ensoleillement ignoré), sous **Open Government Licence v3.0** — réutilisation commerciale
+permise avec la mention « Contains public sector information licensed under the Open Government
+Licence v3.0 » (Met Office). Les 37 fichiers ont été ouverts (HTTP 200) et mis en cache dans `tmp-uk/`.
+Pipeline : `tools/refs` (`pnpm --filter @capi/refs normals:uk`, `sources/metoffice.ts`,
+cœur `normals-monthly.ts`, liste `data/normals-cities-uk.json`) →
+[climate-normals-uk.json](climate-normals-uk.json) (`resolution: monthly`) → `refs/climate/uk.json`.
+
+**Méthode.** Pour chaque ville, coordonnées GeoNames (`cities500.txt`, CC BY 4.0), station la plus
+proche à **30 km au plus** (distance orthodromique) comptant **au moins 20 années complètes**
+(12 mois avec `tmax` et `tmin`) dans 1991-2020 ; sinon la ville est marquée `missing` avec la raison,
+on ne force pas. Moyennes mensuelles TN/TX sur tous les mois disponibles, TM = (TN + TX) / 2, GDD10
+avril-octobre par la méthode du CSV (douze moyennes × jours du mois), jours de gel = somme des douze
+moyennes mensuelles de `af`. Une valeur estimée (`*`) est gardée, un mois `---` est ignoré.
+
+**Ce que la résolution mensuelle ne permet pas.** Pas de GDD sur moyennes quotidiennes
+(`gddSummerDaily`, `gddYearDaily`), pas de dates moyennes de dernière et première gelée, pas de jours
+sans gel (`null` dans le fichier ; colonnes `jours_sans_gel_mesures`, `derniere_gelee_moyenne`,
+`premiere_gelee_moyenne`, `gdd_base10_ete_quotidien` du CSV vides pour le Royaume-Uni). Le +7 à
++12 % quotidien / mensuel observé en France et en Allemagne ne peut pas être vérifié ici ; les seuils
+restent ceux du mensuel, donc directement comparables aux tableaux Wikipédia du 2026-09-19.
+
+| Ville | Station (alt., distance, années complètes) | GDD mensuel | Cases | Tn mois chaud | Tx mois chaud | Tn mois froid | Gel (j/an) | Pluie (mm/an) | CSV avant (GDD / Tn chaud) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Armagh | Armagh (62 m, 1 km, 30 a) | 627 | E4 × H1 | 11.7 (juil.) | 19.7 | 2 | 34.6 | 825 | 625 / 11.8 |
+| Bournemouth | Hurn (10 m, 7 km, 30 a) | 853 | E3 × H1 | 12.2 (juil.) | 22.3 | 1.6 | 56.2 | 878 | 855 / 12.1 |
+| Cambridge | Cambridge NIAB (26 m, 5 km, 30 a) | 916 | E3 × H1 | 12.6 (août) | 22.9 | 1.8 | 39.7 | 563 | 932 / 12.6 |
+| Cardiff | Cardiff Bute Park (9 m, 1 km, 30 a) | 913 | E3 × H1 | 13.1 (juil.) | 21.8 | 2.5 | 34 | 1201 | 922 / 13.1 |
+| Carlisle | Newton Rigg (169 m, 27 km, 30 a) | 482 | E4 × H1 | 10.6 (juil.) | 19.5 | 0.7 | 59.2 | 981 | 628 / 11.9 |
+| Dundee | Leuchars (10 m, 12 km, 30 a) | 501 | E4 × H1 | 10.9 (juil.) | 19.3 | 0.7 | 55.5 | 714 | 521 / 11 |
+| Glasgow | Paisley (32 m, 11 km, 20 a — 1991-2010, site fermé en 2011) | 639 | E4 × H1 | 12.1 (juil.) | 19.7 | 1.5 | 35.3 | 1229 | 640 / 12.1 |
+| Gloucester | Ross-On-Wye (67 m, 24 km, 30 a) | 879 | E3 × H1 | 12.6 (juil.) | 22.3 | 2.1 | 38.9 | 768 | 969 / 13.4 |
+| Leeds | Bradford (134 m, 15 km, 30 a) | 662 | E4 × H1 | 12.2 (juil.) | 20.4 | 1.8 | 38 | 890 | 524 / 10.5 |
+| Leicester | Sutton Bonington (48 m, 23 km, 30 a) | 803 | E3 × H1 | 12.1 (août) | 21.7 | 1.9 | 42.4 | 631 | 638 / 10.8 |
+| Lerwick | Lerwick (82 m, 3 km, 30 a) | 192 | E4 × H1 | 10.5 (août) | 14.7 | 1.8 | 29 | 1254 | 191 / 10.5 |
+| Lincoln | Waddington (68 m, 6 km, 30 a) | 804 | E3 × H1 | 12.7 (juil.) | 21.6 | 1.6 | 35.2 | 616 | 803 / 12.7 |
+| Londres | Heathrow (25 m, 23 km, 30 a) | 1135 | E3 × H1 | 14.2 (juil.) | 23.9 | 2.6 | 27 | 616 | 1131 / 13.2 |
+| Margate | Manston (49 m, 5 km, 28 a) | 967 | E3 × H1 | 14 (août) | 22.2 | 2.4 | 21.5 | 615 | 840 / 13.7 |
+| Newcastle | Durham (102 m, 23 km, 30 a) | 588 | E4 × H1 | 11.3 (juil.) | 20.3 | 1.3 | 46.9 | 681 | 588 / 11.3 |
+| Nottingham | Sutton Bonington (48 m, 15 km, 30 a) | 803 | E3 × H1 | 12.1 (août) | 21.7 | 1.9 | 42.4 | 631 | 772 / 12.4 |
+| Oxford | Oxford (63 m, 1 km, 30 a) | 958 | E3 × H1 | 13.1 (juil.) | 23 | 2.3 | 33.9 | 681 | 956 / 13.1 |
+| Penzance | Camborne (87 m, 19 km, 30 a) | 763 | E3 × H1 | 13.4 (août) | 19 | 4.6 | 7.4 | 1076 | 806 / 13.1 |
+| Sheffield | Sheffield (131 m, 2 km, 30 a) | 789 | E3 × H1 | 12.8 (juil.) | 21.3 | 2.2 | 28.2 | 834 | 791 / 12.8 |
+| Shrewsbury | Shawbury (72 m, 11 km, 30 a) | 685 | E4 × H1 | 11.5 (juil.) | 21.1 | 1.2 | 55.6 | 683 | 683 / 11.5 |
+| Stornoway | Stornoway (15 m, 4 km, 30 a) | 340 | E4 × H1 | 11 (août) | 16.4 | 2.4 | 22.2 | 1236 | 343 / 11 |
+| Wick | Wick Airport (36 m, 2 km, 28 a) | 292 | E4 × H1 | 10.4 (août) | 16.3 | 1.3 | 39.6 | 793 | 288 / 10.4 |
+
+Les cases sont celles de `classify()` (`tools/refs/src/climate/classify.ts`) appliqué aux douze
+moyennes mesurées ; les GDD recalculés sur les moyennes arrondies à 0,1 °C diffèrent de ≤ 3 de la
+colonne (Leeds 665, Glasgow 640, Margate 969 dans le CSV).
+
+**36 villes sans station OGL** (rayon de 30 km, 20 années complètes) : Plymouth (Chivenor 80 km),
+Inverness (Nairn 27 km mais 19 années, fermée en 2014), Édimbourg (Leuchars 52 km), Manchester
+(Ringway 14 km mais 13 années, fermée en 2004), Belfast (Armagh 54 km), Bristol (Cardiff 41 km),
+Exeter (Chivenor 59 km), Birmingham (Sutton Bonington 59 km), Norwich (Lowestoft 33 km, 14 années),
+Liverpool (Ringway 47 km), Coventry (Sutton Bonington 51 km), Reading (Heathrow 36 km), Hull
+(Waddington 65 km), Aberdeen (Braemar 80 km), Southampton (station Southampton à 1 km mais 9 années,
+fermée en 2000), Brighton (Eastbourne 31 km), York (Bradford 48 km), Swansea (Cardiff 54 km),
+Stoke-on-Trent (Ringway 40 km), Middlesbrough (Durham 31 km), Blackpool (Ringway 72 km), Chester
+(Ringway 45 km), Portsmouth (Southampton 25 km, 9 années), Ipswich (Lowestoft 61 km), Peterborough
+(Cambridge 44 km), Milton Keynes (Oxford 47 km), Torquay (Chivenor 82 km), Îles Scilly (Camborne
+78 km), Newport (Île de Wight) (Southampton 23 km, 9 années), Kirkwall (Wick 59 km), Fort William
+(Dunstaffnage 45 km), Perth (Leuchars 35 km), Aberystwyth (Cwmystwyth 20 km mais 14 années, fermée
+en 2011), Derry (Ballypatrick 76 km), Weymouth (Yeovilton 45 km), Salisbury (Hurn 32 km). Ces villes
+gardent leurs valeurs Wikipédia (Met Office cité par la page, CC BY-SA) : l'inventaire OGL est trop
+clairsemé pour faire mieux ; HadUK-Grid (compte CEDA) reste la voie pour les couvrir.
+
+### Ce que le Met Office tranche
+
+1. **Leeds reste en zone 9, mais à la limite E3/E4.** Bradford (134 m, 15 km) mesure 662 GDD
+   mensuels et des nuits de juillet à 12,2 °C, contre 524 et 10,5 °C dans le tableau Wikipédia de
+   l'aéroport de Leeds Bradford (≈ 210 m). La station « peut-être en hauteur » du 2026-09-18 l'était :
+   +138 GDD à 75 m plus bas. Sous 700 GDD et sous 13 °C de nuit, le cas reste E4 — à 38 GDD du
+   seuil, et le centre de Leeds (50 m) est sans doute au-dessus. CSV mis à jour sur Bradford
+   (Tn/Tx/Tmoy du mois chaud, Tn du mois froid 1,8 au lieu de 0,2, gel 38 j/an, GDD 665) ; la zone
+   n'est pas changée, la marge doit être affichée.
+2. **Glasgow reste en zone 9, confirmé.** Paisley (11 km) donne exactement les 640 GDD et 12,1 °C
+   de nuit de la page Wikipédia (même station) ; E4 × H1 sans discussion. Le site a fermé en
+   mars 2011 : les 20 années complètes sont 1991-2010, et le mois froid ressort à 1,5 °C
+   (2,1 sur la page Wikipédia, qui annonce 1991-2020). CSV mis à jour (Tn froid, gel
+   35,3 j/an, Tx 19,7).
+3. **Midlands : Nottingham confirmé E3, Shrewsbury confirmé E4, Leicester probablement E3,
+   Birmingham et Coventry indécidables.** Sutton Bonington (48 m, 15 km de Nottingham, 23 km de
+   Leicester) mesure 803 GDD : Nottingham (772 sur Wikipédia) reste en zone 5 à + 31 GDD, écart sous
+   le seuil de mise à jour ; Leicester (638 sur Newtown Linford, en zone 9) serait E3 sur la même
+   station, mais à 23 km on ne tranche pas dans le CSV — la ville reste en 9 avec la remarque
+   « limite ». Shawbury (11 km) redonne les 683 GDD de Shrewsbury : E4, zone 9, à 17 GDD du seuil.
+   Birmingham (Sutton Bonington 59 km) et Coventry (51 km) n'ont aucune station OGL utilisable.
+4. **Le reste confirme Wikipédia à ≤ 20 GDD et ≤ 0,3 °C** pour les stations à moins de 15 km
+   (Cardiff, Sheffield, Oxford, Cambridge, Lincoln, Bournemouth, Lerwick, Stornoway, Wick, Armagh,
+   Dundee) : les tableaux Wikipédia citaient déjà ces stations Met Office. Deux exceptions à plus de
+   15 km, non reportées : Gloucester (Ross-on-Wye 879 contre 969 « Gloucester/Cheltenham ») et
+   Carlisle (Newton Rigg, 169 m, 482 contre 628) — des stations différentes, pas une correction.
+5. **Margate** est la seule autre ville mise à jour : Manston (5 km) mesure 967 GDD et 18,1 °C de
+   moyenne en août contre 840 et 17,5 sur la page — même zone 5, mais le Kent est plus chaud que la
+   page ne le disait.
+
+**Cellules du CSV modifiées** (règle : station ≤ 15 km et zone changée ou écart > 0,5 °C /
+> 50 GDD ; colonnes `tn_mois_chaud_C`, `tx_mois_chaud_C`, `tmoy_mois_chaud_C`,
+`tmin_moyen_mois_froid_C`, `jours_de_gel_par_an`, `gdd_base10_ete_12moyennes`, `source`,
+`station_normales`, `licence` ; zone, cases et modificateurs inchangés pour les trois) : Leeds
+(9 cellules), Glasgow (6), Margate (9). `mois_le_plus_froid` n'a pas été touché (Leeds : janvier
+mesuré, février sur la page ; Glasgow : décembre mesuré, janvier sur la page). Aucune zone ne change.

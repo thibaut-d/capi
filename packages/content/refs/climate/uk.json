@@ -1,0 +1,2474 @@
+{
+ "_about": "Normales 1991-2020 des villes britanniques de référence, calculées sur les séries mensuelles « historic station data » du Met Office (www.metoffice.gov.uk/research/climate/maps-and-data/historic-station-data ; Open Government Licence v3.0 — « Contains public sector information licensed under the Open Government Licence v3.0 », Met Office) par tools/refs (src/climate/normals-cli.ts uk, liste data/normals-cities-uk.json, cœur normals-monthly.ts) : moyennes mensuelles TN/TX (TM = (TN + TX) / 2)/RR, GDD10 avril-octobre sur moyennes mensuelles (gddSummerMonthly, méthode du CSV), jours de gel sous abri (somme des moyennes mensuelles). Résolution mensuelle (resolution: monthly) : pas de GDD quotidien, de dates de gelées ni de jours sans gel (null). Station la plus proche à 30 km au plus avec au moins 20 années complètes ; villes sans station : missing avec la raison. 37 stations seulement dans l'inventaire OGL du Met Office (données mensuelles) : 22 villes sur 58 ont une station à moins de 30 km avec 20 années complètes ; Manchester (Ringway fermée en 2004), Southampton (fermée en 2000), Inverness (Nairn 19 années), Norwich et Aberystwyth (Lowestoft, Cwmystwyth 14 années) en sont privées ; Brighton (Eastbourne 31 km) et Middlesbrough (Durham 31 km) sont juste au-delà du rayon.",
+ "generated": "2026-09-22",
+ "cities": [
+  {
+   "name": "Plymouth",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Chivenor, 80 km)"
+  },
+  {
+   "name": "Londres",
+   "station": "Heathrow (London Airport)",
+   "id": "heathrow",
+   "lat": 51.479,
+   "lon": -0.449,
+   "alt": 25,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 2.7,
+     "tx": 8.4,
+     "tm": 5.6,
+     "rr": 58.8
+    },
+    {
+     "tn": 2.6,
+     "tx": 9,
+     "tm": 5.8,
+     "rr": 45
+    },
+    {
+     "tn": 4.1,
+     "tx": 11.7,
+     "tm": 7.9,
+     "rr": 38.8
+    },
+    {
+     "tn": 6,
+     "tx": 15,
+     "tm": 10.5,
+     "rr": 42.3
+    },
+    {
+     "tn": 9.1,
+     "tx": 18.4,
+     "tm": 13.7,
+     "rr": 45.9
+    },
+    {
+     "tn": 12,
+     "tx": 21.6,
+     "tm": 16.8,
+     "rr": 47.3
+    },
+    {
+     "tn": 14.2,
+     "tx": 23.9,
+     "tm": 19,
+     "rr": 45.8
+    },
+    {
+     "tn": 14.1,
+     "tx": 23.4,
+     "tm": 18.7,
+     "rr": 53.6
+    },
+    {
+     "tn": 11.6,
+     "tx": 20.2,
+     "tm": 15.9,
+     "rr": 49.6
+    },
+    {
+     "tn": 8.8,
+     "tx": 15.8,
+     "tm": 12.3,
+     "rr": 65.1
+    },
+    {
+     "tn": 5.3,
+     "tx": 11.5,
+     "tm": 8.4,
+     "rr": 66.6
+    },
+    {
+     "tn": 3.1,
+     "tx": 8.8,
+     "tm": 5.9,
+     "rr": 57
+    }
+   ],
+   "tnWarm": 14.2,
+   "warmMonth": "juil.",
+   "txWarm": 23.9,
+   "tnCold": 2.6,
+   "coldMonth": "févr.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 1135,
+   "frostDays": 27,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 616,
+   "rrWarmHalf": 284,
+   "dryMonths": 0,
+   "distanceKm": 23,
+   "source": "Met Office historic station data (OGL v3), station Heathrow (London Airport) à 23 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Inverness",
+   "missing": true,
+   "reason": "aucune station OGL avec 20 années complètes 1991-2020 à moins de 30 km (Nairn 27 km, 19 a)"
+  },
+  {
+   "name": "Édimbourg",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Leuchars, 52 km)"
+  },
+  {
+   "name": "Manchester",
+   "missing": true,
+   "reason": "aucune station OGL avec 20 années complètes 1991-2020 à moins de 30 km (Ringway 14 km, 13 a)"
+  },
+  {
+   "name": "Belfast",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Armagh, 54 km)"
+  },
+  {
+   "name": "Bristol",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Cardiff Bute Park, 41 km)"
+  },
+  {
+   "name": "Exeter",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Chivenor, 59 km)"
+  },
+  {
+   "name": "Birmingham",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Sutton Bonington, 59 km)"
+  },
+  {
+   "name": "Leeds",
+   "station": "Bradford",
+   "id": "bradford",
+   "lat": 53.813,
+   "lon": -1.772,
+   "alt": 134,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 1.8,
+     "tx": 6.8,
+     "tm": 4.3,
+     "rr": 88.4
+    },
+    {
+     "tn": 1.8,
+     "tx": 7.4,
+     "tm": 4.6,
+     "rr": 73.8
+    },
+    {
+     "tn": 2.9,
+     "tx": 9.5,
+     "tm": 6.2,
+     "rr": 64
+    },
+    {
+     "tn": 4.7,
+     "tx": 12.5,
+     "tm": 8.6,
+     "rr": 57.8
+    },
+    {
+     "tn": 7.2,
+     "tx": 15.7,
+     "tm": 11.5,
+     "rr": 52
+    },
+    {
+     "tn": 10.1,
+     "tx": 18.2,
+     "tm": 14.2,
+     "rr": 72.5
+    },
+    {
+     "tn": 12.2,
+     "tx": 20.4,
+     "tm": 16.3,
+     "rr": 64.2
+    },
+    {
+     "tn": 12,
+     "tx": 19.8,
+     "tm": 15.9,
+     "rr": 73.7
+    },
+    {
+     "tn": 9.9,
+     "tx": 17.2,
+     "tm": 13.5,
+     "rr": 69.5
+    },
+    {
+     "tn": 7.1,
+     "tx": 13.4,
+     "tm": 10.3,
+     "rr": 84.4
+    },
+    {
+     "tn": 4.1,
+     "tx": 9.6,
+     "tm": 6.8,
+     "rr": 90.3
+    },
+    {
+     "tn": 2,
+     "tx": 7.2,
+     "tm": 4.6,
+     "rr": 99
+    }
+   ],
+   "tnWarm": 12.2,
+   "warmMonth": "juil.",
+   "txWarm": 20.4,
+   "tnCold": 1.8,
+   "coldMonth": "janv.",
+   "monthsTn12": 1,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 662,
+   "frostDays": 38,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 890,
+   "rrWarmHalf": 390,
+   "dryMonths": 0,
+   "distanceKm": 15,
+   "source": "Met Office historic station data (OGL v3), station Bradford à 15 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Glasgow",
+   "station": "Paisley",
+   "id": "paisley",
+   "lat": 55.846,
+   "lon": -4.43,
+   "alt": 32,
+   "years": 20,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 1.9,
+     "tx": 7.1,
+     "tm": 4.5,
+     "rr": 146.9
+    },
+    {
+     "tn": 2.1,
+     "tx": 7.8,
+     "tm": 5,
+     "rr": 111.2
+    },
+    {
+     "tn": 3.2,
+     "tx": 9.9,
+     "tm": 6.5,
+     "rr": 100.2
+    },
+    {
+     "tn": 5.1,
+     "tx": 12.9,
+     "tm": 9,
+     "rr": 71.9
+    },
+    {
+     "tn": 7.4,
+     "tx": 16.1,
+     "tm": 11.7,
+     "rr": 63.2
+    },
+    {
+     "tn": 10.2,
+     "tx": 18.3,
+     "tm": 14.3,
+     "rr": 66.5
+    },
+    {
+     "tn": 12.1,
+     "tx": 19.7,
+     "tm": 15.9,
+     "rr": 76.3
+    },
+    {
+     "tn": 11.9,
+     "tx": 19.5,
+     "tm": 15.7,
+     "rr": 90.3
+    },
+    {
+     "tn": 9.9,
+     "tx": 16.7,
+     "tm": 13.3,
+     "rr": 99.4
+    },
+    {
+     "tn": 6.8,
+     "tx": 12.9,
+     "tm": 9.8,
+     "rr": 134.4
+    },
+    {
+     "tn": 4.3,
+     "tx": 9.6,
+     "tm": 6.9,
+     "rr": 133.1
+    },
+    {
+     "tn": 1.5,
+     "tx": 6.8,
+     "tm": 4.2,
+     "rr": 135.8
+    }
+   ],
+   "tnWarm": 12.1,
+   "warmMonth": "juil.",
+   "txWarm": 19.7,
+   "tnCold": 1.5,
+   "coldMonth": "déc.",
+   "monthsTn12": 1,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 639,
+   "frostDays": 35.3,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 1229,
+   "rrWarmHalf": 467,
+   "dryMonths": 0,
+   "distanceKm": 11,
+   "source": "Met Office historic station data (OGL v3), station Paisley à 11 km, 20 années complètes 1991-2020"
+  },
+  {
+   "name": "Cardiff",
+   "station": "Cardiff Bute Park",
+   "id": "cardiff",
+   "lat": 51.488,
+   "lon": -3.187,
+   "alt": 9,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 2.5,
+     "tx": 8.6,
+     "tm": 5.6,
+     "rr": 127
+    },
+    {
+     "tn": 2.5,
+     "tx": 9.1,
+     "tm": 5.8,
+     "rr": 93
+    },
+    {
+     "tn": 3.9,
+     "tx": 11.3,
+     "tm": 7.6,
+     "rr": 85.2
+    },
+    {
+     "tn": 5.7,
+     "tx": 14.4,
+     "tm": 10,
+     "rr": 72.2
+    },
+    {
+     "tn": 8.5,
+     "tx": 17.4,
+     "tm": 12.9,
+     "rr": 77.5
+    },
+    {
+     "tn": 11.3,
+     "tx": 20.1,
+     "tm": 15.7,
+     "rr": 72.9
+    },
+    {
+     "tn": 13.1,
+     "tx": 21.8,
+     "tm": 17.5,
+     "rr": 83.6
+    },
+    {
+     "tn": 12.9,
+     "tx": 21.4,
+     "tm": 17.2,
+     "rr": 104.6
+    },
+    {
+     "tn": 10.7,
+     "tx": 19.1,
+     "tm": 14.9,
+     "rr": 86.5
+    },
+    {
+     "tn": 8,
+     "tx": 15.2,
+     "tm": 11.6,
+     "rr": 128.1
+    },
+    {
+     "tn": 4.9,
+     "tx": 11.6,
+     "tm": 8.3,
+     "rr": 130.7
+    },
+    {
+     "tn": 2.8,
+     "tx": 9.1,
+     "tm": 6,
+     "rr": 139.6
+    }
+   ],
+   "tnWarm": 13.1,
+   "warmMonth": "juil.",
+   "txWarm": 21.8,
+   "tnCold": 2.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 913,
+   "frostDays": 34,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 1201,
+   "rrWarmHalf": 497,
+   "dryMonths": 0,
+   "distanceKm": 1,
+   "source": "Met Office historic station data (OGL v3), station Cardiff Bute Park à 1 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Norwich",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Lowestoft, 33 km)"
+  },
+  {
+   "name": "Lerwick",
+   "station": "Lerwick",
+   "id": "lerwick",
+   "lat": 60.139,
+   "lon": -1.183,
+   "alt": 82,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 2.2,
+     "tx": 6.1,
+     "tm": 4.2,
+     "rr": 150.7
+    },
+    {
+     "tn": 1.8,
+     "tx": 5.8,
+     "tm": 3.8,
+     "rr": 123.6
+    },
+    {
+     "tn": 2.4,
+     "tx": 6.7,
+     "tm": 4.6,
+     "rr": 109.4
+    },
+    {
+     "tn": 3.8,
+     "tx": 8.4,
+     "tm": 6.1,
+     "rr": 67
+    },
+    {
+     "tn": 5.6,
+     "tx": 10.6,
+     "tm": 8.1,
+     "rr": 56.7
+    },
+    {
+     "tn": 8,
+     "tx": 12.6,
+     "tm": 10.3,
+     "rr": 59.4
+    },
+    {
+     "tn": 10.1,
+     "tx": 14.4,
+     "tm": 12.2,
+     "rr": 67.7
+    },
+    {
+     "tn": 10.5,
+     "tx": 14.7,
+     "tm": 12.6,
+     "rr": 89.6
+    },
+    {
+     "tn": 9.1,
+     "tx": 13,
+     "tm": 11.1,
+     "rr": 105.8
+    },
+    {
+     "tn": 6.6,
+     "tx": 10.4,
+     "tm": 8.5,
+     "rr": 130.5
+    },
+    {
+     "tn": 4.3,
+     "tx": 8.1,
+     "tm": 6.2,
+     "rr": 143.7
+    },
+    {
+     "tn": 2.5,
+     "tx": 6.6,
+     "tm": 4.5,
+     "rr": 150.3
+    }
+   ],
+   "tnWarm": 10.5,
+   "warmMonth": "août",
+   "txWarm": 14.7,
+   "tnCold": 1.8,
+   "coldMonth": "févr.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 192,
+   "frostDays": 29,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 1254,
+   "rrWarmHalf": 446,
+   "dryMonths": 0,
+   "distanceKm": 3,
+   "source": "Met Office historic station data (OGL v3), station Lerwick à 3 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Sheffield",
+   "station": "Sheffield",
+   "id": "sheffield",
+   "lat": 53.381,
+   "lon": -1.49,
+   "alt": 131,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 2.2,
+     "tx": 7,
+     "tm": 4.6,
+     "rr": 75.7
+    },
+    {
+     "tn": 2.2,
+     "tx": 7.7,
+     "tm": 4.9,
+     "rr": 66.5
+    },
+    {
+     "tn": 3.4,
+     "tx": 10.1,
+     "tm": 6.7,
+     "rr": 59.5
+    },
+    {
+     "tn": 5.2,
+     "tx": 13.1,
+     "tm": 9.2,
+     "rr": 58.8
+    },
+    {
+     "tn": 7.8,
+     "tx": 16.4,
+     "tm": 12.1,
+     "rr": 54.5
+    },
+    {
+     "tn": 10.8,
+     "tx": 19.2,
+     "tm": 15,
+     "rr": 77.9
+    },
+    {
+     "tn": 12.8,
+     "tx": 21.3,
+     "tm": 17.1,
+     "rr": 62.2
+    },
+    {
+     "tn": 12.6,
+     "tx": 20.8,
+     "tm": 16.7,
+     "rr": 65.1
+    },
+    {
+     "tn": 10.5,
+     "tx": 17.8,
+     "tm": 14.2,
+     "rr": 63.1
+    },
+    {
+     "tn": 7.8,
+     "tx": 13.7,
+     "tm": 10.7,
+     "rr": 79.1
+    },
+    {
+     "tn": 4.8,
+     "tx": 9.8,
+     "tm": 7.3,
+     "rr": 84.7
+    },
+    {
+     "tn": 2.6,
+     "tx": 7.3,
+     "tm": 5,
+     "rr": 86.9
+    }
+   ],
+   "tnWarm": 12.8,
+   "warmMonth": "juil.",
+   "txWarm": 21.3,
+   "tnCold": 2.2,
+   "coldMonth": "févr.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 789,
+   "frostDays": 28.2,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 834,
+   "rrWarmHalf": 382,
+   "dryMonths": 0,
+   "distanceKm": 2,
+   "source": "Met Office historic station data (OGL v3), station Sheffield à 2 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Liverpool",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Ringway, 47 km)"
+  },
+  {
+   "name": "Leicester",
+   "station": "Sutton Bonington",
+   "id": "suttonbonington",
+   "lat": 52.833,
+   "lon": -1.25,
+   "alt": 48,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 1.9,
+     "tx": 7.5,
+     "tm": 4.7,
+     "rr": 50.7
+    },
+    {
+     "tn": 1.9,
+     "tx": 8.1,
+     "tm": 5,
+     "rr": 41.2
+    },
+    {
+     "tn": 3,
+     "tx": 10.6,
+     "tm": 6.8,
+     "rr": 40.6
+    },
+    {
+     "tn": 4.6,
+     "tx": 13.6,
+     "tm": 9.1,
+     "rr": 44.3
+    },
+    {
+     "tn": 7.1,
+     "tx": 16.7,
+     "tm": 11.9,
+     "rr": 47.2
+    },
+    {
+     "tn": 10.1,
+     "tx": 19.6,
+     "tm": 14.9,
+     "rr": 63.7
+    },
+    {
+     "tn": 12.1,
+     "tx": 22,
+     "tm": 17.1,
+     "rr": 61.8
+    },
+    {
+     "tn": 12.1,
+     "tx": 21.7,
+     "tm": 16.9,
+     "rr": 55.2
+    },
+    {
+     "tn": 10.1,
+     "tx": 18.7,
+     "tm": 14.4,
+     "rr": 49.4
+    },
+    {
+     "tn": 7.5,
+     "tx": 14.5,
+     "tm": 11,
+     "rr": 61.7
+    },
+    {
+     "tn": 4.4,
+     "tx": 10.4,
+     "tm": 7.4,
+     "rr": 57
+    },
+    {
+     "tn": 2.2,
+     "tx": 7.8,
+     "tm": 5,
+     "rr": 58.2
+    }
+   ],
+   "tnWarm": 12.1,
+   "warmMonth": "août",
+   "txWarm": 21.7,
+   "tnCold": 1.9,
+   "coldMonth": "févr.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 803,
+   "frostDays": 42.4,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 631,
+   "rrWarmHalf": 322,
+   "dryMonths": 0,
+   "distanceKm": 23,
+   "source": "Met Office historic station data (OGL v3), station Sutton Bonington à 23 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Coventry",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Sutton Bonington, 51 km)"
+  },
+  {
+   "name": "Nottingham",
+   "station": "Sutton Bonington",
+   "id": "suttonbonington",
+   "lat": 52.833,
+   "lon": -1.25,
+   "alt": 48,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 1.9,
+     "tx": 7.5,
+     "tm": 4.7,
+     "rr": 50.7
+    },
+    {
+     "tn": 1.9,
+     "tx": 8.1,
+     "tm": 5,
+     "rr": 41.2
+    },
+    {
+     "tn": 3,
+     "tx": 10.6,
+     "tm": 6.8,
+     "rr": 40.6
+    },
+    {
+     "tn": 4.6,
+     "tx": 13.6,
+     "tm": 9.1,
+     "rr": 44.3
+    },
+    {
+     "tn": 7.1,
+     "tx": 16.7,
+     "tm": 11.9,
+     "rr": 47.2
+    },
+    {
+     "tn": 10.1,
+     "tx": 19.6,
+     "tm": 14.9,
+     "rr": 63.7
+    },
+    {
+     "tn": 12.1,
+     "tx": 22,
+     "tm": 17.1,
+     "rr": 61.8
+    },
+    {
+     "tn": 12.1,
+     "tx": 21.7,
+     "tm": 16.9,
+     "rr": 55.2
+    },
+    {
+     "tn": 10.1,
+     "tx": 18.7,
+     "tm": 14.4,
+     "rr": 49.4
+    },
+    {
+     "tn": 7.5,
+     "tx": 14.5,
+     "tm": 11,
+     "rr": 61.7
+    },
+    {
+     "tn": 4.4,
+     "tx": 10.4,
+     "tm": 7.4,
+     "rr": 57
+    },
+    {
+     "tn": 2.2,
+     "tx": 7.8,
+     "tm": 5,
+     "rr": 58.2
+    }
+   ],
+   "tnWarm": 12.1,
+   "warmMonth": "août",
+   "txWarm": 21.7,
+   "tnCold": 1.9,
+   "coldMonth": "févr.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 803,
+   "frostDays": 42.4,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 631,
+   "rrWarmHalf": 322,
+   "dryMonths": 0,
+   "distanceKm": 15,
+   "source": "Met Office historic station data (OGL v3), station Sutton Bonington à 15 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Reading",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Heathrow (London Airport), 36 km)"
+  },
+  {
+   "name": "Hull",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Waddington, 65 km)"
+  },
+  {
+   "name": "Newcastle",
+   "station": "Durham",
+   "id": "durham",
+   "lat": 54.768,
+   "lon": -1.585,
+   "alt": 102,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 1.3,
+     "tx": 6.9,
+     "tm": 4.1,
+     "rr": 53.1
+    },
+    {
+     "tn": 1.4,
+     "tx": 7.8,
+     "tm": 4.6,
+     "rr": 45.5
+    },
+    {
+     "tn": 2.5,
+     "tx": 9.9,
+     "tm": 6.2,
+     "rr": 41.1
+    },
+    {
+     "tn": 4.1,
+     "tx": 12.5,
+     "tm": 8.3,
+     "rr": 51.2
+    },
+    {
+     "tn": 6.5,
+     "tx": 15.4,
+     "tm": 11,
+     "rr": 44.5
+    },
+    {
+     "tn": 9.3,
+     "tx": 18,
+     "tm": 13.6,
+     "rr": 61.1
+    },
+    {
+     "tn": 11.3,
+     "tx": 20.3,
+     "tm": 15.8,
+     "rr": 60.9
+    },
+    {
+     "tn": 11.3,
+     "tx": 19.9,
+     "tm": 15.6,
+     "rr": 66.5
+    },
+    {
+     "tn": 9.2,
+     "tx": 17.4,
+     "tm": 13.3,
+     "rr": 56.8
+    },
+    {
+     "tn": 6.5,
+     "tx": 13.5,
+     "tm": 10,
+     "rr": 63
+    },
+    {
+     "tn": 3.6,
+     "tx": 9.7,
+     "tm": 6.6,
+     "rr": 76.3
+    },
+    {
+     "tn": 1.4,
+     "tx": 7.1,
+     "tm": 4.3,
+     "rr": 60.9
+    }
+   ],
+   "tnWarm": 11.3,
+   "warmMonth": "juil.",
+   "txWarm": 20.3,
+   "tnCold": 1.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 588,
+   "frostDays": 46.9,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 681,
+   "rrWarmHalf": 341,
+   "dryMonths": 0,
+   "distanceKm": 23,
+   "source": "Met Office historic station data (OGL v3), station Durham à 23 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Aberdeen",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Braemar, 80 km)"
+  },
+  {
+   "name": "Southampton",
+   "missing": true,
+   "reason": "aucune station OGL avec 20 années complètes 1991-2020 à moins de 30 km (Southampton 1 km, 9 a)"
+  },
+  {
+   "name": "Brighton",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Eastbourne, 31 km)"
+  },
+  {
+   "name": "York",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Bradford, 48 km)"
+  },
+  {
+   "name": "Oxford",
+   "station": "Oxford",
+   "id": "oxford",
+   "lat": 51.761,
+   "lon": -1.262,
+   "alt": 63,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 2.4,
+     "tx": 8,
+     "tm": 5.2,
+     "rr": 59.5
+    },
+    {
+     "tn": 2.3,
+     "tx": 8.6,
+     "tm": 5.5,
+     "rr": 46.7
+    },
+    {
+     "tn": 3.6,
+     "tx": 11.3,
+     "tm": 7.5,
+     "rr": 43
+    },
+    {
+     "tn": 5.3,
+     "tx": 14.4,
+     "tm": 9.8,
+     "rr": 48.6
+    },
+    {
+     "tn": 8.2,
+     "tx": 17.7,
+     "tm": 12.9,
+     "rr": 56.7
+    },
+    {
+     "tn": 11.1,
+     "tx": 20.7,
+     "tm": 15.9,
+     "rr": 49.5
+    },
+    {
+     "tn": 13.1,
+     "tx": 23,
+     "tm": 18.1,
+     "rr": 52.8
+    },
+    {
+     "tn": 13,
+     "tx": 22.5,
+     "tm": 17.8,
+     "rr": 61.6
+    },
+    {
+     "tn": 10.7,
+     "tx": 19.4,
+     "tm": 15,
+     "rr": 51.8
+    },
+    {
+     "tn": 8,
+     "tx": 15.1,
+     "tm": 11.5,
+     "rr": 73.3
+    },
+    {
+     "tn": 4.9,
+     "tx": 10.9,
+     "tm": 7.9,
+     "rr": 71.5
+    },
+    {
+     "tn": 2.6,
+     "tx": 8.2,
+     "tm": 5.4,
+     "rr": 66.3
+    }
+   ],
+   "tnWarm": 13.1,
+   "warmMonth": "juil.",
+   "txWarm": 23,
+   "tnCold": 2.3,
+   "coldMonth": "févr.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 958,
+   "frostDays": 33.9,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 681,
+   "rrWarmHalf": 321,
+   "dryMonths": 0,
+   "distanceKm": 1,
+   "source": "Met Office historic station data (OGL v3), station Oxford à 1 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Cambridge",
+   "station": "Cambridge NIAB",
+   "id": "cambridge",
+   "lat": 52.245,
+   "lon": 0.102,
+   "alt": 26,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 1.9,
+     "tx": 7.7,
+     "tm": 4.8,
+     "rr": 48.6
+    },
+    {
+     "tn": 1.8,
+     "tx": 8.3,
+     "tm": 5,
+     "rr": 35.7
+    },
+    {
+     "tn": 3.1,
+     "tx": 11,
+     "tm": 7,
+     "rr": 32.9
+    },
+    {
+     "tn": 4.7,
+     "tx": 14.1,
+     "tm": 9.4,
+     "rr": 37.6
+    },
+    {
+     "tn": 7.4,
+     "tx": 17.4,
+     "tm": 12.4,
+     "rr": 43.2
+    },
+    {
+     "tn": 10.5,
+     "tx": 20.4,
+     "tm": 15.4,
+     "rr": 49.2
+    },
+    {
+     "tn": 12.6,
+     "tx": 23.1,
+     "tm": 17.8,
+     "rr": 48.3
+    },
+    {
+     "tn": 12.6,
+     "tx": 22.9,
+     "tm": 17.7,
+     "rr": 55.9
+    },
+    {
+     "tn": 10.5,
+     "tx": 19.6,
+     "tm": 15,
+     "rr": 50.7
+    },
+    {
+     "tn": 7.9,
+     "tx": 15.1,
+     "tm": 11.5,
+     "rr": 58.7
+    },
+    {
+     "tn": 4.5,
+     "tx": 10.7,
+     "tm": 7.6,
+     "rr": 52.6
+    },
+    {
+     "tn": 2.2,
+     "tx": 8,
+     "tm": 5.1,
+     "rr": 49.6
+    }
+   ],
+   "tnWarm": 12.6,
+   "warmMonth": "août",
+   "txWarm": 22.9,
+   "tnCold": 1.8,
+   "coldMonth": "févr.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 916,
+   "frostDays": 39.7,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 563,
+   "rrWarmHalf": 285,
+   "dryMonths": 0,
+   "distanceKm": 5,
+   "source": "Met Office historic station data (OGL v3), station Cambridge NIAB à 5 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Swansea",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Cardiff Bute Park, 54 km)"
+  },
+  {
+   "name": "Dundee",
+   "station": "Leuchars",
+   "id": "leuchars",
+   "lat": 56.377,
+   "lon": -2.861,
+   "alt": 10,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 0.7,
+     "tx": 6.8,
+     "tm": 3.8,
+     "rr": 63.5
+    },
+    {
+     "tn": 1,
+     "tx": 7.7,
+     "tm": 4.3,
+     "rr": 47.3
+    },
+    {
+     "tn": 2.1,
+     "tx": 9.6,
+     "tm": 5.8,
+     "rr": 46.3
+    },
+    {
+     "tn": 3.8,
+     "tx": 11.8,
+     "tm": 7.8,
+     "rr": 43.3
+    },
+    {
+     "tn": 6.1,
+     "tx": 14.5,
+     "tm": 10.3,
+     "rr": 50.2
+    },
+    {
+     "tn": 9.1,
+     "tx": 17.2,
+     "tm": 13.2,
+     "rr": 62.8
+    },
+    {
+     "tn": 10.9,
+     "tx": 19.3,
+     "tm": 15.1,
+     "rr": 64.5
+    },
+    {
+     "tn": 10.7,
+     "tx": 19.1,
+     "tm": 14.9,
+     "rr": 69
+    },
+    {
+     "tn": 9,
+     "tx": 16.8,
+     "tm": 12.9,
+     "rr": 54.6
+    },
+    {
+     "tn": 6.2,
+     "tx": 13.2,
+     "tm": 9.7,
+     "rr": 80.5
+    },
+    {
+     "tn": 2.9,
+     "tx": 9.5,
+     "tm": 6.2,
+     "rr": 68.3
+    },
+    {
+     "tn": 0.9,
+     "tx": 7,
+     "tm": 3.9,
+     "rr": 63.3
+    }
+   ],
+   "tnWarm": 10.9,
+   "warmMonth": "juil.",
+   "txWarm": 19.3,
+   "tnCold": 0.7,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 501,
+   "frostDays": 55.5,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 714,
+   "rrWarmHalf": 345,
+   "dryMonths": 0,
+   "distanceKm": 12,
+   "source": "Met Office historic station data (OGL v3), station Leuchars à 12 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Stoke-on-Trent",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Ringway, 40 km)"
+  },
+  {
+   "name": "Middlesbrough",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Durham, 31 km)"
+  },
+  {
+   "name": "Carlisle",
+   "station": "Newton Rigg",
+   "id": "newtonrigg",
+   "lat": 54.67,
+   "lon": -2.786,
+   "alt": 169,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 0.9,
+     "tx": 6.4,
+     "tm": 3.7,
+     "rr": 103.1
+    },
+    {
+     "tn": 0.9,
+     "tx": 7,
+     "tm": 4,
+     "rr": 81.1
+    },
+    {
+     "tn": 1.9,
+     "tx": 9.1,
+     "tm": 5.5,
+     "rr": 69.4
+    },
+    {
+     "tn": 3.3,
+     "tx": 12,
+     "tm": 7.6,
+     "rr": 52
+    },
+    {
+     "tn": 5.7,
+     "tx": 15.3,
+     "tm": 10.5,
+     "rr": 55.5
+    },
+    {
+     "tn": 8.7,
+     "tx": 17.6,
+     "tm": 13.2,
+     "rr": 66.5
+    },
+    {
+     "tn": 10.6,
+     "tx": 19.5,
+     "tm": 15.1,
+     "rr": 74.7
+    },
+    {
+     "tn": 10.3,
+     "tx": 18.9,
+     "tm": 14.6,
+     "rr": 80.5
+    },
+    {
+     "tn": 8.2,
+     "tx": 16.6,
+     "tm": 12.4,
+     "rr": 75.6
+    },
+    {
+     "tn": 5.7,
+     "tx": 12.8,
+     "tm": 9.2,
+     "rr": 102.4
+    },
+    {
+     "tn": 2.9,
+     "tx": 9.1,
+     "tm": 6,
+     "rr": 102.8
+    },
+    {
+     "tn": 0.7,
+     "tx": 6.8,
+     "tm": 3.8,
+     "rr": 117.7
+    }
+   ],
+   "tnWarm": 10.6,
+   "warmMonth": "juil.",
+   "txWarm": 19.5,
+   "tnCold": 0.7,
+   "coldMonth": "déc.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 482,
+   "frostDays": 59.2,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 981,
+   "rrWarmHalf": 405,
+   "dryMonths": 0,
+   "distanceKm": 27,
+   "source": "Met Office historic station data (OGL v3), station Newton Rigg à 27 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Blackpool",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Ringway, 72 km)"
+  },
+  {
+   "name": "Chester",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Ringway, 45 km)"
+  },
+  {
+   "name": "Shrewsbury",
+   "station": "Shawbury",
+   "id": "shawbury",
+   "lat": 52.794,
+   "lon": -2.663,
+   "alt": 72,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 1.2,
+     "tx": 7.4,
+     "tm": 4.3,
+     "rr": 57.4
+    },
+    {
+     "tn": 1.2,
+     "tx": 8.1,
+     "tm": 4.6,
+     "rr": 43.3
+    },
+    {
+     "tn": 2.3,
+     "tx": 10.3,
+     "tm": 6.3,
+     "rr": 43.4
+    },
+    {
+     "tn": 3.9,
+     "tx": 13.2,
+     "tm": 8.6,
+     "rr": 47.1
+    },
+    {
+     "tn": 6.7,
+     "tx": 16.3,
+     "tm": 11.5,
+     "rr": 53.5
+    },
+    {
+     "tn": 9.6,
+     "tx": 19.1,
+     "tm": 14.4,
+     "rr": 59
+    },
+    {
+     "tn": 11.5,
+     "tx": 21.1,
+     "tm": 16.3,
+     "rr": 57.6
+    },
+    {
+     "tn": 11.4,
+     "tx": 20.7,
+     "tm": 16,
+     "rr": 64.2
+    },
+    {
+     "tn": 9.3,
+     "tx": 18.1,
+     "tm": 13.7,
+     "rr": 61.1
+    },
+    {
+     "tn": 6.6,
+     "tx": 14.2,
+     "tm": 10.4,
+     "rr": 68.8
+    },
+    {
+     "tn": 3.5,
+     "tx": 10.3,
+     "tm": 6.9,
+     "rr": 60.8
+    },
+    {
+     "tn": 1.3,
+     "tx": 7.7,
+     "tm": 4.5,
+     "rr": 66.3
+    }
+   ],
+   "tnWarm": 11.5,
+   "warmMonth": "juil.",
+   "txWarm": 21.1,
+   "tnCold": 1.2,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 685,
+   "frostDays": 55.6,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 683,
+   "rrWarmHalf": 342,
+   "dryMonths": 0,
+   "distanceKm": 11,
+   "source": "Met Office historic station data (OGL v3), station Shawbury à 11 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Gloucester",
+   "station": "Ross-On-Wye",
+   "id": "rossonwye",
+   "lat": 51.911,
+   "lon": -2.584,
+   "alt": 67,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 2.2,
+     "tx": 8,
+     "tm": 5.1,
+     "rr": 75.9
+    },
+    {
+     "tn": 2.1,
+     "tx": 8.7,
+     "tm": 5.4,
+     "rr": 55.3
+    },
+    {
+     "tn": 3.3,
+     "tx": 11.2,
+     "tm": 7.3,
+     "rr": 53
+    },
+    {
+     "tn": 5,
+     "tx": 14.3,
+     "tm": 9.6,
+     "rr": 54.6
+    },
+    {
+     "tn": 7.8,
+     "tx": 17.4,
+     "tm": 12.6,
+     "rr": 56.8
+    },
+    {
+     "tn": 10.7,
+     "tx": 20.3,
+     "tm": 15.5,
+     "rr": 56
+    },
+    {
+     "tn": 12.6,
+     "tx": 22.3,
+     "tm": 17.5,
+     "rr": 51.7
+    },
+    {
+     "tn": 12.5,
+     "tx": 21.7,
+     "tm": 17.1,
+     "rr": 64.1
+    },
+    {
+     "tn": 10.3,
+     "tx": 19.1,
+     "tm": 14.7,
+     "rr": 56.5
+    },
+    {
+     "tn": 7.7,
+     "tx": 14.8,
+     "tm": 11.3,
+     "rr": 84.8
+    },
+    {
+     "tn": 4.6,
+     "tx": 10.9,
+     "tm": 7.7,
+     "rr": 79.6
+    },
+    {
+     "tn": 2.4,
+     "tx": 8.3,
+     "tm": 5.4,
+     "rr": 79.3
+    }
+   ],
+   "tnWarm": 12.6,
+   "warmMonth": "juil.",
+   "txWarm": 22.3,
+   "tnCold": 2.1,
+   "coldMonth": "févr.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 879,
+   "frostDays": 38.9,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 768,
+   "rrWarmHalf": 340,
+   "dryMonths": 0,
+   "distanceKm": 24,
+   "source": "Met Office historic station data (OGL v3), station Ross-On-Wye à 24 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Bournemouth",
+   "station": "Hurn",
+   "id": "hurn",
+   "lat": 50.779,
+   "lon": -1.835,
+   "alt": 10,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 1.8,
+     "tx": 8.8,
+     "tm": 5.3,
+     "rr": 96
+    },
+    {
+     "tn": 1.6,
+     "tx": 9.1,
+     "tm": 5.3,
+     "rr": 67.2
+    },
+    {
+     "tn": 2.8,
+     "tx": 11.4,
+     "tm": 7.1,
+     "rr": 62.4
+    },
+    {
+     "tn": 4.3,
+     "tx": 14.2,
+     "tm": 9.2,
+     "rr": 57.9
+    },
+    {
+     "tn": 7.3,
+     "tx": 17.4,
+     "tm": 12.4,
+     "rr": 49
+    },
+    {
+     "tn": 10.2,
+     "tx": 20.1,
+     "tm": 15.2,
+     "rr": 53.7
+    },
+    {
+     "tn": 12.2,
+     "tx": 22.3,
+     "tm": 17.2,
+     "rr": 49.5
+    },
+    {
+     "tn": 12,
+     "tx": 22,
+     "tm": 17,
+     "rr": 60
+    },
+    {
+     "tn": 9.6,
+     "tx": 19.6,
+     "tm": 14.6,
+     "rr": 69.3
+    },
+    {
+     "tn": 7.4,
+     "tx": 15.6,
+     "tm": 11.5,
+     "rr": 100.7
+    },
+    {
+     "tn": 4.1,
+     "tx": 11.8,
+     "tm": 8,
+     "rr": 107.6
+    },
+    {
+     "tn": 2,
+     "tx": 9.2,
+     "tm": 5.6,
+     "rr": 104.1
+    }
+   ],
+   "tnWarm": 12.2,
+   "warmMonth": "juil.",
+   "txWarm": 22.3,
+   "tnCold": 1.6,
+   "coldMonth": "févr.",
+   "monthsTn12": 1,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 853,
+   "frostDays": 56.2,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 878,
+   "rrWarmHalf": 339,
+   "dryMonths": 0,
+   "distanceKm": 7,
+   "source": "Met Office historic station data (OGL v3), station Hurn à 7 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Portsmouth",
+   "missing": true,
+   "reason": "aucune station OGL avec 20 années complètes 1991-2020 à moins de 30 km (Southampton 25 km, 9 a)"
+  },
+  {
+   "name": "Margate",
+   "station": "Manston",
+   "id": "manston",
+   "lat": 51.346,
+   "lon": 1.337,
+   "alt": 49,
+   "years": 28,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 2.5,
+     "tx": 7.6,
+     "tm": 5.1,
+     "rr": 51.2
+    },
+    {
+     "tn": 2.4,
+     "tx": 8,
+     "tm": 5.2,
+     "rr": 40.8
+    },
+    {
+     "tn": 3.9,
+     "tx": 10.3,
+     "tm": 7.1,
+     "rr": 36.8
+    },
+    {
+     "tn": 5.8,
+     "tx": 13.2,
+     "tm": 9.5,
+     "rr": 37.8
+    },
+    {
+     "tn": 8.7,
+     "tx": 16.3,
+     "tm": 12.5,
+     "rr": 49.5
+    },
+    {
+     "tn": 11.4,
+     "tx": 19.5,
+     "tm": 15.5,
+     "rr": 43.2
+    },
+    {
+     "tn": 13.7,
+     "tx": 22.1,
+     "tm": 17.9,
+     "rr": 47.4
+    },
+    {
+     "tn": 14,
+     "tx": 22.2,
+     "tm": 18.1,
+     "rr": 51.4
+    },
+    {
+     "tn": 11.9,
+     "tx": 19.1,
+     "tm": 15.5,
+     "rr": 48.9
+    },
+    {
+     "tn": 9.1,
+     "tx": 15.1,
+     "tm": 12.1,
+     "rr": 73.7
+    },
+    {
+     "tn": 5.6,
+     "tx": 11,
+     "tm": 8.3,
+     "rr": 71.5
+    },
+    {
+     "tn": 3.2,
+     "tx": 8.3,
+     "tm": 5.8,
+     "rr": 62.6
+    }
+   ],
+   "tnWarm": 14,
+   "warmMonth": "août",
+   "txWarm": 22.2,
+   "tnCold": 2.4,
+   "coldMonth": "févr.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 967,
+   "frostDays": 21.5,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 615,
+   "rrWarmHalf": 278,
+   "dryMonths": 0,
+   "distanceKm": 5,
+   "source": "Met Office historic station data (OGL v3), station Manston à 5 km, 28 années complètes 1991-2020"
+  },
+  {
+   "name": "Ipswich",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Lowestoft, 61 km)"
+  },
+  {
+   "name": "Peterborough",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Cambridge NIAB, 44 km)"
+  },
+  {
+   "name": "Lincoln",
+   "station": "Waddington",
+   "id": "waddington",
+   "lat": 53.175,
+   "lon": -0.522,
+   "alt": 68,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 1.6,
+     "tx": 7,
+     "tm": 4.3,
+     "rr": 47.6
+    },
+    {
+     "tn": 1.7,
+     "tx": 7.7,
+     "tm": 4.7,
+     "rr": 38.4
+    },
+    {
+     "tn": 3,
+     "tx": 10.2,
+     "tm": 6.6,
+     "rr": 36.4
+    },
+    {
+     "tn": 4.9,
+     "tx": 13.2,
+     "tm": 9,
+     "rr": 44.3
+    },
+    {
+     "tn": 7.6,
+     "tx": 16.3,
+     "tm": 12,
+     "rr": 47
+    },
+    {
+     "tn": 10.5,
+     "tx": 19.1,
+     "tm": 14.8,
+     "rr": 60.3
+    },
+    {
+     "tn": 12.7,
+     "tx": 21.6,
+     "tm": 17.1,
+     "rr": 60.3
+    },
+    {
+     "tn": 12.6,
+     "tx": 21.4,
+     "tm": 17,
+     "rr": 58.7
+    },
+    {
+     "tn": 10.5,
+     "tx": 18.3,
+     "tm": 14.4,
+     "rr": 53.1
+    },
+    {
+     "tn": 7.6,
+     "tx": 14.1,
+     "tm": 10.9,
+     "rr": 61.4
+    },
+    {
+     "tn": 4.3,
+     "tx": 9.9,
+     "tm": 7.1,
+     "rr": 56.7
+    },
+    {
+     "tn": 2,
+     "tx": 7.2,
+     "tm": 4.6,
+     "rr": 51.9
+    }
+   ],
+   "tnWarm": 12.7,
+   "warmMonth": "juil.",
+   "txWarm": 21.6,
+   "tnCold": 1.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 804,
+   "frostDays": 35.2,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 616,
+   "rrWarmHalf": 324,
+   "dryMonths": 0,
+   "distanceKm": 6,
+   "source": "Met Office historic station data (OGL v3), station Waddington à 6 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Milton Keynes",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Oxford, 47 km)"
+  },
+  {
+   "name": "Torquay",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Chivenor, 82 km)"
+  },
+  {
+   "name": "Penzance",
+   "station": "Camborne",
+   "id": "camborne",
+   "lat": 50.218,
+   "lon": -5.327,
+   "alt": 87,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 4.9,
+     "tx": 9.2,
+     "tm": 7,
+     "rr": 120.6
+    },
+    {
+     "tn": 4.6,
+     "tx": 9.1,
+     "tm": 6.9,
+     "rr": 94.6
+    },
+    {
+     "tn": 5.4,
+     "tx": 10.2,
+     "tm": 7.8,
+     "rr": 71.8
+    },
+    {
+     "tn": 6.6,
+     "tx": 12.1,
+     "tm": 9.3,
+     "rr": 72.8
+    },
+    {
+     "tn": 8.8,
+     "tx": 14.5,
+     "tm": 11.7,
+     "rr": 61.2
+    },
+    {
+     "tn": 11.2,
+     "tx": 16.9,
+     "tm": 14.1,
+     "rr": 62.8
+    },
+    {
+     "tn": 13.2,
+     "tx": 18.7,
+     "tm": 15.9,
+     "rr": 69.1
+    },
+    {
+     "tn": 13.4,
+     "tx": 19,
+     "tm": 16.2,
+     "rr": 78.5
+    },
+    {
+     "tn": 12,
+     "tx": 17.5,
+     "tm": 14.7,
+     "rr": 77.6
+    },
+    {
+     "tn": 10,
+     "tx": 14.6,
+     "tm": 12.3,
+     "rr": 111.1
+    },
+    {
+     "tn": 7.4,
+     "tx": 11.8,
+     "tm": 9.6,
+     "rr": 129.8
+    },
+    {
+     "tn": 5.6,
+     "tx": 9.9,
+     "tm": 7.8,
+     "rr": 126.1
+    }
+   ],
+   "tnWarm": 13.4,
+   "warmMonth": "août",
+   "txWarm": 19,
+   "tnCold": 4.6,
+   "coldMonth": "févr.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 763,
+   "frostDays": 7.4,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 1076,
+   "rrWarmHalf": 422,
+   "dryMonths": 0,
+   "distanceKm": 19,
+   "source": "Met Office historic station data (OGL v3), station Camborne à 19 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Îles Scilly",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Camborne, 78 km)"
+  },
+  {
+   "name": "Newport (Île de Wight)",
+   "missing": true,
+   "reason": "aucune station OGL avec 20 années complètes 1991-2020 à moins de 30 km (Southampton 23 km, 9 a)"
+  },
+  {
+   "name": "Stornoway",
+   "station": "Stornoway",
+   "id": "stornoway",
+   "lat": 58.214,
+   "lon": -6.318,
+   "alt": 15,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 2.7,
+     "tx": 7.5,
+     "tm": 5.1,
+     "rr": 144.8
+    },
+    {
+     "tn": 2.4,
+     "tx": 7.5,
+     "tm": 5,
+     "rr": 112.1
+    },
+    {
+     "tn": 3.2,
+     "tx": 8.5,
+     "tm": 5.8,
+     "rr": 104.5
+    },
+    {
+     "tn": 4.6,
+     "tx": 10.5,
+     "tm": 7.5,
+     "rr": 74.2
+    },
+    {
+     "tn": 6.3,
+     "tx": 12.6,
+     "tm": 9.5,
+     "rr": 69.1
+    },
+    {
+     "tn": 9.1,
+     "tx": 14.5,
+     "tm": 11.8,
+     "rr": 64.8
+    },
+    {
+     "tn": 10.8,
+     "tx": 16.3,
+     "tm": 13.6,
+     "rr": 74.7
+    },
+    {
+     "tn": 11,
+     "tx": 16.4,
+     "tm": 13.7,
+     "rr": 88.1
+    },
+    {
+     "tn": 9.5,
+     "tx": 14.7,
+     "tm": 12.1,
+     "rr": 104.2
+    },
+    {
+     "tn": 6.9,
+     "tx": 12,
+     "tm": 9.5,
+     "rr": 132.6
+    },
+    {
+     "tn": 4.5,
+     "tx": 9.5,
+     "tm": 7,
+     "rr": 127.8
+    },
+    {
+     "tn": 2.8,
+     "tx": 7.8,
+     "tm": 5.3,
+     "rr": 139.3
+    }
+   ],
+   "tnWarm": 11,
+   "warmMonth": "août",
+   "txWarm": 16.4,
+   "tnCold": 2.4,
+   "coldMonth": "févr.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 340,
+   "frostDays": 22.2,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 1236,
+   "rrWarmHalf": 475,
+   "dryMonths": 0,
+   "distanceKm": 4,
+   "source": "Met Office historic station data (OGL v3), station Stornoway à 4 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Kirkwall",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Wick Airport, 59 km)"
+  },
+  {
+   "name": "Fort William",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Dunstaffnage, 45 km)"
+  },
+  {
+   "name": "Perth (Écosse)",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Leuchars, 35 km)"
+  },
+  {
+   "name": "Wick",
+   "station": "Wick Airport",
+   "id": "wickairport",
+   "lat": 58.454,
+   "lon": -3.088,
+   "alt": 36,
+   "years": 28,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 1.6,
+     "tx": 6.4,
+     "tm": 4,
+     "rr": 73
+    },
+    {
+     "tn": 1.3,
+     "tx": 6.6,
+     "tm": 4,
+     "rr": 62.8
+    },
+    {
+     "tn": 2.3,
+     "tx": 8.1,
+     "tm": 5.2,
+     "rr": 56.5
+    },
+    {
+     "tn": 3.9,
+     "tx": 10,
+     "tm": 6.9,
+     "rr": 47.3
+    },
+    {
+     "tn": 5.5,
+     "tx": 12,
+     "tm": 8.8,
+     "rr": 49.9
+    },
+    {
+     "tn": 8.2,
+     "tx": 14.3,
+     "tm": 11.2,
+     "rr": 55.1
+    },
+    {
+     "tn": 10.1,
+     "tx": 16.2,
+     "tm": 13.2,
+     "rr": 61.9
+    },
+    {
+     "tn": 10.4,
+     "tx": 16.3,
+     "tm": 13.3,
+     "rr": 69.8
+    },
+    {
+     "tn": 8.9,
+     "tx": 14.7,
+     "tm": 11.8,
+     "rr": 66.3
+    },
+    {
+     "tn": 6.5,
+     "tx": 11.8,
+     "tm": 9.2,
+     "rr": 92.9
+    },
+    {
+     "tn": 3.9,
+     "tx": 8.9,
+     "tm": 6.4,
+     "rr": 87.2
+    },
+    {
+     "tn": 1.7,
+     "tx": 6.8,
+     "tm": 4.3,
+     "rr": 70.8
+    }
+   ],
+   "tnWarm": 10.4,
+   "warmMonth": "août",
+   "txWarm": 16.3,
+   "tnCold": 1.3,
+   "coldMonth": "févr.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 292,
+   "frostDays": 39.6,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 793,
+   "rrWarmHalf": 350,
+   "dryMonths": 0,
+   "distanceKm": 2,
+   "source": "Met Office historic station data (OGL v3), station Wick Airport à 2 km, 28 années complètes 1991-2020"
+  },
+  {
+   "name": "Aberystwyth",
+   "missing": true,
+   "reason": "aucune station OGL avec 20 années complètes 1991-2020 à moins de 30 km (Cwmystwyth 20 km, 14 a)"
+  },
+  {
+   "name": "Derry",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Ballypatrick Forest, 76 km)"
+  },
+  {
+   "name": "Armagh",
+   "station": "Armagh",
+   "id": "armagh",
+   "lat": 54.352,
+   "lon": -6.649,
+   "alt": 62,
+   "years": 30,
+   "resolution": "monthly",
+   "monthly": [
+    {
+     "tn": 2.2,
+     "tx": 7.8,
+     "tm": 5,
+     "rr": 72.7
+    },
+    {
+     "tn": 2,
+     "tx": 8.6,
+     "tm": 5.3,
+     "rr": 58.8
+    },
+    {
+     "tn": 3.1,
+     "tx": 10.4,
+     "tm": 6.7,
+     "rr": 59.6
+    },
+    {
+     "tn": 4.6,
+     "tx": 13,
+     "tm": 8.8,
+     "rr": 55.8
+    },
+    {
+     "tn": 7,
+     "tx": 15.9,
+     "tm": 11.4,
+     "rr": 58.1
+    },
+    {
+     "tn": 9.8,
+     "tx": 18.2,
+     "tm": 14,
+     "rr": 63
+    },
+    {
+     "tn": 11.7,
+     "tx": 19.7,
+     "tm": 15.7,
+     "rr": 69.5
+    },
+    {
+     "tn": 11.6,
+     "tx": 19.4,
+     "tm": 15.5,
+     "rr": 78.6
+    },
+    {
+     "tn": 9.7,
+     "tx": 17.3,
+     "tm": 13.5,
+     "rr": 65.1
+    },
+    {
+     "tn": 7,
+     "tx": 13.7,
+     "tm": 10.3,
+     "rr": 81
+    },
+    {
+     "tn": 4.3,
+     "tx": 10.3,
+     "tm": 7.3,
+     "rr": 81.8
+    },
+    {
+     "tn": 2.4,
+     "tx": 8,
+     "tm": 5.2,
+     "rr": 81.1
+    }
+   ],
+   "tnWarm": 11.7,
+   "warmMonth": "juil.",
+   "txWarm": 19.7,
+   "tnCold": 2,
+   "coldMonth": "févr.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": null,
+   "gddYearDaily": null,
+   "gddSummerMonthly": 627,
+   "frostDays": 34.6,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": null,
+   "rrYear": 825,
+   "rrWarmHalf": 390,
+   "dryMonths": 0,
+   "distanceKm": 1,
+   "source": "Met Office historic station data (OGL v3), station Armagh à 1 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Weymouth",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Yeovilton, 45 km)"
+  },
+  {
+   "name": "Salisbury",
+   "missing": true,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Hurn, 32 km)"
+  }
+ ]
+}

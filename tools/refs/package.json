@@ -8,6 +8,7 @@
     "check": "tsx src/build.ts --check",
     "normals:fr": "tsx src/climate/normals-main.ts fr",
     "normals:de": "tsx src/climate/normals-main.ts de",
+    "normals:uk": "tsx src/climate/normals-main.ts uk",
     "test": "vitest run",
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },

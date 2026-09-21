@@ -1,0 +1,506 @@
+{
+ "_about": "Villes britanniques des normales (docs/content/climate-normals-uk.json) : `station` = slug du fichier Met Office « historic station data » (https://www.metoffice.gov.uk/pub/data/weather/uk/climate/stationdata/<station>data.txt ; Open Government Licence v3.0, « Contains public sector information licensed under the Open Government Licence v3.0 », Met Office) le plus proche de la ville à 30 km au plus et comptant au moins 20 années complètes 1991-2020, choisi le 2026-09-22 (distance orthodromique ville-station, km() de src/climate/geo.ts ; correspondance rejouable, voir climate-reference-cities.md § Normales Met Office) ; `null` avec `reason` sinon — on ne force pas. lat/lon/alt = la ville selon GeoNames (cities500.txt, CC BY 4.0, https://download.geonames.org/export/dump/ ; alt = colonne dem, altitude du CSV quand dem manque), correspondance par nom et pays GB, geonameId conservé.",
+ "_note": "37 stations seulement dans l'inventaire OGL du Met Office (données mensuelles) : 22 villes sur 58 ont une station à moins de 30 km avec 20 années complètes ; Manchester (Ringway fermée en 2004), Southampton (fermée en 2000), Inverness (Nairn 19 années), Norwich et Aberystwyth (Lowestoft, Cwmystwyth 14 années) en sont privées ; Brighton (Eastbourne 31 km) et Middlesbrough (Durham 31 km) sont juste au-delà du rayon.",
+ "cities": [
+  {
+   "name": "Plymouth",
+   "lat": 50.37153,
+   "lon": -4.14305,
+   "alt": 14,
+   "geonameId": 2640194,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Chivenor, 80 km)"
+  },
+  {
+   "name": "Londres",
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "alt": 25,
+   "geonameId": 2643743,
+   "station": "heathrow"
+  },
+  {
+   "name": "Inverness",
+   "lat": 57.47908,
+   "lon": -4.22398,
+   "alt": 15,
+   "geonameId": 2646088,
+   "station": null,
+   "reason": "aucune station OGL avec 20 années complètes 1991-2020 à moins de 30 km (Nairn 27 km, 19 a)"
+  },
+  {
+   "name": "Édimbourg",
+   "lat": 55.95206,
+   "lon": -3.19648,
+   "alt": 66,
+   "geonameId": 2650225,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Leuchars, 52 km)"
+  },
+  {
+   "name": "Manchester",
+   "lat": 53.48095,
+   "lon": -2.23743,
+   "alt": 51,
+   "geonameId": 2643123,
+   "station": null,
+   "reason": "aucune station OGL avec 20 années complètes 1991-2020 à moins de 30 km (Ringway 14 km, 13 a)"
+  },
+  {
+   "name": "Belfast",
+   "lat": 54.59682,
+   "lon": -5.92541,
+   "alt": 7,
+   "geonameId": 2655984,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Armagh, 54 km)"
+  },
+  {
+   "name": "Bristol",
+   "lat": 51.45523,
+   "lon": -2.59665,
+   "alt": 21,
+   "geonameId": 2654675,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Cardiff Bute Park, 41 km)"
+  },
+  {
+   "name": "Exeter",
+   "lat": 50.7236,
+   "lon": -3.52751,
+   "alt": 46,
+   "geonameId": 2649808,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Chivenor, 59 km)"
+  },
+  {
+   "name": "Birmingham",
+   "lat": 52.48142,
+   "lon": -1.89983,
+   "alt": 149,
+   "geonameId": 2655603,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Sutton Bonington, 59 km)"
+  },
+  {
+   "name": "Leeds",
+   "lat": 53.79648,
+   "lon": -1.54785,
+   "alt": 50,
+   "geonameId": 2644688,
+   "station": "bradford"
+  },
+  {
+   "name": "Glasgow",
+   "lat": 55.86515,
+   "lon": -4.25763,
+   "alt": 40,
+   "geonameId": 2648579,
+   "station": "paisley"
+  },
+  {
+   "name": "Cardiff",
+   "lat": 51.48,
+   "lon": -3.18,
+   "alt": 17,
+   "geonameId": 2653822,
+   "station": "cardiff"
+  },
+  {
+   "name": "Norwich",
+   "lat": 52.62783,
+   "lon": 1.29834,
+   "alt": 19,
+   "geonameId": 2641181,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Lowestoft, 33 km)"
+  },
+  {
+   "name": "Lerwick",
+   "lat": 60.15339,
+   "lon": -1.14427,
+   "alt": 10,
+   "geonameId": 2644605,
+   "station": "lerwick"
+  },
+  {
+   "name": "Sheffield",
+   "lat": 53.38297,
+   "lon": -1.4659,
+   "alt": 75,
+   "geonameId": 2638077,
+   "station": "sheffield"
+  },
+  {
+   "name": "Liverpool",
+   "lat": 53.41058,
+   "lon": -2.97794,
+   "alt": 30,
+   "geonameId": 2644210,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Ringway, 47 km)"
+  },
+  {
+   "name": "Leicester",
+   "lat": 52.6386,
+   "lon": -1.13169,
+   "alt": 65,
+   "geonameId": 2644668,
+   "station": "suttonbonington"
+  },
+  {
+   "name": "Coventry",
+   "lat": 52.40656,
+   "lon": -1.51217,
+   "alt": 89,
+   "geonameId": 2652221,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Sutton Bonington, 51 km)"
+  },
+  {
+   "name": "Nottingham",
+   "lat": 52.9536,
+   "lon": -1.15047,
+   "alt": 46,
+   "geonameId": 2641170,
+   "station": "suttonbonington"
+  },
+  {
+   "name": "Reading",
+   "lat": 51.45625,
+   "lon": -0.97113,
+   "alt": 51,
+   "geonameId": 2639577,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Heathrow (London Airport), 36 km)"
+  },
+  {
+   "name": "Hull",
+   "lat": 53.7446,
+   "lon": -0.33525,
+   "alt": 8,
+   "geonameId": 2645425,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Waddington, 65 km)"
+  },
+  {
+   "name": "Newcastle",
+   "lat": 54.97328,
+   "lon": -1.61396,
+   "alt": 54,
+   "geonameId": 2641673,
+   "station": "durham"
+  },
+  {
+   "name": "Aberdeen",
+   "lat": 57.14369,
+   "lon": -2.09814,
+   "alt": 13,
+   "geonameId": 2657832,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Braemar, 80 km)"
+  },
+  {
+   "name": "Southampton",
+   "lat": 50.90395,
+   "lon": -1.40428,
+   "alt": 19,
+   "geonameId": 2637487,
+   "station": null,
+   "reason": "aucune station OGL avec 20 années complètes 1991-2020 à moins de 30 km (Southampton 1 km, 9 a)"
+  },
+  {
+   "name": "Brighton",
+   "lat": 50.82838,
+   "lon": -0.13947,
+   "alt": 29,
+   "geonameId": 2654710,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Eastbourne, 31 km)"
+  },
+  {
+   "name": "York",
+   "lat": 53.95763,
+   "lon": -1.08271,
+   "alt": 17,
+   "geonameId": 2633352,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Bradford, 48 km)"
+  },
+  {
+   "name": "Oxford",
+   "lat": 51.75222,
+   "lon": -1.25596,
+   "alt": 72,
+   "geonameId": 2640729,
+   "station": "oxford"
+  },
+  {
+   "name": "Cambridge",
+   "lat": 52.2,
+   "lon": 0.11667,
+   "alt": 12,
+   "geonameId": 2653941,
+   "station": "cambridge"
+  },
+  {
+   "name": "Swansea",
+   "lat": 51.62079,
+   "lon": -3.94323,
+   "alt": 18,
+   "geonameId": 2636432,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Cardiff Bute Park, 54 km)"
+  },
+  {
+   "name": "Dundee",
+   "lat": 56.46913,
+   "lon": -2.97489,
+   "alt": 77,
+   "geonameId": 2650752,
+   "station": "leuchars"
+  },
+  {
+   "name": "Stoke-on-Trent",
+   "lat": 53.00415,
+   "lon": -2.18538,
+   "alt": 114,
+   "geonameId": 2636841,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Ringway, 40 km)"
+  },
+  {
+   "name": "Middlesbrough",
+   "lat": 54.57623,
+   "lon": -1.23483,
+   "alt": 15,
+   "geonameId": 2642607,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Durham, 31 km)"
+  },
+  {
+   "name": "Carlisle",
+   "lat": 54.8951,
+   "lon": -2.9382,
+   "alt": 29,
+   "geonameId": 2653775,
+   "station": "newtonrigg"
+  },
+  {
+   "name": "Blackpool",
+   "lat": 53.81667,
+   "lon": -3.05,
+   "alt": 21,
+   "geonameId": 2655459,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Ringway, 72 km)"
+  },
+  {
+   "name": "Chester",
+   "lat": 53.1905,
+   "lon": -2.89189,
+   "alt": 34,
+   "geonameId": 2653228,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Ringway, 45 km)"
+  },
+  {
+   "name": "Shrewsbury",
+   "lat": 52.71009,
+   "lon": -2.75208,
+   "alt": 75,
+   "geonameId": 2637891,
+   "station": "shawbury"
+  },
+  {
+   "name": "Gloucester",
+   "lat": 51.86568,
+   "lon": -2.2431,
+   "alt": 24,
+   "geonameId": 2648404,
+   "station": "rossonwye"
+  },
+  {
+   "name": "Bournemouth",
+   "lat": 50.72048,
+   "lon": -1.8795,
+   "alt": 19,
+   "geonameId": 2655095,
+   "station": "hurn"
+  },
+  {
+   "name": "Portsmouth",
+   "lat": 50.79899,
+   "lon": -1.09125,
+   "alt": 6,
+   "geonameId": 2639996,
+   "station": null,
+   "reason": "aucune station OGL avec 20 années complètes 1991-2020 à moins de 30 km (Southampton 25 km, 9 a)"
+  },
+  {
+   "name": "Margate",
+   "lat": 51.38132,
+   "lon": 1.38617,
+   "alt": 24,
+   "geonameId": 2643044,
+   "station": "manston"
+  },
+  {
+   "name": "Ipswich",
+   "lat": 52.05917,
+   "lon": 1.15545,
+   "alt": 18,
+   "geonameId": 2646057,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Lowestoft, 61 km)"
+  },
+  {
+   "name": "Peterborough",
+   "lat": 52.57364,
+   "lon": -0.24777,
+   "alt": 12,
+   "geonameId": 2640354,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Cambridge NIAB, 44 km)"
+  },
+  {
+   "name": "Lincoln",
+   "lat": 53.22683,
+   "lon": -0.53792,
+   "alt": 9,
+   "geonameId": 2644487,
+   "station": "waddington"
+  },
+  {
+   "name": "Milton Keynes",
+   "lat": 52.04172,
+   "lon": -0.75583,
+   "alt": 114,
+   "geonameId": 2642465,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Oxford, 47 km)"
+  },
+  {
+   "name": "Torquay",
+   "lat": 50.46198,
+   "lon": -3.52522,
+   "alt": 8,
+   "geonameId": 2635650,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Chivenor, 82 km)"
+  },
+  {
+   "name": "Penzance",
+   "lat": 50.11861,
+   "lon": -5.53715,
+   "alt": 32,
+   "geonameId": 2640377,
+   "station": "camborne"
+  },
+  {
+   "name": "Îles Scilly",
+   "lat": 49.91447,
+   "lon": -6.31145,
+   "alt": 11,
+   "geonameId": 2646452,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Camborne, 78 km)"
+  },
+  {
+   "name": "Newport (Île de Wight)",
+   "lat": 50.70146,
+   "lon": -1.29124,
+   "alt": 6,
+   "geonameId": 2641599,
+   "station": null,
+   "reason": "aucune station OGL avec 20 années complètes 1991-2020 à moins de 30 km (Southampton 23 km, 9 a)"
+  },
+  {
+   "name": "Stornoway",
+   "lat": 58.20925,
+   "lon": -6.38649,
+   "alt": 12,
+   "geonameId": 2636790,
+   "station": "stornoway"
+  },
+  {
+   "name": "Kirkwall",
+   "lat": 58.98479,
+   "lon": -2.95873,
+   "alt": 3,
+   "geonameId": 2645198,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Wick Airport, 59 km)"
+  },
+  {
+   "name": "Fort William",
+   "lat": 56.81648,
+   "lon": -5.11208,
+   "alt": 24,
+   "geonameId": 2649169,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Dunstaffnage, 45 km)"
+  },
+  {
+   "name": "Perth (Écosse)",
+   "lat": 56.39522,
+   "lon": -3.43139,
+   "alt": 10,
+   "geonameId": 2640358,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Leuchars, 35 km)"
+  },
+  {
+   "name": "Wick",
+   "lat": 58.43906,
+   "lon": -3.09424,
+   "alt": 17,
+   "geonameId": 2633982,
+   "station": "wickairport"
+  },
+  {
+   "name": "Aberystwyth",
+   "lat": 52.41548,
+   "lon": -4.08292,
+   "alt": 10,
+   "geonameId": 2657782,
+   "station": null,
+   "reason": "aucune station OGL avec 20 années complètes 1991-2020 à moins de 30 km (Cwmystwyth 20 km, 14 a)"
+  },
+  {
+   "name": "Derry",
+   "lat": 54.9981,
+   "lon": -7.30934,
+   "alt": 24,
+   "geonameId": 2643736,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Ballypatrick Forest, 76 km)"
+  },
+  {
+   "name": "Armagh",
+   "lat": 54.35,
+   "lon": -6.66667,
+   "alt": 37,
+   "geonameId": 2657060,
+   "station": "armagh"
+  },
+  {
+   "name": "Weymouth",
+   "lat": 50.61448,
+   "lon": -2.45991,
+   "alt": -2,
+   "geonameId": 2634202,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Yeovilton, 45 km)"
+  },
+  {
+   "name": "Salisbury",
+   "lat": 51.06931,
+   "lon": -1.79569,
+   "alt": 50,
+   "geonameId": 2638664,
+   "station": null,
+   "reason": "aucune station OGL à moins de 30 km (la plus proche : Hurn, 32 km)"
+  }
+ ]
+}
