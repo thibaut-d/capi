@@ -9,6 +9,9 @@ import fs from 'node:fs';
 const min = Number(process.argv[process.argv.indexOf('--min') + 1]) || 1;
 const cat = JSON.parse(fs.readFileSync('docs/content/seed-catalogues.json', 'utf8'));
 const ids = JSON.parse(fs.readFileSync('docs/content/variety-ids.json', 'utf8')).ids;
+// produits relevés qui ne sont pas des graines de Capsicum (autre plante, sauce, matériel…) : liste
+// curatée à la main, par nom vendeur exact (revue du 2026-09-21, 160 faux dossiers retirés)
+const EXCLUDED = new Set(JSON.parse(fs.readFileSync('docs/content/seed-catalogues-exclusions.json', 'utf8')).names.map((n) => n.name));
 const plan = fs.readFileSync('docs/content/guide-plan.md', 'utf8');
 const annex = plan.slice(plan.indexOf('## Annexe A'));
 
@@ -32,7 +35,7 @@ const nonSeed = []; const groups = new Map();
 for (const [sid, sup] of Object.entries(cat.suppliers)) {
   for (const it of sup.items) {
     let f = fold(it.name);
-    if (NON_SEED.test(f)) { nonSeed.push(it.name); continue; }
+    if (EXCLUDED.has(it.name) || NON_SEED.test(f)) { nonSeed.push(it.name); continue; }
     f = f.replace(SUFFIX, ' ').replace(/\s+/g, ' ').trim();
     if (f.length < 3 || GENERIC.has(f)) continue;
     if (f.split(' ').length > 6) continue;   // une description, pas un nom

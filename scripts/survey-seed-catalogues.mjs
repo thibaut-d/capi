@@ -33,7 +33,9 @@ const SITES = {
 const SPECIES = /\b(?:C(?:apsicum)?\.?\s*)(annuum|chinense|baccatum|frutescens|pubescens|flexuosum|eximium|cardenasii|chacoense|praetermissum|galapagoense|rhomboideum|tovarii)\b/i;
 const SHU = /([\d][\d\s.,]{2,}[\d])\s*(?:–|-|to|bis|à|a)?\s*([\d][\d\s.,]{2,}[\d])?\s*(?:SHU|Scoville)/i;
 const STAB = [[/\bF1\b/, 'f1'], [/\bF[2-9]\b/, 'selection'], [/\b(unstable|instabil|instable|ostabil|not (yet )?stable)\b/i, 'unstable'], [/\b(landrace|heirloom|traditionnel|traditional)\b/i, 'landrace'], [/\b(stable|samenfest|stabil|open[- ]pollinated|population)\b/i, 'stable']];
-const CHILI = /chil|pepper|piment|peper|paprika|capsicum|peperon|piri|aji|habanero|jalape|cayenne|scotch|naga|reaper|rocoto|tabasco|scorpion|jolokia|7 pot/i;
+// « chilensk » = chilien en danois (barney.dk vend des arbres du Chili) ; le tri fin des sauces, matériel
+// et autres plantes se fait ensuite par docs/content/seed-catalogues-exclusions.json (lignées)
+const CHILI = /chil(?!ensk)|pepper|piment|peper|paprika|capsicum|peperon|piri|aji|habanero|jalape|cayenne|scotch|naga|reaper|rocoto|tabasco|scorpion|jolokia|7 pot/i;
 
 function parse(text) {
   const sp = text.match(SPECIES); const shu = text.match(SHU);

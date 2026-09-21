@@ -93,7 +93,8 @@ lignée). Le fichier garde pour chaque lignée les noms d'origine, les URL et le
   pas recopiées dans le plan : elles y entreront quand leur dossier de sources sera créé.
 - Décision du 2026-09-20 : **une fiche pour toutes les lignées**, la rédaction suivant la priorité
   (1 courante ≥ 3 producteurs · 2 spécialité · 3 rare) écrite dans `variety-ids.json` — 343 / 266 / 1309,
-  1962 identifiants au total, 2608 lignées dont 709 formes rattachées à une fiche existante.
+  1962 identifiants au total, 2608 lignées dont 709 formes rattachées à une fiche existante
+  (après le nettoyage du 2026-09-21, § 5 : 1802 identifiants, 2448 lignées).
 - Dossiers de sources : **créés** le 2026-09-20 d'abord pour les 219 lignées à ≥ 3 producteurs, puis pour toutes
   (`scripts/build-catalogue-source-folders.mjs`) — un `sources.md` par lignée qui liste chaque fiche
   produit ouverte par le relevé (URL, date, prix, espèce, SHU, stabilité annoncés — niveau D) et dit
@@ -112,3 +113,15 @@ lignée). Le fichier garde pour chaque lignée les noms d'origine, les URL et le
   création des dossiers.
 - Refaire le relevé à chaque campagne (février-mars) : le script est idempotent et date chaque
   passage.
+- **Nettoyage du 2026-09-21** : l'heuristique `isChili` du relevé (nom ou catégorie contenant « chil »)
+  avait laissé passer **160 produits qui ne sont pas des graines de Capsicum** — arbres et fleurs du
+  Chili chez barney.dk (« Chil**ensk** » = chilien en danois : *Embothrium*, *Jubaea*, *Lapageria*,
+  *Ugni*, *Nolana* 'Blue Bird'…), tomates, achillée, aubergine, daikon, quinoa, et chez tous les
+  vendeurs mixtes sauces, confiseries, sels, moulins, séchoirs, laine de roche, livres, ateliers,
+  assortiments, fruits frais au kilo. Chacun avait reçu un identifiant et un dossier `sources/`.
+  Revue à la main des noms vendeurs ; liste dans
+  [seed-catalogues-exclusions.json](seed-catalogues-exclusions.json) (lue par
+  `seed-catalogues-lineages.mjs` avant tout regroupement — **compléter ce fichier, pas le script**),
+  `chil(?!ensk)` dans le relevé ; 160 identifiants et dossiers retirés, lignées 2608 → 2448, aucune
+  autre lignée touchée. Deux pièges à connaître pour la prochaine revue : « Tomato pepper »
+  (Semi Tomato Pepper, Romanian Tomato pepper) et « Squash » (C. chinense) **sont** des piments.
