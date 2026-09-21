@@ -3,7 +3,17 @@
 **Oda** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : purple.
 Espèce annoncée : *C. annuum* (2) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Poivron doux *C. annuum* violet, ancienne variété **polonaise** selon Kokopelli (donnée hongroise par d'autres vendeurs — contradiction mineure) : fruits coniques 6–12 cm violet prune à chair ivoire, mûrissant rouge à rouge-brun, chair épaisse et juteuse, sans piquant ; plant très compact (40–60 cm), précoce (~75 jours), à tuteurer, bon en pot de 7–10 L. Vendu aussi « Oda Purple ».
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Heirloom Oda Peppers](https://kokopelli-semences.com/en/p/oda-sweet-bell-pepper-early-pepper) — Association Kokopelli (France), fiche semence associative (niveau D)
+  · Droits : **inspiration seule (© Kokopelli)**
+  · Pages : « Identité », « Le fruit », « La plante »
+  · Ce qu'on y prend : « old Polish variety », robuste et très compacte ; « plum-purple fruit that ripens to reddish-brown, pointed, with thick, juicy flesh » ; 8–12 cm ; 40–60 cm ; précoce ; récolte juin–octobre.
+- [Oda — sweet pepper seed](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/oda-sweet-pepper-seed/) — Sea Spring Seeds (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2024 Sea Spring Farm)**
+  · Pages : « Identité », « Le fruit », « Petit pot »
+  · Ce qu'on y prend : poivron violet ; cônes ~6 × 8 cm, « juicy, thick-fleshed », violet à chair ivoire → rouge ; « short and compact », à soutenir ; pot de 7,5–10 L, serre ou tunnel.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Paprika 'Oda'](https://kwekerijkweek.be/products/paprika-oda-zaden) — Kwekerij KWEEK, Belgique, fiche semence
@@ -28,5 +38,5 @@ Espèce annoncée : *C. annuum* (2) — à confirmer. SHU annoncés : aucun (chi
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · type traditionnel / heirloom (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

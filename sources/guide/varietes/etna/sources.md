@@ -3,7 +3,13 @@
 **Etna** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (2), *C. frutescens* (1) — à confirmer. SHU annoncés : 25,000-40,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Ornementale comestible *C. annuum* obtenue en Italie, naine et touffue (10–50 cm), aux bouquets de petits fruits rouges dressés au-dessus du feuillage, très piquants (aucun SHU publié par la RHS) ; **AGM de la RHS** (essais piments 2006), rusticité H1C (dehors l'été seulement). Bon candidat rebord de fenêtre et petit pot.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Capsicum annuum 'Etna' — chilli pepper 'Etna'](https://www.rhs.org.uk/plants/251801/capsicum-annuum-etna/details) — Royal Horticultural Society (Royaume-Uni), fiche de plante RHS (niveau C)
+  · Droits : **inspiration seule (© RHS)**
+  · Pages : « Identité », « La plante », « Le fruit », « Piments d'ornement »
+  · Ce qu'on y prend : obtenue en Italie ; ornementale ; fruits rouges « very hot » portés en bouquets dressés, « wonderfully decorative display » ; 0,1–0,5 m × 0,1–0,5 m ; touffue ; H1C ; plein soleil, abrité ; AGM.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Etna - C. annuum](https://www.barney.dk/products/etna-chilli) — Bjarne's frø og planter, Danemark, fiche semence
@@ -28,5 +34,5 @@ Espèce annoncée : *C. annuum* (2), *C. frutescens* (1) — à confirmer. SHU a
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · « 25,000-40,000 Scoville » · type traditionnel / heirloom (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

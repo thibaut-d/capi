@@ -3,7 +3,13 @@
 **Coyote Zan** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : white.
 Espèce annoncée : *C. chinense* (4) — à confirmer. SHU annoncés : 60,000-100,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : *C. chinense* brésilien à petits fruits en croc blanc (3–4 × 1–1,5 cm, vert clair → crème → blanc pur), 60 000–100 000 SHU annoncés, goût chinense léger et citronné ; plant compact en « parasol » de ~70 cm, très prolifique — un bon candidat petit pot. Obtenteur inconnu ; vendu « Coyote Zan White ».
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Coyote Zan White Pepper](https://thehippyseedcompany.com/product/coyote-zan-white-pepper/) — The Hippy Seed Company (Australie), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© The Hippy Seed Company)**
+  · Pages : « Identité », « Le fruit », « La plante », « Petit pot »
+  · Ce qu'on y prend : Brésil ; *C. chinense* ; 60 000–100 000 SHU ; 3–4 × 1–1,5 cm en larme ; vert clair → blanc crème → blanc vif ; « light Chinense flavour with citrusy notes » ; compact ~70 cm, « picturesque chilli umbrella », prolifique.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Coyote Zan White - C. chinense](https://www.barney.dk/products/coyote-zan-white-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -32,5 +38,5 @@ Espèce annoncée : *C. chinense* (4) — à confirmer. SHU annoncés : 60,000-1
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 60,000-100,000 Scoville » · forme « white » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

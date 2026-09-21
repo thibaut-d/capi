@@ -3,7 +3,13 @@
 **Cheiro Roxa** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (4) — à confirmer. SHU annoncés : 60,000-100,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : *C. chinense* brésilien (« parfum violet »), petits fruits trapus de ~2,5 cm qui passent du violet foncé au violet crème presque rose, translucides ; fruité-citronné, un peu plus sucré et parfois plus amer qu'un habanero. Force **contradictoire** : 60 000–80 000 SHU (PepperScale) contre 2 500–8 000 ou 10 500–65 000 chez des vendeurs — à afficher. Ornemental et culinaire. Obtenteur inconnu.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Cheiro Roxa Guide: Heat, Flavor, Uses](https://pepperscale.com/cheiro-roxa/) — PepperScale (États-Unis), fiche encyclopédique (niveau E)
+  · Droits : **inspiration seule (© PepperScale 2023)**
+  · Pages : « Identité », « Le fruit », « Force », « Goût »
+  · Ce qu'on y prend : Brésil ; *C. chinense* ; 60 000–80 000 SHU (médiane 70 000) ; violet foncé → violet crème presque rose ; ~2,5 cm, trapu-effilé ; « citrusy, fruity, sweet », plus sucré mais parfois plus amer qu'un habanero ; ornementale de jardin.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Cheiro Roxa - C.chinense](https://www.barney.dk/products/cheiro-roxa-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -28,5 +34,5 @@ Espèce annoncée : *C. chinense* (4) — à confirmer. SHU annoncés : 60,000-1
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 60,000-100,000 SHU » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

@@ -3,7 +3,13 @@
 **Little Elf** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (4) — à confirmer. SHU annoncés : 20,000-30,000 Scoville · 15 000 – 30 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Ornementale comestible hongroise *C. annuum* de type pequin : plant compact (~30 cm, étalé) couvert de mini-fruits coniques de 1–2,5 cm dressés, qui passent par crème/os → violet → jaune → orange → rouge, plusieurs couleurs à la fois ; 20 000–30 000 SHU, goût terreux-poivré plus intéressant que la plupart des ornementales. Idéale pot et rebord de fenêtre. Obtenteur inconnu.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Little Elf Pepper Guide: Heat, Flavor, Uses](https://pepperscale.com/little-elf-pepper/) — PepperScale (États-Unis), fiche encyclopédique (niveau E)
+  · Droits : **inspiration seule (© PepperScale 2017–2021)**
+  · Pages : « Identité », « Le fruit », « Piments d'ornement », « Petit pot »
+  · Ce qu'on y prend : Hongrie ; *C. annuum* ; 20 000–30 000 SHU (médiane 25 000) ; « up to 1/2 inch long, conical » ; vert, jaune, orange, violet, rouge en même temps ; ~30 cm de haut, large ; « earthy » ; haie ornementale et conteneurs.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Little Elf – C. annuum](https://www.barney.dk/products/little-elf-c-annuum) — Bjarne's frø og planter, Danemark, fiche semence
@@ -28,5 +34,5 @@ Espèce annoncée : *C. annuum* (4) — à confirmer. SHU annoncés : 20,000-30,
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · « 20,000-30,000 Scoville » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

@@ -3,7 +3,13 @@
 **Chi Chien** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (4) — à confirmer. SHU annoncés : 40,000-70,000 Scoville · 30 000 – 60 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Petit piment chinois *C. annuum* de type « facing heaven » : fruits fins et coniques de 3–6 cm dressés en touffes, vert → rouge brillant, parois fines faites pour le séchage ; jusqu'à 70 000 SHU annoncés (40 000–70 000 ailleurs) ; plant compact 45–60 cm, 70–80 jours, population ouverte. Base des cuisines du Sichuan et du Hunan. Très proche de la lignée « Facing Heaven » vendue en Europe (fiche séparée pour l'instant, à regrouper si les catalogues les confondent).
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Chi-Chien Pepper Seeds](https://www.tradewindsfruit.com/chi-chien-pepper-seeds) — Trade Winds Fruit (États-Unis), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Trade Winds Fruit)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « popular in China » ; *C. annuum* ; « up to 70,000 Scoville » ; fruits fins de quelques centimètres, peau fine, dressés en touffes ; frais ou séché ; 70–80 jours ; population ouverte.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Chi-Chien - C.annuum](https://www.barney.dk/products/chi-chien-chilli) — Bjarne's frø og planter, Danemark, fiche semence
@@ -28,5 +34,5 @@ Espèce annoncée : *C. annuum* (4) — à confirmer. SHU annoncés : 40,000-70,
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · « 40,000-70,000 Scoville » · type traditionnel / heirloom (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
