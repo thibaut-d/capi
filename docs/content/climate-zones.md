@@ -200,8 +200,10 @@ sans saison (Canaries, Madère, Açores, Namib) rejoignent la case T.
   pipeline de données existera. Les seuils du § 2 tiennent après recalcul.
 - ~~Les jours sans gel ne sont mesurés que pour 10 villes sur 50.~~ Mesurés pour les 76 villes françaises le 2026-09-19 (dates moyennes de dernière et première gelée, jours de gel, jours sans gel).
 - **Le seuil E2/E3 (1 250 GDD) coupe le nord de la France** (Orléans 1 232, Metz 1 217, Rennes
-  1 253, Poitiers 1 305) et Leeds tombe en E4 (524) avec une station peut-être en hauteur : à
-  recalculer sur les normales quotidiennes Météo-France et HadUK-Grid avant de figer les pages ;
+  1 253, Poitiers 1 305) et Leeds reste en E4 sur mesure (Met Office Bradford, 14,8 km, 1991-2020
+  mensuel, 2026-09-22 : 665 GDD, à 35 GDD du seuil, Tn juillet 12,2 °C — l'ancien 524 venait de
+  l'aéroport en hauteur) : à recalculer sur les normales quotidiennes Météo-France et HadUK-Grid
+  avant de figer les pages ;
   d'ici là, le CSV marque « limite E2/E3 » et l'app doit afficher la marge. **Recalculé le 2026-09-19 sur les données quotidiennes de Météo-France** pour les 76 villes
   françaises ([climate-normals-fr.json](climate-normals-fr.json)) : les GDD quotidiens dépassent les
   GDD mensuels de 3 à 9 % (la case E2 commence vers 1 300 en quotidien), aucune ville ne change de

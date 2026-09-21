@@ -54,6 +54,7 @@ export const climateCityNormalsSchema = z.object({
   coldMonth: z.string(),
   monthsTn12: z.number(),
   monthsTn18: z.number(),
+  // Grandeurs quotidiennes : null seulement en résolution mensuelle (uk.json), jamais dans fr/de.
   gddSummerDaily: z.number().nullable(),
   gddYearDaily: z.number().nullable(),
   gddSummerMonthly: z.number(),
