@@ -207,6 +207,14 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    minimal mais réel : au moins une fiche produit ouverte par fournisseur relevé, la stabilité
    annoncée, la page de l'obtenteur si elle existe. Regénérer l'index
    (`node scripts/build-guide-tree.mjs sources/guide`).
+5 bis. [~] **Sources indépendantes pour les courantes, dans l'ordre de la diffusion** — lots 1 à 9
+   du 2026-09-21 au 2026-09-22 : 133 lignées enrichies (toutes celles vendues par ≥ 4 producteurs,
+   plus les 41 premières), chacune avec un « Ce qu'on sait » daté, des sources ouvertes et gradées
+   (RHS, NMSU circulaire 706, Slow Food, Wikipédia CC BY-SA, obtenteurs, sinon vendeurs D/E),
+   contradictions SHU affichées, pages refusées notées. Reste : 90 courantes à 3 producteurs, puis
+   les 266 spécialités et les 1309 rares. Doublons repérés au passage : bonda-ma-jaques (fusionné),
+   hot-lemon = lemon-drop-aji-limon, goats-weed = black-cobra, chi-chien ≈ facing-heaven,
+   manzano-rocotto / rocotto-manzano, olive-green-rocoto / rocoto-green-olive (à fusionner).
 6. [ ] **Ficher les exclusions** : `docs/content/varieties-excluded.json` (nom, pourquoi : aucun
    vendeur, lignée de particulier, doublon d'une lignée existante) pour la réponse « connu, non
    listé ».
