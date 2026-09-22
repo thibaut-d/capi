@@ -3,7 +3,13 @@
 **Bido Tacana Pi543181** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Bido Tacana (PI 543181)**, accession USDA de **Bolivie** : *C. chinense* aux nombreux fruits de 5 × 3 cm vert foncé → jaune doré, force moyenne, bon goût (Bjarne's). Accession de banque de gènes (fiche GRIN à ouvrir) ; « Tacana » = peuple/région du nord de La Paz.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Bido Tacana (PI543181) - C. chinense](https://www.barney.dk/products/bido-tacana-pi543181-c-chinense) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « mange 5 x 3 cm flotte mørkegrønne frugter der modner gylden/gul. De stammer fra Bolivia. Mellemstærk » ; PI 543181.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Bido Tacana (PI543181) - C. chinense](https://www.barney.dk/products/bido-tacana-pi543181-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -12,5 +18,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
   · Ce qu'on y prend : prix 19.00 · espèce annoncée *C. chinense* (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
