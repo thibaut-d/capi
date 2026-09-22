@@ -1,6 +1,6 @@
 # Sources — purple-ghost-scorpion
 
-**Purple Ghost Scorpion** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes). Formes vendues : cream, orange, red.
+**Purple Ghost Scorpion** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs). Formes vendues : cream, orange, red.
 Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Purple Ghost Scorpion** = Purple Bhut Jolokia × Trinidad Scorpion Butch T (Red Dragon, trois phénotypes : Cream, Orange, Red) : *C. chinense* à feuillage sombre de ~1,2 m, fruits de 5–7 cm à queue de scorpion, violet crème → pêche/orange ou rouge à accents violets, **striures violettes à l'intérieur** (critère de conformité), 800 000–1 000 000+ SHU annoncés ; obtenteur non nommé. Parent de `peach-jes`, `jays-white-gost-scorpion`.

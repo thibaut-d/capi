@@ -9,7 +9,7 @@ import fs from 'node:fs';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128 Safari/537.36 CapiCatalogueSurvey/1 (+lecture seule)';
 const OUT = 'docs/content/seed-catalogues.json';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const strip = (h) => (h || '').replace(/<[^>]+>/g, ' ').replace(/&#8211;|&ndash;/g, '–').replace(/&#8217;|&rsquo;/g, "'").replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim();
+const strip = (h) => (h || '').replace(/<[^>]+>/g, ' ').replace(/&#8211;|&ndash;/g, '–').replace(/&#8217;|&rsquo;/g, "'").replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n))).replace(/\s+/g, ' ').trim();
 
 // Adapters : id → { platform, base, chiliCategory? }
 const SITES = {
@@ -28,6 +28,17 @@ const SITES = {
   sowdiverse:  { platform: 'shopify', base: 'https://sowdiverse.ie' },
   bjarnes:     { platform: 'shopify', base: 'https://www.barney.dk' },
   kweek:       { platform: 'shopify', base: 'https://kwekerijkweek.be' },
+  // France, ajoutés le 2026-09-22 (relevé docs/content/seed-suppliers-france.md) : le niveau d'une
+  // lignée compte tous les vendeurs à catalogue propre, pas seulement les producteurs spécialisés.
+  boutiquevegetale: { platform: 'woo', base: 'https://www.boutique-vegetale.com' },
+  alsagarden:  { platform: 'woo', base: 'https://www.alsagarden.com' },
+  laboiteagraines: { platform: 'woo', base: 'https://www.laboiteagraines.com' },
+  grainesgrelin: { platform: 'woo', base: 'https://www.graines-grelin-grelinette.fr' },
+  millevarietes: { platform: 'woo', base: 'https://www.millevarietesanciennes.org' },
+  grainelibre: { platform: 'woo', base: 'https://www.graine-libre.com' },
+  plantspro:   { platform: 'woo', base: 'https://plants-pro.com' },
+  saintemarthe:{ platform: 'shopify', base: 'https://www.fermedesaintemarthe.com' },
+  willemse:    { platform: 'shopify', base: 'https://www.willemsefrance.fr' },
 };
 
 const SPECIES = /\b(?:C(?:apsicum)?\.?\s*)(annuum|chinense|baccatum|frutescens|pubescens|flexuosum|eximium|cardenasii|chacoense|praetermissum|galapagoense|rhomboideum|tovarii)\b/i;
@@ -35,7 +46,7 @@ const SHU = /([\d][\d\s.,]{2,}[\d])\s*(?:–|-|to|bis|à|a)?\s*([\d][\d\s.,]{2,}
 const STAB = [[/\bF1\b/, 'f1'], [/\bF[2-9]\b/, 'selection'], [/\b(unstable|instabil|instable|ostabil|not (yet )?stable)\b/i, 'unstable'], [/\b(landrace|heirloom|traditionnel|traditional)\b/i, 'landrace'], [/\b(stable|samenfest|stabil|open[- ]pollinated|population)\b/i, 'stable']];
 // « chilensk » = chilien en danois (barney.dk vend des arbres du Chili) ; le tri fin des sauces, matériel
 // et autres plantes se fait ensuite par docs/content/seed-catalogues-exclusions.json (lignées)
-const CHILI = /chil(?!ensk)|pepper|piment|peper|paprika|capsicum|peperon|piri|aji|habanero|jalape|cayenne|scotch|naga|reaper|rocoto|tabasco|scorpion|jolokia|7 pot/i;
+const CHILI = /(?<![a-z])(?<!du )chil(?!ensk|ien)|pepper(?!mint)|piment|peper(?!omi)|paprika|capsicum|peperon|(?<![a-z])piri|(?<![a-z])aji(?![a-z])|habanero|jalape|cayenne|scotch|(?<![a-z])naga|reaper|rocoto|tabasco|scorpion|jolokia|7 pot/i;   // « chilensk » = chilien en danois ; lookbehind : ni « Achillée », ni « Cocotier du Chili », ni « Peppermint »
 
 function parse(text) {
   const sp = text.match(SPECIES); const shu = text.match(SHU);

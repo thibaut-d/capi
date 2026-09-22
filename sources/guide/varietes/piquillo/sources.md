@@ -1,6 +1,6 @@
 # Sources — piquillo
 
-**Sweet Pimientos** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Sweet Pimientos** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Sweet Pimientos** (Bjarne's) = **piquillo** de Lodosa (texte repris de Wikipédia : *C. annuum* doux presque sans piquant, ~7 cm, cultivé près de Lodosa en Navarre, « petit bec »). **À fusionner dans `piquillo`** (s'il existe ; cf. `piquillo-marr-n`, lot 39).

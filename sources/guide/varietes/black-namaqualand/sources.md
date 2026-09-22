@@ -1,6 +1,6 @@
 # Sources — black-namaqualand
 
-**Black Namaqualand** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
+**Black Namaqualand** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : Ornementale comestible trouvée dans le **Namaqualand** (Afrique du Sud ; « près d'une mine de diamants d'Alexander Bay » selon les vendeurs) : *C. annuum* au feuillage pourpre presque noir en plein soleil, petits cônes de ~2 cm noirs → rouge profond, sans grand goût, force contradictoire (~5 000 SHU chez Pepperfriends, ~30 000 chez les vendeurs). Photo libre sur Wikimedia Commons.

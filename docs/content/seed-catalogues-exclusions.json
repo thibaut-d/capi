@@ -1,7 +1,7 @@
 {
   "$schema": "seed-catalogues-exclusions/v1",
   "updated": "2026-09-22",
-  "why": "Produits des flux vendeurs qui ne sont pas un sachet de graines d'une variété de Capsicum et que l'heuristique isChili du relevé a laissés passer (« Chilensk » = chilien en danois, catégories « chili » des boutiques qui vendent aussi sauces, matériel, livres, ateliers). Noms vendeurs exacts ; scripts/seed-catalogues-lineages.mjs les ignore avant tout regroupement. Revue à la main du 2026-09-21 : 160 lignées et dossiers retirés. Ajouter ici, jamais dans le script. Revue du 2026-09-22 (fin de l'enrichissement des rares) : 60 identifiants retirés (sauces et condiments Bistruck / Chilli World, sels, engrais et lampes, casquettes et T-shirts « Be Chilli Head », packs et mélanges, vrac, page d'avertissement Pepper X, racine de boutique, chou kale) ; le champ « id » garde le slug retiré. Le sel « Spaanse peper » de Peperhof porte le même nom que son sachet de graines : non exclu par nom, à traiter par URL si le relevé le reprend. Revue du 2026-09-22 bis : 5 génériques sans cultivar retirés (raison genericNoCultivar).",
+  "why": "Produits des flux vendeurs qui ne sont pas un sachet de graines d'une variété de Capsicum et que l'heuristique isChili du relevé a laissés passer (« Chilensk » = chilien en danois, catégories « chili » des boutiques qui vendent aussi sauces, matériel, livres, ateliers). Noms vendeurs exacts ; scripts/seed-catalogues-lineages.mjs les ignore avant tout regroupement. Revue à la main du 2026-09-21 : 160 lignées et dossiers retirés. Ajouter ici, jamais dans le script. Revue du 2026-09-22 (fin de l'enrichissement des rares) : 60 identifiants retirés (sauces et condiments Bistruck / Chilli World, sels, engrais et lampes, casquettes et T-shirts « Be Chilli Head », packs et mélanges, vrac, page d'avertissement Pepper X, racine de boutique, chou kale) ; le champ « id » garde le slug retiré. Le sel « Spaanse peper » de Peperhof porte le même nom que son sachet de graines : non exclu par nom, à traiter par URL si le relevé le reprend. Revue du 2026-09-22 bis : 5 génériques sans cultivar retirés (raison genericNoCultivar). Revue du 2026-09-22 ter (ouverture des catalogues français) : 45 produits de plus — plantes qui contiennent « chil », « pepper » ou « aji » dans leur nom (achillée, peperomia, pilea, glycine Naga Noda, monarde Scorpion, jubaea et puya chilensis, geum chiloense, melon Chilton, scabieuse Chile Black, tomate Chile Verde, piper grande), oignons rangés par Plants-Pro dans la catégorie piments, assortiments de plants de South Devon et condiments. L'heuristique isChili a été resserrée en même temps (lookbehind : ni « Achillée », ni « du Chili », ni « Peppermint », ni « Dajiao »).",
   "reasons": {
     "otherPlant": "autre plante que Capsicum (tomate, achillée, arbres chiliens, Tubocapsicum, Solanum pseudocapsicum…)",
     "notSeeds": "sauce, confiserie, épice, matériel, livre, atelier, abonnement, fruits frais au kilo, assortiment",
@@ -35,6 +35,10 @@
     {
       "name": "Acheter Tube Plastique pour graines 0,5 ml",
       "reason": "notSeeds"
+    },
+    {
+      "name": "Achillée millefeuille Paprika",
+      "reason": "otherPlant"
     },
     {
       "name": "Afstilker til bær og grønt",
@@ -394,6 +398,10 @@
       "reason": "notSeeds"
     },
     {
+      "name": "CHOU FRISE KALE BLUE SCOTCH AB",
+      "reason": "otherPlant"
+    },
+    {
       "name": "COSANOSTRA - Chilli omáčka",
       "reason": "notSeeds",
       "id": "cosanostra-omacka"
@@ -409,6 +417,10 @@
     {
       "name": "Daikon 'Sakurajima'",
       "reason": "otherPlant"
+    },
+    {
+      "name": "Daredevil Seedling Trio (Pre-order)",
+      "reason": "notSeeds"
     },
     {
       "name": "Deadly hot Chilidrops 150g",
@@ -483,6 +495,10 @@
       "reason": "notSeeds"
     },
     {
+      "name": "Fruity Seedling Trio (Pre-order)",
+      "reason": "notSeeds"
+    },
+    {
       "name": "Frøkenhat, Peppermint Stick",
       "reason": "otherPlant"
     },
@@ -490,6 +506,10 @@
       "name": "GENTLEMAN - Chilli omáčka",
       "reason": "notSeeds",
       "id": "gentleman-omacka"
+    },
+    {
+      "name": "Geum chiloense (Benoîte de Chiloé) Bio",
+      "reason": "otherPlant"
     },
     {
       "name": "Gewürzmühle",
@@ -501,6 +521,10 @@
     },
     {
       "name": "Gloriosa superba 'Rothschildiana' Flammende Klatre Lilje",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Glycine du Japon Naga Noda",
       "reason": "otherPlant"
     },
     {
@@ -517,6 +541,54 @@
       "name": "GOROL WORLD GOLD - chilli balíček",
       "reason": "notSeeds",
       "id": "gorol-world-gold-balicek"
+    },
+    {
+      "name": "Graines Achillée Bio en Sachet",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Graines d'Oignons Blancs Barletta (Non Traité)",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Graines d'Oignons Blancs Premier (Non Traité)",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Graines d'Oignons Blancs Rebouillon (Non Traité)",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Graines d'Oignons Blancs Vaugirard (Non Traité)",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Graines d'Oignons Jaune Des Cévennes (Non Traité)",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Graines d'Oignons Jaunes Cénol (Non Traité)",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Graines d'Oignons Rouge Bronzé d'Amposta (Non Traité)",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Graines d'Oignons Rouge Furio (Non Traité)",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Graines Oignons Bio blanc Premier en Sachet",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Graines Oignons Bio jaune des Cévennes en Sachet",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Graines Oignons Bio jaune Sturon en Sachet",
+      "reason": "otherPlant"
     },
     {
       "name": "Green Chile Exclusive Seed Special 2017",
@@ -569,6 +641,14 @@
       "reason": "otherPlant"
     },
     {
+      "name": "Joubarbe Chick Charms® Butterscotch Baby - Sempervivum",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Jubaea chilensis – Cocotier du Chili",
+      "reason": "otherPlant"
+    },
+    {
       "name": "Kaffekopp – Just Chill",
       "reason": "notSeeds"
     },
@@ -581,6 +661,10 @@
       "name": "Kečup z červené řepy",
       "reason": "notSeeds",
       "id": "kecup-z-cervene-repy"
+    },
+    {
+      "name": "Kitchen Classics Seedling Trio (Pre-order)",
+      "reason": "notSeeds"
     },
     {
       "name": "Kronebolcher med mild chilismag 150g",
@@ -674,6 +758,10 @@
       "id": "medova-horcice"
     },
     {
+      "name": "MELON CHILTON AB",
+      "reason": "otherPlant"
+    },
+    {
       "name": "Midtfyns Chili Tripel - Øl",
       "reason": "notSeeds"
     },
@@ -683,8 +771,20 @@
       "id": "mini-bell-multi-colour"
     },
     {
+      "name": "Mini poivron – Capsicum annuum",
+      "reason": "genericNoCultivar"
+    },
+    {
+      "name": "Mix'n'match Seedling Multipack (Pre-order)",
+      "reason": "notSeeds"
+    },
+    {
       "name": "Mocha Crunch Chilli Chocolate",
       "reason": "notSeeds"
+    },
+    {
+      "name": "Monarde Scorpion",
+      "reason": "otherPlant"
     },
     {
       "name": "NATIONAL",
@@ -730,6 +830,18 @@
       "id": "peberfrugt-bellpepper"
     },
     {
+      "name": "Peperomia Isabelle",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Peperomia obtusifolia",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Peperomia Rosso",
+      "reason": "otherPlant"
+    },
+    {
       "name": "Pepper X Chilli Seeds – WARNING SEEDS ON EBAY ARE FAKE",
       "reason": "notSeeds",
       "id": "warning-on-ebay-are-fake"
@@ -748,6 +860,50 @@
       "reason": "notSeeds"
     },
     {
+      "name": "Pickling Seedling Trio (Pre-order)",
+      "reason": "notSeeds"
+    },
+    {
+      "name": "Pilea glaucophylla",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Pilea peperomioides",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Piment blanc – Capsicum annuum",
+      "reason": "genericNoCultivar"
+    },
+    {
+      "name": "PIMENT DECORATIF – pot de 10 cm",
+      "reason": "notSeeds"
+    },
+    {
+      "name": "Piment Doux Décoratif Comestible",
+      "reason": "genericNoCultivar"
+    },
+    {
+      "name": "Piment ornement – Capsicum annuum",
+      "reason": "genericNoCultivar"
+    },
+    {
+      "name": "PIMENT PURPLE AB",
+      "reason": "genericNoCultivar"
+    },
+    {
+      "name": "Piments en mélange – Capsicum sp.",
+      "reason": "notSeeds"
+    },
+    {
+      "name": "PIM´AIL EXTRAIT DE PIMENT ET AIL",
+      "reason": "notSeeds"
+    },
+    {
+      "name": "Piper grande – Fennel pepper",
+      "reason": "otherPlant"
+    },
+    {
       "name": "PLAGRON VITA RACE 1L",
       "reason": "notSeeds",
       "id": "plagron-vita-race-1l"
@@ -758,7 +914,15 @@
       "id": "poivron"
     },
     {
+      "name": "Poivron doux – Capsicum annuum",
+      "reason": "genericNoCultivar"
+    },
+    {
       "name": "Pokalblomst, Chile-, Blue Bird",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Puya chilensis – Chagual",
       "reason": "otherPlant"
     },
     {
@@ -771,6 +935,22 @@
       "reason": "notSeeds"
     },
     {
+      "name": "Pépéromia ' Hope' à feuilles rondes",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Pépéromia argenté",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Pépéromia à feuilles rondes",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Pépéromie Obtipan Bicolor",
+      "reason": "otherPlant"
+    },
+    {
       "name": "Queen of Malinalco tomatillo Irish grown",
       "reason": "otherPlant"
     },
@@ -778,6 +958,10 @@
       "name": "Rainbow Blend Sweet Pepper Seed",
       "reason": "notSeeds",
       "id": "rainbow-blend"
+    },
+    {
+      "name": "Rainbow Seedling Trio (Pre-order)",
+      "reason": "notSeeds"
     },
     {
       "name": "Rajčatová chilli pasta",
@@ -800,6 +984,10 @@
     {
       "name": "Salt & Pepper - Agurk - Organic",
       "reason": "notSeeds"
+    },
+    {
+      "name": "Scabieuse pourpre Chile Black",
+      "reason": "otherPlant"
     },
     {
       "name": "Schärfeleiterli – getrocknete Chilis",
@@ -875,6 +1063,10 @@
       "reason": "notSeeds"
     },
     {
+      "name": "Superhot Seedling Trio (Pre-order)",
+      "reason": "notSeeds"
+    },
+    {
       "name": "SUPERthrive",
       "reason": "notSeeds",
       "id": "superthrive"
@@ -883,6 +1075,10 @@
       "name": "Sweet Spanish Pepper Organic",
       "reason": "genericNoCultivar",
       "id": "sweet-spanish"
+    },
+    {
+      "name": "Tex-Mex Seedling Trio (Pre-order)",
+      "reason": "notSeeds"
     },
     {
       "name": "Thai Sweet Chili",
@@ -901,6 +1097,14 @@
     },
     {
       "name": "Tomat - Sgt. Peppers",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "TOMATE CHILE VERDE AB",
+      "reason": "otherPlant"
+    },
+    {
+      "name": "Tomate Douchoua Pepper Bio",
       "reason": "otherPlant"
     },
     {

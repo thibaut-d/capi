@@ -1,6 +1,6 @@
 # Sources — westlandse-lange-rode
 
-**Westlandse Lange Rode** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Westlandse Lange Rode** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. annuum* (2) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
 **Ce qu'on sait (2026-09-22)** : **Westlandse Lange Rode** (« longue rouge du Westland », région maraîchère néerlandaise — cultivar classique néerlandais), *C. annuum* précoce à fruits fins brillants de 15–20 cm vert → rouge intense, 1 000–1 500 SHU (fiche classique) / « force modérée » (fiche bio), frais, conserves, séchage, huile ; serre ou coin chaud (Bjarne's, deux fiches dont une bio).

@@ -1,6 +1,6 @@
 # Sources — satans-kiss
 
-**Satans Kiss** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Satans Kiss** — lignée relevée le 2026-09-20 dans les catalogues de **6 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Satan's Kiss / Bacio di Satana / Ciliegia Piccante**, heirloom italien (*C. annuum*) de piment cerise : fruits ovales-ronds de ~5 cm rouges, nombreuses graines, ~40 000–50 000 SHU (Red Dragon ; Victoriana idem ; Rühlemann's « mi-fort » — lot 38), farcis de mozzarella et d'anchois puis grillés. Lignée-mère des doublons `satan-39-s-kiss`, `peperoncino-ciliegia-piccante`, `peber-ciliegia-piccante`, `ciliegia-piccante`, `hot-cherry`.

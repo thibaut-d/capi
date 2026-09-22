@@ -1,6 +1,6 @@
 # Sources — brazilian-red-olive
 
-**Brazilian Red Olive** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Brazilian Red Olive** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Brazilian Red Olive**, *C. baccatum* brésilien aux petits fruits ronds « taille d'olive », charnus et juteux, vert → rouge, bons dès le stade vert, fruités-sucrés, force moyenne ; grand buisson étalé très productif, gros pot ; poudre, salsas, cru (Fatalii). Lignée locale non nommée.

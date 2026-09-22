@@ -1,6 +1,6 @@
 # Sources — chocolate-reaper
 
-**Chocolate Reaper** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
+**Chocolate Reaper** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
 **Ce qu'on sait (2026-09-22)** : Forme **chocolat** du Carolina Reaper : Red Carolina Reaper × Chocolate Trinidad Moruga Scorpion selon Tyler Farms (Ed Currie, PuckerButt, Caroline du Sud), *C. chinense* aux fruits de 4–5 cm à queue, vert → brun/bordeaux, fruité-sucré-fumé ; 1 400 000–2 200 000 SHU annoncés (aucune mesure propre à la forme) ; plant > 1 m ; **« souche nouvelle, pas encore complètement stable »** (Tyler Farms, South Devon). Fiche à relier au Carolina Reaper.

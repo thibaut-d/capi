@@ -192,8 +192,10 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    chacune dans `SITES` de `scripts/survey-seed-catalogues.mjs`. Les PrestaShop (Baumaux 106 piments
    « très forts », Graines de Folie 106, enGraineToi 33, Graines-Semences 32, La Bonne Graine 30,
    Graines et Bio 47, Graines de Style 6, Agrosemens, Sauce-Piquante) demandent un adaptateur `presta`
-   ou le relevé HTML. **Décision à prendre avant de lancer** : ce sont surtout des revendeurs ; les
-   compter fera monter des lignées de « rare » à « spécialité » ou « courante ». Intérêt variétal
+   ou le relevé HTML. **Tranché le 2026-09-22 par le propriétaire : on compte tout le monde**
+   (producteurs et revendeurs à catalogue propre) — « avant on avait faux ». Les neuf flux ont été
+   relevés le jour même, les 24 semenciers refaits, 8 lignées changent de niveau, 15 lignées
+   françaises nouvelles créées et sourcées. Intérêt variétal
    réel : les artisans bio apportent les piments doux régionaux (Long des Landes, Bresse, Anglet,
    Gorria) que les spécialistes superhot n'ont pas. Reste hors France : Pepperworld (600+,
    lisible avec `scripts/fetch-with-chrome.mjs`, vérifié le 2026-09-19), Chili Food (≈ 3 000 : espèces et lignées seulement, pas chaque couleur),

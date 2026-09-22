@@ -1,6 +1,6 @@
 # Sources — red-savina
 
-**Red Savina** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
+**Red Savina** — lignée relevée le 2026-09-20 dans les catalogues de **6 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 577,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
 **Ce qu'on sait (2026-09-22)** : **Red Savina**, habanero rouge foncé sélectionné par Frank Garcia (GNS Spices, Walnut, Californie ; méthode jamais publiée), **record Guinness 1994–2006** à 577 000 SHU — des tests ultérieurs donnent ~248 556 SHU en moyenne (jusqu'à ~500 000) ; *C. chinense* de ~5 × 4 cm ridé ; protégé par un certificat d'obtention (PVP) jusqu'en 2011. Détrôné par le Bhut Jolokia en 2007.

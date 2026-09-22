@@ -125,6 +125,22 @@ lignée). Le fichier garde pour chaque lignée les noms d'origine, les URL et le
   `chil(?!ensk)` dans le relevé ; 160 identifiants et dossiers retirés, lignées 2608 → 2448, aucune
   autre lignée touchée. Deux pièges à connaître pour la prochaine revue : « Tomato pepper »
   (Semi Tomato Pepper, Romanian Tomato pepper) et « Squash » (C. chinense) **sont** des piments.
+- **Relevé France du 2026-09-22** ([seed-suppliers-france.md](seed-suppliers-france.md)) : décision du
+  propriétaire — **on compte tous les vendeurs à catalogue propre**, producteurs comme revendeurs
+  (« si on en a oublié qui n'étaient pas à 3, ça fait plus de cas où on est à 3 ; avant on avait
+  faux »). Neuf boutiques françaises à flux public ont été ajoutées au relevé : Boutique Végétale (70
+  piments), Willemse (28), Alsagarden (36), La Ferme de Sainte Marthe (32), Plants-Pro (25), La Boîte
+  à Graines (23), Grelin (18), La Graine Libre (6), Mille Variétés Anciennes (5). Le relevé complet a
+  été refait le même jour pour les 24 semenciers du script : **6 839 produits piment** (contre 6 604),
+  2 294 lignées, **0 inconnue**. Deux corrections d'heuristique au passage : les entités HTML
+  numériques sont décodées (`&#8216;` donnait des lignées « 8216 … ») et `isChili` ne prend plus
+  « Achillée », « Cocotier du Chili », « Peppermint », « Dajiao » ni « Peperomia ». Huit lignées
+  changent de niveau (Black Namaqualand, Cabri, Guindilla Amarilla passent courantes ; Jamaican Bell,
+  Naso di Cane, Macarena Penis, Westlandse Lange Rode passent spécialités ; Chocolate Reaper retombe
+  rare, South Devon l'a retiré de son catalogue). Quinze lignées nouvelles, toutes françaises ou
+  vendues seulement en France : Ampuis, Boyanska Kapiya, Boule de Turquie, Bonbon, Chocolate Bell,
+  Fiorentino, Indien de Navdanya, Jubilandska, Kobold F1, Lamuyo F1, Medrano F1, Milder Spiral,
+  Piment sauvage enragé, Piquant d'Algérie, Python — fiches créées et sourcées le jour même.
 - **Nettoyage du 2026-09-22** (fin de l'enrichissement des 1 093 rares) : **60 produits de plus**
   repérés en ouvrant chaque page — sauces et condiments Bistruck / Chilli World de Gorol
   (« omáčka », moutardes, ketchup de betterave, confiture de lard, caponata, pâte de tomate), sels,

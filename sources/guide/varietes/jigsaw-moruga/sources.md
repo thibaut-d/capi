@@ -1,6 +1,6 @@
 # Sources — jigsaw-moruga
 
-**Jigsaw Moruga** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Jigsaw Moruga** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Jigsaw × Moruga**, création de **Paul Willet** : Jigsaw × Brown Moruga Scorpion, *C. chinense* aux fruits bosselés de 5–10 cm à queue occasionnelle vert → rouge (« Black » en attribut — contradiction), fruité sous la chaleur ; rendement moyen, **sensible aux variations de température** (Red Dragon). Génération non précisée.

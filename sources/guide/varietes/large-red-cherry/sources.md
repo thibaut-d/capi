@@ -1,6 +1,6 @@
 # Sources — large-red-cherry
 
-**Large Red Cherry** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Large Red Cherry** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : 2,000-5,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
 **Ce qu'on sait (2026-09-22)** : **Large Red Cherry**, piment cerise heirloom mexicain/mésoaméricain (*C. annuum*) : fruits ronds brillants de 2–3 cm dressés vert → rouge intense, doux (~3 500 SHU ; 2 000–5 000), fruités ; plant compact de 30–60 cm, des centaines de fruits, 80 jours, facile ; à farcir (fromage frais), en pickles, grillés. Population fixée ; voir aussi `cherry-bomb` / `chocolate-cherry`.

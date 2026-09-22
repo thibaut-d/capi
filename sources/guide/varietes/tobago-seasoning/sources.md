@@ -1,6 +1,6 @@
 # Sources — tobago-seasoning
 
-**Tobago Seasoning** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Tobago Seasoning** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Tobago Seasoning**, seasoning pepper de Trinité-et-Tobago (*C. chinense*) : fruits de ~5 × 3 cm un peu variables en taille et couleur, vert → rouge foncé, très bon goût, mi-forts, séchés dans les plats locaux ; plant ≤ 80 cm pour pots (Bjarne's). Landrace/type local, pas de cultivar fixé.
