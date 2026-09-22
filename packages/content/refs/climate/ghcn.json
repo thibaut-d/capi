@@ -1,5 +1,5 @@
 {
- "_about": "Normales 1991-2020 des villes de référence sans source nationale (filet mondial, par pays : `country` = code pays du CSV), calculées sur les observations quotidiennes GHCN-Daily de la NOAA (NCEI, www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/, readme.txt § III ; données distribuées sans restriction d'usage, œuvre du gouvernement des États-Unis — mention « NOAA NCEI, GHCN-Daily », Menne et al. 2012, doi:10.7289/V5D21VHZ) par tools/refs (src/climate/normals-ghcn.ts, liste data/normals-cities-ghcn.json, source sources/ghcn.ts, cœur normals.ts) — mêmes grandeurs que climate-normals-fr.json (résolution quotidienne : GDD quotidien, dates de gelées, jours sans gel). TN = TMIN, TX = TMAX, TM = (TMIN + TMAX) / 2 (TAVG non utilisé), RR = PRCP ; valeur rejetée par un contrôle qualité (Q_FLAG) = manquante. Station la plus proche à 30 km au plus (pénalité d'altitude 1 km par 10 m) comptant au moins 20 années complètes (≥ 330 jours de TN et de TM) vérifiées sur les données ; règle aéroport (station urbaine et aéroport à ≤ 15 km tous deux complets et à plus de 100 GDD mensuels d'écart : l'aéroport est retenu, la note garde les valeurs du centre) ; villes sans station : missing avec la raison.",
+ "_about": "Normales 1991-2020 des villes de référence sans source nationale (filet mondial, par pays : `country` = code pays du CSV), calculées sur les observations quotidiennes GHCN-Daily de la NOAA (NCEI, www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/, readme.txt § III ; données distribuées sans restriction d'usage, œuvre du gouvernement des États-Unis — mention « NOAA NCEI, GHCN-Daily », Menne et al. 2012, doi:10.7289/V5D21VHZ) par tools/refs (src/climate/normals-ghcn.ts, liste data/normals-cities-ghcn.json, source sources/ghcn.ts, cœur normals.ts) — mêmes grandeurs que climate-normals-fr.json (résolution quotidienne : GDD quotidien, dates de gelées, jours sans gel). TN = TMIN, TX = TMAX, TM = (TMIN + TMAX) / 2 (TAVG non utilisé), RR = PRCP ; valeur rejetée par un contrôle qualité (Q_FLAG) = manquante. Station la plus proche à 30 km au plus (pénalité d'altitude 1 km par 10 m) comptant au moins 20 années complètes (≥ 330 jours de TN et de TM) vérifiées sur les données ; règle aéroport-d'abord (une station d'aéroport à ≤ 15 km — nom, préfixe USW ou identifiant OMM — avec ≥ 20 années complètes est la référence quelle que soit la station la plus proche ; la note nomme la station plus proche écartée) ; villes sans station : missing avec la raison.",
  "generated": "2026-09-22",
  "cities": [
   {
@@ -106,7 +106,7 @@
    "dryMonths": 5,
    "distanceKm": 11,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00094960 MINNEAPOLIS CRYSTAL AP à 11 km, 23 années complètes 1991-2020",
-   "note": "règle aéroport : LOWER ST ANTHONY FALLS (USC00214884, 1.3 km, 23 années complètes) mesure 1561 GDD mensuels contre 1426 à l'aéroport MINNEAPOLIS CRYSTAL AP (USW00094960, 11.4 km, 23 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 18.4 °C, Tn mois froid -13.4 °C"
+   "note": "règle aéroport-d'abord : MINNEAPOLIS CRYSTAL AP (aéroport, 11.4 km, 23 années complètes) est la référence devant LOWER ST ANTHONY FALLS (USC00214884, 1.3 km), U OF MN ST PAUL (USC00218450, 6.7 km), NEW HOPE (USC00215838, 9.7 km), plus proches mais non essayées"
   },
   {
    "name": "Seattle",
@@ -216,108 +216,108 @@
   {
    "name": "Portland (OR)",
    "country": "US",
-   "station": "PORTLAND KGW-TV",
-   "id": "USC00356749",
-   "lat": 45.5181,
-   "lon": -122.6894,
-   "alt": 48.5,
-   "years": 27,
+   "station": "PORTLAND INTL AP",
+   "id": "USW00024229",
+   "lat": 45.5958,
+   "lon": -122.6092,
+   "alt": 6.7,
+   "years": 30,
    "resolution": "daily",
    "monthly": [
     {
-     "tn": 3.1,
-     "tx": 8.4,
-     "tm": 5.8,
-     "rr": 158.7
+     "tn": 2.3,
+     "tx": 8.3,
+     "tm": 5.3,
+     "rr": 127.7
     },
     {
-     "tn": 3.7,
-     "tx": 10.3,
-     "tm": 7,
-     "rr": 119.5
+     "tn": 2.5,
+     "tx": 10.5,
+     "tm": 6.5,
+     "rr": 93.4
     },
     {
-     "tn": 4.9,
-     "tx": 13.2,
-     "tm": 9,
-     "rr": 124.1
+     "tn": 4.2,
+     "tx": 13.5,
+     "tm": 8.8,
+     "rr": 100.9
     },
     {
-     "tn": 6.7,
-     "tx": 16,
+     "tn": 6.4,
+     "tx": 16.4,
      "tm": 11.4,
-     "rr": 91.4
+     "rr": 73.3
     },
     {
      "tn": 9.7,
-     "tx": 20.1,
-     "tm": 14.9,
-     "rr": 64.3
+     "tx": 20.4,
+     "tm": 15.1,
+     "rr": 63.7
     },
     {
-     "tn": 11.9,
-     "tx": 22.7,
-     "tm": 17.3,
-     "rr": 38.6
-    },
-    {
-     "tn": 14.4,
-     "tx": 26.8,
-     "tm": 20.6,
-     "rr": 10.4
-    },
-    {
-     "tn": 14.8,
-     "tx": 27,
-     "tm": 20.9,
-     "rr": 14.3
-    },
-    {
-     "tn": 12.8,
-     "tx": 23.9,
-     "tm": 18.3,
+     "tn": 12.3,
+     "tx": 23.2,
+     "tm": 17.7,
      "rr": 41.3
     },
     {
-     "tn": 8.9,
-     "tx": 17.2,
-     "tm": 13,
-     "rr": 99.9
+     "tn": 14.7,
+     "tx": 27.5,
+     "tm": 21.1,
+     "rr": 12.8
     },
     {
-     "tn": 5.4,
-     "tx": 11.3,
-     "tm": 8.3,
-     "rr": 163
+     "tn": 14.9,
+     "tx": 27.7,
+     "tm": 21.3,
+     "rr": 13.7
     },
     {
-     "tn": 2.9,
-     "tx": 7.7,
-     "tm": 5.3,
-     "rr": 190.2
+     "tn": 12.3,
+     "tx": 24.5,
+     "tm": 18.4,
+     "rr": 38.6
+    },
+    {
+     "tn": 8.2,
+     "tx": 17.7,
+     "tm": 12.9,
+     "rr": 86.7
+    },
+    {
+     "tn": 4.8,
+     "tx": 11.6,
+     "tm": 8.2,
+     "rr": 138.5
+    },
+    {
+     "tn": 2.3,
+     "tx": 8,
+     "tm": 5.1,
+     "rr": 146.6
     }
    ],
-   "tnWarm": 14.8,
+   "tnWarm": 14.9,
    "warmMonth": "août",
-   "txWarm": 27,
-   "tnCold": 2.9,
-   "coldMonth": "déc.",
-   "monthsTn12": 3,
+   "txWarm": 27.7,
+   "tnCold": 2.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
    "monthsTn18": 0,
-   "gddSummerDaily": 1435,
-   "gddYearDaily": 1487,
-   "gddSummerMonthly": 1422,
-   "frostDays": 18.4,
-   "lastSpringFrost": "22 févr.",
-   "firstAutumnFrost": "24 nov.",
-   "frostFreeDays": 274,
-   "yearsWithoutSpringFrost": 1,
-   "rrYear": 1095,
-   "rrWarmHalf": 260,
+   "gddSummerDaily": 1493,
+   "gddYearDaily": 1536,
+   "gddSummerMonthly": 1466,
+   "frostDays": 31.7,
+   "lastSpringFrost": "18 mars",
+   "firstAutumnFrost": "16 nov.",
+   "frostFreeDays": 243,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 937,
+   "rrWarmHalf": 243,
    "dryMonths": 2,
-   "distanceKm": 1,
-   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00356749 PORTLAND KGW-TV à 1 km, 27 années complètes 1991-2020",
-   "note": "règle aéroport non appliquée : PORTLAND INTL AP (USW00024229, 9.6 km, 30 années complètes) mesure 1466 GDD mensuels contre 1422 (écart 44 ≤ 100)"
+   "distanceKm": 10,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00024229 PORTLAND INTL AP à 10 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord : PORTLAND INTL AP (aéroport, 9.6 km, 30 années complètes) est la référence devant PORTLAND KGW-TV (USC00356749, 1.2 km), plus proche mais non essayée"
   },
   {
    "name": "Spokane",
@@ -632,8 +632,7 @@
    "rrWarmHalf": 60,
    "dryMonths": 6,
    "distanceKm": 8,
-   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023232 SACRAMENTO AP ASOS à 8 km, 30 années complètes 1991-2020",
-   "note": "règle aéroport : SACRAMENTO 5 ESE (USW00023271, 7.2 km, 30 années complètes) mesure 2558 GDD mensuels contre 2303 à l'aéroport SACRAMENTO AP ASOS (USW00023232, 8.3 km, 30 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 16.5 °C, Tn mois froid 5.0 °C"
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023232 SACRAMENTO AP ASOS à 8 km, 30 années complètes 1991-2020"
   },
   {
    "name": "Los Angeles",
@@ -1053,8 +1052,7 @@
    "rrWarmHalf": 26,
    "dryMonths": 12,
    "distanceKm": 7,
-   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00053123 LAS VEGAS AIR TERMINAL à 7 km, 20 années complètes 1991-2020",
-   "note": "N LAS VEGAS (USC00265705, 6.9 km) n'a que 7 années complètes 1991-2020"
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00053123 LAS VEGAS AIR TERMINAL à 7 km, 20 années complètes 1991-2020"
   },
   {
    "name": "Albuquerque",
@@ -1159,8 +1157,7 @@
    "rrWarmHalf": 143,
    "dryMonths": 10,
    "distanceKm": 6,
-   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023050 ALBUQUERQUE INTL AP à 6 km, 30 années complètes 1991-2020",
-   "note": "règle aéroport : ALBUQUERQUE VALLEY (USC00290231, 8.0 km, 29 années complètes) mesure 2084 GDD mensuels contre 2297 à l'aéroport ALBUQUERQUE INTL AP (USW00023050, 5.7 km, 30 années complètes) — station urbaine plus fraîche, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 17.2 °C, Tn mois froid -5.9 °C"
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023050 ALBUQUERQUE INTL AP à 6 km, 30 années complètes 1991-2020"
   },
   {
    "name": "Denver",
@@ -1266,7 +1263,7 @@
    "dryMonths": 6,
    "distanceKm": 10,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023062 DENVER-STAPLETON à 10 km, 30 années complètes 1991-2020",
-   "note": "règle aéroport à la main (nom sans « AP », non reconnu par isAirport) : WHEAT RIDGE 2 (USC00058995, 11.7 km, 28 années complètes) mesure 1345 GDD mensuels contre 1480 à DENVER-STAPLETON (USW00023062, 10.2 km, 30 années complètes, site de l'ancien aéroport, station officielle de Denver jusqu'en 1995) — écart 135 > 100, Stapleton retenu ; Wheat Ridge : Tn mois chaud 13.7 °C, Tn mois froid -8.2 °C ; DENVER WATER DEPT (USC00052223, 2.3 km) n'a que 19 années complètes 1991-2020 ; DENVER LOWRY AFB (USW00023012, 7.7 km) n'a que 0 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord : DENVER-STAPLETON (aéroport, 10.2 km, 30 années complètes) est la référence devant DENVER WATER DEPT (USC00052223, 2.3 km), plus proche mais non essayée ; DENVER LOWRY AFB (USW00023012, 7.7 km) n'a que 0 années complètes 1991-2020"
   },
   {
    "name": "Salt Lake City",
@@ -1372,7 +1369,7 @@
    "dryMonths": 4,
    "distanceKm": 6,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00024127 SALT LAKE CITY INTL AP à 6 km, 30 années complètes 1991-2020",
-   "note": "SALT LAKE TRIAD CTR (USC00427606, 1.2 km) n'a que 3 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord : SALT LAKE CITY INTL AP (aéroport, 6.3 km, 30 années complètes) est la référence devant SALT LAKE TRIAD CTR (USC00427606, 1.2 km), plus proche mais non essayée"
   },
   {
    "name": "Boise",
@@ -1482,108 +1479,108 @@
   {
    "name": "Billings",
    "country": "US",
-   "station": "BILLINGS WTP",
-   "id": "USC00240802",
-   "lat": 45.7717,
-   "lon": -108.4811,
-   "alt": 944,
-   "years": 24,
+   "station": "BILLINGS INTL AP",
+   "id": "USW00024033",
+   "lat": 45.8072,
+   "lon": -108.5461,
+   "alt": 1094.2,
+   "years": 30,
    "resolution": "daily",
    "monthly": [
     {
-     "tn": -9.2,
-     "tx": 4.2,
-     "tm": -2.5,
-     "rr": 12.4
+     "tn": -7.8,
+     "tx": 2.2,
+     "tm": -2.8,
+     "rr": 13.9
     },
     {
-     "tn": -7.6,
-     "tx": 6.4,
-     "tm": -0.6,
-     "rr": 13.2
+     "tn": -6.8,
+     "tx": 4,
+     "tm": -1.4,
+     "rr": 14.4
     },
     {
-     "tn": -3.5,
-     "tx": 12.1,
-     "tm": 4.3,
-     "rr": 24.5
+     "tn": -2.8,
+     "tx": 9.5,
+     "tm": 3.3,
+     "rr": 22.8
     },
     {
-     "tn": 1.2,
-     "tx": 16.3,
-     "tm": 8.8,
-     "rr": 47.6
+     "tn": 1.5,
+     "tx": 13.9,
+     "tm": 7.7,
+     "rr": 43.7
     },
     {
-     "tn": 6,
-     "tx": 21.3,
-     "tm": 13.7,
-     "rr": 61.8
+     "tn": 6.5,
+     "tx": 19.4,
+     "tm": 13,
+     "rr": 60
     },
     {
-     "tn": 10.8,
-     "tx": 26.5,
-     "tm": 18.7,
-     "rr": 62.2
+     "tn": 11.3,
+     "tx": 25,
+     "tm": 18.2,
+     "rr": 56.4
     },
     {
-     "tn": 14,
-     "tx": 31.7,
-     "tm": 22.9,
-     "rr": 33.7
+     "tn": 15.2,
+     "tx": 30.7,
+     "tm": 23,
+     "rr": 30.9
     },
     {
-     "tn": 12.7,
-     "tx": 31.2,
+     "tn": 14.2,
+     "tx": 29.9,
      "tm": 22,
-     "rr": 20.9
+     "rr": 22
     },
     {
-     "tn": 7.8,
-     "tx": 25.6,
-     "tm": 16.7,
-     "rr": 39
+     "tn": 9.2,
+     "tx": 23.5,
+     "tm": 16.3,
+     "rr": 34.6
     },
     {
-     "tn": 1.7,
-     "tx": 17.3,
-     "tm": 9.5,
-     "rr": 40.6
+     "tn": 2.8,
+     "tx": 14.9,
+     "tm": 8.9,
+     "rr": 34.9
     },
     {
-     "tn": -4,
-     "tx": 9.7,
-     "tm": 2.8,
-     "rr": 16.7
+     "tn": -2.9,
+     "tx": 7.6,
+     "tm": 2.3,
+     "rr": 15.3
     },
     {
-     "tn": -8.4,
-     "tx": 4.3,
-     "tm": -2.1,
-     "rr": 15.5
+     "tn": -7.1,
+     "tx": 2.3,
+     "tm": -2.4,
+     "rr": 14.5
     }
    ],
-   "tnWarm": 14,
+   "tnWarm": 15.2,
    "warmMonth": "juil.",
-   "txWarm": 31.7,
-   "tnCold": -9.2,
+   "txWarm": 30.7,
+   "tnCold": -7.8,
    "coldMonth": "janv.",
    "monthsTn12": 2,
    "monthsTn18": 0,
-   "gddSummerDaily": 1434,
-   "gddYearDaily": 1450,
-   "gddSummerMonthly": 1347,
-   "frostDays": 154.3,
-   "lastSpringFrost": "8 mai",
-   "firstAutumnFrost": "4 oct.",
-   "frostFreeDays": 148,
+   "gddSummerDaily": 1420,
+   "gddYearDaily": 1440,
+   "gddSummerMonthly": 1302,
+   "frostDays": 141.7,
+   "lastSpringFrost": "5 mai",
+   "firstAutumnFrost": "7 oct.",
+   "frostFreeDays": 155,
    "yearsWithoutSpringFrost": 0,
-   "rrYear": 387,
-   "rrWarmHalf": 265,
+   "rrYear": 363,
+   "rrWarmHalf": 248,
    "dryMonths": 6,
-   "distanceKm": 2,
-   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00240802 BILLINGS WTP à 2 km, 24 années complètes 1991-2020",
-   "note": "règle aéroport non appliquée : BILLINGS INTL AP (USW00024033, 4.4 km, 30 années complètes) mesure 1302 GDD mensuels contre 1347 (écart 45 ≤ 100)"
+   "distanceKm": 4,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00024033 BILLINGS INTL AP à 4 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord : BILLINGS INTL AP (aéroport, 4.4 km, 30 années complètes) est la référence devant BILLINGS WTP (USC00240802, 2 km), plus proche mais non essayée"
   },
   {
    "name": "Fargo",
@@ -1689,112 +1686,113 @@
    "dryMonths": 4,
    "distanceKm": 5,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014914 FARGO HECTOR INTL AP à 5 km, 30 années complètes 1991-2020",
-   "note": "MOORHEAD (USC00215586, 3.4 km) n'a que 15 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord : FARGO HECTOR INTL AP (aéroport, 5.5 km, 30 années complètes) est la référence devant MOORHEAD (USC00215586, 3.4 km), plus proche mais non essayée"
   },
   {
    "name": "Duluth",
    "country": "US",
-   "station": "SUPERIOR",
-   "id": "USC00478349",
-   "lat": 46.7269,
-   "lon": -92.0719,
-   "alt": 185,
-   "years": 23,
+   "station": "DULUTH",
+   "id": "USW00014913",
+   "lat": 46.8369,
+   "lon": -92.2097,
+   "alt": 470,
+   "years": 30,
    "resolution": "daily",
    "monthly": [
     {
-     "tn": -14.6,
-     "tx": -5.3,
-     "tm": -9.9,
-     "rr": 22
+     "tn": -16.4,
+     "tx": -7.2,
+     "tm": -11.8,
+     "rr": 24
     },
     {
-     "tn": -12.5,
-     "tx": -2.7,
-     "tm": -7.6,
-     "rr": 22.7
+     "tn": -14.5,
+     "tx": -4.5,
+     "tm": -9.5,
+     "rr": 25.6
     },
     {
-     "tn": -6.1,
-     "tx": 2.3,
-     "tm": -1.9,
-     "rr": 38.5
+     "tn": -7.9,
+     "tx": 1.8,
+     "tm": -3,
+     "rr": 37.1
     },
     {
-     "tn": -0.3,
-     "tx": 7.7,
-     "tm": 3.7,
-     "rr": 66.8
+     "tn": -1.2,
+     "tx": 9,
+     "tm": 3.9,
+     "rr": 64.2
     },
     {
-     "tn": 4.9,
-     "tx": 14.1,
-     "tm": 9.5,
-     "rr": 85.8
+     "tn": 5,
+     "tx": 16.7,
+     "tm": 10.9,
+     "rr": 85.7
     },
     {
-     "tn": 9.7,
-     "tx": 19.5,
-     "tm": 14.6,
-     "rr": 113.3
+     "tn": 10.2,
+     "tx": 21.8,
+     "tm": 16,
+     "rr": 111.5
     },
     {
-     "tn": 14.5,
-     "tx": 24.6,
-     "tm": 19.6,
-     "rr": 99.3
+     "tn": 13.5,
+     "tx": 24.9,
+     "tm": 19.2,
+     "rr": 99.7
     },
     {
-     "tn": 14.5,
+     "tn": 12.9,
      "tx": 23.8,
-     "tm": 19.1,
-     "rr": 100.6
+     "tm": 18.4,
+     "rr": 94.8
     },
     {
-     "tn": 10.1,
-     "tx": 19.3,
-     "tm": 14.7,
-     "rr": 85.9
+     "tn": 8.6,
+     "tx": 19,
+     "tm": 13.8,
+     "rr": 88.3
     },
     {
-     "tn": 3.7,
-     "tx": 11.7,
-     "tm": 7.7,
-     "rr": 79.8
+     "tn": 2,
+     "tx": 11,
+     "tm": 6.5,
+     "rr": 74
     },
     {
-     "tn": -3.5,
-     "tx": 4,
-     "tm": 0.3,
-     "rr": 53.7
+     "tn": -5.2,
+     "tx": 2.4,
+     "tm": -1.4,
+     "rr": 49.8
     },
     {
-     "tn": -10.4,
-     "tx": -2.6,
-     "tm": -6.5,
-     "rr": 32.9
+     "tn": -12.4,
+     "tx": -4.5,
+     "tm": -8.5,
+     "rr": 37.4
     }
    ],
-   "tnWarm": 14.5,
+   "tnWarm": 13.5,
    "warmMonth": "juil.",
-   "txWarm": 24.6,
-   "tnCold": -14.6,
+   "txWarm": 24.9,
+   "tnCold": -16.4,
    "coldMonth": "janv.",
    "monthsTn12": 2,
    "monthsTn18": 0,
-   "gddSummerDaily": 912,
-   "gddYearDaily": 915,
-   "gddSummerMonthly": 860,
-   "frostDays": 156.2,
-   "lastSpringFrost": "10 mai",
-   "firstAutumnFrost": "9 oct.",
-   "frostFreeDays": 152,
+   "gddSummerDaily": 955,
+   "gddYearDaily": 958,
+   "gddSummerMonthly": 864,
+   "frostDays": 176.8,
+   "lastSpringFrost": "14 mai",
+   "firstAutumnFrost": "30 sept.",
+   "frostFreeDays": 139,
    "yearsWithoutSpringFrost": 0,
-   "rrYear": 762,
-   "rrWarmHalf": 552,
+   "rrYear": 792,
+   "rrWarmHalf": 544,
    "dryMonths": 2,
-   "distanceKm": 7,
-   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00478349 SUPERIOR à 7 km, 23 années complètes 1991-2020"
+   "distanceKm": 10,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014913 DULUTH à 10 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord : DULUTH (aéroport, 9.9 km, 30 années complètes) est la référence devant SUPERIOR (USC00478349, 6.8 km), plus proche mais non essayée"
   },
   {
    "name": "Omaha",
@@ -2110,7 +2108,7 @@
    "dryMonths": 0,
    "distanceKm": 8,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00003960 CAHOKIA ST LOUIS DWTN AP à 8 km, 23 années complètes 1991-2020",
-   "note": "ST LOUIS SCI CTR (USC00237452, 6.3 km) n'a que 18 années complètes 1991-2020 ; CAHOKIA (USC00111160, 6.7 km) n'a que 17 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord : CAHOKIA ST LOUIS DWTN AP (aéroport, 8.2 km, 23 années complètes) est la référence devant ST LOUIS SCI CTR (USC00237452, 6.3 km), CAHOKIA (USC00111160, 6.7 km), plus proches mais non essayées"
   },
   {
    "name": "Chicago",
@@ -2535,108 +2533,108 @@
   {
    "name": "Pittsburgh",
    "country": "US",
-   "station": "MCKEESPORT",
-   "id": "USC00365573",
-   "lat": 40.3392,
-   "lon": -79.8603,
-   "alt": 225.6,
+   "station": "PITTSBURGH ALLEGHENY CO AP",
+   "id": "USW00014762",
+   "lat": 40.355,
+   "lon": -79.9214,
+   "alt": 379.2,
    "years": 22,
    "resolution": "daily",
    "monthly": [
     {
-     "tn": -5.9,
-     "tx": 3.4,
-     "tm": -1.2,
-     "rr": 79
+     "tn": -5.4,
+     "tx": 2.5,
+     "tm": -1.5,
+     "rr": 73.8
     },
     {
-     "tn": -5.5,
-     "tx": 4.9,
-     "tm": -0.3,
-     "rr": 55.4
+     "tn": -4.3,
+     "tx": 4.5,
+     "tm": 0.1,
+     "rr": 67.4
     },
     {
-     "tn": -1.7,
-     "tx": 10.3,
-     "tm": 4.3,
-     "rr": 78.6
-    },
-    {
-     "tn": 3.7,
-     "tx": 17.7,
-     "tm": 10.7,
-     "rr": 95.3
-    },
-    {
-     "tn": 9,
-     "tx": 22.9,
-     "tm": 16,
-     "rr": 100.8
-    },
-    {
-     "tn": 13.8,
-     "tx": 27.2,
-     "tm": 20.5,
-     "rr": 124.8
-    },
-    {
-     "tn": 16.4,
-     "tx": 29.1,
-     "tm": 22.8,
-     "rr": 105.3
-    },
-    {
-     "tn": 15.7,
-     "tx": 28.4,
-     "tm": 22.1,
-     "rr": 88.4
-    },
-    {
-     "tn": 11.9,
-     "tx": 24.7,
-     "tm": 18.3,
-     "rr": 88.5
+     "tn": -0.2,
+     "tx": 9.9,
+     "tm": 4.9,
+     "rr": 80.3
     },
     {
      "tn": 5.7,
-     "tx": 18.2,
-     "tm": 11.9,
-     "rr": 79.8
+     "tx": 17.3,
+     "tm": 11.5,
+     "rr": 90.8
     },
     {
-     "tn": 0.2,
+     "tn": 11.3,
+     "tx": 22.5,
+     "tm": 16.9,
+     "rr": 106.6
+    },
+    {
+     "tn": 15.7,
+     "tx": 26.2,
+     "tm": 21,
+     "rr": 120.7
+    },
+    {
+     "tn": 18,
+     "tx": 28.5,
+     "tm": 23.3,
+     "rr": 105
+    },
+    {
+     "tn": 17.3,
+     "tx": 27.5,
+     "tm": 22.4,
+     "rr": 102
+    },
+    {
+     "tn": 13.6,
+     "tx": 24.2,
+     "tm": 18.9,
+     "rr": 88.6
+    },
+    {
+     "tn": 7.6,
+     "tx": 17.4,
+     "tm": 12.5,
+     "rr": 87.1
+    },
+    {
+     "tn": 2.1,
      "tx": 11.1,
-     "tm": 5.7,
-     "rr": 76.5
+     "tm": 6.6,
+     "rr": 71.1
     },
     {
-     "tn": -3.4,
-     "tx": 5.7,
-     "tm": 1.2,
-     "rr": 90.5
+     "tn": -2.4,
+     "tx": 5,
+     "tm": 1.3,
+     "rr": 82.3
     }
    ],
-   "tnWarm": 16.4,
+   "tnWarm": 18,
    "warmMonth": "juil.",
-   "txWarm": 29.1,
-   "tnCold": -5.9,
+   "txWarm": 28.5,
+   "tnCold": -5.4,
    "coldMonth": "janv.",
-   "monthsTn12": 3,
-   "monthsTn18": 0,
-   "gddSummerDaily": 1627,
-   "gddYearDaily": 1673,
-   "gddSummerMonthly": 1603,
-   "frostDays": 121.3,
-   "lastSpringFrost": "2 mai",
-   "firstAutumnFrost": "18 oct.",
-   "frostFreeDays": 169,
+   "monthsTn12": 4,
+   "monthsTn18": 1,
+   "gddSummerDaily": 1800,
+   "gddYearDaily": 1865,
+   "gddSummerMonthly": 1727,
+   "frostDays": 104.4,
+   "lastSpringFrost": "18 avr.",
+   "firstAutumnFrost": "24 oct.",
+   "frostFreeDays": 189,
    "yearsWithoutSpringFrost": 0,
-   "rrYear": 1032,
-   "rrWarmHalf": 603,
+   "rrYear": 1070,
+   "rrWarmHalf": 614,
    "dryMonths": 0,
-   "distanceKm": 16,
-   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00365573 MCKEESPORT à 16 km, 22 années complètes 1991-2020",
-   "note": "EMSWORTH L/D OHIO RVR (USC00362574, 10.6 km) n'a que 12 années complètes 1991-2020 ; BRADDOCK LOCK 2 (USC00360861, 12.8 km) n'a que 5 années complètes 1991-2020"
+   "distanceKm": 11,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014762 PITTSBURGH ALLEGHENY CO AP à 11 km, 22 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord : PITTSBURGH ALLEGHENY CO AP (aéroport, 11.4 km, 22 années complètes) est la référence devant EMSWORTH L/D OHIO RVR (USC00362574, 10.6 km), plus proche mais non essayée"
   },
   {
    "name": "Buffalo",
@@ -2742,7 +2740,7 @@
    "dryMonths": 0,
    "distanceKm": 13,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014733 BUFFALO à 13 km, 30 années complètes 1991-2020",
-   "note": "FORT ERIE (CA006132470, 7.2 km) n'a que 18 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord : BUFFALO (aéroport, 13.5 km, 30 années complètes) est la référence devant FORT ERIE (CA006132470, 7.2 km), plus proche mais non essayée"
   },
   {
    "name": "Burlington (VT)",
@@ -3163,7 +3161,7 @@
    "dryMonths": 0,
    "distanceKm": 13,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014732 LAGUARDIA AP à 13 km, 30 années complètes 1991-2020",
-   "note": "WORLD TRADE CTR (USC00305816, 0.8 km) n'a que 0 années complètes 1991-2020 ; règle aéroport : NY CITY CNTRL PARK (USW00094728, 7.8 km, 30 années complètes) mesure 2020 GDD mensuels contre 2137 à l'aéroport LAGUARDIA AP (USW00014732, 12.8 km, 30 années complètes) — station urbaine plus fraîche, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 20.9 °C, Tn mois froid -2.6 °C"
+   "note": "règle aéroport-d'abord : LAGUARDIA AP (aéroport, 12.8 km, 30 années complètes) est la référence devant WORLD TRADE CTR (USC00305816, 0.8 km), plus proche mais non essayée"
   },
   {
    "name": "Philadelphie",
@@ -3269,7 +3267,7 @@
    "dryMonths": 0,
    "distanceKm": 10,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013739 PHILA INTL AP à 10 km, 30 années complètes 1991-2020",
-   "note": "règle aéroport : PHILA FRANKLIN INST (USC00366886, 1.0 km, 26 années complètes) mesure 2344 GDD mensuels contre 2186 à l'aéroport PHILA INTL AP (USW00013739, 10.3 km, 30 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 22.2 °C, Tn mois froid -2.2 °C"
+   "note": "règle aéroport-d'abord : PHILA INTL AP (aéroport, 10.3 km, 30 années complètes) est la référence devant PHILA FRANKLIN INST (USC00366886, 1 km), plus proche mais non essayée"
   },
   {
    "name": "Washington",
@@ -4005,7 +4003,7 @@
    "dryMonths": 0,
    "distanceKm": 12,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013967 OKLAHOMA CY WILL ROGERS WORLD à 12 km, 30 années complètes 1991-2020",
-   "note": "OKLAHOMA CITY TINKER AFB (USW00013919, 13.3 km) n'a que 0 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord à la main : OKLAHOMA CY WILL ROGERS WORLD (USW00013967, 11.6 km, 30 années complètes ; nom tronqué à 30 caractères, « AP » perdu, reconnu au seul préfixe USW) est l'aéroport principal et la station des normales de la ville : retenu devant OKLAHOMA CITY WILEY POST AP (USW00003954, 14.4 km, 24 années complètes, 2737 GDD mensuels contre 2663) que le nom faisait passer en premier ; OKLAHOMA CITY TINKER AFB (USW00013919, 13.3 km) n'a que 0 années complètes 1991-2020"
   },
   {
    "name": "Houston",
@@ -4116,320 +4114,320 @@
   {
    "name": "La Nouvelle-Orléans",
    "country": "US",
-   "station": "NEW ORLEANS AUDUBON",
-   "id": "USW00012930",
-   "lat": 29.9167,
-   "lon": -90.1303,
-   "alt": 6.1,
-   "years": 22,
+   "station": "NEW ORLEANS LAKEFRONT AP",
+   "id": "USW00053917",
+   "lat": 30.0494,
+   "lon": -90.0289,
+   "alt": 0.9,
+   "years": 26,
    "resolution": "daily",
    "monthly": [
     {
-     "tn": 7.8,
-     "tx": 17.3,
-     "tm": 12.5,
-     "rr": 129.7
+     "tn": 8.6,
+     "tx": 16.6,
+     "tm": 12.6,
+     "rr": 122.1
     },
     {
-     "tn": 9.9,
-     "tx": 19.6,
-     "tm": 14.8,
-     "rr": 99.8
+     "tn": 10.8,
+     "tx": 19,
+     "tm": 14.9,
+     "rr": 104.3
     },
     {
-     "tn": 12.9,
-     "tx": 23.1,
-     "tm": 18,
-     "rr": 100.1
+     "tn": 14.1,
+     "tx": 22.3,
+     "tm": 18.2,
+     "rr": 122.4
     },
     {
-     "tn": 16.4,
-     "tx": 26.6,
-     "tm": 21.5,
-     "rr": 128.7
+     "tn": 17.7,
+     "tx": 25.8,
+     "tm": 21.7,
+     "rr": 135.8
     },
     {
-     "tn": 20.6,
-     "tx": 30.6,
-     "tm": 25.6,
-     "rr": 135.4
+     "tn": 21.9,
+     "tx": 29.8,
+     "tm": 25.8,
+     "rr": 124.8
     },
     {
-     "tn": 23.6,
-     "tx": 33.2,
-     "tm": 28.4,
-     "rr": 181.1
+     "tn": 25,
+     "tx": 32.3,
+     "tm": 28.7,
+     "rr": 162
     },
     {
-     "tn": 24.6,
-     "tx": 34,
-     "tm": 29.3,
-     "rr": 212.9
+     "tn": 26.1,
+     "tx": 33.1,
+     "tm": 29.6,
+     "rr": 163.2
     },
     {
-     "tn": 24.7,
-     "tx": 33.9,
-     "tm": 29.3,
-     "rr": 164.1
+     "tn": 26.2,
+     "tx": 33.1,
+     "tm": 29.6,
+     "rr": 156.3
     },
     {
-     "tn": 22.9,
-     "tx": 31.8,
-     "tm": 27.3,
-     "rr": 150.4
+     "tn": 24.5,
+     "tx": 31.2,
+     "tm": 27.8,
+     "rr": 115.1
     },
     {
-     "tn": 18,
-     "tx": 27.6,
-     "tm": 22.8,
-     "rr": 92.8
+     "tn": 19.6,
+     "tx": 26.8,
+     "tm": 23.2,
+     "rr": 92.9
     },
     {
-     "tn": 12.2,
-     "tx": 22.1,
-     "tm": 17.2,
-     "rr": 102.2
+     "tn": 13.6,
+     "tx": 21.5,
+     "tm": 17.6,
+     "rr": 94.4
     },
     {
-     "tn": 9.1,
-     "tx": 18.5,
-     "tm": 13.8,
-     "rr": 113.9
+     "tn": 10.2,
+     "tx": 18,
+     "tm": 14.1,
+     "rr": 119
     }
    ],
-   "tnWarm": 24.7,
+   "tnWarm": 26.2,
    "warmMonth": "août",
-   "txWarm": 33.9,
-   "tnCold": 7.8,
+   "txWarm": 33.1,
+   "tnCold": 8.6,
    "coldMonth": "janv.",
    "monthsTn12": 9,
-   "monthsTn18": 5,
-   "gddSummerDaily": 3351,
-   "gddYearDaily": 4190,
-   "gddSummerMonthly": 3493,
-   "frostDays": 3.6,
-   "lastSpringFrost": "8 févr.",
-   "firstAutumnFrost": "10 déc.",
-   "frostFreeDays": 305,
-   "yearsWithoutSpringFrost": 8,
-   "rrYear": 1571,
-   "rrWarmHalf": 973,
+   "monthsTn18": 6,
+   "gddSummerDaily": 3521,
+   "gddYearDaily": 4403,
+   "gddSummerMonthly": 3560,
+   "frostDays": 2.4,
+   "lastSpringFrost": "20 janv.",
+   "firstAutumnFrost": "15 déc.",
+   "frostFreeDays": 328,
+   "yearsWithoutSpringFrost": 10,
+   "rrYear": 1523,
+   "rrWarmHalf": 857,
    "dryMonths": 0,
-   "distanceKm": 7,
-   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00012930 NEW ORLEANS AUDUBON à 7 km, 22 années complètes 1991-2020",
-   "note": "TERRYTOWN 3S (USC00168941, 6.3 km) n'a que 19 années complètes 1991-2020 ; règle aéroport non appliquée : NEW ORLEANS LAKEFRONT AP (USW00053917, 11.4 km, 26 années complètes) mesure 3560 GDD mensuels contre 3493 (écart 67 ≤ 100)"
+   "distanceKm": 11,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00053917 NEW ORLEANS LAKEFRONT AP à 11 km, 26 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord : NEW ORLEANS LAKEFRONT AP (aéroport, 11.4 km, 26 années complètes) est la référence devant TERRYTOWN 3S (USC00168941, 6.3 km), plus proche mais non essayée"
   },
   {
    "name": "Miami",
    "country": "US",
-   "station": "MIAMI BEACH",
-   "id": "USW00092811",
-   "lat": 25.8064,
-   "lon": -80.1333,
-   "alt": 2.4,
-   "years": 23,
+   "station": "MIAMI INTL AP",
+   "id": "USW00012839",
+   "lat": 25.7881,
+   "lon": -80.3169,
+   "alt": 1.5,
+   "years": 30,
    "resolution": "daily",
    "monthly": [
     {
-     "tn": 17,
-     "tx": 23.8,
-     "tm": 20.4,
-     "rr": 62.5
+     "tn": 16.2,
+     "tx": 24.7,
+     "tm": 20.5,
+     "rr": 46.6
     },
     {
-     "tn": 18,
-     "tx": 24.4,
-     "tm": 21.2,
-     "rr": 58.3
-    },
-    {
-     "tn": 19.2,
-     "tx": 25.3,
-     "tm": 22.2,
-     "rr": 62.4
-    },
-    {
-     "tn": 21.3,
-     "tx": 26.9,
-     "tm": 24.1,
-     "rr": 88.9
-    },
-    {
-     "tn": 23.6,
-     "tx": 28.7,
-     "tm": 26.1,
-     "rr": 128.7
-    },
-    {
-     "tn": 25.1,
-     "tx": 30.5,
-     "tm": 27.8,
-     "rr": 193.8
-    },
-    {
-     "tn": 26,
-     "tx": 31.4,
-     "tm": 28.7,
-     "rr": 144.6
-    },
-    {
-     "tn": 26,
-     "tx": 31.5,
-     "tm": 28.8,
-     "rr": 179.8
-    },
-    {
-     "tn": 25.4,
-     "tx": 30.7,
-     "tm": 28.1,
-     "rr": 194.9
-    },
-    {
-     "tn": 23.9,
-     "tx": 29,
-     "tm": 26.5,
-     "rr": 173.4
-    },
-    {
-     "tn": 21,
-     "tx": 26.5,
-     "tm": 23.8,
-     "rr": 85.2
+     "tn": 17.3,
+     "tx": 25.8,
+     "tm": 21.6,
+     "rr": 54.5
     },
     {
      "tn": 18.7,
-     "tx": 24.8,
-     "tm": 21.8,
-     "rr": 62.1
+     "tx": 27.1,
+     "tm": 22.9,
+     "rr": 62.5
+    },
+    {
+     "tn": 21,
+     "tx": 28.8,
+     "tm": 24.9,
+     "rr": 85.5
+    },
+    {
+     "tn": 23.1,
+     "tx": 30.6,
+     "tm": 26.8,
+     "rr": 160.6
+    },
+    {
+     "tn": 24.6,
+     "tx": 31.9,
+     "tm": 28.3,
+     "rr": 266.9
+    },
+    {
+     "tn": 25.3,
+     "tx": 32.7,
+     "tm": 29,
+     "rr": 187
+    },
+    {
+     "tn": 25.4,
+     "tx": 32.7,
+     "tm": 29,
+     "rr": 243.2
+    },
+    {
+     "tn": 24.9,
+     "tx": 31.8,
+     "tm": 28.4,
+     "rr": 259.6
+    },
+    {
+     "tn": 23.4,
+     "tx": 30.1,
+     "tm": 26.8,
+     "rr": 194.3
+    },
+    {
+     "tn": 20.2,
+     "tx": 27.5,
+     "tm": 23.9,
+     "rr": 89.6
+    },
+    {
+     "tn": 18,
+     "tx": 25.8,
+     "tm": 21.9,
+     "rr": 62
     }
    ],
-   "tnWarm": 26,
+   "tnWarm": 25.4,
    "warmMonth": "août",
-   "txWarm": 31.5,
-   "tnCold": 17,
+   "txWarm": 32.7,
+   "tnCold": 16.2,
    "coldMonth": "janv.",
    "monthsTn12": 12,
-   "monthsTn18": 10,
-   "gddSummerDaily": 3646,
-   "gddYearDaily": 5400,
-   "gddSummerMonthly": 3671,
+   "monthsTn18": 9,
+   "gddSummerDaily": 3767,
+   "gddYearDaily": 5601,
+   "gddSummerMonthly": 3767,
    "frostDays": 0,
    "lastSpringFrost": null,
    "firstAutumnFrost": null,
    "frostFreeDays": null,
-   "yearsWithoutSpringFrost": 23,
-   "rrYear": 1421,
-   "rrWarmHalf": 931,
+   "yearsWithoutSpringFrost": 30,
+   "rrYear": 1712,
+   "rrWarmHalf": 1203,
    "dryMonths": 0,
-   "distanceKm": 7,
-   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00092811 MIAMI BEACH à 7 km, 23 années complètes 1991-2020",
-   "note": "règle aéroport non appliquée : MIAMI INTL AP (USW00012839, 12.4 km, 30 années complètes) mesure 3767 GDD mensuels contre 3671 (écart 96 ≤ 100)"
+   "distanceKm": 12,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00012839 MIAMI INTL AP à 12 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord : MIAMI INTL AP (aéroport, 12.4 km, 30 années complètes) est la référence devant HIALEAH (USC00083909, 10.9 km), CAPE FLORIDA (USC00081306, 12 km), plus proches mais non essayées"
   },
   {
    "name": "Honolulu",
    "country": "US",
-   "station": "WAIKIKI 717.2",
-   "id": "USC00519397",
-   "lat": 21.2717,
-   "lon": -157.8167,
-   "alt": 3,
-   "years": 24,
+   "station": "HONOLULU INTL AP",
+   "id": "USW00022521",
+   "lat": 21.3239,
+   "lon": -157.9394,
+   "alt": 1.8,
+   "years": 30,
    "resolution": "daily",
    "monthly": [
     {
-     "tn": 18.4,
-     "tx": 26.8,
-     "tm": 22.6,
-     "rr": 59.5
-    },
-    {
-     "tn": 18.8,
-     "tx": 27,
-     "tm": 22.9,
-     "rr": 48.7
+     "tn": 19.3,
+     "tx": 26.9,
+     "tm": 23.1,
+     "rr": 46.3
     },
     {
      "tn": 19.5,
-     "tx": 27.4,
-     "tm": 23.5,
-     "rr": 80.9
-    },
-    {
-     "tn": 20.7,
-     "tx": 28.5,
-     "tm": 24.6,
-     "rr": 29.7
-    },
-    {
-     "tn": 21.3,
-     "tx": 29.3,
-     "tm": 25.3,
-     "rr": 26.7
-    },
-    {
-     "tn": 22.6,
-     "tx": 30.3,
-     "tm": 26.5,
-     "rr": 15.2
-    },
-    {
-     "tn": 23.3,
-     "tx": 30.7,
-     "tm": 27,
-     "rr": 17
-    },
-    {
-     "tn": 23.6,
-     "tx": 31.2,
-     "tm": 27.4,
-     "rr": 18.9
-    },
-    {
-     "tn": 23.1,
-     "tx": 31.1,
-     "tm": 27.1,
-     "rr": 26.2
-    },
-    {
-     "tn": 22.6,
-     "tx": 30.2,
-     "tm": 26.4,
+     "tx": 27,
+     "tm": 23.2,
      "rr": 49.4
     },
     {
-     "tn": 21.5,
-     "tx": 28.7,
-     "tm": 25.1,
-     "rr": 68.3
+     "tn": 20.1,
+     "tx": 27.3,
+     "tm": 23.7,
+     "rr": 59.8
     },
     {
-     "tn": 20,
-     "tx": 27.4,
-     "tm": 23.7,
-     "rr": 76.4
+     "tn": 21.1,
+     "tx": 28.4,
+     "tm": 24.8,
+     "rr": 19.5
+    },
+    {
+     "tn": 22,
+     "tx": 29.3,
+     "tm": 25.7,
+     "rr": 20.8
+    },
+    {
+     "tn": 23.2,
+     "tx": 30.5,
+     "tm": 26.8,
+     "rr": 12.6
+    },
+    {
+     "tn": 23.9,
+     "tx": 31.2,
+     "tm": 27.5,
+     "rr": 13
+    },
+    {
+     "tn": 24.2,
+     "tx": 31.5,
+     "tm": 27.9,
+     "rr": 21.4
+    },
+    {
+     "tn": 23.8,
+     "tx": 31.3,
+     "tm": 27.6,
+     "rr": 21.2
+    },
+    {
+     "tn": 23.3,
+     "tx": 30.5,
+     "tm": 26.9,
+     "rr": 38.3
+    },
+    {
+     "tn": 22.1,
+     "tx": 29,
+     "tm": 25.5,
+     "rr": 57.1
+    },
+    {
+     "tn": 20.7,
+     "tx": 27.7,
+     "tm": 24.2,
+     "rr": 54.9
     }
    ],
-   "tnWarm": 23.6,
+   "tnWarm": 24.2,
    "warmMonth": "août",
-   "txWarm": 31.2,
-   "tnCold": 18.4,
+   "txWarm": 31.5,
+   "tnCold": 19.3,
    "coldMonth": "janv.",
    "monthsTn12": 12,
    "monthsTn18": 12,
-   "gddSummerDaily": 3398,
-   "gddYearDaily": 5391,
-   "gddSummerMonthly": 3491,
+   "gddSummerDaily": 3571,
+   "gddYearDaily": 5682,
+   "gddSummerMonthly": 3582,
    "frostDays": 0,
    "lastSpringFrost": null,
    "firstAutumnFrost": null,
    "frostFreeDays": null,
-   "yearsWithoutSpringFrost": 24,
-   "rrYear": 519,
-   "rrWarmHalf": 134,
+   "yearsWithoutSpringFrost": 30,
+   "rrYear": 414,
+   "rrWarmHalf": 108,
    "dryMonths": 6,
-   "distanceKm": 6,
-   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00519397 WAIKIKI 717.2 à 6 km, 24 années complètes 1991-2020",
-   "note": "règle aéroport non appliquée : HONOLULU INTL AP (USW00022521, 8.6 km, 30 années complètes) mesure 3582 GDD mensuels contre 3491 (écart 91 ≤ 100)"
+   "distanceKm": 9,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00022521 HONOLULU INTL AP à 9 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord : HONOLULU INTL AP (aéroport, 8.6 km, 30 années complètes) est la référence devant WAIKIKI 717.2 (USC00519397, 5.8 km), plus proche mais non essayée"
   },
   {
    "name": "Las Cruces",
@@ -4955,7 +4953,7 @@
    "dryMonths": 0,
    "distanceKm": 6,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00093845 VALDOSTA RGNL AP à 6 km, 30 années complètes 1991-2020",
-   "note": "VALDOSTA 2 S (USC00098974, 3.2 km) n'a que 10 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord : VALDOSTA RGNL AP (aéroport, 6.4 km, 30 années complètes) est la référence devant VALDOSTA 2 S (USC00098974, 3.2 km), plus proche mais non essayée"
   },
   {
    "name": "San Antonio",
@@ -5061,7 +5059,7 @@
    "dryMonths": 0,
    "distanceKm": 10,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00012970 SAN ANTONIO STINSON MUNI AP à 10 km, 22 années complètes 1991-2020",
-   "note": "SAN ANTONIO INCARNATE WORD (USC00417947, 5.5 km) n'a que 19 années complètes 1991-2020 ; SAN ANTONIO KELLY AFB (USW00012909, 9.8 km) n'a que 2 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord : SAN ANTONIO STINSON MUNI AP (aéroport, 9.7 km, 22 années complètes) est la référence devant SAN ANTONIO INCARNATE WORD (USC00417947, 5.5 km), plus proche mais non essayée ; SAN ANTONIO KELLY AFB (USW00012909, 9.8 km) n'a que 2 années complètes 1991-2020"
   },
   {
    "name": "Tucson",
@@ -5167,7 +5165,7 @@
    "dryMonths": 9,
    "distanceKm": 10,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023160 TUCSON INTL AP à 10 km, 30 années complètes 1991-2020",
-   "note": "TUCSON CAMP AVE EXP (USC00028796, 6.9 km) n'a que 9 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord : TUCSON INTL AP (aéroport, 10.4 km, 30 années complètes) est la référence devant TUCSON CAMP AVE EXP (USC00028796, 6.9 km), TUCSON U OF A #1 (USC00028817, 8.4 km), plus proches mais non essayées"
   },
   {
    "name": "Santa Fe",
@@ -5379,7 +5377,7 @@
    "dryMonths": 12,
    "distanceKm": 8,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00003145 YUMA MCAS à 8 km, 26 années complètes 1991-2020",
-   "note": "YUMA QUARTERMASTER DEPOT (USC00029656, 0.4 km) n'a que 9 années complètes 1991-2020 ; PRESA MORELOS (MXN00002037, 9.1 km) n'a que 15 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord : YUMA MCAS (aéroport, 8.4 km, 26 années complètes) est la référence devant YUMA QUARTERMASTER DEPOT (USC00029656, 0.4 km), plus proche mais non essayée"
   },
   {
    "name": "Flagstaff",
@@ -5694,8 +5692,7 @@
    "rrWarmHalf": 463,
    "dryMonths": 0,
    "distanceKm": 11,
-   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013904 AUSTIN BERGSTROM INTL AP à 11 km, 23 années complètes 1991-2020",
-   "note": "règle aéroport : AUSTIN-CAMP MABRY (USW00013958, 6.2 km, 30 années complètes) mesure 3468 GDD mensuels contre 3312 à l'aéroport AUSTIN BERGSTROM INTL AP (USW00013904, 11.1 km, 23 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 24.0 °C, Tn mois froid 5.5 °C"
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013904 AUSTIN BERGSTROM INTL AP à 11 km, 23 années complètes 1991-2020"
   },
   {
    "name": "Columbus (OH)",
@@ -5801,7 +5798,7 @@
    "dryMonths": 0,
    "distanceKm": 11,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014821 JOHN GLENN INTL AP à 11 km, 30 années complètes 1991-2020",
-   "note": "COLUMBUS-VALLEY CROSSING (USC00331783, 9.2 km) n'a que 16 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord : JOHN GLENN INTL AP (aéroport, 10.9 km, 30 années complètes) est la référence devant COLUMBUS-VALLEY CROSSING (USC00331783, 9.2 km), plus proche mais non essayée"
   },
   {
    "name": "Indianapolis",
@@ -5907,7 +5904,7 @@
    "dryMonths": 0,
    "distanceKm": 13,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00053842 INDIANAPOLIS EAGLE CREEK AP à 13 km, 24 années complètes 1991-2020",
-   "note": "règle aéroport : INDIANAPOLIS SE SIDE (USC00124272, 9.6 km, 20 années complètes) mesure 1718 GDD mensuels contre 1911 à l'aéroport INDIANAPOLIS EAGLE CREEK AP (USW00053842, 13.3 km, 24 années complètes) — station urbaine plus fraîche, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 18.0 °C, Tn mois froid -7.0 °C"
+   "note": "règle aéroport-d'abord : INDIANAPOLIS EAGLE CREEK AP (aéroport, 13.3 km, 24 années complètes) est la référence devant INDIANAPOLIS SE SIDE (USC00124272, 9.6 km), plus proche mais non essayée"
   },
   {
    "name": "El Paso",
@@ -6859,108 +6856,107 @@
   {
    "name": "Cincinnati",
    "country": "US",
-   "station": "CHEVIOT",
-   "id": "USC00331515",
-   "lat": 39.1547,
-   "lon": -84.6233,
-   "alt": 271.6,
-   "years": 25,
+   "station": "CINCINNATI MUNI AP LUNKEN FLD",
+   "id": "USW00093812",
+   "lat": 39.1061,
+   "lon": -84.4161,
+   "alt": 144.8,
+   "years": 30,
    "resolution": "daily",
    "monthly": [
     {
-     "tn": -5.5,
-     "tx": 3.6,
-     "tm": -0.9,
-     "rr": 91.9
+     "tn": -4.6,
+     "tx": 4.8,
+     "tm": 0.1,
+     "rr": 73.1
     },
     {
-     "tn": -4.3,
-     "tx": 5.9,
-     "tm": 0.8,
-     "rr": 72.6
+     "tn": -3.3,
+     "tx": 7.2,
+     "tm": 1.9,
+     "rr": 70.4
     },
     {
-     "tn": 0.4,
-     "tx": 11.7,
-     "tm": 6.1,
-     "rr": 110
+     "tn": 0.9,
+     "tx": 12.5,
+     "tm": 6.7,
+     "rr": 99.9
     },
     {
-     "tn": 6.3,
-     "tx": 19.1,
-     "tm": 12.7,
-     "rr": 127.2
+     "tn": 6,
+     "tx": 19.2,
+     "tm": 12.6,
+     "rr": 111.1
     },
     {
      "tn": 11.6,
-     "tx": 23.9,
+     "tx": 24.1,
      "tm": 17.8,
-     "rr": 132.9
+     "rr": 119.4
     },
     {
-     "tn": 16.7,
-     "tx": 28.3,
-     "tm": 22.5,
-     "rr": 126.7
+     "tn": 16.3,
+     "tx": 28.4,
+     "tm": 22.4,
+     "rr": 117
     },
     {
-     "tn": 18.5,
-     "tx": 30.1,
-     "tm": 24.3,
-     "rr": 111.9
+     "tn": 18.6,
+     "tx": 30.3,
+     "tm": 24.4,
+     "rr": 111.4
     },
     {
      "tn": 17.7,
      "tx": 29.9,
      "tm": 23.8,
-     "rr": 89.6
+     "rr": 84.9
     },
     {
-     "tn": 13.5,
-     "tx": 26.2,
-     "tm": 19.8,
-     "rr": 85.1
+     "tn": 13.3,
+     "tx": 26.4,
+     "tm": 19.9,
+     "rr": 79.6
     },
     {
-     "tn": 7.2,
-     "tx": 19.4,
-     "tm": 13.3,
-     "rr": 88.1
+     "tn": 6.9,
+     "tx": 19.9,
+     "tm": 13.4,
+     "rr": 78.8
     },
     {
-     "tn": 1.7,
-     "tx": 12.2,
-     "tm": 6.9,
-     "rr": 84.2
+     "tn": 1.2,
+     "tx": 12.8,
+     "tm": 7,
+     "rr": 74.1
     },
     {
-     "tn": -2.8,
-     "tx": 5.8,
-     "tm": 1.5,
-     "rr": 98.4
+     "tn": -2.2,
+     "tx": 6.9,
+     "tm": 2.4,
+     "rr": 84.7
     }
    ],
-   "tnWarm": 18.5,
+   "tnWarm": 18.6,
    "warmMonth": "juil.",
-   "txWarm": 30.1,
-   "tnCold": -5.5,
+   "txWarm": 30.3,
+   "tnCold": -4.6,
    "coldMonth": "janv.",
    "monthsTn12": 4,
    "monthsTn18": 1,
-   "gddSummerDaily": 1998,
-   "gddYearDaily": 2081,
-   "gddSummerMonthly": 1966,
-   "frostDays": 106,
-   "lastSpringFrost": "14 avr.",
-   "firstAutumnFrost": "22 oct.",
+   "gddSummerDaily": 2002,
+   "gddYearDaily": 2080,
+   "gddSummerMonthly": 1969,
+   "frostDays": 101.7,
+   "lastSpringFrost": "16 avr.",
+   "firstAutumnFrost": "24 oct.",
    "frostFreeDays": 191,
    "yearsWithoutSpringFrost": 0,
-   "rrYear": 1197,
-   "rrWarmHalf": 673,
+   "rrYear": 1084,
+   "rrWarmHalf": 623,
    "dryMonths": 0,
-   "distanceKm": 10,
-   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00331515 CHEVIOT à 10 km, 25 années complètes 1991-2020",
-   "note": "règle aéroport non appliquée : CINCINNATI MUNI AP LUNKEN FLD (USW00093812, 8.8 km, 30 années complètes) mesure 1969 GDD mensuels contre 1966 (écart 3 ≤ 100)"
+   "distanceKm": 9,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00093812 CINCINNATI MUNI AP LUNKEN FLD à 9 km, 30 années complètes 1991-2020"
   },
   {
    "name": "Reno",
@@ -7065,7 +7061,8 @@
    "rrWarmHalf": 52,
    "dryMonths": 11,
    "distanceKm": 5,
-   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023185 RENO AP à 5 km, 30 années complètes 1991-2020"
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023185 RENO AP à 5 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord : RENO AP (aéroport, 4.6 km, 30 années complètes) est la référence devant RENO WFO (USC00266791, 4.6 km), plus proche mais non essayée"
   },
   {
    "name": "Richmond",
@@ -7385,108 +7382,108 @@
   {
    "name": "Madison",
    "country": "US",
-   "station": "UW ARBORETUM - MADISON",
-   "id": "USC00470273",
-   "lat": 43.0411,
-   "lon": -89.4286,
-   "alt": 265.2,
-   "years": 28,
+   "station": "MADISON DANE CO RGNL AP",
+   "id": "USW00014837",
+   "lat": 43.1406,
+   "lon": -89.3453,
+   "alt": 261.8,
+   "years": 30,
    "resolution": "daily",
    "monthly": [
     {
-     "tn": -12.3,
-     "tx": -2.2,
-     "tm": -7.3,
-     "rr": 39.9
+     "tn": -11.2,
+     "tx": -2.6,
+     "tm": -6.9,
+     "rr": 37.3
     },
     {
-     "tn": -10.8,
-     "tx": -0.2,
-     "tm": -5.5,
-     "rr": 46.8
+     "tn": -9.5,
+     "tx": -0.3,
+     "tm": -4.9,
+     "rr": 38.7
     },
     {
-     "tn": -4.8,
-     "tx": 6.8,
-     "tm": 1,
-     "rr": 57.5
+     "tn": -3.8,
+     "tx": 6.6,
+     "tm": 1.4,
+     "rr": 57.4
     },
     {
-     "tn": 1.3,
-     "tx": 14.2,
-     "tm": 7.7,
-     "rr": 106.5
+     "tn": 2.1,
+     "tx": 14,
+     "tm": 8,
+     "rr": 96
     },
     {
-     "tn": 7.8,
-     "tx": 20.9,
-     "tm": 14.4,
-     "rr": 115.2
+     "tn": 8.4,
+     "tx": 20.7,
+     "tm": 14.6,
+     "rr": 104.2
     },
     {
-     "tn": 13.2,
-     "tx": 25.9,
-     "tm": 19.5,
-     "rr": 146.5
+     "tn": 14.1,
+     "tx": 26,
+     "tm": 20.1,
+     "rr": 134
     },
     {
-     "tn": 15.6,
+     "tn": 16.4,
      "tx": 28,
-     "tm": 21.8,
-     "rr": 119.8
+     "tm": 22.2,
+     "rr": 114.6
     },
     {
-     "tn": 14.5,
-     "tx": 27.1,
-     "tm": 20.8,
-     "rr": 104
+     "tn": 15.2,
+     "tx": 26.8,
+     "tm": 21,
+     "rr": 105.8
     },
     {
-     "tn": 9.6,
-     "tx": 23.4,
-     "tm": 16.5,
-     "rr": 98.2
+     "tn": 10.6,
+     "tx": 22.9,
+     "tm": 16.7,
+     "rr": 87.1
     },
     {
-     "tn": 3.4,
-     "tx": 16.3,
+     "tn": 4.3,
+     "tx": 15.5,
      "tm": 9.9,
-     "rr": 77.9
+     "rr": 70.3
     },
     {
-     "tn": -2.7,
-     "tx": 7.9,
+     "tn": -1.8,
+     "tx": 7.3,
      "tm": 2.7,
-     "rr": 60
+     "rr": 56.4
     },
     {
-     "tn": -8.5,
-     "tx": 0.8,
-     "tm": -3.9,
-     "rr": 46.7
+     "tn": -7.7,
+     "tx": 0.3,
+     "tm": -3.7,
+     "rr": 41.5
     }
    ],
-   "tnWarm": 15.6,
+   "tnWarm": 16.4,
    "warmMonth": "juil.",
    "txWarm": 28,
-   "tnCold": -12.3,
+   "tnCold": -11.2,
    "coldMonth": "janv.",
    "monthsTn12": 3,
    "monthsTn18": 0,
-   "gddSummerDaily": 1380,
-   "gddYearDaily": 1397,
-   "gddSummerMonthly": 1319,
-   "frostDays": 152.2,
-   "lastSpringFrost": "8 mai",
-   "firstAutumnFrost": "5 oct.",
-   "frostFreeDays": 150,
+   "gddSummerDaily": 1478,
+   "gddYearDaily": 1494,
+   "gddSummerMonthly": 1366,
+   "frostDays": 147.2,
+   "lastSpringFrost": "4 mai",
+   "firstAutumnFrost": "7 oct.",
+   "frostFreeDays": 157,
    "yearsWithoutSpringFrost": 0,
-   "rrYear": 1014,
-   "rrWarmHalf": 690,
+   "rrYear": 943,
+   "rrWarmHalf": 642,
    "dryMonths": 0,
-   "distanceKm": 4,
-   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00470273 UW ARBORETUM - MADISON à 4 km, 28 années complètes 1991-2020",
-   "note": "règle aéroport non appliquée : MADISON DANE CO RGNL AP (USW00014837, 8.8 km, 30 années complètes) mesure 1366 GDD mensuels contre 1319 (écart 47 ≤ 100)"
+   "distanceKm": 9,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014837 MADISON DANE CO RGNL AP à 9 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord : MADISON DANE CO RGNL AP (aéroport, 8.8 km, 30 années complètes) est la référence devant UW ARBORETUM - MADISON (USC00470273, 4.2 km), CHARMANY FARM (USC00471416, 6.7 km), plus proches mais non essayées"
   },
   {
    "name": "Grand Rapids",
@@ -8016,108 +8013,108 @@
   {
    "name": "Rapid City",
    "country": "US",
-   "station": "RAPID CITY WFO",
-   "id": "USC00396948",
-   "lat": 44.0728,
-   "lon": -103.2108,
-   "alt": 1029.9,
-   "years": 25,
+   "station": "RAPID CITY RGNL AP",
+   "id": "USW00024090",
+   "lat": 44.0458,
+   "lon": -103.0545,
+   "alt": 963.8,
+   "years": 30,
    "resolution": "daily",
    "monthly": [
     {
-     "tn": -8.5,
-     "tx": 2.8,
-     "tm": -2.9,
-     "rr": 7.7
+     "tn": -10.7,
+     "tx": 2.5,
+     "tm": -4.1,
+     "rr": 7.9
     },
     {
-     "tn": -8.1,
-     "tx": 3.2,
-     "tm": -2.5,
-     "rr": 13.4
+     "tn": -9.9,
+     "tx": 3.7,
+     "tm": -3.1,
+     "rr": 12.6
     },
     {
-     "tn": -3.7,
-     "tx": 8.3,
-     "tm": 2.3,
-     "rr": 24.3
+     "tn": -5.1,
+     "tx": 9.3,
+     "tm": 2.1,
+     "rr": 22
     },
     {
-     "tn": 1.2,
-     "tx": 13,
-     "tm": 7.1,
-     "rr": 55.3
+     "tn": -0.4,
+     "tx": 14,
+     "tm": 6.8,
+     "rr": 52.9
     },
     {
-     "tn": 6.8,
-     "tx": 18,
-     "tm": 12.4,
-     "rr": 105.2
+     "tn": 5.5,
+     "tx": 19.4,
+     "tm": 12.5,
+     "rr": 87.8
     },
     {
-     "tn": 12.6,
+     "tn": 10.9,
+     "tx": 25.6,
+     "tm": 18.3,
+     "rr": 72.8
+    },
+    {
+     "tn": 14.7,
+     "tx": 30.5,
+     "tm": 22.6,
+     "rr": 57.9
+    },
+    {
+     "tn": 13.6,
+     "tx": 30,
+     "tm": 21.8,
+     "rr": 40.4
+    },
+    {
+     "tn": 8.1,
      "tx": 24.8,
-     "tm": 18.7,
-     "rr": 83.6
+     "tm": 16.5,
+     "rr": 30.9
     },
     {
-     "tn": 16.7,
-     "tx": 29.7,
-     "tm": 23.2,
-     "rr": 63.8
+     "tn": 1,
+     "tx": 16.1,
+     "tm": 8.6,
+     "rr": 33.2
     },
     {
-     "tn": 15.6,
-     "tx": 28.6,
-     "tm": 22.1,
-     "rr": 56.6
+     "tn": -5.5,
+     "tx": 8.8,
+     "tm": 1.6,
+     "rr": 11.1
     },
     {
-     "tn": 10.6,
-     "tx": 23.5,
-     "tm": 17,
-     "rr": 37.8
-    },
-    {
-     "tn": 3.3,
-     "tx": 15,
-     "tm": 9.2,
-     "rr": 36.7
-    },
-    {
-     "tn": -2.6,
-     "tx": 8.7,
-     "tm": 3.1,
-     "rr": 11.9
-    },
-    {
-     "tn": -7.6,
-     "tx": 3,
-     "tm": -2.3,
+     "tn": -10,
+     "tx": 3.2,
+     "tm": -3.4,
      "rr": 9.4
     }
    ],
-   "tnWarm": 16.7,
+   "tnWarm": 14.7,
    "warmMonth": "juil.",
-   "txWarm": 29.7,
-   "tnCold": -8.5,
+   "txWarm": 30.5,
+   "tnCold": -10.7,
    "coldMonth": "janv.",
-   "monthsTn12": 3,
+   "monthsTn12": 2,
    "monthsTn18": 0,
-   "gddSummerDaily": 1446,
-   "gddYearDaily": 1478,
-   "gddSummerMonthly": 1331,
-   "frostDays": 144,
-   "lastSpringFrost": "5 mai",
-   "firstAutumnFrost": "8 oct.",
-   "frostFreeDays": 155,
+   "gddSummerDaily": 1390,
+   "gddYearDaily": 1406,
+   "gddSummerMonthly": 1274,
+   "frostDays": 174.7,
+   "lastSpringFrost": "13 mai",
+   "firstAutumnFrost": "27 sept.",
+   "frostFreeDays": 136,
    "yearsWithoutSpringFrost": 0,
-   "rrYear": 501,
-   "rrWarmHalf": 402,
+   "rrYear": 439,
+   "rrWarmHalf": 343,
    "dryMonths": 5,
-   "distanceKm": 2,
-   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00396948 RAPID CITY WFO à 2 km, 25 années complètes 1991-2020",
-   "note": "ELLSWORTH AFB (USW00024006, 13 km) n'a que 0 années complètes 1991-2020 ; règle aéroport non appliquée : RAPID CITY RGNL AP (USW00024090, 14.6 km, 30 années complètes) mesure 1274 GDD mensuels contre 1331 (écart 57 ≤ 100)"
+   "distanceKm": 15,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00024090 RAPID CITY RGNL AP à 15 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord : RAPID CITY RGNL AP (aéroport, 14.6 km, 30 années complètes) est la référence devant RAPID CITY WFO (USC00396948, 1.8 km), RAPID CITY 4NW (USC00396947, 6.2 km), plus proches mais non essayées ; ELLSWORTH AFB (USW00024006, 13 km) n'a que 0 années complètes 1991-2020"
   },
   {
    "name": "Cheyenne",
@@ -8433,7 +8430,7 @@
    "dryMonths": 8,
    "distanceKm": 9,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00024153 MISSOULA INTL AP à 9 km, 30 années complètes 1991-2020",
-   "note": "MISSOULA FTS MONTANA (USR0000MMIS, 4.9 km) n'a que 18 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord : MISSOULA INTL AP (aéroport, 9.3 km, 30 années complètes) est la référence devant MISSOULA FTS MONTANA (USR0000MMIS, 4.9 km), MISSOULA 2 NE (USC00245735, 3.5 km), plus proches mais non essayées"
   },
   {
    "name": "Bozeman",
@@ -8959,7 +8956,7 @@
    "dryMonths": 7,
    "distanceKm": 13,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023190 SANTA BARBARA MUNI AP à 13 km, 26 années complètes 1991-2020",
-   "note": "règle aéroport : SANTA BARBARA (USC00047902, 1.3 km, 23 années complètes) mesure 1837 GDD mensuels contre 1568 à l'aéroport SANTA BARBARA MUNI AP (USW00023190, 13.2 km, 26 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 15.6 °C, Tn mois froid 8.0 °C"
+   "note": "règle aéroport-d'abord : SANTA BARBARA MUNI AP (aéroport, 13.2 km, 26 années complètes) est la référence devant SANTA BARBARA (USC00047902, 1.3 km), MONTECITO CALIFORNIA (USR0000CMNC, 6.4 km), GIBRALTAR DAM #2 (USC00043402, 11.4 km), plus proches mais non essayées"
   },
   {
    "name": "Palm Springs",
@@ -9065,7 +9062,7 @@
    "dryMonths": 12,
    "distanceKm": 4,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00093138 PALM SPRINGS ASOS à 4 km, 22 années complètes 1991-2020",
-   "note": "PALM SPRINGS (USC00046635, 3.3 km) n'a que 12 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord : PALM SPRINGS ASOS (aéroport, 3.9 km, 22 années complètes) est la référence devant PALM SPRINGS (USC00046635, 3.3 km), plus proche mais non essayée"
   },
   {
    "name": "Juneau",
@@ -9171,7 +9168,7 @@
    "dryMonths": 0,
    "distanceKm": 10,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00025309 JUNEAU AP à 10 km, 30 années complètes 1991-2020",
-   "note": "JUNEAU DWTN (USC00504094, 0.6 km) n'a que 9 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord : JUNEAU AP (aéroport, 9.8 km, 30 années complètes) est la référence devant JUNEAU DWTN (USC00504094, 0.6 km), plus proche mais non essayée"
   },
   {
    "name": "Bakersfield",
@@ -9277,7 +9274,7 @@
    "dryMonths": 10,
    "distanceKm": 8,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023155 BAKERSFIELD AP à 8 km, 30 années complètes 1991-2020",
-   "note": "BAKERSFIELD 5 NW (USC00040444, 5.8 km) n'a que 10 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord : BAKERSFIELD AP (aéroport, 7.5 km, 30 années complètes) est la référence devant BAKERSFIELD 5 NW (USC00040444, 5.8 km), plus proche mais non essayée"
   },
   {
    "name": "Lubbock",
@@ -9592,8 +9589,7 @@
    "rrWarmHalf": 615,
    "dryMonths": 0,
    "distanceKm": 14,
-   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00093721 BALTIMORE-WASHINGTON INTL AP à 14 km, 30 années complètes 1991-2020",
-   "note": "règle aéroport : MARYLAND SCI CTR (USW00093784, 1.0 km, 21 années complètes) mesure 2507 GDD mensuels contre 2100 à l'aéroport BALTIMORE-WASHINGTON INTL AP (USW00093721, 14.4 km, 30 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 22.9 °C, Tn mois froid -1.0 °C"
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00093721 BALTIMORE-WASHINGTON INTL AP à 14 km, 30 années complètes 1991-2020"
   },
   {
    "name": "Birmingham (Alabama)",
@@ -9913,108 +9909,108 @@
   {
    "name": "Grand Junction",
    "country": "US",
-   "station": "GRAND JUNCTION 6ESE",
-   "id": "USC00053489",
-   "lat": 39.0422,
-   "lon": -108.4664,
-   "alt": 1450.8,
-   "years": 28,
+   "station": "GRAND JUNCTION WALKER FLD",
+   "id": "USW00023066",
+   "lat": 39.1344,
+   "lon": -108.5408,
+   "alt": 1470.4,
+   "years": 30,
    "resolution": "daily",
    "monthly": [
     {
-     "tn": -7.2,
-     "tx": 4.3,
-     "tm": -1.4,
-     "rr": 13
+     "tn": -8,
+     "tx": 3.2,
+     "tm": -2.4,
+     "rr": 15.6
     },
     {
-     "tn": -3.8,
-     "tx": 8.4,
-     "tm": 2.3,
-     "rr": 13
+     "tn": -4.2,
+     "tx": 7.9,
+     "tm": 1.8,
+     "rr": 13.3
     },
     {
-     "tn": 0.9,
-     "tx": 14.7,
-     "tm": 7.8,
-     "rr": 20.7
+     "tn": 0,
+     "tx": 14.5,
+     "tm": 7.2,
+     "rr": 20.3
     },
     {
-     "tn": 4.5,
-     "tx": 18.9,
-     "tm": 11.7,
-     "rr": 25.1
+     "tn": 3.5,
+     "tx": 18.6,
+     "tm": 11,
+     "rr": 24.9
     },
     {
-     "tn": 9.6,
-     "tx": 24.6,
-     "tm": 17.1,
-     "rr": 23.9
+     "tn": 8.6,
+     "tx": 24.7,
+     "tm": 16.6,
+     "rr": 21.1
     },
     {
-     "tn": 15,
-     "tx": 31.3,
-     "tm": 23.1,
-     "rr": 10.3
+     "tn": 13.9,
+     "tx": 31.6,
+     "tm": 22.8,
+     "rr": 10.4
     },
     {
-     "tn": 18.4,
-     "tx": 34.3,
-     "tm": 26.3,
-     "rr": 19.7
+     "tn": 17.8,
+     "tx": 34.6,
+     "tm": 26.2,
+     "rr": 15.1
     },
     {
-     "tn": 17.1,
-     "tx": 32.4,
-     "tm": 24.8,
-     "rr": 22.6
+     "tn": 16.7,
+     "tx": 32.6,
+     "tm": 24.6,
+     "rr": 23.4
     },
     {
-     "tn": 12.3,
-     "tx": 27.6,
-     "tm": 20,
-     "rr": 31.6
+     "tn": 11.5,
+     "tx": 27.4,
+     "tm": 19.5,
+     "rr": 30.3
     },
     {
-     "tn": 5.1,
-     "tx": 19.8,
-     "tm": 12.4,
-     "rr": 24.3
+     "tn": 4.3,
+     "tx": 19.2,
+     "tm": 11.8,
+     "rr": 25.2
     },
     {
-     "tn": -1.3,
-     "tx": 11.6,
-     "tm": 5.2,
-     "rr": 17.1
+     "tn": -2.3,
+     "tx": 10.8,
+     "tm": 4.2,
+     "rr": 15.6
     },
     {
-     "tn": -6.8,
-     "tx": 4.5,
-     "tm": -1.2,
-     "rr": 12.1
+     "tn": -7.5,
+     "tx": 3.6,
+     "tm": -2,
+     "rr": 15.1
     }
    ],
-   "tnWarm": 18.4,
+   "tnWarm": 17.8,
    "warmMonth": "juil.",
-   "txWarm": 34.3,
-   "tnCold": -7.2,
+   "txWarm": 34.6,
+   "tnCold": -8,
    "coldMonth": "janv.",
-   "monthsTn12": 4,
-   "monthsTn18": 1,
-   "gddSummerDaily": 2054,
-   "gddYearDaily": 2090,
-   "gddSummerMonthly": 2005,
-   "frostDays": 124.6,
-   "lastSpringFrost": "20 avr.",
-   "firstAutumnFrost": "17 oct.",
-   "frostFreeDays": 179,
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1994,
+   "gddYearDaily": 2016,
+   "gddSummerMonthly": 1916,
+   "frostDays": 137.5,
+   "lastSpringFrost": "25 avr.",
+   "firstAutumnFrost": "12 oct.",
+   "frostFreeDays": 170,
    "yearsWithoutSpringFrost": 0,
-   "rrYear": 206,
-   "rrWarmHalf": 133,
+   "rrYear": 230,
+   "rrWarmHalf": 125,
    "dryMonths": 11,
    "distanceKm": 8,
-   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00053489 GRAND JUNCTION 6ESE à 8 km, 28 années complètes 1991-2020",
-   "note": "règle aéroport non appliquée : GRAND JUNCTION WALKER FLD (USW00023066, 7.9 km, 30 années complètes) mesure 1916 GDD mensuels contre 2005 (écart 89 ≤ 100)"
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023066 GRAND JUNCTION WALKER FLD à 8 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord : GRAND JUNCTION WALKER FLD (aéroport, 7.9 km, 30 années complètes) est la référence devant GRAND JUNCTION 6ESE (USC00053489, 7.7 km), plus proche mais non essayée"
   },
   {
    "name": "Traverse City",
@@ -10120,7 +10116,7 @@
    "dryMonths": 1,
    "distanceKm": 5,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014850 TRAVERSE CY CHERRY CAPITAL AP à 5 km, 30 années complètes 1991-2020",
-   "note": "TRAVERSE CITY MUNSON (USC00208249, 1.9 km) n'a que 19 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord : TRAVERSE CY CHERRY CAPITAL AP (aéroport, 5 km, 30 années complètes) est la référence devant TRAVERSE CITY MUNSON (USC00208249, 1.9 km), plus proche mais non essayée"
   },
   {
    "name": "Rock Hill",
@@ -10226,7 +10222,7 @@
    "dryMonths": 0,
    "distanceKm": 7,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00053871 ROCK HILL YORK CO AP à 7 km, 22 années complètes 1991-2020",
-   "note": "règle aéroport : WINTHROP UNIV (USC00389350, 1.8 km, 24 années complètes) mesure 2672 GDD mensuels contre 2558 à l'aéroport ROCK HILL YORK CO AP (USW00053871, 7.1 km, 22 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 21.5 °C, Tn mois froid 0.7 °C"
+   "note": "règle aéroport-d'abord : ROCK HILL YORK CO AP (aéroport, 7.1 km, 22 années complètes) est la référence devant WINTHROP UNIV (USC00389350, 1.8 km), plus proche mais non essayée"
   },
   {
    "name": "El Cajon",
@@ -10442,108 +10438,108 @@
   {
    "name": "Baton Rouge",
    "country": "US",
-   "station": "LSU BEN-HUR FARM",
-   "id": "USC00165620",
-   "lat": 30.3644,
-   "lon": -91.1672,
-   "alt": 6.4,
-   "years": 28,
+   "station": "BATON ROUGE METRO AP",
+   "id": "USW00013970",
+   "lat": 30.5378,
+   "lon": -91.1469,
+   "alt": 20.4,
+   "years": 30,
    "resolution": "daily",
    "monthly": [
     {
-     "tn": 4.6,
-     "tx": 16.3,
-     "tm": 10.4,
-     "rr": 148.2
+     "tn": 5.3,
+     "tx": 16.9,
+     "tm": 11.1,
+     "rr": 161.6
     },
     {
-     "tn": 6.7,
-     "tx": 18.6,
-     "tm": 12.6,
-     "rr": 116.4
+     "tn": 7.3,
+     "tx": 19.2,
+     "tm": 13.3,
+     "rr": 112.2
     },
     {
-     "tn": 9.8,
-     "tx": 22.1,
-     "tm": 16,
-     "rr": 110.4
+     "tn": 10.6,
+     "tx": 22.8,
+     "tm": 16.7,
+     "rr": 113.2
     },
     {
-     "tn": 13.5,
-     "tx": 25.7,
-     "tm": 19.6,
-     "rr": 124.2
+     "tn": 13.8,
+     "tx": 26.2,
+     "tm": 20,
+     "rr": 129.1
     },
     {
-     "tn": 18.2,
-     "tx": 29.5,
-     "tm": 23.9,
-     "rr": 137.8
+     "tn": 18.3,
+     "tx": 29.9,
+     "tm": 24.1,
+     "rr": 132.9
     },
     {
-     "tn": 21.8,
-     "tx": 32.1,
-     "tm": 27,
-     "rr": 164
+     "tn": 21.9,
+     "tx": 32.5,
+     "tm": 27.2,
+     "rr": 163.9
+    },
+    {
+     "tn": 23.2,
+     "tx": 33.3,
+     "tm": 28.3,
+     "rr": 129.3
     },
     {
      "tn": 22.9,
-     "tx": 33,
-     "tm": 27.9,
-     "rr": 123.7
+     "tx": 33.5,
+     "tm": 28.2,
+     "rr": 161.7
     },
     {
-     "tn": 22.5,
-     "tx": 33.1,
-     "tm": 27.8,
-     "rr": 152.2
+     "tn": 20.4,
+     "tx": 31.6,
+     "tm": 26,
+     "rr": 112.3
     },
     {
-     "tn": 20,
-     "tx": 31.3,
-     "tm": 25.7,
-     "rr": 115
-    },
-    {
-     "tn": 14,
+     "tn": 14.4,
      "tx": 27.2,
-     "tm": 20.6,
-     "rr": 100.9
+     "tm": 20.8,
+     "rr": 122.8
     },
     {
-     "tn": 8.6,
-     "tx": 21.6,
-     "tm": 15.1,
-     "rr": 102.1
+     "tn": 8.7,
+     "tx": 21.7,
+     "tm": 15.2,
+     "rr": 99.1
     },
     {
-     "tn": 5.8,
-     "tx": 17.6,
-     "tm": 11.7,
-     "rr": 135.5
+     "tn": 6.2,
+     "tx": 18,
+     "tm": 12.1,
+     "rr": 135
     }
    ],
-   "tnWarm": 22.9,
+   "tnWarm": 23.2,
    "warmMonth": "juil.",
-   "txWarm": 33,
-   "tnCold": 4.6,
+   "txWarm": 33.3,
+   "tnCold": 5.3,
    "coldMonth": "janv.",
    "monthsTn12": 7,
    "monthsTn18": 5,
-   "gddSummerDaily": 3097,
-   "gddYearDaily": 3719,
-   "gddSummerMonthly": 3132,
-   "frostDays": 19.8,
-   "lastSpringFrost": "22 févr.",
-   "firstAutumnFrost": "24 nov.",
-   "frostFreeDays": 274,
+   "gddSummerDaily": 3201,
+   "gddYearDaily": 3890,
+   "gddSummerMonthly": 3200,
+   "frostDays": 18.4,
+   "lastSpringFrost": "20 févr.",
+   "firstAutumnFrost": "26 nov.",
+   "frostFreeDays": 279,
    "yearsWithoutSpringFrost": 0,
-   "rrYear": 1513,
-   "rrWarmHalf": 817,
+   "rrYear": 1573,
+   "rrWarmHalf": 829,
    "dryMonths": 0,
-   "distanceKm": 9,
-   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00165620 LSU BEN-HUR FARM à 9 km, 28 années complètes 1991-2020",
-   "note": "règle aéroport non appliquée : BATON ROUGE METRO AP (USW00013970, 11.2 km, 30 années complètes) mesure 3200 GDD mensuels contre 3132 (écart 68 ≤ 100)"
+   "distanceKm": 11,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013970 BATON ROUGE METRO AP à 11 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord : BATON ROUGE METRO AP (aéroport, 11.2 km, 30 années complètes) est la référence devant LSU BEN-HUR FARM (USC00165620, 9 km), plus proche mais non essayée"
   },
   {
    "name": "Springfield (Missouri)",

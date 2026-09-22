@@ -1,6 +1,6 @@
 {
- "_about": "Villes canadiennes des normales (docs/content/climate-normals-ca.json) : `climateIds` = Climate ID ECCC du site retenu (plusieurs quand un même lieu a changé de Climate ID avec son instrumentation, aéroports passés en AWOS vers 2011-2013 : journées fusionnées), données climatiques quotidiennes d'Environnement et Changement climatique Canada (climate.weather.gc.ca, Licence du gouvernement ouvert – Canada, « Contains information licensed under the Open Government Licence – Canada »). Site le plus proche de la ville à 30 km au plus (distance orthodromique km() de src/climate/geo.ts, pénalité d'altitude 1 km par 10 m) comptant au moins 20 années complètes 1991-2020 (≥ 330 jours de TN et de TM) vérifiées sur les données téléchargées, choisi le 2026-09-22 (candidats de pickClimateIds() essayés dans l'ordre ; `note` quand un site plus proche a été écarté) ; `null` avec `reason` sinon — on ne force pas. Règle aéroport (2026-09-22, revue) : quand une station urbaine et une station d'aéroport à ≤ 15 km ont toutes deux ≥ 20 années complètes et diffèrent de plus de 100 GDD mensuels, l'aéroport est retenu (valeur conservatrice hors du centre, cohérente avec les boîtes Wikipédia des autres villes) et la `note` donne les valeurs du centre (Winnipeg, Hamilton). lat/lon/alt = la ville selon GeoNames (cities15000.txt, CC BY 4.0, https://download.geonames.org/export/dump/ ; Iqaluit dans cities500.txt ; alt = colonne dem), correspondance par nom et pays CA, geonameId conservé.",
- "_note": "33 villes sur 35 ont un site ECCC ; les Climate ID ont changé vers 2011-2013 sur la plupart des aéroports (nouveau Climate ID au même endroit), fusionnés par mergeSuccessors().",
+ "_about": "Villes canadiennes des normales (docs/content/climate-normals-ca.json) : `climateIds` = Climate ID ECCC du site retenu (plusieurs quand un même lieu a changé de Climate ID avec son instrumentation, aéroports passés en AWOS vers 2011-2013 : journées fusionnées), données climatiques quotidiennes d'Environnement et Changement climatique Canada (climate.weather.gc.ca, Licence du gouvernement ouvert – Canada, « Contains information licensed under the Open Government Licence – Canada »). Site le plus proche de la ville à 30 km au plus (distance orthodromique km() de src/climate/geo.ts, pénalité d'altitude 1 km par 10 m) comptant au moins 20 années complètes 1991-2020 (≥ 330 jours de TN et de TM) vérifiées sur les données téléchargées, choisi le 2026-09-22 (candidats de pickClimateIds() essayés dans l'ordre ; `note` quand un site plus proche a été écarté) ; `null` avec `reason` sinon — on ne force pas. Règle aéroport-d'abord (revue du 2026-09-22, remplace la règle des 100 GDD) : si un site d'aéroport à ≤ 15 km (nom ECCC en « A », « INT'L A », « AWOS », « INTL », ou site installé sur l'aéroport : Blatchford, Regina RCS) a ≥ 20 années complètes, il est la référence quelle que soit la station la plus proche et quel que soit l'écart (cohérence avec les boîtes Wikipédia des autres villes du CSV, valeur conservatrice pour un jardin) ; sinon le site complet le plus proche (pénalité d'altitude inchangée, qui ne fait jamais passer une station urbaine devant un tel aéroport) ; la `note` donne les valeurs du site plus proche écarté (Montréal, Vancouver, Ottawa, Québec, Saguenay, Kitchener, Prince George, Winnipeg, Hamilton). lat/lon/alt = la ville selon GeoNames (cities15000.txt, CC BY 4.0, https://download.geonames.org/export/dump/ ; Iqaluit dans cities500.txt ; alt = colonne dem), correspondance par nom et pays CA, geonameId conservé.",
+ "_note": "33 villes sur 35 ont un site ECCC ; les Climate ID ont changé vers 2011-2013 sur la plupart des aéroports (nouveau Climate ID au même endroit), fusionnés par mergeSuccessors(). Revue aéroport-d'abord du 2026-09-22 : sept villes passent sur leur aéroport (Montréal, Vancouver, Ottawa, Québec, Saguenay, Kitchener, Prince George).",
  "cities": [
   {
    "name": "Montréal",
@@ -9,10 +9,10 @@
    "alt": 216,
    "geonameId": 6077243,
    "climateIds": [
-    "7025280",
-    "7024745"
+    "7025250",
+    "7025251"
    ],
-   "note": "MCTAVISH (Climate ID 7025280+7024745, 1.2 km) n'a que 22 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord (revue du 2026-09-22) : MONTREAL/PIERRE ELLIOTT TRUDEAU INTL A (Climate ID 7025250+7025251, 13,4 km, 29 années complètes) est la référence ; MCTAVISH (Climate ID 7025280+7024745, centre-ville, 1,2 km, 22 années complètes) mesure 1 346 GDD mensuels / Tn juil. 17,7 °C / Tn janv. −11,7 °C contre 1 266 / 16,7 / −13,4 à l'aéroport ; MONTREAL/ST-HUBERT A (13,1 km) n'a que 13 années complètes"
   },
   {
    "name": "Toronto",
@@ -56,9 +56,10 @@
    "alt": 70,
    "geonameId": 6173331,
    "climateIds": [
-    "1108446"
+    "1108447",
+    "1108395"
    ],
-   "note": "VANCOUVER OAKRIDGE (Climate ID 1108463+1108433, 2.6 km) n'a que 0 année complète 1991-2020 ; VANCOUVER HARBOUR CS (Climate ID 1108446, 5.6 km) n'a que 28 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord (revue du 2026-09-22) : VANCOUVER INT'L A (Climate ID 1108447+1108395, 7,1 km, 30 années complètes) est la référence ; VANCOUVER HARBOUR CS (Climate ID 1108446, 5,6 km, 28 années complètes) mesure 1 096 GDD mensuels / Tn juil. 14,9 °C / Tn janv. 3,1 °C contre 951 / 14,0 / 1,2 à l'aéroport ; VANCOUVER HILLCREST 1108463+1108433 (2.6 km) : 0 année complète"
   },
   {
    "name": "Victoria (BC)",
@@ -92,7 +93,7 @@
    "climateIds": [
     "3012209"
    ],
-   "note": "EDMONTON BLATCHFORD (Climate ID 3012209, 4 km) n'a que 24 années complètes 1991-2020"
+   "note": "EDMONTON BLATCHFORD (Climate ID 3012209, 4 km) n'a que 24 années complètes 1991-2020 ; revue aéroport-d'abord (2026-09-22) : EDMONTON BLATCHFORD est le site de l'aéroport du centre-ville (Blatchford Field = EDMONTON CITY CENTRE A, Climate ID 3012208+3012202, même position, 23 années complètes, 743 GDD / 12,6 / −14,9) : déjà l'aéroport, inchangé"
   },
   {
    "name": "Regina",
@@ -103,7 +104,7 @@
    "climateIds": [
     "4016699"
    ],
-   "note": "REGINA RCS (Climate ID 4016699, 4.3 km) n'a que 20 années complètes 1991-2020"
+   "note": "REGINA RCS (Climate ID 4016699, 4.3 km) n'a que 20 années complètes 1991-2020 ; revue aéroport-d'abord (2026-09-22) : REGINA RCS est la station de référence installée sur l'aéroport (REGINA INT'L A, Climate ID 4016560, même position, 1991-2013, 22 années complètes, 778 GDD / 11,6 / −20,5) : déjà l'aéroport, inchangé"
   },
   {
    "name": "Saskatoon",
@@ -123,9 +124,10 @@
    "alt": 71,
    "geonameId": 6094817,
    "climateIds": [
-    "6105976"
+    "6106000",
+    "6106001"
    ],
-   "note": "OTTAWA CDA (Climate ID 6105976, 3.9 km) n'a que 29 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord (revue du 2026-09-22) : OTTAWA MACDONALD-CARTIER INT'L A (Climate ID 6106000+6106001, 10,4 km, 29 années complètes) est la référence ; OTTAWA CDA (Climate ID 6105976, 3,9 km, 29 années complètes) mesure 1 244 GDD mensuels / Tn juil. 16,0 °C / Tn janv. −13,6 °C contre 1 190 / 15,4 / −14,5 à l'aéroport"
   },
   {
    "name": "Québec",
@@ -134,9 +136,9 @@
    "alt": 54,
    "geonameId": 6325494,
    "climateIds": [
-    "7024254"
+    "701S001"
    ],
-   "note": "BEAUPORT (Climate ID 7010565, 3.3 km) n'a que 9 années complètes 1991-2020 ; LAUZON (Climate ID 7024254, 8.8 km) n'a que 20 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord (revue du 2026-09-22) : QUEBEC/JEAN LESAGE INTL (Climate ID 701S001, station de l'aéroport sans « A » dans son nom, 12,7 km, 25 années complètes 1996-2020) est la référence ; LAUZON (Climate ID 7024254, 8,8 km, 20 années complètes) mesure 886 GDD mensuels / Tn juil. 13,7 °C / Tn janv. −16,7 °C ; QUEBEC/JEAN LESAGE INTL A (7016294+7016293) n'a que 7 années complètes ; BEAUPORT 7010565 (3.3 km) : 9"
   },
   {
    "name": "Halifax",
@@ -239,9 +241,9 @@
    "alt": 84,
    "geonameId": 6137270,
    "climateIds": [
-    "7063370"
+    "7060400"
    ],
-   "note": "JONQUIERE (Climate ID 7063370, 5.7 km) n'a que 23 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord (revue du 2026-09-22) : BAGOTVILLE A (Climate ID 7060400, 10,8 km, 29 années complètes) est la référence ; JONQUIERE (Climate ID 7063370, 5,7 km, 23 années complètes) mesure 773 GDD mensuels / Tn juil. 13,1 °C / Tn janv. −19,4 °C contre 769 / 12,9 / −20,4 à l'aéroport"
   },
   {
    "name": "Rimouski",
@@ -294,9 +296,11 @@
    "alt": 336,
    "geonameId": 5992996,
    "climateIds": [
-    "6147188"
+    "6149387",
+    "6149388",
+    "6144239"
    ],
-   "note": "ROSEVILLE (Climate ID 6147188, 9 km) n'a que 25 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord (revue du 2026-09-22) : WATERLOO WELLINGTON A (Climate ID 6149387+6149388+6144239, 10,9 km, 30 années complètes) est la référence ; ROSEVILLE (Climate ID 6147188, 9 km, 25 années complètes) mesure 1 153 GDD mensuels / Tn juil. 14,8 °C / Tn janv. −9,8 °C contre 1 069 / 13,7 / −10,3 à l'aéroport"
   },
   {
    "name": "Windsor (ON)",
@@ -342,9 +346,10 @@
    "alt": 578,
    "geonameId": 6113365,
    "climateIds": [
-    "1096468"
+    "1096450",
+    "1096439"
    ],
-   "note": "PRINCE GEORGE STP (Climate ID 1096468, 4.2 km) n'a que 26 années complètes 1991-2020"
+   "note": "règle aéroport-d'abord (revue du 2026-09-22) : PRINCE GEORGE A (Climate ID 1096450+1096439, 5,6 km, 691 m, 26 années complètes) est la référence ; PRINCE GEORGE STP (Climate ID 1096468, 4,2 km, 579 m, 26 années complètes) mesure 637 GDD mensuels / Tn juil. 10,4 °C / Tn janv. −10,4 °C contre 468 / 9,1 / −11,7 à l'aéroport"
   },
   {
    "name": "Lethbridge",

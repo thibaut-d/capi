@@ -2,7 +2,7 @@
 // fois (`pnpm --filter @capi/refs normals:ghcn -- --country US [--only Ville] [--list] [--out chemin]`).
 // (1) villes du pays dans docs/content/climate-reference-cities.csv, (2) coordonnées GeoNames
 // (cities15000 puis cities500, cache tmp/), (3) station GHCN choisie sur les données (candidats de
-// pickCandidates() essayés dans l'ordre, ≥ 20 années complètes ; règle aéroport), (4) liste
+// pickCandidates() essayés dans l'ordre — aéroports à ≤ 15 km d'abord —, ≥ 20 années complètes), (4) liste
 // data/normals-cities-ghcn.json écrite ou complétée (fusion par pays + nom : une ville déjà listée garde
 // sa station, sauf --only), (5) docs/content/climate-normals-ghcn.json (idem, fusion par pays + nom).
 // Un pays couvert par une source nationale (fr, de, uk, ca) est refusé. Aucun effet de bord à l'import.
@@ -30,17 +30,16 @@ export const NATIONAL: Record<string, string> = { FR: 'fr', DE: 'de', UK: 'uk', 
 const GEONAMES_COUNTRY: Record<string, string> = { UK: 'GB' };
 /** Années complètes (≥ 330 jours de TN et de TM) exigées, vérifiées sur les données. */
 export const GHCN_MIN_YEARS = 20;
-/** Règle aéroport : station urbaine et aéroport à ≤ 15 km, tous deux complets, écart de GDD mensuels au-delà duquel l'aéroport est retenu. */
-export const AIRPORT_KM = 15, AIRPORT_GDD = 100;
+/** Règle aéroport-d'abord : une station d'aéroport à ≤ 15 km avec ≥ 20 années complètes est la référence, quelle que soit la station la plus proche. */
+export const AIRPORT_KM = 15;
 
-/** lat/lon/alt null seulement quand GeoNames ne connaît pas la ville (stationId null, reason). */
 export const ghcnCitySchema = z.object({ name: z.string(), country: z.string(), lat: z.number().nullable(), lon: z.number().nullable(), alt: z.number().nullable(), geonameId: z.number().optional(), stationId: z.string().nullable(), reason: z.string().optional(), note: z.string().optional() });
 export const ghcnCitiesSchema = z.object({ _about: z.string(), _note: z.string().optional(), cities: z.array(ghcnCitySchema) });
 export type GhcnListCity = z.infer<typeof ghcnCitySchema>;
 export type GhcnOptions = Options & { country: string; only?: string };
 type City = ClimateNormals['cities'][number];
 
-export const LIST_ABOUT = "Villes du filet mondial (docs/content/climate-normals-ghcn.json) : villes du CSV sans source nationale, par pays (`country` = code du CSV). `stationId` = station GHCN-Daily (NOAA NCEI, domaine public) la plus proche à 30 km au plus (distance orthodromique km() de src/climate/geo.ts, pénalité d'altitude 1 km par 10 m) comptant au moins 20 années complètes 1991-2020 (≥ 330 jours de TN et de TM) vérifiées sur les données téléchargées (candidats de pickCandidates() essayés dans l'ordre ; `note` quand une station plus proche a été écartée) ; `null` avec `reason` sinon — on ne force pas. Règle aéroport : quand une station urbaine et une station d'aéroport à ≤ 15 km ont toutes deux ≥ 20 années complètes et diffèrent de plus de 100 GDD mensuels, l'aéroport est retenu (valeur conservatrice hors du centre, cohérente avec les boîtes Wikipédia des autres villes) et la `note` donne les valeurs du centre. lat/lon/alt = la ville selon GeoNames (cities15000.txt puis cities500.txt, CC BY 4.0, https://download.geonames.org/export/dump/ ; alt = colonne dem), correspondance par nom (ou nom alternatif) et pays, latitude du CSV pour les homonymes, geonameId conservé. Écrite par normals-ghcn.ts ; une ville déjà listée garde sa station (rejouer avec --only).";
+export const LIST_ABOUT = "Villes du filet mondial (docs/content/climate-normals-ghcn.json) : villes du CSV sans source nationale, par pays (`country` = code du CSV). `stationId` = station GHCN-Daily (NOAA NCEI, domaine public) la plus proche à 30 km au plus (distance orthodromique km() de src/climate/geo.ts, pénalité d'altitude 1 km par 10 m) comptant au moins 20 années complètes 1991-2020 (≥ 330 jours de TN et de TM) vérifiées sur les données téléchargées (candidats de pickCandidates() essayés dans l'ordre ; `note` quand une station plus proche a été écartée) ; `null` avec `reason` sinon — on ne force pas. Règle aéroport-d'abord (revue du 2026-09-22) : si une station d'aéroport à ≤ 15 km (nom, préfixe USW ou identifiant OMM — isAirport()) a ≥ 20 années complètes, elle est la référence quelle que soit la station la plus proche et quel que soit l'écart (cohérence avec les boîtes Wikipédia des autres villes, valeur conservatrice pour un jardin) ; sinon la station complète la plus proche (pénalité d'altitude inchangée, qui ne fait jamais passer une station coopérative devant un tel aéroport) ; la `note` nomme la station plus proche écartée. lat/lon/alt = la ville selon GeoNames (cities15000.txt puis cities500.txt, CC BY 4.0, https://download.geonames.org/export/dump/ ; alt = colonne dem), correspondance par nom (ou nom alternatif) et pays, latitude du CSV pour les homonymes, geonameId conservé. Écrite par normals-ghcn.ts ; une ville déjà listée garde sa station (rejouer avec --only).";
 
 /** Villes d'un pays dans le CSV de référence, avec latitude et altitude quand la ligne en a. */
 export function csvCities(csvText: string, country: string): { name: string; lat: number | null; alt: number | null }[] {
@@ -62,58 +61,39 @@ export type Loader = (st: GhcnStation) => StationDays | null;
 export type Tried = { station: GhcnStation; km: number; years: number | null; gdd?: number };
 export type Selection = { picked?: { station: GhcnStation; days: StationDays; n: Normals }; tried: Tried[]; note?: string; reason?: string };
 
-const r1 = (v: number): string => v.toFixed(1);
 /** normals() lève si un mois n'a aucune température : la station est alors inutilisable (null). */
 const tryNormals = (days: StationDays): Normals | null => { try { return normals(days); } catch { return null; } };
 
 /**
- * Choisit la station d'une ville parmi ses candidates (les meilleures d'abord) : la première dont les
- * données comptent ≥ 20 années complètes. Règle aéroport : si elle n'est pas un aéroport et qu'un
- * aéroport candidat à ≤ 15 km est lui aussi complet et s'en écarte de plus de 100 GDD mensuels,
- * l'aéroport est retenu et la note garde les valeurs de la station urbaine. `load` est injecté
+ * Choisit la station d'une ville parmi ses candidates (aéroports à ≤ 15 km d'abord, puis les autres,
+ * chaque groupe par distance pénalisée — voir pickCandidates) : la première dont les données comptent
+ * ≥ 20 années complètes. Règle aéroport-d'abord : un aéroport complet à ≤ 15 km est la référence même
+ * si une station coopérative est plus proche ; la note nomme alors la station plus proche non essayée
+ * (ses valeurs ne sont pas calculées) et les candidates écartées comme incomplètes. `load` est injecté
  * (réseau et cache hors des tests).
  */
 export function selectStation(city: GhcnCity, cands: GhcnStation[], load: Loader, { minYears = GHCN_MIN_YEARS }: { minYears?: number } = {}): Selection {
   const tried: Tried[] = [];
-  const attempt = (st: GhcnStation): { days: StationDays; n: Normals } | null => {
-    const days = load(st);
-    const t: Tried = { station: st, km: +km(city, st).toFixed(1), years: days ? completeYears(days.days) : null };
-    tried.push(t);
-    if (!days || t.years! < minYears) return null;
-    const n = tryNormals(days);
-    if (!n) { t.years = 0; return null; }
-    t.gdd = n.gddSummerMonthly;
-    return { days, n };
-  };
-  const label = (t: Tried): string => `${t.station.name} (${t.station.id}, ${t.km} km)`;
-  const why = (t: Tried): string => (t.years == null ? `${label(t)} : téléchargement échoué` : `${label(t)} n'a que ${t.years} années complètes 1991-2020`);
-  let picked: Selection['picked'];
+  const dist = (st: GhcnStation): number => +km(city, st).toFixed(1);
+  const label = (st: GhcnStation): string => `${st.name} (${st.id}, ${dist(st)} km)`;
+  const why = (t: Tried): string => (t.years == null ? `${label(t.station)} : téléchargement échoué` : `${label(t.station)} n'a que ${t.years} années complètes 1991-2020`);
   for (const st of cands) {
-    const r = attempt(st);
-    if (r) { picked = { station: st, ...r }; break; }
-  }
-  if (!picked) {
-    const reason = tried.length ? `aucune station GHCN à moins de 30 km avec ${minYears} années complètes 1991-2020 (${tried.map((t) => (t.years == null ? `${label(t)} : échec` : `${label(t)} : ${t.years} a`)).join(' ; ')})` : `aucune station GHCN à moins de 30 km couvrant ${minYears} années 1991-2020 selon l'inventaire`;
-    return { tried, reason };
-  }
-  const notes = tried.slice(0, -1).map(why);
-  if (!isAirport(picked.station.name) && km(city, picked.station) <= AIRPORT_KM) {
-    const urban = picked;
-    // Les aéroports candidats à ≤ 15 km, dans l'ordre, jusqu'au premier complet.
-    for (const ap of cands.filter((s) => s !== urban.station && isAirport(s.name) && km(city, s) <= AIRPORT_KM && !tried.some((t) => t.station === s))) {
-      const r = attempt(ap);
-      const apT = tried[tried.length - 1]!;
-      if (!r) { notes.push(why(apT)); continue; }
-      const diff = urban.n.gddSummerMonthly - r.n.gddSummerMonthly;
-      const urbanKm = km(city, urban.station).toFixed(1);
-      if (Math.abs(diff) > AIRPORT_GDD) {
-        picked = { station: ap, ...r };
-        notes.push(`règle aéroport : ${urban.station.name} (${urban.station.id}, ${urbanKm} km, ${urban.n.years} années complètes) mesure ${urban.n.gddSummerMonthly} GDD mensuels contre ${r.n.gddSummerMonthly} à l'aéroport ${ap.name} (${ap.id}, ${apT.km} km, ${r.n.years} années complètes) — ${diff > 0 ? 'îlot de chaleur urbain' : 'station urbaine plus fraîche'}, l'aéroport est retenu (écart > ${AIRPORT_GDD} GDD) ; centre : Tn mois chaud ${r1(urban.n.tnWarm)} °C, Tn mois froid ${r1(urban.n.tnCold)} °C`);
-      } else notes.push(`règle aéroport non appliquée : ${ap.name} (${ap.id}, ${apT.km} km, ${r.n.years} années complètes) mesure ${r.n.gddSummerMonthly} GDD mensuels contre ${urban.n.gddSummerMonthly} (écart ${Math.abs(diff)} ≤ ${AIRPORT_GDD})`);
-      break;
+    const days = load(st);
+    const t: Tried = { station: st, km: dist(st), years: days ? completeYears(days.days) : null };
+    tried.push(t);
+    if (!days || t.years! < minYears) continue;
+    const n = tryNormals(days);
+    if (!n) { t.years = 0; continue; }
+    t.gdd = n.gddSummerMonthly;
+    const notes = tried.slice(0, -1).map(why);
+    if (isAirport(st) && km(city, st) <= AIRPORT_KM) {
+      const closer = cands.filter((s) => !isAirport(s) && km(city, s) < km(city, st)).map(label);
+      if (closer.length) notes.unshift(`règle aéroport-d'abord : ${st.name} (aéroport, ${dist(st)} km, ${n.years} années complètes) est la référence devant ${closer.join(', ')}, plus proche${closer.length > 1 ? 's' : ''} mais non essayée${closer.length > 1 ? 's' : ''}`);
     }
+    return { picked: { station: st, days, n }, tried, ...(notes.length ? { note: notes.join(' ; ') } : {}) };
   }
-  return { picked, tried, ...(notes.length ? { note: notes.join(' ; ') } : {}) };
+  const reason = tried.length ? `aucune station GHCN à moins de 30 km avec ${minYears} années complètes 1991-2020 (${tried.map((t) => (t.years == null ? `${label(t.station)} : échec` : `${label(t.station)} : ${t.years} a`)).join(' ; ')})` : `aucune station GHCN à moins de 30 km couvrant ${minYears} années 1991-2020 selon l'inventaire`;
+  return { tried, reason };
 }
 
 const readList = (): z.infer<typeof ghcnCitiesSchema> => (existsSync(LIST) ? ghcnCitiesSchema.parse(JSON.parse(readFileSync(LIST, 'utf8'))) : { _about: LIST_ABOUT, cities: [] });
@@ -151,7 +131,7 @@ export function runGhcn(o: GhcnOptions): void {
         const cands = pickCandidates(city, stations, inventory);
         if (o.list) {
           console.log(`== ${c.name} (${g.name}, GeoNames ${g.id}, ${g.lat} / ${g.lon}, ${city.alt} m)`);
-          for (const s of cands) console.log(`  ${s.id} ${s.name.padEnd(30)} alt ${String(s.alt).padStart(6)} — ${km(city, s).toFixed(1)} km${isAirport(s.name) ? ' — aéroport' : ''}`);
+          for (const s of cands) console.log(`  ${s.id} ${s.name.padEnd(30)} alt ${String(s.alt).padStart(6)} — ${km(city, s).toFixed(1)} km${isAirport(s) ? ' — aéroport' : ''}`);
           continue;
         }
         process.stderr.write(`${c.name} : ${cands.length} candidate(s)… `);

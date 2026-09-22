@@ -4,7 +4,7 @@ import { gzipSync } from 'node:zlib';
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { dataUrl, inventoryYears, isAirport, parseDaily, parseInventory, parseStations, pickCandidates, readGz, type GhcnStation, type Inventory } from '../src/climate/sources/ghcn';
+import { airportTier, dataUrl, inventoryYears, isAirport, parseDaily, parseInventory, parseStations, pickCandidates, readGz, type GhcnStation, type Inventory } from '../src/climate/sources/ghcn';
 
 const fixture = (f: string) => readFileSync(new URL(`./fixtures/${f}`, import.meta.url), 'utf8');
 
@@ -12,9 +12,9 @@ describe('parseStations (ghcnd-stations.txt, largeur fixe)', () => {
   const stations = parseStations(fixture('ghcn-stations.txt'));
   it('lit ID, position, altitude, État et nom aux colonnes du readme § IV', () => {
     expect(stations).toHaveLength(5);
-    expect(stations[0]).toEqual({ id: 'ACW00011604', lat: 17.1167, lon: -61.7833, alt: 10.1, state: '', name: 'ST JOHNS COOLIDGE FLD' });
-    expect(stations[3]).toEqual({ id: 'USW00094846', lat: 41.9603, lon: -87.9317, alt: 204.8, state: 'IL', name: 'CHICAGO OHARE INTL AP' });
-    expect(stations[1]!.name).toBe('CHICAGO MIDWAY AP 3SW');
+    expect(stations[0]).toEqual({ id: 'ACW00011604', lat: 17.1167, lon: -61.7833, alt: 10.1, state: '', name: 'ST JOHNS COOLIDGE FLD', wmo: '' });
+    expect(stations[3]).toEqual({ id: 'USW00094846', lat: 41.9603, lon: -87.9317, alt: 204.8, state: 'IL', name: 'CHICAGO OHARE INTL AP', wmo: '72530' });
+    expect(stations[1]).toMatchObject({ name: 'CHICAGO MIDWAY AP 3SW', wmo: '72534' });
   });
   it('altitude -999.9 -> null ; CRLF et lignes courtes tolérés', () => {
     expect(stations[4]).toMatchObject({ id: 'ASN00001011', alt: null, name: 'PANTA DOWNS' });
@@ -40,14 +40,28 @@ describe('parseInventory (ghcnd-inventory.txt)', () => {
 });
 
 describe('isAirport', () => {
-  it('reconnaît AP, INTL (ou INT tronqué), FLD, AIRFIELD, AFB, NAS, ASOS, AIR TERMINAL, JETPORT ; pas un nom de ville ni un nom nu', () => {
-    for (const n of ['CHICAGO OHARE INTL AP', 'PORTLAND INTL JETPORT', 'BOISE AIR TERMINAL', 'OFFUTT AFB', 'MITCHELL FLD', 'CHICAGO MIDWAY AP 3SW', 'ATLANTA HARTSFIELD-JACKSON INT', 'OMAHA EPPLEY AIRFIELD', 'JACKSONVILLE NAS', 'HELENA AP ASOS', 'CINCINNATI/NORTHERN KENTUCKY I', 'HARTFORD-BRADLEY INTL AP']) expect(isAirport(n), n).toBe(n !== 'CINCINNATI/NORTHERN KENTUCKY I');
+  it('par le nom : AP, INTL (ou INT tronqué), FLD, AIRFIELD, RGNL, MUNI, AFB, NAS, ASOS, AIR TERMINAL, JETPORT ; pas un nom de ville ni un nom nu', () => {
+    for (const n of ['CHICAGO OHARE INTL AP', 'PORTLAND INTL JETPORT', 'BOISE AIR TERMINAL', 'OFFUTT AFB', 'MITCHELL FLD', 'CHICAGO MIDWAY AP 3SW', 'ATLANTA HARTSFIELD-JACKSON INT', 'OMAHA EPPLEY AIRFIELD', 'JACKSONVILLE NAS', 'HELENA AP ASOS', 'VALDOSTA RGNL AP', 'STINSON MUNI', 'CINCINNATI/NORTHERN KENTUCKY I', 'HARTFORD-BRADLEY INTL AP']) expect(isAirport(n), n).toBe(n !== 'CINCINNATI/NORTHERN KENTUCKY I');
     for (const n of ['NY CITY CNTRL PARK', 'CHICAGO BOTANIC GARDEN', 'APPLETON', 'FIELDING', 'BUFFALO', 'NASHVILLE WFO', 'SAN FRANCISCO DWTN']) expect(isAirport(n), n).toBe(false);
+  });
+  it('par la station : préfixe USW (première classe américaine) ; hors États-Unis, identifiant OMM non vide ; une COOP sans OMM non', () => {
+    const st = (id: string, name: string, wmo: string): GhcnStation => ({ id, name, wmo, lat: 0, lon: 0, alt: 0, state: '' });
+    expect(isAirport(st('USW00014913', 'DULUTH', '72745'))).toBe(true);
+    expect(airportTier(st('USW00014913', 'DULUTH', '72745'))).toBe(2);
+    expect(isAirport(st('USW00094728', 'NY CITY CNTRL PARK', '72506'))).toBe(true);   // première classe, même sans aéroport : rang 2
+    expect(airportTier(st('USW00094728', 'NY CITY CNTRL PARK', '72506'))).toBe(2);
+    expect(airportTier(st('USC00111577', 'CHICAGO MIDWAY AP 3SW', '72534'))).toBe(1);   // par le nom : rang 1
+    expect(airportTier('LAGUARDIA AP')).toBe(1);
+    expect(airportTier(st('USC00478349', 'SUPERIOR', ''))).toBe(0);
+    expect(isAirport(st('USC00478349', 'SUPERIOR', ''))).toBe(false);
+    expect(isAirport(st('USC00478349', 'SUPERIOR', '72745'))).toBe(false);   // OMM ne compte pas aux États-Unis
+    expect(isAirport(st('CA006132470', 'FORT ERIE', ''))).toBe(false);
+    expect(isAirport(st('MXN00002037', 'PRESA MORELOS', '76001'))).toBe(true);
   });
 });
 
 describe('pickCandidates', () => {
-  const st = (id: string, name: string, lat: number, lon: number, alt: number | null): GhcnStation => ({ id, name, lat, lon, alt, state: 'IL' });
+  const st = (id: string, name: string, lat: number, lon: number, alt: number | null): GhcnStation => ({ id, name, lat, lon, alt, state: 'IL', wmo: '' });
   const span = (first: number, last: number) => ({ first, last });
   const full = { TMIN: span(1950, 2026), TMAX: span(1950, 2026) };
   const chicago = { name: 'Chicago', lat: 41.85, lon: -87.65, alt: 180 };
@@ -63,21 +77,26 @@ describe('pickCandidates', () => {
     st('USC00000007', 'EVANSTON', 42.045, -87.688, 180),               // 21,9 km
   ];
   const inventory: Inventory = new Map(stations.map((s) => [s.id, s.id === 'USC00000004' ? { TMIN: span(2005, 2026), TMAX: span(2005, 2026) } : full]));
-  it('≤ 30 km, altitude connue, ≥ 20 années TMIN et TMAX à l’inventaire, quatre au plus classés par distance pénalisée', () => {
+  it('≤ 30 km, altitude connue, ≥ 20 années TMIN et TMAX à l’inventaire ; aéroport à ≤ 15 km d’abord, puis quatre au plus par distance pénalisée', () => {
     const c = pickCandidates(chicago, stations, inventory);
-    expect(c.map((s) => s.id)).toEqual(['USC00000002', 'USC00000006', 'USW00014819', 'USC00000005']);
+    expect(c.map((s) => s.id)).toEqual(['USW00014819', 'USC00000002', 'USC00000006', 'USC00000005', 'USC00000007']);
   });
-  it('la pénalité d’altitude (1 km par 10 m) réordonne', () => {
+  it('la pénalité d’altitude (1 km par 10 m) réordonne les autres stations, jamais devant l’aéroport', () => {
     const high = stations.map((s) => (s.id === 'USC00000002' ? { ...s, alt: 300 } : s));   // +120 m : +12 km
-    expect(pickCandidates(chicago, high, inventory)[0]!.id).toBe('USC00000006');
+    expect(pickCandidates(chicago, high, inventory).map((s) => s.id)).toEqual(['USW00014819', 'USC00000006', 'USC00000005', 'USC00000002', 'USC00000007']);
+    const highAp = stations.map((s) => (s.id === 'USW00014819' ? { ...s, alt: 400 } : s));   // aéroport à +220 m : reste en tête
+    expect(pickCandidates(chicago, highAp, inventory)[0]!.id).toBe('USW00014819');
   });
-  it('règle aéroport : le meilleur aéroport à ≤ 15 km est ajouté s’il n’est pas dans les quatre', () => {
+  it('plusieurs aéroports à ≤ 15 km : ceux reconnus au nom d’abord, puis les première classe au nom nu (USW), chacun par score ; un aéroport à plus de 15 km est une station comme une autre', () => {
     const loop = st('USC00000008', 'CHICAGO LOOP', 41.88, -87.63, 180);   // 3,7 km
+    const meigs = st('USW00000009', 'CHICAGO MEIGS FLD', 41.86, -87.61, 180);   // 3,5 km
+    const dwtn = st('USW00000010', 'CHICAGO DWTN', 41.855, -87.64, 180);   // 1 km, première classe sans aéroport dans le nom : après Midway
     const inv2: Inventory = new Map(inventory);
-    inv2.set('USC00000004', full); inv2.set(loop.id, full);   // COURT et LOOP deviennent candidates et poussent Midway hors des quatre
-    const c = pickCandidates(chicago, [...stations, loop], inv2);
-    expect(c.map((s) => s.id)).toEqual(['USC00000004', 'USC00000008', 'USC00000002', 'USC00000006', 'USW00014819']);
-    expect(pickCandidates(chicago, [...stations, loop], inv2, { airportKm: 10 }).map((s) => s.id)).toEqual(['USC00000004', 'USC00000008', 'USC00000002', 'USC00000006']);
+    inv2.set('USC00000004', full); inv2.set(loop.id, full); inv2.set(meigs.id, full); inv2.set(dwtn.id, full);
+    const c = pickCandidates(chicago, [...stations, loop, meigs, dwtn], inv2);
+    expect(c.map((s) => s.id)).toEqual(['USW00000009', 'USW00014819', 'USW00000010', 'USC00000004', 'USC00000008', 'USC00000002', 'USC00000006']);
+    expect(pickCandidates(chicago, [...stations, loop, meigs], inv2, { airportKm: 10 }).map((s) => s.id)).toEqual(['USW00000009', 'USC00000004', 'USC00000008', 'USC00000002', 'USC00000006']);
+    expect(pickCandidates(chicago, [...stations, loop, meigs], inv2, { airportKm: 10 }).map((s) => s.id)).not.toContain('USW00094846');   // O'Hare à 26 km : 7e
   });
 });
 

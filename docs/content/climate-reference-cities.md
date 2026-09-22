@@ -2235,6 +2235,25 @@ aucune zone ne change sur mesure.
 Non modifiées (écarts sous les seuils) : Victoria, Yellowknife, Thunder Bay, Kelowna, Trois-Rivières,
 Rimouski, Iqaluit, Windsor, Kamloops, Saint John, Edmonton ; Sudbury (21 km) hors rayon.
 
+**Revue aéroport-d'abord (2026-09-22, après le pilote GHCN-Daily).** La règle des 100 GDD est remplacée :
+si un site d'aéroport à ≤ 15 km a ≥ 20 années complètes, il est la référence quelle que soit la station
+la plus proche et quel que soit l'écart (nom ECCC en « A », « INT'L A », « INTL », « AWOS », ou site installé sur
+l'aéroport : Edmonton Blatchford = City Centre Airport, Regina RCS sur Regina Int'l). Vérification sur
+les 33 sites (`tmp/ca-airport-check.mts`, 4 sites d'aéroport téléchargés en plus) : **sept villes
+changent de site**, six sur les valeurs de leur page Wikipédia — Montréal → Trudeau Intl A
+(13 km, 29 années : 1 266 GDD, Tn juillet 16,7 °C, Tn janvier −13,4 °C, 28 avr. → 18 oct., 173 j ;
+McTavish 1 346), Vancouver → Vancouver Int'l A (7 km, 30 années : 951, 14,0, 1,2, 235 j sans gel ;
+Harbour CS 1 096), Ottawa → Macdonald-Cartier Int'l A (10 km, 29 années : 1 190, 15,4, −14,5 ; CDA
+1 244), Québec → Jean Lesage Intl (701S001, station de l'aéroport sans « A » dans son nom, 13 km,
+25 années : 917, 13,9, −16,3, 150 j sans gel ; Lauzon 886 — la page disait 850), Saguenay → Bagotville A (11 km, 29 années : 769, 12,9, −20,4 ; Jonquière 773), Kitchener →
+Waterloo Wellington A (11 km, 30 années : 1 069, 13,7, −10,3 ; Roseville 1 153), Prince George →
+Prince George A (6 km, 691 m, 26 années : 468, 9,1, −11,7 ; STP 637). Aucune zone ne change (Ottawa
+reste 7 sur cases inchangées E3 × H2, à 60 GDD du seuil ; Montréal 7, Vancouver 5, Québec, Saguenay et
+Kitchener 8, Prince George 9). Pas de changement : Toronto Island A n'a que 19 années, St-Hubert 13,
+Québec Intl A 7 (7016294+7016293), Lethbridge A 16, Namao 18 ; Winnipeg et Hamilton restent sur leur
+aéroport. CSV : sept lignes réécrites sur l'aéroport (97 cellules, remarque avec les valeurs du site
+urbain), `climate-normals-ca.json` et `ca.json` régénérés.
+
 ## Filet mondial GHCN-Daily — pilote États-Unis : 102 villes sur 102 (2026-09-22)
 
 **Source.** GHCN-Daily (Global Historical Climatology Network – Daily, NOAA NCEI,
@@ -2268,22 +2287,30 @@ plus** dont TMIN et TMAX couvrent ensemble ≥ 20 années 1991-2020 selon l'inve
 distance pénalisée de l'écart d'altitude (1 km par 10 m), quatre au plus, plus la meilleure station
 d'aéroport à ≤ 15 km si aucune n'y figure ; puis **complétude vérifiée sur les données** : la
 première dans l'ordre avec **20 années complètes** (≥ 330 jours de TN et de TM) est retenue, les
-stations écartées sont consignées dans `note`. **Règle aéroport** (même règle que l'ECCC) : quand
-la station retenue n'est pas un aéroport et qu'un aéroport candidat à ≤ 15 km est lui aussi
-complet, les deux sont calculés ; s'ils diffèrent de plus de 100 GDD mensuels, l'aéroport est
-retenu et la note garde les valeurs du centre. L'aéroport est reconnu à son nom (AP, INTL, FLD,
-AFB, NAS, ASOS…) ; les stations de première classe au nom nu (« BUFFALO », « DULUTH »,
-« DENVER-STAPLETON ») ne le sont pas et ont été vérifiées à la main. Appliquée à 11 villes :
-Minneapolis (Lower St Anthony Falls 1 561 → Crystal AP 1 426), Sacramento (5 ESE 2 558 → AP 2 303),
-Philadelphie (Franklin Inst. 2 344 → Intl AP 2 186), Austin (Camp Mabry 3 468 → Bergstrom 3 312),
-Santa Barbara (ville 1 837 → Muni AP 1 568), Baltimore (Science Center 2 507 → BWI 2 100), Rock Hill
-(Winthrop 2 672 → York Co AP 2 558), Denver (à la main : Wheat Ridge 1 345 → Stapleton 1 480 ;
-Water Dept, 2,3 km, n'a que 19 années complètes et donne 1 680), et trois cas où la station urbaine
-est la plus fraîche : New York (Central Park 2 020 → LaGuardia 2 137), Albuquerque (Valley 2 084 →
-Intl AP 2 297), Indianapolis (SE Side 1 718 → Eagle Creek 1 911). Vérifiée et non appliquée
-(écart ≤ 100) : Portland (OR) 44, Billings 45, Nouvelle-Orléans 67, Miami 96, Honolulu 91,
-Cincinnati 3, Madison 47, Rapid City 57, Grand Junction 89, Baton Rouge 68, Duluth 4 (Superior
-860 contre Duluth AP 864). Mêmes grandeurs que Météo-France, le DWD et l'ECCC.
+stations écartées sont consignées dans `note`. **Règle aéroport-d'abord** (revue du 2026-09-22, remplace
+la règle des 100 GDD du pilote) : si une station d'aéroport à ≤ 15 km a ≥ 20 années complètes, elle est
+la référence, quelle que soit la station la plus proche et quel que soit l'écart — cohérence avec les
+boîtes Wikipédia des 1 000 autres villes du CSV (surtout des aéroports), valeur conservatrice pour un
+jardin hors du centre ; sinon la station complète la plus proche (pénalité d'altitude inchangée, qui ne
+fait jamais passer une station coopérative devant un tel aéroport). L'aéroport est reconnu (1) à son nom
+(AP, INTL — ou INT tronqué —, FLD, AIRFIELD, RGNL, MUNI, AFB, NAS, ASOS…), (2) au préfixe d'identifiant
+`USW` (stations de première classe : « BUFFALO », « DULUTH », « DENVER-STAPLETON »), (3) hors des
+États-Unis à un identifiant OMM non vide ; les aéroports nommés passent avant les première classe au
+nom nu, qui peuvent être des postes de centre-ville (Central Park, Camp Mabry, Maryland Science Center,
+Sacramento 5 ESE), et chaque rang par distance pénalisée. Un cas à la main : Oklahoma City (Will Rogers
+World, nom tronqué sans « AP », retenu devant Wiley Post AP). 34 villes ont ainsi leur aéroport devant
+une station plus proche ; la note nomme celle-ci. Écarts notables entre le centre et l'aéroport (valeurs
+du centre dans la remarque du CSV) : Baltimore (Science Center 2 507 GDD contre BWI 2 100), Santa Barbara
+(ville 1 837 contre Muni AP 1 568), Sacramento (5 ESE 2 558 contre AP 2 303), Austin (Camp Mabry 3 468
+contre Bergstrom 3 312), Philadelphie (Franklin Inst. 2 344 contre Intl AP 2 186), Minneapolis (Lower St
+Anthony Falls 1 561 contre Crystal AP 1 426), Denver (Wheat Ridge 1 345 contre Stapleton 1 480 ; Water
+Dept, 2,3 km, 19 années, 1 680), Rock Hill (Winthrop 2 672 contre York Co AP 2 558), Pittsburgh
+(McKeesport 1 603 contre Allegheny Co AP 1 727), et dans l'autre sens New York (Central Park 2 020
+contre LaGuardia 2 137), Albuquerque (Valley 2 084 contre Intl AP 2 297), Indianapolis (SE Side 1 718
+contre Eagle Creek 1 911) ; faibles : Duluth (Superior 860 contre 864), Cincinnati (Cheviot 1 966 contre
+Lunken 1 969), Madison (47), Portland (OR) (44), Billings (45), Rapid City (57), Grand Junction (89),
+Baton Rouge (68), Nouvelle-Orléans (67), Miami (96), Honolulu (91).
+Mêmes grandeurs que Météo-France, le DWD et l'ECCC.
 
 | Ville | Station GHCN (ID, alt., distance, années complètes) | GDD quotidien | GDD mensuel | Cases | Tn mois chaud | Tn mois froid | Gel (j/an) | Dernière → première gelée (sans gel) | CSV avant (GDD / Tn chaud) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2295,9 +2322,9 @@ Cincinnati 3, Madison 47, Rapid City 57, Grand Junction 89, Baton Rouge 68, Dulu
 | Bakersfield | BAKERSFIELD AP (USW00023155, 149.4 m, 8 km, 30 a) | **2980** | 2980 | E1 × H1 | 21.5 (juil.) | 3.9 | 9.9 | 1 févr. → 9 déc. (311 j) | 3013 / 21.8 |
 | Baltimore | BALTIMORE-WASHINGTON INTL AP (USW00093721, 42.1 m, 14 km, 30 a) | **2133** | 2100 | E1 × H1 | 20 (juil.) | -3.5 | 93.4 | 9 avr. → 30 oct. (205 j) | 2109 / 19.8 |
 | Bangor | BANGOR INTL AP (USW00014606, 44.8 m, 4 km, 30 a) | **1171** | 1106 | E3 × H2 | 14.6 (juil.) | -13 | 160.6 | 10 mai → 5 oct. (148 j) | 1118 / 14.8 |
-| Baton Rouge | LSU BEN-HUR FARM (USC00165620, 6.4 m, 9 km, 28 a) | **3097** | 3132 | E1 × H1 | 22.9 (juil.) | 4.6 | 19.8 | 22 févr. → 24 nov. (274 j) | 3203 / 23.2 |
+| Baton Rouge | BATON ROUGE METRO AP (USW00013970, 20.4 m, 11 km, 30 a) | **3201** | 3200 | E1 × H0 | 23.2 (juil.) | 5.3 | 18.4 | 20 févr. → 26 nov. (279 j) | 3203 / 23.2 |
 | Bend | BEND (USC00350694, 1115.6 m, 2 km, 27 a) | **906** | 815 | E3 × H1 | 9.2 (juil.) | -4.8 | 164.2 | 11 juin → 19 sept. (100 j) | 845 / 9.2 |
-| Billings | BILLINGS WTP (USC00240802, 944 m, 2 km, 24 a) | **1434** | 1347 | E2 × H2 | 14 (juil.) | -9.2 | 154.3 | 8 mai → 4 oct. (148 j) | 1297 / 15.2 |
+| Billings | BILLINGS INTL AP (USW00024033, 1094.2 m, 4 km, 30 a) | **1420** | 1302 | E2 × H2 | 15.2 (juil.) | -7.8 | 141.7 | 5 mai → 7 oct. (155 j) | 1297 / 15.2 |
 | Birmingham (Alabama) | BIRMINGHAM AP (USW00013876, 187.8 m, 7 km, 30 a) | **2805** | 2801 | E1 × H1 | 22 (juil.) | 1.4 | 47 | 25 mars → 12 nov. (232 j) | 2827 / 22.3 |
 | Boise | BOISE AIR TERMINAL (USW00024131, 860.5 m, 6 km, 30 a) | **1779** | 1696 | E2 × H1 | 16.4 (juil.) | -3.8 | 108.2 | 1 mai → 17 oct. (169 j) | 1726 / 16.6 |
 | Boston | BOSTON (USW00014739, 3.4 m, 4 km, 30 a) | **1679** | 1615 | E2 × H1 | 19 (juil.) | -4.8 | 91.8 | 3 avr. → 10 nov. (221 j) | 1596 / 18.9 |
@@ -2307,7 +2334,7 @@ Cincinnati 3, Madison 47, Rapid City 57, Grand Junction 89, Baton Rouge 68, Dulu
 | Charlotte | CHARLOTTE DOUGLAS AP (USW00013881, 222.5 m, 10 km, 30 a) | **2551** | 2543 | E1 × H1 | 21 (juil.) | -0.1 | 58.4 | 29 mars → 2 nov. (218 j) | 2552 / 21.1 |
 | Cheyenne | CHEYENNE (USW00024018, 1887.6 m, 2 km, 30 a) | **1175** | 1061 | E3 × H2 | 13.2 (juil.) | -7.9 | 170.6 | 16 mai → 30 sept. (137 j) | 1076 / 13.4 |
 | Chicago | CHICAGO MIDWAY AP (USW00014819, 185.9 m, 11 km, 23 a) | **1926** | 1834 | E1 × H2 | 20 (juil.) | -6.8 | 106 | 10 avr. → 28 oct. (201 j) | 1862 / 20.1 |
-| Cincinnati | CHEVIOT (USC00331515, 271.6 m, 10 km, 25 a) | **1998** | 1966 | E2 × H2 | 18.5 (juil.) | -5.5 | 106 | 14 avr. → 22 oct. (191 j) | 1975 / 18.8 |
+| Cincinnati | CINCINNATI MUNI AP LUNKEN FLD (USW00093812, 144.8 m, 9 km, 30 a) | **2002** | 1969 | E2 × H1 | 18.6 (juil.) | -4.6 | 101.7 | 16 avr. → 24 oct. (191 j) | 1975 / 18.8 |
 | Cleveland | CLEVELAND BURKE LAKEFRONT AP (USW00004853, 177.4 m, 4 km, 21 a) | **1853** | 1779 | E2 × H1 | 20.2 (juil.) | -4.8 | 91.6 | 6 avr. → 16 nov. (224 j) | 1715 / 18.5 |
 | College Station | COLLEGE STN EASTERWOOD FLD (USW00003904, 96 m, 5 km, 30 a) | **3395** | 3398 | E1 × H0 | 23.8 (juil.) | 5.1 | 16.1 | 22 févr. → 28 nov. (279 j) | 3402 / 23.8 |
 | Colorado Springs | COLORADO SPRINGS MUNI AP (USW00093037, 1884.3 m, 12 km, 30 a) | **1434** | 1307 | E2 × H2 | 14.3 (juil.) | -7.8 | 160 | 7 mai → 3 oct. (149 j) | 1377 / 14.6 |
@@ -2316,7 +2343,7 @@ Cincinnati 3, Madison 47, Rapid City 57, Grand Junction 89, Baton Rouge 68, Dulu
 | Denver | DENVER-STAPLETON (USW00023062, 1611.2 m, 10 km, 30 a) | **1599** | 1480 | E2 × H2 | 15.4 (juil.) | -7.7 | 155.6 | 7 mai → 6 oct. (152 j) | 1709 / 16.6 |
 | Des Moines | DES MOINES INTL AP (USW00014933, 286.2 m, 8 km, 30 a) | **1923** | 1823 | E1 × H2 | 19.4 (juil.) | -9.8 | 128.1 | 18 avr. → 18 oct. (183 j) | 1790 / 19.1 |
 | Detroit | DETROIT CITY AP (USW00014822, 189.9 m, 9 km, 28 a) | **1735** | 1653 | E2 × H2 | 18.7 (juil.) | -6.4 | 111.1 | 18 avr. → 30 oct. (195 j) | 1611 / 18 |
-| Duluth | SUPERIOR (USC00478349, 185 m, 7 km, 23 a) | **912** | 860 | E3 × H2 | 14.5 (juil.) | -14.6 | 156.2 | 10 mai → 9 oct. (152 j) | 856 / 14.4 |
+| Duluth | DULUTH (USW00014913, 470 m, 10 km, 30 a) | **955** | 864 | E3 × H2 | 13.5 (juil.) | -16.4 | 176.8 | 14 mai → 30 sept. (139 j) | 856 / 14.4 |
 | El Cajon | SAN DIEGO MONTGOMERY FLD (USW00003131, 127.4 m, 16 km, 22 a) | **2181** | 2177 | E1 × H0 | 18.7 (août) | 7.5 | 0.1 | 16 janv. → aucune en automne, gel d'hiver seulement (—) | 2433 / 18.2 |
 | El Paso | EL PASO INTL AP (USW00023044, 1202.1 m, 12 km, 30 a) | **3145** | 3142 | E1 × H1 | 22.4 (juil.) | 0.9 | 41.9 | 7 mars → 15 nov. (253 j) | 3174 / 22.8 |
 | Eugene | EUGENE-MAHLON SWEET FLD (USW00024221, 109.1 m, 14 km, 30 a) | **1223** | 1172 | E3 × H1 | 11 (juil.) | 1.5 | 51.9 | 14 avr. → 22 oct. (191 j) | 1187 / 10.9 |
@@ -2325,26 +2352,26 @@ Cincinnati 3, Madison 47, Rapid City 57, Grand Junction 89, Baton Rouge 68, Dulu
 | Flagstaff | FLAGSTAFF AP (USW00003103, 2133.3 m, 6 km, 30 a) | **946** | 886 | E3 × H2 | 10.7 (juil.) | -8.3 | 201.8 | 5 juin → 25 sept. (112 j) | 885 / 10.8 |
 | Fort Myers | FT MYERS PAGE FLD AP (USW00012835, 4 m, 5 km, 30 a) | **3607** | 3634 | E1 × H0 | 24.1 (août) | 12.5 | 0.2 | 15 janv. → aucune en automne, gel d'hiver seulement (—) | 3622 / 23.9 |
 | Fresno | FRESNO YOSEMITE INTL (USW00093193, 101.8 m, 6 km, 30 a) | **2907** | 2906 | E1 × H1 | 20.3 (juil.) | 3.9 | 10.7 | 29 janv. → 5 déc. (310 j) | 2884 / 20.7 |
-| Grand Junction | GRAND JUNCTION 6ESE (USC00053489, 1450.8 m, 8 km, 28 a) | **2054** | 2005 | E1 × H2 | 18.4 (juil.) | -7.2 | 124.6 | 20 avr. → 17 oct. (179 j) | 1918 / 17.7 |
+| Grand Junction | GRAND JUNCTION WALKER FLD (USW00023066, 1470.4 m, 8 km, 30 a) | **1994** | 1916 | E2 × H2 | 17.8 (juil.) | -8 | 137.5 | 25 avr. → 12 oct. (170 j) | 1918 / 17.7 |
 | Grand Rapids | GRAND RAPIDS (USW00094860, 266.7 m, 13 km, 30 a) | **1537** | 1434 | E2 × H2 | 16.7 (juil.) | -7.7 | 133.3 | 1 mai → 14 oct. (167 j) | 1480 / 16.9 |
 | Hartford | HARTFORD BRAINARD FLD (USW00014752, 4 m, 4 km, 26 a) | **1752** | 1662 | E2 × H2 | 18.5 (juil.) | -6.7 | 115 | 15 avr. → 21 oct. (189 j) | 1592 / 17.4 |
 | Helena | HELENA AP ASOS (USW00024144, 1178.1 m, 4 km, 30 a) | **1166** | 1081 | E3 × H2 | 12.6 (juil.) | -10.5 | 169.5 | 13 mai → 27 sept. (137 j) | 1089 / 12.8 |
-| Honolulu | WAIKIKI 717.2 (USC00519397, 3 m, 6 km, 24 a) | **3398** | 3491 | E0 × H0 | 23.6 (août) | 18.4 | 0 | jamais (pas de gel) | 3587 / 24.2 |
+| Honolulu | HONOLULU INTL AP (USW00022521, 1.8 m, 9 km, 30 a) | **3571** | 3582 | E0 × H0 | 24.2 (août) | 19.3 | 0 | jamais (pas de gel) | 3587 / 24.2 |
 | Houston | HOUSTON WILLIAM P HOBBY AP (USW00012918, 13.1 m, 15 km, 30 a) | **3466** | 3468 | E1 × H0 | 24.7 (août) | 7.7 | 4.2 | 1 févr. → 8 déc. (310 j) | 3484 / 24.8 |
 | Indianapolis | INDIANAPOLIS EAGLE CREEK AP (USW00053842, 247.5 m, 13 km, 24 a) | **1970** | 1911 | E1 × H2 | 19.1 (juil.) | -6.1 | 104.7 | 10 avr. → 25 oct. (198 j) | 1930 / 19.1 |
 | Jacksonville | JACKSONVILLE NAS (USW00093837, 6.1 m, 11 km, 25 a) | **3483** | 3496 | E1 × H0 | 24.6 (août) | 8.4 | 4.1 | 6 févr. → 18 déc. (314 j) | 3193 / 22.7 |
 | Juneau | JUNEAU AP (USW00025309, 5.8 m, 10 km, 30 a) | **368** | 313 | E4 × H1 | 10.2 (juil.) | -4.4 | 128 | 7 mai → 29 sept. (145 j) | 302 / 10.1 |
 | Kansas City | KANSAS CITY DWTN AP (USW00013988, 226.2 m, 3 km, 28 a) | **2392** | 2373 | E1 × H2 | 22.3 (juil.) | -5.3 | 92.2 | 3 avr. → 1 nov. (212 j) | 2363 / 22.2 |
-| La Nouvelle-Orléans | NEW ORLEANS AUDUBON (USW00012930, 6.1 m, 7 km, 22 a) | **3351** | 3493 | E1 × H0 | 24.7 (août) | 7.8 | 3.6 | 8 févr. → 10 déc. (305 j) | 3413 / 24.7 |
+| La Nouvelle-Orléans | NEW ORLEANS LAKEFRONT AP (USW00053917, 0.9 m, 11 km, 26 a) | **3521** | 3560 | E1 × H0 | 26.2 (août) | 8.6 | 2.4 | 20 janv. → 15 déc. (328 j) | 3413 / 24.7 |
 | Las Cruces | STATE UNIV (USC00298535, 1184.5 m, 4 km, 26 a) | **2778** | 2797 | E1 × H1 | 20.6 (juil.) | -1.4 | 67.4 | 13 mars → 13 nov. (245 j) | 2796 / 20.6 |
 | Las Vegas | LAS VEGAS AIR TERMINAL (USW00053123, 667.2 m, 7 km, 20 a) | **3638** | 3660 | E1 × H1 | 26.8 (juil.) | 3.4 | 10.7 | 2 févr. → 8 déc. (309 j) | 3767 / 27.8 |
 | Little Rock | LITTLE ROCK AP ADAMS FLD (USW00013963, 76.5 m, 5 km, 30 a) | **2849** | 2843 | E1 × H1 | 22.7 (juil.) | 0.3 | 50.1 | 18 mars → 15 nov. (243 j) | 2688 / 21.8 |
 | Los Angeles | LOS ANGELES DOWNTOWN/USC (USW00093134, 54.6 m, 5 km, 30 a) | **2443** | 2443 | E1 × H0 | 18.8 (août) | 9.3 | 0 | jamais (pas de gel) | 2371 / 18.2 |
 | Louisville | LOUISVILLE INTL AP (USW00093821, 146.3 m, 9 km, 30 a) | **2441** | 2420 | E1 × H1 | 21.4 (juil.) | -2.6 | 74.1 | 1 avr. → 4 nov. (217 j) | 2462 / 21.6 |
 | Lubbock | LUBBOCK (USW00023042, 1029.6 m, 9 km, 30 a) | **2672** | 2653 | E1 × H1 | 20.6 (juil.) | -2.7 | 84.1 | 3 avr. → 30 oct. (210 j) | 2642 / 20.6 |
-| Madison | UW ARBORETUM - MADISON (USC00470273, 265.2 m, 4 km, 28 a) | **1380** | 1319 | E2 × H2 | 15.6 (juil.) | -12.3 | 152.2 | 8 mai → 5 oct. (150 j) | 1356 / 16.4 |
+| Madison | MADISON DANE CO RGNL AP (USW00014837, 261.8 m, 9 km, 30 a) | **1478** | 1366 | E2 × H2 | 16.4 (juil.) | -11.2 | 147.2 | 4 mai → 7 oct. (157 j) | 1356 / 16.4 |
 | Memphis | MEMPHIS INTL AP (USW00013893, 76.5 m, 12 km, 30 a) | **2904** | 2897 | E1 × H1 | 23.3 (juil.) | 0.8 | 44.4 | 16 mars → 15 nov. (244 j) | 2901 / 23.1 |
-| Miami | MIAMI BEACH (USW00092811, 2.4 m, 7 km, 23 a) | **3646** | 3671 | E1 × H0 | 26 (août) | 17 | 0 | jamais (pas de gel) | 3749 / 25.3 |
+| Miami | MIAMI INTL AP (USW00012839, 1.5 m, 12 km, 30 a) | **3767** | 3767 | E1 × H0 | 25.4 (août) | 16.2 | 0 | jamais (pas de gel) | 3749 / 25.3 |
 | Milwaukee | MILWAUKEE MITCHELL AP (USW00014839, 203.3 m, 9 km, 30 a) | **1520** | 1430 | E2 × H2 | 17.9 (juil.) | -8.5 | 123 | 23 avr. → 23 oct. (183 j) | 1501 / 18.2 |
 | Minneapolis | MINNEAPOLIS CRYSTAL AP (USW00094960, 263.3 m, 11 km, 23 a) | **1522** | 1426 | E2 × H2 | 17.4 (juil.) | -13.2 | 152.5 | 2 mai → 4 oct. (155 j) | 1449 / 18.5 |
 | Missoula | MISSOULA INTL AP (USW00024153, 973.8 m, 9 km, 30 a) | **1055** | 988 | E3 × H2 | 10.9 (juil.) | -7.6 | 172.8 | 16 mai → 24 sept. (131 j) | 951 / 10.8 |
@@ -2357,12 +2384,12 @@ Cincinnati 3, Madison 47, Rapid City 57, Grand Junction 89, Baton Rouge 68, Dulu
 | Palm Springs | PALM SPRINGS ASOS (USW00093138, 124.7 m, 4 km, 22 a) | **4098** | 4105 | E1 × H0 | 26.6 (juil.) | 7.6 | 0.3 | 16 janv. → aucune en automne, gel d'hiver seulement (—) | 4170 / 26.6 |
 | Philadelphie | PHILA INTL AP (USW00013739, 2.1 m, 10 km, 30 a) | **2215** | 2186 | E1 × H1 | 21.3 (juil.) | -2.9 | 77.5 | 30 mars → 12 nov. (227 j) | 2143 / 20.9 |
 | Phoenix | PHOENIX AP (USW00023183, 339.2 m, 7 km, 30 a) | **4290** | 4290 | E1 × H0 | 29 (juil.) | 7.3 | 0.6 | 12 janv. → 28 déc. (350 j) | 4304 / 29.2 |
-| Pittsburgh | MCKEESPORT (USC00365573, 225.6 m, 16 km, 22 a) | **1627** | 1603 | E2 × H2 | 16.4 (juil.) | -5.9 | 121.3 | 2 mai → 18 oct. (169 j) | 1623 / 17.4 |
+| Pittsburgh | PITTSBURGH ALLEGHENY CO AP (USW00014762, 379.2 m, 11 km, 22 a) | **1800** | 1727 | E2 × H2 | 18 (juil.) | -5.4 | 104.4 | 18 avr. → 24 oct. (189 j) | 1623 / 17.4 |
 | Portland (ME) | PORTLAND JETPORT (USW00014764, 13.4 m, 4 km, 30 a) | **1231** | 1152 | E3 × H2 | 15.8 (juil.) | -9.6 | 144.3 | 1 mai → 11 oct. (163 j) | 1201 / 16.2 |
-| Portland (OR) | PORTLAND KGW-TV (USC00356749, 48.5 m, 1 km, 27 a) | **1435** | 1422 | E2 × H1 | 14.8 (août) | 2.9 | 18.4 | 22 févr. → 24 nov. (274 j) | 1501 / 14.7 |
+| Portland (OR) | PORTLAND INTL AP (USW00024229, 6.7 m, 10 km, 30 a) | **1493** | 1466 | E2 × H1 | 14.9 (août) | 2.3 | 31.7 | 18 mars → 16 nov. (243 j) | 1501 / 14.7 |
 | Providence | PROVIDENCE (USW00014765, 15.5 m, 11 km, 30 a) | **1676** | 1612 | E2 × H2 | 18.5 (juil.) | -5.5 | 109.2 | 12 avr. → 29 oct. (199 j) | 1612 / 18.4 |
 | Raleigh | RALEIGH STATE UNIV (USC00317079, 121.9 m, 6 km, 24 a) | **2505** | 2527 | E1 × H1 | 21.4 (juil.) | 0 | 54.4 | 26 mars → 10 nov. (229 j) | 2546 / 21.2 |
-| Rapid City | RAPID CITY WFO (USC00396948, 1029.9 m, 2 km, 25 a) | **1446** | 1331 | E2 × H2 | 16.7 (juil.) | -8.5 | 144 | 5 mai → 8 oct. (155 j) | 1246 / 14.7 |
+| Rapid City | RAPID CITY RGNL AP (USW00024090, 963.8 m, 15 km, 30 a) | **1390** | 1274 | E2 × H2 | 14.7 (juil.) | -10.7 | 174.7 | 13 mai → 27 sept. (136 j) | 1246 / 14.7 |
 | Reno | RENO AP (USW00023185, 1342.6 m, 5 km, 30 a) | **1779** | 1705 | E2 × H1 | 15.2 (juil.) | -4.1 | 122.1 | 26 avr. → 20 oct. (176 j) | 1796 / 15.8 |
 | Richmond | RICHMOND INTL AP (USW00013740, 50.6 m, 13 km, 30 a) | **2408** | 2393 | E1 × H1 | 20.9 (juil.) | -1.5 | 73.7 | 2 avr. → 6 nov. (218 j) | 2350 / 20.7 |
 | Rock Hill | ROCK HILL YORK CO AP (USW00053871, 197.5 m, 7 km, 22 a) | **2537** | 2558 | E1 × H1 | 20.7 (juil.) | -0.6 | 64.6 | 31 mars → 1 nov. (215 j) | 2621 / 20.9 |
@@ -2403,9 +2430,8 @@ Trade Ctr (0) ; Tinker AFB (0) ; Houston-Port (16) ; Terrytown (Nouvelle-Orléan
 Springfield WBO (7). Les bases aériennes fermées (Lowry, Kelly, Biggs, McConnell, Ellsworth,
 Tinker) ont un inventaire qui court jusqu'à 2026 mais aucune année complète.
 
-**Aucune ville sans station** : les 102 villes ont une station à ≤ 16 km ; deux sont au-delà des
-15 km de la règle de mise à jour (Pittsburgh — McKeesport, 16 km, l'aéroport d'Allegheny County à
-11 km et 379 m étant classé derrière par la pénalité d'altitude ; El Cajon — Montgomery Fld, 16 km).
+**Aucune ville sans station** : les 102 villes ont une station à ≤ 16 km ; une seule est au-delà des
+15 km de la règle de mise à jour (El Cajon — San Diego Montgomery Fld, 16 km, aucun aéroport plus près).
 
 ### Ce que GHCN-Daily tranche
 
@@ -2416,42 +2442,45 @@ Tinker) ont un inventaire qui court jusqu'à 2026 mais aucune année complète.
    12 ; Dallas (Love Field, 3 369) en 12 et Miami (Miami Beach, 3 673, Tn janvier 17 °C) en 11
    **par placement documenté** : à la règle, Dallas est E1 × H1 (Tn janvier 3,3 °C → zone 2) et
    Miami E1 × H0 nuits > 24 °C (janvier sous 18 °C → zone 12) ; les deux remarques le disent.
-2. **Huit zones changent sur mesure** (villes absentes des placements de climate-zones.md) :
+2. **Cinq zones changent sur mesure** (villes absentes des placements de climate-zones.md) :
    San Antonio 2 → 12 (Stinson : Tn janvier 5,5 °C = H0 de 0,5 °C, 3 560 GDD) ; Austin 12 → 2
-   (règle aéroport : Bergstrom, rural, Tn janvier 3,1 °C contre 5,5 à Camp Mabry) ; Baton Rouge
-   12 → 2 (LSU Ben-Hur Farm : Tn janvier 4,6 °C, H1 de 0,4 °C, alors que Metro AP, 3 200 GDD, écart
-   68, donne 5,3 °C) ; Cincinnati 4 → 7 (Cheviot : Tn janvier −5,5 °C, H2 de 0,5 °C ; Lunken 1 969,
-   CVG à 16,5 km −4,9) ; Des Moines 7 → 10 (1 825 GDD ≥ 1 800 avec nuits 19,4 °C) ; Grand Junction
-   7 → 10 (6ESE : 2 003 GDD, E1 à 3 GDD du seuil ; Walker Fld 1 916 = E2, écart 89) ; Rapid City
-   6 → 7 (WFO : 1 330 GDD, Tn juillet 16,7 °C = E2 ; le régional 1 274, E2 aussi). Eureka 9 → 14 :
-   Tn du mois chaud 12,0 °C, exactement le seuil T, amplitude 6 °C, 714 GDD, 288 jours sans gel —
-   « côte sans saison » variante fraîche, comme Lima ou Valparaíso, plutôt que subarctique. Cinq de
-   ces huit tiennent à moins de 0,5 °C ou 5 GDD d'un seuil : la marge est dans la remarque.
+   (Bergstrom, aéroport rural : Tn janvier 3,1 °C contre 5,5 à Camp Mabry — l'aéroport est la règle,
+   Dallas reste en 12 par placement) ; Des Moines 7 → 10 (1 825 GDD ≥ 1 800 avec nuits 19,4 °C) ;
+   Rapid City 6 → 7 (aéroport régional : 1 278 GDD, E2 par 28 ; le WFO du centre, 1,8 km, 1 331) ;
+   Eureka 9 → 14 : Tn du mois chaud 12,0 °C, exactement le seuil T, amplitude 6 °C, 714 GDD, 288 jours
+   sans gel — « côte sans saison » variante fraîche, comme Lima ou Valparaíso, plutôt que subarctique.
+   Trois zones que le pilote (règle des 100 GDD) avait changées sur une station coopérative reviennent
+   à la page par la règle aéroport-d'abord : Cincinnati reste 4 (Lunken Fld Tn janvier −4,6 °C = H1 ;
+   Cheviot disait −5,5), Grand Junction reste 7 (Walker Fld 1 914 = E2 ; 6ESE disait 2 003), Baton Rouge
+   reste 12 (Metro AP Tn janvier 5,3 °C = H0 ; LSU Ben-Hur disait 4,6). Quatre des cinq changements
+   tiennent à moins de 0,5 °C ou 30 GDD d'un seuil : la marge est dans la remarque.
 3. **Placements gardés contre la règle** (remarque explicite) : San Francisco (Downtown : T × H0,
    amplitude 7 °C, 1 251 GDD — la règle dit 14, zone 5 gardée), Cleveland (Burke Lakefront, au
    bord du lac : Tn janvier −4,8 °C = H1, la règle dit 4 ; Hopkins à 16,7 km donne −6 °C = H2,
    zone 7 gardée), Spokane (Felts Fld, E3 × H1, zone 6 « plateau sec » gardée), Portland (OR)
-   (KGW-TV, E2 × H1, 1 421 GDD, zone 3 gardée), San Diego (E1 × H0 mais 250 mm : la règle dirait
+   (Intl AP, E2 × H1, 1 467 GDD, zone 3 gardée), San Diego (E1 × H0 mais 250 mm : la règle dirait
    13, zone 1 gardée), St. Louis (Cahokia Dwtn AP : E1 × H1, 2 238 GDD contre 2 412 à Lambert hors
    rayon, zone 10 gardée). Fargo (Hector AP, 1 256 GDD = E2 par 6 GDD) et Albuquerque (250 mm, la
    règle dirait 13) ne sont pas modifiés (écarts sous les seuils).
-4. **Îlots urbains américains** : la règle aéroport a joué 11 fois (contre 2 au Canada), avec des
-   écarts de 114 (Rock Hill) à 407 GDD (Baltimore : Science Center 2 507 contre BWI 2 100), et dans
-   trois cas dans l'autre sens (Central Park plus frais que LaGuardia de 117, Albuquerque Valley
-   plus frais que l'aéroport de 213, Indianapolis SE Side de 193).
+4. **Îlots urbains américains** : 34 villes ont leur aéroport devant une station plus proche ; là où
+   les deux ont été calculées, l'écart va de 3 (Cincinnati) à 407 GDD (Baltimore : Science Center
+   2 507 contre BWI 2 100), et dans trois cas dans l'autre sens (Central Park plus frais que LaGuardia
+   de 117, Albuquerque Valley plus frais que l'aéroport de 213, Indianapolis SE Side de 193).
 5. **Les pages Wikipédia surestimaient l'été** de villes de plaine : Denver (1 709 sur la page,
    Water Dept ; Stapleton 1 480, DIA 1 497), St. Louis (2 397 → 2 238), Sioux Falls (1 518 →
    1 436), Salt Lake City (2 014 → 1 897, et H2 à −5,2 °C), Billings (1 297 → 1 349 mais Tn
    juillet 15,2 → 14) ; et les sous-estimaient en Floride et dans le Sud : Jacksonville NAS 3 499
    contre 3 193, Orlando 3 569 contre 3 439, Valdosta 3 154 contre 3 003, Little Rock 2 846 contre
    2 688, Nashville 2 540 contre 2 357.
-6. **Écart quotidien / mensuel** : +1 à +9 % (Rapid City 1 446 contre 1 330, Fargo 1 354 contre
-   1 256, Duluth 912 contre 859), plus faible qu'au Canada ; Honolulu (3 398 contre 3 491) et Phoenix sont à égalité ou en dessous.
+6. **Écart quotidien / mensuel** : +1 à +10 % (Duluth 955 contre 868, Rapid City 1 390 contre 1 278,
+   Fargo 1 354 contre 1 256), plus faible qu'au Canada ; Honolulu et Phoenix sont à égalité.
 
 **Cellules du CSV modifiées** (règle : station ≤ 15 km et zone changée ou écart > 0,5 °C sur
 Tn/Tx/Tmoy du mois chaud ou Tn du mois froid, ou > 50 GDD ; colonnes du brief seulement,
-`zone_capi_remarque` reçoit une phrase ajoutée) : **56 villes, 940 cellules**. Zones changées au
-bilan : 15 (7 libellés anciens harmonisés — Minneapolis, Phoenix, Las Vegas, Dallas, Houston,
-La Nouvelle-Orléans, Miami — et 8 sur mesure : San Antonio, Austin, Baton Rouge, Cincinnati,
-Des Moines, Grand Junction, Rapid City, Eureka). Non modifiées (écarts sous les seuils) : 44 villes ;
-hors rayon : Pittsburgh, El Cajon.
+`zone_capi_remarque` reçoit une phrase ajoutée) : pilote (règle des 100 GDD) 56 villes, 940 cellules ;
+revue aéroport-d'abord : 12 villes rechoisies (Portland (OR), Billings, Duluth, Pittsburgh, La
+Nouvelle-Orléans, Miami, Honolulu, Cincinnati, Madison, Rapid City, Grand Junction, Baton Rouge)
+réécrites sur leur aéroport, 178 cellules — **58 villes touchées au bilan**. Zones changées au bilan :
+12 (7 libellés anciens harmonisés — Minneapolis, Phoenix, Las Vegas, Dallas, Houston, La
+Nouvelle-Orléans, Miami — et 5 sur mesure : San Antonio, Austin, Des Moines, Rapid City, Eureka).
+Non modifiées (écarts sous les seuils) : 43 villes ; hors rayon : El Cajon.

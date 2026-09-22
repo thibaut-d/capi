@@ -1,111 +1,111 @@
 {
- "_about": "Normales 1991-2020 des villes canadiennes de référence, calculées sur les données climatiques quotidiennes d'Environnement et Changement climatique Canada (climate.weather.gc.ca, bulk_data_e.html timeframe=2 ; Licence du gouvernement ouvert – Canada, réutilisation commerciale permise — « Contains information licensed under the Open Government Licence – Canada », Environnement et Changement climatique Canada) par tools/refs (src/climate/normals-cli.ts ca, liste data/normals-cities-ca.json, source sources/eccc.ts, cœur normals.ts) — mêmes grandeurs que climate-normals-fr.json (résolution quotidienne : GDD quotidien, dates de gelées, jours sans gel). Une station physique change de Station ID, parfois de Climate ID (aéroports passés en AWOS vers 2011-2013), sans changer de lieu : les journées de ses Station ID sont fusionnées (id = Climate ID, joints par « + » pour un site renommé). Site le plus proche à 30 km au plus (pénalité d'altitude 1 km par 10 m) comptant au moins 20 années complètes (≥ 330 jours de TN et de TM) vérifiées sur les données ; villes sans site : missing avec la raison. 33 villes sur 35 ont un site ECCC ; les Climate ID ont changé vers 2011-2013 sur la plupart des aéroports (nouveau Climate ID au même endroit), fusionnés par mergeSuccessors().",
+ "_about": "Normales 1991-2020 des villes canadiennes de référence, calculées sur les données climatiques quotidiennes d'Environnement et Changement climatique Canada (climate.weather.gc.ca, bulk_data_e.html timeframe=2 ; Licence du gouvernement ouvert – Canada, réutilisation commerciale permise — « Contains information licensed under the Open Government Licence – Canada », Environnement et Changement climatique Canada) par tools/refs (src/climate/normals-cli.ts ca, liste data/normals-cities-ca.json, source sources/eccc.ts, cœur normals.ts) — mêmes grandeurs que climate-normals-fr.json (résolution quotidienne : GDD quotidien, dates de gelées, jours sans gel). Une station physique change de Station ID, parfois de Climate ID (aéroports passés en AWOS vers 2011-2013), sans changer de lieu : les journées de ses Station ID sont fusionnées (id = Climate ID, joints par « + » pour un site renommé). Site le plus proche à 30 km au plus (pénalité d'altitude 1 km par 10 m) comptant au moins 20 années complètes (≥ 330 jours de TN et de TM) vérifiées sur les données ; villes sans site : missing avec la raison. 33 villes sur 35 ont un site ECCC ; les Climate ID ont changé vers 2011-2013 sur la plupart des aéroports (nouveau Climate ID au même endroit), fusionnés par mergeSuccessors(). Revue aéroport-d'abord du 2026-09-22 : sept villes passent sur leur aéroport (Montréal, Vancouver, Ottawa, Québec, Saguenay, Kitchener, Prince George).",
  "generated": "2026-09-22",
  "cities": [
   {
    "name": "Montréal",
-   "station": "MCTAVISH",
-   "id": "7025280+7024745",
-   "lat": 45.5,
-   "lon": -73.58,
-   "alt": 72.8,
-   "years": 22,
+   "station": "MONTREAL/PIERRE ELLIOTT TRUDEAU INTL A",
+   "id": "7025250+7025251",
+   "lat": 45.47,
+   "lon": -73.75,
+   "alt": 35.97,
+   "years": 29,
    "resolution": "daily",
    "monthly": [
     {
-     "tn": -11.7,
-     "tx": -4.2,
-     "tm": -8,
-     "rr": 87.2
+     "tn": -13.4,
+     "tx": -4.9,
+     "tm": -9.2,
+     "rr": 83.8
     },
     {
-     "tn": -10.4,
-     "tx": -2.7,
-     "tm": -6.6,
-     "rr": 73.1
+     "tn": -12.1,
+     "tx": -3.2,
+     "tm": -7.7,
+     "rr": 68.1
     },
     {
-     "tn": -5.1,
-     "tx": 2.7,
-     "tm": -1.2,
-     "rr": 89
+     "tn": -6.3,
+     "tx": 2.6,
+     "tm": -1.9,
+     "rr": 75.2
     },
     {
-     "tn": 2.6,
+     "tn": 1.1,
      "tx": 11.2,
-     "tm": 6.9,
-     "rr": 100.7
+     "tm": 6.2,
+     "rr": 95.2
     },
     {
-     "tn": 9.7,
-     "tx": 19.2,
-     "tm": 14.5,
-     "rr": 90.9
+     "tn": 8.4,
+     "tx": 19.4,
+     "tm": 13.9,
+     "rr": 84.8
     },
     {
-     "tn": 14.8,
-     "tx": 24,
-     "tm": 19.4,
-     "rr": 102.5
+     "tn": 13.8,
+     "tx": 24.2,
+     "tm": 19,
+     "rr": 90.4
     },
     {
-     "tn": 17.7,
+     "tn": 16.7,
      "tx": 26.6,
-     "tm": 22.2,
-     "rr": 102.5
+     "tm": 21.7,
+     "rr": 91.6
     },
     {
-     "tn": 16.8,
-     "tx": 25.4,
-     "tm": 21.1,
-     "rr": 106.6
+     "tn": 15.6,
+     "tx": 25.6,
+     "tm": 20.6,
+     "rr": 93.8
     },
     {
-     "tn": 12.5,
-     "tx": 21.1,
-     "tm": 16.8,
-     "rr": 93.2
+     "tn": 11,
+     "tx": 21.2,
+     "tm": 16.1,
+     "rr": 85
     },
     {
-     "tn": 6,
-     "tx": 13.3,
-     "tm": 9.6,
-     "rr": 110.7
+     "tn": 4.6,
+     "tx": 13.4,
+     "tm": 9,
+     "rr": 104.4
     },
     {
-     "tn": -0.1,
-     "tx": 6.2,
-     "tm": 3.1,
-     "rr": 89.2
+     "tn": -1.6,
+     "tx": 6.1,
+     "tm": 2.3,
+     "rr": 81.8
     },
     {
-     "tn": -7.1,
-     "tx": -0.7,
-     "tm": -3.9,
-     "rr": 106.5
+     "tn": -8.4,
+     "tx": -0.9,
+     "tm": -4.7,
+     "rr": 94.1
     }
    ],
-   "tnWarm": 17.7,
+   "tnWarm": 16.7,
    "warmMonth": "juil.",
    "txWarm": 26.6,
-   "tnCold": -11.7,
+   "tnCold": -13.4,
    "coldMonth": "janv.",
-   "monthsTn12": 4,
+   "monthsTn12": 3,
    "monthsTn18": 0,
-   "gddSummerDaily": 1419,
-   "gddYearDaily": 1426,
-   "gddSummerMonthly": 1346,
-   "frostDays": 130.2,
-   "lastSpringFrost": "21 avr.",
-   "firstAutumnFrost": "28 oct.",
-   "frostFreeDays": 190,
+   "gddSummerDaily": 1337,
+   "gddYearDaily": 1341,
+   "gddSummerMonthly": 1266,
+   "frostDays": 145.1,
+   "lastSpringFrost": "28 avr.",
+   "firstAutumnFrost": "18 oct.",
+   "frostFreeDays": 173,
    "yearsWithoutSpringFrost": 0,
-   "rrYear": 1125,
-   "rrWarmHalf": 597,
+   "rrYear": 1042,
+   "rrWarmHalf": 541,
    "dryMonths": 0,
-   "distanceKm": 1,
-   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station MCTAVISH (Climate ID 7025280+7024745) à 1 km, 22 années complètes 1991-2020",
-   "note": "MCTAVISH (Climate ID 7025280+7024745, 1.2 km) n'a que 22 années complètes 1991-2020"
+   "distanceKm": 13,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station MONTREAL/PIERRE ELLIOTT TRUDEAU INTL A (Climate ID 7025250+7025251) à 13 km, 29 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord (revue du 2026-09-22) : MONTREAL/PIERRE ELLIOTT TRUDEAU INTL A (Climate ID 7025250+7025251, 13,4 km, 29 années complètes) est la référence ; MCTAVISH (Climate ID 7025280+7024745, centre-ville, 1,2 km, 22 années complètes) mesure 1 346 GDD mensuels / Tn juil. 17,7 °C / Tn janv. −11,7 °C contre 1 266 / 16,7 / −13,4 à l'aéroport ; MONTREAL/ST-HUBERT A (13,1 km) n'a que 13 années complètes"
   },
   {
    "name": "Toronto",
@@ -424,108 +424,108 @@
   },
   {
    "name": "Vancouver",
-   "station": "VANCOUVER HARBOUR CS",
-   "id": "1108446",
-   "lat": 49.3,
-   "lon": -123.12,
-   "alt": 2.5,
-   "years": 28,
+   "station": "VANCOUVER INT'L A",
+   "id": "1108447+1108395",
+   "lat": 49.2,
+   "lon": -123.18,
+   "alt": 4.3,
+   "years": 30,
    "resolution": "daily",
    "monthly": [
     {
-     "tn": 3.2,
-     "tx": 7.4,
-     "tm": 5.3,
-     "rr": 222.3
+     "tn": 1.4,
+     "tx": 6.9,
+     "tm": 4.2,
+     "rr": 171.9
     },
     {
-     "tn": 3.3,
-     "tx": 8.4,
-     "tm": 5.9,
-     "rr": 118.4
+     "tn": 1.7,
+     "tx": 8,
+     "tm": 4.9,
+     "rr": 95.2
     },
     {
-     "tn": 4.6,
-     "tx": 10.5,
-     "tm": 7.6,
-     "rr": 165.2
+     "tn": 3.4,
+     "tx": 10.2,
+     "tm": 6.8,
+     "rr": 115.4
     },
     {
-     "tn": 6.9,
-     "tx": 13.9,
-     "tm": 10.4,
-     "rr": 114.7
+     "tn": 5.7,
+     "tx": 13.2,
+     "tm": 9.5,
+     "rr": 85.7
     },
     {
-     "tn": 10.2,
-     "tx": 17.8,
-     "tm": 14,
-     "rr": 75.1
+     "tn": 9.2,
+     "tx": 17.1,
+     "tm": 13.1,
+     "rr": 57.1
     },
     {
-     "tn": 12.7,
-     "tx": 20.2,
-     "tm": 16.5,
-     "rr": 62.6
-    },
-    {
-     "tn": 14.9,
-     "tx": 23,
-     "tm": 19,
-     "rr": 38.2
-    },
-    {
-     "tn": 14.8,
-     "tx": 23,
-     "tm": 18.9,
-     "rr": 45.1
-    },
-    {
-     "tn": 12.1,
-     "tx": 19.4,
+     "tn": 11.9,
+     "tx": 19.7,
      "tm": 15.8,
-     "rr": 77
+     "rr": 49.1
     },
     {
-     "tn": 8.5,
-     "tx": 13.9,
-     "tm": 11.2,
-     "rr": 156.9
+     "tn": 14,
+     "tx": 22.5,
+     "tm": 18.2,
+     "rr": 31.2
     },
     {
-     "tn": 5.2,
-     "tx": 9.6,
-     "tm": 7.4,
-     "rr": 240
+     "tn": 14,
+     "tx": 22.4,
+     "tm": 18.2,
+     "rr": 36
     },
     {
-     "tn": 3.1,
-     "tx": 7.1,
-     "tm": 5.2,
-     "rr": 207.1
+     "tn": 11.3,
+     "tx": 19,
+     "tm": 15.2,
+     "rr": 60.6
+    },
+    {
+     "tn": 7.2,
+     "tx": 13.6,
+     "tm": 10.4,
+     "rr": 125
+    },
+    {
+     "tn": 3.5,
+     "tx": 9.4,
+     "tm": 6.5,
+     "rr": 176.3
+    },
+    {
+     "tn": 1.2,
+     "tx": 6.6,
+     "tm": 3.9,
+     "rr": 173
     }
    ],
-   "tnWarm": 14.9,
-   "warmMonth": "juil.",
-   "txWarm": 23,
-   "tnCold": 3.1,
+   "tnWarm": 14,
+   "warmMonth": "août",
+   "txWarm": 22.4,
+   "tnCold": 1.2,
    "coldMonth": "déc.",
-   "monthsTn12": 4,
+   "monthsTn12": 2,
    "monthsTn18": 0,
-   "gddSummerDaily": 1122,
-   "gddYearDaily": 1136,
-   "gddSummerMonthly": 1096,
-   "frostDays": 16,
-   "lastSpringFrost": "20 févr.",
-   "firstAutumnFrost": "24 nov.",
-   "frostFreeDays": 277,
-   "yearsWithoutSpringFrost": 1,
-   "rrYear": 1451,
-   "rrWarmHalf": 413,
+   "gddSummerDaily": 994,
+   "gddYearDaily": 1003,
+   "gddSummerMonthly": 951,
+   "frostDays": 39.6,
+   "lastSpringFrost": "18 mars",
+   "firstAutumnFrost": "8 nov.",
+   "frostFreeDays": 235,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1171,
+   "rrWarmHalf": 320,
    "dryMonths": 0,
-   "distanceKm": 6,
-   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station VANCOUVER HARBOUR CS (Climate ID 1108446) à 6 km, 28 années complètes 1991-2020",
-   "note": "VANCOUVER OAKRIDGE (Climate ID 1108463+1108433, 2.6 km) n'a que 0 année complète 1991-2020 ; VANCOUVER HARBOUR CS (Climate ID 1108446, 5.6 km) n'a que 28 années complètes 1991-2020"
+   "distanceKm": 7,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station VANCOUVER INT'L A (Climate ID 1108447+1108395) à 7 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord (revue du 2026-09-22) : VANCOUVER INT'L A (Climate ID 1108447+1108395, 7,1 km, 30 années complètes) est la référence ; VANCOUVER HARBOUR CS (Climate ID 1108446, 5,6 km, 28 années complètes) mesure 1 096 GDD mensuels / Tn juil. 14,9 °C / Tn janv. 3,1 °C contre 951 / 14,0 / 1,2 à l'aéroport ; VANCOUVER HILLCREST 1108463+1108433 (2.6 km) : 0 année complète"
   },
   {
    "name": "Victoria (BC)",
@@ -840,7 +840,7 @@
    "dryMonths": 7,
    "distanceKm": 4,
    "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station EDMONTON BLATCHFORD (Climate ID 3012209) à 4 km, 24 années complètes 1991-2020",
-   "note": "EDMONTON BLATCHFORD (Climate ID 3012209, 4 km) n'a que 24 années complètes 1991-2020"
+   "note": "EDMONTON BLATCHFORD (Climate ID 3012209, 4 km) n'a que 24 années complètes 1991-2020 ; revue aéroport-d'abord (2026-09-22) : EDMONTON BLATCHFORD est le site de l'aéroport du centre-ville (Blatchford Field = EDMONTON CITY CENTRE A, Climate ID 3012208+3012202, même position, 23 années complètes, 743 GDD / 12,6 / −14,9) : déjà l'aéroport, inchangé"
   },
   {
    "name": "Regina",
@@ -945,7 +945,7 @@
    "dryMonths": 7,
    "distanceKm": 4,
    "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station REGINA RCS (Climate ID 4016699) à 4 km, 20 années complètes 1991-2020",
-   "note": "REGINA RCS (Climate ID 4016699, 4.3 km) n'a que 20 années complètes 1991-2020"
+   "note": "REGINA RCS (Climate ID 4016699, 4.3 km) n'a que 20 années complètes 1991-2020 ; revue aéroport-d'abord (2026-09-22) : REGINA RCS est la station de référence installée sur l'aéroport (REGINA INT'L A, Climate ID 4016560, même position, 1991-2013, 22 années complètes, 778 GDD / 11,6 / −20,5) : déjà l'aéroport, inchangé"
   },
   {
    "name": "Saskatoon",
@@ -1054,213 +1054,213 @@
   },
   {
    "name": "Ottawa",
-   "station": "OTTAWA CDA",
-   "id": "6105976",
-   "lat": 45.38,
-   "lon": -75.72,
-   "alt": 79.2,
+   "station": "OTTAWA MACDONALD-CARTIER INT'L A",
+   "id": "6106000+6106001",
+   "lat": 45.32,
+   "lon": -75.67,
+   "alt": 114,
    "years": 29,
    "resolution": "daily",
    "monthly": [
     {
-     "tn": -13.6,
-     "tx": -5.2,
-     "tm": -9.5,
+     "tn": -14.5,
+     "tx": -5.5,
+     "tm": -10,
      "rr": 65.2
     },
     {
-     "tn": -12.5,
-     "tx": -3.3,
-     "tm": -7.9,
-     "rr": 52.6
+     "tn": -13.1,
+     "tx": -3.6,
+     "tm": -8.3,
+     "rr": 52.4
     },
     {
-     "tn": -6.7,
-     "tx": 2.6,
-     "tm": -2.1,
-     "rr": 61.8
+     "tn": -7,
+     "tx": 2.4,
+     "tm": -2.3,
+     "rr": 64.6
     },
     {
-     "tn": 1.3,
+     "tn": 0.5,
      "tx": 11.3,
-     "tm": 6.3,
-     "rr": 80.2
+     "tm": 5.9,
+     "rr": 82.1
     },
     {
-     "tn": 8.4,
+     "tn": 7.6,
      "tx": 19.6,
-     "tm": 14,
-     "rr": 80.1
+     "tm": 13.6,
+     "rr": 76.5
     },
     {
-     "tn": 13.6,
+     "tn": 12.8,
      "tx": 24.4,
-     "tm": 19,
-     "rr": 95.1
+     "tm": 18.6,
+     "rr": 98.3
     },
     {
-     "tn": 16,
-     "tx": 26.8,
-     "tm": 21.4,
-     "rr": 92.3
+     "tn": 15.4,
+     "tx": 26.9,
+     "tm": 21.2,
+     "rr": 94.8
     },
     {
-     "tn": 14.8,
+     "tn": 14.3,
      "tx": 25.7,
-     "tm": 20.3,
+     "tm": 20,
+     "rr": 82.1
+    },
+    {
+     "tn": 9.7,
+     "tx": 21.1,
+     "tm": 15.4,
+     "rr": 84.9
+    },
+    {
+     "tn": 3.5,
+     "tx": 13.2,
+     "tm": 8.4,
      "rr": 87
     },
     {
-     "tn": 10.5,
-     "tx": 21.3,
-     "tm": 15.9,
-     "rr": 86.8
-    },
-    {
-     "tn": 4.5,
-     "tx": 13.4,
-     "tm": 9,
-     "rr": 89.2
-    },
-    {
-     "tn": -1.5,
-     "tx": 5.9,
-     "tm": 2.2,
-     "rr": 70.4
-    },
-    {
-     "tn": -8.5,
-     "tx": -1.5,
-     "tm": -5,
-     "rr": 72.4
-    }
-   ],
-   "tnWarm": 16,
-   "warmMonth": "juil.",
-   "txWarm": 26.8,
-   "tnCold": -13.6,
-   "coldMonth": "janv.",
-   "monthsTn12": 3,
-   "monthsTn18": 0,
-   "gddSummerDaily": 1315,
-   "gddYearDaily": 1319,
-   "gddSummerMonthly": 1244,
-   "frostDays": 147.4,
-   "lastSpringFrost": "30 avr.",
-   "firstAutumnFrost": "9 oct.",
-   "frostFreeDays": 162,
-   "yearsWithoutSpringFrost": 0,
-   "rrYear": 931,
-   "rrWarmHalf": 522,
-   "dryMonths": 0,
-   "distanceKm": 4,
-   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station OTTAWA CDA (Climate ID 6105976) à 4 km, 29 années complètes 1991-2020",
-   "note": "OTTAWA CDA (Climate ID 6105976, 3.9 km) n'a que 29 années complètes 1991-2020"
-  },
-  {
-   "name": "Québec",
-   "station": "LAUZON",
-   "id": "7024254",
-   "lat": 46.82,
-   "lon": -71.1,
-   "alt": 69,
-   "years": 20,
-   "resolution": "daily",
-   "monthly": [
-    {
-     "tn": -16.7,
-     "tx": -7,
-     "tm": -11.9,
-     "rr": 77.9
-    },
-    {
-     "tn": -15.6,
-     "tx": -5.1,
-     "tm": -10.3,
-     "rr": 78.7
+     "tn": -2.6,
+     "tx": 5.7,
+     "tm": 1.5,
+     "rr": 70.6
     },
     {
      "tn": -9.5,
-     "tx": 0.3,
-     "tm": -4.6,
-     "rr": 69.6
+     "tx": -1.8,
+     "tm": -5.7,
+     "rr": 73.3
+    }
+   ],
+   "tnWarm": 15.4,
+   "warmMonth": "juil.",
+   "txWarm": 26.9,
+   "tnCold": -14.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1264,
+   "gddYearDaily": 1268,
+   "gddSummerMonthly": 1190,
+   "frostDays": 155.3,
+   "lastSpringFrost": "2 mai",
+   "firstAutumnFrost": "9 oct.",
+   "frostFreeDays": 160,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 927,
+   "rrWarmHalf": 519,
+   "dryMonths": 0,
+   "distanceKm": 10,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station OTTAWA MACDONALD-CARTIER INT'L A (Climate ID 6106000+6106001) à 10 km, 29 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord (revue du 2026-09-22) : OTTAWA MACDONALD-CARTIER INT'L A (Climate ID 6106000+6106001, 10,4 km, 29 années complètes) est la référence ; OTTAWA CDA (Climate ID 6105976, 3,9 km, 29 années complètes) mesure 1 244 GDD mensuels / Tn juil. 16,0 °C / Tn janv. −13,6 °C contre 1 190 / 15,4 / −14,5 à l'aéroport"
+  },
+  {
+   "name": "Québec",
+   "station": "QUEBEC/JEAN LESAGE INTL",
+   "id": "701S001",
+   "lat": 46.8,
+   "lon": -71.38,
+   "alt": 60,
+   "years": 25,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -16.3,
+     "tx": -6.7,
+     "tm": -11.5,
+     "rr": 80.4
     },
     {
-     "tn": -1.9,
-     "tx": 7.8,
-     "tm": 3,
-     "rr": 97.1
+     "tn": -15.2,
+     "tx": -4.6,
+     "tm": -9.9,
+     "rr": 68.1
     },
     {
-     "tn": 5.3,
-     "tx": 17.1,
-     "tm": 11.2,
-     "rr": 97
+     "tn": -9.2,
+     "tx": 0.6,
+     "tm": -4.3,
+     "rr": 77.5
+    },
+    {
+     "tn": -1.2,
+     "tx": 8.4,
+     "tm": 3.6,
+     "rr": 96.3
+    },
+    {
+     "tn": 5.7,
+     "tx": 17.4,
+     "tm": 11.5,
+     "rr": 88.3
     },
     {
      "tn": 10.7,
      "tx": 22.3,
      "tm": 16.5,
-     "rr": 122.5
+     "rr": 119.1
     },
     {
-     "tn": 13.7,
-     "tx": 24.9,
-     "tm": 19.3,
-     "rr": 121.6
+     "tn": 13.9,
+     "tx": 25.1,
+     "tm": 19.5,
+     "rr": 113.8
     },
     {
-     "tn": 12.7,
-     "tx": 23.8,
-     "tm": 18.3,
-     "rr": 116.2
+     "tn": 12.8,
+     "tx": 24,
+     "tm": 18.5,
+     "rr": 109.8
     },
     {
-     "tn": 8.2,
-     "tx": 19,
-     "tm": 13.6,
-     "rr": 118.4
+     "tn": 8.4,
+     "tx": 19.4,
+     "tm": 13.9,
+     "rr": 110.8
     },
     {
-     "tn": 2.4,
-     "tx": 11.1,
-     "tm": 6.7,
-     "rr": 119.4
+     "tn": 2.5,
+     "tx": 11.4,
+     "tm": 7,
+     "rr": 118.8
     },
     {
      "tn": -3.6,
      "tx": 3.9,
      "tm": 0.1,
-     "rr": 86.4
+     "rr": 90
     },
     {
-     "tn": -11.1,
-     "tx": -3.3,
+     "tn": -11.2,
+     "tx": -3.2,
      "tm": -7.2,
-     "rr": 98.5
+     "rr": 97.1
     }
    ],
-   "tnWarm": 13.7,
+   "tnWarm": 13.9,
    "warmMonth": "juil.",
-   "txWarm": 24.9,
-   "tnCold": -16.7,
+   "txWarm": 25.1,
+   "tnCold": -16.3,
    "coldMonth": "janv.",
    "monthsTn12": 2,
    "monthsTn18": 0,
-   "gddSummerDaily": 935,
-   "gddYearDaily": 936,
-   "gddSummerMonthly": 886,
-   "frostDays": 179.5,
-   "lastSpringFrost": "18 mai",
-   "firstAutumnFrost": "27 sept.",
-   "frostFreeDays": 132,
+   "gddSummerDaily": 971,
+   "gddYearDaily": 972,
+   "gddSummerMonthly": 918,
+   "frostDays": 169.1,
+   "lastSpringFrost": "9 mai",
+   "firstAutumnFrost": "6 oct.",
+   "frostFreeDays": 150,
    "yearsWithoutSpringFrost": 0,
-   "rrYear": 1139,
-   "rrWarmHalf": 673,
+   "rrYear": 1163,
+   "rrWarmHalf": 638,
    "dryMonths": 0,
-   "distanceKm": 9,
-   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station LAUZON (Climate ID 7024254) à 9 km, 20 années complètes 1991-2020",
-   "note": "BEAUPORT (Climate ID 7010565, 3.3 km) n'a que 9 années complètes 1991-2020 ; LAUZON (Climate ID 7024254, 8.8 km) n'a que 20 années complètes 1991-2020"
+   "distanceKm": 13,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station QUEBEC/JEAN LESAGE INTL (Climate ID 701S001) à 13 km, 25 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord (revue du 2026-09-22) : QUEBEC/JEAN LESAGE INTL (Climate ID 701S001, station de l'aéroport sans « A » dans son nom, 12,7 km, 25 années complètes 1996-2020) est la référence ; LAUZON (Climate ID 7024254, 8,8 km, 20 années complètes) mesure 886 GDD mensuels / Tn juil. 13,7 °C / Tn janv. −16,7 °C ; QUEBEC/JEAN LESAGE INTL A (7016294+7016293) n'a que 7 années complètes ; BEAUPORT 7010565 (3.3 km) : 9"
   },
   {
    "name": "Halifax",
@@ -2104,108 +2104,108 @@
   },
   {
    "name": "Saguenay",
-   "station": "JONQUIERE",
-   "id": "7063370",
-   "lat": 48.43,
-   "lon": -71.14,
-   "alt": 135.62,
-   "years": 23,
+   "station": "BAGOTVILLE A",
+   "id": "7060400",
+   "lat": 48.33,
+   "lon": -71,
+   "alt": 159.1,
+   "years": 29,
    "resolution": "daily",
    "monthly": [
     {
-     "tn": -19.4,
-     "tx": -9.4,
-     "tm": -14.4,
-     "rr": 56.7
+     "tn": -20.4,
+     "tx": -9.7,
+     "tm": -15.1,
+     "rr": 57.4
     },
     {
-     "tn": -17.7,
-     "tx": -6.9,
-     "tm": -12.4,
-     "rr": 48.3
+     "tn": -18.6,
+     "tx": -7.4,
+     "tm": -13,
+     "rr": 48.4
     },
     {
-     "tn": -11.4,
+     "tn": -11.8,
      "tx": -0.7,
-     "tm": -6,
-     "rr": 58
+     "tm": -6.3,
+     "rr": 57.5
     },
     {
-     "tn": -2.7,
-     "tx": 7.5,
-     "tm": 2.4,
-     "rr": 67.5
+     "tn": -3.2,
+     "tx": 7.4,
+     "tm": 2.1,
+     "rr": 61.4
     },
     {
-     "tn": 4.2,
-     "tx": 16.5,
-     "tm": 10.4,
-     "rr": 75.3
+     "tn": 3.7,
+     "tx": 16.6,
+     "tm": 10.2,
+     "rr": 77.6
     },
     {
-     "tn": 9.9,
-     "tx": 22.1,
+     "tn": 9.6,
+     "tx": 22.3,
      "tm": 16,
-     "rr": 83.5
+     "rr": 89.1
     },
     {
-     "tn": 13.1,
-     "tx": 24.2,
+     "tn": 12.9,
+     "tx": 24.5,
      "tm": 18.7,
-     "rr": 107.4
+     "rr": 111.9
     },
     {
      "tn": 11.8,
-     "tx": 23,
-     "tm": 17.4,
-     "rr": 97.6
+     "tx": 23.4,
+     "tm": 17.6,
+     "rr": 99.9
     },
     {
-     "tn": 7.3,
-     "tx": 18,
-     "tm": 12.7,
-     "rr": 105.3
+     "tn": 6.9,
+     "tx": 18.2,
+     "tm": 12.6,
+     "rr": 102.4
     },
     {
-     "tn": 2.1,
-     "tx": 10.2,
-     "tm": 6.1,
-     "rr": 89.2
+     "tn": 1.4,
+     "tx": 9.9,
+     "tm": 5.7,
+     "rr": 91.5
     },
     {
-     "tn": -4.6,
-     "tx": 2.4,
-     "tm": -1.1,
-     "rr": 71.5
+     "tn": -5.4,
+     "tx": 2.3,
+     "tm": -1.5,
+     "rr": 66.9
     },
     {
-     "tn": -13.3,
-     "tx": -5.2,
-     "tm": -9.3,
-     "rr": 72
+     "tn": -13.8,
+     "tx": -5.1,
+     "tm": -9.5,
+     "rr": 64.4
     }
    ],
-   "tnWarm": 13.1,
+   "tnWarm": 12.9,
    "warmMonth": "juil.",
-   "txWarm": 24.2,
-   "tnCold": -19.4,
+   "txWarm": 24.5,
+   "tnCold": -20.4,
    "coldMonth": "janv.",
    "monthsTn12": 1,
    "monthsTn18": 0,
-   "gddSummerDaily": 828,
-   "gddYearDaily": 830,
-   "gddSummerMonthly": 773,
-   "frostDays": 176.3,
+   "gddSummerDaily": 860,
+   "gddYearDaily": 862,
+   "gddSummerMonthly": 769,
+   "frostDays": 187.4,
    "lastSpringFrost": "21 mai",
-   "firstAutumnFrost": "2 oct.",
-   "frostFreeDays": 134,
+   "firstAutumnFrost": "27 sept.",
+   "frostFreeDays": 129,
    "yearsWithoutSpringFrost": 0,
-   "rrYear": 883,
-   "rrWarmHalf": 537,
+   "rrYear": 928,
+   "rrWarmHalf": 542,
    "dryMonths": 0,
-   "distanceKm": 6,
-   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station JONQUIERE (Climate ID 7063370) à 6 km, 23 années complètes 1991-2020",
-   "note": "JONQUIERE (Climate ID 7063370, 5.7 km) n'a que 23 années complètes 1991-2020"
+   "distanceKm": 11,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station BAGOTVILLE A (Climate ID 7060400) à 11 km, 29 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord (revue du 2026-09-22) : BAGOTVILLE A (Climate ID 7060400, 10,8 km, 29 années complètes) est la référence ; JONQUIERE (Climate ID 7063370, 5,7 km, 23 années complètes) mesure 773 GDD mensuels / Tn juil. 13,1 °C / Tn janv. −19,4 °C contre 769 / 12,9 / −20,4 à l'aéroport"
   },
   {
    "name": "Rimouski",
@@ -2529,108 +2529,108 @@
   },
   {
    "name": "Kitchener",
-   "station": "ROSEVILLE",
-   "id": "6147188",
-   "lat": 43.35,
-   "lon": -80.47,
-   "alt": 328,
-   "years": 25,
+   "station": "WATERLOO WELLINGTON A",
+   "id": "6149387+6149388+6144239",
+   "lat": 43.45,
+   "lon": -80.38,
+   "alt": 317,
+   "years": 30,
    "resolution": "daily",
    "monthly": [
     {
-     "tn": -9.8,
-     "tx": -2.5,
-     "tm": -6.1,
-     "rr": 75.1
+     "tn": -10.3,
+     "tx": -2.3,
+     "tm": -6.3,
+     "rr": 60.8
     },
     {
-     "tn": -9.4,
+     "tn": -10.3,
      "tx": -1.3,
-     "tm": -5.4,
-     "rr": 58.5
+     "tm": -5.9,
+     "rr": 44.4
     },
     {
-     "tn": -5,
-     "tx": 3.9,
-     "tm": -0.5,
-     "rr": 59.5
+     "tn": -5.7,
+     "tx": 4,
+     "tm": -0.9,
+     "rr": 54.7
     },
     {
-     "tn": 1,
-     "tx": 11.5,
-     "tm": 6.3,
-     "rr": 85.1
+     "tn": 0.1,
+     "tx": 11.6,
+     "tm": 5.9,
+     "rr": 78
     },
     {
-     "tn": 7.2,
-     "tx": 19.1,
-     "tm": 13.2,
-     "rr": 78.7
+     "tn": 6.2,
+     "tx": 18.9,
+     "tm": 12.6,
+     "rr": 77.3
     },
     {
-     "tn": 13,
+     "tn": 11.5,
      "tx": 24.1,
-     "tm": 18.6,
-     "rr": 81.9
+     "tm": 17.8,
+     "rr": 73.5
     },
     {
-     "tn": 14.8,
-     "tx": 26.3,
-     "tm": 20.6,
-     "rr": 97.6
+     "tn": 13.7,
+     "tx": 26.6,
+     "tm": 20.2,
+     "rr": 93.4
     },
     {
-     "tn": 13.8,
-     "tx": 25.3,
-     "tm": 19.6,
-     "rr": 79.6
+     "tn": 12.7,
+     "tx": 25.5,
+     "tm": 19.1,
+     "rr": 69.1
     },
     {
-     "tn": 9.9,
-     "tx": 21.4,
-     "tm": 15.7,
-     "rr": 82.8
+     "tn": 8.7,
+     "tx": 21.6,
+     "tm": 15.2,
+     "rr": 78.9
     },
     {
-     "tn": 4.6,
+     "tn": 3.3,
      "tx": 14,
-     "tm": 9.3,
-     "rr": 86.7
+     "tm": 8.7,
+     "rr": 72.2
     },
     {
-     "tn": -0.8,
-     "tx": 6.6,
-     "tm": 2.9,
-     "rr": 79.1
+     "tn": -1.6,
+     "tx": 6.8,
+     "tm": 2.6,
+     "rr": 71.2
     },
     {
-     "tn": -5.8,
-     "tx": 0.6,
-     "tm": -2.6,
-     "rr": 68.9
+     "tn": -6.3,
+     "tx": 0.7,
+     "tm": -2.8,
+     "rr": 58
     }
    ],
-   "tnWarm": 14.8,
+   "tnWarm": 13.7,
    "warmMonth": "juil.",
-   "txWarm": 26.3,
-   "tnCold": -9.8,
-   "coldMonth": "janv.",
-   "monthsTn12": 3,
+   "txWarm": 26.6,
+   "tnCold": -10.3,
+   "coldMonth": "févr.",
+   "monthsTn12": 2,
    "monthsTn18": 0,
-   "gddSummerDaily": 1198,
-   "gddYearDaily": 1207,
-   "gddSummerMonthly": 1153,
-   "frostDays": 145.6,
-   "lastSpringFrost": "10 mai",
-   "firstAutumnFrost": "9 oct.",
-   "frostFreeDays": 152,
+   "gddSummerDaily": 1143,
+   "gddYearDaily": 1150,
+   "gddSummerMonthly": 1069,
+   "frostDays": 155.4,
+   "lastSpringFrost": "9 mai",
+   "firstAutumnFrost": "5 oct.",
+   "frostFreeDays": 149,
    "yearsWithoutSpringFrost": 0,
-   "rrYear": 883,
-   "rrWarmHalf": 506,
+   "rrYear": 815,
+   "rrWarmHalf": 470,
    "dryMonths": 0,
-   "distanceKm": 9,
-   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station ROSEVILLE (Climate ID 6147188) à 9 km, 25 années complètes 1991-2020",
-   "note": "ROSEVILLE (Climate ID 6147188, 9 km) n'a que 25 années complètes 1991-2020"
+   "distanceKm": 11,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station WATERLOO WELLINGTON A (Climate ID 6149387+6149388+6144239) à 11 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord (revue du 2026-09-22) : WATERLOO WELLINGTON A (Climate ID 6149387+6149388+6144239, 10,9 km, 30 années complètes) est la référence ; ROSEVILLE (Climate ID 6147188, 9 km, 25 années complètes) mesure 1 153 GDD mensuels / Tn juil. 14,8 °C / Tn janv. −9,8 °C contre 1 069 / 13,7 / −10,3 à l'aéroport"
   },
   {
    "name": "Windsor (ON)",
@@ -2949,108 +2949,108 @@
   },
   {
    "name": "Prince George",
-   "station": "PRINCE GEORGE STP",
-   "id": "1096468",
-   "lat": 53.88,
-   "lon": -122.77,
-   "alt": 579,
+   "station": "PRINCE GEORGE A",
+   "id": "1096450+1096439",
+   "lat": 53.89,
+   "lon": -122.68,
+   "alt": 691.3,
    "years": 26,
    "resolution": "daily",
    "monthly": [
     {
-     "tn": -10.4,
-     "tx": -2.6,
-     "tm": -6.5,
-     "rr": 58.6
+     "tn": -11.7,
+     "tx": -3.9,
+     "tm": -7.8,
+     "rr": 45.5
     },
     {
-     "tn": -8.4,
-     "tx": 0.8,
-     "tm": -3.8,
-     "rr": 36.3
+     "tn": -9.9,
+     "tx": -0.6,
+     "tm": -5.3,
+     "rr": 25.9
     },
     {
-     "tn": -5,
-     "tx": 6.2,
-     "tm": 0.6,
-     "rr": 32.2
+     "tn": -6.2,
+     "tx": 4.8,
+     "tm": -0.7,
+     "rr": 28
     },
     {
-     "tn": -0.6,
-     "tx": 12.1,
-     "tm": 5.8,
-     "rr": 36
+     "tn": -1.3,
+     "tx": 11.1,
+     "tm": 4.9,
+     "rr": 36.2
     },
     {
-     "tn": 4.4,
-     "tx": 18,
-     "tm": 11.2,
-     "rr": 46.6
+     "tn": 3.3,
+     "tx": 17.2,
+     "tm": 10.3,
+     "rr": 42.7
     },
     {
-     "tn": 8.4,
-     "tx": 21.2,
-     "tm": 14.8,
+     "tn": 7.2,
+     "tx": 20.2,
+     "tm": 13.7,
+     "rr": 64.4
+    },
+    {
+     "tn": 9.1,
+     "tx": 22.5,
+     "tm": 15.8,
+     "rr": 65.3
+    },
+    {
+     "tn": 7.9,
+     "tx": 22.1,
+     "tm": 15,
+     "rr": 48.4
+    },
+    {
+     "tn": 3.9,
+     "tx": 16.9,
+     "tm": 10.4,
+     "rr": 55.9
+    },
+    {
+     "tn": -0.7,
+     "tx": 9.2,
+     "tm": 4.2,
      "rr": 64.8
     },
     {
-     "tn": 10.4,
-     "tx": 23.5,
-     "tm": 16.9,
-     "rr": 60.8
+     "tn": -5.5,
+     "tx": 1.3,
+     "tm": -2.1,
+     "rr": 53.2
     },
     {
-     "tn": 9.5,
-     "tx": 23,
-     "tm": 16.2,
-     "rr": 46.9
-    },
-    {
-     "tn": 5.6,
-     "tx": 17.5,
-     "tm": 11.6,
-     "rr": 55.5
-    },
-    {
-     "tn": 0.8,
-     "tx": 10,
-     "tm": 5.3,
-     "rr": 62.7
-    },
-    {
-     "tn": -4,
-     "tx": 2.6,
-     "tm": -0.7,
-     "rr": 54.1
-    },
-    {
-     "tn": -8.7,
-     "tx": -1.7,
-     "tm": -5.2,
-     "rr": 48.7
+     "tn": -10.2,
+     "tx": -2.9,
+     "tm": -6.6,
+     "rr": 35.5
     }
    ],
-   "tnWarm": 10.4,
+   "tnWarm": 9.1,
    "warmMonth": "juil.",
-   "txWarm": 23.5,
-   "tnCold": -10.4,
+   "txWarm": 22.5,
+   "tnCold": -11.7,
    "coldMonth": "janv.",
    "monthsTn12": 0,
    "monthsTn18": 0,
-   "gddSummerDaily": 671,
-   "gddYearDaily": 671,
-   "gddSummerMonthly": 637,
-   "frostDays": 170.2,
-   "lastSpringFrost": "15 mai",
-   "firstAutumnFrost": "22 sept.",
-   "frostFreeDays": 130,
+   "gddSummerDaily": 560,
+   "gddYearDaily": 560,
+   "gddSummerMonthly": 468,
+   "frostDays": 182.8,
+   "lastSpringFrost": "25 mai",
+   "firstAutumnFrost": "10 sept.",
+   "frostFreeDays": 107,
    "yearsWithoutSpringFrost": 0,
-   "rrYear": 581,
-   "rrWarmHalf": 311,
-   "dryMonths": 0,
-   "distanceKm": 4,
-   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station PRINCE GEORGE STP (Climate ID 1096468) à 4 km, 26 années complètes 1991-2020",
-   "note": "PRINCE GEORGE STP (Climate ID 1096468, 4.2 km) n'a que 26 années complètes 1991-2020"
+   "rrYear": 567,
+   "rrWarmHalf": 313,
+   "dryMonths": 2,
+   "distanceKm": 6,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station PRINCE GEORGE A (Climate ID 1096450+1096439) à 6 km, 26 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord (revue du 2026-09-22) : PRINCE GEORGE A (Climate ID 1096450+1096439, 5,6 km, 691 m, 26 années complètes) est la référence ; PRINCE GEORGE STP (Climate ID 1096468, 4,2 km, 579 m, 26 années complètes) mesure 637 GDD mensuels / Tn juil. 10,4 °C / Tn janv. −10,4 °C contre 468 / 9,1 / −11,7 à l'aéroport"
   },
   {
    "name": "Lethbridge",

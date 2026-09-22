@@ -21,7 +21,8 @@ export const FIRST_YEAR = 1991, LAST_YEAR = 2020;
 export const ELEMENTS = ['TMIN', 'TMAX', 'TAVG', 'PRCP'] as const;
 export type Element = (typeof ELEMENTS)[number];
 
-export type GhcnStation = { id: string; lat: number; lon: number; alt: number | null; state: string; name: string };
+/** `wmo` : identifiant OMM (colonnes 81-85), vide pour la plupart des stations coopératives. */
+export type GhcnStation = { id: string; lat: number; lon: number; alt: number | null; state: string; name: string; wmo: string };
 export type Span = { first: number; last: number };
 /** Périodes d'inventaire d'une station, par élément retenu (TMIN, TMAX, TAVG, PRCP). */
 export type Inventory = Map<string, Partial<Record<Element, Span>>>;
@@ -38,7 +39,7 @@ export function parseStations(text: string): GhcnStation[] {
     const lat = num(l.slice(12, 20)), lon = num(l.slice(21, 30));
     if (lat == null || lon == null) continue;
     const elev = num(l.slice(31, 37));
-    out.push({ id: l.slice(0, 11), lat, lon, alt: elev == null || elev <= -999 ? null : elev, state: l.slice(38, 40).trim(), name: l.slice(41, 71).trim() });
+    out.push({ id: l.slice(0, 11), lat, lon, alt: elev == null || elev <= -999 ? null : elev, state: l.slice(38, 40).trim(), name: l.slice(41, 71).trim(), wmo: l.slice(80, 85).trim() });
   }
   return out;
 }
@@ -68,29 +69,39 @@ export function inventoryYears(e: Partial<Record<Element, Span>> | undefined): n
 }
 
 /**
- * Une station d'aéroport ou de base aérienne, d'après son nom GHCN (AP, INTL — ou INT, nom tronqué à
- * 30 caractères —, FLD, AIRFIELD, AFB, NAS, AAF, MCAS, ASOS, AIR TERMINAL, JETPORT). Les stations de
- * première classe au nom nu (« BUFFALO », « DULUTH » : l'aéroport) ne sont pas reconnues : la règle
- * aéroport se vérifie alors à la main (stationId de la liste, note).
+ * Station d'aéroport (ou de première classe, synoptique) : référence de la ville quand elle est à ≤ 15 km
+ * — cohérence avec les boîtes Wikipédia des autres villes du CSV, valeur conservatrice hors du centre.
+ * Reconnue (1) à son nom (AP, INTL — ou INT, nom tronqué à 30 caractères —, FLD, AIRFIELD, RGNL, MUNI,
+ * AFB, NAS, AAF, MCAS, ASOS, AIR TERMINAL, JETPORT), (2) au préfixe d'identifiant `USW` (stations de
+ * première classe du réseau américain, presque toutes des aéroports ASOS : « BUFFALO », « DULUTH »,
+ * « DENVER-STAPLETON »), (3) hors des États-Unis, à un identifiant OMM non vide (station synoptique,
+ * le plus souvent l'aéroport). Un nom seul suffit (chaîne) pour les tests de nom. `airportTier` :
+ * 1 = aéroport par le nom, 2 = première classe / OMM au nom nu (peut être un poste de centre-ville :
+ * Central Park, Camp Mabry — d'où le rang 2, derrière un vrai aéroport), 0 = autre station.
  */
-export const isAirport = (name: string): boolean => /(^|[\s\-/])(AP|ARPT|AIRPORT|AIRPT|AIRFIELD|AIRPARK|INTL?|FLD|FIELD|AFB|NAS|AAF|MCAS|ASOS|AIR TERMINAL|JETPORT)($|[\s\-/])/.test(name);
+export function airportTier(st: GhcnStation | string): 0 | 1 | 2 {
+  const name = typeof st === 'string' ? st : st.name;
+  if (/(^|[\s\-/])(AP|ARPT|AIRPORT|AIRPT|AIRFIELD|AIRPARK|INTL?|FLD|FIELD|RGNL|MUNI|AFB|NAS|AAF|MCAS|ASOS|AIR TERMINAL|JETPORT)($|[\s\-/])/.test(name)) return 1;
+  if (typeof st === 'string') return 0;
+  return st.id.startsWith('USW') || (!st.id.startsWith('US') && st.wmo !== '') ? 2 : 0;
+}
+export const isAirport = (st: GhcnStation | string): boolean => airportTier(st) > 0;
 
 /**
  * Stations candidates pour une ville, les meilleures d'abord : à ≤ 30 km, altitude connue, TMIN et TMAX
- * couvrant ensemble ≥ 20 années de 1991-2020 selon l'inventaire ; classées par distance pénalisée de
- * l'écart d'altitude (1 km par 10 m, comme le DWD et l'ECCC) ; quatre au plus, plus la meilleure
- * station d'aéroport à ≤ 15 km si aucune n'y figure (règle aéroport). La complétude réelle se vérifie
- * sur les données (années à ≥ 330 jours de TN et de TM), pas sur l'inventaire.
+ * couvrant ensemble ≥ 20 années de 1991-2020 selon l'inventaire, classées par distance pénalisée de
+ * l'écart d'altitude (1 km par 10 m, comme le DWD et l'ECCC). **Aéroport d'abord** : les stations
+ * d'aéroport à ≤ `airportKm` (15 km) viennent en tête — celles reconnues au nom avant celles reconnues
+ * au seul préfixe USW / identifiant OMM, chaque rang dans son ordre de score —, puis les quatre
+ * meilleures autres stations : la pénalité d'altitude ne fait jamais passer une station coopérative
+ * devant un aéroport à ≤ 15 km. La complétude réelle se vérifie sur les données (années à ≥ 330 jours
+ * de TN et de TM), pas sur l'inventaire.
  */
 export function pickCandidates(city: GhcnCity, stations: GhcnStation[], inventory: Inventory, { maxKm = 30, minYears = 20, airportKm = 15 }: { maxKm?: number; minYears?: number; airportKm?: number } = {}): GhcnStation[] {
   const score = (s: GhcnStation): number => km(city, s) + Math.abs((s.alt ?? city.alt) - city.alt) / 10;
   const near = stations.filter((s) => s.alt != null && inventoryYears(inventory.get(s.id)) >= minYears && km(city, s) <= maxKm).sort((a, b) => score(a) - score(b));
-  const top = near.slice(0, 4);
-  if (!top.some((s) => isAirport(s.name) && km(city, s) <= airportKm)) {
-    const ap = near.find((s) => isAirport(s.name) && km(city, s) <= airportKm);
-    if (ap && !top.includes(ap)) top.push(ap);
-  }
-  return top;
+  const airports = near.filter((s) => isAirport(s) && km(city, s) <= airportKm).sort((a, b) => airportTier(a) - airportTier(b) || score(a) - score(b));
+  return [...airports, ...near.filter((s) => !airports.includes(s)).slice(0, 4)];
 }
 
 /** URL du CSV compressé « period of record » d'une station. */

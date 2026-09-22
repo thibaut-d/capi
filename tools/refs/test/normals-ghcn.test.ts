@@ -16,16 +16,18 @@ function synthetic(st: GhcnStation, years: number, { warm = 0, from = 1991 }: { 
   }
   return { id: st.id, name: st.name, lat: st.lat, lon: st.lon, alt: st.alt ?? 0, days };
 }
-const st = (id: string, name: string, lat: number, lon: number): GhcnStation => ({ id, name, lat, lon, alt: 100, state: 'XX' });
+const st = (id: string, name: string, lat: number, lon: number): GhcnStation => ({ id, name, lat, lon, alt: 100, state: 'XX', wmo: '' });
 const city = { name: 'Ville', lat: 45, lon: -90, alt: 100 };
 const urban = st('USC00000001', 'VILLE CENTRE', 45.01, -90.01);        // 1,4 km
-const urban2 = st('USC00000002', 'VILLE PARC', 45.03, -90.03);         // 4 km
+const urban2 = st('USC00000002', 'VILLE PARC', 45.03, -90.03);         // 4,1 km
 const airport = st('USW00000003', 'VILLE INTL AP', 45.08, -90.05);     // 9,7 km
 const farUrban = st('USC00000004', 'VILLE LOIN', 45.2, -90.1);         // 23 km
+const bare = st('USW00000006', 'VILLE', 45.1, -90.02);                 // 11,2 km, aéroport au nom nu (préfixe USW)
 const loader = (data: Record<string, StationDays | null>): { load: Loader; calls: string[] } => {
   const calls: string[] = [];
   return { calls, load: (s) => { calls.push(s.id); return data[s.id] ?? null; } };
 };
+// Les candidates sont données dans l'ordre de pickCandidates() : aéroports à ≤ 15 km d'abord.
 
 describe('selectStation', () => {
   it('première candidate complète retenue, sans note', () => {
@@ -51,44 +53,41 @@ describe('selectStation', () => {
     expect(sel.reason).toBe('aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (VILLE CENTRE (USC00000001, 1.4 km) : 5 a ; VILLE PARC (USC00000002, 4.1 km) : échec)');
     expect(selectStation(city, [], load).reason).toMatch(/selon l'inventaire/);
   });
-  it('règle aéroport : station urbaine et aéroport à ≤ 15 km complets, écart > 100 GDD mensuels -> aéroport, note avec les valeurs du centre', () => {
-    const { load, calls } = loader({ [urban.id]: synthetic(urban, 30, { warm: 1.5 }), [airport.id]: synthetic(airport, 28) });
-    const sel = selectStation(city, [urban, urban2, airport], load);
-    expect(calls).toEqual([urban.id, airport.id]);   // urban2 jamais chargée : la première était complète
+  it('règle aéroport-d’abord : l’aéroport complet à ≤ 15 km est la référence, les stations plus proches ne sont pas essayées et sont nommées', () => {
+    const { load, calls } = loader({ [airport.id]: synthetic(airport, 28), [urban.id]: synthetic(urban, 30, { warm: 1.5 }) });
+    const sel = selectStation(city, [airport, urban, urban2], load);
+    expect(calls).toEqual([airport.id]);
     expect(sel.picked?.station.id).toBe(airport.id);
     expect(sel.picked?.n.years).toBe(28);
-    expect(sel.note).toMatch(/^règle aéroport : VILLE CENTRE \(USC00000001, 1\.4 km, 30 années complètes\) mesure (\d+) GDD mensuels contre (\d+) à l'aéroport VILLE INTL AP \(USW00000003, 9\.7 km, 28 années complètes\) — îlot de chaleur urbain, l'aéroport est retenu \(écart > 100 GDD\) ; centre : Tn mois chaud 21\.5 °C, Tn mois froid -8\.0 °C$/);
-    const [, a, b] = /mesure (\d+) GDD mensuels contre (\d+)/.exec(sel.note!)!;
-    expect(+a! - +b!).toBeGreaterThan(100);
+    expect(sel.note).toBe("règle aéroport-d'abord : VILLE INTL AP (aéroport, 9.7 km, 28 années complètes) est la référence devant VILLE CENTRE (USC00000001, 1.4 km), VILLE PARC (USC00000002, 4.1 km), plus proches mais non essayées");
   });
-  it('règle aéroport non appliquée si l’écart est ≤ 100 GDD, si l’aéroport est incomplet, ou hors 15 km', () => {
-    const close = loader({ [urban.id]: synthetic(urban, 30, { warm: 0.3 }), [airport.id]: synthetic(airport, 28) });
-    const a = selectStation(city, [urban, airport], close.load);
-    expect(a.picked?.station.id).toBe(urban.id);
-    expect(a.note).toMatch(/^règle aéroport non appliquée : VILLE INTL AP \(USW00000003, 9\.7 km, 28 années complètes\) mesure \d+ GDD mensuels contre \d+ \(écart \d+ ≤ 100\)$/);
-    const short = loader({ [urban.id]: synthetic(urban, 30, { warm: 3 }), [airport.id]: synthetic(airport, 10) });
-    const b = selectStation(city, [urban, airport], short.load);
-    expect(b.picked?.station.id).toBe(urban.id);
-    expect(b.note).toBe("VILLE INTL AP (USW00000003, 9.7 km) n'a que 10 années complètes 1991-2020");
-    const far = loader({ [farUrban.id]: synthetic(farUrban, 30, { warm: 3 }), [airport.id]: synthetic(airport, 28) });
-    const c = selectStation(city, [farUrban, airport], far.load);
-    expect(c.picked?.station.id).toBe(farUrban.id);
-    expect(far.calls).toEqual([farUrban.id]);
-    expect(c.note).toBeUndefined();
+  it('aéroport incomplet -> la station complète la plus proche, l’aéroport écarté dans la note', () => {
+    const { load, calls } = loader({ [airport.id]: synthetic(airport, 10), [urban.id]: synthetic(urban, 30) });
+    const sel = selectStation(city, [airport, urban, urban2], load);
+    expect(calls).toEqual([airport.id, urban.id]);
+    expect(sel.picked?.station.id).toBe(urban.id);
+    expect(sel.note).toBe("VILLE INTL AP (USW00000003, 9.7 km) n'a que 10 années complètes 1991-2020");
   });
-  it('règle aéroport : un premier aéroport incomplet ne masque pas le suivant', () => {
-    const afb = st('USW00000005', 'VILLE AFB', 45.05, -90.08);   // 8,4 km
-    const { load, calls } = loader({ [urban.id]: synthetic(urban, 30, { warm: 3 }), [afb.id]: synthetic(afb, 2), [airport.id]: synthetic(airport, 28) });
-    const sel = selectStation(city, [urban, afb, airport], load);
-    expect(calls).toEqual([urban.id, afb.id, airport.id]);
-    expect(sel.picked?.station.id).toBe(airport.id);
-    expect(sel.note).toMatch(/^VILLE AFB \(USW00000005, 8\.4 km\) n'a que 2 années complètes 1991-2020 ; règle aéroport : VILLE CENTRE/);
-  });
-  it('un aéroport retenu d’emblée ne déclenche rien', () => {
-    const { load, calls } = loader({ [airport.id]: synthetic(airport, 30), [urban.id]: synthetic(urban, 30, { warm: 3 }) });
-    const sel = selectStation(city, [airport, urban], load);
-    expect(sel.picked?.station.id).toBe(airport.id);
+  it('Pittsburgh : aéroport à 11 km devant une station urbaine à 16 km (hors rayon aéroport, jamais essayée)', () => {
+    const { load, calls } = loader({ [airport.id]: synthetic(airport, 22), [farUrban.id]: synthetic(farUrban, 30) });
+    const sel = selectStation(city, [airport, farUrban], load);
     expect(calls).toEqual([airport.id]);
+    expect(sel.picked?.station.id).toBe(airport.id);
+    expect(sel.note).toBeUndefined();   // aucune station plus proche écartée
+  });
+  it('Duluth : aéroport au nom nu reconnu par le préfixe USW, devant la COOP plus proche', () => {
+    const { load, calls } = loader({ [bare.id]: synthetic(bare, 30), [urban2.id]: synthetic(urban2, 23) });
+    const sel = selectStation(city, [bare, urban2], load);
+    expect(calls).toEqual([bare.id]);
+    expect(sel.picked?.station.id).toBe(bare.id);
+    expect(sel.note).toBe("règle aéroport-d'abord : VILLE (aéroport, 11.2 km, 30 années complètes) est la référence devant VILLE PARC (USC00000002, 4.1 km), plus proche mais non essayée");
+  });
+  it('un aéroport à plus de 15 km est une station comme une autre (pas de note aéroport)', () => {
+    const farAp = st('USW00000007', 'VILLE RGNL AP', 45.2, -90.2);   // 27 km
+    const { load } = loader({ [farAp.id]: synthetic(farAp, 30), [urban.id]: synthetic(urban, 5) });
+    const sel = selectStation(city, [urban, farAp], load);
+    expect(sel.picked?.station.id).toBe(farAp.id);
+    expect(sel.note).toBe("VILLE CENTRE (USC00000001, 1.4 km) n'a que 5 années complètes 1991-2020");
   });
 });
 
