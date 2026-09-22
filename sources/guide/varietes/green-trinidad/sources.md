@@ -3,7 +3,13 @@
 **Green Trinidad** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 3,000 SHU · 1,000 to 5,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Green Trinidad**, habanero d'assaisonnement de Sea Spring Seeds : *C. chinense* **doux** (~3 000 SHU ; 1 000–5 000 chez South Devon) aux fruits ovales de ~7,5 cm qui restent vert → **vert olive jaunâtre** à maturité, aromatiques ; plant touffu moyen à soutenir, pot de 7,5–10 L. Ne pas confondre avec le « Green Trinidad Scorpion » superhot de Hippy Seed.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Green Trinidad Habanero](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/green-trinidad-habanero-seed/) — Sea Spring Seeds (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Sea Spring Farm)**
+  · Pages : « Identité », « Le fruit », « Force », « Petit pot »
+  · Ce qu'on y prend : *C. chinense* ; ~3 000 SHU ; « from a normal green to a yellowish olive green as they ripen » ; ovales ~7,5 cm ; « both mild and aromatic » ; touffu, moyen, à soutenir ; pots de 7,5–10 L.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Green Trinidad](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/green-trinidad-habanero-seed/) — Sea Spring Seeds, Royaume-Uni, fiche semence
@@ -16,5 +22,5 @@ Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 3,000 SH
   · Ce qu'on y prend : prix 4.00 · espèce annoncée *C. chinense* · « 1,000 to 5,000 SHU » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

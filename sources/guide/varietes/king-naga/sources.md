@@ -3,7 +3,17 @@
 **King Naga** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs). Formes vendues : peach.
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 800.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : hybride F1.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **King Naga**, Naga rouge donné pour bangladais, dont le Black Naga est la version chocolat (Refining Fire Chiles) : *C. chinense* aux fruits « cloqués et noueux » vert → rouge profond, fruité un peu fumé, 700 000–800 000 SHU selon SeedWise (> 1 000 000 chez Red Dragon — dispersion) ; plant haut et productif. Forme Peach vendue par Diavolo Piccante. Obtenteur inconnu.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [King Naga Chilli Seeds](https://www.reddragonseeds.co.uk/shop/king-naga-chilli-seeds/) — Red Dragon Seeds (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Red Dragon Seeds)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : chinense ; « often exceeding 1,000,000 Scoville Heat Units » ; « gnarly, blistered pods » vert → rouge profond ; « fruity, slightly smoky undertone » ; plants hauts, productifs.
+- [Black Naga Seeds — Refining Fire Chiles](https://www.seedwise.com/listing/375/black-naga) — Refining Fire Chiles (États-Unis) sur SeedWise, fiche de la forme chocolat (niveau D, lue le 2026-09-22 pour `black-naga`)
+  · Droits : **inspiration seule (© 2026 Handlebar Enterprises)**
+  · Pages : « Variétés proches », « Force »
+  · Ce qu'on y prend : « the Chocolate version of the King Naga » ; origine supposée bangladaise ; 700 000–800 000 SHU pour le King Naga ; retours possibles au King Naga rouge.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Semi King Naga](https://diavolopiccante.it/semi-peperoncino/260-semi-king-naga.html) — DiavoloPiccante, Italie, fiche semence
@@ -20,5 +30,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 800.000 
   · Ce qu'on y prend : prix 3.99 GBP (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
