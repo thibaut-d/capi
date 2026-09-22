@@ -228,8 +228,8 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    lignées 2 447 → 2 214, `check-variety-ids` vert. **Restent à décider (pas fusionnés) :** sweet-pimientos
    (→ piquillo, sans dossier), mexibell (auto-référence), navaho / navajo-l-heritage-authentique-du-sud
    (choisir un slug `navajo`), le groupe elephant-ear / elephants-ear / elephants-ear-red-038 →
-   elefantore-peber-slonovo-uvo (à renommer `slonovo-uvo` d'abord), 7-pot-congo-sr-gigantic /
-   7-pot-gigantic-congo-sr (alerte du script).
+   elefantore-peber-slonovo-uvo (à renommer `slonovo-uvo` d'abord) ; 7-pot-gigantic-congo-sr fusionné
+   dans 7-pot-congo-sr-gigantic (2 producteurs, spécialité).
    - *Doublons et faux identifiants* — méthode et liste d'origine (règle MERGE + alias + suppression du
      dossier) dans les messages de commit « Rares, lot 20 » à « lot 46 » et, pour chaque fusion, dans
      la section « Fusionné depuis » de la canonique ; les plus nombreux : préfixes de Bjarne's
