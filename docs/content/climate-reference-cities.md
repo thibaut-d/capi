@@ -2808,3 +2808,78 @@ modifiées (écarts sous les seuils), 12 hors rayon.
 | Ljubljana | SI | LJUBLJANA BEZIGRAD (SIM00014015, 299 m, 2 km, 29 a) | **1586** | 1542 | E2 × H1 | 16 (juil.) | -1.7 | 73.3 | 3 avr. → 5 nov. (217 j) | 1480 / 16 | Tempéré de plaine |
 | Košice | SK | KOSICE (LOE00116344, 230 m, 6 km, 30 a) | **1383** | 1291 | E2 × H1 | 14.8 (juil.) | -4.8 | 107.1 | 18 avr. → 19 oct. (184 j) | 1290 / 14.8 | Tempéré de plaine |
 | Tachkent | UZ | TASHKENT (UZM00038457, 477 m, 4 km, 23 a) | **2570** | 2587 | E1 × H1 | 20 (juil.) | -1.3 | 57.4 | 22 mars → 8 nov. (231 j) | 2555 / 20.1 | Subtropical humide et méditerranéen intérieur |
+
+### Lot 3 — Asie et Moyen-Orient : 34 villes couvertes sur 228 (2026-09-22)
+
+39 codes (CN → TL), 200 fichiers téléchargés (cache 813), **0 échec** ; GeoNames trouve les 228 villes.
+
+**Couverture : 34 sur 228 — la Chine seule (33/44, réseau CMA `CHM`, séries 1991-2020 à 22-23 années
+complètes) et Tel Aviv (Bet Dagan).** Tout le reste est à 0 : Japon 0/27 (les 27 stations JMA `JA0` — Tokyo,
+Osaka, Sapporo, Kyoto, Nagoya, Fukuoka… — n'ont aucune année complète de TMIN/TMAX ; Naha 10), Inde 0/35
+(Safdarjung 1 a, Santacruz, Dum Dum, Minambakkam, Begumpet 0 ; 10 villes sans station à l'inventaire), Corée
+0/12 (Seoul City, Busan 0), Taïwan et Hong Kong (rien à l'inventaire), Indonésie 0/12, Thaïlande 0/10 (Bangkok
+Metropolis, Don Muang, Chiang Mai 0), Vietnam, Philippines (Science Garden 10 a), Malaisie, Singapour
+(Changi 0), Birmanie, Cambodge, Laos, Bangladesh, Sri Lanka, Népal (Kathmandu Airport 10 a), Bhoutan,
+Pakistan 0/10 (Lahore City, Chaklala 0), Afghanistan, Iran 0/8 (Mehrabad 5 a), Irak, Arabie saoudite 0/4
+(Riyadh Obs. 8 a), Émirats (Dubai Intl 0), Oman, Qatar, Koweït (6 a), Bahreïn, Yémen, Jordanie, Liban,
+Syrie, Maldives, Mongolie, Brunei, Timor. Sur les 194 villes sans station, 56 n'ont rien à l'inventaire et
+**118 ont une station essayée avec ≥ 20 années complètes de TAVG** (Japon 26, Inde 22, Thaïlande 9, Iran 8,
+Indonésie 8, Corée 6…) : les séries synoptiques SYNOP/GSOD du filet ont la moyenne mais pas les extrêmes
+quotidiens. Villes chinoises sans station : Chengdu, Xi'an, Lanzhou, Ningbo, Shenzhen, Baotou, Jilin, Handan
+(rien à l'inventaire), Qingdao 13 a, Korla 1 a, Wenzhou (Ruian 13 a). 19 des 34 villes ont 22 années
+complètes, aucune 30 (les séries CMA de GHCN démarrent en 1991 avec des trous) ; distance médiane 9 km ; 5
+au-delà de 15 km (Shanghai 20, Canton 26, Wuhan 21, Nanning 23, Nankin 18 — JSON seulement).
+
+**Règle aéroport-d'abord** : aucun cas (une seule candidate par ville, la station synoptique CMA reconnue au
+rang 2 par son identifiant OMM). Aucune note.
+
+**Zones : aucune ne change.** Confirmées sur mesure : Pékin, Tianjin, Weifang, Taiyuan, Shijiazhuang (10),
+Harbin, Shenyang, Changchun, Hohhot, Tongliao, Ürümqi, Yinchuan (7), Shanghai, Wuhan, Zhengzhou, Changsha,
+Hangzhou, Nankin, Jinan, Nanchang, Hefei, Zunyi, Guiyang (2), Canton, Haikou, Chongqing, Nanning, Xiamen,
+Fuzhou, Guilin (12), Xining (6), Tel Aviv (1). Placements gardés : **Kunming** (E1 × H1 mesuré : 2 082 GDD,
+Tn janvier 4,0 °C — la règle dirait 2 ; zone 14 par placement documenté), **Lhassa** (E3 × H2 inchangé mais
+la grille donnerait 6 Moyenne montagne à 3 650 m, zone 9 gardée par cases inchangées — placement à revoir).
+Les GDD mesurés dépassent les pages de +60 à +200 dans tout le sud de la Chine (Guiyang +198, Fuzhou +153,
+Nanning +150, Jinan +144, Zunyi +135, Haikou et Kunming +131, Changsha +128, Xiamen +126, Xining +123,
+Wuhan +116, Chongqing +107) — sans changer de case ; Tianjin Tn janvier −6,5 → −7,5, Jinan −4,6 → −3,8 ;
+Tel Aviv à Bet Dagan (9 km dans les terres) Tn janvier 7,9 contre 9,6 en ville.
+
+**Cellules du CSV** : 20 lignes, 290 cellules (`cities.json` : 20 villes) ; 9 villes couvertes non modifiées,
+5 hors rayon.
+
+| Ville | Pays | Station GHCN (ID, alt., distance, années complètes) | GDD quotidien | GDD mensuel | Cases | Tn mois chaud | Tn mois froid | Gel (j/an) | Dernière → première gelée (sans gel) | CSV avant (GDD / Tn chaud) | Zone |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Canton | CN | GUANGZHOU (CHM00059287, 71 m, 26 km, 22 a) | **3694** | 3693 | E1 × H0 | 25.8 (juil.) | 10.4 | 0 | — → 23 déc. (— j) | 3539 / 25.8 | Subtropical chaud à hiver doux (hors rayon) |
+| Changchun | CN | CHANGCHUN (CHM00054161, 238 m, 9 km, 22 a) | **1635** | 1545 | E2 × H2 | 19.5 (juil.) | -18.8 | 161.7 | 22 avr. → 10 oct. (171 j) | 1532 / 19.7 | Continental à été chaud et court |
+| Changsha | CN | CHANGSHA (CHM00057687, 68 m, 11 km, 23 a) | **3092** | 3095 | E1 × H1 | 25.9 (juil.) | 2.6 | 12.1 | 9 févr. → 13 déc. (307 j) | 2969 / 26 | Subtropical humide et méditerranéen intérieur |
+| Chongqing | CN | CHONGQING (CHM00057516, 416 m, 9 km, 22 a) | **3105** | 3113 | E1 × H0 | 25.2 (juil.) | 6 | 0.1 | 24 janv. → 27 déc. (337 j) | 3008 / 25.4 | Subtropical chaud à hiver doux |
+| Fuzhou | CN | FUZHOU (CHM00058847, 14 m, 3 km, 22 a) | **3403** | 3409 | E1 × H0 | 25.9 (juil.) | 8.5 | 0.1 | 1 janv. → 26 déc. (359 j) | 3256 / 26 | Subtropical chaud à hiver doux |
+| Guilin | CN | GUILIN (CHM00057957, 174 m, 6 km, 22 a) | **3282** | 3280 | E1 × H0 | 25 (juil.) | 5.7 | 1.5 | 23 janv. → 23 déc. (334 j) | 3188 / 25.2 | Subtropical chaud à hiver doux |
+| Guiyang | CN | GUIYANG (CHM00057816, 1223 m, 2 km, 22 a) | **2273** | 2261 | E1 × H1 | 20.3 (juil.) | 1.9 | 19.4 | 25 févr. → 14 déc. (292 j) | 2063 / 20.2 | Subtropical humide et méditerranéen intérieur |
+| Haikou | CN | HAIKOU (CHM00059758, 24 m, 11 km, 22 a) | **3897** | 3899 | E1 × H0 | 25.8 (juil.) | 15.8 | 0 | — → — (— j) | 3764 / 25.9 | Subtropical chaud à hiver doux |
+| Hangzhou | CN | HANGZHOU (CHM00058457, 43 m, 7 km, 22 a) | **3017** | 3019 | E1 × H1 | 25.5 (juil.) | 2 | 19.3 | 17 févr. → 11 déc. (297 j) | 2933 / 25.6 | Subtropical humide et méditerranéen intérieur |
+| Harbin | CN | HARBIN (CHM00050953, 143 m, 9 km, 23 a) | **1537** | 1476 | E2 × H2 | 19.1 (juil.) | -22.6 | 171 | 24 avr. → 8 oct. (167 j) | 1480 / 19.3 | Continental à été chaud et court |
+| Hefei | CN | HEFEI (CHM00058321, 36 m, 5 km, 22 a) | **2912** | 2903 | E1 × H1 | 25.3 (juil.) | -0.4 | 35.4 | 28 févr. → 4 déc. (279 j) | 2835 / 25.4 | Subtropical humide et méditerranéen intérieur |
+| Hohhot | CN | HOHHOT (CHM00053463, 1065 m, 3 km, 22 a) | **1583** | 1491 | E2 × H2 | 17.4 (juil.) | -15.5 | 161.1 | 20 avr. → 10 oct. (172 j) | 1477 / 17.4 | Continental à été chaud et court |
+| Jinan | CN | JINAN (CHM00054823, 169 m, 9 km, 23 a) | **2712** | 2706 | E1 × H1 | 23.5 (juil.) | -3.8 | 75 | 17 mars → 15 nov. (242 j) | 2561 / 23.3 | Subtropical humide et méditerranéen intérieur |
+| Kunming | CN | KUNMING (CHM00056778, 1892 m, 4 km, 22 a) | **2079** | 2081 | E1 × H1 | 17.6 (juil.) | 4 | 2.1 | 25 janv. → 22 déc. (330 j) | 1951 / 17.6 | Tropical d'altitude ⚠ |
+| Lhassa | CN | LHASA (CHM00055591, 3650 m, 4 km, 23 a) | **994** | 941 | E3 × H2 | 11.5 (juil.) | -7.2 | 141.6 | 15 avr. → 24 oct. (192 j) | 964 / 11.7 | Subarctique et subpolaire ⚠ |
+| Nanchang | CN | NANCHANG (CHM00058606, 50 m, 11 km, 23 a) | **3203** | 3207 | E1 × H1 | 26.3 (juil.) | 3.3 | 9 | 6 févr. → 18 déc. (316 j) | 3140 / 26.4 | Subtropical humide et méditerranéen intérieur |
+| Nankin | CN | NANJING (CHM00058238, 15 m, 18 km, 22 a) | **2843** | 2839 | E1 × H1 | 25 (juil.) | -0.4 | 42.2 | 9 mars → 29 nov. (265 j) | 2777 / 25.1 | Subtropical humide et méditerranéen intérieur (hors rayon) |
+| Nanning | CN | NANNING (CHM00059431, 126 m, 23 km, 22 a) | **3610** | 3609 | E1 × H0 | 25.2 (juil.) | 9.8 | 0.2 | 7 janv. → 23 déc. (350 j) | 3456 / 25.2 | Subtropical chaud à hiver doux (hors rayon) |
+| Pékin | CN | BEIJING (CHM00054511, 55 m, 10 km, 22 a) | **2453** | 2440 | E1 × H2 | 22.8 (juil.) | -7.1 | 111.8 | 22 mars → 8 nov. (231 j) | 2396 / 22.6 | Continental à été chaud |
+| Shanghai | CN | SHANGHAI (CHM00058362, 4 m, 20 km, 23 a) | **2895** | 2891 | E1 × H1 | 25.8 (juil.) | 2 | 19.7 | 22 févr. → 13 déc. (293 j) | 2909 / 26.2 | Subtropical humide et méditerranéen intérieur (hors rayon) |
+| Shenyang | CN | SHENYANG (CHM00054342, 43 m, 10 km, 23 a) | **1868** | 1769 | E2 × H2 | 20.5 (juil.) | -17.4 | 151.7 | 15 avr. → 15 oct. (183 j) | 1761 / 20.6 | Continental à été chaud et court |
+| Shijiazhuang | CN | SHIJIAZHUANG (CHM00053698, 81 m, 5 km, 23 a) | **2656** | 2660 | E1 × H2 | 23.4 (juil.) | -5.3 | 93.6 | 13 mars → 14 nov. (246 j) | 2598 / 23.5 | Continental à été chaud |
+| Taiyuan | CN | TAIYUAN (CHM00053772, 779 m, 10 km, 22 a) | **1937** | 1899 | E1 × H2 | 19 (juil.) | -10.6 | 136 | 12 avr. → 20 oct. (191 j) | 1837 / 19.1 | Continental à été chaud |
+| Tianjin | CN | TIANJIN (CHM00054527, 5 m, 5 km, 23 a) | **2484** | 2507 | E1 × H2 | 23 (juil.) | -7.5 | 110 | 21 mars → 9 nov. (232 j) | 2458 / 23.6 | Continental à été chaud |
+| Tongliao | CN | TONGLIAO (CHM00054135, 180 m, 1 km, 23 a) | **1768** | 1678 | E2 × H2 | 19.7 (juil.) | -17.7 | 162.6 | 20 avr. → 13 oct. (177 j) | 1676 / 19.9 | Continental à été chaud et court |
+| Ürümqi | CN | WU LU MU QI (CHM00051463, 947 m, 4 km, 23 a) | **1875** | 1767 | E2 × H2 | 19.2 (juil.) | -16 | 146.1 | 14 avr. → 20 oct. (189 j) | 1699 / 19.3 | Continental à été chaud et court |
+| Weifang | CN | WEIFANG (CHM00054843, 22 m, 10 km, 23 a) | **2336** | 2331 | E1 × H2 | 22.4 (juil.) | -6.9 | 111.7 | 7 avr. → 8 nov. (215 j) | 2312 / 22.5 | Continental à été chaud |
+| Wuhan | CN | WUHAN (CHM00057494, 34 m, 21 km, 22 a) | **3100** | 3094 | E1 × H1 | 26.3 (juil.) | 0.9 | 21.7 | 17 févr. → 12 déc. (298 j) | 2978 / 26.2 | Subtropical humide et méditerranéen intérieur (hors rayon) |
+| Xiamen | CN | XIAMEN (CHM00059134, 18 m, 0 km, 22 a) | **3364** | 3370 | E1 × H0 | 25.5 (juil.) | 10.3 | 0 | — → — (— j) | 3246 / 25.6 | Subtropical chaud à hiver doux |
+| Xining | CN | XINING (CHM00052866, 2296 m, 1 km, 23 a) | **908** | 863 | E3 × H2 | 11.4 (juil.) | -14.6 | 172.2 | 28 avr. → 10 oct. (166 j) | 742 / 11.6 | Moyenne montagne |
+| Yinchuan | CN | YINCHUAN (CHM00053614, 1112 m, 6 km, 23 a) | **1838** | 1786 | E2 × H2 | 18.5 (juil.) | -12.4 | 141.6 | 15 avr. → 18 oct. (187 j) | 1766 / 18.6 | Continental à été chaud et court |
+| Zhengzhou | CN | ZHENGZHOU (CHM00057083, 111 m, 5 km, 22 a) | **2671** | 2673 | E1 × H1 | 23.5 (juil.) | -3.4 | 73.9 | 15 mars → 18 nov. (248 j) | 2684 / 23.8 | Subtropical humide et méditerranéen intérieur |
+| Zunyi | CN | ZUNYI (CHM00057713, 845 m, 3 km, 22 a) | **2521** | 2519 | E1 × H1 | 21.9 (juil.) | 2.7 | 8.2 | 4 févr. → 18 déc. (317 j) | 2387 / 22 | Subtropical humide et méditerranéen intérieur |
+| Tel Aviv | IL | BET DAGAN (ISE00105694, 30 m, 9 km, 26 a) | **3009** | 3051 | E1 × H0 | 23 (août) | 7.9 | 0.2 | 28 janv. → — (— j) | 3053 / 23.7 | Méditerranéen littoral |
