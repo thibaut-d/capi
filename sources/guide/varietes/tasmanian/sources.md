@@ -3,7 +3,17 @@
 **Tasmanian** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes). Formes vendues : black.
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Tasmanian Black** (= `tazmanian`, ChiliLovers) : *C. annuum* type jalapeño à fruits vert → aubergine/noir → rouge foncé rayé de noir, goût fumé-poivré (flocons, poudre), force 5 (Bjarne's) ; pollinisation libre, « souvent rattaché à la Tasmanie/Australie dans les descriptions » sans preuve ; obtenteur inconnu. **À fusionner** (une fiche, graphie « Tasmanian »).
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Tasmanian Black - Capsicum annuum](https://www.barney.dk/products/tasmanian-black-chilli) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « En lækker jalapeno agtig chilli der modner fra grøn til auberginefarvet til mørkerød med sorte striber. Har en god røget smag. styrke 5 » — même lignée que `tazmanian`.
+- [Tazmanian Black](https://chililovers.nu/produkt/tazmanian-black-2/) — ChiliLovers.nu (Suède), fiche semence (niveau D, lue pour `tazmanian`)
+  · Droits : **inspiration seule (© ChiliLovers.nu)**
+  · Pages : « Histoire »
+  · Ce qu'on y prend : « Sortnamnet förekommer både som Tasmanian Black och Tazmanian Black (…) Den kopplas ofta till Tasmanien/Australien i beskrivningar, och odlas som en open pollinated-typ ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Tasmanian Black - C. annuum](https://www.barney.dk/products/tasmanian-black-chilli) — Bjarne's frø og planter, Danemark, fiche semence
@@ -12,5 +22,5 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
   · Ce qu'on y prend : prix 19.00 · espèce annoncée *C. annuum* · forme « black » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
