@@ -3,7 +3,17 @@
 **Maldivian Heart** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 200,000-400,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Habanero des Maldives (*C. chinense*) : fruits vert clair → rouge vif, sucrés-fruités, 100 000–350 000 SHU (200 000–400 000 chez un vendeur), plant touffu de 70–80 cm en pot ; a donné les formes Maldivian Lemon (jaune-orange) et Maldivian White. Hippy Seed vend la lignée sous « Maldivian Pepper » ; « Heart » désigne la forme en cœur des fruits chez les vendeurs européens.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Maldivian Pepper](https://thehippyseedcompany.com/product/maldivian-pepper/) — The Hippy Seed Company (Australie), fiche semence (niveau D)
+  · Droits : **inspiration seule (© The Hippy Seed Company 2017–2024)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « hails from the Maldives Islands » ; *C. chinense* ; 100 000–350 000 SHU ; vert clair → rouge ; « sweet and fruity », habanero ; 70–80 cm en pot, plus en pleine terre.
+- [Maldivian White Chili Pepper](https://wikipepper.org/pepper/maldivian-white) — WikiPepper, fiche compilée sur la forme blanche (niveau E) — **d'après l'extrait de recherche, page non ouverte**
+  · Droits : **inspiration seule**
+  · Pages : « Formes »
+  · Ce qu'on y prend : Maldivian Heart donné comme lignée mère des formes Lemon (jaune-orange) et White.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Maldivian Heart Chilli Seeds](https://www.reddragonseeds.co.uk/shop/maldivian-heart-chilli-seeds/) — Red Dragon Seeds, Royaume-Uni, fiche semence
@@ -20,5 +30,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 200,000-
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 200,000-400,000 Scoville » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

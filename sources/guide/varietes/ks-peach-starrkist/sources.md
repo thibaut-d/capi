@@ -3,7 +3,17 @@
 **KS Peach Starrkist** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 50,000-350,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Croisement MOA Scotch Bonnet (mère) × Bahamian Goat (père) de Khang Starr (Texas), phénotype cousin du KS Lemon StarrBurst et du Scarlet Rose : *C. chinense* en bonnet rond pêche-orange à parois assez épaisses, arôme fruité-citronné, goût sucré-fruité tirant vers le Bahamian Goat, chaleur niveau habanero (50 000–350 000 SHU chez les vendeurs) ; très prolifique, vigoureux ; donné pour stable et à pollinisation ouverte (la fiche Pepper Info portait sur une F3–F4 de l'obtenteur).
+
+## Sources indépendantes (lues le 2026-09-22)
+- [KS Peach StarrKist pod review](https://www.pepperinfo.com/2019/07/ks-peach-starrkist-pod-review/) — Pepper Info (blog cultivateur, États-Unis), compte-rendu de dégustation (niveau E)
+  · Droits : **inspiration seule (© Pepper Info)**
+  · Pages : « Identité », « Goût », « Force », « Stabilité »
+  · Ce qu'on y prend : Khang Starr ; MOA Scotch Bonnet (mère) × Bahamian Goat (père) ; « a cousin/variant pheno of KS Lemon StarrBurst and Scarlet Rose » ; pêche-orange, « fairly thick walled » ; arôme « fruity/citrusy » ; « sweet and fruity », tirant vers le Bahamian Goat ; chaleur habanero (3/10) ; graines F3–F4 de l'obtenteur.
+- [KS Peach Starrkist Pepper Seeds](https://www.tyler-farms.com/ks-peach-starrkist-pepper-seeds/) — Tyler Farms (États-Unis), fiche semence (niveau D) — **d'après l'extrait de recherche, page non ouverte**
+  · Droits : **inspiration seule**
+  · Pages : « La plante »
+  · Ce qu'on y prend : « citrusy peach flavor and heat similar to a habanero » ; « highly prolific production with vigorous growth » ; « stable and open pollinated ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [KS Peach Starrkist](https://www.coqhot.com/shop/ks-peach-starrkist/) — CoqHot, France, fiche semence
@@ -20,5 +30,5 @@ Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 50,000-3
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 50,000-350,000 Scoville » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
