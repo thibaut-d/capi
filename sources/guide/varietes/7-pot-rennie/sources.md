@@ -3,7 +3,13 @@
 **7 Pot Rennie** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolate.
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 1,100,000 Scoville · 1 000 000 – 1 400 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : 7 Pot trinidadien découvert par un amateur nommé Rennie (ou Renny) et diffusé via l'Australie : *C. chinense* rouge type habanero ridé, fruité avec une note florale, chaleur lente et profonde ; 400 000–1 000 000 SHU (WikiPepper) ou 1 100 000 (vendeurs) — dispersion à afficher, aucune mesure. Forme chocolat aussi vendue. Hippy Seed (404) non ouvert.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [7 Pot Rennie Chili Pepper](https://wikipepper.org/pepper/7-pot-rennie) — WikiPepper (base communautaire), fiche compilée (niveau E)
+  · Droits : **inspiration seule (© 2026 WikiPepper)**
+  · Pages : « Identité », « Force »
+  · Ce qu'on y prend : Trinidad-et-Tobago, « named after discoverer Rennie » ; *C. chinense* ; 400 000–1 000 000 SHU ; rouge, type habanero à peau ridée.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [7 Pot Rennie](https://chililovers.nu/produkt/7-pot-rennie/) — ChiliLovers.nu (Heat & Smoke AB), Suède, fiche semence
@@ -20,5 +26,5 @@ Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 1,100,00
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 1,100,000 Scoville » · forme « chocolate » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

@@ -3,7 +3,13 @@
 **Aji Little Finger** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : orange, rod.
 Espèce annoncée : *C. baccatum* (3) — à confirmer. SHU annoncés : 2,000-5,000 Scoville · 5000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Petit *C. baccatum* « en doigt » d'Atlantic Pepper Seeds (Canada), formes Red et Orange : fruits courts, 5 000–15 000 SHU, bon goût ; plant très rapide, 1,5–1,8 m, des centaines de fruits, à l'aise en climat frais et en pot. Sélection de semencier récente, pas de source indépendante.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Aji Little Finger Red Pepper](https://pepperseeds.ca/index.php?route=product/product&product_id=95) — Atlantic Pepper Seeds (Canada, obtenteur présumé), fiche du semencier d'origine (niveau D)
+  · Droits : **inspiration seule (© 2026 Atlantic Pepper Seeds)**
+  · Pages : « Identité », « Force », « La plante »
+  · Ce qu'on y prend : *C. baccatum* ; « SHU 5,000-15,000 » ; « pods are small finger shaped » ; « a very fast growing pepper variety » ; 1,5–1,8 m ; « very good taste ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Aji Little Finger Rød - C. baccatum](https://www.barney.dk/products/aji-little-finger-roed-c-baccatum) — Bjarne's frø og planter, Danemark, fiche semence
@@ -24,5 +30,5 @@ Espèce annoncée : *C. baccatum* (3) — à confirmer. SHU annoncés : 2,000-5,
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. baccatum* · « 2,000-5,000 Scoville » · forme « orange » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

@@ -3,7 +3,17 @@
 **7 Pot Lava** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : yellow.
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 800,000-1,200,000 Scoville · 1,250,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Moruga Scorpion × 7 Pot Primo créé par une cultivatrice du Tennessee prénommée Judy (vers 2015) : *C. chinense* rouge (formes Chocolate, plus forte, et Yellow, plus douce et citronnée) aux fruits ridés en forme de scorpion, fruités, > 1 000 000 SHU annoncés (1 250 000–1 400 000 chez les vendeurs, sans mesure) ; plant 90–120 cm ; **hybride semi-stable** selon Scoville Republic.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [7 Pot Lava Pepper Variants](https://www.superhotchiles.com/crosses-hybrid-peppers/7-pot-lava-pepper-variants-peppers/) — Super Hot Chiles (États-Unis), page de famille (niveau E)
+  · Droits : **inspiration seule (© 2026 Super Hot Chiles)**
+  · Pages : « Identité », « Formes », « Force »
+  · Ce qu'on y prend : « first created by a Tennessee grower named Judy » ; Moruga Scorpion × 7 Pot Primo, ~2015 ; Lava Red (original, « somewhat fruity »), Lava Chocolate (plus fort, « smoky fruity »), Lava Yellow (moins fort, « citrus fruity ») ; 90–120 cm ; aspect Scorpion.
+- [7 Pot Lava Red Chilli Seeds](https://scovillerepublic.com/product/7-pot-lava-red/) — Scoville Republic (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Scoville Republic)**
+  · Pages : « Stabilité »
+  · Ce qu'on y prend : « crossing a Moruga scorpion and a 7 Pot Primo » ; rouge « resembling molten lava » ; « intense pungency with a fruity flavour profile » ; « Semi-Stable Hybrid ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [7 Pot Lava Chilli Seeds](https://www.reddragonseeds.co.uk/shop/7-pot-lava-chilli-seeds/) — Red Dragon Seeds, Royaume-Uni, fiche semence
@@ -28,5 +38,5 @@ Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 800,000-
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 1,250,000 Scoville » · population fixée (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
