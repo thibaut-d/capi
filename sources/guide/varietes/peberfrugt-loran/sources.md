@@ -3,7 +3,13 @@
 **Peberfrugt Loran** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Loran**, poivron blocky à changement de couleur violet → orange → rouge (*C. annuum*) : gros fruits carrés à parois épaisses (~190 g), doux-sucrés, plant compact productif (Bjarne's, texte formaté). Obtenteur non nommé ; identifiant à renommer `loran`.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Peber 'Loran'](https://www.barney.dk/products/peberfrugt-loran-c-annuum) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité », « Le fruit »
+  · Ce qu'on y prend : « flotte farveskift fra lilla → orange → rød. Frugterne er store, firkantede og tykvæggede med en mild, sød smag » ; « ca. 190 g » ; compact.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Peberfrugt - Loran C.Annuum](https://www.barney.dk/products/peberfrugt-loran-c-annuum) — Bjarne's frø og planter, Danemark, fiche semence
@@ -12,5 +18,5 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
   · Ce qu'on y prend : prix 15.00 · espèce annoncée *C. annuum* · population fixée (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
