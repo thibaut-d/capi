@@ -1,0 +1,404 @@
+{
+ "_about": "Villes canadiennes des normales (docs/content/climate-normals-ca.json) : `climateIds` = Climate ID ECCC du site retenu (plusieurs quand un même lieu a changé de Climate ID avec son instrumentation, aéroports passés en AWOS vers 2011-2013 : journées fusionnées), données climatiques quotidiennes d'Environnement et Changement climatique Canada (climate.weather.gc.ca, Licence du gouvernement ouvert – Canada, « Contains information licensed under the Open Government Licence – Canada »). Site le plus proche de la ville à 30 km au plus (distance orthodromique km() de src/climate/geo.ts, pénalité d'altitude 1 km par 10 m) comptant au moins 20 années complètes 1991-2020 (≥ 330 jours de TN et de TM) vérifiées sur les données téléchargées, choisi le 2026-09-22 (candidats de pickClimateIds() essayés dans l'ordre ; `note` quand un site plus proche a été écarté) ; `null` avec `reason` sinon — on ne force pas. lat/lon/alt = la ville selon GeoNames (cities15000.txt, CC BY 4.0, https://download.geonames.org/export/dump/ ; Iqaluit dans cities500.txt ; alt = colonne dem), correspondance par nom et pays CA, geonameId conservé.",
+ "_note": "33 villes sur 35 ont un site ECCC ; les Climate ID ont changé vers 2011-2013 sur la plupart des aéroports (nouveau Climate ID au même endroit), fusionnés par mergeSuccessors().",
+ "cities": [
+  {
+   "name": "Montréal",
+   "lat": 45.50884,
+   "lon": -73.58781,
+   "alt": 216,
+   "geonameId": 6077243,
+   "climateIds": [
+    "7025280",
+    "7024745"
+   ],
+   "note": "MCTAVISH (Climate ID 7025280+7024745, 1.2 km) n'a que 22 années complètes 1991-2020"
+  },
+  {
+   "name": "Toronto",
+   "lat": 43.70643,
+   "lon": -79.39864,
+   "alt": 161,
+   "geonameId": 6167865,
+   "climateIds": [
+    "615S001"
+   ],
+   "note": "TORONTO (Climate ID 6158350+6158352, 4.1 km) n'a que 12 années complètes 1991-2020 ; TORONTO NORTH YORK (Climate ID 615S001, 10 km) n'a que 25 années complètes 1991-2020"
+  },
+  {
+   "name": "Winnipeg",
+   "lat": 49.8844,
+   "lon": -97.14704,
+   "alt": 245,
+   "geonameId": 6183235,
+   "climateIds": [
+    "5023262"
+   ],
+   "note": "WINNIPEG THE FORKS (Climate ID 5023262, 1.4 km) n'a que 21 années complètes 1991-2020"
+  },
+  {
+   "name": "Whitehorse",
+   "lat": 60.71611,
+   "lon": -135.05375,
+   "alt": 630,
+   "geonameId": 6180550,
+   "climateIds": [
+    "2101300",
+    "2101303"
+   ],
+   "note": "WHITEHORSE RIVERDALE (Climate ID 2101400, 1.5 km) n'a que 13 années complètes 1991-2020 ; WHITEHORSE A (Climate ID 2101300+2101303, 1.1 km) n'a que 26 années complètes 1991-2020"
+  },
+  {
+   "name": "Vancouver",
+   "lat": 49.24966,
+   "lon": -123.11934,
+   "alt": 70,
+   "geonameId": 6173331,
+   "climateIds": [
+    "1108446"
+   ],
+   "note": "VANCOUVER OAKRIDGE (Climate ID 1108463+1108433, 2.6 km) n'a que 0 année complète 1991-2020 ; VANCOUVER HARBOUR CS (Climate ID 1108446, 5.6 km) n'a que 28 années complètes 1991-2020"
+  },
+  {
+   "name": "Victoria (BC)",
+   "lat": 48.4359,
+   "lon": -123.35155,
+   "alt": 18,
+   "geonameId": 6174041,
+   "climateIds": [
+    "1018611"
+   ],
+   "note": "VICTORIA GONZALES CS (Climate ID 1018611, 3.7 km) n'a que 24 années complètes 1991-2020"
+  },
+  {
+   "name": "Calgary",
+   "lat": 51.05011,
+   "lon": -114.08529,
+   "alt": 1042,
+   "geonameId": 5913490,
+   "climateIds": [
+    "3031093",
+    "3031092"
+   ],
+   "note": "CALGARY INT'L CS (Climate ID 3031094, 8.9 km) n'a que 19 années complètes 1991-2020 ; CALGARY INT'L A (Climate ID 3031093+3031092, 9.4 km) n'a que 28 années complètes 1991-2020"
+  },
+  {
+   "name": "Edmonton",
+   "lat": 53.55014,
+   "lon": -113.46871,
+   "alt": 610,
+   "geonameId": 5946768,
+   "climateIds": [
+    "3012209"
+   ],
+   "note": "EDMONTON BLATCHFORD (Climate ID 3012209, 4 km) n'a que 24 années complètes 1991-2020"
+  },
+  {
+   "name": "Regina",
+   "lat": 50.45008,
+   "lon": -104.6178,
+   "alt": 577,
+   "geonameId": 6119109,
+   "climateIds": [
+    "4016699"
+   ],
+   "note": "REGINA RCS (Climate ID 4016699, 4.3 km) n'a que 20 années complètes 1991-2020"
+  },
+  {
+   "name": "Saskatoon",
+   "lat": 52.13238,
+   "lon": -106.66892,
+   "alt": 484,
+   "geonameId": 6141256,
+   "climateIds": [
+    "4057120"
+   ],
+   "note": "SASKATOON WATER TP (Climate ID 4057202, 1.6 km) n'a que 16 années complètes 1991-2020 ; SASKATOON SRC (Climate ID 4057180, 5.1 km) n'a que 10 années complètes 1991-2020 ; SASKATOON DIEFENBAKER INT'L A (Climate ID 4057120, 5.4 km) n'a que 21 années complètes 1991-2020"
+  },
+  {
+   "name": "Ottawa",
+   "lat": 45.41117,
+   "lon": -75.69812,
+   "alt": 71,
+   "geonameId": 6094817,
+   "climateIds": [
+    "6105976"
+   ],
+   "note": "OTTAWA CDA (Climate ID 6105976, 3.9 km) n'a que 29 années complètes 1991-2020"
+  },
+  {
+   "name": "Québec",
+   "lat": 46.81228,
+   "lon": -71.21454,
+   "alt": 54,
+   "geonameId": 6325494,
+   "climateIds": [
+    "7024254"
+   ],
+   "note": "BEAUPORT (Climate ID 7010565, 3.3 km) n'a que 9 années complètes 1991-2020 ; LAUZON (Climate ID 7024254, 8.8 km) n'a que 20 années complètes 1991-2020"
+  },
+  {
+   "name": "Halifax",
+   "lat": 44.64269,
+   "lon": -63.57688,
+   "alt": 60,
+   "geonameId": 6324729,
+   "climateIds": [
+    "8205090",
+    "8205092"
+   ],
+   "note": "SHEARWATER A (Climate ID 8205090+8205092, 5.3 km) n'a que 28 années complètes 1991-2020"
+  },
+  {
+   "name": "St. John's",
+   "lat": 47.56494,
+   "lon": -52.70931,
+   "alt": 35,
+   "geonameId": 6324733,
+   "climateIds": [
+    "8403506",
+    "8403505"
+   ],
+   "note": "ST JOHN'S A (Climate ID 8403506+8403505, 6.8 km) n'a que 28 années complètes 1991-2020"
+  },
+  {
+   "name": "Yellowknife",
+   "lat": 62.45411,
+   "lon": -114.37248,
+   "alt": 252,
+   "geonameId": 6185377,
+   "climateIds": [
+    "2204100",
+    "2204101"
+   ],
+   "note": "YELLOWKNIFE A (Climate ID 2204100+2204101, 3.5 km) n'a que 28 années complètes 1991-2020"
+  },
+  {
+   "name": "Thunder Bay",
+   "lat": 48.38202,
+   "lon": -89.25018,
+   "alt": 188,
+   "geonameId": 6166142,
+   "climateIds": [
+    "6048264",
+    "6048260"
+   ],
+   "note": "THUNDER BAY AWOS (Climate ID 6048264+6048260, 5.3 km) n'a que 21 années complètes 1991-2020"
+  },
+  {
+   "name": "Kelowna",
+   "lat": 49.88307,
+   "lon": -119.48568,
+   "alt": 350,
+   "geonameId": 5990579,
+   "climateIds": [
+    "1123970",
+    "1123965",
+    "1123939"
+   ],
+   "note": "KELOWNA QUAILS GATE (Climate ID 1123993, 7.7 km) n'a que 8 années complètes 1991-2020 ; KELOWNA A (Climate ID 1123970+1123965+1123939, 11.4 km) n'a que 21 années complètes 1991-2020"
+  },
+  {
+   "name": "Leamington",
+   "lat": 42.05009,
+   "lon": -82.59981,
+   "alt": 188,
+   "geonameId": 6051122,
+   "climateIds": [
+    "6134190"
+   ],
+   "note": "KINGSVILLE MOE (Climate ID 6134190, 5.9 km) n'a que 20 années complètes 1991-2020"
+  },
+  {
+   "name": "Sherbrooke",
+   "lat": 45.40008,
+   "lon": -71.89908,
+   "alt": 175,
+   "geonameId": 6146143,
+   "climateIds": [
+    "7024280"
+   ],
+   "note": "LENNOXVILLE (Climate ID 7024280, 7 km) n'a que 28 années complètes 1991-2020"
+  },
+  {
+   "name": "Trois-Rivières",
+   "lat": 46.34515,
+   "lon": -72.5477,
+   "alt": 16,
+   "geonameId": 6169141,
+   "climateIds": [
+    "7018562"
+   ],
+   "note": "TROIS-RIVIERES (Climate ID 7018562, 2.2 km) n'a que 24 années complètes 1991-2020"
+  },
+  {
+   "name": "Saguenay",
+   "lat": 48.41675,
+   "lon": -71.06573,
+   "alt": 84,
+   "geonameId": 6137270,
+   "climateIds": [
+    "7063370"
+   ],
+   "note": "JONQUIERE (Climate ID 7063370, 5.7 km) n'a que 23 années complètes 1991-2020"
+  },
+  {
+   "name": "Rimouski",
+   "lat": 48.44879,
+   "lon": -68.52396,
+   "alt": 23,
+   "geonameId": 6354895,
+   "climateIds": [
+    "7056480"
+   ],
+   "note": "RIMOUSKI (Climate ID 7056480, 0.3 km) n'a que 21 années complètes 1991-2020"
+  },
+  {
+   "name": "Moncton",
+   "lat": 46.09454,
+   "lon": -64.7965,
+   "alt": 30,
+   "geonameId": 6076211,
+   "climateIds": [
+    "8103200",
+    "8103201"
+   ],
+   "note": "MONCTON (Climate ID 8103100, 0.8 km) n'a que 18 années complètes 1991-2020 ; MONCTON A (Climate ID 8103200+8103201, 9.1 km) n'a que 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Iqaluit",
+   "lat": 63.74697,
+   "lon": -68.51727,
+   "alt": 14,
+   "geonameId": 5983720,
+   "climateIds": [
+    "2402590",
+    "2402591"
+   ],
+   "note": "IQALUIT UA (Climate ID 2402594, 1.2 km) n'a que 9 années complètes 1991-2020 ; IQALUIT A (Climate ID 2402590+2402591, 1.6 km) n'a que 23 années complètes 1991-2020"
+  },
+  {
+   "name": "London (ON)",
+   "lat": 42.98339,
+   "lon": -81.23304,
+   "alt": 252,
+   "geonameId": 6058560,
+   "climateIds": null,
+   "reason": "aucun site à moins de 30 km avec 20 années complètes 1991-2020 (LONDON INT'L AIRPORT 8.5 km : 11 a ; DORCHESTER 16.6 km : 0 a ; ST THOMAS WPCP 23.8 km : 16 a)"
+  },
+  {
+   "name": "Kitchener",
+   "lat": 43.42537,
+   "lon": -80.5112,
+   "alt": 336,
+   "geonameId": 5992996,
+   "climateIds": [
+    "6147188"
+   ],
+   "note": "ROSEVILLE (Climate ID 6147188, 9 km) n'a que 25 années complètes 1991-2020"
+  },
+  {
+   "name": "Windsor (ON)",
+   "lat": 42.30008,
+   "lon": -83.01654,
+   "alt": 190,
+   "geonameId": 6182962,
+   "climateIds": [
+    "6139525",
+    "6139527",
+    "6139530"
+   ],
+   "note": "WINDSOR A (Climate ID 6139525+6139527+6139530, 5.2 km) n'a que 29 années complètes 1991-2020"
+  },
+  {
+   "name": "Sudbury",
+   "lat": 46.49,
+   "lon": -80.99001,
+   "alt": 266,
+   "geonameId": 5964700,
+   "climateIds": [
+    "6068150",
+    "6068153"
+   ],
+   "note": "SUDBURY A (Climate ID 6068150+6068153, 21.3 km) n'a que 28 années complètes 1991-2020"
+  },
+  {
+   "name": "Kamloops",
+   "lat": 50.66648,
+   "lon": -120.3192,
+   "alt": 414,
+   "geonameId": 5989045,
+   "climateIds": [
+    "1163780",
+    "1163781"
+   ],
+   "note": "KAMLOOPS A (Climate ID 1163780+1163781, 9.9 km) n'a que 29 années complètes 1991-2020"
+  },
+  {
+   "name": "Prince George",
+   "lat": 53.9166,
+   "lon": -122.75301,
+   "alt": 578,
+   "geonameId": 6113365,
+   "climateIds": [
+    "1096468"
+   ],
+   "note": "PRINCE GEORGE STP (Climate ID 1096468, 4.2 km) n'a que 26 années complètes 1991-2020"
+  },
+  {
+   "name": "Lethbridge",
+   "lat": 49.69999,
+   "lon": -112.81856,
+   "alt": 907,
+   "geonameId": 6053154,
+   "climateIds": [
+    "3033890"
+   ],
+   "note": "LETHBRIDGE CDA (Climate ID 3033890, 3.5 km) n'a que 22 années complètes 1991-2020"
+  },
+  {
+   "name": "Fredericton",
+   "lat": 45.94541,
+   "lon": -66.66558,
+   "alt": 110,
+   "geonameId": 5957776,
+   "climateIds": null,
+   "reason": "aucun site à moins de 30 km avec 20 années complètes 1991-2020 (FREDERICTON AQUATIC CENTRE C/S 2 km : 11 a ; FREDERICTON CDA CS 5.1 km : 18 a ; MACTAQUAC PROV PARK 18.1 km : 14 a ; FREDERICTON A 13.4 km : 19 a)"
+  },
+  {
+   "name": "Charlottetown",
+   "lat": 46.23459,
+   "lon": -63.1256,
+   "alt": 14,
+   "geonameId": 5920288,
+   "climateIds": [
+    "8300300",
+    "8300301"
+   ],
+   "note": "CHARLOTTETOWN A (Climate ID 8300300+8300301, 6.2 km) n'a que 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Saint John (NB)",
+   "lat": 45.27076,
+   "lon": -66.05616,
+   "alt": 30,
+   "geonameId": 6138517,
+   "climateIds": [
+    "8104900",
+    "8104901"
+   ],
+   "note": "SAINT JOHN A (Climate ID 8104900+8104901, 14.1 km) n'a que 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Hamilton (Ontario)",
+   "lat": 43.25011,
+   "lon": -79.84963,
+   "alt": 95,
+   "geonameId": 5969782,
+   "climateIds": [
+    "6153301"
+   ],
+   "note": "HAMILTON RBG CS (Climate ID 6153301, 6.6 km) n'a que 20 années complètes 1991-2020"
+  }
+ ]
+}

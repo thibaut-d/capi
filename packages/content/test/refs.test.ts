@@ -37,6 +37,19 @@ describe('refs/climate', () => {
     for (const c of found) expect(c).toMatchObject({ resolution: 'monthly', gddSummerDaily: null, lastSpringFrost: null, frostFreeDays: null });
     for (const c of uk.cities) if ('missing' in c) expect(typeof c.reason).toBe('string');
   });
+  it('valide les normales canadiennes (quotidien : GDD quotidien, dates de gelées et jours sans gel présents ; villes sans site avec leur raison)', () => {
+    const ca = climateNormalsSchema.parse(load('../refs/climate/ca.json'));
+    expect(ca.cities).toHaveLength(normalsCount('ca'));
+    const found = ca.cities.filter((c) => !('missing' in c));
+    expect(found.length).toBeGreaterThan(0);
+    for (const c of found) {
+      expect(c).toMatchObject({ resolution: 'daily' });
+      expect(c.gddSummerDaily).not.toBeNull();
+      expect(c.frostFreeDays).not.toBeNull();
+      expect(c.years).toBeGreaterThanOrEqual(20);
+    }
+    for (const c of ca.cities) if ('missing' in c) expect(typeof c.reason).toBe('string');
+  });
 });
 
 // Incohérences connues des données (à vider au fil des corrections) : aucune au 2026-09-22.

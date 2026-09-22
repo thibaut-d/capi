@@ -1,7 +1,7 @@
-// Génère docs/content/climate-normals-{fr,de,uk}.json depuis les listes tools/refs/data/normals-cities-*.json.
-// Entrée en ligne de commande : normals-main.ts (`pnpm normals:fr|normals:de|normals:uk`) ; ce module n'a
-// aucun effet de bord à l'import (runFr/runDe/runUk sont appelables depuis un autre outil).
-// Usage : tsx src/climate/normals-main.ts fr|de|uk [--list] [--out chemin] [--dept 06,75]
+// Génère docs/content/climate-normals-{fr,de,uk,ca}.json depuis les listes tools/refs/data/normals-cities-*.json.
+// Entrée en ligne de commande : normals-main.ts (`pnpm normals:fr|normals:de|normals:uk|normals:ca`) ; ce module
+// n'a aucun effet de bord à l'import (runFr/runDe/runUk/runCa sont appelables depuis un autre outil).
+// Usage : tsx src/climate/normals-main.ts fr|de|uk|ca [--list] [--out chemin] [--dept 06,75]
 //   fr : Météo-France, un CSV par département (cache tmp-mf/, 10-250 Mo chacun, un seul en mémoire) ;
 //        --list affiche par département les stations avec ≥ 25 ans de TN au lieu d'écrire ;
 //        --dept restreint aux départements donnés (preuve d'équivalence, jamais pour écrire dans docs/).
@@ -9,6 +9,9 @@
 //   uk : Met Office « historic station data », un fichier texte mensuel par station (cache tmp-uk/) ;
 //        la station est fixée par la liste (≤ 30 km, choisie hors ligne) ; --list affiche station,
 //        distance et années complètes sans écrire.
+//   ca : ECCC, un CSV par (Station ID, année) (cache tmp-eccc/<climateId>/, ≈ 30 fichiers par site, requêtes
+//        séquentielles) ; le site est fixé par la liste (Climate ID, ou plusieurs pour un site renommé) ;
+//        --list affiche les candidats de l'inventaire (≤ 30 km, ≥ 20 années DLY) sans rien télécharger.
 //   --out : écrire ailleurs que dans docs/content (comparaison avant remplacement).
 // Réseau et gros fichiers : jamais dans les tests ni en CI — cette CLI se lance à la main, puis
 // `pnpm build:refs` recopie les sorties dans packages/content/refs/climate.
@@ -22,6 +25,7 @@ import { normalsFromMonthly } from './normals-monthly';
 import { fetchDept, keepFor, listStations, parseDept, pickStation } from './sources/meteofrance';
 import { fetchCatalogue, fetchStation, pickCandidates } from './sources/dwd';
 import { fetchStation as fetchMetOffice } from './sources/metoffice';
+import { fetchInventory, groupFor, loadClimateId, pickClimateIds, stationYears } from './sources/eccc';
 
 const ROOT = new URL('../../../../', import.meta.url);
 const DATA = new URL('../../data/', import.meta.url);
@@ -30,13 +34,17 @@ const DOCS = new URL('docs/content/', ROOT);
 const frCitiesSchema = z.object({ _about: z.string(), _note: z.string().optional(), cities: z.array(z.object({ name: z.string(), dept: z.string(), station: z.string(), note: z.string().optional() })) });
 const deCitiesSchema = z.object({ _about: z.string(), _note: z.string().optional(), cities: z.array(z.object({ name: z.string(), station: z.string(), lat: z.number(), lon: z.number(), alt: z.number(), geonameId: z.number().optional(), note: z.string().optional() })) });
 const ukCitiesSchema = z.object({ _about: z.string(), _note: z.string().optional(), cities: z.array(z.object({ name: z.string(), station: z.string().nullable(), reason: z.string().optional(), lat: z.number(), lon: z.number(), alt: z.number(), geonameId: z.number().optional(), note: z.string().optional() })) });
+const caCitiesSchema = z.object({ _about: z.string(), _note: z.string().optional(), cities: z.array(z.object({ name: z.string(), climateIds: z.array(z.string()).min(1).nullable(), reason: z.string().optional(), lat: z.number(), lon: z.number(), alt: z.number(), geonameId: z.number().optional(), note: z.string().optional() })) });
 /** Années complètes exigées d'une station mensuelle (les stations quotidiennes exigent 20 années de TN). */
 export const UK_MIN_YEARS = 20;
+/** Années complètes (≥ 330 jours de TN et de TM) exigées d'un site ECCC, vérifiées sur les données. */
+export const CA_MIN_YEARS = 20;
 
 const ABOUT = {
   fr: 'Normales 1991-2020 des villes françaises de référence, calculées sur les données quotidiennes de Météo-France (data.gouv.fr, Licence Ouverte 2.0, réutilisation commerciale permise) par tools/refs (src/climate/normals-cli.ts fr, liste data/normals-cities-fr.json) : moyennes mensuelles TN/TX/TM/RR, GDD10 avril-octobre sur moyennes quotidiennes (gddSummerDaily) et sur moyennes mensuelles (gddSummerMonthly, méthode du CSV), jours de gel, dates moyennes de dernière et première gelée (TN ≤ 0), jours sans gel. Recopié dans refs/climate/fr.json par pnpm build:refs (spec dérivation § 3.5).',
   de: 'Normales 1991-2020 des villes allemandes de référence, calculées sur les observations quotidiennes du DWD (opendata.dwd.de, climate/daily/kl/historical, CC BY 4.0 / GeoNutzV, mention « Deutscher Wetterdienst ») par tools/refs (src/climate/normals-cli.ts de, liste data/normals-cities-de.json) — mêmes grandeurs que climate-normals-fr.json.',
   uk: 'Normales 1991-2020 des villes britanniques de référence, calculées sur les séries mensuelles « historic station data » du Met Office (www.metoffice.gov.uk/research/climate/maps-and-data/historic-station-data ; Open Government Licence v3.0 — « Contains public sector information licensed under the Open Government Licence v3.0 », Met Office) par tools/refs (src/climate/normals-cli.ts uk, liste data/normals-cities-uk.json, cœur normals-monthly.ts) : moyennes mensuelles TN/TX (TM = (TN + TX) / 2)/RR, GDD10 avril-octobre sur moyennes mensuelles (gddSummerMonthly, méthode du CSV), jours de gel sous abri (somme des moyennes mensuelles). Résolution mensuelle (resolution: monthly) : pas de GDD quotidien, de dates de gelées ni de jours sans gel (null). Station la plus proche à 30 km au plus avec au moins 20 années complètes ; villes sans station : missing avec la raison.',
+  ca: 'Normales 1991-2020 des villes canadiennes de référence, calculées sur les données climatiques quotidiennes d\'Environnement et Changement climatique Canada (climate.weather.gc.ca, bulk_data_e.html timeframe=2 ; Licence du gouvernement ouvert – Canada, réutilisation commerciale permise — « Contains information licensed under the Open Government Licence – Canada », Environnement et Changement climatique Canada) par tools/refs (src/climate/normals-cli.ts ca, liste data/normals-cities-ca.json, source sources/eccc.ts, cœur normals.ts) — mêmes grandeurs que climate-normals-fr.json (résolution quotidienne : GDD quotidien, dates de gelées, jours sans gel). Une station physique change de Station ID, parfois de Climate ID (aéroports passés en AWOS vers 2011-2013), sans changer de lieu : les journées de ses Station ID sont fusionnées (id = Climate ID, joints par « + » pour un site renommé). Site le plus proche à 30 km au plus (pénalité d\'altitude 1 km par 10 m) comptant au moins 20 années complètes (≥ 330 jours de TN et de TM) vérifiées sur les données ; villes sans site : missing avec la raison.',
 } as const;
 
 type Country = keyof typeof ABOUT;
@@ -126,4 +134,34 @@ export function runUk(o: Options): void {
   }
   if (o.list) return;
   write('uk', out, _note, o.out);
+}
+
+export function runCa(o: Options): void {
+  const cacheDir = o.cacheDir ?? fileURLToPath(new URL('tmp-eccc/', ROOT));
+  const { _note, cities } = caCitiesSchema.parse(JSON.parse(readFileSync(new URL('normals-cities-ca.json', DATA), 'utf8')));
+  const inventory = fetchInventory(cacheDir);
+  const out: City[] = [];
+  for (const c of cities) {
+    if (o.list) {
+      console.log(`== ${c.name}${c.climateIds ? ` (liste : ${c.climateIds.join('+')})` : ''}`);
+      for (const g of pickClimateIds(c, inventory)) console.log(`  ${g.climateIds.join('+')} ${g.name} alt ${g.alt} — ${Math.round(km(c, g))} km — ${g.dlyYears} années DLY — ${g.stations.map((s) => `${s.stationId}:${s.dlyFirst}-${s.dlyLast}`).join(' ')}`);
+      continue;
+    }
+    if (c.climateIds === null) { console.log('STATION?', c.name, '—', c.reason); out.push({ name: c.name, missing: true, reason: c.reason ?? 'aucun site' }); continue; }
+    const group = groupFor(c.climateIds, inventory);
+    process.stderr.write(`${c.name} : ${group.name} (${stationYears(group).length} fichiers)… `);
+    const { station, failed } = loadClimateId(group, cacheDir, (m) => process.stderr.write(`\n  ${m}\n`));
+    process.stderr.write(`${failed.length} échec(s)\n`);
+    const n = normals(station);
+    const dist = Math.round(km(c, group));
+    if (n.years < CA_MIN_YEARS) {
+      const reason = `site ${group.name} (Climate ID ${group.climateIds.join('+')}) à ${dist} km : ${n.years} années complètes 1991-2020 seulement (${CA_MIN_YEARS} exigées)`;
+      console.log('STATION?', c.name, '—', reason); out.push({ name: c.name, missing: true, reason }); continue;
+    }
+    const failedNote = failed.length ? ` ; ${failed.length} fichier(s) non téléchargé(s) : ${failed.map((f) => `${f.stationId}-${f.year}`).join(', ')}` : '';
+    out.push({ name: c.name, ...n, resolution: 'daily', distanceKm: dist, source: `ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station ${n.station} (Climate ID ${group.climateIds.join('+')}) à ${dist} km, ${n.years} années complètes 1991-2020${failedNote}`, ...note(c) });
+    console.log(line(c.name, n) + ` | ${dist} km`);
+  }
+  if (o.list) return;
+  write('ca', out, _note, o.out);
 }

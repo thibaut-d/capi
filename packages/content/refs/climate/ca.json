@@ -1,0 +1,3481 @@
+{
+ "_about": "Normales 1991-2020 des villes canadiennes de référence, calculées sur les données climatiques quotidiennes d'Environnement et Changement climatique Canada (climate.weather.gc.ca, bulk_data_e.html timeframe=2 ; Licence du gouvernement ouvert – Canada, réutilisation commerciale permise — « Contains information licensed under the Open Government Licence – Canada », Environnement et Changement climatique Canada) par tools/refs (src/climate/normals-cli.ts ca, liste data/normals-cities-ca.json, source sources/eccc.ts, cœur normals.ts) — mêmes grandeurs que climate-normals-fr.json (résolution quotidienne : GDD quotidien, dates de gelées, jours sans gel). Une station physique change de Station ID, parfois de Climate ID (aéroports passés en AWOS vers 2011-2013), sans changer de lieu : les journées de ses Station ID sont fusionnées (id = Climate ID, joints par « + » pour un site renommé). Site le plus proche à 30 km au plus (pénalité d'altitude 1 km par 10 m) comptant au moins 20 années complètes (≥ 330 jours de TN et de TM) vérifiées sur les données ; villes sans site : missing avec la raison. 33 villes sur 35 ont un site ECCC ; les Climate ID ont changé vers 2011-2013 sur la plupart des aéroports (nouveau Climate ID au même endroit), fusionnés par mergeSuccessors().",
+ "generated": "2026-09-22",
+ "cities": [
+  {
+   "name": "Montréal",
+   "station": "MCTAVISH",
+   "id": "7025280+7024745",
+   "lat": 45.5,
+   "lon": -73.58,
+   "alt": 72.8,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -11.7,
+     "tx": -4.2,
+     "tm": -8,
+     "rr": 87.2
+    },
+    {
+     "tn": -10.4,
+     "tx": -2.7,
+     "tm": -6.6,
+     "rr": 73.1
+    },
+    {
+     "tn": -5.1,
+     "tx": 2.7,
+     "tm": -1.2,
+     "rr": 89
+    },
+    {
+     "tn": 2.6,
+     "tx": 11.2,
+     "tm": 6.9,
+     "rr": 100.7
+    },
+    {
+     "tn": 9.7,
+     "tx": 19.2,
+     "tm": 14.5,
+     "rr": 90.9
+    },
+    {
+     "tn": 14.8,
+     "tx": 24,
+     "tm": 19.4,
+     "rr": 102.5
+    },
+    {
+     "tn": 17.7,
+     "tx": 26.6,
+     "tm": 22.2,
+     "rr": 102.5
+    },
+    {
+     "tn": 16.8,
+     "tx": 25.4,
+     "tm": 21.1,
+     "rr": 106.6
+    },
+    {
+     "tn": 12.5,
+     "tx": 21.1,
+     "tm": 16.8,
+     "rr": 93.2
+    },
+    {
+     "tn": 6,
+     "tx": 13.3,
+     "tm": 9.6,
+     "rr": 110.7
+    },
+    {
+     "tn": -0.1,
+     "tx": 6.2,
+     "tm": 3.1,
+     "rr": 89.2
+    },
+    {
+     "tn": -7.1,
+     "tx": -0.7,
+     "tm": -3.9,
+     "rr": 106.5
+    }
+   ],
+   "tnWarm": 17.7,
+   "warmMonth": "juil.",
+   "txWarm": 26.6,
+   "tnCold": -11.7,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1419,
+   "gddYearDaily": 1426,
+   "gddSummerMonthly": 1346,
+   "frostDays": 130.2,
+   "lastSpringFrost": "21 avr.",
+   "firstAutumnFrost": "28 oct.",
+   "frostFreeDays": 190,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1125,
+   "rrWarmHalf": 597,
+   "dryMonths": 0,
+   "distanceKm": 1,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station MCTAVISH (Climate ID 7025280+7024745) à 1 km, 22 années complètes 1991-2020",
+   "note": "MCTAVISH (Climate ID 7025280+7024745, 1.2 km) n'a que 22 années complètes 1991-2020"
+  },
+  {
+   "name": "Toronto",
+   "station": "TORONTO NORTH YORK",
+   "id": "615S001",
+   "lat": 43.78,
+   "lon": -79.47,
+   "alt": 187,
+   "years": 25,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -8.6,
+     "tx": -1,
+     "tm": -4.8,
+     "rr": 65.7
+    },
+    {
+     "tn": -8.2,
+     "tx": 0,
+     "tm": -4.1,
+     "rr": 57.5
+    },
+    {
+     "tn": -4.1,
+     "tx": 5.2,
+     "tm": 0.5,
+     "rr": 54.8
+    },
+    {
+     "tn": 1.5,
+     "tx": 12.2,
+     "tm": 6.9,
+     "rr": 81
+    },
+    {
+     "tn": 7.8,
+     "tx": 19.7,
+     "tm": 13.7,
+     "rr": 84.3
+    },
+    {
+     "tn": 13.4,
+     "tx": 24.8,
+     "tm": 19.1,
+     "rr": 97.4
+    },
+    {
+     "tn": 16.1,
+     "tx": 27.6,
+     "tm": 21.9,
+     "rr": 85.7
+    },
+    {
+     "tn": 15.4,
+     "tx": 26.7,
+     "tm": 21.1,
+     "rr": 77.7
+    },
+    {
+     "tn": 11.5,
+     "tx": 22.6,
+     "tm": 17.1,
+     "rr": 78.2
+    },
+    {
+     "tn": 5.5,
+     "tx": 14.8,
+     "tm": 10.2,
+     "rr": 74
+    },
+    {
+     "tn": 0.1,
+     "tx": 7.8,
+     "tm": 4,
+     "rr": 70.6
+    },
+    {
+     "tn": -4.8,
+     "tx": 1.9,
+     "tm": -1.4,
+     "rr": 65.7
+    }
+   ],
+   "tnWarm": 16.1,
+   "warmMonth": "juil.",
+   "txWarm": 27.6,
+   "tnCold": -8.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1410,
+   "gddYearDaily": 1420,
+   "gddSummerMonthly": 1321,
+   "frostDays": 138.4,
+   "lastSpringFrost": "5 mai",
+   "firstAutumnFrost": "13 oct.",
+   "frostFreeDays": 161,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 890,
+   "rrWarmHalf": 504,
+   "dryMonths": 0,
+   "distanceKm": 10,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station TORONTO NORTH YORK (Climate ID 615S001) à 10 km, 25 années complètes 1991-2020",
+   "note": "TORONTO (Climate ID 6158350+6158352, 4.1 km) n'a que 12 années complètes 1991-2020 ; TORONTO NORTH YORK (Climate ID 615S001, 10 km) n'a que 25 années complètes 1991-2020"
+  },
+  {
+   "name": "Winnipeg",
+   "station": "WINNIPEG THE FORKS",
+   "id": "5023262",
+   "lat": 49.89,
+   "lon": -97.13,
+   "alt": 230,
+   "years": 21,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -17.9,
+     "tx": -10,
+     "tm": -14,
+     "rr": 19
+    },
+    {
+     "tn": -17.2,
+     "tx": -8.4,
+     "tm": -12.8,
+     "rr": 13.3
+    },
+    {
+     "tn": -9.1,
+     "tx": 0.1,
+     "tm": -4.5,
+     "rr": 29
+    },
+    {
+     "tn": -0.3,
+     "tx": 10.3,
+     "tm": 5,
+     "rr": 29.4
+    },
+    {
+     "tn": 6.7,
+     "tx": 17.7,
+     "tm": 12.2,
+     "rr": 72
+    },
+    {
+     "tn": 13.2,
+     "tx": 23.4,
+     "tm": 18.3,
+     "rr": 91.9
+    },
+    {
+     "tn": 16.5,
+     "tx": 26.7,
+     "tm": 21.6,
+     "rr": 74.9
+    },
+    {
+     "tn": 14.9,
+     "tx": 25.4,
+     "tm": 20.2,
+     "rr": 68.6
+    },
+    {
+     "tn": 9.7,
+     "tx": 19.9,
+     "tm": 14.8,
+     "rr": 53.3
+    },
+    {
+     "tn": 2.4,
+     "tx": 10.5,
+     "tm": 6.5,
+     "rr": 37.8
+    },
+    {
+     "tn": -5.9,
+     "tx": 1.2,
+     "tm": -2.3,
+     "rr": 25
+    },
+    {
+     "tn": -14.6,
+     "tx": -7.5,
+     "tm": -11,
+     "rr": 23.8
+    }
+   ],
+   "tnWarm": 16.5,
+   "warmMonth": "juil.",
+   "txWarm": 26.7,
+   "tnCold": -17.9,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1222,
+   "gddYearDaily": 1224,
+   "gddSummerMonthly": 1138,
+   "frostDays": 167.6,
+   "lastSpringFrost": "6 mai",
+   "firstAutumnFrost": "10 oct.",
+   "frostFreeDays": 157,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 525,
+   "rrWarmHalf": 390,
+   "dryMonths": 6,
+   "distanceKm": 1,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station WINNIPEG THE FORKS (Climate ID 5023262) à 1 km, 21 années complètes 1991-2020",
+   "note": "WINNIPEG THE FORKS (Climate ID 5023262, 1.4 km) n'a que 21 années complètes 1991-2020"
+  },
+  {
+   "name": "Whitehorse",
+   "station": "WHITEHORSE A",
+   "id": "2101300+2101303",
+   "lat": 60.71,
+   "lon": -135.07,
+   "alt": 706.2,
+   "years": 26,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -19.1,
+     "tx": -11.2,
+     "tm": -15.2,
+     "rr": 20.7
+    },
+    {
+     "tn": -16.8,
+     "tx": -7.1,
+     "tm": -12,
+     "rr": 11.7
+    },
+    {
+     "tn": -12.6,
+     "tx": -1.3,
+     "tm": -7,
+     "rr": 11.1
+    },
+    {
+     "tn": -4,
+     "tx": 7.1,
+     "tm": 1.5,
+     "rr": 7.3
+    },
+    {
+     "tn": 1.8,
+     "tx": 14.4,
+     "tm": 8.1,
+     "rr": 15.6
+    },
+    {
+     "tn": 6.3,
+     "tx": 19.3,
+     "tm": 12.8,
+     "rr": 34.4
+    },
+    {
+     "tn": 8.7,
+     "tx": 20.5,
+     "tm": 14.6,
+     "rr": 36.9
+    },
+    {
+     "tn": 7.3,
+     "tx": 18.5,
+     "tm": 12.9,
+     "rr": 40.7
+    },
+    {
+     "tn": 2.8,
+     "tx": 12.3,
+     "tm": 7.5,
+     "rr": 31.1
+    },
+    {
+     "tn": -2.8,
+     "tx": 4.3,
+     "tm": 0.8,
+     "rr": 23.3
+    },
+    {
+     "tn": -11.9,
+     "tx": -5.4,
+     "tm": -8.7,
+     "rr": 23
+    },
+    {
+     "tn": -16.5,
+     "tx": -9.1,
+     "tm": -12.8,
+     "rr": 17.6
+    }
+   ],
+   "tnWarm": 8.7,
+   "warmMonth": "juil.",
+   "txWarm": 20.5,
+   "tnCold": -19.1,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 364,
+   "gddYearDaily": 364,
+   "gddSummerMonthly": 318,
+   "frostDays": 213.3,
+   "lastSpringFrost": "1 juin",
+   "firstAutumnFrost": "1 sept.",
+   "frostFreeDays": 93,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 200,
+   "rrWarmHalf": 166,
+   "dryMonths": 8,
+   "distanceKm": 1,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station WHITEHORSE A (Climate ID 2101300+2101303) à 1 km, 26 années complètes 1991-2020",
+   "note": "WHITEHORSE RIVERDALE (Climate ID 2101400, 1.5 km) n'a que 13 années complètes 1991-2020 ; WHITEHORSE A (Climate ID 2101300+2101303, 1.1 km) n'a que 26 années complètes 1991-2020"
+  },
+  {
+   "name": "Vancouver",
+   "station": "VANCOUVER HARBOUR CS",
+   "id": "1108446",
+   "lat": 49.3,
+   "lon": -123.12,
+   "alt": 2.5,
+   "years": 28,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 3.2,
+     "tx": 7.4,
+     "tm": 5.3,
+     "rr": 222.3
+    },
+    {
+     "tn": 3.3,
+     "tx": 8.4,
+     "tm": 5.9,
+     "rr": 118.4
+    },
+    {
+     "tn": 4.6,
+     "tx": 10.5,
+     "tm": 7.6,
+     "rr": 165.2
+    },
+    {
+     "tn": 6.9,
+     "tx": 13.9,
+     "tm": 10.4,
+     "rr": 114.7
+    },
+    {
+     "tn": 10.2,
+     "tx": 17.8,
+     "tm": 14,
+     "rr": 75.1
+    },
+    {
+     "tn": 12.7,
+     "tx": 20.2,
+     "tm": 16.5,
+     "rr": 62.6
+    },
+    {
+     "tn": 14.9,
+     "tx": 23,
+     "tm": 19,
+     "rr": 38.2
+    },
+    {
+     "tn": 14.8,
+     "tx": 23,
+     "tm": 18.9,
+     "rr": 45.1
+    },
+    {
+     "tn": 12.1,
+     "tx": 19.4,
+     "tm": 15.8,
+     "rr": 77
+    },
+    {
+     "tn": 8.5,
+     "tx": 13.9,
+     "tm": 11.2,
+     "rr": 156.9
+    },
+    {
+     "tn": 5.2,
+     "tx": 9.6,
+     "tm": 7.4,
+     "rr": 240
+    },
+    {
+     "tn": 3.1,
+     "tx": 7.1,
+     "tm": 5.2,
+     "rr": 207.1
+    }
+   ],
+   "tnWarm": 14.9,
+   "warmMonth": "juil.",
+   "txWarm": 23,
+   "tnCold": 3.1,
+   "coldMonth": "déc.",
+   "monthsTn12": 4,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1122,
+   "gddYearDaily": 1136,
+   "gddSummerMonthly": 1096,
+   "frostDays": 16,
+   "lastSpringFrost": "20 févr.",
+   "firstAutumnFrost": "24 nov.",
+   "frostFreeDays": 277,
+   "yearsWithoutSpringFrost": 1,
+   "rrYear": 1451,
+   "rrWarmHalf": 413,
+   "dryMonths": 0,
+   "distanceKm": 6,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station VANCOUVER HARBOUR CS (Climate ID 1108446) à 6 km, 28 années complètes 1991-2020",
+   "note": "VANCOUVER OAKRIDGE (Climate ID 1108463+1108433, 2.6 km) n'a que 0 année complète 1991-2020 ; VANCOUVER HARBOUR CS (Climate ID 1108446, 5.6 km) n'a que 28 années complètes 1991-2020"
+  },
+  {
+   "name": "Victoria (BC)",
+   "station": "VICTORIA GONZALES CS",
+   "id": "1018611",
+   "lat": 48.41,
+   "lon": -123.32,
+   "alt": 61.04,
+   "years": 24,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 3.7,
+     "tx": 7.7,
+     "tm": 5.7,
+     "rr": 115.8
+    },
+    {
+     "tn": 3.6,
+     "tx": 8.7,
+     "tm": 6.2,
+     "rr": 62.2
+    },
+    {
+     "tn": 4.6,
+     "tx": 10.7,
+     "tm": 7.7,
+     "rr": 56.1
+    },
+    {
+     "tn": 6.4,
+     "tx": 13.5,
+     "tm": 9.9,
+     "rr": 32.3
+    },
+    {
+     "tn": 8.7,
+     "tx": 16.5,
+     "tm": 12.6,
+     "rr": 25.7
+    },
+    {
+     "tn": 10.6,
+     "tx": 18.7,
+     "tm": 14.7,
+     "rr": 18.1
+    },
+    {
+     "tn": 11.9,
+     "tx": 20.5,
+     "tm": 16.2,
+     "rr": 11.3
+    },
+    {
+     "tn": 12.1,
+     "tx": 20.7,
+     "tm": 16.4,
+     "rr": 16.9
+    },
+    {
+     "tn": 11,
+     "tx": 18.9,
+     "tm": 15,
+     "rr": 31.5
+    },
+    {
+     "tn": 8.2,
+     "tx": 14,
+     "tm": 11.1,
+     "rr": 77.2
+    },
+    {
+     "tn": 5.6,
+     "tx": 10,
+     "tm": 7.8,
+     "rr": 121.3
+    },
+    {
+     "tn": 3.5,
+     "tx": 7.4,
+     "tm": 5.5,
+     "rr": 97.1
+    }
+   ],
+   "tnWarm": 12.1,
+   "warmMonth": "août",
+   "txWarm": 20.7,
+   "tnCold": 3.5,
+   "coldMonth": "déc.",
+   "monthsTn12": 1,
+   "monthsTn18": 0,
+   "gddSummerDaily": 822,
+   "gddYearDaily": 832,
+   "gddSummerMonthly": 796,
+   "frostDays": 10.9,
+   "lastSpringFrost": "16 févr.",
+   "firstAutumnFrost": "2 déc.",
+   "frostFreeDays": 289,
+   "yearsWithoutSpringFrost": 3,
+   "rrYear": 600,
+   "rrWarmHalf": 136,
+   "dryMonths": 4,
+   "distanceKm": 4,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station VICTORIA GONZALES CS (Climate ID 1018611) à 4 km, 24 années complètes 1991-2020",
+   "note": "VICTORIA GONZALES CS (Climate ID 1018611, 3.7 km) n'a que 24 années complètes 1991-2020"
+  },
+  {
+   "name": "Calgary",
+   "station": "CALGARY INT'L A",
+   "id": "3031093+3031092",
+   "lat": 51.11,
+   "lon": -114.02,
+   "alt": 1084.1,
+   "years": 28,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -12.9,
+     "tx": -1,
+     "tm": -7,
+     "rr": 10.8
+    },
+    {
+     "tn": -11.8,
+     "tx": 0,
+     "tm": -5.9,
+     "rr": 12.5
+    },
+    {
+     "tn": -7.9,
+     "tx": 3.9,
+     "tm": -2,
+     "rr": 17.7
+    },
+    {
+     "tn": -2,
+     "tx": 10.7,
+     "tm": 4.4,
+     "rr": 29.8
+    },
+    {
+     "tn": 3.3,
+     "tx": 16.3,
+     "tm": 9.8,
+     "rr": 60.1
+    },
+    {
+     "tn": 7.7,
+     "tx": 19.7,
+     "tm": 13.7,
+     "rr": 105.4
+    },
+    {
+     "tn": 10.2,
+     "tx": 23.5,
+     "tm": 16.9,
+     "rr": 66.5
+    },
+    {
+     "tn": 9.2,
+     "tx": 23,
+     "tm": 16.2,
+     "rr": 56.4
+    },
+    {
+     "tn": 4.7,
+     "tx": 18.2,
+     "tm": 11.5,
+     "rr": 36.8
+    },
+    {
+     "tn": -1.3,
+     "tx": 11.2,
+     "tm": 4.9,
+     "rr": 19.2
+    },
+    {
+     "tn": -7.6,
+     "tx": 3.8,
+     "tm": -1.9,
+     "rr": 16.7
+    },
+    {
+     "tn": -12.1,
+     "tx": -0.5,
+     "tm": -6.3,
+     "rr": 14.4
+    }
+   ],
+   "tnWarm": 10.2,
+   "warmMonth": "juil.",
+   "txWarm": 23.5,
+   "tnCold": -12.9,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 675,
+   "gddYearDaily": 677,
+   "gddSummerMonthly": 561,
+   "frostDays": 190.6,
+   "lastSpringFrost": "20 mai",
+   "firstAutumnFrost": "20 sept.",
+   "frostFreeDays": 123,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 441,
+   "rrWarmHalf": 355,
+   "dryMonths": 7,
+   "distanceKm": 8,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station CALGARY INT'L A (Climate ID 3031093+3031092) à 8 km, 28 années complètes 1991-2020",
+   "note": "CALGARY INT'L CS (Climate ID 3031094, 8.9 km) n'a que 19 années complètes 1991-2020 ; CALGARY INT'L A (Climate ID 3031093+3031092, 9.4 km) n'a que 28 années complètes 1991-2020"
+  },
+  {
+   "name": "Edmonton",
+   "station": "EDMONTON BLATCHFORD",
+   "id": "3012209",
+   "lat": 53.57,
+   "lon": -113.52,
+   "alt": 671,
+   "years": 24,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -14.3,
+     "tx": -5.3,
+     "tm": -9.8,
+     "rr": 19.4
+    },
+    {
+     "tn": -12.6,
+     "tx": -2.9,
+     "tm": -7.7,
+     "rr": 11.6
+    },
+    {
+     "tn": -8.2,
+     "tx": 1.2,
+     "tm": -3.5,
+     "rr": 22.3
+    },
+    {
+     "tn": -0.8,
+     "tx": 10.1,
+     "tm": 4.7,
+     "rr": 25.5
+    },
+    {
+     "tn": 5.6,
+     "tx": 17.3,
+     "tm": 11.5,
+     "rr": 44.1
+    },
+    {
+     "tn": 10.2,
+     "tx": 20.9,
+     "tm": 15.6,
+     "rr": 67.1
+    },
+    {
+     "tn": 12.7,
+     "tx": 23.6,
+     "tm": 18.2,
+     "rr": 85.6
+    },
+    {
+     "tn": 11.4,
+     "tx": 22.7,
+     "tm": 17.1,
+     "rr": 50.1
+    },
+    {
+     "tn": 6.3,
+     "tx": 17.4,
+     "tm": 11.9,
+     "rr": 33.2
+    },
+    {
+     "tn": 0.1,
+     "tx": 9.9,
+     "tm": 5,
+     "rr": 21.2
+    },
+    {
+     "tn": -7.3,
+     "tx": 0.7,
+     "tm": -3.3,
+     "rr": 17.7
+    },
+    {
+     "tn": -13,
+     "tx": -4.5,
+     "tm": -8.8,
+     "rr": 12.6
+    }
+   ],
+   "tnWarm": 12.7,
+   "warmMonth": "juil.",
+   "txWarm": 23.6,
+   "tnCold": -14.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 1,
+   "monthsTn18": 0,
+   "gddSummerDaily": 837,
+   "gddYearDaily": 837,
+   "gddSummerMonthly": 740,
+   "frostDays": 178.2,
+   "lastSpringFrost": "6 mai",
+   "firstAutumnFrost": "28 sept.",
+   "frostFreeDays": 145,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 349,
+   "rrWarmHalf": 306,
+   "dryMonths": 7,
+   "distanceKm": 4,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station EDMONTON BLATCHFORD (Climate ID 3012209) à 4 km, 24 années complètes 1991-2020",
+   "note": "EDMONTON BLATCHFORD (Climate ID 3012209, 4 km) n'a que 24 années complètes 1991-2020"
+  },
+  {
+   "name": "Regina",
+   "station": "REGINA RCS",
+   "id": "4016699",
+   "lat": 50.43,
+   "lon": -104.67,
+   "alt": 577.3,
+   "years": 20,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -19,
+     "tx": -8.2,
+     "tm": -13.6,
+     "rr": 10.3
+    },
+    {
+     "tn": -19.2,
+     "tx": -7.8,
+     "tm": -13.5,
+     "rr": 7.6
+    },
+    {
+     "tn": -10.9,
+     "tx": -0.1,
+     "tm": -5.5,
+     "rr": 13.5
+    },
+    {
+     "tn": -3.1,
+     "tx": 10.5,
+     "tm": 3.7,
+     "rr": 26.1
+    },
+    {
+     "tn": 3.1,
+     "tx": 18.7,
+     "tm": 10.9,
+     "rr": 42.9
+    },
+    {
+     "tn": 9,
+     "tx": 22.5,
+     "tm": 15.8,
+     "rr": 75.2
+    },
+    {
+     "tn": 11.7,
+     "tx": 26.1,
+     "tm": 18.9,
+     "rr": 58.2
+    },
+    {
+     "tn": 10,
+     "tx": 25.4,
+     "tm": 17.7,
+     "rr": 55.8
+    },
+    {
+     "tn": 5,
+     "tx": 20,
+     "tm": 12.5,
+     "rr": 31.2
+    },
+    {
+     "tn": -2.6,
+     "tx": 10.6,
+     "tm": 4,
+     "rr": 24.8
+    },
+    {
+     "tn": -10,
+     "tx": 1,
+     "tm": -4.5,
+     "rr": 12.7
+    },
+    {
+     "tn": -16.9,
+     "tx": -6.8,
+     "tm": -11.9,
+     "rr": 10.1
+    }
+   ],
+   "tnWarm": 11.7,
+   "warmMonth": "juil.",
+   "txWarm": 26.1,
+   "tnCold": -19.2,
+   "coldMonth": "févr.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 889,
+   "gddYearDaily": 889,
+   "gddSummerMonthly": 790,
+   "frostDays": 203.5,
+   "lastSpringFrost": "24 mai",
+   "firstAutumnFrost": "17 sept.",
+   "frostFreeDays": 116,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 366,
+   "rrWarmHalf": 289,
+   "dryMonths": 7,
+   "distanceKm": 4,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station REGINA RCS (Climate ID 4016699) à 4 km, 20 années complètes 1991-2020",
+   "note": "REGINA RCS (Climate ID 4016699, 4.3 km) n'a que 20 années complètes 1991-2020"
+  },
+  {
+   "name": "Saskatoon",
+   "station": "SASKATOON DIEFENBAKER INT'L A",
+   "id": "4057120",
+   "lat": 52.17,
+   "lon": -106.72,
+   "alt": 504.1,
+   "years": 21,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -21.2,
+     "tx": -10.6,
+     "tm": -15.9,
+     "rr": 16.7
+    },
+    {
+     "tn": -18.3,
+     "tx": -7.3,
+     "tm": -12.9,
+     "rr": 9.9
+    },
+    {
+     "tn": -11.3,
+     "tx": -0.6,
+     "tm": -6,
+     "rr": 14.7
+    },
+    {
+     "tn": -2.1,
+     "tx": 11,
+     "tm": 4.5,
+     "rr": 23.2
+    },
+    {
+     "tn": 3.3,
+     "tx": 17.9,
+     "tm": 10.6,
+     "rr": 37.1
+    },
+    {
+     "tn": 8.8,
+     "tx": 21.9,
+     "tm": 15.4,
+     "rr": 72.1
+    },
+    {
+     "tn": 11.3,
+     "tx": 24.8,
+     "tm": 18.1,
+     "rr": 60.7
+    },
+    {
+     "tn": 10,
+     "tx": 24.6,
+     "tm": 17.3,
+     "rr": 45.7
+    },
+    {
+     "tn": 4.6,
+     "tx": 19.1,
+     "tm": 11.9,
+     "rr": 33.8
+    },
+    {
+     "tn": -2.3,
+     "tx": 10.1,
+     "tm": 3.9,
+     "rr": 23
+    },
+    {
+     "tn": -10.2,
+     "tx": -0.3,
+     "tm": -5.3,
+     "rr": 12.5
+    },
+    {
+     "tn": -17.9,
+     "tx": -7.8,
+     "tm": -12.9,
+     "rr": 13.7
+    }
+   ],
+   "tnWarm": 11.3,
+   "warmMonth": "juil.",
+   "txWarm": 24.8,
+   "tnCold": -21.2,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 820,
+   "gddYearDaily": 820,
+   "gddSummerMonthly": 713,
+   "frostDays": 202.1,
+   "lastSpringFrost": "21 mai",
+   "firstAutumnFrost": "15 sept.",
+   "frostFreeDays": 118,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 326,
+   "rrWarmHalf": 273,
+   "dryMonths": 7,
+   "distanceKm": 5,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station SASKATOON DIEFENBAKER INT'L A (Climate ID 4057120) à 5 km, 21 années complètes 1991-2020",
+   "note": "SASKATOON WATER TP (Climate ID 4057202, 1.6 km) n'a que 16 années complètes 1991-2020 ; SASKATOON SRC (Climate ID 4057180, 5.1 km) n'a que 10 années complètes 1991-2020 ; SASKATOON DIEFENBAKER INT'L A (Climate ID 4057120, 5.4 km) n'a que 21 années complètes 1991-2020"
+  },
+  {
+   "name": "Ottawa",
+   "station": "OTTAWA CDA",
+   "id": "6105976",
+   "lat": 45.38,
+   "lon": -75.72,
+   "alt": 79.2,
+   "years": 29,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -13.6,
+     "tx": -5.2,
+     "tm": -9.5,
+     "rr": 65.2
+    },
+    {
+     "tn": -12.5,
+     "tx": -3.3,
+     "tm": -7.9,
+     "rr": 52.6
+    },
+    {
+     "tn": -6.7,
+     "tx": 2.6,
+     "tm": -2.1,
+     "rr": 61.8
+    },
+    {
+     "tn": 1.3,
+     "tx": 11.3,
+     "tm": 6.3,
+     "rr": 80.2
+    },
+    {
+     "tn": 8.4,
+     "tx": 19.6,
+     "tm": 14,
+     "rr": 80.1
+    },
+    {
+     "tn": 13.6,
+     "tx": 24.4,
+     "tm": 19,
+     "rr": 95.1
+    },
+    {
+     "tn": 16,
+     "tx": 26.8,
+     "tm": 21.4,
+     "rr": 92.3
+    },
+    {
+     "tn": 14.8,
+     "tx": 25.7,
+     "tm": 20.3,
+     "rr": 87
+    },
+    {
+     "tn": 10.5,
+     "tx": 21.3,
+     "tm": 15.9,
+     "rr": 86.8
+    },
+    {
+     "tn": 4.5,
+     "tx": 13.4,
+     "tm": 9,
+     "rr": 89.2
+    },
+    {
+     "tn": -1.5,
+     "tx": 5.9,
+     "tm": 2.2,
+     "rr": 70.4
+    },
+    {
+     "tn": -8.5,
+     "tx": -1.5,
+     "tm": -5,
+     "rr": 72.4
+    }
+   ],
+   "tnWarm": 16,
+   "warmMonth": "juil.",
+   "txWarm": 26.8,
+   "tnCold": -13.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1315,
+   "gddYearDaily": 1319,
+   "gddSummerMonthly": 1244,
+   "frostDays": 147.4,
+   "lastSpringFrost": "30 avr.",
+   "firstAutumnFrost": "9 oct.",
+   "frostFreeDays": 162,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 931,
+   "rrWarmHalf": 522,
+   "dryMonths": 0,
+   "distanceKm": 4,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station OTTAWA CDA (Climate ID 6105976) à 4 km, 29 années complètes 1991-2020",
+   "note": "OTTAWA CDA (Climate ID 6105976, 3.9 km) n'a que 29 années complètes 1991-2020"
+  },
+  {
+   "name": "Québec",
+   "station": "LAUZON",
+   "id": "7024254",
+   "lat": 46.82,
+   "lon": -71.1,
+   "alt": 69,
+   "years": 20,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -16.7,
+     "tx": -7,
+     "tm": -11.9,
+     "rr": 77.9
+    },
+    {
+     "tn": -15.6,
+     "tx": -5.1,
+     "tm": -10.3,
+     "rr": 78.7
+    },
+    {
+     "tn": -9.5,
+     "tx": 0.3,
+     "tm": -4.6,
+     "rr": 69.6
+    },
+    {
+     "tn": -1.9,
+     "tx": 7.8,
+     "tm": 3,
+     "rr": 97.1
+    },
+    {
+     "tn": 5.3,
+     "tx": 17.1,
+     "tm": 11.2,
+     "rr": 97
+    },
+    {
+     "tn": 10.7,
+     "tx": 22.3,
+     "tm": 16.5,
+     "rr": 122.5
+    },
+    {
+     "tn": 13.7,
+     "tx": 24.9,
+     "tm": 19.3,
+     "rr": 121.6
+    },
+    {
+     "tn": 12.7,
+     "tx": 23.8,
+     "tm": 18.3,
+     "rr": 116.2
+    },
+    {
+     "tn": 8.2,
+     "tx": 19,
+     "tm": 13.6,
+     "rr": 118.4
+    },
+    {
+     "tn": 2.4,
+     "tx": 11.1,
+     "tm": 6.7,
+     "rr": 119.4
+    },
+    {
+     "tn": -3.6,
+     "tx": 3.9,
+     "tm": 0.1,
+     "rr": 86.4
+    },
+    {
+     "tn": -11.1,
+     "tx": -3.3,
+     "tm": -7.2,
+     "rr": 98.5
+    }
+   ],
+   "tnWarm": 13.7,
+   "warmMonth": "juil.",
+   "txWarm": 24.9,
+   "tnCold": -16.7,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 935,
+   "gddYearDaily": 936,
+   "gddSummerMonthly": 886,
+   "frostDays": 179.5,
+   "lastSpringFrost": "18 mai",
+   "firstAutumnFrost": "27 sept.",
+   "frostFreeDays": 132,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1139,
+   "rrWarmHalf": 673,
+   "dryMonths": 0,
+   "distanceKm": 9,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station LAUZON (Climate ID 7024254) à 9 km, 20 années complètes 1991-2020",
+   "note": "BEAUPORT (Climate ID 7010565, 3.3 km) n'a que 9 années complètes 1991-2020 ; LAUZON (Climate ID 7024254, 8.8 km) n'a que 20 années complètes 1991-2020"
+  },
+  {
+   "name": "Halifax",
+   "station": "SHEARWATER A",
+   "id": "8205090+8205092",
+   "lat": 44.63,
+   "lon": -63.5,
+   "alt": 44,
+   "years": 28,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -8.3,
+     "tx": 0.2,
+     "tm": -4.1,
+     "rr": 120.8
+    },
+    {
+     "tn": -7.9,
+     "tx": 0.5,
+     "tm": -3.7,
+     "rr": 115.2
+    },
+    {
+     "tn": -4.2,
+     "tx": 3.7,
+     "tm": -0.3,
+     "rr": 123
+    },
+    {
+     "tn": 0.4,
+     "tx": 8.6,
+     "tm": 4.5,
+     "rr": 113.8
+    },
+    {
+     "tn": 5.1,
+     "tx": 14,
+     "tm": 9.6,
+     "rr": 112.6
+    },
+    {
+     "tn": 9.9,
+     "tx": 18.9,
+     "tm": 14.4,
+     "rr": 111.4
+    },
+    {
+     "tn": 14.2,
+     "tx": 22.7,
+     "tm": 18.5,
+     "rr": 91.7
+    },
+    {
+     "tn": 14.7,
+     "tx": 23.3,
+     "tm": 19,
+     "rr": 85.1
+    },
+    {
+     "tn": 11.4,
+     "tx": 20.1,
+     "tm": 15.8,
+     "rr": 107.3
+    },
+    {
+     "tn": 6.2,
+     "tx": 14.2,
+     "tm": 10.2,
+     "rr": 146.6
+    },
+    {
+     "tn": 1.4,
+     "tx": 8.6,
+     "tm": 5,
+     "rr": 138.6
+    },
+    {
+     "tn": -3.8,
+     "tx": 3.7,
+     "tm": -0.1,
+     "rr": 162.8
+    }
+   ],
+   "tnWarm": 14.7,
+   "warmMonth": "août",
+   "txWarm": 23.3,
+   "tnCold": -8.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 928,
+   "gddYearDaily": 936,
+   "gddSummerMonthly": 856,
+   "frostDays": 130.5,
+   "lastSpringFrost": "30 avr.",
+   "firstAutumnFrost": "30 oct.",
+   "frostFreeDays": 184,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1398,
+   "rrWarmHalf": 622,
+   "dryMonths": 0,
+   "distanceKm": 6,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station SHEARWATER A (Climate ID 8205090+8205092) à 6 km, 28 années complètes 1991-2020",
+   "note": "SHEARWATER A (Climate ID 8205090+8205092, 5.3 km) n'a que 28 années complètes 1991-2020"
+  },
+  {
+   "name": "St. John's",
+   "station": "ST JOHN'S A",
+   "id": "8403506+8403505",
+   "lat": 47.62,
+   "lon": -52.74,
+   "alt": 140.5,
+   "years": 28,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -7.7,
+     "tx": -0.5,
+     "tm": -4.1,
+     "rr": 151.8
+    },
+    {
+     "tn": -8.2,
+     "tx": -0.8,
+     "tm": -4.5,
+     "rr": 119.7
+    },
+    {
+     "tn": -5.9,
+     "tx": 1.1,
+     "tm": -2.4,
+     "rr": 137.5
+    },
+    {
+     "tn": -2,
+     "tx": 5.5,
+     "tm": 1.7,
+     "rr": 115.6
+    },
+    {
+     "tn": 1.5,
+     "tx": 10.8,
+     "tm": 6.2,
+     "rr": 99.1
+    },
+    {
+     "tn": 5.9,
+     "tx": 15.7,
+     "tm": 10.8,
+     "rr": 92.3
+    },
+    {
+     "tn": 11.2,
+     "tx": 20.8,
+     "tm": 16,
+     "rr": 101.6
+    },
+    {
+     "tn": 12.1,
+     "tx": 20.8,
+     "tm": 16.4,
+     "rr": 102.7
+    },
+    {
+     "tn": 8.5,
+     "tx": 17,
+     "tm": 12.8,
+     "rr": 127.6
+    },
+    {
+     "tn": 4.3,
+     "tx": 11.3,
+     "tm": 7.8,
+     "rr": 153
+    },
+    {
+     "tn": 0.1,
+     "tx": 6.8,
+     "tm": 3.5,
+     "rr": 157
+    },
+    {
+     "tn": -4.2,
+     "tx": 1.9,
+     "tm": -1.1,
+     "rr": 167.6
+    }
+   ],
+   "tnWarm": 12.1,
+   "warmMonth": "août",
+   "txWarm": 20.8,
+   "tnCold": -8.2,
+   "coldMonth": "févr.",
+   "monthsTn12": 1,
+   "monthsTn18": 0,
+   "gddSummerDaily": 575,
+   "gddYearDaily": 578,
+   "gddSummerMonthly": 494,
+   "frostDays": 166.2,
+   "lastSpringFrost": "29 mai",
+   "firstAutumnFrost": "19 oct.",
+   "frostFreeDays": 143,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1529,
+   "rrWarmHalf": 639,
+   "dryMonths": 0,
+   "distanceKm": 7,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station ST JOHN'S A (Climate ID 8403506+8403505) à 7 km, 28 années complètes 1991-2020",
+   "note": "ST JOHN'S A (Climate ID 8403506+8403505, 6.8 km) n'a que 28 années complètes 1991-2020"
+  },
+  {
+   "name": "Yellowknife",
+   "station": "YELLOWKNIFE A",
+   "id": "2204100+2204101",
+   "lat": 62.46,
+   "lon": -114.44,
+   "alt": 205.7,
+   "years": 28,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -29.1,
+     "tx": -21.2,
+     "tm": -25.2,
+     "rr": 16.9
+    },
+    {
+     "tn": -27.2,
+     "tx": -17.9,
+     "tm": -22.6,
+     "rr": 11.3
+    },
+    {
+     "tn": -22.5,
+     "tx": -10.6,
+     "tm": -16.6,
+     "rr": 12.8
+    },
+    {
+     "tn": -11.4,
+     "tx": 0.2,
+     "tm": -5.6,
+     "rr": 10.5
+    },
+    {
+     "tn": 0.1,
+     "tx": 10.5,
+     "tm": 5.3,
+     "rr": 15.2
+    },
+    {
+     "tn": 8.9,
+     "tx": 18.6,
+     "tm": 13.8,
+     "rr": 29.9
+    },
+    {
+     "tn": 12.7,
+     "tx": 21.6,
+     "tm": 17.1,
+     "rr": 37.9
+    },
+    {
+     "tn": 10.5,
+     "tx": 18.4,
+     "tm": 14.5,
+     "rr": 43.4
+    },
+    {
+     "tn": 4.3,
+     "tx": 11.1,
+     "tm": 7.7,
+     "rr": 38.7
+    },
+    {
+     "tn": -3.6,
+     "tx": 1.5,
+     "tm": -1.1,
+     "rr": 27.1
+    },
+    {
+     "tn": -16.2,
+     "tx": -9,
+     "tm": -12.6,
+     "rr": 23.9
+    },
+    {
+     "tn": -25.3,
+     "tx": -17.7,
+     "tm": -21.5,
+     "rr": 15.8
+    }
+   ],
+   "tnWarm": 12.7,
+   "warmMonth": "juil.",
+   "txWarm": 21.6,
+   "tnCold": -29.1,
+   "coldMonth": "janv.",
+   "monthsTn12": 1,
+   "monthsTn18": 0,
+   "gddSummerDaily": 536,
+   "gddYearDaily": 536,
+   "gddSummerMonthly": 475,
+   "frostDays": 221.7,
+   "lastSpringFrost": "24 mai",
+   "firstAutumnFrost": "21 sept.",
+   "frostFreeDays": 120,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 287,
+   "rrWarmHalf": 176,
+   "dryMonths": 9,
+   "distanceKm": 4,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station YELLOWKNIFE A (Climate ID 2204100+2204101) à 4 km, 28 années complètes 1991-2020",
+   "note": "YELLOWKNIFE A (Climate ID 2204100+2204101, 3.5 km) n'a que 28 années complètes 1991-2020"
+  },
+  {
+   "name": "Thunder Bay",
+   "station": "THUNDER BAY AWOS",
+   "id": "6048264+6048260",
+   "lat": 48.37,
+   "lon": -89.32,
+   "alt": 199.3,
+   "years": 21,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -19.4,
+     "tx": -7.7,
+     "tm": -13.6,
+     "rr": 20.5
+    },
+    {
+     "tn": -18.3,
+     "tx": -5.3,
+     "tm": -11.8,
+     "rr": 14.3
+    },
+    {
+     "tn": -11.7,
+     "tx": 1,
+     "tm": -5.3,
+     "rr": 25.2
+    },
+    {
+     "tn": -4.2,
+     "tx": 9,
+     "tm": 2.4,
+     "rr": 46.7
+    },
+    {
+     "tn": 1.9,
+     "tx": 16,
+     "tm": 9,
+     "rr": 74.1
+    },
+    {
+     "tn": 7.8,
+     "tx": 21.6,
+     "tm": 14.7,
+     "rr": 88.2
+    },
+    {
+     "tn": 11.2,
+     "tx": 25.1,
+     "tm": 18.1,
+     "rr": 82.1
+    },
+    {
+     "tn": 10,
+     "tx": 24.1,
+     "tm": 17.1,
+     "rr": 71.3
+    },
+    {
+     "tn": 5.7,
+     "tx": 19.3,
+     "tm": 12.5,
+     "rr": 67.5
+    },
+    {
+     "tn": -0.3,
+     "tx": 10.9,
+     "tm": 5.4,
+     "rr": 75.8
+    },
+    {
+     "tn": -6.7,
+     "tx": 2.9,
+     "tm": -1.9,
+     "rr": 42.3
+    },
+    {
+     "tn": -14.6,
+     "tx": -4.5,
+     "tm": -9.6,
+     "rr": 30.8
+    }
+   ],
+   "tnWarm": 11.2,
+   "warmMonth": "juil.",
+   "txWarm": 25.1,
+   "tnCold": -19.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 748,
+   "gddYearDaily": 749,
+   "gddSummerMonthly": 689,
+   "frostDays": 201.3,
+   "lastSpringFrost": "29 mai",
+   "firstAutumnFrost": "17 sept.",
+   "frostFreeDays": 111,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 585,
+   "rrWarmHalf": 430,
+   "dryMonths": 3,
+   "distanceKm": 5,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station THUNDER BAY AWOS (Climate ID 6048264+6048260) à 5 km, 21 années complètes 1991-2020",
+   "note": "THUNDER BAY AWOS (Climate ID 6048264+6048260, 5.3 km) n'a que 21 années complètes 1991-2020"
+  },
+  {
+   "name": "Kelowna",
+   "station": "KELOWNA A",
+   "id": "1123970+1123965+1123939",
+   "lat": 49.96,
+   "lon": -119.38,
+   "alt": 429.5,
+   "years": 21,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -6,
+     "tx": 0.6,
+     "tm": -2.7,
+     "rr": 25.3
+    },
+    {
+     "tn": -5.5,
+     "tx": 3.4,
+     "tm": -1,
+     "rr": 16
+    },
+    {
+     "tn": -2.2,
+     "tx": 9.6,
+     "tm": 3.7,
+     "rr": 18.1
+    },
+    {
+     "tn": 1,
+     "tx": 15.3,
+     "tm": 8.2,
+     "rr": 23.4
+    },
+    {
+     "tn": 5.4,
+     "tx": 20.9,
+     "tm": 13.2,
+     "rr": 37.5
+    },
+    {
+     "tn": 9.1,
+     "tx": 24.2,
+     "tm": 16.7,
+     "rr": 40.5
+    },
+    {
+     "tn": 11.4,
+     "tx": 28.7,
+     "tm": 20.1,
+     "rr": 26.6
+    },
+    {
+     "tn": 10.6,
+     "tx": 28.2,
+     "tm": 19.4,
+     "rr": 21.7
+    },
+    {
+     "tn": 6.4,
+     "tx": 22.2,
+     "tm": 14.3,
+     "rr": 25.3
+    },
+    {
+     "tn": 1.3,
+     "tx": 13.1,
+     "tm": 7.2,
+     "rr": 29.9
+    },
+    {
+     "tn": -2.3,
+     "tx": 5.8,
+     "tm": 1.7,
+     "rr": 32.2
+    },
+    {
+     "tn": -5.6,
+     "tx": 1,
+     "tm": -2.3,
+     "rr": 28.6
+    }
+   ],
+   "tnWarm": 11.4,
+   "warmMonth": "juil.",
+   "txWarm": 28.7,
+   "tnCold": -6,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1050,
+   "gddYearDaily": 1051,
+   "gddSummerMonthly": 1033,
+   "frostDays": 148.5,
+   "lastSpringFrost": "13 mai",
+   "firstAutumnFrost": "30 sept.",
+   "frostFreeDays": 140,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 345,
+   "rrWarmHalf": 175,
+   "dryMonths": 9,
+   "distanceKm": 11,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station KELOWNA A (Climate ID 1123970+1123965+1123939) à 11 km, 21 années complètes 1991-2020",
+   "note": "KELOWNA QUAILS GATE (Climate ID 1123993, 7.7 km) n'a que 8 années complètes 1991-2020 ; KELOWNA A (Climate ID 1123970+1123965+1123939, 11.4 km) n'a que 21 années complètes 1991-2020"
+  },
+  {
+   "name": "Leamington",
+   "station": "KINGSVILLE MOE",
+   "id": "6134190",
+   "lat": 42.04,
+   "lon": -82.67,
+   "alt": 200,
+   "years": 20,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -6.6,
+     "tx": -0.3,
+     "tm": -3.5,
+     "rr": 57.5
+    },
+    {
+     "tn": -5.9,
+     "tx": 0.9,
+     "tm": -2.5,
+     "rr": 49.5
+    },
+    {
+     "tn": -1.9,
+     "tx": 5.8,
+     "tm": 1.9,
+     "rr": 62.7
+    },
+    {
+     "tn": 3.7,
+     "tx": 12.4,
+     "tm": 8,
+     "rr": 99.5
+    },
+    {
+     "tn": 10.2,
+     "tx": 19.2,
+     "tm": 14.7,
+     "rr": 90.4
+    },
+    {
+     "tn": 16.2,
+     "tx": 24.7,
+     "tm": 20.4,
+     "rr": 69.5
+    },
+    {
+     "tn": 18.7,
+     "tx": 27,
+     "tm": 22.9,
+     "rr": 76.3
+    },
+    {
+     "tn": 17.9,
+     "tx": 26.1,
+     "tm": 22,
+     "rr": 79.6
+    },
+    {
+     "tn": 14.3,
+     "tx": 22.5,
+     "tm": 18.4,
+     "rr": 80.9
+    },
+    {
+     "tn": 8.2,
+     "tx": 15.6,
+     "tm": 11.9,
+     "rr": 72.6
+    },
+    {
+     "tn": 2,
+     "tx": 8.2,
+     "tm": 5.1,
+     "rr": 64.4
+    },
+    {
+     "tn": -2.6,
+     "tx": 2.8,
+     "tm": 0.1,
+     "rr": 54.7
+    }
+   ],
+   "tnWarm": 18.7,
+   "warmMonth": "juil.",
+   "txWarm": 27,
+   "tnCold": -6.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 1,
+   "gddSummerDaily": 1554,
+   "gddYearDaily": 1569,
+   "gddSummerMonthly": 1544,
+   "frostDays": 111.7,
+   "lastSpringFrost": "23 avr.",
+   "firstAutumnFrost": "27 oct.",
+   "frostFreeDays": 187,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 819,
+   "rrWarmHalf": 496,
+   "dryMonths": 0,
+   "distanceKm": 6,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station KINGSVILLE MOE (Climate ID 6134190) à 6 km, 20 années complètes 1991-2020",
+   "note": "KINGSVILLE MOE (Climate ID 6134190, 5.9 km) n'a que 20 années complètes 1991-2020"
+  },
+  {
+   "name": "Sherbrooke",
+   "station": "LENNOXVILLE",
+   "id": "7024280",
+   "lat": 45.37,
+   "lon": -71.82,
+   "alt": 181,
+   "years": 28,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -14.9,
+     "tx": -4.1,
+     "tm": -9.5,
+     "rr": 69.8
+    },
+    {
+     "tn": -14.2,
+     "tx": -2.3,
+     "tm": -8.3,
+     "rr": 60.5
+    },
+    {
+     "tn": -8.3,
+     "tx": 3.1,
+     "tm": -2.6,
+     "rr": 66.5
+    },
+    {
+     "tn": -0.6,
+     "tx": 10.7,
+     "tm": 5.1,
+     "rr": 80.3
+    },
+    {
+     "tn": 5.7,
+     "tx": 18.6,
+     "tm": 12.2,
+     "rr": 90.8
+    },
+    {
+     "tn": 11,
+     "tx": 23.3,
+     "tm": 17.2,
+     "rr": 100.8
+    },
+    {
+     "tn": 13.7,
+     "tx": 25.7,
+     "tm": 19.7,
+     "rr": 108
+    },
+    {
+     "tn": 12.6,
+     "tx": 24.7,
+     "tm": 18.7,
+     "rr": 102.8
+    },
+    {
+     "tn": 8.1,
+     "tx": 20.6,
+     "tm": 14.4,
+     "rr": 86.6
+    },
+    {
+     "tn": 2.5,
+     "tx": 13,
+     "tm": 7.8,
+     "rr": 97.8
+    },
+    {
+     "tn": -2.8,
+     "tx": 6.1,
+     "tm": 1.6,
+     "rr": 74.4
+    },
+    {
+     "tn": -9.6,
+     "tx": -0.7,
+     "tm": -5.2,
+     "rr": 81.7
+    }
+   ],
+   "tnWarm": 13.7,
+   "warmMonth": "juil.",
+   "txWarm": 25.7,
+   "tnCold": -14.9,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1034,
+   "gddYearDaily": 1038,
+   "gddSummerMonthly": 983,
+   "frostDays": 164.9,
+   "lastSpringFrost": "14 mai",
+   "firstAutumnFrost": "1 oct.",
+   "frostFreeDays": 139,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 987,
+   "rrWarmHalf": 569,
+   "dryMonths": 0,
+   "distanceKm": 7,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station LENNOXVILLE (Climate ID 7024280) à 7 km, 28 années complètes 1991-2020",
+   "note": "LENNOXVILLE (Climate ID 7024280, 7 km) n'a que 28 années complètes 1991-2020"
+  },
+  {
+   "name": "Trois-Rivières",
+   "station": "TROIS-RIVIERES",
+   "id": "7018562",
+   "lat": 46.35,
+   "lon": -72.52,
+   "alt": 6,
+   "years": 24,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -14.4,
+     "tx": -5.8,
+     "tm": -10.1,
+     "rr": 65.8
+    },
+    {
+     "tn": -13.1,
+     "tx": -3.9,
+     "tm": -8.5,
+     "rr": 55.9
+    },
+    {
+     "tn": -7.3,
+     "tx": 1.2,
+     "tm": -3.1,
+     "rr": 57.9
+    },
+    {
+     "tn": 0.3,
+     "tx": 8.7,
+     "tm": 4.6,
+     "rr": 84.5
+    },
+    {
+     "tn": 7.7,
+     "tx": 17.2,
+     "tm": 12.5,
+     "rr": 71.9
+    },
+    {
+     "tn": 13.6,
+     "tx": 22.4,
+     "tm": 18,
+     "rr": 97.4
+    },
+    {
+     "tn": 16.7,
+     "tx": 25,
+     "tm": 20.9,
+     "rr": 96.7
+    },
+    {
+     "tn": 15.6,
+     "tx": 24.1,
+     "tm": 19.9,
+     "rr": 83.3
+    },
+    {
+     "tn": 11,
+     "tx": 19.8,
+     "tm": 15.4,
+     "rr": 77.2
+    },
+    {
+     "tn": 5,
+     "tx": 12.2,
+     "tm": 8.6,
+     "rr": 96
+    },
+    {
+     "tn": -1.4,
+     "tx": 4.8,
+     "tm": 1.7,
+     "rr": 74.3
+    },
+    {
+     "tn": -8.7,
+     "tx": -2.1,
+     "tm": -5.4,
+     "rr": 88.9
+    }
+   ],
+   "tnWarm": 16.7,
+   "warmMonth": "juil.",
+   "txWarm": 25,
+   "tnCold": -14.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1171,
+   "gddYearDaily": 1173,
+   "gddSummerMonthly": 1124,
+   "frostDays": 144.2,
+   "lastSpringFrost": "25 avr.",
+   "firstAutumnFrost": "24 oct.",
+   "frostFreeDays": 182,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 853,
+   "rrWarmHalf": 511,
+   "dryMonths": 0,
+   "distanceKm": 2,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station TROIS-RIVIERES (Climate ID 7018562) à 2 km, 24 années complètes 1991-2020",
+   "note": "TROIS-RIVIERES (Climate ID 7018562, 2.2 km) n'a que 24 années complètes 1991-2020"
+  },
+  {
+   "name": "Saguenay",
+   "station": "JONQUIERE",
+   "id": "7063370",
+   "lat": 48.43,
+   "lon": -71.14,
+   "alt": 135.62,
+   "years": 23,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -19.4,
+     "tx": -9.4,
+     "tm": -14.4,
+     "rr": 56.7
+    },
+    {
+     "tn": -17.7,
+     "tx": -6.9,
+     "tm": -12.4,
+     "rr": 48.3
+    },
+    {
+     "tn": -11.4,
+     "tx": -0.7,
+     "tm": -6,
+     "rr": 58
+    },
+    {
+     "tn": -2.7,
+     "tx": 7.5,
+     "tm": 2.4,
+     "rr": 67.5
+    },
+    {
+     "tn": 4.2,
+     "tx": 16.5,
+     "tm": 10.4,
+     "rr": 75.3
+    },
+    {
+     "tn": 9.9,
+     "tx": 22.1,
+     "tm": 16,
+     "rr": 83.5
+    },
+    {
+     "tn": 13.1,
+     "tx": 24.2,
+     "tm": 18.7,
+     "rr": 107.4
+    },
+    {
+     "tn": 11.8,
+     "tx": 23,
+     "tm": 17.4,
+     "rr": 97.6
+    },
+    {
+     "tn": 7.3,
+     "tx": 18,
+     "tm": 12.7,
+     "rr": 105.3
+    },
+    {
+     "tn": 2.1,
+     "tx": 10.2,
+     "tm": 6.1,
+     "rr": 89.2
+    },
+    {
+     "tn": -4.6,
+     "tx": 2.4,
+     "tm": -1.1,
+     "rr": 71.5
+    },
+    {
+     "tn": -13.3,
+     "tx": -5.2,
+     "tm": -9.3,
+     "rr": 72
+    }
+   ],
+   "tnWarm": 13.1,
+   "warmMonth": "juil.",
+   "txWarm": 24.2,
+   "tnCold": -19.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 1,
+   "monthsTn18": 0,
+   "gddSummerDaily": 828,
+   "gddYearDaily": 830,
+   "gddSummerMonthly": 773,
+   "frostDays": 176.3,
+   "lastSpringFrost": "21 mai",
+   "firstAutumnFrost": "2 oct.",
+   "frostFreeDays": 134,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 883,
+   "rrWarmHalf": 537,
+   "dryMonths": 0,
+   "distanceKm": 6,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station JONQUIERE (Climate ID 7063370) à 6 km, 23 années complètes 1991-2020",
+   "note": "JONQUIERE (Climate ID 7063370, 5.7 km) n'a que 23 années complètes 1991-2020"
+  },
+  {
+   "name": "Rimouski",
+   "station": "RIMOUSKI",
+   "id": "7056480",
+   "lat": 48.45,
+   "lon": -68.52,
+   "alt": 35.7,
+   "years": 21,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -14.6,
+     "tx": -6.9,
+     "tm": -10.8,
+     "rr": 69
+    },
+    {
+     "tn": -13.5,
+     "tx": -5.7,
+     "tm": -9.6,
+     "rr": 65.2
+    },
+    {
+     "tn": -8,
+     "tx": -0.2,
+     "tm": -4.1,
+     "rr": 70
+    },
+    {
+     "tn": -0.9,
+     "tx": 7.3,
+     "tm": 3.2,
+     "rr": 72.8
+    },
+    {
+     "tn": 5.2,
+     "tx": 15.1,
+     "tm": 10.2,
+     "rr": 86.1
+    },
+    {
+     "tn": 10.7,
+     "tx": 20.8,
+     "tm": 15.8,
+     "rr": 86.2
+    },
+    {
+     "tn": 13.7,
+     "tx": 23.5,
+     "tm": 18.6,
+     "rr": 90.9
+    },
+    {
+     "tn": 13.2,
+     "tx": 22.6,
+     "tm": 17.9,
+     "rr": 81
+    },
+    {
+     "tn": 9.1,
+     "tx": 17.7,
+     "tm": 13.4,
+     "rr": 90.2
+    },
+    {
+     "tn": 3.6,
+     "tx": 10.3,
+     "tm": 7,
+     "rr": 95.9
+    },
+    {
+     "tn": -1.8,
+     "tx": 3.8,
+     "tm": 1,
+     "rr": 75.6
+    },
+    {
+     "tn": -9,
+     "tx": -2.9,
+     "tm": -5.9,
+     "rr": 88.6
+    }
+   ],
+   "tnWarm": 13.7,
+   "warmMonth": "juil.",
+   "txWarm": 23.5,
+   "tnCold": -14.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 836,
+   "gddYearDaily": 839,
+   "gddSummerMonthly": 792,
+   "frostDays": 164.1,
+   "lastSpringFrost": "9 mai",
+   "firstAutumnFrost": "16 oct.",
+   "frostFreeDays": 159,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 974,
+   "rrWarmHalf": 507,
+   "dryMonths": 0,
+   "distanceKm": 0,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station RIMOUSKI (Climate ID 7056480) à 0 km, 21 années complètes 1991-2020",
+   "note": "RIMOUSKI (Climate ID 7056480, 0.3 km) n'a que 21 années complètes 1991-2020"
+  },
+  {
+   "name": "Moncton",
+   "station": "MONCTON A",
+   "id": "8103200+8103201",
+   "lat": 46.11,
+   "lon": -64.68,
+   "alt": 70.7,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -13.3,
+     "tx": -3.4,
+     "tm": -8.4,
+     "rr": 102.8
+    },
+    {
+     "tn": -12.6,
+     "tx": -2.4,
+     "tm": -7.5,
+     "rr": 92.7
+    },
+    {
+     "tn": -7.5,
+     "tx": 2,
+     "tm": -2.8,
+     "rr": 108.8
+    },
+    {
+     "tn": -1.5,
+     "tx": 8.6,
+     "tm": 3.6,
+     "rr": 90.6
+    },
+    {
+     "tn": 4,
+     "tx": 16.1,
+     "tm": 10.1,
+     "rr": 93.6
+    },
+    {
+     "tn": 9.2,
+     "tx": 21.4,
+     "tm": 15.3,
+     "rr": 100.6
+    },
+    {
+     "tn": 13.3,
+     "tx": 25.1,
+     "tm": 19.2,
+     "rr": 84.8
+    },
+    {
+     "tn": 12.7,
+     "tx": 24.7,
+     "tm": 18.7,
+     "rr": 78.1
+    },
+    {
+     "tn": 8.3,
+     "tx": 20.2,
+     "tm": 14.3,
+     "rr": 105.9
+    },
+    {
+     "tn": 2.9,
+     "tx": 13.2,
+     "tm": 8,
+     "rr": 116.1
+    },
+    {
+     "tn": -2.2,
+     "tx": 6.4,
+     "tm": 2.1,
+     "rr": 105.6
+    },
+    {
+     "tn": -8.4,
+     "tx": 0.2,
+     "tm": -4.1,
+     "rr": 126.6
+    }
+   ],
+   "tnWarm": 13.3,
+   "warmMonth": "juil.",
+   "txWarm": 25.1,
+   "tnCold": -13.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 937,
+   "gddYearDaily": 942,
+   "gddSummerMonthly": 847,
+   "frostDays": 169.3,
+   "lastSpringFrost": "20 mai",
+   "firstAutumnFrost": "3 oct.",
+   "frostFreeDays": 136,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1200,
+   "rrWarmHalf": 554,
+   "dryMonths": 0,
+   "distanceKm": 9,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station MONCTON A (Climate ID 8103200+8103201) à 9 km, 30 années complètes 1991-2020",
+   "note": "MONCTON (Climate ID 8103100, 0.8 km) n'a que 18 années complètes 1991-2020 ; MONCTON A (Climate ID 8103200+8103201, 9.1 km) n'a que 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Iqaluit",
+   "station": "IQALUIT A",
+   "id": "2402590+2402591",
+   "lat": 63.75,
+   "lon": -68.55,
+   "alt": 33.5,
+   "years": 23,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -29.9,
+     "tx": -22,
+     "tm": -26,
+     "rr": 20.5
+    },
+    {
+     "tn": -30.9,
+     "tx": -22.6,
+     "tm": -26.7,
+     "rr": 17.8
+    },
+    {
+     "tn": -27.3,
+     "tx": -17.6,
+     "tm": -22.5,
+     "rr": 17.5
+    },
+    {
+     "tn": -18.1,
+     "tx": -8.9,
+     "tm": -13.5,
+     "rr": 25.4
+    },
+    {
+     "tn": -6.2,
+     "tx": -0.4,
+     "tm": -3.3,
+     "rr": 24.6
+    },
+    {
+     "tn": 0.7,
+     "tx": 6.9,
+     "tm": 3.8,
+     "rr": 48.4
+    },
+    {
+     "tn": 4.4,
+     "tx": 12.3,
+     "tm": 8.4,
+     "rr": 43.1
+    },
+    {
+     "tn": 3.8,
+     "tx": 11,
+     "tm": 7.4,
+     "rr": 57.9
+    },
+    {
+     "tn": 0.3,
+     "tx": 5.5,
+     "tm": 2.9,
+     "rr": 52.8
+    },
+    {
+     "tn": -5.6,
+     "tx": -0.4,
+     "tm": -3,
+     "rr": 32.5
+    },
+    {
+     "tn": -14.6,
+     "tx": -7.3,
+     "tm": -11,
+     "rr": 22.8
+    },
+    {
+     "tn": -23,
+     "tx": -14.5,
+     "tm": -18.8,
+     "rr": 21
+    }
+   ],
+   "tnWarm": 4.4,
+   "warmMonth": "juil.",
+   "txWarm": 12.3,
+   "tnCold": -30.9,
+   "coldMonth": "févr.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 30,
+   "gddYearDaily": 30,
+   "gddSummerMonthly": 0,
+   "frostDays": 256.4,
+   "lastSpringFrost": "17 juin",
+   "firstAutumnFrost": "4 sept.",
+   "frostFreeDays": 79,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 299,
+   "rrWarmHalf": 252,
+   "dryMonths": 7,
+   "distanceKm": 2,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station IQALUIT A (Climate ID 2402590+2402591) à 2 km, 23 années complètes 1991-2020",
+   "note": "IQALUIT UA (Climate ID 2402594, 1.2 km) n'a que 9 années complètes 1991-2020 ; IQALUIT A (Climate ID 2402590+2402591, 1.6 km) n'a que 23 années complètes 1991-2020"
+  },
+  {
+   "name": "London (ON)",
+   "missing": true,
+   "reason": "aucun site à moins de 30 km avec 20 années complètes 1991-2020 (LONDON INT'L AIRPORT 8.5 km : 11 a ; DORCHESTER 16.6 km : 0 a ; ST THOMAS WPCP 23.8 km : 16 a)"
+  },
+  {
+   "name": "Kitchener",
+   "station": "ROSEVILLE",
+   "id": "6147188",
+   "lat": 43.35,
+   "lon": -80.47,
+   "alt": 328,
+   "years": 25,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -9.8,
+     "tx": -2.5,
+     "tm": -6.1,
+     "rr": 75.1
+    },
+    {
+     "tn": -9.4,
+     "tx": -1.3,
+     "tm": -5.4,
+     "rr": 58.5
+    },
+    {
+     "tn": -5,
+     "tx": 3.9,
+     "tm": -0.5,
+     "rr": 59.5
+    },
+    {
+     "tn": 1,
+     "tx": 11.5,
+     "tm": 6.3,
+     "rr": 85.1
+    },
+    {
+     "tn": 7.2,
+     "tx": 19.1,
+     "tm": 13.2,
+     "rr": 78.7
+    },
+    {
+     "tn": 13,
+     "tx": 24.1,
+     "tm": 18.6,
+     "rr": 81.9
+    },
+    {
+     "tn": 14.8,
+     "tx": 26.3,
+     "tm": 20.6,
+     "rr": 97.6
+    },
+    {
+     "tn": 13.8,
+     "tx": 25.3,
+     "tm": 19.6,
+     "rr": 79.6
+    },
+    {
+     "tn": 9.9,
+     "tx": 21.4,
+     "tm": 15.7,
+     "rr": 82.8
+    },
+    {
+     "tn": 4.6,
+     "tx": 14,
+     "tm": 9.3,
+     "rr": 86.7
+    },
+    {
+     "tn": -0.8,
+     "tx": 6.6,
+     "tm": 2.9,
+     "rr": 79.1
+    },
+    {
+     "tn": -5.8,
+     "tx": 0.6,
+     "tm": -2.6,
+     "rr": 68.9
+    }
+   ],
+   "tnWarm": 14.8,
+   "warmMonth": "juil.",
+   "txWarm": 26.3,
+   "tnCold": -9.8,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1198,
+   "gddYearDaily": 1207,
+   "gddSummerMonthly": 1153,
+   "frostDays": 145.6,
+   "lastSpringFrost": "10 mai",
+   "firstAutumnFrost": "9 oct.",
+   "frostFreeDays": 152,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 883,
+   "rrWarmHalf": 506,
+   "dryMonths": 0,
+   "distanceKm": 9,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station ROSEVILLE (Climate ID 6147188) à 9 km, 25 années complètes 1991-2020",
+   "note": "ROSEVILLE (Climate ID 6147188, 9 km) n'a que 25 années complètes 1991-2020"
+  },
+  {
+   "name": "Windsor (ON)",
+   "station": "WINDSOR A",
+   "id": "6139525+6139527+6139530",
+   "lat": 42.28,
+   "lon": -82.96,
+   "alt": 189.6,
+   "years": 29,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -7.1,
+     "tx": -0.1,
+     "tm": -3.7,
+     "rr": 69.2
+    },
+    {
+     "tn": -6.4,
+     "tx": 1.3,
+     "tm": -2.5,
+     "rr": 61.3
+    },
+    {
+     "tn": -2.2,
+     "tx": 6.7,
+     "tm": 2.3,
+     "rr": 73.1
+    },
+    {
+     "tn": 3.4,
+     "tx": 13.9,
+     "tm": 8.7,
+     "rr": 91.2
+    },
+    {
+     "tn": 9.8,
+     "tx": 20.7,
+     "tm": 15.3,
+     "rr": 100.6
+    },
+    {
+     "tn": 15.5,
+     "tx": 26,
+     "tm": 20.8,
+     "rr": 83
+    },
+    {
+     "tn": 17.9,
+     "tx": 28.2,
+     "tm": 23.1,
+     "rr": 94.6
+    },
+    {
+     "tn": 17.2,
+     "tx": 27,
+     "tm": 22.1,
+     "rr": 76.3
+    },
+    {
+     "tn": 13,
+     "tx": 23.2,
+     "tm": 18.1,
+     "rr": 88.1
+    },
+    {
+     "tn": 7,
+     "tx": 16.2,
+     "tm": 11.6,
+     "rr": 75.5
+    },
+    {
+     "tn": 1.2,
+     "tx": 8.8,
+     "tm": 5,
+     "rr": 74.7
+    },
+    {
+     "tn": -3.6,
+     "tx": 2.7,
+     "tm": -0.5,
+     "rr": 69
+    }
+   ],
+   "tnWarm": 17.9,
+   "warmMonth": "juil.",
+   "txWarm": 28.2,
+   "tnCold": -7.1,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1644,
+   "gddYearDaily": 1667,
+   "gddSummerMonthly": 1562,
+   "frostDays": 115.5,
+   "lastSpringFrost": "17 avr.",
+   "firstAutumnFrost": "31 oct.",
+   "frostFreeDays": 197,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 958,
+   "rrWarmHalf": 534,
+   "dryMonths": 0,
+   "distanceKm": 5,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station WINDSOR A (Climate ID 6139525+6139527+6139530) à 5 km, 29 années complètes 1991-2020",
+   "note": "WINDSOR A (Climate ID 6139525+6139527+6139530, 5.2 km) n'a que 29 années complètes 1991-2020"
+  },
+  {
+   "name": "Sudbury",
+   "station": "SUDBURY A",
+   "id": "6068150+6068153",
+   "lat": 46.63,
+   "lon": -80.8,
+   "alt": 348.39,
+   "years": 28,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -17.4,
+     "tx": -7.8,
+     "tm": -12.6,
+     "rr": 66.4
+    },
+    {
+     "tn": -16.2,
+     "tx": -5.9,
+     "tm": -11.1,
+     "rr": 51.1
+    },
+    {
+     "tn": -10.2,
+     "tx": 0.4,
+     "tm": -4.9,
+     "rr": 57.6
+    },
+    {
+     "tn": -2.2,
+     "tx": 8.4,
+     "tm": 3.1,
+     "rr": 70.4
+    },
+    {
+     "tn": 5.3,
+     "tx": 17.4,
+     "tm": 11.4,
+     "rr": 79.9
+    },
+    {
+     "tn": 10.9,
+     "tx": 22.6,
+     "tm": 16.8,
+     "rr": 75
+    },
+    {
+     "tn": 13.3,
+     "tx": 24.9,
+     "tm": 19.1,
+     "rr": 83.9
+    },
+    {
+     "tn": 12.5,
+     "tx": 23.5,
+     "tm": 18,
+     "rr": 93
+    },
+    {
+     "tn": 8.1,
+     "tx": 18.7,
+     "tm": 13.4,
+     "rr": 94.9
+    },
+    {
+     "tn": 2,
+     "tx": 10.5,
+     "tm": 6.2,
+     "rr": 98.8
+    },
+    {
+     "tn": -4.6,
+     "tx": 2.7,
+     "tm": -0.9,
+     "rr": 75.3
+    },
+    {
+     "tn": -11.9,
+     "tx": -4.1,
+     "tm": -8,
+     "rr": 69
+    }
+   ],
+   "tnWarm": 13.3,
+   "warmMonth": "juil.",
+   "txWarm": 24.9,
+   "tnCold": -17.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 969,
+   "gddYearDaily": 970,
+   "gddSummerMonthly": 881,
+   "frostDays": 177,
+   "lastSpringFrost": "16 mai",
+   "firstAutumnFrost": "2 oct.",
+   "frostFreeDays": 139,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 918,
+   "rrWarmHalf": 497,
+   "dryMonths": 0,
+   "distanceKm": 21,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station SUDBURY A (Climate ID 6068150+6068153) à 21 km, 28 années complètes 1991-2020",
+   "note": "SUDBURY A (Climate ID 6068150+6068153, 21.3 km) n'a que 28 années complètes 1991-2020"
+  },
+  {
+   "name": "Kamloops",
+   "station": "KAMLOOPS A",
+   "id": "1163780+1163781",
+   "lat": 50.7,
+   "lon": -120.44,
+   "alt": 345.3,
+   "years": 29,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -5.6,
+     "tx": 0.5,
+     "tm": -2.6,
+     "rr": 20.7
+    },
+    {
+     "tn": -4.3,
+     "tx": 3.9,
+     "tm": -0.2,
+     "rr": 14.3
+    },
+    {
+     "tn": -0.6,
+     "tx": 10.7,
+     "tm": 5.1,
+     "rr": 15.2
+    },
+    {
+     "tn": 3.2,
+     "tx": 16.5,
+     "tm": 9.9,
+     "rr": 13.6
+    },
+    {
+     "tn": 8,
+     "tx": 21.9,
+     "tm": 15,
+     "rr": 27.4
+    },
+    {
+     "tn": 11.5,
+     "tx": 25.2,
+     "tm": 18.4,
+     "rr": 38.3
+    },
+    {
+     "tn": 14.4,
+     "tx": 29.4,
+     "tm": 21.9,
+     "rr": 28.1
+    },
+    {
+     "tn": 13.7,
+     "tx": 28.9,
+     "tm": 21.3,
+     "rr": 19.6
+    },
+    {
+     "tn": 9.1,
+     "tx": 22.8,
+     "tm": 16,
+     "rr": 25.9
+    },
+    {
+     "tn": 3.4,
+     "tx": 13.6,
+     "tm": 8.5,
+     "rr": 23.3
+    },
+    {
+     "tn": -1.1,
+     "tx": 5.8,
+     "tm": 2.3,
+     "rr": 26.3
+    },
+    {
+     "tn": -4.9,
+     "tx": 1,
+     "tm": -2,
+     "rr": 25.5
+    }
+   ],
+   "tnWarm": 14.4,
+   "warmMonth": "juil.",
+   "txWarm": 29.4,
+   "tnCold": -5.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1374,
+   "gddYearDaily": 1380,
+   "gddSummerMonthly": 1306,
+   "frostDays": 115.9,
+   "lastSpringFrost": "24 avr.",
+   "firstAutumnFrost": "11 oct.",
+   "frostFreeDays": 171,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 275,
+   "rrWarmHalf": 153,
+   "dryMonths": 11,
+   "distanceKm": 9,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station KAMLOOPS A (Climate ID 1163780+1163781) à 9 km, 29 années complètes 1991-2020",
+   "note": "KAMLOOPS A (Climate ID 1163780+1163781, 9.9 km) n'a que 29 années complètes 1991-2020"
+  },
+  {
+   "name": "Prince George",
+   "station": "PRINCE GEORGE STP",
+   "id": "1096468",
+   "lat": 53.88,
+   "lon": -122.77,
+   "alt": 579,
+   "years": 26,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -10.4,
+     "tx": -2.6,
+     "tm": -6.5,
+     "rr": 58.6
+    },
+    {
+     "tn": -8.4,
+     "tx": 0.8,
+     "tm": -3.8,
+     "rr": 36.3
+    },
+    {
+     "tn": -5,
+     "tx": 6.2,
+     "tm": 0.6,
+     "rr": 32.2
+    },
+    {
+     "tn": -0.6,
+     "tx": 12.1,
+     "tm": 5.8,
+     "rr": 36
+    },
+    {
+     "tn": 4.4,
+     "tx": 18,
+     "tm": 11.2,
+     "rr": 46.6
+    },
+    {
+     "tn": 8.4,
+     "tx": 21.2,
+     "tm": 14.8,
+     "rr": 64.8
+    },
+    {
+     "tn": 10.4,
+     "tx": 23.5,
+     "tm": 16.9,
+     "rr": 60.8
+    },
+    {
+     "tn": 9.5,
+     "tx": 23,
+     "tm": 16.2,
+     "rr": 46.9
+    },
+    {
+     "tn": 5.6,
+     "tx": 17.5,
+     "tm": 11.6,
+     "rr": 55.5
+    },
+    {
+     "tn": 0.8,
+     "tx": 10,
+     "tm": 5.3,
+     "rr": 62.7
+    },
+    {
+     "tn": -4,
+     "tx": 2.6,
+     "tm": -0.7,
+     "rr": 54.1
+    },
+    {
+     "tn": -8.7,
+     "tx": -1.7,
+     "tm": -5.2,
+     "rr": 48.7
+    }
+   ],
+   "tnWarm": 10.4,
+   "warmMonth": "juil.",
+   "txWarm": 23.5,
+   "tnCold": -10.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 671,
+   "gddYearDaily": 671,
+   "gddSummerMonthly": 637,
+   "frostDays": 170.2,
+   "lastSpringFrost": "15 mai",
+   "firstAutumnFrost": "22 sept.",
+   "frostFreeDays": 130,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 581,
+   "rrWarmHalf": 311,
+   "dryMonths": 0,
+   "distanceKm": 4,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station PRINCE GEORGE STP (Climate ID 1096468) à 4 km, 26 années complètes 1991-2020",
+   "note": "PRINCE GEORGE STP (Climate ID 1096468, 4.2 km) n'a que 26 années complètes 1991-2020"
+  },
+  {
+   "name": "Lethbridge",
+   "station": "LETHBRIDGE CDA",
+   "id": "3033890",
+   "lat": 49.7,
+   "lon": -112.77,
+   "alt": 910,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -11.3,
+     "tx": 0.4,
+     "tm": -5.5,
+     "rr": 6.7
+    },
+    {
+     "tn": -9.8,
+     "tx": 2.4,
+     "tm": -3.7,
+     "rr": 6.6
+    },
+    {
+     "tn": -6.3,
+     "tx": 6.2,
+     "tm": -0.1,
+     "rr": 9.7
+    },
+    {
+     "tn": -0.7,
+     "tx": 12.2,
+     "tm": 5.8,
+     "rr": 21.6
+    },
+    {
+     "tn": 4.5,
+     "tx": 17.8,
+     "tm": 11.2,
+     "rr": 46.6
+    },
+    {
+     "tn": 9.1,
+     "tx": 21.6,
+     "tm": 15.4,
+     "rr": 83.8
+    },
+    {
+     "tn": 11.6,
+     "tx": 26.6,
+     "tm": 19.1,
+     "rr": 32.2
+    },
+    {
+     "tn": 10.4,
+     "tx": 26.3,
+     "tm": 18.4,
+     "rr": 27.9
+    },
+    {
+     "tn": 6.3,
+     "tx": 21,
+     "tm": 13.7,
+     "rr": 29.8
+    },
+    {
+     "tn": 0.5,
+     "tx": 13.3,
+     "tm": 6.9,
+     "rr": 17.1
+    },
+    {
+     "tn": -5.8,
+     "tx": 5.6,
+     "tm": -0.1,
+     "rr": 7.2
+    },
+    {
+     "tn": -10.3,
+     "tx": 1,
+     "tm": -4.6,
+     "rr": 8.1
+    }
+   ],
+   "tnWarm": 11.6,
+   "warmMonth": "juil.",
+   "txWarm": 26.6,
+   "tnCold": -11.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 930,
+   "gddYearDaily": 936,
+   "gddSummerMonthly": 849,
+   "frostDays": 161.4,
+   "lastSpringFrost": "13 mai",
+   "firstAutumnFrost": "25 sept.",
+   "frostFreeDays": 135,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 267,
+   "rrWarmHalf": 242,
+   "dryMonths": 9,
+   "distanceKm": 3,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station LETHBRIDGE CDA (Climate ID 3033890) à 3 km, 22 années complètes 1991-2020",
+   "note": "LETHBRIDGE CDA (Climate ID 3033890, 3.5 km) n'a que 22 années complètes 1991-2020"
+  },
+  {
+   "name": "Fredericton",
+   "missing": true,
+   "reason": "aucun site à moins de 30 km avec 20 années complètes 1991-2020 (FREDERICTON AQUATIC CENTRE C/S 2 km : 11 a ; FREDERICTON CDA CS 5.1 km : 18 a ; MACTAQUAC PROV PARK 18.1 km : 14 a ; FREDERICTON A 13.4 km : 19 a)"
+  },
+  {
+   "name": "Charlottetown",
+   "station": "CHARLOTTETOWN A",
+   "id": "8300300+8300301",
+   "lat": 46.29,
+   "lon": -63.13,
+   "alt": 48.8,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -11.5,
+     "tx": -2.9,
+     "tm": -7.2,
+     "rr": 98
+    },
+    {
+     "tn": -11.5,
+     "tx": -2.7,
+     "tm": -7.1,
+     "rr": 90
+    },
+    {
+     "tn": -6.8,
+     "tx": 1.1,
+     "tm": -2.9,
+     "rr": 84.4
+    },
+    {
+     "tn": -1.3,
+     "tx": 7.3,
+     "tm": 3,
+     "rr": 79.1
+    },
+    {
+     "tn": 3.9,
+     "tx": 14.3,
+     "tm": 9.2,
+     "rr": 80.2
+    },
+    {
+     "tn": 9.5,
+     "tx": 19.5,
+     "tm": 14.6,
+     "rr": 90.1
+    },
+    {
+     "tn": 14.4,
+     "tx": 23.6,
+     "tm": 19,
+     "rr": 73.1
+    },
+    {
+     "tn": 14.1,
+     "tx": 23.3,
+     "tm": 18.7,
+     "rr": 98.1
+    },
+    {
+     "tn": 10,
+     "tx": 19.1,
+     "tm": 14.6,
+     "rr": 99.9
+    },
+    {
+     "tn": 4.7,
+     "tx": 12.7,
+     "tm": 8.8,
+     "rr": 119.5
+    },
+    {
+     "tn": -0.3,
+     "tx": 6.7,
+     "tm": 3.2,
+     "rr": 111.3
+    },
+    {
+     "tn": -6.1,
+     "tx": 1,
+     "tm": -2.5,
+     "rr": 123.7
+    }
+   ],
+   "tnWarm": 14.4,
+   "warmMonth": "juil.",
+   "txWarm": 23.6,
+   "tnCold": -11.5,
+   "coldMonth": "févr.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 905,
+   "gddYearDaily": 910,
+   "gddSummerMonthly": 824,
+   "frostDays": 157.8,
+   "lastSpringFrost": "20 mai",
+   "firstAutumnFrost": "17 oct.",
+   "frostFreeDays": 150,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1126,
+   "rrWarmHalf": 521,
+   "dryMonths": 0,
+   "distanceKm": 6,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station CHARLOTTETOWN A (Climate ID 8300300+8300301) à 6 km, 30 années complètes 1991-2020",
+   "note": "CHARLOTTETOWN A (Climate ID 8300300+8300301, 6.2 km) n'a que 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Saint John (NB)",
+   "station": "SAINT JOHN A",
+   "id": "8104900+8104901",
+   "lat": 45.32,
+   "lon": -65.89,
+   "alt": 108.8,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -13.2,
+     "tx": -2.4,
+     "tm": -7.8,
+     "rr": 119.4
+    },
+    {
+     "tn": -12.6,
+     "tx": -1.4,
+     "tm": -7,
+     "rr": 101.5
+    },
+    {
+     "tn": -7.6,
+     "tx": 2.6,
+     "tm": -2.5,
+     "rr": 106.5
+    },
+    {
+     "tn": -1.6,
+     "tx": 8.9,
+     "tm": 3.7,
+     "rr": 99.1
+    },
+    {
+     "tn": 3.5,
+     "tx": 15.2,
+     "tm": 9.4,
+     "rr": 96.7
+    },
+    {
+     "tn": 8.2,
+     "tx": 20,
+     "tm": 14.1,
+     "rr": 102.1
+    },
+    {
+     "tn": 11.6,
+     "tx": 23.1,
+     "tm": 17.3,
+     "rr": 87.2
+    },
+    {
+     "tn": 11.2,
+     "tx": 23,
+     "tm": 17.1,
+     "rr": 75.8
+    },
+    {
+     "tn": 7.5,
+     "tx": 19,
+     "tm": 13.3,
+     "rr": 112.2
+    },
+    {
+     "tn": 2.7,
+     "tx": 12.8,
+     "tm": 7.8,
+     "rr": 137.6
+    },
+    {
+     "tn": -2.1,
+     "tx": 6.9,
+     "tm": 2.4,
+     "rr": 137.7
+    },
+    {
+     "tn": -8.3,
+     "tx": 1.2,
+     "tm": -3.6,
+     "rr": 142.2
+    }
+   ],
+   "tnWarm": 11.6,
+   "warmMonth": "juil.",
+   "txWarm": 23.1,
+   "tnCold": -13.2,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 731,
+   "gddYearDaily": 734,
+   "gddSummerMonthly": 669,
+   "frostDays": 170.2,
+   "lastSpringFrost": "23 mai",
+   "firstAutumnFrost": "26 sept.",
+   "frostFreeDays": 126,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1306,
+   "rrWarmHalf": 573,
+   "dryMonths": 0,
+   "distanceKm": 14,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station SAINT JOHN A (Climate ID 8104900+8104901) à 14 km, 30 années complètes 1991-2020",
+   "note": "SAINT JOHN A (Climate ID 8104900+8104901, 14.1 km) n'a que 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Hamilton (Ontario)",
+   "station": "HAMILTON RBG CS",
+   "id": "6153301",
+   "lat": 43.29,
+   "lon": -79.91,
+   "alt": 102,
+   "years": 20,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -7.9,
+     "tx": -0.1,
+     "tm": -4,
+     "rr": 56.3
+    },
+    {
+     "tn": -7.6,
+     "tx": 1,
+     "tm": -3.3,
+     "rr": 53.1
+    },
+    {
+     "tn": -3.6,
+     "tx": 5.6,
+     "tm": 1,
+     "rr": 67.5
+    },
+    {
+     "tn": 1.9,
+     "tx": 12.3,
+     "tm": 7.1,
+     "rr": 83
+    },
+    {
+     "tn": 7.8,
+     "tx": 19.2,
+     "tm": 13.5,
+     "rr": 75.8
+    },
+    {
+     "tn": 12.9,
+     "tx": 24.5,
+     "tm": 18.7,
+     "rr": 76.9
+    },
+    {
+     "tn": 15.6,
+     "tx": 27.5,
+     "tm": 21.6,
+     "rr": 81.3
+    },
+    {
+     "tn": 15,
+     "tx": 26.6,
+     "tm": 20.8,
+     "rr": 55.5
+    },
+    {
+     "tn": 11.3,
+     "tx": 23,
+     "tm": 17.2,
+     "rr": 67
+    },
+    {
+     "tn": 5.5,
+     "tx": 15.5,
+     "tm": 10.5,
+     "rr": 72.5
+    },
+    {
+     "tn": 0.8,
+     "tx": 9.1,
+     "tm": 4.9,
+     "rr": 60.7
+    },
+    {
+     "tn": -3.9,
+     "tx": 2.9,
+     "tm": -0.5,
+     "rr": 56.8
+    }
+   ],
+   "tnWarm": 15.6,
+   "warmMonth": "juil.",
+   "txWarm": 27.5,
+   "tnCold": -7.9,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1372,
+   "gddYearDaily": 1388,
+   "gddSummerMonthly": 1297,
+   "frostDays": 126.1,
+   "lastSpringFrost": "4 mai",
+   "firstAutumnFrost": "16 oct.",
+   "frostFreeDays": 164,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 768,
+   "rrWarmHalf": 439,
+   "dryMonths": 0,
+   "distanceKm": 7,
+   "source": "ECCC, données climatiques quotidiennes (Licence du gouvernement ouvert – Canada), station HAMILTON RBG CS (Climate ID 6153301) à 7 km, 20 années complètes 1991-2020",
+   "note": "HAMILTON RBG CS (Climate ID 6153301, 6.6 km) n'a que 20 années complètes 1991-2020"
+  }
+ ]
+}

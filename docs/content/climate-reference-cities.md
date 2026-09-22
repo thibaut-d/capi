@@ -2082,3 +2082,141 @@ clairsemé pour faire mieux ; HadUK-Grid (compte CEDA) reste la voie pour les co
 `station_normales`, `licence` ; zone, cases et modificateurs inchangés pour les trois) : Leeds
 (9 cellules), Glasgow (6), Margate (9). `mois_le_plus_froid` n'a pas été touché (Leeds : janvier
 mesuré, février sur la page ; Glasgow : décembre mesuré, janvier sur la page). Aucune zone ne change.
+
+
+## Normales ECCC (Canada) pour 33 des 35 villes canadiennes (2026-09-22)
+
+**Source.** Les données climatiques quotidiennes d'Environnement et Changement climatique Canada
+(climate.weather.gc.ca, `bulk_data_e.html?format=csv&stationID=…&Year=…&timeframe=2`, un CSV par
+station et par année : Max Temp, Min Temp, Mean Temp, Total Precip ; vide = manquant, drapeau `M` =
+manquant, `E` = estimé, gardé) et l'inventaire des stations (`Station Inventory EN.csv`, 8 637
+stations, colonnes DLY First/Last Year), sous **Licence du gouvernement ouvert – Canada** —
+réutilisation commerciale permise avec la mention « Contains information licensed under the Open
+Government Licence – Canada » (Environnement et Changement climatique Canada). 1 368 fichiers
+(Station ID × année) téléchargés séquentiellement, tous HTTP 200 et CSV valides (aucun échec après
+reprise), cache `tmp-eccc/<Climate ID>/`. Pipeline : `tools/refs` (`pnpm --filter @capi/refs
+normals:ca`, `sources/eccc.ts`, cœur `normals.ts` — le même que la France et l'Allemagne, liste
+`data/normals-cities-ca.json`) → [climate-normals-ca.json](climate-normals-ca.json)
+(`resolution: daily`) → `refs/climate/ca.json`.
+
+**Regroupement par site.** Une station physique change de Station ID quand son instrumentation
+change ; l'inventaire 2026-08-31 ne contient aucun Climate ID à deux Station ID, mais les aéroports
+passés en AWOS vers 2011-2013 ont reçu un **nouveau Climate ID au même endroit** (Toronto Pearson :
+6158733 jusqu'en 2013, 6158731 ensuite ; Montréal-Trudeau 7025250 → 7025251 ; Calgary 3031093 →
+3031092…). Le pipeline regroupe par Climate ID puis fusionne les successeurs (≤ 1,5 km, périodes
+quotidiennes contiguës à ± 1 an — `mergeSuccessors()`) ; les journées des Station ID sont fusionnées
+par date (doublon → la ligne la plus complète). L'`id` du JSON joint les Climate ID par « + ».
+
+**Méthode.** Coordonnées GeoNames de la ville (`cities15000.txt`, Iqaluit dans `cities500.txt`,
+CC BY 4.0 ; altitude = colonne `dem`), sites à **30 km au plus** classés par distance pénalisée de
+l'écart d'altitude (1 km par 10 m, comme le DWD), couverture DLY ≥ 20 années selon l'inventaire,
+puis **complétude vérifiée sur les données** : le premier site dans l'ordre qui atteint **20 années
+complètes** (≥ 330 jours de TN et de TM) est retenu, les sites écartés sont consignés dans `note`.
+Mêmes grandeurs que Météo-France et le DWD : moyennes mensuelles TN/TX/TM/RR sur toutes les journées,
+GDD10 avril-octobre sur moyennes quotidiennes et sur les douze moyennes (méthode du CSV), jours de
+gel, dates moyennes de dernière et première gelée (TN ≤ 0 °C), jours sans gel, sur les seules
+années complètes.
+
+| Ville | Site ECCC (Climate ID, alt., distance, années complètes) | GDD quotidien | GDD mensuel | Cases | Tn mois chaud | Tn mois froid | Gel (j/an) | Dernière → première gelée (sans gel) | CSV avant (GDD / Tn chaud) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Calgary | CALGARY INT'L A (3031093+3031092, 1084.1 m, 8 km, 28 a) | **675** | 561 | E4 × H2 | 10.2 (juil.) | -12.9 | 190.6 | 20 mai → 20 sept. (123 j) | 562 / 10.2 |
+| Charlottetown | CHARLOTTETOWN A (8300300+8300301, 48.8 m, 6 km, 30 a) | **905** | 824 | E3 × H2 | 14.4 (juil.) | -11.5 | 157.8 | 20 mai → 17 oct. (150 j) | 785 / 14.1 |
+| Edmonton | EDMONTON BLATCHFORD (3012209, 671 m, 4 km, 24 a) | **837** | 740 | E3 × H2 | 12.7 (juil.) | -14.3 | 178.2 | 6 mai → 28 sept. (145 j) | 743 / 12.6 |
+| Halifax | SHEARWATER A (8205090+8205092, 44 m, 6 km, 28 a) | **928** | 856 | E3 × H2 | 14.7 (août) | -8.3 | 130.5 | 30 avr. → 30 oct. (184 j) | 886 / 14.2 |
+| Hamilton (Ontario) | HAMILTON RBG CS (6153301, 102 m, 7 km, 20 a) | **1372** | 1297 | E2 × H2 | 15.6 (juil.) | -7.9 | 126.1 | 4 mai → 16 oct. (164 j) | 1185 / 15.2 |
+| Iqaluit | IQALUIT A (2402590+2402591, 33.5 m, 2 km, 23 a) | **30** | 0 | E4 × H2 | 4.4 (juil.) | -30.9 | 256.4 | 17 juin → 4 sept. (79 j) | 0 / 4.2 |
+| Kamloops | KAMLOOPS A (1163780+1163781, 345.3 m, 9 km, 29 a) | **1374** | 1306 | E2 × H2 | 14.4 (juil.) | -5.6 | 115.9 | 24 avr. → 11 oct. (171 j) | 1306 / 14.5 |
+| Kelowna | KELOWNA A (1123970+1123965+1123939, 429.5 m, 11 km, 21 a) | **1050** | 1033 | E3 × H2 | 11.4 (juil.) | -6 | 148.5 | 13 mai → 30 sept. (140 j) | 997 / 11.3 |
+| Kitchener | ROSEVILLE (6147188, 328 m, 9 km, 25 a) | **1198** | 1153 | E3 × H2 | 14.8 (juil.) | -9.8 | 145.6 | 10 mai → 9 oct. (152 j) | 1069 / 13.7 |
+| Leamington | KINGSVILLE MOE (6134190, 200 m, 6 km, 20 a) | **1554** | 1544 | E2 × H2 | 18.7 (juil.) | -6.6 | 111.7 | 23 avr. → 27 oct. (187 j) | 1443 / 18 |
+| Lethbridge | LETHBRIDGE CDA (3033890, 910 m, 3 km, 22 a) | **930** | 849 | E3 × H2 | 11.6 (juil.) | -11.3 | 161.4 | 13 mai → 25 sept. (135 j) | 788 / 10.5 |
+| Moncton | MONCTON A (8103200+8103201, 70.7 m, 9 km, 30 a) | **937** | 847 | E3 × H2 | 13.3 (juil.) | -13.3 | 169.3 | 20 mai → 3 oct. (136 j) | 910 / 13.7 |
+| Montréal | MCTAVISH (7025280+7024745, 72.8 m, 1 km, 22 a) | **1419** | 1346 | E2 × H2 | 17.7 (juil.) | -11.7 | 130.2 | 21 avr. → 28 oct. (190 j) | 1306 / 16.7 |
+| Ottawa | OTTAWA CDA (6105976, 79.2 m, 4 km, 29 a) | **1315** | 1244 | E3 × H2 | 16 (juil.) | -13.6 | 147.4 | 30 avr. → 9 oct. (162 j) | 1192 / 15.4 |
+| Prince George | PRINCE GEORGE STP (1096468, 579 m, 4 km, 26 a) | **671** | 637 | E4 × H2 | 10.4 (juil.) | -10.4 | 170.2 | 15 mai → 22 sept. (130 j) | 473 / 9.1 |
+| Québec | LAUZON (7024254, 69 m, 9 km, 20 a) | **935** | 886 | E3 × H2 | 13.7 (juil.) | -16.7 | 179.5 | 18 mai → 27 sept. (132 j) | 850 / 13.5 |
+| Regina | REGINA RCS (4016699, 577.3 m, 4 km, 20 a) | **889** | 790 | E3 × H2 | 11.7 (juil.) | -19.2 | 203.5 | 24 mai → 17 sept. (116 j) | 792 / 11.6 |
+| Rimouski | RIMOUSKI (7056480, 35.7 m, 0 km, 21 a) | **836** | 792 | E3 × H2 | 13.7 (juil.) | -14.6 | 164.1 | 9 mai → 16 oct. (159 j) | 788 / 13.7 |
+| Saguenay | JONQUIERE (7063370, 135.62 m, 6 km, 23 a) | **828** | 773 | E3 × H2 | 13.1 (juil.) | -19.4 | 176.3 | 21 mai → 2 oct. (134 j) | 770 / 12.9 |
+| Saint John (NB) | SAINT JOHN A (8104900+8104901, 108.8 m, 14 km, 30 a) | **731** | 669 | E4 × H2 | 11.6 (juil.) | -13.2 | 170.2 | 23 mai → 26 sept. (126 j) | 662 / 11.6 |
+| Saskatoon | SASKATOON DIEFENBAKER INT'L A (4057120, 504.1 m, 5 km, 21 a) | **820** | 713 | E3 × H2 | 11.3 (juil.) | -21.2 | 202.1 | 21 mai → 15 sept. (118 j) | 862 / 12.6 |
+| Sherbrooke | LENNOXVILLE (7024280, 181 m, 7 km, 28 a) | **1034** | 983 | E3 × H2 | 13.7 (juil.) | -14.9 | 164.9 | 14 mai → 1 oct. (139 j) | 758 / 11.7 |
+| St. John's | ST JOHN'S A (8403506+8403505, 140.5 m, 7 km, 28 a) | **575** | 494 | E4 × H2 | 12.1 (août) | -8.2 | 166.2 | 29 mai → 19 oct. (143 j) | 496 / 11.2 |
+| Sudbury | SUDBURY A (6068150+6068153, 348.39 m, 21 km, 28 a) | **969** | 881 | E3 × H2 | 13.3 (juil.) | -17.4 | 177 | 16 mai → 2 oct. (139 j) | 877 / 13.4 |
+| Thunder Bay | THUNDER BAY AWOS (6048264+6048260, 199.3 m, 5 km, 21 a) | **748** | 689 | E4 × H2 | 11.2 (juil.) | -19.4 | 201.3 | 29 mai → 17 sept. (111 j) | 684 / 11 |
+| Toronto | TORONTO NORTH YORK (615S001, 187 m, 10 km, 25 a) | **1410** | 1321 | E2 × H2 | 16.1 (juil.) | -8.6 | 138.4 | 5 mai → 13 oct. (161 j) | 1464 / 18.1 |
+| Trois-Rivières | TROIS-RIVIERES (7018562, 6 m, 2 km, 24 a) | **1171** | 1124 | E3 × H2 | 16.7 (juil.) | -14.4 | 144.2 | 25 avr. → 24 oct. (182 j) | 1133 / 16.7 |
+| Vancouver | VANCOUVER HARBOUR CS (1108446, 2.5 m, 6 km, 28 a) | **1122** | 1096 | E3 × H1 | 14.9 (juil.) | 3.1 | 16 | 20 févr. → 24 nov. (277 j) | 941 / 13.9 |
+| Victoria (BC) | VICTORIA GONZALES CS (1018611, 61.04 m, 4 km, 24 a) | **822** | 796 | E3 × H1 | 12.1 (août) | 3.5 | 10.9 | 16 févr. → 2 déc. (289 j) | 796 / 11.9 |
+| Whitehorse | WHITEHORSE A (2101300+2101303, 706.2 m, 1 km, 26 a) | **364** | 318 | E4 × H2 | 8.7 (juil.) | -19.1 | 213.3 | 1 juin → 1 sept. (93 j) | 313 / 8.5 |
+| Windsor (ON) | WINDSOR A (6139525+6139527+6139530, 189.6 m, 5 km, 29 a) | **1644** | 1562 | E2 × H2 | 17.9 (juil.) | -7.1 | 115.5 | 17 avr. → 31 oct. (197 j) | 1565 / 18 |
+| Winnipeg | WINNIPEG THE FORKS (5023262, 230 m, 1 km, 21 a) | **1222** | 1138 | E3 × H2 | 16.5 (juil.) | -17.9 | 167.6 | 6 mai → 10 oct. (157 j) | 910 / 13.2 |
+| Yellowknife | YELLOWKNIFE A (2204100+2204101, 205.7 m, 4 km, 28 a) | **536** | 475 | E4 × H2 | 12.7 (juil.) | -29.1 | 221.7 | 24 mai → 21 sept. (120 j) | 474 / 12.6 |
+
+Les cases sont celles de `classify()` sur les douze moyennes mesurées (GDD recalculés sur les
+moyennes arrondies à 0,1 °C, ≤ 3 d'écart avec la colonne). Sites écartés parce qu'incomplets sur
+les données (moins de 20 années complètes malgré l'inventaire) : Toronto (station Toronto 6158350,
+4 km, 12 années), Whitehorse Riverdale (13), Vancouver Hillcrest (0), Calgary Int'l CS (19),
+Saskatoon Water TP (16) et SRC (10), Beauport (9, Québec), Kelowna Quails Gate (8), Moncton
+8103100 (18), Iqaluit UA (9).
+
+**2 villes sans site** : London (ON) — London Int'l Airport (8,5 km) n'a que 11 années complètes
+1991-2020, Dorchester 0, St Thomas 16 ; Fredericton — Fredericton A (13 km) 19 années (1991-2012,
+une année trouée), Fredericton CDA CS 18, Aquatic Centre 11, Mactaquac 14. Elles gardent leurs
+valeurs Wikipédia (`missing` avec la raison dans le JSON) ; Fredericton A donne à titre indicatif
+910 GDD mensuels / 974 quotidiens, Tn juillet 13,3 °C, E3 × H2 (zone 8 confirmée, non reporté).
+
+### Ce que l'ECCC tranche
+
+1. **Le Québec régional reste en zone 8, confirmé sur mesures quotidiennes.** Sherbrooke (Lennoxville,
+   7 km : 983 GDD mensuels, 1 034 quotidiens, Tn juillet 13,7 °C — la page Wikipédia donnait 758 sur
+   des normales 1981-2010 de l'aéroport), Québec (Lauzon, 9 km : 886 ; Jean Lesage à 13 km donne
+   917 sur 25 années, même verdict), Saguenay (Jonquière 773), Rimouski (792), tous E3 × H2 avec
+   130-160 jours sans gel (dernière gelée 9-21 mai). Trois-Rivières (1 124 mensuel, 1 171 quotidien,
+   Tn juillet 16,7 °C) est le plus chaud et reste E3 à 126 GDD du seuil : « limite E2/E3 »
+   maintenu. Montréal (McTavish, centre-ville, 1 346 / 1 419, dernière gelée le 21 avril, 190 jours
+   sans gel) est E2 × H2 = zone 7 « chaud mais court » ; le CSV portait encore l'ancien libellé
+   « Nordique continental », harmonisé.
+2. **Les Prairies restent en zone 8, Calgary en 9 ; Saskatoon est à la limite.** Regina RCS (790,
+   Tn juillet 11,7 °C, 116 jours sans gel, 24 mai → 17 sept.), Edmonton Blatchford (740, 145 j),
+   Lethbridge CDA (849), Winnipeg (voir 3) sont E3 × H2 ; Calgary Int'l (561 à 1 084 m, 123 j) est
+   E4 × H2 = zone 9 comme avant. Saskatoon Diefenbaker (713 mensuel, 820 quotidien, 1991-2012 —
+   la station a fermé en 2012) est E3 à **13 GDD** du seuil E4 : la page Wikipédia (SRC, 862) le
+   surestimait ; zone 8 gardée, marge à afficher.
+3. **Winnipeg : la station la plus proche est un cas d'îlot urbain.** The Forks (1,4 km, centre-ville
+   au confluent, 1999-2020) mesure 1 138 GDD mensuels, Tn juillet 16,5 °C et Tn janvier −17,9 °C ;
+   l'aéroport (Winnipeg A CS, 8,4 km, 24 années) donne 899, 13,1 °C et −21,4 °C — les valeurs de la
+   page Wikipédia (910 / 13,2). Même case E3 × H2 et même zone 8 ; le CSV porte désormais The Forks
+   (règle : site le plus proche), avec 240 GDD d'écart entre le centre et la banlieue à garder en tête.
+4. **Ottawa reste en zone 7, à la limite ; Hamilton passe en 7.** Ottawa CDA (4 km : 1 244 mensuel,
+   1 315 quotidien) est E3 à 6 GDD du seuil, l'aéroport (10 km : 1 189 / 1 264) à 60 : la case
+   mesurée E3 × H2 est celle du CSV, la zone 7 décidée le 2026-09-18 (« limite E3/E2 ») est gardée —
+   la règle appliquée ici est de ne changer la zone que si les cases mesurées changent. Hamilton
+   RBG (7 km, 102 m, au bord du lac : 1 297 mensuel, 1 372 quotidien) est E2 × H2 → zone 7 (la page
+   Wikipédia citait l'aéroport à 238 m : 1 185, E3).
+5. **Toronto : North York (10 km, 187 m) donne 1 321 GDD et 16,1 °C de nuit**, contre 1 464 et
+   18,1 °C sur la page (Pearson, 19 km, hors rayon de mise à jour ; la station du centre-ville
+   6158350 n'a que 12 années complètes). E2 × H2 = zone 7 des deux côtés ; le CSV passe sur North
+   York avec l'ancien libellé harmonisé.
+6. **Côte ouest confirmée** : Vancouver Harbour (1 096 GDD, 277 jours sans gel, 16 jours de gel par
+   an, dernière gelée le 20 février) et Victoria Gonzales (796, 289 j, 11 jours de gel) sont E3 × H1 =
+   zone 5 ; Kamloops (1 306, E2 × H2) reste 7 ; Kelowna A (1 033, Tn 11,4 °C, 345 mm) est E3 × H2 —
+   la règle donnerait 8 à 430 m, le placement délibéré en 6 « plateaux secs à nuits fraîches »
+   est gardé (zone et remarque non touchées, écarts sous les seuils). Prince George STP (637 contre
+   473 sur la page — station en ville à 579 m contre l'aéroport à 691 m) reste E4, à 63 GDD du seuil.
+7. **Edmonton** : cases inchangées (E3 × H2, 746 GDD) ; à 610-670 m la règle « altitude ≥ 600 m »
+   donnerait la zone 6, la zone 8 est gardée (cases identiques) — l'altitude des villes de plaine
+   canadiennes est une question de règle, pas de mesure, à trancher dans climate-zones.md.
+8. **Écart quotidien / mensuel** : +3 à +20 % (Calgary 675 contre 561, Saskatoon 820 contre 713,
+   St. John's 575 contre 494 : printemps et automne courts et contrastés), plus qu'en Europe ; les
+   seuils restent calibrés en mensuel.
+
+**Cellules du CSV modifiées** (règle : site ≤ 15 km et zone changée ou écart > 0,5 °C sur Tn/Tx/Tmoy
+du mois chaud ou Tn du mois froid, ou > 50 GDD ; colonnes du brief seulement, `zone_capi_remarque`
+reçoit une phrase ajoutée) : 21 villes, 357 cellules — Montréal, Toronto, Winnipeg, Whitehorse,
+Vancouver, Calgary, Regina, Saskatoon, Ottawa, Québec, Halifax, St. John's, Leamington, Sherbrooke,
+Saguenay, Moncton, Kitchener, Prince George, Lethbridge, Charlottetown, Hamilton. Zones changées :
+Hamilton 8 → 7 (mesure) ; Montréal, Toronto (« Nordique continental » → 7), Winnipeg (→ 8),
+Whitehorse (« Subarctique » → 9) : libellés anciens harmonisés, zones de climate-zones.md inchangées.
+Non modifiées (écarts sous les seuils) : Victoria, Yellowknife, Thunder Bay, Kelowna, Trois-Rivières,
+Rimouski, Iqaluit, Windsor, Kamloops, Saint John, Edmonton ; Sudbury (21 km) hors rayon.

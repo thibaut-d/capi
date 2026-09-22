@@ -33,7 +33,9 @@ Sur 50 villes de Palerme à Fairbanks (normales 1991-2020, Wikipédia citant les
 - **Deux façons d'avoir « peu de chaleur »** qui n'appellent pas la même réponse : l'été **long mais
   frais** de l'océanique (Brest : 200 jours sans gel mais Tn juillet 13 °C — c'est la chaleur qui
   manque, pas le temps) et l'été **chaud mais court** du continental (Montréal : Tn juillet 16,7 °C,
-  mais gel jusqu'en mai et dès octobre — c'est le temps qui manque, pas la chaleur).
+  mais dernière gelée moyenne fin avril et première dès la mi-octobre, 173 jours sans gel à
+  l'aéroport, 190 au centre-ville — ECCC 1991-2020, mesuré le 2026-09-22 ; c'est le temps qui
+  manque, pas la chaleur).
 - **L'altitude fait tout à latitude égale** : Gap (44° N, 735 m) a moins de nuits douces que Oslo.
   Aucun système de zonage ne gère l'altitude nativement ; l'app la prend en entrée.
 - **Deux modificateurs** ne changent pas la case mais changent les conseils : l'humidité et le

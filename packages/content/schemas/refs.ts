@@ -19,9 +19,9 @@ export const referenceCitySchema = z.object({
 });
 export type ReferenceCity = z.infer<typeof referenceCitySchema>;
 
-// packages/content/refs/climate/{fr,de,uk}.json — normales 1991-2020 par ville, copiées depuis
-// docs/content/climate-normals-{fr,de,uk}.json, produits par tools/refs (src/climate/normals-cli.ts :
-// sources Météo-France et DWD quotidiennes, cœur src/climate/normals.ts::normals() ; Met Office
+// packages/content/refs/climate/{fr,de,uk,ca}.json — normales 1991-2020 par ville, copiées depuis
+// docs/content/climate-normals-{fr,de,uk,ca}.json, produits par tools/refs (src/climate/normals-cli.ts :
+// sources Météo-France, DWD et ECCC quotidiennes, cœur src/climate/normals.ts::normals() ; Met Office
 // mensuelle, cœur normals-monthly.ts::normalsFromMonthly()). En résolution mensuelle (`resolution:
 // 'monthly'`), ce que seul le quotidien permet est null : GDD quotidien, dates de gelées, jours sans gel.
 const monthlyEntrySchema = z.object({
@@ -54,7 +54,7 @@ export const climateCityNormalsSchema = z.object({
   coldMonth: z.string(),
   monthsTn12: z.number(),
   monthsTn18: z.number(),
-  // Grandeurs quotidiennes : null seulement en résolution mensuelle (uk.json), jamais dans fr/de.
+  // Grandeurs quotidiennes : null seulement en résolution mensuelle (uk.json), jamais dans fr/de/ca.
   gddSummerDaily: z.number().nullable(),
   gddYearDaily: z.number().nullable(),
   gddSummerMonthly: z.number(),
