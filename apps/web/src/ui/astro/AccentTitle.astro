@@ -1,0 +1,17 @@
+---
+// Titre dont le dernier mot est coloré (« Carolina *Reaper* », charte des fiches de référence).
+// Partagé par le héros de la fiche et l'en-tête des pages de guide : un seul endroit sait découper.
+// Les espaces entre les mots sont explicites : sans eux, le titre se lit « CarolinaReaper » pour un
+// lecteur d'écran, à la copie et dans les tests.
+type Props = { title: string; accent?: string; as?: 'h1' | 'h2' | 'p'; class?: string };
+const { title, accent, as: Tag = 'h1', class: className } = Astro.props;
+// L'accent n'est détaché que s'il est bien la fin du titre ; sinon le titre est rendu entier.
+const cut = accent ? title.lastIndexOf(accent) : -1;
+const split = cut > 0 && !!accent && cut + accent.length === title.length;
+const before = split ? title.slice(0, cut).trimEnd() : title;
+---
+
+<Tag class={className}>
+  <span>{before}</span>{split && ' '}
+  {split && <span class="accent-title__accent">{accent}</span>}
+</Tag>

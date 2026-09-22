@@ -1,41 +1,16 @@
 ---
-import Annotation from './Annotation.astro';
+// En-tête des pages sans illustration (guide, parcours) : kicker, titre au dernier mot coloré,
+// sous-titre. La fiche variété a son propre en-tête illustré (`Hero.astro`) ; les deux partagent
+// `AccentTitle` pour le découpage du titre.
+import AccentTitle from './AccentTitle.astro';
 import Text from './Text.astro';
 
-type Props = {
-  kicker: string;
-  title: string;
-  titleAccent?: string; // mot du titre rendu en rouge brossé
-  subtitle: string;
-  image?: string; // absente sur les pages sans illustration (guide, parcours)
-  imageAlt?: string;
-  imageWidth?: number; // dimensions d'origine, pour réserver la place avant chargement
-  imageHeight?: number;
-  annotation?: string;
-  credit?: string; // auteur · licence de l'image
-};
-const { kicker, title, titleAccent, subtitle, image, imageAlt, imageWidth, imageHeight, annotation, credit } = Astro.props;
-// Si l'accent est un mot du titre, on le détache pour le colorer ; sinon on le rend à la suite.
-const accentIndex = titleAccent ? title.indexOf(titleAccent) : -1;
-const before = accentIndex >= 0 ? title.slice(0, accentIndex).trimEnd() : title;
-const after = accentIndex >= 0 && titleAccent ? title.slice(accentIndex + titleAccent.length).trimStart() : '';
-// Espaces explicites entre les mots du titre : la grille les ignore à l'écran, mais sans eux le
-// titre se lit « CarolinaReaper » (lecteurs d'écran, copie, tests).
+type Props = { kicker: string; title: string; titleAccent?: string; subtitle: string };
+const { kicker, title, titleAccent, subtitle } = Astro.props;
 ---
 
 <header class="page-header">
   <Text variant="kicker" as="p">{kicker}</Text>
-  <h1 class="text-display page-header__title">
-    {before && <span>{before}</span>}{before && titleAccent && ' '}
-    {titleAccent && <span class="page-header__accent">{titleAccent}</span>}{titleAccent && after && ' '}
-    {after && <span>{after}</span>}
-  </h1>
+  <AccentTitle title={title} class="text-display page-header__title" {...(titleAccent ? { accent: titleAccent } : {})} />
   <Text variant="kicker" as="p">{subtitle}</Text>
-  {image && (
-    <figure class="page-header__figure">
-      <img src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} fetchpriority="high" />
-      {annotation && <Annotation text={annotation} />}
-      {credit && <figcaption class="text-muted page-header__credit">{credit}</figcaption>}
-    </figure>
-  )}
 </header>

@@ -1,8 +1,10 @@
 ---
 // Héros de la fiche longue (maquette `variete-fiche-longue.html`, section 1) : photo pleine largeur
-// teintée par l'accent, kicker d'espèce, nom en très grand (deuxième mot en accent brossé),
-// sous-titre, accroche manuscrite, badge rond de particularité, annotation manuscrite et pastille
-// CC cliquable. Props seulement : ni contenu, ni i18n.
+// teintée par l'accent, kicker d'espèce, nom en très grand (dernier mot en accent), sous-titre,
+// accroche manuscrite, badge rond de particularité, annotation manuscrite et pastille CC cliquable.
+// Props seulement : ni contenu, ni i18n. La photo est optionnelle — une fiche sans image libre
+// (Pepper X) garde son héros, teinté à plat.
+import AccentTitle from './AccentTitle.astro';
 import Text from './Text.astro';
 
 type Props = {
@@ -24,10 +26,9 @@ type Props = {
   creditTitle?: string; // nom lisible du lien : auteur · licence
 };
 const { kicker, title, titleAccent, subtitle, tagline, accent, image, imageAlt, imageWidth, imageHeight, annotation, badgeValue, badgeText, creditLabel, creditHref, creditTitle } = Astro.props;
-// Si l'accent est un mot du titre, on le détache pour le colorer ; sinon on rend le titre entier.
-const cut = titleAccent ? title.lastIndexOf(titleAccent) : -1;
-const before = cut > 0 ? title.slice(0, cut).trimEnd() : title;
-const hasAccent = cut > 0 && !!titleAccent;
+// Le badge est un disque de taille fixe : au-delà d'une dizaine de signes, le texte doit rétrécir
+// plutôt que déborder (Pepper X : « 2,69 M SHU · Record du monde depuis 2023 »).
+const longBadge = (badgeValue?.length ?? 0) > 8 || (badgeText?.length ?? 0) > 20;
 ---
 
 <header class="hero" data-accent={accent}>
@@ -35,15 +36,12 @@ const hasAccent = cut > 0 && !!titleAccent;
   <div class="hero__scrim"></div>
   <div class="hero__text">
     <Text variant="kicker" as="p">{kicker}</Text>
-    <h1 class="text-display hero__title">
-      <span>{before}</span>{hasAccent && ' '}
-      {hasAccent && <span class="hero__accent">{titleAccent}</span>}
-    </h1>
+    <AccentTitle title={title} class="text-display hero__title" {...(titleAccent ? { accent: titleAccent } : {})} />
     {subtitle && <p class="hero__subtitle">{subtitle}</p>}
     {tagline && <p class="hero__tagline">{tagline}</p>}
   </div>
   {badgeValue && (
-    <p class="hero__badge">
+    <p class="hero__badge" data-long={longBadge ? 'true' : undefined}>
       <b>{badgeValue}</b>
       {badgeText && <small>{badgeText}</small>}
     </p>

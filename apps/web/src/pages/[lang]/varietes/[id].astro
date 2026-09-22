@@ -15,11 +15,11 @@ import BrushBanner from '../../../ui/astro/BrushBanner.astro';
 import Card from '../../../ui/astro/Card.astro';
 import Chips from '../../../ui/astro/Chips.astro';
 import Details from '../../../ui/astro/Details.astro';
-import EvidenceRow from '../../../ui/astro/EvidenceRow.astro';
 import Hero from '../../../ui/astro/Hero.astro';
 import InfoRow from '../../../ui/astro/InfoRow.astro';
 import KeyPoints from '../../../ui/astro/KeyPoints.astro';
 import RatingRow from '../../../ui/astro/RatingRow.astro';
+import ScoreWhy from '../../../ui/astro/ScoreWhy.astro';
 import SourceList from '../../../ui/astro/SourceList.astro';
 import StatCard from '../../../ui/astro/StatCard.astro';
 import StatGrid from '../../../ui/astro/StatGrid.astro';
@@ -27,13 +27,13 @@ import SummaryCard from '../../../ui/astro/SummaryCard.astro';
 import SupplierRow from '../../../ui/astro/SupplierRow.astro';
 import TintedPanel from '../../../ui/astro/TintedPanel.astro';
 import TocNav from '../../../ui/astro/TocNav.astro';
-import VerdictRow from '../../../ui/astro/VerdictRow.astro';
 import { t } from '../../../i18n/ui';
 import {
   BASIS_KEY, BURN_DURATION_KEY, BURN_ONSET_KEY, COLD_KEY, COLOR_KEY, DROUGHT_KEY, FROM_KEY, FROST_KEY,
   HEAT_KEY, LICENSE_KEY, LIGHT_KEY, PRUNING_KEY, REASON_KEY, RESIST_KEY, ROLE_KEY, SEEDS_KEY,
   SHORT_SEASON_KEY, STABILITY_KEY, TIER_KEY, VERDICT_BY_HEAT, VERDICT_BY_LEVEL, VERDICT_BY_SEEDS,
-  accentOf, ccLabel, fill, initials, orderSuppliers, readLabel, scaleRef, slugTitle, type Verdict,
+  accentFrom, ccLabel, countedSuppliers, fill, initials, joinNames, orderSuppliers, readLabel,
+  regionName, scaleReference, shipping, slugTitle, type Verdict,
 } from '../../../lib/fiche';
 
 export async function getStaticPaths() {
@@ -83,7 +83,7 @@ const heroImage = picture(v.images?.hero);
 const heroCredit = credit(v.images?.hero);
 const heroAnnotation = v.annotations.find((a) => a.image === 'hero');
 // `accent` n'est plus saisi : il se dérive de fruit.color.tags[0] (§ 4.1) ; sans fruit, neutre.
-const accent = v.fruit ? accentOf(v.fruit.color.tags) : 'neutral';
+const accent = v.fruit ? accentFrom(v.fruit.color.tags) : 'neutral';
 const badge = v.highlights[0];
 
 type ScoreKey = keyof NonNullable<typeof v.scores>;
@@ -107,10 +107,19 @@ const scoreViews = (screen: 'pepper' | 'growing'): ScoreView[] =>
   });
 const pepperScores = scoreViews('pepper');
 const growingScores = scoreViews('growing');
+/** Une note telle que le bloc « Pourquoi ces notes » la montre : « Goût ~3/5 » puis la justification. */
+const whyItem = (s: ScoreView) => ({
+  label: `${s.label} ${s.tilde ? '~' : ''}${num(s.value)}${T('outOf')}`,
+  ...(s.why ? { why: s.why } : {}),
+  ...(s.caveat ? { caveat: s.caveat } : {}),
+  ...(s.grade ? { grade: s.grade } : {}),
+});
 
 // — Identité —
 const tierKey = v.market ? TIER_KEY[v.market.tier] : undefined;
-const supplierCount = v.market?.suppliers.length ?? 0;
+// Le nombre affiché est celui que compte la règle du niveau (§ 0.2), pas la longueur de la liste :
+// places de marché et associations n'y entrent pas, deux enseignes d'un groupe comptent une fois.
+const supplierCount = v.market ? countedSuppliers(v.market.suppliers, suppliersRef, crop.tierRule.countTypes) : 0;
 const tierCount = supplierCount === 1 ? T('supplierCountOne') : fill(T('supplierCountMany'), { n: num(supplierCount) });
 const originPoint = v.identity.originPoint;
 const mapHref = originPoint ? `https://www.openstreetmap.org/?mlat=${originPoint.lat}&mlon=${originPoint.lon}#map=6/${originPoint.lat}/${originPoint.lon}` : undefined;
@@ -145,7 +154,7 @@ const tilde = (path: string, value: string) => (est(path) ? `~ ${value}` : value
 type Stat = { icon: string; label: string; value: string; note: string | undefined };
 const stats: Stat[] = [];
 if (v.plant) {
-  const ref = scaleRef(crop.scaleReferences.plantHeightCm, v.plant.heightCm.range[1]);
+  const ref = scaleReference(crop.scaleReferences.plantHeightCm, v.plant.heightCm.range[1]);
   stats.push({ icon: 'herb', label: T('height'), value: `${range(v.plant.heightCm.range)} cm`, note: ref ? p(ref) : undefined });
 }
 if (v.traits) {
@@ -154,16 +163,46 @@ if (v.traits) {
   if (v.traits.potRecommendedL) stats.push({ icon: 'pot', label: T('potRecommended'), value: tilde('potRecommendedL', `${range(v.traits.potRecommendedL.range)} L`), note: est('potRecommendedL') ? T('estimated') : undefined });
 }
 
-// — La plante, le fruit : images et leurs pastilles CC —
+// — La plante, le fruit, la fleur : images et leurs pastilles CC —
+/**
+ * Deux emplacements qui citent la même URL source sont la **même photo** : le manifeste de la
+ * Reaper fait pointer héros, fruit, coupe et fleur sur un seul fichier Commons. On ne montre jamais
+ * deux fois la même image sur une fiche ; l'emplacement réapparaît dès qu'une photo distincte entre
+ * au manifeste (dette de contenu, pas de rendu).
+ */
+const sameSource = (a: string | null | undefined, b: string | null | undefined): boolean => {
+  const [x, y] = [a ? entry(a) : undefined, b ? entry(b) : undefined];
+  return !!x?.sourceUrl && x.sourceUrl === y?.sourceUrl;
+};
 const plantPicture = picture(v.images?.plant);
 const plantCredit = credit(v.images?.plant);
-const fruitPictures = [v.images?.fruit, v.images?.fruitCut].map((path) => ({ image: picture(path), credit: credit(path) }));
+const fruitSlots = [v.images?.fruit, ...(sameSource(v.images?.fruitCut, v.images?.fruit) ? [] : [v.images?.fruitCut])];
+const fruitPictures = fruitSlots.map((path) => ({ image: picture(path), credit: credit(path) }));
+// Clôture : « fleur ou feuille » (design § 4, section 16), sauf si c'est déjà la photo du héros.
+const showFlower = !sameSource(v.images?.flower, v.images?.hero) && !sameSource(v.images?.flower, v.images?.fruit);
+const flowerPicture = showFlower ? picture(v.images?.flower) : undefined;
+const flowerCredit = showFlower ? credit(v.images?.flower) : undefined;
 const colorSequence = v.fruit && v.fruit.color.sequence.length > 1 ? v.fruit.color.sequence.map((c) => T(COLOR_KEY[c])).join(' → ') : undefined;
-const fruitSizeRef = v.fruit ? scaleRef(crop.scaleReferences.fruitSizeCm, v.fruit.sizeCm.range[1]) : undefined;
+const fruitSizeRef = v.fruit ? scaleReference(crop.scaleReferences.fruitSizeCm, v.fruit.sizeCm.range[1]) : undefined;
 const burn = v.chili?.burn ? `${T(BURN_ONSET_KEY[v.chili.burn.onset])} • ${T(BURN_DURATION_KEY[v.chili.burn.duration])}` : undefined;
 
 // — Culture (traits universels) —
 const tr = v.traits;
+
+// — La plante : les lignes viennent des traits, l'image n'est qu'un bonus. Une photo absente ne
+//   doit jamais faire disparaître une donnée : la section existe dès qu'une ligne existe.
+type Row = { icon: string; label: string; value: string; verdict: Verdict | undefined; valueNote: string | undefined };
+const plantRows: Row[] = [];
+if (v.plant?.widthCm) plantRows.push({ icon: 'width', label: T('width'), value: range(v.plant.widthCm.range) + ' cm', verdict: undefined, valueNote: undefined });
+if (v.plant) plantRows.push({ icon: 'tree', label: T('habit'), value: p(v.plant.habit.text), verdict: undefined, valueNote: undefined });
+if (tr) {
+  plantRows.push({ icon: 'recycle', label: T('perennial'), value: tr.perennial.value ? T('yes') : T('no'), verdict: tr.perennial.value ? 'yes' : 'no', valueNote: undefined });
+  plantRows.push({
+    icon: 'scissors', label: T('acceptsPruning'), value: T(PRUNING_KEY[tr.pruningTolerance.level]),
+    verdict: VERDICT_BY_LEVEL[tr.pruningTolerance.level],
+    valueNote: tr.pruningTolerance.note ? p(tr.pruningTolerance.note) : undefined,
+  });
+}
 
 // — Ça résiste à quoi ? —
 type Resist = { icon: string; label: string; value: string; verdict: Verdict | undefined; provenance: string | undefined };
@@ -229,12 +268,19 @@ const relatedChips = v.related.map((rid) => {
 
 // — Où trouver des graines (classement calculé, design § 4.1) —
 const ordered = v.market ? orderSuppliers(v.market.suppliers, suppliersRef) : [];
-const supplierLine = (s: (typeof ordered)[number]) => [
-  T(ROLE_KEY[s.role]), s.country ?? undefined,
-  s.bestsellerRank ? fill(T('bestsellerRank'), { n: num(s.bestsellerRank) }) : undefined,
-  s.plantsOnly ? T('plantsOnly') : undefined,
-  s.shipsTo?.length ? `${T('shipsTo')} ${s.shipsTo.join(', ')}` : T('shipsUnknown'),
-].filter(Boolean).join(' · ');
+// Prose, jamais des codes : « producteur · Finlande · expédie partout ». Les noms de pays viennent
+// d'`Intl.DisplayNames` dans la langue de la page ; `WORLD` et `EU` sont des sentinelles du
+// référentiel, pas des pays, et ont leur propre phrase (design § 4.1).
+const supplierLine = (s: (typeof ordered)[number]) => {
+  const ship = shipping(s.shipsTo, undefined, s.country);
+  return [
+    T(ROLE_KEY[s.role]),
+    s.country ? regionName(s.country, lang) : undefined,
+    s.bestsellerRank ? fill(T('bestsellerRank'), { n: num(s.bestsellerRank) }) : undefined,
+    s.plantsOnly ? T('plantsOnly') : undefined,
+    ship.zones.length > 0 ? fill(T(ship.key), { x: joinNames(ship.zones.map((z) => regionName(z, lang)), lang) }) : T(ship.key),
+  ].filter(Boolean).join(' · ');
+};
 const shownSuppliers = ordered.slice(0, 3);
 const restSuppliers = ordered.slice(3);
 
@@ -248,7 +294,7 @@ const has = {
   pepper: pepperScores.length > 0,
   growing: growingScores.length > 0,
   numbers: stats.length > 0,
-  plant: !!(v.plant && tr && plantPicture),
+  plant: plantRows.length > 0,
   fruit: !!v.fruit,
   culture: !!tr,
   resistance: resistances.length > 0,
@@ -354,14 +400,7 @@ const hasSummary = !!heroImage || summaryScores.length > 0;
             {pepperScores.map((s) => <RatingRow label={s.label} value={s.value} icon={s.icon} outOf={T('outOf')} locale={lang} note={s.note} tilde={s.tilde} />)}
           </Card>
           <Details label={T('details')}>
-            <p class="details__head">{T('whyTheseScores')}</p>
-            {pepperScores.map((s) => (
-              <p class="details__fact">
-                <b>{s.label} {s.tilde ? '~' : ''}{num(s.value)}{T('outOf')}</b>{s.why ? ` — ${s.why}` : ''}
-                {s.caveat && <small class="details__note">{s.caveat}</small>}
-                {s.grade && <small class="details__note">{T('gradeLabel')} {s.grade}</small>}
-              </p>
-            ))}
+            <ScoreWhy title={T('whyTheseScores')} gradeLabel={T('gradeLabel')} items={pepperScores.map(whyItem)} />
             {shu && (
               <>
                 <p class="details__head">{T('preciseNumbers')}</p>
@@ -386,14 +425,7 @@ const hasSummary = !!heroImage || summaryScores.length > 0;
             {growingScores.map((s) => <RatingRow label={s.label} value={s.value} icon={s.icon} outOf={T('outOf')} locale={lang} note={s.note} tilde={s.tilde} />)}
           </Card>
           <Details label={T('details')}>
-            <p class="details__head">{T('whyTheseScores')}</p>
-            {growingScores.map((s) => (
-              <p class="details__fact">
-                <b>{s.label} {s.tilde ? '~' : ''}{num(s.value)}{T('outOf')}</b>{s.why ? ` — ${s.why}` : ''}
-                {s.caveat && <small class="details__note">{s.caveat}</small>}
-                {s.grade && <small class="details__note">{T('gradeLabel')} {s.grade}</small>}
-              </p>
-            ))}
+            <ScoreWhy title={T('whyTheseScores')} gradeLabel={T('gradeLabel')} items={growingScores.map(whyItem)} />
             {tr && (
               <>
                 <p class="details__head">{T('preciseNumbers')}</p>
@@ -417,8 +449,8 @@ const hasSummary = !!heroImage || summaryScores.length > 0;
         </section>
       )}
 
-      {/* 5 · La plante */}
-      {has.plant && v.plant && tr && (
+      {/* 5 · La plante — l'image est optionnelle, les lignes ne le sont pas */}
+      {has.plant && (
         <section id="la-plante" class="section">
           <BrushBanner tone="red">{T('plant')}</BrushBanner>
           {plantPicture && (
@@ -428,14 +460,9 @@ const hasSummary = !!heroImage || summaryScores.length > 0;
             </figure>
           )}
           <Card>
-            {v.plant.widthCm && <InfoRow icon="width" label={T('width')} value={`${range(v.plant.widthCm.range)} cm`} />}
-            <InfoRow icon="tree" label={T('habit')} value={p(v.plant.habit.text)} />
-            <VerdictRow icon="recycle" label={T('perennial')} value={tr.perennial.value ? T('yes') : T('no')} verdict={tr.perennial.value ? 'yes' : 'no'} />
-            <VerdictRow
-              icon="scissors" label={T('acceptsPruning')} value={T(PRUNING_KEY[tr.pruningTolerance.level])}
-              verdict={VERDICT_BY_LEVEL[tr.pruningTolerance.level]}
-              {...(tr.pruningTolerance.note ? { valueNote: p(tr.pruningTolerance.note) } : {})}
-            />
+            {plantRows.map((r) => (
+              <InfoRow icon={r.icon} label={r.label} value={r.value} {...(r.verdict ? { verdict: r.verdict } : {})} {...(r.valueNote ? { valueNote: r.valueNote } : {})} />
+            ))}
           </Card>
         </section>
       )}
@@ -444,7 +471,8 @@ const hasSummary = !!heroImage || summaryScores.length > 0;
       {v.fruit && (
         <section id="le-fruit" class="section">
           <BrushBanner tone="red">{T('fruit')}</BrushBanner>
-          <div class="figure-pair">
+          {/* Deux photos côte à côte, une seule en pleine largeur : jamais une demi-colonne vide. */}
+          <div class={fruitPictures.length > 1 ? 'figure-pair' : undefined}>
             {fruitPictures.map(({ image, credit: cr }) => image && (
               <figure class="figure">
                 <img src={image.src} alt={image.alt} width={image.width} height={image.height} loading="lazy" />
@@ -472,19 +500,19 @@ const hasSummary = !!heroImage || summaryScores.length > 0;
               icon="sun" label={T('light')} value={T(LIGHT_KEY[tr.lightNeed.level])}
               {...(tr.lightNeed.ppfdMin ? { valueNote: tilde('lightNeed.ppfdMin', fill(T('ppfdMin'), { n: num(tr.lightNeed.ppfdMin) })) } : {})}
             />
-            <VerdictRow icon="thermometer" label={T('heat')} value={T(HEAT_KEY[tr.heatTolerance.level])} verdict={VERDICT_BY_HEAT[tr.heatTolerance.level]} />
-            <VerdictRow
+            <InfoRow icon="thermometer" label={T('heat')} value={T(HEAT_KEY[tr.heatTolerance.level])} verdict={VERDICT_BY_HEAT[tr.heatTolerance.level]} />
+            <InfoRow
               icon="snowflake" label={T('coolNights')} value={T(COLD_KEY[tr.coldTolerance.level])} verdict={VERDICT_BY_LEVEL[tr.coldTolerance.level]}
               {...(tr.coldTolerance.minNightC ? { valueNote: fill(T('nightMin'), { n: num(tr.coldTolerance.minNightC) }) } : {})}
             />
-            <VerdictRow icon="hourglass" label={T('shortSummer')} value={T(SHORT_SEASON_KEY[tr.shortSeason.level])} verdict={VERDICT_BY_LEVEL[tr.shortSeason.level]} />
+            <InfoRow icon="hourglass" label={T('shortSummer')} value={T(SHORT_SEASON_KEY[tr.shortSeason.level])} verdict={VERDICT_BY_LEVEL[tr.shortSeason.level]} />
             {tr.droughtTolerance && (
               <InfoRow
                 icon="droplet" label={T('water')} value={T(DROUGHT_KEY[tr.droughtTolerance.level])}
                 {...(est('droughtTolerance') ? { valueNote: T('estimated') } : {})}
               />
             )}
-            {v.market && <VerdictRow icon="flower" label={T('seeds')} value={T(SEEDS_KEY[v.market.stability])} verdict={VERDICT_BY_SEEDS[v.market.stability]} />}
+            {v.market && <InfoRow icon="flower" label={T('seeds')} value={T(SEEDS_KEY[v.market.stability])} verdict={VERDICT_BY_SEEDS[v.market.stability]} />}
           </Card>
         </section>
       )}
@@ -495,7 +523,7 @@ const hasSummary = !!heroImage || summaryScores.length > 0;
           <BrushBanner tone="red">{T('resistance')}</BrushBanner>
           <Card>
             {resistances.map((r) => (
-              <EvidenceRow icon={r.icon} label={r.label} value={r.value} {...(r.verdict ? { verdict: r.verdict } : {})} {...(r.provenance ? { provenance: r.provenance } : {})} />
+              <InfoRow icon={r.icon} label={r.label} value={r.value} {...(r.verdict ? { verdict: r.verdict } : {})} {...(r.provenance ? { valueNote: r.provenance } : {})} />
             ))}
           </Card>
           {!has.tested && (resistDetails.length > 0 || traitSources.length > 0) && (
@@ -513,7 +541,7 @@ const hasSummary = !!heroImage || summaryScores.length > 0;
           <BrushBanner tone="red">{T('realWorld')}</BrushBanner>
           <Card>
             {tested.map((x) => (
-              <EvidenceRow icon={x.icon} label={x.label} value={x.value} provenance={x.provenance} {...(x.detail ? { detail: x.detail } : {})} />
+              <InfoRow icon={x.icon} label={x.label} value={x.value} valueNote={x.provenance} {...(x.detail ? { note: x.detail } : {})} />
             ))}
           </Card>
           <Details label={T('details')}>
@@ -576,6 +604,12 @@ const hasSummary = !!heroImage || summaryScores.length > 0;
 
       {/* 16-17 · Clôture, marque, sources et contact */}
       <footer class="closing">
+        {flowerPicture && (
+          <figure class="figure closing__figure">
+            <img src={flowerPicture.src} alt={flowerPicture.alt} width={flowerPicture.width} height={flowerPicture.height} loading="lazy" />
+            {flowerCredit && <figcaption><a class="figure__credit" href={flowerCredit.href} aria-label={flowerCredit.title}>{flowerCredit.label}</a></figcaption>}
+          </figure>
+        )}
         {v.closing && <p class="text-hand closing__phrase">{p(v.closing)}</p>}
         <p class="closing__brand">{T('brandLine')}</p>
         <Details label={T('sourcesLink')}>

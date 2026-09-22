@@ -48,7 +48,11 @@ test('chaque image porte sa pastille CC cliquable', async ({ page }) => {
   await page.goto('/fr/varietes/carolina-reaper/');
   const cc = page.getByRole('link', { name: /^Image : / });
   await expect(cc.first()).toHaveAttribute('href', /commons\.wikimedia\.org/);
-  expect(await cc.count()).toBeGreaterThanOrEqual(4);
+  // Autant de pastilles que d'images rendues : la fiche n'affiche jamais une photo sans attribution.
+  // (Le manifeste de la Reaper fait pointer coupe et fleur sur le fichier du héros : ces
+  // emplacements ne sont pas rendus, voir `sameSource` dans la page.)
+  expect(await cc.count()).toBe(await page.locator('.fiche__column img').count());
+  expect(await cc.count()).toBeGreaterThanOrEqual(3);
 });
 
 // Ordinateur (design § 4.3) : sommaire collant à gauche, colonne de lecture inchangée au centre.

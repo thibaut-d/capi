@@ -2,8 +2,9 @@
 // variety-card-structure.md § 1, § 3). Rien de ce qui est ici n'est saisi dans le contenu : accent,
 // niveau, repère d'échelle, ordre des semenciers se calculent à l'affichage.
 //
-// Aucune chaîne visible : ces fonctions rendent des **clés d'i18n** (src/i18n/ui.ts) ou des nombres ;
-// la page traduit. Module de page, pas de `src/ui/**` : les composants restent sans contenu.
+// Aucune chaîne visible : ces fonctions rendent des **clés d'i18n** (src/i18n/ui.ts), des noms de
+// région produits par `Intl` ou des nombres ; la page traduit. Module de page, pas de `src/ui/**` :
+// les composants restent sans contenu. Couvert par `fiche.test.ts`.
 import type { Crop, LocalizedText, Supplier, Traits, Variety } from '@capi/content/schemas';
 import type { UiKey } from '../i18n/ui';
 
@@ -35,27 +36,41 @@ const ACCENT_BY_COLOR: Record<ColorTag, AccentTag> = {
   red: 'red', orange: 'orange', yellow: 'yellow', green: 'green', purple: 'purple',
   chocolate: 'brown', white: 'white', peach: 'orange', black: 'purple',
 };
-export const accentOf = (tags: readonly ColorTag[]): AccentTag => ACCENT_BY_COLOR[tags[0] ?? 'red'];
+export const accentFrom = (tags: readonly ColorTag[]): AccentTag => ACCENT_BY_COLOR[tags[0] ?? 'red'];
 
 /** Repère d'échelle (§ 9 du design) : le premier palier qui contient la valeur haute. */
-export const scaleRef = (steps: readonly ScaleReference[], cm: number): LocalizedText | undefined =>
+export const scaleReference = (steps: readonly ScaleReference[], cm: number): LocalizedText | undefined =>
   steps.find((s) => cm <= s.maxCm)?.ref;
 
 /**
- * Les fichiers de scores ornent le libellé fermé d'un axe : « ~ » quand la note vient de l'espèce,
- * « (annoncé) » quand elle vient d'un chiffre vendeur, « Estimé — » en préfixe. L'écran affiche le
- * libellé nu et déplace le « ~ » devant la note (« ~3/5 », maquette).
+ * Ornements que les scripts générateurs posent sur le libellé fermé d'un axe (§ 3.1) : « ~ » d'une
+ * note dérivée de l'espèce, préfixe « Estimé — », suffixe « (annoncé) » d'un chiffre vendeur.
+ * Ils sont écrits en français parce que les générateurs le sont (`scripts/build-*-scores.mjs`,
+ * `docs/content/*-notes.md`) ; un ornement nouveau s'ajoute à cette table, jamais dans une regex
+ * enfouie. `tilde` dit si l'écran doit préfixer la note d'un « ~ » (maquette : « ~3/5 »).
  */
+const LABEL_ORNAMENTS: { pattern: RegExp; tilde: boolean }[] = [
+  { pattern: /\s*~\s*$/, tilde: true },
+  { pattern: /^\s*Estimé\s*—\s*/i, tilde: true },
+  { pattern: /\s*\(annoncé\)\s*$/i, tilde: false },
+];
+
+/** Libellé nu d'une note + faut-il afficher le « ~ ». Un libellé sans ornement ressort intact. */
 export const readLabel = (label: string, estimated = false): { text: string; tilde: boolean } => {
-  const tilde = estimated || /~\s*$/.test(label) || /^Estim/i.test(label);
-  const text = label.replace(/~\s*$/, '').replace(/^Estimé\s*—\s*/i, '').trim();
-  return { text, tilde };
+  let text = label;
+  let tilde = estimated;
+  for (const { pattern, tilde: marks } of LABEL_ORNAMENTS) {
+    if (!pattern.test(text)) continue;
+    text = text.replace(pattern, '');
+    tilde = tilde || marks;
+  }
+  return { text: text.trim(), tilde };
 };
 
 /** Initiales de la pastille d'un semencier : les capitales du nom, sinon ses deux premières lettres. */
 export const initials = (name: string): string => {
-  const caps = name.replace(/[^A-ZÀ-Þ]/g, '');
-  return (caps.length >= 2 ? caps.slice(0, 2) : name.slice(0, 2).toUpperCase());
+  const caps = name.replace(/[^A-ZÀ-ÖØ-Þ]/g, '');
+  return caps.length >= 2 ? caps.slice(0, 2) : name.slice(0, 2).toUpperCase();
 };
 
 /** Nom d'affichage d'une fiche absente du catalogue : son identifiant, jamais un nom inventé. */
@@ -107,6 +122,42 @@ export const VERDICT_BY_SEEDS: Record<Stability, Verdict> = {
   stable: 'yes', f1: 'no', selection: 'warn', unstable: 'warn', landrace: 'warn', unknown: 'warn',
 };
 
+// — Pays et zones d'expédition en prose —
+const REGION_NAMES = new Map<string, Intl.DisplayNames>();
+/**
+ * Nom lisible d'un code ISO de pays (« FI » → « Finlande » / "Finland"). Les zones du référentiel
+ * qui ne sont pas un code ISO à deux lettres (« FR-DOM », « UK-NI ») ressortent telles quelles :
+ * `Intl.DisplayNames` les refuse, et on ne devine pas leur nom.
+ */
+export const regionName = (code: string, lang: string): string => {
+  if (!/^[A-Za-z]{2}$/.test(code)) return code;
+  let names = REGION_NAMES.get(lang);
+  if (!names) { names = new Intl.DisplayNames([lang], { type: 'region' }); REGION_NAMES.set(lang, names); }
+  try { return names.of(code.toUpperCase()) ?? code; } catch { return code; }
+};
+
+/** « Royaume-Uni et Irlande » : la langue de la page décide de la conjonction. */
+export const joinNames = (items: readonly string[], lang: string): string =>
+  new Intl.ListFormat(lang, { style: 'long', type: 'conjunction' }).format([...items]);
+
+/**
+ * Ce qu'on dit de l'expédition d'un semencier (design § 4.1). `WORLD` et `EU` sont des sentinelles
+ * du référentiel, pas des pays : elles ont leur propre phrase. Quand le pays du lecteur est connu
+ * et couvert, la phrase devient « expédie chez toi » — il n'y a pas encore de pays de lecteur
+ * (pas de profil en v1), la branche est écrite pour le jour où il existera. `home` est le pays du
+ * semencier : « expédie dans son pays » plutôt que « expédie vers Suisse » juste après « Suisse ».
+ */
+export const shipping = (
+  zones: readonly string[] | null, readerCountry?: string | undefined, home?: string | null,
+): { key: UiKey; zones: string[] } => {
+  if (!zones || zones.length === 0) return { key: 'shipsUnknown', zones: [] };
+  if (readerCountry && zones.includes(readerCountry)) return { key: 'shipsToYou', zones: [] };
+  if (zones.includes('WORLD')) return { key: 'shipsWorldwide', zones: [] };
+  if (zones.includes('EU')) return { key: 'shipsEurope', zones: [] };
+  if (home && zones.length === 1 && zones[0] === home) return { key: 'shipsDomestic', zones: [] };
+  return { key: 'shipsTo', zones: [...zones] };
+};
+
 /** Une ligne de semencier prête à afficher : la fiche ne porte que l'identifiant et l'URL. */
 export type SupplierView = {
   id: string; name: string; role: SupplierRole; url: string; seen: string;
@@ -120,7 +171,7 @@ const shipsWide = (zones: string[] | null): number => (zones?.some((z) => z === 
 /**
  * Classement de « Où trouver des graines » (design § 4.1) : expédie chez le lecteur, puis rôle
  * (obtenteur, producteur, revendeur), puis rang de meilleures ventes, puis alphabétique. Jamais
- * écrit dans la fiche.
+ * écrit dans la fiche. Un identifiant absent du référentiel est écarté plutôt que deviné.
  */
 export const orderSuppliers = (entries: readonly MarketSupplier[], refs: ReadonlyMap<string, Supplier>): SupplierView[] =>
   entries
@@ -139,3 +190,20 @@ export const orderSuppliers = (entries: readonly MarketSupplier[], refs: Readonl
       || ROLE_ORDER[a.role] - ROLE_ORDER[b.role]
       || (a.bestsellerRank ?? Number.MAX_SAFE_INTEGER) - (b.bestsellerRank ?? Number.MAX_SAFE_INTEGER)
       || a.name.localeCompare(b.name));
+
+/**
+ * Le nombre affiché à côté du niveau : les semenciers **comptés** par la règle de la culture
+ * (§ 0.2, `tierRule.countTypes`) — jamais les places de marché ni les associations —, dédoublonnés
+ * par groupe. C'est le même comptage que la phrase de la règle affichée dans les détails.
+ */
+export const countedSuppliers = (
+  entries: readonly MarketSupplier[], refs: ReadonlyMap<string, Supplier>, countTypes: readonly string[],
+): number => {
+  const groups = new Set<string>();
+  for (const e of entries) {
+    const ref = refs.get(e.id);
+    if (!ref || !countTypes.includes(ref.type)) continue;
+    groups.add(ref.groupId ?? ref.id);
+  }
+  return groups.size;
+};

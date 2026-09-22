@@ -30,7 +30,7 @@ export const ui = {
     stabilityUnstable: 'Instable, les vendeurs le disent', stabilityLandrace: 'Type traditionnel, variable par nature',
     stabilityUnknown: 'Stabilité inconnue', generation: 'Génération annoncée',
     proprietary: 'Variété propre d’un semencier', otherNames: 'Autres noms', family: 'Famille', formsLabel: 'Formes',
-    reproduction: 'Reproduction', selfFertile: 'Autofertile', allogamy: 'Peut se croiser', selfIncompatible: 'Auto-incompatible',
+    selfFertile: 'Autofertile', allogamy: 'Peut se croiser', selfIncompatible: 'Auto-incompatible',
     yes: 'oui', no: 'non',
 
     // — Notes —
@@ -85,7 +85,8 @@ export const ui = {
     // — Où trouver des graines —
     sortedForEurope: 'Classés pour l’Europe',
     roleBreeder: 'obtenteur', roleProducer: 'producteur', roleReseller: 'revendeur',
-    shipsTo: 'expédie vers', shipsUnknown: 'zone d’expédition non précisée',
+    shipsTo: 'expédie vers {x}', shipsWorldwide: 'expédie partout', shipsEurope: 'expédie dans l’UE',
+    shipsToYou: 'expédie chez toi', shipsDomestic: 'expédie dans son pays', shipsUnknown: 'zone d’expédition non précisée',
     bestsellerRank: 'n° {n} de ses ventes', plantsOnly: 'plants seulement',
     moreSuppliers: 'et {n} autres ›', allSuppliers: 'Tous les semenciers', seenOn: 'lu le',
     tierRuleText: 'Courante = au moins {n} semenciers comptés (producteurs et revendeurs à catalogue propre) ; les places de marché ne comptent jamais.',
@@ -120,7 +121,7 @@ export const ui = {
     stabilityUnstable: 'Unstable, the sellers say so', stabilityLandrace: 'Landrace, variable by nature',
     stabilityUnknown: 'Stability unknown', generation: 'Stated generation',
     proprietary: 'A seed house’s own variety', otherNames: 'Other names', family: 'Family', formsLabel: 'Forms',
-    reproduction: 'Reproduction', selfFertile: 'Self-fertile', allogamy: 'Can cross-pollinate', selfIncompatible: 'Self-incompatible',
+    selfFertile: 'Self-fertile', allogamy: 'Can cross-pollinate', selfIncompatible: 'Self-incompatible',
     yes: 'yes', no: 'no',
 
     outOf: '/5', whyTheseScores: 'Why these scores', preciseNumbers: 'Precise figures',
@@ -167,7 +168,8 @@ export const ui = {
 
     sortedForEurope: 'Sorted for Europe',
     roleBreeder: 'breeder', roleProducer: 'grower', roleReseller: 'reseller',
-    shipsTo: 'ships to', shipsUnknown: 'shipping zone not stated',
+    shipsTo: 'ships to {x}', shipsWorldwide: 'ships worldwide', shipsEurope: 'ships within the EU',
+    shipsToYou: 'ships to you', shipsDomestic: 'ships within its own country', shipsUnknown: 'shipping zone not stated',
     bestsellerRank: 'no. {n} of its sales', plantsOnly: 'plants only',
     moreSuppliers: 'and {n} more ›', allSuppliers: 'All seed sellers', seenOn: 'read on',
     tierRuleText: 'Common = at least {n} counted seed sellers (growers and resellers with their own catalogue); marketplaces never count.',

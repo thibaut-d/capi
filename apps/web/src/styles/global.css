@@ -35,9 +35,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* En-tête de fiche */
 .page-header { display: grid; gap: var(--space-sm); margin-bottom: var(--space-lg); }
 .page-header__title { display: grid; }
-.page-header__accent { color: var(--color-brush-red); font-family: var(--font-brush); text-transform: none; }
-.page-header__figure { margin: var(--space-sm) 0 0; position: relative; }
-.page-header__credit { display: block; margin-top: var(--space-xs); text-align: right; }
+/* Dernier mot du titre en accent (AccentTitle.astro) : rouge brossé sur les pages, or sur le héros. */
+.accent-title__accent { color: var(--color-brush-red); font-family: var(--font-brush); text-transform: none; }
 
 /* Bandeau brossé */
 .brush-banner {
@@ -89,10 +88,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .key-points__item { display: grid; grid-template-columns: 2.5rem 1fr auto; align-items: center; gap: var(--space-sm); padding: var(--space-sm) 0; font-size: var(--font-size-md); font-weight: 700; }
 .key-points__item + .key-points__item { border-top: 1px solid var(--color-rule); }
 .key-points__value { font-family: var(--font-display); font-size: var(--font-size-value); line-height: 1; }
-
-/* Annotation manuscrite + flèche */
-.annotation { position: absolute; right: var(--space-sm); top: var(--space-sm); display: inline-grid; justify-items: end; gap: 0; font-family: var(--font-hand); font-size: var(--font-size-lg); line-height: 1; color: var(--color-ink); background: var(--color-surface); padding: var(--space-xs) var(--space-sm); border-radius: var(--radius-sm); transform: rotate(-4deg); max-width: 60%; }
-.annotation__arrow { width: 2.5rem; height: 1.5rem; }
 
 /* Pictogrammes : un mot-clé → un glyphe, jamais de texte lu par les lecteurs d'écran (aria-hidden posé par les composants). */
 .icon { display: inline-grid; place-items: center; width: 2rem; height: 2rem; font-size: 1.5rem; line-height: 1; }
@@ -167,7 +162,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .hero__text { max-width: 22rem; }
 .hero .text-kicker { color: var(--color-surface); }
 .hero__title { color: var(--color-surface); margin: var(--space-xs) 0; }
-.hero__accent { color: var(--color-accent-sun); }
+.hero__title .accent-title__accent { color: var(--color-accent-sun); font-family: inherit; text-transform: inherit; }
 .hero__subtitle { font-weight: 700; font-size: var(--font-size-md); }
 .hero__tagline { font-family: var(--font-hand); font-size: var(--font-size-xl); line-height: 1.1; margin-top: var(--space-md); display: inline-block; transform: rotate(-3deg); }
 .hero__badge {
@@ -177,6 +172,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .hero__badge b { display: block; font-family: var(--font-display); font-size: var(--font-size-lg); }
 .hero__badge small { display: block; font-size: 0.6875rem; font-weight: 700; text-transform: uppercase; margin-top: 3px; }
+/* Le disque garde sa taille : c'est le texte long qui rétrécit, jamais le badge qui déborde. */
+.hero__badge[data-long] b { font-size: var(--font-size-md); }
+.hero__badge[data-long] small { font-size: 0.5625rem; letter-spacing: -0.01em; }
 .hero__annotation { position: absolute; left: var(--space-md); bottom: var(--space-lg); font-family: var(--font-hand); font-size: var(--font-size-lg); line-height: 1.1; max-width: 12rem; }
 .hero__credit {
   position: absolute; right: var(--space-sm); bottom: var(--space-sm); background: var(--color-surface); color: var(--color-ink);
@@ -240,6 +238,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 /* Clôture */
 .closing { display: grid; gap: var(--space-sm); margin-top: var(--space-xl); }
+.closing__figure { margin: 0 auto var(--space-sm); max-width: 18rem; }
+.closing__figure img { aspect-ratio: 3 / 2; }
 .closing__phrase { text-align: center; margin: 0; font-size: var(--font-size-xl); }
 .closing__brand { text-align: center; font-family: var(--font-kicker); text-transform: uppercase; letter-spacing: 0.25em; font-size: var(--font-size-xs); color: var(--color-ink-muted); }
 .closing__contact { text-align: center; }

@@ -1,0 +1,17 @@
+---
+// Bloc « Pourquoi ces notes » d'un écran de notes, dans les détails (design § 5) : pour chaque note,
+// la justification assemblée par le script de l'axe, sa réserve et son grade. Même forme sous
+// « Le piment » et sous « La culture ».
+type Item = { label: string; why?: string; caveat?: string; grade?: string };
+type Props = { title: string; gradeLabel: string; items: Item[] };
+const { title, gradeLabel, items } = Astro.props;
+---
+
+<p class="details__head">{title}</p>
+{items.map((item) => (
+  <p class="details__fact">
+    <b>{item.label}</b>{item.why ? ` — ${item.why}` : ''}
+    {item.caveat && <small class="details__note">{item.caveat}</small>}
+    {item.grade && <small class="details__note">{gradeLabel} {item.grade}</small>}
+  </p>
+))}
