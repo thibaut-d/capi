@@ -50,6 +50,7 @@ const notSold = all.filter((v) => v.kind === 'infoOnly').slice(0, HOME_MAX);
   <div class="home__entries">
     <EntryCard href={catalogue} icon="pepper" title={T('catalogue')} lead={T('varietiesLead')} />
     <EntryCard href={getRelativeLocaleUrl(lang, 'guide')} icon="book" title={T('guide')} lead={T('guideLead')} />
+    <EntryCard href={getRelativeLocaleUrl(lang, 'glossaire')} icon="glossary" title={T('glossary')} lead={T('glossaryLead')} />
     <EntryCard href={getRelativeLocaleUrl(lang, 'recherche')} icon="search" title={T('search')} lead={T('searchPlaceholder')} />
   </div>
 

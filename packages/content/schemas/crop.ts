@@ -16,10 +16,16 @@ export const cropAxisSchema = z.object({
   label: localizedText,
   icon: z.string(),
   screen: axisScreen,
-  // Liste fermée, une entrée par palier entier de 1 à 5 (§ 3.1) : c'est le vocabulaire de l'axe.
-  // Le fichier de scores peut l'orner (« ~ » d'une note d'espèce, « (annoncé) » d'un chiffre vendeur) ;
-  // la fiche recopie le libellé du fichier de scores, jamais celui-ci.
-  labels: z.array(localizedText).length(5),
+  // Liste fermée : c'est le vocabulaire de l'axe. Cinq entrées quand l'axe ne note qu'en paliers
+  // entiers (§ 3.1) ; **neuf** quand il note en demi-paliers — c'est le cas de la force, dont la
+  // liste fermée est exactement celle de `heatScale` (1 · 1,5 · 2 … 5), sans quoi quatre tranches
+  // de SHU seraient impubliables. Le validateur vérifie cette égalité.
+  // Le fichier de scores peut orner le libellé (« ~ » d'une note d'espèce, « (annoncé) » d'un
+  // chiffre vendeur) ; la fiche recopie le libellé du fichier de scores, jamais celui-ci.
+  labels: z.array(localizedText).refine(
+    (l) => l.length === 5 || l.length === 9,
+    'liste fermée : 5 libellés (un par palier entier) ou 9 (un par demi-palier, comme la force)',
+  ),
   // La force n'est jamais un bonus : elle se confronte à la préférence du lecteur (§ 4.1).
   preferenceOnly: z.boolean().optional(),
 });

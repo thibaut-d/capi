@@ -1,0 +1,49 @@
+---
+// Le glossaire : tous les termes sur une page, **une ancre par terme** (`/fr/glossaire/#scoville`).
+// Écrire un terme, c'était écrire dans le vide : la collection n'avait aucun consommateur (audit du
+// 2026-09-22, § 2.5). Une page unique plutôt qu'une page par terme : une définition fait deux
+// lignes, et un mot cherché se lit sans changer de page.
+import { getCollection } from 'astro:content';
+import { pick, type Lang } from '@capi/content';
+import Base from '../../../layouts/Base.astro';
+import Card from '../../../ui/astro/Card.astro';
+import LinkList from '../../../ui/astro/LinkList.astro';
+import Text from '../../../ui/astro/Text.astro';
+import { t } from '../../../i18n/ui';
+import { relatedLinks } from '../../../lib/guide';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
+}
+const { lang } = Astro.params as { lang: Lang };
+const T = t(lang);
+const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
+
+const pages = (await getCollection('pages')).map((entry) => entry.data);
+const varieties = (await getCollection('varieties')).map((entry) => entry.data);
+const glossary = (await getCollection('glossary')).map((entry) => entry.data)
+  .sort((a, b) => pick(a.term, lang).localeCompare(pick(b.term, lang), lang));
+const terms = glossary.map((term) => ({
+  id: term.id,
+  label: p(term.term),
+  definition: p(term.definition),
+  links: relatedLinks(term.related, { pages, varieties, glossary }, lang),
+}));
+---
+
+<Base lang={lang} title={T('glossary')} description={T('glossaryLead')} indexable>
+  <header class="page-header">
+    <Text variant="display" as="h1">{T('glossary')}</Text>
+    <Text variant="body">{T('glossaryLead')}</Text>
+  </header>
+
+  {terms.map((term) => (
+    <section class="section" id={term.id}>
+      <Card>
+        <Text variant="title" as="h2">{term.label}</Text>
+        <Text variant="body">{term.definition}</Text>
+        {term.links.length > 0 && <LinkList items={term.links} />}
+      </Card>
+    </section>
+  ))}
+</Base>

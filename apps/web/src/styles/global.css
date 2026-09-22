@@ -16,6 +16,12 @@ body {
   line-height: 1.5; max-width: 40rem; margin: 0 auto; padding: var(--space-md);
 }
 img { max-width: 100%; height: auto; display: block; border-radius: var(--radius-md); }
+/* Barre de navigation commune (Base.astro) : sobre, une ligne, au-dessus de toute page — aucune
+   page du site n'est une impasse. Elle se replie sur plusieurs lignes au téléphone. */
+.site-nav { display: flex; flex-wrap: wrap; gap: var(--space-sm) var(--space-md); margin-bottom: var(--space-md); font-weight: 700; font-size: var(--font-size-sm); }
+.site-nav a { color: var(--color-ink); text-decoration: none; }
+.site-nav a:hover, .site-nav a:focus-visible { text-decoration: underline; }
+.site-nav a[aria-current='page'] { color: var(--color-brush-red); }
 a { color: var(--color-brush-red); }
 p { margin: 0; }
 ul { margin: 0; padding: 0; list-style: none; }
@@ -130,6 +136,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .icon[data-icon='window']::before { content: '🪟'; }
 .icon[data-icon='magnifier']::before { content: '🔍'; }
 .icon[data-icon='dna']::before { content: '🧬'; }
+.icon[data-icon='glossary']::before { content: '🔤'; }
 /* Arômes de la carte (§ 3) : un glyphe par étiquette de `taste.aromas.tags`, le mot reste à côté. */
 .icon[data-icon='aroma-fruity']::before { content: '🍑'; }
 .icon[data-icon='aroma-floral']::before { content: '🌸'; }
@@ -349,7 +356,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .home__hero { display: grid; gap: var(--space-sm); max-width: 40rem; margin: 0 auto var(--space-lg); text-align: center; }
 .home__tagline { font-size: var(--font-size-lg); }
 .home__entries { display: grid; gap: var(--space-md); max-width: 72rem; margin: 0 auto var(--space-xl); }
-@media (min-width: 43.75rem) { .home__entries { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 43.75rem) { .home__entries { grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); } }
 .home__section { max-width: 72rem; margin: 0 auto; }
 .home__section--narrow { max-width: 40rem; }
 .home__more { text-align: right; font-weight: 700; margin-top: var(--space-sm); }
@@ -369,6 +376,28 @@ ul { margin: 0; padding: 0; list-style: none; }
 .step-list { display: grid; gap: var(--space-md); }
 .step-list__item[aria-disabled='true'] { opacity: 0.55; }
 .step-list__summary { margin-top: var(--space-xs); }
+
+/* Corps d'une page de guide : étapes numérotées (`stepFlow`) et encadré (`callout`) — deux rendus
+   qu'on ne doit pas confondre avec une liste de points ou un paragraphe. */
+.numbered-steps { display: grid; counter-reset: step; margin: 0; padding: 0; list-style: none; }
+.numbered-steps__item { display: grid; grid-template-columns: 2.5rem 1fr; align-items: center; gap: var(--space-sm); padding: var(--space-sm) 0; font-size: var(--font-size-md); font-weight: 700; }
+.numbered-steps__item + .numbered-steps__item { border-top: 1px solid var(--color-rule); }
+.numbered-steps__number {
+  width: 2rem; height: 2rem; border-radius: 50%; display: inline-grid; place-items: center; line-height: 1;
+  font-family: var(--font-display); background: var(--color-brush-red); color: var(--color-surface);
+}
+.callout {
+  display: grid; grid-template-columns: 2.5rem 1fr; align-items: center; gap: var(--space-sm);
+  background: color-mix(in srgb, var(--color-accent-sun) 22%, var(--color-surface));
+  border-left: 4px solid var(--color-brush-red); border-radius: var(--radius-md);
+  padding: var(--space-md); margin: var(--space-lg) 0;
+}
+.callout__text { font-size: var(--font-size-md); font-weight: 700; }
+
+/* Précédent / suivant d'une page de guide : on sait toujours d'où l'on vient et où l'on va. */
+.page-nav { display: grid; gap: var(--space-sm); margin-top: var(--space-xl); padding-top: var(--space-md); border-top: 1px solid var(--color-rule); }
+.page-nav__steps { display: grid; gap: var(--space-xs); }
+.page-nav a { font-weight: 700; }
 
 /* Badge « bientôt » */
 .badge {

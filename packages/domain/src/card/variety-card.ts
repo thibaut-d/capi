@@ -29,7 +29,9 @@ export type VarietyCardInput = {
   id: string;
   kind: string;
   name: CardText;
-  images?: { hero: string } | undefined;
+  // Les emplacements de photo sont facultatifs (décision du 2026-09-22) : une fiche se publie sans
+  // photo héros, et la carte se dessine alors sans vignette.
+  images?: { hero?: string | null | undefined } | undefined;
   highlights: readonly { icon: string; text: CardText; value?: string | undefined }[];
   scores?: { taste?: CardScoreInput | undefined; heat?: CardScoreInput | undefined } | undefined;
   taste?: { aromas: { tags: readonly string[] } } | undefined;
@@ -108,7 +110,7 @@ export function toVarietyCard<V extends VarietyCardInput>(v: V, opts: VarietyCar
     f1: v.market?.stability === 'f1',
   };
   if (v.chili) card.species = v.chili.species;
-  if (v.images) card.heroImage = v.images.hero;
+  if (v.images?.hero) card.heroImage = v.images.hero;
   const taste = toScore(v.scores?.taste, lang, undefined);
   if (taste) card.taste = taste;
   const heatScore = toScore(heat, lang, heat ? heatAnchors?.[String(heat.score)] : undefined);

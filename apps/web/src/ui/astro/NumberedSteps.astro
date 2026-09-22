@@ -1,0 +1,17 @@
+---
+// Étapes numérotées, dans l'ordre (`stepFlow` d'une page de guide) : un enchaînement se lit comme
+// un enchaînement, jamais comme une liste à puces. Le numéro est décoratif — la liste ordonnée
+// porte déjà l'ordre pour un lecteur d'écran.
+// Props only : ni contenu, ni i18n (AGENTS.md § 6, règle 5).
+type Props = { steps: string[] };
+const { steps } = Astro.props;
+---
+
+<ol class="numbered-steps">
+  {steps.map((step, i) => (
+    <li class="numbered-steps__item">
+      <span class="numbered-steps__number" aria-hidden="true">{i + 1}</span>
+      <span>{step}</span>
+    </li>
+  ))}
+</ol>

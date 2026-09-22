@@ -1,0 +1,23 @@
+{
+  "_about": "Page de démonstration des six kind de corps, utilisée par page-body.test.ts. Ce n'est pas du contenu publié : elle vit hors de packages/content et n'est jamais routée.",
+  "id": "essai-six-blocs",
+  "domain": "00-essai",
+  "title": { "fr": "Les six blocs", "en": "The six blocks" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Une page d'essai qui exerce les six kind.", "en": "A test page exercising the six kinds." },
+  "body": [
+    { "kind": "text", "text": { "fr": "Un paragraphe ordinaire.", "en": "An ordinary paragraph." } },
+    { "kind": "callout", "text": { "fr": "Un encadré qu'on ne doit pas confondre avec un paragraphe.", "en": "A callout that must not look like a paragraph." } },
+    { "kind": "keyPoints", "items": [{ "fr": "Premier point clé", "en": "First key point" }, { "fr": "Second point clé", "en": "Second key point" }] },
+    { "kind": "infoRow", "items": [{ "fr": "Une ligne d'information", "en": "One line of information" }] },
+    { "kind": "stepFlow", "items": [{ "fr": "Première étape", "en": "First step" }, { "fr": "Deuxième étape", "en": "Second step" }, { "fr": "Troisième étape", "en": "Third step" }] },
+    {
+      "kind": "doDont",
+      "do": [{ "fr": "Arroser quand le substrat est sec en surface", "en": "Water when the top of the mix is dry" }],
+      "dont": [{ "fr": "Laisser le pot dans une soucoupe pleine", "en": "Leave the pot standing in a full saucer" }]
+    }
+  ],
+  "related": []
+}

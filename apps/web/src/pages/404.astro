@@ -1,22 +1,26 @@
 ---
 // Page servie par Cloudflare Workers pour toute URL inconnue (`not_found_handling = "404-page"`
 // dans wrangler.toml) → `dist/404.html`. Une URL absente n'a pas de langue : la page reste en
-// français, hors du routage `[lang]`, et renvoie vers l'accueil `/fr/`.
+// français, hors du routage `[lang]`. La barre de navigation de `Base.astro` y met déjà le
+// catalogue, le guide, le glossaire et la recherche ; la page ajoute l'invitation à chercher.
 import Base from '../layouts/Base.astro';
+import Card from '../ui/astro/Card.astro';
+import LinkList from '../ui/astro/LinkList.astro';
 import Text from '../ui/astro/Text.astro';
 import { t } from '../i18n/ui';
 
 const T = t('fr');
+const items = [
+  { href: '/fr/', icon: 'pepper', label: T('backHome') },
+  { href: '/fr/varietes/', icon: 'pepper', label: T('catalogue'), lead: T('varietiesLead') },
+  { href: '/fr/guide/', icon: 'book', label: T('guide'), lead: T('guideLead') },
+  { href: '/fr/recherche/', icon: 'search', label: T('search'), lead: T('searchPlaceholder') },
+];
 ---
 
 <Base lang="fr" title={T('notFound')} description={T('notFound')} noindex>
   <header class="page-header">
     <Text variant="display" as="h1">{T('notFound')}</Text>
   </header>
-  <nav class="link-list">
-    <a href="/fr/">
-      <span class="icon" aria-hidden="true" data-icon="pepper"></span>
-      <span>{T('backHome')}</span>
-    </a>
-  </nav>
+  <Card><LinkList items={items} /></Card>
 </Base>

@@ -1,16 +1,21 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
-import type { Content, Variety } from '@capi/content';
-import { varietySchema } from '@capi/content/schemas';
+import type { Content, Page, Variety } from '@capi/content';
+import { pageSchema, varietySchema } from '@capi/content/schemas';
 import { loadContent, loadRefs, type Refs } from '@capi/content/node';
 import { baseLabel, computeTier, heatFromShu, validateContent } from '../src/validate';
+import { webpSize } from '../src/webp-size';
 
 const refs = loadRefs();
 const ok = { imageExists: () => true, refs };
+const warnings = (c: Content, o = ok) => validateContent(c, o).warnings.join('\n');
 const fixture = (name: string): Variety =>
   varietySchema.parse(JSON.parse(readFileSync(new URL(`fixtures/${name}.json`, import.meta.url), 'utf8')));
-/** Le contenu de la tranche, dont on remplace les fiches par celles qu'une règle doit refuser. */
-const withVarieties = (...varieties: Variety[]): Content => ({ ...loadContent(), varieties });
+/**
+ * Le contenu de la tranche, dont on remplace les fiches par celles qu'une règle doit refuser.
+ * Le glossaire part avec : ses `related` pointent les fiches réelles, qui ne sont plus là.
+ */
+const withVarieties = (...varieties: Variety[]): Content => ({ ...loadContent(), varieties, glossary: [] });
 /** Retire une clé d'un objet (les fiches de test sont des fiches valides amputées d'un champ). */
 const without = <T extends object>(o: T, key: keyof T): T => { const copy = { ...o }; delete copy[key]; return copy; };
 const errors = (c: Content, o = ok) => validateContent(c, o).errors.join('\n');
@@ -131,7 +136,9 @@ describe('validateContent', () => {
     it('refuse une note que le fichier de scores ne donne pas (« non noté »)', () => {
       const v = reaper();
       const broken = { ...v, scores: { ...v.scores, earliness: { score: 2, label: { fr: 'Tardif' } } } };
-      expect(errors(withVarieties(broken))).toMatch(/scores.earliness absent de refs\/scores\/earliness.json/);
+      // Le message dit la bonne action : vérifier l'id de la fiche **avant** de retirer la note
+      // (l'audit du 2026-09-22 avait vu l'ancien message conseiller l'inverse).
+      expect(errors(withVarieties(broken))).toMatch(/aucune ligne « carolina-reaper » dans refs\/scores\/earliness.json — vérifie d'abord que l'id de la fiche/);
     });
     it('signale en avertissement une note du fichier absente de la fiche', () => {
       const v = reaper();
@@ -226,5 +233,124 @@ describe('validateContent', () => {
     const crop = c.crops[0]!;
     const broken = { ...c, crops: [{ ...crop, enums: { ...crop.enums!, shapeTag: ['round'] as never } }] };
     expect(errors(broken)).toMatch(/enums.shapeTag diffère/);
+  });
+
+  // — Décision du 2026-09-22 : la liste fermée de l'axe « force » **est** celle de heatScale —
+  describe('les neuf paliers de force', () => {
+    const crop = () => loadContent().crops.find((x) => x.id === 'chili')!;
+    const reaper = () => loadContent().varieties.find((v) => v.id === 'carolina-reaper')!;
+    it('chacun des neuf paliers rend une fiche publiable', () => {
+      const c = crop();
+      expect(c.heatScale).toHaveLength(9);
+      for (const step of c.heatScale) {
+        const v = reaper();
+        const fiche: Variety = {
+          ...v,
+          chili: { ...v.chili!, scovilleShu: { ...v.chili!.scovilleShu!, range: [step.minShu, step.minShu] } },
+          scores: { ...v.scores, heat: { ...v.scores!.heat!, score: step.score, label: { fr: step.label.fr } } },
+        };
+        expect(`${step.score} ${step.label.fr} → ${errors(withVarieties(fiche))}`).toBe(`${step.score} ${step.label.fr} → `);
+      }
+    });
+    it('refuse une liste fermée de l’axe heat qui s’écarte de heatScale', () => {
+      const c = loadContent();
+      const chili = crop();
+      const axes = chili.axes.map((a) => (a.key === 'heat' ? { ...a, labels: a.labels.slice(0, 5) } : a));
+      expect(errors({ ...c, crops: [{ ...chili, axes }] })).toMatch(/liste fermée de l'axe heat.*diffère des paliers de heatScale/);
+    });
+    it('refuse un grade meilleur que D sur un chiffre vendeur, et signale une force absente', () => {
+      const v = reaper();
+      const vendor = { ...v, chili: { ...v.chili!, scovilleShu: { ...v.chili!.scovilleShu!, basis: 'vendor' as const } } };
+      expect(errors(withVarieties(vendor))).toMatch(/scores.heat grade A alors que chili.scovilleShu.basis vaut « vendor »/);
+      const noHeat = { ...v, scores: without(v.scores!, 'heat') };
+      expect(errors(withVarieties(noHeat))).toBe('');
+      expect(warnings(withVarieties(noHeat))).toMatch(/scores.heat manque alors que 1400000 SHU donne « 5 Superhot »/);
+    });
+  });
+
+  // — Décisions du 2026-09-22 : une fiche se publie sans ses cinq photos, et une photo peut servir
+  //   deux fois — mais jamais en silence —
+  describe('photos facultatives', () => {
+    const reaper = () => loadContent().varieties.find((v) => v.id === 'carolina-reaper')!;
+    it('accepte une fiche sans aucune photo, avec un avertissement par emplacement', () => {
+      const bare: Variety = { ...without(reaper(), 'images'), annotations: [] };
+      expect(errors(withVarieties(bare))).toBe('');
+      const w = warnings(withVarieties(bare));
+      for (const slot of ['hero', 'plant', 'fruit', 'fruitCut', 'flower']) {
+        expect(w).toMatch(new RegExp(`pas de photo « ${slot} » — la fiche est publiable, mais pauvre`));
+      }
+    });
+    it('signale deux emplacements qui pointent le même fichier source', () => {
+      // La fiche de référence le fait déjà : héros, fruit, coupe et fleur sur un seul fichier Commons.
+      expect(warnings(loadContent())).toMatch(/emplacements hero, fruit, fruitCut, flower — même fichier source/);
+    });
+    it('refuse toujours une image déclarée sans manifeste, sans fichier ou sans auteur', () => {
+      const v = { ...reaper(), images: { hero: 'carolina-reaper/inexistant.webp' }, annotations: [] };
+      expect(errors(withVarieties(v))).toMatch(/image hero carolina-reaper\/inexistant.webp sans entrée de manifeste/);
+    });
+    it('signale un manifeste dont les dimensions ne sont pas celles du fichier', () => {
+      const c = loadContent();
+      const size = () => ({ width: 10, height: 10 });
+      expect(validateContent(c, { ...ok, imageSize: size }).warnings.join('\n')).toMatch(/déclare \d+ × \d+ alors que le fichier fait 10 × 10/);
+    });
+  });
+
+  // — Corps d'une page de guide : les six kind, et rien qui rende une carte vide —
+  describe('pages de guide', () => {
+    const page = (body: unknown[], status = 'published'): Page =>
+      pageSchema.parse({ id: 'essai', domain: '00-essai', title: { fr: 'Essai' }, level: 1, status, summary: { fr: 'Essai.' }, body });
+    const withPages = (...pages: Page[]): Content => ({ ...loadContent(), pages, paths: [] });
+    it('accepte les six kind remplis', () => {
+      const p = page([
+        { kind: 'text', text: { fr: 'Un paragraphe.' } },
+        { kind: 'callout', text: { fr: 'Un encadré.' } },
+        { kind: 'keyPoints', items: [{ fr: 'Un point' }] },
+        { kind: 'infoRow', items: [{ fr: 'Une ligne' }] },
+        { kind: 'stepFlow', items: [{ fr: 'Une étape' }] },
+        { kind: 'doDont', do: [{ fr: 'Ça' }], dont: [{ fr: 'Pas ça' }] },
+      ]);
+      expect(errors(withPages(p))).toBe('');
+    });
+    it('refuse une page publiée sans corps', () => {
+      expect(errors(withPages(page([])))).toMatch(/publiée avec un corps vide/);
+      expect(errors(withPages(page([], 'planned')))).toBe('');
+    });
+    it('refuse un related qui n’est ni page, ni fiche, ni terme', () => {
+      const p = { ...page([{ kind: 'text', text: { fr: 'x' } }]), related: ['carolina-reaper', 'scoville', 'fantome'] };
+      expect(errors(withPages(p))).toMatch(/related fantome introuvable — attendu l'id d'une page de guide, d'une fiche de variété ou d'un terme de glossaire/);
+      expect(errors(withPages({ ...p, related: ['carolina-reaper', 'scoville'] }))).toBe('');
+    });
+  });
+
+  // — Le gate rattrape le rédacteur : liens internes, mois, couverture anglaise —
+  describe('textes', () => {
+    const reaper = () => loadContent().varieties.find((v) => v.id === 'carolina-reaper')!;
+    it('refuse un lien interne vers une page qui n’existe pas', () => {
+      const v = { ...reaper(), closing: { fr: 'À lire : /fr/guide/page/page-fantome/' } };
+      expect(errors(withVarieties(v))).toMatch(/lien interne cassé « \/fr\/guide\/page\/page-fantome » dans closing/);
+      const good = { ...reaper(), closing: { fr: 'À lire : /fr/varietes/carolina-reaper/ et /fr/glossaire/' } };
+      expect(errors(withVarieties(good))).toBe('');
+    });
+    it('signale un nom de mois, sauf dans une justification de note', () => {
+      const v = { ...reaper(), closing: { fr: 'On sème en février dans le nord.' } };
+      expect(warnings(withVarieties(v))).toMatch(/« février » dans closing — le contenu ne nomme jamais un mois/);
+      expect(errors(withVarieties(v))).toBe('');
+      // Les `why` sont produits par les scripts d'axes depuis les sources : ils peuvent dater.
+      const cited = { ...reaper(), scores: { ...reaper().scores, taste: { ...reaper().scores!.taste!, why: { fr: 'Publié en mars 2013' } } } };
+      expect(warnings(withVarieties(cited))).not.toMatch(/ne nomme jamais un mois/);
+    });
+    it('compte la couverture anglaise sans faire échouer le gate', () => {
+      const { coverage, errors: e } = validateContent(loadContent(), ok);
+      expect(e).toEqual([]);
+      expect(coverage.texts).toBeGreaterThan(0);
+      expect(coverage.withoutEnglish).toBeLessThanOrEqual(coverage.texts);
+      expect(warnings(loadContent())).toMatch(/carolina-reaper : name sans anglais/);
+    });
+  });
+
+  it('lit les dimensions réelles d’un WebP, et se tait sur un format inconnu', () => {
+    const file = readFileSync(new URL('../../../apps/web/public/images/varieties/carolina-reaper/hero.webp', import.meta.url));
+    expect(webpSize(file)).toEqual({ width: 1200, height: 759 });
+    expect(webpSize(Buffer.from('pas une image du tout, mais assez longue'))).toBeUndefined();
   });
 });

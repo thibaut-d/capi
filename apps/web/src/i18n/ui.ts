@@ -9,7 +9,15 @@ export const ui = {
     siteName: 'Capi', varieties: 'Variétés', guide: 'Guide', app: 'Mon jardin', paths: 'Parcours',
     search: 'Recherche', searchPlaceholder: 'Chercher une variété ou une page',
     notFound: 'Page introuvable', backHome: "Retour à l'accueil", soon: 'Bientôt', loading: 'Chargement…',
-    catalogue: 'Catalogue',
+    catalogue: 'Catalogue', mainNav: 'Navigation principale',
+
+    // — Guide : corps de page, parcours, pages hors parcours —
+    doTitle: 'À faire', dontTitle: 'À éviter', seeAlso: 'À lire aussi',
+    otherPages: 'Pages hors parcours', inThisPath: 'Dans ce parcours',
+    previousPage: '‹ Précédent', nextPage: 'Suivant ›', backToPath: 'Revenir au parcours',
+
+    // — Glossaire —
+    glossary: 'Glossaire', glossaryLead: 'Les mots du piment, expliqués une fois pour toutes.',
 
     // — Accueil (vitrine) et catalogue —
     homeTagline: 'Le compagnon du piment : des fiches de variétés documentées et un guide pour semer.',
@@ -121,7 +129,13 @@ export const ui = {
     siteName: 'Capi', varieties: 'Varieties', guide: 'Guide', app: 'My garden', paths: 'Paths',
     search: 'Search', searchPlaceholder: 'Search a variety or a page',
     notFound: 'Page not found', backHome: 'Back to home', soon: 'Coming soon', loading: 'Loading…',
-    catalogue: 'Catalogue',
+    catalogue: 'Catalogue', mainNav: 'Main navigation',
+
+    doTitle: 'Do', dontTitle: 'Avoid', seeAlso: 'Read next',
+    otherPages: 'Pages outside a path', inThisPath: 'In this path',
+    previousPage: '‹ Previous', nextPage: 'Next ›', backToPath: 'Back to the path',
+
+    glossary: 'Glossary', glossaryLead: 'Pepper words, explained once and for all.',
 
     homeTagline: 'The pepper companion: documented variety cards and a guide to get sowing.',
     varietiesLead: 'Taste, heat, size and time to the first fruit, variety by variety.',

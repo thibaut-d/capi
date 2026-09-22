@@ -5,6 +5,7 @@ import Base from '../../../layouts/Base.astro';
 import PageHeader from '../../../ui/astro/PageHeader.astro';
 import StepList from '../../../ui/astro/StepList.astro';
 import { t } from '../../../i18n/ui';
+import { isPublished } from '../../../lib/guide';
 
 export async function getStaticPaths() {
   const paths = await getCollection('paths');
@@ -23,8 +24,11 @@ const steps = path.pages
     id: page.id,
     title: p(page.title),
     summary: p(page.summary),
-    planned: page.status === 'planned',
-    href: `/${lang}/guide/page/${page.id}`,
+    // Un brouillon n'est pas publié : il se grise comme une page planifiée, au lieu de s'annoncer
+    // comme lisible puis de s'ouvrir sur un badge « Bientôt » (audit du 2026-09-22, § 2.3).
+    planned: !isPublished(page),
+    // Barre finale, comme partout ailleurs sur le site (`/fr/varietes/<id>/`).
+    href: `/${lang}/guide/page/${page.id}/`,
   }));
 ---
 

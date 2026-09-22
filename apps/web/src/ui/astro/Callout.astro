@@ -1,0 +1,12 @@
+---
+// Encadré : un point qu'on ne veut pas laisser passer. Fond teinté et picto — un `callout` ne doit
+// pas se rendre comme un paragraphe ordinaire, sinon il ne sert à rien (audit du 2026-09-22, § 2.3).
+// Props only : ni contenu, ni i18n.
+type Props = { text: string; icon?: string };
+const { text, icon = 'flame' } = Astro.props;
+---
+
+<aside class="callout">
+  <span class="icon" aria-hidden="true" data-icon={icon}></span>
+  <p class="callout__text">{text}</p>
+</aside>

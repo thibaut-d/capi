@@ -1,8 +1,8 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
-// Huit pages représentatives : accueil (vitrine), catalogue, fiche variété (fr et en), fiche
-// « information seulement », page de guide, app (liste) et formulaire.
+// Dix pages représentatives : accueil (vitrine), catalogue, fiche variété (fr et en), fiche
+// « information seulement », entrée du guide, parcours, glossaire, app (liste) et formulaire.
 // `/app` est une île client:only : on attend le premier titre pour analyser l'écran rendu, pas la page vide.
 const PAGES: { url: string; ready: 'heading' | 'button' }[] = [
   { url: '/fr/', ready: 'heading' },
@@ -10,7 +10,9 @@ const PAGES: { url: string; ready: 'heading' | 'button' }[] = [
   { url: '/fr/varietes/carolina-reaper/', ready: 'heading' },
   { url: '/en/varietes/carolina-reaper/', ready: 'heading' },
   { url: '/fr/varietes/pepper-x/', ready: 'heading' },
+  { url: '/fr/guide/', ready: 'heading' },
   { url: '/fr/guide/commencer/', ready: 'heading' },
+  { url: '/fr/glossaire/', ready: 'heading' },
   { url: '/app', ready: 'heading' },
   { url: '/app/setups/nouveau', ready: 'button' },
 ];

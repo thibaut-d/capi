@@ -172,10 +172,14 @@ const base = z.object({
   name: localizedText,
   subtitle: localizedText.optional(),
   tagline: localizedText.optional(),
-  // Cinq images obligatoires sur une fiche `variety` (décision 7), deux optionnelles ; chemins
-  // relatifs à assets/content/varieties/, attribution dans images.json.
+  // Sept emplacements de photo, **tous facultatifs** (décision du 2026-09-22) : presque aucune
+  // variété n'a cinq photos libres, et une fiche sans photo se publie — le rendu se passe de chaque
+  // emplacement absent. Le validateur avertit par emplacement vide (« publiable, mais pauvre ») et
+  // n'échoue que sur une image déclarée sans entrée de manifeste, sans fichier ou sans attribution.
+  // Chemins relatifs à assets/content/varieties/, attribution dans images.json.
   images: z.object({
-    hero: z.string(), plant: z.string(), fruit: z.string(), fruitCut: z.string(), flower: z.string(),
+    hero: z.string().nullable().optional(), plant: z.string().nullable().optional(), fruit: z.string().nullable().optional(),
+    fruitCut: z.string().nullable().optional(), flower: z.string().nullable().optional(),
     potScale: z.string().nullable().optional(), seedling: z.string().nullable().optional(),
   }).optional(),
   annotations: z.array(z.object({ image: z.string(), text: localizedText })).default([]),
@@ -273,7 +277,8 @@ export const varietySchema = base.superRefine((v, ctx) => {
     if (v.market?.suppliers.length) err('une fiche infoOnly n’a pas de fournisseurs', ['market', 'suppliers']);
   } else {
     if (v.unavailable) err('unavailable n’existe que sur une fiche infoOnly', ['unavailable']);
-    for (const k of ['images', 'plant', 'fruit', 'taste', 'traits', 'market'] as const) {
+    // `images` n'est plus de la liste : une fiche se publie sans photo (décision du 2026-09-22).
+    for (const k of ['plant', 'fruit', 'taste', 'traits', 'market'] as const) {
       if (!v[k]) err(`une fiche variety porte ${k}`, [k]);
     }
     if (v.crop === 'chili' && !v.chili) err('crop = chili : le bloc chili est obligatoire', ['chili']);

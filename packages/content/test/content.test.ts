@@ -22,6 +22,16 @@ describe('contenu', () => {
       rmSync(dir, { recursive: true, force: true });
     }
   });
+  it('nomme le fichier quand le JSON est mal formé', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'capi-content-'));
+    try {
+      writeFileSync(join(dir, 'casse.json'), '{ "id": "casse", }');
+      // Sans le nom du fichier, une virgule en trop ne se retrouve pas dans 1 500 fiches.
+      expect(() => loadDir(pathToFileURL(dir), glossarySchema)).toThrow(/casse\.json : JSON mal formé/);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
   it('refuse une fiche sans fr ni id', () => {
     const invalid = JSON.parse(readFileSync(new URL('../__fixtures__/invalid-variety.json', import.meta.url), 'utf8'));
     const r = varietySchema.safeParse(invalid);
@@ -33,8 +43,11 @@ describe('contenu', () => {
     const c = loadContent();
     expect(c.crops.map((x) => x.id)).toEqual(['chili']);
     expect(getVariety('carolina-reaper')?.crop).toBe('chili');
-    expect(c.paths[0]?.id).toBe('commencer');
-    expect(c.paths[0]?.pages.every((id) => c.pages.some((p) => p.id === id))).toBe(true);
+    // Relatif au contenu : le catalogue et le guide grossissent, ces assertions ne doivent pas
+    // dépendre de leur volume ni de l'ordre alphabétique des fichiers.
+    const commencer = c.paths.find((p) => p.id === 'commencer');
+    expect(commencer).toBeDefined();
+    expect(commencer?.pages.every((id) => c.pages.some((p) => p.id === id))).toBe(true);
     expect(c.setups.map((s) => s.id)).toContain('etagere-led-coco');
   });
   it('retombe sur fr', () => {
@@ -62,10 +75,15 @@ describe('schéma v4 d’une fiche', () => {
     expect(r.success ? [] : r.error.issues.map((i) => i.path.join('.'))).toContain(path);
   };
   it('accepte la fiche migrée', () => { expect(varietySchema.safeParse(reaper()).success).toBe(true); });
-  it('exige le bloc de culture, les images et le marché sur une fiche variety', () => {
+  it('exige le bloc de culture et le marché sur une fiche variety', () => {
     refuse({ chili: undefined }, 'chili');
-    refuse({ images: undefined }, 'images');
     refuse({ market: undefined }, 'market');
+  });
+  // Décision du 2026-09-22 : presque aucune variété n'a cinq photos libres. Une fiche se publie
+  // sans photo ; c'est le validateur qui le signale (« publiable, mais pauvre »), pas le schéma.
+  it('accepte une fiche sans photo, et un emplacement de photo vide', () => {
+    expect(varietySchema.safeParse({ ...reaper(), images: undefined, annotations: [] }).success).toBe(true);
+    expect(varietySchema.safeParse({ ...reaper(), images: { fruit: 'carolina-reaper/fruit.webp' }, annotations: [] }).success).toBe(true);
   });
   it('exige 1 à 2 highlights et 2 à 4 related', () => {
     refuse({ highlights: [] }, 'highlights');

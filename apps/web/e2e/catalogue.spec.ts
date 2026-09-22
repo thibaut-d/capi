@@ -2,13 +2,18 @@ import { expect, test } from '@playwright/test';
 
 // Le catalogue (design § 4.3) : cartes pleines pour ce qui se vend, cartes compactes pour les
 // fiches « information seulement ».
+//
+// Aucun comptage en dur : le catalogue grossit d'une fiche à chaque travail de rédaction, et un
+// test qui fige « deux cartes » oblige le rédacteur à modifier du code de test (audit du
+// 2026-09-22, § 2.6). On vérifie donc « au moins une carte » et la présence des cartes nommées.
+const full = '.vcard:not(.vcard--compact)';
+
 test('le catalogue liste les variétés en cartes, la fiche introuvable en compacte', async ({ page }) => {
   await page.goto('/fr/varietes/');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Variétés');
-  // Deux fiches au catalogue : la Reaper en carte pleine, Pepper X en compacte.
-  await expect(page.locator('.vcard')).toHaveCount(2);
+  expect(await page.locator(full).count()).toBeGreaterThanOrEqual(1);
 
-  const reaper = page.locator('.vcard').filter({ hasText: 'Carolina Reaper' });
+  const reaper = page.locator(full).filter({ hasText: 'Carolina Reaper' });
   await expect(reaper).toHaveCount(1);
   await expect(reaper.getByRole('heading', { name: 'Carolina Reaper' })).toBeVisible();
   await expect(reaper.getByText('Courante')).toBeVisible();
@@ -54,8 +59,24 @@ test('sur ordinateur, la grille de cartes pleines a au moins deux colonnes', asy
 test('l’accueil montre ses entrées et une carte de variété', async ({ page }) => {
   await page.goto('/fr/');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Capi');
-  await expect(page.locator('.entry-card')).toHaveCount(3);
-  await expect(page.locator('.vcard')).toHaveCount(2);
+  for (const entry of ['Catalogue', 'Guide', 'Glossaire', 'Recherche']) {
+    await expect(page.locator('.entry-card').filter({ hasText: entry })).toHaveCount(1);
+  }
+  expect(await page.locator(full).count()).toBeGreaterThanOrEqual(1);
+  await expect(page.locator(full).filter({ hasText: 'Carolina Reaper' })).toHaveCount(1);
   await page.locator('.entry-card').filter({ hasText: 'Catalogue' }).getByRole('link').click();
   await expect(page).toHaveURL(/\/fr\/varietes\/?$/);
 });
+
+// La barre de navigation commune (Base.astro) : aucune page n'est une impasse — depuis la
+// recherche, le glossaire ou une 404, on revient au catalogue et au guide.
+for (const url of ['/fr/recherche/', '/fr/glossaire/', '/fr/guide/', '/fr/page-inexistante/']) {
+  test(`la navigation commune mène au catalogue et au guide depuis ${url}`, async ({ page }) => {
+    await page.goto(url);
+    const nav = page.getByRole('navigation', { name: 'Navigation principale' });
+    await expect(nav.getByRole('link', { name: 'Catalogue' })).toBeVisible();
+    await expect(nav.getByRole('link', { name: 'Guide' })).toBeVisible();
+    await nav.getByRole('link', { name: 'Catalogue' }).click();
+    await expect(page).toHaveURL(/\/fr\/varietes\/?$/);
+  });
+}

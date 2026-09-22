@@ -16,6 +16,19 @@ import { suppliersFileSchema, type Supplier } from '../schemas/supplier';
 import type { Content } from './index';
 
 const root = new URL('../', import.meta.url);
+
+/** `JSON.parse` qui dit **quel** fichier est mal formé, et où : une erreur de syntaxe est la faute la plus banale. */
+export function parseJson(text: string, label: string): unknown {
+  try {
+    return JSON.parse(text);
+  } catch (e) {
+    throw new Error(`${label} : JSON mal formé — ${e instanceof Error ? e.message : String(e)}`);
+  }
+}
+
+/** Les problèmes d'un `safeParse` en une ligne lisible : chemin du champ, puis ce qui ne va pas. */
+export const issuesText = (error: z.ZodError): string => error.issues.map((i) => `${i.path.join('.') || '(racine)'} — ${i.message}`).join(' ; ');
+
 /**
  * Charge et valide chaque `*.json` d'un dossier. `dir` est relatif à packages/content (`varieties`)
  * ou une URL absolue (tests). Le nom de fichier sans `.json` doit être égal à `data.id` : les pages
@@ -25,21 +38,43 @@ export function loadDir<T extends { id: string }>(dir: string | URL, schema: z.Z
   const url = typeof dir === 'string' ? new URL(`${dir}/`, root) : new URL(dir.href.endsWith('/') ? dir.href : `${dir.href}/`);
   const label = typeof dir === 'string' ? dir : url.pathname.replace(/\/$/, '');
   return readdirSync(url).filter((f) => f.endsWith('.json')).sort().map((f) => {
-    const raw = JSON.parse(readFileSync(new URL(f, url), 'utf8'));
+    // Sans ce garde-fou, une virgule en trop sort une `SyntaxError` anonyme et une pile : avec 1 500
+    // fiches à venir, le rédacteur ne sait pas **quel** fichier relire.
+    const raw = parseJson(readFileSync(new URL(f, url), 'utf8'), `${label}/${f}`);
     const r = schema.safeParse(raw);
-    if (!r.success) throw new Error(`${label}/${f} : ${r.error.issues.map((i) => `${i.path.join('.')} — ${i.message}`).join(' ; ')}`);
+    if (!r.success) throw new Error(`${label}/${f} : ${issuesText(r.error)}`);
     const stem = f.slice(0, -'.json'.length);
     if (r.data.id !== stem) throw new Error(`${label}/${f} : le nom de fichier « ${stem} » diffère de l'id « ${r.data.id} »`);
     return r.data;
   });
 }
+/**
+ * Le manifeste d'images. Une entrée fautive est nommée par **son chemin d'image**, pas par son
+ * index dans le tableau : `images.json : entrée 9 (bishops-crown/flower.webp) — license …` se
+ * corrige, `ZodError: [{ path: [9, …` ne se corrige pas.
+ */
+function loadImages(): Content['images'] {
+  const url = new URL('images.json', root);
+  const raw = parseJson(readFileSync(url, 'utf8'), 'images.json');
+  const r = imagesManifestSchema.safeParse(raw);
+  if (r.success) return r.data;
+  const rows = Array.isArray(raw) ? (raw as Array<{ path?: unknown }>) : [];
+  const where = (path: (string | number | symbol)[]): string => {
+    const i = path[0];
+    if (typeof i !== 'number') return 'images.json';
+    const p = rows[i]?.path;
+    return `images.json : entrée ${i} (${typeof p === 'string' ? p : 'sans chemin'})`;
+  };
+  throw new Error(r.error.issues.map((i) => `${where(i.path)} — ${i.path.slice(1).join('.') || 'entrée'} : ${i.message}`).join(' ; '));
+}
+
 let cache: Content | undefined;
 export function loadContent(): Content {
   if (cache) return cache;
   const content: Content = {
     crops: loadDir('crops', cropSchema), varieties: loadDir('varieties', varietySchema), pages: loadDir('pages', pageSchema),
     paths: loadDir('paths', pathSchema), glossary: loadDir('glossary', glossarySchema), setups: loadDir('setups', setupModelSchema),
-    images: imagesManifestSchema.parse(JSON.parse(readFileSync(new URL('images.json', root), 'utf8'))),
+    images: loadImages(),
   };
   cache = content; return content;
 }

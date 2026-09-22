@@ -1,0 +1,20 @@
+---
+// Liste de liens PICTO + libellé (+ une ligne d'explication) : parcours de l'accueil, pages hors
+// parcours du guide, « à lire aussi » d'une page, renvois d'un terme de glossaire.
+// Props only : ni contenu, ni i18n.
+type Item = { href: string; icon: string; label: string; lead?: string };
+type Props = { items: Item[] };
+const { items } = Astro.props;
+---
+
+<ul class="link-list">
+  {items.map((item) => (
+    <li>
+      <a href={item.href}>
+        <span class="icon" aria-hidden="true" data-icon={item.icon}></span>
+        <span>{item.label}</span>
+      </a>
+      {item.lead && <p class="text-body">{item.lead}</p>}
+    </li>
+  ))}
+</ul>

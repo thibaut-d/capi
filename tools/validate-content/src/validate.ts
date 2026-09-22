@@ -1,11 +1,26 @@
 // Les règles de docs/content/variety-card-structure.md § 4.1 que le schéma Zod ne peut pas porter :
 // elles croisent une fiche avec les référentiels (semenciers, fichiers de scores, obtenteurs), le
 // manifeste d'images et les autres fiches. Fonction pure : le CLI lui passe le contenu chargé.
-import type { Content, Crop, Variety } from '@capi/content';
+//
+// Règle de rédaction des messages : **ce qui est attendu, où, et un exemple**. Un message qui ne dit
+// pas la valeur reçue et la valeur attendue bloque un agent de rédaction modeste (audit du
+// 2026-09-22, § 2.6). Une erreur = la page ou la fiche est fausse à l'écran ; un avertissement = la
+// fiche est publiable, mais plus pauvre qu'elle ne pourrait l'être.
+import type { Content, Crop, LocalizedText, Page, Variety } from '@capi/content';
 import { aromaTag, shapeTag, species } from '@capi/content/schemas';
 import { SCORE_FILES, type Refs, type ScoredAxis } from '@capi/content/node';
 
-export type ValidateOptions = { imageExists: (path: string) => boolean; refs: Pick<Refs, 'breeders' | 'suppliers' | 'scores'> };
+export type ImageSize = { width: number; height: number };
+export type ValidateOptions = {
+  imageExists: (path: string) => boolean;
+  /** Dimensions réelles du fichier, quand l'outil sait les lire : sert à rattraper un manifeste faux (CLS). */
+  imageSize?: (path: string) => ImageSize | undefined;
+  refs: Pick<Refs, 'breeders' | 'suppliers' | 'scores'>;
+};
+
+/** Couverture i18n du contenu (décision du 2026-09-22) : un compte, jamais une porte fermée. */
+export type Coverage = { texts: number; withoutEnglish: number };
+export type ValidateResult = { errors: string[]; warnings: string[]; coverage: Coverage };
 
 /**
  * Le niveau de § 0.2, recalculé : on compte les fournisseurs dont le **type du référentiel** est
@@ -64,48 +79,163 @@ export function heatFromShu(crop: Crop, minShu: number): { score: number; label:
   return step ? { score: step.score, label: step.label.fr } : undefined;
 }
 
-export function validateContent(c: Content, opts: ValidateOptions): { errors: string[]; warnings: string[] } {
+// — Parcours des textes localisés : couverture i18n, liens internes, noms de mois —
+
+const LANG_KEYS = new Set(['fr', 'en', 'de', 'es', 'it']);
+/** Un `{ fr, en?… }` et rien d'autre : un enregistrement dont les clés sortent des langues n'en est pas un. */
+export function isLocalized(v: unknown): v is LocalizedText {
+  if (!v || typeof v !== 'object' || Array.isArray(v)) return false;
+  const keys = Object.keys(v as object);
+  return typeof (v as Record<string, unknown>)['fr'] === 'string' && keys.length > 0 && keys.every((k) => LANG_KEYS.has(k));
+}
+
+export type FoundText = { path: string; text: LocalizedText };
+/** Tous les textes localisés d'une valeur, avec le chemin où les retrouver (« scores.taste.why »). */
+export function localizedTexts(value: unknown, path = ''): FoundText[] {
+  if (isLocalized(value)) return [{ path: path || '(racine)', text: value }];
+  if (Array.isArray(value)) return value.flatMap((x, i) => localizedTexts(x, `${path}.${i}`));
+  if (value && typeof value === 'object') {
+    return Object.entries(value as Record<string, unknown>).flatMap(([k, x]) => localizedTexts(x, path ? `${path}.${k}` : k));
+  }
+  return [];
+}
+
+/**
+ * Les mois nommés (AGENTS.md § 4 : le contenu ne nomme jamais un mois — une date de semis n'a pas
+ * le même sens à Lille et à Séville). En français la casse est libre ; en anglais on n'accepte que
+ * la majuscule, sinon « may » (le modal) et « march » (marcher) déclencheraient à chaque phrase.
+ */
+const MONTHS_FR = /\b(janvier|février|fevrier|mars|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)\b/i;
+const MONTHS_EN = /\b(January|February|March|April|May|June|July|August|September|October|November|December)\b/;
+/** Seulement `fr` et `en`, les deux langues du site : « mai » est un mot courant dans d'autres langues. */
+export function monthIn(text: LocalizedText): string | undefined {
+  return MONTHS_FR.exec(text.fr)?.[0] ?? (text.en === undefined ? undefined : MONTHS_EN.exec(text.en)?.[0]);
+}
+
+/**
+ * Les chemins internes cités dans un texte : `/fr/…`, `/en/…`, barre finale retirée. Le regard
+ * arrière écarte les URL externes (`https://exemple.org/fr/article`), qui ne nous regardent pas.
+ */
+const LINK = /(?<![\w.:-])\/(?:fr|en)\/[A-Za-z0-9\-_/]*/g;
+export function internalLinks(text: LocalizedText): string[] {
+  const found = new Set<string>();
+  for (const value of Object.values(text)) {
+    if (typeof value !== 'string') continue;
+    for (const m of value.matchAll(LINK)) found.add(m[0].replace(/\/+$/, ''));
+  }
+  return [...found];
+}
+
+/** Toutes les routes que le site construit vraiment : c'est la cible d'un lien interne. */
+export function knownRoutes(c: Content): Set<string> {
+  const routes = new Set<string>();
+  for (const lang of ['fr', 'en']) {
+    for (const r of ['', '/varietes', '/recherche', '/glossaire', '/guide']) routes.add(`/${lang}${r}`);
+    for (const v of c.varieties) routes.add(`/${lang}/varietes/${v.id}`);
+    for (const p of c.paths) routes.add(`/${lang}/guide/${p.id}`);
+    for (const p of c.pages) routes.add(`/${lang}/guide/page/${p.id}`);
+  }
+  return routes;
+}
+
+/** Ce qu'un bloc de corps de page rend vraiment à l'écran : vide = carte vide en production. */
+export function blockTexts(block: Page['body'][number]): LocalizedText[] {
+  switch (block.kind) {
+    case 'keyPoints':
+    case 'infoRow':
+    case 'stepFlow':
+      return block.items;
+    case 'doDont':
+      return [...block.do, ...block.dont];
+    case 'callout':
+    case 'text':
+      return [block.text];
+  }
+}
+
+export function validateContent(c: Content, opts: ValidateOptions): ValidateResult {
   const errors: string[] = []; const warnings: string[] = [];
   const pageIds = new Set(c.pages.map((p) => p.id)); const varietyIds = new Set(c.varieties.map((v) => v.id));
+  const glossaryIds = new Set(c.glossary.map((g) => g.id));
   const breederIds = new Set(opts.refs.breeders.map((b) => b.id));
   const supplierIds = new Set(opts.refs.suppliers.map((s) => s.id));
   const manifest = new Map(c.images.map((i) => [i.path, i]));
+  const routes = knownRoutes(c);
   // Deux entrées pour la même image : laquelle porte l'auteur et la licence ? On refuse.
   const seen = new Set<string>();
   for (const i of c.images) {
-    if (seen.has(i.path)) errors.push(`images.json : chemin ${i.path} en double`);
+    if (seen.has(i.path)) errors.push(`images.json : chemin ${i.path} en double — une image, une entrée (auteur et licence uniques)`);
     seen.add(i.path);
     // Le schéma exige les champs ; ici on refuse une attribution vide (§ 4.1, pastille CC à l'écran).
-    if (!i.author.trim()) errors.push(`images.json : ${i.path} sans auteur`);
+    if (!i.author.trim()) errors.push(`images.json : ${i.path} sans auteur — la pastille CC affiche l'auteur, elle ne peut pas être vide`);
+    // Les dimensions alimentent width/height des <img> : fausses, elles font sauter la page au chargement.
+    const size = opts.imageSize?.(i.path);
+    if (size && (size.width !== i.width || size.height !== i.height)) {
+      warnings.push(`images.json : ${i.path} déclare ${i.width} × ${i.height} alors que le fichier fait ${size.width} × ${size.height} — écris les dimensions réelles`);
+    }
   }
-  for (const p of c.paths) for (const id of p.pages) if (!pageIds.has(id)) errors.push(`parcours ${p.id} : page ${id} introuvable`);
+  for (const p of c.paths) {
+    for (const id of p.pages) {
+      if (!pageIds.has(id)) errors.push(`parcours ${p.id} : page ${id} introuvable — attendu le nom d'un fichier de packages/content/pages/ (sans .json)`);
+    }
+  }
 
   // Les énumérations redites dans la définition de la culture doivent être celles du code (§ 4.2).
   for (const crop of c.crops) {
+    // La force se lit deux fois : la tranche de SHU (`heatScale`) et la liste fermée de l'axe. Les
+    // deux doivent dire la même chose, sinon des tranches entières de SHU deviennent impubliables.
+    const heat = crop.axes.find((a) => a.key === 'heat');
+    if (heat) {
+      const scale = [...crop.heatScale].sort((a, b) => a.minShu - b.minShu).map((s) => s.label.fr);
+      const closed = heat.labels.map((l) => l.fr);
+      if (closed.join(' | ') !== scale.join(' | ')) {
+        errors.push(`culture ${crop.id} : la liste fermée de l'axe heat (${closed.join(', ')}) diffère des paliers de heatScale (${scale.join(', ')}) — les deux doivent être identiques, dans l'ordre`);
+      }
+    }
     if (!crop.enums) continue;
     const declared: [string, string[], readonly string[]][] = [
       ['aromaTag', crop.enums.aromaTag, aromaTag.options], ['shapeTag', crop.enums.shapeTag, shapeTag.options], ['species', crop.enums.species, species.options],
     ];
     for (const [name, listed, known] of declared) {
-      if (listed.join(',') !== known.join(',')) errors.push(`culture ${crop.id} : enums.${name} diffère de schemas/enums.ts`);
+      if (listed.join(',') !== known.join(',')) errors.push(`culture ${crop.id} : enums.${name} diffère de schemas/enums.ts (attendu : ${known.join(', ')})`);
     }
   }
 
   const families = new Map<string, string[]>();
   for (const v of c.varieties) {
     const crop = c.crops.find((cr) => cr.id === v.crop);
-    if (!crop) { errors.push(`variété ${v.id} : culture ${v.crop} inconnue`); continue; }
+    if (!crop) { errors.push(`variété ${v.id} : culture ${v.crop} inconnue (attendu l'id d'un fichier de packages/content/crops/)`); continue; }
     for (const r of v.related) if (!varietyIds.has(r)) warnings.push(`variété ${v.id} : related ${r} sans fiche (accepté tant que le catalogue est incomplet)`);
     // Le lieu de sélection renvoie au référentiel refs/breeders-geography.json : un id inconnu n'est
     // qu'un avertissement, la fiche reste publiable avec « non documenté ».
     const breederId = v.identity.selectedAt?.breederId;
     if (breederId !== undefined && !breederIds.has(breederId)) warnings.push(`variété ${v.id} : selectedAt.breederId ${breederId} absent de refs/breeders-geography.json`);
-    for (const [slot, path] of Object.entries(v.images ?? {})) {
+
+    // — Photos (décisions du 2026-09-22) : facultatives, mais jamais silencieusement absentes ni
+    //   silencieusement répétées. Une image déclarée, elle, doit exister et être attribuée.
+    const slots = (v.images ?? {}) as Record<string, string | null | undefined>;
+    for (const [slot, path] of Object.entries(slots)) {
       if (!path) continue;
-      if (!manifest.has(path)) errors.push(`variété ${v.id} : image ${slot} ${path} sans entrée de manifeste`);
-      else if (!opts.imageExists(path)) errors.push(`variété ${v.id} : image ${path} sans fichier`);
+      if (!manifest.has(path)) errors.push(`variété ${v.id} : image ${slot} ${path} sans entrée de manifeste — ajoute { "path": "${path}", "alt": …, "license": …, "author": …, "sourceUrl": …, "width": …, "height": … } à packages/content/images.json`);
+      else if (!opts.imageExists(path)) errors.push(`variété ${v.id} : image ${path} sans fichier — lance « pnpm --filter web images » pour la télécharger dans apps/web/public/images/varieties/`);
     }
-    for (const f of v.forms) if (f.image && !manifest.has(f.image)) errors.push(`variété ${v.id} : vignette de forme ${f.image} sans entrée de manifeste`);
+    if (v.kind === 'variety') {
+      for (const slot of ['hero', 'plant', 'fruit', 'fruitCut', 'flower'] as const) {
+        if (!slots[slot]) warnings.push(`variété ${v.id} : pas de photo « ${slot} » — la fiche est publiable, mais pauvre`);
+      }
+      // Deux emplacements qui citent la même photo : autorisé (presque aucune variété n'a cinq
+      // photos libres), mais la fiche n'en montrera qu'une — autant le savoir en l'écrivant.
+      const bySource = new Map<string, string[]>();
+      for (const [slot, path] of Object.entries(slots)) {
+        if (!path) continue;
+        const key = manifest.get(path)?.sourceUrl ?? path;
+        bySource.set(key, [...(bySource.get(key) ?? []), slot]);
+      }
+      for (const [source, used] of bySource) {
+        if (used.length > 1) warnings.push(`variété ${v.id} : emplacements ${used.join(', ')} — même fichier source (${source}) ; la fiche n'affichera l'image qu'une fois`);
+      }
+    }
+    for (const f of v.forms) if (f.image && !manifest.has(f.image)) errors.push(`variété ${v.id} : vignette de forme ${f.image} sans entrée de manifeste (packages/content/images.json)`);
     // Les formes citent des semenciers du référentiel même quand la fiche n'a pas de bloc `market`.
     for (const f of v.forms) for (const s of f.suppliers) if (!supplierIds.has(s)) errors.push(`variété ${v.id} : forme « ${f.name} » — fournisseur ${s} absent de refs/suppliers.json`);
 
@@ -122,7 +252,7 @@ export function validateContent(c: Content, opts: ValidateOptions): { errors: st
 
     // § 4.1 — une fiche « information seulement » ne dit que ce qu'on sait.
     if (v.kind === 'infoOnly') {
-      if (!v.unavailable) errors.push(`variété ${v.id} : fiche infoOnly sans bloc unavailable`);
+      if (!v.unavailable) errors.push(`variété ${v.id} : fiche infoOnly sans bloc unavailable (raison + texte)`);
       if (v.scores) errors.push(`variété ${v.id} : fiche infoOnly avec des notes`);
       if (v.tips) errors.push(`variété ${v.id} : fiche infoOnly avec des conseils`);
       if (v.market?.suppliers.length) errors.push(`variété ${v.id} : fiche infoOnly avec des fournisseurs`);
@@ -141,9 +271,9 @@ export function validateContent(c: Content, opts: ValidateOptions): { errors: st
       if (v.market.proprietary && !v.market.breeder) errors.push(`variété ${v.id} : market.proprietary sans market.breeder`);
       const breederSupplier = v.market.breeder?.supplierId;
       if (breederSupplier !== undefined && !supplierIds.has(breederSupplier)) errors.push(`variété ${v.id} : market.breeder.supplierId ${breederSupplier} absent de refs/suppliers.json`);
-      for (const s of v.market.suppliers) if (!supplierIds.has(s.id)) errors.push(`variété ${v.id} : fournisseur ${s.id} absent de refs/suppliers.json`);
+      for (const s of v.market.suppliers) if (!supplierIds.has(s.id)) errors.push(`variété ${v.id} : fournisseur ${s.id} absent de refs/suppliers.json (la clé vient de docs/content/seed-catalogues-lineages.json)`);
       const tier = computeTier(v, crop, opts.refs.suppliers);
-      if (tier && tier !== v.market.tier) errors.push(`variété ${v.id} : market.tier « ${v.market.tier} » alors que les fournisseurs donnent « ${tier} »`);
+      if (tier && tier !== v.market.tier) errors.push(`variété ${v.id} : market.tier « ${v.market.tier} » alors que les fournisseurs donnent « ${tier} » — le niveau se calcule, ne l'écris pas au jugé`);
       // Des places de marché ne sont jamais des fournisseurs (§ 0.2) : sans le moindre semencier
       // comptable, la fiche est « rare » et ne tient pas la promesse du § 4.6.
       if (v.kind === 'variety' && countableSuppliers(v, crop, opts.refs.suppliers).length === 0) {
@@ -157,18 +287,23 @@ export function validateContent(c: Content, opts: ValidateOptions): { errors: st
       const row = opts.refs.scores[axis].scores.find((s) => s.cultivarId === v.id);
       const where = `variété ${v.id} : scores.${axis}`;
       if (!row || row.score === null || row.label === null) {
-        if (onCard) errors.push(`${where} absent de refs/scores/${file}.json (« non noté » : la note sort de la fiche)`);
+        if (onCard) {
+          errors.push(row
+            ? `${where} : refs/scores/${file}.json ne note pas ${v.id} (« non noté ») — retire le bloc scores.${axis} de la fiche`
+            : `${where} : aucune ligne « ${v.id} » dans refs/scores/${file}.json — vérifie d'abord que l'id de la fiche est bien le cultivarId des fichiers de scores ; s'il l'est, l'axe ne note pas cette variété et le bloc sort de la fiche`);
+        }
         continue;
       }
-      if (!onCard) { warnings.push(`${where} manque alors que refs/scores/${file}.json le donne (${row.score})`); continue; }
+      if (!onCard) { warnings.push(`${where} manque alors que refs/scores/${file}.json le donne (${row.score} « ${row.label} »)`); continue; }
       const diff: string[] = [];
+      const text = (x: string | null | undefined) => (x === null || x === undefined ? '—' : `« ${x} »`);
       if (onCard.score !== row.score) diff.push(`score ${onCard.score} ≠ ${row.score}`);
-      if (onCard.label.fr !== row.label) diff.push(`label « ${onCard.label.fr} » ≠ « ${row.label} »`);
-      if ((onCard.why?.fr ?? null) !== row.why) diff.push('why');
+      if (onCard.label.fr !== row.label) diff.push(`label ${text(onCard.label.fr)} ≠ ${text(row.label)}`);
+      if ((onCard.why?.fr ?? null) !== row.why) diff.push(`why ${text(onCard.why?.fr)} ≠ ${text(row.why)}`);
       if ((onCard.grade ?? null) !== row.grade) diff.push(`grade ${onCard.grade ?? '—'} ≠ ${row.grade}`);
-      if ((onCard.caveat?.fr ?? null) !== row.caveat) diff.push('caveat');
-      if ((onCard.estimated ?? false) !== row.estimated) diff.push('estimated');
-      if (diff.length) errors.push(`${where} diffère de refs/scores/${file}.json : ${diff.join(', ')}`);
+      if ((onCard.caveat?.fr ?? null) !== row.caveat) diff.push(`caveat ${text(onCard.caveat?.fr)} ≠ ${text(row.caveat)}`);
+      if ((onCard.estimated ?? false) !== row.estimated) diff.push(`estimated ${onCard.estimated ?? false} ≠ ${row.estimated}`);
+      if (diff.length) errors.push(`${where} diffère de refs/scores/${file}.json : ${diff.join(', ')} — recopie la ligne au caractère près (guillemets français, ≈, −, ~ compris)`);
     }
     // La force n'a pas de fichier de preuves : c'est la tranche de SHU par heatScale (§ 4.1).
     const shu = v.chili?.scovilleShu;
@@ -176,15 +311,24 @@ export function validateContent(c: Content, opts: ValidateOptions): { errors: st
     if (heat && shu) {
       const expected = heatFromShu(crop, shu.range[0]);
       if (expected && (heat.score !== expected.score || heat.label.fr !== expected.label)) {
-        errors.push(`variété ${v.id} : scores.heat « ${heat.score} ${heat.label.fr} » alors que ${shu.range[0]} SHU donne « ${expected.score} ${expected.label} »`);
+        errors.push(`variété ${v.id} : scores.heat « ${heat.score} ${heat.label.fr} » alors que ${shu.range[0]} SHU donne « ${expected.score} ${expected.label} » (borne basse de chili.scovilleShu, table heatScale de crops/${crop.id}.json)`);
       }
-    } else if (heat && !shu) errors.push(`variété ${v.id} : scores.heat sans chili.scovilleShu`);
+      // Un chiffre vendeur n'est pas une mesure : la note de force ne peut pas s'en réclamer (§ 3.1).
+      if (shu.basis === 'vendor' && heat.grade !== undefined && heat.grade !== 'D') {
+        errors.push(`variété ${v.id} : scores.heat grade ${heat.grade} alors que chili.scovilleShu.basis vaut « vendor » — un chiffre vendeur vaut le grade D`);
+      }
+    } else if (heat && !shu) {
+      errors.push(`variété ${v.id} : scores.heat sans chili.scovilleShu — la force est la tranche de SHU, elle ne se rédige pas`);
+    } else if (!heat && shu && v.kind === 'variety') {
+      const expected = heatFromShu(crop, shu.range[0]);
+      if (expected) warnings.push(`variété ${v.id} : scores.heat manque alors que ${shu.range[0]} SHU donne « ${expected.score} ${expected.label} » (la fiche reste publiable sans note de force)`);
+    }
 
     // § 3.1 — le libellé d'une note appartient à la liste fermée de son axe, aux ornements près.
     for (const [key, s] of Object.entries(v.scores ?? {})) {
       if (!s) continue;
       const axis = crop.axes.find((a) => a.key === key);
-      if (!axis) { errors.push(`variété ${v.id} : scores.${key} — axe inconnu de la culture ${crop.id}`); continue; }
+      if (!axis) { errors.push(`variété ${v.id} : scores.${key} — axe inconnu de la culture ${crop.id} (axes : ${crop.axes.map((a) => a.key).join(', ')})`); continue; }
       const closed = axis.labels.map((l) => l.fr);
       if (!closed.includes(baseLabel(s.label.fr))) {
         errors.push(`variété ${v.id} : scores.${key} — libellé « ${s.label.fr} » hors de la liste fermée de l'axe (${closed.join(', ')})`);
@@ -194,6 +338,69 @@ export function validateContent(c: Content, opts: ValidateOptions): { errors: st
   for (const [family, parents] of families) {
     if (parents.length !== 1) errors.push(`lignée ${family} : ${parents.length} fiche(s) « parent » (il en faut exactement une)`);
   }
-  for (const g of c.glossary) for (const r of g.related) if (!varietyIds.has(r) && !pageIds.has(r)) warnings.push(`glossaire ${g.id} : related ${r} inconnu`);
-  return { errors, warnings };
+
+  // — Pages de guide : un bloc rend quelque chose, une page publiée a un corps, `related` existe —
+  for (const p of c.pages) {
+    const where = `page ${p.id}`;
+    p.body.forEach((block, i) => {
+      if (blockTexts(block).length === 0) errors.push(`${where} : body.${i} de type « ${block.kind} » ne rend rien — un bloc sans texte affiche une carte vide en production`);
+    });
+    if (p.status === 'published' && p.body.length === 0) {
+      errors.push(`${where} : publiée avec un corps vide — écris au moins un bloc (kind : keyPoints, infoRow, stepFlow, doDont, callout ou text) ou repasse status à « planned »`);
+    }
+    for (const r of p.related) {
+      if (!pageIds.has(r) && !varietyIds.has(r) && !glossaryIds.has(r)) {
+        errors.push(`${where} : related ${r} introuvable — attendu l'id d'une page de guide, d'une fiche de variété ou d'un terme de glossaire`);
+      }
+    }
+  }
+  // Un terme de glossaire renvoie à une page, une fiche ou un autre terme : la page le rend en lien.
+  for (const g of c.glossary) {
+    for (const r of g.related) {
+      if (!varietyIds.has(r) && !pageIds.has(r) && !glossaryIds.has(r)) {
+        errors.push(`glossaire ${g.id} : related ${r} introuvable — attendu l'id d'une fiche de variété, d'une page de guide ou d'un autre terme`);
+      }
+    }
+  }
+
+  // — Textes : liens internes, mois nommés, couverture anglaise —
+  const coverage: Coverage = { texts: 0, withoutEnglish: 0 };
+  const documents: { where: string; value: unknown; title: LocalizedText; titlePath: string }[] = [
+    ...c.varieties.map((v) => ({ where: `variété ${v.id}`, value: v as unknown, title: v.name, titlePath: 'name' })),
+    ...c.pages.map((p) => ({ where: `page ${p.id}`, value: p as unknown, title: p.title, titlePath: 'title' })),
+    ...c.paths.map((p) => ({ where: `parcours ${p.id}`, value: p as unknown, title: p.title, titlePath: 'title' })),
+    ...c.glossary.map((g) => ({ where: `glossaire ${g.id}`, value: g as unknown, title: g.term, titlePath: 'term' })),
+    ...c.crops.map((x) => ({ where: `culture ${x.id}`, value: x as unknown, title: x.name, titlePath: 'name' })),
+  ];
+  for (const doc of documents) {
+    for (const { path, text } of localizedTexts(doc.value)) {
+      coverage.texts += 1;
+      if (text.en === undefined) coverage.withoutEnglish += 1;
+      for (const link of internalLinks(text)) {
+        if (!routes.has(link)) {
+          errors.push(`${doc.where} : lien interne cassé « ${link} » dans ${path} — aucune page à ce chemin (attendu /fr/varietes/<id de fiche>, /fr/guide/page/<id de page>, /fr/guide/<id de parcours>, /fr/glossaire ou /fr/recherche)`);
+        }
+      }
+      // Les justifications de notes (`why`, `caveat`) sont produites par les scripts d'axes à partir
+      // des sources : elles citent parfois une date de publication. Elles ne sont pas rédigées ici.
+      const fromSource = /^scores\./.test(path) || /\.(why|caveat)$/.test(path) || /^evidence\./.test(path);
+      const month = fromSource ? undefined : monthIn(text);
+      if (month) warnings.push(`${doc.where} : « ${month} » dans ${path} — le contenu ne nomme jamais un mois (une date n'a pas le même sens à Lille et à Séville) ; dis l'étape ou la température`);
+    }
+    if (doc.title.en === undefined) warnings.push(`${doc.where} : ${doc.titlePath} sans anglais — la page anglaise servira le français`);
+  }
+  for (const i of c.images) {
+    coverage.texts += 1;
+    if (i.alt.en === undefined) coverage.withoutEnglish += 1;
+  }
+  // Un parcours ne cite pas deux fois la même page, et une page ne vit pas dans deux parcours.
+  const inPath = new Map<string, string>();
+  for (const p of c.paths) {
+    for (const id of p.pages) {
+      const already = inPath.get(id);
+      if (already) warnings.push(`parcours ${p.id} : la page ${id} appartient déjà au parcours ${already} — elle n'aura qu'un seul précédent/suivant`);
+      else inPath.set(id, p.id);
+    }
+  }
+  return { errors, warnings, coverage };
 }

@@ -32,10 +32,14 @@ test('accueil, fiche, guide, recherche, 404', async ({ page }) => {
   await page.goto('/fr/guide/');
   await shot(page, '05-guide');
   await page.goto('/fr/guide/commencer/');
-  await expect(page.getByRole('listitem')).toHaveCount(5);
+  // Comptage relatif au contenu : le parcours gagnera des pages (audit du 2026-09-22, § 2.6).
+  expect(await page.locator('.step-list__item').count()).toBeGreaterThanOrEqual(1);
   await shot(page, '06-guide-commencer');
   await page.goto('/fr/guide/page/quand-planter/');
   await shot(page, '07-guide-page-planifiee');
+  await page.goto('/fr/glossaire/');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Glossaire');
+  await shot(page, '07b-glossaire');
   await page.goto('/fr/recherche/');
   // Le composant Pagefind rend son champ dans un shadow DOM : on cible l'input par le placeholder, où qu'il soit.
   const box = page.locator('pagefind-searchbox input, pagefind-searchbox').first();
