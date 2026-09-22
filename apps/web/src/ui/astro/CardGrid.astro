@@ -1,0 +1,9 @@
+---
+// Grille de cartes de variétés (docs/content/variety-data-design.md § 4.3, « Listes ») : cartes
+// pleines sur 1 colonne au téléphone, 2 à partir de 700 px, 3 à partir de 1 100 px ; cartes
+// compactes en liste d'une seule colonne, large de 840 px au plus.
+type Props = { variant?: 'full' | 'compact' };
+const { variant = 'full' } = Astro.props;
+---
+
+<div class={variant === 'compact' ? 'card-grid card-grid--compact' : 'card-grid'}><slot /></div>

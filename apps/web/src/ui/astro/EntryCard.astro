@@ -1,0 +1,13 @@
+---
+// Une entrée de l'accueil : picto, titre, une ligne. Remplace un lien de liste par une carte
+// cliquable en entier (le titre s'étire sur la carte, sans lien imbriqué).
+type Props = { href: string; icon: string; title: string; lead: string; level?: 2 | 3 };
+const { href, icon, title, lead, level = 2 } = Astro.props;
+const Title = level === 3 ? 'h3' : 'h2';
+---
+
+<article class="entry-card">
+  <span class="icon" aria-hidden="true" data-icon={icon}></span>
+  <Title class="entry-card__title"><a href={href}>{title}</a></Title>
+  <p class="entry-card__lead">{lead}</p>
+</article>

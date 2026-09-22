@@ -10,6 +10,7 @@ import type { UiKey } from '../i18n/ui';
 
 // Les unions d'énumérations sont dérivées des types du schéma plutôt que redéclarées.
 type ColorTag = NonNullable<Variety['fruit']>['color']['tags'][number];
+type AromaTag = NonNullable<Variety['taste']>['aromas']['tags'][number];
 type AccentTag = 'red' | 'orange' | 'yellow' | 'green' | 'purple' | 'brown' | 'white';
 type LevelTag = Traits['heatTolerance']['level'];
 type LightLevel = Traits['lightNeed']['level'];
@@ -67,6 +68,10 @@ export const readLabel = (label: string, estimated = false): { text: string; til
   return { text: text.trim(), tilde };
 };
 
+/** Le sur-titre d'une fiche ou d'une carte : « Capsicum chinense », ou le mot d'une espèce non dite. */
+export const speciesKicker = (species: string | undefined, otherLabel: string): string =>
+  species === undefined || species === 'other' ? otherLabel : `Capsicum ${species}`;
+
 /** Initiales de la pastille d'un semencier : les capitales du nom, sinon ses deux premières lettres. */
 export const initials = (name: string): string => {
   const caps = name.replace(/[^A-ZÀ-ÖØ-Þ]/g, '');
@@ -86,6 +91,14 @@ export const LICENSE_KEY: Record<string, UiKey> = { 'public-domain': 'licensePub
 export const COLOR_KEY: Record<ColorTag, UiKey> = {
   red: 'colorRed', orange: 'colorOrange', yellow: 'colorYellow', green: 'colorGreen', purple: 'colorPurple',
   chocolate: 'colorChocolate', white: 'colorWhite', peach: 'colorPeach', black: 'colorBlack',
+};
+/** Les arômes de la carte (§ 3) : un mot et un picto par étiquette, jamais l'étiquette brute. */
+export const AROMA_KEY: Record<AromaTag, UiKey> = {
+  fruity: 'aromaFruity', floral: 'aromaFloral', sweet: 'aromaSweet', citrus: 'aromaCitrus',
+  tropical: 'aromaTropical', smoky: 'aromaSmoky', vegetal: 'aromaVegetal', earthy: 'aromaEarthy',
+  herbal: 'aromaHerbal', chocolate: 'aromaChocolate', cinnamon: 'aromaCinnamon', nutty: 'aromaNutty',
+  berry: 'aromaBerry', apple: 'aromaApple', melon: 'aromaMelon', cucumber: 'aromaCucumber',
+  raisin: 'aromaRaisin', tomato: 'aromaTomato', cumin: 'aromaCumin', hay: 'aromaHay',
 };
 export const LIGHT_KEY: Record<LightLevel, UiKey> = { low: 'lightLow', medium: 'lightMedium', high: 'lightHigh', veryHigh: 'lightVeryHigh' };
 export const HEAT_KEY: Record<LevelTag, UiKey> = { low: 'heatLow', medium: 'heatMedium', high: 'heatHigh' };

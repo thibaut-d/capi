@@ -1,0 +1,55 @@
+---
+// Le catalogue (docs/content/variety-data-design.md § 4.3, « Listes ») : la grille de cartes
+// pleines de toutes les fiches vendues, triées par nom dans la langue de la page, puis les fiches
+// « information seulement » en cartes compactes sous leur intertitre.
+//
+// Pas de filtre ni de tri cliquable : la feature 2 (catalogue : recherche, filtres, tris) n'est pas
+// spécifiée — on ne dessine pas un bouton mort. Le tri par nom, lui, est localisé et stable.
+import { getCollection } from 'astro:content';
+import { pick, type Lang, type Variety } from '@capi/content';
+import Base from '../../../layouts/Base.astro';
+import BrushBanner from '../../../ui/astro/BrushBanner.astro';
+import CardGrid from '../../../ui/astro/CardGrid.astro';
+import Text from '../../../ui/astro/Text.astro';
+import VarietyCard from '../../../ui/astro/VarietyCard.astro';
+import VarietyCardCompact from '../../../ui/astro/VarietyCardCompact.astro';
+import { t } from '../../../i18n/ui';
+import { varietyCardCompactProps, varietyCardProps, type CardContext } from '../../../lib/variety-card';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
+}
+const { lang } = Astro.params as { lang: Lang };
+const T = t(lang);
+
+const crops = new Map((await getCollection('crops')).map((c) => [c.data.id, c.data]));
+const images = (await getCollection('images')).map((i) => i.data);
+const all = (await getCollection('varieties'))
+  .map((e) => e.data)
+  .sort((a, b) => pick(a.name, lang).localeCompare(pick(b.name, lang), lang));
+// Chaque fiche est habillée avec la culture dont elle relève : les axes et les ancres en viennent.
+const ctx = (v: Variety, level: 2 | 3): CardContext => ({ lang, T, crop: crops.get(v.crop)!, images, level });
+
+const varieties = all.filter((v) => v.kind === 'variety');
+const notSold = all.filter((v) => v.kind === 'infoOnly');
+---
+
+<Base lang={lang} title={T('varieties')} description={T('varietiesLead')} indexable wide>
+  <header class="page-header">
+    <Text variant="display" as="h1">{T('varieties')}</Text>
+    <Text variant="body">{T('varietiesLead')}</Text>
+  </header>
+
+  <CardGrid>
+    {varieties.map((v) => <VarietyCard {...varietyCardProps(v, ctx(v, 2))} />)}
+  </CardGrid>
+
+  {notSold.length > 0 && (
+    <section class="section">
+      <BrushBanner tone="red">{T('notSoldTitle')}</BrushBanner>
+      <CardGrid variant="compact">
+        {notSold.map((v) => <VarietyCardCompact {...varietyCardCompactProps(v, ctx(v, 3))} />)}
+      </CardGrid>
+    </section>
+  )}
+</Base>

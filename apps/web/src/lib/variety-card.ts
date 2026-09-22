@@ -1,0 +1,138 @@
+// De la fiche aux props des cartes de variété (niveau 1). La **projection** est dans le domaine
+// (`toVarietyCard`, `packages/domain/src/card/variety-card.ts`, testée) : ce module ne fait que
+// l'habiller pour l'écran — traduire les étiquettes fermées, formater les nombres selon la langue,
+// retrouver la photo et son attribution dans le manifeste d'images.
+//
+// Module de page, comme `fiche.ts` : les composants de `src/ui/**` ne connaissent ni le contenu ni
+// l'i18n, ils reçoivent ces objets tels quels. Aucune chaîne visible n'est écrite ici : tout vient
+// de `src/i18n/ui.ts` ou des champs localisés de la fiche.
+import { pick, type Crop, type ImageEntry, type Lang, type Variety } from '@capi/content';
+import { toVarietyCard } from '@capi/domain';
+import type { UiKey } from '../i18n/ui';
+import { AROMA_KEY, FROM_KEY, LICENSE_KEY, REASON_KEY, TIER_KEY, ccLabel, fill, readLabel, speciesKicker } from './fiche';
+
+type Translate = (key: UiKey) => string;
+type Icon = { icon: string; text: string };
+type Score = { icon: string; label: string; value: number; outOf: string; locale: string; note?: string; tilde?: boolean };
+type Credit = { creditLabel: string; creditHref: string; creditTitle: string };
+type Picture = { image: string; imageAlt: string; imageWidth: number; imageHeight: number };
+
+/** Ce qu'il faut pour habiller une carte : la langue, les libellés, la culture, les images. */
+export type CardContext = {
+  lang: Lang;
+  T: Translate;
+  crop: Crop;
+  images: ImageEntry[];
+  /** Niveau du titre des cartes : 2 sous le titre de page, 3 sous un intertitre. */
+  level?: 2 | 3;
+};
+
+export type VarietyCardProps = Partial<Picture> & Partial<Credit> & {
+  href: string; name: string; f1?: string; kicker: string; tier?: string; tierTag?: string; level?: 2 | 3;
+  scores: Score[]; aromas: Icon[]; facts: Icon[]; highlights: Icon[];
+};
+
+export type VarietyCardCompactProps = Partial<Picture> & {
+  href: string; name: string; f1?: string; level?: 2 | 3;
+  tier?: string; tierTag?: string; scores?: Score[]; facts?: Icon[];
+  unavailable?: string; unavailableNote?: string;
+};
+
+/** Tout ce que les deux densités partagent : photo, nom, niveau, notes, hauteur, port et jours. */
+const common = (v: Variety, ctx: CardContext) => {
+  const { lang, T, crop, images } = ctx;
+  const card = toVarietyCard(v, { lang, heatAnchors: crop.heatAnchors });
+  const num = (n: number) => new Intl.NumberFormat(lang).format(n);
+  const range = ([a, b]: readonly [number, number]) => (a === b ? num(a) : `${num(a)} – ${num(b)}`);
+
+  const entry = card.heroImage ? images.find((i) => i.path === card.heroImage) : undefined;
+  const picture: Partial<Picture> = entry
+    ? { image: `/images/varieties/${entry.path}`, imageAlt: pick(entry.alt, lang), imageWidth: entry.width, imageHeight: entry.height }
+    : {};
+  // Pastille CC : un lien vers la page du fichier, son nom accessible dit l'auteur et la licence.
+  const licenseKey = entry ? LICENSE_KEY[entry.license] : undefined;
+  const label = entry ? ccLabel(entry.license) || (licenseKey ? T(licenseKey) : entry.license) : '';
+  const credit: Partial<Credit> = entry?.sourceUrl
+    ? { creditLabel: label, creditHref: entry.sourceUrl, creditTitle: `${T('imageCredit')} : ${entry.author} · ${label}` }
+    : {};
+
+  /** Une note de la carte : picto et mot-clé de l'axe, valeur, microphrase et ancre de comparaison. */
+  const score = (key: 'taste' | 'heat'): Score[] => {
+    const value = card[key];
+    const axis = crop.axes.find((a) => a.key === key);
+    if (!value || !axis) return [];
+    const { text, tilde } = readLabel(value.label);
+    return [{
+      icon: axis.icon, label: pick(axis.label, lang), value: value.score, outOf: T('outOf'), locale: lang,
+      note: value.anchor ? `${text} — ${value.anchor}` : text, ...(tilde ? { tilde: true } : {}),
+    }];
+  };
+
+  // « Courante », « Spécialité de Tummelsta », « Rare » : l'obtenteur n'apparaît que pour une spécialité.
+  const tier = card.tier === undefined
+    ? {}
+    : {
+        tier: card.tier === 'specialty' && card.breederName
+          ? fill(T('specialtyOf'), { n: card.breederName })
+          : T(TIER_KEY[card.tier]),
+        tierTag: card.tier,
+      };
+
+  /** Hauteur · port · jours. `long` ajoute le point de départ des jours, que la compacte n'a pas la place de dire. */
+  const facts = (long: boolean): Icon[] => [
+    ...(card.heightCm ? [{ icon: 'ruler', text: `${range(card.heightCm)} cm` }] : []),
+    ...(card.habit ? [{ icon: 'herb', text: card.habit }] : []),
+    ...(card.maturationDays
+      ? [{
+          icon: 'timer',
+          text: `${range(card.maturationDays.range)} ${T('daysShort')}${long ? ` ${T(FROM_KEY[card.maturationDays.from])}` : ''}`,
+        }]
+      : []),
+  ];
+
+  return {
+    card,
+    identity: {
+      href: `/${lang}/varietes/${card.id}/`,
+      name: card.name,
+      ...(card.f1 ? { f1: T('f1Label') } : {}),
+      ...(ctx.level ? { level: ctx.level } : {}),
+      ...picture,
+    },
+    credit,
+    tier,
+    scores: [...score('taste'), ...score('heat')],
+    facts,
+  };
+};
+
+/** La carte pleine (§ 3) : plus l'espèce, les arômes et les une ou deux particularités. */
+export const varietyCardProps = (v: Variety, ctx: CardContext): VarietyCardProps => {
+  const { card, identity, credit, tier, scores, facts } = common(v, ctx);
+  const { T } = ctx;
+  return {
+    ...identity,
+    ...credit,
+    ...tier,
+    kicker: speciesKicker(card.species, T('speciesOther')),
+    scores,
+    // Une étiquette d'arôme absente de la table est tue plutôt qu'affichée brute.
+    aromas: card.aromaTags.flatMap((tag) => {
+      const key = AROMA_KEY[tag as keyof typeof AROMA_KEY];
+      return key ? [{ icon: `aroma-${tag}`, text: T(key) }] : [];
+    }),
+    facts: facts(true),
+    highlights: card.highlights.map((h) => ({ icon: h.icon, text: h.value ? `${h.text} — ${h.value}` : h.text })),
+  };
+};
+
+/** La carte compacte : une ligne et demie ; une fiche `infoOnly` y dit son absence, sans notes. */
+export const varietyCardCompactProps = (v: Variety, ctx: CardContext): VarietyCardCompactProps => {
+  const { card, identity, tier, scores, facts } = common(v, ctx);
+  const { T } = ctx;
+  // Fiche « information seulement » : ni notes, ni chiffres — on ne les a pas, on dit pourquoi.
+  if (card.unavailableReason) {
+    return { ...identity, unavailable: T('notSold'), unavailableNote: T(REASON_KEY[card.unavailableReason]) };
+  }
+  return { ...identity, ...tier, scores, facts: facts(false) };
+};

@@ -11,6 +11,9 @@ export type { Setup } from './setup/schema';
 export { openEnum, isKnown } from './setup/openEnum';
 export type { Open } from './setup/openEnum';
 
+export { toVarietyCard } from './card/variety-card';
+export type { CardScore, CardText, VarietyCard, VarietyCardInput, VarietyCardOptions } from './card/variety-card';
+
 export { usablePlantHeightCm, checkHeight } from './recommend/height';
 export type { Check, CheckStatus, VarietyHeightTraits, Derived } from './recommend/types';
 

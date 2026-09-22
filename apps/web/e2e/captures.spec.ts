@@ -45,6 +45,14 @@ test('accueil, fiche, guide, recherche, 404', async ({ page }) => {
   await shot(page, '08-recherche-reaper');
   await page.goto('/fr/page-inexistante/');
   await shot(page, '09-404');
+  // Le catalogue : cartes pleines au téléphone, grille de 2-3 colonnes sur ordinateur (§ 4.3).
+  await page.goto('/fr/varietes/');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Variétés');
+  await shot(page, '18-catalogue-fr');
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto('/fr/varietes/');
+  await shot(page, '18b-catalogue-ordinateur');
+  await page.setViewportSize({ width: 390, height: 844 });
 });
 
 test('application : liste vide, formulaire, erreurs, modèle, enregistrement, réglages', async ({ page }) => {

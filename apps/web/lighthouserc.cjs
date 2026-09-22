@@ -21,6 +21,7 @@ module.exports = {
     collect: {
       staticDistDir: './dist',
       url: [
+        'http://localhost/fr/varietes/index.html',
         'http://localhost/fr/varietes/carolina-reaper/index.html',
         'http://localhost/app/index.html',
       ],

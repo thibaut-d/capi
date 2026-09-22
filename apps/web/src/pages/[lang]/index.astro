@@ -1,12 +1,21 @@
 ---
+// L'accueil est la vitrine du produit, pas une liste de liens : un héros court, trois entrées en
+// cartes (catalogue, guide, recherche), les variétés en cartes pleines, puis les parcours du guide.
+// La phrase d'accroche dit ce qui existe aujourd'hui — des fiches et un guide ; rien de ce que le
+// moteur de recommandation fera un jour (SPEC.md, features 2 et 6 : non spécifiées).
 import { getCollection } from 'astro:content';
 import { getRelativeLocaleUrl } from 'astro:i18n';
-import { pick, type Lang } from '@capi/content';
+import { pick, type Lang, type Variety } from '@capi/content';
 import Base from '../../layouts/Base.astro';
 import BrushBanner from '../../ui/astro/BrushBanner.astro';
 import Card from '../../ui/astro/Card.astro';
+import CardGrid from '../../ui/astro/CardGrid.astro';
+import EntryCard from '../../ui/astro/EntryCard.astro';
 import Text from '../../ui/astro/Text.astro';
+import VarietyCard from '../../ui/astro/VarietyCard.astro';
+import VarietyCardCompact from '../../ui/astro/VarietyCardCompact.astro';
 import { t } from '../../i18n/ui';
+import { varietyCardCompactProps, varietyCardProps, type CardContext } from '../../lib/variety-card';
 
 export function getStaticPaths() {
   return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
@@ -14,48 +23,64 @@ export function getStaticPaths() {
 const { lang } = Astro.params as { lang: Lang };
 const T = t(lang);
 const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
-const varieties = (await getCollection('varieties')).sort((a, b) => p(a.data.name).localeCompare(p(b.data.name), lang));
+
+const crops = new Map((await getCollection('crops')).map((c) => [c.data.id, c.data]));
+const images = (await getCollection('images')).map((i) => i.data);
+const all = (await getCollection('varieties'))
+  .map((e) => e.data)
+  .sort((a, b) => pick(a.name, lang).localeCompare(pick(b.name, lang), lang));
+const ctx = (v: Variety): CardContext => ({ lang, T, crop: crops.get(v.crop)!, images, level: 3 });
 const paths = await getCollection('paths');
+
+const catalogue = getRelativeLocaleUrl(lang, 'varietes');
+// L'accueil montre les variétés, pas tout le catalogue : au-delà de six, on renvoie au catalogue.
+const HOME_MAX = 6;
+const varieties = all.filter((v) => v.kind === 'variety');
+const shown = varieties.slice(0, HOME_MAX);
+// Les fiches « information seulement » restent en compacte, avec leur mention : elles ne se vendent pas.
+const notSold = all.filter((v) => v.kind === 'infoOnly').slice(0, HOME_MAX);
 ---
 
-<Base lang={lang} title={T('siteName')} description={`${T('varieties')} · ${T('guide')}`}>
-  <header class="page-header">
+<Base lang={lang} title={T('siteName')} description={T('homeTagline')} wide>
+  <header class="home__hero">
     <Text variant="display" as="h1">{T('siteName')}</Text>
+    <p class="home__tagline">{T('homeTagline')}</p>
   </header>
-  <nav class="link-list">
-    <a href={getRelativeLocaleUrl(lang, 'guide')}>
-      <span class="icon" aria-hidden="true" data-icon="book"></span>
-      <span>{T('guide')}</span>
-    </a>
-    <a href={getRelativeLocaleUrl(lang, 'recherche')}>
-      <span class="icon" aria-hidden="true" data-icon="search"></span>
-      <span>{T('search')}</span>
-    </a>
-  </nav>
-  <Card>
+
+  <div class="home__entries">
+    <EntryCard href={catalogue} icon="pepper" title={T('catalogue')} lead={T('varietiesLead')} />
+    <EntryCard href={getRelativeLocaleUrl(lang, 'guide')} icon="book" title={T('guide')} lead={T('guideLead')} />
+    <EntryCard href={getRelativeLocaleUrl(lang, 'recherche')} icon="search" title={T('search')} lead={T('searchPlaceholder')} />
+  </div>
+
+  <section class="home__section">
     <BrushBanner tone="red">{T('varieties')}</BrushBanner>
-    <ul class="link-list">
-      {varieties.map((v) => (
-        <li>
-          <a href={getRelativeLocaleUrl(lang, `varietes/${v.id}`)}>
-            <span class="icon" aria-hidden="true" data-icon="pepper"></span>
-            <span>{p(v.data.name)}</span>
-          </a>
-        </li>
-      ))}
-    </ul>
-  </Card>
-  <Card>
-    <BrushBanner tone="green">{T('guide')}</BrushBanner>
-    <ul class="link-list">
-      {paths.map((path) => (
-        <li>
-          <a href={getRelativeLocaleUrl(lang, `guide/${path.id}`)}>
-            <span class="icon" aria-hidden="true" data-icon="book"></span>
-            <span>{p(path.data.title)}</span>
-          </a>
-        </li>
-      ))}
-    </ul>
-  </Card>
+    <CardGrid>
+      {shown.map((v) => <VarietyCard {...varietyCardProps(v, ctx(v))} />)}
+    </CardGrid>
+    {notSold.length > 0 && (
+      <CardGrid variant="compact">
+        {notSold.map((v) => <VarietyCardCompact {...varietyCardCompactProps(v, ctx(v))} />)}
+      </CardGrid>
+    )}
+    {varieties.length > HOME_MAX && <p class="home__more"><a href={catalogue}>{T('allCatalogue')}</a></p>}
+  </section>
+
+  <section class="home__section home__section--narrow">
+    {/* « Parcours » et non « Commencer » : le seul parcours du guide s'appelle déjà Commencer. */}
+    <BrushBanner tone="green">{T('paths')}</BrushBanner>
+    <Card>
+      <ul class="link-list">
+        {paths.map((path) => (
+          <li>
+            <a href={getRelativeLocaleUrl(lang, `guide/${path.id}`)}>
+              <span class="icon" aria-hidden="true" data-icon="book"></span>
+              <span>{p(path.data.title)}</span>
+            </a>
+            <p class="text-body">{p(path.data.intro)}</p>
+          </li>
+        ))}
+      </ul>
+    </Card>
+  </section>
 </Base>

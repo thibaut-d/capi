@@ -9,6 +9,24 @@ export const ui = {
     siteName: 'Capi', varieties: 'Variétés', guide: 'Guide', app: 'Mon jardin', paths: 'Parcours',
     search: 'Recherche', searchPlaceholder: 'Chercher une variété ou une page',
     notFound: 'Page introuvable', backHome: "Retour à l'accueil", soon: 'Bientôt', loading: 'Chargement…',
+    catalogue: 'Catalogue',
+
+    // — Accueil (vitrine) et catalogue —
+    homeTagline: 'Le compagnon du piment : des fiches de variétés documentées et un guide pour semer.',
+    varietiesLead: 'Le goût, la force, la taille et le temps avant les premiers fruits, variété par variété.',
+    guideLead: 'Des pages courtes pour commencer, une étape à la fois.',
+    allCatalogue: 'Tout le catalogue ›',
+    notSoldTitle: 'Connues, introuvables dans le commerce',
+    notSold: 'Connue, introuvable dans le commerce',
+    specialtyOf: 'Spécialité de {n}',
+    f1Label: 'F1',
+
+    // — Arômes de la carte (taste.aromas.tags, § 3) —
+    aromaFruity: 'fruité', aromaFloral: 'floral', aromaSweet: 'sucré', aromaCitrus: 'agrumes',
+    aromaTropical: 'tropical', aromaSmoky: 'fumé', aromaVegetal: 'végétal', aromaEarthy: 'terreux',
+    aromaHerbal: 'herbacé', aromaChocolate: 'chocolat', aromaCinnamon: 'cannelle', aromaNutty: 'noisette',
+    aromaBerry: 'fruits rouges', aromaApple: 'pomme', aromaMelon: 'melon', aromaCucumber: 'concombre',
+    aromaRaisin: 'raisin sec', aromaTomato: 'tomate', aromaCumin: 'cumin', aromaHay: 'foin',
 
     // — Titres des quatorze sections de la fiche longue —
     identity: 'Identité', scoresPlant: 'Le piment', scoresCulture: 'La culture', numbers: 'En chiffres',
@@ -103,6 +121,22 @@ export const ui = {
     siteName: 'Capi', varieties: 'Varieties', guide: 'Guide', app: 'My garden', paths: 'Paths',
     search: 'Search', searchPlaceholder: 'Search a variety or a page',
     notFound: 'Page not found', backHome: 'Back to home', soon: 'Coming soon', loading: 'Loading…',
+    catalogue: 'Catalogue',
+
+    homeTagline: 'The pepper companion: documented variety cards and a guide to get sowing.',
+    varietiesLead: 'Taste, heat, size and time to the first fruit, variety by variety.',
+    guideLead: 'Short pages to get started, one step at a time.',
+    allCatalogue: 'The whole catalogue ›',
+    notSoldTitle: 'Known, nowhere to buy them',
+    notSold: 'Known, nowhere to buy it',
+    specialtyOf: 'Specialty of {n}',
+    f1Label: 'F1',
+
+    aromaFruity: 'fruity', aromaFloral: 'floral', aromaSweet: 'sweet', aromaCitrus: 'citrus',
+    aromaTropical: 'tropical', aromaSmoky: 'smoky', aromaVegetal: 'vegetal', aromaEarthy: 'earthy',
+    aromaHerbal: 'herbal', aromaChocolate: 'chocolate', aromaCinnamon: 'cinnamon', aromaNutty: 'nutty',
+    aromaBerry: 'berry', aromaApple: 'apple', aromaMelon: 'melon', aromaCucumber: 'cucumber',
+    aromaRaisin: 'raisin', aromaTomato: 'tomato', aromaCumin: 'cumin', aromaHay: 'hay',
 
     identity: 'Identity', scoresPlant: 'The pepper', scoresCulture: 'Growing', numbers: 'In numbers',
     plant: 'The plant', fruit: 'The fruit', growing: 'Growing conditions', resistance: 'What can it take?',

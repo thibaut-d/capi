@@ -1,0 +1,77 @@
+---
+// Carte compacte de variété — niveau 1, densité « listes longues et recherche »
+// (docs/content/variety-data-design.md § 3) : photo, nom (+ F1), goût et force en pictos avec leur
+// valeur, hauteur, jours, pastille de niveau. Une ligne et demie.
+//
+// Fiche « information seulement » : photo grisée, nom, la mention « connue, introuvable dans le
+// commerce » et sa raison — ni notes, ni chiffres, parce qu'on ne les a pas.
+// Props seulement ; les notes réutilisent `RatingRow` (mot-clé masqué à l'œil, gardé pour les
+// lecteurs d'écran) plutôt qu'une seconde façon de dessiner cinq pastilles.
+import RatingRow from './RatingRow.astro';
+
+type Score = { icon: string; label: string; value: number; outOf: string; locale: string };
+type Props = {
+  href: string;
+  name: string;
+  f1?: string;
+  level?: 2 | 3;
+  image?: string;
+  imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
+  tier?: string;
+  tierTag?: string;
+  scores?: Score[];
+  facts?: { icon: string; text: string }[];
+  /** « Connue, introuvable dans le commerce » ; `unavailableNote` porte la raison. */
+  unavailable?: string;
+  unavailableNote?: string;
+};
+const {
+  href, name, f1, level = 2, image, imageAlt, imageWidth, imageHeight, tier, tierTag,
+  scores = [], facts = [], unavailable, unavailableNote,
+} = Astro.props;
+const Title = level === 3 ? 'h3' : 'h2';
+---
+
+<article class={unavailable ? 'vcard vcard--compact vcard--muted' : 'vcard vcard--compact'}>
+  <div class="vcard__top">
+    <div class="vcard__media">
+      {image
+        ? <img class="vcard__thumb" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} loading="lazy" />
+        : <span class="vcard__thumb vcard__thumb--empty"></span>}
+    </div>
+    <div class="vcard__id">
+      <Title class="vcard__name">
+        <a class="vcard__link" href={href}>{name}</a>
+        {f1 && <span class="vcard__f1">{f1}</span>}
+      </Title>
+
+      {unavailable
+        ? (
+          <p class="vcard__unavailable">
+            <b>{unavailable}</b>{unavailableNote && <span>{` : ${unavailableNote}`}</span>}
+          </p>
+        )
+        : (
+          <>
+            {scores.length > 0 && (
+              <div class="vcard__scores">
+                {scores.map((s) => <RatingRow label={s.label} value={s.value} icon={s.icon} outOf={s.outOf} locale={s.locale} />)}
+              </div>
+            )}
+            {(facts.length > 0 || tier) && (
+              <p class="vcard__facts">
+                {facts.map((f) => (
+                  <span class="vcard__fact">
+                    <span class="icon" aria-hidden="true" data-icon={f.icon}></span>{f.text}
+                  </span>
+                ))}
+                {tier && <span class={tierTag ? `status status--${tierTag}` : 'status'}>{tier}</span>}
+              </p>
+            )}
+          </>
+        )}
+    </div>
+  </div>
+</article>

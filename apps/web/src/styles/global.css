@@ -130,6 +130,27 @@ ul { margin: 0; padding: 0; list-style: none; }
 .icon[data-icon='window']::before { content: '🪟'; }
 .icon[data-icon='magnifier']::before { content: '🔍'; }
 .icon[data-icon='dna']::before { content: '🧬'; }
+/* Arômes de la carte (§ 3) : un glyphe par étiquette de `taste.aromas.tags`, le mot reste à côté. */
+.icon[data-icon='aroma-fruity']::before { content: '🍑'; }
+.icon[data-icon='aroma-floral']::before { content: '🌸'; }
+.icon[data-icon='aroma-sweet']::before { content: '🍬'; }
+.icon[data-icon='aroma-citrus']::before { content: '🍋'; }
+.icon[data-icon='aroma-tropical']::before { content: '🍍'; }
+.icon[data-icon='aroma-smoky']::before { content: '🔥'; }
+.icon[data-icon='aroma-vegetal']::before { content: '🌿'; }
+.icon[data-icon='aroma-earthy']::before { content: '🍄'; }
+.icon[data-icon='aroma-herbal']::before { content: '🌱'; }
+.icon[data-icon='aroma-chocolate']::before { content: '🍫'; }
+.icon[data-icon='aroma-cinnamon']::before { content: '🥧'; }
+.icon[data-icon='aroma-nutty']::before { content: '🌰'; }
+.icon[data-icon='aroma-berry']::before { content: '🫐'; }
+.icon[data-icon='aroma-apple']::before { content: '🍎'; }
+.icon[data-icon='aroma-melon']::before { content: '🍈'; }
+.icon[data-icon='aroma-cucumber']::before { content: '🥒'; }
+.icon[data-icon='aroma-raisin']::before { content: '🍇'; }
+.icon[data-icon='aroma-tomato']::before { content: '🍅'; }
+.icon[data-icon='aroma-cumin']::before { content: '🫘'; }
+.icon[data-icon='aroma-hay']::before { content: '🌾'; }
 
 /* ————————————————————————————————————————————————————————————————————————
    Fiche variété (maquette `docs/design/mockups/variete-fiche-longue.html`)
@@ -269,6 +290,76 @@ ul { margin: 0; padding: 0; list-style: none; }
   .toc__item a { display: block; padding: 6px 10px; border-left: 3px solid transparent; color: var(--color-ink); text-decoration: none; font-weight: 700; font-size: var(--font-size-sm); }
   .toc__item a:hover, .toc__item a:focus-visible { border-left-color: var(--color-brush-red); background: var(--color-surface); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
 }
+
+/* ————————————————————————————————————————————————————————————————————————
+   Cartes de variété — niveau 1 (design § 3), grille de listes (design § 4.3)
+   Maquette : docs/design/mockups/variete-cartes.html
+   ———————————————————————————————————————————————————————————————————————— */
+/* Cartes pleines : 1 colonne au téléphone, 2 dès 700 px, 3 dès 1 100 px. Les compactes restent en
+   liste d'une colonne, large de 840 px au plus. */
+.card-grid { display: grid; gap: var(--space-md); align-items: start; }
+/* Une liste compacte ne s'étire jamais au-delà de 840 px, et reste alignée sur la grille pleine. */
+.card-grid--compact { max-width: 52.5rem; gap: var(--space-sm); }
+@media (min-width: 43.75rem) { .card-grid:not(.card-grid--compact) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 68.75rem) { .card-grid:not(.card-grid--compact) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+.vcard { position: relative; background: var(--color-surface); border-radius: var(--radius-md); box-shadow: var(--shadow-card); padding: var(--space-md); display: grid; gap: var(--space-xs); align-content: start; }
+.vcard__top { display: flex; gap: var(--space-sm); align-items: flex-start; }
+.vcard__media { position: relative; flex: none; line-height: 0; }
+/* Photo héros carrée, comme la maquette : la hauteur est imposée, le cadrage fait le reste. */
+.vcard__thumb { width: 7rem; height: 7rem; object-fit: cover; border-radius: var(--radius-sm); }
+.vcard__thumb--empty { display: block; background: color-mix(in srgb, var(--color-ink) 12%, var(--color-surface)); }
+/* Pastille CC de la photo : au-dessus du lien étiré, sinon elle ne serait plus cliquable. */
+.vcard__credit { position: absolute; right: 4px; bottom: 4px; z-index: 1; line-height: 1.2; font-size: var(--font-size-xs); font-weight: 700; color: var(--color-ink); background: color-mix(in srgb, var(--color-surface) 82%, transparent); border-radius: var(--radius-sm); padding: 1px 6px; text-decoration: none; }
+.vcard__id { min-width: 0; }
+.vcard__name { font-family: var(--font-display); font-size: var(--font-size-xl); line-height: 1.05; text-transform: uppercase; margin: 0; }
+.vcard__link { color: var(--color-ink); text-decoration: none; }
+/* Toute la carte mène à la fiche, sans jamais imbriquer un lien dans un autre : le titre s'étire. */
+.vcard__link::after { content: ''; position: absolute; inset: 0; border-radius: var(--radius-md); }
+.vcard__link:focus-visible { outline: 3px solid var(--color-accent-sun); outline-offset: 2px; }
+.vcard__f1 { display: inline-block; margin-left: var(--space-xs); font-family: var(--font-body); font-size: var(--font-size-xs); font-weight: 700; border: 2px solid var(--color-ink); border-radius: 999px; padding: 0 6px; vertical-align: middle; }
+.vcard__kicker { font-family: var(--font-kicker); font-size: var(--font-size-xs); text-transform: uppercase; letter-spacing: 0.15em; color: var(--color-ink-muted); margin: var(--space-xs) 0; }
+.vcard__aromas, .vcard__facts { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-xs) var(--space-sm); font-weight: 700; font-size: var(--font-size-sm); }
+.vcard__aroma, .vcard__fact { display: inline-flex; align-items: center; gap: 2px; }
+.vcard__aroma + .vcard__aroma::before { content: '·'; margin-right: var(--space-xs); color: var(--color-ink-muted); }
+.vcard .icon { width: 1.75rem; height: 1.75rem; font-size: 1.125rem; }
+.vcard .rating-row { font-size: var(--font-size-sm); grid-template-columns: 1.75rem minmax(0, 1fr) auto auto; }
+.vcard .rating-row__label { font-size: var(--font-size-sm); }
+.vcard .rating-row__value { font-size: var(--font-size-md); }
+.vcard .rating-row__dot { width: 0.9rem; height: 0.9rem; margin-right: 3px; }
+/* Dans une carte, la ligne de note tient sur un rang même au téléphone : pastilles plus petites. */
+@media (max-width: 30rem) {
+  .vcard .rating-row { grid-template-areas: 'icon label dots value' '. note note note'; }
+}
+
+/* Carte compacte : photo, nom, les deux notes en pictos, hauteur, jours, niveau. */
+.vcard--compact { padding: var(--space-sm); }
+.vcard--compact .vcard__thumb { width: 4.5rem; height: 4.5rem; }
+.vcard--compact .vcard__name { font-size: var(--font-size-lg); }
+.vcard__scores { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xs); }
+/* Les deux notes sur une ligne : le mot-clé reste dans le nom accessible du groupe, pas à l'écran. */
+.vcard__scores .rating-row { display: inline-grid; grid-template-columns: 1.75rem auto auto; grid-template-areas: 'icon dots value'; padding: 0; border-top: 0; }
+.vcard__scores .rating-row__label, .vcard__scores .rating-row__note { display: none; }
+/* Fiche « information seulement » : photo grisée, pas de notes — on ne les a pas. */
+.vcard--muted { opacity: 0.85; }
+.vcard--muted .vcard__thumb { filter: grayscale(1); }
+.vcard__unavailable { font-size: var(--font-size-sm); margin-top: var(--space-xs); }
+
+/* Accueil : vitrine — un héros court, trois entrées en cartes, puis les variétés */
+.home__hero { display: grid; gap: var(--space-sm); max-width: 40rem; margin: 0 auto var(--space-lg); text-align: center; }
+.home__tagline { font-size: var(--font-size-lg); }
+.home__entries { display: grid; gap: var(--space-md); max-width: 72rem; margin: 0 auto var(--space-xl); }
+@media (min-width: 43.75rem) { .home__entries { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.home__section { max-width: 72rem; margin: 0 auto; }
+.home__section--narrow { max-width: 40rem; }
+.home__more { text-align: right; font-weight: 700; margin-top: var(--space-sm); }
+.entry-card { position: relative; background: var(--color-surface); border-radius: var(--radius-md); box-shadow: var(--shadow-card); padding: var(--space-md); display: grid; gap: var(--space-xs); justify-items: start; align-content: start; }
+.entry-card .icon { width: 2.5rem; height: 2.5rem; font-size: 2rem; }
+.entry-card__title { font-family: var(--font-display); font-size: var(--font-size-lg); line-height: 1.05; text-transform: uppercase; margin: 0; }
+.entry-card__title a { color: var(--color-ink); text-decoration: none; }
+.entry-card__title a::after { content: ''; position: absolute; inset: 0; border-radius: var(--radius-md); }
+.entry-card__title a:focus-visible { outline: 3px solid var(--color-accent-sun); outline-offset: 2px; }
+.entry-card__lead { font-size: var(--font-size-sm); }
 
 /* Listes de la page d'accueil */
 .link-list { display: grid; gap: var(--space-sm); }
