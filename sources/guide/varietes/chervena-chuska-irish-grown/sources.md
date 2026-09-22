@@ -3,7 +3,13 @@
 **Chervena Chuska Irish Grown** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Chervena chushka** (« piment rouge » en bulgare — nom générique), poivron doux heirloom bulgare reproduit à Cork (Irlande) par Sow Diverse : *C. annuum* aux fruits de ~15 cm vert → rouge vif, « excellent » goût, bonne production. Identifiant à normaliser (« irish-grown » n'est pas un nom de variété) ; voir `bulgarian-carrot`, `chorbadhijski`.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Chervena Chuska Sweet Pepper heirloom Irish grown — Sow Diverse](https://sowdiverse.ie/products/chervena-chuska-pepper) — Sow Diverse CLG (Irlande), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Sow Diverse)**
+  · Pages : « Identité », « Le fruit »
+  · Ce qu'on y prend : « heirloom sweet pepper variety from Bulgaria » ; « Fruits measure about 15 cm long and ripen from green to a beautiful vivid red » ; *C. annuum* ; graines produites à Cork.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Chervena Chuska Sweet Pepper heirloom Irish grown](https://sowdiverse.ie/products/chervena-chuska-pepper) — Sow Diverse, Irlande, fiche semence
@@ -12,5 +18,5 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
   · Ce qu'on y prend : prix 2.70 · type traditionnel / heirloom (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
