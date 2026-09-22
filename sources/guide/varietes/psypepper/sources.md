@@ -3,7 +3,13 @@
 **Psypepper** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 100.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : hybride F1.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Psypepper** (F1), hybride spontané de Chupetinho découvert dans les champs de **Diavolo Piccante** : *C. chinense* de grande taille (gros pot nécessaire), fruits aux couleurs « psychédéliques » très vives, ~100 000 SHU annoncés ; F1, non fixé.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Semi Psypepper](https://diavolopiccante.it/semi-peperoncino/1044-semi-psypepper.html) — Diavolo Piccante (Italie), fiche du vendeur-sélectionneur (niveau D)
+  · Droits : **inspiration seule (© Diavolo Piccante)**
+  · Pages : « Identité », « Histoire », « Le fruit », « Stabilité »
+  · Ce qu'on y prend : « [100.000 SHU][C.Chinense][F1] Anche questa varietà è stata scoperta per caso nel terreno dell'azienda agricola Diavolo Piccante, si tratta un ibrido di un chupetinho i frutti hanno colori cosi vivaci che ricordano un viaggio psichedelico ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Semi PsyPepper](https://diavolopiccante.it/semi-peperoncino/1044-semi-psypepper.html) — DiavoloPiccante, Italie, fiche semence
@@ -12,5 +18,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 100.000 
   · Ce qu'on y prend : prix 0,00 € · espèce annoncée *C. chinense* · « 100.000 SHU » · hybride F1 (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
