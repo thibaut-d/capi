@@ -3,7 +3,13 @@
 **Naga Raja Mirch** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 1,598,227 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Naga Raja Mirch** (« roi des nagas »), dérivé plus fort du Naga Morich venu d'Inde (Bjarne's) : *C. chinense* ≤ 1 m, fruits de 7 × 3 cm vert → rouge, arôme de fruits, pêche et morille ; « mesuré par HPLC à 1 598 227 SHU » (mesure non sourcée). Voir `king-naga`, `naga-morich`.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Naga Raja Mirch - C. chinense](https://www.barney.dk/products/naga-raja-mirch-c-chinense) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « udspringer fra Naga Morich, blot stærkere » ; « 7 x 3 cm » ; ≤ 1 m ; « ved HPLC måling målt til 1,598,227 Scoville Heat Units » (source de mesure non donnée).
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Naga Raja Mirch - C. chinense](https://www.barney.dk/products/naga-raja-mirch-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -12,5 +18,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 1,598,22
   · Ce qu'on y prend : prix 22.00 · espèce annoncée *C. chinense* · « 1,598,227 Scoville » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

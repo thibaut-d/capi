@@ -3,7 +3,17 @@
 **NuMex Garnet** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **NuMex Garnet**, paprika **NMSU 2004** (Walker et al.) : pollinisation libre, hybride 'B-18' (paprika doux indéterminé) × 'TAES PA-5' (type New Mexican), couleur extractible élevée (303 ASTA), **160 SHU** (circulaire 706) ; Victoriana : longs fruits rouges intenses, 0 SHU, séchage et paprika.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [The Chile Cultivars of New Mexico State University, 1913–2022 (Circular 706)](https://pubs.nmsu.edu/_circulars/CR706/index.html) — D. Coon, S. Walker, D. Lozada, I. Guzman, P. W. Bosland — New Mexico State University, circulaire institutionnelle de l'obtenteur (niveau B)
+  · Droits : **réutilisable avec citation (« may be freely reproduced with citation for educational purposes », NMSU 2023)**
+  · Pages : « Identité », « Histoire », « Force », « En cuisine »
+  · Ce qu'on y prend : « 'NuMex Garnet' was released in 2004 as an open-pollinated paprika-type chile with high extractable color (303 ASTA), and at 160 SHU is considered a very mild chile pepper (Walker et al., 2004). 'NuMex Garnet' originated from a hybridization between 'B-18' (…) and 'TAES PA-5' ».
+- [Sweet Pepper Seed Numex Garnet](https://victoriananursery.co.uk/Sweet-Pepper-Seed-Numex-Garnet/) — Victoriana Nursery Gardens (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 1963–2024 Victoriana)**
+  · Pages : « Le fruit »
+  · Ce qu'on y prend : « Long red fruits have an intense flavour. Whilst bred for drying and making Paprika (…) 0 SHUs ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [NuMex Garnet Sweet Pepper Seed](https://victoriananursery.co.uk/Sweet-Pepper-Seed-Numex-Garnet/) — Victoriana Nursery Gardens, Royaume-Uni, fiche semence
@@ -12,5 +22,5 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
   · Ce qu'on y prend : prix £3.25 · espèce annoncée *C. annuum* (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
