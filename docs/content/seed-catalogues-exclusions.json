@@ -1,10 +1,11 @@
 {
   "$schema": "seed-catalogues-exclusions/v1",
   "updated": "2026-09-22",
-  "why": "Produits des flux vendeurs qui ne sont pas un sachet de graines d'une variété de Capsicum et que l'heuristique isChili du relevé a laissés passer (« Chilensk » = chilien en danois, catégories « chili » des boutiques qui vendent aussi sauces, matériel, livres, ateliers). Noms vendeurs exacts ; scripts/seed-catalogues-lineages.mjs les ignore avant tout regroupement. Revue à la main du 2026-09-21 : 160 lignées et dossiers retirés. Ajouter ici, jamais dans le script. Revue du 2026-09-22 (fin de l'enrichissement des rares) : 60 identifiants retirés (sauces et condiments Bistruck / Chilli World, sels, engrais et lampes, casquettes et T-shirts « Be Chilli Head », packs et mélanges, vrac, page d'avertissement Pepper X, racine de boutique, chou kale) ; le champ « id » garde le slug retiré. Le sel « Spaanse peper » de Peperhof porte le même nom que son sachet de graines : non exclu par nom, à traiter par URL si le relevé le reprend.",
+  "why": "Produits des flux vendeurs qui ne sont pas un sachet de graines d'une variété de Capsicum et que l'heuristique isChili du relevé a laissés passer (« Chilensk » = chilien en danois, catégories « chili » des boutiques qui vendent aussi sauces, matériel, livres, ateliers). Noms vendeurs exacts ; scripts/seed-catalogues-lineages.mjs les ignore avant tout regroupement. Revue à la main du 2026-09-21 : 160 lignées et dossiers retirés. Ajouter ici, jamais dans le script. Revue du 2026-09-22 (fin de l'enrichissement des rares) : 60 identifiants retirés (sauces et condiments Bistruck / Chilli World, sels, engrais et lampes, casquettes et T-shirts « Be Chilli Head », packs et mélanges, vrac, page d'avertissement Pepper X, racine de boutique, chou kale) ; le champ « id » garde le slug retiré. Le sel « Spaanse peper » de Peperhof porte le même nom que son sachet de graines : non exclu par nom, à traiter par URL si le relevé le reprend. Revue du 2026-09-22 bis : 5 génériques sans cultivar retirés (raison genericNoCultivar).",
   "reasons": {
     "otherPlant": "autre plante que Capsicum (tomate, achillée, arbres chiliens, Tubocapsicum, Solanum pseudocapsicum…)",
-    "notSeeds": "sauce, confiserie, épice, matériel, livre, atelier, abonnement, fruits frais au kilo, assortiment"
+    "notSeeds": "sauce, confiserie, épice, matériel, livre, atelier, abonnement, fruits frais au kilo, assortiment",
+    "genericNoCultivar": "sachet de graines vendu sous un nom de type sans cultivar (« poivron chocolat », « Spaanse peper », « Sweet Spanish », « tomaatpaprika », « Bell Pepper Red ») : pas une lignée nommée (règle du 2026-09-19 : lignées et formes nommées seulement)"
   },
   "names": [
     {
@@ -724,6 +725,11 @@
       "id": "peber-ornamentale-in-miscuglio"
     },
     {
+      "name": "Peberfrugt - Bellpepper Red - ØKO",
+      "reason": "genericNoCultivar",
+      "id": "peberfrugt-bellpepper"
+    },
+    {
       "name": "Pepper X Chilli Seeds – WARNING SEEDS ON EBAY ARE FAKE",
       "reason": "notSeeds",
       "id": "warning-on-ebay-are-fake"
@@ -745,6 +751,11 @@
       "name": "PLAGRON VITA RACE 1L",
       "reason": "notSeeds",
       "id": "plagron-vita-race-1l"
+    },
+    {
+      "name": "Poivron Chocolat",
+      "reason": "genericNoCultivar",
+      "id": "poivron"
     },
     {
       "name": "Pokalblomst, Chile-, Blue Bird",
@@ -838,6 +849,16 @@
       "reason": "otherPlant"
     },
     {
+      "name": "Spaanse Peper",
+      "reason": "genericNoCultivar",
+      "id": "spaanse"
+    },
+    {
+      "name": "Spaanse peper",
+      "reason": "genericNoCultivar",
+      "id": "spaanse"
+    },
+    {
       "name": "Stokes Chili Mayonnaise",
       "reason": "notSeeds"
     },
@@ -859,6 +880,11 @@
       "id": "superthrive"
     },
     {
+      "name": "Sweet Spanish Pepper Organic",
+      "reason": "genericNoCultivar",
+      "id": "sweet-spanish"
+    },
+    {
       "name": "Thai Sweet Chili",
       "reason": "notSeeds",
       "id": "thai-sweet"
@@ -867,6 +893,11 @@
       "name": "TIMBERMAN - Chilli omáčka",
       "reason": "notSeeds",
       "id": "timberman-omacka"
+    },
+    {
+      "name": "Tomaatpaprika",
+      "reason": "genericNoCultivar",
+      "id": "tomaatpaprika"
     },
     {
       "name": "Tomat - Sgt. Peppers",

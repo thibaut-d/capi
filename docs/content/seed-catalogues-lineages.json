@@ -2,7 +2,7 @@
  "$schema": "seed-catalogues-lineages/v1",
  "updated": "2026-09-20",
  "method": "Regroupement par règles (suffixes commerciaux retirés, formes couleur/taille détachées) ; known = id (variety-ids.json) | annex (annexe A du plan) | none. Relire avant usage.",
- "nonSeedSkipped": 1126,
+ "nonSeedSkipped": 1132,
  "lineages": [
   {
    "key": "jalapeno",
@@ -22929,6 +22929,107 @@
    ]
   },
   {
+   "key": "puya",
+   "suppliers": [
+    "bjarnes",
+    "chilibaron",
+    "fatalii",
+    "pepperworld",
+    "svenskafron",
+    "tummelsta"
+   ],
+   "supplierCount": 6,
+   "priority": 1,
+   "names": [
+    "Puya",
+    "Puya/Pulla",
+    "Puya Chilisamen",
+    "Pulla – C. annuum",
+    "Puya Chilli Seeds Hot"
+   ],
+   "forms": [],
+   "species": "annuum",
+   "shuSamples": [
+    "5,000–8,000 Scoville",
+    "5,000-8,000 Scoville"
+   ],
+   "urls": [
+    "https://fataliiseeds.net/product/puya/",
+    "https://tummelstachili.com/capsicum-annuum/puya-pulla/",
+    "https://chilibaron.ch/produkt/puya-chilisamen/"
+   ],
+   "known": "id",
+   "id": "puya",
+   "items": [
+    {
+     "supplier": "fatalii",
+     "name": "Puya",
+     "url": "https://fataliiseeds.net/product/puya/",
+     "price": "3.90 EUR",
+     "species": "annuum",
+     "shuText": "5,000–8,000 Scoville",
+     "stabilityHint": "landrace",
+     "generation": null,
+     "form": null
+    },
+    {
+     "supplier": "tummelsta",
+     "name": "Puya/Pulla",
+     "url": "https://tummelstachili.com/capsicum-annuum/puya-pulla/",
+     "price": "4.90 EUR",
+     "species": "annuum",
+     "shuText": "5,000-8,000 Scoville",
+     "stabilityHint": "landrace",
+     "generation": null,
+     "form": null
+    },
+    {
+     "supplier": "chilibaron",
+     "name": "Puya Chilisamen",
+     "url": "https://chilibaron.ch/produkt/puya-chilisamen/",
+     "price": "4.90 CHF",
+     "species": "annuum",
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    },
+    {
+     "supplier": "svenskafron",
+     "name": "Puya/Pulla",
+     "url": "https://xn--svenskafrn-mcb.se/produkt/puya-pulla/",
+     "price": "59.00 SEK",
+     "species": null,
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    },
+    {
+     "supplier": "bjarnes",
+     "name": "Pulla – C. annuum",
+     "url": "https://www.barney.dk/products/pulla-c-annuum",
+     "price": "18.00",
+     "species": "annuum",
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    },
+    {
+     "supplier": "pepperworld",
+     "name": "Puya Chilli Seeds Hot",
+     "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/puya-chilli-seeds-hot/",
+     "price": null,
+     "species": null,
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    }
+   ]
+  },
+  {
    "key": "rocoto aji largo",
    "suppliers": [
     "bjarnes",
@@ -28170,94 +28271,6 @@
      "url": "https://www.barney.dk/products/pimenta-barra-do-ribeiro-c-baccatum",
      "price": "18.00",
      "species": "baccatum",
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
-   "key": "puya",
-   "suppliers": [
-    "chilibaron",
-    "fatalii",
-    "pepperworld",
-    "svenskafron",
-    "tummelsta"
-   ],
-   "supplierCount": 5,
-   "priority": 1,
-   "names": [
-    "Puya",
-    "Puya/Pulla",
-    "Puya Chilisamen",
-    "Puya Chilli Seeds Hot"
-   ],
-   "forms": [],
-   "species": "annuum",
-   "shuSamples": [
-    "5,000–8,000 Scoville",
-    "5,000-8,000 Scoville"
-   ],
-   "urls": [
-    "https://fataliiseeds.net/product/puya/",
-    "https://tummelstachili.com/capsicum-annuum/puya-pulla/",
-    "https://chilibaron.ch/produkt/puya-chilisamen/"
-   ],
-   "known": "id",
-   "id": "puya",
-   "items": [
-    {
-     "supplier": "fatalii",
-     "name": "Puya",
-     "url": "https://fataliiseeds.net/product/puya/",
-     "price": "3.90 EUR",
-     "species": "annuum",
-     "shuText": "5,000–8,000 Scoville",
-     "stabilityHint": "landrace",
-     "generation": null,
-     "form": null
-    },
-    {
-     "supplier": "tummelsta",
-     "name": "Puya/Pulla",
-     "url": "https://tummelstachili.com/capsicum-annuum/puya-pulla/",
-     "price": "4.90 EUR",
-     "species": "annuum",
-     "shuText": "5,000-8,000 Scoville",
-     "stabilityHint": "landrace",
-     "generation": null,
-     "form": null
-    },
-    {
-     "supplier": "chilibaron",
-     "name": "Puya Chilisamen",
-     "url": "https://chilibaron.ch/produkt/puya-chilisamen/",
-     "price": "4.90 CHF",
-     "species": "annuum",
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    },
-    {
-     "supplier": "svenskafron",
-     "name": "Puya/Pulla",
-     "url": "https://xn--svenskafrn-mcb.se/produkt/puya-pulla/",
-     "price": "59.00 SEK",
-     "species": null,
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    },
-    {
-     "supplier": "pepperworld",
-     "name": "Puya Chilli Seeds Hot",
-     "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/puya-chilli-seeds-hot/",
-     "price": null,
-     "species": null,
      "shuText": null,
      "stabilityHint": null,
      "generation": null,
@@ -35525,6 +35538,79 @@
    ]
   },
   {
+   "key": "rocoto montufar",
+   "suppliers": [
+    "chilibaron",
+    "gorol",
+    "svenskafron",
+    "tummelsta"
+   ],
+   "supplierCount": 4,
+   "priority": 1,
+   "names": [
+    "Rocoto Montufar",
+    "Rocto Montufar Chilisamen"
+   ],
+   "forms": [],
+   "species": "pubescens",
+   "shuSamples": [
+    "30,000-60,000 Scoville"
+   ],
+   "urls": [
+    "https://tummelstachili.com/capsicum-pubescens/rocoto-montufar/",
+    "https://chilibaron.ch/produkt/rocto-montufar-chilisamen/",
+    "https://xn--svenskafrn-mcb.se/produkt/rocoto-montufar/"
+   ],
+   "known": "id",
+   "id": "rocoto-montufar",
+   "items": [
+    {
+     "supplier": "tummelsta",
+     "name": "Rocoto Montufar",
+     "url": "https://tummelstachili.com/capsicum-pubescens/rocoto-montufar/",
+     "price": "5.90 EUR",
+     "species": "pubescens",
+     "shuText": "30,000-60,000 Scoville",
+     "stabilityHint": "landrace",
+     "generation": null,
+     "form": null
+    },
+    {
+     "supplier": "chilibaron",
+     "name": "Rocto Montufar Chilisamen",
+     "url": "https://chilibaron.ch/produkt/rocto-montufar-chilisamen/",
+     "price": "4.90 CHF",
+     "species": "pubescens",
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    },
+    {
+     "supplier": "svenskafron",
+     "name": "Rocoto Montufar",
+     "url": "https://xn--svenskafrn-mcb.se/produkt/rocoto-montufar/",
+     "price": "69.00 SEK",
+     "species": null,
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    },
+    {
+     "supplier": "gorol",
+     "name": "Rocoto Montufar",
+     "url": "https://www.gorolchilli.cz/eshop/rocoto-montufar",
+     "price": "69 Kč",
+     "species": "pubescens",
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    }
+   ]
+  },
+  {
    "key": "rocoto oculto clef",
    "suppliers": [
     "chilibaron",
@@ -36051,6 +36137,79 @@
      "price": "4.00",
      "species": "annuum",
      "shuText": "2,000 SHU",
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    }
+   ]
+  },
+  {
+   "key": "tangerine tiger",
+   "suppliers": [
+    "coqhot",
+    "reddragon",
+    "svenskafron",
+    "tummelsta"
+   ],
+   "supplierCount": 4,
+   "priority": 1,
+   "names": [
+    "Tangerine Tiger",
+    "Tangarine Tiger Chilli Seeds"
+   ],
+   "forms": [],
+   "species": "baccatum",
+   "shuSamples": [
+    "5,000-10,000 Scoville"
+   ],
+   "urls": [
+    "https://tummelstachili.com/capsicum-baccatum/tangerine-tiger/",
+    "https://www.coqhot.com/shop/tangerine-tiger/",
+    "https://xn--svenskafrn-mcb.se/produkt/tangerine-tiger/"
+   ],
+   "known": "id",
+   "id": "tangerine-tiger",
+   "items": [
+    {
+     "supplier": "tummelsta",
+     "name": "Tangerine Tiger",
+     "url": "https://tummelstachili.com/capsicum-baccatum/tangerine-tiger/",
+     "price": "4.90 EUR",
+     "species": "baccatum",
+     "shuText": "5,000-10,000 Scoville",
+     "stabilityHint": "selection",
+     "generation": "F5",
+     "form": null
+    },
+    {
+     "supplier": "coqhot",
+     "name": "Tangerine Tiger",
+     "url": "https://www.coqhot.com/shop/tangerine-tiger/",
+     "price": "3.00 EUR",
+     "species": "baccatum",
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    },
+    {
+     "supplier": "svenskafron",
+     "name": "Tangerine Tiger",
+     "url": "https://xn--svenskafrn-mcb.se/produkt/tangerine-tiger/",
+     "price": "59.00 SEK",
+     "species": null,
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    },
+    {
+     "supplier": "reddragon",
+     "name": "Tangarine Tiger Chilli Seeds",
+     "url": "https://www.reddragonseeds.co.uk/shop/tangarine-tiger-chilli-seeds/",
+     "price": "4.99 GBP",
+     "species": null,
+     "shuText": null,
      "stabilityHint": null,
      "generation": null,
      "form": null
@@ -39932,6 +40091,95 @@
    ]
   },
   {
+   "key": "elefantore peber slonovo uvo",
+   "suppliers": [
+    "bjarnes",
+    "chilibaron",
+    "reddragon"
+   ],
+   "supplierCount": 3,
+   "priority": 1,
+   "names": [
+    "Elephants Ear Chilisamen",
+    "Elephants Ear Red &#038; Orange Sweet Pepper Seeds",
+    "Elephant Ear Orange Sweet Pepper Seeds",
+    "Elephant Ear Red Sweet Pepper Seeds",
+    "Elefantøre Peber - Slonovo Uvo C.Annuum"
+   ],
+   "forms": [
+    "orange",
+    "red"
+   ],
+   "species": "annuum",
+   "shuSamples": [
+    "1.000 Scoville"
+   ],
+   "urls": [
+    "https://chilibaron.ch/produkt/elephants-ear-chilisamen/",
+    "https://www.reddragonseeds.co.uk/shop/elephants-ear-red-orange-sweet-pepper-seeds/",
+    "https://www.reddragonseeds.co.uk/shop/elephant-ear-orange-sweet-pepper-seeds/"
+   ],
+   "known": "id",
+   "id": "slonovo-uvo",
+   "items": [
+    {
+     "supplier": "chilibaron",
+     "name": "Elephants Ear Chilisamen",
+     "url": "https://chilibaron.ch/produkt/elephants-ear-chilisamen/",
+     "price": "4.90 CHF",
+     "species": "annuum",
+     "shuText": "1.000 Scoville",
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    },
+    {
+     "supplier": "reddragon",
+     "name": "Elephants Ear Red &#038; Orange Sweet Pepper Seeds",
+     "url": "https://www.reddragonseeds.co.uk/shop/elephants-ear-red-orange-sweet-pepper-seeds/",
+     "price": "4.99 GBP",
+     "species": null,
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": "orange"
+    },
+    {
+     "supplier": "reddragon",
+     "name": "Elephant Ear Orange Sweet Pepper Seeds",
+     "url": "https://www.reddragonseeds.co.uk/shop/elephant-ear-orange-sweet-pepper-seeds/",
+     "price": "3.99 GBP",
+     "species": null,
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": "orange"
+    },
+    {
+     "supplier": "reddragon",
+     "name": "Elephant Ear Red Sweet Pepper Seeds",
+     "url": "https://www.reddragonseeds.co.uk/shop/elephant-ear-red-sweet-pepper-seeds/",
+     "price": "3.99 GBP",
+     "species": null,
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": "red"
+    },
+    {
+     "supplier": "bjarnes",
+     "name": "Elefantøre Peber - Slonovo Uvo C.Annuum",
+     "url": "https://www.barney.dk/products/elefantore-peber-slonovo-uvo-c-annuum",
+     "price": "15.00",
+     "species": "annuum",
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    }
+   ]
+  },
+  {
    "key": "elysium oxide",
    "suppliers": [
     "chilibaron",
@@ -41185,7 +41433,7 @@
     "https://xn--svenskafrn-mcb.se/produkt/habanero-tasmanian/"
    ],
    "known": "form",
-   "id": "tasmanian",
+   "id": "tasmanian-black",
    "items": [
     {
      "supplier": "tummelsta",
@@ -44478,8 +44726,8 @@
     "https://sowdiverse.ie/products/piquillo-pepper",
     "https://www.barney.dk/products/paprika-piquillo-oeko"
    ],
-   "known": "form",
-   "id": "piquillo-de-lodosa",
+   "known": "id",
+   "id": "piquillo",
    "items": [
     {
      "supplier": "seaspring",
@@ -45449,66 +45697,6 @@
    ]
   },
   {
-   "key": "rocoto montufar",
-   "suppliers": [
-    "gorol",
-    "svenskafron",
-    "tummelsta"
-   ],
-   "supplierCount": 3,
-   "priority": 1,
-   "names": [
-    "Rocoto Montufar"
-   ],
-   "forms": [],
-   "species": "pubescens",
-   "shuSamples": [
-    "30,000-60,000 Scoville"
-   ],
-   "urls": [
-    "https://tummelstachili.com/capsicum-pubescens/rocoto-montufar/",
-    "https://xn--svenskafrn-mcb.se/produkt/rocoto-montufar/",
-    "https://www.gorolchilli.cz/eshop/rocoto-montufar"
-   ],
-   "known": "id",
-   "id": "rocoto-montufar",
-   "items": [
-    {
-     "supplier": "tummelsta",
-     "name": "Rocoto Montufar",
-     "url": "https://tummelstachili.com/capsicum-pubescens/rocoto-montufar/",
-     "price": "5.90 EUR",
-     "species": "pubescens",
-     "shuText": "30,000-60,000 Scoville",
-     "stabilityHint": "landrace",
-     "generation": null,
-     "form": null
-    },
-    {
-     "supplier": "svenskafron",
-     "name": "Rocoto Montufar",
-     "url": "https://xn--svenskafrn-mcb.se/produkt/rocoto-montufar/",
-     "price": "69.00 SEK",
-     "species": null,
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    },
-    {
-     "supplier": "gorol",
-     "name": "Rocoto Montufar",
-     "url": "https://www.gorolchilli.cz/eshop/rocoto-montufar",
-     "price": "69 Kč",
-     "species": "pubescens",
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
    "key": "rooster spur",
    "suppliers": [
     "bjarnes",
@@ -45626,6 +45814,69 @@
      "price": "89 Kč",
      "species": "chinense",
      "shuText": "100 000 – 300 000 SHU",
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    }
+   ]
+  },
+  {
+   "key": "sepia serpent",
+   "suppliers": [
+    "chililovers",
+    "diavolo",
+    "fatalii"
+   ],
+   "supplierCount": 3,
+   "priority": 1,
+   "names": [
+    "Sepia Serpent",
+    "Serpia Serpent",
+    "Semi Sepia Serpent"
+   ],
+   "forms": [],
+   "species": "chinense",
+   "shuSamples": [
+    "1 000 000–1 300 000 SHU",
+    "1.500.000 SHU"
+   ],
+   "urls": [
+    "https://fataliiseeds.net/product/sepia-serpent/",
+    "https://chililovers.nu/produkt/serpia-serpent/",
+    "https://diavolopiccante.it/semi-peperoncino/220-sepia-serpent.html"
+   ],
+   "known": "id",
+   "id": "sepia-serpent",
+   "items": [
+    {
+     "supplier": "fatalii",
+     "name": "Sepia Serpent",
+     "url": "https://fataliiseeds.net/product/sepia-serpent/",
+     "price": "4.90 EUR",
+     "species": "chinense",
+     "shuText": null,
+     "stabilityHint": "stable",
+     "generation": null,
+     "form": null
+    },
+    {
+     "supplier": "chililovers",
+     "name": "Serpia Serpent",
+     "url": "https://chililovers.nu/produkt/serpia-serpent/",
+     "price": "44.00 SEK",
+     "species": "chinense",
+     "shuText": "1 000 000–1 300 000 SHU",
+     "stabilityHint": "stable",
+     "generation": null,
+     "form": null
+    },
+    {
+     "supplier": "diavolo",
+     "name": "Semi Sepia Serpent",
+     "url": "https://diavolopiccante.it/semi-peperoncino/220-sepia-serpent.html",
+     "price": "0,00 €",
+     "species": "chinense",
+     "shuText": "1.500.000 SHU",
      "stabilityHint": null,
      "generation": null,
      "form": null
@@ -45753,6 +46004,65 @@
    ]
   },
   {
+   "key": "sweet julie",
+   "suppliers": [
+    "bjarnes",
+    "svenskafron",
+    "tummelsta"
+   ],
+   "supplierCount": 3,
+   "priority": 1,
+   "names": [
+    "Sweet Julie",
+    "Sweet Julie C.Annuum - Sød snack Peber."
+   ],
+   "forms": [],
+   "species": "annuum",
+   "shuSamples": [],
+   "urls": [
+    "https://tummelstachili.com/capsicum-annuum/sweet-julie/",
+    "https://xn--svenskafrn-mcb.se/produkt/sweet-julie/",
+    "https://www.barney.dk/products/sweet-julie-c-annuum-soed-snack-peber"
+   ],
+   "known": "id",
+   "id": "sweet-julie",
+   "items": [
+    {
+     "supplier": "tummelsta",
+     "name": "Sweet Julie",
+     "url": "https://tummelstachili.com/capsicum-annuum/sweet-julie/",
+     "price": "4.90 EUR",
+     "species": "annuum",
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    },
+    {
+     "supplier": "svenskafron",
+     "name": "Sweet Julie",
+     "url": "https://xn--svenskafrn-mcb.se/produkt/sweet-julie/",
+     "price": "59.00 SEK",
+     "species": null,
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    },
+    {
+     "supplier": "bjarnes",
+     "name": "Sweet Julie C.Annuum - Sød snack Peber.",
+     "url": "https://www.barney.dk/products/sweet-julie-c-annuum-soed-snack-peber",
+     "price": "25.00",
+     "species": "annuum",
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    }
+   ]
+  },
+  {
    "key": "sweet moruga",
    "suppliers": [
     "gorol",
@@ -45804,66 +46114,6 @@
      "url": "https://www.gorolchilli.cz/eshop/sweet-moruga-iso",
      "price": "79 Kč",
      "species": "chinense",
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
-   "key": "tangerine tiger",
-   "suppliers": [
-    "coqhot",
-    "svenskafron",
-    "tummelsta"
-   ],
-   "supplierCount": 3,
-   "priority": 1,
-   "names": [
-    "Tangerine Tiger"
-   ],
-   "forms": [],
-   "species": "baccatum",
-   "shuSamples": [
-    "5,000-10,000 Scoville"
-   ],
-   "urls": [
-    "https://tummelstachili.com/capsicum-baccatum/tangerine-tiger/",
-    "https://www.coqhot.com/shop/tangerine-tiger/",
-    "https://xn--svenskafrn-mcb.se/produkt/tangerine-tiger/"
-   ],
-   "known": "id",
-   "id": "tangerine-tiger",
-   "items": [
-    {
-     "supplier": "tummelsta",
-     "name": "Tangerine Tiger",
-     "url": "https://tummelstachili.com/capsicum-baccatum/tangerine-tiger/",
-     "price": "4.90 EUR",
-     "species": "baccatum",
-     "shuText": "5,000-10,000 Scoville",
-     "stabilityHint": "selection",
-     "generation": "F5",
-     "form": null
-    },
-    {
-     "supplier": "coqhot",
-     "name": "Tangerine Tiger",
-     "url": "https://www.coqhot.com/shop/tangerine-tiger/",
-     "price": "3.00 EUR",
-     "species": "baccatum",
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    },
-    {
-     "supplier": "svenskafron",
-     "name": "Tangerine Tiger",
-     "url": "https://xn--svenskafrn-mcb.se/produkt/tangerine-tiger/",
-     "price": "59.00 SEK",
-     "species": null,
      "shuText": null,
      "stabilityHint": null,
      "generation": null,
@@ -59656,6 +59906,52 @@
    ]
   },
   {
+   "key": "navaho",
+   "suppliers": [
+    "bjarnes",
+    "inferno"
+   ],
+   "supplierCount": 2,
+   "priority": 2,
+   "names": [
+    "Navaho - C. annuum",
+    "Graines de Piment Navajo : L'Héritage Authentique du Sud"
+   ],
+   "forms": [],
+   "species": "annuum",
+   "shuSamples": [],
+   "urls": [
+    "https://www.barney.dk/products/navaho-c-annuum",
+    "https://www.inferno-peppers.fr/produits/graines/10-graines-de-navajo"
+   ],
+   "known": "id",
+   "id": "navajo",
+   "items": [
+    {
+     "supplier": "bjarnes",
+     "name": "Navaho - C. annuum",
+     "url": "https://www.barney.dk/products/navaho-c-annuum",
+     "price": "16.00",
+     "species": "annuum",
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    },
+    {
+     "supplier": "inferno",
+     "name": "Graines de Piment Navajo : L'Héritage Authentique du Sud",
+     "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-navajo",
+     "price": "3,90 €",
+     "species": "annuum",
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    }
+   ]
+  },
+  {
    "key": "neyde rose bullet",
    "suppliers": [
     "coqhot",
@@ -60329,8 +60625,8 @@
     "https://peperhof.be/product/zaden-peach-x/",
     "https://www.gorolchilli.cz/eshop/peach-x"
    ],
-   "known": "form",
-   "id": "peppapeach",
+   "known": "id",
+   "id": "peach-x",
    "items": [
     {
      "supplier": "peperhof",
@@ -60928,6 +61224,52 @@
      "stabilityHint": "selection",
      "generation": "F2",
      "form": "purple"
+    }
+   ]
+  },
+  {
+   "key": "pimenta jolokia ice",
+   "suppliers": [
+    "reddragon",
+    "svenskafron"
+   ],
+   "supplierCount": 2,
+   "priority": 2,
+   "names": [
+    "PJ ICE",
+    "Pimenta Jolokia Ice Chilli Seeds"
+   ],
+   "forms": [],
+   "species": null,
+   "shuSamples": [],
+   "urls": [
+    "https://xn--svenskafrn-mcb.se/produkt/pj-ice/",
+    "https://www.reddragonseeds.co.uk/shop/pimenta-jolokia-ice-chilli-seeds/"
+   ],
+   "known": "id",
+   "id": "pimenta-jolokia-ice",
+   "items": [
+    {
+     "supplier": "svenskafron",
+     "name": "PJ ICE",
+     "url": "https://xn--svenskafrn-mcb.se/produkt/pj-ice/",
+     "price": "69.00 SEK",
+     "species": null,
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    },
+    {
+     "supplier": "reddragon",
+     "name": "Pimenta Jolokia Ice Chilli Seeds",
+     "url": "https://www.reddragonseeds.co.uk/shop/pimenta-jolokia-ice-chilli-seeds/",
+     "price": "4.99 GBP",
+     "species": null,
+     "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
     }
    ]
   },
@@ -63305,54 +63647,6 @@
    ]
   },
   {
-   "key": "sepia serpent",
-   "suppliers": [
-    "diavolo",
-    "fatalii"
-   ],
-   "supplierCount": 2,
-   "priority": 2,
-   "names": [
-    "Sepia Serpent",
-    "Semi Sepia Serpent"
-   ],
-   "forms": [],
-   "species": "chinense",
-   "shuSamples": [
-    "1.500.000 SHU"
-   ],
-   "urls": [
-    "https://fataliiseeds.net/product/sepia-serpent/",
-    "https://diavolopiccante.it/semi-peperoncino/220-sepia-serpent.html"
-   ],
-   "known": "id",
-   "id": "sepia-serpent",
-   "items": [
-    {
-     "supplier": "fatalii",
-     "name": "Sepia Serpent",
-     "url": "https://fataliiseeds.net/product/sepia-serpent/",
-     "price": "4.90 EUR",
-     "species": "chinense",
-     "shuText": null,
-     "stabilityHint": "stable",
-     "generation": null,
-     "form": null
-    },
-    {
-     "supplier": "diavolo",
-     "name": "Semi Sepia Serpent",
-     "url": "https://diavolopiccante.it/semi-peperoncino/220-sepia-serpent.html",
-     "price": "0,00 €",
-     "species": "chinense",
-     "shuText": "1.500.000 SHU",
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
    "key": "serrano del sol",
    "suppliers": [
     "bjarnes",
@@ -64171,51 +64465,6 @@
      "name": "Sweet Apple Kambe Sweet Pepper Seeds",
      "url": "https://www.reddragonseeds.co.uk/shop/sweet-apple-kambe-pepper-seeds/",
      "price": "3.99 GBP",
-     "species": null,
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
-   "key": "sweet julie",
-   "suppliers": [
-    "svenskafron",
-    "tummelsta"
-   ],
-   "supplierCount": 2,
-   "priority": 2,
-   "names": [
-    "Sweet Julie"
-   ],
-   "forms": [],
-   "species": "annuum",
-   "shuSamples": [],
-   "urls": [
-    "https://tummelstachili.com/capsicum-annuum/sweet-julie/",
-    "https://xn--svenskafrn-mcb.se/produkt/sweet-julie/"
-   ],
-   "known": "id",
-   "id": "sweet-julie",
-   "items": [
-    {
-     "supplier": "tummelsta",
-     "name": "Sweet Julie",
-     "url": "https://tummelstachili.com/capsicum-annuum/sweet-julie/",
-     "price": "4.90 EUR",
-     "species": "annuum",
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    },
-    {
-     "supplier": "svenskafron",
-     "name": "Sweet Julie",
-     "url": "https://xn--svenskafrn-mcb.se/produkt/sweet-julie/",
-     "price": "59.00 SEK",
      "species": null,
      "shuText": null,
      "stabilityHint": null,
@@ -65450,6 +65699,54 @@
      "price": "59.00 SEK",
      "species": null,
      "shuText": null,
+     "stabilityHint": null,
+     "generation": null,
+     "form": null
+    }
+   ]
+  },
+  {
+   "key": "yatsufusa japanese irish grown",
+   "suppliers": [
+    "diavolo",
+    "sowdiverse"
+   ],
+   "supplierCount": 2,
+   "priority": 2,
+   "names": [
+    "Yatsufusa Japanese Chilli Pepper Irish grown",
+    "Semi di Yatsu"
+   ],
+   "forms": [],
+   "species": "annuum",
+   "shuSamples": [
+    "70.000 SHU"
+   ],
+   "urls": [
+    "https://sowdiverse.ie/products/japanese-yatsufusa-hot-pepper",
+    "https://diavolopiccante.it/semi-peperoncino/1028-semi-di-yatsu.html"
+   ],
+   "known": "id",
+   "id": "yatsufusa",
+   "items": [
+    {
+     "supplier": "sowdiverse",
+     "name": "Yatsufusa Japanese Chilli Pepper Irish grown",
+     "url": "https://sowdiverse.ie/products/japanese-yatsufusa-hot-pepper",
+     "price": "3.00",
+     "species": "annuum",
+     "shuText": null,
+     "stabilityHint": "landrace",
+     "generation": null,
+     "form": null
+    },
+    {
+     "supplier": "diavolo",
+     "name": "Semi di Yatsu",
+     "url": "https://diavolopiccante.it/semi-peperoncino/1028-semi-di-yatsu.html",
+     "price": "0,00 €",
+     "species": "annuum",
+     "shuText": "70.000 SHU",
      "stabilityHint": null,
      "generation": null,
      "form": null
@@ -81188,154 +81485,6 @@
    ]
   },
   {
-   "key": "elefantore peber slonovo uvo",
-   "suppliers": [
-    "bjarnes"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Elefantøre Peber - Slonovo Uvo C.Annuum"
-   ],
-   "forms": [],
-   "species": "annuum",
-   "shuSamples": [],
-   "urls": [
-    "https://www.barney.dk/products/elefantore-peber-slonovo-uvo-c-annuum"
-   ],
-   "known": "id",
-   "id": "elefantore-peber-slonovo-uvo",
-   "items": [
-    {
-     "supplier": "bjarnes",
-     "name": "Elefantøre Peber - Slonovo Uvo C.Annuum",
-     "url": "https://www.barney.dk/products/elefantore-peber-slonovo-uvo-c-annuum",
-     "price": "15.00",
-     "species": "annuum",
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
-   "key": "elephant ear",
-   "suppliers": [
-    "reddragon"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Elephant Ear Orange Sweet Pepper Seeds",
-    "Elephant Ear Red Sweet Pepper Seeds"
-   ],
-   "forms": [
-    "orange",
-    "red"
-   ],
-   "species": null,
-   "shuSamples": [],
-   "urls": [
-    "https://www.reddragonseeds.co.uk/shop/elephant-ear-orange-sweet-pepper-seeds/",
-    "https://www.reddragonseeds.co.uk/shop/elephant-ear-red-sweet-pepper-seeds/"
-   ],
-   "known": "id",
-   "id": "elephant-ear",
-   "items": [
-    {
-     "supplier": "reddragon",
-     "name": "Elephant Ear Orange Sweet Pepper Seeds",
-     "url": "https://www.reddragonseeds.co.uk/shop/elephant-ear-orange-sweet-pepper-seeds/",
-     "price": "3.99 GBP",
-     "species": null,
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": "orange"
-    },
-    {
-     "supplier": "reddragon",
-     "name": "Elephant Ear Red Sweet Pepper Seeds",
-     "url": "https://www.reddragonseeds.co.uk/shop/elephant-ear-red-sweet-pepper-seeds/",
-     "price": "3.99 GBP",
-     "species": null,
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": "red"
-    }
-   ]
-  },
-  {
-   "key": "elephants ear",
-   "suppliers": [
-    "chilibaron"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Elephants Ear Chilisamen"
-   ],
-   "forms": [],
-   "species": "annuum",
-   "shuSamples": [
-    "1.000 Scoville"
-   ],
-   "urls": [
-    "https://chilibaron.ch/produkt/elephants-ear-chilisamen/"
-   ],
-   "known": "id",
-   "id": "elephants-ear",
-   "items": [
-    {
-     "supplier": "chilibaron",
-     "name": "Elephants Ear Chilisamen",
-     "url": "https://chilibaron.ch/produkt/elephants-ear-chilisamen/",
-     "price": "4.90 CHF",
-     "species": "annuum",
-     "shuText": "1.000 Scoville",
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
-   "key": "elephants ear red 038",
-   "suppliers": [
-    "reddragon"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Elephants Ear Red &#038; Orange Sweet Pepper Seeds"
-   ],
-   "forms": [
-    "orange"
-   ],
-   "species": null,
-   "shuSamples": [],
-   "urls": [
-    "https://www.reddragonseeds.co.uk/shop/elephants-ear-red-orange-sweet-pepper-seeds/"
-   ],
-   "known": "id",
-   "id": "elephants-ear-red-038",
-   "items": [
-    {
-     "supplier": "reddragon",
-     "name": "Elephants Ear Red &#038; Orange Sweet Pepper Seeds",
-     "url": "https://www.reddragonseeds.co.uk/shop/elephants-ear-red-orange-sweet-pepper-seeds/",
-     "price": "4.99 GBP",
-     "species": null,
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": "orange"
-    }
-   ]
-  },
-  {
    "key": "elicendio",
    "suppliers": [
     "diavolo"
@@ -88867,7 +89016,7 @@
     "https://fataliiseeds.net/product/jannen-chilipensas-royal-black/"
    ],
    "known": "id",
-   "id": "jannen-chilipensas-royal",
+   "id": "royal-black",
    "items": [
     {
      "supplier": "fatalii",
@@ -88899,7 +89048,7 @@
     "https://fataliiseeds.net/product/sangria-copy/"
    ],
    "known": "id",
-   "id": "jannen-chilipensas-sangria",
+   "id": "sangria",
    "items": [
     {
      "supplier": "fatalii",
@@ -94444,70 +94593,6 @@
    ]
   },
   {
-   "key": "navaho",
-   "suppliers": [
-    "bjarnes"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Navaho - C. annuum"
-   ],
-   "forms": [],
-   "species": "annuum",
-   "shuSamples": [],
-   "urls": [
-    "https://www.barney.dk/products/navaho-c-annuum"
-   ],
-   "known": "id",
-   "id": "navaho",
-   "items": [
-    {
-     "supplier": "bjarnes",
-     "name": "Navaho - C. annuum",
-     "url": "https://www.barney.dk/products/navaho-c-annuum",
-     "price": "16.00",
-     "species": "annuum",
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
-   "key": "navajo l heritage authentique du sud",
-   "suppliers": [
-    "inferno"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Graines de Piment Navajo : L'Héritage Authentique du Sud"
-   ],
-   "forms": [],
-   "species": "annuum",
-   "shuSamples": [],
-   "urls": [
-    "https://www.inferno-peppers.fr/produits/graines/10-graines-de-navajo"
-   ],
-   "known": "id",
-   "id": "navajo-l-heritage-authentique-du-sud",
-   "items": [
-    {
-     "supplier": "inferno",
-     "name": "Graines de Piment Navajo : L'Héritage Authentique du Sud",
-     "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-navajo",
-     "price": "3,90 €",
-     "species": "annuum",
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
    "key": "nazgul off pheno",
    "suppliers": [
     "gorol"
@@ -96310,7 +96395,7 @@
     "https://www.reddragonseeds.co.uk/shop/peach-x-chilli-seeds/"
    ],
    "known": "id",
-   "id": "peach-seeeds",
+   "id": "peach-x",
    "items": [
     {
      "supplier": "reddragon",
@@ -96502,7 +96587,7 @@
     "https://www.barney.dk/products/peber-soed-corno-di-capra"
    ],
    "known": "id",
-   "id": "peber-sod-corno-di-capra",
+   "id": "corno-di-capra",
    "items": [
     {
      "supplier": "bjarnes",
@@ -96568,7 +96653,7 @@
     "https://www.barney.dk/products/peber-soed-friariello"
    ],
    "known": "id",
-   "id": "peber-sod-friariello-di-nocera",
+   "id": "friariello-di-nocera",
    "items": [
     {
      "supplier": "bjarnes",
@@ -96650,7 +96735,7 @@
     "https://www.barney.dk/products/peber-soed-potte-redskin-f1"
    ],
    "known": "id",
-   "id": "peber-sod-potte-redskin",
+   "id": "redskin-f1",
    "items": [
     {
      "supplier": "bjarnes",
@@ -96732,7 +96817,7 @@
     "https://www.barney.dk/products/peber-soed-thor-f1"
    ],
    "known": "id",
-   "id": "peber-sod-thor",
+   "id": "thor-f1",
    "items": [
     {
      "supplier": "bjarnes",
@@ -96798,7 +96883,7 @@
     "https://www.barney.dk/products/peberfrugt-rosso-oeko"
    ],
    "known": "id",
-   "id": "peberfrugt",
+   "id": "sativa-rosso",
    "items": [
     {
      "supplier": "bjarnes",
@@ -96810,40 +96895,6 @@
      "stabilityHint": null,
      "generation": null,
      "form": "rosso"
-    }
-   ]
-  },
-  {
-   "key": "peberfrugt bellpepper",
-   "suppliers": [
-    "bjarnes"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Peberfrugt - Bellpepper Red - ØKO"
-   ],
-   "forms": [
-    "red"
-   ],
-   "species": null,
-   "shuSamples": [],
-   "urls": [
-    "https://www.barney.dk/products/peperfrugt-bellpepperred-oeko"
-   ],
-   "known": "id",
-   "id": "peberfrugt-bellpepper",
-   "items": [
-    {
-     "supplier": "bjarnes",
-     "name": "Peberfrugt - Bellpepper Red - ØKO",
-     "url": "https://www.barney.dk/products/peperfrugt-bellpepperred-oeko",
-     "price": "25.00",
-     "species": null,
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": "red"
     }
    ]
   },
@@ -96864,7 +96915,7 @@
     "https://www.barney.dk/products/peberfrugt-loran-c-annuum"
    ],
    "known": "id",
-   "id": "peberfrugt-loran",
+   "id": "loran",
    "items": [
     {
      "supplier": "bjarnes",
@@ -97835,7 +97886,7 @@
     "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/peruwian-purple-chilli-seeds/"
    ],
    "known": "id",
-   "id": "peruwian",
+   "id": "peruvian-purple",
    "items": [
     {
      "supplier": "pepperworld",
@@ -98223,7 +98274,7 @@
     "https://www.barney.dk/products/pickergills-orange-c-chinense"
    ],
    "known": "id",
-   "id": "pickergills",
+   "id": "pickersgills-orange",
    "items": [
     {
      "supplier": "bjarnes",
@@ -98634,38 +98685,6 @@
    ]
   },
   {
-   "key": "pimenta jolokia ice",
-   "suppliers": [
-    "reddragon"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Pimenta Jolokia Ice Chilli Seeds"
-   ],
-   "forms": [],
-   "species": null,
-   "shuSamples": [],
-   "urls": [
-    "https://www.reddragonseeds.co.uk/shop/pimenta-jolokia-ice-chilli-seeds/"
-   ],
-   "known": "id",
-   "id": "pimenta-jolokia-ice",
-   "items": [
-    {
-     "supplier": "reddragon",
-     "name": "Pimenta Jolokia Ice Chilli Seeds",
-     "url": "https://www.reddragonseeds.co.uk/shop/pimenta-jolokia-ice-chilli-seeds/",
-     "price": "4.99 GBP",
-     "species": null,
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
    "key": "pimenta jolokia peach fire",
    "suppliers": [
     "peperhof"
@@ -98916,7 +98935,7 @@
     "https://www.barney.dk/products/pimiente-chorizero-c-annuum"
    ],
    "known": "id",
-   "id": "pimiente-chorizero",
+   "id": "pimiento-choricero",
    "items": [
     {
      "supplier": "bjarnes",
@@ -99180,7 +99199,7 @@
     "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Pinocchios-Nose/"
    ],
    "known": "id",
-   "id": "pinocchio-39-s-nose",
+   "id": "pinocchios-nose",
    "items": [
     {
      "supplier": "victoriana",
@@ -99214,7 +99233,7 @@
     "https://chililovers.nu/produkt/pinot-noir-f1/"
    ],
    "known": "id",
-   "id": "pinot",
+   "id": "pinot-noir-f1",
    "items": [
     {
      "supplier": "chililovers",
@@ -99278,7 +99297,7 @@
     "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/piquillo-marr-n-chilli-seeds/"
    ],
    "known": "id",
-   "id": "piquillo-marr-n",
+   "id": "piquillo-marron",
    "items": [
     {
      "supplier": "pepperworld",
@@ -99385,38 +99404,6 @@
      "price": "2.50 GBP",
      "species": "annuum",
      "shuText": "55,000 SHU",
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
-   "key": "pj ice",
-   "suppliers": [
-    "svenskafron"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "PJ ICE"
-   ],
-   "forms": [],
-   "species": null,
-   "shuSamples": [],
-   "urls": [
-    "https://xn--svenskafrn-mcb.se/produkt/pj-ice/"
-   ],
-   "known": "id",
-   "id": "pj-ice",
-   "items": [
-    {
-     "supplier": "svenskafron",
-     "name": "PJ ICE",
-     "url": "https://xn--svenskafrn-mcb.se/produkt/pj-ice/",
-     "price": "69.00 SEK",
-     "species": null,
-     "shuText": null,
      "stabilityHint": null,
      "generation": null,
      "form": null
@@ -99596,40 +99583,6 @@
    ]
   },
   {
-   "key": "poivron",
-   "suppliers": [
-    "passionpiment"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Poivron Chocolat"
-   ],
-   "forms": [
-    "chocolat"
-   ],
-   "species": null,
-   "shuSamples": [],
-   "urls": [
-    "https://www.passionpiment.com/product-page/poivron-chocolat"
-   ],
-   "known": "id",
-   "id": "poivron",
-   "items": [
-    {
-     "supplier": "passionpiment",
-     "name": "Poivron Chocolat",
-     "url": "https://www.passionpiment.com/product-page/poivron-chocolat",
-     "price": "2,99 €",
-     "species": null,
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": "chocolat"
-    }
-   ]
-  },
-  {
    "key": "poivron geant",
    "suppliers": [
     "passionpiment"
@@ -99646,7 +99599,7 @@
     "https://www.passionpiment.com/product-page/poivron-anaconda-géant"
    ],
    "known": "id",
-   "id": "poivron-geant",
+   "id": "poivron-anaconda-geant",
    "items": [
     {
      "supplier": "passionpiment",
@@ -100070,7 +100023,7 @@
     "https://www.barney.dk/products/puertorican-yellow-c-chinense"
    ],
    "known": "id",
-   "id": "puertorican",
+   "id": "puerto-rican-yellow",
    "items": [
     {
      "supplier": "bjarnes",
@@ -100082,38 +100035,6 @@
      "stabilityHint": null,
      "generation": null,
      "form": "yellow"
-    }
-   ]
-  },
-  {
-   "key": "pulla",
-   "suppliers": [
-    "bjarnes"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Pulla – C. annuum"
-   ],
-   "forms": [],
-   "species": "annuum",
-   "shuSamples": [],
-   "urls": [
-    "https://www.barney.dk/products/pulla-c-annuum"
-   ],
-   "known": "id",
-   "id": "pulla",
-   "items": [
-    {
-     "supplier": "bjarnes",
-     "name": "Pulla – C. annuum",
-     "url": "https://www.barney.dk/products/pulla-c-annuum",
-     "price": "18.00",
-     "species": "annuum",
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
     }
    ]
   },
@@ -100138,7 +100059,7 @@
     "https://diavolopiccante.it/semi-peperoncino/1097-semi-puma-bubblebum-yellow.html"
    ],
    "known": "id",
-   "id": "puma-bubblebum",
+   "id": "puma-bubblegum-yellow",
    "items": [
     {
      "supplier": "diavolo",
@@ -101208,7 +101129,7 @@
     "https://www.barney.dk/products/rainforrest-chilli"
    ],
    "known": "id",
-   "id": "rainforrest",
+   "id": "rainforest",
    "items": [
     {
      "supplier": "bjarnes",
@@ -103128,7 +103049,7 @@
     "https://www.gorolchilli.cz/eshop/rocoto-de-la-selva-oaxapampa"
    ],
    "known": "id",
-   "id": "rocoto-de-la-selva-oaxapampa",
+   "id": "rocoto-de-la-selva-oxapampa",
    "items": [
     {
      "supplier": "gorol",
@@ -103668,38 +103589,6 @@
    ]
   },
   {
-   "key": "rocto montufar",
-   "suppliers": [
-    "chilibaron"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Rocto Montufar Chilisamen"
-   ],
-   "forms": [],
-   "species": "pubescens",
-   "shuSamples": [],
-   "urls": [
-    "https://chilibaron.ch/produkt/rocto-montufar-chilisamen/"
-   ],
-   "known": "id",
-   "id": "rocto-montufar",
-   "items": [
-    {
-     "supplier": "chilibaron",
-     "name": "Rocto Montufar Chilisamen",
-     "url": "https://chilibaron.ch/produkt/rocto-montufar-chilisamen/",
-     "price": "4.90 CHF",
-     "species": "pubescens",
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
    "key": "rogers giant orange habanero",
    "suppliers": [
     "gorol"
@@ -103842,7 +103731,7 @@
     "https://www.barney.dk/products/romanian-giallo-chilli"
    ],
    "known": "id",
-   "id": "romanian",
+   "id": "romanian-giallo",
    "items": [
     {
      "supplier": "bjarnes",
@@ -104394,7 +104283,7 @@
     "https://www.reddragonseeds.co.uk/shop/saraga-giant-chocolate/"
    ],
    "known": "id",
-   "id": "saraga",
+   "id": "saraga-giant-chocolate",
    "items": [
     {
      "supplier": "reddragon",
@@ -105192,7 +105081,7 @@
     "https://chilibaron.ch/produkt/serpent-noire-chilisamen/"
    ],
    "known": "id",
-   "id": "serpent-noire",
+   "id": "serpent-noir",
    "items": [
     {
      "supplier": "chilibaron",
@@ -105202,40 +105091,6 @@
      "species": "annuum",
      "shuText": null,
      "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
-   "key": "serpia serpent",
-   "suppliers": [
-    "chililovers"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Serpia Serpent"
-   ],
-   "forms": [],
-   "species": "chinense",
-   "shuSamples": [
-    "1 000 000–1 300 000 SHU"
-   ],
-   "urls": [
-    "https://chililovers.nu/produkt/serpia-serpent/"
-   ],
-   "known": "id",
-   "id": "serpia-serpent",
-   "items": [
-    {
-     "supplier": "chililovers",
-     "name": "Serpia Serpent",
-     "url": "https://chililovers.nu/produkt/serpia-serpent/",
-     "price": "44.00 SEK",
-     "species": "chinense",
-     "shuText": "1 000 000–1 300 000 SHU",
-     "stabilityHint": "stable",
      "generation": null,
      "form": null
     }
@@ -105654,7 +105509,7 @@
     "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/siling-labujo-chilli-seeds/"
    ],
    "known": "id",
-   "id": "siling-labujo",
+   "id": "siling-labuyo",
    "items": [
     {
      "supplier": "pepperworld",
@@ -105756,7 +105611,7 @@
     "https://www.barney.dk/products/snack-peber-snacking-red-c-annuum"
    ],
    "known": "id",
-   "id": "snack-peber-snacking",
+   "id": "snacking-red",
    "items": [
     {
      "supplier": "bjarnes",
@@ -105790,7 +105645,7 @@
     "https://www.barney.dk/products/soed-peber-ora-long-c-annuum"
    ],
    "known": "id",
-   "id": "sod-peber-ora",
+   "id": "ora-long",
    "items": [
     {
      "supplier": "bjarnes",
@@ -105895,51 +105750,6 @@
      "name": "Soul Squeeze Chilli Seeds",
      "url": "https://www.reddragonseeds.co.uk/shop/soul-squeeze-chilli-seeds/",
      "price": "4.99 GBP",
-     "species": null,
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
-   "key": "spaanse",
-   "suppliers": [
-    "peperhof"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Spaanse peper",
-    "Spaanse Peper"
-   ],
-   "forms": [],
-   "species": null,
-   "shuSamples": [],
-   "urls": [
-    "https://peperhof.be/product/zeezout-spaanse-peper/",
-    "https://peperhof.be/product/zaden-spaanse-peper/"
-   ],
-   "known": "id",
-   "id": "spaanse",
-   "items": [
-    {
-     "supplier": "peperhof",
-     "name": "Spaanse peper",
-     "url": "https://peperhof.be/product/zeezout-spaanse-peper/",
-     "price": "6.00 EUR",
-     "species": null,
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    },
-    {
-     "supplier": "peperhof",
-     "name": "Spaanse Peper",
-     "url": "https://peperhof.be/product/zaden-spaanse-peper/",
-     "price": "3.50 EUR",
      "species": null,
      "shuText": null,
      "stabilityHint": null,
@@ -106737,38 +106547,6 @@
    ]
   },
   {
-   "key": "sweet julie sod snack peber",
-   "suppliers": [
-    "bjarnes"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Sweet Julie C.Annuum - Sød snack Peber."
-   ],
-   "forms": [],
-   "species": "annuum",
-   "shuSamples": [],
-   "urls": [
-    "https://www.barney.dk/products/sweet-julie-c-annuum-soed-snack-peber"
-   ],
-   "known": "id",
-   "id": "sweet-julie-sod-snack-peber",
-   "items": [
-    {
-     "supplier": "bjarnes",
-     "name": "Sweet Julie C.Annuum - Sød snack Peber.",
-     "url": "https://www.barney.dk/products/sweet-julie-c-annuum-soed-snack-peber",
-     "price": "25.00",
-     "species": "annuum",
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
    "key": "sweet lipstick",
    "suppliers": [
     "reddragon"
@@ -106849,7 +106627,7 @@
     "https://www.barney.dk/products/pimientos-c-annuum"
    ],
    "known": "id",
-   "id": "sweet-pimientos",
+   "id": "piquillo",
    "items": [
     {
      "supplier": "bjarnes",
@@ -106859,38 +106637,6 @@
      "species": "annuum",
      "shuText": null,
      "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
-   "key": "sweet spanish",
-   "suppliers": [
-    "sowdiverse"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Sweet Spanish Pepper Organic"
-   ],
-   "forms": [],
-   "species": "annuum",
-   "shuSamples": [],
-   "urls": [
-    "https://sowdiverse.ie/products/sweet-spanish-pepper"
-   ],
-   "known": "id",
-   "id": "sweet-spanish",
-   "items": [
-    {
-     "supplier": "sowdiverse",
-     "name": "Sweet Spanish Pepper Organic",
-     "url": "https://sowdiverse.ie/products/sweet-spanish-pepper",
-     "price": "3.00",
-     "species": "annuum",
-     "shuText": null,
-     "stabilityHint": "landrace",
      "generation": null,
      "form": null
     }
@@ -106913,7 +106659,7 @@
     "https://www.reddragonseeds.co.uk/shop/sweet-spiralus-spiral-chilli-seeds/"
    ],
    "known": "id",
-   "id": "sweet-spiralus-spiral",
+   "id": "sweet-spiralus",
    "items": [
     {
      "supplier": "reddragon",
@@ -107009,7 +106755,7 @@
     "https://www.barney.dk/products/szechuan-girl-chilli-f1hybrid"
    ],
    "known": "id",
-   "id": "szechuan-girl-f1-hybrid",
+   "id": "szechuan-girl-f1",
    "items": [
     {
      "supplier": "bjarnes",
@@ -107219,38 +106965,6 @@
    ]
   },
   {
-   "key": "tangarine tiger",
-   "suppliers": [
-    "reddragon"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Tangarine Tiger Chilli Seeds"
-   ],
-   "forms": [],
-   "species": null,
-   "shuSamples": [],
-   "urls": [
-    "https://www.reddragonseeds.co.uk/shop/tangarine-tiger-chilli-seeds/"
-   ],
-   "known": "id",
-   "id": "tangarine-tiger",
-   "items": [
-    {
-     "supplier": "reddragon",
-     "name": "Tangarine Tiger Chilli Seeds",
-     "url": "https://www.reddragonseeds.co.uk/shop/tangarine-tiger-chilli-seeds/",
-     "price": "4.99 GBP",
-     "species": null,
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
    "key": "targu mures",
    "suppliers": [
     "chilibaron"
@@ -107301,7 +107015,7 @@
     "https://www.barney.dk/products/tasmanian-black-chilli"
    ],
    "known": "id",
-   "id": "tasmanian",
+   "id": "tasmanian-black",
    "items": [
     {
      "supplier": "bjarnes",
@@ -107333,7 +107047,7 @@
     "https://www.barney.dk/products/tasmanian-red-habanero"
    ],
    "known": "form",
-   "id": "tasmanian",
+   "id": "tasmanian-black",
    "items": [
     {
      "supplier": "bjarnes",
@@ -107735,7 +107449,7 @@
     "https://www.reddragonseeds.co.uk/shop/tesque-pueblo-chilli-seeds/"
    ],
    "known": "id",
-   "id": "tesque-pueblo",
+   "id": "tesuque-pueblo",
    "items": [
     {
      "supplier": "reddragon",
@@ -108195,7 +107909,7 @@
     "https://www.barney.dk/products/thai-chilli-tianjin-c-annuum"
    ],
    "known": "id",
-   "id": "thai-tianjin",
+   "id": "tianjin",
    "items": [
     {
      "supplier": "bjarnes",
@@ -108569,38 +108283,6 @@
    ]
   },
   {
-   "key": "tomaatpaprika",
-   "suppliers": [
-    "kweek"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Tomaatpaprika"
-   ],
-   "forms": [],
-   "species": null,
-   "shuSamples": [],
-   "urls": [
-    "https://kwekerijkweek.be/products/paprika-tomaatpaprika-zaden"
-   ],
-   "known": "id",
-   "id": "tomaatpaprika",
-   "items": [
-    {
-     "supplier": "kweek",
-     "name": "Tomaatpaprika",
-     "url": "https://kwekerijkweek.be/products/paprika-tomaatpaprika-zaden",
-     "price": "3.50",
-     "species": null,
-     "shuText": null,
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
    "key": "tomato",
    "suppliers": [
     "diavolo"
@@ -108685,7 +108367,7 @@
     "https://chilibaron.ch/produkt/topedo-rosso-chilisamen-2/"
    ],
    "known": "id",
-   "id": "topedo",
+   "id": "topepo-rosso",
    "items": [
     {
      "supplier": "chilibaron",
@@ -110091,7 +109773,7 @@
     "https://www.barney.dk/products/venezuelan-purple-c-annuum"
    ],
    "known": "id",
-   "id": "venezuelan",
+   "id": "venezuelan-purple",
    "items": [
     {
      "supplier": "bjarnes",
@@ -110123,7 +109805,7 @@
     "https://www.barney.dk/products/venus-von-willendorff-chilli"
    ],
    "known": "id",
-   "id": "venus-von-willendorff",
+   "id": "venus-von-willendorf",
    "items": [
     {
      "supplier": "bjarnes",
@@ -111306,7 +110988,7 @@
     "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/yalova-charlestone-chili-seeds/"
    ],
    "known": "id",
-   "id": "yalova-charlestone",
+   "id": "yalova-carliston",
    "items": [
     {
      "supplier": "pepperworld",
@@ -111316,72 +110998,6 @@
      "species": null,
      "shuText": null,
      "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
-   "key": "yatsu",
-   "suppliers": [
-    "diavolo"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Semi di Yatsu"
-   ],
-   "forms": [],
-   "species": "annuum",
-   "shuSamples": [
-    "70.000 SHU"
-   ],
-   "urls": [
-    "https://diavolopiccante.it/semi-peperoncino/1028-semi-di-yatsu.html"
-   ],
-   "known": "id",
-   "id": "yatsu",
-   "items": [
-    {
-     "supplier": "diavolo",
-     "name": "Semi di Yatsu",
-     "url": "https://diavolopiccante.it/semi-peperoncino/1028-semi-di-yatsu.html",
-     "price": "0,00 €",
-     "species": "annuum",
-     "shuText": "70.000 SHU",
-     "stabilityHint": null,
-     "generation": null,
-     "form": null
-    }
-   ]
-  },
-  {
-   "key": "yatsufusa japanese irish grown",
-   "suppliers": [
-    "sowdiverse"
-   ],
-   "supplierCount": 1,
-   "priority": 3,
-   "names": [
-    "Yatsufusa Japanese Chilli Pepper Irish grown"
-   ],
-   "forms": [],
-   "species": "annuum",
-   "shuSamples": [],
-   "urls": [
-    "https://sowdiverse.ie/products/japanese-yatsufusa-hot-pepper"
-   ],
-   "known": "id",
-   "id": "yatsufusa-japanese-irish-grown",
-   "items": [
-    {
-     "supplier": "sowdiverse",
-     "name": "Yatsufusa Japanese Chilli Pepper Irish grown",
-     "url": "https://sowdiverse.ie/products/japanese-yatsufusa-hot-pepper",
-     "price": "3.00",
-     "species": "annuum",
-     "shuText": null,
-     "stabilityHint": "landrace",
      "generation": null,
      "form": null
     }

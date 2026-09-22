@@ -225,11 +225,20 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    et **169 doublons fusionnés** (étape 4, `tmp/merge-dups.py` : contenu reporté dans une section
    « Fusionné depuis `…` » de la lignée canonique, alias dans `variety-ids.json`, clé dans MERGE,
    dossier supprimé, en-têtes recalculés sur les lignées régénérées) — 1 801 → 1 572 identifiants,
-   lignées 2 447 → 2 214, `check-variety-ids` vert. **Restent à décider (pas fusionnés) :** sweet-pimientos
-   (→ piquillo, sans dossier), mexibell (auto-référence), navaho / navajo-l-heritage-authentique-du-sud
-   (choisir un slug `navajo`), le groupe elephant-ear / elephants-ear / elephants-ear-red-038 →
-   elefantore-peber-slonovo-uvo (à renommer `slonovo-uvo` d'abord) ; 7-pot-gigantic-congo-sr fusionné
-   dans 7-pot-congo-sr-gigantic (2 producteurs, spécialité).
+   lignées 2 447 → 2 214, `check-variety-ids` vert. **Décisions prises le 2026-09-22 (le propriétaire ne connaît pas les noms, à l'agent de trancher) :**
+   `navaho` → `navajo` (l'autre fiche Inferno fusionnée), `elefantore-peber-slonovo-uvo` → `slonovo-uvo`
+   (elephant-ear, elephants-ear, elephants-ear-red-038 fusionnés ; `elefant` reste : piment liégé
+   distinct), `sweet-pimientos` → `piquillo`, `yatsu` + `yatsufusa-japanese-irish-grown` → `yatsufusa`,
+   pj-ice → pimenta-jolokia-ice, pulla → puya, 7-pot-gigantic-congo-sr → 7-pot-congo-sr-gigantic,
+   serpia-serpent / sweet-julie-sod-snack-peber / tangarine-tiger / rocto-montufar fusionnés dans les
+   canoniques existantes ; 39 slugs renommés (graphie ou préfixe vendeur : pinocchios-nose,
+   pinot-noir-f1, puerto-rican-yellow, tesuque-pueblo, tianjin, siling-labuyo, topepo-rosso,
+   serpent-noir, rainforest, pickersgills-orange, pimiento-choricero, peach-x, royal-black, sangria,
+   loran, ora-long, snacking-red, thor-f1, redskin-f1, corno-di-capra, friariello-di-nocera,
+   sativa-rosso…, ancien slug en alias) ; 5 génériques sans cultivar exclus (poivron chocolat,
+   Bell Pepper Red Sativa, Spaanse peper, Sweet Spanish, Tomaatpaprika ; raison `genericNoCultivar`) ;
+   aji-rainforest / rainforest déclarés jumeaux acceptés (baccatum ≠ chinense). Bilan :
+   1 555 identifiants, `check-variety-ids` vert.
    - *Doublons et faux identifiants* — méthode et liste d'origine (règle MERGE + alias + suppression du
      dossier) dans les messages de commit « Rares, lot 20 » à « lot 46 » et, pour chaque fusion, dans
      la section « Fusionné depuis » de la canonique ; les plus nombreux : préfixes de Bjarne's

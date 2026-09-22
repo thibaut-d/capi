@@ -1,6 +1,6 @@
 # Sources — pimenta-jolokia-ice
 
-**Pimenta Jolokia Ice** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Pimenta Jolokia Ice** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Pimenta Jolokia Ice (PJ Ice)** = `pj-ice` : *C. chinense* superhot (~1 000 000 SHU d'après Svenskafrön), vendu sans description par Red Dragon (attribut « Purple ») ; « Pimenta Jolokia » désigne les croisements Pimenta de Neyde × Bhut Jolokia (cf. `pimenta-black-bhut`), « Ice » = phénotype clair ; obtenteur non documenté. **À fusionner avec `pj-ice`.**
@@ -14,6 +14,9 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
   · Droits : **inspiration seule (© Svenskafrön)**
   · Pages : « Identité », « Force »
   · Ce qu'on y prend : « PJ ICE kommer från arten Capsicum chinense och är en superhet chilipeppar sort. med sina 1.000.000 scoville » — même lignée que `pj-ice`.
+
+## Fusionné depuis `pj-ice` (2026-09-22)
+Ce que disait la fiche `pj-ice` : **PJ Ice** = **Pimenta Jolokia Ice** (`pimenta-jolokia-ice`, Red Dragon) : *C. chinense* superhot « ~1 000 000 SHU » (Svenskafrön, cultivé en Suède), famille Pimenta de Neyde × Bhut Jolokia ; obtenteur non documenté. **À fusionner** (l'une des deux fiches).
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Pimenta Jolokia Ice Chilli Seeds](https://www.reddragonseeds.co.uk/shop/pimenta-jolokia-ice-chilli-seeds/) — Red Dragon Seeds, Royaume-Uni, fiche semence
