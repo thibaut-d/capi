@@ -36,7 +36,8 @@ const blocks = pageBlockViews(page.body, lang, T);
 
 const paths = (await getCollection('paths')).map((entry) => entry.data);
 const pages = (await getCollection('pages')).map((entry) => entry.data);
-const neighbours = pathNeighbours(page.id, paths);
+// Les voisines sont filtrées sur leur statut : « Suivant » n'ouvre jamais un badge « Bientôt ».
+const neighbours = pathNeighbours(page.id, paths, pages);
 const titleOf = (id: string) => { const found = pages.find((x) => x.id === id); return found ? p(found.title) : id; };
 // Libellés composés dans le script, jamais un bout de phrase écrit dans le gabarit (AGENTS.md § 7).
 const backLabel = neighbours ? `${T('backToPath')} : ${p(neighbours.path.title)}` : '';

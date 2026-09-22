@@ -49,7 +49,9 @@ const loneItems = orphanPages(pages, paths).map((page) => ({
 
   {loneItems.length > 0 && (
     <section class="section">
-      <BrushBanner tone="red">{T('otherPages')}</BrushBanner>
+      {/* Ton vert comme les parcours : ce sont des pages à lire, pas un avertissement (le rouge
+          est le ton « à éviter » de la charte). */}
+      <BrushBanner tone="green">{T('otherPages')}</BrushBanner>
       <Card><LinkList items={loneItems} /></Card>
     </section>
   )}

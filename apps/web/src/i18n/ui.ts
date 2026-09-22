@@ -9,7 +9,7 @@ export const ui = {
     siteName: 'Capi', varieties: 'Variétés', guide: 'Guide', app: 'Mon jardin', paths: 'Parcours',
     search: 'Recherche', searchPlaceholder: 'Chercher une variété ou une page',
     notFound: 'Page introuvable', backHome: "Retour à l'accueil", soon: 'Bientôt', loading: 'Chargement…',
-    catalogue: 'Catalogue', mainNav: 'Navigation principale',
+    catalogue: 'Catalogue', mainNav: 'Navigation principale', skipToContent: 'Aller au contenu',
 
     // — Guide : corps de page, parcours, pages hors parcours —
     doTitle: 'À faire', dontTitle: 'À éviter', seeAlso: 'À lire aussi',
@@ -129,7 +129,7 @@ export const ui = {
     siteName: 'Capi', varieties: 'Varieties', guide: 'Guide', app: 'My garden', paths: 'Paths',
     search: 'Search', searchPlaceholder: 'Search a variety or a page',
     notFound: 'Page not found', backHome: 'Back to home', soon: 'Coming soon', loading: 'Loading…',
-    catalogue: 'Catalogue', mainNav: 'Main navigation',
+    catalogue: 'Catalogue', mainNav: 'Main navigation', skipToContent: 'Skip to content',
 
     doTitle: 'Do', dontTitle: 'Avoid', seeAlso: 'Read next',
     otherPages: 'Pages outside a path', inThisPath: 'In this path',

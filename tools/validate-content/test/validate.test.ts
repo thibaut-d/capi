@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
-import type { Content, Page, Variety } from '@capi/content';
+import type { Content, ImageEntry, Page, Variety } from '@capi/content';
 import { pageSchema, varietySchema } from '@capi/content/schemas';
 import { loadContent, loadRefs, type Refs } from '@capi/content/node';
 import { baseLabel, computeTier, heatFromShu, validateContent } from '../src/validate';
@@ -11,47 +11,92 @@ const ok = { imageExists: () => true, refs };
 const warnings = (c: Content, o = ok) => validateContent(c, o).warnings.join('\n');
 const fixture = (name: string): Variety =>
   varietySchema.parse(JSON.parse(readFileSync(new URL(`fixtures/${name}.json`, import.meta.url), 'utf8')));
+
 /**
- * Le contenu de la tranche, dont on remplace les fiches par celles qu'une règle doit refuser.
- * Le glossaire part avec : ses `related` pointent les fiches réelles, qui ne sont plus là.
+ * La définition de la culture : le **vocabulaire** contre lequel les règles sont écrites (axes,
+ * liste fermée de chaque axe, heatScale, règle du niveau). On la lit dans `crops/chili.json` parce
+ * que c'est elle que plusieurs tests vérifient — les neuf paliers de force, par exemple — mais on
+ * n'en garde **qu'une** entrée : l'arrivée d'une seconde culture ne doit rien changer ici.
  */
-const withVarieties = (...varieties: Variety[]): Content => ({ ...loadContent(), varieties, glossary: [] });
+const chili = () => loadContent().crops.find((x) => x.id === 'chili')!;
+/** La fiche de référence : c'est elle que les tests de notes comparent aux fichiers de scores. */
+const reaperCard = () => loadContent().varieties.find((v) => v.id === 'carolina-reaper')!;
+
+/** Un manifeste qui couvre exactement les images déclarées par les fiches données, et rien d'autre. */
+const manifestFor = (varieties: Variety[]): ImageEntry[] => {
+  const paths = new Set<string>();
+  for (const v of varieties) {
+    for (const p of Object.values(v.images ?? {})) if (p) paths.add(p);
+    for (const f of v.forms) if (f.image) paths.add(f.image);
+  }
+  // Une URL source distincte par chemin : sans cela, toutes les images passeraient pour la même photo.
+  return [...paths].map((path) => ({
+    path, alt: { fr: 'Photo d’essai' }, license: 'CC0' as const, author: 'Essai',
+    sourceUrl: `https://exemple.org/${path}`, width: 100, height: 100,
+  }));
+};
+
+/**
+ * Un `Content` **auto-cohérent**, bâti des seules pièces qu'on lui donne : tout ce qu'on ne fournit
+ * pas est vide, rien n'est emprunté au contenu réel. C'est la règle qui protège ces tests du
+ * contenu : ajouter un fichier dans `packages/content/` ne doit **jamais** faire rougir `pnpm test`
+ * alors que `pnpm validate:content` est vert (revue de M1). Le contenu réel n'est validé que là où
+ * c'est le sujet du test, par un `loadContent()` explicite.
+ */
+const content = (parts: Partial<Content> = {}): Content => {
+  const varieties = parts.varieties ?? [];
+  return {
+    crops: parts.crops ?? [chili()],
+    varieties,
+    pages: parts.pages ?? [],
+    paths: parts.paths ?? [],
+    glossary: parts.glossary ?? [],
+    setups: parts.setups ?? [],
+    images: parts.images ?? manifestFor(varieties),
+  };
+};
+const withVarieties = (...varieties: Variety[]): Content => content({ varieties });
+const withPages = (...pages: Page[]): Content => content({ pages });
 /** Retire une clé d'un objet (les fiches de test sont des fiches valides amputées d'un champ). */
 const without = <T extends object>(o: T, key: keyof T): T => { const copy = { ...o }; delete copy[key]; return copy; };
 const errors = (c: Content, o = ok) => validateContent(c, o).errors.join('\n');
 
 describe('validateContent', () => {
-  it('accepte le contenu de la tranche et les fixtures', () => {
+  it('accepte le contenu réel du dépôt, et les fixtures', () => {
+    // La seule assertion de ce fichier qui porte sur `packages/content/` : c'est la porte
+    // `pnpm validate:content` elle-même. Elle doit rester vraie quel que soit le volume.
     expect(validateContent(loadContent(), ok).errors).toEqual([]);
     expect(errors(withVarieties(fixture('variety-specialty'), fixture('variety-info-only')))).toBe('');
   });
   it('signale une page de parcours inexistante', () => {
-    const c = loadContent();
-    const broken = { ...c, paths: [{ ...c.paths[0]!, pages: ['page-qui-n-existe-pas'] }] };
-    expect(errors(broken)).toMatch(/commencer.*page-qui-n-existe-pas/);
+    const c = content({ paths: [{ id: 'essai-parcours', title: { fr: 'Essai' }, intro: { fr: 'Essai.' }, kind: 'curated', pages: ['page-qui-n-existe-pas'] }] });
+    expect(errors(c)).toMatch(/essai-parcours.*page-qui-n-existe-pas/);
   });
   it('signale une image sans entrée de manifeste, sans fichier ou sans auteur', () => {
-    const c = loadContent();
-    expect(errors({ ...c, images: [] })).toMatch(/carolina-reaper\/hero\.webp.*manifeste/);
-    expect(errors(c, { ...ok, imageExists: () => false })).toMatch(/fichier/);
-    expect(errors({ ...c, images: [{ ...c.images[0]!, author: '  ' }, ...c.images.slice(1)] })).toMatch(/sans auteur/);
+    const v = fixture('variety-specialty');
+    const c = withVarieties(v);
+    const first = c.images[0]!;
+    expect(errors({ ...c, images: [] })).toMatch(new RegExp(`${first.path.replace('.', '\\.')}.*manifeste`));
+    expect(errors(c, { ...ok, imageExists: () => false })).toMatch(/sans fichier/);
+    expect(errors({ ...c, images: [{ ...first, author: '  ' }, ...c.images.slice(1)] })).toMatch(/sans auteur/);
   });
   it('signale deux entrées de manifeste pour le même chemin', () => {
-    const c = loadContent();
-    expect(errors({ ...c, images: [...c.images, { ...c.images[0]! }] })).toMatch(new RegExp(`${c.images[0]!.path}.*double`));
+    const c = withVarieties(fixture('variety-specialty'));
+    expect(errors({ ...c, images: [...c.images, { ...c.images[0]! }] })).toMatch(new RegExp(`${c.images[0]!.path.replace('.', '\\.')}.*double`));
   });
   it('signale un selectedAt.breederId absent de refs/breeders-geography.json en avertissement', () => {
-    const c = loadContent();
-    const v = c.varieties.find((x) => x.identity.selectedAt?.breederId !== undefined)!;
-    expect(validateContent(c, ok).warnings.some((w) => w.includes('breederId'))).toBe(false);   // puckerbutt existe
+    const v = reaperCard();
+    expect(v.identity.selectedAt?.breederId).toBeDefined();
+    expect(warnings(withVarieties(v))).not.toMatch(/breederId/);   // puckerbutt existe au référentiel
     const broken = withVarieties({ ...v, identity: { ...v.identity, selectedAt: { ...v.identity.selectedAt!, breederId: 'obtenteur-inconnu' } } });
     const r = validateContent(broken, ok);
     expect(r.warnings.join('\n')).toMatch(new RegExp(`${v.id} : selectedAt.breederId obtenteur-inconnu`));
     expect(r.errors).toEqual([]);
   });
   it('signale un related vers une fiche absente en avertissement, pas en erreur', () => {
-    const r = validateContent(loadContent(), ok);
-    expect(r.warnings.some((w) => w.includes('related'))).toBe(true);   // 7-pot-primo n'a pas de fiche dans la tranche
+    const v = { ...fixture('variety-specialty'), related: ['fiche-sans-fiche', 'autre-sans-fiche'] };
+    const r = validateContent(withVarieties(v), ok);
+    expect(r.warnings.join('\n')).toMatch(/related fiche-sans-fiche sans fiche \(accepté tant que le catalogue est incomplet\)/);
     expect(r.errors).toEqual([]);
   });
 
@@ -219,26 +264,24 @@ describe('validateContent', () => {
     expect(errors(withVarieties(v))).toMatch(/forme « Jaune ».*semencier-fantome absent/);
   });
   it('un classement sur un trait que personne ne porte ne fait pas échouer la validation', () => {
-    const c = loadContent();
-    const crop = c.crops.find((x) => x.id === 'chili')!;
+    const crop = chili();
     expect(crop.rankings.some((r) => r.id === 'mostDecorative')).toBe(true);
-    // Aucune fiche du catalogue ne porte plant.decorative (note jamais dérivée) : ni erreur ni avertissement.
-    expect(c.varieties.every((v) => v.plant?.decorative === undefined)).toBe(true);
-    const r = validateContent(c, ok);
+    // La fiche ne porte pas plant.decorative (note jamais dérivée) : ni erreur ni avertissement.
+    const v = fixture('variety-specialty');
+    expect(v.plant?.decorative).toBeUndefined();
+    const r = validateContent(withVarieties(v), ok);
     expect(r.errors).toEqual([]);
     expect(r.warnings.join('\n')).not.toMatch(/decorative|mostDecorative/);
   });
   it('refuse une culture dont les énumérations diffèrent du code', () => {
-    const c = loadContent();
-    const crop = c.crops[0]!;
-    const broken = { ...c, crops: [{ ...crop, enums: { ...crop.enums!, shapeTag: ['round'] as never } }] };
-    expect(errors(broken)).toMatch(/enums.shapeTag diffère/);
+    const crop = chili();
+    expect(errors(content({ crops: [{ ...crop, enums: { ...crop.enums!, shapeTag: ['round'] as never } }] }))).toMatch(/enums.shapeTag diffère/);
   });
 
   // — Décision du 2026-09-22 : la liste fermée de l'axe « force » **est** celle de heatScale —
   describe('les neuf paliers de force', () => {
-    const crop = () => loadContent().crops.find((x) => x.id === 'chili')!;
-    const reaper = () => loadContent().varieties.find((v) => v.id === 'carolina-reaper')!;
+    const crop = chili;
+    const reaper = reaperCard;
     it('chacun des neuf paliers rend une fiche publiable', () => {
       const c = crop();
       expect(c.heatScale).toHaveLength(9);
@@ -253,10 +296,9 @@ describe('validateContent', () => {
       }
     });
     it('refuse une liste fermée de l’axe heat qui s’écarte de heatScale', () => {
-      const c = loadContent();
-      const chili = crop();
-      const axes = chili.axes.map((a) => (a.key === 'heat' ? { ...a, labels: a.labels.slice(0, 5) } : a));
-      expect(errors({ ...c, crops: [{ ...chili, axes }] })).toMatch(/liste fermée de l'axe heat.*diffère des paliers de heatScale/);
+      const c = crop();
+      const axes = c.axes.map((a) => (a.key === 'heat' ? { ...a, labels: a.labels.slice(0, 5) } : a));
+      expect(errors(content({ crops: [{ ...c, axes }] }))).toMatch(/liste fermée de l'axe heat.*diffère des paliers de heatScale/);
     });
     it('refuse un grade meilleur que D sur un chiffre vendeur, et signale une force absente', () => {
       const v = reaper();
@@ -271,7 +313,7 @@ describe('validateContent', () => {
   // — Décisions du 2026-09-22 : une fiche se publie sans ses cinq photos, et une photo peut servir
   //   deux fois — mais jamais en silence —
   describe('photos facultatives', () => {
-    const reaper = () => loadContent().varieties.find((v) => v.id === 'carolina-reaper')!;
+    const reaper = reaperCard;
     it('accepte une fiche sans aucune photo, avec un avertissement par emplacement', () => {
       const bare: Variety = { ...without(reaper(), 'images'), annotations: [] };
       expect(errors(withVarieties(bare))).toBe('');
@@ -281,17 +323,22 @@ describe('validateContent', () => {
       }
     });
     it('signale deux emplacements qui pointent le même fichier source', () => {
-      // La fiche de référence le fait déjà : héros, fruit, coupe et fleur sur un seul fichier Commons.
-      expect(warnings(loadContent())).toMatch(/emplacements hero, fruit, fruitCut, flower — même fichier source/);
+      const v: Variety = { ...reaper(), images: { hero: 'essai/a.webp', fruit: 'essai/b.webp', flower: 'essai/c.webp' }, annotations: [] };
+      // Deux chemins, un seul fichier d'origine : c'est le cas de la fiche de référence.
+      const shared = (path: string, sourceUrl: string): ImageEntry => ({ path, alt: { fr: 'x' }, license: 'CC0', author: 'Essai', sourceUrl, width: 10, height: 10 });
+      const images = [shared('essai/a.webp', 'https://exemple.org/un'), shared('essai/b.webp', 'https://exemple.org/un'), shared('essai/c.webp', 'https://exemple.org/deux')];
+      const w = warnings(content({ varieties: [v], images }));
+      expect(w).toMatch(/emplacements hero, fruit — même fichier source \(https:\/\/exemple.org\/un\) ; la fiche n'affichera l'image qu'une fois/);
+      expect(w).not.toMatch(/emplacements .*flower.* même fichier/);
     });
     it('refuse toujours une image déclarée sans manifeste, sans fichier ou sans auteur', () => {
       const v = { ...reaper(), images: { hero: 'carolina-reaper/inexistant.webp' }, annotations: [] };
-      expect(errors(withVarieties(v))).toMatch(/image hero carolina-reaper\/inexistant.webp sans entrée de manifeste/);
+      expect(errors(content({ varieties: [v], images: [] }))).toMatch(/image hero carolina-reaper\/inexistant.webp sans entrée de manifeste/);
     });
     it('signale un manifeste dont les dimensions ne sont pas celles du fichier', () => {
-      const c = loadContent();
+      const c = withVarieties(reaper());
       const size = () => ({ width: 10, height: 10 });
-      expect(validateContent(c, { ...ok, imageSize: size }).warnings.join('\n')).toMatch(/déclare \d+ × \d+ alors que le fichier fait 10 × 10/);
+      expect(validateContent(c, { ...ok, imageSize: size }).warnings.join('\n')).toMatch(/déclare 100 × 100 alors que le fichier fait 10 × 10/);
     });
   });
 
@@ -299,7 +346,6 @@ describe('validateContent', () => {
   describe('pages de guide', () => {
     const page = (body: unknown[], status = 'published'): Page =>
       pageSchema.parse({ id: 'essai', domain: '00-essai', title: { fr: 'Essai' }, level: 1, status, summary: { fr: 'Essai.' }, body });
-    const withPages = (...pages: Page[]): Content => ({ ...loadContent(), pages, paths: [] });
     it('accepte les six kind remplis', () => {
       const p = page([
         { kind: 'text', text: { fr: 'Un paragraphe.' } },
@@ -316,15 +362,36 @@ describe('validateContent', () => {
       expect(errors(withPages(page([], 'planned')))).toBe('');
     });
     it('refuse un related qui n’est ni page, ni fiche, ni terme', () => {
-      const p = { ...page([{ kind: 'text', text: { fr: 'x' } }]), related: ['carolina-reaper', 'scoville', 'fantome'] };
-      expect(errors(withPages(p))).toMatch(/related fantome introuvable — attendu l'id d'une page de guide, d'une fiche de variété ou d'un terme de glossaire/);
-      expect(errors(withPages({ ...p, related: ['carolina-reaper', 'scoville'] }))).toBe('');
+      const variety = fixture('variety-specialty');
+      const term = { id: 'essai-terme', term: { fr: 'Terme' }, definition: { fr: 'Une définition.' }, related: [] };
+      const body = [{ kind: 'text', text: { fr: 'x' } }];
+      const resolved = { ...page(body), related: [variety.id, term.id] };
+      const parts = { varieties: [variety], glossary: [term], images: manifestFor([variety]) };
+      expect(errors(content({ ...parts, pages: [resolved] }))).toBe('');
+      expect(errors(content({ ...parts, pages: [{ ...resolved, related: [variety.id, 'fantome'] }] })))
+        .toMatch(/related fantome introuvable — attendu l'id d'une page de guide, d'une fiche de variété ou d'un terme de glossaire/);
+    });
+    // Revue de M1 : un simple fichier de contenu ne doit jamais rendre `pnpm test` rouge alors que
+    // `pnpm validate:content` est vert. C'était le cas quand les helpers empruntaient les pages,
+    // le glossaire ou les images réels : une page avec `related` cassait onze tests.
+    it('une page avec related vers une fiche réelle ne casse ni la validation ni ces tests', () => {
+      const real = loadContent();
+      const target = real.varieties[0]!.id;
+      const added = pageSchema.parse({
+        id: 'zz-page-related', domain: '00-essai', title: { fr: 'Essai' }, level: 1, status: 'planned',
+        summary: { fr: 'Essai.' }, related: [target],
+      });
+      expect(validateContent({ ...real, pages: [...real.pages, added] }, ok).errors).toEqual([]);
+      // Et les helpers restent auto-cohérents : ils ne voient rien du contenu réel.
+      expect(withVarieties(fixture('variety-specialty')).pages).toEqual([]);
+      expect(withVarieties(fixture('variety-specialty')).glossary).toEqual([]);
+      expect(withPages(page([{ kind: 'text', text: { fr: 'x' } }])).varieties).toEqual([]);
     });
   });
 
   // — Le gate rattrape le rédacteur : liens internes, mois, couverture anglaise —
   describe('textes', () => {
-    const reaper = () => loadContent().varieties.find((v) => v.id === 'carolina-reaper')!;
+    const reaper = reaperCard;
     it('refuse un lien interne vers une page qui n’existe pas', () => {
       const v = { ...reaper(), closing: { fr: 'À lire : /fr/guide/page/page-fantome/' } };
       expect(errors(withVarieties(v))).toMatch(/lien interne cassé « \/fr\/guide\/page\/page-fantome » dans closing/);
@@ -340,17 +407,23 @@ describe('validateContent', () => {
       expect(warnings(withVarieties(cited))).not.toMatch(/ne nomme jamais un mois/);
     });
     it('compte la couverture anglaise sans faire échouer le gate', () => {
-      const { coverage, errors: e } = validateContent(loadContent(), ok);
-      expect(e).toEqual([]);
-      expect(coverage.texts).toBeGreaterThan(0);
-      expect(coverage.withoutEnglish).toBeLessThanOrEqual(coverage.texts);
-      expect(warnings(loadContent())).toMatch(/carolina-reaper : name sans anglais/);
+      const withEnglish = { ...fixture('variety-specialty'), id: 'avec-anglais', name: { fr: 'Avec', en: 'With' } };
+      const without = { ...fixture('variety-specialty'), id: 'sans-anglais', name: { fr: 'Sans' } };
+      const r = validateContent(withVarieties(withEnglish, without), ok);
+      expect(r.errors).toEqual([]);
+      expect(r.coverage.texts).toBeGreaterThan(0);
+      expect(r.coverage.withoutEnglish).toBeLessThanOrEqual(r.coverage.texts);
+      expect(r.warnings.join('\n')).toMatch(/sans-anglais : name sans anglais — la page anglaise servira le français/);
+      expect(r.warnings.join('\n')).not.toMatch(/avec-anglais : name sans anglais/);
     });
   });
 
   it('lit les dimensions réelles d’un WebP, et se tait sur un format inconnu', () => {
-    const file = readFileSync(new URL('../../../apps/web/public/images/varieties/carolina-reaper/hero.webp', import.meta.url));
-    expect(webpSize(file)).toEqual({ width: 1200, height: 759 });
+    // Comparé au manifeste plutôt qu'à des nombres écrits ici : le jour où une meilleure photo
+    // remplace celle-ci, le test suit le contenu au lieu de le contredire.
+    const entry = loadContent().images.find((i) => i.path.endsWith('hero.webp'))!;
+    const file = readFileSync(new URL(`../../../apps/web/public/images/varieties/${entry.path}`, import.meta.url));
+    expect(webpSize(file)).toEqual({ width: entry.width, height: entry.height });
     expect(webpSize(Buffer.from('pas une image du tout, mais assez longue'))).toBeUndefined();
   });
 });

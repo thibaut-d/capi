@@ -49,10 +49,31 @@ test('chaque image porte sa pastille CC cliquable', async ({ page }) => {
   const cc = page.getByRole('link', { name: /^Image : / });
   await expect(cc.first()).toHaveAttribute('href', /commons\.wikimedia\.org/);
   // Autant de pastilles que d'images rendues : la fiche n'affiche jamais une photo sans attribution.
-  // (Le manifeste de la Reaper fait pointer coupe et fleur sur le fichier du héros : ces
-  // emplacements ne sont pas rendus, voir `sameSource` dans la page.)
   expect(await cc.count()).toBe(await page.locator('.fiche__column img').count());
-  expect(await cc.count()).toBeGreaterThanOrEqual(3);
+  expect(await cc.count()).toBeGreaterThanOrEqual(1);
+});
+
+// Une photo, une fois. Le manifeste de la Reaper fait pointer héros, fruit, coupe et fleur sur un
+// seul fichier Commons : la colonne de lecture ne doit en montrer qu'une occurrence (`claim` dans
+// la page). Le nombre de photos suit le contenu — c'est leur unicité qui est la règle.
+test('une même photo n’est jamais rendue deux fois dans la colonne de lecture', async ({ page }) => {
+  await page.goto('/fr/varietes/carolina-reaper/');
+  const sources = await page.locator('.fiche__column img').evaluateAll((els) => els.map((el) => (el as HTMLImageElement).getAttribute('src') ?? ''));
+  expect(sources.length).toBeGreaterThanOrEqual(1);
+  expect(new Set(sources).size).toBe(sources.length);
+  // Les pastilles CC pointent chacune une page de fichier distincte : deux chemins qui citent la
+  // même source ne peuvent donc pas se glisser dans la page.
+  const credits = await page.locator('.fiche__column .figure__credit, .fiche__column .hero__credit').evaluateAll((els) => els.map((el) => el.getAttribute('href') ?? ''));
+  expect(new Set(credits).size).toBe(credits.length);
+});
+
+// Le lien d'évitement : la barre de navigation commune met cinq tabulations avant le contenu.
+test('le lien d’évitement saute la navigation commune', async ({ page }) => {
+  await page.goto('/fr/varietes/carolina-reaper/');
+  await page.keyboard.press('Tab');
+  const skip = page.getByRole('link', { name: 'Aller au contenu' });
+  await expect(skip).toBeFocused();
+  await expect(skip).toHaveAttribute('href', '#contenu');
 });
 
 // Ordinateur (design § 4.3) : sommaire collant à gauche, colonne de lecture inchangée au centre.

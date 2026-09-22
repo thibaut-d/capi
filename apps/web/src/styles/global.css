@@ -16,6 +16,9 @@ body {
   line-height: 1.5; max-width: 40rem; margin: 0 auto; padding: var(--space-md);
 }
 img { max-width: 100%; height: auto; display: block; border-radius: var(--radius-md); }
+/* Lien d'évitement : hors écran, il revient au premier coup de tabulation. */
+.skip-link { position: absolute; left: -9999px; top: 0; background: var(--color-surface); color: var(--color-ink); font-weight: 700; padding: var(--space-sm) var(--space-md); border-radius: var(--radius-sm); z-index: 10; }
+.skip-link:focus-visible { left: var(--space-md); outline: 3px solid var(--color-accent-sun); outline-offset: 2px; }
 /* Barre de navigation commune (Base.astro) : sobre, une ligne, au-dessus de toute page — aucune
    page du site n'est une impasse. Elle se replie sur plusieurs lignes au téléphone. */
 .site-nav { display: flex; flex-wrap: wrap; gap: var(--space-sm) var(--space-md); margin-bottom: var(--space-md); font-weight: 700; font-size: var(--font-size-sm); }
@@ -379,7 +382,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 /* Corps d'une page de guide : étapes numérotées (`stepFlow`) et encadré (`callout`) — deux rendus
    qu'on ne doit pas confondre avec une liste de points ou un paragraphe. */
-.numbered-steps { display: grid; counter-reset: step; margin: 0; padding: 0; list-style: none; }
+.numbered-steps { display: grid; margin: 0; padding: 0; list-style: none; }
 .numbered-steps__item { display: grid; grid-template-columns: 2.5rem 1fr; align-items: center; gap: var(--space-sm); padding: var(--space-sm) 0; font-size: var(--font-size-md); font-weight: 700; }
 .numbered-steps__item + .numbered-steps__item { border-top: 1px solid var(--color-rule); }
 .numbered-steps__number {

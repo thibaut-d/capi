@@ -13,9 +13,11 @@ test('le catalogue liste les variétés en cartes, la fiche introuvable en compa
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Variétés');
   expect(await page.locator(full).count()).toBeGreaterThanOrEqual(1);
 
-  const reaper = page.locator(full).filter({ hasText: 'Carolina Reaper' });
+  // Le titre exact, pas un `hasText` : le jour où « Carolina Reaper jaune » aura sa fiche, un
+  // filtre par texte en attraperait deux et le test deviendrait faux sans prévenir.
+  const reaper = page.locator(full).filter({ has: page.getByRole('heading', { name: 'Carolina Reaper', exact: true }) });
   await expect(reaper).toHaveCount(1);
-  await expect(reaper.getByRole('heading', { name: 'Carolina Reaper' })).toBeVisible();
+  await expect(reaper.getByRole('heading', { name: 'Carolina Reaper', exact: true })).toBeVisible();
   await expect(reaper.getByText('Courante')).toBeVisible();
   // Le goût et la force sont sur la carte ; le SHU, lui, reste dans la fiche (§ 3).
   await expect(reaper.getByRole('group', { name: /Goût/ })).toBeVisible();
@@ -63,7 +65,7 @@ test('l’accueil montre ses entrées et une carte de variété', async ({ page 
     await expect(page.locator('.entry-card').filter({ hasText: entry })).toHaveCount(1);
   }
   expect(await page.locator(full).count()).toBeGreaterThanOrEqual(1);
-  await expect(page.locator(full).filter({ hasText: 'Carolina Reaper' })).toHaveCount(1);
+  await expect(page.locator(full).filter({ has: page.getByRole('heading', { name: 'Carolina Reaper', exact: true }) })).toHaveCount(1);
   await page.locator('.entry-card').filter({ hasText: 'Catalogue' }).getByRole('link').click();
   await expect(page).toHaveURL(/\/fr\/varietes\/?$/);
 });

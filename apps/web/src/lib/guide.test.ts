@@ -24,15 +24,29 @@ describe('pages hors parcours', () => {
 
 describe('précédent / suivant dans un parcours', () => {
   const paths = [path('commencer', ['un', 'deux', 'trois'])] as Path[];
+  const all = ['un', 'deux', 'trois'].map((id) => page(id, 'published'));
   it('donne le parcours et les deux voisines', () => {
-    expect(pathNeighbours('deux', paths)).toMatchObject({ path: { id: 'commencer' }, previous: { id: 'un' }, next: { id: 'trois' } });
+    expect(pathNeighbours('deux', paths, all)).toMatchObject({ path: { id: 'commencer' }, previous: { id: 'un' }, next: { id: 'trois' } });
   });
   it('n’invente pas de voisine aux extrémités', () => {
-    expect(pathNeighbours('un', paths)?.previous).toBeUndefined();
-    expect(pathNeighbours('trois', paths)?.next).toBeUndefined();
+    expect(pathNeighbours('un', paths, all)?.previous).toBeUndefined();
+    expect(pathNeighbours('trois', paths, all)?.next).toBeUndefined();
   });
   it('rend undefined pour une page hors parcours', () => {
-    expect(pathNeighbours('seule', paths)).toBeUndefined();
+    expect(pathNeighbours('seule', paths, all)).toBeUndefined();
+  });
+  // Revue de M1 : « Suivant » menait à des pages « Bientôt ». Un lien de navigation doit ouvrir
+  // quelque chose à lire — sinon il n'existe pas.
+  it('saute les pages qui ne sont pas publiées', () => {
+    const mixed = [page('un', 'published'), page('deux', 'planned'), page('trois', 'draft'), page('quatre', 'published')];
+    const wide = [path('commencer', ['un', 'deux', 'trois', 'quatre'])] as Path[];
+    expect(pathNeighbours('un', wide, mixed)?.next).toEqual({ id: 'quatre' });
+    expect(pathNeighbours('quatre', wide, mixed)?.previous).toEqual({ id: 'un' });
+    // Aucune voisine publiée : le retour au parcours reste, les deux liens disparaissent.
+    const lonely = pathNeighbours('deux', wide, [page('un', 'planned'), page('deux', 'published'), page('trois', 'planned'), page('quatre', 'draft')]);
+    expect(lonely?.path.id).toBe('commencer');
+    expect(lonely?.previous).toBeUndefined();
+    expect(lonely?.next).toBeUndefined();
   });
 });
 

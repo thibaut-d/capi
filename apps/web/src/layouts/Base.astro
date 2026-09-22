@@ -50,10 +50,12 @@ const current = (href: string) => (href.replace(/\/+$/, '') === here ? 'page' : 
     <script>import '../pwa';</script>
   </head>
   <body class={wide ? 'is-wide' : undefined}>
+    {/* La barre commune met cinq tabulations avant le contenu : un lien d'évitement les saute. */}
+    <a class="skip-link" href="#contenu">{T('skipToContent')}</a>
     <nav class="site-nav" aria-label={T('mainNav')}>
       {links.map((l) => <a href={l.href} aria-current={current(l.href)}>{l.label}</a>)}
     </nav>
-    <main data-pagefind-body={indexable ? true : undefined}>
+    <main id="contenu" data-pagefind-body={indexable ? true : undefined}>
       <slot />
     </main>
   </body>

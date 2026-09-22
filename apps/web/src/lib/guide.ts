@@ -17,16 +17,28 @@ export function orphanPages<T extends Pick<Page, 'id' | 'status'>>(pages: T[], p
 
 export type Neighbours = { path: Pick<Path, 'id' | 'title'>; previous?: { id: string }; next?: { id: string } };
 /**
- * Le parcours d'une page et ses voisines, pour la navigation précédent / suivant. Une page citée
- * par deux parcours suit le premier (le validateur avertit de ce cas).
+ * Le parcours d'une page et ses voisines **publiées**, pour la navigation précédent / suivant. Une
+ * page citée par deux parcours suit le premier (le validateur avertit de ce cas).
+ *
+ * On saute les pages non publiées au lieu de s'arrêter à la première : « Suivant » doit ouvrir
+ * quelque chose à lire, jamais un badge « Bientôt » (même règle que la liste d'étapes du parcours,
+ * qui les grise). Un parcours dont aucune voisine n'est publiée ne rend que le retour au parcours.
  */
-export function pathNeighbours(pageId: string, paths: Path[]): Neighbours | undefined {
+export function pathNeighbours(pageId: string, paths: Path[], pages: Pick<Page, 'id' | 'status'>[] = []): Neighbours | undefined {
   const path = paths.find((p) => p.pages.includes(pageId));
   if (!path) return undefined;
+  const published = new Set(pages.filter(isPublished).map((p) => p.id));
   const i = path.pages.indexOf(pageId);
-  const at = (n: number) => { const id = path.pages[n]; return id === undefined ? undefined : { id }; };
-  const previous = at(i - 1);
-  const next = at(i + 1);
+  /** La première page publiée dans la direction donnée, ou rien. */
+  const towards = (step: -1 | 1) => {
+    for (let n = i + step; n >= 0 && n < path.pages.length; n += step) {
+      const id = path.pages[n];
+      if (id !== undefined && published.has(id)) return { id };
+    }
+    return undefined;
+  };
+  const previous = towards(-1);
+  const next = towards(1);
   return { path, ...(previous ? { previous } : {}), ...(next ? { next } : {}) };
 }
 

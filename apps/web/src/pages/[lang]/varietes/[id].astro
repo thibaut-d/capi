@@ -80,8 +80,29 @@ const titleAccent = words.length > 1 ? words[words.length - 1] : undefined;
 const subtitle = v.subtitle ? p(v.subtitle) : undefined;
 const species = v.chili?.species;
 const kicker = speciesKicker(species, T('speciesOther'));
-const heroImage = picture(v.images?.hero);
-const heroCredit = credit(v.images?.hero);
+/**
+ * Une photo n'est rendue **qu'une fois** dans la colonne de lecture, quel que soit le nombre
+ * d'emplacements qui la citent : presque aucune variété n'a cinq photos libres, et le manifeste de
+ * la Reaper fait pointer héros, fruit, coupe et fleur sur un seul fichier Commons. Deux chemins qui
+ * partagent leur `sourceUrl` sont la même photo ; sans URL source, le chemin fait foi.
+ *
+ * `claim` retient l'ordre d'affichage : le héros d'abord, puis les sections dans l'ordre de la
+ * page (la plante, le fruit, la coupe, la fleur). L'emplacement réapparaît de lui-même dès qu'une
+ * photo distincte entre au manifeste — c'est une dette de contenu, pas de rendu. La carte résumé du
+ * rail droit, elle, reprend volontairement le héros : c'est un rappel, masqué aux lecteurs d'écran.
+ */
+const claimed = new Set<string>();
+const claim = (path: string | null | undefined): string | undefined => {
+  if (!path) return undefined;
+  const key = entry(path)?.sourceUrl ?? path;
+  if (claimed.has(key)) return undefined;
+  claimed.add(key);
+  return path;
+};
+
+const heroPath = claim(v.images?.hero);
+const heroImage = picture(heroPath);
+const heroCredit = credit(heroPath);
 const heroAnnotation = v.annotations.find((a) => a.image === 'hero');
 // `accent` n'est plus saisi : il se dérive de fruit.color.tags[0] (§ 4.1) ; sans fruit, neutre.
 const accent = v.fruit ? accentFrom(v.fruit.color.tags) : 'neutral';
@@ -164,25 +185,17 @@ if (v.traits) {
   if (v.traits.potRecommendedL) stats.push({ icon: 'pot', label: T('potRecommended'), value: tilde('potRecommendedL', `${range(v.traits.potRecommendedL.range)} L`), note: est('potRecommendedL') ? T('estimated') : undefined });
 }
 
-// — La plante, le fruit, la fleur : images et leurs pastilles CC —
-/**
- * Deux emplacements qui citent la même URL source sont la **même photo** : le manifeste de la
- * Reaper fait pointer héros, fruit, coupe et fleur sur un seul fichier Commons. On ne montre jamais
- * deux fois la même image sur une fiche ; l'emplacement réapparaît dès qu'une photo distincte entre
- * au manifeste (dette de contenu, pas de rendu).
- */
-const sameSource = (a: string | null | undefined, b: string | null | undefined): boolean => {
-  const [x, y] = [a ? entry(a) : undefined, b ? entry(b) : undefined];
-  return !!x?.sourceUrl && x.sourceUrl === y?.sourceUrl;
-};
-const plantPicture = picture(v.images?.plant);
-const plantCredit = credit(v.images?.plant);
-const fruitSlots = [v.images?.fruit, ...(sameSource(v.images?.fruitCut, v.images?.fruit) ? [] : [v.images?.fruitCut])];
+// — La plante, le fruit, la fleur : images et leurs pastilles CC, dans l'ordre d'affichage —
+// `claim` (plus haut) écarte au passage toute photo déjà rendue : jamais deux fois la même.
+const plantPath = claim(v.images?.plant);
+const plantPicture = picture(plantPath);
+const plantCredit = credit(plantPath);
+const fruitSlots = [claim(v.images?.fruit), claim(v.images?.fruitCut)].filter((path) => path !== undefined);
 const fruitPictures = fruitSlots.map((path) => ({ image: picture(path), credit: credit(path) }));
-// Clôture : « fleur ou feuille » (design § 4, section 16), sauf si c'est déjà la photo du héros.
-const showFlower = !sameSource(v.images?.flower, v.images?.hero) && !sameSource(v.images?.flower, v.images?.fruit);
-const flowerPicture = showFlower ? picture(v.images?.flower) : undefined;
-const flowerCredit = showFlower ? credit(v.images?.flower) : undefined;
+// Clôture : « fleur ou feuille » (design § 4, section 16), sauf si c'est déjà une photo de la page.
+const flowerPath = claim(v.images?.flower);
+const flowerPicture = picture(flowerPath);
+const flowerCredit = credit(flowerPath);
 const colorSequence = v.fruit && v.fruit.color.sequence.length > 1 ? v.fruit.color.sequence.map((c) => T(COLOR_KEY[c])).join(' → ') : undefined;
 const fruitSizeRef = v.fruit ? scaleReference(crop.scaleReferences.fruitSizeCm, v.fruit.sizeCm.range[1]) : undefined;
 const burn = v.chili?.burn ? `${T(BURN_ONSET_KEY[v.chili.burn.onset])} • ${T(BURN_DURATION_KEY[v.chili.burn.duration])}` : undefined;
