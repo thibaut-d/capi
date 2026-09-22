@@ -1,7 +1,7 @@
 {
   "$schema": "seed-catalogues-exclusions/v1",
-  "updated": "2026-09-21",
-  "why": "Produits des flux vendeurs qui ne sont pas un sachet de graines d'une variété de Capsicum et que l'heuristique isChili du relevé a laissés passer (« Chilensk » = chilien en danois, catégories « chili » des boutiques qui vendent aussi sauces, matériel, livres, ateliers). Noms vendeurs exacts ; scripts/seed-catalogues-lineages.mjs les ignore avant tout regroupement. Revue à la main du 2026-09-21 : 160 lignées et dossiers retirés. Ajouter ici, jamais dans le script.",
+  "updated": "2026-09-22",
+  "why": "Produits des flux vendeurs qui ne sont pas un sachet de graines d'une variété de Capsicum et que l'heuristique isChili du relevé a laissés passer (« Chilensk » = chilien en danois, catégories « chili » des boutiques qui vendent aussi sauces, matériel, livres, ateliers). Noms vendeurs exacts ; scripts/seed-catalogues-lineages.mjs les ignore avant tout regroupement. Revue à la main du 2026-09-21 : 160 lignées et dossiers retirés. Ajouter ici, jamais dans le script. Revue du 2026-09-22 (fin de l'enrichissement des rares) : 60 identifiants retirés (sauces et condiments Bistruck / Chilli World, sels, engrais et lampes, casquettes et T-shirts « Be Chilli Head », packs et mélanges, vrac, page d'avertissement Pepper X, racine de boutique, chou kale) ; le champ « id » garde le slug retiré. Le sel « Spaanse peper » de Peperhof porte le même nom que son sachet de graines : non exclu par nom, à traiter par URL si le relevé le reprend.",
   "reasons": {
     "otherPlant": "autre plante que Capsicum (tomate, achillée, arbres chiliens, Tubocapsicum, Solanum pseudocapsicum…)",
     "notSeeds": "sauce, confiserie, épice, matériel, livre, atelier, abonnement, fruits frais au kilo, assortiment"
@@ -48,6 +48,11 @@
       "reason": "otherPlant"
     },
     {
+      "name": "Atami ATA Clean",
+      "reason": "notSeeds",
+      "id": "atami-ata-clean"
+    },
+    {
       "name": "Aubergine 'Nagasaki Long'",
       "reason": "otherPlant"
     },
@@ -58,6 +63,41 @@
     {
       "name": "BBQ Cibuláda",
       "reason": "notSeeds"
+    },
+    {
+      "name": "Best of Brazil •",
+      "reason": "notSeeds",
+      "id": "best-of-brazil"
+    },
+    {
+      "name": "Best of India •",
+      "reason": "notSeeds",
+      "id": "best-of-india"
+    },
+    {
+      "name": "Best of Peru •",
+      "reason": "notSeeds",
+      "id": "best-of-peru"
+    },
+    {
+      "name": "BIONOVA BN",
+      "reason": "notSeeds",
+      "id": "bionova-bn"
+    },
+    {
+      "name": "BIONOVA PK 13",
+      "reason": "notSeeds",
+      "id": "bionova-pk-13"
+    },
+    {
+      "name": "BIONOVA THE MISSING LINK",
+      "reason": "notSeeds",
+      "id": "bionova-the-missing-link"
+    },
+    {
+      "name": "BIONOVA VITASOL",
+      "reason": "notSeeds",
+      "id": "bionova-vitasol"
     },
     {
       "name": "Bladkål - Blue Curled Scotch",
@@ -118,6 +158,11 @@
     {
       "name": "Cajohns Trindidad Scorpion Moruga Puree",
       "reason": "notSeeds"
+    },
+    {
+      "name": "CAPSAICINIST",
+      "reason": "notSeeds",
+      "id": "capsaicinist"
     },
     {
       "name": "Chilensk Guave - Ugni Molinae",
@@ -260,15 +305,11 @@
       "reason": "notSeeds"
     },
     {
-      "name": "Chilisalt – Refill",
-      "reason": "notSeeds"
-    },
-    {
       "name": "Chilisalt Kvarn",
       "reason": "notSeeds"
     },
     {
-      "name": "Chilisåning - PDF",
+      "name": "Chilisalt – Refill",
       "reason": "notSeeds"
     },
     {
@@ -288,6 +329,10 @@
       "reason": "notSeeds"
     },
     {
+      "name": "Chilisåning - PDF",
+      "reason": "notSeeds"
+    },
+    {
       "name": "Chilli and Pepper Focus: 1 litre",
       "reason": "notSeeds"
     },
@@ -298,6 +343,11 @@
     {
       "name": "Chilli Bacon Jam 105g",
       "reason": "notSeeds"
+    },
+    {
+      "name": "Chilli balíček L",
+      "reason": "notSeeds",
+      "id": "balicek-l"
     },
     {
       "name": "Chilli Chocolate Club Subscription",
@@ -316,6 +366,21 @@
       "reason": "notSeeds"
     },
     {
+      "name": "CHILLI SKULL",
+      "reason": "notSeeds",
+      "id": "skull"
+    },
+    {
+      "name": "Chilli sůl ANAPURNA",
+      "reason": "notSeeds",
+      "id": "sul-anapurna"
+    },
+    {
+      "name": "Chilli sůl DRAKKAR",
+      "reason": "notSeeds",
+      "id": "sul-drakkar"
+    },
+    {
       "name": "Chilli Vodka",
       "reason": "notSeeds"
     },
@@ -326,6 +391,11 @@
     {
       "name": "Chipotle chili in Adobo - San Miguel",
       "reason": "notSeeds"
+    },
+    {
+      "name": "COSANOSTRA - Chilli omáčka",
+      "reason": "notSeeds",
+      "id": "cosanostra-omacka"
     },
     {
       "name": "Costoluto Florentino Tomato Seeds",
@@ -352,6 +422,16 @@
       "reason": "notSeeds"
     },
     {
+      "name": "Domácí hořčice",
+      "reason": "notSeeds",
+      "id": "domaci-horcice"
+    },
+    {
+      "name": "Dwarf Blue Curled Scotch Kale Seeds",
+      "reason": "otherPlant",
+      "id": "dwarf-blue-curled-scotch-kale"
+    },
+    {
       "name": "El Yucateco - Chile Chipotle 150 ml",
       "reason": "notSeeds"
     },
@@ -362,6 +442,11 @@
     {
       "name": "Empty Chili Tube 4ml",
       "reason": "notSeeds"
+    },
+    {
+      "name": "Eshop",
+      "reason": "notSeeds",
+      "id": "eshop"
     },
     {
       "name": "Etiquettes de jardin",
@@ -388,12 +473,22 @@
       "reason": "notSeeds"
     },
     {
+      "name": "FLAMENCO - Chilli omáčka",
+      "reason": "notSeeds",
+      "id": "flamenco-omacka"
+    },
+    {
       "name": "Forspiringstunnel Plastic",
       "reason": "notSeeds"
     },
     {
       "name": "Frøkenhat, Peppermint Stick",
       "reason": "otherPlant"
+    },
+    {
+      "name": "GENTLEMAN - Chilli omáčka",
+      "reason": "notSeeds",
+      "id": "gentleman-omacka"
     },
     {
       "name": "Gewürzmühle",
@@ -406,6 +501,26 @@
     {
       "name": "Gloriosa superba 'Rothschildiana' Flammende Klatre Lilje",
       "reason": "otherPlant"
+    },
+    {
+      "name": "GOROL SILVER HOT - chilli balíček",
+      "reason": "notSeeds",
+      "id": "gorol-silver-hot-balicek"
+    },
+    {
+      "name": "GOROL SILVER SWEET - chilli balíček",
+      "reason": "notSeeds",
+      "id": "gorol-silver-sweet-balicek"
+    },
+    {
+      "name": "GOROL WORLD GOLD - chilli balíček",
+      "reason": "notSeeds",
+      "id": "gorol-world-gold-balicek"
+    },
+    {
+      "name": "Green Chile Exclusive Seed Special 2017",
+      "reason": "notSeeds",
+      "id": "green-chile-exclusive-special-2017"
     },
     {
       "name": "Grenkrog/Støttekrog - 15 cm",
@@ -422,6 +537,11 @@
     {
       "name": "GT Green Future Organic Tomato Feed",
       "reason": "notSeeds"
+    },
+    {
+      "name": "GUNSLINGER - Chilli omáčka",
+      "reason": "notSeeds",
+      "id": "gunslinger-omacka"
     },
     {
       "name": "Heartbreaking Dawn's Reapercussion",
@@ -452,6 +572,16 @@
       "reason": "notSeeds"
     },
     {
+      "name": "Karamelizovaná cibule",
+      "reason": "notSeeds",
+      "id": "karamelizovana-cibule"
+    },
+    {
+      "name": "Kečup z červené řepy",
+      "reason": "notSeeds",
+      "id": "kecup-z-cervene-repy"
+    },
+    {
       "name": "Kronebolcher med mild chilismag 150g",
       "reason": "notSeeds"
     },
@@ -462,6 +592,56 @@
     {
       "name": "Krydderikværn m/BOC",
       "reason": "notSeeds"
+    },
+    {
+      "name": "Křenová hořčice",
+      "reason": "notSeeds",
+      "id": "krenova-horcice"
+    },
+    {
+      "name": "Kšiltovka chilli head - BEAT khaki",
+      "reason": "notSeeds",
+      "id": "ksiltovka-head-beat-khaki"
+    },
+    {
+      "name": "Kšiltovka chilli head - BEAT navy blue",
+      "reason": "notSeeds",
+      "id": "ksiltovka-head-beat-navy-blue"
+    },
+    {
+      "name": "Kšiltovka chilli head - BEAT white",
+      "reason": "notSeeds",
+      "id": "ksiltovka-head-beat"
+    },
+    {
+      "name": "Kšiltovka chilli head - BOLT gray",
+      "reason": "notSeeds",
+      "id": "ksiltovka-head-bolt-gray"
+    },
+    {
+      "name": "Kšiltovka chilli head - BRYCE gray",
+      "reason": "notSeeds",
+      "id": "ksiltovka-head-bryce-gray"
+    },
+    {
+      "name": "Kšiltovka chilli head - BRYCE khaki",
+      "reason": "notSeeds",
+      "id": "ksiltovka-head-bryce-khaki"
+    },
+    {
+      "name": "Kšiltovka chilli head - RETRO TRUCKER charcoal",
+      "reason": "notSeeds",
+      "id": "ksiltovka-head-retro-trucker-charcoal"
+    },
+    {
+      "name": "Kšiltovka chilli head - RETRO TRUCKER grey",
+      "reason": "notSeeds",
+      "id": "ksiltovka-head-retro-trucker-grey"
+    },
+    {
+      "name": "Kšiltovka chilli head - RETRO TRUCKER navy blue",
+      "reason": "notSeeds",
+      "id": "ksiltovka-head-retro-trucker-navy-blue"
     },
     {
       "name": "La Chinata hot røget paprika",
@@ -488,12 +668,27 @@
       "reason": "notSeeds"
     },
     {
+      "name": "Medová hořčice",
+      "reason": "notSeeds",
+      "id": "medova-horcice"
+    },
+    {
       "name": "Midtfyns Chili Tripel - Øl",
       "reason": "notSeeds"
     },
     {
+      "name": "Mini Bell Multi-Colour Sweet Pepper Seeds",
+      "reason": "notSeeds",
+      "id": "mini-bell-multi-colour"
+    },
+    {
       "name": "Mocha Crunch Chilli Chocolate",
       "reason": "notSeeds"
+    },
+    {
+      "name": "NATIONAL",
+      "reason": "notSeeds",
+      "id": "national"
     },
     {
       "name": "Nuevo Mundo - Chili hot, 50 g",
@@ -524,28 +719,68 @@
       "reason": "notSeeds"
     },
     {
-      "name": "Pâte de piment \"MAGMA\"",
-      "reason": "notSeeds"
+      "name": "Peber - Ornamentale In Miscuglio",
+      "reason": "notSeeds",
+      "id": "peber-ornamentale-in-miscuglio"
+    },
+    {
+      "name": "Pepper X Chilli Seeds – WARNING SEEDS ON EBAY ARE FAKE",
+      "reason": "notSeeds",
+      "id": "warning-on-ebay-are-fake"
     },
     {
       "name": "Peppermint Quinoa organic",
       "reason": "otherPlant"
     },
     {
+      "name": "PEW PEW TONTOLITOS",
+      "reason": "notSeeds",
+      "id": "pew-pew-tontolitos"
+    },
+    {
       "name": "Pick & Preserve | Hands-on Chilli Fermenting Workshop",
       "reason": "notSeeds"
+    },
+    {
+      "name": "PLAGRON VITA RACE 1L",
+      "reason": "notSeeds",
+      "id": "plagron-vita-race-1l"
     },
     {
       "name": "Pokalblomst, Chile-, Blue Bird",
       "reason": "otherPlant"
     },
     {
+      "name": "Pynte Peber - Capsicum annuum L.",
+      "reason": "notSeeds",
+      "id": "pynte-peber-l"
+    },
+    {
+      "name": "Pâte de piment \"MAGMA\"",
+      "reason": "notSeeds"
+    },
+    {
       "name": "Queen of Malinalco tomatillo Irish grown",
       "reason": "otherPlant"
     },
     {
+      "name": "Rainbow Blend Sweet Pepper Seed",
+      "reason": "notSeeds",
+      "id": "rainbow-blend"
+    },
+    {
+      "name": "Rajčatová chilli pasta",
+      "reason": "notSeeds",
+      "id": "rajcatova-pasta"
+    },
+    {
       "name": "Reukerwt 'Winston churchill'",
       "reason": "otherPlant"
+    },
+    {
+      "name": "Rocotopaketet",
+      "reason": "notSeeds",
+      "id": "rocotopaketet"
     },
     {
       "name": "Sacs de semis biodégradable",
@@ -572,12 +807,27 @@
       "reason": "otherPlant"
     },
     {
+      "name": "SHIVA - Chilli omáčka",
+      "reason": "notSeeds",
+      "id": "shiva-omacka"
+    },
+    {
+      "name": "SHOGUN CALMAG ( 5l )",
+      "reason": "notSeeds",
+      "id": "shogun-calmag-5l"
+    },
+    {
       "name": "Siciliansk Chili Tapenade 90 gr",
       "reason": "notSeeds"
     },
     {
       "name": "Skærebræt med Chili-motiv",
       "reason": "notSeeds"
+    },
+    {
+      "name": "Slanináda",
+      "reason": "notSeeds",
+      "id": "slaninada"
     },
     {
       "name": "Smagen af Chili - Lene Tvedegaard",
@@ -604,20 +854,23 @@
       "reason": "notSeeds"
     },
     {
+      "name": "SUPERthrive",
+      "reason": "notSeeds",
+      "id": "superthrive"
+    },
+    {
+      "name": "Thai Sweet Chili",
+      "reason": "notSeeds",
+      "id": "thai-sweet"
+    },
+    {
+      "name": "TIMBERMAN - Chilli omáčka",
+      "reason": "notSeeds",
+      "id": "timberman-omacka"
+    },
+    {
       "name": "Tomat - Sgt. Peppers",
       "reason": "otherPlant"
-    },
-    {
-      "name": "Tørremaskine Model Cube",
-      "reason": "notSeeds"
-    },
-    {
-      "name": "Tørremaskine Model Pro",
-      "reason": "notSeeds"
-    },
-    {
-      "name": "Tørremaskine Model Pro Deluxe",
-      "reason": "notSeeds"
     },
     {
       "name": "Tote Bag \"La Maison Du Piment\"",
@@ -636,7 +889,15 @@
       "reason": "notSeeds"
     },
     {
-      "name": "Überraschungspaket mit 4 Chilipflanzen",
+      "name": "Tørremaskine Model Cube",
+      "reason": "notSeeds"
+    },
+    {
+      "name": "Tørremaskine Model Pro",
+      "reason": "notSeeds"
+    },
+    {
+      "name": "Tørremaskine Model Pro Deluxe",
       "reason": "notSeeds"
     },
     {
@@ -644,12 +905,51 @@
       "reason": "notSeeds"
     },
     {
+      "name": "VENUS - Chilli omáčka",
+      "reason": "notSeeds",
+      "id": "venus-omacka"
+    },
+    {
+      "name": "ViparSpectra P600",
+      "reason": "notSeeds",
+      "id": "viparspectra-p600"
+    },
+    {
       "name": "Waterpepper - Polygonum hydropiper",
       "reason": "otherPlant"
     },
     {
+      "name": "White Ghost – Bulk Seeds (Min. 500 seeds)",
+      "reason": "notSeeds",
+      "id": "white-ghost-bulk-min-500"
+    },
+    {
+      "name": "XALAPA ROJO - Chilli omáčka",
+      "reason": "notSeeds",
+      "id": "xalapa-rojo-omacka"
+    },
+    {
+      "name": "XALAPA VERDE - Chilli omáčka",
+      "reason": "notSeeds",
+      "id": "xalapa-verde-omacka"
+    },
+    {
       "name": "Yarrow organic",
       "reason": "otherPlant"
+    },
+    {
+      "name": "Zapichovací štítky",
+      "reason": "notSeeds",
+      "id": "zapichovaci-stitky"
+    },
+    {
+      "name": "Zeleninová caponata",
+      "reason": "notSeeds",
+      "id": "zeleninova-caponata"
+    },
+    {
+      "name": "Überraschungspaket mit 4 Chilipflanzen",
+      "reason": "notSeeds"
     }
   ]
 }

@@ -125,3 +125,16 @@ lignée). Le fichier garde pour chaque lignée les noms d'origine, les URL et le
   `chil(?!ensk)` dans le relevé ; 160 identifiants et dossiers retirés, lignées 2608 → 2448, aucune
   autre lignée touchée. Deux pièges à connaître pour la prochaine revue : « Tomato pepper »
   (Semi Tomato Pepper, Romanian Tomato pepper) et « Squash » (C. chinense) **sont** des piments.
+- **Nettoyage du 2026-09-22** (fin de l'enrichissement des 1 093 rares) : **60 produits de plus**
+  repérés en ouvrant chaque page — sauces et condiments Bistruck / Chilli World de Gorol
+  (« omáčka », moutardes, ketchup de betterave, confiture de lard, caponata, pâte de tomate), sels,
+  engrais et lampes (Bionova, Atami, Plagron, Shogun, SUPERthrive, ViparSpectra), étiquettes PVC,
+  casquettes et T-shirts « Be Chilli Head », packs et mélanges (Best of…, balíček, Rocotopaketet,
+  Rainbow Blend, Mini Bell Multi Colour, Peber ornamentale in miscuglio), vrac (White Ghost 500),
+  promotion (Green Chile Exclusive Special 2017), page d'avertissement Pepper X de Red Dragon,
+  racine « eshop » de Gorol, chou kale, « Pynte Peber » sans cultivar. Même liste, même script ;
+  lignées 2447 → 2387, 1801 → 1741 identifiants. Non traités ici, à décider : les poivrons
+  génériques sans nom de cultivar (poivron chocolat / anaconda géant de Passion Piment, Sativa
+  Rosso / Bell Pepper / Corno di Bue, Snacking Red, Spaanse peper, Sweet Spanish, Tomaatpaprika) —
+  ce sont bien des graines. Le sel « Spaanse peper » de Peperhof porte le même nom que son sachet
+  de graines : exclusion impossible par nom, à traiter par URL si le relevé le reprend.

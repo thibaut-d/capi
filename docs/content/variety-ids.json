@@ -3,7 +3,7 @@
     "fr": "Référentiel unique des identifiants de fiches variété"
   },
   "version": 1,
-  "updated": "2026-09-20",
+  "updated": "2026-09-22",
   "rules": [
     "Un identifiant = le slug du dossier sources/guide/varietes/<slug>/ ; c'est la clé de toutes les preuves, de tous les scores et, demain, des fichiers content/varieties/<id>.json.",
     "Toute autre écriture rencontrée (autre session, autre axe) est un alias déclaré ici ; les moteurs d'axes canonicalisent les alias à la lecture ; un identifiant absent du référentiel fait échouer scripts/check-variety-ids.mjs.",
@@ -3732,12 +3732,6 @@
       "folder": true,
       "priority": 3
     },
-    "atami-ata-clean": {
-      "name": "Atami Ata Clean",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "atarado": {
       "name": "Atarado",
       "aliases": [],
@@ -3783,14 +3777,6 @@
     "bahamian-beast": {
       "name": "Bahamian Beast",
       "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "balicek-l": {
-      "name": "Balicek L",
-      "aliases": [
-        "chilli-balicek-l"
-      ],
       "folder": true,
       "priority": 3
     },
@@ -3990,24 +3976,6 @@
       "folder": true,
       "priority": 3
     },
-    "best-of-brazil": {
-      "name": "Best Of Brazil",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "best-of-india": {
-      "name": "Best Of India",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "best-of-peru": {
-      "name": "Best Of Peru",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "bido-tacana-pi543181": {
       "name": "Bido Tacana Pi543181",
       "aliases": [],
@@ -4080,30 +4048,6 @@
     },
     "billy-goat": {
       "name": "Billy Goat",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "bionova-bn": {
-      "name": "Bionova Bn",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "bionova-pk-13": {
-      "name": "Bionova Pk 13",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "bionova-the-missing-link": {
-      "name": "Bionova The Missing Link",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "bionova-vitasol": {
-      "name": "Bionova Vitasol",
       "aliases": [],
       "folder": true,
       "priority": 3
@@ -4719,12 +4663,6 @@
       "folder": true,
       "priority": 3
     },
-    "capsaicinist": {
-      "name": "Capsaicinist",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "capscium-rhomboideum": {
       "name": "Capscium Rhomboideum",
       "aliases": [],
@@ -5189,12 +5127,6 @@
       "folder": true,
       "priority": 2
     },
-    "cosanostra-omacka": {
-      "name": "Cosanostra Omacka",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "costa-rica": {
       "name": "Costa Rica",
       "aliases": [],
@@ -5447,12 +5379,6 @@
       "folder": true,
       "priority": 3
     },
-    "domaci-horcice": {
-      "name": "Domaci Horcice",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "dong-xuan-market": {
       "name": "Dong Xuan Market",
       "aliases": [],
@@ -5549,12 +5475,6 @@
     },
     "dusk": {
       "name": "Dusk",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "dwarf-blue-curled-scotch-kale": {
-      "name": "Dwarf Blue Curled Scotch Kale",
       "aliases": [],
       "folder": true,
       "priority": 3
@@ -5706,12 +5626,6 @@
       "aliases": [
         "capsicum-eshbaughii"
       ],
-      "folder": true,
-      "priority": 3
-    },
-    "eshop": {
-      "name": "Eshop",
-      "aliases": [],
       "folder": true,
       "priority": 3
     },
@@ -5867,12 +5781,6 @@
     },
     "fish-afro": {
       "name": "Fish Afro",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "flamenco-omacka": {
-      "name": "Flamenco Omacka",
       "aliases": [],
       "folder": true,
       "priority": 3
@@ -6045,12 +5953,6 @@
       "folder": true,
       "priority": 3
     },
-    "gentleman-omacka": {
-      "name": "Gentleman Omacka",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "ghorpion": {
       "name": "Ghorpion",
       "aliases": [],
@@ -6173,32 +6075,8 @@
       "folder": true,
       "priority": 3
     },
-    "gorol-silver-hot-balicek": {
-      "name": "Gorol Silver Hot Balicek",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "gorol-silver-sweet-balicek": {
-      "name": "Gorol Silver Sweet Balicek",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "gorol-world-gold-balicek": {
-      "name": "Gorol World Gold Balicek",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "gorongong": {
       "name": "Gorongong",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "green-chile-exclusive-special-2017": {
-      "name": "Green Chile Exclusive Special 2017",
       "aliases": [],
       "folder": true,
       "priority": 3
@@ -6238,12 +6116,6 @@
       "aliases": [
         "guindilla-larga-roja"
       ],
-      "folder": true,
-      "priority": 3
-    },
-    "gunslinger-omacka": {
-      "name": "Gunslinger Omacka",
-      "aliases": [],
       "folder": true,
       "priority": 3
     },
@@ -6953,12 +6825,6 @@
       "folder": true,
       "priority": 3
     },
-    "karamelizovana-cibule": {
-      "name": "Karamelizovana Cibule",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "kardoula": {
       "name": "Kardoula",
       "aliases": [],
@@ -6976,12 +6842,6 @@
       "aliases": [
         "kb-ghost-scorpion"
       ],
-      "folder": true,
-      "priority": 3
-    },
-    "kecup-z-cervene-repy": {
-      "name": "Kecup Z Cervene Repy",
-      "aliases": [],
       "folder": true,
       "priority": 3
     },
@@ -7133,12 +6993,6 @@
       "folder": true,
       "priority": 3
     },
-    "krenova-horcice": {
-      "name": "Krenova Horcice",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "kristian": {
       "name": "Kristian",
       "aliases": [],
@@ -7176,60 +7030,6 @@
       "aliases": [],
       "folder": true,
       "priority": 2
-    },
-    "ksiltovka-head-beat": {
-      "name": "Ksiltovka Head Beat",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "ksiltovka-head-beat-khaki": {
-      "name": "Ksiltovka Head Beat Khaki",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "ksiltovka-head-beat-navy-blue": {
-      "name": "Ksiltovka Head Beat Navy Blue",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "ksiltovka-head-bolt-gray": {
-      "name": "Ksiltovka Head Bolt Gray",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "ksiltovka-head-bryce-gray": {
-      "name": "Ksiltovka Head Bryce Gray",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "ksiltovka-head-bryce-khaki": {
-      "name": "Ksiltovka Head Bryce Khaki",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "ksiltovka-head-retro-trucker-charcoal": {
-      "name": "Ksiltovka Head Retro Trucker Charcoal",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "ksiltovka-head-retro-trucker-grey": {
-      "name": "Ksiltovka Head Retro Trucker Grey",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "ksiltovka-head-retro-trucker-navy-blue": {
-      "name": "Ksiltovka Head Retro Trucker Navy Blue",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
     },
     "kumasi": {
       "name": "Kumasi",
@@ -7755,12 +7555,6 @@
       "folder": true,
       "priority": 3
     },
-    "medova-horcice": {
-      "name": "Medova Horcice",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "mem-jolokia": {
       "name": "Mem Jolokia",
       "aliases": [],
@@ -7806,14 +7600,6 @@
     "midwest-midnight": {
       "name": "Midwest Midnight",
       "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "mini-bell-multi-colour": {
-      "name": "Mini Bell Multi Colour",
-      "aliases": [
-        "mini-bell-multi-colour-sweet"
-      ],
       "folder": true,
       "priority": 3
     },
@@ -8113,12 +7899,6 @@
     },
     "naso-di-cane": {
       "name": "Naso di Cane",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "national": {
-      "name": "National",
       "aliases": [],
       "folder": true,
       "priority": 3
@@ -8563,12 +8343,6 @@
       "folder": true,
       "priority": 3
     },
-    "peber-ornamentale-in-miscuglio": {
-      "name": "Peber Ornamentale In Miscuglio",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "peber-piccante-de-cayenna": {
       "name": "Peber Piccante de Cayenna",
       "aliases": [],
@@ -8829,12 +8603,6 @@
     },
     "pettie-belle": {
       "name": "Pettie Belle",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "pew-pew-tontolitos": {
-      "name": "Pew Pew Tontolitos",
       "aliases": [],
       "folder": true,
       "priority": 3
@@ -9147,12 +8915,6 @@
     },
     "pj-ice": {
       "name": "Pj Ice",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "plagron-vita-race-1l": {
-      "name": "Plagron Vita Race 1l",
       "aliases": [],
       "folder": true,
       "priority": 3
@@ -9491,12 +9253,6 @@
       "folder": true,
       "priority": 2
     },
-    "pynte-peber-l": {
-      "name": "Pynte Peber L",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "pyramid": {
       "name": "Pyramid",
       "aliases": [],
@@ -9533,14 +9289,6 @@
       "folder": true,
       "priority": 3
     },
-    "rainbow-blend": {
-      "name": "Rainbow Blend",
-      "aliases": [
-        "rainbow-blend-sweet"
-      ],
-      "folder": true,
-      "priority": 3
-    },
     "raindrop": {
       "name": "Raindrop",
       "aliases": [],
@@ -9555,12 +9303,6 @@
     },
     "raja-mirchi": {
       "name": "Raja Mirchi",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "rajcatova-pasta": {
-      "name": "Rajcatova Pasta",
       "aliases": [],
       "folder": true,
       "priority": 3
@@ -10025,12 +9767,6 @@
       "folder": true,
       "priority": 3
     },
-    "rocotopaketet": {
-      "name": "Rocotopaketet",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "rocotto-manzano": {
       "name": "Rocotto Manzano",
       "aliases": [
@@ -10315,18 +10051,6 @@
       "folder": true,
       "priority": 3
     },
-    "shiva-omacka": {
-      "name": "Shiva Omacka",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "shogun-calmag-5l": {
-      "name": "Shogun Calmag 5l",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "shuhorn-longhorn": {
       "name": "Shuhorn Longhorn",
       "aliases": [],
@@ -10373,20 +10097,6 @@
     },
     "sipka-zitronen": {
       "name": "Sipka Zitronen",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "skull": {
-      "name": "Skull",
-      "aliases": [
-        "chilli-skull"
-      ],
-      "folder": true,
-      "priority": 3
-    },
-    "slaninada": {
-      "name": "Slaninada",
       "aliases": [],
       "folder": true,
       "priority": 3
@@ -10547,30 +10257,8 @@
       "folder": true,
       "priority": 3
     },
-    "sul-anapurna": {
-      "name": "Sul Anapurna",
-      "aliases": [
-        "chilli-sul-anapurna"
-      ],
-      "folder": true,
-      "priority": 3
-    },
-    "sul-drakkar": {
-      "name": "Sul Drakkar",
-      "aliases": [
-        "chilli-sul-drakkar"
-      ],
-      "folder": true,
-      "priority": 3
-    },
     "sunrise-scorpion": {
       "name": "Sunrise Scorpion",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "superthrive": {
-      "name": "Superthrive",
       "aliases": [],
       "folder": true,
       "priority": 3
@@ -10823,12 +10511,6 @@
       "folder": true,
       "priority": 3
     },
-    "thai-sweet": {
-      "name": "Thai Sweet",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "thai-tianjin": {
       "name": "Thai Tianjin",
       "aliases": [],
@@ -10860,12 +10542,6 @@
       "aliases": [],
       "folder": true,
       "priority": 2
-    },
-    "timberman-omacka": {
-      "name": "Timberman Omacka",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
     },
     "tinkerbell": {
       "name": "Tinkerbell",
@@ -11179,12 +10855,6 @@
       "folder": true,
       "priority": 3
     },
-    "venus-omacka": {
-      "name": "Venus Omacka",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "venus-von-willendorff": {
       "name": "Venus von Willendorff",
       "aliases": [],
@@ -11241,12 +10911,6 @@
       "folder": true,
       "priority": 3
     },
-    "viparspectra-p600": {
-      "name": "Viparspectra P600",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "volcan-de-teneguia": {
       "name": "Volcan de Teneguia",
       "aliases": [],
@@ -11262,14 +10926,6 @@
     "volcano": {
       "name": "Volcano",
       "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "warning-on-ebay-are-fake": {
-      "name": "Warning On Ebay Are Fake",
-      "aliases": [
-        "pepper-x-warning-on-ebay-are-fake"
-      ],
       "folder": true,
       "priority": 3
     },
@@ -11291,12 +10947,6 @@
     },
     "white-ghost": {
       "name": "White Ghost",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "white-ghost-bulk-min-500": {
-      "name": "White Ghost Bulk Min 500",
       "aliases": [],
       "folder": true,
       "priority": 3
@@ -11411,18 +11061,6 @@
       "folder": true,
       "priority": 3
     },
-    "xalapa-rojo-omacka": {
-      "name": "Xalapa Rojo Omacka",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "xalapa-verde-omacka": {
-      "name": "Xalapa Verde Omacka",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "xion-mutant": {
       "name": "Xion Mutant",
       "aliases": [],
@@ -11523,12 +11161,6 @@
       "folder": true,
       "priority": 2
     },
-    "zapichovaci-stitky": {
-      "name": "Zapichovaci Stitky",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "zavory": {
       "name": "Zavory",
       "aliases": [],
@@ -11540,12 +11172,6 @@
       "aliases": [],
       "folder": true,
       "priority": 2
-    },
-    "zeleninova-caponata": {
-      "name": "Zeleninova Caponata",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
     },
     "zorza": {
       "name": "Zorza",
