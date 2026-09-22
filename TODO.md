@@ -183,7 +183,19 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    `kokopelli-semences.com/en/c/seeds/vegetable-seeds/vegetables/peppers`). Sortie : un fichier
    `docs/content/seed-catalogues.json` (semencier, URL de page, nom vendeur, espèce annoncée,
    SHU annoncé, stabilité annoncée, prix, date) — un relevé brut, sans interprétation.
-2. [ ] **Relever les grands revendeurs** pour la disponibilité et les noms : Pepperworld (600+,
+2. [~] **Relever les grands revendeurs** — **balayage France fait le 2026-09-22**
+   ([seed-suppliers-france.md](docs/content/seed-suppliers-france.md)) : 26 maisons françaises
+   ajoutées au référentiel (33 entrées FR au total, 16 producteurs / 17 revendeurs), chaque URL
+   ouverte ce jour-là. Neuf ont un **flux public** directement lisible par le script de relevé
+   (Boutique Végétale 57 piments, Alsagarden 35, La Boîte à Graines 20 bio, Ferme de Sainte Marthe 22,
+   Grelin 10, Mille Variétés Anciennes 5, La Graine Libre 5, Willemse 7, Plants-Pro 8) : une ligne
+   chacune dans `SITES` de `scripts/survey-seed-catalogues.mjs`. Les PrestaShop (Baumaux 106 piments
+   « très forts », Graines de Folie 106, enGraineToi 33, Graines-Semences 32, La Bonne Graine 30,
+   Graines et Bio 47, Graines de Style 6, Agrosemens, Sauce-Piquante) demandent un adaptateur `presta`
+   ou le relevé HTML. **Décision à prendre avant de lancer** : ce sont surtout des revendeurs ; les
+   compter fera monter des lignées de « rare » à « spécialité » ou « courante ». Intérêt variétal
+   réel : les artisans bio apportent les piments doux régionaux (Long des Landes, Bresse, Anglet,
+   Gorria) que les spécialistes superhot n'ont pas. Reste hors France : Pepperworld (600+,
    lisible avec `scripts/fetch-with-chrome.mjs`, vérifié le 2026-09-19), Chili Food (≈ 3 000 : espèces et lignées seulement, pas chaque couleur),
    Capsicums.fr, The Chilli Pepper Co., Simpson's, Bjarne's, Peperzaden.nl, Magic Garden Seeds ;
    puis Amérique du Nord (Pepper Joe's, Refining Fire, Baker Creek, PuckerButt) et

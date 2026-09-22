@@ -1,57 +1,1051 @@
 {
   "$schema": "suppliers/v1",
-  "updated": "2026-09-20",
-  "note": "Référentiel des semenciers (structure v4 § 4.7). Sources : sources/guide/varietes/sources.md (section « Semenciers-producteurs ») et seed-bestsellers.json — chaque URL a été ouverte le 2026-09-19. type : producer (cultive ses graines), reseller (catalogue propre), marketplace (jamais compté). shipsTo : zones lues sur le site ; null = non précisé sur les pages lues. Une entrée avec agentAccess = blocked n'a pas pu être relue par un agent : ses variétés viennent des autres vendeurs, à retenter à chaque campagne (TODO chantier 2, question 7).",
+  "updated": "2026-09-22",
+  "note": "Référentiel des semenciers (structure v4 § 4.7). Sources : sources/guide/varietes/sources.md (section « Semenciers-producteurs ») et seed-bestsellers.json — chaque URL a été ouverte le 2026-09-19. type : producer (cultive ses graines), reseller (catalogue propre), marketplace (jamais compté). shipsTo : zones lues sur le site ; null = non précisé sur les pages lues. Une entrée avec agentAccess = blocked n'a pas pu être relue par un agent : ses variétés viennent des autres vendeurs, à retenter à chaque campagne (TODO chantier 2, question 7). Relevé France du 2026-09-22 (docs/content/seed-suppliers-france.md) : 26 maisons françaises ajoutées, chaque URL ouverte ce jour-là ; agentAccess = unknown quand le site répond mais que la gamme piment n'a pas pu être listée (JS, page introuvable). Elles ne sont pas encore dans scripts/survey-seed-catalogues.mjs : les compter dans les niveaux courante/spécialité/rare est une décision ouverte (TODO chantier 2, étape 2).",
   "suppliers": [
-    { "id": "fatalii", "name": "Fatalii Seeds", "country": "FI", "type": "producer", "shipsTo": ["WORLD"], "catalogUrl": "https://fataliiseeds.net/product-category/seeds/chili-seeds/", "bestsellerSort": true, "agentAccess": "ok", "seen": "2026-09-19", "note": "Jukka Kilpinen ; obtenteur de nombreuses variétés (Sugar Rush Stripey, Aji Omnicolor…) ; emballage certifié UE" },
-    { "id": "tummelsta", "name": "Tummelsta Chili", "country": "SE", "type": "producer", "shipsTo": ["EU"], "catalogUrl": "https://tummelstachili.com/chili-seeds/", "bestsellerSort": true, "agentAccess": "ok", "seen": "2026-09-19", "note": "≈ 500 variétés cultivées en Suède, taux de germination documentés ; obtenteur d'Icicle/Istapp, Psychedelic Black Pearl" },
-    { "id": "semillas", "name": "Semillas.de (ex-Semillas La Palma)", "country": "ES", "type": "producer", "shipsTo": ["EU", "NO", "CH"], "catalogUrl": "https://www.semillas.de/collections/chilisamen", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Fondé 2001 aux Canaries (Peter Merle), production sur Lanzarote ; catalogue réduit en septembre" },
-    { "id": "seaspring", "name": "Sea Spring Seeds", "country": "UK", "type": "producer", "shipsTo": ["UK"], "catalogUrl": "https://seaspringseeds.co.uk/product-category/vegetable-seeds/chilli-seeds/", "bestsellerSort": true, "agentAccess": "ok", "seen": "2026-09-19", "note": "Michael et Joy Michaud, Dorset ; obtenteurs du Dorset Naga, Apricot, Spaghetti… ; n'expédie ni vers l'UE ni vers l'Irlande du Nord" },
-    { "id": "southdevon", "name": "South Devon Chilli Farm", "country": "UK", "type": "producer", "shipsTo": ["UK", "IE"], "catalogUrl": "https://southdevonchillifarm.co.uk/collections/chilli-seeds", "bestsellerSort": true, "agentAccess": "ok", "seen": "2026-09-19", "note": "100+ variétés récoltées sur la ferme, tests de germination ; Irlande via un revendeur" },
-    { "id": "reddragon", "name": "Red Dragon Seeds", "country": "UK", "type": "producer", "shipsTo": ["UK", "WORLD"], "catalogUrl": "https://www.reddragonseeds.co.uk/product-category/chilli-seeds/", "bestsellerSort": true, "agentAccess": "ok", "seen": "2026-09-19", "note": "Ferme du pays de Galles du Sud ; « Rest of World » 2,95 £, droits de douane à la charge du client" },
-    { "id": "chillichump", "name": "ChilliChump Seeds", "country": "UK", "type": "producer", "shipsTo": ["UK", "WORLD"], "catalogUrl": "https://chillichumpseeds.com/product-search/", "bestsellerSort": true, "agentAccess": "ok", "seen": "2026-09-19", "note": "Stay Spicy Ltd, Lincolnshire ; toutes les graines de leurs serres ; sélections maison CC Piri Piri, CC Jalapeno, CC Jigsaw Brain" },
-    { "id": "victoriana", "name": "Victoriana Nursery Gardens", "country": "UK", "type": "producer", "shipsTo": ["UK"], "catalogUrl": "https://www.victoriananursery.co.uk/Chilli_Pepper_Seeds/", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Challock, Kent ; 82 variétés, graines DEFRA ; obtenteur de Fat Bird (2016), Pot Black" },
-    { "id": "realseeds", "name": "The Real Seed Catalogue", "country": "UK", "type": "producer", "shipsTo": null, "catalogUrl": "https://www.realseeds.co.uk/hotpeppers.html", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Pays de Galles ; ≈ 50 % des graines produites sur place, variétés population seulement ; Nigel's Outdoors Chilli" },
-    { "id": "sowdiverse", "name": "Sow Diverse", "country": "IE", "type": "producer", "shipsTo": ["IE", "UK-NI"], "catalogUrl": "https://sowdiverse.ie/collections/peppers", "bestsellerSort": true, "agentAccess": "ok", "seen": "2026-09-19", "note": "Cork ; graines « Irish grown » sans chimie" },
-    { "id": "welshdragon", "name": "Welsh Dragon Chilli", "country": "UK", "type": "producer", "shipsTo": null, "catalogUrl": "https://welshdragonchilli.weebly.com/", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Chris Fowler ; obtenteur de Sugar Rush Peach, Peppapeach ; espèces sauvages" },
-    { "id": "coqhot", "name": "CoqHot", "country": "FR", "type": "producer", "shipsTo": ["FR", "WORLD"], "catalogUrl": "https://www.coqhot.com/shop/", "bestsellerSort": true, "agentAccess": "ok", "seen": "2026-09-19", "note": "Région nantaise ; 210+ variétés cultivées en France, reproductibles ; le plus gros producteur français repéré" },
-    { "id": "passionpiment", "name": "Passion Piment — La Maison du Piment", "country": "FR", "type": "producer", "shipsTo": ["FR", "FR-DOM", "WORLD"], "catalogUrl": "https://www.passionpiment.com/en/graines-de-piments", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "La Réunion, sol volcanique ; créations maison (La Fournaise)" },
-    { "id": "inferno", "name": "Inferno Peppers", "country": "FR", "type": "producer", "shipsTo": null, "catalogUrl": "https://www.inferno-peppers.fr/categories/graines", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Prunay (Marne) ; 48 références, plants sans pesticide ; production propre des graines non explicite" },
-    { "id": "grainespiment", "name": "Graines Piment", "country": "FR", "type": "producer", "shipsTo": null, "catalogUrl": "https://grainespiment.com/", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "availability": "irregular", "note": "Nouvelle-Aquitaine ; boutique fermée au 2026-09-19" },
-    { "id": "kokopelli", "name": "Kokopelli", "country": "FR", "type": "reseller", "shipsTo": ["FR", "EU"], "catalogUrl": "https://kokopelli-semences.fr/fr/c/semences/potageres/legumes-fruits/piments", "bestsellerSort": false, "agentAccess": "blocked", "seen": "2026-09-18", "note": "Association, variétés anciennes, production par un réseau de producteurs ; 403 aux agents" },
-    { "id": "saveursvivaces", "name": "Saveurs Vivaces", "country": "FR", "type": "producer", "shipsTo": ["FR"], "catalogUrl": "https://saveursvivaces.com/product/piment-rustique/", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-18", "note": "C. flexuosum « −15 °C » (annonce commerciale)" },
-    { "id": "capsicumsfr", "name": "Capsicums.fr", "country": "FR", "type": "reseller", "shipsTo": ["FR", "EU"], "catalogUrl": "https://www.capsicums.fr/graines-plants-de-piments/", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "200+ variétés, 50 000 graines testées par an ; production propre non affichée" },
-    { "id": "dreschflegel", "name": "Dreschflegel", "country": "DE", "type": "producer", "shipsTo": ["DE", "AT", "CH", "EU"], "catalogUrl": "https://dreschflegel-saatgut.de/fruchtgemuese-obst/paprika-peperoni-chili-co", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Coopérative bio, producteur nommé par variété, 28 pays livrés" },
-    { "id": "ruhlemanns", "name": "Rühlemann's", "country": "DE", "type": "producer", "shipsTo": ["DE"], "catalogUrl": "https://www.kraeuter-und-duftpflanzen.de/wuerzkraeuter/chili", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Pépinière ; ≈ 30 variétés en plants et graines ; arrêt des livraisons hors Allemagne" },
-    { "id": "pepperworld", "name": "Pepperworld Hot Shop", "country": "DE", "type": "reseller", "shipsTo": null, "catalogUrl": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/", "bestsellerSort": false, "agentAccess": "blocked", "seen": "2026-09-19", "note": "600+ variétés, fondé 2001 par Harald et Renate Zoschke ; boutique 403 aux agents (magazine pepperworld.com lisible)" },
-    { "id": "chili-food", "name": "Chili Food (chili-shop24.de)", "country": "DE", "type": "reseller", "shipsTo": ["DE", "WORLD"], "catalogUrl": "https://www.chili-shop24.de/chili-zucht/chili-samen/", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "≈ 3 000 références ; tri « Beliebtheit » présent mais paramètre inconnu" },
-    { "id": "magicgarden", "name": "Magic Garden Seeds", "country": "DE", "type": "reseller", "shipsTo": ["EU"], "catalogUrl": "https://www.magicgardenseeds.com/", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Variétés population, ethnobotanique ; peu de piments" },
-    { "id": "samenchilishop", "name": "Samenchilishop", "country": "DE", "type": "reseller", "shipsTo": ["DE"], "catalogUrl": "https://www.samenchilishop.de/", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Revendeur, Kallmünz ; non retenu comme producteur" },
-    { "id": "chilibaron", "name": "Chilibaron", "country": "CH", "type": "producer", "shipsTo": ["CH"], "catalogUrl": "https://chilibaron.ch/kategorie/chilisamen/", "bestsellerSort": true, "agentAccess": "ok", "seen": "2026-09-19", "note": "Hirzel, depuis 2010 ; 300+ graines, 70 plants ; seuls les tarifs suisses sont affichés" },
-    { "id": "diavolopiccante", "name": "DiavoloPiccante", "country": "IT", "type": "producer", "shipsTo": ["IT", "EU"], "catalogUrl": "https://diavolopiccante.it/6-semi-peperoncino", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Azienda agricola, Monterotondo (Rome)" },
-    { "id": "faddas", "name": "Faddas Pepper Seeds", "country": "IT", "type": "producer", "shipsTo": null, "catalogUrl": "https://chilliseedscollection.onlineweb.shop/", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Sardaigne ; croisements manuels, passeport phytosanitaire ; obtenteur de Faddas White, Faddas Mustard" },
-    { "id": "pepperfriends", "name": "Pepperfriends", "country": "IT", "type": "association", "shipsTo": null, "catalogUrl": "https://www.pepperfriends.org/", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-18", "note": "Association, base d'espèces sauvages ; pas une boutique — jamais compté dans le niveau" },
-    { "id": "peperhof", "name": "Peperhof", "country": "BE", "type": "producer", "shipsTo": ["BE", "NL"], "catalogUrl": "https://peperhof.be/shop/", "bestsellerSort": true, "agentAccess": "ok", "seen": "2026-09-19", "note": "Overmere ; graines ≤ 3 saisons, passeport FAVV, test ToBRFV" },
-    { "id": "kweek", "name": "Kwekerij KWEEK", "country": "BE", "type": "producer", "shipsTo": null, "catalogUrl": "https://kwekerijkweek.be/collections/peper-zaden", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "10 piments cultivés en plein air sans serre" },
-    { "id": "vreeken", "name": "Vreeken's Zaden", "country": "NL", "type": "reseller", "shipsTo": ["EU"], "catalogUrl": "https://www.vreeken.nl/", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Dordrecht, fondé 1926" },
-    { "id": "peperzaden", "name": "Peperzaden.nl", "country": "NL", "type": "reseller", "shipsTo": null, "catalogUrl": "https://peperzaden.nl/", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "≈ 300 variétés ; origine non précisée" },
-    { "id": "heetstepeper", "name": "Heetste Peper (Dekker Pepper)", "country": "NL", "type": "reseller", "shipsTo": null, "catalogUrl": "https://www.heetstepeper.nl/", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Zoetermeer ; 100+ variétés" },
-    { "id": "chililovers", "name": "ChiliLovers.nu (Heat & Smoke AB)", "country": "SE", "type": "producer", "shipsTo": null, "catalogUrl": "https://chililovers.nu/produkt-kategori/froer/chilifroer/", "bestsellerSort": true, "agentAccess": "ok", "seen": "2026-09-19", "note": "Åstorp ; 390+ variétés de leur ferme ; livre Älska Chili" },
-    { "id": "svenskafron", "name": "Svenskafrön.se", "country": "SE", "type": "producer", "shipsTo": null, "catalogUrl": "https://xn--svenskafrn-mcb.se/produkt-kategori/chilifroer/", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Toutes les graines cultivées en Suède" },
-    { "id": "runabergs", "name": "Runåbergs fröer", "country": "SE", "type": "producer", "shipsTo": ["SE"], "catalogUrl": "https://www.runabergsfroer.se/?m=193", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Semences bio nordiques, en partie multipliées sur place ; fusion avec NordFrö" },
-    { "id": "bjarnes", "name": "Bjarne's frø og planter", "country": "DK", "type": "reseller", "shipsTo": null, "catalogUrl": "https://www.barney.dk/collections/chili-froe", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "983 produits piment ; origine non précisée" },
-    { "id": "gorol", "name": "Gorol Chilli", "country": "CZ", "type": "producer", "shipsTo": null, "catalogUrl": "https://www.gorolchilli.cz/eshop/chilli-semena", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Beskides ; 400+ variétés en isolement, tests virologiques annuels ; tri « nejprodávanější » sans paramètre d'URL connu" },
-    { "id": "seminka-chilli", "name": "Seminka-chilli.cz (Novopacká chilli farma)", "country": "CZ", "type": "producer", "shipsTo": null, "catalogUrl": "https://www.seminka-chilli.cz/", "bestsellerSort": false, "agentAccess": "blocked", "seen": "2026-09-19", "note": "Première boutique tchèque spécialisée (2011) ; 403 aux agents" },
-    { "id": "pali2razy", "name": "Pali2Razy", "country": "PL", "type": "producer", "shipsTo": null, "catalogUrl": "https://pali2razy.pl/nasiona-chilli/", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Graines de leurs propres fruits ; boutique Allegro" },
-    { "id": "bedziepieklo", "name": "Będzie Piekło", "country": "PL", "type": "reseller", "shipsTo": ["WORLD"], "catalogUrl": "https://bedziepieklo.pl/Nasiona-ostrych-papryk-c32", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Lublin ; 19 variétés avec passeport phytosanitaire" },
-    { "id": "chileseeds", "name": "Chilli Seeds — The Chilli Pepper Co.", "country": "UK", "type": "reseller", "shipsTo": ["UK", "WORLD"], "catalogUrl": "https://www.chileseeds.co.uk/shop", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Cultive depuis 1998, vend depuis 1999 ; part auto-produite non précisée" },
-    { "id": "worldofchillies", "name": "World of Chillies", "country": "UK", "type": "reseller", "shipsTo": null, "catalogUrl": "https://www.worldofchillies.com/chilli-seeds/", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Sarah Hunt, 60+ variétés, plants" },
-    { "id": "simpsons", "name": "Simpson's Seeds", "country": "UK", "type": "reseller", "shipsTo": ["UK"], "catalogUrl": "https://www.simpsonsseeds.co.uk/acatalog/Chilli_Pepper_Seeds-p1.html", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Wiltshire ; page « à propos » 404 ; Royaume-Uni seulement" },
-    { "id": "hippyseed", "name": "The Hippy Seed Company", "country": "AU", "type": "producer", "shipsTo": ["WORLD"], "catalogUrl": "https://thehippyseedcompany.com/", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-19", "note": "Australie (pas Royaume-Uni) ; 600+ variétés, graines de leur ferme" },
-    { "id": "pepperjoes", "name": "Pepper Joe's", "country": "US", "type": "reseller", "shipsTo": null, "catalogUrl": "https://www.pepperjoe.com/", "bestsellerSort": false, "agentAccess": "ok", "seen": "2026-09-17", "note": "Amérique du Nord : relevé complet après le premier lot européen (TODO chantier 2, question 6)" },
-    { "id": "puckerbutt", "name": "PuckerButt Pepper Company", "country": "US", "type": "producer", "shipsTo": null, "catalogUrl": "https://puckerbuttpeppercompany.com/", "bestsellerSort": false, "agentAccess": "unknown", "seen": null, "note": "Ed Currie ; obtenteur de Carolina Reaper et Pepper X — URL non encore ouverte, à relever avec les obtenteurs hors Europe" },
-    { "id": "allegro", "name": "Allegro", "country": "PL", "type": "marketplace", "shipsTo": null, "catalogUrl": null, "bestsellerSort": false, "agentAccess": "unknown", "seen": null, "note": "Place de marché : jamais comptée dans le niveau" },
-    { "id": "ebay", "name": "eBay", "country": null, "type": "marketplace", "shipsTo": null, "catalogUrl": null, "bestsellerSort": false, "agentAccess": "unknown", "seen": null, "note": "Place de marché : jamais comptée dans le niveau" },
-    { "id": "etsy", "name": "Etsy", "country": null, "type": "marketplace", "shipsTo": null, "catalogUrl": null, "bestsellerSort": false, "agentAccess": "unknown", "seen": null, "note": "Place de marché : jamais comptée dans le niveau" }
+    {
+      "id": "agrosemens",
+      "name": "Agrosemens",
+      "country": "FR",
+      "type": "producer",
+      "shipsTo": [
+        "FR",
+        "EU"
+      ],
+      "catalogUrl": "https://www.agrosemens.com/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "Aix-en-Provence ; semences bio pro et paysannes (piment « Petit marseillais ») ; rayon piment vide au 2026-09-22"
+    },
+    {
+      "id": "allegro",
+      "name": "Allegro",
+      "country": "PL",
+      "type": "marketplace",
+      "shipsTo": null,
+      "catalogUrl": null,
+      "bestsellerSort": false,
+      "agentAccess": "unknown",
+      "seen": null,
+      "note": "Place de marché : jamais comptée dans le niveau"
+    },
+    {
+      "id": "alsagarden",
+      "name": "Alsagarden",
+      "country": "FR",
+      "type": "reseller",
+      "shipsTo": [
+        "FR",
+        "EU"
+      ],
+      "catalogUrl": "https://www.alsagarden.com/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "Alsace ; variétés rares ; 35 références « piment » dans le flux WooCommerce public"
+    },
+    {
+      "id": "baumaux",
+      "name": "Graines Baumaux",
+      "country": "FR",
+      "type": "reseller",
+      "shipsTo": [
+        "FR",
+        "EU"
+      ],
+      "catalogUrl": "https://www.graines-baumaux.fr/169904-graines-de-piments-tres-forts",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "Nancy ; 106 références dans la seule catégorie « piments très forts » ; PrestaShop, pas de flux public"
+    },
+    {
+      "id": "bedziepieklo",
+      "name": "Będzie Piekło",
+      "country": "PL",
+      "type": "reseller",
+      "shipsTo": [
+        "WORLD"
+      ],
+      "catalogUrl": "https://bedziepieklo.pl/Nasiona-ostrych-papryk-c32",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Lublin ; 19 variétés avec passeport phytosanitaire"
+    },
+    {
+      "id": "biaugerme",
+      "name": "Le Biau Germe",
+      "country": "FR",
+      "type": "producer",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://biaugerme.com/",
+      "bestsellerSort": false,
+      "agentAccess": "unknown",
+      "seen": "2026-09-22",
+      "note": "Groupement de 10 fermes bio du Lot-et-Garonne depuis 1981 ; site en JS, gamme piment non listée par un agent au 2026-09-22 — accès agent : le site répond mais la gamme piment n'a pas pu être listée (JS ou page introuvable)"
+    },
+    {
+      "id": "bjarnes",
+      "name": "Bjarne's frø og planter",
+      "country": "DK",
+      "type": "reseller",
+      "shipsTo": null,
+      "catalogUrl": "https://www.barney.dk/collections/chili-froe",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "983 produits piment ; origine non précisée"
+    },
+    {
+      "id": "bocquet",
+      "name": "Graines Bocquet",
+      "country": "FR",
+      "type": "reseller",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://www.graines-bocquet.fr/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "Nord, maison historique familiale ; variétés anciennes, quelques F1"
+    },
+    {
+      "id": "boistaillis",
+      "name": "Ferme du Bois Taillis",
+      "country": "FR",
+      "type": "producer",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://www.ferme-du-bois-taillis.fr/boutique/semences-potageres/legumes-fruits-graines/piments-graines",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "Pépinière sarthoise ; petite gamme de piments décoratifs et comestibles"
+    },
+    {
+      "id": "boutiquevegetale",
+      "name": "Boutique Végétale",
+      "country": "FR",
+      "type": "reseller",
+      "shipsTo": null,
+      "catalogUrl": "https://www.boutique-vegetale.com/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "Graines exotiques et potagères ; 57 références « piment » dans le flux WooCommerce public (lu le 2026-09-22)"
+    },
+    {
+      "id": "capsicumsfr",
+      "name": "Capsicums.fr",
+      "country": "FR",
+      "type": "reseller",
+      "shipsTo": [
+        "FR",
+        "EU"
+      ],
+      "catalogUrl": "https://www.capsicums.fr/graines-plants-de-piments/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "200+ variétés, 50 000 graines testées par an ; production propre non affichée"
+    },
+    {
+      "id": "chileseeds",
+      "name": "Chilli Seeds — The Chilli Pepper Co.",
+      "country": "UK",
+      "type": "reseller",
+      "shipsTo": [
+        "UK",
+        "WORLD"
+      ],
+      "catalogUrl": "https://www.chileseeds.co.uk/shop",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Cultive depuis 1998, vend depuis 1999 ; part auto-produite non précisée"
+    },
+    {
+      "id": "chili-food",
+      "name": "Chili Food (chili-shop24.de)",
+      "country": "DE",
+      "type": "reseller",
+      "shipsTo": [
+        "DE",
+        "WORLD"
+      ],
+      "catalogUrl": "https://www.chili-shop24.de/chili-zucht/chili-samen/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "≈ 3 000 références ; tri « Beliebtheit » présent mais paramètre inconnu"
+    },
+    {
+      "id": "chilibaron",
+      "name": "Chilibaron",
+      "country": "CH",
+      "type": "producer",
+      "shipsTo": [
+        "CH"
+      ],
+      "catalogUrl": "https://chilibaron.ch/kategorie/chilisamen/",
+      "bestsellerSort": true,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Hirzel, depuis 2010 ; 300+ graines, 70 plants ; seuls les tarifs suisses sont affichés"
+    },
+    {
+      "id": "chililovers",
+      "name": "ChiliLovers.nu (Heat & Smoke AB)",
+      "country": "SE",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://chililovers.nu/produkt-kategori/froer/chilifroer/",
+      "bestsellerSort": true,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Åstorp ; 390+ variétés de leur ferme ; livre Älska Chili"
+    },
+    {
+      "id": "chillichump",
+      "name": "ChilliChump Seeds",
+      "country": "UK",
+      "type": "producer",
+      "shipsTo": [
+        "UK",
+        "WORLD"
+      ],
+      "catalogUrl": "https://chillichumpseeds.com/product-search/",
+      "bestsellerSort": true,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Stay Spicy Ltd, Lincolnshire ; toutes les graines de leurs serres ; sélections maison CC Piri Piri, CC Jalapeno, CC Jigsaw Brain"
+    },
+    {
+      "id": "coqhot",
+      "name": "CoqHot",
+      "country": "FR",
+      "type": "producer",
+      "shipsTo": [
+        "FR",
+        "WORLD"
+      ],
+      "catalogUrl": "https://www.coqhot.com/shop/",
+      "bestsellerSort": true,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Région nantaise ; 210+ variétés cultivées en France, reproductibles ; le plus gros producteur français repéré"
+    },
+    {
+      "id": "diavolopiccante",
+      "name": "DiavoloPiccante",
+      "country": "IT",
+      "type": "producer",
+      "shipsTo": [
+        "IT",
+        "EU"
+      ],
+      "catalogUrl": "https://diavolopiccante.it/6-semi-peperoncino",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Azienda agricola, Monterotondo (Rome)"
+    },
+    {
+      "id": "dreschflegel",
+      "name": "Dreschflegel",
+      "country": "DE",
+      "type": "producer",
+      "shipsTo": [
+        "DE",
+        "AT",
+        "CH",
+        "EU"
+      ],
+      "catalogUrl": "https://dreschflegel-saatgut.de/fruchtgemuese-obst/paprika-peperoni-chili-co",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Coopérative bio, producteur nommé par variété, 28 pays livrés"
+    },
+    {
+      "id": "ebay",
+      "name": "eBay",
+      "country": null,
+      "type": "marketplace",
+      "shipsTo": null,
+      "catalogUrl": null,
+      "bestsellerSort": false,
+      "agentAccess": "unknown",
+      "seen": null,
+      "note": "Place de marché : jamais comptée dans le niveau"
+    },
+    {
+      "id": "engrainetoi",
+      "name": "enGraineToi",
+      "country": "FR",
+      "type": "reseller",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://www.engrainetoi.com/50-piment",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "33 références piment, variétés anciennes ; PrestaShop"
+    },
+    {
+      "id": "ernestturc",
+      "name": "Ernest Turc",
+      "country": "FR",
+      "type": "producer",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://www.ernest-turc.com/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "Angers, maison familiale depuis 1912 ; créateur, producteur et distributeur ; gamme piment vendue aussi via des revendeurs"
+    },
+    {
+      "id": "etsy",
+      "name": "Etsy",
+      "country": null,
+      "type": "marketplace",
+      "shipsTo": null,
+      "catalogUrl": null,
+      "bestsellerSort": false,
+      "agentAccess": "unknown",
+      "seen": null,
+      "note": "Place de marché : jamais comptée dans le niveau"
+    },
+    {
+      "id": "faddas",
+      "name": "Faddas Pepper Seeds",
+      "country": "IT",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://chilliseedscollection.onlineweb.shop/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Sardaigne ; croisements manuels, passeport phytosanitaire ; obtenteur de Faddas White, Faddas Mustard"
+    },
+    {
+      "id": "fatalii",
+      "name": "Fatalii Seeds",
+      "country": "FI",
+      "type": "producer",
+      "shipsTo": [
+        "WORLD"
+      ],
+      "catalogUrl": "https://fataliiseeds.net/product-category/seeds/chili-seeds/",
+      "bestsellerSort": true,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Jukka Kilpinen ; obtenteur de nombreuses variétés (Sugar Rush Stripey, Aji Omnicolor…) ; emballage certifié UE"
+    },
+    {
+      "id": "germinance",
+      "name": "Germinance",
+      "country": "FR",
+      "type": "producer",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://www.germinance.com/",
+      "bestsellerSort": false,
+      "agentAccess": "unknown",
+      "seen": "2026-09-22",
+      "note": "Anjou, depuis 1995 ; réseau d'une cinquantaine de producteurs bio et Demeter ; page piment non trouvée au 2026-09-22 — accès agent : le site répond mais la gamme piment n'a pas pu être listée (JS ou page introuvable)"
+    },
+    {
+      "id": "gorol",
+      "name": "Gorol Chilli",
+      "country": "CZ",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://www.gorolchilli.cz/eshop/chilli-semena",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Beskides ; 400+ variétés en isolement, tests virologiques annuels ; tri « nejprodávanější » sans paramètre d'URL connu"
+    },
+    {
+      "id": "grainelibre",
+      "name": "La Graine Libre",
+      "country": "FR",
+      "type": "producer",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://www.graine-libre.com/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "Artisan semencier de l'Aude ; 5 piments (Jalapeño, Bonnet d'Évêque, Espelette Gorria) ; flux WooCommerce public"
+    },
+    {
+      "id": "grainesdebambous",
+      "name": "Graines de Bambous",
+      "country": "FR",
+      "type": "reseller",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://www.graines-de-bambous.fr/boutique/graines-du-potager/graines-de-piments/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "~27 noms de piments lus sur la page de catégorie"
+    },
+    {
+      "id": "grainesdefolie",
+      "name": "Graines de Folie",
+      "country": "FR",
+      "type": "reseller",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://grainesdefolie.com/95-piments",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "106 références piment ; PrestaShop, pas de flux public"
+    },
+    {
+      "id": "grainesdelpais",
+      "name": "Graines del Païs",
+      "country": "FR",
+      "type": "producer",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://www.grainesdelpais.com/",
+      "bestsellerSort": false,
+      "agentAccess": "blocked",
+      "seen": "2026-09-22",
+      "note": "Aude, une vingtaine de producteurs bio et biodynamiques ; domaine injoignable (DNS) au 2026-09-22, à retenter"
+    },
+    {
+      "id": "grainesdestyle",
+      "name": "Graines de Style",
+      "country": "FR",
+      "type": "reseller",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://www.graines-de-style.fr/37-graines-de-piments",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "Maine-et-Loire, 500 variétés toutes catégories mais 6 piments seulement"
+    },
+    {
+      "id": "grainesetbio",
+      "name": "Graines et Bio",
+      "country": "FR",
+      "type": "reseller",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "47 références ; revend les marques Sativa, Ernest Turc, Vilmorin, Sainte Marthe ; PrestaShop"
+    },
+    {
+      "id": "grainesgrelin",
+      "name": "Grelin Graines",
+      "country": "FR",
+      "type": "reseller",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://www.graines-grelin-grelinette.fr/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "Savoie, maison de 1928 (grelinette) ; 10 piments dont « Piment de la Bresse » ; flux WooCommerce public"
+    },
+    {
+      "id": "grainespiment",
+      "name": "Graines Piment",
+      "country": "FR",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://grainespiment.com/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "availability": "irregular",
+      "note": "Nouvelle-Aquitaine ; boutique fermée au 2026-09-19"
+    },
+    {
+      "id": "grainessemences",
+      "name": "Graines-Semences",
+      "country": "FR",
+      "type": "reseller",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://www.graines-semences.com/556-piments-poivrons-paprika-capsicum",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "32 références piment/poivron ; PrestaShop"
+    },
+    {
+      "id": "heetstepeper",
+      "name": "Heetste Peper (Dekker Pepper)",
+      "country": "NL",
+      "type": "reseller",
+      "shipsTo": null,
+      "catalogUrl": "https://www.heetstepeper.nl/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Zoetermeer ; 100+ variétés"
+    },
+    {
+      "id": "hippyseed",
+      "name": "The Hippy Seed Company",
+      "country": "AU",
+      "type": "producer",
+      "shipsTo": [
+        "WORLD"
+      ],
+      "catalogUrl": "https://thehippyseedcompany.com/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Australie (pas Royaume-Uni) ; 600+ variétés, graines de leur ferme"
+    },
+    {
+      "id": "inferno",
+      "name": "Inferno Peppers",
+      "country": "FR",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://www.inferno-peppers.fr/categories/graines",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Prunay (Marne) ; 48 références, plants sans pesticide ; production propre des graines non explicite"
+    },
+    {
+      "id": "kokopelli",
+      "name": "Kokopelli",
+      "country": "FR",
+      "type": "reseller",
+      "shipsTo": [
+        "FR",
+        "EU"
+      ],
+      "catalogUrl": "https://kokopelli-semences.fr/fr/c/semences/potageres/legumes-fruits/piments",
+      "bestsellerSort": false,
+      "agentAccess": "blocked",
+      "seen": "2026-09-18",
+      "note": "Association, variétés anciennes, production par un réseau de producteurs ; 403 aux agents"
+    },
+    {
+      "id": "kweek",
+      "name": "Kwekerij KWEEK",
+      "country": "BE",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://kwekerijkweek.be/collections/peper-zaden",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "10 piments cultivés en plein air sans serre"
+    },
+    {
+      "id": "laboiteagraines",
+      "name": "La Boîte à Graines",
+      "country": "FR",
+      "type": "producer",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://www.laboiteagraines.com/categorie-produit/legumes/piments/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "GAEC vendéen certifié AB (Laurent Grelet) ; produit une grande partie de ses semences ; 20 piments bio ; flux WooCommerce public"
+    },
+    {
+      "id": "labonnegraine",
+      "name": "La Bonne Graine",
+      "country": "FR",
+      "type": "reseller",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://www.labonnegraine.com/424-graines-piments",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "Graineterie indépendante depuis 2008 ; 30 variétés de piment ; PrestaShop"
+    },
+    {
+      "id": "magicgarden",
+      "name": "Magic Garden Seeds",
+      "country": "DE",
+      "type": "reseller",
+      "shipsTo": [
+        "EU"
+      ],
+      "catalogUrl": "https://www.magicgardenseeds.com/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Variétés population, ethnobotanique ; peu de piments"
+    },
+    {
+      "id": "millevarietes",
+      "name": "Mille Variétés Anciennes",
+      "country": "FR",
+      "type": "producer",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://www.millevarietesanciennes.org/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "Association-conservatoire (Loir-et-Cher), ferme de Sainte-Marthe en Sologne ; 5 piments dont « Long des Landes » ; flux WooCommerce public"
+    },
+    {
+      "id": "pali2razy",
+      "name": "Pali2Razy",
+      "country": "PL",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://pali2razy.pl/nasiona-chilli/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Graines de leurs propres fruits ; boutique Allegro"
+    },
+    {
+      "id": "passionpiment",
+      "name": "Passion Piment — La Maison du Piment",
+      "country": "FR",
+      "type": "producer",
+      "shipsTo": [
+        "FR",
+        "FR-DOM",
+        "WORLD"
+      ],
+      "catalogUrl": "https://www.passionpiment.com/en/graines-de-piments",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "La Réunion, sol volcanique ; créations maison (La Fournaise)"
+    },
+    {
+      "id": "peperhof",
+      "name": "Peperhof",
+      "country": "BE",
+      "type": "producer",
+      "shipsTo": [
+        "BE",
+        "NL"
+      ],
+      "catalogUrl": "https://peperhof.be/shop/",
+      "bestsellerSort": true,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Overmere ; graines ≤ 3 saisons, passeport FAVV, test ToBRFV"
+    },
+    {
+      "id": "peperzaden",
+      "name": "Peperzaden.nl",
+      "country": "NL",
+      "type": "reseller",
+      "shipsTo": null,
+      "catalogUrl": "https://peperzaden.nl/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "≈ 300 variétés ; origine non précisée"
+    },
+    {
+      "id": "pepperfriends",
+      "name": "Pepperfriends",
+      "country": "IT",
+      "type": "association",
+      "shipsTo": null,
+      "catalogUrl": "https://www.pepperfriends.org/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-18",
+      "note": "Association, base d'espèces sauvages ; pas une boutique — jamais compté dans le niveau"
+    },
+    {
+      "id": "pepperjoes",
+      "name": "Pepper Joe's",
+      "country": "US",
+      "type": "reseller",
+      "shipsTo": null,
+      "catalogUrl": "https://www.pepperjoe.com/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-17",
+      "note": "Amérique du Nord : relevé complet après le premier lot européen (TODO chantier 2, question 6)"
+    },
+    {
+      "id": "pepperworld",
+      "name": "Pepperworld Hot Shop",
+      "country": "DE",
+      "type": "reseller",
+      "shipsTo": null,
+      "catalogUrl": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/",
+      "bestsellerSort": false,
+      "agentAccess": "blocked",
+      "seen": "2026-09-19",
+      "note": "600+ variétés, fondé 2001 par Harald et Renate Zoschke ; boutique 403 aux agents (magazine pepperworld.com lisible)"
+    },
+    {
+      "id": "plantspro",
+      "name": "Plants-Pro",
+      "country": "FR",
+      "type": "reseller",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://plants-pro.com/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "Graines et plants bio pour pros et particuliers ; 8 références piment ; flux WooCommerce public"
+    },
+    {
+      "id": "potagerdesante",
+      "name": "Le Potager de Santé",
+      "country": "FR",
+      "type": "producer",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://www.lepotagerdesante.com/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "Hérault (Pascal et Rachel Poot) ; variétés anciennes sélectionnées sans arrosage ; belle collection de solanacées"
+    },
+    {
+      "id": "puckerbutt",
+      "name": "PuckerButt Pepper Company",
+      "country": "US",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://puckerbuttpeppercompany.com/",
+      "bestsellerSort": false,
+      "agentAccess": "unknown",
+      "seen": null,
+      "note": "Ed Currie ; obtenteur de Carolina Reaper et Pepper X — URL non encore ouverte, à relever avec les obtenteurs hors Europe"
+    },
+    {
+      "id": "realseeds",
+      "name": "The Real Seed Catalogue",
+      "country": "UK",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://www.realseeds.co.uk/hotpeppers.html",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Pays de Galles ; ≈ 50 % des graines produites sur place, variétés population seulement ; Nigel's Outdoors Chilli"
+    },
+    {
+      "id": "reddragon",
+      "name": "Red Dragon Seeds",
+      "country": "UK",
+      "type": "producer",
+      "shipsTo": [
+        "UK",
+        "WORLD"
+      ],
+      "catalogUrl": "https://www.reddragonseeds.co.uk/product-category/chilli-seeds/",
+      "bestsellerSort": true,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Ferme du pays de Galles du Sud ; « Rest of World » 2,95 £, droits de douane à la charge du client"
+    },
+    {
+      "id": "ruhlemanns",
+      "name": "Rühlemann's",
+      "country": "DE",
+      "type": "producer",
+      "shipsTo": [
+        "DE"
+      ],
+      "catalogUrl": "https://www.kraeuter-und-duftpflanzen.de/wuerzkraeuter/chili",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Pépinière ; ≈ 30 variétés en plants et graines ; arrêt des livraisons hors Allemagne"
+    },
+    {
+      "id": "runabergs",
+      "name": "Runåbergs fröer",
+      "country": "SE",
+      "type": "producer",
+      "shipsTo": [
+        "SE"
+      ],
+      "catalogUrl": "https://www.runabergsfroer.se/?m=193",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Semences bio nordiques, en partie multipliées sur place ; fusion avec NordFrö"
+    },
+    {
+      "id": "saintemarthe",
+      "name": "La Ferme de Sainte Marthe",
+      "country": "FR",
+      "type": "producer",
+      "shipsTo": [
+        "FR",
+        "EU"
+      ],
+      "catalogUrl": "https://www.fermedesaintemarthe.com/collections/piments",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "Brain-sur-l'Authion (49) ; une partie des semences produite en propre, le reste sous contrat ; 22 références piment/poivron ; flux Shopify public ; le domaine lafermedesaintemarthe.com renvoie 403"
+    },
+    {
+      "id": "samenchilishop",
+      "name": "Samenchilishop",
+      "country": "DE",
+      "type": "reseller",
+      "shipsTo": [
+        "DE"
+      ],
+      "catalogUrl": "https://www.samenchilishop.de/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Revendeur, Kallmünz ; non retenu comme producteur"
+    },
+    {
+      "id": "saucepiquante",
+      "name": "Sauce-Piquante.fr",
+      "country": "FR",
+      "type": "reseller",
+      "shipsTo": [
+        "FR",
+        "EU"
+      ],
+      "catalogUrl": "https://www.sauce-piquante.fr/",
+      "bestsellerSort": false,
+      "agentAccess": "blocked",
+      "seen": "2026-09-22",
+      "note": "Boutique sauces et graines ; rayon graines confirmé (fiche Carolina Reaper) ; 403 aux agents, page ouverte via scripts/fetch-with-chrome.mjs"
+    },
+    {
+      "id": "saveursvivaces",
+      "name": "Saveurs Vivaces",
+      "country": "FR",
+      "type": "producer",
+      "shipsTo": [
+        "FR"
+      ],
+      "catalogUrl": "https://saveursvivaces.com/product/piment-rustique/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-18",
+      "note": "C. flexuosum « −15 °C » (annonce commerciale)"
+    },
+    {
+      "id": "seaspring",
+      "name": "Sea Spring Seeds",
+      "country": "UK",
+      "type": "producer",
+      "shipsTo": [
+        "UK"
+      ],
+      "catalogUrl": "https://seaspringseeds.co.uk/product-category/vegetable-seeds/chilli-seeds/",
+      "bestsellerSort": true,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Michael et Joy Michaud, Dorset ; obtenteurs du Dorset Naga, Apricot, Spaghetti… ; n'expédie ni vers l'UE ni vers l'Irlande du Nord"
+    },
+    {
+      "id": "semillas",
+      "name": "Semillas.de (ex-Semillas La Palma)",
+      "country": "ES",
+      "type": "producer",
+      "shipsTo": [
+        "EU",
+        "NO",
+        "CH"
+      ],
+      "catalogUrl": "https://www.semillas.de/collections/chilisamen",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Fondé 2001 aux Canaries (Peter Merle), production sur Lanzarote ; catalogue réduit en septembre"
+    },
+    {
+      "id": "seminka-chilli",
+      "name": "Seminka-chilli.cz (Novopacká chilli farma)",
+      "country": "CZ",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://www.seminka-chilli.cz/",
+      "bestsellerSort": false,
+      "agentAccess": "blocked",
+      "seen": "2026-09-19",
+      "note": "Première boutique tchèque spécialisée (2011) ; 403 aux agents"
+    },
+    {
+      "id": "simpsons",
+      "name": "Simpson's Seeds",
+      "country": "UK",
+      "type": "reseller",
+      "shipsTo": [
+        "UK"
+      ],
+      "catalogUrl": "https://www.simpsonsseeds.co.uk/acatalog/Chilli_Pepper_Seeds-p1.html",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Wiltshire ; page « à propos » 404 ; Royaume-Uni seulement"
+    },
+    {
+      "id": "southdevon",
+      "name": "South Devon Chilli Farm",
+      "country": "UK",
+      "type": "producer",
+      "shipsTo": [
+        "UK",
+        "IE"
+      ],
+      "catalogUrl": "https://southdevonchillifarm.co.uk/collections/chilli-seeds",
+      "bestsellerSort": true,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "100+ variétés récoltées sur la ferme, tests de germination ; Irlande via un revendeur"
+    },
+    {
+      "id": "sowdiverse",
+      "name": "Sow Diverse",
+      "country": "IE",
+      "type": "producer",
+      "shipsTo": [
+        "IE",
+        "UK-NI"
+      ],
+      "catalogUrl": "https://sowdiverse.ie/collections/peppers",
+      "bestsellerSort": true,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Cork ; graines « Irish grown » sans chimie"
+    },
+    {
+      "id": "svenskafron",
+      "name": "Svenskafrön.se",
+      "country": "SE",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://xn--svenskafrn-mcb.se/produkt-kategori/chilifroer/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Toutes les graines cultivées en Suède"
+    },
+    {
+      "id": "tummelsta",
+      "name": "Tummelsta Chili",
+      "country": "SE",
+      "type": "producer",
+      "shipsTo": [
+        "EU"
+      ],
+      "catalogUrl": "https://tummelstachili.com/chili-seeds/",
+      "bestsellerSort": true,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "≈ 500 variétés cultivées en Suède, taux de germination documentés ; obtenteur d'Icicle/Istapp, Psychedelic Black Pearl"
+    },
+    {
+      "id": "victoriana",
+      "name": "Victoriana Nursery Gardens",
+      "country": "UK",
+      "type": "producer",
+      "shipsTo": [
+        "UK"
+      ],
+      "catalogUrl": "https://www.victoriananursery.co.uk/Chilli_Pepper_Seeds/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Challock, Kent ; 82 variétés, graines DEFRA ; obtenteur de Fat Bird (2016), Pot Black"
+    },
+    {
+      "id": "vreeken",
+      "name": "Vreeken's Zaden",
+      "country": "NL",
+      "type": "reseller",
+      "shipsTo": [
+        "EU"
+      ],
+      "catalogUrl": "https://www.vreeken.nl/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Dordrecht, fondé 1926"
+    },
+    {
+      "id": "welshdragon",
+      "name": "Welsh Dragon Chilli",
+      "country": "UK",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://welshdragonchilli.weebly.com/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Chris Fowler ; obtenteur de Sugar Rush Peach, Peppapeach ; espèces sauvages"
+    },
+    {
+      "id": "willemse",
+      "name": "Willemse France",
+      "country": "FR",
+      "type": "reseller",
+      "shipsTo": [
+        "FR",
+        "BE",
+        "LU"
+      ],
+      "catalogUrl": "https://www.willemsefrance.fr/collections/graines-de-piments",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-22",
+      "note": "Jardinerie en ligne (Nord) ; 7 références piment/poivron dans le flux Shopify public ; surtout des plants"
+    },
+    {
+      "id": "worldofchillies",
+      "name": "World of Chillies",
+      "country": "UK",
+      "type": "reseller",
+      "shipsTo": null,
+      "catalogUrl": "https://www.worldofchillies.com/chilli-seeds/",
+      "bestsellerSort": false,
+      "agentAccess": "ok",
+      "seen": "2026-09-19",
+      "note": "Sarah Hunt, 60+ variétés, plants"
+    }
   ]
 }
