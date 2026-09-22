@@ -3,7 +3,13 @@
 **Macapa** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes). Formes vendues : red.
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Macapá Red**, *C. chinense* du nord du Brésil (région de Macapá, Amapá) : fruits ronds à blocky de 3–5 cm vert → orange → rouge brillant, fruités-piquants, 80 000–150 000 SHU ; 70–100 cm (Chilibaron). **`macapa-red-cgn-20802` est la même lignée** (accession CGN 20802) — à fusionner.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Macapa Red Chilisamen](https://chilibaron.ch/produkt/macapa-red-chilisamen/) — Chilibaron (Suisse), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Chilibaron)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « tropische Chilisorte (Capsicum chinense), die ursprünglich aus dem Norden Brasiliens stammt » ; « 3–5 cm gross, rundlich bis blockig, glänzend rot » ; « ca. 80'000–150'000 Scoville » ; « Region Macapá ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Macapa Red Chilisamen](https://chilibaron.ch/produkt/macapa-red-chilisamen/) — Chilibaron, Suisse, fiche semence
@@ -12,5 +18,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
   · Ce qu'on y prend : prix 4.90 CHF · espèce annoncée *C. chinense* · forme « red » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

@@ -3,7 +3,17 @@
 **Maules Red Mols Stribet** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Maule's Red Mols Stribet** (« rayé de Mols », ISO chez Gorol) : mutation **striée** du Maule's Red Hot (heirloom Maule 1903, voir lot 17) sélectionnée sur 6 générations par les gens de Molshaven (Danemark) — Bjarne's ; *C. annuum* (s.l.) aux fruits en corne de bélier spiralés de 12–20 × 2–3 cm vert (le plus strié) → orange → rouge, très sucrés, ~20 000 SHU (Bjarne's : force 7+) ; 0,6–1 m. **`maules-red-mols-stribet-original` = même lignée** — à fusionner.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Maule's Red Mols Stribet ISO — Gorol Chilli](https://www.gorolchilli.cz/eshop/maules-red-mols-stribet-iso) — Gorol Chilli (Tchéquie), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© Gorol Chilli)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « Podlouhlé, spíše robustní a většinou spirálovitě zakroucené (…) beraních rohů » ; 12–20 × 2–3 cm ; « okolo 20 tisíc SHU » ; 0,6–1 m ; « Odrůda pochází z Dánska ».
+- [Maule's Red Mols Stribet - Capsicum annuum](https://www.barney.dk/products/maules-red-stribet-mols-c-annuum) — Bjarne's frø og planter (Danemark), fiche semence (niveau D, lue pour `maules-red-mols-stribet-original`)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Histoire », « Stabilité »
+  · Ce qu'on y prend : « variant af den almindelige Maules Red - den er sandsynligvis muteret. Folkene bag Molshaven har selekteret de flotteste stribede frugter » ; « selekteret i 6 generationer ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Maules Red Mols Stribet - ISO](https://www.gorolchilli.cz/eshop/maules-red-mols-stribet-iso) — Gorol Chilli, Tchéquie, fiche semence
@@ -12,5 +22,5 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
   · Ce qu'on y prend : prix 69 Kč · espèce annoncée *C. annuum* (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
