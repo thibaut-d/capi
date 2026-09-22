@@ -3,7 +3,17 @@
 **Cabacinha Laranja** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 5 000 à 8 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : « Petite calebasse orange », *C. chinense* rare du Brésil (origine sans doute sauvage) aux petits fruits de 3–5 cm en forme de **butternut / amphore**, lisses et brillants, vert → orange soutenu, fruités (pêche, abricot), 5 000–8 000 SHU ; plant compact très productif, ornemental et culinaire. Aussi « Cabacina Laranja ». Super Hot Chiles (522) non ouvert.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Cabacinha Laranja — graines](https://www.passionpiment.com/product-page/cabacinha-laranja) — Passion Piment (France), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Passion Piment)**
+  · Pages : « Identité », « Le fruit »
+  · Ce qu'on y prend : *C. chinense* ; Amérique du Sud, « likely wild origin » ; forme de butternut ou d'amphore romaine ; orange ; « sa force modérée », « sa saveur est fruitée » ; rare, peu documentée.
+- [Cabacina Laranja Pepper Seeds](https://www.superhotchiles.com/product/cabacina-laranja-pepper-seeds/) — Super Hot Chiles (États-Unis), fiche semence (niveau D) — **erreur 522 le 2026-09-22, d'après l'extrait de recherche**
+  · Droits : **inspiration seule**
+  · Pages : « Le fruit », « Force »
+  · Ce qu'on y prend : 3–5 cm, lisses et brillants, vert → orange vif ; « fruity flavor reminiscent of peach or apricot » ; 5 000–8 000 SHU ; plant compact et très productif.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Cabacinha Laranja](https://www.coqhot.com/shop/cabacinha-laranja/) — CoqHot, France, fiche semence
@@ -16,5 +26,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 5 000 à
   · Ce qu'on y prend : prix 6,49 € (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

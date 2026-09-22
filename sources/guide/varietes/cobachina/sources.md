@@ -3,7 +3,13 @@
 **Cobachina** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs). Formes vendues : orange.
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 50,000-100,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : *C. chinense* « Cobachina Orange » de Tummelsta, donné pour brésilien ou andin : fruits moyens ronds-irréguliers dressés vert profond → orange vif, fruités-tropicaux (mangue, abricot, agrumes), 50 000–100 000 SHU ; plant compact et touffu de 60–80 cm, 90–120 jours, pot. Obtenteur inconnu ; pas de source indépendante.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Cobachina Orange](https://tummelstachili.com/capsicum-chinense/cobachina-orange/) — Tummelsta Chili (Suède), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : « Identité », « Le fruit », « Force », « Petit pot »
+  · Ce qu'on y prend : *C. chinense* ; « tropical regions of Brazil or the high Andes » ; 50 000–100 000 SHU ; orange vif, fruits moyens ronds ou irréguliers dressés ; « ripe mango, sweet apricot, and hints of citrus » ; 60–80 cm ; 90–120 jours.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Cobachina Orange](https://xn--svenskafrn-mcb.se/produkt/cobachina-orange/) — Svenskafrön.se, Suède, fiche semence
@@ -16,5 +22,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 50,000-1
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 50,000-100,000 Scoville » · forme « orange » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

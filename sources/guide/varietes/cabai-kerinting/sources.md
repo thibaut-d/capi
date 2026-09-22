@@ -3,7 +3,17 @@
 **Cabai Kerinting** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : 15,000-30,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Cabai keriting** (« piment frisé »), *C. annuum* var. *longum* omniprésent en Indonésie (Java Ouest, Sumatra) : fruits fins, longs (~12 cm), tordus-ondulés, peau fine croquante, vert foncé → rouge vif ; force très variable selon les sélections (30 000–170 000 SHU pour les « keriting Medan » dans le chapitre IntechOpen ; 15 000–50 000 chez les vendeurs) ; plant dressé et touffu de 60–90 cm (> 1 m en pot chez Hippy Seed), récolte toute l'année sous les tropiques ; base des sambals. **Même lignée que `cabe-keriting`** (orthographe) — à fusionner.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Diversity and Potency of Capsicum spp. Grown in Indonesia (IntechOpen, 2020)](https://www.intechopen.com/chapters/72985) — C. H. Wijaya, M. Harda, B. Rana — chapitre de livre (IntechOpen), chapitre scientifique (niveau B)
+  · Droits : **réutilisable avec attribution (CC BY 3.0)**
+  · Pages : « Identité », « Le fruit », « Force », « En cuisine »
+  · Ce qu'on y prend : « Cabai Keriting (Capsicum annuum var. Longum) » ; « 30,000 to 170,000 » SHU selon les variétés (keriting Medan) ; fruits fins de ~12 cm, frisés, peau fine ; vert utilisé dans l'ayam cabe hijau ; Java Ouest et Sumatra ; productif 6 mois, 16–32 °C, pH 5–7.
+- [Cabe Keriting Chilli](https://thehippyseedcompany.com/product/cabe-keriting-chilli/) — The Hippy Seed Company (Australie), fiche semence (niveau D)
+  · Droits : **inspiration seule (© The Hippy Seed Company)**
+  · Pages : « Le fruit », « Force »
+  · Ce qu'on y prend : Indonésie ; *C. annuum* ; 5 000–150 000 SHU ; ~12 cm, parois fines, vert foncé → rouge vif ; « sweet and light floral notes » ; > 1 m en pot.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Cabai Kerinting](https://xn--svenskafrn-mcb.se/produkt/cabai-kerinting/) — Svenskafrön.se, Suède, fiche semence
@@ -16,5 +26,5 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : 15,000-30,
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · « 15,000-30,000 Scoville » · type traditionnel / heirloom (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

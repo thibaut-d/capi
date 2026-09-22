@@ -3,7 +3,13 @@
 **Cartel Karen** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 500 000 à 700 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Sélection de Towns-End Chili & Spice (Floride du Sud) : variante « au nom présentable » de leur T-E Black B@stard, lui-même sorti du 7JPN Dark ; *C. chinense* extrêmement productif, un peu fruité, « très fort » sans chiffre (500 000–700 000 SHU chez les vendeurs européens) ; obtenue sans isolement — croisement ou mutation, le vendeur lui-même hésite. Stabilité incertaine.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Cartel Karen (Pepper Seeds)](https://towns-endchiliandspice.com/products/cartel-karen-pepper-seeds) — Towns-End Chili & Spice (États-Unis, sélectionneur), fiche du sélectionneur (niveau D)
+  · Droits : **inspiration seule (© 2026 Towns-End Chili & Spice)**
+  · Pages : « Identité », « Stabilité »
+  · Ce qu'on y prend : dérivé de « T-E Black B@stard, which came from 7JPN Dark » ; *C. chinense* ; « Very Hot » ; « Extremely productive with a little fruity hint » ; non isolé ; « a variation or mutation of 7JPN » possible.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Cartel Karen](https://www.coqhot.com/shop/cartel-karen/) — CoqHot, France, fiche semence
@@ -16,5 +22,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 500 000 
   · Ce qu'on y prend : prix 3.99 GBP (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
