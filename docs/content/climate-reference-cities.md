@@ -2310,7 +2310,13 @@ contre LaGuardia 2 137), Albuquerque (Valley 2 084 contre Intl AP 2 297), Indian
 contre Eagle Creek 1 911) ; faibles : Duluth (Superior 860 contre 864), Cincinnati (Cheviot 1 966 contre
 Lunken 1 969), Madison (47), Portland (OR) (44), Billings (45), Rapid City (57), Grand Junction (89),
 Baton Rouge (68), Nouvelle-Orléans (67), Miami (96), Honolulu (91).
-Mêmes grandeurs que Météo-France, le DWD et l'ECCC.
+Mêmes grandeurs que Météo-France, le DWD et l'ECCC. **Règle d'égalité** (revue des lots mondiaux,
+2026-09-22) : la case E se lit sur le GDD recalculé à partir des douze moyennes arrondies du CSV
+(`classify()`), mais quand ce GDD et le `gddSummerMonthly` du pipeline (moyennes non arrondies) tombent de
+part et d'autre d'un seuil (700, 1 250, 1 800, 2 000), **la valeur du pipeline tranche** ; contrôlé sur les
+323 villes GHCN : un seul cas, Örebro (696 arrondi, 700 pipeline → E3, zone 8) ; les autres villes à
+≤ 5 GDD d'un seuil (Seattle 1 247, Launceston 1 249 / 1 246, Belgrade 1 996 / 1 995, Helsinki 709 / 704,
+San Francisco 1 251 / 1 258) ne changent pas de case.
 
 | Ville | Station GHCN (ID, alt., distance, années complètes) | GDD quotidien | GDD mensuel | Cases | Tn mois chaud | Tn mois froid | Gel (j/an) | Dernière → première gelée (sans gel) | CSV avant (GDD / Tn chaud) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2540,7 +2546,7 @@ Tejar, 13 km dans les terres, 21 a : Tn janvier 15,6 °C contre 18,4 à l'observ
 station de la ville et l'aéroport n'ont que 3 années complètes ; limite E0/E1) et Aguascalientes 14 → 2
 (Jesús María, 10 km : Tn janvier 2,1 °C = H1, juin 13,6 °C, 2 118 GDD — la page portait déjà des cases
 E1 × H0 incompatibles avec la case T). Placements gardés par cases inchangées : Tijuana (Brown Field,
-250 mm, la règle dirait 13 ; zone 1), Wollongong (Bellambi, Tn juillet 10,1 °C, la règle dirait 12 ;
+250 mm, la règle dirait 13 ; zone 1), Wollongong (Bellambi, Tn juillet 10,1 °C ≥ 10, la règle dirait 12 ;
 zone 1). Confirmées sur mesure : Sydney, Perth, Adélaïde (1), Melbourne (3), Canberra, Bendigo (4),
 Hobart (E3 × H0 à 5,1 °C), Launceston, Ballarat, Mount Gambier (5), Darwin, Cancún, Acapulco, San
 Juan, Palikir, Majuro, Koror (11), Brisbane, Cairns, Townsville, Mackay, Rockhampton, Bundaberg, Gold
@@ -2651,8 +2657,9 @@ continental ») → 4, Amsterdam → 5, Dublin → 5 par placement (Phoenix Park
 −3,2 et −4,7 °C = H1, la règle dirait 5 ; Helsinki Kaisaniemi −6,3 = H2 confirmé), Tromsø, Rovaniemi,
 Reykjavik → 9 ; **6 sur mesure** — Cluj 8 → 7 (1 272 GDD, E2 par 22), Voronej 8 → 7 (1 273, E2 par 23),
 Tampere 9 → 8 (Siilinkari, au bord du lac : Tn juillet 14,3 °C ≥ 13 = E3, 647 GDD), Uppsala 9 → 5 (755 GDD,
-Tn janvier −5,0 °C = H1 au seuil exact), Örebro 5 → 9 (696 GDD, E4 par 4), Stavanger 5 → 9 (Sola, la
-station de la page : 549 GDD ici contre 644 sur la page, Tn juillet 12,7 < 13). Ces deux derniers cas
+Tn février −5,0 °C = H1 au seuil exact), Örebro 5 → **8** (696 GDD sur les moyennes arrondies, 700 sur celles
+du pipeline : la règle d'égalité donne E3 ; H2 à −5,2), Stavanger 5 → 9 (Sola, la station de la page : 549 GDD
+ici contre 644 sur la page, Tn août 12,7 < 13). Örebro et Stavanger
 tiennent à la **définition de la moyenne** : GHCN donne TM = (Tn + Tx) / 2, les pages scandinaves
 publient la moyenne des 24 h (SMHI, MET Norway, FMI), plus basse de 0,3-0,5 °C l'été — soit ≈ 100 GDD à
 ces latitudes ; la marge est dans la remarque. Placements gardés (cases inchangées) : Genève (E2 × H1, la
@@ -2798,7 +2805,7 @@ modifiées (écarts sous les seuils), 12 hors rayon.
 | Linköping | SE | LINKOEPING-MALMSLAETT (SW000008525, 93 m, 5 km, 30 a) | **711** | 642 | E4 × H1 | 11.6 (juil.) | -4.7 | 125.5 | 10 mai → 3 oct. (146 j) | 693 / 12 | Subarctique et subpolaire |
 | Luleå | SE | LULEA FLYGPLATS (SWE00140554, 17 m, 5 km, 30 a) | **498** | 437 | E4 × H2 | 12.4 (juil.) | -13.4 | 187 | 15 mai → 23 sept. (131 j) | 434 / 12.4 | Subarctique et subpolaire |
 | Malmö | SE | MALMO A (SWE00137534, 20 m, 6 km, 30 a) | **942** | 878 | E3 × H1 | 13.7 (août) | -1 | 69.3 | 20 avr. → 25 oct. (188 j) | 867 / 13.7 | Nordique et continental frais ⚠ |
-| Örebro | SE | OREBRO_A (SWE00138816, 53 m, 10 km, 24 a) | **760** | 700 | E4 × H2 | 11.9 (juil.) | -5.2 | 123 | 11 mai → 29 sept. (142 j) | 748 / 12.3 | Océanique frais → **Subarctique et subpolaire** |
+| Örebro | SE | OREBRO_A (SWE00138816, 53 m, 10 km, 24 a) | **760** | 700 | E3 × H2 (règle d'égalité) | 11.9 (juil.) | -5.2 | 123 | 11 mai → 29 sept. (142 j) | 748 / 12.3 | Océanique frais → **Nordique et continental frais** |
 | Östersund | SE | ROSTA (SWE00140002, 360 m, 8 km, 21 a) | **418** | 342 | E4 × H2 | 10.4 (juil.) | -9.6 | 174.3 | 20 mai → 29 sept. (132 j) | 366 / 11.1 | Subarctique et subpolaire |
 | Stockholm | SE | STOCKHOLM (SWM00002485, 44 m, 3 km, 30 a) | **940** | 883 | E3 × H1 | 14.8 (juil.) | -3.2 | 95.2 | 20 avr. → 1 nov. (195 j) | 816 / 14.8 | Nordique continental → **Nordique et continental frais** ⚠ |
 | Sundsvall | SE | SUNDSVALLS FLYGPLATS (SWE00115961, 4 m, 16 km, 30 a) | **528** | 469 | E4 × H2 | 11.4 (juil.) | -10.3 | 182.8 | 19 mai → 25 sept. (130 j) | 510 / 11.7 | Subarctique et subpolaire (hors rayon) |

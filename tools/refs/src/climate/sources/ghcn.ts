@@ -86,8 +86,11 @@ export function inventoryYears(e: Partial<Record<Element, Span>> | undefined): n
  * Le suffixe « A » des stations canadiennes n'est pas retenu (le Canada a sa source nationale, et en
  * Suède « HOLMOGADD A » est une station automatique).
  */
-const AIRPORT_WORDS = "AP|ARPT|AIRPORT|AIRPT|AIRSTRIP|AIRFIELD|AIRPARK|INTL?|INT'L|FLD|FIELD|RGNL|MUNI|AFB|NAS|AAF|MCAS|ASOS|AIR TERMINAL|JETPORT|AERO|AEROP|AERODROME|AERODROMO?|AEROPUERTO|AEROPORTO?|AEROPARQUE|FAP|LENTOASEMA|LENTOKENTTA|LUFTHAVN|FLYGPLATS|FLUGPLATZ|FLUGHAFEN|HAVALIMANI";
-const AIRPORT_NAME = new RegExp(`(^|[\\s\\-/(.,])(${AIRPORT_WORDS})($|[\\s\\-/).,])`);
+/** Abréviations à l'américaine : entre espaces, tirets ou barres seulement — pas entre parenthèses (« BATA (RIO MUNI) », « SHANNON (SOUTHERN FIELD) » ne sont pas des aéroports). */
+const AIRPORT_ABBREV = "AP|ARPT|AIRPT|AIRPARK|INTL?|INT'L|FLD|FIELD|RGNL|MUNI|AFB|NAS|AAF|MCAS|ASOS|AIR TERMINAL|JETPORT";
+/** Mots entiers, toutes langues : délimiteurs élargis à « ( ) . , » (« HOLZDORF (FLUGPLATZ) », « AEROP.INTERNACIONAL »). */
+const AIRPORT_WORDS = "AIRPORT|AIRSTRIP|AIRFIELD|AERO|AEROP|AERODROME|AERODROMO?|AEROPUERTO|AEROPORTO?|AEROPARQUE|FAP|LENTOASEMA|LENTOKENTTA|LUFTHAVN|FLYGPLATS|FLUGPLATZ|FLUGHAFEN|HAVALIMANI";
+const AIRPORT_NAME = new RegExp(`(^|[\\s\\-/])(${AIRPORT_ABBREV})($|[\\s\\-/])|(^|[\\s\\-/(.,])(${AIRPORT_WORDS})($|[\\s\\-/).,])`);
 /** Mot d'aéroport tronqué par la limite de 30 caractères du catalogue (au moins 4 lettres, en fin de nom). */
 const AIRPORT_TRUNCATED = /(^|[\s\-/(.,])(AIRP[A-Z]*|AERO[A-Z]*|LENTO[A-Z]*|LUFTH[A-Z]*|FLYGP[A-Z]*|FLUGP[A-Z]*|FLUGH[A-Z]*|HAVAL[A-Z]*)$/;
 export function airportTier(st: GhcnStation | string): 0 | 1 | 2 {
