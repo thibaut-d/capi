@@ -33,8 +33,9 @@ import {
   HEAT_KEY, LICENSE_KEY, LIGHT_KEY, PRUNING_KEY, REASON_KEY, RESIST_KEY, ROLE_KEY, SEEDS_KEY,
   SHORT_SEASON_KEY, STABILITY_KEY, TIER_KEY, VERDICT_BY_HEAT, VERDICT_BY_LEVEL, VERDICT_BY_SEEDS,
   accentFrom, ccLabel, countedSuppliers, fill, initials, joinNames, orderSuppliers, readLabel,
-  regionName, scaleReference, shipping, slugTitle, type Verdict,
+  regionName, scaleReference, shipping, slugTitle, speciesKicker, type Verdict,
 } from '../../../lib/fiche';
+import { varietySummaryProps } from '../../../lib/variety-card';
 
 export async function getStaticPaths() {
   const varieties = await getCollection('varieties');
@@ -78,7 +79,7 @@ const words = name.split(' ');
 const titleAccent = words.length > 1 ? words[words.length - 1] : undefined;
 const subtitle = v.subtitle ? p(v.subtitle) : undefined;
 const species = v.chili?.species;
-const kicker = species === undefined || species === 'other' ? T('speciesOther') : `Capsicum ${species}`;
+const kicker = speciesKicker(species, T('speciesOther'));
 const heroImage = picture(v.images?.hero);
 const heroCredit = credit(v.images?.hero);
 const heroAnnotation = v.annotations.find((a) => a.image === 'hero');
@@ -325,13 +326,10 @@ const sections: { id: string; label: string }[] = [
   ...(has.forms ? [{ id: 'formes-et-proches', label: T('formsAndRelated') }] : []),
   ...(has.suppliers ? [{ id: 'ou-trouver', label: T('suppliers') }] : []),
 ];
-// Carte résumé : la projection « carte » de la fiche (§ 1), seulement si elle a de quoi montrer.
-const summaryScores = pepperScores.map((s) => ({ icon: s.icon, label: s.label, value: s.value, outOf: T('outOf'), locale: lang }));
-const summaryFacts = [
-  ...(v.plant ? [{ icon: 'ruler', text: `${range(v.plant.heightCm.range)} cm` }] : []),
-  ...(tr ? [{ icon: 'timer', text: `${range(tr.maturationDays.range)} ${T('daysShort')}` }] : []),
-];
-const hasSummary = !!heroImage || summaryScores.length > 0;
+// Carte résumé : la projection « carte » de la fiche (§ 1), la même que le catalogue — jamais une
+// seconde liste de champs tenue à la main ici.
+const summary = varietySummaryProps(v, { lang, T, crop, images: images.map((i) => i.data) });
+const hasSummary = !!summary.image || summary.scores.length > 0;
 ---
 
 <Base lang={lang} title={name} description={subtitle ?? p(v.identity.origin)} indexable wide>
@@ -625,15 +623,6 @@ const hasSummary = !!heroImage || summaryScores.length > 0;
       </footer>
     </div>
 
-    {hasSummary && (
-      <SummaryCard
-        name={name}
-        kicker={kicker}
-        scores={summaryScores}
-        facts={summaryFacts}
-        {...(tierKey ? { tier: T(tierKey) } : {})}
-        {...(heroImage ? { image: heroImage.src, imageAlt: heroImage.alt, imageWidth: heroImage.width, imageHeight: heroImage.height } : {})}
-      />
-    )}
+    {hasSummary && <SummaryCard {...summary} />}
   </div>
 </Base>

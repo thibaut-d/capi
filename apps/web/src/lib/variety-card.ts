@@ -78,10 +78,13 @@ const common = (v: Variety, ctx: CardContext) => {
         tierTag: card.tier,
       };
 
-  /** Hauteur · port · jours. `long` ajoute le point de départ des jours, que la compacte n'a pas la place de dire. */
+  /**
+   * Hauteur · port · jours. `long` est la carte pleine : elle seule montre le **port** et le point
+   * de départ des jours (§ 3 — la compacte se tient à photo, nom, notes, hauteur, jours, niveau).
+   */
   const facts = (long: boolean): Icon[] => [
     ...(card.heightCm ? [{ icon: 'ruler', text: `${range(card.heightCm)} cm` }] : []),
-    ...(card.habit ? [{ icon: 'herb', text: card.habit }] : []),
+    ...(long && card.habit ? [{ icon: 'herb', text: card.habit }] : []),
     ...(card.maturationDays
       ? [{
           icon: 'timer',
@@ -92,12 +95,14 @@ const common = (v: Variety, ctx: CardContext) => {
 
   return {
     card,
+    // La photo reste à part : le rail de la fiche longue la reprend, mais pas le lien ni le niveau
+    // de titre (la carte résumé n'est qu'un rappel, sans élément focalisable — design § 4.3).
+    picture,
     identity: {
       href: `/${lang}/varietes/${card.id}/`,
       name: card.name,
       ...(card.f1 ? { f1: T('f1Label') } : {}),
       ...(ctx.level ? { level: ctx.level } : {}),
-      ...picture,
     },
     credit,
     tier,
@@ -108,10 +113,11 @@ const common = (v: Variety, ctx: CardContext) => {
 
 /** La carte pleine (§ 3) : plus l'espèce, les arômes et les une ou deux particularités. */
 export const varietyCardProps = (v: Variety, ctx: CardContext): VarietyCardProps => {
-  const { card, identity, credit, tier, scores, facts } = common(v, ctx);
+  const { card, identity, picture, credit, tier, scores, facts } = common(v, ctx);
   const { T } = ctx;
   return {
     ...identity,
+    ...picture,
     ...credit,
     ...tier,
     kicker: speciesKicker(card.species, T('speciesOther')),
@@ -126,13 +132,33 @@ export const varietyCardProps = (v: Variety, ctx: CardContext): VarietyCardProps
   };
 };
 
+/**
+ * La carte résumé du rail droit de la fiche longue (design § 4.3) : la **même** projection, moins
+ * le lien et les particularités — tout ce qu'elle montre est déjà dans la colonne de lecture, elle
+ * n'est qu'un rappel collant (d'où `SummaryCard`, sans lien ni élément focalisable).
+ */
+export type VarietySummaryProps = Partial<Picture> & {
+  name: string; kicker: string; tier?: string; scores: Score[]; facts: Icon[];
+};
+export const varietySummaryProps = (v: Variety, ctx: CardContext): VarietySummaryProps => {
+  const { card, identity, picture, tier, scores, facts } = common(v, ctx);
+  return {
+    name: identity.name,
+    ...picture,
+    kicker: speciesKicker(card.species, ctx.T('speciesOther')),
+    ...(tier.tier === undefined ? {} : { tier: tier.tier }),
+    scores,
+    facts: facts(false),
+  };
+};
+
 /** La carte compacte : une ligne et demie ; une fiche `infoOnly` y dit son absence, sans notes. */
 export const varietyCardCompactProps = (v: Variety, ctx: CardContext): VarietyCardCompactProps => {
-  const { card, identity, tier, scores, facts } = common(v, ctx);
+  const { card, identity, picture, tier, scores, facts } = common(v, ctx);
   const { T } = ctx;
   // Fiche « information seulement » : ni notes, ni chiffres — on ne les a pas, on dit pourquoi.
   if (card.unavailableReason) {
-    return { ...identity, unavailable: T('notSold'), unavailableNote: T(REASON_KEY[card.unavailableReason]) };
+    return { ...identity, ...picture, unavailable: T('notSold'), unavailableNote: T(REASON_KEY[card.unavailableReason]) };
   }
-  return { ...identity, ...tier, scores, facts: facts(false) };
+  return { ...identity, ...picture, ...tier, scores, facts: facts(false) };
 };
