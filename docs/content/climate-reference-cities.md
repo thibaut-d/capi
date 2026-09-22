@@ -3146,3 +3146,62 @@ Santiago −155, Cayenne −131, Saint-Domingue −107, Papeete Tn +1,1 (Faa'a),
 | Lima | PE | JORGE CHAVEZ INTL (PEM00084628, 34.4 m, 10 km, 21 a) | 235 / 200 | **2349** | 2350 | T × H0 | 20.7 (févr.) | 15.3 | CSV | 2557 / 21 / 15.3 | Aride et désertique ⚠ |
 | Papeete | PF | TAHITI-FAAA (FP000091938, 3 m, 5 km, 30 a) | 221 / 243 | **3665** | 3671 | E0 × H0 | 24.5 (mars) | 21.5 | 1547 mm | 3603 / 23.4 / 21.1 | Tropical de plaine |
 | Salto (UY) | UY | COMODORO PIERRESTEGUI (ARM00087395, 34.1 m, 11 km, 21 a) | 313 / 172 | **2624** | 2631 | E1 × H0 | 19.7 (janv.) | 7.1 | CSV | 2630 / 19.1 / 7.1 | Subtropical chaud à hiver doux ⚠ |
+
+#### Lot 4 — Afrique : 0 → 24 villes couvertes sur 125 (2026-09-22)
+
+55 codes rejoués, 0 téléchargement, 0 échec. **24 villes** passent en synoptique : Afrique du Sud 0 → 7 (Le Cap,
+Johannesburg, Durban, Pretoria, Gqeberha, Bloemfontein, Kimberley), Maroc 0 → 5 (Casablanca, Marrakech, Rabat,
+Tanger, Oujda), Algérie 0 → 4 (Alger, Biskra, Oran, Constantine), Égypte 2 (Alexandrie, Assouan), Tunisie 2 (Tunis,
+Kairouan), Toamasina, Saint-Denis (Réunion), Windhoek, Niamey. L'Afrique subsaharienne reste presque entière sans
+station : 101 villes, 41 sans candidate à l'inventaire (Le Caire, Kampala, Port-Louis, Lusaka…),
+60 trop clairsemées — Nairobi 19, Harare 18, Victoria (Seychelles) 18, Saint-Louis (SN) 19 (**4 villes à 18-19
+années**) ; Mombasa 16, Tripoli 16, Zanzibar 15, Dar es Salaam 11, Maputo 11, Nampula 11, Dodoma 10, Mwanza 10 ;
+Khartoum 9, Dakar 7, Antananarivo 7, Addis-Abeba 6, Accra 5, Lagos 4, Kinshasa 4, Abidjan 2, Luanda 0. Séries 20-30 années comptées (médiane
+25), distance médiane 8 km (aéroports), 4 hors rayon (Le Cap 17 km, Johannesburg 21, Pretoria 19, Assouan 18 : JSON
+seulement). TMIN 215-340 j/an, TMAX 264-352. Pluie GHCN complète : Tunis (474 mm), Kairouan (322 mm) ; 19 lisent le
+CSV ; Le Cap, Johannesburg, Durban n'ont pas de pluie du tout.
+
+**Zones** : **2 changées** — **Durban** (libellé « hors périmètre » → 12, placement documenté ; Durban Intl mesure
+T × H0 — Tn 10,6-21,2, amplitude < 8 —, la règle dirait 14), **Saint-Denis (Réunion) 11 → 12** (Tn du mois froid
+17,9 sur mesure, la page 18,2 : limite E0/E1 signalée). Placements gardés (⚠) : **Alger** (zone 1 documentée ;
+Dar El Beida, 15 km dans les terres, mesure E1 × H1 à Tn janvier 4,9 contre 5,5), **Windhoek** (zone 14
+documentée ; E1 × H0 mesuré, Tn juillet 7,3 contre 6,2, amplitude trop forte pour T), **Le Cap** (zone 1
+documentée ; Cape Town Intl à 17 km, hors rayon, mesure E2 × H0 à 1 959 GDD contre 2 114 : la règle dirait 3),
+Kairouan (zone 13 sur cases E1 × H0 inchangées ; pluie GHCN 322 mm et 8 mois secs — la règle dirait 1).
+19 confirmées : Johannesburg 4, Pretoria, Bloemfontein, Kimberley, Constantine 2, Gqeberha 14 (T × H0 confirmé),
+Oran, Casablanca, Rabat, Tanger, Tunis 1, Alexandrie, Assouan, Biskra, Marrakech, Oujda 13, Toamasina, Niamey 12.
+Règle d'égalité (456 villes) : Johannesburg 1 804 / 1 802, Gqeberha 2 008 / 2 005 (T), aucun nouveau cas.
+Écarts notables : Pretoria −324 GDD (Irene, 19 km, hors rayon : Tn janvier 16,2 contre 18,0), Le Cap −155 (hors
+rayon), Oujda −140, Tanger +128 (Tn août 19,8 contre 19,1, Tn janvier 7,8 contre 8,8), Windhoek +109, Constantine
+−95, Marrakech −92, Tunis −89.
+
+**CSV** : **15 lignes, 179 cellules** (`tmp/syn-lot4-csv-changes.md`) ; 9 non mises à jour (4 hors rayon, 5 sous
+les seuils) ; aucune colonne de gel touchée. Marges : Saint-Denis, Alger, Windhoek, Kairouan, Durban.
+`climate-zones.md` : Durban (zone 12), Alger (zone 1), Windhoek (zone 14) annotés « placement gardé ».
+
+| Ville | Pays | Station GHCN (ID, alt., distance, années comptées) | TMIN / TMAX (j/an) | GDD quotidien (TAVG) | GDD mensuel | Cases | Tn mois chaud | Tn mois froid | Pluie | CSV avant (GDD / Tn chaud / Tn froid) | Zone |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Alger | DZ | ALGER-DAR EL BEIDA (AG000060390, 24 m, 15 km, 22 a) | 282 / 306 | **2517** | 2519 | E1 × H1 | 20.1 (août) | 4.9 | CSV | 2560 / 20.4 / 5.5 | Méditerranéen littoral ⚠ |
+| Biskra | DZ | BISKRA (AGE00147718, 125 m, 1 km, 25 a) | 288 / 307 | **3957** | 3989 | E1 × H0 | 27.7 (juil.) | 6.7 | CSV | 3972 / 28 / 6.9 | Aride et désertique |
+| Constantine | DZ | MOHAMED BOUDIAF INTL (AGM00060419, 690.4 m, 10 km, 25 a) | 256 / 287 | **2295** | 2287 | E1 × H1 | 18.3 (août) | 2.1 | CSV | 2380 / 18.5 / 2.3 | Subtropical humide et méditerranéen intérieur |
+| Oran | DZ | ES SENIA (AGM00060490, 89.9 m, 8 km, 25 a) | 271 / 284 | **2541** | 2542 | E1 × H0 | 20.5 (août) | 5.1 | CSV | 2620 / 21 / 5.4 | Méditerranéen littoral |
+| Alexandrie | EG | ALEXANDRIA INTL (EGM00062318, -1.8 m, 4 km, 27 a) | 234 / 290 | **3082** | 3083 | E1 × H0 | 24.1 (août) | 9 | CSV | 3100 / 24.4 / 9.5 | Aride et désertique |
+| Assouan | EG | ASSWAN (EG000062414, 200 m, 18 km, 24 a) | 294 / 315 | **4739** | 4776 | E1 × H0 | 27.7 (août) | 9.9 | CSV | 4790 / 27.9 / 10 | Aride et désertique (hors rayon) |
+| Casablanca | MA | ANFA (MOM00060155, 61.9 m, 6 km, 23 a) | 262 / 289 | **2356** | 2382 | E1 × H0 | 20.8 (août) | 8.7 | CSV | 2405 / 21 / 8.9 | Méditerranéen littoral |
+| Marrakech | MA | MENARA (MOM00060230, 467.9 m, 5 km, 24 a) | 222 / 279 | **3071** | 3072 | E1 × H0 | 21.2 (août) | 5.9 | CSV | 3162 / 21.1 / 5.9 | Aride et désertique |
+| Oujda | MA | OUJDA (MOE00147755, 468 m, 11 km, 25 a) | 263 / 292 | **2431** | 2437 | E1 × H1 | 19 (août) | 3.8 | CSV | 2575 / 19.4 / 4.3 | Aride et désertique |
+| Rabat | MA | SALE (MOM00060135, 84.1 m, 9 km, 26 a) | 259 / 300 | **2198** | 2199 | E1 × H0 | 18.1 (août) | 7 | CSV | 2213 / 18.3 / 7.2 | Méditerranéen littoral |
+| Tanger | MA | TANGIER CITY (MOE00147752, 86 m, 2 km, 25 a) | 215 / 264 | **2372** | 2374 | E1 × H0 | 19.8 (août) | 7.8 | CSV | 2247 / 19.1 / 8.8 | Méditerranéen littoral |
+| Toamasina | MG | TOAMASINA (MA000067095, 6 m, 4 km, 23 a) | 286 / 331 | **3332** | 3390 | E1 × H0 | 23 (févr.) | 17.1 | CSV | 3358 / 23.2 / 17.3 | Subtropical chaud à hiver doux |
+| Windhoek | NA | WINDHOEK (WA007401540, 1700 m, 2 km, 20 a) | 311 / 348 | **2712** | 2765 | E1 × H0 | 17.4 (janv.) | 7.3 | CSV | 2655 / 17.2 / 6.2 | Tropical d'altitude ⚠ |
+| Niamey | NE | NIAMEY AERO (NG000001052, 216 m, 3 km, 28 a) | 262 / 294 | **4509** | 4578 | E1 × H0 | 28.8 (mai) | 17 | CSV | 4587 / 28.3 / 16.9 | Subtropical chaud à hiver doux |
+| Saint-Denis (Réunion) | RE | ST DENIS GILLOT (REM00061980, 20.1 m, 6 km, 26 a) | 258 / 319 | **3303** | 3314 | E1 × H0 | 23.5 (févr.) | 17.9 | CSV | 3351 / 23.7 / 18.2 | Tropical de plaine → **Subtropical chaud à hiver doux** |
+| Kairouan | TN | KAIROUAN (TSE00147773, 60 m, 1 km, 29 a) | 273 / 309 | **3281** | 3288 | E1 × H0 | 23.3 (août) | 7.1 | 322 mm | 3355 / 23.5 / 7.4 | Aride et désertique ⚠ |
+| Tunis | TN | CARTHAGE (TSM00060715, 6.7 m, 7 km, 26 a) | 233 / 281 | **2899** | 2901 | E1 × H0 | 22.5 (août) | 7.4 | 474 mm | 2991 / 22.9 / 8.1 | Méditerranéen littoral |
+| Bloemfontein | ZA | BLOEMFONTEIN AIRPOR (SF002613650, 1354 m, 9 km, 26 a) | 287 / 338 | **2165** | 2165 | E1 × H1 | 14.9 (janv.) | -2.6 | CSV | 2167 / 15.1 / -2.3 | Subtropical humide et méditerranéen intérieur |
+| Durban | ZA | DURBAN INTL (SFM00068588, 10.1 m, 15 km, 27 a) | 298 / 343 | **2705** | 2718 | T × H0 | 21.2 (févr.) | 10.6 | — | 2758 / 21.3 / 10.8 | hors périmètre → **Subtropical chaud à hiver doux** ⚠ |
+| Gqeberha (Port Elizabeth) | ZA | PORT ELIZABETH INTL (SFM00068842, 68.9 m, 3 km, 30 a) | 249 / 314 | **2003** | 2005 | T × H0 | 17.1 (févr.) | 7.2 | CSV | 2071 / 17.6 / 7.9 | Tropical d'altitude |
+| Johannesburg | ZA | JOHANNESBURG INTL (SFM00068368, 1694.1 m, 21 km, 28 a) | 270 / 326 | **1788** | 1802 | E2 × H1 | 14.5 (janv.) | 3.4 | — | 1770 / 14.9 / 3.5 | Tempéré de plaine (hors rayon) |
+| Kimberley | ZA | KIMBERLEY (SF000068438, 1196 m, 8 km, 27 a) | 319 / 352 | **2631** | 2640 | E1 × H1 | 17 (janv.) | 1 | CSV | 2640 / 17.3 / 1.4 | Subtropical humide et méditerranéen intérieur |
+| Le Cap | ZA | CAPE TOWN INTL (SFM00068816, 46 m, 17 km, 25 a) | 260 / 336 | **1959** | 1960 | E2 × H0 | 16.3 (janv.) | 6.7 | — | 2114 / 16.6 / 7.4 | Méditerranéen littoral ⚠ (hors rayon) |
+| Pretoria | ZA | PRETORIA/IRENE (SFM00068263, 1500 m, 19 km, 20 a) | 340 / 351 | **2167** | 2196 | E1 × H1 | 16.2 (janv.) | 4.8 | CSV | 2519 / 18 / 4.6 | Subtropical humide et méditerranéen intérieur (hors rayon) |
