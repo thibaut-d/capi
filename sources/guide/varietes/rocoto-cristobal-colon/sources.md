@@ -3,7 +3,17 @@
 **Rocoto Cristobal Colon** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : *C. pubescens* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Rocoto Cristóbal Colón** = `rocoto-cristobal-columbo` (ChiliLovers : rocoto andin classique nommé d'après Christophe Colomb, fruits ronds à cordiformes vert → **orange**, 30 000–60 000 SHU, > 150 cm) ; Bjarne's : grandes feuilles, fruits épais juteux, force 9 (texte générique identique au Choco Grande). **À fusionner** (une fiche, graphie espagnole).
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Rocoto Cristobal Colon - C. pubescens](https://www.barney.dk/products/rocoto-cristobal-colon-c-pubescens) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Le fruit », « Force »
+  · Ce qu'on y prend : « En super flot plante med store blade. Frugterne er som de andre rocotoer tykkødede og meget saftige. De er ret stærke – styrke 9 » — même lignée que `rocoto-cristobal-columbo`.
+- [Rocoto Cristobal Columbo](https://chililovers.nu/produkt/rocoto-cristobal-columbo/) — ChiliLovers.nu (Suède), fiche semence (niveau D, lue pour `rocoto-cristobal-columbo`)
+  · Droits : **inspiration seule (© ChiliLovers.nu)**
+  · Pages : « Identité », « Le fruit »
+  · Ce qu'on y prend : orange à maturité, 30 000–60 000 SHU, ≥ 150 cm.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Rocoto Cristobal Colon - C. pubescens](https://www.barney.dk/products/rocoto-cristobal-colon-c-pubescens) — Bjarne's frø og planter, Danemark, fiche semence
@@ -12,5 +22,5 @@ Espèce annoncée : *C. pubescens* (1) — à confirmer. SHU annoncés : aucun (
   · Ce qu'on y prend : prix 20.00 · espèce annoncée *C. pubescens* (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
