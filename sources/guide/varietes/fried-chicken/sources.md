@@ -1,6 +1,6 @@
 # Sources — fried-chicken
 
-**Fried Chicken** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Fried Chicken** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (3) — à confirmer. SHU annoncés : 1 000 000 à 1 500 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
 **Ce qu'on sait (2026-09-22)** : Superhot *C. chinense* de Rocco Maltesi (Italie, vers 2016–2017) : BBG Mammp × Jay's Peach Ghost Scorpion, d'abord appelé « Bubblegum Skin » / « BubbleSkin », rebaptisé en 2023 après des photos (Jeff Hobbs, Alex Casillas) évoquant du poulet frit ; fruits couleur pâte à frire, un peu sucrés et terreux ; « proche de 1 000 000 SHU » (pas de mesure) ; plant > 1,5 m. Super Hot Chiles rappelle que certains vendeurs omettent le nom de l'obtenteur.

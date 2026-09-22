@@ -1,6 +1,6 @@
 # Sources — clavo
 
-**Clavo** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs). Formes vendues : peach, red.
+**Clavo** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : peach, red.
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Clavo** (« clou »), sélection d'Atlantic Pepper Seeds (Canada) en formes Red et Peach : *C. chinense* aux fruits anguleux « forgés » aux flancs bombés, vert → orange → rouge (ou pêche), arôme salé-tomate inhabituel, chair sucrée et juteuse, chaleur habanero montante (~100 000+ SHU) sans atteindre les superhots ; plant compact, charpenté, couvert de fruits, bonsaï possible, très facile.

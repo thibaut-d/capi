@@ -1,6 +1,6 @@
 # Sources — dulce-estrella
 
-**Dulce Estrella** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Dulce Estrella** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Dulce Estrella** (« douce étoile », titre Pepperworld), poivron doux non identifié ; page refusée (Cloudflare) — fiche courte.

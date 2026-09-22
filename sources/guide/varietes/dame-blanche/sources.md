@@ -1,6 +1,6 @@
 # Sources — dame-blanche
 
-**Dame Blanche** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Dame Blanche** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : sélection en cours.
 
 **Ce qu'on sait (2026-09-22)** : **Dame Blanche**, création de **Mathieu (CoqHot)**, France : Sugar Rush Peach × White Lightning Bolt, plant vigoureux de 80–100 cm, fruits **ivoire** sinueux de 7–12 cm, chaleur modérée ; nommée d'après la légende. Espèce (baccatum × chinense ?) et génération non précisées.

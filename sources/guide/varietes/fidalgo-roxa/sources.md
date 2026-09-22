@@ -1,6 +1,6 @@
 # Sources — fidalgo-roxa
 
-**Fidalgo Roxa** — lignée relevée le 2026-09-20 dans les catalogues de **7 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Fidalgo Roxa** — lignée relevée le 2026-09-20 dans les catalogues de **9 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (5) — à confirmer. SHU annoncés : 10,000-50,000 Scoville · 100 000 SHU · 50 000–100 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom, population fixée.
 
 **Ce qu'on sait (2026-09-21)** : *C. chinense* brésilien de la petite famille « Roxa » : plant ≈ 80–100 cm aux tiges sombres et feuilles teintées de pourpre, fleurs blanc et violet, petites lanternes 2–3 cm violet foncé → pêche/orange (roses striées de blanc selon un vendeur italien) ; piquant très contradictoire selon les vendeurs (10 000–15 500, 60 000–100 000, ≈ 100 000 SHU) ; fruité intense, poudre rose-violet.

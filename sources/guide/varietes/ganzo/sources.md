@@ -1,6 +1,6 @@
 # Sources — ganzo
 
-**Ganzo** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : peach.
+**Ganzo** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : peach.
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 650,000 Scoville · 500 000 à 600 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : sélection en cours.
 
 **Ce qu'on sait (2026-09-22)** : La lignée vendue en Europe est le **Ganzo Peach** de Giancarlo « Faddas » Fadda (Faddas Peppers) : Chupetinho White × Reaper Pink, *C. chinense*, fruits violet → pêche, lisses avec parfois une queue tordue, sucré-fruité et acidulé ; 250 000–400 000 SHU chez Tyler Farms contre 500 000–800 000 chez les vendeurs européens — **contradiction** à afficher ; Fatalii Seeds vend la génération F8, plant très haut et productif, facile.

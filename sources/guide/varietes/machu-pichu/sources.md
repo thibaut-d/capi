@@ -1,6 +1,6 @@
 # Sources — machu-pichu
 
-**Machu Pichu** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Machu Pichu** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Machu Pichu** (Picchu), piment péruvien des contreforts andins (Red Dragon) : fruits de 7–10 cm à paroi épaisse vert foncé → **brun chocolat**, fumé-terreux-fruité, 5 000–10 000 SHU ; vigoureux, productif, tolère le frais. Espèce non précisée (annuum probable) ; lignée non documentée ailleurs.

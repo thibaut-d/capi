@@ -1,6 +1,6 @@
 # Sources — elefant
 
-**Elefant** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Elefant** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : 20.000–40.000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Elefant**, piment traditionnel d'Europe de l'Est (Chilibaron) : *C. annuum* de 70–90 cm aux longs fruits fins **liégés** vert → rouge profond, paroi fine, 20 000–40 000 SHU ; séchage, fumage, ragoûts. Distinct des poivrons « oreille d'éléphant » (`elephants-ear`).

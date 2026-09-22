@@ -1,6 +1,6 @@
 # Sources — ciliegia-piccante-satans-kiss
 
-**Ciliegia Piccante Satans Kiss** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Ciliegia Piccante Satans Kiss** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : 1 000 – 5 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Ciliegia Piccante (« Satan's Kiss »)**, piment cerise du sud de l'Italie (Pouilles) à farcir de fromage et griller : *C. annuum* compact de 50–70 cm, fruits ronds de ~3 cm vert → rouge vif en grappes, sucrés-juteux puis petit piquant, 1 000–5 000 SHU (ChiliLovers). **Même lignée que `satans-kiss`** (et `bacio-di-satana`) — à fusionner.

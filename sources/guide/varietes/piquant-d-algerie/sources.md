@@ -1,6 +1,6 @@
 # Sources — piquant-d-algerie
 
-**Piquant Algerie Variete Ancienne** — lignée relevée le 2026-09-22 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Piquant Algerie Variete Ancienne** — lignée relevée le 2026-09-22 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Piquant d'Algérie**, variété ancienne **algérienne** (Alsagarden, graines bio) : fruits allongés de 5–10 cm en corne de chèvre, **peu piquants**, fruités ; base de la cuisine maghrébine et de la harissa ; 15 graines AB. Aucune source institutionnelle trouvée — le récit d'origine est celui du vendeur.

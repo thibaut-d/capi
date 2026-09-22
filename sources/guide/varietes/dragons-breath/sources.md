@@ -1,6 +1,6 @@
 # Sources — dragons-breath
 
-**Dragons Breath** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Dragons Breath** — lignée relevée le 2026-09-20 dans les catalogues de **6 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 2,480,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : *C. chinense* gallois (Denbighshire / Nottingham) issu d'un essai d'engrais entre le producteur Neal Price, NPK Technology et l'université de Nottingham Trent, cultivé ensuite par Mike Smith (St Asaph) ; testé « officieusement » à **2 480 000 SHU** en 2017 mais **jamais reconnu par Guinness** ; finaliste Plante de l'année à Chelsea 2017. Un seul producteur européen l'annonce à 2 480 000 : chiffre à afficher avec sa réserve. Nommé d'après le dragon gallois.

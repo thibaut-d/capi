@@ -1,6 +1,6 @@
 # Sources — rokita
 
-**Rokita** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
+**Rokita** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (2) — à confirmer. SHU annoncés : 20.000 – 30.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Rokita**, mini-piment ornemental comestible italien (*C. annuum*) : petits cônes de 2–3 cm dressés en grappes, vert → rouge intense, fruités-poivrés, 20 000–30 000 SHU ; plant bas de 30–50 cm « incroyablement productif » ; frais, séché, mariné. Obtenteur non nommé.

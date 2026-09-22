@@ -1,6 +1,6 @@
 # Sources — pimenta-da-neyde
 
-**Pimenta da Neyde** — lignée relevée le 2026-09-20 dans les catalogues de **10 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Pimenta da Neyde** — lignée relevée le 2026-09-20 dans les catalogues de **11 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (7), *C. annuum* (2) — à confirmer. SHU annoncés : 175,000 Scoville · 100 000 – 200 000 SHU · 200.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : sélection en cours.
 
 **Ce qu'on sait (2026-09-21)** : Découverte spontanée dans le jardin de Neyde Hidalgo (Brésil) : hybride accidentel *annuum* × *chinense* supposé, fruits violet-noir qui ne changent pas de couleur à maturité (placenta vert → violet), feuillage pourpre, 100 000–250 000 SHU, goût habanero légèrement amer. Lignée fondatrice de nombreux croisements modernes.

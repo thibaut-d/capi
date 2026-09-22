@@ -1,6 +1,6 @@
 # Sources — cheiro-roxa
 
-**Cheiro Roxa** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Cheiro Roxa** — lignée relevée le 2026-09-20 dans les catalogues de **6 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (4) — à confirmer. SHU annoncés : 60,000-100,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : *C. chinense* brésilien (« parfum violet »), petits fruits trapus de ~2,5 cm qui passent du violet foncé au violet crème presque rose, translucides ; fruité-citronné, un peu plus sucré et parfois plus amer qu'un habanero. Force **contradictoire** : 60 000–80 000 SHU (PepperScale) contre 2 500–8 000 ou 10 500–65 000 chez des vendeurs — à afficher. Ornemental et culinaire. Obtenteur inconnu.

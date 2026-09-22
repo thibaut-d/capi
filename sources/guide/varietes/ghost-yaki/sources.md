@@ -1,6 +1,6 @@
 # Sources — ghost-yaki
 
-**Ghost Yaki** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes). Formes vendues : orange.
+**Ghost Yaki** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs). Formes vendues : orange.
 Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Ghost Yaki (Orange)**, création de **Giancarlo « Faddas » Fadda** : White Ghost × Yaki Blue Fawn, *C. chinense* au feuillage sombre, gros fruits vert clair-violet → violet foncé → **orange éclatant** (Red Dragon, sans SHU). Parent de Fadda's White (× Ghost Jami Yaki) et de Boar Claw.

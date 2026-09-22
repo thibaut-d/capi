@@ -1,6 +1,6 @@
 # Sources — rb003
 
-**Rb003** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Rb003** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 1 200 000 à 2 000 000 SHU · 2,000,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
 **Ce qu'on sait (2026-09-22)** : Superhot de Ross Barber (Queensland, Australie, milieu des années 2010, échanges entre amateurs) : Carolina Reaper jaune (mère) × 7 Pot Brain Strain rouge (pollen), *C. chinense* aux fruits tordus « scorpion » à crochet, vert → rouge profond, agrumes puis notes florales sans amertume ; **aucun test de laboratoire**, 1,5–2 M+ SHU par consensus (1,2–2 M chez les vendeurs) ; génération incertaine, ségrégation possible (fruits pêche documentés).

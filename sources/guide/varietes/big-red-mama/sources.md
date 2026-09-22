@@ -1,6 +1,6 @@
 # Sources — big-red-mama
 
-**Big Red Mama** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Big Red Mama** — lignée relevée le 2026-09-20 dans les catalogues de **6 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 1.000.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée, sélection en cours.
 
 **Ce qu'on sait (2026-09-22)** : Variante rouge de la Big Black Mama de Troy Primeaux (*C. chinense*, Naga Morich × Douglah) ; ~1 000 000 SHU annoncés (750 000+ chez d'autres), plus fruité-citronné et moins fort que la noire ; **encore instable** (forme des fruits variable) selon Semi Strani. Obtenteur de la lignée mère : Troy Primeaux (7 Pot Primo).

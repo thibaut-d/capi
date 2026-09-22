@@ -1,6 +1,6 @@
 # Sources — t-rex
 
-**T Rex** — lignée relevée le 2026-09-20 dans les catalogues de **7 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolate, green, mustard, orange, red, yellow.
+**T Rex** — lignée relevée le 2026-09-20 dans les catalogues de **8 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolate, green, mustard, orange, red, yellow.
 Espèce annoncée : *C. chinense* (6) — à confirmer. SHU annoncés : 1,400,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
 **Ce qu'on sait (2026-09-21)** : Croisement américain Trinidad Douglah × Bhutlah attribué à Brian Seal (White Hot Peppers), *C. chinense*, années 2010 ; formes Yellow (phénotype sorti des lignées Mustard en 2018), Red, Chocolate, Mustard ; 1–1,5 M SHU **estimés, sans test** ; décrit comme encore instable ; gousses tordues ≈ 10 cm, chair épaisse, fruité non citronné.

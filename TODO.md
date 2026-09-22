@@ -189,10 +189,11 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    ouverte ce jour-là. Neuf ont un **flux public** directement lisible par le script de relevé
    (Boutique Végétale 57 piments, Alsagarden 35, La Boîte à Graines 20 bio, Ferme de Sainte Marthe 22,
    Grelin 10, Mille Variétés Anciennes 5, La Graine Libre 5, Willemse 7, Plants-Pro 8) : une ligne
-   chacune dans `SITES` de `scripts/survey-seed-catalogues.mjs`. Les PrestaShop (Baumaux 106 piments
-   « très forts », Graines de Folie 106, enGraineToi 33, Graines-Semences 32, La Bonne Graine 30,
-   Graines et Bio 47, Graines de Style 6, Agrosemens, Sauce-Piquante) demandent un adaptateur `presta`
-   ou le relevé HTML. **Tranché le 2026-09-22 par le propriétaire : on compte tout le monde**
+   chacune dans `SITES` de `scripts/survey-seed-catalogues.mjs`. Les PrestaShop ont été relevés le même jour par
+   `survey-seed-catalogues-html.mjs` (Baumaux 110 piments, Graines de Folie 105, Bois Taillis 61,
+   Graines et Bio 44, enGraineToi 32, La Bonne Graine 25, Graines-Semences 19, Graines de Style 4).
+   Restent hors relevé : Capsicums.fr et Graines de Bambous (listes rendues en JavaScript),
+   Sauce-Piquante (403), Kokopelli (JavaScript), La Semence Bio et Les Graines de France (403). **Tranché le 2026-09-22 par le propriétaire : on compte tout le monde**
    (producteurs et revendeurs à catalogue propre) — « avant on avait faux ». Les neuf flux ont été
    relevés le jour même, les 24 semenciers refaits, 8 lignées changent de niveau, 15 lignées
    françaises nouvelles créées et sourcées. Intérêt variétal

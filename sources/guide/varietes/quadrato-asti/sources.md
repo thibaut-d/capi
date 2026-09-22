@@ -1,6 +1,6 @@
 # Sources — quadrato-asti
 
-**Quadrato Asti** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : rosso.
+**Quadrato Asti** — lignée relevée le 2026-09-20 dans les catalogues de **6 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : rosso.
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
 **Ce qu'on sait (2026-09-22)** : Poivron doux piémontais (*C. annuum*) de la Motta di Costigliole d'Asti, **Presidio Slow Food** depuis août 2021 : gros fruits carrés à 3–4 lobes de 12–15 cm et ~200 g, chair épaisse, jaune (« Giallo ») ou rouge (« Rosso »), très sucrés ; venu de Provence (« pèbroun » → « povron »), cultivé au moins depuis 1914, apogée dans les années 1960–70, presque disparu au profit du noisetier. Sans piquant ; population fixée.

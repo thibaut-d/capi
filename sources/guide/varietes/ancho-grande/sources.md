@@ -1,6 +1,6 @@
 # Sources — ancho-grande
 
-**Ancho Grande** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Ancho Grande** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (3) — à confirmer. SHU annoncés : 1,000-2,500 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
 **Ce qu'on sait (2026-09-22)** : Sélection d'ancho/poblano (*C. annuum*) à gros fruits : ~10 × 5 cm à pointe arrondie, vert foncé → rouge rouille, 1 000–2 000 SHU, plant de 75–90 cm, ~76 jours, récolte continue ; heirloom à pollinisation ouverte. Même usage que l'Ancho 101 (frais = poblano, séché = ancho).

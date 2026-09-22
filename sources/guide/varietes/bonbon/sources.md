@@ -1,6 +1,6 @@
 # Sources — bonbon
 
-**Bonbon L** — lignée relevée le 2026-09-22 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Bonbon L** — lignée relevée le 2026-09-22 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. frutescens* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Bonbon**, piment-poivron jaune cerise d'Amérique centrale (Mexique) : Boutique Végétale le classe ***C. frutescens* cv. Bonbon** (à confirmer : la forme et l'usage sont ceux d'un piment doux, et le genre *Capsicum* compte « près de 40 espèces et 300 cultivars » selon la même fiche) ; plante ornementale et comestible, zone USDA 10a, sachet de 10 graines.

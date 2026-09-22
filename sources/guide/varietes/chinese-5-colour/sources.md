@@ -1,6 +1,6 @@
 # Sources — chinese-5-colour
 
-**Chinese 5 Colour** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
+**Chinese 5 Colour** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
 **Ce qu'on sait (2026-09-22)** : **Chinese 5 Colour** (Five Color), ornementale comestible chinoise heirloom : *C. annuum* compact et touffu aux cônes violet → crème → jaune → orange → rouge (toutes couleurs à la fois), sucré-fruité, 30 000–50 000 SHU chez ChilliChump (20 000–30 000 chez Red Dragon), 80–90 jours, pots. **Trois identifiants pour une lignée** : `chinese-5-colour` = `chinese-five-colour` = `chinese-5-color` — à fusionner.

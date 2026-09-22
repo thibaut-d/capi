@@ -1,6 +1,6 @@
 # Sources — wiri-wiri
 
-**Wiri Wiri** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
+**Wiri Wiri** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 80,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : sélection en cours.
 
 **Ce qu'on sait (2026-09-22)** : **Wiri wiri**, piment national du **Guyana** : *C. chinense* aux petits fruits ronds en cerise de ~1,3 cm vert → jaune → orange → rouge, fruités-acidulés à note de tomate, 100 000–350 000 SHU chez PepperScale (80 000–100 000 chez South Devon — dispersion) ; plant ramifié de 50–80 cm, pot ≥ 5 L ; sauces de table, *pepper rum*. `rajs-wiri-wiri` est la sélection de Sea Spring de ce type.

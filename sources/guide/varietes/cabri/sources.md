@@ -1,6 +1,6 @@
 # Sources — cabri
 
-**Cabri** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Cabri** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 150 000 à 350 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : sélection en cours.
 
 **Ce qu'on sait (2026-09-22)** : **Piment cabri**, le habanero de La Réunion (*C. chinense*) : petit fruit ovale « en fraise » vert → rouge au parfum sauvage, degré 10 de l'échelle simplifiée (100 000–250 000 SHU selon les sites réunionnais ; 150 000–350 000 chez les vendeurs), cueilli de préférence avant le rouge ; base des rougails et du « piment la pâte » ; aussi appelé piment antillais, Javanero, Bondamanjak aux Antilles — donc **même famille que `bonda-ma-jacques`** (à relier).

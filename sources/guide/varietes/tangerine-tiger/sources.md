@@ -1,6 +1,6 @@
 # Sources — tangerine-tiger
 
-**Tangerine Tiger** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Tangerine Tiger** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. baccatum* (2) — à confirmer. SHU annoncés : 5,000-10,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : sélection en cours.
 
 **Ce qu'on sait (2026-09-22)** : Croisement accidentel de Paula Thomas (État de Washington) entre Aji Tangerine et Sugar Rush (Peach) Stripey : *C. baccatum* aux fruits allongés légèrement courbes **orange soleil rayés de rouge** « tigre », très fruités-sucrés à notes tropicales, 5 000–10 000 SHU ; plant jusqu'à 1,5 m à tuteurer sous le poids des fruits ; **peut encore montrer de l'instabilité** (Trade Winds).

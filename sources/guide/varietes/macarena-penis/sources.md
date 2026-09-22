@@ -1,6 +1,6 @@
 # Sources — macarena-penis
 
-**Macarena Penis** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
+**Macarena Penis** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : non annoncée — à confirmer. SHU annoncés : 50.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : hybride F1.
 
 **Ce qu'on sait (2026-09-22)** : **Macarena Penis** (F1), variante en forme de pénis de la **Macarena** de Mario Dadomo (Stuard, Parme), ~50 000 SHU annoncés ; F1, non fixé (Diavolo). Forme de `macarena` — à rattacher.

@@ -1,6 +1,6 @@
 # Sources — aji-crystal
 
-**Aji Crystal** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Aji Crystal** — lignée relevée le 2026-09-20 dans les catalogues de **6 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. baccatum* (3) — à confirmer. SHU annoncés : 23,000 SHU · 30,000 to 50,000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : *C. baccatum* de Curicó (Chili), le piment du **pebre** chilien : fruits pendants de ~10 cm vert clair → jaune pâle → rouge, chair moyenne un peu cireuse, croquants, citronnés, à cueillir de préférence au stade jaune ; ~30 000 SHU (22 000–50 000 selon les sources). Plant 60–90 cm, un des premiers à fructifier, longue saison, bon en pot de 30 cm. Aussi écrit « Aji Cristal ».

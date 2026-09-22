@@ -1,6 +1,6 @@
 # Sources — golden-nuggets
 
-**Golden Nuggets** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Golden Nuggets** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : 50 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Golden Nuggets**, ornementale comestible du **Michigan** (Inferno) : plant compact au feuillage panaché vert/blanc crème touché de pourpre, petits fruits bosselés froissés vert violacé → jaune doré (stries rougeâtres), chaleur de cayenne, fruité-sucré puis terreux. Obtenteur non nommé.

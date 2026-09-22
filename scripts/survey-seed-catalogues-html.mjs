@@ -34,18 +34,87 @@ const SITES = {
   ruhlemanns:   { base: 'https://www.kraeuter-und-duftpflanzen.de', urls: async () => locs(await get('https://www.kraeuter-und-duftpflanzen.de/sitemap.xml')).filter((u) => /\/gewuerzpaprika-chili\/[^/]+$/.test(u)) },
   gorol:        { base: 'https://www.gorolchilli.cz', urls: async () => locs(await get('https://www.gorolchilli.cz/sitemap.xml')).filter((u) => /\/eshop\/[^/]+$/.test(u) && !/osivo|novinky|sazenice|omacky|darkov|merch|kolekce/.test(u)) },
   inferno:      { base: 'https://www.inferno-peppers.fr', urls: async () => [...new Set([...(await get('https://www.inferno-peppers.fr/categories/graines')).matchAll(/href="(https:\/\/www\.inferno-peppers\.fr\/produits\/graines\/[^"]+)"/g)].map((m) => m[1]))] },
+  // France, ajoutés le 2026-09-22 : boutiques sans flux public (PrestaShop et consorts). On lit la ou
+  // les pages de catégorie « piment » (avec pagination) et on garde les liens produit ; le filtre
+  // « la page parle de piment » du script écarte ensuite ce qui traîne dans la même catégorie.
+  baumaux:      { base: 'https://www.graines-baumaux.fr', urls: async () => {
+    const out = new Set();
+    for (const cat of ['169904-graines-de-piments-tres-forts', '169945-graines-de-poivrons', '198709-poivrons', '209580-piment']) {
+      for (let page = 1; page <= 6; page++) {
+        const t = await get(`https://www.graines-baumaux.fr/${cat}?page=${page}`).catch(() => '');
+        const before = out.size;
+        for (const m of t.matchAll(/href="(https:\/\/www\.graines-baumaux\.fr\/\d+-[a-z0-9\-]+\.html)"/g)) out.add(m[1]);
+        if (out.size === before) break;
+      }
+    }
+    return [...out];
+  } },
+  grainesdefolie: { base: 'https://grainesdefolie.com', urls: async () => {
+    const t = await get('https://grainesdefolie.com/95-piments?resultsPerPage=200');
+    return [...new Set([...t.matchAll(/href="(https:\/\/grainesdefolie\.com\/piments\/\d+-[a-z0-9\-]+\.html)/g)].map((m) => m[1]))];
+  } },
+  engrainetoi:  { base: 'https://www.engrainetoi.com', urls: async () => {
+    const out = new Set();
+    for (let page = 1; page <= 4; page++) {
+      const t = await get(`https://www.engrainetoi.com/50-piment?page=${page}`).catch(() => '');
+      const before = out.size;
+      for (const m of t.matchAll(/href="(https:\/\/www\.engrainetoi\.com\/piment\/\d+-[a-z0-9\-]+\.html)/g)) out.add(m[1]);
+      if (out.size === before) break;
+    }
+    return [...out];
+  } },
+  grainessemences: { base: 'https://www.graines-semences.com', urls: async () => {
+    const t = await get('https://www.graines-semences.com/556-piments-poivrons-paprika-capsicum?resultsPerPage=100');
+    return [...new Set([...t.matchAll(/href="(https:\/\/www\.graines-semences\.com\/[a-z0-9\-]+\/\d+-[a-z0-9\-]+\.html)"/g)].map((m) => m[1]))]
+      .filter((u) => /piment|poivron|paprika|capsicum|chili/i.test(u));
+  } },
+  labonnegraine: { base: 'https://www.labonnegraine.com', urls: async () => {
+    const t = await get('https://www.labonnegraine.com/424-graines-piments?resultsPerPage=100');
+    return [...new Set([...t.matchAll(/href="(https:\/\/www\.labonnegraine\.com\/[a-z0-9\-]+\/\d+-[a-z0-9\-]+\.html)"/g)].map((m) => m[1]))]
+      .filter((u) => /piment|poivron|paprika|capsicum|chili/i.test(u));
+  } },
+  grainesetbio: { base: 'https://www.graines-et-bio.fr', urls: async () => {
+    const out = new Set();
+    for (let page = 1; page <= 4; page++) {
+      const t = await get(`https://www.graines-et-bio.fr/graines-de-poivron-et-piment?page=${page}`).catch(() => '');
+      const before = out.size;
+      for (const m of t.matchAll(/href="(https:\/\/www\.graines-et-bio\.fr\/graines-de-poivron-et-piment\/[a-z0-9\-]+)"/g)) out.add(m[1]);
+      if (out.size === before) break;
+    }
+    return [...out];
+  } },
+  grainesdestyle: { base: 'https://www.graines-de-style.fr', urls: async () => {
+    const t = await get('https://www.graines-de-style.fr/37-graines-de-piments');
+    return [...new Set([...t.matchAll(/href="(https:\/\/www\.graines-de-style\.fr\/graines-de-piments\/\d+-[a-z0-9\-]+\.html)"/g)].map((m) => m[1]))];
+  } },
+  boistaillis:  { base: 'https://www.ferme-du-bois-taillis.fr', urls: async () => {
+    const root = 'https://www.ferme-du-bois-taillis.fr/boutique/semences-potageres/legumes-fruits-graines/piments-graines';
+    const t = await get(root);
+    const subs = [...new Set([...t.matchAll(/href="(\/boutique\/semences-potageres\/legumes-fruits-graines\/piments-graines\/[a-z0-9\-]+)"/g)].map((m) => 'https://www.ferme-du-bois-taillis.fr' + m[1]))];
+    const out = new Set();
+    for (const sub of [root, ...subs]) {
+      const h = await get(sub).catch(() => '');
+      for (const m of h.matchAll(/href="(\/product\/\d+\/[a-z0-9\-]+)"/g)) out.add('https://www.ferme-du-bois-taillis.fr' + m[1]);
+    }
+    return [...out];
+  } },
   pali2razy:    { base: 'https://pali2razy.pl', urls: async () => locs(await get('https://pali2razy.pl/sitemap.xml')).filter((u) => u.split('/').length === 5 && !/poradnik|przepis|o-nas|kontakt|off-topic|sklep|blog|growbox|wysiew|zbior|najostrzejsze|pomidor|courrant|growled|zimowanie|sambal|sliwka|pieczona|slodko|zakwas|serwatka|kapsaicyna|nasiona-chilli|projekt|pielegnacja|ciecie|pikowanie|papryki\/|kielkowanie|skala|suszona|pasta|passata|olej/.test(u)) },   // pages variété (vente sur Allegro)
 };
 
 function extract(id, url, html) {
   const og = html.match(/(?:property|name)="og:title"\s+content="([^"]+)"/i) || html.match(/content="([^"]+)"\s+(?:property|name)="og:title"/i) || html.match(/<title>([^<]+)<\/title>/i) || html.match(/<h1[^>]*>([^<]+)<\/h1>/i);
   let name = strip(og ? og[1] : '').replace(/\s*[|–-]\s*[^|–-]*$/, '').trim();
-  const text = strip(html).slice(0, 6000);
-  const price = [...text.matchAll(new RegExp(PRICE.source, 'g'))].find((m) => !/^0([.,]00)?\s?/.test(m[0]));
+  const full = strip(html).slice(0, 14000);   // 2026-09-22 : certaines boutiques françaises mettent le prix après 6 000 caractères de menu
+  // 2026-09-22 : chez Baumaux (et d'autres PrestaShop), le texte de la page contient les résumés des
+  // « autres produits de la même catégorie » — espèce et SHU y seraient ceux du voisin. Quand une
+  // meta description propre existe, elle seule sert à lire espèce, SHU, stabilité et extrait.
+  const meta = html.match(/(?:property|name)="og:description"\s+content="([^"]{80,})"/i) || html.match(/name="description"\s+content="([^"]{80,})"/i);
+  const text = meta ? strip(meta[1]) : full;
+  const price = [...full.matchAll(new RegExp(PRICE.source, 'g'))].find((m) => !/^0([.,]00)?\s?/.test(m[0]));
   if (!name || !CHILI.test(name + ' ' + url)) return null;
   if (!price && !/ruhlemanns|pali2razy/.test(id)) return null;   // Rühlemann's et Pali2Razy : prix rendus en JS ou vente sur Allegro — pages variété gardées sans prix
   const sp = text.match(SPECIES); const shu = text.match(SHU); const stab = STAB.find(([re]) => re.test(text)); const gen = text.match(/\bF([2-9])\b/);
-  return { supplier: id, name, url, categories: [], price: price ? price[0].replace(/\s+/g, ' ') : null, inStock: !/(out of stock|rupture|ausverkauft|vyprodáno|sold out|épuisé)/i.test(text),
+  return { supplier: id, name, url, categories: [], price: price ? price[0].replace(/\s+/g, ' ') : null, inStock: !/(out of stock|rupture|ausverkauft|vyprodáno|sold out|épuisé)/i.test(full),
     species: sp ? sp[1].toLowerCase() : null, shuText: shu ? shu[0].replace(/\s+/g, ' ') : null, stabilityHint: stab ? stab[1] : null, generation: gen && stab && stab[1] === 'selection' ? 'F' + gen[1] : null,
     excerpt: text.slice(0, 160) };
 }

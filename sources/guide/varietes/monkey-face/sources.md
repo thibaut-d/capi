@@ -1,6 +1,6 @@
 # Sources — monkey-face
 
-**Monkey Face** — lignée relevée le 2026-09-20 dans les catalogues de **7 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : orange, red, yellow.
+**Monkey Face** — lignée relevée le 2026-09-20 dans les catalogues de **8 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : orange, red, yellow.
 Espèce annoncée : *C. annuum* (5) — à confirmer. SHU annoncés : 1,000-5,000 Scoville · 5 000 – 15 000 SHU · 10 000 – 30 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-21)** : *C. annuum* doux à moyen aux gousses larges et plissées « en visage de singe », formes Red (≈ 11 × 5 cm, 2 500–5 000 SHU, pomme) et Yellow (3 500–10 000 SHU) ; origine attribuée à la Suède par des vendeurs (Tummelsta et Svenskafrön la vendent), sans source d'obtenteur ; plant ≈ 60 cm en pot.

@@ -1,6 +1,6 @@
 # Sources — zimbabwe
 
-**Zimbabwe** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : black.
+**Zimbabwe** — lignée relevée le 2026-09-20 dans les catalogues de **5 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : black.
 Espèce annoncée : *C. frutescens* (1), *C. annuum* (1) — à confirmer. SHU annoncés : 19,400 SHU · 50 000–70 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : La lignée vendue en Europe est le **Zimbabwe Black** : petit piment à feuillage, tiges et fleurs pourpre foncé, fruits minuscules (7 × 25 mm) pointus violets → rouges, ~19 400 SHU (Sea Spring ; 50 000–70 000 chez un autre vendeur), très productif, bon de 1 à 7,5 L — épice fraîche ou séchée. Espèce annoncée *annuum* ou *frutescens* selon les vendeurs : à confirmer. Ne pas confondre avec le Zimbabwe Bird (*C. frutescens* rouge sauvage de 2,5 cm, 200 000–350 000 SHU chez HR Seeds).

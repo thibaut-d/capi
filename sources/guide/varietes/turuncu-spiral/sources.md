@@ -1,6 +1,6 @@
 # Sources — turuncu-spiral
 
-**Turuncu Spiral** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
+**Turuncu Spiral** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Turuncu Spiral** (« spirale orange » en turc), piment turc (*C. annuum*) aux longs fruits tordus en spirale vert → orange intense, fruités-aromatiques, 50 000–100 000 SHU chez Chilibaron (Pepperworld non ouvert — Cloudflare) ; plant vigoureux de 60–80 cm, décoratif ; séchage, pickles, sauces. Figure aussi au catalogue ReinSaat (« hot »).

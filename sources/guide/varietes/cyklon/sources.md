@@ -1,6 +1,6 @@
 # Sources — cyklon
 
-**Cyklon** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Cyklon** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (3) — à confirmer. SHU annoncés : 13,500 SHU · 30.000–50.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : Piment polonais *C. annuum* « Cyclone », classique de l'industrie du **paprika** polonais : cônes lisses de 8–10 × 3 cm vert foncé → rouge intense, 1 000–5 000 SHU (700–1 000 selon d'autres ; 13 500 à 50 000 chez deux vendeurs — dispersion), goût de poivron doux relevé ; plant compact et solide de 60–70 cm, très productif, sèche facilement. Population fixée.

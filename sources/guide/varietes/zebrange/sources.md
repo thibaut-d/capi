@@ -1,6 +1,6 @@
 # Sources — zebrange
 
-**Zebrange** — lignée relevée le 2026-09-20 dans les catalogues de **11 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Zebrange** — lignée relevée le 2026-09-20 dans les catalogues de **14 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. baccatum* (8), *C. annuum* (1) — à confirmer. SHU annoncés : 5,000-10,000 Scoville · 5 000 à 10 000 SHU · 5 000–10 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : instable.
 
 **Ce qu'on sait (2026-09-21)** : Sélection belge de Laurent Minet : Aji Fantasy White × Christmas Bell (Bishop's Crown), *C. baccatum*, fruits en cloche lobée rayés rouge sur orange, doux à moyen. Une origine « France » circule aussi : les attributions viennent des catalogues, pas d'un enregistrement.

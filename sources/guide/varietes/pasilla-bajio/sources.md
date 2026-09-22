@@ -1,6 +1,6 @@
 # Sources — pasilla-bajio
 
-**Pasilla Bajio** — lignée relevée le 2026-09-20 dans les catalogues de **6 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Pasilla Bajio** — lignée relevée le 2026-09-20 dans les catalogues de **8 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (4) — à confirmer. SHU annoncés : 1,000–2,500 Scoville · 1 000 – 2 500 SHU · 1,000 - 2,000 SHU · 1,500 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
 **Ce qu'on sait (2026-09-22)** : Cultivar mexicain du **chilaca** (*C. annuum*), le piment long et fin dont la forme séchée s'appelle pasilla (« petit raisin ») ; fruits de 15–23 cm, tordus, vert foncé → brun chocolat, 1 000–2 500 SHU (Wikipédia : 1 000–3 999), goût riche pour les moles et sauces. Attention à la confusion nord-américaine pasilla / poblano. « Bajío » désigne la région du centre du Mexique.

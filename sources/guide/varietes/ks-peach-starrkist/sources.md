@@ -1,6 +1,6 @@
 # Sources — ks-peach-starrkist
 
-**KS Peach Starrkist** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**KS Peach Starrkist** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 50,000-350,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : Croisement MOA Scotch Bonnet (mère) × Bahamian Goat (père) de Khang Starr (Texas), phénotype cousin du KS Lemon StarrBurst et du Scarlet Rose : *C. chinense* en bonnet rond pêche-orange à parois assez épaisses, arôme fruité-citronné, goût sucré-fruité tirant vers le Bahamian Goat, chaleur niveau habanero (50 000–350 000 SHU chez les vendeurs) ; très prolifique, vigoureux ; donné pour stable et à pollinisation ouverte (la fiche Pepper Info portait sur une F3–F4 de l'obtenteur).

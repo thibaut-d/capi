@@ -1,6 +1,6 @@
 # Sources — aji-white-fantasy
 
-**Aji White Fantasy** — lignée relevée le 2026-09-20 dans les catalogues de **6 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Aji White Fantasy** — lignée relevée le 2026-09-20 dans les catalogues de **7 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. baccatum* (4) — à confirmer. SHU annoncés : 5,000 to 10,000 Scoville · 15 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-21)** : Forme blanche de l'Aji Fantasy de Fatalii (*C. baccatum*, sélection finlandaise de 5 ans et plus pour la productivité et un piquant bas à moyen, 10 000–15 000 SHU) ; la mutation blanche est attribuée à Peter Merle (Semillas La Palma, Canaries) par Specialty Produce — page 403 aux agents, citée d'après l'extrait. À rattacher à la fiche Aji Fantasy (forme) plutôt qu'à une fiche séparée, sauf si la couleur change la culture.

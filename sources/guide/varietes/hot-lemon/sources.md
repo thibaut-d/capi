@@ -1,6 +1,6 @@
 # Sources — hot-lemon
 
-**Hot Lemon** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Hot Lemon** — lignée relevée le 2026-09-20 dans les catalogues de **6 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. baccatum* (2) — à confirmer. SHU annoncés : 15,000-50,000 Scoville · 30 000 – 50 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
 **Ce qu'on sait (2026-09-22)** : Nom commercial du **Lemon Drop / Ají Limón** péruvien (*C. baccatum*, « qillu uchu ») : fruits coniques de 6–8 × 1,2 cm jaune vif légèrement ridés, 30 000–50 000 SHU (15 000–30 000 chez Specialty Produce), goût citronné ; plant de 1,5–2 m, > 100 fruits par an. **Même lignée que la fiche `lemon-drop-aji-limon`** : à fusionner (le dossier Lemon Drop est en cours d'enrichissement dans le fil goût) ; les quatre producteurs qui écrivent « Hot Lemon » iront dans sa liste de fournisseurs.

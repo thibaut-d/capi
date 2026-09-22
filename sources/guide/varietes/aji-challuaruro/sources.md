@@ -1,6 +1,6 @@
 # Sources — aji-challuaruro
 
-**Aji Challuaruro** — lignée relevée le 2026-09-20 dans les catalogues de **7 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : amarillo, rojo.
+**Aji Challuaruro** — lignée relevée le 2026-09-20 dans les catalogues de **8 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : amarillo, rojo.
 Espèce annoncée : *C. baccatum* (7) — à confirmer. SHU annoncés : 50,000 to 100,000 Scoville · 10.000-30.000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom, population fixée.
 
 **Ce qu'on sait (2026-09-21)** : *C. baccatum* var. *pendulum* des hauteurs du Pérou, cueilli sauvage et vendu sur les marchés ; gousses lisses de 10 cm, blanc osseux taché de violet → jaune profond, croquantes et sucrées ; plant de 1,5 m et plus (taillable à 90 cm). Piquant contradictoire : 500–2 000 SHU (HR Seeds) contre 20 000–50 000 chez d'autres vendeurs — à afficher tel quel.

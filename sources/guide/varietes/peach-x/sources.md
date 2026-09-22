@@ -1,6 +1,6 @@
 # Sources — peach-x
 
-**Peach Seeeds** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
+**Peach Seeeds** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Peach X** (identifiant « peach-seeeds » = coquille du titre « Peach X Chilli Seeeds ») : superhot pêche « un peu inconnu mais superbe » (Red Dragon, sans espèce ni SHU) — fiche vide assumée ; identifiant `peach-seeeds` renommé `peach-x` le 2026-09-22.

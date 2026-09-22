@@ -1,6 +1,6 @@
 # Sources — jamaican-hot
 
-**Jamaican Hot** — lignée relevée le 2026-09-20 dans les catalogues de **8 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolate, red, yellow.
+**Jamaican Hot** — lignée relevée le 2026-09-20 dans les catalogues de **9 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolate, red, yellow.
 Espèce annoncée : *C. chinense* (4), *C. annuum* (2) — à confirmer. SHU annoncés : 100,000-200,000 Scoville · 125,000-275,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
 **Ce qu'on sait (2026-09-21)** : Type Scotch Bonnet jamaïcain à fruits froissés en forme de courge ou de champignon, *C. chinense*, formes Red, Yellow et Chocolate (celle-ci issue d'un piment trouvé sur un marché de Port Antonio, plus terreux et un peu plus fort), 100 000–200 000 SHU, fruité ; base des jerks et sauces caribéennes. À rapprocher de Scotch Bonnet (lignée) et de Jamaican Mushroom.

@@ -1,6 +1,6 @@
 # Sources — komodo-dragon
 
-**Komodo Dragon** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs). Formes vendues : orange, red.
+**Komodo Dragon** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : orange, red.
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 1.500.000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Komodo Dragon**, superhot britannique lancé chez Tesco à l'été 2015, cultivé par Salvatore Genovese (Blunham, Bedfordshire, plus gros producteur de piments du Royaume-Uni) : *C. chinense* rouge (forme Orange aussi vendue) fruité puis brûlure **différée d'une dizaine de secondes**, 1 400 000 SHU annoncés (jusqu'à 2 200 000 selon les sites) sans mesure publiée. Obtenteur réel non nommé ; frère commercial de l'Armageddon (2019).

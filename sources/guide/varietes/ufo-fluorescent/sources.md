@@ -1,6 +1,6 @@
 # Sources — ufo-fluorescent
 
-**Ufo Fluorescent** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs). Formes vendues : variegated.
+**Ufo Fluorescent** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : variegated.
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **UFO Fluorescent Variegated**, mutation ornementale récente sélectionnée aux États-Unis (origine exacte inconnue) : *C. annuum* compact de 40–60 cm au feuillage panaché vert/blanc/crème (parfois violet), fruits fins un peu tordus blanc/vert pâle → rouge (Red Dragon décrit vert-jaune-violet-orange), 50 000–70 000 SHU chez CoqHot (« modéré » chez Red Dragon), doux-fruité à note fumée.

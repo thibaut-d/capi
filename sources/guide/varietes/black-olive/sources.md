@@ -1,6 +1,6 @@
 # Sources — black-olive
 
-**Black Olive** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Black Olive** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (2) — à confirmer. SHU annoncés : 30 000 Scoville · 60.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : Ornementale *C. annuum* de Seeds by Design, **lauréate All-America Selections 2012** : plant dressé de 45–60 cm au feuillage pourpre-noir et aux fleurs violettes, petits fruits en olive noir-violet → rouge vin (2,5–5 cm), 10 000–30 000 SHU (30 000–60 000 chez les vendeurs) — l'AAS la donne **non comestible** (ornementale), d'autres la disent mangeable. Très bonne tenue à la chaleur.

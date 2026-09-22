@@ -1,6 +1,6 @@
 # Sources — aji-umba
 
-**Aji Umba** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : red, yellow.
+**Aji Umba** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : red, yellow.
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 200,000–300,000 Scoville · 100,000-325,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée, type traditionnel / heirloom.
 
 **Ce qu'on sait (2026-09-22)** : **Aji Umba = Adjuma / Adjoema / Ojemma**, *C. chinense* du Suriname aux fruits en petit poivron blocky rouges ou jaunes (formes vendues séparément), 100 000–500 000 SHU (100 000–325 000 chez les vendeurs), fruité-floral (mangue, citron) ; souvent vendu à tort comme Madame Jeanette, habanero ou scotch bonnet. Fiche à relier à `adjuma` si elle existe (même lignée).

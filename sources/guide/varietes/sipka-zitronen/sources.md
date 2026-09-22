@@ -1,6 +1,6 @@
 # Sources — sipka-zitronen
 
-**Sipka Zitronen** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Sipka Zitronen** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : non annoncée — à confirmer. SHU annoncés : 10 000 - 20 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Sipka Zitronen** (clone **CA13**, « enregistré officiellement en 2023 » — affirmation Inferno Peppers, non vérifiée ; sélection bulgare dans les variétés **Shipka**) : *C. annuum* (par le type), fruits fins un peu recourbés de 4–6 cm vert pâle → jaune citron brillant, arômes zestés-floraux « citronnelle », 10 000–20 000 SHU, tolérant au froid, 80–100 jours ; Wikipédia sans article sur le Shipka (404).

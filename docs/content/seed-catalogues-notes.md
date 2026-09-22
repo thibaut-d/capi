@@ -141,6 +141,23 @@ lignée). Le fichier garde pour chaque lignée les noms d'origine, les URL et le
   vendues seulement en France : Ampuis, Boyanska Kapiya, Boule de Turquie, Bonbon, Chocolate Bell,
   Fiorentino, Indien de Navdanya, Jubilandska, Kobold F1, Lamuyo F1, Medrano F1, Milder Spiral,
   Piment sauvage enragé, Piquant d'Algérie, Python — fiches créées et sourcées le jour même.
+- **Relevé France, deuxième lot (2026-09-22)** : les boutiques sans flux public sont passées par
+  `survey-seed-catalogues-html.mjs` — **Baumaux 110 piments**, Graines de Folie 105, Ferme du Bois
+  Taillis 61, Graines et Bio 44, enGraineToi 32, La Bonne Graine 25, Graines-Semences 19, Graines de
+  Style 4. Deux corrections au passage : la fenêtre de texte lue passe de 6 000 à 14 000 caractères
+  (certaines boutiques mettent le prix après le menu), et **la meta description du produit sert
+  désormais de source quand elle existe** — chez Baumaux le corps de page contient les résumés des
+  « autres produits de la même catégorie », et le SHU d'un voisin était attribué à la variété lue
+  (Baklouti héritait des 2,2 M SHU du Demirbilek). Le bruit vendeur français est retiré des clés de
+  lignée (« Ferme du Bois Taillis », « livraison gratuite », « piment fort », « nos graines potagères
+  de »…), ce qui replie 92 fausses lignées. Bilan : 2 393 lignées, **0 inconnue**, 29 lignées de plus
+  changent de niveau (Ají Delight, Feher Ozon, Macarena Penis, Sucette de Provence à 4 vendeurs ;
+  Chinese 5 Colour, Clavo, piment doux des Landes, Komodo Dragon, Koral, Lila Luzi, Peach X, Piquant
+  d'Algérie, Rokita, Turuncu Spiral, UFO Fluorescent, Wiri Wiri deviennent courantes). Dix-neuf
+  lignées nouvelles, sourcées le jour même : Baklouti (harissa tunisienne), Tap de Cortí (Majorque),
+  Zoupi (Zhou Pi La Jiao, Chine), Belrubi (Espagne), Okrasný Zvonek (Tchéquie/Pologne), Demirbilek F1
+  et Black Pepper F1, Diavoletto, Giuzeppi, Mauritz, Harvey, Boule de Feu, Little Blue, Jaune du
+  Burkina, Sumher F1, Sweet Jemison, Tendre de Châteaurenard, piment antillais « Capri ».
 - **Nettoyage du 2026-09-22** (fin de l'enrichissement des 1 093 rares) : **60 produits de plus**
   repérés en ouvrant chaque page — sauces et condiments Bistruck / Chilli World de Gorol
   (« omáčka », moutardes, ketchup de betterave, confiture de lard, caponata, pâte de tomate), sels,

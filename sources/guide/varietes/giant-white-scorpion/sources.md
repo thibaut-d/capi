@@ -1,6 +1,6 @@
 # Sources — giant-white-scorpion
 
-**Giant White Scorpion** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
+**Giant White Scorpion** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 700,000 to 1,200,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : Créé par Tom Kleinfelter (Pennsylvanie) : croisement présumé d'un gros scorpion et d'un Bhut Jolokia blanc, *C. chinense* aux très gros fruits de 8–10 cm **blanc crème** à queue de scorpion (restent clairs séchés), citronnés, 700 000–1 200 000 SHU annoncés (sans mesure) ; plant de 80–120 cm, 100–120 jours, difficile.

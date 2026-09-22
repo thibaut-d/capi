@@ -1,6 +1,6 @@
 # Sources — lila-luzi
 
-**Lila Luzi** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Lila Luzi** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Lila Luzi**, ornementale comestible bio du semencier suisse **Sativa** (gamme « Sativa - Økologiske Frø » chez Bjarne's, versions standard et « øko ») : *C. annuum* à fleurs et feuilles violettes, fruits violet → jaune → orange → rouge, force moyenne à maturité, très productif.

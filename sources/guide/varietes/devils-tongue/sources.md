@@ -1,6 +1,6 @@
 # Sources — devils-tongue
 
-**Devils Tongue** — lignée relevée le 2026-09-20 dans les catalogues de **8 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolate, red, white, yellow.
+**Devils Tongue** — lignée relevée le 2026-09-20 dans les catalogues de **9 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolate, red, white, yellow.
 Espèce annoncée : *C. chinense* (10) — à confirmer. SHU annoncés : 125,000-500,000 Scoville · 100,000-350,000 Scoville · 100,000–300,000 Scoville · 500.000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
 **Ce qu'on sait (2026-09-21)** : Trouvé dans les années 1990 dans un champ de habaneros d'une ferme amish de Pennsylvanie, *C. chinense* proche du Fatalii (plus lisse, plus petit) : gousses courbes en pointe « comme une langue », jaune-orange au type, formes rouge (plus sucrée et plus forte), chocolat et blanche ; 125 000–325 000 SHU (500 000+ annoncés pour la rouge par certains vendeurs), fruité et citronné.

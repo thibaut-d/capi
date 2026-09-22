@@ -1,6 +1,6 @@
 # Sources — aji-chombo
 
-**Aji Chombo** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : amarillo, rojo.
+**Aji Chombo** — lignée relevée le 2026-09-20 dans les catalogues de **4 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : amarillo, rojo.
 Espèce annoncée : *C. chinense* (4) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : Piment national du Panama, *C. chinense* proche du habanero et du scotch bonnet (2,5–5 cm, vert → jaune-orange doré → rouge), 150 000–350 000 SHU, fruité-sucré très fort ; base des sauces panaméennes à la moutarde anglaise, oignon et vinaigre. Arrivé des Caraïbes par les navires marchands ; population traditionnelle (formes amarillo et rojo vendues).

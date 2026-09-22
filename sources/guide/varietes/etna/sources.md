@@ -1,6 +1,6 @@
 # Sources — etna
 
-**Etna** — lignée relevée le 2026-09-20 dans les catalogues de **7 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
+**Etna** — lignée relevée le 2026-09-20 dans les catalogues de **8 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (2), *C. frutescens* (1) — à confirmer. SHU annoncés : 25,000-40,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
 **Ce qu'on sait (2026-09-22)** : Ornementale comestible *C. annuum* obtenue en Italie, naine et touffue (10–50 cm), aux bouquets de petits fruits rouges dressés au-dessus du feuillage, très piquants (aucun SHU publié par la RHS) ; **AGM de la RHS** (essais piments 2006), rusticité H1C (dehors l'été seulement). Bon candidat rebord de fenêtre et petit pot.

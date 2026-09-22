@@ -1,6 +1,6 @@
 # Sources — primotalii
 
-**Primotalii** — lignée relevée le 2026-09-20 dans les catalogues de **10 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolat, chocolate, golden, golden mustard, mustard, red.
+**Primotalii** — lignée relevée le 2026-09-20 dans les catalogues de **11 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : chocolat, chocolate, golden, golden mustard, mustard, red.
 Espèce annoncée : *C. chinense* (14) — à confirmer. SHU annoncés : 2,200,000 SHU · 1 800 000 – 2 200 000 SHU · 1 500 000 – 2 200 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : sélection en cours, instable, population fixée.
 
 **Ce qu'on sait (2026-09-21)** : Sélection britannique de Chris Saunders (croisement 2012) : 7 Pot Primo × Fatalii, *C. chinense*, longs dards apparus en F2 et fixés ; piquant annoncé au-delà de 2,2 M SHU sans mesure officielle ; peu productif. Variantes Chocolate et Golden stabilisées par Jim Morrow. Fatalii Seeds la vend en tête (n° 44 de ses ventes).
