@@ -11,7 +11,9 @@ fiches de référence dans [docs/design/reference/](../design/reference/) ; vers
 `scovilleShu.basis`, `kind` info-only, `plantsOnly`, `estimated` sur les notes ; `badge`,
 `summary`, `identity.highlight`, `accent` saisi retirés ; règles du validateur § 4.1, définition
 de la culture § 4.3, référentiels § 4.7) ; **v4.1 le 2026-09-21** : `identity.nameOrigin`
-optionnel (§ 4.1). C'est cette version que le schéma Zod exécutera. Peut évoluer ; le schéma
+optionnel (§ 4.1) ; **v4.2 le 2026-09-22** : forme de `crops/<crop>.json` alignée sur le schéma Zod
+(un objet par axe : `key`, `label`, `icon`, `screen`, `labels`, `preferenceOnly` — § 4.3). C'est
+cette version que le schéma Zod exécutera. Peut évoluer ; le schéma
 Zod est la version exécutable et les deux se mettent à jour dans le même commit.
 
 **Ce qui a changé entre la v1 (matin du 2026-09-17) et la v2** : le bloc « modes de culture »
@@ -514,10 +516,26 @@ renommage.
   "id": "chili",
   "name": { "fr": "Piments" },
   "icon": "chili",
-  "axes": ["taste", "heat", "earliness", "ease", "productivity", "smallContainer", "pruning"],   // sept axes (v4)
-  "axisGroups": { "pepper": ["taste", "heat"], "growing": ["earliness", "ease", "productivity", "smallContainer", "pruning"] },   // les deux écrans « Le piment » / « La culture »
-  "axisMeta": { "heat": { "isPreferenceOnly": true } },   // jamais un bonus
-  "axisLabels": { "taste": ["Pour le piquant", "Correct", "Bon", "Très bon", "Exceptionnel"], "…": "listes fermées par axe, une par palier entier (§ 3.1)" },
+  // Sept axes (v4), un objet par axe (v4.2) : la clé, son libellé localisé, son picto, l'écran où
+  // il s'affiche (« Le piment » / « La culture ») et sa liste fermée de cinq libellés, une par
+  // palier entier (§ 3.1). Le fichier de scores peut orner ce libellé (« ~ » d'une note d'espèce,
+  // « (annoncé) » d'un chiffre vendeur) ; la fiche recopie celui du fichier de scores, pas celui-ci.
+  "axes": [
+    { "key": "taste", "label": { "fr": "Goût" }, "icon": "taste", "screen": "pepper",
+      "labels": [{ "fr": "Pour le piquant" }, { "fr": "Correct" }, { "fr": "Bon" }, { "fr": "Très bon" }, { "fr": "Exceptionnel" }] },
+    { "key": "heat", "label": { "fr": "Force" }, "icon": "flame", "screen": "pepper", "preferenceOnly": true,   // jamais un bonus
+      "labels": [{ "fr": "Doux" }, { "fr": "Piquant léger" }, { "fr": "Fort" }, { "fr": "Brûlant" }, { "fr": "Superhot" }] },   // les paliers entiers de heatScale
+    { "key": "earliness", "label": { "fr": "Précocité" }, "icon": "clock", "screen": "growing",
+      "labels": [{ "fr": "Très tardif" }, { "fr": "Tardif" }, { "fr": "Mi-saison" }, { "fr": "Précoce" }, { "fr": "Très précoce" }] },
+    { "key": "ease", "label": { "fr": "Facilité" }, "icon": "leaf", "screen": "growing",
+      "labels": [{ "fr": "Pour experts" }, { "fr": "Délicat" }, { "fr": "Demande de l'attention" }, { "fr": "Facile" }, { "fr": "Increvable" }] },
+    { "key": "productivity", "label": { "fr": "Productivité" }, "icon": "basket", "screen": "growing",
+      "labels": [{ "fr": "Avare" }, { "fr": "Peu productif" }, { "fr": "Correct" }, { "fr": "Productif" }, { "fr": "Très productif" }] },
+    { "key": "smallContainer", "label": { "fr": "Petit pot" }, "icon": "pot", "screen": "growing",
+      "labels": [{ "fr": "Bac ou pleine terre" }, { "fr": "Gros pot" }, { "fr": "Pot moyen" }, { "fr": "Petit pot" }, { "fr": "Minuscule pot" }] },
+    { "key": "pruning", "label": { "fr": "Taillé court" }, "icon": "scissors", "screen": "growing",
+      "labels": [{ "fr": "Pas fait pour ça" }, { "fr": "Difficile à tenir bas" }, { "fr": "Tolère la coupe" }, { "fr": "Tient bas" }, { "fr": "Taillé court, observé" }] }
+  ],
   "heatScale": [                                          // SHU (borne basse de la fourchette) → score de force (décision 5)
     { "minShu": 0, "score": 1, "label": { "fr": "Doux" } },        { "minShu": 1000, "score": 1.5, "label": { "fr": "À peine piquant" } },
     { "minShu": 2500, "score": 2, "label": { "fr": "Piquant léger" } }, { "minShu": 10000, "score": 2.5, "label": { "fr": "Piquant" } },

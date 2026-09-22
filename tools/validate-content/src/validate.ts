@@ -11,17 +11,28 @@ export type ValidateOptions = { imageExists: (path: string) => boolean; refs: Pi
  * Le niveau de § 0.2, recalculé : on compte les fournisseurs dont le **type du référentiel** est
  * compté par la culture (jamais une place de marché), dédoublonnés par `groupId` (deux enseignes
  * d'un même groupe comptent une fois), `plantsOnly` compris — vendu en plants seulement reste
- * disponible. Un seul fournisseur au catalogue irrégulier donne « rare ».
+ * disponible. Un seul fournisseur au catalogue irrégulier donne « rare » ; **aucun fournisseur
+ * comptable** (rien que des places de marché, qui ne sont jamais des fournisseurs) donne « rare »
+ * aussi — la fiche n'a alors aucune source commerciale et le validateur le signale.
  */
-export function computeTier(v: Variety, crop: Crop, suppliers: Refs['suppliers']): 'common' | 'specialty' | 'rare' | undefined {
-  if (!v.market) return undefined;
+/** Les fournisseurs d'une fiche qui comptent dans le niveau : type du référentiel retenu par la culture. */
+export function countableSuppliers(v: Variety, crop: Crop, suppliers: Refs['suppliers']): NonNullable<Variety['market']>['suppliers'] {
   const byId = new Map(suppliers.map((s) => [s.id, s]));
-  const counted = v.market.suppliers.filter((s) => {
+  return (v.market?.suppliers ?? []).filter((s) => {
     const ref = byId.get(s.id);
     return ref !== undefined && (crop.tierRule.countTypes as readonly string[]).includes(ref.type);
   });
+}
+
+export function computeTier(v: Variety, crop: Crop, suppliers: Refs['suppliers']): 'common' | 'specialty' | 'rare' | undefined {
+  if (!v.market) return undefined;
+  const byId = new Map(suppliers.map((s) => [s.id, s]));
+  const counted = countableSuppliers(v, crop, suppliers);
   const groups = new Set(counted.map((s) => byId.get(s.id)?.groupId ?? s.id));
   const bestsellerProducers = counted.filter((s) => s.bestsellerRank !== undefined && byId.get(s.id)?.type === 'producer').length;
+  // Rien de comptable : aucune source commerciale ouverte. On ne remonte jamais une fiche à
+  // « spécialité » sur des places de marché, qui ne sont jamais des fournisseurs (§ 0.2).
+  if (groups.size === 0) return 'rare';
   if (groups.size >= crop.tierRule.commonMinSuppliers || bestsellerProducers >= crop.tierRule.commonMinBestsellerProducers) return 'common';
   const only = [...groups][0];
   if (groups.size === 1 && only !== undefined && byId.get(only)?.availability === 'irregular') return 'rare';
@@ -114,6 +125,11 @@ export function validateContent(c: Content, opts: ValidateOptions): { errors: st
       for (const f of v.forms) for (const s of f.suppliers) if (!supplierIds.has(s)) errors.push(`variété ${v.id} : forme « ${f.name} » — fournisseur ${s} absent de refs/suppliers.json`);
       const tier = computeTier(v, crop, opts.refs.suppliers);
       if (tier && tier !== v.market.tier) errors.push(`variété ${v.id} : market.tier « ${v.market.tier} » alors que les fournisseurs donnent « ${tier} »`);
+      // Des places de marché ne sont jamais des fournisseurs (§ 0.2) : sans le moindre semencier
+      // comptable, la fiche est « rare » et ne tient pas la promesse du § 4.6.
+      if (v.kind === 'variety' && countableSuppliers(v, crop, opts.refs.suppliers).length === 0) {
+        warnings.push(`variété ${v.id} : aucune source commerciale ouverte (aucun semencier comptable) — fiche à ne pas publier telle quelle`);
+      }
     }
 
     // § 3.1 — les notes sont recopiées du fichier de scores de l'axe, jamais rédigées.

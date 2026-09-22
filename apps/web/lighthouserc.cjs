@@ -1,4 +1,7 @@
 // Budgets Lighthouse du gate (spec § 8.1) : la fiche Carolina Reaper et la coquille de l'application.
+// Le script `lighthouse` reconstruit `dist/` en `STAGE=production` avant d'appeler lhci : hors
+// production le site est `noindex` + `robots.txt Disallow` par conception, l'audit `is-crawlable`
+// vaut 0 et la catégorie SEO plafonne à 0,66 — la porte ne doit pas dépendre du dernier build fait.
 // `staticDistDir` : lhci sert `dist/` lui-même (pas de preview à lancer). Les rapports restent locaux
 // (`.lighthouseci/`, ignoré par git) : rien n'est publié sur une URL publique.
 // Chrome : lhci prend le Chrome installé sur la machine ; sinon, `CHROME_PATH` vers un Chromium

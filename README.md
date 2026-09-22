@@ -33,7 +33,7 @@ pnpm build:refs
 pnpm build:tokens              # dist/tokens.css doit être à jour (pnpm --filter @capi/tokens build)
 pnpm --filter web build
 pnpm --filter web e2e          # une fois : pnpm --filter web exec playwright install chromium
-pnpm --filter web lighthouse   # Chrome installé, ou CHROME_PATH vers un Chromium
+pnpm --filter web lighthouse   # reconstruit lui-même en STAGE=production ; Chrome installé, ou CHROME_PATH vers un Chromium
 ```
 
 ## Structure

@@ -148,7 +148,7 @@ pnpm build:refs              # tools/refs, échoue si refs/ diffère
 pnpm build:tokens            # packages/tokens, échoue si dist/tokens.css diffère des jetons
 pnpm --filter web build      # astro build
 pnpm --filter web e2e        # playwright + axe sur chaque page visitée
-pnpm --filter web lighthouse # budgets : performance ≥ 90, accessibilité ≥ 95, SEO ≥ 90
+pnpm --filter web lighthouse # reconstruit en STAGE=production ; budgets : performance ≥ 90, accessibilité ≥ 95, SEO ≥ 90
 ```
 
 La même séquence tourne dans `.github/workflows/ci.yml` à chaque push ; on ne coche une case de

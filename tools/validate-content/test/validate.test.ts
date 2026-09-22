@@ -85,6 +85,15 @@ describe('validateContent', () => {
       expect(computeTier(v, crop, [supplier('a', 'producer', { availability: 'irregular' })])).toBe('rare');
       expect(computeTier(v, crop, [supplier('a', 'producer')])).toBe('specialty');
     });
+    it('aucun semencier comptable → rare, et le validateur dit de ne pas publier', () => {
+      const v = { ...market({ id: 'ebay', role: 'reseller' }, { id: 'etsy', role: 'reseller' }), market: { ...base.market!, tier: 'rare' as const, suppliers: [{ id: 'ebay', role: 'reseller' as const, url: 'https://example.org/x', seen: '2026-09-20' }] } };
+      expect(computeTier(v, crop, refs.suppliers)).toBe('rare');
+      const r = validateContent(withVarieties(v), ok);
+      expect(r.errors).toEqual([]);   // le niveau « rare » est cohérent : c'est un avertissement, pas une erreur
+      expect(r.warnings.join('\n')).toMatch(/aucune source commerciale ouverte.*ne pas publier/);
+      // Une fiche avec un semencier comptable ne déclenche pas l'avertissement.
+      expect(validateContent(withVarieties(base), ok).warnings.join('\n')).not.toMatch(/aucune source commerciale/);
+    });
     it('refuse un fournisseur absent du référentiel, sur la fiche comme sur une forme', () => {
       const v = market({ id: 'semencier-fantome', role: 'producer' });
       expect(errors(withVarieties(v))).toMatch(/fournisseur semencier-fantome absent/);
