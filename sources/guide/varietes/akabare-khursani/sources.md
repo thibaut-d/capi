@@ -3,7 +3,13 @@
 **Akabare Khursani** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Akabare / Dalle Khursani** (« roi des piments », « piment tueur »), piment **cerise** de l'Himalaya (Népal, Bhoutan, Sikkim, Darjeeling) : *C. annuum* — seul piment **polyploïde** connu — aux fruits ronds vert → orange-rouge, 100 000–350 000 SHU (niveau habanero), vert plus vif, rouge plus sucré ; plant de 1–1,3 m (1,5–1,8 m sous serre) ; IG du Sikkim (2020), étendue à Darjeeling-Kalimpong (2021) ; achaar, chutney pour momo, fermentation au babeurre de yak. Très riche en vitamine C.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Dalle Khursani](https://en.wikipedia.org/wiki/Dalle_Khursani) — Wikipédia (en), article encyclopédique (niveau E)
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : « Identité », « Histoire », « Le fruit », « Force », « En cuisine »
+  · Ce qu'on y prend : « Akabare Khursani (king of chillies) », « Jyaanamara Khursani (murderer chillies) » ; Népal, Bhoutan, Sikkim, Darjeeling, Kalimpong ; *C. annuum*, « the only known polyploidal variety of pepper » ; 100–130 cm (150–180 sous serre) ; 100 000–350 000 SHU ; 240 mg de vitamine C / 100 g ; IG Sikkim 2020, étendue 2021 ; dalle achaar, momo, fermenté au babeurre de yak.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Akabare Khursani Chilisamen](https://chilibaron.ch/produkt/akabare-khursani-chilisamen-2/) — Chilibaron, Suisse, fiche semence
@@ -16,5 +22,5 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
   · Ce qu'on y prend : prix 3.99 GBP (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

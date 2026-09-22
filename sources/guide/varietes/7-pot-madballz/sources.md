@@ -3,7 +3,17 @@
 **7 Pot Madballz** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs). Formes vendues : chocolate.
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 900,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : sélection en cours.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Yellow 7 Pot × Chocolate Bhut Jolokia créé en 2013 par le cultivateur américain « Madhatter » (F5 selon Bounty Hunter) : *C. chinense* à peau ridée type Bhut, fruits de ~7,5 cm vert clair → **bordeaux clair** (forme Chocolate vendue en Europe), fruité un peu fumé ; > 1 000 000 SHU annoncés (1,2–1,8 M chez Tyler Farms, sans mesure) ; plant ~1,2 m.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [7 Pot Madballz Pepper Seeds](https://www.tyler-farms.com/7-pot-madballz-pepper-seeds/) — Tyler Farms (États-Unis), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Tyler Farms)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : obtenteur Madhatter ; « a cross between the Yellow 7 Pot and the Chocolate Ghost pepper » ; « 1,200,000 - 1,800,000 » SHU ; vert clair → « light burgundy » ; ~7,5 cm ; ~1,2 m ; « fruity flavor, with a hint of smokiness ».
+- [7 Pot Madballz Pepper](https://bountyhunterseeds.com/product/7-pot-madballz-pepper/) — Bounty Hunter Seeds (États-Unis), fiche semence (niveau D) — **d'après l'extrait de recherche, page non ouverte**
+  · Droits : **inspiration seule**
+  · Pages : « Histoire », « Stabilité »
+  · Ce qu'on y prend : créé en 2013 ; « F5 generation cross » Chocolate Bhut Jolokia × Trinidad Yellow 7 Pot.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [7 Pot Madballz Chocolate](https://xn--svenskafrn-mcb.se/produkt/7-pod-madballz-chocolate/) — Svenskafrön.se, Suède, fiche semence
@@ -16,5 +26,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 900,000 
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 900,000 Scoville » · sélection en cours · forme « chocolate » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

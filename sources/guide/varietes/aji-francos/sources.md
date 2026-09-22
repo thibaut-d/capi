@@ -3,7 +3,13 @@
 **Aji Francos** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : 10,000-20,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Franco's Ají**, *C. baccatum* découvert par Semillas (Semillas 2.0) sur l'île de La Palma (Canaries), proche des « escabeche amarillo » péruviens : très grands plants, gros fruits lourds de ~12 × 3 cm vert → orange foncé, doux à moyens, arôme sucré avec une pointe d'amertume ; à farcir, en salades relevées. Aussi « Francos Aji Nr. 1 » (chiliwahn). Page Semillas en 404 le 2026-09-22.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Francos Aji (mit Foto)](https://chili-pepper.de/threads/francos-aji.1162/) — Chili-Pepper.de (forum allemand), fiche de culture avec photos (niveau E) — **d'après l'extrait de recherche, page non ouverte**
+  · Droits : **inspiration seule**
+  · Pages : « Identité », « Le fruit », « Goût »
+  · Ce qu'on y prend : *C. baccatum* « discovered by Semillas on the Canary Island of La Palma » ; proche des Escabeche amarillo du Pérou ; fruits ~3 × 12 cm, lourds, orange foncé ; fleurs blanches ; « sweet-tasting aroma », douceur et légère amertume, chaleur douce à moyenne ; plants très grands.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Aji Francos](https://xn--svenskafrn-mcb.se/produkt/aji-francos/) — Svenskafrön.se, Suède, fiche semence
@@ -16,5 +22,5 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : 10,000-2
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. baccatum* · « 10,000-20,000 Scoville » · type traditionnel / heirloom (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

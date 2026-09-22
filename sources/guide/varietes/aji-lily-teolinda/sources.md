@@ -3,7 +3,13 @@
 **Aji Lily Teolinda** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Aji Omnicolor × Aji White Fantasy créé par la Suédoise **Eva Ingelsson** et nommé d'après sa grand-mère Lilly Teolinda : *C. baccatum* aux fruits pendants de ~5 × 1,5 cm crème → jaune → pêche **rayés d'orange-rouge** (les rayures viennent tôt), juteux, sucrés, fruités à note de melon, chaleur douce à moyenne ; plant vigoureux et très productif. Aussi « Lilly Teolinda ». Obtention amateur récente.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Aji Lily Teolinda Chilli Seeds](https://www.reddragonseeds.co.uk/shop/aji-lily-teolinda-chilli-seeds/) — Red Dragon Seeds (Royaume-Uni), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© Red Dragon Seeds)**
+  · Pages : « Identité », « Le fruit », « Goût »
+  · Ce qu'on y prend : « Swedish breeder Eva Ingelsson », nommé d'après sa grand-mère ; « Aji Omnicolor × Aji White Fantasy » ; *C. baccatum* ; crème → jaune → orange à « orange-red stripes » ; « sweet, juicy, fruity and aromatic », melon ; doux à moyen ; vigoureux, très productif ; rayures précoces.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Aji Lily Teolinda Chilli Seeds](https://www.reddragonseeds.co.uk/shop/aji-lily-teolinda-chilli-seeds/) — Red Dragon Seeds, Royaume-Uni, fiche semence
@@ -16,5 +22,5 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
   · Ce qu'on y prend : prix 59.00 SEK (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

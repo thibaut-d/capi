@@ -3,7 +3,17 @@
 **Acrata** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs). Formes vendues : golden.
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : 80 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Acrata** (« libre, anarchique »), vendu en France comme « le piment le plus aphrodisiaque du monde » (Baumaux, alias « Viagra 2 ») : plant **velu** à fruits dressés vert-noir → rouge vif, goût de poivron rouge relevé, force très dispersée (2–4/10 chez Baumaux, ~50 000 à 100 000 SHU ailleurs) ; origine donnée pour vénézuélienne. Les cultivateurs du forum Les Tomos et un épicier (« Acrata Goat Weed ») l'identifient au **Goat's Weed / Black Cobra** : fiche à fusionner avec `goats-weed` une fois vérifié.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Piment 'Acrata'](https://www.les-tomos.fr/viewtopic.php?t=3235) — Les Tomos (forum francophone), fil de culture avec photos (niveau E) — ouvert via Chrome le 2026-09-22
+  · Droits : **inspiration seule (© les-tomos.fr et les auteurs)**
+  · Pages : « Identité », « Variétés proches »
+  · Ce qu'on y prend : « Sur la toile, c'est un pubescent, d'origine vénézuélienne qui serait le plus aphrodisiaque du monde. Chez Baumaux, il le nomme aussi Viagra 2 (…) On le trouve aussi sous le nom de Goat's Weed » ; fleurs tête en bas, fruits érigés.
+- [Piment Acrata (C. annuum)](https://www.graines-baumaux.fr/305984-piment-acrata-c-annum.html) — Graines Baumaux (France), fiche semence (niveau D) — **d'après l'extrait de recherche, page non ouverte**
+  · Droits : **inspiration seule**
+  · Pages : « Identité », « Le fruit »
+  · Ce qu'on y prend : Venezuela ; nom « libre, anarchique » ; fruits dressés vert foncé presque noir → rouge vif ; plant duveteux, haut, très productif ; « arôme de poivron rouge » plus piquant ; 2–4/10.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Achat graines piment Acrata](https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-acrata) — Inferno Peppers, France, fiche semence
@@ -16,5 +26,5 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : 80 000 SHU
   · Ce qu'on y prend : forme « golden » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
