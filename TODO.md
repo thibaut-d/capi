@@ -207,24 +207,53 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    minimal mais réel : au moins une fiche produit ouverte par fournisseur relevé, la stabilité
    annoncée, la page de l'obtenteur si elle existe. Regénérer l'index
    (`node scripts/build-guide-tree.mjs sources/guide`).
-5 bis. [~] **Sources indépendantes dans l'ordre de la diffusion** — lots 1 à 19 du 2026-09-21 au
-   2026-09-22 : **les 330 courantes (≥ 3 producteurs) et les 263 spécialités (2 producteurs) sont
-   toutes enrichies**, chacune avec un « Ce qu'on sait » daté, des sources ouvertes et gradées (deux
+5 bis. [x] **Sources indépendantes dans l'ordre de la diffusion** — lots 1 à 46 du 2026-09-21 au
+   2026-09-22 : **les 330 courantes (≥ 3 producteurs), les 263 spécialités (2 producteurs) et les
+   1 093 rares (1 producteur) sont toutes enrichies** (plus aucun `sources.md` « Aucune source
+   indépendante lue »), chacune avec un « Ce qu'on sait » daté, des sources ouvertes et gradées (deux
    articles HortScience, une étude *Plants* 2026 et *Plants* 2022 CC BY en A ; RHS, NMSU circulaire
-   706, Slow Food, AAS, Texas A&M, SEMO, USDA 1995, CONECT-e en B/C ; Wikipédia CC BY-SA ; obtenteurs
-   ReinSaat, Sativa, Sea Spring, SAIS, Mojo Peppers ; sinon vendeurs D/E), contradictions SHU
-   affichées, générations incertaines et pages refusées notées. Reste : les **1 093 rares**
-   (1 producteur), même méthode, par lots de 40. Doublons repérés au passage, à fusionner (règle
-   MERGE + alias + suppression du dossier) : bonda-ma-jaques (fait), hot-lemon = lemon-drop-aji-limon,
-   goats-weed = black-cobra = acrata, chi-chien ≈ facing-heaven, bode-amarela → bode, aji-umba =
-   adjuma, baumchili-rocoto = rocoto, bola = cascabel, cabai-kerinting = cabe-keriting, cola-de-rata
-   = de-arbol, coyote-teeth = coyote-zan, carolina-lava = 7-pot-lava, chocolate-reaper-brains =
-   chocolate-reaper, erotico = erotica, king-of-bishops ≈ bishops-crown, fuoco-della-prateria =
-   Prairie Fire, lemon-stripe = Ají Limón, pretty-in = purple-prince, pimenta-barro-do-ribeiro =
-   pimenta-barra-do-ribeiro, pimenta-de-cheiro-do-norte = cheiro-do-norte, puya-pulla = puya,
-   manzano-rocotto / rocotto-manzano, olive-green-rocoto = rocoto-green-olive, trinidad-douglah =
-   7-pot-douglah, testanera-chocolate-d-d = testanera, variegata-purpletiger = purple-tiger.
-   Homonymes à séparer : tinkerbell (baccatum ailé de Sea Spring ≠ annuum rond de Chilibaron).
+   706, Slow Food, AAS 1988/2006/2018, Texas A&M, SEMO, USDA 1995, CONECT-e en B/C ; Wikipédia
+   CC BY-SA pour les types et les espèces sauvages — chacoense, caatingae, rhomboideum, mirabile,
+   friburgense, eshbaughii, parvifolium, recurvatum, schottianum, galapagoense, praetermissum
+   synonyme de baccatum ; obtenteurs ReinSaat, Sativa, Sea Spring, SAIS, Mojo Peppers, Gorol,
+   Diavolo Piccante, Passion Piment, CoqHot, Rimmerhof/Bjarne's, Fox Peppers, Drax, Fadda,
+   Sorana Pepper, Towns-End, Ross Barber, Agus Widagdo… ; sinon vendeurs D/E), contradictions SHU
+   affichées, générations incertaines et pages refusées notées (Pepperworld : Cloudflare même via
+   Chrome ; thehotpepper, kingsseeds : 403). Gorol a retiré ses *C. recurvatum* et *C. schottianum*
+   (populations hybrides) — fiches gardées comme espèces non disponibles.
+   **À faire ensuite (chantier 2, étapes 4 et 6) :**
+   - *Doublons et faux identifiants à fusionner* (règle MERGE + alias + suppression du dossier),
+     liste complète dans les messages de commit « Rares, lot 20 » à « lot 46 » et dans chaque
+     `sources.md` concerné (« **À fusionner dans `…`** ») ; les plus nombreux : préfixes de Bjarne's
+     (`peber-*`, `peberfrugt-*`, `chilipeber-*`, `jannen-chilipensas-*`), suffixes Pepperworld
+     (`*-chilliseeds`), graphies (`praire-fire`, `tazmanian`, `passillia-bajio`, `rocto-montufar`,
+     `pickergills`, `satan-39-s-kiss`, `yala-038-rela`), formes de couleur (Peter Pepper ×3,
+     Purple Ghost Scorpion ×3, Reaper of Death ×3, Pimenta de Neyde Red/Yellow), lignes ISO de
+     Gorol. Lignées-mères les plus rejointes : satans-kiss, friggitello, cayenne, chiltepin,
+     piri-piri, large-red-cherry, pimiento-de-padron, piquillo, puya, goats-weed, acrata, etna,
+     pasilla-bajio, rezha-macedonian, jamaican-yellow-mushroom, primotalii, primo-butch-t.
+   - *Homonymes à séparer* : tinkerbell (baccatum ailé de Sea Spring ≠ annuum rond de Chilibaron),
+     boldog vs boldog-whp, testarossa vs testa-rossa-drax, macarena (poivron de Stuard) vs
+     pimenta-la-macarena (chinense sauvage).
+   - *Parentés contradictoires à afficher, pas à trancher* : Scotch Brains × CP (× inconnu selon
+     Gorol, × Bhutlah Scorpion selon Peperhof), SRTSL (Sara Ragoonan vs « Long Shaped Red »),
+     Pimenta Bela (→ rouge selon CoqHot, → pêche selon Gorol), croisements interspécifiques douteux
+     (Poblano × VSRP, Pineapple Ghost, Rimmerhus Purple Lemon).
+   - *Non-semences à exclure* (étape 6, à retirer de `variety-ids.json`) : sauces (Bistruck,
+     Chilli World : cosanostra, flamenco, gentleman, gunslinger, shiva, timberman, venus, xalapa
+     rojo/verde), condiments (moutardes, ketchup de betterave, oignons caramélisés, confiture de
+     lard, caponata, pâte de tomate, Thai Sweet Chili), sels (Anapurna, Drakkar, Spaanse peper),
+     engrais et matériel (Bionova ×4, Atami, Plagron Vita Race, Shogun CalMag, SUPERthrive, lampe
+     ViparSpectra, étiquettes PVC), textiles (casquettes ×9, T-shirts capsicainist, national,
+     Pew Pew Tontolitos, Skull), packs et mélanges (Best of Brazil/India/Peru, balicek-l, Gorol
+     silver/gold, Rocotopaketet, Rainbow Blend, Mini Bell Multi Colour, Peber ornamentale in
+     miscuglio, green-chile-exclusive-special-2017, vrac White Ghost), page d'avertissement Pepper X
+     (contenu à reporter dans `pepper-x`), racine `eshop`, kale Dwarf Blue Curled ; génériques sans
+     cultivar (poivron chocolat / anaconda géant, Sativa Rosso / Bell Pepper / Corno di Bue, Pynte
+     Peber, Snacking Red, Spaanse peper, Sweet Spanish, Tomaatpaprika) à renommer ou exclure.
+   - *Renommages d'identifiants* signalés dans les fiches (`pinocchios-nose`, `pinot-noir-f1`,
+     `puerto-rican-yellow`, `tesuque-pueblo`, `tianjin`, `siling-labuyo`, `ora-long`,
+     `topepo-rosso`, `serpent-noir`, `sepia-serpent`, `rocoto-montufar`, `rainforest`…).
 6. [ ] **Ficher les exclusions** : `docs/content/varieties-excluded.json` (nom, pourquoi : aucun
    vendeur, lignée de particulier, doublon d'une lignée existante) pour la réponse « connu, non
    listé ».
