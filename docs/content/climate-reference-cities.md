@@ -3075,3 +3075,74 @@ synoptique », Tabriz ajouté à la zone 13.
 | Ubon Ratchathani | TH | UBON RATCHATHANI (TH000048407, 127 m, 2 km, 23 a) | 321 / 360 | **3892** | 3894 | E1 × H0 | 24.5 (juin) | 17.8 | CSV | 3933 / 24.9 / 18.1 | Tropical de plaine → **Subtropical chaud à hiver doux** |
 | Udon Thani | TH | UDON THANI (THW00041018, 178 m, 4 km, 23 a) | 279 / 348 | **3959** | 3962 | E1 × H0 | 24.9 (juin) | 16.1 | CSV | 3936 / 25.1 / 16.7 | Subtropical chaud à hiver doux |
 | Haiphong | VN | PHU LIEN (VMM00048826, 116 m, 9 km, 24 a) | 240 / 328 | **3544** | 3592 | E1 × H0 | 25.9 (juil.) | 14 | CSV | 3539 / 25.9 / 14.2 | Subtropical chaud à hiver doux |
+
+#### Lot 1 — Amériques et Océanie (États-Unis inclus) : 151 → 184 villes couvertes sur 303 (2026-09-22)
+
+56 codes rejoués (les 55 du lot plus US : 102/102 en quotidien, rien à retenter), 0 téléchargement, 0 échec.
+**33 villes** passent en synoptique : Argentine 0 → 11 (Buenos Aires — Aeroparque, 7 km —, Córdoba, Mendoza,
+Bariloche, Salta, Mar del Plata, Neuquén, Comodoro Rivadavia, Bahía Blanca, Río Gallegos, San Juan), Chili 0 → 6
+(Santiago — Pudahuel, 15 km —, Concepción, Puerto Montt, Punta Arenas, La Serena, Antofagasta), Pérou 0 → 4 (Lima,
+Cusco, Arequipa, Iquitos), Nouvelle-Zélande 0 → 2 (Christchurch, Invercargill), Jamaïque 2, La Paz, Salto,
+Saint-Domingue, Cayenne, Suva, Nouméa, Papeete, Nuuk. Ici c'est souvent **TMAX** qui manque (Argentine 177-293 j/an,
+Chili 183-250, Salto 172) et TMIN qui est presque complet (Argentine 297-349). 119 villes restent sans station : 59
+sans candidate à l'inventaire (Brésil 19 sur 23 : Brasília, Curitiba, Porto Alegre, Manaus, Recife… ; Caracas, Quito, Guatemala, Auckland, Wellington), 60 à
+candidates trop clairsemées — São Paulo 3 années comptées, Rio 5, Bogotá 18, Mexico 9, Monterrey 13, Toluca 19,
+Rosario 18, Temuco 19, Trujillo 19, Tacna 18, San José (CR) 18, Nassau 18, Honiara 18, Hamilton 19 (**11 villes à
+18-19 années**) ; Medellín, Panama 0 ; Montevideo (Carrasco) 9, Asunción 6, La Havane 7. Séries 20-30 années comptées
+(médiane 24), distance médiane 8 km (aéroports), 3 hors rayon (Punta Arenas 19, Antofagasta 25, Suva 17). Pluie
+GHCN complète : Cayenne, Invercargill, Suva, Papeete, Nuuk ; 19 lisent le CSV ; 9 (Argentine, Chili, Christchurch)
+n'ont pas de pluie du tout.
+
+**Zones** : **0 changée**. Placements gardés (⚠) : **Córdoba** (zone 1 documentée ; Pajas Blancas, 10 km, mesure
+E1 × H1 à Tn juillet 3,2 °C et 2 271 GDD contre 5,5 et 2 538 sur la page — aéroport plus froid que l'observatoire
+du centre), **Lima** (zone 13 « côte aride » du CSV ; Jorge Chávez mesure T × H0 : Tn 15,3-20,7, la règle dirait 14),
+**Arequipa** (zone 14 documentée ; l'aéroport à 8 km mesure E3 × H0, Tn du mois chaud 10,1 contre 8,7 — T exige
+≥ 12), Neuquén (E1 × H1 inchangé, la règle dirait 13), Comodoro Rivadavia (E2 × H1 inchangé, la règle dirait 4),
+Cusco (E4 × H1 inchangé, la règle dirait 9 à 3 312 m), Salto (E1 × H0 inchangé, la règle dirait 1). 26 confirmées :
+Buenos Aires 1 (Tn janvier 20,8, Tn juillet 7,8), Mendoza, Salta, Bahía Blanca 2, Mar del Plata 3, Santiago 4
+(E2 × H1 : 1 783 GDD contre 1 938 à Quinta Normal, Tn janvier 12,8), Concepción 5 (E3 × H1 : Tn juillet 5,0, était
+H0 à 5,7), Bariloche, Río Gallegos, Puerto Montt, Punta Arenas, Invercargill, La Paz, Nuuk 9, Christchurch 5, La
+Serena, Antofagasta 14, San Juan 13, Iquitos, Saint-Domingue, Kingston, Montego Bay, Cayenne, Suva, Papeete 11,
+Nouméa 12. Règle d'égalité (432 villes) : Bahía Blanca 2 002 arrondi / 2 005 pipeline, E1 des deux côtés ; aucun
+nouveau cas. Écarts notables : Córdoba −267 GDD, Suva −257 (Nausori, 17 km, hors rayon), Lima −208, Iquitos −197,
+Santiago −155, Cayenne −131, Saint-Domingue −107, Papeete Tn +1,1 (Faa'a), Arequipa Tn +1,4, Christchurch Tn −0,9.
+
+**CSV** : **22 lignes, 271 cellules** (`tmp/syn-lot1-csv-changes.md`) ; 11 non mises à jour (3 hors rayon, 8 à
+écarts ≤ 0,5 °C / 50 GDD) ; aucune colonne de gel touchée. Marges : Córdoba, Santiago, Arequipa, Lima.
+`climate-zones.md` : Córdoba (zone 1) et Arequipa (zone 14) annotés « placement gardé ».
+
+| Ville | Pays | Station GHCN (ID, alt., distance, années comptées) | TMIN / TMAX (j/an) | GDD quotidien (TAVG) | GDD mensuel | Cases | Tn mois chaud | Tn mois froid | Pluie | CSV avant (GDD / Tn chaud / Tn froid) | Zone |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bahía Blanca | AR | BAHIA BLANCA AERO (AR000877500, 75 m, 9 km, 27 a) | 349 / 275 | **2010** | 2005 | E1 × H1 | 16.3 (janv.) | 1.9 | CSV | 2002 / 16.3 / 2.4 | Subtropical humide et méditerranéen intérieur |
+| Bariloche | AR | SAN CARLOS DE BARILOCHE (ARM00087765, 846.1 m, 13 km, 24 a) | 297 / 190 | **621** | 541 | E4 × H1 | 6.8 (janv.) | -2.4 | — | 508 / 7 / -1.6 | Subarctique et subpolaire |
+| Buenos Aires | AR | AEROPARQUE JORGE NEWBERY (ARM00087582, 5.5 m, 7 km, 21 a) | 303 / 184 | **2456** | 2458 | E1 × H0 | 20.8 (janv.) | 7.8 | — | 2460 / 20.2 / 7.5 | Méditerranéen littoral |
+| Comodoro Rivadavia | AR | COMODORO RIVADAVIA (AR000087860, 58 m, 9 km, 30 a) | 342 / 271 | **1402** | 1383 | E2 × H1 | 13.4 (janv.) | 2.4 | CSV | 1381 / 13.5 / 2.7 | Océanique frais ⚠ |
+| Córdoba (AR) | AR | CORDOBA AERO (AR000087344, 489 m, 10 km, 23 a) | 333 / 283 | **2273** | 2273 | E1 × H1 | 17.3 (janv.) | 3.2 | — | 2538 / 18.9 / 5.5 | Méditerranéen littoral ⚠ |
+| Mar del Plata | AR | MAR DEL PLATA AERO (AR000087692, 22 m, 8 km, 29 a) | 333 / 269 | **1542** | 1537 | E2 × H1 | 14.4 (janv.) | 2.6 | CSV | 1529 / 14.5 / 3.2 | Océanique à été doux |
+| Mendoza | AR | MENDOZA AERO (AR000087418, 704 m, 9 km, 28 a) | 342 / 269 | **2569** | 2568 | E1 × H1 | 19.2 (janv.) | 1.6 | — | 2546 / 19.3 / 2 | Subtropical humide et méditerranéen intérieur |
+| Neuquén | AR | NEUQUEN AERO (AR000087715, 273 m, 6 km, 28 a) | 340 / 271 | **2060** | 2062 | E1 × H1 | 15.7 (janv.) | 0 | CSV | 2024 / 15.9 / 0.5 | Subtropical humide et méditerranéen intérieur ⚠ |
+| Río Gallegos | AR | RIO GALLEGOS AERO (AR000087925, 19 m, 2 km, 29 a) | 340 / 269 | **413** | 326 | E4 × H1 | 7.3 (janv.) | -2.6 | CSV | 329 / 7.4 / -2.3 | Subarctique et subpolaire |
+| Salta | AR | SALTA AERO (AR000870470, 1246 m, 8 km, 21 a) | 341 / 293 | **2053** | 2062 | E1 × H1 | 16.7 (janv.) | 2.9 | CSV | 2118 / 16.8 / 2.9 | Subtropical humide et méditerranéen intérieur |
+| San Juan (Argentine) | AR | SAN JUAN (ARM00087311, 597.1 m, 11 km, 20 a) | 331 / 177 | **2859** | 2860 | E1 × H1 | 20 (janv.) | -0.8 | CSV | 2804 / 19.8 / 0.3 | Aride et désertique |
+| La Paz | BO | EL ALTO INTL (BLM00085201, 4061.5 m, 5 km, 25 a) | 310 / 325 | **21** | 0 | E4 × H1 | 4.1 (janv.) | -4.2 | CSV | 0 / 4.2 / -4.1 | Subarctique et subpolaire |
+| Antofagasta | CL | ANTOFAGASTA (CI000085442, 140 m, 25 km, 27 a) | 277 / 250 | **1755** | 1758 | T × H0 | 17.4 (janv.) | 11.5 | CSV | 1759 / 17.4 / 11.7 | Tropical d'altitude (hors rayon) |
+| Concepción | CL | CARRIEL SUR INTL (CIM00085682, 7.9 m, 6 km, 26 a) | 301 / 200 | **1036** | 1035 | E3 × H1 | 11 (janv.) | 5 | — | 1061 / 11.2 / 5.7 | Océanique frais |
+| La Serena | CL | LA SERENA (CI000085488, 146 m, 5 km, 26 a) | 311 / 232 | **1184** | 1190 | T × H0 | 14.2 (févr.) | 7.2 | CSV | 1278 / 14.3 / 7.4 | Tropical d'altitude |
+| Puerto Montt | CL | PUERTO MONTT (CI000085799, 90 m, 14 km, 25 a) | 266 / 196 | **539** | 486 | E4 × H1 | 8.9 (janv.) | 2.9 | — | 479 / 9.2 / 3.5 | Subarctique et subpolaire |
+| Punta Arenas | CL | PUNTA ARENAS (CI000085934, 37 m, 19 km, 23 a) | 264 / 183 | **119** | 30 | E4 × H1 | 6.6 (janv.) | -1.4 | — | 30 / 5.9 / -1.5 | Subarctique et subpolaire (hors rayon) |
+| Santiago | CL | ARTURO MERINO BENITEZ INTL (CIM00085574, 474 m, 15 km, 24 a) | 284 / 184 | **1786** | 1787 | E2 × H1 | 12.8 (janv.) | 2.4 | — | 1938 / 13.6 / 3.8 | Tempéré de plaine |
+| Saint-Domingue | DO | SANTO DOMINGO (DRM00078486, 14 m, 4 km, 23 a) | 289 / 289 | **3625** | 3708 | E0 × H0 | 24.1 (août) | 20.9 | CSV | 3813 / 24.3 / 21.2 | Tropical de plaine |
+| Suva | FJ | Nausori (FJM00091683, 3 m, 17 km, 22 a) | 231 / 265 | **3398** | 3402 | E0 × H0 | 23.2 (févr.) | 19.4 | 3077 mm | 3658 / 24.6 / 21.3 | Tropical de plaine (hors rayon) |
+| Cayenne | GF | ROCHAMBEAU (FG000081405, 9 m, 12 km, 26 a) | 291 / 285 | **3513** | 3516 | E0 × H0 | 23.7 (avr.) | 22.3 | 3388 mm | 3650 / 23.8 / 22.4 | Tropical de plaine |
+| Nuuk | GL | NUUK (GL000004250, 80 m, 2 km, 24 a) | 342 / 347 | **24** | 0 | E4 × H2 | 4.6 (août) | -10.7 | 1201 mm | 0 / 4.5 / -10.9 | Subarctique et subpolaire |
+| Kingston | JM | NORMAN MANLEY INTL (JMM00078397, 3 m, 7 km, 24 a) | 312 / 312 | **4015** | 4024 | E0 × H0 | 25.6 (août) | 22.4 | CSV | 4011 / 26 / 22.8 | Tropical de plaine |
+| Montego Bay | JM | MONTEGO BAY/SANGSTE (JM000078388, 8 m, 3 km, 26 a) | 327 / 330 | **3844** | 3883 | E0 × H0 | 24.6 (août) | 21.6 | CSV | 3966 / 24.9 / 22.1 | Tropical de plaine |
+| Nouméa | NC | NOUMEA NF (NCW00082608, 15.2 m, 2 km, 20 a) | 225 / 340 | **3134** | 3156 | E1 × H0 | 23.6 (févr.) | 17 | CSV | 3247 / 24 / 17.5 | Subtropical chaud à hiver doux |
+| Christchurch | NZ | CHRISTCHURCH INTL (NZM00093781, 37.5 m, 10 km, 20 a) | 215 / 326 | **922** | 877 | E3 × H1 | 10.9 (janv.) | -0.2 | — | 935 / 11.8 / 0.7 | Océanique frais |
+| Invercargill | NZ | INVERCARGILL AIRPOR (NZ000093844, 2 m, 2 km, 28 a) | 284 / 353 | **543** | 461 | E4 × H1 | 9.1 (janv.) | 1.1 | 1037 mm | 485 / 9.5 / 1.1 | Subarctique et subpolaire |
+| Arequipa | PE | AREQUIPA (PE000084752, 2520 m, 8 km, 24 a) | 283 / 231 | **1061** | 1065 | E3 × H0 | 10.1 (févr.) | 6.9 | CSV | 1051 / 8.7 / 5.2 | Tropical d'altitude ⚠ |
+| Cusco | PE | TENIENTE ALEJANDRO VELASCO AS (PEM00084686, 3310.1 m, 3 km, 24 a) | 266 / 214 | **647** | 647 | E4 × H1 | 8 (janv.) | 1.1 | CSV | 574 / 8 / 1.2 | Tropical d'altitude ⚠ |
+| Iquitos | PE | IQUITOS (PE000084377, 126 m, 7 km, 20 a) | 277 / 220 | **3421** | 3424 | E0 × H0 | 22.4 (janv.) | 21 | CSV | 3620 / 22.4 / 21.5 | Tropical de plaine |
+| Lima | PE | JORGE CHAVEZ INTL (PEM00084628, 34.4 m, 10 km, 21 a) | 235 / 200 | **2349** | 2350 | T × H0 | 20.7 (févr.) | 15.3 | CSV | 2557 / 21 / 15.3 | Aride et désertique ⚠ |
+| Papeete | PF | TAHITI-FAAA (FP000091938, 3 m, 5 km, 30 a) | 221 / 243 | **3665** | 3671 | E0 × H0 | 24.5 (mars) | 21.5 | 1547 mm | 3603 / 23.4 / 21.1 | Tropical de plaine |
+| Salto (UY) | UY | COMODORO PIERRESTEGUI (ARM00087395, 34.1 m, 11 km, 21 a) | 313 / 172 | **2624** | 2631 | E1 × H0 | 19.7 (janv.) | 7.1 | CSV | 2630 / 19.1 / 7.1 | Subtropical chaud à hiver doux ⚠ |
