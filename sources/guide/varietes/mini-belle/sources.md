@@ -3,7 +3,13 @@
 **Mini Belle** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs). Formes vendues : chocolate.
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Mini Belle** (forme Chocolate vendue), mini-poivrons carrés de 2–3 cm « poivrons en miniature » créés dans les années 1980 dans l'Ohio par la jardinière Lucina Cress et conservés par **Seed Savers Exchange** : *C. annuum* doux (0–100 SHU), vert → brun chocolat (série aussi en rouge, jaune, orange), plant compact de 40–60 cm en grappes dressées, ~75 jours ; pot.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Mini Belle Chocolate](https://tummelstachili.com/capsicum-annuum/mini-belle-chocolate/) — Tummelsta Chili (Suède), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : « Identité », « Histoire », « Le fruit », « Petit pot »
+  · Ce qu'on y prend : « Developed in the 1980s in Ohio, USA, by gardener Lucina Cress », conservé par Seed Savers Exchange ; *C. annuum* ; 0–100 SHU ; 2–3 cm, carrés ; vert → brun chocolat ; 40–60 cm ; ~75 jours.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Mini Belle Chocolate](https://xn--svenskafrn-mcb.se/produkt/mini-belle-chocolate/) — Svenskafrön.se, Suède, fiche semence
@@ -16,5 +22,5 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · type traditionnel / heirloom · forme « chocolate » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

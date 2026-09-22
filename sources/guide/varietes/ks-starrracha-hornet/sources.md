@@ -3,7 +3,13 @@
 **KS Starrracha Hornet** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 1,000,000-1,500,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **KS StarrRacha Hornet** (Khang Starr, 2015) : Scotch Bonnet jaune × Carolina Reaper, *C. chinense* aux petits fruits de 2–4 cm rouges à **queue « d'abdomen de frelon »** héritée du Reaper, fruités-tropicaux, ~1 250 000 SHU annoncés (1 000 000–1 500 000, sans mesure) ; plant de 60–90 cm, 90–120 jours, difficile. Parent du KS Starrgazer.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [KS StarrRacha Hornet](https://tummelstachili.com/capsicum-chinense/ks-starrracha-hornet/) — Tummelsta Chili (Suède), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : Khang Starr, 2015 ; Scotch Bonnet Yellow × Carolina Reaper ; *C. chinense* ; 1 250 000 SHU ; rouge intense, 2–4 cm, « tails resembling a hornet's abdomen » ; « fruity with clear tropical undertones » ; 60–90 cm ; 90–120 jours.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [KS StarrRacha Hornet](https://xn--svenskafrn-mcb.se/produkt/ks-starrracha-hornet/) — Svenskafrön.se, Suède, fiche semence
@@ -16,5 +22,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 1,000,00
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 1,000,000-1,500,000 Scoville » · population fixée (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
