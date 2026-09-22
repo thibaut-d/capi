@@ -2,2613 +2,6 @@
  "_about": "Villes du filet mondial (docs/content/climate-normals-ghcn.json) : villes du CSV sans source nationale, par pays (`country` = code du CSV). `stationId` = station GHCN-Daily (NOAA NCEI, domaine public) la plus proche à 30 km au plus (distance orthodromique km() de src/climate/geo.ts, pénalité d'altitude 1 km par 10 m, écart d'altitude ≤ 300 m) comptant au moins 20 années complètes 1991-2020 (≥ 330 jours de TN et de TM) vérifiées sur les données téléchargées (candidats de pickCandidates() essayés dans l'ordre ; `note` quand une station plus proche a été écartée) ; `null` avec `reason` sinon — on ne force pas. Règle aéroport-d'abord (revue du 2026-09-22) : si une station d'aéroport à ≤ 15 km (nom, préfixe USW ou identifiant OMM — isAirport()) a ≥ 20 années complètes, elle est la référence quelle que soit la station la plus proche et quel que soit l'écart (cohérence avec les boîtes Wikipédia des autres villes, valeur conservatrice pour un jardin) ; sinon la station complète la plus proche (pénalité d'altitude inchangée, qui ne fait jamais passer une station coopérative devant un tel aéroport) ; la `note` nomme la station plus proche écartée. Voie synoptique (étape 6c, 2026-09-22) : quand aucune candidate n'est complète en TMIN + TMAX, les mêmes candidates sont reprises dans le même ordre avec normals-synoptic.ts (TAVG quotidien complet à ≥ 330 jours et TMIN/TMAX à ≥ 10 jours observés par mois, sur ≥ 20 années) ; `resolution: 'synoptic'` sur l'entrée, la `note` dit les jours de TMIN/TMAX par an ; gelées non mesurées. lat/lon/alt = la ville selon GeoNames (cities15000.txt puis cities500.txt, CC BY 4.0, https://download.geonames.org/export/dump/ ; alt = colonne dem), correspondance par nom (ou nom alternatif) et pays, latitude du CSV pour les homonymes, geonameId conservé. Écrite par normals-ghcn.ts ; une ville déjà listée garde sa station (rejouer avec --only).",
  "cities": [
   {
-   "name": "Rome",
-   "country": "IT",
-   "lat": 41.89193,
-   "lon": 12.51133,
-   "alt": 52,
-   "geonameId": 3169070,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ROMA CIAMPINO (IT000016239, 13.5 km) : 8 a ; PRATICA DI MARE (ITM00016245, 26.5 km) : 0 a)"
-  },
-  {
-   "name": "Palerme",
-   "country": "IT",
-   "lat": 38.1166,
-   "lon": 13.3636,
-   "alt": 20,
-   "geonameId": 2523920,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Bologne",
-   "country": "IT",
-   "lat": 44.49381,
-   "lon": 11.33875,
-   "alt": 71,
-   "geonameId": 3181928,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Milan",
-   "country": "IT",
-   "lat": 45.46427,
-   "lon": 9.18951,
-   "alt": 127,
-   "geonameId": 3173435,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Turin",
-   "country": "IT",
-   "lat": 45.07049,
-   "lon": 7.68682,
-   "alt": 245,
-   "geonameId": 3165524,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Venise",
-   "country": "IT",
-   "lat": 45.43713,
-   "lon": 12.33265,
-   "alt": 5,
-   "geonameId": 3164603,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Florence",
-   "country": "IT",
-   "lat": 43.77925,
-   "lon": 11.24626,
-   "alt": 51,
-   "geonameId": 3176959,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Naples",
-   "country": "IT",
-   "lat": 40.85216,
-   "lon": 14.26811,
-   "alt": 14,
-   "geonameId": 3172394,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (NAPLES (ITW00034113, 6 km) : 6 a ; GRAZZANISE (ITM00016253, 28 km) : 0 a)"
-  },
-  {
-   "name": "Bari",
-   "country": "IT",
-   "lat": 41.12066,
-   "lon": 16.86982,
-   "alt": 7,
-   "geonameId": 3182351,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Cagliari",
-   "country": "IT",
-   "lat": 39.23054,
-   "lon": 9.11917,
-   "alt": 41,
-   "geonameId": 2525473,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CAGLIARI (IT000016560, 6 km) : 8 a ; DECIMOMANNU (ITM00016546, 18.7 km) : 0 a)"
-  },
-  {
-   "name": "Bolzano",
-   "country": "IT",
-   "lat": 46.49067,
-   "lon": 11.33982,
-   "alt": 257,
-   "geonameId": 3181913,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Potenza",
-   "country": "IT",
-   "lat": 40.64175,
-   "lon": 15.80794,
-   "alt": 760,
-   "geonameId": 3170027,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Lamezia Terme",
-   "country": "IT",
-   "lat": 38.96255,
-   "lon": 16.30938,
-   "alt": 165,
-   "geonameId": 6534232,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Gênes",
-   "country": "IT",
-   "lat": 44.40478,
-   "lon": 8.94439,
-   "alt": 17,
-   "geonameId": 3176219,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Catane",
-   "country": "IT",
-   "lat": 37.49223,
-   "lon": 15.07041,
-   "alt": 40,
-   "geonameId": 2525068,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SIGONELLA (ITW00033126, 17 km) : 9 a)"
-  },
-  {
-   "name": "Trieste",
-   "country": "IT",
-   "lat": 45.64953,
-   "lon": 13.77678,
-   "alt": 19,
-   "geonameId": 3165185,
-   "stationId": "SIE00115166",
-   "note": "TRIESTE (ITM00016110, 2.1 km) n'a que 0 années complètes 1991-2020"
-  },
-  {
-   "name": "Vérone",
-   "country": "IT",
-   "lat": 45.43854,
-   "lon": 10.9938,
-   "alt": 71,
-   "geonameId": 3164527,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (VERONA VILLAFRANCA (IT000016090, 11.7 km) : 11 a)"
-  },
-  {
-   "name": "Parme",
-   "country": "IT",
-   "lat": 44.79935,
-   "lon": 10.32618,
-   "alt": 64,
-   "geonameId": 3171457,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Pérouse",
-   "country": "IT",
-   "lat": 43.1122,
-   "lon": 12.38878,
-   "alt": 482,
-   "geonameId": 3171180,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Ancône",
-   "country": "IT",
-   "lat": 43.60717,
-   "lon": 13.5103,
-   "alt": 37,
-   "geonameId": 3183089,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Pescara",
-   "country": "IT",
-   "lat": 42.4584,
-   "lon": 14.20283,
-   "alt": 5,
-   "geonameId": 3171168,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Reggio de Calabre",
-   "country": "IT",
-   "lat": 38.11047,
-   "lon": 15.66129,
-   "alt": 110,
-   "geonameId": 2523630,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MESSINA (ITM00016420, 13.9 km) : 0 a)"
-  },
-  {
-   "name": "Trente",
-   "country": "IT",
-   "lat": 46.06787,
-   "lon": 11.12108,
-   "alt": 204,
-   "geonameId": 3165243,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Aoste",
-   "country": "IT",
-   "lat": 45.73764,
-   "lon": 7.31722,
-   "alt": 585,
-   "geonameId": 3182997,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "L'Aquila",
-   "country": "IT",
-   "lat": 42.35055,
-   "lon": 13.39954,
-   "alt": 728,
-   "geonameId": 3175121,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Lecce",
-   "country": "IT",
-   "lat": 40.35481,
-   "lon": 18.17244,
-   "alt": 53,
-   "geonameId": 3174953,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Sassari",
-   "country": "IT",
-   "lat": 40.72586,
-   "lon": 8.55552,
-   "alt": 190,
-   "geonameId": 3167096,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Messine",
-   "country": "IT",
-   "lat": 38.19394,
-   "lon": 15.55256,
-   "alt": 29,
-   "geonameId": 2524170,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MESSINA (ITM00016420, 0.7 km) : 0 a)"
-  },
-  {
-   "name": "Barcelone",
-   "country": "ES",
-   "lat": 41.38879,
-   "lon": 2.15899,
-   "alt": 47,
-   "geonameId": 3128760,
-   "stationId": "SP000008181"
-  },
-  {
-   "name": "Madrid",
-   "country": "ES",
-   "lat": 40.4165,
-   "lon": -3.70256,
-   "alt": 665,
-   "geonameId": 3117735,
-   "stationId": "SP000003195"
-  },
-  {
-   "name": "Saint-Jacques-de-Compostelle",
-   "country": "ES",
-   "lat": 42.88052,
-   "lon": -8.54569,
-   "alt": 257,
-   "geonameId": 3109642,
-   "stationId": "SPE00119729"
-  },
-  {
-   "name": "Séville",
-   "country": "ES",
-   "lat": 37.38283,
-   "lon": -5.97317,
-   "alt": 16,
-   "geonameId": 2510911,
-   "stationId": "SPE00120512"
-  },
-  {
-   "name": "Valladolid",
-   "country": "ES",
-   "lat": 41.65541,
-   "lon": -4.72353,
-   "alt": 702,
-   "geonameId": 3106672,
-   "stationId": "SPE00120593"
-  },
-  {
-   "name": "Saragosse",
-   "country": "ES",
-   "lat": 41.65606,
-   "lon": -0.87734,
-   "alt": 214,
-   "geonameId": 3104324,
-   "stationId": "SP000009434"
-  },
-  {
-   "name": "Bilbao",
-   "country": "ES",
-   "lat": 43.26271,
-   "lon": -2.92528,
-   "alt": 20,
-   "geonameId": 3128026,
-   "stationId": "SPE00120611"
-  },
-  {
-   "name": "Palma",
-   "country": "ES",
-   "lat": 39.56939,
-   "lon": 2.65024,
-   "alt": 34,
-   "geonameId": 2512989,
-   "stationId": "SPE00119882"
-  },
-  {
-   "name": "Almería",
-   "country": "ES",
-   "lat": 36.83814,
-   "lon": -2.45974,
-   "alt": 21,
-   "geonameId": 2521886,
-   "stationId": "SPE00119783"
-  },
-  {
-   "name": "Murcia",
-   "country": "ES",
-   "lat": 37.98704,
-   "lon": -1.13004,
-   "alt": 53,
-   "geonameId": 2513416,
-   "stationId": "SPE00120323"
-  },
-  {
-   "name": "Plasencia",
-   "country": "ES",
-   "lat": 40.03116,
-   "lon": -6.08845,
-   "alt": 368,
-   "geonameId": 3113331,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Pampelune",
-   "country": "ES",
-   "lat": 42.81687,
-   "lon": -1.64323,
-   "alt": 455,
-   "geonameId": 3114472,
-   "stationId": "SPE00120359",
-   "note": "règle aéroport-d'abord : PAMPLONA (station synoptique OMM, 4.5 km, 30 années complètes) est la référence devant PAMPLONA (OBSERVATORIO) (SPE00120350, 0.6 km), plus proche mais non essayée"
-  },
-  {
-   "name": "Las Palmas",
-   "country": "ES",
-   "lat": 28.10178,
-   "lon": -15.41573,
-   "alt": 122,
-   "geonameId": 2515270,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (LAS PALMAS DE GRAN CANARIA/GAN (SPE00120215, 20.1 km) : 0 a)"
-  },
-  {
-   "name": "Malaga",
-   "country": "ES",
-   "lat": 36.72016,
-   "lon": -4.42034,
-   "alt": 22,
-   "geonameId": 2514256,
-   "stationId": "SP000006155"
-  },
-  {
-   "name": "Alicante",
-   "country": "ES",
-   "lat": 38.34517,
-   "lon": -0.48149,
-   "alt": 18,
-   "geonameId": 2521978,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ALICANTE (SPM00008359, 2.9 km) : 0 a ; ALICANTE (SPM00008360, 9.7 km) : 0 a)"
-  },
-  {
-   "name": "Cordoue",
-   "country": "ES",
-   "lat": 37.89155,
-   "lon": -4.77275,
-   "alt": 117,
-   "geonameId": 2519240,
-   "stationId": "SP000008410"
-  },
-  {
-   "name": "Grenade (ES)",
-   "country": "ES",
-   "lat": 37.18817,
-   "lon": -3.60667,
-   "alt": 689,
-   "geonameId": 2517117,
-   "stationId": "SPE00120089",
-   "note": "GRANADA / ARMILLA (SPM00008420, 6.2 km) n'a que 0 années complètes 1991-2020"
-  },
-  {
-   "name": "Badajoz",
-   "country": "ES",
-   "lat": 38.87789,
-   "lon": -6.97061,
-   "alt": 192,
-   "geonameId": 2521420,
-   "stationId": "SP000004452"
-  },
-  {
-   "name": "Salamanque",
-   "country": "ES",
-   "lat": 40.96882,
-   "lon": -5.66388,
-   "alt": 815,
-   "geonameId": 3111108,
-   "stationId": "SP000008202",
-   "note": "géolocalisée à la main : la latitude du CSV (40.43, 698 m) est celle du district Salamanca de Madrid, GeoNames 3111108 Salamanca (40.97, 815 m) retenu ; règle aéroport-d'abord : SALAMANCA AEROPUERTO (aéroport, 14 km, 30 années complètes) est la référence devant SALAMANCA OBS. (SPE00120422, 1.4 km), plus proche mais non essayée"
-  },
-  {
-   "name": "Burgos",
-   "country": "ES",
-   "lat": 42.34106,
-   "lon": -3.70184,
-   "alt": 863,
-   "geonameId": 3127461,
-   "stationId": "SPE00119909"
-  },
-  {
-   "name": "Vitoria",
-   "country": "ES",
-   "lat": 42.84998,
-   "lon": -2.67268,
-   "alt": 547,
-   "geonameId": 3104499,
-   "stationId": "SPE00119747"
-  },
-  {
-   "name": "Saint-Sébastien",
-   "country": "ES",
-   "lat": 43.31283,
-   "lon": -1.97499,
-   "alt": 17,
-   "geonameId": 3110044,
-   "stationId": "SP000008027"
-  },
-  {
-   "name": "Oviedo",
-   "country": "ES",
-   "lat": 43.36029,
-   "lon": -5.84476,
-   "alt": 237,
-   "geonameId": 3114711,
-   "stationId": "SPE00119828"
-  },
-  {
-   "name": "Santander",
-   "country": "ES",
-   "lat": 43.46589,
-   "lon": -3.80493,
-   "alt": 1,
-   "geonameId": 3109718,
-   "stationId": "SPE00119990"
-  },
-  {
-   "name": "Vigo",
-   "country": "ES",
-   "lat": 42.23282,
-   "lon": -8.72264,
-   "alt": 86,
-   "geonameId": 3105976,
-   "stationId": "SPE00120413"
-  },
-  {
-   "name": "Santa Cruz de Tenerife",
-   "country": "ES",
-   "lat": 28.46824,
-   "lon": -16.25462,
-   "alt": 55,
-   "geonameId": 2511174,
-   "stationId": "SPE00120458"
-  },
-  {
-   "name": "Valencia (Espagne)",
-   "country": "ES",
-   "lat": 39.47391,
-   "lon": -0.37966,
-   "alt": 10,
-   "geonameId": 2509954,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (VALENCIA (SPM00008284, 8.9 km) : 0 a)"
-  },
-  {
-   "name": "León (Espagne)",
-   "country": "ES",
-   "lat": 42.60003,
-   "lon": -5.57032,
-   "alt": 844,
-   "geonameId": 3118532,
-   "stationId": "SPE00120224"
-  },
-  {
-   "name": "Lisbonne",
-   "country": "PT",
-   "lat": 38.72509,
-   "lon": -9.1498,
-   "alt": 68,
-   "geonameId": 2267057,
-   "stationId": "PO000008535"
-  },
-  {
-   "name": "Porto",
-   "country": "PT",
-   "lat": 41.1485,
-   "lon": -8.61097,
-   "alt": 91,
-   "geonameId": 2735943,
-   "stationId": "PO000008546"
-  },
-  {
-   "name": "Ponta Delgada",
-   "country": "PT",
-   "lat": 37.73952,
-   "lon": -25.66874,
-   "alt": 12,
-   "geonameId": 6941014,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (PONTA DELGADA (POM00008512, 2.6 km) : 0 a)"
-  },
-  {
-   "name": "Funchal",
-   "country": "PT",
-   "lat": 32.66568,
-   "lon": -16.92547,
-   "alt": 280,
-   "geonameId": 2267827,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (FUNCHAL (PO000008522, 4.6 km) : 1 a ; FUNCHAL/S.CATARINA (POM00008521, 15 km) : 0 a)"
-  },
-  {
-   "name": "Faro",
-   "country": "PT",
-   "lat": 37.01869,
-   "lon": -7.92716,
-   "alt": 24,
-   "geonameId": 2268339,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (FARO (POM00008554, 3.5 km) : 0 a)"
-  },
-  {
-   "name": "Coimbra",
-   "country": "PT",
-   "lat": 40.20686,
-   "lon": -8.41996,
-   "alt": 59,
-   "geonameId": 2740637,
-   "stationId": "PO000008549"
-  },
-  {
-   "name": "Braga",
-   "country": "PT",
-   "lat": 41.5514,
-   "lon": -8.42311,
-   "alt": 190,
-   "geonameId": 2742032,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Évora",
-   "country": "PT",
-   "lat": 38.56587,
-   "lon": -7.90405,
-   "alt": 242,
-   "geonameId": 2268406,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (EVORA/C. COORD (POM00008558, 3.7 km) : 1 a)"
-  },
-  {
-   "name": "Amsterdam",
-   "country": "NL",
-   "lat": 52.37403,
-   "lon": 4.88969,
-   "alt": 13,
-   "geonameId": 2759794,
-   "stationId": "NLE00152485"
-  },
-  {
-   "name": "Rotterdam",
-   "country": "NL",
-   "lat": 51.9225,
-   "lon": 4.47917,
-   "alt": 9,
-   "geonameId": 2747891,
-   "stationId": "NLE00152490"
-  },
-  {
-   "name": "Utrecht",
-   "country": "NL",
-   "lat": 52.09083,
-   "lon": 5.12222,
-   "alt": 13,
-   "geonameId": 2745912,
-   "stationId": "NLM00006260"
-  },
-  {
-   "name": "Eindhoven",
-   "country": "NL",
-   "lat": 51.44083,
-   "lon": 5.47778,
-   "alt": 22,
-   "geonameId": 2756253,
-   "stationId": "NLE00152499"
-  },
-  {
-   "name": "Groningue",
-   "country": "NL",
-   "lat": 53.21917,
-   "lon": 6.56667,
-   "alt": 16,
-   "geonameId": 2755251,
-   "stationId": "NLE00152470",
-   "note": "EELDE-1 (NLM00006280, 11.4 km) n'a que 0 années complètes 1991-2020"
-  },
-  {
-   "name": "Maastricht",
-   "country": "NL",
-   "lat": 50.84833,
-   "lon": 5.68889,
-   "alt": 56,
-   "geonameId": 2751283,
-   "stationId": "NLM00006380"
-  },
-  {
-   "name": "Enschede",
-   "country": "NL",
-   "lat": 52.21833,
-   "lon": 6.89583,
-   "alt": 45,
-   "geonameId": 2756071,
-   "stationId": "NLE00152500"
-  },
-  {
-   "name": "Arnhem",
-   "country": "NL",
-   "lat": 51.98,
-   "lon": 5.91111,
-   "alt": 16,
-   "geonameId": 2759661,
-   "stationId": "NLE00152497"
-  },
-  {
-   "name": "Leeuwarden",
-   "country": "NL",
-   "lat": 53.20271,
-   "lon": 5.80973,
-   "alt": 1,
-   "geonameId": 2751792,
-   "stationId": "NLE00152495"
-  },
-  {
-   "name": "Bruxelles",
-   "country": "BE",
-   "lat": 50.85045,
-   "lon": 4.34878,
-   "alt": 28,
-   "geonameId": 2800866,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (UCCLE (BE000006447, 5.6 km) : 9 a)"
-  },
-  {
-   "name": "Liège",
-   "country": "BE",
-   "lat": 50.63373,
-   "lon": 5.56749,
-   "alt": 66,
-   "geonameId": 2792413,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Namur",
-   "country": "BE",
-   "lat": 50.4669,
-   "lon": 4.86746,
-   "alt": 88,
-   "geonameId": 2790471,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Anvers",
-   "country": "BE",
-   "lat": 51.22047,
-   "lon": 4.40026,
-   "alt": 13,
-   "geonameId": 2803138,
-   "stationId": "NLE00102462"
-  },
-  {
-   "name": "Gand",
-   "country": "BE",
-   "lat": 51.05,
-   "lon": 3.71667,
-   "alt": 10,
-   "geonameId": 2797656,
-   "stationId": "NLE00152502"
-  },
-  {
-   "name": "Charleroi",
-   "country": "BE",
-   "lat": 50.41136,
-   "lon": 4.44448,
-   "alt": 136,
-   "geonameId": 2800481,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Bruges",
-   "country": "BE",
-   "lat": 51.20892,
-   "lon": 3.22424,
-   "alt": 13,
-   "geonameId": 2800931,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Arlon",
-   "country": "BE",
-   "lat": 49.68333,
-   "lon": 5.81667,
-   "alt": 421,
-   "geonameId": 2803073,
-   "stationId": "LU000006590"
-  },
-  {
-   "name": "Genève",
-   "country": "CH",
-   "lat": 46.20222,
-   "lon": 6.14569,
-   "alt": 400,
-   "geonameId": 2660646,
-   "stationId": "SZ000008440"
-  },
-  {
-   "name": "Zurich",
-   "country": "CH",
-   "lat": 47.36667,
-   "lon": 8.55,
-   "alt": 429,
-   "geonameId": 2657896,
-   "stationId": "SZ000003700"
-  },
-  {
-   "name": "Lausanne",
-   "country": "CH",
-   "lat": 46.516,
-   "lon": 6.63282,
-   "alt": 453,
-   "geonameId": 2659994,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Berne",
-   "country": "CH",
-   "lat": 46.94809,
-   "lon": 7.44744,
-   "alt": 549,
-   "geonameId": 2661552,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Bâle",
-   "country": "CH",
-   "lat": 47.55839,
-   "lon": 7.57327,
-   "alt": 279,
-   "geonameId": 2661604,
-   "stationId": "SZ000001940",
-   "note": "BALE MULHOUSE (FRM00007299, 4.8 km) n'a que 0 années complètes 1991-2020"
-  },
-  {
-   "name": "Lugano",
-   "country": "CH",
-   "lat": 46.01008,
-   "lon": 8.96004,
-   "alt": 284,
-   "geonameId": 2659836,
-   "stationId": "SZ000009480"
-  },
-  {
-   "name": "Sion",
-   "country": "CH",
-   "lat": 46.22739,
-   "lon": 7.35559,
-   "alt": 487,
-   "geonameId": 2658576,
-   "stationId": "SZE00105086"
-  },
-  {
-   "name": "Coire",
-   "country": "CH",
-   "lat": 46.84986,
-   "lon": 9.53287,
-   "alt": 601,
-   "geonameId": 2661169,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Davos",
-   "country": "CH",
-   "lat": 46.80429,
-   "lon": 9.83723,
-   "alt": 1560,
-   "geonameId": 2661039,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Saint-Gall",
-   "country": "CH",
-   "lat": 47.42391,
-   "lon": 9.37477,
-   "alt": 684,
-   "geonameId": 2658822,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Lucerne",
-   "country": "CH",
-   "lat": 47.05048,
-   "lon": 8.30635,
-   "alt": 437,
-   "geonameId": 2659811,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Innsbruck",
-   "country": "AT",
-   "lat": 47.26266,
-   "lon": 11.39454,
-   "alt": 587,
-   "geonameId": 2775220,
-   "stationId": "AU000011801"
-  },
-  {
-   "name": "Vienne",
-   "country": "AT",
-   "lat": 48.20849,
-   "lon": 16.37208,
-   "alt": 193,
-   "geonameId": 2761369,
-   "stationId": "AU000005901"
-  },
-  {
-   "name": "Graz",
-   "country": "AT",
-   "lat": 47.06733,
-   "lon": 15.44197,
-   "alt": 362,
-   "geonameId": 2778067,
-   "stationId": "AU000016402"
-  },
-  {
-   "name": "Salzbourg",
-   "country": "AT",
-   "lat": 47.79941,
-   "lon": 13.04399,
-   "alt": 435,
-   "geonameId": 2766824,
-   "stationId": "AU000006306"
-  },
-  {
-   "name": "Linz",
-   "country": "AT",
-   "lat": 48.30639,
-   "lon": 14.28611,
-   "alt": 268,
-   "geonameId": 2772400,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Klagenfurt",
-   "country": "AT",
-   "lat": 46.62472,
-   "lon": 14.30528,
-   "alt": 450,
-   "geonameId": 2774326,
-   "stationId": "SIE00114966",
-   "note": "KLAGENFURT(CIV/MIL) (AUM00011231, 3.5 km) n'a que 0 années complètes 1991-2020"
-  },
-  {
-   "name": "Varsovie",
-   "country": "PL",
-   "lat": 52.22977,
-   "lon": 21.01178,
-   "alt": 113,
-   "geonameId": 756135,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (OKECIE (PLM00012375, 7.7 km) : 0 a)"
-  },
-  {
-   "name": "Cracovie",
-   "country": "PL",
-   "lat": 50.06143,
-   "lon": 19.93658,
-   "alt": 219,
-   "geonameId": 3094802,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BALICE (PLM00012566, 11 km) : 0 a)"
-  },
-  {
-   "name": "Gdańsk",
-   "country": "PL",
-   "lat": 54.35227,
-   "lon": 18.64912,
-   "alt": 8,
-   "geonameId": 3099434,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Wrocław",
-   "country": "PL",
-   "lat": 51.10286,
-   "lon": 17.03006,
-   "alt": 115,
-   "geonameId": 3081368,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (STRACHOWICE (PLM00012424, 10.1 km) : 0 a)"
-  },
-  {
-   "name": "Łódź",
-   "country": "PL",
-   "lat": 51.77058,
-   "lon": 19.47395,
-   "alt": 214,
-   "geonameId": 3093133,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Poznań",
-   "country": "PL",
-   "lat": 52.40692,
-   "lon": 16.92993,
-   "alt": 69,
-   "geonameId": 3088171,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (LAWICA (PLM00012330, 7.2 km) : 0 a)"
-  },
-  {
-   "name": "Szczecin",
-   "country": "PL",
-   "lat": 53.42894,
-   "lon": 14.55302,
-   "alt": 25,
-   "geonameId": 3083829,
-   "stationId": "GME00131062",
-   "note": "SZCZECIN (PLM00012205, 5.3 km) n'a que 0 années complètes 1991-2020"
-  },
-  {
-   "name": "Lublin",
-   "country": "PL",
-   "lat": 51.25058,
-   "lon": 22.57009,
-   "alt": 184,
-   "geonameId": 765876,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Białystok",
-   "country": "PL",
-   "lat": 53.13333,
-   "lon": 23.16433,
-   "alt": 135,
-   "geonameId": 776069,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BIALYSTOK (PLM00012295, 3.7 km) : 0 a)"
-  },
-  {
-   "name": "Katowice",
-   "country": "PL",
-   "lat": 50.2597,
-   "lon": 19.02173,
-   "alt": 276,
-   "geonameId": 3096472,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Rzeszów",
-   "country": "PL",
-   "lat": 50.04132,
-   "lon": 21.99901,
-   "alt": 209,
-   "geonameId": 759734,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Prague",
-   "country": "CZ",
-   "lat": 50.08804,
-   "lon": 14.42076,
-   "alt": 202,
-   "geonameId": 3067696,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (PRAHA-LIBUS (EZM00011520, 10 km) : 0 a ; RUZYNE (EZM00011518, 11.6 km) : 0 a)"
-  },
-  {
-   "name": "Brno",
-   "country": "CZ",
-   "lat": 49.19522,
-   "lon": 16.60796,
-   "alt": 226,
-   "geonameId": 3078610,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TURANY (EZM00011723, 8 km) : 0 a)"
-  },
-  {
-   "name": "Ostrava",
-   "country": "CZ",
-   "lat": 49.83465,
-   "lon": 18.28204,
-   "alt": 211,
-   "geonameId": 3068799,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MOSNOV (EZM00011782, 19.7 km) : 0 a)"
-  },
-  {
-   "name": "Plzeň",
-   "country": "CZ",
-   "lat": 49.74747,
-   "lon": 13.37759,
-   "alt": 316,
-   "geonameId": 3068160,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Olomouc",
-   "country": "CZ",
-   "lat": 49.59552,
-   "lon": 17.25175,
-   "alt": 223,
-   "geonameId": 3069011,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "České Budějovice",
-   "country": "CZ",
-   "lat": 48.97447,
-   "lon": 14.47434,
-   "alt": 390,
-   "geonameId": 3077916,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Liberec",
-   "country": "CZ",
-   "lat": 50.76711,
-   "lon": 15.05619,
-   "alt": 359,
-   "geonameId": 3071961,
-   "stationId": "GME00123862",
-   "note": "LIBEREC (EZM00011603, 2.8 km) n'a que 0 années complètes 1991-2020"
-  },
-  {
-   "name": "Bratislava",
-   "country": "SK",
-   "lat": 48.14816,
-   "lon": 17.10674,
-   "alt": 157,
-   "geonameId": 3060972,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Košice",
-   "country": "SK",
-   "lat": 48.71441,
-   "lon": 21.25802,
-   "alt": 205,
-   "geonameId": 724443,
-   "stationId": "LOE00116344"
-  },
-  {
-   "name": "Budapest",
-   "country": "HU",
-   "lat": 47.49835,
-   "lon": 19.04045,
-   "alt": 104,
-   "geonameId": 3054643,
-   "stationId": "HUE00100247",
-   "note": "BUDAPEST/PESTSZENTLORINC (HUM00012843, 12.9 km) n'a que 0 années complètes 1991-2020"
-  },
-  {
-   "name": "Szeged",
-   "country": "HU",
-   "lat": 46.253,
-   "lon": 20.14824,
-   "alt": 84,
-   "geonameId": 715429,
-   "stationId": "HUE00152450",
-   "note": "SZEGED (AUT) (HUM00012982, 3.7 km) n'a que 0 années complètes 1991-2020"
-  },
-  {
-   "name": "Debrecen",
-   "country": "HU",
-   "lat": 47.53167,
-   "lon": 21.62444,
-   "alt": 124,
-   "geonameId": 721472,
-   "stationId": "HUE00152440"
-  },
-  {
-   "name": "Pécs",
-   "country": "HU",
-   "lat": 46.07617,
-   "lon": 18.22814,
-   "alt": 155,
-   "geonameId": 3046526,
-   "stationId": "HU000012942"
-  },
-  {
-   "name": "Miskolc",
-   "country": "HU",
-   "lat": 48.10327,
-   "lon": 20.77806,
-   "alt": 127,
-   "geonameId": 717582,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MISKOLC (HUM00012772, 2.4 km) : 0 a)"
-  },
-  {
-   "name": "Győr",
-   "country": "HU",
-   "lat": 47.68333,
-   "lon": 17.63512,
-   "alt": 122,
-   "geonameId": 3052009,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Kecskemét",
-   "country": "HU",
-   "lat": 46.90618,
-   "lon": 19.69128,
-   "alt": 120,
-   "geonameId": 3050434,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Nyíregyháza",
-   "country": "HU",
-   "lat": 47.95539,
-   "lon": 21.71671,
-   "alt": 111,
-   "geonameId": 716935,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Szombathely",
-   "country": "HU",
-   "lat": 47.23088,
-   "lon": 16.62155,
-   "alt": 215,
-   "geonameId": 3044310,
-   "stationId": "HUE00152455"
-  },
-  {
-   "name": "Bucarest",
-   "country": "RO",
-   "lat": 44.43225,
-   "lon": 26.10626,
-   "alt": 83,
-   "geonameId": 683506,
-   "stationId": "ROE00108889"
-  },
-  {
-   "name": "Cluj",
-   "country": "RO",
-   "lat": 46.76667,
-   "lon": 23.6,
-   "alt": 352,
-   "geonameId": 681290,
-   "stationId": "ROE00100902"
-  },
-  {
-   "name": "Timișoara",
-   "country": "RO",
-   "lat": 45.75372,
-   "lon": 21.22571,
-   "alt": 96,
-   "geonameId": 665087,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TRAIAN VUIA (ROM00015247, 10.7 km) : 0 a)"
-  },
-  {
-   "name": "Iași",
-   "country": "RO",
-   "lat": 47.16667,
-   "lon": 27.6,
-   "alt": 66,
-   "geonameId": 675810,
-   "stationId": "ROE00108896"
-  },
-  {
-   "name": "Constanța",
-   "country": "RO",
-   "lat": 44.18073,
-   "lon": 28.63432,
-   "alt": 40,
-   "geonameId": 680963,
-   "stationId": "ROE00108892"
-  },
-  {
-   "name": "Sofia",
-   "country": "BG",
-   "lat": 42.69751,
-   "lon": 23.32415,
-   "alt": 562,
-   "geonameId": 727011,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SOFIA (BUM00015614, 6.7 km) : 0 a)"
-  },
-  {
-   "name": "Plovdiv",
-   "country": "BG",
-   "lat": 42.15387,
-   "lon": 24.75001,
-   "alt": 163,
-   "geonameId": 728193,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Varna",
-   "country": "BG",
-   "lat": 43.21912,
-   "lon": 27.91024,
-   "alt": 83,
-   "geonameId": 726050,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (VARNA (BUM00015552, 7.1 km) : 0 a)"
-  },
-  {
-   "name": "Athènes",
-   "country": "GR",
-   "lat": 37.98376,
-   "lon": 23.72784,
-   "alt": 84,
-   "geonameId": 264371,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (HELLINIKON (GR000016716, 9.5 km) : 11 a)"
-  },
-  {
-   "name": "Thessalonique",
-   "country": "GR",
-   "lat": 40.64072,
-   "lon": 22.93493,
-   "alt": 0,
-   "geonameId": 734077,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MAKEDONIA (GRM00016622, 13.8 km) : 0 a)"
-  },
-  {
-   "name": "Héraklion",
-   "country": "GR",
-   "lat": 35.32787,
-   "lon": 25.14341,
-   "alt": 60,
-   "geonameId": 261745,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (HERAKLION (GR000016754, 3.6 km) : 10 a)"
-  },
-  {
-   "name": "Patras",
-   "country": "GR",
-   "lat": 38.2462,
-   "lon": 21.73508,
-   "alt": 52,
-   "geonameId": 255683,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Ioannina",
-   "country": "GR",
-   "lat": 39.66341,
-   "lon": 20.85187,
-   "alt": 468,
-   "geonameId": 261779,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Split",
-   "country": "HR",
-   "lat": 43.50891,
-   "lon": 16.43915,
-   "alt": 12,
-   "geonameId": 3190261,
-   "stationId": "HRE00105217"
-  },
-  {
-   "name": "Zagreb",
-   "country": "HR",
-   "lat": 45.81444,
-   "lon": 15.97798,
-   "alt": 135,
-   "geonameId": 3186886,
-   "stationId": "HR000142360"
-  },
-  {
-   "name": "Rijeka",
-   "country": "HR",
-   "lat": 45.32673,
-   "lon": 14.44241,
-   "alt": 12,
-   "geonameId": 3191648,
-   "stationId": "HRE00105210"
-  },
-  {
-   "name": "Osijek",
-   "country": "HR",
-   "lat": 45.55066,
-   "lon": 18.6942,
-   "alt": 87,
-   "geonameId": 3193935,
-   "stationId": "HRE00105203"
-  },
-  {
-   "name": "Belgrade",
-   "country": "RS",
-   "lat": 44.80401,
-   "lon": 20.46513,
-   "alt": 120,
-   "geonameId": 792680,
-   "stationId": "RIE00100818"
-  },
-  {
-   "name": "Leskovac",
-   "country": "RS",
-   "lat": 42.99806,
-   "lon": 21.94611,
-   "alt": 230,
-   "geonameId": 788709,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Novi Sad",
-   "country": "RS",
-   "lat": 45.25167,
-   "lon": 19.83694,
-   "alt": 79,
-   "geonameId": 3194360,
-   "stationId": "RIE00111909"
-  },
-  {
-   "name": "Niš",
-   "country": "RS",
-   "lat": 43.32472,
-   "lon": 21.90333,
-   "alt": 194,
-   "geonameId": 787657,
-   "stationId": "RIE00100814"
-  },
-  {
-   "name": "Sarajevo",
-   "country": "BA",
-   "lat": 43.84864,
-   "lon": 18.35644,
-   "alt": 509,
-   "geonameId": 3191281,
-   "stationId": "BKM00014654"
-  },
-  {
-   "name": "Podgorica",
-   "country": "ME",
-   "lat": 42.44124,
-   "lon": 19.26309,
-   "alt": 49,
-   "geonameId": 3193044,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (PODGORICA-GRAD (MJM00013463, 1.9 km) : 0 a)"
-  },
-  {
-   "name": "Strumica",
-   "country": "MK",
-   "lat": 41.43763,
-   "lon": 22.64288,
-   "alt": 228,
-   "geonameId": 785380,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Skopje",
-   "country": "MK",
-   "lat": 41.99646,
-   "lon": 21.43141,
-   "alt": 247,
-   "geonameId": 785842,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Tirana",
-   "country": "AL",
-   "lat": 41.32744,
-   "lon": 19.81866,
-   "alt": 113,
-   "geonameId": 3183875,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TIRANA RINAS (ALM00013615, 12.7 km) : 0 a)"
-  },
-  {
-   "name": "Ljubljana",
-   "country": "SI",
-   "lat": 46.05108,
-   "lon": 14.50513,
-   "alt": 295,
-   "geonameId": 3196359,
-   "stationId": "SIM00014015"
-  },
-  {
-   "name": "Copenhague",
-   "country": "DK",
-   "lat": 55.67594,
-   "lon": 12.56553,
-   "alt": 14,
-   "geonameId": 2618425,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Aarhus",
-   "country": "DK",
-   "lat": 56.15674,
-   "lon": 10.21076,
-   "alt": 10,
-   "geonameId": 2624652,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Aalborg",
-   "country": "DK",
-   "lat": 57.048,
-   "lon": 9.9187,
-   "alt": 10,
-   "geonameId": 2624886,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (FLYVESTATION AALBORG (DAM00006030, 6.5 km) : 0 a)"
-  },
-  {
-   "name": "Odense",
-   "country": "DK",
-   "lat": 55.39594,
-   "lon": 10.38831,
-   "alt": 17,
-   "geonameId": 2615876,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Esbjerg",
-   "country": "DK",
-   "lat": 55.47028,
-   "lon": 8.45187,
-   "alt": 17,
-   "geonameId": 2622447,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (NORDBY (FANO) (DA000025140, 4 km) : 17 a)"
-  },
-  {
-   "name": "Rønne",
-   "country": "DK",
-   "lat": 55.10091,
-   "lon": 14.70664,
-   "alt": 22,
-   "geonameId": 2614553,
-   "stationId": "DA000032020",
-   "note": "BORNHOLM RONNE (DAM00006190, 5.4 km) n'a que 0 années complètes 1991-2020"
-  },
-  {
-   "name": "Stockholm",
-   "country": "SE",
-   "lat": 59.32938,
-   "lon": 18.06871,
-   "alt": 17,
-   "geonameId": 2673730,
-   "stationId": "SWM00002485",
-   "note": "règle aéroport-d'abord : STOCKHOLM (station synoptique OMM, 2.5 km, 30 années complètes) est la référence devant STOCKHOLM_A (SWE00138886, 1.3 km), plus proche mais non essayée"
-  },
-  {
-   "name": "Luleå",
-   "country": "SE",
-   "lat": 65.58415,
-   "lon": 22.15465,
-   "alt": 17,
-   "geonameId": 604490,
-   "stationId": "SWE00140554",
-   "note": "règle aéroport-d'abord : LULEA FLYGPLATS (aéroport, 4.8 km, 30 années complètes) est la référence devant LULEA-BERGNASET (SWE00140560, 2.1 km), plus proche mais non essayée"
-  },
-  {
-   "name": "Malmö",
-   "country": "SE",
-   "lat": 55.60587,
-   "lon": 13.00073,
-   "alt": 12,
-   "geonameId": 2692969,
-   "stationId": "SWE00137534"
-  },
-  {
-   "name": "Göteborg",
-   "country": "SE",
-   "lat": 57.70716,
-   "lon": 11.96679,
-   "alt": 10,
-   "geonameId": 2711537,
-   "stationId": "SWE00138198"
-  },
-  {
-   "name": "Uppsala",
-   "country": "SE",
-   "lat": 59.85882,
-   "lon": 17.63889,
-   "alt": 20,
-   "geonameId": 2666199,
-   "stationId": "SWE00139148"
-  },
-  {
-   "name": "Umeå",
-   "country": "SE",
-   "lat": 63.82842,
-   "lon": 20.25972,
-   "alt": 24,
-   "geonameId": 602150,
-   "stationId": "SWE00140174"
-  },
-  {
-   "name": "Kiruna",
-   "country": "SE",
-   "lat": 67.85572,
-   "lon": 20.22513,
-   "alt": 579,
-   "geonameId": 605155,
-   "stationId": "SWE00140904"
-  },
-  {
-   "name": "Linköping",
-   "country": "SE",
-   "lat": 58.41086,
-   "lon": 15.62157,
-   "alt": 58,
-   "geonameId": 2694762,
-   "stationId": "SW000008525"
-  },
-  {
-   "name": "Örebro",
-   "country": "SE",
-   "lat": 59.27412,
-   "lon": 15.2066,
-   "alt": 35,
-   "geonameId": 2686657,
-   "stationId": "SWE00138816"
-  },
-  {
-   "name": "Karlstad",
-   "country": "SE",
-   "lat": 59.3793,
-   "lon": 13.50357,
-   "alt": 58,
-   "geonameId": 2701680,
-   "stationId": "SWE00136141"
-  },
-  {
-   "name": "Sundsvall",
-   "country": "SE",
-   "lat": 62.39129,
-   "lon": 17.3063,
-   "alt": 26,
-   "geonameId": 2670781,
-   "stationId": "SWE00115961",
-   "note": "SUNDSVALL-RASTA_V (SWE00136663, 4.9 km) n'a que 18 années complètes 1991-2020"
-  },
-  {
-   "name": "Visby",
-   "country": "SE",
-   "lat": 57.64089,
-   "lon": 18.29602,
-   "alt": 22,
-   "geonameId": 2662689,
-   "stationId": "SW000002590"
-  },
-  {
-   "name": "Östersund",
-   "country": "SE",
-   "lat": 63.1792,
-   "lon": 14.63566,
-   "alt": 328,
-   "geonameId": 2685750,
-   "stationId": "SWE00140002",
-   "note": "OESTERSUND-FROESOEN (SWE00100026, 7.7 km) n'a que 0 années complètes 1991-2020"
-  },
-  {
-   "name": "Oslo",
-   "country": "NO",
-   "lat": 59.91273,
-   "lon": 10.74609,
-   "alt": 26,
-   "geonameId": 3143244,
-   "stationId": "NOM00001492"
-  },
-  {
-   "name": "Tromso",
-   "country": "NO",
-   "lat": 69.6489,
-   "lon": 18.95508,
-   "alt": 100,
-   "geonameId": 3133895,
-   "stationId": "NO000001026"
-  },
-  {
-   "name": "Bergen",
-   "country": "NO",
-   "lat": 60.39299,
-   "lon": 5.32415,
-   "alt": 20,
-   "geonameId": 3161732,
-   "stationId": "NO000050540"
-  },
-  {
-   "name": "Trondheim",
-   "country": "NO",
-   "lat": 63.43049,
-   "lon": 10.39506,
-   "alt": 18,
-   "geonameId": 3133880,
-   "stationId": "NOE00111040"
-  },
-  {
-   "name": "Stavanger",
-   "country": "NO",
-   "lat": 58.97005,
-   "lon": 5.73332,
-   "alt": 15,
-   "geonameId": 3137115,
-   "stationId": "NOE00109680",
-   "note": "règle aéroport-d'abord : SOLA (station synoptique OMM, 11 km, 30 années complètes) est la référence devant STAVANGER - VALAND (NOE00110590, 1.5 km), plus proche mais non essayée"
-  },
-  {
-   "name": "Bodø",
-   "country": "NO",
-   "lat": 67.28267,
-   "lon": 14.37513,
-   "alt": 13,
-   "geonameId": 3160881,
-   "stationId": "NOE00105467"
-  },
-  {
-   "name": "Kristiansand",
-   "country": "NO",
-   "lat": 58.14671,
-   "lon": 7.9956,
-   "alt": 12,
-   "geonameId": 3149318,
-   "stationId": "NOE00110447"
-  },
-  {
-   "name": "Lillehammer",
-   "country": "NO",
-   "lat": 61.11514,
-   "lon": 10.46628,
-   "alt": 210,
-   "geonameId": 3147474,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Helsinki",
-   "country": "FI",
-   "lat": 60.16952,
-   "lon": 24.93545,
-   "alt": 26,
-   "geonameId": 658225,
-   "stationId": "FI000000304",
-   "note": "HELSINKI-MALMIN LENTOASEMA (FIE00142241, 11.2 km) n'a que 10 années complètes 1991-2020 ; HELSINKI ILMALA (FIE00142101, 3.5 km) n'a que 0 années complètes 1991-2020"
-  },
-  {
-   "name": "Rovaniemi",
-   "country": "FI",
-   "lat": 66.49897,
-   "lon": 25.68867,
-   "alt": 90,
-   "geonameId": 638936,
-   "stationId": "FIE00146241"
-  },
-  {
-   "name": "Oulu",
-   "country": "FI",
-   "lat": 65.01236,
-   "lon": 25.46816,
-   "alt": 15,
-   "geonameId": 643492,
-   "stationId": "FIE00145622",
-   "note": "règle aéroport-d'abord : OULUNSALO OULUN LENTOASEMA (aéroport, 10.9 km, 21 années complètes) est la référence devant OULU VIHREASAARI (FIE00145661, 3.4 km), plus proche mais non essayée"
-  },
-  {
-   "name": "Tampere",
-   "country": "FI",
-   "lat": 61.49911,
-   "lon": 23.78712,
-   "alt": 114,
-   "geonameId": 634963,
-   "stationId": "FIE00143575"
-  },
-  {
-   "name": "Turku",
-   "country": "FI",
-   "lat": 60.45148,
-   "lon": 22.26869,
-   "alt": 22,
-   "geonameId": 633679,
-   "stationId": "FIE00142511"
-  },
-  {
-   "name": "Jyväskylä",
-   "country": "FI",
-   "lat": 62.24147,
-   "lon": 25.72088,
-   "alt": 109,
-   "geonameId": 655194,
-   "stationId": "FI000002401"
-  },
-  {
-   "name": "Kuopio",
-   "country": "FI",
-   "lat": 62.89238,
-   "lon": 27.67703,
-   "alt": 90,
-   "geonameId": 650224,
-   "stationId": "FIE00144702"
-  },
-  {
-   "name": "Lahti",
-   "country": "FI",
-   "lat": 60.98267,
-   "lon": 25.66151,
-   "alt": 105,
-   "geonameId": 649360,
-   "stationId": "FIE00142861"
-  },
-  {
-   "name": "Joensuu",
-   "country": "FI",
-   "lat": 62.60118,
-   "lon": 29.76316,
-   "alt": 72,
-   "geonameId": 655808,
-   "stationId": "FIE00144877",
-   "note": "règle aéroport-d'abord : LIPERI JOENSUUN LENTOASEMA (aéroport, 10 km, 30 années complètes) est la référence devant LIPERI TUISKAVANLUOTO (FIE00144951, 7.8 km), plus proche mais non essayée"
-  },
-  {
-   "name": "Vaasa",
-   "country": "FI",
-   "lat": 63.096,
-   "lon": 21.61577,
-   "alt": 7,
-   "geonameId": 632978,
-   "stationId": "FIE00144296",
-   "note": "VAASA VAASAN LENTOASEMA (FIE00144212, 9.8 km) n'a que 16 années complètes 1991-2020"
-  },
-  {
-   "name": "Lappeenranta",
-   "country": "FI",
-   "lat": 61.05871,
-   "lon": 28.18871,
-   "alt": 104,
-   "geonameId": 648900,
-   "stationId": "FIE00143231",
-   "note": "règle aéroport-d'abord : LAPPEENRANTA LENTOASEMA (aéroport, 2.5 km, 28 années complètes) est la référence devant LAPPEENRANTA LEPOLA (FIE00143276, 1.3 km), plus proche mais non essayée"
-  },
-  {
-   "name": "Reykjavik",
-   "country": "IS",
-   "lat": 64.13548,
-   "lon": -21.89541,
-   "alt": 37,
-   "geonameId": 3413829,
-   "stationId": "IC000004030"
-  },
-  {
-   "name": "Dublin",
-   "country": "IE",
-   "lat": 53.33306,
-   "lon": -6.24889,
-   "alt": 17,
-   "geonameId": 2964574,
-   "stationId": "EI000003969"
-  },
-  {
-   "name": "Cork",
-   "country": "IE",
-   "lat": 51.89797,
-   "lon": -8.47061,
-   "alt": 10,
-   "geonameId": 2965140,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CORK (EIM00003955, 6.5 km) : 0 a)"
-  },
-  {
-   "name": "Galway",
-   "country": "IE",
-   "lat": 53.27245,
-   "lon": -9.05095,
-   "alt": 10,
-   "geonameId": 2964180,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Limerick",
-   "country": "IE",
-   "lat": 52.66472,
-   "lon": -8.62306,
-   "alt": 7,
-   "geonameId": 2962943,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SHANNON (EIM00003962, 20.8 km) : 0 a)"
-  },
-  {
-   "name": "Tallinn",
-   "country": "EE",
-   "lat": 59.43696,
-   "lon": 24.75353,
-   "alt": 12,
-   "geonameId": 588409,
-   "stationId": "ENE00175051",
-   "note": "TALLINN (EN000026038, 11.4 km) n'a que 1 années complètes 1991-2020"
-  },
-  {
-   "name": "Riga",
-   "country": "LV",
-   "lat": 56.946,
-   "lon": 24.10589,
-   "alt": 6,
-   "geonameId": 456172,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Vilnius",
-   "country": "LT",
-   "lat": 54.68916,
-   "lon": 25.2798,
-   "alt": 98,
-   "geonameId": 593116,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (VILNIUS (LH000026730, 13.1 km) : 19 a)"
-  },
-  {
-   "name": "Minsk",
-   "country": "BY",
-   "lat": 53.90019,
-   "lon": 27.56653,
-   "alt": 222,
-   "geonameId": 625144,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MINSK (BOM00026850, 4.1 km) : 15 a)"
-  },
-  {
-   "name": "Kiev",
-   "country": "UA",
-   "lat": 50.45466,
-   "lon": 30.5238,
-   "alt": 187,
-   "geonameId": 703448,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (KIEV (UPM00033345, 6.1 km) : 14 a)"
-  },
-  {
-   "name": "Kharkiv",
-   "country": "UA",
-   "lat": 49.98177,
-   "lon": 36.25475,
-   "alt": 128,
-   "geonameId": 706483,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (KHARKIV (UPM00034300, 8.9 km) : 14 a)"
-  },
-  {
-   "name": "Odessa",
-   "country": "UA",
-   "lat": 46.48572,
-   "lon": 30.74383,
-   "alt": 34,
-   "geonameId": 698740,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ODESA (UPM00033837, 8.7 km) : 13 a)"
-  },
-  {
-   "name": "Lviv",
-   "country": "UA",
-   "lat": 49.83826,
-   "lon": 24.02324,
-   "alt": 284,
-   "geonameId": 702550,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (LVIV (UPM00033393, 5.8 km) : 14 a)"
-  },
-  {
-   "name": "Dnipro",
-   "country": "UA",
-   "lat": 48.46664,
-   "lon": 35.04066,
-   "alt": 61,
-   "geonameId": 709930,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (DNIPROPETROVSK (UPM00034504, 15.8 km) : 1 a)"
-  },
-  {
-   "name": "Chișinău",
-   "country": "MD",
-   "lat": 47.00902,
-   "lon": 28.85938,
-   "alt": 24,
-   "geonameId": 618426,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (KISINEV (MD000033815, 1.5 km) : 5 a)"
-  },
-  {
-   "name": "Moscou",
-   "country": "RU",
-   "lat": 55.75204,
-   "lon": 37.61781,
-   "alt": 155,
-   "geonameId": 524901,
-   "stationId": "RSM00027612"
-  },
-  {
-   "name": "Saint-Pétersbourg",
-   "country": "RU",
-   "lat": 59.93863,
-   "lon": 30.31413,
-   "alt": 11,
-   "geonameId": 498817,
-   "stationId": "RSM00026063"
-  },
-  {
-   "name": "Kazan",
-   "country": "RU",
-   "lat": 55.78874,
-   "lon": 49.12214,
-   "alt": 61,
-   "geonameId": 551487,
-   "stationId": "RSM00027595"
-  },
-  {
-   "name": "Iekaterinbourg",
-   "country": "RU",
-   "lat": 56.85733,
-   "lon": 60.61529,
-   "alt": 278,
-   "geonameId": 1486209,
-   "stationId": "RSM00028440",
-   "note": "géolocalisée à la main : « Iekaterinbourg » absent des noms alternatifs GeoNames (Ekaterinbourg, Yekaterinburg), GeoNames 1486209"
-  },
-  {
-   "name": "Novossibirsk",
-   "country": "RU",
-   "lat": 55.02259,
-   "lon": 82.93175,
-   "alt": 113,
-   "geonameId": 1496747,
-   "stationId": "RSM00029638"
-  },
-  {
-   "name": "Irkoutsk",
-   "country": "RU",
-   "lat": 52.29566,
-   "lon": 104.29076,
-   "alt": 415,
-   "geonameId": 2023469,
-   "stationId": "RSM00030710"
-  },
-  {
-   "name": "Vladivostok",
-   "country": "RU",
-   "lat": 43.10562,
-   "lon": 131.87353,
-   "alt": 40,
-   "geonameId": 2013348,
-   "stationId": "RSM00031960"
-  },
-  {
-   "name": "Krasnodar",
-   "country": "RU",
-   "lat": 45.04534,
-   "lon": 38.98178,
-   "alt": 36,
-   "geonameId": 542420,
-   "stationId": "RSM00034927"
-  },
-  {
-   "name": "Iakoutsk",
-   "country": "RU",
-   "lat": 62.03114,
-   "lon": 129.72288,
-   "alt": 126,
-   "geonameId": 2013159,
-   "stationId": "RSM00024959"
-  },
-  {
-   "name": "Norilsk",
-   "country": "RU",
-   "lat": 69.3535,
-   "lon": 88.2027,
-   "alt": 76,
-   "geonameId": 1497337,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Mourmansk",
-   "country": "RU",
-   "lat": 68.96778,
-   "lon": 33.09922,
-   "alt": 75,
-   "geonameId": 524305,
-   "stationId": "RSM00022113"
-  },
-  {
-   "name": "Tchita",
-   "country": "RU",
-   "lat": 52.04311,
-   "lon": 113.49171,
-   "alt": 690,
-   "geonameId": 2025339,
-   "stationId": "RSM00030758"
-  },
-  {
-   "name": "Nijni Novgorod",
-   "country": "RU",
-   "lat": 56.32867,
-   "lon": 44.00205,
-   "alt": 141,
-   "geonameId": 520555,
-   "stationId": "RSM00027459"
-  },
-  {
-   "name": "Samara",
-   "country": "RU",
-   "lat": 53.20767,
-   "lon": 50.13553,
-   "alt": 107,
-   "geonameId": 499099,
-   "stationId": "RSM00028900"
-  },
-  {
-   "name": "Rostov-sur-le-Don",
-   "country": "RU",
-   "lat": 47.21997,
-   "lon": 39.70769,
-   "alt": 54,
-   "geonameId": 501175,
-   "stationId": "RSM00034730"
-  },
-  {
-   "name": "Oufa",
-   "country": "RU",
-   "lat": 54.74306,
-   "lon": 55.96779,
-   "alt": 158,
-   "geonameId": 479561,
-   "stationId": "RSM00028722"
-  },
-  {
-   "name": "Perm",
-   "country": "RU",
-   "lat": 58.01046,
-   "lon": 56.25017,
-   "alt": 149,
-   "geonameId": 511196,
-   "stationId": "RSM00028224"
-  },
-  {
-   "name": "Volgograd",
-   "country": "RU",
-   "lat": 48.71378,
-   "lon": 44.4976,
-   "alt": 42,
-   "geonameId": 472757,
-   "stationId": "RS000034561"
-  },
-  {
-   "name": "Voronej",
-   "country": "RU",
-   "lat": 51.66833,
-   "lon": 39.19204,
-   "alt": 148,
-   "geonameId": 472045,
-   "stationId": "RSM00034123"
-  },
-  {
-   "name": "Krasnoïarsk",
-   "country": "RU",
-   "lat": 56.03742,
-   "lon": 92.93136,
-   "alt": 182,
-   "geonameId": 1502026,
-   "stationId": "RSM00029570"
-  },
-  {
-   "name": "Omsk",
-   "country": "RU",
-   "lat": 54.99244,
-   "lon": 73.36859,
-   "alt": 90,
-   "geonameId": 1496153,
-   "stationId": "RSM00028698"
-  },
-  {
-   "name": "Tcheliabinsk",
-   "country": "RU",
-   "lat": 55.1611,
-   "lon": 61.42877,
-   "alt": 232,
-   "geonameId": 1508291,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Sotchi",
-   "country": "RU",
-   "lat": 43.59699,
-   "lon": 39.72477,
-   "alt": 28,
-   "geonameId": 491422,
-   "stationId": "RSM00037099"
-  },
-  {
-   "name": "Kaliningrad",
-   "country": "RU",
-   "lat": 54.70639,
-   "lon": 20.51102,
-   "alt": 2,
-   "geonameId": 554234,
-   "stationId": "RSM00026702"
-  },
-  {
-   "name": "Arkhangelsk",
-   "country": "RU",
-   "lat": 64.5461,
-   "lon": 40.55183,
-   "alt": 11,
-   "geonameId": 581049,
-   "stationId": "RSM00022550"
-  },
-  {
-   "name": "Ioujno-Sakhalinsk",
-   "country": "RU",
-   "lat": 46.9543,
-   "lon": 142.73559,
-   "alt": 48,
-   "geonameId": 2119441,
-   "stationId": "RSM00032150"
-  },
-  {
-   "name": "Petropavlovsk-Kamtchatski",
-   "country": "RU",
-   "lat": 53.06393,
-   "lon": 158.62751,
-   "alt": 166,
-   "geonameId": 2122104,
-   "stationId": "RSM00032583"
-  },
-  {
-   "name": "Astrakhan",
-   "country": "RU",
-   "lat": 46.34968,
-   "lon": 48.04076,
-   "alt": -12,
-   "geonameId": 580497,
-   "stationId": "RSM00034880"
-  },
-  {
-   "name": "Tbilissi",
-   "country": "GE",
-   "lat": 41.69143,
-   "lon": 44.83412,
-   "alt": 433,
-   "geonameId": 611717,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TBILISI (GG000037545, 9.7 km) : 2 a)"
-  },
-  {
-   "name": "Erevan",
-   "country": "AM",
-   "lat": 40.17765,
-   "lon": 44.5126,
-   "alt": 1002,
-   "geonameId": 616052,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Bakou",
-   "country": "AZ",
-   "lat": 40.37767,
-   "lon": 49.89201,
-   "alt": -23,
-   "geonameId": 587084,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Almaty",
-   "country": "KZ",
-   "lat": 43.25249,
-   "lon": 76.9115,
-   "alt": 783,
-   "geonameId": 1526384,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ALMATY (KZ000036870, 2.8 km) : 16 a)"
-  },
-  {
-   "name": "Astana",
-   "country": "KZ",
-   "lat": 51.1801,
-   "lon": 71.44598,
-   "alt": 358,
-   "geonameId": 1526273,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ASTANA (KZ000035188, 7.6 km) : 15 a)"
-  },
-  {
-   "name": "Chimkent",
-   "country": "KZ",
-   "lat": 42.30988,
-   "lon": 69.60042,
-   "alt": 520,
-   "geonameId": 1518980,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SHYMKENT (KZ000038328, 8.2 km) : 0 a)"
-  },
-  {
-   "name": "Tachkent",
-   "country": "UZ",
-   "lat": 41.26465,
-   "lon": 69.21627,
-   "alt": 424,
-   "geonameId": 1512569,
-   "stationId": "UZM00038457"
-  },
-  {
-   "name": "Bichkek",
-   "country": "KG",
-   "lat": 42.87,
-   "lon": 74.59,
-   "alt": 767,
-   "geonameId": 1528675,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BISHKEK (KG000038353, 4.5 km) : 5 a)"
-  },
-  {
-   "name": "Douchanbé",
-   "country": "TJ",
-   "lat": 38.53575,
-   "lon": 68.77905,
-   "alt": 767,
-   "geonameId": 1221874,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (DUSHANBE (TI000038836, 2.4 km) : 5 a)"
-  },
-  {
-   "name": "Achgabat",
-   "country": "TM",
-   "lat": 37.95,
-   "lon": 58.38333,
-   "alt": 219,
-   "geonameId": 162183,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ASHGABAT (TX000038880, 4.8 km) : 8 a)"
-  },
-  {
-   "name": "Istanbul",
-   "country": "TR",
-   "lat": 41.01384,
-   "lon": 28.94966,
-   "alt": 39,
-   "geonameId": 745044,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Ankara",
-   "country": "TR",
-   "lat": 39.91987,
-   "lon": 32.85427,
-   "alt": 874,
-   "geonameId": 323786,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Izmir",
-   "country": "TR",
-   "lat": 38.41273,
-   "lon": 27.13838,
-   "alt": 122,
-   "geonameId": 311046,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (IZMIR/GUZELYALI (TUM00017220, 3.4 km) : 0 a)"
-  },
-  {
-   "name": "Erzurum",
-   "country": "TR",
-   "lat": 39.90861,
-   "lon": 41.27694,
-   "alt": 1914,
-   "geonameId": 315368,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ERZURUM (TUM00017096, 10.6 km) : 0 a)"
-  },
-  {
-   "name": "Kahramanmaraş",
-   "country": "TR",
-   "lat": 37.5847,
-   "lon": 36.92641,
-   "alt": 564,
-   "geonameId": 310859,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (KAHRAMANMARAS (TUM00017255, 1.8 km) : 0 a)"
-  },
-  {
-   "name": "Şanlıurfa",
-   "country": "TR",
-   "lat": 37.16708,
-   "lon": 38.79392,
-   "alt": 528,
-   "geonameId": 298333,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SANLIURFA (TUM00017270, 9.4 km) : 0 a)"
-  },
-  {
-   "name": "Antalya",
-   "country": "TR",
-   "lat": 36.90812,
-   "lon": 30.69556,
-   "alt": 61,
-   "geonameId": 323777,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ANTALYA (TUM00017300, 9.3 km) : 0 a)"
-  },
-  {
-   "name": "Çanakkale",
-   "country": "TR",
-   "lat": 40.15552,
-   "lon": 26.41271,
-   "alt": 12,
-   "geonameId": 749780,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CANAKKALE (TUM00017112, 2.3 km) : 0 a)"
-  },
-  {
-   "name": "Adana",
-   "country": "TR",
-   "lat": 36.98615,
-   "lon": 35.32531,
-   "alt": 30,
-   "geonameId": 325363,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (INCIRLIK (TUW00033308, 9.7 km) : 0 a)"
-  },
-  {
-   "name": "Samsun",
-   "country": "TR",
-   "lat": 41.27976,
-   "lon": 36.3361,
-   "alt": 64,
-   "geonameId": 740264,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SAMSUN (TUM00017030, 3 km) : 0 a)"
-  },
-  {
-   "name": "Bursa",
-   "country": "TR",
-   "lat": 40.19559,
-   "lon": 29.06013,
-   "alt": 155,
-   "geonameId": 750269,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BURSA (TUM00017116, 1.5 km) : 0 a)"
-  },
-  {
-   "name": "Gaziantep",
-   "country": "TR",
-   "lat": 37.05944,
-   "lon": 37.3825,
-   "alt": 842,
-   "geonameId": 314830,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (OGUZELI (TUM00017260, 15.2 km) : 0 a)"
-  },
-  {
-   "name": "Diyarbakır",
-   "country": "TR",
-   "lat": 37.91363,
-   "lon": 40.21721,
-   "alt": 674,
-   "geonameId": 316541,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (DIYARBAKIR (TUM00017280, 2.6 km) : 0 a)"
-  },
-  {
-   "name": "Konya",
-   "country": "TR",
-   "lat": 37.87135,
-   "lon": 32.48464,
-   "alt": 1030,
-   "geonameId": 306571,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (KONYA (TUM00017244, 13.8 km) : 0 a)"
-  },
-  {
-   "name": "Trabzon",
-   "country": "TR",
-   "lat": 41.005,
-   "lon": 39.72694,
-   "alt": 39,
-   "geonameId": 738648,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Kayseri",
-   "country": "TR",
-   "lat": 38.73222,
-   "lon": 35.48528,
-   "alt": 1054,
-   "geonameId": 308464,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Van",
-   "country": "TR",
-   "lat": 38.49457,
-   "lon": 43.38323,
-   "alt": 1708,
-   "geonameId": 298117,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (VAN (TU000017170, 7.4 km) : 14 a)"
-  },
-  {
-   "name": "Nicosie",
-   "country": "CY",
-   "lat": 35.17284,
-   "lon": 33.35397,
-   "alt": 155,
-   "geonameId": 146268,
-   "stationId": "CYE00115565"
-  },
-  {
-   "name": "La Valette",
-   "country": "MT",
-   "lat": 35.89968,
-   "lon": 14.5148,
-   "alt": 44,
-   "geonameId": 2562305,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (LUQA (MT000016597, 6.2 km) : 0 a)"
-  },
-  {
-   "name": "Luxembourg",
-   "country": "LU",
-   "lat": 49.60982,
-   "lon": 6.13268,
-   "alt": 259,
-   "geonameId": 2960316,
-   "stationId": "LU000006590"
-  },
-  {
-   "name": "Vaduz",
-   "country": "LI",
-   "lat": 47.14151,
-   "lon": 9.52154,
-   "alt": 465,
-   "geonameId": 3042030,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Monaco",
-   "country": "MC",
-   "lat": 43.73718,
-   "lon": 7.42145,
-   "alt": 50,
-   "geonameId": 2993458,
-   "stationId": "FRE00104120",
-   "note": "COTE D AZUR (FRM00007690, 18.7 km) n'a que 0 années complètes 1991-2020"
-  },
-  {
-   "name": "Saint-Marin",
-   "country": "SM",
-   "lat": 43.93667,
-   "lon": 12.44639,
-   "alt": 683,
-   "geonameId": 3168070,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Andorre-la-Vieille",
-   "country": "AD",
-   "lat": 42.50779,
-   "lon": 1.52109,
-   "alt": 1037,
-   "geonameId": 3041563,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Tórshavn",
-   "country": "FO",
-   "lat": 62.00973,
-   "lon": -6.77164,
-   "alt": 1,
-   "geonameId": 2611396,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TORSHAVN (DAM00006011, 1.1 km) : 2 a)"
-  },
-  {
-   "name": "Saint-Hélier",
-   "country": "JE",
-   "lat": 49.18804,
-   "lon": -2.10491,
-   "alt": 11,
-   "geonameId": 3042091,
-   "stationId": "UKE00105880"
-  },
-  {
-   "name": "Douglas (Man)",
-   "country": "IM",
-   "lat": 54.15,
-   "lon": -4.48333,
-   "alt": 31,
-   "geonameId": 3042237,
-   "stationId": "UKE00108854"
-  },
-  {
    "name": "Sapporo",
    "country": "JP",
    "lat": 43.06667,
@@ -9167,6 +6560,2644 @@
    "geonameId": 2377450,
    "stationId": null,
    "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (NOUAKCHOTT (MR000001442, 6.4 km) : 0 a / synoptique 5 a)"
+  },
+  {
+   "name": "Rome",
+   "country": "IT",
+   "lat": 41.89193,
+   "lon": 12.51133,
+   "alt": 52,
+   "geonameId": 3169070,
+   "stationId": "IT000016239",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 24 années, TMIN 324 j/an, TMAX 317 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Palerme",
+   "country": "IT",
+   "lat": 38.1166,
+   "lon": 13.3636,
+   "alt": 20,
+   "geonameId": 2523920,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Bologne",
+   "country": "IT",
+   "lat": 44.49381,
+   "lon": 11.33875,
+   "alt": 71,
+   "geonameId": 3181928,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Milan",
+   "country": "IT",
+   "lat": 45.46427,
+   "lon": 9.18951,
+   "alt": 127,
+   "geonameId": 3173435,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Turin",
+   "country": "IT",
+   "lat": 45.07049,
+   "lon": 7.68682,
+   "alt": 245,
+   "geonameId": 3165524,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Venise",
+   "country": "IT",
+   "lat": 45.43713,
+   "lon": 12.33265,
+   "alt": 5,
+   "geonameId": 3164603,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Florence",
+   "country": "IT",
+   "lat": 43.77925,
+   "lon": 11.24626,
+   "alt": 51,
+   "geonameId": 3176959,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Naples",
+   "country": "IT",
+   "lat": 40.85216,
+   "lon": 14.26811,
+   "alt": 14,
+   "geonameId": 3172394,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (NAPLES (ITW00034113, 6 km) : 6 a / synoptique 0 a ; GRAZZANISE (ITM00016253, 28 km) : 0 a / synoptique 17 a)"
+  },
+  {
+   "name": "Bari",
+   "country": "IT",
+   "lat": 41.12066,
+   "lon": 16.86982,
+   "alt": 7,
+   "geonameId": 3182351,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Cagliari",
+   "country": "IT",
+   "lat": 39.23054,
+   "lon": 9.11917,
+   "alt": 41,
+   "geonameId": 2525473,
+   "stationId": "IT000016560",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 24 années, TMIN 329 j/an, TMAX 315 j/an en moyenne (gelées non mesurées)"
+  },
+  {
+   "name": "Bolzano",
+   "country": "IT",
+   "lat": 46.49067,
+   "lon": 11.33982,
+   "alt": 257,
+   "geonameId": 3181913,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Potenza",
+   "country": "IT",
+   "lat": 40.64175,
+   "lon": 15.80794,
+   "alt": 760,
+   "geonameId": 3170027,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Lamezia Terme",
+   "country": "IT",
+   "lat": 38.96255,
+   "lon": 16.30938,
+   "alt": 165,
+   "geonameId": 6534232,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Gênes",
+   "country": "IT",
+   "lat": 44.40478,
+   "lon": 8.94439,
+   "alt": 17,
+   "geonameId": 3176219,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Catane",
+   "country": "IT",
+   "lat": 37.49223,
+   "lon": 15.07041,
+   "alt": 40,
+   "geonameId": 2525068,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (SIGONELLA (ITW00033126, 17 km) : 9 a / synoptique 15 a)"
+  },
+  {
+   "name": "Trieste",
+   "country": "IT",
+   "lat": 45.64953,
+   "lon": 13.77678,
+   "alt": 19,
+   "geonameId": 3165185,
+   "stationId": "SIE00115166",
+   "note": "TRIESTE (ITM00016110, 2.1 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Vérone",
+   "country": "IT",
+   "lat": 45.43854,
+   "lon": 10.9938,
+   "alt": 71,
+   "geonameId": 3164527,
+   "stationId": "IT000016090",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 23 années, TMIN 328 j/an, TMAX 331 j/an en moyenne (gelées non mesurées)"
+  },
+  {
+   "name": "Parme",
+   "country": "IT",
+   "lat": 44.79935,
+   "lon": 10.32618,
+   "alt": 64,
+   "geonameId": 3171457,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Pérouse",
+   "country": "IT",
+   "lat": 43.1122,
+   "lon": 12.38878,
+   "alt": 482,
+   "geonameId": 3171180,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Ancône",
+   "country": "IT",
+   "lat": 43.60717,
+   "lon": 13.5103,
+   "alt": 37,
+   "geonameId": 3183089,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Pescara",
+   "country": "IT",
+   "lat": 42.4584,
+   "lon": 14.20283,
+   "alt": 5,
+   "geonameId": 3171168,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Reggio de Calabre",
+   "country": "IT",
+   "lat": 38.11047,
+   "lon": 15.66129,
+   "alt": 110,
+   "geonameId": 2523630,
+   "stationId": "ITM00016420",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 21 années, TMIN 238 j/an, TMAX 317 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Trente",
+   "country": "IT",
+   "lat": 46.06787,
+   "lon": 11.12108,
+   "alt": 204,
+   "geonameId": 3165243,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Aoste",
+   "country": "IT",
+   "lat": 45.73764,
+   "lon": 7.31722,
+   "alt": 585,
+   "geonameId": 3182997,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "L'Aquila",
+   "country": "IT",
+   "lat": 42.35055,
+   "lon": 13.39954,
+   "alt": 728,
+   "geonameId": 3175121,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Lecce",
+   "country": "IT",
+   "lat": 40.35481,
+   "lon": 18.17244,
+   "alt": 53,
+   "geonameId": 3174953,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Sassari",
+   "country": "IT",
+   "lat": 40.72586,
+   "lon": 8.55552,
+   "alt": 190,
+   "geonameId": 3167096,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Messine",
+   "country": "IT",
+   "lat": 38.19394,
+   "lon": 15.55256,
+   "alt": 29,
+   "geonameId": 2524170,
+   "stationId": "ITM00016420",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 21 années, TMIN 238 j/an, TMAX 317 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Barcelone",
+   "country": "ES",
+   "lat": 41.38879,
+   "lon": 2.15899,
+   "alt": 47,
+   "geonameId": 3128760,
+   "stationId": "SP000008181"
+  },
+  {
+   "name": "Madrid",
+   "country": "ES",
+   "lat": 40.4165,
+   "lon": -3.70256,
+   "alt": 665,
+   "geonameId": 3117735,
+   "stationId": "SP000003195"
+  },
+  {
+   "name": "Saint-Jacques-de-Compostelle",
+   "country": "ES",
+   "lat": 42.88052,
+   "lon": -8.54569,
+   "alt": 257,
+   "geonameId": 3109642,
+   "stationId": "SPE00119729"
+  },
+  {
+   "name": "Séville",
+   "country": "ES",
+   "lat": 37.38283,
+   "lon": -5.97317,
+   "alt": 16,
+   "geonameId": 2510911,
+   "stationId": "SPE00120512"
+  },
+  {
+   "name": "Valladolid",
+   "country": "ES",
+   "lat": 41.65541,
+   "lon": -4.72353,
+   "alt": 702,
+   "geonameId": 3106672,
+   "stationId": "SPE00120593"
+  },
+  {
+   "name": "Saragosse",
+   "country": "ES",
+   "lat": 41.65606,
+   "lon": -0.87734,
+   "alt": 214,
+   "geonameId": 3104324,
+   "stationId": "SP000009434"
+  },
+  {
+   "name": "Bilbao",
+   "country": "ES",
+   "lat": 43.26271,
+   "lon": -2.92528,
+   "alt": 20,
+   "geonameId": 3128026,
+   "stationId": "SPE00120611"
+  },
+  {
+   "name": "Palma",
+   "country": "ES",
+   "lat": 39.56939,
+   "lon": 2.65024,
+   "alt": 34,
+   "geonameId": 2512989,
+   "stationId": "SPE00119882"
+  },
+  {
+   "name": "Almería",
+   "country": "ES",
+   "lat": 36.83814,
+   "lon": -2.45974,
+   "alt": 21,
+   "geonameId": 2521886,
+   "stationId": "SPE00119783"
+  },
+  {
+   "name": "Murcia",
+   "country": "ES",
+   "lat": 37.98704,
+   "lon": -1.13004,
+   "alt": 53,
+   "geonameId": 2513416,
+   "stationId": "SPE00120323"
+  },
+  {
+   "name": "Plasencia",
+   "country": "ES",
+   "lat": 40.03116,
+   "lon": -6.08845,
+   "alt": 368,
+   "geonameId": 3113331,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Pampelune",
+   "country": "ES",
+   "lat": 42.81687,
+   "lon": -1.64323,
+   "alt": 455,
+   "geonameId": 3114472,
+   "stationId": "SPE00120359",
+   "note": "règle aéroport-d'abord : PAMPLONA (station synoptique OMM, 4.5 km, 30 années complètes) est la référence devant PAMPLONA (OBSERVATORIO) (SPE00120350, 0.6 km), plus proche mais non essayée"
+  },
+  {
+   "name": "Las Palmas",
+   "country": "ES",
+   "lat": 28.10178,
+   "lon": -15.41573,
+   "alt": 122,
+   "geonameId": 2515270,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (LAS PALMAS DE GRAN CANARIA/GAN (SPE00120215, 20.1 km) : 0 a / synoptique 15 a)"
+  },
+  {
+   "name": "Malaga",
+   "country": "ES",
+   "lat": 36.72016,
+   "lon": -4.42034,
+   "alt": 22,
+   "geonameId": 2514256,
+   "stationId": "SP000006155"
+  },
+  {
+   "name": "Alicante",
+   "country": "ES",
+   "lat": 38.34517,
+   "lon": -0.48149,
+   "alt": 18,
+   "geonameId": 2521978,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (ALICANTE (SPM00008359, 2.9 km) : 0 a / synoptique 1 a ; ALICANTE (SPM00008360, 9.7 km) : 0 a / synoptique 5 a)"
+  },
+  {
+   "name": "Cordoue",
+   "country": "ES",
+   "lat": 37.89155,
+   "lon": -4.77275,
+   "alt": 117,
+   "geonameId": 2519240,
+   "stationId": "SP000008410"
+  },
+  {
+   "name": "Grenade (ES)",
+   "country": "ES",
+   "lat": 37.18817,
+   "lon": -3.60667,
+   "alt": 689,
+   "geonameId": 2517117,
+   "stationId": "SPE00120089",
+   "note": "GRANADA / ARMILLA (SPM00008420, 6.2 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Badajoz",
+   "country": "ES",
+   "lat": 38.87789,
+   "lon": -6.97061,
+   "alt": 192,
+   "geonameId": 2521420,
+   "stationId": "SP000004452"
+  },
+  {
+   "name": "Salamanque",
+   "country": "ES",
+   "lat": 40.96882,
+   "lon": -5.66388,
+   "alt": 815,
+   "geonameId": 3111108,
+   "stationId": "SP000008202",
+   "note": "géolocalisée à la main : la latitude du CSV (40.43, 698 m) est celle du district Salamanca de Madrid, GeoNames 3111108 Salamanca (40.97, 815 m) retenu ; règle aéroport-d'abord : SALAMANCA AEROPUERTO (aéroport, 14 km, 30 années complètes) est la référence devant SALAMANCA OBS. (SPE00120422, 1.4 km), plus proche mais non essayée"
+  },
+  {
+   "name": "Burgos",
+   "country": "ES",
+   "lat": 42.34106,
+   "lon": -3.70184,
+   "alt": 863,
+   "geonameId": 3127461,
+   "stationId": "SPE00119909"
+  },
+  {
+   "name": "Vitoria",
+   "country": "ES",
+   "lat": 42.84998,
+   "lon": -2.67268,
+   "alt": 547,
+   "geonameId": 3104499,
+   "stationId": "SPE00119747"
+  },
+  {
+   "name": "Saint-Sébastien",
+   "country": "ES",
+   "lat": 43.31283,
+   "lon": -1.97499,
+   "alt": 17,
+   "geonameId": 3110044,
+   "stationId": "SP000008027"
+  },
+  {
+   "name": "Oviedo",
+   "country": "ES",
+   "lat": 43.36029,
+   "lon": -5.84476,
+   "alt": 237,
+   "geonameId": 3114711,
+   "stationId": "SPE00119828"
+  },
+  {
+   "name": "Santander",
+   "country": "ES",
+   "lat": 43.46589,
+   "lon": -3.80493,
+   "alt": 1,
+   "geonameId": 3109718,
+   "stationId": "SPE00119990"
+  },
+  {
+   "name": "Vigo",
+   "country": "ES",
+   "lat": 42.23282,
+   "lon": -8.72264,
+   "alt": 86,
+   "geonameId": 3105976,
+   "stationId": "SPE00120413"
+  },
+  {
+   "name": "Santa Cruz de Tenerife",
+   "country": "ES",
+   "lat": 28.46824,
+   "lon": -16.25462,
+   "alt": 55,
+   "geonameId": 2511174,
+   "stationId": "SPE00120458"
+  },
+  {
+   "name": "Valencia (Espagne)",
+   "country": "ES",
+   "lat": 39.47391,
+   "lon": -0.37966,
+   "alt": 10,
+   "geonameId": 2509954,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (VALENCIA (SPM00008284, 8.9 km) : 0 a / synoptique 9 a)"
+  },
+  {
+   "name": "León (Espagne)",
+   "country": "ES",
+   "lat": 42.60003,
+   "lon": -5.57032,
+   "alt": 844,
+   "geonameId": 3118532,
+   "stationId": "SPE00120224"
+  },
+  {
+   "name": "Lisbonne",
+   "country": "PT",
+   "lat": 38.72509,
+   "lon": -9.1498,
+   "alt": 68,
+   "geonameId": 2267057,
+   "stationId": "PO000008535"
+  },
+  {
+   "name": "Porto",
+   "country": "PT",
+   "lat": 41.1485,
+   "lon": -8.61097,
+   "alt": 91,
+   "geonameId": 2735943,
+   "stationId": "PO000008546"
+  },
+  {
+   "name": "Ponta Delgada",
+   "country": "PT",
+   "lat": 37.73952,
+   "lon": -25.66874,
+   "alt": 12,
+   "geonameId": 6941014,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (PONTA DELGADA (POM00008512, 2.6 km) : 0 a / synoptique 10 a)"
+  },
+  {
+   "name": "Funchal",
+   "country": "PT",
+   "lat": 32.66568,
+   "lon": -16.92547,
+   "alt": 280,
+   "geonameId": 2267827,
+   "stationId": "POM00008521",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 24 années, TMIN 302 j/an, TMAX 335 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée) ; FUNCHAL (PO000008522, 4.6 km) n'a que 1 années complètes 1991-2020 (13 en synoptique)"
+  },
+  {
+   "name": "Faro",
+   "country": "PT",
+   "lat": 37.01869,
+   "lon": -7.92716,
+   "alt": 24,
+   "geonameId": 2268339,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (FARO (POM00008554, 3.5 km) : 0 a / synoptique 3 a)"
+  },
+  {
+   "name": "Coimbra",
+   "country": "PT",
+   "lat": 40.20686,
+   "lon": -8.41996,
+   "alt": 59,
+   "geonameId": 2740637,
+   "stationId": "PO000008549"
+  },
+  {
+   "name": "Braga",
+   "country": "PT",
+   "lat": 41.5514,
+   "lon": -8.42311,
+   "alt": 190,
+   "geonameId": 2742032,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Évora",
+   "country": "PT",
+   "lat": 38.56587,
+   "lon": -7.90405,
+   "alt": 242,
+   "geonameId": 2268406,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (EVORA/C. COORD (POM00008558, 3.7 km) : 1 a / synoptique 18 a)"
+  },
+  {
+   "name": "Amsterdam",
+   "country": "NL",
+   "lat": 52.37403,
+   "lon": 4.88969,
+   "alt": 13,
+   "geonameId": 2759794,
+   "stationId": "NLE00152485"
+  },
+  {
+   "name": "Rotterdam",
+   "country": "NL",
+   "lat": 51.9225,
+   "lon": 4.47917,
+   "alt": 9,
+   "geonameId": 2747891,
+   "stationId": "NLE00152490"
+  },
+  {
+   "name": "Utrecht",
+   "country": "NL",
+   "lat": 52.09083,
+   "lon": 5.12222,
+   "alt": 13,
+   "geonameId": 2745912,
+   "stationId": "NLM00006260"
+  },
+  {
+   "name": "Eindhoven",
+   "country": "NL",
+   "lat": 51.44083,
+   "lon": 5.47778,
+   "alt": 22,
+   "geonameId": 2756253,
+   "stationId": "NLE00152499"
+  },
+  {
+   "name": "Groningue",
+   "country": "NL",
+   "lat": 53.21917,
+   "lon": 6.56667,
+   "alt": 16,
+   "geonameId": 2755251,
+   "stationId": "NLE00152470",
+   "note": "EELDE-1 (NLM00006280, 11.4 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Maastricht",
+   "country": "NL",
+   "lat": 50.84833,
+   "lon": 5.68889,
+   "alt": 56,
+   "geonameId": 2751283,
+   "stationId": "NLM00006380"
+  },
+  {
+   "name": "Enschede",
+   "country": "NL",
+   "lat": 52.21833,
+   "lon": 6.89583,
+   "alt": 45,
+   "geonameId": 2756071,
+   "stationId": "NLE00152500"
+  },
+  {
+   "name": "Arnhem",
+   "country": "NL",
+   "lat": 51.98,
+   "lon": 5.91111,
+   "alt": 16,
+   "geonameId": 2759661,
+   "stationId": "NLE00152497"
+  },
+  {
+   "name": "Leeuwarden",
+   "country": "NL",
+   "lat": 53.20271,
+   "lon": 5.80973,
+   "alt": 1,
+   "geonameId": 2751792,
+   "stationId": "NLE00152495"
+  },
+  {
+   "name": "Bruxelles",
+   "country": "BE",
+   "lat": 50.85045,
+   "lon": 4.34878,
+   "alt": 28,
+   "geonameId": 2800866,
+   "stationId": "BE000006447",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 27 années, TMIN 290 j/an, TMAX 328 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Liège",
+   "country": "BE",
+   "lat": 50.63373,
+   "lon": 5.56749,
+   "alt": 66,
+   "geonameId": 2792413,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Namur",
+   "country": "BE",
+   "lat": 50.4669,
+   "lon": 4.86746,
+   "alt": 88,
+   "geonameId": 2790471,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Anvers",
+   "country": "BE",
+   "lat": 51.22047,
+   "lon": 4.40026,
+   "alt": 13,
+   "geonameId": 2803138,
+   "stationId": "NLE00102462"
+  },
+  {
+   "name": "Gand",
+   "country": "BE",
+   "lat": 51.05,
+   "lon": 3.71667,
+   "alt": 10,
+   "geonameId": 2797656,
+   "stationId": "NLE00152502"
+  },
+  {
+   "name": "Charleroi",
+   "country": "BE",
+   "lat": 50.41136,
+   "lon": 4.44448,
+   "alt": 136,
+   "geonameId": 2800481,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Bruges",
+   "country": "BE",
+   "lat": 51.20892,
+   "lon": 3.22424,
+   "alt": 13,
+   "geonameId": 2800931,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Arlon",
+   "country": "BE",
+   "lat": 49.68333,
+   "lon": 5.81667,
+   "alt": 421,
+   "geonameId": 2803073,
+   "stationId": "LU000006590"
+  },
+  {
+   "name": "Genève",
+   "country": "CH",
+   "lat": 46.20222,
+   "lon": 6.14569,
+   "alt": 400,
+   "geonameId": 2660646,
+   "stationId": "SZ000008440"
+  },
+  {
+   "name": "Zurich",
+   "country": "CH",
+   "lat": 47.36667,
+   "lon": 8.55,
+   "alt": 429,
+   "geonameId": 2657896,
+   "stationId": "SZ000003700"
+  },
+  {
+   "name": "Lausanne",
+   "country": "CH",
+   "lat": 46.516,
+   "lon": 6.63282,
+   "alt": 453,
+   "geonameId": 2659994,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Berne",
+   "country": "CH",
+   "lat": 46.94809,
+   "lon": 7.44744,
+   "alt": 549,
+   "geonameId": 2661552,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Bâle",
+   "country": "CH",
+   "lat": 47.55839,
+   "lon": 7.57327,
+   "alt": 279,
+   "geonameId": 2661604,
+   "stationId": "SZ000001940",
+   "note": "BALE MULHOUSE (FRM00007299, 4.8 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Lugano",
+   "country": "CH",
+   "lat": 46.01008,
+   "lon": 8.96004,
+   "alt": 284,
+   "geonameId": 2659836,
+   "stationId": "SZ000009480"
+  },
+  {
+   "name": "Sion",
+   "country": "CH",
+   "lat": 46.22739,
+   "lon": 7.35559,
+   "alt": 487,
+   "geonameId": 2658576,
+   "stationId": "SZE00105086"
+  },
+  {
+   "name": "Coire",
+   "country": "CH",
+   "lat": 46.84986,
+   "lon": 9.53287,
+   "alt": 601,
+   "geonameId": 2661169,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Davos",
+   "country": "CH",
+   "lat": 46.80429,
+   "lon": 9.83723,
+   "alt": 1560,
+   "geonameId": 2661039,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Saint-Gall",
+   "country": "CH",
+   "lat": 47.42391,
+   "lon": 9.37477,
+   "alt": 684,
+   "geonameId": 2658822,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Lucerne",
+   "country": "CH",
+   "lat": 47.05048,
+   "lon": 8.30635,
+   "alt": 437,
+   "geonameId": 2659811,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Innsbruck",
+   "country": "AT",
+   "lat": 47.26266,
+   "lon": 11.39454,
+   "alt": 587,
+   "geonameId": 2775220,
+   "stationId": "AU000011801"
+  },
+  {
+   "name": "Vienne",
+   "country": "AT",
+   "lat": 48.20849,
+   "lon": 16.37208,
+   "alt": 193,
+   "geonameId": 2761369,
+   "stationId": "AU000005901"
+  },
+  {
+   "name": "Graz",
+   "country": "AT",
+   "lat": 47.06733,
+   "lon": 15.44197,
+   "alt": 362,
+   "geonameId": 2778067,
+   "stationId": "AU000016402"
+  },
+  {
+   "name": "Salzbourg",
+   "country": "AT",
+   "lat": 47.79941,
+   "lon": 13.04399,
+   "alt": 435,
+   "geonameId": 2766824,
+   "stationId": "AU000006306"
+  },
+  {
+   "name": "Linz",
+   "country": "AT",
+   "lat": 48.30639,
+   "lon": 14.28611,
+   "alt": 268,
+   "geonameId": 2772400,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Klagenfurt",
+   "country": "AT",
+   "lat": 46.62472,
+   "lon": 14.30528,
+   "alt": 450,
+   "geonameId": 2774326,
+   "stationId": "SIE00114966",
+   "note": "KLAGENFURT(CIV/MIL) (AUM00011231, 3.5 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Varsovie",
+   "country": "PL",
+   "lat": 52.22977,
+   "lon": 21.01178,
+   "alt": 113,
+   "geonameId": 756135,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (OKECIE (PLM00012375, 7.7 km) : 0 a / synoptique 17 a)"
+  },
+  {
+   "name": "Cracovie",
+   "country": "PL",
+   "lat": 50.06143,
+   "lon": 19.93658,
+   "alt": 219,
+   "geonameId": 3094802,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (BALICE (PLM00012566, 11 km) : 0 a / synoptique 17 a)"
+  },
+  {
+   "name": "Gdańsk",
+   "country": "PL",
+   "lat": 54.35227,
+   "lon": 18.64912,
+   "alt": 8,
+   "geonameId": 3099434,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Wrocław",
+   "country": "PL",
+   "lat": 51.10286,
+   "lon": 17.03006,
+   "alt": 115,
+   "geonameId": 3081368,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (STRACHOWICE (PLM00012424, 10.1 km) : 0 a / synoptique 19 a)"
+  },
+  {
+   "name": "Łódź",
+   "country": "PL",
+   "lat": 51.77058,
+   "lon": 19.47395,
+   "alt": 214,
+   "geonameId": 3093133,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Poznań",
+   "country": "PL",
+   "lat": 52.40692,
+   "lon": 16.92993,
+   "alt": 69,
+   "geonameId": 3088171,
+   "stationId": "PLM00012330",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 22 années, TMIN 230 j/an, TMAX 271 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Szczecin",
+   "country": "PL",
+   "lat": 53.42894,
+   "lon": 14.55302,
+   "alt": 25,
+   "geonameId": 3083829,
+   "stationId": "GME00131062",
+   "note": "SZCZECIN (PLM00012205, 5.3 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Lublin",
+   "country": "PL",
+   "lat": 51.25058,
+   "lon": 22.57009,
+   "alt": 184,
+   "geonameId": 765876,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Białystok",
+   "country": "PL",
+   "lat": 53.13333,
+   "lon": 23.16433,
+   "alt": 135,
+   "geonameId": 776069,
+   "stationId": "PLM00012295",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 30 années, TMIN 271 j/an, TMAX 338 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Katowice",
+   "country": "PL",
+   "lat": 50.2597,
+   "lon": 19.02173,
+   "alt": 276,
+   "geonameId": 3096472,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Rzeszów",
+   "country": "PL",
+   "lat": 50.04132,
+   "lon": 21.99901,
+   "alt": 209,
+   "geonameId": 759734,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Prague",
+   "country": "CZ",
+   "lat": 50.08804,
+   "lon": 14.42076,
+   "alt": 202,
+   "geonameId": 3067696,
+   "stationId": "EZM00011520",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 23 années, TMIN 266 j/an, TMAX 330 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Brno",
+   "country": "CZ",
+   "lat": 49.19522,
+   "lon": 16.60796,
+   "alt": 226,
+   "geonameId": 3078610,
+   "stationId": "EZM00011723",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 21 années, TMIN 238 j/an, TMAX 297 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Ostrava",
+   "country": "CZ",
+   "lat": 49.83465,
+   "lon": 18.28204,
+   "alt": 211,
+   "geonameId": 3068799,
+   "stationId": "EZM00011782",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 21 années, TMIN 233 j/an, TMAX 287 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Plzeň",
+   "country": "CZ",
+   "lat": 49.74747,
+   "lon": 13.37759,
+   "alt": 316,
+   "geonameId": 3068160,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Olomouc",
+   "country": "CZ",
+   "lat": 49.59552,
+   "lon": 17.25175,
+   "alt": 223,
+   "geonameId": 3069011,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "České Budějovice",
+   "country": "CZ",
+   "lat": 48.97447,
+   "lon": 14.47434,
+   "alt": 390,
+   "geonameId": 3077916,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Liberec",
+   "country": "CZ",
+   "lat": 50.76711,
+   "lon": 15.05619,
+   "alt": 359,
+   "geonameId": 3071961,
+   "stationId": "GME00123862",
+   "note": "LIBEREC (EZM00011603, 2.8 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Bratislava",
+   "country": "SK",
+   "lat": 48.14816,
+   "lon": 17.10674,
+   "alt": 157,
+   "geonameId": 3060972,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Košice",
+   "country": "SK",
+   "lat": 48.71441,
+   "lon": 21.25802,
+   "alt": 205,
+   "geonameId": 724443,
+   "stationId": "LOE00116344"
+  },
+  {
+   "name": "Budapest",
+   "country": "HU",
+   "lat": 47.49835,
+   "lon": 19.04045,
+   "alt": 104,
+   "geonameId": 3054643,
+   "stationId": "HUE00100247",
+   "note": "BUDAPEST/PESTSZENTLORINC (HUM00012843, 12.9 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Szeged",
+   "country": "HU",
+   "lat": 46.253,
+   "lon": 20.14824,
+   "alt": 84,
+   "geonameId": 715429,
+   "stationId": "HUE00152450",
+   "note": "SZEGED (AUT) (HUM00012982, 3.7 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Debrecen",
+   "country": "HU",
+   "lat": 47.53167,
+   "lon": 21.62444,
+   "alt": 124,
+   "geonameId": 721472,
+   "stationId": "HUE00152440"
+  },
+  {
+   "name": "Pécs",
+   "country": "HU",
+   "lat": 46.07617,
+   "lon": 18.22814,
+   "alt": 155,
+   "geonameId": 3046526,
+   "stationId": "HU000012942"
+  },
+  {
+   "name": "Miskolc",
+   "country": "HU",
+   "lat": 48.10327,
+   "lon": 20.77806,
+   "alt": 127,
+   "geonameId": 717582,
+   "stationId": "HUM00012772",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 27 années, TMIN 272 j/an, TMAX 334 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Győr",
+   "country": "HU",
+   "lat": 47.68333,
+   "lon": 17.63512,
+   "alt": 122,
+   "geonameId": 3052009,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Kecskemét",
+   "country": "HU",
+   "lat": 46.90618,
+   "lon": 19.69128,
+   "alt": 120,
+   "geonameId": 3050434,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Nyíregyháza",
+   "country": "HU",
+   "lat": 47.95539,
+   "lon": 21.71671,
+   "alt": 111,
+   "geonameId": 716935,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Szombathely",
+   "country": "HU",
+   "lat": 47.23088,
+   "lon": 16.62155,
+   "alt": 215,
+   "geonameId": 3044310,
+   "stationId": "HUE00152455"
+  },
+  {
+   "name": "Bucarest",
+   "country": "RO",
+   "lat": 44.43225,
+   "lon": 26.10626,
+   "alt": 83,
+   "geonameId": 683506,
+   "stationId": "ROE00108889"
+  },
+  {
+   "name": "Cluj",
+   "country": "RO",
+   "lat": 46.76667,
+   "lon": 23.6,
+   "alt": 352,
+   "geonameId": 681290,
+   "stationId": "ROE00100902"
+  },
+  {
+   "name": "Timișoara",
+   "country": "RO",
+   "lat": 45.75372,
+   "lon": 21.22571,
+   "alt": 96,
+   "geonameId": 665087,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (TRAIAN VUIA (ROM00015247, 10.7 km) : 0 a / synoptique 1 a)"
+  },
+  {
+   "name": "Iași",
+   "country": "RO",
+   "lat": 47.16667,
+   "lon": 27.6,
+   "alt": 66,
+   "geonameId": 675810,
+   "stationId": "ROE00108896"
+  },
+  {
+   "name": "Constanța",
+   "country": "RO",
+   "lat": 44.18073,
+   "lon": 28.63432,
+   "alt": 40,
+   "geonameId": 680963,
+   "stationId": "ROE00108892"
+  },
+  {
+   "name": "Sofia",
+   "country": "BG",
+   "lat": 42.69751,
+   "lon": 23.32415,
+   "alt": 562,
+   "geonameId": 727011,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (SOFIA (BUM00015614, 6.7 km) : 0 a / synoptique 0 a)"
+  },
+  {
+   "name": "Plovdiv",
+   "country": "BG",
+   "lat": 42.15387,
+   "lon": 24.75001,
+   "alt": 163,
+   "geonameId": 728193,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Varna",
+   "country": "BG",
+   "lat": 43.21912,
+   "lon": 27.91024,
+   "alt": 83,
+   "geonameId": 726050,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (VARNA (BUM00015552, 7.1 km) : 0 a / synoptique 0 a)"
+  },
+  {
+   "name": "Athènes",
+   "country": "GR",
+   "lat": 37.98376,
+   "lon": 23.72784,
+   "alt": 84,
+   "geonameId": 264371,
+   "stationId": "GR000016716",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 24 années, TMIN 340 j/an, TMAX 341 j/an en moyenne (gelées non mesurées)"
+  },
+  {
+   "name": "Thessalonique",
+   "country": "GR",
+   "lat": 40.64072,
+   "lon": 22.93493,
+   "alt": 0,
+   "geonameId": 734077,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (MAKEDONIA (GRM00016622, 13.8 km) : 0 a / synoptique 9 a)"
+  },
+  {
+   "name": "Héraklion",
+   "country": "GR",
+   "lat": 35.32787,
+   "lon": 25.14341,
+   "alt": 60,
+   "geonameId": 261745,
+   "stationId": "GR000016754",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 26 années, TMIN 284 j/an, TMAX 303 j/an en moyenne (gelées non mesurées)"
+  },
+  {
+   "name": "Patras",
+   "country": "GR",
+   "lat": 38.2462,
+   "lon": 21.73508,
+   "alt": 52,
+   "geonameId": 255683,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Ioannina",
+   "country": "GR",
+   "lat": 39.66341,
+   "lon": 20.85187,
+   "alt": 468,
+   "geonameId": 261779,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Split",
+   "country": "HR",
+   "lat": 43.50891,
+   "lon": 16.43915,
+   "alt": 12,
+   "geonameId": 3190261,
+   "stationId": "HRE00105217"
+  },
+  {
+   "name": "Zagreb",
+   "country": "HR",
+   "lat": 45.81444,
+   "lon": 15.97798,
+   "alt": 135,
+   "geonameId": 3186886,
+   "stationId": "HR000142360"
+  },
+  {
+   "name": "Rijeka",
+   "country": "HR",
+   "lat": 45.32673,
+   "lon": 14.44241,
+   "alt": 12,
+   "geonameId": 3191648,
+   "stationId": "HRE00105210"
+  },
+  {
+   "name": "Osijek",
+   "country": "HR",
+   "lat": 45.55066,
+   "lon": 18.6942,
+   "alt": 87,
+   "geonameId": 3193935,
+   "stationId": "HRE00105203"
+  },
+  {
+   "name": "Belgrade",
+   "country": "RS",
+   "lat": 44.80401,
+   "lon": 20.46513,
+   "alt": 120,
+   "geonameId": 792680,
+   "stationId": "RIE00100818"
+  },
+  {
+   "name": "Leskovac",
+   "country": "RS",
+   "lat": 42.99806,
+   "lon": 21.94611,
+   "alt": 230,
+   "geonameId": 788709,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Novi Sad",
+   "country": "RS",
+   "lat": 45.25167,
+   "lon": 19.83694,
+   "alt": 79,
+   "geonameId": 3194360,
+   "stationId": "RIE00111909"
+  },
+  {
+   "name": "Niš",
+   "country": "RS",
+   "lat": 43.32472,
+   "lon": 21.90333,
+   "alt": 194,
+   "geonameId": 787657,
+   "stationId": "RIE00100814"
+  },
+  {
+   "name": "Sarajevo",
+   "country": "BA",
+   "lat": 43.84864,
+   "lon": 18.35644,
+   "alt": 509,
+   "geonameId": 3191281,
+   "stationId": "BKM00014654"
+  },
+  {
+   "name": "Podgorica",
+   "country": "ME",
+   "lat": 42.44124,
+   "lon": 19.26309,
+   "alt": 49,
+   "geonameId": 3193044,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (PODGORICA-GRAD (MJM00013463, 1.9 km) : 0 a / synoptique 8 a)"
+  },
+  {
+   "name": "Strumica",
+   "country": "MK",
+   "lat": 41.43763,
+   "lon": 22.64288,
+   "alt": 228,
+   "geonameId": 785380,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Skopje",
+   "country": "MK",
+   "lat": 41.99646,
+   "lon": 21.43141,
+   "alt": 247,
+   "geonameId": 785842,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Tirana",
+   "country": "AL",
+   "lat": 41.32744,
+   "lon": 19.81866,
+   "alt": 113,
+   "geonameId": 3183875,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (TIRANA RINAS (ALM00013615, 12.7 km) : 0 a / synoptique 7 a)"
+  },
+  {
+   "name": "Ljubljana",
+   "country": "SI",
+   "lat": 46.05108,
+   "lon": 14.50513,
+   "alt": 295,
+   "geonameId": 3196359,
+   "stationId": "SIM00014015"
+  },
+  {
+   "name": "Copenhague",
+   "country": "DK",
+   "lat": 55.67594,
+   "lon": 12.56553,
+   "alt": 14,
+   "geonameId": 2618425,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Aarhus",
+   "country": "DK",
+   "lat": 56.15674,
+   "lon": 10.21076,
+   "alt": 10,
+   "geonameId": 2624652,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Aalborg",
+   "country": "DK",
+   "lat": 57.048,
+   "lon": 9.9187,
+   "alt": 10,
+   "geonameId": 2624886,
+   "stationId": "DAM00006030",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 28 années, TMIN 212 j/an, TMAX 264 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Odense",
+   "country": "DK",
+   "lat": 55.39594,
+   "lon": 10.38831,
+   "alt": 17,
+   "geonameId": 2615876,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Esbjerg",
+   "country": "DK",
+   "lat": 55.47028,
+   "lon": 8.45187,
+   "alt": 17,
+   "geonameId": 2622447,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (NORDBY (FANO) (DA000025140, 4 km) : 17 a / synoptique 0 a)"
+  },
+  {
+   "name": "Rønne",
+   "country": "DK",
+   "lat": 55.10091,
+   "lon": 14.70664,
+   "alt": 22,
+   "geonameId": 2614553,
+   "stationId": "DA000032020",
+   "note": "BORNHOLM RONNE (DAM00006190, 5.4 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Stockholm",
+   "country": "SE",
+   "lat": 59.32938,
+   "lon": 18.06871,
+   "alt": 17,
+   "geonameId": 2673730,
+   "stationId": "SWM00002485",
+   "note": "règle aéroport-d'abord : STOCKHOLM (station synoptique OMM, 2.5 km, 30 années complètes) est la référence devant STOCKHOLM_A (SWE00138886, 1.3 km), plus proche mais non essayée"
+  },
+  {
+   "name": "Luleå",
+   "country": "SE",
+   "lat": 65.58415,
+   "lon": 22.15465,
+   "alt": 17,
+   "geonameId": 604490,
+   "stationId": "SWE00140554",
+   "note": "règle aéroport-d'abord : LULEA FLYGPLATS (aéroport, 4.8 km, 30 années complètes) est la référence devant LULEA-BERGNASET (SWE00140560, 2.1 km), plus proche mais non essayée"
+  },
+  {
+   "name": "Malmö",
+   "country": "SE",
+   "lat": 55.60587,
+   "lon": 13.00073,
+   "alt": 12,
+   "geonameId": 2692969,
+   "stationId": "SWE00137534"
+  },
+  {
+   "name": "Göteborg",
+   "country": "SE",
+   "lat": 57.70716,
+   "lon": 11.96679,
+   "alt": 10,
+   "geonameId": 2711537,
+   "stationId": "SWE00138198"
+  },
+  {
+   "name": "Uppsala",
+   "country": "SE",
+   "lat": 59.85882,
+   "lon": 17.63889,
+   "alt": 20,
+   "geonameId": 2666199,
+   "stationId": "SWE00139148"
+  },
+  {
+   "name": "Umeå",
+   "country": "SE",
+   "lat": 63.82842,
+   "lon": 20.25972,
+   "alt": 24,
+   "geonameId": 602150,
+   "stationId": "SWE00140174"
+  },
+  {
+   "name": "Kiruna",
+   "country": "SE",
+   "lat": 67.85572,
+   "lon": 20.22513,
+   "alt": 579,
+   "geonameId": 605155,
+   "stationId": "SWE00140904"
+  },
+  {
+   "name": "Linköping",
+   "country": "SE",
+   "lat": 58.41086,
+   "lon": 15.62157,
+   "alt": 58,
+   "geonameId": 2694762,
+   "stationId": "SW000008525"
+  },
+  {
+   "name": "Örebro",
+   "country": "SE",
+   "lat": 59.27412,
+   "lon": 15.2066,
+   "alt": 35,
+   "geonameId": 2686657,
+   "stationId": "SWE00138816"
+  },
+  {
+   "name": "Karlstad",
+   "country": "SE",
+   "lat": 59.3793,
+   "lon": 13.50357,
+   "alt": 58,
+   "geonameId": 2701680,
+   "stationId": "SWE00136141"
+  },
+  {
+   "name": "Sundsvall",
+   "country": "SE",
+   "lat": 62.39129,
+   "lon": 17.3063,
+   "alt": 26,
+   "geonameId": 2670781,
+   "stationId": "SWE00115961",
+   "note": "SUNDSVALL-RASTA_V (SWE00136663, 4.9 km) n'a que 18 années complètes 1991-2020"
+  },
+  {
+   "name": "Visby",
+   "country": "SE",
+   "lat": 57.64089,
+   "lon": 18.29602,
+   "alt": 22,
+   "geonameId": 2662689,
+   "stationId": "SW000002590"
+  },
+  {
+   "name": "Östersund",
+   "country": "SE",
+   "lat": 63.1792,
+   "lon": 14.63566,
+   "alt": 328,
+   "geonameId": 2685750,
+   "stationId": "SWE00140002",
+   "note": "OESTERSUND-FROESOEN (SWE00100026, 7.7 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Oslo",
+   "country": "NO",
+   "lat": 59.91273,
+   "lon": 10.74609,
+   "alt": 26,
+   "geonameId": 3143244,
+   "stationId": "NOM00001492"
+  },
+  {
+   "name": "Tromso",
+   "country": "NO",
+   "lat": 69.6489,
+   "lon": 18.95508,
+   "alt": 100,
+   "geonameId": 3133895,
+   "stationId": "NO000001026"
+  },
+  {
+   "name": "Bergen",
+   "country": "NO",
+   "lat": 60.39299,
+   "lon": 5.32415,
+   "alt": 20,
+   "geonameId": 3161732,
+   "stationId": "NO000050540"
+  },
+  {
+   "name": "Trondheim",
+   "country": "NO",
+   "lat": 63.43049,
+   "lon": 10.39506,
+   "alt": 18,
+   "geonameId": 3133880,
+   "stationId": "NOE00111040"
+  },
+  {
+   "name": "Stavanger",
+   "country": "NO",
+   "lat": 58.97005,
+   "lon": 5.73332,
+   "alt": 15,
+   "geonameId": 3137115,
+   "stationId": "NOE00109680",
+   "note": "règle aéroport-d'abord : SOLA (station synoptique OMM, 11 km, 30 années complètes) est la référence devant STAVANGER - VALAND (NOE00110590, 1.5 km), plus proche mais non essayée"
+  },
+  {
+   "name": "Bodø",
+   "country": "NO",
+   "lat": 67.28267,
+   "lon": 14.37513,
+   "alt": 13,
+   "geonameId": 3160881,
+   "stationId": "NOE00105467"
+  },
+  {
+   "name": "Kristiansand",
+   "country": "NO",
+   "lat": 58.14671,
+   "lon": 7.9956,
+   "alt": 12,
+   "geonameId": 3149318,
+   "stationId": "NOE00110447"
+  },
+  {
+   "name": "Lillehammer",
+   "country": "NO",
+   "lat": 61.11514,
+   "lon": 10.46628,
+   "alt": 210,
+   "geonameId": 3147474,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Helsinki",
+   "country": "FI",
+   "lat": 60.16952,
+   "lon": 24.93545,
+   "alt": 26,
+   "geonameId": 658225,
+   "stationId": "FI000000304",
+   "note": "HELSINKI-MALMIN LENTOASEMA (FIE00142241, 11.2 km) n'a que 10 années complètes 1991-2020 ; HELSINKI ILMALA (FIE00142101, 3.5 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Rovaniemi",
+   "country": "FI",
+   "lat": 66.49897,
+   "lon": 25.68867,
+   "alt": 90,
+   "geonameId": 638936,
+   "stationId": "FIE00146241"
+  },
+  {
+   "name": "Oulu",
+   "country": "FI",
+   "lat": 65.01236,
+   "lon": 25.46816,
+   "alt": 15,
+   "geonameId": 643492,
+   "stationId": "FIE00145622",
+   "note": "règle aéroport-d'abord : OULUNSALO OULUN LENTOASEMA (aéroport, 10.9 km, 21 années complètes) est la référence devant OULU VIHREASAARI (FIE00145661, 3.4 km), plus proche mais non essayée"
+  },
+  {
+   "name": "Tampere",
+   "country": "FI",
+   "lat": 61.49911,
+   "lon": 23.78712,
+   "alt": 114,
+   "geonameId": 634963,
+   "stationId": "FIE00143575"
+  },
+  {
+   "name": "Turku",
+   "country": "FI",
+   "lat": 60.45148,
+   "lon": 22.26869,
+   "alt": 22,
+   "geonameId": 633679,
+   "stationId": "FIE00142511"
+  },
+  {
+   "name": "Jyväskylä",
+   "country": "FI",
+   "lat": 62.24147,
+   "lon": 25.72088,
+   "alt": 109,
+   "geonameId": 655194,
+   "stationId": "FI000002401"
+  },
+  {
+   "name": "Kuopio",
+   "country": "FI",
+   "lat": 62.89238,
+   "lon": 27.67703,
+   "alt": 90,
+   "geonameId": 650224,
+   "stationId": "FIE00144702"
+  },
+  {
+   "name": "Lahti",
+   "country": "FI",
+   "lat": 60.98267,
+   "lon": 25.66151,
+   "alt": 105,
+   "geonameId": 649360,
+   "stationId": "FIE00142861"
+  },
+  {
+   "name": "Joensuu",
+   "country": "FI",
+   "lat": 62.60118,
+   "lon": 29.76316,
+   "alt": 72,
+   "geonameId": 655808,
+   "stationId": "FIE00144877",
+   "note": "règle aéroport-d'abord : LIPERI JOENSUUN LENTOASEMA (aéroport, 10 km, 30 années complètes) est la référence devant LIPERI TUISKAVANLUOTO (FIE00144951, 7.8 km), plus proche mais non essayée"
+  },
+  {
+   "name": "Vaasa",
+   "country": "FI",
+   "lat": 63.096,
+   "lon": 21.61577,
+   "alt": 7,
+   "geonameId": 632978,
+   "stationId": "FIE00144296",
+   "note": "VAASA VAASAN LENTOASEMA (FIE00144212, 9.8 km) n'a que 16 années complètes 1991-2020"
+  },
+  {
+   "name": "Lappeenranta",
+   "country": "FI",
+   "lat": 61.05871,
+   "lon": 28.18871,
+   "alt": 104,
+   "geonameId": 648900,
+   "stationId": "FIE00143231",
+   "note": "règle aéroport-d'abord : LAPPEENRANTA LENTOASEMA (aéroport, 2.5 km, 28 années complètes) est la référence devant LAPPEENRANTA LEPOLA (FIE00143276, 1.3 km), plus proche mais non essayée"
+  },
+  {
+   "name": "Reykjavik",
+   "country": "IS",
+   "lat": 64.13548,
+   "lon": -21.89541,
+   "alt": 37,
+   "geonameId": 3413829,
+   "stationId": "IC000004030"
+  },
+  {
+   "name": "Dublin",
+   "country": "IE",
+   "lat": 53.33306,
+   "lon": -6.24889,
+   "alt": 17,
+   "geonameId": 2964574,
+   "stationId": "EI000003969"
+  },
+  {
+   "name": "Cork",
+   "country": "IE",
+   "lat": 51.89797,
+   "lon": -8.47061,
+   "alt": 10,
+   "geonameId": 2965140,
+   "stationId": "EIM00003955",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 21 années, TMIN 210 j/an, TMAX 282 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Galway",
+   "country": "IE",
+   "lat": 53.27245,
+   "lon": -9.05095,
+   "alt": 10,
+   "geonameId": 2964180,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Limerick",
+   "country": "IE",
+   "lat": 52.66472,
+   "lon": -8.62306,
+   "alt": 7,
+   "geonameId": 2962943,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (SHANNON (EIM00003962, 20.8 km) : 0 a / synoptique 15 a)"
+  },
+  {
+   "name": "Tallinn",
+   "country": "EE",
+   "lat": 59.43696,
+   "lon": 24.75353,
+   "alt": 12,
+   "geonameId": 588409,
+   "stationId": "ENE00175051",
+   "note": "TALLINN (EN000026038, 11.4 km) n'a que 1 années complètes 1991-2020"
+  },
+  {
+   "name": "Riga",
+   "country": "LV",
+   "lat": 56.946,
+   "lon": 24.10589,
+   "alt": 6,
+   "geonameId": 456172,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Vilnius",
+   "country": "LT",
+   "lat": 54.68916,
+   "lon": 25.2798,
+   "alt": 98,
+   "geonameId": 593116,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (VILNIUS (LH000026730, 13.1 km) : 19 a / synoptique 19 a)"
+  },
+  {
+   "name": "Minsk",
+   "country": "BY",
+   "lat": 53.90019,
+   "lon": 27.56653,
+   "alt": 222,
+   "geonameId": 625144,
+   "stationId": "BOM00026850",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 23 années, TMIN 312 j/an, TMAX 325 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Kiev",
+   "country": "UA",
+   "lat": 50.45466,
+   "lon": 30.5238,
+   "alt": 187,
+   "geonameId": 703448,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (KIEV (UPM00033345, 6.1 km) : 14 a / synoptique 16 a)"
+  },
+  {
+   "name": "Kharkiv",
+   "country": "UA",
+   "lat": 49.98177,
+   "lon": 36.25475,
+   "alt": 128,
+   "geonameId": 706483,
+   "stationId": "UPM00034300",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 20 années, TMIN 324 j/an, TMAX 332 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Odessa",
+   "country": "UA",
+   "lat": 46.48572,
+   "lon": 30.74383,
+   "alt": 34,
+   "geonameId": 698740,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (ODESA (UPM00033837, 8.7 km) : 13 a / synoptique 14 a)"
+  },
+  {
+   "name": "Lviv",
+   "country": "UA",
+   "lat": 49.83826,
+   "lon": 24.02324,
+   "alt": 284,
+   "geonameId": 702550,
+   "stationId": "UPM00033393",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 26 années, TMIN 298 j/an, TMAX 313 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Dnipro",
+   "country": "UA",
+   "lat": 48.46664,
+   "lon": 35.04066,
+   "alt": 61,
+   "geonameId": 709930,
+   "stationId": "UPM00034504",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 24 années, TMIN 287 j/an, TMAX 322 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Chișinău",
+   "country": "MD",
+   "lat": 47.00902,
+   "lon": 28.85938,
+   "alt": 24,
+   "geonameId": 618426,
+   "stationId": "MD000033815",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 30 années, TMIN 304 j/an, TMAX 334 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Moscou",
+   "country": "RU",
+   "lat": 55.75204,
+   "lon": 37.61781,
+   "alt": 155,
+   "geonameId": 524901,
+   "stationId": "RSM00027612"
+  },
+  {
+   "name": "Saint-Pétersbourg",
+   "country": "RU",
+   "lat": 59.93863,
+   "lon": 30.31413,
+   "alt": 11,
+   "geonameId": 498817,
+   "stationId": "RSM00026063"
+  },
+  {
+   "name": "Kazan",
+   "country": "RU",
+   "lat": 55.78874,
+   "lon": 49.12214,
+   "alt": 61,
+   "geonameId": 551487,
+   "stationId": "RSM00027595"
+  },
+  {
+   "name": "Iekaterinbourg",
+   "country": "RU",
+   "lat": 56.85733,
+   "lon": 60.61529,
+   "alt": 278,
+   "geonameId": 1486209,
+   "stationId": "RSM00028440",
+   "note": "géolocalisée à la main : « Iekaterinbourg » absent des noms alternatifs GeoNames (Ekaterinbourg, Yekaterinburg), GeoNames 1486209"
+  },
+  {
+   "name": "Novossibirsk",
+   "country": "RU",
+   "lat": 55.02259,
+   "lon": 82.93175,
+   "alt": 113,
+   "geonameId": 1496747,
+   "stationId": "RSM00029638"
+  },
+  {
+   "name": "Irkoutsk",
+   "country": "RU",
+   "lat": 52.29566,
+   "lon": 104.29076,
+   "alt": 415,
+   "geonameId": 2023469,
+   "stationId": "RSM00030710"
+  },
+  {
+   "name": "Vladivostok",
+   "country": "RU",
+   "lat": 43.10562,
+   "lon": 131.87353,
+   "alt": 40,
+   "geonameId": 2013348,
+   "stationId": "RSM00031960"
+  },
+  {
+   "name": "Krasnodar",
+   "country": "RU",
+   "lat": 45.04534,
+   "lon": 38.98178,
+   "alt": 36,
+   "geonameId": 542420,
+   "stationId": "RSM00034927"
+  },
+  {
+   "name": "Iakoutsk",
+   "country": "RU",
+   "lat": 62.03114,
+   "lon": 129.72288,
+   "alt": 126,
+   "geonameId": 2013159,
+   "stationId": "RSM00024959"
+  },
+  {
+   "name": "Norilsk",
+   "country": "RU",
+   "lat": 69.3535,
+   "lon": 88.2027,
+   "alt": 76,
+   "geonameId": 1497337,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Mourmansk",
+   "country": "RU",
+   "lat": 68.96778,
+   "lon": 33.09922,
+   "alt": 75,
+   "geonameId": 524305,
+   "stationId": "RSM00022113"
+  },
+  {
+   "name": "Tchita",
+   "country": "RU",
+   "lat": 52.04311,
+   "lon": 113.49171,
+   "alt": 690,
+   "geonameId": 2025339,
+   "stationId": "RSM00030758"
+  },
+  {
+   "name": "Nijni Novgorod",
+   "country": "RU",
+   "lat": 56.32867,
+   "lon": 44.00205,
+   "alt": 141,
+   "geonameId": 520555,
+   "stationId": "RSM00027459"
+  },
+  {
+   "name": "Samara",
+   "country": "RU",
+   "lat": 53.20767,
+   "lon": 50.13553,
+   "alt": 107,
+   "geonameId": 499099,
+   "stationId": "RSM00028900"
+  },
+  {
+   "name": "Rostov-sur-le-Don",
+   "country": "RU",
+   "lat": 47.21997,
+   "lon": 39.70769,
+   "alt": 54,
+   "geonameId": 501175,
+   "stationId": "RSM00034730"
+  },
+  {
+   "name": "Oufa",
+   "country": "RU",
+   "lat": 54.74306,
+   "lon": 55.96779,
+   "alt": 158,
+   "geonameId": 479561,
+   "stationId": "RSM00028722"
+  },
+  {
+   "name": "Perm",
+   "country": "RU",
+   "lat": 58.01046,
+   "lon": 56.25017,
+   "alt": 149,
+   "geonameId": 511196,
+   "stationId": "RSM00028224"
+  },
+  {
+   "name": "Volgograd",
+   "country": "RU",
+   "lat": 48.71378,
+   "lon": 44.4976,
+   "alt": 42,
+   "geonameId": 472757,
+   "stationId": "RS000034561"
+  },
+  {
+   "name": "Voronej",
+   "country": "RU",
+   "lat": 51.66833,
+   "lon": 39.19204,
+   "alt": 148,
+   "geonameId": 472045,
+   "stationId": "RSM00034123"
+  },
+  {
+   "name": "Krasnoïarsk",
+   "country": "RU",
+   "lat": 56.03742,
+   "lon": 92.93136,
+   "alt": 182,
+   "geonameId": 1502026,
+   "stationId": "RSM00029570"
+  },
+  {
+   "name": "Omsk",
+   "country": "RU",
+   "lat": 54.99244,
+   "lon": 73.36859,
+   "alt": 90,
+   "geonameId": 1496153,
+   "stationId": "RSM00028698"
+  },
+  {
+   "name": "Tcheliabinsk",
+   "country": "RU",
+   "lat": 55.1611,
+   "lon": 61.42877,
+   "alt": 232,
+   "geonameId": 1508291,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Sotchi",
+   "country": "RU",
+   "lat": 43.59699,
+   "lon": 39.72477,
+   "alt": 28,
+   "geonameId": 491422,
+   "stationId": "RSM00037099"
+  },
+  {
+   "name": "Kaliningrad",
+   "country": "RU",
+   "lat": 54.70639,
+   "lon": 20.51102,
+   "alt": 2,
+   "geonameId": 554234,
+   "stationId": "RSM00026702"
+  },
+  {
+   "name": "Arkhangelsk",
+   "country": "RU",
+   "lat": 64.5461,
+   "lon": 40.55183,
+   "alt": 11,
+   "geonameId": 581049,
+   "stationId": "RSM00022550"
+  },
+  {
+   "name": "Ioujno-Sakhalinsk",
+   "country": "RU",
+   "lat": 46.9543,
+   "lon": 142.73559,
+   "alt": 48,
+   "geonameId": 2119441,
+   "stationId": "RSM00032150"
+  },
+  {
+   "name": "Petropavlovsk-Kamtchatski",
+   "country": "RU",
+   "lat": 53.06393,
+   "lon": 158.62751,
+   "alt": 166,
+   "geonameId": 2122104,
+   "stationId": "RSM00032583"
+  },
+  {
+   "name": "Astrakhan",
+   "country": "RU",
+   "lat": 46.34968,
+   "lon": 48.04076,
+   "alt": -12,
+   "geonameId": 580497,
+   "stationId": "RSM00034880"
+  },
+  {
+   "name": "Tbilissi",
+   "country": "GE",
+   "lat": 41.69143,
+   "lon": 44.83412,
+   "alt": 433,
+   "geonameId": 611717,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (TBILISI (GG000037545, 9.7 km) : 2 a / synoptique 6 a)"
+  },
+  {
+   "name": "Erevan",
+   "country": "AM",
+   "lat": 40.17765,
+   "lon": 44.5126,
+   "alt": 1002,
+   "geonameId": 616052,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Bakou",
+   "country": "AZ",
+   "lat": 40.37767,
+   "lon": 49.89201,
+   "alt": -23,
+   "geonameId": 587084,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Almaty",
+   "country": "KZ",
+   "lat": 43.25249,
+   "lon": 76.9115,
+   "alt": 783,
+   "geonameId": 1526384,
+   "stationId": "KZ000036870",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 24 années, TMIN 325 j/an, TMAX 360 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Astana",
+   "country": "KZ",
+   "lat": 51.1801,
+   "lon": 71.44598,
+   "alt": 358,
+   "geonameId": 1526273,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (ASTANA (KZ000035188, 7.6 km) : 15 a / synoptique 15 a)"
+  },
+  {
+   "name": "Chimkent",
+   "country": "KZ",
+   "lat": 42.30988,
+   "lon": 69.60042,
+   "alt": 520,
+   "geonameId": 1518980,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (SHYMKENT (KZ000038328, 8.2 km) : 0 a / synoptique 3 a)"
+  },
+  {
+   "name": "Tachkent",
+   "country": "UZ",
+   "lat": 41.26465,
+   "lon": 69.21627,
+   "alt": 424,
+   "geonameId": 1512569,
+   "stationId": "UZM00038457"
+  },
+  {
+   "name": "Bichkek",
+   "country": "KG",
+   "lat": 42.87,
+   "lon": 74.59,
+   "alt": 767,
+   "geonameId": 1528675,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (BISHKEK (KG000038353, 4.5 km) : 5 a / synoptique 11 a)"
+  },
+  {
+   "name": "Douchanbé",
+   "country": "TJ",
+   "lat": 38.53575,
+   "lon": 68.77905,
+   "alt": 767,
+   "geonameId": 1221874,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (DUSHANBE (TI000038836, 2.4 km) : 5 a / synoptique 18 a)"
+  },
+  {
+   "name": "Achgabat",
+   "country": "TM",
+   "lat": 37.95,
+   "lon": 58.38333,
+   "alt": 219,
+   "geonameId": 162183,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (ASHGABAT (TX000038880, 4.8 km) : 8 a / synoptique 16 a)"
+  },
+  {
+   "name": "Istanbul",
+   "country": "TR",
+   "lat": 41.01384,
+   "lon": 28.94966,
+   "alt": 39,
+   "geonameId": 745044,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Ankara",
+   "country": "TR",
+   "lat": 39.91987,
+   "lon": 32.85427,
+   "alt": 874,
+   "geonameId": 323786,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Izmir",
+   "country": "TR",
+   "lat": 38.41273,
+   "lon": 27.13838,
+   "alt": 122,
+   "geonameId": 311046,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (IZMIR/GUZELYALI (TUM00017220, 3.4 km) : 0 a / synoptique 7 a)"
+  },
+  {
+   "name": "Erzurum",
+   "country": "TR",
+   "lat": 39.90861,
+   "lon": 41.27694,
+   "alt": 1914,
+   "geonameId": 315368,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (ERZURUM (TUM00017096, 10.6 km) : 0 a / synoptique 18 a)"
+  },
+  {
+   "name": "Kahramanmaraş",
+   "country": "TR",
+   "lat": 37.5847,
+   "lon": 36.92641,
+   "alt": 564,
+   "geonameId": 310859,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (KAHRAMANMARAS (TUM00017255, 1.8 km) : 0 a / synoptique 3 a)"
+  },
+  {
+   "name": "Şanlıurfa",
+   "country": "TR",
+   "lat": 37.16708,
+   "lon": 38.79392,
+   "alt": 528,
+   "geonameId": 298333,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (SANLIURFA (TUM00017270, 9.4 km) : 0 a / synoptique 12 a)"
+  },
+  {
+   "name": "Antalya",
+   "country": "TR",
+   "lat": 36.90812,
+   "lon": 30.69556,
+   "alt": 61,
+   "geonameId": 323777,
+   "stationId": "TUM00017300",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 24 années, TMIN 242 j/an, TMAX 302 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Çanakkale",
+   "country": "TR",
+   "lat": 40.15552,
+   "lon": 26.41271,
+   "alt": 12,
+   "geonameId": 749780,
+   "stationId": "TUM00017112",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 20 années, TMIN 288 j/an, TMAX 328 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Adana",
+   "country": "TR",
+   "lat": 36.98615,
+   "lon": 35.32531,
+   "alt": 30,
+   "geonameId": 325363,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (INCIRLIK (TUW00033308, 9.7 km) : 0 a / synoptique 0 a)"
+  },
+  {
+   "name": "Samsun",
+   "country": "TR",
+   "lat": 41.27976,
+   "lon": 36.3361,
+   "alt": 64,
+   "geonameId": 740264,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (SAMSUN (TUM00017030, 3 km) : 0 a / synoptique 12 a)"
+  },
+  {
+   "name": "Bursa",
+   "country": "TR",
+   "lat": 40.19559,
+   "lon": 29.06013,
+   "alt": 155,
+   "geonameId": 750269,
+   "stationId": "TUM00017116",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 272 j/an, TMAX 320 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Gaziantep",
+   "country": "TR",
+   "lat": 37.05944,
+   "lon": 37.3825,
+   "alt": 842,
+   "geonameId": 314830,
+   "stationId": "TUM00017260",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 27 années, TMIN 271 j/an, TMAX 306 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Diyarbakır",
+   "country": "TR",
+   "lat": 37.91363,
+   "lon": 40.21721,
+   "alt": 674,
+   "geonameId": 316541,
+   "stationId": "TUM00017280",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 23 années, TMIN 267 j/an, TMAX 304 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Konya",
+   "country": "TR",
+   "lat": 37.87135,
+   "lon": 32.48464,
+   "alt": 1030,
+   "geonameId": 306571,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (KONYA (TUM00017244, 13.8 km) : 0 a / synoptique 15 a)"
+  },
+  {
+   "name": "Trabzon",
+   "country": "TR",
+   "lat": 41.005,
+   "lon": 39.72694,
+   "alt": 39,
+   "geonameId": 738648,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Kayseri",
+   "country": "TR",
+   "lat": 38.73222,
+   "lon": 35.48528,
+   "alt": 1054,
+   "geonameId": 308464,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Van",
+   "country": "TR",
+   "lat": 38.49457,
+   "lon": 43.38323,
+   "alt": 1708,
+   "geonameId": 298117,
+   "stationId": "TU000017170",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 23 années, TMIN 318 j/an, TMAX 334 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Nicosie",
+   "country": "CY",
+   "lat": 35.17284,
+   "lon": 33.35397,
+   "alt": 155,
+   "geonameId": 146268,
+   "stationId": "CYE00115565"
+  },
+  {
+   "name": "La Valette",
+   "country": "MT",
+   "lat": 35.89968,
+   "lon": 14.5148,
+   "alt": 44,
+   "geonameId": 2562305,
+   "stationId": "MT000016597",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 26 années, TMIN 218 j/an, TMAX 304 j/an en moyenne (gelées non mesurées)"
+  },
+  {
+   "name": "Luxembourg",
+   "country": "LU",
+   "lat": 49.60982,
+   "lon": 6.13268,
+   "alt": 259,
+   "geonameId": 2960316,
+   "stationId": "LU000006590"
+  },
+  {
+   "name": "Vaduz",
+   "country": "LI",
+   "lat": 47.14151,
+   "lon": 9.52154,
+   "alt": 465,
+   "geonameId": 3042030,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Monaco",
+   "country": "MC",
+   "lat": 43.73718,
+   "lon": 7.42145,
+   "alt": 50,
+   "geonameId": 2993458,
+   "stationId": "FRE00104120",
+   "note": "COTE D AZUR (FRM00007690, 18.7 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Saint-Marin",
+   "country": "SM",
+   "lat": 43.93667,
+   "lon": 12.44639,
+   "alt": 683,
+   "geonameId": 3168070,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Andorre-la-Vieille",
+   "country": "AD",
+   "lat": 42.50779,
+   "lon": 1.52109,
+   "alt": 1037,
+   "geonameId": 3041563,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Tórshavn",
+   "country": "FO",
+   "lat": 62.00973,
+   "lon": -6.77164,
+   "alt": 1,
+   "geonameId": 2611396,
+   "stationId": "DAM00006011",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 30 années, TMIN 305 j/an, TMAX 331 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Saint-Hélier",
+   "country": "JE",
+   "lat": 49.18804,
+   "lon": -2.10491,
+   "alt": 11,
+   "geonameId": 3042091,
+   "stationId": "UKE00105880"
+  },
+  {
+   "name": "Douglas (Man)",
+   "country": "IM",
+   "lat": 54.15,
+   "lon": -4.48333,
+   "alt": 31,
+   "geonameId": 3042237,
+   "stationId": "UKE00108854"
   }
  ]
 }

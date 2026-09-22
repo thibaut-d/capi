@@ -3205,3 +3205,85 @@ les seuils) ; aucune colonne de gel touchée. Marges : Saint-Denis, Alger, Windh
 | Kimberley | ZA | KIMBERLEY (SF000068438, 1196 m, 8 km, 27 a) | 319 / 352 | **2631** | 2640 | E1 × H1 | 17 (janv.) | 1 | CSV | 2640 / 17.3 / 1.4 | Subtropical humide et méditerranéen intérieur |
 | Le Cap | ZA | CAPE TOWN INTL (SFM00068816, 46 m, 17 km, 25 a) | 260 / 336 | **1959** | 1960 | E2 × H0 | 16.3 (janv.) | 6.7 | — | 2114 / 16.6 / 7.4 | Méditerranéen littoral ⚠ (hors rayon) |
 | Pretoria | ZA | PRETORIA/IRENE (SFM00068263, 1500 m, 19 km, 20 a) | 340 / 351 | **2167** | 2196 | E1 × H1 | 16.2 (janv.) | 4.8 | CSV | 2519 / 18 / 4.6 | Subtropical humide et méditerranéen intérieur (hors rayon) |
+
+#### Lot 2 — Europe hors FR/DE/UK, Russie, Caucase, Asie centrale : 138 → 169 villes couvertes sur 272 (2026-09-22)
+
+53 codes rejoués, 0 téléchargement, 0 échec. **31 villes** passent en synoptique : Turquie 0 → 6 (Antalya,
+Çanakkale, Bursa, Gaziantep, Diyarbakır, Van), Italie 1 → 6 (Rome — Ciampino, 13 km —, Cagliari, Vérone, Messine,
+Reggio de Calabre), Tchéquie 1 → 4 (Prague — Libuš —, Brno, Ostrava), Ukraine 0 → 3 (Kharkiv, Lviv, Dnipro), Pologne
+1 → 3 (Poznań, Białystok), Grèce 0 → 2 (Athènes — Hellinikon —, Héraklion), Miskolc, Funchal, Bruxelles (Uccle),
+Aalborg, Cork, Almaty, Minsk, Chișinău, La Valette (Luqa), Tórshavn. 103 villes restent sans station : 68 sans
+candidate à l'inventaire (Milan, Turin, Palerme, Bologne, Venise, Florence, Bratislava, Copenhague, Riga, Erevan,
+Bakou, Istanbul, Ankara…), 35 trop clairsemées — Varsovie 17, Cracovie 17, Wrocław 19, Vilnius 19, Kiev 16, Odessa
+14, Astana 15, Douchanbé 18, Achgabat 16, Erzurum 18, Konya 15, Catane 15, Las Palmas 15, Évora 18, Naples
+(Grazzanise 17, à 28 km), Izmir 7, Sofia 0, Tbilissi 6 (**5 villes à 18-19 années**). Séries 20-30 années comptées
+(médiane 24), distance médiane 6 km, 2 hors rayon (Ostrava 20, Dnipro 16). TMIN 210-340 j/an, TMAX 264-360. Pluie
+GHCN complète : Cagliari, Vérone, Athènes, Héraklion, La Valette ; 22 lisent le CSV ; Rome, Bruxelles, Prague, Cork
+n'ont pas de pluie du tout.
+
+**Zones** : **6 changées**, dont 5 libellés anciens harmonisés vers le placement documenté, confirmé sur mesure —
+Rome (« Méditerranéen nord » → 2 : Ciampino E1 × H1, 2 224 GDD contre 2 370), Athènes (→ 1 : Hellinikon E1 × H0,
+2 832 contre 3 034), Bruxelles (« Océanique doux » → 5 : Uccle E3 × H1, 1 045), La Valette (« hors périmètre » → 1 :
+Luqa E1 × H0, 2 682), **Prague** (« Tempéré continental » → 4, placement documenté ⚠ ; Libuš, 302 m en banlieue sud,
+mesure E3 × H1 à 1 049 GDD et Tn juillet 13,8 contre 1 455 et 16,6 sur la page — centre, îlot de chaleur — : la
+règle dirait 5) — et **une sur mesure : Brno 4 → 5** (Tuřany, 8 km : 1 159 GDD, E3 ; la page disait 1 268).
+**Antalya** : Tn janvier 5,0 arrondie mais **5,035 non arrondie** (449 jours de TMIN, 24 années) → H0 par la règle
+d'égalité étendue à Tn (la valeur du pipeline tranche) : zone 1 gardée, la page disait 5,9. Placements gardés (⚠) :
+Reggio de Calabre et Messine (E1 × H0 inchangé, la règle dirait 12 avec Tn août 24,6). 23 confirmées : Cagliari,
+Héraklion, Antalya 1 ; Vérone, Çanakkale, Bursa, Gaziantep, Diyarbakır 2 ; Funchal 14 ; Poznań, Ostrava, Aalborg 5 ;
+Białystok, Minsk, Lviv 8 ; Miskolc, Chișinău 4 ; Kharkiv, Dnipro, Almaty, Van 7 ; Cork, Tórshavn 9. Règle
+d'égalité (487 villes) : aucun nouveau cas. Écarts notables : Prague −406 GDD, Athènes −202, Reggio de Calabre
++175 et Tn +2,4 (station de Messine, de l'autre côté du détroit), Funchal −153, Rome −146, Héraklion −134 et Tn
+juillet 22,5 contre 25,1 (page douteuse), La Valette −128, Gaziantep +123 (Oğuzeli, 15 km), Brno −109, Ostrava
+−107 (hors rayon), Van −101.
+
+**CSV** : **18 lignes, 234 cellules** (`tmp/syn-lot2-csv-changes.md`) ; 13 non mises à jour (2 hors rayon, 11
+sous les seuils) ; aucune colonne de gel touchée. Marges : Rome, Reggio de Calabre, Prague, Brno, Héraklion,
+Antalya, Gaziantep. `climate-zones.md` : Rome (2), Athènes (1), Bruxelles (5) « confirmés », Prague (4) « placement
+gardé ».
+
+**Bilan de la voie synoptique : 323 → 487 villes couvertes sur 928** (+164 : lot 3 Asie +76, lot 1 Amériques /
+Océanie +33, lot 4 Afrique +24, lot 2 Europe +31), 0 téléchargement (les candidates étaient en cache), 0 échec ;
+107 lignes du CSV mises à jour (1 271 cellules, jamais une colonne de gel), **12 zones changées** (7 libellés anciens
+ou placements documentés appliqués : Naha, Durban, Rome, Athènes, Bruxelles, La Valette, Prague ; 5 sur mesure :
+Ubon Ratchathani, Khon Kaen, Tabriz, Saint-Denis, Brno), placements gardés et annotés : Bangalore, Dehradun,
+Córdoba, Lima, Arequipa, Alger, Windhoek, Le Cap, Kairouan, Durban, Prague, Reggio de Calabre, Messine, Antalya
+(règle d'égalité). Pluie GHCN complète pour 13 villes synoptiques sur 164. **441 villes sans station** : 224 sans
+candidate à l'inventaire, 217 à candidates trop clairsemées dont **33 à 18-19 années comptées** (liste dans
+`chantier5-synoptic-report.md`) ; par pays : Inde 24, Brésil 23, Italie 22, Mexique 14, Turquie 11, Chine 10,
+Pakistan 10, Nouvelle-Zélande 10, Nigeria 8, Pologne 8, Corée 7, Indonésie 7… Ces 441 villes relèvent d'ERA5-Land
+(compte CDS = propriétaire) ou des services nationaux ; liste = `missing: true` dans `climate-normals-ghcn.json`.
+
+| Ville | Pays | Station GHCN (ID, alt., distance, années comptées) | TMIN / TMAX (j/an) | GDD quotidien (TAVG) | GDD mensuel | Cases | Tn mois chaud | Tn mois froid | Pluie | CSV avant (GDD / Tn chaud / Tn froid) | Zone |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bruxelles | BE | UCCLE (BE000006447, 104 m, 6 km, 27 a) | 290 / 328 | **1114** | 1045 | E3 × H1 | 14.1 (juil.) | 1.1 | — | 1060 / 14.1 / 1.4 | Océanique doux → **Océanique frais** |
+| Minsk | BY | MINSK (BOM00026850, 222 m, 4 km, 23 a) | 312 / 325 | **1003** | 938 | E3 × H2 | 14.3 (juil.) | -6.6 | CSV | 936 / 14.4 / -6.3 | Nordique et continental frais |
+| Brno | CZ | TURANY (EZM00011723, 237.1 m, 8 km, 21 a) | 238 / 297 | **1253** | 1161 | E3 × H1 | 14.1 (juil.) | -3.9 | CSV | 1268 / 14.9 / -3.5 | Tempéré de plaine → **Océanique frais** |
+| Ostrava | CZ | MOSNOV (EZM00011782, 257.3 m, 20 km, 21 a) | 233 / 287 | **1090** | 997 | E3 × H1 | 12.9 (juil.) | -4.3 | CSV | 1104 / 13.9 / -3.7 | Océanique frais (hors rayon) |
+| Prague | CZ | PRAHA-LIBUS (EZM00011520, 303.7 m, 10 km, 23 a) | 266 / 330 | **1150** | 1051 | E3 × H1 | 13.8 (juil.) | -3.2 | — | 1455 / 16.6 / -0.5 | Tempéré continental → **Tempéré de plaine** ⚠ |
+| Aalborg | DK | FLYVESTATION AALBORG (DAM00006030, 3 m, 7 km, 28 a) | 212 / 264 | **788** | 729 | E3 × H1 | 12.4 (juil.) | -1.6 | CSV | 726 / 13.2 / -1.1 | Océanique frais |
+| Tórshavn | FO | TORSHAVN (DAM00006011, 54 m, 1 km, 30 a) | 305 / 331 | **102** | 58 | E4 × H1 | 9.4 (août) | 1.6 | CSV | 62 / 9.3 / 1.6 | Subarctique et subpolaire |
+| Athènes | GR | HELLINIKON (GR000016716, 10 m, 10 km, 24 a) | 340 / 341 | **2827** | 2827 | E1 × H0 | 23.6 (août) | 6.9 | 368 mm | 3034 / 23 / 7.1 | Méditerranéen nord → **Méditerranéen littoral** |
+| Héraklion | GR | HERAKLION (GR000016754, 39 m, 4 km, 26 a) | 284 / 303 | **2637** | 2636 | E1 × H0 | 22.5 (août) | 8.5 | 469 mm | 2767 / 25.1 / 10.5 | Méditerranéen littoral |
+| Miskolc | HU | MISKOLC (HUM00012772, 236 m, 2 km, 27 a) | 272 / 334 | **1503** | 1431 | E2 × H1 | 16.1 (juil.) | -3.9 | CSV | 1433 / 16 / -3.9 | Tempéré de plaine |
+| Cork | IE | CORK (EIM00003955, 153 m, 6 km, 21 a) | 210 / 282 | **581** | 538 | E4 × H1 | 11.4 (juil.) | 3 | — | 579 / 11.7 / 3.2 | Subarctique et subpolaire |
+| Cagliari | IT | CAGLIARI (IT000016560, 21 m, 6 km, 24 a) | 329 / 315 | **2416** | 2416 | E1 × H0 | 20.4 (août) | 5.2 | 422 mm | 2446 / 19.9 / 5.1 | Méditerranéen littoral |
+| Messine | IT | MESSINA (ITM00016420, 51 m, 1 km, 21 a) | 238 / 317 | **2729** | 2764 | E1 × H0 | 24.6 (août) | 9.6 | CSV | 2777 / 24.7 / 9.7 | Méditerranéen littoral ⚠ |
+| Reggio de Calabre | IT | MESSINA (ITM00016420, 51 m, 14 km, 21 a) | 238 / 317 | **2729** | 2764 | E1 × H0 | 24.6 (août) | 9.6 | CSV | 2590 / 22.2 / 8.4 | Méditerranéen littoral ⚠ |
+| Rome | IT | ROMA CIAMPINO (IT000016239, 105 m, 13 km, 24 a) | 324 / 317 | **2221** | 2223 | E1 × H1 | 19.7 (août) | 3.3 | — | 2370 / 19.2 / 3.4 | Méditerranéen nord → **Subtropical humide et méditerranéen intérieur** |
+| Vérone | IT | VERONA VILLAFRANCA (IT000016090, 68 m, 12 km, 23 a) | 328 / 331 | **2068** | 2051 | E1 × H1 | 18.8 (juil.) | -0.3 | 779 mm | 2061 / 18.9 / -0.5 | Subtropical humide et méditerranéen intérieur |
+| Almaty | KZ | ALMATY (KZ000036870, 851 m, 3 km, 24 a) | 325 / 360 | **1844** | 1745 | E2 × H2 | 18.5 (juil.) | -8.1 | CSV | 1763 / 18.6 / -8.1 | Continental à été chaud et court |
+| Chișinău | MD | KISINEV (MD000033815, 173 m, 1 km, 30 a) | 304 / 334 | **1664** | 1587 | E2 × H1 | 17.7 (juil.) | -4.4 | CSV | 1587 / 17.9 / -4.2 | Tempéré de plaine |
+| La Valette | MT | LUQA (MT000016597, 91 m, 6 km, 26 a) | 218 / 304 | **2678** | 2681 | E1 × H0 | 22.8 (août) | 9 | 582 mm | 2810 / 22.1 / 9.5 | hors périmètre → **Méditerranéen littoral** |
+| Białystok | PL | BIALYSTOK (PLM00012295, 151 m, 4 km, 30 a) | 271 / 338 | **932** | 860 | E3 × H2 | 12.1 (juil.) | -5.8 | CSV | 859 / 12.6 / -5.4 | Nordique et continental frais |
+| Poznań | PL | LAWICA (PLM00012330, 93.9 m, 7 km, 22 a) | 230 / 271 | **1116** | 1030 | E3 × H1 | 13.3 (juil.) | -3.3 | CSV | 1058 / 14.1 / -2.9 | Océanique frais |
+| Funchal | PT | FUNCHAL/S.CATARINA (POM00008521, 49 m, 15 km, 24 a) | 302 / 335 | **2291** | 2292 | T × H0 | 20.7 (août) | 13.8 | CSV | 2445 / 20.7 / 13.9 | Tropical d'altitude |
+| Antalya | TR | ANTALYA (TUM00017300, 53.9 m, 9 km, 24 a) | 242 / 302 | **2972** | 2972 | E1 × H0 | 23.3 (août) | 5 | CSV | 2982 / 23.7 / 5.9 | Méditerranéen littoral |
+| Bursa | TR | BURSA (TUM00017116, 100 m, 2 km, 25 a) | 272 / 320 | **2224** | 2213 | E1 × H1 | 18.4 (août) | 1 | CSV | 2165 / 18.7 / 1.7 | Subtropical humide et méditerranéen intérieur |
+| Çanakkale | TR | CANAKKALE (TUM00017112, 7 m, 2 km, 20 a) | 288 / 328 | **2214** | 2219 | E1 × H1 | 20.7 (août) | 2.9 | CSV | 2264 / 21.2 / 3.6 | Subtropical humide et méditerranéen intérieur |
+| Diyarbakır | TR | DIYARBAKIR (TUM00017280, 686.1 m, 3 km, 23 a) | 267 / 304 | **2840** | 2834 | E1 × H1 | 21.3 (juil.) | -3.2 | CSV | 2848 / 21.7 / -2 | Subtropical humide et méditerranéen intérieur |
+| Gaziantep | TR | OGUZELI (TUM00017260, 705.6 m, 15 km, 27 a) | 271 / 306 | **2801** | 2796 | E1 × H1 | 21.4 (juil.) | -0.6 | CSV | 2676 / 22.1 / 0.4 | Subtropical humide et méditerranéen intérieur |
+| Van | TR | VAN (TU000017170, 1662 m, 7 km, 23 a) | 318 / 334 | **1417** | 1379 | E2 × H2 | 15.6 (août) | -6.7 | CSV | 1480 / 16.2 / -6 | Continental à été chaud et court |
+| Dnipro | UA | DNIPROPETROVSK (UPM00034504, 143 m, 16 km, 24 a) | 287 / 322 | **1568** | 1472 | E2 × H2 | 16.9 (juil.) | -6.8 | CSV | 1480 / 17.1 / -6.1 | Continental à été chaud et court (hors rayon) |
+| Kharkiv | UA | KHARKIV (UPM00034300, 155 m, 9 km, 20 a) | 324 / 332 | **1372** | 1282 | E2 × H2 | 16.3 (juil.) | -6.9 | CSV | 1358 / 16.6 / -6.8 | Continental à été chaud et court |
+| Lviv | UA | LVIV (UPM00033393, 323 m, 6 km, 26 a) | 298 / 313 | **1069** | 985 | E3 × H2 | 13.6 (juil.) | -6 | CSV | 984 / 13.7 / -5.7 | Nordique et continental frais |
