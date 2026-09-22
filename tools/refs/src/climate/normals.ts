@@ -5,8 +5,12 @@ import type { ClimateCityNormals } from '@capi/content/schemas';
 export const DAYS = [31, 28.25, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
 export const MON = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
 
-/** Une journée d'observation : mois et jour 1-based, mesures absentes = null. */
-export type Day = { y: number; m: number; dd: number; tn: number | null; tx: number | null; tm: number | null; rr: number | null };
+/**
+ * Une journée d'observation : mois et jour 1-based, mesures absentes = null. `tm` = (TN + TX) / 2 pour la voie
+ * quotidienne ; `tavg` (présent seulement quand la source l'a : GHCN TAVG, moyenne synoptique 24 h) sert à la
+ * voie synoptique (normals-synoptic.ts) et n'est pas lu par normals().
+ */
+export type Day = { y: number; m: number; dd: number; tn: number | null; tx: number | null; tm: number | null; rr: number | null; tavg?: number };
 export type StationDays = { id: string; name: string; lat: number; lon: number; alt: number; days: Day[] };
 /** Grandeurs communes aux deux résolutions : la ville, le département, la distance et la source sont ajoutées par la CLI. */
 export type NormalsBase = Omit<ClimateCityNormals, 'name' | 'dept' | 'distanceKm' | 'source' | 'resolution'>;

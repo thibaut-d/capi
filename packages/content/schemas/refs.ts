@@ -25,6 +25,10 @@ export type ReferenceCity = z.infer<typeof referenceCitySchema>;
 // mensuelle, cœur normals-monthly.ts::normalsFromMonthly() ; normals-ghcn.ts : filet mondial GHCN-Daily
 // (NOAA), plusieurs pays dans un même fichier, `country` = code pays du CSV). En résolution mensuelle
 // (`resolution: 'monthly'`), ce que seul le quotidien permet est null : GDD quotidien, dates de gelées, jours sans gel.
+// En résolution synoptique (`resolution: 'synoptic'`, ghcn.json seulement : TAVG quotidien complet, TMIN/TMAX sur
+// les jours observés — normals-synoptic.ts), les GDD quotidiens sont calculés sur TAVG mais rien de ce qui compte des
+// jours de TMIN n'est mesuré : jours de gel, dates de gelées, jours sans gel sont null ; la pluie (rr mensuel, rrYear,
+// rrWarmHalf, dryMonths) est null quand PRCP n'est pas complet.
 const monthlyEntrySchema = z.object({
   tn: z.number().nullable(),
   tx: z.number().nullable(),
@@ -47,7 +51,7 @@ export const climateCityNormalsSchema = z.object({
   lon: z.number(),
   alt: z.number(),
   years: z.number(),
-  resolution: z.enum(['daily', 'monthly']).optional(),
+  resolution: z.enum(['daily', 'monthly', 'synoptic']).optional(),
   monthly: z.array(monthlyEntrySchema).length(12),
   tnWarm: z.number(),
   warmMonth: z.string(),
@@ -60,14 +64,16 @@ export const climateCityNormalsSchema = z.object({
   gddSummerDaily: z.number().nullable(),
   gddYearDaily: z.number().nullable(),
   gddSummerMonthly: z.number(),
-  frostDays: z.number(),
+  // Gel : null seulement en résolution synoptique (TMIN un jour sur deux rate la moitié des gelées).
+  frostDays: z.number().nullable(),
   lastSpringFrost: z.string().nullable(),
   firstAutumnFrost: z.string().nullable(),
   frostFreeDays: z.number().nullable(),
   yearsWithoutSpringFrost: z.number().nullable(),
-  rrYear: z.number(),
-  rrWarmHalf: z.number().optional(),
-  dryMonths: z.number(),
+  // Pluie : null seulement en résolution synoptique quand PRCP n'est pas complet.
+  rrYear: z.number().nullable(),
+  rrWarmHalf: z.number().nullable().optional(),
+  dryMonths: z.number().nullable(),
   distanceKm: z.number().optional(),
   source: z.string(),
   note: z.string().optional(),

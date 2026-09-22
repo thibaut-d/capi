@@ -2275,7 +2275,7 @@ ville) → `refs/climate/ghcn.json`. 164 fichiers téléchargés séquentielleme
 sélection, 11 de contexte ; 201 Mo, cache `tmp-ghcn/`), tous valides, **0 échec**.
 
 **Lecture des données.** TN = TMIN, TX = TMAX, RR = PRCP ; **TM = (TMIN + TMAX) / 2**, TAVG n'est
-pas utilisé : aux États-Unis il ne couvre que quelques années par station (Chicago O'Hare :
+pas utilisé en voie quotidienne (la voie synoptique du 2026-09-22, plus bas, s'en sert) : aux États-Unis il ne couvre que quelques années par station (Chicago O'Hare :
 1998-2005), c'est une moyenne horaire à 2400 UTC (source « S ») et les normales NOAA comme ce
 CSV définissent la moyenne par (max + min) / 2. Une valeur dont `Q_FLAG` n'est pas vide (échec
 d'un contrôle qualité) ou égale à -9999 est manquante ; la trace de pluie (`T`) vaut 0.
@@ -2915,3 +2915,163 @@ Aguascalientes, Cluj, Voronej, Tampere, Uppsala, Örebro, Stavanger) ;
 TAVG** (mais TMIN/TMAX un jour sur deux) et 222 n'ont rien à l'inventaire. Avec les 102 villes américaines
 du pilote : 323 villes sur 928 par GHCN-Daily. Liste des villes sans station : `climate-normals-ghcn.json`
 (`missing: true`, `reason`).
+
+### Voie synoptique — TAVG complet, TMIN/TMAX partiels (2026-09-22)
+
+**Constat.** 300 des 605 villes sans station avaient une station GHCN synoptique à ≤ 30 km dont le **TAVG
+quotidien** (moyenne 24 h du message SYNOP) est complet sur 20-30 années, mais dont TMIN et TMAX ne sont
+présents qu'une partie des jours — le message de 06 h ou de 18 h UTC manque un jour sur deux, parfois plus
+(Tokyo : TMIN 208 jours par an, TMAX 342 ; Delhi : 312 / 330 ; Naha : 269 / 354). La règle des 330 jours de
+TMIN et TMAX les écartait toutes : Japon 0/27, Inde 0/35, Corée 0/12, Italie 1/28, Afrique 0/125, Amérique du
+Sud presque entière. Décision (étape 6c) : une **résolution `synoptic`**, honnête sur ce qu'elle mesure.
+
+**Méthode** (`tools/refs/src/climate/normals-synoptic.ts`, `normalsFromSynoptic()`, testée sur un jeu
+synthétique : TAVG complet, TMIN un jour sur deux, TMAX trois jours sur quatre, mois à 8 jours → année exclue,
+hémisphère Sud). `tm` quotidien = TAVG → `gddSummerDaily` et `gddYearDaily` valides ; `gddSummerMonthly` sur
+les douze moyennes mensuelles de TAVG. `tn` / `tx` mensuels = moyennes des jours observés, sous un
+**plancher** : une année n'est comptée que si TAVG y a ≥ 330 jours et si TMIN comme TMAX y ont soit ≥ 330
+jours, soit **≥ 10 jours observés chaque mois** ; il faut **≥ 20 années comptées**, sinon la ville reste
+`missing` (« TMIN/TMAX trop clairsemés ») ; les moyennes ne prennent que les jours des années comptées.
+**Gelées non mesurées** : un TMIN un jour sur deux rate la moitié des gelées — `frostDays`, dates de gelées,
+jours sans gel et années sans gelée de printemps sont `null`. Pluie : PRCP complet (≥ 330 jours dans ≥ 20 années
+comptées) → rr mensuel, `rrYear`, `rrWarmHalf`, `dryMonths` comme en quotidien, sur ces années-là ; sinon tout à
+`null` — l'aridité et la mousson se lisent alors sur les colonnes de pluie déjà dans le CSV (pages Wikipédia),
+la grille n'est pas changée. `years` = années comptées ; `note` = « voie synoptique : TAVG quotidien complet sur
+N années, TMIN n j/an, TMAX m j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée) ».
+**Priorité** : la voie quotidienne reste préférée ; la voie synoptique n'est tentée (`selectStation()`) que si
+aucune candidate à ≤ 30 km n'est complète en TMIN + TMAX, sur les mêmes candidates dans le même ordre —
+aéroport d'abord à ≤ 15 km, garde-fou d'altitude ± 300 m ; `--synoptic=off` rend l'ancien comportement.
+Schéma : `resolution: 'daily' | 'monthly' | 'synoptic'`, `frostDays`, `rrYear`, `rrWarmHalf`, `dryMonths` et
+`rr` mensuel nullables (synoptique seulement). CSV : mêmes règles (station ≤ 15 km et zone changée ou écart
+> 0,5 °C / 50 GDD) et mêmes colonnes **moins les quatre colonnes de gel** (`jours_de_gel_par_an`,
+`jours_sans_gel_mesures`, `derniere_gelee_moyenne`, `premiere_gelee_moyenne` : jamais touchées) ;
+`gdd_base10_ete_quotidien` = GDD quotidien sur TAVG ; `station_normales` porte « (synoptique : TAVG quotidien,
+N années comptées) », `source` « ; NOAA GHCN-Daily synoptique, station ID ». Rejeu : les entrées `missing` de la
+liste sont retirées (`tmp/syn-drop-missing.mjs`) puis `normals:ghcn --country XX` pour chaque pays — les
+villes déjà couvertes gardent leur station, les autres repassent par la voie quotidienne (cache, 0
+téléchargement) puis la voie synoptique.
+
+**Limites.** (1) Les TMIN synoptiques ne sont pas les extrêmes des services nationaux : sur les stations JMA et
+KMA, les jours où TMIN est présent sont en moyenne plus chauds de 0,3 à 0,8 °C (TAVG) que les jours où il
+manque (`tmp/syn-bias.mjs`) et les Tn du mois froid sortent de 0,3 à 1,9 °C **sous** les normales JMA des pages
+(Tokyo 1,9 contre 1,2 ; Sapporo −7,1 contre −6,4 ; Kushiro −11,7 contre −9,8) — écarts signalés dans la remarque
+(« Tn mois froid X (page Y) »). Sur les stations IMD (TMIN à 300-315 jours) l'écart est ≤ 0,3 °C. (2) Sans gel
+mesuré, la case H se lit sur la seule Tn du mois froid — comme pour les 1 000 villes venues des pages. (3) Sans
+PRCP, les modificateurs aride / mousson viennent du CSV (63 villes sur 76 au lot 3) ou manquent (12 villes du
+Japon sans colonnes de pluie : ni « aride » ni « mousson » possibles — sans effet sur leur zone).
+
+#### Lot 3 — Asie et Moyen-Orient : 34 → 110 villes couvertes sur 228 (2026-09-22)
+
+39 codes rejoués, 0 téléchargement (toutes les candidates étaient en cache), 0 échec. **76 villes** passent en
+résolution synoptique : Japon 0 → 26 (sur 27 ; Koriyama : Fukushima Arpt à 0 année), Inde 0 → 11, Thaïlande
+0 → 8, Corée 0 → 5, Indonésie 0 → 5, Arabie saoudite 0 → 4, Iran 0 → 3, Philippines 0 → 3, Émirats 2, Oman 2,
+Chine +1 (Korla), Viêt Nam 1, Malaisie 1, Corée du Nord 1, Qatar 1, Bahreïn 1, Brunei 1. Aucune règle
+aéroport-d'abord (une candidate par ville presque partout, station synoptique OMM). 118 villes restent sans
+station : 56 sans candidate à l'inventaire (Chengdu, Xi'an, Kanpur, Daegu, Gwangju, Bandung, Hong Kong,
+Singapour…), 62 à candidates trop clairsemées — dont **13 à 18-19 années comptées** (Calcutta 19, Chennai 19,
+Hyderabad 19, Jaipur 19, Nagpur 19, Amritsar 19, Jakarta 18 (Soekarno-Hatta), Denpasar 18, Pontianak 19,
+Chiang Mai 19, Kuala Lumpur, George Town, Alep) : la règle des 20 années est tenue, pas abaissée. Pakistan 0/10
+(TMIN à 6-11 années comptées), Taïwan, Bangladesh, Irak, Myanmar, Sri Lanka, Népal : rien d'exploitable.
+Séries : 20 à 30 années comptées (médiane 25 ; JMA 23-28, IMD 20-30) ; distance médiane 3 km ; 7 villes hors
+rayon (Guwahati 19, Pyongyang 22, Makassar 17, Djeddah 23, Abha 16, Dubaï 21, Abou Dabi 26 : JSON seulement).
+Pluie GHCN complète pour une seule ville (Naha, 2 179 mm) ; 63 lisent la pluie du CSV, 12 n'en ont pas.
+
+**Zones** (`tmp/syn-compare.mts`, mêmes règles que les lots quotidiens) : **4 changées** — Naha (libellé
+« hors périmètre » → 12, E1 × H0 à Tn janvier 14,7), **Ubon Ratchathani et Khon Kaen 11 → 12** (Tn du mois
+froid 17,8 et 17,6 °C sur mesure, la page disait 18,1 : limite E0/E1 signalée), **Tabriz 10 → 13** (E1 × H1 à
+Tn janvier −4,9 °C, la page −5,3, seuil H2 à −5 ; aride sur les 259 mm du CSV). Placements gardés (⚠) : Bangalore
+(zone 14 documentée, cases E1 × H0 inchangées, classify() dirait 12), Dehradun (cases E1 × H0 inchangées, la
+règle dirait 1), Djeddah et Abha (hors rayon, cases inchangées). 72 zones confirmées : Tokyo, Osaka, Sendai,
+Nagano en 2 (E1 × H1 : Tn janvier 1,9 / 2,4 / −1,8 / −4,6) ; Sapporo, Morioka en 7 ; Kushiro, Asahikawa en 8 ;
+Séoul, Chuncheon, Korla en 10 ; Delhi, Indore, Jodhpur, Surat, Pune, Bhopal, Patna, Udon Thani, Chiang Rai,
+Haiphong en 12 ; Bangkok, Phuket, Manille, Cebu, Surabaya, Medan, Palembang, Semarang, Coimbatore, Salalah,
+Bandar Seri Begawan en 11 ; Riyad, Médine, Mashhad, Doha, Manama, Dubaï, Abou Dabi, Mascate en 13 ; Baguio en
+14. Règle d'égalité : aucune ville synoptique de part et d'autre d'un seuil (`tmp/world-equality.mts`, 399
+villes). Écarts notables avec les pages : Tokyo +132 GDD (2 548 contre 2 416, Tn août 24,5 contre 23,5 : nuits
+> 24 °C), Okayama +129, Bangalore −181, Coimbatore −208, Doha −166, Pune −144, Chiraz +82 (Tn juillet 21,5
+contre 20,6), Bandar Seri Begawan Tn +1,5.
+
+**CSV** (`tmp/syn-csv-update.mts`, contrôle colonne par colonne : 1 152 lignes, 36 colonnes, aucune colonne de
+gel ni hors liste touchée) : **52 lignes, 587 cellules** ; 24 villes non mises à jour (7 hors rayon, 17 à
+écarts ≤ 0,5 °C / 50 GDD). Marges dans la remarque : Ubon Ratchathani, Khon Kaen, Tabriz, Kushiro, Bangalore.
+`climate-zones.md` : Tokyo/Osaka/Sendai/Nagano (zone 2) et Sapporo/Morioka (zone 7) « confirmés en
+synoptique », Tabriz ajouté à la zone 13.
+
+| Ville | Pays | Station GHCN (ID, alt., distance, années comptées) | TMIN / TMAX (j/an) | GDD quotidien (TAVG) | GDD mensuel | Cases | Tn mois chaud | Tn mois froid | Pluie | CSV avant (GDD / Tn chaud / Tn froid) | Zone |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Abou Dabi | AE | ABU DHABI INTL (AEM00041217, 26.8 m, 26 km, 23 a) | 258 / 301 | **4777** | 4778 | E1 × H0 | 29.9 (août) | 13.3 | CSV | 4821 / 30.2 / 13.8 | Aride et désertique (hors rayon) |
+| Dubaï | AE | DUBAI INTL (AEM00041194, 10.4 m, 21 km, 23 a) | 246 / 302 | **4823** | 4824 | E1 × H0 | 31.2 (août) | 15 | CSV | 4751 / 30.4 / 14.3 | Aride et désertique (hors rayon) |
+| Manama | BH | BAHRAIN (INT. AIRPO (BA000041150, 2 m, 8 km, 20 a) | 239 / 293 | **4709** | 4709 | E1 × H0 | 31.4 (août) | 14.3 | CSV | 4723 / 31.5 / 14.5 | Aride et désertique |
+| Bandar Seri Begawan | BN | BRUNEI INTL (BXM00096315, 22.3 m, 6 km, 25 a) | 255 / 291 | **3823** | 3827 | E0 × H0 | 24.3 (mai) | 23.6 | CSV | 3800 / 22.8 / 22.1 | Tropical de plaine |
+| Korla | CN | KORLA (CHM00051656, 933 m, 2 km, 24 a) | 271 / 355 | **2424** | 2391 | E1 × H2 | 20 (juil.) | -12.1 | CSV | 2377 / 20.7 / -11.8 | Continental à été chaud |
+| Makassar | ID | HASANUDDIN (IDM00097180, 14.3 m, 17 km, 21 a) | 212 / 283 | **3621** | 3624 | E0 × H0 | 23.4 (déc.) | 21.1 | CSV | 3839 / 25.4 / 24 | Tropical de plaine (hors rayon) |
+| Medan | ID | POLONIA (IDM00096035, 34.7 m, 3 km, 26 a) | 251 / 295 | **3707** | 3733 | E0 × H0 | 24.1 (mai) | 23.1 | CSV | 3733 / 24.4 / 23.4 | Tropical de plaine |
+| Palembang | ID | SULTAN MAHMUD BADARUDDIN II (IDM00096221, 14.9 m, 5 km, 22 a) | 258 / 288 | **3558** | 3656 | E0 × H0 | 24 (mai) | 22.8 | CSV | 3585 / 24.2 / 23 | Tropical de plaine |
+| Semarang | ID | ACHMAD YANI (IDM00096839, 3 m, 6 km, 22 a) | 246 / 295 | **3730** | 3794 | E0 × H0 | 24.7 (avr.) | 23.1 | CSV | 3764 / 25.3 / 23.3 | Tropical de plaine |
+| Surabaya | ID | SURABAYA JUANDA (IDM00096935, 3 m, 15 km, 24 a) | 246 / 310 | **3809** | 3851 | E0 × H0 | 24.9 (nov.) | 22.2 | CSV | 3822 / 25.4 / 22.8 | Tropical de plaine |
+| Bangalore | IN | BANGALORE (IN009010100, 921 m, 1 km, 30 a) | 306 / 335 | **3083** | 3100 | E1 × H0 | 22.2 (avr.) | 16 | CSV | 3279 / 22.1 / 16.1 | Tropical d'altitude ⚠ |
+| Bhopal | IN | BHOPAL/BAIRAGARH (IN011351500, 523 m, 6 km, 23 a) | 306 / 327 | **3868** | 3955 | E1 × H0 | 26.4 (mai) | 10.2 | CSV | 3996 / 26.6 / 10.6 | Subtropical chaud à hiver doux |
+| Coimbatore | IN | COIMBATORE/PEELAMED (IN020031700, 399 m, 10 km, 30 a) | 298 / 319 | **3595** | 3637 | E0 × H0 | 24 (avr.) | 19.1 | CSV | 3851 / 24.1 / 19.2 | Tropical de plaine |
+| Dehradun | IN | DEHRADUN (IN023160900, 682 m, 1 km, 20 a) | 308 / 333 | **3420** | 3440 | E1 × H0 | 23.5 (juil.) | 6.3 | CSV | 3482 / 23.6 / 6.6 | Subtropical chaud à hiver doux ⚠ |
+| Delhi | IN | NEW DELHI/SAFDARJUN (IN022021900, 216 m, 8 km, 28 a) | 312 / 330 | **4301** | 4322 | E1 × H0 | 27.6 (juin) | 7.3 | CSV | 4356 / 27.7 / 7.5 | Subtropical chaud à hiver doux |
+| Guwahati | IN | GAUHATI (IN003041800, 54 m, 19 km, 23 a) | 307 / 334 | **3696** | 3761 | E1 × H0 | 25.9 (juil.) | 10.7 | CSV | 3847 / 25.9 / 10.8 | Subtropical chaud à hiver doux (hors rayon) |
+| Indore | IN | INDORE (IN011170400, 567 m, 3 km, 22 a) | 308 / 324 | **3701** | 3800 | E1 × H0 | 24.6 (mai) | 10 | CSV | 3856 / 24.6 / 10.3 | Subtropical chaud à hiver doux |
+| Jodhpur | IN | JODHPUR (IN019180500, 224 m, 4 km, 21 a) | 315 / 334 | **4486** | 4578 | E1 × H0 | 28.6 (juin) | 9.5 | CSV | 4572 / 27.8 / 9.6 | Subtropical chaud à hiver doux |
+| Patna | IN | PATNA (IN004102500, 60 m, 4 km, 23 a) | 302 / 306 | **4249** | 4302 | E1 × H0 | 26.8 (juin) | 8.6 | CSV | 4233 / 26.7 / 9.2 | Subtropical chaud à hiver doux |
+| Pune | IN | POONA (IN012190100, 559 m, 2 km, 23 a) | 314 / 344 | **3425** | 3443 | E1 × H0 | 23 (juin) | 10.9 | CSV | 3585 / 23.1 / 11.2 | Subtropical chaud à hiver doux |
+| Surat | IN | SURAT (IN005171200, 12 m, 1 km, 20 a) | 313 / 336 | **4051** | 4103 | E1 × H0 | 27.4 (juin) | 14.9 | CSV | 4169 / 27.4 / 15.2 | Subtropical chaud à hiver doux |
+| Chiraz | IR | SHIRAZ (IR000040848, 1481 m, 9 km, 26 a) | 313 / 346 | **3287** | 3299 | E1 × H1 | 21.5 (juil.) | 0.2 | CSV | 3217 / 20.6 / -0.2 | Subtropical humide et méditerranéen intérieur |
+| Mashhad | IR | MASHHAD (IR000040745, 999 m, 4 km, 26 a) | 307 / 338 | **2626** | 2626 | E1 × H1 | 20.7 (juil.) | -2 | CSV | 2617 / 20.9 / -1.8 | Aride et désertique |
+| Tabriz | IR | TABRIZ (IR000040706, 1361 m, 1 km, 28 a) | 299 / 341 | **2236** | 2216 | E1 × H1 | 20.3 (août) | -4.9 | CSV | 2223 / 20.1 / -5.3 | Continental à été chaud → **Aride et désertique** |
+| Akita | JP | AKITA (JA000047582, 7 m, 1 km, 25 a) | 192 / 333 | **1831** | 1787 | E2 × H1 | 21.1 (août) | -2.7 | CSV | 1799 / 21.6 / -2.1 | Tempéré de plaine |
+| Asahikawa | JP | ASAHIKAWA (JA000047407, 116 m, 0 km, 25 a) | 193 / 340 | **1213** | 1148 | E3 × H2 | 16.4 (août) | -12.7 | CSV | 1152 / 16.9 / -11.8 | Nordique et continental frais |
+| Fukuoka | JP | FUKUOKA (JA000047807, 15 m, 4 km, 25 a) | 197 / 349 | **2714** | 2712 | E1 × H1 | 25.2 (août) | 3.3 | — | 2716 / 25.4 / 3.9 | Subtropical humide et méditerranéen intérieur |
+| Hiroshima | JP | HIROSHIMA (JA000047765, 53 m, 2 km, 24 a) | 199 / 347 | **2651** | 2655 | E1 × H1 | 24.8 (août) | 1.3 | — | 2658 / 25.1 / 1.6 | Subtropical humide et méditerranéen intérieur |
+| Kagoshima | JP | KAGOSHIMA (JA000047827, 32 m, 2 km, 25 a) | 199 / 348 | **2966** | 2965 | E1 × H1 | 25.7 (août) | 4 | — | 2967 / 26 / 4.9 | Subtropical humide et méditerranéen intérieur |
+| Kanazawa | JP | KANAZAWA (JA000047605, 33 m, 2 km, 25 a) | 200 / 337 | **2333** | 2317 | E1 × H1 | 23.8 (août) | 0.4 | CSV | 2322 / 24.1 / 1 | Subtropical humide et méditerranéen intérieur |
+| Kumamoto | JP | KUMAMOTO (JA000047819, 39 m, 1 km, 28 a) | 197 / 346 | **2773** | 2782 | E1 × H1 | 24.5 (août) | 0.7 | CSV | 2777 / 24.8 / 1.6 | Subtropical humide et méditerranéen intérieur |
+| Kushiro | JP | KUSHIRO (JA000047418, 16 m, 5 km, 25 a) | 192 / 326 | **761** | 712 | E3 × H2 | 15.3 (août) | -11.7 | — | 735 / 15.7 / -9.8 | Nordique et continental frais |
+| Kyoto | JP | KYOTO (JA000047759, 46 m, 2 km, 28 a) | 196 / 346 | **2609** | 2625 | E1 × H1 | 24.4 (août) | 0.9 | CSV | 2628 / 24.7 / 1.5 | Subtropical humide et méditerranéen intérieur |
+| Matsuyama | JP | MATSUYAMA (JA000047887, 34 m, 2 km, 26 a) | 207 / 351 | **2644** | 2641 | E1 × H1 | 24.4 (août) | 1.9 | CSV | 2634 / 24.6 / 2.6 | Subtropical humide et méditerranéen intérieur |
+| Miyazaki | JP | MIYAZAKI (JA000047830, 15 m, 2 km, 26 a) | 201 / 346 | **2776** | 2776 | E1 × H1 | 24.3 (août) | 2.1 | CSV | 2740 / 24.5 / 3 | Subtropical humide et méditerranéen intérieur |
+| Morioka | JP | MORIOKA (JA000047584, 155 m, 1 km, 23 a) | 191 / 342 | **1601** | 1560 | E2 × H2 | 19.2 (août) | -5.8 | — | 1566 / 19.8 / -5.2 | Continental à été chaud et court |
+| Nagano | JP | NAGANO (JA000047610, 419 m, 2 km, 23 a) | 195 / 349 | **1960** | 1916 | E1 × H1 | 21.2 (août) | -4.6 | — | 1916 / 21.5 / -3.9 | Subtropical humide et méditerranéen intérieur |
+| Nagasaki | JP | NAGASAKI (JA000047817, 35 m, 3 km, 25 a) | 198 / 347 | **2706** | 2705 | E1 × H1 | 25.2 (août) | 3.4 | CSV | 2701 / 25.3 / 4 | Subtropical humide et méditerranéen intérieur |
+| Nagoya | JP | NAGOYA (JA000047636, 56 m, 6 km, 25 a) | 206 / 350 | **2605** | 2600 | E1 × H1 | 24.5 (août) | 0.3 | — | 2609 / 24.7 / 1.1 | Subtropical humide et méditerranéen intérieur |
+| Naha | JP | NAHA (JA000047936, 53 m, 2 km, 26 a) | 269 / 354 | **3495** | 3495 | E1 × H0 | 26.9 (juil.) | 14.7 | 2179 mm | 3500 / 27 / 14.9 | hors périmètre → **Subtropical chaud à hiver doux** |
+| Niigata | JP | NIIGATA (JA000047604, 6 m, 1 km, 24 a) | 194 / 335 | **2167** | 2151 | E1 × H1 | 23.1 (août) | -0.3 | — | 2130 / 23.3 / -0.1 | Subtropical humide et méditerranéen intérieur |
+| Okayama | JP | OKAYAMA (JA000047768, 18 m, 2 km, 25 a) | 198 / 347 | **2660** | 2666 | E1 × H1 | 24.9 (août) | 0.4 | CSV | 2539 / 24.6 / 0.1 | Subtropical humide et méditerranéen intérieur |
+| Osaka | JP | OSAKA (JAM00047772, 83 m, 2 km, 25 a) | 202 / 351 | **2769** | 2766 | E1 × H1 | 25.5 (août) | 2.4 | — | 2765 / 25.8 / 3 | Subtropical humide et méditerranéen intérieur |
+| Sapporo | JP | SAPPORO (JA000047412, 26 m, 1 km, 25 a) | 198 / 334 | **1384** | 1341 | E2 × H2 | 18.6 (août) | -7.1 | — | 1352 / 19.1 / -6.4 | Continental à été chaud et court |
+| Sendai | JP | SENDAI (JA000047590, 43 m, 3 km, 25 a) | 205 / 336 | **1846** | 1812 | E1 × H1 | 21.3 (août) | -1.8 | — | 1830 / 21.6 / -1.3 | Subtropical humide et méditerranéen intérieur |
+| Shizuoka | JP | SHIZUOKA (JA000047656, 15 m, 2 km, 26 a) | 209 / 341 | **2567** | 2574 | E1 × H1 | 23.9 (août) | 1.2 | CSV | 2578 / 24.2 / 2.1 | Subtropical humide et méditerranéen intérieur |
+| Takamatsu | JP | TAKAMATSU (JA000047891, 10 m, 2 km, 25 a) | 204 / 349 | **2682** | 2678 | E1 × H1 | 24.8 (août) | 1.2 | CSV | 2683 / 25.1 / 2.1 | Subtropical humide et méditerranéen intérieur |
+| Tokyo | JP | TOKYO (JA000047662, 36 m, 7 km, 25 a) | 208 / 342 | **2552** | 2548 | E1 × H1 | 24.5 (août) | 1.9 | — | 2416 / 23.5 / 1.2 | Subtropical humide et méditerranéen intérieur |
+| Toyama | JP | TOYAMA (JA000047607, 17 m, 2 km, 27 a) | 198 / 338 | **2260** | 2249 | E1 × H1 | 22.9 (août) | -0.5 | CSV | 2249 / 23.2 / 0.1 | Subtropical humide et méditerranéen intérieur |
+| Utsunomiya | JP | UTSUNOMIYA (JA000047615, 140 m, 2 km, 27 a) | 201 / 345 | **2201** | 2195 | E1 × H1 | 22.3 (août) | -2.9 | CSV | 2196 / 22.5 / -2.2 | Subtropical humide et méditerranéen intérieur |
+| Pyongyang | KP | PYONGYANG INTL (KNM00047058, 35.7 m, 22 km, 23 a) | 225 / 350 | **1958** | 1928 | E1 × H2 | 21.1 (août) | -10.9 | CSV | 1945 / 21.5 / -9.8 | Continental à été chaud (hors rayon) |
+| Busan | KR | BUSAN (KSM00047159, 70 m, 0 km, 25 a) | 219 / 350 | **2238** | 2234 | E1 × H1 | 23.2 (août) | -0.9 | CSV | 2257 / 23.7 / -0.1 | Subtropical humide et méditerranéen intérieur |
+| Chuncheon | KR | CHUNCHEON (KSM00047101, 78 m, 3 km, 25 a) | 215 / 347 | **1965** | 1925 | E1 × H2 | 20.7 (juil.) | -10.8 | CSV | 1957 / 21.3 / -9.3 | Continental à été chaud |
+| Jeju | KR | JEJU (KSM00047184, 23 m, 1 km, 23 a) | 203 / 335 | **2402** | 2399 | E1 × H1 | 24.2 (août) | 2.9 | CSV | 2435 / 24.8 / 3.7 | Subtropical humide et méditerranéen intérieur |
+| Pohang | KR | POHANG (KSM00047138, 1.3 m, 1 km, 25 a) | 210 / 347 | **2270** | 2262 | E1 × H1 | 22.9 (août) | -2.5 | CSV | 2288 / 23.3 / -1.5 | Subtropical humide et méditerranéen intérieur |
+| Séoul | KR | SEOUL CITY (KSM00047108, 87 m, 1 km, 25 a) | 217 / 348 | **2188** | 2165 | E1 × H2 | 22.4 (août) | -6.2 | CSV | 2193 / 22.9 / -5.5 | Continental à été chaud |
+| Kota Kinabalu | MY | KOTA KINABALU INTL (MYM00096471, 3 m, 5 km, 21 a) | 218 / 271 | **3771** | 3792 | E0 × H0 | 24.3 (mai) | 23.2 | CSV | 3797 / 24.7 / 23.5 | Tropical de plaine |
+| Mascate | OM | SEEB INTL (MUM00041256, 14.6 m, 13 km, 28 a) | 243 / 293 | **4664** | 4684 | E1 × H0 | 30.1 (juin) | 16.4 | CSV | 4693 / 30.4 / 16.7 | Aride et désertique |
+| Salalah | OM | SALALAH (MUM00041316, 22.3 m, 3 km, 26 a) | 248 / 304 | **3745** | 3747 | E0 × H0 | 27.5 (juin) | 18.8 | CSV | 3756 / 27.6 / 19.3 | Tropical de plaine |
+| Baguio | PH | BAGUIO (RPM00098328, 1295.7 m, 5 km, 28 a) | 293 / 306 | **2014** | 2035 | T × H0 | 16.5 (juin) | 12.9 | CSV | 2133 / 16.5 / 13 | Tropical d'altitude |
+| Cebu | PH | MACTAN CEBU INTL (RPM00098646, 9.4 m, 10 km, 28 a) | 229 / 300 | **3898** | 3936 | E0 × H0 | 25.8 (mai) | 23.8 | CSV | 3989 / 26 / 24 | Tropical de plaine |
+| Manille | PH | MANILA (RPW00041229, 4.3 m, 6 km, 21 a) | 265 / 326 | **4027** | 4064 | E0 × H0 | 26.7 (mai) | 23.5 | CSV | 4111 / 27 / 23.9 | Tropical de plaine |
+| Doha | QA | DOHA INTL (QAM00041170, 10.7 m, 4 km, 23 a) | 259 / 315 | **4935** | 4944 | E1 × H0 | 31.4 (juil.) | 14.2 | CSV | 5109 / 32.1 / 14.8 | Aride et désertique |
+| Abha | SA | ABHA (SAM00041112, 2090.3 m, 16 km, 26 a) | 298 / 330 | **2537** | 2538 | E1 × H0 | 17.4 (juil.) | 7.5 | CSV | 2550 / 17.8 / 7.9 | Tropical d'altitude ⚠ (hors rayon) |
+| Djeddah | SA | JEDDAH (KING ABDUL (SA000041024, 17 m, 23 km, 26 a) | 316 / 343 | **4530** | 4534 | E0 × H0 | 28.1 (août) | 18.3 | CSV | 4566 / 28.6 / 18.8 | Aride et désertique ⚠ (hors rayon) |
+| Médine | SA | AL-MADINAH (SA000040430, 636 m, 13 km, 27 a) | 327 / 330 | **5175** | 5184 | E1 × H0 | 30.2 (août) | 11.8 | CSV | 5186 / 30.5 / 12.1 | Aride et désertique |
+| Riyad | SA | RIYADH OBS. (O.A.P. (SA000040438, 620 m, 2 km, 20 a) | 326 / 339 | **4965** | 4970 | E1 × H0 | 29.4 (août) | 8.8 | CSV | 4958 / 29.5 / 7.2 | Aride et désertique |
+| Bangkok | TH | BANGKOK METROPOLIS (TH000048455, 4 m, 7 km, 27 a) | 289 / 350 | **4145** | 4160 | E0 × H0 | 27.2 (avr.) | 22.9 | CSV | 4160 / 27.2 / 23.2 | Tropical de plaine |
+| Chiang Rai | TH | CHIANG RAI (TH000048303, 416 m, 3 km, 28 a) | 325 / 358 | **3587** | 3597 | E1 × H0 | 23.8 (juin) | 13.4 | CSV | 3594 / 24 / 13.8 | Subtropical chaud à hiver doux |
+| Hat Yai | TH | HAT YAI (TH000048569, 35 m, 11 km, 28 a) | 270 / 297 | **3747** | 3747 | E0 × H0 | 24 (mai) | 21.8 | CSV | 3739 / 24.1 / 22 | Tropical de plaine |
+| Khon Kaen | TH | KHON KAEN (TH000048381, 166 m, 2 km, 21 a) | 264 / 347 | **3923** | 3929 | E1 × H0 | 24.9 (juin) | 17.6 | CSV | 3903 / 25.1 / 18.1 | Tropical de plaine → **Subtropical chaud à hiver doux** |
+| Nakhon Ratchasima | TH | NAKHON RATCHASIMA (TH000048431, 188 m, 2 km, 28 a) | 292 / 350 | **3980** | 3988 | E0 × H0 | 25.3 (mai) | 18.8 | CSV | 3992 / 25.4 / 19.2 | Tropical de plaine |
+| Phuket | TH | PHUKET (TH000048564, 3 m, 1 km, 20 a) | 278 / 338 | **3946** | 3967 | E0 × H0 | 26.2 (avr.) | 24.7 | CSV | 3958 / 26.3 / 24.9 | Tropical de plaine |
+| Ubon Ratchathani | TH | UBON RATCHATHANI (TH000048407, 127 m, 2 km, 23 a) | 321 / 360 | **3892** | 3894 | E1 × H0 | 24.5 (juin) | 17.8 | CSV | 3933 / 24.9 / 18.1 | Tropical de plaine → **Subtropical chaud à hiver doux** |
+| Udon Thani | TH | UDON THANI (THW00041018, 178 m, 4 km, 23 a) | 279 / 348 | **3959** | 3962 | E1 × H0 | 24.9 (juin) | 16.1 | CSV | 3936 / 25.1 / 16.7 | Subtropical chaud à hiver doux |
+| Haiphong | VN | PHU LIEN (VMM00048826, 116 m, 9 km, 24 a) | 240 / 328 | **3544** | 3592 | E1 × H0 | 25.9 (juil.) | 14 | CSV | 3539 / 25.9 / 14.2 | Subtropical chaud à hiver doux |

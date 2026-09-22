@@ -15,6 +15,7 @@ import { execFileSync } from 'node:child_process';
 import { gunzipSync } from 'node:zlib';
 import { km, type LatLon } from '../geo';
 import type { Day, StationDays } from '../normals';
+import { synopticYears } from '../normals-synoptic';
 
 export const GHCN_BASE = 'https://www.ncei.noaa.gov/pub/data/ghcn/daily/';
 export const FIRST_YEAR = 1991, LAST_YEAR = 2020;
@@ -155,9 +156,11 @@ export function fetchStation(id: string, cacheDir: string): string | null {
 
 /**
  * CSV by_station décompressé → journées 1991-2020. Dixièmes → unités ; -9999 ou Q_FLAG non vide → null ;
- * TM = (TN + TX) / 2 toujours : TAVG n'est pas utilisé (aux États-Unis il ne couvre que quelques
- * années par station, moyenne horaire à 2400 UTC — source « S » —, et les normales NOAA comme le CSV
- * définissent la moyenne par (TMAX + TMIN) / 2). Un élément répété le même jour : la dernière ligne gagne.
+ * TM = (TN + TX) / 2 toujours pour la voie quotidienne : TAVG n'y est pas utilisé (aux États-Unis il ne
+ * couvre que quelques années par station, moyenne horaire à 2400 UTC — source « S » —, et les normales
+ * NOAA comme le CSV définissent la moyenne par (TMAX + TMIN) / 2). TAVG est gardé à part (`tavg`, présent
+ * seulement quand il est observé et non rejeté) pour la voie synoptique (normals-synoptic.ts : stations
+ * SYNOP à TAVG complet mais TMIN/TMAX partiels). Un élément répété le même jour : la dernière ligne gagne.
  */
 export function parseDaily(text: string): Day[] {
   const by = new Map<string, Day>();
@@ -165,7 +168,7 @@ export function parseDaily(text: string): Day[] {
     const f = raw.replace(/\r$/, '').split(',');
     if (f.length < 6) continue;
     const el = f[2] as Element;
-    if (el !== 'TMIN' && el !== 'TMAX' && el !== 'PRCP') continue;
+    if (!ELEMENTS.includes(el)) continue;
     const date = f[1]!;
     const y = +date.slice(0, 4);
     if (y < FIRST_YEAR || y > LAST_YEAR) continue;
@@ -173,12 +176,24 @@ export function parseDaily(text: string): Day[] {
     if (!d) { d = { y, m: +date.slice(4, 6), dd: +date.slice(6, 8), tn: null, tx: null, tm: null, rr: null }; by.set(date, d); }
     const v = +f[3]!;
     const value = !Number.isFinite(v) || v === -9999 || (f[5] ?? '') !== '' ? null : v / 10;
-    if (el === 'TMIN') d.tn = value; else if (el === 'TMAX') d.tx = value; else d.rr = value;
+    if (el === 'TMIN') d.tn = value;
+    else if (el === 'TMAX') d.tx = value;
+    else if (el === 'PRCP') d.rr = value;
+    else if (value == null) delete d.tavg;
+    else d.tavg = value;
   }
   const days = [...by.values()].sort((a, b) => a.y - b.y || a.m - b.m || a.dd - b.dd);
   for (const d of days) d.tm = d.tn != null && d.tx != null ? (d.tn + d.tx) / 2 : null;
   return days;
 }
+
+/**
+ * Années 1991-2020 « synoptiquement complètes » d'une station : TAVG à ≥ 330 jours et, pour TMIN comme pour
+ * TMAX, soit ≥ 330 jours dans l'année, soit ≥ 10 jours observés chaque mois (plancher de la voie synoptique,
+ * normals-synoptic.ts::synopticYears). Sert à selectStation() quand aucune candidate n'est complète en
+ * TMIN + TMAX.
+ */
+export const completeYearsSynoptic = (days: Day[]): number => synopticYears(days).counted.length;
 
 /** Journées 1991-2020 d'une station (cache ou réseau) ; `null` si le fichier reste introuvable. */
 export function loadStation(st: GhcnStation, cacheDir: string): StationDays | null {

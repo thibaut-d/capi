@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { breedersGeographySchema, climateNormalsSchema, referenceCitySchema, varietySelectedAtFileSchema } from '../schemas/refs';
+import { breedersGeographySchema, climateNormalsSchema, referenceCitySchema, varietySelectedAtFileSchema, type ClimateCityNormals } from '../schemas/refs';
 import { loadRefs } from '../src/node';
 
 function load(path: string) {
@@ -53,18 +53,28 @@ describe('refs/climate', () => {
     }
     for (const c of ca.cities) if ('missing' in c) expect(typeof c.reason).toBe('string');
   });
-  it('valide le filet mondial GHCN-Daily (quotidien, `country` sur chaque ville, villes sans station avec leur raison)', () => {
+  it('valide le filet mondial GHCN-Daily (quotidien ou synoptique, `country` sur chaque ville, villes sans station avec leur raison)', () => {
     const ghcn = climateNormalsSchema.parse(load('../refs/climate/ghcn.json'));
     expect(ghcn.cities).toHaveLength(normalsCount('ghcn'));
-    const found = ghcn.cities.filter((c) => !('missing' in c));
+    const found = ghcn.cities.filter((c): c is ClimateCityNormals => !('missing' in c));
     expect(found.length).toBeGreaterThan(0);
     for (const c of found) {
-      expect(c).toMatchObject({ resolution: 'daily' });
+      expect(['daily', 'synoptic']).toContain(c.resolution);
       expect(typeof c.country).toBe('string');
       expect(c.gddSummerDaily).not.toBeNull();
-      // Jours sans gel : null seulement quand une des deux gelées moyennes manque (Honolulu, Miami… : pas de gel).
-      if (c.frostFreeDays === null) expect(c.lastSpringFrost === null || c.firstAutumnFrost === null).toBe(true);
       expect(c.years).toBeGreaterThanOrEqual(20);
+      if (c.resolution === 'synoptic') {
+        // Voie synoptique (TAVG complet, TMIN/TMAX partiels) : gel non mesuré ; pluie null si PRCP incomplet — jamais à moitié.
+        expect(c).toMatchObject({ frostDays: null, lastSpringFrost: null, firstAutumnFrost: null, frostFreeDays: null, yearsWithoutSpringFrost: null });
+        expect(c.rrYear === null).toBe(c.dryMonths === null);
+        expect(c.monthly.every((m) => (m.rr === null) === (c.rrYear === null))).toBe(true);
+        expect(c.source).toMatch(/voie synoptique/);
+      } else {
+        expect(c.frostDays).not.toBeNull();
+        expect(c.rrYear).not.toBeNull();
+        // Jours sans gel : null seulement quand une des deux gelées moyennes manque (Honolulu, Miami… : pas de gel).
+        if (c.frostFreeDays === null) expect(c.lastSpringFrost === null || c.firstAutumnFrost === null).toBe(true);
+      }
     }
     for (const c of ghcn.cities) if ('missing' in c) { expect(typeof c.reason).toBe('string'); expect(typeof c.country).toBe('string'); }
     // Pilote États-Unis (2026-09-22) : chaque ville US du CSV a une entrée (normales ou missing).

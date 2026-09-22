@@ -4,7 +4,7 @@ import { gzipSync } from 'node:zlib';
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { airportTier, dataUrl, inventoryYears, isAirport, parseDaily, parseInventory, parseStations, pickCandidates, readGz, type GhcnStation, type Inventory } from '../src/climate/sources/ghcn';
+import { airportTier, completeYearsSynoptic, dataUrl, inventoryYears, isAirport, parseDaily, parseInventory, parseStations, pickCandidates, readGz, type GhcnStation, type Inventory } from '../src/climate/sources/ghcn';
 
 const fixture = (f: string) => readFileSync(new URL(`./fixtures/${f}`, import.meta.url), 'utf8');
 
@@ -135,10 +135,15 @@ describe('parseDaily (by_station CSV)', () => {
   it('ne garde que 1991-2020, une journée par date, triée', () => {
     expect(days.map((d) => `${d.y}-${d.m}-${d.dd}`)).toEqual(['1998-10-1', '2005-7-30', '2005-7-31', '2015-1-1', '2015-1-2', '2015-1-9']);
   });
-  it('dixièmes -> unités ; TM = (TN + TX) / 2, TAVG ignoré', () => {
+  it('dixièmes -> unités ; TM = (TN + TX) / 2, TAVG gardé à part (`tavg`, seulement quand il est observé)', () => {
     expect(days[0]!.tn).toBeCloseTo(7.2); expect(days[0]!.tx).toBeCloseTo(15.6); expect(days[0]!.tm).toBeCloseTo(11.4); expect(days[0]!.rr).toBe(0);
-    expect(days[1]).toMatchObject({ tn: 15, tx: 30, tm: 22.5 });
+    expect(days[0]!.tavg).toBeCloseTo(11.7);
+    expect(days[1]).toMatchObject({ tn: 15, tx: 30, tm: 22.5, tavg: 22.8 });
     expect(days[3]!.tm).toBeCloseTo(-4.95);
+    expect('tavg' in days[3]!).toBe(false);
+    expect(completeYearsSynoptic(days)).toBe(0);
+    // TAVG rejeté (Q_FLAG) ou -9999 : absent.
+    expect(parseDaily('X,19980101,TAVG,117,,X,W,\nX,19980102,TAVG,-9999,,,W,\n').map((d) => 'tavg' in d)).toEqual([false, false]);
   });
   it('-9999 -> null ; Q_FLAG non vide -> null (et TM null si TN ou TX manque) ; trace T -> 0 ; élément non retenu ignoré', () => {
     expect(days[1]!.rr).toBeNull();

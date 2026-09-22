@@ -1,5 +1,5 @@
 {
- "_about": "Villes du filet mondial (docs/content/climate-normals-ghcn.json) : villes du CSV sans source nationale, par pays (`country` = code du CSV). `stationId` = station GHCN-Daily (NOAA NCEI, domaine public) la plus proche à 30 km au plus (distance orthodromique km() de src/climate/geo.ts, pénalité d'altitude 1 km par 10 m, écart d'altitude ≤ 300 m) comptant au moins 20 années complètes 1991-2020 (≥ 330 jours de TN et de TM) vérifiées sur les données téléchargées (candidats de pickCandidates() essayés dans l'ordre ; `note` quand une station plus proche a été écartée) ; `null` avec `reason` sinon — on ne force pas. Règle aéroport-d'abord (revue du 2026-09-22) : si une station d'aéroport à ≤ 15 km (nom, préfixe USW ou identifiant OMM — isAirport()) a ≥ 20 années complètes, elle est la référence quelle que soit la station la plus proche et quel que soit l'écart (cohérence avec les boîtes Wikipédia des autres villes, valeur conservatrice pour un jardin) ; sinon la station complète la plus proche (pénalité d'altitude inchangée, qui ne fait jamais passer une station coopérative devant un tel aéroport) ; la `note` nomme la station plus proche écartée. lat/lon/alt = la ville selon GeoNames (cities15000.txt puis cities500.txt, CC BY 4.0, https://download.geonames.org/export/dump/ ; alt = colonne dem), correspondance par nom (ou nom alternatif) et pays, latitude du CSV pour les homonymes, geonameId conservé. Écrite par normals-ghcn.ts ; une ville déjà listée garde sa station (rejouer avec --only).",
+ "_about": "Villes du filet mondial (docs/content/climate-normals-ghcn.json) : villes du CSV sans source nationale, par pays (`country` = code du CSV). `stationId` = station GHCN-Daily (NOAA NCEI, domaine public) la plus proche à 30 km au plus (distance orthodromique km() de src/climate/geo.ts, pénalité d'altitude 1 km par 10 m, écart d'altitude ≤ 300 m) comptant au moins 20 années complètes 1991-2020 (≥ 330 jours de TN et de TM) vérifiées sur les données téléchargées (candidats de pickCandidates() essayés dans l'ordre ; `note` quand une station plus proche a été écartée) ; `null` avec `reason` sinon — on ne force pas. Règle aéroport-d'abord (revue du 2026-09-22) : si une station d'aéroport à ≤ 15 km (nom, préfixe USW ou identifiant OMM — isAirport()) a ≥ 20 années complètes, elle est la référence quelle que soit la station la plus proche et quel que soit l'écart (cohérence avec les boîtes Wikipédia des autres villes, valeur conservatrice pour un jardin) ; sinon la station complète la plus proche (pénalité d'altitude inchangée, qui ne fait jamais passer une station coopérative devant un tel aéroport) ; la `note` nomme la station plus proche écartée. Voie synoptique (étape 6c, 2026-09-22) : quand aucune candidate n'est complète en TMIN + TMAX, les mêmes candidates sont reprises dans le même ordre avec normals-synoptic.ts (TAVG quotidien complet à ≥ 330 jours et TMIN/TMAX à ≥ 10 jours observés par mois, sur ≥ 20 années) ; `resolution: 'synoptic'` sur l'entrée, la `note` dit les jours de TMIN/TMAX par an ; gelées non mesurées. lat/lon/alt = la ville selon GeoNames (cities15000.txt puis cities500.txt, CC BY 4.0, https://download.geonames.org/export/dump/ ; alt = colonne dem), correspondance par nom (ou nom alternatif) et pays, latitude du CSV pour les homonymes, geonameId conservé. Écrite par normals-ghcn.ts ; une ville déjà listée garde sa station (rejouer avec --only).",
  "cities": [
   {
    "name": "Minneapolis",
@@ -5550,2252 +5550,6 @@
    "stationId": "UKE00108854"
   },
   {
-   "name": "Pékin",
-   "country": "CN",
-   "lat": 39.9075,
-   "lon": 116.39723,
-   "alt": 49,
-   "geonameId": 1816670,
-   "stationId": "CHM00054511"
-  },
-  {
-   "name": "Shanghai",
-   "country": "CN",
-   "lat": 31.22222,
-   "lon": 121.45806,
-   "alt": 12,
-   "geonameId": 1796236,
-   "stationId": "CHM00058362"
-  },
-  {
-   "name": "Canton",
-   "country": "CN",
-   "lat": 23.11667,
-   "lon": 113.25,
-   "alt": 15,
-   "geonameId": 1809858,
-   "stationId": "CHM00059287"
-  },
-  {
-   "name": "Harbin",
-   "country": "CN",
-   "lat": 45.75,
-   "lon": 126.65,
-   "alt": 140,
-   "geonameId": 2037013,
-   "stationId": "CHM00050953"
-  },
-  {
-   "name": "Shenyang",
-   "country": "CN",
-   "lat": 41.79222,
-   "lon": 123.43278,
-   "alt": 53,
-   "geonameId": 2034937,
-   "stationId": "CHM00054342"
-  },
-  {
-   "name": "Chengdu",
-   "country": "CN",
-   "lat": 30.66667,
-   "lon": 104.06667,
-   "alt": 499,
-   "geonameId": 1815286,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Kunming",
-   "country": "CN",
-   "lat": 25.03889,
-   "lon": 102.71833,
-   "alt": 1895,
-   "geonameId": 1804651,
-   "stationId": "CHM00056778"
-  },
-  {
-   "name": "Lhassa",
-   "country": "CN",
-   "lat": 29.65,
-   "lon": 91.1,
-   "alt": 3651,
-   "geonameId": 1280737,
-   "stationId": "CHM00055591"
-  },
-  {
-   "name": "Ürümqi",
-   "country": "CN",
-   "lat": 43.80096,
-   "lon": 87.60046,
-   "alt": 862,
-   "geonameId": 1529102,
-   "stationId": "CHM00051463"
-  },
-  {
-   "name": "Wuhan",
-   "country": "CN",
-   "lat": 30.58333,
-   "lon": 114.26667,
-   "alt": 20,
-   "geonameId": 1791247,
-   "stationId": "CHM00057494"
-  },
-  {
-   "name": "Zunyi",
-   "country": "CN",
-   "lat": 27.68667,
-   "lon": 106.90722,
-   "alt": 867,
-   "geonameId": 1783621,
-   "stationId": "CHM00057713"
-  },
-  {
-   "name": "Changsha",
-   "country": "CN",
-   "lat": 28.19874,
-   "lon": 112.97087,
-   "alt": 67,
-   "geonameId": 1815577,
-   "stationId": "CHM00057687"
-  },
-  {
-   "name": "Zhengzhou",
-   "country": "CN",
-   "lat": 34.75778,
-   "lon": 113.64861,
-   "alt": 104,
-   "geonameId": 1784658,
-   "stationId": "CHM00057083"
-  },
-  {
-   "name": "Handan",
-   "country": "CN",
-   "lat": 36.60999,
-   "lon": 114.48764,
-   "alt": 61,
-   "geonameId": 1808963,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Weifang",
-   "country": "CN",
-   "lat": 36.71,
-   "lon": 119.10194,
-   "alt": 30,
-   "geonameId": 1791681,
-   "stationId": "CHM00054843"
-  },
-  {
-   "name": "Korla",
-   "country": "CN",
-   "lat": 41.76055,
-   "lon": 86.15231,
-   "alt": 945,
-   "geonameId": 1529376,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (KORLA (CHM00051656, 2 km) : 1 a)"
-  },
-  {
-   "name": "Tongliao",
-   "country": "CN",
-   "lat": 43.6125,
-   "lon": 122.26528,
-   "alt": 182,
-   "geonameId": 2034400,
-   "stationId": "CHM00054135"
-  },
-  {
-   "name": "Haikou",
-   "country": "CN",
-   "lat": 20.03421,
-   "lon": 110.34651,
-   "alt": 9,
-   "geonameId": 1809078,
-   "stationId": "CHM00059758"
-  },
-  {
-   "name": "Guiyang",
-   "country": "CN",
-   "lat": 26.58333,
-   "lon": 106.71667,
-   "alt": 1087,
-   "geonameId": 1809461,
-   "stationId": "CHM00057816"
-  },
-  {
-   "name": "Chongqing",
-   "country": "CN",
-   "lat": 29.56026,
-   "lon": 106.55771,
-   "alt": 289,
-   "geonameId": 1814906,
-   "stationId": "CHM00057516"
-  },
-  {
-   "name": "Nanning",
-   "country": "CN",
-   "lat": 22.81667,
-   "lon": 108.31667,
-   "alt": 91,
-   "geonameId": 1799869,
-   "stationId": "CHM00059431"
-  },
-  {
-   "name": "Xi'an",
-   "country": "CN",
-   "lat": 34.25833,
-   "lon": 108.92861,
-   "alt": 416,
-   "geonameId": 1790630,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Xining",
-   "country": "CN",
-   "lat": 36.62554,
-   "lon": 101.75739,
-   "alt": 2275,
-   "geonameId": 1788852,
-   "stationId": "CHM00052866"
-  },
-  {
-   "name": "Tianjin",
-   "country": "CN",
-   "lat": 39.14222,
-   "lon": 117.17667,
-   "alt": 11,
-   "geonameId": 1792947,
-   "stationId": "CHM00054527"
-  },
-  {
-   "name": "Hangzhou",
-   "country": "CN",
-   "lat": 30.29365,
-   "lon": 120.16142,
-   "alt": 12,
-   "geonameId": 1808926,
-   "stationId": "CHM00058457"
-  },
-  {
-   "name": "Nankin",
-   "country": "CN",
-   "lat": 32.06167,
-   "lon": 118.77778,
-   "alt": 22,
-   "geonameId": 1799962,
-   "stationId": "CHM00058238"
-  },
-  {
-   "name": "Jinan",
-   "country": "CN",
-   "lat": 36.66833,
-   "lon": 116.99722,
-   "alt": 32,
-   "geonameId": 1805753,
-   "stationId": "CHM00054823"
-  },
-  {
-   "name": "Qingdao",
-   "country": "CN",
-   "lat": 36.06488,
-   "lon": 120.38042,
-   "alt": 16,
-   "geonameId": 1797929,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (QINGDAO (CHM00054857, 4.3 km) : 13 a)"
-  },
-  {
-   "name": "Xiamen",
-   "country": "CN",
-   "lat": 24.47979,
-   "lon": 118.08187,
-   "alt": 12,
-   "geonameId": 1790645,
-   "stationId": "CHM00059134"
-  },
-  {
-   "name": "Fuzhou",
-   "country": "CN",
-   "lat": 26.06139,
-   "lon": 119.30611,
-   "alt": 14,
-   "geonameId": 1810821,
-   "stationId": "CHM00058847"
-  },
-  {
-   "name": "Taiyuan",
-   "country": "CN",
-   "lat": 37.86944,
-   "lon": 112.56028,
-   "alt": 795,
-   "geonameId": 1793511,
-   "stationId": "CHM00053772"
-  },
-  {
-   "name": "Lanzhou",
-   "country": "CN",
-   "lat": 36.05701,
-   "lon": 103.83987,
-   "alt": 1521,
-   "geonameId": 1804430,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Hohhot",
-   "country": "CN",
-   "lat": 40.81056,
-   "lon": 111.65222,
-   "alt": 1051,
-   "geonameId": 2036892,
-   "stationId": "CHM00053463"
-  },
-  {
-   "name": "Ningbo",
-   "country": "CN",
-   "lat": 29.87819,
-   "lon": 121.54945,
-   "alt": 15,
-   "geonameId": 1799397,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Nanchang",
-   "country": "CN",
-   "lat": 28.68396,
-   "lon": 115.85306,
-   "alt": 20,
-   "geonameId": 1800163,
-   "stationId": "CHM00058606"
-  },
-  {
-   "name": "Hefei",
-   "country": "CN",
-   "lat": 31.86389,
-   "lon": 117.28083,
-   "alt": 24,
-   "geonameId": 1808722,
-   "stationId": "CHM00058321"
-  },
-  {
-   "name": "Shijiazhuang",
-   "country": "CN",
-   "lat": 38.04139,
-   "lon": 114.47861,
-   "alt": 77,
-   "geonameId": 1795270,
-   "stationId": "CHM00053698"
-  },
-  {
-   "name": "Wenzhou",
-   "country": "CN",
-   "lat": 27.99942,
-   "lon": 120.66682,
-   "alt": 10,
-   "geonameId": 1791388,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (RUIAN (CHM00058752, 24.1 km) : 13 a)"
-  },
-  {
-   "name": "Yinchuan",
-   "country": "CN",
-   "lat": 38.46806,
-   "lon": 106.27306,
-   "alt": 1117,
-   "geonameId": 1786657,
-   "stationId": "CHM00053614"
-  },
-  {
-   "name": "Baotou",
-   "country": "CN",
-   "lat": 40.6516,
-   "lon": 109.84389,
-   "alt": 1064,
-   "geonameId": 2038432,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Guilin",
-   "country": "CN",
-   "lat": 25.28022,
-   "lon": 110.29639,
-   "alt": 141,
-   "geonameId": 1809498,
-   "stationId": "CHM00057957"
-  },
-  {
-   "name": "Jilin",
-   "country": "CN",
-   "lat": 43.84652,
-   "lon": 126.5608,
-   "alt": 188,
-   "geonameId": 2036502,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Shenzhen",
-   "country": "CN",
-   "lat": 22.54554,
-   "lon": 114.0683,
-   "alt": 4,
-   "geonameId": 1795565,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Changchun",
-   "country": "CN",
-   "lat": 43.88,
-   "lon": 125.32278,
-   "alt": 206,
-   "geonameId": 2038180,
-   "stationId": "CHM00054161"
-  },
-  {
-   "name": "Delhi",
-   "country": "IN",
-   "lat": 28.65195,
-   "lon": 77.23149,
-   "alt": 227,
-   "geonameId": 1273294,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (NEW DELHI/SAFDARJUN (IN022021900, 8.3 km) : 1 a)"
-  },
-  {
-   "name": "Mumbai",
-   "country": "IN",
-   "lat": 19.07283,
-   "lon": 72.88261,
-   "alt": 8,
-   "geonameId": 1275339,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BOMBAY/SANTACRUZ (IN012070800, 6 km) : 0 a)"
-  },
-  {
-   "name": "Calcutta",
-   "country": "IN",
-   "lat": 22.56263,
-   "lon": 88.36304,
-   "alt": 11,
-   "geonameId": 1275004,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CALCUTTA/DUM DUM (IN024141500, 13.2 km) : 0 a)"
-  },
-  {
-   "name": "Bangalore",
-   "country": "IN",
-   "lat": 12.97194,
-   "lon": 77.59369,
-   "alt": 914,
-   "geonameId": 1277333,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BANGALORE (IN009010100, 1.3 km) : 0 a ; BANGALORE/HINDUSTAN (IN009012800, 4.9 km) : 2 a)"
-  },
-  {
-   "name": "Chennai",
-   "country": "IN",
-   "lat": 13.08784,
-   "lon": 80.27847,
-   "alt": 14,
-   "geonameId": 1264527,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MADRAS/MINAMBAKKAM (IN020040900, 14.2 km) : 0 a)"
-  },
-  {
-   "name": "Hubli",
-   "country": "IN",
-   "lat": 15.34776,
-   "lon": 75.13378,
-   "alt": 620,
-   "geonameId": 1269920,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Indore",
-   "country": "IN",
-   "lat": 22.71792,
-   "lon": 75.8333,
-   "alt": 550,
-   "geonameId": 1269743,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (INDORE (IN011170400, 3.4 km) : 2 a)"
-  },
-  {
-   "name": "Jodhpur",
-   "country": "IN",
-   "lat": 26.26841,
-   "lon": 73.00594,
-   "alt": 237,
-   "geonameId": 1268865,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (JODHPUR (IN019180500, 3.7 km) : 4 a)"
-  },
-  {
-   "name": "Guwahati",
-   "country": "IN",
-   "lat": 26.1844,
-   "lon": 91.7458,
-   "alt": 59,
-   "geonameId": 1271476,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (GAUHATI (IN003041800, 18.8 km) : 1 a)"
-  },
-  {
-   "name": "Gangtok",
-   "country": "IN",
-   "lat": 27.32574,
-   "lon": 88.61216,
-   "alt": 1654,
-   "geonameId": 1271631,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Srinagar",
-   "country": "IN",
-   "lat": 34.08565,
-   "lon": 74.80555,
-   "alt": 1589,
-   "geonameId": 1255634,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SRINAGAR (IN008010200, 2.5 km) : 0 a)"
-  },
-  {
-   "name": "Vijayawada",
-   "country": "IN",
-   "lat": 16.50745,
-   "lon": 80.6466,
-   "alt": 47,
-   "geonameId": 1253184,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (VIJAYAWADA/GANNAVA (IN001111600, 16.6 km) : 0 a)"
-  },
-  {
-   "name": "Hyderabad (IN)",
-   "country": "IN",
-   "lat": 17.38405,
-   "lon": 78.45636,
-   "alt": 515,
-   "geonameId": 1269843,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BEGUMPET        OBSY (IN001080500, 7.5 km) : 0 a)"
-  },
-  {
-   "name": "Kochi",
-   "country": "IN",
-   "lat": 9.93988,
-   "lon": 76.26022,
-   "alt": 9,
-   "geonameId": 1273874,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Leh",
-   "country": "IN",
-   "lat": 34.16504,
-   "lon": 77.58402,
-   "alt": 3502,
-   "geonameId": 1264976,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Shimla",
-   "country": "IN",
-   "lat": 31.10442,
-   "lon": 77.16662,
-   "alt": 2073,
-   "geonameId": 1256237,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SHIMLA (IN007101600, 0.5 km) : 0 a)"
-  },
-  {
-   "name": "Cherrapunji",
-   "country": "IN",
-   "lat": 25.30089,
-   "lon": 91.69619,
-   "alt": 1505,
-   "geonameId": 1274406,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Ahmedabad",
-   "country": "IN",
-   "lat": 23.02579,
-   "lon": 72.58727,
-   "alt": 56,
-   "geonameId": 1279233,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (AHMADABAD (IN005010600, 6.5 km) : 0 a)"
-  },
-  {
-   "name": "Surat",
-   "country": "IN",
-   "lat": 21.19594,
-   "lon": 72.83023,
-   "alt": 20,
-   "geonameId": 1255364,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SURAT (IN005171200, 0.5 km) : 0 a)"
-  },
-  {
-   "name": "Pune",
-   "country": "IN",
-   "lat": 18.51957,
-   "lon": 73.85535,
-   "alt": 554,
-   "geonameId": 1259229,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (POONA (IN012190100, 1.6 km) : 0 a)"
-  },
-  {
-   "name": "Jaipur",
-   "country": "IN",
-   "lat": 26.91962,
-   "lon": 75.78781,
-   "alt": 435,
-   "geonameId": 1269515,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (JAIPUR/SANGANER (IN019131301, 11.5 km) : 0 a)"
-  },
-  {
-   "name": "Kanpur",
-   "country": "IN",
-   "lat": 26.46523,
-   "lon": 80.34975,
-   "alt": 137,
-   "geonameId": 1267995,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Lucknow",
-   "country": "IN",
-   "lat": 26.83928,
-   "lon": 80.92313,
-   "alt": 126,
-   "geonameId": 1264733,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (LUCKNOW/AMAUSI (IN023351400, 10.7 km) : 0 a)"
-  },
-  {
-   "name": "Nagpur",
-   "country": "IN",
-   "lat": 21.14631,
-   "lon": 79.08491,
-   "alt": 319,
-   "geonameId": 1262180,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (NAGPUR SONEGAON (IN012141800, 6.3 km) : 0 a)"
-  },
-  {
-   "name": "Coimbatore",
-   "country": "IN",
-   "lat": 11.00555,
-   "lon": 76.96612,
-   "alt": 425,
-   "geonameId": 1273865,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (COIMBATORE/PEELAMED (IN020031700, 9.7 km) : 0 a)"
-  },
-  {
-   "name": "Vadodara",
-   "country": "IN",
-   "lat": 22.29941,
-   "lon": 73.20812,
-   "alt": 46,
-   "geonameId": 1253573,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Bhopal",
-   "country": "IN",
-   "lat": 23.25469,
-   "lon": 77.40289,
-   "alt": 523,
-   "geonameId": 1275841,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BHOPAL/BAIRAGARH (IN011351500, 6.3 km) : 0 a)"
-  },
-  {
-   "name": "Patna",
-   "country": "IN",
-   "lat": 25.59408,
-   "lon": 85.13563,
-   "alt": 53,
-   "geonameId": 1260086,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (PATNA (IN004102500, 3.6 km) : 0 a)"
-  },
-  {
-   "name": "Ludhiana",
-   "country": "IN",
-   "lat": 30.91204,
-   "lon": 75.85379,
-   "alt": 256,
-   "geonameId": 1264728,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Visakhapatnam",
-   "country": "IN",
-   "lat": 17.73308,
-   "lon": 83.31622,
-   "alt": 45,
-   "geonameId": 1258393,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (VISHAKHAPATNAM (IN001200200, 9 km) : 0 a)"
-  },
-  {
-   "name": "Amritsar",
-   "country": "IN",
-   "lat": 31.62234,
-   "lon": 74.87534,
-   "alt": 244,
-   "geonameId": 1278710,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (AMRITSAR (INM00042071, 12.2 km) : 0 a)"
-  },
-  {
-   "name": "Dehradun",
-   "country": "IN",
-   "lat": 30.32443,
-   "lon": 78.03392,
-   "alt": 664,
-   "geonameId": 1273313,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (DEHRADUN (IN023160900, 0.8 km) : 0 a)"
-  },
-  {
-   "name": "Ooty",
-   "country": "IN",
-   "lat": 11.4134,
-   "lon": 76.69521,
-   "alt": 2242,
-   "geonameId": 1253993,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Darjeeling",
-   "country": "IN",
-   "lat": 27.03333,
-   "lon": 88.26667,
-   "alt": 2127,
-   "geonameId": 1273467,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Tezpur",
-   "country": "IN",
-   "lat": 26.63333,
-   "lon": 92.8,
-   "alt": 74,
-   "geonameId": 1254710,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TEZPUR (IN003020100, 2.5 km) : 3 a)"
-  },
-  {
-   "name": "Sapporo",
-   "country": "JP",
-   "lat": 43.06667,
-   "lon": 141.35,
-   "alt": 26,
-   "geonameId": 2128295,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SAPPORO (JA000047412, 1.4 km) : 0 a ; OTARU (JA000047411, 30 km) : 0 a)"
-  },
-  {
-   "name": "Kushiro",
-   "country": "JP",
-   "lat": 42.975,
-   "lon": 144.37472,
-   "alt": 6,
-   "geonameId": 2129376,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (KUSHIRO (JA000047418, 5.5 km) : 0 a)"
-  },
-  {
-   "name": "Morioka",
-   "country": "JP",
-   "lat": 39.7,
-   "lon": 141.15,
-   "alt": 138,
-   "geonameId": 2111834,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MORIOKA (JA000047584, 1.5 km) : 0 a)"
-  },
-  {
-   "name": "Sendai",
-   "country": "JP",
-   "lat": 38.26667,
-   "lon": 140.86667,
-   "alt": 53,
-   "geonameId": 2111149,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SENDAI (JA000047590, 2.9 km) : 0 a)"
-  },
-  {
-   "name": "Niigata",
-   "country": "JP",
-   "lat": 37.92259,
-   "lon": 139.04125,
-   "alt": 1,
-   "geonameId": 1855431,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (NIIGATA (JA000047604, 1 km) : 0 a ; NIIGATA (JAW00043318, 7.3 km) : 0 a)"
-  },
-  {
-   "name": "Nagano",
-   "country": "JP",
-   "lat": 36.65,
-   "lon": 138.18333,
-   "alt": 372,
-   "geonameId": 1856215,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (NAGANO (JA000047610, 2.4 km) : 0 a)"
-  },
-  {
-   "name": "Tokyo",
-   "country": "JP",
-   "lat": 35.6895,
-   "lon": 139.69171,
-   "alt": 44,
-   "geonameId": 1850147,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TOKYO (JA000047662, 6.8 km) : 0 a ; YOKOHAMA (JA000047670, 28.8 km) : 0 a ; IRUMA (JAW00043309, 29.5 km) : 0 a)"
-  },
-  {
-   "name": "Nagoya",
-   "country": "JP",
-   "lat": 35.18147,
-   "lon": 136.90641,
-   "alt": 23,
-   "geonameId": 1856057,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (NAGOYA (JA000047636, 5.7 km) : 0 a ; GIFU (JA000047632, 27.4 km) : 0 a)"
-  },
-  {
-   "name": "Osaka",
-   "country": "JP",
-   "lat": 34.69379,
-   "lon": 135.50107,
-   "alt": 4,
-   "geonameId": 1853909,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (OSAKA (JAM00047772, 1.9 km) : 0 a ; KOBE (JA000047770, 26 km) : 0 a)"
-  },
-  {
-   "name": "Hiroshima",
-   "country": "JP",
-   "lat": 34.4,
-   "lon": 132.45,
-   "alt": 16,
-   "geonameId": 1862415,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (HIROSHIMA (JA000047765, 1.6 km) : 0 a ; KURE REG MET HQ (JA000047766, 21.5 km) : 0 a)"
-  },
-  {
-   "name": "Fukuoka",
-   "country": "JP",
-   "lat": 33.6,
-   "lon": 130.41667,
-   "alt": 3,
-   "geonameId": 1863967,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (FUKUOKA (JA000047807, 3.6 km) : 0 a ; BRADY (JAW00043316, 8.6 km) : 0 a ; IIZUKA (JA000047809, 26.7 km) : 0 a)"
-  },
-  {
-   "name": "Kagoshima",
-   "country": "JP",
-   "lat": 31.56667,
-   "lon": 130.55,
-   "alt": 6,
-   "geonameId": 1860827,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (KAGOSHIMA (JA000047827, 1.9 km) : 0 a)"
-  },
-  {
-   "name": "Naha",
-   "country": "JP",
-   "lat": 26.213,
-   "lon": 127.67851,
-   "alt": 1,
-   "geonameId": 1856035,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (NAHA (JA000047936, 1.5 km) : 10 a ; FUTENMA (JAW00042215, 9.3 km) : 10 a)"
-  },
-  {
-   "name": "Kyoto",
-   "country": "JP",
-   "lat": 35.02107,
-   "lon": 135.75385,
-   "alt": 50,
-   "geonameId": 1857910,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (KYOTO (JA000047759, 2 km) : 0 a)"
-  },
-  {
-   "name": "Kumamoto",
-   "country": "JP",
-   "lat": 32.80589,
-   "lon": 130.69181,
-   "alt": 9,
-   "geonameId": 1858421,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (KUMAMOTO (JA000047819, 1.4 km) : 0 a)"
-  },
-  {
-   "name": "Okayama",
-   "country": "JP",
-   "lat": 34.65,
-   "lon": 133.93333,
-   "alt": 5,
-   "geonameId": 1854383,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (OKAYAMA (JA000047768, 2.4 km) : 0 a)"
-  },
-  {
-   "name": "Shizuoka",
-   "country": "JP",
-   "lat": 34.98333,
-   "lon": 138.38333,
-   "alt": 23,
-   "geonameId": 1851717,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SHIZUOKA (JA000047656, 1.5 km) : 0 a)"
-  },
-  {
-   "name": "Kanazawa",
-   "country": "JP",
-   "lat": 36.6,
-   "lon": 136.61667,
-   "alt": -1,
-   "geonameId": 1860243,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (KANAZAWA (JA000047605, 2.4 km) : 0 a)"
-  },
-  {
-   "name": "Utsunomiya",
-   "country": "JP",
-   "lat": 36.56667,
-   "lon": 139.88333,
-   "alt": 137,
-   "geonameId": 1849053,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (UTSUNOMIYA (JA000047615, 2.4 km) : 0 a)"
-  },
-  {
-   "name": "Matsuyama",
-   "country": "JP",
-   "lat": 33.83916,
-   "lon": 132.76574,
-   "alt": 28,
-   "geonameId": 1926099,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MATSUYAMA (JA000047887, 2 km) : 0 a)"
-  },
-  {
-   "name": "Nagasaki",
-   "country": "JP",
-   "lat": 32.75,
-   "lon": 129.88333,
-   "alt": 15,
-   "geonameId": 1856177,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (NAGASAKI (JA000047817, 2.6 km) : 0 a)"
-  },
-  {
-   "name": "Toyama",
-   "country": "JP",
-   "lat": 36.7,
-   "lon": 137.21667,
-   "alt": 11,
-   "geonameId": 1849876,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TOYAMA (JA000047607, 2.4 km) : 0 a ; FUSHIKI (JA000047606, 18.6 km) : 0 a)"
-  },
-  {
-   "name": "Miyazaki",
-   "country": "JP",
-   "lat": 31.91667,
-   "lon": 131.41667,
-   "alt": 11,
-   "geonameId": 1856717,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MIYAZAKI (JA000047830, 1.8 km) : 0 a)"
-  },
-  {
-   "name": "Asahikawa",
-   "country": "JP",
-   "lat": 43.77063,
-   "lon": 142.36489,
-   "alt": 121,
-   "geonameId": 2130629,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ASAHIKAWA (JA000047407, 0.4 km) : 0 a)"
-  },
-  {
-   "name": "Akita",
-   "country": "JP",
-   "lat": 39.71667,
-   "lon": 140.11667,
-   "alt": 14,
-   "geonameId": 2113126,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (AKITA (JA000047582, 1.4 km) : 0 a)"
-  },
-  {
-   "name": "Takamatsu",
-   "country": "JP",
-   "lat": 34.33333,
-   "lon": 134.05,
-   "alt": 17,
-   "geonameId": 1851100,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TAKAMATSU (JA000047891, 1.8 km) : 0 a ; TADOTSU (JA000047890, 28.1 km) : 0 a)"
-  },
-  {
-   "name": "Koriyama",
-   "country": "JP",
-   "lat": 37.4,
-   "lon": 140.38333,
-   "alt": 236,
-   "geonameId": 2112141,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (FUKUSHIMA ARPT (JA000047595, 19.1 km) : 0 a)"
-  },
-  {
-   "name": "Séoul",
-   "country": "KR",
-   "lat": 37.566,
-   "lon": 126.9784,
-   "alt": 38,
-   "geonameId": 1835848,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SEOUL CITY (KSM00047108, 1 km) : 0 a)"
-  },
-  {
-   "name": "Busan",
-   "country": "KR",
-   "lat": 35.10168,
-   "lon": 129.03004,
-   "alt": 15,
-   "geonameId": 1838524,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BUSAN (KSM00047159, 0.3 km) : 0 a ; PUSAN AST - ROK K-9 (KSW00043213, 11.9 km) : 0 a)"
-  },
-  {
-   "name": "Andong",
-   "country": "KR",
-   "lat": 36.56636,
-   "lon": 128.72275,
-   "alt": 103,
-   "geonameId": 1846986,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Daegu",
-   "country": "KR",
-   "lat": 35.87028,
-   "lon": 128.59111,
-   "alt": 45,
-   "geonameId": 1835329,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Daejeon",
-   "country": "KR",
-   "lat": 36.34913,
-   "lon": 127.38493,
-   "alt": 58,
-   "geonameId": 1835235,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TAEJON (KSM00047133, 5.6 km) : 0 a)"
-  },
-  {
-   "name": "Gwangju",
-   "country": "KR",
-   "lat": 35.15472,
-   "lon": 126.91556,
-   "alt": 47,
-   "geonameId": 1841811,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Jeonju",
-   "country": "KR",
-   "lat": 35.82194,
-   "lon": 127.14889,
-   "alt": 44,
-   "geonameId": 1845457,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Jeju",
-   "country": "KR",
-   "lat": 33.50972,
-   "lon": 126.52194,
-   "alt": 19,
-   "geonameId": 1846266,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (JEJU (KSM00047184, 1.3 km) : 0 a)"
-  },
-  {
-   "name": "Cheongju",
-   "country": "KR",
-   "lat": 36.63722,
-   "lon": 127.48972,
-   "alt": 49,
-   "geonameId": 1845604,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Pohang",
-   "country": "KR",
-   "lat": 36.02917,
-   "lon": 129.36481,
-   "alt": 5,
-   "geonameId": 1839071,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (POHANG (KSM00047138, 1.4 km) : 0 a)"
-  },
-  {
-   "name": "Wonju",
-   "country": "KR",
-   "lat": 37.35139,
-   "lon": 127.94528,
-   "alt": 133,
-   "geonameId": 1833105,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Chuncheon",
-   "country": "KR",
-   "lat": 37.87472,
-   "lon": 127.73417,
-   "alt": 92,
-   "geonameId": 1845136,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CHUNCHEON (KSM00047101, 2.8 km) : 0 a)"
-  },
-  {
-   "name": "Pyongyang",
-   "country": "KP",
-   "lat": 39.03385,
-   "lon": 125.75432,
-   "alt": 43,
-   "geonameId": 1871859,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (PYONGYANG INTL (KNM00047058, 22.4 km) : 2 a)"
-  },
-  {
-   "name": "Taipei",
-   "country": "TW",
-   "lat": 25.05306,
-   "lon": 121.52639,
-   "alt": 5,
-   "geonameId": 1668341,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Kaohsiung",
-   "country": "TW",
-   "lat": 22.61626,
-   "lon": 120.31333,
-   "alt": 9,
-   "geonameId": 1673820,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Taichung",
-   "country": "TW",
-   "lat": 24.1469,
-   "lon": 120.6839,
-   "alt": 91,
-   "geonameId": 1668399,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Tainan",
-   "country": "TW",
-   "lat": 22.99083,
-   "lon": 120.21333,
-   "alt": 26,
-   "geonameId": 1668355,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Hualien",
-   "country": "TW",
-   "lat": 23.97694,
-   "lon": 121.60444,
-   "alt": 13,
-   "geonameId": 1674504,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Hong Kong",
-   "country": "HK",
-   "lat": 22.27832,
-   "lon": 114.17469,
-   "alt": 60,
-   "geonameId": 1819729,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Jakarta",
-   "country": "ID",
-   "lat": -6.21462,
-   "lon": 106.84513,
-   "alt": 16,
-   "geonameId": 1642911,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (JAKARTA/OBSERVATORY (ID000096745, 3.8 km) : 0 a ; JAKARTA/TANJUNG PRIOK (IDM00096741, 13 km) : 0 a ; SOEKARNO HATTA INTL (IDM00096749, 23.1 km) : 0 a)"
-  },
-  {
-   "name": "Kediri",
-   "country": "ID",
-   "lat": -7.81667,
-   "lon": 112.01667,
-   "alt": 74,
-   "geonameId": 1640660,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Bandung",
-   "country": "ID",
-   "lat": -6.92222,
-   "lon": 107.60694,
-   "alt": 714,
-   "geonameId": 1650357,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Surabaya",
-   "country": "ID",
-   "lat": -7.24917,
-   "lon": 112.75083,
-   "alt": 8,
-   "geonameId": 1625822,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SURABAYA/PERAK (IDM00096933, 5.2 km) : 0 a ; SURABAYA JUANDA (IDM00096935, 15.1 km) : 0 a)"
-  },
-  {
-   "name": "Medan",
-   "country": "ID",
-   "lat": 3.58333,
-   "lon": 98.66667,
-   "alt": 26,
-   "geonameId": 1214520,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (POLONIA (IDM00096035, 2.9 km) : 0 a ; MEDAN/BELAWAN (IDM00096033, 24.4 km) : 0 a)"
-  },
-  {
-   "name": "Palembang",
-   "country": "ID",
-   "lat": -2.91673,
-   "lon": 104.7458,
-   "alt": 5,
-   "geonameId": 1633070,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SULTAN MAHMUD BADARUDDIN II (IDM00096221, 5.4 km) : 0 a)"
-  },
-  {
-   "name": "Semarang",
-   "country": "ID",
-   "lat": -6.99306,
-   "lon": 110.42083,
-   "alt": 18,
-   "geonameId": 1627896,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SEMARANG (IDM00096837, 2.9 km) : 0 a ; ACHMAD YANI (IDM00096839, 5.5 km) : 0 a)"
-  },
-  {
-   "name": "Makassar",
-   "country": "ID",
-   "lat": -5.14861,
-   "lon": 119.43194,
-   "alt": 6,
-   "geonameId": 1622786,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (HASANUDDIN (IDM00097180, 16.6 km) : 0 a)"
-  },
-  {
-   "name": "Denpasar",
-   "country": "ID",
-   "lat": -8.65,
-   "lon": 115.21667,
-   "alt": 33,
-   "geonameId": 1645528,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (DENPASAR NGURAH RAI (IDM00097230, 12.3 km) : 0 a)"
-  },
-  {
-   "name": "Yogyakarta",
-   "country": "ID",
-   "lat": -7.80139,
-   "lon": 110.36472,
-   "alt": 110,
-   "geonameId": 1621177,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Pontianak",
-   "country": "ID",
-   "lat": -0.03194,
-   "lon": 109.325,
-   "alt": 2,
-   "geonameId": 1630789,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SUPADIO (IDM00096581, 15.9 km) : 0 a)"
-  },
-  {
-   "name": "Malang",
-   "country": "ID",
-   "lat": -7.9797,
-   "lon": 112.6304,
-   "alt": 452,
-   "geonameId": 1636722,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Bangkok",
-   "country": "TH",
-   "lat": 13.75398,
-   "lon": 100.50144,
-   "alt": 12,
-   "geonameId": 1609350,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BANGKOK METROPOLIS (TH000048455, 7.5 km) : 0 a ; DON MUANG (TH000048456, 21 km) : 0 a)"
-  },
-  {
-   "name": "Chiang Mai",
-   "country": "TH",
-   "lat": 18.79038,
-   "lon": 98.98468,
-   "alt": 313,
-   "geonameId": 1153671,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CHIANG MAI (TH000048327, 0.8 km) : 0 a)"
-  },
-  {
-   "name": "Ubon Ratchathani",
-   "country": "TH",
-   "lat": 15.23844,
-   "lon": 104.84866,
-   "alt": 125,
-   "geonameId": 1605245,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (UBON RATCHATHANI (TH000048407, 2.4 km) : 13 a)"
-  },
-  {
-   "name": "Khon Kaen",
-   "country": "TH",
-   "lat": 16.44671,
-   "lon": 102.833,
-   "alt": 167,
-   "geonameId": 1609776,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (KHON KAEN (TH000048381, 1.5 km) : 0 a)"
-  },
-  {
-   "name": "Phuket",
-   "country": "TH",
-   "lat": 7.89059,
-   "lon": 98.3981,
-   "alt": 28,
-   "geonameId": 1151254,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (PHUKET (TH000048564, 0.9 km) : 0 a ; PHUKET AIRPORT (TH000048565, 28.3 km) : 0 a)"
-  },
-  {
-   "name": "Udon Thani",
-   "country": "TH",
-   "lat": 17.41567,
-   "lon": 102.78589,
-   "alt": 177,
-   "geonameId": 1605239,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (UDON THANI (THW00041018, 3.9 km) : 0 a)"
-  },
-  {
-   "name": "Nakhon Ratchasima",
-   "country": "TH",
-   "lat": 14.97066,
-   "lon": 102.10196,
-   "alt": 187,
-   "geonameId": 1608529,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (NAKHON RATCHASIMA (TH000048431, 2.1 km) : 0 a)"
-  },
-  {
-   "name": "Hat Yai",
-   "country": "TH",
-   "lat": 7.00836,
-   "lon": 100.47668,
-   "alt": 12,
-   "geonameId": 1610780,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (HAT YAI (TH000048569, 11.2 km) : 0 a ; SONGKHLA (TH000048568, 26.3 km) : 13 a)"
-  },
-  {
-   "name": "Chiang Rai",
-   "country": "TH",
-   "lat": 19.90858,
-   "lon": 99.8325,
-   "alt": 401,
-   "geonameId": 1153669,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CHIANG RAI (TH000048303, 2.8 km) : 13 a)"
-  },
-  {
-   "name": "Sukhothai",
-   "country": "TH",
-   "lat": 17.00778,
-   "lon": 99.823,
-   "alt": 53,
-   "geonameId": 1150533,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Hanoï",
-   "country": "VN",
-   "lat": 21.0245,
-   "lon": 105.84117,
-   "alt": 10,
-   "geonameId": 1581130,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (NOIBAI INTL (VMM00048820, 22.1 km) : 0 a)"
-  },
-  {
-   "name": "Hô Chi Minh-Ville",
-   "country": "VN",
-   "lat": 10.82302,
-   "lon": 106.62965,
-   "alt": 7,
-   "geonameId": 1566083,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TAN SON HOA (VM000048900, 4.4 km) : 0 a)"
-  },
-  {
-   "name": "Cần Thơ",
-   "country": "VN",
-   "lat": 10.03711,
-   "lon": 105.78825,
-   "alt": 3,
-   "geonameId": 1586203,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Haiphong",
-   "country": "VN",
-   "lat": 20.86481,
-   "lon": 106.68345,
-   "alt": 12,
-   "geonameId": 1581298,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (PHU LIEN (VMM00048826, 8.9 km) : 0 a)"
-  },
-  {
-   "name": "Da Nang",
-   "country": "VN",
-   "lat": 16.06778,
-   "lon": 108.22083,
-   "alt": 11,
-   "geonameId": 1583992,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (DANANG INTL (VMM00048855, 3.5 km) : 0 a ; DA NANG (VMW00041003, 3 km) : 0 a ; MARBLE MTN (VMW00041024, 4.9 km) : 0 a)"
-  },
-  {
-   "name": "Hué",
-   "country": "VN",
-   "lat": 16.4619,
-   "lon": 107.59546,
-   "alt": 8,
-   "geonameId": 1580240,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Da Lat",
-   "country": "VN",
-   "lat": 11.94646,
-   "lon": 108.44193,
-   "alt": 1483,
-   "geonameId": 1584071,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Manille",
-   "country": "PH",
-   "lat": 14.6042,
-   "lon": 120.9822,
-   "alt": 13,
-   "geonameId": 1701668,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MANILA (RPW00041229, 6 km) : 0 a ; SCIENCE GARDEN (RP000098430, 4.9 km) : 10 a ; NINOY AQUINO INTERN (RP000098429, 9.9 km) : 0 a ; SANGLEY POINT (RPW00041224, 13.6 km) : 0 a)"
-  },
-  {
-   "name": "Cebu",
-   "country": "PH",
-   "lat": 10.31672,
-   "lon": 123.89071,
-   "alt": 37,
-   "geonameId": 1717512,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MACTAN CEBU INTL (RPM00098646, 9.7 km) : 0 a)"
-  },
-  {
-   "name": "Davao",
-   "country": "PH",
-   "lat": 7.07306,
-   "lon": 125.61278,
-   "alt": 13,
-   "geonameId": 1715348,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Baguio",
-   "country": "PH",
-   "lat": 16.41639,
-   "lon": 120.59306,
-   "alt": 1493,
-   "geonameId": 1728930,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BAGUIO (RPM00098328, 5.4 km) : 0 a)"
-  },
-  {
-   "name": "Iloilo",
-   "country": "PH",
-   "lat": 10.69694,
-   "lon": 122.56444,
-   "alt": 8,
-   "geonameId": 1711005,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ILOILO (RP000986370, 0.4 km) : 7 a)"
-  },
-  {
-   "name": "Kuala Lumpur",
-   "country": "MY",
-   "lat": 3.1412,
-   "lon": 101.68653,
-   "alt": 56,
-   "geonameId": 1735161,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SULTAN ABDUL AZIZ SHAH INTL (MYM00048647, 15.3 km) : 0 a)"
-  },
-  {
-   "name": "Kota Kinabalu",
-   "country": "MY",
-   "lat": 5.9749,
-   "lon": 116.0724,
-   "alt": 5,
-   "geonameId": 1733432,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (KOTA KINABALU INTL (MYM00096471, 4.8 km) : 0 a)"
-  },
-  {
-   "name": "George Town (Penang)",
-   "country": "MY",
-   "lat": 5.41123,
-   "lon": 100.33543,
-   "alt": 14,
-   "geonameId": 1735106,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (PENANG INTL (MYM00048601, 14.3 km) : 0 a)"
-  },
-  {
-   "name": "Singapour",
-   "country": "SG",
-   "lat": 1.28967,
-   "lon": 103.85007,
-   "alt": 23,
-   "geonameId": 1880252,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SINGAPORE CHANGI INTL (SNM00048698, 17.3 km) : 0 a)"
-  },
-  {
-   "name": "Yangon",
-   "country": "MM",
-   "lat": 16.80528,
-   "lon": 96.15611,
-   "alt": 30,
-   "geonameId": 1298824,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (YANGON INTL (BMM00048097, 11.6 km) : 0 a)"
-  },
-  {
-   "name": "Magway",
-   "country": "MM",
-   "lat": 20.14956,
-   "lon": 94.93246,
-   "alt": 60,
-   "geonameId": 1312609,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Mandalay",
-   "country": "MM",
-   "lat": 21.97473,
-   "lon": 96.08359,
-   "alt": 83,
-   "geonameId": 1311874,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MANDALAY (BMM00048042, 1.9 km) : 0 a)"
-  },
-  {
-   "name": "Phnom Penh",
-   "country": "KH",
-   "lat": 11.56245,
-   "lon": 104.91601,
-   "alt": 20,
-   "geonameId": 1821306,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (PHNOM PENH INTL (CBM00048991, 8 km) : 0 a)"
-  },
-  {
-   "name": "Vientiane",
-   "country": "LA",
-   "lat": 17.96667,
-   "lon": 102.6,
-   "alt": 174,
-   "geonameId": 1651944,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (WATTAY INTL (LAM00048940, 4.6 km) : 0 a)"
-  },
-  {
-   "name": "Dacca",
-   "country": "BD",
-   "lat": 23.7104,
-   "lon": 90.40744,
-   "alt": 23,
-   "geonameId": 1185241,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TEJGAON (BGM00041923, 8 km) : 0 a)"
-  },
-  {
-   "name": "Bogra",
-   "country": "BD",
-   "lat": 24.85098,
-   "lon": 89.37108,
-   "alt": 26,
-   "geonameId": 1337233,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BOGRA (BGM00041883, 0.4 km) : 0 a)"
-  },
-  {
-   "name": "Chittagong",
-   "country": "BD",
-   "lat": 22.3384,
-   "lon": 91.83168,
-   "alt": 15,
-   "geonameId": 1205733,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SHAH AMANAT INTL (BGM00041978, 10 km) : 0 a)"
-  },
-  {
-   "name": "Sylhet",
-   "country": "BD",
-   "lat": 24.89904,
-   "lon": 91.87198,
-   "alt": 26,
-   "geonameId": 1185099,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (OSMANY INTL (BGM00041891, 7.1 km) : 0 a)"
-  },
-  {
-   "name": "Khulna",
-   "country": "BD",
-   "lat": 22.80979,
-   "lon": 89.56439,
-   "alt": 8,
-   "geonameId": 1336135,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Colombo",
-   "country": "LK",
-   "lat": 6.93548,
-   "lon": 79.84868,
-   "alt": 7,
-   "geonameId": 1248991,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (COLOMBO (CEM00043466, 4.4 km) : 0 a)"
-  },
-  {
-   "name": "Kandy",
-   "country": "LK",
-   "lat": 7.2906,
-   "lon": 80.6336,
-   "alt": 500,
-   "geonameId": 1241622,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Nuwara Eliya",
-   "country": "LK",
-   "lat": 6.97078,
-   "lon": 80.78286,
-   "alt": 1868,
-   "geonameId": 1232783,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (NUWARA ELIYA (CE000434730, 1.8 km) : 13 a)"
-  },
-  {
-   "name": "Katmandou",
-   "country": "NP",
-   "lat": 27.70169,
-   "lon": 85.3206,
-   "alt": 1296,
-   "geonameId": 1283240,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (KATHMANDU AIRPORT (NP000444540, 4.6 km) : 10 a)"
-  },
-  {
-   "name": "Pokhara",
-   "country": "NP",
-   "lat": 28.26689,
-   "lon": 83.96851,
-   "alt": 1008,
-   "geonameId": 1282898,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Thimphou",
-   "country": "BT",
-   "lat": 27.46609,
-   "lon": 89.64191,
-   "alt": 2307,
-   "geonameId": 1252416,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Karachi",
-   "country": "PK",
-   "lat": 24.8608,
-   "lon": 67.0104,
-   "alt": 8,
-   "geonameId": 1174872,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (JINNAH INTL (PKM00041780, 16 km) : 0 a)"
-  },
-  {
-   "name": "Lahore",
-   "country": "PK",
-   "lat": 31.558,
-   "lon": 74.35071,
-   "alt": 216,
-   "geonameId": 1172451,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (LAHORE CITY (PK000041640, 1.9 km) : 0 a)"
-  },
-  {
-   "name": "Hyderabad (PK)",
-   "country": "PK",
-   "lat": 25.39689,
-   "lon": 68.37718,
-   "alt": 14,
-   "geonameId": 1176734,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (HYDERABAD AIRPORT (PKM00041764, 4.3 km) : 0 a)"
-  },
-  {
-   "name": "Jacobabad",
-   "country": "PK",
-   "lat": 28.28187,
-   "lon": 68.43761,
-   "alt": 60,
-   "geonameId": 1176515,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SHAHBAZ AB (PKM00041715, 1.2 km) : 0 a)"
-  },
-  {
-   "name": "Islamabad",
-   "country": "PK",
-   "lat": 33.72148,
-   "lon": 73.04329,
-   "alt": 579,
-   "geonameId": 1176615,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CHAKLALA (PKM00041571, 12.7 km) : 0 a)"
-  },
-  {
-   "name": "Peshawar",
-   "country": "PK",
-   "lat": 34.008,
-   "lon": 71.57849,
-   "alt": 340,
-   "geonameId": 1168197,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (PESHAWAR INTL (PKM00041530, 6.1 km) : 0 a)"
-  },
-  {
-   "name": "Faisalabad",
-   "country": "PK",
-   "lat": 31.41554,
-   "lon": 73.08969,
-   "alt": 186,
-   "geonameId": 1179400,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Multan",
-   "country": "PK",
-   "lat": 30.19679,
-   "lon": 71.47824,
-   "alt": 126,
-   "geonameId": 1169825,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MULTAN INTL (PKM00041675, 5.7 km) : 0 a)"
-  },
-  {
-   "name": "Quetta",
-   "country": "PK",
-   "lat": 30.18414,
-   "lon": 67.00141,
-   "alt": 1683,
-   "geonameId": 1167528,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (QUETTA (PKM00041660, 9.6 km) : 0 a)"
-  },
-  {
-   "name": "Gilgit",
-   "country": "PK",
-   "lat": 35.91869,
-   "lon": 74.31245,
-   "alt": 1467,
-   "geonameId": 1178338,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Kaboul",
-   "country": "AF",
-   "lat": 34.52813,
-   "lon": 69.17233,
-   "alt": 1798,
-   "geonameId": 1138958,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (KABUL INTL (AFM00040948, 5.6 km) : 0 a)"
-  },
-  {
-   "name": "Téhéran",
-   "country": "IR",
-   "lat": 35.69439,
-   "lon": 51.42151,
-   "alt": 1178,
-   "geonameId": 112931,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TEHRAN-MEHRABAD (IR000407540, 9.5 km) : 5 a)"
-  },
-  {
-   "name": "Ahvaz",
-   "country": "IR",
-   "lat": 31.31901,
-   "lon": 48.6842,
-   "alt": 23,
-   "geonameId": 144448,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (AHWAZ (IRM00040811, 7.7 km) : 0 a)"
-  },
-  {
-   "name": "Mashhad",
-   "country": "IR",
-   "lat": 36.29807,
-   "lon": 59.60567,
-   "alt": 980,
-   "geonameId": 124665,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MASHHAD (IR000040745, 4.2 km) : 18 a)"
-  },
-  {
-   "name": "Ispahan",
-   "country": "IR",
-   "lat": 32.65246,
-   "lon": 51.67462,
-   "alt": 1578,
-   "geonameId": 418863,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ESFAHAN SHAHID BEHESHTI INTL (IRM00040800, 20.7 km) : 0 a)"
-  },
-  {
-   "name": "Tabriz",
-   "country": "IR",
-   "lat": 38.08,
-   "lon": 46.2919,
-   "alt": 1396,
-   "geonameId": 113646,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TABRIZ (IR000040706, 1 km) : 17 a)"
-  },
-  {
-   "name": "Chiraz",
-   "country": "IR",
-   "lat": 29.61031,
-   "lon": 52.53113,
-   "alt": 1545,
-   "geonameId": 115019,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SHIRAZ (IR000040848, 8.6 km) : 18 a)"
-  },
-  {
-   "name": "Bandar Abbas",
-   "country": "IR",
-   "lat": 27.1865,
-   "lon": 56.2808,
-   "alt": 9,
-   "geonameId": 141681,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BANDAR ABBASS INTL (IRM00040875, 10.2 km) : 0 a)"
-  },
-  {
-   "name": "Rasht",
-   "country": "IR",
-   "lat": 37.27611,
-   "lon": 49.58862,
-   "alt": 4,
-   "geonameId": 118743,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ANZALI (IRM00040718, 23.8 km) : 0 a)"
-  },
-  {
-   "name": "Bagdad",
-   "country": "IQ",
-   "lat": 33.34058,
-   "lon": 44.40088,
-   "alt": 41,
-   "geonameId": 98182,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Bassorah",
-   "country": "IQ",
-   "lat": 30.50852,
-   "lon": 47.7804,
-   "alt": 4,
-   "geonameId": 99532,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Mossoul",
-   "country": "IQ",
-   "lat": 36.335,
-   "lon": 43.11889,
-   "alt": 228,
-   "geonameId": 99072,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Erbil",
-   "country": "IQ",
-   "lat": 36.19117,
-   "lon": 44.00943,
-   "alt": 429,
-   "geonameId": 95446,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Riyad",
-   "country": "SA",
-   "lat": 24.68773,
-   "lon": 46.72185,
-   "alt": 612,
-   "geonameId": 108410,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (RIYADH OBS. (O.A.P. (SA000040438, 1.8 km) : 8 a)"
-  },
-  {
-   "name": "Djeddah",
-   "country": "SA",
-   "lat": 21.49012,
-   "lon": 39.18624,
-   "alt": 7,
-   "geonameId": 105343,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (JEDDAH (KING ABDUL (SA000041024, 23.3 km) : 8 a)"
-  },
-  {
-   "name": "Abha",
-   "country": "SA",
-   "lat": 18.21639,
-   "lon": 42.50528,
-   "alt": 2228,
-   "geonameId": 110690,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ABHA (SAM00041112, 16.2 km) : 0 a)"
-  },
-  {
-   "name": "Médine",
-   "country": "SA",
-   "lat": 24.46861,
-   "lon": 39.61417,
-   "alt": 603,
-   "geonameId": 109223,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (AL-MADINAH (SA000040430, 12.5 km) : 11 a)"
-  },
-  {
-   "name": "Dubaï",
-   "country": "AE",
-   "lat": 25.07725,
-   "lon": 55.30927,
-   "alt": 24,
-   "geonameId": 292223,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (DUBAI INTL (AEM00041194, 20.5 km) : 0 a)"
-  },
-  {
-   "name": "Abou Dabi",
-   "country": "AE",
-   "lat": 24.45118,
-   "lon": 54.39696,
-   "alt": 6,
-   "geonameId": 292968,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ABU DHABI INTL (AEM00041217, 25.8 km) : 0 a)"
-  },
-  {
-   "name": "Mascate",
-   "country": "OM",
-   "lat": 23.58413,
-   "lon": 58.40778,
-   "alt": 14,
-   "geonameId": 287286,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SEEB INTL (MUM00041256, 12.7 km) : 0 a ; MINA SULTAN QABOOS (MUM00041258, 17.1 km) : 0 a)"
-  },
-  {
-   "name": "Salalah",
-   "country": "OM",
-   "lat": 17.01505,
-   "lon": 54.09237,
-   "alt": 13,
-   "geonameId": 286621,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SALALAH (MUM00041316, 2.7 km) : 0 a ; MINA SALALAH (MUM00041312, 12.1 km) : 0 a)"
-  },
-  {
-   "name": "Doha",
-   "country": "QA",
-   "lat": 25.28545,
-   "lon": 51.53096,
-   "alt": 11,
-   "geonameId": 290030,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (DOHA INTL (QAM00041170, 4.4 km) : 0 a)"
-  },
-  {
-   "name": "Koweït",
-   "country": "KW",
-   "lat": 29.367,
-   "lon": 47.97429,
-   "alt": 11,
-   "geonameId": 285787,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (KUWAIT INTERNATIONA (KU000405820, 16.1 km) : 6 a)"
-  },
-  {
-   "name": "Manama",
-   "country": "BH",
-   "lat": 26.22787,
-   "lon": 50.58565,
-   "alt": 12,
-   "geonameId": 290340,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BAHRAIN (INT. AIRPO (BA000041150, 7.8 km) : 0 a)"
-  },
-  {
-   "name": "Sanaa",
-   "country": "YE",
-   "lat": 15.35452,
-   "lon": 44.20646,
-   "alt": 2253,
-   "geonameId": 71137,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Aden",
-   "country": "YE",
-   "lat": 12.77957,
-   "lon": 45.03852,
-   "alt": 7,
-   "geonameId": 415189,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Amman",
-   "country": "JO",
-   "lat": 31.95522,
-   "lon": 35.94503,
-   "alt": 757,
-   "geonameId": 250441,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Aqaba",
-   "country": "JO",
-   "lat": 29.52667,
-   "lon": 35.00778,
-   "alt": 46,
-   "geonameId": 250774,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ELAT (IS000009972, 6.2 km) : 8 a)"
-  },
-  {
-   "name": "Tel Aviv",
-   "country": "IL",
-   "lat": 32.08088,
-   "lon": 34.78057,
-   "alt": 15,
-   "geonameId": 293397,
-   "stationId": "ISE00105694"
-  },
-  {
-   "name": "Jérusalem",
-   "country": "IL",
-   "lat": 31.76904,
-   "lon": 35.21633,
-   "alt": 786,
-   "geonameId": 281184,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Haïfa",
-   "country": "IL",
-   "lat": 32.81303,
-   "lon": 34.99928,
-   "alt": 101,
-   "geonameId": 294801,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
-   "name": "Eilat",
-   "country": "IL",
-   "lat": 29.55805,
-   "lon": 34.94821,
-   "alt": 63,
-   "geonameId": 295277,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ELAT (IS000009972, 0.9 km) : 8 a)"
-  },
-  {
-   "name": "Beyrouth",
-   "country": "LB",
-   "lat": 33.89332,
-   "lon": 35.50157,
-   "alt": 40,
-   "geonameId": 276781,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (RAFIC HARIRI INTL (LEM00040100, 8.1 km) : 0 a)"
-  },
-  {
-   "name": "Damas",
-   "country": "SY",
-   "lat": 33.5102,
-   "lon": 36.29128,
-   "alt": 701,
-   "geonameId": 170654,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (DAMASCUS INTL (SYM00040080, 23.5 km) : 0 a)"
-  },
-  {
-   "name": "Alep",
-   "country": "SY",
-   "lat": 36.20124,
-   "lon": 37.16117,
-   "alt": 401,
-   "geonameId": 170063,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ALEPPO (SYE00147760, 5.8 km) : 0 a)"
-  },
-  {
-   "name": "Malé",
-   "country": "MV",
-   "lat": 4.17521,
-   "lon": 73.50916,
-   "alt": 8,
-   "geonameId": 1282027,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MALE (MV000043555, 3.8 km) : 0 a)"
-  },
-  {
-   "name": "Oulan-Bator",
-   "country": "MN",
-   "lat": 47.90771,
-   "lon": 106.88324,
-   "alt": 1284,
-   "geonameId": 2028462,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CHINGGIS KHAAN INTL (MGM00044292, 11.3 km) : 0 a)"
-  },
-  {
-   "name": "Bandar Seri Begawan",
-   "country": "BN",
-   "lat": 4.89035,
-   "lon": 114.94006,
-   "alt": 10,
-   "geonameId": 1820906,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BRUNEI INTL (BXM00096315, 6.1 km) : 0 a)"
-  },
-  {
-   "name": "Dili",
-   "country": "TL",
-   "lat": -8.55861,
-   "lon": 125.57361,
-   "alt": 3,
-   "geonameId": 1645457,
-   "stationId": null,
-   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
-  },
-  {
    "name": "Le Cap",
    "country": "ZA",
    "lat": -33.92584,
@@ -9044,6 +6798,2318 @@
    "geonameId": 2377450,
    "stationId": null,
    "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (NOUAKCHOTT (MR000001442, 6.4 km) : 0 a)"
+  },
+  {
+   "name": "Sapporo",
+   "country": "JP",
+   "lat": 43.06667,
+   "lon": 141.35,
+   "alt": 26,
+   "geonameId": 2128295,
+   "stationId": "JA000047412",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 198 j/an, TMAX 334 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Kushiro",
+   "country": "JP",
+   "lat": 42.975,
+   "lon": 144.37472,
+   "alt": 6,
+   "geonameId": 2129376,
+   "stationId": "JA000047418",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 192 j/an, TMAX 326 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Morioka",
+   "country": "JP",
+   "lat": 39.7,
+   "lon": 141.15,
+   "alt": 138,
+   "geonameId": 2111834,
+   "stationId": "JA000047584",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 23 années, TMIN 191 j/an, TMAX 342 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Sendai",
+   "country": "JP",
+   "lat": 38.26667,
+   "lon": 140.86667,
+   "alt": 53,
+   "geonameId": 2111149,
+   "stationId": "JA000047590",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 205 j/an, TMAX 336 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Niigata",
+   "country": "JP",
+   "lat": 37.92259,
+   "lon": 139.04125,
+   "alt": 1,
+   "geonameId": 1855431,
+   "stationId": "JA000047604",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 24 années, TMIN 194 j/an, TMAX 335 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Nagano",
+   "country": "JP",
+   "lat": 36.65,
+   "lon": 138.18333,
+   "alt": 372,
+   "geonameId": 1856215,
+   "stationId": "JA000047610",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 23 années, TMIN 195 j/an, TMAX 349 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Tokyo",
+   "country": "JP",
+   "lat": 35.6895,
+   "lon": 139.69171,
+   "alt": 44,
+   "geonameId": 1850147,
+   "stationId": "JA000047662",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 208 j/an, TMAX 342 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Nagoya",
+   "country": "JP",
+   "lat": 35.18147,
+   "lon": 136.90641,
+   "alt": 23,
+   "geonameId": 1856057,
+   "stationId": "JA000047636",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 206 j/an, TMAX 350 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Osaka",
+   "country": "JP",
+   "lat": 34.69379,
+   "lon": 135.50107,
+   "alt": 4,
+   "geonameId": 1853909,
+   "stationId": "JAM00047772",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 202 j/an, TMAX 351 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Hiroshima",
+   "country": "JP",
+   "lat": 34.4,
+   "lon": 132.45,
+   "alt": 16,
+   "geonameId": 1862415,
+   "stationId": "JA000047765",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 24 années, TMIN 199 j/an, TMAX 347 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Fukuoka",
+   "country": "JP",
+   "lat": 33.6,
+   "lon": 130.41667,
+   "alt": 3,
+   "geonameId": 1863967,
+   "stationId": "JA000047807",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 197 j/an, TMAX 349 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Kagoshima",
+   "country": "JP",
+   "lat": 31.56667,
+   "lon": 130.55,
+   "alt": 6,
+   "geonameId": 1860827,
+   "stationId": "JA000047827",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 199 j/an, TMAX 348 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Naha",
+   "country": "JP",
+   "lat": 26.213,
+   "lon": 127.67851,
+   "alt": 1,
+   "geonameId": 1856035,
+   "stationId": "JA000047936",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 26 années, TMIN 269 j/an, TMAX 354 j/an en moyenne (gelées non mesurées)"
+  },
+  {
+   "name": "Kyoto",
+   "country": "JP",
+   "lat": 35.02107,
+   "lon": 135.75385,
+   "alt": 50,
+   "geonameId": 1857910,
+   "stationId": "JA000047759",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 28 années, TMIN 196 j/an, TMAX 346 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Kumamoto",
+   "country": "JP",
+   "lat": 32.80589,
+   "lon": 130.69181,
+   "alt": 9,
+   "geonameId": 1858421,
+   "stationId": "JA000047819",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 28 années, TMIN 197 j/an, TMAX 346 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Okayama",
+   "country": "JP",
+   "lat": 34.65,
+   "lon": 133.93333,
+   "alt": 5,
+   "geonameId": 1854383,
+   "stationId": "JA000047768",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 198 j/an, TMAX 347 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Shizuoka",
+   "country": "JP",
+   "lat": 34.98333,
+   "lon": 138.38333,
+   "alt": 23,
+   "geonameId": 1851717,
+   "stationId": "JA000047656",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 26 années, TMIN 209 j/an, TMAX 341 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Kanazawa",
+   "country": "JP",
+   "lat": 36.6,
+   "lon": 136.61667,
+   "alt": -1,
+   "geonameId": 1860243,
+   "stationId": "JA000047605",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 200 j/an, TMAX 337 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Utsunomiya",
+   "country": "JP",
+   "lat": 36.56667,
+   "lon": 139.88333,
+   "alt": 137,
+   "geonameId": 1849053,
+   "stationId": "JA000047615",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 27 années, TMIN 201 j/an, TMAX 345 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Matsuyama",
+   "country": "JP",
+   "lat": 33.83916,
+   "lon": 132.76574,
+   "alt": 28,
+   "geonameId": 1926099,
+   "stationId": "JA000047887",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 26 années, TMIN 207 j/an, TMAX 351 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Nagasaki",
+   "country": "JP",
+   "lat": 32.75,
+   "lon": 129.88333,
+   "alt": 15,
+   "geonameId": 1856177,
+   "stationId": "JA000047817",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 198 j/an, TMAX 347 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Toyama",
+   "country": "JP",
+   "lat": 36.7,
+   "lon": 137.21667,
+   "alt": 11,
+   "geonameId": 1849876,
+   "stationId": "JA000047607",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 27 années, TMIN 198 j/an, TMAX 338 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Miyazaki",
+   "country": "JP",
+   "lat": 31.91667,
+   "lon": 131.41667,
+   "alt": 11,
+   "geonameId": 1856717,
+   "stationId": "JA000047830",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 26 années, TMIN 201 j/an, TMAX 346 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Asahikawa",
+   "country": "JP",
+   "lat": 43.77063,
+   "lon": 142.36489,
+   "alt": 121,
+   "geonameId": 2130629,
+   "stationId": "JA000047407",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 193 j/an, TMAX 340 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Akita",
+   "country": "JP",
+   "lat": 39.71667,
+   "lon": 140.11667,
+   "alt": 14,
+   "geonameId": 2113126,
+   "stationId": "JA000047582",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 192 j/an, TMAX 333 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Takamatsu",
+   "country": "JP",
+   "lat": 34.33333,
+   "lon": 134.05,
+   "alt": 17,
+   "geonameId": 1851100,
+   "stationId": "JA000047891",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 204 j/an, TMAX 349 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Pékin",
+   "country": "CN",
+   "lat": 39.9075,
+   "lon": 116.39723,
+   "alt": 49,
+   "geonameId": 1816670,
+   "stationId": "CHM00054511"
+  },
+  {
+   "name": "Shanghai",
+   "country": "CN",
+   "lat": 31.22222,
+   "lon": 121.45806,
+   "alt": 12,
+   "geonameId": 1796236,
+   "stationId": "CHM00058362"
+  },
+  {
+   "name": "Canton",
+   "country": "CN",
+   "lat": 23.11667,
+   "lon": 113.25,
+   "alt": 15,
+   "geonameId": 1809858,
+   "stationId": "CHM00059287"
+  },
+  {
+   "name": "Harbin",
+   "country": "CN",
+   "lat": 45.75,
+   "lon": 126.65,
+   "alt": 140,
+   "geonameId": 2037013,
+   "stationId": "CHM00050953"
+  },
+  {
+   "name": "Shenyang",
+   "country": "CN",
+   "lat": 41.79222,
+   "lon": 123.43278,
+   "alt": 53,
+   "geonameId": 2034937,
+   "stationId": "CHM00054342"
+  },
+  {
+   "name": "Chengdu",
+   "country": "CN",
+   "lat": 30.66667,
+   "lon": 104.06667,
+   "alt": 499,
+   "geonameId": 1815286,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Kunming",
+   "country": "CN",
+   "lat": 25.03889,
+   "lon": 102.71833,
+   "alt": 1895,
+   "geonameId": 1804651,
+   "stationId": "CHM00056778"
+  },
+  {
+   "name": "Lhassa",
+   "country": "CN",
+   "lat": 29.65,
+   "lon": 91.1,
+   "alt": 3651,
+   "geonameId": 1280737,
+   "stationId": "CHM00055591"
+  },
+  {
+   "name": "Ürümqi",
+   "country": "CN",
+   "lat": 43.80096,
+   "lon": 87.60046,
+   "alt": 862,
+   "geonameId": 1529102,
+   "stationId": "CHM00051463"
+  },
+  {
+   "name": "Wuhan",
+   "country": "CN",
+   "lat": 30.58333,
+   "lon": 114.26667,
+   "alt": 20,
+   "geonameId": 1791247,
+   "stationId": "CHM00057494"
+  },
+  {
+   "name": "Zunyi",
+   "country": "CN",
+   "lat": 27.68667,
+   "lon": 106.90722,
+   "alt": 867,
+   "geonameId": 1783621,
+   "stationId": "CHM00057713"
+  },
+  {
+   "name": "Changsha",
+   "country": "CN",
+   "lat": 28.19874,
+   "lon": 112.97087,
+   "alt": 67,
+   "geonameId": 1815577,
+   "stationId": "CHM00057687"
+  },
+  {
+   "name": "Zhengzhou",
+   "country": "CN",
+   "lat": 34.75778,
+   "lon": 113.64861,
+   "alt": 104,
+   "geonameId": 1784658,
+   "stationId": "CHM00057083"
+  },
+  {
+   "name": "Handan",
+   "country": "CN",
+   "lat": 36.60999,
+   "lon": 114.48764,
+   "alt": 61,
+   "geonameId": 1808963,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Weifang",
+   "country": "CN",
+   "lat": 36.71,
+   "lon": 119.10194,
+   "alt": 30,
+   "geonameId": 1791681,
+   "stationId": "CHM00054843"
+  },
+  {
+   "name": "Korla",
+   "country": "CN",
+   "lat": 41.76055,
+   "lon": 86.15231,
+   "alt": 945,
+   "geonameId": 1529376,
+   "stationId": "CHM00051656",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 24 années, TMIN 271 j/an, TMAX 355 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Tongliao",
+   "country": "CN",
+   "lat": 43.6125,
+   "lon": 122.26528,
+   "alt": 182,
+   "geonameId": 2034400,
+   "stationId": "CHM00054135"
+  },
+  {
+   "name": "Haikou",
+   "country": "CN",
+   "lat": 20.03421,
+   "lon": 110.34651,
+   "alt": 9,
+   "geonameId": 1809078,
+   "stationId": "CHM00059758"
+  },
+  {
+   "name": "Guiyang",
+   "country": "CN",
+   "lat": 26.58333,
+   "lon": 106.71667,
+   "alt": 1087,
+   "geonameId": 1809461,
+   "stationId": "CHM00057816"
+  },
+  {
+   "name": "Chongqing",
+   "country": "CN",
+   "lat": 29.56026,
+   "lon": 106.55771,
+   "alt": 289,
+   "geonameId": 1814906,
+   "stationId": "CHM00057516"
+  },
+  {
+   "name": "Nanning",
+   "country": "CN",
+   "lat": 22.81667,
+   "lon": 108.31667,
+   "alt": 91,
+   "geonameId": 1799869,
+   "stationId": "CHM00059431"
+  },
+  {
+   "name": "Xi'an",
+   "country": "CN",
+   "lat": 34.25833,
+   "lon": 108.92861,
+   "alt": 416,
+   "geonameId": 1790630,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Xining",
+   "country": "CN",
+   "lat": 36.62554,
+   "lon": 101.75739,
+   "alt": 2275,
+   "geonameId": 1788852,
+   "stationId": "CHM00052866"
+  },
+  {
+   "name": "Tianjin",
+   "country": "CN",
+   "lat": 39.14222,
+   "lon": 117.17667,
+   "alt": 11,
+   "geonameId": 1792947,
+   "stationId": "CHM00054527"
+  },
+  {
+   "name": "Hangzhou",
+   "country": "CN",
+   "lat": 30.29365,
+   "lon": 120.16142,
+   "alt": 12,
+   "geonameId": 1808926,
+   "stationId": "CHM00058457"
+  },
+  {
+   "name": "Nankin",
+   "country": "CN",
+   "lat": 32.06167,
+   "lon": 118.77778,
+   "alt": 22,
+   "geonameId": 1799962,
+   "stationId": "CHM00058238"
+  },
+  {
+   "name": "Jinan",
+   "country": "CN",
+   "lat": 36.66833,
+   "lon": 116.99722,
+   "alt": 32,
+   "geonameId": 1805753,
+   "stationId": "CHM00054823"
+  },
+  {
+   "name": "Qingdao",
+   "country": "CN",
+   "lat": 36.06488,
+   "lon": 120.38042,
+   "alt": 16,
+   "geonameId": 1797929,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (QINGDAO (CHM00054857, 4.3 km) : 13 a / synoptique 13 a)"
+  },
+  {
+   "name": "Xiamen",
+   "country": "CN",
+   "lat": 24.47979,
+   "lon": 118.08187,
+   "alt": 12,
+   "geonameId": 1790645,
+   "stationId": "CHM00059134"
+  },
+  {
+   "name": "Fuzhou",
+   "country": "CN",
+   "lat": 26.06139,
+   "lon": 119.30611,
+   "alt": 14,
+   "geonameId": 1810821,
+   "stationId": "CHM00058847"
+  },
+  {
+   "name": "Taiyuan",
+   "country": "CN",
+   "lat": 37.86944,
+   "lon": 112.56028,
+   "alt": 795,
+   "geonameId": 1793511,
+   "stationId": "CHM00053772"
+  },
+  {
+   "name": "Lanzhou",
+   "country": "CN",
+   "lat": 36.05701,
+   "lon": 103.83987,
+   "alt": 1521,
+   "geonameId": 1804430,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Hohhot",
+   "country": "CN",
+   "lat": 40.81056,
+   "lon": 111.65222,
+   "alt": 1051,
+   "geonameId": 2036892,
+   "stationId": "CHM00053463"
+  },
+  {
+   "name": "Ningbo",
+   "country": "CN",
+   "lat": 29.87819,
+   "lon": 121.54945,
+   "alt": 15,
+   "geonameId": 1799397,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Nanchang",
+   "country": "CN",
+   "lat": 28.68396,
+   "lon": 115.85306,
+   "alt": 20,
+   "geonameId": 1800163,
+   "stationId": "CHM00058606"
+  },
+  {
+   "name": "Hefei",
+   "country": "CN",
+   "lat": 31.86389,
+   "lon": 117.28083,
+   "alt": 24,
+   "geonameId": 1808722,
+   "stationId": "CHM00058321"
+  },
+  {
+   "name": "Shijiazhuang",
+   "country": "CN",
+   "lat": 38.04139,
+   "lon": 114.47861,
+   "alt": 77,
+   "geonameId": 1795270,
+   "stationId": "CHM00053698"
+  },
+  {
+   "name": "Wenzhou",
+   "country": "CN",
+   "lat": 27.99942,
+   "lon": 120.66682,
+   "alt": 10,
+   "geonameId": 1791388,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (RUIAN (CHM00058752, 24.1 km) : 13 a / synoptique 14 a)"
+  },
+  {
+   "name": "Yinchuan",
+   "country": "CN",
+   "lat": 38.46806,
+   "lon": 106.27306,
+   "alt": 1117,
+   "geonameId": 1786657,
+   "stationId": "CHM00053614"
+  },
+  {
+   "name": "Baotou",
+   "country": "CN",
+   "lat": 40.6516,
+   "lon": 109.84389,
+   "alt": 1064,
+   "geonameId": 2038432,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Guilin",
+   "country": "CN",
+   "lat": 25.28022,
+   "lon": 110.29639,
+   "alt": 141,
+   "geonameId": 1809498,
+   "stationId": "CHM00057957"
+  },
+  {
+   "name": "Jilin",
+   "country": "CN",
+   "lat": 43.84652,
+   "lon": 126.5608,
+   "alt": 188,
+   "geonameId": 2036502,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Shenzhen",
+   "country": "CN",
+   "lat": 22.54554,
+   "lon": 114.0683,
+   "alt": 4,
+   "geonameId": 1795565,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Changchun",
+   "country": "CN",
+   "lat": 43.88,
+   "lon": 125.32278,
+   "alt": 206,
+   "geonameId": 2038180,
+   "stationId": "CHM00054161"
+  },
+  {
+   "name": "Delhi",
+   "country": "IN",
+   "lat": 28.65195,
+   "lon": 77.23149,
+   "alt": 227,
+   "geonameId": 1273294,
+   "stationId": "IN022021900",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 28 années, TMIN 312 j/an, TMAX 330 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Mumbai",
+   "country": "IN",
+   "lat": 19.07283,
+   "lon": 72.88261,
+   "alt": 8,
+   "geonameId": 1275339,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (BOMBAY/SANTACRUZ (IN012070800, 6 km) : 0 a / synoptique 14 a)"
+  },
+  {
+   "name": "Calcutta",
+   "country": "IN",
+   "lat": 22.56263,
+   "lon": 88.36304,
+   "alt": 11,
+   "geonameId": 1275004,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (CALCUTTA/DUM DUM (IN024141500, 13.2 km) : 0 a / synoptique 19 a)"
+  },
+  {
+   "name": "Bangalore",
+   "country": "IN",
+   "lat": 12.97194,
+   "lon": 77.59369,
+   "alt": 914,
+   "geonameId": 1277333,
+   "stationId": "IN009010100",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 30 années, TMIN 306 j/an, TMAX 335 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Chennai",
+   "country": "IN",
+   "lat": 13.08784,
+   "lon": 80.27847,
+   "alt": 14,
+   "geonameId": 1264527,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (MADRAS/MINAMBAKKAM (IN020040900, 14.2 km) : 0 a / synoptique 19 a)"
+  },
+  {
+   "name": "Hubli",
+   "country": "IN",
+   "lat": 15.34776,
+   "lon": 75.13378,
+   "alt": 620,
+   "geonameId": 1269920,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Indore",
+   "country": "IN",
+   "lat": 22.71792,
+   "lon": 75.8333,
+   "alt": 550,
+   "geonameId": 1269743,
+   "stationId": "IN011170400",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 22 années, TMIN 308 j/an, TMAX 324 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Jodhpur",
+   "country": "IN",
+   "lat": 26.26841,
+   "lon": 73.00594,
+   "alt": 237,
+   "geonameId": 1268865,
+   "stationId": "IN019180500",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 21 années, TMIN 315 j/an, TMAX 334 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Guwahati",
+   "country": "IN",
+   "lat": 26.1844,
+   "lon": 91.7458,
+   "alt": 59,
+   "geonameId": 1271476,
+   "stationId": "IN003041800",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 23 années, TMIN 307 j/an, TMAX 334 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Gangtok",
+   "country": "IN",
+   "lat": 27.32574,
+   "lon": 88.61216,
+   "alt": 1654,
+   "geonameId": 1271631,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Srinagar",
+   "country": "IN",
+   "lat": 34.08565,
+   "lon": 74.80555,
+   "alt": 1589,
+   "geonameId": 1255634,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (SRINAGAR (IN008010200, 2.5 km) : 0 a / synoptique 16 a)"
+  },
+  {
+   "name": "Vijayawada",
+   "country": "IN",
+   "lat": 16.50745,
+   "lon": 80.6466,
+   "alt": 47,
+   "geonameId": 1253184,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (VIJAYAWADA/GANNAVA (IN001111600, 16.6 km) : 0 a / synoptique 10 a)"
+  },
+  {
+   "name": "Hyderabad (IN)",
+   "country": "IN",
+   "lat": 17.38405,
+   "lon": 78.45636,
+   "alt": 515,
+   "geonameId": 1269843,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (BEGUMPET        OBSY (IN001080500, 7.5 km) : 0 a / synoptique 19 a)"
+  },
+  {
+   "name": "Kochi",
+   "country": "IN",
+   "lat": 9.93988,
+   "lon": 76.26022,
+   "alt": 9,
+   "geonameId": 1273874,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Leh",
+   "country": "IN",
+   "lat": 34.16504,
+   "lon": 77.58402,
+   "alt": 3502,
+   "geonameId": 1264976,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Shimla",
+   "country": "IN",
+   "lat": 31.10442,
+   "lon": 77.16662,
+   "alt": 2073,
+   "geonameId": 1256237,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (SHIMLA (IN007101600, 0.5 km) : 0 a / synoptique 1 a)"
+  },
+  {
+   "name": "Cherrapunji",
+   "country": "IN",
+   "lat": 25.30089,
+   "lon": 91.69619,
+   "alt": 1505,
+   "geonameId": 1274406,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Ahmedabad",
+   "country": "IN",
+   "lat": 23.02579,
+   "lon": 72.58727,
+   "alt": 56,
+   "geonameId": 1279233,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (AHMADABAD (IN005010600, 6.5 km) : 0 a / synoptique 14 a)"
+  },
+  {
+   "name": "Surat",
+   "country": "IN",
+   "lat": 21.19594,
+   "lon": 72.83023,
+   "alt": 20,
+   "geonameId": 1255364,
+   "stationId": "IN005171200",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 20 années, TMIN 313 j/an, TMAX 336 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Pune",
+   "country": "IN",
+   "lat": 18.51957,
+   "lon": 73.85535,
+   "alt": 554,
+   "geonameId": 1259229,
+   "stationId": "IN012190100",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 23 années, TMIN 314 j/an, TMAX 344 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Jaipur",
+   "country": "IN",
+   "lat": 26.91962,
+   "lon": 75.78781,
+   "alt": 435,
+   "geonameId": 1269515,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (JAIPUR/SANGANER (IN019131301, 11.5 km) : 0 a / synoptique 19 a)"
+  },
+  {
+   "name": "Kanpur",
+   "country": "IN",
+   "lat": 26.46523,
+   "lon": 80.34975,
+   "alt": 137,
+   "geonameId": 1267995,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Lucknow",
+   "country": "IN",
+   "lat": 26.83928,
+   "lon": 80.92313,
+   "alt": 126,
+   "geonameId": 1264733,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (LUCKNOW/AMAUSI (IN023351400, 10.7 km) : 0 a / synoptique 17 a)"
+  },
+  {
+   "name": "Nagpur",
+   "country": "IN",
+   "lat": 21.14631,
+   "lon": 79.08491,
+   "alt": 319,
+   "geonameId": 1262180,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (NAGPUR SONEGAON (IN012141800, 6.3 km) : 0 a / synoptique 19 a)"
+  },
+  {
+   "name": "Coimbatore",
+   "country": "IN",
+   "lat": 11.00555,
+   "lon": 76.96612,
+   "alt": 425,
+   "geonameId": 1273865,
+   "stationId": "IN020031700",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 30 années, TMIN 298 j/an, TMAX 319 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Vadodara",
+   "country": "IN",
+   "lat": 22.29941,
+   "lon": 73.20812,
+   "alt": 46,
+   "geonameId": 1253573,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Bhopal",
+   "country": "IN",
+   "lat": 23.25469,
+   "lon": 77.40289,
+   "alt": 523,
+   "geonameId": 1275841,
+   "stationId": "IN011351500",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 23 années, TMIN 306 j/an, TMAX 327 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Patna",
+   "country": "IN",
+   "lat": 25.59408,
+   "lon": 85.13563,
+   "alt": 53,
+   "geonameId": 1260086,
+   "stationId": "IN004102500",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 23 années, TMIN 302 j/an, TMAX 306 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Ludhiana",
+   "country": "IN",
+   "lat": 30.91204,
+   "lon": 75.85379,
+   "alt": 256,
+   "geonameId": 1264728,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Visakhapatnam",
+   "country": "IN",
+   "lat": 17.73308,
+   "lon": 83.31622,
+   "alt": 45,
+   "geonameId": 1258393,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (VISHAKHAPATNAM (IN001200200, 9 km) : 0 a / synoptique 5 a)"
+  },
+  {
+   "name": "Amritsar",
+   "country": "IN",
+   "lat": 31.62234,
+   "lon": 74.87534,
+   "alt": 244,
+   "geonameId": 1278710,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (AMRITSAR (INM00042071, 12.2 km) : 0 a / synoptique 19 a)"
+  },
+  {
+   "name": "Dehradun",
+   "country": "IN",
+   "lat": 30.32443,
+   "lon": 78.03392,
+   "alt": 664,
+   "geonameId": 1273313,
+   "stationId": "IN023160900",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 20 années, TMIN 308 j/an, TMAX 333 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Ooty",
+   "country": "IN",
+   "lat": 11.4134,
+   "lon": 76.69521,
+   "alt": 2242,
+   "geonameId": 1253993,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Darjeeling",
+   "country": "IN",
+   "lat": 27.03333,
+   "lon": 88.26667,
+   "alt": 2127,
+   "geonameId": 1273467,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Tezpur",
+   "country": "IN",
+   "lat": 26.63333,
+   "lon": 92.8,
+   "alt": 74,
+   "geonameId": 1254710,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (TEZPUR (IN003020100, 2.5 km) : 3 a / synoptique 15 a)"
+  },
+  {
+   "name": "Séoul",
+   "country": "KR",
+   "lat": 37.566,
+   "lon": 126.9784,
+   "alt": 38,
+   "geonameId": 1835848,
+   "stationId": "KSM00047108",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 217 j/an, TMAX 348 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Busan",
+   "country": "KR",
+   "lat": 35.10168,
+   "lon": 129.03004,
+   "alt": 15,
+   "geonameId": 1838524,
+   "stationId": "KSM00047159",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 219 j/an, TMAX 350 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Andong",
+   "country": "KR",
+   "lat": 36.56636,
+   "lon": 128.72275,
+   "alt": 103,
+   "geonameId": 1846986,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Daegu",
+   "country": "KR",
+   "lat": 35.87028,
+   "lon": 128.59111,
+   "alt": 45,
+   "geonameId": 1835329,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Daejeon",
+   "country": "KR",
+   "lat": 36.34913,
+   "lon": 127.38493,
+   "alt": 58,
+   "geonameId": 1835235,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (TAEJON (KSM00047133, 5.6 km) : 0 a / synoptique 14 a)"
+  },
+  {
+   "name": "Gwangju",
+   "country": "KR",
+   "lat": 35.15472,
+   "lon": 126.91556,
+   "alt": 47,
+   "geonameId": 1841811,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Jeonju",
+   "country": "KR",
+   "lat": 35.82194,
+   "lon": 127.14889,
+   "alt": 44,
+   "geonameId": 1845457,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Jeju",
+   "country": "KR",
+   "lat": 33.50972,
+   "lon": 126.52194,
+   "alt": 19,
+   "geonameId": 1846266,
+   "stationId": "KSM00047184",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 23 années, TMIN 203 j/an, TMAX 335 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Cheongju",
+   "country": "KR",
+   "lat": 36.63722,
+   "lon": 127.48972,
+   "alt": 49,
+   "geonameId": 1845604,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Pohang",
+   "country": "KR",
+   "lat": 36.02917,
+   "lon": 129.36481,
+   "alt": 5,
+   "geonameId": 1839071,
+   "stationId": "KSM00047138",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 210 j/an, TMAX 347 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Wonju",
+   "country": "KR",
+   "lat": 37.35139,
+   "lon": 127.94528,
+   "alt": 133,
+   "geonameId": 1833105,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Chuncheon",
+   "country": "KR",
+   "lat": 37.87472,
+   "lon": 127.73417,
+   "alt": 92,
+   "geonameId": 1845136,
+   "stationId": "KSM00047101",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 215 j/an, TMAX 347 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Pyongyang",
+   "country": "KP",
+   "lat": 39.03385,
+   "lon": 125.75432,
+   "alt": 43,
+   "geonameId": 1871859,
+   "stationId": "KNM00047058",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 23 années, TMIN 225 j/an, TMAX 350 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Taipei",
+   "country": "TW",
+   "lat": 25.05306,
+   "lon": 121.52639,
+   "alt": 5,
+   "geonameId": 1668341,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Kaohsiung",
+   "country": "TW",
+   "lat": 22.61626,
+   "lon": 120.31333,
+   "alt": 9,
+   "geonameId": 1673820,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Taichung",
+   "country": "TW",
+   "lat": 24.1469,
+   "lon": 120.6839,
+   "alt": 91,
+   "geonameId": 1668399,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Tainan",
+   "country": "TW",
+   "lat": 22.99083,
+   "lon": 120.21333,
+   "alt": 26,
+   "geonameId": 1668355,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Hualien",
+   "country": "TW",
+   "lat": 23.97694,
+   "lon": 121.60444,
+   "alt": 13,
+   "geonameId": 1674504,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Hong Kong",
+   "country": "HK",
+   "lat": 22.27832,
+   "lon": 114.17469,
+   "alt": 60,
+   "geonameId": 1819729,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Jakarta",
+   "country": "ID",
+   "lat": -6.21462,
+   "lon": 106.84513,
+   "alt": 16,
+   "geonameId": 1642911,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (JAKARTA/OBSERVATORY (ID000096745, 3.8 km) : 0 a / synoptique 13 a ; JAKARTA/TANJUNG PRIOK (IDM00096741, 13 km) : 0 a / synoptique 12 a ; SOEKARNO HATTA INTL (IDM00096749, 23.1 km) : 0 a / synoptique 18 a)"
+  },
+  {
+   "name": "Kediri",
+   "country": "ID",
+   "lat": -7.81667,
+   "lon": 112.01667,
+   "alt": 74,
+   "geonameId": 1640660,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Bandung",
+   "country": "ID",
+   "lat": -6.92222,
+   "lon": 107.60694,
+   "alt": 714,
+   "geonameId": 1650357,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Surabaya",
+   "country": "ID",
+   "lat": -7.24917,
+   "lon": 112.75083,
+   "alt": 8,
+   "geonameId": 1625822,
+   "stationId": "IDM00096935",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 24 années, TMIN 246 j/an, TMAX 310 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée) ; SURABAYA/PERAK (IDM00096933, 5.2 km) n'a que 0 années complètes 1991-2020 (14 en synoptique)"
+  },
+  {
+   "name": "Medan",
+   "country": "ID",
+   "lat": 3.58333,
+   "lon": 98.66667,
+   "alt": 26,
+   "geonameId": 1214520,
+   "stationId": "IDM00096035",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 26 années, TMIN 251 j/an, TMAX 295 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Palembang",
+   "country": "ID",
+   "lat": -2.91673,
+   "lon": 104.7458,
+   "alt": 5,
+   "geonameId": 1633070,
+   "stationId": "IDM00096221",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 22 années, TMIN 258 j/an, TMAX 288 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Semarang",
+   "country": "ID",
+   "lat": -6.99306,
+   "lon": 110.42083,
+   "alt": 18,
+   "geonameId": 1627896,
+   "stationId": "IDM00096839",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 22 années, TMIN 246 j/an, TMAX 295 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée) ; SEMARANG (IDM00096837, 2.9 km) n'a que 0 années complètes 1991-2020 (13 en synoptique)"
+  },
+  {
+   "name": "Makassar",
+   "country": "ID",
+   "lat": -5.14861,
+   "lon": 119.43194,
+   "alt": 6,
+   "geonameId": 1622786,
+   "stationId": "IDM00097180",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 21 années, TMIN 212 j/an, TMAX 283 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Denpasar",
+   "country": "ID",
+   "lat": -8.65,
+   "lon": 115.21667,
+   "alt": 33,
+   "geonameId": 1645528,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (DENPASAR NGURAH RAI (IDM00097230, 12.3 km) : 0 a / synoptique 18 a)"
+  },
+  {
+   "name": "Yogyakarta",
+   "country": "ID",
+   "lat": -7.80139,
+   "lon": 110.36472,
+   "alt": 110,
+   "geonameId": 1621177,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Pontianak",
+   "country": "ID",
+   "lat": -0.03194,
+   "lon": 109.325,
+   "alt": 2,
+   "geonameId": 1630789,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (SUPADIO (IDM00096581, 15.9 km) : 0 a / synoptique 19 a)"
+  },
+  {
+   "name": "Malang",
+   "country": "ID",
+   "lat": -7.9797,
+   "lon": 112.6304,
+   "alt": 452,
+   "geonameId": 1636722,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Bangkok",
+   "country": "TH",
+   "lat": 13.75398,
+   "lon": 100.50144,
+   "alt": 12,
+   "geonameId": 1609350,
+   "stationId": "TH000048455",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 27 années, TMIN 289 j/an, TMAX 350 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Chiang Mai",
+   "country": "TH",
+   "lat": 18.79038,
+   "lon": 98.98468,
+   "alt": 313,
+   "geonameId": 1153671,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (CHIANG MAI (TH000048327, 0.8 km) : 0 a / synoptique 19 a)"
+  },
+  {
+   "name": "Ubon Ratchathani",
+   "country": "TH",
+   "lat": 15.23844,
+   "lon": 104.84866,
+   "alt": 125,
+   "geonameId": 1605245,
+   "stationId": "TH000048407",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 23 années, TMIN 321 j/an, TMAX 360 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Khon Kaen",
+   "country": "TH",
+   "lat": 16.44671,
+   "lon": 102.833,
+   "alt": 167,
+   "geonameId": 1609776,
+   "stationId": "TH000048381",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 21 années, TMIN 264 j/an, TMAX 347 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Phuket",
+   "country": "TH",
+   "lat": 7.89059,
+   "lon": 98.3981,
+   "alt": 28,
+   "geonameId": 1151254,
+   "stationId": "TH000048564",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 20 années, TMIN 278 j/an, TMAX 338 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Udon Thani",
+   "country": "TH",
+   "lat": 17.41567,
+   "lon": 102.78589,
+   "alt": 177,
+   "geonameId": 1605239,
+   "stationId": "THW00041018",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 23 années, TMIN 279 j/an, TMAX 348 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Nakhon Ratchasima",
+   "country": "TH",
+   "lat": 14.97066,
+   "lon": 102.10196,
+   "alt": 187,
+   "geonameId": 1608529,
+   "stationId": "TH000048431",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 28 années, TMIN 292 j/an, TMAX 350 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Hat Yai",
+   "country": "TH",
+   "lat": 7.00836,
+   "lon": 100.47668,
+   "alt": 12,
+   "geonameId": 1610780,
+   "stationId": "TH000048569",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 28 années, TMIN 270 j/an, TMAX 297 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Chiang Rai",
+   "country": "TH",
+   "lat": 19.90858,
+   "lon": 99.8325,
+   "alt": 401,
+   "geonameId": 1153669,
+   "stationId": "TH000048303",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 28 années, TMIN 325 j/an, TMAX 358 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Sukhothai",
+   "country": "TH",
+   "lat": 17.00778,
+   "lon": 99.823,
+   "alt": 53,
+   "geonameId": 1150533,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Hanoï",
+   "country": "VN",
+   "lat": 21.0245,
+   "lon": 105.84117,
+   "alt": 10,
+   "geonameId": 1581130,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (NOIBAI INTL (VMM00048820, 22.1 km) : 0 a / synoptique 1 a)"
+  },
+  {
+   "name": "Hô Chi Minh-Ville",
+   "country": "VN",
+   "lat": 10.82302,
+   "lon": 106.62965,
+   "alt": 7,
+   "geonameId": 1566083,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (TAN SON HOA (VM000048900, 4.4 km) : 0 a / synoptique 12 a)"
+  },
+  {
+   "name": "Cần Thơ",
+   "country": "VN",
+   "lat": 10.03711,
+   "lon": 105.78825,
+   "alt": 3,
+   "geonameId": 1586203,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Haiphong",
+   "country": "VN",
+   "lat": 20.86481,
+   "lon": 106.68345,
+   "alt": 12,
+   "geonameId": 1581298,
+   "stationId": "VMM00048826",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 24 années, TMIN 240 j/an, TMAX 328 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Da Nang",
+   "country": "VN",
+   "lat": 16.06778,
+   "lon": 108.22083,
+   "alt": 11,
+   "geonameId": 1583992,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (DANANG INTL (VMM00048855, 3.5 km) : 0 a / synoptique 10 a ; DA NANG (VMW00041003, 3 km) : 0 a / synoptique 0 a ; MARBLE MTN (VMW00041024, 4.9 km) : 0 a / synoptique 0 a)"
+  },
+  {
+   "name": "Hué",
+   "country": "VN",
+   "lat": 16.4619,
+   "lon": 107.59546,
+   "alt": 8,
+   "geonameId": 1580240,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Da Lat",
+   "country": "VN",
+   "lat": 11.94646,
+   "lon": 108.44193,
+   "alt": 1483,
+   "geonameId": 1584071,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Manille",
+   "country": "PH",
+   "lat": 14.6042,
+   "lon": 120.9822,
+   "alt": 13,
+   "geonameId": 1701668,
+   "stationId": "RPW00041229",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 21 années, TMIN 265 j/an, TMAX 326 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Cebu",
+   "country": "PH",
+   "lat": 10.31672,
+   "lon": 123.89071,
+   "alt": 37,
+   "geonameId": 1717512,
+   "stationId": "RPM00098646",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 28 années, TMIN 229 j/an, TMAX 300 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Davao",
+   "country": "PH",
+   "lat": 7.07306,
+   "lon": 125.61278,
+   "alt": 13,
+   "geonameId": 1715348,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Baguio",
+   "country": "PH",
+   "lat": 16.41639,
+   "lon": 120.59306,
+   "alt": 1493,
+   "geonameId": 1728930,
+   "stationId": "RPM00098328",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 28 années, TMIN 293 j/an, TMAX 306 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Iloilo",
+   "country": "PH",
+   "lat": 10.69694,
+   "lon": 122.56444,
+   "alt": 8,
+   "geonameId": 1711005,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (ILOILO (RP000986370, 0.4 km) : 7 a / synoptique 14 a)"
+  },
+  {
+   "name": "Kuala Lumpur",
+   "country": "MY",
+   "lat": 3.1412,
+   "lon": 101.68653,
+   "alt": 56,
+   "geonameId": 1735161,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (SULTAN ABDUL AZIZ SHAH INTL (MYM00048647, 15.3 km) : 0 a / synoptique 19 a)"
+  },
+  {
+   "name": "Kota Kinabalu",
+   "country": "MY",
+   "lat": 5.9749,
+   "lon": 116.0724,
+   "alt": 5,
+   "geonameId": 1733432,
+   "stationId": "MYM00096471",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 21 années, TMIN 218 j/an, TMAX 271 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "George Town (Penang)",
+   "country": "MY",
+   "lat": 5.41123,
+   "lon": 100.33543,
+   "alt": 14,
+   "geonameId": 1735106,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (PENANG INTL (MYM00048601, 14.3 km) : 0 a / synoptique 19 a)"
+  },
+  {
+   "name": "Singapour",
+   "country": "SG",
+   "lat": 1.28967,
+   "lon": 103.85007,
+   "alt": 23,
+   "geonameId": 1880252,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (SINGAPORE CHANGI INTL (SNM00048698, 17.3 km) : 0 a / synoptique 17 a)"
+  },
+  {
+   "name": "Yangon",
+   "country": "MM",
+   "lat": 16.80528,
+   "lon": 96.15611,
+   "alt": 30,
+   "geonameId": 1298824,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (YANGON INTL (BMM00048097, 11.6 km) : 0 a / synoptique 15 a)"
+  },
+  {
+   "name": "Magway",
+   "country": "MM",
+   "lat": 20.14956,
+   "lon": 94.93246,
+   "alt": 60,
+   "geonameId": 1312609,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Mandalay",
+   "country": "MM",
+   "lat": 21.97473,
+   "lon": 96.08359,
+   "alt": 83,
+   "geonameId": 1311874,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (MANDALAY (BMM00048042, 1.9 km) : 0 a / synoptique 6 a)"
+  },
+  {
+   "name": "Phnom Penh",
+   "country": "KH",
+   "lat": 11.56245,
+   "lon": 104.91601,
+   "alt": 20,
+   "geonameId": 1821306,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (PHNOM PENH INTL (CBM00048991, 8 km) : 0 a / synoptique 0 a)"
+  },
+  {
+   "name": "Vientiane",
+   "country": "LA",
+   "lat": 17.96667,
+   "lon": 102.6,
+   "alt": 174,
+   "geonameId": 1651944,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (WATTAY INTL (LAM00048940, 4.6 km) : 0 a / synoptique 8 a)"
+  },
+  {
+   "name": "Dacca",
+   "country": "BD",
+   "lat": 23.7104,
+   "lon": 90.40744,
+   "alt": 23,
+   "geonameId": 1185241,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (TEJGAON (BGM00041923, 8 km) : 0 a / synoptique 0 a)"
+  },
+  {
+   "name": "Bogra",
+   "country": "BD",
+   "lat": 24.85098,
+   "lon": 89.37108,
+   "alt": 26,
+   "geonameId": 1337233,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (BOGRA (BGM00041883, 0.4 km) : 0 a / synoptique 1 a)"
+  },
+  {
+   "name": "Chittagong",
+   "country": "BD",
+   "lat": 22.3384,
+   "lon": 91.83168,
+   "alt": 15,
+   "geonameId": 1205733,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (SHAH AMANAT INTL (BGM00041978, 10 km) : 0 a / synoptique 1 a)"
+  },
+  {
+   "name": "Sylhet",
+   "country": "BD",
+   "lat": 24.89904,
+   "lon": 91.87198,
+   "alt": 26,
+   "geonameId": 1185099,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (OSMANY INTL (BGM00041891, 7.1 km) : 0 a / synoptique 0 a)"
+  },
+  {
+   "name": "Khulna",
+   "country": "BD",
+   "lat": 22.80979,
+   "lon": 89.56439,
+   "alt": 8,
+   "geonameId": 1336135,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Colombo",
+   "country": "LK",
+   "lat": 6.93548,
+   "lon": 79.84868,
+   "alt": 7,
+   "geonameId": 1248991,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (COLOMBO (CEM00043466, 4.4 km) : 0 a / synoptique 10 a)"
+  },
+  {
+   "name": "Kandy",
+   "country": "LK",
+   "lat": 7.2906,
+   "lon": 80.6336,
+   "alt": 500,
+   "geonameId": 1241622,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Nuwara Eliya",
+   "country": "LK",
+   "lat": 6.97078,
+   "lon": 80.78286,
+   "alt": 1868,
+   "geonameId": 1232783,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (NUWARA ELIYA (CE000434730, 1.8 km) : 13 a / synoptique 10 a)"
+  },
+  {
+   "name": "Katmandou",
+   "country": "NP",
+   "lat": 27.70169,
+   "lon": 85.3206,
+   "alt": 1296,
+   "geonameId": 1283240,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (KATHMANDU AIRPORT (NP000444540, 4.6 km) : 10 a / synoptique 4 a)"
+  },
+  {
+   "name": "Pokhara",
+   "country": "NP",
+   "lat": 28.26689,
+   "lon": 83.96851,
+   "alt": 1008,
+   "geonameId": 1282898,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Thimphou",
+   "country": "BT",
+   "lat": 27.46609,
+   "lon": 89.64191,
+   "alt": 2307,
+   "geonameId": 1252416,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Karachi",
+   "country": "PK",
+   "lat": 24.8608,
+   "lon": 67.0104,
+   "alt": 8,
+   "geonameId": 1174872,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (JINNAH INTL (PKM00041780, 16 km) : 0 a / synoptique 9 a)"
+  },
+  {
+   "name": "Lahore",
+   "country": "PK",
+   "lat": 31.558,
+   "lon": 74.35071,
+   "alt": 216,
+   "geonameId": 1172451,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (LAHORE CITY (PK000041640, 1.9 km) : 0 a / synoptique 9 a)"
+  },
+  {
+   "name": "Hyderabad (PK)",
+   "country": "PK",
+   "lat": 25.39689,
+   "lon": 68.37718,
+   "alt": 14,
+   "geonameId": 1176734,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (HYDERABAD AIRPORT (PKM00041764, 4.3 km) : 0 a / synoptique 11 a)"
+  },
+  {
+   "name": "Jacobabad",
+   "country": "PK",
+   "lat": 28.28187,
+   "lon": 68.43761,
+   "alt": 60,
+   "geonameId": 1176515,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (SHAHBAZ AB (PKM00041715, 1.2 km) : 0 a / synoptique 6 a)"
+  },
+  {
+   "name": "Islamabad",
+   "country": "PK",
+   "lat": 33.72148,
+   "lon": 73.04329,
+   "alt": 579,
+   "geonameId": 1176615,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (CHAKLALA (PKM00041571, 12.7 km) : 0 a / synoptique 8 a)"
+  },
+  {
+   "name": "Peshawar",
+   "country": "PK",
+   "lat": 34.008,
+   "lon": 71.57849,
+   "alt": 340,
+   "geonameId": 1168197,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (PESHAWAR INTL (PKM00041530, 6.1 km) : 0 a / synoptique 6 a)"
+  },
+  {
+   "name": "Faisalabad",
+   "country": "PK",
+   "lat": 31.41554,
+   "lon": 73.08969,
+   "alt": 186,
+   "geonameId": 1179400,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Multan",
+   "country": "PK",
+   "lat": 30.19679,
+   "lon": 71.47824,
+   "alt": 126,
+   "geonameId": 1169825,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (MULTAN INTL (PKM00041675, 5.7 km) : 0 a / synoptique 8 a)"
+  },
+  {
+   "name": "Quetta",
+   "country": "PK",
+   "lat": 30.18414,
+   "lon": 67.00141,
+   "alt": 1683,
+   "geonameId": 1167528,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (QUETTA (PKM00041660, 9.6 km) : 0 a / synoptique 7 a)"
+  },
+  {
+   "name": "Gilgit",
+   "country": "PK",
+   "lat": 35.91869,
+   "lon": 74.31245,
+   "alt": 1467,
+   "geonameId": 1178338,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Kaboul",
+   "country": "AF",
+   "lat": 34.52813,
+   "lon": 69.17233,
+   "alt": 1798,
+   "geonameId": 1138958,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (KABUL INTL (AFM00040948, 5.6 km) : 0 a / synoptique 1 a)"
+  },
+  {
+   "name": "Téhéran",
+   "country": "IR",
+   "lat": 35.69439,
+   "lon": 51.42151,
+   "alt": 1178,
+   "geonameId": 112931,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (TEHRAN-MEHRABAD (IR000407540, 9.5 km) : 5 a / synoptique 16 a)"
+  },
+  {
+   "name": "Ahvaz",
+   "country": "IR",
+   "lat": 31.31901,
+   "lon": 48.6842,
+   "alt": 23,
+   "geonameId": 144448,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (AHWAZ (IRM00040811, 7.7 km) : 0 a / synoptique 11 a)"
+  },
+  {
+   "name": "Mashhad",
+   "country": "IR",
+   "lat": 36.29807,
+   "lon": 59.60567,
+   "alt": 980,
+   "geonameId": 124665,
+   "stationId": "IR000040745",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 26 années, TMIN 307 j/an, TMAX 338 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Ispahan",
+   "country": "IR",
+   "lat": 32.65246,
+   "lon": 51.67462,
+   "alt": 1578,
+   "geonameId": 418863,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (ESFAHAN SHAHID BEHESHTI INTL (IRM00040800, 20.7 km) : 0 a / synoptique 0 a)"
+  },
+  {
+   "name": "Tabriz",
+   "country": "IR",
+   "lat": 38.08,
+   "lon": 46.2919,
+   "alt": 1396,
+   "geonameId": 113646,
+   "stationId": "IR000040706",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 28 années, TMIN 299 j/an, TMAX 341 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Chiraz",
+   "country": "IR",
+   "lat": 29.61031,
+   "lon": 52.53113,
+   "alt": 1545,
+   "geonameId": 115019,
+   "stationId": "IR000040848",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 26 années, TMIN 313 j/an, TMAX 346 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Bandar Abbas",
+   "country": "IR",
+   "lat": 27.1865,
+   "lon": 56.2808,
+   "alt": 9,
+   "geonameId": 141681,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (BANDAR ABBASS INTL (IRM00040875, 10.2 km) : 0 a / synoptique 15 a)"
+  },
+  {
+   "name": "Rasht",
+   "country": "IR",
+   "lat": 37.27611,
+   "lon": 49.58862,
+   "alt": 4,
+   "geonameId": 118743,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (ANZALI (IRM00040718, 23.8 km) : 0 a / synoptique 16 a)"
+  },
+  {
+   "name": "Bagdad",
+   "country": "IQ",
+   "lat": 33.34058,
+   "lon": 44.40088,
+   "alt": 41,
+   "geonameId": 98182,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Bassorah",
+   "country": "IQ",
+   "lat": 30.50852,
+   "lon": 47.7804,
+   "alt": 4,
+   "geonameId": 99532,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Mossoul",
+   "country": "IQ",
+   "lat": 36.335,
+   "lon": 43.11889,
+   "alt": 228,
+   "geonameId": 99072,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Erbil",
+   "country": "IQ",
+   "lat": 36.19117,
+   "lon": 44.00943,
+   "alt": 429,
+   "geonameId": 95446,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Riyad",
+   "country": "SA",
+   "lat": 24.68773,
+   "lon": 46.72185,
+   "alt": 612,
+   "geonameId": 108410,
+   "stationId": "SA000040438",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 20 années, TMIN 326 j/an, TMAX 339 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Djeddah",
+   "country": "SA",
+   "lat": 21.49012,
+   "lon": 39.18624,
+   "alt": 7,
+   "geonameId": 105343,
+   "stationId": "SA000041024",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 26 années, TMIN 316 j/an, TMAX 343 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Abha",
+   "country": "SA",
+   "lat": 18.21639,
+   "lon": 42.50528,
+   "alt": 2228,
+   "geonameId": 110690,
+   "stationId": "SAM00041112",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 26 années, TMIN 298 j/an, TMAX 330 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Médine",
+   "country": "SA",
+   "lat": 24.46861,
+   "lon": 39.61417,
+   "alt": 603,
+   "geonameId": 109223,
+   "stationId": "SA000040430",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 27 années, TMIN 327 j/an, TMAX 330 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Dubaï",
+   "country": "AE",
+   "lat": 25.07725,
+   "lon": 55.30927,
+   "alt": 24,
+   "geonameId": 292223,
+   "stationId": "AEM00041194",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 23 années, TMIN 246 j/an, TMAX 302 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Abou Dabi",
+   "country": "AE",
+   "lat": 24.45118,
+   "lon": 54.39696,
+   "alt": 6,
+   "geonameId": 292968,
+   "stationId": "AEM00041217",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 23 années, TMIN 258 j/an, TMAX 301 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Mascate",
+   "country": "OM",
+   "lat": 23.58413,
+   "lon": 58.40778,
+   "alt": 14,
+   "geonameId": 287286,
+   "stationId": "MUM00041256",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 28 années, TMIN 243 j/an, TMAX 293 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Salalah",
+   "country": "OM",
+   "lat": 17.01505,
+   "lon": 54.09237,
+   "alt": 13,
+   "geonameId": 286621,
+   "stationId": "MUM00041316",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 26 années, TMIN 248 j/an, TMAX 304 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Doha",
+   "country": "QA",
+   "lat": 25.28545,
+   "lon": 51.53096,
+   "alt": 11,
+   "geonameId": 290030,
+   "stationId": "QAM00041170",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 23 années, TMIN 259 j/an, TMAX 315 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Koweït",
+   "country": "KW",
+   "lat": 29.367,
+   "lon": 47.97429,
+   "alt": 11,
+   "geonameId": 285787,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (KUWAIT INTERNATIONA (KU000405820, 16.1 km) : 6 a / synoptique 14 a)"
+  },
+  {
+   "name": "Manama",
+   "country": "BH",
+   "lat": 26.22787,
+   "lon": 50.58565,
+   "alt": 12,
+   "geonameId": 290340,
+   "stationId": "BA000041150",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 20 années, TMIN 239 j/an, TMAX 293 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Sanaa",
+   "country": "YE",
+   "lat": 15.35452,
+   "lon": 44.20646,
+   "alt": 2253,
+   "geonameId": 71137,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Aden",
+   "country": "YE",
+   "lat": 12.77957,
+   "lon": 45.03852,
+   "alt": 7,
+   "geonameId": 415189,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Amman",
+   "country": "JO",
+   "lat": 31.95522,
+   "lon": 35.94503,
+   "alt": 757,
+   "geonameId": 250441,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Aqaba",
+   "country": "JO",
+   "lat": 29.52667,
+   "lon": 35.00778,
+   "alt": 46,
+   "geonameId": 250774,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (ELAT (IS000009972, 6.2 km) : 8 a / synoptique 17 a)"
+  },
+  {
+   "name": "Tel Aviv",
+   "country": "IL",
+   "lat": 32.08088,
+   "lon": 34.78057,
+   "alt": 15,
+   "geonameId": 293397,
+   "stationId": "ISE00105694"
+  },
+  {
+   "name": "Jérusalem",
+   "country": "IL",
+   "lat": 31.76904,
+   "lon": 35.21633,
+   "alt": 786,
+   "geonameId": 281184,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Haïfa",
+   "country": "IL",
+   "lat": 32.81303,
+   "lon": 34.99928,
+   "alt": 101,
+   "geonameId": 294801,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Eilat",
+   "country": "IL",
+   "lat": 29.55805,
+   "lon": 34.94821,
+   "alt": 63,
+   "geonameId": 295277,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (ELAT (IS000009972, 0.9 km) : 8 a / synoptique 17 a)"
+  },
+  {
+   "name": "Beyrouth",
+   "country": "LB",
+   "lat": 33.89332,
+   "lon": 35.50157,
+   "alt": 40,
+   "geonameId": 276781,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (RAFIC HARIRI INTL (LEM00040100, 8.1 km) : 0 a / synoptique 16 a)"
+  },
+  {
+   "name": "Damas",
+   "country": "SY",
+   "lat": 33.5102,
+   "lon": 36.29128,
+   "alt": 701,
+   "geonameId": 170654,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (DAMASCUS INTL (SYM00040080, 23.5 km) : 0 a / synoptique 17 a)"
+  },
+  {
+   "name": "Alep",
+   "country": "SY",
+   "lat": 36.20124,
+   "lon": 37.16117,
+   "alt": 401,
+   "geonameId": 170063,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (ALEPPO (SYE00147760, 5.8 km) : 0 a / synoptique 18 a)"
+  },
+  {
+   "name": "Malé",
+   "country": "MV",
+   "lat": 4.17521,
+   "lon": 73.50916,
+   "alt": 8,
+   "geonameId": 1282027,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (MALE (MV000043555, 3.8 km) : 0 a / synoptique 7 a)"
+  },
+  {
+   "name": "Oulan-Bator",
+   "country": "MN",
+   "lat": 47.90771,
+   "lon": 106.88324,
+   "alt": 1284,
+   "geonameId": 2028462,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (CHINGGIS KHAAN INTL (MGM00044292, 11.3 km) : 0 a / synoptique 6 a)"
+  },
+  {
+   "name": "Bandar Seri Begawan",
+   "country": "BN",
+   "lat": 4.89035,
+   "lon": 114.94006,
+   "alt": 10,
+   "geonameId": 1820906,
+   "stationId": "BXM00096315",
+   "resolution": "synoptic",
+   "note": "voie synoptique : TAVG quotidien complet sur 25 années, TMIN 255 j/an, TMAX 291 j/an en moyenne (gelées non mesurées ; PRCP incomplet, pluie non mesurée)"
+  },
+  {
+   "name": "Dili",
+   "country": "TL",
+   "lat": -8.55861,
+   "lon": 125.57361,
+   "alt": 3,
+   "geonameId": 1645457,
+   "stationId": null,
+   "reason": "aucune station GHCN à moins de 30 km (et à ± 300 m d'altitude) couvrant 20 années 1991-2020 selon l'inventaire"
   }
  ]
 }

@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { normals, type Day, type StationDays } from '../src/climate/normals';
 import { csvCities, isSouth, mergeByCountry, NATIONAL, selectStation, type Loader } from '../src/climate/normals-ghcn';
+import { normalsFromSynoptic } from '../src/climate/normals-synoptic';
 import type { GhcnStation } from '../src/climate/sources/ghcn';
 
 // Journées synthétiques : cycle annuel fixe (TN par mois, TX = TN + 10), `warm` ajouté d'avril à octobre.
@@ -46,11 +47,13 @@ describe('selectStation', () => {
     expect(sel.note).toBe("VILLE CENTRE (USC00000001, 1.4 km) n'a que 12 années complètes 1991-2020 ; VILLE PARC (USC00000002, 4.1 km) : téléchargement échoué");
     expect(sel.tried.map((t) => t.years)).toEqual([12, null, 25]);
   });
-  it('aucune candidate complète -> reason avec le détail ; aucune candidate -> reason inventaire', () => {
+  it('aucune candidate complète -> reason avec le détail (quotidien et synoptique) ; aucune candidate -> reason inventaire', () => {
     const { load } = loader({ [urban.id]: synthetic(urban, 5), [urban2.id]: null });
     const sel = selectStation(city, [urban, urban2], load);
     expect(sel.picked).toBeUndefined();
-    expect(sel.reason).toBe('aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (VILLE CENTRE (USC00000001, 1.4 km) : 5 a ; VILLE PARC (USC00000002, 4.1 km) : échec)');
+    expect(sel.reason).toBe('aucune station GHCN à moins de 30 km complète 1991-2020, ni en quotidien (20 années à ≥ 330 jours de TMIN et TMAX) ni en synoptique (20 années à TAVG complet et TMIN/TMAX à ≥ 10 jours par mois — TMIN/TMAX trop clairsemés) (VILLE CENTRE (USC00000001, 1.4 km) : 5 a / synoptique 0 a ; VILLE PARC (USC00000002, 4.1 km) : échec)');
+    expect(sel.tried.map((t) => t.synopticYears)).toEqual([0, undefined]);
+    expect(selectStation(city, [urban, urban2], load, { synoptic: false }).reason).toBe('aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (VILLE CENTRE (USC00000001, 1.4 km) : 5 a ; VILLE PARC (USC00000002, 4.1 km) : échec)');
     expect(selectStation(city, [], load).reason).toMatch(/selon l'inventaire/);
   });
   it('règle aéroport-d’abord : l’aéroport complet à ≤ 15 km est la référence, les stations plus proches ne sont pas essayées et sont nommées', () => {
@@ -101,6 +104,65 @@ describe('selectStation', () => {
     expect(sel.picked?.n.gddSummerMonthly).not.toBe(north.gddSummerMonthly);
     expect(sel.picked?.n.lastSpringFrost).toBe(expectedSouth.lastSpringFrost);
     expect(sel.picked?.n.lastSpringFrost).not.toBe(north.lastSpringFrost);
+  });
+});
+
+// Station synoptique : TAVG tous les jours, TMIN un jour sur deux, TMAX trois jours sur quatre (tm null quand l'un manque).
+function synopticDays(st: GhcnStation, years: number, { from = 1991 }: { from?: number } = {}): StationDays {
+  const s = synthetic(st, years, { from });
+  s.days = s.days.map((d) => {
+    const tn = d.dd % 2 === 1 ? d.tn : null, tx = d.dd % 4 !== 0 ? d.tx : null;
+    return { ...d, tn, tx, tm: tn != null && tx != null ? (tn + tx) / 2 : null, tavg: d.tm! };
+  });
+  return s;
+}
+
+describe('selectStation : voie synoptique', () => {
+  it('aucune candidate complète en quotidien -> la première synoptiquement complète, resolution synoptic, note explicite, chaque station chargée une seule fois', () => {
+    const { load, calls } = loader({ [urban.id]: synopticDays(urban, 30), [urban2.id]: synthetic(urban2, 12, { from: 2009 }) });
+    const sel = selectStation(city, [urban, urban2], load);
+    expect(calls).toEqual([urban.id, urban2.id]);
+    expect(sel.picked?.station.id).toBe(urban.id);
+    expect(sel.picked?.n).toMatchObject({ resolution: 'synoptic', years: 30, frostDays: null, lastSpringFrost: null, frostFreeDays: null });
+    expect(sel.picked?.n.gddSummerDaily).toBeGreaterThan(0);
+    expect(sel.note).toBe('voie synoptique : TAVG quotidien complet sur 30 années, TMIN 186 j/an, TMAX 281 j/an en moyenne (gelées non mesurées)');
+    expect(sel.tried.map((t) => [t.years, t.synopticYears])).toEqual([[0, 30], [12, undefined]]);
+  });
+  it('la voie quotidienne reste préférée : une station complète en TMIN + TMAX passe devant un aéroport seulement synoptique', () => {
+    const { load } = loader({ [airport.id]: synopticDays(airport, 30), [urban.id]: synthetic(urban, 30) });
+    const sel = selectStation(city, [airport, urban], load);
+    expect(sel.picked?.station.id).toBe(urban.id);
+    expect('resolution' in sel.picked!.n).toBe(false);
+    expect(sel.note).toBe("VILLE INTL AP (USW00000003, 9.7 km) n'a que 0 années complètes 1991-2020");
+  });
+  it('règle aéroport-d’abord en synoptique : l’aéroport synoptique à ≤ 15 km devant la station urbaine synoptique plus proche', () => {
+    const { load } = loader({ [airport.id]: synopticDays(airport, 25), [urban.id]: synopticDays(urban, 30), [urban2.id]: null });
+    const sel = selectStation(city, [airport, urban, urban2], load);
+    expect(sel.picked?.station.id).toBe(airport.id);
+    expect(sel.picked?.n).toMatchObject({ resolution: 'synoptic', years: 25 });
+    expect(sel.note).toBe("voie synoptique : TAVG quotidien complet sur 25 années, TMIN 186 j/an, TMAX 281 j/an en moyenne (gelées non mesurées) ; règle aéroport-d'abord : VILLE INTL AP (aéroport, 9.7 km, 25 années complètes) est la référence devant VILLE CENTRE (USC00000001, 1.4 km), VILLE PARC (USC00000002, 4.1 km), plus proches mais non essayées");
+  });
+  it('aéroport synoptique trop court -> station urbaine synoptique, l’aéroport écarté avec ses deux comptes', () => {
+    const { load } = loader({ [airport.id]: synopticDays(airport, 12, { from: 2009 }), [urban.id]: synopticDays(urban, 30) });
+    const sel = selectStation(city, [airport, urban], load);
+    expect(sel.picked?.station.id).toBe(urban.id);
+    expect(sel.note).toBe("voie synoptique : TAVG quotidien complet sur 30 années, TMIN 186 j/an, TMAX 281 j/an en moyenne (gelées non mesurées) ; VILLE INTL AP (USW00000003, 9.7 km) n'a que 0 années complètes 1991-2020 (12 en synoptique)");
+  });
+  it('synoptic: false -> ancien comportement (missing) ; plancher non atteint -> missing avec les deux comptes', () => {
+    const { load } = loader({ [urban.id]: synopticDays(urban, 30) });
+    expect(selectStation(city, [urban], load, { synoptic: false }).picked).toBeUndefined();
+    const { load: load2 } = loader({ [urban.id]: synopticDays(urban, 12, { from: 2009 }) });
+    const sel = selectStation(city, [urban], load2);
+    expect(sel.picked).toBeUndefined();
+    expect(sel.reason).toMatch(/VILLE CENTRE \(USC00000001, 1.4 km\) : 0 a \/ synoptique 12 a\)$/);
+  });
+  it('hémisphère Sud en synoptique : GDD été octobre-avril', () => {
+    const southCity = { name: 'Ville Sud', lat: -35, lon: 150, alt: 100 };
+    const southSt = st('ASN00000001', 'VILLE SUD AERO', -35.01, 150.01);
+    const days = synopticDays(southSt, 30);
+    const sel = selectStation(southCity, [southSt], (s) => (s.id === southSt.id ? days : null));
+    expect(sel.picked?.n).toMatchObject({ resolution: 'synoptic', gddSummerMonthly: normalsFromSynoptic(days, { south: true }).gddSummerMonthly });
+    expect(sel.picked?.n.gddSummerMonthly).not.toBe(normalsFromSynoptic(days).gddSummerMonthly);
   });
 });
 
