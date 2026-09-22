@@ -2985,10 +2985,12 @@ Séries : 20 à 30 années comptées (médiane 25 ; JMA 23-28, IMD 20-30) ; dist
 rayon (Guwahati 19, Pyongyang 22, Makassar 17, Djeddah 23, Abha 16, Dubaï 21, Abou Dabi 26 : JSON seulement).
 Pluie GHCN complète pour une seule ville (Naha, 2 179 mm) ; 63 lisent la pluie du CSV, 12 n'en ont pas.
 
-**Zones** (`tmp/syn-compare.mts`, mêmes règles que les lots quotidiens) : **4 changées** — Naha (libellé
-« hors périmètre » → 12, E1 × H0 à Tn janvier 14,7), **Ubon Ratchathani et Khon Kaen 11 → 12** (Tn du mois
-froid 17,8 et 17,6 °C sur mesure, la page disait 18,1 : limite E0/E1 signalée), **Tabriz 10 → 13** (E1 × H1 à
-Tn janvier −4,9 °C, la page −5,3, seuil H2 à −5 ; aride sur les 259 mm du CSV). Placements gardés (⚠) : Bangalore
+**Zones** (`tmp/syn-compare.mts`, mêmes règles que les lots quotidiens) (→ zone = ce que la règle dirait sur la mesure synoptique ; la zone du CSV reste celle de la page — voir Revue) : **1 changée** — Naha
+(libellé « hors périmètre » → 12 par les cases de la page, E1 nuits chaudes × H0 ; mesuré E1 × H0 à Tn janvier
+14,7). La règle dirait aussi **Ubon Ratchathani et Khon Kaen 12** (Tn du mois froid 17,8 et 17,6 °C sur mesure,
+la page 18,1 : limite E0/E1) et **Tabriz 13** (E1 × H1 à Tn janvier −4,9 °C, la page −5,3, seuil H2 à −5 ;
+aride sur les 259 mm du CSV) — ces trois villes restent en 11 et 10 sur les 12 moyennes de leur page, la
+remarque dit la mesure. Placements gardés (⚠) : Bangalore
 (zone 14 documentée, cases E1 × H0 inchangées, classify() dirait 12), Dehradun (cases E1 × H0 inchangées, la
 règle dirait 1), Djeddah et Abha (hors rayon, cases inchangées). 72 zones confirmées : Tokyo, Osaka, Sendai,
 Nagano en 2 (E1 × H1 : Tn janvier 1,9 / 2,4 / −1,8 / −4,6) ; Sapporo, Morioka en 7 ; Kushiro, Asahikawa en 8 ;
@@ -3000,11 +3002,11 @@ villes). Écarts notables avec les pages : Tokyo +132 GDD (2 548 contre 2 416, T
 > 24 °C), Okayama +129, Bangalore −181, Coimbatore −208, Doha −166, Pune −144, Chiraz +82 (Tn juillet 21,5
 contre 20,6), Bandar Seri Begawan Tn +1,5.
 
-**CSV** (`tmp/syn-csv-update.mts`, contrôle colonne par colonne : 1 152 lignes, 36 colonnes, aucune colonne de
-gel ni hors liste touchée) : **52 lignes, 587 cellules** ; 24 villes non mises à jour (7 hors rayon, 17 à
-écarts ≤ 0,5 °C / 50 GDD). Marges dans la remarque : Ubon Ratchathani, Khon Kaen, Tabriz, Kushiro, Bangalore.
-`climate-zones.md` : Tokyo/Osaka/Sendai/Nagano (zone 2) et Sapporo/Morioka (zone 7) « confirmés en
-synoptique », Tabriz ajouté à la zone 13.
+**CSV** : 52 lignes à ≤ 15 km avaient reçu les valeurs synoptiques (587 cellules) ; après la revue, ces lignes
+et les 17 autres villes à ≤ 15 km (69 au total) portent seulement `gdd_base10_ete_quotidien`, la station, la
+source, la licence et la remarque « synoptique GHCN … : Tn X (page Y) — page gardée » ; 7 villes hors rayon :
+JSON seulement. `climate-zones.md` : Tokyo/Osaka/Sendai/Nagano (zone 2) et Sapporo/Morioka (zone 7)
+« confirmés en synoptique ».
 
 | Ville | Pays | Station GHCN (ID, alt., distance, années comptées) | TMIN / TMAX (j/an) | GDD quotidien (TAVG) | GDD mensuel | Cases | Tn mois chaud | Tn mois froid | Pluie | CSV avant (GDD / Tn chaud / Tn froid) | Zone |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3102,7 +3104,7 @@ Rosario 18, Temuco 19, Trujillo 19, Tacna 18, San José (CR) 18, Nassau 18, Honi
 GHCN complète : Cayenne, Invercargill, Suva, Papeete, Nuuk ; 19 lisent le CSV ; 9 (Argentine, Chili, Christchurch)
 n'ont pas de pluie du tout.
 
-**Zones** : **0 changée**. Placements gardés (⚠) : **Córdoba** (zone 1 documentée ; Pajas Blancas, 10 km, mesure
+**Zones** (→ zone = ce que la règle dirait sur la mesure synoptique ; la zone du CSV reste celle de la page — voir Revue) : **0 changée**. Placements gardés (⚠) : **Córdoba** (zone 1 documentée ; Pajas Blancas, 10 km, mesure
 E1 × H1 à Tn juillet 3,2 °C et 2 271 GDD contre 5,5 et 2 538 sur la page — aéroport plus froid que l'observatoire
 du centre), **Lima** (zone 13 « côte aride » du CSV ; Jorge Chávez mesure T × H0 : Tn 15,3-20,7, la règle dirait 14),
 **Arequipa** (zone 14 documentée ; l'aéroport à 8 km mesure E3 × H0, Tn du mois chaud 10,1 contre 8,7 — T exige
@@ -3116,8 +3118,9 @@ Nouméa 12. Règle d'égalité (432 villes) : Bahía Blanca 2 002 arrondi / 2 00
 nouveau cas. Écarts notables : Córdoba −267 GDD, Suva −257 (Nausori, 17 km, hors rayon), Lima −208, Iquitos −197,
 Santiago −155, Cayenne −131, Saint-Domingue −107, Papeete Tn +1,1 (Faa'a), Arequipa Tn +1,4, Christchurch Tn −0,9.
 
-**CSV** : **22 lignes, 271 cellules** (`tmp/syn-lot1-csv-changes.md`) ; 11 non mises à jour (3 hors rayon, 8 à
-écarts ≤ 0,5 °C / 50 GDD) ; aucune colonne de gel touchée. Marges : Córdoba, Santiago, Arequipa, Lima.
+**CSV** : 22 lignes avaient reçu les valeurs synoptiques (271 cellules) ; après la revue, les 30 villes à ≤ 15 km
+portent seulement le GDD quotidien TAVG, la station, la source, la licence et la remarque (valeurs de la page
+gardées) ; 3 hors rayon : JSON seulement.
 `climate-zones.md` : Córdoba (zone 1) et Arequipa (zone 14) annotés « placement gardé ».
 
 | Ville | Pays | Station GHCN (ID, alt., distance, années comptées) | TMIN / TMAX (j/an) | GDD quotidien (TAVG) | GDD mensuel | Cases | Tn mois chaud | Tn mois froid | Pluie | CSV avant (GDD / Tn chaud / Tn froid) | Zone |
@@ -3170,9 +3173,10 @@ Khartoum 9, Dakar 7, Antananarivo 7, Addis-Abeba 6, Accra 5, Lagos 4, Kinshasa 4
 seulement). TMIN 215-340 j/an, TMAX 264-352. Pluie GHCN complète : Tunis (474 mm), Kairouan (322 mm) ; 19 lisent le
 CSV ; Le Cap, Johannesburg, Durban n'ont pas de pluie du tout.
 
-**Zones** : **2 changées** — **Durban** (libellé « hors périmètre » → 12, placement documenté ; Durban Intl mesure
-T × H0 — Tn 10,6-21,2, amplitude < 8 —, la règle dirait 14), **Saint-Denis (Réunion) 11 → 12** (Tn du mois froid
-17,9 sur mesure, la page 18,2 : limite E0/E1 signalée). Placements gardés (⚠) : **Alger** (zone 1 documentée ;
+**Zones** (→ zone = ce que la règle dirait sur la mesure synoptique ; la zone du CSV reste celle de la page — voir Revue) : **1 changée** — **Durban** (libellé « hors périmètre » → 12, placement documenté ;
+Durban Intl mesure T × H0 — Tn 10,6-21,2, amplitude < 8 —, la règle dirait 14). La règle dirait aussi
+**Saint-Denis (Réunion) 12** (Tn du mois froid 17,9 sur mesure, la page 18,2 : limite E0/E1) — elle reste en 11
+sur les 12 moyennes de sa page. Placements gardés (⚠) : **Alger** (zone 1 documentée ;
 Dar El Beida, 15 km dans les terres, mesure E1 × H1 à Tn janvier 4,9 contre 5,5), **Windhoek** (zone 14
 documentée ; E1 × H0 mesuré, Tn juillet 7,3 contre 6,2, amplitude trop forte pour T), **Le Cap** (zone 1
 documentée ; Cape Town Intl à 17 km, hors rayon, mesure E2 × H0 à 1 959 GDD contre 2 114 : la règle dirait 3),
@@ -3184,8 +3188,9 @@ Règle d'égalité (456 villes) : Johannesburg 1 804 / 1 802, Gqeberha 2 008 / 2
 rayon), Oujda −140, Tanger +128 (Tn août 19,8 contre 19,1, Tn janvier 7,8 contre 8,8), Windhoek +109, Constantine
 −95, Marrakech −92, Tunis −89.
 
-**CSV** : **15 lignes, 179 cellules** (`tmp/syn-lot4-csv-changes.md`) ; 9 non mises à jour (4 hors rayon, 5 sous
-les seuils) ; aucune colonne de gel touchée. Marges : Saint-Denis, Alger, Windhoek, Kairouan, Durban.
+**CSV** : 15 lignes avaient reçu les valeurs synoptiques (179 cellules) ; après la revue, les 20 villes à ≤ 15 km
+portent seulement le GDD quotidien TAVG, la station, la source, la licence et la remarque (valeurs de la page
+gardées) ; 4 hors rayon : JSON seulement.
 `climate-zones.md` : Durban (zone 12), Alger (zone 1), Windhoek (zone 14) annotés « placement gardé ».
 
 | Ville | Pays | Station GHCN (ID, alt., distance, années comptées) | TMIN / TMAX (j/an) | GDD quotidien (TAVG) | GDD mensuel | Cases | Tn mois chaud | Tn mois froid | Pluie | CSV avant (GDD / Tn chaud / Tn froid) | Zone |
@@ -3230,12 +3235,14 @@ Bakou, Istanbul, Ankara…), 35 trop clairsemées — Varsovie 17, Cracovie 17, 
 GHCN complète : Cagliari, Vérone, Athènes, Héraklion, La Valette ; 22 lisent le CSV ; Rome, Bruxelles, Prague, Cork
 n'ont pas de pluie du tout.
 
-**Zones** : **6 changées**, dont 5 libellés anciens harmonisés vers le placement documenté, confirmé sur mesure —
+**Zones** (→ zone = ce que la règle dirait sur la mesure synoptique ; la zone du CSV reste celle de la page — voir Revue) : **5 changées**, toutes des libellés anciens harmonisés vers le placement documenté,
+confirmé sur mesure —
 Rome (« Méditerranéen nord » → 2 : Ciampino E1 × H1, 2 224 GDD contre 2 370), Athènes (→ 1 : Hellinikon E1 × H0,
 2 832 contre 3 034), Bruxelles (« Océanique doux » → 5 : Uccle E3 × H1, 1 045), La Valette (« hors périmètre » → 1 :
 Luqa E1 × H0, 2 682), **Prague** (« Tempéré continental » → 4, placement documenté ⚠ ; Libuš, 302 m en banlieue sud,
 mesure E3 × H1 à 1 049 GDD et Tn juillet 13,8 contre 1 455 et 16,6 sur la page — centre, îlot de chaleur — : la
-règle dirait 5) — et **une sur mesure : Brno 4 → 5** (Tuřany, 8 km : 1 159 GDD, E3 ; la page disait 1 268).
+règle dirait 5). La règle dirait aussi **Brno 5** (Tuřany, 8 km : 1 159 GDD, E3 ; la page disait 1 268) — Brno
+reste en 4 sur les 12 moyennes de sa page.
 **Antalya** : Tn janvier 5,0 arrondie mais **5,035 non arrondie** (449 jours de TMIN, 24 années) → H0 par la règle
 d'égalité étendue à Tn (la valeur du pipeline tranche) : zone 1 gardée, la page disait 5,9. Placements gardés (⚠) :
 Reggio de Calabre et Messine (E1 × H0 inchangé, la règle dirait 12 avec Tn août 24,6). 23 confirmées : Cagliari,
@@ -3246,17 +3253,17 @@ d'égalité (487 villes) : aucun nouveau cas. Écarts notables : Prague −406 G
 juillet 22,5 contre 25,1 (page douteuse), La Valette −128, Gaziantep +123 (Oğuzeli, 15 km), Brno −109, Ostrava
 −107 (hors rayon), Van −101.
 
-**CSV** : **18 lignes, 234 cellules** (`tmp/syn-lot2-csv-changes.md`) ; 13 non mises à jour (2 hors rayon, 11
-sous les seuils) ; aucune colonne de gel touchée. Marges : Rome, Reggio de Calabre, Prague, Brno, Héraklion,
-Antalya, Gaziantep. `climate-zones.md` : Rome (2), Athènes (1), Bruxelles (5) « confirmés », Prague (4) « placement
+**CSV** : 18 lignes avaient reçu les valeurs synoptiques (234 cellules) ; après la revue, les 29 villes à ≤ 15 km
+portent seulement le GDD quotidien TAVG, la station, la source, la licence et la remarque (valeurs de la page
+gardées) ; 2 hors rayon : JSON seulement. `climate-zones.md` : Rome (2), Athènes (1), Bruxelles (5) « confirmés », Prague (4) « placement
 gardé ».
 
 **Bilan de la voie synoptique : 323 → 487 villes couvertes sur 928** (+164 : lot 3 Asie +76, lot 1 Amériques /
 Océanie +33, lot 4 Afrique +24, lot 2 Europe +31), 0 téléchargement (les candidates étaient en cache), 0 échec ;
 107 lignes du CSV touchées — après la revue ci-dessous, seulement `gdd_base10_ete_quotidien`, `station_normales`,
 `source`, `licence` et la remarque : les 12 moyennes officielles des pages gardent la main —, **7 zones changées**,
-toutes des libellés anciens harmonisés vers le placement documenté (Naha, Durban, Rome, Athènes, Bruxelles, La
-Valette, Prague), **0 sur mesure** (Ubon Ratchathani, Khon Kaen, Tabriz, Saint-Denis, Brno : la règle dirait autre
+toutes des libellés anciens harmonisés (Naha vers la zone 12 par les cases de sa page ; Durban, Rome, Athènes,
+Bruxelles, La Valette, Prague vers le placement documenté), **0 sur mesure** (Ubon Ratchathani, Khon Kaen, Tabriz, Saint-Denis, Brno : la règle dirait autre
 chose sur la mesure synoptique, la page garde la main — dit dans la remarque). Mesures contraires aux placements
 documentés, annotées : Bangalore, Dehradun, Córdoba, Lima, Arequipa, Alger, Windhoek, Le Cap, Kairouan, Durban,
 Prague, Reggio de Calabre, Messine, Antalya. Pluie GHCN complète pour 13 villes synoptiques sur 164. **441 villes sans station** : 224 sans
@@ -3318,4 +3325,10 @@ Ratchathani et Khon Kaen 12 → 11, Saint-Denis 12 → 11, Tabriz 13 → 10 (ret
 `climate-normals-ghcn.json` garde les 164 normales synoptiques telles quelles, avec dans `note` l'écart à la page
 (« écart à la page (12 moyennes officielles) : Tn mois froid +0,7, Tn mois chaud +1,0, GDD +132 — biais
 d'échantillonnage possible, la page garde la main dans le CSV » pour Tokyo). `cities.json` régénéré (les 107
-villes reprennent les valeurs des pages, `gddDaily` synoptique conservé).
+villes reprennent les valeurs des pages, `gddDaily` synoptique conservé). **Seconde revue** : puisque la voie
+synoptique ne remplace plus de valeurs, le seuil de mise à jour (0,5 °C / 50 GDD) n'a plus de sens — les **41
+villes synoptiques à ≤ 15 km** qu'il avait laissées de côté reçoivent à leur tour `gdd_base10_ete_quotidien`, la
+station, la source, la licence et la remarque (`tmp/syn-fill.mts`, 208 cellules, contrôle colonne par colonne) :
+148 villes synoptiques sur 164 portent ainsi leur GDD quotidien TAVG dans le CSV, les 16 hors rayon restent dans
+le JSON seul. Les remarques de Naha, Durban et La Valette s'ouvrent désormais sur leur zone (Naha : « zone 12 …
+par les cases de la page (E1 nuits chaudes × H0) ») au lieu de « zone 0 hors périmètre ».

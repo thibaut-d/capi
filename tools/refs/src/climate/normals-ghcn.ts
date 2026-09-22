@@ -95,11 +95,11 @@ export function selectStation(city: GhcnCity, cands: GhcnStation[], load: Loader
   const dist = (st: GhcnStation): number => +km(city, st).toFixed(1);
   const label = (st: GhcnStation): string => `${st.name} (${st.id}, ${dist(st)} km)`;
   const why = (t: Tried): string => (t.years == null ? `${label(t.station)} : téléchargement échoué` : `${label(t.station)} n'a que ${t.years} années complètes 1991-2020${t.synopticYears !== undefined ? ` (${t.synopticYears} en synoptique)` : ''}`);
-  const airportNote = (st: GhcnStation, years: number): string | undefined => {
+  const airportNote = (st: GhcnStation, years: number, synopticYearsLabel = false): string | undefined => {
     if (!isAirport(st) || km(city, st) > AIRPORT_KM) return undefined;
     const closer = cands.filter((s) => !isAirport(s) && km(city, s) < km(city, st)).map(label);
     const kind = airportTier(st) === 1 ? 'aéroport' : st.id.startsWith('USW') ? 'première classe USW' : 'station synoptique OMM';
-    return closer.length ? `règle aéroport-d'abord : ${st.name} (${kind}, ${dist(st)} km, ${years} années complètes) est la référence devant ${closer.join(', ')}, plus proche${closer.length > 1 ? 's' : ''} mais non essayée${closer.length > 1 ? 's' : ''}` : undefined;
+    return closer.length ? `règle aéroport-d'abord : ${st.name} (${kind}, ${dist(st)} km, ${years} années ${synopticYearsLabel ? 'comptées' : 'complètes'}) est la référence devant ${closer.join(', ')}, plus proche${closer.length > 1 ? 's' : ''} mais non essayée${closer.length > 1 ? 's' : ''}` : undefined;
   };
   for (const st of cands) {
     const days = load(st);
@@ -128,7 +128,7 @@ export function selectStation(city: GhcnCity, cands: GhcnStation[], load: Loader
       t.gdd = n.gddSummerMonthly;
       const st = t.station;
       const notes = [synopticNote(sampling, minYears), ...tried.slice(0, tried.indexOf(t)).map(why)];
-      const ap = airportNote(st, n.years);
+      const ap = airportNote(st, n.years, true);
       if (ap !== undefined) notes.splice(1, 0, ap);
       return { picked: { station: st, days, n }, tried, note: notes.join(' ; ') };
     }
@@ -142,7 +142,7 @@ export function selectStation(city: GhcnCity, cands: GhcnStation[], load: Loader
 
 const readList = (): z.infer<typeof ghcnCitiesSchema> => (existsSync(LIST) ? ghcnCitiesSchema.parse(JSON.parse(readFileSync(LIST, 'utf8'))) : { _about: LIST_ABOUT, cities: [] });
 const readOut = (): ClimateNormals | null => (existsSync(OUT) ? climateNormalsSchema.parse(JSON.parse(readFileSync(OUT, 'utf8'))) : null);
-const source = (n: Normals | NormalsSynoptic, dist: number): string => `NOAA NCEI GHCN-Daily (domaine public), station ${n.id} ${n.station} à ${dist} km, ${n.years} années complètes 1991-2020${'resolution' in n ? ' (voie synoptique : TAVG quotidien, TMIN/TMAX sur les jours observés, gelées non mesurées)' : ''}`;
+const source = (n: Normals | NormalsSynoptic, dist: number): string => `NOAA NCEI GHCN-Daily (domaine public), station ${n.id} ${n.station} à ${dist} km, ${n.years} années ${'resolution' in n ? 'comptées' : 'complètes'} 1991-2020${'resolution' in n ? ' (voie synoptique : TAVG quotidien, TMIN/TMAX sur les jours observés, gelées non mesurées)' : ''}`;
 
 export function runGhcn(o: GhcnOptions): void {
   const country = o.country.toUpperCase();

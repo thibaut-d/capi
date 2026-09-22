@@ -25,9 +25,35 @@ export function doy(y: number, m: number, dd: number): number {
 type YearAcc = { gddSummer: number; gddYear: number; frost: number; lastSpring: number | null; firstAutumn: number | null; rr: number; nTm: number; nTn: number };
 type MonthAcc = { tn: number[]; tx: number[]; tm: number[]; rr: number[] };
 
-const mean = (a: number[]): number | null => (a.length ? a.reduce((x, y) => x + y, 0) / a.length : null);
-const r1 = (v: number): number => Math.round(v * 10) / 10;
-const r1n = (v: number | null): number | null => (v == null ? null : r1(v));
+export const mean = (a: number[]): number | null => (a.length ? a.reduce((x, y) => x + y, 0) / a.length : null);
+export const r1 = (v: number): number => Math.round(v * 10) / 10;
+export const r1n = (v: number | null): number | null => (v == null ? null : r1(v));
+
+/** Douze moyennes mensuelles non arrondies (rr = cumul mensuel en mm, null si non mesuré). */
+export type MonthlyRaw = { tn: number; tx: number; tm: number; rr: number | null };
+/** Mois d'été (1-12) : avril-octobre au Nord, octobre-avril au Sud. */
+export const summerMonths = (south: boolean): number[] => (south ? [10, 11, 12, 1, 2, 3, 4] : [4, 5, 6, 7, 8, 9, 10]);
+export type MonthlySummary = Pick<NormalsBase, 'monthly' | 'tnWarm' | 'warmMonth' | 'txWarm' | 'tnCold' | 'coldMonth' | 'monthsTn12' | 'monthsTn18' | 'gddSummerMonthly'> & { rrWarmHalf: number; dryMonths: number };
+
+/**
+ * Ce que les trois résolutions (quotidienne, mensuelle, synoptique) tirent des douze moyennes mensuelles :
+ * `monthly` arrondi au dixième, mois chaud (Tn la plus haute) et froid (Tn la plus basse), mois à Tn ≥ 12 et
+ * ≥ 18 °C, GDD10 d'été sur les moyennes mensuelles (méthode du CSV), pluie de la moitié chaude (six premiers mois
+ * d'été, null compté 0) et mois secs (< 30 mm). `south` : hémisphère Sud.
+ */
+export function summarize(monthlyRaw: MonthlyRaw[], south: boolean): MonthlySummary {
+  const tnW = Math.max(...monthlyRaw.map((m) => m.tn)); const iW = monthlyRaw.findIndex((m) => m.tn === tnW);
+  const tnC = Math.min(...monthlyRaw.map((m) => m.tn)); const iC = monthlyRaw.findIndex((m) => m.tn === tnC);
+  const sIdx = summerMonths(south).map((m) => m - 1);
+  return {
+    monthly: monthlyRaw.map((m) => ({ tn: r1(m.tn), tx: r1(m.tx), tm: r1(m.tm), rr: r1n(m.rr) })),
+    tnWarm: r1(tnW), warmMonth: MON[iW]!, txWarm: r1(monthlyRaw[iW]!.tx), tnCold: r1(tnC), coldMonth: MON[iC]!,
+    monthsTn12: monthlyRaw.filter((m) => m.tn >= 12).length, monthsTn18: monthlyRaw.filter((m) => m.tn >= 18).length,
+    gddSummerMonthly: Math.round(sIdx.reduce((acc, i) => acc + Math.max(0, monthlyRaw[i]!.tm - 10) * DAYS[i]!, 0)),
+    rrWarmHalf: Math.round(sIdx.slice(0, 6).reduce((acc, i) => acc + (monthlyRaw[i]!.rr ?? 0), 0)),
+    dryMonths: monthlyRaw.filter((m) => m.rr != null && m.rr < 30).length,
+  };
+}
 
 /**
  * Normales d'une station sur ses journées 1991-2020. `south` : hémisphère Sud — été = octobre-avril,
@@ -39,7 +65,7 @@ const r1n = (v: number | null): number | null => (v == null ? null : r1(v));
 export function normals(s: StationDays, { south = false }: { south?: boolean } = {}): Normals {
   const by: MonthAcc[] = Array.from({ length: 12 }, () => ({ tn: [], tx: [], tm: [], rr: [] }));
   const years = new Map<number, YearAcc>();
-  const summerMonths = south ? [10, 11, 12, 1, 2, 3, 4] : [4, 5, 6, 7, 8, 9, 10];
+  const summer = summerMonths(south);
   for (const d of s.days) {
     const b = by[d.m - 1];
     if (!b) throw new Error(`station ${s.name} ${s.id} : mois ${d.m} hors 1-12`);
@@ -49,7 +75,7 @@ export function normals(s: StationDays, { south = false }: { south?: boolean } =
     if (d.rr != null) b.rr.push(d.rr);
     let Y = years.get(d.y);
     if (!Y) { Y = { gddSummer: 0, gddYear: 0, frost: 0, lastSpring: null, firstAutumn: null, rr: 0, nTm: 0, nTn: 0 }; years.set(d.y, Y); }
-    if (d.tm != null) { Y.nTm++; const g = Math.max(0, d.tm - 10); Y.gddYear += g; if (summerMonths.includes(d.m)) Y.gddSummer += g; }
+    if (d.tm != null) { Y.nTm++; const g = Math.max(0, d.tm - 10); Y.gddYear += g; if (summer.includes(d.m)) Y.gddSummer += g; }
     if (d.tn != null) {
       Y.nTn++;
       if (d.tn <= 0) {
@@ -61,7 +87,7 @@ export function normals(s: StationDays, { south = false }: { south?: boolean } =
     }
     if (d.rr != null) Y.rr += d.rr;
   }
-  const monthlyRaw = by.map((b, i) => {
+  const monthlyRaw: MonthlyRaw[] = by.map((b, i) => {
     const tn = mean(b.tn), tx = mean(b.tx), tm = mean(b.tm);
     if (tn == null || tx == null || tm == null) throw new Error(`station ${s.name} ${s.id} : aucune température en ${MON[i]}`);
     const rrMean = mean(b.rr);
@@ -78,22 +104,14 @@ export function normals(s: StationDays, { south = false }: { south?: boolean } =
     return `${d.getUTCDate()} ${MON[d.getUTCMonth()]}`;
   };
   const lastSpring = mean(ls), firstAutumn = mean(fa);
-  const tnW = Math.max(...monthlyRaw.map((m) => m.tn)); const iW = monthlyRaw.findIndex((m) => m.tn === tnW);
-  const tnC = Math.min(...monthlyRaw.map((m) => m.tn)); const iC = monthlyRaw.findIndex((m) => m.tn === tnC);
-  const sIdx = summerMonths.map((m) => m - 1);
   const frostFree = lastSpring != null && firstAutumn != null ? Math.round(south ? (firstAutumn + 365 - lastSpring) % 365 : firstAutumn - lastSpring) : null;
   return {
     station: s.name, id: s.id, lat: s.lat, lon: s.lon, alt: s.alt, years: full.length,
-    monthly: monthlyRaw.map((m) => ({ tn: r1(m.tn), tx: r1(m.tx), tm: r1(m.tm), rr: r1n(m.rr) })),
-    tnWarm: r1(tnW), warmMonth: MON[iW]!, txWarm: r1(monthlyRaw[iW]!.tx), tnCold: r1(tnC), coldMonth: MON[iC]!,
-    monthsTn12: monthlyRaw.filter((m) => m.tn >= 12).length, monthsTn18: monthlyRaw.filter((m) => m.tn >= 18).length,
+    ...summarize(monthlyRaw, south),
     gddSummerDaily: Math.round(avg('gddSummer')), gddYearDaily: Math.round(avg('gddYear')),
-    gddSummerMonthly: Math.round(sIdx.reduce((acc, i) => acc + Math.max(0, monthlyRaw[i]!.tm - 10) * DAYS[i]!, 0)),
     frostDays: r1(avg('frost')), lastSpringFrost: toDate(lastSpring), firstAutumnFrost: toDate(firstAutumn),
     frostFreeDays: frostFree, yearsWithoutSpringFrost: full.length - ls.length,
     rrYear: Math.round(avg('rr')),
-    rrWarmHalf: Math.round(sIdx.slice(0, 6).reduce((acc, i) => acc + (monthlyRaw[i]!.rr ?? 0), 0)),
-    dryMonths: monthlyRaw.filter((m) => m.rr != null && m.rr < 30).length,
   };
 }
 

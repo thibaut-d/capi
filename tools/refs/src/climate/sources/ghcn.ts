@@ -15,7 +15,6 @@ import { execFileSync } from 'node:child_process';
 import { gunzipSync } from 'node:zlib';
 import { km, type LatLon } from '../geo';
 import type { Day, StationDays } from '../normals';
-import { synopticYears } from '../normals-synoptic';
 
 export const GHCN_BASE = 'https://www.ncei.noaa.gov/pub/data/ghcn/daily/';
 export const FIRST_YEAR = 1991, LAST_YEAR = 2020;
@@ -186,14 +185,6 @@ export function parseDaily(text: string): Day[] {
   for (const d of days) d.tm = d.tn != null && d.tx != null ? (d.tn + d.tx) / 2 : null;
   return days;
 }
-
-/**
- * Années 1991-2020 « synoptiquement complètes » d'une station : TAVG à ≥ 330 jours et, pour TMIN comme pour
- * TMAX, soit ≥ 330 jours dans l'année, soit ≥ 10 jours observés chaque mois (plancher de la voie synoptique,
- * normals-synoptic.ts::synopticYears). Sert à selectStation() quand aucune candidate n'est complète en
- * TMIN + TMAX.
- */
-export const completeYearsSynoptic = (days: Day[]): number => synopticYears(days).counted.length;
 
 /** Journées 1991-2020 d'une station (cache ou réseau) ; `null` si le fichier reste introuvable. */
 export function loadStation(st: GhcnStation, cacheDir: string): StationDays | null {

@@ -140,7 +140,7 @@ describe('selectStation : voie synoptique', () => {
     const sel = selectStation(city, [airport, urban, urban2], load);
     expect(sel.picked?.station.id).toBe(airport.id);
     expect(sel.picked?.n).toMatchObject({ resolution: 'synoptic', years: 25 });
-    expect(sel.note).toBe("voie synoptique : TAVG quotidien complet sur 25 années, TMIN 186 j/an, TMAX 281 j/an en moyenne (gelées non mesurées) ; règle aéroport-d'abord : VILLE INTL AP (aéroport, 9.7 km, 25 années complètes) est la référence devant VILLE CENTRE (USC00000001, 1.4 km), VILLE PARC (USC00000002, 4.1 km), plus proches mais non essayées");
+    expect(sel.note).toBe("voie synoptique : TAVG quotidien complet sur 25 années, TMIN 186 j/an, TMAX 281 j/an en moyenne (gelées non mesurées) ; règle aéroport-d'abord : VILLE INTL AP (aéroport, 9.7 km, 25 années comptées) est la référence devant VILLE CENTRE (USC00000001, 1.4 km), VILLE PARC (USC00000002, 4.1 km), plus proches mais non essayées");
   });
   it('aéroport synoptique trop court -> station urbaine synoptique, l’aéroport écarté avec ses deux comptes', () => {
     const { load } = loader({ [airport.id]: synopticDays(airport, 12, { from: 2009 }), [urban.id]: synopticDays(urban, 30) });
