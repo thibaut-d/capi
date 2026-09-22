@@ -2604,3 +2604,207 @@ seuils), 3 hors rayon.
 | Koror | PW | KOROR (PSW00040309, 27.4 m, 1 km, 27 a) | **3845** | 3844 | E0 × H0 | 24.8 (oct.) | 24.3 | 0 | — → — (— j) | 3785 / 25.1 | Tropical de plaine |
 | Anchorage | US(AK) | ANCHORAGE MERRILL FLD (USW00026409, 38.4 m, 2 km, 23 a) | **536** | 467 | E4 × H2 | 12.2 (juil.) | -13 | 183.4 | 30 avr. → 25 sept. (147 j) | 394 / 11.6 | Subarctique → **Subarctique et subpolaire** |
 | Fairbanks | US(AK) | FAIRBANKS AP #2 (USC00502965, 130.1 m, 8 km, 20 a) | **465** | 414 | E4 × H2 | 9.9 (juil.) | -26.6 | 234.6 | 23 mai → 31 août (100 j) | 533 / 11.7 | Subarctique → **Subarctique et subpolaire** |
+
+### Lot 2 — Europe hors FR/DE/UK, Russie, Caucase, Asie centrale : 138 villes couvertes sur 272 (2026-09-22)
+
+53 codes (IT → IM), 230 fichiers téléchargés (cache 613), **0 échec**. Deux villes géolocalisées à la
+main dans la liste (`note`) : Salamanque — la latitude du CSV (40,43°, 698 m) est celle du district
+Salamanca de Madrid, pas de la ville (40,97°, 815 m) ; les colonnes `latitude_N` / `altitude_m` ne sont
+pas dans la liste des colonnes modifiables, elles restent fausses — et Iekaterinbourg (translittération
+absente des noms alternatifs GeoNames : Ekaterinbourg, Yekaterinburg). Un garde-fou ajouté au pipeline :
+**une station à plus de 300 m au-dessus ou au-dessous de la ville n'est plus candidate** — le col du
+Grand-Saint-Bernard (2 472 m, 18 km) était la seule station d'Aoste (585 m), le Säntis (2 502 m) celle
+de Saint-Gall et de Vaduz, et la pénalité d'altitude ne joue pas quand il n'y a rien d'autre ; ces trois
+villes passent `missing`. Lot rejoué sur le cache après ce changement : même sélection partout ailleurs.
+
+**Couverture : 138 sur 272.** Réseaux nationaux entiers ou presque dans GHCN-Daily : Espagne 24/28 (AEMET
+`SP`), Pays-Bas 9/9 (KNMI), Suède 13/13, Finlande 11/11, Norvège 7/8, Russie 26/28 (`RSM`, séries
+synoptiques complètes — à l'inverse de l'Amérique du Sud), Hongrie 5/9, Croatie 4/4, Roumanie 4/5,
+Autriche 5/6, Suisse 5/11, Portugal 3/8, Serbie 3/4 ; Islande, Estonie, Slovénie, Bosnie, Ouzbékistan,
+Chypre, Luxembourg, Jersey, Man, Monaco (Nice, 20 km) 1/1. **0 ou presque** : Italie 1/28 (Trieste par
+Portorož, SI, 22 km ; Aoste retirée par le garde-fou d'altitude — Rome Ciampino 8 a, Naples 6 a, Cagliari 8 a, les 20 autres sans station à
+l'inventaire), Pologne 1/11 (Szczecin par Grambow, DE, 13 km ; Okęcie et Balice 0 a), Tchéquie 1/7
+(Liberec par Bertsdorf, DE, 26 km ; Praha-Libuš et Ruzyně 0 a), Belgique 3/8 (toutes par des stations
+néerlandaises ou luxembourgeoises à 22-29 km ; Uccle 9 a), Danemark 1/6 (Rønne 23 km ; Copenhague sans
+station à l'inventaire), Grèce 0/5 (Hellinikon 11 a), Bulgarie 0/3 (Sofia 0 a), Turquie 0/17 (13 stations
+`M` à 0 a, 4 sans inventaire), Ukraine 0/5 (Kiev 14 a), Kazakhstan 0/3 (Almaty 16, Astana 15), Baltes et
+Biélorussie 0/3 (Vilnius 19 a, Minsk 15, Riga sans station), Caucase 0/3, Slovaquie 1/2 (Bratislava sans
+station), Malte 0/1 (Luqa 0 a), Macédoine, Monténégro, Albanie, Moldavie, Kirghizistan, Tadjikistan,
+Turkménistan, Saint-Marin, Andorre, Féroé 0. Sur les 134 villes sans station : 68 sans station à
+l'inventaire, 66 avec des candidates incomplètes ; **59 ont une station essayée avec ≥ 20 années de
+TAVG** (Turquie 10, Italie 6, Ukraine 5, Pologne 5, Portugal 4…) — le même défaut TMIN/TMAX des séries
+synoptiques qu'au lot 1. Villes couvertes : 80 à 30 années complètes, 9 à 20-22 ; distance médiane 5 km ;
+12 au-delà de 15 km (Trieste, Grenade 16, Anvers 26, Gand 22, Arlon 29, Klagenfurt 26, Liberec 26, Rønne
+23, Sundsvall 16, Jyväskylä 18, Vaasa 28, Monaco 20 — dans le JSON, CSV non modifié).
+
+**Règle aéroport-d'abord** : 8 cas — Luleå Flygplats, Oulu, Joensuu et Lappeenranta Lentoasema (noms
+finnois et suédois reconnus), Salamanca Aeropuerto (14 km, 30 a, devant Salamanca Obs. à 1,4 km) ; rang 2
+par identifiant OMM : Stockholm (observatoire, devant Stockholm_A), Sola (Stavanger, 11 km, devant
+Valand), Pamplona (devant Pamplona Observatorio). 25 notes ; stations écartées notables :
+Budapest/Pestszentlőrinc 0 a, Roma Ciampino 8 a, Uccle 9 a, Hellinikon 11 a.
+
+**Zones.** 23 changent : **17 libellés anciens harmonisés** — Madrid et Barcelone → 2 (Barcelone par
+placement : El Prat mesure Tn janvier 5,5 °C = H0 de 0,5 °C, la règle dirait 1), Split et Nicosie → 1,
+Saint-Jacques-de-Compostelle → 3, Vienne, Budapest, Belgrade, Bucarest (« variante sèche », « tempéré
+continental ») → 4, Amsterdam → 5, Dublin → 5 par placement (Phoenix Park : E4 × H1, 650 GDD, Tn juillet
+11,6 °C — la règle dirait 9), Stockholm, Oslo, Helsinki → 8 (Stockholm et Oslo par placement : Tn janvier
+−3,2 et −4,7 °C = H1, la règle dirait 5 ; Helsinki Kaisaniemi −6,3 = H2 confirmé), Tromsø, Rovaniemi,
+Reykjavik → 9 ; **6 sur mesure** — Cluj 8 → 7 (1 272 GDD, E2 par 22), Voronej 8 → 7 (1 273, E2 par 23),
+Tampere 9 → 8 (Siilinkari, au bord du lac : Tn juillet 14,3 °C ≥ 13 = E3, 647 GDD), Uppsala 9 → 5 (755 GDD,
+Tn janvier −5,0 °C = H1 au seuil exact), Örebro 5 → 9 (696 GDD, E4 par 4), Stavanger 5 → 9 (Sola, la
+station de la page : 549 GDD ici contre 644 sur la page, Tn juillet 12,7 < 13). Ces deux derniers cas
+tiennent à la **définition de la moyenne** : GHCN donne TM = (Tn + Tx) / 2, les pages scandinaves
+publient la moyenne des 24 h (SMHI, MET Norway, FMI), plus basse de 0,3-0,5 °C l'été — soit ≈ 100 GDD à
+ces latitudes ; la marge est dans la remarque. Placements gardés (cases inchangées) : Genève (E2 × H1, la
+règle dirait 3 à 400 m), Zurich (E3 × H1 → 5 ; zone 6 gardée), Graz, Sarajevo, Innsbruck (placement 6
+documenté ; E2 × H1 mesuré, 1 311 GDD), Malmö, Luxembourg (E3 × H1 → 5 ; zone 8 gardée), Murcia
+(E1 × H0, 13 gardé), Tchita (680 m : 6 ; 8 gardé). Écarts notables avec les pages : Zagreb-Grič
+(observatoire du centre : 1 846 GDD, Tn juillet 18,3 contre 1 589 / 16,2 à Maksimir ; aucun aéroport
+complet à ≤ 15 km), Saint-Sébastien Igueldo (colline, 251 m : 1 418 contre 1 800 à l'aéroport de
+Hondarribia, absent de GHCN), Vienne Hohe Warte (1 495 contre 1 748), Osijek (+217), Niš
+(−140), Moscou VVC (Tn janvier −8,9 contre −12,3 ; 942 GDD contre 780), Kazan, Irkoutsk, Vladivostok,
+Perm, Nijni Novgorod, Samara, Rostov, Sotchi, Astrakhan (+50 à +110 GDD partout en Russie), Innsbruck (+162), Rovaniemi (+116).
+
+**Cellules du CSV** : 62 lignes, 1 007 cellules (`cities.json` : 62 villes) ; 64 villes couvertes non
+modifiées (écarts sous les seuils), 12 hors rayon.
+
+| Ville | Pays | Station GHCN (ID, alt., distance, années complètes) | GDD quotidien | GDD mensuel | Cases | Tn mois chaud | Tn mois froid | Gel (j/an) | Dernière → première gelée (sans gel) | CSV avant (GDD / Tn chaud) | Zone |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Graz | AT | GRAZ (AU000016402, 366 m, 2 km, 30 a) | **1485** | 1427 | E2 × H1 | 15.6 (juil.) | -2.9 | 86.7 | 6 avr. → 4 nov. (211 j) | 1415 / 15.1 | Tempéré de plaine ⚠ |
+| Innsbruck | AT | INNSBRUCK (AU000011801, 577 m, 1 km, 30 a) | **1389** | 1318 | E2 × H1 | 14.4 (juil.) | -3.3 | 89.3 | 11 avr. → 30 oct. (202 j) | 1149 / 13.9 | Moyenne montagne ⚠ |
+| Klagenfurt | AT | LESCE (SIE00114966, 515 m, 26 km, 25 a) | **1176** | 1100 | E3 × H1 | 13.7 (juil.) | -4.6 | 113.1 | 16 avr. → 20 oct. (187 j) | 1266 / 13.9 | Continental à été chaud et court → **Océanique frais** (hors rayon) |
+| Salzbourg | AT | SALZBURG (AU000006306, 437 m, 3 km, 30 a) | **1269** | 1169 | E3 × H1 | 14.4 (juil.) | -3.4 | 88 | 14 avr. → 23 oct. (192 j) | 1128 / 13.8 | Océanique frais |
+| Vienne | AT | WIEN (AU000005901, 199 m, 3 km, 30 a) | **1555** | 1495 | E2 × H1 | 16.4 (juil.) | -1.3 | 64.4 | 28 mars → 7 nov. (224 j) | 1748 / 17.7 | Tempéré de plaine (variante seche) → **Tempéré de plaine** |
+| Sarajevo | BA | SARAJEVO (BKM00014654, 630 m, 6 km, 29 a) | **1473** | 1397 | E2 × H1 | 14.3 (août) | -2.9 | 87.5 | 12 avr. → 27 oct. (198 j) | 1400 / 14.3 | Tempéré de plaine ⚠ |
+| Anvers | BE | WOENSDRECHT (NLE00102462, 15 m, 26 km, 25 a) | **1027** | 950 | E3 × H1 | 12.6 (juil.) | 0.5 | 61.6 | 24 avr. → 1 nov. (191 j) | 1094 / 14.2 | Océanique frais (hors rayon) |
+| Arlon | BE | LUXEMBOURG AIRPORT (LU000006590, 376 m, 29 km, 30 a) | **1096** | 994 | E3 × H1 | 13.8 (juil.) | -0.9 | 67.3 | 9 avr. → 4 nov. (209 j) | 828 / 12.2 | Océanique frais (hors rayon) |
+| Gand | BE | WESTDORPE (NLE00152502, 2 m, 22 km, 29 a) | **1062** | 989 | E3 × H1 | 12.7 (août) | 1.6 | 42.2 | 11 avr. → 11 nov. (214 j) | 1015 / 13.4 | Océanique frais (hors rayon) |
+| Bâle | CH | BASEL BINNINGEN (SZ000001940, 316 m, 3 km, 30 a) | **1343** | 1280 | E2 × H1 | 14.9 (juil.) | -0.4 | 60.9 | 6 avr. → 9 nov. (217 j) | 1333 / 15 | Océanique à été doux |
+| Genève | CH | GENEVE COINTRIN (SZ000008440, 420 m, 5 km, 30 a) | **1360** | 1303 | E2 × H1 | 14.8 (juil.) | -0.9 | 70.1 | 6 avr. → 5 nov. (213 j) | 1256 / 14.6 | Tempéré de plaine ⚠ |
+| Lugano | CH | LUGANO (SZ000009480, 273 m, 1 km, 30 a) | **1738** | 1731 | E2 × H1 | 18.1 (juil.) | 1.3 | 22.5 | 26 févr. → 8 déc. (285 j) | 1678 / 18 | Tempéré de plaine |
+| Sion | CH | SION 2 (SZE00105086, 482 m, 2 km, 30 a) | **1421** | 1378 | E2 × H1 | 14.4 (juil.) | -3.1 | 91.4 | 7 avr. → 3 nov. (210 j) | 1302 / 14.5 | Tempéré de plaine |
+| Zurich | CH | ZUERICH/FLUNTERN (SZ000003700, 555 m, 2 km, 30 a) | **1188** | 1084 | E3 × H1 | 14.5 (juil.) | -1.3 | 72.3 | 9 avr. → 9 nov. (214 j) | 1002 / 14.4 | Moyenne montagne ⚠ |
+| Nicosie | CY | ATHALASSA (CYE00115565, 162 m, 5 km, 23 a) | **3219** | 3219 | E1 × H0 | 22.5 (juil.) | 5.5 | 0.5 | 12 févr. → 21 déc. (312 j) | 3263 / 22.6 | hors périmètre → **Méditerranéen littoral** |
+| Liberec | CZ | BERTSDORF-HORNITZ (GME00123862, 270 m, 26 km, 20 a) | **956** | 866 | E3 × H1 | 11.9 (juil.) | -3.5 | 101 | 3 mai → 17 oct. (167 j) | 843 / 12 | Océanique frais (hors rayon) |
+| Rønne | DK | HAMMER ODDE FYR-1 (DA000032020, 11 m, 23 km, 30 a) | **854** | 803 | E3 × H1 | 15.7 (août) | 0 | 43.9 | 30 mars → 1 déc. (246 j) | 800 / 14.9 | Océanique frais (hors rayon) |
+| Tallinn | EE | TALLINN (ENE00175051, 33 m, 10 km, 30 a) | **734** | 654 | E3 × H2 | 13.1 (juil.) | -6.2 | 131.5 | 10 mai → 10 oct. (153 j) | 638 / 13.1 | Nordique et continental frais |
+| Almería | ES | ALMERIA/AEROPUERTO (SPE00119783, 21 m, 9 km, 30 a) | **2718** | 2723 | E1 × H0 | 23.1 (août) | 8.6 | 0 | — → — (— j) | 2730 / 23.1 | Aride et désertique |
+| Badajoz | ES | BADAJOZ/TALAVERA LA REAL (SP000004452, 185 m, 12 km, 30 a) | **2533** | 2532 | E1 × H1 | 17.7 (août) | 3.6 | 16.9 | 16 févr. → 7 déc. (294 j) | 2538 / 17.7 | Subtropical humide et méditerranéen intérieur |
+| Barcelone | ES | BARCELONA/AEROPUERTO (SP000008181, 4 m, 13 km, 30 a) | **2256** | 2260 | E1 × H0 | 21.3 (août) | 5.5 | 2.6 | 10 févr. → 12 déc. (305 j) | 2266 / 20.8 | Méditerranéen nord → **Subtropical humide et méditerranéen intérieur** ⚠ |
+| Bilbao | ES | BILBAO AEROPUERTO (SPE00120611, 42 m, 4 km, 29 a) | **1703** | 1692 | E2 × H0 | 16.1 (août) | 5.1 | 7.7 | 19 févr. → 10 déc. (293 j) | 1696 / 15.8 | Océanique à été doux |
+| Burgos | ES | BURGOS-VILLAFRIA (SPE00119909, 890 m, 6 km, 30 a) | **1203** | 1138 | E3 × H1 | 11.8 (août) | -0.6 | 77.1 | 29 avr. → 22 oct. (176 j) | 1143 / 11.8 | Moyenne montagne |
+| Cordoue | ES | CORDOBA AEROPUERTO (SP000008410, 90 m, 8 km, 30 a) | **2821** | 2832 | E1 × H1 | 19.7 (août) | 3.7 | 12 | 12 févr. → 7 déc. (298 j) | 2831 / 19.6 | Subtropical humide et méditerranéen intérieur |
+| Grenade (ES) | ES | GRANADA/AEROPUERTO (SPE00120089, 567 m, 16 km, 30 a) | **2280** | 2275 | E1 × H1 | 16.3 (juil.) | 0.1 | 48.8 | 22 mars → 17 nov. (240 j) | 2208 / 17.7 | Subtropical humide et méditerranéen intérieur (hors rayon) |
+| León (Espagne) | ES | LEON VIRGEN DEL CAMINO (SPE00120224, 916 m, 7 km, 30 a) | **1234** | 1165 | E3 × H1 | 12.3 (août) | -0.7 | 72.3 | 25 avr. → 2 nov. (191 j) | 1164 / 12.3 | Moyenne montagne |
+| Madrid | ES | MADRID - RETIRO (SP000003195, 667 m, 2 km, 30 a) | **2215** | 2205 | E1 × H1 | 19.5 (juil.) | 3 | 12.7 | 17 févr. → 10 déc. (296 j) | 2211 / 19.5 | Méditerranéen nord → **Subtropical humide et méditerranéen intérieur** |
+| Malaga | ES | MALAGA AEROPUERTO (SP000006155, 7 m, 8 km, 30 a) | **2653** | 2654 | E1 × H0 | 22 (août) | 7.9 | 0.1 | 7 févr. → — (— j) | 2654 / 22 | Méditerranéen littoral |
+| Murcia | ES | MURCIA (SPE00120323, 61 m, 4 km, 30 a) | **2864** | 2864 | E1 × H0 | 21.8 (août) | 5.3 | 2.6 | 31 janv. → 16 déc. (319 j) | 2865 / 21.8 | Aride et désertique ⚠ |
+| Oviedo | ES | OVIEDO (SPE00119828, 336 m, 2 km, 30 a) | **1350** | 1328 | E2 × H1 | 15 (août) | 4.7 | 7.5 | 17 févr. → 17 déc. (303 j) | 1332 / 15 | Tempéré de plaine |
+| Palma | ES | PALMA DE MALLORCA CMT (SPE00119882, 3 m, 3 km, 30 a) | **2604** | 2606 | E1 × H0 | 23 (août) | 8.3 | 0.1 | 1 févr. → — (— j) | 2608 / 22.4 | Méditerranéen littoral |
+| Pampelune | ES | PAMPLONA (SPE00120359, 459 m, 5 km, 30 a) | **1617** | 1594 | E2 × H1 | 14.9 (août) | 1.5 | 36.7 | 1 avr. → 15 nov. (229 j) | 1608 / 15 | Tempéré de plaine |
+| Saint-Jacques-de-Compostelle | ES | SANTIAGO DE COMPOSTELA/LABACOL (SPE00119729, 370 m, 11 km, 30 a) | **1321** | 1302 | E2 × H1 | 13.5 (août) | 4.1 | 12.4 | 9 mars → 29 nov. (265 j) | 1479 / 14.4 | Océanique doux → **Océanique à été doux** |
+| Saint-Sébastien | ES | SAN SEBASTIAN - IGUELDO (SP000008027, 251 m, 5 km, 30 a) | **1434** | 1417 | E2 × H0 | 16.8 (août) | 5.9 | 5.4 | 8 févr. → 11 déc. (305 j) | 1800 / 17.8 | Océanique à été doux |
+| Salamanque | ES | SALAMANCA AEROPUERTO (SP000008202, 790 m, 14 km, 30 a) | **1499** | 1453 | E2 × H1 | 12.5 (juil.) | -0.7 | 77.4 | 17 avr. → 25 oct. (191 j) | 1462 / 12.5 | Tempéré de plaine |
+| Santa Cruz de Tenerife | ES | STA. CRUZ DE TENERIFE (SPE00120458, 35 m, 1 km, 30 a) | **2873** | 2875 | E1 × H0 | 22.3 (août) | 15.4 | 0 | — → — (— j) | 2879 / 22.3 | Aride et désertique |
+| Santander | ES | SANTANDER/PARAYAS (SPE00119990, 5 m, 5 km, 29 a) | **1610** | 1612 | E2 × H0 | 17 (août) | 5.8 | 3.8 | 9 févr. → 16 déc. (310 j) | 1586 / 17.8 | Océanique à été doux |
+| Saragosse | ES | ZARAGOZA AEROPUERTO (SP000009434, 247 m, 11 km, 30 a) | **2313** | 2308 | E1 × H1 | 18.8 (août) | 2.9 | 18.6 | 24 févr. → 4 déc. (283 j) | 2309 / 18.6 | Subtropical humide et méditerranéen intérieur |
+| Séville | ES | SEVILLA/SAN PABLO (SPE00120512, 34 m, 9 km, 30 a) | **2981** | 2987 | E1 × H0 | 20.9 (août) | 6 | 1.5 | 4 févr. → 20 déc. (319 j) | 2993 / 20.7 | Méditerranéen littoral |
+| Valladolid | ES | VALLADOLID (SPE00120593, 735 m, 4 km, 30 a) | **1674** | 1638 | E2 × H1 | 14.5 (août) | 0.7 | 51.5 | 7 avr. → 15 nov. (222 j) | 1642 / 14.4 | Tempéré de plaine |
+| Vigo | ES | VIGO PEINADOR (SPE00120413, 261 m, 8 km, 30 a) | **1535** | 1531 | E2 × H0 | 15 (août) | 5.6 | 2.4 | 2 févr. → 11 déc. (312 j) | 1537 / 15 | Océanique à été doux |
+| Vitoria | ES | VITORIA/FORONDA (SPE00119747, 513 m, 5 km, 30 a) | **1275** | 1223 | E3 × H1 | 12.7 (août) | 1.1 | 48 | 18 avr. → 5 nov. (201 j) | 1152 / 12.5 | Océanique frais |
+| Helsinki | FI | HELSINKI KAISANIEMI AWS (FI000000304, 4 m, 1 km, 30 a) | **769** | 704 | E3 × H2 | 14.5 (juil.) | -6.3 | 119 | 28 avr. → 14 oct. (169 j) | 693 / 14.5 | Nordique continental → **Nordique et continental frais** |
+| Joensuu | FI | LIPERI JOENSUUN LENTOASEMA (FIE00144877, 121 m, 10 km, 30 a) | **598** | 505 | E4 × H2 | 12.5 (juil.) | -12.2 | 178.9 | 19 mai → 22 sept. (126 j) | 513 / 12.5 | Subarctique et subpolaire |
+| Jyväskylä | FI | JYVASKYLA LENTOASEMA (FI000002401, 139 m, 18 km, 30 a) | **551** | 464 | E4 × H2 | 11.2 (juil.) | -11.5 | 180.6 | 27 mai → 12 sept. (109 j) | 470 / 11.2 | Subarctique et subpolaire (hors rayon) |
+| Kuopio | FI | SIILINJARVI KUOPION LENTOASEMA (FIE00144702, 99 m, 14 km, 30 a) | **665** | 584 | E3 × H2 | 13.7 (juil.) | -11.8 | 165 | 10 mai → 10 oct. (152 j) | 559 / 13.7 | Nordique et continental frais |
+| Lahti | FI | LAHTI LAUNE (FIE00142861, 78 m, 3 km, 28 a) | **642** | 545 | E4 × H2 | 11.6 (juil.) | -9.8 | 167.2 | 24 mai → 21 sept. (119 j) | 517 / 11.7 | Subarctique et subpolaire |
+| Lappeenranta | FI | LAPPEENRANTA LENTOASEMA (FIE00143231, 106 m, 2 km, 28 a) | **698** | 608 | E3 × H2 | 13.2 (juil.) | -9.6 | 161.6 | 12 mai → 3 oct. (145 j) | 599 / 13.2 | Nordique et continental frais |
+| Oulu | FI | OULUNSALO OULUN LENTOASEMA (FIE00145622, 14 m, 11 km, 21 a) | **533** | 461 | E4 × H2 | 12.3 (juil.) | -12.8 | 180.8 | 19 mai → 18 sept. (122 j) | 461 / 12.4 | Subarctique et subpolaire |
+| Rovaniemi | FI | ROVANIEMI RAUTATIEASEMA (FIE00146241, 85 m, 1 km, 20 a) | **538** | 461 | E4 × H2 | 12.4 (juil.) | -14.7 | 188 | 17 mai → 17 sept. (123 j) | 345 / 11.8 | Subarctique → **Subarctique et subpolaire** |
+| Tampere | FI | TAMPERE SIILINKARI (FIE00143575, 96 m, 3 km, 23 a) | **717** | 645 | E3 × H2 | 14.3 (juil.) | -9.2 | 136.7 | 1 mai → 22 oct. (174 j) | 559 / 12.2 | Subarctique et subpolaire → **Nordique et continental frais** |
+| Turku | FI | TURKU TURUN LENTOASEMA (FIE00142511, 49 m, 7 km, 21 a) | **697** | 617 | E4 × H2 | 12.6 (juil.) | -7.7 | 148.2 | 17 mai → 24 sept. (130 j) | 596 / 12.5 | Subarctique et subpolaire |
+| Vaasa | FI | KORSNAS BREDSKARET (FIE00144296, 2 m, 28 km, 27 a) | **580** | 540 | E3 × H2 | 14.5 (juil.) | -8.4 | 128.5 | 27 avr. → 27 oct. (183 j) | 477 / 12 | Subarctique et subpolaire → **Nordique et continental frais** (hors rayon) |
+| Osijek | HR | OSIJEK (HRE00105203, 88 m, 5 km, 28 a) | **1717** | 1661 | E2 × H1 | 15.8 (juil.) | -2.5 | 78.6 | 5 avr. → 29 oct. (207 j) | 1446 / 14.8 | Tempéré de plaine |
+| Rijeka | HR | RIJEKA (HRE00105210, 120 m, 1 km, 30 a) | **2100** | 2093 | E1 × H1 | 19.8 (août) | 3.3 | 16.9 | 27 févr. → 3 déc. (278 j) | 2086 / 20 | Subtropical humide et méditerranéen intérieur |
+| Split | HR | SPLIT MARJAN (HRE00105217, 122 m, 1 km, 30 a) | **2526** | 2522 | E1 × H0 | 22.9 (août) | 5.9 | 5.3 | 17 févr. → 16 déc. (302 j) | 2496 / 22.8 | Méditerranéen nord → **Méditerranéen littoral** |
+| Zagreb | HR | ZAGREB-GRIC (HR000142360, 157 m, 0 km, 29 a) | **1878** | 1852 | E2 × H1 | 18.3 (juil.) | -0.1 | 48 | 9 mars → 23 nov. (258 j) | 1589 / 16.2 | Tempéré de plaine |
+| Budapest | HU | BUDAPEST (HUE00100247, 153 m, 2 km, 30 a) | **1858** | 1822 | E2 × H1 | 18 (juil.) | -1.2 | 57.7 | 15 mars → 17 nov. (248 j) | 1623 / 16.7 | Tempéré continental → **Tempéré de plaine** |
+| Debrecen | HU | DEBRECEN AIRPORT (HUE00152440, 108 m, 5 km, 30 a) | **1628** | 1568 | E2 × H1 | 16 (juil.) | -3.7 | 90.1 | 8 avr. → 22 oct. (197 j) | 1538 / 16 | Tempéré de plaine |
+| Pécs | HU | PECS POGANY (HU000012942, 203 m, 8 km, 30 a) | **1665** | 1611 | E2 × H1 | 16.5 (août) | -2.4 | 76.1 | 31 mars → 2 nov. (216 j) | 1565 / 16.5 | Tempéré de plaine |
+| Szeged | HU | SZEGED (HUE00152450, 82 m, 4 km, 30 a) | **1692** | 1639 | E2 × H1 | 15.5 (juil.) | -3.1 | 87.8 | 7 avr. → 25 oct. (200 j) | 1626 / 15.8 | Tempéré de plaine |
+| Szombathely | HU | SZOMBATHELY (HUE00152455, 201 m, 4 km, 30 a) | **1438** | 1366 | E2 × H1 | 14.8 (juil.) | -3.3 | 93.2 | 14 avr. → 22 oct. (191 j) | 1326 / 14.8 | Tempéré de plaine |
+| Dublin | IE | DUBLIN PHOENIX PARK (EI000003969, 49 m, 6 km, 24 a) | **714** | 650 | E4 × H1 | 11.6 (juil.) | 2.1 | 36.3 | 21 avr. → 6 nov. (199 j) | 806 / 13.5 | Océanique doux → **Océanique frais** ⚠ |
+| Douglas (Man) | IM | RONALDSWAY (UKE00108854, 16 m, 12 km, 30 a) | **670** | 644 | E4 × H1 | 12.7 (août) | 3.8 | 10.8 | 12 mars → 28 nov. (262 j) | 650 / 12.7 | Subarctique et subpolaire |
+| Reykjavik | IS | REYKJAVIK (IC000004030, 52 m, 1 km, 30 a) | **159** | 109 | E4 × H1 | 9.1 (juil.) | -1.9 | 113.3 | 13 mai → 6 oct. (146 j) | 81 / 9.1 | Subarctique → **Subarctique et subpolaire** |
+| Trieste | IT | PORTOROZ-LETALISCE (SIE00115166, 2 m, 22 km, 30 a) | **1909** | 1905 | E2 × H1 | 17.3 (juil.) | 1.2 | 41.7 | 24 mars → 22 nov. (242 j) | 2189 / 21.2 | Subtropical humide et méditerranéen intérieur → **Tempéré de plaine** (hors rayon) |
+| Saint-Hélier | JE | JERSEY: AIRPORT (UKE00105880, 84 m, 8 km, 30 a) | **1020** | 996 | E3 × H1 | 14.5 (août) | 4.2 | 8.8 | 22 févr. → 14 déc. (295 j) | 956 / 14.3 | Océanique frais |
+| Luxembourg | LU | LUXEMBOURG AIRPORT (LU000006590, 376 m, 5 km, 30 a) | **1096** | 994 | E3 × H1 | 13.8 (juil.) | -0.9 | 67.3 | 9 avr. → 4 nov. (209 j) | 969 / 13.8 | Nordique et continental frais ⚠ |
+| Monaco | MC | NICE (FRE00104120, 2 m, 20 km, 30 a) | **2164** | 2164 | E1 × H0 | 21.1 (août) | 5.8 | 1.1 | 10 févr. → 25 déc. (317 j) | 2119 / 21.4 | Méditerranéen littoral (hors rayon) |
+| Amsterdam | NL | SCHIPHOL (NLE00152485, -3 m, 9 km, 30 a) | **1026** | 956 | E3 × H1 | 13.4 (juil.) | 1 | 44 | 3 avr. → 15 nov. (226 j) | 975 / 13.5 | Océanique doux → **Océanique frais** |
+| Arnhem | NL | DEELEN (NLE00152497, 50 m, 9 km, 30 a) | **1000** | 909 | E3 × H1 | 12.6 (juil.) | 0 | 67.1 | 29 avr. → 29 oct. (182 j) | 926 / 12.6 | Océanique frais |
+| Eindhoven | NL | EINDHOVEN (NLE00152499, 23 m, 7 km, 30 a) | **1079** | 993 | E3 × H1 | 12.9 (juil.) | 0.3 | 60 | 28 avr. → 27 oct. (182 j) | 1024 / 12.9 | Océanique frais |
+| Enschede | NL | TWENTHE (NLE00152500, 33 m, 6 km, 30 a) | **966** | 868 | E3 × H1 | 12.1 (juil.) | -0.2 | 68.6 | 3 mai → 22 oct. (172 j) | 901 / 12.1 | Océanique frais |
+| Groningue | NL | EELDE (NLE00152470, 5 m, 11 km, 30 a) | **904** | 814 | E3 × H1 | 12.2 (juil.) | -0.1 | 64.4 | 27 avr. → 2 nov. (189 j) | 831 / 12.2 | Océanique frais |
+| Leeuwarden | NL | LEEUWARDEN (NLE00152495, 0 m, 4 km, 30 a) | **883** | 808 | E3 × H1 | 12.9 (juil.) | 0.3 | 52.9 | 21 avr. → 9 nov. (203 j) | 831 / 12.9 | Océanique frais |
+| Maastricht | NL | MAASTRICHT (NLM00006380, 114 m, 8 km, 30 a) | **1126** | 1041 | E3 × H1 | 13.8 (juil.) | 0.5 | 52.3 | 11 avr. → 5 nov. (208 j) | 1039 / 13.8 | Océanique frais |
+| Rotterdam | NL | ROTTERDAM (NLE00152490, -4 m, 5 km, 30 a) | **1022** | 950 | E3 × H1 | 13.4 (juil.) | 1.1 | 47.9 | 12 avr. → 9 nov. (212 j) | 953 / 13.2 | Océanique frais |
+| Utrecht | NL | DE BILT (NLM00006260, 2 m, 4 km, 30 a) | **1013** | 934 | E3 × H1 | 13 (juil.) | 0.7 | 54.8 | 20 avr. → 3 nov. (197 j) | 953 / 13 | Océanique frais |
+| Bergen | NO | BERGEN FLORIDA (NO000050540, 12 m, 1 km, 30 a) | **674** | 607 | E4 × H1 | 12.4 (juil.) | 0.1 | 56.1 | 12 avr. → 2 nov. (204 j) | 549 / 12.4 | Subarctique et subpolaire |
+| Bodø | NO | BODOE VI (NOE00105467, 11 m, 2 km, 30 a) | **342** | 262 | E4 × H1 | 10.8 (juil.) | -3.2 | 112.8 | 5 mai → 17 oct. (164 j) | 238 / 10.8 | Subarctique et subpolaire |
+| Kristiansand | NO | KJEVIK (NOE00110447, 12 m, 7 km, 30 a) | **675** | 617 | E4 × H1 | 12 (juil.) | -2.9 | 106.6 | 3 mai → 15 oct. (165 j) | 613 / 12 | Subarctique et subpolaire |
+| Oslo | NO | OSLO BLINDERN (NOM00001492, 94 m, 4 km, 30 a) | **813** | 761 | E3 × H1 | 13.4 (juil.) | -4.7 | 122.2 | 25 avr. → 16 oct. (173 j) | 703 / 12.5 | Nordique continental → **Nordique et continental frais** ⚠ |
+| Stavanger | NO | SOLA (NOE00109680, 7 m, 11 km, 30 a) | **624** | 552 | E4 × H1 | 12.7 (août) | -0.4 | 61.3 | 18 avr. → 30 oct. (195 j) | 644 / 13 | Océanique frais → **Subarctique et subpolaire** |
+| Tromso | NO | TROMSO (NO000001026, 100 m, 1 km, 30 a) | **213** | 133 | E4 × H2 | 9.1 (juil.) | -5.6 | 168.1 | 15 mai → 5 oct. (143 j) | 112 / 9 | Subarctique → **Subarctique et subpolaire** |
+| Trondheim | NO | TRONDHEIM - VOLL (NOE00111040, 127 m, 4 km, 22 a) | **510** | 428 | E4 × H1 | 11.3 (juil.) | -3.9 | 117.1 | 2 mai → 7 oct. (158 j) | 348 / 11.6 | Subarctique et subpolaire |
+| Szczecin | PL | GRAMBOW-SCHWENNENZ (GME00131062, 50 m, 13 km, 22 a) | **1059** | 973 | E3 × H1 | 13.3 (août) | -2.4 | 83.3 | 23 avr. → 31 oct. (191 j) | 984 / 13.8 | Océanique frais |
+| Coimbra | PT | COIMBRA (PO000008549, 141 m, 1 km, 20 a) | **1981** | 1980 | E2 × H0 | 15.9 (août) | 5.2 | 7.4 | 8 févr. → 7 déc. (301 j) | 1964 / 16 | Océanique à été doux |
+| Lisbonne | PT | LISBOA GEOFISICA (PO000008535, 77 m, 1 km, 29 a) | **2246** | 2251 | E1 × H0 | 18.9 (août) | 8.7 | 0 | — → — (— j) | 2289 / 18.2 | Méditerranéen littoral |
+| Porto | PT | PORTO (PO000008546, 93 m, 2 km, 20 a) | **1639** | 1648 | E2 × H0 | 15.7 (août) | 6.2 | 2.1 | 6 févr. → 19 déc. (316 j) | 1686 / 15.5 | Océanique à été doux |
+| Bucarest | RO | BUCURESTI-BANEASA (ROE00108889, 90 m, 10 km, 30 a) | **1742** | 1692 | E2 × H1 | 15.6 (juil.) | -5 | 104.9 | 14 avr. → 20 oct. (189 j) | 1599 / 15.6 | Tempéré de plaine (variante seche) → **Tempéré de plaine** |
+| Cluj | RO | CLUJ NAPOCA (ROE00100902, 410 m, 3 km, 30 a) | **1361** | 1270 | E2 × H2 | 14.2 (juil.) | -5.2 | 110.5 | 16 avr. → 18 oct. (185 j) | 1168 / 14.2 | Nordique et continental frais → **Continental à été chaud et court** |
+| Constanța | RO | CONSTANTA (ROE00108892, 13 m, 4 km, 30 a) | **1901** | 1868 | E1 × H1 | 19.9 (août) | -1.2 | 52.5 | 17 mars → 22 nov. (250 j) | 1829 / 19.9 | Subtropical humide et méditerranéen intérieur |
+| Iași | RO | IASI (ROE00108896, 102 m, 3 km, 30 a) | **1675** | 1608 | E2 × H2 | 16.3 (juil.) | -5.1 | 97.7 | 10 avr. → 22 oct. (195 j) | 1513 / 16.3 | Continental à été chaud et court |
+| Belgrade | RS | BELGRADE (OBSERVATORY) (RIE00100818, 132 m, 0 km, 27 a) | **2004** | 1995 | E2 × H1 | 18.5 (août) | -0.7 | 55.6 | 16 mars → 17 nov. (246 j) | 1932 / 18.4 | Tempéré de plaine (variante seche) → **Tempéré de plaine** |
+| Niš | RS | NIS (RIE00100814, 201 m, 1 km, 27 a) | **1880** | 1844 | E2 × H1 | 16.2 (juil.) | -2.5 | 77.6 | 4 avr. → 26 oct. (204 j) | 1984 / 17.2 | Tempéré de plaine |
+| Novi Sad | RS | NOVI SAD (RIE00111909, 84 m, 9 km, 27 a) | **1743** | 1718 | E2 × H1 | 16.1 (juil.) | -2.5 | 79.6 | 2 avr. → 27 oct. (208 j) | 1675 / 16.1 | Tempéré de plaine |
+| Arkhangelsk | RU | ARHANGELSK (RSM00022550, 8 m, 10 km, 28 a) | **543** | 435 | E4 × H2 | 11.5 (juil.) | -15.4 | 191.4 | 5 juin → 9 sept. (96 j) | 406 / 11.5 | Subarctique et subpolaire |
+| Astrakhan | RU | ASTRAKAN (RSM00034880, -23 m, 7 km, 28 a) | **2066** | 2006 | E1 × H2 | 19.8 (juil.) | -6.6 | 115.2 | 5 avr. → 20 oct. (198 j) | 1936 / 19.9 | Continental à été chaud |
+| Iakoutsk | RU | JAKUTSK (RSM00024959, 98 m, 2 km, 28 a) | **703** | 657 | E3 × H2 | 13 (juil.) | -39.9 | 235.9 | 27 mai → 6 sept. (103 j) | 691 / 13.1 | Nordique et continental frais |
+| Iekaterinbourg | RU | EKATERINBURG (RSM00028440, 281 m, 3 km, 28 a) | **933** | 822 | E3 × H2 | 14.3 (juil.) | -15.6 | 175.4 | 12 mai → 2 oct. (143 j) | 755 / 14.4 | Nordique et continental frais |
+| Ioujno-Sakhalinsk | RU | JUZHNO-SAHALINSK (RSM00032150, 22 m, 1 km, 28 a) | **710** | 659 | E3 × H2 | 13.6 (août) | -17.2 | 189.1 | 20 mai → 30 sept. (133 j) | 571 / 13.5 | Nordique et continental frais |
+| Irkoutsk | RU | IRKUTSK (RSM00030710, 467 m, 5 km, 28 a) | **854** | 761 | E3 × H2 | 13.4 (juil.) | -21.6 | 201.8 | 17 mai → 21 sept. (126 j) | 682 / 13.5 | Nordique et continental frais |
+| Kaliningrad | RU | KALININGRAD (RSM00026702, 21 m, 3 km, 28 a) | **990** | 921 | E3 × H1 | 13.9 (juil.) | -3.6 | 91.6 | 25 avr. → 17 oct. (175 j) | 886 / 13.9 | Océanique frais |
+| Kazan | RU | KAZAN (RSM00027595, 116 m, 8 km, 28 a) | **1161** | 1088 | E3 × H2 | 15.9 (juil.) | -13 | 158.1 | 26 avr. → 7 oct. (163 j) | 1025 / 15.8 | Nordique et continental frais |
+| Krasnodar | RU | KRASNODAR (RSM00034927, 29 m, 13 km, 26 a) | **2079** | 2056 | E1 × H1 | 19.4 (juil.) | -2.1 | 65.4 | 28 mars → 9 nov. (226 j) | 1966 / 19.4 | Subtropical humide et méditerranéen intérieur |
+| Krasnoïarsk | RU | KRASNOJARSK (RSM00029570, 277 m, 11 km, 28 a) | **867** | 740 | E3 × H2 | 13.6 (juil.) | -19.4 | 194.3 | 17 mai → 17 sept. (122 j) | 691 / 13.7 | Nordique et continental frais |
+| Moscou | RU | MOSCOW (RSM00027612, 156 m, 9 km, 28 a) | **1016** | 941 | E3 × H2 | 14.8 (juil.) | -8.9 | 143.6 | 2 mai → 7 oct. (158 j) | 780 / 13.5 | Nordique et continental frais |
+| Mourmansk | RU | MURMANSK (RSM00022113, 57 m, 2 km, 28 a) | **279** | 173 | E4 × H2 | 9.6 (juil.) | -12.7 | 195 | 23 mai → 26 sept. (126 j) | 146 / 9.6 | Subarctique et subpolaire |
+| Nijni Novgorod | RU | NIZNIJ NOVGOROD (RSM00027459, 161 m, 7 km, 28 a) | **1061** | 980 | E3 × H2 | 15.1 (juil.) | -11.2 | 155.9 | 1 mai → 8 oct. (160 j) | 909 / 15.1 | Nordique et continental frais |
+| Novossibirsk | RU | OGURCOVO (RSM00029638, 131 m, 14 km, 28 a) | **956** | 849 | E3 × H2 | 13.9 (juil.) | -21.5 | 188.6 | 17 mai → 20 sept. (126 j) | 804 / 13.9 | Nordique et continental frais |
+| Omsk | RU | OMSK (RSM00028698, 121 m, 3 km, 28 a) | **982** | 873 | E3 × H2 | 14 (juil.) | -21.2 | 183.9 | 13 mai → 24 sept. (134 j) | 859 / 14 | Nordique et continental frais |
+| Oufa | RU | UFA (RSM00028722, 104 m, 9 km, 28 a) | **1050** | 967 | E3 × H2 | 13.5 (juil.) | -17 | 173.1 | 14 mai → 23 sept. (133 j) | 939 / 13.5 | Nordique et continental frais |
+| Perm | RU | PERM (RSM00028224, 171 m, 3 km, 28 a) | **836** | 718 | E3 × H2 | 13.2 (juil.) | -15.9 | 182.1 | 22 mai → 22 sept. (123 j) | 670 / 13.2 | Nordique et continental frais |
+| Petropavlovsk-Kamtchatski | RU | PETROPAVLOVSK-KAMCHATSKIJ (RSM00032583, 32 m, 9 km, 28 a) | **340** | 283 | E4 × H2 | 11.2 (août) | -8.8 | 174.4 | 11 mai → 24 oct. (165 j) | 229 / 11.1 | Subarctique et subpolaire |
+| Rostov-sur-le-Don | RU | ROSTOV-NA-DONU (RSM00034730, 66 m, 9 km, 26 a) | **1825** | 1742 | E2 × H2 | 18.5 (juil.) | -5.4 | 101.1 | 5 avr. → 23 oct. (201 j) | 1658 / 17.9 | Continental à été chaud et court |
+| Saint-Pétersbourg | RU | ST. PETERSBURG (RSM00026063, 3 m, 3 km, 28 a) | **914** | 849 | E3 × H2 | 15.4 (juil.) | -7.8 | 129.7 | 26 avr. → 17 oct. (175 j) | 813 / 15.3 | Nordique et continental frais |
+| Samara | RU | SAMARA (RSM00028900, 136 m, 7 km, 28 a) | **1392** | 1306 | E2 × H2 | 16.7 (juil.) | -12.7 | 153.2 | 24 avr. → 11 oct. (171 j) | 1257 / 16.8 | Continental à été chaud et court |
+| Sotchi | RU | SOTCHI (RSM00037099, 57 m, 4 km, 27 a) | **2094** | 2087 | E1 × H1 | 20.7 (août) | 3.7 | 13.3 | 5 mars → 7 déc. (278 j) | 1976 / 20.7 | Subtropical humide et méditerranéen intérieur |
+| Tchita | RU | CHITA (RSM00030758, 671 m, 4 km, 28 a) | **842** | 741 | E3 × H2 | 12.7 (juil.) | -30.4 | 224.4 | 25 mai → 10 sept. (108 j) | 718 / 12.7 | Nordique et continental frais ⚠ |
+| Vladivostok | RU | VLADIVOSTOK (RSM00031960, 187 m, 5 km, 28 a) | **1051** | 977 | E3 × H2 | 17.9 (août) | -15 | 147.8 | 16 avr. → 26 oct. (193 j) | 864 / 17.9 | Nordique et continental frais |
+| Volgograd | RU | VOLSHSKIY GMO (RS000034561, 28 m, 6 km, 23 a) | **1836** | 1720 | E2 × H2 | 19.1 (juil.) | -8.5 | 124.4 | 8 avr. → 21 oct. (196 j) | 1698 / 19.5 | Continental à été chaud et court |
+| Voronej | RU | VORONEZ (RSM00034123, 147 m, 4 km, 28 a) | **1358** | 1270 | E2 × H2 | 15.7 (juil.) | -8.6 | 131.7 | 24 avr. → 12 oct. (171 j) | 1215 / 15.6 | Nordique et continental frais → **Continental à été chaud et court** |
+| Göteborg | SE | GOTEBORG A (SWE00138198, 5 m, 2 km, 27 a) | **965** | 895 | E3 × H1 | 14.5 (juil.) | -1.6 | 76.7 | 18 avr. → 25 oct. (190 j) | 861 / 14.5 | Océanique frais |
+| Karlstad | SE | KARLSTAD-AIRPORT (SWE00136141, 107 m, 12 km, 30 a) | **668** | 596 | E4 × H2 | 11.7 (juil.) | -5.6 | 135.1 | 11 mai → 30 sept. (142 j) | 565 / 11.5 | Subarctique et subpolaire |
+| Kiruna | SE | KIRUNA_FLYGPLATS (SWE00140904, 459 m, 6 km, 27 a) | **233** | 139 | E4 × H2 | 8.8 (juil.) | -16 | 224.3 | 1 juin → 3 sept. (94 j) | 173 / 9.1 | Subarctique et subpolaire |
+| Linköping | SE | LINKOEPING-MALMSLAETT (SW000008525, 93 m, 5 km, 30 a) | **711** | 642 | E4 × H1 | 11.6 (juil.) | -4.7 | 125.5 | 10 mai → 3 oct. (146 j) | 693 / 12 | Subarctique et subpolaire |
+| Luleå | SE | LULEA FLYGPLATS (SWE00140554, 17 m, 5 km, 30 a) | **498** | 437 | E4 × H2 | 12.4 (juil.) | -13.4 | 187 | 15 mai → 23 sept. (131 j) | 434 / 12.4 | Subarctique et subpolaire |
+| Malmö | SE | MALMO A (SWE00137534, 20 m, 6 km, 30 a) | **942** | 878 | E3 × H1 | 13.7 (août) | -1 | 69.3 | 20 avr. → 25 oct. (188 j) | 867 / 13.7 | Nordique et continental frais ⚠ |
+| Örebro | SE | OREBRO_A (SWE00138816, 53 m, 10 km, 24 a) | **760** | 700 | E4 × H2 | 11.9 (juil.) | -5.2 | 123 | 11 mai → 29 sept. (142 j) | 748 / 12.3 | Océanique frais → **Subarctique et subpolaire** |
+| Östersund | SE | ROSTA (SWE00140002, 360 m, 8 km, 21 a) | **418** | 342 | E4 × H2 | 10.4 (juil.) | -9.6 | 174.3 | 20 mai → 29 sept. (132 j) | 366 / 11.1 | Subarctique et subpolaire |
+| Stockholm | SE | STOCKHOLM (SWM00002485, 44 m, 3 km, 30 a) | **940** | 883 | E3 × H1 | 14.8 (juil.) | -3.2 | 95.2 | 20 avr. → 1 nov. (195 j) | 816 / 14.8 | Nordique continental → **Nordique et continental frais** ⚠ |
+| Sundsvall | SE | SUNDSVALLS FLYGPLATS (SWE00115961, 4 m, 16 km, 30 a) | **528** | 469 | E4 × H2 | 11.4 (juil.) | -10.3 | 182.8 | 19 mai → 25 sept. (130 j) | 510 / 11.7 | Subarctique et subpolaire (hors rayon) |
+| Umeå | SE | UMEA_FLYGPLATS (SWE00140174, 14 m, 5 km, 30 a) | **458** | 393 | E4 × H2 | 10.7 (juil.) | -11 | 185.8 | 31 mai → 10 sept. (103 j) | 413 / 10.7 | Subarctique et subpolaire |
+| Uppsala | SE | UPPSALA_AUT (SWE00139148, 13 m, 1 km, 30 a) | **822** | 755 | E3 × H1 | 13.1 (juil.) | -5 | 123.4 | 10 mai → 5 oct. (149 j) | 642 / 12.5 | Subarctique et subpolaire → **Océanique frais** |
+| Visby | SE | VISBY_FLYGPLATS (SW000002590, 42 m, 3 km, 30 a) | **755** | 681 | E3 × H1 | 13.2 (juil.) | -2.6 | 96.3 | 10 mai → 13 oct. (156 j) | 681 / 13.2 | Océanique frais |
+| Ljubljana | SI | LJUBLJANA BEZIGRAD (SIM00014015, 299 m, 2 km, 29 a) | **1586** | 1542 | E2 × H1 | 16 (juil.) | -1.7 | 73.3 | 3 avr. → 5 nov. (217 j) | 1480 / 16 | Tempéré de plaine |
+| Košice | SK | KOSICE (LOE00116344, 230 m, 6 km, 30 a) | **1383** | 1291 | E2 × H1 | 14.8 (juil.) | -4.8 | 107.1 | 18 avr. → 19 oct. (184 j) | 1290 / 14.8 | Tempéré de plaine |
+| Tachkent | UZ | TASHKENT (UZM00038457, 477 m, 4 km, 23 a) | **2570** | 2587 | E1 × H1 | 20 (juil.) | -1.3 | 57.4 | 22 mars → 8 nov. (231 j) | 2555 / 20.1 | Subtropical humide et méditerranéen intérieur |

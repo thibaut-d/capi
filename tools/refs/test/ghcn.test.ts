@@ -91,6 +91,13 @@ describe('pickCandidates', () => {
     const highAp = stations.map((s) => (s.id === 'USW00014819' ? { ...s, alt: 400 } : s));   // aéroport à +220 m : reste en tête
     expect(pickCandidates(chicago, highAp, inventory)[0]!.id).toBe('USW00014819');
   });
+  it('une station à plus de 300 m au-dessus ou au-dessous de la ville est exclue (col du Grand-Saint-Bernard pour Aoste), même seule', () => {
+    const summit = stations.map((s) => (s.id === 'USC00000002' ? { ...s, alt: 2472 } : s));
+    expect(pickCandidates(chicago, summit, inventory).map((s) => s.id)).not.toContain('USC00000002');
+    expect(pickCandidates(chicago, [summit[1]!], inventory)).toEqual([]);
+    expect(pickCandidates(chicago, [{ ...summit[1]!, alt: 480 }], inventory).map((s) => s.id)).toEqual(['USC00000002']);   // +300 m : gardée
+    expect(pickCandidates(chicago, [summit[1]!], inventory, { maxAltDiff: 3000 }).map((s) => s.id)).toEqual(['USC00000002']);
+  });
   it('plusieurs aéroports à ≤ 15 km : ceux reconnus au nom d’abord, puis les première classe au nom nu (USW), chacun par score ; un aéroport à plus de 15 km est une station comme une autre', () => {
     const loop = st('USC00000008', 'CHICAGO LOOP', 41.88, -87.63, 180);   // 3,7 km
     const meigs = st('USW00000009', 'CHICAGO MEIGS FLD', 41.86, -87.61, 180);   // 3,5 km

@@ -106,11 +106,14 @@ export const isAirport = (st: GhcnStation | string): boolean => airportTier(st) 
  * au seul préfixe USW / identifiant OMM, chaque rang dans son ordre de score —, puis les quatre
  * meilleures autres stations : la pénalité d'altitude ne fait jamais passer une station coopérative
  * devant un aéroport à ≤ 15 km. La complétude réelle se vérifie sur les données (années à ≥ 330 jours
- * de TN et de TM), pas sur l'inventaire.
+ * de TN et de TM), pas sur l'inventaire. Une station à plus de `maxAltDiff` (300 m) au-dessus ou au-dessous
+ * de la ville est exclue (lot 2 du filet : le col du Grand-Saint-Bernard, 2 472 m, était la seule candidate
+ * d'Aoste à 585 m, le Säntis, 2 502 m, celle de Saint-Gall et de Vaduz — la pénalité seule ne suffit pas
+ * quand il n'y a rien d'autre).
  */
-export function pickCandidates(city: GhcnCity, stations: GhcnStation[], inventory: Inventory, { maxKm = 30, minYears = 20, airportKm = 15 }: { maxKm?: number; minYears?: number; airportKm?: number } = {}): GhcnStation[] {
+export function pickCandidates(city: GhcnCity, stations: GhcnStation[], inventory: Inventory, { maxKm = 30, minYears = 20, airportKm = 15, maxAltDiff = 300 }: { maxKm?: number; minYears?: number; airportKm?: number; maxAltDiff?: number } = {}): GhcnStation[] {
   const score = (s: GhcnStation): number => km(city, s) + Math.abs((s.alt ?? city.alt) - city.alt) / 10;
-  const near = stations.filter((s) => s.alt != null && inventoryYears(inventory.get(s.id)) >= minYears && km(city, s) <= maxKm).sort((a, b) => score(a) - score(b));
+  const near = stations.filter((s) => s.alt != null && Math.abs(s.alt - city.alt) <= maxAltDiff && inventoryYears(inventory.get(s.id)) >= minYears && km(city, s) <= maxKm).sort((a, b) => score(a) - score(b));
   const airports = near.filter((s) => isAirport(s) && km(city, s) <= airportKm).sort((a, b) => airportTier(a) - airportTier(b) || score(a) - score(b));
   return [...airports, ...near.filter((s) => !airports.includes(s)).slice(0, 4)];
 }
