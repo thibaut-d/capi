@@ -192,17 +192,64 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    chacune dans `SITES` de `scripts/survey-seed-catalogues.mjs`. Les PrestaShop ont été relevés le même jour par
    `survey-seed-catalogues-html.mjs` (Baumaux 110 piments, Graines de Folie 105, Bois Taillis 61,
    Graines et Bio 44, enGraineToi 32, La Bonne Graine 25, Graines-Semences 19, Graines de Style 4).
-   Restent hors relevé : Capsicums.fr et Graines de Bambous (listes rendues en JavaScript),
-   Sauce-Piquante (403), Kokopelli (JavaScript), La Semence Bio et Les Graines de France (403). **Tranché le 2026-09-22 par le propriétaire : on compte tout le monde**
-   (producteurs et revendeurs à catalogue propre) — « avant on avait faux ». Les neuf flux ont été
-   relevés le jour même, les 24 semenciers refaits, 8 lignées changent de niveau, 15 lignées
-   françaises nouvelles créées et sourcées. Intérêt variétal
-   réel : les artisans bio apportent les piments doux régionaux (Long des Landes, Bresse, Anglet,
-   Gorria) que les spécialistes superhot n'ont pas. Reste hors France : Pepperworld (600+,
-   lisible avec `scripts/fetch-with-chrome.mjs`, vérifié le 2026-09-19), Chili Food (≈ 3 000 : espèces et lignées seulement, pas chaque couleur),
-   Capsicums.fr, The Chilli Pepper Co., Simpson's, Bjarne's, Peperzaden.nl, Magic Garden Seeds ;
-   puis Amérique du Nord (Pepper Joe's, Refining Fire, Baker Creek, PuckerButt) et
-   Australie (Hippy Seed Company, Chilli Seed Bank) pour les obtenteurs d'origine.
+   **Tranché le 2026-09-22 par le propriétaire : on compte tout le monde** (producteurs et revendeurs
+   à catalogue propre) — « avant on avait faux ». Résultat des deux lots : 37 lignées changent de
+   niveau, 34 lignées françaises nouvelles créées et sourcées. Intérêt variétal réel : les artisans
+   bio apportent les piments doux régionaux (Long des Landes, Bresse, Anglet, Gorria) que les
+   spécialistes superhot n'ont pas.
+
+   **Sites français encore à faire** (à retenter à chaque campagne, méthode notée pour chacun) :
+   - **Kokopelli** (Ariège, ~227 références piment — le plus gros manque français) : liste rendue en
+     JavaScript et 403 aux agents ; essayer `scripts/fetch-with-chrome.mjs` page de catégorie par page
+     de catégorie, sinon le sitemap produits.
+   - **Capsicums.fr** (~200 variétés annoncées) et **Graines de Bambous** (~27) : listes rendues en
+     JavaScript ; même voie Chrome, ou pages produit atteintes par le sitemap.
+   - **Sauce-Piquante.fr**, **La Semence Bio**, **Les Graines de France** : 403 aux agents ; la page
+     produit passe via Chrome (vérifié le 2026-09-22 sur Sauce-Piquante), reste à écrire l'adaptateur.
+   - **Graines del Païs** (Aude) : domaine injoignable le 2026-09-22 (DNS), à retenter.
+   - **Le Potager d'un Curieux** : le `.org` sert un blog sans rapport, l'association est référencée
+     en `.fr` — vérifier l'adresse avant de relever.
+   - **Agrosemens** : rayon piment vide hors saison ; repasser en février-mars.
+   - Artisans semenciers de l'annuaire des Jardins du Coudré dont la gamme piment n'a pas été vérifiée
+     (Jardins du Coudré, Haute Auvergne, Graines dans le Vent, Pensez Sauvage, Tantugou, Carlines,
+     Potage et Gourmands, Jardins du Largue, Rocanadel, Aubépin, Jardin aux Graines, Des Racines et
+     des Graines, De mains en semences, Jardin des Thorains, Graines de Troc, Graines Rebelles,
+     Histoire de Semence, Potager nourricier, Graines de Liberté) : gammes courtes mais variétés
+     paysannes absentes des catalogues spécialisés.
+2 bis. [ ] **Passes par pays, sur le modèle de la France** — la passe française du 2026-09-22 a montré
+   que le relevé de septembre était **structurellement incomplet** : quinze semenciers spécialisés ne
+   donnent pas le commerce réel d'un pays. En ajoutant dix-sept boutiques françaises, **37 lignées ont
+   changé de niveau** (dont 17 passées de « rare » ou « spécialité » à « courante ») et **34 lignées
+   inconnues** sont apparues, presque toutes des variétés régionales ou de conservatoire. Tant que les
+   autres pays n'ont pas eu leur passe, **le niveau affiché sur une fiche est provisoire et
+   sous-estimé** : à dire dans la fiche, pas à cacher.
+   Méthode, éprouvée en France et à répéter telle quelle : recherche web du commerce local (annuaires
+   d'artisans semenciers, associations de conservation, jardineries en ligne) → ouverture de chaque
+   site → sonde de plateforme et de flux public (`tmp/probe-feeds.py`) → ajout dans `SITES` de
+   `survey-seed-catalogues.mjs` (WooCommerce, Shopify) ou d'un adaptateur dans
+   `survey-seed-catalogues-html.mjs` (PrestaShop et consorts) → relevé, régénération des lignées,
+   curation des faux positifs et des noms locaux (MERGE + exclusions), création et sourçage des
+   lignées nouvelles, recalage des en-têtes et des priorités.
+   Ordre proposé, par taille de marché et par trou probable :
+   - **Allemagne et Autriche** : Pepperworld (600+, Cloudflare — passer par l'archive Wayback comme
+     en septembre), Chili Food (≈ 3 000, espèces et lignées seulement), Magic Garden Seeds,
+     Dreschflegel (pages en JavaScript), Samenhaus Müller, Kiepenkerl / Sperli / Bingenheimer
+     Saatgut (bio), Arche Noah (Autriche, conservatoire).
+   - **Royaume-Uni et Irlande** : The Chilli Pepper Company, Simpson's Seeds, Nicky's Nursery,
+     Premier Seeds Direct, Real Seeds, Suttons / Thompson & Morgan, Brown Envelope Seeds (IE).
+   - **Italie** : Semi di Peperoncino, Peperoncino Piccante Calabrese, Arcoiris (bio), Hortus
+     Sementi — le pays des types régionaux (calabrese, friggitello, corno di toro).
+   - **Espagne et Portugal** : Semillas Batlle, Huerto Urbano, Semillas La Palma (Canaries), Sementes
+     Vivas — appellations (piquillo, padrón, ñora, guindilla) et *C. chinense* des Açores.
+   - **Pays-Bas et Belgique** : Peperzaden.nl, De Bolster, Vreeken's Zaden, Semailles (BE).
+   - **Europe centrale et de l'Est** : seminka-chilli.cz (403 + JavaScript), Chilli Shop (PL),
+     Rézműves / Szentesi paprika (HU) — paprikas et kapias absents de nos flux.
+   - **Scandinavie et Baltique** : Frøsnapperen (DK), Runåbergs fröer (SE), Solhatt (NO).
+   - **Amérique du Nord** : PuckerButt, Pepper Joe's, Refining Fire, Baker Creek, Sandia Seed,
+     Redwood City Seed — surtout pour les **obtenteurs d'origine** et les dates de sortie.
+   - **Australie et Nouvelle-Zélande** : Hippy Seed Company, Chilli Seed Bank, Kings Seeds NZ.
+   - Plus tard, si une voie légitime existe : Inde, Mexique, Brésil, Thaïlande (marchés locaux, peu
+     de vente en ligne lisible).
 3. [~] **Normaliser en lignées** — `scripts/seed-catalogues-lineages.mjs` écrit le 2026-09-20
    ([seed-catalogues-lineages.json](docs/content/seed-catalogues-lineages.json) : 3199 lignées,
    1967 inconnues dont 31 chez ≥ 3 producteurs après le premier bloc de 194). Reste : relire les regroupements (faux

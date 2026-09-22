@@ -113,6 +113,12 @@ lignée). Le fichier garde pour chaque lignée les noms d'origine, les URL et le
   création des dossiers.
 - Refaire le relevé à chaque campagne (février-mars) : le script est idempotent et date chaque
   passage.
+- **Le niveau d'une lignée est provisoire tant que les passes par pays ne sont pas faites**
+  (TODO chantier 2, étape 2 bis). La passe France du 2026-09-22 l'a montré : dix-sept boutiques
+  ajoutées, 37 lignées changent de niveau, 34 lignées inconnues apparaissent. Un « rare » veut
+  donc dire « rare **chez les quinze semenciers spécialisés relevés** », pas « rare dans le
+  commerce » — à écrire ainsi dans les fiches jusqu'à la fin des passes (Allemagne, Royaume-Uni,
+  Italie, Espagne, Benelux, Europe centrale, Scandinavie, Amérique du Nord, Australie).
 - **Nettoyage du 2026-09-21** : l'heuristique `isChili` du relevé (nom ou catégorie contenant « chil »)
   avait laissé passer **160 produits qui ne sont pas des graines de Capsicum** — arbres et fleurs du
   Chili chez barney.dk (« Chil**ensk** » = chilien en danois : *Embothrium*, *Jubaea*, *Lapageria*,
