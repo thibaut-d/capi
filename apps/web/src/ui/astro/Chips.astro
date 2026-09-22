@@ -1,0 +1,22 @@
+---
+// Rangée de pastilles sous un mot-clé : « Existe aussi en … », « À comparer avec … ».
+// Une pastille sans fiche est grisée et sans lien ; sa réserve s'affiche à la suite du nom.
+type Chip = { text: string; href?: string; note?: string; muted?: boolean };
+type Props = { icon: string; label: string; items: Chip[] };
+const { icon, label, items } = Astro.props;
+---
+
+<div class="chips-row">
+  <p class="chips-row__head">
+    <span class="icon" aria-hidden="true" data-icon={icon}></span>
+    <span class="chips-row__label">{label}</span>
+  </p>
+  <ul class="chips">
+    {items.map((item) => (
+      <li class={item.muted ? 'chip chip--muted' : 'chip'}>
+        {item.href ? <a href={item.href}>{item.text}</a> : <span>{item.text}</span>}
+        {item.note && <small class="chip__note">{item.note}</small>}
+      </li>
+    ))}
+  </ul>
+</div>

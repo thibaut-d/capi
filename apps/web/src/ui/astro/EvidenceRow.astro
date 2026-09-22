@@ -1,0 +1,20 @@
+---
+// « Ça résiste à quoi ? » et « Testé en vrai » : une ligne = une preuve. La provenance
+// (« observé · B » / « estimé ») est collée à la valeur, jamais séparée (structure § 4.5).
+type Props = { icon: string; label: string; detail?: string; value: string; provenance?: string; verdict?: 'yes' | 'warn' | 'no' };
+const { icon, label, detail, value, provenance, verdict } = Astro.props;
+const glyph = verdict === 'yes' ? '✅' : verdict === 'warn' ? '⚠️' : verdict === 'no' ? '❌' : '';
+---
+
+<div class="info-row">
+  <span class="icon" aria-hidden="true" data-icon={icon}></span>
+  <span class="info-row__label">
+    {label}
+    {detail && <small class="info-row__note">{detail}</small>}
+  </span>
+  <span class="info-row__value">
+    {glyph && <span class={`verdict verdict--${verdict}`} aria-hidden="true">{glyph}</span>}
+    {value}
+    {provenance && <small class="info-row__note">{provenance}</small>}
+  </span>
+</div>

@@ -1,0 +1,42 @@
+---
+// Carte résumé collante de droite (design § 4.3) : la projection « carte » de la fiche — photo,
+// nom, goût, force, hauteur, jours. Tout ce qu'elle montre est déjà dans la colonne de lecture :
+// elle est donc masquée aux lecteurs d'écran (répétition pure) et n'a aucun élément focalisable.
+import RatingRow from './RatingRow.astro';
+
+type Props = {
+  name: string;
+  kicker: string;
+  tier?: string;
+  image?: string;
+  imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
+  scores: { icon: string; label: string; value: number; outOf: string; locale: string }[];
+  facts: { icon: string; text: string }[];
+};
+const { name, kicker, tier, image, imageAlt, imageWidth, imageHeight, scores, facts } = Astro.props;
+---
+
+<aside class="rail rail--right" aria-hidden="true">
+  <div class="summary-card">
+    <div class="summary-card__top">
+      {image && <img class="summary-card__thumb" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} loading="lazy" />}
+      <div>
+        <p class="summary-card__name">{name}</p>
+        <p class="summary-card__kicker">{kicker}</p>
+        {tier && <p class="status">{tier}</p>}
+      </div>
+    </div>
+    {scores.map((s) => <RatingRow label={s.label} value={s.value} icon={s.icon} outOf={s.outOf} locale={s.locale} />)}
+    {facts.length > 0 && (
+      <p class="summary-card__facts">
+        {facts.map((f) => (
+          <span class="summary-card__fact">
+            <span class="icon" aria-hidden="true" data-icon={f.icon}></span>{f.text}
+          </span>
+        ))}
+      </p>
+    )}
+  </div>
+</aside>

@@ -1,6 +1,184 @@
 import type { Lang } from '@capi/content';
+
+// Libellés d'interface des pages statiques (AGENTS.md § 7 : aucune chaîne visible en dur).
+// Les textes de contenu, eux, viennent des champs localisés des fiches (`pick`).
+// `{n}` est un emplacement rempli par `fill()` (src/lib/fiche.ts).
 export const ui = {
-  fr: { siteName: 'Capi', varieties: 'Variétés', guide: 'Guide', scoresPlant: 'Le piment', scoresCulture: 'La culture', plant: 'La plante', fruit: 'Les fruits', taste: 'Goût et arômes', tips: 'Conseils', strengths: 'Points forts', weaknesses: 'Points faibles', unavailable: 'Pourquoi pas de graines ?', height: 'Hauteur', days: 'Jours avant fruits', pot: 'Pot minimum', app: 'Mon jardin', outOf: '/5', soon: 'Bientôt', paths: 'Parcours', search: 'Recherche', searchPlaceholder: 'Chercher une variété ou une page', notFound: 'Page introuvable', backHome: "Retour à l'accueil", speciesOther: 'Espèce non précisée', daysUnit: 'jours', loading: 'Chargement…' },
-  en: { siteName: 'Capi', varieties: 'Varieties', guide: 'Guide', scoresPlant: 'The pepper', scoresCulture: 'Growing', plant: 'The plant', fruit: 'Fruits', taste: 'Taste and aromas', tips: 'Tips', strengths: 'Strengths', weaknesses: 'Weaknesses', unavailable: 'Why no seeds?', height: 'Height', days: 'Days to fruit', pot: 'Minimum pot', app: 'My garden', outOf: '/5', soon: 'Coming soon', paths: 'Paths', search: 'Search', searchPlaceholder: 'Search a variety or a page', notFound: 'Page not found', backHome: 'Back to home', speciesOther: 'Species not specified', daysUnit: 'days', loading: 'Loading…' },
+  fr: {
+    // — Navigation et pages communes —
+    siteName: 'Capi', varieties: 'Variétés', guide: 'Guide', app: 'Mon jardin', paths: 'Parcours',
+    search: 'Recherche', searchPlaceholder: 'Chercher une variété ou une page',
+    notFound: 'Page introuvable', backHome: "Retour à l'accueil", soon: 'Bientôt', loading: 'Chargement…',
+
+    // — Titres des quatorze sections de la fiche longue —
+    identity: 'Identité', scoresPlant: 'Le piment', scoresCulture: 'La culture', numbers: 'En chiffres',
+    plant: 'La plante', fruit: 'Le fruit', growing: 'Culture', resistance: 'Ça résiste à quoi ?',
+    realWorld: 'Testé en vrai', strengths: 'Points forts', weaknesses: 'Faiblesses', tips: 'Conseils',
+    formsAndRelated: 'Formes et proches', suppliers: 'Où trouver des graines',
+    unavailable: 'Pourquoi pas de graines ?', whatWeKnow: 'Ce qu’on sait',
+
+    // — Détails (§ 5 : un petit lien gris, jamais un bouton) —
+    details: 'Détails ›', sourcesLink: 'Sources ›', sources: 'Sources', supports: 'Soutient',
+
+    // — Identité —
+    species: 'Espèce', speciesOther: 'Espèce non précisée', origin: 'Origine', mapLink: 'carte',
+    createdBy: 'Créée par', highlight: 'Particularité', nameOrigin: 'Origine du nom',
+    tierCommon: 'Courante', tierSpecialty: 'Spécialité', tierRare: 'Rare', tierUnavailable: 'Introuvable',
+    supplierCountOne: '1 semencier', supplierCountMany: '{n} semenciers', noSupplier: 'aucune graine dans le commerce',
+    stability: 'Stabilité', stabilityStable: 'Population fixée, se ressème conforme',
+    stabilityF1: 'Hybride F1, ne se ressème pas conforme', stabilitySelection: 'Sélection en cours',
+    stabilityUnstable: 'Instable, les vendeurs le disent', stabilityLandrace: 'Type traditionnel, variable par nature',
+    stabilityUnknown: 'Stabilité inconnue', generation: 'Génération annoncée',
+    proprietary: 'Variété propre d’un semencier', otherNames: 'Autres noms', family: 'Famille', formsLabel: 'Formes',
+    reproduction: 'Reproduction', selfFertile: 'Autofertile', allogamy: 'Peut se croiser', selfIncompatible: 'Auto-incompatible',
+    yes: 'oui', no: 'non',
+
+    // — Notes —
+    outOf: '/5', whyTheseScores: 'Pourquoi ces notes', preciseNumbers: 'Chiffres précis',
+    gradeLabel: 'grade', scoville: 'Scoville', vendorFigures: 'Chiffres vendeurs',
+    basisMeasured: 'mesuré', basisVendor: 'chiffre vendeur', basisEstimated: 'estimé',
+    estimated: 'estimé', observed: 'observé', observations: 'Observations',
+
+    // — En chiffres —
+    height: 'Hauteur', maturation: 'Maturation', potMin: 'Pot minimum', potRecommended: 'Pot recommandé',
+    afterTransplant: 'après repiquage', afterSowing: 'après semis', forProducing: 'pour produire',
+    daysUnit: 'jours', daysShort: 'j',
+
+    // — La plante —
+    width: 'Largeur', habit: 'Port', perennial: 'Vit plusieurs années', acceptsPruning: 'Accepte la taille',
+    pruningHigh: 'bien', pruningMedium: 'moyennement', pruningLow: 'mal',
+
+    // — Le fruit —
+    color: 'Couleur', size: 'Taille', shape: 'Forme', aromas: 'Arômes', burn: 'Brûlure', uses: 'Usages',
+    burnFast: 'Rapide', burnSlow: 'Lente', burnShort: 'courte', burnLong: 'longue',
+    colorRed: 'rouge', colorOrange: 'orange', colorYellow: 'jaune', colorGreen: 'vert', colorPurple: 'violet',
+    colorChocolate: 'chocolat', colorWhite: 'blanc', colorPeach: 'pêche', colorBlack: 'noir',
+
+    // — Culture —
+    light: 'Lumière', heat: 'Chaleur', coolNights: 'Nuits fraîches', shortSummer: 'Été court',
+    water: 'Eau', seeds: 'Graines',
+    lightLow: 'Faible', lightMedium: 'Moyenne', lightHigh: 'Forte', lightVeryHigh: 'Très forte',
+    ppfdMin: '≥ {n} PPFD', nightMin: '≥ {n} °C la nuit', dayMax: 'jusqu’à {n} °C',
+    heatHigh: 'aime', heatMedium: 'aime', heatLow: 'craint',
+    coolNightsHigh: 'supporte', coolNightsMedium: 'moyennement', coolNightsLow: 'non',
+    shortSummerHigh: 'adapté', shortSummerMedium: 'limite', shortSummerLow: 'peu adapté',
+    droughtHigh: 'Tolère la sécheresse', droughtMedium: 'Arrosage modéré', droughtLow: 'Arrosage régulier',
+    seedsStable: 'se ressème conforme', seedsF1: 'ne se ressème pas conforme', seedsSelection: 'sélection en cours',
+    seedsUnstable: 'variable d’un lot à l’autre', seedsLandrace: 'se ressème, mais varie', seedsUnknown: 'stabilité inconnue',
+
+    // — Ça résiste à quoi ? / Testé en vrai —
+    heatwave: 'Canicule', drought: 'Manque d’eau', frost: 'Gel',
+    resistHigh: 'bien', resistMedium: 'moyen', resistLow: 'peu',
+    frostNone: 'non', frostLight: 'une nuit légère', frostModerate: 'gel bref', frostHardy: 'repart du pied',
+    windowProduction: 'Derrière une fenêtre sans LED', compactPruning: 'Tenu bas par la taille',
+    heightHeld: 'tenu à {n} cm', fruitAfterPruning: 'fruits sur la repousse', noFruitAfterPruning: 'pas de fruit sur la repousse',
+    minObserved: 'survit à {n} °C', regrowthFromBase: 'repart du collet',
+    winterEvidenceFlowering: 'fleurit en hiver', winterEvidenceNewFruitSet: 'noue en hiver',
+    winterEvidenceFruitGrowth: 'le fruit grossit en hiver', winterEvidenceFruitMaturation: 'mûrit en hiver',
+    winterEvidenceFullCycle: 'cycle complet en hiver', winterEvidenceNone: 'rien en hiver',
+
+    // — Formes et proches —
+    alsoIn: 'Existe aussi en', compareWith: 'À comparer avec',
+    reasonPatented: 'brevetée', reasonNoVendor: 'graines non diffusées', reasonPrivateLine: 'lignée de particulier',
+    reasonDuplicate: 'autre nom d’une fiche existante', noCard: 'pas encore de fiche',
+
+    // — Où trouver des graines —
+    sortedForEurope: 'Classés pour l’Europe',
+    roleBreeder: 'obtenteur', roleProducer: 'producteur', roleReseller: 'revendeur',
+    shipsTo: 'expédie vers', shipsUnknown: 'zone d’expédition non précisée',
+    bestsellerRank: 'n° {n} de ses ventes', plantsOnly: 'plants seulement',
+    moreSuppliers: 'et {n} autres ›', allSuppliers: 'Tous les semenciers', seenOn: 'lu le',
+    tierRuleText: 'Courante = au moins {n} semenciers comptés (producteurs et revendeurs à catalogue propre) ; les places de marché ne comptent jamais.',
+
+    // — Clôture —
+    brandLine: 'CULTIVER · GOÛTER · EXPLORER', contactInvite: 'Tu la cultives ? Dis-nous ce que tu as vu',
+    contactInviteInfoOnly: 'Tu as une information ?', contactEmail: 'bonjour@capi.app',
+
+    // — Rails d'ordinateur, images —
+    toc: 'Sommaire',
+    imageCredit: 'Image', licensePublicDomain: 'Domaine public', licenseGenerated: 'Image générée',
+  },
+  en: {
+    siteName: 'Capi', varieties: 'Varieties', guide: 'Guide', app: 'My garden', paths: 'Paths',
+    search: 'Search', searchPlaceholder: 'Search a variety or a page',
+    notFound: 'Page not found', backHome: 'Back to home', soon: 'Coming soon', loading: 'Loading…',
+
+    identity: 'Identity', scoresPlant: 'The pepper', scoresCulture: 'Growing', numbers: 'In numbers',
+    plant: 'The plant', fruit: 'The fruit', growing: 'Growing conditions', resistance: 'What can it take?',
+    realWorld: 'Tested for real', strengths: 'Strengths', weaknesses: 'Weaknesses', tips: 'Tips',
+    formsAndRelated: 'Forms and relatives', suppliers: 'Where to find seeds',
+    unavailable: 'Why no seeds?', whatWeKnow: 'What we know',
+
+    details: 'Details ›', sourcesLink: 'Sources ›', sources: 'Sources', supports: 'Supports',
+
+    species: 'Species', speciesOther: 'Species not specified', origin: 'Origin', mapLink: 'map',
+    createdBy: 'Bred by', highlight: 'Special feature', nameOrigin: 'Where the name comes from',
+    tierCommon: 'Common', tierSpecialty: 'Specialty', tierRare: 'Rare', tierUnavailable: 'Not for sale',
+    supplierCountOne: '1 seed seller', supplierCountMany: '{n} seed sellers', noSupplier: 'no seeds on the market',
+    stability: 'Stability', stabilityStable: 'Fixed population, comes true from seed',
+    stabilityF1: 'F1 hybrid, does not come true from seed', stabilitySelection: 'Selection under way',
+    stabilityUnstable: 'Unstable, the sellers say so', stabilityLandrace: 'Landrace, variable by nature',
+    stabilityUnknown: 'Stability unknown', generation: 'Stated generation',
+    proprietary: 'A seed house’s own variety', otherNames: 'Other names', family: 'Family', formsLabel: 'Forms',
+    reproduction: 'Reproduction', selfFertile: 'Self-fertile', allogamy: 'Can cross-pollinate', selfIncompatible: 'Self-incompatible',
+    yes: 'yes', no: 'no',
+
+    outOf: '/5', whyTheseScores: 'Why these scores', preciseNumbers: 'Precise figures',
+    gradeLabel: 'grade', scoville: 'Scoville', vendorFigures: 'Seller figures',
+    basisMeasured: 'measured', basisVendor: 'seller’s figure', basisEstimated: 'estimated',
+    estimated: 'estimated', observed: 'observed', observations: 'Observations',
+
+    height: 'Height', maturation: 'Time to fruit', potMin: 'Minimum pot', potRecommended: 'Recommended pot',
+    afterTransplant: 'after transplanting', afterSowing: 'after sowing', forProducing: 'to bear fruit',
+    daysUnit: 'days', daysShort: 'd',
+
+    width: 'Width', habit: 'Habit', perennial: 'Lives several years', acceptsPruning: 'Takes pruning',
+    pruningHigh: 'well', pruningMedium: 'moderately', pruningLow: 'poorly',
+
+    color: 'Colour', size: 'Size', shape: 'Shape', aromas: 'Aromas', burn: 'Burn', uses: 'Uses',
+    burnFast: 'Fast', burnSlow: 'Slow', burnShort: 'short', burnLong: 'long',
+    colorRed: 'red', colorOrange: 'orange', colorYellow: 'yellow', colorGreen: 'green', colorPurple: 'purple',
+    colorChocolate: 'chocolate', colorWhite: 'white', colorPeach: 'peach', colorBlack: 'black',
+
+    light: 'Light', heat: 'Heat', coolNights: 'Cool nights', shortSummer: 'Short summer',
+    water: 'Water', seeds: 'Seeds',
+    lightLow: 'Low', lightMedium: 'Medium', lightHigh: 'High', lightVeryHigh: 'Very high',
+    ppfdMin: '≥ {n} PPFD', nightMin: '≥ {n} °C at night', dayMax: 'up to {n} °C',
+    heatHigh: 'loves it', heatMedium: 'loves it', heatLow: 'suffers from it',
+    coolNightsHigh: 'copes', coolNightsMedium: 'moderately', coolNightsLow: 'no',
+    shortSummerHigh: 'suited', shortSummerMedium: 'borderline', shortSummerLow: 'poorly suited',
+    droughtHigh: 'Stands drought', droughtMedium: 'Moderate watering', droughtLow: 'Regular watering',
+    seedsStable: 'comes true from seed', seedsF1: 'does not come true from seed', seedsSelection: 'selection under way',
+    seedsUnstable: 'varies from batch to batch', seedsLandrace: 'reseeds, but varies', seedsUnknown: 'stability unknown',
+
+    heatwave: 'Heatwave', drought: 'Lack of water', frost: 'Frost',
+    resistHigh: 'well', resistMedium: 'fairly', resistLow: 'poorly',
+    frostNone: 'no', frostLight: 'one light night', frostModerate: 'brief frost', frostHardy: 'regrows from the base',
+    windowProduction: 'Behind a window, no LED', compactPruning: 'Kept low by pruning',
+    heightHeld: 'held at {n} cm', fruitAfterPruning: 'fruit on the regrowth', noFruitAfterPruning: 'no fruit on the regrowth',
+    minObserved: 'survives {n} °C', regrowthFromBase: 'regrows from the crown',
+    winterEvidenceFlowering: 'flowers in winter', winterEvidenceNewFruitSet: 'sets fruit in winter',
+    winterEvidenceFruitGrowth: 'fruit swells in winter', winterEvidenceFruitMaturation: 'ripens in winter',
+    winterEvidenceFullCycle: 'full cycle in winter', winterEvidenceNone: 'nothing in winter',
+
+    alsoIn: 'Also comes in', compareWith: 'Compare with',
+    reasonPatented: 'patented', reasonNoVendor: 'seeds not released', reasonPrivateLine: 'private line',
+    reasonDuplicate: 'another name for an existing card', noCard: 'no card yet',
+
+    sortedForEurope: 'Sorted for Europe',
+    roleBreeder: 'breeder', roleProducer: 'grower', roleReseller: 'reseller',
+    shipsTo: 'ships to', shipsUnknown: 'shipping zone not stated',
+    bestsellerRank: 'no. {n} of its sales', plantsOnly: 'plants only',
+    moreSuppliers: 'and {n} more ›', allSuppliers: 'All seed sellers', seenOn: 'read on',
+    tierRuleText: 'Common = at least {n} counted seed sellers (growers and resellers with their own catalogue); marketplaces never count.',
+
+    brandLine: 'GROW · TASTE · EXPLORE', contactInvite: 'Growing it? Tell us what you saw',
+    contactInviteInfoOnly: 'Do you know something we don’t?', contactEmail: 'bonjour@capi.app',
+
+    toc: 'Contents',
+    imageCredit: 'Image', licensePublicDomain: 'Public domain', licenseGenerated: 'Generated image',
+  },
 } as const satisfies Record<'fr' | 'en', Record<string, string>>;
-export const t = (lang: Lang) => (key: keyof (typeof ui)['fr']): string => (ui as Record<string, Record<string, string>>)[lang]?.[key] ?? ui.fr[key];
+
+export type UiKey = keyof (typeof ui)['fr'];
+export const t = (lang: Lang) => (key: UiKey): string => (ui as Record<string, Record<string, string>>)[lang]?.[key] ?? ui.fr[key];

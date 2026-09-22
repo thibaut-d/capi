@@ -4,9 +4,11 @@ import type { Lang } from '@capi/content';
 import '@capi/tokens/tokens.css';
 import '../styles/global.css';
 
-type Props = { lang: Lang; title: string; description: string; indexable?: boolean; noindex?: boolean };
+// `wide` : la page gère elle-même sa largeur (fiche variété, rails collants d'ordinateur). Partout
+// ailleurs le corps reste la colonne de lecture de 40 rem.
+type Props = { lang: Lang; title: string; description: string; indexable?: boolean; noindex?: boolean; wide?: boolean };
 const props = Astro.props;
-const { lang, title, description, indexable = false } = props;
+const { lang, title, description, indexable = false, wide = false } = props;
 // Préversion (STAGE ≠ production, voir astro.config.mjs) : tout le site est noindex, sans alternates.
 const noindex = props.noindex === true || import.meta.env.STAGE !== 'production';
 const locales = ['fr', 'en'] as const;
@@ -31,7 +33,7 @@ const preloaded = ['atkinson-hyperlegible-400', 'anton-400', 'permanent-marker-4
     {preloaded.map((f) => <link rel="preload" as="font" type="font/woff2" crossorigin href={`/fonts/${f}.woff2`} />)}
     <script>import '../pwa';</script>
   </head>
-  <body>
+  <body class={wide ? 'is-wide' : undefined}>
     <main data-pagefind-body={indexable ? true : undefined}>
       <slot />
     </main>

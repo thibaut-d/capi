@@ -1,0 +1,12 @@
+---
+// Une grande carte chiffre : picto, mot-clé, valeur énorme, repère d'échelle ou base de mesure.
+type Props = { icon: string; label: string; value: string; note?: string };
+const { icon, label, value, note } = Astro.props;
+---
+
+<div class="stat-card">
+  <span class="icon stat-card__icon" aria-hidden="true" data-icon={icon}></span>
+  <span class="stat-card__label">{label}</span>
+  <strong class="stat-card__value">{value}</strong>
+  {note && <small class="stat-card__note">{note}</small>}
+</div>

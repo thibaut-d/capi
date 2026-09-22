@@ -1,11 +1,20 @@
 ---
-// PICTO + MOT-CLÉ + VALEUR sur une ligne.
-type Props = { icon: string; label: string; value: string };
-const { icon, label, value } = Astro.props;
+// PICTO + MOT-CLÉ + VALEUR sur une ligne (charte : une information, trois blocs).
+// `note` précise le mot-clé, `valueNote` précise la valeur ; le slot reçoit un lien discret
+// (« carte ») posé sous la valeur.
+type Props = { icon: string; label: string; value: string; note?: string; valueNote?: string };
+const { icon, label, value, note, valueNote } = Astro.props;
 ---
 
 <div class="info-row">
   <span class="icon" aria-hidden="true" data-icon={icon}></span>
-  <span class="info-row__label">{label}</span>
-  <span class="info-row__value">{value}</span>
+  <span class="info-row__label">
+    {label}
+    {note && <small class="info-row__note">{note}</small>}
+  </span>
+  <span class="info-row__value">
+    {value}
+    {valueNote && <small class="info-row__note">{valueNote}</small>}
+    <slot />
+  </span>
 </div>

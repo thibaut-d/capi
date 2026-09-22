@@ -1,18 +1,21 @@
 ---
-// Jumelle Astro de ui/react/RatingRow.tsx : même balisage, mêmes classes.
-type Props = { label: string; value: number; icon: string; outOf: string; locale: string; max?: number };
-const { label, value, icon, outOf, locale, max = 5 } = Astro.props;
+// Une note sur 5 : picto, mot-clé, microphrase, cinq pastilles, note chiffrée (structure § 3).
+// Jumelle Astro de ui/react/RatingRow.tsx pour le tronc commun (icône, libellé, pastilles, valeur) ;
+// la fiche longue ajoute la microphrase et le « ~ » d'une note estimée, que la carte n'a pas.
+type Props = { label: string; value: number; icon: string; outOf: string; locale: string; max?: number; note?: string; tilde?: boolean };
+const { label, value, icon, outOf, locale, max = 5, note, tilde = false } = Astro.props;
 // Séparateur décimal de la langue de la page (« 3,5 » en fr, "3.5" en en), jamais codé en dur.
 const shown = new Intl.NumberFormat(locale, { maximumFractionDigits: 1 }).format(value);
 const rounded = Math.round(value);
 const dots = Array.from({ length: max }, (_, i) => i + 1 <= rounded);
 ---
 
-<div class="rating-row" role="group" aria-label={`${label} ${shown}${outOf}`}>
+<div class="rating-row" role="group" aria-label={`${label} ${tilde ? '~' : ''}${shown}${outOf}${note ? ` · ${note}` : ''}`}>
   <span class="rating-row__icon icon" aria-hidden="true" data-icon={icon}></span>
   <span class="rating-row__label">{label}</span>
   <span class="rating-row__icons" aria-hidden="true">
     {dots.map((on) => <span data-testid="rating-icon" data-on={on ? 'true' : 'false'} class="rating-row__dot" style={`--dot-fill: ${on ? 'var(--color-accent-sun)' : 'var(--color-icon-off)'}`}></span>)}
   </span>
-  <span class="rating-row__value">{shown}{outOf}</span>
+  <span class="rating-row__value" aria-hidden="true">{tilde && <span class="rating-row__tilde">~</span>}{shown}{outOf}</span>
+  {note && <span class="rating-row__note" aria-hidden="true">{note}</span>}
 </div>

@@ -1,0 +1,53 @@
+---
+// Héros de la fiche longue (maquette `variete-fiche-longue.html`, section 1) : photo pleine largeur
+// teintée par l'accent, kicker d'espèce, nom en très grand (deuxième mot en accent brossé),
+// sous-titre, accroche manuscrite, badge rond de particularité, annotation manuscrite et pastille
+// CC cliquable. Props seulement : ni contenu, ni i18n.
+import Text from './Text.astro';
+
+type Props = {
+  kicker: string;
+  title: string;
+  titleAccent?: string; // dernier mot du nom, rendu en accent
+  subtitle?: string;
+  tagline?: string;
+  accent: 'red' | 'orange' | 'yellow' | 'green' | 'purple' | 'brown' | 'white' | 'neutral';
+  image?: string;
+  imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
+  annotation?: string;
+  badgeValue?: string; // « 1,6 M SHU » — la valeur énorme du badge rond
+  badgeText?: string; // « Ancien record du monde »
+  creditLabel?: string; // « CC BY-SA »
+  creditHref?: string; // page du fichier (manifeste d'images)
+  creditTitle?: string; // nom lisible du lien : auteur · licence
+};
+const { kicker, title, titleAccent, subtitle, tagline, accent, image, imageAlt, imageWidth, imageHeight, annotation, badgeValue, badgeText, creditLabel, creditHref, creditTitle } = Astro.props;
+// Si l'accent est un mot du titre, on le détache pour le colorer ; sinon on rend le titre entier.
+const cut = titleAccent ? title.lastIndexOf(titleAccent) : -1;
+const before = cut > 0 ? title.slice(0, cut).trimEnd() : title;
+const hasAccent = cut > 0 && !!titleAccent;
+---
+
+<header class="hero" data-accent={accent}>
+  {image && <img class="hero__image" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} fetchpriority="high" />}
+  <div class="hero__scrim"></div>
+  <div class="hero__text">
+    <Text variant="kicker" as="p">{kicker}</Text>
+    <h1 class="text-display hero__title">
+      <span>{before}</span>{hasAccent && ' '}
+      {hasAccent && <span class="hero__accent">{titleAccent}</span>}
+    </h1>
+    {subtitle && <p class="hero__subtitle">{subtitle}</p>}
+    {tagline && <p class="hero__tagline">{tagline}</p>}
+  </div>
+  {badgeValue && (
+    <p class="hero__badge">
+      <b>{badgeValue}</b>
+      {badgeText && <small>{badgeText}</small>}
+    </p>
+  )}
+  {annotation && <p class="hero__annotation">{annotation}</p>}
+  {creditLabel && creditHref && <a class="hero__credit" href={creditHref} aria-label={creditTitle ?? creditLabel}>{creditLabel}</a>}
+</header>

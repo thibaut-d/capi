@@ -1,0 +1,14 @@
+---
+// Une carte de semencier : pastille d'initiales, nom cliquable vers la fiche produit lue et datée,
+// puis rôle · pays · rang · expédition en une ligne grise.
+type Props = { initials: string; name: string; href: string; detail: string };
+const { initials, name, href, detail } = Astro.props;
+---
+
+<div class="supplier">
+  <span class="supplier__badge" aria-hidden="true">{initials}</span>
+  <span class="supplier__who">
+    <a class="supplier__name" href={href}>{name}</a>
+    <small class="supplier__detail">{detail}</small>
+  </span>
+</div>

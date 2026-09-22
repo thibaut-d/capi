@@ -1,0 +1,13 @@
+---
+// Sommaire collant de gauche (design § 4.3) : à partir de l'ordinateur, l'espace en plus va aux
+// rails, jamais à la colonne de lecture. Masqué sous 1 024 px.
+type Props = { title: string; items: { id: string; label: string }[] };
+const { title, items } = Astro.props;
+---
+
+<nav class="rail rail--left" aria-label={title}>
+  <p class="rail__head">{title}</p>
+  <ul class="toc">
+    {items.map((item) => <li class="toc__item"><a href={`#${item.id}`}>{item.label}</a></li>)}
+  </ul>
+</nav>

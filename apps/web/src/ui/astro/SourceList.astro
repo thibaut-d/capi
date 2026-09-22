@@ -1,0 +1,19 @@
+---
+// Les sources d'un bloc de détails : le titre est le lien, la ligne grise dit ce que la source
+// soutient (ou les droits d'une image). Jamais une URL nue.
+type Source = { title: string; url: string; note?: string };
+type Props = { title: string; items: Source[] };
+const { title, items } = Astro.props;
+---
+
+<div class="source-list">
+  <p class="details__head">{title}</p>
+  <ul>
+    {items.map((s) => (
+      <li class="source-list__item">
+        <a href={s.url}>{s.title}</a>
+        {s.note && <small class="source-list__note">{s.note}</small>}
+      </li>
+    ))}
+  </ul>
+</div>

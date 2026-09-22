@@ -7,6 +7,8 @@
 @font-face { font-family: 'Oswald'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/oswald-400-700.woff2') format('woff2'); }
 
 /* Base : une colonne, jamais deux. */
+/* Valeurs dérivées des jetons (aucune couleur écrite à la main) : filet de séparation des lignes. */
+:root { --color-rule: color-mix(in srgb, var(--color-ink) 12%, var(--color-surface)); }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
@@ -39,29 +41,38 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 /* Bandeau brossé */
 .brush-banner {
-  display: inline-block; justify-self: start; font-family: var(--font-brush); font-size: var(--font-size-xl); line-height: 1.1; color: var(--color-surface);
+  display: inline-block; justify-self: start; font-family: var(--font-brush); font-size: var(--font-size-lg); line-height: 1.1; color: var(--color-surface);
   padding: var(--space-xs) var(--space-md); border-radius: var(--radius-sm) var(--radius-md) var(--radius-sm) var(--radius-md); transform: rotate(-1.5deg); margin-bottom: var(--space-xs);
   text-transform: uppercase;
 }
 .brush-banner--red { background: var(--color-brush-red); }
 .brush-banner--green { background: var(--color-leaf-green); }
 
-/* PICTO + MOT-CLÉ + VALEUR */
-.info-row { display: grid; grid-template-columns: 2rem 1fr auto; align-items: center; gap: var(--space-sm); font-size: var(--font-size-lg); }
-.info-row__label { font-weight: 700; }
-.info-row__value { font-family: var(--font-display); font-size: var(--font-size-value); line-height: 1; }
+/* PICTO + MOT-CLÉ + VALEUR : une ligne d'information, séparée de la suivante par un filet */
+.info-row { display: grid; grid-template-columns: 2.5rem auto minmax(0, 1fr); align-items: center; gap: var(--space-sm); padding: var(--space-xs) 0; }
+.info-row + .info-row, .card > .info-row + .chips-row { border-top: 1px solid var(--color-rule); padding-top: var(--space-sm); }
+/* `min-width: 0` : sans lui, un mot-clé ou une valeur longue déborde sur la colonne voisine. */
+.info-row__label { font-weight: 700; font-size: var(--font-size-md); min-width: 0; overflow-wrap: break-word; }
+.info-row__value { font-weight: 700; font-size: var(--font-size-md); text-align: right; min-width: 0; overflow-wrap: break-word; }
+.info-row__note { display: block; font-weight: 400; font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+.info-row__link { display: block; font-size: var(--font-size-xs); font-weight: 400; }
+/* Verdict ✅ / ⚠️ / ❌ : toujours doublé du mot, jamais seul (voir VerdictRow.astro) */
+.verdict { margin-right: var(--space-xs); }
 
 /* Notes sur 5 */
-.rating-row { display: grid; grid-template-columns: 2rem 1fr auto auto; grid-template-areas: 'icon label dots value'; align-items: center; gap: var(--space-sm); font-size: var(--font-size-lg); }
+.rating-row { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr) auto auto; grid-template-areas: 'icon label dots value' '. note note note'; align-items: center; column-gap: var(--space-sm); padding: var(--space-xs) 0; font-size: var(--font-size-lg); }
+.rating-row + .rating-row { border-top: 1px solid var(--color-rule); padding-top: var(--space-sm); }
 .rating-row__icon { grid-area: icon; }
-.rating-row__label { grid-area: label; font-weight: 700; }
+.rating-row__label { grid-area: label; font-weight: 700; font-size: var(--font-size-md); }
 .rating-row__icons { grid-area: dots; display: inline-flex; }
-.rating-row__value { grid-area: value; font-family: var(--font-display); font-size: var(--font-size-value); line-height: 1; }
+.rating-row__value { grid-area: value; font-family: var(--font-display); font-size: var(--font-size-xl); line-height: 1; text-align: right; }
+.rating-row__tilde { color: var(--color-ink-muted); }
+.rating-row__note { grid-area: note; font-size: var(--font-size-xs); color: var(--color-ink-muted); }
 /* Téléphone : les pastilles passent sous le mot-clé, la valeur reste en bout de ligne. */
 @media (max-width: 30rem) {
-  .rating-row { grid-template-columns: 2rem 1fr auto; grid-template-areas: 'icon label value' '. dots value'; row-gap: 0; }
+  .rating-row { grid-template-columns: 2.5rem 1fr auto; grid-template-areas: 'icon label value' '. dots value' '. note note'; row-gap: 0; }
 }
-.rating-row__dot { width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--dot-fill); display: inline-block; margin-right: 4px; }
+.rating-row__dot { width: 1.25rem; height: 1.25rem; border-radius: 50%; background: var(--dot-fill); display: inline-block; margin-right: 4px; }
 
 /* Panneaux teintés (points forts / faibles) */
 .tinted-panel { border-radius: var(--radius-md); padding: var(--space-md); margin: var(--space-lg) 0; display: grid; gap: var(--space-sm); }
@@ -74,8 +85,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 .tinted-panel__mark--cross { background: var(--color-brush-red); }
 
 /* Points clés */
-.key-points { display: grid; gap: var(--space-sm); }
-.key-points__item { display: grid; grid-template-columns: 2rem 1fr auto; align-items: center; gap: var(--space-sm); font-size: var(--font-size-lg); }
+.key-points { display: grid; }
+.key-points__item { display: grid; grid-template-columns: 2.5rem 1fr auto; align-items: center; gap: var(--space-sm); padding: var(--space-sm) 0; font-size: var(--font-size-md); font-weight: 700; }
+.key-points__item + .key-points__item { border-top: 1px solid var(--color-rule); }
 .key-points__value { font-family: var(--font-display); font-size: var(--font-size-value); line-height: 1; }
 
 /* Annotation manuscrite + flèche */
@@ -105,6 +117,158 @@ ul { margin: 0; padding: 0; list-style: none; }
 .icon[data-icon='check']::before { content: '✓'; }
 .icon[data-icon='arrow']::before { content: '→'; }
 .icon[data-icon='search']::before { content: '🔎'; }
+.icon[data-icon='pin']::before { content: '📍'; }
+.icon[data-icon='person']::before { content: '👤'; }
+.icon[data-icon='herb']::before { content: '🌿'; }
+.icon[data-icon='timer']::before { content: '⏱️'; }
+.icon[data-icon='width']::before { content: '↔️'; }
+.icon[data-icon='tree']::before { content: '🌳'; }
+.icon[data-icon='recycle']::before { content: '🔁'; }
+.icon[data-icon='shape']::before { content: '📐'; }
+.icon[data-icon='nose']::before { content: '👃'; }
+.icon[data-icon='fire']::before { content: '🔥'; }
+.icon[data-icon='snowflake']::before { content: '❄️'; }
+.icon[data-icon='flower']::before { content: '🌼'; }
+.icon[data-icon='hotface']::before { content: '🥵'; }
+.icon[data-icon='desert']::before { content: '🏜️'; }
+.icon[data-icon='ice']::before { content: '🧊'; }
+.icon[data-icon='window']::before { content: '🪟'; }
+.icon[data-icon='magnifier']::before { content: '🔍'; }
+.icon[data-icon='dna']::before { content: '🧬'; }
+
+/* ————————————————————————————————————————————————————————————————————————
+   Fiche variété (maquette `docs/design/mockups/variete-fiche-longue.html`)
+   Une colonne de lecture de 40 rem, jamais deux sections côte à côte ; l'espace en plus d'un
+   ordinateur va aux rails (sommaire à gauche, carte résumé à droite), pas au contenu.
+   ———————————————————————————————————————————————————————————————————————— */
+.fiche { display: grid; gap: var(--space-lg); }
+.fiche__column { min-width: 0; }
+.section { scroll-margin-top: var(--space-md); }
+.section-note { margin-bottom: var(--space-sm); }
+
+/* Héros : photo pleine largeur, teinte de l'accent dérivé de la couleur du fruit */
+.hero {
+  position: relative; isolation: isolate; overflow: hidden; color: var(--color-surface);
+  min-height: 24rem; display: grid; align-content: start;
+  margin: calc(var(--space-md) * -1) calc(var(--space-md) * -1) var(--space-lg);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg); padding: var(--space-md) var(--space-md) 6rem;
+  background: var(--hero-solid);
+}
+.hero[data-accent='red'] { --hero-solid: #7a1e14; --hero-scrim: linear-gradient(155deg, rgba(150, 38, 26, 0.84), rgba(92, 26, 18, 0.93) 60%, rgba(40, 26, 20, 0.96)); }
+.hero[data-accent='orange'] { --hero-solid: #7d3f0c; --hero-scrim: linear-gradient(155deg, rgba(160, 84, 16, 0.84), rgba(99, 50, 10, 0.93) 60%, rgba(44, 28, 14, 0.96)); }
+.hero[data-accent='yellow'] { --hero-solid: #6f5207; --hero-scrim: linear-gradient(155deg, rgba(150, 112, 14, 0.84), rgba(90, 66, 8, 0.93) 60%, rgba(44, 34, 10, 0.96)); }
+.hero[data-accent='green'] { --hero-solid: #1f5a24; --hero-scrim: linear-gradient(155deg, rgba(46, 116, 52, 0.84), rgba(26, 70, 30, 0.93) 60%, rgba(18, 38, 20, 0.96)); }
+.hero[data-accent='purple'] { --hero-solid: #4a2566; --hero-scrim: linear-gradient(155deg, rgba(92, 52, 124, 0.84), rgba(56, 30, 78, 0.93) 60%, rgba(28, 18, 38, 0.96)); }
+.hero[data-accent='brown'] { --hero-solid: #4e3320; --hero-scrim: linear-gradient(155deg, rgba(104, 70, 44, 0.84), rgba(62, 41, 26, 0.93) 60%, rgba(32, 22, 16, 0.96)); }
+.hero[data-accent='white'] { --hero-solid: #4a4740; --hero-scrim: linear-gradient(155deg, rgba(110, 106, 96, 0.84), rgba(62, 60, 54, 0.93) 60%, rgba(32, 31, 28, 0.96)); }
+.hero[data-accent='neutral'] { --hero-solid: #2e2a3a; --hero-scrim: linear-gradient(155deg, rgba(74, 66, 94, 0.84), rgba(42, 37, 54, 0.93) 60%, rgba(22, 20, 28, 0.96)); }
+.hero__image { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
+.hero__scrim { position: absolute; inset: 0; z-index: -1; background: var(--hero-scrim); }
+.hero__text { max-width: 22rem; }
+.hero .text-kicker { color: var(--color-surface); }
+.hero__title { color: var(--color-surface); margin: var(--space-xs) 0; }
+.hero__accent { color: var(--color-accent-sun); }
+.hero__subtitle { font-weight: 700; font-size: var(--font-size-md); }
+.hero__tagline { font-family: var(--font-hand); font-size: var(--font-size-xl); line-height: 1.1; margin-top: var(--space-md); display: inline-block; transform: rotate(-3deg); }
+.hero__badge {
+  position: absolute; right: var(--space-md); bottom: 3.5rem; width: 6.5rem; height: 6.5rem; border-radius: 50%;
+  background: var(--color-brush-red); color: var(--color-surface); display: grid; place-content: center;
+  text-align: center; padding: var(--space-xs); line-height: 1.05;
+}
+.hero__badge b { display: block; font-family: var(--font-display); font-size: var(--font-size-lg); }
+.hero__badge small { display: block; font-size: 0.6875rem; font-weight: 700; text-transform: uppercase; margin-top: 3px; }
+.hero__annotation { position: absolute; left: var(--space-md); bottom: var(--space-lg); font-family: var(--font-hand); font-size: var(--font-size-lg); line-height: 1.1; max-width: 12rem; }
+.hero__credit {
+  position: absolute; right: var(--space-sm); bottom: var(--space-sm); background: var(--color-surface); color: var(--color-ink);
+  font-size: var(--font-size-xs); font-weight: 700; border-radius: 999px; padding: 2px 10px; text-decoration: none;
+}
+
+/* Pastille de niveau (courante / spécialité / rare) */
+.tier { display: flex; align-items: center; gap: var(--space-sm); flex-wrap: wrap; background: var(--color-surface); border-radius: var(--radius-md); box-shadow: var(--shadow-card); padding: var(--space-sm) var(--space-md); }
+.status { display: inline-block; font-weight: 700; font-size: var(--font-size-sm); color: var(--color-ink); border-radius: 999px; padding: 4px 14px; background: color-mix(in srgb, var(--color-accent-sun) 25%, var(--color-surface)); }
+.status--specialty { background: color-mix(in srgb, var(--color-accent-purple) 18%, var(--color-surface)); }
+.status--rare, .status--none { background: color-mix(in srgb, var(--color-brush-red) 14%, var(--color-surface)); }
+
+/* En chiffres : quatre grandes cartes */
+.stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-sm); }
+.stat-card { background: var(--color-surface); border-radius: var(--radius-md); box-shadow: var(--shadow-card); padding: var(--space-md) var(--space-sm); display: grid; gap: 2px; justify-items: center; text-align: center; }
+.stat-card__icon { width: 2.75rem; height: 2.75rem; font-size: 2rem; }
+.stat-card__label { font-weight: 700; font-size: var(--font-size-sm); color: var(--color-ink-muted); }
+.stat-card__value { font-family: var(--font-display); font-size: var(--font-size-xl); line-height: 1.05; }
+.stat-card__note { font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+
+/* Images de section, avec leur pastille CC cliquable */
+.figure { position: relative; margin: 0 0 var(--space-sm); }
+.figure img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.figure-pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-sm); }
+.figure-pair .figure img { aspect-ratio: 1 / 1; }
+.figure__credit {
+  position: absolute; right: var(--space-sm); bottom: var(--space-sm); background: var(--color-surface); color: var(--color-ink);
+  font-size: var(--font-size-xs); font-weight: 700; border-radius: 999px; padding: 2px 10px; text-decoration: none;
+}
+
+/* Pastilles : formes, variétés proches */
+.chips-row { display: grid; gap: var(--space-xs); padding: var(--space-xs) 0; }
+.chips-row + .chips-row { border-top: 1px solid var(--color-rule); padding-top: var(--space-sm); }
+.chips-row__head { display: flex; align-items: center; gap: var(--space-sm); }
+.chips-row__label { font-weight: 700; font-size: var(--font-size-md); }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-xs); padding-left: 3rem; }
+.chip { background: color-mix(in srgb, var(--color-accent-sun) 18%, var(--color-surface)); border-radius: 999px; padding: 4px 12px; font-size: var(--font-size-sm); font-weight: 700; }
+.chip a { color: var(--color-ink); }
+.chip--muted { background: none; border: 1px dashed var(--color-ink-muted); color: var(--color-ink-muted); }
+.chip__note { font-weight: 400; margin-left: var(--space-xs); }
+
+/* Où trouver des graines */
+.supplier { display: flex; align-items: center; gap: var(--space-md); background: var(--color-surface); border-radius: var(--radius-md); box-shadow: var(--shadow-card); padding: var(--space-sm) var(--space-md); margin-bottom: var(--space-sm); }
+.supplier__badge { flex: none; width: 3.25rem; height: 3.25rem; border-radius: var(--radius-sm); display: grid; place-items: center; font-family: var(--font-display); font-size: var(--font-size-lg); background: color-mix(in srgb, var(--color-accent-sun) 25%, var(--color-surface)); }
+.supplier__who { display: grid; min-width: 0; }
+.supplier__name { font-weight: 700; font-size: var(--font-size-lg); text-decoration: none; }
+.supplier__detail { font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+
+/* Détails (§ 5) : un petit lien gris, jamais un bouton */
+.details { margin-bottom: var(--space-md); }
+.details__link { display: block; text-align: right; cursor: pointer; list-style: none; padding: var(--space-xs) 0; color: var(--color-ink-muted); font-size: var(--font-size-sm); font-weight: 700; }
+.details__link::-webkit-details-marker { display: none; }
+.details__link:focus-visible { outline: 3px solid var(--color-accent-sun); outline-offset: 2px; }
+.details__body { display: grid; gap: var(--space-xs); font-size: var(--font-size-sm); padding: var(--space-md); border-radius: var(--radius-md); background: color-mix(in srgb, var(--color-accent-sun) 8%, var(--color-surface)); border: 1px dashed color-mix(in srgb, var(--color-ink) 25%, var(--color-surface)); }
+.details__head { font-family: var(--font-kicker); text-transform: uppercase; letter-spacing: 0.15em; font-size: var(--font-size-xs); color: var(--color-ink-muted); margin-top: var(--space-sm); }
+.details__fact { font-size: var(--font-size-sm); }
+.details__note { display: block; font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+.source-list { display: grid; gap: var(--space-xs); }
+.source-list__item { padding: var(--space-xs) 0; }
+.source-list__note { display: block; font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+
+/* Clôture */
+.closing { display: grid; gap: var(--space-sm); margin-top: var(--space-xl); }
+.closing__phrase { text-align: center; margin: 0; font-size: var(--font-size-xl); }
+.closing__brand { text-align: center; font-family: var(--font-kicker); text-transform: uppercase; letter-spacing: 0.25em; font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+.closing__contact { text-align: center; }
+
+/* Rails d'ordinateur : masqués sur téléphone, collants à partir de 1 024 px (design § 4.3) */
+.rail { display: none; }
+.summary-card { background: var(--color-surface); border-radius: var(--radius-md); box-shadow: var(--shadow-card); padding: var(--space-md); display: grid; gap: var(--space-xs); }
+.summary-card__top { display: flex; gap: var(--space-sm); }
+.summary-card__thumb { flex: none; width: 6rem; height: 6rem; object-fit: cover; border-radius: var(--radius-sm); }
+.summary-card__name { font-family: var(--font-display); font-size: var(--font-size-lg); line-height: 1; text-transform: uppercase; }
+.summary-card__kicker { font-family: var(--font-kicker); font-size: var(--font-size-xs); text-transform: uppercase; letter-spacing: 0.15em; color: var(--color-ink-muted); margin: var(--space-xs) 0; }
+.summary-card__facts { display: flex; flex-wrap: wrap; gap: var(--space-sm); font-weight: 700; font-size: var(--font-size-sm); margin-top: var(--space-xs); }
+.summary-card__fact { display: inline-flex; align-items: center; }
+.summary-card .icon { width: 1.75rem; height: 1.75rem; font-size: 1.125rem; }
+.summary-card .rating-row { grid-template-columns: 1.75rem minmax(0, 1fr) auto auto; font-size: var(--font-size-sm); }
+.summary-card .rating-row__label { font-size: var(--font-size-sm); }
+.summary-card .rating-row__value { font-size: var(--font-size-md); }
+.summary-card .rating-row__dot { width: 0.75rem; height: 0.75rem; margin-right: 2px; }
+
+@media (min-width: 64rem) {
+  body.is-wide { max-width: 78rem; }
+  .fiche { grid-template-columns: 13rem minmax(0, 40rem) 19rem; justify-content: center; align-items: start; gap: var(--space-xl); }
+  .hero { margin: 0 0 var(--space-lg); border-radius: var(--radius-lg); }
+  .rail { display: block; position: sticky; top: var(--space-md); align-self: start; }
+  .rail__head { font-family: var(--font-kicker); text-transform: uppercase; letter-spacing: 0.2em; font-size: var(--font-size-xs); color: var(--color-ink-muted); margin-bottom: var(--space-sm); }
+  .toc { display: grid; }
+  .toc__item a { display: block; padding: 6px 10px; border-left: 3px solid transparent; color: var(--color-ink); text-decoration: none; font-weight: 700; font-size: var(--font-size-sm); }
+  .toc__item a:hover, .toc__item a:focus-visible { border-left-color: var(--color-brush-red); background: var(--color-surface); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
+}
 
 /* Listes de la page d'accueil */
 .link-list { display: grid; gap: var(--space-sm); }

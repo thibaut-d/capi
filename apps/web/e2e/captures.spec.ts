@@ -20,6 +20,15 @@ test('accueil, fiche, guide, recherche, 404', async ({ page }) => {
   await shot(page, '03-fiche-carolina-reaper-fr');
   await page.goto('/en/varietes/carolina-reaper/');
   await shot(page, '04-fiche-carolina-reaper-en');
+  await page.goto('/fr/varietes/pepper-x/');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Pepper X');
+  await shot(page, '04b-fiche-pepper-x-fr');
+  // Ordinateur (design § 4.3) : sommaire collant à gauche, carte résumé collante à droite.
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto('/fr/varietes/carolina-reaper/');
+  await expect(page.getByRole('navigation', { name: 'Sommaire' })).toBeVisible();
+  await shot(page, '04c-fiche-carolina-reaper-fr-ordinateur');
+  await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/fr/guide/');
   await shot(page, '05-guide');
   await page.goto('/fr/guide/commencer/');

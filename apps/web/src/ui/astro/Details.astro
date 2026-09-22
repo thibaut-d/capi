@@ -1,0 +1,12 @@
+---
+// Règle de discrétion des détails (variety-data-design.md § 5) : un petit lien gris en fin de
+// section, toujours le même mot, jamais un bouton ni un picto. `<details>` natif, fermé par
+// défaut, ouvert en place, texte plus petit à l'intérieur (lecteur averti).
+type Props = { label: string };
+const { label } = Astro.props;
+---
+
+<details class="details">
+  <summary class="details__link">{label}</summary>
+  <div class="details__body"><slot /></div>
+</details>
