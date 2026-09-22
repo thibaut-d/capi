@@ -1,6 +1,6 @@
 # Structure d'une fiche variété
 
-Référence pour le schéma Zod (`src/content/schemas/variety.ts`), pour l'écran de fiche et pour
+Référence pour le schéma Zod (`packages/content/schemas/variety.ts`), pour l'écran de fiche et pour
 quiconque rédige une variété. Version 2, établie le 2026-09-17 à partir de la
 [vision produit](../product/vision.md) (§4 à §7), des deux prompts du propriétaire
 ([recherche](prompts/variety-research.md), [fiche visuelle](prompts/variety-visual-card.md)) et des
@@ -18,6 +18,23 @@ palier 5 de `heatScale` s'appelle **« Superhot »** (« Extrême » reste le pa
 `docs/design/mockups/variete-fiche-longue.html`, antérieure, disait « Extrême » au palier 5. C'est
 cette version que le schéma Zod exécutera. Peut évoluer ; le schéma
 Zod est la version exécutable et les deux se mettent à jour dans le même commit.
+
+**Révision du 2026-09-23** — mise en accord avec le code après les décisions du 2026-09-22 et
+l'audit des mécanismes :
+
+- la **liste fermée de l'axe `heat` a neuf libellés**, ceux de `heatScale`, et non cinq (§ 4.3) ;
+  le validateur **exige** désormais que les deux tables soient identiques, dans l'ordre. Quatre
+  bandes de SHU étaient jusque-là impubliables ;
+- les **cinq photos ne sont plus obligatoires** (§ 4, § 4.1) : les sept emplacements sont
+  facultatifs, une fiche sans photo se publie, le validateur se contente d'un avertissement ; la
+  « décision 7 » est caduque ;
+- l'exemple du § 4 donnait `heat.label = « Extrême »` avec `score: 5` : c'est **« Superhot »**
+  (« Extrême » est le palier 4,5) ;
+- les chemins de référentiels du § 4.7 et le pipeline du § 5 sont corrigés (chemins réels,
+  commandes `pnpm`, pas d'Expo).
+
+La marche à suivre pour **écrire** une fiche est dans [REDACTION.md](REDACTION.md) ; ce
+document-ci reste la référence du modèle.
 
 **Ce qui a changé entre la v1 (matin du 2026-09-17) et la v2** : le bloc « modes de culture »
 (été court, baie vitrée, taillé court, LED) est retiré. La vision impose des **critères universels**
@@ -64,7 +81,7 @@ On **exclut seulement** les piments obscurs impossibles à obtenir (aucun vendeu
 épisodique sur un forum) et les lignées créées et maintenues par des particuliers sans passer par
 un semencier. Une variété instable ou en cours de sélection (F3, F4…) vendue par un semencier est
 **dans** le catalogue, avec sa stabilité dite noir sur blanc. Les exclus connus ont une **fiche
-minimale « information seulement »** (`excluded.json` + fiche sans notes ni fournisseurs, comme
+minimale « information seulement »** (fiche `infoOnly` sans notes ni fournisseurs, comme
 Pepper X) pour que la recherche réponde « connue, introuvable dans le commerce ». Les **hybrides
 F1** sont des fiches complètes avec `stability = f1` et un « F1 » visible sur la carte. Une variété
 vendue **seulement en plants** compte comme disponible (`suppliers[].plantsOnly = true`).
@@ -86,7 +103,7 @@ producteur, revendeur) et le catalogue en dérive un niveau :
 
 Comptent dans le seuil (décision du 2026-09-19) : les **producteurs** (`role = producer` ou
 `breeder`) et les **revendeurs à catalogue propre** (`role = reseller`, semencier référencé dans
-`content/suppliers.json` avec `type = reseller`) ; **pas les places de marché** (eBay, Allegro,
+`packages/content/refs/suppliers.json` avec `type = reseller`) ; **pas les places de marché** (eBay, Allegro,
 Etsy, Amazon), qui ne sont jamais des fournisseurs. Un même groupe sous deux enseignes compte une
 fois (`suppliers.json` porte un `groupId`).
 
@@ -260,18 +277,18 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   "tagline": { "fr": "Petit fruit, énorme sensation !" },   // l'accroche manuscrite
   "images": { "hero": "carolina-reaper/hero.webp", "plant": "carolina-reaper/plant.webp",
               "fruit": "carolina-reaper/fruit.webp", "fruitCut": "carolina-reaper/fruit-cut.webp",
-              "flower": "carolina-reaper/flower.webp",                       // les cinq obligatoires (décision 7)
-              "potScale": null, "seedling": null },                          // les deux optionnelles ; attribution (auteur, licence) dans le manifeste, pastille CC obligatoire à l'écran
+              "flower": "carolina-reaper/flower.webp",
+              "potScale": null, "seedling": null },                          // les SEPT emplacements sont facultatifs (décision du 2026-09-22) : une fiche sans photo se publie ; attribution (auteur, licence) dans le manifeste, pastille CC obligatoire à l'écran
   "annotations": [{ "image": "hero", "text": { "fr": "Une forme unique !" } }],
   "highlights": [{ "icon": "trophy", "text": { "fr": "Ancien record du monde" }, "value": "1,6 M SHU" }],   // 1 à 2 particularités ; highlights[0] est aussi le badge du héros (value optionnel) ; à défaut, strengths[0]
   "aliases": ["HP22B", "Reaper"],               // autres noms du commerce et orthographes, indexés par la recherche, jamais affichés comme titre ; repris de variety-ids.json
   "related": ["7-pot-primo", "trinidad-moruga-scorpion", "pepper-x"],   // 2 à 4 fiches « à comparer avec » (ids), saisies
 
-  // 3 — Notes (axes de content/crops/chili.json : sept pour le piment, affichées en deux écrans « Le piment » / « La culture »)
+  // 3 — Notes (axes de packages/content/crops/chili.json : sept pour le piment, affichées en deux écrans « Le piment » / « La culture »)
   // Chaque note est DÉRIVÉE d'un fichier de preuves (§ 3.1) : score, label fermé, why assemblé, grade, caveat, estimated — jamais saisie.
   "scores": {
     "taste":          { "score": 4, "label": { "fr": "Très bon" }, "why": { "fr": "4 — Très bon · cahier des charges officiel (EUR-Lex) · patrimoine (Slow Food)" }, "grade": "A", "caveat": null, "estimated": false },
-    "heat":           { "score": 5, "label": { "fr": "Extrême" }, "why": { "fr": "1,4–2,2 M SHU mesurés (Winthrop 2013)" }, "grade": "A", "caveat": null, "estimated": false },   // tranche de chili.scovilleShu par heatScale (§ 4.3) ; l'ancre (« 50 × un jalapeño ») vient de heatAnchors, pas de la fiche
+    "heat":           { "score": 5, "label": { "fr": "Superhot" }, "why": { "fr": "1,4–2,2 M SHU mesurés (Winthrop 2013)" }, "grade": "A", "caveat": null, "estimated": false },   // tranche de chili.scovilleShu par heatScale (§ 4.3) ; « Extrême » est le palier 4,5 ; l'ancre (« 50 × un jalapeño ») vient de heatAnchors, pas de la fiche. `why` et `caveat` de la force sont écrits (pas de fichier de scores) ; grade D imposé quand basis = vendor
     "earliness":      { "score": 2, "label": { "fr": "Cycle long" },             "why": { "fr": "…" }, "grade": "B", "caveat": null, "estimated": false },
     "ease":           { "score": 3, "label": { "fr": "Demande de l'attention" }, "why": { "fr": "…" }, "grade": "C", "caveat": { "fr": "Germination lente, exige 25 °C la nuit au semis" }, "estimated": false },
     "productivity":   { "score": 4, "label": { "fr": "Bonne production" },       "why": { "fr": "…" }, "grade": "B", "caveat": null, "estimated": false },
@@ -429,9 +446,9 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
 - **`kind`** : `variety` (défaut) ou `infoOnly`. Une fiche `infoOnly` (variété connue mais
   introuvable : Pepper X, lignées de particuliers) n'a ni `scores`, ni `market.suppliers`, ni
   `tips` ; elle porte `unavailable: { reason: "patented" | "noVendor" | "privateLine" | "duplicate",
-  text: L, duplicateOf?: id }` et figure dans `excluded.json` (§ 4.7). La recherche l'ouvre avec
+  text: L, duplicateOf?: id }`. Le fichier `excluded.json` du § 4.7 **n'existe pas encore** : c'est le bloc `unavailable` de la fiche qui porte l'information. La recherche l'ouvre avec
   « connue, introuvable dans le commerce ».
-- **`scores`** : les clés sont celles de `content/crops/<crop>.json` (`axes`) — sept pour le
+- **`scores`** : les clés sont celles de `packages/content/crops/<crop>.json` (`axes`) — sept pour le
   piment ; toutes obligatoires sur une fiche `variety`, mais une note **absente** est autorisée quand
   son fichier de preuves ne donne rien (grade E sur le goût : « non noté », jamais un 3 par défaut).
   `score` est un `Score` ; `label` vient de la liste fermée de l'axe ; `why`, `grade` (A-E),
@@ -475,17 +492,21 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   dédoublonnés par `groupId`, `plantsOnly` compris ; ≥ 3, ou présence dans les meilleures ventes
   d'au moins deux producteurs → `common` ; 1-2 → `specialty` ; 1 seul avec `availability =
   irregular` → `rare`. Une valeur écrite à la main qui ne correspond pas fait échouer la
-  validation. `suppliers[].id` renvoie à `content/suppliers.json` (§ 4.7).
+  validation. `suppliers[].id` renvoie à `packages/content/refs/suppliers.json` (§ 4.7) ; la liste pratique par variété est dans `docs/content/seed-catalogues-lineages.json`.
 - **`forms`** et **`aliases`** : indexés par la recherche ; une recherche sur une forme ouvre la
   fiche parente avec la forme mise en avant ; une recherche sur un nom inconnu répond « pas dans le
   catalogue » avec les fiches les plus proches, jamais une fiche vide.
 - **`text` / `tags`** : `text` s'affiche, `tags` filtrent et recommandent, jamais affichés tels
   quels.
 - **`strengths` / `weaknesses`** : 3 à 5 ; **`tips`** : 3 à 5 ; `icon` du jeu du design system.
-- **`images`** : `hero`, `plant`, `fruit`, `fruitCut`, `flower` obligatoires (décision 7),
-  `potScale` et `seedling` optionnels ; chemins relatifs à `assets/content/varieties/`, chaque image
+- **`images`** (révisé le 2026-09-22) : les **sept** emplacements — `hero`, `plant`, `fruit`,
+  `fruitCut`, `flower`, `potScale`, `seedling` — sont **facultatifs**. Presque aucune variété n'a
+  cinq photos libres : une fiche sans photo se publie, le rendu se passe de chaque emplacement
+  absent et le validateur se contente d'un avertissement par emplacement vide (« publiable, mais
+  pauvre »). Une même photo peut occuper deux emplacements ; la fiche ne l'affiche qu'une fois, et
+  le validateur le dit. Chemins relatifs à `apps/web/public/images/varieties/`, chaque image
   inscrite au [manifeste](images.md) **avec auteur et licence** — le validateur refuse une image
-  sans attribution, l'écran affiche la pastille CC cliquable.
+  déclarée sans entrée, sans fichier ou sans auteur, l'écran affiche la pastille CC cliquable.
 - **`accent`** n'est plus saisi : dérivé de `fruit.color.tags[0]` par le design system.
 - **Fiche courte** : rien n'est exigé au-delà des obligatoires ci-dessus ; une section sans donnée
   ne s'affiche pas, et la section Sources dit pourquoi la fiche est courte (`market.tier`,
@@ -495,7 +516,7 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
 - **Bloc de culture** : obligatoire, sa clé est la valeur de `crop` ; son schéma vient de la
   définition de la culture.
 
-### 4.2 Énumérations partagées (`src/content/schemas/enums.ts` et `crops/<id>.json`)
+### 4.2 Énumérations partagées (`packages/content/schemas/enums.ts` et `packages/content/crops/<id>.json`)
 
 Partagées entre fiches, filtres, profil de goûts et moteur ; extensibles par ajout, jamais par
 renommage.
@@ -512,7 +533,7 @@ renommage.
 | `species` (piment) | `annuum`, `chinense`, `baccatum`, `frutescens`, `pubescens`, `flexuosum`, `eximium`, `cardenasii`, `chacoense`, `praetermissum`, `other` | `chili` |
 | `burnOnset` / `burnDuration` | `fast`, `slow` / `short`, `long` | `chili` |
 
-### 4.3 La définition d'une culture (`content/crops/chili.json`)
+### 4.3 La définition d'une culture (`packages/content/crops/chili.json`)
 
 ```jsonc
 {
@@ -520,14 +541,17 @@ renommage.
   "name": { "fr": "Piments" },
   "icon": "chili",
   // Sept axes (v4), un objet par axe (v4.2) : la clé, son libellé localisé, son picto, l'écran où
-  // il s'affiche (« Le piment » / « La culture ») et sa liste fermée de cinq libellés, une par
-  // palier entier (§ 3.1). Le fichier de scores peut orner ce libellé (« ~ » d'une note d'espèce,
-  // « (annoncé) » d'un chiffre vendeur) ; la fiche recopie celui du fichier de scores, pas celui-ci.
+  // il s'affiche (« Le piment » / « La culture ») et sa liste fermée de libellés — cinq pour les
+  // axes notés (un par palier entier, § 3.1), NEUF pour `heat`, qui reprend exactement les paliers
+  // de `heatScale`, demi-paliers compris (décision du 2026-09-22 ; le validateur refuse toute
+  // divergence entre les deux tables). Le fichier de scores peut orner ce libellé (« ~ » d'une note
+  // d'espèce, « (annoncé) » d'un chiffre vendeur) ; la fiche recopie celui du fichier de scores.
   "axes": [
     { "key": "taste", "label": { "fr": "Goût" }, "icon": "taste", "screen": "pepper",
       "labels": [{ "fr": "Pour le piquant" }, { "fr": "Correct" }, { "fr": "Bon" }, { "fr": "Très bon" }, { "fr": "Exceptionnel" }] },
     { "key": "heat", "label": { "fr": "Force" }, "icon": "flame", "screen": "pepper", "preferenceOnly": true,   // jamais un bonus
-      "labels": [{ "fr": "Doux" }, { "fr": "Piquant léger" }, { "fr": "Fort" }, { "fr": "Brûlant" }, { "fr": "Superhot" }] },   // les paliers entiers de heatScale
+      "labels": [{ "fr": "Doux" }, { "fr": "À peine piquant" }, { "fr": "Piquant léger" }, { "fr": "Piquant" }, { "fr": "Fort" },
+                 { "fr": "Très fort" }, { "fr": "Brûlant" }, { "fr": "Extrême" }, { "fr": "Superhot" }] },   // les NEUF paliers de heatScale, dans l'ordre (2026-09-22)
     { "key": "earliness", "label": { "fr": "Précocité" }, "icon": "clock", "screen": "growing",
       "labels": [{ "fr": "Très tardif" }, { "fr": "Tardif" }, { "fr": "Mi-saison" }, { "fr": "Précoce" }, { "fr": "Très précoce" }] },
     { "key": "ease", "label": { "fr": "Facilité" }, "icon": "leaf", "screen": "growing",
@@ -660,7 +684,8 @@ communes, puis propres à chaque scénario :
 
 ### 4.7 Référentiels et données hors fiche (v4)
 
-- **`content/suppliers.json`** — les semenciers : `{ id, name, country, type: "producer" |
+- **`packages/content/refs/suppliers.json`** (chemin corrigé le 2026-09-23) — les semenciers :
+  `{ id, name, country, type: "producer" |
   "reseller" | "marketplace" | "association", groupId?, shipsTo: ["FR", "EU", "UK", "WORLD"…], catalogUrl,
   agentAccess: "ok" | "blocked", seen, note? }`. Construit depuis le recensement de
   `sources/guide/varietes/sources.md` et de [seed-bestsellers.json](seed-bestsellers.json) ; sert
@@ -670,13 +695,23 @@ communes, puis propres à chaque scénario :
   Etsy), jamais comptée dans le niveau (§ 0.2) · **association** est une association ou une
   communauté qui diffuse des graines sans être une boutique (Pepperfriends) — jamais comptée non
   plus. `countTypes` de la culture (§ 4.3) dit lesquels comptent.
-- **`content/excluded.json`** — les variétés connues mais exclues : `{ id, name, aliases[],
-  reason, duplicateOf?, seen }` ; chacune a sa fiche `kind: infoOnly` (§ 4.1). La recherche répond
-  « connue, introuvable dans le commerce », jamais « inconnue ».
-- **`variety-ids.json`** (§ 0.4) — identifiants et alias ; `aliases[]` de la fiche en est la
-  copie.
-- **Fichiers de preuves et de scores par axe** (§ 3.1, § 4.5) — `*-evidence.json` →
-  `*-scores.json` par script ; le validateur compare.
+- **`excluded.json` — à créer** (constat du 2026-09-23 : ce fichier n'existe **nulle part** dans le
+  dépôt). Il porterait les variétés connues mais exclues : `{ id, name, aliases[], reason,
+  duplicateOf?, seen }` ; chacune a sa fiche `kind: infoOnly` (§ 4.1). En attendant, le seul
+  porteur de l'information est la fiche `infoOnly` elle-même, par son bloc `unavailable` (voir
+  `packages/content/varieties/pepper-x.json`) ; les exclusions du recensement des catalogues sont,
+  elles, dans [seed-catalogues-exclusions.json](seed-catalogues-exclusions.json), qui ne couvre pas
+  le même besoin. Emplacement prévu quand il sera créé : `packages/content/excluded.json`.
+- **[variety-ids.json](variety-ids.json)** (§ 0.4) — identifiants et alias. `aliases[]` de la fiche
+  en reprend les **noms lisibles** (« Bishop's Hat »), pas les slugs du référentiel
+  (`bishops-hat`) : ils s'affichent tels quels dans le bloc Identité.
+- **Fichiers de preuves et de scores par axe** (§ 3.1, § 4.5) — `docs/content/*-evidence.json` →
+  `docs/content/*-scores.json` par script, puis copiés en `packages/content/refs/scores/<axe>.json`
+  par `pnpm build:refs` ; c'est **cette dernière copie** que le validateur compare à la fiche.
+- **[seed-catalogues-lineages.json](seed-catalogues-lineages.json)** — la liste pratique des
+  semenciers par lignée, d'où se recopie `market.suppliers`. Attention : ses clés de semencier ne
+  sont pas toutes celles de `refs/suppliers.json` (au 2026-09-23 : `diavolo` y est
+  `diavolopiccante`).
 - **Données utilisateur, jamais dans le contenu** : `profile.location` (position, altitude,
   confiance, zone corrigée, pays — [design § 4.2](variety-data-design.md)), setups, Mes graines.
   La fiche ne les connaît pas ; le moteur les croise à l'affichage (« Dehors chez toi », « Chez
@@ -684,14 +719,28 @@ communes, puis propres à chaque scénario :
 
 ## 5. Le pipeline de rédaction
 
-1. Le propriétaire lance le [prompt de recherche](prompts/variety-research.md) et obtient l'analyse
-   sourcée puis les données visuelles consolidées. *À faire évoluer* : remplacer sa section « modes
-   de culture » par les traits universels (lumière, froid, chaleur, saison courte, volume racinaire,
-   taille), et demander directement le JSON avec le schéma en entrée.
-2. Un agent convertit en `src/content/varieties/<id>.json` : le visuel remplit `label`, `note`,
-   `text`, `strengths`, `weaknesses`, `tips`, `closing` ; l'analyse remplit `why`, les valeurs
-   précises des `traits`, `estimated`, `sources`, les `tags` ; le bloc `evidence` vient des fichiers
-   de preuves par scénario, jamais du prompt de recherche.
-3. Les images sont demandées dans `TODO-IMAGES.md` (Codex) ou trouvées libres de droits, puis
-   inscrites au manifeste.
-4. `npm run validate:content` passe ; le rendu est vérifié sur Expo Go par capture.
+**Réécrit le 2026-09-23.** L'ancienne version donnait `src/content/varieties/`, `npm run
+validate:content` et « vérifié sur Expo Go » : trois chemins et commandes qui n'existent pas (le
+dépôt est en `pnpm`, web-first depuis le 2026-09-18). Elle faisait en outre démarrer le pipeline par
+une action du propriétaire, ce qu'interdit [AGENTS.md](../../AGENTS.md) § 5.
+
+La marche à suivre complète, avec les commandes, les messages d'erreur et leur correction, est dans
+**[REDACTION.md](REDACTION.md)** ; les gabarits sont dans
+`packages/content/__templates__/`. En résumé :
+
+1. L'agent prend le slug dans [variety-ids.json](variety-ids.json) et lit
+   `sources/guide/varietes/<slug>/sources.md`, produit par le recensement des catalogues et des
+   axes de preuves. Aucune étape ne dépend du temps du propriétaire.
+2. Il copie `packages/content/__templates__/variety.json` vers
+   `packages/content/varieties/<slug>.json` : il **recopie** les six notes d'axe depuis
+   `packages/content/refs/scores/*.json` (au caractère près), **écrit** la note de force d'après la
+   table `heatScale`, prend les fournisseurs dans
+   [seed-catalogues-lineages.json](seed-catalogues-lineages.json), et les traits, `strengths`,
+   `weaknesses`, `tips`, `closing` dans les sources lues. Le bloc `evidence` vient des fichiers de
+   preuves par scénario, jamais d'un prompt.
+3. Les images libres repérées dans le `sources.md` reçoivent leur entrée dans
+   `packages/content/images.json`, puis `pnpm --filter web images` les télécharge et les convertit
+   ([images.md](images.md) § 3.1). Une fiche sans photo se publie.
+4. Portes : `pnpm validate:content`, `pnpm test`, `pnpm --filter web build` — chacune séparément,
+   chaque code de sortie lu. Le rendu se regarde sur `pnpm --filter web dev`
+   (`http://localhost:4321/fr/varietes/<slug>/`).

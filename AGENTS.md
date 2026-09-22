@@ -32,6 +32,7 @@ moteur, honnêteté sur la provenance), il n'entre pas dans le modèle.
 | --- | --- |
 | [docs/product/vision.md](docs/product/vision.md) | **Le produit.** Texte du propriétaire, verbatim ; on ne le modifie pas, on le cite. |
 | [docs/superpowers/specs/](docs/superpowers/specs/) | **Les décisions de conception**, par sujet (socle, setups, moteur). Une feature non spécifiée ne se construit pas par inférence. |
+| [docs/content/REDACTION.md](docs/content/REDACTION.md) | **La notice du rédacteur** : ce qu'on peut écrire, où, avec quelles commandes, quelles valeurs et quels messages d'erreur. Tout agent qui ajoute du contenu (fiche, page, parcours, terme, modèle, image) la suit ; les gabarits sont dans `packages/content/__templates__/`. |
 | [docs/content/variety-card-structure.md](docs/content/variety-card-structure.md) | **La fiche variété** : périmètre du catalogue, trois niveaux, modèle, règles. Le schéma Zod en est la version exécutable ; les deux changent dans le même commit. |
 | [docs/content/guide-plan.md](docs/content/guide-plan.md) | **Le plan du guide** et, en annexe A, le backlog des variétés. |
 | [docs/content/sources-catalogue.md](docs/content/sources-catalogue.md) et [sources/readme.md](sources/readme.md) | **Les sources** : quels sites, quelle fiabilité, quel format, quels droits. |

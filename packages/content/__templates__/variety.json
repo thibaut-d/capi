@@ -1,0 +1,97 @@
+{
+  "id": "<slug>",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+
+  "name": { "fr": "<Nom de la variété>" },
+  "subtitle": { "fr": "<Ce que c'est, une ligne>" },
+  "tagline": { "fr": "<L'accroche, une ligne>" },
+
+  "images": {
+    "hero": "<slug>/hero.webp",
+    "plant": null,
+    "fruit": null,
+    "fruitCut": null,
+    "flower": null,
+    "potScale": null,
+    "seedling": null
+  },
+
+  "highlights": [{ "icon": "trophy", "text": { "fr": "<La particularité>" }, "value": "<chiffre court>" }],
+  "aliases": ["<Autre nom du commerce>"],
+  "related": [],
+
+  "scores": {
+    "taste": { "score": 3, "label": { "fr": "<recopié de refs/scores/taste.json>" }, "why": { "fr": "<recopié>" }, "grade": "C", "caveat": { "fr": "<recopié>" }, "estimated": false },
+    "heat": { "score": 2, "label": { "fr": "<libellé de heatScale pour la borne basse de scovilleShu>" }, "why": { "fr": "<les SHU et leur source>" }, "grade": "D", "caveat": null, "estimated": false }
+  },
+
+  "plant": {
+    "heightCm": { "range": [0, 0] },
+    "habit": { "text": { "fr": "<Port, deux mots>" }, "tag": "bushy" }
+  },
+
+  "fruit": {
+    "color": { "text": { "fr": "<Couleur mûre>" }, "tags": ["red"], "sequence": ["green", "red"] },
+    "sizeCm": { "text": { "fr": "<0 – 0 cm>" }, "range": [0, 0] },
+    "shape": { "text": { "fr": "<Forme, trois mots>" }, "tags": ["cone"] }
+  },
+
+  "taste": {
+    "aromas": { "text": { "fr": "<Arôme • arôme>" }, "tags": ["fruity"] },
+    "sensation": { "text": { "fr": "<La brûlure, une ligne>" } },
+    "uses": { "text": { "fr": "<Usages>" }, "tags": ["fresh"] }
+  },
+
+  "traits": {
+    "lightNeed": { "level": "high" },
+    "coldTolerance": { "level": "low" },
+    "heatTolerance": { "level": "medium" },
+    "shortSeason": { "level": "medium" },
+    "maturationDays": { "range": [0, 0], "from": "sowing" },
+    "pruningTolerance": { "level": "medium" },
+    "perennial": { "value": false }
+  },
+  "estimated": ["lightNeed", "coldTolerance", "heatTolerance", "shortSeason", "pruningTolerance"],
+
+  "strengths": [
+    { "icon": "basket", "text": { "fr": "<Point fort>" } },
+    { "icon": "taste", "text": { "fr": "<Point fort>" } },
+    { "icon": "leaf", "text": { "fr": "<Point fort>" } }
+  ],
+  "weaknesses": [
+    { "icon": "ruler", "text": { "fr": "<Faiblesse>" } },
+    { "icon": "hourglass", "text": { "fr": "<Faiblesse>" } },
+    { "icon": "flame", "text": { "fr": "<Faiblesse>" } }
+  ],
+  "tips": [
+    { "icon": "pot", "text": { "fr": "<Conseil>" } },
+    { "icon": "chef", "text": { "fr": "<Conseil>" } },
+    { "icon": "droplet", "text": { "fr": "<Conseil>" } }
+  ],
+
+  "identity": {
+    "origin": { "fr": "<Pays ou région d'origine>" }
+  },
+  "closing": { "fr": "<La phrase de fin>" },
+
+  "market": {
+    "stability": "unknown",
+    "proprietary": false,
+    "suppliers": [
+      { "id": "<id de refs/suppliers.json>", "role": "producer", "url": "<URL de la fiche produit>", "seen": "<AAAA-MM-JJ>" }
+    ],
+    "tier": "specialty"
+  },
+
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": { "range": [0, 0], "basis": "vendor" },
+    "bellPepper": false
+  },
+
+  "sources": [
+    { "title": "<Titre de la source (éditeur)>", "url": "<URL ouverte et lue>", "supports": ["identity", "chili.scovilleShu"] }
+  ]
+}

@@ -1,13 +1,22 @@
 # Images de contenu : provenance, format, pipeline
 
-Établi le 2026-09-17. Les fiches sont **très visuelles et peu textuelles** ; les images en sont la
-moitié. Ce document dit d'où elles viennent, comment elles sont nommées, validées et produites.
+Établi le 2026-09-17. **Révisé le 2026-09-23** : dossier réel (§ 2), format réel du manifeste et
+commande réelle (§ 3, § 3.1), pipeline Codex sans Expo (§ 4). Les fiches sont **très visuelles et
+peu textuelles** ; les images en sont la moitié. Ce document dit d'où elles viennent, comment elles
+sont nommées, validées et produites.
+
+Pour **ajouter** une image en écrivant du contenu, la marche à suivre est dans
+[REDACTION.md](REDACTION.md) § 5 ; ce document-ci est la référence.
+
+Depuis le 2026-09-22, les photos d'une fiche sont **facultatives** : une fiche sans photo se publie
+(le validateur avertit, il n'échoue pas), et une même photo peut occuper deux emplacements — la
+fiche ne l'affiche alors qu'une fois.
 
 ## 1. Deux sources autorisées
 
 | Source | Quand | Obligations |
 | --- | --- | --- |
-| **Libre de droits** : Wikimedia Commons, Creative Commons (CC0, CC BY, CC BY-SA), domaine public, banques libres (Unsplash, Pexels…) | photos réelles de variétés, de symptômes, de matériel | licence compatible avec une app distribuée ; auteur, URL et licence enregistrés ; attribution affichée dans l'app (écran « Crédits ») pour CC BY / BY-SA ; **pas de NC ni de ND** |
+| **Libre de droits** : Wikimedia Commons, Creative Commons (CC0, CC BY, CC BY-SA), domaine public, banques libres (Unsplash, Pexels…) | photos réelles de variétés, de symptômes, de matériel | licence compatible avec une app distribuée ; auteur, URL et licence enregistrés ; attribution affichée **sur l'image même**, par la pastille CC cliquable de la fiche (il n'y a pas d'écran « Crédits ») ; **pas de NC ni de ND** |
 | **Générée** par ChatGPT / Codex à partir d'un prompt écrit par un agent | héros de fiche, illustrations pédagogiques, coups de pinceau, décors végétaux, tout ce que Commons n'a pas | prompt conservé dans le manifeste pour pouvoir régénérer ; style conforme à la [charte](prompts/visual-charter.md) |
 
 Jamais : image sous copyright sans licence, capture d'un site marchand, logo de marque (Plagron,
@@ -15,42 +24,72 @@ Root Riot…) autrement que par une photo libre ou une illustration générique 
 
 ## 2. Où et comment
 
-- Dossier : `assets/content/<collection>/<id>/<nom>.webp` — collections `varieties`, `guides`,
-  `doctor`, `setups`, `ui` (pinceaux, décors).
-- Format : **WebP**, qualité 80. Largeur : 1600 px pour un héros ou une image pédagogique, 800 px
-  pour une vignette, 400 px pour une icône ou un décor. Pas de texte incrusté dans l'image : le
-  texte est rendu par l'app, localisé, en grand.
+- Dossier réel (corrigé le 2026-09-23) : `apps/web/public/images/varieties/<id>/<nom>.webp`, servi
+  en `/images/varieties/…`. Les autres collections (`guides`, `doctor`, `setups`, `ui`) n'existent
+  pas encore ; elles suivront le même chemin, `apps/web/public/images/<collection>/`.
+- Format : **WebP**, qualité 80, côté le plus long ramené à 1 200 px par le script (§ 3.1). Pas de
+  texte incrusté dans l'image : le texte est rendu par l'app, localisé, en grand.
 - Nommage : minuscules, tirets, sens avant style : `hero`, `fruit`, `fruit-cut`, `flower`, `plant`,
   `step-1`, `symptom-lower-leaves`, `leaf-good`, `leaf-bad`.
 
 ## 3. Le manifeste
 
-Chaque image référencée par le contenu a une entrée dans `src/content/images.json` :
+**Réécrit le 2026-09-23** : le format décrit auparavant (objet indexé par chemin, clés `kind`,
+`generator`, `generatedAt`, `modified`) n'a jamais existé dans le code. Le format réel est celui du
+schéma `packages/content/schemas/images.ts`.
 
-```jsonc
-{
-  "varieties/carolina-reaper/hero.webp": {
-    "kind": "generated",
-    "prompt": "Photo réaliste premium d'un Carolina Reaper rouge vif sur pied, feuillage vert, lumière naturelle, fond flou, sans texte",
-    "generator": "chatgpt-image",
-    "generatedAt": "2026-10-02",
-    "alt": { "fr": "Un Carolina Reaper rouge vif sur la plante" }
-  },
-  "doctor/magnesium-deficiency/symptom-interveinal.webp": {
-    "kind": "licensed",
-    "author": "Jane Doe",
-    "url": "https://commons.wikimedia.org/wiki/File:…",
-    "license": "CC BY-SA 4.0",
-    "modified": true,
-    "alt": { "fr": "Feuille de piment jaune entre les nervures, nervures vertes" }
+Le manifeste est `packages/content/images.json`. C'est un **tableau d'objets**, un par image.
+Exemple copié du fichier :
+
+```json
+[
+  {
+    "path": "bishops-crown/hero.webp",
+    "alt": { "fr": "Fruit de Bishop's Crown sur le plant : une couronne à trois ailes plates, sur fond noir" },
+    "license": "CC-BY-SA-4.0",
+    "author": "Rouibi Dhia Eddine Nadjm",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bishop's_crown_fruit_on_plant.jpg",
+    "width": 1096,
+    "height": 1200
   }
-}
+]
 ```
 
-`npm run validate:content` vérifie : chaque image référencée par une fiche existe sur le disque
-**et** dans le manifeste ; chaque entrée `licensed` a `author`, `url`, `license` dans la liste
-autorisée ; chaque entrée `generated` a `prompt` ; chaque image a un `alt` en `fr`. Une image sur le
-disque sans entrée est une erreur (on ne garde pas d'images orphelines).
+| Clé | Obligatoire | Valeur |
+| --- | --- | --- |
+| `path` | oui | chemin relatif à `apps/web/public/images/varieties/` ; c'est la valeur écrite dans `images.hero`, `images.fruit`… d'une fiche. Unique dans le manifeste |
+| `alt` | oui | `{ fr, en? }` — ce qu'on voit, une phrase |
+| `license` | oui | **exactement** une de `CC0`, `CC-BY-4.0`, `CC-BY-SA-4.0`, `CC-BY-3.0`, `CC-BY-SA-3.0`, `public-domain`, `generated` (pas « CC BY-SA 4.0 » avec des espaces) |
+| `author` | oui | le nom affiché par la source, non vide : c'est ce que montre la pastille CC |
+| `sourceUrl` | oui sauf `generated` | l'URL de la page du fichier (pas celle du binaire) |
+| `prompt` | oui si `generated` | le prompt réellement utilisé |
+| `width`, `height` | oui | les dimensions du **WebP produit**, pas celles de l'original |
+
+`pnpm validate:content` (jamais `npm run`) vérifie : chaque image citée par une fiche a son entrée
+et son fichier sur le disque ; un `path` en double est refusé ; un `author` vide est refusé ; une
+licence hors liste est refusée ; une entrée `generated` sans `prompt` et une entrée libre sans
+`sourceUrl` sont refusées. Les dimensions sont comparées au fichier réel : un écart est un
+**avertissement** (on doit écrire l'entrée avant que le script télécharge l'image), à corriger avec
+les valeurs affichées par `pnpm --filter web images`.
+
+Une image du disque sans entrée de manifeste n'est pas détectée aujourd'hui ; le contrôle porte sur
+l'autre sens (une fiche qui cite une image sans entrée).
+
+### 3.1 La commande
+
+```powershell
+pnpm --filter web images          # télécharge et convertit ce qui manque
+pnpm --filter web images --force  # retélécharge tout
+```
+
+`apps/web/scripts/build-images.mjs` lit le manifeste, interroge l'**API de Wikimedia Commons**,
+vérifie que licence et auteur correspondent à l'entrée, télécharge l'original, réduit le côté le
+plus long à 1 200 px, convertit en WebP qualité 80 et écrit dans
+`apps/web/public/images/varieties/<path>`. Rien ne se dépose à la main.
+
+**Limite connue** : le script ne sait interroger que Commons. Une URL d'Unsplash ou de Pexels —
+pourtant autorisée au § 1 — part quand même vers l'API Commons et échoue. En pratique, on prend
+aujourd'hui des fichiers Commons.
 
 ## 4. Le pipeline Codex
 
@@ -62,11 +101,11 @@ Le cycle :
 
 1. Un agent (Claude Code, en écrivant une fiche) ajoute à `TODO-IMAGES.md` une entrée par image
    manquante : chemin cible, taille, prompt complet, référence de style, statut `todo`.
-2. Codex génère l'image, la place au chemin cible au bon format, ajoute l'entrée `generated` au
-   manifeste avec le prompt réellement utilisé, passe le statut à `done`, lance
-   `npm run validate:content`, commit.
-3. Le propriétaire regarde le rendu sur Expo Go ; s'il refuse, l'entrée repasse à `todo` avec un
-   commentaire, et le prompt est corrigé.
+2. Codex génère l'image, la place au chemin cible au bon format, ajoute au manifeste
+   `packages/content/images.json` une entrée `"license": "generated"` **avec son `prompt`**, passe
+   le statut à `done`, lance `pnpm validate:content` puis `pnpm --filter web build`, commit.
+3. Le rendu se regarde sur le site construit (`pnpm --filter web dev`, `http://localhost:4321/fr/`).
+   Une image qui ne convient pas repasse à `todo` avec le motif, et le prompt est corrigé.
 
 Un prompt d'image dit toujours : le sujet précis, « photo réaliste premium » ou « illustration
 simple et colorée » ou « pictogramme plein », la lumière et le fond, **« sans texte »**, et le format
@@ -75,7 +114,12 @@ simple et colorée » ou « pictogramme plein », la lumière et le fond, **« s
 ## 5. Les pictogrammes
 
 Les pictogrammes (cœur, piment, éclair, pousse, panier, soleil, fenêtre, ciseaux, lampe, pot,
-calendrier, flamme, goutte, coche, croix…) ne sont **pas** des images de contenu : ce sont des SVG
-du design system (`src/ui/icons`), pleins et colorés, rendus en code pour être nets à toute taille
-et recolorables par l'accent de la fiche. Ils sont dessinés ou générés une fois, puis versionnés
-comme du code.
+flamme, goutte, coche, croix…) ne sont **pas** des images de contenu : ils n'ont donc pas d'entrée
+au manifeste. État réel au 2026-09-23 : ce sont des **emoji rendus en CSS**, une règle
+`.icon[data-icon='<nom>']::before` par picto dans `apps/web/src/styles/global.css` ; le contenu ne
+porte que le **nom** du picto (`"icon": "flame"`), jamais le glyphe. Un nom hors de cette liste
+passe la validation et rend une puce vide : la liste est reprise dans
+[REDACTION.md](REDACTION.md) et dans `packages/content/__templates__/readme.md`.
+
+Cible (non réalisée) : des SVG pleins et colorés du design system, nets à toute taille et
+recolorables par l'accent de la fiche, dessinés ou générés une fois puis versionnés comme du code.

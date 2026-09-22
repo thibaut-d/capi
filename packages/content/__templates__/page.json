@@ -1,0 +1,19 @@
+{
+  "id": "<slug-de-la-page>",
+  "domain": "<01-bases>",
+  "title": { "fr": "<Titre de la page>" },
+  "level": 1,
+  "scope": "piment",
+  "status": "planned",
+  "summary": { "fr": "<Ce que la page dit, deux ou trois phrases.>" },
+  "body": [
+    { "kind": "text", "text": { "fr": "<Un paragraphe.>" } },
+    { "kind": "keyPoints", "items": [{ "fr": "<Point clé>" }, { "fr": "<Point clé>" }] },
+    { "kind": "infoRow", "items": [{ "fr": "<Information>" }, { "fr": "<Information>" }] },
+    { "kind": "stepFlow", "items": [{ "fr": "<Première étape>" }, { "fr": "<Deuxième étape>" }] },
+    { "kind": "doDont", "do": [{ "fr": "<Ce qu'il faut faire>" }], "dont": [{ "fr": "<Ce qu'il ne faut pas faire>" }] },
+    { "kind": "callout", "text": { "fr": "<L'avertissement à retenir.>" } }
+  ],
+  "related": [],
+  "tags": []
+}

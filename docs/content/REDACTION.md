@@ -1,0 +1,507 @@
+# Le mode d'emploi du rédacteur
+
+Tu ajoutes du contenu à Capi. Tu n'écris **aucun code**. Tout ce dont tu as besoin est ici : les
+chemins, les commandes, les valeurs autorisées, les messages d'erreur et leur correction.
+
+Lis ce document en entier une fois. Ensuite, reviens au paragraphe dont tu as besoin.
+
+---
+
+## 1. Ce que tu peux écrire
+
+Un fichier JSON par chose écrite. **Le nom du fichier sans `.json` est l'`id` du fichier.**
+
+| Ce que tu écris | Où (chemin exact) | Gabarit à copier | Où ça s'affiche |
+| --- | --- | --- | --- |
+| Une **fiche de variété** | `packages/content/varieties/<id>.json` | `packages/content/__templates__/variety.json` | `/fr/varietes/<id>/`, le catalogue, l'accueil |
+| Une **page de guide** | `packages/content/pages/<id>.json` | `packages/content/__templates__/page.json` | `/fr/guide/page/<id>/` |
+| Un **parcours** | `packages/content/paths/<id>.json` | `packages/content/__templates__/path.json` | `/fr/guide/` et `/fr/guide/<id>/` |
+| Un **terme de glossaire** | `packages/content/glossary/<id>.json` | `packages/content/__templates__/glossary.json` | `/fr/glossaire/#<id>` |
+| Un **modèle de setup** | `packages/content/setups/<id>.json` | `packages/content/__templates__/setup.json` | `/app/models.json`, écran « Partir d'un modèle » |
+| Une **entrée d'image** | une ligne du tableau `packages/content/images.json` | `packages/content/__templates__/readme.md`, dernier § | la figure et sa pastille CC |
+
+Le détail champ par champ est dans
+[`packages/content/__templates__/readme.md`](../../packages/content/__templates__/readme.md).
+Il n'est pas répété ici.
+
+Un exemple complet et vivant de chaque type est déjà dans le dépôt :
+`varieties/carolina-reaper.json` (fiche complète), `varieties/bishops-crown.json` (fiche courte,
+deux photos), `varieties/pepper-x.json` (fiche `infoOnly`),
+`pages/semer-une-graine-de-piment.json` (page publiée), `paths/commencer.json`,
+`glossary/scoville.json`, `setups/etagere-led-coco.json`.
+
+---
+
+## 2. La boucle de travail
+
+Ouvre un terminal PowerShell **à la racine du dépôt** (`C:\code\capsicum`). Dans l'ordre :
+
+```powershell
+git status --short            # 1. avant d'écrire
+pnpm validate:content         # 2. après avoir écrit
+pnpm --filter web images      # 3. seulement si tu as ajouté une image
+pnpm test                     # 4.
+pnpm --filter web build       # 5.
+pnpm --filter web dev         # 6. pour regarder, puis Ctrl+C
+```
+
+| # | Ce que la commande vérifie | Ce qu'un échec veut dire |
+| --- | --- | --- |
+| 1 | Qui d'autre travaille sur le dépôt en ce moment | Un fichier déjà modifié appartient à quelqu'un d'autre : ne le touche pas, ne le mets pas à l'index |
+| 2 | **La porte du contenu** : JSON bien formé, schéma, notes identiques aux référentiels, images attribuées, liens internes, niveau de marché recalculé | Lis le message : il dit le fichier, le champ, la valeur reçue, la valeur attendue et l'action. Corrige, relance. Voir § 6 |
+| 3 | Télécharge les images du manifeste et les convertit en WebP | Voir § 5 |
+| 4 | Les tests du dépôt passent toujours avec ton contenu | Ce n'est pas à toi de modifier un test. Si un test casse à cause de ton contenu, **arrête-toi et signale-le** |
+| 5 | Le site se construit ; chaque page se rend vraiment | Un `kind` de bloc inconnu, un champ hors schéma : le message nomme le fichier et la clé |
+| 6 | Ouvre `http://localhost:4321/fr/` : regarde ta page | Rien à corriger en console : tu regardes le rendu, tu juges la longueur des phrases |
+
+Relance `pnpm validate:content` **après** `pnpm --filter web images` : les dimensions du manifeste
+ne sont comparées au fichier qu'une fois le fichier présent.
+
+### Lire la sortie de `pnpm validate:content`
+
+Elle finit toujours par deux lignes : `couverture i18n : … textes, … sans anglais` puis
+`N erreur(s), M avertissement(s)`. **Zéro erreur est obligatoire. Des avertissements sont
+normaux** — lis-les, ils disent ce qui manquerait pour faire mieux.
+
+Trois choses à savoir avant de paniquer :
+
+1. **PowerShell décore la première ligne d'avertissement** d'un pavé rouge `NativeCommandError`
+   avec un chemin `pnpm.ps1`. Ce n'est pas une erreur : c'est PowerShell qui habille la sortie
+   d'erreur standard. Descends jusqu'à la ligne `N erreur(s), M avertissement(s)`.
+2. **Deux familles de messages, deux formes.** Les messages préfixés `erreur :` et
+   `avertissement :` viennent du validateur ; ils sont complets et donnent l'action. Un message
+   préfixé `Error:` avec une pile d'appels (`at loadDir …`) vient du **chargement** du fichier :
+   JSON mal formé, champ hors schéma, nom de fichier ≠ `id`. Lis la première ligne, ignore la pile.
+3. **Le chargement s'arrête au premier fichier cassé.** Si deux fichiers sont mal formés, tu ne
+   verras que le premier. Corrige, relance, recommence. Les messages `erreur :` du validateur, eux,
+   sortent tous d'un coup.
+
+---
+
+## 3. Une fiche de variété, pas à pas
+
+### 3.1 Trouve le bon identifiant
+
+L'`id` de la fiche est le **slug du dossier de sources** : `sources/guide/varietes/<slug>/`. C'est
+aussi la clé `name` de `docs/content/variety-ids.json` et le **`cultivarId`** des fichiers de notes.
+Les trois doivent coïncider. Si tu inventes un id, les six notes seront refusées.
+
+### 3.2 Lis les sources
+
+`sources/guide/varietes/<slug>/sources.md` : chaque entrée dit l'URL, les droits, et « ce qu'on y
+prend ». **Tu n'écris que ce qui y figure.** Aucune valeur ne s'invente — ni une hauteur, ni un
+nombre de jours, ni un SHU.
+
+### 3.3 Copie le gabarit
+
+```powershell
+Copy-Item packages\content\__templates__\variety.json packages\content\varieties\<slug>.json
+```
+
+Remplace tout ce qui est entre chevrons. Supprime les blocs facultatifs que tu n'as pas.
+
+### 3.4 Champs obligatoires, champs qu'on laisse vides sans honte
+
+**Obligatoires sur une fiche `kind: "variety"`** : `id`, `crop`, `name`, `highlights` (1 ou 2),
+`identity.origin`, `sources` (au moins une), `plant`, `fruit`, `taste`, `traits`, `market` (avec au
+moins un fournisseur et son `tier`), `chili`.
+
+**Qu'on laisse vides sans honte** : `images` (une fiche se publie sans photo), `subtitle`,
+`tagline`, `related`, `aliases`, `strengths`, `weaknesses`, `tips`, `closing`, `forms`, `evidence`,
+`lineage`, `identity.originPoint`, `identity.nameOrigin`, `identity.breeder`, tous les traits
+optionnels (`potMinL`, `droughtTolerance`, `frostTolerance`…), n'importe quelle note, et
+`chili.scovilleShu` lui-même. **Un champ absent vaut mieux qu'un champ inventé.**
+
+Attention aux bornes : `highlights` = 1 ou 2 · `strengths` et `weaknesses` = 0, ou 3 à 5 · `tips` =
+3 à 5 quand la section existe · `related` = 0, ou 2 à 4.
+
+### 3.5 Les six notes se recopient, elles ne se rédigent pas
+
+Six axes sont notés par des scripts : **goût, précocité, facilité, productivité, petit pot, taillé
+court**. Leur source est un fichier par axe :
+
+| Axe (clé sur la fiche) | Fichier |
+| --- | --- |
+| `taste` | `packages/content/refs/scores/taste.json` |
+| `earliness` | `packages/content/refs/scores/earliness.json` |
+| `ease` | `packages/content/refs/scores/ease.json` |
+| `productivity` | `packages/content/refs/scores/productivity.json` |
+| `smallContainer` | `packages/content/refs/scores/small-container.json` |
+| `pruning` | `packages/content/refs/scores/pruning.json` |
+
+Dans chaque fichier, cherche la ligne dont `cultivarId` vaut l'`id` de ta fiche. Elle contient
+beaucoup de clés (`signals`, `observations`, `descriptors`, `missing`, `independentPublishers`…) :
+**tu n'en reprends que six** — `score`, `label`, `why`, `grade`, `caveat` et `estimated`. Recopie-les
+**au caractère près** — guillemets français « », `≈`, `−` (le vrai signe moins), `~`, apostrophes
+courbes comprises. Les textes deviennent des objets `{ "fr": "…" }` ; `score`, `grade` et
+`estimated` restent tels quels ; un `caveat` à `null` reste `null`.
+
+```json
+"taste": {
+  "score": 3,
+  "label": { "fr": "Bon" },
+  "why": { "fr": "3 — Bon · cultivateur (Hot-Pain.de (forum)) · semencier (Fatalii Seeds)" },
+  "grade": "C",
+  "caveat": { "fr": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation" },
+  "estimated": false
+}
+```
+
+Pas de ligne pour ta variété dans un fichier ? **Ne mets pas le bloc.** L'axe ne la note pas.
+
+Ne confonds pas deux champs qui portent le même nom : `scores.<axe>.estimated` est un booléen
+recopié du fichier de notes ; `estimated` **à la racine de la fiche** est une liste de chemins de
+`traits` (`["lightNeed", "potMinL"]`) que tu écris toi-même.
+
+### 3.6 La force (`scores.heat`) est la seule note que tu écris
+
+Elle n'a pas de fichier de notes : c'est la **tranche de SHU** de `chili.scovilleShu`, lue sur la
+**borne basse** dans la table `heatScale` de `packages/content/crops/chili.json` :
+
+| SHU ≥ | `score` | `label` |
+| --- | --- | --- |
+| 0 | 1 | Doux |
+| 1 000 | 1.5 | À peine piquant |
+| 2 500 | 2 | Piquant léger |
+| 10 000 | 2.5 | Piquant |
+| 30 000 | 3 | Fort |
+| 60 000 | 3.5 | Très fort |
+| 100 000 | 4 | Brûlant |
+| 350 000 | 4.5 | Extrême |
+| 1 000 000 | 5 | Superhot |
+
+Exemple : `"scovilleShu": { "range": [5000, 30000] }` → borne basse 5 000 → `score: 2`,
+`label: "Piquant léger"`.
+
+`why` et `caveat` de la force sont **écrits par toi**, avec les chiffres et leur source. Règle
+ferme : si `chili.scovilleShu.basis` vaut `"vendor"` (un chiffre de vendeur, pas une mesure), le
+`grade` de la force ne peut être que `"D"`.
+
+Pas de SHU sourcé ? Écris la fiche **sans** `chili.scovilleShu` et **sans** `scores.heat`. C'est
+permis ; le validateur ne dit rien.
+
+### 3.7 Les semenciers
+
+`market.suppliers[].id` doit exister dans `packages/content/refs/suppliers.json` (champ
+`suppliers[].id`). La liste pratique par variété est dans
+`docs/content/seed-catalogues-lineages.json` : cherche l'entrée dont `id` vaut ton slug, puis
+recopie ses `items` (un par fournisseur : `supplier`, `url`).
+
+`role` **n'est pas dans la liste de lignées** : prends le `type` du semencier dans
+`refs/suppliers.json` (`producer` ou `reseller`) et écris-le tel quel. `breeder` est réservé à
+l'obtenteur de la variété. Un même semencier vendant deux URL (deux formes, deux espèces
+annoncées) ne prend **qu'une** entrée.
+
+Deux pièges réels :
+
+1. **Certaines clés de `seed-catalogues-lineages.json` n'existent pas dans `refs/suppliers.json`**
+   (aujourd'hui : `diavolo`, qui s'appelle `diavolopiccante` dans le référentiel). Le validateur
+   refuse la fiche. **Écarte le fournisseur** et signale l'écart dans ton rapport — ne renomme
+   jamais un référentiel.
+2. `seen` est la date où l'URL a été lue, au format `AAAA-MM-JJ`. Prends la date `updated` de
+   `docs/content/seed-catalogues-lineages.json` si tu n'as pas mieux.
+
+### 3.8 Ce que le validateur calcule tout seul
+
+`market.tier` (`common` / `specialty` / `rare`). **Ne le devine pas.** Écris `"specialty"`, lance
+`pnpm validate:content` : s'il se trompe, le message te donne la bonne valeur, que tu recopies.
+
+```
+erreur : variété bishops-crown : market.tier « specialty » alors que les fournisseurs donnent « common » — le niveau se calcule, ne l'écris pas au jugé
+```
+
+### 3.9 `sources` : ce que tu mets dans `supports`
+
+Chaque source porte `supports`, la liste des **champs de la fiche** qu'elle soutient. Ce n'est pas
+décoratif : la fiche affiche chaque source **à côté du bloc qu'elle soutient**, selon le préfixe.
+
+| Préfixe dans `supports` | La source apparaît sous |
+| --- | --- |
+| `identity`, `aliases`, `market`, `chili`, `forms`, `lineage` | les détails du bloc « Identité » |
+| `scores`, `chili.scovilleShu` | les détails « Pourquoi ces notes » |
+| `traits`, `evidence` | les détails de « Culture » |
+| n'importe quoi d'autre (`images`, `plant`, `fruit`, `taste`, `highlights`…) | rien de particulier |
+
+**Toutes** les sources apparaissent de toute façon dans la liste « Sources » de fin de fiche. Un
+préfixe suffit (`"market"` couvre `market.suppliers`), et une source peut en porter plusieurs.
+
+```json
+{ "title": "Bishop's crown (Wikipédia, anglais)", "url": "https://en.wikipedia.org/wiki/Bishop%27s_crown",
+  "supports": ["identity", "plant", "fruit", "traits.maturationDays", "chili.scovilleShu", "scores.heat"] }
+```
+
+---
+
+## 4. Une page de guide, pas à pas
+
+### 4.1 Trouve la page
+
+Les pages du guide sont planifiées : un dossier par page dans `sources/guide/<domaine>/<page>/`,
+avec son `readme.md` (ce que la page doit dire) et son `sources.md` (ce sur quoi s'appuyer). Écris
+la page **à l'id du dossier**, dans le domaine du dossier.
+
+**Regarde d'abord dans `packages/content/pages/` : le fichier existe peut-être déjà**, en
+`status: "planned"`, avec son `title` et son `summary` déjà écrits. C'est le cas le plus fréquent.
+Alors tu n'en crées pas un nouveau : tu **ajoutes `body`** et tu passes `status` à `"published"`.
+Le `summary` s'affiche déjà sous le titre — ne le répète pas dans le corps.
+
+Une page n'a **pas** de champ `sources`. Les sources restent dans
+`sources/guide/<domaine>/<page>/sources.md` : ajoute-les-y si tu en ouvres de nouvelles.
+
+### 4.2 Les six blocs de corps
+
+`body` est une liste. Chaque bloc a un `kind` et **ce que ce `kind` réclame, rien d'autre** : une
+clé en trop est refusée.
+
+**`text`** — un paragraphe dans une carte.
+
+```json
+{ "kind": "text", "text": { "fr": "Une graine de piment germe lentement : compte huit jours à 25-30 °C, vingt-cinq jours à 15 °C." } }
+```
+
+**`callout`** — un encadré à fond teinté avec un picto 🌶️ : ce qu'on ne veut pas laisser passer.
+
+```json
+{ "kind": "callout", "text": { "fr": "La température qui compte est celle du substrat, pas celle de la pièce." } }
+```
+
+**`keyPoints`** — une liste à coches ✓ dans une carte. 1 à 5 lignes courtes.
+
+```json
+{ "kind": "keyPoints", "items": [{ "fr": "Un terreau fin, humide, jamais détrempé" }, { "fr": "Une graine par godet" }] }
+```
+
+**`infoRow`** — une liste à flèches → dans une carte. Pour des informations, pas pour des règles.
+
+```json
+{ "kind": "infoRow", "items": [{ "fr": "25 à 30 °C : huit jours" }, { "fr": "15 °C : vingt-cinq jours" }] }
+```
+
+**`stepFlow`** — des étapes **numérotées** (1, 2, 3…), dans l'ordre.
+
+```json
+{ "kind": "stepFlow", "items": [{ "fr": "Humidifie le terreau." }, { "fr": "Pose la graine à plat." }, { "fr": "Recouvre de 0,5 à 1 cm." }] }
+```
+
+**`doDont`** — deux panneaux de couleur opposée : `do` en vert « À faire » ✓, `dont` en rouge
+« À éviter » ✗. Au moins l'un des deux est rempli ; les deux peuvent l'être.
+
+```json
+{
+  "kind": "doDont",
+  "do": [{ "fr": "Brumise en pluie fine." }],
+  "dont": [{ "fr": "N'arrose pas à l'arrosoir : le jet déplace la graine." }]
+}
+```
+
+Un interdit va toujours dans `dont`. Jamais dans `do`, jamais dans `keyPoints`.
+
+### 4.3 `status` : planned, draft, published
+
+| Valeur | Ce qui s'affiche |
+| --- | --- |
+| `planned` (défaut) | le titre et le résumé, avec un badge « Bientôt ». Le corps n'est **pas** rendu. Hors recherche, hors moteurs, hors plan du site |
+| `draft` | exactement comme `planned` : un brouillon ne se lit pas |
+| `published` | le corps complet, indexé, au plan du site, cité par son parcours |
+
+Passe à `published` **seulement** quand le corps est écrit. Une page `published` sans corps est une
+erreur.
+
+### 4.4 Rattacher la page à un parcours
+
+Ouvre le parcours (`packages/content/paths/<id>.json`) et ajoute l'id de ta page dans `pages`, à sa
+place dans l'ordre de lecture. La page gagne alors « Revenir au parcours », « ‹ Précédent » et
+« Suivant › ».
+
+Une page publiée **hors** parcours reste atteignable : `/fr/guide/` la liste sous « Pages hors
+parcours ». Ce n'est pas une faute, c'est juste moins bien.
+
+Ne mets pas la même page dans deux parcours : elle n'aurait qu'un seul précédent / suivant (le
+validateur t'avertit).
+
+### 4.5 Les liens internes autorisés
+
+Écris un lien dans un texte sous la forme d'un chemin, jamais d'une URL complète. Seules ces formes
+existent :
+
+```
+/fr/                      /en/
+/fr/varietes              /fr/varietes/<id d'une fiche>
+/fr/guide                 /fr/guide/<id d'un parcours>
+/fr/guide/page/<id d'une page>
+/fr/glossaire             /fr/recherche
+```
+
+Le validateur vérifie que la cible existe. Un lien cassé est une **erreur**.
+
+Pour envoyer vers une autre page, une fiche ou un terme, préfère `related` : il rend un bloc
+« À lire aussi » avec le bon picto et le bon libellé.
+
+```json
+"related": ["semer-une-graine-de-piment", "carolina-reaper", "scoville"]
+```
+
+---
+
+## 5. Les images
+
+### 5.1 Le manifeste
+
+`packages/content/images.json` est **un tableau d'objets**. Une image = une entrée, avec son
+attribution. Format réel, à copier :
+
+```json
+{
+  "path": "bishops-crown/hero.webp",
+  "alt": { "fr": "Fruit de Bishop's Crown sur le plant, trois ailes plates, fond noir" },
+  "license": "CC-BY-SA-4.0",
+  "author": "Rouibi Dhia Eddine Nadjm",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bishop's_crown_fruit_on_plant.jpg",
+  "width": 1096,
+  "height": 1200
+}
+```
+
+- `path` : `<slug de la fiche>/<nom>.webp`. C'est exactement la valeur que tu mets dans
+  `images.hero`, `images.fruit`… de la fiche. Le nom de fichier est libre ; la convention du dépôt
+  reprend l'emplacement en minuscules-tirets : `hero.webp`, `plant.webp`, `fruit.webp`,
+  `fruit-cut.webp`, `flower.webp`, `pot-scale.webp`, `seedling.webp`.
+- `alt` : `fr` obligatoire, `en` facultatif — et **rien d'autre** (pas de `de`, `es`, `it` ici).
+- `license` : une de `CC0`, `CC-BY-4.0`, `CC-BY-SA-4.0`, `CC-BY-3.0`, `CC-BY-SA-3.0`,
+  `public-domain`, `generated`. **Jamais NC, jamais ND, jamais « tous droits réservés ».**
+- `author` : exactement le nom affiché par la source. La pastille CC l'affiche.
+- `sourceUrl` : obligatoire sauf pour `generated`, qui porte un `prompt` à la place.
+- `width` / `height` : les dimensions du **WebP produit**, pas celles de l'original.
+
+### 5.2 Où trouver une image, et la commande
+
+**En pratique, seul Wikimedia Commons fonctionne.** La commande interroge l'API de Commons pour
+vérifier licence et auteur : une URL d'Unsplash ou de Pexels échoue, même si sa licence est bonne.
+Le `sources.md` de la variété liste souvent les fichiers Commons déjà repérés, avec leur licence.
+
+```powershell
+pnpm --filter web images          # télécharge ce qui manque
+pnpm --filter web images --force  # retélécharge tout
+```
+
+Elle télécharge l'original, vérifie que la licence et l'auteur de Commons correspondent au
+manifeste, réduit le côté le plus long à 1 200 px, convertit en WebP qualité 80 et écrit dans
+`apps/web/public/images/varieties/<chemin du manifeste>`. **Tu ne déposes aucun fichier à la
+main.**
+
+Elle affiche les dimensions produites :
+
+```
+↓ https://commons.wikimedia.org/wiki/File:Bishop's_crown_fruit_on_plant.jpg — Rouibi Dhia Eddine Nadjm · CC-BY-SA-4.0
+✓ bishops-crown/hero.webp 1096×1200 54 Ko
+```
+
+Tu dois écrire `width` et `height` **avant** de lancer la commande, donc tu ne peux pas les
+connaître : mets `1200` et `1200`, lance la commande, **recopie les vraies dimensions** affichées,
+relance `pnpm validate:content`. Un manifeste faux n'est qu'un avertissement, mais il fait sauter
+la page au chargement : corrige-le.
+
+### 5.3 Quand tu n'as aucune image
+
+**C'est permis.** Une fiche se publie sans photo : le héros retombe sur un aplat de couleur, la
+carte du catalogue sur une vignette vide. Tu laisses `images` absent, ou chaque emplacement à
+`null`. Le validateur émet cinq avertissements « pas de photo « hero » — la fiche est publiable,
+mais pauvre » : c'est normal, tu n'as rien à faire.
+
+Une même photo peut occuper deux emplacements. La fiche ne l'affichera **qu'une fois** (le
+validateur t'avertit). Autant n'en déclarer qu'un.
+
+---
+
+## 6. Les règles qui font échouer
+
+### 6.1 Erreurs — `pnpm validate:content` sort en échec, rien n'est publiable
+
+| Message (extrait) | Ce que tu fais |
+| --- | --- |
+| `pages/x.json : JSON mal formé — …` | Une virgule en trop, un guillemet manquant. Le message donne la position |
+| `varieties/x.json : sources — Invalid input: expected array, received undefined` | Un champ obligatoire manque. Le début du message dit lequel |
+| `varieties/x.json : le nom de fichier « x » diffère de l'id « y »` | Renomme le fichier, ou corrige `id` |
+| `… — identifiant en kebab-case` | Minuscules, chiffres et tirets seulement : `bishops-crown`, jamais `Bishops_Crown` |
+| `… — texte vide : un texte qui ne rend rien ne se publie pas` | Un `{ "fr": "" }` : remplis-le ou supprime le champ |
+| `… — Unrecognized key(s) in object: "items"` | Une clé qui n'appartient pas à ce `kind` de bloc (un `callout` veut `text`, pas `items`) |
+| `variété V : image hero X sans entrée de manifeste — ajoute { … } à packages/content/images.json` | Copie l'objet donné dans le message, remplis-le |
+| `variété V : image X sans fichier — lance « pnpm --filter web images »` | Lance la commande |
+| `images.json : entrée 3 (chemin) — license : Invalid option: expected one of "CC0"|…` | Licence hors liste : § 5.1 |
+| `images.json : X sans auteur` | La pastille CC affiche l'auteur, elle ne peut pas être vide |
+| `images.json : chemin X en double` | Une image, une entrée |
+| `variété V : scores.taste : aucune ligne « V » dans refs/scores/taste.json — vérifie d'abord que l'id de la fiche est bien le cultivarId…` | **Ton `id` est faux**, neuf fois sur dix. Corrige-le. S'il est juste, retire le bloc de note |
+| `variété V : scores.taste diffère de refs/scores/taste.json : caveat « … » ≠ « … » — recopie la ligne au caractère près` | Recopie-colle depuis le fichier de notes. Ne retape jamais à la main |
+| `variété V : scores.taste : refs/scores/taste.json ne note pas V (« non noté ») — retire le bloc scores.taste` | Supprime le bloc |
+| `variété V : scores.heat « 3 Fort » alors que 5000 SHU donne « 2 Piquant léger »` | Reprends la table du § 3.6 |
+| `variété V : scores.heat grade A alors que chili.scovilleShu.basis vaut « vendor »` | Mets `"grade": "D"` |
+| `variété V : scores.heat sans chili.scovilleShu` | La force est une tranche de SHU : ajoute les SHU, ou retire la note |
+| `variété V : scores.X — libellé « … » hors de la liste fermée de l'axe (…)` | Le libellé doit être celui du fichier de notes, ornements `~` ou « (annoncé) » compris |
+| `variété V : fournisseur X absent de refs/suppliers.json` | § 3.7, piège n° 1 |
+| `variété V : market.tier « … » alors que les fournisseurs donnent « … »` | Recopie la valeur donnée |
+| `variété V : highlights = 1 ou 2 (3)` | Coupe |
+| `variété V : strengths = 3 à 5 quand la section existe (2)` | Complète ou supprime la section |
+| `variété V : related : 2 à 4 ids, ou aucun` | Zéro, ou au moins deux |
+| `variété V : une fiche variety porte market` | Un des cinq blocs obligatoires manque : `plant`, `fruit`, `taste`, `traits`, `market` |
+| `variété V : une fiche variety publiée cite au moins un fournisseur daté` | `market.suppliers` ne peut pas être vide |
+| `variété V : fiche infoOnly avec des notes` (ou des conseils, ou des fournisseurs) | Une fiche `infoOnly` ne dit que ce qu'on sait : retire |
+| `lignée F : 2 fiche(s) « parent » (il en faut exactement une)` | Une seule fiche `role: "parent"` par `lineage.family` |
+| `parcours P : page X introuvable — attendu le nom d'un fichier de packages/content/pages/` | Écris la page d'abord, ou corrige l'id |
+| `page P : publiée avec un corps vide` | Écris le corps, ou repasse `status` à `"planned"` |
+| `page P : body.2 de type « doDont » ne rend rien` | Un bloc vide : remplis-le ou supprime-le |
+| `page P : related X introuvable — attendu l'id d'une page de guide, d'une fiche de variété ou d'un terme de glossaire` | Corrige l'id |
+| `… : lien interne cassé « /fr/guide/page/xxx » dans closing` | § 4.5 |
+
+### 6.2 Avertissements — ça passe, tu les lis quand même
+
+| Message (extrait) | Ce que ça veut dire |
+| --- | --- |
+| `variété V : pas de photo « hero » — la fiche est publiable, mais pauvre` | Normal quand tu n'as pas d'image (§ 5.3) |
+| `variété V : emplacements hero, fruit — même fichier source (…)` | La fiche ne l'affichera qu'une fois |
+| `images.json : X déclare 1200 × 1200 alors que le fichier fait 1096 × 1200` | Recopie les vraies dimensions (§ 5.2) |
+| `variété V : scores.taste manque alors que refs/scores/taste.json le donne (3 « Bon »)` | Tu as oublié une note qui existe : ajoute-la |
+| `variété V : scores.heat manque alors que 5000 SHU donne « 2 Piquant léger »` | Tu peux ajouter la note de force |
+| `variété V : related X sans fiche` | La fiche citée n'existe pas encore : accepté, elle s'affiche grisée |
+| `variété V : aucune source commerciale ouverte (aucun semencier comptable)` | **Ne publie pas la fiche telle quelle** |
+| `variété V : selectedAt.breederId X absent de refs/breeders-geography.json` | Retire le `breederId` ou corrige-le |
+| `… : « février » dans closing — le contenu ne nomme jamais un mois` | § 7 : dis l'étape ou la température |
+| `… : title sans anglais — la page anglaise servira le français` | Normal tant que tu n'écris qu'en français |
+| `parcours P : la page X appartient déjà au parcours Q` | Retire-la de l'un des deux |
+
+---
+
+## 7. Les règles d'écriture
+
+1. **Jamais un nom de mois.** « En février » n'a pas le même sens à Lille et à Séville. Dis
+   l'étape (« huit semaines avant la plantation »), la température (« quand le sol tient 15 °C ») ou
+   la durée (« trois semaines après la levée »).
+2. **Jamais « adapté à 30 cm », « adapté à l'Auvergne ».** Tu écris le trait universel (la hauteur,
+   la tolérance à la taille) ; le moteur juge pour chaque lecteur.
+3. **`fr` est obligatoire. `en` si tu peux.** Les autres langues (`de`, `es`, `it`) sont acceptées.
+   Sans anglais, la page anglaise sert le français — c'est un avertissement, pas une faute.
+4. **Jamais un chiffre inventé.** Une hauteur, un SHU, un nombre de jours viennent d'une source
+   ouverte et lue, citée dans `sources` (fiche) ou dans le `sources.md` du dossier (page). Un
+   chiffre de vendeur reste un chiffre de vendeur : `basis: "vendor"`, grade `D`.
+5. **Textes courts.** PICTO + MOT-CLÉ + VALEUR. Un point fort tient en quatre mots
+   (« Ailes sucrées, goût de pomme »). Une étape tient en une phrase.
+6. **Jamais deux fois la même information.** Si le fruit fait 4 cm dans `fruit.sizeCm`, ne le
+   réécris ni dans `highlights`, ni dans `strengths`, ni dans `closing`.
+7. **Deux lecteurs à la fois** : un enfant dyslexique de neuf ans et un adulte expert. Phrases
+   courtes, jamais infantilisantes, détail en `related` et dans les notes.
+8. Identifiants, clés et énumérations ne se traduisent jamais.
+
+---
+
+## 8. Ce que tu ne touches pas
+
+- `packages/content/schemas/**` — les schémas.
+- `packages/content/refs/**` — les référentiels **générés** (notes, semenciers, obtenteurs,
+  climats). `pnpm build:refs` échoue si tu les modifies à la main.
+- `packages/content/crops/**` — la définition de la culture (axes, paliers de force, règles).
+- `tools/**`, `apps/web/**`, `packages/domain/**`, `packages/tokens/**` — le code et les tests.
+- `docs/content/*.json` — produits par les scripts (`*-scores.json`, `*-evidence.json`,
+  `seed-catalogues*.json`, `variety-ids.json`). Tu les **lis**, tu ne les corriges pas.
+- Les fichiers que `git status --short` montrait déjà modifiés avant toi.
+
+Si une porte te demande de modifier un de ces fichiers pour passer : **arrête-toi et signale-le.**
+C'est un défaut du dépôt, pas une tâche de rédaction.

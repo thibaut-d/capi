@@ -1,0 +1,129 @@
+{
+  "id": "bishops-crown",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "level": 1,
+
+  "name": { "fr": "Bishop's Crown" },
+  "subtitle": { "fr": "Le piment en couronne d'évêque" },
+  "tagline": { "fr": "Des ailes douces, un cœur qui pique." },
+
+  "images": {
+    "hero": "bishops-crown/hero.webp",
+    "plant": null,
+    "fruit": "bishops-crown/fruit.webp",
+    "fruitCut": null,
+    "flower": null,
+    "potScale": null,
+    "seedling": null
+  },
+
+  "highlights": [{ "icon": "shape", "text": { "fr": "Fruit en couronne à trois ailes" }, "value": "30 – 50 par plant" }],
+  "aliases": ["Bishop's Hat", "Christmas Bell", "Bonnet d'évêque", "Glockenchili", "Pimiento campanilla", "Pimenta cambuci"],
+  "related": [],
+
+  "scores": {
+    "taste": { "score": 3, "label": { "fr": "Bon" }, "why": { "fr": "3 — Bon · cultivateur (Hot-Pain.de (forum)) · semencier (Fatalii Seeds)" }, "grade": "C", "caveat": { "fr": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation" }, "estimated": false },
+    "heat": { "score": 2, "label": { "fr": "Piquant léger" }, "why": { "fr": "5 000 – 30 000 SHU annoncés (Wikipédia, Tummelsta Chili)" }, "grade": "D", "caveat": { "fr": "chiffres de vendeurs, jamais mesurés ; le piquant varie d'un fruit à l'autre" }, "estimated": false },
+    "earliness": { "score": 3, "label": { "fr": "Mi-saison" }, "why": { "fr": "3 — Mi-saison · ≈ 95 j plantation → mûr (médiane de 1 chiffre)" }, "grade": "C", "caveat": { "fr": "une seule source indépendante (Wikipédia) ; base non dite" }, "estimated": false },
+    "ease": { "score": 4, "label": { "fr": "Facile ~" }, "why": { "fr": "4~ — Facile · espèce baccatum (4)" }, "grade": "D", "caveat": { "fr": "note d'espèce (~), « facile » annoncé par le vendeur" }, "estimated": false },
+    "productivity": { "score": 5, "label": { "fr": "Très productif" }, "why": { "fr": "5 — Très productif · ≈ 40 fruits par plant (Wikipédia), fruits medium" }, "grade": "B", "caveat": null, "estimated": false },
+    "smallContainer": { "score": 2, "label": { "fr": "Gros pot ~" }, "why": { "fr": "2~ — Gros pot · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété" }, "estimated": false },
+    "pruning": { "score": 2, "label": { "fr": "Difficile à tenir bas ~" }, "why": { "fr": "2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété" }, "estimated": false }
+  },
+
+  "plant": {
+    "heightCm": { "range": [80, 120] },
+    "habit": { "text": { "fr": "Buisson ouvert" }, "tag": "spreading" }
+  },
+
+  "fruit": {
+    "color": { "text": { "fr": "Vert pâle → rouge" }, "tags": ["red"], "sequence": ["green", "red"] },
+    "sizeCm": { "text": { "fr": "4 – 7 cm" }, "range": [4, 7] },
+    "shape": { "text": { "fr": "Couronne à trois ailes plates" }, "tags": ["bell"] }
+  },
+
+  "taste": {
+    "aromas": { "text": { "fr": "Pomme • sucré • fruité" }, "tags": ["apple", "sweet", "fruity"] },
+    "sensation": { "text": { "fr": "Ailes douces, cœur qui pique" } },
+    "uses": { "text": { "fr": "Cru, pickles, poudre" }, "tags": ["fresh", "pickles", "powder"] }
+  },
+
+  "traits": {
+    "lightNeed": { "level": "high" },
+    "coldTolerance": { "level": "low" },
+    "heatTolerance": { "level": "medium" },
+    "shortSeason": { "level": "medium", "why": { "fr": "Quatre-vingt-dix à cent jours après la levée (Wikipédia)" } },
+    "maturationDays": { "range": [90, 100], "from": "sowing" },
+    "pruningTolerance": { "level": "low" },
+    "perennial": { "value": true }
+  },
+  "estimated": ["lightNeed", "coldTolerance", "heatTolerance", "pruningTolerance", "perennial"],
+
+  "strengths": [
+    { "icon": "basket", "text": { "fr": "Trente à cinquante fruits par plant" } },
+    { "icon": "taste", "text": { "fr": "Ailes sucrées, goût de pomme" } },
+    { "icon": "shape", "text": { "fr": "Forme décorative unique" } }
+  ],
+  "weaknesses": [
+    { "icon": "flame", "text": { "fr": "Piquant variable d'un fruit à l'autre" } },
+    { "icon": "leaf", "text": { "fr": "Chair très fine" } },
+    { "icon": "magnifier", "text": { "fr": "Peu de sources indépendantes" } }
+  ],
+
+  "identity": {
+    "origin": { "fr": "Amérique du Sud, probablement le Brésil" }
+  },
+  "closing": { "fr": "Un piment qu'on croque par les ailes." },
+
+  "market": {
+    "stability": "unknown",
+    "proprietary": false,
+    "suppliers": [
+      { "id": "fatalii", "role": "producer", "url": "https://fataliiseeds.net/product/bishops-hat/", "seen": "2026-09-22" },
+      { "id": "tummelsta", "role": "producer", "url": "https://tummelstachili.com/capsicum-baccatum/bishops-crown/", "seen": "2026-09-22" },
+      { "id": "coqhot", "role": "producer", "url": "https://www.coqhot.com/shop/bishops-crown/", "seen": "2026-09-22" },
+      { "id": "chilibaron", "role": "producer", "url": "https://chilibaron.ch/produkt/bishops-crown-chilisamen-2/", "seen": "2026-09-22" },
+      { "id": "chililovers", "role": "producer", "url": "https://chililovers.nu/produkt/bishops-crown-2/", "seen": "2026-09-22" },
+      { "id": "svenskafron", "role": "producer", "url": "https://xn--svenskafrn-mcb.se/produkt/bishops-crown/", "seen": "2026-09-22" },
+      { "id": "reddragon", "role": "producer", "url": "https://www.reddragonseeds.co.uk/shop/bishops-crown-chilli-seeds/", "seen": "2026-09-22" },
+      { "id": "victoriana", "role": "producer", "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Christmas-Bell/", "seen": "2026-09-22" },
+      { "id": "ruhlemanns", "role": "producer", "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/glockenchili-saatgut", "seen": "2026-09-22" },
+      { "id": "laboiteagraines", "role": "producer", "url": "https://www.laboiteagraines.com/boutique/legumes/piments/piment-de-bonnet-deveque-bio/", "seen": "2026-09-22" },
+      { "id": "millevarietes", "role": "producer", "url": "https://www.millevarietesanciennes.org/produit/piment-bonnet-deveque-ou-rocotillo/", "seen": "2026-09-22" },
+      { "id": "grainelibre", "role": "producer", "url": "https://www.graine-libre.com/piment-bonnet-deveque/", "seen": "2026-09-22" },
+      { "id": "bjarnes", "role": "reseller", "url": "https://www.barney.dk/products/bishops-crown", "seen": "2026-09-22" },
+      { "id": "boutiquevegetale", "role": "reseller", "url": "https://www.boutique-vegetale.com/p/piment-bishops-crown-capsicum-baccatum", "seen": "2026-09-22" },
+      { "id": "alsagarden", "role": "reseller", "url": "https://www.alsagarden.com/boutique/piment-bonnet-deveque-bishop-crown-graines/", "seen": "2026-09-22" },
+      { "id": "grainesdefolie", "role": "reseller", "url": "https://grainesdefolie.com/piments/3667-4640-piment-bonnet-d-eveque-bio.html", "seen": "2026-09-22" },
+      { "id": "engrainetoi", "role": "reseller", "url": "https://www.engrainetoi.com/piment/1097-1937-graine-piment-bonnet-d-eveque-ou-bishop-crown-piment-fort-capsicum-baccatum-seeds.html", "seen": "2026-09-22" },
+      { "id": "baumaux", "role": "reseller", "url": "https://www.graines-baumaux.fr/284004-piment-bishop-s-crown-c-baccatum.html", "seen": "2026-09-22" }
+    ],
+    "tier": "common"
+  },
+
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [5000, 30000],
+      "basis": "vendor",
+      "vendorRanges": [
+        { "supplierId": "tummelsta", "range": [5000, 30000] },
+        { "supplierId": "victoriana", "range": [5000, 15000] },
+        { "supplierId": "chililovers", "range": [5000, 15000] }
+      ]
+    },
+    "bellPepper": false
+  },
+
+  "sources": [
+    { "title": "Bishop's crown (Wikipédia, anglais)", "url": "https://en.wikipedia.org/wiki/Bishop%27s_crown", "supports": ["identity", "plant", "fruit", "traits.maturationDays", "chili.scovilleShu", "scores.heat", "highlights", "aliases"] },
+    { "title": "Bishop's Hat (Fatalii Seeds)", "url": "https://fataliiseeds.net/product/bishops-hat/", "supports": ["taste", "fruit.sizeCm", "plant.habit", "market.suppliers"] },
+    { "title": "Bishops Crown (Tummelsta Chili)", "url": "https://tummelstachili.com/capsicum-baccatum/bishops-crown/", "supports": ["chili.scovilleShu", "market.suppliers"] },
+    { "title": "Christmas Bell Chilli Pepper Seed (Victoriana Nursery Gardens)", "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Christmas-Bell/", "supports": ["chili.scovilleShu", "aliases", "market.suppliers"] },
+    { "title": "Bishop's Crown (Hot-Pain.de, forum allemand)", "url": "https://chiliforum.hot-pain.de/threads/bishop-s-crown.29800/", "supports": ["scores.taste", "taste.aromas"] },
+    { "title": "File:Bishop's crown fruit on plant.jpg (Wikimedia Commons)", "url": "https://commons.wikimedia.org/wiki/File:Bishop%27s_crown_fruit_on_plant.jpg", "supports": ["images"] },
+    { "title": "File:Pimiento campanilla.jpg (Wikimedia Commons)", "url": "https://commons.wikimedia.org/wiki/File:Pimiento_campanilla.jpg", "supports": ["images", "aliases"] }
+  ]
+}

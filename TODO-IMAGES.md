@@ -7,10 +7,12 @@ Liste des images à générer ou à trouver. Le pipeline, les formats et le mani
 [docs/content/prompts/visual-charter.md](docs/content/prompts/visual-charter.md) ; les fiches de
 référence dans [docs/design/reference/](docs/design/reference/).
 
-Règles : une entrée par image ; le prompt est complet et se suffit ; **jamais de texte dans
-l'image** ; format WebP au chemin indiqué ; ajouter l'entrée au manifeste `src/content/images.json`
-avec le prompt réellement utilisé ; `npm run validate:content` doit passer ; statut `todo` → `done`
-(ou `rejected` avec le commentaire du propriétaire, puis nouveau prompt).
+Règles (chemins et commandes corrigés le 2026-09-23) : une entrée par image ; le prompt est complet
+et se suffit ; **jamais de texte dans l'image** ; format WebP, déposé dans
+`apps/web/public/images/varieties/<chemin>` ; ajouter l'entrée au manifeste
+`packages/content/images.json` (tableau d'objets, `"license": "generated"` **avec** son `prompt`) ;
+`pnpm validate:content` puis `pnpm --filter web build` doivent passer ; statut `todo` → `done`
+(ou `rejected` avec le motif, puis nouveau prompt).
 
 ## Format d'une entrée
 

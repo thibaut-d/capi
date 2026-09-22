@@ -1,0 +1,12 @@
+{
+  "id": "<slug-du-modele>",
+  "name": { "fr": "<Nom court du lieu de culture>" },
+  "description": { "fr": "<À qui il ressemble, une ou deux phrases.>" },
+  "blocks": {
+    "schemaVersion": 1,
+    "location": { "kind": "balcony", "orientation": "S" },
+    "environment": { "kind": "openAir" },
+    "light": { "sources": [{ "kind": "sun", "directSunHours": 6 }] },
+    "container": { "kind": "pot", "volumeL": 10, "heightCm": 22 }
+  }
+}
