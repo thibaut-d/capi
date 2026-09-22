@@ -3,7 +3,17 @@
 **Aji de Boton** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Ají de Botón**, accession USDA **PI 593933** collectée dans la province de Manabí (Équateur) : *C. chinense* aux petits fruits (~2,5 × 1,3 cm) vert clair → jaune pâle → orange-rouge, parfois marqués de violet, fort, bonne récolte, ~90 cm. Accession de banque de gènes, pas un cultivar ; fiche GRIN à rouvrir (l'id numérique tenté renvoyait une fève).
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Aji de Boton - C. chinense](https://www.barney.dk/products/aji-de-boton-c-chinense) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité », « Histoire », « Le fruit »
+  · Ce qu'on y prend : « Stammer fra Provincia Manabi, Ecuador / United States Department of Agriculture, PI 593933 » ; vert clair → jaune clair → orange-rouge ; « lilla markeringer » possibles ; fort ; bonne récolte.
+- [Aji de Boton (extrait de recherche : 3 ft, 1" × ½", light green → orange-red)](https://www.barney.dk/produkt/aji-de-boton-c-chinense) — compilation des catalogues US (Reimer/ChilliesontheWeb), extrait de recherche (niveau E) — **d'après l'extrait, page non ouverte**
+  · Droits : **inspiration seule**
+  · Pages : « Le fruit »
+  · Ce qu'on y prend : ~90 cm ; ~2,5 × 1,3 cm ; PI 593933, Manabí.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Aji de Boton - C. chinense](https://www.barney.dk/products/aji-de-boton-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -12,5 +22,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
   · Ce qu'on y prend : prix 18.00 · espèce annoncée *C. chinense* (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
