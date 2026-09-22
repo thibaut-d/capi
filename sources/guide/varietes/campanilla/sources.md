@@ -3,7 +3,13 @@
 **Campanilla** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Pimiento campanilla** (« clochette »), piment espagnol de tapas en rosette de ~5 cm rouge-rose (*C. baccatum* — la forme « cloche » de la famille Bishop's Crown), productif et « assez résistant au froid », piquant variable d'un fruit à l'autre (Sow Diverse, Irlande). Voir `bishops-crown` — même type de fruit ; lignée espagnole distincte à conserver.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Pepper Campanilla organic — Sow Diverse](https://sowdiverse.ie/products/pepper-campanilla) — Sow Diverse CLG (Irlande, semences bio pollinisation libre), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Sow Diverse)**
+  · Pages : « Identité », « Le fruit », « Force », « Ça résiste à quoi ? »
+  · Ce qu'on y prend : « very productive spanish peppers with a certain resistance to cold conditions » ; « fruits of about 5 cm, red pink that look like rosettes. Some are hot and some are not » ; « Capsicum baccatum » ; pérenne ; 60–90 jours.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Pepper Campanilla organic](https://sowdiverse.ie/products/pepper-campanilla) — Sow Diverse, Irlande, fiche semence
@@ -12,5 +18,5 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
   · Ce qu'on y prend : prix 2.50 · espèce annoncée *C. baccatum* · population fixée (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
