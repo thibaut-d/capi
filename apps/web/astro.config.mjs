@@ -9,6 +9,11 @@ import { isGuidePageUrl, unpublishedPageIds } from './src/lib/planned-pages';
 // URL publique du site (hreflang, sitemap, canoniques). En CI, la variable de dépôt GitHub `SITE`
 // (`https://<nom>.workers.dev` ou le domaine) la fournit ; vide ou absente → valeur d'attente.
 const site = process.env.SITE || 'https://capi.example';
+// Étape de publication. `preview` (défaut) : préversion invisible des moteurs — noindex sur toutes
+// les pages, robots.txt « Disallow: / », pas de plan du site. `production` : la mise en ligne, décidée
+// explicitement (variable de dépôt GitHub `STAGE`, ou `STAGE=production` en local). Le socle ne se
+// publie pas en l'état ; tout déploiement d'ici là est une préversion.
+const stage = process.env.STAGE === 'production' ? 'production' : 'preview';
 // Pages de guide sans corps (status ≠ published) : rendues avec noindex, tenues hors du plan du site.
 const unpublished = new Set(unpublishedPageIds());
 
@@ -21,10 +26,15 @@ export default defineConfig({
     // la prend pour la version « locale par défaut » et double l'alternate fr-FR de chaque page.
     // `/app/**` est l'application (noindex) : rien à indexer non plus. Les pages de guide planifiées
     // sont exclues de même (noindex dans la page, voir src/lib/planned-pages.ts).
-    sitemap({
-      filter: (page) => page !== `${site}/` && !page.startsWith(`${site}/app/`) && !isGuidePageUrl(page, unpublished),
-      i18n: { defaultLocale: 'fr', locales: { fr: 'fr-FR', en: 'en-GB' } },
-    }),
+    // Pas de plan du site en préversion : rien n'est à indexer.
+    ...(stage === 'production'
+      ? [
+          sitemap({
+            filter: (page) => page !== `${site}/` && !page.startsWith(`${site}/app/`) && !isGuidePageUrl(page, unpublished),
+            i18n: { defaultLocale: 'fr', locales: { fr: 'fr-FR', en: 'en-GB' } },
+          }),
+        ]
+      : []),
     pagefind(),
     // Pré-cache limité à l'app, l'index léger et la tranche verticale (spec § 2.2) : jamais les
     // milliers de pages du guide/des variétés. `navigateFallback` ne s'applique qu'à `/app/**`
@@ -78,4 +88,6 @@ export default defineConfig({
     }),
   ],
   i18n: { defaultLocale: 'fr', locales: ['fr', 'en'], routing: { prefixDefaultLocale: true } },
+  // Exposé aux pages (Base.astro, robots.txt) sans passer par le client.
+  vite: { define: { 'import.meta.env.STAGE': JSON.stringify(stage) } },
 });

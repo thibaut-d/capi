@@ -15,7 +15,11 @@ jobs:
       - run: pnpm validate:content
       - run: pnpm build:refs
       - run: pnpm build:tokens
+      # Le gate construit en `production` pour vérifier le plan du site et les budgets SEO de Lighthouse ;
+      # ce que la CI déploie est reconstruit plus bas avec l'étape choisie (variable STAGE, préversion par défaut).
       - run: pnpm --filter web build
+        env:
+          STAGE: production
       - run: pnpm --filter web exec playwright install --with-deps chromium
       - run: pnpm --filter web e2e
       - uses: actions/upload-artifact@v4
@@ -47,10 +51,12 @@ jobs:
       - run: pnpm install --frozen-lockfile
         if: env.HAS_CF_TOKEN == 'true'
       # SITE : variable de dépôt GitHub (URL publique, hreflang et sitemap) ; vide → valeur d'attente d'astro.config.mjs.
+      # STAGE : `production` seulement le jour de la mise en ligne ; absente → préversion (noindex partout, pas de sitemap).
       - run: pnpm --filter web build
         if: env.HAS_CF_TOKEN == 'true'
         env:
           SITE: ${{ vars.SITE }}
+          STAGE: ${{ vars.STAGE }}
       - uses: cloudflare/wrangler-action@v3
         if: env.HAS_CF_TOKEN == 'true'
         with:

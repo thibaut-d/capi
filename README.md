@@ -73,6 +73,11 @@ capi/
   domaine — pour que `hreflang`, canoniques et sitemap pointent vers le vrai site ; en local,
   `SITE=https://… pnpm --filter web build` fait de même. Sans elle, `astro.config.mjs` retombe sur
   `https://capi.example`.
+- **Préversion par défaut, mise en ligne explicite.** Tant que la variable de dépôt `STAGE` ne vaut
+  pas `production`, tout déploiement est une préversion invisible des moteurs : `noindex` sur chaque
+  page, `robots.txt` en `Disallow: /`, pas de plan du site. On peut donc déployer sur `*.workers.dev`
+  pour tester sur téléphone sans rien exposer. Le gate de la CI construit toujours en `production`
+  (plan du site et budgets SEO vérifiés). La mise en ligne = poser `STAGE=production` le jour venu.
 
 ## Licences
 

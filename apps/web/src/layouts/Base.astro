@@ -5,7 +5,10 @@ import '@capi/tokens/tokens.css';
 import '../styles/global.css';
 
 type Props = { lang: Lang; title: string; description: string; indexable?: boolean; noindex?: boolean };
-const { lang, title, description, indexable = false, noindex = false } = Astro.props;
+const props = Astro.props;
+const { lang, title, description, indexable = false } = props;
+// Préversion (STAGE ≠ production, voir astro.config.mjs) : tout le site est noindex, sans alternates.
+const noindex = props.noindex === true || import.meta.env.STAGE !== 'production';
 const locales = ['fr', 'en'] as const;
 // Chemin courant sans le préfixe de langue, pour pointer vers la même page dans chaque locale.
 const path = Astro.url.pathname.replace(new RegExp(`^/${lang}(?=/|$)`), '');

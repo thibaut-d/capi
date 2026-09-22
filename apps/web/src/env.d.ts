@@ -15,3 +15,6 @@ declare module 'astro-pagefind/components/Search.astro' {
   }) => unknown;
   export default Search;
 }
+
+// Étape de publication injectée par astro.config.mjs (vite.define) : "preview" ou "production".
+interface ImportMetaEnv { readonly STAGE: "preview" | "production" }
