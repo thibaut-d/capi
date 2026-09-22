@@ -3,7 +3,13 @@
 **Black Shark Dark** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 500.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : hybride F1.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Black Shark Dark** (F1), phénotype à **feuilles noires** de l'hybride Pimenta da Neyde × Fatalii Red de Diavolo Piccante : *C. chinense* grand, fruits rouge feu à reflets noirs, ~500 000 SHU annoncés ; F1 = non fixé. Forme de `black-shark` — à fusionner.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Semi Black Shark Dark](https://diavolopiccante.it/semi-peperoncino/1070-semi-black-shark-dark.html) — Diavolo Piccante (Italie), fiche de l'obtenteur (niveau D)
+  · Droits : **inspiration seule (© Diavolo Piccante)**
+  · Pages : « Identité », « La plante », « Stabilité »
+  · Ce qu'on y prend : « [500.000 SHU][F1][C.Chinense] » ; « foglie nere con frutti rosso fuoco con fantastiche sfumature nere » ; même croisement que `black-shark`.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Semi Black shark dark](https://diavolopiccante.it/semi-peperoncino/1070-semi-black-shark-dark.html) — DiavoloPiccante, Italie, fiche semence
@@ -12,5 +18,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 500.000 
   · Ce qu'on y prend : prix 0,00 € · espèce annoncée *C. chinense* · « 500.000 SHU » · hybride F1 (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
