@@ -1,5 +1,5 @@
 {
- "_about": "Villes canadiennes des normales (docs/content/climate-normals-ca.json) : `climateIds` = Climate ID ECCC du site retenu (plusieurs quand un même lieu a changé de Climate ID avec son instrumentation, aéroports passés en AWOS vers 2011-2013 : journées fusionnées), données climatiques quotidiennes d'Environnement et Changement climatique Canada (climate.weather.gc.ca, Licence du gouvernement ouvert – Canada, « Contains information licensed under the Open Government Licence – Canada »). Site le plus proche de la ville à 30 km au plus (distance orthodromique km() de src/climate/geo.ts, pénalité d'altitude 1 km par 10 m) comptant au moins 20 années complètes 1991-2020 (≥ 330 jours de TN et de TM) vérifiées sur les données téléchargées, choisi le 2026-09-22 (candidats de pickClimateIds() essayés dans l'ordre ; `note` quand un site plus proche a été écarté) ; `null` avec `reason` sinon — on ne force pas. lat/lon/alt = la ville selon GeoNames (cities15000.txt, CC BY 4.0, https://download.geonames.org/export/dump/ ; Iqaluit dans cities500.txt ; alt = colonne dem), correspondance par nom et pays CA, geonameId conservé.",
+ "_about": "Villes canadiennes des normales (docs/content/climate-normals-ca.json) : `climateIds` = Climate ID ECCC du site retenu (plusieurs quand un même lieu a changé de Climate ID avec son instrumentation, aéroports passés en AWOS vers 2011-2013 : journées fusionnées), données climatiques quotidiennes d'Environnement et Changement climatique Canada (climate.weather.gc.ca, Licence du gouvernement ouvert – Canada, « Contains information licensed under the Open Government Licence – Canada »). Site le plus proche de la ville à 30 km au plus (distance orthodromique km() de src/climate/geo.ts, pénalité d'altitude 1 km par 10 m) comptant au moins 20 années complètes 1991-2020 (≥ 330 jours de TN et de TM) vérifiées sur les données téléchargées, choisi le 2026-09-22 (candidats de pickClimateIds() essayés dans l'ordre ; `note` quand un site plus proche a été écarté) ; `null` avec `reason` sinon — on ne force pas. Règle aéroport (2026-09-22, revue) : quand une station urbaine et une station d'aéroport à ≤ 15 km ont toutes deux ≥ 20 années complètes et diffèrent de plus de 100 GDD mensuels, l'aéroport est retenu (valeur conservatrice hors du centre, cohérente avec les boîtes Wikipédia des autres villes) et la `note` donne les valeurs du centre (Winnipeg, Hamilton). lat/lon/alt = la ville selon GeoNames (cities15000.txt, CC BY 4.0, https://download.geonames.org/export/dump/ ; Iqaluit dans cities500.txt ; alt = colonne dem), correspondance par nom et pays CA, geonameId conservé.",
  "_note": "33 villes sur 35 ont un site ECCC ; les Climate ID ont changé vers 2011-2013 sur la plupart des aéroports (nouveau Climate ID au même endroit), fusionnés par mergeSuccessors().",
  "cities": [
   {
@@ -32,9 +32,10 @@
    "alt": 245,
    "geonameId": 6183235,
    "climateIds": [
-    "5023262"
+    "5023224",
+    "502S001"
    ],
-   "note": "WINNIPEG THE FORKS (Climate ID 5023262, 1.4 km) n'a que 21 années complètes 1991-2020"
+   "note": "règle aéroport : Winnipeg The Forks (Climate ID 5023262, centre-ville, 1,4 km, 21 années complètes) mesure 1 138 GDD mensuels contre 899 à l'aéroport (Winnipeg A CS, 8,4 km, 24 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD)"
   },
   {
    "name": "Whitehorse",
@@ -396,9 +397,10 @@
    "alt": 95,
    "geonameId": 5969782,
    "climateIds": [
-    "6153301"
+    "6153194",
+    "6153193"
    ],
-   "note": "HAMILTON RBG CS (Climate ID 6153301, 6.6 km) n'a que 20 années complètes 1991-2020"
+   "note": "règle aéroport : Hamilton RBG CS (Climate ID 6153301, jardins botaniques au bord du lac, 6,6 km, 102 m, 20 années complètes) mesure 1 297 GDD mensuels contre 1 193 à l'aéroport (Hamilton A, 11 km, 238 m, 30 années complètes) — l'aéroport est retenu (écart > 100 GDD)"
   }
  ]
 }

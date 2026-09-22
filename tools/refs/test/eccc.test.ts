@@ -108,6 +108,15 @@ describe('parseDaily', () => {
   it('en-tête sans Min Temp -> erreur', () => {
     expect(() => parseDaily('"Date/Time","Max Temp (°C)"\n')).toThrow(/Min Temp/);
   });
+  it('fins de ligne CRLF et BOM construits en mémoire (indépendant de la normalisation git du fixture)', () => {
+    const lf = fixture('eccc-daily.csv').replace(/\r?\n/g, '\n').replace(/^﻿/, '');
+    const crlf = '﻿' + lf.replace(/\n/g, '\r\n');
+    expect(crlf).toContain('\r\n');
+    expect(parseDaily(crlf)).toEqual(parseDaily(lf));
+    expect(parseDaily(crlf)).toHaveLength(10);
+    expect(isDailyCsv(crlf)).toBe(true);
+    expect(parseInventory(fixture('eccc-inventory.csv').replace(/\r?\n/g, '\r\n'))).toHaveLength(5);
+  });
 });
 
 describe('mergeDays / completeYears', () => {

@@ -2092,7 +2092,7 @@ station et par année : Max Temp, Min Temp, Mean Temp, Total Precip ; vide = man
 manquant, `E` = estimé, gardé) et l'inventaire des stations (`Station Inventory EN.csv`, 8 637
 stations, colonnes DLY First/Last Year), sous **Licence du gouvernement ouvert – Canada** —
 réutilisation commerciale permise avec la mention « Contains information licensed under the Open
-Government Licence – Canada » (Environnement et Changement climatique Canada). 1 368 fichiers
+Government Licence – Canada » (Environnement et Changement climatique Canada). 1 367 fichiers
 (Station ID × année) téléchargés séquentiellement, tous HTTP 200 et CSV valides (aucun échec après
 reprise), cache `tmp-eccc/<Climate ID>/`. Pipeline : `tools/refs` (`pnpm --filter @capi/refs
 normals:ca`, `sources/eccc.ts`, cœur `normals.ts` — le même que la France et l'Allemagne, liste
@@ -2112,6 +2112,14 @@ CC BY 4.0 ; altitude = colonne `dem`), sites à **30 km au plus** classés par d
 l'écart d'altitude (1 km par 10 m, comme le DWD), couverture DLY ≥ 20 années selon l'inventaire,
 puis **complétude vérifiée sur les données** : le premier site dans l'ordre qui atteint **20 années
 complètes** (≥ 330 jours de TN et de TM) est retenu, les sites écartés sont consignés dans `note`.
+**Règle aéroport** (revue du 2026-09-22) : quand une station urbaine et une station d'aéroport à
+≤ 15 km ont toutes deux ≥ 20 années complètes et diffèrent de plus de 100 GDD mensuels, on retient
+**l'aéroport** — valeur conservatrice pour un jardin ou un balcon hors du centre, cohérente avec les
+1 100 autres villes du CSV (boîtes Wikipédia = surtout aéroports) — et la remarque note l'îlot de
+chaleur urbain avec les valeurs du centre. Appliquée à Winnipeg (The Forks 1 138 contre Winnipeg A CS
+899) et Hamilton (RBG 1 297 contre Hamilton A 1 193) ; non applicable ailleurs : Montréal (McTavish
+1 346 contre Trudeau 1 266 à 13 km : 80 GDD), Ottawa (CDA 1 244 contre l'aéroport 1 190 : 54),
+Québec (Lauzon 886 contre Jean Lesage 918 : 32), Toronto (Pearson à 19 km).
 Mêmes grandeurs que Météo-France et le DWD : moyennes mensuelles TN/TX/TM/RR sur toutes les journées,
 GDD10 avril-octobre sur moyennes quotidiennes et sur les douze moyennes (méthode du CSV), jours de
 gel, dates moyennes de dernière et première gelée (TN ≤ 0 °C), jours sans gel, sur les seules
@@ -2123,7 +2131,7 @@ années complètes.
 | Charlottetown | CHARLOTTETOWN A (8300300+8300301, 48.8 m, 6 km, 30 a) | **905** | 824 | E3 × H2 | 14.4 (juil.) | -11.5 | 157.8 | 20 mai → 17 oct. (150 j) | 785 / 14.1 |
 | Edmonton | EDMONTON BLATCHFORD (3012209, 671 m, 4 km, 24 a) | **837** | 740 | E3 × H2 | 12.7 (juil.) | -14.3 | 178.2 | 6 mai → 28 sept. (145 j) | 743 / 12.6 |
 | Halifax | SHEARWATER A (8205090+8205092, 44 m, 6 km, 28 a) | **928** | 856 | E3 × H2 | 14.7 (août) | -8.3 | 130.5 | 30 avr. → 30 oct. (184 j) | 886 / 14.2 |
-| Hamilton (Ontario) | HAMILTON RBG CS (6153301, 102 m, 7 km, 20 a) | **1372** | 1297 | E2 × H2 | 15.6 (juil.) | -7.9 | 126.1 | 4 mai → 16 oct. (164 j) | 1185 / 15.2 |
+| Hamilton (Ontario) | HAMILTON A (6153194+6153193, 237.7 m, 11 km, 30 a) | **1281** | 1193 | E3 × H2 | 15.3 (juil.) | -9.3 | 137.4 | 3 mai → 15 oct. (165 j) | 1185 / 15.2 |
 | Iqaluit | IQALUIT A (2402590+2402591, 33.5 m, 2 km, 23 a) | **30** | 0 | E4 × H2 | 4.4 (juil.) | -30.9 | 256.4 | 17 juin → 4 sept. (79 j) | 0 / 4.2 |
 | Kamloops | KAMLOOPS A (1163780+1163781, 345.3 m, 9 km, 29 a) | **1374** | 1306 | E2 × H2 | 14.4 (juil.) | -5.6 | 115.9 | 24 avr. → 11 oct. (171 j) | 1306 / 14.5 |
 | Kelowna | KELOWNA A (1123970+1123965+1123939, 429.5 m, 11 km, 21 a) | **1050** | 1033 | E3 × H2 | 11.4 (juil.) | -6 | 148.5 | 13 mai → 30 sept. (140 j) | 997 / 11.3 |
@@ -2150,7 +2158,7 @@ années complètes.
 | Victoria (BC) | VICTORIA GONZALES CS (1018611, 61.04 m, 4 km, 24 a) | **822** | 796 | E3 × H1 | 12.1 (août) | 3.5 | 10.9 | 16 févr. → 2 déc. (289 j) | 796 / 11.9 |
 | Whitehorse | WHITEHORSE A (2101300+2101303, 706.2 m, 1 km, 26 a) | **364** | 318 | E4 × H2 | 8.7 (juil.) | -19.1 | 213.3 | 1 juin → 1 sept. (93 j) | 313 / 8.5 |
 | Windsor (ON) | WINDSOR A (6139525+6139527+6139530, 189.6 m, 5 km, 29 a) | **1644** | 1562 | E2 × H2 | 17.9 (juil.) | -7.1 | 115.5 | 17 avr. → 31 oct. (197 j) | 1565 / 18 |
-| Winnipeg | WINNIPEG THE FORKS (5023262, 230 m, 1 km, 21 a) | **1222** | 1138 | E3 × H2 | 16.5 (juil.) | -17.9 | 167.6 | 6 mai → 10 oct. (157 j) | 910 / 13.2 |
+| Winnipeg | WINNIPEG A CS (5023224+502S001, 238.7 m, 8 km, 24 a) | **1000** | 899 | E3 × H2 | 13.1 (juil.) | -21.4 | 191.5 | 24 mai → 24 sept. (123 j) | 910 / 13.2 |
 | Yellowknife | YELLOWKNIFE A (2204100+2204101, 205.7 m, 4 km, 28 a) | **536** | 475 | E4 × H2 | 12.7 (juil.) | -29.1 | 221.7 | 24 mai → 21 sept. (120 j) | 474 / 12.6 |
 
 Les cases sont celles de `classify()` sur les douze moyennes mesurées (GDD recalculés sur les
@@ -2184,16 +2192,20 @@ valeurs Wikipédia (`missing` avec la raison dans le JSON) ; Fredericton A donne
    la station a fermé en 2012) est E3 à **13 GDD** du seuil E4 : la page Wikipédia (SRC, 862) le
    surestimait ; zone 8 gardée, marge à afficher.
 3. **Winnipeg : la station la plus proche est un cas d'îlot urbain.** The Forks (1,4 km, centre-ville
-   au confluent, 1999-2020) mesure 1 138 GDD mensuels, Tn juillet 16,5 °C et Tn janvier −17,9 °C ;
-   l'aéroport (Winnipeg A CS, 8,4 km, 24 années) donne 899, 13,1 °C et −21,4 °C — les valeurs de la
-   page Wikipédia (910 / 13,2). Même case E3 × H2 et même zone 8 ; le CSV porte désormais The Forks
-   (règle : site le plus proche), avec 240 GDD d'écart entre le centre et la banlieue à garder en tête.
-4. **Ottawa reste en zone 7, à la limite ; Hamilton passe en 7.** Ottawa CDA (4 km : 1 244 mensuel,
-   1 315 quotidien) est E3 à 6 GDD du seuil, l'aéroport (10 km : 1 189 / 1 264) à 60 : la case
-   mesurée E3 × H2 est celle du CSV, la zone 7 décidée le 2026-09-18 (« limite E3/E2 ») est gardée —
-   la règle appliquée ici est de ne changer la zone que si les cases mesurées changent. Hamilton
-   RBG (7 km, 102 m, au bord du lac : 1 297 mensuel, 1 372 quotidien) est E2 × H2 → zone 7 (la page
-   Wikipédia citait l'aéroport à 238 m : 1 185, E3).
+   au confluent, 1999-2020, 21 années complètes) mesure 1 138 GDD mensuels, Tn juillet 16,5 °C et Tn
+   janvier −17,9 °C ; l'aéroport (Winnipeg A CS, 8,4 km, 24 années) donne 899, 13,1 °C et −21,4 °C —
+   les valeurs de la page Wikipédia (910 / 13,2). Même case E3 × H2 et même zone 8 ; par la règle
+   aéroport le CSV et le JSON portent **Winnipeg A CS** (première version du jour : The Forks), la
+   remarque garde les 240 GDD d'écart entre le centre et la banlieue.
+4. **Ottawa reste en zone 7, à la limite ; Hamilton reste en 8 par la règle aéroport.** Ottawa CDA
+   (4 km : 1 244 mensuel, 1 315 quotidien) est E3 à 6 GDD du seuil, l'aéroport (10 km : 1 189 /
+   1 264) à 60 : la case mesurée E3 × H2 est celle du CSV, la zone 7 décidée le 2026-09-18 (« limite
+   E3/E2 ») est gardée — la règle appliquée ici est de ne changer la zone que si les cases mesurées
+   changent. Hamilton RBG (7 km, 102 m, au bord du lac, 20 années complètes : 1 297 mensuel, 1 372
+   quotidien) est E2 × H2 à 47 GDD du seuil ; Hamilton A (11 km, 238 m, 30 années complètes : 1 193 /
+   1 281, Tn juillet 15,3 °C, 165 jours sans gel) est E3 × H2 : l'aéroport est retenu (écart de
+   104 GDD), zone 8 avec la remarque « limite E2/E3 » et les valeurs du lac (première version du
+   jour : RBG, zone 7).
 5. **Toronto : North York (10 km, 187 m) donne 1 321 GDD et 16,1 °C de nuit**, contre 1 464 et
    18,1 °C sur la page (Pearson, 19 km, hors rayon de mise à jour ; la station du centre-ville
    6158350 n'a que 12 années complètes). E2 × H2 = zone 7 des deux côtés ; le CSV passe sur North
@@ -2215,8 +2227,10 @@ valeurs Wikipédia (`missing` avec la raison dans le JSON) ; Fredericton A donne
 du mois chaud ou Tn du mois froid, ou > 50 GDD ; colonnes du brief seulement, `zone_capi_remarque`
 reçoit une phrase ajoutée) : 21 villes, 357 cellules — Montréal, Toronto, Winnipeg, Whitehorse,
 Vancouver, Calgary, Regina, Saskatoon, Ottawa, Québec, Halifax, St. John's, Leamington, Sherbrooke,
-Saguenay, Moncton, Kitchener, Prince George, Lethbridge, Charlottetown, Hamilton. Zones changées :
-Hamilton 8 → 7 (mesure) ; Montréal, Toronto (« Nordique continental » → 7), Winnipeg (→ 8),
-Whitehorse (« Subarctique » → 9) : libellés anciens harmonisés, zones de climate-zones.md inchangées.
+Saguenay, Moncton, Kitchener, Prince George, Lethbridge, Charlottetown, Hamilton ; puis, en revue,
+Winnipeg et Hamilton réécrites sur l'aéroport (règle aéroport, 32 cellules, Hamilton 7 → 8).
+Zones changées au bilan : Montréal, Toronto (« Nordique continental » → 7), Winnipeg (→ 8),
+Whitehorse (« Subarctique » → 9) : libellés anciens harmonisés, zones de climate-zones.md inchangées ;
+aucune zone ne change sur mesure.
 Non modifiées (écarts sous les seuils) : Victoria, Yellowknife, Thunder Bay, Kelowna, Trois-Rivières,
 Rimouski, Iqaluit, Windsor, Kamloops, Saint John, Edmonton ; Sudbury (21 km) hors rayon.
