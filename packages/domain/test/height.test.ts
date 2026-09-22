@@ -57,4 +57,19 @@ describe('checkHeight', () => {
       reason: 'height.unknown',
     });
   });
+  it('sans tolérance à la taille sourcée, ne tranche pas : il nomme le trait qui manque', () => {
+    // Un trait sans source ne s'écrit pas (2026-09-23) : la fiche peut n'avoir aucune
+    // `pruningTolerance`. On ne doit ni calculer sur `undefined` (NaN), ni conclure « trop haut ».
+    const sansTaille = { heightCm: [60, 100] as [number, number] };
+    const mid = { ...shelf, environment: { kind: 'shelf', usableHeightCm: 70 } };
+    expect(checkHeight(sansTaille, mid, true)).toMatchObject({
+      status: 'warn',
+      reason: 'height.unknown',
+      expert: { missing: 'pruningTolerance' },
+    });
+    // Sans demande de taille, le verdict reste net : la hauteur naturelle suffit à trancher.
+    expect(checkHeight(sansTaille, mid, false)).toMatchObject({ status: 'no', reason: 'height.tooTall' });
+    const tall = { ...shelf, environment: { kind: 'shelf', heightCm: 200 } };
+    expect(checkHeight(sansTaille, tall, true)).toMatchObject({ status: 'ok', reason: 'height.fitsWithMargin' });
+  });
 });

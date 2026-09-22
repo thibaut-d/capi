@@ -1,6 +1,11 @@
 # Gabarits de contenu — un champ, une explication
 
 Copie le gabarit, remplace **tout ce qui est entre chevrons** `<…>`, supprime ce que tu n'as pas.
+
+> **Aucune source ? Le champ n'est pas écrit.** Une fiche courte est assumée. `estimated` ne sert
+> qu'à marquer une valeur **calculée à partir d'une autre donnée sourcée** (par exemple un volume
+> de pot déduit d'une hauteur mesurée), **jamais** une valeur devinée — ni d'après l'espèce, ni
+> d'après une variété voisine. (Décision du 2026-09-23.)
 Chaque gabarit est valide une fois rempli : la preuve est dans
 [`docs/content/REDACTION.md`](../../../docs/content/REDACTION.md) § 2 (la boucle) et § 3 (une fiche
 pas à pas).
@@ -47,13 +52,13 @@ Ce dossier n'est **pas** chargé par le site : les collections Astro
 | `fruit.shape` | oui sur `variety` | `tags` ⊆ `elongated, round, wrinkled, scorpionTail, lantern, cone, bell, cherry, pod` |
 | `taste.aromas` | oui sur `variety` | `tags` ⊆ la liste `aromaTag` de `crops/chili.json` |
 | `taste.sensation`, `taste.uses` | oui sur `variety` | `uses.tags` ⊆ `fresh, cooked, sauce, powder, flakes, oil, pickles, drying, ornamental` |
-| `traits.lightNeed` | oui sur `variety` | `low`, `medium`, `high`, `veryHigh` (`veryHigh` n'existe que pour la lumière) |
-| `traits.coldTolerance`, `heatTolerance`, `shortSeason`, `pruningTolerance` | oui sur `variety` | `low`, `medium`, `high` |
-| `traits.maturationDays` | oui sur `variety` | `range` en jours + `from` : `sowing` ou `transplant` |
-| `traits.perennial` | oui sur `variety` | `{ "value": true | false }` |
+| `traits.maturationDays` | **oui** sur `variety` | `range` en jours + `from` : `sowing` ou `transplant` — le seul trait obligatoire : un nombre de jours se source |
+| `traits.lightNeed` | non | `low`, `medium`, `high`, `veryHigh` (`veryHigh` n'existe que pour la lumière) |
+| `traits.coldTolerance`, `heatTolerance`, `shortSeason`, `pruningTolerance` | non | `low`, `medium`, `high` |
+| `traits.perennial` | non | `{ "value": true | false }` |
 | `traits.frostTolerance` | non | `none`, `light`, `moderate`, `hardy` |
-| `traits.potMinL`, `potRecommendedL`, `rootVolume`, `droughtTolerance`, `waterloggingTolerance`, `lowFertilityTolerance`, `saltTolerance`, `lateSeason`, `diseaseResistance`, `flowerDays` | non | à laisser vides tant qu'aucune source ne les donne |
-| `estimated` | non | les **chemins** de `traits` déduits de l'espèce et non observés (`"lightNeed"`, `"potMinL"`) ; l'écran préfixe « ~ » |
+| `traits.potMinL`, `potRecommendedL`, `rootVolume`, `droughtTolerance`, `waterloggingTolerance`, `lowFertilityTolerance`, `saltTolerance`, `lateSeason`, `diseaseResistance`, `flowerDays` | non | |
+| `estimated` | non | les **chemins** de `traits` **calculés à partir d'une autre donnée sourcée** (un volume de pot déduit d'une hauteur mesurée) ; l'écran préfixe « ~ » |
 | `evidence` | non | produit par les scripts d'axes, jamais écrit à la main |
 | `strengths`, `weaknesses` | non | **0, ou 3 à 5** `{ icon, text }` |
 | `tips` | non | **3 à 5** quand la section existe |

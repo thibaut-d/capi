@@ -45,15 +45,8 @@
   },
 
   "traits": {
-    "lightNeed": { "level": "high" },
-    "coldTolerance": { "level": "low" },
-    "heatTolerance": { "level": "medium" },
-    "shortSeason": { "level": "medium" },
-    "maturationDays": { "range": [0, 0], "from": "sowing" },
-    "pruningTolerance": { "level": "medium" },
-    "perennial": { "value": false }
+    "maturationDays": { "range": [0, 0], "from": "sowing" }
   },
-  "estimated": ["lightNeed", "coldTolerance", "heatTolerance", "shortSeason", "pruningTolerance"],
 
   "strengths": [
     { "icon": "basket", "text": { "fr": "<Point fort>" } },

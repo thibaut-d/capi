@@ -102,18 +102,31 @@ Remplace tout ce qui est entre chevrons. Supprime les blocs facultatifs que tu n
 
 ### 3.4 Champs obligatoires, champs qu'on laisse vides sans honte
 
+**La règle avant toutes les autres : aucune source ? le champ n'est pas écrit.** Une fiche courte
+est assumée — c'est la réponse honnête. Tu ne devines jamais une valeur, ni d'après l'espèce
+(« c'est un *baccatum*, donc il doit être facile à tailler »), ni d'après une variété voisine, ni
+d'après le bon sens. Une section sans donnée ne s'affiche pas : la fiche ne montrera pas de case
+vide. (Décision du 2026-09-23.)
+
 **Obligatoires sur une fiche `kind: "variety"`** : `id`, `crop`, `name`, `highlights` (1 ou 2),
 `identity.origin`, `sources` (au moins une), `plant`, `fruit`, `taste`, `traits`, `market` (avec au
-moins un fournisseur et son `tier`), `chili`.
+moins un fournisseur et son `tier`), `chili`. Dans `traits`, **un seul champ est obligatoire** :
+`maturationDays` — un nombre de jours à maturité se source.
 
 **Qu'on laisse vides sans honte** : `images` (une fiche se publie sans photo), `subtitle`,
 `tagline`, `related`, `aliases`, `strengths`, `weaknesses`, `tips`, `closing`, `forms`, `evidence`,
-`lineage`, `identity.originPoint`, `identity.nameOrigin`, `identity.breeder`, tous les traits
-optionnels (`potMinL`, `droughtTolerance`, `frostTolerance`…), n'importe quelle note, et
-`chili.scovilleShu` lui-même. **Un champ absent vaut mieux qu'un champ inventé.**
+`lineage`, `identity.originPoint`, `identity.nameOrigin`, `identity.breeder`, **tous les traits
+sauf `maturationDays`** (`lightNeed`, `coldTolerance`, `heatTolerance`, `shortSeason`,
+`pruningTolerance`, `perennial`, `potMinL`, `droughtTolerance`, `frostTolerance`…), n'importe
+quelle note, et `chili.scovilleShu` lui-même. **Un champ absent vaut mieux qu'un champ inventé.**
 
 Attention aux bornes : `highlights` = 1 ou 2 · `strengths` et `weaknesses` = 0, ou 3 à 5 · `tips` =
 3 à 5 quand la section existe · `related` = 0, ou 2 à 4.
+
+Exemple réel : `packages/content/varieties/bishops-crown.json` n'a que `maturationDays` dans ses
+`traits` — aucune de ses sources ne dit le besoin de lumière, la tenue au froid ou la tolérance à
+la taille de **cette variété**. La fiche se publie, et sa section « Culture » ne montre que ce
+qu'on sait.
 
 ### 3.5 Les six notes se recopient, elles ne se rédigent pas
 
@@ -151,7 +164,12 @@ Pas de ligne pour ta variété dans un fichier ? **Ne mets pas le bloc.** L'axe 
 
 Ne confonds pas deux champs qui portent le même nom : `scores.<axe>.estimated` est un booléen
 recopié du fichier de notes ; `estimated` **à la racine de la fiche** est une liste de chemins de
-`traits` (`["lightNeed", "potMinL"]`) que tu écris toi-même.
+`traits` que tu écris toi-même.
+
+Cette liste ne dit **pas** « valeur devinée » : elle ne sert qu'à marquer une valeur **calculée à
+partir d'une autre donnée sourcée** — un volume de pot déduit d'une hauteur mesurée, un PPFD
+minimum déduit d'un besoin publié. L'écran la préfixe alors d'un « ~ ». Une valeur qu'aucune source
+ne soutient ne se met pas dans `estimated` : **elle ne s'écrit pas du tout.**
 
 ### 3.6 La force (`scores.heat`) est la seule note que tu écris
 
@@ -212,8 +230,15 @@ erreur : variété bishops-crown : market.tier « specialty » alors que les fou
 
 ### 3.9 `sources` : ce que tu mets dans `supports`
 
-Chaque source porte `supports`, la liste des **champs de la fiche** qu'elle soutient. Ce n'est pas
-décoratif : la fiche affiche chaque source **à côté du bloc qu'elle soutient**, selon le préfixe.
+Chaque source porte `supports`, la liste des **champs de la fiche** qu'elle soutient.
+
+```json
+{ "title": "Bishop's crown (Wikipédia, anglais)", "url": "https://en.wikipedia.org/wiki/Bishop%27s_crown",
+  "supports": ["identity", "plant", "fruit", "traits.maturationDays", "chili.scovilleShu", "scores.heat"] }
+```
+
+Ce n'est pas décoratif : la fiche affiche chaque source **à côté du bloc qu'elle soutient**, selon
+le préfixe.
 
 | Préfixe dans `supports` | La source apparaît sous |
 | --- | --- |
@@ -224,11 +249,6 @@ décoratif : la fiche affiche chaque source **à côté du bloc qu'elle soutient
 
 **Toutes** les sources apparaissent de toute façon dans la liste « Sources » de fin de fiche. Un
 préfixe suffit (`"market"` couvre `market.suppliers`), et une source peut en porter plusieurs.
-
-```json
-{ "title": "Bishop's crown (Wikipédia, anglais)", "url": "https://en.wikipedia.org/wiki/Bishop%27s_crown",
-  "supports": ["identity", "plant", "fruit", "traits.maturationDays", "chili.scovilleShu", "scores.heat"] }
-```
 
 ---
 
@@ -479,9 +499,12 @@ validateur t'avertit). Autant n'en déclarer qu'un.
    la tolérance à la taille) ; le moteur juge pour chaque lecteur.
 3. **`fr` est obligatoire. `en` si tu peux.** Les autres langues (`de`, `es`, `it`) sont acceptées.
    Sans anglais, la page anglaise sert le français — c'est un avertissement, pas une faute.
-4. **Jamais un chiffre inventé.** Une hauteur, un SHU, un nombre de jours viennent d'une source
-   ouverte et lue, citée dans `sources` (fiche) ou dans le `sources.md` du dossier (page). Un
-   chiffre de vendeur reste un chiffre de vendeur : `basis: "vendor"`, grade `D`.
+4. **Jamais un chiffre inventé, jamais un niveau deviné.** Une hauteur, un SHU, un nombre de jours,
+   un niveau de lumière ou de froid viennent d'une source ouverte et lue, citée dans `sources`
+   (fiche) ou dans le `sources.md` du dossier (page). Un chiffre de vendeur reste un chiffre de
+   vendeur : `basis: "vendor"`, grade `D`. **Rien ne se déduit de l'espèce** : si un jour un défaut
+   par espèce existe, il viendra de la définition de culture (`crops/chili.json`), jamais d'une
+   fiche.
 5. **Textes courts.** PICTO + MOT-CLÉ + VALEUR. Un point fort tient en quatre mots
    (« Ailes sucrées, goût de pomme »). Une étape tient en une phrase.
 6. **Jamais deux fois la même information.** Si le fruit fait 4 cm dans `fruit.sizeCm`, ne le

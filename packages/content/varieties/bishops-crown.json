@@ -51,15 +51,8 @@
   },
 
   "traits": {
-    "lightNeed": { "level": "high" },
-    "coldTolerance": { "level": "low" },
-    "heatTolerance": { "level": "medium" },
-    "shortSeason": { "level": "medium", "why": { "fr": "Quatre-vingt-dix à cent jours après la levée (Wikipédia)" } },
-    "maturationDays": { "range": [90, 100], "from": "sowing" },
-    "pruningTolerance": { "level": "low" },
-    "perennial": { "value": true }
+    "maturationDays": { "range": [90, 100], "from": "sowing" }
   },
-  "estimated": ["lightNeed", "coldTolerance", "heatTolerance", "pruningTolerance", "perennial"],
 
   "strengths": [
     { "icon": "basket", "text": { "fr": "Trente à cinquante fruits par plant" } },

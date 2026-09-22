@@ -34,9 +34,18 @@ export function checkHeight(variety: VarietyHeightTraits, setup: Setup, pruning:
   if (maxH <= usable.valueCm) {
     return { criterion: 'height', status: 'ok', reason: 'height.fitsTight', expert };
   }
-  const pruned = maxH * PRUNED_FRACTION[variety.pruningTolerance];
-  if (pruning && variety.pruningTolerance !== 'low' && pruned <= usable.valueCm) {
-    return { criterion: 'height', status: 'warn', reason: 'height.fitsIfPruned', expert: { ...expert, prunedCm: pruned } };
+  // Le plant dépasse à sa hauteur naturelle. La taille ne peut le rattraper que si la fiche dit ce
+  // qu'elle supporte — et ce trait est facultatif depuis le 2026-09-23 (un trait sans source ne
+  // s'écrit pas). Sans lui, on ne tranche pas : on dit la donnée qui manque, on n'invente pas un
+  // verdict « trop haut » que la taille démentirait peut-être.
+  if (pruning) {
+    if (variety.pruningTolerance === undefined) {
+      return { criterion: 'height', status: 'warn', reason: 'height.unknown', expert: { ...expert, missing: 'pruningTolerance' } };
+    }
+    const pruned = maxH * PRUNED_FRACTION[variety.pruningTolerance];
+    if (variety.pruningTolerance !== 'low' && pruned <= usable.valueCm) {
+      return { criterion: 'height', status: 'warn', reason: 'height.fitsIfPruned', expert: { ...expert, prunedCm: pruned } };
+    }
   }
   return { criterion: 'height', status: 'no', reason: 'height.tooTall', expert };
 }

@@ -463,6 +463,15 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   suffit au visuel, la valeur sert au moteur et au mode expert. `maturationDays.from` vaut
   `sowing` ou `transplant`. `potMinL` et `potRecommendedL` sont absents pour une culture qu'on ne
   met pas en pot.
+- **`traits` — 2026-09-23 : les traits sans source ne sont pas écrits** (pas de valeur déduite de
+  l'espèce) ; un défaut par espèce viendra, s'il vient, de la définition de culture, jamais d'une
+  fiche. Conséquence dans le schéma : `lightNeed`, `coldTolerance`, `heatTolerance`, `shortSeason`,
+  `pruningTolerance` et `perennial` deviennent **facultatifs** — aucune source de variété ne donne
+  ces niveaux. **Seul `maturationDays` reste obligatoire** : un nombre de jours à maturité se
+  source. Une section sans donnée ne s'affiche pas, et le moteur dit la donnée qui manque
+  (`checkHeight` → `height.unknown`, `missing: pruningTolerance`) plutôt que de trancher.
+- **`estimated`** ne marque qu'une valeur **calculée à partir d'une autre donnée sourcée** (un
+  volume de pot déduit d'une hauteur mesurée), jamais une valeur devinée.
 - **`plant.heightCm`** est la hauteur *naturelle* ; la hauteur atteignable avec taille est une
   dérivation du moteur (`heightCm.min` et `pruningTolerance`), jamais un champ.
 - **`estimated`** : chemins de `traits` qui sont des estimations ; l'écran préfixe « ~ ».
@@ -699,9 +708,12 @@ communes, puis propres à chaque scénario :
   dépôt). Il porterait les variétés connues mais exclues : `{ id, name, aliases[], reason,
   duplicateOf?, seen }` ; chacune a sa fiche `kind: infoOnly` (§ 4.1). En attendant, le seul
   porteur de l'information est la fiche `infoOnly` elle-même, par son bloc `unavailable` (voir
-  `packages/content/varieties/pepper-x.json`) ; les exclusions du recensement des catalogues sont,
-  elles, dans [seed-catalogues-exclusions.json](seed-catalogues-exclusions.json), qui ne couvre pas
-  le même besoin. Emplacement prévu quand il sera créé : `packages/content/excluded.json`.
+  `packages/content/varieties/pepper-x.json`). Emplacement prévu quand il sera créé :
+  `packages/content/excluded.json`.
+- **[seed-catalogues-exclusions.json](seed-catalogues-exclusions.json)** — à ne pas confondre avec
+  le précédent : celui-ci **existe** et est **généré** par le recensement des catalogues ; il
+  écarte des lignes de vente (mélanges, génériques, non-semences), pas des variétés du catalogue.
+  `excluded.json` dirait l'inverse — une variété connue, volontairement sans fiche complète.
 - **[variety-ids.json](variety-ids.json)** (§ 0.4) — identifiants et alias. `aliases[]` de la fiche
   en reprend les **noms lisibles** (« Bishop's Hat »), pas les slugs du référentiel
   (`bishops-hat`) : ils s'affichent tels quels dans le bloc Identité.

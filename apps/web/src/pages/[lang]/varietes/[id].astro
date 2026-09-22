@@ -202,6 +202,9 @@ const burn = v.chili?.burn ? `${T(BURN_ONSET_KEY[v.chili.burn.onset])} • ${T(B
 
 // — Culture (traits universels) —
 const tr = v.traits;
+// Combien de lignes la section « Culture » aurait vraiment : sans aucune, elle ne s'affiche pas
+// (une carte vide ne se publie pas, et un trait sans source n'est pas écrit).
+const cultureRows = [tr?.lightNeed, tr?.heatTolerance, tr?.coldTolerance, tr?.shortSeason, tr?.droughtTolerance, v.market].filter(Boolean).length;
 
 // — La plante : les lignes viennent des traits, l'image n'est qu'un bonus. Une photo absente ne
 //   doit jamais faire disparaître une donnée : la section existe dès qu'une ligne existe.
@@ -209,8 +212,12 @@ type Row = { icon: string; label: string; value: string; verdict: Verdict | unde
 const plantRows: Row[] = [];
 if (v.plant?.widthCm) plantRows.push({ icon: 'width', label: T('width'), value: range(v.plant.widthCm.range) + ' cm', verdict: undefined, valueNote: undefined });
 if (v.plant) plantRows.push({ icon: 'tree', label: T('habit'), value: p(v.plant.habit.text), verdict: undefined, valueNote: undefined });
-if (tr) {
+// Chaque trait est facultatif depuis le 2026-09-23 (un trait sans source ne s'écrit pas) : une
+// ligne n'existe que si la donnée existe, et une section vide ne s'affiche pas du tout.
+if (tr?.perennial) {
   plantRows.push({ icon: 'recycle', label: T('perennial'), value: tr.perennial.value ? T('yes') : T('no'), verdict: tr.perennial.value ? 'yes' : 'no', valueNote: undefined });
+}
+if (tr?.pruningTolerance) {
   plantRows.push({
     icon: 'scissors', label: T('acceptsPruning'), value: T(PRUNING_KEY[tr.pruningTolerance.level]),
     verdict: VERDICT_BY_LEVEL[tr.pruningTolerance.level],
@@ -244,7 +251,7 @@ if (tr?.frostTolerance) {
 }
 // Détails des résistances : les justifications de traits et les réserves des preuves, rien d'autre.
 const resistDetails: Fact[] = [];
-for (const [label, why] of [[T('heatwave'), tr?.heatTolerance.why], [T('drought'), tr?.droughtTolerance?.why], [T('frost'), tr?.frostTolerance?.why]] as const) {
+for (const [label, why] of [[T('heatwave'), tr?.heatTolerance?.why], [T('drought'), tr?.droughtTolerance?.why], [T('frost'), tr?.frostTolerance?.why]] as const) {
   if (why) resistDetails.push({ label, value: p(why) });
 }
 const fs = v.evidence?.frostSurvival;
@@ -310,7 +317,7 @@ const has = {
   numbers: stats.length > 0,
   plant: plantRows.length > 0,
   fruit: !!v.fruit,
-  culture: !!tr,
+  culture: cultureRows > 0,
   resistance: resistances.length > 0,
   tested: tested.length > 0,
   strengths: v.strengths.length > 0,
@@ -442,8 +449,8 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
                 <p class="details__head">{T('preciseNumbers')}</p>
                 <p class="details__fact"><b>{T('maturation')}</b> — {range(tr.maturationDays.range)} {T('daysUnit')} {T(FROM_KEY[tr.maturationDays.from])}</p>
                 {tr.potMinL && <p class="details__fact"><b>{T('potMin')}</b> — {tilde('potMinL', `${num(tr.potMinL.value)} L`)}{tr.potRecommendedL ? ` · ${T('potRecommended')} ${tilde('potRecommendedL', `${range(tr.potRecommendedL.range)} L`)}` : ''}</p>}
-                {tr.lightNeed.ppfdMin && <p class="details__fact"><b>{T('light')}</b> — {tilde('lightNeed.ppfdMin', fill(T('ppfdMin'), { n: num(tr.lightNeed.ppfdMin) }))}</p>}
-                {tr.coldTolerance.minNightC && <p class="details__fact"><b>{T('coolNights')}</b> — {fill(T('nightMin'), { n: num(tr.coldTolerance.minNightC) })}</p>}
+                {tr.lightNeed?.ppfdMin && <p class="details__fact"><b>{T('light')}</b> — {tilde('lightNeed.ppfdMin', fill(T('ppfdMin'), { n: num(tr.lightNeed.ppfdMin) }))}</p>}
+                {tr.coldTolerance?.minNightC && <p class="details__fact"><b>{T('coolNights')}</b> — {fill(T('nightMin'), { n: num(tr.coldTolerance.minNightC) })}</p>}
               </>
             )}
           </Details>
@@ -503,21 +510,25 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
       )}
 
       {/* 7 · Culture — « Dehors chez toi » et « Calendrier » attendent le moteur (design § 4.2) */}
-      {tr && (
+      {has.culture && (
         <section id="culture" class="section">
           <BrushBanner tone="red">{T('growing')}</BrushBanner>
           <Card>
-            <InfoRow
-              icon="sun" label={T('light')} value={T(LIGHT_KEY[tr.lightNeed.level])}
-              {...(tr.lightNeed.ppfdMin ? { valueNote: tilde('lightNeed.ppfdMin', fill(T('ppfdMin'), { n: num(tr.lightNeed.ppfdMin) })) } : {})}
-            />
-            <InfoRow icon="thermometer" label={T('heat')} value={T(HEAT_KEY[tr.heatTolerance.level])} verdict={VERDICT_BY_HEAT[tr.heatTolerance.level]} />
-            <InfoRow
-              icon="snowflake" label={T('coolNights')} value={T(COLD_KEY[tr.coldTolerance.level])} verdict={VERDICT_BY_LEVEL[tr.coldTolerance.level]}
-              {...(tr.coldTolerance.minNightC ? { valueNote: fill(T('nightMin'), { n: num(tr.coldTolerance.minNightC) }) } : {})}
-            />
-            <InfoRow icon="hourglass" label={T('shortSummer')} value={T(SHORT_SEASON_KEY[tr.shortSeason.level])} verdict={VERDICT_BY_LEVEL[tr.shortSeason.level]} />
-            {tr.droughtTolerance && (
+            {tr?.lightNeed && (
+              <InfoRow
+                icon="sun" label={T('light')} value={T(LIGHT_KEY[tr.lightNeed.level])}
+                {...(tr.lightNeed.ppfdMin ? { valueNote: tilde('lightNeed.ppfdMin', fill(T('ppfdMin'), { n: num(tr.lightNeed.ppfdMin) })) } : {})}
+              />
+            )}
+            {tr?.heatTolerance && <InfoRow icon="thermometer" label={T('heat')} value={T(HEAT_KEY[tr.heatTolerance.level])} verdict={VERDICT_BY_HEAT[tr.heatTolerance.level]} />}
+            {tr?.coldTolerance && (
+              <InfoRow
+                icon="snowflake" label={T('coolNights')} value={T(COLD_KEY[tr.coldTolerance.level])} verdict={VERDICT_BY_LEVEL[tr.coldTolerance.level]}
+                {...(tr.coldTolerance.minNightC ? { valueNote: fill(T('nightMin'), { n: num(tr.coldTolerance.minNightC) }) } : {})}
+              />
+            )}
+            {tr?.shortSeason && <InfoRow icon="hourglass" label={T('shortSummer')} value={T(SHORT_SEASON_KEY[tr.shortSeason.level])} verdict={VERDICT_BY_LEVEL[tr.shortSeason.level]} />}
+            {tr?.droughtTolerance && (
               <InfoRow
                 icon="droplet" label={T('water')} value={T(DROUGHT_KEY[tr.droughtTolerance.level])}
                 {...(est('droughtTolerance') ? { valueNote: T('estimated') } : {})}

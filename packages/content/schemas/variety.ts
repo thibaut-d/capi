@@ -133,11 +133,19 @@ export type Chili = z.infer<typeof chiliSchema>;
 
 // — 7 · Traits universels : ce que le moteur croise avec les setups —
 const traitsSchema = z.object({
-  lightNeed: z.object({ level: lightLevel, ppfdMin: z.number().optional(), why: localizedText.optional() }),
-  coldTolerance: z.object({ level: levelTag, minNightC: z.number().optional(), why: localizedText.optional() }),
+  // Décision du 2026-09-23 : **un trait sans source ne s'écrit pas.** Ces six-là étaient
+  // obligatoires alors qu'aucune source de variété ne les donne — un niveau de lumière, de froid,
+  // de chaleur, de saison courte, de tolérance à la taille ou de vivacité ne se lit nulle part par
+  // cultivar. Les rendre obligatoires forçait à les déduire de l'espèce, c'est-à-dire à fabriquer
+  // une donnée (AGENTS.md § 1). Ils sont donc facultatifs : la fiche est courte, et elle est juste.
+  // Un défaut par espèce viendra, s'il vient, de la définition de culture — jamais d'une fiche.
+  lightNeed: z.object({ level: lightLevel, ppfdMin: z.number().optional(), why: localizedText.optional() }).optional(),
+  coldTolerance: z.object({ level: levelTag, minNightC: z.number().optional(), why: localizedText.optional() }).optional(),
   frostTolerance: z.object({ level: frostLevel, minC: z.number().optional(), why: localizedText.optional() }).optional(),
-  heatTolerance: z.object({ level: levelTag, maxDayC: z.number().optional(), why: localizedText.optional() }),
-  shortSeason: z.object({ level: levelTag, why: localizedText.optional() }),
+  heatTolerance: z.object({ level: levelTag, maxDayC: z.number().optional(), why: localizedText.optional() }).optional(),
+  shortSeason: z.object({ level: levelTag, why: localizedText.optional() }).optional(),
+  // Reste obligatoire : un nombre de jours à maturité **se source** (encyclopédies, fiches
+  // semencières, essais), et c'est la donnée que le calendrier et l'axe précocité attendent.
   maturationDays: z.object({ range, from: maturationFrom }),
   // Premières fleurs, pour la frise du calendrier (§ 7 du design).
   flowerDays: z.object({ range, from: maturationFrom }).optional(),
@@ -145,7 +153,7 @@ const traitsSchema = z.object({
   rootVolume: z.object({ level: levelTag, why: localizedText.optional() }).optional(),
   potMinL: z.object({ value: z.number().positive() }).optional(),
   potRecommendedL: z.object({ range }).optional(),
-  pruningTolerance: z.object({ level: levelTag, note: localizedText.optional() }),
+  pruningTolerance: z.object({ level: levelTag, note: localizedText.optional() }).optional(),
   droughtTolerance: z.object({ level: levelTag, why: localizedText.optional() }).optional(),
   // Les trois axes de résistance suivants sont absents tant qu'aucune observation ne les soutient.
   waterloggingTolerance: z.object({ level: levelTag, why: localizedText.optional() }).optional(),
@@ -154,7 +162,7 @@ const traitsSchema = z.object({
   // Continue de mûrir en automne frais (rocotos : high).
   lateSeason: z.object({ level: levelTag, why: localizedText.optional() }).optional(),
   diseaseResistance: z.object({ tags: z.array(diseaseTag).min(1), note: localizedText.optional() }).optional(),
-  perennial: z.object({ value: z.boolean() }),
+  perennial: z.object({ value: z.boolean() }).optional(),
 });
 export type Traits = z.infer<typeof traitsSchema>;
 
@@ -222,7 +230,9 @@ const base = z.object({
 
   // 7 · Culture
   traits: traitsSchema.optional(),
-  // Chemins de traits estimés (« potMinL », « lightNeed.ppfdMin ») : l'écran préfixe « ~ ».
+  // Chemins de traits **calculés à partir d'une autre donnée sourcée** (« potMinL » déduit d'une
+  // hauteur mesurée, « lightNeed.ppfdMin » d'un besoin publié) : l'écran préfixe « ~ ». Jamais une
+  // valeur devinée : un trait sans source ne s'écrit pas du tout (décision du 2026-09-23).
   estimated: z.array(z.string()).default([]),
   evidence: evidenceSchema.optional(),
 
