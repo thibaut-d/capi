@@ -1,0 +1,967 @@
+{
+ "_about": "Villes du filet mondial (docs/content/climate-normals-ghcn.json) : villes du CSV sans source nationale, par pays (`country` = code du CSV). `stationId` = station GHCN-Daily (NOAA NCEI, domaine public) la plus proche à 30 km au plus (distance orthodromique km() de src/climate/geo.ts, pénalité d'altitude 1 km par 10 m) comptant au moins 20 années complètes 1991-2020 (≥ 330 jours de TN et de TM) vérifiées sur les données téléchargées (candidats de pickCandidates() essayés dans l'ordre ; `note` quand une station plus proche a été écartée) ; `null` avec `reason` sinon — on ne force pas. Règle aéroport : quand une station urbaine et une station d'aéroport à ≤ 15 km ont toutes deux ≥ 20 années complètes et diffèrent de plus de 100 GDD mensuels, l'aéroport est retenu (valeur conservatrice hors du centre, cohérente avec les boîtes Wikipédia des autres villes) et la `note` donne les valeurs du centre. lat/lon/alt = la ville selon GeoNames (cities15000.txt puis cities500.txt, CC BY 4.0, https://download.geonames.org/export/dump/ ; alt = colonne dem), correspondance par nom (ou nom alternatif) et pays, latitude du CSV pour les homonymes, geonameId conservé. Écrite par normals-ghcn.ts ; une ville déjà listée garde sa station (rejouer avec --only).",
+ "cities": [
+  {
+   "name": "Minneapolis",
+   "country": "US",
+   "lat": 44.97997,
+   "lon": -93.26384,
+   "alt": 262,
+   "geonameId": 5037649,
+   "stationId": "USW00094960",
+   "note": "règle aéroport : LOWER ST ANTHONY FALLS (USC00214884, 1.3 km, 23 années complètes) mesure 1561 GDD mensuels contre 1426 à l'aéroport MINNEAPOLIS CRYSTAL AP (USW00094960, 11.4 km, 23 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 18.4 °C, Tn mois froid -13.4 °C"
+  },
+  {
+   "name": "Seattle",
+   "country": "US",
+   "lat": 47.60621,
+   "lon": -122.33207,
+   "alt": 56,
+   "geonameId": 5809844,
+   "stationId": "USW00024234"
+  },
+  {
+   "name": "Portland (OR)",
+   "country": "US",
+   "lat": 45.52345,
+   "lon": -122.67621,
+   "alt": 15,
+   "geonameId": 5746545,
+   "stationId": "USC00356749",
+   "note": "règle aéroport non appliquée : PORTLAND INTL AP (USW00024229, 9.6 km, 30 années complètes) mesure 1466 GDD mensuels contre 1422 (écart 44 ≤ 100)"
+  },
+  {
+   "name": "Spokane",
+   "country": "US",
+   "lat": 47.65966,
+   "lon": -117.42908,
+   "alt": 530,
+   "geonameId": 5811696,
+   "stationId": "USW00094176"
+  },
+  {
+   "name": "San Francisco",
+   "country": "US",
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "alt": 28,
+   "geonameId": 5391959,
+   "stationId": "USW00023272"
+  },
+  {
+   "name": "Sacramento",
+   "country": "US",
+   "lat": 38.58157,
+   "lon": -121.4944,
+   "alt": 14,
+   "geonameId": 5389489,
+   "stationId": "USW00023232",
+   "note": "règle aéroport : SACRAMENTO 5 ESE (USW00023271, 7.2 km, 30 années complètes) mesure 2558 GDD mensuels contre 2303 à l'aéroport SACRAMENTO AP ASOS (USW00023232, 8.3 km, 30 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 16.5 °C, Tn mois froid 5.0 °C"
+  },
+  {
+   "name": "Los Angeles",
+   "country": "US",
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "alt": 96,
+   "geonameId": 5368361,
+   "stationId": "USW00093134"
+  },
+  {
+   "name": "San Diego",
+   "country": "US",
+   "lat": 32.71571,
+   "lon": -117.16472,
+   "alt": 20,
+   "geonameId": 5391811,
+   "stationId": "USW00023188"
+  },
+  {
+   "name": "Phoenix",
+   "country": "US",
+   "lat": 33.44838,
+   "lon": -112.07404,
+   "alt": 366,
+   "geonameId": 5308655,
+   "stationId": "USW00023183"
+  },
+  {
+   "name": "Las Vegas",
+   "country": "US",
+   "lat": 36.17497,
+   "lon": -115.13722,
+   "alt": 613,
+   "geonameId": 5506956,
+   "stationId": "USW00053123",
+   "note": "N LAS VEGAS (USC00265705, 6.9 km) n'a que 7 années complètes 1991-2020"
+  },
+  {
+   "name": "Albuquerque",
+   "country": "US",
+   "lat": 35.08449,
+   "lon": -106.65114,
+   "alt": 1513,
+   "geonameId": 5454711,
+   "stationId": "USW00023050",
+   "note": "règle aéroport : ALBUQUERQUE VALLEY (USC00290231, 8.0 km, 29 années complètes) mesure 2084 GDD mensuels contre 2297 à l'aéroport ALBUQUERQUE INTL AP (USW00023050, 5.7 km, 30 années complètes) — station urbaine plus fraîche, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 17.2 °C, Tn mois froid -5.9 °C"
+  },
+  {
+   "name": "Denver",
+   "country": "US",
+   "lat": 39.73915,
+   "lon": -104.9847,
+   "alt": 1636,
+   "geonameId": 5419384,
+   "stationId": "USW00023062",
+   "note": "règle aéroport à la main (nom sans « AP », non reconnu par isAirport) : WHEAT RIDGE 2 (USC00058995, 11.7 km, 28 années complètes) mesure 1345 GDD mensuels contre 1480 à DENVER-STAPLETON (USW00023062, 10.2 km, 30 années complètes, site de l'ancien aéroport, station officielle de Denver jusqu'en 1995) — écart 135 > 100, Stapleton retenu ; Wheat Ridge : Tn mois chaud 13.7 °C, Tn mois froid -8.2 °C ; DENVER WATER DEPT (USC00052223, 2.3 km) n'a que 19 années complètes 1991-2020 ; DENVER LOWRY AFB (USW00023012, 7.7 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Salt Lake City",
+   "country": "US",
+   "lat": 40.76078,
+   "lon": -111.89105,
+   "alt": 1311,
+   "geonameId": 5780993,
+   "stationId": "USW00024127",
+   "note": "SALT LAKE TRIAD CTR (USC00427606, 1.2 km) n'a que 3 années complètes 1991-2020"
+  },
+  {
+   "name": "Boise",
+   "country": "US",
+   "lat": 43.6135,
+   "lon": -116.20345,
+   "alt": 834,
+   "geonameId": 5586437,
+   "stationId": "USW00024131"
+  },
+  {
+   "name": "Billings",
+   "country": "US",
+   "lat": 45.78329,
+   "lon": -108.50069,
+   "alt": 954,
+   "geonameId": 5640350,
+   "stationId": "USC00240802",
+   "note": "règle aéroport non appliquée : BILLINGS INTL AP (USW00024033, 4.4 km, 30 années complètes) mesure 1302 GDD mensuels contre 1347 (écart 45 ≤ 100)"
+  },
+  {
+   "name": "Fargo",
+   "country": "US",
+   "lat": 46.87719,
+   "lon": -96.7898,
+   "alt": 279,
+   "geonameId": 5059163,
+   "stationId": "USW00014914",
+   "note": "MOORHEAD (USC00215586, 3.4 km) n'a que 15 années complètes 1991-2020"
+  },
+  {
+   "name": "Duluth",
+   "country": "US",
+   "lat": 46.78327,
+   "lon": -92.10658,
+   "alt": 216,
+   "geonameId": 5024719,
+   "stationId": "USC00478349"
+  },
+  {
+   "name": "Omaha",
+   "country": "US",
+   "lat": 41.25626,
+   "lon": -95.94043,
+   "alt": 315,
+   "geonameId": 5074472,
+   "stationId": "USW00014942"
+  },
+  {
+   "name": "Kansas City",
+   "country": "US",
+   "lat": 39.09973,
+   "lon": -94.57857,
+   "alt": 290,
+   "geonameId": 4393217,
+   "stationId": "USW00013988"
+  },
+  {
+   "name": "St. Louis",
+   "country": "US",
+   "lat": 38.62727,
+   "lon": -90.19789,
+   "alt": 149,
+   "geonameId": 4407066,
+   "stationId": "USW00003960",
+   "note": "ST LOUIS SCI CTR (USC00237452, 6.3 km) n'a que 18 années complètes 1991-2020 ; CAHOKIA (USC00111160, 6.7 km) n'a que 17 années complètes 1991-2020"
+  },
+  {
+   "name": "Chicago",
+   "country": "US",
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "alt": 180,
+   "geonameId": 4887398,
+   "stationId": "USW00014819"
+  },
+  {
+   "name": "Milwaukee",
+   "country": "US",
+   "lat": 43.0389,
+   "lon": -87.90647,
+   "alt": 203,
+   "geonameId": 5263045,
+   "stationId": "USW00014839"
+  },
+  {
+   "name": "Detroit",
+   "country": "US",
+   "lat": 42.33143,
+   "lon": -83.04575,
+   "alt": 192,
+   "geonameId": 4990729,
+   "stationId": "USW00014822"
+  },
+  {
+   "name": "Cleveland",
+   "country": "US",
+   "lat": 41.4995,
+   "lon": -81.69541,
+   "alt": 204,
+   "geonameId": 5150529,
+   "stationId": "USW00004853"
+  },
+  {
+   "name": "Pittsburgh",
+   "country": "US",
+   "lat": 40.44062,
+   "lon": -79.99589,
+   "alt": 239,
+   "geonameId": 5206379,
+   "stationId": "USC00365573",
+   "note": "EMSWORTH L/D OHIO RVR (USC00362574, 10.6 km) n'a que 12 années complètes 1991-2020 ; BRADDOCK LOCK 2 (USC00360861, 12.8 km) n'a que 5 années complètes 1991-2020"
+  },
+  {
+   "name": "Buffalo",
+   "country": "US",
+   "lat": 42.88645,
+   "lon": -78.87837,
+   "alt": 191,
+   "geonameId": 5110629,
+   "stationId": "USW00014733",
+   "note": "FORT ERIE (CA006132470, 7.2 km) n'a que 18 années complètes 1991-2020"
+  },
+  {
+   "name": "Burlington (VT)",
+   "country": "US",
+   "lat": 44.47588,
+   "lon": -73.21207,
+   "alt": 61,
+   "geonameId": 5234372,
+   "stationId": "USW00014742"
+  },
+  {
+   "name": "Portland (ME)",
+   "country": "US",
+   "lat": 43.65737,
+   "lon": -70.2589,
+   "alt": 31,
+   "geonameId": 4975802,
+   "stationId": "USW00014764"
+  },
+  {
+   "name": "Boston",
+   "country": "US",
+   "lat": 42.35843,
+   "lon": -71.05977,
+   "alt": 38,
+   "geonameId": 4930956,
+   "stationId": "USW00014739"
+  },
+  {
+   "name": "New York",
+   "country": "US",
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "alt": 57,
+   "geonameId": 5128581,
+   "stationId": "USW00014732",
+   "note": "WORLD TRADE CTR (USC00305816, 0.8 km) n'a que 0 années complètes 1991-2020 ; règle aéroport : NY CITY CNTRL PARK (USW00094728, 7.8 km, 30 années complètes) mesure 2020 GDD mensuels contre 2137 à l'aéroport LAGUARDIA AP (USW00014732, 12.8 km, 30 années complètes) — station urbaine plus fraîche, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 20.9 °C, Tn mois froid -2.6 °C"
+  },
+  {
+   "name": "Philadelphie",
+   "country": "US",
+   "lat": 39.95238,
+   "lon": -75.16362,
+   "alt": 8,
+   "geonameId": 4560349,
+   "stationId": "USW00013739",
+   "note": "règle aéroport : PHILA FRANKLIN INST (USC00366886, 1.0 km, 26 années complètes) mesure 2344 GDD mensuels contre 2186 à l'aéroport PHILA INTL AP (USW00013739, 10.3 km, 30 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 22.2 °C, Tn mois froid -2.2 °C"
+  },
+  {
+   "name": "Washington",
+   "country": "US",
+   "lat": 38.89511,
+   "lon": -77.03637,
+   "alt": 6,
+   "geonameId": 4140963,
+   "stationId": "USW00013743"
+  },
+  {
+   "name": "Raleigh",
+   "country": "US",
+   "lat": 35.7721,
+   "lon": -78.63861,
+   "alt": 99,
+   "geonameId": 4487042,
+   "stationId": "USC00317079"
+  },
+  {
+   "name": "Charlotte",
+   "country": "US",
+   "lat": 35.22709,
+   "lon": -80.84313,
+   "alt": 272,
+   "geonameId": 4460243,
+   "stationId": "USW00013881"
+  },
+  {
+   "name": "Atlanta",
+   "country": "US",
+   "lat": 33.749,
+   "lon": -84.38798,
+   "alt": 336,
+   "geonameId": 4180439,
+   "stationId": "USW00013874"
+  },
+  {
+   "name": "Nashville",
+   "country": "US",
+   "lat": 36.16589,
+   "lon": -86.78444,
+   "alt": 171,
+   "geonameId": 4644585,
+   "stationId": "USW00013897"
+  },
+  {
+   "name": "Dallas",
+   "country": "US",
+   "lat": 32.78306,
+   "lon": -96.80667,
+   "alt": 139,
+   "geonameId": 4684888,
+   "stationId": "USW00013960"
+  },
+  {
+   "name": "Oklahoma City",
+   "country": "US",
+   "lat": 35.46756,
+   "lon": -97.51643,
+   "alt": 395,
+   "geonameId": 4544349,
+   "stationId": "USW00013967",
+   "note": "OKLAHOMA CITY TINKER AFB (USW00013919, 13.3 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Houston",
+   "country": "US",
+   "lat": 29.76328,
+   "lon": -95.36327,
+   "alt": 30,
+   "geonameId": 4699066,
+   "stationId": "USW00012918",
+   "note": "HOUSTON-PORT (USC00414326, 8.3 km) n'a que 16 années complètes 1991-2020"
+  },
+  {
+   "name": "La Nouvelle-Orléans",
+   "country": "US",
+   "lat": 29.95465,
+   "lon": -90.07507,
+   "alt": 18,
+   "geonameId": 4335045,
+   "stationId": "USW00012930",
+   "note": "TERRYTOWN 3S (USC00168941, 6.3 km) n'a que 19 années complètes 1991-2020 ; règle aéroport non appliquée : NEW ORLEANS LAKEFRONT AP (USW00053917, 11.4 km, 26 années complètes) mesure 3560 GDD mensuels contre 3493 (écart 67 ≤ 100)"
+  },
+  {
+   "name": "Miami",
+   "country": "US",
+   "lat": 25.77427,
+   "lon": -80.19366,
+   "alt": 25,
+   "geonameId": 4164138,
+   "stationId": "USW00092811",
+   "note": "règle aéroport non appliquée : MIAMI INTL AP (USW00012839, 12.4 km, 30 années complètes) mesure 3767 GDD mensuels contre 3671 (écart 96 ≤ 100)"
+  },
+  {
+   "name": "Honolulu",
+   "country": "US",
+   "lat": 21.30694,
+   "lon": -157.85833,
+   "alt": 18,
+   "geonameId": 5856195,
+   "stationId": "USC00519397",
+   "note": "règle aéroport non appliquée : HONOLULU INTL AP (USW00022521, 8.6 km, 30 années complètes) mesure 3582 GDD mensuels contre 3491 (écart 91 ≤ 100)"
+  },
+  {
+   "name": "Las Cruces",
+   "country": "US",
+   "lat": 32.31232,
+   "lon": -106.77834,
+   "alt": 1189,
+   "geonameId": 5475352,
+   "stationId": "USC00298535"
+  },
+  {
+   "name": "Fresno",
+   "country": "US",
+   "lat": 36.74773,
+   "lon": -119.77237,
+   "alt": 99,
+   "geonameId": 5350937,
+   "stationId": "USW00093193"
+  },
+  {
+   "name": "Oxnard",
+   "country": "US",
+   "lat": 34.1975,
+   "lon": -119.17705,
+   "alt": 19,
+   "geonameId": 5380184,
+   "stationId": "USW00093110"
+  },
+  {
+   "name": "Fort Myers",
+   "country": "US",
+   "lat": 26.62168,
+   "lon": -81.84059,
+   "alt": 9,
+   "geonameId": 4155995,
+   "stationId": "USW00012835"
+  },
+  {
+   "name": "Valdosta",
+   "country": "US",
+   "lat": 30.83334,
+   "lon": -83.28032,
+   "alt": 71,
+   "geonameId": 4228147,
+   "stationId": "USW00093845",
+   "note": "VALDOSTA 2 S (USC00098974, 3.2 km) n'a que 10 années complètes 1991-2020"
+  },
+  {
+   "name": "San Antonio",
+   "country": "US",
+   "lat": 29.42412,
+   "lon": -98.49363,
+   "alt": 202,
+   "geonameId": 4726206,
+   "stationId": "USW00012970",
+   "note": "SAN ANTONIO INCARNATE WORD (USC00417947, 5.5 km) n'a que 19 années complètes 1991-2020 ; SAN ANTONIO KELLY AFB (USW00012909, 9.8 km) n'a que 2 années complètes 1991-2020"
+  },
+  {
+   "name": "Tucson",
+   "country": "US",
+   "lat": 32.22174,
+   "lon": -110.92648,
+   "alt": 757,
+   "geonameId": 5318313,
+   "stationId": "USW00023160",
+   "note": "TUCSON CAMP AVE EXP (USC00028796, 6.9 km) n'a que 9 années complètes 1991-2020"
+  },
+  {
+   "name": "Santa Fe",
+   "country": "US",
+   "lat": 35.68698,
+   "lon": -105.9378,
+   "alt": 2137,
+   "geonameId": 5490263,
+   "stationId": "USC00298085",
+   "note": "SANTA FE SETON (USC00298088, 9.6 km) n'a que 19 années complètes 1991-2020"
+  },
+  {
+   "name": "Yuma",
+   "country": "US",
+   "lat": 32.72532,
+   "lon": -114.6244,
+   "alt": 43,
+   "geonameId": 5322053,
+   "stationId": "USW00003145",
+   "note": "YUMA QUARTERMASTER DEPOT (USC00029656, 0.4 km) n'a que 9 années complètes 1991-2020 ; PRESA MORELOS (MXN00002037, 9.1 km) n'a que 15 années complètes 1991-2020"
+  },
+  {
+   "name": "Flagstaff",
+   "country": "US",
+   "lat": 35.19807,
+   "lon": -111.65127,
+   "alt": 2108,
+   "geonameId": 5294810,
+   "stationId": "USW00003103"
+  },
+  {
+   "name": "Jacksonville",
+   "country": "US",
+   "lat": 30.33218,
+   "lon": -81.65565,
+   "alt": 12,
+   "geonameId": 4160021,
+   "stationId": "USW00093837"
+  },
+  {
+   "name": "Austin",
+   "country": "US",
+   "lat": 30.26715,
+   "lon": -97.74306,
+   "alt": 165,
+   "geonameId": 4671654,
+   "stationId": "USW00013904",
+   "note": "règle aéroport : AUSTIN-CAMP MABRY (USW00013958, 6.2 km, 30 années complètes) mesure 3468 GDD mensuels contre 3312 à l'aéroport AUSTIN BERGSTROM INTL AP (USW00013904, 11.1 km, 23 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 24.0 °C, Tn mois froid 5.5 °C"
+  },
+  {
+   "name": "Columbus (OH)",
+   "country": "US",
+   "lat": 39.96118,
+   "lon": -82.99879,
+   "alt": 242,
+   "geonameId": 4509177,
+   "stationId": "USW00014821",
+   "note": "COLUMBUS-VALLEY CROSSING (USC00331783, 9.2 km) n'a que 16 années complètes 1991-2020"
+  },
+  {
+   "name": "Indianapolis",
+   "country": "US",
+   "lat": 39.76838,
+   "lon": -86.15804,
+   "alt": 248,
+   "geonameId": 4259418,
+   "stationId": "USW00053842",
+   "note": "règle aéroport : INDIANAPOLIS SE SIDE (USC00124272, 9.6 km, 20 années complètes) mesure 1718 GDD mensuels contre 1911 à l'aéroport INDIANAPOLIS EAGLE CREEK AP (USW00053842, 13.3 km, 24 années complètes) — station urbaine plus fraîche, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 18.0 °C, Tn mois froid -7.0 °C"
+  },
+  {
+   "name": "El Paso",
+   "country": "US",
+   "lat": 31.75872,
+   "lon": -106.48693,
+   "alt": 1137,
+   "geonameId": 5520993,
+   "stationId": "USW00023044",
+   "note": "BIGGS AFB (USW00023019, 11.7 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Memphis",
+   "country": "US",
+   "lat": 35.14953,
+   "lon": -90.04898,
+   "alt": 84,
+   "geonameId": 4641239,
+   "stationId": "USW00013893"
+  },
+  {
+   "name": "Louisville",
+   "country": "US",
+   "lat": 38.25424,
+   "lon": -85.75941,
+   "alt": 143,
+   "geonameId": 4299276,
+   "stationId": "USW00093821"
+  },
+  {
+   "name": "Colorado Springs",
+   "country": "US",
+   "lat": 38.83388,
+   "lon": -104.82136,
+   "alt": 1838,
+   "geonameId": 5417598,
+   "stationId": "USW00093037"
+  },
+  {
+   "name": "Virginia Beach",
+   "country": "US",
+   "lat": 36.85293,
+   "lon": -75.97799,
+   "alt": 4,
+   "geonameId": 4791259,
+   "stationId": "USW00013769"
+  },
+  {
+   "name": "Tampa",
+   "country": "US",
+   "lat": 27.94752,
+   "lon": -82.45843,
+   "alt": 41,
+   "geonameId": 4174757,
+   "stationId": "USW00012842"
+  },
+  {
+   "name": "Tulsa",
+   "country": "US",
+   "lat": 36.15398,
+   "lon": -95.99277,
+   "alt": 226,
+   "geonameId": 4553433,
+   "stationId": "USW00013968"
+  },
+  {
+   "name": "Wichita",
+   "country": "US",
+   "lat": 37.69224,
+   "lon": -97.33754,
+   "alt": 402,
+   "geonameId": 4281730,
+   "stationId": "USW00003928",
+   "note": "WICHITA MCCONNELL AFB (USW00003923, 10.5 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Orlando",
+   "country": "US",
+   "lat": 28.53834,
+   "lon": -81.37924,
+   "alt": 54,
+   "geonameId": 4167147,
+   "stationId": "USW00012841"
+  },
+  {
+   "name": "Cincinnati",
+   "country": "US",
+   "lat": 39.12711,
+   "lon": -84.51439,
+   "alt": 267,
+   "geonameId": 4508722,
+   "stationId": "USC00331515",
+   "note": "règle aéroport non appliquée : CINCINNATI MUNI AP LUNKEN FLD (USW00093812, 8.8 km, 30 années complètes) mesure 1969 GDD mensuels contre 1966 (écart 3 ≤ 100)"
+  },
+  {
+   "name": "Reno",
+   "country": "US",
+   "lat": 39.52963,
+   "lon": -119.8138,
+   "alt": 1380,
+   "geonameId": 5511077,
+   "stationId": "USW00023185"
+  },
+  {
+   "name": "Richmond",
+   "country": "US",
+   "lat": 37.55376,
+   "lon": -77.46026,
+   "alt": 68,
+   "geonameId": 4781708,
+   "stationId": "USW00013740"
+  },
+  {
+   "name": "Little Rock",
+   "country": "US",
+   "lat": 34.74648,
+   "lon": -92.28959,
+   "alt": 105,
+   "geonameId": 4119403,
+   "stationId": "USW00013963"
+  },
+  {
+   "name": "Des Moines",
+   "country": "US",
+   "lat": 41.60054,
+   "lon": -93.60911,
+   "alt": 264,
+   "geonameId": 4853828,
+   "stationId": "USW00014933"
+  },
+  {
+   "name": "Madison",
+   "country": "US",
+   "lat": 43.07305,
+   "lon": -89.40123,
+   "alt": 272,
+   "geonameId": 5261457,
+   "stationId": "USC00470273",
+   "note": "règle aéroport non appliquée : MADISON DANE CO RGNL AP (USW00014837, 8.8 km, 30 années complètes) mesure 1366 GDD mensuels contre 1319 (écart 47 ≤ 100)"
+  },
+  {
+   "name": "Grand Rapids",
+   "country": "US",
+   "lat": 42.96336,
+   "lon": -85.66809,
+   "alt": 205,
+   "geonameId": 4994358,
+   "stationId": "USW00094860"
+  },
+  {
+   "name": "Albany",
+   "country": "US",
+   "lat": 42.65258,
+   "lon": -73.75623,
+   "alt": 50,
+   "geonameId": 5106834,
+   "stationId": "USW00014735"
+  },
+  {
+   "name": "Hartford",
+   "country": "US",
+   "lat": 41.76371,
+   "lon": -72.68509,
+   "alt": 27,
+   "geonameId": 4835797,
+   "stationId": "USW00014752"
+  },
+  {
+   "name": "Providence",
+   "country": "US",
+   "lat": 41.82399,
+   "lon": -71.41283,
+   "alt": -17,
+   "geonameId": 5224151,
+   "stationId": "USW00014765"
+  },
+  {
+   "name": "Sioux Falls",
+   "country": "US",
+   "lat": 43.54369,
+   "lon": -96.72796,
+   "alt": 433,
+   "geonameId": 5231851,
+   "stationId": "USW00014944"
+  },
+  {
+   "name": "Rapid City",
+   "country": "US",
+   "lat": 44.08054,
+   "lon": -103.23101,
+   "alt": 990,
+   "geonameId": 5768233,
+   "stationId": "USC00396948",
+   "note": "ELLSWORTH AFB (USW00024006, 13 km) n'a que 0 années complètes 1991-2020 ; règle aéroport non appliquée : RAPID CITY RGNL AP (USW00024090, 14.6 km, 30 années complètes) mesure 1274 GDD mensuels contre 1331 (écart 57 ≤ 100)"
+  },
+  {
+   "name": "Cheyenne",
+   "country": "US",
+   "lat": 41.13998,
+   "lon": -104.82025,
+   "alt": 1866,
+   "geonameId": 5821086,
+   "stationId": "USW00024018"
+  },
+  {
+   "name": "Helena",
+   "country": "US",
+   "lat": 46.59271,
+   "lon": -112.03611,
+   "alt": 1236,
+   "geonameId": 5656882,
+   "stationId": "USW00024144"
+  },
+  {
+   "name": "Missoula",
+   "country": "US",
+   "lat": 46.87215,
+   "lon": -113.994,
+   "alt": 978,
+   "geonameId": 5666639,
+   "stationId": "USW00024153",
+   "note": "MISSOULA FTS MONTANA (USR0000MMIS, 4.9 km) n'a que 18 années complètes 1991-2020"
+  },
+  {
+   "name": "Bozeman",
+   "country": "US",
+   "lat": 45.67965,
+   "lon": -111.03856,
+   "alt": 1469,
+   "geonameId": 5641727,
+   "stationId": "USC00241044"
+  },
+  {
+   "name": "Bend",
+   "country": "US",
+   "lat": 44.05817,
+   "lon": -121.31531,
+   "alt": 1106,
+   "geonameId": 5713587,
+   "stationId": "USC00350694"
+  },
+  {
+   "name": "Eugene",
+   "country": "US",
+   "lat": 44.05207,
+   "lon": -123.08675,
+   "alt": 132,
+   "geonameId": 5725846,
+   "stationId": "USW00024221"
+  },
+  {
+   "name": "Eureka",
+   "country": "US",
+   "lat": 40.80207,
+   "lon": -124.16367,
+   "alt": 15,
+   "geonameId": 5563397,
+   "stationId": "USW00024213"
+  },
+  {
+   "name": "Santa Barbara",
+   "country": "US",
+   "lat": 34.42083,
+   "lon": -119.69819,
+   "alt": 16,
+   "geonameId": 5392952,
+   "stationId": "USW00023190",
+   "note": "règle aéroport : SANTA BARBARA (USC00047902, 1.3 km, 23 années complètes) mesure 1837 GDD mensuels contre 1568 à l'aéroport SANTA BARBARA MUNI AP (USW00023190, 13.2 km, 26 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 15.6 °C, Tn mois froid 8.0 °C"
+  },
+  {
+   "name": "Palm Springs",
+   "country": "US",
+   "lat": 33.8303,
+   "lon": -116.54529,
+   "alt": 148,
+   "geonameId": 5380668,
+   "stationId": "USW00093138",
+   "note": "PALM SPRINGS (USC00046635, 3.3 km) n'a que 12 années complètes 1991-2020"
+  },
+  {
+   "name": "Juneau",
+   "country": "US",
+   "lat": 58.30194,
+   "lon": -134.41972,
+   "alt": 9,
+   "geonameId": 5554072,
+   "stationId": "USW00025309",
+   "note": "JUNEAU DWTN (USC00504094, 0.6 km) n'a que 9 années complètes 1991-2020"
+  },
+  {
+   "name": "Bakersfield",
+   "country": "US",
+   "lat": 35.37329,
+   "lon": -119.01871,
+   "alt": 130,
+   "geonameId": 5325738,
+   "stationId": "USW00023155",
+   "note": "BAKERSFIELD 5 NW (USC00040444, 5.8 km) n'a que 10 années complètes 1991-2020"
+  },
+  {
+   "name": "Lubbock",
+   "country": "US",
+   "lat": 33.57786,
+   "lon": -101.85517,
+   "alt": 979,
+   "geonameId": 5525577,
+   "stationId": "USW00023042"
+  },
+  {
+   "name": "Amarillo",
+   "country": "US",
+   "lat": 35.222,
+   "lon": -101.8313,
+   "alt": 1124,
+   "geonameId": 5516233,
+   "stationId": "USW00023047"
+  },
+  {
+   "name": "Baltimore",
+   "country": "US",
+   "lat": 39.29038,
+   "lon": -76.61219,
+   "alt": 35,
+   "geonameId": 4347778,
+   "stationId": "USW00093721",
+   "note": "règle aéroport : MARYLAND SCI CTR (USW00093784, 1.0 km, 21 années complètes) mesure 2507 GDD mensuels contre 2100 à l'aéroport BALTIMORE-WASHINGTON INTL AP (USW00093721, 14.4 km, 30 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 22.9 °C, Tn mois froid -1.0 °C"
+  },
+  {
+   "name": "Birmingham (Alabama)",
+   "country": "US",
+   "lat": 33.52066,
+   "lon": -86.80249,
+   "alt": 187,
+   "geonameId": 4049979,
+   "stationId": "USW00013876"
+  },
+  {
+   "name": "Bangor",
+   "country": "US",
+   "lat": 44.79884,
+   "lon": -68.77265,
+   "alt": 7,
+   "geonameId": 4957280,
+   "stationId": "USW00014606"
+  },
+  {
+   "name": "Syracuse",
+   "country": "US",
+   "lat": 43.04812,
+   "lon": -76.14742,
+   "alt": 129,
+   "geonameId": 5140405,
+   "stationId": "USW00014771"
+  },
+  {
+   "name": "Grand Junction",
+   "country": "US",
+   "lat": 39.06387,
+   "lon": -108.55065,
+   "alt": 1403,
+   "geonameId": 5423573,
+   "stationId": "USC00053489",
+   "note": "règle aéroport non appliquée : GRAND JUNCTION WALKER FLD (USW00023066, 7.9 km, 30 années complètes) mesure 1916 GDD mensuels contre 2005 (écart 89 ≤ 100)"
+  },
+  {
+   "name": "Traverse City",
+   "country": "US",
+   "lat": 44.76306,
+   "lon": -85.62063,
+   "alt": 180,
+   "geonameId": 5012495,
+   "stationId": "USW00014850",
+   "note": "TRAVERSE CITY MUNSON (USC00208249, 1.9 km) n'a que 19 années complètes 1991-2020"
+  },
+  {
+   "name": "Rock Hill",
+   "country": "US",
+   "lat": 34.92487,
+   "lon": -81.02508,
+   "alt": 209,
+   "geonameId": 4593142,
+   "stationId": "USW00053871",
+   "note": "règle aéroport : WINTHROP UNIV (USC00389350, 1.8 km, 24 années complètes) mesure 2672 GDD mensuels contre 2558 à l'aéroport ROCK HILL YORK CO AP (USW00053871, 7.1 km, 22 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 21.5 °C, Tn mois froid 0.7 °C"
+  },
+  {
+   "name": "El Cajon",
+   "country": "US",
+   "lat": 32.79477,
+   "lon": -116.96253,
+   "alt": 133,
+   "geonameId": 5345529,
+   "stationId": "USW00003131",
+   "note": "EL CAJON (USC00042706, 3.3 km) n'a que 13 années complètes 1991-2020"
+  },
+  {
+   "name": "Trenton",
+   "country": "US",
+   "lat": 40.21705,
+   "lon": -74.74294,
+   "alt": 23,
+   "geonameId": 5105496,
+   "stationId": "USW00014792"
+  },
+  {
+   "name": "Baton Rouge",
+   "country": "US",
+   "lat": 30.44332,
+   "lon": -91.18747,
+   "alt": 20,
+   "geonameId": 4315588,
+   "stationId": "USC00165620",
+   "note": "règle aéroport non appliquée : BATON ROUGE METRO AP (USW00013970, 11.2 km, 30 années complètes) mesure 3200 GDD mensuels contre 3132 (écart 68 ≤ 100)"
+  },
+  {
+   "name": "Springfield (Missouri)",
+   "country": "US",
+   "lat": 37.21533,
+   "lon": -93.29824,
+   "alt": 399,
+   "geonameId": 4409896,
+   "stationId": "USW00013995",
+   "note": "SPRINGFIELD WBO (USW00093981, 1.7 km) n'a que 7 années complètes 1991-2020"
+  },
+  {
+   "name": "College Station",
+   "country": "US",
+   "lat": 30.62798,
+   "lon": -96.33441,
+   "alt": 107,
+   "geonameId": 4682464,
+   "stationId": "USW00003904"
+  }
+ ]
+}

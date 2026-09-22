@@ -9,7 +9,10 @@ function load(path: string) {
 // Les effectifs attendus viennent des sources (docs/content), pas de littéraux : ces fichiers
 // bougent avec le chantier climat et tools/refs les recopie tels quels.
 const DOCS = new URL('../../../docs/content/', import.meta.url);
-const csvRows = readFileSync(new URL('climate-reference-cities.csv', DOCS), 'utf8').split('\n').map((l) => l.replace(/\r$/, '')).filter(Boolean).length - 1;
+const csvLines = readFileSync(new URL('climate-reference-cities.csv', DOCS), 'utf8').split('\n').map((l) => l.replace(/\r$/, '')).filter(Boolean);
+const csvRows = csvLines.length - 1;
+/** Villes du CSV d'un pays (colonne `pays`, la deuxième ; un nom de ville n'a jamais de « ; »). */
+const csvCountryRows = (code: string) => csvLines.slice(1).filter((l) => l.split(';')[1] === code).length;
 const normalsCount = (name: string) => (JSON.parse(readFileSync(new URL(`climate-normals-${name}.json`, DOCS), 'utf8')) as { cities: unknown[] }).cities.length;
 
 describe('refs/climate', () => {
@@ -49,6 +52,23 @@ describe('refs/climate', () => {
       expect(c.years).toBeGreaterThanOrEqual(20);
     }
     for (const c of ca.cities) if ('missing' in c) expect(typeof c.reason).toBe('string');
+  });
+  it('valide le filet mondial GHCN-Daily (quotidien, `country` sur chaque ville, villes sans station avec leur raison)', () => {
+    const ghcn = climateNormalsSchema.parse(load('../refs/climate/ghcn.json'));
+    expect(ghcn.cities).toHaveLength(normalsCount('ghcn'));
+    const found = ghcn.cities.filter((c) => !('missing' in c));
+    expect(found.length).toBeGreaterThan(0);
+    for (const c of found) {
+      expect(c).toMatchObject({ resolution: 'daily' });
+      expect(typeof c.country).toBe('string');
+      expect(c.gddSummerDaily).not.toBeNull();
+      // Jours sans gel : null seulement quand une des deux gelées moyennes manque (Honolulu, Miami… : pas de gel).
+      if (c.frostFreeDays === null) expect(c.lastSpringFrost === null || c.firstAutumnFrost === null).toBe(true);
+      expect(c.years).toBeGreaterThanOrEqual(20);
+    }
+    for (const c of ghcn.cities) if ('missing' in c) { expect(typeof c.reason).toBe('string'); expect(typeof c.country).toBe('string'); }
+    // Pilote États-Unis (2026-09-22) : chaque ville US du CSV a une entrée (normales ou missing).
+    expect(ghcn.cities.filter((c) => c.country === 'US')).toHaveLength(csvCountryRows('US'));
   });
 });
 

@@ -1,0 +1,10760 @@
+{
+ "_about": "Normales 1991-2020 des villes de référence sans source nationale (filet mondial, par pays : `country` = code pays du CSV), calculées sur les observations quotidiennes GHCN-Daily de la NOAA (NCEI, www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/, readme.txt § III ; données distribuées sans restriction d'usage, œuvre du gouvernement des États-Unis — mention « NOAA NCEI, GHCN-Daily », Menne et al. 2012, doi:10.7289/V5D21VHZ) par tools/refs (src/climate/normals-ghcn.ts, liste data/normals-cities-ghcn.json, source sources/ghcn.ts, cœur normals.ts) — mêmes grandeurs que climate-normals-fr.json (résolution quotidienne : GDD quotidien, dates de gelées, jours sans gel). TN = TMIN, TX = TMAX, TM = (TMIN + TMAX) / 2 (TAVG non utilisé), RR = PRCP ; valeur rejetée par un contrôle qualité (Q_FLAG) = manquante. Station la plus proche à 30 km au plus (pénalité d'altitude 1 km par 10 m) comptant au moins 20 années complètes (≥ 330 jours de TN et de TM) vérifiées sur les données ; règle aéroport (station urbaine et aéroport à ≤ 15 km tous deux complets et à plus de 100 GDD mensuels d'écart : l'aéroport est retenu, la note garde les valeurs du centre) ; villes sans station : missing avec la raison.",
+ "generated": "2026-09-22",
+ "cities": [
+  {
+   "name": "Minneapolis",
+   "country": "US",
+   "station": "MINNEAPOLIS CRYSTAL AP",
+   "id": "USW00094960",
+   "lat": 45.0622,
+   "lon": -93.3511,
+   "alt": 263.3,
+   "years": 23,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -13.2,
+     "tx": -4.4,
+     "tm": -8.8,
+     "rr": 5.7
+    },
+    {
+     "tn": -11.6,
+     "tx": -2.2,
+     "tm": -6.9,
+     "rr": 9.7
+    },
+    {
+     "tn": -4.8,
+     "tx": 5.3,
+     "tm": 0.2,
+     "rr": 26.4
+    },
+    {
+     "tn": 2.1,
+     "tx": 13.8,
+     "tm": 7.9,
+     "rr": 67.9
+    },
+    {
+     "tn": 8.6,
+     "tx": 20.7,
+     "tm": 14.6,
+     "rr": 104.1
+    },
+    {
+     "tn": 14.4,
+     "tx": 25.9,
+     "tm": 20.2,
+     "rr": 110.9
+    },
+    {
+     "tn": 17.4,
+     "tx": 28.9,
+     "tm": 23.2,
+     "rr": 90.3
+    },
+    {
+     "tn": 15.8,
+     "tx": 27.2,
+     "tm": 21.5,
+     "rr": 95.6
+    },
+    {
+     "tn": 11.2,
+     "tx": 23,
+     "tm": 17.1,
+     "rr": 76.8
+    },
+    {
+     "tn": 3.7,
+     "tx": 14.4,
+     "tm": 9,
+     "rr": 59.3
+    },
+    {
+     "tn": -3.1,
+     "tx": 6.1,
+     "tm": 1.5,
+     "rr": 25.8
+    },
+    {
+     "tn": -9.9,
+     "tx": -1.8,
+     "tm": -5.9,
+     "rr": 13.6
+    }
+   ],
+   "tnWarm": 17.4,
+   "warmMonth": "juil.",
+   "txWarm": 28.9,
+   "tnCold": -13.2,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1522,
+   "gddYearDaily": 1535,
+   "gddSummerMonthly": 1426,
+   "frostDays": 152.5,
+   "lastSpringFrost": "2 mai",
+   "firstAutumnFrost": "4 oct.",
+   "frostFreeDays": 155,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 670,
+   "rrWarmHalf": 546,
+   "dryMonths": 5,
+   "distanceKm": 11,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00094960 MINNEAPOLIS CRYSTAL AP à 11 km, 23 années complètes 1991-2020",
+   "note": "règle aéroport : LOWER ST ANTHONY FALLS (USC00214884, 1.3 km, 23 années complètes) mesure 1561 GDD mensuels contre 1426 à l'aéroport MINNEAPOLIS CRYSTAL AP (USW00094960, 11.4 km, 23 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 18.4 °C, Tn mois froid -13.4 °C"
+  },
+  {
+   "name": "Seattle",
+   "country": "US",
+   "station": "SEATTLE BOEING FLD",
+   "id": "USW00024234",
+   "lat": 47.5456,
+   "lon": -122.3147,
+   "alt": 7.6,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 2.9,
+     "tx": 9,
+     "tm": 6,
+     "rr": 131.1
+    },
+    {
+     "tn": 2.7,
+     "tx": 9.9,
+     "tm": 6.3,
+     "rr": 91.7
+    },
+    {
+     "tn": 4.3,
+     "tx": 12.2,
+     "tm": 8.3,
+     "rr": 100.9
+    },
+    {
+     "tn": 6.4,
+     "tx": 15.1,
+     "tm": 10.7,
+     "rr": 66.9
+    },
+    {
+     "tn": 9.6,
+     "tx": 18.9,
+     "tm": 14.2,
+     "rr": 48.6
+    },
+    {
+     "tn": 12.4,
+     "tx": 21.7,
+     "tm": 17,
+     "rr": 29.6
+    },
+    {
+     "tn": 14.6,
+     "tx": 25.1,
+     "tm": 19.8,
+     "rr": 10.4
+    },
+    {
+     "tn": 14.7,
+     "tx": 25,
+     "tm": 19.9,
+     "rr": 17.5
+    },
+    {
+     "tn": 12.4,
+     "tx": 21.6,
+     "tm": 17,
+     "rr": 36.8
+    },
+    {
+     "tn": 8.2,
+     "tx": 15.9,
+     "tm": 12.1,
+     "rr": 89
+    },
+    {
+     "tn": 4.6,
+     "tx": 11.4,
+     "tm": 8,
+     "rr": 146
+    },
+    {
+     "tn": 2.6,
+     "tx": 8.5,
+     "tm": 5.6,
+     "rr": 135.9
+    }
+   ],
+   "tnWarm": 14.7,
+   "warmMonth": "août",
+   "txWarm": 25,
+   "tnCold": 2.6,
+   "coldMonth": "déc.",
+   "monthsTn12": 4,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1275,
+   "gddYearDaily": 1312,
+   "gddSummerMonthly": 1247,
+   "frostDays": 29.7,
+   "lastSpringFrost": "17 mars",
+   "firstAutumnFrost": "16 nov.",
+   "frostFreeDays": 244,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 899,
+   "rrWarmHalf": 210,
+   "dryMonths": 3,
+   "distanceKm": 7,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00024234 SEATTLE BOEING FLD à 7 km, 22 années complètes 1991-2020"
+  },
+  {
+   "name": "Portland (OR)",
+   "country": "US",
+   "station": "PORTLAND KGW-TV",
+   "id": "USC00356749",
+   "lat": 45.5181,
+   "lon": -122.6894,
+   "alt": 48.5,
+   "years": 27,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 3.1,
+     "tx": 8.4,
+     "tm": 5.8,
+     "rr": 158.7
+    },
+    {
+     "tn": 3.7,
+     "tx": 10.3,
+     "tm": 7,
+     "rr": 119.5
+    },
+    {
+     "tn": 4.9,
+     "tx": 13.2,
+     "tm": 9,
+     "rr": 124.1
+    },
+    {
+     "tn": 6.7,
+     "tx": 16,
+     "tm": 11.4,
+     "rr": 91.4
+    },
+    {
+     "tn": 9.7,
+     "tx": 20.1,
+     "tm": 14.9,
+     "rr": 64.3
+    },
+    {
+     "tn": 11.9,
+     "tx": 22.7,
+     "tm": 17.3,
+     "rr": 38.6
+    },
+    {
+     "tn": 14.4,
+     "tx": 26.8,
+     "tm": 20.6,
+     "rr": 10.4
+    },
+    {
+     "tn": 14.8,
+     "tx": 27,
+     "tm": 20.9,
+     "rr": 14.3
+    },
+    {
+     "tn": 12.8,
+     "tx": 23.9,
+     "tm": 18.3,
+     "rr": 41.3
+    },
+    {
+     "tn": 8.9,
+     "tx": 17.2,
+     "tm": 13,
+     "rr": 99.9
+    },
+    {
+     "tn": 5.4,
+     "tx": 11.3,
+     "tm": 8.3,
+     "rr": 163
+    },
+    {
+     "tn": 2.9,
+     "tx": 7.7,
+     "tm": 5.3,
+     "rr": 190.2
+    }
+   ],
+   "tnWarm": 14.8,
+   "warmMonth": "août",
+   "txWarm": 27,
+   "tnCold": 2.9,
+   "coldMonth": "déc.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1435,
+   "gddYearDaily": 1487,
+   "gddSummerMonthly": 1422,
+   "frostDays": 18.4,
+   "lastSpringFrost": "22 févr.",
+   "firstAutumnFrost": "24 nov.",
+   "frostFreeDays": 274,
+   "yearsWithoutSpringFrost": 1,
+   "rrYear": 1095,
+   "rrWarmHalf": 260,
+   "dryMonths": 2,
+   "distanceKm": 1,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00356749 PORTLAND KGW-TV à 1 km, 27 années complètes 1991-2020",
+   "note": "règle aéroport non appliquée : PORTLAND INTL AP (USW00024229, 9.6 km, 30 années complètes) mesure 1466 GDD mensuels contre 1422 (écart 44 ≤ 100)"
+  },
+  {
+   "name": "Spokane",
+   "country": "US",
+   "station": "SPOKANE FELTS FLD",
+   "id": "USW00094176",
+   "lat": 47.6858,
+   "lon": -117.3214,
+   "alt": 594.7,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -3.1,
+     "tx": 2.9,
+     "tm": -0.1,
+     "rr": 49.2
+    },
+    {
+     "tn": -3,
+     "tx": 5.4,
+     "tm": 1.2,
+     "rr": 33.2
+    },
+    {
+     "tn": -0.3,
+     "tx": 10.4,
+     "tm": 5.1,
+     "rr": 46.5
+    },
+    {
+     "tn": 2.5,
+     "tx": 15,
+     "tm": 8.7,
+     "rr": 33.1
+    },
+    {
+     "tn": 6.6,
+     "tx": 20.6,
+     "tm": 13.6,
+     "rr": 41.6
+    },
+    {
+     "tn": 10.3,
+     "tx": 24.3,
+     "tm": 17.3,
+     "rr": 38.6
+    },
+    {
+     "tn": 13.4,
+     "tx": 30.6,
+     "tm": 22,
+     "rr": 10.3
+    },
+    {
+     "tn": 12.8,
+     "tx": 30,
+     "tm": 21.4,
+     "rr": 11
+    },
+    {
+     "tn": 8.4,
+     "tx": 24.1,
+     "tm": 16.2,
+     "rr": 16.4
+    },
+    {
+     "tn": 3.2,
+     "tx": 15.4,
+     "tm": 9.3,
+     "rr": 35.8
+    },
+    {
+     "tn": -0.5,
+     "tx": 7.4,
+     "tm": 3.5,
+     "rr": 48.2
+    },
+    {
+     "tn": -3.4,
+     "tx": 2.6,
+     "tm": -0.4,
+     "rr": 56.8
+    }
+   ],
+   "tnWarm": 13.4,
+   "warmMonth": "juil.",
+   "txWarm": 30.6,
+   "tnCold": -3.4,
+   "coldMonth": "déc.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1320,
+   "gddYearDaily": 1325,
+   "gddSummerMonthly": 1244,
+   "frostDays": 123,
+   "lastSpringFrost": "1 mai",
+   "firstAutumnFrost": "13 oct.",
+   "frostFreeDays": 165,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 418,
+   "rrWarmHalf": 151,
+   "dryMonths": 3,
+   "distanceKm": 9,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00094176 SPOKANE FELTS FLD à 9 km, 22 années complètes 1991-2020"
+  },
+  {
+   "name": "San Francisco",
+   "country": "US",
+   "station": "SAN FRANCISCO DWTN",
+   "id": "USW00023272",
+   "lat": 37.7706,
+   "lon": -122.4269,
+   "alt": 45.7,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 8.3,
+     "tx": 14.7,
+     "tm": 11.5,
+     "rr": 111.7
+    },
+    {
+     "tn": 9,
+     "tx": 16.1,
+     "tm": 12.6,
+     "rr": 110.8
+    },
+    {
+     "tn": 9.5,
+     "tx": 17.1,
+     "tm": 13.3,
+     "rr": 80.1
+    },
+    {
+     "tn": 10,
+     "tx": 17.6,
+     "tm": 13.8,
+     "rr": 40.6
+    },
+    {
+     "tn": 10.9,
+     "tx": 18.2,
+     "tm": 14.5,
+     "rr": 17.7
+    },
+    {
+     "tn": 11.8,
+     "tx": 19.5,
+     "tm": 15.6,
+     "rr": 5
+    },
+    {
+     "tn": 12.6,
+     "tx": 19.5,
+     "tm": 16,
+     "rr": 0.3
+    },
+    {
+     "tn": 13.2,
+     "tx": 20.3,
+     "tm": 16.7,
+     "rr": 1.4
+    },
+    {
+     "tn": 13.3,
+     "tx": 21.6,
+     "tm": 17.4,
+     "rr": 2.6
+    },
+    {
+     "tn": 12.6,
+     "tx": 21.3,
+     "tm": 16.9,
+     "rr": 23.8
+    },
+    {
+     "tn": 10.5,
+     "tx": 17.9,
+     "tm": 14.2,
+     "rr": 66
+    },
+    {
+     "tn": 8.4,
+     "tx": 14.7,
+     "tm": 11.6,
+     "rr": 121.4
+    }
+   ],
+   "tnWarm": 13.3,
+   "warmMonth": "sept.",
+   "txWarm": 21.6,
+   "tnCold": 8.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1256,
+   "gddYearDaily": 1676,
+   "gddSummerMonthly": 1258,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 30,
+   "rrYear": 581,
+   "rrWarmHalf": 68,
+   "dryMonths": 6,
+   "distanceKm": 1,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023272 SAN FRANCISCO DWTN à 1 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Sacramento",
+   "country": "US",
+   "station": "SACRAMENTO AP ASOS",
+   "id": "USW00023232",
+   "lat": 38.5067,
+   "lon": -121.4961,
+   "alt": 5.8,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 4,
+     "tx": 13.3,
+     "tm": 8.6,
+     "rr": 93
+    },
+    {
+     "tn": 5.3,
+     "tx": 16.2,
+     "tm": 10.7,
+     "rr": 88.6
+    },
+    {
+     "tn": 6.9,
+     "tx": 19,
+     "tm": 13,
+     "rr": 68.2
+    },
+    {
+     "tn": 8.3,
+     "tx": 22.2,
+     "tm": 15.2,
+     "rr": 32.1
+    },
+    {
+     "tn": 11.1,
+     "tx": 26.7,
+     "tm": 18.9,
+     "rr": 19.1
+    },
+    {
+     "tn": 13.6,
+     "tx": 31,
+     "tm": 22.3,
+     "rr": 5.8
+    },
+    {
+     "tn": 15.1,
+     "tx": 33.6,
+     "tm": 24.3,
+     "rr": 0
+    },
+    {
+     "tn": 14.9,
+     "tx": 33.1,
+     "tm": 24,
+     "rr": 0.9
+    },
+    {
+     "tn": 13.6,
+     "tx": 31.3,
+     "tm": 22.4,
+     "rr": 2.2
+    },
+    {
+     "tn": 10.2,
+     "tx": 25.9,
+     "tm": 18,
+     "rr": 21.3
+    },
+    {
+     "tn": 6,
+     "tx": 18.2,
+     "tm": 12.1,
+     "rr": 40.2
+    },
+    {
+     "tn": 3.6,
+     "tx": 13.2,
+     "tm": 8.4,
+     "rr": 87.2
+    }
+   ],
+   "tnWarm": 15.1,
+   "warmMonth": "juil.",
+   "txWarm": 33.6,
+   "tnCold": 3.6,
+   "coldMonth": "déc.",
+   "monthsTn12": 4,
+   "monthsTn18": 0,
+   "gddSummerDaily": 2299,
+   "gddYearDaily": 2546,
+   "gddSummerMonthly": 2303,
+   "frostDays": 15.4,
+   "lastSpringFrost": "15 févr.",
+   "firstAutumnFrost": "28 nov.",
+   "frostFreeDays": 286,
+   "yearsWithoutSpringFrost": 1,
+   "rrYear": 458,
+   "rrWarmHalf": 60,
+   "dryMonths": 6,
+   "distanceKm": 8,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023232 SACRAMENTO AP ASOS à 8 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport : SACRAMENTO 5 ESE (USW00023271, 7.2 km, 30 années complètes) mesure 2558 GDD mensuels contre 2303 à l'aéroport SACRAMENTO AP ASOS (USW00023232, 8.3 km, 30 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 16.5 °C, Tn mois froid 5.0 °C"
+  },
+  {
+   "name": "Los Angeles",
+   "country": "US",
+   "station": "LOS ANGELES DOWNTOWN/USC",
+   "id": "USW00093134",
+   "lat": 34.0236,
+   "lon": -118.2911,
+   "alt": 54.6,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 9.7,
+     "tx": 20.4,
+     "tm": 15.1,
+     "rr": 83.7
+    },
+    {
+     "tn": 10.3,
+     "tx": 20.4,
+     "tm": 15.3,
+     "rr": 92.4
+    },
+    {
+     "tn": 11.6,
+     "tx": 21.4,
+     "tm": 16.5,
+     "rr": 56.7
+    },
+    {
+     "tn": 12.9,
+     "tx": 22.8,
+     "tm": 17.9,
+     "rr": 17.5
+    },
+    {
+     "tn": 14.8,
+     "tx": 23.6,
+     "tm": 19.2,
+     "rr": 8
+    },
+    {
+     "tn": 16.5,
+     "tx": 25.6,
+     "tm": 21,
+     "rr": 2.2
+    },
+    {
+     "tn": 18.3,
+     "tx": 28.2,
+     "tm": 23.3,
+     "rr": 0.6
+    },
+    {
+     "tn": 18.8,
+     "tx": 29.3,
+     "tm": 24,
+     "rr": 0.1
+    },
+    {
+     "tn": 18.1,
+     "tx": 28.8,
+     "tm": 23.4,
+     "rr": 3.4
+    },
+    {
+     "tn": 15.7,
+     "tx": 26.3,
+     "tm": 21,
+     "rr": 14.8
+    },
+    {
+     "tn": 12,
+     "tx": 23.2,
+     "tm": 17.6,
+     "rr": 19.8
+    },
+    {
+     "tn": 9.3,
+     "tx": 20,
+     "tm": 14.6,
+     "rr": 63
+    }
+   ],
+   "tnWarm": 18.8,
+   "warmMonth": "août",
+   "txWarm": 29.3,
+   "tnCold": 9.3,
+   "coldMonth": "déc.",
+   "monthsTn12": 7,
+   "monthsTn18": 3,
+   "gddSummerDaily": 2443,
+   "gddYearDaily": 3324,
+   "gddSummerMonthly": 2443,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 30,
+   "rrYear": 362,
+   "rrWarmHalf": 32,
+   "dryMonths": 8,
+   "distanceKm": 5,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00093134 LOS ANGELES DOWNTOWN/USC à 5 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "San Diego",
+   "country": "US",
+   "station": "SAN DIEGO INTL AP",
+   "id": "USW00023188",
+   "lat": 32.7336,
+   "lon": -117.1831,
+   "alt": 4.6,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 10,
+     "tx": 18.9,
+     "tm": 14.4,
+     "rr": 50.3
+    },
+    {
+     "tn": 10.8,
+     "tx": 18.7,
+     "tm": 14.8,
+     "rr": 55.8
+    },
+    {
+     "tn": 12.3,
+     "tx": 19.2,
+     "tm": 15.7,
+     "rr": 37.2
+    },
+    {
+     "tn": 13.7,
+     "tx": 20.2,
+     "tm": 16.9,
+     "rr": 16.5
+    },
+    {
+     "tn": 15.5,
+     "tx": 20.6,
+     "tm": 18.1,
+     "rr": 7
+    },
+    {
+     "tn": 16.9,
+     "tx": 21.7,
+     "tm": 19.3,
+     "rr": 1.2
+    },
+    {
+     "tn": 18.8,
+     "tx": 23.8,
+     "tm": 21.3,
+     "rr": 2.1
+    },
+    {
+     "tn": 19.5,
+     "tx": 25,
+     "tm": 22.3,
+     "rr": 0.2
+    },
+    {
+     "tn": 18.8,
+     "tx": 24.9,
+     "tm": 21.9,
+     "rr": 3
+    },
+    {
+     "tn": 16.3,
+     "tx": 23.4,
+     "tm": 19.8,
+     "rr": 12.7
+    },
+    {
+     "tn": 12.5,
+     "tx": 21.2,
+     "tm": 16.8,
+     "rr": 20
+    },
+    {
+     "tn": 9.7,
+     "tx": 18.6,
+     "tm": 14.2,
+     "rr": 42.4
+    }
+   ],
+   "tnWarm": 19.5,
+   "warmMonth": "août",
+   "txWarm": 25,
+   "tnCold": 9.7,
+   "coldMonth": "déc.",
+   "monthsTn12": 9,
+   "monthsTn18": 3,
+   "gddSummerDaily": 2126,
+   "gddYearDaily": 2910,
+   "gddSummerMonthly": 2127,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 30,
+   "rrYear": 249,
+   "rrWarmHalf": 30,
+   "dryMonths": 8,
+   "distanceKm": 3,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023188 SAN DIEGO INTL AP à 3 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Phoenix",
+   "country": "US",
+   "station": "PHOENIX AP",
+   "id": "USW00023183",
+   "lat": 33.4278,
+   "lon": -112.0036,
+   "alt": 339.2,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 7.7,
+     "tx": 19.9,
+     "tm": 13.8,
+     "rr": 22.1
+    },
+    {
+     "tn": 9.4,
+     "tx": 21.7,
+     "tm": 15.5,
+     "rr": 22.1
+    },
+    {
+     "tn": 12.3,
+     "tx": 25.6,
+     "tm": 19,
+     "rr": 21
+    },
+    {
+     "tn": 15.8,
+     "tx": 29.8,
+     "tm": 22.8,
+     "rr": 5.7
+    },
+    {
+     "tn": 20.7,
+     "tx": 34.8,
+     "tm": 27.7,
+     "rr": 3.2
+    },
+    {
+     "tn": 25.8,
+     "tx": 40.2,
+     "tm": 33,
+     "rr": 0.6
+    },
+    {
+     "tn": 29,
+     "tx": 41.4,
+     "tm": 35.2,
+     "rr": 23
+    },
+    {
+     "tn": 28.5,
+     "tx": 40.6,
+     "tm": 34.6,
+     "rr": 23.6
+    },
+    {
+     "tn": 25.4,
+     "tx": 38.1,
+     "tm": 31.8,
+     "rr": 14.6
+    },
+    {
+     "tn": 18.5,
+     "tx": 31.8,
+     "tm": 25.2,
+     "rr": 14.3
+    },
+    {
+     "tn": 11.9,
+     "tx": 24.8,
+     "tm": 18.3,
+     "rr": 14.6
+    },
+    {
+     "tn": 7.3,
+     "tx": 19.1,
+     "tm": 13.2,
+     "rr": 18.7
+    }
+   ],
+   "tnWarm": 29,
+   "warmMonth": "juil.",
+   "txWarm": 41.4,
+   "tnCold": 7.3,
+   "coldMonth": "déc.",
+   "monthsTn12": 8,
+   "monthsTn18": 6,
+   "gddSummerDaily": 4290,
+   "gddYearDaily": 5205,
+   "gddSummerMonthly": 4290,
+   "frostDays": 0.6,
+   "lastSpringFrost": "12 janv.",
+   "firstAutumnFrost": "28 déc.",
+   "frostFreeDays": 350,
+   "yearsWithoutSpringFrost": 24,
+   "rrYear": 183,
+   "rrWarmHalf": 71,
+   "dryMonths": 12,
+   "distanceKm": 7,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023183 PHOENIX AP à 7 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Las Vegas",
+   "country": "US",
+   "station": "LAS VEGAS AIR TERMINAL",
+   "id": "USW00053123",
+   "lat": 36.2119,
+   "lon": -115.1939,
+   "alt": 667.2,
+   "years": 20,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 3.9,
+     "tx": 14.8,
+     "tm": 9.4,
+     "rr": 15.7
+    },
+    {
+     "tn": 5.7,
+     "tx": 17,
+     "tm": 11.4,
+     "rr": 19.2
+    },
+    {
+     "tn": 9.6,
+     "tx": 21.9,
+     "tm": 15.8,
+     "rr": 7.8
+    },
+    {
+     "tn": 13,
+     "tx": 25.9,
+     "tm": 19.5,
+     "rr": 7.3
+    },
+    {
+     "tn": 18.1,
+     "tx": 31.4,
+     "tm": 24.7,
+     "rr": 2.1
+    },
+    {
+     "tn": 23.4,
+     "tx": 37.9,
+     "tm": 30.6,
+     "rr": 0.3
+    },
+    {
+     "tn": 26.8,
+     "tx": 40.4,
+     "tm": 33.6,
+     "rr": 4
+    },
+    {
+     "tn": 25.4,
+     "tx": 39.1,
+     "tm": 32.2,
+     "rr": 6.9
+    },
+    {
+     "tn": 21.4,
+     "tx": 34.9,
+     "tm": 28.2,
+     "rr": 5.2
+    },
+    {
+     "tn": 14.5,
+     "tx": 27.1,
+     "tm": 20.8,
+     "rr": 10.6
+    },
+    {
+     "tn": 7.8,
+     "tx": 19.8,
+     "tm": 13.8,
+     "rr": 8.4
+    },
+    {
+     "tn": 3.4,
+     "tx": 13.7,
+     "tm": 8.6,
+     "rr": 11.7
+    }
+   ],
+   "tnWarm": 26.8,
+   "warmMonth": "juil.",
+   "txWarm": 40.4,
+   "tnCold": 3.4,
+   "coldMonth": "déc.",
+   "monthsTn12": 7,
+   "monthsTn18": 5,
+   "gddSummerDaily": 3638,
+   "gddYearDaily": 4053,
+   "gddSummerMonthly": 3660,
+   "frostDays": 10.7,
+   "lastSpringFrost": "2 févr.",
+   "firstAutumnFrost": "8 déc.",
+   "frostFreeDays": 309,
+   "yearsWithoutSpringFrost": 2,
+   "rrYear": 99,
+   "rrWarmHalf": 26,
+   "dryMonths": 12,
+   "distanceKm": 7,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00053123 LAS VEGAS AIR TERMINAL à 7 km, 20 années complètes 1991-2020",
+   "note": "N LAS VEGAS (USC00265705, 6.9 km) n'a que 7 années complètes 1991-2020"
+  },
+  {
+   "name": "Albuquerque",
+   "country": "US",
+   "station": "ALBUQUERQUE INTL AP",
+   "id": "USW00023050",
+   "lat": 35.0419,
+   "lon": -106.6156,
+   "alt": 1618.5,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -3.1,
+     "tx": 9.3,
+     "tm": 3.1,
+     "rr": 9.2
+    },
+    {
+     "tn": -1,
+     "tx": 12.5,
+     "tm": 5.8,
+     "rr": 10.9
+    },
+    {
+     "tn": 2.4,
+     "tx": 17.3,
+     "tm": 9.8,
+     "rr": 11.6
+    },
+    {
+     "tn": 6.3,
+     "tx": 21.5,
+     "tm": 13.9,
+     "rr": 13
+    },
+    {
+     "tn": 11.3,
+     "tx": 26.8,
+     "tm": 19.1,
+     "rr": 11.2
+    },
+    {
+     "tn": 16.7,
+     "tx": 32.6,
+     "tm": 24.7,
+     "rr": 14.5
+    },
+    {
+     "tn": 19.3,
+     "tx": 33.2,
+     "tm": 26.2,
+     "rr": 41.7
+    },
+    {
+     "tn": 18.3,
+     "tx": 31.8,
+     "tm": 25.1,
+     "rr": 33.4
+    },
+    {
+     "tn": 14.6,
+     "tx": 28.2,
+     "tm": 21.4,
+     "rr": 29.2
+    },
+    {
+     "tn": 7.8,
+     "tx": 21.7,
+     "tm": 14.8,
+     "rr": 22
+    },
+    {
+     "tn": 1.3,
+     "tx": 14.2,
+     "tm": 7.8,
+     "rr": 14.6
+    },
+    {
+     "tn": -3,
+     "tx": 8.7,
+     "tm": 2.9,
+     "rr": 13.5
+    }
+   ],
+   "tnWarm": 19.3,
+   "warmMonth": "juil.",
+   "txWarm": 33.2,
+   "tnCold": -3.1,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 2,
+   "gddSummerDaily": 2321,
+   "gddYearDaily": 2394,
+   "gddSummerMonthly": 2297,
+   "frostDays": 93,
+   "lastSpringFrost": "9 avr.",
+   "firstAutumnFrost": "4 nov.",
+   "frostFreeDays": 209,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 225,
+   "rrWarmHalf": 143,
+   "dryMonths": 10,
+   "distanceKm": 6,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023050 ALBUQUERQUE INTL AP à 6 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport : ALBUQUERQUE VALLEY (USC00290231, 8.0 km, 29 années complètes) mesure 2084 GDD mensuels contre 2297 à l'aéroport ALBUQUERQUE INTL AP (USW00023050, 5.7 km, 30 années complètes) — station urbaine plus fraîche, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 17.2 °C, Tn mois froid -5.9 °C"
+  },
+  {
+   "name": "Denver",
+   "country": "US",
+   "station": "DENVER-STAPLETON",
+   "id": "USW00023062",
+   "lat": 39.7633,
+   "lon": -104.8694,
+   "alt": 1611.2,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -7.7,
+     "tx": 7.5,
+     "tm": -0.1,
+     "rr": 11.7
+    },
+    {
+     "tn": -6.7,
+     "tx": 8.1,
+     "tm": 0.6,
+     "rr": 13.5
+    },
+    {
+     "tn": -2.3,
+     "tx": 13,
+     "tm": 5.3,
+     "rr": 28.3
+    },
+    {
+     "tn": 1.3,
+     "tx": 16.4,
+     "tm": 8.9,
+     "rr": 42.5
+    },
+    {
+     "tn": 6.6,
+     "tx": 21.5,
+     "tm": 14.1,
+     "rr": 58.2
+    },
+    {
+     "tn": 11.9,
+     "tx": 28.3,
+     "tm": 20.1,
+     "rr": 42.8
+    },
+    {
+     "tn": 15.4,
+     "tx": 31.8,
+     "tm": 23.6,
+     "rr": 53.8
+    },
+    {
+     "tn": 14.2,
+     "tx": 30.4,
+     "tm": 22.3,
+     "rr": 46.5
+    },
+    {
+     "tn": 9.4,
+     "tx": 26.1,
+     "tm": 17.7,
+     "rr": 32.9
+    },
+    {
+     "tn": 2.3,
+     "tx": 18.7,
+     "tm": 10.5,
+     "rr": 24.8
+    },
+    {
+     "tn": -3.4,
+     "tx": 12.1,
+     "tm": 4.4,
+     "rr": 17.7
+    },
+    {
+     "tn": -7.7,
+     "tx": 7.2,
+     "tm": -0.3,
+     "rr": 12
+    }
+   ],
+   "tnWarm": 15.4,
+   "warmMonth": "juil.",
+   "txWarm": 31.8,
+   "tnCold": -7.7,
+   "coldMonth": "déc.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1599,
+   "gddYearDaily": 1629,
+   "gddSummerMonthly": 1480,
+   "frostDays": 155.6,
+   "lastSpringFrost": "7 mai",
+   "firstAutumnFrost": "6 oct.",
+   "frostFreeDays": 152,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 383,
+   "rrWarmHalf": 277,
+   "dryMonths": 6,
+   "distanceKm": 10,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023062 DENVER-STAPLETON à 10 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport à la main (nom sans « AP », non reconnu par isAirport) : WHEAT RIDGE 2 (USC00058995, 11.7 km, 28 années complètes) mesure 1345 GDD mensuels contre 1480 à DENVER-STAPLETON (USW00023062, 10.2 km, 30 années complètes, site de l'ancien aéroport, station officielle de Denver jusqu'en 1995) — écart 135 > 100, Stapleton retenu ; Wheat Ridge : Tn mois chaud 13.7 °C, Tn mois froid -8.2 °C ; DENVER WATER DEPT (USC00052223, 2.3 km) n'a que 19 années complètes 1991-2020 ; DENVER LOWRY AFB (USW00023012, 7.7 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Salt Lake City",
+   "country": "US",
+   "station": "SALT LAKE CITY INTL AP",
+   "id": "USW00024127",
+   "lat": 40.7706,
+   "lon": -111.965,
+   "alt": 1288.4,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -5.2,
+     "tx": 3.6,
+     "tm": -0.8,
+     "rr": 36.3
+    },
+    {
+     "tn": -2.8,
+     "tx": 6.9,
+     "tm": 2,
+     "rr": 33
+    },
+    {
+     "tn": 1.5,
+     "tx": 12.8,
+     "tm": 7.2,
+     "rr": 44.5
+    },
+    {
+     "tn": 4.5,
+     "tx": 16.5,
+     "tm": 10.5,
+     "rr": 54.7
+    },
+    {
+     "tn": 9.3,
+     "tx": 22.4,
+     "tm": 15.8,
+     "rr": 46.3
+    },
+    {
+     "tn": 14.1,
+     "tx": 28.8,
+     "tm": 21.5,
+     "rr": 24
+    },
+    {
+     "tn": 19.2,
+     "tx": 34.3,
+     "tm": 26.7,
+     "rr": 12.5
+    },
+    {
+     "tn": 18.3,
+     "tx": 33,
+     "tm": 25.7,
+     "rr": 14.7
+    },
+    {
+     "tn": 12.6,
+     "tx": 26.9,
+     "tm": 19.7,
+     "rr": 27
+    },
+    {
+     "tn": 5.5,
+     "tx": 18.5,
+     "tm": 12,
+     "rr": 32
+    },
+    {
+     "tn": -0.5,
+     "tx": 10.3,
+     "tm": 4.9,
+     "rr": 33.6
+    },
+    {
+     "tn": -4.7,
+     "tx": 3.7,
+     "tm": -0.5,
+     "rr": 35.7
+    }
+   ],
+   "tnWarm": 19.2,
+   "warmMonth": "juil.",
+   "txWarm": 34.3,
+   "tnCold": -5.2,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 2,
+   "gddSummerDaily": 1985,
+   "gddYearDaily": 2017,
+   "gddSummerMonthly": 1898,
+   "frostDays": 111.9,
+   "lastSpringFrost": "14 avr.",
+   "firstAutumnFrost": "25 oct.",
+   "frostFreeDays": 194,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 394,
+   "rrWarmHalf": 179,
+   "dryMonths": 4,
+   "distanceKm": 6,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00024127 SALT LAKE CITY INTL AP à 6 km, 30 années complètes 1991-2020",
+   "note": "SALT LAKE TRIAD CTR (USC00427606, 1.2 km) n'a que 3 années complètes 1991-2020"
+  },
+  {
+   "name": "Boise",
+   "country": "US",
+   "station": "BOISE AIR TERMINAL",
+   "id": "USW00024131",
+   "lat": 43.5669,
+   "lon": -116.2406,
+   "alt": 860.5,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -3.8,
+     "tx": 3.8,
+     "tm": 0,
+     "rr": 35.9
+    },
+    {
+     "tn": -1.8,
+     "tx": 7.8,
+     "tm": 3,
+     "rr": 25.3
+    },
+    {
+     "tn": 1.4,
+     "tx": 13,
+     "tm": 7.2,
+     "rr": 33.8
+    },
+    {
+     "tn": 3.9,
+     "tx": 16.8,
+     "tm": 10.4,
+     "rr": 31.3
+    },
+    {
+     "tn": 8.3,
+     "tx": 22.4,
+     "tm": 15.4,
+     "rr": 36.8
+    },
+    {
+     "tn": 12.1,
+     "tx": 27.4,
+     "tm": 19.8,
+     "rr": 19
+    },
+    {
+     "tn": 16.4,
+     "tx": 33.7,
+     "tm": 25.1,
+     "rr": 5.4
+    },
+    {
+     "tn": 15.9,
+     "tx": 32.6,
+     "tm": 24.2,
+     "rr": 4.3
+    },
+    {
+     "tn": 11.2,
+     "tx": 26.7,
+     "tm": 18.9,
+     "rr": 10.8
+    },
+    {
+     "tn": 5,
+     "tx": 18.2,
+     "tm": 11.6,
+     "rr": 20.6
+    },
+    {
+     "tn": -0.3,
+     "tx": 9.3,
+     "tm": 4.5,
+     "rr": 30
+    },
+    {
+     "tn": -3.8,
+     "tx": 3.8,
+     "tm": 0,
+     "rr": 38.9
+    }
+   ],
+   "tnWarm": 16.4,
+   "warmMonth": "juil.",
+   "txWarm": 33.7,
+   "tnCold": -3.8,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1779,
+   "gddYearDaily": 1802,
+   "gddSummerMonthly": 1696,
+   "frostDays": 108.2,
+   "lastSpringFrost": "1 mai",
+   "firstAutumnFrost": "17 oct.",
+   "frostFreeDays": 169,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 292,
+   "rrWarmHalf": 108,
+   "dryMonths": 6,
+   "distanceKm": 6,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00024131 BOISE AIR TERMINAL à 6 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Billings",
+   "country": "US",
+   "station": "BILLINGS WTP",
+   "id": "USC00240802",
+   "lat": 45.7717,
+   "lon": -108.4811,
+   "alt": 944,
+   "years": 24,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -9.2,
+     "tx": 4.2,
+     "tm": -2.5,
+     "rr": 12.4
+    },
+    {
+     "tn": -7.6,
+     "tx": 6.4,
+     "tm": -0.6,
+     "rr": 13.2
+    },
+    {
+     "tn": -3.5,
+     "tx": 12.1,
+     "tm": 4.3,
+     "rr": 24.5
+    },
+    {
+     "tn": 1.2,
+     "tx": 16.3,
+     "tm": 8.8,
+     "rr": 47.6
+    },
+    {
+     "tn": 6,
+     "tx": 21.3,
+     "tm": 13.7,
+     "rr": 61.8
+    },
+    {
+     "tn": 10.8,
+     "tx": 26.5,
+     "tm": 18.7,
+     "rr": 62.2
+    },
+    {
+     "tn": 14,
+     "tx": 31.7,
+     "tm": 22.9,
+     "rr": 33.7
+    },
+    {
+     "tn": 12.7,
+     "tx": 31.2,
+     "tm": 22,
+     "rr": 20.9
+    },
+    {
+     "tn": 7.8,
+     "tx": 25.6,
+     "tm": 16.7,
+     "rr": 39
+    },
+    {
+     "tn": 1.7,
+     "tx": 17.3,
+     "tm": 9.5,
+     "rr": 40.6
+    },
+    {
+     "tn": -4,
+     "tx": 9.7,
+     "tm": 2.8,
+     "rr": 16.7
+    },
+    {
+     "tn": -8.4,
+     "tx": 4.3,
+     "tm": -2.1,
+     "rr": 15.5
+    }
+   ],
+   "tnWarm": 14,
+   "warmMonth": "juil.",
+   "txWarm": 31.7,
+   "tnCold": -9.2,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1434,
+   "gddYearDaily": 1450,
+   "gddSummerMonthly": 1347,
+   "frostDays": 154.3,
+   "lastSpringFrost": "8 mai",
+   "firstAutumnFrost": "4 oct.",
+   "frostFreeDays": 148,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 387,
+   "rrWarmHalf": 265,
+   "dryMonths": 6,
+   "distanceKm": 2,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00240802 BILLINGS WTP à 2 km, 24 années complètes 1991-2020",
+   "note": "règle aéroport non appliquée : BILLINGS INTL AP (USW00024033, 4.4 km, 30 années complètes) mesure 1302 GDD mensuels contre 1347 (écart 45 ≤ 100)"
+  },
+  {
+   "name": "Fargo",
+   "country": "US",
+   "station": "FARGO HECTOR INTL AP",
+   "id": "USW00014914",
+   "lat": 46.9242,
+   "lon": -96.812,
+   "alt": 272.8,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -17.5,
+     "tx": -7.7,
+     "tm": -12.6,
+     "rr": 18.1
+    },
+    {
+     "tn": -15.3,
+     "tx": -5.1,
+     "tm": -10.2,
+     "rr": 17.4
+    },
+    {
+     "tn": -7.5,
+     "tx": 2.4,
+     "tm": -2.6,
+     "rr": 31.7
+    },
+    {
+     "tn": 0.2,
+     "tx": 12.3,
+     "tm": 6.2,
+     "rr": 39.1
+    },
+    {
+     "tn": 7.2,
+     "tx": 20.4,
+     "tm": 13.8,
+     "rr": 78.6
+    },
+    {
+     "tn": 13.3,
+     "tx": 25.6,
+     "tm": 19.4,
+     "rr": 109
+    },
+    {
+     "tn": 15.4,
+     "tx": 27.8,
+     "tm": 21.6,
+     "rr": 78.1
+    },
+    {
+     "tn": 14,
+     "tx": 27.1,
+     "tm": 20.5,
+     "rr": 66.1
+    },
+    {
+     "tn": 9.2,
+     "tx": 22.2,
+     "tm": 15.7,
+     "rr": 68
+    },
+    {
+     "tn": 2,
+     "tx": 13.2,
+     "tm": 7.6,
+     "rr": 55
+    },
+    {
+     "tn": -6,
+     "tx": 3.4,
+     "tm": -1.3,
+     "rr": 24.7
+    },
+    {
+     "tn": -13.4,
+     "tx": -4.5,
+     "tm": -8.9,
+     "rr": 22.7
+    }
+   ],
+   "tnWarm": 15.4,
+   "warmMonth": "juil.",
+   "txWarm": 27.8,
+   "tnCold": -17.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1354,
+   "gddYearDaily": 1359,
+   "gddSummerMonthly": 1259,
+   "frostDays": 172.6,
+   "lastSpringFrost": "9 mai",
+   "firstAutumnFrost": "3 oct.",
+   "frostFreeDays": 147,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 608,
+   "rrWarmHalf": 439,
+   "dryMonths": 4,
+   "distanceKm": 5,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014914 FARGO HECTOR INTL AP à 5 km, 30 années complètes 1991-2020",
+   "note": "MOORHEAD (USC00215586, 3.4 km) n'a que 15 années complètes 1991-2020"
+  },
+  {
+   "name": "Duluth",
+   "country": "US",
+   "station": "SUPERIOR",
+   "id": "USC00478349",
+   "lat": 46.7269,
+   "lon": -92.0719,
+   "alt": 185,
+   "years": 23,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -14.6,
+     "tx": -5.3,
+     "tm": -9.9,
+     "rr": 22
+    },
+    {
+     "tn": -12.5,
+     "tx": -2.7,
+     "tm": -7.6,
+     "rr": 22.7
+    },
+    {
+     "tn": -6.1,
+     "tx": 2.3,
+     "tm": -1.9,
+     "rr": 38.5
+    },
+    {
+     "tn": -0.3,
+     "tx": 7.7,
+     "tm": 3.7,
+     "rr": 66.8
+    },
+    {
+     "tn": 4.9,
+     "tx": 14.1,
+     "tm": 9.5,
+     "rr": 85.8
+    },
+    {
+     "tn": 9.7,
+     "tx": 19.5,
+     "tm": 14.6,
+     "rr": 113.3
+    },
+    {
+     "tn": 14.5,
+     "tx": 24.6,
+     "tm": 19.6,
+     "rr": 99.3
+    },
+    {
+     "tn": 14.5,
+     "tx": 23.8,
+     "tm": 19.1,
+     "rr": 100.6
+    },
+    {
+     "tn": 10.1,
+     "tx": 19.3,
+     "tm": 14.7,
+     "rr": 85.9
+    },
+    {
+     "tn": 3.7,
+     "tx": 11.7,
+     "tm": 7.7,
+     "rr": 79.8
+    },
+    {
+     "tn": -3.5,
+     "tx": 4,
+     "tm": 0.3,
+     "rr": 53.7
+    },
+    {
+     "tn": -10.4,
+     "tx": -2.6,
+     "tm": -6.5,
+     "rr": 32.9
+    }
+   ],
+   "tnWarm": 14.5,
+   "warmMonth": "juil.",
+   "txWarm": 24.6,
+   "tnCold": -14.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 912,
+   "gddYearDaily": 915,
+   "gddSummerMonthly": 860,
+   "frostDays": 156.2,
+   "lastSpringFrost": "10 mai",
+   "firstAutumnFrost": "9 oct.",
+   "frostFreeDays": 152,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 762,
+   "rrWarmHalf": 552,
+   "dryMonths": 2,
+   "distanceKm": 7,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00478349 SUPERIOR à 7 km, 23 années complètes 1991-2020"
+  },
+  {
+   "name": "Omaha",
+   "country": "US",
+   "station": "OMAHA EPPLEY AIRFIELD",
+   "id": "USW00014942",
+   "lat": 41.3119,
+   "lon": -95.9019,
+   "alt": 298.7,
+   "years": 28,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -9.7,
+     "tx": 0.7,
+     "tm": -4.5,
+     "rr": 18.8
+    },
+    {
+     "tn": -7.5,
+     "tx": 3.3,
+     "tm": -2.1,
+     "rr": 24.2
+    },
+    {
+     "tn": -1.6,
+     "tx": 10.8,
+     "tm": 4.6,
+     "rr": 45.5
+    },
+    {
+     "tn": 4.6,
+     "tx": 17.5,
+     "tm": 11,
+     "rr": 80.5
+    },
+    {
+     "tn": 11,
+     "tx": 23.3,
+     "tm": 17.2,
+     "rr": 118.4
+    },
+    {
+     "tn": 17,
+     "tx": 28.8,
+     "tm": 22.9,
+     "rr": 112.9
+    },
+    {
+     "tn": 19.6,
+     "tx": 30.8,
+     "tm": 25.2,
+     "rr": 90.2
+    },
+    {
+     "tn": 18.2,
+     "tx": 29.6,
+     "tm": 23.9,
+     "rr": 116.9
+    },
+    {
+     "tn": 12.9,
+     "tx": 25.8,
+     "tm": 19.4,
+     "rr": 75.2
+    },
+    {
+     "tn": 5.8,
+     "tx": 18.3,
+     "tm": 12,
+     "rr": 58.2
+    },
+    {
+     "tn": -1.3,
+     "tx": 9.9,
+     "tm": 4.3,
+     "rr": 36.1
+    },
+    {
+     "tn": -7.2,
+     "tx": 2.8,
+     "tm": -2.2,
+     "rr": 31.2
+    }
+   ],
+   "tnWarm": 19.6,
+   "warmMonth": "juil.",
+   "txWarm": 30.8,
+   "tnCold": -9.7,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 2,
+   "gddSummerDaily": 1996,
+   "gddYearDaily": 2037,
+   "gddSummerMonthly": 1885,
+   "frostDays": 134.3,
+   "lastSpringFrost": "21 avr.",
+   "firstAutumnFrost": "16 oct.",
+   "frostFreeDays": 178,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 816,
+   "rrWarmHalf": 594,
+   "dryMonths": 2,
+   "distanceKm": 7,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014942 OMAHA EPPLEY AIRFIELD à 7 km, 28 années complètes 1991-2020"
+  },
+  {
+   "name": "Kansas City",
+   "country": "US",
+   "station": "KANSAS CITY DWTN AP",
+   "id": "USW00013988",
+   "lat": 39.1278,
+   "lon": -94.5892,
+   "alt": 226.2,
+   "years": 28,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -5.3,
+     "tx": 4.5,
+     "tm": -0.4,
+     "rr": 27.1
+    },
+    {
+     "tn": -3,
+     "tx": 7.4,
+     "tm": 2.2,
+     "rr": 37.1
+    },
+    {
+     "tn": 2.4,
+     "tx": 13.6,
+     "tm": 8,
+     "rr": 51.2
+    },
+    {
+     "tn": 8,
+     "tx": 19.3,
+     "tm": 13.7,
+     "rr": 93.9
+    },
+    {
+     "tn": 14.1,
+     "tx": 24.5,
+     "tm": 19.3,
+     "rr": 133.7
+    },
+    {
+     "tn": 19.6,
+     "tx": 29.8,
+     "tm": 24.7,
+     "rr": 137.3
+    },
+    {
+     "tn": 22.3,
+     "tx": 32.3,
+     "tm": 27.3,
+     "rr": 111.8
+    },
+    {
+     "tn": 21.2,
+     "tx": 31.4,
+     "tm": 26.3,
+     "rr": 117.7
+    },
+    {
+     "tn": 16.2,
+     "tx": 26.9,
+     "tm": 21.6,
+     "rr": 96.5
+    },
+    {
+     "tn": 9.3,
+     "tx": 20,
+     "tm": 14.6,
+     "rr": 79.7
+    },
+    {
+     "tn": 2.5,
+     "tx": 12.6,
+     "tm": 7.6,
+     "rr": 44.8
+    },
+    {
+     "tn": -2.9,
+     "tx": 6.5,
+     "tm": 1.8,
+     "rr": 40.8
+    }
+   ],
+   "tnWarm": 22.3,
+   "warmMonth": "juil.",
+   "txWarm": 32.3,
+   "tnCold": -5.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 3,
+   "gddSummerDaily": 2392,
+   "gddYearDaily": 2498,
+   "gddSummerMonthly": 2373,
+   "frostDays": 92.2,
+   "lastSpringFrost": "3 avr.",
+   "firstAutumnFrost": "1 nov.",
+   "frostFreeDays": 212,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 953,
+   "rrWarmHalf": 691,
+   "dryMonths": 1,
+   "distanceKm": 3,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013988 KANSAS CITY DWTN AP à 3 km, 28 années complètes 1991-2020"
+  },
+  {
+   "name": "St. Louis",
+   "country": "US",
+   "station": "CAHOKIA ST LOUIS DWTN AP",
+   "id": "USW00003960",
+   "lat": 38.5639,
+   "lon": -90.1486,
+   "alt": 123.4,
+   "years": 23,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -4.6,
+     "tx": 5.1,
+     "tm": 0.3,
+     "rr": 61.2
+    },
+    {
+     "tn": -2.9,
+     "tx": 7.5,
+     "tm": 2.3,
+     "rr": 52.8
+    },
+    {
+     "tn": 2,
+     "tx": 13.7,
+     "tm": 7.8,
+     "rr": 84.3
+    },
+    {
+     "tn": 7.5,
+     "tx": 20.1,
+     "tm": 13.8,
+     "rr": 109.1
+    },
+    {
+     "tn": 13.4,
+     "tx": 25.2,
+     "tm": 19.3,
+     "rr": 122.4
+    },
+    {
+     "tn": 18,
+     "tx": 30.1,
+     "tm": 24,
+     "rr": 125.3
+    },
+    {
+     "tn": 20.1,
+     "tx": 31.9,
+     "tm": 26,
+     "rr": 98.1
+    },
+    {
+     "tn": 18.7,
+     "tx": 31,
+     "tm": 24.9,
+     "rr": 86.3
+    },
+    {
+     "tn": 13.9,
+     "tx": 27.6,
+     "tm": 20.8,
+     "rr": 82.3
+    },
+    {
+     "tn": 7.6,
+     "tx": 20.9,
+     "tm": 14.3,
+     "rr": 79.7
+    },
+    {
+     "tn": 1.9,
+     "tx": 13.6,
+     "tm": 7.8,
+     "rr": 74.1
+    },
+    {
+     "tn": -2.6,
+     "tx": 6.9,
+     "tm": 2.2,
+     "rr": 62.4
+    }
+   ],
+   "tnWarm": 20.1,
+   "warmMonth": "juil.",
+   "txWarm": 31.9,
+   "tnCold": -4.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 2,
+   "gddSummerDaily": 2255,
+   "gddYearDaily": 2360,
+   "gddSummerMonthly": 2233,
+   "frostDays": 96.4,
+   "lastSpringFrost": "8 avr.",
+   "firstAutumnFrost": "22 oct.",
+   "frostFreeDays": 196,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1024,
+   "rrWarmHalf": 623,
+   "dryMonths": 0,
+   "distanceKm": 8,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00003960 CAHOKIA ST LOUIS DWTN AP à 8 km, 23 années complètes 1991-2020",
+   "note": "ST LOUIS SCI CTR (USC00237452, 6.3 km) n'a que 18 années complètes 1991-2020 ; CAHOKIA (USC00111160, 6.7 km) n'a que 17 années complètes 1991-2020"
+  },
+  {
+   "name": "Chicago",
+   "country": "US",
+   "station": "CHICAGO MIDWAY AP",
+   "id": "USW00014819",
+   "lat": 41.7842,
+   "lon": -87.7553,
+   "alt": 185.9,
+   "years": 23,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -6.8,
+     "tx": 0.5,
+     "tm": -3.2,
+     "rr": 37.1
+    },
+    {
+     "tn": -5.3,
+     "tx": 2.6,
+     "tm": -1.4,
+     "rr": 38.3
+    },
+    {
+     "tn": -0.1,
+     "tx": 8.7,
+     "tm": 4.3,
+     "rr": 52
+    },
+    {
+     "tn": 5.3,
+     "tx": 15.6,
+     "tm": 10.5,
+     "rr": 91.6
+    },
+    {
+     "tn": 11.1,
+     "tx": 21.6,
+     "tm": 16.4,
+     "rr": 110.9
+    },
+    {
+     "tn": 16.9,
+     "tx": 27,
+     "tm": 21.9,
+     "rr": 102.7
+    },
+    {
+     "tn": 20,
+     "tx": 29.4,
+     "tm": 24.7,
+     "rr": 86.8
+    },
+    {
+     "tn": 19.2,
+     "tx": 28.1,
+     "tm": 23.6,
+     "rr": 103.8
+    },
+    {
+     "tn": 15.1,
+     "tx": 24.8,
+     "tm": 20,
+     "rr": 68
+    },
+    {
+     "tn": 8.1,
+     "tx": 17.4,
+     "tm": 12.7,
+     "rr": 91.6
+    },
+    {
+     "tn": 2,
+     "tx": 10,
+     "tm": 6,
+     "rr": 53.7
+    },
+    {
+     "tn": -4,
+     "tx": 3,
+     "tm": -0.5,
+     "rr": 48.8
+    }
+   ],
+   "tnWarm": 20,
+   "warmMonth": "juil.",
+   "txWarm": 29.4,
+   "tnCold": -6.8,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 2,
+   "gddSummerDaily": 1926,
+   "gddYearDaily": 1974,
+   "gddSummerMonthly": 1834,
+   "frostDays": 106,
+   "lastSpringFrost": "10 avr.",
+   "firstAutumnFrost": "28 oct.",
+   "frostFreeDays": 201,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 878,
+   "rrWarmHalf": 564,
+   "dryMonths": 0,
+   "distanceKm": 11,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014819 CHICAGO MIDWAY AP à 11 km, 23 années complètes 1991-2020"
+  },
+  {
+   "name": "Milwaukee",
+   "country": "US",
+   "station": "MILWAUKEE MITCHELL AP",
+   "id": "USW00014839",
+   "lat": 42.955,
+   "lon": -87.9044,
+   "alt": 203.3,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -8.5,
+     "tx": -1.1,
+     "tm": -4.8,
+     "rr": 45.5
+    },
+    {
+     "tn": -6.9,
+     "tx": 0.7,
+     "tm": -3.1,
+     "rr": 42.8
+    },
+    {
+     "tn": -2.1,
+     "tx": 6.2,
+     "tm": 2.1,
+     "rr": 56
+    },
+    {
+     "tn": 2.9,
+     "tx": 12.1,
+     "tm": 7.5,
+     "rr": 98
+    },
+    {
+     "tn": 8.5,
+     "tx": 18.7,
+     "tm": 13.6,
+     "rr": 89.9
+    },
+    {
+     "tn": 14.4,
+     "tx": 24.4,
+     "tm": 19.4,
+     "rr": 111.2
+    },
+    {
+     "tn": 17.9,
+     "tx": 27.2,
+     "tm": 22.6,
+     "rr": 86.3
+    },
+    {
+     "tn": 17.6,
+     "tx": 26.4,
+     "tm": 22,
+     "rr": 92.8
+    },
+    {
+     "tn": 13.3,
+     "tx": 22.5,
+     "tm": 17.9,
+     "rr": 80.3
+    },
+    {
+     "tn": 6.8,
+     "tx": 15.8,
+     "tm": 11.3,
+     "rr": 70.5
+    },
+    {
+     "tn": 0.3,
+     "tx": 8.2,
+     "tm": 4.2,
+     "rr": 57
+    },
+    {
+     "tn": -5.3,
+     "tx": 1.7,
+     "tm": -1.8,
+     "rr": 48.1
+    }
+   ],
+   "tnWarm": 17.9,
+   "warmMonth": "juil.",
+   "txWarm": 27.2,
+   "tnCold": -8.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1520,
+   "gddYearDaily": 1541,
+   "gddSummerMonthly": 1430,
+   "frostDays": 123,
+   "lastSpringFrost": "23 avr.",
+   "firstAutumnFrost": "23 oct.",
+   "frostFreeDays": 183,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 878,
+   "rrWarmHalf": 558,
+   "dryMonths": 0,
+   "distanceKm": 9,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014839 MILWAUKEE MITCHELL AP à 9 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Detroit",
+   "country": "US",
+   "station": "DETROIT CITY AP",
+   "id": "USW00014822",
+   "lat": 42.4072,
+   "lon": -83.0089,
+   "alt": 189.9,
+   "years": 28,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -6.4,
+     "tx": 0.5,
+     "tm": -2.9,
+     "rr": 36.2
+    },
+    {
+     "tn": -5.6,
+     "tx": 2,
+     "tm": -1.8,
+     "rr": 37.4
+    },
+    {
+     "tn": -1.5,
+     "tx": 7.5,
+     "tm": 3,
+     "rr": 53.6
+    },
+    {
+     "tn": 4,
+     "tx": 14.4,
+     "tm": 9.2,
+     "rr": 67.9
+    },
+    {
+     "tn": 10.2,
+     "tx": 21.1,
+     "tm": 15.6,
+     "rr": 97.1
+    },
+    {
+     "tn": 15.9,
+     "tx": 26.4,
+     "tm": 21.2,
+     "rr": 68.7
+    },
+    {
+     "tn": 18.7,
+     "tx": 28.9,
+     "tm": 23.8,
+     "rr": 80.5
+    },
+    {
+     "tn": 18,
+     "tx": 27.6,
+     "tm": 22.8,
+     "rr": 79.9
+    },
+    {
+     "tn": 13.7,
+     "tx": 23.7,
+     "tm": 18.7,
+     "rr": 81
+    },
+    {
+     "tn": 7.3,
+     "tx": 16.5,
+     "tm": 11.9,
+     "rr": 59.5
+    },
+    {
+     "tn": 1.8,
+     "tx": 9.3,
+     "tm": 5.6,
+     "rr": 60.3
+    },
+    {
+     "tn": -3.1,
+     "tx": 3.1,
+     "tm": 0,
+     "rr": 47
+    }
+   ],
+   "tnWarm": 18.7,
+   "warmMonth": "juil.",
+   "txWarm": 28.9,
+   "tnCold": -6.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 1,
+   "gddSummerDaily": 1735,
+   "gddYearDaily": 1765,
+   "gddSummerMonthly": 1653,
+   "frostDays": 111.1,
+   "lastSpringFrost": "18 avr.",
+   "firstAutumnFrost": "30 oct.",
+   "frostFreeDays": 195,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 497,
+   "rrWarmHalf": 475,
+   "dryMonths": 0,
+   "distanceKm": 9,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014822 DETROIT CITY AP à 9 km, 28 années complètes 1991-2020"
+  },
+  {
+   "name": "Cleveland",
+   "country": "US",
+   "station": "CLEVELAND BURKE LAKEFRONT AP",
+   "id": "USW00004853",
+   "lat": 41.5256,
+   "lon": -81.6692,
+   "alt": 177.4,
+   "years": 21,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -4.8,
+     "tx": 2.1,
+     "tm": -1.4,
+     "rr": 41.9
+    },
+    {
+     "tn": -4,
+     "tx": 3.4,
+     "tm": -0.3,
+     "rr": 39.3
+    },
+    {
+     "tn": -0.2,
+     "tx": 7.7,
+     "tm": 3.7,
+     "rr": 57
+    },
+    {
+     "tn": 5.5,
+     "tx": 14.4,
+     "tm": 9.9,
+     "rr": 78.1
+    },
+    {
+     "tn": 11.9,
+     "tx": 20.6,
+     "tm": 16.3,
+     "rr": 91.5
+    },
+    {
+     "tn": 17.5,
+     "tx": 25.5,
+     "tm": 21.5,
+     "rr": 73.5
+    },
+    {
+     "tn": 20.2,
+     "tx": 27.5,
+     "tm": 23.9,
+     "rr": 79.1
+    },
+    {
+     "tn": 19.6,
+     "tx": 26.8,
+     "tm": 23.2,
+     "rr": 88.7
+    },
+    {
+     "tn": 15.9,
+     "tx": 23.7,
+     "tm": 19.8,
+     "rr": 78.5
+    },
+    {
+     "tn": 9.7,
+     "tx": 17.2,
+     "tm": 13.4,
+     "rr": 79.7
+    },
+    {
+     "tn": 4.1,
+     "tx": 11.1,
+     "tm": 7.6,
+     "rr": 61.9
+    },
+    {
+     "tn": -1.1,
+     "tx": 4.9,
+     "tm": 1.9,
+     "rr": 53.4
+    }
+   ],
+   "tnWarm": 20.2,
+   "warmMonth": "juil.",
+   "txWarm": 27.5,
+   "tnCold": -4.8,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 2,
+   "gddSummerDaily": 1853,
+   "gddYearDaily": 1913,
+   "gddSummerMonthly": 1779,
+   "frostDays": 91.6,
+   "lastSpringFrost": "6 avr.",
+   "firstAutumnFrost": "16 nov.",
+   "frostFreeDays": 224,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 831,
+   "rrWarmHalf": 489,
+   "dryMonths": 0,
+   "distanceKm": 4,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00004853 CLEVELAND BURKE LAKEFRONT AP à 4 km, 21 années complètes 1991-2020"
+  },
+  {
+   "name": "Pittsburgh",
+   "country": "US",
+   "station": "MCKEESPORT",
+   "id": "USC00365573",
+   "lat": 40.3392,
+   "lon": -79.8603,
+   "alt": 225.6,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -5.9,
+     "tx": 3.4,
+     "tm": -1.2,
+     "rr": 79
+    },
+    {
+     "tn": -5.5,
+     "tx": 4.9,
+     "tm": -0.3,
+     "rr": 55.4
+    },
+    {
+     "tn": -1.7,
+     "tx": 10.3,
+     "tm": 4.3,
+     "rr": 78.6
+    },
+    {
+     "tn": 3.7,
+     "tx": 17.7,
+     "tm": 10.7,
+     "rr": 95.3
+    },
+    {
+     "tn": 9,
+     "tx": 22.9,
+     "tm": 16,
+     "rr": 100.8
+    },
+    {
+     "tn": 13.8,
+     "tx": 27.2,
+     "tm": 20.5,
+     "rr": 124.8
+    },
+    {
+     "tn": 16.4,
+     "tx": 29.1,
+     "tm": 22.8,
+     "rr": 105.3
+    },
+    {
+     "tn": 15.7,
+     "tx": 28.4,
+     "tm": 22.1,
+     "rr": 88.4
+    },
+    {
+     "tn": 11.9,
+     "tx": 24.7,
+     "tm": 18.3,
+     "rr": 88.5
+    },
+    {
+     "tn": 5.7,
+     "tx": 18.2,
+     "tm": 11.9,
+     "rr": 79.8
+    },
+    {
+     "tn": 0.2,
+     "tx": 11.1,
+     "tm": 5.7,
+     "rr": 76.5
+    },
+    {
+     "tn": -3.4,
+     "tx": 5.7,
+     "tm": 1.2,
+     "rr": 90.5
+    }
+   ],
+   "tnWarm": 16.4,
+   "warmMonth": "juil.",
+   "txWarm": 29.1,
+   "tnCold": -5.9,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1627,
+   "gddYearDaily": 1673,
+   "gddSummerMonthly": 1603,
+   "frostDays": 121.3,
+   "lastSpringFrost": "2 mai",
+   "firstAutumnFrost": "18 oct.",
+   "frostFreeDays": 169,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1032,
+   "rrWarmHalf": 603,
+   "dryMonths": 0,
+   "distanceKm": 16,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00365573 MCKEESPORT à 16 km, 22 années complètes 1991-2020",
+   "note": "EMSWORTH L/D OHIO RVR (USC00362574, 10.6 km) n'a que 12 années complètes 1991-2020 ; BRADDOCK LOCK 2 (USC00360861, 12.8 km) n'a que 5 années complètes 1991-2020"
+  },
+  {
+   "name": "Buffalo",
+   "country": "US",
+   "station": "BUFFALO",
+   "id": "USW00014733",
+   "lat": 42.9489,
+   "lon": -78.7367,
+   "alt": 240.8,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -7.2,
+     "tx": 0.2,
+     "tm": -3.5,
+     "rr": 85
+    },
+    {
+     "tn": -6.9,
+     "tx": 0.8,
+     "tm": -3.1,
+     "rr": 63.3
+    },
+    {
+     "tn": -3.1,
+     "tx": 5.6,
+     "tm": 1.2,
+     "rr": 73.3
+    },
+    {
+     "tn": 2.5,
+     "tx": 12.7,
+     "tm": 7.6,
+     "rr": 85.6
+    },
+    {
+     "tn": 9.1,
+     "tx": 19.7,
+     "tm": 14.4,
+     "rr": 85.7
+    },
+    {
+     "tn": 14.5,
+     "tx": 24.4,
+     "tm": 19.4,
+     "rr": 85.5
+    },
+    {
+     "tn": 17.3,
+     "tx": 26.9,
+     "tm": 22.1,
+     "rr": 82.1
+    },
+    {
+     "tn": 16.5,
+     "tx": 26.2,
+     "tm": 21.4,
+     "rr": 82
+    },
+    {
+     "tn": 12.5,
+     "tx": 22.5,
+     "tm": 17.5,
+     "rr": 104.1
+    },
+    {
+     "tn": 6.6,
+     "tx": 15.5,
+     "tm": 11,
+     "rr": 102.4
+    },
+    {
+     "tn": 1.2,
+     "tx": 8.9,
+     "tm": 5,
+     "rr": 88.9
+    },
+    {
+     "tn": -3.6,
+     "tx": 3,
+     "tm": -0.3,
+     "rr": 95.3
+    }
+   ],
+   "tnWarm": 17.3,
+   "warmMonth": "juil.",
+   "txWarm": 26.9,
+   "tnCold": -7.2,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1491,
+   "gddYearDaily": 1514,
+   "gddSummerMonthly": 1403,
+   "frostDays": 124,
+   "lastSpringFrost": "23 avr.",
+   "firstAutumnFrost": "23 oct.",
+   "frostFreeDays": 183,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1033,
+   "rrWarmHalf": 525,
+   "dryMonths": 0,
+   "distanceKm": 13,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014733 BUFFALO à 13 km, 30 années complètes 1991-2020",
+   "note": "FORT ERIE (CA006132470, 7.2 km) n'a que 18 années complètes 1991-2020"
+  },
+  {
+   "name": "Burlington (VT)",
+   "country": "US",
+   "station": "BURLINGTON INTL AP",
+   "id": "USW00014742",
+   "lat": 44.4683,
+   "lon": -73.15,
+   "alt": 101.2,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -11.2,
+     "tx": -2.1,
+     "tm": -6.6,
+     "rr": 54.1
+    },
+    {
+     "tn": -10.5,
+     "tx": -0.6,
+     "tm": -5.5,
+     "rr": 44.9
+    },
+    {
+     "tn": -5.3,
+     "tx": 4.6,
+     "tm": -0.4,
+     "rr": 57
+    },
+    {
+     "tn": 1.5,
+     "tx": 12.6,
+     "tm": 7,
+     "rr": 78
+    },
+    {
+     "tn": 8.1,
+     "tx": 20.2,
+     "tm": 14.2,
+     "rr": 95.6
+    },
+    {
+     "tn": 13.4,
+     "tx": 25,
+     "tm": 19.2,
+     "rr": 108.1
+    },
+    {
+     "tn": 16.3,
+     "tx": 27.6,
+     "tm": 22,
+     "rr": 103.2
+    },
+    {
+     "tn": 15.3,
+     "tx": 26.7,
+     "tm": 21,
+     "rr": 90
+    },
+    {
+     "tn": 11,
+     "tx": 22.2,
+     "tm": 16.6,
+     "rr": 93.2
+    },
+    {
+     "tn": 4.9,
+     "tx": 14.6,
+     "tm": 9.7,
+     "rr": 97.3
+    },
+    {
+     "tn": -0.5,
+     "tx": 7.7,
+     "tm": 3.6,
+     "rr": 68.5
+    },
+    {
+     "tn": -6.5,
+     "tx": 1.3,
+     "tm": -2.6,
+     "rr": 63.5
+    }
+   ],
+   "tnWarm": 16.3,
+   "warmMonth": "juil.",
+   "txWarm": 27.6,
+   "tnCold": -11.2,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1412,
+   "gddYearDaily": 1426,
+   "gddSummerMonthly": 1316,
+   "frostDays": 145,
+   "lastSpringFrost": "3 mai",
+   "firstAutumnFrost": "9 oct.",
+   "frostFreeDays": 159,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 953,
+   "rrWarmHalf": 568,
+   "dryMonths": 0,
+   "distanceKm": 5,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014742 BURLINGTON INTL AP à 5 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Portland (ME)",
+   "country": "US",
+   "station": "PORTLAND JETPORT",
+   "id": "USW00014764",
+   "lat": 43.6425,
+   "lon": -70.3045,
+   "alt": 13.4,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -9.6,
+     "tx": 0,
+     "tm": -4.8,
+     "rr": 89
+    },
+    {
+     "tn": -8.6,
+     "tx": 1.5,
+     "tm": -3.5,
+     "rr": 89.7
+    },
+    {
+     "tn": -3.8,
+     "tx": 5.6,
+     "tm": 0.9,
+     "rr": 103.7
+    },
+    {
+     "tn": 1.5,
+     "tx": 12,
+     "tm": 6.7,
+     "rr": 112
+    },
+    {
+     "tn": 7.1,
+     "tx": 17.7,
+     "tm": 12.4,
+     "rr": 93.3
+    },
+    {
+     "tn": 12.3,
+     "tx": 23,
+     "tm": 17.6,
+     "rr": 105.3
+    },
+    {
+     "tn": 15.8,
+     "tx": 26.2,
+     "tm": 21,
+     "rr": 87.2
+    },
+    {
+     "tn": 15,
+     "tx": 25.8,
+     "tm": 20.4,
+     "rr": 90.7
+    },
+    {
+     "tn": 10.8,
+     "tx": 21.6,
+     "tm": 16.2,
+     "rr": 95.7
+    },
+    {
+     "tn": 4.6,
+     "tx": 15.1,
+     "tm": 9.8,
+     "rr": 133.4
+    },
+    {
+     "tn": -0.6,
+     "tx": 8.9,
+     "tm": 4.2,
+     "rr": 107.9
+    },
+    {
+     "tn": -5.8,
+     "tx": 3.3,
+     "tm": -1.2,
+     "rr": 114.3
+    }
+   ],
+   "tnWarm": 15.8,
+   "warmMonth": "juil.",
+   "txWarm": 26.2,
+   "tnCold": -9.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1231,
+   "gddYearDaily": 1240,
+   "gddSummerMonthly": 1152,
+   "frostDays": 144.3,
+   "lastSpringFrost": "1 mai",
+   "firstAutumnFrost": "11 oct.",
+   "frostFreeDays": 163,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1222,
+   "rrWarmHalf": 584,
+   "dryMonths": 0,
+   "distanceKm": 4,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014764 PORTLAND JETPORT à 4 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Boston",
+   "country": "US",
+   "station": "BOSTON",
+   "id": "USW00014739",
+   "lat": 42.3606,
+   "lon": -71.0097,
+   "alt": 3.4,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -4.8,
+     "tx": 2.9,
+     "tm": -1,
+     "rr": 86.1
+    },
+    {
+     "tn": -4,
+     "tx": 4.1,
+     "tm": 0.1,
+     "rr": 81.5
+    },
+    {
+     "tn": -0.4,
+     "tx": 7.7,
+     "tm": 3.6,
+     "rr": 105.9
+    },
+    {
+     "tn": 4.9,
+     "tx": 13.7,
+     "tm": 9.3,
+     "rr": 92.1
+    },
+    {
+     "tn": 10.2,
+     "tx": 19.3,
+     "tm": 14.7,
+     "rr": 82.5
+    },
+    {
+     "tn": 15.5,
+     "tx": 24.7,
+     "tm": 20.1,
+     "rr": 98.9
+    },
+    {
+     "tn": 19,
+     "tx": 28,
+     "tm": 23.5,
+     "rr": 83
+    },
+    {
+     "tn": 18.5,
+     "tx": 27,
+     "tm": 22.8,
+     "rr": 80
+    },
+    {
+     "tn": 14.6,
+     "tx": 23,
+     "tm": 18.8,
+     "rr": 90.3
+    },
+    {
+     "tn": 8.7,
+     "tx": 16.9,
+     "tm": 12.8,
+     "rr": 102.3
+    },
+    {
+     "tn": 3.4,
+     "tx": 11.1,
+     "tm": 7.2,
+     "rr": 92.9
+    },
+    {
+     "tn": -1.4,
+     "tx": 5.8,
+     "tm": 2.2,
+     "rr": 109.2
+    }
+   ],
+   "tnWarm": 19,
+   "warmMonth": "juil.",
+   "txWarm": 28,
+   "tnCold": -4.8,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 2,
+   "gddSummerDaily": 1679,
+   "gddYearDaily": 1716,
+   "gddSummerMonthly": 1615,
+   "frostDays": 91.8,
+   "lastSpringFrost": "3 avr.",
+   "firstAutumnFrost": "10 nov.",
+   "frostFreeDays": 221,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1105,
+   "rrWarmHalf": 527,
+   "dryMonths": 0,
+   "distanceKm": 4,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014739 BOSTON à 4 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "New York",
+   "country": "US",
+   "station": "LAGUARDIA AP",
+   "id": "USW00014732",
+   "lat": 40.7794,
+   "lon": -73.8803,
+   "alt": 3,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -2.1,
+     "tx": 4.5,
+     "tm": 1.2,
+     "rr": 82.5
+    },
+    {
+     "tn": -1.4,
+     "tx": 5.9,
+     "tm": 2.2,
+     "rr": 74.3
+    },
+    {
+     "tn": 2.1,
+     "tx": 9.9,
+     "tm": 6,
+     "rr": 101.8
+    },
+    {
+     "tn": 7.5,
+     "tx": 16.2,
+     "tm": 11.8,
+     "rr": 97.7
+    },
+    {
+     "tn": 12.9,
+     "tx": 21.9,
+     "tm": 17.4,
+     "rr": 91
+    },
+    {
+     "tn": 18.4,
+     "tx": 27.1,
+     "tm": 22.8,
+     "rr": 102.5
+    },
+    {
+     "tn": 21.9,
+     "tx": 30.1,
+     "tm": 26,
+     "rr": 109.1
+    },
+    {
+     "tn": 21.4,
+     "tx": 29.1,
+     "tm": 25.2,
+     "rr": 112
+    },
+    {
+     "tn": 17.7,
+     "tx": 25,
+     "tm": 21.4,
+     "rr": 98.6
+    },
+    {
+     "tn": 11.6,
+     "tx": 18.8,
+     "tm": 15.2,
+     "rr": 96.7
+    },
+    {
+     "tn": 6,
+     "tx": 12.6,
+     "tm": 9.3,
+     "rr": 80.1
+    },
+    {
+     "tn": 1.2,
+     "tx": 7.4,
+     "tm": 4.3,
+     "rr": 103.6
+    }
+   ],
+   "tnWarm": 21.9,
+   "warmMonth": "juil.",
+   "txWarm": 30.1,
+   "tnCold": -2.1,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 3,
+   "gddSummerDaily": 2169,
+   "gddYearDaily": 2242,
+   "gddSummerMonthly": 2137,
+   "frostDays": 62.1,
+   "lastSpringFrost": "28 mars",
+   "firstAutumnFrost": "25 nov.",
+   "frostFreeDays": 242,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1150,
+   "rrWarmHalf": 611,
+   "dryMonths": 0,
+   "distanceKm": 13,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014732 LAGUARDIA AP à 13 km, 30 années complètes 1991-2020",
+   "note": "WORLD TRADE CTR (USC00305816, 0.8 km) n'a que 0 années complètes 1991-2020 ; règle aéroport : NY CITY CNTRL PARK (USW00094728, 7.8 km, 30 années complètes) mesure 2020 GDD mensuels contre 2137 à l'aéroport LAGUARDIA AP (USW00014732, 12.8 km, 30 années complètes) — station urbaine plus fraîche, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 20.9 °C, Tn mois froid -2.6 °C"
+  },
+  {
+   "name": "Philadelphie",
+   "country": "US",
+   "station": "PHILA INTL AP",
+   "id": "USW00013739",
+   "lat": 39.8733,
+   "lon": -75.2269,
+   "alt": 2.1,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -2.9,
+     "tx": 5.2,
+     "tm": 1.1,
+     "rr": 79.5
+    },
+    {
+     "tn": -2.1,
+     "tx": 6.8,
+     "tm": 2.4,
+     "rr": 69.9
+    },
+    {
+     "tn": 1.7,
+     "tx": 11.5,
+     "tm": 6.6,
+     "rr": 100.5
+    },
+    {
+     "tn": 7.2,
+     "tx": 18.1,
+     "tm": 12.7,
+     "rr": 88.2
+    },
+    {
+     "tn": 12.8,
+     "tx": 23.5,
+     "tm": 18.1,
+     "rr": 84.9
+    },
+    {
+     "tn": 18.2,
+     "tx": 28.4,
+     "tm": 23.3,
+     "rr": 102.6
+    },
+    {
+     "tn": 21.3,
+     "tx": 31,
+     "tm": 26.2,
+     "rr": 111.4
+    },
+    {
+     "tn": 20.4,
+     "tx": 29.8,
+     "tm": 25.1,
+     "rr": 108.9
+    },
+    {
+     "tn": 16.5,
+     "tx": 26,
+     "tm": 21.3,
+     "rr": 111.8
+    },
+    {
+     "tn": 10,
+     "tx": 19.5,
+     "tm": 14.8,
+     "rr": 88.2
+    },
+    {
+     "tn": 4.2,
+     "tx": 13.3,
+     "tm": 8.8,
+     "rr": 73.8
+    },
+    {
+     "tn": 0,
+     "tx": 7.8,
+     "tm": 3.9,
+     "rr": 100.8
+    }
+   ],
+   "tnWarm": 21.3,
+   "warmMonth": "juil.",
+   "txWarm": 31,
+   "tnCold": -2.9,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 3,
+   "gddSummerDaily": 2215,
+   "gddYearDaily": 2292,
+   "gddSummerMonthly": 2186,
+   "frostDays": 77.5,
+   "lastSpringFrost": "30 mars",
+   "firstAutumnFrost": "12 nov.",
+   "frostFreeDays": 227,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1121,
+   "rrWarmHalf": 608,
+   "dryMonths": 0,
+   "distanceKm": 10,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013739 PHILA INTL AP à 10 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport : PHILA FRANKLIN INST (USC00366886, 1.0 km, 26 années complètes) mesure 2344 GDD mensuels contre 2186 à l'aéroport PHILA INTL AP (USW00013739, 10.3 km, 30 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 22.2 °C, Tn mois froid -2.2 °C"
+  },
+  {
+   "name": "Washington",
+   "country": "US",
+   "station": "WASHINGTON REAGAN NATL AP",
+   "id": "USW00013743",
+   "lat": 38.8472,
+   "lon": -77.0344,
+   "alt": 4,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -1.3,
+     "tx": 6.9,
+     "tm": 2.8,
+     "rr": 72.7
+    },
+    {
+     "tn": -0.3,
+     "tx": 8.8,
+     "tm": 4.2,
+     "rr": 66.4
+    },
+    {
+     "tn": 3.4,
+     "tx": 13.4,
+     "tm": 8.4,
+     "rr": 88.9
+    },
+    {
+     "tn": 8.8,
+     "tx": 19.7,
+     "tm": 14.3,
+     "rr": 81.5
+    },
+    {
+     "tn": 14.2,
+     "tx": 24.5,
+     "tm": 19.3,
+     "rr": 100.2
+    },
+    {
+     "tn": 19.4,
+     "tx": 29.3,
+     "tm": 24.3,
+     "rr": 106.7
+    },
+    {
+     "tn": 22.2,
+     "tx": 31.7,
+     "tm": 27,
+     "rr": 109.9
+    },
+    {
+     "tn": 21.4,
+     "tx": 30.7,
+     "tm": 26.1,
+     "rr": 82.6
+    },
+    {
+     "tn": 17.6,
+     "tx": 26.8,
+     "tm": 22.2,
+     "rr": 99.8
+    },
+    {
+     "tn": 10.9,
+     "tx": 20.5,
+     "tm": 15.7,
+     "rr": 92.9
+    },
+    {
+     "tn": 5.1,
+     "tx": 14.3,
+     "tm": 9.7,
+     "rr": 73.8
+    },
+    {
+     "tn": 1.1,
+     "tx": 9,
+     "tm": 5.1,
+     "rr": 86.7
+    }
+   ],
+   "tnWarm": 22.2,
+   "warmMonth": "juil.",
+   "txWarm": 31.7,
+   "tnCold": -1.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 3,
+   "gddSummerDaily": 2431,
+   "gddYearDaily": 2553,
+   "gddSummerMonthly": 2415,
+   "frostDays": 60.3,
+   "lastSpringFrost": "25 mars",
+   "firstAutumnFrost": "18 nov.",
+   "frostFreeDays": 238,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1062,
+   "rrWarmHalf": 581,
+   "dryMonths": 0,
+   "distanceKm": 5,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013743 WASHINGTON REAGAN NATL AP à 5 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Raleigh",
+   "country": "US",
+   "station": "RALEIGH STATE UNIV",
+   "id": "USC00317079",
+   "lat": 35.7908,
+   "lon": -78.6989,
+   "alt": 121.9,
+   "years": 24,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 0,
+     "tx": 10.6,
+     "tm": 5.3,
+     "rr": 90.4
+    },
+    {
+     "tn": 0.9,
+     "tx": 12.6,
+     "tm": 6.7,
+     "rr": 79.2
+    },
+    {
+     "tn": 4.5,
+     "tx": 16.7,
+     "tm": 10.5,
+     "rr": 105.6
+    },
+    {
+     "tn": 9.5,
+     "tx": 22.1,
+     "tm": 15.8,
+     "rr": 90.1
+    },
+    {
+     "tn": 14.5,
+     "tx": 26.5,
+     "tm": 20.5,
+     "rr": 98.5
+    },
+    {
+     "tn": 19.1,
+     "tx": 30.3,
+     "tm": 24.7,
+     "rr": 120.9
+    },
+    {
+     "tn": 21.4,
+     "tx": 32.2,
+     "tm": 26.8,
+     "rr": 120.1
+    },
+    {
+     "tn": 20.6,
+     "tx": 31.1,
+     "tm": 25.8,
+     "rr": 121.8
+    },
+    {
+     "tn": 17.3,
+     "tx": 27.7,
+     "tm": 22.5,
+     "rr": 150.7
+    },
+    {
+     "tn": 10.6,
+     "tx": 22.2,
+     "tm": 16.4,
+     "rr": 97.1
+    },
+    {
+     "tn": 4.9,
+     "tx": 16.4,
+     "tm": 10.6,
+     "rr": 92.1
+    },
+    {
+     "tn": 1.8,
+     "tx": 12.3,
+     "tm": 7,
+     "rr": 96
+    }
+   ],
+   "tnWarm": 21.4,
+   "warmMonth": "juil.",
+   "txWarm": 32.2,
+   "tnCold": 0,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 3,
+   "gddSummerDaily": 2505,
+   "gddYearDaily": 2715,
+   "gddSummerMonthly": 2527,
+   "frostDays": 54.4,
+   "lastSpringFrost": "26 mars",
+   "firstAutumnFrost": "10 nov.",
+   "frostFreeDays": 229,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1264,
+   "rrWarmHalf": 702,
+   "dryMonths": 0,
+   "distanceKm": 6,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00317079 RALEIGH STATE UNIV à 6 km, 24 années complètes 1991-2020"
+  },
+  {
+   "name": "Charlotte",
+   "country": "US",
+   "station": "CHARLOTTE DOUGLAS AP",
+   "id": "USW00013881",
+   "lat": 35.2225,
+   "lon": -80.9544,
+   "alt": 222.5,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -0.1,
+     "tx": 11.2,
+     "tm": 5.6,
+     "rr": 88.6
+    },
+    {
+     "tn": 1.6,
+     "tx": 13.6,
+     "tm": 7.6,
+     "rr": 79.3
+    },
+    {
+     "tn": 5.1,
+     "tx": 17.8,
+     "tm": 11.4,
+     "rr": 100.5
+    },
+    {
+     "tn": 9.5,
+     "tx": 22.8,
+     "tm": 16.2,
+     "rr": 97.6
+    },
+    {
+     "tn": 14.5,
+     "tx": 26.7,
+     "tm": 20.6,
+     "rr": 85.4
+    },
+    {
+     "tn": 19,
+     "tx": 30.4,
+     "tm": 24.7,
+     "rr": 101.3
+    },
+    {
+     "tn": 21,
+     "tx": 32.3,
+     "tm": 26.6,
+     "rr": 95
+    },
+    {
+     "tn": 20.4,
+     "tx": 31.3,
+     "tm": 25.9,
+     "rr": 110.6
+    },
+    {
+     "tn": 17,
+     "tx": 28.1,
+     "tm": 22.6,
+     "rr": 94.2
+    },
+    {
+     "tn": 10.2,
+     "tx": 22.9,
+     "tm": 16.5,
+     "rr": 80.2
+    },
+    {
+     "tn": 4.3,
+     "tx": 17.1,
+     "tm": 10.7,
+     "rr": 84.1
+    },
+    {
+     "tn": 1.4,
+     "tx": 12.6,
+     "tm": 7,
+     "rr": 90.6
+    }
+   ],
+   "tnWarm": 21,
+   "warmMonth": "juil.",
+   "txWarm": 32.3,
+   "tnCold": -0.1,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 3,
+   "gddSummerDaily": 2551,
+   "gddYearDaily": 2787,
+   "gddSummerMonthly": 2543,
+   "frostDays": 58.4,
+   "lastSpringFrost": "29 mars",
+   "firstAutumnFrost": "2 nov.",
+   "frostFreeDays": 218,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1107,
+   "rrWarmHalf": 584,
+   "dryMonths": 0,
+   "distanceKm": 10,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013881 CHARLOTTE DOUGLAS AP à 10 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Atlanta",
+   "country": "US",
+   "station": "ATLANTA HARTSFIELD-JACKSON INT",
+   "id": "USW00013874",
+   "lat": 33.6297,
+   "lon": -84.4422,
+   "alt": 308.2,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 1.9,
+     "tx": 12,
+     "tm": 7,
+     "rr": 116.5
+    },
+    {
+     "tn": 3.8,
+     "tx": 14.4,
+     "tm": 9.1,
+     "rr": 115.6
+    },
+    {
+     "tn": 7.3,
+     "tx": 18.6,
+     "tm": 13,
+     "rr": 118.9
+    },
+    {
+     "tn": 11.4,
+     "tx": 23,
+     "tm": 17.2,
+     "rr": 96.9
+    },
+    {
+     "tn": 16.3,
+     "tx": 27.1,
+     "tm": 21.7,
+     "rr": 90.4
+    },
+    {
+     "tn": 20.3,
+     "tx": 30.4,
+     "tm": 25.4,
+     "rr": 115.2
+    },
+    {
+     "tn": 22,
+     "tx": 32,
+     "tm": 27,
+     "rr": 120.7
+    },
+    {
+     "tn": 21.7,
+     "tx": 31.5,
+     "tm": 26.6,
+     "rr": 109.3
+    },
+    {
+     "tn": 18.7,
+     "tx": 28.6,
+     "tm": 23.7,
+     "rr": 97
+    },
+    {
+     "tn": 12.6,
+     "tx": 23.3,
+     "tm": 17.9,
+     "rr": 83.4
+    },
+    {
+     "tn": 6.7,
+     "tx": 17.6,
+     "tm": 12.1,
+     "rr": 101.1
+    },
+    {
+     "tn": 3.5,
+     "tx": 13.2,
+     "tm": 8.3,
+     "rr": 116.2
+    }
+   ],
+   "tnWarm": 22,
+   "warmMonth": "juil.",
+   "txWarm": 32,
+   "tnCold": 1.9,
+   "coldMonth": "janv.",
+   "monthsTn12": 6,
+   "monthsTn18": 4,
+   "gddSummerDaily": 2743,
+   "gddYearDaily": 3074,
+   "gddSummerMonthly": 2738,
+   "frostDays": 35.7,
+   "lastSpringFrost": "16 mars",
+   "firstAutumnFrost": "17 nov.",
+   "frostFreeDays": 247,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1281,
+   "rrWarmHalf": 629,
+   "dryMonths": 0,
+   "distanceKm": 14,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013874 ATLANTA HARTSFIELD-JACKSON INT à 14 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Nashville",
+   "country": "US",
+   "station": "NASHVILLE INTL AP",
+   "id": "USW00013897",
+   "lat": 36.1106,
+   "lon": -86.6881,
+   "alt": 178.9,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -1.1,
+     "tx": 9,
+     "tm": 4,
+     "rr": 102
+    },
+    {
+     "tn": 0.6,
+     "tx": 11.6,
+     "tm": 6.1,
+     "rr": 113.5
+    },
+    {
+     "tn": 4.5,
+     "tx": 16.5,
+     "tm": 10.5,
+     "rr": 114.8
+    },
+    {
+     "tn": 9.4,
+     "tx": 22.1,
+     "tm": 15.7,
+     "rr": 119.9
+    },
+    {
+     "tn": 14.6,
+     "tx": 26.4,
+     "tm": 20.5,
+     "rr": 127.6
+    },
+    {
+     "tn": 19.2,
+     "tx": 30.5,
+     "tm": 24.8,
+     "rr": 110.8
+    },
+    {
+     "tn": 21.4,
+     "tx": 32.2,
+     "tm": 26.8,
+     "rr": 105.8
+    },
+    {
+     "tn": 20.7,
+     "tx": 31.9,
+     "tm": 26.3,
+     "rr": 96.3
+    },
+    {
+     "tn": 16.7,
+     "tx": 28.6,
+     "tm": 22.6,
+     "rr": 96.4
+    },
+    {
+     "tn": 10,
+     "tx": 22.5,
+     "tm": 16.3,
+     "rr": 85.3
+    },
+    {
+     "tn": 4,
+     "tx": 15.8,
+     "tm": 9.9,
+     "rr": 97.9
+    },
+    {
+     "tn": 0.8,
+     "tx": 10.7,
+     "tm": 5.7,
+     "rr": 112.2
+    }
+   ],
+   "tnWarm": 21.4,
+   "warmMonth": "juil.",
+   "txWarm": 32.2,
+   "tnCold": -1.1,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 3,
+   "gddSummerDaily": 2558,
+   "gddYearDaily": 2765,
+   "gddSummerMonthly": 2543,
+   "frostDays": 66.3,
+   "lastSpringFrost": "29 mars",
+   "firstAutumnFrost": "4 nov.",
+   "frostFreeDays": 219,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1282,
+   "rrWarmHalf": 657,
+   "dryMonths": 0,
+   "distanceKm": 11,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013897 NASHVILLE INTL AP à 11 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Dallas",
+   "country": "US",
+   "station": "DALLAS FAA AP",
+   "id": "USW00013960",
+   "lat": 32.8383,
+   "lon": -96.8358,
+   "alt": 147.5,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 3.3,
+     "tx": 14.1,
+     "tm": 8.7,
+     "rr": 63.7
+    },
+    {
+     "tn": 5.5,
+     "tx": 16.5,
+     "tm": 11,
+     "rr": 69.8
+    },
+    {
+     "tn": 9.7,
+     "tx": 20.9,
+     "tm": 15.3,
+     "rr": 87.8
+    },
+    {
+     "tn": 13.8,
+     "tx": 25.1,
+     "tm": 19.4,
+     "rr": 80
+    },
+    {
+     "tn": 18.9,
+     "tx": 29.2,
+     "tm": 24,
+     "rr": 116.1
+    },
+    {
+     "tn": 23.2,
+     "tx": 33.5,
+     "tm": 28.4,
+     "rr": 97.2
+    },
+    {
+     "tn": 25.4,
+     "tx": 35.9,
+     "tm": 30.6,
+     "rr": 43.8
+    },
+    {
+     "tn": 25.3,
+     "tx": 36,
+     "tm": 30.6,
+     "rr": 55.7
+    },
+    {
+     "tn": 21.2,
+     "tx": 32,
+     "tm": 26.6,
+     "rr": 78.6
+    },
+    {
+     "tn": 14.8,
+     "tx": 26.2,
+     "tm": 20.5,
+     "rr": 121.6
+    },
+    {
+     "tn": 8.7,
+     "tx": 19.7,
+     "tm": 14.2,
+     "rr": 74.7
+    },
+    {
+     "tn": 4.3,
+     "tx": 14.9,
+     "tm": 9.6,
+     "rr": 78.6
+    }
+   ],
+   "tnWarm": 25.4,
+   "warmMonth": "juil.",
+   "txWarm": 35.9,
+   "tnCold": 3.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 7,
+   "monthsTn18": 5,
+   "gddSummerDaily": 3374,
+   "gddYearDaily": 3882,
+   "gddSummerMonthly": 3373,
+   "frostDays": 23,
+   "lastSpringFrost": "24 févr.",
+   "firstAutumnFrost": "25 nov.",
+   "frostFreeDays": 274,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 957,
+   "rrWarmHalf": 471,
+   "dryMonths": 0,
+   "distanceKm": 7,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013960 DALLAS FAA AP à 7 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Oklahoma City",
+   "country": "US",
+   "station": "OKLAHOMA CY WILL ROGERS WORLD",
+   "id": "USW00013967",
+   "lat": 35.3883,
+   "lon": -97.6003,
+   "alt": 389.8,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -2.2,
+     "tx": 10,
+     "tm": 3.9,
+     "rr": 33.4
+    },
+    {
+     "tn": -0.1,
+     "tx": 12.6,
+     "tm": 6.3,
+     "rr": 35.9
+    },
+    {
+     "tn": 4.7,
+     "tx": 17.6,
+     "tm": 11.2,
+     "rr": 64.8
+    },
+    {
+     "tn": 9.2,
+     "tx": 22.1,
+     "tm": 15.7,
+     "rr": 91.5
+    },
+    {
+     "tn": 14.8,
+     "tx": 26.5,
+     "tm": 20.6,
+     "rr": 134.8
+    },
+    {
+     "tn": 19.6,
+     "tx": 31.2,
+     "tm": 25.4,
+     "rr": 114.1
+    },
+    {
+     "tn": 21.8,
+     "tx": 34.3,
+     "tm": 28.1,
+     "rr": 91.1
+    },
+    {
+     "tn": 21.2,
+     "tx": 33.9,
+     "tm": 27.5,
+     "rr": 91.5
+    },
+    {
+     "tn": 17,
+     "tx": 29.2,
+     "tm": 23.1,
+     "rr": 94.4
+    },
+    {
+     "tn": 10.2,
+     "tx": 23,
+     "tm": 16.6,
+     "rr": 84.4
+    },
+    {
+     "tn": 3.8,
+     "tx": 16.3,
+     "tm": 10,
+     "rr": 42.7
+    },
+    {
+     "tn": -0.9,
+     "tx": 10.7,
+     "tm": 4.9,
+     "rr": 45.4
+    }
+   ],
+   "tnWarm": 21.8,
+   "warmMonth": "juil.",
+   "txWarm": 34.3,
+   "tnCold": -2.2,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 3,
+   "gddSummerDaily": 2681,
+   "gddYearDaily": 2885,
+   "gddSummerMonthly": 2663,
+   "frostDays": 72.2,
+   "lastSpringFrost": "30 mars",
+   "firstAutumnFrost": "5 nov.",
+   "frostFreeDays": 221,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 924,
+   "rrWarmHalf": 617,
+   "dryMonths": 0,
+   "distanceKm": 12,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013967 OKLAHOMA CY WILL ROGERS WORLD à 12 km, 30 années complètes 1991-2020",
+   "note": "OKLAHOMA CITY TINKER AFB (USW00013919, 13.3 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Houston",
+   "country": "US",
+   "station": "HOUSTON WILLIAM P HOBBY AP",
+   "id": "USW00012918",
+   "lat": 29.6458,
+   "lon": -95.2822,
+   "alt": 13.1,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 7.7,
+     "tx": 17.7,
+     "tm": 12.7,
+     "rr": 103.9
+    },
+    {
+     "tn": 9.9,
+     "tx": 19.7,
+     "tm": 14.8,
+     "rr": 72.4
+    },
+    {
+     "tn": 13.1,
+     "tx": 23,
+     "tm": 18.1,
+     "rr": 83.2
+    },
+    {
+     "tn": 16.4,
+     "tx": 26.2,
+     "tm": 21.3,
+     "rr": 103.7
+    },
+    {
+     "tn": 20.6,
+     "tx": 30,
+     "tm": 25.3,
+     "rr": 137.7
+    },
+    {
+     "tn": 23.7,
+     "tx": 32.7,
+     "tm": 28.2,
+     "rr": 154.6
+    },
+    {
+     "tn": 24.6,
+     "tx": 33.8,
+     "tm": 29.2,
+     "rr": 116.5
+    },
+    {
+     "tn": 24.7,
+     "tx": 34.2,
+     "tm": 29.4,
+     "rr": 138.3
+    },
+    {
+     "tn": 22.5,
+     "tx": 31.8,
+     "tm": 27.2,
+     "rr": 146.4
+    },
+    {
+     "tn": 17.5,
+     "tx": 27.9,
+     "tm": 22.7,
+     "rr": 146.8
+    },
+    {
+     "tn": 12.1,
+     "tx": 22.5,
+     "tm": 17.3,
+     "rr": 99
+    },
+    {
+     "tn": 8.8,
+     "tx": 18.7,
+     "tm": 13.7,
+     "rr": 110.2
+    }
+   ],
+   "tnWarm": 24.7,
+   "warmMonth": "août",
+   "txWarm": 34.2,
+   "tnCold": 7.7,
+   "coldMonth": "janv.",
+   "monthsTn12": 9,
+   "monthsTn18": 5,
+   "gddSummerDaily": 3466,
+   "gddYearDaily": 4342,
+   "gddSummerMonthly": 3468,
+   "frostDays": 4.2,
+   "lastSpringFrost": "1 févr.",
+   "firstAutumnFrost": "8 déc.",
+   "frostFreeDays": 310,
+   "yearsWithoutSpringFrost": 6,
+   "rrYear": 1413,
+   "rrWarmHalf": 797,
+   "dryMonths": 0,
+   "distanceKm": 15,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00012918 HOUSTON WILLIAM P HOBBY AP à 15 km, 30 années complètes 1991-2020",
+   "note": "HOUSTON-PORT (USC00414326, 8.3 km) n'a que 16 années complètes 1991-2020"
+  },
+  {
+   "name": "La Nouvelle-Orléans",
+   "country": "US",
+   "station": "NEW ORLEANS AUDUBON",
+   "id": "USW00012930",
+   "lat": 29.9167,
+   "lon": -90.1303,
+   "alt": 6.1,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 7.8,
+     "tx": 17.3,
+     "tm": 12.5,
+     "rr": 129.7
+    },
+    {
+     "tn": 9.9,
+     "tx": 19.6,
+     "tm": 14.8,
+     "rr": 99.8
+    },
+    {
+     "tn": 12.9,
+     "tx": 23.1,
+     "tm": 18,
+     "rr": 100.1
+    },
+    {
+     "tn": 16.4,
+     "tx": 26.6,
+     "tm": 21.5,
+     "rr": 128.7
+    },
+    {
+     "tn": 20.6,
+     "tx": 30.6,
+     "tm": 25.6,
+     "rr": 135.4
+    },
+    {
+     "tn": 23.6,
+     "tx": 33.2,
+     "tm": 28.4,
+     "rr": 181.1
+    },
+    {
+     "tn": 24.6,
+     "tx": 34,
+     "tm": 29.3,
+     "rr": 212.9
+    },
+    {
+     "tn": 24.7,
+     "tx": 33.9,
+     "tm": 29.3,
+     "rr": 164.1
+    },
+    {
+     "tn": 22.9,
+     "tx": 31.8,
+     "tm": 27.3,
+     "rr": 150.4
+    },
+    {
+     "tn": 18,
+     "tx": 27.6,
+     "tm": 22.8,
+     "rr": 92.8
+    },
+    {
+     "tn": 12.2,
+     "tx": 22.1,
+     "tm": 17.2,
+     "rr": 102.2
+    },
+    {
+     "tn": 9.1,
+     "tx": 18.5,
+     "tm": 13.8,
+     "rr": 113.9
+    }
+   ],
+   "tnWarm": 24.7,
+   "warmMonth": "août",
+   "txWarm": 33.9,
+   "tnCold": 7.8,
+   "coldMonth": "janv.",
+   "monthsTn12": 9,
+   "monthsTn18": 5,
+   "gddSummerDaily": 3351,
+   "gddYearDaily": 4190,
+   "gddSummerMonthly": 3493,
+   "frostDays": 3.6,
+   "lastSpringFrost": "8 févr.",
+   "firstAutumnFrost": "10 déc.",
+   "frostFreeDays": 305,
+   "yearsWithoutSpringFrost": 8,
+   "rrYear": 1571,
+   "rrWarmHalf": 973,
+   "dryMonths": 0,
+   "distanceKm": 7,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00012930 NEW ORLEANS AUDUBON à 7 km, 22 années complètes 1991-2020",
+   "note": "TERRYTOWN 3S (USC00168941, 6.3 km) n'a que 19 années complètes 1991-2020 ; règle aéroport non appliquée : NEW ORLEANS LAKEFRONT AP (USW00053917, 11.4 km, 26 années complètes) mesure 3560 GDD mensuels contre 3493 (écart 67 ≤ 100)"
+  },
+  {
+   "name": "Miami",
+   "country": "US",
+   "station": "MIAMI BEACH",
+   "id": "USW00092811",
+   "lat": 25.8064,
+   "lon": -80.1333,
+   "alt": 2.4,
+   "years": 23,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 17,
+     "tx": 23.8,
+     "tm": 20.4,
+     "rr": 62.5
+    },
+    {
+     "tn": 18,
+     "tx": 24.4,
+     "tm": 21.2,
+     "rr": 58.3
+    },
+    {
+     "tn": 19.2,
+     "tx": 25.3,
+     "tm": 22.2,
+     "rr": 62.4
+    },
+    {
+     "tn": 21.3,
+     "tx": 26.9,
+     "tm": 24.1,
+     "rr": 88.9
+    },
+    {
+     "tn": 23.6,
+     "tx": 28.7,
+     "tm": 26.1,
+     "rr": 128.7
+    },
+    {
+     "tn": 25.1,
+     "tx": 30.5,
+     "tm": 27.8,
+     "rr": 193.8
+    },
+    {
+     "tn": 26,
+     "tx": 31.4,
+     "tm": 28.7,
+     "rr": 144.6
+    },
+    {
+     "tn": 26,
+     "tx": 31.5,
+     "tm": 28.8,
+     "rr": 179.8
+    },
+    {
+     "tn": 25.4,
+     "tx": 30.7,
+     "tm": 28.1,
+     "rr": 194.9
+    },
+    {
+     "tn": 23.9,
+     "tx": 29,
+     "tm": 26.5,
+     "rr": 173.4
+    },
+    {
+     "tn": 21,
+     "tx": 26.5,
+     "tm": 23.8,
+     "rr": 85.2
+    },
+    {
+     "tn": 18.7,
+     "tx": 24.8,
+     "tm": 21.8,
+     "rr": 62.1
+    }
+   ],
+   "tnWarm": 26,
+   "warmMonth": "août",
+   "txWarm": 31.5,
+   "tnCold": 17,
+   "coldMonth": "janv.",
+   "monthsTn12": 12,
+   "monthsTn18": 10,
+   "gddSummerDaily": 3646,
+   "gddYearDaily": 5400,
+   "gddSummerMonthly": 3671,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 23,
+   "rrYear": 1421,
+   "rrWarmHalf": 931,
+   "dryMonths": 0,
+   "distanceKm": 7,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00092811 MIAMI BEACH à 7 km, 23 années complètes 1991-2020",
+   "note": "règle aéroport non appliquée : MIAMI INTL AP (USW00012839, 12.4 km, 30 années complètes) mesure 3767 GDD mensuels contre 3671 (écart 96 ≤ 100)"
+  },
+  {
+   "name": "Honolulu",
+   "country": "US",
+   "station": "WAIKIKI 717.2",
+   "id": "USC00519397",
+   "lat": 21.2717,
+   "lon": -157.8167,
+   "alt": 3,
+   "years": 24,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 18.4,
+     "tx": 26.8,
+     "tm": 22.6,
+     "rr": 59.5
+    },
+    {
+     "tn": 18.8,
+     "tx": 27,
+     "tm": 22.9,
+     "rr": 48.7
+    },
+    {
+     "tn": 19.5,
+     "tx": 27.4,
+     "tm": 23.5,
+     "rr": 80.9
+    },
+    {
+     "tn": 20.7,
+     "tx": 28.5,
+     "tm": 24.6,
+     "rr": 29.7
+    },
+    {
+     "tn": 21.3,
+     "tx": 29.3,
+     "tm": 25.3,
+     "rr": 26.7
+    },
+    {
+     "tn": 22.6,
+     "tx": 30.3,
+     "tm": 26.5,
+     "rr": 15.2
+    },
+    {
+     "tn": 23.3,
+     "tx": 30.7,
+     "tm": 27,
+     "rr": 17
+    },
+    {
+     "tn": 23.6,
+     "tx": 31.2,
+     "tm": 27.4,
+     "rr": 18.9
+    },
+    {
+     "tn": 23.1,
+     "tx": 31.1,
+     "tm": 27.1,
+     "rr": 26.2
+    },
+    {
+     "tn": 22.6,
+     "tx": 30.2,
+     "tm": 26.4,
+     "rr": 49.4
+    },
+    {
+     "tn": 21.5,
+     "tx": 28.7,
+     "tm": 25.1,
+     "rr": 68.3
+    },
+    {
+     "tn": 20,
+     "tx": 27.4,
+     "tm": 23.7,
+     "rr": 76.4
+    }
+   ],
+   "tnWarm": 23.6,
+   "warmMonth": "août",
+   "txWarm": 31.2,
+   "tnCold": 18.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 12,
+   "monthsTn18": 12,
+   "gddSummerDaily": 3398,
+   "gddYearDaily": 5391,
+   "gddSummerMonthly": 3491,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 24,
+   "rrYear": 519,
+   "rrWarmHalf": 134,
+   "dryMonths": 6,
+   "distanceKm": 6,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00519397 WAIKIKI 717.2 à 6 km, 24 années complètes 1991-2020",
+   "note": "règle aéroport non appliquée : HONOLULU INTL AP (USW00022521, 8.6 km, 30 années complètes) mesure 3582 GDD mensuels contre 3491 (écart 91 ≤ 100)"
+  },
+  {
+   "name": "Las Cruces",
+   "country": "US",
+   "station": "STATE UNIV",
+   "id": "USC00298535",
+   "lat": 32.2822,
+   "lon": -106.7597,
+   "alt": 1184.5,
+   "years": 26,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -1.4,
+     "tx": 14.9,
+     "tm": 6.7,
+     "rr": 12.3
+    },
+    {
+     "tn": 0.8,
+     "tx": 17.8,
+     "tm": 9.2,
+     "rr": 9.2
+    },
+    {
+     "tn": 4.1,
+     "tx": 21.8,
+     "tm": 12.9,
+     "rr": 6.7
+    },
+    {
+     "tn": 7.6,
+     "tx": 25.9,
+     "tm": 16.7,
+     "rr": 5.6
+    },
+    {
+     "tn": 12.3,
+     "tx": 30.7,
+     "tm": 21.4,
+     "rr": 9.7
+    },
+    {
+     "tn": 17.9,
+     "tx": 35.6,
+     "tm": 26.8,
+     "rr": 16.6
+    },
+    {
+     "tn": 20.6,
+     "tx": 35.3,
+     "tm": 28,
+     "rr": 44.9
+    },
+    {
+     "tn": 19.9,
+     "tx": 34.2,
+     "tm": 27.1,
+     "rr": 44
+    },
+    {
+     "tn": 16.2,
+     "tx": 31.3,
+     "tm": 23.8,
+     "rr": 35.8
+    },
+    {
+     "tn": 9.1,
+     "tx": 26.4,
+     "tm": 17.7,
+     "rr": 20.8
+    },
+    {
+     "tn": 2.6,
+     "tx": 19.9,
+     "tm": 11.3,
+     "rr": 10.5
+    },
+    {
+     "tn": -1.2,
+     "tx": 14.5,
+     "tm": 6.6,
+     "rr": 16.2
+    }
+   ],
+   "tnWarm": 20.6,
+   "warmMonth": "juil.",
+   "txWarm": 35.3,
+   "tnCold": -1.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 2,
+   "gddSummerDaily": 2778,
+   "gddYearDaily": 2990,
+   "gddSummerMonthly": 2797,
+   "frostDays": 67.4,
+   "lastSpringFrost": "13 mars",
+   "firstAutumnFrost": "13 nov.",
+   "frostFreeDays": 245,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 235,
+   "rrWarmHalf": 156,
+   "dryMonths": 9,
+   "distanceKm": 4,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00298535 STATE UNIV à 4 km, 26 années complètes 1991-2020"
+  },
+  {
+   "name": "Fresno",
+   "country": "US",
+   "station": "FRESNO YOSEMITE INTL",
+   "id": "USW00093193",
+   "lat": 36.78,
+   "lon": -119.7203,
+   "alt": 101.8,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 4.3,
+     "tx": 13.7,
+     "tm": 9,
+     "rr": 54.9
+    },
+    {
+     "tn": 5.8,
+     "tx": 16.9,
+     "tm": 11.4,
+     "rr": 49.1
+    },
+    {
+     "tn": 8,
+     "tx": 20.4,
+     "tm": 14.2,
+     "rr": 48.3
+    },
+    {
+     "tn": 10,
+     "tx": 23.9,
+     "tm": 17,
+     "rr": 26.4
+    },
+    {
+     "tn": 13.7,
+     "tx": 28.9,
+     "tm": 21.3,
+     "rr": 10.7
+    },
+    {
+     "tn": 17.2,
+     "tx": 33.7,
+     "tm": 25.5,
+     "rr": 6.2
+    },
+    {
+     "tn": 20.3,
+     "tx": 37.2,
+     "tm": 28.7,
+     "rr": 0.7
+    },
+    {
+     "tn": 19.5,
+     "tx": 36.5,
+     "tm": 28,
+     "rr": 0.1
+    },
+    {
+     "tn": 17,
+     "tx": 33.3,
+     "tm": 25.1,
+     "rr": 1.2
+    },
+    {
+     "tn": 12.1,
+     "tx": 26.6,
+     "tm": 19.4,
+     "rr": 14.2
+    },
+    {
+     "tn": 6.9,
+     "tx": 18.9,
+     "tm": 12.9,
+     "rr": 22
+    },
+    {
+     "tn": 3.9,
+     "tx": 13.5,
+     "tm": 8.7,
+     "rr": 45.4
+    }
+   ],
+   "tnWarm": 20.3,
+   "warmMonth": "juil.",
+   "txWarm": 37.2,
+   "tnCold": 3.9,
+   "coldMonth": "déc.",
+   "monthsTn12": 6,
+   "monthsTn18": 2,
+   "gddSummerDaily": 2907,
+   "gddYearDaily": 3237,
+   "gddSummerMonthly": 2906,
+   "frostDays": 10.7,
+   "lastSpringFrost": "29 janv.",
+   "firstAutumnFrost": "5 déc.",
+   "frostFreeDays": 310,
+   "yearsWithoutSpringFrost": 4,
+   "rrYear": 279,
+   "rrWarmHalf": 45,
+   "dryMonths": 8,
+   "distanceKm": 6,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00093193 FRESNO YOSEMITE INTL à 6 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Oxnard",
+   "country": "US",
+   "station": "OXNARD VENTURA CO AP",
+   "id": "USW00093110",
+   "lat": 34.2,
+   "lon": -119.2042,
+   "alt": 11.9,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 8.1,
+     "tx": 18.7,
+     "tm": 13.4,
+     "rr": 58.8
+    },
+    {
+     "tn": 8.2,
+     "tx": 18,
+     "tm": 13.1,
+     "rr": 63.3
+    },
+    {
+     "tn": 9.2,
+     "tx": 18.2,
+     "tm": 13.7,
+     "rr": 39.2
+    },
+    {
+     "tn": 10,
+     "tx": 18.7,
+     "tm": 14.3,
+     "rr": 20.6
+    },
+    {
+     "tn": 12,
+     "tx": 19.5,
+     "tm": 15.8,
+     "rr": 7.9
+    },
+    {
+     "tn": 14.2,
+     "tx": 20.7,
+     "tm": 17.4,
+     "rr": 0.9
+    },
+    {
+     "tn": 15.7,
+     "tx": 22.4,
+     "tm": 19.1,
+     "rr": 0.6
+    },
+    {
+     "tn": 15.6,
+     "tx": 22.6,
+     "tm": 19.1,
+     "rr": 0.4
+    },
+    {
+     "tn": 14.9,
+     "tx": 22.7,
+     "tm": 18.8,
+     "rr": 1.9
+    },
+    {
+     "tn": 12.7,
+     "tx": 22.4,
+     "tm": 17.6,
+     "rr": 13
+    },
+    {
+     "tn": 9.8,
+     "tx": 20.6,
+     "tm": 15.2,
+     "rr": 19
+    },
+    {
+     "tn": 7.8,
+     "tx": 18.3,
+     "tm": 13,
+     "rr": 45.4
+    }
+   ],
+   "tnWarm": 15.7,
+   "warmMonth": "juil.",
+   "txWarm": 22.4,
+   "tnCold": 7.8,
+   "coldMonth": "déc.",
+   "monthsTn12": 6,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1586,
+   "gddYearDaily": 2154,
+   "gddSummerMonthly": 1594,
+   "frostDays": 0.2,
+   "lastSpringFrost": "19 janv.",
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 18,
+   "rrYear": 266,
+   "rrWarmHalf": 32,
+   "dryMonths": 8,
+   "distanceKm": 3,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00093110 OXNARD VENTURA CO AP à 3 km, 22 années complètes 1991-2020"
+  },
+  {
+   "name": "Fort Myers",
+   "country": "US",
+   "station": "FT MYERS PAGE FLD AP",
+   "id": "USW00012835",
+   "lat": 26.585,
+   "lon": -81.8614,
+   "alt": 4,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 12.5,
+     "tx": 23.9,
+     "tm": 18.2,
+     "rr": 60.6
+    },
+    {
+     "tn": 13.8,
+     "tx": 25.5,
+     "tm": 19.7,
+     "rr": 46.3
+    },
+    {
+     "tn": 15.5,
+     "tx": 27.2,
+     "tm": 21.3,
+     "rr": 50.7
+    },
+    {
+     "tn": 18.1,
+     "tx": 29.6,
+     "tm": 23.8,
+     "rr": 60.7
+    },
+    {
+     "tn": 20.7,
+     "tx": 31.9,
+     "tm": 26.3,
+     "rr": 89.5
+    },
+    {
+     "tn": 23.2,
+     "tx": 32.8,
+     "tm": 28,
+     "rr": 247.3
+    },
+    {
+     "tn": 23.9,
+     "tx": 33.1,
+     "tm": 28.5,
+     "rr": 240.3
+    },
+    {
+     "tn": 24.1,
+     "tx": 33.1,
+     "tm": 28.6,
+     "rr": 258.8
+    },
+    {
+     "tn": 23.6,
+     "tx": 32.3,
+     "tm": 28,
+     "rr": 226.4
+    },
+    {
+     "tn": 20.9,
+     "tx": 30.3,
+     "tm": 25.6,
+     "rr": 79.1
+    },
+    {
+     "tn": 16.7,
+     "tx": 27.3,
+     "tm": 22,
+     "rr": 44.5
+    },
+    {
+     "tn": 14.2,
+     "tx": 25.1,
+     "tm": 19.7,
+     "rr": 49.2
+    }
+   ],
+   "tnWarm": 24.1,
+   "warmMonth": "août",
+   "txWarm": 33.1,
+   "tnCold": 12.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 12,
+   "monthsTn18": 7,
+   "gddSummerDaily": 3607,
+   "gddYearDaily": 5145,
+   "gddSummerMonthly": 3634,
+   "frostDays": 0.2,
+   "lastSpringFrost": "15 janv.",
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 25,
+   "rrYear": 1451,
+   "rrWarmHalf": 1123,
+   "dryMonths": 0,
+   "distanceKm": 5,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00012835 FT MYERS PAGE FLD AP à 5 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Valdosta",
+   "country": "US",
+   "station": "VALDOSTA RGNL AP",
+   "id": "USW00093845",
+   "lat": 30.7764,
+   "lon": -83.2739,
+   "alt": 58.8,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 4.7,
+     "tx": 17.8,
+     "tm": 11.2,
+     "rr": 103.6
+    },
+    {
+     "tn": 6.5,
+     "tx": 20.1,
+     "tm": 13.3,
+     "rr": 85.3
+    },
+    {
+     "tn": 9.3,
+     "tx": 23.5,
+     "tm": 16.4,
+     "rr": 107.9
+    },
+    {
+     "tn": 12.4,
+     "tx": 26.9,
+     "tm": 19.7,
+     "rr": 90.2
+    },
+    {
+     "tn": 16.8,
+     "tx": 30.8,
+     "tm": 23.8,
+     "rr": 63.7
+    },
+    {
+     "tn": 20.9,
+     "tx": 33,
+     "tm": 26.9,
+     "rr": 166.4
+    },
+    {
+     "tn": 22.2,
+     "tx": 33.9,
+     "tm": 28,
+     "rr": 144.7
+    },
+    {
+     "tn": 22.3,
+     "tx": 33.5,
+     "tm": 27.9,
+     "rr": 130.4
+    },
+    {
+     "tn": 20.1,
+     "tx": 31.4,
+     "tm": 25.8,
+     "rr": 107.2
+    },
+    {
+     "tn": 14.6,
+     "tx": 27.4,
+     "tm": 21,
+     "rr": 77.9
+    },
+    {
+     "tn": 8.8,
+     "tx": 22.5,
+     "tm": 15.7,
+     "rr": 55.8
+    },
+    {
+     "tn": 6.2,
+     "tx": 19.1,
+     "tm": 12.7,
+     "rr": 80.7
+    }
+   ],
+   "tnWarm": 22.3,
+   "warmMonth": "août",
+   "txWarm": 33.5,
+   "tnCold": 4.7,
+   "coldMonth": "janv.",
+   "monthsTn12": 7,
+   "monthsTn18": 4,
+   "gddSummerDaily": 3132,
+   "gddYearDaily": 3821,
+   "gddSummerMonthly": 3153,
+   "frostDays": 21,
+   "lastSpringFrost": "3 mars",
+   "firstAutumnFrost": "26 nov.",
+   "frostFreeDays": 269,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1208,
+   "rrWarmHalf": 703,
+   "dryMonths": 0,
+   "distanceKm": 6,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00093845 VALDOSTA RGNL AP à 6 km, 30 années complètes 1991-2020",
+   "note": "VALDOSTA 2 S (USC00098974, 3.2 km) n'a que 10 années complètes 1991-2020"
+  },
+  {
+   "name": "San Antonio",
+   "country": "US",
+   "station": "SAN ANTONIO STINSON MUNI AP",
+   "id": "USW00012970",
+   "lat": 29.3389,
+   "lon": -98.4719,
+   "alt": 173.1,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 5.5,
+     "tx": 18.5,
+     "tm": 12,
+     "rr": 42.1
+    },
+    {
+     "tn": 8,
+     "tx": 20.8,
+     "tm": 14.4,
+     "rr": 30.6
+    },
+    {
+     "tn": 11.9,
+     "tx": 24.4,
+     "tm": 18.2,
+     "rr": 56.4
+    },
+    {
+     "tn": 15.6,
+     "tx": 28.1,
+     "tm": 21.8,
+     "rr": 57.7
+    },
+    {
+     "tn": 19.8,
+     "tx": 31.6,
+     "tm": 25.7,
+     "rr": 81.4
+    },
+    {
+     "tn": 23.1,
+     "tx": 34.6,
+     "tm": 28.8,
+     "rr": 64.4
+    },
+    {
+     "tn": 23.7,
+     "tx": 35.9,
+     "tm": 29.8,
+     "rr": 51
+    },
+    {
+     "tn": 24,
+     "tx": 36.7,
+     "tm": 30.3,
+     "rr": 67.8
+    },
+    {
+     "tn": 21.6,
+     "tx": 33.3,
+     "tm": 27.4,
+     "rr": 87.2
+    },
+    {
+     "tn": 16.3,
+     "tx": 28.9,
+     "tm": 22.6,
+     "rr": 85.9
+    },
+    {
+     "tn": 10.7,
+     "tx": 23.3,
+     "tm": 17,
+     "rr": 53
+    },
+    {
+     "tn": 6,
+     "tx": 18.9,
+     "tm": 12.4,
+     "rr": 35.2
+    }
+   ],
+   "tnWarm": 24,
+   "warmMonth": "août",
+   "txWarm": 36.7,
+   "tnCold": 5.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 7,
+   "monthsTn18": 5,
+   "gddSummerDaily": 3548,
+   "gddYearDaily": 4361,
+   "gddSummerMonthly": 3565,
+   "frostDays": 13.5,
+   "lastSpringFrost": "17 févr.",
+   "firstAutumnFrost": "30 nov.",
+   "frostFreeDays": 286,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 698,
+   "rrWarmHalf": 410,
+   "dryMonths": 0,
+   "distanceKm": 10,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00012970 SAN ANTONIO STINSON MUNI AP à 10 km, 22 années complètes 1991-2020",
+   "note": "SAN ANTONIO INCARNATE WORD (USC00417947, 5.5 km) n'a que 19 années complètes 1991-2020 ; SAN ANTONIO KELLY AFB (USW00012909, 9.8 km) n'a que 2 années complètes 1991-2020"
+  },
+  {
+   "name": "Tucson",
+   "country": "US",
+   "station": "TUCSON INTL AP",
+   "id": "USW00023160",
+   "lat": 32.1317,
+   "lon": -110.9564,
+   "alt": 777.5,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 4.5,
+     "tx": 19.4,
+     "tm": 11.9,
+     "rr": 21.4
+    },
+    {
+     "tn": 5.9,
+     "tx": 20.9,
+     "tm": 13.4,
+     "rr": 21.3
+    },
+    {
+     "tn": 8.5,
+     "tx": 24.5,
+     "tm": 16.5,
+     "rr": 14.2
+    },
+    {
+     "tn": 11.5,
+     "tx": 28.5,
+     "tm": 20,
+     "rr": 6.1
+    },
+    {
+     "tn": 16.1,
+     "tx": 33.4,
+     "tm": 24.8,
+     "rr": 5.1
+    },
+    {
+     "tn": 21.4,
+     "tx": 38.7,
+     "tm": 30,
+     "rr": 6
+    },
+    {
+     "tn": 24.2,
+     "tx": 38.1,
+     "tm": 31.2,
+     "rr": 56.1
+    },
+    {
+     "tn": 23.6,
+     "tx": 37.2,
+     "tm": 30.4,
+     "rr": 50.3
+    },
+    {
+     "tn": 21,
+     "tx": 35.3,
+     "tm": 28.1,
+     "rr": 33.4
+    },
+    {
+     "tn": 14.6,
+     "tx": 30.4,
+     "tm": 22.5,
+     "rr": 16.9
+    },
+    {
+     "tn": 8.5,
+     "tx": 24.1,
+     "tm": 16.3,
+     "rr": 14.1
+    },
+    {
+     "tn": 4.3,
+     "tx": 18.8,
+     "tm": 11.6,
+     "rr": 24.4
+    }
+   ],
+   "tnWarm": 24.2,
+   "warmMonth": "juil.",
+   "txWarm": 38.1,
+   "tnCold": 4.3,
+   "coldMonth": "déc.",
+   "monthsTn12": 6,
+   "monthsTn18": 4,
+   "gddSummerDaily": 3579,
+   "gddYearDaily": 4236,
+   "gddSummerMonthly": 3579,
+   "frostDays": 11.7,
+   "lastSpringFrost": "9 févr.",
+   "firstAutumnFrost": "3 déc.",
+   "frostFreeDays": 297,
+   "yearsWithoutSpringFrost": 1,
+   "rrYear": 269,
+   "rrWarmHalf": 157,
+   "dryMonths": 9,
+   "distanceKm": 10,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023160 TUCSON INTL AP à 10 km, 30 années complètes 1991-2020",
+   "note": "TUCSON CAMP AVE EXP (USC00028796, 6.9 km) n'a que 9 années complètes 1991-2020"
+  },
+  {
+   "name": "Santa Fe",
+   "country": "US",
+   "station": "SANTA FE 2",
+   "id": "USC00298085",
+   "lat": 35.6194,
+   "lon": -105.9753,
+   "alt": 2059.2,
+   "years": 28,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -7.8,
+     "tx": 6.5,
+     "tm": -0.6,
+     "rr": 16.1
+    },
+    {
+     "tn": -5.9,
+     "tx": 9.3,
+     "tm": 1.7,
+     "rr": 12.1
+    },
+    {
+     "tn": -3.1,
+     "tx": 14.1,
+     "tm": 5.5,
+     "rr": 19.9
+    },
+    {
+     "tn": 0.3,
+     "tx": 18.4,
+     "tm": 9.3,
+     "rr": 15.7
+    },
+    {
+     "tn": 4.9,
+     "tx": 23.6,
+     "tm": 14.3,
+     "rr": 23.8
+    },
+    {
+     "tn": 10,
+     "tx": 29.5,
+     "tm": 19.7,
+     "rr": 21.9
+    },
+    {
+     "tn": 12.8,
+     "tx": 30.3,
+     "tm": 21.5,
+     "rr": 59.5
+    },
+    {
+     "tn": 12.1,
+     "tx": 29,
+     "tm": 20.6,
+     "rr": 53.5
+    },
+    {
+     "tn": 8.3,
+     "tx": 25.7,
+     "tm": 17,
+     "rr": 36.3
+    },
+    {
+     "tn": 1.9,
+     "tx": 19.5,
+     "tm": 10.7,
+     "rr": 33
+    },
+    {
+     "tn": -4.2,
+     "tx": 12.1,
+     "tm": 4,
+     "rr": 20
+    },
+    {
+     "tn": -7.8,
+     "tx": 6.2,
+     "tm": -0.8,
+     "rr": 20.9
+    }
+   ],
+   "tnWarm": 12.8,
+   "warmMonth": "juil.",
+   "txWarm": 30.3,
+   "tnCold": -7.8,
+   "coldMonth": "déc.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1389,
+   "gddYearDaily": 1396,
+   "gddSummerMonthly": 1341,
+   "frostDays": 165.8,
+   "lastSpringFrost": "15 mai",
+   "firstAutumnFrost": "4 oct.",
+   "frostFreeDays": 142,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 318,
+   "rrWarmHalf": 211,
+   "dryMonths": 8,
+   "distanceKm": 8,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00298085 SANTA FE 2 à 8 km, 28 années complètes 1991-2020",
+   "note": "SANTA FE SETON (USC00298088, 9.6 km) n'a que 19 années complètes 1991-2020"
+  },
+  {
+   "name": "Yuma",
+   "country": "US",
+   "station": "YUMA MCAS",
+   "id": "USW00003145",
+   "lat": 32.65,
+   "lon": -114.6167,
+   "alt": 64.9,
+   "years": 26,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 8.9,
+     "tx": 21.2,
+     "tm": 15,
+     "rr": 11.1
+    },
+    {
+     "tn": 10.2,
+     "tx": 23.2,
+     "tm": 16.7,
+     "rr": 10.3
+    },
+    {
+     "tn": 12.9,
+     "tx": 27.2,
+     "tm": 20.1,
+     "rr": 10.7
+    },
+    {
+     "tn": 15.6,
+     "tx": 30.6,
+     "tm": 23.1,
+     "rr": 2.3
+    },
+    {
+     "tn": 19.4,
+     "tx": 34.8,
+     "tm": 27.1,
+     "rr": 1.7
+    },
+    {
+     "tn": 23.8,
+     "tx": 39.8,
+     "tm": 31.8,
+     "rr": 0.3
+    },
+    {
+     "tn": 28.1,
+     "tx": 41.8,
+     "tm": 34.9,
+     "rr": 5.5
+    },
+    {
+     "tn": 28.5,
+     "tx": 41.7,
+     "tm": 35.1,
+     "rr": 5.5
+    },
+    {
+     "tn": 25.3,
+     "tx": 38.9,
+     "tm": 32.1,
+     "rr": 15.8
+    },
+    {
+     "tn": 18.7,
+     "tx": 32.6,
+     "tm": 25.7,
+     "rr": 3.2
+    },
+    {
+     "tn": 12.5,
+     "tx": 25.6,
+     "tm": 19,
+     "rr": 6.5
+    },
+    {
+     "tn": 8.2,
+     "tx": 20.1,
+     "tm": 14.1,
+     "rr": 11.5
+    }
+   ],
+   "tnWarm": 28.5,
+   "warmMonth": "août",
+   "txWarm": 41.7,
+   "tnCold": 8.2,
+   "coldMonth": "déc.",
+   "monthsTn12": 9,
+   "monthsTn18": 6,
+   "gddSummerDaily": 4269,
+   "gddYearDaily": 5318,
+   "gddSummerMonthly": 4277,
+   "frostDays": 0.1,
+   "lastSpringFrost": "25 janv.",
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 24,
+   "rrYear": 87,
+   "rrWarmHalf": 31,
+   "dryMonths": 12,
+   "distanceKm": 8,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00003145 YUMA MCAS à 8 km, 26 années complètes 1991-2020",
+   "note": "YUMA QUARTERMASTER DEPOT (USC00029656, 0.4 km) n'a que 9 années complètes 1991-2020 ; PRESA MORELOS (MXN00002037, 9.1 km) n'a que 15 années complètes 1991-2020"
+  },
+  {
+   "name": "Flagstaff",
+   "country": "US",
+   "station": "FLAGSTAFF AP",
+   "id": "USW00003103",
+   "lat": 35.1442,
+   "lon": -111.6664,
+   "alt": 2133.3,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -8,
+     "tx": 6.3,
+     "tm": -0.8,
+     "rr": 52.2
+    },
+    {
+     "tn": -6.8,
+     "tx": 7.6,
+     "tm": 0.4,
+     "rr": 55.1
+    },
+    {
+     "tn": -4.5,
+     "tx": 11.3,
+     "tm": 3.4,
+     "rr": 47.8
+    },
+    {
+     "tn": -2.1,
+     "tx": 15.1,
+     "tm": 6.5,
+     "rr": 22.6
+    },
+    {
+     "tn": 1.5,
+     "tx": 20.1,
+     "tm": 10.8,
+     "rr": 19.6
+    },
+    {
+     "tn": 5.7,
+     "tx": 26.2,
+     "tm": 15.9,
+     "rr": 7.8
+    },
+    {
+     "tn": 10.7,
+     "tx": 27.8,
+     "tm": 19.3,
+     "rr": 66.2
+    },
+    {
+     "tn": 10.3,
+     "tx": 26.3,
+     "tm": 18.3,
+     "rr": 77.3
+    },
+    {
+     "tn": 5.8,
+     "tx": 23.4,
+     "tm": 14.6,
+     "rr": 46.4
+    },
+    {
+     "tn": -0.2,
+     "tx": 17.5,
+     "tm": 8.6,
+     "rr": 38.7
+    },
+    {
+     "tn": -4.9,
+     "tx": 11.1,
+     "tm": 3.1,
+     "rr": 38.7
+    },
+    {
+     "tn": -8.3,
+     "tx": 6.1,
+     "tm": -1.1,
+     "rr": 48.2
+    }
+   ],
+   "tnWarm": 10.7,
+   "warmMonth": "juil.",
+   "txWarm": 27.8,
+   "tnCold": -8.3,
+   "coldMonth": "déc.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 946,
+   "gddYearDaily": 947,
+   "gddSummerMonthly": 886,
+   "frostDays": 201.8,
+   "lastSpringFrost": "5 juin",
+   "firstAutumnFrost": "25 sept.",
+   "frostFreeDays": 112,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 520,
+   "rrWarmHalf": 240,
+   "dryMonths": 3,
+   "distanceKm": 6,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00003103 FLAGSTAFF AP à 6 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Jacksonville",
+   "country": "US",
+   "station": "JACKSONVILLE NAS",
+   "id": "USW00093837",
+   "lat": 30.2333,
+   "lon": -81.6667,
+   "alt": 6.1,
+   "years": 25,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 8.4,
+     "tx": 18.8,
+     "tm": 13.6,
+     "rr": 72.7
+    },
+    {
+     "tn": 10.3,
+     "tx": 20.8,
+     "tm": 15.6,
+     "rr": 59.1
+    },
+    {
+     "tn": 13,
+     "tx": 23.8,
+     "tm": 18.4,
+     "rr": 85.2
+    },
+    {
+     "tn": 16.5,
+     "tx": 27.1,
+     "tm": 21.8,
+     "rr": 67.4
+    },
+    {
+     "tn": 20.6,
+     "tx": 30.5,
+     "tm": 25.5,
+     "rr": 87.3
+    },
+    {
+     "tn": 23.4,
+     "tx": 32.8,
+     "tm": 28.1,
+     "rr": 190.3
+    },
+    {
+     "tn": 24.4,
+     "tx": 33.7,
+     "tm": 29.1,
+     "rr": 157.2
+    },
+    {
+     "tn": 24.6,
+     "tx": 33.2,
+     "tm": 28.9,
+     "rr": 162
+    },
+    {
+     "tn": 23.5,
+     "tx": 31.5,
+     "tm": 27.5,
+     "rr": 156.4
+    },
+    {
+     "tn": 19.1,
+     "tx": 27.9,
+     "tm": 23.5,
+     "rr": 97.4
+    },
+    {
+     "tn": 13.7,
+     "tx": 23.5,
+     "tm": 18.6,
+     "rr": 52.6
+    },
+    {
+     "tn": 10.4,
+     "tx": 20.3,
+     "tm": 15.3,
+     "rr": 66.1
+    }
+   ],
+   "tnWarm": 24.6,
+   "warmMonth": "août",
+   "txWarm": 33.2,
+   "tnCold": 8.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 9,
+   "monthsTn18": 6,
+   "gddSummerDaily": 3483,
+   "gddYearDaily": 4481,
+   "gddSummerMonthly": 3496,
+   "frostDays": 4.1,
+   "lastSpringFrost": "6 févr.",
+   "firstAutumnFrost": "18 déc.",
+   "frostFreeDays": 314,
+   "yearsWithoutSpringFrost": 3,
+   "rrYear": 1267,
+   "rrWarmHalf": 821,
+   "dryMonths": 0,
+   "distanceKm": 11,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00093837 JACKSONVILLE NAS à 11 km, 25 années complètes 1991-2020"
+  },
+  {
+   "name": "Austin",
+   "country": "US",
+   "station": "AUSTIN BERGSTROM INTL AP",
+   "id": "USW00013904",
+   "lat": 30.1831,
+   "lon": -97.68,
+   "alt": 146.6,
+   "years": 23,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 3.1,
+     "tx": 17.3,
+     "tm": 10.2,
+     "rr": 66.5
+    },
+    {
+     "tn": 5.4,
+     "tx": 19.2,
+     "tm": 12.3,
+     "rr": 43.4
+    },
+    {
+     "tn": 9.4,
+     "tx": 22.9,
+     "tm": 16.2,
+     "rr": 78.2
+    },
+    {
+     "tn": 13.3,
+     "tx": 26.9,
+     "tm": 20.1,
+     "rr": 61.3
+    },
+    {
+     "tn": 18.2,
+     "tx": 30.6,
+     "tm": 24.4,
+     "rr": 129.6
+    },
+    {
+     "tn": 21.8,
+     "tx": 34,
+     "tm": 27.9,
+     "rr": 77.2
+    },
+    {
+     "tn": 22.6,
+     "tx": 35.6,
+     "tm": 29.1,
+     "rr": 52.8
+    },
+    {
+     "tn": 22.6,
+     "tx": 36.3,
+     "tm": 29.5,
+     "rr": 61.1
+    },
+    {
+     "tn": 19.6,
+     "tx": 32.9,
+     "tm": 26.3,
+     "rr": 81.1
+    },
+    {
+     "tn": 13.9,
+     "tx": 28.1,
+     "tm": 21,
+     "rr": 114
+    },
+    {
+     "tn": 8.2,
+     "tx": 22.2,
+     "tm": 15.2,
+     "rr": 68.9
+    },
+    {
+     "tn": 3.8,
+     "tx": 17.9,
+     "tm": 10.8,
+     "rr": 63.7
+    }
+   ],
+   "tnWarm": 22.6,
+   "warmMonth": "juil.",
+   "txWarm": 35.6,
+   "tnCold": 3.1,
+   "coldMonth": "janv.",
+   "monthsTn12": 7,
+   "monthsTn18": 5,
+   "gddSummerDaily": 3315,
+   "gddYearDaily": 3927,
+   "gddSummerMonthly": 3312,
+   "frostDays": 35.7,
+   "lastSpringFrost": "18 mars",
+   "firstAutumnFrost": "15 nov.",
+   "frostFreeDays": 242,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 874,
+   "rrWarmHalf": 463,
+   "dryMonths": 0,
+   "distanceKm": 11,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013904 AUSTIN BERGSTROM INTL AP à 11 km, 23 années complètes 1991-2020",
+   "note": "règle aéroport : AUSTIN-CAMP MABRY (USW00013958, 6.2 km, 30 années complètes) mesure 3468 GDD mensuels contre 3312 à l'aéroport AUSTIN BERGSTROM INTL AP (USW00013904, 11.1 km, 23 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 24.0 °C, Tn mois froid 5.5 °C"
+  },
+  {
+   "name": "Columbus (OH)",
+   "country": "US",
+   "station": "JOHN GLENN INTL AP",
+   "id": "USW00014821",
+   "lat": 39.9906,
+   "lon": -82.8769,
+   "alt": 246.9,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -5.3,
+     "tx": 2.8,
+     "tm": -1.2,
+     "rr": 76.3
+    },
+    {
+     "tn": -4.1,
+     "tx": 4.9,
+     "tm": 0.4,
+     "rr": 61.1
+    },
+    {
+     "tn": 0.3,
+     "tx": 10.6,
+     "tm": 5.5,
+     "rr": 92
+    },
+    {
+     "tn": 5.9,
+     "tx": 17.8,
+     "tm": 11.9,
+     "rr": 97.9
+    },
+    {
+     "tn": 11.7,
+     "tx": 23.3,
+     "tm": 17.5,
+     "rr": 101.2
+    },
+    {
+     "tn": 16.7,
+     "tx": 27.9,
+     "tm": 22.3,
+     "rr": 110.1
+    },
+    {
+     "tn": 18.8,
+     "tx": 29.7,
+     "tm": 24.2,
+     "rr": 118.5
+    },
+    {
+     "tn": 18,
+     "tx": 29,
+     "tm": 23.5,
+     "rr": 95
+    },
+    {
+     "tn": 13.9,
+     "tx": 25.5,
+     "tm": 19.7,
+     "rr": 79.7
+    },
+    {
+     "tn": 7.4,
+     "tx": 18.6,
+     "tm": 13,
+     "rr": 73.5
+    },
+    {
+     "tn": 1.9,
+     "tx": 11.3,
+     "tm": 6.6,
+     "rr": 70.9
+    },
+    {
+     "tn": -2.3,
+     "tx": 5.3,
+     "tm": 1.5,
+     "rr": 79.6
+    }
+   ],
+   "tnWarm": 18.8,
+   "warmMonth": "juil.",
+   "txWarm": 29.7,
+   "tnCold": -5.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 2,
+   "gddSummerDaily": 1966,
+   "gddYearDaily": 2033,
+   "gddSummerMonthly": 1902,
+   "frostDays": 103.4,
+   "lastSpringFrost": "18 avr.",
+   "firstAutumnFrost": "26 oct.",
+   "frostFreeDays": 191,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1056,
+   "rrWarmHalf": 602,
+   "dryMonths": 0,
+   "distanceKm": 11,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014821 JOHN GLENN INTL AP à 11 km, 30 années complètes 1991-2020",
+   "note": "COLUMBUS-VALLEY CROSSING (USC00331783, 9.2 km) n'a que 16 années complètes 1991-2020"
+  },
+  {
+   "name": "Indianapolis",
+   "country": "US",
+   "station": "INDIANAPOLIS EAGLE CREEK AP",
+   "id": "USW00053842",
+   "lat": 39.8247,
+   "lon": -86.2958,
+   "alt": 247.5,
+   "years": 24,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -6.1,
+     "tx": 2.3,
+     "tm": -1.9,
+     "rr": 69.7
+    },
+    {
+     "tn": -4.4,
+     "tx": 4.7,
+     "tm": 0.2,
+     "rr": 61.3
+    },
+    {
+     "tn": 0.7,
+     "tx": 11,
+     "tm": 5.9,
+     "rr": 82.1
+    },
+    {
+     "tn": 6.3,
+     "tx": 17.8,
+     "tm": 12,
+     "rr": 107.8
+    },
+    {
+     "tn": 12.2,
+     "tx": 23,
+     "tm": 17.6,
+     "rr": 107.3
+    },
+    {
+     "tn": 17.2,
+     "tx": 27.6,
+     "tm": 22.4,
+     "rr": 134.8
+    },
+    {
+     "tn": 19.1,
+     "tx": 29.2,
+     "tm": 24.2,
+     "rr": 100.2
+    },
+    {
+     "tn": 18.3,
+     "tx": 28.6,
+     "tm": 23.4,
+     "rr": 86.1
+    },
+    {
+     "tn": 14.1,
+     "tx": 25.6,
+     "tm": 19.9,
+     "rr": 71.3
+    },
+    {
+     "tn": 7.5,
+     "tx": 18.3,
+     "tm": 12.9,
+     "rr": 89.6
+    },
+    {
+     "tn": 1.6,
+     "tx": 11,
+     "tm": 6.3,
+     "rr": 72.5
+    },
+    {
+     "tn": -3.3,
+     "tx": 4.6,
+     "tm": 0.6,
+     "rr": 74.7
+    }
+   ],
+   "tnWarm": 19.1,
+   "warmMonth": "juil.",
+   "txWarm": 29.2,
+   "tnCold": -6.1,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 2,
+   "gddSummerDaily": 1970,
+   "gddYearDaily": 2036,
+   "gddSummerMonthly": 1911,
+   "frostDays": 104.7,
+   "lastSpringFrost": "10 avr.",
+   "firstAutumnFrost": "25 oct.",
+   "frostFreeDays": 198,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1001,
+   "rrWarmHalf": 607,
+   "dryMonths": 0,
+   "distanceKm": 13,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00053842 INDIANAPOLIS EAGLE CREEK AP à 13 km, 24 années complètes 1991-2020",
+   "note": "règle aéroport : INDIANAPOLIS SE SIDE (USC00124272, 9.6 km, 20 années complètes) mesure 1718 GDD mensuels contre 1911 à l'aéroport INDIANAPOLIS EAGLE CREEK AP (USW00053842, 13.3 km, 24 années complètes) — station urbaine plus fraîche, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 18.0 °C, Tn mois froid -7.0 °C"
+  },
+  {
+   "name": "El Paso",
+   "country": "US",
+   "station": "EL PASO INTL AP",
+   "id": "USW00023044",
+   "lat": 31.8122,
+   "lon": -106.3775,
+   "alt": 1202.1,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 0.9,
+     "tx": 14.9,
+     "tm": 7.9,
+     "rr": 10
+    },
+    {
+     "tn": 3.4,
+     "tx": 18,
+     "tm": 10.7,
+     "rr": 10.3
+    },
+    {
+     "tn": 7,
+     "tx": 22.4,
+     "tm": 14.7,
+     "rr": 6.1
+    },
+    {
+     "tn": 11.3,
+     "tx": 26.8,
+     "tm": 19.1,
+     "rr": 4.3
+    },
+    {
+     "tn": 16.3,
+     "tx": 31.7,
+     "tm": 24,
+     "rr": 10.9
+    },
+    {
+     "tn": 21.1,
+     "tx": 36.3,
+     "tm": 28.7,
+     "rr": 18.6
+    },
+    {
+     "tn": 22.4,
+     "tx": 35.6,
+     "tm": 29,
+     "rr": 40.1
+    },
+    {
+     "tn": 21.6,
+     "tx": 34.6,
+     "tm": 28.1,
+     "rr": 42.5
+    },
+    {
+     "tn": 18.1,
+     "tx": 31.4,
+     "tm": 24.8,
+     "rr": 38.7
+    },
+    {
+     "tn": 11.8,
+     "tx": 26.5,
+     "tm": 19.1,
+     "rr": 15.1
+    },
+    {
+     "tn": 5,
+     "tx": 19.6,
+     "tm": 12.3,
+     "rr": 11.1
+    },
+    {
+     "tn": 0.9,
+     "tx": 14.5,
+     "tm": 7.7,
+     "rr": 16.1
+    }
+   ],
+   "tnWarm": 22.4,
+   "warmMonth": "juil.",
+   "txWarm": 35.6,
+   "tnCold": 0.9,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 4,
+   "gddSummerDaily": 3145,
+   "gddYearDaily": 3485,
+   "gddSummerMonthly": 3142,
+   "frostDays": 41.9,
+   "lastSpringFrost": "7 mars",
+   "firstAutumnFrost": "15 nov.",
+   "frostFreeDays": 253,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 224,
+   "rrWarmHalf": 155,
+   "dryMonths": 9,
+   "distanceKm": 12,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023044 EL PASO INTL AP à 12 km, 30 années complètes 1991-2020",
+   "note": "BIGGS AFB (USW00023019, 11.7 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Memphis",
+   "country": "US",
+   "station": "MEMPHIS INTL AP",
+   "id": "USW00013893",
+   "lat": 35.0564,
+   "lon": -89.9864,
+   "alt": 76.5,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 0.8,
+     "tx": 10.4,
+     "tm": 5.6,
+     "rr": 105.1
+    },
+    {
+     "tn": 2.7,
+     "tx": 12.9,
+     "tm": 7.8,
+     "rr": 115.5
+    },
+    {
+     "tn": 7,
+     "tx": 17.7,
+     "tm": 12.4,
+     "rr": 145.7
+    },
+    {
+     "tn": 11.8,
+     "tx": 22.8,
+     "tm": 17.3,
+     "rr": 149.1
+    },
+    {
+     "tn": 17,
+     "tx": 27.5,
+     "tm": 22.3,
+     "rr": 133.9
+    },
+    {
+     "tn": 21.4,
+     "tx": 31.7,
+     "tm": 26.6,
+     "rr": 101.3
+    },
+    {
+     "tn": 23.3,
+     "tx": 33.1,
+     "tm": 28.2,
+     "rr": 119.1
+    },
+    {
+     "tn": 22.7,
+     "tx": 32.9,
+     "tm": 27.8,
+     "rr": 85.7
+    },
+    {
+     "tn": 19,
+     "tx": 29.9,
+     "tm": 24.4,
+     "rr": 77.1
+    },
+    {
+     "tn": 12.4,
+     "tx": 23.8,
+     "tm": 18.1,
+     "rr": 101
+    },
+    {
+     "tn": 6.2,
+     "tx": 16.8,
+     "tm": 11.5,
+     "rr": 119.2
+    },
+    {
+     "tn": 2.5,
+     "tx": 11.8,
+     "tm": 7.1,
+     "rr": 139.4
+    }
+   ],
+   "tnWarm": 23.3,
+   "warmMonth": "juil.",
+   "txWarm": 33.1,
+   "tnCold": 0.8,
+   "coldMonth": "janv.",
+   "monthsTn12": 6,
+   "monthsTn18": 4,
+   "gddSummerDaily": 2904,
+   "gddYearDaily": 3203,
+   "gddSummerMonthly": 2897,
+   "frostDays": 44.4,
+   "lastSpringFrost": "16 mars",
+   "firstAutumnFrost": "15 nov.",
+   "frostFreeDays": 244,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1392,
+   "rrWarmHalf": 666,
+   "dryMonths": 0,
+   "distanceKm": 12,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013893 MEMPHIS INTL AP à 12 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Louisville",
+   "country": "US",
+   "station": "LOUISVILLE INTL AP",
+   "id": "USW00093821",
+   "lat": 38.1775,
+   "lon": -85.7308,
+   "alt": 146.3,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -2.6,
+     "tx": 6.2,
+     "tm": 1.8,
+     "rr": 86.2
+    },
+    {
+     "tn": -0.9,
+     "tx": 8.9,
+     "tm": 4,
+     "rr": 86.5
+    },
+    {
+     "tn": 3.5,
+     "tx": 14.3,
+     "tm": 8.9,
+     "rr": 116.8
+    },
+    {
+     "tn": 8.9,
+     "tx": 20.7,
+     "tm": 14.8,
+     "rr": 121.8
+    },
+    {
+     "tn": 14.6,
+     "tx": 25.3,
+     "tm": 19.9,
+     "rr": 131.6
+    },
+    {
+     "tn": 19.3,
+     "tx": 29.6,
+     "tm": 24.5,
+     "rr": 108.6
+    },
+    {
+     "tn": 21.4,
+     "tx": 31.5,
+     "tm": 26.4,
+     "rr": 103
+    },
+    {
+     "tn": 20.6,
+     "tx": 31.1,
+     "tm": 25.9,
+     "rr": 94.2
+    },
+    {
+     "tn": 16.4,
+     "tx": 27.7,
+     "tm": 22,
+     "rr": 93.1
+    },
+    {
+     "tn": 9.8,
+     "tx": 21.2,
+     "tm": 15.5,
+     "rr": 94.5
+    },
+    {
+     "tn": 3.9,
+     "tx": 14,
+     "tm": 8.9,
+     "rr": 86.9
+    },
+    {
+     "tn": -0.1,
+     "tx": 8.3,
+     "tm": 4.1,
+     "rr": 104.8
+    }
+   ],
+   "tnWarm": 21.4,
+   "warmMonth": "juil.",
+   "txWarm": 31.5,
+   "tnCold": -2.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 3,
+   "gddSummerDaily": 2441,
+   "gddYearDaily": 2589,
+   "gddSummerMonthly": 2420,
+   "frostDays": 74.1,
+   "lastSpringFrost": "1 avr.",
+   "firstAutumnFrost": "4 nov.",
+   "frostFreeDays": 217,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1227,
+   "rrWarmHalf": 652,
+   "dryMonths": 0,
+   "distanceKm": 9,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00093821 LOUISVILLE INTL AP à 9 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Colorado Springs",
+   "country": "US",
+   "station": "COLORADO SPRINGS MUNI AP",
+   "id": "USW00093037",
+   "lat": 38.8094,
+   "lon": -104.6886,
+   "alt": 1884.3,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -7.8,
+     "tx": 6.9,
+     "tm": -0.5,
+     "rr": 7.5
+    },
+    {
+     "tn": -6.8,
+     "tx": 7.7,
+     "tm": 0.4,
+     "rr": 8.2
+    },
+    {
+     "tn": -2.9,
+     "tx": 12.4,
+     "tm": 4.7,
+     "rr": 20.2
+    },
+    {
+     "tn": 0.8,
+     "tx": 15.7,
+     "tm": 8.3,
+     "rr": 36.8
+    },
+    {
+     "tn": 6.1,
+     "tx": 21,
+     "tm": 13.6,
+     "rr": 50.5
+    },
+    {
+     "tn": 11.3,
+     "tx": 27.2,
+     "tm": 19.3,
+     "rr": 57.6
+    },
+    {
+     "tn": 14.3,
+     "tx": 29.9,
+     "tm": 22.1,
+     "rr": 79.3
+    },
+    {
+     "tn": 13.4,
+     "tx": 28.3,
+     "tm": 20.8,
+     "rr": 75.1
+    },
+    {
+     "tn": 9.1,
+     "tx": 24.7,
+     "tm": 16.9,
+     "rr": 34.2
+    },
+    {
+     "tn": 2.3,
+     "tx": 17.8,
+     "tm": 10,
+     "rr": 19.6
+    },
+    {
+     "tn": -3.6,
+     "tx": 11.2,
+     "tm": 3.8,
+     "rr": 9.4
+    },
+    {
+     "tn": -7.7,
+     "tx": 6.6,
+     "tm": -0.5,
+     "rr": 5.8
+    }
+   ],
+   "tnWarm": 14.3,
+   "warmMonth": "juil.",
+   "txWarm": 29.9,
+   "tnCold": -7.8,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1434,
+   "gddYearDaily": 1455,
+   "gddSummerMonthly": 1307,
+   "frostDays": 160,
+   "lastSpringFrost": "7 mai",
+   "firstAutumnFrost": "3 oct.",
+   "frostFreeDays": 149,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 404,
+   "rrWarmHalf": 334,
+   "dryMonths": 6,
+   "distanceKm": 12,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00093037 COLORADO SPRINGS MUNI AP à 12 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Virginia Beach",
+   "country": "US",
+   "station": "OCEANA NAS",
+   "id": "USW00013769",
+   "lat": 36.8167,
+   "lon": -76.0333,
+   "alt": 7,
+   "years": 27,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 0.3,
+     "tx": 10.1,
+     "tm": 5.3,
+     "rr": 75.5
+    },
+    {
+     "tn": 1.3,
+     "tx": 11.7,
+     "tm": 6.5,
+     "rr": 81.5
+    },
+    {
+     "tn": 4.6,
+     "tx": 15.1,
+     "tm": 9.8,
+     "rr": 95.1
+    },
+    {
+     "tn": 9.3,
+     "tx": 20.5,
+     "tm": 14.9,
+     "rr": 87.9
+    },
+    {
+     "tn": 14.3,
+     "tx": 24.5,
+     "tm": 19.4,
+     "rr": 91.4
+    },
+    {
+     "tn": 19.4,
+     "tx": 28.8,
+     "tm": 24.1,
+     "rr": 102.2
+    },
+    {
+     "tn": 22,
+     "tx": 31.1,
+     "tm": 26.6,
+     "rr": 148.8
+    },
+    {
+     "tn": 21.3,
+     "tx": 29.9,
+     "tm": 25.6,
+     "rr": 129.5
+    },
+    {
+     "tn": 18.5,
+     "tx": 27.1,
+     "tm": 22.8,
+     "rr": 103.6
+    },
+    {
+     "tn": 12.1,
+     "tx": 22.2,
+     "tm": 17.1,
+     "rr": 103.4
+    },
+    {
+     "tn": 6.1,
+     "tx": 16.6,
+     "tm": 11.3,
+     "rr": 75.7
+    },
+    {
+     "tn": 2.7,
+     "tx": 12.7,
+     "tm": 7.7,
+     "rr": 83
+    }
+   ],
+   "tnWarm": 22,
+   "warmMonth": "juil.",
+   "txWarm": 31.1,
+   "tnCold": 0.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 6,
+   "monthsTn18": 4,
+   "gddSummerDaily": 2449,
+   "gddYearDaily": 2674,
+   "gddSummerMonthly": 2464,
+   "frostDays": 49.7,
+   "lastSpringFrost": "24 mars",
+   "firstAutumnFrost": "19 nov.",
+   "frostFreeDays": 239,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1158,
+   "rrWarmHalf": 664,
+   "dryMonths": 0,
+   "distanceKm": 6,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013769 OCEANA NAS à 6 km, 27 années complètes 1991-2020"
+  },
+  {
+   "name": "Tampa",
+   "country": "US",
+   "station": "TAMPA INTL AP",
+   "id": "USW00012842",
+   "lat": 27.9633,
+   "lon": -82.54,
+   "alt": 1.8,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 11.3,
+     "tx": 21.5,
+     "tm": 16.4,
+     "rr": 67.2
+    },
+    {
+     "tn": 12.8,
+     "tx": 23,
+     "tm": 17.9,
+     "rr": 66.4
+    },
+    {
+     "tn": 14.9,
+     "tx": 25.1,
+     "tm": 20,
+     "rr": 63.9
+    },
+    {
+     "tn": 17.9,
+     "tx": 28,
+     "tm": 23,
+     "rr": 64.7
+    },
+    {
+     "tn": 21.2,
+     "tx": 30.9,
+     "tm": 26.1,
+     "rr": 66.2
+    },
+    {
+     "tn": 23.8,
+     "tx": 32.2,
+     "tm": 28,
+     "rr": 187.1
+    },
+    {
+     "tn": 24.5,
+     "tx": 32.4,
+     "tm": 28.5,
+     "rr": 196.9
+    },
+    {
+     "tn": 24.6,
+     "tx": 32.6,
+     "tm": 28.6,
+     "rr": 229.4
+    },
+    {
+     "tn": 23.8,
+     "tx": 32,
+     "tm": 27.9,
+     "rr": 154.7
+    },
+    {
+     "tn": 20.4,
+     "tx": 29.5,
+     "tm": 24.9,
+     "rr": 59.4
+    },
+    {
+     "tn": 15.7,
+     "tx": 25.7,
+     "tm": 20.7,
+     "rr": 35.5
+    },
+    {
+     "tn": 13,
+     "tx": 22.9,
+     "tm": 18,
+     "rr": 65
+    }
+   ],
+   "tnWarm": 24.6,
+   "warmMonth": "août",
+   "txWarm": 32.6,
+   "tnCold": 11.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 11,
+   "monthsTn18": 6,
+   "gddSummerDaily": 3573,
+   "gddYearDaily": 4885,
+   "gddSummerMonthly": 3575,
+   "frostDays": 0.8,
+   "lastSpringFrost": "20 janv.",
+   "firstAutumnFrost": "18 déc.",
+   "frostFreeDays": 332,
+   "yearsWithoutSpringFrost": 17,
+   "rrYear": 1257,
+   "rrWarmHalf": 899,
+   "dryMonths": 0,
+   "distanceKm": 8,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00012842 TAMPA INTL AP à 8 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Tulsa",
+   "country": "US",
+   "station": "TULSA INTL AP",
+   "id": "USW00013968",
+   "lat": 36.1986,
+   "lon": -95.8783,
+   "alt": 194.8,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -2.2,
+     "tx": 9.3,
+     "tm": 3.6,
+     "rr": 40.5
+    },
+    {
+     "tn": -0.1,
+     "tx": 12.1,
+     "tm": 6,
+     "rr": 41.1
+    },
+    {
+     "tn": 4.9,
+     "tx": 17.3,
+     "tm": 11.1,
+     "rr": 78.7
+    },
+    {
+     "tn": 9.7,
+     "tx": 22.2,
+     "tm": 16,
+     "rr": 110.9
+    },
+    {
+     "tn": 15.3,
+     "tx": 26.4,
+     "tm": 20.9,
+     "rr": 143.9
+    },
+    {
+     "tn": 20.4,
+     "tx": 31.3,
+     "tm": 25.9,
+     "rr": 118.2
+    },
+    {
+     "tn": 22.9,
+     "tx": 34.2,
+     "tm": 28.5,
+     "rr": 95.4
+    },
+    {
+     "tn": 22,
+     "tx": 33.8,
+     "tm": 27.9,
+     "rr": 85.8
+    },
+    {
+     "tn": 17.2,
+     "tx": 29.2,
+     "tm": 23.2,
+     "rr": 97.9
+    },
+    {
+     "tn": 10.4,
+     "tx": 23,
+     "tm": 16.7,
+     "rr": 95.9
+    },
+    {
+     "tn": 4.2,
+     "tx": 16.3,
+     "tm": 10.2,
+     "rr": 67.4
+    },
+    {
+     "tn": -0.5,
+     "tx": 10.4,
+     "tm": 4.9,
+     "rr": 61.7
+    }
+   ],
+   "tnWarm": 22.9,
+   "warmMonth": "juil.",
+   "txWarm": 34.2,
+   "tnCold": -2.2,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 3,
+   "gddSummerDaily": 2742,
+   "gddYearDaily": 2956,
+   "gddSummerMonthly": 2725,
+   "frostDays": 71.9,
+   "lastSpringFrost": "31 mars",
+   "firstAutumnFrost": "4 nov.",
+   "frostFreeDays": 218,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1037,
+   "rrWarmHalf": 652,
+   "dryMonths": 0,
+   "distanceKm": 11,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013968 TULSA INTL AP à 11 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Wichita",
+   "country": "US",
+   "station": "WICHITA",
+   "id": "USW00003928",
+   "lat": 37.6544,
+   "lon": -97.4431,
+   "alt": 426.7,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -5.3,
+     "tx": 6.6,
+     "tm": 0.6,
+     "rr": 21.7
+    },
+    {
+     "tn": -3.2,
+     "tx": 9.4,
+     "tm": 3.1,
+     "rr": 30.4
+    },
+    {
+     "tn": 2,
+     "tx": 15,
+     "tm": 8.5,
+     "rr": 58.3
+    },
+    {
+     "tn": 7.1,
+     "tx": 20.1,
+     "tm": 13.6,
+     "rr": 78.8
+    },
+    {
+     "tn": 13.2,
+     "tx": 25.3,
+     "tm": 19.3,
+     "rr": 131.3
+    },
+    {
+     "tn": 18.8,
+     "tx": 31,
+     "tm": 24.9,
+     "rr": 125.1
+    },
+    {
+     "tn": 21.3,
+     "tx": 33.7,
+     "tm": 27.5,
+     "rr": 101
+    },
+    {
+     "tn": 20.4,
+     "tx": 32.7,
+     "tm": 26.6,
+     "rr": 109.1
+    },
+    {
+     "tn": 15.6,
+     "tx": 28.5,
+     "tm": 22.1,
+     "rr": 77.5
+    },
+    {
+     "tn": 8.4,
+     "tx": 21.5,
+     "tm": 15,
+     "rr": 72.3
+    },
+    {
+     "tn": 1.5,
+     "tx": 13.9,
+     "tm": 7.7,
+     "rr": 34.6
+    },
+    {
+     "tn": -3.7,
+     "tx": 7.5,
+     "tm": 1.9,
+     "rr": 31.1
+    }
+   ],
+   "tnWarm": 21.3,
+   "warmMonth": "juil.",
+   "txWarm": 33.7,
+   "tnCold": -5.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 3,
+   "gddSummerDaily": 2456,
+   "gddYearDaily": 2558,
+   "gddSummerMonthly": 2416,
+   "frostDays": 102.9,
+   "lastSpringFrost": "10 avr.",
+   "firstAutumnFrost": "26 oct.",
+   "frostFreeDays": 199,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 871,
+   "rrWarmHalf": 623,
+   "dryMonths": 1,
+   "distanceKm": 10,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00003928 WICHITA à 10 km, 30 années complètes 1991-2020",
+   "note": "WICHITA MCCONNELL AFB (USW00003923, 10.5 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Orlando",
+   "country": "US",
+   "station": "ORLANDO EXECUTIVE AP",
+   "id": "USW00012841",
+   "lat": 28.5467,
+   "lon": -81.3356,
+   "alt": 31.7,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 10.5,
+     "tx": 21.7,
+     "tm": 16.1,
+     "rr": 60.6
+    },
+    {
+     "tn": 12.3,
+     "tx": 23.7,
+     "tm": 18,
+     "rr": 44.3
+    },
+    {
+     "tn": 14.5,
+     "tx": 26.1,
+     "tm": 20.3,
+     "rr": 64.7
+    },
+    {
+     "tn": 17.3,
+     "tx": 28.7,
+     "tm": 23,
+     "rr": 57.9
+    },
+    {
+     "tn": 20.5,
+     "tx": 31.3,
+     "tm": 25.9,
+     "rr": 99.5
+    },
+    {
+     "tn": 23.1,
+     "tx": 32.7,
+     "tm": 27.9,
+     "rr": 213.8
+    },
+    {
+     "tn": 24,
+     "tx": 33.3,
+     "tm": 28.6,
+     "rr": 202.5
+    },
+    {
+     "tn": 24.2,
+     "tx": 33.3,
+     "tm": 28.8,
+     "rr": 203.7
+    },
+    {
+     "tn": 23.5,
+     "tx": 31.9,
+     "tm": 27.7,
+     "rr": 170.6
+    },
+    {
+     "tn": 20.3,
+     "tx": 29.3,
+     "tm": 24.8,
+     "rr": 72.8
+    },
+    {
+     "tn": 15.6,
+     "tx": 25.7,
+     "tm": 20.6,
+     "rr": 40.4
+    },
+    {
+     "tn": 12.6,
+     "tx": 23.2,
+     "tm": 17.9,
+     "rr": 52.7
+    }
+   ],
+   "tnWarm": 24.2,
+   "warmMonth": "août",
+   "txWarm": 33.3,
+   "tnCold": 10.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 11,
+   "monthsTn18": 6,
+   "gddSummerDaily": 3540,
+   "gddYearDaily": 4845,
+   "gddSummerMonthly": 3569,
+   "frostDays": 1.2,
+   "lastSpringFrost": "14 janv.",
+   "firstAutumnFrost": "18 déc.",
+   "frostFreeDays": 338,
+   "yearsWithoutSpringFrost": 13,
+   "rrYear": 1294,
+   "rrWarmHalf": 948,
+   "dryMonths": 0,
+   "distanceKm": 4,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00012841 ORLANDO EXECUTIVE AP à 4 km, 22 années complètes 1991-2020"
+  },
+  {
+   "name": "Cincinnati",
+   "country": "US",
+   "station": "CHEVIOT",
+   "id": "USC00331515",
+   "lat": 39.1547,
+   "lon": -84.6233,
+   "alt": 271.6,
+   "years": 25,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -5.5,
+     "tx": 3.6,
+     "tm": -0.9,
+     "rr": 91.9
+    },
+    {
+     "tn": -4.3,
+     "tx": 5.9,
+     "tm": 0.8,
+     "rr": 72.6
+    },
+    {
+     "tn": 0.4,
+     "tx": 11.7,
+     "tm": 6.1,
+     "rr": 110
+    },
+    {
+     "tn": 6.3,
+     "tx": 19.1,
+     "tm": 12.7,
+     "rr": 127.2
+    },
+    {
+     "tn": 11.6,
+     "tx": 23.9,
+     "tm": 17.8,
+     "rr": 132.9
+    },
+    {
+     "tn": 16.7,
+     "tx": 28.3,
+     "tm": 22.5,
+     "rr": 126.7
+    },
+    {
+     "tn": 18.5,
+     "tx": 30.1,
+     "tm": 24.3,
+     "rr": 111.9
+    },
+    {
+     "tn": 17.7,
+     "tx": 29.9,
+     "tm": 23.8,
+     "rr": 89.6
+    },
+    {
+     "tn": 13.5,
+     "tx": 26.2,
+     "tm": 19.8,
+     "rr": 85.1
+    },
+    {
+     "tn": 7.2,
+     "tx": 19.4,
+     "tm": 13.3,
+     "rr": 88.1
+    },
+    {
+     "tn": 1.7,
+     "tx": 12.2,
+     "tm": 6.9,
+     "rr": 84.2
+    },
+    {
+     "tn": -2.8,
+     "tx": 5.8,
+     "tm": 1.5,
+     "rr": 98.4
+    }
+   ],
+   "tnWarm": 18.5,
+   "warmMonth": "juil.",
+   "txWarm": 30.1,
+   "tnCold": -5.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 1,
+   "gddSummerDaily": 1998,
+   "gddYearDaily": 2081,
+   "gddSummerMonthly": 1966,
+   "frostDays": 106,
+   "lastSpringFrost": "14 avr.",
+   "firstAutumnFrost": "22 oct.",
+   "frostFreeDays": 191,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1197,
+   "rrWarmHalf": 673,
+   "dryMonths": 0,
+   "distanceKm": 10,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00331515 CHEVIOT à 10 km, 25 années complètes 1991-2020",
+   "note": "règle aéroport non appliquée : CINCINNATI MUNI AP LUNKEN FLD (USW00093812, 8.8 km, 30 années complètes) mesure 1969 GDD mensuels contre 1966 (écart 3 ≤ 100)"
+  },
+  {
+   "name": "Reno",
+   "country": "US",
+   "station": "RENO AP",
+   "id": "USW00023185",
+   "lat": 39.5078,
+   "lon": -119.7683,
+   "alt": 1342.6,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -3.9,
+     "tx": 8.5,
+     "tm": 2.3,
+     "rr": 31.9
+    },
+    {
+     "tn": -2.3,
+     "tx": 11,
+     "tm": 4.3,
+     "rr": 26.2
+    },
+    {
+     "tn": 0.4,
+     "tx": 14.9,
+     "tm": 7.6,
+     "rr": 20.4
+    },
+    {
+     "tn": 3,
+     "tx": 17.9,
+     "tm": 10.5,
+     "rr": 11.2
+    },
+    {
+     "tn": 7.4,
+     "tx": 23.2,
+     "tm": 15.3,
+     "rr": 14
+    },
+    {
+     "tn": 11.5,
+     "tx": 29,
+     "tm": 20.2,
+     "rr": 10.4
+    },
+    {
+     "tn": 15.2,
+     "tx": 34.1,
+     "tm": 24.7,
+     "rr": 5
+    },
+    {
+     "tn": 13.9,
+     "tx": 33.1,
+     "tm": 23.5,
+     "rr": 6.3
+    },
+    {
+     "tn": 9.5,
+     "tx": 28.5,
+     "tm": 19,
+     "rr": 5.2
+    },
+    {
+     "tn": 3.7,
+     "tx": 21.1,
+     "tm": 12.4,
+     "rr": 12.7
+    },
+    {
+     "tn": -1.2,
+     "tx": 13.5,
+     "tm": 6.1,
+     "rr": 15.8
+    },
+    {
+     "tn": -4.1,
+     "tx": 7.9,
+     "tm": 1.9,
+     "rr": 28
+    }
+   ],
+   "tnWarm": 15.2,
+   "warmMonth": "juil.",
+   "txWarm": 34.1,
+   "tnCold": -4.1,
+   "coldMonth": "déc.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1779,
+   "gddYearDaily": 1810,
+   "gddSummerMonthly": 1705,
+   "frostDays": 122.1,
+   "lastSpringFrost": "26 avr.",
+   "firstAutumnFrost": "20 oct.",
+   "frostFreeDays": 176,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 187,
+   "rrWarmHalf": 52,
+   "dryMonths": 11,
+   "distanceKm": 5,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023185 RENO AP à 5 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Richmond",
+   "country": "US",
+   "station": "RICHMOND INTL AP",
+   "id": "USW00013740",
+   "lat": 37.5117,
+   "lon": -77.3233,
+   "alt": 50.6,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -1.5,
+     "tx": 8.9,
+     "tm": 3.7,
+     "rr": 81.9
+    },
+    {
+     "tn": -0.6,
+     "tx": 11,
+     "tm": 5.2,
+     "rr": 66.3
+    },
+    {
+     "tn": 3.2,
+     "tx": 15.5,
+     "tm": 9.3,
+     "rr": 101.7
+    },
+    {
+     "tn": 8.3,
+     "tx": 21.5,
+     "tm": 14.9,
+     "rr": 80.7
+    },
+    {
+     "tn": 13.5,
+     "tx": 25.6,
+     "tm": 19.5,
+     "rr": 101.6
+    },
+    {
+     "tn": 18.3,
+     "tx": 29.9,
+     "tm": 24.1,
+     "rr": 117.8
+    },
+    {
+     "tn": 20.9,
+     "tx": 32.1,
+     "tm": 26.5,
+     "rr": 110.9
+    },
+    {
+     "tn": 20,
+     "tx": 31,
+     "tm": 25.5,
+     "rr": 124.6
+    },
+    {
+     "tn": 16.5,
+     "tx": 27.5,
+     "tm": 22,
+     "rr": 117.1
+    },
+    {
+     "tn": 9.7,
+     "tx": 21.7,
+     "tm": 15.7,
+     "rr": 86
+    },
+    {
+     "tn": 4,
+     "tx": 15.9,
+     "tm": 10,
+     "rr": 77.8
+    },
+    {
+     "tn": 0.3,
+     "tx": 10.9,
+     "tm": 5.6,
+     "rr": 89.1
+    }
+   ],
+   "tnWarm": 20.9,
+   "warmMonth": "juil.",
+   "txWarm": 32.1,
+   "tnCold": -1.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 3,
+   "gddSummerDaily": 2408,
+   "gddYearDaily": 2574,
+   "gddSummerMonthly": 2393,
+   "frostDays": 73.7,
+   "lastSpringFrost": "2 avr.",
+   "firstAutumnFrost": "6 nov.",
+   "frostFreeDays": 218,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1155,
+   "rrWarmHalf": 653,
+   "dryMonths": 0,
+   "distanceKm": 13,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013740 RICHMOND INTL AP à 13 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Little Rock",
+   "country": "US",
+   "station": "LITTLE ROCK AP ADAMS FLD",
+   "id": "USW00013963",
+   "lat": 34.7272,
+   "lon": -92.2358,
+   "alt": 76.5,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 0.3,
+     "tx": 10.8,
+     "tm": 5.5,
+     "rr": 89
+    },
+    {
+     "tn": 2.1,
+     "tx": 13.4,
+     "tm": 7.8,
+     "rr": 100.8
+    },
+    {
+     "tn": 6.3,
+     "tx": 18.2,
+     "tm": 12.3,
+     "rr": 126
+    },
+    {
+     "tn": 11,
+     "tx": 23.2,
+     "tm": 17.1,
+     "rr": 142
+    },
+    {
+     "tn": 16.1,
+     "tx": 27.5,
+     "tm": 21.8,
+     "rr": 129.1
+    },
+    {
+     "tn": 20.8,
+     "tx": 31.8,
+     "tm": 26.3,
+     "rr": 90.1
+    },
+    {
+     "tn": 22.7,
+     "tx": 33.7,
+     "tm": 28.2,
+     "rr": 84.6
+    },
+    {
+     "tn": 22.1,
+     "tx": 33.6,
+     "tm": 27.8,
+     "rr": 80.4
+    },
+    {
+     "tn": 18.1,
+     "tx": 30,
+     "tm": 24.1,
+     "rr": 76.4
+    },
+    {
+     "tn": 11.4,
+     "tx": 24,
+     "tm": 17.7,
+     "rr": 113.6
+    },
+    {
+     "tn": 5.5,
+     "tx": 17.1,
+     "tm": 11.3,
+     "rr": 119.9
+    },
+    {
+     "tn": 1.6,
+     "tx": 12,
+     "tm": 6.8,
+     "rr": 128.9
+    }
+   ],
+   "tnWarm": 22.7,
+   "warmMonth": "juil.",
+   "txWarm": 33.7,
+   "tnCold": 0.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 4,
+   "gddSummerDaily": 2849,
+   "gddYearDaily": 3119,
+   "gddSummerMonthly": 2843,
+   "frostDays": 50.1,
+   "lastSpringFrost": "18 mars",
+   "firstAutumnFrost": "15 nov.",
+   "frostFreeDays": 243,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1281,
+   "rrWarmHalf": 603,
+   "dryMonths": 0,
+   "distanceKm": 5,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013963 LITTLE ROCK AP ADAMS FLD à 5 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Des Moines",
+   "country": "US",
+   "station": "DES MOINES INTL AP",
+   "id": "USW00014933",
+   "lat": 41.5339,
+   "lon": -93.6531,
+   "alt": 286.2,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -9.8,
+     "tx": -0.6,
+     "tm": -5.2,
+     "rr": 27.5
+    },
+    {
+     "tn": -7.5,
+     "tx": 2.2,
+     "tm": -2.7,
+     "rr": 34
+    },
+    {
+     "tn": -1.1,
+     "tx": 9.7,
+     "tm": 4.3,
+     "rr": 55.2
+    },
+    {
+     "tn": 5,
+     "tx": 16.8,
+     "tm": 10.9,
+     "rr": 102
+    },
+    {
+     "tn": 11.4,
+     "tx": 22.5,
+     "tm": 17,
+     "rr": 133.1
+    },
+    {
+     "tn": 17.1,
+     "tx": 27.8,
+     "tm": 22.5,
+     "rr": 133.6
+    },
+    {
+     "tn": 19.4,
+     "tx": 29.9,
+     "tm": 24.7,
+     "rr": 97
+    },
+    {
+     "tn": 18.2,
+     "tx": 28.8,
+     "tm": 23.5,
+     "rr": 105.9
+    },
+    {
+     "tn": 13.2,
+     "tx": 25,
+     "tm": 19.1,
+     "rr": 80.9
+    },
+    {
+     "tn": 6.3,
+     "tx": 17.5,
+     "tm": 11.9,
+     "rr": 70.7
+    },
+    {
+     "tn": -0.8,
+     "tx": 9.2,
+     "tm": 4.2,
+     "rr": 48.6
+    },
+    {
+     "tn": -6.7,
+     "tx": 2.2,
+     "tm": -2.2,
+     "rr": 40.2
+    }
+   ],
+   "tnWarm": 19.4,
+   "warmMonth": "juil.",
+   "txWarm": 29.9,
+   "tnCold": -9.8,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 2,
+   "gddSummerDaily": 1923,
+   "gddYearDaily": 1963,
+   "gddSummerMonthly": 1823,
+   "frostDays": 128.1,
+   "lastSpringFrost": "18 avr.",
+   "firstAutumnFrost": "18 oct.",
+   "frostFreeDays": 183,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 929,
+   "rrWarmHalf": 652,
+   "dryMonths": 1,
+   "distanceKm": 8,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014933 DES MOINES INTL AP à 8 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Madison",
+   "country": "US",
+   "station": "UW ARBORETUM - MADISON",
+   "id": "USC00470273",
+   "lat": 43.0411,
+   "lon": -89.4286,
+   "alt": 265.2,
+   "years": 28,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -12.3,
+     "tx": -2.2,
+     "tm": -7.3,
+     "rr": 39.9
+    },
+    {
+     "tn": -10.8,
+     "tx": -0.2,
+     "tm": -5.5,
+     "rr": 46.8
+    },
+    {
+     "tn": -4.8,
+     "tx": 6.8,
+     "tm": 1,
+     "rr": 57.5
+    },
+    {
+     "tn": 1.3,
+     "tx": 14.2,
+     "tm": 7.7,
+     "rr": 106.5
+    },
+    {
+     "tn": 7.8,
+     "tx": 20.9,
+     "tm": 14.4,
+     "rr": 115.2
+    },
+    {
+     "tn": 13.2,
+     "tx": 25.9,
+     "tm": 19.5,
+     "rr": 146.5
+    },
+    {
+     "tn": 15.6,
+     "tx": 28,
+     "tm": 21.8,
+     "rr": 119.8
+    },
+    {
+     "tn": 14.5,
+     "tx": 27.1,
+     "tm": 20.8,
+     "rr": 104
+    },
+    {
+     "tn": 9.6,
+     "tx": 23.4,
+     "tm": 16.5,
+     "rr": 98.2
+    },
+    {
+     "tn": 3.4,
+     "tx": 16.3,
+     "tm": 9.9,
+     "rr": 77.9
+    },
+    {
+     "tn": -2.7,
+     "tx": 7.9,
+     "tm": 2.7,
+     "rr": 60
+    },
+    {
+     "tn": -8.5,
+     "tx": 0.8,
+     "tm": -3.9,
+     "rr": 46.7
+    }
+   ],
+   "tnWarm": 15.6,
+   "warmMonth": "juil.",
+   "txWarm": 28,
+   "tnCold": -12.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1380,
+   "gddYearDaily": 1397,
+   "gddSummerMonthly": 1319,
+   "frostDays": 152.2,
+   "lastSpringFrost": "8 mai",
+   "firstAutumnFrost": "5 oct.",
+   "frostFreeDays": 150,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1014,
+   "rrWarmHalf": 690,
+   "dryMonths": 0,
+   "distanceKm": 4,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00470273 UW ARBORETUM - MADISON à 4 km, 28 années complètes 1991-2020",
+   "note": "règle aéroport non appliquée : MADISON DANE CO RGNL AP (USW00014837, 8.8 km, 30 années complètes) mesure 1366 GDD mensuels contre 1319 (écart 47 ≤ 100)"
+  },
+  {
+   "name": "Grand Rapids",
+   "country": "US",
+   "station": "GRAND RAPIDS",
+   "id": "USW00094860",
+   "lat": 42.8939,
+   "lon": -85.545,
+   "alt": 266.7,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -7.7,
+     "tx": -0.7,
+     "tm": -4.2,
+     "rr": 64
+    },
+    {
+     "tn": -7.2,
+     "tx": 0.8,
+     "tm": -3.2,
+     "rr": 53.8
+    },
+    {
+     "tn": -3.1,
+     "tx": 6.8,
+     "tm": 1.8,
+     "rr": 60.6
+    },
+    {
+     "tn": 2.7,
+     "tx": 14.2,
+     "tm": 8.4,
+     "rr": 101.4
+    },
+    {
+     "tn": 8.9,
+     "tx": 20.8,
+     "tm": 14.9,
+     "rr": 101.5
+    },
+    {
+     "tn": 14.4,
+     "tx": 26.1,
+     "tm": 20.2,
+     "rr": 100
+    },
+    {
+     "tn": 16.7,
+     "tx": 28.2,
+     "tm": 22.4,
+     "rr": 98.1
+    },
+    {
+     "tn": 15.9,
+     "tx": 27,
+     "tm": 21.4,
+     "rr": 90.3
+    },
+    {
+     "tn": 11.4,
+     "tx": 23.1,
+     "tm": 17.3,
+     "rr": 87
+    },
+    {
+     "tn": 5.4,
+     "tx": 15.8,
+     "tm": 10.6,
+     "rr": 102.1
+    },
+    {
+     "tn": 0.1,
+     "tx": 8.3,
+     "tm": 4.2,
+     "rr": 78.7
+    },
+    {
+     "tn": -4.4,
+     "tx": 2.1,
+     "tm": -1.1,
+     "rr": 62.9
+    }
+   ],
+   "tnWarm": 16.7,
+   "warmMonth": "juil.",
+   "txWarm": 28.2,
+   "tnCold": -7.7,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1537,
+   "gddYearDaily": 1559,
+   "gddSummerMonthly": 1434,
+   "frostDays": 133.3,
+   "lastSpringFrost": "1 mai",
+   "firstAutumnFrost": "14 oct.",
+   "frostFreeDays": 167,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1001,
+   "rrWarmHalf": 578,
+   "dryMonths": 0,
+   "distanceKm": 13,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00094860 GRAND RAPIDS à 13 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Albany",
+   "country": "US",
+   "station": "ALBANY INTL AP",
+   "id": "USW00014735",
+   "lat": 42.7472,
+   "lon": -73.7992,
+   "alt": 85.3,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -8.9,
+     "tx": 0,
+     "tm": -4.5,
+     "rr": 66.1
+    },
+    {
+     "tn": -7.9,
+     "tx": 1.8,
+     "tm": -3.1,
+     "rr": 57.8
+    },
+    {
+     "tn": -3.3,
+     "tx": 6.9,
+     "tm": 1.8,
+     "rr": 77.8
+    },
+    {
+     "tn": 2.7,
+     "tx": 14.6,
+     "tm": 8.7,
+     "rr": 79
+    },
+    {
+     "tn": 8.9,
+     "tx": 21.3,
+     "tm": 15.1,
+     "rr": 86.7
+    },
+    {
+     "tn": 14.1,
+     "tx": 25.8,
+     "tm": 19.9,
+     "rr": 103
+    },
+    {
+     "tn": 16.9,
+     "tx": 28.3,
+     "tm": 22.6,
+     "rr": 115.6
+    },
+    {
+     "tn": 15.9,
+     "tx": 27.2,
+     "tm": 21.6,
+     "rr": 95.5
+    },
+    {
+     "tn": 11.4,
+     "tx": 23,
+     "tm": 17.2,
+     "rr": 94.7
+    },
+    {
+     "tn": 5.1,
+     "tx": 15.9,
+     "tm": 10.5,
+     "rr": 97.9
+    },
+    {
+     "tn": -0.3,
+     "tx": 9.1,
+     "tm": 4.4,
+     "rr": 76.1
+    },
+    {
+     "tn": -5.2,
+     "tx": 2.9,
+     "tm": -1.1,
+     "rr": 82.7
+    }
+   ],
+   "tnWarm": 16.9,
+   "warmMonth": "juil.",
+   "txWarm": 28.3,
+   "tnCold": -8.9,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1532,
+   "gddYearDaily": 1551,
+   "gddSummerMonthly": 1436,
+   "frostDays": 135.9,
+   "lastSpringFrost": "1 mai",
+   "firstAutumnFrost": "12 oct.",
+   "frostFreeDays": 164,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1033,
+   "rrWarmHalf": 574,
+   "dryMonths": 0,
+   "distanceKm": 11,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014735 ALBANY INTL AP à 11 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Hartford",
+   "country": "US",
+   "station": "HARTFORD BRAINARD FLD",
+   "id": "USW00014752",
+   "lat": 41.7353,
+   "lon": -72.6511,
+   "alt": 4,
+   "years": 26,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -6.7,
+     "tx": 2.7,
+     "tm": -2,
+     "rr": 75.3
+    },
+    {
+     "tn": -5.7,
+     "tx": 4.2,
+     "tm": -0.7,
+     "rr": 65.3
+    },
+    {
+     "tn": -1.7,
+     "tx": 8.7,
+     "tm": 3.5,
+     "rr": 88.9
+    },
+    {
+     "tn": 4.1,
+     "tx": 15.7,
+     "tm": 9.9,
+     "rr": 94.5
+    },
+    {
+     "tn": 9.7,
+     "tx": 21.7,
+     "tm": 15.7,
+     "rr": 87.2
+    },
+    {
+     "tn": 15.2,
+     "tx": 26.5,
+     "tm": 20.8,
+     "rr": 97.6
+    },
+    {
+     "tn": 18.5,
+     "tx": 29.3,
+     "tm": 23.9,
+     "rr": 103.1
+    },
+    {
+     "tn": 17.7,
+     "tx": 28.4,
+     "tm": 23.1,
+     "rr": 91.2
+    },
+    {
+     "tn": 13.2,
+     "tx": 24.4,
+     "tm": 18.8,
+     "rr": 98.1
+    },
+    {
+     "tn": 6.4,
+     "tx": 17.5,
+     "tm": 12,
+     "rr": 106.5
+    },
+    {
+     "tn": 1,
+     "tx": 11.2,
+     "tm": 6.1,
+     "rr": 88.7
+    },
+    {
+     "tn": -3.5,
+     "tx": 5.4,
+     "tm": 0.9,
+     "rr": 96.1
+    }
+   ],
+   "tnWarm": 18.5,
+   "warmMonth": "juil.",
+   "txWarm": 29.3,
+   "tnCold": -6.7,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 1,
+   "gddSummerDaily": 1752,
+   "gddYearDaily": 1783,
+   "gddSummerMonthly": 1662,
+   "frostDays": 115,
+   "lastSpringFrost": "15 avr.",
+   "firstAutumnFrost": "21 oct.",
+   "frostFreeDays": 189,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1103,
+   "rrWarmHalf": 572,
+   "dryMonths": 0,
+   "distanceKm": 4,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014752 HARTFORD BRAINARD FLD à 4 km, 26 années complètes 1991-2020"
+  },
+  {
+   "name": "Providence",
+   "country": "US",
+   "station": "PROVIDENCE",
+   "id": "USW00014765",
+   "lat": 41.7225,
+   "lon": -71.4325,
+   "alt": 15.5,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -5.5,
+     "tx": 3.5,
+     "tm": -1,
+     "rr": 101.2
+    },
+    {
+     "tn": -4.7,
+     "tx": 4.7,
+     "tm": 0,
+     "rr": 87.8
+    },
+    {
+     "tn": -1,
+     "tx": 8.7,
+     "tm": 3.8,
+     "rr": 125.3
+    },
+    {
+     "tn": 4.2,
+     "tx": 14.9,
+     "tm": 9.6,
+     "rr": 110.3
+    },
+    {
+     "tn": 9.6,
+     "tx": 20.5,
+     "tm": 15,
+     "rr": 85.6
+    },
+    {
+     "tn": 14.9,
+     "tx": 25.4,
+     "tm": 20.1,
+     "rr": 96.7
+    },
+    {
+     "tn": 18.5,
+     "tx": 28.7,
+     "tm": 23.6,
+     "rr": 74.4
+    },
+    {
+     "tn": 17.7,
+     "tx": 27.8,
+     "tm": 22.8,
+     "rr": 91.2
+    },
+    {
+     "tn": 13.6,
+     "tx": 23.8,
+     "tm": 18.7,
+     "rr": 106
+    },
+    {
+     "tn": 7.3,
+     "tx": 17.6,
+     "tm": 12.4,
+     "rr": 106.1
+    },
+    {
+     "tn": 2.1,
+     "tx": 11.7,
+     "tm": 6.9,
+     "rr": 108.6
+    },
+    {
+     "tn": -2.4,
+     "tx": 6.3,
+     "tm": 1.9,
+     "rr": 118.7
+    }
+   ],
+   "tnWarm": 18.5,
+   "warmMonth": "juil.",
+   "txWarm": 28.7,
+   "tnCold": -5.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 1,
+   "gddSummerDaily": 1676,
+   "gddYearDaily": 1710,
+   "gddSummerMonthly": 1612,
+   "frostDays": 109.2,
+   "lastSpringFrost": "12 avr.",
+   "firstAutumnFrost": "29 oct.",
+   "frostFreeDays": 199,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1212,
+   "rrWarmHalf": 564,
+   "dryMonths": 0,
+   "distanceKm": 11,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014765 PROVIDENCE à 11 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Sioux Falls",
+   "country": "US",
+   "station": "SIOUX FALLS",
+   "id": "USW00014944",
+   "lat": 43.5878,
+   "lon": -96.7294,
+   "alt": 455.7,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -13.5,
+     "tx": -3.2,
+     "tm": -8.4,
+     "rr": 15.3
+    },
+    {
+     "tn": -11.2,
+     "tx": -0.6,
+     "tm": -5.9,
+     "rr": 21
+    },
+    {
+     "tn": -4.7,
+     "tx": 6.7,
+     "tm": 1,
+     "rr": 40.6
+    },
+    {
+     "tn": 1.4,
+     "tx": 14.4,
+     "tm": 7.9,
+     "rr": 76.1
+    },
+    {
+     "tn": 8.2,
+     "tx": 20.9,
+     "tm": 14.6,
+     "rr": 98
+    },
+    {
+     "tn": 14.4,
+     "tx": 26.6,
+     "tm": 20.5,
+     "rr": 107.5
+    },
+    {
+     "tn": 17,
+     "tx": 29,
+     "tm": 23,
+     "rr": 82.6
+    },
+    {
+     "tn": 15.7,
+     "tx": 27.7,
+     "tm": 21.7,
+     "rr": 84.8
+    },
+    {
+     "tn": 10.6,
+     "tx": 23.7,
+     "tm": 17.1,
+     "rr": 69.3
+    },
+    {
+     "tn": 3,
+     "tx": 15.6,
+     "tm": 9.3,
+     "rr": 60.1
+    },
+    {
+     "tn": -4.6,
+     "tx": 6.7,
+     "tm": 1,
+     "rr": 30.9
+    },
+    {
+     "tn": -10.8,
+     "tx": -0.8,
+     "tm": -5.8,
+     "rr": 21.1
+    }
+   ],
+   "tnWarm": 17,
+   "warmMonth": "juil.",
+   "txWarm": 29,
+   "tnCold": -13.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1552,
+   "gddYearDaily": 1566,
+   "gddSummerMonthly": 1434,
+   "frostDays": 162.2,
+   "lastSpringFrost": "3 mai",
+   "firstAutumnFrost": "1 oct.",
+   "frostFreeDays": 151,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 707,
+   "rrWarmHalf": 518,
+   "dryMonths": 3,
+   "distanceKm": 5,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014944 SIOUX FALLS à 5 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Rapid City",
+   "country": "US",
+   "station": "RAPID CITY WFO",
+   "id": "USC00396948",
+   "lat": 44.0728,
+   "lon": -103.2108,
+   "alt": 1029.9,
+   "years": 25,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -8.5,
+     "tx": 2.8,
+     "tm": -2.9,
+     "rr": 7.7
+    },
+    {
+     "tn": -8.1,
+     "tx": 3.2,
+     "tm": -2.5,
+     "rr": 13.4
+    },
+    {
+     "tn": -3.7,
+     "tx": 8.3,
+     "tm": 2.3,
+     "rr": 24.3
+    },
+    {
+     "tn": 1.2,
+     "tx": 13,
+     "tm": 7.1,
+     "rr": 55.3
+    },
+    {
+     "tn": 6.8,
+     "tx": 18,
+     "tm": 12.4,
+     "rr": 105.2
+    },
+    {
+     "tn": 12.6,
+     "tx": 24.8,
+     "tm": 18.7,
+     "rr": 83.6
+    },
+    {
+     "tn": 16.7,
+     "tx": 29.7,
+     "tm": 23.2,
+     "rr": 63.8
+    },
+    {
+     "tn": 15.6,
+     "tx": 28.6,
+     "tm": 22.1,
+     "rr": 56.6
+    },
+    {
+     "tn": 10.6,
+     "tx": 23.5,
+     "tm": 17,
+     "rr": 37.8
+    },
+    {
+     "tn": 3.3,
+     "tx": 15,
+     "tm": 9.2,
+     "rr": 36.7
+    },
+    {
+     "tn": -2.6,
+     "tx": 8.7,
+     "tm": 3.1,
+     "rr": 11.9
+    },
+    {
+     "tn": -7.6,
+     "tx": 3,
+     "tm": -2.3,
+     "rr": 9.4
+    }
+   ],
+   "tnWarm": 16.7,
+   "warmMonth": "juil.",
+   "txWarm": 29.7,
+   "tnCold": -8.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1446,
+   "gddYearDaily": 1478,
+   "gddSummerMonthly": 1331,
+   "frostDays": 144,
+   "lastSpringFrost": "5 mai",
+   "firstAutumnFrost": "8 oct.",
+   "frostFreeDays": 155,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 501,
+   "rrWarmHalf": 402,
+   "dryMonths": 5,
+   "distanceKm": 2,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00396948 RAPID CITY WFO à 2 km, 25 années complètes 1991-2020",
+   "note": "ELLSWORTH AFB (USW00024006, 13 km) n'a que 0 années complètes 1991-2020 ; règle aéroport non appliquée : RAPID CITY RGNL AP (USW00024090, 14.6 km, 30 années complètes) mesure 1274 GDD mensuels contre 1331 (écart 57 ≤ 100)"
+  },
+  {
+   "name": "Cheyenne",
+   "country": "US",
+   "station": "CHEYENNE",
+   "id": "USW00024018",
+   "lat": 41.1519,
+   "lon": -104.8061,
+   "alt": 1887.6,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -7.7,
+     "tx": 4.4,
+     "tm": -1.6,
+     "rr": 9
+    },
+    {
+     "tn": -7.7,
+     "tx": 4.8,
+     "tm": -1.5,
+     "rr": 13.2
+    },
+    {
+     "tn": -4,
+     "tx": 9.5,
+     "tm": 2.8,
+     "rr": 24.3
+    },
+    {
+     "tn": -0.8,
+     "tx": 12.7,
+     "tm": 5.9,
+     "rr": 45.4
+    },
+    {
+     "tn": 4.4,
+     "tx": 18,
+     "tm": 11.2,
+     "rr": 62.1
+    },
+    {
+     "tn": 9.5,
+     "tx": 24.8,
+     "tm": 17.2,
+     "rr": 54.9
+    },
+    {
+     "tn": 13.2,
+     "tx": 28.9,
+     "tm": 21.1,
+     "rr": 53.5
+    },
+    {
+     "tn": 12.2,
+     "tx": 27.8,
+     "tm": 20,
+     "rr": 38.6
+    },
+    {
+     "tn": 7.5,
+     "tx": 22.9,
+     "tm": 15.2,
+     "rr": 37.4
+    },
+    {
+     "tn": 0.9,
+     "tx": 15.1,
+     "tm": 8,
+     "rr": 25.4
+    },
+    {
+     "tn": -4.3,
+     "tx": 8.6,
+     "tm": 2.2,
+     "rr": 15.4
+    },
+    {
+     "tn": -7.9,
+     "tx": 4,
+     "tm": -1.9,
+     "rr": 12.3
+    }
+   ],
+   "tnWarm": 13.2,
+   "warmMonth": "juil.",
+   "txWarm": 28.9,
+   "tnCold": -7.9,
+   "coldMonth": "déc.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1175,
+   "gddYearDaily": 1185,
+   "gddSummerMonthly": 1061,
+   "frostDays": 170.6,
+   "lastSpringFrost": "16 mai",
+   "firstAutumnFrost": "30 sept.",
+   "frostFreeDays": 137,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 391,
+   "rrWarmHalf": 292,
+   "dryMonths": 6,
+   "distanceKm": 2,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00024018 CHEYENNE à 2 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Helena",
+   "country": "US",
+   "station": "HELENA AP ASOS",
+   "id": "USW00024144",
+   "lat": 46.6044,
+   "lon": -111.9892,
+   "alt": 1178.1,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -10.5,
+     "tx": 0.3,
+     "tm": -5.1,
+     "rr": 9.9
+    },
+    {
+     "tn": -8.5,
+     "tx": 2.9,
+     "tm": -2.8,
+     "rr": 11.6
+    },
+    {
+     "tn": -4.3,
+     "tx": 8.7,
+     "tm": 2.2,
+     "rr": 13.2
+    },
+    {
+     "tn": 0.1,
+     "tx": 13.7,
+     "tm": 6.9,
+     "rr": 25.8
+    },
+    {
+     "tn": 5,
+     "tx": 19.2,
+     "tm": 12.1,
+     "rr": 47.8
+    },
+    {
+     "tn": 9.2,
+     "tx": 23.8,
+     "tm": 16.5,
+     "rr": 55.1
+    },
+    {
+     "tn": 12.6,
+     "tx": 30.1,
+     "tm": 21.4,
+     "rr": 26.5
+    },
+    {
+     "tn": 11.4,
+     "tx": 29.3,
+     "tm": 20.4,
+     "rr": 26.3
+    },
+    {
+     "tn": 6.7,
+     "tx": 23,
+     "tm": 14.9,
+     "rr": 25.3
+    },
+    {
+     "tn": 0.6,
+     "tx": 14.3,
+     "tm": 7.4,
+     "rr": 19.7
+    },
+    {
+     "tn": -5.4,
+     "tx": 6,
+     "tm": 0.3,
+     "rr": 14.8
+    },
+    {
+     "tn": -9.9,
+     "tx": 0.5,
+     "tm": -4.7,
+     "rr": 11.3
+    }
+   ],
+   "tnWarm": 12.6,
+   "warmMonth": "juil.",
+   "txWarm": 30.1,
+   "tnCold": -10.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 1,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1166,
+   "gddYearDaily": 1170,
+   "gddSummerMonthly": 1081,
+   "frostDays": 169.5,
+   "lastSpringFrost": "13 mai",
+   "firstAutumnFrost": "27 sept.",
+   "frostFreeDays": 137,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 287,
+   "rrWarmHalf": 207,
+   "dryMonths": 10,
+   "distanceKm": 4,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00024144 HELENA AP ASOS à 4 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Missoula",
+   "country": "US",
+   "station": "MISSOULA INTL AP",
+   "id": "USW00024153",
+   "lat": 46.9208,
+   "lon": -114.0939,
+   "alt": 973.8,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -7.6,
+     "tx": 0.2,
+     "tm": -3.7,
+     "rr": 24.4
+    },
+    {
+     "tn": -6.2,
+     "tx": 3,
+     "tm": -1.6,
+     "rr": 22.4
+    },
+    {
+     "tn": -2.8,
+     "tx": 9.3,
+     "tm": 3.2,
+     "rr": 23.5
+    },
+    {
+     "tn": 0.2,
+     "tx": 13.8,
+     "tm": 7,
+     "rr": 34.6
+    },
+    {
+     "tn": 4.4,
+     "tx": 19.4,
+     "tm": 11.9,
+     "rr": 45
+    },
+    {
+     "tn": 8,
+     "tx": 23.4,
+     "tm": 15.7,
+     "rr": 54.2
+    },
+    {
+     "tn": 10.9,
+     "tx": 30.1,
+     "tm": 20.5,
+     "rr": 21.6
+    },
+    {
+     "tn": 10.1,
+     "tx": 29.4,
+     "tm": 19.8,
+     "rr": 21.1
+    },
+    {
+     "tn": 5.8,
+     "tx": 22.9,
+     "tm": 14.4,
+     "rr": 24.5
+    },
+    {
+     "tn": 0.3,
+     "tx": 13.6,
+     "tm": 7,
+     "rr": 30
+    },
+    {
+     "tn": -4.1,
+     "tx": 4.9,
+     "tm": 0.4,
+     "rr": 29.9
+    },
+    {
+     "tn": -7.6,
+     "tx": -0.2,
+     "tm": -3.9,
+     "rr": 27.4
+    }
+   ],
+   "tnWarm": 10.9,
+   "warmMonth": "juil.",
+   "txWarm": 30.1,
+   "tnCold": -7.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1055,
+   "gddYearDaily": 1056,
+   "gddSummerMonthly": 988,
+   "frostDays": 172.8,
+   "lastSpringFrost": "16 mai",
+   "firstAutumnFrost": "24 sept.",
+   "frostFreeDays": 131,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 359,
+   "rrWarmHalf": 201,
+   "dryMonths": 8,
+   "distanceKm": 9,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00024153 MISSOULA INTL AP à 9 km, 30 années complètes 1991-2020",
+   "note": "MISSOULA FTS MONTANA (USR0000MMIS, 4.9 km) n'a que 18 années complètes 1991-2020"
+  },
+  {
+   "name": "Bozeman",
+   "country": "US",
+   "station": "BOZEMAN MONTANA STATE UNIV",
+   "id": "USC00241044",
+   "lat": 45.6622,
+   "lon": -111.0464,
+   "alt": 1497.5,
+   "years": 29,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -9.3,
+     "tx": 1.9,
+     "tm": -3.7,
+     "rr": 22.1
+    },
+    {
+     "tn": -8.4,
+     "tx": 3.3,
+     "tm": -2.6,
+     "rr": 21
+    },
+    {
+     "tn": -4.4,
+     "tx": 8.5,
+     "tm": 2.1,
+     "rr": 35
+    },
+    {
+     "tn": -0.7,
+     "tx": 13.2,
+     "tm": 6.3,
+     "rr": 63.6
+    },
+    {
+     "tn": 3.9,
+     "tx": 18,
+     "tm": 11,
+     "rr": 74.5
+    },
+    {
+     "tn": 7.7,
+     "tx": 22.8,
+     "tm": 15.2,
+     "rr": 83
+    },
+    {
+     "tn": 11.1,
+     "tx": 28.5,
+     "tm": 19.8,
+     "rr": 32.9
+    },
+    {
+     "tn": 10.1,
+     "tx": 28.1,
+     "tm": 19.1,
+     "rr": 33.6
+    },
+    {
+     "tn": 5.9,
+     "tx": 22.6,
+     "tm": 14.2,
+     "rr": 36.8
+    },
+    {
+     "tn": 0.3,
+     "tx": 14.7,
+     "tm": 7.5,
+     "rr": 46.6
+    },
+    {
+     "tn": -5.4,
+     "tx": 6.3,
+     "tm": 0.5,
+     "rr": 31.6
+    },
+    {
+     "tn": -9.7,
+     "tx": 1.4,
+     "tm": -4.2,
+     "rr": 26.5
+    }
+   ],
+   "tnWarm": 11.1,
+   "warmMonth": "juil.",
+   "txWarm": 28.5,
+   "tnCold": -9.7,
+   "coldMonth": "déc.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1000,
+   "gddYearDaily": 1005,
+   "gddSummerMonthly": 900,
+   "frostDays": 178,
+   "lastSpringFrost": "27 mai",
+   "firstAutumnFrost": "21 sept.",
+   "frostFreeDays": 118,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 503,
+   "rrWarmHalf": 324,
+   "dryMonths": 3,
+   "distanceKm": 2,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00241044 BOZEMAN MONTANA STATE UNIV à 2 km, 29 années complètes 1991-2020"
+  },
+  {
+   "name": "Bend",
+   "country": "US",
+   "station": "BEND",
+   "id": "USC00350694",
+   "lat": 44.0569,
+   "lon": -121.285,
+   "alt": 1115.6,
+   "years": 27,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -4.1,
+     "tx": 5.5,
+     "tm": 0.7,
+     "rr": 36.1
+    },
+    {
+     "tn": -4.4,
+     "tx": 7.2,
+     "tm": 1.4,
+     "rr": 24.8
+    },
+    {
+     "tn": -2.5,
+     "tx": 10.6,
+     "tm": 4.1,
+     "rr": 17.2
+    },
+    {
+     "tn": -0.9,
+     "tx": 13.9,
+     "tm": 6.5,
+     "rr": 17.7
+    },
+    {
+     "tn": 2.7,
+     "tx": 18.7,
+     "tm": 10.7,
+     "rr": 22.8
+    },
+    {
+     "tn": 5.6,
+     "tx": 22.8,
+     "tm": 14.2,
+     "rr": 16.7
+    },
+    {
+     "tn": 9.2,
+     "tx": 28.4,
+     "tm": 18.8,
+     "rr": 9
+    },
+    {
+     "tn": 8.7,
+     "tx": 28.2,
+     "tm": 18.4,
+     "rr": 9.6
+    },
+    {
+     "tn": 5,
+     "tx": 23.9,
+     "tm": 14.5,
+     "rr": 7.2
+    },
+    {
+     "tn": 0.8,
+     "tx": 16.8,
+     "tm": 8.8,
+     "rr": 15.3
+    },
+    {
+     "tn": -2.1,
+     "tx": 9.2,
+     "tm": 3.6,
+     "rr": 27.5
+    },
+    {
+     "tn": -4.8,
+     "tx": 4.7,
+     "tm": -0.1,
+     "rr": 47.2
+    }
+   ],
+   "tnWarm": 9.2,
+   "warmMonth": "juil.",
+   "txWarm": 28.4,
+   "tnCold": -4.8,
+   "coldMonth": "déc.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 906,
+   "gddYearDaily": 914,
+   "gddSummerMonthly": 815,
+   "frostDays": 164.2,
+   "lastSpringFrost": "11 juin",
+   "firstAutumnFrost": "19 sept.",
+   "frostFreeDays": 100,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 246,
+   "rrWarmHalf": 83,
+   "dryMonths": 10,
+   "distanceKm": 2,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00350694 BEND à 2 km, 27 années complètes 1991-2020"
+  },
+  {
+   "name": "Eugene",
+   "country": "US",
+   "station": "EUGENE-MAHLON SWEET FLD",
+   "id": "USW00024221",
+   "lat": 44.1331,
+   "lon": -123.2156,
+   "alt": 109.1,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 1.6,
+     "tx": 8.7,
+     "tm": 5.2,
+     "rr": 153.9
+    },
+    {
+     "tn": 1.8,
+     "tx": 10.6,
+     "tm": 6.2,
+     "rr": 118.6
+    },
+    {
+     "tn": 3,
+     "tx": 13.4,
+     "tm": 8.2,
+     "rr": 117.9
+    },
+    {
+     "tn": 4.5,
+     "tx": 16,
+     "tm": 10.3,
+     "rr": 84.2
+    },
+    {
+     "tn": 6.8,
+     "tx": 19.8,
+     "tm": 13.3,
+     "rr": 62.4
+    },
+    {
+     "tn": 8.8,
+     "tx": 23.3,
+     "tm": 16,
+     "rr": 31.2
+    },
+    {
+     "tn": 11,
+     "tx": 28.7,
+     "tm": 19.9,
+     "rr": 8.4
+    },
+    {
+     "tn": 11,
+     "tx": 28.8,
+     "tm": 19.9,
+     "rr": 9.9
+    },
+    {
+     "tn": 8.9,
+     "tx": 25.3,
+     "tm": 17.1,
+     "rr": 35.2
+    },
+    {
+     "tn": 5.5,
+     "tx": 18.1,
+     "tm": 11.8,
+     "rr": 80.4
+    },
+    {
+     "tn": 3.3,
+     "tx": 11.5,
+     "tm": 7.4,
+     "rr": 151.9
+    },
+    {
+     "tn": 1.5,
+     "tx": 8,
+     "tm": 4.7,
+     "rr": 183.8
+    }
+   ],
+   "tnWarm": 11,
+   "warmMonth": "juil.",
+   "txWarm": 28.7,
+   "tnCold": 1.5,
+   "coldMonth": "déc.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1223,
+   "gddYearDaily": 1263,
+   "gddSummerMonthly": 1172,
+   "frostDays": 51.9,
+   "lastSpringFrost": "14 avr.",
+   "firstAutumnFrost": "22 oct.",
+   "frostFreeDays": 191,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1038,
+   "rrWarmHalf": 231,
+   "dryMonths": 2,
+   "distanceKm": 14,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00024221 EUGENE-MAHLON SWEET FLD à 14 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Eureka",
+   "country": "US",
+   "station": "EUREKA WFO WOODLEY IS",
+   "id": "USW00024213",
+   "lat": 40.8097,
+   "lon": -124.1603,
+   "alt": 6.1,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 5.2,
+     "tx": 13.1,
+     "tm": 9.2,
+     "rr": 169.3
+    },
+    {
+     "tn": 5.5,
+     "tx": 13.3,
+     "tm": 9.4,
+     "rr": 143.2
+    },
+    {
+     "tn": 6.1,
+     "tx": 13.6,
+     "tm": 9.8,
+     "rr": 146
+    },
+    {
+     "tn": 7.1,
+     "tx": 14.3,
+     "tm": 10.7,
+     "rr": 92.4
+    },
+    {
+     "tn": 9.1,
+     "tx": 15.6,
+     "tm": 12.4,
+     "rr": 42.2
+    },
+    {
+     "tn": 10.3,
+     "tx": 16.9,
+     "tm": 13.6,
+     "rr": 17.8
+    },
+    {
+     "tn": 11.6,
+     "tx": 17.5,
+     "tm": 14.6,
+     "rr": 4.6
+    },
+    {
+     "tn": 12,
+     "tx": 18.1,
+     "tm": 15.1,
+     "rr": 4.5
+    },
+    {
+     "tn": 10.6,
+     "tx": 18,
+     "tm": 14.3,
+     "rr": 17.4
+    },
+    {
+     "tn": 8.5,
+     "tx": 16.7,
+     "tm": 12.6,
+     "rr": 58.7
+    },
+    {
+     "tn": 6.5,
+     "tx": 14.6,
+     "tm": 10.5,
+     "rr": 124.2
+    },
+    {
+     "tn": 4.7,
+     "tx": 12.9,
+     "tm": 8.8,
+     "rr": 204.9
+    }
+   ],
+   "tnWarm": 12,
+   "warmMonth": "août",
+   "txWarm": 18.1,
+   "tnCold": 4.7,
+   "coldMonth": "déc.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 730,
+   "gddYearDaily": 860,
+   "gddSummerMonthly": 712,
+   "frostDays": 7.7,
+   "lastSpringFrost": "18 févr.",
+   "firstAutumnFrost": "3 déc.",
+   "frostFreeDays": 288,
+   "yearsWithoutSpringFrost": 5,
+   "rrYear": 1025,
+   "rrWarmHalf": 179,
+   "dryMonths": 4,
+   "distanceKm": 1,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00024213 EUREKA WFO WOODLEY IS à 1 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Santa Barbara",
+   "country": "US",
+   "station": "SANTA BARBARA MUNI AP",
+   "id": "USW00023190",
+   "lat": 34.4242,
+   "lon": -119.8425,
+   "alt": 2.4,
+   "years": 26,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 5,
+     "tx": 18.4,
+     "tm": 11.7,
+     "rr": 98.5
+    },
+    {
+     "tn": 6.2,
+     "tx": 18.2,
+     "tm": 12.2,
+     "rr": 85.8
+    },
+    {
+     "tn": 7.8,
+     "tx": 19,
+     "tm": 13.4,
+     "rr": 78.8
+    },
+    {
+     "tn": 8.8,
+     "tx": 20.3,
+     "tm": 14.6,
+     "rr": 23
+    },
+    {
+     "tn": 10.6,
+     "tx": 21,
+     "tm": 15.8,
+     "rr": 11.2
+    },
+    {
+     "tn": 12.5,
+     "tx": 21.8,
+     "tm": 17.2,
+     "rr": 3.1
+    },
+    {
+     "tn": 14.4,
+     "tx": 23.5,
+     "tm": 18.9,
+     "rr": 0.7
+    },
+    {
+     "tn": 14.3,
+     "tx": 24,
+     "tm": 19.2,
+     "rr": 0.4
+    },
+    {
+     "tn": 13.3,
+     "tx": 24.1,
+     "tm": 18.7,
+     "rr": 1.4
+    },
+    {
+     "tn": 10.6,
+     "tx": 23.3,
+     "tm": 16.9,
+     "rr": 18
+    },
+    {
+     "tn": 6.8,
+     "tx": 21,
+     "tm": 13.9,
+     "rr": 30.1
+    },
+    {
+     "tn": 4.4,
+     "tx": 18.2,
+     "tm": 11.3,
+     "rr": 67.6
+    }
+   ],
+   "tnWarm": 14.4,
+   "warmMonth": "juil.",
+   "txWarm": 23.5,
+   "tnCold": 4.4,
+   "coldMonth": "déc.",
+   "monthsTn12": 4,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1570,
+   "gddYearDaily": 1971,
+   "gddSummerMonthly": 1568,
+   "frostDays": 5.3,
+   "lastSpringFrost": "29 janv.",
+   "firstAutumnFrost": "8 déc.",
+   "frostFreeDays": 312,
+   "yearsWithoutSpringFrost": 8,
+   "rrYear": 399,
+   "rrWarmHalf": 40,
+   "dryMonths": 7,
+   "distanceKm": 13,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023190 SANTA BARBARA MUNI AP à 13 km, 26 années complètes 1991-2020",
+   "note": "règle aéroport : SANTA BARBARA (USC00047902, 1.3 km, 23 années complètes) mesure 1837 GDD mensuels contre 1568 à l'aéroport SANTA BARBARA MUNI AP (USW00023190, 13.2 km, 26 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 15.6 °C, Tn mois froid 8.0 °C"
+  },
+  {
+   "name": "Palm Springs",
+   "country": "US",
+   "station": "PALM SPRINGS ASOS",
+   "id": "USW00093138",
+   "lat": 33.8222,
+   "lon": -116.5044,
+   "alt": 124.7,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 8.4,
+     "tx": 21.4,
+     "tm": 14.9,
+     "rr": 24.8
+    },
+    {
+     "tn": 9.3,
+     "tx": 22.7,
+     "tm": 16,
+     "rr": 23.3
+    },
+    {
+     "tn": 12.2,
+     "tx": 26.6,
+     "tm": 19.4,
+     "rr": 9.2
+    },
+    {
+     "tn": 14.7,
+     "tx": 29.9,
+     "tm": 22.3,
+     "rr": 2.6
+    },
+    {
+     "tn": 18.5,
+     "tx": 34.4,
+     "tm": 26.4,
+     "rr": 0.4
+    },
+    {
+     "tn": 22.5,
+     "tx": 39.7,
+     "tm": 31.1,
+     "rr": 0.1
+    },
+    {
+     "tn": 26.6,
+     "tx": 42.2,
+     "tm": 34.4,
+     "rr": 6.5
+    },
+    {
+     "tn": 26.3,
+     "tx": 41.8,
+     "tm": 34,
+     "rr": 3.7
+    },
+    {
+     "tn": 23.2,
+     "tx": 38.6,
+     "tm": 30.9,
+     "rr": 5.2
+    },
+    {
+     "tn": 17.7,
+     "tx": 32.4,
+     "tm": 25,
+     "rr": 5.2
+    },
+    {
+     "tn": 11.9,
+     "tx": 25.7,
+     "tm": 18.8,
+     "rr": 6.7
+    },
+    {
+     "tn": 7.6,
+     "tx": 20.4,
+     "tm": 14,
+     "rr": 17.8
+    }
+   ],
+   "tnWarm": 26.6,
+   "warmMonth": "juil.",
+   "txWarm": 42.2,
+   "tnCold": 7.6,
+   "coldMonth": "déc.",
+   "monthsTn12": 8,
+   "monthsTn18": 5,
+   "gddSummerDaily": 4098,
+   "gddYearDaily": 5111,
+   "gddSummerMonthly": 4105,
+   "frostDays": 0.3,
+   "lastSpringFrost": "16 janv.",
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 18,
+   "rrYear": 107,
+   "rrWarmHalf": 18,
+   "dryMonths": 12,
+   "distanceKm": 4,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00093138 PALM SPRINGS ASOS à 4 km, 22 années complètes 1991-2020",
+   "note": "PALM SPRINGS (USC00046635, 3.3 km) n'a que 12 années complètes 1991-2020"
+  },
+  {
+   "name": "Juneau",
+   "country": "US",
+   "station": "JUNEAU AP",
+   "id": "USW00025309",
+   "lat": 58.3539,
+   "lon": -134.5561,
+   "alt": 5.8,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -4.4,
+     "tx": 0.6,
+     "tm": -1.9,
+     "rr": 152.9
+    },
+    {
+     "tn": -3.9,
+     "tx": 2.1,
+     "tm": -0.9,
+     "rr": 109.3
+    },
+    {
+     "tn": -2.8,
+     "tx": 4,
+     "tm": 0.6,
+     "rr": 93.2
+    },
+    {
+     "tn": 0.6,
+     "tx": 9.3,
+     "tm": 5,
+     "rr": 88.1
+    },
+    {
+     "tn": 4.8,
+     "tx": 14.2,
+     "tm": 9.5,
+     "rr": 89.1
+    },
+    {
+     "tn": 8.4,
+     "tx": 16.9,
+     "tm": 12.6,
+     "rr": 97
+    },
+    {
+     "tn": 10.2,
+     "tx": 17.8,
+     "tm": 14,
+     "rr": 130.5
+    },
+    {
+     "tn": 9.7,
+     "tx": 17.2,
+     "tm": 13.4,
+     "rr": 162.9
+    },
+    {
+     "tn": 6.9,
+     "tx": 13.4,
+     "tm": 10.1,
+     "rr": 232.5
+    },
+    {
+     "tn": 3,
+     "tx": 8.5,
+     "tm": 5.7,
+     "rr": 213.9
+    },
+    {
+     "tn": -1.4,
+     "tx": 3.5,
+     "tm": 1.1,
+     "rr": 166.2
+    },
+    {
+     "tn": -3.2,
+     "tx": 1.5,
+     "tm": -0.9,
+     "rr": 165.9
+    }
+   ],
+   "tnWarm": 10.2,
+   "warmMonth": "juil.",
+   "txWarm": 17.8,
+   "tnCold": -4.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 368,
+   "gddYearDaily": 368,
+   "gddSummerMonthly": 313,
+   "frostDays": 128,
+   "lastSpringFrost": "7 mai",
+   "firstAutumnFrost": "29 sept.",
+   "frostFreeDays": 145,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1702,
+   "rrWarmHalf": 800,
+   "dryMonths": 0,
+   "distanceKm": 10,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00025309 JUNEAU AP à 10 km, 30 années complètes 1991-2020",
+   "note": "JUNEAU DWTN (USC00504094, 0.6 km) n'a que 9 années complètes 1991-2020"
+  },
+  {
+   "name": "Bakersfield",
+   "country": "US",
+   "station": "BAKERSFIELD AP",
+   "id": "USW00023155",
+   "lat": 35.4342,
+   "lon": -119.0553,
+   "alt": 149.4,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 4.4,
+     "tx": 14.8,
+     "tm": 9.6,
+     "rr": 30.1
+    },
+    {
+     "tn": 5.9,
+     "tx": 18.1,
+     "tm": 12,
+     "rr": 30.1
+    },
+    {
+     "tn": 8,
+     "tx": 21.3,
+     "tm": 14.6,
+     "rr": 29.2
+    },
+    {
+     "tn": 10,
+     "tx": 24.5,
+     "tm": 17.2,
+     "rr": 15.1
+    },
+    {
+     "tn": 14,
+     "tx": 29,
+     "tm": 21.5,
+     "rr": 6.4
+    },
+    {
+     "tn": 17.9,
+     "tx": 33.5,
+     "tm": 25.7,
+     "rr": 1.2
+    },
+    {
+     "tn": 21.5,
+     "tx": 36.8,
+     "tm": 29.2,
+     "rr": 0.1
+    },
+    {
+     "tn": 20.7,
+     "tx": 36.2,
+     "tm": 28.5,
+     "rr": 0.1
+    },
+    {
+     "tn": 18,
+     "tx": 33.1,
+     "tm": 25.5,
+     "rr": 1.2
+    },
+    {
+     "tn": 12.6,
+     "tx": 26.9,
+     "tm": 19.7,
+     "rr": 7
+    },
+    {
+     "tn": 7.1,
+     "tx": 19.5,
+     "tm": 13.3,
+     "rr": 13
+    },
+    {
+     "tn": 3.9,
+     "tx": 14.8,
+     "tm": 9.3,
+     "rr": 28.1
+    }
+   ],
+   "tnWarm": 21.5,
+   "warmMonth": "juil.",
+   "txWarm": 36.8,
+   "tnCold": 3.9,
+   "coldMonth": "déc.",
+   "monthsTn12": 6,
+   "monthsTn18": 2,
+   "gddSummerDaily": 2980,
+   "gddYearDaily": 3366,
+   "gddSummerMonthly": 2980,
+   "frostDays": 9.9,
+   "lastSpringFrost": "1 févr.",
+   "firstAutumnFrost": "9 déc.",
+   "frostFreeDays": 311,
+   "yearsWithoutSpringFrost": 5,
+   "rrYear": 162,
+   "rrWarmHalf": 24,
+   "dryMonths": 10,
+   "distanceKm": 8,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023155 BAKERSFIELD AP à 8 km, 30 années complètes 1991-2020",
+   "note": "BAKERSFIELD 5 NW (USC00040444, 5.8 km) n'a que 10 années complètes 1991-2020"
+  },
+  {
+   "name": "Lubbock",
+   "country": "US",
+   "station": "LUBBOCK",
+   "id": "USW00023042",
+   "lat": 33.6542,
+   "lon": -101.8142,
+   "alt": 1029.6,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -2.7,
+     "tx": 12.9,
+     "tm": 5.1,
+     "rr": 16.6
+    },
+    {
+     "tn": -0.8,
+     "tx": 15.5,
+     "tm": 7.3,
+     "rr": 16.5
+    },
+    {
+     "tn": 3.5,
+     "tx": 20,
+     "tm": 11.7,
+     "rr": 27.8
+    },
+    {
+     "tn": 7.9,
+     "tx": 24.6,
+     "tm": 16.3,
+     "rr": 33.9
+    },
+    {
+     "tn": 13.7,
+     "tx": 29.1,
+     "tm": 21.4,
+     "rr": 68.3
+    },
+    {
+     "tn": 18.7,
+     "tx": 33.3,
+     "tm": 26,
+     "rr": 65.6
+    },
+    {
+     "tn": 20.6,
+     "tx": 34.3,
+     "tm": 27.4,
+     "rr": 49.8
+    },
+    {
+     "tn": 19.7,
+     "tx": 33.6,
+     "tm": 26.6,
+     "rr": 44.1
+    },
+    {
+     "tn": 15.4,
+     "tx": 29.5,
+     "tm": 22.4,
+     "rr": 64.8
+    },
+    {
+     "tn": 8.9,
+     "tx": 24.2,
+     "tm": 16.6,
+     "rr": 38.8
+    },
+    {
+     "tn": 2.4,
+     "tx": 17.8,
+     "tm": 10.1,
+     "rr": 20.4
+    },
+    {
+     "tn": -2.1,
+     "tx": 12.9,
+     "tm": 5.4,
+     "rr": 19.1
+    }
+   ],
+   "tnWarm": 20.6,
+   "warmMonth": "juil.",
+   "txWarm": 34.3,
+   "tnCold": -2.7,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 3,
+   "gddSummerDaily": 2672,
+   "gddYearDaily": 2885,
+   "gddSummerMonthly": 2653,
+   "frostDays": 84.1,
+   "lastSpringFrost": "3 avr.",
+   "firstAutumnFrost": "30 oct.",
+   "frostFreeDays": 210,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 466,
+   "rrWarmHalf": 327,
+   "dryMonths": 5,
+   "distanceKm": 9,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023042 LUBBOCK à 9 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Amarillo",
+   "country": "US",
+   "station": "AMARILLO",
+   "id": "USW00023047",
+   "lat": 35.2333,
+   "lon": -101.7092,
+   "alt": 1128.7,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -4.3,
+     "tx": 10.9,
+     "tm": 3.3,
+     "rr": 17.9
+    },
+    {
+     "tn": -2.9,
+     "tx": 13,
+     "tm": 5.1,
+     "rr": 13.4
+    },
+    {
+     "tn": 1.2,
+     "tx": 17.8,
+     "tm": 9.5,
+     "rr": 32.3
+    },
+    {
+     "tn": 5.5,
+     "tx": 22.1,
+     "tm": 13.8,
+     "rr": 36.8
+    },
+    {
+     "tn": 11.2,
+     "tx": 26.8,
+     "tm": 19,
+     "rr": 57.8
+    },
+    {
+     "tn": 16.6,
+     "tx": 31.7,
+     "tm": 24.2,
+     "rr": 72.5
+    },
+    {
+     "tn": 18.8,
+     "tx": 33.5,
+     "tm": 26.1,
+     "rr": 71.7
+    },
+    {
+     "tn": 18.1,
+     "tx": 32.4,
+     "tm": 25.3,
+     "rr": 72.7
+    },
+    {
+     "tn": 14,
+     "tx": 28.5,
+     "tm": 21.2,
+     "rr": 42.9
+    },
+    {
+     "tn": 7.1,
+     "tx": 22.5,
+     "tm": 14.8,
+     "rr": 44.4
+    },
+    {
+     "tn": 0.5,
+     "tx": 15.9,
+     "tm": 8.2,
+     "rr": 19
+    },
+    {
+     "tn": -3.8,
+     "tx": 10.7,
+     "tm": 3.4,
+     "rr": 17.9
+    }
+   ],
+   "tnWarm": 18.8,
+   "warmMonth": "juil.",
+   "txWarm": 33.5,
+   "tnCold": -4.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 2,
+   "gddSummerDaily": 2318,
+   "gddYearDaily": 2448,
+   "gddSummerMonthly": 2276,
+   "frostDays": 108,
+   "lastSpringFrost": "16 avr.",
+   "firstAutumnFrost": "23 oct.",
+   "frostFreeDays": 189,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 499,
+   "rrWarmHalf": 354,
+   "dryMonths": 4,
+   "distanceKm": 11,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023047 AMARILLO à 11 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Baltimore",
+   "country": "US",
+   "station": "BALTIMORE-WASHINGTON INTL AP",
+   "id": "USW00093721",
+   "lat": 39.1733,
+   "lon": -76.6842,
+   "alt": 42.1,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -3.5,
+     "tx": 6,
+     "tm": 1.3,
+     "rr": 78.3
+    },
+    {
+     "tn": -2.6,
+     "tx": 7.7,
+     "tm": 2.5,
+     "rr": 73.6
+    },
+    {
+     "tn": 1.3,
+     "tx": 12.4,
+     "tm": 6.8,
+     "rr": 102
+    },
+    {
+     "tn": 6.6,
+     "tx": 18.9,
+     "tm": 12.7,
+     "rr": 86
+    },
+    {
+     "tn": 12,
+     "tx": 23.9,
+     "tm": 17.9,
+     "rr": 97.9
+    },
+    {
+     "tn": 17.2,
+     "tx": 28.8,
+     "tm": 23,
+     "rr": 101
+    },
+    {
+     "tn": 20,
+     "tx": 31.3,
+     "tm": 25.7,
+     "rr": 113.9
+    },
+    {
+     "tn": 19,
+     "tx": 30,
+     "tm": 24.5,
+     "rr": 103.8
+    },
+    {
+     "tn": 15.1,
+     "tx": 26.2,
+     "tm": 20.7,
+     "rr": 112.7
+    },
+    {
+     "tn": 8.3,
+     "tx": 19.9,
+     "tm": 14.1,
+     "rr": 100.1
+    },
+    {
+     "tn": 2.7,
+     "tx": 13.8,
+     "tm": 8.2,
+     "rr": 79.5
+    },
+    {
+     "tn": -1.1,
+     "tx": 8.4,
+     "tm": 3.6,
+     "rr": 94.2
+    }
+   ],
+   "tnWarm": 20,
+   "warmMonth": "juil.",
+   "txWarm": 31.3,
+   "tnCold": -3.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 2,
+   "gddSummerDaily": 2133,
+   "gddYearDaily": 2215,
+   "gddSummerMonthly": 2100,
+   "frostDays": 93.4,
+   "lastSpringFrost": "9 avr.",
+   "firstAutumnFrost": "30 oct.",
+   "frostFreeDays": 205,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1143,
+   "rrWarmHalf": 615,
+   "dryMonths": 0,
+   "distanceKm": 14,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00093721 BALTIMORE-WASHINGTON INTL AP à 14 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport : MARYLAND SCI CTR (USW00093784, 1.0 km, 21 années complètes) mesure 2507 GDD mensuels contre 2100 à l'aéroport BALTIMORE-WASHINGTON INTL AP (USW00093721, 14.4 km, 30 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 22.9 °C, Tn mois froid -1.0 °C"
+  },
+  {
+   "name": "Birmingham (Alabama)",
+   "country": "US",
+   "station": "BIRMINGHAM AP",
+   "id": "USW00013876",
+   "lat": 33.5656,
+   "lon": -86.745,
+   "alt": 187.8,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 1.4,
+     "tx": 12.5,
+     "tm": 6.9,
+     "rr": 127.7
+    },
+    {
+     "tn": 3.3,
+     "tx": 15.1,
+     "tm": 9.2,
+     "rr": 125.5
+    },
+    {
+     "tn": 6.9,
+     "tx": 19.5,
+     "tm": 13.2,
+     "rr": 143.7
+    },
+    {
+     "tn": 10.9,
+     "tx": 23.9,
+     "tm": 17.4,
+     "rr": 129.1
+    },
+    {
+     "tn": 15.8,
+     "tx": 27.8,
+     "tm": 21.8,
+     "rr": 124.8
+    },
+    {
+     "tn": 20.1,
+     "tx": 31.2,
+     "tm": 25.6,
+     "rr": 121.5
+    },
+    {
+     "tn": 22,
+     "tx": 32.8,
+     "tm": 27.4,
+     "rr": 137.6
+    },
+    {
+     "tn": 21.6,
+     "tx": 32.5,
+     "tm": 27.1,
+     "rr": 110.6
+    },
+    {
+     "tn": 18.3,
+     "tx": 29.9,
+     "tm": 24.1,
+     "rr": 101.7
+    },
+    {
+     "tn": 11.9,
+     "tx": 24.5,
+     "tm": 18.2,
+     "rr": 84.9
+    },
+    {
+     "tn": 5.9,
+     "tx": 18.3,
+     "tm": 12.1,
+     "rr": 107.3
+    },
+    {
+     "tn": 3,
+     "tx": 13.8,
+     "tm": 8.4,
+     "rr": 123.6
+    }
+   ],
+   "tnWarm": 22,
+   "warmMonth": "juil.",
+   "txWarm": 32.8,
+   "tnCold": 1.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 4,
+   "gddSummerDaily": 2805,
+   "gddYearDaily": 3167,
+   "gddSummerMonthly": 2801,
+   "frostDays": 47,
+   "lastSpringFrost": "25 mars",
+   "firstAutumnFrost": "12 nov.",
+   "frostFreeDays": 232,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1438,
+   "rrWarmHalf": 725,
+   "dryMonths": 0,
+   "distanceKm": 7,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013876 BIRMINGHAM AP à 7 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Bangor",
+   "country": "US",
+   "station": "BANGOR INTL AP",
+   "id": "USW00014606",
+   "lat": 44.7978,
+   "lon": -68.8186,
+   "alt": 44.8,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -13,
+     "tx": -2.1,
+     "tm": -7.5,
+     "rr": 80.5
+    },
+    {
+     "tn": -11.9,
+     "tx": -0.4,
+     "tm": -6.2,
+     "rr": 60.4
+    },
+    {
+     "tn": -6.2,
+     "tx": 4.5,
+     "tm": -0.8,
+     "rr": 83.1
+    },
+    {
+     "tn": 0.1,
+     "tx": 11.7,
+     "tm": 5.9,
+     "rr": 91.8
+    },
+    {
+     "tn": 6.1,
+     "tx": 18.7,
+     "tm": 12.4,
+     "rr": 84.7
+    },
+    {
+     "tn": 11.3,
+     "tx": 23.7,
+     "tm": 17.5,
+     "rr": 98.2
+    },
+    {
+     "tn": 14.6,
+     "tx": 26.9,
+     "tm": 20.8,
+     "rr": 80.8
+    },
+    {
+     "tn": 13.7,
+     "tx": 26.2,
+     "tm": 20,
+     "rr": 75.6
+    },
+    {
+     "tn": 9.2,
+     "tx": 21.7,
+     "tm": 15.4,
+     "rr": 95.5
+    },
+    {
+     "tn": 3.3,
+     "tx": 14.4,
+     "tm": 8.9,
+     "rr": 116.2
+    },
+    {
+     "tn": -2,
+     "tx": 7.6,
+     "tm": 2.8,
+     "rr": 97.5
+    },
+    {
+     "tn": -8.3,
+     "tx": 1.3,
+     "tm": -3.5,
+     "rr": 94.6
+    }
+   ],
+   "tnWarm": 14.6,
+   "warmMonth": "juil.",
+   "txWarm": 26.9,
+   "tnCold": -13,
+   "coldMonth": "janv.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1171,
+   "gddYearDaily": 1177,
+   "gddSummerMonthly": 1106,
+   "frostDays": 160.6,
+   "lastSpringFrost": "10 mai",
+   "firstAutumnFrost": "5 oct.",
+   "frostFreeDays": 148,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1058,
+   "rrWarmHalf": 527,
+   "dryMonths": 0,
+   "distanceKm": 4,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014606 BANGOR INTL AP à 4 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Syracuse",
+   "country": "US",
+   "station": "SYRACUSE HANCOCK INTL AP",
+   "id": "USW00014771",
+   "lat": 43.1111,
+   "lon": -76.1039,
+   "alt": 125,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -8.6,
+     "tx": 0.1,
+     "tm": -4.2,
+     "rr": 66.7
+    },
+    {
+     "tn": -8.1,
+     "tx": 1.1,
+     "tm": -3.5,
+     "rr": 60.4
+    },
+    {
+     "tn": -3.8,
+     "tx": 6,
+     "tm": 1.1,
+     "rr": 77.2
+    },
+    {
+     "tn": 2.3,
+     "tx": 13.8,
+     "tm": 8.1,
+     "rr": 88.4
+    },
+    {
+     "tn": 8.5,
+     "tx": 20.9,
+     "tm": 14.7,
+     "rr": 87
+    },
+    {
+     "tn": 13.7,
+     "tx": 25.5,
+     "tm": 19.6,
+     "rr": 90.5
+    },
+    {
+     "tn": 16.6,
+     "tx": 27.9,
+     "tm": 22.3,
+     "rr": 98.1
+    },
+    {
+     "tn": 15.8,
+     "tx": 27.1,
+     "tm": 21.4,
+     "rr": 94.1
+    },
+    {
+     "tn": 11.5,
+     "tx": 23.1,
+     "tm": 17.3,
+     "rr": 85.7
+    },
+    {
+     "tn": 5.8,
+     "tx": 15.9,
+     "tm": 10.9,
+     "rr": 98.8
+    },
+    {
+     "tn": 0.4,
+     "tx": 9.3,
+     "tm": 4.8,
+     "rr": 82
+    },
+    {
+     "tn": -4.6,
+     "tx": 3.1,
+     "tm": -0.8,
+     "rr": 81.6
+    }
+   ],
+   "tnWarm": 16.6,
+   "warmMonth": "juil.",
+   "txWarm": 27.9,
+   "tnCold": -8.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1509,
+   "gddYearDaily": 1530,
+   "gddSummerMonthly": 1416,
+   "frostDays": 132.7,
+   "lastSpringFrost": "30 avr.",
+   "firstAutumnFrost": "17 oct.",
+   "frostFreeDays": 171,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1010,
+   "rrWarmHalf": 544,
+   "dryMonths": 0,
+   "distanceKm": 8,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014771 SYRACUSE HANCOCK INTL AP à 8 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Grand Junction",
+   "country": "US",
+   "station": "GRAND JUNCTION 6ESE",
+   "id": "USC00053489",
+   "lat": 39.0422,
+   "lon": -108.4664,
+   "alt": 1450.8,
+   "years": 28,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -7.2,
+     "tx": 4.3,
+     "tm": -1.4,
+     "rr": 13
+    },
+    {
+     "tn": -3.8,
+     "tx": 8.4,
+     "tm": 2.3,
+     "rr": 13
+    },
+    {
+     "tn": 0.9,
+     "tx": 14.7,
+     "tm": 7.8,
+     "rr": 20.7
+    },
+    {
+     "tn": 4.5,
+     "tx": 18.9,
+     "tm": 11.7,
+     "rr": 25.1
+    },
+    {
+     "tn": 9.6,
+     "tx": 24.6,
+     "tm": 17.1,
+     "rr": 23.9
+    },
+    {
+     "tn": 15,
+     "tx": 31.3,
+     "tm": 23.1,
+     "rr": 10.3
+    },
+    {
+     "tn": 18.4,
+     "tx": 34.3,
+     "tm": 26.3,
+     "rr": 19.7
+    },
+    {
+     "tn": 17.1,
+     "tx": 32.4,
+     "tm": 24.8,
+     "rr": 22.6
+    },
+    {
+     "tn": 12.3,
+     "tx": 27.6,
+     "tm": 20,
+     "rr": 31.6
+    },
+    {
+     "tn": 5.1,
+     "tx": 19.8,
+     "tm": 12.4,
+     "rr": 24.3
+    },
+    {
+     "tn": -1.3,
+     "tx": 11.6,
+     "tm": 5.2,
+     "rr": 17.1
+    },
+    {
+     "tn": -6.8,
+     "tx": 4.5,
+     "tm": -1.2,
+     "rr": 12.1
+    }
+   ],
+   "tnWarm": 18.4,
+   "warmMonth": "juil.",
+   "txWarm": 34.3,
+   "tnCold": -7.2,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 1,
+   "gddSummerDaily": 2054,
+   "gddYearDaily": 2090,
+   "gddSummerMonthly": 2005,
+   "frostDays": 124.6,
+   "lastSpringFrost": "20 avr.",
+   "firstAutumnFrost": "17 oct.",
+   "frostFreeDays": 179,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 206,
+   "rrWarmHalf": 133,
+   "dryMonths": 11,
+   "distanceKm": 8,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00053489 GRAND JUNCTION 6ESE à 8 km, 28 années complètes 1991-2020",
+   "note": "règle aéroport non appliquée : GRAND JUNCTION WALKER FLD (USW00023066, 7.9 km, 30 années complètes) mesure 1916 GDD mensuels contre 2005 (écart 89 ≤ 100)"
+  },
+  {
+   "name": "Traverse City",
+   "country": "US",
+   "station": "TRAVERSE CY CHERRY CAPITAL AP",
+   "id": "USW00014850",
+   "lat": 44.7389,
+   "lon": -85.5678,
+   "alt": 185.3,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -8.5,
+     "tx": -1.7,
+     "tm": -5.1,
+     "rr": 37.5
+    },
+    {
+     "tn": -8.9,
+     "tx": -0.5,
+     "tm": -4.7,
+     "rr": 27.9
+    },
+    {
+     "tn": -5,
+     "tx": 4.9,
+     "tm": -0.1,
+     "rr": 38.9
+    },
+    {
+     "tn": 0.3,
+     "tx": 12,
+     "tm": 6.1,
+     "rr": 72.3
+    },
+    {
+     "tn": 6.2,
+     "tx": 19.4,
+     "tm": 12.8,
+     "rr": 74.2
+    },
+    {
+     "tn": 12.1,
+     "tx": 24.8,
+     "tm": 18.5,
+     "rr": 65.5
+    },
+    {
+     "tn": 15.1,
+     "tx": 27.2,
+     "tm": 21.1,
+     "rr": 66.7
+    },
+    {
+     "tn": 14.7,
+     "tx": 26.2,
+     "tm": 20.5,
+     "rr": 74.9
+    },
+    {
+     "tn": 10.8,
+     "tx": 22,
+     "tm": 16.4,
+     "rr": 87.8
+    },
+    {
+     "tn": 4.9,
+     "tx": 14.6,
+     "tm": 9.8,
+     "rr": 92.8
+    },
+    {
+     "tn": -0.2,
+     "tx": 7.3,
+     "tm": 3.5,
+     "rr": 58.4
+    },
+    {
+     "tn": -4.8,
+     "tx": 1.3,
+     "tm": -1.8,
+     "rr": 47.2
+    }
+   ],
+   "tnWarm": 15.1,
+   "warmMonth": "juil.",
+   "txWarm": 27.2,
+   "tnCold": -8.9,
+   "coldMonth": "févr.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1310,
+   "gddYearDaily": 1324,
+   "gddSummerMonthly": 1202,
+   "frostDays": 149.2,
+   "lastSpringFrost": "17 mai",
+   "firstAutumnFrost": "12 oct.",
+   "frostFreeDays": 148,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 652,
+   "rrWarmHalf": 441,
+   "dryMonths": 1,
+   "distanceKm": 5,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014850 TRAVERSE CY CHERRY CAPITAL AP à 5 km, 30 années complètes 1991-2020",
+   "note": "TRAVERSE CITY MUNSON (USC00208249, 1.9 km) n'a que 19 années complètes 1991-2020"
+  },
+  {
+   "name": "Rock Hill",
+   "country": "US",
+   "station": "ROCK HILL YORK CO AP",
+   "id": "USW00053871",
+   "lat": 34.9836,
+   "lon": -81.0561,
+   "alt": 197.5,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -0.6,
+     "tx": 11.5,
+     "tm": 5.4,
+     "rr": 75.1
+    },
+    {
+     "tn": 1,
+     "tx": 13.8,
+     "tm": 7.4,
+     "rr": 70.4
+    },
+    {
+     "tn": 4.7,
+     "tx": 18,
+     "tm": 11.4,
+     "rr": 88.3
+    },
+    {
+     "tn": 9.2,
+     "tx": 23.2,
+     "tm": 16.2,
+     "rr": 82.6
+    },
+    {
+     "tn": 14.2,
+     "tx": 27,
+     "tm": 20.6,
+     "rr": 88.7
+    },
+    {
+     "tn": 18.9,
+     "tx": 31,
+     "tm": 25,
+     "rr": 95.4
+    },
+    {
+     "tn": 20.7,
+     "tx": 32.3,
+     "tm": 26.5,
+     "rr": 97.8
+    },
+    {
+     "tn": 20.4,
+     "tx": 31.8,
+     "tm": 26.1,
+     "rr": 91.5
+    },
+    {
+     "tn": 17,
+     "tx": 28.4,
+     "tm": 22.7,
+     "rr": 88.8
+    },
+    {
+     "tn": 10.1,
+     "tx": 23,
+     "tm": 16.5,
+     "rr": 70.5
+    },
+    {
+     "tn": 4,
+     "tx": 17.5,
+     "tm": 10.8,
+     "rr": 80.3
+    },
+    {
+     "tn": 0.9,
+     "tx": 13,
+     "tm": 6.9,
+     "rr": 95.8
+    }
+   ],
+   "tnWarm": 20.7,
+   "warmMonth": "juil.",
+   "txWarm": 32.3,
+   "tnCold": -0.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 3,
+   "gddSummerDaily": 2537,
+   "gddYearDaily": 2770,
+   "gddSummerMonthly": 2558,
+   "frostDays": 64.6,
+   "lastSpringFrost": "31 mars",
+   "firstAutumnFrost": "1 nov.",
+   "frostFreeDays": 215,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1019,
+   "rrWarmHalf": 545,
+   "dryMonths": 0,
+   "distanceKm": 7,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00053871 ROCK HILL YORK CO AP à 7 km, 22 années complètes 1991-2020",
+   "note": "règle aéroport : WINTHROP UNIV (USC00389350, 1.8 km, 24 années complètes) mesure 2672 GDD mensuels contre 2558 à l'aéroport ROCK HILL YORK CO AP (USW00053871, 7.1 km, 22 années complètes) — îlot de chaleur urbain, l'aéroport est retenu (écart > 100 GDD) ; centre : Tn mois chaud 21.5 °C, Tn mois froid 0.7 °C"
+  },
+  {
+   "name": "El Cajon",
+   "country": "US",
+   "station": "SAN DIEGO MONTGOMERY FLD",
+   "id": "USW00003131",
+   "lat": 32.8144,
+   "lon": -117.1375,
+   "alt": 127.4,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 7.7,
+     "tx": 19.7,
+     "tm": 13.7,
+     "rr": 43.2
+    },
+    {
+     "tn": 8.1,
+     "tx": 19.2,
+     "tm": 13.7,
+     "rr": 58.2
+    },
+    {
+     "tn": 9.9,
+     "tx": 19.9,
+     "tm": 14.9,
+     "rr": 26.8
+    },
+    {
+     "tn": 11.3,
+     "tx": 21,
+     "tm": 16.1,
+     "rr": 22.2
+    },
+    {
+     "tn": 13.8,
+     "tx": 21.7,
+     "tm": 17.7,
+     "rr": 8.4
+    },
+    {
+     "tn": 15.7,
+     "tx": 23.5,
+     "tm": 19.6,
+     "rr": 1
+    },
+    {
+     "tn": 18.1,
+     "tx": 26.4,
+     "tm": 22.2,
+     "rr": 3.2
+    },
+    {
+     "tn": 18.7,
+     "tx": 27.5,
+     "tm": 23.1,
+     "rr": 0.2
+    },
+    {
+     "tn": 17.6,
+     "tx": 27.3,
+     "tm": 22.4,
+     "rr": 4.3
+    },
+    {
+     "tn": 14.5,
+     "tx": 25.2,
+     "tm": 19.9,
+     "rr": 14.9
+    },
+    {
+     "tn": 10.4,
+     "tx": 22.3,
+     "tm": 16.4,
+     "rr": 24
+    },
+    {
+     "tn": 7.5,
+     "tx": 19.3,
+     "tm": 13.4,
+     "rr": 46.2
+    }
+   ],
+   "tnWarm": 18.7,
+   "warmMonth": "août",
+   "txWarm": 27.5,
+   "tnCold": 7.5,
+   "coldMonth": "déc.",
+   "monthsTn12": 6,
+   "monthsTn18": 2,
+   "gddSummerDaily": 2181,
+   "gddYearDaily": 2860,
+   "gddSummerMonthly": 2177,
+   "frostDays": 0.1,
+   "lastSpringFrost": "16 janv.",
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 21,
+   "rrYear": 252,
+   "rrWarmHalf": 39,
+   "dryMonths": 9,
+   "distanceKm": 16,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00003131 SAN DIEGO MONTGOMERY FLD à 16 km, 22 années complètes 1991-2020",
+   "note": "EL CAJON (USC00042706, 3.3 km) n'a que 13 années complètes 1991-2020"
+  },
+  {
+   "name": "Trenton",
+   "country": "US",
+   "station": "TRENTON-MERCER AP",
+   "id": "USW00014792",
+   "lat": 40.2769,
+   "lon": -74.8158,
+   "alt": 57.9,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -4.4,
+     "tx": 4.3,
+     "tm": 0,
+     "rr": 82.7
+    },
+    {
+     "tn": -3.3,
+     "tx": 6.1,
+     "tm": 1.4,
+     "rr": 71.7
+    },
+    {
+     "tn": 0.5,
+     "tx": 10.8,
+     "tm": 5.7,
+     "rr": 98.1
+    },
+    {
+     "tn": 5.8,
+     "tx": 17.3,
+     "tm": 11.6,
+     "rr": 95.7
+    },
+    {
+     "tn": 11.2,
+     "tx": 22.6,
+     "tm": 16.9,
+     "rr": 101.8
+    },
+    {
+     "tn": 16.4,
+     "tx": 27.3,
+     "tm": 21.9,
+     "rr": 114.4
+    },
+    {
+     "tn": 19.4,
+     "tx": 30.3,
+     "tm": 24.8,
+     "rr": 111.2
+    },
+    {
+     "tn": 18.6,
+     "tx": 29.1,
+     "tm": 23.8,
+     "rr": 108.4
+    },
+    {
+     "tn": 14.5,
+     "tx": 25.5,
+     "tm": 20,
+     "rr": 105
+    },
+    {
+     "tn": 8.1,
+     "tx": 18.7,
+     "tm": 13.4,
+     "rr": 100
+    },
+    {
+     "tn": 2.6,
+     "tx": 12.9,
+     "tm": 7.8,
+     "rr": 81
+    },
+    {
+     "tn": -1.4,
+     "tx": 7.1,
+     "tm": 2.8,
+     "rr": 100.7
+    }
+   ],
+   "tnWarm": 19.4,
+   "warmMonth": "juil.",
+   "txWarm": 30.3,
+   "tnCold": -4.4,
+   "coldMonth": "janv.",
+   "monthsTn12": 4,
+   "monthsTn18": 2,
+   "gddSummerDaily": 1966,
+   "gddYearDaily": 2026,
+   "gddSummerMonthly": 1911,
+   "frostDays": 97.4,
+   "lastSpringFrost": "10 avr.",
+   "firstAutumnFrost": "27 oct.",
+   "frostFreeDays": 200,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1181,
+   "rrWarmHalf": 636,
+   "dryMonths": 0,
+   "distanceKm": 9,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00014792 TRENTON-MERCER AP à 9 km, 22 années complètes 1991-2020"
+  },
+  {
+   "name": "Baton Rouge",
+   "country": "US",
+   "station": "LSU BEN-HUR FARM",
+   "id": "USC00165620",
+   "lat": 30.3644,
+   "lon": -91.1672,
+   "alt": 6.4,
+   "years": 28,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 4.6,
+     "tx": 16.3,
+     "tm": 10.4,
+     "rr": 148.2
+    },
+    {
+     "tn": 6.7,
+     "tx": 18.6,
+     "tm": 12.6,
+     "rr": 116.4
+    },
+    {
+     "tn": 9.8,
+     "tx": 22.1,
+     "tm": 16,
+     "rr": 110.4
+    },
+    {
+     "tn": 13.5,
+     "tx": 25.7,
+     "tm": 19.6,
+     "rr": 124.2
+    },
+    {
+     "tn": 18.2,
+     "tx": 29.5,
+     "tm": 23.9,
+     "rr": 137.8
+    },
+    {
+     "tn": 21.8,
+     "tx": 32.1,
+     "tm": 27,
+     "rr": 164
+    },
+    {
+     "tn": 22.9,
+     "tx": 33,
+     "tm": 27.9,
+     "rr": 123.7
+    },
+    {
+     "tn": 22.5,
+     "tx": 33.1,
+     "tm": 27.8,
+     "rr": 152.2
+    },
+    {
+     "tn": 20,
+     "tx": 31.3,
+     "tm": 25.7,
+     "rr": 115
+    },
+    {
+     "tn": 14,
+     "tx": 27.2,
+     "tm": 20.6,
+     "rr": 100.9
+    },
+    {
+     "tn": 8.6,
+     "tx": 21.6,
+     "tm": 15.1,
+     "rr": 102.1
+    },
+    {
+     "tn": 5.8,
+     "tx": 17.6,
+     "tm": 11.7,
+     "rr": 135.5
+    }
+   ],
+   "tnWarm": 22.9,
+   "warmMonth": "juil.",
+   "txWarm": 33,
+   "tnCold": 4.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 7,
+   "monthsTn18": 5,
+   "gddSummerDaily": 3097,
+   "gddYearDaily": 3719,
+   "gddSummerMonthly": 3132,
+   "frostDays": 19.8,
+   "lastSpringFrost": "22 févr.",
+   "firstAutumnFrost": "24 nov.",
+   "frostFreeDays": 274,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1513,
+   "rrWarmHalf": 817,
+   "dryMonths": 0,
+   "distanceKm": 9,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00165620 LSU BEN-HUR FARM à 9 km, 28 années complètes 1991-2020",
+   "note": "règle aéroport non appliquée : BATON ROUGE METRO AP (USW00013970, 11.2 km, 30 années complètes) mesure 3200 GDD mensuels contre 3132 (écart 68 ≤ 100)"
+  },
+  {
+   "name": "Springfield (Missouri)",
+   "country": "US",
+   "station": "SPRINGFIELD",
+   "id": "USW00013995",
+   "lat": 37.2353,
+   "lon": -93.4006,
+   "alt": 419.1,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -4.5,
+     "tx": 6.4,
+     "tm": 0.9,
+     "rr": 64.6
+    },
+    {
+     "tn": -2.4,
+     "tx": 9.3,
+     "tm": 3.4,
+     "rr": 61
+    },
+    {
+     "tn": 2.1,
+     "tx": 14.5,
+     "tm": 8.3,
+     "rr": 89.2
+    },
+    {
+     "tn": 7.3,
+     "tx": 19.8,
+     "tm": 13.6,
+     "rr": 119.8
+    },
+    {
+     "tn": 12.9,
+     "tx": 24.2,
+     "tm": 18.5,
+     "rr": 141.1
+    },
+    {
+     "tn": 17.9,
+     "tx": 29.1,
+     "tm": 23.5,
+     "rr": 113.6
+    },
+    {
+     "tn": 20.2,
+     "tx": 31.6,
+     "tm": 25.9,
+     "rr": 97.7
+    },
+    {
+     "tn": 19.4,
+     "tx": 31.3,
+     "tm": 25.3,
+     "rr": 91.2
+    },
+    {
+     "tn": 14.8,
+     "tx": 27,
+     "tm": 20.9,
+     "rr": 109.4
+    },
+    {
+     "tn": 8.3,
+     "tx": 20.6,
+     "tm": 14.5,
+     "rr": 91.5
+    },
+    {
+     "tn": 2.1,
+     "tx": 13.7,
+     "tm": 7.9,
+     "rr": 90.6
+    },
+    {
+     "tn": -2.6,
+     "tx": 7.9,
+     "tm": 2.7,
+     "rr": 66.4
+    }
+   ],
+   "tnWarm": 20.2,
+   "warmMonth": "juil.",
+   "txWarm": 31.6,
+   "tnCold": -4.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 2,
+   "gddSummerDaily": 2254,
+   "gddYearDaily": 2373,
+   "gddSummerMonthly": 2211,
+   "frostDays": 95.4,
+   "lastSpringFrost": "11 avr.",
+   "firstAutumnFrost": "24 oct.",
+   "frostFreeDays": 196,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1136,
+   "rrWarmHalf": 673,
+   "dryMonths": 0,
+   "distanceKm": 9,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00013995 SPRINGFIELD à 9 km, 30 années complètes 1991-2020",
+   "note": "SPRINGFIELD WBO (USW00093981, 1.7 km) n'a que 7 années complètes 1991-2020"
+  },
+  {
+   "name": "College Station",
+   "country": "US",
+   "station": "COLLEGE STN EASTERWOOD FLD",
+   "id": "USW00003904",
+   "lat": 30.5911,
+   "lon": -96.3631,
+   "alt": 96,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 5.1,
+     "tx": 16.5,
+     "tm": 10.8,
+     "rr": 86.3
+    },
+    {
+     "tn": 7.3,
+     "tx": 18.7,
+     "tm": 13,
+     "rr": 68.4
+    },
+    {
+     "tn": 10.9,
+     "tx": 22.5,
+     "tm": 16.7,
+     "rr": 87.6
+    },
+    {
+     "tn": 14.5,
+     "tx": 26.3,
+     "tm": 20.4,
+     "rr": 69.9
+    },
+    {
+     "tn": 19.1,
+     "tx": 30.1,
+     "tm": 24.6,
+     "rr": 117.4
+    },
+    {
+     "tn": 22.7,
+     "tx": 33.5,
+     "tm": 28.1,
+     "rr": 99.3
+    },
+    {
+     "tn": 23.8,
+     "tx": 35.3,
+     "tm": 29.5,
+     "rr": 52
+    },
+    {
+     "tn": 23.7,
+     "tx": 35.9,
+     "tm": 29.8,
+     "rr": 79.2
+    },
+    {
+     "tn": 21,
+     "tx": 32.8,
+     "tm": 26.9,
+     "rr": 91.1
+    },
+    {
+     "tn": 15.6,
+     "tx": 27.8,
+     "tm": 21.7,
+     "rr": 124.5
+    },
+    {
+     "tn": 9.9,
+     "tx": 21.7,
+     "tm": 15.8,
+     "rr": 83
+    },
+    {
+     "tn": 6,
+     "tx": 17.5,
+     "tm": 11.7,
+     "rr": 95.3
+    }
+   ],
+   "tnWarm": 23.8,
+   "warmMonth": "juil.",
+   "txWarm": 35.3,
+   "tnCold": 5.1,
+   "coldMonth": "janv.",
+   "monthsTn12": 7,
+   "monthsTn18": 5,
+   "gddSummerDaily": 3395,
+   "gddYearDaily": 4084,
+   "gddSummerMonthly": 3398,
+   "frostDays": 16.1,
+   "lastSpringFrost": "22 févr.",
+   "firstAutumnFrost": "28 nov.",
+   "frostFreeDays": 279,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 1014,
+   "rrWarmHalf": 509,
+   "dryMonths": 0,
+   "distanceKm": 5,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00003904 COLLEGE STN EASTERWOOD FLD à 5 km, 30 années complètes 1991-2020"
+  }
+ ]
+}

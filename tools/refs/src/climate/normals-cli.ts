@@ -1,6 +1,7 @@
-// Génère docs/content/climate-normals-{fr,de,uk,ca}.json depuis les listes tools/refs/data/normals-cities-*.json.
-// Entrée en ligne de commande : normals-main.ts (`pnpm normals:fr|normals:de|normals:uk|normals:ca`) ; ce module
-// n'a aucun effet de bord à l'import (runFr/runDe/runUk/runCa sont appelables depuis un autre outil).
+// Génère docs/content/climate-normals-{fr,de,uk,ca}.json depuis les listes tools/refs/data/normals-cities-*.json
+// (le filet mondial GHCN-Daily, climate-normals-ghcn.json, est dans normals-ghcn.ts et partage write()).
+// Entrée en ligne de commande : normals-main.ts (`pnpm normals:fr|normals:de|normals:uk|normals:ca|normals:ghcn`) ;
+// ce module n'a aucun effet de bord à l'import (runFr/runDe/runUk/runCa sont appelables depuis un autre outil).
 // Usage : tsx src/climate/normals-main.ts fr|de|uk|ca [--list] [--out chemin] [--dept 06,75]
 //   fr : Météo-France, un CSV par département (cache tmp-mf/, 10-250 Mo chacun, un seul en mémoire) ;
 //        --list affiche par département les stations avec ≥ 25 ans de TN au lieu d'écrire ;
@@ -45,6 +46,7 @@ const ABOUT = {
   de: 'Normales 1991-2020 des villes allemandes de référence, calculées sur les observations quotidiennes du DWD (opendata.dwd.de, climate/daily/kl/historical, CC BY 4.0 / GeoNutzV, mention « Deutscher Wetterdienst ») par tools/refs (src/climate/normals-cli.ts de, liste data/normals-cities-de.json) — mêmes grandeurs que climate-normals-fr.json.',
   uk: 'Normales 1991-2020 des villes britanniques de référence, calculées sur les séries mensuelles « historic station data » du Met Office (www.metoffice.gov.uk/research/climate/maps-and-data/historic-station-data ; Open Government Licence v3.0 — « Contains public sector information licensed under the Open Government Licence v3.0 », Met Office) par tools/refs (src/climate/normals-cli.ts uk, liste data/normals-cities-uk.json, cœur normals-monthly.ts) : moyennes mensuelles TN/TX (TM = (TN + TX) / 2)/RR, GDD10 avril-octobre sur moyennes mensuelles (gddSummerMonthly, méthode du CSV), jours de gel sous abri (somme des moyennes mensuelles). Résolution mensuelle (resolution: monthly) : pas de GDD quotidien, de dates de gelées ni de jours sans gel (null). Station la plus proche à 30 km au plus avec au moins 20 années complètes ; villes sans station : missing avec la raison.',
   ca: 'Normales 1991-2020 des villes canadiennes de référence, calculées sur les données climatiques quotidiennes d\'Environnement et Changement climatique Canada (climate.weather.gc.ca, bulk_data_e.html timeframe=2 ; Licence du gouvernement ouvert – Canada, réutilisation commerciale permise — « Contains information licensed under the Open Government Licence – Canada », Environnement et Changement climatique Canada) par tools/refs (src/climate/normals-cli.ts ca, liste data/normals-cities-ca.json, source sources/eccc.ts, cœur normals.ts) — mêmes grandeurs que climate-normals-fr.json (résolution quotidienne : GDD quotidien, dates de gelées, jours sans gel). Une station physique change de Station ID, parfois de Climate ID (aéroports passés en AWOS vers 2011-2013), sans changer de lieu : les journées de ses Station ID sont fusionnées (id = Climate ID, joints par « + » pour un site renommé). Site le plus proche à 30 km au plus (pénalité d\'altitude 1 km par 10 m) comptant au moins 20 années complètes (≥ 330 jours de TN et de TM) vérifiées sur les données ; villes sans site : missing avec la raison.',
+  ghcn: 'Normales 1991-2020 des villes de référence sans source nationale (filet mondial, par pays : `country` = code pays du CSV), calculées sur les observations quotidiennes GHCN-Daily de la NOAA (NCEI, www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/, readme.txt § III ; données distribuées sans restriction d\'usage, œuvre du gouvernement des États-Unis — mention « NOAA NCEI, GHCN-Daily », Menne et al. 2012, doi:10.7289/V5D21VHZ) par tools/refs (src/climate/normals-ghcn.ts, liste data/normals-cities-ghcn.json, source sources/ghcn.ts, cœur normals.ts) — mêmes grandeurs que climate-normals-fr.json (résolution quotidienne : GDD quotidien, dates de gelées, jours sans gel). TN = TMIN, TX = TMAX, TM = (TMIN + TMAX) / 2 (TAVG non utilisé), RR = PRCP ; valeur rejetée par un contrôle qualité (Q_FLAG) = manquante. Station la plus proche à 30 km au plus (pénalité d\'altitude 1 km par 10 m) comptant au moins 20 années complètes (≥ 330 jours de TN et de TM) vérifiées sur les données ; règle aéroport (station urbaine et aéroport à ≤ 15 km tous deux complets et à plus de 100 GDD mensuels d\'écart : l\'aéroport est retenu, la note garde les valeurs du centre) ; villes sans station : missing avec la raison.',
 } as const;
 
 type Country = keyof typeof ABOUT;
@@ -55,7 +57,8 @@ const today = (): string => { const d = new Date(); return `${d.getFullYear()}-$
 /** Note de la liste de villes (pourquoi cette station), recopiée telle quelle après `source`. */
 const note = (c: { note?: string | undefined }): { note?: string } => (c.note === undefined ? {} : { note: c.note });
 
-function write(country: Country, cities: City[], fileNote: string | undefined, out: string | undefined): void {
+/** Écrit docs/content/climate-normals-<country>.json (ou `out`), validé par le schéma. Partagé avec normals-ghcn.ts. */
+export function write(country: Country, cities: City[], fileNote: string | undefined, out: string | undefined): void {
   const doc: ClimateNormals = { _about: fileNote ? `${ABOUT[country]} ${fileNote}` : ABOUT[country], generated: today(), cities };
   const target = out ?? fileURLToPath(new URL(`climate-normals-${country}.json`, DOCS));
   writeFileSync(target, JSON.stringify(climateNormalsSchema.parse(doc), null, 1) + '\n');

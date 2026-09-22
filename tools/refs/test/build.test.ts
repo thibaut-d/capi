@@ -36,6 +36,7 @@ describe('run : tout refs/', () => {
     writeFileSync(join(dir, 'normals-de.json'), normals('de'));
     writeFileSync(join(dir, 'normals-uk.json'), normals('uk'));
     writeFileSync(join(dir, 'normals-ca.json'), normals('ca'));
+    writeFileSync(join(dir, 'normals-ghcn.json'), normals('ghcn'));
     writeFileSync(join(dir, 'breeders-geography.json'), breeders);
     writeFileSync(join(dir, 'variety-selected-at.json'), selectedAt);
     paths = {
@@ -45,6 +46,7 @@ describe('run : tout refs/', () => {
         { label: 'climate/de.json', src: u('normals-de.json'), out: u('de.json'), schema: climateNormalsSchema },
         { label: 'climate/uk.json', src: u('normals-uk.json'), out: u('uk.json'), schema: climateNormalsSchema },
         { label: 'climate/ca.json', src: u('normals-ca.json'), out: u('ca.json'), schema: climateNormalsSchema },
+        { label: 'climate/ghcn.json', src: u('normals-ghcn.json'), out: u('ghcn.json'), schema: climateNormalsSchema },
         { label: 'breeders-geography.json', src: u('breeders-geography.json'), out: u('out-breeders.json'), schema: breedersGeographySchema },
         { label: 'variety-selected-at.json', src: u('variety-selected-at.json'), out: u('out-selected-at.json'), schema: varietySelectedAtFileSchema },
       ],
@@ -63,6 +65,7 @@ describe('run : tout refs/', () => {
     expect(readFileSync(join(dir, 'de.json'), 'utf8')).toBe(normals('de'));
     expect(readFileSync(join(dir, 'uk.json'), 'utf8')).toBe(normals('uk'));
     expect(readFileSync(join(dir, 'ca.json'), 'utf8')).toBe(normals('ca'));
+    expect(readFileSync(join(dir, 'ghcn.json'), 'utf8')).toBe(normals('ghcn'));
     expect(readFileSync(join(dir, 'out-breeders.json'), 'utf8')).toBe(breeders);
     expect(readFileSync(join(dir, 'out-selected-at.json'), 'utf8')).toBe(selectedAt);
     expect(run(true, paths)).toBe(0);
