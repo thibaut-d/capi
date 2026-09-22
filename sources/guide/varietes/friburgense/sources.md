@@ -3,7 +3,17 @@
 **Friburgense** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : sélection en cours.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Capsicum friburgense** Bianch. & Barboza (2005), espèce sauvage du sud-est du Brésil (Nova Friburgo), arbuste dressé de 0,8–2,5 m, reprise dans la monographie 2022 (Wikipédia) ; **Gorol suspend la vente** tant que la pureté botanique n'est pas certaine (populations du clade Forêt atlantique présentant des signes d'hybridation). Fiche d'espèce, pas de cultivar.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Capsicum friburgense](https://en.wikipedia.org/wiki/Capsicum_friburgense) — Wikipédia (en), article encyclopédique (niveau E, sources botaniques)
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : « Identité », « Histoire », « La plante »
+  · Ce qu'on y prend : « species of wild chili pepper (…) native to southeastern Brazil. It was described by Luciano de Bem Bianchetti and Gloria E. Barboza in 2005, and is treated in the 2022 monograph of the genus Capsicum » ; « erect shrub 0.8–2.5 m tall ».
+- [Friburgense — Gorol Chilli](https://www.gorolchilli.cz/eshop/friburgense) — Gorol Chilli (Tchéquie), fiche semence suspendue (niveau D, note éthique)
+  · Droits : **inspiration seule (© Gorol Chilli)**
+  · Pages : « Stabilité »
+  · Ce qu'on y prend : « NEDOSTUPNÉ DO ODVOLÁNÍ » ; « vykazují známky hybridních populací » ; vente suspendue tant que la pureté n'est pas établie.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Capsicum friburgense](https://www.gorolchilli.cz/eshop/friburgense) — Gorol Chilli, Tchéquie, fiche semence
@@ -12,5 +22,5 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
   · Ce qu'on y prend : prix 89 Kč · espèce annoncée *C. baccatum* · sélection en cours (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
