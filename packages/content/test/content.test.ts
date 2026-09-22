@@ -43,7 +43,48 @@ describe('contenu', () => {
   });
   it('construit un index léger sans les textes longs', () => {
     const idx = buildVarietyIndex(loadContent().varieties);
-    expect(idx[0]).toMatchObject({ id: 'carolina-reaper', crop: 'chili', heightCm: [60, 100] });
-    expect(JSON.stringify(idx[0])).not.toContain('tagline');
+    const reaper = idx.find((v) => v.id === 'carolina-reaper')!;
+    expect(reaper).toMatchObject({ crop: 'chili', kind: 'variety', species: 'chinense', heightCm: [60, 100], tier: 'common' });
+    expect(JSON.stringify(reaper)).not.toContain('tagline');
+    // Une fiche « information seulement » n'a ni plante, ni traits, ni notes : l'index le montre.
+    const info = idx.find((v) => v.id === 'pepper-x')!;
+    expect(info).toMatchObject({ kind: 'infoOnly', scores: {} });
+    expect(info.heightCm).toBeUndefined();
+  });
+});
+
+// docs/content/variety-card-structure.md § 4.1 : ce que le schéma refuse tout seul, sans référentiel.
+describe('schéma v4 d’une fiche', () => {
+  const reaper = (): Record<string, unknown> => JSON.parse(readFileSync(new URL('../varieties/carolina-reaper.json', import.meta.url), 'utf8'));
+  const refuse = (patch: Record<string, unknown>, path: string) => {
+    const r = varietySchema.safeParse({ ...reaper(), ...patch });
+    expect(r.success).toBe(false);
+    expect(r.success ? [] : r.error.issues.map((i) => i.path.join('.'))).toContain(path);
+  };
+  it('accepte la fiche migrée', () => { expect(varietySchema.safeParse(reaper()).success).toBe(true); });
+  it('exige le bloc de culture, les images et le marché sur une fiche variety', () => {
+    refuse({ chili: undefined }, 'chili');
+    refuse({ images: undefined }, 'images');
+    refuse({ market: undefined }, 'market');
+  });
+  it('exige 1 à 2 highlights et 2 à 4 related', () => {
+    refuse({ highlights: [] }, 'highlights');
+    refuse({ related: ['a'] }, 'related');
+    refuse({ related: ['a', 'b', 'c', 'd', 'e'] }, 'related');
+  });
+  it('exige un obtenteur nommé quand la variété est « maison », une génération quand elle est en sélection', () => {
+    const market = reaper()['market'] as Record<string, unknown>;
+    refuse({ market: { ...market, proprietary: true, breeder: undefined } }, 'market.breeder');
+    refuse({ market: { ...market, stability: 'selection' } }, 'market.generation');
+  });
+  it('refuse une annotation sur un slot d’image inexistant et un related sur soi-même', () => {
+    refuse({ annotations: [{ image: 'poster', text: { fr: 'Là' } }] }, 'annotations');
+    refuse({ related: ['carolina-reaper', 'pepper-x'] }, 'related');
+  });
+  it('refuse une espèce, un arôme ou une couleur hors énumération', () => {
+    const chili = reaper()['chili'] as Record<string, unknown>;
+    refuse({ chili: { ...chili, species: 'capsicum-inconnu' } }, 'chili.species');
+    const taste = reaper()['taste'] as { aromas: Record<string, unknown> };
+    refuse({ taste: { ...taste, aromas: { ...taste.aromas, tags: ['umami'] } } }, 'taste.aromas.tags.0');
   });
 });

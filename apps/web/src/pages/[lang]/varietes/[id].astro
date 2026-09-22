@@ -23,10 +23,11 @@ const { variety: v } = Astro.props;
 const crop = (await getEntry('crops', v.crop))!.data;
 const images = await getCollection('images');
 const entry = (path: string) => images.find((i) => i.data.path === path)?.data;
-const hero = entry(v.images.hero);
+const hero = v.images ? entry(v.images.hero) : undefined;
 const T = t(lang);
 const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
-const axes = (screen: 'plant' | 'culture') => crop.scoreAxes.filter((a) => a.screen === screen);
+// Les deux écrans de notes de la structure v4 : « Le piment » (goût, force) et « La culture ».
+const axes = (screen: 'pepper' | 'growing') => crop.axes.filter((a) => a.screen === screen);
 const img = (path: string) => `/images/varieties/${path}`;
 const alt = (path: string, fallback: string) => { const e = entry(path); return e ? p(e.alt) : fallback; };
 // Dimensions d'origine du manifeste pour réserver la place (CLS) ; absentes si l'image n'y est pas.
@@ -35,23 +36,24 @@ const name = p(v.name);
 // Dernier mot du nom en rouge brossé (« Carolina REAPER »), comme sur les maquettes.
 const words = name.split(' ');
 const titleAccent = words.length > 1 ? words[words.length - 1] : undefined;
+const subtitle = v.subtitle ? p(v.subtitle) : '';
 const annotation = v.annotations[0] ? p(v.annotations[0].text) : undefined;
 const credit = hero ? `${hero.author} · ${hero.license.replace(/^CC-/, 'CC ')}` : undefined;
 const range = ([a, b]: readonly [number, number]) => `${a}–${b}`;
-const score = (key: string) => v.scores[key as keyof typeof v.scores];
-// Espèce inconnue ou hybride : pas de « Capsicum other » en kicker.
-const kicker = v.identity.species === 'other' ? T('speciesOther') : `Capsicum ${v.identity.species}`;
+const score = (key: string) => v.scores?.[key as keyof NonNullable<typeof v.scores>];
+// Espèce inconnue ou hybride : pas de « Capsicum other » en kicker. L'espèce vit dans le bloc de culture (v4).
+const species = v.chili?.species;
+const kicker = species === undefined || species === 'other' ? T('speciesOther') : `Capsicum ${species}`;
 // Faits saillants (1–2) : PICTO + fait + valeur énorme (« 1,6 M SHU »), juste sous l'en-tête.
 const highlights = v.highlights.map((h) => ({ icon: h.icon, text: p(h.text), ...(h.value ? { value: h.value } : {}) }));
 ---
 
-<Base lang={lang} title={name} description={p(v.subtitle)} indexable>
+<Base lang={lang} title={name} description={subtitle} indexable>
   <PageHeader
     kicker={kicker}
     title={name}
-    subtitle={p(v.subtitle)}
-    image={img(v.images.hero)}
-    imageAlt={alt(v.images.hero, name)}
+    subtitle={subtitle}
+    {...(v.images ? { image: img(v.images.hero), imageAlt: alt(v.images.hero, name) } : {})}
     {...(hero ? { imageWidth: hero.width, imageHeight: hero.height } : {})}
     {...(titleAccent ? { titleAccent } : {})}
     {...(annotation ? { annotation } : {})}
@@ -59,35 +61,48 @@ const highlights = v.highlights.map((h) => ({ icon: h.icon, text: p(h.text), ...
   />
   <KeyPoints items={highlights} />
   {v.tagline && <p class="text-hand">{p(v.tagline)}</p>}
-  <Card>
-    <BrushBanner tone="red">{T('scoresPlant')}</BrushBanner>
-    {axes('plant').map((a) => { const s = score(a.key); return s ? <RatingRow label={p(a.label)} value={s.score} icon={a.icon} outOf={T('outOf')} locale={lang} /> : null; })}
-  </Card>
-  <Card>
-    <BrushBanner tone="red">{T('scoresCulture')}</BrushBanner>
-    {axes('culture').map((a) => { const s = score(a.key); return s ? <RatingRow label={p(a.label)} value={s.score} icon={a.icon} outOf={T('outOf')} locale={lang} /> : null; })}
-  </Card>
-  <Card>
-    <BrushBanner tone="red">{T('plant')}</BrushBanner>
-    <img src={img(v.images.plant)} alt={alt(v.images.plant, name)} {...size(v.images.plant)} loading="lazy" />
-    <InfoRow icon="ruler" label={T('height')} value={`${range(v.plant.heightCm.range)} cm`} />
-    <InfoRow icon="clock" label={T('days')} value={`${range(v.traits.maturationDays.range)} ${T('daysUnit')}`} />
-    <InfoRow icon="pot" label={T('pot')} value={`${v.traits.potMinL.value} L`} />
-  </Card>
-  <Card>
-    <BrushBanner tone="red">{T('fruit')}</BrushBanner>
-    <img src={img(v.images.fruit)} alt={alt(v.images.fruit, p(v.fruit.color.text))} {...size(v.images.fruit)} loading="lazy" />
-    <InfoRow icon="palette" label={p(v.fruit.color.text)} value={p(v.fruit.sizeCm.text)} />
-  </Card>
-  <Card>
-    <BrushBanner tone="red">{T('taste')}</BrushBanner>
-    <KeyPoints items={[{ icon: 'taste', text: p(v.taste.aromas.text) }, { icon: 'flame', text: p(v.taste.sensation.text) }, { icon: 'chef', text: p(v.taste.uses.text) }]} />
-  </Card>
+  {v.unavailable && <TintedPanel tone="red" title={T('unavailable')} mark="cross" items={[p(v.unavailable.text)]} />}
+  {v.scores && (
+    <>
+      <Card>
+        <BrushBanner tone="red">{T('scoresPlant')}</BrushBanner>
+        {axes('pepper').map((a) => { const s = score(a.key); return s ? <RatingRow label={p(a.label)} value={s.score} icon={a.icon} outOf={T('outOf')} locale={lang} /> : null; })}
+      </Card>
+      <Card>
+        <BrushBanner tone="red">{T('scoresCulture')}</BrushBanner>
+        {axes('growing').map((a) => { const s = score(a.key); return s ? <RatingRow label={p(a.label)} value={s.score} icon={a.icon} outOf={T('outOf')} locale={lang} /> : null; })}
+      </Card>
+    </>
+  )}
+  {v.plant && v.traits && v.images && (
+    <Card>
+      <BrushBanner tone="red">{T('plant')}</BrushBanner>
+      <img src={img(v.images.plant)} alt={alt(v.images.plant, name)} {...size(v.images.plant)} loading="lazy" />
+      <InfoRow icon="ruler" label={T('height')} value={`${range(v.plant.heightCm.range)} cm`} />
+      <InfoRow icon="clock" label={T('days')} value={`${range(v.traits.maturationDays.range)} ${T('daysUnit')}`} />
+      {v.traits.potMinL && <InfoRow icon="pot" label={T('pot')} value={`${v.traits.potMinL.value} L`} />}
+    </Card>
+  )}
+  {v.fruit && v.images && (
+    <Card>
+      <BrushBanner tone="red">{T('fruit')}</BrushBanner>
+      <img src={img(v.images.fruit)} alt={alt(v.images.fruit, p(v.fruit.color.text))} {...size(v.images.fruit)} loading="lazy" />
+      <InfoRow icon="palette" label={p(v.fruit.color.text)} value={p(v.fruit.sizeCm.text)} />
+    </Card>
+  )}
+  {v.taste && (
+    <Card>
+      <BrushBanner tone="red">{T('taste')}</BrushBanner>
+      <KeyPoints items={[{ icon: 'taste', text: p(v.taste.aromas.text) }, { icon: 'flame', text: p(v.taste.sensation.text) }, { icon: 'chef', text: p(v.taste.uses.text) }]} />
+    </Card>
+  )}
   {v.strengths.length > 0 && <TintedPanel tone="green" title={T('strengths')} mark="check" items={v.strengths.map((s) => p(s.text))} />}
   {v.weaknesses.length > 0 && <TintedPanel tone="red" title={T('weaknesses')} mark="cross" items={v.weaknesses.map((s) => p(s.text))} />}
-  <Card>
-    <BrushBanner tone="green">{T('tips')}</BrushBanner>
-    <KeyPoints items={v.tips.map((x) => ({ icon: x.icon, text: p(x.text) }))} />
-  </Card>
-  <p class="text-hand">{p(v.summary)}</p>
+  {v.tips && (
+    <Card>
+      <BrushBanner tone="green">{T('tips')}</BrushBanner>
+      <KeyPoints items={v.tips.map((x) => ({ icon: x.icon, text: p(x.text) }))} />
+    </Card>
+  )}
+  {v.closing && <p class="text-hand">{p(v.closing)}</p>}
 </Base>

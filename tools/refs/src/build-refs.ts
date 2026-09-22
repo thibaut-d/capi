@@ -1,6 +1,13 @@
-import { readFileSync, writeFileSync } from 'node:fs';
+// Tous les référentiels de packages/content/refs : cities.json est construit depuis le CSV de
+// référence, tout le reste est une copie à l'octet près d'un fichier de docs/content, validée par
+// son schéma avant d'être écrite. `pnpm build:refs` (src/build.ts --check) échoue si une sortie
+// diffère de sa source : les fichiers de refs/ ne s'éditent jamais à la main (AGENTS.md § 8).
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { z } from 'zod';
-import { breedersGeographySchema, climateNormalsSchema, referenceCitySchema, varietySelectedAtFileSchema } from '@capi/content/schemas';
+import {
+  breedersGeographySchema, climateNormalsSchema, referenceCitySchema, scoresFileSchema,
+  suppliersFileSchema, varietySelectedAtFileSchema,
+} from '@capi/content/schemas';
 
 /**
  * Sources (docs/content) et sorties (packages/content/refs) du pipeline : cities.json est construit
@@ -10,14 +17,18 @@ export type RefsPaths = {
   cities: { src: URL; out: URL };
   copies: { label: string; src: URL; out: URL; schema: z.ZodType }[];
 };
-const DOCS = new URL('../../../../docs/content/', import.meta.url);
-const REFS = new URL('../../../../packages/content/refs/', import.meta.url);
+const DOCS = new URL('../../../docs/content/', import.meta.url);
+const REFS = new URL('../../../packages/content/refs/', import.meta.url);
+/** Les six axes notés (§ 3.1) : docs/content/<axe>-scores.json → refs/scores/<axe>.json. */
+export const SCORE_AXES = ['taste', 'ease', 'productivity', 'small-container', 'pruning', 'earliness'] as const;
 export const DEFAULT_PATHS: RefsPaths = {
   cities: { src: new URL('climate-reference-cities.csv', DOCS), out: new URL('climate/cities.json', REFS) },
   copies: [
     ...(['fr', 'de', 'uk', 'ca', 'ghcn'] as const).map((name) => ({ label: `climate/${name}.json`, src: new URL(`climate-normals-${name}.json`, DOCS), out: new URL(`climate/${name}.json`, REFS), schema: climateNormalsSchema })),
     { label: 'breeders-geography.json', src: new URL('breeders-geography.json', DOCS), out: new URL('breeders-geography.json', REFS), schema: breedersGeographySchema },
     { label: 'variety-selected-at.json', src: new URL('variety-selected-at.json', DOCS), out: new URL('variety-selected-at.json', REFS), schema: varietySelectedAtFileSchema },
+    { label: 'suppliers.json', src: new URL('suppliers.json', DOCS), out: new URL('suppliers.json', REFS), schema: suppliersFileSchema },
+    ...SCORE_AXES.map((axis) => ({ label: `scores/${axis}.json`, src: new URL(`${axis}-scores.json`, DOCS), out: new URL(`scores/${axis}.json`, REFS), schema: scoresFileSchema })),
   ],
 };
 
@@ -74,6 +85,8 @@ function sync(label: string, out: URL, next: string, check: boolean): number {
     console.log(`${label} à jour`);
     return 0;
   }
+  // Un axe nouveau crée son dossier (refs/scores/) : la copie ne doit pas échouer sur un ENOENT.
+  mkdirSync(new URL('.', out), { recursive: true });
   writeFileSync(out, next);
   console.log(`${label} écrit`);
   return 0;

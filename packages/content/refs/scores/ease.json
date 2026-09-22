@@ -1,0 +1,1615 @@
+{
+  "axis": "EASE",
+  "generatedFrom": "docs/content/ease-evidence.json + pruning-evidence.json (espèce) + earliness-scores.json (cycle)",
+  "generatedOn": "2026-09-20",
+  "generator": "scripts/build-ease-scores.mjs",
+  "rule": "scores.ease = ce fichier ; ne jamais éditer à la main",
+  "scores": [
+    {
+      "estimated": false,
+      "cultivarId": "7-pot-yellow",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-amarillo",
+      "grade": "B",
+      "score": 4,
+      "tilde": false,
+      "species": "baccatum",
+      "label": "Facile",
+      "why": "4 — Facile · espèce baccatum (4) · témoignages partagés (±0)",
+      "caveat": "avis partagés (1 pour, 1 contre) ; ce qui peut mal tourner : OnkelBob (flop 2020) : Aji Amarillo Yellow — Dauert zu lange bis sie reif werden",
+      "observations": [
+        "obs-ease-aji-amarillo-hotpain-2020",
+        "obs-ease-aji-amarillo-hp2025"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-charapita",
+      "grade": "C",
+      "score": 2,
+      "tilde": false,
+      "species": "chinense",
+      "label": "Délicat",
+      "why": "2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Pepper Geek) −1",
+      "caveat": "un seul témoignage indépendant (Pepper Geek) ; ce qui peut mal tourner : tiny pod size and labor-intensive cultivation",
+      "observations": [
+        "obs-ease-charapita-peppergeek"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-cristal",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "baccatum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce baccatum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-delight",
+      "grade": "B",
+      "score": 4,
+      "tilde": false,
+      "species": "baccatum",
+      "label": "Facile",
+      "why": "4 — Facile · espèce baccatum (4) · témoignages partagés (±0)",
+      "caveat": "avis partagés (1 pour, 1 contre) ; ce qui peut mal tourner : Patrick83 : eine Süße entwickelt … bei längerer Reife (il faut attendre)",
+      "observations": [
+        "obs-ease-aji-delight-hotpain",
+        "obs-ease-aji-delight-fatalii",
+        "obs-ease-aji-delight-cpde2023"
+      ],
+      "missing": [
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-dulce",
+      "grade": "C",
+      "score": 2,
+      "tilde": false,
+      "species": "chinense",
+      "label": "Délicat",
+      "why": "2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Hot-Pain.de (forum)) −1",
+      "caveat": "un seul témoignage indépendant (Hot-Pain.de (forum)) ; ce qui peut mal tourner : napoli (flop 2020) : Aji Dulce Rojo — super langsames Wachstum",
+      "observations": [
+        "obs-ease-aji-dulce-hotpain-2020"
+      ],
+      "missing": [
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-fantasy-stripey",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "baccatum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce baccatum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-finlandia",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "baccatum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce baccatum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-golden",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "baccatum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce baccatum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-jobito",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-largo",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "baccatum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce baccatum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-limo",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-mango",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "baccatum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce baccatum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-mochero",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-norteno",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "baccatum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce baccatum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-pineapple",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "baccatum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce baccatum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-rico-f1",
+      "grade": "C",
+      "score": 4,
+      "tilde": false,
+      "species": "baccatum",
+      "label": "Facile",
+      "why": "4 — Facile · espèce baccatum (4) · témoignages indépendants favorables (All-America Selections (jury d'essais indépendants)) +1",
+      "caveat": "un seul témoignage indépendant (All-America Selections (jury d'essais indépendants))",
+      "observations": [
+        "obs-ease-aji-rico-aas"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aleppo-halaby",
+      "grade": "D",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~), « facile » annoncé par le vendeur",
+      "observations": [
+        "obs-ease-aleppo-truelove"
+      ],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "anaheim",
+      "grade": "C",
+      "score": 3,
+      "tilde": false,
+      "species": "annuum",
+      "label": "Demande de l'attention",
+      "why": "3 — Demande de l'attention · espèce annuum (4) · témoignages indépendants défavorables (Chili-Pepper.de (forum)) −1",
+      "caveat": "un seul témoignage indépendant (Chili-Pepper.de (forum)) ; ce qui peut mal tourner : Lauser (flop) : total anfällig für Blütenendfäule",
+      "observations": [
+        "obs-ease-anaheim-cpde2018"
+      ],
+      "missing": [
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "apache-f1",
+      "grade": "B",
+      "score": 4,
+      "tilde": false,
+      "species": "annuum",
+      "label": "Facile",
+      "why": "4 — Facile · espèce annuum (4) · témoignages partagés (±0)",
+      "caveat": "avis partagés (1 pour, 1 contre) ; ce qui peut mal tourner : BeefTikkaMasala (flop) : zu unpraktisch (épépinage)",
+      "observations": [
+        "obs-ease-apache-rhs",
+        "obs-ease-apache-hp2019"
+      ],
+      "missing": [
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aribibi-gusano",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "bahamian-goat",
+      "grade": "C",
+      "score": 2,
+      "tilde": false,
+      "species": "chinense",
+      "label": "Délicat",
+      "why": "2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Pepper Geek) −1",
+      "caveat": "un seul témoignage indépendant (Pepper Geek) ; ce qui peut mal tourner : may face fungal disease challenges due to tight leaf clustering and poor airflow",
+      "observations": [
+        "obs-ease-bahamian-goat-peppergeek"
+      ],
+      "missing": [
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "basket-of-fire",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "bhut-jolokia",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "biquinho-yellow",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "bishops-crown",
+      "grade": "D",
+      "score": 4,
+      "tilde": true,
+      "species": "baccatum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce baccatum (4)",
+      "caveat": "note d'espèce (~), « facile » annoncé par le vendeur",
+      "observations": [
+        "obs-ease-bishops-crown-fatalii"
+      ],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "black-pearl",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce annuum (4) · cycle long (précocité 2) −1",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "bulgarian-carrot",
+      "grade": "D",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~), réserve du vendeur",
+      "observations": [
+        "obs-ease-bulgarian-carrot-renees"
+      ],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "capsicum-annuum-var-minimum",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "carolina-reaper",
+      "grade": "B",
+      "score": 2,
+      "tilde": false,
+      "species": "chinense",
+      "label": "Délicat",
+      "why": "2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Chili-Pepper.de (forum), Hot-Pain.de (forum)) −1",
+      "caveat": "ce qui peut mal tourner : Mark (flop 2019) : Ertrag dieses Jahr ziemlich schlecht / torky (flop) : mieser Ertrag … sehr viel Platzbedarf",
+      "observations": [
+        "obs-ease-carolina-reaper-cpde2019",
+        "obs-ease-carolina-reaper-hp2019"
+      ],
+      "missing": [
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "cayenne",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "cayennetta-f1",
+      "grade": "C",
+      "score": 4,
+      "tilde": false,
+      "species": "annuum",
+      "label": "Facile",
+      "why": "4 — Facile · espèce annuum (4) · témoignages indépendants favorables (All-America Selections (jury d'essais indépendants)) +1",
+      "caveat": "un seul témoignage indépendant (All-America Selections (jury d'essais indépendants))",
+      "observations": [
+        "obs-ease-cayennetta-aas"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": false,
+      "cultivarId": "chiltepin",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "corbaci",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "corno-di-toro",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "criolla-sella",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "baccatum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce baccatum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "cumari-do-para",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "datil",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "de-bresse",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "demon-red",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "diavolicchio-calabrese",
+      "grade": "C",
+      "score": 4,
+      "tilde": false,
+      "species": "annuum",
+      "label": "Facile",
+      "why": "4 — Facile · espèce annuum (4) · témoignages indépendants favorables (My Chilli Garden) +1",
+      "caveat": "un seul témoignage indépendant (My Chilli Garden)",
+      "observations": [
+        "obs-ease-diavolicchio-mcg"
+      ],
+      "missing": [
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "dorset-naga",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "early-jalapeno",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "espelette-gorria",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "fatalii",
+      "grade": "C",
+      "score": 2,
+      "tilde": false,
+      "species": "chinense",
+      "label": "Délicat",
+      "why": "2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Hot-Pain.de (forum)) −1",
+      "caveat": "un seul témoignage indépendant (Hot-Pain.de (forum)) ; ce qui peut mal tourner : Patrick83 (flop) : Fatalii Gourmet Jigsaw, Fatalii White — schwierige Keimung",
+      "observations": [
+        "obs-ease-fatalii-hp2019"
+      ],
+      "missing": [
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "fish-pepper",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "golden-limon",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "habanada",
+      "grade": "C",
+      "score": 2,
+      "tilde": false,
+      "species": "chinense",
+      "label": "Délicat",
+      "why": "2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Chili-Pepper.de (forum)) −1",
+      "caveat": "un seul témoignage indépendant (Chili-Pepper.de (forum)) ; ce qui peut mal tourner : reteP (flop) : kommt … nicht so richtig voran, die mickert so vor sich hin",
+      "observations": [
+        "obs-ease-habanada-cpde2023"
+      ],
+      "missing": [
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "habanero-chocolate",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "habanero-mellow",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "habanero-orange",
+      "grade": "D",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~), « facile » annoncé par le vendeur",
+      "observations": [
+        "obs-ease-habanero-orange-fatalii"
+      ],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "hot-portugal",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "hungarian-hot-wax",
+      "grade": "C",
+      "score": 4,
+      "tilde": false,
+      "species": "annuum",
+      "label": "Facile",
+      "why": "4 — Facile · espèce annuum (4) · témoignages indépendants favorables (RHS (essai variétal 2023)) +1",
+      "caveat": "un seul témoignage indépendant (RHS (essai variétal 2023))",
+      "observations": [
+        "obs-ease-hhw-rhs",
+        "obs-ease-hhw-fedco"
+      ],
+      "missing": [
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "inca-red-drop",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "baccatum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce baccatum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "jalapeno",
+      "grade": "C",
+      "score": 3,
+      "tilde": false,
+      "species": "annuum",
+      "label": "Demande de l'attention",
+      "why": "3 — Demande de l'attention · espèce annuum (4) · témoignages indépendants défavorables (Chili-Pepper.de (forum)) −1",
+      "caveat": "un seul témoignage indépendant (Chili-Pepper.de (forum)) ; ce qui peut mal tourner : Lauser (flop) : schlechter Ertrag von einer Gärtnerei-Pflanze",
+      "observations": [
+        "obs-ease-jalapeno-cpde2018"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": false,
+      "cultivarId": "jalapeno-m",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "jalapeno-pot-a-peno",
+      "grade": "C",
+      "score": 4,
+      "tilde": false,
+      "species": "annuum",
+      "label": "Facile",
+      "why": "4 — Facile · espèce annuum (4) · témoignages indépendants favorables (All-America Selections (jury d'essais indépendants)) +1",
+      "caveat": "un seul témoignage indépendant (All-America Selections (jury d'essais indépendants))",
+      "observations": [
+        "obs-ease-pot-a-peno-aas"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": false,
+      "cultivarId": "jimmy-nardello",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "koral",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "lemon-drop-aji-limon",
+      "grade": "D",
+      "score": 4,
+      "tilde": true,
+      "species": "baccatum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce baccatum (4)",
+      "caveat": "note d'espèce (~), « facile » annoncé par le vendeur",
+      "observations": [
+        "obs-ease-lemon-drop-fatalii"
+      ],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "madame-jeanette",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "mako-akokosrade",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "malagueta",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "frutescens",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce frutescens (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "malawi-birds-eye",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "marconi",
+      "grade": "C",
+      "score": 4,
+      "tilde": false,
+      "species": "annuum",
+      "label": "Facile",
+      "why": "4 — Facile · espèce annuum (4) · témoignages indépendants favorables (All-America Selections (jury d'essais indépendants)) +1",
+      "caveat": "un seul témoignage indépendant (All-America Selections (jury d'essais indépendants))",
+      "observations": [
+        "obs-ease-marconi-aas"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": false,
+      "cultivarId": "naga-morich",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "numex-twilight",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "papa-joes-scotch-bonnet",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "peperone-di-senise",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "peruvian-white-habanero",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "pimiento-de-padron",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "piquillo-de-lodosa",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "piri-piri",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "frutescens",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce frutescens (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "poblano-ancho",
+      "grade": "C",
+      "score": 3,
+      "tilde": false,
+      "species": "annuum",
+      "label": "Demande de l'attention",
+      "why": "3 — Demande de l'attention · espèce annuum (4) · témoignages indépendants défavorables (Chili-Pepper.de (forum)) −1",
+      "caveat": "un seul témoignage indépendant (Chili-Pepper.de (forum)) ; ce qui peut mal tourner : Lauser (flop) : Früchte platzen (résumé)",
+      "observations": [
+        "obs-ease-poblano-cpde2018"
+      ],
+      "missing": [
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "prairie-fire",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "psychedelic-black-pearl",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "quickfire",
+      "grade": "C",
+      "score": 4,
+      "tilde": false,
+      "species": "annuum",
+      "label": "Facile",
+      "why": "4 — Facile · espèce annuum (4) · témoignages indépendants favorables (All-America Selections (jury d'essais indépendants)) +1",
+      "caveat": "un seul témoignage indépendant (All-America Selections (jury d'essais indépendants))",
+      "observations": [
+        "obs-ease-quickfire-aas"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": false,
+      "cultivarId": "rawit",
+      "grade": "D",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~), réserve du vendeur",
+      "observations": [
+        "obs-ease-rawit-sowdiverse"
+      ],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "ring-of-fire",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "rocoto-canario",
+      "grade": "C",
+      "score": 1,
+      "tilde": false,
+      "species": "pubescens",
+      "label": "Pour experts",
+      "why": "1 — Pour experts · espèce pubescens (2) · témoignages indépendants défavorables (Hot-Pain.de (forum)) −1",
+      "caveat": "un seul témoignage indépendant (Hot-Pain.de (forum)) ; ce qui peut mal tourner : 60N (flop 2014) : Rocoto Brown — super zickige Mimose / KlausP (flop) : Rocoto (4 Sorten) — waren alle sehr spät dran / Patrick83 (flop) : Alle 4 Rocotos haben erst sehr spät angefangen Früchte anzuse",
+      "observations": [
+        "obs-ease-rocoto-brown-hotpain-2014",
+        "obs-ease-rocoto-hp2025",
+        "obs-ease-rocoto-hp2019"
+      ],
+      "missing": [
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "rocoto-manzano",
+      "grade": "E",
+      "score": 1,
+      "tilde": true,
+      "species": "pubescens",
+      "label": "Pour experts ~",
+      "why": "1~ — Pour experts · espèce pubescens (2) · cycle long (précocité 1) −1",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "rocoto-mini-red",
+      "grade": "E",
+      "score": 2,
+      "tilde": true,
+      "species": "pubescens",
+      "label": "Délicat ~",
+      "why": "2~ — Délicat · espèce pubescens (2)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "rocoto-montufar",
+      "grade": "E",
+      "score": 2,
+      "tilde": true,
+      "species": "pubescens",
+      "label": "Délicat ~",
+      "why": "2~ — Délicat · espèce pubescens (2)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "rocoto-peru",
+      "grade": "E",
+      "score": 2,
+      "tilde": true,
+      "species": "pubescens",
+      "label": "Délicat ~",
+      "why": "2~ — Délicat · espèce pubescens (2)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "scotch-bonnet",
+      "grade": "E",
+      "score": 2,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Délicat ~",
+      "why": "2~ — Délicat · espèce chinense (3) · cycle long (précocité 2) −1",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "serrano",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "shishito",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "siberian-indoor-pepper",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "starfish",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "baccatum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce baccatum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "sugar-rush-amarillo",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "baccatum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce baccatum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "sugar-rush-peach",
+      "grade": "C",
+      "score": 4,
+      "tilde": false,
+      "species": "baccatum",
+      "label": "Facile",
+      "why": "4 — Facile · espèce baccatum (4) · témoignages indépendants favorables (Pepper Geek) +1",
+      "caveat": "un seul témoignage indépendant (Pepper Geek)",
+      "observations": [
+        "obs-ease-sugar-rush-peach-peppergeek",
+        "obs-ease-sugar-rush-peach-fatalii"
+      ],
+      "missing": [
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "sugar-rush-stripey",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "baccatum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce baccatum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "tabasco",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "frutescens",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce frutescens (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "thai-hot",
+      "grade": "C",
+      "score": 4,
+      "tilde": false,
+      "species": "annuum",
+      "label": "Facile",
+      "why": "4 — Facile · espèce annuum (4) · témoignages indépendants favorables (RHS (essai variétal 2023)) +1",
+      "caveat": "un seul témoignage indépendant (RHS (essai variétal 2023))",
+      "observations": [
+        "obs-ease-thai-hot-rhs"
+      ],
+      "missing": [
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "thai-hot-compact",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "trepadeira-werner",
+      "grade": "C",
+      "score": 3,
+      "tilde": false,
+      "species": "baccatum",
+      "label": "Demande de l'attention",
+      "why": "3 — Demande de l'attention · espèce baccatum (4) · témoignages indépendants défavorables (Hot-Pain.de (forum)) −1",
+      "caveat": "un seul témoignage indépendant (Hot-Pain.de (forum)) ; ce qui peut mal tourner : Kanoni, Feuerkopf (flop 2014) : ewig benötigt, winzige Beeren (résumé)",
+      "observations": [
+        "obs-ease-trepadeira-hotpain-2014"
+      ],
+      "missing": [
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "trinidad-moruga-scorpion",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "trinidad-perfume",
+      "grade": "E",
+      "score": 3,
+      "tilde": true,
+      "species": "chinense",
+      "label": "Demande de l'attention ~",
+      "why": "3~ — Demande de l'attention · espèce chinense (3)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "urfa-biber",
+      "grade": "E",
+      "score": 4,
+      "tilde": true,
+      "species": "annuum",
+      "label": "Facile ~",
+      "why": "4~ — Facile · espèce annuum (4)",
+      "caveat": "note d'espèce (~)",
+      "observations": [],
+      "missing": [
+        "un témoignage indépendant (facile / capricieux)",
+        "une précocité non estimée pour juger le cycle"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "pepper-x",
+  "crop": "chili",
+  "kind": "infoOnly",
+  "access": "free",
+
+  "name": { "fr": "Pepper X" },
+  "subtitle": { "fr": "Record du monde 2023 — introuvable en graines" },
+  "tagline": { "fr": "Connue, pas cultivable chez toi." },
+  "unavailable": {
+    "reason": "noVendor",
+    "text": { "fr": "Aucun semencier ne vend ses graines : l'obtenteur les garde. Toute graine vendue sous ce nom vient d'ailleurs." }
+  },
+  "highlights": [{ "icon": "trophy", "text": { "fr": "Record du monde depuis 2023" }, "value": "2,69 M SHU" }],
+  "aliases": [],
+  "related": ["carolina-reaper", "7-pot-primo"],
+
+  "identity": {
+    "origin": { "fr": "Caroline du Sud, USA" },
+    "originPoint": { "lat": 35.0, "lon": -80.9 },
+    "breeder": { "fr": "Ed Currie (PuckerButt Pepper Company)" },
+    "breederYear": 2023,
+    "selectedAt": { "breederId": "puckerbutt", "place": { "fr": "Fort Mill, Caroline du Sud" }, "refCity": "Rock Hill", "zone": 2, "environment": "mixed" }
+  },
+  "closing": { "fr": "On la connaît, on ne peut pas la semer : c'est la réponse honnête." },
+
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": { "range": [2693000, 2693000], "basis": "measured" },
+    "bellPepper": false
+  },
+
+  "sources": [
+    { "title": "Pepper X (Wikipédia, anglais)", "url": "https://en.wikipedia.org/wiki/Pepper_X", "supports": ["identity", "chili.scovilleShu", "unavailable"] },
+    { "title": "Pepper X dethrones Carolina Reaper as world's hottest chilli pepper (Guinness World Records)", "url": "https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706", "supports": ["highlights", "chili.scovilleShu"] },
+    { "title": "PuckerButt Pepper Company — About us", "url": "https://puckerbuttpeppercompany.com/pages/about-us", "supports": ["identity.selectedAt"] }
+  ]
+}

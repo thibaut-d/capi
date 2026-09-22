@@ -11,7 +11,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { climateNormalsSchema, type ClimateNormals } from '@capi/content/schemas';
-import { split } from './build';
+import { split } from '../build-refs';
 import { km } from './geo';
 import { line, normals, type Normals, type StationDays } from './normals';
 import { normalsFromSynoptic, synopticNote, synopticYears, type NormalsSynoptic } from './normals-synoptic';

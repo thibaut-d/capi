@@ -1,8 +1,67 @@
+// La définition d'une culture (docs/content/variety-card-structure.md § 4.3) : les axes de notes et
+// leurs libellés fermés, l'échelle de force, les repères d'échelle, la règle du niveau, les filtres.
+// Tout ce qui est commun à toutes les fiches d'une culture vit ici, jamais dans une fiche.
 import { z } from 'zod';
-import { localizedText } from './common';
+import { localizedText, score } from './common';
+import { aromaTag, shapeTag, species, supplierType } from './enums';
+
+/**
+ * Les deux écrans de notes de § 3 bis : « Le piment » (goût, force) et « La culture » (les cinq
+ * autres). Ce sont les clés de `axisGroups` du § 4.3.
+ */
+export const axisScreen = z.enum(['pepper', 'growing']);
+
+export const cropAxisSchema = z.object({
+  key: z.string(),
+  label: localizedText,
+  icon: z.string(),
+  screen: axisScreen,
+  // Liste fermée, une entrée par palier entier de 1 à 5 (§ 3.1) : c'est le vocabulaire de l'axe.
+  // Le fichier de scores peut l'orner (« ~ » d'une note d'espèce, « (annoncé) » d'un chiffre vendeur) ;
+  // la fiche recopie le libellé du fichier de scores, jamais celui-ci.
+  labels: z.array(localizedText).length(5),
+  // La force n'est jamais un bonus : elle se confronte à la préférence du lecteur (§ 4.1).
+  preferenceOnly: z.boolean().optional(),
+});
+export type CropAxis = z.infer<typeof cropAxisSchema>;
+
+/** SHU (borne basse de la fourchette) → score de force et son mot fixe (§ 7 du design). */
+export const heatScaleStepSchema = z.object({ minShu: z.number().nonnegative(), score, label: localizedText });
+
+export const scaleReferenceSchema = z.object({ maxCm: z.number().positive(), ref: localizedText });
+
 export const cropSchema = z.object({
-  id: z.literal('chili'), name: localizedText,
-  scoreAxes: z.array(z.object({ key: z.string(), label: localizedText, icon: z.string(), screen: z.enum(['plant', 'culture']) })).min(1),
-  filters: z.array(z.object({ key: z.string(), label: localizedText })).default([]),
+  id: z.literal('chili'),
+  name: localizedText,
+  icon: z.string(),
+  axes: z.array(cropAxisSchema).min(1),
+  heatScale: z.array(heatScaleStepSchema).min(1),
+  // Ancre de comparaison par palier (« 5 » → « 50 × un jalapeño ») : jamais saisie dans une fiche.
+  heatAnchors: z.record(z.string(), z.string()).default({}),
+  // Repères affichés à côté d'une valeur (« comme une grosse fraise »), par unité.
+  scaleReferences: z.object({
+    fruitSizeCm: z.array(scaleReferenceSchema).default([]),
+    plantHeightCm: z.array(scaleReferenceSchema).default([]),
+  }).default({ fruitSizeCm: [], plantHeightCm: [] }),
+  // § 0.2 : ce qui fait une variété « courante ». `countTypes` exclut les places de marché.
+  tierRule: z.object({
+    commonMinSuppliers: z.number().int().positive(),
+    commonMinBestsellerProducers: z.number().int().positive(),
+    countTypes: z.array(supplierType).min(1),
+  }),
+  filters: z.array(z.string()).default([]),
+  rankings: z.array(z.object({
+    id: z.string(),
+    axis: z.string().optional(),
+    trait: z.string().optional(),
+    where: z.record(z.string(), z.object({ min: z.number().optional(), max: z.number().optional() })).optional(),
+  })).default([]),
+  // Énumérations propres à la culture (§ 4.2) : redites du code pour qu'un lecteur de la donnée les
+  // voie ; le validateur refuse tout écart avec schemas/enums.ts.
+  enums: z.object({
+    aromaTag: z.array(aromaTag),
+    shapeTag: z.array(shapeTag),
+    species: z.array(species),
+  }).optional(),
 });
 export type Crop = z.infer<typeof cropSchema>;

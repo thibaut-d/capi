@@ -11,7 +11,8 @@ import { pathSchema } from '../schemas/path';
 import { glossarySchema } from '../schemas/glossary';
 import { imagesManifestSchema } from '../schemas/images';
 import { setupModelSchema } from '../schemas/setup-model';
-import { breedersGeographySchema, referenceCitySchema, varietySelectedAtFileSchema, type Breeder, type ReferenceCity, type VarietySelectedAt } from '../schemas/refs';
+import { breedersGeographySchema, referenceCitySchema, scoresFileSchema, varietySelectedAtFileSchema, type Breeder, type ReferenceCity, type ScoresFile, type VarietySelectedAt } from '../schemas/refs';
+import { suppliersFileSchema, type Supplier } from '../schemas/supplier';
 import type { Content } from './index';
 
 const root = new URL('../', import.meta.url);
@@ -44,17 +45,28 @@ export function loadContent(): Content {
 }
 export const getVariety = (id: string): Variety | undefined => loadContent().varieties.find((v) => v.id === id);
 
+/**
+ * Les axes notés dont `refs/scores/<axe>.json` porte les notes (§ 3.1) ; `heat` n'y est pas : la
+ * force est une tranche de `chili.scovilleShu`, sans fichier de preuves. La clé est celle de
+ * `scores` sur une fiche, la valeur le nom du fichier.
+ */
+export const SCORE_FILES = { taste: 'taste', earliness: 'earliness', ease: 'ease', productivity: 'productivity', smallContainer: 'small-container', pruning: 'pruning' } as const;
+export type ScoredAxis = keyof typeof SCORE_FILES;
+
 /** Référentiels de packages/content/refs (produits par tools/refs, jamais édités à la main), validés par leurs schémas. */
-export type Refs = { breeders: Breeder[]; selectedAt: VarietySelectedAt[]; cities: ReferenceCity[] };
+export type Refs = { breeders: Breeder[]; selectedAt: VarietySelectedAt[]; cities: ReferenceCity[]; suppliers: Supplier[]; scores: Record<ScoredAxis, ScoresFile> };
 let refsCache: Refs | undefined;
 export function loadRefs(): Refs {
   if (refsCache) return refsCache;
   const read = (f: string): unknown => JSON.parse(readFileSync(new URL(`refs/${f}`, root), 'utf8'));
+  const scores = Object.fromEntries(Object.entries(SCORE_FILES).map(([axis, file]) => [axis, scoresFileSchema.parse(read(`scores/${file}.json`))])) as Record<ScoredAxis, ScoresFile>;
   const refs: Refs = {
     breeders: breedersGeographySchema.parse(read('breeders-geography.json')).breeders,
     selectedAt: varietySelectedAtFileSchema.parse(read('variety-selected-at.json')).entries,
     cities: z.array(referenceCitySchema).parse(read('climate/cities.json')),
+    suppliers: suppliersFileSchema.parse(read('suppliers.json')).suppliers,
+    scores,
   };
   refsCache = refs; return refs;
 }
-export type { Content, Breeder, ReferenceCity, VarietySelectedAt };
+export type { Content, Breeder, ReferenceCity, ScoresFile, Supplier, VarietySelectedAt };

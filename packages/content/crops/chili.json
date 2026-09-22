@@ -1,11 +1,95 @@
 {
-  "id": "chili", "name": { "fr": "Piments", "en": "Chili peppers" },
-  "scoreAxes": [
-    { "key": "taste", "label": { "fr": "Goût", "en": "Taste" }, "icon": "taste", "screen": "plant" },
-    { "key": "heat", "label": { "fr": "Force", "en": "Heat" }, "icon": "flame", "screen": "plant" },
-    { "key": "earliness", "label": { "fr": "Précocité", "en": "Earliness" }, "icon": "clock", "screen": "culture" },
-    { "key": "ease", "label": { "fr": "Facilité", "en": "Ease" }, "icon": "leaf", "screen": "culture" },
-    { "key": "productivity", "label": { "fr": "Productivité", "en": "Yield" }, "icon": "basket", "screen": "culture" },
-    { "key": "smallContainer", "label": { "fr": "Petit pot", "en": "Small pot" }, "icon": "pot", "screen": "culture" }
-  ]
+  "id": "chili",
+  "name": { "fr": "Piments", "en": "Chili peppers" },
+  "icon": "chili",
+
+  "axes": [
+    {
+      "key": "taste", "label": { "fr": "Goût", "en": "Taste" }, "icon": "taste", "screen": "pepper",
+      "labels": [{ "fr": "Pour le piquant" }, { "fr": "Correct" }, { "fr": "Bon" }, { "fr": "Très bon" }, { "fr": "Exceptionnel" }]
+    },
+    {
+      "key": "heat", "label": { "fr": "Force", "en": "Heat" }, "icon": "flame", "screen": "pepper", "preferenceOnly": true,
+      "labels": [{ "fr": "Doux" }, { "fr": "Piquant léger" }, { "fr": "Fort" }, { "fr": "Brûlant" }, { "fr": "Superhot" }]
+    },
+    {
+      "key": "earliness", "label": { "fr": "Précocité", "en": "Earliness" }, "icon": "clock", "screen": "growing",
+      "labels": [{ "fr": "Très tardif" }, { "fr": "Tardif" }, { "fr": "Mi-saison" }, { "fr": "Précoce" }, { "fr": "Très précoce" }]
+    },
+    {
+      "key": "ease", "label": { "fr": "Facilité", "en": "Ease" }, "icon": "leaf", "screen": "growing",
+      "labels": [{ "fr": "Pour experts" }, { "fr": "Délicat" }, { "fr": "Demande de l'attention" }, { "fr": "Facile" }, { "fr": "Increvable" }]
+    },
+    {
+      "key": "productivity", "label": { "fr": "Productivité", "en": "Yield" }, "icon": "basket", "screen": "growing",
+      "labels": [{ "fr": "Avare" }, { "fr": "Peu productif" }, { "fr": "Correct" }, { "fr": "Productif" }, { "fr": "Très productif" }]
+    },
+    {
+      "key": "smallContainer", "label": { "fr": "Petit pot", "en": "Small pot" }, "icon": "pot", "screen": "growing",
+      "labels": [{ "fr": "Bac ou pleine terre" }, { "fr": "Gros pot" }, { "fr": "Pot moyen" }, { "fr": "Petit pot" }, { "fr": "Minuscule pot" }]
+    },
+    {
+      "key": "pruning", "label": { "fr": "Taillé court", "en": "Kept low" }, "icon": "scissors", "screen": "growing",
+      "labels": [{ "fr": "Pas fait pour ça" }, { "fr": "Difficile à tenir bas" }, { "fr": "Tolère la coupe" }, { "fr": "Tient bas" }, { "fr": "Taillé court, observé" }]
+    }
+  ],
+
+  "heatScale": [
+    { "minShu": 0, "score": 1, "label": { "fr": "Doux" } },
+    { "minShu": 1000, "score": 1.5, "label": { "fr": "À peine piquant" } },
+    { "minShu": 2500, "score": 2, "label": { "fr": "Piquant léger" } },
+    { "minShu": 10000, "score": 2.5, "label": { "fr": "Piquant" } },
+    { "minShu": 30000, "score": 3, "label": { "fr": "Fort" } },
+    { "minShu": 60000, "score": 3.5, "label": { "fr": "Très fort" } },
+    { "minShu": 100000, "score": 4, "label": { "fr": "Brûlant" } },
+    { "minShu": 350000, "score": 4.5, "label": { "fr": "Extrême" } },
+    { "minShu": 1000000, "score": 5, "label": { "fr": "Superhot" } }
+  ],
+  "heatAnchors": {
+    "1": "poivron", "1.5": "Padrón", "2": "jalapeño", "2.5": "serrano", "3": "cayenne",
+    "3.5": "Ring of Fire", "4": "habanero", "4.5": "bhut jolokia", "5": "50 × un jalapeño"
+  },
+
+  "scaleReferences": {
+    "fruitSizeCm": [
+      { "maxCm": 1.5, "ref": { "fr": "comme un petit pois" } },
+      { "maxCm": 3, "ref": { "fr": "comme une pièce de 2 €" } },
+      { "maxCm": 6, "ref": { "fr": "comme une grosse fraise" } },
+      { "maxCm": 12, "ref": { "fr": "comme une main" } }
+    ],
+    "plantHeightCm": [
+      { "maxCm": 40, "ref": { "fr": "sur un rebord de fenêtre" } },
+      { "maxCm": 100, "ref": { "fr": "jusqu'à la taille d'un enfant de 6 ans" } },
+      { "maxCm": 180, "ref": { "fr": "jusqu'à un adulte" } }
+    ]
+  },
+
+  "tierRule": { "commonMinSuppliers": 3, "commonMinBestsellerProducers": 2, "countTypes": ["producer", "reseller"] },
+
+  "filters": [
+    "heat", "taste", "earliness", "ease", "productivity", "heightCm", "smallContainer",
+    "color", "decorative", "coldTolerance", "heatTolerance", "shortSeason"
+  ],
+
+  "rankings": [
+    { "id": "bestTaste", "axis": "taste" },
+    { "id": "earliest", "axis": "earliness" },
+    { "id": "easiest", "axis": "ease" },
+    { "id": "bestSmallPot", "axis": "smallContainer" },
+    { "id": "mostDecorative", "trait": "plant.decorative" },
+    { "id": "bestMild", "axis": "taste", "where": { "heat": { "max": 2 } } },
+    { "id": "bestSuperhot", "axis": "taste", "where": { "heat": { "min": 5 } } }
+  ],
+
+  "enums": {
+    "aromaTag": [
+      "fruity", "floral", "sweet", "citrus", "tropical", "smoky", "vegetal", "earthy", "herbal",
+      "chocolate", "cinnamon", "nutty", "berry", "apple", "melon", "cucumber", "raisin", "tomato", "cumin", "hay"
+    ],
+    "shapeTag": ["elongated", "round", "wrinkled", "scorpionTail", "lantern", "cone", "bell", "cherry", "pod"],
+    "species": [
+      "annuum", "chinense", "baccatum", "frutescens", "pubescens", "flexuosum", "eximium",
+      "cardenasii", "chacoense", "praetermissum", "other"
+    ]
+  }
 }

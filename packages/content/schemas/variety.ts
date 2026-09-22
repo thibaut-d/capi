@@ -1,44 +1,301 @@
+// Le modèle v4 d'une fiche variété : docs/content/variety-card-structure.md § 4 (bloc JSON),
+// § 4.1 (règles), § 4.5 (preuves), § 4.6 (marché). Tronc commun à toute culture + un bloc propre à
+// la culture, dont la clé est la valeur de `crop`. Aucun import de plateforme : ce module est lu
+// par l'entrée navigateur comme par les collections Astro.
+//
+// Ce que le schéma n'exige pas, le validateur (tools/validate-content) le vérifie : niveau de
+// marché recalculé, notes identiques aux fichiers de scores, images attribuées, `related` existants.
 import { z } from 'zod';
 import { access, crop, grade, id, level, localizedText, range, score } from './common';
-import { frostLevel, habitTag, levelTag, lightLevel, maturationFrom, species } from './enums';
+import {
+  aromaTag, burnDuration, burnOnset, colorTag, diseaseTag, evidenceEvent, frostLevel, habitTag, heightLever,
+  levelTag, lightLevel, lineageRole, marketTier, maturationFrom, reputedForm, scovilleBasis, shapeTag, species,
+  stability, supplierRole, tasteSignal, unavailableReason, useTag, varietyKind, winterEvidence,
+} from './enums';
+import { selectionEnvironment } from './refs';
 
-const scoreBlock = z.object({ score, label: localizedText, why: localizedText.optional(), grade: grade.optional(), caveat: localizedText.nullable().optional(), estimated: z.boolean().optional() });
-const textTags = z.object({ text: localizedText, tags: z.array(z.string()).optional() });
+/**
+ * Une note d'axe (§ 3.1) : toujours **dérivée** du fichier de preuves de l'axe par son script.
+ * `label`, `why`, `grade`, `caveat` et `estimated` sont recopiés du fichier de scores, jamais rédigés ;
+ * le validateur refuse une fiche qui en diverge. Une note peut être absente (« non noté »).
+ */
+const scoreBlock = z.object({
+  score,
+  label: localizedText,
+  why: localizedText.optional(),
+  grade: grade.optional(),
+  caveat: localizedText.nullable().optional(),
+  estimated: z.boolean().optional(),
+});
+export type ScoreBlock = z.infer<typeof scoreBlock>;
 
-export const varietySchema = z.object({
-  id, crop, kind: z.enum(['variety', 'infoOnly']).default('variety'), access: access.default('free'), level: level.optional(),
-  name: localizedText, subtitle: localizedText, tagline: localizedText.optional(),
-  images: z.object({ hero: z.string(), plant: z.string(), fruit: z.string(), fruitCut: z.string(), flower: z.string(), potScale: z.string().nullable().optional(), seedling: z.string().nullable().optional() }),
+/** `text` s'affiche, `tags` filtrent et recommandent — jamais affichés tels quels (§ 4.1). */
+const textTags = <T extends z.ZodType>(tag: T) => z.object({ text: localizedText, tags: z.array(tag).default([]) });
+const iconText = z.object({ icon: z.string(), text: localizedText });
+
+// — 7 bis · Preuves observées par scénario (§ 4.5) : des preuves, jamais des verdicts —
+const windowProduction = z.object({
+  grade,
+  events: z.array(evidenceEvent).default([]),
+  winterEvidence: winterEvidence,
+  observations: z.array(z.string()).min(1),
+  caveat: localizedText.nullable().optional(),
+});
+const compactPruning = z.object({
+  grade,
+  // null quand la source ne donne pas la hauteur tenue.
+  heightHeldCm: z.number().positive().nullable(),
+  heightLever,
+  fruitAfterPruning: z.boolean(),
+  observations: z.array(z.string()).min(1),
+  caveat: localizedText.nullable().optional(),
+});
+const frostSurvival = z.object({
+  grade,
+  minObservedC: z.number(),
+  // Plage où la survie est répliquée par des cultivateurs indépendants.
+  reliableRangeC: range.nullable().optional(),
+  regrowthFromBase: z.boolean(),
+  observations: z.array(z.string()).min(1),
+  caveat: localizedText.nullable().optional(),
+});
+const tasteReputation = z.object({
+  grade,
+  signals: z.array(tasteSignal).default([]),
+  independentPublishers: z.number().int().nonnegative(),
+  // Union des descripteurs sourcés ; alimente taste.aromas.tags.
+  descriptors: z.array(aromaTag).default([]),
+  reputedForm: reputedForm.nullable().optional(),
+  variants: z.array(z.string()).default([]),
+  estimated: z.boolean().default(false),
+  estimatedFrom: z.string().optional(),
+  observations: z.array(z.string()).min(1),
+  caveat: localizedText.nullable().optional(),
+});
+const evidenceSchema = z.object({
+  windowProduction: windowProduction.optional(),
+  compactPruning: compactPruning.optional(),
+  frostSurvival: frostSurvival.optional(),
+  tasteReputation: tasteReputation.optional(),
+});
+export type Evidence = z.infer<typeof evidenceSchema>;
+
+// — 10 bis · Marché (§ 4.6) : dire honnêtement d'où vient la graine —
+const marketSupplier = z.object({
+  id,
+  role: supplierRole,
+  url: z.string().url(),
+  // Date de lecture de l'URL (AAAA-MM-JJ) : une entrée est une source commerciale ouverte et datée.
+  seen: z.string(),
+  bestsellerRank: z.number().int().positive().optional(),
+  // Vendu en plants seulement : compte comme disponible, affiché « plants seulement ».
+  plantsOnly: z.boolean().optional(),
+});
+const marketSchema = z.object({
+  stability,
+  // La génération annoncée par le vendeur (« F4 ») quand stability = selection.
+  generation: z.string().nullable().optional(),
+  proprietary: z.boolean().default(false),
+  breeder: z.object({ name: z.string(), supplierId: id.optional() }).optional(),
+  suppliers: z.array(marketSupplier).default([]),
+  // Calculé par le validateur (§ 0.2) : une valeur écrite à la main qui ne correspond pas échoue.
+  tier: marketTier,
+});
+export type Market = z.infer<typeof marketSchema>;
+
+/** Formes mineures regroupées dans cette fiche (§ 0.3) : couleur, nom commercial d'un autre vendeur. */
+const formSchema = z.object({
+  name: z.string(),
+  color: colorTag.optional(),
+  suppliers: z.array(id).default([]),
+  image: z.string().optional(),
+});
+
+// — Bloc propre au piment (crop === 'chili') —
+const chiliSchema = z.object({
+  species,
+  scovilleShu: z.object({
+    range,
+    basis: scovilleBasis,
+    // Chiffres vendeurs divergents, affichés tels quels (Rawit : 50 k – 400 k).
+    vendorRanges: z.array(z.object({ supplierId: id, range })).default([]),
+  }).optional(),
+  // Vrai pour un poivron (gros fruit à parois épaisses, sans capsaïcine).
+  bellPepper: z.boolean().default(false),
+  burn: z.object({ onset: burnOnset, duration: burnDuration }).optional(),
+  reproduction: z.object({
+    selfFertile: z.object({ value: z.boolean(), note: localizedText.optional() }).optional(),
+    allogamyPossible: z.object({ value: z.boolean(), note: localizedText.optional() }).optional(),
+    selfIncompatible: z.object({ value: z.boolean(), note: localizedText.optional() }).optional(),
+  }).optional(),
+});
+export type Chili = z.infer<typeof chiliSchema>;
+
+// — 7 · Traits universels : ce que le moteur croise avec les setups —
+const traitsSchema = z.object({
+  lightNeed: z.object({ level: lightLevel, ppfdMin: z.number().optional(), why: localizedText.optional() }),
+  coldTolerance: z.object({ level: levelTag, minNightC: z.number().optional(), why: localizedText.optional() }),
+  frostTolerance: z.object({ level: frostLevel, minC: z.number().optional(), why: localizedText.optional() }).optional(),
+  heatTolerance: z.object({ level: levelTag, maxDayC: z.number().optional(), why: localizedText.optional() }),
+  shortSeason: z.object({ level: levelTag, why: localizedText.optional() }),
+  maturationDays: z.object({ range, from: maturationFrom }),
+  // Premières fleurs, pour la frise du calendrier (§ 7 du design).
+  flowerDays: z.object({ range, from: maturationFrom }).optional(),
+  rootVolume: z.object({ level: levelTag }),
+  potMinL: z.object({ value: z.number().positive() }).optional(),
+  potRecommendedL: z.object({ range }).optional(),
+  pruningTolerance: z.object({ level: levelTag, note: localizedText.optional() }),
+  droughtTolerance: z.object({ level: levelTag, why: localizedText.optional() }).optional(),
+  // Les trois axes de résistance suivants sont absents tant qu'aucune observation ne les soutient.
+  waterloggingTolerance: z.object({ level: levelTag, why: localizedText.optional() }).optional(),
+  lowFertilityTolerance: z.object({ level: levelTag, why: localizedText.optional() }).optional(),
+  saltTolerance: z.object({ level: levelTag, maxEcDsM: z.number().optional(), why: localizedText.optional() }).optional(),
+  // Continue de mûrir en automne frais (rocotos : high).
+  lateSeason: z.object({ level: levelTag, why: localizedText.optional() }).optional(),
+  diseaseResistance: z.object({ tags: z.array(diseaseTag).min(1), note: localizedText.optional() }).optional(),
+  perennial: z.object({ value: z.boolean() }),
+});
+export type Traits = z.infer<typeof traitsSchema>;
+
+const base = z.object({
+  id,
+  crop,
+  kind: varietyKind.default('variety'),
+  access: access.default('free'),
+  // Non affiché sur une fiche variété : sert au guide.
+  level: level.optional(),
+  // Pourquoi la variété est introuvable (fiche `infoOnly` seulement, § 4.1).
+  unavailable: z.object({ reason: unavailableReason, text: localizedText, duplicateOf: id.optional() }).optional(),
+
+  // 1–2 · Photo, nom, sous-titre, accroche
+  name: localizedText,
+  subtitle: localizedText.optional(),
+  tagline: localizedText.optional(),
+  // Cinq images obligatoires sur une fiche `variety` (décision 7), deux optionnelles ; chemins
+  // relatifs à assets/content/varieties/, attribution dans images.json.
+  images: z.object({
+    hero: z.string(), plant: z.string(), fruit: z.string(), fruitCut: z.string(), flower: z.string(),
+    potScale: z.string().nullable().optional(), seedling: z.string().nullable().optional(),
+  }).optional(),
   annotations: z.array(z.object({ image: z.string(), text: localizedText })).default([]),
+  // 1 à 2 particularités ; highlights[0] est aussi le badge du héros.
   highlights: z.array(z.object({ icon: z.string(), text: localizedText, value: z.string().optional() })).min(1).max(2),
+  // Autres noms du commerce et orthographes, repris de variety-ids.json ; indexés, jamais un titre.
   aliases: z.array(z.string()).default([]),
-  related: z.array(id).max(4).default([]),
-  scores: z.object({ taste: scoreBlock, heat: scoreBlock, earliness: scoreBlock, ease: scoreBlock, productivity: scoreBlock, smallContainer: scoreBlock, pruning: scoreBlock.optional() }),
-  plant: z.object({ heightCm: z.object({ range, note: localizedText.optional() }), widthCm: z.object({ range }).optional(), habit: z.object({ text: localizedText, tag: habitTag }), decorative: z.object({ score, label: localizedText }).optional() }),
-  fruit: z.object({ color: textTags.extend({ sequence: z.array(z.string()).optional() }), sizeCm: z.object({ text: localizedText, range }), shape: textTags }),
-  taste: z.object({ aromas: textTags, sensation: z.object({ text: localizedText }), uses: textTags }),
-  traits: z.object({
-    lightNeed: z.object({ level: lightLevel, ppfdMin: z.number().optional(), why: localizedText.optional() }),
-    coldTolerance: z.object({ level: levelTag, minNightC: z.number().optional(), why: localizedText.optional() }),
-    frostTolerance: z.object({ level: frostLevel, minC: z.number().optional() }).optional(),
-    heatTolerance: z.object({ level: levelTag, maxDayC: z.number().optional() }),
-    shortSeason: z.object({ level: levelTag }),
-    maturationDays: z.object({ range, from: maturationFrom }),
-    rootVolume: z.object({ level: levelTag }),
-    potMinL: z.object({ value: z.number().positive() }),
-    potRecommendedL: z.object({ range }),
-    pruningTolerance: z.object({ level: levelTag, note: localizedText.optional() }),
-    droughtTolerance: z.object({ level: levelTag }).optional(),
-    lateSeason: z.object({ level: levelTag }).optional(),
-    perennial: z.object({ value: z.boolean() }),
-  }),
+  // 2 à 4 fiches « à comparer avec », saisies.
+  related: z.array(id).max(4).default([]).refine((r) => r.length === 0 || r.length >= 2, 'related : 2 à 4 ids, ou aucun'),
+
+  // 3 · Notes — clés = axes de crops/<crop>.json ; une note absente vaut « non noté » (§ 4.1).
+  scores: z.object({
+    taste: scoreBlock.optional(), heat: scoreBlock.optional(), earliness: scoreBlock.optional(),
+    ease: scoreBlock.optional(), productivity: scoreBlock.optional(), smallContainer: scoreBlock.optional(),
+    pruning: scoreBlock.optional(),
+  }).optional(),
+
+  // 4 · La plante — `heightCm` est la hauteur naturelle ; la hauteur atteignable par la taille est
+  // une dérivation du moteur, jamais un champ.
+  plant: z.object({
+    heightCm: z.object({ range, note: localizedText.optional() }),
+    widthCm: z.object({ range }).optional(),
+    habit: z.object({ text: localizedText, tag: habitTag }),
+    decorative: z.object({ score, label: localizedText }).optional(),
+  }).optional(),
+
+  // 5 · Les fruits — `sequence` : couleurs dans l'ordre (« vert → orange → rouge »).
+  fruit: z.object({
+    color: textTags(colorTag).extend({ sequence: z.array(colorTag).default([]) }),
+    sizeCm: z.object({ text: localizedText, range }),
+    shape: textTags(shapeTag),
+  }).optional(),
+
+  // 6 · Goût et arômes
+  taste: z.object({
+    aromas: textTags(aromaTag),
+    sensation: z.object({ text: localizedText }),
+    uses: textTags(useTag),
+  }).optional(),
+
+  // 7 · Culture
+  traits: traitsSchema.optional(),
+  // Chemins de traits estimés (« potMinL », « lightNeed.ppfdMin ») : l'écran préfixe « ~ ».
   estimated: z.array(z.string()).default([]),
-  strengths: z.array(z.object({ icon: z.string(), text: localizedText })).default([]),
-  weaknesses: z.array(z.object({ icon: z.string(), text: localizedText })).default([]),
-  tips: z.array(z.object({ icon: z.string(), text: localizedText })).min(3).max(5),
-  identity: z.object({ origin: localizedText, breeder: localizedText.optional(), highlight: localizedText.optional(), species,
-    selectedAt: z.object({ breederId: z.string().optional(), place: localizedText.optional(), refCity: z.string().optional(), zone: z.number().int().min(1).max(14).optional(), environment: z.enum(['field', 'tunnel', 'greenhouse', 'indoor', 'mixed', 'unknown']).default('unknown') }).optional() }),
-  summary: localizedText, closing: localizedText.optional(),
+  evidence: evidenceSchema.optional(),
+
+  // 8–9 · Points forts, faiblesses, conseils : 3 à 5 quand la section existe.
+  strengths: z.array(iconText).max(5).default([]),
+  weaknesses: z.array(iconText).max(5).default([]),
+  tips: z.array(iconText).min(3).max(5).optional(),
+
+  // 10 · Mode expert
+  identity: z.object({
+    origin: localizedText,
+    // Un point sur la mini-carte muette (décision 9).
+    originPoint: z.object({ lat: z.number().min(-90).max(90), lon: z.number().min(-180).max(180) }).optional(),
+    // Ce que le nom veut dire, seulement quand c'est documenté ou que ça vaut l'anecdote (v4.1).
+    nameOrigin: localizedText.optional(),
+    breeder: localizedText.optional(),
+    breederYear: z.number().int().optional(),
+    // Le climat de naissance de la variété (refs/breeders-geography.json).
+    selectedAt: z.object({
+      breederId: z.string().optional(),
+      place: localizedText.optional(),
+      refCity: z.string().optional(),
+      zone: z.number().int().min(1).max(14).optional(),
+      environment: selectionEnvironment.default('unknown'),
+    }).optional(),
+  }),
+  // Lignée partagée entre deux fiches qui se justifient toutes les deux (§ 0.3).
+  lineage: z.object({ family: id, role: lineageRole, differs: localizedText.optional() }).optional(),
+  // `summary` a été retiré en v4 : aucune question de lecteur n'y menait.
+  closing: localizedText.optional(),
   sources: z.array(z.object({ title: z.string(), url: z.string().url(), supports: z.array(z.string()).default([]) })).min(1),
+
+  market: marketSchema.optional(),
+  forms: z.array(formSchema).default([]),
+
+  // Bloc propre à la culture : sa clé est la valeur de `crop`.
+  chili: chiliSchema.optional(),
+});
+
+/**
+ * Règles de § 4.1 qui tiennent dans le schéma. Le reste (niveau recalculé, notes comparées au
+ * fichier de scores, images attribuées) demande les référentiels : c'est le validateur.
+ */
+export const varietySchema = base.superRefine((v, ctx) => {
+  const err = (message: string, path: (string | number)[]) => ctx.addIssue({ code: 'custom', message, path });
+  if (v.kind === 'infoOnly') {
+    // Une fiche « information seulement » dit pourquoi la graine est introuvable, et rien qu'on ne
+    // puisse pas savoir : ni notes, ni fournisseurs, ni conseils de culture (§ 0.1, § 4.1).
+    if (!v.unavailable) err('une fiche infoOnly porte unavailable (raison + texte)', ['unavailable']);
+    if (v.scores) err('une fiche infoOnly n’a pas de notes', ['scores']);
+    if (v.tips) err('une fiche infoOnly n’a pas de conseils', ['tips']);
+    if (v.market?.suppliers.length) err('une fiche infoOnly n’a pas de fournisseurs', ['market', 'suppliers']);
+  } else {
+    if (v.unavailable) err('unavailable n’existe que sur une fiche infoOnly', ['unavailable']);
+    for (const k of ['images', 'plant', 'fruit', 'taste', 'traits', 'market'] as const) {
+      if (!v[k]) err(`une fiche variety porte ${k}`, [k]);
+    }
+    if (v.crop === 'chili' && !v.chili) err('crop = chili : le bloc chili est obligatoire', ['chili']);
+    if (!v.market?.suppliers.length) err('une fiche variety publiée cite au moins un fournisseur daté', ['market', 'suppliers']);
+  }
+  // `proprietary` dit qu'un semencier l'a sélectionnée et nommée : il faut pouvoir le nommer.
+  if (v.market?.proprietary && !v.market.breeder) err('market.proprietary exige market.breeder', ['market', 'breeder']);
+  if (v.market?.stability === 'selection' && !v.market.generation) {
+    err('stability = selection : dire la génération annoncée (« F4 »)', ['market', 'generation']);
+  }
+  for (const [k, list] of [['strengths', v.strengths], ['weaknesses', v.weaknesses]] as const) {
+    if (list.length > 0 && list.length < 3) err(`${k} : 3 à 5 quand la section existe`, [k]);
+  }
+  const dup = (xs: string[]) => xs.find((x, i) => xs.indexOf(x) !== i);
+  const alias = dup(v.aliases.map((a) => a.toLowerCase()));
+  if (alias) err(`alias en double : ${alias}`, ['aliases']);
+  const form = dup(v.forms.map((f) => f.name.toLowerCase()));
+  if (form) err(`forme en double : ${form}`, ['forms']);
+  const rel = dup(v.related);
+  if (rel) err(`related en double : ${rel}`, ['related']);
+  if (v.related.includes(v.id)) err('related ne se cite pas elle-même', ['related']);
+  if (v.annotations.some((a) => !v.images || !(a.image in v.images))) {
+    err('annotations : le slot d’image n’existe pas', ['annotations']);
+  }
 });
 export type Variety = z.infer<typeof varietySchema>;

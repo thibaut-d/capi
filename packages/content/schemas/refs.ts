@@ -1,7 +1,8 @@
 import { z } from 'zod';
+import { grade, score } from './common';
 
 // packages/content/refs/climate/cities.json — index léger des villes de référence,
-// généré par tools/refs depuis docs/content/climate-reference-cities.csv (tools/refs/src/climate/build.ts).
+// généré par tools/refs depuis docs/content/climate-reference-cities.csv (tools/refs/src/build-refs.ts).
 export const referenceCitySchema = z.object({
   name: z.string(),
   country: z.string(),
@@ -137,3 +138,31 @@ export const varietySelectedAtFileSchema = z.strictObject({
   entries: z.array(varietySelectedAtSchema),
 });
 export type VarietySelectedAtFile = z.infer<typeof varietySelectedAtFileSchema>;
+
+// packages/content/refs/scores/<axe>.json — les notes d'un axe, générées par un script depuis son
+// fichier de preuves (docs/content/<axe>-scores.json, structure v4 § 3.1 et § 4.7) et recopiées ici
+// par `pnpm build:refs`. La fiche ne fait que recopier l'entrée de son identifiant : le validateur
+// refuse toute divergence. `score` et `label` sont null quand l'axe ne note pas (grade E : « non
+// noté », jamais un 3 par défaut).
+// Objet permissif : chaque axe ajoute ses champs propres (`tilde`, `potL`, `days`, `signals`…) qui
+// ne concernent que son script ; seuls les champs communs sont exigés ici.
+export const axisScoreSchema = z.looseObject({
+  cultivarId: z.string(),
+  score: score.nullable(),
+  label: z.string().nullable(),
+  why: z.string(),
+  grade,
+  caveat: z.string().nullable(),
+  estimated: z.boolean(),
+});
+export type AxisScore = z.infer<typeof axisScoreSchema>;
+export const scoresFileSchema = z.looseObject({
+  // Nom de l'axe dans les notes de l'axe (« TASTE_REPUTATION »), sa source, sa date et son script.
+  axis: z.string(),
+  generatedFrom: z.string(),
+  generatedOn: z.string(),
+  generator: z.string(),
+  rule: z.string(),
+  scores: z.array(axisScoreSchema),
+});
+export type ScoresFile = z.infer<typeof scoresFileSchema>;

@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { breedersGeographySchema, climateNormalsSchema, referenceCitySchema, varietySelectedAtFileSchema, type ClimateCityNormals } from '../schemas/refs';
-import { loadRefs } from '../src/node';
+import { breedersGeographySchema, climateNormalsSchema, referenceCitySchema, scoresFileSchema, varietySelectedAtFileSchema, type ClimateCityNormals } from '../schemas/refs';
+import { suppliersFileSchema } from '../schemas/supplier';
+import { loadRefs, SCORE_FILES } from '../src/node';
 
 function load(path: string) {
   return JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8')) as unknown;
@@ -120,10 +121,40 @@ describe('refs sélectionneurs', () => {
     const off = selectedAt.entries.filter((x) => x.breederId !== undefined && x.zone !== undefined && byId.get(x.breederId)?.zone !== x.zone).map((x) => x.slug);
     expect(off).toEqual([]);
   });
-  it('loadRefs() renvoie les trois référentiels typés', () => {
+  it('loadRefs() renvoie les référentiels typés, semenciers et notes compris', () => {
     const refs = loadRefs();
     expect(refs.breeders).toHaveLength(breeders.breeders.length);
     expect(refs.selectedAt).toHaveLength(selectedAt.entries.length);
     expect(refs.cities).toHaveLength(csvRows);
+    expect(refs.suppliers.length).toBeGreaterThan(40);
+    expect(Object.keys(refs.scores).sort()).toEqual(Object.keys(SCORE_FILES).sort());
+  });
+});
+
+describe('refs semenciers et notes (structure v4 § 4.7)', () => {
+  const suppliers = suppliersFileSchema.parse(load('../refs/suppliers.json')).suppliers;
+  const docsSuppliers = (JSON.parse(readFileSync(new URL('suppliers.json', DOCS), 'utf8')) as { suppliers: unknown[] }).suppliers;
+  it('recopie les semenciers de docs/content, ids uniques', () => {
+    expect(suppliers).toHaveLength(docsSuppliers.length);
+    expect(new Set(suppliers.map((s) => s.id)).size).toBe(suppliers.length);
+  });
+  it('les places de marché n’ont ni catalogue ni date de lecture : elles ne comptent jamais', () => {
+    for (const s of suppliers.filter((x) => x.type === 'marketplace')) expect(s.catalogUrl).toBeNull();
+  });
+  it('chaque axe noté a son fichier, avec un identifiant par ligne et les champs communs', () => {
+    for (const [axis, file] of Object.entries(SCORE_FILES)) {
+      const scores = scoresFileSchema.parse(load(`../refs/scores/${file}.json`));
+      expect(scores.scores.length, axis).toBeGreaterThan(0);
+      expect(new Set(scores.scores.map((s) => s.cultivarId)).size, axis).toBe(scores.scores.length);
+      // Une note sans libellé (« non noté ») n'a pas de score : jamais un 3 par défaut (§ 3.1).
+      for (const s of scores.scores) expect(s.score === null, `${axis}/${s.cultivarId}`).toBe(s.label === null);
+    }
+  });
+  it('les notes des fiches du catalogue viennent bien de ces fichiers', () => {
+    const scores = loadRefs().scores;
+    const reaper = scores.taste.scores.find((s) => s.cultivarId === 'carolina-reaper');
+    expect(reaper).toMatchObject({ score: 3, grade: 'C' });
+    // La précocité n'a pas d'observation pour cette variété : la note est absente, c'est permis.
+    expect(scores.earliness.scores.some((s) => s.cultivarId === 'carolina-reaper')).toBe(false);
   });
 });

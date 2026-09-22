@@ -1,0 +1,1200 @@
+{
+  "axis": "EARLINESS",
+  "generatedFrom": "docs/content/earliness-evidence.json",
+  "generatedOn": "2026-09-20",
+  "generator": "scripts/build-earliness-scores.mjs",
+  "rule": "scores.earliness = ce fichier ; ne jamais éditer à la main",
+  "scores": [
+    {
+      "estimated": false,
+      "cultivarId": "aji-amarillo",
+      "grade": "C",
+      "score": 4,
+      "label": "Précoce",
+      "days": null,
+      "spread": null,
+      "vendorOnly": false,
+      "fromTendency": true,
+      "why": "4 — Précoce · tendance « early » (Hot-Pain.de (forum))",
+      "caveat": "aucun chiffre, seulement une tendance (« early »)",
+      "independentPublishers": 0,
+      "numericObservations": 0,
+      "observations": [
+        "obs-earl-aji-amarillo-hp2025"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-charapita",
+      "grade": "C",
+      "score": 3,
+      "label": "Mi-saison",
+      "days": 90,
+      "spread": [
+        90,
+        90
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "3 — Mi-saison · ≈ 90 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "une seule source indépendante (Slow Food Foundation (Ark of Taste)) ; base non dite",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-charapita-ark"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "1 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-delight",
+      "grade": "D",
+      "score": 3,
+      "label": "Mi-saison (annoncé)",
+      "days": 83,
+      "spread": [
+        83,
+        83
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "3 — Mi-saison · ≈ 83 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (Fatalii Seeds), souvent optimiste ; base non dite",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-aji-delight-fatalii",
+        "obs-earl-aji-delight-cpde2023"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-mango",
+      "grade": "D",
+      "score": 3,
+      "label": "Mi-saison (annoncé)",
+      "days": 85,
+      "spread": [
+        85,
+        85
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "3 — Mi-saison · ≈ 85 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (Fatalii Seeds), souvent optimiste",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-aji-mango-fatalii"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-rico-f1",
+      "grade": "A",
+      "score": 4,
+      "label": "Précoce",
+      "days": 73,
+      "spread": [
+        73,
+        73
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 73 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": null,
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-aji-rico-aas"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aleppo-halaby",
+      "grade": "D",
+      "score": 3,
+      "label": "Mi-saison (annoncé)",
+      "days": 85,
+      "spread": [
+        85,
+        85
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "3 — Mi-saison · ≈ 85 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (Truelove Seeds), souvent optimiste ; base non dite",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-aleppo-truelove"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "alma-paprika",
+      "grade": "D",
+      "score": 4,
+      "label": "Précoce (annoncé)",
+      "days": 75,
+      "spread": [
+        75,
+        75
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 75 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (Pepper Joe's), souvent optimiste ; base non dite",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-alma-pepperjoe"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "bangalore-whippet-s-tail",
+      "grade": "D",
+      "score": 4,
+      "label": "Précoce (annoncé)",
+      "days": 80,
+      "spread": [
+        80,
+        80
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 80 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (Fatalii Seeds), souvent optimiste ; base non dite",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-bangalore-fatalii"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "bishops-crown",
+      "grade": "C",
+      "score": 3,
+      "label": "Mi-saison",
+      "days": 95,
+      "spread": [
+        95,
+        95
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "3 — Mi-saison · ≈ 95 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "une seule source indépendante (Wikipédia) ; base non dite",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-bishops-crown-wiki"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "1 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "black-pearl",
+      "grade": "C",
+      "score": 2,
+      "label": "Tardif",
+      "days": 100,
+      "spread": [
+        100,
+        100
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "2 — Tardif · ≈ 100 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "une seule source indépendante (Pepper Geek) ; base non dite",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-black-pearl-peppergeek"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "1 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "buena-mulata",
+      "grade": "D",
+      "score": 4,
+      "label": "Précoce (annoncé)",
+      "days": 78,
+      "spread": [
+        78,
+        78
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 78 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (Fatalii Seeds), souvent optimiste ; base non dite",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-buena-mulata-fatalii"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "bulgarian-carrot",
+      "grade": "D",
+      "score": 4,
+      "label": "Précoce (annoncé)",
+      "days": 66,
+      "spread": [
+        66,
+        66
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 66 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (Renee's Garden), souvent optimiste",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-bulgarian-carrot-renees",
+        "obs-earl-bulgarian-carrot-kokopelli"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "cayennetta-f1",
+      "grade": "A",
+      "score": 4,
+      "label": "Précoce",
+      "days": 69,
+      "spread": [
+        69,
+        69
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 69 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "base non dite",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-cayennetta-aas"
+      ],
+      "missing": [
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "corbaci",
+      "grade": "D",
+      "score": 4,
+      "label": "Précoce (annoncé)",
+      "days": 75,
+      "spread": [
+        75,
+        75
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 75 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (Tummelsta Chili), souvent optimiste ; base non dite",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-corbaci-tummelsta"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "corno-di-toro",
+      "grade": "D",
+      "score": 3,
+      "label": "Mi-saison (annoncé)",
+      "days": null,
+      "spread": null,
+      "vendorOnly": false,
+      "fromTendency": true,
+      "why": "3 — Mi-saison · tendance « mid » (Association Kokopelli)",
+      "caveat": "aucun chiffre, seulement une tendance (« mid »)",
+      "independentPublishers": 0,
+      "numericObservations": 0,
+      "observations": [
+        "obs-earl-corno-di-toro-kokopelli"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "de-bresse",
+      "grade": "E",
+      "score": null,
+      "label": null,
+      "days": null,
+      "spread": null,
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "non noté",
+      "caveat": "seules des sources écartées comme douteuses : non noté ; écarté comme douteux : 55 j (Semailles)",
+      "independentPublishers": 0,
+      "numericObservations": 0,
+      "observations": [
+        "obs-earl-de-bresse-semaille"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "gabi-hot-wax",
+      "grade": "D",
+      "score": 4,
+      "label": "Précoce (annoncé)",
+      "days": 75,
+      "spread": [
+        75,
+        75
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 75 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (Pepperseeds.eu), souvent optimiste ; base non dite",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-gabi-pepperseeds"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "habanada",
+      "grade": "D",
+      "score": 2,
+      "label": "Tardif (annoncé)",
+      "days": 100,
+      "spread": [
+        100,
+        100
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "2 — Tardif · ≈ 100 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (Row 7 Seed Company), souvent optimiste ; base non dite",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-habanada-row7"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "hot-portugal",
+      "grade": "D",
+      "score": 4,
+      "label": "Précoce (annoncé)",
+      "days": 72,
+      "spread": [
+        70,
+        73
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 72 j plantation → mûr (médiane de 2 chiffres, vendeurs)",
+      "caveat": "chiffre de vendeurs seulement (Harris Seeds, True Leaf Market), souvent optimiste ; base non dite",
+      "independentPublishers": 0,
+      "numericObservations": 2,
+      "observations": [
+        "obs-earl-hot-portugal-harris",
+        "obs-earl-hot-portugal-trueleaf"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "hungarian-hot-wax",
+      "grade": "D",
+      "score": 4,
+      "label": "Précoce (annoncé)",
+      "days": 76,
+      "spread": [
+        68,
+        83
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 76 j plantation → mûr (médiane de 2 chiffres, vendeurs)",
+      "caveat": "chiffre de vendeurs seulement (Johnny's Selected Seeds, Fedco Seeds), souvent optimiste ; base non dite",
+      "independentPublishers": 0,
+      "numericObservations": 2,
+      "observations": [
+        "obs-earl-hhw-rhs",
+        "obs-earl-hhw-johnnys",
+        "obs-earl-hhw-fedco"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "jalapeno",
+      "grade": "C",
+      "score": 4,
+      "label": "Précoce",
+      "days": 80,
+      "spread": [
+        80,
+        80
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 80 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "une seule source indépendante (Texas A&M AgriLife Extension (Masabni)) ; base non dite",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-jalapeno-tamu"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "jalapeno-pot-a-peno",
+      "grade": "A",
+      "score": 5,
+      "label": "Très précoce",
+      "days": 63,
+      "spread": [
+        63,
+        63
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "5 — Très précoce · ≈ 63 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": null,
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-pot-a-peno-aas"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": false,
+      "cultivarId": "jimmy-nardello",
+      "grade": "C",
+      "score": 3,
+      "label": "Mi-saison",
+      "days": 85,
+      "spread": [
+        85,
+        85
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "3 — Mi-saison · ≈ 85 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "une seule source indépendante (Slow Food Foundation (Ark of Taste)) ; base non dite",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-jimmy-nardello-ark"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "1 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "kashmiri",
+      "grade": "D",
+      "score": 1,
+      "label": "Très tardif (annoncé)",
+      "days": 150,
+      "spread": [
+        150,
+        150
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "1 — Très tardif · ≈ 150 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (ChilliChump Seeds), souvent optimiste",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-kashmiri-chillichump"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "koral",
+      "grade": "D",
+      "score": 4,
+      "label": "Précoce (annoncé)",
+      "days": 70,
+      "spread": [
+        60,
+        80
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 70 j plantation → mûr (médiane de 2 chiffres, vendeurs)",
+      "caveat": "chiffre de vendeurs seulement (Impecta Fröhandel, The Original Garden), souvent optimiste ; de 60 à 80 j selon les sources ; base non dite",
+      "independentPublishers": 0,
+      "numericObservations": 2,
+      "observations": [
+        "obs-earl-koral-impecta",
+        "obs-earl-koral-originalgarden"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "manganji",
+      "grade": "D",
+      "score": 3,
+      "label": "Mi-saison (annoncé)",
+      "days": 85,
+      "spread": [
+        85,
+        85
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "3 — Mi-saison · ≈ 85 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (Baker Creek Heirloom Seeds), souvent optimiste ; base non dite",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-manganji-rareseeds"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "marconi",
+      "grade": "A",
+      "score": 4,
+      "label": "Précoce",
+      "days": 72,
+      "spread": [
+        72,
+        72
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 72 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "base non dite",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-marconi-aas"
+      ],
+      "missing": [
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "nadapeno",
+      "grade": "D",
+      "score": 4,
+      "label": "Précoce (annoncé)",
+      "days": 70,
+      "spread": [
+        70,
+        70
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 70 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (Tummelsta Chili), souvent optimiste ; base non dite",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-nadapeno-tummelsta"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "peppapeach",
+      "grade": "D",
+      "score": 3,
+      "label": "Mi-saison (annoncé)",
+      "days": 83,
+      "spread": [
+        83,
+        83
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "3 — Mi-saison · ≈ 83 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (Tummelsta Chili), souvent optimiste ; base non dite",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-peppapeach-tummelsta"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "piquillo-de-lodosa",
+      "grade": "D",
+      "score": 3,
+      "label": "Mi-saison (annoncé)",
+      "days": 85,
+      "spread": [
+        85,
+        85
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "3 — Mi-saison · ≈ 85 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (Tradewinds Fruit), souvent optimiste ; base non dite",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-piquillo-tradewinds"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "poblano-ancho",
+      "grade": "D",
+      "score": 3,
+      "label": "Mi-saison (annoncé)",
+      "days": 85,
+      "spread": [
+        85,
+        85
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "3 — Mi-saison · ≈ 85 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (Chile Pepper Institute (boutique)), souvent optimiste ; vert→mûr +20 ; écarté comme douteux : 140 j (Wikipédia)",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-poblano-wiki",
+        "obs-earl-poblano-cpi"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "quickfire",
+      "grade": "A",
+      "score": 5,
+      "label": "Très précoce",
+      "days": 50,
+      "spread": [
+        50,
+        50
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "5 — Très précoce · ≈ 50 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "base non dite ; écarté comme douteux : -10 j (Tozer Seeds (obtenteur))",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-quickfire-aas",
+        "obs-earl-quickfire-tozer"
+      ],
+      "missing": [
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "rawit",
+      "grade": "D",
+      "score": 4,
+      "label": "Précoce (annoncé)",
+      "days": 75,
+      "spread": [
+        75,
+        75
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 75 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (Sow Diverse), souvent optimiste ; base non dite",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-rawit-sowdiverse"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-canario",
+      "grade": "A",
+      "score": 1,
+      "label": "Estimé — Très tardif",
+      "days": 230,
+      "spread": [
+        230,
+        230
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "estimé d'après rocoto-manzano : 1 — Très tardif · ≈ 230 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-manzano",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-manzano"
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-cap-1492",
+      "grade": "A",
+      "score": 1,
+      "label": "Estimé — Très tardif",
+      "days": 230,
+      "spread": [
+        230,
+        230
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "estimé d'après rocoto-manzano : 1 — Très tardif · ≈ 230 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-manzano",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-manzano"
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-de-seda",
+      "grade": "A",
+      "score": 1,
+      "label": "Estimé — Très tardif",
+      "days": 230,
+      "spread": [
+        230,
+        230
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "estimé d'après rocoto-manzano : 1 — Très tardif · ≈ 230 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-manzano",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-manzano"
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-m2",
+      "grade": "A",
+      "score": 1,
+      "label": "Estimé — Très tardif",
+      "days": 230,
+      "spread": [
+        230,
+        230
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "estimé d'après rocoto-manzano : 1 — Très tardif · ≈ 230 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-manzano",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-manzano"
+    },
+    {
+      "estimated": false,
+      "cultivarId": "rocoto-manzano",
+      "grade": "A",
+      "score": 1,
+      "label": "Très tardif",
+      "days": 230,
+      "spread": [
+        230,
+        230
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "1 — Très tardif · ≈ 230 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": null,
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-rocoto-manzano-rfm",
+        "obs-earl-rocoto-hp2025",
+        "obs-earl-rocoto-hp2019"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-mini-red",
+      "grade": "A",
+      "score": 1,
+      "label": "Estimé — Très tardif",
+      "days": 230,
+      "spread": [
+        230,
+        230
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "estimé d'après rocoto-manzano : 1 — Très tardif · ≈ 230 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-manzano",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-manzano"
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-montufar",
+      "grade": "A",
+      "score": 1,
+      "label": "Estimé — Très tardif",
+      "days": 230,
+      "spread": [
+        230,
+        230
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "estimé d'après rocoto-manzano : 1 — Très tardif · ≈ 230 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-manzano",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-manzano"
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-orange-cap-867",
+      "grade": "A",
+      "score": 1,
+      "label": "Estimé — Très tardif",
+      "days": 230,
+      "spread": [
+        230,
+        230
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "estimé d'après rocoto-manzano : 1 — Très tardif · ≈ 230 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-manzano",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-manzano"
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-peru",
+      "grade": "A",
+      "score": 1,
+      "label": "Estimé — Très tardif",
+      "days": 230,
+      "spread": [
+        230,
+        230
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "estimé d'après rocoto-manzano : 1 — Très tardif · ≈ 230 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-manzano",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-manzano"
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-san-isidro",
+      "grade": "A",
+      "score": 1,
+      "label": "Estimé — Très tardif",
+      "days": 230,
+      "spread": [
+        230,
+        230
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "estimé d'après rocoto-manzano : 1 — Très tardif · ≈ 230 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-manzano",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-manzano"
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-turbo-pube",
+      "grade": "A",
+      "score": 1,
+      "label": "Estimé — Très tardif",
+      "days": 230,
+      "spread": [
+        230,
+        230
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "estimé d'après rocoto-manzano : 1 — Très tardif · ≈ 230 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-manzano",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-manzano"
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-vasco-strain",
+      "grade": "A",
+      "score": 1,
+      "label": "Estimé — Très tardif",
+      "days": 230,
+      "spread": [
+        230,
+        230
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "estimé d'après rocoto-manzano : 1 — Très tardif · ≈ 230 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "aucune source propre à cette fiche, score hérité de rocoto-manzano",
+      "independentPublishers": 1,
+      "numericObservations": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-manzano"
+    },
+    {
+      "estimated": false,
+      "cultivarId": "scotch-bonnet",
+      "grade": "C",
+      "score": 2,
+      "label": "Tardif",
+      "days": 104,
+      "spread": [
+        104,
+        104
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "2 — Tardif · ≈ 104 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "une seule source indépendante (Ministry of Agriculture (Jamaïque) / FAO) ; vert→mûr +20",
+      "independentPublishers": 1,
+      "numericObservations": 2,
+      "observations": [
+        "obs-earl-scotch-bonnet-fatalii",
+        "obs-earl-scotch-bonnet-moa"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "1 source(s) indépendante(s) chiffrée(s)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "trepadeira-werner",
+      "grade": "D",
+      "score": 2,
+      "label": "Tardif (annoncé)",
+      "days": 100,
+      "spread": [
+        100,
+        100
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "2 — Tardif · ≈ 100 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (Fatalii Seeds), souvent optimiste ; base non dite",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-trepadeira-fatalii"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "urfa-biber",
+      "grade": "D",
+      "score": 4,
+      "label": "Précoce (annoncé)",
+      "days": 80,
+      "spread": [
+        80,
+        80
+      ],
+      "vendorOnly": true,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 80 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
+      "caveat": "chiffre de vendeur seulement (Red Dragon Seeds), souvent optimiste ; base non dite",
+      "independentPublishers": 0,
+      "numericObservations": 1,
+      "observations": [
+        "obs-earl-urfa-reddragon"
+      ],
+      "missing": [
+        "un essai officiel ou une étude chiffrée",
+        "2 source(s) indépendante(s) chiffrée(s)",
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    }
+  ]
+}

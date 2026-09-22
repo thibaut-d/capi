@@ -1,7 +1,55 @@
+// Énumérations partagées entre fiches, filtres, profil de goûts et moteur
+// (docs/content/variety-card-structure.md § 4.2) : extensibles par ajout, jamais par renommage.
+// Aucun import de plateforme : ce module est lu par l'entrée navigateur.
 import { z } from 'zod';
+
+// — Traits (communs à toute culture) —
 export const levelTag = z.enum(['low', 'medium', 'high']);
+/** Lumière seulement : `veryHigh` n'existe pour aucun autre trait. */
 export const lightLevel = z.enum(['low', 'medium', 'high', 'veryHigh']);
+/** none · light (≈ −2 °C, une nuit) · moderate (≈ −5 °C bref) · hardy (repart du collet après −10 °C). */
 export const frostLevel = z.enum(['none', 'light', 'moderate', 'hardy']);
 export const habitTag = z.enum(['upright', 'bushy', 'spreading', 'compact', 'trailing']);
 export const maturationFrom = z.enum(['sowing', 'transplant']);
-export const species = z.enum(['annuum', 'baccatum', 'chinense', 'frutescens', 'pubescens', 'other']);
+export const diseaseTag = z.enum(['tmv', 'tswv', 'phytophthora', 'bacterialSpot', 'nematodes']);
+
+// — Aspect —
+export const colorTag = z.enum(['red', 'orange', 'yellow', 'green', 'purple', 'chocolate', 'white', 'peach', 'black']);
+/** Dérivé de `fruit.color.tags[0]` par le design system, jamais saisi sur une fiche (§ 4.1). */
+export const accentTag = z.enum(['red', 'orange', 'yellow', 'green', 'purple', 'brown', 'white']);
+export const useTag = z.enum(['fresh', 'cooked', 'sauce', 'powder', 'flakes', 'oil', 'pickles', 'drying', 'ornamental']);
+
+// — Propres au piment —
+export const aromaTag = z.enum(['fruity', 'floral', 'sweet', 'citrus', 'tropical', 'smoky', 'vegetal', 'earthy', 'herbal',
+  'chocolate', 'cinnamon', 'nutty', 'berry', 'apple', 'melon', 'cucumber', 'raisin', 'tomato', 'cumin', 'hay']);
+export const shapeTag = z.enum(['elongated', 'round', 'wrinkled', 'scorpionTail', 'lantern', 'cone', 'bell', 'cherry', 'pod']);
+export const species = z.enum(['annuum', 'chinense', 'baccatum', 'frutescens', 'pubescens', 'flexuosum', 'eximium',
+  'cardenasii', 'chacoense', 'praetermissum', 'other']);
+export const burnOnset = z.enum(['fast', 'slow']);
+export const burnDuration = z.enum(['short', 'long']);
+/** D'où vient la fourchette Scoville : mesurée (HPLC, publication), annoncée par un vendeur, ou estimée. */
+export const scovilleBasis = z.enum(['measured', 'vendor', 'estimated']);
+
+// — Fiche —
+/** `infoOnly` : variété connue mais introuvable dans le commerce (§ 0.1, § 4.1). */
+export const varietyKind = z.enum(['variety', 'infoOnly']);
+export const unavailableReason = z.enum(['patented', 'noVendor', 'privateLine', 'duplicate']);
+export const lineageRole = z.enum(['parent', 'variant']);
+
+// — Marché (§ 4.6) —
+export const stability = z.enum(['stable', 'f1', 'selection', 'unstable', 'landrace', 'unknown']);
+export const supplierRole = z.enum(['breeder', 'producer', 'reseller']);
+/** Type du référentiel : `marketplace` n'est jamais compté dans le niveau, `association` n'est pas une boutique. */
+export const supplierType = z.enum(['producer', 'reseller', 'marketplace', 'association']);
+export const marketTier = z.enum(['common', 'specialty', 'rare']);
+
+// — Preuves (§ 4.5) —
+/** F floraison · N nouvelle nouaison · G le fruit grossit · M fruit mûr. */
+export const evidenceEvent = z.enum(['F', 'N', 'G', 'M']);
+export const winterEvidence = z.enum(['none', 'flowering', 'newFruitSet', 'fruitGrowth', 'fruitMaturation', 'fullCycle']);
+/** Ce qui a produit la hauteur tenue : une variété naine ou un pot minuscule n'est pas une preuve de taille. */
+export const heightLever = z.enum(['genetics', 'pot', 'pruning', 'unknown']);
+/** O officiel · S sensoriel · P patrimonial · E éditorial · G cultivateur · V vendeur (§ 3.1). */
+export const tasteSignal = z.enum(['O', 'S', 'P', 'E', 'G', 'V']);
+/** La réputation vient du produit transformé (null : du fruit frais). */
+export const reputedForm = z.enum(['dried', 'cooked']);

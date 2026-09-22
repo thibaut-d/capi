@@ -24,8 +24,7 @@
 
   "scores": {
     "taste": { "score": 3, "label": { "fr": "Bon" }, "why": { "fr": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)" }, "grade": "C", "caveat": { "fr": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation" }, "estimated": false },
-    "heat": { "score": 5, "label": { "fr": "Extrême" }, "why": { "fr": "1,4–2,2 M SHU mesurés (Winthrop 2013)" }, "grade": "A", "caveat": null, "estimated": false },
-    "earliness": { "score": 2, "label": { "fr": "Cycle long" }, "why": { "fr": "Non mesuré pour cette variété : valeur de référence pour un chinense à gros fruits, cycle long" }, "grade": "B", "caveat": null, "estimated": true },
+    "heat": { "score": 5, "label": { "fr": "Superhot" }, "why": { "fr": "1,4–2,2 M SHU mesurés (Winthrop 2013)" }, "grade": "A", "caveat": null, "estimated": false },
     "ease": { "score": 2, "label": { "fr": "Délicat" }, "why": { "fr": "2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Chili-Pepper.de (forum), Hot-Pain.de (forum)) −1" }, "grade": "B", "caveat": { "fr": "ce qui peut mal tourner : Mark (flop 2019) : Ertrag dieses Jahr ziemlich schlecht / torky (flop) : mieser Ertrag … sehr viel Platzbedarf" }, "estimated": false },
     "productivity": { "score": 2, "label": { "fr": "Peu productif" }, "why": { "fr": "2 — Peu productif · tendance « peu productif » (Chili-Pepper.de (forum), Hot-Pain.de (forum))" }, "grade": "C", "caveat": { "fr": "aucun comptage, seulement une tendance" }, "estimated": false },
     "smallContainer": { "score": 3, "label": { "fr": "Pot moyen ~" }, "why": { "fr": "3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (chinense, fruits medium)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété" }, "estimated": false },
@@ -46,9 +45,9 @@
   },
 
   "taste": {
-    "aromas": { "text": { "fr": "Fruité • sucré • fumé" }, "tags": ["fruity", "sweet", "smoky"] },
-    "sensation": { "text": { "fr": "Extrême • durable" } },
-    "uses": { "text": { "fr": "Sauces, poudre, huile" }, "tags": ["sauce", "powder", "oil"] }
+    "aromas": { "text": { "fr": "Fruité • sucré" }, "tags": ["fruity", "sweet"] },
+    "sensation": { "text": { "fr": "Extrême • très durable" } },
+    "uses": { "text": { "fr": "Sauces, poudre, flocons" }, "tags": ["sauce", "powder", "flakes"] }
   },
 
   "traits": {
@@ -56,7 +55,7 @@
     "coldTolerance": { "level": "low", "minNightC": 12, "why": { "fr": "Craint les nuits fraîches, originaire d'un climat chaud et humide" } },
     "frostTolerance": { "level": "none", "minC": 2 },
     "heatTolerance": { "level": "medium", "maxDayC": 35 },
-    "shortSeason": { "level": "low" },
+    "shortSeason": { "level": "low", "why": { "fr": "Cent à cent vingt jours après repiquage : les derniers fruits restent verts sous un été court" } },
     "maturationDays": { "range": [100, 120], "from": "transplant" },
     "rootVolume": { "level": "high" },
     "potMinL": { "value": 5 },
@@ -66,31 +65,111 @@
     "lateSeason": { "level": "medium" },
     "perennial": { "value": true }
   },
-  "estimated": ["potMinL", "potRecommendedL", "lightNeed.ppfdMin"],
+  "estimated": ["potMinL", "potRecommendedL", "lightNeed.ppfdMin", "droughtTolerance"],
 
-  "strengths": [{ "icon": "trophy", "text": { "fr": "Piquant exceptionnel" } }],
-  "weaknesses": [{ "icon": "hourglass", "text": { "fr": "Cycle long" } }],
+  "evidence": {
+    "tasteReputation": {
+      "grade": "C",
+      "signals": ["P"],
+      "independentPublishers": 1,
+      "descriptors": ["fruity", "sweet"],
+      "reputedForm": null,
+      "variants": [],
+      "estimated": false,
+      "observations": ["obs-taste-carolina-reaper-wiki"],
+      "caveat": { "fr": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation" }
+    }
+  },
+
+  "strengths": [
+    { "icon": "trophy", "text": { "fr": "Piquant exceptionnel" } },
+    { "icon": "taste", "text": { "fr": "Arômes fruités et sucrés" } },
+    { "icon": "scissors", "text": { "fr": "Accepte bien la taille" } },
+    { "icon": "leaf", "text": { "fr": "Vit plusieurs années" } }
+  ],
+  "weaknesses": [
+    { "icon": "hourglass", "text": { "fr": "Cycle long" } },
+    { "icon": "sun", "text": { "fr": "Demande beaucoup de chaleur" } },
+    { "icon": "clock", "text": { "fr": "Peu fiable en été court" } },
+    { "icon": "basket", "text": { "fr": "Peu de fruits par plant" } },
+    { "icon": "flame", "text": { "fr": "Gants obligatoires à la récolte" } }
+  ],
 
   "tips": [
     { "icon": "sun", "text": { "fr": "Démarre tôt, huit semaines avant la plantation" } },
-    { "icon": "scissors", "text": { "fr": "Pince pour rester compact" } },
     { "icon": "thermometer", "text": { "fr": "Maintiens 25 °C au sol pour une germination régulière" } },
-    { "icon": "droplet", "text": { "fr": "Arrose modérément : n'aime pas les excès d'eau" } }
+    { "icon": "scissors", "text": { "fr": "Pince pour rester compact" } },
+    { "icon": "basket", "text": { "fr": "Récolte au fur et à mesure" } },
+    { "icon": "droplet", "text": { "fr": "Sèche les surplus, ils se gardent des années" } }
   ],
 
   "identity": {
-    "origin": { "fr": "Fort Mill, Caroline du Sud" },
+    "origin": { "fr": "Caroline du Sud, USA" },
+    "originPoint": { "lat": 35.0, "lon": -80.9 },
+    "nameOrigin": { "fr": "« Reaper » : la Faucheuse, pour le choc du piquant" },
     "breeder": { "fr": "Ed Currie (PuckerButt Pepper Company)" },
-    "species": "chinense",
-    "selectedAt": { "breederId": "puckerbutt", "refCity": "Rock Hill", "zone": 2, "environment": "mixed" }
+    "breederYear": 2013,
+    "selectedAt": { "breederId": "puckerbutt", "place": { "fr": "Fort Mill, Caroline du Sud" }, "refCity": "Rock Hill", "zone": 2, "environment": "mixed" }
   },
   "closing": { "fr": "Plus qu'un piment, une légende !" },
-  "summary": { "fr": "Le piment le plus célèbre au monde pour son piquant extrême, difficile à cultiver mais spectaculaire en pot ou en pleine terre." },
+
+  "market": {
+    "stability": "unknown",
+    "proprietary": true,
+    "breeder": { "name": "PuckerButt Pepper Company", "supplierId": "puckerbutt" },
+    "suppliers": [
+      { "id": "fatalii", "role": "producer", "url": "https://fataliiseeds.net/product/carolina-reaper/", "seen": "2026-09-20" },
+      { "id": "tummelsta", "role": "producer", "url": "https://tummelstachili.com/capsicum-chinense/carolina-reaper/", "seen": "2026-09-20" },
+      { "id": "seaspring", "role": "producer", "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/superhot-chilli-seeds/carolina-reaper/", "seen": "2026-09-20" },
+      { "id": "southdevon", "role": "producer", "url": "https://southdevonchillifarm.co.uk/products/carolina-reaper", "seen": "2026-09-20" },
+      { "id": "reddragon", "role": "producer", "url": "https://www.reddragonseeds.co.uk/shop/carolina-reaper-seeds/", "seen": "2026-09-20" },
+      { "id": "victoriana", "role": "producer", "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Carolina-Reaper/", "seen": "2026-09-20" },
+      { "id": "coqhot", "role": "producer", "url": "https://www.coqhot.com/shop/carolina-reaper-rouge/", "seen": "2026-09-20" },
+      { "id": "passionpiment", "role": "producer", "url": "https://www.passionpiment.com/product-page/carolina-reaper-hp22b", "seen": "2026-09-20" },
+      { "id": "inferno", "role": "producer", "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-carolina-reaper", "seen": "2026-09-20" },
+      { "id": "chilibaron", "role": "producer", "url": "https://chilibaron.ch/produkt/carolina-reaper-red-chilisamen/", "seen": "2026-09-20" },
+      { "id": "peperhof", "role": "producer", "url": "https://peperhof.be/product/zaden-carolina-reaper/", "seen": "2026-09-20" },
+      { "id": "chililovers", "role": "producer", "url": "https://chililovers.nu/produkt/carolina-reaper-6/", "seen": "2026-09-20" },
+      { "id": "svenskafron", "role": "producer", "url": "https://xn--svenskafrn-mcb.se/produkt/carolina-reaper/", "seen": "2026-09-20" },
+      { "id": "gorol", "role": "producer", "url": "https://www.gorolchilli.cz/eshop/carolina-reaper-hp22b-iso", "seen": "2026-09-20" },
+      { "id": "pali2razy", "role": "producer", "url": "https://pali2razy.pl/carolina-reaper/", "seen": "2026-09-20" },
+      { "id": "bjarnes", "role": "reseller", "url": "https://www.barney.dk/products/carolina-reaper-c-chinense-2", "seen": "2026-09-20" }
+    ],
+    "tier": "common"
+  },
+
+  "forms": [
+    { "name": "Carolina Reaper Chocolate", "color": "chocolate", "suppliers": ["fatalii", "tummelsta", "chilibaron", "chililovers", "svenskafron", "reddragon", "bjarnes", "passionpiment"] },
+    { "name": "Carolina Reaper Mustard", "color": "yellow", "suppliers": ["fatalii", "reddragon"] },
+    { "name": "Carolina Reaper White", "color": "white", "suppliers": ["reddragon", "gorol"] },
+    { "name": "Carolina Reaper Peach", "color": "peach", "suppliers": ["southdevon", "reddragon"] },
+    { "name": "Carolina Reaper Yellow", "color": "yellow", "suppliers": ["tummelsta", "peperhof", "svenskafron", "reddragon", "coqhot", "bjarnes", "passionpiment", "pepperworld"] }
+  ],
+
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [1400000, 2200000],
+      "basis": "measured",
+      "vendorRanges": [{ "supplierId": "southdevon", "range": [1800000, 2200000] }]
+    },
+    "bellPepper": false,
+    "burn": { "onset": "slow", "duration": "long" },
+    "reproduction": {
+      "selfFertile": { "value": true, "note": { "fr": "Se pollinise seule" } },
+      "allogamyPossible": { "value": true, "note": { "fr": "Peut se croiser avec un autre piment proche" } },
+      "selfIncompatible": { "value": false }
+    }
+  },
 
   "sources": [
-    { "title": "Carolina Reaper (Wikipédia, anglais)", "url": "https://en.wikipedia.org/wiki/Carolina_Reaper", "supports": ["scores.heat", "scores.taste"] },
+    { "title": "Carolina Reaper (Wikipédia, anglais)", "url": "https://en.wikipedia.org/wiki/Carolina_Reaper", "supports": ["identity", "chili.scovilleShu", "scores.heat", "scores.taste"] },
+    { "title": "Pepper X dethrones Carolina Reaper as world's hottest chilli pepper (Guinness World Records)", "url": "https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706", "supports": ["highlights", "chili.scovilleShu"] },
+    { "title": "HP22B (udvalgt) — C. chinense (Bjarne's frø og planter)", "url": "https://www.barney.dk/products/hp22b-udvalgt-c-chinense", "supports": ["aliases"] },
     { "title": "File:Carolina_Reaper_pepper_pods.jpg (Wikimedia Commons)", "url": "https://commons.wikimedia.org/wiki/File:Carolina_Reaper_pepper_pods.jpg", "supports": ["images"] },
     { "title": "2018: Welche Sorten waren top und welche ein Flop? (Chili-Pepper.de)", "url": "https://chili-pepper.de/threads/2018-welche-sorten-waren-top-und-welche-ein-flop.783/", "supports": ["scores.productivity"] },
-    { "title": "Entdeckung des Jahres / Flop des Jahres 2019 (Hot-Pain.de)", "url": "https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/", "supports": ["scores.ease", "scores.productivity"] }
+    { "title": "Entdeckung des Jahres / Flop des Jahres 2019 (Hot-Pain.de)", "url": "https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/", "supports": ["scores.ease", "scores.productivity"] },
+    { "title": "Carolina Reaper (Fatalii Seeds)", "url": "https://fataliiseeds.net/product/carolina-reaper/", "supports": ["market.suppliers"] },
+    { "title": "Carolina Reaper Chilli Seeds (South Devon Chilli Farm)", "url": "https://southdevonchillifarm.co.uk/products/carolina-reaper", "supports": ["market.suppliers", "chili.scovilleShu"] }
   ]
 }

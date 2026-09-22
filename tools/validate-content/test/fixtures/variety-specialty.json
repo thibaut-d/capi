@@ -1,0 +1,60 @@
+{
+  "id": "fixture-specialite",
+  "crop": "chili",
+  "kind": "variety",
+  "name": { "fr": "Fixture Spécialité" },
+  "subtitle": { "fr": "Une fiche d'essai, deux semenciers" },
+  "images": {
+    "hero": "carolina-reaper/hero.webp",
+    "plant": "carolina-reaper/plant.webp",
+    "fruit": "carolina-reaper/fruit.webp",
+    "fruitCut": "carolina-reaper/fruit-cut.webp",
+    "flower": "carolina-reaper/flower.webp"
+  },
+  "highlights": [{ "icon": "trophy", "text": { "fr": "Fiche d'essai" } }],
+  "aliases": ["Essai"],
+  "related": [],
+  "plant": {
+    "heightCm": { "range": [40, 60] },
+    "habit": { "text": { "fr": "Compact" }, "tag": "compact" }
+  },
+  "fruit": {
+    "color": { "text": { "fr": "Rouge" }, "tags": ["red"], "sequence": ["green", "red"] },
+    "sizeCm": { "text": { "fr": "2 cm" }, "range": [2, 2] },
+    "shape": { "text": { "fr": "Rond" }, "tags": ["round"] }
+  },
+  "taste": {
+    "aromas": { "text": { "fr": "Fruité" }, "tags": ["fruity"] },
+    "sensation": { "text": { "fr": "Vif" } },
+    "uses": { "text": { "fr": "Frais" }, "tags": ["fresh"] }
+  },
+  "traits": {
+    "lightNeed": { "level": "high" },
+    "coldTolerance": { "level": "low" },
+    "heatTolerance": { "level": "medium" },
+    "shortSeason": { "level": "medium" },
+    "maturationDays": { "range": [80, 90], "from": "transplant" },
+    "rootVolume": { "level": "medium" },
+    "pruningTolerance": { "level": "medium" },
+    "perennial": { "value": false }
+  },
+  "strengths": [
+    { "icon": "leaf", "text": { "fr": "Compacte" } },
+    { "icon": "clock", "text": { "fr": "Rapide" } },
+    { "icon": "basket", "text": { "fr": "Régulière" } }
+  ],
+  "weaknesses": [],
+  "identity": { "origin": { "fr": "Nulle part" } },
+  "market": {
+    "stability": "unknown",
+    "proprietary": false,
+    "suppliers": [
+      { "id": "fatalii", "role": "producer", "url": "https://example.org/a", "seen": "2026-09-20" },
+      { "id": "tummelsta", "role": "producer", "url": "https://example.org/b", "seen": "2026-09-20" }
+    ],
+    "tier": "specialty"
+  },
+  "forms": [],
+  "chili": { "species": "annuum", "bellPepper": false },
+  "sources": [{ "title": "Fixture", "url": "https://example.org/", "supports": ["identity"] }]
+}

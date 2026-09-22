@@ -1,0 +1,3337 @@
+{
+  "axis": "TASTE_REPUTATION",
+  "generatedFrom": "docs/content/taste-reputation-evidence.json",
+  "generatedOn": "2026-09-20",
+  "generator": "scripts/build-taste-scores.mjs",
+  "rule": "scores.taste = ce fichier ; ne jamais éditer à la main",
+  "scores": [
+    {
+      "estimated": false,
+      "cultivarId": "7-pot-bubblegum",
+      "grade": "C",
+      "score": 1,
+      "label": "Pour le piquant",
+      "signals": [],
+      "why": "1 — Pour le piquant · avis négatif seulement (Chili-Pepper.de (forum))",
+      "caveat": "un seul avis indépendant, négatif (Chili-Pepper.de (forum))",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 0,
+      "independentPublishers": 0,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-7-pot-bubblegum-cpde2019"
+      ],
+      "missing": [
+        "signal O ou S",
+        "descripteurs aromatiques"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "7-pot-yellow",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E"
+      ],
+      "why": "3 — Bon · site spécialisé (PepperScale)",
+      "caveat": "une seule source indépendante (PepperScale) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "nutty",
+        "tropical"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-7-pot-yellow-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-amarillo",
+      "grade": "A",
+      "score": 5,
+      "label": "Exceptionnel",
+      "signals": [
+        "S",
+        "P",
+        "E",
+        "V"
+      ],
+      "why": "5 — Exceptionnel · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale, Pepper Geek) · semencier (Fatalii Seeds)",
+      "caveat": null,
+      "descriptors": [
+        "sweet",
+        "fruity",
+        "vegetal",
+        "tropical",
+        "smoky",
+        "raisin"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 4,
+      "vaguePublishers": 0,
+      "independentPublishers": 4,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-amarillo-inia",
+        "obs-taste-aji-amarillo-wiki",
+        "obs-taste-aji-amarillo-fatalii",
+        "obs-taste-aji-amarillo-pepperscale",
+        "obs-taste-aji-amarillo-peppergeek",
+        "obs-taste-aji-amarillo-hotpain-auswahl",
+        "obs-taste-aji-amarillo-inia-escabeche"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-ayuyo",
+      "grade": "E",
+      "score": null,
+      "label": null,
+      "signals": [],
+      "why": "non noté",
+      "caveat": "1 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté",
+      "descriptors": [
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 0,
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-ayuyo-inia"
+      ],
+      "missing": [
+        "signal O ou S"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-cachucha",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "G"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "smoky"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-cachucha-wiki",
+        "obs-taste-aji-cachucha-hp2019"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-charapita",
+      "grade": "A",
+      "score": 5,
+      "label": "Exceptionnel",
+      "signals": [
+        "S",
+        "P",
+        "E",
+        "G"
+      ],
+      "why": "5 — Exceptionnel · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Ciencia Amazónica (Iquitos), Universidad Científica del Perú) · site spécialisé (Pepper Geek) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": null,
+      "descriptors": [
+        "apple",
+        "fruity",
+        "vegetal",
+        "citrus",
+        "floral"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 3,
+      "independentPublishers": 5,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-charapita-inia",
+        "obs-taste-aji-charapita-ark",
+        "obs-taste-aji-charapita-iglesias",
+        "obs-taste-aji-charapita-peppergeek",
+        "obs-taste-aji-charapita-peppergeek-list",
+        "obs-taste-aji-charapita-hotpain-2020"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-cristal",
+      "grade": "C",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "G"
+      ],
+      "why": "2 — Correct · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-aji-cristal-hotpain-2020",
+        "obs-taste-aji-cristal-hotpain-auswahl-pos",
+        "obs-taste-aji-cristal-hotpain-auswahl-neg"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-delight",
+      "grade": "C",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "G"
+      ],
+      "why": "2 — Correct · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
+      "descriptors": [
+        "sweet",
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-aji-delight-hotpain-pos",
+        "obs-taste-aji-delight-hotpain-neg"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-dulce",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "smoky"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-dulce-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-fantasy-stripey",
+      "grade": "C",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "G"
+      ],
+      "why": "2 — Correct · cultivateur (Chili-Pepper.de (forum))",
+      "caveat": "une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; profil différent selon la forme (forme crème / blanche / forme blanche)",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [
+        "forme crème / blanche",
+        "forme blanche"
+      ],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-aji-fantasy-cpde2019",
+        "obs-taste-aji-fantasy-hotpain-2020",
+        "obs-taste-aji-fantasy-hotpain-auswahl"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-finlandia",
+      "grade": "C",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "G"
+      ],
+      "why": "2 — Correct · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
+      "descriptors": [
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-aji-finlandia-hotpain",
+        "obs-taste-aji-finlandia-hotpain-2014"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-golden",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-golden-hotpain"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-jobito",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Chili-Pepper.de (forum))",
+      "caveat": "une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-jobito-chilipepperde"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-largo",
+      "grade": "E",
+      "score": null,
+      "label": null,
+      "signals": [],
+      "why": "non noté",
+      "caveat": "1 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté",
+      "descriptors": [
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 0,
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-largo-inia"
+      ],
+      "missing": [
+        "signal O ou S"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-limo",
+      "grade": "A",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "S",
+        "P",
+        "V"
+      ],
+      "why": "4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · semencier (Fatalii Seeds)",
+      "caveat": "profil différent selon la forme (toutes couleurs / rouge (accession 20-ICA) / jaune)",
+      "descriptors": [
+        "citrus",
+        "vegetal",
+        "herbal",
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [
+        "toutes couleurs",
+        "rouge (accession 20-ICA)",
+        "jaune"
+      ],
+      "precisePublishers": 2,
+      "vaguePublishers": 0,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-limo-eswiki",
+        "obs-taste-aji-limo-inia",
+        "obs-taste-aji-limo-fatalii"
+      ],
+      "missing": [
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-mango",
+      "grade": "C",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "G",
+        "V"
+      ],
+      "why": "2 — Correct · cultivateur (Chili-Pepper.de (forum)) · semencier (Fatalii Seeds)",
+      "caveat": "une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; profil différent selon la forme (forme pêche, courte / forme longue, plus piquante)",
+      "descriptors": [
+        "sweet",
+        "fruity",
+        "tropical",
+        "citrus"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [
+        "forme pêche, courte",
+        "forme longue, plus piquante"
+      ],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-aji-mango-hotpain-bluesman",
+        "obs-taste-aji-mango-hotpain-sue",
+        "obs-taste-aji-mango-chilipepperde",
+        "obs-taste-aji-mango-fatalii"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-minas-gerais",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-minas-gerais-hotpain-2014"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-norteno",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "apple"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-norteno-hotpain"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-omnicolor",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-omnicolor-hp2025"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-panca",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "G"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-panca-wiki",
+        "obs-taste-aji-panca-inia",
+        "obs-taste-aji-panca-hp2025"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-pineapple",
+      "grade": "B",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E",
+        "G"
+      ],
+      "why": "3 — Bon · site spécialisé (Pepper Geek) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "floral"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-pineapple-peppergeek",
+        "obs-taste-aji-pineapple-hotpain-top10"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-rico-f1",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (All-America Selections (jury d'essais indépendants))",
+      "caveat": "une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aji-rico-aas"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aleppo-halaby",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "V"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia, Slow Food Foundation (Ark of Taste)) · semencier (Truelove Seeds)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé séché, pas cru",
+      "descriptors": [
+        "fruity",
+        "cumin",
+        "tomato"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": "dried",
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 0,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-aleppo-wiki",
+        "obs-taste-aleppo-ark",
+        "obs-taste-aleppo-truelove"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "anaheim",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru",
+      "descriptors": [
+        "sweet",
+        "smoky"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": "cooked",
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-anaheim-wiki",
+        "obs-taste-anaheim-hp2019"
+      ],
+      "missing": [
+        "signal O ou S",
+        "3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "apache-f1",
+      "grade": "D",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "V"
+      ],
+      "why": "2 — Correct · semencier (Growseed)",
+      "caveat": "seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 0,
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-apache-rhs",
+        "obs-taste-apache-growseed"
+      ],
+      "missing": [
+        "signal O ou S",
+        "3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "bahamian-goat",
+      "grade": "B",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E",
+        "G"
+      ],
+      "why": "3 — Bon · site spécialisé (Pepper Geek) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "citrus",
+        "floral"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-bahamian-goat-peppergeek",
+        "obs-taste-bahamian-goat-hotpain-top10"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "beaver-dam",
+      "grade": "B",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P",
+        "G"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia, Slow Food Foundation (Ark of Taste)) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 3,
+      "independentPublishers": 3,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-beaver-dam-wiki",
+        "obs-taste-beaver-dam-hotpain-top10",
+        "obs-taste-beaver-dam-ark"
+      ],
+      "missing": [
+        "signal O ou S",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "bhut-jolokia",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "E"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "fruity",
+        "smoky"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-bhut-jolokia-wiki",
+        "obs-taste-bhut-jolokia-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "biquinho-yellow",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Embrapa Hortaliças)",
+      "caveat": "une seule source indépendante (Embrapa Hortaliças) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-biquinho-embrapa",
+        "obs-taste-biquinho-santos"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "bishops-crown",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G",
+        "V"
+      ],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum)) · semencier (Fatalii Seeds)",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "apple",
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-bishops-crown-wiki",
+        "obs-taste-bishops-crown-fatalii",
+        "obs-taste-bishops-crown-hotpain-top10",
+        "obs-taste-bishops-crown-hotpain",
+        "obs-taste-bishops-crown-hotpain-liga",
+        "obs-taste-bishops-crown-hp2019"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "black-pearl",
+      "grade": "C",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "E"
+      ],
+      "why": "2 — Correct · site spécialisé (PepperScale)",
+      "caveat": "une seule source indépendante (PepperScale) ; pas de panel ni d'appellation ; avis négatif : Illinois Country Living (L. A. Jackson, 2014)",
+      "descriptors": [
+        "sweet",
+        "citrus"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-black-pearl-pepperscale",
+        "obs-taste-black-pearl-wiki",
+        "obs-taste-black-pearl-icl"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "bulgarian-carrot",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Chili-Pepper.de (forum))",
+      "caveat": "une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-bulgarian-carrot-cpde2019"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "canoncito-new-mexico",
+      "grade": "E",
+      "score": null,
+      "label": null,
+      "signals": [],
+      "why": "non noté",
+      "caveat": "1 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 0,
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-canoncito-ark"
+      ],
+      "missing": [
+        "signal O ou S",
+        "descripteurs aromatiques"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "carolina-reaper",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-carolina-reaper-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "cascabel",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru",
+      "descriptors": [
+        "nutty",
+        "smoky"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": "dried",
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-cascabel-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "cayenne",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Chili-Pepper.de (forum))",
+      "caveat": "une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-cayenne-wiki",
+        "obs-taste-cayenne-pepperscale",
+        "obs-taste-cayenne-cpde2018"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "cayennetta-f1",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (All-America Selections (jury d'essais indépendants))",
+      "caveat": "une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-cayennetta-aas"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "cherry-bomb",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E"
+      ],
+      "why": "3 — Bon · site spécialisé (PepperScale)",
+      "caveat": "une seule source indépendante (PepperScale) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-cherry-bomb-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "chilaca",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": "dried",
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-chilaca-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "chilhuacle-negro",
+      "grade": "B",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia, Slow Food Foundation (Ark of Taste))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé séché, pas cru",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": "dried",
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 2,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-chilhuacle-wiki",
+        "obs-taste-chilhuacle-ark"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "chiltepin",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia, Slow Food Foundation (Ark of Taste))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "smoky"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-chiltepin-wiki",
+        "obs-taste-chiltepin-ark"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "corno-di-toro",
+      "grade": "C",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "G",
+        "V"
+      ],
+      "why": "2 — Correct · cultivateur (Hot-Pain.de (forum)) · semencier (Association Kokopelli)",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
+      "descriptors": [
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-corno-di-toro-kokopelli",
+        "obs-taste-corno-di-toro-hotpain-top10",
+        "obs-taste-corno-di-toro-hotpain-pos",
+        "obs-taste-corno-di-toro-hotpain-neg"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "criolla-sella",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-criolla-sella-hotpain-top10"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "cumari-do-para",
+      "grade": "D",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "V"
+      ],
+      "why": "2 — Correct · semencier (Fatalii Seeds)",
+      "caveat": "seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 0,
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-cumari-fatalii",
+        "obs-taste-cumari-ark"
+      ],
+      "missing": [
+        "signal O ou S",
+        "3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "datil",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "E"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Wikipédia) · site spécialisé (PepperScale)",
+      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "fruity",
+        "tropical"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-datil-ark",
+        "obs-taste-datil-wiki",
+        "obs-taste-datil-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "un signal O ou S pour 5"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "dedo-de-mocha",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-dedo-de-moca-hp2019"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "diavolicchio-calabrese",
+      "grade": "B",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E"
+      ],
+      "why": "3 — Bon · site spécialisé (Chili Pepper Madness, My Chilli Garden)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "smoky"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 0,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-diavolicchio-cpm",
+        "obs-taste-diavolicchio-mcg"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "dorset-naga",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E"
+      ],
+      "why": "3 — Bon · site spécialisé (PepperScale)",
+      "caveat": "une seule source indépendante (PepperScale) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "floral",
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-dorset-naga-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "espelette-gorria",
+      "grade": "A",
+      "score": 5,
+      "label": "Exceptionnel",
+      "signals": [
+        "O",
+        "P",
+        "G"
+      ],
+      "why": "5 — Exceptionnel · cahier des charges officiel (EUR-Lex (document unique AOP)) · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "avis négatif : Hot-Pain.de (forum)",
+      "descriptors": [
+        "fruity",
+        "smoky",
+        "hay",
+        "sweet",
+        "berry"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 3,
+      "vaguePublishers": 1,
+      "independentPublishers": 4,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-espelette-eurlex",
+        "obs-taste-espelette-ark",
+        "obs-taste-espelette-wiki",
+        "obs-taste-espelette-hotpain-top10",
+        "obs-taste-espelette-hp2019-neg"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": false,
+      "cultivarId": "fatalii",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "E",
+        "G"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "citrus",
+        "sweet",
+        "earthy"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-fatalii-wiki",
+        "obs-taste-fatalii-pepperscale",
+        "obs-taste-fatalii-hotpain-top10",
+        "obs-taste-fatalii-hp2019"
+      ],
+      "missing": [
+        "signal O ou S",
+        "un signal O ou S pour 5"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "fish-pepper",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste))",
+      "caveat": "une seule source indépendante (Slow Food Foundation (Ark of Taste)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-fish-pepper-ark"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "friggitello",
+      "grade": "E",
+      "score": null,
+      "label": null,
+      "signals": [],
+      "why": "non noté",
+      "caveat": "2 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté",
+      "descriptors": [
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 0,
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-friggitello-wiki",
+        "obs-taste-friggitello-hotpain"
+      ],
+      "missing": [
+        "signal O ou S"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "gernika",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Interempresas (Víctor Comas, 2012))",
+      "caveat": "une seule source indépendante (Interempresas (Víctor Comas, 2012)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-gernika-interempresas"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "guajillo",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru",
+      "descriptors": [
+        "sweet",
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": "dried",
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-guajillo-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "guindilla-de-ibarra",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": "cooked",
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-guindilla-ibarra-eswiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "habanada",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "E",
+        "G"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (Pepper Geek) · cultivateur (Chili-Pepper.de (forum))",
+      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "floral",
+        "fruity",
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-habanada-wiki",
+        "obs-taste-habanada-peppergeek",
+        "obs-taste-habanada-cpde2019"
+      ],
+      "missing": [
+        "signal O ou S",
+        "un signal O ou S pour 5"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "habanero-chocolate",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E",
+        "V"
+      ],
+      "why": "3 — Bon · site spécialisé (PepperScale) · semencier (Fatalii Seeds)",
+      "caveat": "une seule source indépendante (PepperScale) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "sweet",
+        "earthy",
+        "smoky"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-habanero-chocolate-pepperscale",
+        "obs-taste-habanero-chocolate-fatalii"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "habanero-mellow",
+      "grade": "D",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "V"
+      ],
+      "why": "2 — Correct · semencier (Fatalii Seeds)",
+      "caveat": "seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 0,
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-habanero-mellow-fatalii"
+      ],
+      "missing": [
+        "signal O ou S",
+        "3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "habanero-orange",
+      "grade": "A",
+      "score": 5,
+      "label": "Exceptionnel",
+      "signals": [
+        "O",
+        "P",
+        "E",
+        "G",
+        "V"
+      ],
+      "why": "5 — Exceptionnel · cahier des charges officiel (DOF / IMPI (declaración DO)) · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale, Pepper Geek) · cultivateur (Hot-Pain.de (forum)) · semencier (Fatalii Seeds, Seed Savers Exchange)",
+      "caveat": null,
+      "descriptors": [
+        "floral",
+        "fruity",
+        "citrus",
+        "tropical",
+        "sweet",
+        "smoky"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 5,
+      "vaguePublishers": 0,
+      "independentPublishers": 5,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-habanero-orange-dof",
+        "obs-taste-habanero-orange-wiki",
+        "obs-taste-habanero-orange-fatalii",
+        "obs-taste-habanero-orange-seedsavers",
+        "obs-taste-habanero-orange-pepperscale",
+        "obs-taste-habanero-orange-peppergeek",
+        "obs-taste-habanero-orange-hotpain-2020",
+        "obs-taste-habanero-orange-hp2019"
+      ],
+      "missing": []
+    },
+    {
+      "estimated": false,
+      "cultivarId": "hungarian-hot-wax",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E"
+      ],
+      "why": "3 — Bon · site spécialisé (PepperScale)",
+      "caveat": "une seule source indépendante (PepperScale) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "vegetal",
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-hungarian-wax-wiki",
+        "obs-taste-hungarian-wax-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "jalapeno",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "E",
+        "G"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "vegetal",
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 2,
+      "independentPublishers": 3,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-jalapeno-wiki",
+        "obs-taste-jalapeno-pepperscale",
+        "obs-taste-jalapeno-hotpain-top10",
+        "obs-taste-jalapeno-hp2019"
+      ],
+      "missing": [
+        "signal O ou S",
+        "un signal O ou S pour 5"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "jalapeno-pot-a-peno",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (All-America Selections (jury d'essais indépendants))",
+      "caveat": "une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-pot-a-peno-aas"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "jimmy-nardello",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "E",
+        "G"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Wikipédia) · site spécialisé (PepperScale, Pepper Geek) · cultivateur (Chili-Pepper.de (forum))",
+      "caveat": "5 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "fruity",
+        "smoky"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 3,
+      "vaguePublishers": 2,
+      "independentPublishers": 5,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-jimmy-nardello-ark",
+        "obs-taste-jimmy-nardello-pepperscale",
+        "obs-taste-jimmy-nardello-wiki",
+        "obs-taste-jimmy-nardello-peppergeek",
+        "obs-taste-jimmy-nardello-cpde2019"
+      ],
+      "missing": [
+        "signal O ou S",
+        "un signal O ou S pour 5"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "kashmiri",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "G"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé séché, pas cru",
+      "descriptors": [
+        "smoky"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": "dried",
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-kashmiri-wiki",
+        "obs-taste-kashmiri-hp2019"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "lemon-drop-aji-limon",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "E",
+        "G",
+        "V"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale) · cultivateur (Chili-Pepper.de (forum), Hot-Pain.de (forum)) · semencier (Fatalii Seeds)",
+      "caveat": "4 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
+      "descriptors": [
+        "citrus",
+        "sweet",
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 3,
+      "vaguePublishers": 1,
+      "independentPublishers": 4,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-lemon-drop-wiki",
+        "obs-taste-lemon-drop-fatalii",
+        "obs-taste-lemon-drop-pepperscale",
+        "obs-taste-lemon-drop-cpde2019",
+        "obs-taste-lemon-drop-hotpain-top10",
+        "obs-taste-lemon-drop-hotpain-auswahl",
+        "obs-taste-lemon-drop-cpde2018",
+        "obs-taste-lemon-drop-hp2019-neg"
+      ],
+      "missing": [
+        "signal O ou S",
+        "un signal O ou S pour 5"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "lesya",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E"
+      ],
+      "why": "3 — Bon · site spécialisé (Pepper Geek)",
+      "caveat": "une seule source indépendante (Pepper Geek) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-lesya-peppergeek"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "madame-jeanette",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "tropical"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-madame-jeanette-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "malagueta",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": "cooked",
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-malagueta-wiki",
+        "obs-taste-malagueta-ark"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "marconi",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "E"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (All-America Selections (jury d'essais indépendants)) · site spécialisé (Pepper Geek)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 0,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-marconi-peppergeek",
+        "obs-taste-marconi-aas"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "mulato",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Chili-Pepper.de (forum))",
+      "caveat": "une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "chocolate"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-mulato-cpde2019"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "naga-morich",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "smoky"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-naga-morich-wiki",
+        "obs-taste-naga-morich-hotpain",
+        "obs-taste-naga-morich-hotpain-2020"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "numex-twilight",
+      "grade": "C",
+      "score": 1,
+      "label": "Pour le piquant",
+      "signals": [],
+      "why": "1 — Pour le piquant · avis négatif seulement (Spicy Exchange)",
+      "caveat": "un seul avis indépendant, négatif (Spicy Exchange)",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 0,
+      "independentPublishers": 0,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-numex-twilight-spicyexchange",
+        "obs-taste-numex-twilight-texassuperstar"
+      ],
+      "missing": [
+        "signal O ou S",
+        "descripteurs aromatiques"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "peperone-di-senise",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru",
+      "descriptors": [
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": "dried",
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-senise-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "peppadew",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "E"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé cuisiné, pas cru",
+      "descriptors": [
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": "cooked",
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 0,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-peppadew-wiki",
+        "obs-taste-peppadew-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "pimiento-de-padron",
+      "grade": "A",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "O",
+        "G"
+      ],
+      "why": "4 — Très bon · cahier des charges officiel (EUR-Lex (document unique AOP)) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": null,
+      "descriptors": [
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-padron-eurlex",
+        "obs-taste-padron-hotpain-top10",
+        "obs-taste-padron-hotpain-2020"
+      ],
+      "missing": [
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "piquillo-de-lodosa",
+      "grade": "A",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "O",
+        "P",
+        "V"
+      ],
+      "why": "4 — Très bon · cahier des charges officiel (BOE (documento único DOP)) · patrimoine ou cuisine de référence (Wikipédia) · semencier (Tradewinds Fruit)",
+      "caveat": "réputé cuisiné, pas cru",
+      "descriptors": [
+        "sweet",
+        "smoky"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": "cooked",
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 0,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-piquillo-boe",
+        "obs-taste-piquillo-wiki",
+        "obs-taste-piquillo-tradewinds"
+      ],
+      "missing": [
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "piri-piri",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": "cooked",
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-piri-piri-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "poblano-ancho",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "E",
+        "V"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale, Pepper Geek) · semencier (Seed Savers Exchange)",
+      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé cuisiné, pas cru",
+      "descriptors": [
+        "earthy",
+        "sweet",
+        "smoky"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": "cooked",
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 1,
+      "independentPublishers": 3,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-poblano-wiki",
+        "obs-taste-poblano-seedsavers",
+        "obs-taste-poblano-cpi",
+        "obs-taste-poblano-pepperscale",
+        "obs-taste-poblano-peppergeek"
+      ],
+      "missing": [
+        "signal O ou S",
+        "un signal O ou S pour 5"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "prairie-fire",
+      "grade": "E",
+      "score": null,
+      "label": null,
+      "signals": [],
+      "why": "non noté",
+      "caveat": "2 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 0,
+      "independentPublishers": 0,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-prairie-fire-realseeds",
+        "obs-taste-prairie-fire-hotpain"
+      ],
+      "missing": [
+        "signal O ou S",
+        "descripteurs aromatiques"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "quickfire",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (All-America Selections (jury d'essais indépendants))",
+      "caveat": "une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-quickfire-aas"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "rocoto-canario",
+      "grade": "B",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P",
+        "G"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
+      "descriptors": [
+        "cucumber",
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-rocoto-wiki",
+        "obs-taste-rocoto-inia",
+        "obs-taste-rocoto-canario-hotpain-2014",
+        "obs-taste-rocoto-canario-hp2019-neg"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-cap-1492",
+      "grade": "B",
+      "score": 3,
+      "label": "Estimé — Bon",
+      "signals": [
+        "P",
+        "G"
+      ],
+      "why": "estimé d'après rocoto-canario : 3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "descriptors": [
+        "cucumber",
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-canario"
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-de-seda",
+      "grade": "B",
+      "score": 3,
+      "label": "Estimé — Bon",
+      "signals": [
+        "P",
+        "G"
+      ],
+      "why": "estimé d'après rocoto-canario : 3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "descriptors": [
+        "cucumber",
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-canario"
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-m2",
+      "grade": "B",
+      "score": 3,
+      "label": "Estimé — Bon",
+      "signals": [
+        "P",
+        "G"
+      ],
+      "why": "estimé d'après rocoto-canario : 3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "descriptors": [
+        "cucumber",
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-canario"
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-manzano",
+      "grade": "B",
+      "score": 3,
+      "label": "Estimé — Bon",
+      "signals": [
+        "P",
+        "G"
+      ],
+      "why": "estimé d'après rocoto-canario : 3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "descriptors": [
+        "cucumber",
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-canario"
+    },
+    {
+      "estimated": false,
+      "cultivarId": "rocoto-mini-red",
+      "grade": "C",
+      "score": 1,
+      "label": "Pour le piquant",
+      "signals": [],
+      "why": "1 — Pour le piquant · avis négatif seulement (Chili-Pepper.de (forum))",
+      "caveat": "un seul avis indépendant, négatif (Chili-Pepper.de (forum))",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 0,
+      "independentPublishers": 0,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-rocoto-mini-red-cpde2018-neg"
+      ],
+      "missing": [
+        "signal O ou S",
+        "descripteurs aromatiques"
+      ]
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-montufar",
+      "grade": "B",
+      "score": 3,
+      "label": "Estimé — Bon",
+      "signals": [
+        "P",
+        "G"
+      ],
+      "why": "estimé d'après rocoto-canario : 3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "descriptors": [
+        "cucumber",
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-canario"
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-orange-cap-867",
+      "grade": "B",
+      "score": 3,
+      "label": "Estimé — Bon",
+      "signals": [
+        "P",
+        "G"
+      ],
+      "why": "estimé d'après rocoto-canario : 3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "descriptors": [
+        "cucumber",
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-canario"
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-peru",
+      "grade": "B",
+      "score": 3,
+      "label": "Estimé — Bon",
+      "signals": [
+        "P",
+        "G"
+      ],
+      "why": "estimé d'après rocoto-canario : 3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "descriptors": [
+        "cucumber",
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-canario"
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-san-isidro",
+      "grade": "B",
+      "score": 3,
+      "label": "Estimé — Bon",
+      "signals": [
+        "P",
+        "G"
+      ],
+      "why": "estimé d'après rocoto-canario : 3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "descriptors": [
+        "cucumber",
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-canario"
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-turbo-pube",
+      "grade": "B",
+      "score": 3,
+      "label": "Estimé — Bon",
+      "signals": [
+        "P",
+        "G"
+      ],
+      "why": "estimé d'après rocoto-canario : 3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "descriptors": [
+        "cucumber",
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-canario"
+    },
+    {
+      "estimated": true,
+      "cultivarId": "rocoto-vasco-strain",
+      "grade": "B",
+      "score": 3,
+      "label": "Estimé — Bon",
+      "signals": [
+        "P",
+        "G"
+      ],
+      "why": "estimé d'après rocoto-canario : 3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; aucune source propre à cette fiche, score hérité de rocoto-canario",
+      "descriptors": [
+        "cucumber",
+        "sweet",
+        "vegetal"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 1,
+      "observations": [],
+      "missing": [
+        "une observation propre à cette fiche"
+      ],
+      "estimatedFrom": "rocoto-canario"
+    },
+    {
+      "estimated": false,
+      "cultivarId": "santa-fe-grande",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-santa-fe-grande-hp2019"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "scotch-bonnet",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "E",
+        "G",
+        "V"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale, Pepper Geek) · cultivateur (Hot-Pain.de (forum)) · semencier (Fatalii Seeds)",
+      "caveat": "4 sources indépendantes concordantes, pas de panel ni d'appellation ; profil différent selon la forme (type (jaune-orange à rouge) / Safi (rouge) / jaune)",
+      "descriptors": [
+        "sweet",
+        "fruity",
+        "citrus",
+        "smoky",
+        "tropical",
+        "tomato",
+        "apple",
+        "berry"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [
+        "type (jaune-orange à rouge)",
+        "Safi (rouge)",
+        "jaune"
+      ],
+      "precisePublishers": 3,
+      "vaguePublishers": 1,
+      "independentPublishers": 4,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-scotch-bonnet-wiki",
+        "obs-taste-scotch-bonnet-fatalii",
+        "obs-taste-scotch-bonnet-moa",
+        "obs-taste-scotch-bonnet-pepperscale",
+        "obs-taste-scotch-bonnet-peppergeek",
+        "obs-taste-scotch-bonnet-hp2019"
+      ],
+      "missing": [
+        "signal O ou S",
+        "un signal O ou S pour 5"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "serrano",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-serrano-wiki",
+        "obs-taste-serrano-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "shishito",
+      "grade": "B",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E"
+      ],
+      "why": "3 — Bon · site spécialisé (PepperScale, Pepper Geek)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "smoky",
+        "vegetal",
+        "citrus"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-shishito-wiki",
+        "obs-taste-shishito-pepperscale",
+        "obs-taste-shishito-peppergeek"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "starfish",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "apple"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-starfish-hotpain-liga"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "sugar-rush-peach",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "E",
+        "G",
+        "V"
+      ],
+      "why": "4 — Très bon · site spécialisé (Pepper Geek) · cultivateur (Hot-Pain.de (forum), Chili-Pepper.de (forum)) · semencier (Fatalii Seeds)",
+      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "fruity",
+        "vegetal",
+        "tropical"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 3,
+      "vaguePublishers": 0,
+      "independentPublishers": 3,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-sugar-rush-peach-peppergeek",
+        "obs-taste-sugar-rush-peach-fatalii",
+        "obs-taste-sugar-rush-peach-peppergeek-list",
+        "obs-taste-sugar-rush-peach-hotpain",
+        "obs-taste-sugar-rush-peach-chilipepperde",
+        "obs-taste-sugar-rush-peach-hotpain-auswahl"
+      ],
+      "missing": [
+        "signal O ou S",
+        "un signal O ou S pour 5"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "sugar-rush-stripey",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-sugar-rush-stripey-hp2025"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "sweet-banana",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-sweet-banana-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "tabasco",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "E"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet",
+        "smoky",
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-tabasco-wiki",
+        "obs-taste-tabasco-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "thai-hot",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
+      "signals": [
+        "P",
+        "E"
+      ],
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "earthy"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 0,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-thai-hot-birds-eye-wiki",
+        "obs-taste-thai-hot-pepperscale"
+      ],
+      "missing": [
+        "signal O ou S",
+        "3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "trepadeira-werner",
+      "grade": "C",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "G"
+      ],
+      "why": "2 — Correct · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-trepadeira-hotpain-auswahl",
+        "obs-taste-trepadeira-hotpain-2014",
+        "obs-taste-trepadeira-hotpain-liga"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "trinidad-moruga-scorpion",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "fruity",
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-moruga-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "trinidad-perfume",
+      "grade": "B",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "E",
+        "G"
+      ],
+      "why": "3 — Bon · site spécialisé (Chili Pepper Madness) · cultivateur (Hot-Pain.de (forum))",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "citrus",
+        "smoky",
+        "tropical",
+        "melon",
+        "fruity"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 2,
+      "vaguePublishers": 0,
+      "independentPublishers": 2,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-trinidad-perfume-cpm",
+        "obs-taste-trinidad-perfume-hotpain",
+        "obs-taste-trinidad-perfume-hotpain-top10"
+      ],
+      "missing": [
+        "signal O ou S",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "urfa-biber",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P",
+        "V"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · semencier (Tradewinds Fruit, Red Dragon Seeds)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru",
+      "descriptors": [
+        "smoky",
+        "raisin",
+        "chocolate",
+        "sweet"
+      ],
+      "freeDescriptors": [],
+      "reputedForm": "dried",
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-urfa-wiki",
+        "obs-taste-urfa-tradewinds",
+        "obs-taste-urfa-reddragon"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+      ]
+    }
+  ]
+}
