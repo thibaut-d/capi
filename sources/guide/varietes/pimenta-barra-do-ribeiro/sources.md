@@ -3,7 +3,17 @@
 **Pimenta Barra Do Ribeiro** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. baccatum* (2) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : *C. baccatum* rare du Brésil nommé d'après la ville de Barra do Ribeiro (Rio Grande do Sul), documenté par l'association **Pepperfriends** : fruits ronds de ~2,5–3 cm qui passent par violet → crème → jaune → orange → rouge, goût de haricot puis floral, piquant moyen (5 000–15 000 SHU chez Hippy Seed, ~50 000 chez Pepperfriends — contradiction) ; très ornemental, produit pendant des mois.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Pimenta Barra do Ribeiro — Pepperfriends' Capsicum Database](https://www.pepperfriends.org/dbpf/pimenta-barra-do-ribeiro_001.asp?param=1) — Associazione Pepperfriends (Italie), fiche de base de données associative (niveau C)
+  · Droits : **inspiration seule (© Pepperfriends)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : *C. baccatum* ; Brésil ; ~3 cm, ronds ; « maturano da viola, crema, giallo, arancio e rosso » ; ~50 000 SHU ; « il frutto gustoso, saporito e mediamente piccante con un notevole interesse ornamentale ».
+- [Pimenta Barra do Ribeiro](https://thehippyseedcompany.com/product/pimenta-barra-do-ribeiro/) — The Hippy Seed Company (Australie), fiche semence (niveau D) — **d'après l'extrait de recherche, page non ouverte**
+  · Droits : **inspiration seule**
+  · Pages : « Le fruit », « Goût »
+  · Ce qu'on y prend : 2,5 × 2 cm ; blanc crème violacé → violet → orange → rouge ; « bean flavor » puis floral ; 5 000–15 000 SHU ; nommé d'après la ville de Barra do Ribeiro ; produit des mois durant.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Pimenta Barra Do Ribeiro – C. baccatum](https://www.barney.dk/products/pimenta-barra-do-ribeiro-c-baccatum) — Bjarne's frø og planter, Danemark, fiche semence
@@ -20,5 +30,5 @@ Espèce annoncée : *C. baccatum* (2) — à confirmer. SHU annoncés : aucun (c
   · Ce qu'on y prend : prix 4.50 EUR (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

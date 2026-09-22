@@ -3,7 +3,13 @@
 **Vulcain** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. frutescens* (1), *C. chinense* (1) — à confirmer. SHU annoncés : 800,000 Scoville · 700.000 – 900.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : *C. frutescens* superhot (rare pour l'espèce) présenté par Tummelsta comme un hybride entre types bolivien et italien : minuscules fruits coniques dressés de 2 × 1 cm en grappes denses, vert → jaune clair, fruités-complexes, 700 000–900 000 SHU annoncés (800 000 ailleurs, aucune mesure) ; plant de 150–180 cm à croissance indéterminée, 80–100 jours. Un vendeur l'annonce *chinense* ; obtenteur inconnu. Graines Baumaux (404) non ouvert.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Vulcain](https://tummelstachili.com/capsicum-chinense/vulcain/) — Tummelsta Chili (Suède), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « a hybrid between Bolivian and Italian types », *C. frutescens* « the same species as the famous Tabasco chili » ; 700 000–900 000 SHU ; « 2 x 1 cm », coniques, dressés en grappes denses ; vert → jaune clair ; « fruity and complex » ; 150–180 cm ; 80–100 jours.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Chili - Vulcain C.Chinense](https://www.barney.dk/products/chili-vulcain-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -20,5 +26,5 @@ Espèce annoncée : *C. frutescens* (1), *C. chinense* (1) — à confirmer. SHU
   · Ce qu'on y prend : prix 4.50 EUR · espèce annoncée *C. frutescens* · « 800,000 Scoville » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

@@ -3,7 +3,13 @@
 **Purple Prince** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : 10,000-25,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Petite ornementale comestible *C. annuum* d'origine inconnue, aussi vendue « Pretty in Purple » / « Pretty Purple » : fruits ronds-ovoïdes lisses de ~2 cm violet foncé → orange, croquants, doux avec quelques fruits piquants (100–3 000 SHU chez HR Seeds ; 10 000–25 000 chez un vendeur — contradiction) ; plant de ~60 cm, des dizaines de fruits.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Pretty in Purple Pepper](https://www.hrseeds.com/product-page/pretty-in-purple-pepper) — HR Seeds (États-Unis), fiche semence (niveau D) — **d'après l'extrait de recherche, page non ouverte**
+  · Droits : **inspiration seule**
+  · Pages : « Identité », « Le fruit », « Force », « Piments d'ornement »
+  · Ce qu'on y prend : « also known as Pretty Purple or Purple Prince » ; *C. annuum* ; 100–3 000 SHU ; origine inconnue ; ~2 cm ronds ou ovoïdes, lisses, violet foncé → orange ; ~60 cm ; « nice mild flavor », croquant, « some peppers may be hot ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Purple Prince Chilli Seeds](https://southdevonchillifarm.co.uk/products/purple-prince) — South Devon Chilli Farm, Royaume-Uni, fiche semence
@@ -20,5 +26,5 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : 10,000-25,
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · « 10,000-25,000 Scoville » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
