@@ -15,5 +15,9 @@ Les mêmes pages rendues à 1 280 px (`*-desktop.png`, `capi-mockup-desktop.css`
 version ordinateur : colonne de lecture inchangée, sommaire collant à gauche, carte résumé collante
 à droite, grille de cartes pour les listes ([design § 4.3](../../content/variety-data-design.md)).
 
+Les PNG datent du 2026-09-20 : le HTML a reçu depuis la décision du 2026-09-22 (palier 5 de
+l'échelle de force = « Superhot », « Extrême » restant le palier 4,5), que les images ne montrent
+pas encore. Le rendu réel de la fiche est dans `docs/design/captures/`.
+
 Ce ne sont pas des écrans finaux : pas de police dyslexie, pas d'interaction, pas de vraies images.
 Elles servent à juger l'ordre, la densité et la lisibilité sur téléphone.

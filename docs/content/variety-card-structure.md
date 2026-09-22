@@ -13,7 +13,9 @@ fiches de référence dans [docs/design/reference/](../design/reference/) ; vers
 de la culture § 4.3, référentiels § 4.7) ; **v4.1 le 2026-09-21** : `identity.nameOrigin`
 optionnel (§ 4.1) ; **v4.2 le 2026-09-22** : forme de `crops/<crop>.json` alignée sur le schéma Zod
 (un objet par axe : `key`, `label`, `icon`, `screen`, `labels`, `preferenceOnly` — § 4.3) et
-quatrième type de semencier `association` (§ 4.7). C'est
+quatrième type de semencier `association` (§ 4.7) ; **2026-09-22, décision du propriétaire** : le
+palier 5 de `heatScale` s'appelle **« Superhot »** (« Extrême » reste le palier 4,5) — la maquette
+`docs/design/mockups/variete-fiche-longue.html`, antérieure, disait « Extrême » au palier 5. C'est
 cette version que le schéma Zod exécutera. Peut évoluer ; le schéma
 Zod est la version exécutable et les deux se mettent à jour dans le même commit.
 
