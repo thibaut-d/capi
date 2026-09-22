@@ -3,7 +3,17 @@
 **Lord Voldemort Moruga** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes). Formes vendues : brown.
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Lord Voldemort × Moruga Brown**, hybride superhot (*C. chinense*) : fruits brun foncé/noirs noueux à queue, fumés-fruités puis brûlure, « ~1 500 000+ SHU » estimés (Bjarne's ; Red Dragon : « probablement > 1 M ») ; compact, serre. Obtenteur non nommé. **`lord-voldermort-moruga` (coquille) = même lignée** — à fusionner.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Lord Voldemort x Moruga Brown – Frø](https://www.barney.dk/products/lord-voldemort-x-moruga-brown-c-chinense) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « Lord Voldemort krydset med Moruga Brown » ; « mørkebrune, næsten sorte, med et knudret, skræmmende udseende og typisk den klassiske "hale" » ; « estimeret 1.500.000+ SHU » ; *C. chinense*.
+- [Lord Voldermort x Moruga Brown Chilli Seeds](https://www.reddragonseeds.co.uk/shop/lord-voldermort-moruga-brown-chilli-seeds/) — Red Dragon Seeds (Royaume-Uni), fiche semence (niveau D, lue pour `lord-voldermort-moruga`)
+  · Droits : **inspiration seule (© Red Dragon Seeds)**
+  · Pages : « Force »
+  · Ce qu'on y prend : « likely reaching well over 1 million » ; « bumpy and wrinkled, with a deep brown or reddish-brown hue ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Lord Voldemort X Moruga Brown - C.Chinense](https://www.barney.dk/products/lord-voldemort-x-moruga-brown-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -12,5 +22,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
   · Ce qu'on y prend : prix 25.00 · espèce annoncée *C. chinense* · forme « brown » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
