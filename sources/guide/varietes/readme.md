@@ -4,7 +4,6 @@ Fiches brouillon par variété. La structure cible d'une fiche variété est dé
 
 | Variété | Fiches |
 | --- | --- |
-| [7-pot-bubblegum](7-pot-bubblegum/readme.md) | 0 |
 | [7-pot-yellow](7-pot-yellow/readme.md) | 2 |
 | [_gabarit-vide](_gabarit-vide/readme.md) | 2 |
 | [achard](achard/readme.md) | 0 |
@@ -25,10 +24,8 @@ Fiches brouillon par variété. La structure cible d'une fiche variété est dé
 | [aji-habanero](aji-habanero/readme.md) | 2 |
 | [aji-jobito](aji-jobito/readme.md) | 1 |
 | [aji-largo](aji-largo/readme.md) | 0 |
-| [aji-lemon-horn](aji-lemon-horn/readme.md) | 0 |
 | [aji-limo](aji-limo/readme.md) | 0 |
 | [aji-mango](aji-mango/readme.md) | 4 |
-| [aji-margariteno](aji-margariteno/readme.md) | 0 |
 | [aji-minas-gerais](aji-minas-gerais/readme.md) | 3 |
 | [aji-mochero](aji-mochero/readme.md) | 0 |
 | [aji-monagre](aji-monagre/readme.md) | 0 |
@@ -36,12 +33,10 @@ Fiches brouillon par variété. La structure cible d'une fiche variété est dé
 | [aji-omnicolor](aji-omnicolor/readme.md) | 2 |
 | [aji-panca](aji-panca/readme.md) | 0 |
 | [aji-pineapple](aji-pineapple/readme.md) | 3 |
-| [aji-rico-f1](aji-rico-f1/readme.md) | 0 |
 | [aji-russian-yellow](aji-russian-yellow/readme.md) | 1 |
 | [aleppo-halaby](aleppo-halaby/readme.md) | 0 |
 | [alma-paprika](alma-paprika/readme.md) | 1 |
 | [anaheim](anaheim/readme.md) | 0 |
-| [apache](apache/readme.md) | 0 |
 | [apache-f1](apache-f1/readme.md) | 0 |
 | [apple-crisp](apple-crisp/readme.md) | 0 |
 | [apricot-apple](apricot-apple/readme.md) | 3 |
@@ -52,7 +47,6 @@ Fiches brouillon par variété. La structure cible d'une fiche variété est dé
 | [basket-of-fire](basket-of-fire/readme.md) | 0 |
 | [beaver-dam](beaver-dam/readme.md) | 0 |
 | [bhut-jolokia](bhut-jolokia/readme.md) | 2 |
-| [bico-roxa](bico-roxa/readme.md) | 0 |
 | [big-black-mama](big-black-mama/readme.md) | 0 |
 | [biquinho](biquinho/readme.md) | 0 |
 | [biquinho-yellow](biquinho-yellow/readme.md) | 3 |
@@ -62,7 +56,6 @@ Fiches brouillon par variété. La structure cible d'une fiche variété est dé
 | [blondie](blondie/readme.md) | 7 |
 | [bolivian-rainbow](bolivian-rainbow/readme.md) | 0 |
 | [bolivian-rainbow-sweet-giant](bolivian-rainbow-sweet-giant/readme.md) | 0 |
-| [brs-mari](brs-mari/readme.md) | 0 |
 | [buena-mulata](buena-mulata/readme.md) | 0 |
 | [bulgarian-carrot](bulgarian-carrot/readme.md) | 4 |
 | [canoncito-new-mexico](canoncito-new-mexico/readme.md) | 1 |
@@ -79,9 +72,7 @@ Fiches brouillon par variété. La structure cible d'une fiche variété est dé
 | [caviar-calabrais](caviar-calabrais/readme.md) | 0 |
 | [cayenne](cayenne/readme.md) | 2 |
 | [cayenne-gold](cayenne-gold/readme.md) | 0 |
-| [cayennetta-f1](cayennetta-f1/readme.md) | 0 |
 | [champion](champion/readme.md) | 1 |
-| [cheongyang](cheongyang/readme.md) | 0 |
 | [cherry-bomb](cherry-bomb/readme.md) | 0 |
 | [chilaca](chilaca/readme.md) | 0 |
 | [chilhuacle-negro](chilhuacle-negro/readme.md) | 0 |
@@ -105,7 +96,6 @@ Fiches brouillon par variété. La structure cible d'une fiche variété est dé
 | [ecuador-purple](ecuador-purple/readme.md) | 0 |
 | [espelette-gorria](espelette-gorria/readme.md) | 2 |
 | [fatalii](fatalii/readme.md) | 0 |
-| [fatalii-gourmet-jigsaw](fatalii-gourmet-jigsaw/readme.md) | 0 |
 | [feher-ozon](feher-ozon/readme.md) | 0 |
 | [fish-pepper](fish-pepper/readme.md) | 1 |
 | [friggitello](friggitello/readme.md) | 0 |
@@ -126,14 +116,12 @@ Fiches brouillon par variété. La structure cible d'une fiche variété est dé
 | [hontaka](hontaka/readme.md) | 0 |
 | [hot-portugal](hot-portugal/readme.md) | 2 |
 | [hungarian-hot-wax](hungarian-hot-wax/readme.md) | 4 |
-| [hungarian-round](hungarian-round/readme.md) | 0 |
 | [inca-red-drop](inca-red-drop/readme.md) | 0 |
 | [inferno](inferno/readme.md) | 3 |
 | [jalapeno](jalapeno/readme.md) | 1 |
 | [jalapeno-m](jalapeno-m/readme.md) | 0 |
 | [jalapeno-pot-a-peno](jalapeno-pot-a-peno/readme.md) | 3 |
 | [jamaican-bell](jamaican-bell/readme.md) | 2 |
-| [jamy](jamy/readme.md) | 0 |
 | [jasmina-white](jasmina-white/readme.md) | 0 |
 | [jimmy-nardello](jimmy-nardello/readme.md) | 0 |
 | [jindungo](jindungo/readme.md) | 1 |
@@ -145,7 +133,6 @@ Fiches brouillon par variété. La structure cible d'une fiche variété est dé
 | [lesya](lesya/readme.md) | 0 |
 | [lipstick](lipstick/readme.md) | 0 |
 | [lombardo](lombardo/readme.md) | 0 |
-| [mad-hatter-f1](mad-hatter-f1/readme.md) | 0 |
 | [madame-jeanette](madame-jeanette/readme.md) | 0 |
 | [madre-vieja](madre-vieja/readme.md) | 1 |
 | [mako-akokosrade](mako-akokosrade/readme.md) | 0 |
@@ -159,7 +146,6 @@ Fiches brouillon par variété. La structure cible d'une fiche variété est dé
 | [nadapeno](nadapeno/readme.md) | 0 |
 | [naga-morich](naga-morich/readme.md) | 2 |
 | [nora](nora/readme.md) | 0 |
-| [numex-big-jim](numex-big-jim/readme.md) | 0 |
 | [numex-suave-orange](numex-suave-orange/readme.md) | 0 |
 | [numex-twilight](numex-twilight/readme.md) | 0 |
 | [papa-joes-scotch-bonnet](papa-joes-scotch-bonnet/readme.md) | 0 |
@@ -168,17 +154,13 @@ Fiches brouillon par variété. La structure cible d'une fiche variété est dé
 | [peppadew](peppadew/readme.md) | 1 |
 | [peppapeach](peppapeach/readme.md) | 0 |
 | [peppapeach-stripey](peppapeach-stripey/readme.md) | 0 |
-| [pepper-x](pepper-x/readme.md) | 0 |
 | [pepperoncini](pepperoncini/readme.md) | 0 |
 | [pequante](pequante/readme.md) | 0 |
-| [pequin](pequin/readme.md) | 0 |
 | [pequin-de-ischia](pequin-de-ischia/readme.md) | 0 |
-| [peron](peron/readme.md) | 0 |
 | [peruvian-white-habanero](peruvian-white-habanero/readme.md) | 0 |
 | [peter-pepper](peter-pepper/readme.md) | 0 |
 | [petit-marseillais](petit-marseillais/readme.md) | 0 |
 | [piment-d-anglet](piment-d-anglet/readme.md) | 0 |
-| [piment-doux-des-landes](piment-doux-des-landes/readme.md) | 0 |
 | [piment-vegetarien](piment-vegetarien/readme.md) | 0 |
 | [pimiento-de-padron](pimiento-de-padron/readme.md) | 2 |
 | [pink-habanero](pink-habanero/readme.md) | 0 |
@@ -210,7 +192,6 @@ Fiches brouillon par variété. La structure cible d'une fiche variété est dé
 | [rocoto-turbo-pube](rocoto-turbo-pube/readme.md) | 3 |
 | [rocoto-vasco-strain](rocoto-vasco-strain/readme.md) | 0 |
 | [rooster-spur](rooster-spur/readme.md) | 0 |
-| [san-felipe](san-felipe/readme.md) | 0 |
 | [santa-fe-grande](santa-fe-grande/readme.md) | 0 |
 | [scotch-bonnet](scotch-bonnet/readme.md) | 0 |
 | [scotch-bonnet-brown](scotch-bonnet-brown/readme.md) | 0 |
@@ -233,7 +214,6 @@ Fiches brouillon par variété. La structure cible d'une fiche variété est dé
 | [sweet-cherry](sweet-cherry/readme.md) | 0 |
 | [szegedi-paprika](szegedi-paprika/readme.md) | 0 |
 | [tabasco](tabasco/readme.md) | 0 |
-| [tam-mild-jalapeno](tam-mild-jalapeno/readme.md) | 0 |
 | [tangerine-dream](tangerine-dream/readme.md) | 0 |
 | [thai-dragon](thai-dragon/readme.md) | 0 |
 | [thai-hot](thai-hot/readme.md) | 4 |
@@ -241,7 +221,6 @@ Fiches brouillon par variété. La structure cible d'une fiche variété est dé
 | [trepadeira-werner](trepadeira-werner/readme.md) | 2 |
 | [trinidad-moruga-scorpion](trinidad-moruga-scorpion/readme.md) | 2 |
 | [trinidad-perfume](trinidad-perfume/readme.md) | 1 |
-| [trinidad-scorpion-butch-t](trinidad-scorpion-butch-t/readme.md) | 0 |
 | [uba-tuba](uba-tuba/readme.md) | 0 |
 | [urfa-biber](urfa-biber/readme.md) | 0 |
 | [westlandia](westlandia/readme.md) | 1 |
