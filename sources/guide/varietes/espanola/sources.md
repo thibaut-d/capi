@@ -3,7 +3,17 @@
 **Espanola** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Española Improved**, cultivar **NMSU** publié en 1984 par Frank Matta et Roy Nakayama (circulaire 706) : hybridation 'Sandia' × landrace du nord du Nouveau-Mexique, précoce (155 jours), longs fruits lisses charnus à larges épaules et pointe (15,7 × 3,1 cm), 1 500–2 000 SHU (2 500 dans le tableau), pour le nord de l'État à saison courte ; Bjarne's : ~60 cm, peau fine, vert ou rouge.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [The Chile Cultivars of New Mexico State University, 1913–2022 (Circular 706)](https://pubs.nmsu.edu/_circulars/CR706/index.html) — D. Coon, S. Walker, D. Lozada, I. Guzman, P. W. Bosland — New Mexico State University, circulaire institutionnelle de l'obtenteur (niveau B)
+  · Droits : **réutilisable avec citation (« may be freely reproduced with citation for educational purposes », NMSU 2023)**
+  · Pages : « Identité », « Histoire », « Le fruit », « Force »
+  · Ce qu'on y prend : « Dr. Frank Matta and Dr. Nakayama released 'Española Improved' in 1984 (…) a hybridization between 'Sandia' and a strain of New Mexico landrace chile pepper » ; « early maturing red chile cultivar (155 days) » ; « average 6.18 inches long and 1.23 inches wide » ; « 1,500 to 2,000 SHU » (tableau : 2 500).
+- [Espanola - Chilli - Capsicum annuum](https://www.barney.dk/products/espanola-chilli) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « La plante »
+  · Ce qu'on y prend : « udviklet i New Mexico og er en hybrid mellem de nord mexicanske typer og 'Sandia' » ; « tyndskallet og mellemstærk » ; ~60 cm.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Espanola - Chilli](https://www.barney.dk/products/espanola-chilli) — Bjarne's frø og planter, Danemark, fiche semence
@@ -12,5 +22,5 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
   · Ce qu'on y prend : prix 17.00 (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

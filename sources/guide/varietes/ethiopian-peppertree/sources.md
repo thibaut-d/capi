@@ -3,7 +3,13 @@
 **Ethiopian Peppertree** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Ethiopian Peppertree**, « piment traditionnel d'Éthiopie » classé *C. baccatum* par Chilibaron (peu plausible pour l'Éthiopie — à vérifier) : fruits ronds aplatis de 3–4 cm vert → brun-rouge → rouge, doux-fruités, 5 000–10 000 SHU, buisson robuste productif. Une seule source.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Ethiopian Peppertree Chilisamen](https://chilibaron.ch/produkt/ethiopian-peppertree-chilisamen-2/) — Chilibaron (Suisse), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Chilibaron)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « traditionelle Chili-Sorte aus Äthiopien und gehört zur Art Capsicum baccatum » ; « rundlich bis leicht abgeflacht, 3–4 cm » ; « ca. 5'000–10'000 Scoville ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Ethiopian Peppertree Chilisamen](https://chilibaron.ch/produkt/ethiopian-peppertree-chilisamen-2/) — Chilibaron, Suisse, fiche semence
@@ -12,5 +18,5 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
   · Ce qu'on y prend : prix 4.90 CHF · espèce annoncée *C. baccatum* (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
