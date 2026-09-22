@@ -2883,3 +2883,28 @@ Tel Aviv à Bet Dagan (9 km dans les terres) Tn janvier 7,9 contre 9,6 en ville.
 | Zhengzhou | CN | ZHENGZHOU (CHM00057083, 111 m, 5 km, 22 a) | **2671** | 2673 | E1 × H1 | 23.5 (juil.) | -3.4 | 73.9 | 15 mars → 18 nov. (248 j) | 2684 / 23.8 | Subtropical humide et méditerranéen intérieur |
 | Zunyi | CN | ZUNYI (CHM00057713, 845 m, 3 km, 22 a) | **2521** | 2519 | E1 × H1 | 21.9 (juil.) | 2.7 | 8.2 | 4 févr. → 18 déc. (317 j) | 2387 / 22 | Subtropical humide et méditerranéen intérieur |
 | Tel Aviv | IL | BET DAGAN (ISE00105694, 30 m, 9 km, 26 a) | **3009** | 3051 | E1 × H0 | 23 (août) | 7.9 | 0.2 | 28 janv. → — (— j) | 3053 / 23.7 | Méditerranéen littoral |
+
+### Lot 4 — Afrique : 0 ville couverte sur 125 (2026-09-22)
+
+55 codes (ZA → MR), 91 fichiers téléchargés (cache 904), **0 échec** ; GeoNames trouve les 125 villes
+(« Gqeberha (Port Elizabeth) », « Saint-Denis (Réunion) », « Victoria (Seychelles) », « Saint-Louis (SN) »
+résolus). **Aucune station GHCN-Daily n'a 20 années complètes de TMIN et TMAX à ≤ 30 km d'une ville
+africaine du CSV** : 41 villes n'ont rien à l'inventaire (Le Caire, Kampala, Port-Louis…), 84 ont des
+candidates incomplètes — presque toutes des aéroports synoptiques `M` / GSN à 0 année complète (Cape Town
+Intl, Johannesburg Intl, Port Elizabeth Intl, Murtala Muhammed, Addis-Abeba Bole, Jomo Kenyatta, Dagoretti,
+Dar es Salaam, Alger-Port, Anfa, Menara, Carthage, N'Djili, Kutsaga, Ivato, Gillot, Kotoka, Félix
+Houphouët-Boigny, Dakar-Yoff…), quelques séries partielles (Durban Intl 8 a, Pretoria Irene 13, Windhoek 13,
+Alger-Dar El Beida 8, Pretoria Met 6). 47 villes ont une station essayée avec ≥ 20 années complètes de
+TAVG (Afrique du Sud 6, Maroc 5, Algérie 4…) : la moyenne synoptique existe, pas les extrêmes. Les 125
+villes sont `missing` dans `climate-normals-ghcn.json` avec la raison ; **le CSV, `cities.json` et
+`climate-zones.md` ne changent pas** ; l'Afrique entière relève d'ERA5-Land (ou des services nationaux :
+SAWS, Météo-Maroc, ONM, INM, EMA). Aucune règle aéroport, aucune zone tranchée.
+
+**Bilan des quatre lots : 221 villes couvertes sur 826** (lot 1 : 49/201, lot 2 : 138/272, lot 3 : 34/228,
+lot 4 : 0/125), 735 fichiers téléchargés sans échec, 107 lignes du CSV mises à jour (1 688 cellules), 28
+zones changées (20 libellés anciens harmonisés ou placements documentés appliqués, 8 sur mesure : Veracruz,
+Aguascalientes, Cluj, Voronej, Tampere, Uppsala, Örebro, Stavanger) ;
+605 villes sans station, dont **300 ont une station synoptique à ≤ 30 km avec ≥ 20 années complètes de
+TAVG** (mais TMIN/TMAX un jour sur deux) et 222 n'ont rien à l'inventaire. Avec les 102 villes américaines
+du pilote : 323 villes sur 928 par GHCN-Daily. Liste des villes sans station : `climate-normals-ghcn.json`
+(`missing: true`, `reason`).
