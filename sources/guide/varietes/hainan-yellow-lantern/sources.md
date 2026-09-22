@@ -3,7 +3,17 @@
 **Hainan Yellow Lantern** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (3) — à confirmer. SHU annoncés : 300,000 SHU · 150 000 – 350 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : Piment « lanterne jaune » de l'île de Hainan (海南黄灯笼椒, alias « piment de l'Empereur jaune » 黄帝椒), *C. chinense* cultivé au sud-ouest et sud-est de l'île : fruits ronds-lanterne de ~5 × 3 cm jaune vif, 150 000–300 000 SHU (100 000–150 000 chez certains vendeurs), presque tout transformé en **sauce au piment jaune de Hainan** ; un cultivar à haut rendement a été sélectionné en 2009 (de ~500 à ~5 000 kg par mu). Population traditionnelle d'origine caribéenne/péruvienne importée.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Hainan yellow lantern chili](https://en.wikipedia.org/wiki/Hainan_yellow_lantern_chili) — Wikipédia (en), article encyclopédique (niveau E)
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : « Identité », « Le fruit », « En cuisine »
+  · Ce qu'on y prend : 海南黃燈籠椒, alias 黃帝椒 « yellow emperor chili » ; sud-ouest et sud-est de Hainan ; *C. chinense* ; « matures to a bright yellow colour and is about 5 cm (2.0 in) long and 3.12 cm (1.23 in) wide » ; nouveau cultivar 2009 à rendement décuplé (~500 → ~5 000 kg/mu).
+- [Yellow Lantern Chili Sauce](https://thewoksoflife.com/yellow-lantern-chili-sauce/) — The Woks of Life (États-Unis), article culinaire (niveau E) — **d'après l'extrait de recherche, page non ouverte**
+  · Droits : **inspiration seule**
+  · Pages : « Force », « En cuisine »
+  · Ce qu'on y prend : ~300 000 SHU ; l'essentiel de la récolte part en sauce « Hainan Yellow Chilli sauce ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Hainan Yellow Lantern](https://chillichumpseeds.com/s/hainan-yellow-lantern/) — ChilliChump Seeds, Royaume-Uni, fiche semence
@@ -20,5 +30,5 @@ Espèce annoncée : *C. chinense* (3) — à confirmer. SHU annoncés : 300,000 
   · Ce qu'on y prend : prix 79 Kč · espèce annoncée *C. chinense* · « 150 000 – 350 000 SHU » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

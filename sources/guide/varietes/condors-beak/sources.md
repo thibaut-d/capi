@@ -3,7 +3,13 @@
 **Condors Beak** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : « Bec de condor » (alias Cajamarca), *C. chinense* du nord du Pérou : fruits pendants en bec de 4–6 cm violet-blanc → rouge (parfois marbrés), 30 000–50 000 SHU (HR Seeds ; 45 000–90 000 ailleurs), type habanero allongé ; plant compact de 60–90 cm, des dizaines de fruits, 100 jours — saison longue. Population traditionnelle.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Condors Beak Pepper](https://www.hrseeds.com/product-page/condors-beak-pepper) — HR Seeds (États-Unis), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© 2015–2026 HR Seeds)**
+  · Pages : « Identité », « Le fruit », « Force », « La plante »
+  · Ce qu'on y prend : « northern Peru » (Cajamarca) ; *C. chinense* ; « 30,000 to 50,000 SHU » ; 4–6 cm en bec ; « from purple-white in color to red when fully ripe » ; ~60 cm (jusqu'à 90) ; des dizaines de fruits ; 100 jours, « a long warm season ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Condors Beak - C. chinense](https://www.barney.dk/products/condors-beak-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -20,5 +26,5 @@ Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : aucun (c
   · Ce qu'on y prend : prix 3.99 GBP (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
