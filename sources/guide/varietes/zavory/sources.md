@@ -3,7 +3,13 @@
 **Zavory** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Zavory**, habanero **doux** (100–500 SHU) : *C. chinense* de ~75 cm à nombreux fruits vert → jaune → orange → rouge, frais-fruité (Bjarne's, photo vivis-chili.dk) ; cultivar américain de habanero sans piquant (obtenteur non nommé ici).
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Zavory – C. chinense](https://www.barney.dk/products/zavory-c-chinense) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « Planten bliver ca 75 cm høj. Den sætter mange lækre frugter der modner fra grøn til gul, orange og rød. Smagen er meget mild, frisk og frugtig, og så har den næsten ingen styrke. Den ligger på 100-500 SHU ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Zavory – C. chinense](https://www.barney.dk/products/zavory-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
@@ -12,5 +18,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
   · Ce qu'on y prend : prix 20.00 · espèce annoncée *C. chinense* (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

@@ -3,7 +3,17 @@
 **Zorza** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Zorza** (= `zorza-irish-grown`), poivron doux **très précoce** « dit originaire d'Ukraine » (Sow Diverse) : *C. annuum* nain de ~40 cm, fruits coniques crème/jaune pâle → orange-rouge → rouge, jusqu'à 130 g, chair épaisse, utilisables à tout stade (farcis), gros rendement (ChiliLovers, Sow Diverse). **À fusionner** (une fiche `zorza`).
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Zorza Paprika](https://chililovers.nu/produkt/zorza/) — ChiliLovers.nu (Suède), fiche semence (niveau D)
+  · Droits : **inspiration seule (© ChiliLovers.nu)**
+  · Pages : « Identité », « Le fruit », « La plante »
+  · Ce qu'on y prend : « mycket tidig, plantan håller sig kompakt (…) Frukterna är ofta krämvita/ljusgula när de är omogna (…) går färgen över till orange-röd och slutligen röd ».
+- [Zorza Sweet Pepper Heirloom Irish grown](https://sowdiverse.ie/products/zorza-pepper-heirloom) — Sow Diverse CLG (Irlande), fiche semence (niveau D, lue pour `zorza-irish-grown`)
+  · Droits : **inspiration seule (© Sow Diverse)**
+  · Pages : « Histoire », « Le fruit »
+  · Ce qu'on y prend : « early variety of sweet peppers said to originate from Ukraine that produces dwarf plants about 40 cm high (…) pale yellow white fruits weighing up to 130g ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Zorza](https://chililovers.nu/produkt/zorza/) — ChiliLovers.nu (Heat & Smoke AB), Suède, fiche semence
@@ -12,5 +22,5 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
   · Ce qu'on y prend : prix 42.00 SEK · espèce annoncée *C. annuum* · population fixée (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
