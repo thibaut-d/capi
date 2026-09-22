@@ -2484,3 +2484,123 @@ réécrites sur leur aéroport, 178 cellules — **58 villes touchées au bilan*
 12 (7 libellés anciens harmonisés — Minneapolis, Phoenix, Las Vegas, Dallas, Houston, La
 Nouvelle-Orléans, Miami — et 5 sur mesure : San Antonio, Austin, Des Moines, Rapid City, Eureka).
 Non modifiées (écarts sous les seuils) : 43 villes ; hors rayon : El Cajon.
+
+### Lot 1 — Amériques et Océanie : 49 villes couvertes sur 201 (2026-09-22)
+
+Même pipeline, même règle aéroport-d'abord, un pays à la fois (55 codes du CSV, de MX à VC ; NR n'a
+pas de ville). Trois compléments de code pour le monde : `airportTier()` reconnaît les formes du
+catalogue hors États-Unis (AIRPORT, AERO — Argentine —, AERODROME / AERODROMO, AEROPUERTO, AEROPORTO,
+AEROPARQUE, FAP, LENTOASEMA, LUFTHAVN, FLYGPLATS, FLUGPLATZ, HAVALIMANI, INT'L, et un mot tronqué à 30
+caractères en fin de nom : « WOLLONGONG AIRPOR », « SAO PAULO (AEROPORT ») ; GeoNames ignore la
+parenthèse quand elle est le code du pays (« Queenstown (NZ) »), essaie l'autre nom (« Gqeberha (Port
+Elizabeth) ») et compare sans accents ni tirets (« Saint-Domingue » / « Saint Domingue ») ;
+**hémisphère Sud** : `normals()` reçoit `south` quand la latitude est négative (été octobre-avril,
+gelées « de printemps » juillet-décembre — 27 des 49 villes couvertes ; Hobart : dernière gelée
+25 juillet, première 18 juin, 329 jours sans gel). « US(AK) » (Fairbanks, Anchorage) est traité comme
+`US` pour GeoNames. 214 fichiers téléchargés (cache 383), **0 échec** ; GeoNames trouve les 201 villes.
+
+**Couverture : 49 villes sur 201.** Mexique 16/30, Australie 27/28, Porto Rico, Micronésie, Îles
+Marshall, Palaos, Alaska 2/2 — et **0 sur 118** pour le Brésil, l'Argentine, le Chili, le Pérou, la
+Colombie, la Bolivie, le Venezuela, l'Uruguay, l'Équateur, l'Amérique centrale, les Caraïbes (hors
+Porto Rico), la Nouvelle-Zélande, la Papouasie, les îles du Pacifique, le Groenland et les Bermudes.
+La raison n'est pas l'absence de station : 57 villes n'ont aucune station couvrant 1991-2020 à
+l'inventaire, mais **95 en ont une ou plusieurs dont les données ne comptent pas 20 années complètes** (le plus souvent 0). Hors des
+réseaux nationaux versés en entier dans GHCN-Daily (États-Unis, Australie, Mexique — postes `MXN`
+de la CONAGUA —, Canada), les stations `xxM` (synoptiques, alimentées par les messages SYNOP / GSOD)
+ont un **TAVG quasi complet mais des TMIN et TMAX présents un jour sur deux** (Rio Galeão : 10 931
+TAVG, 2 708 TMIN, 1 238 TMAX sur 1991-2020 ; Buenos Aires Aeroparque : 10 901 / 8 273 / 5 000). Sur
+les 152 villes sans station, 76 ont une station essayée avec ≥ 20 années complètes de TAVG (dont
+Buenos Aires, Mendoza, Bahía Blanca, Nuuk avec aussi 20 années de TMIN). La règle du filet (TN et TM
+quotidiens, ≥ 330 jours) les écarte à bon droit — TAVG est une moyenne synoptique, pas (max + min) / 2,
+et le classement repose sur Tn — mais elle laisse l'Amérique du Sud, la Nouvelle-Zélande et les
+Caraïbes à ERA5-Land. La liste des villes sans station et la raison de chacune sont dans
+`climate-normals-ghcn.json` (`missing`, `reason`).
+
+| Pays | Villes | Couvertes | Sans station |
+| --- | --- | --- | --- |
+| MX | 30 | 16 | 14 (Mexico : Gran Canal 18 a, San Juan de Aragón 18 a ; Monterrey, Mérida, Chihuahua, Querétaro (deux stations à 19 a), Puebla, Toluca, Tuxtla, Zacatecas, Morelia, Durango, Villahermosa, Saltillo, Delicias) |
+| AU | 28 | 27 | 1 (Bowen : Bowen Airport 18 a) |
+| PR, FM, MH, PW, US(AK) | 6 | 6 | 0 |
+| BR, AR, CL, PE, CO, BO, VE, UY, EC, PY | 100 | 0 | 100 (stations synoptiques `M` / GSN à TMIN-TMAX incomplets ; Uruguay : Carrasco, Salto, Rivera 0 a, Paysandú 5 a) |
+| GT, HN, SV, NI, CR, PA, CU, DO, HT, JM, TT, BB, BS, BZ, GY, SR, GF, FK, BM, AG, DM, GD, KN, LC, VC | 27 | 0 | 27 (idem ; Saint-Domingue 1 a, La Havane Casa Blanca 3 a) |
+| NZ, PG, FJ, WS, TO, VU, SB, NC, PF, KI, TV, GL | 25 | 0 | 25 (Nouvelle-Zélande : aucune station à l'inventaire sauf Christchurch 0 a et Invercargill 15 a ; Nuuk 19 a) |
+
+**Règle aéroport-d'abord** : 5 cas (San Juan Luis Muñoz Marín, Adélaïde Airport, Fairbanks AP #2
+devant quatre postes plus proches ; rang 2 par identifiant OMM : Bellambi AWS devant Port Kembla à
+Wollongong, Pohnpei WSO devant Palikir), 22 notes au total (stations écartées comme incomplètes :
+Essendon Airport 17 a pour Melbourne, Brisbane Aero 9 a, Hacienda Ylang Ylang 3 a pour Veracruz, Los
+Negritos 19 a pour Aguascalientes…). Trois villes couvertes hors du rayon de mise à jour (15 km) :
+San Cristóbal de las Casas (Chilil, 18 km, 2 266 m : E3 × H0, 1 073 GDD — bien plus frais que la page),
+Mazatlán (Siqueros, 23 km), Geelong (Avalon Airport, 17 km).
+
+**Zones.** 5 changent, dont 3 libellés anciens harmonisés (Fairbanks et Anchorage « Subarctique » →
+9 ; Brisbane « hors périmètre » → **12 par placement documenté** : Archerfield mesure E1 × H0 sans
+nuits > 24 °C, Tn juillet 8,1 °C, la règle donnerait 1) et **2 sur mesure** : Veracruz 11 → 12 (El
+Tejar, 13 km dans les terres, 21 a : Tn janvier 15,6 °C contre 18,4 à l'observatoire de la page — la
+station de la ville et l'aéroport n'ont que 3 années complètes ; limite E0/E1) et Aguascalientes 14 → 2
+(Jesús María, 10 km : Tn janvier 2,1 °C = H1, juin 13,6 °C, 2 118 GDD — la page portait déjà des cases
+E1 × H0 incompatibles avec la case T). Placements gardés par cases inchangées : Tijuana (Brown Field,
+250 mm, la règle dirait 13 ; zone 1), Wollongong (Bellambi, Tn juillet 10,1 °C, la règle dirait 12 ;
+zone 1). Confirmées sur mesure : Sydney, Perth, Adélaïde (1), Melbourne (3), Canberra, Bendigo (4),
+Hobart (E3 × H0 à 5,1 °C), Launceston, Ballarat, Mount Gambier (5), Darwin, Cancún, Acapulco, San
+Juan, Palikir, Majuro, Koror (11), Brisbane, Cairns, Townsville, Mackay, Rockhampton, Bundaberg, Gold
+Coast, Broome, Culiacán (12), Alice Springs, Carnarvon, Kalgoorlie (H0 à 5,7 °C), Hermosillo, Mexicali,
+Torreón, Ciudad Juárez (El Paso Intl AP) (13), Guadalajara, León, Oaxaca (Jalapa del Valle, 15 km, 170 m
+au-dessus de la ville : 1 962 GDD contre 2 900 sur la page), San Luis Potosí (14). Oaxaca et Fairbanks
+sont les plus grands écarts avec la page (−938 GDD ; Fairbanks 414 contre 533, Tn janvier −26,6).
+
+**Cellules du CSV** : 25 lignes, 391 cellules (colonnes du brief seulement, remarque avec phrase
+ajoutée ; `cities.json` régénéré : 25 villes) ; 21 villes couvertes non modifiées (écarts sous les
+seuils), 3 hors rayon.
+
+| Ville | Pays | Station GHCN (ID, alt., distance, années complètes) | GDD quotidien | GDD mensuel | Cases | Tn mois chaud | Tn mois froid | Gel (j/an) | Dernière → première gelée (sans gel) | CSV avant (GDD / Tn chaud) | Zone |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Adélaïde | AU | ADELAIDE AIRPORT (ASN00023034, 2 m, 8 km, 30 a) | **2089** | 2089 | E1 × H0 | 16.9 (janv.) | 7.4 | 0.3 | 31 juil. → 18 juin (322 j) | 2088 / 16.8 | Méditerranéen littoral |
+| Albury | AU | ALBURY AIRPORT AWS (ASN00072160, 163.5 m, 3 km, 25 a) | **2106** | 2133 | E1 × H1 | 16.7 (janv.) | 3.2 | 18.8 | 31 août → 30 mai (273 j) | 2087 / 16.7 | Subtropical humide et méditerranéen intérieur |
+| Alice Springs | AU | ALICE SPRINGS AIRPORT (ASN00015590, 546 m, 11 km, 30 a) | **3414** | 3421 | E1 × H1 | 22.3 (janv.) | 3.9 | 14.2 | 7 août → 10 juin (306 j) | 3425 / 22.3 | Aride et désertique |
+| Ballarat | AU | BALLARAT AERODROME (ASN00089002, 435.2 m, 8 km, 30 a) | **1212** | 1178 | E3 × H1 | 11.7 (févr.) | 3 | 21 | 17 oct. → 8 mai (203 j) | 1176 / 11.6 | Océanique frais |
+| Bendigo | AU | BENDIGO AIRPORT (ASN00081123, 208 m, 5 km, 29 a) | **1773** | 1785 | E2 × H1 | 14.4 (févr.) | 2.7 | 26.9 | 28 sept. → 16 mai (230 j) | 1790 / 14.4 | Tempéré de plaine |
+| Brisbane | AU | ARCHERFIELD AIRPORT (ASN00040211, 12.5 m, 12 km, 27 a) | **2830** | 2888 | E1 × H0 | 20.8 (janv.) | 8.1 | 0.1 | 26 juil. → — (— j) | 3014 / 21.7 | hors périmètre → **Subtropical chaud à hiver doux** ⚠ |
+| Broome | AU | BROOME AIRPORT (ASN00003003, 7.4 m, 1 km, 30 a) | **4124** | 4128 | E1 × H0 | 26.8 (déc.) | 13.9 | 0 | — → — (— j) | 4098 / 26.6 | Subtropical chaud à hiver doux |
+| Bundaberg | AU | BUNDABERG AERO (ASN00039128, 27 m, 3 km, 30 a) | **3011** | 3072 | E1 × H0 | 21.7 (févr.) | 10.7 | 0 | — → — (— j) | 3027 / 21.5 | Subtropical chaud à hiver doux |
+| Cairns | AU | CAIRNS AERO (ASN00031011, 2.2 m, 6 km, 30 a) | **3578** | 3589 | E1 × H0 | 24.1 (févr.) | 17.2 | 0 | — → — (— j) | 3598 / 24.1 | Subtropical chaud à hiver doux |
+| Canberra | AU | CANBERRA AIRPORT COMPARISON (ASN00070014, 578.4 m, 7 km, 20 a) | **1592** | 1598 | E2 × H1 | 14 (janv.) | 0.3 | 54.1 | 10 oct. → 27 avr. (199 j) | 1600 / 14 | Tempéré de plaine |
+| Carnarvon | AU | CARNARVON AIRPORT (ASN00006011, 4 m, 1 km, 30 a) | **3257** | 3271 | E1 × H0 | 23.6 (févr.) | 10.8 | 0 | — → — (— j) | 3279 / 23.6 | Aride et désertique |
+| Darwin | AU | DARWIN AIRPORT (ASN00014015, 30.4 m, 7 km, 30 a) | **4002** | 4005 | E0 × H0 | 25.5 (déc.) | 19.3 | 0 | — → — (— j) | 4011 / 25.5 | Tropical de plaine |
+| Geelong | AU | AVALON AIRPORT (ASN00087113, 10.6 m, 17 km, 23 a) | **1620** | 1616 | E2 × H0 | 14.5 (févr.) | 5.2 | 5.5 | 16 août → 14 juin (302 j) | 1668 / 14.8 | Océanique à été doux (hors rayon) |
+| Gold Coast | AU | GOLD COAST SEAWAY (ASN00040764, 3 m, 7 km, 25 a) | **2865** | 2904 | E1 × H0 | 21.9 (janv.) | 12 | 0 | — → — (— j) | 2897 / 21.9 | Subtropical chaud à hiver doux |
+| Hobart | AU | HOBART (ELLERSLIE ROAD) (ASN00094029, 50.5 m, 1 km, 30 a) | **1183** | 1176 | E3 × H0 | 13 (janv.) | 5.1 | 0.5 | 25 juil. → 18 juin (329 j) | 1169 / 12.6 | Océanique frais |
+| Kalgoorlie | AU | KALGOORLIE-BOULDER AIRPORT (ASN00012038, 365.3 m, 5 km, 30 a) | **2717** | 2726 | E1 × H0 | 18.8 (janv.) | 5.7 | 1.9 | 3 août → 23 juin (324 j) | 2626 / 18.2 | Aride et désertique |
+| Launceston | AU | LAUNCESTON (TI TREE BEND) (ASN00091237, 5 m, 2 km, 30 a) | **1244** | 1246 | E3 × H1 | 12.6 (janv.) | 2.5 | 26.6 | 12 sept. → 13 mai (243 j) | 1246 / 12.6 | Océanique frais |
+| Mackay | AU | MACKAY M.O (ASN00033119, 30.3 m, 7 km, 30 a) | **3344** | 3349 | E1 × H0 | 23.9 (janv.) | 13.7 | 0 | — → — (— j) | 3278 / 23.2 | Subtropical chaud à hiver doux |
+| Melbourne | AU | MELBOURNE REGIONAL OFFICE (ASN00086071, 31.2 m, 1 km, 24 a) | **1882** | 1884 | E2 × H0 | 16.4 (févr.) | 7.5 | 0 | — → — (— j) | 1795 / 15.6 | Océanique à été doux |
+| Mount Gambier | AU | MOUNT GAMBIER AERO (ASN00026021, 63 m, 9 km, 30 a) | **1372** | 1368 | E2 × H0 | 12.3 (févr.) | 5.6 | 2.9 | 22 août → 7 juin (288 j) | 1372 / 12.3 | Océanique à été doux |
+| Newcastle (AU) | AU | NEWCASTLE NOBBYS SIGNAL STATIO (ASN00061055, 33 m, 2 km, 27 a) | **2309** | 2348 | E1 × H0 | 20.1 (févr.) | 9.4 | 0 | — → — (— j) | 2354 / 20.1 | Méditerranéen littoral |
+| Perth | AU | PERTH AIRPORT (ASN00009021, 15.4 m, 11 km, 30 a) | **2529** | 2529 | E1 × H0 | 17.9 (févr.) | 8.2 | 0.3 | 20 juil. → 17 juin (332 j) | 2548 / 18.1 | Méditerranéen littoral |
+| Rockhampton | AU | ROCKHAMPTON AERO (ASN00039083, 10.4 m, 3 km, 30 a) | **3391** | 3392 | E1 × H0 | 22.7 (janv.) | 10.6 | 0 | — → — (— j) | 3401 / 22.7 | Subtropical chaud à hiver doux |
+| Sydney | AU | SYDNEY AIRPORT AMO (ASN00066037, 6 m, 9 km, 30 a) | **2445** | 2446 | E1 × H0 | 20 (janv.) | 8.6 | 0 | — → — (— j) | 2443 / 20 | Méditerranéen littoral |
+| Toowoomba | AU | TOOWOOMBA AIRPORT (ASN00041529, 640.9 m, 4 km, 24 a) | **2282** | 2336 | E1 × H0 | 17.7 (janv.) | 6.7 | 1 | 28 juil. → 14 juin (321 j) | 2333 / 17.7 | Méditerranéen littoral |
+| Townsville | AU | TOWNSVILLE AERO (ASN00032040, 4.3 m, 5 km, 30 a) | **3633** | 3645 | E1 × H0 | 24.7 (janv.) | 14 | 0 | — → — (— j) | 3650 / 24.7 | Subtropical chaud à hiver doux |
+| Wollongong | AU | BELLAMBI AWS (ASN00068228, 10 m, 7 km, 22 a) | **2124** | 2173 | E1 × H0 | 19.2 (févr.) | 10.1 | 0 | — → — (— j) | 2099 / 18.1 | Méditerranéen littoral ⚠ |
+| Palikir | FM | POHNPEI WSO (FMW00040504, 36.6 m, 8 km, 30 a) | **3710** | 3710 | E0 × H0 | 24 (févr.) | 22.7 | 0 | — → — (— j) | 3464 / 23.9 | Tropical de plaine |
+| Majuro | MH | MAJURO WBAS AP (RMW00040710, 3 m, 12 km, 30 a) | **3856** | 3857 | E0 × H0 | 25.9 (mai) | 25.7 | 0 | — → — (— j) | 3852 / 25.8 | Tropical de plaine |
+| Acapulco | MX | ACAPULCO DE JUAREZ (SMN) (MXN00012142, 19.8 m, 1 km, 22 a) | **3896** | 3896 | E0 × H0 | 25.1 (juin) | 23.1 | 0 | — → — (— j) | 3920 / 25.1 | Tropical de plaine |
+| Aguascalientes | MX | JESUS MARIA (DGE) (MXN00001090, 1880.6 m, 10 km, 22 a) | **2097** | 2119 | E1 × H1 | 13.6 (juin) | 2.1 | 23 | 28 févr. → 26 nov. (272 j) | 2519 / 16.7 | Tropical d'altitude → **Subtropical humide et méditerranéen intérieur** |
+| Cancún | MX | CANCUN (MXN00023155, 8.8 m, 4 km, 20 a) | **3932** | 3948 | E0 × H0 | 24.3 (juil.) | 19.3 | 0 | — → — (— j) | 3969 / 24.6 | Tropical de plaine |
+| Ciudad Juárez | MX | EL PASO INTL AP (USW00023044, 1202.1 m, 13 km, 30 a) | **3145** | 3142 | E1 × H1 | 22.4 (juil.) | 0.9 | 41.9 | 7 mars → 15 nov. (253 j) | 3181 / 22.7 | Aride et désertique |
+| Culiacán | MX | CULIACAN (DGE) (MXN00025015, 59.7 m, 2 km, 22 a) | **3938** | 3987 | E1 × H0 | 24.3 (juil.) | 11.5 | 0 | — → — (— j) | 4080 / 24.7 | Subtropical chaud à hiver doux |
+| Guadalajara | MX | LA EXPERIENCIA (MXN00014329, 1549.9 m, 7 km, 20 a) | **2655** | 2672 | T × H0 | 16.8 (juin) | 7.8 | 0.1 | — → 14 déc. (— j) | 2674 / 17.2 | Tropical d'altitude |
+| Hermosillo | MX | HERMOSILLO II (DGE) (MXN00026139, 221 m, 2 km, 22 a) | **4134** | 4149 | E1 × H0 | 25.7 (juil.) | 10.1 | 0.1 | 4 févr. → — (— j) | 4336 / 26.2 | Aride et désertique |
+| León (MX) | MX | LEON (DGE) (MXN00011095, 1827.9 m, 1 km, 22 a) | **2498** | 2508 | T × H0 | 16.4 (juin) | 7.8 | 0.1 | — → 13 déc. (— j) | 2601 / 16.8 | Tropical d'altitude |
+| Mazatlán | MX | SIQUEROS (MXN00025119, 39.9 m, 23 km, 22 a) | **3840** | 3859 | E1 × H0 | 23.7 (juil.) | 11.5 | 0.1 | 5 févr. → — (— j) | 3732 / 25.5 | Subtropical chaud à hiver doux (hors rayon) |
+| Mexicali | MX | MEXICALI (DGE) (MXN00002033, 2.7 m, 3 km, 22 a) | **4126** | 4164 | E1 × H0 | 26.8 (août) | 6.9 | 0.4 | 27 janv. → 22 déc. (328 j) | 4268 / 27.3 | Aride et désertique |
+| Oaxaca | MX | JALAPA DEL VALLE (MXN00020044, 1741.9 m, 15 km, 20 a) | **1971** | 1961 | T × H0 | 13.4 (juin) | 7.6 | 0.2 | 8 janv. → 30 déc. (356 j) | 2900 / 16.7 | Tropical d'altitude |
+| San Cristóbal de las Casas | MX | CHILIL (MXN00007036, 2265.9 m, 18 km, 21 a) | **1052** | 1074 | E3 × H0 | 9.4 (sept.) | 5.3 | 14.8 | 14 mars → 31 oct. (231 j) | 1406 / 11.9 | Tropical d'altitude ⚠ (hors rayon) |
+| San Luis Potosí | MX | SAN LUIS POTOSI (DGE) (MXN00024069, 1869.9 m, 1 km, 20 a) | **2096** | 2147 | T × H0 | 15.3 (juin) | 6.7 | 1 | 8 févr. → 19 déc. (314 j) | 1980 / 14.1 | Tropical d'altitude |
+| Tijuana | MX | SAN DIEGO BROWN FLD (USW00003178, 158.8 m, 8 km, 23 a) | **1995** | 2009 | E1 × H0 | 17.1 (août) | 6.6 | 0.7 | 20 janv. → 15 déc. (328 j) | 2155 / 17.5 | Méditerranéen littoral ⚠ |
+| Torreón | MX | CIUDAD LERDO (DGE) (MXN00010108, 1140 m, 10 km, 22 a) | **3308** | 3319 | E1 × H0 | 21.1 (juil.) | 6.2 | 3.5 | 1 févr. → 12 déc. (314 j) | 3406 / 20.8 | Aride et désertique |
+| Veracruz | MX | EL TEJAR (MXN00030056, 9.8 m, 13 km, 21 a) | **3577** | 3578 | E1 × H0 | 22.9 (juin) | 15.6 | 0 | — → — (— j) | 3675 / 24.8 | Tropical de plaine → **Subtropical chaud à hiver doux** |
+| San Juan | PR | SAN JUAN L M MARIN INTL AP (RQW00011641, 3 m, 11 km, 30 a) | **3865** | 3866 | E0 × H0 | 25.4 (août) | 22.1 | 0 | — → — (— j) | 3868 / 25.4 | Tropical de plaine |
+| Koror | PW | KOROR (PSW00040309, 27.4 m, 1 km, 27 a) | **3845** | 3844 | E0 × H0 | 24.8 (oct.) | 24.3 | 0 | — → — (— j) | 3785 / 25.1 | Tropical de plaine |
+| Anchorage | US(AK) | ANCHORAGE MERRILL FLD (USW00026409, 38.4 m, 2 km, 23 a) | **536** | 467 | E4 × H2 | 12.2 (juil.) | -13 | 183.4 | 30 avr. → 25 sept. (147 j) | 394 / 11.6 | Subarctique → **Subarctique et subpolaire** |
+| Fairbanks | US(AK) | FAIRBANKS AP #2 (USC00502965, 130.1 m, 8 km, 20 a) | **465** | 414 | E4 × H2 | 9.9 (juil.) | -26.6 | 234.6 | 23 mai → 31 août (100 j) | 533 / 11.7 | Subarctique → **Subarctique et subpolaire** |

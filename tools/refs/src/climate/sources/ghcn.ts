@@ -72,16 +72,27 @@ export function inventoryYears(e: Partial<Record<Element, Span>> | undefined): n
  * Station d'aéroport (ou de première classe, synoptique) : référence de la ville quand elle est à ≤ 15 km
  * — cohérence avec les boîtes Wikipédia des autres villes du CSV, valeur conservatrice hors du centre.
  * Reconnue (1) à son nom (AP, INTL — ou INT, nom tronqué à 30 caractères —, FLD, AIRFIELD, RGNL, MUNI,
- * AFB, NAS, AAF, MCAS, ASOS, AIR TERMINAL, JETPORT), (2) au préfixe d'identifiant `USW` (stations de
+ * AFB, NAS, AAF, MCAS, ASOS, AIR TERMINAL, JETPORT, et hors des États-Unis les formes rencontrées dans
+ * le catalogue : AIRPORT, AIRSTRIP, AERO (Argentine), AERODROME / AERODROM / AERODROMO, AEROPUERTO,
+ * AEROPORTO, AEROPORT, AEROPARQUE, FAP (aéroports péruviens « Capitán FAP … »), LENTOASEMA et
+ * LENTOKENTTA (Finlande), LUFTHAVN (Norvège, Danemark), FLYGPLATS (Suède), FLUGPLATZ / FLUGHAFEN,
+ * HAVALIMANI (Turquie), INT'L — ainsi qu'un de ces mots tronqué en fin de nom : « WOLLONGONG AIRPOR »,
+ * « SAO PAULO (AEROPORT », « HELSINKI-VANTAAN LENTOA »), (2) au préfixe d'identifiant `USW` (stations de
  * première classe du réseau américain, presque toutes des aéroports ASOS : « BUFFALO », « DULUTH »,
  * « DENVER-STAPLETON »), (3) hors des États-Unis, à un identifiant OMM non vide (station synoptique,
  * le plus souvent l'aéroport). Un nom seul suffit (chaîne) pour les tests de nom. `airportTier` :
  * 1 = aéroport par le nom, 2 = première classe / OMM au nom nu (peut être un poste de centre-ville :
  * Central Park, Camp Mabry — d'où le rang 2, derrière un vrai aéroport), 0 = autre station.
+ * Le suffixe « A » des stations canadiennes n'est pas retenu (le Canada a sa source nationale, et en
+ * Suède « HOLMOGADD A » est une station automatique).
  */
+const AIRPORT_WORDS = "AP|ARPT|AIRPORT|AIRPT|AIRSTRIP|AIRFIELD|AIRPARK|INTL?|INT'L|FLD|FIELD|RGNL|MUNI|AFB|NAS|AAF|MCAS|ASOS|AIR TERMINAL|JETPORT|AERO|AEROP|AERODROME|AERODROMO?|AEROPUERTO|AEROPORTO?|AEROPARQUE|FAP|LENTOASEMA|LENTOKENTTA|LUFTHAVN|FLYGPLATS|FLUGPLATZ|FLUGHAFEN|HAVALIMANI";
+const AIRPORT_NAME = new RegExp(`(^|[\\s\\-/(.,])(${AIRPORT_WORDS})($|[\\s\\-/).,])`);
+/** Mot d'aéroport tronqué par la limite de 30 caractères du catalogue (au moins 4 lettres, en fin de nom). */
+const AIRPORT_TRUNCATED = /(^|[\s\-/(.,])(AIRP[A-Z]*|AERO[A-Z]*|LENTO[A-Z]*|LUFTH[A-Z]*|FLYGP[A-Z]*|FLUGP[A-Z]*|FLUGH[A-Z]*|HAVAL[A-Z]*)$/;
 export function airportTier(st: GhcnStation | string): 0 | 1 | 2 {
   const name = typeof st === 'string' ? st : st.name;
-  if (/(^|[\s\-/])(AP|ARPT|AIRPORT|AIRPT|AIRFIELD|AIRPARK|INTL?|FLD|FIELD|RGNL|MUNI|AFB|NAS|AAF|MCAS|ASOS|AIR TERMINAL|JETPORT)($|[\s\-/])/.test(name)) return 1;
+  if (AIRPORT_NAME.test(name) || AIRPORT_TRUNCATED.test(name)) return 1;
   if (typeof st === 'string') return 0;
   return st.id.startsWith('USW') || (!st.id.startsWith('US') && st.wmo !== '') ? 2 : 0;
 }

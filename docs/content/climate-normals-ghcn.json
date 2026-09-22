@@ -1,5 +1,5 @@
 {
- "_about": "Normales 1991-2020 des villes de référence sans source nationale (filet mondial, par pays : `country` = code pays du CSV), calculées sur les observations quotidiennes GHCN-Daily de la NOAA (NCEI, www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/, readme.txt § III ; données distribuées sans restriction d'usage, œuvre du gouvernement des États-Unis — mention « NOAA NCEI, GHCN-Daily », Menne et al. 2012, doi:10.7289/V5D21VHZ) par tools/refs (src/climate/normals-ghcn.ts, liste data/normals-cities-ghcn.json, source sources/ghcn.ts, cœur normals.ts) — mêmes grandeurs que climate-normals-fr.json (résolution quotidienne : GDD quotidien, dates de gelées, jours sans gel). TN = TMIN, TX = TMAX, TM = (TMIN + TMAX) / 2 (TAVG non utilisé), RR = PRCP ; valeur rejetée par un contrôle qualité (Q_FLAG) = manquante. Station la plus proche à 30 km au plus (pénalité d'altitude 1 km par 10 m) comptant au moins 20 années complètes (≥ 330 jours de TN et de TM) vérifiées sur les données ; règle aéroport-d'abord (une station d'aéroport à ≤ 15 km — nom, préfixe USW ou identifiant OMM — avec ≥ 20 années complètes est la référence quelle que soit la station la plus proche ; la note nomme la station plus proche écartée) ; villes sans station : missing avec la raison.",
+ "_about": "Normales 1991-2020 des villes de référence sans source nationale (filet mondial, par pays : `country` = code pays du CSV), calculées sur les observations quotidiennes GHCN-Daily de la NOAA (NCEI, www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/, readme.txt § III ; données distribuées sans restriction d'usage, œuvre du gouvernement des États-Unis — mention « NOAA NCEI, GHCN-Daily », Menne et al. 2012, doi:10.7289/V5D21VHZ) par tools/refs (src/climate/normals-ghcn.ts, liste data/normals-cities-ghcn.json, source sources/ghcn.ts, cœur normals.ts) — mêmes grandeurs que climate-normals-fr.json (résolution quotidienne : GDD quotidien, dates de gelées, jours sans gel). TN = TMIN, TX = TMAX, TM = (TMIN + TMAX) / 2 (TAVG non utilisé), RR = PRCP ; valeur rejetée par un contrôle qualité (Q_FLAG) = manquante. Station la plus proche à 30 km au plus (pénalité d'altitude 1 km par 10 m) comptant au moins 20 années complètes (≥ 330 jours de TN et de TM) vérifiées sur les données ; règle aéroport-d'abord (une station d'aéroport à ≤ 15 km — nom, préfixe USW ou identifiant OMM — avec ≥ 20 années complètes est la référence quelle que soit la station la plus proche ; la note nomme la station plus proche écartée) ; hémisphère Sud (latitude < 0) : été octobre-avril, gelées de printemps juillet-décembre ; villes sans station : missing avec la raison.",
  "generated": "2026-09-22",
  "cities": [
   {
@@ -10751,6 +10751,6085 @@
    "dryMonths": 0,
    "distanceKm": 5,
    "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00003904 COLLEGE STN EASTERWOOD FLD à 5 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Mexico",
+   "missing": true,
+   "country": "MX",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MEXICO CITY (MXM00076680, 6.6 km) : 2 a ; GRAN CANAL KM. 06+250 (MXN00009029, 6.3 km) : 18 a ; SAN JUAN DE ARAGON (MXN00009043, 6.8 km) : 18 a ; PUENTE LA LLAVE (MXN00009068, 8.2 km) : 12 a ; COLONIA EDUCACION (MXN00009071, 10.6 km) : 14 a)"
+  },
+  {
+   "name": "Guadalajara",
+   "country": "MX",
+   "station": "LA EXPERIENCIA",
+   "id": "MXN00014329",
+   "lat": 20.6667,
+   "lon": -103.2833,
+   "alt": 1549.9,
+   "years": 20,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 7.8,
+     "tx": 25.5,
+     "tm": 16.6,
+     "rr": 15.8
+    },
+    {
+     "tn": 9.3,
+     "tx": 27.7,
+     "tm": 18.5,
+     "rr": 3
+    },
+    {
+     "tn": 10.9,
+     "tx": 30,
+     "tm": 20.5,
+     "rr": 2.3
+    },
+    {
+     "tn": 13.3,
+     "tx": 32.2,
+     "tm": 22.8,
+     "rr": 4.2
+    },
+    {
+     "tn": 15.6,
+     "tx": 33.5,
+     "tm": 24.6,
+     "rr": 25.5
+    },
+    {
+     "tn": 16.8,
+     "tx": 31.1,
+     "tm": 23.9,
+     "rr": 194.9
+    },
+    {
+     "tn": 15.9,
+     "tx": 28,
+     "tm": 21.9,
+     "rr": 268.5
+    },
+    {
+     "tn": 15.7,
+     "tx": 27.9,
+     "tm": 21.8,
+     "rr": 199.8
+    },
+    {
+     "tn": 15.7,
+     "tx": 27.7,
+     "tm": 21.7,
+     "rr": 166.9
+    },
+    {
+     "tn": 13.9,
+     "tx": 27.7,
+     "tm": 20.8,
+     "rr": 56.7
+    },
+    {
+     "tn": 10.5,
+     "tx": 27.1,
+     "tm": 18.8,
+     "rr": 8.3
+    },
+    {
+     "tn": 8.6,
+     "tx": 25.8,
+     "tm": 17.2,
+     "rr": 4.6
+    }
+   ],
+   "tnWarm": 16.8,
+   "warmMonth": "juin",
+   "txWarm": 31.1,
+   "tnCold": 7.8,
+   "coldMonth": "janv.",
+   "monthsTn12": 7,
+   "monthsTn18": 0,
+   "gddSummerDaily": 2655,
+   "gddYearDaily": 3886,
+   "gddSummerMonthly": 2672,
+   "frostDays": 0.1,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": "14 déc.",
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 20,
+   "rrYear": 950,
+   "rrWarmHalf": 860,
+   "dryMonths": 7,
+   "distanceKm": 7,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station MXN00014329 LA EXPERIENCIA à 7 km, 20 années complètes 1991-2020",
+   "note": "GUADALAJARA (MXM00076612, 5.8 km) n'a que 0 années complètes 1991-2020 ; GUADALAJARA (DGE) (MXN00014066, 1.9 km) n'a que 19 années complètes 1991-2020 ; ZAPOPAN (MXN00014169, 5.7 km) n'a que 18 années complètes 1991-2020"
+  },
+  {
+   "name": "Monterrey",
+   "missing": true,
+   "country": "MX",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MONTERREY (CITY) (MXM00076393, 5.7 km) : 4 a ; EL CERRITO (MXN00019015, 24.5 km) : 14 a ; APODACA (MXN00019004, 17.3 km) : 8 a ; LA HUASTEQUITA (MXN00019096, 14.5 km) : 18 a ; SALINAS VICTORIA (MXN00019134, 29.7 km) : 17 a)"
+  },
+  {
+   "name": "Oaxaca",
+   "country": "MX",
+   "station": "JALAPA DEL VALLE",
+   "id": "MXN00020044",
+   "lat": 17.05,
+   "lon": -96.8667,
+   "alt": 1741.9,
+   "years": 20,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 7.6,
+     "tx": 23.4,
+     "tm": 15.5,
+     "rr": 2.2
+    },
+    {
+     "tn": 8.2,
+     "tx": 24.8,
+     "tm": 16.5,
+     "rr": 4.4
+    },
+    {
+     "tn": 9.7,
+     "tx": 26.7,
+     "tm": 18.2,
+     "rr": 9
+    },
+    {
+     "tn": 11.6,
+     "tx": 27.7,
+     "tm": 19.7,
+     "rr": 39.8
+    },
+    {
+     "tn": 12.6,
+     "tx": 27.9,
+     "tm": 20.3,
+     "rr": 74.6
+    },
+    {
+     "tn": 13.4,
+     "tx": 26.2,
+     "tm": 19.8,
+     "rr": 155.5
+    },
+    {
+     "tn": 12.6,
+     "tx": 24.8,
+     "tm": 18.7,
+     "rr": 128.9
+    },
+    {
+     "tn": 12.7,
+     "tx": 25,
+     "tm": 18.8,
+     "rr": 155.7
+    },
+    {
+     "tn": 13.1,
+     "tx": 24.5,
+     "tm": 18.8,
+     "rr": 147.7
+    },
+    {
+     "tn": 11.7,
+     "tx": 24.4,
+     "tm": 18.1,
+     "rr": 70.9
+    },
+    {
+     "tn": 9.1,
+     "tx": 23.8,
+     "tm": 16.4,
+     "rr": 10.3
+    },
+    {
+     "tn": 7.6,
+     "tx": 23.4,
+     "tm": 15.5,
+     "rr": 5
+    }
+   ],
+   "tnWarm": 13.4,
+   "warmMonth": "juin",
+   "txWarm": 26.2,
+   "tnCold": 7.6,
+   "coldMonth": "déc.",
+   "monthsTn12": 5,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1971,
+   "gddYearDaily": 2940,
+   "gddSummerMonthly": 1961,
+   "frostDays": 0.2,
+   "lastSpringFrost": "8 janv.",
+   "firstAutumnFrost": "30 déc.",
+   "frostFreeDays": 356,
+   "yearsWithoutSpringFrost": 19,
+   "rrYear": 801,
+   "rrWarmHalf": 702,
+   "dryMonths": 5,
+   "distanceKm": 15,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station MXN00020044 JALAPA DEL VALLE à 15 km, 20 années complètes 1991-2020",
+   "note": "OAXACA  OAX. (MXM00076775, 1.5 km) n'a que 0 années complètes 1991-2020 ; ZAACHILA (MXN00020354, 14.8 km) n'a que 14 années complètes 1991-2020 ; ETLA (MXN00020034, 16.7 km) n'a que 17 années complètes 1991-2020 ; SANTO DOMINGO BARRIO BAJO (MXN00020258, 16.1 km) n'a que 4 années complètes 1991-2020"
+  },
+  {
+   "name": "Mérida (MX)",
+   "missing": true,
+   "country": "MX",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (AEROP.INTERNACIONAL (MXM00076644, 3.3 km) : 5 a ; MERIDA SANTIAGO (MXN00031079, 4.5 km) : 11 a)"
+  },
+  {
+   "name": "Tijuana",
+   "country": "MX",
+   "station": "SAN DIEGO BROWN FLD",
+   "id": "USW00003178",
+   "lat": 32.5758,
+   "lon": -116.9939,
+   "alt": 158.8,
+   "years": 23,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 6.8,
+     "tx": 19.7,
+     "tm": 13.2,
+     "rr": 37
+    },
+    {
+     "tn": 7.1,
+     "tx": 19.2,
+     "tm": 13.1,
+     "rr": 52
+    },
+    {
+     "tn": 8.4,
+     "tx": 20,
+     "tm": 14.2,
+     "rr": 27.7
+    },
+    {
+     "tn": 9.9,
+     "tx": 21.1,
+     "tm": 15.5,
+     "rr": 22.6
+    },
+    {
+     "tn": 12.5,
+     "tx": 22.1,
+     "tm": 17.3,
+     "rr": 8.2
+    },
+    {
+     "tn": 14.6,
+     "tx": 23.6,
+     "tm": 19.1,
+     "rr": 1.4
+    },
+    {
+     "tn": 16.6,
+     "tx": 25.9,
+     "tm": 21.2,
+     "rr": 0.9
+    },
+    {
+     "tn": 17.1,
+     "tx": 26.9,
+     "tm": 22,
+     "rr": 0.5
+    },
+    {
+     "tn": 16.1,
+     "tx": 26.9,
+     "tm": 21.5,
+     "rr": 3.6
+    },
+    {
+     "tn": 13.1,
+     "tx": 25.1,
+     "tm": 19.1,
+     "rr": 13
+    },
+    {
+     "tn": 9.4,
+     "tx": 22.3,
+     "tm": 15.8,
+     "rr": 23.4
+    },
+    {
+     "tn": 6.6,
+     "tx": 19.4,
+     "tm": 13,
+     "rr": 42.7
+    }
+   ],
+   "tnWarm": 17.1,
+   "warmMonth": "août",
+   "txWarm": 26.9,
+   "tnCold": 6.6,
+   "coldMonth": "déc.",
+   "monthsTn12": 6,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1995,
+   "gddYearDaily": 2591,
+   "gddSummerMonthly": 2009,
+   "frostDays": 0.7,
+   "lastSpringFrost": "20 janv.",
+   "firstAutumnFrost": "15 déc.",
+   "frostFreeDays": 328,
+   "yearsWithoutSpringFrost": 18,
+   "rrYear": 228,
+   "rrWarmHalf": 37,
+   "dryMonths": 9,
+   "distanceKm": 8,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00003178 SAN DIEGO BROWN FLD à 8 km, 23 années complètes 1991-2020"
+  },
+  {
+   "name": "Hermosillo",
+   "country": "MX",
+   "station": "HERMOSILLO II (DGE)",
+   "id": "MXN00026139",
+   "lat": 29.0833,
+   "lon": -110.95,
+   "alt": 221,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 10.3,
+     "tx": 24.2,
+     "tm": 17.2,
+     "rr": 11.8
+    },
+    {
+     "tn": 11.1,
+     "tx": 25.3,
+     "tm": 18.2,
+     "rr": 18
+    },
+    {
+     "tn": 13.2,
+     "tx": 28.8,
+     "tm": 21,
+     "rr": 6.1
+    },
+    {
+     "tn": 15.6,
+     "tx": 32.1,
+     "tm": 23.8,
+     "rr": 3.8
+    },
+    {
+     "tn": 19.4,
+     "tx": 36.3,
+     "tm": 27.9,
+     "rr": 2.2
+    },
+    {
+     "tn": 23.7,
+     "tx": 39.7,
+     "tm": 31.7,
+     "rr": 4.9
+    },
+    {
+     "tn": 25.7,
+     "tx": 39.1,
+     "tm": 32.4,
+     "rr": 93.6
+    },
+    {
+     "tn": 25.5,
+     "tx": 38.3,
+     "tm": 31.9,
+     "rr": 99
+    },
+    {
+     "tn": 24.6,
+     "tx": 37.5,
+     "tm": 31,
+     "rr": 64.9
+    },
+    {
+     "tn": 19.9,
+     "tx": 33.9,
+     "tm": 26.9,
+     "rr": 19.5
+    },
+    {
+     "tn": 14.3,
+     "tx": 28.6,
+     "tm": 21.5,
+     "rr": 21.7
+    },
+    {
+     "tn": 10.1,
+     "tx": 23.7,
+     "tm": 16.9,
+     "rr": 20.5
+    }
+   ],
+   "tnWarm": 25.7,
+   "warmMonth": "juil.",
+   "txWarm": 39.1,
+   "tnCold": 10.1,
+   "coldMonth": "déc.",
+   "monthsTn12": 9,
+   "monthsTn18": 6,
+   "gddSummerDaily": 4134,
+   "gddYearDaily": 5489,
+   "gddSummerMonthly": 4149,
+   "frostDays": 0.1,
+   "lastSpringFrost": "4 févr.",
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 21,
+   "rrYear": 365,
+   "rrWarmHalf": 268,
+   "dryMonths": 9,
+   "distanceKm": 2,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station MXN00026139 HERMOSILLO II (DGE) à 2 km, 22 années complètes 1991-2020",
+   "note": "GENERAL IGNACIO P GARCIA INTL (MXM00076160, 7.9 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Chihuahua",
+   "missing": true,
+   "country": "MX",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CHIHUAHUA (MXM00076225, 0.6 km) : 0 a)"
+  },
+  {
+   "name": "León (MX)",
+   "country": "MX",
+   "station": "LEON (DGE)",
+   "id": "MXN00011095",
+   "lat": 21.1333,
+   "lon": -101.6833,
+   "alt": 1827.9,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 7.8,
+     "tx": 23.8,
+     "tm": 15.8,
+     "rr": 15.4
+    },
+    {
+     "tn": 9.2,
+     "tx": 25.9,
+     "tm": 17.6,
+     "rr": 14.7
+    },
+    {
+     "tn": 11.3,
+     "tx": 28.5,
+     "tm": 19.9,
+     "rr": 4.8
+    },
+    {
+     "tn": 13.7,
+     "tx": 30.7,
+     "tm": 22.2,
+     "rr": 8
+    },
+    {
+     "tn": 15.7,
+     "tx": 31.8,
+     "tm": 23.7,
+     "rr": 23.4
+    },
+    {
+     "tn": 16.4,
+     "tx": 29.7,
+     "tm": 23.1,
+     "rr": 109.8
+    },
+    {
+     "tn": 15.1,
+     "tx": 27.4,
+     "tm": 21.2,
+     "rr": 185.6
+    },
+    {
+     "tn": 15.1,
+     "tx": 27.5,
+     "tm": 21.3,
+     "rr": 162.4
+    },
+    {
+     "tn": 14.8,
+     "tx": 26.9,
+     "tm": 20.9,
+     "rr": 118
+    },
+    {
+     "tn": 12.6,
+     "tx": 26.9,
+     "tm": 19.7,
+     "rr": 37.2
+    },
+    {
+     "tn": 10,
+     "tx": 25.6,
+     "tm": 17.8,
+     "rr": 6.9
+    },
+    {
+     "tn": 8.5,
+     "tx": 24.4,
+     "tm": 16.4,
+     "rr": 5
+    }
+   ],
+   "tnWarm": 16.4,
+   "warmMonth": "juin",
+   "txWarm": 29.7,
+   "tnCold": 7.8,
+   "coldMonth": "janv.",
+   "monthsTn12": 7,
+   "monthsTn18": 0,
+   "gddSummerDaily": 2498,
+   "gddYearDaily": 3624,
+   "gddSummerMonthly": 2508,
+   "frostDays": 0.1,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": "13 déc.",
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 22,
+   "rrYear": 692,
+   "rrWarmHalf": 607,
+   "dryMonths": 7,
+   "distanceKm": 1,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station MXN00011095 LEON (DGE) à 1 km, 22 années complètes 1991-2020"
+  },
+  {
+   "name": "Querétaro",
+   "missing": true,
+   "country": "MX",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (E.T.A. 128 CARRILLO (MXN00022027, 4.9 km) : 19 a ; QUERETARO (DGE) (MXN00022063, 3.3 km) : 6 a ; EL PUEBLITO (MXN00022006, 9.2 km) : 13 a ; EL BATAN (MXN00022004, 10.2 km) : 19 a)"
+  },
+  {
+   "name": "Puebla",
+   "missing": true,
+   "country": "MX",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (HERMANOS SERDAN INTL (MXM00076685, 21.1 km) : 0 a)"
+  },
+  {
+   "name": "Toluca",
+   "missing": true,
+   "country": "MX",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TOLUCA (OBS) (MXM00076675, 4.9 km) : 13 a ; OBSERVATORIO UAEM (MXN00015367, 0.6 km) : 14 a ; CALIXTLAHUACA (MXN00015203, 6 km) : 18 a ; NUEVA SANTA ELENA (MXN00015063, 12.9 km) : 15 a ; SAN FRANCISCO TLALCILALCALPAN (MXN00015089, 11.9 km) : 18 a)"
+  },
+  {
+   "name": "Veracruz",
+   "country": "MX",
+   "station": "EL TEJAR",
+   "id": "MXN00030056",
+   "lat": 19.0667,
+   "lon": -96.15,
+   "alt": 9.8,
+   "years": 21,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 15.6,
+     "tx": 25.6,
+     "tm": 20.6,
+     "rr": 28.9
+    },
+    {
+     "tn": 16.1,
+     "tx": 26.9,
+     "tm": 21.5,
+     "rr": 14.5
+    },
+    {
+     "tn": 17.9,
+     "tx": 29.4,
+     "tm": 23.7,
+     "rr": 7.5
+    },
+    {
+     "tn": 20.1,
+     "tx": 31.8,
+     "tm": 26,
+     "rr": 21.9
+    },
+    {
+     "tn": 22.3,
+     "tx": 33.4,
+     "tm": 27.8,
+     "rr": 56.7
+    },
+    {
+     "tn": 22.9,
+     "tx": 32.9,
+     "tm": 27.9,
+     "rr": 250.1
+    },
+    {
+     "tn": 22.2,
+     "tx": 31.6,
+     "tm": 26.9,
+     "rr": 338.2
+    },
+    {
+     "tn": 22.2,
+     "tx": 31.5,
+     "tm": 26.8,
+     "rr": 363.4
+    },
+    {
+     "tn": 22,
+     "tx": 30.9,
+     "tm": 26.4,
+     "rr": 325.3
+    },
+    {
+     "tn": 20.5,
+     "tx": 29.8,
+     "tm": 25.2,
+     "rr": 177.9
+    },
+    {
+     "tn": 18.3,
+     "tx": 27.7,
+     "tm": 23,
+     "rr": 67.5
+    },
+    {
+     "tn": 16.3,
+     "tx": 25.9,
+     "tm": 21.1,
+     "rr": 27.1
+    }
+   ],
+   "tnWarm": 22.9,
+   "warmMonth": "juin",
+   "txWarm": 32.9,
+   "tnCold": 15.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 12,
+   "monthsTn18": 8,
+   "gddSummerDaily": 3577,
+   "gddYearDaily": 5340,
+   "gddSummerMonthly": 3578,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 21,
+   "rrYear": 1678,
+   "rrWarmHalf": 1356,
+   "dryMonths": 5,
+   "distanceKm": 13,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station MXN00030056 EL TEJAR à 13 km, 21 années complètes 1991-2020",
+   "note": "HACIENDA YLANG YLANG VERACRUZ (MXM00076692, 4.4 km) n'a que 3 années complètes 1991-2020"
+  },
+  {
+   "name": "Tuxtla Gutiérrez",
+   "missing": true,
+   "country": "MX",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TUXTLA GUTIERREZ (DGE) (MXN00007202, 0.4 km) : 15 a ; PUENTE COLGANTE (MXN00007134, 10.8 km) : 14 a ; BOMBANA (CFE) (MXN00007016, 22.6 km) : 9 a ; BERRIOZABAL (MXN00007372, 14.7 km) : 12 a)"
+  },
+  {
+   "name": "San Cristóbal de las Casas",
+   "country": "MX",
+   "station": "CHILIL",
+   "id": "MXN00007036",
+   "lat": 16.6667,
+   "lon": -92.4833,
+   "alt": 2265.9,
+   "years": 21,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 5.3,
+     "tx": 19.8,
+     "tm": 12.6,
+     "rr": 33.3
+    },
+    {
+     "tn": 5.4,
+     "tx": 20.6,
+     "tm": 13,
+     "rr": 22.5
+    },
+    {
+     "tn": 6.8,
+     "tx": 21.2,
+     "tm": 14,
+     "rr": 27.7
+    },
+    {
+     "tn": 7.2,
+     "tx": 22,
+     "tm": 14.6,
+     "rr": 58.3
+    },
+    {
+     "tn": 8.2,
+     "tx": 22,
+     "tm": 15.1,
+     "rr": 139.6
+    },
+    {
+     "tn": 9,
+     "tx": 21.2,
+     "tm": 15.1,
+     "rr": 248.1
+    },
+    {
+     "tn": 9,
+     "tx": 21.2,
+     "tm": 15.1,
+     "rr": 163.5
+    },
+    {
+     "tn": 9.4,
+     "tx": 21.3,
+     "tm": 15.3,
+     "rr": 214.4
+    },
+    {
+     "tn": 9.4,
+     "tx": 21.3,
+     "tm": 15.3,
+     "rr": 259.9
+    },
+    {
+     "tn": 8.3,
+     "tx": 20.8,
+     "tm": 14.6,
+     "rr": 138.9
+    },
+    {
+     "tn": 6,
+     "tx": 20.3,
+     "tm": 13.1,
+     "rr": 60.7
+    },
+    {
+     "tn": 5.6,
+     "tx": 20,
+     "tm": 12.8,
+     "rr": 33.9
+    }
+   ],
+   "tnWarm": 9.4,
+   "warmMonth": "sept.",
+   "txWarm": 21.3,
+   "tnCold": 5.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1052,
+   "gddYearDaily": 1545,
+   "gddSummerMonthly": 1074,
+   "frostDays": 14.8,
+   "lastSpringFrost": "14 mars",
+   "firstAutumnFrost": "31 oct.",
+   "frostFreeDays": 231,
+   "yearsWithoutSpringFrost": 11,
+   "rrYear": 1372,
+   "rrWarmHalf": 1084,
+   "dryMonths": 2,
+   "distanceKm": 18,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station MXN00007036 CHILIL à 18 km, 21 années complètes 1991-2020",
+   "note": "SN. CRISTOBAL LAS CASAS  CHIS (MXM00076845, 2.3 km) n'a que 12 années complètes 1991-2020 ; LA CABAA (MXN00007087, 4.1 km) n'a que 12 années complètes 1991-2020"
+  },
+  {
+   "name": "Cancún",
+   "country": "MX",
+   "station": "CANCUN",
+   "id": "MXN00023155",
+   "lat": 21.15,
+   "lon": -86.8167,
+   "alt": 8.8,
+   "years": 20,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 19.3,
+     "tx": 28.1,
+     "tm": 23.7,
+     "rr": 108.8
+    },
+    {
+     "tn": 19.8,
+     "tx": 29.3,
+     "tm": 24.5,
+     "rr": 57.8
+    },
+    {
+     "tn": 20.6,
+     "tx": 30.7,
+     "tm": 25.6,
+     "rr": 41.9
+    },
+    {
+     "tn": 22.1,
+     "tx": 32.3,
+     "tm": 27.2,
+     "rr": 38.9
+    },
+    {
+     "tn": 23.5,
+     "tx": 33.6,
+     "tm": 28.5,
+     "rr": 86
+    },
+    {
+     "tn": 24.3,
+     "tx": 33.5,
+     "tm": 28.9,
+     "rr": 159.7
+    },
+    {
+     "tn": 24.3,
+     "tx": 34.1,
+     "tm": 29.2,
+     "rr": 79.8
+    },
+    {
+     "tn": 24.3,
+     "tx": 34.5,
+     "tm": 29.4,
+     "rr": 94.7
+    },
+    {
+     "tn": 23.9,
+     "tx": 33.6,
+     "tm": 28.7,
+     "rr": 179.5
+    },
+    {
+     "tn": 22.9,
+     "tx": 31.3,
+     "tm": 27.1,
+     "rr": 241.4
+    },
+    {
+     "tn": 21.4,
+     "tx": 29.5,
+     "tm": 25.4,
+     "rr": 116.7
+    },
+    {
+     "tn": 20,
+     "tx": 28.5,
+     "tm": 24.3,
+     "rr": 81.1
+    }
+   ],
+   "tnWarm": 24.3,
+   "warmMonth": "juil.",
+   "txWarm": 34.1,
+   "tnCold": 19.3,
+   "coldMonth": "janv.",
+   "monthsTn12": 12,
+   "monthsTn18": 12,
+   "gddSummerDaily": 3932,
+   "gddYearDaily": 6136,
+   "gddSummerMonthly": 3948,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 20,
+   "rrYear": 1271,
+   "rrWarmHalf": 639,
+   "dryMonths": 0,
+   "distanceKm": 4,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station MXN00023155 CANCUN à 4 km, 20 années complètes 1991-2020"
+  },
+  {
+   "name": "Culiacán",
+   "country": "MX",
+   "station": "CULIACAN (DGE)",
+   "id": "MXN00025015",
+   "lat": 24.7833,
+   "lon": -107.3833,
+   "alt": 59.7,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 11.5,
+     "tx": 27.9,
+     "tm": 19.7,
+     "rr": 16.8
+    },
+    {
+     "tn": 11.9,
+     "tx": 29,
+     "tm": 20.5,
+     "rr": 12.5
+    },
+    {
+     "tn": 13,
+     "tx": 30.9,
+     "tm": 22,
+     "rr": 2.4
+    },
+    {
+     "tn": 15.5,
+     "tx": 33.3,
+     "tm": 24.4,
+     "rr": 1.7
+    },
+    {
+     "tn": 19.2,
+     "tx": 35.8,
+     "tm": 27.5,
+     "rr": 0.3
+    },
+    {
+     "tn": 24.1,
+     "tx": 36.8,
+     "tm": 30.4,
+     "rr": 13.8
+    },
+    {
+     "tn": 24.3,
+     "tx": 36.2,
+     "tm": 30.3,
+     "rr": 166.8
+    },
+    {
+     "tn": 24,
+     "tx": 35.6,
+     "tm": 29.8,
+     "rr": 213.6
+    },
+    {
+     "tn": 23.9,
+     "tx": 35.2,
+     "tm": 29.5,
+     "rr": 160
+    },
+    {
+     "tn": 21.4,
+     "tx": 35.4,
+     "tm": 28.4,
+     "rr": 42.3
+    },
+    {
+     "tn": 16.4,
+     "tx": 32.1,
+     "tm": 24.2,
+     "rr": 16.9
+    },
+    {
+     "tn": 12.4,
+     "tx": 28.3,
+     "tm": 20.3,
+     "rr": 14.6
+    }
+   ],
+   "tnWarm": 24.3,
+   "warmMonth": "juil.",
+   "txWarm": 36.2,
+   "tnCold": 11.5,
+   "coldMonth": "janv.",
+   "monthsTn12": 10,
+   "monthsTn18": 6,
+   "gddSummerDaily": 3938,
+   "gddYearDaily": 5654,
+   "gddSummerMonthly": 3987,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 22,
+   "rrYear": 660,
+   "rrWarmHalf": 556,
+   "dryMonths": 8,
+   "distanceKm": 2,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station MXN00025015 CULIACAN (DGE) à 2 km, 22 années complètes 1991-2020",
+   "note": "CULIACAN INTL (MXM00076412, 9.1 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Delicias",
+   "missing": true,
+   "country": "MX",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Zacatecas",
+   "missing": true,
+   "country": "MX",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ZACATECAS  ZAC. (LA BUFA  ZAC (MXM00076525, 2.2 km) : 0 a ; LA BUFA (OBS) (MXN00032031, 1.5 km) : 14 a ; ZACATECAS (DGE) (MXN00032086, 2.5 km) : 18 a ; GUADALUPE (MXN00032121, 9.2 km) : 15 a ; SAN GERONIMO (MXN00032131, 16.6 km) : 18 a)"
+  },
+  {
+   "name": "San Luis Potosí",
+   "country": "MX",
+   "station": "SAN LUIS POTOSI (DGE)",
+   "id": "MXN00024069",
+   "lat": 22.15,
+   "lon": -100.9667,
+   "alt": 1869.9,
+   "years": 20,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 6.7,
+     "tx": 20.7,
+     "tm": 13.7,
+     "rr": 15
+    },
+    {
+     "tn": 8.2,
+     "tx": 23,
+     "tm": 15.6,
+     "rr": 10.6
+    },
+    {
+     "tn": 10.6,
+     "tx": 25.7,
+     "tm": 18.2,
+     "rr": 6.2
+    },
+    {
+     "tn": 13,
+     "tx": 28.5,
+     "tm": 20.7,
+     "rr": 12.3
+    },
+    {
+     "tn": 14.9,
+     "tx": 29.1,
+     "tm": 22,
+     "rr": 32.9
+    },
+    {
+     "tn": 15.3,
+     "tx": 27.1,
+     "tm": 21.2,
+     "rr": 56
+    },
+    {
+     "tn": 14.6,
+     "tx": 25.3,
+     "tm": 19.9,
+     "rr": 81.2
+    },
+    {
+     "tn": 14.4,
+     "tx": 25.3,
+     "tm": 19.9,
+     "rr": 52.3
+    },
+    {
+     "tn": 13.8,
+     "tx": 23.8,
+     "tm": 18.8,
+     "rr": 77.4
+    },
+    {
+     "tn": 11.8,
+     "tx": 23.5,
+     "tm": 17.6,
+     "rr": 28.5
+    },
+    {
+     "tn": 9.3,
+     "tx": 22.5,
+     "tm": 15.9,
+     "rr": 7.3
+    },
+    {
+     "tn": 7.1,
+     "tx": 21.1,
+     "tm": 14.1,
+     "rr": 6.8
+    }
+   ],
+   "tnWarm": 15.3,
+   "warmMonth": "juin",
+   "txWarm": 27.1,
+   "tnCold": 6.7,
+   "coldMonth": "janv.",
+   "monthsTn12": 6,
+   "monthsTn18": 0,
+   "gddSummerDaily": 2096,
+   "gddYearDaily": 2905,
+   "gddSummerMonthly": 2147,
+   "frostDays": 1,
+   "lastSpringFrost": "8 févr.",
+   "firstAutumnFrost": "19 déc.",
+   "frostFreeDays": 314,
+   "yearsWithoutSpringFrost": 16,
+   "rrYear": 391,
+   "rrWarmHalf": 312,
+   "dryMonths": 7,
+   "distanceKm": 1,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station MXN00024069 SAN LUIS POTOSI (DGE) à 1 km, 20 années complètes 1991-2020",
+   "note": "PONCIANO ARRIAGA INTL (MXM00076539, 12 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Ciudad Juárez",
+   "country": "MX",
+   "station": "EL PASO INTL AP",
+   "id": "USW00023044",
+   "lat": 31.8122,
+   "lon": -106.3775,
+   "alt": 1202.1,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 0.9,
+     "tx": 14.9,
+     "tm": 7.9,
+     "rr": 10
+    },
+    {
+     "tn": 3.4,
+     "tx": 18,
+     "tm": 10.7,
+     "rr": 10.3
+    },
+    {
+     "tn": 7,
+     "tx": 22.4,
+     "tm": 14.7,
+     "rr": 6.1
+    },
+    {
+     "tn": 11.3,
+     "tx": 26.8,
+     "tm": 19.1,
+     "rr": 4.3
+    },
+    {
+     "tn": 16.3,
+     "tx": 31.7,
+     "tm": 24,
+     "rr": 10.9
+    },
+    {
+     "tn": 21.1,
+     "tx": 36.3,
+     "tm": 28.7,
+     "rr": 18.6
+    },
+    {
+     "tn": 22.4,
+     "tx": 35.6,
+     "tm": 29,
+     "rr": 40.1
+    },
+    {
+     "tn": 21.6,
+     "tx": 34.6,
+     "tm": 28.1,
+     "rr": 42.5
+    },
+    {
+     "tn": 18.1,
+     "tx": 31.4,
+     "tm": 24.8,
+     "rr": 38.7
+    },
+    {
+     "tn": 11.8,
+     "tx": 26.5,
+     "tm": 19.1,
+     "rr": 15.1
+    },
+    {
+     "tn": 5,
+     "tx": 19.6,
+     "tm": 12.3,
+     "rr": 11.1
+    },
+    {
+     "tn": 0.9,
+     "tx": 14.5,
+     "tm": 7.7,
+     "rr": 16.1
+    }
+   ],
+   "tnWarm": 22.4,
+   "warmMonth": "juil.",
+   "txWarm": 35.6,
+   "tnCold": 0.9,
+   "coldMonth": "janv.",
+   "monthsTn12": 5,
+   "monthsTn18": 4,
+   "gddSummerDaily": 3145,
+   "gddYearDaily": 3485,
+   "gddSummerMonthly": 3142,
+   "frostDays": 41.9,
+   "lastSpringFrost": "7 mars",
+   "firstAutumnFrost": "15 nov.",
+   "frostFreeDays": 253,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 224,
+   "rrWarmHalf": 155,
+   "dryMonths": 9,
+   "distanceKm": 13,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00023044 EL PASO INTL AP à 13 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Torreón",
+   "country": "MX",
+   "station": "CIUDAD LERDO (DGE)",
+   "id": "MXN00010108",
+   "lat": 25.5333,
+   "lon": -103.5167,
+   "alt": 1140,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 6.2,
+     "tx": 21,
+     "tm": 13.6,
+     "rr": 8.6
+    },
+    {
+     "tn": 8.8,
+     "tx": 24.2,
+     "tm": 16.5,
+     "rr": 3.2
+    },
+    {
+     "tn": 11.9,
+     "tx": 27.9,
+     "tm": 19.9,
+     "rr": 3.6
+    },
+    {
+     "tn": 15.7,
+     "tx": 31.8,
+     "tm": 23.8,
+     "rr": 2.7
+    },
+    {
+     "tn": 19.1,
+     "tx": 34.5,
+     "tm": 26.8,
+     "rr": 13.7
+    },
+    {
+     "tn": 21,
+     "tx": 34.6,
+     "tm": 27.8,
+     "rr": 23.2
+    },
+    {
+     "tn": 21.1,
+     "tx": 33.3,
+     "tm": 27.2,
+     "rr": 32.5
+    },
+    {
+     "tn": 20.8,
+     "tx": 32.9,
+     "tm": 26.9,
+     "rr": 31
+    },
+    {
+     "tn": 18.6,
+     "tx": 30.4,
+     "tm": 24.5,
+     "rr": 65.5
+    },
+    {
+     "tn": 14.7,
+     "tx": 28.4,
+     "tm": 21.6,
+     "rr": 21.3
+    },
+    {
+     "tn": 9.7,
+     "tx": 24.4,
+     "tm": 17.1,
+     "rr": 4.7
+    },
+    {
+     "tn": 6.5,
+     "tx": 21.2,
+     "tm": 13.9,
+     "rr": 5.2
+    }
+   ],
+   "tnWarm": 21.1,
+   "warmMonth": "juil.",
+   "txWarm": 33.3,
+   "tnCold": 6.2,
+   "coldMonth": "janv.",
+   "monthsTn12": 7,
+   "monthsTn18": 5,
+   "gddSummerDaily": 3308,
+   "gddYearDaily": 4241,
+   "gddSummerMonthly": 3319,
+   "frostDays": 3.5,
+   "lastSpringFrost": "1 févr.",
+   "firstAutumnFrost": "12 déc.",
+   "frostFreeDays": 314,
+   "yearsWithoutSpringFrost": 10,
+   "rrYear": 215,
+   "rrWarmHalf": 169,
+   "dryMonths": 9,
+   "distanceKm": 10,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station MXN00010108 CIUDAD LERDO (DGE) à 10 km, 22 années complètes 1991-2020",
+   "note": "TORREON INTL (MXM00076382, 2.8 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Mexicali",
+   "country": "MX",
+   "station": "MEXICALI (DGE)",
+   "id": "MXN00002033",
+   "lat": 32.65,
+   "lon": -115.4667,
+   "alt": 2.7,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 7.2,
+     "tx": 20.9,
+     "tm": 14.1,
+     "rr": 13.2
+    },
+    {
+     "tn": 8.9,
+     "tx": 22.8,
+     "tm": 15.8,
+     "rr": 9.8
+    },
+    {
+     "tn": 11.4,
+     "tx": 26.5,
+     "tm": 19,
+     "rr": 5.6
+    },
+    {
+     "tn": 13.9,
+     "tx": 30.1,
+     "tm": 22,
+     "rr": 1.2
+    },
+    {
+     "tn": 18.1,
+     "tx": 35.8,
+     "tm": 27,
+     "rr": 0.2
+    },
+    {
+     "tn": 22.1,
+     "tx": 40.6,
+     "tm": 31.3,
+     "rr": 0
+    },
+    {
+     "tn": 26.5,
+     "tx": 42.9,
+     "tm": 34.7,
+     "rr": 6.1
+    },
+    {
+     "tn": 26.8,
+     "tx": 42.6,
+     "tm": 34.7,
+     "rr": 6.2
+    },
+    {
+     "tn": 23.6,
+     "tx": 39.3,
+     "tm": 31.4,
+     "rr": 5.5
+    },
+    {
+     "tn": 17.4,
+     "tx": 32.5,
+     "tm": 24.9,
+     "rr": 4.3
+    },
+    {
+     "tn": 11.3,
+     "tx": 25.3,
+     "tm": 18.3,
+     "rr": 4.5
+    },
+    {
+     "tn": 6.9,
+     "tx": 20.1,
+     "tm": 13.5,
+     "rr": 10.3
+    }
+   ],
+   "tnWarm": 26.8,
+   "warmMonth": "août",
+   "txWarm": 42.6,
+   "tnCold": 6.9,
+   "coldMonth": "déc.",
+   "monthsTn12": 7,
+   "monthsTn18": 5,
+   "gddSummerDaily": 4126,
+   "gddYearDaily": 5046,
+   "gddSummerMonthly": 4164,
+   "frostDays": 0.4,
+   "lastSpringFrost": "27 janv.",
+   "firstAutumnFrost": "22 déc.",
+   "frostFreeDays": 328,
+   "yearsWithoutSpringFrost": 19,
+   "rrYear": 66,
+   "rrWarmHalf": 19,
+   "dryMonths": 12,
+   "distanceKm": 3,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station MXN00002033 MEXICALI (DGE) à 3 km, 22 années complètes 1991-2020"
+  },
+  {
+   "name": "Acapulco",
+   "country": "MX",
+   "station": "ACAPULCO DE JUAREZ (SMN)",
+   "id": "MXN00012142",
+   "lat": 16.85,
+   "lon": -99.9,
+   "alt": 19.8,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 23.1,
+     "tx": 30.3,
+     "tm": 26.7,
+     "rr": 10.6
+    },
+    {
+     "tn": 23.2,
+     "tx": 30.4,
+     "tm": 26.8,
+     "rr": 7.1
+    },
+    {
+     "tn": 23.2,
+     "tx": 30.4,
+     "tm": 26.8,
+     "rr": 2.3
+    },
+    {
+     "tn": 23.5,
+     "tx": 30.6,
+     "tm": 27.1,
+     "rr": 1.2
+    },
+    {
+     "tn": 25,
+     "tx": 31.6,
+     "tm": 28.3,
+     "rr": 27.5
+    },
+    {
+     "tn": 25.1,
+     "tx": 32,
+     "tm": 28.5,
+     "rr": 279.7
+    },
+    {
+     "tn": 24.9,
+     "tx": 32.3,
+     "tm": 28.6,
+     "rr": 270.1
+    },
+    {
+     "tn": 24.8,
+     "tx": 32.3,
+     "tm": 28.6,
+     "rr": 312.1
+    },
+    {
+     "tn": 24.4,
+     "tx": 31.8,
+     "tm": 28.1,
+     "rr": 325.2
+    },
+    {
+     "tn": 24.7,
+     "tx": 31.7,
+     "tm": 28.2,
+     "rr": 177
+    },
+    {
+     "tn": 24.6,
+     "tx": 31.4,
+     "tm": 28,
+     "rr": 17.9
+    },
+    {
+     "tn": 23.9,
+     "tx": 30.8,
+     "tm": 27.3,
+     "rr": 10.6
+    }
+   ],
+   "tnWarm": 25.1,
+   "warmMonth": "juin",
+   "txWarm": 32,
+   "tnCold": 23.1,
+   "coldMonth": "janv.",
+   "monthsTn12": 12,
+   "monthsTn18": 12,
+   "gddSummerDaily": 3896,
+   "gddYearDaily": 6487,
+   "gddSummerMonthly": 3896,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 22,
+   "rrYear": 1441,
+   "rrWarmHalf": 1216,
+   "dryMonths": 7,
+   "distanceKm": 1,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station MXN00012142 ACAPULCO DE JUAREZ (SMN) à 1 km, 22 années complètes 1991-2020",
+   "note": "ACAPULCO  GRO. (MXM00076805, 3.1 km) n'a que 4 années complètes 1991-2020"
+  },
+  {
+   "name": "Morelia",
+   "missing": true,
+   "country": "MX",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MORELIA  MICH. (MXM00076665, 0.2 km) : 0 a ; EL COLEGIO (MXN00016512, 7.6 km) : 17 a ; SANTA RITA (MXN00016119, 23.2 km) : 8 a ; ALVARO OBREGON (DGE) (MXN00016091, 20.4 km) : 13 a ; QUIRIO (MXN00016105, 23 km) : 16 a)"
+  },
+  {
+   "name": "Aguascalientes",
+   "country": "MX",
+   "station": "JESUS MARIA (DGE)",
+   "id": "MXN00001090",
+   "lat": 21.95,
+   "lon": -102.35,
+   "alt": 1880.6,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 2.4,
+     "tx": 22.2,
+     "tm": 12.3,
+     "rr": 17.2
+    },
+    {
+     "tn": 3.8,
+     "tx": 24.4,
+     "tm": 14.1,
+     "rr": 12.9
+    },
+    {
+     "tn": 5.6,
+     "tx": 26.9,
+     "tm": 16.3,
+     "rr": 3.1
+    },
+    {
+     "tn": 8.4,
+     "tx": 29.6,
+     "tm": 19,
+     "rr": 5.7
+    },
+    {
+     "tn": 11.3,
+     "tx": 31.4,
+     "tm": 21.3,
+     "rr": 17.9
+    },
+    {
+     "tn": 13.6,
+     "tx": 30,
+     "tm": 21.8,
+     "rr": 88
+    },
+    {
+     "tn": 13.2,
+     "tx": 27.5,
+     "tm": 20.3,
+     "rr": 138.2
+    },
+    {
+     "tn": 13.1,
+     "tx": 27.4,
+     "tm": 20.2,
+     "rr": 101.7
+    },
+    {
+     "tn": 12.1,
+     "tx": 26.3,
+     "tm": 19.2,
+     "rr": 85.5
+    },
+    {
+     "tn": 9.1,
+     "tx": 25.9,
+     "tm": 17.5,
+     "rr": 29.9
+    },
+    {
+     "tn": 5,
+     "tx": 24.3,
+     "tm": 14.7,
+     "rr": 6.2
+    },
+    {
+     "tn": 2.1,
+     "tx": 22.9,
+     "tm": 12.5,
+     "rr": 7.2
+    }
+   ],
+   "tnWarm": 13.6,
+   "warmMonth": "juin",
+   "txWarm": 30,
+   "tnCold": 2.1,
+   "coldMonth": "déc.",
+   "monthsTn12": 4,
+   "monthsTn18": 0,
+   "gddSummerDaily": 2097,
+   "gddYearDaily": 2701,
+   "gddSummerMonthly": 2119,
+   "frostDays": 23,
+   "lastSpringFrost": "28 févr.",
+   "firstAutumnFrost": "26 nov.",
+   "frostFreeDays": 272,
+   "yearsWithoutSpringFrost": 1,
+   "rrYear": 514,
+   "rrWarmHalf": 437,
+   "dryMonths": 8,
+   "distanceKm": 10,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station MXN00001090 JESUS MARIA (DGE) à 10 km, 22 années complètes 1991-2020",
+   "note": "LOS NEGRITOS (MXN00001076, 5.4 km) n'a que 19 années complètes 1991-2020"
+  },
+  {
+   "name": "Durango",
+   "missing": true,
+   "country": "MX",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (DURANGO  DGO. (MXM00076423, 6.7 km) : 0 a)"
+  },
+  {
+   "name": "Villahermosa",
+   "missing": true,
+   "country": "MX",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (VILLAHERMOSA  TAB. (MXM00076743, 0.8 km) : 0 a ; VILLAHERMOSA (DGE) (MXN00027054, 2.4 km) : 16 a ; PLAYAS DEL ROSARIO (MXN00027092, 15.3 km) : 19 a ; NACAJUCA (MXN00027084, 20 km) : 16 a ; JALPA DE MENDEZ (MXN00027020, 22.4 km) : 13 a)"
+  },
+  {
+   "name": "Saltillo",
+   "missing": true,
+   "country": "MX",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SALTILLO (MXM00076390, 7.6 km) : 4 a ; SALTILLO (DGE) (MXN00005048, 2.2 km) : 15 a ; ARTEAGA (SMN) (MXN00005003, 13.3 km) : 6 a ; RAMOS ARIZPE (SMN) (MXN00005032, 11.9 km) : 7 a ; HUACHICHIL (MXN00005146, 30 km) : 10 a)"
+  },
+  {
+   "name": "Mazatlán",
+   "country": "MX",
+   "station": "SIQUEROS",
+   "id": "MXN00025119",
+   "lat": 23.3333,
+   "lon": -106.2333,
+   "alt": 39.9,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 11.5,
+     "tx": 30.9,
+     "tm": 21.2,
+     "rr": 17.9
+    },
+    {
+     "tn": 11.5,
+     "tx": 31.6,
+     "tm": 21.5,
+     "rr": 10.7
+    },
+    {
+     "tn": 11.6,
+     "tx": 32.9,
+     "tm": 22.3,
+     "rr": 2.7
+    },
+    {
+     "tn": 13.5,
+     "tx": 34.6,
+     "tm": 24,
+     "rr": 1.7
+    },
+    {
+     "tn": 17.4,
+     "tx": 36.2,
+     "tm": 26.8,
+     "rr": 0.1
+    },
+    {
+     "tn": 23.1,
+     "tx": 36.5,
+     "tm": 29.8,
+     "rr": 35.6
+    },
+    {
+     "tn": 23.7,
+     "tx": 35.4,
+     "tm": 29.5,
+     "rr": 162.4
+    },
+    {
+     "tn": 23.3,
+     "tx": 34.8,
+     "tm": 29.1,
+     "rr": 222.2
+    },
+    {
+     "tn": 23.3,
+     "tx": 34.4,
+     "tm": 28.8,
+     "rr": 175.4
+    },
+    {
+     "tn": 21.4,
+     "tx": 34.9,
+     "tm": 28.1,
+     "rr": 48.2
+    },
+    {
+     "tn": 16.7,
+     "tx": 33.5,
+     "tm": 25.1,
+     "rr": 31.1
+    },
+    {
+     "tn": 13,
+     "tx": 30.8,
+     "tm": 21.9,
+     "rr": 8
+    }
+   ],
+   "tnWarm": 23.7,
+   "warmMonth": "juil.",
+   "txWarm": 35.4,
+   "tnCold": 11.5,
+   "coldMonth": "févr.",
+   "monthsTn12": 9,
+   "monthsTn18": 5,
+   "gddSummerDaily": 3840,
+   "gddYearDaily": 5697,
+   "gddSummerMonthly": 3859,
+   "frostDays": 0.1,
+   "lastSpringFrost": "5 févr.",
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 21,
+   "rrYear": 716,
+   "rrWarmHalf": 597,
+   "dryMonths": 6,
+   "distanceKm": 23,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station MXN00025119 SIQUEROS à 23 km, 22 années complètes 1991-2020",
+   "note": "COLONIA JUAN CARRAS (MXM00076458, 2.4 km) n'a que 17 années complètes 1991-2020"
+  },
+  {
+   "name": "São Paulo",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SAO PAULO (AEROPORT (BR00E3-0520, 7.9 km) : 0 a)"
+  },
+  {
+   "name": "Rio de Janeiro",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (GALEAO ANTONIO CARLOS JOBIM (BRM00083746, 12.5 km) : 0 a)"
+  },
+  {
+   "name": "Brasília",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Curitiba",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Porto Alegre",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Manaus",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Recife",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Belém",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (VAL DE CANS INTL (BRM00082193, 9.1 km) : 0 a)"
+  },
+  {
+   "name": "Fortaleza",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Salvador",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Belo Horizonte",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Goiânia",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Campo Grande",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Florianópolis",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Caxias do Sul",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Cuiabá",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Teresina",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TERESINA (AEROPORTO (BR037041370, 4.7 km) : 0 a)"
+  },
+  {
+   "name": "Natal",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Vitória",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Londrina",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Ribeirão Preto",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Uberlândia",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Palmas",
+   "missing": true,
+   "country": "BR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Buenos Aires",
+   "missing": true,
+   "country": "AR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (AEROPARQUE JORGE NEWBERY (ARM00087582, 7 km) : 0 a ; BUENOS AIRES OBSERV (AR000875850, 10.2 km) : 13 a ; MINISTRO PISTARINI (ARM00087576, 27.4 km) : 0 a)"
+  },
+  {
+   "name": "Córdoba (AR)",
+   "missing": true,
+   "country": "AR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CORDOBA AERO (AR000087344, 10.3 km) : 13 a)"
+  },
+  {
+   "name": "Mendoza",
+   "missing": true,
+   "country": "AR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MENDOZA AERO (AR000087418, 8.6 km) : 13 a ; MENDOZA OBSERVATORIO (ARM00087420, 0.8 km) : 0 a)"
+  },
+  {
+   "name": "Bariloche",
+   "missing": true,
+   "country": "AR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SAN CARLOS DE BARILOCHE (ARM00087765, 12.6 km) : 0 a)"
+  },
+  {
+   "name": "Ushuaia",
+   "missing": true,
+   "country": "AR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (USHUAIA MALVINAS ARGENTINAS (ARM00087938, 3.8 km) : 0 a)"
+  },
+  {
+   "name": "Salta",
+   "missing": true,
+   "country": "AR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SALTA AERO (AR000870470, 8 km) : 13 a)"
+  },
+  {
+   "name": "Tucumán",
+   "missing": true,
+   "country": "AR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TENIENTE BENJAMIN MATIENZO (ARM00087121, 10.8 km) : 0 a)"
+  },
+  {
+   "name": "Rosario",
+   "missing": true,
+   "country": "AR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ROSARIO (ARM00087480, 14.4 km) : 0 a)"
+  },
+  {
+   "name": "Mar del Plata",
+   "missing": true,
+   "country": "AR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MAR DEL PLATA AERO (AR000087692, 7.9 km) : 13 a)"
+  },
+  {
+   "name": "Neuquén",
+   "missing": true,
+   "country": "AR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (NEUQUEN AERO (AR000087715, 6.4 km) : 13 a)"
+  },
+  {
+   "name": "Comodoro Rivadavia",
+   "missing": true,
+   "country": "AR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (COMODORO RIVADAVIA (AR000087860, 8.9 km) : 13 a)"
+  },
+  {
+   "name": "Posadas",
+   "missing": true,
+   "country": "AR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (POSADAS (ARM00087178, 4.7 km) : 0 a ; ENCARNACION (PA000086297, 10.5 km) : 0 a)"
+  },
+  {
+   "name": "Catamarca",
+   "missing": true,
+   "country": "AR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CATAMARCA (ARM00087222, 14.4 km) : 0 a)"
+  },
+  {
+   "name": "Bahía Blanca",
+   "missing": true,
+   "country": "AR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BAHIA BLANCA AERO (AR000877500, 8.7 km) : 13 a)"
+  },
+  {
+   "name": "Resistencia",
+   "missing": true,
+   "country": "AR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (RESISTENCIA AERO (AR000087155, 6.4 km) : 12 a ; CORRIENTES (ARM00087166, 22.3 km) : 0 a)"
+  },
+  {
+   "name": "Río Gallegos",
+   "missing": true,
+   "country": "AR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (RIO GALLEGOS AERO (AR000087925, 2.3 km) : 12 a)"
+  },
+  {
+   "name": "San Juan (Argentine)",
+   "missing": true,
+   "country": "AR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SAN JUAN (ARM00087311, 10.9 km) : 0 a)"
+  },
+  {
+   "name": "Santiago",
+   "missing": true,
+   "country": "CL",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ARTURO MERINO BENITEZ INTL (CIM00085574, 14.6 km) : 0 a)"
+  },
+  {
+   "name": "Valparaíso",
+   "missing": true,
+   "country": "CL",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Concepción",
+   "missing": true,
+   "country": "CL",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CARRIEL SUR INTL (CIM00085682, 6.1 km) : 0 a)"
+  },
+  {
+   "name": "Temuco",
+   "missing": true,
+   "country": "CL",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TEMUCO (CI000085743, 3.4 km) : 0 a)"
+  },
+  {
+   "name": "Puerto Montt",
+   "missing": true,
+   "country": "CL",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (PUERTO MONTT (CI000085799, 13.7 km) : 0 a)"
+  },
+  {
+   "name": "Punta Arenas",
+   "missing": true,
+   "country": "CL",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (PUNTA ARENAS (CI000085934, 18.5 km) : 0 a)"
+  },
+  {
+   "name": "La Serena",
+   "missing": true,
+   "country": "CL",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (LA SERENA (CI000085488, 5 km) : 0 a)"
+  },
+  {
+   "name": "Antofagasta",
+   "missing": true,
+   "country": "CL",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ANTOFAGASTA (CI000085442, 24.8 km) : 0 a)"
+  },
+  {
+   "name": "Osorno",
+   "missing": true,
+   "country": "CL",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (OSORNO (CIM00085782, 7.6 km) : 0 a)"
+  },
+  {
+   "name": "Iquique",
+   "missing": true,
+   "country": "CL",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Lima",
+   "missing": true,
+   "country": "PE",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (JORGE CHAVEZ INTL (PEM00084628, 9.6 km) : 0 a)"
+  },
+  {
+   "name": "Cusco",
+   "missing": true,
+   "country": "PE",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TENIENTE ALEJANDRO VELASCO AS (PEM00084686, 3.1 km) : 0 a)"
+  },
+  {
+   "name": "Arequipa",
+   "missing": true,
+   "country": "PE",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (AREQUIPA (PE000084752, 8.1 km) : 0 a)"
+  },
+  {
+   "name": "Trujillo (PE)",
+   "missing": true,
+   "country": "PE",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CAPITAN CARLOS MARTINEZ DE PI (PEM00084501, 9.5 km) : 0 a)"
+  },
+  {
+   "name": "Iquitos",
+   "missing": true,
+   "country": "PE",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (IQUITOS (PE000084377, 6.5 km) : 0 a)"
+  },
+  {
+   "name": "Huancayo",
+   "missing": true,
+   "country": "PE",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Piura",
+   "missing": true,
+   "country": "PE",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CAPITAN FAP GUILLERMO CONCHA (PEM00084401, 5.3 km) : 0 a)"
+  },
+  {
+   "name": "Ica",
+   "missing": true,
+   "country": "PE",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Tacna",
+   "missing": true,
+   "country": "PE",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CORONEL CARLOS CIRIANI SANTA (PEM00084782, 4.9 km) : 0 a)"
+  },
+  {
+   "name": "Bogota",
+   "missing": true,
+   "country": "CO",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BOGOTA/ELDORADO (CO000080222, 12.7 km) : 8 a)"
+  },
+  {
+   "name": "Medellín",
+   "missing": true,
+   "country": "CO",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (OLAYA HERRERA (COM00080110, 3.5 km) : 0 a ; JOSE MARIA CORDOVA (COM00080112, 18.7 km) : 0 a)"
+  },
+  {
+   "name": "Cali",
+   "missing": true,
+   "country": "CO",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CALI/ALFONSO BONILL (CO000080259, 20.2 km) : 5 a)"
+  },
+  {
+   "name": "Barranquilla",
+   "missing": true,
+   "country": "CO",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ERNESTO CORTISSOZ (COM00080028, 8.7 km) : 0 a)"
+  },
+  {
+   "name": "Bucaramanga",
+   "missing": true,
+   "country": "CO",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (PALONEGRO (COM00080094, 7.3 km) : 0 a)"
+  },
+  {
+   "name": "Pasto",
+   "missing": true,
+   "country": "CO",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (PASTO/ANTONIO NARIN (CO000080342, 22.5 km) : 5 a)"
+  },
+  {
+   "name": "La Paz",
+   "missing": true,
+   "country": "BO",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (EL ALTO INTL (BLM00085201, 4.7 km) : 0 a)"
+  },
+  {
+   "name": "Santa Cruz (BO)",
+   "missing": true,
+   "country": "BO",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (EL TROMPILLO (BLM00085245, 3.1 km) : 0 a ; VIRU VIRU INTL (BLM00085244, 16.5 km) : 0 a)"
+  },
+  {
+   "name": "Cochabamba",
+   "missing": true,
+   "country": "BO",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Sucre",
+   "missing": true,
+   "country": "BO",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (JUANA AZURDUY DE PADILLA (BLM00085283, 4 km) : 0 a)"
+  },
+  {
+   "name": "Tarija",
+   "missing": true,
+   "country": "BO",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TARIJA (BL000085364, 3.5 km) : 0 a)"
+  },
+  {
+   "name": "Caracas",
+   "missing": true,
+   "country": "VE",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SIMON BOLIVAR INTL (VEM00080415, 17.7 km) : 0 a)"
+  },
+  {
+   "name": "Maracaibo",
+   "missing": true,
+   "country": "VE",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (LA CANADA (VEM00080476, 14.6 km) : 0 a ; LA CHINITA INTL (VEM00080407, 15.9 km) : 0 a)"
+  },
+  {
+   "name": "Mérida (VE)",
+   "missing": true,
+   "country": "VE",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MERIDA (VE000080438, 2.8 km) : 10 a)"
+  },
+  {
+   "name": "Valencia (VE)",
+   "missing": true,
+   "country": "VE",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ARTURO MICHELENA INTL (VEM00080472, 8 km) : 0 a)"
+  },
+  {
+   "name": "Montevideo",
+   "missing": true,
+   "country": "UY",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CARRASCO INTL (UYM00086580, 16.1 km) : 0 a)"
+  },
+  {
+   "name": "Salto (UY)",
+   "missing": true,
+   "country": "UY",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SALTO (UY000086360, 5 km) : 0 a ; COMODORO PIERRESTEGUI (ARM00087395, 10.7 km) : 0 a)"
+  },
+  {
+   "name": "Paysandú",
+   "missing": true,
+   "country": "UY",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (PAYSANDU (UY000086430, 4.8 km) : 5 a)"
+  },
+  {
+   "name": "Rivera",
+   "missing": true,
+   "country": "UY",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (PRESIDENTE GENERAL DON OSCAR (UYM00086350, 10.5 km) : 0 a)"
+  },
+  {
+   "name": "Quito",
+   "missing": true,
+   "country": "EC",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Guayaquil",
+   "missing": true,
+   "country": "EC",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Cuenca (EC)",
+   "missing": true,
+   "country": "EC",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Asunción",
+   "missing": true,
+   "country": "PY",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SILVIO PETTIROSSI INTL (PAM00086218, 13.9 km) : 0 a)"
+  },
+  {
+   "name": "Ciudad del Este",
+   "missing": true,
+   "country": "PY",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CATARATAS INTL (BRM00083827, 19.4 km) : 0 a)"
+  },
+  {
+   "name": "Guatemala",
+   "missing": true,
+   "country": "GT",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Quetzaltenango",
+   "missing": true,
+   "country": "GT",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Antigua Guatemala",
+   "missing": true,
+   "country": "GT",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Tegucigalpa",
+   "missing": true,
+   "country": "HN",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TEGUCIGALPA (HO000078720, 3.7 km) : 0 a)"
+  },
+  {
+   "name": "San Pedro Sula",
+   "missing": true,
+   "country": "HN",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (LA MESA INTL (HOM00078708, 12.4 km) : 0 a)"
+  },
+  {
+   "name": "San Salvador",
+   "missing": true,
+   "country": "SV",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SAN SALVADOR/ILOPAN (ES003800510, 7.7 km) : 0 a)"
+  },
+  {
+   "name": "Managua",
+   "missing": true,
+   "country": "NI",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MANAGUA INTL (NUM00078741, 9 km) : 0 a)"
+  },
+  {
+   "name": "San José (CR)",
+   "missing": true,
+   "country": "CR",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (JUAN SANTAMARIA INTL (CSM00078762, 15.1 km) : 3 a)"
+  },
+  {
+   "name": "Panama",
+   "missing": true,
+   "country": "PA",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BALBOA ALBROOK (PMW00010701, 4.5 km) : 0 a ; FT KOBBE (PMW00010718, 12.3 km) : 0 a)"
+  },
+  {
+   "name": "La Havane",
+   "missing": true,
+   "country": "CU",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CASA BLANCA   LA HABANA (CUM00078325, 5.1 km) : 3 a)"
+  },
+  {
+   "name": "Saint-Domingue",
+   "missing": true,
+   "country": "DO",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (SANTO DOMINGO (DRM00078486, 4.4 km) : 1 a)"
+  },
+  {
+   "name": "Port-au-Prince",
+   "missing": true,
+   "country": "HT",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Kingston",
+   "missing": true,
+   "country": "JM",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (NORMAN MANLEY INTL (JMM00078397, 6.8 km) : 6 a)"
+  },
+  {
+   "name": "Montego Bay",
+   "missing": true,
+   "country": "JM",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (MONTEGO BAY/SANGSTE (JM000078388, 3.2 km) : 14 a)"
+  },
+  {
+   "name": "San Juan",
+   "country": "PR",
+   "station": "SAN JUAN L M MARIN INTL AP",
+   "id": "RQW00011641",
+   "lat": 18.4325,
+   "lon": -66.0106,
+   "alt": 3,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 22.1,
+     "tx": 28.5,
+     "tm": 25.3,
+     "rr": 103.3
+    },
+    {
+     "tn": 22.1,
+     "tx": 28.8,
+     "tm": 25.5,
+     "rr": 65.5
+    },
+    {
+     "tn": 22.4,
+     "tx": 29.4,
+     "tm": 25.9,
+     "rr": 55.4
+    },
+    {
+     "tn": 23.3,
+     "tx": 30.1,
+     "tm": 26.7,
+     "rr": 116.9
+    },
+    {
+     "tn": 24.3,
+     "tx": 30.8,
+     "tm": 27.6,
+     "rr": 140.6
+    },
+    {
+     "tn": 25.1,
+     "tx": 31.7,
+     "tm": 28.4,
+     "rr": 118.3
+    },
+    {
+     "tn": 25.3,
+     "tx": 31.5,
+     "tm": 28.4,
+     "rr": 152.8
+    },
+    {
+     "tn": 25.4,
+     "tx": 31.8,
+     "tm": 28.6,
+     "rr": 159.9
+    },
+    {
+     "tn": 25.3,
+     "tx": 31.8,
+     "tm": 28.6,
+     "rr": 165.1
+    },
+    {
+     "tn": 24.9,
+     "tx": 31.5,
+     "tm": 28.2,
+     "rr": 129.2
+    },
+    {
+     "tn": 23.8,
+     "tx": 30.1,
+     "tm": 27,
+     "rr": 187.1
+    },
+    {
+     "tn": 23,
+     "tx": 29.1,
+     "tm": 26,
+     "rr": 123.3
+    }
+   ],
+   "tnWarm": 25.4,
+   "warmMonth": "août",
+   "txWarm": 31.8,
+   "tnCold": 22.1,
+   "coldMonth": "févr.",
+   "monthsTn12": 12,
+   "monthsTn18": 12,
+   "gddSummerDaily": 3865,
+   "gddYearDaily": 6276,
+   "gddSummerMonthly": 3866,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 30,
+   "rrYear": 1517,
+   "rrWarmHalf": 854,
+   "dryMonths": 0,
+   "distanceKm": 11,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station RQW00011641 SAN JUAN L M MARIN INTL AP à 11 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord : SAN JUAN L M MARIN INTL AP (aéroport, 10.7 km, 30 années complètes) est la référence devant RIO PIEDRAS EXP STN (RQC00668306, 10 km), plus proche mais non essayée"
+  },
+  {
+   "name": "Port of Spain",
+   "missing": true,
+   "country": "TT",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Bridgetown",
+   "missing": true,
+   "country": "BB",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Nassau",
+   "missing": true,
+   "country": "BS",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (NASSAU AIRPORT NEW (BF000078073, 12.5 km) : 13 a)"
+  },
+  {
+   "name": "Belmopan",
+   "missing": true,
+   "country": "BZ",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Georgetown",
+   "missing": true,
+   "country": "GY",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (GEORGETOWN (GYM00081001, 0.8 km) : 0 a)"
+  },
+  {
+   "name": "Paramaribo",
+   "missing": true,
+   "country": "SR",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Cayenne",
+   "missing": true,
+   "country": "GF",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ROCHAMBEAU (FG000081405, 12.2 km) : 10 a)"
+  },
+  {
+   "name": "Stanley",
+   "missing": true,
+   "country": "FK",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Sydney",
+   "country": "AU",
+   "station": "SYDNEY AIRPORT AMO",
+   "id": "ASN00066037",
+   "lat": -33.9465,
+   "lon": 151.1731,
+   "alt": 6,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 20,
+     "tx": 27.7,
+     "tm": 23.8,
+     "rr": 80.4
+    },
+    {
+     "tn": 20,
+     "tx": 27.1,
+     "tm": 23.5,
+     "rr": 117.3
+    },
+    {
+     "tn": 18.5,
+     "tx": 25.8,
+     "tm": 22.1,
+     "rr": 95.4
+    },
+    {
+     "tn": 15.2,
+     "tx": 23.4,
+     "tm": 19.3,
+     "rr": 96
+    },
+    {
+     "tn": 12.1,
+     "tx": 20.6,
+     "tm": 16.3,
+     "rr": 89.8
+    },
+    {
+     "tn": 9.8,
+     "tx": 18.1,
+     "tm": 13.9,
+     "rr": 123.2
+    },
+    {
+     "tn": 8.6,
+     "tx": 17.7,
+     "tm": 13.1,
+     "rr": 71.5
+    },
+    {
+     "tn": 9.3,
+     "tx": 19.1,
+     "tm": 14.2,
+     "rr": 63.3
+    },
+    {
+     "tn": 11.9,
+     "tx": 21.7,
+     "tm": 16.8,
+     "rr": 58.1
+    },
+    {
+     "tn": 14.4,
+     "tx": 23.6,
+     "tm": 19,
+     "rr": 55.8
+    },
+    {
+     "tn": 16.5,
+     "tx": 24.7,
+     "tm": 20.6,
+     "rr": 71.8
+    },
+    {
+     "tn": 18.4,
+     "tx": 26.4,
+     "tm": 22.4,
+     "rr": 67
+    }
+   ],
+   "tnWarm": 20,
+   "warmMonth": "janv.",
+   "txWarm": 27.7,
+   "tnCold": 8.6,
+   "coldMonth": "juil.",
+   "monthsTn12": 8,
+   "monthsTn18": 4,
+   "gddSummerDaily": 2445,
+   "gddYearDaily": 3192,
+   "gddSummerMonthly": 2446,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 30,
+   "rrYear": 989,
+   "rrWarmHalf": 488,
+   "dryMonths": 0,
+   "distanceKm": 9,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00066037 SYDNEY AIRPORT AMO à 9 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Melbourne",
+   "country": "AU",
+   "station": "MELBOURNE REGIONAL OFFICE",
+   "id": "ASN00086071",
+   "lat": -37.8075,
+   "lon": 144.97,
+   "alt": 31.2,
+   "years": 24,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 16.1,
+     "tx": 26.8,
+     "tm": 21.5,
+     "rr": 45.9
+    },
+    {
+     "tn": 16.4,
+     "tx": 26.9,
+     "tm": 21.6,
+     "rr": 45.6
+    },
+    {
+     "tn": 14.6,
+     "tx": 24.6,
+     "tm": 19.6,
+     "rr": 37.9
+    },
+    {
+     "tn": 11.8,
+     "tx": 21.1,
+     "tm": 16.5,
+     "rr": 53.1
+    },
+    {
+     "tn": 9.8,
+     "tx": 17.6,
+     "tm": 13.7,
+     "rr": 42.4
+    },
+    {
+     "tn": 8.2,
+     "tx": 15.1,
+     "tm": 11.6,
+     "rr": 47.9
+    },
+    {
+     "tn": 7.5,
+     "tx": 14.5,
+     "tm": 11,
+     "rr": 38.2
+    },
+    {
+     "tn": 7.9,
+     "tx": 15.9,
+     "tm": 11.9,
+     "rr": 46.3
+    },
+    {
+     "tn": 9.4,
+     "tx": 18.1,
+     "tm": 13.8,
+     "rr": 55.5
+    },
+    {
+     "tn": 10.9,
+     "tx": 20.5,
+     "tm": 15.7,
+     "rr": 55.3
+    },
+    {
+     "tn": 12.8,
+     "tx": 22.9,
+     "tm": 17.8,
+     "rr": 60.1
+    },
+    {
+     "tn": 14.3,
+     "tx": 24.8,
+     "tm": 19.6,
+     "rr": 57.9
+    }
+   ],
+   "tnWarm": 16.4,
+   "warmMonth": "févr.",
+   "txWarm": 26.9,
+   "tnCold": 7.5,
+   "coldMonth": "juil.",
+   "monthsTn12": 5,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1882,
+   "gddYearDaily": 2272,
+   "gddSummerMonthly": 1884,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 24,
+   "rrYear": 565,
+   "rrWarmHalf": 303,
+   "dryMonths": 0,
+   "distanceKm": 1,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00086071 MELBOURNE REGIONAL OFFICE à 1 km, 24 années complètes 1991-2020",
+   "note": "ESSENDON AIRPORT (ASN00086038, 10.8 km) n'a que 17 années complètes 1991-2020"
+  },
+  {
+   "name": "Hobart",
+   "country": "AU",
+   "station": "HOBART (ELLERSLIE ROAD)",
+   "id": "ASN00094029",
+   "lat": -42.8897,
+   "lon": 147.3278,
+   "alt": 50.5,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 13,
+     "tx": 22.7,
+     "tm": 17.8,
+     "rr": 43.8
+    },
+    {
+     "tn": 12.8,
+     "tx": 22.2,
+     "tm": 17.5,
+     "rr": 37.8
+    },
+    {
+     "tn": 11.6,
+     "tx": 20.7,
+     "tm": 16.1,
+     "rr": 37
+    },
+    {
+     "tn": 9.4,
+     "tx": 17.9,
+     "tm": 13.6,
+     "rr": 42.9
+    },
+    {
+     "tn": 7.6,
+     "tx": 15.3,
+     "tm": 11.4,
+     "rr": 34.9
+    },
+    {
+     "tn": 5.5,
+     "tx": 12.7,
+     "tm": 9.1,
+     "rr": 45.9
+    },
+    {
+     "tn": 5.1,
+     "tx": 12.6,
+     "tm": 8.9,
+     "rr": 44.7
+    },
+    {
+     "tn": 5.6,
+     "tx": 13.7,
+     "tm": 9.6,
+     "rr": 63.1
+    },
+    {
+     "tn": 6.9,
+     "tx": 15.7,
+     "tm": 11.3,
+     "rr": 55.7
+    },
+    {
+     "tn": 8.3,
+     "tx": 17.6,
+     "tm": 13,
+     "rr": 52.9
+    },
+    {
+     "tn": 10,
+     "tx": 19.2,
+     "tm": 14.6,
+     "rr": 49.4
+    },
+    {
+     "tn": 11.6,
+     "tx": 21,
+     "tm": 16.3,
+     "rr": 53.7
+    }
+   ],
+   "tnWarm": 13,
+   "warmMonth": "janv.",
+   "txWarm": 22.7,
+   "tnCold": 5.1,
+   "coldMonth": "juil.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1183,
+   "gddYearDaily": 1341,
+   "gddSummerMonthly": 1176,
+   "frostDays": 0.5,
+   "lastSpringFrost": "25 juil.",
+   "firstAutumnFrost": "18 juin",
+   "frostFreeDays": 329,
+   "yearsWithoutSpringFrost": 26,
+   "rrYear": 561,
+   "rrWarmHalf": 275,
+   "dryMonths": 0,
+   "distanceKm": 1,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00094029 HOBART (ELLERSLIE ROAD) à 1 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Launceston",
+   "country": "AU",
+   "station": "LAUNCESTON (TI TREE BEND)",
+   "id": "ASN00091237",
+   "lat": -41.4194,
+   "lon": 147.1222,
+   "alt": 5,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 12.6,
+     "tx": 24.8,
+     "tm": 18.7,
+     "rr": 49.5
+    },
+    {
+     "tn": 12.5,
+     "tx": 24.6,
+     "tm": 18.6,
+     "rr": 35
+    },
+    {
+     "tn": 10.3,
+     "tx": 22.7,
+     "tm": 16.5,
+     "rr": 37.8
+    },
+    {
+     "tn": 7.5,
+     "tx": 18.9,
+     "tm": 13.2,
+     "rr": 50.6
+    },
+    {
+     "tn": 5,
+     "tx": 15.8,
+     "tm": 10.4,
+     "rr": 62.3
+    },
+    {
+     "tn": 2.9,
+     "tx": 13.3,
+     "tm": 8.1,
+     "rr": 66.6
+    },
+    {
+     "tn": 2.5,
+     "tx": 12.8,
+     "tm": 7.7,
+     "rr": 77.3
+    },
+    {
+     "tn": 3.5,
+     "tx": 13.8,
+     "tm": 8.6,
+     "rr": 83.1
+    },
+    {
+     "tn": 5.2,
+     "tx": 15.7,
+     "tm": 10.4,
+     "rr": 65.7
+    },
+    {
+     "tn": 7,
+     "tx": 18.2,
+     "tm": 12.6,
+     "rr": 48
+    },
+    {
+     "tn": 9.1,
+     "tx": 20.6,
+     "tm": 14.9,
+     "rr": 52.8
+    },
+    {
+     "tn": 10.9,
+     "tx": 22.7,
+     "tm": 16.8,
+     "rr": 46.9
+    }
+   ],
+   "tnWarm": 12.6,
+   "warmMonth": "janv.",
+   "txWarm": 24.8,
+   "tnCold": 2.5,
+   "coldMonth": "juil.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1244,
+   "gddYearDaily": 1339,
+   "gddSummerMonthly": 1246,
+   "frostDays": 26.6,
+   "lastSpringFrost": "12 sept.",
+   "firstAutumnFrost": "13 mai",
+   "frostFreeDays": 243,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 674,
+   "rrWarmHalf": 270,
+   "dryMonths": 0,
+   "distanceKm": 2,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00091237 LAUNCESTON (TI TREE BEND) à 2 km, 30 années complètes 1991-2020",
+   "note": "LAUNCESTON AIRPORT (ASN00091311, 14 km) n'a que 16 années complètes 1991-2020"
+  },
+  {
+   "name": "Adélaïde",
+   "country": "AU",
+   "station": "ADELAIDE AIRPORT",
+   "id": "ASN00023034",
+   "lat": -34.9524,
+   "lon": 138.5204,
+   "alt": 2,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 16.9,
+     "tx": 28.6,
+     "tm": 22.7,
+     "rr": 18.3
+    },
+    {
+     "tn": 16.8,
+     "tx": 28.3,
+     "tm": 22.6,
+     "rr": 18.5
+    },
+    {
+     "tn": 14.8,
+     "tx": 25.6,
+     "tm": 20.2,
+     "rr": 20.4
+    },
+    {
+     "tn": 12.1,
+     "tx": 22.4,
+     "tm": 17.3,
+     "rr": 31.1
+    },
+    {
+     "tn": 9.9,
+     "tx": 18.7,
+     "tm": 14.3,
+     "rr": 46.8
+    },
+    {
+     "tn": 8,
+     "tx": 16,
+     "tm": 12,
+     "rr": 59.7
+    },
+    {
+     "tn": 7.4,
+     "tx": 15.2,
+     "tm": 11.3,
+     "rr": 52.1
+    },
+    {
+     "tn": 7.7,
+     "tx": 16.2,
+     "tm": 11.9,
+     "rr": 50.1
+    },
+    {
+     "tn": 9.4,
+     "tx": 18.7,
+     "tm": 14,
+     "rr": 47.4
+    },
+    {
+     "tn": 11.1,
+     "tx": 21.7,
+     "tm": 16.4,
+     "rr": 33.6
+    },
+    {
+     "tn": 13.6,
+     "tx": 24.5,
+     "tm": 19.1,
+     "rr": 24.4
+    },
+    {
+     "tn": 15.2,
+     "tx": 26.3,
+     "tm": 20.8,
+     "rr": 24.6
+    }
+   ],
+   "tnWarm": 16.9,
+   "warmMonth": "janv.",
+   "txWarm": 28.6,
+   "tnCold": 7.4,
+   "coldMonth": "juil.",
+   "monthsTn12": 6,
+   "monthsTn18": 0,
+   "gddSummerDaily": 2089,
+   "gddYearDaily": 2525,
+   "gddSummerMonthly": 2089,
+   "frostDays": 0.3,
+   "lastSpringFrost": "31 juil.",
+   "firstAutumnFrost": "18 juin",
+   "frostFreeDays": 322,
+   "yearsWithoutSpringFrost": 26,
+   "rrYear": 427,
+   "rrWarmHalf": 140,
+   "dryMonths": 5,
+   "distanceKm": 8,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00023034 ADELAIDE AIRPORT à 8 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord : ADELAIDE AIRPORT (aéroport, 7.6 km, 30 années complètes) est la référence devant ADELAIDE WEST TERRACE (ASN00023000, 1.1 km), plus proche mais non essayée"
+  },
+  {
+   "name": "Perth",
+   "country": "AU",
+   "station": "PERTH AIRPORT",
+   "id": "ASN00009021",
+   "lat": -31.9275,
+   "lon": 115.9764,
+   "alt": 15.4,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 17.6,
+     "tx": 32.3,
+     "tm": 25,
+     "rr": 15.8
+    },
+    {
+     "tn": 17.9,
+     "tx": 32.3,
+     "tm": 25.1,
+     "rr": 16.6
+    },
+    {
+     "tn": 16.3,
+     "tx": 30.1,
+     "tm": 23.2,
+     "rr": 17.9
+    },
+    {
+     "tn": 13.5,
+     "tx": 26.4,
+     "tm": 19.9,
+     "rr": 30.7
+    },
+    {
+     "tn": 10.6,
+     "tx": 22.4,
+     "tm": 16.5,
+     "rr": 81.4
+    },
+    {
+     "tn": 9,
+     "tx": 19.5,
+     "tm": 14.3,
+     "rr": 123.9
+    },
+    {
+     "tn": 8.2,
+     "tx": 18.5,
+     "tm": 13.3,
+     "rr": 137.7
+    },
+    {
+     "tn": 8.3,
+     "tx": 19.1,
+     "tm": 13.7,
+     "rr": 122.1
+    },
+    {
+     "tn": 9.1,
+     "tx": 20.5,
+     "tm": 14.8,
+     "rr": 78.9
+    },
+    {
+     "tn": 10.8,
+     "tx": 23.7,
+     "tm": 17.2,
+     "rr": 33.6
+    },
+    {
+     "tn": 13.4,
+     "tx": 27,
+     "tm": 20.2,
+     "rr": 28.7
+    },
+    {
+     "tn": 15.7,
+     "tx": 30.2,
+     "tm": 22.9,
+     "rr": 9.6
+    }
+   ],
+   "tnWarm": 17.9,
+   "warmMonth": "févr.",
+   "txWarm": 32.3,
+   "tnCold": 8.2,
+   "coldMonth": "juil.",
+   "monthsTn12": 6,
+   "monthsTn18": 0,
+   "gddSummerDaily": 2529,
+   "gddYearDaily": 3227,
+   "gddSummerMonthly": 2529,
+   "frostDays": 0.3,
+   "lastSpringFrost": "20 juil.",
+   "firstAutumnFrost": "17 juin",
+   "frostFreeDays": 332,
+   "yearsWithoutSpringFrost": 25,
+   "rrYear": 697,
+   "rrWarmHalf": 122,
+   "dryMonths": 5,
+   "distanceKm": 11,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00009021 PERTH AIRPORT à 11 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Brisbane",
+   "country": "AU",
+   "station": "ARCHERFIELD AIRPORT",
+   "id": "ASN00040211",
+   "lat": -27.5717,
+   "lon": 153.0078,
+   "alt": 12.5,
+   "years": 27,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 20.8,
+     "tx": 30.8,
+     "tm": 25.8,
+     "rr": 122.1
+    },
+    {
+     "tn": 20.5,
+     "tx": 30.3,
+     "tm": 25.4,
+     "rr": 142.8
+    },
+    {
+     "tn": 18.8,
+     "tx": 29.3,
+     "tm": 24.1,
+     "rr": 108.2
+    },
+    {
+     "tn": 15.4,
+     "tx": 27.1,
+     "tm": 21.3,
+     "rr": 54.1
+    },
+    {
+     "tn": 12,
+     "tx": 24.3,
+     "tm": 18.2,
+     "rr": 79.2
+    },
+    {
+     "tn": 9.7,
+     "tx": 21.8,
+     "tm": 15.7,
+     "rr": 57.7
+    },
+    {
+     "tn": 8.1,
+     "tx": 21.7,
+     "tm": 14.9,
+     "rr": 26.7
+    },
+    {
+     "tn": 8.3,
+     "tx": 23.2,
+     "tm": 15.8,
+     "rr": 36.2
+    },
+    {
+     "tn": 11.7,
+     "tx": 25.9,
+     "tm": 18.8,
+     "rr": 28.1
+    },
+    {
+     "tn": 14.8,
+     "tx": 27.4,
+     "tm": 21.1,
+     "rr": 71.3
+    },
+    {
+     "tn": 17.5,
+     "tx": 28.8,
+     "tm": 23.2,
+     "rr": 93.7
+    },
+    {
+     "tn": 19.3,
+     "tx": 29.8,
+     "tm": 24.6,
+     "rr": 126.2
+    }
+   ],
+   "tnWarm": 20.8,
+   "warmMonth": "janv.",
+   "txWarm": 30.8,
+   "tnCold": 8.1,
+   "coldMonth": "juil.",
+   "monthsTn12": 7,
+   "monthsTn18": 4,
+   "gddSummerDaily": 2830,
+   "gddYearDaily": 3841,
+   "gddSummerMonthly": 2888,
+   "frostDays": 0.1,
+   "lastSpringFrost": "26 juil.",
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 25,
+   "rrYear": 920,
+   "rrWarmHalf": 664,
+   "dryMonths": 2,
+   "distanceKm": 12,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00040211 ARCHERFIELD AIRPORT à 12 km, 27 années complètes 1991-2020",
+   "note": "BRISBANE AERO (ASN00040223, 10.2 km) n'a que 9 années complètes 1991-2020"
+  },
+  {
+   "name": "Canberra",
+   "country": "AU",
+   "station": "CANBERRA AIRPORT COMPARISON",
+   "id": "ASN00070014",
+   "lat": -35.3049,
+   "lon": 149.2014,
+   "alt": 578.4,
+   "years": 20,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 14,
+     "tx": 28.8,
+     "tm": 21.4,
+     "rr": 61.2
+    },
+    {
+     "tn": 13.8,
+     "tx": 27.8,
+     "tm": 20.8,
+     "rr": 55.2
+    },
+    {
+     "tn": 10.9,
+     "tx": 24.9,
+     "tm": 17.9,
+     "rr": 37.7
+    },
+    {
+     "tn": 6.6,
+     "tx": 20.7,
+     "tm": 13.7,
+     "rr": 27.3
+    },
+    {
+     "tn": 3.4,
+     "tx": 16.6,
+     "tm": 10,
+     "rr": 31.6
+    },
+    {
+     "tn": 1.6,
+     "tx": 12.9,
+     "tm": 7.2,
+     "rr": 49.6
+    },
+    {
+     "tn": 0.3,
+     "tx": 12.1,
+     "tm": 6.2,
+     "rr": 44.2
+    },
+    {
+     "tn": 1.2,
+     "tx": 13.8,
+     "tm": 7.5,
+     "rr": 43.2
+    },
+    {
+     "tn": 4,
+     "tx": 16.8,
+     "tm": 10.4,
+     "rr": 56.1
+    },
+    {
+     "tn": 6.7,
+     "tx": 20.1,
+     "tm": 13.4,
+     "rr": 50.9
+    },
+    {
+     "tn": 9.6,
+     "tx": 23.4,
+     "tm": 16.5,
+     "rr": 68.5
+    },
+    {
+     "tn": 12,
+     "tx": 26.5,
+     "tm": 19.2,
+     "rr": 56.8
+    }
+   ],
+   "tnWarm": 14,
+   "warmMonth": "janv.",
+   "txWarm": 28.8,
+   "tnCold": 0.3,
+   "coldMonth": "juil.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1592,
+   "gddYearDaily": 1678,
+   "gddSummerMonthly": 1598,
+   "frostDays": 54.1,
+   "lastSpringFrost": "10 oct.",
+   "firstAutumnFrost": "27 avr.",
+   "frostFreeDays": 199,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 579,
+   "rrWarmHalf": 330,
+   "dryMonths": 1,
+   "distanceKm": 7,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00070014 CANBERRA AIRPORT COMPARISON à 7 km, 20 années complètes 1991-2020"
+  },
+  {
+   "name": "Ballarat",
+   "country": "AU",
+   "station": "BALLARAT AERODROME",
+   "id": "ASN00089002",
+   "lat": -37.5127,
+   "lon": 143.7911,
+   "alt": 435.2,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 11.6,
+     "tx": 26.1,
+     "tm": 18.9,
+     "rr": 45.3
+    },
+    {
+     "tn": 11.7,
+     "tx": 25.8,
+     "tm": 18.8,
+     "rr": 39.7
+    },
+    {
+     "tn": 9.9,
+     "tx": 22.9,
+     "tm": 16.4,
+     "rr": 31.4
+    },
+    {
+     "tn": 7.1,
+     "tx": 18.4,
+     "tm": 12.7,
+     "rr": 42.4
+    },
+    {
+     "tn": 5.1,
+     "tx": 14.2,
+     "tm": 9.6,
+     "rr": 50.4
+    },
+    {
+     "tn": 3.6,
+     "tx": 11.2,
+     "tm": 7.4,
+     "rr": 60.2
+    },
+    {
+     "tn": 3,
+     "tx": 10.6,
+     "tm": 6.8,
+     "rr": 61.3
+    },
+    {
+     "tn": 3.1,
+     "tx": 11.8,
+     "tm": 7.5,
+     "rr": 65.1
+    },
+    {
+     "tn": 4.4,
+     "tx": 14.1,
+     "tm": 9.3,
+     "rr": 69.5
+    },
+    {
+     "tn": 5.9,
+     "tx": 17.3,
+     "tm": 11.6,
+     "rr": 53.9
+    },
+    {
+     "tn": 7.9,
+     "tx": 20.4,
+     "tm": 14.2,
+     "rr": 54
+    },
+    {
+     "tn": 9.5,
+     "tx": 23.4,
+     "tm": 16.4,
+     "rr": 44.8
+    }
+   ],
+   "tnWarm": 11.7,
+   "warmMonth": "févr.",
+   "txWarm": 25.8,
+   "tnCold": 3,
+   "coldMonth": "juil.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1212,
+   "gddYearDaily": 1267,
+   "gddSummerMonthly": 1178,
+   "frostDays": 21,
+   "lastSpringFrost": "17 oct.",
+   "firstAutumnFrost": "8 mai",
+   "frostFreeDays": 203,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 617,
+   "rrWarmHalf": 269,
+   "dryMonths": 0,
+   "distanceKm": 8,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00089002 BALLARAT AERODROME à 8 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Bundaberg",
+   "country": "AU",
+   "station": "BUNDABERG AERO",
+   "id": "ASN00039128",
+   "lat": -24.8885,
+   "lon": 152.3235,
+   "alt": 27,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 21.7,
+     "tx": 30.7,
+     "tm": 26.2,
+     "rr": 143.3
+    },
+    {
+     "tn": 21.7,
+     "tx": 30.5,
+     "tm": 26.1,
+     "rr": 162.2
+    },
+    {
+     "tn": 20.3,
+     "tx": 29.6,
+     "tm": 25,
+     "rr": 103.2
+    },
+    {
+     "tn": 17.7,
+     "tx": 27.8,
+     "tm": 22.7,
+     "rr": 45.1
+    },
+    {
+     "tn": 14.5,
+     "tx": 25.1,
+     "tm": 19.8,
+     "rr": 63.1
+    },
+    {
+     "tn": 12,
+     "tx": 22.9,
+     "tm": 17.5,
+     "rr": 51.9
+    },
+    {
+     "tn": 10.7,
+     "tx": 22.7,
+     "tm": 16.7,
+     "rr": 25.3
+    },
+    {
+     "tn": 11.2,
+     "tx": 23.9,
+     "tm": 17.5,
+     "rr": 31.9
+    },
+    {
+     "tn": 14.1,
+     "tx": 26.1,
+     "tm": 20.1,
+     "rr": 36.7
+    },
+    {
+     "tn": 16.8,
+     "tx": 27.4,
+     "tm": 22.1,
+     "rr": 84.5
+    },
+    {
+     "tn": 18.9,
+     "tx": 28.9,
+     "tm": 23.9,
+     "rr": 70.2
+    },
+    {
+     "tn": 20.7,
+     "tx": 30.1,
+     "tm": 25.4,
+     "rr": 118.9
+    }
+   ],
+   "tnWarm": 21.7,
+   "warmMonth": "févr.",
+   "txWarm": 30.5,
+   "tnCold": 10.7,
+   "coldMonth": "juil.",
+   "monthsTn12": 10,
+   "monthsTn18": 5,
+   "gddSummerDaily": 3011,
+   "gddYearDaily": 4264,
+   "gddSummerMonthly": 3072,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 30,
+   "rrYear": 931,
+   "rrWarmHalf": 682,
+   "dryMonths": 1,
+   "distanceKm": 3,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00039128 BUNDABERG AERO à 3 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Bowen",
+   "missing": true,
+   "country": "AU",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (BOWEN AIRPORT (ASN00033257, 3.4 km) : 18 a ; BOWEN POST OFFICE (ASN00033007, 0.4 km) : 0 a)"
+  },
+  {
+   "name": "Toowoomba",
+   "country": "AU",
+   "station": "TOOWOOMBA AIRPORT",
+   "id": "ASN00041529",
+   "lat": -27.5425,
+   "lon": 151.9134,
+   "alt": 640.9,
+   "years": 24,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 17.7,
+     "tx": 28.5,
+     "tm": 23.1,
+     "rr": 92.1
+    },
+    {
+     "tn": 17.6,
+     "tx": 27.6,
+     "tm": 22.6,
+     "rr": 107.1
+    },
+    {
+     "tn": 16.4,
+     "tx": 26.2,
+     "tm": 21.3,
+     "rr": 84.9
+    },
+    {
+     "tn": 13.5,
+     "tx": 23.3,
+     "tm": 18.4,
+     "rr": 25.4
+    },
+    {
+     "tn": 10,
+     "tx": 19.9,
+     "tm": 14.9,
+     "rr": 35.7
+    },
+    {
+     "tn": 7.6,
+     "tx": 17,
+     "tm": 12.3,
+     "rr": 37.7
+    },
+    {
+     "tn": 6.7,
+     "tx": 16.8,
+     "tm": 11.7,
+     "rr": 27.2
+    },
+    {
+     "tn": 7.5,
+     "tx": 18.8,
+     "tm": 13.1,
+     "rr": 29.8
+    },
+    {
+     "tn": 10.6,
+     "tx": 22.4,
+     "tm": 16.5,
+     "rr": 33.7
+    },
+    {
+     "tn": 12.9,
+     "tx": 24.6,
+     "tm": 18.7,
+     "rr": 65.6
+    },
+    {
+     "tn": 14.8,
+     "tx": 26.5,
+     "tm": 20.7,
+     "rr": 70
+    },
+    {
+     "tn": 16.7,
+     "tx": 27.8,
+     "tm": 22.2,
+     "rr": 102.7
+    }
+   ],
+   "tnWarm": 17.7,
+   "warmMonth": "janv.",
+   "txWarm": 28.5,
+   "tnCold": 6.7,
+   "coldMonth": "juil.",
+   "monthsTn12": 7,
+   "monthsTn18": 0,
+   "gddSummerDaily": 2282,
+   "gddYearDaily": 2873,
+   "gddSummerMonthly": 2336,
+   "frostDays": 1,
+   "lastSpringFrost": "28 juil.",
+   "firstAutumnFrost": "14 juin",
+   "frostFreeDays": 321,
+   "yearsWithoutSpringFrost": 11,
+   "rrYear": 698,
+   "rrWarmHalf": 522,
+   "dryMonths": 3,
+   "distanceKm": 4,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00041529 TOOWOOMBA AIRPORT à 4 km, 24 années complètes 1991-2020"
+  },
+  {
+   "name": "Carnarvon",
+   "country": "AU",
+   "station": "CARNARVON AIRPORT",
+   "id": "ASN00006011",
+   "lat": -24.8878,
+   "lon": 113.67,
+   "alt": 4,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 22.8,
+     "tx": 31.7,
+     "tm": 27.2,
+     "rr": 6.8
+    },
+    {
+     "tn": 23.6,
+     "tx": 32.5,
+     "tm": 28.1,
+     "rr": 15.7
+    },
+    {
+     "tn": 22.4,
+     "tx": 32.1,
+     "tm": 27.2,
+     "rr": 19
+    },
+    {
+     "tn": 19.4,
+     "tx": 29.8,
+     "tm": 24.6,
+     "rr": 15.4
+    },
+    {
+     "tn": 14.8,
+     "tx": 27.1,
+     "tm": 20.9,
+     "rr": 24.2
+    },
+    {
+     "tn": 12,
+     "tx": 24,
+     "tm": 18,
+     "rr": 41.6
+    },
+    {
+     "tn": 10.8,
+     "tx": 23.1,
+     "tm": 16.9,
+     "rr": 44
+    },
+    {
+     "tn": 11.6,
+     "tx": 23.8,
+     "tm": 17.7,
+     "rr": 15.7
+    },
+    {
+     "tn": 13.9,
+     "tx": 24.8,
+     "tm": 19.3,
+     "rr": 6.2
+    },
+    {
+     "tn": 16.7,
+     "tx": 26.6,
+     "tm": 21.6,
+     "rr": 3
+    },
+    {
+     "tn": 19,
+     "tx": 28.3,
+     "tm": 23.7,
+     "rr": 2.6
+    },
+    {
+     "tn": 21.1,
+     "tx": 30.1,
+     "tm": 25.6,
+     "rr": 2.2
+    }
+   ],
+   "tnWarm": 23.6,
+   "warmMonth": "févr.",
+   "txWarm": 32.5,
+   "tnCold": 10.8,
+   "coldMonth": "juil.",
+   "monthsTn12": 10,
+   "monthsTn18": 6,
+   "gddSummerDaily": 3257,
+   "gddYearDaily": 4559,
+   "gddSummerMonthly": 3271,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 30,
+   "rrYear": 192,
+   "rrWarmHalf": 49,
+   "dryMonths": 10,
+   "distanceKm": 1,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00006011 CARNARVON AIRPORT à 1 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Gold Coast",
+   "country": "AU",
+   "station": "GOLD COAST SEAWAY",
+   "id": "ASN00040764",
+   "lat": -27.939,
+   "lon": 153.4283,
+   "alt": 3,
+   "years": 25,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 21.9,
+     "tx": 28.9,
+     "tm": 25.4,
+     "rr": 146
+    },
+    {
+     "tn": 21.8,
+     "tx": 28.8,
+     "tm": 25.3,
+     "rr": 197.6
+    },
+    {
+     "tn": 20.9,
+     "tx": 28,
+     "tm": 24.5,
+     "rr": 141.7
+    },
+    {
+     "tn": 18.3,
+     "tx": 26.1,
+     "tm": 22.2,
+     "rr": 126.5
+    },
+    {
+     "tn": 15.3,
+     "tx": 23.7,
+     "tm": 19.5,
+     "rr": 103.1
+    },
+    {
+     "tn": 13.2,
+     "tx": 21.5,
+     "tm": 17.4,
+     "rr": 103.7
+    },
+    {
+     "tn": 12,
+     "tx": 21.3,
+     "tm": 16.6,
+     "rr": 53.7
+    },
+    {
+     "tn": 12.4,
+     "tx": 22.1,
+     "tm": 17.3,
+     "rr": 57.7
+    },
+    {
+     "tn": 14.8,
+     "tx": 24,
+     "tm": 19.4,
+     "rr": 42.5
+    },
+    {
+     "tn": 16.9,
+     "tx": 25.4,
+     "tm": 21.2,
+     "rr": 86.9
+    },
+    {
+     "tn": 19,
+     "tx": 26.9,
+     "tm": 23,
+     "rr": 107.3
+    },
+    {
+     "tn": 20.6,
+     "tx": 28,
+     "tm": 24.3,
+     "rr": 143.8
+    }
+   ],
+   "tnWarm": 21.9,
+   "warmMonth": "janv.",
+   "txWarm": 28.9,
+   "tnCold": 12,
+   "coldMonth": "juil.",
+   "monthsTn12": 12,
+   "monthsTn18": 6,
+   "gddSummerDaily": 2865,
+   "gddYearDaily": 4069,
+   "gddSummerMonthly": 2904,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 25,
+   "rrYear": 1147,
+   "rrWarmHalf": 823,
+   "dryMonths": 0,
+   "distanceKm": 7,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00040764 GOLD COAST SEAWAY à 7 km, 25 années complètes 1991-2020"
+  },
+  {
+   "name": "Newcastle (AU)",
+   "country": "AU",
+   "station": "NEWCASTLE NOBBYS SIGNAL STATIO",
+   "id": "ASN00061055",
+   "lat": -32.9185,
+   "lon": 151.7985,
+   "alt": 33,
+   "years": 27,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 20.1,
+     "tx": 25.6,
+     "tm": 22.8,
+     "rr": 71.4
+    },
+    {
+     "tn": 20.1,
+     "tx": 25.5,
+     "tm": 22.8,
+     "rr": 110.7
+    },
+    {
+     "tn": 18.8,
+     "tx": 24.8,
+     "tm": 21.8,
+     "rr": 114.5
+    },
+    {
+     "tn": 15.9,
+     "tx": 23.3,
+     "tm": 19.6,
+     "rr": 110.8
+    },
+    {
+     "tn": 12.7,
+     "tx": 20.7,
+     "tm": 16.7,
+     "rr": 117.4
+    },
+    {
+     "tn": 10.6,
+     "tx": 18.3,
+     "tm": 14.5,
+     "rr": 130.7
+    },
+    {
+     "tn": 9.4,
+     "tx": 17.8,
+     "tm": 13.6,
+     "rr": 70.9
+    },
+    {
+     "tn": 10.1,
+     "tx": 19,
+     "tm": 14.5,
+     "rr": 50.6
+    },
+    {
+     "tn": 12.6,
+     "tx": 21.1,
+     "tm": 16.9,
+     "rr": 58.9
+    },
+    {
+     "tn": 15,
+     "tx": 22.5,
+     "tm": 18.7,
+     "rr": 63.7
+    },
+    {
+     "tn": 16.8,
+     "tx": 23.3,
+     "tm": 20.1,
+     "rr": 79.6
+    },
+    {
+     "tn": 18.7,
+     "tx": 24.6,
+     "tm": 21.6,
+     "rr": 67
+    }
+   ],
+   "tnWarm": 20.1,
+   "warmMonth": "févr.",
+   "txWarm": 25.5,
+   "tnCold": 9.4,
+   "coldMonth": "juil.",
+   "monthsTn12": 9,
+   "monthsTn18": 4,
+   "gddSummerDaily": 2309,
+   "gddYearDaily": 3104,
+   "gddSummerMonthly": 2348,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 27,
+   "rrYear": 1028,
+   "rrWarmHalf": 507,
+   "dryMonths": 0,
+   "distanceKm": 2,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00061055 NEWCASTLE NOBBYS SIGNAL STATIO à 2 km, 27 années complètes 1991-2020"
+  },
+  {
+   "name": "Townsville",
+   "country": "AU",
+   "station": "TOWNSVILLE AERO",
+   "id": "ASN00032040",
+   "lat": -19.2483,
+   "lon": 146.7661,
+   "alt": 4.3,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 24.7,
+     "tx": 31.9,
+     "tm": 28.3,
+     "rr": 252.8
+    },
+    {
+     "tn": 24.7,
+     "tx": 31.7,
+     "tm": 28.2,
+     "rr": 333
+    },
+    {
+     "tn": 23.5,
+     "tx": 31.3,
+     "tm": 27.4,
+     "rr": 156.8
+    },
+    {
+     "tn": 21.1,
+     "tx": 30.2,
+     "tm": 25.7,
+     "rr": 54.3
+    },
+    {
+     "tn": 18,
+     "tx": 28.2,
+     "tm": 23.1,
+     "rr": 26.3
+    },
+    {
+     "tn": 15.3,
+     "tx": 26.2,
+     "tm": 20.7,
+     "rr": 17.7
+    },
+    {
+     "tn": 14,
+     "tx": 25.7,
+     "tm": 19.9,
+     "rr": 13.9
+    },
+    {
+     "tn": 14.8,
+     "tx": 26.5,
+     "tm": 20.6,
+     "rr": 20.3
+    },
+    {
+     "tn": 17.9,
+     "tx": 28.4,
+     "tm": 23.1,
+     "rr": 10
+    },
+    {
+     "tn": 21.1,
+     "tx": 29.8,
+     "tm": 25.4,
+     "rr": 24.3
+    },
+    {
+     "tn": 23.1,
+     "tx": 31,
+     "tm": 27.1,
+     "rr": 60.6
+    },
+    {
+     "tn": 24.5,
+     "tx": 31.9,
+     "tm": 28.2,
+     "rr": 123.6
+    }
+   ],
+   "tnWarm": 24.7,
+   "warmMonth": "janv.",
+   "txWarm": 31.9,
+   "tnCold": 14,
+   "coldMonth": "juil.",
+   "monthsTn12": 12,
+   "monthsTn18": 7,
+   "gddSummerDaily": 3633,
+   "gddYearDaily": 5384,
+   "gddSummerMonthly": 3645,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 30,
+   "rrYear": 1091,
+   "rrWarmHalf": 951,
+   "dryMonths": 6,
+   "distanceKm": 5,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00032040 TOWNSVILLE AERO à 5 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Cairns",
+   "country": "AU",
+   "station": "CAIRNS AERO",
+   "id": "ASN00031011",
+   "lat": -16.8736,
+   "lon": 145.7458,
+   "alt": 2.2,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 24,
+     "tx": 31.7,
+     "tm": 27.8,
+     "rr": 378.6
+    },
+    {
+     "tn": 24.1,
+     "tx": 31.5,
+     "tm": 27.8,
+     "rr": 480.8
+    },
+    {
+     "tn": 23.3,
+     "tx": 30.9,
+     "tm": 27.1,
+     "rr": 346.5
+    },
+    {
+     "tn": 22,
+     "tx": 29.6,
+     "tm": 25.8,
+     "rr": 179.2
+    },
+    {
+     "tn": 20.1,
+     "tx": 28,
+     "tm": 24.1,
+     "rr": 82
+    },
+    {
+     "tn": 18.5,
+     "tx": 26.6,
+     "tm": 22.5,
+     "rr": 42.6
+    },
+    {
+     "tn": 17.2,
+     "tx": 26.2,
+     "tm": 21.7,
+     "rr": 34.5
+    },
+    {
+     "tn": 17.3,
+     "tx": 27,
+     "tm": 22.2,
+     "rr": 26.6
+    },
+    {
+     "tn": 18.8,
+     "tx": 28.7,
+     "tm": 23.8,
+     "rr": 28.6
+    },
+    {
+     "tn": 20.9,
+     "tx": 29.9,
+     "tm": 25.4,
+     "rr": 57.3
+    },
+    {
+     "tn": 22.5,
+     "tx": 31.1,
+     "tm": 26.8,
+     "rr": 87
+    },
+    {
+     "tn": 23.7,
+     "tx": 31.8,
+     "tm": 27.7,
+     "rr": 174.9
+    }
+   ],
+   "tnWarm": 24.1,
+   "warmMonth": "févr.",
+   "txWarm": 31.5,
+   "tnCold": 17.2,
+   "coldMonth": "juil.",
+   "monthsTn12": 12,
+   "monthsTn18": 10,
+   "gddSummerDaily": 3578,
+   "gddYearDaily": 5542,
+   "gddSummerMonthly": 3589,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 30,
+   "rrYear": 1871,
+   "rrWarmHalf": 1525,
+   "dryMonths": 2,
+   "distanceKm": 6,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00031011 CAIRNS AERO à 6 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Darwin",
+   "country": "AU",
+   "station": "DARWIN AIRPORT",
+   "id": "ASN00014015",
+   "lat": -12.4239,
+   "lon": 130.8925,
+   "alt": 30.4,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 25.1,
+     "tx": 31.9,
+     "tm": 28.5,
+     "rr": 470.7
+    },
+    {
+     "tn": 25.1,
+     "tx": 31.7,
+     "tm": 28.4,
+     "rr": 412.1
+    },
+    {
+     "tn": 24.9,
+     "tx": 32.3,
+     "tm": 28.6,
+     "rr": 313.7
+    },
+    {
+     "tn": 24.2,
+     "tx": 33,
+     "tm": 28.6,
+     "rr": 105.1
+    },
+    {
+     "tn": 22.3,
+     "tx": 32.3,
+     "tm": 27.3,
+     "rr": 20.8
+    },
+    {
+     "tn": 20,
+     "tx": 31.1,
+     "tm": 25.6,
+     "rr": 2.2
+    },
+    {
+     "tn": 19.3,
+     "tx": 31.1,
+     "tm": 25.2,
+     "rr": 0.9
+    },
+    {
+     "tn": 19.8,
+     "tx": 31.9,
+     "tm": 25.8,
+     "rr": 0.8
+    },
+    {
+     "tn": 22.9,
+     "tx": 33.1,
+     "tm": 28,
+     "rr": 14.3
+    },
+    {
+     "tn": 24.8,
+     "tx": 33.8,
+     "tm": 29.3,
+     "rr": 69.2
+    },
+    {
+     "tn": 25.4,
+     "tx": 33.7,
+     "tm": 29.6,
+     "rr": 143.8
+    },
+    {
+     "tn": 25.5,
+     "tx": 33,
+     "tm": 29.2,
+     "rr": 279.3
+    }
+   ],
+   "tnWarm": 25.5,
+   "warmMonth": "déc.",
+   "txWarm": 33,
+   "tnCold": 19.3,
+   "coldMonth": "juil.",
+   "monthsTn12": 12,
+   "monthsTn18": 12,
+   "gddSummerDaily": 4002,
+   "gddYearDaily": 6503,
+   "gddSummerMonthly": 4005,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 30,
+   "rrYear": 1833,
+   "rrWarmHalf": 1689,
+   "dryMonths": 5,
+   "distanceKm": 7,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00014015 DARWIN AIRPORT à 7 km, 30 années complètes 1991-2020",
+   "note": "DARWIN AIRPORT COMPARISON (ASN00014040, 6.3 km) n'a que 4 années complètes 1991-2020"
+  },
+  {
+   "name": "Alice Springs",
+   "country": "AU",
+   "station": "ALICE SPRINGS AIRPORT",
+   "id": "ASN00015590",
+   "lat": -23.7951,
+   "lon": 133.889,
+   "alt": 546,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 22.3,
+     "tx": 37.2,
+     "tm": 29.7,
+     "rr": 49
+    },
+    {
+     "tn": 21.1,
+     "tx": 35.8,
+     "tm": 28.5,
+     "rr": 40.7
+    },
+    {
+     "tn": 17.9,
+     "tx": 33.5,
+     "tm": 25.7,
+     "rr": 19.3
+    },
+    {
+     "tn": 12.9,
+     "tx": 29.3,
+     "tm": 21.1,
+     "rr": 19.3
+    },
+    {
+     "tn": 8,
+     "tx": 23.6,
+     "tm": 15.8,
+     "rr": 18
+    },
+    {
+     "tn": 4.7,
+     "tx": 20.1,
+     "tm": 12.4,
+     "rr": 10.4
+    },
+    {
+     "tn": 3.9,
+     "tx": 20.7,
+     "tm": 12.3,
+     "rr": 12.2
+    },
+    {
+     "tn": 5.7,
+     "tx": 23.5,
+     "tm": 14.6,
+     "rr": 3.8
+    },
+    {
+     "tn": 11.2,
+     "tx": 28.8,
+     "tm": 20,
+     "rr": 7.4
+    },
+    {
+     "tn": 14.9,
+     "tx": 31.9,
+     "tm": 23.4,
+     "rr": 18.4
+    },
+    {
+     "tn": 18.3,
+     "tx": 34.4,
+     "tm": 26.3,
+     "rr": 33.1
+    },
+    {
+     "tn": 20.7,
+     "tx": 35.7,
+     "tm": 28.2,
+     "rr": 40.1
+    }
+   ],
+   "tnWarm": 22.3,
+   "warmMonth": "janv.",
+   "txWarm": 37.2,
+   "tnCold": 3.9,
+   "coldMonth": "juil.",
+   "monthsTn12": 7,
+   "monthsTn18": 4,
+   "gddSummerDaily": 3414,
+   "gddYearDaily": 4211,
+   "gddSummerMonthly": 3421,
+   "frostDays": 14.2,
+   "lastSpringFrost": "7 août",
+   "firstAutumnFrost": "10 juin",
+   "frostFreeDays": 306,
+   "yearsWithoutSpringFrost": 1,
+   "rrYear": 270,
+   "rrWarmHalf": 201,
+   "dryMonths": 8,
+   "distanceKm": 11,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00015590 ALICE SPRINGS AIRPORT à 11 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Geelong",
+   "country": "AU",
+   "station": "AVALON AIRPORT",
+   "id": "ASN00087113",
+   "lat": -38.0287,
+   "lon": 144.4783,
+   "alt": 10.6,
+   "years": 23,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 14.2,
+     "tx": 26.6,
+     "tm": 20.4,
+     "rr": 34.7
+    },
+    {
+     "tn": 14.5,
+     "tx": 26.2,
+     "tm": 20.4,
+     "rr": 35.9
+    },
+    {
+     "tn": 12.6,
+     "tx": 24.4,
+     "tm": 18.5,
+     "rr": 25.3
+    },
+    {
+     "tn": 9.7,
+     "tx": 20.6,
+     "tm": 15.2,
+     "rr": 41.3
+    },
+    {
+     "tn": 7.7,
+     "tx": 17.4,
+     "tm": 12.6,
+     "rr": 34.3
+    },
+    {
+     "tn": 5.7,
+     "tx": 14.7,
+     "tm": 10.2,
+     "rr": 41.7
+    },
+    {
+     "tn": 5.2,
+     "tx": 14.2,
+     "tm": 9.7,
+     "rr": 36.8
+    },
+    {
+     "tn": 5.5,
+     "tx": 15.4,
+     "tm": 10.4,
+     "rr": 39.4
+    },
+    {
+     "tn": 6.7,
+     "tx": 17.8,
+     "tm": 12.3,
+     "rr": 41.5
+    },
+    {
+     "tn": 8.1,
+     "tx": 20.3,
+     "tm": 14.2,
+     "rr": 41.5
+    },
+    {
+     "tn": 10.5,
+     "tx": 22.6,
+     "tm": 16.6,
+     "rr": 51.5
+    },
+    {
+     "tn": 11.9,
+     "tx": 24.6,
+     "tm": 18.3,
+     "rr": 29.2
+    }
+   ],
+   "tnWarm": 14.5,
+   "warmMonth": "févr.",
+   "txWarm": 26.2,
+   "tnCold": 5.2,
+   "coldMonth": "juil.",
+   "monthsTn12": 3,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1620,
+   "gddYearDaily": 1862,
+   "gddSummerMonthly": 1616,
+   "frostDays": 5.5,
+   "lastSpringFrost": "16 août",
+   "firstAutumnFrost": "14 juin",
+   "frostFreeDays": 302,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 438,
+   "rrWarmHalf": 218,
+   "dryMonths": 2,
+   "distanceKm": 17,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00087113 AVALON AIRPORT à 17 km, 23 années complètes 1991-2020",
+   "note": "GROVEDALE (GEELONG AIRPORT) (ASN00087163, 8.9 km) n'a que 18 années complètes 1991-2020"
+  },
+  {
+   "name": "Wollongong",
+   "country": "AU",
+   "station": "BELLAMBI AWS",
+   "id": "ASN00068228",
+   "lat": -34.3691,
+   "lon": 150.9291,
+   "alt": 10,
+   "years": 22,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 19.1,
+     "tx": 24.9,
+     "tm": 22,
+     "rr": 81.2
+    },
+    {
+     "tn": 19.2,
+     "tx": 24.8,
+     "tm": 22,
+     "rr": 140.2
+    },
+    {
+     "tn": 18.2,
+     "tx": 24.1,
+     "tm": 21.1,
+     "rr": 134.5
+    },
+    {
+     "tn": 15.7,
+     "tx": 22.2,
+     "tm": 19,
+     "rr": 107.6
+    },
+    {
+     "tn": 13.1,
+     "tx": 19.9,
+     "tm": 16.5,
+     "rr": 71.9
+    },
+    {
+     "tn": 11.1,
+     "tx": 17.6,
+     "tm": 14.4,
+     "rr": 122.1
+    },
+    {
+     "tn": 10.1,
+     "tx": 17.1,
+     "tm": 13.6,
+     "rr": 77.7
+    },
+    {
+     "tn": 10.5,
+     "tx": 18,
+     "tm": 14.2,
+     "rr": 94.5
+    },
+    {
+     "tn": 12.4,
+     "tx": 20.2,
+     "tm": 16.3,
+     "rr": 55
+    },
+    {
+     "tn": 14.1,
+     "tx": 21.6,
+     "tm": 17.8,
+     "rr": 78.5
+    },
+    {
+     "tn": 15.8,
+     "tx": 22.3,
+     "tm": 19,
+     "rr": 96.3
+    },
+    {
+     "tn": 17.6,
+     "tx": 24,
+     "tm": 20.8,
+     "rr": 76.5
+    }
+   ],
+   "tnWarm": 19.2,
+   "warmMonth": "févr.",
+   "txWarm": 24.8,
+   "tnCold": 10.1,
+   "coldMonth": "juil.",
+   "monthsTn12": 9,
+   "monthsTn18": 3,
+   "gddSummerDaily": 2124,
+   "gddYearDaily": 2885,
+   "gddSummerMonthly": 2173,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 22,
+   "rrYear": 1121,
+   "rrWarmHalf": 607,
+   "dryMonths": 0,
+   "distanceKm": 7,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00068228 BELLAMBI AWS à 7 km, 22 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord : BELLAMBI AWS (station synoptique OMM, 6.9 km, 22 années complètes) est la référence devant PORT KEMBLA SIGNAL STATION (ASN00068053, 6.2 km), plus proche mais non essayée"
+  },
+  {
+   "name": "Bendigo",
+   "country": "AU",
+   "station": "BENDIGO AIRPORT",
+   "id": "ASN00081123",
+   "lat": -36.7395,
+   "lon": 144.3266,
+   "alt": 208,
+   "years": 29,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 14.3,
+     "tx": 30.2,
+     "tm": 22.3,
+     "rr": 33.9
+    },
+    {
+     "tn": 14.4,
+     "tx": 29.6,
+     "tm": 22,
+     "rr": 30.5
+    },
+    {
+     "tn": 11.8,
+     "tx": 26.2,
+     "tm": 19,
+     "rr": 29.2
+    },
+    {
+     "tn": 8,
+     "tx": 21.4,
+     "tm": 14.7,
+     "rr": 34.7
+    },
+    {
+     "tn": 5.3,
+     "tx": 16.6,
+     "tm": 11,
+     "rr": 47.2
+    },
+    {
+     "tn": 3.5,
+     "tx": 13.4,
+     "tm": 8.4,
+     "rr": 50.3
+    },
+    {
+     "tn": 2.7,
+     "tx": 12.7,
+     "tm": 7.7,
+     "rr": 53
+    },
+    {
+     "tn": 2.8,
+     "tx": 14.2,
+     "tm": 8.5,
+     "rr": 52.2
+    },
+    {
+     "tn": 4.5,
+     "tx": 17.1,
+     "tm": 10.8,
+     "rr": 50.2
+    },
+    {
+     "tn": 6.8,
+     "tx": 21,
+     "tm": 13.9,
+     "rr": 40.6
+    },
+    {
+     "tn": 9.9,
+     "tx": 24.8,
+     "tm": 17.3,
+     "rr": 45.5
+    },
+    {
+     "tn": 12,
+     "tx": 27.6,
+     "tm": 19.8,
+     "rr": 39.6
+    }
+   ],
+   "tnWarm": 14.4,
+   "warmMonth": "févr.",
+   "txWarm": 29.6,
+   "tnCold": 2.7,
+   "coldMonth": "juil.",
+   "monthsTn12": 2,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1773,
+   "gddYearDaily": 1890,
+   "gddSummerMonthly": 1785,
+   "frostDays": 26.9,
+   "lastSpringFrost": "28 sept.",
+   "firstAutumnFrost": "16 mai",
+   "frostFreeDays": 230,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 507,
+   "rrWarmHalf": 219,
+   "dryMonths": 1,
+   "distanceKm": 5,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00081123 BENDIGO AIRPORT à 5 km, 29 années complètes 1991-2020"
+  },
+  {
+   "name": "Rockhampton",
+   "country": "AU",
+   "station": "ROCKHAMPTON AERO",
+   "id": "ASN00039083",
+   "lat": -23.3753,
+   "lon": 150.4775,
+   "alt": 10.4,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 22.7,
+     "tx": 32.6,
+     "tm": 27.6,
+     "rr": 103.8
+    },
+    {
+     "tn": 22.7,
+     "tx": 32,
+     "tm": 27.3,
+     "rr": 133.5
+    },
+    {
+     "tn": 21.3,
+     "tx": 31.2,
+     "tm": 26.2,
+     "rr": 89.6
+    },
+    {
+     "tn": 18.6,
+     "tx": 29.2,
+     "tm": 23.9,
+     "rr": 34.2
+    },
+    {
+     "tn": 14.8,
+     "tx": 26.6,
+     "tm": 20.7,
+     "rr": 30.7
+    },
+    {
+     "tn": 11.9,
+     "tx": 24.2,
+     "tm": 18,
+     "rr": 36.8
+    },
+    {
+     "tn": 10.6,
+     "tx": 23.9,
+     "tm": 17.2,
+     "rr": 29.6
+    },
+    {
+     "tn": 11.4,
+     "tx": 25.5,
+     "tm": 18.5,
+     "rr": 26.8
+    },
+    {
+     "tn": 14.6,
+     "tx": 28.4,
+     "tm": 21.5,
+     "rr": 25
+    },
+    {
+     "tn": 17.7,
+     "tx": 30.1,
+     "tm": 23.9,
+     "rr": 49.5
+    },
+    {
+     "tn": 19.9,
+     "tx": 31.6,
+     "tm": 25.8,
+     "rr": 57.5
+    },
+    {
+     "tn": 21.7,
+     "tx": 32.6,
+     "tm": 27.1,
+     "rr": 96.3
+    }
+   ],
+   "tnWarm": 22.7,
+   "warmMonth": "janv.",
+   "txWarm": 32.6,
+   "tnCold": 10.6,
+   "coldMonth": "juil.",
+   "monthsTn12": 9,
+   "monthsTn18": 6,
+   "gddSummerDaily": 3391,
+   "gddYearDaily": 4793,
+   "gddSummerMonthly": 3392,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 30,
+   "rrYear": 702,
+   "rrWarmHalf": 530,
+   "dryMonths": 3,
+   "distanceKm": 3,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00039083 ROCKHAMPTON AERO à 3 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Mackay",
+   "country": "AU",
+   "station": "MACKAY M.O",
+   "id": "ASN00033119",
+   "lat": -21.1172,
+   "lon": 149.2169,
+   "alt": 30.3,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 23.9,
+     "tx": 30.5,
+     "tm": 27.2,
+     "rr": 263
+    },
+    {
+     "tn": 23.8,
+     "tx": 30.1,
+     "tm": 26.9,
+     "rr": 328.2
+    },
+    {
+     "tn": 22.7,
+     "tx": 29,
+     "tm": 25.8,
+     "rr": 260.5
+    },
+    {
+     "tn": 20.5,
+     "tx": 27,
+     "tm": 23.7,
+     "rr": 141.9
+    },
+    {
+     "tn": 17.5,
+     "tx": 24.4,
+     "tm": 20.9,
+     "rr": 92.1
+    },
+    {
+     "tn": 14.9,
+     "tx": 22.2,
+     "tm": 18.5,
+     "rr": 57
+    },
+    {
+     "tn": 13.7,
+     "tx": 21.7,
+     "tm": 17.7,
+     "rr": 34.2
+    },
+    {
+     "tn": 14.4,
+     "tx": 23,
+     "tm": 18.7,
+     "rr": 29.8
+    },
+    {
+     "tn": 17.2,
+     "tx": 25.9,
+     "tm": 21.5,
+     "rr": 18.3
+    },
+    {
+     "tn": 19.9,
+     "tx": 28.1,
+     "tm": 24,
+     "rr": 30.2
+    },
+    {
+     "tn": 21.9,
+     "tx": 29.7,
+     "tm": 25.8,
+     "rr": 92.7
+    },
+    {
+     "tn": 23.3,
+     "tx": 30.7,
+     "tm": 27,
+     "rr": 167.7
+    }
+   ],
+   "tnWarm": 23.9,
+   "warmMonth": "janv.",
+   "txWarm": 30.5,
+   "tnCold": 13.7,
+   "coldMonth": "juil.",
+   "monthsTn12": 12,
+   "monthsTn18": 7,
+   "gddSummerDaily": 3344,
+   "gddYearDaily": 4789,
+   "gddSummerMonthly": 3349,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 30,
+   "rrYear": 1503,
+   "rrWarmHalf": 1142,
+   "dryMonths": 2,
+   "distanceKm": 7,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00033119 MACKAY M.O à 7 km, 30 années complètes 1991-2020",
+   "note": "MACKAY AERO (ASN00033045, 2.4 km) n'a que 19 années complètes 1991-2020 ; TE KOWAI EXP STN (ASN00033047, 5 km) n'a que 0 années complètes 1991-2020"
+  },
+  {
+   "name": "Mount Gambier",
+   "country": "AU",
+   "station": "MOUNT GAMBIER AERO",
+   "id": "ASN00026021",
+   "lat": -37.7473,
+   "lon": 140.7739,
+   "alt": 63,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 12,
+     "tx": 25.9,
+     "tm": 18.9,
+     "rr": 31.2
+    },
+    {
+     "tn": 12.3,
+     "tx": 26,
+     "tm": 19.1,
+     "rr": 25.8
+    },
+    {
+     "tn": 11,
+     "tx": 23.6,
+     "tm": 17.3,
+     "rr": 34.8
+    },
+    {
+     "tn": 9,
+     "tx": 20,
+     "tm": 14.5,
+     "rr": 49.6
+    },
+    {
+     "tn": 7.7,
+     "tx": 16.4,
+     "tm": 12,
+     "rr": 73.3
+    },
+    {
+     "tn": 6.1,
+     "tx": 14.1,
+     "tm": 10.1,
+     "rr": 91.5
+    },
+    {
+     "tn": 5.6,
+     "tx": 13.5,
+     "tm": 9.6,
+     "rr": 99.5
+    },
+    {
+     "tn": 5.9,
+     "tx": 14.5,
+     "tm": 10.2,
+     "rr": 100.5
+    },
+    {
+     "tn": 6.7,
+     "tx": 16.2,
+     "tm": 11.4,
+     "rr": 75.8
+    },
+    {
+     "tn": 7.5,
+     "tx": 18.7,
+     "tm": 13.1,
+     "rr": 54
+    },
+    {
+     "tn": 9,
+     "tx": 21.4,
+     "tm": 15.2,
+     "rr": 46.2
+    },
+    {
+     "tn": 10.4,
+     "tx": 23.7,
+     "tm": 17.1,
+     "rr": 40.3
+    }
+   ],
+   "tnWarm": 12.3,
+   "warmMonth": "févr.",
+   "txWarm": 26,
+   "tnCold": 5.6,
+   "coldMonth": "juil.",
+   "monthsTn12": 1,
+   "monthsTn18": 0,
+   "gddSummerDaily": 1372,
+   "gddYearDaily": 1561,
+   "gddSummerMonthly": 1368,
+   "frostDays": 2.9,
+   "lastSpringFrost": "22 août",
+   "firstAutumnFrost": "7 juin",
+   "frostFreeDays": 288,
+   "yearsWithoutSpringFrost": 7,
+   "rrYear": 719,
+   "rrWarmHalf": 232,
+   "dryMonths": 1,
+   "distanceKm": 9,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00026021 MOUNT GAMBIER AERO à 9 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Albury",
+   "country": "AU",
+   "station": "ALBURY AIRPORT AWS",
+   "id": "ASN00072160",
+   "lat": -36.069,
+   "lon": 146.9509,
+   "alt": 163.5,
+   "years": 25,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 16.7,
+     "tx": 32.5,
+     "tm": 24.6,
+     "rr": 41.3
+    },
+    {
+     "tn": 16.3,
+     "tx": 31.3,
+     "tm": 23.8,
+     "rr": 46
+    },
+    {
+     "tn": 13,
+     "tx": 27.8,
+     "tm": 20.4,
+     "rr": 44.1
+    },
+    {
+     "tn": 8.5,
+     "tx": 22.7,
+     "tm": 15.6,
+     "rr": 44.4
+    },
+    {
+     "tn": 5.5,
+     "tx": 17.6,
+     "tm": 11.5,
+     "rr": 53.3
+    },
+    {
+     "tn": 3.6,
+     "tx": 14.1,
+     "tm": 8.9,
+     "rr": 64.3
+    },
+    {
+     "tn": 3.2,
+     "tx": 13.2,
+     "tm": 8.2,
+     "rr": 66.9
+    },
+    {
+     "tn": 3.5,
+     "tx": 14.8,
+     "tm": 9.2,
+     "rr": 68.6
+    },
+    {
+     "tn": 5.6,
+     "tx": 18.1,
+     "tm": 11.8,
+     "rr": 56.7
+    },
+    {
+     "tn": 8.1,
+     "tx": 22.1,
+     "tm": 15.1,
+     "rr": 50.3
+    },
+    {
+     "tn": 11.8,
+     "tx": 26.3,
+     "tm": 19.1,
+     "rr": 61.5
+    },
+    {
+     "tn": 14.1,
+     "tx": 29.6,
+     "tm": 21.9,
+     "rr": 44.7
+    }
+   ],
+   "tnWarm": 16.7,
+   "warmMonth": "janv.",
+   "txWarm": 32.5,
+   "tnCold": 3.2,
+   "coldMonth": "juil.",
+   "monthsTn12": 4,
+   "monthsTn18": 0,
+   "gddSummerDaily": 2106,
+   "gddYearDaily": 2261,
+   "gddSummerMonthly": 2133,
+   "frostDays": 18.8,
+   "lastSpringFrost": "31 août",
+   "firstAutumnFrost": "30 mai",
+   "frostFreeDays": 273,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 595,
+   "rrWarmHalf": 288,
+   "dryMonths": 0,
+   "distanceKm": 3,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00072160 ALBURY AIRPORT AWS à 3 km, 25 années complètes 1991-2020"
+  },
+  {
+   "name": "Broome",
+   "country": "AU",
+   "station": "BROOME AIRPORT",
+   "id": "ASN00003003",
+   "lat": -17.9475,
+   "lon": 122.2353,
+   "alt": 7.4,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 26.5,
+     "tx": 33.2,
+     "tm": 29.9,
+     "rr": 229.1
+    },
+    {
+     "tn": 26.2,
+     "tx": 32.8,
+     "tm": 29.5,
+     "rr": 216.4
+    },
+    {
+     "tn": 25.7,
+     "tx": 34,
+     "tm": 29.8,
+     "rr": 104.8
+    },
+    {
+     "tn": 23,
+     "tx": 34.5,
+     "tm": 28.7,
+     "rr": 27.8
+    },
+    {
+     "tn": 18,
+     "tx": 32,
+     "tm": 25,
+     "rr": 24
+    },
+    {
+     "tn": 15.2,
+     "tx": 29.5,
+     "tm": 22.4,
+     "rr": 17.6
+    },
+    {
+     "tn": 13.9,
+     "tx": 29.5,
+     "tm": 21.7,
+     "rr": 9.4
+    },
+    {
+     "tn": 14.6,
+     "tx": 30.6,
+     "tm": 22.6,
+     "rr": 2
+    },
+    {
+     "tn": 18.7,
+     "tx": 31.8,
+     "tm": 25.2,
+     "rr": 1.1
+    },
+    {
+     "tn": 23,
+     "tx": 33.1,
+     "tm": 28.1,
+     "rr": 0.9
+    },
+    {
+     "tn": 25.7,
+     "tx": 33.9,
+     "tm": 29.8,
+     "rr": 10.8
+    },
+    {
+     "tn": 26.8,
+     "tx": 33.8,
+     "tm": 30.3,
+     "rr": 101.6
+    }
+   ],
+   "tnWarm": 26.8,
+   "warmMonth": "déc.",
+   "txWarm": 33.8,
+   "tnCold": 13.9,
+   "coldMonth": "juil.",
+   "monthsTn12": 12,
+   "monthsTn18": 9,
+   "gddSummerDaily": 4124,
+   "gddYearDaily": 6168,
+   "gddSummerMonthly": 4128,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 30,
+   "rrYear": 746,
+   "rrWarmHalf": 664,
+   "dryMonths": 8,
+   "distanceKm": 1,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00003003 BROOME AIRPORT à 1 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Kalgoorlie",
+   "country": "AU",
+   "station": "KALGOORLIE-BOULDER AIRPORT",
+   "id": "ASN00012038",
+   "lat": -30.7847,
+   "lon": 121.4533,
+   "alt": 365.3,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 18.8,
+     "tx": 33.9,
+     "tm": 26.3,
+     "rr": 35.5
+    },
+    {
+     "tn": 18.4,
+     "tx": 32.3,
+     "tm": 25.4,
+     "rr": 37.9
+    },
+    {
+     "tn": 16.4,
+     "tx": 29.1,
+     "tm": 22.8,
+     "rr": 32.3
+    },
+    {
+     "tn": 13.3,
+     "tx": 25.7,
+     "tm": 19.5,
+     "rr": 19.4
+    },
+    {
+     "tn": 9.2,
+     "tx": 21.2,
+     "tm": 15.2,
+     "rr": 17.9
+    },
+    {
+     "tn": 6.5,
+     "tx": 17.9,
+     "tm": 12.2,
+     "rr": 20.4
+    },
+    {
+     "tn": 5.7,
+     "tx": 17.5,
+     "tm": 11.6,
+     "rr": 20.9
+    },
+    {
+     "tn": 6.3,
+     "tx": 19.4,
+     "tm": 12.9,
+     "rr": 21.2
+    },
+    {
+     "tn": 8.6,
+     "tx": 22.7,
+     "tm": 15.7,
+     "rr": 12.2
+    },
+    {
+     "tn": 12,
+     "tx": 26.8,
+     "tm": 19.4,
+     "rr": 13.8
+    },
+    {
+     "tn": 14.7,
+     "tx": 29.5,
+     "tm": 22.1,
+     "rr": 18.4
+    },
+    {
+     "tn": 17,
+     "tx": 32.1,
+     "tm": 24.5,
+     "rr": 18.5
+    }
+   ],
+   "tnWarm": 18.8,
+   "warmMonth": "janv.",
+   "txWarm": 33.9,
+   "tnCold": 5.7,
+   "coldMonth": "juil.",
+   "monthsTn12": 6,
+   "monthsTn18": 2,
+   "gddSummerDaily": 2717,
+   "gddYearDaily": 3275,
+   "gddSummerMonthly": 2726,
+   "frostDays": 1.9,
+   "lastSpringFrost": "3 août",
+   "firstAutumnFrost": "23 juin",
+   "frostFreeDays": 324,
+   "yearsWithoutSpringFrost": 8,
+   "rrYear": 260,
+   "rrWarmHalf": 156,
+   "dryMonths": 9,
+   "distanceKm": 5,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station ASN00012038 KALGOORLIE-BOULDER AIRPORT à 5 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Auckland",
+   "missing": true,
+   "country": "NZ",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Wellington",
+   "missing": true,
+   "country": "NZ",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Christchurch",
+   "missing": true,
+   "country": "NZ",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (CHRISTCHURCH INTL (NZM00093781, 9.5 km) : 0 a)"
+  },
+  {
+   "name": "Dunedin",
+   "missing": true,
+   "country": "NZ",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Invercargill",
+   "missing": true,
+   "country": "NZ",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (INVERCARGILL AIRPOR (NZ000093844, 2.3 km) : 15 a)"
+  },
+  {
+   "name": "Queenstown (NZ)",
+   "missing": true,
+   "country": "NZ",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Tauranga",
+   "missing": true,
+   "country": "NZ",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Napier",
+   "missing": true,
+   "country": "NZ",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Nelson (NZ)",
+   "missing": true,
+   "country": "NZ",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Palmerston North",
+   "missing": true,
+   "country": "NZ",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Whangarei",
+   "missing": true,
+   "country": "NZ",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Hamilton (Nouvelle-Zélande)",
+   "missing": true,
+   "country": "NZ",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Port Moresby",
+   "missing": true,
+   "country": "PG",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Lae",
+   "missing": true,
+   "country": "PG",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Mount Hagen",
+   "missing": true,
+   "country": "PG",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Suva",
+   "missing": true,
+   "country": "FJ",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (Nausori (FJM00091683, 17.3 km) : 0 a)"
+  },
+  {
+   "name": "Apia",
+   "missing": true,
+   "country": "WS",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Nuku'alofa",
+   "missing": true,
+   "country": "TO",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Port-Vila",
+   "missing": true,
+   "country": "VU",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (PORT VILA BAUERFIELD (NHM00091557, 4.2 km) : 0 a)"
+  },
+  {
+   "name": "Honiara",
+   "missing": true,
+   "country": "SB",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (GUADALCANAL AAF (BPW00080601, 11 km) : 0 a ; HONIARA (BP000091517, 2.6 km) : 0 a)"
+  },
+  {
+   "name": "Nouméa",
+   "missing": true,
+   "country": "NC",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (NOUMEA NF (NCW00082608, 1.8 km) : 0 a)"
+  },
+  {
+   "name": "Papeete",
+   "missing": true,
+   "country": "PF",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TAHITI-FAAA (FP000091938, 5.4 km) : 0 a)"
+  },
+  {
+   "name": "Tarawa",
+   "missing": true,
+   "country": "KI",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (TARAWA (KR000091610, 7.1 km) : 0 a)"
+  },
+  {
+   "name": "Funafuti",
+   "missing": true,
+   "country": "TV",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (FUNAFUTI INTL ARPT (TV000091643, 2.6 km) : 0 a)"
+  },
+  {
+   "name": "Palikir",
+   "country": "FM",
+   "station": "POHNPEI WSO",
+   "id": "FMW00040504",
+   "lat": 6.9667,
+   "lon": 158.2167,
+   "alt": 36.6,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 23.8,
+     "tx": 30.4,
+     "tm": 27.1,
+     "rr": 338.4
+    },
+    {
+     "tn": 24,
+     "tx": 30.6,
+     "tm": 27.3,
+     "rr": 264.8
+    },
+    {
+     "tn": 23.9,
+     "tx": 30.8,
+     "tm": 27.3,
+     "rr": 410.9
+    },
+    {
+     "tn": 23.8,
+     "tx": 30.9,
+     "tm": 27.3,
+     "rr": 450.8
+    },
+    {
+     "tn": 23.8,
+     "tx": 30.9,
+     "tm": 27.4,
+     "rr": 491.2
+    },
+    {
+     "tn": 23.6,
+     "tx": 31.1,
+     "tm": 27.4,
+     "rr": 406.3
+    },
+    {
+     "tn": 23.2,
+     "tx": 31.5,
+     "tm": 27.3,
+     "rr": 385.5
+    },
+    {
+     "tn": 22.9,
+     "tx": 31.9,
+     "tm": 27.4,
+     "rr": 373.7
+    },
+    {
+     "tn": 22.7,
+     "tx": 31.9,
+     "tm": 27.3,
+     "rr": 374.9
+    },
+    {
+     "tn": 22.8,
+     "tx": 31.8,
+     "tm": 27.3,
+     "rr": 370.7
+    },
+    {
+     "tn": 23.2,
+     "tx": 31.4,
+     "tm": 27.3,
+     "rr": 393.1
+    },
+    {
+     "tn": 23.7,
+     "tx": 30.7,
+     "tm": 27.2,
+     "rr": 410.1
+    }
+   ],
+   "tnWarm": 24,
+   "warmMonth": "févr.",
+   "txWarm": 30.6,
+   "tnCold": 22.7,
+   "coldMonth": "sept.",
+   "monthsTn12": 12,
+   "monthsTn18": 12,
+   "gddSummerDaily": 3710,
+   "gddYearDaily": 6318,
+   "gddSummerMonthly": 3710,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 30,
+   "rrYear": 4667,
+   "rrWarmHalf": 2482,
+   "dryMonths": 0,
+   "distanceKm": 8,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station FMW00040504 POHNPEI WSO à 8 km, 30 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord : POHNPEI WSO (station synoptique OMM, 7.7 km, 30 années complètes) est la référence devant PALIKIR (FMC00914710, 0.5 km), plus proche mais non essayée"
+  },
+  {
+   "name": "Majuro",
+   "country": "MH",
+   "station": "MAJURO WBAS AP",
+   "id": "RMW00040710",
+   "lat": 7.065,
+   "lon": 171.2719,
+   "alt": 3,
+   "years": 30,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 25.7,
+     "tx": 29.9,
+     "tm": 27.8,
+     "rr": 210.2
+    },
+    {
+     "tn": 25.7,
+     "tx": 30,
+     "tm": 27.8,
+     "rr": 197.4
+    },
+    {
+     "tn": 25.8,
+     "tx": 30,
+     "tm": 27.9,
+     "rr": 218.5
+    },
+    {
+     "tn": 25.8,
+     "tx": 30.1,
+     "tm": 27.9,
+     "rr": 270.3
+    },
+    {
+     "tn": 25.9,
+     "tx": 30.2,
+     "tm": 28,
+     "rr": 271.7
+    },
+    {
+     "tn": 25.8,
+     "tx": 30.2,
+     "tm": 28,
+     "rr": 274.4
+    },
+    {
+     "tn": 25.7,
+     "tx": 30.3,
+     "tm": 28,
+     "rr": 290.6
+    },
+    {
+     "tn": 25.8,
+     "tx": 30.4,
+     "tm": 28.1,
+     "rr": 291
+    },
+    {
+     "tn": 25.7,
+     "tx": 30.5,
+     "tm": 28.1,
+     "rr": 320.9
+    },
+    {
+     "tn": 25.7,
+     "tx": 30.4,
+     "tm": 28.1,
+     "rr": 345.3
+    },
+    {
+     "tn": 25.7,
+     "tx": 30.3,
+     "tm": 28,
+     "rr": 331.7
+    },
+    {
+     "tn": 25.8,
+     "tx": 30,
+     "tm": 27.9,
+     "rr": 290.8
+    }
+   ],
+   "tnWarm": 25.9,
+   "warmMonth": "mai",
+   "txWarm": 30.2,
+   "tnCold": 25.7,
+   "coldMonth": "févr.",
+   "monthsTn12": 12,
+   "monthsTn18": 12,
+   "gddSummerDaily": 3856,
+   "gddYearDaily": 6560,
+   "gddSummerMonthly": 3857,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 30,
+   "rrYear": 3313,
+   "rrWarmHalf": 1719,
+   "dryMonths": 0,
+   "distanceKm": 12,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station RMW00040710 MAJURO WBAS AP à 12 km, 30 années complètes 1991-2020"
+  },
+  {
+   "name": "Koror",
+   "country": "PW",
+   "station": "KOROR",
+   "id": "PSW00040309",
+   "lat": 7.3367,
+   "lon": 134.4769,
+   "alt": 27.4,
+   "years": 27,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": 24.4,
+     "tx": 31.3,
+     "tm": 27.8,
+     "rr": 275.8
+    },
+    {
+     "tn": 24.3,
+     "tx": 31.1,
+     "tm": 27.7,
+     "rr": 239.6
+    },
+    {
+     "tn": 24.4,
+     "tx": 31.6,
+     "tm": 28,
+     "rr": 206.5
+    },
+    {
+     "tn": 24.7,
+     "tx": 31.9,
+     "tm": 28.3,
+     "rr": 234.2
+    },
+    {
+     "tn": 24.8,
+     "tx": 31.8,
+     "tm": 28.3,
+     "rr": 324.2
+    },
+    {
+     "tn": 24.5,
+     "tx": 31.4,
+     "tm": 27.9,
+     "rr": 398.5
+    },
+    {
+     "tn": 24.4,
+     "tx": 30.9,
+     "tm": 27.6,
+     "rr": 424
+    },
+    {
+     "tn": 24.6,
+     "tx": 30.8,
+     "tm": 27.7,
+     "rr": 335.2
+    },
+    {
+     "tn": 24.6,
+     "tx": 31,
+     "tm": 27.8,
+     "rr": 342.8
+    },
+    {
+     "tn": 24.8,
+     "tx": 31.4,
+     "tm": 28.1,
+     "rr": 293.9
+    },
+    {
+     "tn": 24.7,
+     "tx": 31.8,
+     "tm": 28.2,
+     "rr": 283.7
+    },
+    {
+     "tn": 24.6,
+     "tx": 31.4,
+     "tm": 28,
+     "rr": 312.2
+    }
+   ],
+   "tnWarm": 24.8,
+   "warmMonth": "oct.",
+   "txWarm": 31.4,
+   "tnCold": 24.3,
+   "coldMonth": "févr.",
+   "monthsTn12": 12,
+   "monthsTn18": 12,
+   "gddSummerDaily": 3845,
+   "gddYearDaily": 6560,
+   "gddSummerMonthly": 3844,
+   "frostDays": 0,
+   "lastSpringFrost": null,
+   "firstAutumnFrost": null,
+   "frostFreeDays": null,
+   "yearsWithoutSpringFrost": 27,
+   "rrYear": 3682,
+   "rrWarmHalf": 2059,
+   "dryMonths": 0,
+   "distanceKm": 1,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station PSW00040309 KOROR à 1 km, 27 années complètes 1991-2020"
+  },
+  {
+   "name": "Fairbanks",
+   "country": "US(AK)",
+   "station": "FAIRBANKS AP #2",
+   "id": "USC00502965",
+   "lat": 64.8172,
+   "lon": -147.8739,
+   "alt": 130.1,
+   "years": 20,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -26.6,
+     "tx": -18.1,
+     "tm": -22.4,
+     "rr": 14.7
+    },
+    {
+     "tn": -23.1,
+     "tx": -11.1,
+     "tm": -17.1,
+     "rr": 13.8
+    },
+    {
+     "tn": -19.4,
+     "tx": -4,
+     "tm": -11.7,
+     "rr": 9.9
+    },
+    {
+     "tn": -6.4,
+     "tx": 7.4,
+     "tm": 0.5,
+     "rr": 11.4
+    },
+    {
+     "tn": 2,
+     "tx": 16.7,
+     "tm": 9.3,
+     "rr": 15.3
+    },
+    {
+     "tn": 8.1,
+     "tx": 21.8,
+     "tm": 15,
+     "rr": 37.4
+    },
+    {
+     "tn": 9.9,
+     "tx": 21.9,
+     "tm": 15.9,
+     "rr": 67.1
+    },
+    {
+     "tn": 6.9,
+     "tx": 18.4,
+     "tm": 12.6,
+     "rr": 60.8
+    },
+    {
+     "tn": 0.6,
+     "tx": 12.2,
+     "tm": 6.4,
+     "rr": 38.8
+    },
+    {
+     "tn": -7.6,
+     "tx": 1.3,
+     "tm": -3.2,
+     "rr": 20.1
+    },
+    {
+     "tn": -20.2,
+     "tx": -11.9,
+     "tm": -16,
+     "rr": 19.2
+    },
+    {
+     "tn": -24.9,
+     "tx": -16.6,
+     "tm": -20.8,
+     "rr": 14.5
+    }
+   ],
+   "tnWarm": 9.9,
+   "warmMonth": "juil.",
+   "txWarm": 21.9,
+   "tnCold": -26.6,
+   "coldMonth": "janv.",
+   "monthsTn12": 0,
+   "monthsTn18": 0,
+   "gddSummerDaily": 465,
+   "gddYearDaily": 465,
+   "gddSummerMonthly": 414,
+   "frostDays": 234.6,
+   "lastSpringFrost": "23 mai",
+   "firstAutumnFrost": "31 août",
+   "frostFreeDays": 100,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 314,
+   "rrWarmHalf": 231,
+   "dryMonths": 8,
+   "distanceKm": 8,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USC00502965 FAIRBANKS AP #2 à 8 km, 20 années complètes 1991-2020",
+   "note": "règle aéroport-d'abord : FAIRBANKS AP #2 (aéroport, 7.8 km, 20 années complètes) est la référence devant Fairbanks F.O. (USS0047P03S, 4.2 km), FAIRBANKS ALASKA (USR0000AFAI, 4.8 km), UNIVERSITY EXP STN (USC00509641, 7.2 km), COLLEGE OBSY (USC00502107, 6.7 km), plus proches mais non essayées"
+  },
+  {
+   "name": "Anchorage",
+   "country": "US(AK)",
+   "station": "ANCHORAGE MERRILL FLD",
+   "id": "USW00026409",
+   "lat": 61.2164,
+   "lon": -149.8572,
+   "alt": 38.4,
+   "years": 23,
+   "resolution": "daily",
+   "monthly": [
+    {
+     "tn": -13,
+     "tx": -5.2,
+     "tm": -9.1,
+     "rr": 13.4
+    },
+    {
+     "tn": -10.7,
+     "tx": -2,
+     "tm": -6.4,
+     "rr": 15.8
+    },
+    {
+     "tn": -8.4,
+     "tx": 1.4,
+     "tm": -3.5,
+     "rr": 13.9
+    },
+    {
+     "tn": -1,
+     "tx": 8.3,
+     "tm": 3.7,
+     "rr": 10
+    },
+    {
+     "tn": 5.1,
+     "tx": 14.7,
+     "tm": 9.9,
+     "rr": 14.7
+    },
+    {
+     "tn": 9.9,
+     "tx": 18.5,
+     "tm": 14.2,
+     "rr": 26.1
+    },
+    {
+     "tn": 12.2,
+     "tx": 20.2,
+     "tm": 16.2,
+     "rr": 44.2
+    },
+    {
+     "tn": 10.8,
+     "tx": 18.8,
+     "tm": 14.8,
+     "rr": 68.5
+    },
+    {
+     "tn": 6.1,
+     "tx": 13.9,
+     "tm": 10,
+     "rr": 78.5
+    },
+    {
+     "tn": -0.4,
+     "tx": 6.4,
+     "tm": 3,
+     "rr": 40.2
+    },
+    {
+     "tn": -8.5,
+     "tx": -1.6,
+     "tm": -5,
+     "rr": 18.7
+    },
+    {
+     "tn": -11.4,
+     "tx": -3.9,
+     "tm": -7.6,
+     "rr": 23.8
+    }
+   ],
+   "tnWarm": 12.2,
+   "warmMonth": "juil.",
+   "txWarm": 20.2,
+   "tnCold": -13,
+   "coldMonth": "janv.",
+   "monthsTn12": 1,
+   "monthsTn18": 0,
+   "gddSummerDaily": 536,
+   "gddYearDaily": 536,
+   "gddSummerMonthly": 467,
+   "frostDays": 183.4,
+   "lastSpringFrost": "30 avr.",
+   "firstAutumnFrost": "25 sept.",
+   "frostFreeDays": 147,
+   "yearsWithoutSpringFrost": 0,
+   "rrYear": 364,
+   "rrWarmHalf": 242,
+   "dryMonths": 8,
+   "distanceKm": 2,
+   "source": "NOAA NCEI GHCN-Daily (domaine public), station USW00026409 ANCHORAGE MERRILL FLD à 2 km, 23 années complètes 1991-2020"
+  },
+  {
+   "name": "Nuuk",
+   "missing": true,
+   "country": "GL",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (NUUK (GL000004250, 2.3 km) : 19 a)"
+  },
+  {
+   "name": "Hamilton (Bermudes)",
+   "missing": true,
+   "country": "BM",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (L F WADE INTL AP KINDLEY FLD (BDM00078016, 12.3 km) : 4 a)"
+  },
+  {
+   "name": "Saint John's (AG)",
+   "missing": true,
+   "country": "AG",
+   "reason": "aucune station GHCN à moins de 30 km avec 20 années complètes 1991-2020 (ST JOHNS (ACW00011647, 6.5 km) : 0 a)"
+  },
+  {
+   "name": "Roseau",
+   "missing": true,
+   "country": "DM",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Saint George's",
+   "missing": true,
+   "country": "GD",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Basseterre",
+   "missing": true,
+   "country": "KN",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Castries",
+   "missing": true,
+   "country": "LC",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
+  },
+  {
+   "name": "Kingstown",
+   "missing": true,
+   "country": "VC",
+   "reason": "aucune station GHCN à moins de 30 km couvrant 20 années 1991-2020 selon l'inventaire"
   }
  ]
 }

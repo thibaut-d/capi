@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import type { Day, StationDays } from '../src/climate/normals';
-import { csvCities, mergeByCountry, NATIONAL, selectStation, type Loader } from '../src/climate/normals-ghcn';
+import { normals, type Day, type StationDays } from '../src/climate/normals';
+import { csvCities, isSouth, mergeByCountry, NATIONAL, selectStation, type Loader } from '../src/climate/normals-ghcn';
 import type { GhcnStation } from '../src/climate/sources/ghcn';
 
 // Journées synthétiques : cycle annuel fixe (TN par mois, TX = TN + 10), `warm` ajouté d'avril à octobre.
@@ -80,7 +80,7 @@ describe('selectStation', () => {
     const sel = selectStation(city, [bare, urban2], load);
     expect(calls).toEqual([bare.id]);
     expect(sel.picked?.station.id).toBe(bare.id);
-    expect(sel.note).toBe("règle aéroport-d'abord : VILLE (aéroport, 11.2 km, 30 années complètes) est la référence devant VILLE PARC (USC00000002, 4.1 km), plus proche mais non essayée");
+    expect(sel.note).toBe("règle aéroport-d'abord : VILLE (première classe USW, 11.2 km, 30 années complètes) est la référence devant VILLE PARC (USC00000002, 4.1 km), plus proche mais non essayée");
   });
   it('un aéroport à plus de 15 km est une station comme une autre (pas de note aéroport)', () => {
     const farAp = st('USW00000007', 'VILLE RGNL AP', 45.2, -90.2);   // 27 km
@@ -88,6 +88,19 @@ describe('selectStation', () => {
     const sel = selectStation(city, [urban, farAp], load);
     expect(sel.picked?.station.id).toBe(farAp.id);
     expect(sel.note).toBe("VILLE CENTRE (USC00000001, 1.4 km) n'a que 5 années complètes 1991-2020");
+  });
+  it('hémisphère Sud : latitude < 0 -> normales avec south (été octobre-avril, gelées inversées)', () => {
+    const southCity = { name: 'Ville Sud', lat: -35, lon: 150, alt: 100 };
+    const southSt = st('ASN00000001', 'VILLE SUD AERO', -35.01, 150.01);
+    const days = synthetic(southSt, 30);
+    const { load } = loader({ [southSt.id]: days });
+    const sel = selectStation(southCity, [southSt], load);
+    const expectedSouth = normals(days, { south: true }), north = normals(days);
+    expect(isSouth(-35)).toBe(true); expect(isSouth(0)).toBe(false); expect(isSouth(45)).toBe(false);
+    expect(sel.picked?.n.gddSummerMonthly).toBe(expectedSouth.gddSummerMonthly);
+    expect(sel.picked?.n.gddSummerMonthly).not.toBe(north.gddSummerMonthly);
+    expect(sel.picked?.n.lastSpringFrost).toBe(expectedSouth.lastSpringFrost);
+    expect(sel.picked?.n.lastSpringFrost).not.toBe(north.lastSpringFrost);
   });
 });
 

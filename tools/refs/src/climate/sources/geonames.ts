@@ -26,15 +26,25 @@ export function parseGeonames(text: string, country: string): GeoCity[] {
 
 /**
  * La ville GeoNames d'un nom du CSV : le nom entre parenthèses (« Portland (OR) ») est un indice
- * d'admin1 s'il a deux lettres majuscules, sinon ignoré ; correspondance sur name, asciiname ou un
- * nom alternatif (les noms français du CSV, « Philadelphie », y sont) ; la latitude du CSV, si elle
- * existe, écarte les homonymes à plus de 0,5° ; à égalité, la plus peuplée. `undefined` si rien.
+ * d'admin1 s'il a deux lettres majuscules — sauf s'il est le code du pays des lignes (« Queenstown (NZ) »,
+ * « Mérida (MX) » : simple désambiguïsation entre pays, ignorée) —, sinon un autre nom de la ville
+ * essayé si le premier ne donne rien (« Gqeberha (Port Elizabeth) ») ; correspondance sur name, asciiname
+ * ou un nom alternatif (les noms français du CSV, « Philadelphie », y sont), exacte puis sans accents ni
+ * casse, tirets et espaces confondus ; la latitude du CSV, si elle existe, écarte les homonymes à plus de
+ * 0,5° ; à égalité, la plus peuplée. `undefined` si rien.
  */
 export function matchCity(csvName: string, rows: GeoCity[], hints: Hints = {}): GeoCity | undefined {
   const m = /^(.*?)\s*\(([^)]+)\)$/.exec(csvName);
   const base = m ? m[1]! : csvName, paren = m ? m[2]! : null;
-  let hits = rows.filter((r) => r.name === base || r.ascii === base || r.alternates.includes(base));
-  if (paren && /^[A-Z]{2}$/.test(paren)) hits = hits.filter((r) => r.admin1 === paren);
+  const exact = (n: string): GeoCity[] => rows.filter((r) => r.name === n || r.ascii === n || r.alternates.includes(n));
+  // Repli : comparaison sans accents, sans casse, tirets = espaces (« Saint-Domingue » / « Saint Domingue »).
+  const norm = (s: string): string => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[-’']/g, ' ').replace(/\s+/g, ' ').trim();
+  const loose = (n: string): GeoCity[] => { const k = norm(n); return rows.filter((r) => norm(r.name) === k || norm(r.ascii) === k || r.alternates.some((a) => norm(a) === k)); };
+  const byName = (n: string): GeoCity[] => { const h = exact(n); return h.length ? h : loose(n); };
+  const isAdmin = paren !== null && /^[A-Z]{2}$/.test(paren) && paren !== rows[0]?.country;
+  let hits = byName(base);
+  if (isAdmin) hits = hits.filter((r) => r.admin1 === paren);
+  else if (paren && !hits.length) hits = byName(paren);
   if (hints.lat != null) { const lat = hints.lat; hits = hits.filter((r) => Math.abs(r.lat - lat) <= 0.5); }
   return [...hits].sort((a, b) => b.population - a.population)[0];
 }

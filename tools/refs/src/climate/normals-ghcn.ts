@@ -16,7 +16,7 @@ import { line, normals, type Normals, type StationDays } from './normals';
 import { write, type Options } from './normals-cli';
 import { completeYears } from './sources/eccc';
 import { cityAlt, fetchGeonames, matchCity, type GeoCity } from './sources/geonames';
-import { fetchCatalogue, isAirport, loadStation, pickCandidates, type GhcnCity, type GhcnStation } from './sources/ghcn';
+import { airportTier, fetchCatalogue, isAirport, loadStation, pickCandidates, type GhcnCity, type GhcnStation } from './sources/ghcn';
 
 const ROOT = new URL('../../../../', import.meta.url);
 const DATA = new URL('../../data/', import.meta.url);
@@ -26,8 +26,10 @@ export const OUT = new URL('docs/content/climate-normals-ghcn.json', ROOT);
 
 /** Pays du CSV couverts par une source nationale : le filet ne les recouvre pas. */
 export const NATIONAL: Record<string, string> = { FR: 'fr', DE: 'de', UK: 'uk', CA: 'ca' };
-/** Code pays GeoNames quand il diffère de celui du CSV. */
-const GEONAMES_COUNTRY: Record<string, string> = { UK: 'GB' };
+/** Code pays GeoNames quand il diffère de celui du CSV (« US(AK) » = Alaska, code du CSV pour distinguer les deux villes du pilote US). */
+const GEONAMES_COUNTRY: Record<string, string> = { UK: 'GB', 'US(AK)': 'US' };
+/** Hémisphère Sud : été octobre-avril, gelées inversées (normals() avec `south`). */
+export const isSouth = (lat: number): boolean => lat < 0;
 /** Années complètes (≥ 330 jours de TN et de TM) exigées, vérifiées sur les données. */
 export const GHCN_MIN_YEARS = 20;
 /** Règle aéroport-d'abord : une station d'aéroport à ≤ 15 km avec ≥ 20 années complètes est la référence, quelle que soit la station la plus proche. */
@@ -62,18 +64,20 @@ export type Tried = { station: GhcnStation; km: number; years: number | null; gd
 export type Selection = { picked?: { station: GhcnStation; days: StationDays; n: Normals }; tried: Tried[]; note?: string; reason?: string };
 
 /** normals() lève si un mois n'a aucune température : la station est alors inutilisable (null). */
-const tryNormals = (days: StationDays): Normals | null => { try { return normals(days); } catch { return null; } };
+const tryNormals = (days: StationDays, south: boolean): Normals | null => { try { return normals(days, { south }); } catch { return null; } };
 
 /**
  * Choisit la station d'une ville parmi ses candidates (aéroports à ≤ 15 km d'abord, puis les autres,
  * chaque groupe par distance pénalisée — voir pickCandidates) : la première dont les données comptent
  * ≥ 20 années complètes. Règle aéroport-d'abord : un aéroport complet à ≤ 15 km est la référence même
  * si une station coopérative est plus proche ; la note nomme alors la station plus proche non essayée
- * (ses valeurs ne sont pas calculées) et les candidates écartées comme incomplètes. `load` est injecté
- * (réseau et cache hors des tests).
+ * (ses valeurs ne sont pas calculées), dit si la référence est un aéroport nommé, une première classe USW
+ * ou une station synoptique OMM (rang 2), et liste les candidates écartées comme incomplètes. `load` est injecté
+ * (réseau et cache hors des tests). Les normales sont calculées avec `south` = latitude de la ville < 0.
  */
 export function selectStation(city: GhcnCity, cands: GhcnStation[], load: Loader, { minYears = GHCN_MIN_YEARS }: { minYears?: number } = {}): Selection {
   const tried: Tried[] = [];
+  const south = isSouth(city.lat);
   const dist = (st: GhcnStation): number => +km(city, st).toFixed(1);
   const label = (st: GhcnStation): string => `${st.name} (${st.id}, ${dist(st)} km)`;
   const why = (t: Tried): string => (t.years == null ? `${label(t.station)} : téléchargement échoué` : `${label(t.station)} n'a que ${t.years} années complètes 1991-2020`);
@@ -82,13 +86,14 @@ export function selectStation(city: GhcnCity, cands: GhcnStation[], load: Loader
     const t: Tried = { station: st, km: dist(st), years: days ? completeYears(days.days) : null };
     tried.push(t);
     if (!days || t.years! < minYears) continue;
-    const n = tryNormals(days);
+    const n = tryNormals(days, south);
     if (!n) { t.years = 0; continue; }
     t.gdd = n.gddSummerMonthly;
     const notes = tried.slice(0, -1).map(why);
     if (isAirport(st) && km(city, st) <= AIRPORT_KM) {
       const closer = cands.filter((s) => !isAirport(s) && km(city, s) < km(city, st)).map(label);
-      if (closer.length) notes.unshift(`règle aéroport-d'abord : ${st.name} (aéroport, ${dist(st)} km, ${n.years} années complètes) est la référence devant ${closer.join(', ')}, plus proche${closer.length > 1 ? 's' : ''} mais non essayée${closer.length > 1 ? 's' : ''}`);
+      const kind = airportTier(st) === 1 ? 'aéroport' : st.id.startsWith('USW') ? 'première classe USW' : 'station synoptique OMM';
+      if (closer.length) notes.unshift(`règle aéroport-d'abord : ${st.name} (${kind}, ${dist(st)} km, ${n.years} années complètes) est la référence devant ${closer.join(', ')}, plus proche${closer.length > 1 ? 's' : ''} mais non essayée${closer.length > 1 ? 's' : ''}`);
     }
     return { picked: { station: st, days, n }, tried, ...(notes.length ? { note: notes.join(' ; ') } : {}) };
   }
@@ -146,7 +151,7 @@ export function runGhcn(o: GhcnOptions): void {
     if (!st) throw new Error(`${c.name} : station ${entry.stationId} absente de ghcnd-stations.txt`);
     const days = load(st);
     if (!days) { const reason = `station ${st.id} ${st.name} : téléchargement échoué`; console.log('STATION?', c.name, '—', reason); out.push({ name: c.name, country, missing: true, reason }); continue; }
-    const n = normals(days);
+    const n = normals(days, { south: isSouth(entry.lat) });
     const dist = Math.round(km({ lat: entry.lat, lon: entry.lon }, st));
     if (n.years < GHCN_MIN_YEARS) {
       const reason = `station ${st.id} ${st.name} à ${dist} km : ${n.years} années complètes 1991-2020 seulement (${GHCN_MIN_YEARS} exigées)`;
