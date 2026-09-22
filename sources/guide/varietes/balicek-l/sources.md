@@ -3,7 +3,13 @@
 **Balicek L** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Faux identifiant — pas une variété** : « Chilli balíček L » est un **coffret cadeau de sauces et produits** Gorol (5 variantes), capté par erreur. **À exclure** (étape 6) et à retirer de `variety-ids.json`.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Chilli balíček L — Gorol Chilli](https://www.gorolchilli.cz/eshop/chilli-balicek-l-5-variant) — Gorol Chilli (Tchéquie), fiche produit (coffret cadeau, non semence)
+  · Droits : **inspiration seule (© Gorol Chilli)**
+  · Pages : —
+  · Ce qu'on y prend : « Dárkový chilli balíček od Gorolchilli (…) Degustační chilli boxy obsahují naše omáčky » — coffret, pas une variété.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Chilli balíček L](https://www.gorolchilli.cz/eshop/chilli-balicek-l-5-variant) — Gorol Chilli, Tchéquie, fiche semence
@@ -12,5 +18,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
   · Ce qu'on y prend : prix 340 Kč · espèce annoncée *C. chinense* (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
