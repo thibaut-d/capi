@@ -1,0 +1,72 @@
+import { expect, test } from '@playwright/test';
+
+// Tour d'inspection : une capture mobile pleine page par écran, pour relecture par le propriétaire
+// (docs/design/captures/<date>/). Ne compare rien : les assertions ne servent qu'à garantir que la
+// page est bien rendue avant la capture. Lancé seul : `pnpm --filter web exec playwright test captures`.
+const out = process.env.CAPTURES_DIR ?? 'test-results/captures';
+
+const shot = async (page: import('@playwright/test').Page, name: string) => {
+  await page.screenshot({ path: `${out}/${name}.png`, fullPage: true });
+};
+
+test('accueil, fiche, guide, recherche, 404', async ({ page }) => {
+  await page.goto('/fr/');
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+  await shot(page, '01-accueil-fr');
+  await page.goto('/en/');
+  await shot(page, '02-accueil-en');
+  await page.goto('/fr/varietes/carolina-reaper/');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Carolina Reaper');
+  await shot(page, '03-fiche-carolina-reaper-fr');
+  await page.goto('/en/varietes/carolina-reaper/');
+  await shot(page, '04-fiche-carolina-reaper-en');
+  await page.goto('/fr/guide/');
+  await shot(page, '05-guide');
+  await page.goto('/fr/guide/commencer/');
+  await expect(page.getByRole('listitem')).toHaveCount(5);
+  await shot(page, '06-guide-commencer');
+  await page.goto('/fr/guide/page/quand-planter/');
+  await shot(page, '07-guide-page-planifiee');
+  await page.goto('/fr/recherche/');
+  // Le composant Pagefind rend son champ dans un shadow DOM : on cible l'input par le placeholder, où qu'il soit.
+  const box = page.locator('pagefind-searchbox input, pagefind-searchbox').first();
+  await box.click();
+  await page.keyboard.type('Reaper');
+  await page.waitForTimeout(1200);
+  await shot(page, '08-recherche-reaper');
+  await page.goto('/fr/page-inexistante/');
+  await shot(page, '09-404');
+});
+
+test('application : liste vide, formulaire, erreurs, modèle, enregistrement, réglages', async ({ page }) => {
+  await page.goto('/app/');
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+  await shot(page, '10-app-liste-vide');
+  await page.goto('/app/setups/nouveau');
+  await expect(page.getByLabel('Nom')).toBeVisible();
+  await shot(page, '11-app-formulaire-vide');
+  await page.getByLabel('Contenant').selectOption('ground');
+  await page.getByLabel('Volume (L)').fill('10');
+  await page.getByRole('button', { name: 'Enregistrer' }).click();
+  await expect(page.getByRole('alert').first()).toBeVisible();
+  await shot(page, '12-app-formulaire-erreurs');
+  await page.reload();
+  const model = page.getByLabel(/modèle/i);
+  await expect(model).toBeVisible();
+  const options = await model.locator('option').allTextContents();
+  const first = options.find((o) => o && !/aucun/i.test(o));
+  if (first) await model.selectOption({ label: first });
+  await shot(page, '13-app-formulaire-modele');
+  await page.getByLabel('Nom').fill('Étagère du salon');
+  await page.getByRole('button', { name: 'Enregistrer' }).click();
+  await expect(page.getByText('Étagère du salon')).toBeVisible();
+  await shot(page, '14-app-liste-un-lieu');
+  await page.goto('/app/reglages');
+  await expect(page.getByRole('radio').first()).toBeVisible();
+  await shot(page, '15-app-reglages-fr');
+  await page.getByRole('radio').nth(1).check();
+  await page.waitForTimeout(300);
+  await shot(page, '16-app-reglages-en');
+  await page.goto('/app/');
+  await shot(page, '17-app-liste-en');
+});
