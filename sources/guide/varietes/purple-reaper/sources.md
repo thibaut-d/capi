@@ -3,7 +3,13 @@
 **Purple Reaper** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 1,000,000-1,600,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Purple Reaper** du Brésilien Rafael Kenji : Capiroto × Carolina Reaper, *C. chinense* aux fruits ridés à queue violet foncé → rouge sombre, fruités, 1 000 000–1 600 000 SHU annoncés (sans mesure) ; plant difficile, 110–130 jours ; hybride récent, stabilité non documentée.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Purple Reaper](https://tummelstachili.com/capsicum-chinense/purple-reaper/) — Tummelsta Chili (Suède), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « Created in Brazil by breeder Rafael Kenji » ; Capiroto × Carolina Reaper ; *C. chinense* ; 1 000 000–1 600 000 SHU ; violet foncé → rouge sombre ; ridé, queue de Reaper ; 110–130 jours ; hybride.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Purple Reaper](https://xn--svenskafrn-mcb.se/produkt/purple-reaper/) — Svenskafrön.se, Suède, fiche semence
@@ -16,5 +22,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 1,000,00
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 1,000,000-1,600,000 Scoville » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

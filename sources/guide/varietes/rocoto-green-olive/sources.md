@@ -3,7 +3,13 @@
 **Rocoto Green Olive** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. pubescens* (1) — à confirmer. SHU annoncés : 65,000-100,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Rocoto Green Olive**, mutation stabilisée en 2014 au Danemark par Rebecca Toubol : *C. pubescens* aux fruits « olives » ronds-ovales à peau moyenne qui **mûrissent verts** (intérieur doré), fruités-pomme, 65 000–100 000 SHU ; plant de 50–80 cm, pérenne, tolère 5 °C la nuit, 120–150 jours. **Même lignée que `olive-green-rocoto`** (doublon signalé par le validateur) — à fusionner.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Rocoto Green Olive](https://tummelstachili.com/capsicum-pubescens/rocoto-green-olive/) — Tummelsta Chili (Suède), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : « Identité », « Histoire », « Le fruit », « Force », « Ça résiste à quoi ? »
+  · Ce qu'on y prend : « developed in Denmark (2014) by Rebecca Toubol as a stabilized mutation » ; *C. pubescens* ; 82 500 SHU (65 000–100 000) ; olive, ronde à ovale ; « ripening to green instead of the usual red or yellow shades », intérieur doré ; pomme ; 50–80 cm ; « nights down to 5°C without problems » ; 120–150 jours.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Rocoto Green Olive](https://xn--svenskafrn-mcb.se/produkt/rocoto-green-olive/) — Svenskafrön.se, Suède, fiche semence
@@ -16,5 +22,5 @@ Espèce annoncée : *C. pubescens* (1) — à confirmer. SHU annoncés : 65,000-
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. pubescens* · « 65,000-100,000 Scoville » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

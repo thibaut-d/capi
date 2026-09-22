@@ -3,7 +3,13 @@
 **Reaper Jpgs** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 1,000,000-1,500,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Reaper × JPGS**, croisement américain Carolina Reaper × Jay's Peach Ghost Scorpion : *C. chinense* aux fruits moyens bosselés « volcaniques » à dard, vert → rouge intense, 1 000 000–1 500 000 SHU annoncés ; plant de 90–120 cm, 100–120 jours, difficile. Obtenteur non nommé ; hybride récent.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Reaper X JPGS](https://tummelstachili.com/capsicum-chinense/reaper-x-jpgs-2/) — Tummelsta Chili (Suède), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© 2026 TummelstaChili)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : USA ; génétique Carolina Reaper (× JPGS d'après le nom) ; *C. chinense* ; 1 000 000–1 500 000 SHU ; vert → rouge intense ; « wrinkled, bumpy surface and the typical tail or stinger » ; 90–120 cm ; 100–120 jours.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Reaper X JPGS](https://xn--svenskafrn-mcb.se/produkt/reaper-x-jpgs/) — Svenskafrön.se, Suède, fiche semence
@@ -16,5 +22,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 1,000,00
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 1,000,000-1,500,000 Scoville » · population fixée (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

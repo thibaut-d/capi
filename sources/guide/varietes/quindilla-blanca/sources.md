@@ -3,7 +3,13 @@
 **Quindilla Blanca** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Guindilla blanca** (« quindilla » chez les vendeurs), piment espagnol (*C. annuum*) aux fruits fins légèrement courbés de 8–12 cm vert clair → orange → rouge vif, aromatiques-fruités, 5 000–10 000 SHU ; plant de 70–90 cm ; pickles (guindillas au vinaigre), séchage, cuisine méditerranéenne. Le « blanca » (récolte au stade pâle ?) n'est pas expliqué ; voir `guindilla` si elle existe.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Quindilla Blanca Chilisamen](https://chilibaron.ch/produkt/quindilla-blanca-chilisamen/) — Chilibaron (Suisse), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Chilibaron)**
+  · Pages : « Identité », « Le fruit », « Force », « En cuisine »
+  · Ce qu'on y prend : Espagne ; *C. annuum* ; « ca. 5'000–10'000 Scoville » ; « 8–12 cm lang, schmal, leicht gebogen » ; vert clair → orange → rouge ; 70–90 cm ; pickles, séchage.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Quindilla Blanca Chilisamen](https://chilibaron.ch/produkt/quindilla-blanca-chilisamen/) — Chilibaron, Suisse, fiche semence
@@ -16,5 +22,5 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
   · Ce qu'on y prend : nom et disponibilité seulement (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
