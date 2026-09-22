@@ -276,6 +276,22 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    listé ».
 7. [ ] **Refaire les meilleures ventes en février-mars** (pic de saison) et comparer avec
    septembre ; noter les entrées et sorties.
+8. [ ] **Les 239 fiches hors relevé** : dossiers `sources/guide/varietes/` nés des campagnes d'axes
+   (fenêtre sans LED, piments doux, goût, gel) qui n'apparaissent dans aucun catalogue vendeur du
+   relevé. Ils n'ont donc pas de « Ce qu'on sait » ni de bloc semenciers, et **70 d'entre eux ont
+   zéro ou un seul lien**. Pour chacun : le chercher dans les flux (nom, alias, forme d'une autre
+   lignée), puis soit le rattacher à une lignée relevée, soit le passer en « information seulement »
+   (§ 0.1 : connue, introuvable dans le commerce), soit l'enrichir comme les autres. C'est le
+   dernier trou de couverture côté sources.
+
+**Ordre conseillé (2026-09-22).** Le recensement ne bloque plus rien : finir d'abord la mécanique du
+[chantier 1](#chantier-1--formalisation-de-la-fiche-dune-variété) (échelle force ← SHU, modèle v4,
+validateur `tier`, projections carte/détails, fiches pilotes), parce que fabriquer 1 500 fiches avant
+d'avoir la mécanique reviendrait à tout refaire. L'étape 2 (grands revendeurs) enrichit la
+disponibilité et les noms : elle peut venir après. État au 2026-09-22 : 2 197 lignées, 0 inconnue,
+1 555 identifiants, 1 551 dossiers de sources, 1 309 fiches avec « Ce qu'on sait » daté — mais
+**2 fiches JSON de catalogue** (`packages/content/varieties/`) sur 1 551 : la matière est là, le
+produit non.
 
 **Livrables.** `seed-catalogues.json` ; script de normalisation ; annexe A complète et regroupée ;
 un dossier de sources par fiche prévue ; liste des exclusions ; note de synthèse
@@ -494,3 +510,75 @@ saisis ([chantiers 3 et 4](#chantier-3--scores-dérivés-des-preuves-le-goût-da
 6. [~] Filet mondial : **GHCN-Daily d'abord** (NOAA NCEI, domaine public ; `tools/refs` `pnpm --filter @capi/refs normals:ghcn -- --country XX`, `sources/ghcn.ts`, `sources/geonames.ts`, `normals-ghcn.ts`, cœur `normals.ts`, liste `data/normals-cities-ghcn.json` par pays → [climate-normals-ghcn.json](docs/content/climate-normals-ghcn.json), `country` sur chaque ville) pour toute ville sans source nationale ayant une station à ≤ 30 km avec ≥ 20 années complètes vérifiées sur les données, règle aéroport-d'abord (un aéroport à ≤ 15 km avec ≥ 20 années complètes — nom, préfixe USW ou identifiant OMM — est la référence quelle que soit la station la plus proche ; revue du 2026-09-22, appliquée aussi au Canada : Montréal, Vancouver, Ottawa, Québec, Saguenay, Kitchener, Prince George passés sur leur aéroport, aucune zone changée) ; ERA5-Land / AgERA5 calculé hors ligne seulement pour les villes sans station ; jamais le raster embarqué. **US fait** (2026-09-22 : 102 villes sur 102, 58 lignes du CSV mises à jour, 12 zones changées dont 7 libellés anciens harmonisés et 5 sur mesure — San Antonio 12, Austin 2, Des Moines 10, Rapid City 7, Eureka 14 ; placements gardés contre la règle : San Francisco, Cleveland, Dallas, Miami, Spokane, Portland (OR), San Diego, St. Louis — voir climate-reference-cities.md), **GHCN mondial fait : 323/928** (2026-09-22, quatre lots, commits f3d2f17, c53e20c, 97f2f84, 05447f6 ; règle d'égalité — la valeur du pipeline tranche à un seuil, Örebro zone 8 : **221 villes couvertes sur 826** hors FR/DE/UK/CA/US — Amériques + Océanie 49/201, Europe + Russie 138/272, Asie + Moyen-Orient 34/228, Afrique 0/125 ; 107 lignes du CSV, 28 zones changées dont 8 sur mesure ; hémisphère Sud passé à `normals()`, `airportTier()` multilingue, garde-fou d'altitude ± 300 m ; la couverture suit les réseaux nationaux versés dans GHCN — AU, MX, CN, ES, RU, SE, FI, NL, NO — et tombe à zéro là où GHCN n'a que des stations synoptiques à TAVG complet mais TMIN/TMAX un jour sur deux : Amérique du Sud, Japon, Inde, Corée, Asie du Sud-Est, Italie, Pologne, Turquie, Afrique). **Voie synoptique faite** (2026-09-22, étape 6c, commits 856a551, c995866, 41b3892, 8db4478, revue e733c7e : `normals-synoptic.ts`, `resolution: synoptic` — TAVG quotidien complet → GDD, TMIN/TMAX mensuels sur les jours observés sous plancher ≥ 10 j/mois et ≥ 20 années, gelées non mesurées, pluie null si PRCP incomplet ; tentée seulement quand aucune station n'est complète en TMIN + TMAX) : **+164 villes, couverture finale GHCN 487/928** (Asie 34 → 110 — Japon 26/27, Inde 11/35 —, Amériques / Océanie 151 → 184, Afrique 0 → 24, Europe 138 → 169). **Règle (revue e733c7e) : les 12 moyennes officielles des pages gardent la main dans le CSV** — une normale synoptique n'y apporte que `gdd_base10_ete_quotidien` (TAVG), la station, la source, la licence et une remarque « Tn X (page Y) — biais d'échantillonnage, page gardée » (les TMIN synoptiques sortent 0,3-1,9 °C sous les normales JMA) : 148 villes synoptiques à ≤ 15 km ainsi complétées (107 lignes d'abord mises à jour puis restaurées, 41 ajoutées à la seconde revue), 7 libellés anciens harmonisés (Naha, Durban, Rome, Athènes, Bruxelles, La Valette, Prague), **0 zone changée sur mesure** ; les mesures contraires aux pages (Prague, Durban, Windhoek, Arequipa, Córdoba, Lima, Tabriz, Brno, Ubon Ratchathani, Khon Kaen, Saint-Denis…) sont lisibles dans la remarque et dans climate-normals-ghcn.json. **Reste : ERA5-Land** pour les 441 villes sans station (224 sans candidate GHCN à l'inventaire, 217 à séries trop clairsemées dont 33 à 18-19 années ; Inde 24, Brésil 23, Italie 22, Mexique 14, Turquie 11… ; liste = `missing` dans climate-normals-ghcn.json ; compte CDS = action propriétaire).
 7. [x] Migration de `scripts/` vers `tools/refs` : cœur `src/climate/normals.ts`, sources `sources/{meteofrance,dwd}.ts`, CLI `normals-cli.ts`, listes `data/normals-cities-{fr,de}.json` (DE géolocalisé par GeoNames), 43 tests ; équivalence prouvée sur les caches (valeurs identiques ; dates de gelées FR arrondies au lieu de tronquées, `rrAprSep` → `rrWarmHalf`, voir climate-reference-cities.md 2026-09-22) ; `scripts/*-normals.mjs` retirés — 2026-09-22.
 8. [x] Sorties dans `packages/content/refs/climate/` : `cities.json` (index léger des villes de référence, cases, modificateurs), `fr.json`, `de.json` ; `variety-selected-at.json` et `breeders-geography.json` dans `refs/` (schémas `breederSchema`, `varietySelectedAtSchema`, copie + `--check`, cohérence `breederId`/`refCity` testée, `loadRefs()`, avertissement `validate:content` sur un `breederId` inconnu) — 2026-09-22 ; `ca.json` ajouté le même jour. `ghcn.json` (filet mondial, US) le même jour. `ghcn.json` porte aussi la résolution synoptique (2026-09-22). Reste : ERA5 pour les 441 villes sans station (étape 6), HadUK-Grid pour le reste du Royaume-Uni.
+
+---
+
+## Chantier 6 — Fiches de famille (« air de famille »)
+
+**But.** Beaucoup de noms de piments partagent une base qui veut dire quelque chose : *Rocoto*,
+*Habanero*, *Ají Fantasy*, *Starfish*, *7 Pot*, *Bhut Jolokia*, *Scotch Bonnet*, *NuMex*,
+*Sugar Rush*. Derrière la base, des dizaines de fiches très proches que les sélectionneurs ont
+déclinées (couleur, taille, productivité, force). Une **fiche de famille** apprend à lire le nom :
+ce que la base annonce (espèce, forme, force, goût, usage, climat), d'où elle vient, qui l'a
+travaillée, ce qui change d'un membre à l'autre, et la liste des fiches variété qui en font partie.
+L'enfant retient « Rocoto = gros, charnu, graines noires, tient le frais » ; l'expert y trouve le
+groupe de cultivars, l'obtenteur, les dates et les limites du nom. Demandé par le propriétaire le
+2026-09-22 : « on trouve sous le même nom des piments très légèrement différents (…) ça commence par
+Ají Fantasy, on va s'attendre à quelque chose ; ça commence par Rocoto, à autre chose ».
+
+**Nom à trancher.** Proposition de l'agent : **« famille »** côté lecteur (fiche de famille, titre de
+page « air de famille »), `kind: "family"` côté modèle, en réutilisant `lineage.family` déjà prévu
+(§ 4.1 de [variety-card-structure.md](docs/content/variety-card-structure.md)) ; « groupe de
+cultivars » (ICNCP, *C. annuum* 'New Mexico Group') donné dans les détails pour le lecteur averti.
+Écartés : « méta-variété » (jargon), « lignée » (déjà pris : une fiche = une lignée), « tribu » et
+« groupe » seuls (rangs botaniques), « clan », « galaxie » (jolis mais faux amis). **À confirmer par
+le propriétaire.**
+
+**Trois sortes de familles, à ne pas mélanger.**
+- **Type ou espèce** : Rocoto (*C. pubescens*), Habanero, Scotch Bonnet, Jalapeño, Cayenne, Pasilla,
+  Piquillo, Friggitello — une forme, un usage, une région, souvent des siècles.
+- **Série d'obtenteur** : NuMex (NMSU, 22 fiches), Sugar Rush et Peppa… (Chris Fowler), Fatalii's,
+  MAMP / BBG, Fadda, Drax, Khang Starr — une signature, une méthode, des dates.
+- **Base de croisement moderne** : 7 Pot (31 fiches), Bhut / Naga, Scorpion, Reaper, Bhutlah — une
+  génétique qui se décline sans fin, souvent instable.
+
+**Pièges repérés (comptage du 2026-09-22 sur `variety-ids.json`).** « Ají » sort en tête (92 fiches)
+mais veut dire « piment » en espagnol : ce n'est pas une famille, pas plus que *Pimenta*, *Chile*,
+*Peber*, *Chilli*. Les couleurs (Black 29, Purple 27, Red 14, Orange, White, Peach) ne sont pas des
+familles non plus. Vraies bases à regarder d'abord : Rocoto 39, 7 Pot 31, NuMex 22, Trinidad 13,
+Naga 9, Fadda 8, plus les séries repérées pendant l'enrichissement (Peppa…, Sugar Rush, Aji Fantasy,
+Starfish, Bode, Cheiro, Testanera, Jay's…).
+
+**Décisions à prendre à l'ouverture.**
+- Seuil : à partir de combien de fiches une famille mérite la sienne ? (proposition : 3 fiches, ou 2
+  si le nom revient chez ≥ 3 semenciers).
+- Scores : **non** sur une famille (pas de note de goût ni de force), mais une **fourchette** et la
+  dispersion assumée ; les scores restent sur les fiches variété (règle des chantiers 3 et 4).
+- Membres : dérivés par script (base du nom + `lineage.family` + alias) puis corrigés à la main dans
+  un fichier de familles, jamais saisis deux fois.
+- Affichage : bloc « Famille » sur la fiche variété **et** page de famille listant les membres, ou
+  page seulement ?
+- Badge : une famille n'a pas de niveau courant/spécialité/rare ; afficher plutôt « 12 membres, dont
+  4 courants ».
+
+**Étapes.**
+1. [ ] Trancher le nom avec le propriétaire, l'écrire dans `variety-card-structure.md` § 0.3 (à côté
+   de la règle « une fiche par lignée », qui ne change pas).
+2. [ ] Lister les familles candidates par script (bases de nom de `variety-ids.json` croisées avec
+   `seed-catalogues-lineages.json` : nombre de fiches, de formes, de semenciers) →
+   `docs/content/variety-families.json`.
+3. [ ] Trier à la main : vraie famille (le nom annonce quelque chose) vs homonymie ou couleur.
+4. [ ] Écrire la structure de la fiche de famille (ce que le nom annonce · d'où ça vient · qui l'a
+   travaillée · ce qui change entre les membres · fourchettes force et taille · membres · à ne pas
+   confondre avec · sources), sur le même principe que la fiche variété : saisie une fois, carte et
+   détails projetés.
+5. [ ] Deux familles pilotes de nature différente — **Rocoto** (type, *C. pubescens*, déjà bien
+   sourcé) et **Ají Fantasy** ou **7 Pot** (série moderne très déclinée) — rédigées à partir des
+   `sources.md` existants.
+6. [ ] Liens dans les deux sens et recherche : taper « rocoto » ouvre la famille, pas une fiche au
+   hasard ; une fiche variété affiche sa famille.
+7. [ ] Vérifier que ça ne double pas `forms[]` : une **forme** reste dans la fiche variété (couleur
+   d'une même lignée), une **famille** regroupe des fiches qui se justifient séparément.
+
+**Livrables.** `variety-families.json` (candidats + tri), section « fiche de famille » dans
+`variety-card-structure.md`, deux fiches de famille pilotes, bloc « Famille » sur la fiche variété.
