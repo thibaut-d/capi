@@ -207,15 +207,24 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    minimal mais réel : au moins une fiche produit ouverte par fournisseur relevé, la stabilité
    annoncée, la page de l'obtenteur si elle existe. Regénérer l'index
    (`node scripts/build-guide-tree.mjs sources/guide`).
-5 bis. [~] **Sources indépendantes pour les courantes, dans l'ordre de la diffusion** — lots 1 à 13
-   du 2026-09-21 au 2026-09-22 : **les 330 courantes (≥ 3 producteurs) sont toutes enrichies**,
-   chacune avec un « Ce qu'on sait » daté, des sources ouvertes et gradées (deux articles HortScience
-   et une étude *Plants* 2026 en A ; RHS, NMSU circulaire 706, Slow Food, AAS, Texas A&M, SEMO en B/C ;
-   Wikipédia CC BY-SA ; obtenteurs ; sinon vendeurs D/E), contradictions SHU affichées, générations
-   incertaines et pages refusées notées. Reste : les 263 spécialités (2 producteurs) puis les 1114
-   rares, dans le même ordre. Doublons repérés au passage : bonda-ma-jaques (fusionné),
-   hot-lemon = lemon-drop-aji-limon, goats-weed = black-cobra, chi-chien ≈ facing-heaven,
-   manzano-rocotto / rocotto-manzano, olive-green-rocoto / rocoto-green-olive (à fusionner).
+5 bis. [~] **Sources indépendantes dans l'ordre de la diffusion** — lots 1 à 19 du 2026-09-21 au
+   2026-09-22 : **les 330 courantes (≥ 3 producteurs) et les 263 spécialités (2 producteurs) sont
+   toutes enrichies**, chacune avec un « Ce qu'on sait » daté, des sources ouvertes et gradées (deux
+   articles HortScience, une étude *Plants* 2026 et *Plants* 2022 CC BY en A ; RHS, NMSU circulaire
+   706, Slow Food, AAS, Texas A&M, SEMO, USDA 1995, CONECT-e en B/C ; Wikipédia CC BY-SA ; obtenteurs
+   ReinSaat, Sativa, Sea Spring, SAIS, Mojo Peppers ; sinon vendeurs D/E), contradictions SHU
+   affichées, générations incertaines et pages refusées notées. Reste : les **1 093 rares**
+   (1 producteur), même méthode, par lots de 40. Doublons repérés au passage, à fusionner (règle
+   MERGE + alias + suppression du dossier) : bonda-ma-jaques (fait), hot-lemon = lemon-drop-aji-limon,
+   goats-weed = black-cobra = acrata, chi-chien ≈ facing-heaven, bode-amarela → bode, aji-umba =
+   adjuma, baumchili-rocoto = rocoto, bola = cascabel, cabai-kerinting = cabe-keriting, cola-de-rata
+   = de-arbol, coyote-teeth = coyote-zan, carolina-lava = 7-pot-lava, chocolate-reaper-brains =
+   chocolate-reaper, erotico = erotica, king-of-bishops ≈ bishops-crown, fuoco-della-prateria =
+   Prairie Fire, lemon-stripe = Ají Limón, pretty-in = purple-prince, pimenta-barro-do-ribeiro =
+   pimenta-barra-do-ribeiro, pimenta-de-cheiro-do-norte = cheiro-do-norte, puya-pulla = puya,
+   manzano-rocotto / rocotto-manzano, olive-green-rocoto = rocoto-green-olive, trinidad-douglah =
+   7-pot-douglah, testanera-chocolate-d-d = testanera, variegata-purpletiger = purple-tiger.
+   Homonymes à séparer : tinkerbell (baccatum ailé de Sea Spring ≠ annuum rond de Chilibaron).
 6. [ ] **Ficher les exclusions** : `docs/content/varieties-excluded.json` (nom, pourquoi : aucun
    vendeur, lignée de particulier, doublon d'une lignée existante) pour la réponse « connu, non
    listé ».
