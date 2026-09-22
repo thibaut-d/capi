@@ -3,7 +3,13 @@
 **Peppacream** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Peppacream**, variante **crème** du Peppapeach (`peppapeach`) créée par **Chris Fowler** (pays de Galles) : *C. baccatum* de 1,3–2 m, fruits coniques arrondis de 5–6 cm vert clair → blanc crème, très doux-sucrés à notes d'agrumes et florales, ~20 000 SHU (étiquette Gorol 30 000–50 000 — contradiction interne), gros rendement, sauces.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Peppacream — Gorol Chilli](https://www.gorolchilli.cz/eshop/peppacream) — Gorol Chilli (Tchéquie), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© Gorol Chilli)**
+  · Pages : « Identité », « Histoire », « Le fruit », « Force »
+  · Ce qu'on y prend : « Odrůdu vytvořil Chris Fowler s Walesu. Jedná se o krémovou barevnou variantu odrůdy Peppapeach » ; 5–6 cm, « zrají do krémové bělavé barvy » ; « Pal se pohybuje jen okolo 20 tisíc SHU » (bandeau : 30 000–50 000) ; 1,3–2 m.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Peppacream](https://www.gorolchilli.cz/eshop/peppacream) — Gorol Chilli, Tchéquie, fiche semence
@@ -12,5 +18,5 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
   · Ce qu'on y prend : prix 69 Kč · espèce annoncée *C. baccatum* (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

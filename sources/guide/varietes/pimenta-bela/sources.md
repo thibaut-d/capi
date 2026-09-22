@@ -3,7 +3,17 @@
 **Pimenta Bela** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes). Formes vendues : purple.
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Pimenta Bela Purple**, création 2021 de **Fox Peppers** (Portugal) par sélection d'une variation du Fox Dark Naga (`fox-dark-naga`) : *C. chinense* compact à feuillage vert foncé/pourpre, fruits allongés de 4–6 cm violet profond → rouge intense (CoqHot) ou → pêche (Gorol, `pimenta-bella`), piquant de type Naga, notes florales-fruitées. Même lignée que `pimenta-bella` (Gorol) — **à fusionner** ; `pimenta-bela-ruby` = sélection rouge/rubis.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Pimenta Bela Purple — CoqHot](https://www.coqhot.com/shop/pimenta-bela-purple/) — CoqHot (France), fiche semence (niveau D)
+  · Droits : **inspiration seule (© CoqHot)**
+  · Pages : « Identité », « Histoire », « Le fruit »
+  · Ce qu'on y prend : « Créé au Portugal en 2021 par le sélectionneur Fox Peppers, le Pimenta Bela Purple est issu d'une sélection minutieuse d'une variation de la variété Fox Dark Naga Red » ; « fruits d'un violet profond (…) évoluant vers un rouge intense » ; 4–6 cm.
+- [Pimenta Bella Purple — Gorol Chilli](https://www.gorolchilli.cz/eshop/pimenta-bella-purple) — Gorol Chilli (Tchéquie), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© Gorol Chilli)**
+  · Pages : « Le fruit », « Force », « Stabilité »
+  · Ce qu'on y prend : « Vyšlechtěna v roce 2021 Fox Peppers (Portugalsko) z varianty Fox Dark Naga F2, stabilizovaná v F3 » ; 50 000–100 000 SHU ; → pêche (contradiction de couleur finale avec CoqHot).
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Pimenta Bela Purple](https://www.coqhot.com/shop/pimenta-bela-purple/) — CoqHot, France, fiche semence
@@ -12,5 +22,5 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
   · Ce qu'on y prend : prix 4.50 EUR · espèce annoncée *C. chinense* · forme « purple » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

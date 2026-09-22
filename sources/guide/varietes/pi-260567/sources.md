@@ -3,7 +3,13 @@
 **Pi 260567** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
 Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **PI 260567**, accession USDA (numéro non vérifié sur GRIN) de *C. baccatum* sauvage de **Bolivie** (Gorol) : buisson compact de 0,5–0,8 m (pots de 7 L), centaines de fruits en haricot de 1–1,2 × 0,5 cm vert → orange → rouge, goût épicé exotique fumé-terreux typique des formes sauvages, ~50 000 SHU, épices et vinaigre. Probable *C. baccatum* var. *baccatum* (sauvage) — à confirmer.
+
+## Sources indépendantes (lues le 2026-09-22)
+- [PI260567 — Gorol Chilli](https://www.gorolchilli.cz/eshop/pi260567) — Gorol Chilli (Tchéquie), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© Gorol Chilli)**
+  · Pages : « Identité », « Le fruit », « La plante », « Force »
+  · Ce qu'on y prend : « Drobné, fazolkovité, asi 1-1,2 cm dlouhé » ; « kouřovým zemitým aroma, což je typický znak pro divoké druhy chilli » ; « okolo 50 tisíc SHU » ; 0,5–0,8 m ; « Kultivar pochází z Bolívie ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [PI 260567](https://www.gorolchilli.cz/eshop/pi260567) — Gorol Chilli, Tchéquie, fiche semence
@@ -12,5 +18,5 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
   · Ce qu'on y prend : prix 69 Kč · espèce annoncée *C. baccatum* (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
