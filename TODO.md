@@ -276,13 +276,39 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    listé ».
 7. [ ] **Refaire les meilleures ventes en février-mars** (pic de saison) et comparer avec
    septembre ; noter les entrées et sorties.
-8. [ ] **Les 239 fiches hors relevé** : dossiers `sources/guide/varietes/` nés des campagnes d'axes
-   (fenêtre sans LED, piments doux, goût, gel) qui n'apparaissent dans aucun catalogue vendeur du
-   relevé. Ils n'ont donc pas de « Ce qu'on sait » ni de bloc semenciers, et **70 d'entre eux ont
-   zéro ou un seul lien**. Pour chacun : le chercher dans les flux (nom, alias, forme d'une autre
-   lignée), puis soit le rattacher à une lignée relevée, soit le passer en « information seulement »
-   (§ 0.1 : connue, introuvable dans le commerce), soit l'enrichir comme les autres. C'est le
-   dernier trou de couverture côté sources.
+8. [ ] **Les 239 fiches au vieux format** — audit du 2026-09-22 (`tmp/orphans-audit.py`) : ce sont
+   les dossiers nés des campagnes d'axes (piments doux 85, réputation gustative 79, fenêtre sans
+   LED 59, gel 15, increvables 5), écrits avant le relevé des catalogues ; ils n'ont ni en-tête
+   « lignée relevée », ni « Ce qu'on sait ». **Ce n'est pas un trou de couverture : 200 d'entre eux
+   sont bien vendus** et rattachés à une lignée du relevé (38 chez 1 semencier, 24 chez 2, et
+   jusqu'à 17 semenciers pour les plus courants : Ají Dulce, Corbaci, Cherry Bomb, Early Jalapeño,
+   Aconcagua…). Pour ceux-là : regénérer l'en-tête et le bloc semenciers, garder les sources d'axes
+   telles quelles, ajouter un « Ce qu'on sait » quand la fiche est maigre (70 des 239 ont zéro ou
+   un seul lien, la plupart parce qu'un axe les citait en passant).
+   **Les 39 vraiment absents du relevé**, à traiter un par un — la plupart méritent une fiche, aucun
+   n'est imaginaire :
+   - *formes d'une lignée déjà relevée* (le relevé les compte sous la mère) : aji-dulce-amarillo,
+     bolivian-rainbow-sweet-giant, cayenne-gold, golden-limon, habanero-mild-orange,
+     scotch-bonnet-brown, starfish-yellow, sugar-rush-peach, rocoto-mini-red, tam-mild-jalapeno,
+     gabi-hot-wax, jasmina-white, ata-small, riot → rattacher ou garder comme forme (§ 0.3).
+   - *landraces et appellations européennes*, absentes de nos quinze flux mais vendues par des
+     semenciers locaux (à chercher à l'étape 2) : gernika (Gernikako piperra), guindilla-de-ibarra
+     (piparra), piquillo-de-lodosa (DOP), peperone-di-senise (IGP), piment-d-anglet / doux des
+     Landes, zitava-sweet-paprika (Slovaquie), cubanelle, westlandia.
+   - *landraces du Sud-Ouest américain*, conservatoires plutôt que catalogues (NMSU, Native
+     Seeds/SEARCH) : canoncito-new-mexico, san-felipe.
+   - *sauvages et pages d'espèce* : putapario (*C. chacoense*, 14 liens, déjà solide),
+     pequin-de-ischia ; capsicum-chinense et capsicum-annuum-var-minimum ne sont pas des variétés —
+     ce sont des **familles** au sens du [chantier 6](#chantier-6--fiches-de-famille--air-de-famille).
+   - *accessions de collection ou de recherche*, pas des produits : rocoto-cap-1492,
+     rocoto-orange-cap-867, rocoto-m2, rocoto-vasco-strain, brs-mari (cultivar Embrapa),
+     super-chinense-yellow, rocopica, dedo-de-mocha.
+   - *connues mais introuvables en graines* → fiche « information seulement » (§ 0.1) : pepper-x
+     (PuckerButt, jamais diffusé), jindungo (Angola), peruvian-white-habanero.
+   **Règle retenue (propriétaire, 2026-09-22) : une lignée sauvage ou rare mérite sa fiche même si
+   personne ne la vend en catalogue industriel ; on n'écarte que ce qui est imaginaire ou dupliqué.**
+   L'absence de vendeur se dit dans la fiche (`kind: infoOnly`, « connue, introuvable dans le
+   commerce »), elle ne justifie jamais de supprimer la fiche.
 
 **Ordre conseillé (2026-09-22).** Le recensement ne bloque plus rien : finir d'abord la mécanique du
 [chantier 1](#chantier-1--formalisation-de-la-fiche-dune-variété) (échelle force ← SHU, modèle v4,
