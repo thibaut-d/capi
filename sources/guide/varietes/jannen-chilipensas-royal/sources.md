@@ -3,7 +3,13 @@
 **Jannen Chilipensas Royal** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes). Formes vendues : black.
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
-**Aucune source indépendante lue pour l'instant** : fiche courte assumée (structure § 0.1) ; la recherche v2 ([variety-research-v2.md](../../../docs/content/prompts/variety-research-v2.md)) complétera identité, traits et observations.
+**Ce qu'on sait (2026-09-22)** : **Faux identifiant** (« Jannen chilipensas Royal Black ») = **Royal Black**, ornementale (*C. annuum*) à fleurs blanc-violet et fruits noir profond → rouge, un peu au-dessus du moyen en force ; cuisine asiatique (Fatalii, en finnois). À renommer `royal-black` (voir `black-pearl` pour le type).
+
+## Sources indépendantes (lues le 2026-09-22)
+- [Jannen chilipensas Royal Black](https://fataliiseeds.net/product/jannen-chilipensas-royal-black/) — Fatalii Seeds (Jukka Kilpinen, Finlande), fiche plant (niveau D, en finnois)
+  · Droits : **inspiration seule (© Fatalii Seeds)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « Royal Black -chilipippuri (…) terälehdet yhdistävät valkoisen ja violetin » ; « syvän mustasta säteilevän punaiseksi » ; « tulisuus on hieman keskitason yläpuolella » ; *C. annuum*.
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Jannen Chilipensas: Royal Black](https://fataliiseeds.net/product/jannen-chilipensas-royal-black/) — Fatalii Seeds, Finlande, fiche semence
@@ -12,5 +18,5 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
   · Ce qu'on y prend : prix 0.00 EUR · espèce annoncée *C. annuum* · forme « black » (lu par script le 2026-09-20).
 
 ## À compléter
-- Sources indépendantes (B/C : institut, cahier des charges, Pepperfriends, NMSU) et obtenteur si connu.
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
