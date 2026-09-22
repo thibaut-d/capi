@@ -77,9 +77,16 @@ describe('schéma v4 d’une fiche', () => {
     refuse({ market: { ...market, proprietary: true, breeder: undefined } }, 'market.breeder');
     refuse({ market: { ...market, stability: 'selection' } }, 'market.generation');
   });
-  it('refuse une annotation sur un slot d’image inexistant et un related sur soi-même', () => {
+  it('refuse une annotation sur un emplacement d’image inexistant ou nul, et un related sur soi-même', () => {
     refuse({ annotations: [{ image: 'poster', text: { fr: 'Là' } }] }, 'annotations');
+    // `potScale` est déclaré mais vaut null : rien à annoter.
+    refuse({ annotations: [{ image: 'potScale', text: { fr: 'Là' } }] }, 'annotations');
     refuse({ related: ['carolina-reaper', 'pepper-x'] }, 'related');
+  });
+  it('exige une date de lecture au format AAAA-MM-JJ sur un fournisseur', () => {
+    const market = reaper()['market'] as { suppliers: Record<string, unknown>[] };
+    const suppliers = market.suppliers.map((s, i) => (i === 0 ? { ...s, seen: '20/09/2026' } : s));
+    refuse({ market: { ...market, suppliers } }, 'market.suppliers.0.seen');
   });
   it('refuse une espèce, un arôme ou une couleur hors énumération', () => {
     const chili = reaper()['chili'] as Record<string, unknown>;

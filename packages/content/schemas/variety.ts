@@ -6,7 +6,7 @@
 // Ce que le schéma n'exige pas, le validateur (tools/validate-content) le vérifie : niveau de
 // marché recalculé, notes identiques aux fichiers de scores, images attribuées, `related` existants.
 import { z } from 'zod';
-import { access, crop, grade, id, level, localizedText, range, score } from './common';
+import { access, crop, grade, id, isoDate, level, localizedText, range, score } from './common';
 import {
   aromaTag, burnDuration, burnOnset, colorTag, diseaseTag, evidenceEvent, frostLevel, habitTag, heightLever,
   levelTag, lightLevel, lineageRole, marketTier, maturationFrom, reputedForm, scovilleBasis, shapeTag, species,
@@ -85,8 +85,8 @@ const marketSupplier = z.object({
   id,
   role: supplierRole,
   url: z.string().url(),
-  // Date de lecture de l'URL (AAAA-MM-JJ) : une entrée est une source commerciale ouverte et datée.
-  seen: z.string(),
+  // Date de lecture de l'URL : une entrée est une source commerciale ouverte et datée.
+  seen: isoDate,
   bestsellerRank: z.number().int().positive().optional(),
   // Vendu en plants seulement : compte comme disponible, affiché « plants seulement ».
   plantsOnly: z.boolean().optional(),
@@ -141,7 +141,8 @@ const traitsSchema = z.object({
   maturationDays: z.object({ range, from: maturationFrom }),
   // Premières fleurs, pour la frise du calendrier (§ 7 du design).
   flowerDays: z.object({ range, from: maturationFrom }).optional(),
-  rootVolume: z.object({ level: levelTag }),
+  // Optionnel : aucune source ne donne le volume racinaire d'une variété précise, on ne le devine pas.
+  rootVolume: z.object({ level: levelTag, why: localizedText.optional() }).optional(),
   potMinL: z.object({ value: z.number().positive() }).optional(),
   potRecommendedL: z.object({ range }).optional(),
   pruningTolerance: z.object({ level: levelTag, note: localizedText.optional() }),
@@ -294,8 +295,11 @@ export const varietySchema = base.superRefine((v, ctx) => {
   const rel = dup(v.related);
   if (rel) err(`related en double : ${rel}`, ['related']);
   if (v.related.includes(v.id)) err('related ne se cite pas elle-même', ['related']);
-  if (v.annotations.some((a) => !v.images || !(a.image in v.images))) {
-    err('annotations : le slot d’image n’existe pas', ['annotations']);
+  // Une annotation manuscrite se pose sur une image réelle : un emplacement absent — ou déclaré
+  // `null` parce que l'image n'existe pas encore — ne porte rien.
+  const slots = v.images as Record<string, string | null | undefined> | undefined;
+  if (v.annotations.some((a) => !slots?.[a.image])) {
+    err('annotations : l’emplacement d’image n’existe pas ou est vide', ['annotations']);
   }
 });
 export type Variety = z.infer<typeof varietySchema>;

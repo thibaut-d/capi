@@ -141,6 +141,13 @@ describe('refs semenciers et notes (structure v4 § 4.7)', () => {
   it('les places de marché n’ont ni catalogue ni date de lecture : elles ne comptent jamais', () => {
     for (const s of suppliers.filter((x) => x.type === 'marketplace')) expect(s.catalogUrl).toBeNull();
   });
+  it('refuse une date de lecture hors format AAAA-MM-JJ', () => {
+    const file = JSON.parse(readFileSync(new URL('../refs/suppliers.json', import.meta.url), 'utf8')) as { suppliers: Record<string, unknown>[] };
+    const broken = { ...file, suppliers: file.suppliers.map((s, i) => (i === 0 ? { ...s, seen: '19 septembre 2026' } : s)) };
+    const r = suppliersFileSchema.safeParse(broken);
+    expect(r.success).toBe(false);
+    expect(r.success ? [] : r.error.issues.map((x) => x.path.join('.'))).toContain('suppliers.0.seen');
+  });
   it('chaque axe noté a son fichier, avec un identifiant par ligne et les champs communs', () => {
     for (const [axis, file] of Object.entries(SCORE_FILES)) {
       const scores = scoresFileSchema.parse(load(`../refs/scores/${file}.json`));

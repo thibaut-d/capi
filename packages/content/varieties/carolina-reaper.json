@@ -34,8 +34,7 @@
   "plant": {
     "heightCm": { "range": [60, 100], "note": { "fr": "Compact possible avec taille" } },
     "widthCm": { "range": [40, 70] },
-    "habit": { "text": { "fr": "Buisson étalé" }, "tag": "bushy" },
-    "decorative": { "score": 4, "label": { "fr": "Fruits spectaculaires" } }
+    "habit": { "text": { "fr": "Buisson étalé" }, "tag": "bushy" }
   },
 
   "fruit": {
@@ -53,16 +52,14 @@
   "traits": {
     "lightNeed": { "level": "high", "ppfdMin": 400, "why": { "fr": "Besoin de lumière intense pour grossir ses fruits et développer son piquant" } },
     "coldTolerance": { "level": "low", "minNightC": 12, "why": { "fr": "Craint les nuits fraîches, originaire d'un climat chaud et humide" } },
-    "frostTolerance": { "level": "none", "minC": 2 },
-    "heatTolerance": { "level": "medium", "maxDayC": 35 },
+    "frostTolerance": { "level": "none" },
+    "heatTolerance": { "level": "medium" },
     "shortSeason": { "level": "low", "why": { "fr": "Cent à cent vingt jours après repiquage : les derniers fruits restent verts sous un été court" } },
     "maturationDays": { "range": [100, 120], "from": "transplant" },
-    "rootVolume": { "level": "high" },
     "potMinL": { "value": 5 },
     "potRecommendedL": { "range": [10, 15] },
     "pruningTolerance": { "level": "high", "note": { "fr": "Accepte bien la taille, repousse plus lentement qu'un annuum" } },
     "droughtTolerance": { "level": "low" },
-    "lateSeason": { "level": "medium" },
     "perennial": { "value": true }
   },
   "estimated": ["potMinL", "potRecommendedL", "lightNeed.ppfdMin", "droughtTolerance"],

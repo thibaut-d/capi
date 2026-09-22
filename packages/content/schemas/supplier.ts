@@ -4,6 +4,7 @@
 // et à la mention « expédie chez toi » ; `market.suppliers[].id` d'une fiche y renvoie.
 // Objets stricts : une clé inconnue est une erreur, pas du bruit.
 import { z } from 'zod';
+import { isoDate } from './common';
 import { supplierType } from './enums';
 
 /** Un agent a-t-il pu relire le catalogue ? `blocked` = 403, ses variétés viennent des autres vendeurs. */
@@ -26,15 +27,15 @@ export const supplierSchema = z.strictObject({
   bestsellerSort: z.boolean().optional(),
   agentAccess: supplierAccess.optional(),
   availability: supplierAvailability.optional(),
-  // Date de lecture du catalogue (AAAA-MM-JJ) ; null quand l'URL n'a pas encore été ouverte.
-  seen: z.string().nullable(),
+  // Date de lecture du catalogue ; null quand l'URL n'a pas encore été ouverte.
+  seen: isoDate.nullable(),
   note: z.string().optional(),
 });
 export type Supplier = z.infer<typeof supplierSchema>;
 
 export const suppliersFileSchema = z.strictObject({
   $schema: z.string(),
-  updated: z.string(),
+  updated: isoDate,
   note: z.string().optional(),
   suppliers: z.array(supplierSchema),
 });

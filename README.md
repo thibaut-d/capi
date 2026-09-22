@@ -36,6 +36,10 @@ pnpm --filter web e2e          # une fois : pnpm --filter web exec playwright in
 pnpm --filter web lighthouse   # reconstruit lui-même en STAGE=production ; Chrome installé, ou CHROME_PATH vers un Chromium
 ```
 
+`lighthouse` reconstruit `dist/` en production : relancer `pnpm --filter web build` avant un nouvel
+`e2e` si l'on veut tester la préversion (celle que sert le site tant que `STAGE` n'est pas
+`production` : `noindex` sur chaque page, `robots.txt` fermé, pas de plan du site).
+
 ## Structure
 
 ```

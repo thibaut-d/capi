@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import type { Content, Variety } from '@capi/content';
 import { varietySchema } from '@capi/content/schemas';
 import { loadContent, loadRefs, type Refs } from '@capi/content/node';
-import { computeTier, heatFromShu, validateContent } from '../src/validate';
+import { baseLabel, computeTier, heatFromShu, validateContent } from '../src/validate';
 
 const refs = loadRefs();
 const ok = { imageExists: () => true, refs };
@@ -76,6 +76,15 @@ describe('validateContent', () => {
       const v = market({ id: 'a', role: 'producer' }, { id: 'b', role: 'producer' }, { id: 'c', role: 'producer' });
       expect(computeTier(v, crop, group)).toBe('specialty');
     });
+    it('la disponibilité se lit sur les enseignes du groupe, pas sur la clé de groupe', () => {
+      const v = market({ id: 'a', role: 'producer' }, { id: 'b', role: 'producer' });
+      // Un seul groupe, ses deux enseignes irrégulières : rien de fiable → rare.
+      const allIrregular = [supplier('a', 'producer', { groupId: 'g', availability: 'irregular' }), supplier('b', 'producer', { groupId: 'g', availability: 'irregular' })];
+      expect(computeTier(v, crop, allIrregular)).toBe('rare');
+      // Une enseigne du groupe reste régulière : la graine se trouve → spécialité.
+      const oneRegular = [supplier('a', 'producer', { groupId: 'g', availability: 'irregular' }), supplier('b', 'producer', { groupId: 'g' })];
+      expect(computeTier(v, crop, oneRegular)).toBe('specialty');
+    });
     it('« vendu en plants seulement » compte comme disponible', () => {
       const v = market({ id: 'fatalii', role: 'producer' }, { id: 'tummelsta', role: 'producer' }, { id: 'coqhot', role: 'producer', plantsOnly: true });
       expect(computeTier(v, crop, refs.suppliers)).toBe('common');
@@ -129,6 +138,16 @@ describe('validateContent', () => {
       const r = validateContent(withVarieties({ ...v, scores: without(v.scores!, 'taste') }), ok);
       expect(r.warnings.join('\n')).toMatch(/scores.taste manque alors que refs\/scores\/taste.json le donne/);
       expect(r.errors).toEqual([]);
+    });
+    it('le libellé d’une note appartient à la liste fermée de son axe, ornements retirés', () => {
+      expect(baseLabel('Pot moyen ~')).toBe('Pot moyen');
+      expect(baseLabel('Précoce (annoncé)')).toBe('Précoce');
+      expect(baseLabel('Estimé — Très tardif')).toBe('Très tardif');
+      const v = reaper();
+      // Un libellé orné reste accepté ; un libellé inventé ne l'est pas.
+      const invented = { ...v, scores: { ...v.scores, smallContainer: { ...v.scores!.smallContainer!, label: { fr: 'Pot minuscule ~' } } } };
+      expect(errors(withVarieties(invented))).toMatch(/scores.smallContainer — libellé « Pot minuscule ~ » hors de la liste fermée/);
+      expect(errors(withVarieties(v))).toBe('');
     });
     it('la force est la tranche de SHU par heatScale, sur la borne basse', () => {
       const crop = loadContent().crops.find((c) => c.id === 'chili')!;
@@ -187,6 +206,21 @@ describe('validateContent', () => {
     });
   });
 
+  it('vérifie les semenciers d’une forme même sans bloc market', () => {
+    const info = fixture('variety-info-only');
+    const v = { ...info, forms: [{ name: 'Jaune', suppliers: ['semencier-fantome'] }] };
+    expect(errors(withVarieties(v))).toMatch(/forme « Jaune ».*semencier-fantome absent/);
+  });
+  it('un classement sur un trait que personne ne porte ne fait pas échouer la validation', () => {
+    const c = loadContent();
+    const crop = c.crops.find((x) => x.id === 'chili')!;
+    expect(crop.rankings.some((r) => r.id === 'mostDecorative')).toBe(true);
+    // Aucune fiche du catalogue ne porte plant.decorative (note jamais dérivée) : ni erreur ni avertissement.
+    expect(c.varieties.every((v) => v.plant?.decorative === undefined)).toBe(true);
+    const r = validateContent(c, ok);
+    expect(r.errors).toEqual([]);
+    expect(r.warnings.join('\n')).not.toMatch(/decorative|mostDecorative/);
+  });
   it('refuse une culture dont les énumérations diffèrent du code', () => {
     const c = loadContent();
     const crop = c.crops[0]!;

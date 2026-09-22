@@ -12,7 +12,8 @@ fiches de référence dans [docs/design/reference/](../design/reference/) ; vers
 `summary`, `identity.highlight`, `accent` saisi retirés ; règles du validateur § 4.1, définition
 de la culture § 4.3, référentiels § 4.7) ; **v4.1 le 2026-09-21** : `identity.nameOrigin`
 optionnel (§ 4.1) ; **v4.2 le 2026-09-22** : forme de `crops/<crop>.json` alignée sur le schéma Zod
-(un objet par axe : `key`, `label`, `icon`, `screen`, `labels`, `preferenceOnly` — § 4.3). C'est
+(un objet par axe : `key`, `label`, `icon`, `screen`, `labels`, `preferenceOnly` — § 4.3) et
+quatrième type de semencier `association` (§ 4.7). C'est
 cette version que le schéma Zod exécutera. Peut évoluer ; le schéma
 Zod est la version exécutable et les deux se mettent à jour dans le même commit.
 
@@ -658,11 +659,15 @@ communes, puis propres à chaque scénario :
 ### 4.7 Référentiels et données hors fiche (v4)
 
 - **`content/suppliers.json`** — les semenciers : `{ id, name, country, type: "producer" |
-  "reseller" | "marketplace", groupId?, shipsTo: ["FR", "EU", "UK", "WORLD"…], catalogUrl,
+  "reseller" | "marketplace" | "association", groupId?, shipsTo: ["FR", "EU", "UK", "WORLD"…], catalogUrl,
   agentAccess: "ok" | "blocked", seen, note? }`. Construit depuis le recensement de
   `sources/guide/varietes/sources.md` et de [seed-bestsellers.json](seed-bestsellers.json) ; sert
   au calcul du niveau, au classement « Où trouver des graines » ([design § 4.1](variety-data-design.md))
-  et à la mention « expédie chez toi ».
+  et à la mention « expédie chez toi ». Les quatre types : **producer** cultive ses graines ·
+  **reseller** tient un catalogue propre · **marketplace** est une place de marché (eBay, Allegro,
+  Etsy), jamais comptée dans le niveau (§ 0.2) · **association** est une association ou une
+  communauté qui diffuse des graines sans être une boutique (Pepperfriends) — jamais comptée non
+  plus. `countTypes` de la culture (§ 4.3) dit lesquels comptent.
 - **`content/excluded.json`** — les variétés connues mais exclues : `{ id, name, aliases[],
   reason, duplicateOf?, seen }` ; chacune a sa fiche `kind: infoOnly` (§ 4.1). La recherche répond
   « connue, introuvable dans le commerce », jamais « inconnue ».

@@ -28,15 +28,33 @@ export function computeTier(v: Variety, crop: Crop, suppliers: Refs['suppliers']
   if (!v.market) return undefined;
   const byId = new Map(suppliers.map((s) => [s.id, s]));
   const counted = countableSuppliers(v, crop, suppliers);
-  const groups = new Set(counted.map((s) => byId.get(s.id)?.groupId ?? s.id));
+  // Un groupe = une enseigne, ou plusieurs enseignes qui partagent un `groupId` : on garde la liste
+  // de ses membres, parce que la disponibilité se lit sur les enseignes, jamais sur la clé de groupe.
+  const groups = new Map<string, Refs['suppliers']>();
+  for (const s of counted) {
+    const ref = byId.get(s.id);
+    if (!ref) continue;
+    const key = ref.groupId ?? ref.id;
+    groups.set(key, [...(groups.get(key) ?? []), ref]);
+  }
   const bestsellerProducers = counted.filter((s) => s.bestsellerRank !== undefined && byId.get(s.id)?.type === 'producer').length;
   // Rien de comptable : aucune source commerciale ouverte. On ne remonte jamais une fiche à
   // « spécialité » sur des places de marché, qui ne sont jamais des fournisseurs (§ 0.2).
   if (groups.size === 0) return 'rare';
   if (groups.size >= crop.tierRule.commonMinSuppliers || bestsellerProducers >= crop.tierRule.commonMinBestsellerProducers) return 'common';
-  const only = [...groups][0];
-  if (groups.size === 1 && only !== undefined && byId.get(only)?.availability === 'irregular') return 'rare';
+  const only = [...groups.values()][0];
+  // Un seul groupe dont aucune enseigne n'a de catalogue régulier : « rare » (§ 4.1).
+  if (groups.size === 1 && only !== undefined && only.every((s) => s.availability === 'irregular')) return 'rare';
   return 'specialty';
+}
+
+/**
+ * Le libellé nu d'une note : les scripts d'axes ornent le libellé fermé de l'axe d'un « ~ » (note
+ * dérivée de l'espèce), d'un « (annoncé) » (chiffre vendeur seul) ou d'un « Estimé — » (note héritée
+ * d'un parent). On retire ces ornements avant de comparer à la liste fermée de `crops/<crop>.json`.
+ */
+export function baseLabel(label: string): string {
+  return label.replace(/^Estimé — /, '').replace(/ \(annoncé\)$/, '').replace(/ ~$/, '').trim();
 }
 
 /** La force est la tranche de `chili.scovilleShu` par `heatScale`, sur la **borne basse** (§ 4.1). */
@@ -88,6 +106,8 @@ export function validateContent(c: Content, opts: ValidateOptions): { errors: st
       else if (!opts.imageExists(path)) errors.push(`variété ${v.id} : image ${path} sans fichier`);
     }
     for (const f of v.forms) if (f.image && !manifest.has(f.image)) errors.push(`variété ${v.id} : vignette de forme ${f.image} sans entrée de manifeste`);
+    // Les formes citent des semenciers du référentiel même quand la fiche n'a pas de bloc `market`.
+    for (const f of v.forms) for (const s of f.suppliers) if (!supplierIds.has(s)) errors.push(`variété ${v.id} : forme « ${f.name} » — fournisseur ${s} absent de refs/suppliers.json`);
 
     // § 4.1 — bornes de lisibilité (la charte : 3 à 5 informations par section).
     if (v.highlights.length < 1 || v.highlights.length > 2) errors.push(`variété ${v.id} : highlights = 1 ou 2 (${v.highlights.length})`);
@@ -122,7 +142,6 @@ export function validateContent(c: Content, opts: ValidateOptions): { errors: st
       const breederSupplier = v.market.breeder?.supplierId;
       if (breederSupplier !== undefined && !supplierIds.has(breederSupplier)) errors.push(`variété ${v.id} : market.breeder.supplierId ${breederSupplier} absent de refs/suppliers.json`);
       for (const s of v.market.suppliers) if (!supplierIds.has(s.id)) errors.push(`variété ${v.id} : fournisseur ${s.id} absent de refs/suppliers.json`);
-      for (const f of v.forms) for (const s of f.suppliers) if (!supplierIds.has(s)) errors.push(`variété ${v.id} : forme « ${f.name} » — fournisseur ${s} absent de refs/suppliers.json`);
       const tier = computeTier(v, crop, opts.refs.suppliers);
       if (tier && tier !== v.market.tier) errors.push(`variété ${v.id} : market.tier « ${v.market.tier} » alors que les fournisseurs donnent « ${tier} »`);
       // Des places de marché ne sont jamais des fournisseurs (§ 0.2) : sans le moindre semencier
@@ -160,6 +179,17 @@ export function validateContent(c: Content, opts: ValidateOptions): { errors: st
         errors.push(`variété ${v.id} : scores.heat « ${heat.score} ${heat.label.fr} » alors que ${shu.range[0]} SHU donne « ${expected.score} ${expected.label} »`);
       }
     } else if (heat && !shu) errors.push(`variété ${v.id} : scores.heat sans chili.scovilleShu`);
+
+    // § 3.1 — le libellé d'une note appartient à la liste fermée de son axe, aux ornements près.
+    for (const [key, s] of Object.entries(v.scores ?? {})) {
+      if (!s) continue;
+      const axis = crop.axes.find((a) => a.key === key);
+      if (!axis) { errors.push(`variété ${v.id} : scores.${key} — axe inconnu de la culture ${crop.id}`); continue; }
+      const closed = axis.labels.map((l) => l.fr);
+      if (!closed.includes(baseLabel(s.label.fr))) {
+        errors.push(`variété ${v.id} : scores.${key} — libellé « ${s.label.fr} » hors de la liste fermée de l'axe (${closed.join(', ')})`);
+      }
+    }
   }
   for (const [family, parents] of families) {
     if (parents.length !== 1) errors.push(`lignée ${family} : ${parents.length} fiche(s) « parent » (il en faut exactement une)`);
