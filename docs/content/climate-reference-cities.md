@@ -2942,11 +2942,20 @@ N années, TMIN n j/an, TMAX m j/an en moyenne (gelées non mesurées ; PRCP inc
 aucune candidate à ≤ 30 km n'est complète en TMIN + TMAX, sur les mêmes candidates dans le même ordre —
 aéroport d'abord à ≤ 15 km, garde-fou d'altitude ± 300 m ; `--synoptic=off` rend l'ancien comportement.
 Schéma : `resolution: 'daily' | 'monthly' | 'synoptic'`, `frostDays`, `rrYear`, `rrWarmHalf`, `dryMonths` et
-`rr` mensuel nullables (synoptique seulement). CSV : mêmes règles (station ≤ 15 km et zone changée ou écart
-> 0,5 °C / 50 GDD) et mêmes colonnes **moins les quatre colonnes de gel** (`jours_de_gel_par_an`,
-`jours_sans_gel_mesures`, `derniere_gelee_moyenne`, `premiere_gelee_moyenne` : jamais touchées) ;
-`gdd_base10_ete_quotidien` = GDD quotidien sur TAVG ; `station_normales` porte « (synoptique : TAVG quotidien,
-N années comptées) », `source` « ; NOAA GHCN-Daily synoptique, station ID ». Rejeu : les entrées `missing` de la
+`rr` mensuel nullables (synoptique seulement). CSV (règle de la revue du 2026-09-22, après le constat du biais ci-dessous) : **une normale synoptique ne
+remplace jamais des valeurs issues de 12 moyennes mensuelles officielles** (`page_12moyennes` renseigné — normales
+d'un service météo national reprises par la page) : la page reste la référence pour `tn_mois_chaud_C`,
+`tx_mois_chaud_C`, `tmoy_mois_chaud_C`, `tmin_moyen_mois_froid_C`, `mois_le_plus_froid`,
+`gdd_base10_ete_12moyennes`, `gdd_annuel`, `mois_tn_sup_12C_12moyennes`, `mois_tn_sup_18C`,
+`zone_capi_groupe_initial`, `cases`, `modificateurs` ; la voie synoptique n'y apporte que
+`gdd_base10_ete_quotidien` (GDD sur TAVG, fiable), `station_normales` « (synoptique : TAVG quotidien, N années
+comptées) », `source` « ; NOAA GHCN-Daily synoptique, station ID », `licence`, et une phrase de remarque
+« synoptique GHCN <station> : Tn janv. X (page Y) … — biais d'échantillonnage, page gardée » ; un libellé ancien
+de zone reste harmonisé vers le placement documenté (ce n'est pas une mesure). Elle remplace en revanche les
+lignes au **modèle à deux points** (`gdd_modele_2points` sans 12 moyennes : des moyennes de jours observés valent
+mieux qu'une interpolation) — aucune parmi les 107 lignes des quatre lots (toutes ont une page à 12 moyennes).
+Les quatre colonnes de gel ne sont jamais touchées. L'aridité et la mousson des villes synoptiques (modificateurs,
+zones 13 et 3/4) se lisent sur les colonnes de pluie du CSV quand PRCP est incomplet (151 villes sur 164). Rejeu : les entrées `missing` de la
 liste sont retirées (`tmp/syn-drop-missing.mjs`) puis `normals:ghcn --country XX` pour chaque pays — les
 villes déjà couvertes gardent leur station, les autres repassent par la voie quotidienne (cache, 0
 téléchargement) puis la voie synoptique.
@@ -3244,11 +3253,13 @@ gardé ».
 
 **Bilan de la voie synoptique : 323 → 487 villes couvertes sur 928** (+164 : lot 3 Asie +76, lot 1 Amériques /
 Océanie +33, lot 4 Afrique +24, lot 2 Europe +31), 0 téléchargement (les candidates étaient en cache), 0 échec ;
-107 lignes du CSV mises à jour (1 271 cellules, jamais une colonne de gel), **12 zones changées** (7 libellés anciens
-ou placements documentés appliqués : Naha, Durban, Rome, Athènes, Bruxelles, La Valette, Prague ; 5 sur mesure :
-Ubon Ratchathani, Khon Kaen, Tabriz, Saint-Denis, Brno), placements gardés et annotés : Bangalore, Dehradun,
-Córdoba, Lima, Arequipa, Alger, Windhoek, Le Cap, Kairouan, Durban, Prague, Reggio de Calabre, Messine, Antalya
-(règle d'égalité). Pluie GHCN complète pour 13 villes synoptiques sur 164. **441 villes sans station** : 224 sans
+107 lignes du CSV touchées — après la revue ci-dessous, seulement `gdd_base10_ete_quotidien`, `station_normales`,
+`source`, `licence` et la remarque : les 12 moyennes officielles des pages gardent la main —, **7 zones changées**,
+toutes des libellés anciens harmonisés vers le placement documenté (Naha, Durban, Rome, Athènes, Bruxelles, La
+Valette, Prague), **0 sur mesure** (Ubon Ratchathani, Khon Kaen, Tabriz, Saint-Denis, Brno : la règle dirait autre
+chose sur la mesure synoptique, la page garde la main — dit dans la remarque). Mesures contraires aux placements
+documentés, annotées : Bangalore, Dehradun, Córdoba, Lima, Arequipa, Alger, Windhoek, Le Cap, Kairouan, Durban,
+Prague, Reggio de Calabre, Messine, Antalya. Pluie GHCN complète pour 13 villes synoptiques sur 164. **441 villes sans station** : 224 sans
 candidate à l'inventaire, 217 à candidates trop clairsemées dont **33 à 18-19 années comptées** (liste dans
 `chantier5-synoptic-report.md`) ; par pays : Inde 24, Brésil 23, Italie 22, Mexique 14, Turquie 11, Chine 10,
 Pakistan 10, Nouvelle-Zélande 10, Nigeria 8, Pologne 8, Corée 7, Indonésie 7… Ces 441 villes relèvent d'ERA5-Land
@@ -3287,3 +3298,24 @@ Pakistan 10, Nouvelle-Zélande 10, Nigeria 8, Pologne 8, Corée 7, Indonésie 7�
 | Dnipro | UA | DNIPROPETROVSK (UPM00034504, 143 m, 16 km, 24 a) | 287 / 322 | **1568** | 1472 | E2 × H2 | 16.9 (juil.) | -6.8 | CSV | 1480 / 17.1 / -6.1 | Continental à été chaud et court (hors rayon) |
 | Kharkiv | UA | KHARKIV (UPM00034300, 155 m, 9 km, 20 a) | 324 / 332 | **1372** | 1282 | E2 × H2 | 16.3 (juil.) | -6.9 | CSV | 1358 / 16.6 / -6.8 | Continental à été chaud et court |
 | Lviv | UA | LVIV (UPM00033393, 323 m, 6 km, 26 a) | 298 / 313 | **1069** | 985 | E3 × H2 | 13.6 (juil.) | -6 | CSV | 984 / 13.7 / -5.7 | Nordique et continental frais |
+
+#### Revue — les 12 moyennes officielles gardent la main (2026-09-22)
+
+Le biais des TMIN/TMAX partiels (limite 1 ci-dessus : Tn de janvier 0,3 à 1,9 °C sous les normales JMA) rendait
+les valeurs synoptiques moins bonnes que les normales officielles qu'elles remplaçaient. Décision du contrôleur :
+la règle CSV écrite plus haut. Application (`tmp/syn-restore.mts`, avant = état `fbc47ed`, contrôle colonne par
+colonne : seules les 12 colonnes de valeurs et de zone reviennent à l'octet près à l'état d'avant, les 4 colonnes
+gardées ne bougent pas, la remarque est réécrite) : **107 lignes restaurées, 836 cellules** — les 23 lignes
+japonaises, les 5 coréennes, les 9 indiennes, les 3 thaïlandaises, les 3 indonésiennes, Riyad, Doha, Chiraz,
+Tabriz, Korla, Cebu, Baguio, Haiphong, Bandar Seri Begawan ; Buenos Aires, Córdoba, Bariloche, Salta, Mar del Plata,
+San Juan, Santiago, Concepción, Puerto Montt, La Serena, Lima, Cusco, Arequipa, Iquitos, La Paz, Salto,
+Saint-Domingue, Montego Bay, Cayenne, Christchurch, Nouméa, Papeete ; Durban, Gqeberha, Bloemfontein, Kimberley,
+Alger, Oran, Constantine, Marrakech, Tanger, Oujda, Tunis, Kairouan, Toamasina, Saint-Denis, Windhoek ; Rome,
+Reggio de Calabre, Funchal, Bruxelles, Poznań, Prague, Brno, Athènes, Héraklion, Aalborg, Kharkiv, Antalya,
+Çanakkale, Bursa, Gaziantep, Diyarbakır, Van, La Valette. **Cinq zones reviennent** à celle de la page : Ubon
+Ratchathani et Khon Kaen 12 → 11, Saint-Denis 12 → 11, Tabriz 13 → 10 (retiré de la zone 13 de
+`climate-zones.md`), Brno 5 → 4 ; les sept libellés anciens restent harmonisés. Le JSON
+`climate-normals-ghcn.json` garde les 164 normales synoptiques telles quelles, avec dans `note` l'écart à la page
+(« écart à la page (12 moyennes officielles) : Tn mois froid +0,7, Tn mois chaud +1,0, GDD +132 — biais
+d'échantillonnage possible, la page garde la main dans le CSV » pour Tokyo). `cities.json` régénéré (les 107
+villes reprennent les valeurs des pages, `gddDaily` synoptique conservé).
