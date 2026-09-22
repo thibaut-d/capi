@@ -276,7 +276,7 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    listé ».
 7. [ ] **Refaire les meilleures ventes en février-mars** (pic de saison) et comparer avec
    septembre ; noter les entrées et sorties.
-8. [ ] **Les 239 fiches au vieux format** — audit du 2026-09-22 (`tmp/orphans-audit.py`) : ce sont
+8. [ ] **Les 239 fiches au vieux format** — audit du 2026-09-22 (`scripts/audit-variety-folders.py`) : ce sont
    les dossiers nés des campagnes d'axes (piments doux 85, réputation gustative 79, fenêtre sans
    LED 59, gel 15, increvables 5), écrits avant le relevé des catalogues ; ils n'ont ni en-tête
    « lignée relevée », ni « Ce qu'on sait ». **Ce n'est pas un trou de couverture : 200 d'entre eux
