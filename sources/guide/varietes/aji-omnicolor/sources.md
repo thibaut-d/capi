@@ -12,3 +12,15 @@
 
 Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
 - [Eure Tops und Flops der Chili-Saison 2025](https://chiliforum.hot-pain.de/threads/eure-tops-und-flops-der-chili-saison-2025.44995/) — Hot-Pain.de (inspiration seule) : KölnKräuter (top) « diese genial fruchtig-saftigen Naschchilis … optisch ist es auch ein Traum ».
+
+## Fusionné depuis `aj-iacute-omnicolor` (2026-09-22)
+Ce que disait la fiche `aj-iacute-omnicolor` : **Faux identifiant** (entité HTML « Aj&iacute; Omnicolor ») : c'est l'**Ají Omnicolor**, *C. baccatum* nain multicolore (jaune pâle → jaune → orange → rouge → violet), ~50 000 SHU chez Victoriana. **À fusionner dans `aji-omnicolor`.**
+- [Chilli Pepper Seed Ají Omnicolor](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Aj-Omnicolor/) — Victoriana Nursery Gardens (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 1963–2024 Victoriana)**
+  · Pages : « Identité »
+  · Ce qu'on y prend : « Dwarf variety. Produces high yields of peppers in a multitude of colours » ; « Approximately 50,000 SHUs » ; jaune pâle → jaune → orange → rouge → violet — même lignée que `aji-omnicolor`.
+Fiches produit reportées :
+- [Aj&iacute; Omnicolor Chilli Pepper Seed](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Aj-Omnicolor/) — Victoriana Nursery Gardens, Royaume-Uni, fiche semence
+  · Droits : **inspiration seule** (© Victoriana Nursery Gardens)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix £3.25 · espèce annoncée *C. baccatum* · « 50,000 SHU » (lu par script le 2026-09-20).

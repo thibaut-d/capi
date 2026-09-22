@@ -11,11 +11,22 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
   · Pages : « Identité », « Le fruit »
   · Ce qu'on y prend : « En variant af Alma paprika, frugterne er på størrelse med kirsebær, og de har en behagelig styrke og lækker smag. Smuk rød farve ».
 
+## Fusionné depuis `alma-picante-pg8` (2026-09-22)
+Ce que disait la fiche `alma-picante-pg8` : **Alma Picante PG8** = `alma-picante` en sachet professionnel de 1 g (gamme « Peber og Chili - Agrosel », semencier roumain) : variante piquante de l'Alma paprika, fruits de la taille d'une cerise. **À fusionner dans `alma-picante`.**
+- [Alma Picante - C. annuum - PG8](https://www.barney.dk/products/alma-picante-c-annuum) — Bjarne's frø og planter (Danemark), fiche semence (niveau D, sachet Agrosel 1 g)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité »
+  · Ce qu'on y prend : « En variant af Alma paprika, frugterne er på størrelse med kirsebær » ; « 1 gram frø » ; catégorie « Peber og Chili - Agrosel » — même produit que `alma-picante`.
+
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Alma Picante - C. annuum](https://www.barney.dk/products/alma-picante-c-annuum-2) — Bjarne's frø og planter, Danemark, fiche semence
   · Droits : **inspiration seule** (© Bjarne's frø og planter)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 20.00 · espèce annoncée *C. annuum* (lu par script le 2026-09-20).
+- [Alma Picante - C. annuum - PG8](https://www.barney.dk/products/alma-picante-c-annuum) — Bjarne's frø og planter, Danemark, fiche semence
+  · Droits : **inspiration seule** (© Bjarne's frø og planter)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 28.95 · espèce annoncée *C. annuum* (lu par script le 2026-09-20).
 
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.

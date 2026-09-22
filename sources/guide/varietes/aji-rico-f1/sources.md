@@ -17,3 +17,15 @@ SHU mesuré ; parentage ; photo libre.
 
 ## Axes précocité et goût (2026-09-19)
 - [Pepper Aji Rico F1](https://all-americaselections.org/product/pepper-aji-rico/) — All-America Selections, anglais, fiche de lauréat (inspiration seule) : 50-55 j vert / 70-75 j rouge depuis la plantation ; 75-90 cm ; « The first of its kind: a hybrid hot pepper from the Capsicum baccatum species that matures early for short-season production » ; juges « Crispy and thin-walled with a warm level of heat ».
+
+## Fusionné depuis `aji-rico-bulk-min-500` (2026-09-22)
+Ce que disait la fiche `aji-rico-bulk-min-500` : **Faux identifiant** : sachet vrac (≥ 500 graines) de l'**Aji Rico F1** (hybride AAS 2017, Seeds by Design). **À fusionner dans `aji-rico-f1`.**
+- [Aji Rico (Bulk Seeds, min. 500 seeds)](https://fataliiseeds.net/product/aji-rico-bulk-seeds-min-500-seeds/) — Fatalii Seeds (Jukka Kilpinen, Finlande), fiche de conditionnement vrac (niveau D)
+  · Droits : **inspiration seule (© Fatalii Seeds)**
+  · Pages : « Identité »
+  · Ce qu'on y prend : même variété que `aji-rico-f1`, vendue par 500 graines et plus.
+Fiches produit reportées :
+- [Aji Rico – Bulk Seeds (Min. 500 seeds)](https://fataliiseeds.net/product/aji-rico-bulk-seeds-min-500-seeds/) — Fatalii Seeds, Finlande, fiche semence
+  · Droits : **inspiration seule** (© Fatalii Seeds)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 89.00 EUR · espèce annoncée *C. baccatum* (lu par script le 2026-09-20).

@@ -32,3 +32,15 @@ Observations entrées dans les axes goût, productivité, facilité, précocité
 
 ## Axe précocité (2026-09-20)
 - [Jalapeño & Other Hot Peppers](https://aggie-horticulture.tamu.edu/vegetable/wp-content/uploads/sites/10/2011/10/pepper-jalapeno.pdf) — Dr. Joe Masabni, Texas A&M AgriLife Extension, anglais, guide de production (inspiration seule ; fichier `tamu-masabni-jalapeno-hot-peppers.pdf`, hors git) : « Harvest, days after planting : Direct seeded 110-120 days ; Transplants 75-85 days. Yields maximized by delaying harvest until 5-10% of fruit are red » ; 30 000 plants/acre ; SHU indicatifs (jalapeño 3 500-4 500, serrano 7 000-25 000, cayenne 35 000, tabasco 30 000-50 000, habanero 200 000-300 000).
+
+## Fusionné depuis `jalape-ntilde-o` (2026-09-22)
+Ce que disait la fiche `jalape-ntilde-o` : **Faux identifiant** (entité HTML « Jalape&ntilde;o » non décodée) = **jalapeño** classique : *C. annuum* (Longum Group), 2 500–10 000 SHU, précoce, fiable (Victoriana). **À fusionner dans `jalapeno`.**
+- [Chilli Pepper Seed Jalapeño](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Jalapeo/) — Victoriana Nursery Gardens (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 1963–2024 Victoriana)**
+  · Pages : « Identité », « Force »
+  · Ce qu'on y prend : « Capsicum annuum var annuum (Longum Group) 'Jalapeño' » ; « Early cropping, good flavour, reliable » ; « Approximately 2,500 - 10,000 SHUs » — même lignée que `jalapeno`.
+Fiches produit reportées :
+- [Jalape&ntilde;o Chilli Pepper Seed](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Jalapeo/) — Victoriana Nursery Gardens, Royaume-Uni, fiche semence
+  · Droits : **inspiration seule** (© Victoriana Nursery Gardens)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix £3.25 · espèce annoncée *C. annuum* · « 2,500 - 10,000 SHU » · hybride F1 (lu par script le 2026-09-20).

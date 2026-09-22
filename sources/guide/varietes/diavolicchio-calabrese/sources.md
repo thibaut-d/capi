@@ -22,3 +22,15 @@ vérifier avec une source italienne primaire. *Capsicum annuum*, 25 000-40 000 S
 ## Images
 - Pas de photo libre identifiée sous ce nom sur Commons (2026-09-19) — chercher « peperoncino
   calabrese » ou faire produire par Codex.
+
+## Fusionné depuis `diavolicchio-di-diamante` (2026-09-22)
+Ce que disait la fiche `diavolicchio-di-diamante` : **Diavolicchio di Diamante** = **diavolicchio calabrais**, nommé d'après Diamante (ville du festival annuel du peperoncino, Calabre) : *C. annuum* aux fruits fins de 7–8 cm vert foncé → rouge brillant, 40 000–100 000 SHU selon Red Dragon. **À fusionner dans `diavolicchio-calabrese`** (déjà sourcé).
+- [Diavolicchio Di Diamante Chilli Seeds](https://www.reddragonseeds.co.uk/shop/diavolicchio-di-diamante-chilli-seeds/) — Red Dragon Seeds (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Red Dragon Seeds)**
+  · Pages : « Identité », « Histoire », « Le fruit », « Force »
+  · Ce qu'on y prend : « one of the best-known traditional chilli peppers from Calabria » ; « Its name originates from the beautiful coastal town of Diamante, home to the famous annual Peperoncino Festival. Before the festival (…) simply known as Diavolicchio » ; 7–8 cm ; « 40,000–100,000 SHU » — même lignée que `diavolicchio-calabrese`.
+Fiches produit reportées :
+- [Diavolicchio Di Diamante Chilli Seeds](https://www.reddragonseeds.co.uk/shop/diavolicchio-di-diamante-chilli-seeds/) — Red Dragon Seeds, Royaume-Uni, fiche semence
+  · Droits : **inspiration seule** (© Red Dragon Seeds)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 3.99 GBP (lu par script le 2026-09-20).

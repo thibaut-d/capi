@@ -48,3 +48,15 @@ Règles : jamais « produit en hiver » à partir d'une recommandation de vendeu
 
 **Non noté** (grade E) : aucune source indépendante lue ne décrit le goût — la fiche RHS et l'AGM ne jugent pas la saveur, Real Seeds (vendeur) dit « extremely hot, good in pots » sans parler du goût. À chercher : un cultivateur qui l'a goûté.
 - [Prairie Fire (Capsicum annuum)](https://chiliforum.hot-pain.de/threads/prairie-fire-capsicum-annuum.1957/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Schnobster « Allerdings schmecken sie auch nicht übel. Sind aber verdammt scharf. » — « pas mauvais » : polarité neutre, toujours non noté.
+
+## Fusionné depuis `praire-fire` (2026-09-22)
+Ce que disait la fiche `praire-fire` : **Faux identifiant** (graphie « Praire Fire ») = **Prairie Fire** (`prairie-fire`) : *C. annuum* ornemental à centaines de fruits en goutte dressés vert/jaune → orange → rouge, 70 000 SHU annoncés, force 8 (Bjarne's). **À fusionner dans `prairie-fire`.**
+- [Praire Fire - Chili](https://www.barney.dk/products/praire-fire-chili) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Le fruit », « Force »
+  · Ce qu'on y prend : « yderst dekorativ chilliplante hvor frugterne som er dråbeformede og vender opad modner fra grøn/gul - orange til rød, med hundredevis af frugter » ; « 70.000 SHU » — même lignée que `prairie-fire`.
+Fiches produit reportées :
+- [Praire Fire - Chili](https://www.barney.dk/products/praire-fire-chili) — Bjarne's frø og planter, Danemark, fiche semence
+  · Droits : **inspiration seule** (© Bjarne's frø og planter)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 20.00 · « 8. 70.000 SHU » (lu par script le 2026-09-20).

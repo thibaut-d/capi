@@ -1,6 +1,6 @@
 # Sources — comstock
 
-**Comstock** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes). Formes vendues : purple.
+**Comstock** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs). Formes vendues : purple.
 Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Comstock Purple**, création de l'Américain **Matthew Arthur** (d'après Sow Diverse) : *C. annuum* (Peperhof dit chinense — contradiction) aux fruits dressés de ~6 cm en « petites flammes » vert-violet → rouge et violet ondoyants, paroi fine, 30 000–50 000 SHU ; salsa, poudre. **`comstock-purple-irish-grown` est le même** — à fusionner.
@@ -14,6 +14,9 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
   · Droits : **inspiration seule (© Peperhof)**
   · Pages : « Force »
   · Ce qu'on y prend : « Scoville (SHU) 30.000 – 50.000 » ; « Paars, Rood » ; « Capsicum Chinense » (contradiction d'espèce).
+
+## Fusionné depuis `comstock-purple-irish-grown` (2026-09-22)
+Ce que disait la fiche `comstock-purple-irish-grown` : **Faux identifiant** (« Irish grown » = mention de production Sow Diverse) = **Comstock Purple** de Matthew Arthur. **À fusionner dans `comstock`.**
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Comstock Purple](https://peperhof.be/product/zaden-comstock-purple/) — Peperhof, Belgique, fiche semence

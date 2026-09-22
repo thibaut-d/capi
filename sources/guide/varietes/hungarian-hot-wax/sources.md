@@ -66,3 +66,19 @@ taille améliore la production », goût simple 3/5 — s'ajoutent à ceux de la
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [PepperScale — hungarian-wax-pepper](https://www.pepperscale.com/hungarian-wax-pepper/) — PepperScale, anglais, fiche variété (inspiration seule) : « The dominant notes are a bright tang and a crisp, fresh vegetal snap, rounded out by a light sweetness and just a whisper of bitterness » ; 5 000-10 000 SHU.
 - [Hungarian wax pepper](https://en.wikipedia.org/wiki/Hungarian_wax_pepper) — Wikipédia, anglais (CC BY-SA 4.0) : « many home gardeners pickle these whole or sliced in rings ».
+
+## Fusionné depuis `hot-banana` (2026-09-22)
+Ce que disait la fiche `hot-banana` : **Hot Banana = Hungarian Hot Wax** (ChiliLovers : « som även kallas Hungarian Hot Wax ») : *C. annuum* doux à moyen, gros fruits de 15–20 cm jaune → orange. **À fusionner dans `hungarian-hot-wax`** (déjà sourcé, Wikipédia CC BY-SA au lot 16).
+- [Hot banana](https://chililovers.nu/produkt/hot-banana-2-2/) — ChiliLovers.nu (Suède), fiche semence (niveau D)
+  · Droits : **inspiration seule (© ChiliLovers.nu)**
+  · Pages : « Identité », « Le fruit »
+  · Ce qu'on y prend : « Som även kallas Hungarian Hot Wax är en ganska mild chilisort, massor med söt god smak och jättestora frukter ca 15-20cm långa och vackert oranga » — même lignée que `hungarian-hot-wax`.
+Fiches produit reportées :
+- [Hot Banana](https://chililovers.nu/produkt/hot-banana/) — ChiliLovers.nu (Heat & Smoke AB), Suède, fiche semence
+  · Droits : **inspiration seule** (© ChiliLovers.nu (Heat & Smoke AB))
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 42.00 SEK · espèce annoncée *C. annuum* · « 5 000 – 10 000 SHU » (lu par script le 2026-09-20).
+- [Hot Banana](https://chililovers.nu/produkt/hot-banana-2-2/) — ChiliLovers.nu (Heat & Smoke AB), Suède, fiche semence
+  · Droits : **inspiration seule** (© ChiliLovers.nu (Heat & Smoke AB))
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 42.00 SEK · espèce annoncée *C. annuum* (lu par script le 2026-09-20).

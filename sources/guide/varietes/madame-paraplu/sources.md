@@ -1,6 +1,6 @@
 # Sources — madame-paraplu
 
-**Madame Paraplu** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Madame Paraplu** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Madame Paraplü**, mini-poivron snack ornemental issu d'une coopération **Culinaris × Philipp Lammer** (sud-est de l'Autriche) pour la culture en balcon : feuillage marbré, petits fruits coniques striés vert-blanc → jaune → orange → rouge-brun rayé, sucrés-croquants (CoqHot, Bjarne's). **`madame-paraplu-snackpeber` = même variété** — à fusionner.
@@ -14,6 +14,9 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
   · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
   · Pages : « Le fruit »
   · Ce qu'on y prend : « små, runde til ovale frugter (…) stribede i gul, grøn og orange og modner senere til dybrøde nuancer med brune striber » ; « sprød og sød ».
+
+## Fusionné depuis `madame-paraplu-snackpeber` (2026-09-22)
+Ce que disait la fiche `madame-paraplu-snackpeber` : **Faux identifiant** (« Snackpeber » = poivron snack, titre Bjarne's) = **Madame Paraplü** (Culinaris × Philipp Lammer, Autriche) : mini-poivron striés jaune-vert-orange → rouge profond à stries brunes, croquant-sucré, décoratif. **À fusionner dans `madame-paraplu`.**
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Madame Paraplü](https://www.coqhot.com/shop/madame-paraplu/) — CoqHot, France, fiche semence

@@ -17,3 +17,15 @@ Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/cont
   · Droits : **inspiration seule** (© CoqHot)
   · Pages : « Lignée »
   · Ce qu'on y prend : mutation rayée de Peppapeach découverte en 2021 par Matt Layton (pays de Galles) ; *C. baccatum*, 1 000–1 500 SHU, fruits 5–7 cm pêche striés de rouge, 60–90 cm, robuste et prolifique.
+
+## Fusionné depuis `peppaw-peach-chilliseeds` (2026-09-22)
+Ce que disait la fiche `peppaw-peach-chilliseeds` : **Peppaw Peach** (titre Pepperworld) : très probablement **Peppapeach** (`peppapeach`, Chris Fowler, *C. baccatum* pêche) sous une graphie fautive — page refusée (Cloudflare), rien lu. **À fusionner dans `peppapeach`** (sous réserve du titre).
+- [Peppaw Peach chilliseeds — Pepperworld](https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/peppaw-peach-chilliseeds/) — Pepperworld Hot Shop (Allemagne), fiche semence (niveau D) — **page refusée (403 Cloudflare), non ouverte**
+  · Droits : **inspiration seule**
+  · Pages : « Identité »
+  · Ce qu'on y prend : titre seul.
+Fiches produit reportées :
+- [Peppaw Peach Chilliseeds](https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/peppaw-peach-chilliseeds/) — Pepperworld Hot Shop, Allemagne, fiche semence (page de liste archivée, Wayback 2025-10)
+  · Droits : **inspiration seule** (© Pepperworld Hot Shop)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : nom et disponibilité seulement (lu par script le 2026-09-20).

@@ -70,3 +70,15 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
 - [2018: Welche Sorten waren top und welche ein Flop?](https://chili-pepper.de/threads/2018-welche-sorten-waren-top-und-welche-ein-flop.783/) — Chili-Pepper.de (inspiration seule) : Lemon Dropper (top) « Guter Ertrag und aromatische Beeren » ; Lauser « Absoluter Gewinner », ≈ 1000 baies.
 - [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : Kali F. Storch (flop) « Ziemlich dünner Geschmack » — un avis négatif de plus sur le goût.
+
+## Fusionné depuis `aj-iacute-limon` (2026-09-22)
+Ce que disait la fiche `aj-iacute-limon` : **Faux identifiant** (entité HTML « Aj&iacute; Limón » mal décodée) : c'est l'**Ají Limón** = Lemon Drop, *C. baccatum* péruvien jaune citron, 40 000–60 000 SHU chez Victoriana. **À fusionner dans `lemon-drop-aji-limon`.**
+- [Chilli Pepper Seed Ají Limon](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Aj-Limon/) — Victoriana Nursery Gardens (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 1963–2024 Victoriana)**
+  · Pages : « Identité »
+  · Ce qu'on y prend : « lemon yellow peppers on a bushy plant. Clean and sharp-tasting with almost a lemon twist » ; « Approximately 40,000-60,000 SHUs » ; vert pâle → violet-noir → jaune citron — même lignée que `lemon-drop-aji-limon`.
+Fiches produit reportées :
+- [Aj&iacute; Limon Chilli Pepper Seeds](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Aj-Limon/) — Victoriana Nursery Gardens, Royaume-Uni, fiche semence
+  · Droits : **inspiration seule** (© Victoriana Nursery Gardens)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix £3.25 · espèce annoncée *C. baccatum* · « 40,000-60,000 SHU » (lu par script le 2026-09-20).

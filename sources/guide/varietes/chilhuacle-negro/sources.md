@@ -20,3 +20,15 @@ Ce qu'on retient : Le piment rare de la Cañada d'Oaxaca, ≈ 1 850 SHU, notes d
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Chilhuacle](https://en.wikipedia.org/wiki/Chilhuacle) — Wikipédia, anglais (CC BY-SA 4.0) : « The most famous use for the chilhuacle is in mole negro » ; ~3 000 SHU ; formes negro, rojo, amarillo.
 - [Chilhuacle](https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/chilhuacle/) — Slow Food Foundation (Ark of Taste), anglais ; réutilisable sans modification, non commercial, citer la source : séché au soleil sur les pentes rocheuses « which contributes to their unique flavor characteristics » ; menacé par les viroses et les coûts.
+
+## Fusionné depuis `chilipeber-chiluacle` (2026-09-22)
+Ce que disait la fiche `chilipeber-chiluacle` : **Faux identifiant** (« Chilipeber, Chiluacle Negro » = titre de sachet Bjarne's) : c'est le **chilhuacle negro** d'Oaxaca (Wikipédia : *C. annuum* de la Cañada, ~3 000 SHU, mole negro, l'un des piments les plus rares et chers du Mexique). **À fusionner dans `chilhuacle-negro`** (déjà sourcé).
+- [Chilipeber, Chiluacle Negro](https://www.barney.dk/products/chilipeber-chiluacle-negro) — Bjarne's frø og planter (Danemark), fiche semence générique (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité »
+  · Ce qu'on y prend : « tørret anvendes i meget i det mexicanske køkken » ; pot ou serre — même lignée que `chilhuacle-negro`.
+Fiches produit reportées :
+- [Chilipeber, Chiluacle Negro](https://www.barney.dk/products/chilipeber-chiluacle-negro) — Bjarne's frø og planter, Danemark, fiche semence
+  · Droits : **inspiration seule** (© Bjarne's frø og planter)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 34.95 · forme « negro » (lu par script le 2026-09-20).

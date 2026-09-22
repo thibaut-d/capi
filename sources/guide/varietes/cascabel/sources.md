@@ -19,3 +19,15 @@ Ce qu'on retient : Cascabel : petit piment rond mirasol séché qui « sonne » 
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Cascabel chili](https://en.wikipedia.org/wiki/Cascabel_chili) — Wikipédia, anglais (CC BY-SA 4.0) : « Toasted and ground, the cascabel has a nutty, smoky and slightly woody flavour » ; 1 500-2 500 SHU.
+
+## Fusionné depuis `cascabelle` (2026-09-22)
+Ce que disait la fiche `cascabelle` : **Cascabelle** (Pepperworld) = graphie de **Cascabel**, piment-grelot mexicain. Page refusée (Cloudflare). **À fusionner dans `cascabel`** (fiche déjà sourcée).
+- [Cascabelle chilli seeds — Pepperworld](https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/cascabelle-chilli-seeds/) — Pepperworld Hot Shop (Allemagne), fiche semence (niveau D) — **page refusée (403 Cloudflare), non ouverte**
+  · Droits : **inspiration seule**
+  · Pages : « Identité »
+  · Ce qu'on y prend : titre seul — même lignée que `cascabel`.
+Fiches produit reportées :
+- [Cascabelle](https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/cascabelle-chilli-seeds/) — Pepperworld Hot Shop, Allemagne, fiche semence (page de liste archivée, Wayback 2025-10)
+  · Droits : **inspiration seule** (© Pepperworld Hot Shop)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : nom et disponibilité seulement (lu par script le 2026-09-20).

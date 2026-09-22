@@ -55,3 +55,15 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 
 Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
 - [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : Alphabet (découverte) « Sehr viele Beeren und toller Geschmack ».
+
+## Fusionné depuis `jamaican-scotch` (2026-09-22)
+Ce que disait la fiche `jamaican-scotch` : **Jamaican Scotch Yellow** (gamme Voglia Picante) = Scotch bonnet jaune caraïbe : *C. chinense*, fruits de 5 × 3 cm vert → jaune, épicés-fruités, ~150 000 SHU (Bjarne's). **À fusionner dans `scotch-bonnet`** (forme yellow ; déjà sourcé).
+- [Jamaican Scotch Yellow - C.chinense](https://www.barney.dk/products/jamaican-scotch-yellow-c-chinense) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « stammer fra Caribbean. Frugterne modner fra grøn til gul » ; « 5 cm lange og 3 cm brede » ; « 150.000 SHU » ; Voglia Picante — forme jaune de `scotch-bonnet`.
+Fiches produit reportées :
+- [Jamaican Scotch Yellow - C.chinense](https://www.barney.dk/products/jamaican-scotch-yellow-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
+  · Droits : **inspiration seule** (© Bjarne's frø og planter)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 34.95 · espèce annoncée *C. chinense* · « 150.000 SHU » · forme « yellow » (lu par script le 2026-09-20).

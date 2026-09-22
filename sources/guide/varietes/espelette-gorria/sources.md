@@ -60,3 +60,19 @@ Ce qu'on retient : AOP basque : 1 000-5 000 SHU (CoqHot 1 000-5 000, Tummelsta �
 
 Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
 - [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : timmey (flop) « Gorria — schmeckt mir persönlich nicht so sehr » — premier avis négatif.
+
+## Fusionné depuis `chilipeber-espelette` (2026-09-22)
+Ce que disait la fiche `chilipeber-espelette` : **Faux identifiant** (« Chilipeber, Piment d'Espelette » = titre de sachet) : c'est le **piment d'Espelette** (AOC 2000, AOP 2002 ; *C. annuum* basque Gorria, ~4 000 SHU — Wikipédia). **À fusionner dans `espelette-gorria`** (déjà sourcé).
+- [Espelette pepper](https://en.wikipedia.org/wiki/Piment_d%27Espelette) — Wikipédia (en), article encyclopédique (niveau E)
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : « Identité »
+  · Ce qu'on y prend : « variety of Capsicum annuum that is cultivated in the French commune of Espelette » ; « On 1 June 2000, it was classified as an AOC product and was confirmed as a PDO (…) on 22 August 2002 » ; 4 000 SHU.
+- [Chilipeber, Piment d'Espelette](https://www.barney.dk/products/chilipeber-piment-despelette) — Bjarne's frø og planter (Danemark), fiche semence générique (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité »
+  · Ce qu'on y prend : « Glimrende sort til frilandsdyrkning » ; poudre, frais, séché — même lignée que `espelette-gorria`.
+Fiches produit reportées :
+- [Chilipeber, Piment d'Espelette](https://www.barney.dk/products/chilipeber-piment-despelette) — Bjarne's frø og planter, Danemark, fiche semence
+  · Droits : **inspiration seule** (© Bjarne's frø og planter)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 34.95 (lu par script le 2026-09-20).

@@ -11,6 +11,13 @@ Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 1 500 00
   · Pages : « Identité », « Le fruit », « Force »
   · Ce qu'on y prend : *C. chinense* ; 7 Pot Primo × Trinidad Scorpion Butch T ; USA ; ~1 500 000–2 200 000 SHU ; « Knottriga, skruvade » avec « tagg » ; vert → rouge ; ≤ 120 cm ; « gener från två världsmästare i styrka ».
 
+## Fusionné depuis `primo-butch` (2026-09-22)
+Ce que disait la fiche `primo-butch` : **Primo × Butch T Yellow** = forme **jaune** de `primo-butch-t` (7 Pot Primo × Trinidad Scorpion Butch T, croisement américain) : *C. chinense* de 80–100 cm, fruits très ridés pointus de 5–6 cm vert clair → jaune vif, fruité-citronné-floral, 1 000 000–1 500 000 SHU annoncés (Chilibaron). **À fusionner dans `primo-butch-t`** (variante jaune).
+- [Primo x Butch T Yellow Chilisamen](https://chilibaron.ch/produkt/primo-x-butch-yellow-chilisamen/) — Chilibaron (Suisse), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Chilibaron)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « leuchtend gelbe Variante der berühmten Superhot-Kreuzung 7 Pot Primo x Trinidad Scorpion Butch T » ; « 5–6 cm lang, stark runzelig » ; « ca. 1'000'000–1'500'000 Scoville » ; « Herkunft: Zuchtkreuzung (USA) » — forme jaune de `primo-butch-t`.
+
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Primo x Butch T Chilisamen](https://chilibaron.ch/produkt/primo-x-butch-t-chilisamen-2/) — Chilibaron, Suisse, fiche semence
   · Droits : **inspiration seule** (© Chilibaron)
@@ -20,6 +27,10 @@ Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 1 500 00
   · Droits : **inspiration seule** (© ChiliLovers.nu (Heat & Smoke AB))
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 44.00 SEK · espèce annoncée *C. chinense* · « 1 500 000 – 2 200 000 SHU » (lu par script le 2026-09-20).
+- [Primo x Butch Yellow Chilisamen](https://chilibaron.ch/produkt/primo-x-butch-yellow-chilisamen/) — Chilibaron, Suisse, fiche semence
+  · Droits : **inspiration seule** (© Chilibaron)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 4.90 CHF · espèce annoncée *C. chinense* · forme « yellow » (lu par script le 2026-09-20).
 
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.

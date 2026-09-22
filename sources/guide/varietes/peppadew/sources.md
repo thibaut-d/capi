@@ -27,3 +27,15 @@ Ce qu'on retient : Le petit piment rond sud-africain des pickles Peppadew (marqu
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [PepperScale — peppadew](https://www.pepperscale.com/peppadew/) — PepperScale, anglais, fiche variété (inspiration seule) : « A little bit sweet, a little bit spicy, and quite a bit of pickled tang » ; 1 100-1 200 SHU ; marque, graines non diffusées.
 - [Peppadew](https://en.wikipedia.org/wiki/Peppadew) — Wikipédia, anglais (CC BY-SA 4.0) : « sweet and spicy pickled pepper … plant breeders' rights were applied for and obtained ».
+
+## Fusionné depuis `malawi-piquante` (2026-09-22)
+Ce que disait la fiche `malawi-piquante` : **Malawi Piquanté = Peppadew®** (URL Bjarne's « malawi-peppadew ») : petit piment rond « tomate-cerise » sucré-fruité légèrement piquant, vert → rouge-orange, croquant-juteux ; Peppadew est la marque déposée (Peppadew International, Johannesburg, 1995) d'une conserve du **Juanita pepper** (Wikipédia). Bjarne's le classe *C. baccatum* (contradiction : le piquanté est un annuum/chinense selon les sources). **À fusionner dans `peppadew`**.
+- [Malawi Piquante (Peppadew) — Bjarne's](https://www.barney.dk/products/malawi-peppadew-capsicum-baccatum) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Le fruit », « Goût »
+  · Ce qu'on y prend : « små, runde frugter, der ligner små kirsebærtomater » ; « sødme og mild varme » ; « modner fra grøn til en intens, rødlig-orange » ; « Capsicum baccatum » (douteux) — même lignée que `peppadew`.
+Fiches produit reportées :
+- [Malawi Piquante - Capsicum Baccatum](https://www.barney.dk/products/malawi-peppadew-capsicum-baccatum) — Bjarne's frø og planter, Danemark, fiche semence
+  · Droits : **inspiration seule** (© Bjarne's frø og planter)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 20.00 · espèce annoncée *C. baccatum* (lu par script le 2026-09-20).

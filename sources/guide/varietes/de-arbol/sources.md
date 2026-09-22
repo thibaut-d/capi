@@ -11,6 +11,9 @@ Espèce annoncée : *C. annuum* (3) — à confirmer. SHU annoncés : 15,000-30,
   · Pages : « Identité », « Le fruit », « Cuisine »
   · Ce qu'on y prend : Mexique ; *C. annuum* ; 5–7,5 cm × 0,65–1 cm ; 15 000–30 000 SHU ; vert → rouge vif ; « sharp, searing heat with a grassy, faintly smoky flavour » ; séché il reste rouge (couronnes décoratives) ; toasté et moulu en salsas, huiles, poudre ; proche du cayenne et du pequín.
 
+## Fusionné depuis `cola-de-rata` (2026-09-22)
+Ce que disait la fiche `cola-de-rata` : « Queue de rat » : autre nom du **chile de árbol** mexicain (*C. annuum*, Jalisco), aussi « pico de pájaro » — fruits fins de 5–7,5 cm × 0,6–1 cm vert → rouge vif, 15 000–30 000 SHU, goût herbacé un peu fumé, séchés et toastés pour les salsas, l'huile et les poudres ; gardent leur couleur séchés. **À fusionner dans `de-arbol`** (même lignée).
+
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Chile De Arbol](https://chililovers.nu/produkt/chile-de-arbol-2/) — ChiliLovers.nu (Heat & Smoke AB), Suède, fiche semence
   · Droits : **inspiration seule** (© ChiliLovers.nu (Heat & Smoke AB))
@@ -36,6 +39,18 @@ Espèce annoncée : *C. annuum* (3) — à confirmer. SHU annoncés : 15,000-30,
   · Droits : **inspiration seule** (© Tummelsta Chili)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · « 15,000-30,000 Scoville » · type traditionnel / heirloom (lu par script le 2026-09-20).
+- [Cola de Rata](https://xn--svenskafrn-mcb.se/produkt/cola-de-rata/) — Svenskafrön.se, Suède, fiche semence
+  · Droits : **inspiration seule** (© Svenskafrön.se)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 59.00 SEK (lu par script le 2026-09-20).
+- [Cola de Rata](https://tummelstachili.com/capsicum-annuum/cola-de-rata-2/) — Tummelsta Chili, Suède, fiche semence
+  · Droits : **inspiration seule** (© Tummelsta Chili)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. annuum* · « 10,000-50,000 Scoville » · type traditionnel / heirloom (lu par script le 2026-09-20).
+- [Cola de Rata](https://tummelstachili.com/indeterminate-tomatoes/cola-de-rata/) — Tummelsta Chili, Suède, fiche semence
+  · Droits : **inspiration seule** (© Tummelsta Chili)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 3.90 EUR · espèce annoncée *C. annuum* · « 10,000 to 30,000 Scoville » · type traditionnel / heirloom (lu par script le 2026-09-20).
 
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.

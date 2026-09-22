@@ -1,6 +1,6 @@
 # Sources — draky
 
-**Draky** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Draky** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Draky (F1)**, piment-légume hybride **d'Europe de l'Est** (Bulgarie probable — Sea Spring ; « Draky H » chez Bjarne's = même hybride, type kapia, ~500–1 000 SHU) : *C. annuum* précoce et productif, gros cônes de ~15 cm à chair épaisse (4 mm) vert clair → rouge foncé, doux ; farcis, rôtis, frits ; pots ≥ 7,5 L. **`draky-h` = même lignée** — à fusionner.
@@ -14,6 +14,9 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
   · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
   · Pages : « Le fruit », « Force »
   · Ce qu'on y prend : « Tidlig Kapia type hot pepper hybrid » ; « 15 cm lange, med 4 mm vægge » ; « 500-1000 på Scoville-skalaen ».
+
+## Fusionné depuis `draky-h` (2026-09-22)
+Ce que disait la fiche `draky-h` : **Draky H** = **Draky F1** (hybride kapia d'Europe de l'Est) : *C. annuum* précoce, fruits rouge foncé de 15 cm à parois de 4 mm, 500–1 000 SHU (Bjarne's). **À fusionner dans `draky`.**
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Draky](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/draky-chilli-seed/) — Sea Spring Seeds, Royaume-Uni, fiche semence

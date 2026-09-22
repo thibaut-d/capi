@@ -20,3 +20,19 @@ Food ; « hot and bold flavor », piment des maisons à huîtres et à crabes.
     Philadelphia and Baltimore area » ; chaleur 3/5 ; « bright in color and crunchy, with a hot and bold
     flavor », salsas douces à moyennes ; usage traditionnel dans les oyster and crab houses de la
     Chesapeake.
+
+## Fusionné depuis `fish-afro` (2026-09-22)
+Ce que disait la fiche `fish-afro` : **Faux identifiant** (« Fish Afro » = titre Inferno « piment Fish Pepper », heirloom afro-américain) : c'est le **Fish pepper** de la Chesapeake (*C. annuum*, 5 000–30 000 SHU, feuillage panaché, fruits crème striés → orange → rouge — Wikipédia). **À fusionner dans `fish-pepper`** (déjà sourcé).
+- [10 graines de piment Fish Pepper](https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-fish-pepper) — Inferno Peppers (France), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Inferno Peppers)**
+  · Pages : « Identité »
+  · Ce qu'on y prend : « Heirloom afro-américain de la baie de Chesapeake (Baltimore et Philadelphie) » ; « 5 000 à 30 000 unités Scoville » ; « Blanc crème strié de vert, puis orange strié de brun, enfin rouge vif » ; 4–7 cm — même lignée que `fish-pepper`.
+- [Fish pepper](https://en.wikipedia.org/wiki/Fish_pepper) — Wikipédia (en), article encyclopédique (niveau E, lu pour `yellow-fish`)
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : « Histoire »
+  · Ce qu'on y prend : heirloom afro-américain de la Chesapeake, sauvé par les graines Pippin → Weaver (1995).
+Fiches produit reportées :
+- [Achat graines piment Fish Pepper - Heirloom afro](https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-fish-pepper) — Inferno Peppers, France, fiche semence
+  · Droits : **inspiration seule** (© Inferno Peppers)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 3,90 € · espèce annoncée *C. annuum* · « 30 000 SHU » · type traditionnel / heirloom (lu par script le 2026-09-20).

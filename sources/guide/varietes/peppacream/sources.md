@@ -11,11 +11,22 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
   · Pages : « Identité », « Histoire », « Le fruit », « Force »
   · Ce qu'on y prend : « Odrůdu vytvořil Chris Fowler s Walesu. Jedná se o krémovou barevnou variantu odrůdy Peppapeach » ; 5–6 cm, « zrají do krémové bělavé barvy » ; « Pal se pohybuje jen okolo 20 tisíc SHU » (bandeau : 30 000–50 000) ; 1,3–2 m.
 
+## Fusionné depuis `peppacream-not` (2026-09-22)
+Ce que disait la fiche `peppacream-not` : **Peppacream NOT Stripey (ISO)** = **Peppacream** (`peppacream`) : Gorol vend sous ce nom une ligne isolée issue de graines de Peppacream « non striées », avec un texte identique (Chris Fowler, variante crème du Peppapeach, *C. baccatum*, 5–6 cm, ~20 000 SHU). **À fusionner dans `peppacream`.**
+- [Peppacream NOT Stripey - ISO — Gorol Chilli](https://www.gorolchilli.cz/eshop/peppacream-not-stripey-iso) — Gorol Chilli (Tchéquie), fiche semence détaillée (niveau D)
+  · Droits : **inspiration seule (© Gorol Chilli)**
+  · Pages : « Identité », « Histoire »
+  · Ce qu'on y prend : texte identique à la fiche Peppacream : « Odrůdu vytvořil Chris Fowler s Walesu. Jedná se o krémovou barevnou variantu odrůdy Peppapeach » — même lignée que `peppacream`.
+
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Peppacream](https://www.gorolchilli.cz/eshop/peppacream) — Gorol Chilli, Tchéquie, fiche semence
   · Droits : **inspiration seule** (© Gorol Chilli)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 69 Kč · espèce annoncée *C. baccatum* (lu par script le 2026-09-20).
+- [Peppacream NOT Stripey - ISO](https://www.gorolchilli.cz/eshop/peppacream-not-stripey-iso) — Gorol Chilli, Tchéquie, fiche semence
+  · Droits : **inspiration seule** (© Gorol Chilli)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 79 Kč · espèce annoncée *C. baccatum* · forme « stripey » (lu par script le 2026-09-20).
 
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.

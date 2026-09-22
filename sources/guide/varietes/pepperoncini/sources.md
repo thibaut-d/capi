@@ -14,3 +14,31 @@ Ce qu'on retient : Le petit piment doux des pickles grecs et italiens : 5-8 cm, 
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Pepperoncini (Golden Greek) », « Piments à frire »
   · Ce qu'on y prend : résumé lu : « Peperoncino is the generic Italian name for a hot chili pepper, specifically some regional cultivars of the species Capsicum annuum and C. frutescens. Like most chili peppers, the fruit is green or yellowish-green when young, and ripens to a red colour. »
+
+## Fusionné depuis `golden-greek-peperoncini` (2026-09-22)
+Ce que disait la fiche `golden-greek-peperoncini` : **Golden Greek Peperoncini** = **friggitello / pepperoncini** (Wikipédia : « Golden Greek pepper » est un alias du friggitello, *C. annuum*, 100–500 SHU) : fruits de 7–10 cm un peu courbés vert-jaune → jaune doré (stade des pickles) → rouge, 500–1 000 SHU, 60–80 cm (Chilibaron). **À fusionner dans `pepperoncini` / `friggitello`.**
+- [Friggitello](https://en.wikipedia.org/wiki/Friggitello) — Wikipédia (en), article encyclopédique (niveau E)
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : « Identité »
+  · Ce qu'on y prend : « also known as the "Golden Greek pepper", "Sweet Italian pepper", or "Tuscan pepper" » ; « In the United States they may be called "pepperoncini" » ; 100–500 SHU.
+- [Golden Greek Peperoncini Chilisamen](https://chilibaron.ch/produkt/golden-greek-peperoncini-chilisamen-2/) — Chilibaron (Suisse), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Chilibaron)**
+  · Pages : « Le fruit », « Force », « En cuisine »
+  · Ce qu'on y prend : « traditionelle griechische Chilisorte (Capsicum annuum) » ; « 7–10 cm lang, leicht gebogen, reift von gelbgrün über goldgelb zu rot » ; « ca. 500–1'000 Scoville » ; « im gelben Stadium für klassisch eingelegte Peperoncini geerntet ».
+Fiches produit reportées :
+- [Golden Greek Peperoncini Chilisamen](https://chilibaron.ch/produkt/golden-greek-peperoncini-chilisamen-2/) — Chilibaron, Suisse, fiche semence
+  · Droits : **inspiration seule** (© Chilibaron)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 4.90 CHF · espèce annoncée *C. annuum* (lu par script le 2026-09-20).
+
+## Fusionné depuis `peperoncini-golden-greek` (2026-09-22)
+Ce que disait la fiche `peperoncini-golden-greek` : **Peperoncini Golden Greek** = `golden-greek-peperoncini` = **friggitello / pepperoncini** (Wikipédia) : *C. annuum* doux aux fruits ≤ 10 cm vert clair → jaune → rouge, cueillis verts/jaunes pour la salade grecque et les pickles (Bjarne's). **À fusionner dans `pepperoncini`.**
+- [Peperoncini Golden Greek - C. annuum](https://www.barney.dk/products/peperoncini-golden-greek-c-annuum) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité », « Le fruit », « En cuisine »
+  · Ce qu'on y prend : « mange op til 10 cm lange frugter. De er milde og modner fra lysegrøn til gul og modner rød » ; « græsk salat eller syltede » — même lignée que `golden-greek-peperoncini` / `pepperoncini`.
+Fiches produit reportées :
+- [Peperoncini Golden Greek - C. annuum](https://www.barney.dk/products/peperoncini-golden-greek-c-annuum) — Bjarne's frø og planter, Danemark, fiche semence
+  · Droits : **inspiration seule** (© Bjarne's frø og planter)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 18.00 · espèce annoncée *C. annuum* (lu par script le 2026-09-20).

@@ -10,3 +10,15 @@ Ce qu'on retient : Le nain brésilien ultra-productif, sucré et fruité ; Tumme
   · Droits : **inspiration seule (© 2026 TummelstaChili)**
   · Pages : fiche « Chupetinho (White, Peach, Purple) », « Chinense et baccatum sans piquant »
   · Ce qu'on y prend : Extremely productive Brazilian dwarf chili with sweet, fruity flavor – perfect for containers and beginners! ; 60 000 SHU annoncés ; Capsicum chinense ; extrait : « Chupetinho is a charming dwarf chili from Minas Gerais in Brazil that has won hearts worldwide with its incredible productivity and sweet flavor. The name comes from Portuguese and means roughly “little pacifier,” which perfectly describes the small, round fruits’ shape. »
+
+## Fusionné depuis `chupertino` (2026-09-22)
+Ce que disait la fiche `chupertino` : **Chupertino (Pimenta de Bico)** = graphie du **Chupetinho / biquinho** brésilien (*C. chinense* à petits fruits en goutte à bec, croquants, sucrés, peu piquants) — Red Dragon le décrit « rouge moyen, chaleur modérée » (texte générique). **À fusionner dans `chupetinho`** (déjà sourcé) ; voir `biquinho`.
+- [Chupertino (Pimenta de Bico) Chilli Seeds](https://www.reddragonseeds.co.uk/shop/chupertino-chilli-seeds/) — Red Dragon Seeds (Royaume-Uni), fiche semence générique (niveau D)
+  · Droits : **inspiration seule (© Red Dragon Seeds)**
+  · Pages : « Identité »
+  · Ce qu'on y prend : « Chupertino (Pimenta de Bico) » ; « medium-sized, vibrant red peppers that offer a moderate level of heat » ; « crisp texture » — même lignée que `chupetinho`.
+Fiches produit reportées :
+- [Chupertino Chilli Seeds](https://www.reddragonseeds.co.uk/shop/chupertino-chilli-seeds/) — Red Dragon Seeds, Royaume-Uni, fiche semence
+  · Droits : **inspiration seule** (© Red Dragon Seeds)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 3.99 GBP (lu par script le 2026-09-20).

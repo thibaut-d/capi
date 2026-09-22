@@ -1,6 +1,6 @@
 # Sources — hurt-berry
 
-**Hurt Berry** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Hurt Berry** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Hurt Berry** (aussi « ISO »), création du Britannique **Graham Lee Warburton** : (Carolina Reaper × Jigsaw) × Moruga UV Chocolate, *C. chinense* aux petits fruits en tonnelet très ridés à queue de 4–5 cm vert foncé → rouge vif, épicés-sucrés-exotiques, « mesuré, dit-on, à 1,6 M SHU » (source non citée) ; ~1,5 m, rendement élevé pour un superhot, maturation rapide ; pratiquement fixé (Gorol). **`hurtberry` est le même** — à fusionner.
@@ -14,6 +14,9 @@ Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : aucun (c
   · Droits : **inspiration seule (© Red Dragon Seeds)**
   · Pages : « Histoire »
   · Ce qu'on y prend : « crossbreeding project by esteemed grower and reptile enthusiast, Graham Lee Warburton » ; Reaper × Jigsaw puis Moruga UV ; ~2,5 cm ; maturation relativement rapide.
+
+## Fusionné depuis `hurtberry` (2026-09-22)
+Ce que disait la fiche `hurtberry` : **HurtBerry = Hurt Berry** (Graham Lee Warburton, Royaume-Uni : Reaper × Jigsaw puis × Moruga UV) : *C. chinense* rouge de ~2,5 cm, surface texturée « épineuse », fruité sous la chaleur, maturation rapide (Red Dragon). **À fusionner dans `hurt-berry`.**
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Hurt Berry](https://www.gorolchilli.cz/eshop/hurtberry) — Gorol Chilli, Tchéquie, fiche semence

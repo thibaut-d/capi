@@ -1,6 +1,6 @@
 # Sources — zorza
 
-**Zorza** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Zorza** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : population fixée.
 
 **Ce qu'on sait (2026-09-22)** : **Zorza** (= `zorza-irish-grown`), poivron doux **très précoce** « dit originaire d'Ukraine » (Sow Diverse) : *C. annuum* nain de ~40 cm, fruits coniques crème/jaune pâle → orange-rouge → rouge, jusqu'à 130 g, chair épaisse, utilisables à tout stade (farcis), gros rendement (ChiliLovers, Sow Diverse). **À fusionner** (une fiche `zorza`).
@@ -14,6 +14,9 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
   · Droits : **inspiration seule (© Sow Diverse)**
   · Pages : « Histoire », « Le fruit »
   · Ce qu'on y prend : « early variety of sweet peppers said to originate from Ukraine that produces dwarf plants about 40 cm high (…) pale yellow white fruits weighing up to 130g ».
+
+## Fusionné depuis `zorza-irish-grown` (2026-09-22)
+Ce que disait la fiche `zorza-irish-grown` : **Zorza** (« Irish grown » = graines multipliées à Cork par Sow Diverse) = `zorza` (ChiliLovers) : poivron doux précoce ukrainien (dit), plant nain de ~40 cm, fruits coniques jaune pâle-blanc jusqu'à 130 g à peau ferme et chair épaisse, comestibles à tout stade, spectacle de couleurs vert pâle → blanc → orange → rouge. **À fusionner dans `zorza`.**
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Zorza](https://chililovers.nu/produkt/zorza/) — ChiliLovers.nu (Heat & Smoke AB), Suède, fiche semence

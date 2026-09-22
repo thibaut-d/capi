@@ -55,3 +55,15 @@ Score dérivé passé à **5 A** (panel INIA + trois éditeurs indépendants).
 
 Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
 - [Eure Tops und Flops der Chili-Saison 2025](https://chiliforum.hot-pain.de/threads/eure-tops-und-flops-der-chili-saison-2025.44995/) — Hot-Pain.de (inspiration seule) : KlausP (top) « erstaunlich früh dran, und viele » — contredit le « dauert zu lange » de 2020 : avis partagés sur le cycle en Allemagne.
+
+## Fusionné depuis `10-amarillo` (2026-09-22)
+Ce que disait la fiche `10-amarillo` : **Faux identifiant** : « 10 Amarillo » vient du titre « 10 graines de piment Amarillo » d'Inferno Peppers — c'est l'**Ají Amarillo** péruvien (*C. baccatum*, 30 000–50 000 SHU, 10–15 cm, orange). **À fusionner dans `aji-amarillo`** (fiche déjà sourcée).
+- [10 Graines de Piment Amarillo](https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-amarillo) — Inferno Peppers (France), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Inferno Peppers)**
+  · Pages : « Identité »
+  · Ce qu'on y prend : « Ají Amarillo (…) cultivé depuis plus de 8 000 ans » ; *C. baccatum* ; 30 000–50 000 SHU ; 10–15 cm, vert → orange vif ; mangue, abricot, passion — même lignée que `aji-amarillo`.
+Fiches produit reportées :
+- [10 Graines de Piment Amarillo](https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-amarillo) — Inferno Peppers, France, fiche semence
+  · Droits : **inspiration seule** (© Inferno Peppers)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 3,90 € · espèce annoncée *C. baccatum* · « 30 000 à 50 000 SHU » (lu par script le 2026-09-20).

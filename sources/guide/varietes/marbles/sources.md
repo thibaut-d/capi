@@ -1,6 +1,6 @@
 # Sources — marbles
 
-**Marbles** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+**Marbles** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Marbles**, ornementale naine obtenue à l'**Oregon State University** (Jim Baggett, publiée 1988 — Fatalii, Bjarne's) : *C. annuum* en coussin compact de 30–45 cm couvert de billes dressées de ~1 cm crème, jaune, violet, orange et rouge à la fois, bonnes à manger, chaleur très légère ; pickles entiers, fenêtre. **`marbles-annum` est le même** — à fusionner.
@@ -14,6 +14,9 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
   · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
   · Pages : « Histoire »
   · Ce qu'on y prend : « Udviklet af Jim Baggett, Oregon State University Professor Emeritus of Horticulture ».
+
+## Fusionné depuis `marbles-annum` (2026-09-22)
+Ce que disait la fiche `marbles-annum` : **Marbles (« annum »)** = `marbles` : ornementale comestible de Jim Baggett (Oregon State University), plant de 30–45 cm à fruits « billes » jaune → violet → orange → rouge feu (Bjarne's). **À fusionner dans `marbles`.**
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Marbles](https://fataliiseeds.net/product/marbles/) — Fatalii Seeds, Finlande, fiche semence

@@ -10,3 +10,15 @@ Ce qu'on retient : Le piment rouge en corne des Balkans et de Turquie (40 % de l
   · Droits : **inspiration seule (© Association Kokopelli)**
   · Pages : fiche « Kapia (Kapya, Yağ Biberi) », « Piments doux à rôtir et à farcir »
   · Ce qu'on y prend : Variété traditionnelle de Turquie, Capsicum annuum, fruits en corne de 10-15 cm à chair épaisse, rouges à maturité, doux, mi-saison ; « révèle toute sa saveur rôti au four ou mariné ».
+
+## Fusionné depuis `kapya-irish-grown` (2026-09-22)
+Ce que disait la fiche `kapya-irish-grown` : **Faux identifiant** (« Irish grown ») = **Kapya / kapia biber**, poivron pointu turc heirloom de 16–18 × 5–6 cm à bout pointu, vert → rouge profond, très productif (Sow Diverse). **À fusionner dans `kapia`** (déjà sourcé).
+- [Kapya Pepper heirloom Irish grown — Sow Diverse](https://sowdiverse.ie/products/kapya-biber-pepper) — Sow Diverse CLG (Irlande), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Sow Diverse)**
+  · Pages : « Identité », « Le fruit »
+  · Ce qu'on y prend : « versatile heirloom variety from Turkey measuring 16 to 18 cm in length and 5 to 6 cm in diameter. These elongated, tapered peppers have a distinctive pointed end » — même lignée que `kapia`.
+Fiches produit reportées :
+- [Kapya Pepper heirloom Irish grown](https://sowdiverse.ie/products/kapya-biber-pepper) — Sow Diverse, Irlande, fiche semence
+  · Droits : **inspiration seule** (© Sow Diverse)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 2.75 · espèce annoncée *C. annuum* · type traditionnel / heirloom (lu par script le 2026-09-20).

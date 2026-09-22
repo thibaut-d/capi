@@ -19,3 +19,15 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 - [Suche Hilfe bei baccatum Sortenauswahl](https://chiliforum.hot-pain.de/threads/suche-hilfe-bei-baccatum-sortenauswahl.39594/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : timmey « hat einen ganz eigenen Geschmack (mag auch nicht jeder) ».
 - [Entdeckung des Jahres / Flop des Jahres 2014](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2014.23127/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Kanoni, Feuerkopf (flop) « wirkt fast wie künstlich parfümiert ».
 - [Die Baccatum Liga (p. 3)](https://chiliforum.hot-pain.de/threads/die-baccatum-liga.24744/page-3) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Bluesman « Sehr aromatisch … in meine Liste als No1 » — la variété qui divise le plus.
+
+## Fusionné depuis `trapadeira-do-werner` (2026-09-22)
+Ce que disait la fiche `trapadeira-do-werner` : **Trapadeira do Werner** (titre Pepperworld) = **Trepadeira Werner** (`trepadeira-werner`, *C. baccatum* grimpant brésilien à chair épaisse). Page refusée (Cloudflare). **À fusionner dans `trepadeira-werner`.**
+- [Trapadeira do Werner chilli seeds — Pepperworld](https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/trapadeira-do-werner-chilli-seeds/) — Pepperworld Hot Shop (Allemagne), fiche semence (niveau D) — **page refusée (403 Cloudflare), non ouverte**
+  · Droits : **inspiration seule**
+  · Pages : « Identité »
+  · Ce qu'on y prend : titre seul — même lignée que `trepadeira-werner`.
+Fiches produit reportées :
+- [Trapadeira Do Werner](https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/trapadeira-do-werner-chilli-seeds/) — Pepperworld Hot Shop, Allemagne, fiche semence (page de liste archivée, Wayback 2025-10)
+  · Droits : **inspiration seule** (© Pepperworld Hot Shop)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : nom et disponibilité seulement (lu par script le 2026-09-20).

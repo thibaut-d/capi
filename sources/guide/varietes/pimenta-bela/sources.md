@@ -1,6 +1,6 @@
 # Sources — pimenta-bela
 
-**Pimenta Bela** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes). Formes vendues : purple.
+**Pimenta Bela** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs). Formes vendues : purple.
 Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Pimenta Bela Purple**, création 2021 de **Fox Peppers** (Portugal) par sélection d'une variation du Fox Dark Naga (`fox-dark-naga`) : *C. chinense* compact à feuillage vert foncé/pourpre, fruits allongés de 4–6 cm violet profond → rouge intense (CoqHot) ou → pêche (Gorol, `pimenta-bella`), piquant de type Naga, notes florales-fruitées. Même lignée que `pimenta-bella` (Gorol) — **à fusionner** ; `pimenta-bela-ruby` = sélection rouge/rubis.
@@ -14,6 +14,9 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
   · Droits : **inspiration seule (© Gorol Chilli)**
   · Pages : « Le fruit », « Force », « Stabilité »
   · Ce qu'on y prend : « Vyšlechtěna v roce 2021 Fox Peppers (Portugalsko) z varianty Fox Dark Naga F2, stabilizovaná v F3 » ; 50 000–100 000 SHU ; → pêche (contradiction de couleur finale avec CoqHot).
+
+## Fusionné depuis `pimenta-bella` (2026-09-22)
+Ce que disait la fiche `pimenta-bella` : **Pimenta Bella Purple** (Gorol) = **Pimenta Bela Purple** (`pimenta-bela`) : *C. chinense* créé en 2021 par **Fox Peppers** (Portugal) à partir d'une variante F2 de Fox Dark Naga, stabilisé en F3 pour la couleur et la forme ; fruits bosselés de 4–6 cm violet profond → **pêche** (CoqHot dit → rouge — contradiction), 50 000–100 000 SHU, chaleur lente en gorge type ghost, plant de 80–130 cm à feuilles pourpres. **À fusionner dans `pimenta-bela`.**
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Pimenta Bela Purple](https://www.coqhot.com/shop/pimenta-bela-purple/) — CoqHot, France, fiche semence

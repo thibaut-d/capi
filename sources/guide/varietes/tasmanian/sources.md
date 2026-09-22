@@ -1,6 +1,6 @@
 # Sources — tasmanian
 
-**Tasmanian** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes). Formes vendues : black.
+**Tasmanian** — lignée relevée le 2026-09-20 dans les catalogues de **3 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : black.
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 
 **Ce qu'on sait (2026-09-22)** : **Tasmanian Black** (= `tazmanian`, ChiliLovers) : *C. annuum* type jalapeño à fruits vert → aubergine/noir → rouge foncé rayé de noir, goût fumé-poivré (flocons, poudre), force 5 (Bjarne's) ; pollinisation libre, « souvent rattaché à la Tasmanie/Australie dans les descriptions » sans preuve ; obtenteur inconnu. **À fusionner** (une fiche, graphie « Tasmanian »).
@@ -14,6 +14,9 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
   · Droits : **inspiration seule (© ChiliLovers.nu)**
   · Pages : « Histoire »
   · Ce qu'on y prend : « Sortnamnet förekommer både som Tasmanian Black och Tazmanian Black (…) Den kopplas ofta till Tasmanien/Australien i beskrivningar, och odlas som en open pollinated-typ ».
+
+## Fusionné depuis `tazmanian` (2026-09-22)
+Ce que disait la fiche `tazmanian` : **Tazmanian Black** (= **Tasmanian Black**, `tasmanian`, Bjarne's) : *C. annuum* à pollinisation libre, fruits vert → violet/noir profond → rouge foncé, plusieurs couleurs à la fois, goût fumé-poivré pour flocons et poudre, plant moyen à haut ; « souvent rattaché à la Tasmanie/Australie » sans preuve (ChiliLovers). **À fusionner dans `tasmanian`** (à renommer `tasmanian-black`).
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Tasmanian Black - C. annuum](https://www.barney.dk/products/tasmanian-black-chilli) — Bjarne's frø og planter, Danemark, fiche semence

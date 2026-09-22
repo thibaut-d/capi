@@ -52,3 +52,15 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 
 Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
 - [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : Mr.Fuego (découverte) « Hoher Ertrag, Guter Geschmack, Sehr scharf » ; Patrick83 (flop) « Fatalii Gourmet Jigsaw, Fatalii White — schwierige Keimung ».
+
+## Fusionné depuis `fatalli` (2026-09-22)
+Ce que disait la fiche `fatalli` : **Fatalli** (coquille de **Fatalii**), habanero jaune conique d'Afrique centrale, ~300 000 SHU, compact (South Devon). **À fusionner dans `fatalii`** (déjà sourcé).
+- [Fatalli Chilli Seeds](https://southdevonchillifarm.co.uk/products/fatalli-chilli-seeds) — South Devon Chilli Farm (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 South Devon Chilli Farm)**
+  · Pages : « Identité », « Force »
+  · Ce qu'on y prend : « cone-shaped bright yellow habanero (…) origins in Africa » ; « Approx. 300,000 Scoville » ; compact, pot — même lignée que `fatalii`.
+Fiches produit reportées :
+- [Fatalli Chilli Seeds](https://southdevonchillifarm.co.uk/products/fatalli-chilli-seeds) — South Devon Chilli Farm, Royaume-Uni, fiche semence
+  · Droits : **inspiration seule** (© South Devon Chilli Farm)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 4.00 · « 300,000 Scoville » (lu par script le 2026-09-20).

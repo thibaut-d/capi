@@ -17,3 +17,15 @@ Score dérivé **3 C**. [Carolina Reaper](https://en.wikipedia.org/wiki/Carolina
 Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
 - [2018: Welche Sorten waren top und welche ein Flop?](https://chili-pepper.de/threads/2018-welche-sorten-waren-top-und-welche-ein-flop.783/) — Chili-Pepper.de (inspiration seule) : Hanno1896 (flop) : rendement insuffisant.
 - [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : torky (flop) « mieser Ertrag mit kleinen Früchten bei gleichzeitig sehr viel Platzbedarf » (forme brune).
+
+## Fusionné depuis `hp22b-udvalgt` (2026-09-22)
+Ce que disait la fiche `hp22b-udvalgt` : **HP22B (udvalgt = « sélectionné ») = Carolina Reaper** (nom de code d'Ed Currie, PuckerButt) : sélection de Bjarne's parmi des fruits de formes variables (« seules les graines des plus beaux fruits ont été gardées »). **À fusionner dans `carolina-reaper`** (déjà sourcé).
+- [HP22B (udvalgt) - C. chinense (AKA Carolina Reaper)](https://www.barney.dk/products/hp22b-udvalgt-c-chinense) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité », « Stabilité »
+  · Ce qu'on y prend : « AKA Carolina Reaper (…) udviklet af Ed Currie » ; « Vores planter har givet forskelligt formede frugter så kun frø fra de flotteste frugter er taget fra » — même lignée que `carolina-reaper`.
+Fiches produit reportées :
+- [HP22B (Udvalgt) - C. chinense](https://www.barney.dk/products/hp22b-udvalgt-c-chinense) — Bjarne's frø og planter, Danemark, fiche semence
+  · Droits : **inspiration seule** (© Bjarne's frø og planter)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 25.00 · espèce annoncée *C. chinense* (lu par script le 2026-09-20).

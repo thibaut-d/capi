@@ -15,3 +15,15 @@
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Aji Norteno](https://chiliforum.hot-pain.de/threads/aji-norteno.32331/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : sebastianblei « grüner Apfel, ohne Bitterkeit ».
+
+## Fusionné depuis `aji-norte-o` (2026-09-22)
+Ce que disait la fiche `aji-norte-o` : **Faux identifiant** (« Aji Norte-o » = **Ají Norteño**, ñ perdu dans l'URL) : ají péruvien du nord. Page Pepperworld refusée. **À fusionner dans `aji-norteno`.**
+- [Aji Norteño chilli seeds](https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/aji-norte-o-chilli-seeds/) — Pepperworld Hot Shop (Allemagne), fiche semence (niveau D) — **page refusée (403 Cloudflare, Chrome compris), non ouverte**
+  · Droits : **inspiration seule**
+  · Pages : « Identité »
+  · Ce qu'on y prend : titre seul ; graphie « Norte-o » = Norteño — même lignée que `aji-norteno`.
+Fiches produit reportées :
+- [Aji Norte O](https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/aji-norte-o-chilli-seeds/) — Pepperworld Hot Shop, Allemagne, fiche semence (page de liste archivée, Wayback 2025-10)
+  · Droits : **inspiration seule** (© Pepperworld Hot Shop)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : nom et disponibilité seulement (lu par script le 2026-09-20).

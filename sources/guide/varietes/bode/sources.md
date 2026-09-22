@@ -15,6 +15,9 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 25,000�
   · Pages : « Le fruit », « Force »
   · Ce qu'on y prend : Goiás = 60 % de la production ; fruits 1–2 cm ronds ou aplatis ; vert, violet ou noir avant maturité → jaune, rouge, orange clair ou rose-saumon ; « aroma: intense, fruity, and unmistakable » ; 50 000–100 000 SHU.
 
+## Fusionné depuis `bode-amarela` (2026-09-22)
+Ce que disait la fiche `bode-amarela` : Forme **jaune** (« amarela ») de la Pimenta Bode brésilienne (voir `bode`) : *C. chinense* aux mini-fruits ronds de 1–2 cm mûrissant jaune, très aromatiques, 30 000–32 000 SHU chez Tummelsta (50 000–100 000 pour la lignée selon les sources brésiliennes) ; conserve au vinaigre, sauces. **À fusionner dans `bode` comme forme.**
+
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Bode Red](https://xn--svenskafrn-mcb.se/produkt/bode-orange/) — Svenskafrön.se, Suède, fiche semence
   · Droits : **inspiration seule** (© Svenskafrön.se)
@@ -24,6 +27,14 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 25,000�
   · Droits : **inspiration seule** (© Tummelsta Chili)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 25,000–35,000 Scoville » · type traditionnel / heirloom · forme « red » (lu par script le 2026-09-20).
+- [Bode Amarela](https://xn--svenskafrn-mcb.se/produkt/bode-amarela/) — Svenskafrön.se, Suède, fiche semence
+  · Droits : **inspiration seule** (© Svenskafrön.se)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 59.00 SEK (lu par script le 2026-09-20).
+- [Bode Amarela](https://tummelstachili.com/capsicum-chinense/bode-amarela-2/) — Tummelsta Chili, Suède, fiche semence
+  · Droits : **inspiration seule** (© Tummelsta Chili)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 5.90 EUR · espèce annoncée *C. chinense* · « 30,000-32,000 SHU » · type traditionnel / heirloom (lu par script le 2026-09-20).
 
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.

@@ -73,3 +73,19 @@ Règles : jamais « produit en hiver » à partir d'une recommandation de vendeu
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Jimmy Nardello — Sweet and mild ».
 - [2019: Welche Sorten waren Top und welche ein Flop?](https://chili-pepper.de/threads/2019-welche-sorten-waren-top-und-welche-ein-flop.1237/) — Chili-Pepper.de, allemand, fil de forum (inspiration seule) : mph la cite dans ses tops 2019 (liste sans phrase).
+
+## Fusionné depuis `jimmy-nardellos-italian-irish-grown` (2026-09-22)
+Ce que disait la fiche `jimmy-nardellos-italian-irish-grown` : **Faux identifiant** (« Irish grown » = mention de production) = **Jimmy Nardello**, poivron à frire heirloom italo-américain (Ruoti, Basilicate → Naugatuck, Connecticut, 1887 ; graines données au Seed Savers Exchange avant 1983 ; Arche du goût Slow Food — Wikipédia) : *C. annuum* aux fruits fins > 20 cm un peu courbés, peau ridée, très sucrés. **À fusionner dans `jimmy-nardello`.**
+- [Jimmy Nardello](https://en.wikipedia.org/wiki/Jimmy_Nardello_pepper) — Wikipédia (en), article encyclopédique (niveau E)
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : « Identité », « Histoire »
+  · Ce qu'on y prend : « heirloom sweet pepper cultivar of the species Capsicum annuum (…) long, thin-walled, tapering fruit » ; « originates from Ruoti, in the Basilicata region (…) In 1887 the Nardello family emigrated (…) Naugatuck, Connecticut » ; « Before his death in 1983 he donated seed to the Seed Savers Exchange » ; Ark of Taste.
+- [Jimmy Nardello's Italian Heirloom Sweet Pepper irish grown — Sow Diverse](https://sowdiverse.ie/products/jimmy-nardello-s-italian-sweet-pepper) — Sow Diverse CLG (Irlande), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Sow Diverse)**
+  · Pages : « Le fruit »
+  · Ce qu'on y prend : « heavy yields of elongated red sweet peppers, over 20 cm long, slightly curved with a wrinkly skin » — même lignée que `jimmy-nardello`.
+Fiches produit reportées :
+- [Jimmy Nardello’s Italian Heirloom Sweet Pepper irish grown](https://sowdiverse.ie/products/jimmy-nardello-s-italian-sweet-pepper) — Sow Diverse, Irlande, fiche semence
+  · Droits : **inspiration seule** (© Sow Diverse)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 3.00 · espèce annoncée *C. annuum* · type traditionnel / heirloom (lu par script le 2026-09-20).

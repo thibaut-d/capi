@@ -51,3 +51,31 @@ Ce qu'on retient : Le piment à frire galicien : cueilli vert à 3-5 cm, poêlé
   · Ce qu'on y prend : résumé lu : « Padrón pepper, also called Herbón pepper, is a landrace variety of pepper from the municipality of Padrón in northwestern Spain. »
 - [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : trekkinggips et baum89 le mettent dans leur top 10.
 - [Sortenbewertung: Eure Tops und Flops der Saison 2020](https://chiliforum.hot-pain.de/threads/sortenbewertung-eure-tops-und-flops-der-saison-2020.39157/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : napoli (top) « definitiv schärfer als beworben ».
+
+## Fusionné depuis `chilipeber-padron` (2026-09-22)
+Ce que disait la fiche `chilipeber-padron` : **Faux identifiant** (« Chilipeber 'Padron' » = titre de sachet) : c'est le **pimiento de Padrón** (landrace de Herbón, Galice ; *C. annuum*, 500–2 500 SHU, ~5 cm, cueilli vert, « un sur dix pique » — Wikipédia). **À fusionner dans `padron`** s'il existe, sinon renommer.
+- [Padrón pepper](https://en.wikipedia.org/wiki/Padr%C3%B3n_peppers) — Wikipédia (en), article encyclopédique (niveau E)
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : « Identité », « Force », « En cuisine »
+  · Ce qu'on y prend : « landrace variety of pepper (Capsicum annuum) from the municipality of Padrón (…) mainly in the valley of the parish of Herbón » ; « about 2 inches (5 cm) long » ; « picked, sold and eaten unripe » ; 500–2 500 SHU ; « some exemplars can be quite hot ».
+- [Chilipeber 'Padron'](https://www.barney.dk/products/chilipeber-padron) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « En cuisine »
+  · Ce qu'on y prend : « cirka hver tiende chili er rigtigt stærk – sorten kaldes også russisk roulette » ; « Høstes traditionelt, når frugten er blevet lysegrøn, og steges i olivenolie og saltflager ».
+Fiches produit reportées :
+- [Chilipeber 'Padron'](https://www.barney.dk/products/chilipeber-padron) — Bjarne's frø og planter, Danemark, fiche semence
+  · Droits : **inspiration seule** (© Bjarne's frø og planter)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 28.95 (lu par script le 2026-09-20).
+
+## Fusionné depuis `pimenta-de-padron-celta` (2026-09-22)
+Ce que disait la fiche `pimenta-de-padron-celta` : **Pimenta de Padrón « Celta »** = **Padrón** (`pimiento-de-padron` ; Wikipédia : landrace de Herbón, Galice, *C. annuum*, 500–2 500 SHU, cueilli vert) — Bjarne's vend un **hybride** uniforme en goût et force (« très cultivé dans les pépinières espagnoles ») pour éviter la loterie du Padrón classique. **À fusionner dans `pimiento-de-padron`** (note : hybride commercial « Celta »).
+- [Pimenta de Padron - C. annuum](https://www.barney.dk/products/pimenta-de-padron-c-annuum) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité », « Stabilité »
+  · Ce qu'on y prend : « Da mange af de Padron frø man kan få, er meget varierende i styrke og smag, har vi fået denne hybrid, som giver et meget stort udbytte af ensartede frugter (…) Den er meget dyrket i Spanske gartnerier » — hybride du type `pimiento-de-padron`.
+Fiches produit reportées :
+- [Pimenta de Padron 'Celta F1' - C. annuum](https://www.barney.dk/products/pimenta-de-padron-c-annuum) — Bjarne's frø og planter, Danemark, fiche semence
+  · Droits : **inspiration seule** (© Bjarne's frø og planter)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 25.00 · espèce annoncée *C. annuum* · hybride F1 · forme « f1 » (lu par script le 2026-09-20).

@@ -36,3 +36,30 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 
 Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
 - [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : HatchChileFestival (découverte) « Glockenpepperoni — überhaupt nicht seifig, Fleisch fast ohne Schärfe, fruchtig ».
+
+## Fusionné depuis `bishops-hat` (2026-09-22)
+Ce que disait la fiche `bishops-hat` : **Bishop's Hat = Bishop's Crown** (christmas bell, campana, cambuci, ají flor) : *C. baccatum* aux fruits ailés de 4–7 cm vert pâle → rouge, ailes douces (pomme, acidulé) et cœur piquant, ~120 cm, 30–50 fruits. **À fusionner dans `bishops-crown`** (fiche déjà sourcée).
+
+## Fusionné depuis `christmas-bell` (2026-09-22)
+Ce que disait la fiche `christmas-bell` : **Christmas Bell**, nom anglais du **Bishop's Crown** brésilien (*C. baccatum*) : fruits en soucoupe/cloche orange-rouge, 5 000–15 000 SHU (Victoriana) ; grill, séchage, décoration de Noël. **À fusionner dans `bishops-crown`** (déjà sourcé ; Fatalii liste « bishop's crown, christmas bell, campana, cambuci, ají flor »).
+- [Chilli Pepper Seed Christmas Bell](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Christmas-Bell/) — Victoriana Nursery Gardens (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 1963–2024 Victoriana)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « Unusual flying saucer-shaped fruits mature to orange-red shades » ; « Originating from Brazil (…) fruits that resemble bells » ; « Approximately 5,000 - 15,000 SHUs » — même lignée que `bishops-crown`.
+Fiches produit reportées :
+- [Christmas Bell Chilli Pepper Seed](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Christmas-Bell/) — Victoriana Nursery Gardens, Royaume-Uni, fiche semence
+  · Droits : **inspiration seule** (© Victoriana Nursery Gardens)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix £3.25 · espèce annoncée *C. baccatum* · « 5,000 - 15,000 SHU » (lu par script le 2026-09-20).
+
+## Fusionné depuis `glockenchili` (2026-09-22)
+Ce que disait la fiche `glockenchili` : **Glockenchili** (« piment cloche », nom allemand de Rühlemann's), *C. baccatum* à fruits en cloche = type **Bishop's Crown / Christmas Bell** ; page de catalogue sans description lisible (~20 graines). **À fusionner dans `bishops-crown`** (déjà sourcé).
+- [Glockenchili (Saatgut) — Rühlemann's Kräuter und Duftpflanzen](https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/glockenchili-saatgut) — Rühlemann's Kräuter und Duftpflanzen (Allemagne), fiche semence (niveau D, description non capturée)
+  · Droits : **inspiration seule (© Rühlemann's)**
+  · Pages : « Identité »
+  · Ce qu'on y prend : « Glockenchili (Saatgut) Capsicum baccatum (…) ~ 20 Samen » — type Bishop's Crown.
+Fiches produit reportées :
+- [Glockenchili (Saatgut)](https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/glockenchili-saatgut) — Rühlemann's, Allemagne, fiche semence
+  · Droits : **inspiration seule** (© Rühlemann's)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : nom et disponibilité seulement (lu par script le 2026-09-20).

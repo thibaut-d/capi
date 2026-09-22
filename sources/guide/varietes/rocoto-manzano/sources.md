@@ -35,3 +35,43 @@ lignée dans [rocoto-canario/sources.md](../rocoto-canario/sources.md)).
 - [Espinosa Torres 2010 — Cultivo en invernadero, postcosecha y mercado del chile manzano](https://repositorio.chapingo.edu.mx/items/2a36a8be-f35f-43cb-89ad-78a6bcb97314) — thèse Chapingo ★ · Droits : **inspiration seule** · optimum 15-22 °C et 60-80 % HR sous serre ; marchés Michoacán, Puebla, État de Mexico.
 - [Manual para la producción de chile manzano en el Valle del Mezquital (PDF)](https://www.uttt.edu.mx/publicaciones/Manual%20para%20la%20producci%C3%B3n%20de%20chile%20manzano%20en%20el%20Valle%20del%20Mezquital.pdf) — UTTT, espagnol · **non relue** (PDF > 10 Mo) · extrait : « entre 1 700 y 2 200 msnm … no es tolerante a heladas ».
 - [Barboza et al. 2022 — *C. pubescens* (Plazi)](https://tb.plazi.org/GgServer/html/70EEF32D59F72F60B94181F34E4C5D06) — CC BY 4.0 ★★★ · « Mexico : Chile (Morelos), Jalapeño, Perón, Manzano, Ciruelo (Laborde et al. 1982), Chile cera (Veracruz) ».
+
+## Fusionné depuis `manzano-rocotto` (2026-09-22)
+Ce que disait la fiche `manzano-rocotto` : **Manzano / Rocoto** (formes jaune, orange, rouge chez Bjarne's) = **rocoto** (*C. pubescens*, graines noires, Andes ; « manzano » = pomme ; le seul non-annuum cultivé commercialement au Mexique ; très tolérant au frais, buisson à pousses de 3 m). **À fusionner dans `rocoto-manzano` / `rocoto`** (doublon déjà signalé avec `rocotto-manzano`).
+- [Manzano / Rocotto - Gul](https://www.barney.dk/products/manzano-rocotto-gul) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité », « Ça résiste à quoi ? »
+  · Ce qu'on y prend : « en af de eneste der ikke tilhører C. Annuum Arten som dyrkes kommercielt i Mexico (…) Andesregionen. manzano betyder egentlig æble » ; « meget tolerant overfor kølige temperaturer » ; « udspringere på op til tre meter » ; « sorte frø » ; « Fås både i rød, orange og gul » — même lignée que `rocoto-manzano`.
+- [Manzano / Rocotto - Orange](https://www.barney.dk/products/manzano-rocotto-orange) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Variétés proches »
+  · Ce qu'on y prend : forme orange.
+Fiches produit reportées :
+- [Manzano / Rocotto - Gul](https://www.barney.dk/products/manzano-rocotto-gul) — Bjarne's frø og planter, Danemark, fiche semence
+  · Droits : **inspiration seule** (© Bjarne's frø og planter)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 18.00 · espèce annoncée *C. annuum* · forme « gul » (lu par script le 2026-09-20).
+- [Manzano / Rocotto - Orange](https://www.barney.dk/products/manzano-rocotto-orange) — Bjarne's frø og planter, Danemark, fiche semence
+  · Droits : **inspiration seule** (© Bjarne's frø og planter)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 18.00 · espèce annoncée *C. annuum* · forme « orange » (lu par script le 2026-09-20).
+- [Manzano / Rocotto - Rød](https://www.barney.dk/products/manzano-rocotto-roed) — Bjarne's frø og planter, Danemark, fiche semence
+  · Droits : **inspiration seule** (© Bjarne's frø og planter)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 20.00 · espèce annoncée *C. annuum* · forme « rod » (lu par script le 2026-09-20).
+
+## Fusionné depuis `rocotto-manzano` (2026-09-22)
+Ce que disait la fiche `rocotto-manzano` : **Rocoto Manzano Amarillo** = `rocoto-manzano` (forme jaune ; manzano = nom mexicain de *C. pubescens*, « piment pommier » — Wikipédia) : fruits en petit œuf jaune-orange au goût de pomme, force ~8, originaire des Andes, peu sensible au froid (Bjarne's, qui le classe à tort *C. annuum*). **À fusionner dans `rocoto-manzano`.**
+- [Capsicum pubescens](https://en.wikipedia.org/wiki/Capsicum_pubescens) — Wikipédia (en), article encyclopédique sur l'espèce (niveau E)
+  · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
+  · Pages : « Identité », « Force »
+  · Ce qu'on y prend : « The hairiness of the leaves, along with the black seeds, make Capsicum pubescens distinguishable (…) known only in cultivation (…) least widespread and most genetically distinct (…) rocoto in Peru and Ecuador (…) locoto in Bolivia and Argentina (…) in Mexico the term chile manzano » ; 2 400–250 000 SHU.
+- [Rocotto Manzano Amarillo - Chilli](https://www.barney.dk/products/rocotto-manzano-amarillo-chilli) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « En meget anvendt chilli i Mexico. Den har størrelse og form som et lille æg og modner i en gul-orange farve. De er rimelig stærke, omkring 8, og smager lidt af æble » (catégorie « Capsicum annuum » erronée) — même lignée que `rocoto-manzano`.
+Fiches produit reportées :
+- [Rocotto Manzano Amarillo - Chilli](https://www.barney.dk/products/rocotto-manzano-amarillo-chilli) — Bjarne's frø og planter, Danemark, fiche semence
+  · Droits : **inspiration seule** (© Bjarne's frø og planter)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 18.00 · forme « amarillo » (lu par script le 2026-09-20).

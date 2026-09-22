@@ -25,3 +25,15 @@ mentionnée avec Wikipédia PT).
   · **Licence : CC BY 2.0** · Usage : fruits dressés sur pied avec un tangara (déjà cité au niveau transversal).
 - [File:Pimenta malagueta.jpg](https://commons.wikimedia.org/wiki/File:Pimenta_malagueta.jpg) — João José da Silva Pereira (2024)
   · **Licence : CC BY-SA 3.0** · Usage : fruits (fiche variété).
+
+## Fusionné depuis `malaga-birds-eye` (2026-09-22)
+Ce que disait la fiche `malaga-birds-eye` : **Malaga Bird's Eye = Malagueta** (« l'un des piments les plus utilisés au Brésil, connu au Mozambique et au Portugal comme piri-piri » — Bjarne's) : *C. frutescens* buissonnant ≤ 80 cm, fruits ≤ 5 cm vert → rouge, 60 000–175 000 SHU. **À fusionner dans `malagueta`** (déjà sourcé) ; voir `malawi-birds-eye`.
+- [Malaga Birdseye - Capsicum frutescens](https://www.barney.dk/products/malaga-birds-eye-chilli) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité », « Le fruit », « Force »
+  · Ce qu'on y prend : « en af de mest anvendte chillier i Brazilien, men kendes også i Mozambique (…) og i Portugal, hvor den ofte anvendes som Piri-Piri » ; ≤ 80 cm ; « op til 5 cm lange » ; « 60.000 til 175.000 SCU » — même lignée que `malagueta`.
+Fiches produit reportées :
+- [Malaga Birds Eye - frutescens](https://www.barney.dk/products/malaga-birds-eye-chilli) — Bjarne's frø og planter, Danemark, fiche semence
+  · Droits : **inspiration seule** (© Bjarne's frø og planter)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 16.00 · espèce annoncée *C. frutescens* (lu par script le 2026-09-20).

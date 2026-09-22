@@ -50,3 +50,35 @@ Ce qu'on retient : La corne de taureau italienne : fruits de 20-25 cm, chair ép
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : trekkinggips le met dans son top 10 (« Corno di Torro »).
 - [Corno di Toro Giallo](https://chiliforum.hot-pain.de/threads/corno-di-toro-giallo.29009/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Bhut-Head « sehr angenehmes, süßes Paprikaaroma … aromatisch und süß » ; KorTex, négatif « flach-herber Geschmack … fadem bis hin zu muffigem Geschmack » — avis partagés dans le même fil.
+
+## Fusionné depuis `corno-de-toro` (2026-09-22)
+Ce que disait la fiche `corno-de-toro` : **Corno di Toro** (« Corno de Toro » chez Sea Spring, formes Red et Yellow ; alias Romano), poivron doux méditerranéen classique : *C. annuum* aux cônes allongés de ~19 cm vert → rouge ou jaune doré, juteux-sucrés ; plants moyens-hauts à soutenir, pots de 7,5–10 L ; la forme jaune a le **RHS AGM**. **À fusionner dans `corno-di-toro`** (déjà sourcé).
+- [Corno de Toro Red sweet pepper](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/corno-de-toro-red/) — Sea Spring Seeds (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2024 Sea Spring Farm)**
+  · Pages : « Identité », « Le fruit »
+  · Ce qu'on y prend : « classic Mediterranean sweet pepper (…) Sometimes known as "Romano" » ; « elongated cones and average about 19cm » ; vert → rouge ; pots 7,5–10 L — même lignée que `corno-di-toro`.
+- [Corno de Toro Yellow sweet pepper](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/corno-de-toro-yellow-sweet-pepper-seed/) — Sea Spring Seeds (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2024 Sea Spring Farm)**
+  · Pages : « Variétés proches »
+  · Ce qu'on y prend : forme jaune doré ; « RHS Award of Garden Merit ».
+Fiches produit reportées :
+- [Corno de Toro Red](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/corno-de-toro-red/) — Sea Spring Seeds, Royaume-Uni, fiche semence
+  · Droits : **inspiration seule** (© Sea Spring Seeds)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 2.20 GBP · espèce annoncée *C. annuum* · forme « red » (lu par script le 2026-09-20).
+- [Corno de Toro Yellow](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/corno-de-toro-yellow-sweet-pepper-seed/) — Sea Spring Seeds, Royaume-Uni, fiche semence
+  · Droits : **inspiration seule** (© Sea Spring Seeds)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 2.20 GBP · espèce annoncée *C. annuum* · forme « yellow » (lu par script le 2026-09-20).
+
+## Fusionné depuis `peperfrugt-corno-di-bue` (2026-09-22)
+Ce que disait la fiche `peperfrugt-corno-di-bue` : **Faux identifiant** (« Peperfrugt - Corno di Bue Rosso - ØKO », gamme **Sativa** bio) = **Corno di Bue** rouge, poivron corne de bœuf italien doux (Bjarne's, une ligne). **À fusionner dans `corno-di-toro`** (corno di bue = corno di toro/Romano, même type) ou `corno-di-bue` s'il existe.
+- [Peperfrugt - Corno Di Bue Rosso - ØKO](https://www.barney.dk/products/peperfrugt-cornodibuerosso-oeko) — Bjarne's frø og planter (Danemark), fiche semence (niveau D, gamme Sativa bio)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité »
+  · Ce qu'on y prend : « Velsmagende rød mild peberfrugt » ; Sativa — corne de bœuf rouge.
+Fiches produit reportées :
+- [Peperfrugt - Corno Di Bue Rosso - ØKO](https://www.barney.dk/products/peperfrugt-cornodibuerosso-oeko) — Bjarne's frø og planter, Danemark, fiche semence
+  · Droits : **inspiration seule** (© Bjarne's frø og planter)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 20.00 · forme « rosso » (lu par script le 2026-09-20).

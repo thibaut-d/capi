@@ -18,3 +18,15 @@ Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/cont
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Piri piri](https://en.wikipedia.org/wiki/Piri_piri) — Wikipédia, anglais (CC BY-SA 4.0) : *C. frutescens*, 50 000-175 000 SHU ; sauce portugaise et sud-africaine (Angola, Mozambique, Nando's) — rôle culinaire, pas de descripteur.
+
+## Fusionné depuis `pili-pili-l-authentique-africain-ardent` (2026-09-22)
+Ce que disait la fiche `pili-pili-l-authentique-africain-ardent` : **Pili Pili** = **Piri-piri** (`piri-piri` ; « pili pili » = graphie congolaise, Wikipédia) : cultivar de *C. frutescens* dérivé du malagueta, développé dans les anciennes colonies portugaises d'Afrique australe, 50 000–175 000 SHU (Wikipédia, mêmes chiffres qu'Inferno Peppers) ; petits cônes dressés de 2–4 cm vert → rouge vif, plant de 80–120 cm, base de la sauce piri-piri. **À fusionner dans `piri-piri`** (avec `african-birds-eye`).
+- [Graines de Pili Pili — L'authentique africain ardent](https://www.inferno-peppers.fr/produits/graines/10-graines-de-pili-pili) — Inferno Peppers (France), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Inferno Peppers)**
+  · Pages : « Le fruit », « La plante »
+  · Ce qu'on y prend : « Force : Forte à Intense (50 000 – 175 000 unités Scoville) Espèce : Capsicum frutescens Origine : Afrique (Mozambique, Angola) (…) Petits cônes érigés de 2 à 4 cm Hauteur du plant : 80 à 120 cm » — même lignée que `piri-piri`.
+Fiches produit reportées :
+- [Graines de Piment Pili Pili : L'Authentique Piment Africain Ardent](https://www.inferno-peppers.fr/produits/graines/10-graines-de-pili-pili) — Inferno Peppers, France, fiche semence
+  · Droits : **inspiration seule** (© Inferno Peppers)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 3,90 € · espèce annoncée *C. frutescens* (lu par script le 2026-09-20).

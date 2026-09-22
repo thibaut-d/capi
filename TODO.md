@@ -221,10 +221,18 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    affichées, générations incertaines et pages refusées notées (Pepperworld : Cloudflare même via
    Chrome ; thehotpepper, kingsseeds : 403). Gorol a retiré ses *C. recurvatum* et *C. schottianum*
    (populations hybrides) — fiches gardées comme espèces non disponibles.
-   **À faire ensuite (chantier 2, étapes 4 et 6) :**
-   - *Doublons et faux identifiants à fusionner* (règle MERGE + alias + suppression du dossier),
-     liste complète dans les messages de commit « Rares, lot 20 » à « lot 46 » et dans chaque
-     `sources.md` concerné (« **À fusionner dans `…`** ») ; les plus nombreux : préfixes de Bjarne's
+   **Fait le 2026-09-22 dans la foulée :** 60 non-semences retirées (étape 6, `seed-catalogues-exclusions.json`)
+   et **169 doublons fusionnés** (étape 4, `tmp/merge-dups.py` : contenu reporté dans une section
+   « Fusionné depuis `…` » de la lignée canonique, alias dans `variety-ids.json`, clé dans MERGE,
+   dossier supprimé, en-têtes recalculés sur les lignées régénérées) — 1 801 → 1 572 identifiants,
+   lignées 2 447 → 2 214, `check-variety-ids` vert. **Restent à décider (pas fusionnés) :** sweet-pimientos
+   (→ piquillo, sans dossier), mexibell (auto-référence), navaho / navajo-l-heritage-authentique-du-sud
+   (choisir un slug `navajo`), le groupe elephant-ear / elephants-ear / elephants-ear-red-038 →
+   elefantore-peber-slonovo-uvo (à renommer `slonovo-uvo` d'abord), 7-pot-congo-sr-gigantic /
+   7-pot-gigantic-congo-sr (alerte du script).
+   - *Doublons et faux identifiants* — méthode et liste d'origine (règle MERGE + alias + suppression du
+     dossier) dans les messages de commit « Rares, lot 20 » à « lot 46 » et, pour chaque fusion, dans
+     la section « Fusionné depuis » de la canonique ; les plus nombreux : préfixes de Bjarne's
      (`peber-*`, `peberfrugt-*`, `chilipeber-*`, `jannen-chilipensas-*`), suffixes Pepperworld
      (`*-chilliseeds`), graphies (`praire-fire`, `tazmanian`, `passillia-bajio`, `rocto-montufar`,
      `pickergills`, `satan-39-s-kiss`, `yala-038-rela`), formes de couleur (Peter Pepper ×3,

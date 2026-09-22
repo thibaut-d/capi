@@ -65,3 +65,15 @@ Mexique et d'Amérique centrale » dans `../sources.md`.
   · **Licence : CC BY-SA 3.0** · Usage : fruits (alternative).
 
 - [USDA Forest Service — Chiltepine or Bird Pepper (Sky Islands)](https://www.fs.usda.gov/wildflowers/beauty/Sky_Islands/plants/Capsicum_annuum/index.shtml) — capture Wayback 2026-04-08 · Relue : oui — `obs-chiltepin-usda-fs` · domaine public probable · « often found under larger shrubs on near rocks where they receive some protection from frost » ; fruits dressés, dispersés par les oiseaux. (Remplace la ligne « non relue » ci-dessus.)
+
+## Fusionné depuis `tepin` (2026-09-22)
+Ce que disait la fiche `tepin` : **Tepin / Chiltepin** = `chiltepin` (*C. annuum* var. *glabriusculum*, piment sauvage du sud de l'Amérique du Nord, 20 000–140 000 SHU, chaleur « arrebatado » intense mais brève — Wikipédia) : South Devon le présente comme « le piment sauvage mexicain d'origine dont descendent la plupart des piments modernes », germination réputée difficile, tiges fines, feuilles très fines, billes de 7–8 mm tardives. **À fusionner dans `chiltepin`.**
+- [Tepin Chilli Seeds](https://southdevonchillifarm.co.uk/products/tepin) — South Devon Chilli Farm (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 South Devon Chilli Farm)**
+  · Pages : « Identité », « La plante », « Le fruit »
+  · Ce qu'on y prend : « This is the original wild Mexican chilli from which most modern chillies originate. It is notorious for being difficult to germinate (…) The hot fruits are tiny globes (7-8mm diameter) and don't appear until late in the season » ; « Capsicum annuum var. glabriusculum » — même taxon que `chiltepin`.
+Fiches produit reportées :
+- [Tepin Chilli Seeds](https://southdevonchillifarm.co.uk/products/tepin) — South Devon Chilli Farm, Royaume-Uni, fiche semence
+  · Droits : **inspiration seule** (© South Devon Chilli Farm)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 4.00 · espèce annoncée *C. annuum* (lu par script le 2026-09-20).

@@ -20,3 +20,39 @@ Ce qu'on retient : Le piment à frire italien (Toscane, Campanie), aussi vendu �
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - Wikipédia « Friggitello » (déjà citée ci-dessus) entrée comme observation, polarité neutre : « mild with a slight heat and a hint of bitterness » — non noté tant qu'une source ne dit pas que le goût est un motif de culture.
 - [Friggitello](https://chiliforum.hot-pain.de/threads/friggitello.28888/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : mph « ähnlich Paprika » — description, pas de jugement : toujours non noté.
+
+## Fusionné depuis `friggitelli` (2026-09-22)
+Ce que disait la fiche `friggitelli` : **Friggitelli** (pluriel de friggitello), poivrons à frire italiens (*C. annuum*, 100–500 SHU — Wikipédia ; alias Golden Greek / Tuscan pepper / « pepperoncini » aux États-Unis) : fruits effilés cueillis verts, parois fines, frits à l'huile d'olive (Red Dragon). **À fusionner dans `friggitello`** (avec `pepperoncini`, `golden-greek-peperoncini`).
+- [Friggitelli Sweet Pepper Seeds](https://www.reddragonseeds.co.uk/shop/friggitelli-sweet-pepper-seeds/) — Red Dragon Seeds (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Red Dragon Seeds)**
+  · Pages : « Le fruit », « En cuisine »
+  · Ce qu'on y prend : « classic Italian sweet frying peppers, producing elongated, tapered fruits traditionally harvested while green » ; « thin, tender walls » — même lignée que `friggitello`.
+Fiches produit reportées :
+- [Friggitelli Sweet Pepper Seeds](https://www.reddragonseeds.co.uk/shop/friggitelli-sweet-pepper-seeds/) — Red Dragon Seeds, Royaume-Uni, fiche semence
+  · Droits : **inspiration seule** (© Red Dragon Seeds)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 3.99 GBP (lu par script le 2026-09-20).
+
+## Fusionné depuis `peperone-frigitello` (2026-09-22)
+Ce que disait la fiche `peperone-frigitello` : **Peperone Frigitello** = **Friggitello** (`friggitello`, Wikipédia lot 29 : *C. annuum* doux, 100–500 SHU) : heirloom napolitain, plant touffu à fruits moyens coniques cueillis verts, frits à l'huile ; légende d'introduction par des moines français près du Sarno (Bjarne's, non sourcée). **À fusionner dans `friggitello`.**
+- [Peper - Peperone frigitello](https://www.barney.dk/products/peper-peperone-frigitello) — Bjarne's frø og planter (Danemark), fiche semence (niveau D)
+  · Droits : **inspiration seule (© 2026 Bjarne's frø og planter)**
+  · Pages : « Identité », « Histoire », « En cuisine »
+  · Ce qu'on y prend : « En meget elsket italiensk kulturarvssort (heirloom) fra Napoli (…) Ifølge kilder er sorten introduceret af franske munke (…) Det første kloster blev opført ved Sarno floden » — même lignée que `friggitello`.
+Fiches produit reportées :
+- [Peper - Peperone frigitello](https://www.barney.dk/products/peper-peperone-frigitello) — Bjarne's frø og planter, Danemark, fiche semence
+  · Droits : **inspiration seule** (© Bjarne's frø og planter)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 22.00 · type traditionnel / heirloom (lu par script le 2026-09-20).
+
+## Fusionné depuis `peperoni-friggitelli` (2026-09-22)
+Ce que disait la fiche `peperoni-friggitelli` : **Peperoni Friggitelli** = **Friggitello** (`friggitello`) : *C. annuum* italien doux à fruits allongés légèrement effilés, à paroi fine, cueillis verts et frits entiers à l'huile d'olive (Red Dragon, « Also known as: Friggitelli, Italian Frying Pepper »). **À fusionner dans `friggitello`.**
+- [Peperoni Friggitelli Chilli Seeds](https://www.reddragonseeds.co.uk/shop/peperoni-friggitelli-chilli-seeds/) — Red Dragon Seeds (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Red Dragon Seeds)**
+  · Pages : « Identité », « Le fruit », « En cuisine »
+  · Ce qu'on y prend : « classic Italian sweet frying peppers, commonly known simply as Friggitelli (…) elongated, slightly tapered green fruits which will eventually ripen red but are traditionally picked and cooked while still green » ; « Species: Capsicum annuum Heat: Sweet / Mild » — même lignée que `friggitello`.
+Fiches produit reportées :
+- [Peperoni Friggitelli Chilli Seeds](https://www.reddragonseeds.co.uk/shop/peperoni-friggitelli-chilli-seeds/) — Red Dragon Seeds, Royaume-Uni, fiche semence
+  · Droits : **inspiration seule** (© Red Dragon Seeds)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 3.99 GBP (lu par script le 2026-09-20).

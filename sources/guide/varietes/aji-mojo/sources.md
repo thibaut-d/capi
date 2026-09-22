@@ -11,11 +11,22 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
   · Pages : « Identité », « Le fruit », « Goût », « Ça résiste à quoi ? »
   · Ce qu'on y prend : « long, slender, slightly curved red pods — 10–15 cm » ; « citrus up front, a tropical fruitiness behind it, and a mild-to-medium warmth » ; « notably willing in a cool Finnish season, still setting fruit when other baccatums slow down » ; « steady, heavy cropper » ; très facile.
 
+## Fusionné depuis `aji-mojo-bulk-min-500` (2026-09-22)
+Ce que disait la fiche `aji-mojo-bulk-min-500` : **Faux identifiant** : sachet vrac (≥ 500 graines) de l'**Ají Mojo** de Fatalii. **À fusionner dans `aji-mojo`.**
+- [Aji Mojo (Bulk Seeds, min. 500 seeds)](https://fataliiseeds.net/product/aji-mojo-bulk-seeds-min-500-seeds/) — Fatalii Seeds (Jukka Kilpinen, Finlande), fiche de conditionnement vrac (niveau D)
+  · Droits : **inspiration seule (© Fatalii Seeds)**
+  · Pages : « Identité »
+  · Ce qu'on y prend : même variété que `aji-mojo`, vendue par 500 graines et plus.
+
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Aji Mojo](https://fataliiseeds.net/product/aji-mojo/) — Fatalii Seeds, Finlande, fiche semence
   · Droits : **inspiration seule** (© Fatalii Seeds)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 3.90 EUR · espèce annoncée *C. baccatum* (lu par script le 2026-09-20).
+- [Aji Mojo – Bulk Seeds (Min. 500 seeds)](https://fataliiseeds.net/product/aji-mojo-bulk-seeds-min-500-seeds/) — Fatalii Seeds, Finlande, fiche semence
+  · Droits : **inspiration seule** (© Fatalii Seeds)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 89.00 EUR · espèce annoncée *C. baccatum* (lu par script le 2026-09-20).
 
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.

@@ -11,8 +11,30 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
   · Pages : « Identité », « Stabilité »
   · Ce qu'on y prend : « Interesting variety from Australia, we don't have much information, but this years grow, some plants grew red pods, some plants white pods and some plants orange pods (…) Probably unstable ».
 
+## Fusionné depuis `fruitgum-red-multicoloured` (2026-09-22)
+Ce que disait la fiche `fruitgum-red-multicoloured` : **FruitGum Red** = ségrégation rouge de la lignée australienne **FruitGum** (plants rouges, blancs ou orange dans un même semis — instable). **À fusionner avec `fruitgum-orange-multicoloured` / `fruitgum-white-multicoloured`.**
+- [FruitGum Red Multicoloured Chilli Seeds](https://www.reddragonseeds.co.uk/shop/fruitgum-red-multicoloured-chilli-seeds/) — Red Dragon Seeds (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Red Dragon Seeds)**
+  · Pages : « Identité », « Stabilité »
+  · Ce qu'on y prend : « some plants grew red pods, some plants white pods and some plants orange pods » — même lot que les autres FruitGum.
+
+## Fusionné depuis `fruitgum-white-multicoloured` (2026-09-22)
+Ce que disait la fiche `fruitgum-white-multicoloured` : **FruitGum White** = ségrégation blanche de la lignée australienne **FruitGum** (instable). **À fusionner avec `fruitgum-orange-multicoloured` / `fruitgum-red-multicoloured`.**
+- [FruitGum White Multicoloured Chilli Seeds](https://www.reddragonseeds.co.uk/shop/fruitgum-white-multicoloured-chilli-seeds/) — Red Dragon Seeds (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Red Dragon Seeds)**
+  · Pages : « Identité », « Stabilité »
+  · Ce qu'on y prend : « some plants grew red pods, some plants white pods and some plants orange pods » — même lot que les autres FruitGum.
+
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [FruitGum Orange Multicoloured Chilli Seeds](https://www.reddragonseeds.co.uk/shop/fruitgum-orange-multicoloured-chilli-seeds/) — Red Dragon Seeds, Royaume-Uni, fiche semence
+  · Droits : **inspiration seule** (© Red Dragon Seeds)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 3.99 GBP (lu par script le 2026-09-20).
+- [FruitGum Red Multicoloured Chilli Seeds](https://www.reddragonseeds.co.uk/shop/fruitgum-red-multicoloured-chilli-seeds/) — Red Dragon Seeds, Royaume-Uni, fiche semence
+  · Droits : **inspiration seule** (© Red Dragon Seeds)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 3.99 GBP (lu par script le 2026-09-20).
+- [FruitGum White Multicoloured Chilli Seeds](https://www.reddragonseeds.co.uk/shop/fruitgum-white-multicoloured-chilli-seeds/) — Red Dragon Seeds, Royaume-Uni, fiche semence
   · Droits : **inspiration seule** (© Red Dragon Seeds)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 3.99 GBP (lu par script le 2026-09-20).
