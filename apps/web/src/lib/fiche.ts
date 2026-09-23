@@ -15,7 +15,7 @@ type AccentTag = 'red' | 'orange' | 'yellow' | 'green' | 'purple' | 'brown' | 'w
 type LevelTag = NonNullable<Traits['heatTolerance']>['level'];
 type LightLevel = NonNullable<Traits['lightNeed']>['level'];
 type FrostLevel = NonNullable<Traits['frostTolerance']>['level'];
-type MaturationFrom = Traits['maturationDays']['from'];
+type MaturationFrom = NonNullable<Traits['maturationDays']>['from'];
 type Market = NonNullable<Variety['market']>;
 type Stability = Market['stability'];
 type MarketTier = Market['tier'];
@@ -67,6 +67,23 @@ export const readLabel = (label: string, estimated = false): { text: string; til
   }
   return { text: text.trim(), tilde };
 };
+
+/**
+ * Les trois états d'une valeur à l'écran (décision du propriétaire, 2026-09-23).
+ *
+ * - **sourcée** : la valeur nue, avec sa note habituelle (repère d'échelle, base de mesure) ;
+ * - **estimée** : « ~ valeur », et la **raison à côté, dans le flux** — jamais repliée derrière un
+ *   « Détails ». La raison remplace la note habituelle : elle est plus importante ;
+ * - **absente** : pas de ligne du tout, et c'est l'appelant qui ne l'ajoute pas.
+ *
+ * Ce qui est interdit : afficher une valeur estimée comme un fait. Le « ~ » tient en un caractère,
+ * il passe partout — sur la carte comme sur la fiche longue.
+ */
+export type EstimateMark = { estimated?: boolean | undefined } | undefined;
+export const shown = (
+  value: string, mark: EstimateMark, why?: string | undefined, note?: string | undefined,
+): { value: string; note: string | undefined } =>
+  (mark?.estimated === true ? { value: `~ ${value}`, note: why ?? note } : { value, note });
 
 /** Le sur-titre d'une fiche ou d'une carte : « Capsicum chinense », ou le mot d'une espèce non dite. */
 export const speciesKicker = (species: string | undefined, otherLabel: string): string =>

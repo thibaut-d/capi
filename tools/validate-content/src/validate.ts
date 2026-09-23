@@ -20,7 +20,44 @@ export type ValidateOptions = {
 
 /** Couverture i18n du contenu (décision du 2026-09-22) : un compte, jamais une porte fermée. */
 export type Coverage = { texts: number; withoutEnglish: number };
-export type ValidateResult = { errors: string[]; warnings: string[]; coverage: Coverage };
+/**
+ * L'état des valeurs des fiches (décision du propriétaire, 2026-09-23) : sourcée, estimée et
+ * marquée, ou sans provenance. Un compte, pas une porte : il dit au rédacteur où en est le
+ * catalogue.
+ */
+export type Provenance = { sourced: number; estimated: number; unsourced: number };
+export type ValidateResult = { errors: string[]; warnings: string[]; coverage: Coverage; provenance: Provenance };
+
+/**
+ * Les valeurs d'une fiche dont on suit la provenance : celles qui s'affichent comme un chiffre ou
+ * un niveau, et qu'un lecteur prendrait pour un fait. Le chemin est celui qu'on écrit dans
+ * `sources[].supports`.
+ */
+const TRAIT_KEYS = [
+  'lightNeed', 'coldTolerance', 'frostTolerance', 'heatTolerance', 'shortSeason', 'maturationDays',
+  'flowerDays', 'rootVolume', 'potMinL', 'potRecommendedL', 'pruningTolerance', 'droughtTolerance',
+  'waterloggingTolerance', 'lowFertilityTolerance', 'saltTolerance', 'lateSeason', 'diseaseResistance', 'perennial',
+] as const;
+
+/** Les valeurs présentes sur une fiche, avec leur chemin et leur marquage d'estimation. */
+export function provenanceValues(v: Variety): { path: string; estimated: boolean }[] {
+  const out: { path: string; estimated: boolean }[] = [];
+  const add = (path: string, value: { estimated?: boolean | undefined } | undefined) => {
+    if (value) out.push({ path, estimated: value.estimated === true });
+  };
+  add('plant.heightCm', v.plant?.heightCm);
+  add('plant.widthCm', v.plant?.widthCm);
+  add('fruit.sizeCm', v.fruit?.sizeCm);
+  // `scovilleShu` porte sa provenance dans `basis` : « estimated » est une estimation marquée.
+  if (v.chili?.scovilleShu) out.push({ path: 'chili.scovilleShu', estimated: v.chili.scovilleShu.basis === 'estimated' });
+  const traits = v.traits as Record<string, { estimated?: boolean | undefined } | undefined> | undefined;
+  for (const key of TRAIT_KEYS) add(`traits.${key}`, traits?.[key]);
+  return out;
+}
+
+/** Une source soutient un chemin quand elle cite ce chemin, un de ses parents ou un de ses enfants. */
+export const supportsPath = (supports: readonly string[], path: string): boolean =>
+  supports.some((s) => s === path || path.startsWith(`${s}.`) || s.startsWith(`${path}.`));
 
 /**
  * Le niveau de § 0.2, recalculé : on compte les fournisseurs dont le **type du référentiel** est
@@ -155,6 +192,7 @@ export function blockTexts(block: Page['body'][number]): LocalizedText[] {
 
 export function validateContent(c: Content, opts: ValidateOptions): ValidateResult {
   const errors: string[] = []; const warnings: string[] = [];
+  const provenance: Provenance = { sourced: 0, estimated: 0, unsourced: 0 };
   const pageIds = new Set(c.pages.map((p) => p.id)); const varietyIds = new Set(c.varieties.map((v) => v.id));
   const glossaryIds = new Set(c.glossary.map((g) => g.id));
   const breederIds = new Set(opts.refs.breeders.map((b) => b.id));
@@ -324,6 +362,24 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
       if (expected) warnings.push(`variété ${v.id} : scores.heat manque alors que ${shu.range[0]} SHU donne « ${expected.score} ${expected.label} » (la fiche reste publiable sans note de force)`);
     }
 
+    // — Les trois états d'une valeur (décision du propriétaire, 2026-09-23) : sourcée, estimée et
+    //   marquée, ou absente. Ce qui est interdit, c'est une valeur qui se présente comme un fait.
+    for (const { path, estimated } of provenanceValues(v)) {
+      if (estimated) { provenance.estimated += 1; continue; }
+      if (v.sources.some((s) => supportsPath(s.supports, path))) { provenance.sourced += 1; continue; }
+      provenance.unsourced += 1;
+      warnings.push(`variété ${v.id} : ${path} — valeur sans provenance : source-la (ajoute « ${path} » aux « supports » d'une source) ou marque-la estimée (« estimated »: true, « basis », « why »)`);
+    }
+    // Une note d'axe estimée dit d'où vient l'estimation : les scripts d'axes écrivent
+    // « estimé d'après … » dans le `why`. Une note estimée muette présenterait un report comme une
+    // mesure. (La note elle-même est recopiée : c'est le fichier de scores qu'il faudrait corriger.)
+    for (const [key, s] of Object.entries(v.scores ?? {})) {
+      if (!s || s.estimated !== true) continue;
+      if (!/estim/i.test(s.why?.fr ?? '')) {
+        errors.push(`variété ${v.id} : scores.${key} est estimée mais son « why » ne dit pas d'où vient l'estimation (attendu « estimé d'après … ») — recopie la ligne de refs/scores, elle le dit`);
+      }
+    }
+
     // § 3.1 — le libellé d'une note appartient à la liste fermée de son axe, aux ornements près.
     for (const [key, s] of Object.entries(v.scores ?? {})) {
       if (!s) continue;
@@ -402,5 +458,5 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
       else inPath.set(id, p.id);
     }
   }
-  return { errors, warnings, coverage };
+  return { errors, warnings, coverage, provenance };
 }

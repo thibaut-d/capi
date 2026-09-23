@@ -63,6 +63,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 .info-row__label { font-weight: 700; font-size: var(--font-size-md); min-width: 0; overflow-wrap: break-word; }
 .info-row__value { font-weight: 700; font-size: var(--font-size-md); text-align: right; min-width: 0; overflow-wrap: break-word; }
 .info-row__note { display: block; font-weight: 400; font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+/* La précision d'une valeur (repère, provenance, raison d'une estimation) occupe la largeur de la
+   ligne sous la valeur : dans la colonne de droite, une phrase se hacherait à un mot par ligne. */
+.info-row__valuenote { grid-column: 2 / -1; text-align: right; font-weight: 400; font-size: var(--font-size-xs); color: var(--color-ink-muted); min-width: 0; overflow-wrap: break-word; }
 .info-row__link { display: block; font-size: var(--font-size-xs); font-weight: 400; }
 /* Verdict ✅ / ⚠️ / ❌ : toujours doublé du mot, jamais seul (voir VerdictRow.astro) */
 .verdict { margin-right: var(--space-xs); }

@@ -45,7 +45,9 @@
   },
 
   "traits": {
-    "maturationDays": { "range": [0, 0], "from": "sowing" }
+    "_les-trois-etats": "1. SOURCÉE : la valeur nue, et son chemin cité dans les « supports » d'une source (« maturationDays » ci-dessous). 2. ESTIMÉE : « estimated » + « basis » + « why », affichée « ~ valeur » avec sa raison (« coldTolerance » ci-dessous). 3. ABSENTE : le champ n'est pas écrit du tout — il n'y a volontairement ni « lightNeed », ni « pruningTolerance », ni « perennial » ici. Supprime cette ligne.",
+    "maturationDays": { "range": [0, 0], "from": "sowing" },
+    "coldTolerance": { "level": "medium", "estimated": true, "basis": "species", "why": { "fr": "estimé d'après l'espèce <espèce> : <le raisonnement, en clair>" } }
   },
 
   "strengths": [
@@ -85,6 +87,6 @@
   },
 
   "sources": [
-    { "title": "<Titre de la source (éditeur)>", "url": "<URL ouverte et lue>", "supports": ["identity", "chili.scovilleShu"] }
+    { "title": "<Titre de la source (éditeur)>", "url": "<URL ouverte et lue>", "supports": ["identity", "chili.scovilleShu", "traits.maturationDays"] }
   ]
 }

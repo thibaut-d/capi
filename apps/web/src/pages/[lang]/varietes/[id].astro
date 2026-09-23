@@ -33,7 +33,7 @@ import {
   HEAT_KEY, LICENSE_KEY, LIGHT_KEY, PRUNING_KEY, REASON_KEY, RESIST_KEY, ROLE_KEY, SEEDS_KEY,
   SHORT_SEASON_KEY, STABILITY_KEY, TIER_KEY, VERDICT_BY_HEAT, VERDICT_BY_LEVEL, VERDICT_BY_SEEDS,
   accentFrom, ccLabel, countedSuppliers, fill, initials, joinNames, orderSuppliers, readLabel,
-  regionName, scaleReference, shipping, slugTitle, speciesKicker, type Verdict,
+  regionName, scaleReference, shipping, shown, slugTitle, speciesKicker, type Verdict,
 } from '../../../lib/fiche';
 import { varietySummaryProps } from '../../../lib/variety-card';
 
@@ -171,18 +171,27 @@ const scoreSources = sourcesFor(['scores', 'chili.scovilleShu']);
 const traitSources = sourcesFor(['traits', 'evidence']);
 
 // — En chiffres (quatre cartes) —
-const est = (path: string) => v.estimated.includes(path);
-const tilde = (path: string, value: string) => (est(path) ? `~ ${value}` : value);
+// Les trois états d'une valeur (décision du propriétaire, 2026-09-23) : `shown` pose le « ~ » et
+// met la raison de l'estimation **dans le flux**, à la place de la note habituelle. La liste
+// `estimated: []` de chemins n'existe plus : chaque valeur porte son propre marqueur.
+/** La raison d'une estimation, traduite, ou rien quand la valeur n'est pas estimée. */
+const whyOf = (mark: { estimated?: boolean | undefined; why?: Parameters<typeof pick>[0] | undefined } | undefined) =>
+  (mark?.estimated === true && mark.why ? p(mark.why) : undefined);
 type Stat = { icon: string; label: string; value: string; note: string | undefined };
 const stats: Stat[] = [];
 if (v.plant) {
   const ref = scaleReference(crop.scaleReferences.plantHeightCm, v.plant.heightCm.range[1]);
-  stats.push({ icon: 'herb', label: T('height'), value: `${range(v.plant.heightCm.range)} cm`, note: ref ? p(ref) : undefined });
+  stats.push({ icon: 'herb', label: T('height'), ...shown(`${range(v.plant.heightCm.range)} cm`, v.plant.heightCm, whyOf(v.plant.heightCm), ref ? p(ref) : undefined) });
 }
-if (v.traits) {
-  stats.push({ icon: 'timer', label: T('maturation'), value: `${range(v.traits.maturationDays.range)} ${T('daysShort')}`, note: T(FROM_KEY[v.traits.maturationDays.from]) });
-  if (v.traits.potMinL) stats.push({ icon: 'pot', label: T('potMin'), value: tilde('potMinL', `${num(v.traits.potMinL.value)} L`), note: T('forProducing') });
-  if (v.traits.potRecommendedL) stats.push({ icon: 'pot', label: T('potRecommended'), value: tilde('potRecommendedL', `${range(v.traits.potRecommendedL.range)} L`), note: est('potRecommendedL') ? T('estimated') : undefined });
+if (v.traits?.maturationDays) {
+  const md = v.traits.maturationDays;
+  stats.push({ icon: 'timer', label: T('maturation'), ...shown(`${range(md.range)} ${T('daysShort')}`, md, whyOf(md), T(FROM_KEY[md.from])) });
+}
+if (v.traits?.potMinL) {
+  stats.push({ icon: 'pot', label: T('potMin'), ...shown(`${num(v.traits.potMinL.value)} L`, v.traits.potMinL, whyOf(v.traits.potMinL), T('forProducing')) });
+}
+if (v.traits?.potRecommendedL) {
+  stats.push({ icon: 'pot', label: T('potRecommended'), ...shown(`${range(v.traits.potRecommendedL.range)} L`, v.traits.potRecommendedL, whyOf(v.traits.potRecommendedL)) });
 }
 
 // — La plante, le fruit, la fleur : images et leurs pastilles CC, dans l'ordre d'affichage —
@@ -205,6 +214,33 @@ const tr = v.traits;
 // Combien de lignes la section « Culture » aurait vraiment : sans aucune, elle ne s'affiche pas
 // (une carte vide ne se publie pas, et un trait sans source n'est pas écrit).
 const cultureRows = [tr?.lightNeed, tr?.heatTolerance, tr?.coldTolerance, tr?.shortSeason, tr?.droughtTolerance, v.market].filter(Boolean).length;
+// Les lignes de « Culture », construites ici pour que chacune passe par `shown` : une valeur
+// estimée sort « ~ … » avec sa raison en note, dans le flux.
+type CultureRow = { icon: string; label: string; value: string; valueNote: string | undefined; verdict: Verdict | undefined };
+const cultureRowList: CultureRow[] = [];
+if (tr?.lightNeed) {
+  const s = shown(T(LIGHT_KEY[tr.lightNeed.level]), tr.lightNeed, whyOf(tr.lightNeed), tr.lightNeed.ppfdMin ? fill(T('ppfdMin'), { n: num(tr.lightNeed.ppfdMin) }) : undefined);
+  cultureRowList.push({ icon: 'sun', label: T('light'), value: s.value, valueNote: s.note, verdict: undefined });
+}
+if (tr?.heatTolerance) {
+  const s = shown(T(HEAT_KEY[tr.heatTolerance.level]), tr.heatTolerance, whyOf(tr.heatTolerance));
+  cultureRowList.push({ icon: 'thermometer', label: T('heat'), value: s.value, valueNote: s.note, verdict: VERDICT_BY_HEAT[tr.heatTolerance.level] });
+}
+if (tr?.coldTolerance) {
+  const s = shown(T(COLD_KEY[tr.coldTolerance.level]), tr.coldTolerance, whyOf(tr.coldTolerance), tr.coldTolerance.minNightC ? fill(T('nightMin'), { n: num(tr.coldTolerance.minNightC) }) : undefined);
+  cultureRowList.push({ icon: 'snowflake', label: T('coolNights'), value: s.value, valueNote: s.note, verdict: VERDICT_BY_LEVEL[tr.coldTolerance.level] });
+}
+if (tr?.shortSeason) {
+  const s = shown(T(SHORT_SEASON_KEY[tr.shortSeason.level]), tr.shortSeason, whyOf(tr.shortSeason));
+  cultureRowList.push({ icon: 'hourglass', label: T('shortSummer'), value: s.value, valueNote: s.note, verdict: VERDICT_BY_LEVEL[tr.shortSeason.level] });
+}
+if (tr?.droughtTolerance) {
+  const s = shown(T(DROUGHT_KEY[tr.droughtTolerance.level]), tr.droughtTolerance, whyOf(tr.droughtTolerance));
+  cultureRowList.push({ icon: 'droplet', label: T('water'), value: s.value, valueNote: s.note, verdict: undefined });
+}
+if (v.market) {
+  cultureRowList.push({ icon: 'flower', label: T('seeds'), value: T(SEEDS_KEY[v.market.stability]), valueNote: undefined, verdict: VERDICT_BY_SEEDS[v.market.stability] });
+}
 
 // — La plante : les lignes viennent des traits, l'image n'est qu'un bonus. Une photo absente ne
 //   doit jamais faire disparaître une donnée : la section existe dès qu'une ligne existe.
@@ -215,13 +251,14 @@ if (v.plant) plantRows.push({ icon: 'tree', label: T('habit'), value: p(v.plant.
 // Chaque trait est facultatif depuis le 2026-09-23 (un trait sans source ne s'écrit pas) : une
 // ligne n'existe que si la donnée existe, et une section vide ne s'affiche pas du tout.
 if (tr?.perennial) {
-  plantRows.push({ icon: 'recycle', label: T('perennial'), value: tr.perennial.value ? T('yes') : T('no'), verdict: tr.perennial.value ? 'yes' : 'no', valueNote: undefined });
+  const s = shown(tr.perennial.value ? T('yes') : T('no'), tr.perennial, whyOf(tr.perennial));
+  plantRows.push({ icon: 'recycle', label: T('perennial'), value: s.value, verdict: tr.perennial.value ? 'yes' : 'no', valueNote: s.note });
 }
 if (tr?.pruningTolerance) {
+  const s = shown(T(PRUNING_KEY[tr.pruningTolerance.level]), tr.pruningTolerance, whyOf(tr.pruningTolerance), tr.pruningTolerance.note ? p(tr.pruningTolerance.note) : undefined);
   plantRows.push({
-    icon: 'scissors', label: T('acceptsPruning'), value: T(PRUNING_KEY[tr.pruningTolerance.level]),
-    verdict: VERDICT_BY_LEVEL[tr.pruningTolerance.level],
-    valueNote: tr.pruningTolerance.note ? p(tr.pruningTolerance.note) : undefined,
+    icon: 'scissors', label: T('acceptsPruning'), value: s.value,
+    verdict: VERDICT_BY_LEVEL[tr.pruningTolerance.level], valueNote: s.note,
   });
 }
 
@@ -229,24 +266,20 @@ if (tr?.pruningTolerance) {
 type Resist = { icon: string; label: string; value: string; verdict: Verdict | undefined; provenance: string | undefined };
 const resistances: Resist[] = [];
 if (tr?.heatTolerance) {
-  resistances.push({
-    icon: 'hotface', label: T('heatwave'), value: T(RESIST_KEY[tr.heatTolerance.level]),
-    verdict: VERDICT_BY_LEVEL[tr.heatTolerance.level],
-    provenance: tr.heatTolerance.maxDayC ? fill(T('dayMax'), { n: num(tr.heatTolerance.maxDayC) }) : est('heatTolerance') ? T('estimated') : undefined,
-  });
+  const s = shown(T(RESIST_KEY[tr.heatTolerance.level]), tr.heatTolerance, whyOf(tr.heatTolerance), tr.heatTolerance.maxDayC ? fill(T('dayMax'), { n: num(tr.heatTolerance.maxDayC) }) : undefined);
+  resistances.push({ icon: 'hotface', label: T('heatwave'), value: s.value, verdict: VERDICT_BY_LEVEL[tr.heatTolerance.level], provenance: s.note });
 }
 if (tr?.droughtTolerance) {
-  resistances.push({
-    icon: 'desert', label: T('drought'), value: tilde('droughtTolerance', T(RESIST_KEY[tr.droughtTolerance.level])),
-    verdict: VERDICT_BY_LEVEL[tr.droughtTolerance.level], provenance: est('droughtTolerance') ? T('estimated') : undefined,
-  });
+  const s = shown(T(RESIST_KEY[tr.droughtTolerance.level]), tr.droughtTolerance, whyOf(tr.droughtTolerance));
+  resistances.push({ icon: 'desert', label: T('drought'), value: s.value, verdict: VERDICT_BY_LEVEL[tr.droughtTolerance.level], provenance: s.note });
 }
 if (tr?.frostTolerance) {
   const fs = v.evidence?.frostSurvival;
+  const s = shown(T(FROST_KEY[tr.frostTolerance.level]), tr.frostTolerance, whyOf(tr.frostTolerance), fs ? `${T('observed')} · ${fs.grade}` : undefined);
   resistances.push({
-    icon: 'ice', label: T('frost'), value: T(FROST_KEY[tr.frostTolerance.level]),
+    icon: 'ice', label: T('frost'), value: s.value,
     verdict: tr.frostTolerance.level === 'none' ? 'no' : tr.frostTolerance.level === 'hardy' ? 'yes' : 'warn',
-    provenance: fs ? `${T('observed')} · ${fs.grade}` : undefined,
+    provenance: s.note,
   });
 }
 // Détails des résistances : les justifications de traits et les réserves des preuves, rien d'autre.
@@ -447,9 +480,9 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
             {tr && (
               <>
                 <p class="details__head">{T('preciseNumbers')}</p>
-                <p class="details__fact"><b>{T('maturation')}</b> — {range(tr.maturationDays.range)} {T('daysUnit')} {T(FROM_KEY[tr.maturationDays.from])}</p>
-                {tr.potMinL && <p class="details__fact"><b>{T('potMin')}</b> — {tilde('potMinL', `${num(tr.potMinL.value)} L`)}{tr.potRecommendedL ? ` · ${T('potRecommended')} ${tilde('potRecommendedL', `${range(tr.potRecommendedL.range)} L`)}` : ''}</p>}
-                {tr.lightNeed?.ppfdMin && <p class="details__fact"><b>{T('light')}</b> — {tilde('lightNeed.ppfdMin', fill(T('ppfdMin'), { n: num(tr.lightNeed.ppfdMin) }))}</p>}
+                {tr.maturationDays && <p class="details__fact"><b>{T('maturation')}</b> — {shown(`${range(tr.maturationDays.range)} ${T('daysUnit')}`, tr.maturationDays).value} {T(FROM_KEY[tr.maturationDays.from])}</p>}
+                {tr.potMinL && <p class="details__fact"><b>{T('potMin')}</b> — {shown(`${num(tr.potMinL.value)} L`, tr.potMinL).value}{tr.potRecommendedL ? ` · ${T('potRecommended')} ${shown(`${range(tr.potRecommendedL.range)} L`, tr.potRecommendedL).value}` : ''}</p>}
+                {tr.lightNeed?.ppfdMin && <p class="details__fact"><b>{T('light')}</b> — {shown(fill(T('ppfdMin'), { n: num(tr.lightNeed.ppfdMin) }), tr.lightNeed).value}</p>}
                 {tr.coldTolerance?.minNightC && <p class="details__fact"><b>{T('coolNights')}</b> — {fill(T('nightMin'), { n: num(tr.coldTolerance.minNightC) })}</p>}
               </>
             )}
@@ -514,27 +547,13 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
         <section id="culture" class="section">
           <BrushBanner tone="red">{T('growing')}</BrushBanner>
           <Card>
-            {tr?.lightNeed && (
+            {cultureRowList.map((r) => (
               <InfoRow
-                icon="sun" label={T('light')} value={T(LIGHT_KEY[tr.lightNeed.level])}
-                {...(tr.lightNeed.ppfdMin ? { valueNote: tilde('lightNeed.ppfdMin', fill(T('ppfdMin'), { n: num(tr.lightNeed.ppfdMin) })) } : {})}
+                icon={r.icon} label={r.label} value={r.value}
+                {...(r.valueNote ? { valueNote: r.valueNote } : {})}
+                {...(r.verdict ? { verdict: r.verdict } : {})}
               />
-            )}
-            {tr?.heatTolerance && <InfoRow icon="thermometer" label={T('heat')} value={T(HEAT_KEY[tr.heatTolerance.level])} verdict={VERDICT_BY_HEAT[tr.heatTolerance.level]} />}
-            {tr?.coldTolerance && (
-              <InfoRow
-                icon="snowflake" label={T('coolNights')} value={T(COLD_KEY[tr.coldTolerance.level])} verdict={VERDICT_BY_LEVEL[tr.coldTolerance.level]}
-                {...(tr.coldTolerance.minNightC ? { valueNote: fill(T('nightMin'), { n: num(tr.coldTolerance.minNightC) }) } : {})}
-              />
-            )}
-            {tr?.shortSeason && <InfoRow icon="hourglass" label={T('shortSummer')} value={T(SHORT_SEASON_KEY[tr.shortSeason.level])} verdict={VERDICT_BY_LEVEL[tr.shortSeason.level]} />}
-            {tr?.droughtTolerance && (
-              <InfoRow
-                icon="droplet" label={T('water')} value={T(DROUGHT_KEY[tr.droughtTolerance.level])}
-                {...(est('droughtTolerance') ? { valueNote: T('estimated') } : {})}
-              />
-            )}
-            {v.market && <InfoRow icon="flower" label={T('seeds')} value={T(SEEDS_KEY[v.market.stability])} verdict={VERDICT_BY_SEEDS[v.market.stability]} />}
+            ))}
           </Card>
         </section>
       )}

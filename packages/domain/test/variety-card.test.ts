@@ -30,7 +30,29 @@ const pepperX = {
 
 const anchors = { '4': 'habanero', '5': '50 × un jalapeño' };
 
+/** Une fiche dont la hauteur et les jours sont **estimés**, et une dont les jours sont absents. */
+const estime = {
+  ...reaper,
+  plant: { heightCm: { range: [60, 100], estimated: true }, habit: { text: { fr: 'Buisson étalé' } } },
+  traits: { maturationDays: { range: [100, 120], from: 'transplant', estimated: true } },
+} as const satisfies VarietyCardInput;
+const sansJours = { ...reaper, traits: {} } as const satisfies VarietyCardInput;
+
 describe('toVarietyCard', () => {
+  it('porte le marquage d’estimation jusqu’à la carte (2026-09-23)', () => {
+    // La carte n’a pas la place de dire la raison — la fiche longue, si — mais elle ne montre
+    // jamais un raisonnement comme une mesure : le « ~ » tient en un caractère.
+    const card = toVarietyCard(estime);
+    expect(card.heightEstimated).toBe(true);
+    expect(card.maturationDays).toEqual({ range: [100, 120], from: 'transplant', estimated: true });
+    // Une valeur sourcée ne porte aucun marqueur : la clé est absente, pas à `false`.
+    const nu = toVarietyCard(reaper);
+    expect(nu.heightEstimated).toBeUndefined();
+    expect(nu.maturationDays).toEqual({ range: [100, 120], from: 'transplant' });
+  });
+  it('n’invente pas de jours à maturité quand la fiche n’en a pas', () => {
+    expect(toVarietyCard(sansJours).maturationDays).toBeUndefined();
+  });
   it('projette une fiche complète, et rien de plus (§ 3)', () => {
     expect(toVarietyCard(reaper, { heatAnchors: anchors })).toEqual({
       id: 'carolina-reaper',

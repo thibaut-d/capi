@@ -36,7 +36,7 @@ const reaper = {
   },
   annotations: [],
   highlights: [{ icon: 'trophy', text: { fr: 'Ancien record du monde' }, value: '1,6 M SHU' }],
-  aliases: [], related: [], estimated: [], strengths: [], weaknesses: [], forms: [],
+  aliases: [], related: [], strengths: [], weaknesses: [], forms: [],
   scores: {
     taste: { score: 3, label: { fr: 'Bon' } },
     heat: { score: 5, label: { fr: 'Superhot' } },
@@ -67,7 +67,7 @@ const pepperX = {
   unavailable: { reason: 'noVendor', text: { fr: 'L’obtenteur garde ses graines.' } },
   annotations: [],
   highlights: [{ icon: 'trophy', text: { fr: 'Record du monde depuis 2023' }, value: '2,69 M SHU' }],
-  aliases: [], related: [], estimated: [], strengths: [], weaknesses: [], forms: [],
+  aliases: [], related: [], strengths: [], weaknesses: [], forms: [],
   chili: { species: 'chinense', bellPepper: false },
   identity: { origin: { fr: 'Caroline du Sud' } },
   sources: [{ title: 'Wikipédia', url: 'https://en.wikipedia.org/wiki/Pepper_X', supports: ['identity'] }],

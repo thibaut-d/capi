@@ -18,7 +18,10 @@ const glyph = verdict === 'yes' ? '✅' : verdict === 'warn' ? '⚠️' : verdic
   <span class="info-row__value">
     {glyph && <span class="verdict" aria-hidden="true">{glyph}</span>}
     {value}
-    {valueNote && <small class="info-row__note">{valueNote}</small>}
     <slot />
   </span>
+  {/* La précision de la valeur prend **toute la largeur** de la ligne, sous elle : une raison
+      d'estimation (« estimé d'après l'espèce chinense : … ») tient en une phrase, et la colonne de
+      droite d'un téléphone la hacherait à un mot par ligne. */}
+  {valueNote && <small class="info-row__valuenote">{valueNote}</small>}
 </div>

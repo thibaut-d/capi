@@ -2,10 +2,12 @@
 
 Copie le gabarit, remplace **tout ce qui est entre chevrons** `<…>`, supprime ce que tu n'as pas.
 
-> **Aucune source ? Le champ n'est pas écrit.** Une fiche courte est assumée. `estimated` ne sert
-> qu'à marquer une valeur **calculée à partir d'une autre donnée sourcée** (par exemple un volume
-> de pot déduit d'une hauteur mesurée), **jamais** une valeur devinée — ni d'après l'espèce, ni
-> d'après une variété voisine. (Décision du 2026-09-23.)
+> **Estime si tu peux, marque toujours, n'invente jamais un fait.** Toute valeur d'une fiche est
+> **sourcée** (écrite nue, son chemin cité dans les `supports` d'une source), **estimée**
+> (`estimated: true` + `basis` + `why`, affichée « ~ valeur » avec sa raison à côté) ou **absente**
+> (le champ n'est pas écrit). Le schéma refuse `estimated: true` sans `basis` ni `why` : sans eux,
+> un raisonnement s'afficherait comme un fait. Une fourchette large est une réponse honnête.
+> (Décision du propriétaire, 2026-09-23 ; marche à suivre dans REDACTION.md § 3.4.)
 Chaque gabarit est valide une fois rempli : la preuve est dans
 [`docs/content/REDACTION.md`](../../../docs/content/REDACTION.md) § 2 (la boucle) et § 3 (une fiche
 pas à pas).
@@ -52,13 +54,14 @@ Ce dossier n'est **pas** chargé par le site : les collections Astro
 | `fruit.shape` | oui sur `variety` | `tags` ⊆ `elongated, round, wrinkled, scorpionTail, lantern, cone, bell, cherry, pod` |
 | `taste.aromas` | oui sur `variety` | `tags` ⊆ la liste `aromaTag` de `crops/chili.json` |
 | `taste.sensation`, `taste.uses` | oui sur `variety` | `uses.tags` ⊆ `fresh, cooked, sauce, powder, flakes, oil, pickles, drying, ornamental` |
-| `traits.maturationDays` | **oui** sur `variety` | `range` en jours + `from` : `sowing` ou `transplant` — le seul trait obligatoire : un nombre de jours se source |
+| `traits.maturationDays` | non | `range` en jours + `from` : `sowing` ou `transplant`. **Aucun trait n'est obligatoire** depuis le 2026-09-23 : une fiche peut se passer des jours à maturité |
 | `traits.lightNeed` | non | `low`, `medium`, `high`, `veryHigh` (`veryHigh` n'existe que pour la lumière) |
 | `traits.coldTolerance`, `heatTolerance`, `shortSeason`, `pruningTolerance` | non | `low`, `medium`, `high` |
 | `traits.perennial` | non | `{ "value": true | false }` |
 | `traits.frostTolerance` | non | `none`, `light`, `moderate`, `hardy` |
 | `traits.potMinL`, `potRecommendedL`, `rootVolume`, `droughtTolerance`, `waterloggingTolerance`, `lowFertilityTolerance`, `saltTolerance`, `lateSeason`, `diseaseResistance`, `flowerDays` | non | |
-| `estimated` | non | les **chemins** de `traits` **calculés à partir d'une autre donnée sourcée** (un volume de pot déduit d'une hauteur mesurée) ; l'écran préfixe « ~ » |
+| `estimated`, `basis`, `why` **sur une valeur** | obligatoires ensemble | sur n'importe quel trait, sur `plant.heightCm`, `plant.widthCm` et `fruit.sizeCm` : `estimated: true` exige `basis` (`species`, `lineage`, `derived`, `vendor`) **et** `why` (la raison en clair, affichée à l'écran) |
+| `chili.scovilleShu.why` | obligatoire si `basis: "estimated"` | la raison de l'estimation |
 | `evidence` | non | produit par les scripts d'axes, jamais écrit à la main |
 | `strengths`, `weaknesses` | non | **0, ou 3 à 5** `{ icon, text }` |
 | `tips` | non | **3 à 5** quand la section existe |

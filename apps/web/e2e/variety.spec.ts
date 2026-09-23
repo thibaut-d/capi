@@ -21,8 +21,14 @@ test('la fiche longue rend les sections de la maquette, dans l’ordre', async (
   ]);
   // Un seul h1 : le nom de la variété.
   await expect(page.locator('h1')).toHaveCount(1);
-  // « En chiffres » : quatre grandes cartes, valeurs énormes.
-  await expect(page.locator('#en-chiffres .stat-card')).toHaveCount(4);
+  // « En chiffres » : des grandes cartes à valeur énorme, autant que la fiche a de chiffres — pas
+  // un compte figé : une valeur sans provenance se retire (décision du propriétaire, 2026-09-23),
+  // et la fiche en perd une carte sans que la maquette change.
+  await expect(page.locator('#en-chiffres .stat-card').first()).toBeVisible();
+  await expect(page.locator('#en-chiffres .stat-card')).not.toHaveCount(0);
+  // Une valeur estimée porte son « ~ » **et** sa raison, dans le flux, sans ouvrir de « Détails ».
+  await expect(page.locator('#en-chiffres .stat-card__value').first()).toContainText('~');
+  await expect(page.locator('#en-chiffres .stat-card__note').first()).toContainText('estimé');
   // « Où trouver des graines » : trois semenciers en tête, le reste derrière le lien discret.
   await expect(page.locator('#ou-trouver .supplier')).toHaveCount(3);
   await expect(page.getByText('Classés pour l’Europe')).toBeVisible();

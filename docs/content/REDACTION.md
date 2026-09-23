@@ -59,9 +59,12 @@ ne sont comparées au fichier qu'une fois le fichier présent.
 
 ### Lire la sortie de `pnpm validate:content`
 
-Elle finit toujours par deux lignes : `couverture i18n : … textes, … sans anglais` puis
+Elle finit toujours par trois lignes : `couverture i18n : … textes, … sans anglais`,
+`provenance des valeurs : N sourcées, M estimées, K sans provenance`, puis
 `N erreur(s), M avertissement(s)`. **Zéro erreur est obligatoire. Des avertissements sont
-normaux** — lis-les, ils disent ce qui manquerait pour faire mieux.
+normaux** — lis-les, ils disent ce qui manquerait pour faire mieux. La ligne de provenance n'est
+pas une note : elle dit où en est le catalogue (§ 3.4). Vise zéro « sans provenance » sur les
+fiches que tu écris.
 
 Trois choses à savoir avant de paniquer :
 
@@ -102,31 +105,76 @@ Remplace tout ce qui est entre chevrons. Supprime les blocs facultatifs que tu n
 
 ### 3.4 Champs obligatoires, champs qu'on laisse vides sans honte
 
-**La règle avant toutes les autres : aucune source ? le champ n'est pas écrit.** Une fiche courte
-est assumée — c'est la réponse honnête. Tu ne devines jamais une valeur, ni d'après l'espèce
-(« c'est un *baccatum*, donc il doit être facile à tailler »), ni d'après une variété voisine, ni
-d'après le bon sens. Une section sans donnée ne s'affiche pas : la fiche ne montrera pas de case
-vide. (Décision du 2026-09-23.)
+> **Estime si tu peux, marque toujours, n'invente jamais un fait.**
+
+Toute valeur que tu écris est dans **l'un de trois états**, jamais dans un quatrième (décision du
+propriétaire, 2026-09-23).
+
+**1. Sourcée.** Une source le dit. Tu l'écris telle quelle, et tu cites le champ dans les
+`supports` de cette source (§ 3.9).
+
+```json
+"maturationDays": { "range": [90, 100], "from": "sowing" }
+```
+```json
+{ "title": "Bishop's crown (Wikipédia, anglais)", "url": "https://en.wikipedia.org/wiki/Bishop%27s_crown",
+  "supports": ["traits.maturationDays"] }
+```
+
+**2. Estimée.** Personne ne l'a mesurée sur cette variété, mais tu sais raisonner. Tu l'écris
+**avec son marquage** : `estimated: true`, un `basis` et un `why` en clair. L'écran affichera
+« ~ valeur » **et ta raison à côté** — le lecteur saura que c'est un raisonnement.
+
+```json
+"coldTolerance": {
+  "level": "medium",
+  "estimated": true,
+  "basis": "species",
+  "why": { "fr": "estimé d'après l'espèce baccatum : dégâts sous 10-12 °C, plus tolérante qu'un chinense (frost-tolerance-notes.md)" }
+}
+```
+
+Les quatre `basis` — choisis celui qui dit vraiment ton raisonnement :
+
+| `basis` | Quand |
+| --- | --- |
+| `species` | tu raisonnes depuis l'espèce (« tout *baccatum* meurt dès 0 °C ») |
+| `lineage` | tu raisonnes depuis une variété voisine de la même lignée |
+| `derived` | tu raisonnes depuis une autre valeur de la fiche, ou depuis un chiffre que tu élargis (« ≈ 120 jours annoncés, fourchette élargie ») |
+| `vendor` | tu reprends un chiffre annoncé par un vendeur, jamais mesuré |
+
+Le schéma **refuse** `estimated: true` sans `basis` ou sans `why`. C'est voulu : sans eux, un
+raisonnement s'afficherait comme un fait.
+
+**Une fourchette large est une bonne réponse.** `[80, 200]` jours dit honnêtement « ça dépend
+beaucoup » ; elle s'affiche entière. N'en fais jamais une moyenne pour faire propre.
+
+**3. Absente.** Tu ne sais pas et tu ne peux pas raisonner : **n'écris pas le champ.** La ligne ne
+s'affichera pas, la section disparaîtra si elle n'a plus rien, et c'est très bien. Une fiche courte
+est assumée.
+
+Ce qui est interdit, et rien d'autre : **une valeur qui se présente comme un fait alors qu'elle est
+un raisonnement.**
+
+---
 
 **Obligatoires sur une fiche `kind: "variety"`** : `id`, `crop`, `name`, `highlights` (1 ou 2),
 `identity.origin`, `sources` (au moins une), `plant`, `fruit`, `taste`, `traits`, `market` (avec au
-moins un fournisseur et son `tier`), `chili`. Dans `traits`, **un seul champ est obligatoire** :
-`maturationDays` — un nombre de jours à maturité se source.
+moins un fournisseur et son `tier`), `chili`. **Aucun trait n'est obligatoire**, `maturationDays`
+compris : une fiche peut se passer du nombre de jours à maturité si on ne le connaît pas.
 
 **Qu'on laisse vides sans honte** : `images` (une fiche se publie sans photo), `subtitle`,
 `tagline`, `related`, `aliases`, `strengths`, `weaknesses`, `tips`, `closing`, `forms`, `evidence`,
-`lineage`, `identity.originPoint`, `identity.nameOrigin`, `identity.breeder`, **tous les traits
-sauf `maturationDays`** (`lightNeed`, `coldTolerance`, `heatTolerance`, `shortSeason`,
-`pruningTolerance`, `perennial`, `potMinL`, `droughtTolerance`, `frostTolerance`…), n'importe
-quelle note, et `chili.scovilleShu` lui-même. **Un champ absent vaut mieux qu'un champ inventé.**
+`lineage`, `identity.originPoint`, `identity.nameOrigin`, `identity.breeder`, **n'importe quel
+trait**, n'importe quelle note, et `chili.scovilleShu` lui-même.
 
 Attention aux bornes : `highlights` = 1 ou 2 · `strengths` et `weaknesses` = 0, ou 3 à 5 · `tips` =
 3 à 5 quand la section existe · `related` = 0, ou 2 à 4.
 
-Exemple réel : `packages/content/varieties/bishops-crown.json` n'a que `maturationDays` dans ses
-`traits` — aucune de ses sources ne dit le besoin de lumière, la tenue au froid ou la tolérance à
-la taille de **cette variété**. La fiche se publie, et sa section « Culture » ne montre que ce
-qu'on sait.
+Exemples réels, à ouvrir : `packages/content/varieties/bishops-crown.json` (jours à maturité
+**sourcés**, six traits **estimés** avec leur raison, le reste **absent**) et
+`carolina-reaper.json` (hauteur, taille du fruit et jours **estimés** à partir d'un chiffre de
+vendeur élargi ; `potMinL` et `potRecommendedL` **retirés** faute de provenance).
 
 ### 3.5 Les six notes se recopient, elles ne se rédigent pas
 
@@ -162,14 +210,13 @@ courbes comprises. Les textes deviennent des objets `{ "fr": "…" }` ; `score`,
 
 Pas de ligne pour ta variété dans un fichier ? **Ne mets pas le bloc.** L'axe ne la note pas.
 
-Ne confonds pas deux champs qui portent le même nom : `scores.<axe>.estimated` est un booléen
-recopié du fichier de notes ; `estimated` **à la racine de la fiche** est une liste de chemins de
-`traits` que tu écris toi-même.
+`scores.<axe>.estimated` est un booléen **recopié** du fichier de notes : il dit que l'axe a hérité
+la note d'une autre variété. Quand il vaut `true`, le `why` du fichier commence par « estimé
+d'après … » — recopie-le tel quel, le validateur refuse une note estimée dont le `why` se tait.
 
-Cette liste ne dit **pas** « valeur devinée » : elle ne sert qu'à marquer une valeur **calculée à
-partir d'une autre donnée sourcée** — un volume de pot déduit d'une hauteur mesurée, un PPFD
-minimum déduit d'un besoin publié. L'écran la préfixe alors d'un « ~ ». Une valeur qu'aucune source
-ne soutient ne se met pas dans `estimated` : **elle ne s'écrit pas du tout.**
+Ne le confonds pas avec le marquage que **tu** écris sur un trait (§ 3.4) : même mot, même idée,
+mais l'un se recopie et l'autre se rédige. Il n'y a plus de liste `estimated: []` à la racine de la
+fiche : elle a été retirée le 2026-09-23, chaque valeur porte son propre marquage.
 
 ### 3.6 La force (`scores.heat`) est la seule note que tu écris
 
@@ -456,6 +503,9 @@ validateur t'avertit). Autant n'en déclarer qu'un.
 | `variété V : scores.heat « 3 Fort » alors que 5000 SHU donne « 2 Piquant léger »` | Reprends la table du § 3.6 |
 | `variété V : scores.heat grade A alors que chili.scovilleShu.basis vaut « vendor »` | Mets `"grade": "D"` |
 | `variété V : scores.heat sans chili.scovilleShu` | La force est une tranche de SHU : ajoute les SHU, ou retire la note |
+| `traits.lightNeed.basis — valeur estimée : « basis » est obligatoire…` (et la même pour `why`) | Tu as écrit `estimated: true` sans dire sur quoi tu t'appuies. Ajoute `basis` et `why` (§ 3.4), ou retire `estimated` |
+| `why — scovilleShu estimé : « why » est obligatoire` | `basis: "estimated"` sur les SHU : dis sur quoi l'estimation s'appuie |
+| `variété V : scores.taste est estimée mais son « why » ne dit pas d'où vient l'estimation` | Recopie le `why` du fichier de notes : il commence par « estimé d'après … » |
 | `variété V : scores.X — libellé « … » hors de la liste fermée de l'axe (…)` | Le libellé doit être celui du fichier de notes, ornements `~` ou « (annoncé) » compris |
 | `variété V : fournisseur X absent de refs/suppliers.json` | § 3.7, piège n° 1 |
 | `variété V : market.tier « … » alors que les fournisseurs donnent « … »` | Recopie la valeur donnée |
@@ -476,6 +526,7 @@ validateur t'avertit). Autant n'en déclarer qu'un.
 
 | Message (extrait) | Ce que ça veut dire |
 | --- | --- |
+| `variété V : traits.lightNeed — valeur sans provenance : source-la … ou marque-la estimée` | La valeur s'affiche comme un fait sans que rien ne la soutienne. Trois issues (§ 3.4) : cite le champ dans les `supports` d'une source, marque-la estimée, ou retire-la |
 | `variété V : pas de photo « hero » — la fiche est publiable, mais pauvre` | Normal quand tu n'as pas d'image (§ 5.3) |
 | `variété V : emplacements hero, fruit — même fichier source (…)` | La fiche ne l'affichera qu'une fois |
 | `images.json : X déclare 1200 × 1200 alors que le fichier fait 1096 × 1200` | Recopie les vraies dimensions (§ 5.2) |
@@ -499,12 +550,12 @@ validateur t'avertit). Autant n'en déclarer qu'un.
    la tolérance à la taille) ; le moteur juge pour chaque lecteur.
 3. **`fr` est obligatoire. `en` si tu peux.** Les autres langues (`de`, `es`, `it`) sont acceptées.
    Sans anglais, la page anglaise sert le français — c'est un avertissement, pas une faute.
-4. **Jamais un chiffre inventé, jamais un niveau deviné.** Une hauteur, un SHU, un nombre de jours,
-   un niveau de lumière ou de froid viennent d'une source ouverte et lue, citée dans `sources`
-   (fiche) ou dans le `sources.md` du dossier (page). Un chiffre de vendeur reste un chiffre de
-   vendeur : `basis: "vendor"`, grade `D`. **Rien ne se déduit de l'espèce** : si un jour un défaut
-   par espèce existe, il viendra de la définition de culture (`crops/chili.json`), jamais d'une
-   fiche.
+4. **Estime si tu peux, marque toujours, n'invente jamais un fait.** Une valeur sourcée s'écrit
+   nue et se cite dans `supports` ; une valeur que tu raisonnes s'écrit avec `estimated`, `basis`
+   et `why` ; une valeur que tu ne sais ni lire ni raisonner ne s'écrit pas (§ 3.4). Une fourchette
+   large est une réponse honnête, pas un aveu de faiblesse. Un chiffre de vendeur reste un chiffre
+   de vendeur : `basis: "vendor"` (et, sur la force, grade `D`). Chaque URL citée a été ouverte et
+   lue, et ce qu'on y prend est noté dans le `sources.md` du dossier.
 5. **Textes courts.** PICTO + MOT-CLÉ + VALEUR. Un point fort tient en quatre mots
    (« Ailes sucrées, goût de pomme »). Une étape tient en une phrase.
 6. **Jamais deux fois la même information.** Si le fruit fait 4 cm dans `fruit.sizeCm`, ne le

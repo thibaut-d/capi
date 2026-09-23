@@ -29,3 +29,20 @@ Fiches produit reportées :
   · Droits : **inspiration seule** (© Bjarne's frø og planter)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 25.00 · espèce annoncée *C. chinense* (lu par script le 2026-09-20).
+
+## Dimensions et cycle (2026-09-23)
+
+- [Carolina Reaper Chilli Seeds](https://southdevonchillifarm.co.uk/products/carolina-reaper) — South Devon Chilli Farm (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule** (© South Devon Chilli Farm)
+  · Pages : « La plante », « Le fruit », « Culture » (fiche variété)
+  · Ce qu'on y prend (page rouverte le 2026-09-23) : « 1m High » · « fruits 5cm green to red » ·
+    « about 120 days from potting-on ». Ce sont des chiffres de vendeur, annoncés et non mesurés :
+    la fiche les porte en **estimations marquées** (`estimated`, `basis: derived`), fourchettes
+    élargies vers le bas, jamais comme des mesures.
+- [Carolina Reaper](https://en.wikipedia.org/wiki/Carolina_Reaper) — Wikipédia, anglais (CC BY-SA)
+  · Relu le 2026-09-23 : ne dit **ni** la hauteur du plant, **ni** le nombre de jours à maturité.
+    Donne « require growing temperatures of at least 18 °C » (base de l'estimation de tolérance au
+    froid) et « growing the plants in 30–40 cm pots to restrict growth and produce fruit sooner » —
+    un **diamètre** de pot, que la fiche ne sait pas porter (ses champs sont des volumes) : les
+    anciens `potMinL: 5` et `potRecommendedL: 10-15 L`, sans provenance et contredits par ce
+    diamètre, ont été retirés plutôt que convertis au jugé.

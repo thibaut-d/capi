@@ -9,7 +9,7 @@
 import { pick, type Crop, type ImageEntry, type Lang, type Variety } from '@capi/content';
 import { toVarietyCard } from '@capi/domain';
 import type { UiKey } from '../i18n/ui';
-import { AROMA_KEY, FROM_KEY, LICENSE_KEY, REASON_KEY, TIER_KEY, ccLabel, fill, readLabel, speciesKicker } from './fiche';
+import { AROMA_KEY, FROM_KEY, LICENSE_KEY, REASON_KEY, TIER_KEY, ccLabel, fill, readLabel, shown, speciesKicker } from './fiche';
 
 type Translate = (key: UiKey) => string;
 type Icon = { icon: string; text: string };
@@ -82,13 +82,19 @@ const common = (v: Variety, ctx: CardContext) => {
    * Hauteur · port · jours. `long` est la carte pleine : elle seule montre le **port** et le point
    * de départ des jours (§ 3 — la compacte se tient à photo, nom, notes, hauteur, jours, niveau).
    */
+  // Une valeur estimée porte son « ~ » **aussi sur la carte** (décision du propriétaire,
+  // 2026-09-23) : la carte n'a pas la place d'en dire la raison — la fiche longue, si — mais elle
+  // ne montre jamais un raisonnement comme une mesure.
   const facts = (long: boolean): Icon[] => [
-    ...(card.heightCm ? [{ icon: 'ruler', text: `${range(card.heightCm)} cm` }] : []),
+    ...(card.heightCm ? [{ icon: 'ruler', text: shown(`${range(card.heightCm)} cm`, { estimated: card.heightEstimated }).value }] : []),
     ...(long && card.habit ? [{ icon: 'herb', text: card.habit }] : []),
     ...(card.maturationDays
       ? [{
           icon: 'timer',
-          text: `${range(card.maturationDays.range)} ${T('daysShort')}${long ? ` ${T(FROM_KEY[card.maturationDays.from])}` : ''}`,
+          text: shown(
+            `${range(card.maturationDays.range)} ${T('daysShort')}${long ? ` ${T(FROM_KEY[card.maturationDays.from])}` : ''}`,
+            { estimated: card.maturationDays.estimated },
+          ).value,
         }]
       : []),
   ];

@@ -35,8 +35,11 @@ export type VarietyCardInput = {
   highlights: readonly { icon: string; text: CardText; value?: string | undefined }[];
   scores?: { taste?: CardScoreInput | undefined; heat?: CardScoreInput | undefined } | undefined;
   taste?: { aromas: { tags: readonly string[] } } | undefined;
-  plant?: { heightCm: { range: readonly [number, number] }; habit: { text: CardText } } | undefined;
-  traits?: { maturationDays: { range: readonly [number, number]; from: string } } | undefined;
+  // `estimated` : la valeur est un raisonnement, pas une mesure (décision du propriétaire,
+  // 2026-09-23). La carte n'a pas la place d'en dire la raison — elle porte donc le « ~ », qui
+  // tient en un caractère. Sans marqueur possible, on n'afficherait pas la valeur du tout.
+  plant?: { heightCm: { range: readonly [number, number]; estimated?: boolean | undefined }; habit: { text: CardText } } | undefined;
+  traits?: { maturationDays?: { range: readonly [number, number]; from: string; estimated?: boolean | undefined } | undefined } | undefined;
   market?: { tier: string; stability: string; breeder?: { name: string } | undefined } | undefined;
   unavailable?: { reason: string } | undefined;
   // Bloc propre au piment : la carte n'en prend que l'espèce (§ 3).
@@ -58,8 +61,14 @@ export type VarietyCard<V extends VarietyCardInput = VarietyCardInput> = {
   /** Trois au plus (§ 3) : au-delà, la ligne d'arômes ne se lit plus d'un coup d'œil. */
   aromaTags: string[];
   heightCm?: readonly [number, number];
+  /** Vrai quand la hauteur est estimée : l'écran affiche « ~ 60 – 100 cm ». */
+  heightEstimated?: boolean;
   habit?: string;
-  maturationDays?: { range: readonly [number, number]; from: NonNullable<V['traits']>['maturationDays']['from'] };
+  maturationDays?: {
+    range: readonly [number, number];
+    from: NonNullable<NonNullable<V['traits']>['maturationDays']>['from'];
+    estimated?: boolean;
+  };
   /** 1 à 2 particularités, dans l'ordre de la fiche. */
   highlights: { icon: string; text: string; value?: string }[];
   tier?: NonNullable<V['market']>['tier'];
@@ -117,12 +126,17 @@ export function toVarietyCard<V extends VarietyCardInput>(v: V, opts: VarietyCar
   if (heatScore) card.heat = heatScore;
   if (v.plant) {
     card.heightCm = v.plant.heightCm.range;
+    if (v.plant.heightCm.estimated === true) card.heightEstimated = true;
     card.habit = pickText(v.plant.habit.text, lang);
   }
-  if (v.traits) {
+  // Les jours à maturité sont facultatifs (décision du propriétaire, 2026-09-23) : une fiche peut
+  // s'en passer, la carte n'en invente pas.
+  const maturation = v.traits?.maturationDays;
+  if (maturation) {
     card.maturationDays = {
-      range: v.traits.maturationDays.range,
-      from: v.traits.maturationDays.from as NonNullable<V['traits']>['maturationDays']['from'],
+      range: maturation.range,
+      from: maturation.from as NonNullable<NonNullable<V['traits']>['maturationDays']>['from'],
+      ...(maturation.estimated === true ? { estimated: true } : {}),
     };
   }
   if (v.market) {

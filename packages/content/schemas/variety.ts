@@ -8,11 +8,43 @@
 import { z } from 'zod';
 import { access, crop, grade, id, isoDate, level, localizedText, range, score } from './common';
 import {
-  aromaTag, burnDuration, burnOnset, colorTag, diseaseTag, evidenceEvent, frostLevel, habitTag, heightLever,
+  aromaTag, burnDuration, burnOnset, colorTag, diseaseTag, estimateBasis, evidenceEvent, frostLevel, habitTag, heightLever,
   levelTag, lightLevel, lineageRole, marketTier, maturationFrom, reputedForm, scovilleBasis, shapeTag, species,
   stability, supplierRole, tasteSignal, unavailableReason, useTag, varietyKind, winterEvidence,
 } from './enums';
 import { selectionEnvironment } from './refs';
+
+/**
+ * **Les trois états d'une valeur** (décision du propriétaire, 2026-09-23, qui remplace la règle du
+ * matin « un trait sans source ne s'écrit pas ») :
+ *
+ * 1. **sourcée** — une source la donne, elle la soutient par `sources[].supports` ;
+ * 2. **estimée** — personne ne la mesure sur cette variété, mais on sait raisonner. Elle porte
+ *    alors `estimated: true`, son `basis` (sur quoi le raisonnement s'appuie) et son `why` (la
+ *    raison en clair). L'écran affiche « ~ valeur » **et** la raison à côté, dans le flux ;
+ * 3. **absente** — on ne sait pas et on ne peut pas raisonner : le champ n'est pas écrit.
+ *
+ * Ce qui est interdit, et que ce schéma refuse : une valeur qui se présente comme un fait alors
+ * qu'elle est un raisonnement — c'est-à-dire `estimated: true` sans `basis` ou sans `why`.
+ *
+ * `estimable()` pose cette enveloppe sur n'importe quel objet de valeur. Les traits qui portaient
+ * déjà un `why` le gardent : c'est le même champ, « pourquoi cette valeur ».
+ */
+const estimable = <T extends z.ZodRawShape>(shape: T) =>
+  z.object({ ...shape, estimated: z.boolean().optional(), basis: estimateBasis.optional(), why: localizedText.optional() })
+    .superRefine((value, ctx) => {
+      // Le `shape` est générique : Zod ne sait pas narrower les trois clés qu'on vient d'ajouter.
+      const v = value as { estimated?: boolean; basis?: unknown; why?: unknown };
+      if (v.estimated !== true) return;
+      for (const key of ['basis', 'why'] as const) {
+        if (v[key] === undefined) {
+          ctx.addIssue({
+            code: 'custom', path: [key],
+            message: `valeur estimée : « ${key} » est obligatoire — dis sur quoi tu t'appuies (basis : species, lineage, derived ou vendor) et pourquoi en clair (why), sinon un raisonnement s'affiche comme un fait`,
+          });
+        }
+      }
+    });
 
 /**
  * Une note d'axe (§ 3.1) : toujours **dérivée** du fichier de preuves de l'axe par son script.
@@ -114,11 +146,17 @@ const formSchema = z.object({
 // — Bloc propre au piment (crop === 'chili') —
 const chiliSchema = z.object({
   species,
+  // `basis: "estimated"` est une estimation comme une autre : elle dit **pourquoi** (même règle que
+  // `estimable`, appliquée ici au seul champ qui portait déjà sa provenance).
   scovilleShu: z.object({
     range,
     basis: scovilleBasis,
+    why: localizedText.optional(),
     // Chiffres vendeurs divergents, affichés tels quels (Rawit : 50 k – 400 k).
     vendorRanges: z.array(z.object({ supplierId: id, range })).default([]),
+  }).refine((s) => s.basis !== 'estimated' || s.why !== undefined, {
+    message: 'scovilleShu estimé : « why » est obligatoire — dis sur quoi l\'estimation s\'appuie',
+    path: ['why'],
   }).optional(),
   // Vrai pour un poivron (gros fruit à parois épaisses, sans capsaïcine).
   bellPepper: z.boolean().default(false),
@@ -132,37 +170,33 @@ const chiliSchema = z.object({
 export type Chili = z.infer<typeof chiliSchema>;
 
 // — 7 · Traits universels : ce que le moteur croise avec les setups —
+// Chaque trait est **facultatif** et **estimable** : on le source, on l'estime en le marquant, ou
+// on ne l'écrit pas (les trois états, voir `estimable`). Une fourchette large est une façon honnête
+// de dire l'incertitude : elle s'affiche entière, on n'en fait jamais une moyenne.
 const traitsSchema = z.object({
-  // Décision du 2026-09-23 : **un trait sans source ne s'écrit pas.** Ces six-là étaient
-  // obligatoires alors qu'aucune source de variété ne les donne — un niveau de lumière, de froid,
-  // de chaleur, de saison courte, de tolérance à la taille ou de vivacité ne se lit nulle part par
-  // cultivar. Les rendre obligatoires forçait à les déduire de l'espèce, c'est-à-dire à fabriquer
-  // une donnée (AGENTS.md § 1). Ils sont donc facultatifs : la fiche est courte, et elle est juste.
-  // Un défaut par espèce viendra, s'il vient, de la définition de culture — jamais d'une fiche.
-  lightNeed: z.object({ level: lightLevel, ppfdMin: z.number().optional(), why: localizedText.optional() }).optional(),
-  coldTolerance: z.object({ level: levelTag, minNightC: z.number().optional(), why: localizedText.optional() }).optional(),
-  frostTolerance: z.object({ level: frostLevel, minC: z.number().optional(), why: localizedText.optional() }).optional(),
-  heatTolerance: z.object({ level: levelTag, maxDayC: z.number().optional(), why: localizedText.optional() }).optional(),
-  shortSeason: z.object({ level: levelTag, why: localizedText.optional() }).optional(),
-  // Reste obligatoire : un nombre de jours à maturité **se source** (encyclopédies, fiches
-  // semencières, essais), et c'est la donnée que le calendrier et l'axe précocité attendent.
-  maturationDays: z.object({ range, from: maturationFrom }),
+  lightNeed: estimable({ level: lightLevel, ppfdMin: z.number().optional() }).optional(),
+  coldTolerance: estimable({ level: levelTag, minNightC: z.number().optional() }).optional(),
+  frostTolerance: estimable({ level: frostLevel, minC: z.number().optional() }).optional(),
+  heatTolerance: estimable({ level: levelTag, maxDayC: z.number().optional() }).optional(),
+  shortSeason: estimable({ level: levelTag }).optional(),
+  // Facultatif depuis le 2026-09-23 (décision du propriétaire) : « une fiche peut se passer du
+  // nombre de jours à maturité si on ne le connaît pas ».
+  maturationDays: estimable({ range, from: maturationFrom }).optional(),
   // Premières fleurs, pour la frise du calendrier (§ 7 du design).
-  flowerDays: z.object({ range, from: maturationFrom }).optional(),
-  // Optionnel : aucune source ne donne le volume racinaire d'une variété précise, on ne le devine pas.
-  rootVolume: z.object({ level: levelTag, why: localizedText.optional() }).optional(),
-  potMinL: z.object({ value: z.number().positive() }).optional(),
-  potRecommendedL: z.object({ range }).optional(),
-  pruningTolerance: z.object({ level: levelTag, note: localizedText.optional() }).optional(),
-  droughtTolerance: z.object({ level: levelTag, why: localizedText.optional() }).optional(),
+  flowerDays: estimable({ range, from: maturationFrom }).optional(),
+  rootVolume: estimable({ level: levelTag }).optional(),
+  potMinL: estimable({ value: z.number().positive() }).optional(),
+  potRecommendedL: estimable({ range }).optional(),
+  pruningTolerance: estimable({ level: levelTag, note: localizedText.optional() }).optional(),
+  droughtTolerance: estimable({ level: levelTag }).optional(),
   // Les trois axes de résistance suivants sont absents tant qu'aucune observation ne les soutient.
-  waterloggingTolerance: z.object({ level: levelTag, why: localizedText.optional() }).optional(),
-  lowFertilityTolerance: z.object({ level: levelTag, why: localizedText.optional() }).optional(),
-  saltTolerance: z.object({ level: levelTag, maxEcDsM: z.number().optional(), why: localizedText.optional() }).optional(),
+  waterloggingTolerance: estimable({ level: levelTag }).optional(),
+  lowFertilityTolerance: estimable({ level: levelTag }).optional(),
+  saltTolerance: estimable({ level: levelTag, maxEcDsM: z.number().optional() }).optional(),
   // Continue de mûrir en automne frais (rocotos : high).
-  lateSeason: z.object({ level: levelTag, why: localizedText.optional() }).optional(),
-  diseaseResistance: z.object({ tags: z.array(diseaseTag).min(1), note: localizedText.optional() }).optional(),
-  perennial: z.object({ value: z.boolean() }).optional(),
+  lateSeason: estimable({ level: levelTag }).optional(),
+  diseaseResistance: estimable({ tags: z.array(diseaseTag).min(1), note: localizedText.optional() }).optional(),
+  perennial: estimable({ value: z.boolean() }).optional(),
 });
 export type Traits = z.infer<typeof traitsSchema>;
 
@@ -208,8 +242,8 @@ const base = z.object({
   // 4 · La plante — `heightCm` est la hauteur naturelle ; la hauteur atteignable par la taille est
   // une dérivation du moteur, jamais un champ.
   plant: z.object({
-    heightCm: z.object({ range, note: localizedText.optional() }),
-    widthCm: z.object({ range }).optional(),
+    heightCm: estimable({ range, note: localizedText.optional() }),
+    widthCm: estimable({ range }).optional(),
     habit: z.object({ text: localizedText, tag: habitTag }),
     decorative: z.object({ score, label: localizedText }).optional(),
   }).optional(),
@@ -217,7 +251,7 @@ const base = z.object({
   // 5 · Les fruits — `sequence` : couleurs dans l'ordre (« vert → orange → rouge »).
   fruit: z.object({
     color: textTags(colorTag).extend({ sequence: z.array(colorTag).default([]) }),
-    sizeCm: z.object({ text: localizedText, range }),
+    sizeCm: estimable({ text: localizedText, range }),
     shape: textTags(shapeTag),
   }).optional(),
 
@@ -230,10 +264,10 @@ const base = z.object({
 
   // 7 · Culture
   traits: traitsSchema.optional(),
-  // Chemins de traits **calculés à partir d'une autre donnée sourcée** (« potMinL » déduit d'une
-  // hauteur mesurée, « lightNeed.ppfdMin » d'un besoin publié) : l'écran préfixe « ~ ». Jamais une
-  // valeur devinée : un trait sans source ne s'écrit pas du tout (décision du 2026-09-23).
-  estimated: z.array(z.string()).default([]),
+  // La liste `estimated: []` de chemins (v4) est **retirée** le 2026-09-23 : chaque valeur porte
+  // désormais son propre marqueur, avec la raison que la liste ne pouvait pas porter. Deux
+  // marqueurs pour une même idée, c'est un marqueur qu'on oublie ; et un chemin mal orthographié
+  // dans la liste ne marquait rien, en silence. Aucun consommateur ne la lisait hors de l'écran.
   evidence: evidenceSchema.optional(),
 
   // 8–9 · Points forts, faiblesses, conseils : 3 à 5 quand la section existe.

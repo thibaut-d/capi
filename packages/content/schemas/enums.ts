@@ -30,6 +30,14 @@ export const burnDuration = z.enum(['short', 'long']);
 /** D'où vient la fourchette Scoville : mesurée (HPLC, publication), annoncée par un vendeur, ou estimée. */
 export const scovilleBasis = z.enum(['measured', 'vendor', 'estimated']);
 
+/**
+ * Sur quoi une valeur **estimée** s'appuie (décision du propriétaire, 2026-09-23). Estimer est
+ * permis ; présenter un raisonnement comme un fait ne l'est pas. Le `basis` dit le raisonnement :
+ * `species` l'espèce · `lineage` une variété voisine de la même lignée · `derived` une autre valeur
+ * de la fiche · `vendor` un chiffre annoncé par un vendeur, jamais mesuré.
+ */
+export const estimateBasis = z.enum(['species', 'lineage', 'derived', 'vendor']);
+
 // — Fiche —
 /** `infoOnly` : variété connue mais introuvable dans le commerce (§ 0.1, § 4.1). */
 export const varietyKind = z.enum(['variety', 'infoOnly']);

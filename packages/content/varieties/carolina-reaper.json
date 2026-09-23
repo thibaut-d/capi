@@ -32,14 +32,13 @@
   },
 
   "plant": {
-    "heightCm": { "range": [60, 100], "note": { "fr": "Compact possible avec taille" } },
-    "widthCm": { "range": [40, 70] },
+    "heightCm": { "range": [60, 100], "note": { "fr": "Compact possible avec taille" }, "estimated": true, "basis": "derived", "why": { "fr": "estimé : « 1m High » annoncé (South Devon Chilli Farm) ; fourchette élargie vers le bas, la hauteur tenue dépend du pot et de la taille" } },
     "habit": { "text": { "fr": "Buisson étalé" }, "tag": "bushy" }
   },
 
   "fruit": {
     "color": { "text": { "fr": "Rouge vif" }, "tags": ["red"], "sequence": ["green", "red"] },
-    "sizeCm": { "text": { "fr": "2 – 5 cm" }, "range": [2, 5] },
+    "sizeCm": { "text": { "fr": "2 – 5 cm" }, "range": [2, 5], "estimated": true, "basis": "derived", "why": { "fr": "estimé : « fruits 5cm green to red » annoncé (South Devon Chilli Farm) ; fourchette élargie vers le bas, les fruits d'un même plant sont très inégaux" } },
     "shape": { "text": { "fr": "Bosselé, queue de scorpion" }, "tags": ["wrinkled", "scorpionTail"] }
   },
 
@@ -50,19 +49,16 @@
   },
 
   "traits": {
-    "lightNeed": { "level": "high", "ppfdMin": 400, "why": { "fr": "Besoin de lumière intense pour grossir ses fruits et développer son piquant" } },
-    "coldTolerance": { "level": "low", "minNightC": 12, "why": { "fr": "Craint les nuits fraîches, originaire d'un climat chaud et humide" } },
-    "frostTolerance": { "level": "none" },
-    "heatTolerance": { "level": "medium" },
-    "shortSeason": { "level": "low", "why": { "fr": "Cent à cent vingt jours après repiquage : les derniers fruits restent verts sous un été court" } },
-    "maturationDays": { "range": [100, 120], "from": "transplant" },
-    "potMinL": { "value": 5 },
-    "potRecommendedL": { "range": [10, 15] },
-    "pruningTolerance": { "level": "high", "note": { "fr": "Accepte bien la taille, repousse plus lentement qu'un annuum" } },
-    "droughtTolerance": { "level": "low" },
-    "perennial": { "value": true }
+    "lightNeed": { "level": "high", "estimated": true, "basis": "species", "why": { "fr": "estimé d'après l'espèce chinense : un superhot demande beaucoup de lumière pour mûrir ; aucun PPFD publié pour cette variété" } },
+    "coldTolerance": { "level": "low", "estimated": true, "basis": "derived", "why": { "fr": "estimé : la culture demande au moins 18 °C (Wikipédia) et l'espèce chinense souffre déjà sous 15 °C ; aucun plancher de nuit publié" } },
+    "frostTolerance": { "level": "none", "estimated": true, "basis": "species", "why": { "fr": "estimé d'après l'espèce : tout chinense meurt dès 0 °C (frost-tolerance-notes.md)" } },
+    "heatTolerance": { "level": "medium", "estimated": true, "basis": "species", "why": { "fr": "estimé d'après l'espèce chinense, née en climat chaud et humide ; aucune observation de canicule sur cette variété" } },
+    "shortSeason": { "level": "low", "estimated": true, "basis": "derived", "why": { "fr": "estimé d'après les 100 à 120 jours après repiquage : les derniers fruits restent verts sous un été court" } },
+    "maturationDays": { "range": [100, 120], "from": "transplant", "estimated": true, "basis": "derived", "why": { "fr": "estimé : « about 120 days from potting-on » annoncé (South Devon Chilli Farm) ; fourchette élargie, « about » n'est pas une mesure" } },
+    "pruningTolerance": { "level": "high", "estimated": true, "basis": "species", "why": { "fr": "estimé d'après l'espèce chinense : accepte la coupe mais repart plus lentement qu'un annuum ; aucune observation de taille sur cette variété" } },
+    "droughtTolerance": { "level": "low", "estimated": true, "basis": "species", "why": { "fr": "estimé d'après l'espèce chinense, qui veut un sol frais ; aucune observation de sécheresse sur cette variété" } },
+    "perennial": { "value": true, "estimated": true, "basis": "species", "why": { "fr": "estimé d'après l'espèce : les Capsicum chinense sont des vivaces gélives ; non observé sur cette variété" } }
   },
-  "estimated": ["potMinL", "potRecommendedL", "lightNeed.ppfdMin", "droughtTolerance"],
 
   "evidence": {
     "tasteReputation": {
@@ -167,6 +163,6 @@
     { "title": "2018: Welche Sorten waren top und welche ein Flop? (Chili-Pepper.de)", "url": "https://chili-pepper.de/threads/2018-welche-sorten-waren-top-und-welche-ein-flop.783/", "supports": ["scores.productivity"] },
     { "title": "Entdeckung des Jahres / Flop des Jahres 2019 (Hot-Pain.de)", "url": "https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/", "supports": ["scores.ease", "scores.productivity"] },
     { "title": "Carolina Reaper (Fatalii Seeds)", "url": "https://fataliiseeds.net/product/carolina-reaper/", "supports": ["market.suppliers"] },
-    { "title": "Carolina Reaper Chilli Seeds (South Devon Chilli Farm)", "url": "https://southdevonchillifarm.co.uk/products/carolina-reaper", "supports": ["market.suppliers", "chili.scovilleShu"] }
+    { "title": "Carolina Reaper Chilli Seeds (South Devon Chilli Farm)", "url": "https://southdevonchillifarm.co.uk/products/carolina-reaper", "supports": ["market.suppliers", "chili.scovilleShu", "plant.heightCm", "fruit.sizeCm", "traits.maturationDays"] }
   ]
 }

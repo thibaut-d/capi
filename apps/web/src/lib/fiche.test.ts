@@ -4,7 +4,7 @@
 import type { Supplier } from '@capi/content/schemas';
 import { describe, expect, it } from 'vitest';
 import {
-  accentFrom, ccLabel, countedSuppliers, fill, initials, joinNames, orderSuppliers, readLabel,
+  accentFrom, ccLabel, countedSuppliers, fill, initials, joinNames, orderSuppliers, readLabel, shown,
   regionName, scaleReference, shipping, slugTitle,
 } from './fiche';
 
@@ -183,6 +183,19 @@ describe('petites dérivations', () => {
   it('slugTitle rend un identifiant lisible sans inventer de nom', () => {
     expect(slugTitle('7-pot-primo')).toBe('7 Pot Primo');
     expect(slugTitle('trinidad-moruga-scorpion')).toBe('Trinidad Moruga Scorpion');
+  });
+  it('shown : les trois états d’une valeur à l’écran', () => {
+    // Décision du propriétaire, 2026-09-23 : une valeur estimée s’affiche « ~ valeur » **et** porte sa
+    // raison dans le flux ; une valeur sourcée garde sa note habituelle ; une valeur absente n’a
+    // pas de ligne — c’est l’appelant qui ne l’ajoute pas.
+    expect(shown('60 – 100 cm', undefined, undefined, 'comme un enfant')).toEqual({ value: '60 – 100 cm', note: 'comme un enfant' });
+    expect(shown('60 – 100 cm', { estimated: false }, 'jamais lu', 'comme un enfant')).toEqual({ value: '60 – 100 cm', note: 'comme un enfant' });
+    // Estimée : le « ~ » précède la valeur et la raison remplace la note, parce qu’elle compte plus.
+    expect(shown('60 – 100 cm', { estimated: true }, 'estimé d’après l’espèce', 'comme un enfant'))
+      .toEqual({ value: '~ 60 – 100 cm', note: 'estimé d’après l’espèce' });
+    // Estimée sans raison traduite (cas impossible dans le contenu, le schéma l’interdit) : on garde
+    // au moins le marqueur, jamais la valeur nue.
+    expect(shown('5 L', { estimated: true }, undefined, 'pour produire')).toEqual({ value: '~ 5 L', note: 'pour produire' });
   });
   it('ccLabel raccourcit une licence Creative Commons et se tait sur les autres', () => {
     expect(ccLabel('CC-BY-SA-3.0')).toBe('CC BY-SA');

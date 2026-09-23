@@ -28,6 +28,9 @@ l'audit des mécanismes :
 - les **cinq photos ne sont plus obligatoires** (§ 4, § 4.1) : les sept emplacements sont
   facultatifs, une fiche sans photo se publie, le validateur se contente d'un avertissement ; la
   « décision 7 » est caduque ;
+- **les trois états d'une valeur** (§ 4.1, décision du propriétaire du 2026-09-23) : sourcée,
+  estimée **et marquée** (« ~ » + la raison affichée), ou absente. Tous les traits sont
+  facultatifs, `maturationDays` compris ; la liste `estimated: []` de chemins est retirée ;
 - l'exemple du § 4 donnait `heat.label = « Extrême »` avec `score: 5` : c'est **« Superhot »**
   (« Extrême » est le palier 4,5) ;
 - les chemins de référentiels du § 4.7 et le pipeline du § 5 sont corrigés (chemins réels,
@@ -319,13 +322,18 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   },
 
   // 7 — Culture : traits universels (ce que le moteur croise avec les setups)
+  // Tous les traits sont FACULTATIFS (2026-09-23). Chacun accepte l'enveloppe d'estimation :
+  //   "estimated": true, "basis": "species" | "lineage" | "derived" | "vendor", "why": { "fr": "estimé d'après …" }
+  // — obligatoire dès que `estimated` est vrai. Sans marquage, la valeur se dit sourcée : une
+  // source doit alors la citer dans ses `supports`, sinon le validateur avertit.
   "traits": {
     "lightNeed":        { "level": "high",   "ppfdMin": 400,  "why": { "fr": "…" } },   // low | medium | high | veryHigh
     "coldTolerance":    { "level": "low",    "minNightC": 12,  "why": { "fr": "…" } },   // low | medium | high — nuits fraîches
     "frostTolerance":   { "level": "none",   "minC": 2 },                                  // none | light (≈ −2 °C, une nuit) | moderate (≈ −5 °C bref) | hardy (vivace de pleine terre, repart du collet après −10 °C) — gel
     "heatTolerance":    { "level": "medium", "maxDayC": 35 },                             // low | medium | high
     "shortSeason":      { "level": "low" },                                               // capacité à mûrir en saison courte
-    "maturationDays":   { "range": [100, 120], "from": "transplant" },                     // sowing | transplant — rempli depuis earliness-scores.json (§ 3.1)
+    "maturationDays":   { "range": [100, 120], "from": "transplant",                       // sowing | transplant — rempli depuis earliness-scores.json (§ 3.1) ; FACULTATIF (2026-09-23)
+                          "estimated": true, "basis": "derived", "why": { "fr": "estimé : « about 120 days from potting-on » annoncé (South Devon Chilli Farm) ; fourchette élargie" } },
     "flowerDays":       { "range": [45, 60], "from": "transplant" },                        // optionnel ; premières fleurs, pour la frise du calendrier
     "rootVolume":       { "level": "high" },                                               // low | medium | high
     "potMinL":          { "value": 5 },
@@ -339,7 +347,8 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
     "diseaseResistance": { "tags": ["tmv"], "note": { "fr": "Résistant au TMV" } },       // optionnel ; tags : tmv, tswv, phytophthora, bacterialSpot, nematodes
     "perennial":        { "value": true }                                                  // peut vivre plusieurs années
   },
-  "estimated": ["potMinL", "potRecommendedL", "lightNeed.ppfdMin"],   // chemins de traits estimés ; les notes portent leur propre `estimated` ; l'écran préfixe « ~ » dans les deux cas
+  // Plus de liste `estimated` (retirée le 2026-09-23) : chaque valeur porte son propre marquage,
+  // « estimated » + « basis » + « why », et l'écran en affiche le « ~ » **et** la raison.
 
   // 7 bis — Preuves observées par scénario (optionnel ; § 4.5)
   "evidence": {
@@ -463,15 +472,40 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   suffit au visuel, la valeur sert au moteur et au mode expert. `maturationDays.from` vaut
   `sowing` ou `transplant`. `potMinL` et `potRecommendedL` sont absents pour une culture qu'on ne
   met pas en pot.
-- **`traits` — 2026-09-23 : les traits sans source ne sont pas écrits** (pas de valeur déduite de
-  l'espèce) ; un défaut par espèce viendra, s'il vient, de la définition de culture, jamais d'une
-  fiche. Conséquence dans le schéma : `lightNeed`, `coldTolerance`, `heatTolerance`, `shortSeason`,
-  `pruningTolerance` et `perennial` deviennent **facultatifs** — aucune source de variété ne donne
-  ces niveaux. **Seul `maturationDays` reste obligatoire** : un nombre de jours à maturité se
-  source. Une section sans donnée ne s'affiche pas, et le moteur dit la donnée qui manque
-  (`checkHeight` → `height.unknown`, `missing: pruningTolerance`) plutôt que de trancher.
-- **`estimated`** ne marque qu'une valeur **calculée à partir d'une autre donnée sourcée** (un
-  volume de pot déduit d'une hauteur mesurée), jamais une valeur devinée.
+- **Les trois états d'une valeur — 2026-09-23, décision du propriétaire** (elle remplace la règle
+  du 2026-09-23 au matin, « un trait sans source ne s'écrit pas ») :
+
+  > Une fiche peut se passer du nombre de jours à maturité si on ne le connaît pas. On peut aussi
+  > afficher une estimation quand les incertitudes sont importantes. Pour cette information comme
+  > pour toutes les autres, l'important est d'être **honnête** : donner une estimation quand c'est
+  > possible, **sans cacher les incertitudes**.
+
+  Toute valeur d'une fiche est donc dans l'un de ces trois états, et jamais dans un quatrième :
+
+  1. **sourcée** — une source la donne ; elle s'affiche telle quelle et la source la soutient par
+     `sources[].supports` ;
+  2. **estimée** — personne ne la mesure sur cette variété, mais on sait raisonner (l'espèce, une
+     variété voisine de la même lignée, une autre valeur de la fiche, un chiffre de vendeur). Elle
+     porte alors `estimated: true`, un **`basis`** (`species` · `lineage` · `derived` · `vendor`) et
+     un **`why`** en clair. L'écran affiche **« ~ valeur » et la raison à côté, dans le flux** —
+     jamais repliée derrière un « Détails », et le « ~ » suit la valeur jusque sur la carte ;
+  3. **absente** — on ne sait pas et on ne peut pas raisonner : le champ n'est pas écrit, la ligne
+     ne s'affiche pas, la section disparaît si elle n'a plus rien. Une fiche courte est assumée.
+
+  **Ce qui est interdit : une valeur qui se présente comme un fait alors qu'elle est un
+  raisonnement.** Le schéma refuse `estimated: true` sans `basis` ni `why` (et
+  `scovilleShu.basis: "estimated"` sans `why`) ; le validateur **avertit** d'une valeur ni marquée
+  ni citée par une source, et compte « N sourcées, M estimées, K sans provenance ».
+
+  Conséquences dans le schéma : **tous les traits sont facultatifs**, `maturationDays` compris ;
+  chaque valeur estimable (`plant.heightCm`, `plant.widthCm`, `fruit.sizeCm` et tous les traits)
+  accepte l'enveloppe `estimated` / `basis` / `why`. Une **fourchette large** est une façon honnête
+  de dire l'incertitude : elle s'affiche entière, on n'en fait jamais une moyenne. Le moteur, lui,
+  dit la donnée qui manque plutôt que de trancher (`checkHeight` → `height.unknown`,
+  `missing: pruningTolerance`).
+- **La liste `estimated: []`** de chemins (v4) est **retirée** : chaque valeur porte son propre
+  marqueur, avec la raison que la liste ne pouvait pas porter. Deux marqueurs pour une même idée,
+  c'est un marqueur qu'on oublie.
 - **`plant.heightCm`** est la hauteur *naturelle* ; la hauteur atteignable avec taille est une
   dérivation du moteur (`heightCm.min` et `pruningTolerance`), jamais un champ.
 - **`estimated`** : chemins de `traits` qui sont des estimations ; l'écran préfixe « ~ ».

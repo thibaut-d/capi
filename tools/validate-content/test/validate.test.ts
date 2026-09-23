@@ -418,6 +418,94 @@ describe('validateContent', () => {
     });
   });
 
+  /**
+   * Décision du propriétaire, 2026-09-23 : estimer est permis, cacher ne l'est pas. Toute valeur
+   * est sourcée, estimée **et marquée** (« estimated », « basis », « why »), ou absente.
+   */
+  describe('les trois états d’une valeur', () => {
+    const raw = (): Record<string, unknown> =>
+      JSON.parse(readFileSync(new URL('fixtures/variety-specialty.json', import.meta.url), 'utf8')) as Record<string, unknown>;
+    const issues = (v: unknown): string => {
+      const r = varietySchema.safeParse(v);
+      return r.success ? '' : r.error.issues.map((i) => `${i.path.join('.')} — ${i.message}`).join('\n');
+    };
+
+    it('refuse une valeur estimée qui ne dit ni sur quoi elle s’appuie, ni pourquoi', () => {
+      const v = raw();
+      (v['traits'] as Record<string, unknown>)['lightNeed'] = { level: 'high', estimated: true };
+      const message = issues(v);
+      expect(message).toMatch(/traits\.lightNeed\.basis — valeur estimée/);
+      expect(message).toMatch(/traits\.lightNeed\.why — valeur estimée/);
+      // Une estimation complète passe : c'est le marquage qui est exigé, pas l'abstention.
+      (v['traits'] as Record<string, unknown>)['lightNeed'] = {
+        level: 'high', estimated: true, basis: 'species', why: { fr: 'estimé d’après l’espèce' },
+      };
+      expect(issues(v)).toBe('');
+    });
+
+    it('refuse un SHU estimé qui ne dit pas d’où vient l’estimation', () => {
+      const v = raw();
+      (v['chili'] as Record<string, unknown>)['scovilleShu'] = { range: [1000, 5000], basis: 'estimated' };
+      expect(issues(v)).toMatch(/why — scovilleShu estimé/);
+    });
+
+    it('avertit d’une valeur sans provenance, se tait quand une source la cite ou qu’elle est marquée', () => {
+      const nu = fixture('variety-specialty');
+      expect(warnings(withVarieties(nu))).toMatch(/traits\.lightNeed — valeur sans provenance/);
+
+      const source = { ...nu, sources: [{ ...nu.sources[0]!, supports: ['identity', 'traits'] }] };
+      expect(warnings(withVarieties(source))).not.toMatch(/traits\.lightNeed — valeur sans provenance/);
+
+      const marque = {
+        ...nu,
+        traits: { ...nu.traits!, lightNeed: { level: 'high' as const, estimated: true, basis: 'species' as const, why: { fr: 'estimé d’après l’espèce' } } },
+      };
+      expect(warnings(withVarieties(marque))).not.toMatch(/traits\.lightNeed — valeur sans provenance/);
+      // Une valeur absente ne se compte ni ne s'avertit : le troisième état est silencieux.
+      const absente = { ...nu, traits: without(nu.traits!, 'lightNeed') };
+      expect(warnings(withVarieties(absente))).not.toMatch(/traits\.lightNeed/);
+    });
+
+    it('compte les valeurs sourcées, estimées et sans provenance', () => {
+      const nu = fixture('variety-specialty');
+      const before = validateContent(withVarieties(nu), ok).provenance;
+      const marque = {
+        ...nu,
+        traits: { ...nu.traits!, lightNeed: { level: 'high' as const, estimated: true, basis: 'species' as const, why: { fr: 'estimé d’après l’espèce' } } },
+      };
+      const after = validateContent(withVarieties(marque), ok).provenance;
+      expect(after.estimated).toBe(before.estimated + 1);
+      expect(after.unsourced).toBe(before.unsourced - 1);
+      expect(after.sourced).toBe(before.sourced);
+    });
+
+    it('refuse une note d’axe estimée dont le « why » ne dit pas d’où vient l’estimation', () => {
+      const v = reaperCard();
+      const taste = v.scores!.taste!;
+      const muette = { ...v, scores: { ...v.scores, taste: { ...taste, estimated: true, why: { fr: 'Un bon piment.' } } } };
+      expect(errors(withVarieties(muette))).toMatch(/scores\.taste est estimée mais son « why » ne dit pas d'où vient l'estimation/);
+      const parlante = { ...v, scores: { ...v.scores, taste: { ...taste, estimated: true, why: { fr: 'estimé d’après rocoto-canario' } } } };
+      expect(errors(withVarieties(parlante))).not.toMatch(/ne dit pas d'où vient l'estimation/);
+    });
+
+    it('laisse passer une fourchette large, sans en faire une moyenne', () => {
+      const v = raw();
+      (v['traits'] as Record<string, unknown>)['maturationDays'] = {
+        range: [80, 200], from: 'sowing', estimated: true, basis: 'species', why: { fr: 'estimé d’après l’espèce' },
+      };
+      expect(issues(v)).toBe('');
+      const parsed = varietySchema.parse(v);
+      expect(parsed.traits?.maturationDays?.range).toEqual([80, 200]);
+    });
+
+    it('accepte une fiche sans jours à maturité', () => {
+      const v = raw();
+      delete (v['traits'] as Record<string, unknown>)['maturationDays'];
+      expect(issues(v)).toBe('');
+      expect(errors(withVarieties(varietySchema.parse(v)))).toBe('');
+    });
+  });
+
   it('lit les dimensions réelles d’un WebP, et se tait sur un format inconnu', () => {
     // Comparé au manifeste plutôt qu'à des nombres écrits ici : le jour où une meilleure photo
     // remplace celle-ci, le test suit le contenu au lieu de le contredire.
