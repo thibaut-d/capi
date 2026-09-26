@@ -8,6 +8,83 @@ et les questions encore ouvertes. Décisions du propriétaire du 2026-09-19, rep
 
 ---
 
+## Priorités — où un modèle avancé est vraiment nécessaire (2026-09-27)
+
+**Décision du propriétaire du 2026-09-27.** Le temps de modèle avancé (Opus) est limité. Il sert
+d'abord aux **décisions de conception** qui mettent en cohérence plusieurs documents. Chaque
+priorité se termine par **une spec validée et un plan découpé en petites tâches**, chacune avec son
+gate et ses fichiers nommés, pour qu'un modèle moins cher l'exécute sans rouvrir les décisions. La
+collecte, les relevés et la rédaction en série ne passent pas par Opus.
+
+État au 2026-09-27 : le socle est livré. Le recensement compte 1 555 identifiants et 1 551 dossiers
+de sources. La fiche v4 est conçue et codée (schéma, validateur `tier`, échelle de force, carte).
+Mais **3 fiches JSON seulement sont publiables**, et le moteur « quoi / où / quand » n'a pas de spec.
+
+### P1 — Moteur de recommandation + setups (features 6 et 4)
+
+La promesse du produit (vision § 14-15) : pour un setup ou un lieu, quelles variétés, et quand, avec
+un verdict expliqué. Le moteur croise les cases climat (`refs/climate/*`, [climate-zones.md](docs/content/climate-zones.md),
+saison courte), les traits et notes des fiches (hauteur, maturité, petit pot, gel, fenêtre sans LED)
+et les setups.
+1. [ ] Brainstorming à partir des questions de l'utilisateur (l'enfant, l'expert) : quelles réponses
+   il attend et dans quel ordre ; ce que dit un verdict ✅ / ⚠️ / ❌ et avec quels mots.
+2. [ ] Relire et clore les deux specs de setups ([modèle](docs/superpowers/specs/2026-09-17-growing-setup-model-design.md),
+   [saisie et dérivation](docs/superpowers/specs/2026-09-17-setup-input-and-derivation-design.md)), en
+   attente de validation depuis le 2026-09-17 : les aligner sur le code (schéma `Setup`, Dexie v1), sur
+   la localisation du profil (variety-data-design § 4.2) et sur le moteur.
+3. [ ] Spec du moteur `docs/superpowers/specs/<date>-recommendation-engine-design.md` : entrées,
+   règles par axe (climat dehors, saison, lumière, hauteur et pot, gel), seuils sourcés ou estimés
+   avec leur raison, format des verdicts et des explications, « on ne sait pas » honnête, calendrier
+   générique. Elle étend le contrat de la spec socle § 11.
+4. [ ] Plan d'exécution `docs/superpowers/plans/` en petites tâches (fonctions pures de
+   `packages/domain/src/recommend`, tests, écrans).
+
+### P2 — L'usine à fiches (chantier 1, étapes 10-11)
+
+Passer d'un `sources/guide/varietes/<slug>/sources.md` à une fiche JSON v4 valide, de façon fiable
+et répétable, puis confier la série à un modèle moins cher.
+1. [ ] Cinq fiches pilotes de familles différentes (Aji Charapita, Rocoto Turbo Pube, Black Pearl +
+   Psychedelic Black Pearl, Rawit, une variété rare à un seul semencier) : chaque cas limite tranché
+   (forme ou fiche séparée, F1, `infoOnly`, valeur estimée, fiche pauvre qui dit pourquoi).
+2. [ ] Mettre à jour la notice [REDACTION.md](docs/content/REDACTION.md), les gabarits et le prompt
+   [variety-research-v2.md](docs/content/prompts/variety-research-v2.md) avec ce que les pilotes ont
+   appris, jusqu'à ce qu'une fiche sorte valide sans reprise.
+3. [ ] Plan de fabrication en série : lots, ordre de priorité (`variety-ids.json`), contrôle de
+   qualité par échantillon, critère d'arrêt d'un lot.
+
+### P3 — Spec du catalogue (feature 2)
+
+1. [ ] Recherche tolérante (noms, alias, formes, accents, fautes), réponse « pas dans le catalogue »
+   avec les plus proches, fiches « connue, introuvable dans le commerce ».
+2. [ ] Filtres, tris, classements et comparaison, qui lisent seulement la carte et l'index léger.
+3. [ ] Place des familles (chantier 6) dans la recherche et la navigation.
+
+### P4 — Spec « parcours utilisateur » (features 3, 5 et 8)
+
+1. [ ] Mes graines (❤️ / 📦), emplacements (libre → planté) et suivi des plants (phases, photos,
+   timeline), conçus ensemble comme un seul parcours, de Découvrir à Suivre (vision § 1).
+
+### Réponses attendues du propriétaire (courtes, hors Opus)
+
+- [ ] Nom « famille » pour le chantier 6 (proposition de l'agent).
+- [ ] Police de lecture : Atkinson Hyperlegible ou Luciole.
+- [ ] Nom public et domaine.
+- [ ] Actions de compte : Cloudflare (déploiement), compte CDS (ERA5 pour les 441 villes sans station).
+
+### Exécution — un modèle moins cher suffit
+
+Les méthodes sont écrites. Les chantiers ci-dessous restent ouverts, mais ils ne passent pas avant
+P1-P4 sur le modèle avancé :
+- chantier 2 : sites français restants, passes par pays (étape 2 bis), 239 dossiers au vieux format
+  (étape 8), exclusions (étape 6) ;
+- chantiers 3 et 4 : collectes de preuves par axe ;
+- chantier 5 : ERA5 et HadUK-Grid, dès que les comptes existent ;
+- reliquats du socle (chantier 0) ;
+- fabrication des fiches en série, une fois P2 fini ;
+- Reddit et images : Codex ([TODO-CODEX.md](TODO-CODEX.md)).
+
+---
+
 ## Chantier 1 — Formalisation de la fiche d'une variété
 
 **But.** Une fiche = un fichier JSON validé par Zod, rendu en **trois niveaux** : la **carte**
@@ -59,7 +136,8 @@ technique. Le schéma Zod vient en dernier et exécute un design de données val
    (HTML mobile 390 px + ordinateur 1 280 px, PNG par Playwright) : liste de cartes, fiche longue
    Carolina Reaper avec un « Détails » ouvert, fiche minimale Pepper X. **Validées par le
    propriétaire le 2026-09-20** (mobile et ordinateur : colonne inchangée, sommaire et rail).
-5. [ ] Échelle **force sur 5 ← SHU** (validée : neuf paliers, borne basse) et règle du **niveau
+5. [x] *(fait : `heatScale` et `tierRule` dans `crops/chili.json`, définitions des notes validées le
+   2026-09-20, chantier 4)* Échelle **force sur 5 ← SHU** (validée : neuf paliers, borne basse) et règle du **niveau
    courant / spécialité / rare**, écrites dans `crops/chili.json` en langage clair avant d'être
    codées. **Barème des autres notes**, un par un et chacun dans son fil : le **goût** est en
    cours de finalisation (fil séparé, 2026-09-19) ; la **facilité de culture** suit, même
@@ -76,7 +154,7 @@ technique. Le schéma Zod vient en dernier et exécute un design de données val
 5 ter. [x] **Tranché le 2026-09-19** : le **gel** rejoint « Ça résiste à quoi ? » (toutes les
    tolérances, chacune avec son grade) ; « Observé » ne garde que les modes de production testés
    (fenêtre sans LED, tenu à 30 cm) et s'appelle « **Testé en vrai** ».
-6. [~] **Modèle v4 écrit** dans [variety-card-structure.md](docs/content/variety-card-structure.md)
+6. [x] *(fait : schémas v4 codés, commit f2698ffe ; Carolina Reaper, Pepper X, Bishop's Crown)* **Modèle v4 écrit** dans [variety-card-structure.md](docs/content/variety-card-structure.md)
    (2026-09-20 : JSON champ par champ, règles du validateur § 4.1, `crops/chili.json` avec sept
    axes, échelle SHU, ancres, repères d'échelle et règle du niveau § 4.3, référentiels § 4.7).
    **Référentiel des semenciers écrit** : [docs/content/suppliers.json](docs/content/suppliers.json)
@@ -87,11 +165,11 @@ technique. Le schéma Zod vient en dernier et exécute un design de données val
    zones d'expédition, URL du catalogue, date de dernière lecture) — à partir de
    `sources/guide/varietes/sources.md` et de [seed-bestsellers.json](docs/content/seed-bestsellers.json).
    La structure v3 est amendée dans le même commit si le design l'a fait bouger.
-7. [ ] Validateur : `tier` calculé et vérifié (producteurs + revendeurs à catalogue propre,
+7. [x] *(fait : `computeTier` dans `tools/validate-content`)* Validateur : `tier` calculé et vérifié (producteurs + revendeurs à catalogue propre,
    dédoublonnés par `groupId`, jamais les marketplaces), `proprietary ⇒ breeder`, un `parent` par
    `lineage.family`, `variant ⇒ differs`, ids de `suppliers` existants, `evidence` cohérent,
    avertissement pour un score sans `why`.
-8. [ ] Projections **carte** et **détails** (fonctions pures dans `packages/domain`, testées) ; le
+8. [~] *(carte faite : `packages/domain/src/card/variety-card.ts`, page `/varietes`)* Projections **carte** et **détails** (fonctions pures dans `packages/domain`, testées) ; le
    comparateur et les listes ne lisent que la carte.
 9. [x] Prompt de recherche **v2** écrit le 2026-09-20
    ([variety-research-v2.md](docs/content/prompts/variety-research-v2.md)) : analyse sourcée,
