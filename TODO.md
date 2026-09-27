@@ -102,7 +102,15 @@ et répétable, puis confier la série à un modèle moins cher.
 ### Réponses attendues du propriétaire (courtes, hors Opus)
 
 - [x] Nom « famille » pour le chantier 6 — **retenu le 2026-09-27** (variety-card-structure § 0.3).
-- [ ] Police de lecture : Atkinson Hyperlegible ou Luciole.
+- [x] Police de lecture : **Luciole, retenue le 2026-09-27** (conçue et testée en français pour la
+  basse vision, plus grande et aérée ; comparaison sur la même fiche vue par le propriétaire).
+  **À faire — pour Sonnet** : télécharger `Luciole_webfonts.zip` sur luciole-vision.com (Regular et
+  Bold en woff2) vers `apps/web/public/fonts/luciole-400.woff2` et `luciole-700.woff2` ;
+  `--font-body` dans `packages/tokens/src/index.ts` → `"Luciole", "Atkinson Hyperlegible", sans-serif`
+  puis `pnpm build:tokens` ; `@font-face` de `apps/web/src/styles/global.css` et préchargement de
+  `Base.astro` ; ligne et **attribution CC BY 4.0** dans `apps/web/public/fonts/LICENSES.md` et sur la
+  page « À propos » ; retirer Atkinson s'il n'est plus utilisé ; captures Playwright régénérées et
+  montrées au propriétaire (la largeur de Luciole peut couper des valeurs sur les cartes à 390 px).
 - [ ] Nom public et domaine.
 - [ ] Actions de compte : Cloudflare (déploiement), compte CDS (ERA5 pour les 441 villes sans station).
 
