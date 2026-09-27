@@ -19,3 +19,6 @@ export type { Check, CheckStatus, VarietyHeightTraits, Derived } from './recomme
 
 export { setupRecordSchema } from './repo/setupRepo';
 export type { SetupRepo, SetupRecord } from './repo/setupRepo';
+
+export { normalizeName, editDistance, searchVarieties } from './catalogue/search';
+export type { SearchEntry, SearchHit } from './catalogue/search';
