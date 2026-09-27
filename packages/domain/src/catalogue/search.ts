@@ -37,7 +37,12 @@ function matches(q: string, name: string): 'exact' | 'near' | null {
   if (editDistance(q, name) <= tolerance(q)) return 'near';
   const qw = q.split(' '), nw = name.split(' ');
   if (qw.length > 1 && qw.length === nw.length && qw.every((w, i) => w === nw[i] || editDistance(w, nw[i]!) <= tolerance(w))) return 'near';
-  if (qw.length === 1 && q.length >= 3 && nw.some((w) => w.startsWith(q) || (q.length >= 4 && editDistance(q, w) <= tolerance(q)))) return 'near';
+  // Un mot vide (« pepper », « chili »…) n'est resté dans `name` que par le repli de `normalizeName`
+  // (garder tous les mots plutôt que descendre sous deux caractères, cas « Pepper X ») : un tel mot
+  // n'est jamais un candidat à l'approché mot à mot, sous peine de faire correspondre « reaper » à
+  // « pepper » (deux substitutions, dans la tolérance d'un mot de six lettres) sans rapport avec la requête.
+  const meaningfulWords = nw.filter((w) => !STOP.has(w));
+  if (qw.length === 1 && q.length >= 3 && meaningfulWords.some((w) => w.startsWith(q) || (q.length >= 4 && editDistance(q, w) <= tolerance(q)))) return 'near';
   return null;
 }
 
@@ -61,7 +66,7 @@ export function searchVarieties(entries: SearchEntry[], query: string, limit = 5
   found.sort((x, y) => RANK[x.match] - RANK[y.match] || y.taste - x.taste);
   const familyFirst = found.findIndex((h) => h.match === 'family');
   if (familyFirst > 0 && found[0]!.match !== 'exact') found.unshift(found.splice(familyFirst, 1)[0]!);
-  const hits = found.slice(0, limit).map(({ taste: _t, ...h }) => h);
+  const hits = found.slice(0, limit).map((h): SearchHit => ({ id: h.id, kind: h.kind, match: h.match }));
   if (hits.length > 0 || q.length < 3) return { hits, closest: [] };
   const closest = entries
     .map((e) => ({ id: e.id, d: Math.min(...e.names.map((x) => editDistance(q, normalizeName(x)))) }))

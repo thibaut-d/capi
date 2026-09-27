@@ -56,6 +56,11 @@ describe('searchVarieties', () => {
   });
   it('préfixe de 3 lettres', () => expect(ids('cha')).toContain('aji-charapita'));
   it('fiche information seulement trouvée', () => expect(ids('pepper x')).toEqual(['pepper-x']));
+  it('« pepper » n’est un mot vide dans « Pepper X » que par repli : il ne doit pas se faire passer pour un mot du nom face à une autre requête', () => {
+    // « reaper » est à deux substitutions de « pepper » (tolérance d'un mot de six lettres) : sans
+    // garde-fou, la fiche « information seulement » apparaîtrait dans une recherche sur la Reaper.
+    expect(ids('reaper')).not.toContain('pepper-x');
+  });
   it('rien : les 3 plus proches', () => {
     const r = searchVarieties(E, 'carolina ghost');
     expect(r.hits).toEqual([]);
