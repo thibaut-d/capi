@@ -514,4 +514,41 @@ describe('validateContent', () => {
     expect(webpSize(file)).toEqual({ width: entry.width, height: entry.height });
     expect(webpSize(Buffer.from('pas une image du tout, mais assez longue'))).toBeUndefined();
   });
+
+  describe('pages en écrans (spec guide en écrans, § 4)', () => {
+    const screen = (i: number, over: Record<string, unknown> = {}) => ({
+      id: `ecran-${i}`, title: { fr: 'Pose la graine' }, text: { fr: 'Une graine par godet, à plat sur le terreau.' }, ...over,
+    });
+    const page = (over: Record<string, unknown> = {}): Page => pageSchema.parse({
+      id: 'essai', domain: 'essai', title: { fr: 'Essai' }, level: 1, status: 'published',
+      summary: { fr: 'Tu sauras semer une graine.' }, screens: [screen(1), screen(2), screen(3)], ...over,
+    });
+    const inPath = (p: Page): Content => content({ pages: [p], paths: [{ id: 'parcours', title: { fr: 'P' }, intro: { fr: 'P.' }, kind: 'curated', pages: [p.id] }] });
+
+    it('accepte une page de parcours en écrans bien formée, et une page sans écrans', () => {
+      expect(errors(inPath(page()))).toBe('');
+      expect(errors(withPages(page({ screens: [], body: [{ kind: 'text', text: { fr: 'Un paragraphe.' } }] })))).toBe('');
+    });
+    it('refuse un summary qui est une consigne de rédaction', () => {
+      expect(errors(withPages(page({ summary: { fr: 'Explique comment semer. Forme attendue : étapes.' } })))).toMatch(/summary.*consigne.*brief/);
+    });
+    it('refuse un summary de plus d’une phrase ou de plus de 20 mots', () => {
+      expect(errors(withPages(page({ summary: { fr: 'Tu sauras semer. Tu sauras arroser.' } })))).toMatch(/summary.*une phrase/);
+      expect(errors(withPages(page({ summary: { fr: 'Tu sauras semer une graine de piment dans un petit godet de terreau fin posé au chaud près de la fenêtre de la cuisine.' } })))).toMatch(/summary.*20 mots/);
+    });
+    it('borne un écran : titre, texte, bloc', () => {
+      expect(errors(withPages(page({ screens: [screen(1, { title: { fr: 'Un titre beaucoup trop long pour un écran' } }), screen(2), screen(3)] })))).toMatch(/ecran-1.*titre.*6 mots/);
+      expect(errors(withPages(page({ screens: [screen(1, { text: { fr: 'Une. Deux. Trois.' } }), screen(2), screen(3)] })))).toMatch(/ecran-1.*2 phrases/);
+      const six = Array.from({ length: 6 }, (_, i) => ({ fr: `Ligne ${i}` }));
+      expect(errors(withPages(page({ screens: [screen(1, { block: { kind: 'stepFlow', items: six } }), screen(2), screen(3)] })))).toMatch(/ecran-1.*5 lignes/);
+    });
+    it('une page publiée d’un parcours a 3 à 8 écrans ; hors parcours, pas de minimum', () => {
+      expect(errors(inPath(page({ screens: [screen(1), screen(2)] })))).toMatch(/3 à 8 écrans/);
+      expect(errors(inPath(page({ screens: Array.from({ length: 9 }, (_, i) => screen(i)) })))).toMatch(/3 à 8 écrans/);
+    });
+    it('refuse deux écrans du même id et une image absente du manifeste', () => {
+      expect(errors(withPages(page({ screens: [screen(1), screen(1), screen(3)] })))).toMatch(/ecran-1.*deux fois/);
+      expect(errors(withPages(page({ screens: [screen(1, { image: 'guide/essai/absente.webp' }), screen(2), screen(3)] })))).toMatch(/ecran-1.*image.*manifeste/);
+    });
+  });
 });

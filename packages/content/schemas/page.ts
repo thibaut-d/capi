@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { access, crop, id, level, localizedText } from './common';
+import { access, crop, grade, id, level, localizedText } from './common';
 
 /**
  * Le corps d'une page de guide : six blocs, **un rendu distinct par `kind`**, et chaque `kind`
@@ -38,10 +38,35 @@ export const pageBlockSchema = z.discriminatedUnion('kind', [
 });
 export type PageBlock = z.infer<typeof pageBlockSchema>;
 
+/**
+ * Un écran d'une page de parcours (spec « guide en écrans », § 3-4) : une idée par écran — une image
+ * (illustration Codex, `images.json`) ou, à défaut, un picto et un chiffre clé ; un titre court ; une
+ * ou deux phrases ; au plus un bloc ; un « En savoir plus » replié pour l'expert, sourcé et gradé.
+ * Les bornes de longueur sont vérifiées par le validateur, qui dit quoi raccourcir.
+ */
+export const screenSchema = z.strictObject({
+  id,
+  title: localizedText,
+  text: localizedText,
+  figure: z.strictObject({ value: z.string().min(1), unit: z.string().optional(), label: localizedText }).optional(),
+  image: z.string().optional(),
+  icon: z.string().optional(),
+  block: pageBlockSchema.optional(),
+  details: z.strictObject({
+    text: localizedText,
+    sources: z.array(z.strictObject({ label: z.string().min(1), url: z.url().optional(), grade })).default([]),
+  }).optional(),
+});
+export type Screen = z.infer<typeof screenSchema>;
+
 export const pageSchema = z.object({
   id, crop: crop.optional(), domain: z.string(), title: localizedText, level, scope: z.enum(['universel', 'piment']).default('universel'),
   access: access.default('free'), status: z.enum(['planned', 'draft', 'published']).default('planned'),
-  summary: localizedText, body: z.array(pageBlockSchema).default([]),
+  // `summary` est public : une phrase « tu sauras… ». La consigne de rédaction interne va dans
+  // `brief`, qui n'est jamais rendu (elle s'affichait comme sous-titre, constat du 2026-09-27).
+  summary: localizedText, brief: localizedText.optional(),
+  body: z.array(pageBlockSchema).default([]),
+  screens: z.array(screenSchema).default([]),
   // Pages, fiches de variété ou termes de glossaire à lire ensuite : rendus en liens à la fin de la
   // page. Le validateur refuse un identifiant qui ne correspond à aucun des trois.
   related: z.array(id).default([]), tags: z.array(z.string()).default([]),

@@ -175,6 +175,48 @@ export function knownRoutes(c: Content): Set<string> {
   return routes;
 }
 
+const wordCount = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
+/** Fins de phrase : . ! ? … suivis d'une espace ou de la fin (« 0,5 cm » et « 25 °C » n'en sont pas). */
+const sentenceCount = (s: string) => Math.max(1, (s.trim().match(/[.!?…](?=\s|$)/g) ?? []).length);
+/** Mots d'une consigne de rédaction : ils n'ont rien à faire dans un texte public. */
+const BRIEF_MARKERS = /forme attendue|message principal|^explique\b|^recommande\b|^indique\b|^liste ce/i;
+
+/**
+ * Les pages en écrans (spec « guide en écrans », § 3-4) : une consigne interne ne s'affiche jamais,
+ * `summary` tient en une phrase, chaque écran reste lisible par un lecteur dyslexique. Les messages
+ * disent quoi raccourcir.
+ */
+export function screenPageErrors(p: Page, inPath: boolean, manifest: Map<string, unknown>): string[] {
+  const out: string[] = [];
+  const where = `page ${p.id}`;
+  const summary = p.summary.fr;
+  if (BRIEF_MARKERS.test(summary)) {
+    out.push(`${where} : summary est une consigne de rédaction — déplace-la dans « brief » (jamais affiché) et écris une phrase publique « Tu sauras… »`);
+  } else {
+    if (sentenceCount(summary) > 1) out.push(`${where} : summary tient en une phrase (il en a ${sentenceCount(summary)}) — c'est la ligne « tu sauras… » sous le titre`);
+    if (wordCount(summary) > 20) out.push(`${where} : summary fait ${wordCount(summary)} mots, 20 mots au plus — garde ce que le lecteur saura faire`);
+  }
+  const seen = new Set<string>();
+  for (const s of p.screens) {
+    const at = `${where}, écran ${s.id}`;
+    if (seen.has(s.id)) out.push(`${at} : id utilisé deux fois — chaque écran a son id`);
+    seen.add(s.id);
+    if (wordCount(s.title.fr) > 6) out.push(`${at} : titre de ${wordCount(s.title.fr)} mots, 6 mots au plus — « Pose la graine à plat »`);
+    if (sentenceCount(s.text.fr) > 2) out.push(`${at} : texte de ${sentenceCount(s.text.fr)} phrases, 2 phrases au plus — le détail va dans « details »`);
+    if (wordCount(s.text.fr) > 45) out.push(`${at} : texte de ${wordCount(s.text.fr)} mots, 45 mots au plus — le détail va dans « details »`);
+    if (s.block) {
+      const lines = blockTexts(s.block).length;
+      if (lines === 0) out.push(`${at} : bloc « ${s.block.kind} » vide — retire-le ou remplis-le`);
+      if (lines > 5) out.push(`${at} : bloc de ${lines} lignes, 5 lignes au plus — coupe l'écran en deux`);
+    }
+    if (s.image && !manifest.has(s.image)) out.push(`${at} : image ${s.image} absente du manifeste — ajoute son entrée à packages/content/images.json, ou retire « image » (l'écran montre alors le picto et le chiffre)`);
+  }
+  if (inPath && p.status === 'published' && p.screens.length > 0 && (p.screens.length < 3 || p.screens.length > 8)) {
+    out.push(`${where} : ${p.screens.length} écrans — une page de parcours a 3 à 8 écrans (une idée par écran)`);
+  }
+  return out;
+}
+
 /** Ce qu'un bloc de corps de page rend vraiment à l'écran : vide = carte vide en production. */
 export function blockTexts(block: Page['body'][number]): LocalizedText[] {
   switch (block.kind) {
@@ -396,19 +438,21 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
   }
 
   // — Pages de guide : un bloc rend quelque chose, une page publiée a un corps, `related` existe —
+  const pagesInPaths = new Set(c.paths.flatMap((x) => x.pages));
   for (const p of c.pages) {
     const where = `page ${p.id}`;
     p.body.forEach((block, i) => {
       if (blockTexts(block).length === 0) errors.push(`${where} : body.${i} de type « ${block.kind} » ne rend rien — un bloc sans texte affiche une carte vide en production`);
     });
-    if (p.status === 'published' && p.body.length === 0) {
-      errors.push(`${where} : publiée avec un corps vide — écris au moins un bloc (kind : keyPoints, infoRow, stepFlow, doDont, callout ou text) ou repasse status à « planned »`);
+    if (p.status === 'published' && p.body.length === 0 && p.screens.length === 0) {
+      errors.push(`${where} : publiée avec un corps vide — écris au moins un bloc (kind : keyPoints, infoRow, stepFlow, doDont, callout ou text) ou des écrans (screens), ou repasse status à « planned »`);
     }
     for (const r of p.related) {
       if (!pageIds.has(r) && !varietyIds.has(r) && !glossaryIds.has(r)) {
         errors.push(`${where} : related ${r} introuvable — attendu l'id d'une page de guide, d'une fiche de variété ou d'un terme de glossaire`);
       }
     }
+    errors.push(...screenPageErrors(p, pagesInPaths.has(p.id), manifest));
   }
   // Un terme de glossaire renvoie à une page, une fiche ou un autre terme : la page le rend en lien.
   for (const g of c.glossary) {

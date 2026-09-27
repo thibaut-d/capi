@@ -390,9 +390,34 @@ avec son `readme.md` (ce que la page doit dire) et son `sources.md` (ce sur quoi
 la page **à l'id du dossier**, dans le domaine du dossier.
 
 **Regarde d'abord dans `packages/content/pages/` : le fichier existe peut-être déjà**, en
-`status: "planned"`, avec son `title` et son `summary` déjà écrits. C'est le cas le plus fréquent.
-Alors tu n'en crées pas un nouveau : tu **ajoutes `body`** et tu passes `status` à `"published"`.
-Le `summary` s'affiche déjà sous le titre — ne le répète pas dans le corps.
+`status: "planned"`, avec son `title`, son `summary` et son `brief` déjà écrits. C'est le cas le plus
+fréquent. Alors tu n'en crées pas un nouveau : tu **ajoutes `body` (ou `screens`)** et tu passes
+`status` à `"published"`. Le `summary` s'affiche déjà sous le titre — ne le répète pas dans le corps.
+
+**`summary` et `brief` (règle du 2026-09-27).** `summary` est **public** : une seule phrase, 20 mots
+au plus, qui dit ce que le lecteur saura faire (« Tu sauras semer une graine de piment pour qu'elle
+lève vite et bien. »). `brief` est la **consigne de rédaction** (ce que la page doit dire, le message
+principal, la forme attendue) : il n'est **jamais affiché**. Le validateur refuse un `summary` qui
+ressemble à une consigne (« Explique… », « Message principal », « Forme attendue »).
+
+### 4.1 bis Une page de parcours : des écrans
+
+Les pages d'un parcours (« Commencer ») s'écrivent en **écrans** (`screens`), pas en `body` — un
+écran par idée, pour un lecteur de 11 ans dyslexique ([spec](../superpowers/specs/2026-09-27-guide-screens-design.md)).
+Une page de parcours publiée a **3 à 8 écrans**. Chaque écran :
+
+| Champ | Règle |
+| --- | --- |
+| `id` | slug, unique dans la page (`le-materiel`, `au-chaud`) |
+| `title` | 6 mots au plus, verbe d'action si possible (« Pose la graine à plat ») |
+| `text` | 2 phrases au plus, 45 mots au plus ; tutoiement ; pas de parenthèses |
+| `figure` | facultatif : le chiffre clé, `{ "value": "25", "unit": "°C", "label": { "fr": "dans le terreau" } }` — affiché en très grand quand l'image manque |
+| `icon` | facultatif : le picto de repli (jeu d'icônes existant) |
+| `image` | facultatif : un chemin du manifeste `images.json` ; l'illustration vient de Codex (entrée dans `TODO-IMAGES.md`) — ne l'écris que quand l'image existe |
+| `block` | facultatif : **un** des six blocs ci-dessous, 5 lignes au plus |
+| `details` | facultatif : « En savoir plus », replié — `text` (les chiffres précis, les exceptions) et `sources` : `[{ "label": "…", "url": "…", "grade": "B" }]`, chaque source déjà lue dans le `sources.md` de la page |
+
+Un chiffre d'écran vient d'une source du `sources.md` ; **un fait sans source ne s'écrit pas**.
 
 Une page n'a **pas** de champ `sources`. Les sources restent dans
 `sources/guide/<domaine>/<page>/sources.md` : ajoute-les-y si tu en ouvres de nouvelles.
