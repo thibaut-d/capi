@@ -16,9 +16,15 @@ priorité se termine par **une spec validée et un plan découpé en petites tâ
 gate et ses fichiers nommés, pour qu'un modèle moins cher l'exécute sans rouvrir les décisions. La
 collecte, les relevés et la rédaction en série ne passent pas par Opus.
 
-État au 2026-09-27 : le socle est livré. Le recensement compte 1 555 identifiants et 1 551 dossiers
-de sources. La fiche v4 est conçue et codée (schéma, validateur `tier`, échelle de force, carte).
-Mais **3 fiches JSON seulement sont publiables**, et le moteur « quoi / où / quand » n'a pas de spec.
+**État au 2026-09-28.** Le site est **en ligne en préversion** sur https://brindilo.com (noindex),
+déployé automatiquement à chaque push vert sur `main` (ADR 0008). **Toutes les décisions de
+conception prévues sont prises** : moteur (P1), usine à fiches (P2), catalogue (P3), parcours du
+jardinier (P4), guide en écrans (P5), nom, police, hébergement. **13 fiches de variété** sont
+publiées (1 555 identifiants, 1 551 dossiers de sources) ; le **parcours « Commencer »** est complet
+(7 pages en écrans) ; la **barre de recherche** est en place. Le reste est de l'**exécution** : les
+plans pour Sonnet (section « Exécution »), les illustrations pour Codex, la série de fiches.
+**Opus ne sert plus qu'à** : la revue finale de chaque plan exécuté, le DevOps (section dédiée), et
+la conception d'une nouvelle feature.
 
 ### P1 — Moteur de recommandation + setups (features 6 et 4)
 
@@ -86,18 +92,40 @@ et répétable, puis confier la série à un modèle moins cher.
 
 ### P3 — Spec du catalogue (feature 2)
 
-*(2026-09-27 : design validé, spec écrite — [2026-09-27-catalogue-design.md](docs/superpowers/specs/2026-09-27-catalogue-design.md) ; reste le plan d'exécution.)*
+*(2026-09-27 : design validé, spec écrite — [2026-09-27-catalogue-design.md](docs/superpowers/specs/2026-09-27-catalogue-design.md).
+2026-09-27 : ajout du propriétaire, une **barre de recherche en haut des pages Variétés et Guide**.
+Tâches 1, 2 et 6 du plan **déjà exécutées** (recherche tolérante, index de recherche, champ
+généraliste et barre en place, filtrage des cartes réellement visible) : la session qui exécute le plan
+commence à la tâche 3.)*
 1. [x] Recherche tolérante (noms, alias, formes, accents, fautes), réponse « pas dans le catalogue »
    avec les plus proches, fiches « connue, introuvable dans le commerce ».
 2. [x] Filtres, tris, classements et comparaison, qui lisent seulement la carte et l'index léger.
 3. [x] Place des familles (chantier 6) dans la recherche et la navigation.
-4. [x] *(2026-09-27)* Plan d'exécution : [2026-09-27-catalogue.md](docs/superpowers/plans/2026-09-27-catalogue.md) (onze tâches) — exécution pour Sonnet.
+4. [x] *(2026-09-27)* Plan d'exécution : [2026-09-27-catalogue.md](docs/superpowers/plans/2026-09-27-catalogue.md) (onze tâches) — exécution pour Sonnet, **à partir de la tâche 3**.
 
 ### P4 — Spec « parcours utilisateur » (features 3, 5 et 8)
 
 1. [x] *(2026-09-27 : design validé, spec [2026-09-27-grower-journey-design.md](docs/superpowers/specs/2026-09-27-grower-journey-design.md) — deux portes pour un plant, semis groupé puis plants individuels, un seul cœur, accueil « Mes plantes », rien n'est jamais demandé, un jardin par appareil)* Mes graines (❤️ / 📦), emplacements (libre → planté) et suivi des plants (phases, photos,
    timeline), conçus ensemble comme un seul parcours, de Découvrir à Suivre (vision § 1).
 2. [x] *(2026-09-27)* Plan d'exécution : [2026-09-27-grower-journey.md](docs/superpowers/plans/2026-09-27-grower-journey.md) (dix tâches) — exécution pour Sonnet.
+
+### P5 — Le guide en écrans (parcours « Commencer »)
+
+Demande du propriétaire du 2026-09-27 : « le guide "Commencer" actuel est une catastrophe en termes de
+lecture et d'ergonomie ; faisons-le correctement avec Opus ».
+1. [x] Spec [2026-09-27-guide-screens-design.md](docs/superpowers/specs/2026-09-27-guide-screens-design.md)
+   et plan [2026-09-27-guide-screens.md](docs/superpowers/plans/2026-09-27-guide-screens.md) : un écran
+   par idée, images par Codex (jamais de SVG par Claude), parcours à 7 pages, « En savoir plus »
+   sourcé et gradé, consigne interne dans `brief` jamais rendue.
+2. [x] Phase 1 (gabarit, progression, « Semer » pilote, validée par le propriétaire) et phase 2 (les
+   six autres pages) **en ligne le 2026-09-28**. « Choisir son premier piment » revu à la demande du
+   propriétaire : une proposition par situation (QuickFire, Pot-a-Peño, Siberian Indoor, Hungarian
+   Hot Wax), plus d'Apache ; les quatre fiches sont publiées et reliées.
+3. [ ] **Illustrations — pour Codex** : 36 fiches « todo » dans [TODO-IMAGES.md](TODO-IMAGES.md),
+   section « Parcours Commencer » (les six de « Semer » sont livrées) ; ajouter `image` à l'écran
+   quand le fichier est livré.
+4. [ ] Plus tard : les autres parcours et les pages approfondies du guide, au même format
+   (`screens`) quand ils seront écrits.
 
 ### Réponses attendues du propriétaire (courtes, hors Opus)
 
@@ -113,15 +141,14 @@ et répétable, puis confier la série à un modèle moins cher.
   montrées au propriétaire (la largeur de Luciole peut couper des valeurs sur les cartes à 390 px).
 - [x] Nom public : **Brindilo, retenu le 2026-09-27** ([ADR 0007](docs/decisions/0007-nom-public-brindilo.md) :
   domaines .com .fr .app .garden libres ce jour-là, aucune marque « Brindilo » dans TMview).
-  **Action du propriétaire** : réserver les quatre domaines ; conseil en propriété industrielle
+  **Seul brindilo.com est réservé** (OVH, 2026-09-27) ; .fr, .app et .garden restent libres.
+  **Action du propriétaire, facultative** : réserver brindilo.fr ; conseil en propriété industrielle
   avant tout dépôt de marque (marques voisines « Brindille »). **Pour Sonnet** : nom affiché dans le
-  site et le manifeste PWA (ADR 0007, « Conséquences »).
+  site et le manifeste PWA (ADR 0007, « Conséquences ») — le site affiche encore « Capi ».
 - [x] Hébergement : **VPS OVH du propriétaire, retenu le 2026-09-27** ([ADR 0008](docs/decisions/0008-hebergement-vps-ovh.md),
-  remplace Cloudflare) ; seul brindilo.com réservé (OVH), DNS pointés et vérifiés. Étape 1 faite
-  (import des sites dans le Caddyfile de hyphagraph, fusionné dans `main` de hyphagraph). Reste :
-  `deploy/brindilo.caddy`, utilisateur `brindilo-deploy`, rsync + lien `current`, job de CI.
-  **Réservé à Opus** (décision du propriétaire, 2026-09-27 : « la partie DevOps / serveurs est
-  critique ») ; toute modification du serveur avec le feu vert du propriétaire.
+  remplace Cloudflare) ; **fait** : DNS pointés et vérifiés, Caddy de hyphagraph qui importe les
+  sites (fusionné dans `main` de hyphagraph), `deploy/brindilo.caddy`, utilisateur `brindilo-deploy`
+  bridé par rrsync, déploiement rsync par la CI. Suite : section « DevOps et serveurs ».
 
 ### DevOps et serveurs — Opus seulement
 
@@ -133,6 +160,8 @@ peut préparer du code applicatif qui en dépend, jamais le pousser sur le serve
   https://brindilo.com en ligne en préversion (noindex) ; secrets GitHub posés par `gh secret set` ;
   **déploiement automatique vérifié de bout en bout** (run 36340151195 : gate puis deploy verts,
   `current` basculé et relu).
+- [x] Déploiement : un commit ne se déploie que s'il est encore la tête de `main` (2026-09-28 :
+  la file d'attente de GitHub avait fait passer une version plus ancienne après la plus récente).
 - [x] ~~Couper `PasswordAuthentication` sur le VPS~~ — **refusé par le propriétaire le 2026-09-27** :
   l'authentification SSH par mot de passe reste active ; ne pas le reproposer ni le modifier.
 - [ ] Passage du serveur de la branche `codex/expand-extraction-observational-types` à `main` dans
@@ -158,7 +187,7 @@ cette exécution :
 - à la fin, une revue de l'ensemble par un modèle avancé (`superpowers:requesting-code-review`).
 
 Puis, **dans cet ordre** (chaque plan suppose le précédent exécuté), mêmes règles, même consigne :
-2. [docs/superpowers/plans/2026-09-27-catalogue.md](docs/superpowers/plans/2026-09-27-catalogue.md) — recherche, filtres, classements, comparaison ;
+2. [docs/superpowers/plans/2026-09-27-catalogue.md](docs/superpowers/plans/2026-09-27-catalogue.md) — filtres, classements, comparaison, **à partir de la tâche 3** (1, 2 et 6 déjà faites) ; la tâche 2 a gardé la signature `buildVarietyIndex(varieties)` : l'adapter à celle du moteur (`buildVarietyIndex(varieties, crops)`) ;
 3. [docs/superpowers/plans/2026-09-27-grower-journey.md](docs/superpowers/plans/2026-09-27-grower-journey.md) — Mes graines, semis, mur « Mes plantes », photos, emplacements.
 
 Ensuite :
@@ -176,7 +205,11 @@ Ensuite :
   avant chaque commit ; plus de 2 fiches sur 20 avec une valeur non sourcée présentée comme un fait
   ⇒ arrêt et compte rendu (c'est la notice qu'on corrige) ; journal
   `docs/content/variety-factory-log.md` ; revue finale par un modèle avancé sur 30 fiches ;
-- Reddit et images : Codex ([TODO-CODEX.md](TODO-CODEX.md)).
+- Reddit et images : Codex ([TODO-CODEX.md](TODO-CODEX.md)) ; en priorité les 36 illustrations du
+  parcours « Commencer » (P5).
+- Leçon du 2026-09-27 sur les sous-agents Sonnet : leurs écrans se relisent **sur capture**, pas sur
+  leur rapport (la barre de recherche passait ses tests alors que rien n'était caché à l'écran) —
+  voir CLAUDE.md, pièges des captures e2e.
 
 ---
 
