@@ -4,7 +4,7 @@
     "fr": "Intérêt gustatif : ce que des sources indépendantes disent du goût d'une variété"
   },
   "version": 1,
-  "updated": "2026-09-19",
+  "updated": "2026-09-28",
   "status": "exploratory",
   "notes": "docs/content/taste-reputation-notes.md",
   "sourceSheets": "sources/guide/varietes/<slug>/sources.md",
@@ -1344,6 +1344,22 @@
       "url": "https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/",
       "type": "forum",
       "publisher": "Hot-Pain.de (forum)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "reddit-hotpeppers-bishops-crown-id-2020",
+      "url": "https://www.reddit.com/r/HotPeppers/comments/inpfxu/need_help_with_a_pepper_id/",
+      "type": "forum",
+      "publisher": "Reddit r/HotPeppers",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "reddit-hotpeppers-bishops-crown-id-2024",
+      "url": "https://www.reddit.com/r/HotPeppers/comments/1azl3p4/what_are_these/",
+      "type": "forum",
+      "publisher": "Reddit r/HotPeppers",
       "rights": "inspiration seule",
       "sellsSeeds": false
     }
@@ -4715,6 +4731,36 @@
       "polarity": "+",
       "descriptors": [],
       "variant": "Tex-Mex"
+    },
+    {
+      "id": "obs-taste-bishops-crown-reddit-ltbiggdiggs",
+      "cultivarId": "bishops-crown",
+      "sourceId": "reddit-hotpeppers-bishops-crown-id-2020",
+      "signal": "G",
+      "polarity": "-",
+      "independent": true,
+      "form": "fresh",
+      "descriptors": [
+        "vegetal"
+      ],
+      "quote": "They're unfortunately not anything too special. For me, tastes kinda like a standard red bell with a little bit of heat.",
+      "limits": "Le fil identifie le fruit par sa forme ; confusion possible avec Mad Hatter, discutée dans les réponses.",
+      "verified": true,
+      "reviewedOn": "2026-09-28"
+    },
+    {
+      "id": "obs-taste-bishops-crown-reddit-danielazariah",
+      "cultivarId": "bishops-crown",
+      "sourceId": "reddit-hotpeppers-bishops-crown-id-2024",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "Bishop’s Crown - I grow these. Very tasty. Half spicy.",
+      "limits": "Avis bref sans descripteur aromatique ni mode de dégustation ; fil d’identification.",
+      "verified": true,
+      "reviewedOn": "2026-09-28"
     }
   ],
   "lineageFallbacks": [

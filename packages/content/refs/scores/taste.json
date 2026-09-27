@@ -1,7 +1,7 @@
 {
   "axis": "TASTE_REPUTATION",
   "generatedFrom": "docs/content/taste-reputation-evidence.json",
-  "generatedOn": "2026-09-20",
+  "generatedOn": "2026-09-27",
   "generator": "scripts/build-taste-scores.mjs",
   "rule": "scores.taste = ce fichier ; ne jamais éditer à la main",
   "scores": [
@@ -921,38 +921,41 @@
     {
       "estimated": false,
       "cultivarId": "bishops-crown",
-      "grade": "C",
-      "score": 3,
-      "label": "Bon",
+      "grade": "B",
+      "score": 2,
+      "label": "Correct",
       "signals": [
         "G",
         "V"
       ],
-      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum)) · semencier (Fatalii Seeds)",
-      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "why": "2 — Correct · cultivateur (Hot-Pain.de (forum), Reddit r/HotPeppers) · semencier (Fatalii Seeds)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Reddit r/HotPeppers",
       "descriptors": [
         "sweet",
         "apple",
-        "fruity"
+        "fruity",
+        "vegetal"
       ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 1,
-      "vaguePublishers": 0,
-      "independentPublishers": 1,
-      "negativePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 1,
       "observations": [
         "obs-taste-bishops-crown-wiki",
         "obs-taste-bishops-crown-fatalii",
         "obs-taste-bishops-crown-hotpain-top10",
         "obs-taste-bishops-crown-hotpain",
         "obs-taste-bishops-crown-hotpain-liga",
-        "obs-taste-bishops-crown-hp2019"
+        "obs-taste-bishops-crown-hp2019",
+        "obs-taste-bishops-crown-reddit-ltbiggdiggs",
+        "obs-taste-bishops-crown-reddit-danielazariah"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {

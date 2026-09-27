@@ -162,7 +162,7 @@ du plafond.
 
 <!-- taste-scores:start -->
 
-_Généré par `scripts/build-taste-scores.mjs` le 2026-09-20 — ne pas éditer._
+_Généré par `scripts/build-taste-scores.mjs` le 2026-09-27 — ne pas éditer._
 
 | Fiche | Grade | Score | Label | Éditeurs indép. (précis / vagues) | Forme | Descripteurs | Réserve | Il manque |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -195,7 +195,7 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-09-20 — ne pas éditer
 | beaver-dam | B | 3 | Bon | 3 (0 / 3) | — | — | 3 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | bhut-jolokia | B | 4 | Très bon | 2 (1 / 1) | — | sweet, fruity, smoky | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | biquinho-yellow | C | 3 | Bon | 1 (0 / 1) | — | sweet | une seule source indépendante (Embrapa Hortaliças) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
-| bishops-crown | C | 3 | Bon | 1 (1 / 0) | — | sweet, apple, fruity | une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
+| bishops-crown | B | 2 | Correct | 2 (1 / 1) (−1) | — | sweet, apple, fruity, vegetal | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Reddit r/HotPeppers | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | black-pearl | C | 2 | Correct | 1 (1 / 0) (−1) | — | sweet, citrus | une seule source indépendante (PepperScale) ; pas de panel ni d'appellation ; avis négatif : Illinois Country Living (L. A. Jackson, 2014) | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | bulgarian-carrot | C | 3 | Bon | 1 (0 / 1) | — | — | une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | canoncito-new-mexico | E | — | non noté | 0 (0 / 0) | — | — | 1 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté | signal O ou S ; descripteurs aromatiques |

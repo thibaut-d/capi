@@ -31,6 +31,8 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 - [Top 10](https://chiliforum.hot-pain.de/threads/top-10.27330/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : airball la met dans son top 10 ; motif non dit.
 - [Bishop's Crown](https://chiliforum.hot-pain.de/threads/bishop-s-crown.29800/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : titan « sehr süß, angenehm, typisch Baccatum. Null Säure. Richtung reifer roter Apfel. » ; dejowag « Deutlich fruchtiger als capsicum annuum Sorten » ; Oswin, tiède sur le piquant (« direkter und schneidender »). Première source indépendante précise : score dérivé 3 C.
 - [Die Baccatum Liga (p. 3)](https://chiliforum.hot-pain.de/threads/die-baccatum-liga.24744/page-3) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Martini1710 « frisch super geschmeckt ».
+- [Need help with a pepper ID!](https://www.reddit.com/r/HotPeppers/comments/inpfxu/need_help_with_a_pepper_id/) — Reddit r/HotPeppers, fil lu le 2026-09-28, droits : **inspiration seule**. LtBiggDiggs cultive Bishop's Crown et trouve son goût proche d'un poivron rouge ordinaire ; identification par la forme, confusion possible avec Mad Hatter.
+- [What are these?](https://www.reddit.com/r/HotPeppers/comments/1azl3p4/what_are_these/) — Reddit r/HotPeppers, fil lu le 2026-09-28, droits : **inspiration seule**. DanielAzariah dit cultiver Bishop's Crown et le trouve très bon ; avis bref sans arôme décrit.
 
 ## Tops et flops des forums allemands (2026-09-20)
 
