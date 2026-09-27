@@ -118,7 +118,10 @@ et répétable, puis confier la série à un modèle moins cher.
   site et le manifeste PWA (ADR 0007, « Conséquences »).
 - [x] Hébergement : **VPS OVH du propriétaire, retenu le 2026-09-27** ([ADR 0008](docs/decisions/0008-hebergement-vps-ovh.md),
   remplace Cloudflare) ; domaines .com et .fr chez OVH, sans offre d'hébergement mutualisé.
-  Reste : relevé du serveur avec l'accord du propriétaire, puis déploiement rsync par la CI (Sonnet).
+  Relevé du serveur fait le 2026-09-27 (Caddy 2 dans le compose de hyphagraph) ; mise en œuvre
+  décrite dans l'ADR § « Mise en œuvre retenue » : `import` dans le Caddyfile de hyphagraph,
+  `deploy/brindilo.caddy`, utilisateur `brindilo-deploy`, rsync + lien `current` (Sonnet ; toute
+  modification du serveur ou du dépôt hyphagraph avec le feu vert du propriétaire).
 - [ ] Compte Copernicus CDS (ERA5 pour les 441 villes sans station).
 
 ### Exécution — un modèle moins cher suffit

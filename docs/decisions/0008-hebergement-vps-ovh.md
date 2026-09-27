@@ -32,9 +32,32 @@ est statique (Astro + PWA) : aucun service à faire tourner pour le servir. Doma
   ou service géré, à décider alors.
 - `wrangler.toml` et le job `deploy` de `.github/workflows/ci.yml` sont à remplacer.
 
+**Relevé du serveur (2026-09-27, lecture seule, avec l'accord du propriétaire).**
+- Ubuntu 24.04 LTS ; 13 Go libres sur 38 ; mémoire largement disponible ; `rsync` installé.
+- Les ports 80 et 443 sont tenus par **Caddy 2.11 dans Docker**, service `caddy` du projet compose
+  de hyphagraph (`/srv/hyphagraph/docker-compose.remote-dev.yml`) ; son Caddyfile est
+  `/srv/hyphagraph/deploy/caddy/Caddyfile.dev`, **versionné dans le dépôt hyphagraph** (un
+  redéploiement de hyphagraph l'écrase). Caddy obtient et renouvelle seul les certificats
+  Let's Encrypt : rien à installer pour le HTTPS.
+- Aucun Nginx ni Apache. `/srv` ne contient que `hyphagraph`.
+
+**Mise en œuvre retenue (découle du relevé).**
+1. *Dans le dépôt hyphagraph* (deux lignes, une fois) : le Caddyfile se termine par
+   `import /etc/caddy/sites/*.caddy`, et le service `caddy` monte `/srv/caddy-sites` sur
+   `/etc/caddy/sites` et `/srv/brindilo` sur `/srv/brindilo`, tous deux en lecture seule. Chaque
+   site garde ainsi son propre bloc, sans que hyphagraph connaisse Brindilo.
+2. *Dans ce dépôt* : `deploy/brindilo.caddy` — `brindilo.com, www.brindilo.com, brindilo.fr,
+   www.brindilo.fr`, redirection vers `brindilo.com`, `root * /srv/brindilo/current`,
+   `file_server`, `encode zstd gzip`, cache long pour `/_astro/*`, aucun cache pour `sw.js`, le
+   manifeste et le HTML, CSP, page 404 d'Astro.
+3. *Déploiement* : un utilisateur `brindilo-deploy` sans sudo ni Docker, qui n'écrit que dans
+   `/srv/brindilo` ; la CI envoie `dist/` dans `/srv/brindilo/releases/<horodatage>` puis bascule le
+   lien relatif `current` ; on garde les cinq dernières versions. Aucun rechargement de Caddy pour une
+   mise à jour du contenu ; un rechargement (`caddy reload`) seulement quand `brindilo.caddy` change,
+   fait par le propriétaire.
+
 **À faire.**
-- *Relevé du serveur* (serveur web, utilisateur, dossiers, pare-feu) : à faire avec l'accord du
-  propriétaire, sans rien modifier sur le serveur sans son feu vert.
+- ~~Relevé du serveur~~ fait (ci-dessus).
 - *Pour Sonnet*, une fois le relevé fait : job de déploiement rsync dans la CI, configuration de
   l'hôte virtuel et des en-têtes (fichier dans `deploy/`), procédure de retour arrière dans
   `README.md`, retrait de `wrangler.toml`, spec socle § 8 et SPEC.md alignés.
