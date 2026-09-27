@@ -58,9 +58,31 @@ et répétable, puis confier la série à un modèle moins cher.
 3. [x] *(2026-09-27 : [2026-09-27-variety-factory.md](docs/superpowers/plans/2026-09-27-variety-factory.md),
    ordre par `scripts/variety-batches.mjs`)* Plan de fabrication en série : lots, ordre de priorité (`variety-ids.json`), contrôle de
    qualité par échantillon, critère d'arrêt d'un lot.
-4. [ ] Réponses du propriétaire aux questions de variety-factory-notes.md § 10 (espèce contestée,
-   estimations d'espèce sur Bishop's Crown et Carolina Reaper, champs obligatoires sans « inconnu »,
-   `proprietary` à trois états…) ; elles n'empêchent pas de lancer la série.
+4. [x] **Questions de variety-factory-notes.md § 10 tranchées le 2026-09-27** par l'agent, en
+   appliquant les règles déjà posées par le propriétaire (« un trait sans source ne s'écrit pas »,
+   « sourcé, estimé avec sa raison, ou absent », le propriétaire ne tranche pas les noms) ; il peut
+   les renverser :
+   1. *Espèce contestée* (Charapita : *frutescens* dans les études, *chinense* chez les vendeurs) : la
+      fiche suit la source de plus haut grade et **dit la contestation** dans le texte d'identité (« les
+      vendeurs l'annoncent *chinense* ») ; pas de champ nouveau. Les fichiers d'axes s'alignent sur
+      l'espèce de la fiche (`species` des observations d'estimation recalculé par les scripts).
+   2. *Estimations d'espèce* sur Bishop's Crown et Carolina Reaper : **retirées** (le moteur a son
+      propre tableau par espèce, spec moteur § 3).
+   3. *Champs obligatoires sans état inconnu* (port, couleur, forme, goût, hauteur) : **rendus
+      facultatifs** dans le schéma et la structure v4, le rendu omet la ligne ; `bushy` retiré de Rawit.
+   4. `proprietary` : **trois états** (vrai, faux documenté, absent = non documenté) ; « Non » ne
+      s'affiche que si c'est documenté.
+   5. *Pourquoi une fiche est courte* : **calculé** à l'affichage (un semencier, aucune source
+      indépendante, sélection récente) plutôt que rédigé.
+   6. Clé `diavolo` : **ajoutée** au référentiel des semenciers (Diavolo Piccante) si le relevé la
+      confirme, sinon renommée vers l'entrée existante ; plus aucun semencier écarté pour une clé.
+   7. `related` : **un seul lien accepté** (0, 1 à 4).
+   8. variety-data-design.md § 6.3 : obtenteur de Psychedelic Black Pearl corrigé en **Semi Strani**.
+5. [ ] **Appliquer ces huit décisions — pour Sonnet**, avant ou pendant le premier lot de la série :
+   schéma `packages/content/schemas/variety.ts` + `variety-card-structure.md` dans le même commit
+   (3, 4, 7), validateur et rendu de la fiche (4, 5), `suppliers.json` (6), scripts d'axes (1), fiches
+   Bishop's Crown, Carolina Reaper, Rawit, Aji Charapita (1, 2, 3), variety-data-design § 6.3 (8) ;
+   gate complet à chaque commit.
 
 ### P3 — Spec du catalogue (feature 2)
 
