@@ -11,13 +11,13 @@ test('aucune consigne de rédaction n’est affichée, ni sur la page ni sur le 
   }
 });
 
-test('la page Semer : repère d’étape, écrans titrés, chiffre clé, « En savoir plus » replié', async ({ page }) => {
+test('la page Semer : repère d’étape, écrans illustrés, « En savoir plus » replié', async ({ page }) => {
   await page.goto(SEMER);
   await expect(page.getByText('Étape 3 sur 7')).toBeVisible();
   await expect(page.locator('[data-screen]')).toHaveCount(6);
   await expect(page.getByRole('heading', { level: 2, name: 'Garde le godet au chaud' })).toBeVisible();
   const chaud = page.locator('#au-chaud');
-  await expect(chaud.locator('.screen__value')).toHaveText('25°C');
+  await expect(chaud.getByRole('img', { name: /Trois godets sous couvercle/ })).toBeVisible();
   const detail = chaud.getByText(/germe en 8 jours/);
   await expect(detail).toBeHidden();
   await chaud.getByText('En savoir plus').click();

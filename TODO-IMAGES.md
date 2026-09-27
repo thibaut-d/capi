@@ -42,37 +42,37 @@ chiffre, aucune lettre dans l'image**, pas de mascotte, pas de décor de fond ; 
 1200 × 900 px ; lisible en vignette de 72 px.
 
 ### guide/semer-une-graine-de-piment/le-materiel.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Sur une table, posés côte à côte et bien séparés : un sac ouvert de terreau fin et sombre, trois petits godets carrés vides de 7 cm, un tapis chauffant plat rectangulaire noir avec son fil, un brumisateur transparent à gâchette. Vue de trois quarts, tout est reconnaissable d'un coup d'œil.
 
 ### guide/semer-une-graine-de-piment/humidifie.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Une main d'enfant presse une poignée de terreau humide au-dessus d'un godet : le terreau tient en boule, quelques gouttes perlent, aucune flaque. Le terreau est sombre et brillant d'humidité, pas boueux.
 
 ### guide/semer-une-graine-de-piment/une-graine.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Vue de dessus d'un godet carré rempli de terreau lisse ; au centre, une seule graine de piment plate, beige, en forme de petite virgule, posée à plat ; deux doigts d'enfant viennent de la lâcher.
 
 ### guide/semer-une-graine-de-piment/recouvre.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Coupe transversale d'un godet de 7 cm de haut, comme une vue en tranche : le terreau remplit le godet, la graine est couchée à plat **à 0,5 cm sous la surface** (la couche au-dessus de la graine fait environ un quinzième de la hauteur du godet), un doigt tasse doucement la surface. Pas de règle, pas de chiffre : la profondeur se voit à la proportion.
 
 ### guide/semer-une-graine-de-piment/au-chaud.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Des godets posés sur un tapis chauffant noir, sous un couvercle transparent légèrement embué ; un brumisateur envoie un nuage de fines gouttelettes (pas un jet) ; une petite sonde de thermomètre est plantée **dans le terreau** d'un godet, pas posée sur le tapis. Ambiance chaude, légère lueur orangée.
 
 ### guide/semer-une-graine-de-piment/patience.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Trois godets alignés de gauche à droite montrant la levée dans le temps : le premier, terreau nu ; le deuxième, une petite crosse vert pâle qui sort de terre ; le troisième, une plantule droite avec deux feuilles rondes (cotylédons) ouvertes. Pas de flèche, pas de calendrier.
