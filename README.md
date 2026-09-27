@@ -58,28 +58,32 @@ capi/
 ├── docs/             product/vision.md, superpowers/specs/, superpowers/plans/, content/ (notes et preuves),
 │                     design/reference/, decisions/
 ├── sources/ scripts/ ideas/   matière première, pipelines hérités, boîte d'entrée
-└── wrangler.toml     déploiement Cloudflare Workers (assets statiques)
+└── deploy/           brindilo.caddy (bloc Caddy du site sur le VPS)
 ```
 
 ## Déploiement
 
-`main` se déploie sur Cloudflare Workers en assets statiques (`wrangler.toml`, ADR 0006).
+`main` se déploie sur **https://brindilo.com**, servi par le VPS OVH du propriétaire derrière le
+Caddy qu'il partage avec hyphagraph ([ADR 0008](docs/decisions/0008-hebergement-vps-ovh.md)). Le
+DevOps et les serveurs sont réservés à une session Opus (décision du propriétaire, 2026-09-27).
 
-- Une fois, par le propriétaire : `pnpm exec wrangler login` puis `pnpm run deploy` (construit le
-  site et publie sur l'URL `*.workers.dev` ; `run` est obligatoire, `pnpm deploy` seul est une
-  commande interne de pnpm).
-- Ensuite, le job `deploy` de la CI publie chaque push sur `main`, après le gate. Il a besoin du
-  secret GitHub `CLOUDFLARE_API_TOKEN` (jeton « Edit Cloudflare Workers ») ; tant que le secret
-  n'existe pas, ce job est sauté (toutes ses étapes passent en *skipped*, le job reste vert) et
-  seul le gate compte.
-- URL publique : le propriétaire renseigne la variable de dépôt GitHub `SITE` (Settings → Secrets
-  and variables → Actions → Variables) avec l'URL réelle — `https://<nom>.workers.dev` ou le
-  domaine — pour que `hreflang`, canoniques et sitemap pointent vers le vrai site ; en local,
-  `SITE=https://… pnpm --filter web build` fait de même. Sans elle, `astro.config.mjs` retombe sur
-  `https://capi.example`.
+- Le job `deploy` de la CI construit le site après le gate et lance `scripts/deploy-vps.sh` : rsync
+  de `apps/web/dist` dans `/srv/brindilo/releases/<horodatage>`, puis bascule du lien `current`.
+  Aucun rechargement de Caddy. Une tâche cron du serveur ne garde que les cinq dernières versions.
+- Secrets GitHub (Settings → Secrets and variables → Actions) : `BRINDILO_DEPLOY_KEY` (clé privée
+  de déploiement, bridée côté serveur par `rrsync /srv/brindilo`), `BRINDILO_DEPLOY_HOST`,
+  `BRINDILO_KNOWN_HOSTS` (empreinte du serveur, ligne `ssh-keyscan`). Sans la clé, le job est sauté
+  et reste vert.
+- **Retour arrière** : `ROLLBACK_TO=<horodatage> DEPLOY_HOST=… DEPLOY_KEY=… bash scripts/deploy-vps.sh`
+  rebascule `current` sur une version gardée.
+- **Bloc Caddy** : `deploy/brindilo.caddy`, copié à la main dans `/srv/caddy-sites/` puis
+  `docker exec hyphagraph-dev-caddy-1 caddy reload --config /etc/caddy/Caddyfile --adapter caddyfile`.
+- URL publique : la variable de dépôt `SITE` vaut `https://brindilo.com` par défaut dans la CI ; en
+  local, `SITE=https://brindilo.com pnpm --filter web build`. Sans elle, `astro.config.mjs` retombe
+  sur `https://capi.example`.
 - **Préversion par défaut, mise en ligne explicite.** Tant que la variable de dépôt `STAGE` ne vaut
   pas `production`, tout déploiement est une préversion invisible des moteurs : `noindex` sur chaque
-  page, `robots.txt` en `Disallow: /`, pas de plan du site. On peut donc déployer sur `*.workers.dev`
+  page, `robots.txt` en `Disallow: /`, pas de plan du site. brindilo.com peut donc servir de préversion
   pour tester sur téléphone sans rien exposer. Le gate de la CI construit toujours en `production`
   (plan du site et budgets SEO vérifiés). La mise en ligne = poser `STAGE=production` le jour venu.
 

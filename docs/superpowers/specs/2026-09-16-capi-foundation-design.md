@@ -153,7 +153,7 @@ sont que des couches de rendu.
 | Accessibilité | **axe** dans Playwright et budget **Lighthouse** (performance, accessibilité, SEO) en CI | « Lisibilité d'abord » est vérifié, pas déclaré |
 | Photos | `<input type="file" capture>`, stockées en Blob dans IndexedDB, réduites côté client ; facultatives et signalées « effaçables avec les données du navigateur » ; jamais hébergées par nous | Vision §19 et ideas/pwa.md |
 | Partage | Web Share API (`navigator.share`) avec repli « copier le lien » ; cartes rendues en image par `html-to-image` | |
-| Hébergement | **Cloudflare Workers avec assets statiques** (site) + **Cloudflare R2** (images de contenu via CDN) ; domaine à choisir | Coût ≈ 0 au lancement ; Cloudflare oriente les nouveaux projets vers Workers plutôt que Pages, et le petit backend de la feature 13 (droits, Stripe) vit au même endroit (Workers + KV ou D1) |
+| Hébergement | *Remplacé le 2026-09-27 par le VPS OVH du propriétaire derrière Caddy, [ADR 0008](../../decisions/0008-hebergement-vps-ovh.md).* Texte d'origine : **Cloudflare Workers avec assets statiques** (site) + **Cloudflare R2** (images de contenu via CDN) ; domaine à choisir | Coût ≈ 0 au lancement ; Cloudflare oriente les nouveaux projets vers Workers plutôt que Pages, et le petit backend de la feature 13 (droits, Stripe) vit au même endroit (Workers + KV ou D1) |
 | Analytique | Aucune au lancement ; au plus Cloudflare Web Analytics (sans cookie) | |
 
 ### 2.3 Mobile — ensuite (`apps/mobile`)

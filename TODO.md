@@ -129,7 +129,11 @@ et répétable, puis confier la série à un modèle moins cher.
 DNS, aux secrets, aux clés SSH et aux jobs de déploiement de la CI est fait par une session Opus,
 jamais par Sonnet — une erreur y coupe aussi le site hyphagraph qui partage le serveur. Sonnet
 peut préparer du code applicatif qui en dépend, jamais le pousser sur le serveur.
-- [ ] Déploiement de Brindilo sur le VPS (ADR 0008, étapes 2 et 3).
+- [x] Déploiement de Brindilo sur le VPS (ADR 0008, étapes 2 et 3) — **fait le 2026-09-27** :
+  https://brindilo.com en ligne en préversion (noindex). Reste au propriétaire : les trois secrets
+  GitHub pour le déploiement automatique (README § Déploiement).
+- [ ] Sécurité du VPS, à proposer au propriétaire : couper `PasswordAuthentication` (clés seulement)
+  après avoir vérifié qu'aucun accès n'en dépend.
 - [ ] Passage du serveur de la branche `codex/expand-extraction-observational-types` à `main` dans
   `/srv/hyphagraph` (fichiers identiques depuis la fusion du 2026-09-27).
 - [ ] Compte Copernicus CDS (ERA5 pour les 441 villes sans station) — **reporté par le propriétaire le

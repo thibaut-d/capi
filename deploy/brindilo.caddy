@@ -1,0 +1,42 @@
+# Brindilo sur le VPS OVH (ADR 0008). Copié par une session Opus dans /srv/caddy-sites/ sur le
+# serveur ; le Caddy du compose `hyphagraph-dev` l'importe (`import /etc/caddy/sites/*.caddy`).
+# Tout changement de ce fichier se recharge à la main :
+#   docker exec hyphagraph-dev-caddy-1 caddy reload --config /etc/caddy/Caddyfile --adapter caddyfile
+# Le contenu se déploie sans recharger : rsync dans /srv/brindilo/releases/<horodatage>, puis bascule
+# du lien relatif /srv/brindilo/current (scripts/deploy-vps.sh).
+
+www.brindilo.com {
+	redir https://brindilo.com{uri} permanent
+}
+
+brindilo.com {
+	root * /srv/brindilo/current
+	encode zstd gzip
+
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		Permissions-Policy "camera=(self), geolocation=(self), microphone=()"
+		-Server
+	}
+
+	# Fichiers à empreinte (Astro) et polices : cache d'un an.
+	@immutable path /_astro/* /fonts/*
+	header @immutable Cache-Control "public, max-age=31536000, immutable"
+
+	# Service worker, manifeste, index de contenu et pages : toujours revalidés, sinon l'application
+	# hors ligne resterait sur une ancienne version.
+	@revalidate path /sw.js /registerSW.js /manifest.webmanifest *.json *.html */
+	header @revalidate Cache-Control "no-cache"
+
+	@manifest path /manifest.webmanifest
+	header @manifest Content-Type "application/manifest+json"
+
+	try_files {path} {path}/index.html {path}.html
+	file_server
+
+	handle_errors 404 {
+		rewrite * /404.html
+		file_server
+	}
+}

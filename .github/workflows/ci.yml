@@ -31,34 +31,46 @@ jobs:
         if: failure()
         with: { name: lighthouse-report, path: apps/web/.lighthouseci }
 
-  # Déploiement de main sur Cloudflare Workers (assets statiques, wrangler.toml). Tant que le secret
-  # CLOUDFLARE_API_TOKEN n'existe pas dans le dépôt GitHub, toutes les étapes sont sautées et le job
-  # reste vert (`secrets` n'est pas lisible dans un `if` de job, d'où l'env HAS_CF_TOKEN sur chaque étape).
+  # Déploiement de main sur le VPS OVH (ADR 0008) : rsync de apps/web/dist dans une version datée,
+  # puis bascule du lien `current` (scripts/deploy-vps.sh). La clé est bridée côté serveur
+  # (`rrsync /srv/brindilo`) ; l'hôte, la clé et l'empreinte du serveur sont des secrets, jamais dans
+  # le dépôt. Tant que BRINDILO_DEPLOY_KEY n'existe pas, toutes les étapes sont sautées et le job reste
+  # vert (`secrets` n'est pas lisible dans un `if` de job, d'où l'env HAS_DEPLOY_KEY sur chaque étape).
   deploy:
     needs: gate
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
     runs-on: ubuntu-latest
+    concurrency: { group: deploy-vps, cancel-in-progress: false }
     env:
-      HAS_CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+      HAS_DEPLOY_KEY: ${{ secrets.BRINDILO_DEPLOY_KEY != '' }}
     steps:
       - uses: actions/checkout@v4
-        if: env.HAS_CF_TOKEN == 'true'
+        if: env.HAS_DEPLOY_KEY == 'true'
       - uses: pnpm/action-setup@v4
-        if: env.HAS_CF_TOKEN == 'true'
+        if: env.HAS_DEPLOY_KEY == 'true'
       - uses: actions/setup-node@v4
-        if: env.HAS_CF_TOKEN == 'true'
+        if: env.HAS_DEPLOY_KEY == 'true'
         with: { node-version: 22, cache: pnpm }
       - run: pnpm install --frozen-lockfile
-        if: env.HAS_CF_TOKEN == 'true'
-      # SITE : variable de dépôt GitHub (URL publique, hreflang et sitemap) ; vide → valeur d'attente d'astro.config.mjs.
+        if: env.HAS_DEPLOY_KEY == 'true'
+      # SITE : variable de dépôt GitHub, sinon https://brindilo.com (hreflang, canoniques, sitemap).
       # STAGE : `production` seulement le jour de la mise en ligne ; absente → préversion (noindex partout, pas de sitemap).
       - run: pnpm --filter web build
-        if: env.HAS_CF_TOKEN == 'true'
+        if: env.HAS_DEPLOY_KEY == 'true'
         env:
-          SITE: ${{ vars.SITE }}
+          SITE: ${{ vars.SITE || 'https://brindilo.com' }}
           STAGE: ${{ vars.STAGE }}
-      - uses: cloudflare/wrangler-action@v3
-        if: env.HAS_CF_TOKEN == 'true'
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          command: deploy
+      - name: Clé et empreinte du serveur
+        if: env.HAS_DEPLOY_KEY == 'true'
+        run: |
+          printf '%s\n' "$DEPLOY_KEY" > "$RUNNER_TEMP/brindilo_deploy" && chmod 600 "$RUNNER_TEMP/brindilo_deploy"
+          printf '%s\n' "$KNOWN_HOSTS" > "$RUNNER_TEMP/brindilo_known_hosts"
+        env:
+          DEPLOY_KEY: ${{ secrets.BRINDILO_DEPLOY_KEY }}
+          KNOWN_HOSTS: ${{ secrets.BRINDILO_KNOWN_HOSTS }}
+      - run: bash scripts/deploy-vps.sh
+        if: env.HAS_DEPLOY_KEY == 'true'
+        env:
+          DEPLOY_HOST: ${{ secrets.BRINDILO_DEPLOY_HOST }}
+          DEPLOY_KEY: ${{ runner.temp }}/brindilo_deploy
+          DEPLOY_KNOWN_HOSTS: ${{ runner.temp }}/brindilo_known_hosts

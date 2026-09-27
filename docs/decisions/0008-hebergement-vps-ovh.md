@@ -66,8 +66,21 @@ est statique (Astro + PWA) : aucun service à faire tourner pour le servir. Doma
   docker-compose.remote-dev.yml up -d --no-deps caddy`) ; algiagraph.com répond 200 avant et après.
   **À ne pas perdre** : cette branche n'est pas `main` — le changement doit rejoindre `main` de
   hyphagraph (fusion ou PR) avant tout déploiement depuis une autre branche.
-- *Pour une session Opus* (décision du propriétaire, 2026-09-27 : le DevOps et les serveurs ne
-  sont pas confiés à Sonnet) : job de déploiement rsync dans la CI, configuration de
+- ~~Étapes 2 et 3~~ **faites le 2026-09-27** : utilisateur `brindilo-deploy` (mot de passe
+  verrouillé, ni sudo ni Docker), clé dédiée bridée par `command="/usr/bin/rrsync /srv/brindilo",restrict`
+  (vérifié : toute autre commande est refusée), élagage quotidien à cinq versions (cron de
+  l'utilisateur) ; `deploy/brindilo.caddy` posé dans `/srv/caddy-sites/`, Caddy validé puis rechargé
+  (algiagraph.com toujours en 200) ; premier envoi par `scripts/deploy-vps.sh` (`--link-dest=/current/`,
+  ancré à la racine comme l'exige rrsync). Vérifié en ligne : https://brindilo.com en 200, certificat
+  Let's Encrypt, `www` redirigé en 301, `noindex` et `robots.txt` en `Disallow` (préversion), zstd,
+  cache d'un an sur `/_astro/*`, `no-cache` sur les pages et `sw.js`, page 404 d'Astro. Job `deploy` de
+  la CI remplacé (rsync, secrets `BRINDILO_DEPLOY_KEY`, `BRINDILO_DEPLOY_HOST`,
+  `BRINDILO_KNOWN_HOSTS`) ; `wrangler.toml` et la dépendance `wrangler` retirés.
+- Reste pour le propriétaire : créer les trois secrets GitHub (voir README § Déploiement).
+- Sécurité, hors Brindilo, signalée au propriétaire : le serveur SSH accepte encore les mots de
+  passe (`PasswordAuthentication yes`) ; le Caddyfile de hyphagraph n'est pas formaté (`caddy fmt`).
+- *Historique — pour une session Opus* (décision du propriétaire, 2026-09-27 : le DevOps et les
+  serveurs ne sont pas confiés à Sonnet) : job de déploiement rsync dans la CI, configuration de
   l'hôte virtuel et des en-têtes (fichier dans `deploy/`), procédure de retour arrière dans
   `README.md`, retrait de `wrangler.toml`, spec socle § 8 et SPEC.md alignés.
 - *Actions du propriétaire* : ~~faire pointer les enregistrements DNS `A` / `AAAA` de brindilo.com
