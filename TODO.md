@@ -130,8 +130,9 @@ DNS, aux secrets, aux clés SSH et aux jobs de déploiement de la CI est fait pa
 jamais par Sonnet — une erreur y coupe aussi le site hyphagraph qui partage le serveur. Sonnet
 peut préparer du code applicatif qui en dépend, jamais le pousser sur le serveur.
 - [x] Déploiement de Brindilo sur le VPS (ADR 0008, étapes 2 et 3) — **fait le 2026-09-27** :
-  https://brindilo.com en ligne en préversion (noindex). Reste au propriétaire : les trois secrets
-  GitHub pour le déploiement automatique (README § Déploiement).
+  https://brindilo.com en ligne en préversion (noindex) ; secrets GitHub posés par `gh secret set` ;
+  **déploiement automatique vérifié de bout en bout** (run 36340151195 : gate puis deploy verts,
+  `current` basculé et relu).
 - [ ] Sécurité du VPS, à proposer au propriétaire : couper `PasswordAuthentication` (clés seulement)
   après avoir vérifié qu'aucun accès n'en dépend.
 - [ ] Passage du serveur de la branche `codex/expand-extraction-observational-types` à `main` dans

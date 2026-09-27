@@ -76,7 +76,10 @@ est statique (Astro + PWA) : aucun service à faire tourner pour le servir. Doma
   cache d'un an sur `/_astro/*`, `no-cache` sur les pages et `sw.js`, page 404 d'Astro. Job `deploy` de
   la CI remplacé (rsync, secrets `BRINDILO_DEPLOY_KEY`, `BRINDILO_DEPLOY_HOST`,
   `BRINDILO_KNOWN_HOSTS`) ; `wrangler.toml` et la dépendance `wrangler` retirés.
-- Reste pour le propriétaire : créer les trois secrets GitHub (voir README § Déploiement).
+- Secrets GitHub posés le 2026-09-27 (`gh secret set`, clé lue depuis son fichier, jamais affichée).
+  Premier déploiement par la CI : la bascule visait `…:current` et rsync était entré dans l'ancienne
+  version ; corrigé (rsync récursif du contenu d'un dossier ne contenant que le lien, puis relecture
+  de la cible par `--list-only`, échec explicite sinon). Vérifié ensuite de bout en bout par la CI.
 - Sécurité, hors Brindilo, signalée au propriétaire : le serveur SSH accepte encore les mots de
   passe (`PasswordAuthentication yes`) ; le Caddyfile de hyphagraph n'est pas formaté (`caddy fmt`).
 - *Historique — pour une session Opus* (décision du propriétaire, 2026-09-27 : le DevOps et les
