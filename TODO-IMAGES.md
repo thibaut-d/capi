@@ -153,11 +153,11 @@ chiffre, aucune lettre dans l'image**, pas de mascotte, pas de décor de fond ; 
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Gros plan sur une branche de piment après la pluie : feuilles vert franc, lisses et brillantes, sans tache ni trou, quelques gouttes d'eau posées dessus ; un piment vert pend sous les feuilles. Lumière douce qui revient.
 
-### guide/un-premier-piment-facile/deux-varietes.webp
+### guide/un-premier-piment-facile/selon-ta-situation.webp
 - Statut : todo
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
-- Prompt : [style commun] Deux plants en pot côte à côte. À gauche, un plant bas et touffu couvert de petits piments rouges coniques de 4 à 5 cm qui pendent (type Apache). À droite, un plant plus haut, environ une fois et demie la hauteur du premier, portant de gros piments allongés, lisses et cireux, de couleurs variées du jaune pâle à l'orange et au rouge (type Hungarian Hot Wax). Aucune étiquette.
+- Prompt : [style commun] Quatre petits plants en pot alignés sur une étagère, chacun dans un décor minimal qui dit sa situation : (1) un tout petit plant d'environ 15 cm, couvert de petits piments coniques rouges dressés vers le haut (type QuickFire) ; (2) un plant nain en pot, environ deux fois plus haut, portant des jalapeños verts et rouges épais et lisses (type Pot-a-Peño) ; (3) un plant buissonnant sur un rebord de fenêtre, lumière du jour qui entre, sans lampe, petits piments coniques dressés (type Siberian Indoor) ; (4) un plant plus haut portant de gros piments allongés, lisses et cireux, jaune pâle à orange (type Hungarian Hot Wax). Aucune étiquette, aucun texte.
 
 ### guide/un-premier-piment-facile/le-catalogue.webp
 - Statut : todo
