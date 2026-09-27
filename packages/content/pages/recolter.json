@@ -6,17 +6,278 @@
   },
   "level": 1,
   "scope": "piment",
-  "status": "planned",
+  "status": "published",
   "summary": {
     "fr": "Tu sauras reconnaître un piment mûr et le cueillir sans abîmer la plante."
   },
   "brief": {
-    "fr": "Quand et comment récolter : couleur finale, fruit ferme, couper le pédoncule plutôt que tirer, cueillir souvent relance la production, avant les premières gelées. Sources : 01-bases/quand-recolter ; 15-pleine-terre-et-sol/recolter-avant-les-premieres-gelees ; 20-recolte-et-conservation."
+    "fr": "Quand et comment récolter : couleur finale, fruit ferme, couper le pédoncule plutôt que tirer, cueillir souvent relance la production, avant les premières gelées. Sources : 01-bases/quand-recolter ; 15-pleine-terre-et-sol/recolter-avant-les-premieres-gelees ; 20-recolte-et-conservation."
   },
   "body": [],
-  "screens": [],
   "related": [],
   "tags": [
     "recolte"
+  ],
+  "screens": [
+    {
+      "id": "vert-ou-mur",
+      "icon": "pepper",
+      "figure": {
+        "value": "3",
+        "unit": "semaines",
+        "label": {
+          "fr": "de plus pour rougir, chez un jalapeño"
+        }
+      },
+      "title": {
+        "fr": "Vert, il se mange déjà"
+      },
+      "text": {
+        "fr": "Un piment se mange à tous les stades, même vert. Laissé sur la plante, il lui faut encore quelques semaines pour prendre sa couleur finale."
+      },
+      "details": {
+        "text": {
+          "fr": "Johnny's Selected Seeds compte 60 jours jusqu'au fruit vert et 80 jours jusqu'au fruit rouge pour l'Early Jalapeño, 50 et 70 jours pour le poivron Ace. Le piquant arrive avant la couleur : chez le Malagueta, il monte surtout entre le 12e et le 33e jour après la formation du fruit."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Growing peppers in home gardens, fiche en brouillon",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "Johnny's Selected Seeds, Early Jalapeño",
+            "url": "https://www.johnnyseeds.com/vegetables/peppers/hot-peppers/early-jalapen%CC%83o-organic-jalapeno-pepper-seed-586G.html",
+            "grade": "D"
+          },
+          {
+            "label": "Fayos et al. 2017, Molecules 22 : 736",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6153989/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "couleur-finale",
+      "icon": "palette",
+      "title": {
+        "fr": "Mûr, il a plus de goût"
+      },
+      "text": {
+        "fr": "À sa couleur finale, le piment a le plus de goût, et un piment fort pique souvent plus. Selon la variété, cette couleur est rouge, jaune, orange, violette ou marron."
+      },
+      "details": {
+        "text": {
+          "fr": "Washington State : le fruit est le plus savoureux mûr, et la couleur et la taille sont les meilleurs repères. North Carolina A&T : un piment fort plus mûr est en général plus piquant."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Growing peppers in home gardens, fiche en brouillon",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "North Carolina A&T Cooperative Extension, Growing fruiting vegetables in containers",
+            "url": "https://www.ncat.edu/caes/cooperative-extension/covid-19/fruiting-vegetables.php",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ferme",
+      "icon": "check",
+      "title": {
+        "fr": "Touche : il doit être ferme"
+      },
+      "text": {
+        "fr": "Serre le fruit très doucement. S'il est ferme, il est prêt ; s'il est mou et pâle, il est trop jeune."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Il a sa taille adulte"
+          },
+          {
+            "fr": "Il a sa couleur finale"
+          },
+          {
+            "fr": "Il est ferme sous tes doigts"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Pour l'université du Nouveau-Mexique, un piment vert clair qui cède sous la pression est immature, un piment mûr est ferme. Une fois sa couleur finale atteinte, le fruit se dégrade vite : cueille-le."
+        },
+        "sources": [
+          {
+            "label": "New Mexico State University, Postharvest handling of fresh chiles, H-235",
+            "url": "https://pubs.nmsu.edu/_h/H235/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Growing peppers in home gardens, fiche en brouillon",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "coupe",
+      "icon": "scissors",
+      "title": {
+        "fr": "Coupe la queue, ne tire pas"
+      },
+      "text": {
+        "fr": "Coupe la petite queue du piment avec des ciseaux bien coupants. Si tu tires sur le fruit, tu risques de casser la branche."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Coupe la queue aux ciseaux."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'arrache pas le fruit à la main."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "North Carolina A&T : couper au sécateur plutôt que tirer, pour ne pas casser les branches. Certaines variétés se détachent facilement, mais couper abîme moins la plante."
+        },
+        "sources": [
+          {
+            "label": "North Carolina A&T Cooperative Extension, Growing fruiting vegetables in containers",
+            "url": "https://www.ncat.edu/caes/cooperative-extension/covid-19/fruiting-vegetables.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Growing peppers in home gardens, fiche en brouillon",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cueille-souvent",
+      "icon": "basket",
+      "title": {
+        "fr": "Cueille souvent, il en refait"
+      },
+      "text": {
+        "fr": "Cueille les piments dès qu'ils sont prêts. Tant que tu récoltes, la plante continue à fleurir et à faire de nouveaux fruits."
+      },
+      "details": {
+        "text": {
+          "fr": "Des fruits laissés sur la plante lui prennent sa force : sur le poivron, garder quatre premiers fruits a fait tomber toutes les fleurs suivantes, contre 8 % sans ces fruits."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Marcelis et al. 2004, Journal of Experimental Botany 55 : 2261",
+            "url": "https://academic.oup.com/jxb/article/55/406/2261/585850",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gants",
+      "icon": "hotface",
+      "title": {
+        "fr": "Mets des gants pour les forts"
+      },
+      "text": {
+        "fr": "Pour cueillir des piments forts, mets des gants en plastique ou en caoutchouc. Ne te frotte jamais les yeux avant de t'être lavé les mains au savon."
+      },
+      "details": {
+        "text": {
+          "fr": "Même un piment doux peut contenir assez de capsaïcine pour irriter la peau. Si ça touche l'œil : rince à l'eau tiède pendant au moins 15 minutes, sans frotter, car frotter étale la capsaïcine."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Growing peppers in home gardens, fiche en brouillon",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "Poison Control, Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "Vision Center, Pepper in eye",
+            "url": "https://www.visioncenter.org/conditions/pepper-in-eye/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "avant-le-gel",
+      "icon": "snowflake",
+      "figure": {
+        "value": "0",
+        "unit": "°C",
+        "label": {
+          "fr": "la plante gèle"
+        }
+      },
+      "title": {
+        "fr": "Cueille tout avant le gel"
+      },
+      "text": {
+        "fr": "Le piment ne supporte pas le gel. Avant la première gelée, cueille tous les fruits, même les verts : ils se mangent aussi."
+      },
+      "details": {
+        "text": {
+          "fr": "SDSU Extension classe le piment sans tolérance au gel : à protéger ou à récolter avant même un gel léger, de −2 à 0 °C. Chez le piment Takanotsume, un fruit vert cueilli rougit au chaud, vers 30 °C, mais reste orangé à 20 °C. Une banane posée à côté n'y change rien : le piment ne répond pas à l'éthylène comme la tomate."
+        },
+        "sources": [
+          {
+            "label": "SDSU Extension, Fall frost tolerance of common vegetables",
+            "url": "https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "Pola, Sugaya et Photchanachai 2020, Antioxidants 9 : 203",
+            "url": "https://doi.org/10.3390/antiox9030203",
+            "grade": "A"
+          },
+          {
+            "label": "Osorio et al. 2012, Plant Physiology 159 : 1713",
+            "url": "https://doi.org/10.1104/pp.112.199711",
+            "grade": "A"
+          }
+        ]
+      }
+    }
   ]
 }

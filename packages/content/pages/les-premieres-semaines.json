@@ -6,15 +6,325 @@
   },
   "level": 1,
   "scope": "piment",
-  "status": "planned",
+  "status": "published",
   "summary": {
     "fr": "Tu sauras donner à tes jeunes plants la lumière, l'eau et le pot qu'il leur faut."
   },
   "brief": {
-    "fr": "Après la levée : lumière dès la sortie de terre (sinon le plant file), arrosage par le bas et sans excès (fonte des semis), premier rempotage aux premières vraies feuilles. Sources : 02-graines-et-germination/premiere-lumiere, arrosage-par-le-bas ; 03-jeunes-plants/les-premieres-vraies-feuilles ; 05-contenants-et-rempotage/le-premier-rempotage ; 24-maladies-ravageurs-lutte/fonte-des-semis."
+    "fr": "Après la levée : lumière dès la sortie de terre (sinon le plant file), arrosage par le bas et sans excès (fonte des semis), premier rempotage aux premières vraies feuilles. Sources : 02-graines-et-germination/premiere-lumiere, arrosage-par-le-bas ; 03-jeunes-plants/les-premieres-vraies-feuilles ; 05-contenants-et-rempotage/le-premier-rempotage ; 24-maladies-ravageurs-lutte/fonte-des-semis."
   },
   "body": [],
-  "screens": [],
+  "screens": [
+    {
+      "id": "la-lumiere",
+      "icon": "sun",
+      "figure": {
+        "value": "12 à 16",
+        "unit": "h",
+        "label": {
+          "fr": "de lumière par jour"
+        }
+      },
+      "title": {
+        "fr": "Allume la lumière dès la levée"
+      },
+      "text": {
+        "fr": "Dès que la pousse sort de terre, elle a besoin de beaucoup de lumière. Mets une lampe juste au-dessus, allumée 12 à 16 heures par jour."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Une lampe tout près, au-dessus des plants."
+          },
+          {
+            "fr": "Un minuteur pour l'allumer et l'éteindre."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas la lampe allumée toute la nuit."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L'université du Minnesota conseille des tubes ou des LED à 10 cm au plus du haut des plants, 5 cm dans l'idéal, 12 à 16 heures par jour, avec une nuit noire. L'université du Maryland dit 14 à 16 heures, à 2,5-5 cm sous des tubes fluorescents. La lumière d'une fenêtre au printemps est faible à côté d'une lampe proche."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Care of vegetable seedlings (2023)",
+            "url": "https://extension.umd.edu/resource/care-vegetable-seedlings",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-plant-file",
+      "icon": "ruler",
+      "title": {
+        "fr": "Repère un plant qui file"
+      },
+      "text": {
+        "fr": "Une tige longue, fine, qui se couche : ton plant cherche la lumière. Rapproche la lampe tout de suite."
+      },
+      "details": {
+        "text": {
+          "fr": "Le manque de lumière est la première cause des tiges longues et maigres, selon l'université du Minnesota. Sans lumière vive juste au-dessus, les tiges des jeunes piments s'allongent et penchent. L'université du Maine conseille de rapprocher la lampe dès qu'un plant file."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers (2026)",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maine Cooperative Extension, True leaves on tomato seedlings (2024)",
+            "url": "https://extension.umaine.edu/gardening/2024/04/03/true-leaves-on-tomato-seedlings/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "moins-chaud",
+      "icon": "thermometer",
+      "figure": {
+        "value": "18 à 21",
+        "unit": "°C",
+        "label": {
+          "fr": "le jour"
+        }
+      },
+      "title": {
+        "fr": "Baisse un peu la chaleur"
+      },
+      "text": {
+        "fr": "Le tapis chauffant sert jusqu'à la levée. Ensuite, ton plant pousse mieux un peu moins au chaud, et encore un peu plus frais la nuit."
+      },
+      "details": {
+        "text": {
+          "fr": "Chaleur de fond jusqu'à la levée, puis environ 21 °C dans le terreau selon l'université du Minnesota. Maryland : 18-21 °C le jour et 13-16 °C la nuit après la germination. Johnny's : 21 °C le jour, 16 °C la nuit. La RHS garde les plantules à 16-18 °C, en pleine lumière."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers (2026)",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Care of vegetable seedlings (2023)",
+            "url": "https://extension.umd.edu/resource/care-vegetable-seedlings",
+            "grade": "B"
+          },
+          {
+            "label": "Johnny's Selected Seeds, Peppers key growing information",
+            "url": "https://www.johnnyseeds.com/growers-library/vegetables/peppers/peppers-key-growing-information.html",
+            "grade": "D"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arrose-par-le-bas",
+      "icon": "droplet",
+      "title": {
+        "fr": "Arrose par le dessous"
+      },
+      "text": {
+        "fr": "Verse l'eau dans le plateau, sous les godets. Le terreau la boit par les trous du fond."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Verse un peu d'eau dans le plateau."
+          },
+          {
+            "fr": "Laisse le terreau la boire."
+          },
+          {
+            "fr": "Vide l'eau qui reste dans le plateau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L'université du Minnesota propose deux façons : brumiser la surface, ou mettre l'eau dans le plateau pour qu'elle monte dans le terreau. Dans les deux cas, vide l'eau en trop pour garder des racines saines. Chaque godet doit avoir des trous au fond."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-trop-d-eau",
+      "icon": "magnifier",
+      "title": {
+        "fr": "N'arrose pas trop"
+      },
+      "text": {
+        "fr": "Trop d'eau fait pourrir la tige au ras du terreau, et le plant tombe. C'est la fonte des semis, et le mieux est de l'éviter."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Attends que le dessus soit presque sec."
+          },
+          {
+            "fr": "Laisse de l'air entre les godets."
+          },
+          {
+            "fr": "Prends du terreau neuf et des godets propres."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse jamais d'eau dans le plateau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La fonte des semis vient de champignons du sol, Pythium, Rhizoctonia, Fusarium, Phytophthora. Elle est pire quand le terreau est trop mouillé et l'air trop humide. Penn State conseille terreau stérile, pots désinfectés, plants espacés et pas d'excès d'eau ; Maryland, d'arroser quand le dessus est presque sec."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Safeguard your seedlings from damping-off",
+            "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Care of vegetable seedlings (2023)",
+            "url": "https://extension.umd.edu/resource/care-vegetable-seedlings",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vraies-feuilles",
+      "icon": "leaf",
+      "figure": {
+        "value": "10 à 14",
+        "unit": "jours",
+        "label": {
+          "fr": "après la levée"
+        }
+      },
+      "title": {
+        "fr": "Guette les vraies feuilles"
+      },
+      "text": {
+        "fr": "Après les deux premières feuilles, d'autres poussent au milieu. Elles ressemblent déjà aux feuilles d'un grand piment : ce sont les vraies feuilles."
+      },
+      "details": {
+        "text": {
+          "fr": "Les vraies feuilles apparaissent au-dessus ou entre les deux premières, et ont la forme des feuilles de la plante adulte. Sur la tomate, proche parente, elles arrivent 10 à 14 jours après la levée. C'est aussi le bon moment pour changer de pot."
+        },
+        "sources": [
+          {
+            "label": "University of Maine Cooperative Extension, True leaves on tomato seedlings (2024)",
+            "url": "https://extension.umaine.edu/gardening/2024/04/03/true-leaves-on-tomato-seedlings/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Care of vegetable seedlings (2023)",
+            "url": "https://extension.umd.edu/resource/care-vegetable-seedlings",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Seed and seedling biology",
+            "url": "https://extension.psu.edu/seed-and-seedling-biology",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rempote",
+      "icon": "pot",
+      "title": {
+        "fr": "Donne-lui un pot plus grand"
+      },
+      "text": {
+        "fr": "Quand les vraies feuilles sont là, change ton plant de pot. Prends un pot à peine plus large, troué au fond."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Arrose le plant avant."
+          },
+          {
+            "fr": "Soulève la motte avec une cuillère."
+          },
+          {
+            "fr": "Tiens-le par une feuille, jamais par la tige."
+          },
+          {
+            "fr": "Pose-le à la même hauteur qu'avant."
+          },
+          {
+            "fr": "Tasse doucement, puis arrose."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le bon moment est l'arrivée des premières vraies feuilles : le plant est petit et reprend vite. Minnesota : un pot plus large de 2,5 à 5 cm. Johnny's : godet de 5 cm ou pot de 10 cm. RHS : pot de 13 cm quand les racines sortent par les trous. Un plant repousse une feuille perdue, pas son bourgeon."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Care of vegetable seedlings (2023)",
+            "url": "https://extension.umd.edu/resource/care-vegetable-seedlings",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers (2026)",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Johnny's Selected Seeds, Peppers key growing information",
+            "url": "https://www.johnnyseeds.com/growers-library/vegetables/peppers/peppers-key-growing-information.html",
+            "grade": "D"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
   "related": [],
   "tags": [
     "jeunes-plants",

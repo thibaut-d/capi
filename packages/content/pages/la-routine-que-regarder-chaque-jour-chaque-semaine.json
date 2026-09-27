@@ -6,11 +6,262 @@
   },
   "level": 1,
   "scope": "universel",
-  "status": "planned",
+  "status": "published",
   "summary": {
     "fr": "Tu sauras quoi regarder chaque jour et chaque semaine pour garder tes plants en forme."
   },
   "brief": {
-    "fr": "Liste ce qu'il faut vérifier au quotidien (état des feuilles, humidité du substrat) et chaque semaine (croissance, engrais, ravageurs) pour garder ses plants en bonne santé sans y passer trop de temps. Forme attendue : deux listes courtes, « chaque jour » et « chaque semaine », 3 à 5 points chacune."
-  }
+    "fr": "Liste ce qu'il faut vérifier au quotidien (état des feuilles, humidité du substrat) et chaque semaine (croissance, engrais, ravageurs) pour garder ses plants en bonne santé sans y passer trop de temps. Forme attendue : deux listes courtes, « chaque jour » et « chaque semaine », 3 à 5 points chacune."
+  },
+  "body": [],
+  "related": [],
+  "tags": [
+    "routine",
+    "arrosage",
+    "ravageurs"
+  ],
+  "screens": [
+    {
+      "id": "touche-la-terre",
+      "icon": "droplet",
+      "figure": {
+        "value": "5",
+        "unit": "cm",
+        "label": {
+          "fr": "de terre sèche : arrose"
+        }
+      },
+      "title": {
+        "fr": "Touche la terre chaque jour"
+      },
+      "text": {
+        "fr": "Chaque jour, enfonce ton doigt dans la terre du pot, jusqu'à la deuxième phalange. Si le bout du doigt ressort sec, c'est le moment d'arroser."
+      },
+      "details": {
+        "text": {
+          "fr": "L'extension de North Carolina A&T conseille de vérifier les légumes-fruits en pot chaque jour et d'arroser quand les 5 premiers centimètres sont secs au toucher ; elle donne ce test pour la tomate et l'aubergine. Pour le piment, elle demande une terre humide, jamais détrempée."
+        },
+        "sources": [
+          {
+            "label": "North Carolina A&T Cooperative Extension, Growing fruiting vegetables in containers",
+            "url": "https://www.ncat.edu/caes/cooperative-extension/covid-19/fruiting-vegetables.php",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arrose-au-pied",
+      "icon": "pot",
+      "title": {
+        "fr": "Arrose au pied, sans noyer"
+      },
+      "text": {
+        "fr": "La terre doit rester humide, jamais détrempée. Arrose au pied de la plante, pas sur les feuilles."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Arrose au pied, régulièrement."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mouille pas les feuilles."
+          },
+          {
+            "fr": "Ne laisse pas la terre détrempée."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Une humidité régulière donne les meilleurs fruits ; un arrosage irrégulier favorise la pourriture du bout des fruits. Les feuilles mouillées tombent plus souvent malades, et la terre qui éclabousse peut porter des spores."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "North Carolina A&T Cooperative Extension, Growing fruiting vegetables in containers",
+            "url": "https://www.ncat.edu/caes/cooperative-extension/covid-19/fruiting-vegetables.php",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feuilles-molles",
+      "icon": "leaf",
+      "title": {
+        "fr": "Feuilles molles ? Touche d'abord"
+      },
+      "text": {
+        "fr": "Des feuilles qui pendent peuvent venir d'un manque d'eau, ou d'un excès. Touche toujours la terre avant d'arroser."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Feuilles molles, terre sèche : arrose."
+          },
+          {
+            "fr": "Feuilles molles, terre mouillée : n'arrose pas, attends."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Selon l'extension de Washington State, le signe de stress le plus courant est une plante qui flétrit, par manque ou par excès d'eau. Près des racines, la terre doit être humide et souple : ni sèche et friable, ni mouillée au point de goutter."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Growing peppers in home gardens, fiche en brouillon",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sous-les-feuilles",
+      "icon": "magnifier",
+      "figure": {
+        "value": "2 à 3",
+        "label": {
+          "fr": "fois par semaine"
+        }
+      },
+      "title": {
+        "fr": "Retourne quelques feuilles"
+      },
+      "text": {
+        "fr": "Deux ou trois fois par semaine, regarde sous quelques feuilles. Les petites bêtes s'y cachent, et tu les arrêtes plus facilement quand elles sont encore peu nombreuses."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Feuilles enroulées et collantes : des pucerons"
+          },
+          {
+            "fr": "Points pâles et fines toiles dessous : des acariens"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Washington State conseille d'inspecter les plants 2 à 3 fois par semaine. Les pucerons font enrouler les feuilles vers le bas et laissent un miellat collant ; les acariens piquent la feuille de points blanc-jaune le long de la nervure et tissent sous les feuilles, surtout par temps chaud et sec."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Growing peppers in home gardens, fiche en brouillon",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jet-d-eau",
+      "icon": "droplet",
+      "title": {
+        "fr": "Chasse-les avec de l'eau"
+      },
+      "text": {
+        "fr": "Un jet d'eau fort fait tomber les pucerons et les acariens. Tu peux aussi écraser les pucerons entre tes doigts."
+      },
+      "details": {
+        "text": {
+          "fr": "Washington State conseille le jet d'eau contre pucerons et acariens, et d'éviter les insecticides à large spectre, qui tuent aussi les coccinelles et les chrysopes. North Carolina A&T propose d'écraser les pucerons à la main ou d'utiliser un savon insecticide."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Growing peppers in home gardens, fiche en brouillon",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "North Carolina A&T Cooperative Extension, Growing fruiting vegetables in containers",
+            "url": "https://www.ncat.edu/caes/cooperative-extension/covid-19/fruiting-vegetables.php",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "engrais",
+      "icon": "herb",
+      "figure": {
+        "value": "1",
+        "label": {
+          "fr": "fois par semaine"
+        }
+      },
+      "title": {
+        "fr": "Nourris une fois par semaine"
+      },
+      "text": {
+        "fr": "Un terreau neuf nourrit la plante environ deux semaines. Ensuite, mets un peu d'engrais liquide dans l'eau d'arrosage, une fois par semaine."
+      },
+      "details": {
+        "text": {
+          "fr": "Pour le piment en pot, North Carolina A&T donne un engrais soluble chaque semaine, équilibré avant la floraison, puis riche en potassium dès les premières fleurs. Trop d'azote donne une plante touffue et feuillue, lente à faire des fruits."
+        },
+        "sources": [
+          {
+            "label": "North Carolina A&T Cooperative Extension, Growing fruiting vegetables in containers",
+            "url": "https://www.ncat.edu/caes/cooperative-extension/covid-19/fruiting-vegetables.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "croissance",
+      "icon": "ruler",
+      "title": {
+        "fr": "Regarde comment il grandit"
+      },
+      "text": {
+        "fr": "Chaque semaine, compare ta plante à la semaine d'avant. Sa taille et la couleur de ses feuilles te disent si elle mange bien."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Petite, feuilles pâles : pas assez d'engrais"
+          },
+          {
+            "fr": "Grande, feuillue, sans fleurs : trop d'engrais"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Washington State lit un plant rabougri aux feuilles pâles comme un sol trop pauvre, et un plant vigoureux qui ne fleurit pas comme un excès d'engrais. L'université du Minnesota le confirme pour l'azote."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Growing peppers in home gardens, fiche en brouillon",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
 }

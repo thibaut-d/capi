@@ -97,3 +97,24 @@ Recherche directe PubMed + Crossref ; DOI résolus, résumés lus (Crossref, Eur
   · Pages : « Stocker les piments séchés », « Faire de la poudre »
   · Ce qu'on y prend : poudre de piment à **13-14 % d'humidité** dans un sachet barrière (PET/Al/PE) avec absorbeur d'humidité et d'oxygène : 5 mois à 25 °C et 14 jours à 40 °C sans perte de couleur, de capsaïcinoïdes ni de vitamine C. Règle : poudre bien sèche + sachet étanche opaque, pas le bocal en verre au soleil.
 
+## Parcours Commencer, page « Récolter » (2026-09-27)
+
+Trois fiches d'extension ouvertes et lues le 2026-09-27 pour la page de parcours « Récolter »
+(`packages/content/pages/recolter.json`) ; fiche complète de chacune dans
+`01-bases/la-routine-que-regarder-chaque-jour-chaque-semaine/sources.md`.
+
+- [Growing peppers in home gardens](https://extension.umn.edu/vegetables/growing-peppers) — University of Minnesota Extension, anglais, fiche d'extension ★★★ (niveau B) — lue via scripts/fetch-with-chrome.mjs (403 aux robots)
+  · Droits : **inspiration seule**
+  · Pages : « Récolter » (parcours Commencer), « Comment récolter ? », « Récolter régulièrement »
+  · Ce qu'on y prend : « Harvest peppers when they have reached mature size » ; « Harvest most peppers by clipping the stem of the fruit with sharp shears » ; « As you continue to harvest, the plants will continue to produce flowers and set more fruit » ; « Wear gloves when picking hot peppers. Wash your hands after touching hot peppers, before using the bathroom or touching your eyes. Even sweet peppers may contain enough capsaicin to irritate skin ».
+
+- [Growing Fruiting Vegetables in Containers: Tomato, Pepper and Eggplant](https://www.ncat.edu/caes/cooperative-extension/covid-19/fruiting-vegetables.php) — North Carolina A&T State University, Cooperative Extension, anglais, fiche d'extension ★★★ (niveau B)
+  · Droits : **inspiration seule**
+  · Pages : « Récolter » (parcours Commencer), « Comment récolter ? », « Récolter sans abîmer la plante », « Vert ou mûr ? »
+  · Ce qu'on y prend : « Cut peppers with pruners rather than pulling, to avoid breaking branches » ; « Hot peppers can be harvested green or allowed to ripen and change color on the plant. More mature hot pepper fruits are usually spicier ».
+
+- [Growing Peppers in Home Gardens](https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf) — Washington State University Extension, anglais, fiche d'extension **à l'état de brouillon** (« June 23 draft »), PDF ★★ (niveau C)
+  · Droits : **inspiration seule**
+  · Pages : « Récolter » (parcours Commencer), « Reconnaître un piment mûr », « Récolter sans abîmer la plante »
+  · Ce qu'on y prend : « Both sweet and hot pepper fruit can be harvested and eaten at all stages of growth, but are most flavorful when mature and fully ripe. Color and size give you the best indication of ripeness. Fully ripe colors include yellow, orange, purple, red, or chocolate brown depending on the cultivar. Once peppers turn their final color, they deteriorate quickly and should be picked. Mature peppers will break easily from the plant. However, less damage is done to the plants when the fruits are cut off » ; gants en plastique ou en caoutchouc pour les piments forts, ne pas se toucher le visage, se laver les mains au savon avant de toucher les yeux.
+

@@ -6,11 +6,286 @@
   },
   "level": 1,
   "scope": "piment",
-  "status": "planned",
+  "status": "published",
   "summary": {
     "fr": "Tu sauras par quelles étapes passe ton piment, de la graine au fruit, et en combien de temps."
   },
   "brief": {
-    "fr": "Vue d'ensemble du cycle de vie du piment, de la graine au fruit récolté : germination, jeune plant, croissance, floraison, nouaison, maturation, récolte. Donne une durée totale repère (environ 3 à 6 mois selon la variété) pour situer chaque étape dans le temps. Forme attendue : frise chronologique illustrée, une étape par écran."
-  }
+    "fr": "Vue d'ensemble du cycle de vie du piment, de la graine au fruit récolté : germination, jeune plant, croissance, floraison, nouaison, maturation, récolte. Donne une durée totale repère (environ 3 à 6 mois selon la variété) pour situer chaque étape dans le temps. Forme attendue : frise chronologique illustrée, une étape par écran."
+  },
+  "body": [],
+  "related": [],
+  "tags": [
+    "cycle",
+    "germination",
+    "floraison",
+    "maturation"
+  ],
+  "screens": [
+    {
+      "id": "le-voyage",
+      "icon": "hourglass",
+      "figure": {
+        "value": "5",
+        "unit": "mois",
+        "label": {
+          "fr": "de la graine au fruit mûr"
+        }
+      },
+      "title": {
+        "fr": "Un voyage de cinq mois"
+      },
+      "text": {
+        "fr": "Ton piment germe, grandit, fleurit, puis donne des fruits. Compte environ quatre mois pour un fruit vert, et un peu plus de cinq mois pour un fruit mûr."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "La graine germe."
+          },
+          {
+            "fr": "Le jeune plant se fortifie."
+          },
+          {
+            "fr": "La plante grandit et fleurit."
+          },
+          {
+            "fr": "Le fruit grossit, tout vert."
+          },
+          {
+            "fr": "Le fruit mûrit et se colore."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Au Nouveau-Mexique, semé en pleine terre, le piment donne ses premiers fruits verts environ 120 jours après le semis, et ses fruits rouges vers 165 jours. La durée change avec la variété et la chaleur : Early Jalapeño, variété précoce, donne un fruit vert 60 jours après la plantation dehors et un fruit rouge après 80 jours."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Growing Chiles in New Mexico (H-230, révision 2025)",
+            "url": "https://pubs.nmsu.edu/_h/H230/",
+            "grade": "B"
+          },
+          {
+            "label": "Johnny's Selected Seeds, Early Jalapeño",
+            "url": "https://www.johnnyseeds.com/vegetables/peppers/hot-peppers/early-jalapen%CC%83o-organic-jalapeno-pepper-seed-586G.html",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-graine-germe",
+      "icon": "leaf",
+      "figure": {
+        "value": "8",
+        "unit": "jours",
+        "label": {
+          "fr": "au chaud pour germer"
+        }
+      },
+      "title": {
+        "fr": "La graine se réveille"
+      },
+      "text": {
+        "fr": "Dans un terreau chaud et humide, une petite racine sort de la graine. Puis une tige pousse hors de la terre avec ses deux premières feuilles."
+      },
+      "details": {
+        "text": {
+          "fr": "Durée de germination : 8 jours entre 25 et 30 °C, 9 jours à 35 °C, 13 jours à 20 °C, 25 jours à 15 °C. La racine perce la graine quand la couche qui la retient cède, plus vite à 25 °C qu'à 15 °C. La page « Semer » explique les gestes."
+        },
+        "sources": [
+          {
+            "label": "Watkins & Cantliffe 1983, Plant Physiology 72(1)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/",
+            "grade": "A"
+          },
+          {
+            "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)",
+            "url": "https://ephytia.inra.fr/fr/C/23963/Tropileg-Poivron",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-jeune-plant",
+      "icon": "pot",
+      "figure": {
+        "value": "8",
+        "unit": "semaines",
+        "label": {
+          "fr": "à l'abri avant de sortir"
+        }
+      },
+      "title": {
+        "fr": "Le jeune plant se fortifie"
+      },
+      "text": {
+        "fr": "Le petit plant fait ses vraies feuilles et reste au chaud, dans son godet. Il est prêt à sortir environ huit semaines après le semis."
+      },
+      "details": {
+        "text": {
+          "fr": "L'université du Minnesota conseille de semer environ huit semaines avant de sortir les plants ; ChilliChump compte 8 à 10 semaines à l'intérieur au Royaume-Uni. En conditions tropicales idéales, l'INRAE compte 35 à 45 jours de pépinière. Les vraies feuilles sont la deuxième paire, après les deux feuilles rondes."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)",
+            "url": "https://ephytia.inra.fr/fr/C/23963/Tropileg-Poivron",
+            "grade": "B"
+          },
+          {
+            "label": "ChilliChump, 6 Stages of Growing Chilli Peppers",
+            "url": "https://chillichump.com/growing-chilli-peppers-101/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-plante-grandit",
+      "icon": "herb",
+      "title": {
+        "fr": "La plante grandit vite"
+      },
+      "text": {
+        "fr": "Dans un grand pot ou au jardin, la plante fait des tiges et beaucoup de feuilles. Un jour, sa tige se sépare en deux : c'est là que pousse souvent sa première fleur."
+      },
+      "details": {
+        "text": {
+          "fr": "Au Nouveau-Mexique, la floraison commence par une seule fleur, au premier embranchement de la tige. En conditions tropicales idéales, l'INRAE compte 60 à 90 jours au champ."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Growing Chiles in New Mexico (H-230, révision 2025)",
+            "url": "https://pubs.nmsu.edu/_h/H230/",
+            "grade": "B"
+          },
+          {
+            "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)",
+            "url": "https://ephytia.inra.fr/fr/C/23963/Tropileg-Poivron",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-fleurs",
+      "icon": "flower",
+      "title": {
+        "fr": "Les fleurs s'ouvrent"
+      },
+      "text": {
+        "fr": "Une fleur devient un fruit quand elle reçoit du pollen, une poudre très fine. À l'intérieur, sans insectes, secoue doucement la plante chaque jour pendant la floraison."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Secoue la plante, ou passe un pinceau doux de fleur en fleur."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Trop froid ou trop chaud : les fleurs tombent sans faire de fruit."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Pas de fruit quand la température moyenne est sous 13 °C ou au-dessus de 35 °C ; les fleurs tombent quand les nuits dépassent 24 °C. Après la fécondation, l'ovaire de la fleur devient le fruit."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Growing Chiles in New Mexico (H-230, révision 2025)",
+            "url": "https://pubs.nmsu.edu/_h/H230/",
+            "grade": "B"
+          },
+          {
+            "label": "ChilliChump, 6 Stages of Growing Chilli Peppers",
+            "url": "https://chillichump.com/growing-chilli-peppers-101/",
+            "grade": "D"
+          },
+          {
+            "label": "OpenStax Biology 2e, 32.1 Reproductive Development and Structure",
+            "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-fruit-vert",
+      "icon": "ruler",
+      "figure": {
+        "value": "35 à 50",
+        "unit": "jours",
+        "label": {
+          "fr": "de la fleur au fruit vert"
+        }
+      },
+      "title": {
+        "fr": "Le fruit grossit, tout vert"
+      },
+      "text": {
+        "fr": "Le petit fruit s'allonge pendant quatre à cinq semaines, puis sa chair s'épaissit. Il reste vert pendant tout ce temps."
+      },
+      "details": {
+        "text": {
+          "fr": "Le fruit atteint le stade « vert mûr » 35 à 50 jours après la floraison ; il a sa longueur finale en 4 à 5 semaines, puis son poids augmente à mesure que la paroi s'épaissit."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Growing Chiles in New Mexico (H-230, révision 2025)",
+            "url": "https://pubs.nmsu.edu/_h/H230/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-fruit-mur",
+      "icon": "palette",
+      "title": {
+        "fr": "Le fruit prend sa couleur"
+      },
+      "text": {
+        "fr": "Ensuite, le fruit prend sa couleur finale : rouge, jaune ou orange selon la variété. Tu peux le cueillir dès qu'il a sa taille, même vert, ou attendre qu'il soit mûr."
+      },
+      "details": {
+        "text": {
+          "fr": "Un fruit mûr a sa couleur finale et reste ferme au toucher. Chez un piment étudié en laboratoire, la maturation passe par quatre stades : vert, début de coloration, brun, rouge complet. Compter plusieurs semaines entre le fruit vert et le fruit mûr : 45 jours au Nouveau-Mexique, 20 jours pour Early Jalapeño."
+        },
+        "sources": [
+          {
+            "label": "ChilliChump, 6 Stages of Growing Chilli Peppers",
+            "url": "https://chillichump.com/growing-chilli-peppers-101/",
+            "grade": "D"
+          },
+          {
+            "label": "BMC Plant Biology 2018, maturation du piment Capsicum frutescens (éthylène et ABA)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6086059/",
+            "grade": "A"
+          },
+          {
+            "label": "NMSU, Growing Chiles in New Mexico (H-230, révision 2025)",
+            "url": "https://pubs.nmsu.edu/_h/H230/",
+            "grade": "B"
+          },
+          {
+            "label": "Johnny's Selected Seeds, Early Jalapeño",
+            "url": "https://www.johnnyseeds.com/vegetables/peppers/hot-peppers/early-jalapen%CC%83o-organic-jalapeno-pepper-seed-586G.html",
+            "grade": "D"
+          }
+        ]
+      }
+    }
+  ]
 }

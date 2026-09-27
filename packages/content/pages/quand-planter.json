@@ -2,15 +2,340 @@
   "id": "quand-planter",
   "domain": "15-pleine-terre-et-sol",
   "title": {
-    "fr": "Dehors ou dedans ?"
+    "fr": "Dehors ou dedans ?"
   },
   "level": 1,
   "scope": "piment",
-  "status": "planned",
+  "status": "published",
   "summary": {
     "fr": "Tu sauras quand sortir tes plants dehors, ou pourquoi les garder à l'intérieur."
   },
   "brief": {
-    "fr": "Indique le bon moment pour mettre les plants de piment en pleine terre : après les dernières gelées, quand le sol atteint 15-16 °C à 10 cm de profondeur (OMAFRA, UMass — pas 12 °C) et que les nuits ne descendent plus sous 12-15 °C ; en climat frais cela tombe souvent trois à quatre semaines après la date de dernière gelée, pas le lendemain. Informations clés : endurcissement préalable, thermomètre de sol, voile ou cloche pour planter plus tôt, variété précoce. Forme attendue : étapes numérotées avec repère calendrier et thermomètre."
-  }
+    "fr": "Indique le bon moment pour mettre les plants de piment en pleine terre : après les dernières gelées, quand le sol atteint 15-16 °C à 10 cm de profondeur (OMAFRA, UMass — pas 12 °C) et que les nuits ne descendent plus sous 12-15 °C ; en climat frais cela tombe souvent trois à quatre semaines après la date de dernière gelée, pas le lendemain. Informations clés : endurcissement préalable, thermomètre de sol, voile ou cloche pour planter plus tôt, variété précoce. Forme attendue : étapes numérotées avec repère calendrier et thermomètre."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "apres-le-gel",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Attends la fin du gel"
+      },
+      "text": {
+        "fr": "Ton piment ne sort qu'une fois le risque de gel passé. Et même après la dernière gelée, il faut encore de la chaleur : regarde les nuits et le sol."
+      },
+      "details": {
+        "text": {
+          "fr": "Toutes les fiches relues posent deux conditions en même temps : plus de risque de gel, et un sol réchauffé. Au Wisconsin, l'université fait planter le piment environ douze jours après la tomate, et une à deux semaines plus tard encore au bord du lac ou dans le nord."
+        },
+        "sources": [
+          {
+            "label": "University of Massachusetts Amherst, New England Vegetable Management Guide, Pepper",
+            "url": "https://nevegetable.org/crops/pepper",
+            "grade": "B"
+          },
+          {
+            "label": "OMAFRA, Guide to Vegetable Production in Ontario, Peppers (2024)",
+            "url": "https://www.ontario.ca/files/2024-02/omafra-guide-to-vegetable-production-in-ontario-en-2024-02-15.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Wisconsin–Madison Extension, Growing tomatoes, peppers and eggplants in Wisconsin, A3687",
+            "url": "https://hort.extension.wisc.edu/files/2014/11/A3687.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Johnny's Selected Seeds, Peppers key growing information",
+            "url": "https://www.johnnyseeds.com/growers-library/vegetables/peppers/peppers-key-growing-information.html",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuits-douces",
+      "icon": "thermometer",
+      "figure": {
+        "value": "10",
+        "unit": "°C",
+        "label": {
+          "fr": "la nuit, au moins"
+        }
+      },
+      "title": {
+        "fr": "Attends des nuits douces"
+      },
+      "text": {
+        "fr": "Regarde la météo des nuits. Sors ton plant quand elles restent au-dessus de 10 °C, plusieurs nuits de suite."
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota et Virginie-Occidentale : planter quand les nuits dépassent 10 °C. La RHS, en climat frais, attend des nuits sûres à 12 °C au moins, et mieux au-dessus de 15 °C. Pourquoi : vers 10 °C la nuit, le pollen des jeunes boutons se forme mal ; l'université du Massachusetts prévoit une mauvaise nouaison sous 15,5 °C la nuit."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers (2026)",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "West Virginia University Extension, Growing peppers in West Virginia (2023)",
+            "url": "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Massachusetts Amherst, New England Vegetable Management Guide, Pepper",
+            "url": "https://nevegetable.org/crops/pepper",
+            "grade": "B"
+          },
+          {
+            "label": "Mercado et al. 1997, J. Hortic. Sci., pollen du poivron et nuits fraîches",
+            "url": "https://doi.org/10.1080/14620316.1997.11515518",
+            "grade": "A"
+          },
+          {
+            "label": "Pressman et al. 1998, J. Hortic. Sci. Biotechnol., nuits basses et fleurs du poivron",
+            "url": "https://doi.org/10.1080/14620316.1998.11510955",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sol-chaud",
+      "icon": "thermometer",
+      "figure": {
+        "value": "16",
+        "unit": "°C",
+        "label": {
+          "fr": "dans le sol, à 10 cm"
+        }
+      },
+      "title": {
+        "fr": "Mesure la chaleur du sol"
+      },
+      "text": {
+        "fr": "Enfonce un thermomètre à 10 cm dans la terre. Plante quand il montre au moins 16 °C : dans un sol froid, ton plant ne pousse pas."
+      },
+      "details": {
+        "text": {
+          "fr": "Sol minimal pour planter : 16 °C pour l'Ontario, 15,5 °C pour l'université du Massachusetts ; le Maryland et le Connecticut visent 18 °C. Sous une cloche, avec un plastique sur le sol, UC ANR admet 13 °C. Le Jardinier paresseux enfonce le thermomètre à 10 cm."
+        },
+        "sources": [
+          {
+            "label": "OMAFRA, Guide to Vegetable Production in Ontario, Peppers (2024)",
+            "url": "https://www.ontario.ca/files/2024-02/omafra-guide-to-vegetable-production-in-ontario-en-2024-02-15.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Massachusetts Amherst, New England Vegetable Management Guide, Pepper",
+            "url": "https://nevegetable.org/crops/pepper",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          },
+          {
+            "label": "UConn Home and Garden Education Center, Peppers (2017)",
+            "url": "https://homegarden.cahnr.uconn.edu/factsheets/peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "UC ANR Master Gardener, Growing peppers, soil and cool temperatures (2020)",
+            "url": "https://ucanr.edu/sites/default/files/2020-03/321486.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Jardinier paresseux, Le bon moment pour faire son jardin (2025)",
+            "url": "https://jardinierparesseux.com/le-bon-moment-pour-faire-son-jardin/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "endurcis",
+      "icon": "sun",
+      "figure": {
+        "value": "2",
+        "unit": "semaines",
+        "label": {
+          "fr": "pour s'habituer"
+        }
+      },
+      "title": {
+        "fr": "Habitue-le au dehors"
+      },
+      "text": {
+        "fr": "Ton plant a grandi à l'abri : le soleil et le vent peuvent brûler ses feuilles. Sors-le un peu chaque jour, de plus en plus longtemps."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Premier jour : quelques heures à l'ombre, sans vent."
+          },
+          {
+            "fr": "Chaque jour : un peu plus longtemps, un peu plus de soleil."
+          },
+          {
+            "fr": "Le soir : rentre-le avant le froid."
+          },
+          {
+            "fr": "Au bout de deux semaines : il peut rester dehors."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : deux semaines, en commençant à l'ombre l'après-midi, à l'abri du vent ; rentrer le piment si la nuit descend sous 13 °C. Maryland : une à deux semaines, jamais dehors sous 7 °C ni par grand vent, arroser un peu moins sans laisser faner. RHS : deux à trois semaines. Un plant trop endurci reprend lentement."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers (2026)",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Hardening off vegetable seedlings",
+            "url": "https://extension.umd.edu/resource/hardening-vegetable-seedlings-home-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Massachusetts Amherst, New England Vegetable Management Guide, Pepper",
+            "url": "https://nevegetable.org/crops/pepper",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plante",
+      "icon": "leaf",
+      "title": {
+        "fr": "Plante par temps gris"
+      },
+      "text": {
+        "fr": "Plante en fin d'après-midi, ou un jour gris et sans vent. Ton plant souffre moins du soleil pendant qu'il s'installe."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Arrose bien le plant avant."
+          },
+          {
+            "fr": "Creuse un trou assez grand pour la motte."
+          },
+          {
+            "fr": "Pose-le à la même hauteur que dans son pot."
+          },
+          {
+            "fr": "Tasse la terre autour, puis arrose."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les universités du Minnesota et de Virginie-Occidentale conseillent la fin d'après-midi ou un jour couvert et calme, sans abîmer les racines, la tige au même niveau qu'avant. Virginie-Occidentale conseille aussi de retirer les fleurs d'un plant acheté, pour qu'il fasse d'abord des feuilles."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers (2026)",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "West Virginia University Extension, Growing peppers in West Virginia (2023)",
+            "url": "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "garde-la-chaleur",
+      "icon": "timer",
+      "title": {
+        "fr": "Garde la chaleur autour"
+      },
+      "text": {
+        "fr": "Un plastique noir sur le sol le réchauffe. Avec une cloche ou un tunnel en plus, ton plant peut sortir un peu plus tôt."
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota et Virginie-Occidentale conseillent le paillis plastique noir pour réchauffer le sol. UC ANR : avec une cloche et un plastique au sol, 13 °C de sol suffisent, contre 18 °C sans protection."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers (2026)",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "West Virginia University Extension, Growing peppers in West Virginia (2023)",
+            "url": "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia",
+            "grade": "B"
+          },
+          {
+            "label": "UC ANR Master Gardener, Growing peppers, soil and cool temperatures (2020)",
+            "url": "https://ucanr.edu/sites/default/files/2020-03/321486.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ou-dedans",
+      "icon": "window",
+      "figure": {
+        "value": "22",
+        "unit": "cm",
+        "label": {
+          "fr": "de pot pour un plant"
+        }
+      },
+      "title": {
+        "fr": "Ou garde-le dedans"
+      },
+      "text": {
+        "fr": "Tu peux aussi garder ton piment en pot, dans une serre ou derrière une fenêtre très ensoleillée. À la fenêtre, choisis une variété qui reste petite."
+      },
+      "details": {
+        "text": {
+          "fr": "Pour la RHS, le piment pousse et produit le mieux sous serre, tunnel ou véranda ; les variétés compactes peuvent vivre sur un rebord de fenêtre ensoleillé. Un plant par pot de 22 cm."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [],
+  "tags": [
+    "plantation",
+    "temperature",
+    "endurcissement"
+  ]
 }

@@ -77,6 +77,270 @@ chiffre, aucune lettre dans l'image**, pas de mascotte, pas de décor de fond ; 
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Trois godets alignés de gauche à droite montrant la levée dans le temps : le premier, terreau nu ; le deuxième, une petite crosse vert pâle qui sort de terre ; le troisième, une plantule droite avec deux feuilles rondes (cotylédons) ouvertes. Pas de flèche, pas de calendrier.
 
+#### Page « De la graine au fruit »
+
+### guide/le-cycle-complet-du-piment/le-voyage.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Une frise horizontale de cinq petites scènes alignées de gauche à droite sur une même ligne de sol, sans flèche ni séparation : une graine beige en forme de virgule posée sur la terre ; une plantule avec deux feuilles rondes ; un jeune plant en pot avec quelques vraies feuilles pointues ; une plante plus haute portant une petite fleur blanche à cinq pétales ; la même plante portant un piment vert allongé et un piment rouge vif. Chaque étape est un peu plus grande que la précédente.
+
+### guide/le-cycle-complet-du-piment/la-graine-germe.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Coupe transversale de terreau sombre et humide, vue en tranche : une graine de piment beige, plate, ouverte ; une fine racine blanche en sort et descend vers le bas ; au-dessus, une tige vert pâle courbée en crosse perce la surface, ses deux premières feuilles rondes encore serrées. Légère lueur chaude orangée.
+
+### guide/le-cycle-complet-du-piment/le-jeune-plant.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Un godet carré de 7 cm posé près d'une fenêtre lumineuse suggérée par un rectangle de lumière douce ; dedans, un jeune plant de piment d'environ trois fois la hauteur du godet : en bas, deux petites feuilles rondes et lisses ; au-dessus, deux ou trois paires de vraies feuilles plus grandes, ovales et pointues, bien vertes. Tige droite et trapue.
+
+### guide/le-cycle-complet-du-piment/la-plante-grandit.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Un plant de piment touffu dans un grand pot en terre cuite : la tige principale monte puis se sépare en deux branches en forme de Y ; exactement à cet endroit, à la fourche, une seule petite fleur blanche en bouton. Beaucoup de feuilles vertes ovales et pointues, aucune autre fleur, aucun fruit.
+
+### guide/le-cycle-complet-du-piment/les-fleurs.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Gros plan : une main d'enfant tient un pinceau doux dont la pointe touche le cœur d'une fleur de piment blanche à cinq pétales, tournée vers le bas ; une fine poussière jaune de pollen brille sur la pointe du pinceau ; une deuxième fleur ouverte attend à côté sur la même branche.
+
+### guide/le-cycle-complet-du-piment/le-fruit-vert.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Une branche de piment vue de côté portant trois fruits verts de tailles croissantes, de gauche à droite : un tout petit fruit encore coiffé des restes secs de la fleur, un fruit à mi-longueur, un fruit à sa longueur finale, lisse et brillant. Tous sont du même vert franc, aucun n'est coloré.
+
+### guide/le-cycle-complet-du-piment/le-fruit-mur.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Quatre piments de même forme et de même taille alignés de gauche à droite pour montrer la maturation : vert franc ; vert avec une zone qui brunit ; brun-rouge ; rouge vif brillant. À droite, une main d'enfant cueille le piment rouge en tenant la queue, avec de petits ciseaux.
+
+#### Page « Choisir son premier piment »
+
+### guide/un-premier-piment-facile/un-piment-qui-pardonne.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Un petit plant de piment touffu, en pot, bien vert et couvert de petits piments rouges, posé sur un rebord de fenêtre ; à côté, un petit arrosoir d'enfant couché sur le côté, comme oublié. La plante a l'air en pleine forme malgré l'oubli.
+
+### guide/un-premier-piment-facile/precoce.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Deux plants de piment côte à côte dans un jardin de fin d'été, sous un ciel pâle avec quelques feuilles d'arbre qui tombent : celui de gauche porte déjà des piments rouges mûrs ; celui de droite, de même taille, ne porte encore que des piments verts. Aucune horloge, aucun calendrier.
+
+### guide/un-premier-piment-facile/compact.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Un rebord de fenêtre intérieur : un pot rond d'environ 17 cm de diamètre, soit un pot de 3 litres ; dedans, un plant de piment compact et arrondi, aussi large que haut, sans tuteur, à peu près trois fois la hauteur du pot, couvert de petits piments coniques dressés ou pendants, verts et rouges.
+
+### guide/un-premier-piment-facile/productif.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Deux mains d'enfant tiennent un petit panier en osier rempli à ras bord de petits piments rouges et verts d'environ 5 cm, fraîchement cueillis ; derrière le panier, le petit plant en pot d'où ils viennent, encore chargé de fruits.
+
+### guide/un-premier-piment-facile/des-feuilles-saines.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Gros plan sur une branche de piment après la pluie : feuilles vert franc, lisses et brillantes, sans tache ni trou, quelques gouttes d'eau posées dessus ; un piment vert pend sous les feuilles. Lumière douce qui revient.
+
+### guide/un-premier-piment-facile/deux-varietes.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Deux plants en pot côte à côte. À gauche, un plant bas et touffu couvert de petits piments rouges coniques de 4 à 5 cm qui pendent (type Apache). À droite, un plant plus haut, environ une fois et demie la hauteur du premier, portant de gros piments allongés, lisses et cireux, de couleurs variées du jaune pâle à l'orange et au rouge (type Hungarian Hot Wax). Aucune étiquette.
+
+### guide/un-premier-piment-facile/le-catalogue.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Une main d'enfant tient un téléphone vu de face ; l'écran montre trois cartes empilées, chacune avec la silhouette colorée d'un piment différent (rouge, jaune, violet foncé) et, à côté, une rangée de pastilles rondes dont certaines sont pleines et d'autres vides, comme une note en points. Aucun texte, aucun chiffre à l'écran.
+
+#### Page « Les premières semaines »
+
+### guide/les-premieres-semaines/la-lumiere.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Trois godets carrés de 7 cm alignés, chacun avec une plantule droite et trapue à deux feuilles rondes ; juste au-dessus, une réglette lumineuse plate blanche suspendue par deux chaînettes, **à environ 5 cm du haut des feuilles**, soit moins que la hauteur d'un godet ; une lumière blanche douce descend sur les plants. Un petit minuteur de prise branché sur le côté, sans cadran chiffré.
+
+### guide/les-premieres-semaines/le-plant-file.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Deux godets identiques côte à côte, comparaison avant/après sans flèche : à gauche, une plantule trapue, tige courte et épaisse, bien droite, sous une lampe proche ; à droite, une plantule filante, tige trois fois plus longue, fine comme un fil, pâle, couchée et penchée vers une fenêtre lointaine suggérée par un rayon jaune pâle venant du côté, sans lampe au-dessus.
+
+### guide/les-premieres-semaines/moins-chaud.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Une main d'enfant soulève un plateau de godets où des plantules viennent de lever, et le déplace d'un tapis chauffant noir avec son fil, qui brille d'une lueur orangée, vers une étagère voisine sous une lampe blanche. Ambiance plus fraîche du côté de l'étagère, tons légèrement bleutés. Pas de thermomètre chiffré.
+
+### guide/les-premieres-semaines/arrose-par-le-bas.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Vue en coupe de côté : un plateau plat contenant un fond d'eau bleue d'environ 1 cm ; dedans, deux godets percés au fond, remplis de terreau ; l'eau monte dans le terreau par les trous, montrée par un dégradé plus sombre qui remonte du bas vers le haut du godet ; une petite plantule droite dans chaque godet. Une main d'enfant verse l'eau avec un petit arrosoir **dans le plateau, à côté des godets**, jamais sur les plantes.
+
+### guide/les-premieres-semaines/pas-trop-d-eau.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Deux godets côte à côte : à gauche, terreau mat, légèrement plus clair en surface, plantule droite et verte ; à droite, terreau noir et luisant, une flaque dans la soucoupe, et une plantule effondrée dont la tige est **pincée, brune et amincie juste au ras du terreau**, la tête verte couchée sur la surface. Le contraste doit se lire en vignette.
+
+### guide/les-premieres-semaines/vraies-feuilles.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Gros plan de face sur une seule plantule de piment dans son godet : en bas, les deux premières feuilles, ovales, lisses et arrondies au bout, opposées ; au centre, au-dessus d'elles, une paire de petites vraies feuilles plus pointues, en forme de fer de lance, avec une nervure centrale bien visible, comme une feuille de piment adulte en miniature. Les vraies feuilles sont d'un vert un peu plus foncé.
+
+### guide/les-premieres-semaines/rempote.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Deux mains d'enfant rempotent un jeune plant à quatre vraies feuilles : une main tient le plant **par une feuille**, l'autre soulève la motte entière, racines blanches visibles et intactes, avec une cuillère ; à côté, le petit godet de 5 cm vide et le nouveau pot rond de 10 cm à moitié rempli de terreau, percé au fond. Le nouveau pot est à peine plus grand que l'ancien : environ deux fois sa largeur.
+
+#### Page « Dehors ou dedans ? »
+
+### guide/quand-planter/apres-le-gel.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Un jeune plant de piment en pot posé à l'intérieur, derrière une vitre ; de l'autre côté de la vitre, au petit matin, de l'herbe et un carré de potager couverts de givre blanc et de petits cristaux. Le plant est au chaud et bien vert ; le contraste chaud dedans / froid dehors se lit d'un coup d'œil.
+
+### guide/quand-planter/nuits-douces.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Un potager de nuit sous un ciel bleu nuit doux avec une lune et quelques étoiles ; un jeune plant de piment planté en terre, bien droit et vert, sans givre ; à côté, un thermomètre à aiguille planté dans un piquet, dont l'aiguille est dans une zone colorée vert tendre, **sans aucun chiffre ni graduation lisible**. Ambiance calme et tiède, pas de froid.
+
+### guide/quand-planter/sol-chaud.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Vue en coupe du sol, comme une tranche : en haut la surface avec un peu d'herbe, dessous la terre brune ; une main d'enfant enfonce un thermomètre de sol à tige métallique dont la pointe est **à 10 cm sous la surface, soit la longueur de la paume d'une main d'enfant** ; le cadran rond est au-dessus du sol, sans chiffre, l'aiguille dans une zone verte. Un jeune plant de piment attend dans son pot à côté.
+
+### guide/quand-planter/endurcis.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Trois scènes en frise de gauche à droite, séparées par un simple espace, montrant le même jeune plant en pot : d'abord posé dehors à l'ombre d'un mur, à l'abri ; puis au bord de l'ombre, à moitié au soleil ; enfin en plein soleil, feuilles bien vertes et droites. Pas de flèche, pas de calendrier, pas de chiffre.
+
+### guide/quand-planter/plante.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Sous un ciel gris et doux, sans soleil visible, deux mains d'enfant posent dans un trou de terre un jeune plant de piment avec sa motte intacte ; le haut de la motte est **exactement au niveau de la surface du sol**, ni enterré plus profond ni surélevé ; un petit arrosoir attend à côté.
+
+### guide/quand-planter/garde-la-chaleur.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Un jeune plant de piment planté dans un trou découpé d'une bâche plastique noire tendue sur le sol ; par-dessus, une cloche transparente en forme de dôme, légèrement embuée à l'intérieur ; quelques ondes de chaleur orangées très discrètes montent de la bâche noire sous la cloche. Fond crème uni, pas de paysage.
+
+### guide/quand-planter/ou-dedans.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Un rebord de fenêtre très ensoleillé, vu de l'intérieur : un seul plant de piment compact et buissonnant, haut comme son pot, dans un pot rond d'environ 22 cm de diamètre, portant quelques petits piments rouges dressés ; le soleil entre franchement par la vitre. Aucun rideau, aucun objet décoratif.
+
+#### Page « Chaque jour, chaque semaine »
+
+### guide/la-routine-que-regarder-chaque-jour-chaque-semaine/touche-la-terre.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Coupe transversale d'un pot de piment rempli de terreau, vue en tranche : l'index d'une main d'enfant est enfoncé dans la terre jusqu'à la deuxième phalange, soit **5 cm sous la surface** (la phalange enfoncée fait environ un quart de la hauteur d'un pot de 20 cm). La couche du haut, sur la profondeur du doigt, est claire et sèche ; plus bas, la terre est sombre et humide. Un jeune plant de piment vert au centre du pot. Pas de règle, pas de chiffre : la profondeur se voit au doigt.
+
+### guide/la-routine-que-regarder-chaque-jour-chaque-semaine/arrose-au-pied.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Un petit arrosoir tenu par une main d'enfant verse un filet d'eau doux directement sur la terre, au pied d'un plant de piment en pot, bec de l'arrosoir sous les feuilles. Les feuilles restent sèches, aucune goutte dessus ; la terre au pied est juste assombrie, sans flaque.
+
+### guide/la-routine-que-regarder-chaque-jour-chaque-semaine/feuilles-molles.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Deux pots de piment côte à côte, même plant aux feuilles molles et pendantes. À gauche, la terre du pot est claire, craquelée et sèche ; à droite, la terre est très sombre et luisante, avec un peu d'eau qui reste dans la soucoupe. Même forme de plante dans les deux pots, seule la terre change. Pas de flèche, pas de symbole.
+
+### guide/la-routine-que-regarder-chaque-jour-chaque-semaine/sous-les-feuilles.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Gros plan : deux doigts d'enfant retournent délicatement une feuille de piment pour en montrer le dessous. Sous la feuille, un petit groupe de pucerons verts, ronds et minuscules, près de la nervure ; la feuille voisine est légèrement enroulée vers le bas. Les insectes sont petits mais reconnaissables, pas effrayants.
+
+### guide/la-routine-que-regarder-chaque-jour-chaque-semaine/jet-d-eau.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Une main d'enfant tient un pulvérisateur ou un petit tuyau et envoie un jet d'eau net sous les feuilles d'un plant de piment en pot ; quelques pucerons verts minuscules tombent avec les gouttes. Le plant est penché sur le côté pour que le jet atteigne le dessous des feuilles.
+
+### guide/la-routine-que-regarder-chaque-jour-chaque-semaine/engrais.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Une main d'enfant verse quelques gouttes d'engrais liquide brun, depuis un petit bouchon doseur, dans un arrosoir rempli d'eau ; l'eau prend une teinte à peine dorée. À côté, un plant de piment en pot, vert et en bonne santé. Flacon sans étiquette lisible, aucune lettre.
+
+### guide/la-routine-que-regarder-chaque-jour-chaque-semaine/croissance.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Trois pots de piment côte à côte. À gauche, un plant petit aux feuilles vert pâle, un peu jaunes. Au centre, un plant de taille moyenne, vert franc, avec quelques fleurs blanches. À droite, un plant très grand, touffu, aux feuilles vert foncé, sans aucune fleur. Pots identiques, seule la plante change. Pas de flèche, pas de signe.
+
+#### Page « Récolter »
+
+### guide/recolter/vert-ou-mur.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Une branche de piment porte trois fruits de même forme allongée, type jalapeño, alignés de gauche à droite : un vert foncé brillant, un vert qui vire au rouge par plaques, un rouge vif. Tous ont la même taille : seule la couleur change. Pas de flèche, pas de calendrier.
+
+### guide/recolter/couleur-finale.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Cinq piments mûrs posés côte à côte sur la table, chacun d'une couleur finale différente : rouge, jaune, orange, violet foncé, brun chocolat. Formes variées mais simples (allongé, lanterne, petit rond), tous brillants et fermes. Aucun fruit vert.
+
+### guide/recolter/ferme.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Gros plan : le pouce et l'index d'une main d'enfant serrent très doucement un piment rouge brillant encore accroché à la plante ; le fruit ne se déforme pas, sa peau reste lisse et tendue. Geste délicat, pas de pincement fort.
+
+### guide/recolter/coupe.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Gros plan : une main d'enfant tient une petite paire de ciseaux à bouts ronds et coupe la queue verte d'un piment rouge, juste au-dessus du fruit, en laissant un petit bout de queue sur le piment ; l'autre main tient le fruit par en dessous. La branche reste intacte. Ciseaux adaptés à un enfant.
+
+### guide/recolter/cueille-souvent.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Un plant de piment en pot, à côté d'un petit panier contenant quelques piments rouges fraîchement cueillis. Sur le plant, plusieurs fleurs blanches ouvertes et de tout petits fruits verts qui commencent à pousser là où l'on a cueilli. Pas de flèche.
+
+### guide/recolter/gants.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Deux mains d'enfant portant des gants jetables bleus en nitrile tiennent un petit piment orange très fort, type habanero, en forme de lanterne. À côté, un lavabo avec un savon et un filet d'eau qui coule. Aucun visage, aucun œil dans l'image.
+
+### guide/recolter/avant-le-gel.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration simple et colorée (style commun ci-dessus)
+- Prompt : [style commun] Un plant de piment au jardin, un soir de fin de saison : un peu de givre blanc sur l'herbe au premier plan, ciel froid bleu pâle. Une main d'enfant dépose dans un panier des piments rouges et des piments encore verts, cueillis ensemble. Le plant porte encore des feuilles vertes, pas encore gelées.
+
 ## Socle
 
 _Le socle n'a pas encore été implémenté ; les entrées apparaîtront avec la première fiche

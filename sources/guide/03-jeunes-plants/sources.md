@@ -46,3 +46,25 @@
   · Droits : **réutilisable avec attribution** (Creative Commons Attribution License, CC BY)
   · Pages : « Éviter les plantules qui filent »
   · Ce qu'on y prend : sur une solanacée proche du piment (tomate), un DIF négatif (nuit plus chaude que le jour) freine l'élongation de la tige en réduisant la synthèse de gibbérelline et d'auxine — explique scientifiquement pourquoi une pièce trop chaude la nuit favorise l'étirement.
+
+## Parcours « Commencer », page « Les premières semaines » (2026-09-27)
+
+Pages ouvertes et lues le 2026-09-27 pour écrire la page en écrans `les-premieres-semaines`. La page UMN
+renvoie 403 à WebFetch : lue via `scripts/fetch-with-chrome.mjs` (DOM rendu).
+
+- [Starting seeds indoors](https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors) — University of Minnesota Extension, revue en 2026, anglais, fiche pratique ★★★ (niveau B)
+  · Droits : **inspiration seule** (© 2026 Regents of the University of Minnesota)
+  · Pages : « Les premières semaines » (parcours), « Première lumière », « Éviter les plantules qui filent », « Arrosage par le bas », « Le premier rempotage », « Endurcir un plant »
+  · Ce qu'on y prend : lampes (tubes ou LED) **à 10 cm au plus du haut des plantules, 5 cm idéal**, **12 à 16 h par jour**, pas de lumière continue ; « le manque de lumière est la cause principale des tiges allongées et maigres » ; arrosage en brumisant la surface **ou en mettant l'eau dans le plateau pour qu'elle monte**, puis vider l'eau en trop ; tous les godets percés au fond ; la chaleur de fond aide à prévenir la fonte des semis ; retirer le dôme quand les plantules le touchent ; rempoter dans un contenant **plus large de 1 à 2 pouces (2,5-5 cm)**, soulever la motte à la cuillère, tenir le plant par une feuille, jamais par la tige (une feuille repousse, pas le bourgeon) ; endurcissement sur **deux semaines**, d'abord quelques heures à l'ombre l'après-midi à l'abri du vent ; planter par temps couvert ou en fin d'après-midi.
+
+- [Care of Vegetable Seedlings](https://extension.umd.edu/resource/care-vegetable-seedlings) — University of Maryland Extension, 2023, anglais, fiche pratique ★★★ (niveau B)
+  · Droits : **inspiration seule** (© University of Maryland)
+  · Pages : « Les premières semaines » (parcours), « Les premières vraies feuilles », « Arroser une plantule », « Le premier rempotage »
+  · Ce qu'on y prend : les vraies feuilles apparaissent **au-dessus ou entre les cotylédons** ; rempoter à ce moment, quand le plant est petit et reprend vite ; tenir les plantules par les feuilles ; tubes fluorescents à **2,5-5 cm, 14 à 16 h par jour** ; arroser quand le dessus du terreau est **presque sec** — Pythium, Phytophthora et Rhizoctonia tuent vite un plateau trop mouillé ; après la germination, **18-21 °C le jour, 13-16 °C la nuit**.
+
+- [Seed and Seedling Biology](https://extension.psu.edu/seed-and-seedling-biology) — Penn State Extension, anglais, fiche pédagogique ★★ (niveau B)
+  · Droits : **inspiration seule** (© Penn State University)
+  · Pages : « Les premières vraies feuilles », « Les cotylédons »
+  · Ce qu'on y prend : après les cotylédons viennent des **vraies feuilles qui ressemblent aux feuilles de la plante adulte** (citant Miles & Brown 2007). La même phrase affirme que les cotylédons ne font pas de photosynthèse : faux pour les plantules épigées comme le piment, **non repris**.
+
+Relues le même jour pour cette page, déjà listées ci-dessus : Penn State *Safeguard your seedlings from damping-off* (causes et prévention confirmées ; aucun chiffre), University of Maine *True leaves* (10-14 jours sur tomate ; « rapprocher la lampe » si le plant file), Johnny's (rempotage aux premières vraies feuilles en godet 2″ ou pot 4″ ; 21 °C le jour et 16 °C la nuit), [UMN Growing peppers](https://extension.umn.edu/vegetables/growing-peppers) (via Chrome : sans lumière vive juste au-dessus, les tiges s'allongent et penchent ; tapis chauffant jusqu'à la levée puis sol à 21 °C).

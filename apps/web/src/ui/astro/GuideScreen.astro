@@ -17,7 +17,7 @@ type Props = {
   screen: {
     id: string; title: string; text: string; icon?: string;
     figure?: { value: string; unit?: string; label: string };
-    image?: { src: string; alt: string; width: number; height: number; credit: string; creditUrl?: string };
+    image?: { src: string; alt: string; width: number; height: number; credit?: string; creditUrl?: string };
     block?: Block;
     details?: { text: string; sources: { title: string; url?: string; note: string }[] };
   };
@@ -31,7 +31,7 @@ const { screen: s, learnMoreLabel, sourcesLabel } = Astro.props;
   {s.image ? (
     <figure class="screen__media">
       <img src={s.image.src} alt={s.image.alt} width={s.image.width} height={s.image.height} loading="lazy" decoding="async" />
-      <figcaption class="screen__credit">{s.image.creditUrl ? <a href={s.image.creditUrl}>{s.image.credit}</a> : s.image.credit}</figcaption>
+      {s.image.credit && <figcaption class="screen__credit">{s.image.creditUrl ? <a href={s.image.creditUrl}>{s.image.credit}</a> : s.image.credit}</figcaption>}
     </figure>
   ) : s.figure ? (
     <div class="screen__figure">

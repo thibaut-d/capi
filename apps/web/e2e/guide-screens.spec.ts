@@ -26,11 +26,14 @@ test('la page Semer : repère d’étape, écrans illustrés, « En savoir plus 
   await expect(page).toHaveScreenshot('semer-haut.png', { maxDiffPixelRatio: 0.02 });
 });
 
-test('fin de page : la suite pas encore écrite est annoncée, le parcours n’est pas déclaré fini', async ({ page }) => {
+test('fin de page : l’étape suivante mène plus loin, la dernière clôt le parcours', async ({ page }) => {
   await page.goto(SEMER);
   await expect(page.getByText('Étape 3 terminée')).toBeVisible();
   await expect(page.getByText('Parcours terminé')).toHaveCount(0);
-  await expect(page.getByText(/Étape suivante, bientôt : Les premières semaines/)).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Étape suivante : Les premières semaines' })).toHaveAttribute('href', '/fr/guide/page/les-premieres-semaines/');
+  await page.goto('/fr/guide/page/recolter/');
+  await expect(page.getByText('Étape 7 sur 7')).toBeVisible();
+  await expect(page.getByText('Parcours terminé')).toBeVisible();
 });
 
 test('lire la page jusqu’au bout la coche dans le parcours', async ({ page }) => {
@@ -42,12 +45,12 @@ test('lire la page jusqu’au bout la coche dans le parcours', async ({ page }) 
   await expect(page.locator('[data-step-id="le-cycle-complet-du-piment"]')).not.toHaveClass(/is-read/);
 });
 
-test('le parcours : sept étapes, les pages à venir disent « Bientôt » sans lien', async ({ page }) => {
+test('le parcours : sept étapes, toutes ouvertes, « Commencer » mène à la première', async ({ page }) => {
   await page.goto('/fr/guide/commencer/');
   await expect(page.locator('[data-step-id]')).toHaveCount(7);
-  await expect(page.locator('[data-step-id="recolter"] a')).toHaveCount(0);
-  await expect(page.locator('[data-step-id="recolter"]').getByText('Bientôt')).toBeVisible();
-  await expect(page.getByRole('link', { name: 'Commencer', exact: true })).toHaveAttribute('href', SEMER);
+  await expect(page.locator('[data-step-id] a')).toHaveCount(7);
+  await expect(page.getByText('Bientôt')).toHaveCount(0);
+  await expect(page.getByRole('link', { name: 'Commencer', exact: true })).toHaveAttribute('href', '/fr/guide/page/le-cycle-complet-du-piment/');
   await expect(page).toHaveScreenshot('parcours-commencer.png', { maxDiffPixelRatio: 0.02 });
 });
 

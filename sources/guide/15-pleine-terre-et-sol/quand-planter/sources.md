@@ -69,3 +69,16 @@ ce qui est plus élevé que les 10-12 °C parfois indiqués comme seuil du sol d
 
 - [Growing Peppers — Soil & Cool Temperatures](https://ucanr.edu/sites/default/files/2020-03/321486.pdf) — UC ANR Master Gardener 2020 (via Wayback) ; [Growing peppers](https://extension.umn.edu/vegetables/growing-peppers) — UMN Extension 2022 (via Wayback) ; inspiration seule
   · Ce qu'on y prend : la version à deux seuils — **13 °C de sol la nuit si on protège (cloche + plastique), 18 °C sinon** ; nuits > 10 °C (UMN) ; planter par temps couvert et calme, en fin de journée ; pincer les premières fleurs après une plantation tardive (UC ANR).
+
+
+## Parcours « Commencer », page « Dehors ou dedans ? » (2026-09-27)
+
+Relectures du 2026-09-27 pour écrire la page en écrans `quand-planter` (UMN et WVU renvoient 403 à
+WebFetch : lues via `scripts/fetch-with-chrome.mjs`).
+
+- [Growing peppers](https://extension.umn.edu/vegetables/growing-peppers) — University of Minnesota Extension, revue en 2026, anglais ★★★ (niveau B) · inspiration seule
+  · Ce qu'on y prend (relu en direct) : planter quand les minimales de nuit dépassent **50 °F (10 °C)** ; paillis plastique noir pour réchauffer le sol ; endurcir une à deux semaines, **rentrer les plants si la nuit descend sous 55 °F (13 °C)** ; planter en fin d'après-midi ou par jour couvert et calme, bien arroser avant, sans déranger les racines, tige au niveau d'avant, tasser et arroser.
+- [Growing Peppers in West Virginia](https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia) — WVU Extension, mise à jour 2023 · relue : mêmes consignes que l'UMN, et **retirer les fleurs des plants achetés** pour favoriser les feuilles.
+- [How to grow chilli peppers](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — RHS · relue : le piment pousse et produit le mieux **sous serre, tunnel ou véranda** ; les variétés compactes peuvent vivre sur un **rebord de fenêtre ensoleillé** ; un plant par pot de **22 cm** ; endurcissement de deux à trois semaines ; nuits sûres à 12 °C au moins, mieux au-dessus de 15 °C.
+- [New England Vegetable Management Guide — Pepper](https://nevegetable.org/crops/pepper) — UMass · relu : après le gel et sol ≥ 60 °F ; mauvaise nouaison sous 60 °F la nuit ; « un plant trop endurci reprend lentement ».
+- [Hardening Off Vegetable Seedlings](https://extension.umd.edu/resource/hardening-vegetable-seedlings-home-garden) — UMD · relue : une à deux semaines, d'abord à l'ombre, jamais dehors sous 45 °F (7 °C) ni par grand vent, arroser moins sans laisser faner.

@@ -13,13 +13,15 @@ export type ScreenView = {
   text: string;
   /** Le chiffre clé : montré en très grand quand l'écran n'a pas d'image. */
   figure?: { value: string; unit?: string; label: string };
-  image?: { src: string; alt: string; width: number; height: number; credit: string; creditUrl?: string };
+  image?: { src: string; alt: string; width: number; height: number; credit?: string; creditUrl?: string };
   icon?: string;
   block?: PageBlockView;
   details?: { text: string; sources: { title: string; url?: string; note: string }[] };
 };
 
-/** Les illustrations du guide vivent sous /images/guide/ ; le manifeste les nomme `guide/<page>/<écran>.webp`. */
+/** Les illustrations du guide vivent sous /images/guide/ ; le manifeste les nomme `guide/<page>/<écran>.webp`.
+ * Une image générée pour le site (`license: generated`) n'a pas de ligne de crédit : la pastille
+ * d'attribution est due aux photos de tiers, pas à nos propres illustrations. */
 const imageSrc = (path: string) => `/images/${path}`;
 
 export function pageScreenViews(page: Page, lang: Lang, T: Translate, images: ImageEntry[]): ScreenView[] {
@@ -32,7 +34,7 @@ export function pageScreenViews(page: Page, lang: Lang, T: Translate, images: Im
       title: p(s.title),
       text: p(s.text),
       ...(s.figure ? { figure: { value: s.figure.value, ...(s.figure.unit ? { unit: s.figure.unit } : {}), label: p(s.figure.label) } } : {}),
-      ...(entry ? { image: { src: imageSrc(entry.path), alt: p(entry.alt), width: entry.width, height: entry.height, credit: `${entry.author} · ${entry.license}`, ...(entry.sourceUrl ? { creditUrl: entry.sourceUrl } : {}) } } : {}),
+      ...(entry ? { image: { src: imageSrc(entry.path), alt: p(entry.alt), width: entry.width, height: entry.height, ...(entry.license === 'generated' ? {} : { credit: `${entry.author} · ${entry.license}` }), ...(entry.sourceUrl ? { creditUrl: entry.sourceUrl } : {}) } } : {}),
       ...(s.icon ? { icon: s.icon } : {}),
       ...(s.block ? { block: pageBlockViews([s.block], lang, T)[0]! } : {}),
       ...(s.details ? {

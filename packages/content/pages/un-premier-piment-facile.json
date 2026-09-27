@@ -6,11 +6,272 @@
   },
   "level": 1,
   "scope": "piment",
-  "status": "planned",
+  "status": "published",
   "summary": {
     "fr": "Tu sauras choisir une variété facile pour réussir ton premier piment."
   },
   "brief": {
-    "fr": "Recommande une variété de piment facile et tolérante pour un premier essai, qui pardonne les erreurs de débutant (arrosage irrégulier, lumière moyenne). Message principal : bien choisir sa première variété évite le découragement. Forme attendue : fiche courte, une variété mise en avant avec 3 à 5 raisons de la choisir."
-  }
+    "fr": "Recommande une variété de piment facile et tolérante pour un premier essai, qui pardonne les erreurs de débutant (arrosage irrégulier, lumière moyenne). Message principal : bien choisir sa première variété évite le découragement. Forme attendue : fiche courte, une variété mise en avant avec 3 à 5 raisons de la choisir."
+  },
+  "body": [],
+  "related": [
+    "rawit",
+    "psychedelic-black-pearl"
+  ],
+  "tags": [
+    "debutant",
+    "varietes",
+    "facilite"
+  ],
+  "screens": [
+    {
+      "id": "un-piment-qui-pardonne",
+      "icon": "check",
+      "title": {
+        "fr": "Choisis un piment qui pardonne"
+      },
+      "text": {
+        "fr": "Certaines variétés supportent le frais, un peu moins de lumière ou un oubli d'engrais. Pour ton premier piment, choisis-en une comme ça."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Il donne ses fruits tôt"
+          },
+          {
+            "fr": "Il reste petit"
+          },
+          {
+            "fr": "Il donne beaucoup de fruits"
+          },
+          {
+            "fr": "Il garde des feuilles saines"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Un cultivateur allemand dit d'Apache : « une plante qui pardonne presque toutes les erreurs ; elle demande peu de lumière, le temps frais ne la gêne pas ». Sans engrais, ses feuilles ont jauni, mais elle a continué à produire. L'essai de la Royal Horticultural Society juge le port, l'abondance des fruits, leur peau et la résistance aux maladies."
+        },
+        "sources": [
+          {
+            "label": "Hot-Pain.de, fiche de sorte « Apache » (forum, 2009 et 2011)",
+            "url": "https://chiliforum.hot-pain.de/threads/apache-capsicum-annuum.2107/",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Chilli pepper Trial Results (2023)",
+            "url": "https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/chilli-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "precoce",
+      "icon": "clock",
+      "figure": {
+        "value": "15 à 20",
+        "unit": "jours",
+        "label": {
+          "fr": "de plus quand l'été est frais"
+        }
+      },
+      "title": {
+        "fr": "Prends un piment précoce"
+      },
+      "text": {
+        "fr": "Un piment précoce mûrit ses fruits avant le retour du froid. Quand l'été est frais, un fruit met deux ou trois semaines de plus à mûrir."
+      },
+      "details": {
+        "text": {
+          "fr": "Un fruit met au moins 45 à 55 jours à mûrir après la pollinisation ; en Oregon, le frais ajoute 15 à 20 jours, et certaines variétés ne se cultivent pas où la saison sans gel dure moins de 120 jours. Exemple de variété précoce : Early Jalapeño, fruit vert 60 jours après la plantation dehors, rouge après 80 jours."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, EC 1227 Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "C"
+          },
+          {
+            "label": "Johnny's Selected Seeds, Early Jalapeño",
+            "url": "https://www.johnnyseeds.com/vegetables/peppers/hot-peppers/early-jalapen%CC%83o-organic-jalapeno-pepper-seed-586G.html",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "compact",
+      "icon": "pot",
+      "figure": {
+        "value": "1 à 5",
+        "unit": "litres",
+        "label": {
+          "fr": "de pot pour un piment compact"
+        }
+      },
+      "title": {
+        "fr": "Prends un piment qui reste petit"
+      },
+      "text": {
+        "fr": "Un piment compact tient dans un pot, sur un rebord de fenêtre. Il n'a pas besoin de tuteur."
+      },
+      "details": {
+        "text": {
+          "fr": "Apache pousse en touffe et se passe de tuteur ; son semencier conseille un pot de 1 à 5 litres, un pot plus petit donnant une plante plus petite et moins de fruits. Dans l'essai de la RHS, en tunnel non chauffé, Apache mesurait 65 cm de haut."
+        },
+        "sources": [
+          {
+            "label": "Sea Spring Seeds, Apache",
+            "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/apache-chilli-seed/",
+            "grade": "C"
+          },
+          {
+            "label": "RHS, Chilli pepper Trial Results (2023)",
+            "url": "https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/chilli-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "productif",
+      "icon": "basket",
+      "figure": {
+        "value": "20 à 50",
+        "unit": "fruits",
+        "label": {
+          "fr": "sur un plant d'Apache"
+        }
+      },
+      "title": {
+        "fr": "Vise beaucoup de fruits"
+      },
+      "text": {
+        "fr": "Une variété productive donne beaucoup de fruits, même sur un petit plant. Tu en auras assez pour goûter et pour partager."
+      },
+      "details": {
+        "text": {
+          "fr": "Sur le forum Hot-Pain, 20 à 50 fruits par plant d'Apache « ne sont pas rares » ; un essai de trois plants de jardinerie en pot de 3 litres en a compté 148 en plein été. La RHS note pour Apache « beaucoup de fruits pour la taille du plant »."
+        },
+        "sources": [
+          {
+            "label": "Hot-Pain.de, fiche de sorte « Apache » (forum, 2009 et 2011)",
+            "url": "https://chiliforum.hot-pain.de/threads/apache-capsicum-annuum.2107/",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Chilli pepper Trial Results (2023)",
+            "url": "https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/chilli-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "des-feuilles-saines",
+      "icon": "leaf",
+      "title": {
+        "fr": "Choisis des feuilles qui restent saines"
+      },
+      "text": {
+        "fr": "Une variété solide garde des feuilles vertes et saines, même quand tout n'est pas parfait. Elle se remet de tes petites erreurs."
+      },
+      "details": {
+        "text": {
+          "fr": "La résistance aux maladies est l'un des quatre critères de l'essai RHS ; Hungarian Hot Wax y est décrit avec des « plants réguliers aux feuilles saines ». Sur le forum Hot-Pain, deux plants d'Apache noyés par une forte pluie ont continué à produire."
+        },
+        "sources": [
+          {
+            "label": "RHS, Chilli pepper Trial Results (2023)",
+            "url": "https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/chilli-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Hot-Pain.de, fiche de sorte « Apache » (forum, 2009 et 2011)",
+            "url": "https://chiliforum.hot-pain.de/threads/apache-capsicum-annuum.2107/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deux-varietes",
+      "icon": "pepper",
+      "title": {
+        "fr": "Deux piments pour bien commencer"
+      },
+      "text": {
+        "fr": "Apache et Hungarian Hot Wax sont deux variétés faciles. Apache reste petit et pique très fort ; Hungarian Hot Wax est précoce et pique beaucoup moins."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Apache : petit, très piquant"
+          },
+          {
+            "fr": "Hungarian Hot Wax : précoce, moins piquant"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Carolina Reaper : trop délicat pour débuter"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Notes de facilité Brindilo, sur 5 : Apache F1, 4 « Facile », grade B, avis de cultivateurs partagés ; Hungarian Hot Wax, 4 « Facile », grade C, un seul témoignage indépendant, l'essai RHS : « variété précoce, excellent rendement ». Piquant annoncé par la RHS : Apache 80 000 SHU, Hungarian Hot Wax 5 000 à 15 000 SHU. Carolina Reaper, 2 « Délicat », grade B : deux forums allemands se plaignent d'une récolte maigre et d'une plante qui prend beaucoup de place."
+        },
+        "sources": [
+          {
+            "label": "RHS, Chilli pepper Trial Results (2023)",
+            "url": "https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/chilli-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Sea Spring Seeds, Apache",
+            "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/apache-chilli-seed/",
+            "grade": "C"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Hot-Pain.de, Entdeckung des Jahres / Flop des Jahres 2019",
+            "url": "https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-catalogue",
+      "icon": "search",
+      "figure": {
+        "value": "4",
+        "unit": "sur 5",
+        "label": {
+          "fr": "de facilité, ou plus, pour débuter"
+        }
+      },
+      "title": {
+        "fr": "Regarde la note de facilité"
+      },
+      "text": {
+        "fr": "Chaque fiche du catalogue donne une note de facilité, de 1 à 5. Le catalogue te les montre toutes : pour débuter, choisis 4 ou 5."
+      },
+      "details": {
+        "text": {
+          "fr": "5 Increvable, 4 Facile, 3 Demande de l'attention, 2 Délicat, 1 Pour experts. La note part de l'espèce, perd un point pour un cycle long, et bouge avec les témoignages de cultivateurs indépendants ; le signe ~ veut dire qu'aucun témoignage ne l'a encore confirmée."
+        },
+        "sources": []
+      }
+    }
+  ]
 }
