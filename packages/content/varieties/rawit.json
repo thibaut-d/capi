@@ -1,0 +1,98 @@
+{
+  "id": "rawit",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+
+  "name": { "fr": "Rawit", "en": "Rawit" },
+  "subtitle": { "fr": "Le piment-oiseau d'Indonésie" },
+  "tagline": { "fr": "Vert pour l'herbe, rouge pour le fruit." },
+
+  "highlights": [{ "icon": "chef", "text": { "fr": "Le piment du sambal" } }],
+  "aliases": ["Cabe rawit", "Rawit Red", "Rawit bird eye"],
+  "related": [],
+
+  "scores": {
+    "heat": { "score": 3, "label": { "fr": "Fort" }, "why": { "fr": "50 000 – 350 000 SHU annoncés (Fatalii Seeds, Peperhof, Tummelsta)" }, "grade": "D", "caveat": { "fr": "chiffres de vendeurs, jamais mesurés, qui vont du simple au septuple ; Sow Diverse annonce jusqu'à 400 000" }, "estimated": false },
+    "earliness": { "score": 4, "label": { "fr": "Précoce (annoncé)" }, "why": { "fr": "4 — Précoce · ≈ 75 j plantation → mûr (médiane de 1 chiffre, vendeurs)" }, "grade": "D", "caveat": { "fr": "chiffre de vendeur seulement (Sow Diverse), souvent optimiste ; base non dite" }, "estimated": false },
+    "ease": { "score": 4, "label": { "fr": "Facile ~" }, "why": { "fr": "4~ — Facile · espèce annuum (4)" }, "grade": "D", "caveat": { "fr": "note d'espèce (~), réserve du vendeur" }, "estimated": false },
+    "smallContainer": { "score": 4, "label": { "fr": "Petit pot ~" }, "why": { "fr": "4~ — Petit pot · estimé d'après l'espèce et la taille du fruit (annuum, fruits small)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété" }, "estimated": false },
+    "pruning": { "score": 4, "label": { "fr": "Tient bas ~" }, "why": { "fr": "4~ — Tient bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits small)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété" }, "estimated": false }
+  },
+
+  "plant": {
+    "heightCm": { "range": [80, 100], "estimated": true, "basis": "derived", "why": { "fr": "« ≈ 1 m » annoncé par Peperhof ; fourchette élargie vers le bas, aucune mesure indépendante" } },
+    "habit": { "text": { "fr": "Port standard" }, "tag": "bushy" }
+  },
+
+  "fruit": {
+    "color": { "text": { "fr": "Vert → orange → rouge" }, "tags": ["red"], "sequence": ["green", "orange", "red"] },
+    "sizeCm": { "text": { "fr": "2 – 4 cm" }, "range": [2, 4], "estimated": true, "basis": "vendor", "why": { "fr": "annoncé par Fatalii Seeds (« gousses effilées de 2 à 4 cm »)" } },
+    "shape": { "text": { "fr": "Petite gousse effilée" }, "tags": ["elongated"] }
+  },
+
+  "taste": {
+    "aromas": { "text": { "fr": "Herbacé (vert) • fruité (rouge)" }, "tags": ["vegetal", "fruity"] },
+    "sensation": { "text": { "fr": "Très piquant" } },
+    "uses": { "text": { "fr": "Sambal, soupes, riz frit, cru" }, "tags": ["sauce", "cooked", "fresh"] }
+  },
+
+  "traits": {
+    "maturationDays": { "range": [70, 80], "from": "transplant", "estimated": true, "basis": "vendor", "why": { "fr": "« 70-80 jours » annoncés par Sow Diverse, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage" } }
+  },
+
+  "strengths": [
+    { "icon": "basket", "text": { "fr": "Plante robuste, récolte abondante" } },
+    { "icon": "chef", "text": { "fr": "Base de la cuisine indonésienne" } },
+    { "icon": "taste", "text": { "fr": "Deux goûts selon la couleur" } }
+  ],
+  "weaknesses": [
+    { "icon": "flame", "text": { "fr": "Piquant annoncé très variable" } },
+    { "icon": "thermometer", "text": { "fr": "Sensible aux à-coups de température" } },
+    { "icon": "magnifier", "text": { "fr": "Aucune source indépendante" } }
+  ],
+  "tips": [
+    { "icon": "thermometer", "text": { "fr": "Plante quand le sol tient 22 °C" } },
+    { "icon": "chef", "text": { "fr": "Récolte vert ou rouge selon le goût voulu" } },
+    { "icon": "sun", "text": { "fr": "En climat frais, serre ou coin abrité" } }
+  ],
+
+  "identity": {
+    "origin": { "fr": "Indonésie, Asie du Sud-Est" }
+  },
+  "closing": { "fr": "Le piment du quotidien, de Java à ta cuisine." },
+
+  "market": {
+    "stability": "landrace",
+    "proprietary": false,
+    "suppliers": [
+      { "id": "fatalii", "role": "producer", "url": "https://fataliiseeds.net/product/rawit/", "seen": "2026-09-22", "bestsellerRank": 4 },
+      { "id": "peperhof", "role": "producer", "url": "https://peperhof.be/product/zaden-rawit/", "seen": "2026-09-22", "bestsellerRank": 2 },
+      { "id": "sowdiverse", "role": "producer", "url": "https://sowdiverse.ie/products/rawit-chilli-pepper-heirloom", "seen": "2026-09-22", "bestsellerRank": 4 },
+      { "id": "tummelsta", "role": "producer", "url": "https://tummelstachili.com/capsicum-annuum/rawit-red/", "seen": "2026-09-22" },
+      { "id": "svenskafron", "role": "producer", "url": "https://xn--svenskafrn-mcb.se/produkt/rawit-red/", "seen": "2026-09-22" }
+    ],
+    "tier": "common"
+  },
+
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [50000, 350000],
+      "basis": "vendor",
+      "vendorRanges": [
+        { "supplierId": "fatalii", "range": [50000, 100000] },
+        { "supplierId": "peperhof", "range": [100000, 350000] },
+        { "supplierId": "tummelsta", "range": [100000, 350000] }
+      ]
+    },
+    "bellPepper": false
+  },
+
+  "sources": [
+    { "title": "Rawit (Fatalii Seeds)", "url": "https://fataliiseeds.net/product/rawit/", "supports": ["chili.species", "chili.scovilleShu", "scores.heat", "fruit", "taste", "highlights", "strengths", "tips", "market.suppliers"] },
+    { "title": "Rawit Chilli Pepper heirloom (Sow Diverse)", "url": "https://sowdiverse.ie/products/rawit-chilli-pepper-heirloom", "supports": ["identity", "market.stability", "traits.maturationDays", "weaknesses", "tips", "market.suppliers"] },
+    { "title": "Rawit (Peperhof)", "url": "https://peperhof.be/product/rawit/", "supports": ["chili.scovilleShu", "plant", "market.suppliers"] },
+    { "title": "Rawit Red (Tummelsta Chili)", "url": "https://tummelstachili.com/capsicum-annuum/rawit-red/", "supports": ["aliases", "chili.scovilleShu", "market.stability", "market.suppliers"] }
+  ]
+}

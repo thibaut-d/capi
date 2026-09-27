@@ -1,0 +1,94 @@
+{
+  "id": "rocoto-turbo-pube",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+
+  "name": { "fr": "Rocoto Turbo Pube", "en": "Rocoto Turbo Pube" },
+  "subtitle": { "fr": "Un rocoto charnu à graines noires" },
+  "tagline": { "fr": "Il aime le frais que les autres piments fuient." },
+
+  "highlights": [{ "icon": "thermometer", "text": { "fr": "Noue encore avec des nuits à 10 °C" }, "value": "annoncé" }],
+  "aliases": ["Turbo Pube Rocoto"],
+  "related": ["rocoto-canario", "rocoto-manzano"],
+
+  "scores": {
+    "taste": { "score": 3, "label": { "fr": "Estimé — Bon" }, "why": { "fr": "estimé d'après rocoto-canario : 3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))" }, "grade": "B", "caveat": { "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; aucune source propre à cette fiche, score hérité de rocoto-canario" }, "estimated": true },
+    "heat": { "score": 3, "label": { "fr": "Fort" }, "why": { "fr": "30 000 – 120 000 SHU annoncés (Tummelsta Chili, ChiliLovers.nu)" }, "grade": "D", "caveat": { "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre" }, "estimated": false },
+    "earliness": { "score": 1, "label": { "fr": "Estimé — Très tardif" }, "why": { "fr": "estimé d'après rocoto-manzano : 1 — Très tardif · ≈ 230 j plantation → mûr (médiane de 1 chiffre)" }, "grade": "A", "caveat": { "fr": "aucune source propre à cette fiche, score hérité de rocoto-manzano" }, "estimated": true }
+  },
+
+  "plant": {
+    "heightCm": { "range": [80, 100], "estimated": true, "basis": "vendor", "why": { "fr": "annoncé par Tummelsta Chili (« 80-100 cm tall ») ; aucune mesure indépendante" } },
+    "habit": { "text": { "fr": "Buisson compact" }, "tag": "bushy" }
+  },
+
+  "fruit": {
+    "color": { "text": { "fr": "Vert foncé → orange" }, "tags": ["orange"], "sequence": ["green", "orange"] },
+    "sizeCm": { "text": { "fr": "≈ 4 – 7 cm" }, "range": [4, 7], "estimated": true, "basis": "lineage", "why": { "fr": "estimé d'après les autres rocotos du catalogue (fruits de 4 à 7 cm le plus souvent) ; Tummelsta dit seulement « gros », chair de 5 à 7 mm" } },
+    "shape": { "text": { "fr": "Rond à cordiforme, chair épaisse" }, "tags": ["round"] }
+  },
+
+  "taste": {
+    "aromas": { "text": { "fr": "Fruité • pomme • poire" }, "tags": ["fruity", "apple"] },
+    "sensation": { "text": { "fr": "Monte lentement, en 30 à 60 secondes" } },
+    "uses": { "text": { "fr": "Frais, farci, en sauce" }, "tags": ["fresh", "cooked", "sauce"] }
+  },
+
+  "traits": {
+    "maturationDays": { "range": [100, 230], "from": "transplant", "estimated": true, "basis": "derived", "why": { "fr": "100-120 j annoncés par Tummelsta (base non dite), mais le rocoto de référence mûrit en 230 j après repiquage (Chapingo 2025) : fourchette élargie jusqu'à ce chiffre" } },
+    "coldTolerance": { "level": "high", "minNightC": 10, "estimated": true, "basis": "vendor", "why": { "fr": "annoncé par Tummelsta (« fruit set at night temperatures down to 10 °C ») ; cohérent avec l'espèce pubescens, qui supporte 4 °C sans flétrir (Gao 2022)" } },
+    "frostTolerance": { "level": "light", "minC": -2, "estimated": true, "basis": "lineage", "why": { "fr": "estimé d'après la lignée rocoto : une nuit de gel léger passe, pas un hiver (frost-tolerance-notes.md § 6.2) ; aucune observation sur ce cultivar" } },
+    "lateSeason": { "level": "high", "estimated": true, "basis": "lineage", "why": { "fr": "estimé d'après la lignée rocoto, qui continue de mûrir au frais d'automne (frost-tolerance-notes.md § 6.2)" } },
+    "perennial": { "value": true, "estimated": true, "basis": "vendor", "why": { "fr": "annoncé par Tummelsta : hiverné à l'intérieur, il produit plusieurs saisons" } }
+  },
+
+  "strengths": [
+    { "icon": "snowflake", "text": { "fr": "Aime les nuits fraîches" } },
+    { "icon": "recycle", "text": { "fr": "Se garde plusieurs années" } },
+    { "icon": "taste", "text": { "fr": "Chair épaisse, goût de pomme" } }
+  ],
+  "weaknesses": [
+    { "icon": "hourglass", "text": { "fr": "Cycle très long" } },
+    { "icon": "clock", "text": { "fr": "Germination lente et inégale" } },
+    { "icon": "magnifier", "text": { "fr": "Aucune source propre à ce cultivar" } }
+  ],
+
+  "identity": {
+    "origin": { "fr": "Équateur et Pérou (espèce pubescens)" }
+  },
+  "closing": { "fr": "Un rocoto pour les étés frais. Tu le cultives ? Dis-nous ce que tu as vu." },
+
+  "market": {
+    "stability": "unknown",
+    "proprietary": false,
+    "suppliers": [
+      { "id": "tummelsta", "role": "producer", "url": "https://tummelstachili.com/capsicum-pubescens/rocoto-turbo-pube/", "seen": "2026-09-22", "bestsellerRank": 6 },
+      { "id": "coqhot", "role": "producer", "url": "https://www.coqhot.com/shop/rocoto-turbo-pube/", "seen": "2026-09-22" },
+      { "id": "chililovers", "role": "producer", "url": "https://chililovers.nu/produkt/rocoto-turbo-pube/", "seen": "2026-09-22" },
+      { "id": "svenskafron", "role": "producer", "url": "https://xn--svenskafrn-mcb.se/produkt/rocoto-turbo-pube/", "seen": "2026-09-22" },
+      { "id": "reddragon", "role": "producer", "url": "https://www.reddragonseeds.co.uk/shop/turbo-pube-rocoto-chilli-seeds/", "seen": "2026-09-22" }
+    ],
+    "tier": "common"
+  },
+
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [30000, 120000],
+      "basis": "vendor",
+      "vendorRanges": [
+        { "supplierId": "tummelsta", "range": [50000, 120000] },
+        { "supplierId": "chililovers", "range": [30000, 50000] }
+      ]
+    },
+    "bellPepper": false
+  },
+
+  "sources": [
+    { "title": "Rocoto Turbo Pube (Tummelsta Chili)", "url": "https://tummelstachili.com/capsicum-pubescens/rocoto-turbo-pube/", "supports": ["identity", "plant", "fruit", "taste", "traits.coldTolerance", "traits.perennial", "traits.maturationDays", "chili.scovilleShu", "scores.heat", "highlights", "strengths", "weaknesses", "market.suppliers"] },
+    { "title": "Rocoto Turbo Pube (ChiliLovers.nu)", "url": "https://chililovers.nu/produkt/rocoto-turbo-pube/", "supports": ["chili.scovilleShu", "market.suppliers"] },
+    { "title": "Turbo Pube Rocoto Chilli Seeds (Red Dragon Seeds)", "url": "https://www.reddragonseeds.co.uk/shop/turbo-pube-rocoto-chilli-seeds/", "supports": ["aliases", "market.suppliers"] },
+    { "title": "FAO EcoCrop — Capsicum pubescens", "url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=4183", "supports": ["identity.origin", "traits.coldTolerance"] }
+  ]
+}

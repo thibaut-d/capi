@@ -1,0 +1,131 @@
+{
+  "id": "aji-charapita",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+
+  "name": { "fr": "Aji Charapita", "en": "Aji Charapita" },
+  "subtitle": { "fr": "Le petit piment d'Amazonie péruvienne" },
+  "tagline": { "fr": "Une bille jaune, un parfum de pomme verte." },
+
+  "highlights": [{ "icon": "book", "text": { "fr": "Inscrit à l'Arche du goût Slow Food" }, "value": "Pérou" }],
+  "aliases": ["Charapita", "Ají Charapita", "Aji Charapita Yellow"],
+  "related": [],
+
+  "scores": {
+    "taste": { "score": 5, "label": { "fr": "Exceptionnel" }, "why": { "fr": "5 — Exceptionnel · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Ciencia Amazónica (Iquitos), Universidad Científica del Perú) · site spécialisé (Pepper Geek) · cultivateur (Hot-Pain.de (forum))" }, "grade": "A", "caveat": null, "estimated": false },
+    "heat": { "score": 2, "label": { "fr": "Piquant léger" }, "why": { "fr": "5 100 SHU mesurés sur fruit frais, 22 700 sur fruit sec (INIA 2016, accession Charapita amarillo de Pucallpa)" }, "grade": "B", "caveat": { "fr": "une seule accession péruvienne mesurée ; les vendeurs européens annoncent 30 000 à 100 000 SHU, jamais mesurés" }, "estimated": false },
+    "earliness": { "score": 3, "label": { "fr": "Mi-saison" }, "why": { "fr": "3 — Mi-saison · ≈ 90 j plantation → mûr (médiane de 1 chiffre)" }, "grade": "C", "caveat": { "fr": "une seule source indépendante (Slow Food Foundation (Ark of Taste)) ; base non dite" }, "estimated": false },
+    "ease": { "score": 2, "label": { "fr": "Délicat" }, "why": { "fr": "2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Pepper Geek) −1" }, "grade": "C", "caveat": { "fr": "un seul témoignage indépendant (Pepper Geek) ; ce qui peut mal tourner : tiny pod size and labor-intensive cultivation" }, "estimated": false },
+    "productivity": { "score": 5, "label": { "fr": "Très productif" }, "why": { "fr": "5 — Très productif · ≈ 127 fruits par plant (INIA / Universidad Peruana Cayetano Heredia), fruits small" }, "grade": "A", "caveat": { "fr": "plein champ (INIA) : un plant en pot fera moins" }, "estimated": false },
+    "smallContainer": { "score": 3, "label": { "fr": "Pot moyen ~" }, "why": { "fr": "3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (chinense, fruits small)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété" }, "estimated": false },
+    "pruning": { "score": 3, "label": { "fr": "Tolère la coupe ~" }, "why": { "fr": "3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits small)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété ; hauteur observée obtenue par le pot (50 cm), pas par la taille" }, "estimated": false }
+  },
+
+  "plant": {
+    "heightCm": { "range": [100, 120], "note": { "fr": "≈ 50 cm en seau de 5 L" } },
+    "habit": { "text": { "fr": "Buisson compact" }, "tag": "bushy" }
+  },
+
+  "fruit": {
+    "color": { "text": { "fr": "Vert → jaune-orangé, parfois rouge" }, "tags": ["yellow", "orange"], "sequence": ["green", "yellow"] },
+    "sizeCm": { "text": { "fr": "0,6 – 1,7 cm" }, "range": [0.6, 1.7] },
+    "shape": { "text": { "fr": "Petite bille ronde" }, "tags": ["round"] }
+  },
+
+  "taste": {
+    "aromas": { "text": { "fr": "Pomme verte • fruité • herbacé • agrume" }, "tags": ["apple", "fruity", "vegetal", "citrus", "floral"] },
+    "sensation": { "text": { "fr": "Juteux, très peu amer" } },
+    "uses": { "text": { "fr": "Frais, séché, en saumure, à l'huile, en sauce" }, "tags": ["fresh", "drying", "pickles", "oil", "sauce"] }
+  },
+
+  "traits": {
+    "maturationDays": { "range": [60, 120], "from": "transplant" },
+    "potMinL": { "value": 5 }
+  },
+
+  "strengths": [
+    { "icon": "taste", "text": { "fr": "Parfum de pomme verte et d'agrume" } },
+    { "icon": "basket", "text": { "fr": "Plus de cent fruits par plant" } },
+    { "icon": "book", "text": { "fr": "Piment de la cuisine amazonienne" } }
+  ],
+  "weaknesses": [
+    { "icon": "hourglass", "text": { "fr": "Récolte longue, fruit minuscule" } },
+    { "icon": "clock", "text": { "fr": "Lent à nouer" } },
+    { "icon": "flame", "text": { "fr": "Piquant annoncé très variable" } }
+  ],
+  "tips": [
+    { "icon": "thermometer", "text": { "fr": "Fais germer à 25-30 °C au sol" } },
+    { "icon": "pot", "text": { "fr": "Un seau de 5 L suffit pour récolter" } },
+    { "icon": "timer", "text": { "fr": "Patiente : il noue tard, puis en masse" } }
+  ],
+
+  "identity": {
+    "origin": { "fr": "Amazonie péruvienne (Loreto, Ucayali, Madre de Dios)" },
+    "originPoint": { "lat": -3.75, "lon": -73.25 },
+    "nameOrigin": { "fr": "« Charapita » : le surnom familier des habitants de Loreto" },
+    "selectedAt": { "place": { "fr": "Amazonie péruvienne" }, "refCity": "Iquitos", "zone": 11, "environment": "field" }
+  },
+  "closing": { "fr": "Petit fruit, grande cuisine d'Amazonie." },
+
+  "market": {
+    "stability": "landrace",
+    "proprietary": false,
+    "suppliers": [
+      { "id": "fatalii", "role": "producer", "url": "https://fataliiseeds.net/product/charapita/", "seen": "2026-09-22", "bestsellerRank": 1 },
+      { "id": "tummelsta", "role": "producer", "url": "https://tummelstachili.com/capsicum-chinense/aji-charapita/", "seen": "2026-09-22" },
+      { "id": "chillichump", "role": "producer", "url": "https://chillichumpseeds.com/s/aji-charapita/", "seen": "2026-09-22" },
+      { "id": "coqhot", "role": "producer", "url": "https://www.coqhot.com/shop/aji-charapita/", "seen": "2026-09-22" },
+      { "id": "chilibaron", "role": "producer", "url": "https://chilibaron.ch/produkt/aji-charapita-chilisamen-2/", "seen": "2026-09-22", "bestsellerRank": 2 },
+      { "id": "peperhof", "role": "producer", "url": "https://peperhof.be/product/zaden-aji-charapita/", "seen": "2026-09-22", "bestsellerRank": 16 },
+      { "id": "chililovers", "role": "producer", "url": "https://chililovers.nu/produkt/aji-charapita/", "seen": "2026-09-22" },
+      { "id": "svenskafron", "role": "producer", "url": "https://xn--svenskafrn-mcb.se/produkt/aji-charapita/", "seen": "2026-09-22" },
+      { "id": "reddragon", "role": "producer", "url": "https://www.reddragonseeds.co.uk/shop/aji-charapita-seeds/", "seen": "2026-09-22", "bestsellerRank": 8 },
+      { "id": "southdevon", "role": "producer", "url": "https://southdevonchillifarm.co.uk/products/aji-charapita-chilli-seeds", "seen": "2026-09-22" },
+      { "id": "passionpiment", "role": "producer", "url": "https://www.passionpiment.com/product-page/aji-charapita", "seen": "2026-09-22" },
+      { "id": "gorol", "role": "producer", "url": "https://www.gorolchilli.cz/eshop/aji-charapita", "seen": "2026-09-22" },
+      { "id": "inferno", "role": "producer", "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-charapita", "seen": "2026-09-22" },
+      { "id": "bjarnes", "role": "reseller", "url": "https://www.barney.dk/products/aji-charapita-c-chinense", "seen": "2026-09-22" },
+      { "id": "boutiquevegetale", "role": "reseller", "url": "https://www.boutique-vegetale.com/p/piment-aji-charapita-capsicum-chinense", "seen": "2026-09-22" },
+      { "id": "grainesdefolie", "role": "reseller", "url": "https://grainesdefolie.com/piments/3683-4681-piment-aji-charapita-bio.html", "seen": "2026-09-22" },
+      { "id": "baumaux", "role": "reseller", "url": "https://www.graines-baumaux.fr/169907-piment-aji-charapita-yellow-c-chinense.html", "seen": "2026-09-22" },
+      { "id": "alsagarden", "role": "reseller", "url": "https://www.alsagarden.com/boutique/piment-aji-charapita-variete-peruvienne-graines-rares/", "seen": "2026-09-22" }
+    ],
+    "tier": "common"
+  },
+
+  "forms": [
+    { "name": "Aji Charapita Red", "color": "red", "suppliers": ["tummelsta", "chilibaron", "svenskafron", "reddragon", "coqhot", "alsagarden"] },
+    { "name": "Aji Charapita Peach", "color": "peach", "suppliers": ["tummelsta", "svenskafron", "reddragon", "inferno"] },
+    { "name": "Aji Charapita Peach Long", "color": "peach", "suppliers": ["coqhot"] },
+    { "name": "Aji Charapita XL", "suppliers": ["coqhot"] },
+    { "name": "Aji Charapita Iquitos", "suppliers": ["tummelsta", "svenskafron", "reddragon"] }
+  ],
+
+  "chili": {
+    "species": "frutescens",
+    "scovilleShu": {
+      "range": [5100, 22700],
+      "basis": "measured",
+      "vendorRanges": [
+        { "supplierId": "tummelsta", "range": [30000, 100000] },
+        { "supplierId": "chillichump", "range": [30000, 100000] },
+        { "supplierId": "chililovers", "range": [50000, 100000] },
+        { "supplierId": "southdevon", "range": [30000, 100000] },
+        { "supplierId": "bjarnes", "range": [30000, 50000] },
+        { "supplierId": "fatalii", "range": [30000, 50000] }
+      ]
+    },
+    "bellPepper": false
+  },
+
+  "sources": [
+    { "title": "Charapita chili pepper — Ark of Taste (Slow Food Foundation)", "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/charapita-pepper/", "supports": ["identity", "highlights", "plant.heightCm", "traits.maturationDays", "taste.uses", "fruit.color"] },
+    { "title": "Variabilidad del fruto en el ecotipo ají « charapita » (Iglesias Cruz 2020, Ciencia Amazónica)", "url": "http://dx.doi.org/10.22386/ca.v8i2.295", "supports": ["chili.species", "identity", "fruit", "market.stability", "forms", "taste.uses", "scores.taste", "tips"] },
+    { "title": "Ajíes nativos peruanos — caracterización agro-morfológica, químico-nutricional y sensorial (Quispe Jacobo et al. 2016, INIA / UPCH)", "url": "https://repositorio.inia.gob.pe/handle/20.500.12955/1039", "supports": ["chili.species", "chili.scovilleShu", "scores.heat", "scores.taste", "scores.productivity", "plant", "fruit.sizeCm", "taste.aromas", "strengths"] },
+    { "title": "Aji Charapita Peppers (Pepper Geek)", "url": "https://peppergeek.com/aji-charapita-peppers/", "supports": ["identity.nameOrigin", "identity.origin", "taste.aromas", "taste.sensation", "scores.taste", "scores.ease", "weaknesses"] },
+    { "title": "Sortenbewertung : Tops und Flops der Saison 2020 (Hot-Pain.de, forum)", "url": "https://chiliforum.hot-pain.de/threads/sortenbewertung-eure-tops-und-flops-der-saison-2020.39157/", "supports": ["scores.taste"] },
+    { "title": "Erfahrungen mit der Aji Charapita (Hot-Pain.de, forum)", "url": "https://chiliforum.hot-pain.de/threads/erfahrungen-mit-der-aji-charapita.25606/", "supports": ["plant.heightCm", "traits.potMinL", "tips", "weaknesses"] },
+    { "title": "Aji Charapita (Tummelsta Chili)", "url": "https://tummelstachili.com/capsicum-chinense/aji-charapita/", "supports": ["chili.scovilleShu", "market.suppliers"] }
+  ]
+}

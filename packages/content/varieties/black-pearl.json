@@ -1,0 +1,147 @@
+{
+  "id": "black-pearl",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+
+  "name": { "fr": "Black Pearl", "en": "Black Pearl" },
+  "subtitle": { "fr": "Le piment ornemental au feuillage noir" },
+  "tagline": { "fr": "Des perles noires qui virent au rouge." },
+
+  "highlights": [
+    { "icon": "trophy", "text": { "fr": "Prix All-America Selections" }, "value": "2006" },
+    { "icon": "palette", "text": { "fr": "Feuillage noir brillant au soleil" } }
+  ],
+  "aliases": [],
+  "related": ["psychedelic-black-pearl", "royal-black"],
+
+  "scores": {
+    "taste": { "score": 2, "label": { "fr": "Correct" }, "why": { "fr": "2 — Correct · site spécialisé (PepperScale)" }, "grade": "C", "caveat": { "fr": "une seule source indépendante (PepperScale) ; pas de panel ni d'appellation ; avis négatif : Illinois Country Living (L. A. Jackson, 2014)" }, "estimated": false },
+    "heat": { "score": 2.5, "label": { "fr": "Piquant" }, "why": { "fr": "10 000 – 30 000 SHU annoncés (Wikipédia, PepperScale, Pepper Geek, Tummelsta)" }, "grade": "D", "caveat": { "fr": "jamais mesurés : l'obtenteur ne les a pas déterminés ; un vendeur annonce 50 000 – 80 000, chiffre isolé" }, "estimated": false },
+    "earliness": { "score": 2, "label": { "fr": "Tardif" }, "why": { "fr": "2 — Tardif · ≈ 100 j plantation → mûr (médiane de 1 chiffre)" }, "grade": "C", "caveat": { "fr": "une seule source indépendante (Pepper Geek) ; base non dite" }, "estimated": false },
+    "ease": { "score": 3, "label": { "fr": "Demande de l'attention ~" }, "why": { "fr": "3~ — Demande de l'attention · espèce annuum (4) · cycle long (précocité 2) −1" }, "grade": "E", "caveat": { "fr": "note d'espèce (~)" }, "estimated": false },
+    "productivity": { "score": 2, "label": { "fr": "Peu productif" }, "why": { "fr": "2 — Peu productif · ≈ 20 fruits par plant (mph, HatchChileFestival, Lauser, Chris12345, Dropselmops), fruits small" }, "grade": "B", "caveat": null, "estimated": false },
+    "smallContainer": { "score": 4, "label": { "fr": "Petit pot ~" }, "why": { "fr": "4~ — Petit pot · estimé d'après l'espèce et la taille du fruit (annuum, fruits small)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété" }, "estimated": false },
+    "pruning": { "score": 4, "label": { "fr": "Tient bas ~" }, "why": { "fr": "4~ — Tient bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits small)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété" }, "estimated": false }
+  },
+
+  "plant": {
+    "heightCm": { "range": [30, 90], "note": { "fr": "≈ 45 cm le plus souvent ; jusqu'à 90 cm en climat chaud" } },
+    "widthCm": { "range": [30, 45] },
+    "habit": { "text": { "fr": "Buisson compact et dressé" }, "tag": "compact" },
+    "decorative": { "score": 5, "label": { "fr": "Très décoratif" } }
+  },
+
+  "fruit": {
+    "color": { "text": { "fr": "Noir → rouge cerise" }, "tags": ["black", "red"], "sequence": ["black", "red"] },
+    "sizeCm": { "text": { "fr": "≈ 1,5 cm" }, "range": [1.5, 1.6] },
+    "shape": { "text": { "fr": "Petite perle ronde, en grappe dressée" }, "tags": ["round"] }
+  },
+
+  "taste": {
+    "aromas": { "text": { "fr": "Poivron rouge sucré • pointe d'agrume" }, "tags": ["sweet", "citrus"] },
+    "sensation": { "text": { "fr": "Brûlure lente" } },
+    "uses": { "text": { "fr": "Surtout décoratif ; se mange frais" }, "tags": ["ornamental", "fresh"] }
+  },
+
+  "traits": {
+    "maturationDays": { "range": [80, 100], "from": "transplant" },
+    "lightNeed": { "level": "high" },
+    "coldTolerance": { "level": "low" },
+    "frostTolerance": { "level": "none" },
+    "heatTolerance": { "level": "medium", "estimated": true, "basis": "derived", "why": { "fr": "deux faces : le feuillage tient la chaleur et l'humidité (USNA, MOBOT), mais la nouaison est la plus sensible à la chaleur de douze ornementales testées (Gajanayake 2011)" } },
+    "droughtTolerance": { "level": "medium" },
+    "waterloggingTolerance": { "level": "low" },
+    "potRecommendedL": { "range": [2, 4], "estimated": true, "basis": "vendor", "why": { "fr": "pots de 6 à 8 pouces (≈ 2 à 4 L) conseillés par l'obtenteur commercial (Pan American Seed) ; aucune mesure de rendement en pot" } },
+    "perennial": { "value": true }
+  },
+
+  "evidence": {
+    "windowProduction": {
+      "grade": "B",
+      "events": ["F", "N", "G"],
+      "winterEvidence": "none",
+      "observations": ["obs-black-pearl-chris"],
+      "caveat": { "fr": "Un cultivateur : 20 fruits et des fleurs sur une fenêtre, en fin de printemps ; rien en période sombre" }
+    }
+  },
+
+  "strengths": [
+    { "icon": "palette", "text": { "fr": "Feuillage noir, fruits dressés" } },
+    { "icon": "sun", "text": { "fr": "Supporte chaleur et humidité" } },
+    { "icon": "droplet", "text": { "fr": "Tient un manque d'eau modéré" } },
+    { "icon": "scissors", "text": { "fr": "Reste compact sans taille" } }
+  ],
+  "weaknesses": [
+    { "icon": "taste", "text": { "fr": "Goût quelconque" } },
+    { "icon": "thermometer", "text": { "fr": "Noue mal en canicule" } },
+    { "icon": "snowflake", "text": { "fr": "Pousse mal entre 5 et 15 °C" } },
+    { "icon": "droplet", "text": { "fr": "Craint le sol détrempé" } }
+  ],
+  "tips": [
+    { "icon": "sun", "text": { "fr": "Plein soleil pour un feuillage bien noir" } },
+    { "icon": "pot", "text": { "fr": "Sol drainé, jamais détrempé" } },
+    { "icon": "thermometer", "text": { "fr": "Rentre-la avant 4 °C : elle se garde" } }
+  ],
+
+  "identity": {
+    "origin": { "fr": "États-Unis (USDA-ARS, Maryland)" },
+    "originPoint": { "lat": 39.03, "lon": -76.93 },
+    "breeder": { "fr": "John Stommel (USDA-ARS) et Robert Griesbach (U.S. National Arboretum)" },
+    "breederYear": 2005,
+    "selectedAt": { "breederId": "usda-ars-beltsville", "place": { "fr": "Beltsville, Maryland" }, "refCity": "Baltimore", "zone": 2, "environment": "field" }
+  },
+  "lineage": { "family": "black-pearl", "role": "parent" },
+  "closing": { "fr": "Une plante à regarder plus qu'à manger." },
+
+  "market": {
+    "stability": "stable",
+    "proprietary": false,
+    "suppliers": [
+      { "id": "tummelsta", "role": "producer", "url": "https://tummelstachili.com/capsicum-annuum/black-pearl/", "seen": "2026-09-22" },
+      { "id": "coqhot", "role": "producer", "url": "https://www.coqhot.com/shop/black-pearl/", "seen": "2026-09-22" },
+      { "id": "chililovers", "role": "producer", "url": "https://chililovers.nu/produkt/black-pearl-2-2/", "seen": "2026-09-22" },
+      { "id": "svenskafron", "role": "producer", "url": "https://xn--svenskafrn-mcb.se/produkt/black-pearl/", "seen": "2026-09-22" },
+      { "id": "reddragon", "role": "producer", "url": "https://www.reddragonseeds.co.uk/shop/black-pearl-chilli-seeds/", "seen": "2026-09-22", "bestsellerRank": 26 },
+      { "id": "gorol", "role": "producer", "url": "https://www.gorolchilli.cz/eshop/black-pearl", "seen": "2026-09-22" },
+      { "id": "laboiteagraines", "role": "producer", "url": "https://www.laboiteagraines.com/boutique/legumes/piments/piment-de-black-pearl-bio/", "seen": "2026-09-22" },
+      { "id": "bjarnes", "role": "reseller", "url": "https://www.barney.dk/products/black-pearl-c-annuum", "seen": "2026-09-22" },
+      { "id": "boutiquevegetale", "role": "reseller", "url": "https://www.boutique-vegetale.com/p/piment-black-pearl-capsicum-annuum", "seen": "2026-09-22" },
+      { "id": "grainesdefolie", "role": "reseller", "url": "https://grainesdefolie.com/piments/3714-4829-piment-black-pearl-bio.html", "seen": "2026-09-22" }
+    ],
+    "tier": "common"
+  },
+
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [10000, 30000],
+      "basis": "vendor",
+      "vendorRanges": [
+        { "supplierId": "tummelsta", "range": [15000, 30000] },
+        { "supplierId": "chililovers", "range": [50000, 80000] }
+      ]
+    },
+    "bellPepper": false
+  },
+
+  "sources": [
+    { "title": "Plant Introduction — Capsicum annuum 'Black Pearl' (U.S. National Arboretum, 2006)", "url": "https://www.usna.usda.gov/assets/images/as_standard_image/Capsicum_annuum_Black_Pearl.pdf", "supports": ["identity", "lineage", "plant", "fruit", "traits.heatTolerance", "traits.waterloggingTolerance", "traits.lightNeed", "strengths", "tips", "weaknesses"] },
+    { "title": "Capsicum annuum L. 'Black Pearl' (Stommel & Griesbach 2005, HortScience)", "url": "https://doi.org/10.21273/HORTSCI.40.5.1571", "supports": ["identity", "lineage", "market.stability", "plant", "fruit", "traits.maturationDays", "traits.lightNeed", "traits.coldTolerance", "traits.frostTolerance", "traits.waterloggingTolerance", "weaknesses", "tips"] },
+    { "title": "Ornamental Pepper Black Pearl (All-America Selections)", "url": "https://all-americaselections.org/product/ornamental-pepper-black-pearl/", "supports": ["highlights", "plant.decorative"] },
+    { "title": "Ornamental Pepper Black Pearl (Pan American Seed)", "url": "https://www.panamseed.com/Products/045600001015448/ornamental-pepper-black-pearl/", "supports": ["plant.heightCm", "plant.widthCm", "highlights", "traits.lightNeed", "traits.potRecommendedL"] },
+    { "title": "Capsicum annuum 'Black Pearl' (Missouri Botanical Garden Plant Finder)", "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=260123", "supports": ["plant.heightCm", "plant.decorative", "traits.heatTolerance"] },
+    { "title": "Impact of Drought and Temperature on Six Bedding Plant Species (Niu, Rodriguez & Wang 2006, HortScience)", "url": "https://doi.org/10.21273/HORTSCI.41.6.1408", "supports": ["traits.droughtTolerance", "strengths"] },
+    { "title": "Screening Ornamental Pepper Cultivars for Temperature Tolerance (Gajanayake et al. 2011, HortScience)", "url": "https://doi.org/10.21273/HORTSCI.46.6.878", "supports": ["traits.heatTolerance", "traits.coldTolerance", "weaknesses"] },
+    { "title": "Black Pearl Pepper (Central Texas Gardener)", "url": "https://www.centraltexasgardener.org/resource/black-pearl-pepper/", "supports": ["traits.perennial", "traits.frostTolerance", "tips"] },
+    { "title": "Black Pearl Pepper: a great ornamental variety (Pepper Geek)", "url": "https://peppergeek.com/black-pearl-pepper/", "supports": ["scores.earliness", "traits.maturationDays", "chili.scovilleShu", "scores.heat"] },
+    { "title": "Black Pearl pepper (Wikipédia, anglais)", "url": "https://en.wikipedia.org/wiki/Black_Pearl_pepper", "supports": ["chili.scovilleShu", "scores.heat", "taste.sensation", "plant.heightCm"] },
+    { "title": "Black Pearl Pepper (PepperScale)", "url": "https://www.pepperscale.com/black-pearl-pepper/", "supports": ["scores.taste", "taste.aromas", "chili.scovilleShu"] },
+    { "title": "Hot peppers: edible and ornamental! (Illinois Country Living, 2014)", "url": "https://icl.coop/hot-peppers-edible-ornamental/", "supports": ["scores.taste", "weaknesses"] },
+    { "title": "Black Pearl (Hot-Pain.de, forum, fil 20891)", "url": "https://chiliforum.hot-pain.de/threads/black-pearl.20891/", "supports": ["weaknesses", "plant.heightCm"] },
+    { "title": "blackpearl schon erntereif? (Hot-Pain.de, forum, fil 9426)", "url": "https://chiliforum.hot-pain.de/threads/blackpearl-schon-erntereif.9426/", "supports": ["traits.perennial"] },
+    { "title": "Chilisorten für die Fensterbank (Chili-pepper.de, forum, fil 1639)", "url": "https://chili-pepper.de/threads/chilisorten-fuer-die-fensterbank-indoor.1639/", "supports": ["evidence.windowProduction", "scores.productivity"] },
+    { "title": "Aromatische Chili für das Zimmer (Chili-pepper.de, forum, fil 1066)", "url": "https://chili-pepper.de/threads/aromatische-chili-fuer-das-zimmer.1066/", "supports": ["evidence.windowProduction", "weaknesses"] },
+    { "title": "Black Pearl (Tummelsta Chili)", "url": "https://tummelstachili.com/capsicum-annuum/black-pearl/", "supports": ["chili.scovilleShu", "market.suppliers"] }
+  ]
+}

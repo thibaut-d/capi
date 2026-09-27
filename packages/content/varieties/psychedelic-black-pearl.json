@@ -1,0 +1,96 @@
+{
+  "id": "psychedelic-black-pearl",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+
+  "name": { "fr": "Psychedelic Black Pearl", "en": "Psychedelic Black Pearl" },
+  "subtitle": { "fr": "Black Pearl au feuillage panaché" },
+  "tagline": { "fr": "Chaque plant a ses propres couleurs." },
+
+  "highlights": [{ "icon": "palette", "text": { "fr": "Feuilles blanches, vertes et violettes" } }],
+  "aliases": [],
+  "related": ["black-pearl", "royal-black"],
+
+  "scores": {
+    "heat": { "score": 3, "label": { "fr": "Fort" }, "why": { "fr": "30 000 – 50 000 SHU annoncés (Tummelsta)" }, "grade": "D", "caveat": { "fr": "chiffre d'un seul vendeur, jamais mesuré" }, "estimated": false },
+    "ease": { "score": 4, "label": { "fr": "Facile ~" }, "why": { "fr": "4~ — Facile · espèce annuum (4)" }, "grade": "E", "caveat": { "fr": "note d'espèce (~)" }, "estimated": false },
+    "smallContainer": { "score": 4, "label": { "fr": "Petit pot ~" }, "why": { "fr": "4~ — Petit pot · estimé d'après l'espèce et la taille du fruit (annuum, fruits small)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété" }, "estimated": false },
+    "pruning": { "score": 4, "label": { "fr": "Tient bas ~" }, "why": { "fr": "4~ — Tient bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits small)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété" }, "estimated": false }
+  },
+
+  "plant": {
+    "heightCm": { "range": [40, 60], "estimated": true, "basis": "vendor", "why": { "fr": "annoncé par Tummelsta (« 40-60 cm tall ») ; aucune mesure indépendante" } },
+    "habit": { "text": { "fr": "Buisson compact" }, "tag": "compact" },
+    "decorative": { "score": 4, "label": { "fr": "Feuillage panaché" } }
+  },
+
+  "fruit": {
+    "color": { "text": { "fr": "Violet-noir → orange → rouge" }, "tags": ["black", "red"], "sequence": ["black", "orange", "red"] },
+    "sizeCm": { "text": { "fr": "1 – 2 cm" }, "range": [1, 2], "estimated": true, "basis": "vendor", "why": { "fr": "annoncé par Tummelsta (« 1-2 cm in diameter »)" } },
+    "shape": { "text": { "fr": "Petite perle ronde" }, "tags": ["round"] }
+  },
+
+  "taste": {
+    "aromas": { "text": { "fr": "Agrume" }, "tags": ["citrus"] },
+    "sensation": { "text": { "fr": "Chaleur franche, sans arrière-brûlure" } },
+    "uses": { "text": { "fr": "Surtout décoratif" }, "tags": ["ornamental"] }
+  },
+
+  "traits": {
+    "maturationDays": { "range": [90, 120], "from": "transplant", "estimated": true, "basis": "vendor", "why": { "fr": "« 90-120 days to maturity » annoncés par Tummelsta, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage" } },
+    "coldTolerance": { "level": "low", "estimated": true, "basis": "lineage", "why": { "fr": "estimé d'après Black Pearl, dont elle est une mutation : pousse mal entre 5 et 15 °C (Stommel & Griesbach 2005)" } },
+    "frostTolerance": { "level": "none", "estimated": true, "basis": "lineage", "why": { "fr": "estimé d'après Black Pearl, gélive (Stommel & Griesbach 2005)" } },
+    "perennial": { "value": true, "estimated": true, "basis": "lineage", "why": { "fr": "estimé d'après Black Pearl, hivernée à la fenêtre par des cultivateurs ; non observé sur cette forme" } }
+  },
+
+  "strengths": [
+    { "icon": "palette", "text": { "fr": "Feuillage unique, jamais deux fois pareil" } },
+    { "icon": "leaf", "text": { "fr": "Facile malgré son allure" } },
+    { "icon": "pepper", "text": { "fr": "Fruits qui changent trois fois de couleur" } }
+  ],
+  "weaknesses": [
+    { "icon": "sun", "text": { "fr": "Feuilles blanches qui brûlent au soleil de midi" } },
+    { "icon": "magnifier", "text": { "fr": "Aucune source indépendante" } },
+    { "icon": "dna", "text": { "fr": "Tenue de la panachure au semis non documentée" } }
+  ],
+  "tips": [
+    { "icon": "sun", "text": { "fr": "Protège-la du soleil de midi" } },
+    { "icon": "thermometer", "text": { "fr": "Fais germer à 27-30 °C" } },
+    { "icon": "timer", "text": { "fr": "Sème huit à dix semaines avant la plantation" } }
+  ],
+
+  "identity": {
+    "origin": { "fr": "Italie, mutation panachée de Black Pearl" },
+    "breeder": { "fr": "Semi Strani (Weird Seeds), Italie" }
+  },
+  "lineage": { "family": "black-pearl", "role": "variant", "differs": { "fr": "Feuillage panaché blanc, vert et violet" } },
+  "closing": { "fr": "Black Pearl en habit de fête. Tu la cultives ? Dis-nous ce que tu as vu." },
+
+  "market": {
+    "stability": "unknown",
+    "proprietary": true,
+    "breeder": { "name": "Semi Strani (Weird Seeds)" },
+    "suppliers": [
+      { "id": "tummelsta", "role": "producer", "url": "https://tummelstachili.com/capsicum-annuum/psychedelic-black-pearl/", "seen": "2026-09-27" },
+      { "id": "svenskafron", "role": "producer", "url": "https://xn--svenskafrn-mcb.se/produkt/psychedelic-black-pearl/", "seen": "2026-09-22" }
+    ],
+    "tier": "specialty"
+  },
+
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [30000, 50000],
+      "basis": "vendor",
+      "vendorRanges": [{ "supplierId": "tummelsta", "range": [30000, 50000] }]
+    },
+    "bellPepper": false
+  },
+
+  "sources": [
+    { "title": "Psychedelic Black Pearl (Tummelsta Chili)", "url": "https://tummelstachili.com/capsicum-annuum/psychedelic-black-pearl/", "supports": ["identity", "lineage", "highlights", "plant", "fruit", "taste", "traits.maturationDays", "chili.scovilleShu", "scores.heat", "strengths", "weaknesses", "tips", "market"] },
+    { "title": "Psychedelic Black Pearl (Svenska Frön)", "url": "https://xn--svenskafrn-mcb.se/produkt/psychedelic-black-pearl/", "supports": ["market.suppliers"] },
+    { "title": "Capsicum annuum L. 'Black Pearl' (Stommel & Griesbach 2005, HortScience)", "url": "https://doi.org/10.21273/HORTSCI.40.5.1571", "supports": ["traits.coldTolerance", "traits.frostTolerance"] }
+  ]
+}

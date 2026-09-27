@@ -1,0 +1,85 @@
+{
+  "id": "barkers-hot",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+
+  "name": { "fr": "Barker's Hot", "en": "Barker's Hot" },
+  "subtitle": { "fr": "Un long piment du Nouveau-Mexique, qui pique" },
+
+  "highlights": [{ "icon": "flame", "text": { "fr": "Le plus fort des piments type Anaheim" } }],
+  "aliases": ["Barkers Hot", "NuMex Barker's Hot"],
+  "related": ["anaheim", "numex-big-jim"],
+
+  "scores": {
+    "heat": { "score": 2.5, "label": { "fr": "Piquant" }, "why": { "fr": "15 000 – 30 000 SHU annoncés (South Devon Chilli Farm, Chili Pepper Madness)" }, "grade": "D", "caveat": { "fr": "jamais mesurés ; plus fort quand le fruit reste longtemps sur le plant" }, "estimated": false }
+  },
+
+  "plant": {
+    "heightCm": { "range": [60, 60], "note": { "fr": "à tuteurer" }, "estimated": true, "basis": "vendor", "why": { "fr": "« ~60 cm » annoncé par South Devon Chilli Farm ; aucune mesure indépendante" } },
+    "habit": { "text": { "fr": "Dressé, à tuteurer" }, "tag": "upright" }
+  },
+
+  "fruit": {
+    "color": { "text": { "fr": "Vert → rouge" }, "tags": ["red"], "sequence": ["green", "red"] },
+    "sizeCm": { "text": { "fr": "12 – 18 cm" }, "range": [12, 18] },
+    "shape": { "text": { "fr": "Long, type Anaheim, peau fine" }, "tags": ["elongated"] }
+  },
+
+  "taste": {
+    "aromas": { "text": { "fr": "Arômes non décrits par les sources" }, "tags": [] },
+    "sensation": { "text": { "fr": "Plus fort à mesure qu'il reste sur le plant" } },
+    "uses": { "text": { "fr": "Rôti, farci, frit, en salsa" }, "tags": ["cooked", "sauce"] }
+  },
+
+  "traits": {
+    "potMinL": { "value": 2, "estimated": true, "basis": "vendor", "why": { "fr": "« pot ≥ 2 L » annoncé par South Devon Chilli Farm ; aucune observation de culture en pot" } }
+  },
+
+  "strengths": [
+    { "icon": "flame", "text": { "fr": "Plus fort qu'un Anaheim ou un Big Jim" } },
+    { "icon": "chef", "text": { "fr": "Fruits longs à rôtir ou farcir" } },
+    { "icon": "pot", "text": { "fr": "Tient en petit pot" } }
+  ],
+  "weaknesses": [
+    { "icon": "ruler", "text": { "fr": "Tige à tuteurer" } },
+    { "icon": "basket", "text": { "fr": "Un seul semencier" } },
+    { "icon": "magnifier", "text": { "fr": "Aucune source indépendante sur sa culture" } }
+  ],
+  "tips": [
+    { "icon": "ruler", "text": { "fr": "Tuteure le plant chargé de fruits" } },
+    { "icon": "flame", "text": { "fr": "Laisse-le mûrir sur le plant pour plus de piquant" } },
+    { "icon": "chef", "text": { "fr": "Rôtis-le, puis pèle la peau fine" } }
+  ],
+
+  "identity": {
+    "origin": { "fr": "Nouveau-Mexique, États-Unis (sélection de piments locaux)" },
+    "nameOrigin": { "fr": "« NuMex » chez certains vendeurs, mais absent de la liste des obtentions de l'université du Nouveau-Mexique" }
+  },
+  "closing": { "fr": "Fiche courte : un seul semencier, aucune source indépendante sur sa culture. Tu le cultives ? Dis-nous ce que tu as vu." },
+
+  "market": {
+    "stability": "unknown",
+    "proprietary": false,
+    "suppliers": [
+      { "id": "southdevon", "role": "producer", "url": "https://southdevonchillifarm.co.uk/products/barkers-hot-chilli-seeds", "seen": "2026-09-22" }
+    ],
+    "tier": "specialty"
+  },
+
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [15000, 30000],
+      "basis": "vendor",
+      "vendorRanges": [{ "supplierId": "southdevon", "range": [15000, 30000] }]
+    },
+    "bellPepper": false
+  },
+
+  "sources": [
+    { "title": "Barker's Hot Chili Peppers (Chili Pepper Madness)", "url": "https://www.chilipeppermadness.com/chili-pepper-types/medium-hot-chili-peppers/barkers-hot-chili-peppers/", "supports": ["identity", "highlights", "fruit", "taste.uses", "chili.scovilleShu", "scores.heat", "strengths", "tips"] },
+    { "title": "The Chile Cultivars of New Mexico State University, 1913–2022 (NMSU, Circular 706)", "url": "https://pubs.nmsu.edu/_circulars/CR706/index.html", "supports": ["identity.nameOrigin", "aliases"] },
+    { "title": "Barker's Hot Chilli Seeds (South Devon Chilli Farm)", "url": "https://southdevonchillifarm.co.uk/products/barkers-hot-chilli-seeds", "supports": ["chili.species", "chili.scovilleShu", "plant", "fruit", "taste.sensation", "traits.potMinL", "strengths", "weaknesses", "tips", "related", "market.suppliers"] }
+  ]
+}
