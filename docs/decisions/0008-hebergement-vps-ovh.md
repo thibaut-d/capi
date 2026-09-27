@@ -58,6 +58,14 @@ est statique (Astro + PWA) : aucun service à faire tourner pour le servir. Doma
 
 **À faire.**
 - ~~Relevé du serveur~~ fait (ci-dessus).
+- ~~Étape 1 (dépôt hyphagraph)~~ **faite le 2026-09-27** avec le feu vert du propriétaire : commit
+  « Serve extra sites from /srv/caddy-sites alongside hyphagraph » sur la branche déployée
+  `codex/expand-extraction-observational-types` (poussée avec ses deux commits en attente, session
+  hyphagraph abandonnée), dossiers `/srv/caddy-sites` et `/srv/brindilo` créés, configuration validée
+  par `caddy validate`, conteneur Caddy recréé (`docker compose -p hyphagraph-dev -f
+  docker-compose.remote-dev.yml up -d --no-deps caddy`) ; algiagraph.com répond 200 avant et après.
+  **À ne pas perdre** : cette branche n'est pas `main` — le changement doit rejoindre `main` de
+  hyphagraph (fusion ou PR) avant tout déploiement depuis une autre branche.
 - *Pour Sonnet*, une fois le relevé fait : job de déploiement rsync dans la CI, configuration de
   l'hôte virtuel et des en-têtes (fichier dans `deploy/`), procédure de retour arrière dans
   `README.md`, retrait de `wrangler.toml`, spec socle § 8 et SPEC.md alignés.
