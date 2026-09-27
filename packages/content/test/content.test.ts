@@ -64,6 +64,29 @@ describe('contenu', () => {
     expect(info).toMatchObject({ kind: 'infoOnly', scores: {} });
     expect(info.heightCm).toBeUndefined();
   });
+  it('index léger : champs de filtre et de recherche (catalogue § 8)', () => {
+    const idx = buildVarietyIndex(loadContent().varieties);
+    const reaperRaw = JSON.parse(readFileSync(new URL('../varieties/carolina-reaper.json', import.meta.url), 'utf8')) as Record<string, unknown>;
+    const reaper = idx.find((v) => v.id === 'carolina-reaper')!;
+    // Autres noms et formes : recherche (§ 3). Non vide puisque la fiche en porte.
+    expect(reaper.aliases).toEqual((reaperRaw.aliases as string[]));
+    expect(reaper.aliases!.length).toBeGreaterThan(0);
+    expect(reaper.forms).toEqual(((reaperRaw.forms as { name: string }[]) ?? []).map((f) => f.name));
+    // Couleurs et arômes : filtres (§ 4).
+    expect(reaper.colors).toEqual((reaperRaw.fruit as { color: { tags: string[] } }).color.tags);
+    expect(reaper.aromas).toEqual((reaperRaw.taste as { aromas: { tags: string[] } }).aromas.tags);
+    // Tolérances : filtres « froid », « chaleur », « saison courte ».
+    expect(reaper.tolerances).toMatchObject({ cold: 'low', heat: 'medium', shortSeason: 'low' });
+    // Grade et estimée, par note, pour l'honnêteté des classements (§ 5).
+    expect(reaper.scoreMeta!.taste).toEqual({ grade: 'C', estimated: false });
+    // Pas de famille sur cette fiche : le champ est absent, pas `undefined` sérialisé.
+    expect(reaper.family).toBeUndefined();
+    expect(JSON.stringify(reaper)).not.toContain('"family"');
+    // Une fiche « information seulement » n'a ni couleurs, ni arômes, ni tolérances : rien à filtrer.
+    const info = idx.find((v) => v.id === 'pepper-x')!;
+    expect(info.colors).toBeUndefined();
+    expect(info.tolerances).toBeUndefined();
+  });
 });
 
 // docs/content/variety-card-structure.md § 4.1 : ce que le schéma refuse tout seul, sans référentiel.

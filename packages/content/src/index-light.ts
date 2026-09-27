@@ -12,15 +12,42 @@ import type { LocalizedText } from '../schemas/common';
  * localisé (un seul fichier pour toutes les langues) et **toutes** les notes, et il enlève ce qui
  * ne sert qu'à l'affichage (photo, arômes, port, particularités, obtenteur, F1).
  */
+/** Tolérance à un axe (froid, chaleur, saison courte) : le même niveau que `traits.*.level`. */
+type Level = 'low' | 'medium' | 'high';
+
 export type VarietyIndexEntry = {
   id: string; crop: string; kind: string; name: LocalizedText; access: string;
   species?: string; heightCm?: [number, number]; maturationDays?: [number, number];
   scores: Record<string, number>; tier?: string; level?: number;
+  // Ce qui suit sert le catalogue (recherche et filtres, spec § 8) — omis quand vide pour tenir le
+  // budget de 150 Ko gzip pour 1 500 variétés.
+  /** Autres noms du commerce (recherche § 3). */
+  aliases?: string[];
+  /** Noms des formes mineures (recherche § 3). */
+  forms?: string[];
+  /** `fruit.color.tags` (filtre couleur § 4). */
+  colors?: string[];
+  /** `taste.aromas.tags` (filtre arômes § 4). */
+  aromas?: string[];
+  /** Niveaux de tolérance (filtres « froid », « chaleur », « saison courte » § 4). */
+  tolerances?: { cold?: Level; heat?: Level; shortSeason?: Level };
+  /** `lineage.family`, quand la fiche appartient à une lignée partagée (§ 7). */
+  family?: string;
+  /** Grade et « estimée » de chaque note, par axe (honnêteté des classements § 5). */
+  scoreMeta?: Record<string, { grade?: string; estimated?: boolean }>;
 };
 
 export function buildVarietyIndex(varieties: Variety[]): VarietyIndexEntry[] {
   return varieties.map((v) => {
     const card = toVarietyCard(v);
+    const tolerances: VarietyIndexEntry['tolerances'] = {
+      ...(v.traits?.coldTolerance?.level ? { cold: v.traits.coldTolerance.level } : {}),
+      ...(v.traits?.heatTolerance?.level ? { heat: v.traits.heatTolerance.level } : {}),
+      ...(v.traits?.shortSeason?.level ? { shortSeason: v.traits.shortSeason.level } : {}),
+    };
+    const scoreMeta = Object.fromEntries(
+      Object.entries(v.scores ?? {}).flatMap(([k, s]) => (s ? [[k, { ...(s.grade ? { grade: s.grade } : {}), estimated: s.estimated ?? false }]] : [])),
+    );
     return {
       id: card.id, crop: v.crop, kind: card.kind, name: v.name, access: v.access,
       ...(card.species ? { species: card.species } : {}),
@@ -29,6 +56,13 @@ export function buildVarietyIndex(varieties: Variety[]): VarietyIndexEntry[] {
       scores: Object.fromEntries(Object.entries(v.scores ?? {}).flatMap(([k, s]) => (s ? [[k, s.score]] : []))),
       ...(card.tier ? { tier: card.tier } : {}),
       ...(v.level !== undefined ? { level: v.level } : {}),
+      ...(v.aliases.length > 0 ? { aliases: v.aliases } : {}),
+      ...(v.forms.length > 0 ? { forms: v.forms.map((f) => f.name) } : {}),
+      ...(v.fruit?.color.tags.length ? { colors: v.fruit.color.tags } : {}),
+      ...(v.taste?.aromas.tags.length ? { aromas: v.taste.aromas.tags } : {}),
+      ...(Object.keys(tolerances).length > 0 ? { tolerances } : {}),
+      ...(v.lineage?.family ? { family: v.lineage.family } : {}),
+      ...(Object.keys(scoreMeta).length > 0 ? { scoreMeta } : {}),
     };
   });
 }
