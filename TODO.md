@@ -122,7 +122,9 @@ et répétable, puis confier la série à un modèle moins cher.
   décrite dans l'ADR § « Mise en œuvre retenue » : `import` dans le Caddyfile de hyphagraph,
   `deploy/brindilo.caddy`, utilisateur `brindilo-deploy`, rsync + lien `current` (Sonnet ; toute
   modification du serveur ou du dépôt hyphagraph avec le feu vert du propriétaire).
-- [ ] Compte Copernicus CDS (ERA5 pour les 441 villes sans station).
+- [ ] Compte Copernicus CDS (ERA5 pour les 441 villes sans station) — **reporté par le propriétaire le
+  2026-09-27** : ne bloque rien ; le moteur juge ces villes avec les dates de gel estimées ou dit
+  « on ne sait pas ». À reproposer quand la couverture hors Europe deviendra une priorité.
 
 ### Exécution — un modèle moins cher suffit
 
