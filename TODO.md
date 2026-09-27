@@ -64,8 +64,9 @@ et répétable, puis confier la série à un modèle moins cher.
 
 ### P4 — Spec « parcours utilisateur » (features 3, 5 et 8)
 
-1. [ ] Mes graines (❤️ / 📦), emplacements (libre → planté) et suivi des plants (phases, photos,
+1. [x] *(2026-09-27 : design validé, spec [2026-09-27-grower-journey-design.md](docs/superpowers/specs/2026-09-27-grower-journey-design.md) — deux portes pour un plant, semis groupé puis plants individuels, un seul cœur, accueil « Mes plantes », rien n'est jamais demandé, un jardin par appareil)* Mes graines (❤️ / 📦), emplacements (libre → planté) et suivi des plants (phases, photos,
    timeline), conçus ensemble comme un seul parcours, de Découvrir à Suivre (vision § 1).
+2. [ ] Plan d'exécution en petites tâches, pour Sonnet.
 
 ### Réponses attendues du propriétaire (courtes, hors Opus)
 
