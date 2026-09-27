@@ -383,9 +383,55 @@ ul { margin: 0; padding: 0; list-style: none; }
 .link-list a { font-size: var(--font-size-lg); font-weight: 700; text-decoration: none; display: grid; grid-template-columns: 2rem 1fr; align-items: center; gap: var(--space-sm); color: var(--color-ink); }
 
 /* Guide : étapes d'un parcours, grisées si planifiées */
-.step-list { display: grid; gap: var(--space-md); }
-.step-list__item[aria-disabled='true'] { opacity: 0.55; }
-.step-list__summary { margin-top: var(--space-xs); }
+/* Étapes d'un parcours en cartes (spec « guide en écrans », § 3.2). */
+.step-list { display: grid; gap: var(--space-md); list-style: none; padding: 0; margin: 0; }
+.step-card { position: relative; display: grid; grid-template-columns: auto 1fr; gap: var(--space-md); align-items: start; background: var(--color-surface); border-radius: var(--radius-md); box-shadow: var(--shadow-card); padding: var(--space-md); }
+.step-card[aria-disabled='true'] { opacity: 0.6; box-shadow: none; }
+.step-card__num { position: absolute; top: calc(var(--space-sm) * -1); left: calc(var(--space-sm) * -1); display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 999px; background: var(--color-brush-red); color: var(--color-surface); font-weight: 700; font-size: var(--font-size-sm); }
+.step-card__thumb { display: grid; place-items: center; width: 4.5rem; height: 4.5rem; border-radius: var(--radius-sm); background: color-mix(in srgb, var(--color-accent-sun) 18%, var(--color-surface)); overflow: hidden; font-size: 2.25rem; }
+.step-card__thumb img { width: 100%; height: 100%; object-fit: cover; }
+.step-card__body { display: grid; gap: var(--space-xs); }
+.step-card__title { font-family: var(--font-body); font-weight: 700; font-size: var(--font-size-md); line-height: 1.3; color: var(--color-ink); }
+a.step-card__title::after { content: ''; position: absolute; inset: 0; border-radius: var(--radius-md); }
+a.step-card__title:focus-visible { outline: none; }
+a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-sun); outline-offset: 2px; }
+.step-card__summary { font-size: var(--font-size-sm); line-height: 1.5; }
+.step-card__meta { display: flex; flex-wrap: wrap; gap: var(--space-sm); align-items: center; font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+.step-card__read { display: none; color: var(--color-leaf-green); font-weight: 700; }
+.step-card.is-read .step-card__read { display: inline; }
+.step-card.is-read .step-card__num { background: var(--color-leaf-green); }
+.path-cta { margin-bottom: var(--space-lg); }
+
+/* Une page de parcours en écrans (spec § 3.1, § 3.3) : police de lecture, 19-20 px, lignes courtes,
+   une idée par écran. Aucune phrase en capitales. */
+.page-header__lead { font-family: var(--font-body); font-size: 1.1875rem; line-height: 1.5; max-width: 45ch; margin: 0; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.path-progress { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm) var(--space-md); margin-bottom: var(--space-md); }
+.path-progress__label { margin: 0; font-weight: 700; font-size: var(--font-size-sm); }
+.path-progress__dots { display: flex; gap: 6px; list-style: none; padding: 0; margin: 0; }
+.path-progress__dot { width: 12px; height: 12px; border-radius: 999px; border: 2px solid var(--color-ink-muted); }
+.path-progress__dot.is-read { background: var(--color-leaf-green); border-color: var(--color-leaf-green); }
+.path-progress__dot.is-current { background: var(--color-brush-red); border-color: var(--color-brush-red); }
+.screens { display: grid; gap: var(--space-xl); }
+.screen { display: grid; gap: var(--space-md); align-content: start; padding-bottom: var(--space-xl); border-bottom: 1px solid var(--color-rule); scroll-margin-top: var(--space-md); }
+.screen:last-child { border-bottom: 0; }
+.screen__media { margin: 0; display: grid; gap: var(--space-xs); }
+.screen__media img { width: 100%; height: auto; border-radius: var(--radius-md); background: var(--color-surface); }
+.screen__credit { font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+.screen__figure { display: grid; justify-items: center; gap: var(--space-xs); padding: var(--space-lg) var(--space-md); border-radius: var(--radius-lg); background: color-mix(in srgb, var(--color-accent-sun) 16%, var(--color-surface)); text-align: center; }
+.screen__figure--icon { padding: var(--space-md); }
+.screen__figure-icon { font-size: 3rem; line-height: 1; }
+.screen__value { margin: 0; font-family: var(--font-display, var(--font-body)); font-size: clamp(3.5rem, 18vw, 5rem); line-height: 1; color: var(--color-ink); }
+.screen__unit { font-size: 0.45em; margin-left: 0.15em; }
+.screen__figure-label { margin: 0; font-size: var(--font-size-sm); font-weight: 700; }
+.screen__title { margin: 0; font-family: var(--font-body); font-weight: 700; font-size: 1.625rem; line-height: 1.25; text-wrap: balance; }
+.screen__text { margin: 0; font-size: 1.1875rem; line-height: 1.5; max-width: 45ch; }
+.screen__block { display: grid; gap: var(--space-sm); }
+.screen .details { margin: 0; }
+.path-end { display: grid; gap: var(--space-md); justify-items: start; margin-top: var(--space-xl); padding: var(--space-lg); border-radius: var(--radius-lg); background: color-mix(in srgb, var(--color-leaf-green) 10%, var(--color-surface)); }
+.path-end__done { margin: 0; font-weight: 700; font-size: var(--font-size-md); }
+.path-end__next { font-size: var(--font-size-md); }
+.path-end__soon { margin: 0; font-size: var(--font-size-sm); color: var(--color-ink-muted); }
 
 /* Corps d'une page de guide : étapes numérotées (`stepFlow`) et encadré (`callout`) — deux rendus
    qu'on ne doit pas confondre avec une liste de points ou un paragraphe. */

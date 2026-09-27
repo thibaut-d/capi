@@ -1,19 +1,33 @@
 ---
-// Liste ordonnée des pages d'un parcours : titre + microphrase, lien seulement si publiée,
-// badge « bientôt » sinon. Props only — pas d'accès au contenu ni à ui.ts.
-type Step = { id: string; title: string; summary: string; planned: boolean; href: string };
-type Props = { steps: Step[]; soonLabel: string };
-const { steps, soonLabel } = Astro.props;
+// Les étapes d'un parcours, en cartes (spec « guide en écrans », § 3.2) : numéro, vignette (image du
+// premier écran ou picto), titre, phrase « tu sauras… », durée de lecture ; lien seulement si la page
+// est publiée, badge « Bientôt » sinon — jamais de texte interne. `data-step-id` laisse l'îlot
+// d'avancement cocher les étapes lues. Props only — pas d'accès au contenu ni à ui.ts.
+type Step = {
+  id: string; title: string; summary: string; planned: boolean; href: string;
+  minutes?: string; thumb?: { src: string; alt: string }; icon?: string;
+};
+type Props = { steps: Step[]; soonLabel: string; readLabel: string };
+const { steps, soonLabel, readLabel } = Astro.props;
 ---
 
 <ol class="step-list">
-  {steps.map((step) => (
-    <li class="step-list__item" aria-disabled={step.planned ? 'true' : undefined}>
-      {step.planned
-        ? <span class="text-title">{step.title}</span>
-        : <a class="text-title" href={step.href}>{step.title}</a>}
-      <p class="text-body step-list__summary">{step.summary}</p>
-      {step.planned && <span class="badge">{soonLabel}</span>}
+  {steps.map((step, i) => (
+    <li class="step-card" data-step-id={step.id} data-published={step.planned ? undefined : ''} aria-disabled={step.planned ? 'true' : undefined}>
+      <span class="step-card__num" aria-hidden="true">{i + 1}</span>
+      <span class="step-card__thumb" aria-hidden="true">
+        {step.thumb ? <img src={step.thumb.src} alt="" loading="lazy" /> : <span class="icon" data-icon={step.icon ?? 'pepper'}></span>}
+      </span>
+      <span class="step-card__body">
+        {step.planned
+          ? <span class="step-card__title">{step.title}</span>
+          : <a class="step-card__title" href={step.href}>{step.title}</a>}
+        <span class="step-card__summary">{step.summary}</span>
+        <span class="step-card__meta">
+          {step.planned ? <span class="badge">{soonLabel}</span> : step.minutes}
+          <span class="step-card__read"><span aria-hidden="true">✓ </span>{readLabel}</span>
+        </span>
+      </span>
     </li>
   ))}
 </ol>

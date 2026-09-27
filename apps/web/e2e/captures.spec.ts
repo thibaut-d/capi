@@ -33,7 +33,7 @@ test('accueil, fiche, guide, recherche, 404', async ({ page }) => {
   await shot(page, '05-guide');
   await page.goto('/fr/guide/commencer/');
   // Comptage relatif au contenu : le parcours gagnera des pages (audit du 2026-09-22, § 2.6).
-  expect(await page.locator('.step-list__item').count()).toBeGreaterThanOrEqual(1);
+  expect(await page.locator('.step-card').count()).toBeGreaterThanOrEqual(1);
   await shot(page, '06-guide-commencer');
   await page.goto('/fr/guide/page/quand-planter/');
   await shot(page, '07-guide-page-planifiee');

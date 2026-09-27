@@ -1,0 +1,61 @@
+// Des écrans d'une page de parcours à ce qui s'affiche (spec « guide en écrans », § 3). Même rôle que
+// `page-body.ts` : traduire et mettre en forme ; les composants de `src/ui/**` reçoivent ces objets
+// tels quels (AGENTS.md § 6, règle 5). Le `brief` d'une page n'est jamais lu ici.
+import { pick, type ImageEntry, type Lang, type Page } from '@capi/content';
+import type { UiKey } from '../i18n/ui';
+import { pageBlockViews, type PageBlockView } from './page-body';
+
+type Translate = (key: UiKey) => string;
+
+export type ScreenView = {
+  id: string;
+  title: string;
+  text: string;
+  /** Le chiffre clé : montré en très grand quand l'écran n'a pas d'image. */
+  figure?: { value: string; unit?: string; label: string };
+  image?: { src: string; alt: string; width: number; height: number; credit: string; creditUrl?: string };
+  icon?: string;
+  block?: PageBlockView;
+  details?: { text: string; sources: { title: string; url?: string; note: string }[] };
+};
+
+/** Les illustrations du guide vivent sous /images/guide/ ; le manifeste les nomme `guide/<page>/<écran>.webp`. */
+const imageSrc = (path: string) => `/images/${path}`;
+
+export function pageScreenViews(page: Page, lang: Lang, T: Translate, images: ImageEntry[]): ScreenView[] {
+  const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
+  const manifest = new Map(images.map((i) => [i.path, i]));
+  return page.screens.map((s): ScreenView => {
+    const entry = s.image ? manifest.get(s.image) : undefined;
+    return {
+      id: s.id,
+      title: p(s.title),
+      text: p(s.text),
+      ...(s.figure ? { figure: { value: s.figure.value, ...(s.figure.unit ? { unit: s.figure.unit } : {}), label: p(s.figure.label) } } : {}),
+      ...(entry ? { image: { src: imageSrc(entry.path), alt: p(entry.alt), width: entry.width, height: entry.height, credit: `${entry.author} · ${entry.license}`, ...(entry.sourceUrl ? { creditUrl: entry.sourceUrl } : {}) } } : {}),
+      ...(s.icon ? { icon: s.icon } : {}),
+      ...(s.block ? { block: pageBlockViews([s.block], lang, T)[0]! } : {}),
+      ...(s.details ? {
+        details: {
+          text: p(s.details.text),
+          sources: s.details.sources.map((src) => ({ title: src.label, ...(src.url ? { url: src.url } : {}), note: `${T('gradeLabel')} ${src.grade}` })),
+        },
+      } : {}),
+    };
+  });
+}
+
+/** Durée de lecture, en minutes entières (au moins 1) : titres, textes et blocs, 150 mots par minute. */
+export function readingMinutes(page: Page): number {
+  const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
+  let n = 0;
+  for (const s of page.screens) {
+    n += words(s.title.fr) + words(s.text.fr);
+    if (s.block) {
+      const b = s.block;
+      const lines = b.kind === 'doDont' ? [...b.do, ...b.dont] : 'items' in b ? b.items : [b.text];
+      for (const l of lines) n += words(l.fr);
+    }
+  }
+  return Math.max(1, Math.round(n / 150));
+}

@@ -12,5 +12,5 @@ const { kicker, title, titleAccent, subtitle } = Astro.props;
 <header class="page-header">
   <Text variant="kicker" as="p">{kicker}</Text>
   <AccentTitle title={title} class="text-display page-header__title" {...(titleAccent ? { accent: titleAccent } : {})} />
-  <Text variant="kicker" as="p">{subtitle}</Text>
+  <p class="page-header__lead">{subtitle}</p>
 </header>

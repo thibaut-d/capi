@@ -1,0 +1,46 @@
+import { describe, expect, it } from 'vitest';
+import type { ImageEntry } from '@capi/content';
+import { pageSchema } from '@capi/content/schemas';
+import { pageScreenViews, readingMinutes } from './page-screens';
+
+const T = ((k: string) => ({ doTitle: 'À faire', dontTitle: 'À éviter', gradeLabel: 'grade' })[k] ?? k) as never;
+const page = pageSchema.parse({
+  id: 'essai', domain: 'essai', title: { fr: 'Essai' }, level: 1, status: 'published',
+  summary: { fr: 'Tu sauras essayer.' }, brief: { fr: 'Forme attendue : un secret de rédaction.' },
+  screens: [
+    { id: 'chiffre', title: { fr: 'Au chaud' }, text: { fr: 'Garde le terreau à 25 °C.' }, figure: { value: '25', unit: '°C', label: { fr: 'dans le terreau' } } },
+    { id: 'image', title: { fr: 'Une graine' }, text: { fr: 'Pose-la à plat.', en: 'Lay it flat.' }, image: 'guide/essai/image.webp' },
+    { id: 'nu', title: { fr: 'Patience' }, text: { fr: 'On attend.' },
+      block: { kind: 'doDont', do: [{ fr: 'Brumise.' }], dont: [] },
+      details: { text: { fr: 'Huit jours à 25 °C.' }, sources: [{ label: 'Essai de germination', url: 'https://exemple.org', grade: 'B' }] } },
+  ],
+});
+const images: ImageEntry[] = [{ path: 'guide/essai/image.webp', alt: { fr: 'Une graine posée' }, license: 'CC0', author: 'Codex', sourceUrl: 'https://exemple.org/i', width: 1200, height: 900 }];
+
+describe('pageScreenViews', () => {
+  const views = pageScreenViews(page, 'fr', T, images);
+  it('un écran sans image garde son chiffre clé', () => {
+    expect(views[0]).toMatchObject({ figure: { value: '25', unit: '°C', label: 'dans le terreau' } });
+    expect(views[0]!.image).toBeUndefined();
+  });
+  it('une image du manifeste devient une image avec son crédit', () => {
+    expect(views[1]!.image).toMatchObject({ src: '/images/guide/essai/image.webp', alt: 'Une graine posée', credit: 'Codex · CC0' });
+  });
+  it('un écran nu reste titre + texte, son bloc et ses détails sont projetés', () => {
+    expect(views[2]!.figure).toBeUndefined();
+    expect(views[2]!.block).toMatchObject({ kind: 'doDont', panels: [{ tone: 'green', title: 'À faire' }] });
+    expect(views[2]!.details).toEqual({ text: 'Huit jours à 25 °C.', sources: [{ title: 'Essai de germination', url: 'https://exemple.org', note: 'grade B' }] });
+  });
+  it('replie sur le français quand la langue manque', () => {
+    const en = pageScreenViews(page, 'en', T, images);
+    expect(en[0]!.text).toBe('Garde le terreau à 25 °C.');
+    expect(en[1]!.text).toBe('Lay it flat.');
+  });
+  it('ne lit jamais le brief', () => {
+    expect(JSON.stringify(views)).not.toContain('secret de rédaction');
+  });
+});
+
+describe('readingMinutes', () => {
+  it('au moins une minute', () => expect(readingMinutes(page)).toBe(1));
+});

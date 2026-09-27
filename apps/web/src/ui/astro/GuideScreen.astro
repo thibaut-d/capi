@@ -1,0 +1,77 @@
+---
+// Un écran d'une page de parcours (spec « guide en écrans », § 3.1) : l'image, ou le chiffre clé en
+// très grand, ou le seul picto ; un titre ; une ou deux phrases ; au plus un bloc ; « En savoir
+// plus » replié. Ne connaît ni le contenu ni l'i18n : il reçoit une vue déjà traduite.
+import Callout from './Callout.astro';
+import Details from './Details.astro';
+import KeyPoints from './KeyPoints.astro';
+import NumberedSteps from './NumberedSteps.astro';
+import TintedPanel from './TintedPanel.astro';
+
+type Block =
+  | { kind: 'keyPoints' | 'infoRow'; items: { icon: string; text: string }[] }
+  | { kind: 'stepFlow'; steps: string[] }
+  | { kind: 'doDont'; panels: { tone: 'green' | 'red'; mark: 'check' | 'cross'; title: string; items: string[] }[] }
+  | { kind: 'callout' | 'text'; text: string };
+type Props = {
+  screen: {
+    id: string; title: string; text: string; icon?: string;
+    figure?: { value: string; unit?: string; label: string };
+    image?: { src: string; alt: string; width: number; height: number; credit: string; creditUrl?: string };
+    block?: Block;
+    details?: { text: string; sources: { title: string; url?: string; note: string }[] };
+  };
+  learnMoreLabel: string;
+  sourcesLabel: string;
+};
+const { screen: s, learnMoreLabel, sourcesLabel } = Astro.props;
+---
+
+<section class="screen" id={s.id} data-screen>
+  {s.image ? (
+    <figure class="screen__media">
+      <img src={s.image.src} alt={s.image.alt} width={s.image.width} height={s.image.height} loading="lazy" decoding="async" />
+      <figcaption class="screen__credit">{s.image.creditUrl ? <a href={s.image.creditUrl}>{s.image.credit}</a> : s.image.credit}</figcaption>
+    </figure>
+  ) : s.figure ? (
+    <div class="screen__figure">
+      {s.icon && <span class="icon screen__figure-icon" aria-hidden="true" data-icon={s.icon}></span>}
+      <p class="screen__value">{s.figure.value}{s.figure.unit && <span class="screen__unit">{s.figure.unit}</span>}</p>
+      <p class="screen__figure-label">{s.figure.label}</p>
+    </div>
+  ) : s.icon ? (
+    <div class="screen__figure screen__figure--icon"><span class="icon screen__figure-icon" aria-hidden="true" data-icon={s.icon}></span></div>
+  ) : null}
+
+  <h2 class="screen__title">{s.title}</h2>
+  <p class="screen__text">{s.text}</p>
+
+  {s.block && (
+    <div class="screen__block">
+      {(s.block.kind === 'keyPoints' || s.block.kind === 'infoRow') && <KeyPoints items={s.block.items} />}
+      {s.block.kind === 'stepFlow' && <NumberedSteps steps={s.block.steps} />}
+      {s.block.kind === 'doDont' && s.block.panels.map((panel) => <TintedPanel tone={panel.tone} mark={panel.mark} title={panel.title} items={panel.items} />)}
+      {s.block.kind === 'callout' && <Callout text={s.block.text} />}
+      {s.block.kind === 'text' && <p class="screen__text">{s.block.text}</p>}
+    </div>
+  )}
+
+  {s.details && (
+    <Details label={learnMoreLabel}>
+      <p class="details__fact">{s.details.text}</p>
+      {s.details.sources.length > 0 && (
+        <div class="source-list">
+          <p class="details__head">{sourcesLabel}</p>
+          <ul>
+            {s.details.sources.map((src) => (
+              <li class="source-list__item">
+                {src.url ? <a href={src.url}>{src.title}</a> : <span>{src.title}</span>}
+                <small class="source-list__note">{src.note}</small>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </Details>
+  )}
+</section>

@@ -11,3 +11,8 @@
   · Droits : **inspiration seule** (contenu détaillé réservé aux clients)
   · Pages : « Semer une graine de piment »
   · Ce qu'on y prend : vocabulaire et repères en français pour le trempage et le substrat de semis.
+
+- [Growing peppers in home gardens](https://extension.umn.edu/vegetables/growing-peppers) — University of Minnesota Extension, anglais, fiche d'extension ★★★ (niveau B, institutionnel) — lue le 2026-09-27 via scripts/fetch-with-chrome.mjs (403 aux robots)
+  · Droits : **inspiration seule** ; les chiffres sont citables
+  · Pages : « Semer » (parcours Commencer)
+  · Ce qu'on y prend : « Plant seeds one-fourth inch deep in flats containing sterile, soilless germination mix » (≈ 6 mm) ; « Start pepper seeds about eight weeks before planting outside ».

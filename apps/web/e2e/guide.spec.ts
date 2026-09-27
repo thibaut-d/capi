@@ -5,10 +5,10 @@ import { expect, test } from '@playwright/test';
 // page sans corps publié est grisée, et l'entrée du guide mène aux parcours.
 test('le parcours Commencer liste ses pages, grisées si elles ne sont pas publiées', async ({ page }) => {
   await page.goto('/fr/guide/commencer/');
-  const items = page.locator('.step-list__item');
+  const items = page.locator('.step-card');
   expect(await items.count()).toBeGreaterThanOrEqual(1);
   // Toute page grisée porte le badge « Bientôt » : on ne promet jamais un lien qui n'ouvre rien.
-  const disabled = page.locator('.step-list__item[aria-disabled="true"]');
+  const disabled = page.locator('.step-card[aria-disabled="true"]');
   for (const item of await disabled.all()) await expect(item.getByText('Bientôt')).toBeVisible();
 });
 

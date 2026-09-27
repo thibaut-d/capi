@@ -21,6 +21,7 @@ export const ui = {
     doTitle: 'À faire', dontTitle: 'À éviter', seeAlso: 'À lire aussi',
     otherPages: 'Pages hors parcours', inThisPath: 'Dans ce parcours',
     previousPage: '‹ Précédent', nextPage: 'Suivant ›', backToPath: 'Revenir au parcours',
+    stepOf: 'Étape {n} sur {m}', stepDone: 'Étape {n} terminée', nextStep: 'Étape suivante : {title}', nextStepSoon: 'Étape suivante, bientôt : {title}', pathDone: 'Parcours terminé !', learnMore: 'En savoir plus', goFurther: 'Pour aller plus loin', readingTime: '{n} min de lecture', startPath: 'Commencer', resumePath: "Reprendre à l'étape {n}", stepRead: 'déjà lue',
 
     // — Glossaire —
     glossary: 'Glossaire', glossaryLead: 'Les mots du piment, expliqués une fois pour toutes.',
@@ -145,6 +146,7 @@ export const ui = {
     doTitle: 'Do', dontTitle: 'Avoid', seeAlso: 'Read next',
     otherPages: 'Pages outside a path', inThisPath: 'In this path',
     previousPage: '‹ Previous', nextPage: 'Next ›', backToPath: 'Back to the path',
+    stepOf: 'Step {n} of {m}', stepDone: 'Step {n} done', nextStep: 'Next step: {title}', nextStepSoon: 'Next step, coming soon: {title}', pathDone: 'Path complete!', learnMore: 'Learn more', goFurther: 'Go further', readingTime: '{n} min read', startPath: 'Start', resumePath: 'Resume at step {n}', stepRead: 'already read',
 
     glossary: 'Glossary', glossaryLead: 'Pepper words, explained once and for all.',
 

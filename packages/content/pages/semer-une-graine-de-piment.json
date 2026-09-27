@@ -2,7 +2,7 @@
   "id": "semer-une-graine-de-piment",
   "domain": "02-graines-et-germination",
   "title": {
-    "fr": "Semer une graine de piment"
+    "fr": "Semer"
   },
   "level": 1,
   "scope": "piment",
@@ -13,93 +13,181 @@
   "brief": {
     "fr": "Explique comment semer une graine de piment : profondeur d'environ 0,5 à 1 cm, substrat humide et fin, recouvrir légèrement, tasser doucement, arroser en pluie fine, puis maintenir au chaud. Message principal : un semis simple en quelques gestes précis. Forme attendue : étapes numérotées, 4 à 6 étapes."
   },
-  "body": [
-    {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Un terreau de semis fin"
-        },
-        {
-          "fr": "Un godet ou un cube de fibre"
-        },
-        {
-          "fr": "Un point chaud : tapis chauffant, dessus de réfrigérateur"
-        },
-        {
-          "fr": "Un brumisateur"
-        }
-      ]
-    },
-    {
-      "kind": "stepFlow",
-      "items": [
-        {
-          "fr": "Humidifie le terreau : mouillé comme une éponge essorée, jamais détrempé."
-        },
-        {
-          "fr": "Pose une seule graine par godet, à plat sur le terreau."
-        },
-        {
-          "fr": "Recouvre de 0,5 à 1 cm de terreau."
-        },
-        {
-          "fr": "Tasse du bout du doigt, sans écraser."
-        },
-        {
-          "fr": "Brumise en pluie fine, puis place le godet au chaud."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "La température qui compte est celle du terreau, pas celle de la pièce : la sonde se met dans le godet, pas sur le tapis chauffant."
-      }
-    },
-    {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "25 – 30 °C : 8 jours de germination"
-        },
-        {
-          "fr": "20 °C : 13 jours"
-        },
-        {
-          "fr": "15 °C : 25 jours"
-        }
-      ]
-    },
-    {
-      "kind": "doDont",
-      "do": [
-        {
-          "fr": "Brumise en pluie fine."
-        },
-        {
-          "fr": "Garde le terreau humide et aéré."
-        }
-      ],
-      "dont": [
-        {
-          "fr": "N'arrose pas à l'arrosoir : le jet déplace la graine."
-        },
-        {
-          "fr": "Ne laisse pas le terreau détrempé."
-        }
-      ]
-    },
-    {
-      "kind": "text",
-      "text": {
-        "fr": "Une graine qui n'a pas levé au bout d'une semaine n'est pas perdue : sur les variétés lentes, la levée s'étale sur deux à trois semaines. Tant que le terreau reste chaud et humide, on attend."
-      }
-    }
-  ],
+  "body": [],
   "related": [],
   "tags": [
     "semis",
     "germination"
+  ],
+  "screens": [
+    {
+      "id": "le-materiel",
+      "icon": "pot",
+      "title": {
+        "fr": "Prépare ton matériel"
+      },
+      "text": {
+        "fr": "Il te faut peu de choses, et un coin bien chaud."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Du terreau de semis, fin"
+          },
+          {
+            "fr": "Un petit godet par graine"
+          },
+          {
+            "fr": "Un tapis chauffant ou un coin chaud"
+          },
+          {
+            "fr": "Un brumisateur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "humidifie",
+      "icon": "droplet",
+      "title": {
+        "fr": "Humidifie le terreau"
+      },
+      "text": {
+        "fr": "Mouille le terreau avant de semer. Il doit être comme une éponge essorée, jamais détrempé."
+      },
+      "details": {
+        "text": {
+          "fr": "Un terreau humide mais aéré : trop d'eau prive la graine d'air et la fait pourrir."
+        },
+        "sources": [
+          {
+            "label": "ChilliChump, Germinate chilli pepper seeds like a pro",
+            "url": "https://chillichump.com/germinate-chilli-pepper-seeds-like-a-pro/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "une-graine",
+      "icon": "leaf",
+      "title": {
+        "fr": "Une graine par godet"
+      },
+      "text": {
+        "fr": "Pose une seule graine, à plat, au milieu du godet."
+      }
+    },
+    {
+      "id": "recouvre",
+      "icon": "ruler",
+      "figure": {
+        "value": "0,5",
+        "unit": "cm",
+        "label": {
+          "fr": "de terreau par-dessus"
+        }
+      },
+      "title": {
+        "fr": "Recouvre d'un demi-centimètre"
+      },
+      "text": {
+        "fr": "Recouvre la graine d'une fine couche de terreau, puis tasse doucement du bout du doigt."
+      },
+      "details": {
+        "text": {
+          "fr": "L'université du Minnesota conseille de semer à un quart de pouce de profondeur, soit environ 6 mm."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "au-chaud",
+      "icon": "thermometer",
+      "figure": {
+        "value": "25",
+        "unit": "°C",
+        "label": {
+          "fr": "dans le terreau"
+        }
+      },
+      "title": {
+        "fr": "Garde le godet au chaud"
+      },
+      "text": {
+        "fr": "Brumise en pluie fine, puis pose le godet au chaud. Vise 25 °C dans le terreau."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Brumise en pluie fine."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'arrose pas à l'arrosoir : le jet déplace la graine."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Une graine de piment germe en 8 jours environ entre 25 et 30 °C, en 13 jours à 20 °C et en 25 jours à 15 °C. ChilliChump vise 28 °C, un peu plus pour les habaneros."
+        },
+        "sources": [
+          {
+            "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)",
+            "url": "https://ephytia.inra.fr/fr/C/23963/Tropileg-Poivron",
+            "grade": "B"
+          },
+          {
+            "label": "ChilliChump, Germinate chilli pepper seeds like a pro",
+            "url": "https://chillichump.com/germinate-chilli-pepper-seeds-like-a-pro/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "patience",
+      "icon": "hourglass",
+      "figure": {
+        "value": "8",
+        "unit": "jours",
+        "label": {
+          "fr": "au chaud"
+        }
+      },
+      "title": {
+        "fr": "Patience, ça pousse"
+      },
+      "text": {
+        "fr": "Au chaud, compte environ huit jours. Au frais, ça peut prendre trois semaines : garde le terreau chaud et humide, et attends."
+      },
+      "details": {
+        "text": {
+          "fr": "Sème environ huit semaines avant de sortir tes plants dehors."
+        },
+        "sources": [
+          {
+            "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)",
+            "url": "https://ephytia.inra.fr/fr/C/23963/Tropileg-Poivron",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    }
   ]
 }

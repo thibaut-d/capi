@@ -1,11 +1,15 @@
 ---
+// La page d'un parcours (spec « guide en écrans », § 3.2) : les étapes en cartes, un bouton
+// « Commencer » que l'îlot d'avancement change en « Reprendre à l'étape N ».
 import { getCollection } from 'astro:content';
 import { pick, type Lang } from '@capi/content';
 import Base from '../../../layouts/Base.astro';
 import PageHeader from '../../../ui/astro/PageHeader.astro';
 import StepList from '../../../ui/astro/StepList.astro';
+import { PathProgress } from '../../../app/islands/PathProgress';
 import { t } from '../../../i18n/ui';
 import { isPublished } from '../../../lib/guide';
+import { pageScreenViews, readingMinutes } from '../../../lib/page-screens';
 
 export async function getStaticPaths() {
   const paths = await getCollection('paths');
@@ -18,21 +22,31 @@ const { path } = Astro.props as Props;
 const T = t(lang);
 const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
 const pages = await getCollection('pages');
+const images = (await getCollection('images')).map((i) => i.data);
 const steps = path.pages
   .map((id) => pages.find((entry) => entry.id === id)!.data)
-  .map((page) => ({
-    id: page.id,
-    title: p(page.title),
-    summary: p(page.summary),
-    // Un brouillon n'est pas publié : il se grise comme une page planifiée, au lieu de s'annoncer
-    // comme lisible puis de s'ouvrir sur un badge « Bientôt » (audit du 2026-09-22, § 2.3).
-    planned: !isPublished(page),
-    // Barre finale, comme partout ailleurs sur le site (`/fr/varietes/<id>/`).
-    href: `/${lang}/guide/page/${page.id}/`,
-  }));
+  .map((page) => {
+    const first = pageScreenViews(page, lang, T, images)[0];
+    const planned = !isPublished(page);
+    return {
+      id: page.id,
+      title: p(page.title),
+      summary: p(page.summary),
+      planned,
+      href: `/${lang}/guide/page/${page.id}/`,
+      ...(planned || page.screens.length === 0 ? {} : { minutes: T('readingTime').replace('{n}', String(readingMinutes(page))) }),
+      ...(first?.image ? { thumb: { src: first.image.src, alt: first.image.alt } } : {}),
+      ...(first?.icon ? { icon: first.icon } : {}),
+    };
+  });
+const firstPublished = steps.find((s) => !s.planned);
 ---
 
 <Base lang={lang} title={p(path.title)} description={p(path.intro)} indexable>
   <PageHeader kicker={T('guide')} title={p(path.title)} subtitle={p(path.intro)} />
-  <StepList steps={steps} soonLabel={T('soon')} />
+  {firstPublished && (
+    <a class="button path-cta" href={firstPublished.href} data-path-cta data-href-template={`/${lang}/guide/page/{id}/`} data-resume-label={T('resumePath')}>{T('startPath')}</a>
+  )}
+  <StepList steps={steps} soonLabel={T('soon')} readLabel={T('stepRead')} />
+  <PathProgress client:idle pathId={path.id} />
 </Base>
