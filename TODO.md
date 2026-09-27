@@ -55,10 +55,12 @@ et répétable, puis confier la série à un modèle moins cher.
 
 ### P3 — Spec du catalogue (feature 2)
 
-1. [ ] Recherche tolérante (noms, alias, formes, accents, fautes), réponse « pas dans le catalogue »
+*(2026-09-27 : design validé, spec écrite — [2026-09-27-catalogue-design.md](docs/superpowers/specs/2026-09-27-catalogue-design.md) ; reste le plan d'exécution.)*
+1. [x] Recherche tolérante (noms, alias, formes, accents, fautes), réponse « pas dans le catalogue »
    avec les plus proches, fiches « connue, introuvable dans le commerce ».
-2. [ ] Filtres, tris, classements et comparaison, qui lisent seulement la carte et l'index léger.
-3. [ ] Place des familles (chantier 6) dans la recherche et la navigation.
+2. [x] Filtres, tris, classements et comparaison, qui lisent seulement la carte et l'index léger.
+3. [x] Place des familles (chantier 6) dans la recherche et la navigation.
+4. [ ] Plan d'exécution en petites tâches, pour Sonnet.
 
 ### P4 — Spec « parcours utilisateur » (features 3, 5 et 8)
 
@@ -67,7 +69,7 @@ et répétable, puis confier la série à un modèle moins cher.
 
 ### Réponses attendues du propriétaire (courtes, hors Opus)
 
-- [ ] Nom « famille » pour le chantier 6 (proposition de l'agent).
+- [x] Nom « famille » pour le chantier 6 — **retenu le 2026-09-27** (variety-card-structure § 0.3).
 - [ ] Police de lecture : Atkinson Hyperlegible ou Luciole.
 - [ ] Nom public et domaine.
 - [ ] Actions de compte : Cloudflare (déploiement), compte CDS (ERA5 pour les 441 villes sans station).
@@ -744,7 +746,7 @@ Starfish, Bode, Cheiro, Testanera, Jay's…).
   4 courants ».
 
 **Étapes.**
-1. [ ] Trancher le nom avec le propriétaire, l'écrire dans `variety-card-structure.md` § 0.3 (à côté
+1. [x] *(2026-09-27 : « famille »)* Trancher le nom avec le propriétaire, l'écrire dans `variety-card-structure.md` § 0.3 (à côté
    de la règle « une fiche par lignée », qui ne change pas).
 2. [ ] Lister les familles candidates par script (bases de nom de `variety-ids.json` croisées avec
    `seed-catalogues-lineages.json` : nombre de fiches, de formes, de semenciers) →

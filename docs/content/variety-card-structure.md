@@ -134,6 +134,13 @@ vraiment quelque chose : un trait, un aspect, une histoire, un usage.
 `forms[]` absorbe tout le reste. Le validateur exige un `parent` par famille et refuse une fiche
 `variant` sans `differs` renseigné.
 
+**Famille** (décision du propriétaire, 2026-09-27) : les fiches qui partagent une base de nom qui
+annonce quelque chose (*Rocoto*, *7 Pot*, *NuMex*, *Ají Fantasy*…) forment une **famille** — le mot
+côté lecteur (page « Air de famille »), `kind: "family"` côté modèle, « groupe de cultivars » (ICNCP)
+dans les détails pour l'expert. Une famille regroupe des fiches qui se justifient séparément ; elle ne
+remplace ni la règle « une fiche par lignée » ni `forms[]`. Place dans la recherche et la navigation :
+[spec du catalogue](../superpowers/specs/2026-09-27-catalogue-design.md) § 7 ; contenu : TODO chantier 6.
+
 ### 0.4 Un seul identifiant par fiche (décision du 2026-09-20)
 
 L'identifiant d'une fiche est le **slug de son dossier** `sources/guide/varietes/<slug>/`, enregistré

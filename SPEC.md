@@ -25,7 +25,7 @@ Numéros et noms de la [spec socle](docs/superpowers/specs/2026-09-16-capi-found
 | # | Feature | État | Ce qui existe |
 | --- | --- | --- | --- |
 | 1 | UX très visuelle et lisible (design system) | **socle** | `packages/tokens`, cinq polices locales, composants de la fiche dans `apps/web/src/ui` ; `Page`, `ModeCard`, `FactCard` et `schemas/collection.ts` (spec § 9) ne sont pas construits — inutiles à la tranche, ils viendront avec la feature qui les affiche |
-| 2 | Catalogue : recherche, filtres, tris, classements, comparaison | awaiting specification | index léger `/varieties.index.json` ; Pagefind sur le guide (`/fr/recherche`) |
+| 2 | Catalogue : recherche, filtres, tris, classements, comparaison | **spécifiée** ([catalogue](docs/superpowers/specs/2026-09-27-catalogue-design.md), 2026-09-27) | index léger `/varieties.index.json` ; Pagefind sur le guide (`/fr/recherche`) |
 | 3 | Mes graines : ❤️ ça m'intéresse / 📦 j'ai les graines | awaiting specification | — |
 | 4 | Setups de culture composables (lieux) | **socle partiel** + spécifiée | table `setups` v1 (Dexie), schéma `Setup` (`packages/domain/src/setup`), formulaire minimal, liste, un modèle (`packages/content/setups/`) ; specs [modèle](docs/superpowers/specs/2026-09-17-growing-setup-model-design.md) et [saisie / dérivation](docs/superpowers/specs/2026-09-17-setup-input-and-derivation-design.md) |
 | 5 | Emplacements : libre / en réflexion / planifié / planté ; candidats | awaiting specification | — |
