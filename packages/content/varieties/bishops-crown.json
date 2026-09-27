@@ -24,7 +24,7 @@
   "related": [],
 
   "scores": {
-    "taste": { "score": 3, "label": { "fr": "Bon" }, "why": { "fr": "3 — Bon · cultivateur (Hot-Pain.de (forum)) · semencier (Fatalii Seeds)" }, "grade": "C", "caveat": { "fr": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation" }, "estimated": false },
+    "taste": { "score": 2, "label": { "fr": "Correct" }, "why": { "fr": "2 — Correct · cultivateur (Hot-Pain.de (forum), Reddit r/HotPeppers) · semencier (Fatalii Seeds)" }, "grade": "B", "caveat": { "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Reddit r/HotPeppers" }, "estimated": false },
     "heat": { "score": 2, "label": { "fr": "Piquant léger" }, "why": { "fr": "5 000 – 30 000 SHU annoncés (Wikipédia, Tummelsta Chili)" }, "grade": "D", "caveat": { "fr": "chiffres de vendeurs, jamais mesurés ; le piquant varie d'un fruit à l'autre" }, "estimated": false },
     "earliness": { "score": 3, "label": { "fr": "Mi-saison" }, "why": { "fr": "3 — Mi-saison · ≈ 95 j plantation → mûr (médiane de 1 chiffre)" }, "grade": "C", "caveat": { "fr": "une seule source indépendante (Wikipédia) ; base non dite" }, "estimated": false },
     "ease": { "score": 4, "label": { "fr": "Facile ~" }, "why": { "fr": "4~ — Facile · espèce baccatum (4)" }, "grade": "D", "caveat": { "fr": "note d'espèce (~), « facile » annoncé par le vendeur" }, "estimated": false },
@@ -123,6 +123,8 @@
     { "title": "Bishops Crown (Tummelsta Chili)", "url": "https://tummelstachili.com/capsicum-baccatum/bishops-crown/", "supports": ["chili.scovilleShu", "market.suppliers"] },
     { "title": "Christmas Bell Chilli Pepper Seed (Victoriana Nursery Gardens)", "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Christmas-Bell/", "supports": ["chili.scovilleShu", "aliases", "market.suppliers"] },
     { "title": "Bishop's Crown (Hot-Pain.de, forum allemand)", "url": "https://chiliforum.hot-pain.de/threads/bishop-s-crown.29800/", "supports": ["scores.taste", "taste.aromas"] },
+    { "title": "Bishop's Crown, avis contrastés (Reddit r/HotPeppers, 2020)", "url": "https://www.reddit.com/r/HotPeppers/comments/inpfxu/need_help_with_a_pepper_id/", "supports": ["scores.taste"] },
+    { "title": "Bishop's Crown, avis de cultivateur (Reddit r/HotPeppers, 2024)", "url": "https://www.reddit.com/r/HotPeppers/comments/1azl3p4/what_are_these/", "supports": ["scores.taste"] },
     { "title": "File:Bishop's crown fruit on plant.jpg (Wikimedia Commons)", "url": "https://commons.wikimedia.org/wiki/File:Bishop%27s_crown_fruit_on_plant.jpg", "supports": ["images"] },
     { "title": "File:Pimiento campanilla.jpg (Wikimedia Commons)", "url": "https://commons.wikimedia.org/wiki/File:Pimiento_campanilla.jpg", "supports": ["images", "aliases"] }
   ]
