@@ -29,7 +29,7 @@ Numéros et noms de la [spec socle](docs/superpowers/specs/2026-09-16-capi-found
 | 3 | Mes graines : ❤️ ça m'intéresse / 📦 j'ai les graines | awaiting specification | — |
 | 4 | Setups de culture composables (lieux) | **socle partiel** + spécifiée | table `setups` v1 (Dexie), schéma `Setup` (`packages/domain/src/setup`), formulaire minimal, liste, un modèle (`packages/content/setups/`) ; specs [modèle](docs/superpowers/specs/2026-09-17-growing-setup-model-design.md) et [saisie / dérivation](docs/superpowers/specs/2026-09-17-setup-input-and-derivation-design.md) |
 | 5 | Emplacements : libre / en réflexion / planifié / planté ; candidats | awaiting specification | — |
-| 6 | Recommandations quoi / où / quand, expliquées | awaiting specification | contrat du moteur (spec § 11) ; `usablePlantHeightCm`, `checkHeight` dans `packages/domain/src/recommend` |
+| 6 | Recommandations quoi / où / quand, expliquées | **spécifiée** ([moteur](docs/superpowers/specs/2026-09-27-recommendation-engine-design.md), 2026-09-27) | contrat du moteur (spec § 11) ; `usablePlantHeightCm`, `checkHeight` dans `packages/domain/src/recommend` |
 | 7 | Fiches variétés (dix sections, mode expert) | **socle** | la fiche Carolina Reaper, `/fr/varietes/carolina-reaper` et `/en/…`, depuis `packages/content/varieties/` |
 | 8 | Plants, phases, suivi photo, timeline | awaiting specification | — |
 | 9 | Sauvegarde fiable : export/import, jamais derrière le paywall | awaiting specification | `navigator.storage.persist()` demandé |

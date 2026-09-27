@@ -176,7 +176,7 @@ plus proche corrigée de l'altitude → cases climatiques → zone, [climate-zon
 **Altitude** : déduite du point ; demandée (« ~ 400 / 800 / 1 200 m ? ») seulement si le relief
 autour du point varie beaucoup — « le 63 » couvre Clermont (350 m) et le Sancy (1 000 m).
 
-**Moteur minimal v1** (décision du 2026-09-19) : la localisation est capturée dès la v1 ; **sous
+**Remplacé le 2026-09-27** par la [spec du moteur](../superpowers/specs/2026-09-27-recommendation-engine-design.md) : l'intérieur est jugé dès la v1 (hauteur, pot, lumière), plus de ✅ par défaut sous LED. Texte d'origine : **Moteur minimal v1** (décision du 2026-09-19) : la localisation est capturée dès la v1 ; **sous
 LED, tout peut marcher** — verdict ✅ par défaut pour tout setup LED, que hauteur et pot nuanceront
 plus tard ; **dehors**, cases climatiques × saison courte / maturation. Tant que le moteur complet
 n'existe pas, les sections qui en dépendent restent ◦.

@@ -1,6 +1,6 @@
 # Modèle des setups de culture : design
 
-Date : 2026-09-17. Statut : proposition en réponse au cahier des charges du propriétaire
+Date : 2026-09-17. **Statut au 2026-09-27 : validé comme cible**, avec les précisions du [moteur de recommandation](2026-09-27-recommendation-engine-design.md) § 9. Statut d'origine : proposition en réponse au cahier des charges du propriétaire
 (16 cas réels), complétée le même jour par la [vision produit](../../product/vision.md) (§9 à §13 :
 presets, niveaux de PPFD, hauteur végétale utile, taille acceptée, localisation approximative,
 emplacements). En attente de validation. Remplace la section 5 « zones » de la

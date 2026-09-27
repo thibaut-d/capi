@@ -1,6 +1,6 @@
 # Saisie d'un setup et dérivation : design
 
-Date : 2026-09-17. Statut : proposition, en attente de validation. Complète le
+Date : 2026-09-17. **Statut au 2026-09-27 : validé comme cible**, avec les précisions du [moteur de recommandation](2026-09-27-recommendation-engine-design.md) § 9 (le moteur v1 se contente des champs existants et de niveaux grossiers). Complète le
 [modèle des setups](2026-09-17-growing-setup-model-design.md) (ce qu'on stocke) en répondant à :
 *de quoi le moteur a-t-il besoin, comment l'utilisateur peut-il nous le donner sans tout savoir, et
 comment on convertit.* Ne dessine pas d'écran ; fixe les chemins de saisie, les dérivations et le

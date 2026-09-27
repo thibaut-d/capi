@@ -26,13 +26,13 @@ La promesse du produit (vision § 14-15) : pour un setup ou un lieu, quelles var
 un verdict expliqué. Le moteur croise les cases climat (`refs/climate/*`, [climate-zones.md](docs/content/climate-zones.md),
 saison courte), les traits et notes des fiches (hauteur, maturité, petit pot, gel, fenêtre sans LED)
 et les setups.
-1. [ ] Brainstorming à partir des questions de l'utilisateur (l'enfant, l'expert) : quelles réponses
+1. [x] *(2026-09-27 : portes A + B, profil à axes indépendants force / goût / décoratif, moyens cochés, besoins au build et jugement sur l'appareil)* Brainstorming à partir des questions de l'utilisateur (l'enfant, l'expert) : quelles réponses
    il attend et dans quel ordre ; ce que dit un verdict ✅ / ⚠️ / ❌ et avec quels mots.
-2. [ ] Relire et clore les deux specs de setups ([modèle](docs/superpowers/specs/2026-09-17-growing-setup-model-design.md),
+2. [x] *(2026-09-27 : validées comme cible, précisions dans la spec du moteur § 9)* Relire et clore les deux specs de setups ([modèle](docs/superpowers/specs/2026-09-17-growing-setup-model-design.md),
    [saisie et dérivation](docs/superpowers/specs/2026-09-17-setup-input-and-derivation-design.md)), en
    attente de validation depuis le 2026-09-17 : les aligner sur le code (schéma `Setup`, Dexie v1), sur
    la localisation du profil (variety-data-design § 4.2) et sur le moteur.
-3. [ ] Spec du moteur `docs/superpowers/specs/<date>-recommendation-engine-design.md` : entrées,
+3. [~] *(écrite, en relecture par le propriétaire)* Spec du moteur [2026-09-27-recommendation-engine-design.md](docs/superpowers/specs/2026-09-27-recommendation-engine-design.md) : entrées,
    règles par axe (climat dehors, saison, lumière, hauteur et pot, gel), seuils sourcés ou estimés
    avec leur raison, format des verdicts et des explications, « on ne sait pas » honnête, calendrier
    générique. Elle étend le contrat de la spec socle § 11.
