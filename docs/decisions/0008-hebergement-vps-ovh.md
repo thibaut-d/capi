@@ -66,7 +66,8 @@ est statique (Astro + PWA) : aucun service à faire tourner pour le servir. Doma
   docker-compose.remote-dev.yml up -d --no-deps caddy`) ; algiagraph.com répond 200 avant et après.
   **À ne pas perdre** : cette branche n'est pas `main` — le changement doit rejoindre `main` de
   hyphagraph (fusion ou PR) avant tout déploiement depuis une autre branche.
-- *Pour Sonnet*, une fois le relevé fait : job de déploiement rsync dans la CI, configuration de
+- *Pour une session Opus* (décision du propriétaire, 2026-09-27 : le DevOps et les serveurs ne
+  sont pas confiés à Sonnet) : job de déploiement rsync dans la CI, configuration de
   l'hôte virtuel et des en-têtes (fichier dans `deploy/`), procédure de retour arrière dans
   `README.md`, retrait de `wrangler.toml`, spec socle § 8 et SPEC.md alignés.
 - *Actions du propriétaire* : ~~faire pointer les enregistrements DNS `A` / `AAAA` de brindilo.com

@@ -117,11 +117,21 @@ et répétable, puis confier la série à un modèle moins cher.
   avant tout dépôt de marque (marques voisines « Brindille »). **Pour Sonnet** : nom affiché dans le
   site et le manifeste PWA (ADR 0007, « Conséquences »).
 - [x] Hébergement : **VPS OVH du propriétaire, retenu le 2026-09-27** ([ADR 0008](docs/decisions/0008-hebergement-vps-ovh.md),
-  remplace Cloudflare) ; domaines .com et .fr chez OVH, sans offre d'hébergement mutualisé.
-  Relevé du serveur fait le 2026-09-27 (Caddy 2 dans le compose de hyphagraph) ; mise en œuvre
-  décrite dans l'ADR § « Mise en œuvre retenue » : `import` dans le Caddyfile de hyphagraph,
-  `deploy/brindilo.caddy`, utilisateur `brindilo-deploy`, rsync + lien `current` (Sonnet ; toute
-  modification du serveur ou du dépôt hyphagraph avec le feu vert du propriétaire).
+  remplace Cloudflare) ; seul brindilo.com réservé (OVH), DNS pointés et vérifiés. Étape 1 faite
+  (import des sites dans le Caddyfile de hyphagraph, fusionné dans `main` de hyphagraph). Reste :
+  `deploy/brindilo.caddy`, utilisateur `brindilo-deploy`, rsync + lien `current`, job de CI.
+  **Réservé à Opus** (décision du propriétaire, 2026-09-27 : « la partie DevOps / serveurs est
+  critique ») ; toute modification du serveur avec le feu vert du propriétaire.
+
+### DevOps et serveurs — Opus seulement
+
+**Décision du propriétaire du 2026-09-27.** Tout ce qui touche au VPS OVH, à Caddy, à Docker, aux
+DNS, aux secrets, aux clés SSH et aux jobs de déploiement de la CI est fait par une session Opus,
+jamais par Sonnet — une erreur y coupe aussi le site hyphagraph qui partage le serveur. Sonnet
+peut préparer du code applicatif qui en dépend, jamais le pousser sur le serveur.
+- [ ] Déploiement de Brindilo sur le VPS (ADR 0008, étapes 2 et 3).
+- [ ] Passage du serveur de la branche `codex/expand-extraction-observational-types` à `main` dans
+  `/srv/hyphagraph` (fichiers identiques depuis la fusion du 2026-09-27).
 - [ ] Compte Copernicus CDS (ERA5 pour les 441 villes sans station) — **reporté par le propriétaire le
   2026-09-27** : ne bloque rien ; en attendant, le moteur rattache un lecteur de ces régions à la
   ville à normales la plus proche, parfois lointaine (à signaler dans l'écran par la distance). À reproposer quand la couverture hors Europe deviendra une priorité.
