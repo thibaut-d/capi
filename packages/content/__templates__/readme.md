@@ -31,6 +31,15 @@ Ce dossier n'est **pas** chargé par le site : les collections Astro
 
 ## `variety.json` — une fiche de variété
 
+**Commence par le brouillon mécanique** : `node scripts/variety-draft.mjs <slug> --out` écrit
+`packages/content/varieties/<slug>.json` avec les six notes recopiées, `market.suppliers`, les SHU
+par vendeur et la note de force ; complète le reste avec ce gabarit, puis supprime toutes les clés
+qui commencent par `_` (`_a-relire`, `_mode-d-emploi`, `_recopie`, `_les-trois-etats`) : le
+chargement les refuse. Les cas limites (forme ou fiche séparée, base des jours, SHU contradictoires,
+espèce contestée, alias, fiche courte) sont tranchés dans
+[REDACTION.md § 3.10](../../../docs/content/REDACTION.md) ; exemples réels : les six fiches pilotes
+listées dans REDACTION § 1. Le gabarit n'a **pas** de bloc `images` : une fiche se publie sans photo.
+
 | Champ | Obligatoire | D'où vient la valeur |
 | --- | --- | --- |
 | `id` | oui | le slug du dossier `sources/guide/varietes/<slug>/`, **et** le `cultivarId` des fichiers `refs/scores/*.json` |
@@ -60,7 +69,7 @@ Ce dossier n'est **pas** chargé par le site : les collections Astro
 | `traits.perennial` | non | `{ "value": true | false }` |
 | `traits.frostTolerance` | non | `none`, `light`, `moderate`, `hardy` |
 | `traits.potMinL`, `potRecommendedL`, `rootVolume`, `droughtTolerance`, `waterloggingTolerance`, `lowFertilityTolerance`, `saltTolerance`, `lateSeason`, `diseaseResistance`, `flowerDays` | non | |
-| `estimated`, `basis`, `why` **sur une valeur** | obligatoires ensemble | sur n'importe quel trait, sur `plant.heightCm`, `plant.widthCm` et `fruit.sizeCm` : `estimated: true` exige `basis` (`species`, `lineage`, `derived`, `vendor`) **et** `why` (la raison en clair, affichée à l'écran) |
+| `estimated`, `basis`, `why` **sur une valeur** | obligatoires ensemble | sur n'importe quel trait, sur `plant.heightCm`, `plant.widthCm` et `fruit.sizeCm` : `estimated: true` exige `basis` (`vendor`, `derived`, `lineage` ; `species` seulement appuyé sur une source d'espèce citée — jamais pour remplir un trait, le moteur a son tableau par espèce) **et** `why` (la raison en clair, affichée à l'écran) |
 | `chili.scovilleShu.why` | obligatoire si `basis: "estimated"` | la raison de l'estimation |
 | `evidence` | non | produit par les scripts d'axes, jamais écrit à la main |
 | `strengths`, `weaknesses` | non | **0, ou 3 à 5** `{ icon, text }` |

@@ -26,7 +26,10 @@ Il n'est pas répété ici.
 
 Un exemple complet et vivant de chaque type est déjà dans le dépôt :
 `varieties/carolina-reaper.json` (fiche complète), `varieties/bishops-crown.json` (fiche courte,
-deux photos), `varieties/pepper-x.json` (fiche `infoOnly`),
+deux photos), `varieties/pepper-x.json` (fiche `infoOnly`), les six fiches pilotes de l'usine
+(`aji-charapita` : espèce contestée et force mesurée ; `black-pearl` + `psychedelic-black-pearl` :
+lignée parent / variant ; `rocoto-turbo-pube` : valeurs de lignée ; `rawit` : chiffres vendeurs
+contradictoires ; `barkers-hot` : fiche courte à un seul semencier),
 `pages/semer-une-graine-de-piment.json` (page publiée), `paths/commencer.json`,
 `glossary/scoville.json`, `setups/etagere-led-coco.json`.
 
@@ -103,6 +106,15 @@ Copy-Item packages\content\__templates__\variety.json packages\content\varieties
 
 Remplace tout ce qui est entre chevrons. Supprime les blocs facultatifs que tu n'as pas.
 
+**Plus sûr : pars du brouillon mécanique.** `node scripts/variety-draft.mjs <slug>` affiche la
+partie de la fiche qui se recopie (les six notes au caractère près, `market.suppliers` dédoublonnés
+avec rôle, date et rang de ventes, les SHU de chaque vendeur et la note de force, l'espèce annoncée,
+les formes et noms candidats, les semenciers écartés). Avec `--out`, il l'écrit dans
+`packages/content/varieties/<slug>.json` (jamais par-dessus une fiche existante). Relis la clé
+`_a-relire`, applique le § 3.10, puis **supprime `_a-relire`** : tant qu'elle est là, le chargement
+échoue — c'est voulu. Complète ensuite depuis le gabarit : plante, fruit, goût, traits, textes,
+identité, sources.
+
 ### 3.4 Champs obligatoires, champs qu'on laisse vides sans honte
 
 > **Estime si tu peux, marque toujours, n'invente jamais un fait.**
@@ -138,7 +150,7 @@ Les quatre `basis` — choisis celui qui dit vraiment ton raisonnement :
 
 | `basis` | Quand |
 | --- | --- |
-| `species` | tu raisonnes depuis l'espèce (« tout *baccatum* meurt dès 0 °C ») |
+| `species` | tu raisonnes depuis l'espèce **et une source d'espèce que tu cites** (« tout *baccatum* meurt dès 0 °C ») — jamais pour remplir un trait que seule l'espèce donnerait : le moteur a son propre tableau par espèce (§ 3.10, règle du 2026-09-27 ; Bishop's Crown et Carolina Reaper la précèdent) |
 | `lineage` | tu raisonnes depuis une variété voisine de la même lignée |
 | `derived` | tu raisonnes depuis une autre valeur de la fiche, ou depuis un chiffre que tu élargis (« ≈ 120 jours annoncés, fourchette élargie ») |
 | `vendor` | tu reprends un chiffre annoncé par un vendeur, jamais mesuré |
@@ -296,6 +308,76 @@ le préfixe.
 
 **Toutes** les sources apparaissent de toute façon dans la liste « Sources » de fin de fiche. Un
 préfixe suffit (`"market"` couvre `market.suppliers`), et une source peut en porter plusieurs.
+
+### 3.10 Les cas limites, tranchés une fois
+
+Tranchés sur les six fiches pilotes du 2026-09-27 ; le détail, les exemples et les questions
+restantes sont dans [variety-factory-notes.md](variety-factory-notes.md). Si ton cas n'y est pas,
+**ne tranche pas seul** : écris la fiche sans la valeur douteuse et signale le cas dans ton rapport.
+
+**Ce qui est une source.**
+- Les entrées à URL de ton `sources.md`, et celles des feuilles de pages de guide vers lesquelles il
+  renvoie quand elles sont marquées « Relue : oui ».
+- **Pas** le paragraphe « Ce qu'on sait » ni l'intro (un résumé : remonte à l'entrée qui le dit), **jamais**
+  les fiches brouillon du `readme.md`.
+- La page produit d'un semencier de la lignée (`seed-catalogues-lineages.json`) : tu peux l'ouvrir
+  **seulement** si une valeur obligatoire manque (hauteur, taille, couleur, forme, goût). Ce que tu
+  en prends est `basis: "vendor"`, la page entre dans `sources`, et tu l'ajoutes au `sources.md` si
+  personne d'autre ne l'a modifié (`git status`).
+
+**Les valeurs.**
+- Institution, étude, encyclopédie, cultivateur → **sourcée** (nue). Vendeur tel quel →
+  **estimée `vendor`**. Vendeur élargi ou deux chiffres combinés → **estimée `derived`**. Autre fiche
+  de la même lignée → **estimée `lineage`**.
+- **Pas d'estimation tirée de la seule espèce sur un trait** (`coldTolerance`, `lightNeed`,
+  `perennial`…) : le moteur a son propre tableau par espèce. Laisse le trait absent.
+- Deux vendeurs se contredisent sur un niveau, rien d'indépendant → trait **absent**, la contradiction
+  en faiblesse ou en conseil. Un trait à deux faces sourcées → une valeur **estimée `derived`** dont
+  le `why` dit les deux.
+- Un champ obligatoire sans source : dis-le dans le texte (« Arômes non décrits par les sources »,
+  `tags: []`) et signale-le.
+
+**Les jours à maturité.** « Après repiquage » → `transplant` ; « après semis » → `sowing`, jamais
+converti à la main ; **base non dite** → `transplant`, estimé `vendor`, `why` « base non dite ; les
+catalogues comptent d'ordinaire depuis le repiquage » ; vert puis mûr → le mûr ; une fourchette
+large reste entière.
+
+**Les SHU.** Une **mesure** sur la variété → `basis: "measured"`, grade B si une seule accession, A si
+plusieurs concordent. Sinon : `range` = union des sources qui ne vendent pas la graine, ou à défaut
+union des vendeurs ; **chaque vendeur** dans `vendorRanges` ; un « jusqu'à N » sans borne basse va
+dans le `caveat`, pas dans `vendorRanges`. La force se lit sur la borne basse (§ 3.6).
+
+**L'espèce.** La source de plus haut grade l'emporte sur le nombre de vendeurs (Charapita :
+`frutescens`, pas `chinense`). Si les notes recopiées disent l'autre espèce, recopie-les quand
+même et signale l'écart.
+
+**Forme ou fiche séparée.** Couleur, taille, nom d'un autre vendeur → `forms[]`. Fiche séparée
+seulement si la différence change la plante, sa culture ou son usage **et** qu'une source la dit ;
+alors `lineage` : `parent` sur la fiche d'origine, `variant` + `differs` sur l'autre — et **la fiche
+parente doit exister** (sinon pas de `lineage`). Une « forme » de la couleur du fruit de base est un
+alias (« Rawit Red »). Un nom douteux du relevé (« Charapon Amarillo ») s'écarte. Une famille de type
+(Rocoto, Habanero, 7 Pot) n'est pas une lignée : pas de `lineage`, `related` vers les fiches dont les
+notes sont héritées.
+
+**Les preuves.** `evidence.*` seulement si le fichier de preuves a une entrée pour **ton** id ; un
+autre membre de la lignée prend le trait estimé `lineage`. Pas de `compactPruning` quand la hauteur
+vient du pot (`heightLever: "pot"`) : mets-la dans `plant.heightCm.note`.
+
+**Le marché.** Une entrée par semencier (URL de la forme de base) ; `bestsellerRank` = rang du nom de
+la lignée dans `seed-bestsellers.json`, producteurs seulement ; `stability` seulement si une source la
+dit (le `stabilityHint` du relevé n'est qu'un indice) ; `proprietary: true` seulement si une source
+nomme l'obtenteur-semencier ; un obtenteur public va dans `identity.breeder`. F1 : fiche complète,
+`stability: "f1"`. `selectedAt` : recopié de `refs/variety-selected-at.json` si `confidence` vaut
+`breeder` ou `terroir`.
+
+**Les textes.** `name` = le nom du commerce bien écrit (« Barker's Hot »), jamais le titre de dossier
+de `variety-ids.json` ; `name.en` = le même nom. Alias = noms sous lesquels un semencier vend cette
+lignée, jamais un nom qui a son propre dossier. Un préfixe trompeur (« NuMex ») reste en alias et
+s'explique dans `identity.nameOrigin`. `highlights` = le fait sourcé le plus distinctif (prix,
+patrimoine, usage), jamais la note ni la taille. `related` = 2 à 4 fiches que les sources relient,
+sinon aucune. `plant.decorative` : 5 = prix d'ornement, 4 = trait ornemental décrit, sinon absent.
+**Fiche courte** : `closing` dit pourquoi (« un seul semencier, aucune source indépendante ») et
+invite à écrire.
 
 ---
 

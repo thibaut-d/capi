@@ -4,72 +4,64 @@
   "kind": "variety",
   "access": "free",
 
-  "name": { "fr": "<Nom de la variété>" },
+  "_mode-d-emploi": "Pars de « node scripts/variety-draft.mjs <slug> » (notes, marché, SHU recopiés), puis complète avec ce gabarit. Règles des cas limites : docs/content/REDACTION.md § 3.10. Pas d'images ici : une fiche se publie sans photo (REDACTION § 5 pour en ajouter). Supprime toutes les clés qui commencent par « _ ».",
+
+  "name": { "fr": "<Nom du commerce, bien écrit>", "en": "<le même nom>" },
   "subtitle": { "fr": "<Ce que c'est, une ligne>" },
   "tagline": { "fr": "<L'accroche, une ligne>" },
 
-  "images": {
-    "hero": "<slug>/hero.webp",
-    "plant": null,
-    "fruit": null,
-    "fruitCut": null,
-    "flower": null,
-    "potScale": null,
-    "seedling": null
-  },
-
-  "highlights": [{ "icon": "trophy", "text": { "fr": "<La particularité>" }, "value": "<chiffre court>" }],
-  "aliases": ["<Autre nom du commerce>"],
+  "highlights": [{ "icon": "trophy", "text": { "fr": "<Le fait sourcé le plus distinctif : prix, patrimoine, usage>" } }],
+  "aliases": ["<Autre nom sous lequel un semencier vend cette lignée>"],
   "related": [],
 
   "scores": {
-    "taste": { "score": 3, "label": { "fr": "<recopié de refs/scores/taste.json>" }, "why": { "fr": "<recopié>" }, "grade": "C", "caveat": { "fr": "<recopié>" }, "estimated": false },
-    "heat": { "score": 2, "label": { "fr": "<libellé de heatScale pour la borne basse de scovilleShu>" }, "why": { "fr": "<les SHU et leur source>" }, "grade": "D", "caveat": null, "estimated": false }
+    "_recopie": "Six notes recopiées au caractère près par scripts/variety-draft.mjs (packages/content/refs/scores/*.json) ; heat se lit sur la borne basse de chili.scovilleShu (REDACTION § 3.6). Une note absente du fichier ne s'écrit pas.",
+    "heat": { "score": 2, "label": { "fr": "<libellé de heatScale pour la borne basse>" }, "why": { "fr": "<N – M SHU annoncés (vendeurs)>" }, "grade": "D", "caveat": { "fr": "<chiffres de vendeurs, jamais mesurés>" }, "estimated": false }
   },
 
   "plant": {
-    "heightCm": { "range": [0, 0] },
+    "heightCm": { "range": [0, 0], "estimated": true, "basis": "vendor", "why": { "fr": "annoncé par <semencier> (« <citation> ») ; aucune mesure indépendante" } },
     "habit": { "text": { "fr": "<Port, deux mots>" }, "tag": "bushy" }
   },
 
   "fruit": {
-    "color": { "text": { "fr": "<Couleur mûre>" }, "tags": ["red"], "sequence": ["green", "red"] },
+    "color": { "text": { "fr": "<Vert → couleur mûre>" }, "tags": ["red"], "sequence": ["green", "red"] },
     "sizeCm": { "text": { "fr": "<0 – 0 cm>" }, "range": [0, 0] },
     "shape": { "text": { "fr": "<Forme, trois mots>" }, "tags": ["cone"] }
   },
 
   "taste": {
-    "aromas": { "text": { "fr": "<Arôme • arôme>" }, "tags": ["fruity"] },
+    "aromas": { "text": { "fr": "<Arôme • arôme>, ou « Arômes non décrits par les sources »" }, "tags": ["fruity"] },
     "sensation": { "text": { "fr": "<La brûlure, une ligne>" } },
     "uses": { "text": { "fr": "<Usages>" }, "tags": ["fresh"] }
   },
 
   "traits": {
-    "_les-trois-etats": "1. SOURCÉE : la valeur nue, et son chemin cité dans les « supports » d'une source (« maturationDays » ci-dessous). 2. ESTIMÉE : « estimated » + « basis » + « why », affichée « ~ valeur » avec sa raison (« coldTolerance » ci-dessous). 3. ABSENTE : le champ n'est pas écrit du tout — il n'y a volontairement ni « lightNeed », ni « pruningTolerance », ni « perennial » ici. Supprime cette ligne.",
-    "maturationDays": { "range": [0, 0], "from": "sowing" },
-    "coldTolerance": { "level": "medium", "estimated": true, "basis": "species", "why": { "fr": "estimé d'après l'espèce <espèce> : <le raisonnement, en clair>" } }
+    "_les-trois-etats": "1. SOURCÉE : la valeur nue, son chemin dans les « supports » d'une source (« maturationDays » ci-dessous, d'après une institution). 2. ESTIMÉE : « estimated » + « basis » (vendor, derived, lineage) + « why » (« frostTolerance » ci-dessous). 3. ABSENTE : le champ n'est pas écrit. Jamais d'estimation tirée de la seule espèce : le moteur a son tableau par espèce. Base des jours non dite → « transplant », estimé « vendor ».",
+    "maturationDays": { "range": [0, 0], "from": "transplant" },
+    "frostTolerance": { "level": "light", "minC": -2, "estimated": true, "basis": "lineage", "why": { "fr": "estimé d'après <fiche ou dossier de la lignée> : <le raisonnement, en clair>" } }
   },
 
   "strengths": [
-    { "icon": "basket", "text": { "fr": "<Point fort>" } },
-    { "icon": "taste", "text": { "fr": "<Point fort>" } },
-    { "icon": "leaf", "text": { "fr": "<Point fort>" } }
+    { "icon": "basket", "text": { "fr": "<Point fort sourcé>" } },
+    { "icon": "taste", "text": { "fr": "<Point fort sourcé>" } },
+    { "icon": "leaf", "text": { "fr": "<Point fort sourcé>" } }
   ],
   "weaknesses": [
-    { "icon": "ruler", "text": { "fr": "<Faiblesse>" } },
-    { "icon": "hourglass", "text": { "fr": "<Faiblesse>" } },
-    { "icon": "flame", "text": { "fr": "<Faiblesse>" } }
+    { "icon": "ruler", "text": { "fr": "<Faiblesse sourcée>" } },
+    { "icon": "hourglass", "text": { "fr": "<Faiblesse sourcée>" } },
+    { "icon": "magnifier", "text": { "fr": "Aucune source indépendante" } }
   ],
   "tips": [
-    { "icon": "pot", "text": { "fr": "<Conseil>" } },
-    { "icon": "chef", "text": { "fr": "<Conseil>" } },
-    { "icon": "droplet", "text": { "fr": "<Conseil>" } }
+    { "icon": "pot", "text": { "fr": "<Conseil sourcé>" } },
+    { "icon": "thermometer", "text": { "fr": "<Conseil sourcé>" } },
+    { "icon": "sun", "text": { "fr": "<Conseil sourcé>" } }
   ],
 
   "identity": {
     "origin": { "fr": "<Pays ou région d'origine>" }
   },
-  "closing": { "fr": "<La phrase de fin>" },
+  "closing": { "fr": "<La phrase de fin ; fiche courte : pourquoi elle est courte, puis « Tu la cultives ? Dis-nous ce que tu as vu. »>" },
 
   "market": {
     "stability": "unknown",
@@ -82,11 +74,12 @@
 
   "chili": {
     "species": "annuum",
-    "scovilleShu": { "range": [0, 0], "basis": "vendor" },
+    "scovilleShu": { "range": [0, 0], "basis": "vendor", "vendorRanges": [{ "supplierId": "<id>", "range": [0, 0] }] },
     "bellPepper": false
   },
 
   "sources": [
-    { "title": "<Titre de la source (éditeur)>", "url": "<URL ouverte et lue>", "supports": ["identity", "chili.scovilleShu", "traits.maturationDays"] }
+    { "title": "<Titre de la source (éditeur)>", "url": "<URL ouverte et lue>", "supports": ["identity", "traits.maturationDays"] },
+    { "title": "<Fiche produit (semencier)>", "url": "<URL de la fiche produit>", "supports": ["plant.heightCm", "chili.scovilleShu", "scores.heat", "market.suppliers"] }
   ]
 }

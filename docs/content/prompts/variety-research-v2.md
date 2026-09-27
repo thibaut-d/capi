@@ -82,15 +82,24 @@ Produis le JSON de `content/varieties/<id>.json` selon
 [variety-card-structure.md § 4](../variety-card-structure.md) **sans** `scores` (dérivées), avec :
 `id`, `crop`, `kind`, `name`, `subtitle`, `tagline`, `highlights` (1-2), `aliases`, `related`
 (2-4 ids), `plant`, `fruit` (avec `color.sequence`), `taste` (`aromas.tags` ⊆ `aromaTag`),
-`traits` (chaque trait avec `level` et/ou valeur, et `why` pour lumière, froid, hauteur, pot),
-`estimated[]`, `strengths`, `weaknesses`, `tips`, `identity` (+ `originPoint`, `selectedAt`),
-`lineage` si la fiche est un `variant`, `forms[]`, `closing`, `market` (sans `tier`, calculé),
-`chili` (`species`, `scovilleShu` avec `basis` et `vendorRanges`, `bellPepper`, `burn`,
-`reproduction`), `sources[]` (chaque source : titre, URL, ce qu'elle soutient, droits).
+`traits` (chaque trait avec `level` et/ou valeur), `strengths`, `weaknesses`, `tips`, `identity`
+(+ `originPoint`, `selectedAt`), `lineage` si la fiche est un `variant`, `forms[]`, `closing`,
+`market` (sans `tier`, calculé), `chili` (`species`, `scovilleShu` avec `basis` et `vendorRanges`,
+`bellPepper`, `burn`, `reproduction`), `sources[]` (chaque source : titre, URL, ce qu'elle soutient
+dans `supports`).
 
-Champs que tu ne remplis pas : `scores`, `evidence` (générés) ; `images` (TODO-IMAGES) ;
-`market.tier` (calculé). Une valeur inconnue est **absente**, jamais devinée ; une valeur estimée
-est listée dans `estimated[]`.
+Champs que tu ne remplis pas : `scores` (recopiés par `node scripts/variety-draft.mjs <slug>`,
+jamais rédigés), `evidence` (fichiers de preuves) ; `images` (TODO-IMAGES) ; `market.tier`
+(calculé). **Les trois états** (révision du 2026-09-27 ; la liste `estimated[]` est retirée depuis
+le 2026-09-23) : une valeur est **sourcée** (nue, citée par une source), **estimée** (sur la valeur
+même : `estimated: true`, `basis` = `vendor` · `derived` · `lineage`, `why` en clair) ou **absente**.
+Pas d'estimation tirée de la seule espèce sur un trait : le moteur a son tableau par espèce.
+
+**Cas limites** (forme ou fiche séparée, base des jours à maturité, SHU contradictoires, espèce
+contestée, alias, F1, fiche courte, `related`, `highlights`) : applique
+[REDACTION.md § 3.10](../REDACTION.md) ; le détail et les exemples sont dans
+[variety-factory-notes.md](../variety-factory-notes.md). Un cas absent de ces deux documents ne se
+tranche pas seul : la valeur douteuse reste absente et le cas va dans le rapport.
 
 ## 4 — Ce que tu ne fais pas
 
