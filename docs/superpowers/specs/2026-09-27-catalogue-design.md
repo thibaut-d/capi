@@ -37,6 +37,19 @@ le moteur ; tout dans l'application — invisible des moteurs de recherche).
 Tout · Variétés · Guide (décision du propriétaire : « les deux avec un seul champ plus un filtre »).
 « Tout » par défaut.
 
+**Une barre de recherche visible en haut des pages Variétés et Guide** (décision du propriétaire,
+2026-09-27 : « l'utilisateur s'attend à en trouver une ici »). C'est le même composant que le champ
+de l'en-tête, en grand, placé sous le titre de la page et **avant** la grille ou le sommaire, pas
+une icône ni un lien vers `/recherche` :
+- sur `/<lang>/varietes` (et les classements, les familles), portée **Variétés** présélectionnée ;
+  la frappe filtre les cartes de la page en place (même îlot que les filtres, § 4), sans changer
+  de page, et « Voir aussi dans le guide ›» mène à la recherche complète ;
+- sur `/<lang>/guide` et ses pages, portée **Guide** présélectionnée ; les résultats s'affichent
+  sous le champ, « Voir aussi les variétés ›» bascule la portée ;
+- la portée reste modifiable d'un geste ; le texte tapé est gardé en passant d'une page à l'autre
+  (adresse `?q=`) ;
+- sans JavaScript, le champ est un formulaire qui envoie vers `/<lang>/recherche?q=…&portee=…`.
+
 **Variétés** — un index de noms construit au build : `name` (toutes langues), `aliases`,
 `forms[].name`, familles.
 - Normalisation : minuscules, sans accents (NFD), sans ponctuation, sans les mots vides « piment »,
