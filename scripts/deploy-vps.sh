@@ -34,5 +34,15 @@ else
 fi
 
 ln -s "releases/$RELEASE" "$STAGE_DIR/current"
-rsync -l --rsh="$RSH" "$STAGE_DIR/current" "$REMOTE:current"
+# On synchronise le *contenu* de STAGE_DIR (qui ne contient que le lien) vers la racine : rsync
+# remplace alors le lien `current` existant. Viser `…:current` directement ferait entrer rsync dans
+# le dossier pointé et y déposer le nouveau lien (constaté au premier déploiement de la CI).
+rsync -rl --include=current --exclude='*' --rsh="$RSH" "$STAGE_DIR/" "$REMOTE:./"
+
+# Vérification : on relit la cible du lien sur le serveur (rrsync permet --list-only).
+LIVE="$(rsync -l --list-only --rsh="$RSH" "$REMOTE:current" | sed -n 's/.* -> //p')"
+if [ "$LIVE" != "releases/$RELEASE" ]; then
+  echo "Échec de la bascule : current pointe sur « $LIVE », attendu « releases/$RELEASE »." >&2
+  exit 1
+fi
 echo "En ligne : releases/$RELEASE"
