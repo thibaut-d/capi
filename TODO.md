@@ -44,14 +44,23 @@ et les setups.
 
 Passer d'un `sources/guide/varietes/<slug>/sources.md` à une fiche JSON v4 valide, de façon fiable
 et répétable, puis confier la série à un modèle moins cher.
-1. [ ] Cinq fiches pilotes de familles différentes (Aji Charapita, Rocoto Turbo Pube, Black Pearl +
+1. [x] *(2026-09-27 : `aji-charapita`, `rocoto-turbo-pube`, `black-pearl` + `psychedelic-black-pearl`,
+   `rawit`, `barkers-hot` — six fiches valides au premier passage, 0 valeur sans provenance ; rendu non
+   vérifié par capture)* Cinq fiches pilotes de familles différentes (Aji Charapita, Rocoto Turbo Pube, Black Pearl +
    Psychedelic Black Pearl, Rawit, une variété rare à un seul semencier) : chaque cas limite tranché
    (forme ou fiche séparée, F1, `infoOnly`, valeur estimée, fiche pauvre qui dit pourquoi).
-2. [ ] Mettre à jour la notice [REDACTION.md](docs/content/REDACTION.md), les gabarits et le prompt
+   Journal des cas et huit questions pour le propriétaire :
+   [variety-factory-notes.md](docs/content/variety-factory-notes.md) § 10.
+2. [x] *(2026-09-27 : REDACTION § 3.3 et § 3.10, prompt v2, gabarit et son readme ; brouillon
+   mécanique `scripts/variety-draft.mjs`)* Mettre à jour la notice [REDACTION.md](docs/content/REDACTION.md), les gabarits et le prompt
    [variety-research-v2.md](docs/content/prompts/variety-research-v2.md) avec ce que les pilotes ont
    appris, jusqu'à ce qu'une fiche sorte valide sans reprise.
-3. [ ] Plan de fabrication en série : lots, ordre de priorité (`variety-ids.json`), contrôle de
+3. [x] *(2026-09-27 : [2026-09-27-variety-factory.md](docs/superpowers/plans/2026-09-27-variety-factory.md),
+   ordre par `scripts/variety-batches.mjs`)* Plan de fabrication en série : lots, ordre de priorité (`variety-ids.json`), contrôle de
    qualité par échantillon, critère d'arrêt d'un lot.
+4. [ ] Réponses du propriétaire aux questions de variety-factory-notes.md § 10 (espèce contestée,
+   estimations d'espèce sur Bishop's Crown et Carolina Reaper, champs obligatoires sans « inconnu »,
+   `proprietary` à trois états…) ; elles n'empêchent pas de lancer la série.
 
 ### P3 — Spec du catalogue (feature 2)
 
@@ -103,7 +112,13 @@ Ensuite :
 - chantiers 3 et 4 : collectes de preuves par axe ;
 - chantier 5 : ERA5 et HadUK-Grid, dès que les comptes existent ;
 - reliquats du socle (chantier 0) ;
-- fabrication des fiches en série, une fois P2 fini ;
+- **fabrication des fiches en série** (P2 fini le 2026-09-27) — dans une session Sonnet : « Exécute
+  le plan docs/superpowers/plans/2026-09-27-variety-factory.md, lot par lot, jusqu'à son critère
+  d'arrêt ou à la fin de la priorité 1 ». Règles : lots de 20 donnés par
+  `node scripts/variety-batches.mjs 20` ; gate vert et contrôle de deux fiches par un second agent
+  avant chaque commit ; plus de 2 fiches sur 20 avec une valeur non sourcée présentée comme un fait
+  ⇒ arrêt et compte rendu (c'est la notice qu'on corrige) ; journal
+  `docs/content/variety-factory-log.md` ; revue finale par un modèle avancé sur 30 fiches ;
 - Reddit et images : Codex ([TODO-CODEX.md](TODO-CODEX.md)).
 
 ---
