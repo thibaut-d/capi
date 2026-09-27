@@ -60,13 +60,13 @@ et répétable, puis confier la série à un modèle moins cher.
    avec les plus proches, fiches « connue, introuvable dans le commerce ».
 2. [x] Filtres, tris, classements et comparaison, qui lisent seulement la carte et l'index léger.
 3. [x] Place des familles (chantier 6) dans la recherche et la navigation.
-4. [ ] Plan d'exécution en petites tâches, pour Sonnet.
+4. [x] *(2026-09-27)* Plan d'exécution : [2026-09-27-catalogue.md](docs/superpowers/plans/2026-09-27-catalogue.md) (onze tâches) — exécution pour Sonnet.
 
 ### P4 — Spec « parcours utilisateur » (features 3, 5 et 8)
 
 1. [x] *(2026-09-27 : design validé, spec [2026-09-27-grower-journey-design.md](docs/superpowers/specs/2026-09-27-grower-journey-design.md) — deux portes pour un plant, semis groupé puis plants individuels, un seul cœur, accueil « Mes plantes », rien n'est jamais demandé, un jardin par appareil)* Mes graines (❤️ / 📦), emplacements (libre → planté) et suivi des plants (phases, photos,
    timeline), conçus ensemble comme un seul parcours, de Découvrir à Suivre (vision § 1).
-2. [ ] Plan d'exécution en petites tâches, pour Sonnet.
+2. [x] *(2026-09-27)* Plan d'exécution : [2026-09-27-grower-journey.md](docs/superpowers/plans/2026-09-27-grower-journey.md) (dix tâches) — exécution pour Sonnet.
 
 ### Réponses attendues du propriétaire (courtes, hors Opus)
 
@@ -90,6 +90,10 @@ cette exécution :
 - les tâches 13 et 14 (écrans) restent « écrites, non vérifiées » jusqu'à ce que le propriétaire ait
   vu les captures ;
 - à la fin, une revue de l'ensemble par un modèle avancé (`superpowers:requesting-code-review`).
+
+Puis, **dans cet ordre** (chaque plan suppose le précédent exécuté), mêmes règles, même consigne :
+2. [docs/superpowers/plans/2026-09-27-catalogue.md](docs/superpowers/plans/2026-09-27-catalogue.md) — recherche, filtres, classements, comparaison ;
+3. [docs/superpowers/plans/2026-09-27-grower-journey.md](docs/superpowers/plans/2026-09-27-grower-journey.md) — Mes graines, semis, mur « Mes plantes », photos, emplacements.
 
 Ensuite :
 - les trois seuils estimés du moteur à sourcer (semis tôt, abri, niveaux de lumière) : chercher une
