@@ -708,8 +708,8 @@ statiques) + R2 ; `de` avant `es`. Plan d'implémentation :
 9. [x] Tests de la spec § 9.9 (contenu, domaine, dépôt sur fake-indexeddb, `RatingRow`, `SetupForm`, parcours Playwright hors ligne).
 10. [x] `AGENTS.md`, `CLAUDE.md`, `SPEC.md`, `README.md`, six ADR, déploiement Cloudflare Workers de `main`.
 
-**Questions ouvertes.** ~~Nom public et domaine~~ Brindilo (ADR 0007, 2026-09-27) ; ~~police~~ Luciole (2026-09-27) ; police
-définitive (Atkinson Hyperlegible ou Luciole) ; position → zone hors ligne (feature 6).
+**Questions ouvertes.** ~~Nom public et domaine~~ Brindilo (ADR 0007, 2026-09-27) ; police de lecture : Luciole (2026-09-27) ;
+position → zone hors ligne (feature 6).
 
 **Livré le 2026-09-21** (commits 8350e29..052c3a5, revue finale propre). Actions du propriétaire :
 compte Cloudflare, `wrangler login`, `pnpm run deploy`, secret `CLOUDFLARE_API_TOKEN` et variable
