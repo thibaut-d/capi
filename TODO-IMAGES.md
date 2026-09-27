@@ -80,43 +80,43 @@ chiffre, aucune lettre dans l'image**, pas de mascotte, pas de décor de fond ; 
 #### Page « De la graine au fruit »
 
 ### guide/le-cycle-complet-du-piment/le-voyage.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Une frise horizontale de cinq petites scènes alignées de gauche à droite sur une même ligne de sol, sans flèche ni séparation : une graine beige en forme de virgule posée sur la terre ; une plantule avec deux feuilles rondes ; un jeune plant en pot avec quelques vraies feuilles pointues ; une plante plus haute portant une petite fleur blanche à cinq pétales ; la même plante portant un piment vert allongé et un piment rouge vif. Chaque étape est un peu plus grande que la précédente.
 
 ### guide/le-cycle-complet-du-piment/la-graine-germe.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Coupe transversale de terreau sombre et humide, vue en tranche : une graine de piment beige, plate, ouverte ; une fine racine blanche en sort et descend vers le bas ; au-dessus, une tige vert pâle courbée en crosse perce la surface, ses deux premières feuilles rondes encore serrées. Légère lueur chaude orangée.
 
 ### guide/le-cycle-complet-du-piment/le-jeune-plant.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Un godet carré de 7 cm posé près d'une fenêtre lumineuse suggérée par un rectangle de lumière douce ; dedans, un jeune plant de piment d'environ trois fois la hauteur du godet : en bas, deux petites feuilles rondes et lisses ; au-dessus, deux ou trois paires de vraies feuilles plus grandes, ovales et pointues, bien vertes. Tige droite et trapue.
 
 ### guide/le-cycle-complet-du-piment/la-plante-grandit.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Un plant de piment touffu dans un grand pot en terre cuite : la tige principale monte puis se sépare en deux branches en forme de Y ; exactement à cet endroit, à la fourche, une seule petite fleur blanche en bouton. Beaucoup de feuilles vertes ovales et pointues, aucune autre fleur, aucun fruit.
 
 ### guide/le-cycle-complet-du-piment/les-fleurs.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Gros plan : une main d'enfant tient un pinceau doux dont la pointe touche le cœur d'une fleur de piment blanche à cinq pétales, tournée vers le bas ; une fine poussière jaune de pollen brille sur la pointe du pinceau ; une deuxième fleur ouverte attend à côté sur la même branche.
 
 ### guide/le-cycle-complet-du-piment/le-fruit-vert.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Une branche de piment vue de côté portant trois fruits verts de tailles croissantes, de gauche à droite : un tout petit fruit encore coiffé des restes secs de la fleur, un fruit à mi-longueur, un fruit à sa longueur finale, lisse et brillant. Tous sont du même vert franc, aucun n'est coloré.
 
 ### guide/le-cycle-complet-du-piment/le-fruit-mur.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Quatre piments de même forme et de même taille alignés de gauche à droite pour montrer la maturation : vert franc ; vert avec une zone qui brunit ; brun-rouge ; rouge vif brillant. À droite, une main d'enfant cueille le piment rouge en tenant la queue, avec de petits ciseaux.
