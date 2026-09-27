@@ -116,7 +116,10 @@ et répétable, puis confier la série à un modèle moins cher.
   **Action du propriétaire** : réserver les quatre domaines ; conseil en propriété industrielle
   avant tout dépôt de marque (marques voisines « Brindille »). **Pour Sonnet** : nom affiché dans le
   site et le manifeste PWA (ADR 0007, « Conséquences »).
-- [ ] Actions de compte : Cloudflare (déploiement), compte CDS (ERA5 pour les 441 villes sans station).
+- [x] Hébergement : **VPS OVH du propriétaire, retenu le 2026-09-27** ([ADR 0008](docs/decisions/0008-hebergement-vps-ovh.md),
+  remplace Cloudflare) ; domaines .com et .fr chez OVH, sans offre d'hébergement mutualisé.
+  Reste : relevé du serveur avec l'accord du propriétaire, puis déploiement rsync par la CI (Sonnet).
+- [ ] Compte Copernicus CDS (ERA5 pour les 441 villes sans station).
 
 ### Exécution — un modèle moins cher suffit
 
