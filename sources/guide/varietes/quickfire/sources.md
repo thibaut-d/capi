@@ -10,6 +10,17 @@
   · Pages : « Identité », « Culture »
   · Ce qu'on y prend : confirmation de l'obtenteur (Tozer Seeds), lauréat AAS Winner 2022, récolte possible dès 50 jours après semis, port très compact adapté au rebord de fenêtre le plus petit, semis possible toute l'année, au moins 3 mois de récolte en cueillant régulièrement.
 
+## Lectures pour la fiche (2026-09-28)
+- [Quickfire](https://tummelstachili.com/capsicum-frutescens/quickfire/) — Tummelsta Chili, anglais, fiche produit (semencier, niveau D)
+  · Droits : **inspiration seule**
+  · Pages : « Identité », « Force », « Culture »
+  · Ce qu'on y prend : « 45 000 SHU » (5/10 « Hot ») — le relevé automatique disait 40 000-50 000 ; espèce annoncée *C. frutescens* (AAS dit *annuum*, qui l'emporte) ; 15-30 cm ; 65-100 j ; fruits pointus de 3-4 cm, rouges, dressés « toward the sky » ; « fruity flavor profile… immediate heat » ; « modern hybrid » ; « some ornamental quality » ; facile.
+- [Tozer Seeds](https://www.tozerseeds.com/) — page d'accueil de l'obtenteur
+  · Droits : **inspiration seule**
+  · Pages : « Identité »
+  · Ce qu'on y prend : « Registered office: Tozer Seeds Ltd. Pyports, Downside Bridge Road, Cobham, Surrey » — obtenteur britannique.
+- Relecture de la fiche AAS (2026-09-28) : 65 j depuis le semis, 50 j depuis le repiquage ; 6 pouces de haut ; fruit de 1,7 pouce, conique, rouge ; 77-86 °F à la germination, ≈ 14 j ; plein soleil ; juges : « Tremendous yield », « quite attractive », « The mature fruit had a good flavor and was darn hot ».
+
 ## Note de correction
 La fiche brouillon de l'app indique « AAS Winner 2022 » dans plusieurs cartes mais aussi « All-America Selections 2013 » dans la consigne de recherche : les deux sources officielles (AAS et Tozer Seeds) confirment **2022**, pas 2013. À corriger dans le contenu final.
 

@@ -1,0 +1,98 @@
+{
+  "id": "jalapeno-pot-a-peno",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+
+  "name": { "fr": "Pot-a-Peño", "en": "Pot-a-Peño" },
+  "subtitle": { "fr": "Un jalapeño nain, fait pour le pot" },
+  "tagline": { "fr": "Le jalapeño du balcon, piquant doux." },
+
+  "highlights": [{ "icon": "trophy", "text": { "fr": "Prix All-America Selections" }, "value": "2021" }],
+  "aliases": ["Jalapeño Pot-a-Peño", "Jalapeno Pot-a-peno", "Pot-a-peno"],
+  "related": [],
+
+  "scores": {
+    "taste": { "score": 3, "label": { "fr": "Bon" }, "why": { "fr": "3 — Bon · patrimoine ou cuisine de référence (All-America Selections (jury d'essais indépendants))" }, "grade": "C", "caveat": { "fr": "une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation" }, "estimated": false },
+    "heat": { "score": 2, "label": { "fr": "Piquant léger" }, "why": { "fr": "5 000 SHU annoncés (Tummelsta Chili)" }, "grade": "D", "caveat": { "fr": "chiffre d'un seul vendeur, jamais mesuré ; le jury AAS parle d'un piquant doux, pas écrasant" }, "estimated": false },
+    "earliness": { "score": 5, "label": { "fr": "Très précoce" }, "why": { "fr": "5 — Très précoce · ≈ 63 j plantation → mûr (médiane de 1 chiffre)" }, "grade": "A", "caveat": null, "estimated": false },
+    "ease": { "score": 4, "label": { "fr": "Facile" }, "why": { "fr": "4 — Facile · espèce annuum (4) · témoignages indépendants favorables (All-America Selections (jury d'essais indépendants)) +1" }, "grade": "C", "caveat": { "fr": "un seul témoignage indépendant (All-America Selections (jury d'essais indépendants))" }, "estimated": false },
+    "productivity": { "score": 4, "label": { "fr": "Productif" }, "why": { "fr": "4 — Productif · tendance « productif » (All-America Selections (jury d'essais indépendants))" }, "grade": "C", "caveat": { "fr": "aucun comptage, seulement une tendance" }, "estimated": false },
+    "smallContainer": { "score": 3, "label": { "fr": "Pot moyen ~" }, "why": { "fr": "3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété" }, "estimated": false },
+    "pruning": { "score": 4, "label": { "fr": "Tient bas" }, "why": { "fr": "4 — Tient bas · tient 34 cm sans taille (All-America Selections)" }, "grade": "C", "caveat": { "fr": "tient bas sans taille : aucune preuve de production après coupe ; À la limite haute d'une étagère de 45 cm ; un pincement probablement suffisant (non documenté)" }, "estimated": false }
+  },
+
+  "plant": {
+    "heightCm": { "range": [30, 38], "note": { "fr": "30 à 50 cm annoncés par Tummelsta Chili" } },
+    "habit": { "text": { "fr": "Buisson compact en dôme" }, "tag": "compact" }
+  },
+
+  "fruit": {
+    "color": { "text": { "fr": "Vert, puis rouge si on attend" }, "tags": ["green", "red"], "sequence": ["green", "red"] },
+    "sizeCm": { "text": { "fr": "7,5 – 10 cm" }, "range": [7.5, 10] },
+    "shape": { "text": { "fr": "Jalapeño, cône pointu" }, "tags": ["cone"] }
+  },
+
+  "taste": {
+    "aromas": { "text": { "fr": "Jalapeño classique en vert • sucré et épicé en rouge" }, "tags": ["sweet", "fruity"] },
+    "sensation": { "text": { "fr": "Piquant doux, pas écrasant" } },
+    "uses": { "text": { "fr": "Cru, dans tout plat à relever" }, "tags": ["fresh", "cooked"] }
+  },
+
+  "traits": {
+    "maturationDays": { "range": [60, 65], "from": "transplant" },
+    "potRecommendedL": { "range": [6, 15], "estimated": true, "basis": "derived", "why": { "fr": "AAS recommande un pot de 10 à 12 pouces (25 à 30 cm de diamètre) ; volume converti pour un pot courant de ce diamètre, 6 à 15 L selon sa forme" } }
+  },
+
+  "strengths": [
+    { "icon": "pot", "text": { "fr": "Fait pour le pot et le patio" } },
+    { "icon": "clock", "text": { "fr": "Plus précoce que les autres jalapeños" } },
+    { "icon": "basket", "text": { "fr": "Beaucoup de fruits, cueillette facile" } }
+  ],
+  "weaknesses": [
+    { "icon": "flame", "text": { "fr": "Piquant jamais mesuré" } },
+    { "icon": "ruler", "text": { "fr": "Taille du fruit : sources en désaccord" } },
+    { "icon": "magnifier", "text": { "fr": "Un seul essai indépendant" } }
+  ],
+  "tips": [
+    { "icon": "pot", "text": { "fr": "Un pot de 25-30 cm de diamètre" } },
+    { "icon": "basket", "text": { "fr": "Cueille vert dès 45-50 jours" } },
+    { "icon": "taste", "text": { "fr": "Laisse rougir pour un goût plus sucré" } },
+    { "icon": "sun", "text": { "fr": "Donne-lui le plein soleil" } }
+  ],
+
+  "identity": {
+    "origin": { "fr": "États-Unis (PanAmerican Seed, Illinois)" }
+  },
+  "closing": { "fr": "Le jalapeño du balcon : doux, précoce, sans tuteur." },
+
+  "market": {
+    "stability": "f1",
+    "proprietary": true,
+    "breeder": { "name": "PanAmerican Seed" },
+    "suppliers": [
+      { "id": "tummelsta", "role": "producer", "url": "https://tummelstachili.com/capsicum-annuum/jalapeno-pot-a-peno/", "seen": "2026-09-22" },
+      { "id": "svenskafron", "role": "producer", "url": "https://xn--svenskafrn-mcb.se/produkt/jalapeno-pot-a-peno/", "seen": "2026-09-22" },
+      { "id": "reddragon", "role": "producer", "url": "https://www.reddragonseeds.co.uk/shop/pot-a-peno-chilli-seeds/", "seen": "2026-09-22" }
+    ],
+    "tier": "common"
+  },
+
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [5000, 5000],
+      "basis": "vendor",
+      "vendorRanges": [
+        { "supplierId": "tummelsta", "range": [5000, 5000] }
+      ]
+    },
+    "bellPepper": false
+  },
+
+  "sources": [
+    { "title": "Pepper Pot-a-peno F1 (All-America Selections)", "url": "https://all-americaselections.org/product/pepper-pot-a-peno/", "supports": ["highlights", "identity", "chili.species", "scores.taste", "scores.heat", "market.stability", "market.breeder", "market.proprietary", "plant", "fruit", "taste", "traits.maturationDays", "traits.potRecommendedL", "strengths", "weaknesses", "tips"] },
+    { "title": "Jalapeno Pot-a-peno (Tummelsta Chili)", "url": "https://tummelstachili.com/capsicum-annuum/jalapeno-pot-a-peno/", "supports": ["aliases", "chili.scovilleShu", "scores.heat", "plant.heightCm", "taste.aromas", "weaknesses", "market.suppliers"] },
+    { "title": "PanAmerican Seed (siège, West Chicago, Illinois)", "url": "https://www.panamseed.com/", "supports": ["identity.origin"] }
+  ]
+}

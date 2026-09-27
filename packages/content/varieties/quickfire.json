@@ -1,0 +1,99 @@
+{
+  "id": "quickfire",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+
+  "name": { "fr": "Quickfire", "en": "Quickfire" },
+  "subtitle": { "fr": "Le petit piment thaï qui va vite" },
+  "tagline": { "fr": "Un plant de 15 cm, des fruits qui piquent fort." },
+
+  "highlights": [{ "icon": "trophy", "text": { "fr": "Prix All-America Selections" }, "value": "2022" }],
+  "aliases": [],
+  "related": [],
+
+  "scores": {
+    "taste": { "score": 3, "label": { "fr": "Bon" }, "why": { "fr": "3 — Bon · patrimoine ou cuisine de référence (All-America Selections (jury d'essais indépendants))" }, "grade": "C", "caveat": { "fr": "une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation" }, "estimated": false },
+    "heat": { "score": 3, "label": { "fr": "Fort" }, "why": { "fr": "≈ 40 000 SHU annoncés par All-America Selections, 45 000 par Tummelsta Chili" }, "grade": "D", "caveat": { "fr": "jamais mesurés ; le jury AAS le dit « darn hot », très piquant" }, "estimated": false },
+    "earliness": { "score": 5, "label": { "fr": "Très précoce" }, "why": { "fr": "5 — Très précoce · ≈ 50 j plantation → mûr (médiane de 1 chiffre)" }, "grade": "A", "caveat": { "fr": "base non dite ; écarté comme douteux : -10 j (Tozer Seeds (obtenteur))" }, "estimated": false },
+    "ease": { "score": 4, "label": { "fr": "Facile" }, "why": { "fr": "4 — Facile · espèce annuum (4) · témoignages indépendants favorables (All-America Selections (jury d'essais indépendants)) +1" }, "grade": "C", "caveat": { "fr": "un seul témoignage indépendant (All-America Selections (jury d'essais indépendants))" }, "estimated": false },
+    "productivity": { "score": 4, "label": { "fr": "Productif" }, "why": { "fr": "4 — Productif · tendance « productif » (All-America Selections (jury d'essais indépendants))" }, "grade": "C", "caveat": { "fr": "aucun comptage, seulement une tendance" }, "estimated": false },
+    "smallContainer": { "score": 4, "label": { "fr": "Petit pot ~" }, "why": { "fr": "4~ — Petit pot · estimé d'après l'espèce et la taille du fruit (annuum, fruits small)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété" }, "estimated": false },
+    "pruning": { "score": 4, "label": { "fr": "Tient bas" }, "why": { "fr": "4 — Tient bas · tient 15 cm sans taille (All-America Selections)" }, "grade": "C", "caveat": { "fr": "tient bas sans taille : aucune preuve de production après coupe ; Essais extérieurs AAS, pleine lumière ; sous LED faible la plante peut filer" }, "estimated": false }
+  },
+
+  "plant": {
+    "heightCm": { "range": [15, 15], "note": { "fr": "15 à 30 cm annoncés par Tummelsta Chili" } },
+    "habit": { "text": { "fr": "Buisson compact, trapu" }, "tag": "compact" },
+    "decorative": { "score": 4, "label": { "fr": "Plant ornemental" } }
+  },
+
+  "fruit": {
+    "color": { "text": { "fr": "Rouge vif à maturité" }, "tags": ["red"] },
+    "sizeCm": { "text": { "fr": "≈ 4,3 cm" }, "range": [4.3, 4.3] },
+    "shape": { "text": { "fr": "Petit cône pointu, dressé" }, "tags": ["cone"] }
+  },
+
+  "taste": {
+    "aromas": { "text": { "fr": "Peu décrits : « bonne saveur » (jury AAS), fruité (vendeur)" }, "tags": ["fruity"] },
+    "sensation": { "text": { "fr": "Très piquant, dès la première bouchée" } },
+    "uses": { "text": { "fr": "Cuisine thaïe et d'Asie du Sud-Est, pot décoratif" }, "tags": ["ornamental"] }
+  },
+
+  "traits": {
+    "maturationDays": { "range": [50, 50], "from": "transplant" }
+  },
+
+  "strengths": [
+    { "icon": "basket", "text": { "fr": "Récolte énorme selon le jury" } },
+    { "icon": "window", "text": { "fr": "Tient sur un rebord de fenêtre" } },
+    { "icon": "leaf", "text": { "fr": "Plant trapu, sans tuteur" } },
+    { "icon": "clock", "text": { "fr": "Au moins trois mois de récolte" } }
+  ],
+  "weaknesses": [
+    { "icon": "flame", "text": { "fr": "Pique fort : « darn hot »" } },
+    { "icon": "taste", "text": { "fr": "Arômes peu décrits" } },
+    { "icon": "magnifier", "text": { "fr": "Un seul essai indépendant" } }
+  ],
+  "tips": [
+    { "icon": "thermometer", "text": { "fr": "Fais germer à 25-30 °C" } },
+    { "icon": "sun", "text": { "fr": "Donne-lui le plein soleil" } },
+    { "icon": "basket", "text": { "fr": "Cueille souvent : il produit plus longtemps" } },
+    { "icon": "timer", "text": { "fr": "Sème à tout moment pour la fenêtre" } }
+  ],
+
+  "identity": {
+    "origin": { "fr": "Royaume-Uni (Tozer Seeds, Surrey)" }
+  },
+  "closing": { "fr": "Pour récolter vite, si tu aimes quand ça pique." },
+
+  "market": {
+    "stability": "f1",
+    "proprietary": true,
+    "breeder": { "name": "Tozer Seeds" },
+    "suppliers": [
+      { "id": "tummelsta", "role": "producer", "url": "https://tummelstachili.com/capsicum-frutescens/quickfire/", "seen": "2026-09-22" },
+      { "id": "svenskafron", "role": "producer", "url": "https://xn--svenskafrn-mcb.se/produkt/quickfire/", "seen": "2026-09-22" }
+    ],
+    "tier": "specialty"
+  },
+
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [40000, 45000],
+      "basis": "vendor",
+      "vendorRanges": [
+        { "supplierId": "tummelsta", "range": [45000, 45000] }
+      ]
+    },
+    "bellPepper": false
+  },
+
+  "sources": [
+    { "title": "Pepper Quickfire F1 (All-America Selections)", "url": "https://all-americaselections.org/product/pepper-quickfire/", "supports": ["highlights", "identity", "chili.species", "chili.scovilleShu", "scores.heat", "scores.taste", "market.stability", "market.breeder", "market.proprietary", "plant", "fruit", "taste", "traits.maturationDays", "strengths", "weaknesses", "tips"] },
+    { "title": "Chilli Pepper Quickfire (Tozer Seeds, obtenteur)", "url": "https://www.tozerseeds.com/product/chilli-pepper-quickfire/", "supports": ["identity", "market.breeder", "strengths", "tips"] },
+    { "title": "Tozer Seeds (siège, Cobham, Surrey)", "url": "https://www.tozerseeds.com/", "supports": ["identity.origin"] },
+    { "title": "Quickfire (Tummelsta Chili)", "url": "https://tummelstachili.com/capsicum-frutescens/quickfire/", "supports": ["chili.scovilleShu", "scores.heat", "plant.heightCm", "plant.decorative", "fruit.shape", "taste.aromas", "taste.sensation", "market.suppliers"] }
+  ]
+}

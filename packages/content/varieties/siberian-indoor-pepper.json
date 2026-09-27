@@ -1,0 +1,109 @@
+{
+  "id": "siberian-indoor-pepper",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+
+  "name": { "fr": "Siberian Indoor Pepper", "en": "Siberian Indoor Pepper" },
+  "subtitle": { "fr": "Le piment d'appartement, fait pour la fenêtre" },
+  "tagline": { "fr": "Il fleurit l'hiver, même sans lampe." },
+
+  "highlights": [{ "icon": "window", "text": { "fr": "Fleurit et noue l'hiver derrière une fenêtre, sans lampe" } }],
+  "aliases": ["Grandpa's Siberian Home Pepper", "Siberian Home"],
+  "related": [],
+
+  "scores": {
+    "heat": { "score": 2.5, "label": { "fr": "Piquant" }, "why": { "fr": "15 000 – 30 000 SHU annoncés (Fatalii Seeds) ; 7 sur 10 pour deux cultivateurs et SpiceGarden, « comme un cayenne » pour Magic Garden Seeds" }, "grade": "D", "caveat": { "fr": "chiffre d'un seul vendeur, jamais mesuré" }, "estimated": false },
+    "ease": { "score": 4, "label": { "fr": "Facile ~" }, "why": { "fr": "4~ — Facile · espèce annuum (4)" }, "grade": "E", "caveat": { "fr": "note d'espèce (~)" }, "estimated": false },
+    "productivity": { "score": 4, "label": { "fr": "Productif" }, "why": { "fr": "4 — Productif · ≈ 80 fruits par plant (enibas), fruits small" }, "grade": "B", "caveat": null, "estimated": false },
+    "smallContainer": { "score": 5, "label": { "fr": "Minuscule pot" }, "why": { "fr": "5 — Minuscule pot · fruits mûrs en 2 L (Abramis (Heiko), Südhanggriller)" }, "grade": "B", "caveat": null, "estimated": false },
+    "pruning": { "score": 4, "label": { "fr": "Tient bas ~" }, "why": { "fr": "4~ — Tient bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits small)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété" }, "estimated": false }
+  },
+
+  "plant": {
+    "heightCm": { "range": [45, 60], "note": { "fr": "mesuré par deux cultivateurs ; les vendeurs annoncent 50 à 80 cm, jusqu'à 120 cm chez Magic Garden Seeds" } },
+    "habit": { "text": { "fr": "Buissonnant, compact" }, "tag": "bushy" }
+  },
+
+  "fruit": {
+    "color": { "text": { "fr": "Vert → rouge" }, "tags": ["red"], "sequence": ["green", "red"] },
+    "sizeCm": { "text": { "fr": "2 – 3 cm" }, "range": [2, 3] },
+    "shape": { "text": { "fr": "Petit cône dressé" }, "tags": ["cone"] }
+  },
+
+  "taste": {
+    "aromas": { "text": { "fr": "Paprika sucré, fruité • peu marquant pour d'autres cultivateurs" }, "tags": ["sweet", "fruity"] },
+    "sensation": { "text": { "fr": "Franchement piquant, plus que parfumé" } },
+    "uses": { "text": { "fr": "Sauces, cuisine de tous les jours" }, "tags": ["sauce", "cooked"] }
+  },
+
+  "traits": {
+    "maturationDays": { "range": [60, 90], "from": "transplant", "estimated": true, "basis": "derived", "why": { "fr": "« ripe pods reported from around 60 days » (Fatalii Seeds) et récolte vers trois mois (SpiceGarden) : deux vendeurs, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage" } },
+    "lightNeed": { "level": "low" },
+    "potMinL": { "value": 2 },
+    "potRecommendedL": { "range": [5, 5] },
+    "perennial": { "value": true }
+  },
+
+  "evidence": {
+    "windowProduction": {
+      "grade": "B",
+      "events": ["F", "N", "G", "M"],
+      "winterEvidence": "fruitGrowth",
+      "observations": ["obs-shp-enibas-2009", "obs-shp-mph-description", "obs-shp-abramis-multi-year"],
+      "caveat": { "fr": "enibas 2009 : plus de 80 fruits verts en plein hiver, maturation hivernale non démontrée ; Abramis (≥ 5 saisons) : récolte de l'été au début de l'hiver sur rebord, LED non mentionnée ; mph : recommandation. Piquant et goût jugés modestes." }
+    }
+  },
+
+  "strengths": [
+    { "icon": "leaf", "text": { "fr": "Lève vite, pousse vite" } },
+    { "icon": "basket", "text": { "fr": "Jusqu'à 200 fruits par plant" } },
+    { "icon": "recycle", "text": { "fr": "Graines fidèles d'une année à l'autre" } }
+  ],
+  "weaknesses": [
+    { "icon": "taste", "text": { "fr": "Goût peu marquant" } },
+    { "icon": "clock", "text": { "fr": "S'épuise au début de l'hiver" } },
+    { "icon": "ruler", "text": { "fr": "Hauteur annoncée très variable" } }
+  ],
+  "tips": [
+    { "icon": "window", "text": { "fr": "Quatre à cinq plants par mètre de rebord" } },
+    { "icon": "thermometer", "text": { "fr": "Fais germer au chaud, 20 à 30 °C" } },
+    { "icon": "droplet", "text": { "fr": "Terre riche, toujours un peu humide" } }
+  ],
+
+  "identity": {
+    "origin": { "fr": "Sibérie, selon la tradition des cultivateurs (non documenté)" },
+    "nameOrigin": { "fr": "« Sibérie » dit l'histoire de la graine, pas le froid : c'est un piment d'appartement, pas un piment qui résiste au gel. En allemand : « Sibirischer Hauspaprika »." }
+  },
+  "closing": { "fr": "Le piment de la fenêtre d'hiver : pour la récolte, pas pour le goût." },
+
+  "market": {
+    "stability": "stable",
+    "proprietary": false,
+    "suppliers": [
+      { "id": "fatalii", "role": "producer", "url": "https://fataliiseeds.net/product/siberian-indoor-pepper/", "seen": "2026-09-22" },
+      { "id": "magicgarden", "role": "reseller", "url": "https://www.magicgardenseeds.com/Chili-Grandpas-Siberian-Home-Pepper-Capsicum-annuum-seeds", "seen": "2026-09-28" }
+    ],
+    "tier": "specialty"
+  },
+
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [15000, 30000],
+      "basis": "vendor",
+      "vendorRanges": [{ "supplierId": "fatalii", "range": [15000, 30000] }]
+    },
+    "bellPepper": false
+  },
+
+  "sources": [
+    { "title": "Sibirischer Hauspaprika, Capsicum annuum (Hot-Pain.de, forum, fil 1940)", "url": "https://chiliforum.hot-pain.de/threads/sibirischer-hauspaprika-capsicum-annuum.1940/", "supports": ["evidence.windowProduction", "scores.productivity", "traits.lightNeed", "traits.perennial", "plant.heightCm", "fruit.color", "taste.aromas", "highlights", "strengths", "tips", "weaknesses"] },
+    { "title": "Sibirische Hauspaprika (Chili-pepper.de, forum, fil 127)", "url": "https://chili-pepper.de/threads/sibirische-hauspaprika.127/", "supports": ["evidence.windowProduction", "plant.heightCm", "traits.potRecommendedL", "fruit", "chili.scovilleShu"] },
+    { "title": "Chilisorten für die Fensterbank (Chili-pepper.de, forum, fil 1639)", "url": "https://chili-pepper.de/threads/chilisorten-fuer-die-fensterbank-indoor.1639/", "supports": ["evidence.windowProduction"] },
+    { "title": "Sibirischer Hauspaprika — mein Favorit (Grillsportverein, forum, fil 278675)", "url": "https://www.grillsportverein.de/forum/threads/sibirischer-hauspaprika-mein-favorit.278675/", "supports": ["evidence.windowProduction", "scores.smallContainer", "traits.potMinL", "traits.lightNeed", "market.stability", "taste", "chili.scovilleShu", "strengths", "weaknesses", "tips"] },
+    { "title": "Siberian Indoor Pepper (Fatalii Seeds)", "url": "https://fataliiseeds.net/product/siberian-indoor-pepper/", "supports": ["chili.species", "chili.scovilleShu", "scores.heat", "plant", "fruit.color", "taste", "traits.maturationDays", "weaknesses", "market.suppliers"] },
+    { "title": "Chili 'Grandpa's Siberian Home Pepper' (Magic Garden Seeds)", "url": "https://www.magicgardenseeds.com/Chili-Grandpas-Siberian-Home-Pepper-Capsicum-annuum-seeds", "supports": ["aliases", "identity", "chili.species", "plant", "traits.lightNeed", "taste.aromas", "chili.scovilleShu", "weaknesses", "tips", "market.suppliers"] },
+    { "title": "Siberian Home Chile seeds (SpiceGarden)", "url": "https://www.spicegarden.eu/Siberian-Home-Chile-seeds-Capsicum-anuum", "supports": ["aliases", "chili.species", "chili.scovilleShu", "fruit.sizeCm", "fruit.shape", "traits.maturationDays", "tips"] }
+  ]
+}

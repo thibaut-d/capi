@@ -9,6 +9,10 @@
   · Droits : **inspiration seule** (© site, pas de mention de licence)
   · Pages : « Culture », « Les fruits »
   · Ce qu'on y prend : espèce Capsicum annuum, piquant 7/10, récolte à environ 3 mois, explicitement recommandée pour la culture d'intérieur (« very suitable for growing indoors »), fruits coniques dressés de 2-3 cm, peu charnus (peu adaptés au séchage), germination 14-21 jours à 20 °C, croissance rapide.
+- [Siberian Indoor Pepper](https://fataliiseeds.net/product/siberian-indoor-pepper/) — Fatalii Seeds (Finlande), anglais, fiche produit (semencier) — lue le 2026-09-28 pour la fiche variété
+  · Droits : **inspiration seule** (© Fatalii Seeds)
+  · Ce qu'on y prend : *C. annuum* ; « bushy and compact », 50–80 cm ; fruits « small and pointed, around 4 cm long and 1 cm wide, held upright », « ripening green to red » ; « sweet, fruity paprika aroma carrying a firm bite » ; 15 000–30 000 SHU ; « ripe pods reported from around 60 days » (base non dite) ; réputation de fructifier l'hiver sur un rebord de fenêtre, présentée comme « grower lore » ; sauces, cuisine, « dries well » (contredit SpiceGarden sur le séchage).
+- Relus le 2026-09-28 pour la fiche variété (déjà cités plus bas) : Chili-pepper.de fil 127 (mph : 50-60 cm, pot « ab 5 Liter », « Reifezeit ca. 2 Monate », vert → rouge, « länglich, aufrecht stehend », 2-3 cm, piquant 7) ; Hot-Pain.de fil 1940 (« kann man auch gut Überwintern », « kräftiger, süßlicher Paprikageschmack », 45 cm en pot de 20, jusqu'à 200 fruits chez un autre membre, « schnell wachsende Sorte ») ; Grillsportverein fil 278675 (« samenfest », cinq saisons ; la plante s'épuise après le début de l'hiver ; goût jugé peu distinctif par un autre membre) ; Magic Garden Seeds (hauteur finale aussi annoncée « 80-120 cm », germination 25-30 °C, gros mangeur, sol humifère toujours humide).
 
 ## Images
 - Aucune photo Wikimedia Commons trouvée pour cette variété dans le budget de recherche imparti. Les photos des fiches Magic Garden Seeds et SpiceGarden sont sous copyright de leurs sites respectifs, inspiration seule.
