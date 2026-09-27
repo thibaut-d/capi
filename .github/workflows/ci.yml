@@ -40,7 +40,10 @@ jobs:
     needs: gate
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
     runs-on: ubuntu-latest
-    concurrency: { group: deploy-vps, cancel-in-progress: false }
+    # Pas de file d'attente partagée : GitHub y annule le déploiement en attente quand un autre arrive,
+    # et le 2026-09-28 c'est la version la plus récente qui a été annulée au profit d'une plus ancienne
+    # (dont le gate avait fini après). À la place, chaque déploiement vérifie juste avant d'envoyer que
+    # son commit est toujours la tête de main ; sinon il s'efface devant le plus récent.
     env:
       HAS_DEPLOY_KEY: ${{ secrets.BRINDILO_DEPLOY_KEY != '' }}
     steps:
@@ -68,8 +71,14 @@ jobs:
         env:
           DEPLOY_KEY: ${{ secrets.BRINDILO_DEPLOY_KEY }}
           KNOWN_HOSTS: ${{ secrets.BRINDILO_KNOWN_HOSTS }}
-      - run: bash scripts/deploy-vps.sh
+      - name: Toujours la tête de main ?
+        id: latest
         if: env.HAS_DEPLOY_KEY == 'true'
+        run: |
+          head=$(git ls-remote origin refs/heads/main | cut -f1)
+          if [ "$head" = "$GITHUB_SHA" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; else echo "go=false" >> "$GITHUB_OUTPUT"; echo "main est déjà à $head : ce commit ($GITHUB_SHA) ne se déploie pas, le plus récent le fera."; fi
+      - run: bash scripts/deploy-vps.sh
+        if: env.HAS_DEPLOY_KEY == 'true' && steps.latest.outputs.go == 'true'
         env:
           DEPLOY_HOST: ${{ secrets.BRINDILO_DEPLOY_HOST }}
           DEPLOY_KEY: ${{ runner.temp }}/brindilo_deploy
