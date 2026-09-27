@@ -402,6 +402,20 @@ vers la fiche ou la famille. Aucun résultat : « Pas encore dans le catalogue �
 avec titre et extrait. « Tout » : 5 variétés puis 5 pages, chaque groupe avec « voir tout ›» (qui
 change la portée). Frappe temporisée de 150 ms. Le champ de l'en-tête envoie vers `/<lang>/recherche?q=`.
 
+**Barre en haut des pages Variétés et Guide** (spec § 3, décision du 2026-09-27) : le même
+`SearchBox` reçoit une prop `scope` (`'varieties' | 'guide' | 'all'`) et une prop `inline`. Le placer
+sous le titre de `apps/web/src/pages/[lang]/varietes/index.astro` (scope `varieties`, `inline` : la
+frappe appelle le même filtrage que `CatalogueFilters` de la tâche 7 — partager l'état par un petit
+store — et masque les cartes qui ne correspondent pas, via `searchVarieties`) et sous le titre de
+l'index du guide et de ses pages (`apps/web/src/pages/[lang]/guide/`, scope `guide`, résultats
+Pagefind sous le champ). Rendu serveur : un `<form action="/<lang>/recherche" method="get">` avec
+`<input name="q">` et `<input type="hidden" name="portee">`, que l'îlot remplace — la barre existe
+sans JavaScript. Si la tâche 7 n'est pas encore faite, la barre des variétés fait d'abord le filtrage
+seule, puis la tâche 7 branche ses filtres sur le même store. Tests supplémentaires : sur la page
+Variétés, taper « reaper » ne laisse visible que la carte Carolina Reaper sans changer de page ; sur
+le guide, la portée présélectionnée est « Guide » ; le formulaire sans JS pointe vers
+`/fr/recherche?q=…&portee=…`. Captures des deux pages, barre visible sans défiler à 390 px.
+
 - [ ] **Étape 1 : test** (`SearchBox.test.tsx`, `fetch` et l'import Pagefind simulés) : « carolina
   reeper » affiche Carolina Reaper ; « zzzz » affiche « Pas encore dans le catalogue » et trois noms ;
   la portée « Guide » masque les variétés.
