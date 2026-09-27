@@ -21,6 +21,8 @@ test('taper « reaper » sur la page Variétés ne laisse visible que Carolina R
   // Frappe temporisée (150 ms, spec § 3) : la grille se stabilise juste après.
   await expect(page.locator('.vcard:not([hidden])')).toHaveCount(1);
   await expect(page.locator('.vcard:not([hidden])').getByRole('heading', { name: 'Carolina Reaper', exact: true })).toBeVisible();
+  // L'attribut ne suffit pas : une carte marquée hidden mais affichée par son CSS passait ce test.
+  await expect(page.locator('.vcard').filter({ hasText: 'Aji Charapita' })).toBeHidden();
   await expect(page).toHaveURL(/\/fr\/varietes\/?$/);
   await expect(page).toHaveScreenshot('varietes-reaper.png', { maxDiffPixelRatio: 0.02 });
 });
@@ -32,6 +34,7 @@ test('vider le champ rend toutes les cartes visibles', async ({ page }) => {
   await expect(page.locator('.vcard:not([hidden])')).toHaveCount(1);
   await input.fill('');
   await expect(page.locator('.vcard[hidden]')).toHaveCount(0);
+  await expect(page.locator('[data-search-group]')).toBeVisible();
 });
 
 test('une recherche sans résultat sur les Variétés dit « pas encore dans le catalogue »', async ({ page }) => {
@@ -39,6 +42,9 @@ test('une recherche sans résultat sur les Variétés dit « pas encore dans le 
   await page.getByTestId('search-input').fill('zzzzz');
   await expect(page.getByText('Pas encore dans le catalogue')).toBeVisible();
   await expect(page.locator('.vcard:not([hidden])')).toHaveCount(0);
+  await expect(page.locator('.vcard').first()).toBeHidden();
+  // L'intertitre d'un groupe entièrement caché disparaît avec ses cartes.
+  await expect(page.locator('[data-search-group]')).toBeHidden();
   await expect(page).toHaveScreenshot('varietes-sans-resultat.png', { maxDiffPixelRatio: 0.02 });
 });
 

@@ -13,7 +13,7 @@ import Text from '../../../ui/astro/Text.astro';
 import { SearchBox } from '../../../app/islands/SearchBox';
 import { t } from '../../../i18n/ui';
 import { orphanPages } from '../../../lib/guide';
-import { searchLabels } from '../../../lib/search-labels';
+import { searchLabels, searchPlaceholderKey } from '../../../lib/search-labels';
 
 export function getStaticPaths() {
   return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
@@ -47,9 +47,9 @@ const loneItems = orphanPages(pages, paths).map((page) => ({
   <div class="search-bar" data-search-wrap>
     <form class="search-fallback" action={`/${lang}/recherche`} method="get">
       <input type="hidden" name="portee" value="guide" />
-      <input type="search" name="q" placeholder={T('searchPlaceholder')} aria-label={T('searchPlaceholder')} />
+      <input type="search" name="q" placeholder={T(searchPlaceholderKey('guide'))} aria-label={T(searchPlaceholderKey('guide'))} />
     </form>
-    <SearchBox client:only="react" lang={lang} labels={searchLabels(T)} scope="guide" inline />
+    <SearchBox client:only="react" lang={lang} labels={searchLabels(T, 'guide')} scope="guide" inline />
   </div>
 
   <section class="section">

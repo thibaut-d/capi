@@ -16,7 +16,7 @@ import VarietyCard from '../../../ui/astro/VarietyCard.astro';
 import VarietyCardCompact from '../../../ui/astro/VarietyCardCompact.astro';
 import { SearchBox } from '../../../app/islands/SearchBox';
 import { t } from '../../../i18n/ui';
-import { searchLabels } from '../../../lib/search-labels';
+import { searchLabels, searchPlaceholderKey } from '../../../lib/search-labels';
 import { varietyCardCompactProps, varietyCardProps, type CardContext } from '../../../lib/variety-card';
 
 export function getStaticPaths() {
@@ -46,9 +46,9 @@ const notSold = all.filter((v) => v.kind === 'infoOnly');
   <div class="search-bar" data-search-wrap>
     <form class="search-fallback" action={`/${lang}/recherche`} method="get">
       <input type="hidden" name="portee" value="varietes" />
-      <input type="search" name="q" placeholder={T('searchPlaceholder')} aria-label={T('searchPlaceholder')} />
+      <input type="search" name="q" placeholder={T(searchPlaceholderKey('varieties'))} aria-label={T(searchPlaceholderKey('varieties'))} />
     </form>
-    <SearchBox client:only="react" lang={lang} labels={searchLabels(T)} scope="varieties" inline />
+    <SearchBox client:only="react" lang={lang} labels={searchLabels(T, 'varieties')} scope="varieties" inline />
   </div>
 
   <CardGrid>
@@ -56,7 +56,7 @@ const notSold = all.filter((v) => v.kind === 'infoOnly');
   </CardGrid>
 
   {notSold.length > 0 && (
-    <section class="section">
+    <section class="section" data-search-group>
       <BrushBanner tone="red">{T('notSoldTitle')}</BrushBanner>
       <CardGrid variant="compact">
         {notSold.map((v) => <VarietyCardCompact {...varietyCardCompactProps(v, ctx(v, 3))} />)}

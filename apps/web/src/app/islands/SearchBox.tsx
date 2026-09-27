@@ -167,15 +167,15 @@ export function SearchBox({
     if (typeof document === 'undefined') return;
     const cards = document.querySelectorAll<HTMLElement>('[data-id]');
     const q = query.trim();
-    if (q.length < 1) {
-      cards.forEach((el) => {
-        el.hidden = false;
-      });
-      return;
-    }
     const shown = new Set(varietyResult.hits.map((h) => h.id));
     cards.forEach((el) => {
       el.hidden = q.length >= 2 && !shown.has(el.dataset.id ?? '');
+    });
+    // Un groupe (intertitre + cartes, `data-search-group`) dont toutes les cartes sont cachées se
+    // cache avec elles : sinon l'intertitre reste seul au-dessus du vide.
+    document.querySelectorAll<HTMLElement>('[data-search-group]').forEach((group) => {
+      const own = group.querySelectorAll<HTMLElement>('[data-id]');
+      group.hidden = own.length > 0 && [...own].every((el) => el.hidden);
     });
   }, [inline, scopeProp, query, varietyResult, setSharedQuery]);
 
