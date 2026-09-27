@@ -511,6 +511,10 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    listé ».
 7. [ ] **Refaire les meilleures ventes en février-mars** (pic de saison) et comparer avec
    septembre ; noter les entrées et sorties.
+7 bis. [ ] **Doublon probable** (vu en rédigeant la fiche, 2026-09-28) : `sibirischer-hauspaprika` a son
+   dossier, alors que les preuves « fenêtre » et les fils de forum sur la « Sibirische Hauspaprika »
+   sont rattachés à `siberian-indoor-pepper` (fiche publiée). Fusionner le premier dans le second
+   (règle MERGE + alias + section « Fusionné depuis ») — décision de nom laissée à l'agent.
 8. [ ] **Les 239 fiches au vieux format** — audit du 2026-09-22 (`scripts/audit-variety-folders.py`) : ce sont
    les dossiers nés des campagnes d'axes (piments doux 85, réputation gustative 79, fenêtre sans
    LED 59, gel 15, increvables 5), écrits avant le relevé des catalogues ; ils n'ont ni en-tête
