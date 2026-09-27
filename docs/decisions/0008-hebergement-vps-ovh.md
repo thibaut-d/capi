@@ -61,5 +61,6 @@ est statique (Astro + PWA) : aucun service à faire tourner pour le servir. Doma
 - *Pour Sonnet*, une fois le relevé fait : job de déploiement rsync dans la CI, configuration de
   l'hôte virtuel et des en-têtes (fichier dans `deploy/`), procédure de retour arrière dans
   `README.md`, retrait de `wrangler.toml`, spec socle § 8 et SPEC.md alignés.
-- *Actions du propriétaire* : faire pointer les enregistrements DNS `A` / `AAAA` de brindilo.com et
-  de `www` vers le VPS dans la zone DNS OVH ; ajouter la clé de déploiement et le secret GitHub.
+- *Actions du propriétaire* : ~~faire pointer les enregistrements DNS `A` / `AAAA` de brindilo.com
+  et de `www` vers le VPS~~ fait le 2026-09-27 et vérifié le même jour (serveurs OVH faisant
+  autorité, Google, Cloudflare : A et AAAA de la racine et de `www` sur le VPS) ; ajouter la clé de déploiement et le secret GitHub.
