@@ -30,7 +30,8 @@ lire hors de l'anglais).
 **Conséquences.**
 - Le code, le dépôt et les identifiants gardent « capi » (`@capi/*`, `capi` dans Dexie) : le nom de
   marque ne vit que dans l'interface, les métadonnées du site, le manifeste PWA et les domaines.
-- **Actions du propriétaire** (compte à son nom) : réserver les quatre domaines rapidement ; avant un
+- **Réservé le 2026-09-27 chez OVH : brindilo.com seulement** (.fr, .app et .garden laissés libres).
+- **Actions du propriétaire** (compte à son nom) : avant un
   dépôt de marque (INPI ou EUIPO, classes 9 et 42, éventuellement 41 et 31), faire confirmer
   l'absence de conflit avec les marques « Brindille » par un conseil en propriété industrielle — une
   recherche TMview n'a pas de valeur juridique.

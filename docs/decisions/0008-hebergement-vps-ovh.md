@@ -46,8 +46,8 @@ est statique (Astro + PWA) : aucun service à faire tourner pour le servir. Doma
    `import /etc/caddy/sites/*.caddy`, et le service `caddy` monte `/srv/caddy-sites` sur
    `/etc/caddy/sites` et `/srv/brindilo` sur `/srv/brindilo`, tous deux en lecture seule. Chaque
    site garde ainsi son propre bloc, sans que hyphagraph connaisse Brindilo.
-2. *Dans ce dépôt* : `deploy/brindilo.caddy` — `brindilo.com, www.brindilo.com, brindilo.fr,
-   www.brindilo.fr`, redirection vers `brindilo.com`, `root * /srv/brindilo/current`,
+2. *Dans ce dépôt* : `deploy/brindilo.caddy` — `brindilo.com, www.brindilo.com` (seul le .com a été
+   réservé, le 2026-09-27), redirection de `www` vers `brindilo.com`, `root * /srv/brindilo/current`,
    `file_server`, `encode zstd gzip`, cache long pour `/_astro/*`, aucun cache pour `sw.js`, le
    manifeste et le HTML, CSP, page 404 d'Astro.
 3. *Déploiement* : un utilisateur `brindilo-deploy` sans sudo ni Docker, qui n'écrit que dans
@@ -62,4 +62,4 @@ est statique (Astro + PWA) : aucun service à faire tourner pour le servir. Doma
   l'hôte virtuel et des en-têtes (fichier dans `deploy/`), procédure de retour arrière dans
   `README.md`, retrait de `wrangler.toml`, spec socle § 8 et SPEC.md alignés.
 - *Actions du propriétaire* : faire pointer les enregistrements DNS `A` / `AAAA` de brindilo.com et
-  brindilo.fr vers le VPS dans la zone DNS OVH ; ajouter la clé de déploiement et le secret GitHub.
+  de `www` vers le VPS dans la zone DNS OVH ; ajouter la clé de déploiement et le secret GitHub.
