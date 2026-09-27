@@ -133,8 +133,8 @@ peut préparer du code applicatif qui en dépend, jamais le pousser sur le serve
   https://brindilo.com en ligne en préversion (noindex) ; secrets GitHub posés par `gh secret set` ;
   **déploiement automatique vérifié de bout en bout** (run 36340151195 : gate puis deploy verts,
   `current` basculé et relu).
-- [ ] Sécurité du VPS, à proposer au propriétaire : couper `PasswordAuthentication` (clés seulement)
-  après avoir vérifié qu'aucun accès n'en dépend.
+- [x] ~~Couper `PasswordAuthentication` sur le VPS~~ — **refusé par le propriétaire le 2026-09-27** :
+  l'authentification SSH par mot de passe reste active ; ne pas le reproposer ni le modifier.
 - [ ] Passage du serveur de la branche `codex/expand-extraction-observational-types` à `main` dans
   `/srv/hyphagraph` (fichiers identiques depuis la fusion du 2026-09-27).
 - [ ] Compte Copernicus CDS (ERA5 pour les 441 villes sans station) — **reporté par le propriétaire le
