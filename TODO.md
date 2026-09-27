@@ -32,12 +32,13 @@ et les setups.
    [saisie et dérivation](docs/superpowers/specs/2026-09-17-setup-input-and-derivation-design.md)), en
    attente de validation depuis le 2026-09-17 : les aligner sur le code (schéma `Setup`, Dexie v1), sur
    la localisation du profil (variety-data-design § 4.2) et sur le moteur.
-3. [~] *(écrite, en relecture par le propriétaire)* Spec du moteur [2026-09-27-recommendation-engine-design.md](docs/superpowers/specs/2026-09-27-recommendation-engine-design.md) : entrées,
+3. [x] *(validée par le propriétaire le 2026-09-27)* Spec du moteur [2026-09-27-recommendation-engine-design.md](docs/superpowers/specs/2026-09-27-recommendation-engine-design.md) : entrées,
    règles par axe (climat dehors, saison, lumière, hauteur et pot, gel), seuils sourcés ou estimés
    avec leur raison, format des verdicts et des explications, « on ne sait pas » honnête, calendrier
    générique. Elle étend le contrat de la spec socle § 11.
-4. [ ] Plan d'exécution `docs/superpowers/plans/` en petites tâches (fonctions pures de
-   `packages/domain/src/recommend`, tests, écrans).
+4. [x] *(2026-09-27)* Plan d'exécution en quinze tâches :
+   [2026-09-27-recommendation-engine.md](docs/superpowers/plans/2026-09-27-recommendation-engine.md).
+5. [ ] **Exécution du plan — pour Sonnet** (voir « Exécution » plus bas).
 
 ### P2 — L'usine à fiches (chantier 1, étapes 10-11)
 
@@ -74,7 +75,22 @@ et répétable, puis confier la série à un modèle moins cher.
 ### Exécution — un modèle moins cher suffit
 
 Les méthodes sont écrites. Les chantiers ci-dessous restent ouverts, mais ils ne passent pas avant
-P1-P4 sur le modèle avancé :
+P1-P4 sur le modèle avancé.
+
+**À lancer en premier, dans une session Sonnet** : « Exécute le plan
+docs/superpowers/plans/2026-09-27-recommendation-engine.md avec superpowers:executing-plans ». Le plan
+donne le code de la logique, les tests, le gate et le message de commit de chaque tâche. Règles pour
+cette exécution :
+- une tâche à la fois, gate vert avant chaque commit, push après chaque tâche ;
+- la tâche 11 (calage sur les villes) échoue ⇒ on revoit **un** seuil estimé de `crops/chili.json`
+  en réécrivant sa raison, jamais le test, jamais un seuil sourcé ;
+- les tâches 13 et 14 (écrans) restent « écrites, non vérifiées » jusqu'à ce que le propriétaire ait
+  vu les captures ;
+- à la fin, une revue de l'ensemble par un modèle avancé (`superpowers:requesting-code-review`).
+
+Ensuite :
+- les trois seuils estimés du moteur à sourcer (semis tôt, abri, niveaux de lumière) : chercher une
+  étude ou une fiche d'extension, remplacer la valeur et sa raison dans `crops/chili.json` ;
 - chantier 2 : sites français restants, passes par pays (étape 2 bis), 239 dossiers au vieux format
   (étape 8), exclusions (étape 6) ;
 - chantiers 3 et 4 : collectes de preuves par axe ;
