@@ -12,6 +12,8 @@ import RatingRow from './RatingRow.astro';
 type Score = { icon: string; label: string; value: number; outOf: string; locale: string };
 type Props = {
   href: string;
+  /** Identifiant de la fiche : le crochet de la barre de recherche des Variétés (spec catalogue § 3). */
+  dataId?: string;
   name: string;
   f1?: string;
   level?: 2 | 3;
@@ -28,13 +30,13 @@ type Props = {
   unavailableNote?: string;
 };
 const {
-  href, name, f1, level = 2, image, imageAlt, imageWidth, imageHeight, tier, tierTag,
+  href, dataId, name, f1, level = 2, image, imageAlt, imageWidth, imageHeight, tier, tierTag,
   scores = [], facts = [], unavailable, unavailableNote,
 } = Astro.props;
 const Title = level === 3 ? 'h3' : 'h2';
 ---
 
-<article class={unavailable ? 'vcard vcard--compact vcard--muted' : 'vcard vcard--compact'}>
+<article class={unavailable ? 'vcard vcard--compact vcard--muted' : 'vcard vcard--compact'} data-id={dataId}>
   <div class="vcard__top">
     <div class="vcard__media">
       {image

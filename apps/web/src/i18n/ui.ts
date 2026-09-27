@@ -11,6 +11,11 @@ export const ui = {
     notFound: 'Page introuvable', backHome: "Retour à l'accueil", soon: 'Bientôt', loading: 'Chargement…',
     catalogue: 'Catalogue', mainNav: 'Navigation principale', skipToContent: 'Aller au contenu',
 
+    // — Recherche généraliste (catalogue § 3) : trois portées, un seul champ —
+    searchScopeAll: 'Tout', searchNotInCatalogue: 'Pas encore dans le catalogue',
+    searchClosestIntro: 'Peut-être :', searchNoGuideResults: 'Aucune page trouvée', searchSeeAll: 'Voir tout ›',
+    searchSeeInGuide: 'Voir aussi dans le guide ›', searchSeeInVarieties: 'Voir aussi les variétés ›',
+
     // — Guide : corps de page, parcours, pages hors parcours —
     doTitle: 'À faire', dontTitle: 'À éviter', seeAlso: 'À lire aussi',
     otherPages: 'Pages hors parcours', inThisPath: 'Dans ce parcours',
@@ -130,6 +135,10 @@ export const ui = {
     search: 'Search', searchPlaceholder: 'Search a variety or a page',
     notFound: 'Page not found', backHome: 'Back to home', soon: 'Coming soon', loading: 'Loading…',
     catalogue: 'Catalogue', mainNav: 'Main navigation', skipToContent: 'Skip to content',
+
+    searchScopeAll: 'All', searchNotInCatalogue: 'Not in the catalogue yet',
+    searchClosestIntro: 'Maybe:', searchNoGuideResults: 'No page found', searchSeeAll: 'See all ›',
+    searchSeeInGuide: 'Also see the guide ›', searchSeeInVarieties: 'Also see the varieties ›',
 
     doTitle: 'Do', dontTitle: 'Avoid', seeAlso: 'Read next',
     otherPages: 'Pages outside a path', inThisPath: 'In this path',

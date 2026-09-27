@@ -3,8 +3,9 @@
 // pleines de toutes les fiches vendues, triées par nom dans la langue de la page, puis les fiches
 // « information seulement » en cartes compactes sous leur intertitre.
 //
-// Pas de filtre ni de tri cliquable : la feature 2 (catalogue : recherche, filtres, tris) n'est pas
-// spécifiée — on ne dessine pas un bouton mort. Le tri par nom, lui, est localisé et stable.
+// Recherche en place (spec catalogue § 3, décision du propriétaire du 2026-09-27) : une barre sous
+// le titre, portée Variétés présélectionnée, qui filtre les cartes ci-dessous sans changer de page —
+// pas de filtre ni de tri par plage pour l'instant, la tâche 7 les branche sur le même store.
 import { getCollection } from 'astro:content';
 import { pick, type Lang, type Variety } from '@capi/content';
 import Base from '../../../layouts/Base.astro';
@@ -13,7 +14,9 @@ import CardGrid from '../../../ui/astro/CardGrid.astro';
 import Text from '../../../ui/astro/Text.astro';
 import VarietyCard from '../../../ui/astro/VarietyCard.astro';
 import VarietyCardCompact from '../../../ui/astro/VarietyCardCompact.astro';
+import { SearchBox } from '../../../app/islands/SearchBox';
 import { t } from '../../../i18n/ui';
+import { searchLabels } from '../../../lib/search-labels';
 import { varietyCardCompactProps, varietyCardProps, type CardContext } from '../../../lib/variety-card';
 
 export function getStaticPaths() {
@@ -39,6 +42,14 @@ const notSold = all.filter((v) => v.kind === 'infoOnly');
     <Text variant="display" as="h1">{T('varieties')}</Text>
     <Text variant="body">{T('varietiesLead')}</Text>
   </header>
+
+  <div class="search-bar" data-search-wrap>
+    <form class="search-fallback" action={`/${lang}/recherche`} method="get">
+      <input type="hidden" name="portee" value="varietes" />
+      <input type="search" name="q" placeholder={T('searchPlaceholder')} aria-label={T('searchPlaceholder')} />
+    </form>
+    <SearchBox client:only="react" lang={lang} labels={searchLabels(T)} scope="varieties" inline />
+  </div>
 
   <CardGrid>
     {varieties.map((v) => <VarietyCard {...varietyCardProps(v, ctx(v, 2))} />)}

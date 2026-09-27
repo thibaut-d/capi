@@ -10,8 +10,10 @@ import BrushBanner from '../../../ui/astro/BrushBanner.astro';
 import Card from '../../../ui/astro/Card.astro';
 import LinkList from '../../../ui/astro/LinkList.astro';
 import Text from '../../../ui/astro/Text.astro';
+import { SearchBox } from '../../../app/islands/SearchBox';
 import { t } from '../../../i18n/ui';
 import { orphanPages } from '../../../lib/guide';
+import { searchLabels } from '../../../lib/search-labels';
 
 export function getStaticPaths() {
   return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
@@ -41,6 +43,14 @@ const loneItems = orphanPages(pages, paths).map((page) => ({
     <Text variant="display" as="h1">{T('guide')}</Text>
     <Text variant="body">{T('guideLead')}</Text>
   </header>
+
+  <div class="search-bar" data-search-wrap>
+    <form class="search-fallback" action={`/${lang}/recherche`} method="get">
+      <input type="hidden" name="portee" value="guide" />
+      <input type="search" name="q" placeholder={T('searchPlaceholder')} aria-label={T('searchPlaceholder')} />
+    </form>
+    <SearchBox client:only="react" lang={lang} labels={searchLabels(T)} scope="guide" inline />
+  </div>
 
   <section class="section">
     <BrushBanner tone="green">{T('paths')}</BrushBanner>

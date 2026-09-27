@@ -41,11 +41,11 @@ test('accueil, fiche, guide, recherche, 404', async ({ page }) => {
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Glossaire');
   await shot(page, '07b-glossaire');
   await page.goto('/fr/recherche/');
-  // Le composant Pagefind rend son champ dans un shadow DOM : on cible l'input par le placeholder, où qu'il soit.
-  const box = page.locator('pagefind-searchbox input, pagefind-searchbox').first();
+  // Le champ de recherche généraliste (tâche 6) : un îlot `client:only`, monté après le fallback simple.
+  const box = page.getByTestId('search-input');
   await box.click();
   await page.keyboard.type('Reaper');
-  await page.waitForTimeout(1200);
+  await page.waitForTimeout(400);
   await shot(page, '08-recherche-reaper');
   await page.goto('/fr/page-inexistante/');
   await shot(page, '09-404');

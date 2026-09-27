@@ -1,10 +1,19 @@
 ---
-import Search from 'astro-pagefind/components/Search.astro';
+// La recherche généraliste (spec catalogue § 3) : un champ, une portée Tout · Variétés · Guide,
+// gardée dans l'adresse (`?q=…&portee=…`). Le formulaire simple fonctionne sans JavaScript
+// (`SearchBox` est un îlot `client:only`, qui ne rend rien côté serveur) ; l'îlot le remplace une
+// fois monté et ajoute le filtrage tolérant aux fautes (variétés) et Pagefind (guide).
+//
+// Le site est exporté en pages statiques (`output: 'static'`, astro.config.mjs) : il n'y a pas de
+// requête à lire pendant le build, `Astro.url.searchParams` y est donc toujours vide. C'est l'îlot,
+// dans le navigateur, qui lit `?q=` et `?portee=` de l'adresse réelle pour préremplir le champ.
 import type { Lang } from '@capi/content';
 import Base from '../../layouts/Base.astro';
 import Card from '../../ui/astro/Card.astro';
 import Text from '../../ui/astro/Text.astro';
+import { SearchBox } from '../../app/islands/SearchBox';
 import { t } from '../../i18n/ui';
+import { searchLabels } from '../../lib/search-labels';
 
 export function getStaticPaths() {
   return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
@@ -18,6 +27,12 @@ const T = t(lang);
     <Text variant="display" as="h1">{T('search')}</Text>
   </header>
   <Card>
-    <Search className="pagefind-ui" searchboxOptions={{ placeholder: T('searchPlaceholder'), 'show-images': 'false' }} />
+    <div class="search-bar" data-search-wrap>
+      <form class="search-fallback" action={`/${lang}/recherche`} method="get">
+        <input type="hidden" name="portee" value="tout" />
+        <input type="search" name="q" placeholder={T('searchPlaceholder')} aria-label={T('searchPlaceholder')} />
+      </form>
+      <SearchBox client:only="react" lang={lang} labels={searchLabels(T)} />
+    </div>
   </Card>
 </Base>

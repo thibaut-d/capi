@@ -1,0 +1,53 @@
+import { fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { describe, expect, it } from 'vitest';
+import type { VarietyIndexEntry } from '@capi/content';
+import { SearchBox, type SearchBoxLabels } from './SearchBox';
+
+const labels: SearchBoxLabels = {
+  placeholder: 'Chercher une variété ou une page',
+  scopeAll: 'Tout',
+  scopeVarieties: 'Variétés',
+  scopeGuide: 'Guide',
+  notInCatalogue: 'Pas encore dans le catalogue',
+  closestIntro: 'Peut-être :',
+  infoOnly: 'Connue, introuvable dans le commerce',
+  noGuideResults: 'Aucune page trouvée',
+  seeAllVarieties: 'Voir tout ›',
+  seeAllGuide: 'Voir tout ›',
+  seeInGuide: 'Voir aussi dans le guide ›',
+  seeInVarieties: 'Voir aussi les variétés ›',
+  loading: 'Chargement…',
+};
+
+const index: VarietyIndexEntry[] = [
+  { id: 'carolina-reaper', crop: 'chili', kind: 'variety', name: { fr: 'Carolina Reaper' }, access: 'free', aliases: ['HP22B'], scores: { taste: 3 } },
+  { id: 'bishops-crown', crop: 'chili', kind: 'variety', name: { fr: "Bishop's Crown" }, access: 'free', scores: { taste: 4 } },
+  { id: 'aji-charapita', crop: 'chili', kind: 'variety', name: { fr: 'Ají Charapita' }, access: 'free', scores: { taste: 5 } },
+  { id: 'rawit', crop: 'chili', kind: 'variety', name: { fr: 'Rawit' }, access: 'free', scores: { taste: 3 } },
+  { id: 'pepper-x', crop: 'chili', kind: 'infoOnly', name: { fr: 'Pepper X' }, access: 'free', scores: {} },
+];
+
+const fetchIndex = async () => index;
+const loadPagefind = async () => ({ search: async () => ({ results: [] }) });
+
+describe('SearchBox', () => {
+  it('« carolina reeper » affiche Carolina Reaper', async () => {
+    render(<SearchBox lang="fr" labels={labels} scope="varieties" inline={false} fetchIndex={fetchIndex} loadPagefind={loadPagefind} />);
+    fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'carolina reeper' } });
+    await waitFor(() => expect(screen.getByText('Carolina Reaper')).toBeTruthy());
+  });
+
+  it('« zzzz » affiche « Pas encore dans le catalogue » et des noms proches', async () => {
+    render(<SearchBox lang="fr" labels={labels} scope="varieties" inline={false} fetchIndex={fetchIndex} loadPagefind={loadPagefind} />);
+    fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'zzzz' } });
+    await waitFor(() => expect(screen.getByText(labels.notInCatalogue)).toBeTruthy());
+    expect(screen.getAllByRole('link').length).toBeGreaterThanOrEqual(1);
+  });
+
+  it('la portée « Guide » masque les résultats de variétés', async () => {
+    render(<SearchBox lang="fr" labels={labels} scope="guide" inline={false} fetchIndex={fetchIndex} loadPagefind={loadPagefind} />);
+    fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'carolina' } });
+    await waitFor(() => expect(screen.queryByText(labels.loading)).toBeNull());
+    expect(screen.queryByText('Carolina Reaper')).toBeNull();
+  });
+});
