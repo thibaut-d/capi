@@ -1,0 +1,12 @@
+{
+  "_about": "Prix API Anthropic au million de tokens (USD), relevés le 2026-09-28 dans la documentation de l'API (skill claude-api, table « Current Models ») : entrée, sortie, lecture de cache. L'écriture de cache vaut 1,25 × l'entrée (TTL 5 min) et 2 × l'entrée (TTL 1 h). Ce sont des prix API : la limite d'usage d'un abonnement Claude ne se compte pas exactement ainsi, mais elle suit le même ordre de grandeur relatif entre modèles. À mettre à jour quand les prix changent.",
+  "models": {
+    "claude-opus-5-5": { "input": 4, "output": 20, "cacheRead": 0.2 },
+    "claude-opus-5": { "input": 5, "output": 25, "cacheRead": 0.5 },
+    "claude-fable-5-1": { "input": 10, "output": 50, "cacheRead": 0.25 },
+    "claude-sonnet-5": { "input": 2, "output": 10, "cacheRead": 0.2 },
+    "claude-sonnet-4-6": { "input": 3, "output": 15, "cacheRead": 0.3 },
+    "claude-haiku-4-5": { "input": 1, "output": 5, "cacheRead": 0.1 }
+  },
+  "cacheWriteMultiplier": { "5m": 1.25, "1h": 2 }
+}

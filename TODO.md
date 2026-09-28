@@ -207,6 +207,16 @@ Ensuite :
   `docs/content/variety-factory-log.md` ; revue finale par un modèle avancé sur 30 fiches ;
 - Reddit et images : Codex ([TODO-CODEX.md](TODO-CODEX.md)) ; en priorité les 36 illustrations du
   parcours « Commencer » (P5).
+- **Choisir le modèle d'exécution sur mesure, pas sur intuition** (demande du propriétaire,
+  2026-09-28) : `node scripts/usage-report.mjs --since <date>` donne, par session et par sous-agent,
+  le modèle, l'effort, les tokens (sortie, réflexion, cache) et un coût équivalent API
+  (`scripts/model-prices.json`) ; `--by model` totalise par modèle et effort. Protocole de comparaison :
+  la **même** tâche (par exemple les tâches 1 à 3 du plan du moteur) lancée deux fois dans deux
+  worktrees, une fois Opus 5.5 en effort bas, une fois Sonnet 5 en effort élevé ; on compare le coût,
+  le gate du premier coup, et le nombre de défauts trouvés à la relecture sur capture. Premières
+  mesures (2026-09-27/28, tâches différentes, à confirmer) : Sonnet 5 · high 10,11 $ pour la barre de
+  recherche (3 tâches, un défaut non vu) ; Opus 5.5 · medium 1,80 à 2,64 $ par lot de deux pages ou
+  deux fiches.
 - Leçon du 2026-09-27 sur les sous-agents Sonnet : leurs écrans se relisent **sur capture**, pas sur
   leur rapport (la barre de recherche passait ses tests alors que rien n'était caché à l'écran) —
   voir CLAUDE.md, pièges des captures e2e.
