@@ -1,6 +1,7 @@
 // Dehors : saison et chaleur (spec moteur § 5.2). Repère nord pour tous les calculs.
 import { dailySeries, firstDayAtLeast, gdd, toNorthFrame, type ClimateCity } from './climate';
-import type { Check, EngineConfig, Means, Needs } from './types';
+import { MEANS, type Check, type EngineConfig, type Mean, type Means, type Needs, type Verdict } from './types';
+import { VERDICT_RANK, verdictOf } from './verdict';
 
 export type Window = { start: number; end: number; basis: 'measured' | 'estimated' | 'none' } | null;
 
@@ -55,4 +56,37 @@ export function checkHeat(needs: Needs, city: ClimateCity, means: Means, cfg: En
   if (warmNights < cfg.heat.noBelowC) return { criterion: 'heat', status: needs.heat.value === 'high' ? 'no' : 'warn', reason: 'heat.coldNights', basis, expert };
   if (warmNights < cfg.heat.warnBelowC && needs.heat.value === 'high') return { criterion: 'heat', status: 'warn', reason: 'heat.coolNights', basis, expert };
   return { criterion: 'heat', status: 'ok', reason: 'heat.ok', basis, strong: warmNights >= cfg.heat.warnBelowC + 3, expert };
+}
+
+export type OutdoorJudgement = { verdict: Verdict; estimated: boolean; means: Mean[]; checks: Check[]; unlocks: { mean: Mean; verdict: Verdict }[] };
+
+/** Toutes les combinaisons d'une liste de moyens, de la plus simple à la plus chargée. */
+function combos(list: Mean[]): Mean[][] {
+  const out: Mean[][] = [[]];
+  for (const m of list) for (const c of [...out]) out.push([...c, m]);
+  return out.sort((a, b) => a.length - b.length);
+}
+
+function judgeWith(needs: Needs, city: ClimateCity, used: Mean[], cfg: EngineConfig) {
+  const means: Means = Object.fromEntries(used.map((m) => [m, true]));
+  const checks = [checkSeason(needs, city, means, cfg), checkHeat(needs, city, means, cfg)];
+  return { ...verdictOf(checks), checks, means: used };
+}
+
+/** La combinaison la plus simple de moyens possédés qui donne le meilleur verdict ; ce qu'un moyen non possédé ouvrirait. */
+export function judgeOutdoor(needs: Needs, city: ClimateCity, owned: Means, cfg: EngineConfig): OutdoorJudgement {
+  const have = MEANS.filter((m) => owned[m]);
+  // Le moins d'effort qui suffit : la première combinaison (de la plus simple à la plus chargée) qui
+  // rend la variété adaptée (✅ ou mieux) ; aucun moyen n'est ajouté pour passer de ✅ à ✅✅. Sinon,
+  // la plus simple au meilleur verdict.
+  let best = judgeWith(needs, city, [], cfg);
+  for (const c of combos(have)) {
+    const j = judgeWith(needs, city, c, cfg);
+    if (VERDICT_RANK[j.verdict] > VERDICT_RANK[best.verdict]) best = j;
+    if (VERDICT_RANK[best.verdict] >= VERDICT_RANK.good) break;
+  }
+  const unlocks = MEANS.filter((m) => !owned[m])
+    .map((m) => ({ mean: m, verdict: judgeWith(needs, city, [...have, m], cfg).verdict }))
+    .filter((u) => VERDICT_RANK[u.verdict] > VERDICT_RANK[best.verdict] && u.verdict !== 'unknown');
+  return { ...best, unlocks };
 }

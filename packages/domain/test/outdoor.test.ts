@@ -1,6 +1,25 @@
 import { describe, expect, it } from 'vitest';
-import { checkHeat, checkSeason, seasonWindow } from '../src/recommend/outdoor';
+import { checkHeat, checkSeason, judgeOutdoor, seasonWindow } from '../src/recommend/outdoor';
 import { brest, cfg, lyon, rocoto, standard, tropical, city } from './fixtures';
+
+describe('judgeOutdoor', () => {
+  it('prend la combinaison la plus simple parmi les moyens possédés', () => {
+    const j = judgeOutdoor(standard, lyon, { earlyStart: true, shelter: true }, cfg);
+    expect(j.means).toEqual([]);
+    expect(['great', 'good']).toContain(j.verdict);
+  });
+  it('rocoto à Brest : hivernage non possédé → proposé comme déblocage, jamais supposé', () => {
+    const j = judgeOutdoor(rocoto, brest, {}, cfg);
+    expect(j.verdict).toBe('no');
+    expect(j.unlocks.map((u) => u.mean)).toContain('overwinter');
+  });
+  it('variété sans besoin : on ne sait pas', () => {
+    expect(judgeOutdoor({}, lyon, {}, cfg).verdict).toBe('unknown');
+  });
+  it('tropiques : pas besoin de moyens', () => {
+    expect(judgeOutdoor(standard, tropical, {}, cfg).means).toEqual([]);
+  });
+});
 
 describe('seasonWindow', () => {
   it('Lyon : repiquage quand les nuits passent 10 °C, après la gelée + 14 j', () => {
