@@ -26,6 +26,7 @@ export * from './recommend/climate';
 export { seasonWindow, seasonNeedGdd, checkSeason, checkHeat, judgeOutdoor } from './recommend/outdoor';
 export type { Window, OutdoorJudgement } from './recommend/outdoor';
 export { verdictOf, VERDICT_RANK } from './recommend/verdict';
+export { setupLightLevel, checkRootVolume, checkLight, judgeSetup } from './recommend/indoor';
 
 export { setupRecordSchema } from './repo/setupRepo';
 export type { SetupRepo, SetupRecord } from './repo/setupRepo';
