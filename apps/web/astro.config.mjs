@@ -76,6 +76,7 @@ export default defineConfig({
           'fonts/*.woff2',
           'varieties.index.json',
           'climate.index.json',
+          'engine.config.json',
           'app/models.json',
           '_astro/*.{js,css}',
         ],
