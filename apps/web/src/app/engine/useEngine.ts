@@ -26,9 +26,17 @@ export function useEngine(): EngineState {
     return () => { live = false; };
   }, []);
 
+  // Optimiste : la pastille ou la case touchée change tout de suite ; l'écriture suit, et un profil
+  // refusé par la base rend l'état précédent.
   const saveProfile = useCallback(async (p: Profile) => {
-    await profileRepo.put(p);
-    setProfile(p);
+    let previous: Profile | undefined;
+    setProfile((old) => { previous = old; return p; });
+    try {
+      await profileRepo.put(p);
+    } catch (e) {
+      setProfile(previous);
+      throw e;
+    }
   }, []);
 
   const city = useMemo(

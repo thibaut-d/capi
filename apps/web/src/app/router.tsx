@@ -3,12 +3,14 @@ import { useTranslation } from 'react-i18next';
 import { SetupsScreen } from './screens/SetupsScreen';
 import { NewSetupScreen } from './screens/NewSetupScreen';
 import { SettingsScreen } from './screens/SettingsScreen';
+import { ChezMoiScreen } from './screens/ChezMoiScreen';
 
 function Shell() {
   const { t } = useTranslation();
   return (
     <div className="app stack">
       <nav className="app-nav" aria-label={t('app.title')}>
+        <Link to="/app/chez-moi">{t('chezMoi.title')}</Link>
         <Link to="/app" activeOptions={{ exact: true }}>{t('app.setups')}</Link>
         <Link to="/app/reglages">{t('app.settings')}</Link>
       </nav>
@@ -20,8 +22,9 @@ function Shell() {
 const root = createRootRoute({ component: Shell });
 const setups = createRoute({ getParentRoute: () => root, path: '/app', component: SetupsScreen });
 const newSetup = createRoute({ getParentRoute: () => root, path: '/app/setups/nouveau', component: NewSetupScreen });
+const chezMoi = createRoute({ getParentRoute: () => root, path: '/app/chez-moi', component: ChezMoiScreen });
 const settings = createRoute({ getParentRoute: () => root, path: '/app/reglages', component: SettingsScreen });
 
 // Astro sert `/app/` (app/index.html) : sans barre finale côté routeur, `/app` et `/app/` mènent au même écran.
-export const router = createRouter({ routeTree: root.addChildren([setups, newSetup, settings]), trailingSlash: 'never' });
+export const router = createRouter({ routeTree: root.addChildren([setups, newSetup, chezMoi, settings]), trailingSlash: 'never' });
 declare module '@tanstack/react-router' { interface Register { router: typeof router } }

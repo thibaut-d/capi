@@ -1,0 +1,40 @@
+import AxeBuilder from '@axe-core/playwright';
+import { expect, test } from '@playwright/test';
+
+// Porte B du moteur (spec moteur § 7.1, plan tâche 13) : l'écran « Chez moi » sans profil (la seule
+// question : la ville), puis avec Lyon et des réglages de force et de goût. Captures mobiles 390 px
+// (viewport du projet), à relire par le propriétaire ; axe sans violation sur les deux états.
+
+const axe = async (page: import('@playwright/test').Page) => {
+  const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
+  expect(results.violations.map((v) => `${v.id} : ${v.nodes.map((n) => n.target.join(' ')).join(', ')}`)).toEqual([]);
+};
+
+test('sans profil : « Où cultives-tu ? » et rien d’autre', async ({ page }) => {
+  await page.goto('/app/chez-moi');
+  await expect(page.getByRole('heading', { name: 'Où cultives-tu ?' })).toBeVisible();
+  await expect(page.locator('.vcard')).toHaveCount(0);
+  await axe(page);
+  await expect(page).toHaveScreenshot('chez-moi-ville.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
+});
+
+test('Lyon, force doux → fort, goût à partir de « Bon » : la liste se range', async ({ page }) => {
+  await page.goto('/app/chez-moi');
+  await page.getByLabel('Ta ville').fill('Lyon');
+  await page.getByRole('button', { name: 'Lyon (FR)' }).click();
+  await expect(page.getByText("D'après Lyon")).toBeVisible();
+  await expect(page.getByRole('region', { name: 'Possible chez toi' })).toBeVisible();
+
+  await page.getByRole('button', { name: /Force/ }).click();
+  await page.getByRole('checkbox', { name: /Doux/ }).check();
+  await page.getByRole('checkbox', { name: /Fort/ }).check();
+  await page.getByRole('button', { name: 'Fermer' }).click();
+  await page.getByRole('button', { name: /Goût/ }).click();
+  await page.getByRole('radio', { name: 'Bon', exact: true }).check();
+  await page.getByRole('button', { name: 'Fermer' }).click();
+
+  await expect(page.getByRole('button', { name: /Force/ })).toContainText('Doux → Fort');
+  await expect(page.getByRole('button', { name: /Goût/ })).toContainText('Bon → Exceptionnel');
+  await axe(page);
+  await expect(page).toHaveScreenshot('chez-moi-lyon.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
+});

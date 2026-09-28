@@ -1,0 +1,109 @@
+import { useId, useMemo, useState } from 'react';
+import { useTranslation } from 'react-i18next';
+import { judgeOutdoor, rankForProfile, type ClimateCity, type Mean, type Profile } from '@capi/domain';
+import type { VarietyIndexEntry } from '@capi/content';
+import { appLang, meansText, verdictLine } from '../engine/format';
+import { useEngine } from '../engine/useEngine';
+import { CityPicker } from './profile/CityPicker';
+import { EngineCard } from './profile/EngineCard';
+import { ProfileChips, type ChipPanel } from './profile/ProfileChips';
+
+const emptyProfile = (): Profile => ({ schemaVersion: 1, means: {}, updatedAt: new Date().toISOString() });
+
+/**
+ * Porte B — « Quoi planter chez moi, et quand ? » (spec moteur § 7.1). Sans ville : la seule question
+ * posée. Avec : les réglages en pastilles, ce qui est possible chez toi (le moins d'effort, puis le
+ * goût), ce qu'un moyen de plus ouvrirait, et, repliés, ce qu'on ne sait pas encore juger.
+ */
+export function ChezMoiScreen() {
+  const { t, i18n } = useTranslation();
+  const lang = appLang(i18n.language);
+  const id = useId();
+  const { status, data, profile, city, saveProfile } = useEngine();
+  const [open, setOpen] = useState<ChipPanel | null>(null);
+
+  const byId = useMemo(() => new Map((data?.varieties ?? []).map((v) => [v.id, v])), [data]);
+  const ranked = useMemo(() => {
+    if (!data || !city || !profile) return undefined;
+    const entries = data.varieties.map((v) => ({ id: v.id, needs: v.needs, scores: v.scores, decorative: v.decorative }));
+    return rankForProfile(entries, city, profile, data.engine);
+  }, [data, city, profile]);
+
+  const save = (next: Profile) => saveProfile({ ...next, updatedAt: new Date().toISOString() });
+
+  if (status === 'loading') return <p className="text-muted">{t('chezMoi.loading')}</p>;
+  if (status === 'error' || !data) return <p role="alert">{t('chezMoi.error')}</p>;
+
+  if (!profile?.city || !city) {
+    const pickCity = (c: ClimateCity) => save({ ...(profile ?? emptyProfile()), city: { name: c.name, country: c.country } });
+    return <CityPicker cities={data.cities} onPick={pickCity} />;
+  }
+  if (!ranked) return null;
+
+  const card = (entry: VarietyIndexEntry, owned: Profile['means']) => {
+    const j = judgeOutdoor(entry.needs, city, owned, data.engine);
+    return <EngineCard key={entry.id} entry={entry} line={verdictLine(t, lang, j, entry.needs, city, data.engine)} />;
+  };
+  const withMean = (m: Mean) => ({ ...profile.means, [m]: true });
+  const strongest = [...ranked.unlocks].sort((a, b) => b.ids.length - a.ids.length)[0];
+  const untouched = profile.heat === undefined && profile.taste === undefined;
+  const changeCity = () => {
+    const next = { ...profile };
+    delete next.city;
+    void save(next);
+  };
+
+  return (
+    <div className="stack chez-moi">
+      <header className="stack chez-moi__head">
+        <h1 className="text-display">{t('chezMoi.title')}</h1>
+        <p className="chez-moi__from">
+          <span>{t('chezMoi.from', { city: city.name })}</span>
+          <button type="button" className="link-button" onClick={changeCity}>{t('chezMoi.change')}</button>
+        </p>
+        <ProfileChips profile={profile} open={open} setOpen={setOpen} onChange={(p) => void save(p)} />
+        {untouched && open === null ? (
+          <button type="button" className="callout chez-moi__tell" onClick={() => setOpen('heat')}>{t('chezMoi.tellUs')}</button>
+        ) : null}
+      </header>
+
+      <section className="stack" aria-labelledby={`${id}-possible`}>
+        <h2 id={`${id}-possible`} className="text-title">{t('chezMoi.possible')}</h2>
+        {ranked.possible.length === 0 ? (
+          <p className="text-muted">
+            {t('chezMoi.empty')}
+            {strongest ? ` ${t('chezMoi.emptyUnlock', { mean: t(`chezMoi.means.${strongest.mean}`), count: strongest.ids.length })}` : null}
+          </p>
+        ) : (
+          <div className="card-grid card-grid--compact">
+            {ranked.possible.map((r) => card(byId.get(r.id)!, profile.means))}
+          </div>
+        )}
+      </section>
+
+      {ranked.unlocks.length > 0 ? (
+        <section className="stack" aria-labelledby={`${id}-more`}>
+          <h2 id={`${id}-more`} className="text-title">{t('chezMoi.oneMore')}</h2>
+          {ranked.unlocks.map((u) => (
+            <details key={u.mean} className="details">
+              <summary className="details__head">{t('chezMoi.unlock', { mean: meansText(t, lang, [u.mean]), count: u.ids.length })}</summary>
+              <div className="card-grid card-grid--compact">
+                {u.ids.map((vid) => card(byId.get(vid)!, withMean(u.mean)))}
+              </div>
+            </details>
+          ))}
+        </section>
+      ) : null}
+
+      {ranked.unknownData.length > 0 ? (
+        <details className="details">
+          <summary className="details__head">{t('chezMoi.unknownData', { count: ranked.unknownData.length })}</summary>
+          <div className="card-grid card-grid--compact">
+            {ranked.unknownData.map((r) => card(byId.get(r.id)!, profile.means))}
+          </div>
+        </details>
+      ) : null}
+      {ranked.outOfTaste > 0 ? <p className="text-muted">{t('chezMoi.outOfTaste', { count: ranked.outOfTaste })}</p> : null}
+    </div>
+  );
+}

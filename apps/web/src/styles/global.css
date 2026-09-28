@@ -523,3 +523,22 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
   background: color-mix(in srgb, var(--color-ink) 8%, var(--color-surface)); border-radius: var(--radius-sm); padding: 2px var(--space-xs);
 }
 .search-box__seeAll, .search-box__seeElsewhere { font-weight: 700; }
+
+/* Écran « Chez moi » (spec moteur § 7.1) : pastilles de réglage touchables, panneaux, ligne du moteur. */
+.chez-moi__from { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-sm); font-size: var(--font-size-lg); font-weight: 700; }
+.link-button { font: inherit; font-size: var(--font-size-sm); font-weight: 400; color: var(--color-ink); background: none; border: 0; padding: var(--space-xs); text-decoration: underline; cursor: pointer; min-height: 2.75rem; }
+.profile-chips { display: grid; gap: var(--space-sm); }
+.profile-chips__row { padding-left: 0; }
+.chip-button { font: inherit; font-size: var(--font-size-sm); font-weight: 700; color: var(--color-ink); border: 0; cursor: pointer; min-height: 2.75rem; display: inline-flex; align-items: center; gap: var(--space-xs); }
+.chip-button.chip--muted { border: 1px dashed var(--color-ink-muted); color: var(--color-ink); }
+.chip-button[aria-expanded='true'] { outline: 2px solid var(--color-brush-red); }
+.chip-button:focus-visible, .link-button:focus-visible, .city-hits__option:focus-visible, .chez-moi__tell:focus-visible { outline: 3px solid var(--color-accent-sun); outline-offset: 2px; }
+.profile-panel { margin: 0; }
+.profile-panel__choice span { display: grid; }
+.profile-panel__word { font-weight: 700; }
+.profile-panel__use { font-size: var(--font-size-sm); }
+.chez-moi__tell { font: inherit; font-weight: 700; text-align: left; cursor: pointer; width: 100%; }
+.chez-moi details > summary { font-weight: 700; font-size: var(--font-size-lg); cursor: pointer; min-height: 2.75rem; padding: var(--space-xs) 0; font-family: inherit; text-transform: none; letter-spacing: 0; color: var(--color-ink); }
+.engine-line { margin: var(--space-xs) 0 0; font-weight: 700; }
+.city-hits { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-xs); }
+.city-hits__option { font: inherit; font-size: var(--font-size-lg); color: var(--color-ink); background: var(--color-surface); border: 1px solid var(--color-rule); border-radius: var(--radius-sm); padding: var(--space-sm); width: 100%; text-align: left; min-height: 3rem; cursor: pointer; }
