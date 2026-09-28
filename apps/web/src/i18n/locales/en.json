@@ -58,5 +58,27 @@
     "height": { "fitsWithMargin": "good height", "fitsTight": "just fits", "fitsIfPruned": "regular pruning", "tooTall": "too tall", "unknown": "enter your shelf height" },
     "pot": { "ok": "good pot size", "small": "pot a bit small", "tooSmall": "pot too small", "ground": "in the ground", "unknown": "enter the pot volume" },
     "light": { "ok": "enough light", "tooLow": "not enough light to fruit", "windowUntested": "behind a window: rarely enough", "unknown": "enter your light" }
+  },
+  "ficheEngine": {
+    "outdoor": "🏡 Outside where you live ({{city}})",
+    "where": "Where do you grow?",
+    "calendar": "Your calendar",
+    "sow": "Sow",
+    "plantOut": "Outside",
+    "firstFruit": "First fruit",
+    "bringIn": "Bring it in before",
+    "estimatedNote": "~ estimated",
+    "setups": "Your growing spots",
+    "newSetup": "Create your growing spot",
+    "details": "Engine details",
+    "checks": "Criteria judged",
+    "needsTitle": "Variety needs",
+    "basis": { "sourced": "sourced", "estimated": "estimated" },
+    "criterion": { "season": "Season", "heat": "Heat", "height": "Height", "rootVolume": "Pot", "light": "Light" },
+    "need": { "season": "Days from transplant to ripe fruit", "heat": "Heat demand", "lateSeason": "Ripens in the cool", "overwinter": "Keeps over winter", "height": "Height (cm)", "pot": "Minimum pot (L)", "light": "Light" },
+    "needs": { "fromVariety": "from the variety sheet", "estimatedInVariety": "estimated in the sheet" },
+    "row": "{{label}}: {{value}}",
+    "expertRow": "{{label}} — {{reason}} ({{values}})",
+    "needRow": "{{label}}: {{value}} — {{basis}}, {{reason}}"
   }
 }

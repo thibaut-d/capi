@@ -32,8 +32,34 @@ test('la fiche longue rend les sections de la maquette, dans l’ordre', async (
   // « Où trouver des graines » : trois semenciers en tête, le reste derrière le lien discret.
   await expect(page.locator('#ou-trouver .supplier')).toHaveCount(3);
   await expect(page.getByText('Classés pour l’Europe')).toBeVisible();
-  // « Dehors chez toi » et « Calendrier » attendent le moteur : rien n'est inventé.
+  // Sans ville dans le profil, pas de ligne « Dehors chez toi » : un lien vers « Chez moi » (spec moteur § 7.2).
+  await expect(page.getByRole('link', { name: 'Où cultives-tu ?' })).toBeVisible();
   await expect(page.getByText('Dehors chez toi')).toHaveCount(0);
+});
+
+// Porte A (spec moteur § 7.2, plan tâche 14) : un profil Lyon écrit dans la base de l'appareil, puis
+// la fiche nomme Lyon, donne le verdict, le calendrier en quinzaines et la carte d'une étagère.
+test('avec un profil Lyon et une étagère, la fiche dit ce que ça donne chez toi', async ({ page }) => {
+  await page.goto('/fr/varietes/carolina-reaper/');
+  // L'îlot a ouvert (et créé) la base : on y écrit le profil et un lieu, puis on recharge.
+  await expect(page.getByRole('link', { name: 'Où cultives-tu ?' })).toBeVisible();
+  await page.evaluate(async () => {
+    const db = await new Promise<IDBDatabase>((ok, ko) => { const r = indexedDB.open('capi'); r.onsuccess = () => ok(r.result); r.onerror = () => ko(r.error); });
+    const now = new Date().toISOString();
+    await new Promise<void>((ok, ko) => {
+      const tx = db.transaction(['profile', 'setups'], 'readwrite');
+      tx.objectStore('profile').put({ id: 'me', schemaVersion: 1, city: { name: 'Lyon', country: 'FR' }, means: {}, updatedAt: now });
+      tx.objectStore('setups').put({ id: 'etagere', name: 'Étagère du salon', blocks: { schemaVersion: 1, environment: { kind: 'shelf', usableHeightCm: 60 }, container: { kind: 'pot', volumeL: 10 }, light: { sources: [{ kind: 'led', ppfd: 450 }] } }, archived: false, createdAt: now, updatedAt: now });
+      tx.oncomplete = () => ok(); tx.onerror = () => ko(tx.error);
+    });
+    db.close();
+  });
+  await page.reload();
+  const island = page.locator('#chez-toi');
+  await expect(island.getByText('🏡 Dehors chez toi (Lyon)')).toBeVisible();
+  await expect(island.getByRole('heading', { name: 'Calendrier chez toi' })).toBeVisible();
+  await expect(island.getByText('Étagère du salon')).toBeVisible();
+  await expect(island).toHaveScreenshot('variety-chez-toi-lyon.png', { maxDiffPixelRatio: 0.02 });
 });
 
 // Règle de discrétion des détails (design § 5) : un petit lien gris, `<details>` fermé par défaut.

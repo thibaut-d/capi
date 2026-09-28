@@ -58,5 +58,27 @@
     "height": { "fitsWithMargin": "bonne hauteur", "fitsTight": "hauteur juste", "fitsIfPruned": "taille régulière", "tooTall": "trop haute", "unknown": "indique la hauteur de ton étagère" },
     "pot": { "ok": "bon volume de pot", "small": "pot un peu petit", "tooSmall": "pot trop petit", "ground": "pleine terre", "unknown": "indique le volume du pot" },
     "light": { "ok": "lumière suffisante", "tooLow": "pas assez de lumière pour fructifier", "windowUntested": "derrière une fenêtre : rarement assez", "unknown": "indique ta lumière" }
+  },
+  "ficheEngine": {
+    "outdoor": "🏡 Dehors chez toi ({{city}})",
+    "where": "Où cultives-tu ?",
+    "calendar": "Calendrier chez toi",
+    "sow": "Sème",
+    "plantOut": "Dehors",
+    "firstFruit": "Premiers fruits",
+    "bringIn": "Rentre-la avant",
+    "estimatedNote": "~ estimé",
+    "setups": "Chez toi",
+    "newSetup": "Crée ton lieu de culture",
+    "details": "Détails du moteur",
+    "checks": "Critères jugés",
+    "needsTitle": "Besoins de la variété",
+    "basis": { "sourced": "sourcé", "estimated": "estimé" },
+    "criterion": { "season": "Saison", "heat": "Chaleur", "height": "Hauteur", "rootVolume": "Pot", "light": "Lumière" },
+    "need": { "season": "Jours du repiquage au fruit mûr", "heat": "Exigence en chaleur", "lateSeason": "Mûrit au frais", "overwinter": "Se garde l’hiver", "height": "Hauteur (cm)", "pot": "Pot minimal (L)", "light": "Lumière" },
+    "needs": { "fromVariety": "donnée de la fiche", "estimatedInVariety": "estimé dans la fiche" },
+    "row": "{{label}} : {{value}}",
+    "expertRow": "{{label}} — {{reason}} ({{values}})",
+    "needRow": "{{label}} : {{value}} — {{basis}}, {{reason}}"
   }
 }

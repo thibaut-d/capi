@@ -5,8 +5,8 @@
 // résumé collants à partir de l'ordinateur.
 //
 // Une section sans donnée ne s'affiche pas ; rien n'est inventé ni rempli par un « à venir ».
-// « Dehors chez toi » et « Calendrier » demandent le moteur et la localisation du lecteur
-// (design § 4.2) : ils ne sont pas rendus tant que la feature 6 n'existe pas.
+// « Dehors chez toi », le calendrier et « Chez toi » sont l'îlot `FicheChezToi` (spec moteur § 7.2) :
+// il lit le profil et les lieux de culture de l'appareil, et ne rend rien sans données.
 import type { InferGetStaticPropsType } from 'astro';
 import { getCollection, getEntry } from 'astro:content';
 import { LANGS, pick, type Lang } from '@capi/content';
@@ -27,6 +27,7 @@ import SummaryCard from '../../../ui/astro/SummaryCard.astro';
 import SupplierRow from '../../../ui/astro/SupplierRow.astro';
 import TintedPanel from '../../../ui/astro/TintedPanel.astro';
 import TocNav from '../../../ui/astro/TocNav.astro';
+import { FicheChezToi } from '../../../app/islands/FicheChezToi';
 import { t } from '../../../i18n/ui';
 import {
   BASIS_KEY, BURN_DURATION_KEY, BURN_ONSET_KEY, COLD_KEY, COLOR_KEY, DROUGHT_KEY, FROM_KEY, FROST_KEY,
@@ -542,7 +543,7 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
         </section>
       )}
 
-      {/* 7 · Culture — « Dehors chez toi » et « Calendrier » attendent le moteur (design § 4.2) */}
+      {/* 7 · Culture — traits universels ; le verdict pour le lecteur suit dans l'îlot du moteur */}
       {has.culture && (
         <section id="culture" class="section">
           <BrushBanner tone="red">{T('growing')}</BrushBanner>
@@ -557,6 +558,9 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
           </Card>
         </section>
       )}
+
+      {/* 7-8 et 14 · Pour le lecteur : dehors chez toi, calendrier, chez toi (spec moteur § 7.2) */}
+      {v.kind !== 'infoOnly' && <FicheChezToi client:only="react" id={v.id} lang={lang === 'en' ? 'en' : 'fr'} />}
 
       {/* 9 · Ça résiste à quoi ? */}
       {has.resistance && (

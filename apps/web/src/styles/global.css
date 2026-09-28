@@ -542,3 +542,12 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .engine-line { margin: var(--space-xs) 0 0; font-weight: 700; }
 .city-hits { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-xs); }
 .city-hits__option { font: inherit; font-size: var(--font-size-lg); color: var(--color-ink); background: var(--color-surface); border: 1px solid var(--color-rule); border-radius: var(--radius-sm); padding: var(--space-sm); width: 100%; text-align: left; min-height: 3rem; cursor: pointer; }
+
+/* Fiche, îlot du moteur (spec moteur § 7.2) : dehors chez toi, calendrier, chez toi. */
+.fiche-engine { display: grid; gap: var(--space-sm); }
+.fiche-engine__card { margin: 0; }
+.fiche-engine__outdoor { display: grid; gap: var(--space-xs); margin: 0; font-size: var(--font-size-lg); font-weight: 700; }
+.fiche-engine__label { font-weight: 700; }
+.fiche-engine__where { font-weight: 700; font-size: var(--font-size-lg); }
+.fiche-engine__calendar, .fiche-engine__setups { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-xs); font-size: var(--font-size-lg); }
+.fiche-engine__setup { display: grid; gap: 2px; }
