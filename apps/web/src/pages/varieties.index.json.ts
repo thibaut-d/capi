@@ -8,7 +8,8 @@ import { buildVarietyIndex } from '@capi/content';
 // (même contrainte que src/pages/app/models.json.ts).
 export const GET: APIRoute = async () => {
   const varieties = await getCollection('varieties');
-  return new Response(JSON.stringify(buildVarietyIndex(varieties.map((v) => v.data))), {
+  const crops = await getCollection('crops');
+  return new Response(JSON.stringify(buildVarietyIndex(varieties.map((v) => v.data), crops.map((c) => c.data))), {
     headers: { 'content-type': 'application/json' },
   });
 };

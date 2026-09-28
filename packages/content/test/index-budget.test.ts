@@ -8,7 +8,7 @@ describe('budget de l’index léger (spec catalogue § 8)', () => {
     const c = loadContent();
     const base = c.varieties.find((v) => v.id === 'carolina-reaper')!;
     const synthetic = Array.from({ length: 1500 }, (_, i) => ({ ...base, id: `v-${i}`, name: { fr: `Variété ${i}` } }));
-    const bytes = gzipSync(JSON.stringify(buildVarietyIndex(synthetic))).length;
+    const bytes = gzipSync(JSON.stringify(buildVarietyIndex(synthetic, c.crops))).length;
     expect(bytes).toBeLessThanOrEqual(150 * 1024);
   });
 });

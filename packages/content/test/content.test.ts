@@ -9,6 +9,19 @@ import { pick, buildVarietyIndex } from '../src/index';
 import { loadContent, getVariety, loadDir } from '../src/node';
 import type { EngineConfig } from '@capi/domain';
 
+describe('index léger et moteur', () => {
+  const c = loadContent();
+  const index = buildVarietyIndex(c.varieties, c.crops);
+  it('chaque entrée porte ses besoins', () => {
+    const reaper = index.find((e) => e.id === 'carolina-reaper')!;
+    expect(reaper.needs.season).toBeDefined();
+    expect(['sourced', 'estimated']).toContain(reaper.needs.season!.basis);
+  });
+  it("une fiche information seulement n'a aucun besoin", () => {
+    expect(index.find((e) => e.id === 'pepper-x')!.needs).toEqual({});
+  });
+});
+
 describe('crop.engine', () => {
   const chili = loadContent().crops.find((c) => c.id === 'chili')!;
   it('existe et chaque valeur dit sa raison', () => {
@@ -77,7 +90,7 @@ describe('contenu', () => {
     expect(pick({ fr: 'Piment', en: 'Pepper' }, 'en')).toBe('Pepper');
   });
   it('construit un index léger sans les textes longs', () => {
-    const idx = buildVarietyIndex(loadContent().varieties);
+    const idx = buildVarietyIndex(loadContent().varieties, loadContent().crops);
     const reaper = idx.find((v) => v.id === 'carolina-reaper')!;
     expect(reaper).toMatchObject({ crop: 'chili', kind: 'variety', species: 'chinense', heightCm: [60, 100], tier: 'common' });
     expect(JSON.stringify(reaper)).not.toContain('tagline');
@@ -87,7 +100,7 @@ describe('contenu', () => {
     expect(info.heightCm).toBeUndefined();
   });
   it('index léger : champs de filtre et de recherche (catalogue § 8)', () => {
-    const idx = buildVarietyIndex(loadContent().varieties);
+    const idx = buildVarietyIndex(loadContent().varieties, loadContent().crops);
     const reaperRaw = JSON.parse(readFileSync(new URL('../varieties/carolina-reaper.json', import.meta.url), 'utf8')) as Record<string, unknown>;
     const reaper = idx.find((v) => v.id === 'carolina-reaper')!;
     // Autres noms et formes : recherche (§ 3). Non vide puisque la fiche en porte.

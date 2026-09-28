@@ -1,4 +1,5 @@
-import { toVarietyCard } from '@capi/domain';
+import { deriveNeeds, toVarietyCard, type Needs } from '@capi/domain';
+import type { Crop } from '../schemas/crop';
 import type { Variety } from '../schemas/variety';
 import type { LocalizedText } from '../schemas/common';
 
@@ -35,10 +36,15 @@ export type VarietyIndexEntry = {
   family?: string;
   /** Grade et « estimée » de chaque note, par axe (honnêteté des classements § 5). */
   scoreMeta?: Record<string, { grade?: string; estimated?: boolean }>;
+  /** Besoins du moteur (spec moteur § 3), calculés au build ; `{}` pour une fiche « information seulement ». */
+  needs: Needs;
+  /** `plant.decorative.score` (préférence « décoratif » du profil, spec moteur § 4.1). */
+  decorative?: number;
 };
 
-export function buildVarietyIndex(varieties: Variety[]): VarietyIndexEntry[] {
+export function buildVarietyIndex(varieties: Variety[], crops: Crop[]): VarietyIndexEntry[] {
   return varieties.map((v) => {
+    const engine = crops.find((c) => c.id === v.crop)?.engine;
     const card = toVarietyCard(v);
     const tolerances: VarietyIndexEntry['tolerances'] = {
       ...(v.traits?.coldTolerance?.level ? { cold: v.traits.coldTolerance.level } : {}),
@@ -63,6 +69,8 @@ export function buildVarietyIndex(varieties: Variety[]): VarietyIndexEntry[] {
       ...(Object.keys(tolerances).length > 0 ? { tolerances } : {}),
       ...(v.lineage?.family ? { family: v.lineage.family } : {}),
       ...(Object.keys(scoreMeta).length > 0 ? { scoreMeta } : {}),
+      needs: engine && v.kind !== 'infoOnly' ? deriveNeeds(v, engine) : {},
+      ...(v.plant?.decorative ? { decorative: v.plant.decorative.score } : {}),
     };
   });
 }

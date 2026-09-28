@@ -20,11 +20,11 @@ const labels: SearchBoxLabels = {
 };
 
 const index: VarietyIndexEntry[] = [
-  { id: 'carolina-reaper', crop: 'chili', kind: 'variety', name: { fr: 'Carolina Reaper' }, access: 'free', aliases: ['HP22B'], scores: { taste: 3 } },
-  { id: 'bishops-crown', crop: 'chili', kind: 'variety', name: { fr: "Bishop's Crown" }, access: 'free', scores: { taste: 4 } },
-  { id: 'aji-charapita', crop: 'chili', kind: 'variety', name: { fr: 'Ají Charapita' }, access: 'free', scores: { taste: 5 } },
-  { id: 'rawit', crop: 'chili', kind: 'variety', name: { fr: 'Rawit' }, access: 'free', scores: { taste: 3 } },
-  { id: 'pepper-x', crop: 'chili', kind: 'infoOnly', name: { fr: 'Pepper X' }, access: 'free', scores: {} },
+  { id: 'carolina-reaper', crop: 'chili', kind: 'variety', name: { fr: 'Carolina Reaper' }, access: 'free', needs: {}, aliases: ['HP22B'], scores: { taste: 3 } },
+  { id: 'bishops-crown', crop: 'chili', kind: 'variety', name: { fr: "Bishop's Crown" }, access: 'free', needs: {}, scores: { taste: 4 } },
+  { id: 'aji-charapita', crop: 'chili', kind: 'variety', name: { fr: 'Ají Charapita' }, access: 'free', needs: {}, scores: { taste: 5 } },
+  { id: 'rawit', crop: 'chili', kind: 'variety', name: { fr: 'Rawit' }, access: 'free', needs: {}, scores: { taste: 3 } },
+  { id: 'pepper-x', crop: 'chili', kind: 'infoOnly', name: { fr: 'Pepper X' }, access: 'free', needs: {}, scores: {} },
 ];
 
 const fetchIndex = async () => index;
