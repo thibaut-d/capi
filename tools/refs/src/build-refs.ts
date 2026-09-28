@@ -8,6 +8,7 @@ import {
   breedersGeographySchema, climateNormalsSchema, referenceCitySchema, scoresFileSchema,
   suppliersFileSchema, varietySelectedAtFileSchema,
 } from '@capi/content/schemas';
+import { buildEngineCities } from './climate/engine-cities';
 
 /**
  * Sources (docs/content) et sorties (packages/content/refs) du pipeline : cities.json est construit
@@ -16,6 +17,8 @@ import {
 export type RefsPaths = {
   cities: { src: URL; out: URL };
   copies: { label: string; src: URL; out: URL; schema: z.ZodType }[];
+  /** Climat des villes pour le moteur, construit depuis les normales déjà copiées (spec moteur § 5.2). */
+  engine?: { out: URL };
 };
 const DOCS = new URL('../../../docs/content/', import.meta.url);
 const REFS = new URL('../../../packages/content/refs/', import.meta.url);
@@ -30,6 +33,7 @@ export const DEFAULT_PATHS: RefsPaths = {
     { label: 'suppliers.json', src: new URL('suppliers.json', DOCS), out: new URL('suppliers.json', REFS), schema: suppliersFileSchema },
     ...SCORE_AXES.map((axis) => ({ label: `scores/${axis}.json`, src: new URL(`${axis}-scores.json`, DOCS), out: new URL(`scores/${axis}.json`, REFS), schema: scoresFileSchema })),
   ],
+  engine: { out: new URL('climate/engine.json', REFS) },
 };
 
 /** Découpe une ligne du CSV de référence (« ; », guillemets respectés). */
@@ -97,6 +101,8 @@ export function run(check: boolean, paths: RefsPaths = DEFAULT_PATHS): number {
   const results = [
     sync('climate/cities.json', paths.cities.out, buildCities(paths.cities.src), check),
     ...paths.copies.map((c) => sync(c.label, c.out, buildCopy(c.src, c.schema), check)),
+    // Après les copies : engine.json se construit depuis refs/climate/*.json.
+    ...(paths.engine ? [sync('climate/engine.json', paths.engine.out, buildEngineCities(), check)] : []),
   ];
   return results.some((r) => r !== 0) ? 1 : 0;
 }

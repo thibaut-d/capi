@@ -90,6 +90,17 @@ export const climateNormalsSchema = z.object({
 });
 export type ClimateNormals = z.infer<typeof climateNormalsSchema>;
 
+// packages/content/refs/climate/engine.json — le climat d'une ville tel que le moteur le lit (spec
+// moteur § 5.2), construit par tools/refs depuis les normales. Même forme que `ClimateCity` du domaine.
+const month12 = z.array(z.number()).length(12);
+export const engineCitySchema = z.object({
+  name: z.string(), country: z.string(), lat: z.number(), lon: z.number(), alt: z.number(), south: z.boolean(),
+  tn: month12, tm: month12,
+  lastFrost: z.number().int().min(1).max(365).nullable(), firstFrost: z.number().int().min(1).max(365).nullable(),
+  frostBasis: z.enum(['measured', 'estimated', 'none']),
+});
+export type EngineCity = z.infer<typeof engineCitySchema>;
+
 // packages/content/refs/breeders-geography.json — obtenteurs, semenciers et institutions avec le
 // lieu où ils sélectionnent (docs/content/breeders-geography.json, notes dans
 // breeders-geography-notes.md). `zone` = zone Capi 1-14 de la ville de référence `refCity`

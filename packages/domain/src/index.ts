@@ -22,6 +22,7 @@ export type {
 export { MEANS } from './recommend/types';
 export { deriveNeeds } from './recommend/needs';
 export type { NeedsInput } from './recommend/needs';
+export * from './recommend/climate';
 
 export { setupRecordSchema } from './repo/setupRepo';
 export type { SetupRepo, SetupRecord } from './repo/setupRepo';

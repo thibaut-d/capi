@@ -1,0 +1,43 @@
+import { describe, expect, it } from 'vitest';
+import { dailySeries, estimateFrost, firstDayAtLeast, gdd, nearestCity, toNorthFrame, type ClimateCity } from '../src/recommend/climate';
+
+const flat = (v: number) => Array(12).fill(v) as number[];
+const lyonTm = [3.6, 4.8, 8.6, 11.8, 15.9, 19.8, 22.4, 22, 17.9, 13.6, 8, 4.4];
+
+describe('climat', () => {
+  it('dailySeries : 365 jours, valeur du mois au 15', () => {
+    const s = dailySeries(lyonTm);
+    expect(s).toHaveLength(365);
+    expect(s[15]).toBeCloseTo(3.6, 5);   // 16 janvier (jour 0-based 15) = milieu de janvier
+    expect(s[196]).toBeCloseTo(22.4, 5); // milieu de juillet
+  });
+  it('gdd : 20 °C constants, base 10, jours 100 à 110 inclus = 110', () => {
+    expect(gdd(flat(20), 100, 110, 10)).toBeCloseTo(110, 5);
+    expect(gdd(flat(20), 100, 110, 10, 2)).toBeCloseTo(132, 5);
+    expect(gdd(flat(5), 1, 365, 10)).toBe(0);
+  });
+  it('firstDayAtLeast : jamais atteint → null', () => {
+    expect(firstDayAtLeast(dailySeries(flat(8)), 10)).toBeNull();
+  });
+  it('estimateFrost : pas de gel sous les tropiques', () => {
+    expect(estimateFrost(flat(20), 4)).toEqual({ last: null, first: null });
+  });
+  it('estimateFrost : printemps puis automne en climat tempéré', () => {
+    const f = estimateFrost([-1, 0, 2, 5, 9, 12, 14, 14, 11, 7, 3, 0], 4);
+    expect(f.last).toBeGreaterThan(60);
+    expect(f.last).toBeLessThan(120);
+    expect(f.first).toBeGreaterThan(290);
+  });
+  it('toNorthFrame : décale le sud de six mois', () => {
+    const hobart: ClimateCity = { name: 'Hobart', country: 'AU', lat: -42.9, lon: 147.3, alt: 50, south: true,
+      tn: [12, 12, 11, 9, 7, 5, 4, 5, 6, 8, 9, 11], tm: flat(12), lastFrost: 206, firstFrost: 169, frostBasis: 'measured' };
+    const n = toNorthFrame(hobart);
+    expect(n.tn[0]).toBe(4);
+    expect(n.lastFrost).toBe(23);
+    expect(n.firstFrost).toBe(351);
+  });
+  it('nearestCity', () => {
+    const a = { lat: 45, lon: 5 } as ClimateCity, b = { lat: 48, lon: 2 } as ClimateCity;
+    expect(nearestCity([a, b], 47.9, 2.1)).toBe(b);
+  });
+});

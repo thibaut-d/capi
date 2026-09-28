@@ -75,6 +75,7 @@ export default defineConfig({
           'pagefind/pagefind-entry.json',
           'fonts/*.woff2',
           'varieties.index.json',
+          'climate.index.json',
           'app/models.json',
           '_astro/*.{js,css}',
         ],
