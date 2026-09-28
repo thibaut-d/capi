@@ -15,7 +15,11 @@ export { toVarietyCard } from './card/variety-card';
 export type { CardScore, CardText, VarietyCard, VarietyCardInput, VarietyCardOptions } from './card/variety-card';
 
 export { usablePlantHeightCm, checkHeight } from './recommend/height';
-export type { Check, CheckStatus, VarietyHeightTraits, Derived } from './recommend/types';
+export type {
+  Check, CheckStatus, Criterion, Basis, Verdict, Need, Needs, Mean, Means, EngineConfig,
+  VarietyHeightTraits, Derived,
+} from './recommend/types';
+export { MEANS } from './recommend/types';
 
 export { setupRecordSchema } from './repo/setupRepo';
 export type { SetupRepo, SetupRecord } from './repo/setupRepo';

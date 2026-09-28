@@ -24,12 +24,12 @@ export function usablePlantHeightCm(setup: Setup): Derived<number> {
 export function checkHeight(variety: VarietyHeightTraits, setup: Setup, pruning: boolean): Check {
   const usable = usablePlantHeightCm(setup);
   if (usable.confidence === 'unknown') {
-    return { criterion: 'height', status: 'warn', reason: 'height.unknown', expert: { missing: usable.missing.join(',') } };
+    return { criterion: 'height', status: 'unknown', reason: 'height.unknown', expert: { missing: usable.missing.join(',') } };
   }
   const [minH, maxH] = variety.heightCm;
   const expert = { usableCm: usable.valueCm, varietyMinCm: minH, varietyMaxCm: maxH };
   if (maxH * MARGIN <= usable.valueCm) {
-    return { criterion: 'height', status: 'ok', reason: 'height.fitsWithMargin', expert };
+    return { criterion: 'height', status: 'ok', reason: 'height.fitsWithMargin', strong: true, expert };
   }
   if (maxH <= usable.valueCm) {
     return { criterion: 'height', status: 'ok', reason: 'height.fitsTight', expert };
@@ -40,7 +40,7 @@ export function checkHeight(variety: VarietyHeightTraits, setup: Setup, pruning:
   // verdict « trop haut » que la taille démentirait peut-être.
   if (pruning) {
     if (variety.pruningTolerance === undefined) {
-      return { criterion: 'height', status: 'warn', reason: 'height.unknown', expert: { ...expert, missing: 'pruningTolerance' } };
+      return { criterion: 'height', status: 'unknown', reason: 'height.unknown', expert: { ...expert, missing: 'pruningTolerance' } };
     }
     const pruned = maxH * PRUNED_FRACTION[variety.pruningTolerance];
     if (variety.pruningTolerance !== 'low' && pruned <= usable.valueCm) {

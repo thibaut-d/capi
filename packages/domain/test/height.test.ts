@@ -51,11 +51,17 @@ describe('checkHeight', () => {
     expect(checkHeight(reaper, mid, true)).toMatchObject({ status: 'warn', reason: 'height.fitsIfPruned' });
     expect(checkHeight(reaper, mid, false)).toMatchObject({ status: 'no' });
   });
-  it('dit quand la donnée manque au lieu de juger', () => {
-    expect(checkHeight(reaper, { schemaVersion: 1, environment: { kind: 'shelf' } }, false)).toMatchObject({
-      status: 'warn',
-      reason: 'height.unknown',
-    });
+  it('hauteur inconnue : unknown, pas warn', () => {
+    expect(checkHeight(reaper, { schemaVersion: 1, environment: { kind: 'shelf' } }, false))
+      .toMatchObject({ criterion: 'height', status: 'unknown', reason: 'height.unknown' });
+  });
+  it('taille acceptée mais tolérance inconnue : unknown', () => {
+    expect(checkHeight({ heightCm: [60, 100] }, shelf, true))
+      .toMatchObject({ status: 'unknown', expert: { missing: 'pruningTolerance' } });
+  });
+  it('marge confortable : ok strong', () => {
+    expect(checkHeight(apache, { ...shelf, environment: { kind: 'shelf', usableHeightCm: 80 } }, false))
+      .toMatchObject({ status: 'ok', strong: true });
   });
   it('sans tolérance à la taille sourcée, ne tranche pas : il nomme le trait qui manque', () => {
     // Un trait sans source ne s'écrit pas (2026-09-23) : la fiche peut n'avoir aucune
@@ -63,7 +69,7 @@ describe('checkHeight', () => {
     const sansTaille = { heightCm: [60, 100] as [number, number] };
     const mid = { ...shelf, environment: { kind: 'shelf', usableHeightCm: 70 } };
     expect(checkHeight(sansTaille, mid, true)).toMatchObject({
-      status: 'warn',
+      status: 'unknown',
       reason: 'height.unknown',
       expert: { missing: 'pruningTolerance' },
     });
