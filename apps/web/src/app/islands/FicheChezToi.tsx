@@ -23,7 +23,8 @@ export function FicheChezToi({ id, lang }: { id: string; lang: AppLang }) {
   const cfg = data.engine;
   const needs: Needs = entry.needs;
   const outdoor = city ? judgeOutdoor(needs, city, profile?.means ?? {}, cfg) : undefined;
-  const cal = city && outdoor ? calendarFor(needs, city, outdoor.means, cfg) : null;
+  // Pas de calendrier sous un ❌ ni un ❔ : des dates y passeraient pour une consigne.
+  const cal = city && outdoor && outdoor.verdict !== 'no' && outdoor.verdict !== 'unknown' ? calendarFor(needs, city, outdoor.means, cfg) : null;
   const active = (setups ?? []).filter((s) => !s.archived);
   const judged = active.map((s) => ({ s, j: judgeSetup(needs, s.blocks, cfg) }));
 

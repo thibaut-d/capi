@@ -7,14 +7,18 @@ export type Window = { start: number; end: number; basis: 'measured' | 'estimate
 
 export function seasonWindow(cityIn: ClimateCity, means: Means, cfg: EngineConfig): Window {
   const c = toNorthFrame(cityIn);
-  if (c.frostBasis === 'none') return { start: 1, end: 365, basis: 'none' };
   const gain = means.shelter ? cfg.shelter.tempGainC : 0;
   const ext = means.shelter ? cfg.shelter.extendDays : 0;
   const tn = dailySeries(c.tn).map((x) => x + gain);
   const nights = firstDayAtLeast(tn, cfg.season.nightMinC);
+  // Sans gel, la saison court toute l'année… à partir du jour où les nuits passent le seuil de
+  // nouaison : Delhi (7 °C en janvier) ne se sème pas début janvier.
+  if (c.frostBasis === 'none') return nights === null ? null : { start: nights, end: 365, basis: 'none' };
   if (nights === null || c.lastFrost === null || c.firstFrost === null) return null;
   const start = Math.max(c.lastFrost + cfg.season.transplantAfterFrostDays - ext, nights);
-  const end = c.firstFrost + ext;
+  // Première gelée après le 31 décembre (hiver doux) : l'année suivante, en jours au-delà de 365.
+  // Une seule date (last === first) : seul le jour le plus froid gèle, la saison boucle aussi.
+  const end = (c.firstFrost <= c.lastFrost ? c.firstFrost + 365 : c.firstFrost) + ext;
   return end > start ? { start, end, basis: c.frostBasis } : null;
 }
 

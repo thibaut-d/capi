@@ -38,7 +38,7 @@ describe('FicheChezToi', () => {
     await db.setups.clear();
     vi.stubGlobal('fetch', vi.fn(async (url: string) => ({ ok: true, status: 200, json: async () => files[url] })));
   });
-  afterEach(() => { vi.unstubAllGlobals(); });
+  afterEach(() => { vi.unstubAllGlobals(); files['/varieties.index.json'] = varieties; });
 
   it('sans profil : pas de ligne « Dehors chez toi », un lien vers Chez moi', async () => {
     render(<FicheChezToi id="grande" lang="fr" />);
@@ -53,6 +53,14 @@ describe('FicheChezToi', () => {
     expect(await screen.findByText(/Dehors chez toi \(Lyon\)/)).toBeInTheDocument();
     expect(screen.getByText(/Adaptée/)).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Calendrier chez toi' })).toBeInTheDocument();
+  });
+
+  it('❌ dehors : pas de calendrier, la raison à la place des dates', async () => {
+    files['/varieties.index.json'] = [{ ...varieties[0], id: 'lente', needs: { ...needs, season: { value: [400, 420], basis: 'sourced', reason: 'needs.fromVariety' } } }];
+    await profileRepo.put({ schemaVersion: 1, city: { name: 'Lyon', country: 'FR' }, means: {}, updatedAt: now() });
+    render(<FicheChezToi id="lente" lang="fr" />);
+    expect(await screen.findByText(/Pas ici — saison trop courte/)).toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: 'Calendrier chez toi' })).toBeNull();
   });
 
   it('une étagère de 40 cm et une variété de 100 cm : « trop haute »', async () => {

@@ -49,7 +49,11 @@ et les setups.
 6. [ ] **Relecture des captures par le propriétaire** : `apps/web/e2e/chez-moi.spec.ts-snapshots/`
    (écran ville, Lyon réglé) et `apps/web/e2e/variety.spec.ts-snapshots/variety-chez-toi-lyon-*.png`.
    Écrans « écrits, non vérifiés » jusque-là. Point à trancher sur capture : à effort égal, le goût
-   passe avant le verdict (spec § 6.3) — un ⚠️ très bon est classé devant un ✅ moyen.
+   passe avant le verdict (spec § 6.3) — un ⚠️ très bon est classé devant un ✅ moyen. Second point
+   (revue finale du 2026-09-28) : dehors, une saison **inconnue** ne plafonne pas le verdict (§ 5.1),
+   si bien qu'une espèce sans estimation de saison (flexuosum…) avec un seul trait de froid sourcé
+   aurait ✅ partout, Nuuk compris ; aucune des 13 fiches actuelles n'est concernée — faut-il que
+   « saison inconnue » plafonne à ❔ dehors ?
 7. [ ] **Sourcer les trois seuils estimés du moteur — pour un modèle moins cher** : semis tôt
    (`earlyStart.gddSaved`), abri (`shelter.extendDays`, `tempGainC`), niveaux de lumière
    (`lightLevels`) — chercher une étude ou une fiche d'extension, remplacer la valeur et sa raison

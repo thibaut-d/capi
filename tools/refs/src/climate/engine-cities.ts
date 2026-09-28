@@ -38,9 +38,12 @@ export function buildEngineCities(): string {
         // nord. Une ville du sud y est ramenée, puis ses dates sont rendues dans son repère local.
         const city: ClimateCity = { name: c.name, country: c.country ?? COUNTRY[file]!, lat: c.lat, lon: c.lon, alt: c.alt, south: c.lat < 0, tn, tm, lastFrost: null, firstFrost: null, frostBasis: 'none' };
         const e = estimateFrost(toNorthFrame(city).tn, threshold);
-        frost = e.last === null || e.first === null
-          ? { lastFrost: null, firstFrost: null, frostBasis: 'none' }
-          : { lastFrost: fromNorthFrame(city, e.last), firstFrost: fromNorthFrame(city, e.first), frostBasis: 'estimated' };
+        // Gel toute l'année : dates nulles mais gel estimé (le moteur n'ouvre aucune saison).
+        frost = e.allYear
+          ? { lastFrost: null, firstFrost: null, frostBasis: 'estimated' }
+          : e.last === null || e.first === null
+            ? { lastFrost: null, firstFrost: null, frostBasis: 'none' }
+            : { lastFrost: fromNorthFrame(city, e.last), firstFrost: fromNorthFrame(city, e.first), frostBasis: 'estimated' };
       }
       out.push({ name: c.name, country: c.country ?? COUNTRY[file]!, lat: c.lat, lon: c.lon, alt: c.alt, south: c.lat < 0, tn, tm, ...frost });
     }

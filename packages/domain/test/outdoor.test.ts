@@ -36,6 +36,30 @@ describe('seasonWindow', () => {
     expect(b.start).toBeLessThan(a.start); // nuits +2 °C : le seuil de 10 °C arrive plus tôt
     expect(b.end - a.end).toBe(21);
   });
+  it('gel estimé dont la première gelée passe le 31 décembre : saison jusqu’en janvier, verdict « ~ »', () => {
+    // Revue finale I1 et point 1 : dernière gelée le 22 janvier, première le 7 janvier suivant.
+    const mild = city([10, 11, 13, 15, 18, 21, 24, 24, 21, 17, 13, 11], [4.8, 5.5, 7, 9, 11, 13, 14, 14, 12, 9, 7, 5.5], 22, 7, { frostBasis: 'estimated' });
+    const w = seasonWindow(mild, {}, cfg)!;
+    expect(w).not.toBeNull();
+    expect(w.end).toBe(7 + 365);
+    expect(checkSeason(standard, mild, {}, cfg)).toMatchObject({ status: 'ok', basis: 'estimated' });
+  });
+  it('une seule date de gel (le jour le plus froid) : saison presque toute l’année', () => {
+    const antalya = city([10, 11, 13, 16, 20, 25, 28, 28, 24, 19, 15, 11], [5, 5.5, 7, 10, 14, 18, 21, 21, 17, 13, 9, 6.5], 16, 16, { frostBasis: 'estimated' });
+    const w = seasonWindow(antalya, {}, cfg)!;
+    expect(w.end - w.start).toBeGreaterThan(250);
+  });
+  it('gel toute l’année (dates nulles, gel estimé) : pas de saison', () => {
+    expect(seasonWindow(city(Array(12).fill(8), Array(12).fill(1), null, null, { frostBasis: 'estimated' }), {}, cfg)).toBeNull();
+  });
+  it('sans gel mais nuits d’hiver sous 10 °C : la saison commence quand les nuits passent 10 °C', () => {
+    // Revue finale I2 : Delhi (janvier 7,3 °C) ne se sème pas début janvier.
+    const delhi = city(Array(12).fill(25), [7.3, 10.5, 15, 21, 26, 28, 27, 26, 24, 19, 13, 8.5], null, null);
+    const w = seasonWindow(delhi, {}, cfg)!;
+    expect(w.basis).toBe('none');
+    expect(w.start).toBeGreaterThan(20);
+    expect(w.start).toBeLessThan(60);
+  });
   it('nuits jamais à 10 °C : pas de saison', () => {
     expect(seasonWindow(city(Array(12).fill(9), Array(12).fill(5), 60, 330), {}, cfg)).toBeNull();
   });

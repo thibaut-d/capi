@@ -21,14 +21,19 @@ describe('engine.json', () => {
   it('une ville synoptique a des gels estimés', () => {
     expect(cities.some((c) => c.frostBasis === 'estimated')).toBe(true);
   });
-  it('hémisphère sud, gel estimé : dernière gelée au printemps local (sept.-déc.), première en automne local (mars-juin)', () => {
-    // Gel toute l'année (La Paz, 4 000 m : Tn ≤ 4 °C chaque mois) : dernière = première gelée, au cœur
-    // de l'été ; aucune saison, ce que le moteur rendra `no`. Hors de cette vérification.
-    const south = cities.filter((c) => c.south && c.frostBasis === 'estimated' && c.lastFrost !== c.firstFrost);
+  it('hémisphère sud, gel estimé : jamais de gelée au cœur de l’été local (mi-décembre à mi-février)', () => {
+    // Le défaut du repère local rendait une « dernière gelée » en janvier (La Paz, jour 16). Un hiver
+    // doux (Pretoria) groupe ses deux dates autour de juillet ; un hiver long les étale — dans les deux
+    // cas, hors de l'été austral. Gel toute l'année (La Paz) : dates nulles, hors de cette vérification.
+    const south = cities.filter((c) => c.south && c.frostBasis === 'estimated' && c.lastFrost !== null);
     expect(south.length).toBeGreaterThan(0);
+    const summer = (d: number) => d >= 350 || d <= 45; // Bariloche gèle encore le 1er décembre (jour 335) : c'est vrai
     for (const c of south) {
-      expect(c.lastFrost!, c.name).toBeGreaterThan(182);
-      expect(c.firstFrost!, c.name).toBeLessThan(182);
+      expect(summer(c.lastFrost!), `${c.name} dernière gelée ${c.lastFrost}`).toBe(false);
+      expect(summer(c.firstFrost!), `${c.name} première gelée ${c.firstFrost}`).toBe(false);
     }
+  });
+  it('gel toute l’année : dates nulles, gel estimé (La Paz)', () => {
+    expect(cities.find((c) => c.name === 'La Paz')).toMatchObject({ frostBasis: 'estimated', lastFrost: null, firstFrost: null });
   });
 });

@@ -5,7 +5,10 @@ export type ClimateCity = {
   /** Moyennes mensuelles des minimales et des moyennes, janvier d'abord (repère local). */
   tn: number[]; tm: number[];
   lastFrost: number | null; firstFrost: number | null;
-  /** `measured` : normales quotidiennes ; `estimated` : depuis les Tn mensuelles ; `none` : pas de gel. */
+  /**
+   * `measured` : normales quotidiennes ; `estimated` : depuis les Tn mensuelles (dates nulles : gel
+   * toute l'année) ; `none` : pas de gel.
+   */
   frostBasis: 'measured' | 'estimated' | 'none';
 };
 
@@ -39,14 +42,23 @@ export function firstDayAtLeast(series: number[], threshold: number, from = 1): 
   return null;
 }
 
-export function estimateFrost(tn: number[], thresholdC: number): { last: number | null; first: number | null } {
+/**
+ * Dates de gel estimées depuis les Tn mensuelles. `{ null, null }` : pas de gel ; `allYear` : gel
+ * même au cœur de l'été (La Paz, 4 000 m) — aucune saison dehors. Une seule date (`last === first`) :
+ * seul le jour le plus froid touche le seuil — la saison fait presque toute l'année.
+ */
+export function estimateFrost(tn: number[], thresholdC: number): { last: number | null; first: number | null; allYear?: true } {
   const s = dailySeries(tn);
   if (Math.min(...s) > thresholdC) return { last: null, first: null };
+  if (Math.max(...s) <= thresholdC) return { last: null, first: null, allYear: true };
   const peak = s.indexOf(Math.max(...s)) + 1;
+  // Recherche circulaire de part et d'autre du pic de l'été : sous un hiver doux, la première gelée
+  // peut tomber après le 31 décembre et la dernière avant le 1er janvier (Pretoria, Alger, Penzance).
+  const day = (d: number) => ((d - 1 + 365 * 2) % 365) + 1;
   let last: number | null = null;
-  for (let d = peak; d >= 1; d--) if (s[d - 1]! <= thresholdC) { last = d; break; }
+  for (let k = 0; k < 365; k++) if (s[day(peak - k) - 1]! <= thresholdC) { last = day(peak - k); break; }
   let first: number | null = null;
-  for (let d = peak; d <= 365; d++) if (s[d - 1]! <= thresholdC) { first = d; break; }
+  for (let k = 0; k < 365; k++) if (s[day(peak + k) - 1]! <= thresholdC) { first = day(peak + k); break; }
   return { last, first };
 }
 

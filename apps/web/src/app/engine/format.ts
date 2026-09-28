@@ -41,6 +41,11 @@ export function worstReason(t: TFunction, checks: readonly Check[]): string | un
 
 export function verdictLine(t: TFunction, lang: AppLang, j: OutdoorJudgement, needs: Needs, city: ClimateCity, cfg: EngineConfig): string {
   const verdict = verdictText(t, j.verdict, j.estimated);
+  // ❌ : la raison, jamais de dates — « sème début mars » sous un ❌ se lit comme une consigne.
+  if (j.verdict === 'no') {
+    const why = worstReason(t, j.checks);
+    return why ? t('chezMoi.line', { verdict, effort: why }) : verdict;
+  }
   const effort = effortText(t, lang, j, needs, city, cfg);
   // ⚠️ dit toujours pourquoi : un verdict réservé sans sa raison ne sert à rien (spec § 1).
   const why = j.verdict === 'limited' ? worstReason(t, j.checks) : undefined;

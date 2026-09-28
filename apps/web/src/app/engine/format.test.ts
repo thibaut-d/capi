@@ -17,6 +17,12 @@ describe('mise en mots du moteur', () => {
       checks: [{ criterion: 'season', status: 'warn', reason: 'season.short' }, { criterion: 'heat', status: 'ok', reason: 'heat.ok' }] };
     expect(verdictLine(t, 'fr', j, needs, tropical, cfg)).toMatch(/^⚠️ Possible avec réserves ~ — saison juste : récolte courte ; sème /);
   });
+  it('❌ dit pourquoi et ne donne pas de dates', () => {
+    // Revue finale I3 : « ❌ Pas ici — sème début mars » se lisait comme une consigne de semis.
+    const j: OutdoorJudgement = { verdict: 'no', estimated: false, means: [], unlocks: [],
+      checks: [{ criterion: 'season', status: 'ok', reason: 'season.ripens' }, { criterion: 'heat', status: 'no', reason: 'heat.coldNights' }] };
+    expect(verdictLine(t, 'fr', j, needs, tropical, cfg)).toBe('❌ Pas ici — nuits froides');
+  });
   it('avec moyens : lesquels', () => {
     const j: OutdoorJudgement = { verdict: 'good', estimated: false, means: ['shelter'], unlocks: [], checks: [] };
     expect(verdictLine(t, 'fr', j, needs, tropical, cfg)).toBe('✅ Adaptée — avec une serre ou un abri');

@@ -28,6 +28,20 @@ describe('climat', () => {
     expect(f.last).toBeLessThan(120);
     expect(f.first).toBeGreaterThan(290);
   });
+  it('estimateFrost : la première gelée tombe après le 31 décembre (hiver doux, le plus froid en janvier)', () => {
+    // Revue finale I1 : Pretoria, Alger, Penzance… étaient marquées « sans gel ».
+    const f = estimateFrost([4.8, 5.5, 7, 9, 11, 13, 14, 14, 12, 9, 7, 5.5], 5);
+    expect(f.first).not.toBeNull();
+    expect(f.first!).toBeLessThan(20);
+    expect(f.last!).toBeGreaterThan(f.first!);
+    expect(f.last!).toBeLessThan(60);
+  });
+  it('estimateFrost : gel toute l’année (La Paz) dit allYear ; seul le jour le plus froid touche le seuil (Antalya) : une date', () => {
+    expect(estimateFrost([4, 4, 3, 1, -2, -4, -4, -3, -1, 1, 2, 3], 5)).toEqual({ last: null, first: null, allYear: true });
+    const antalya = estimateFrost([5, 5.5, 7, 10, 14, 18, 21, 21, 17, 13, 9, 6.5], 5);
+    expect(antalya.last).toBe(antalya.first);
+    expect(antalya.allYear).toBeUndefined();
+  });
   it('toNorthFrame : décale le sud de six mois', () => {
     const hobart: ClimateCity = { name: 'Hobart', country: 'AU', lat: -42.9, lon: 147.3, alt: 50, south: true,
       tn: [12, 12, 11, 9, 7, 5, 4, 5, 6, 8, 9, 11], tm: flat(12), lastFrost: 206, firstFrost: 169, frostBasis: 'measured' };
