@@ -1,0 +1,59 @@
+import { describe, expect, it } from 'vitest';
+import { checkHeat, checkSeason, seasonWindow } from '../src/recommend/outdoor';
+import { brest, cfg, lyon, rocoto, standard, tropical, city } from './fixtures';
+
+describe('seasonWindow', () => {
+  it('Lyon : repiquage quand les nuits passent 10 °C, après la gelée + 14 j', () => {
+    const w = seasonWindow(lyon, {}, cfg)!;
+    expect(w.start).toBeGreaterThan(120);
+    expect(w.start).toBeLessThan(155);
+    expect(w.end).toBe(321);
+  });
+  it('tropiques : toute l’année', () => {
+    expect(seasonWindow(tropical, {}, cfg)).toEqual({ start: 1, end: 365, basis: 'none' });
+  });
+  it('abri : trois semaines de chaque côté', () => {
+    const a = seasonWindow(lyon, {}, cfg)!, b = seasonWindow(lyon, { shelter: true }, cfg)!;
+    expect(b.start).toBeLessThan(a.start); // nuits +2 °C : le seuil de 10 °C arrive plus tôt
+    expect(b.end - a.end).toBe(21);
+  });
+  it('nuits jamais à 10 °C : pas de saison', () => {
+    expect(seasonWindow(city(Array(12).fill(9), Array(12).fill(5), 60, 330), {}, cfg)).toBeNull();
+  });
+});
+
+describe('checkSeason', () => {
+  it('poivron standard : mûrit à Lyon', () => {
+    expect(checkSeason(standard, lyon, {}, cfg)).toMatchObject({ criterion: 'season', status: 'ok', basis: 'sourced' });
+  });
+  it('poivron standard : pas à Brest sans aide', () => {
+    expect(['warn', 'no']).toContain(checkSeason(standard, brest, {}, cfg).status);
+  });
+  it('rocoto à Brest : non la 1re année, possible avec hivernage', () => {
+    expect(checkSeason(rocoto, brest, {}, cfg).status).toBe('no');
+    expect(['ok', 'warn']).toContain(checkSeason(rocoto, brest, { overwinter: true }, cfg).status);
+    expect(checkSeason(rocoto, brest, { overwinter: true }, cfg).reason).toBe('season.secondYear');
+  });
+  it('estimé : basis estimated', () => {
+    expect(checkSeason(rocoto, lyon, {}, cfg).basis).toBe('estimated');
+  });
+  it('sans besoin saison : unknown', () => {
+    expect(checkSeason({}, lyon, {}, cfg)).toMatchObject({ status: 'unknown', reason: 'season.unknown' });
+  });
+});
+
+describe('checkHeat', () => {
+  const chinense = { heat: { value: 'high' as const, basis: 'estimated' as const, reason: 'x' } };
+  it('chinense à Brest (nuits 13 °C) : warn', () => {
+    expect(checkHeat(chinense, brest, {}, cfg)).toMatchObject({ status: 'warn', reason: 'heat.coolNights' });
+  });
+  it('chinense à Lyon (nuits 16 °C) : ok', () => {
+    expect(checkHeat(chinense, lyon, {}, cfg).status).toBe('ok');
+  });
+  it('abri : +2 °C la nuit, Brest passe', () => {
+    expect(checkHeat(chinense, brest, { shelter: true }, cfg).status).toBe('ok');
+  });
+  it('sans besoin : unknown', () => {
+    expect(checkHeat({}, lyon, {}, cfg).status).toBe('unknown');
+  });
+});

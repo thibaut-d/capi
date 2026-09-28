@@ -23,6 +23,8 @@ export { MEANS } from './recommend/types';
 export { deriveNeeds } from './recommend/needs';
 export type { NeedsInput } from './recommend/needs';
 export * from './recommend/climate';
+export { seasonWindow, seasonNeedGdd, checkSeason, checkHeat } from './recommend/outdoor';
+export type { Window } from './recommend/outdoor';
 
 export { setupRecordSchema } from './repo/setupRepo';
 export type { SetupRepo, SetupRecord } from './repo/setupRepo';

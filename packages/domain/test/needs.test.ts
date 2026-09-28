@@ -1,23 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { deriveNeeds } from '../src/recommend/needs';
-import type { EngineConfig } from '../src/recommend/types';
-
-const r = { reason: 'raison de test assez longue' };
-export const cfg: EngineConfig = {
-  season: { gddBaseC: 10, gddPerDay: 15, comfortMargin: 1.25, transplantAfterFrostDays: 14, nightMinC: 10, seedlingAgeDays: 56, ...r },
-  frost: { tnThresholdC: 4, ...r },
-  heat: { warnBelowC: 15, noBelowC: 10, ...r },
-  earlyStart: { gddSaved: 150, extraSeedlingDays: 28, ...r },
-  shelter: { extendDays: 21, tempGainC: 2, ...r },
-  lateSeason: { gddBaseC: 7, ...r },
-  overwinter: { needGdd: [700, 900], ...r },
-  potFromSmallContainerScore: { byScore: { '5': 2, '4': 5, '3': 10, '2': 20, '1': 30 }, ...r },
-  lightLevels: { byLedPpfd: [{ minPpfd: 0, level: 'low' }, { minPpfd: 250, level: 'medium' }, { minPpfd: 400, level: 'high' }, { minPpfd: 700, level: 'veryHigh' }], windowSouth: 'medium', windowOther: 'low', ...r },
-  estimates: [
-    { species: 'annuum', season: [65, 85], heat: 'medium', lateSeason: false, overwinter: false, heightCm: [40, 80], light: 'medium', reason: 'estimation annuum de test' },
-    { species: 'pubescens', season: [120, 160], heat: 'low', lateSeason: true, overwinter: true, heightCm: [100, 200], light: 'medium', reason: 'estimation pubescens de test' },
-  ],
-};
+import { cfg } from './fixtures';
 
 describe('deriveNeeds', () => {
   it('prend le trait sourcé de la fiche', () => {
