@@ -27,6 +27,8 @@ export { seasonWindow, seasonNeedGdd, checkSeason, checkHeat, judgeOutdoor } fro
 export type { Window, OutdoorJudgement } from './recommend/outdoor';
 export { verdictOf, VERDICT_RANK } from './recommend/verdict';
 export { setupLightLevel, checkRootVolume, checkLight, judgeSetup } from './recommend/indoor';
+export { calendarFor, toFortnight } from './recommend/calendar';
+export type { Calendar, Fortnight } from './recommend/calendar';
 
 export { setupRecordSchema } from './repo/setupRepo';
 export type { SetupRepo, SetupRecord } from './repo/setupRepo';
