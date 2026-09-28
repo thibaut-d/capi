@@ -29,6 +29,10 @@ export { verdictOf, VERDICT_RANK } from './recommend/verdict';
 export { setupLightLevel, checkRootVolume, checkLight, judgeSetup } from './recommend/indoor';
 export { calendarFor, toFortnight } from './recommend/calendar';
 export type { Calendar, Fortnight } from './recommend/calendar';
+export { profileSchema, HEAT_BANDS } from './profile/schema';
+export type { Profile, HeatBand, ProfileRepo } from './profile/schema';
+export { heatBandOf, rankForProfile } from './recommend/rank';
+export type { RankInput, Ranked } from './recommend/rank';
 
 export { setupRecordSchema } from './repo/setupRepo';
 export type { SetupRepo, SetupRecord } from './repo/setupRepo';

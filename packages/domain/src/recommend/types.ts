@@ -36,7 +36,7 @@ export type Needs = {
 
 export const MEANS = ['earlyStart', 'shelter', 'overwinter'] as const;
 export type Mean = (typeof MEANS)[number];
-export type Means = Partial<Record<Mean, boolean>>;
+export type Means = Partial<Record<Mean, boolean | undefined>>;
 
 type Reasoned<T> = T & { reason: string; sources?: string[] | undefined };
 
