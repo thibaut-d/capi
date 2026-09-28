@@ -36,6 +36,39 @@ export const heatScaleStepSchema = z.object({ minShu: z.number().nonnegative(), 
 
 export const scaleReferenceSchema = z.object({ maxCm: z.number().positive(), ref: localizedText });
 
+const reasoned = <T extends z.ZodRawShape>(shape: T) =>
+  z.object({ ...shape, reason: z.string().min(10), sources: z.array(z.string()).optional() });
+const light4 = z.enum(['low', 'medium', 'high', 'veryHigh']);
+const level3 = z.enum(['low', 'medium', 'high']);
+const pair = z.tuple([z.number(), z.number()]);
+
+/**
+ * Les seuils et estimations du moteur (spec moteur §§ 3, 5) : jamais dans le code. Chaque entrée dit
+ * pourquoi (`reason`) et, si elle est sourcée, d'où (`sources`, clés de short-season-notes et consorts).
+ */
+export const engineSchema = z.object({
+  season: reasoned({
+    gddBaseC: z.number(), gddPerDay: z.number().positive(), comfortMargin: z.number().min(1),
+    transplantAfterFrostDays: z.number().int().nonnegative(), nightMinC: z.number(), seedlingAgeDays: z.number().int().positive(),
+  }),
+  frost: reasoned({ tnThresholdC: z.number() }),
+  heat: reasoned({ warnBelowC: z.number(), noBelowC: z.number() }),
+  earlyStart: reasoned({ gddSaved: z.number().nonnegative(), extraSeedlingDays: z.number().int().nonnegative() }),
+  shelter: reasoned({ extendDays: z.number().int().nonnegative(), tempGainC: z.number().nonnegative() }),
+  lateSeason: reasoned({ gddBaseC: z.number() }),
+  overwinter: reasoned({ needGdd: pair }),
+  potFromSmallContainerScore: reasoned({ byScore: z.record(z.string(), z.number().positive()) }),
+  lightLevels: reasoned({
+    byLedPpfd: z.array(z.object({ minPpfd: z.number().nonnegative(), level: light4 })).min(1),
+    windowSouth: z.enum(['low', 'medium']), windowOther: z.literal('low'),
+  }),
+  estimates: z.array(z.object({
+    species: z.string(), season: pair.optional(), heat: level3.optional(), lateSeason: z.boolean().optional(),
+    overwinter: z.boolean().optional(), heightCm: pair.optional(), light: light4.optional(),
+    reason: z.string().min(10), sources: z.array(z.string()).optional(),
+  })).min(1),
+});
+
 export const cropSchema = z.object({
   id: z.literal('chili'),
   name: localizedText,
@@ -69,5 +102,6 @@ export const cropSchema = z.object({
     shapeTag: z.array(shapeTag),
     species: z.array(species),
   }).optional(),
+  engine: engineSchema.optional(),
 });
 export type Crop = z.infer<typeof cropSchema>;

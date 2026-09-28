@@ -94,5 +94,32 @@
       "annuum", "chinense", "baccatum", "frutescens", "pubescens", "flexuosum", "eximium",
       "cardenasii", "chacoense", "praetermissum", "other"
     ]
+  },
+
+  "engine": {
+    "season": {
+      "gddBaseC": 10, "gddPerDay": 15, "comfortMargin": 1.25, "transplantAfterFrostDays": 14, "nightMinC": 10, "seedlingAgeDays": 56,
+      "reason": "Degrés-jours base 10 °C, comme les villes de référence. gddPerDay estimé : un poivron standard mûrit après 930-1 110 °C·jour base 11 °C après plantation (OSU EM 9305, converti des °F-jours), soit environ 1 040-1 230 en base 10, pour ~75 jours de catalogue. Nuit minimale 10 °C : sous ce seuil le pollen des boutons se forme mal (Mercado 1997, Pressman 1998). Marge de 14 jours après la dernière gelée moyenne et plant de 8 semaines : estimés, pratique courante des fiches d'extension.",
+      "sources": ["short-season-notes § 1 (OSU 2021, Mercado 1997, Pressman 1998)"]
+    },
+    "frost": { "tnThresholdC": 4, "reason": "Estimé et recalé par la tâche 5 : pour une ville sans dates de gel mesurées, la gelée moyenne est le jour où la Tn moyenne interpolée passe ce seuil (calé sur les villes à normales quotidiennes)." },
+    "heat": { "warnBelowC": 15, "noBelowC": 10, "reason": "Nuits du mois le plus chaud. À 15 °C la nuit, on noue mais des fruits petits et sans graines (Rylski & Spigelman 1982) ; sous 10 °C, pollen malformé (Mercado 1997).", "sources": ["short-season-notes § 1"] },
+    "earlyStart": { "gddSaved": 150, "extraSeedlingDays": 28, "reason": "Estimé : un plant de 12 semaines au lieu de 8 sort en boutons et gagne environ deux semaines d'été ; aucune étude chiffrée lue — à remplacer dès qu'une source est trouvée." },
+    "shelter": { "extendDays": 21, "tempGainC": 2, "reason": "Estimé : serre froide ou tunnel, environ trois semaines gagnées à chaque bout de saison (spec saisie et dérivation § 3.5), nuits +2 °C (mur au sud, même source)." },
+    "lateSeason": { "gddBaseC": 7, "reason": "Estimé : C. pubescens perd 20 % de croissance au frais contre 46 % pour les poivrons (de Swart 2007) ; on compte donc la chaleur à partir de 7 °C pour une variété qui mûrit à l'automne.", "sources": ["short-season-notes § 1 (de Swart 2007)"] },
+    "overwinter": { "needGdd": [700, 900], "reason": "2ᵉ année : la plante est faite, il reste la phase nouaison → mûr, 88 jours à 18 °C et 64 jours à 24 °C de moyenne (Wubs 2010), soit 700-900 °C·jour base 10.", "sources": ["short-season-notes § 1 (Wubs 2010)"] },
+    "potFromSmallContainerScore": { "byScore": { "5": 2, "4": 5, "3": 10, "2": 20, "1": 30 }, "reason": "Borne haute de chaque palier de la note « petit pot » (small-container-notes) : 5 ≤ 2 L, 4 ≤ 5 L, 3 ≤ 10 L, 2 ≤ 20 L ; 1 au-delà, pris à 30 L." },
+    "lightLevels": {
+      "byLedPpfd": [ { "minPpfd": 0, "level": "low" }, { "minPpfd": 250, "level": "medium" }, { "minPpfd": 400, "level": "high" }, { "minPpfd": 700, "level": "veryHigh" } ],
+      "windowSouth": "medium", "windowOther": "low",
+      "reason": "Estimé : aucun seuil de lumière sourcé pour la nouaison (window-production-notes : relation linéaire, pas de seuil). Paliers de PPFD de la vision § 10 ; une fenêtre au sud compte comme lumière moyenne, les autres comme faible."
+    },
+    "estimates": [
+      { "species": "annuum", "season": [65, 85], "heat": "medium", "lateSeason": false, "overwinter": false, "heightCm": [40, 80], "light": "medium", "reason": "Ordre de grandeur des catalogues pour C. annuum (jalapeños 75-85 j Texas A&M, QuickFire 65 j AAS) ; hivernage peu utile pour les annuum à gros fruit." },
+      { "species": "chinense", "season": [90, 120], "heat": "high", "lateSeason": false, "overwinter": true, "heightCm": [60, 120], "light": "high", "reason": "C. chinense : cycle long et exigeant en chaleur ; le moins tolérant des cinq espèces au frais et à l'eau (Ou 2011) ; vivace, se garde à l'intérieur." },
+      { "species": "baccatum", "season": [80, 110], "heat": "medium", "lateSeason": false, "overwinter": true, "heightCm": [80, 150], "light": "high", "reason": "C. baccatum : cycle moyen à long, grand port, vivace ; tolère mieux le frais que chinense." },
+      { "species": "frutescens", "season": [90, 120], "heat": "high", "lateSeason": false, "overwinter": true, "heightCm": [60, 120], "light": "high", "reason": "C. frutescens : cycle long, exigeant en chaleur, vivace." },
+      { "species": "pubescens", "season": [120, 230], "heat": "low", "lateSeason": true, "overwinter": true, "heightCm": [100, 200], "light": "medium", "reason": "C. pubescens (rocotos) : très long mais tient le frais et mûrit à l'automne (de Swart 2007) ; vivace, produit mieux la 2ᵉ année. Recalé sur 1 observation de earliness-evidence.json (médiane 230 j, Rocoto Manzano, Chapingo)." }
+    ]
   }
 }

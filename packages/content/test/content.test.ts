@@ -7,6 +7,28 @@ import { glossarySchema } from '../schemas/glossary';
 import { varietySchema } from '../schemas/variety';
 import { pick, buildVarietyIndex } from '../src/index';
 import { loadContent, getVariety, loadDir } from '../src/node';
+import type { EngineConfig } from '@capi/domain';
+
+describe('crop.engine', () => {
+  const chili = loadContent().crops.find((c) => c.id === 'chili')!;
+  it('existe et chaque valeur dit sa raison', () => {
+    const e = chili.engine!;
+    for (const k of ['season', 'frost', 'heat', 'earlyStart', 'shelter', 'lateSeason', 'overwinter', 'potFromSmallContainerScore', 'lightLevels'] as const) {
+      expect(e[k].reason.length, k).toBeGreaterThan(10);
+    }
+    for (const row of e.estimates) expect(row.reason.length, row.species).toBeGreaterThan(10);
+  });
+  it('a la forme attendue par le domaine', () => {
+    const e: EngineConfig = chili.engine!;
+    expect(e.season.gddBaseC).toBe(10);
+  });
+  it('ancres : les valeurs sourcées ne bougent pas par accident', () => {
+    const e = chili.engine!;
+    expect(e.season.nightMinC).toBe(10);        // Mercado 1997, Pressman 1998
+    expect(e.heat.warnBelowC).toBe(15);         // Rylski & Spigelman 1982
+    expect(e.overwinter.needGdd).toEqual([700, 900]); // Wubs 2010 : 88 j à 18 °C, 64 j à 24 °C
+  });
+});
 
 describe('contenu', () => {
   it('refuse un fichier dont le nom diffère de son id', () => {
