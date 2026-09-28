@@ -47,8 +47,11 @@ profil (ville, force, goût,     ├─► packages/domain/src/recommend : jugem
 setups ─ Dexie                  ┘
 ```
 
-- **Au build** (`tools/refs`, commande `pnpm build:refs`, sortie vérifiée par `--check` comme les
-  autres références) : un bloc `needs` par variété publiée.
+- **Au build de l'index léger** (`/varieties.index.json`) : un bloc `needs` par variété publiée, par
+  la fonction pure `deriveNeeds` (`packages/domain/src/recommend/needs.ts`) ; le climat des villes
+  par `tools/refs` (`refs/climate/engine.json`, 669 villes, sortie vérifiée par `--check` comme les
+  autres références ; gel mesuré, estimé depuis les Tn — seuil calé le 2026-09-28 sur 438 villes —
+  ou absent). *(Aligné sur le code le 2026-09-28.)*
 - **Sur l'appareil** (`packages/domain/src/recommend`, fonctions pures, aucune dépendance au DOM ni
   à Dexie) : le jugement contre la ville, les moyens et les setups.
 - Le moteur ne connaît pas le piment : tout ce qui est propre à la culture (seuils, estimations,
@@ -107,6 +110,11 @@ Un seul profil par appareil, dans Dexie (table `profile`, une ligne), inclus dan
 Exemples du propriétaire, tous exprimables : doux → moyen + goût 4-5 ; superhot + goût 3-4 ;
 moyen → fort + goût 4-5 ; décoratif + goût peu importe + moyen → fort.
 
+Goût : **jamais réglé** (`taste` absent) et **« peu importe » choisi** (`taste: null`) se
+distinguent — le premier classe par goût puis productivité, le second par productivité d'abord
+(§ 6.3). À l'écran, un cran de goût choisi vaut « à partir de » : « Très bon » = 4-5.
+*(Aligné sur le code le 2026-09-28.)*
+
 ### 4.2 Sans profil
 
 Le moteur fonctionne : toutes les forces, tout goût, aucun moyen. En tête de la liste B, une ligne
@@ -123,11 +131,15 @@ type Check = {
   criterion: 'season' | 'heat' | 'height' | 'rootVolume' | 'light';
   status: CheckStatus;
   reason: string;                    // clé i18n, microphrase
-  basis: 'sourced' | 'estimated';    // du besoin utilisé ; « ~ » affiché si estimated
-  expert: Record<string, number | string>;   // valeurs comparées
+  basis?: 'sourced' | 'estimated';   // du besoin utilisé ; « ~ » affiché si estimated
+  strong?: boolean;                  // `ok` avec une marge confortable
+  expert?: Record<string, number | string>;  // valeurs comparées
 };
-type Verdict = 'great' | 'good' | 'limited' | 'no';   // ✅✅ · ✅ · ⚠️ · ❌
+type Verdict = 'great' | 'good' | 'limited' | 'no' | 'unknown';   // ✅✅ · ✅ · ⚠️ · ❌ · ❔
 ```
+
+- `great` (✅✅) exige **tous** les critères `ok` et `strong` : un critère `unknown` ne plafonne pas
+  à ⚠️, mais il empêche d'affirmer la marge (✅ au mieux). *(Aligné sur le code le 2026-09-28.)*
 
 - Une fonction pure par critère. Chacune a au moins un test qui la fait refuser et un test
   `unknown`.
@@ -217,7 +229,9 @@ plus faciles. L'effort accepté est dans le profil ; dans cette limite, le goût
 - **En-tête** : « D'après Lyon » + les réglages du profil en pastilles modifiables (🌶 doux → moyen ·
   ❤️ 4-5 · 🔦 semis tôt) ; toucher une pastille change la liste aussitôt.
 - **« Possible chez toi »** : les cartes de variété existantes (`packages/domain/src/card`) + une
-  ligne verdict et effort (« ✅ sème en mars, dehors en mai »).
+  ligne verdict et effort (« ✅ sème en mars, dehors en mai »). Une ligne ⚠️ dit d'abord la raison
+  du critère qui la retient (« ⚠️ possible avec réserves ~ — saison juste : récolte courte ; sème
+  début mars, dehors début mai »). *(Ajouté à l'exécution le 2026-09-28, à confirmer sur capture.)*
 - **« Avec un moyen de plus »** : « Avec une serre : +14 variétés ›», une ligne par moyen non coché
   qui ouvre quelque chose.
 - **Replié en bas** : « pas encore connu (N) », « hors de ta force ou de ton goût (N) ».

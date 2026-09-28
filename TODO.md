@@ -44,7 +44,16 @@ et les setups.
    générique. Elle étend le contrat de la spec socle § 11.
 4. [x] *(2026-09-27)* Plan d'exécution en quinze tâches :
    [2026-09-27-recommendation-engine.md](docs/superpowers/plans/2026-09-27-recommendation-engine.md).
-5. [ ] **Exécution du plan — pour Sonnet** (voir « Exécution » plus bas).
+5. [x] *(2026-09-28 : quinze tâches, gate vert à chaque commit ; calage sur les villes passé sans
+   retouche ; seuil de gel estimé calé à 5 °C sur 438 villes)* Exécution du plan.
+6. [ ] **Relecture des captures par le propriétaire** : `apps/web/e2e/chez-moi.spec.ts-snapshots/`
+   (écran ville, Lyon réglé) et `apps/web/e2e/variety.spec.ts-snapshots/variety-chez-toi-lyon-*.png`.
+   Écrans « écrits, non vérifiés » jusque-là. Point à trancher sur capture : à effort égal, le goût
+   passe avant le verdict (spec § 6.3) — un ⚠️ très bon est classé devant un ✅ moyen.
+7. [ ] **Sourcer les trois seuils estimés du moteur — pour un modèle moins cher** : semis tôt
+   (`earlyStart.gddSaved`), abri (`shelter.extendDays`, `tempGainC`), niveaux de lumière
+   (`lightLevels`) — chercher une étude ou une fiche d'extension, remplacer la valeur et sa raison
+   dans `crops/chili.json`, relancer `tools/refs/test/engine-calibration.test.ts`.
 
 ### P2 — L'usine à fiches (chantier 1, étapes 10-11)
 
@@ -175,7 +184,7 @@ peut préparer du code applicatif qui en dépend, jamais le pousser sur le serve
 Les méthodes sont écrites. Les chantiers ci-dessous restent ouverts, mais ils ne passent pas avant
 P1-P4 sur le modèle avancé.
 
-**À lancer en premier, dans une session Sonnet** : « Exécute le plan
+**Fait le 2026-09-28** (P1 étape 5 ; reste la relecture des captures, étape 6) : « Exécute le plan
 docs/superpowers/plans/2026-09-27-recommendation-engine.md avec superpowers:executing-plans ». Le plan
 donne le code de la logique, les tests, le gate et le message de commit de chaque tâche. Règles pour
 cette exécution :

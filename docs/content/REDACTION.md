@@ -379,6 +379,28 @@ sinon aucune. `plant.decorative` : 5 = prix d'ornement, 4 = trait ornemental dé
 **Fiche courte** : `closing` dit pourquoi (« un seul semencier, aucune source indépendante ») et
 invite à écrire.
 
+### 3.11 Ce que le moteur lit d'une fiche
+
+Le moteur de recommandation (« est-ce que ça pousse chez moi ? ») calcule les **besoins** de la
+variété au build, par `deriveNeeds` ([spec moteur](../superpowers/specs/2026-09-27-recommendation-engine-design.md) § 3).
+Il lit ces champs, et seulement eux :
+
+| Champ | Besoin |
+| --- | --- |
+| `traits.maturationDays` (et son `from` : `sowing` est ramené au repiquage en retirant 8 semaines de plant) | saison |
+| `traits.coldTolerance` (inversé) | exigence en chaleur |
+| `traits.lateSeason` | mûrit au frais |
+| `traits.perennial` | se garde l'hiver |
+| `plant.heightCm` et `traits.pruningTolerance` | hauteur |
+| `traits.potMinL`, `traits.potRecommendedL`, sinon la note « petit pot » | pot minimal |
+| `traits.lightNeed` | lumière |
+| `evidence.windowProduction` (événement `M`) | testée derrière une fenêtre |
+
+Un champ absent n'est pas une faute : le moteur prend l'estimation de l'espèce (`crops/chili.json`,
+bloc `engine.estimates`) et l'affiche « ~ estimé ». Un trait **estimé dans la fiche** porte
+`estimated: true`, `basis` et `why` — sinon le moteur le montrera comme un fait sourcé au lecteur
+(mode expert : « donnée de la fiche »).
+
 ---
 
 ## 4. Une page de guide, pas à pas
