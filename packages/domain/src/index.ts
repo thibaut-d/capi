@@ -20,6 +20,8 @@ export type {
   VarietyHeightTraits, Derived,
 } from './recommend/types';
 export { MEANS } from './recommend/types';
+export { deriveNeeds } from './recommend/needs';
+export type { NeedsInput } from './recommend/needs';
 
 export { setupRecordSchema } from './repo/setupRepo';
 export type { SetupRepo, SetupRecord } from './repo/setupRepo';
