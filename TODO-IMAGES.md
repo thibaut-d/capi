@@ -124,43 +124,43 @@ chiffre, aucune lettre dans l'image**, pas de mascotte, pas de décor de fond ; 
 #### Page « Choisir son premier piment »
 
 ### guide/un-premier-piment-facile/un-piment-qui-pardonne.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Un petit plant de piment touffu, en pot, bien vert et couvert de petits piments rouges, posé sur un rebord de fenêtre ; à côté, un petit arrosoir d'enfant couché sur le côté, comme oublié. La plante a l'air en pleine forme malgré l'oubli.
 
 ### guide/un-premier-piment-facile/precoce.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Deux plants de piment côte à côte dans un jardin de fin d'été, sous un ciel pâle avec quelques feuilles d'arbre qui tombent : celui de gauche porte déjà des piments rouges mûrs ; celui de droite, de même taille, ne porte encore que des piments verts. Aucune horloge, aucun calendrier.
 
 ### guide/un-premier-piment-facile/compact.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Un rebord de fenêtre intérieur : un pot rond d'environ 17 cm de diamètre, soit un pot de 3 litres ; dedans, un plant de piment compact et arrondi, aussi large que haut, sans tuteur, à peu près trois fois la hauteur du pot, couvert de petits piments coniques dressés ou pendants, verts et rouges.
 
 ### guide/un-premier-piment-facile/productif.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Deux mains d'enfant tiennent un petit panier en osier rempli à ras bord de petits piments rouges et verts d'environ 5 cm, fraîchement cueillis ; derrière le panier, le petit plant en pot d'où ils viennent, encore chargé de fruits.
 
 ### guide/un-premier-piment-facile/des-feuilles-saines.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Gros plan sur une branche de piment après la pluie : feuilles vert franc, lisses et brillantes, sans tache ni trou, quelques gouttes d'eau posées dessus ; un piment vert pend sous les feuilles. Lumière douce qui revient.
 
 ### guide/un-premier-piment-facile/selon-ta-situation.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Quatre petits plants en pot alignés sur une étagère, chacun dans un décor minimal qui dit sa situation : (1) un tout petit plant d'environ 15 cm, couvert de petits piments coniques rouges dressés vers le haut (type QuickFire) ; (2) un plant nain en pot, environ deux fois plus haut, portant des jalapeños verts et rouges épais et lisses (type Pot-a-Peño) ; (3) un plant buissonnant sur un rebord de fenêtre, lumière du jour qui entre, sans lampe, petits piments coniques dressés (type Siberian Indoor) ; (4) un plant plus haut portant de gros piments allongés, lisses et cireux, jaune pâle à orange (type Hungarian Hot Wax). Aucune étiquette, aucun texte.
 
 ### guide/un-premier-piment-facile/le-catalogue.webp
-- Statut : todo
+- Statut : done
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration simple et colorée (style commun ci-dessus)
 - Prompt : [style commun] Une main d'enfant tient un téléphone vu de face ; l'écran montre trois cartes empilées, chacune avec la silhouette colorée d'un piment différent (rouge, jaune, violet foncé) et, à côté, une rangée de pastilles rondes dont certaines sont pleines et d'autres vides, comme une note en points. Aucun texte, aucun chiffre à l'écran.
