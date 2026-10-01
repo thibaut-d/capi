@@ -13,7 +13,7 @@
 
 ## Axe « réputation gustative » (2026-09-19)
 
-Score dérivé **2 C « Correct », avis partagés** — c'est la fiche brouillon la mieux notée en goût (5/5) et le résultat le plus bas des classiques : les seules sources indépendantes sont deux forums allemands, l'un enthousiaste, l'autre négatif, et les deux disent que la sélection (Pepperlover) n'est pas stable — les formes divergent en goût et en piquant.
+Score dérivé dans `docs/content/taste-scores.json` ; avis partagés : les forums allemands décrivent des formes divergentes en goût et en piquant, tandis qu'un cultivateur Reddit apprécie la saveur après deux années de culture. La sélection (Pepperlover) est signalée comme instable par les forums.
 
 - [Aji Mango](https://chiliforum.hot-pain.de/threads/aji-mango.28997/) — Hot-Pain.de, allemand, fil de forum
   · Droits : **inspiration seule**
@@ -21,4 +21,5 @@ Score dérivé **2 C « Correct », avis partagés** — c'est la fiche brouillo
 - [Aji Mango](https://chili-pepper.de/threads/aji-mango.2615/) — Chili-Pepper.de, allemand, fil de forum
   · Droits : **inspiration seule**
   · Ce qu'on y prend : Bernd : « Sehr süßes und fruchtiges Aroma ».
+- [Recommendations for similar to Sugar Rush Peach](https://www.reddit.com/r/HotPeppers/comments/1q0oie5/recommendations_for_similar_to_sugar_rush_peach/) — Reddit r/HotPeppers, fil ouvert et lu le 2026-10-01 ; droits : **inspiration seule**. Chonays a cultivé Ají Mango pendant deux ans, préfère légèrement sa saveur douce et fruitée à Sugar Rush Peach, mais le trouve trop piquant pour en grignoter autant (`obs-taste-aji-mango-reddit-chonays`).
 - thehotpepper.com (fils « Aji Mango » et « Which is the original? ») : **403**, l'extrait de recherche parle d'un parfum de mangue et d'un goût de mandarine sans note savonneuse — non citable.
