@@ -9,6 +9,10 @@
 
 ## Axe « réputation gustative » (2026-09-19)
 
+- [First year growing fish peppers](https://www.reddit.com/r/HotPeppers/comments/1f8eukm/first_year_growing_fish_peppers_its_so_beautiful/) — Reddit r/HotPeppers, fil ouvert et lu le 2026-10-01 ; droits : **inspiration seule**. RMD129 goûte un premier fruit et perçoit une note fruitée ; HittyPittyReturns, après plusieurs années de culture, juge les fruits trop riches en graines et peu savoureux. Observations séparées `obs-taste-fish-pepper-reddit-rmd129` et `obs-taste-fish-pepper-reddit-hitty-pitty-returns`.
+- [Pepper ID help](https://www.reddit.com/r/HotPeppers/comments/1ui6z6b/pepper_id_help/) — Reddit r/HotPeppers, fil ouvert et lu le 2026-10-01 ; droits : **inspiration seule**. huge43 a cultivé Fish Pepper quelques années auparavant et décrit une saveur trop discrète à son goût (`obs-taste-fish-pepper-reddit-huge43`).
+- [Culinary viability of fish peppers](https://www.reddit.com/r/HotPeppers/comments/1ovkj8t/culinary_viability_of_fish_peppers/) — Reddit r/HotPeppers, fil ouvert et lu le 2026-10-01 ; droits : **inspiration seule**. FredTrail en cultive depuis des années, les préfère au Cayenne et au Serrano, et décrit un goût plus fruité (`obs-taste-fish-pepper-reddit-fredtrail`).
+
 Patrimonial : heirloom afro-américain de la baie de Chesapeake (avant 1870), fiche Arche du goût Slow
 Food ; « hot and bold flavor », piment des maisons à huîtres et à crabes.
 
