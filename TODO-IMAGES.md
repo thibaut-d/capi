@@ -357,3 +357,15 @@ _Le socle n'a pas encore été implémenté ; les entrées apparaîtront avec la
 - Taille : 960 × 1200, vertical 4:5
 - Style : photo réaliste premium générée, fond crème
 - Prompt : Plant de Pot-a-Peño F1 nain, en dôme compact dans un pot de terre cuite, portant des jalapeños épais et lisses, pendants, verts et rouges. Vue entière, lumière douce, sans texte ni logo. Illustration générée de la variété, pas une photographie documentaire.
+
+### siberian-indoor-pepper/hero.webp
+- Statut : done
+- Taille : 960 × 1200, vertical 4:5
+- Style : photo réaliste premium générée, lumière de fenêtre
+- Prompt : Plant buissonnant de Siberian Indoor Pepper en pot sur un rebord de fenêtre, portant de nombreux petits piments coniques dressés, rouges et verts. Vue entière, lumière du jour, sans texte ni logo. Illustration générée de la variété, pas une photographie documentaire.
+
+### hungarian-hot-wax/hero.webp
+- Statut : done
+- Taille : 960 × 1200, vertical 4:5
+- Style : photo réaliste premium générée, fond crème
+- Prompt : Plant dressé de Hungarian Hot Wax en pot de terre cuite, portant de longs piments lisses et effilés pendants, surtout jaune cire, avec quelques fruits orange et un rouge. Vue entière, lumière douce, sans texte ni logo. Illustration générée de la variété, pas une photographie documentaire.
