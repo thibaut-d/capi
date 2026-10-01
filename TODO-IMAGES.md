@@ -405,3 +405,27 @@ _Le socle n'a pas encore été implémenté ; les entrées apparaîtront avec la
 - Taille : 960 × 1200, vertical 4:5
 - Style : photo réaliste premium générée, fond crème
 - Prompt : Plant buissonnant de Rocoto Turbo Pube en pot de terre cuite, portant de gros fruits charnus ronds à cordiformes, surtout orange avec quelques verts foncés. Plant et pot entièrement visibles, lumière douce, sans texte ni logo. Illustration générée de la variété, pas une photographie documentaire.
+
+### aji-charapita/fruit.webp
+- Statut : done
+- Taille : 960 × 1200, vertical 4:5
+- Style : gros plan photo réaliste premium générée
+- Prompt : Gros plan d'une grappe d'Aji Charapita Yellow sur le plant, minuscules fruits sphériques jaune doré et quelques verts, avec des feuilles montrant leur échelle. Lumière douce, sans texte ni logo. Illustration générée de la variété, pas une photographie documentaire.
+
+### black-pearl/fruit.webp
+- Statut : done
+- Taille : 960 × 1200, vertical 4:5
+- Style : gros plan photo réaliste premium générée
+- Prompt : Gros plan d'une grappe de Black Pearl sur le plant, petites perles rondes violet-noir et rouge cerise parmi les feuilles sombres. Lumière douce, sans texte ni logo. Illustration générée de la variété, pas une photographie documentaire.
+
+### quickfire/fruit.webp
+- Statut : done
+- Taille : 960 × 1200, vertical 4:5
+- Style : gros plan photo réaliste premium générée
+- Prompt : Gros plan de petits piments coniques Quickfire dressés sur le plant, surtout rouges avec quelques verts, feuilles vertes en bord de cadre. Lumière douce, sans texte ni logo. Illustration générée de la variété, pas une photographie documentaire.
+
+### jalapeno-pot-a-peno/fruit.webp
+- Statut : done
+- Taille : 960 × 1200, vertical 4:5
+- Style : gros plan photo réaliste premium générée
+- Prompt : Gros plan de jalapeños Pot-a-Peño charnus, verts et rouges, pendant sur le plant avec leurs feuilles. Lumière douce, sans texte ni logo. Illustration générée de la variété, pas une photographie documentaire.
