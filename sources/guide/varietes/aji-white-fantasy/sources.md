@@ -33,6 +33,10 @@ Espèce annoncée : *C. baccatum* (4) — à confirmer. SHU annoncés : 5,000 to
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 4.90 EUR · espèce annoncée *C. baccatum* · « 5,000 to 10,000 Scoville » (lu par script le 2026-09-20).
 
+## Axe « réputation gustative » (2026-10-01)
+
+- [Aji White Fantasy](https://www.reddit.com/r/HotPeppers/comments/x3zcbt/aji_white_fantasy/) — Reddit r/HotPeppers, fil ouvert et lu le 2026-10-01 ; droits : **inspiration seule**. Dans l'axe « réputation gustative », Obi_Vayne_Kenobi décrit ses fruits blancs crus comme doux, rappelant le melon et le raisin frais ; ObeyTheChief, qui en a cultivé deux plants, les juge fades. Le premier distingue explicitement la forme blanche de la jaune ; le second préfère presque les fruits avant jaunissement. Avis contradictoires conservés séparément.
+
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

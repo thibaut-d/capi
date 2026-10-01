@@ -1,7 +1,7 @@
 {
   "axis": "TASTE_REPUTATION",
   "generatedFrom": "docs/content/taste-reputation-evidence.json",
-  "generatedOn": "2026-09-27",
+  "generatedOn": "2026-10-01",
   "generator": "scripts/build-taste-scores.mjs",
   "rule": "scores.taste = ce fichier ; ne jamais éditer à la main",
   "scores": [
@@ -694,6 +694,39 @@
         "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "aji-white-fantasy",
+      "grade": "C",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "G"
+      ],
+      "why": "2 — Correct · cultivateur (Reddit r/HotPeppers)",
+      "caveat": "une seule source indépendante (Reddit r/HotPeppers) ; pas de panel ni d'appellation ; avis négatif : Reddit r/HotPeppers",
+      "descriptors": [
+        "sweet",
+        "melon"
+      ],
+      "freeDescriptors": [
+        "grape"
+      ],
+      "reputedForm": null,
+      "variants": [],
+      "precisePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 1,
+      "observations": [
+        "obs-taste-aji-white-fantasy-reddit-obi-vayne-kenobi",
+        "obs-taste-aji-white-fantasy-reddit-obeythechief"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {

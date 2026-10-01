@@ -162,7 +162,7 @@ du plafond.
 
 <!-- taste-scores:start -->
 
-_Généré par `scripts/build-taste-scores.mjs` le 2026-09-27 — ne pas éditer._
+_Généré par `scripts/build-taste-scores.mjs` le 2026-10-01 — ne pas éditer._
 
 | Fiche | Grade | Score | Label | Éditeurs indép. (précis / vagues) | Forme | Descripteurs | Réserve | Il manque |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -188,6 +188,7 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-09-27 — ne pas éditer
 | aji-panca | B | 4 | Très bon | 2 (1 / 1) | — | fruity | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | aji-pineapple | B | 3 | Bon | 2 (1 / 1) | — | fruity, floral | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | aji-rico-f1 | C | 3 | Bon | 1 (0 / 1) | — | — | une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
+| aji-white-fantasy | C | 2 | Correct | 1 (1 / 0) (−1) | — | sweet, melon | une seule source indépendante (Reddit r/HotPeppers) ; pas de panel ni d'appellation ; avis négatif : Reddit r/HotPeppers | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | aleppo-halaby | B | 4 | Très bon | 2 (2 / 0) | dried | fruity, cumin, tomato | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé séché, pas cru | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | anaheim | C | 3 | Bon | 1 (1 / 0) | cooked | sweet, smoky | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru | signal O ou S ; 3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | apache-f1 | D | 2 | Correct | 0 (0 / 0) | — | — | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques |

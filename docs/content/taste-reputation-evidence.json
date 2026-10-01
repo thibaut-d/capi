@@ -4,7 +4,7 @@
     "fr": "Intérêt gustatif : ce que des sources indépendantes disent du goût d'une variété"
   },
   "version": 1,
-  "updated": "2026-09-28",
+  "updated": "2026-10-01",
   "status": "exploratory",
   "notes": "docs/content/taste-reputation-notes.md",
   "sourceSheets": "sources/guide/varietes/<slug>/sources.md",
@@ -1358,6 +1358,14 @@
     {
       "id": "reddit-hotpeppers-bishops-crown-id-2024",
       "url": "https://www.reddit.com/r/HotPeppers/comments/1azl3p4/what_are_these/",
+      "type": "forum",
+      "publisher": "Reddit r/HotPeppers",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "reddit-hotpeppers-aji-white-fantasy-2022",
+      "url": "https://www.reddit.com/r/HotPeppers/comments/x3zcbt/aji_white_fantasy/",
       "type": "forum",
       "publisher": "Reddit r/HotPeppers",
       "rights": "inspiration seule",
@@ -4761,6 +4769,35 @@
       "limits": "Avis bref sans descripteur aromatique ni mode de dégustation ; fil d’identification.",
       "verified": true,
       "reviewedOn": "2026-09-28"
+    },
+    {
+      "id": "obs-taste-aji-white-fantasy-reddit-obi-vayne-kenobi",
+      "cultivarId": "aji-white-fantasy",
+      "sourceId": "reddit-hotpeppers-aji-white-fantasy-2022",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "fresh",
+      "descriptors": ["sweet", "melon"],
+      "freeDescriptors": ["grape"],
+      "quote": "they have sort of a fresh taste, a little sweet, and they remind of honeydew melon and grapes.",
+      "limits": "L'auteur cultive la forme blanche et n'a pas goûté la forme jaune ; il dit que sa saveur discrète se perd dans les plats cuits.",
+      "verified": true,
+      "reviewedOn": "2026-10-01"
+    },
+    {
+      "id": "obs-taste-aji-white-fantasy-reddit-obeythechief",
+      "cultivarId": "aji-white-fantasy",
+      "sourceId": "reddit-hotpeppers-aji-white-fantasy-2022",
+      "signal": "G",
+      "polarity": "-",
+      "independent": true,
+      "form": "fresh",
+      "descriptors": [],
+      "quote": "It’s a shame that the taste is so bland. I almost prefer them just before they turn yellow.",
+      "limits": "Deux plants ; l'auteur préfère presque les fruits avant leur jaunissement. Critique de la saveur malgré la productivité.",
+      "verified": true,
+      "reviewedOn": "2026-10-01"
     }
   ],
   "lineageFallbacks": [
