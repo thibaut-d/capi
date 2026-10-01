@@ -369,3 +369,15 @@ _Le socle n'a pas encore été implémenté ; les entrées apparaîtront avec la
 - Taille : 960 × 1200, vertical 4:5
 - Style : photo réaliste premium générée, fond crème
 - Prompt : Plant dressé de Hungarian Hot Wax en pot de terre cuite, portant de longs piments lisses et effilés pendants, surtout jaune cire, avec quelques fruits orange et un rouge. Vue entière, lumière douce, sans texte ni logo. Illustration générée de la variété, pas une photographie documentaire.
+
+### aji-charapita/hero.webp
+- Statut : done
+- Taille : 960 × 1200, vertical 4:5
+- Style : photo réaliste premium générée, fond crème
+- Prompt : Buisson d'Aji Charapita Yellow en pot de terre cuite, portant de nombreuses billes minuscules, surtout jaune doré avec quelques fruits verts. Vue entière, lumière douce, sans texte ni logo. Illustration générée de la variété, pas une photographie documentaire.
+
+### black-pearl/hero.webp
+- Statut : done
+- Taille : 960 × 1200, vertical 4:5
+- Style : photo réaliste premium générée, fond crème
+- Prompt : Buisson compact de Black Pearl en pot de terre cuite, feuillage violet-noir brillant et grappes dressées de petites billes noires avec quelques fruits rouge cerise. Vue entière, lumière douce, sans texte ni logo. Illustration générée de la variété, pas une photographie documentaire.
