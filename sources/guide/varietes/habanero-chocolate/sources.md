@@ -54,3 +54,8 @@ Règles : jamais « produit en hiver » à partir d'une recommandation de vendeu
 
 Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
 - [2018: Welche Sorten waren top und welche ein Flop?](https://chili-pepper.de/threads/2018-welche-sorten-waren-top-und-welche-ein-flop.783/) — Chili-Pepper.de (inspiration seule) : Lemon Dropper (flop) : 5 baies seulement malgré une grande plante.
+
+## Axe « réputation gustative » (2026-10-01)
+
+Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Picked my first Chocolate Habanero](https://www.reddit.com/r/HotPeppers/comments/menflr/picked_my_first_chocolate_habanero_the_smell_and/) — Reddit r/HotPeppers, MeowLove69, fil lu le 2026-10-01 ; droits : **inspiration seule**. Première récolte personnelle, saveur jugée fruitée, sans amertume. Dégustation et maturité précise non détaillées.

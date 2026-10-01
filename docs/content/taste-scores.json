@@ -1818,15 +1818,16 @@
     {
       "estimated": false,
       "cultivarId": "habanero-chocolate",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
         "E",
+        "G",
         "V"
       ],
-      "why": "3 — Bon · site spécialisé (PepperScale) · semencier (Fatalii Seeds)",
-      "caveat": "une seule source indépendante (PepperScale) ; pas de panel ni d'appellation",
+      "why": "3 — Bon · site spécialisé (PepperScale) · cultivateur (Reddit r/HotPeppers) · semencier (Fatalii Seeds)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "fruity",
         "sweet",
@@ -1836,17 +1837,18 @@
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 1,
+      "precisePublishers": 2,
       "vaguePublishers": 0,
-      "independentPublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-habanero-chocolate-pepperscale",
-        "obs-taste-habanero-chocolate-fatalii"
+        "obs-taste-habanero-chocolate-fatalii",
+        "obs-taste-habanero-chocolate-reddit-meowlove69"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {
@@ -3015,29 +3017,31 @@
     {
       "estimated": false,
       "cultivarId": "serrano",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
-        "P"
+        "P",
+        "G"
       ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
-      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 0,
-      "vaguePublishers": 1,
-      "independentPublishers": 1,
+      "vaguePublishers": 2,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-serrano-wiki",
-        "obs-taste-serrano-pepperscale"
+        "obs-taste-serrano-pepperscale",
+        "obs-taste-serrano-reddit-mattertechnical4911"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ]
