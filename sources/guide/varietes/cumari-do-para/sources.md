@@ -21,6 +21,9 @@ dans `../sources.md`. *Capsicum chinense*, fort.
     rouge que la cumari-do-Pará jaune ; consommée en saumure verte à cause de sa fragilité ; menacée par
     la déforestation du Cerrado et les sauces industrielles.
 
+## Axe « réputation gustative » (2026-10-01)
+- [What are your favorite peppers to grow?](https://www.reddit.com/r/HotPeppers/comments/1lqvt69/what_are_your_favorite_peppers_to_grow/) — Reddit r/HotPeppers, fil ouvert et lu le 2026-10-01 ; droits : **inspiration seule**. RedWheiler dit cultiver et aimer Cumari do Pará, qu'il compare à un petit bonbon ; limite pratique : récolte lente à cause de la petite taille des fruits. Axe « réputation gustative », observation `obs-taste-cumari-do-para-reddit-redwheiler`.
+
 ## Images
 - [File:Cumaris.jpg](https://commons.wikimedia.org/wiki/File:Cumaris.jpg) — Divinomar Severino (2016)
   · **Licence : CC BY-SA 4.0** — mais légende « Foto da Internet » : provenance douteuse, **ne pas utiliser**.

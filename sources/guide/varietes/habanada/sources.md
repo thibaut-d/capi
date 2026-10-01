@@ -46,6 +46,9 @@ Ce qu'on retient : L'habanero sans piquant de Michael Mazourek (Cornell, 2007-20
 
 ## Axe « réputation gustative » (2026-09-19)
 
+- [Are any of the heatless variants of hot peppers worth growing?](https://www.reddit.com/r/HotPeppers/comments/1ugf6d2/are_any_of_the_heatless_variants_of_hot_peppers/) — Reddit r/HotPeppers, fil ouvert et lu le 2026-10-01 ; droits : **inspiration seule**. Zeyn1 a enfin récolté Habanada et trouve sa saveur singulière et agréable, sans arôme précis (`obs-taste-habanada-reddit-zeyn1`).
+- [Is there a mild chinense that has a lot of that characteristic flavor?](https://www.reddit.com/r/HotPeppers/comments/1efms1o/is_there_a_mild_chinense_that_has_a_lot_of_that/) — Reddit r/HotPeppers, fil ouvert et lu le 2026-10-01 ; droits : **inspiration seule**. lohdunlaulamalla a trouvé son premier et unique fruit semblable à un poivron ordinaire ; avis négatif limité à un fruit (`obs-taste-habanada-reddit-lohdunlaulamalla`).
+
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Habanada](https://en.wikipedia.org/wiki/Habanada) — Wikipédia, anglais (CC BY-SA 4.0) : « It keeps the floral, fruity aroma of the habanero but has effectively no pungency ».
 - [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Habanada — Sweet and floral (similar to habanero) ».

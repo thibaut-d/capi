@@ -119,6 +119,10 @@ Apache F1, *Capsicum annuum*, hybride compact britannique (RHS AGM 2006, reconfi
 ### Sources tentées sans succès
 - Suttons, Thompson & Morgan (fiches Apache F1) : **403**. Forum growfruitandveg.co.uk « Chilli reviews » : **403** — l'extrait annonce « flavour very good » sans qu'on puisse lire qui le dit.
 
+## Axe « réputation gustative » (2026-10-01)
+
+- [Whatever pepper varieties are recommended and get the most upvotes I will buy](https://www.reddit.com/r/HotPeppers/comments/1tono6v/whatever_pepper_varieties_are_recommended_and_get/) — Reddit r/HotPeppers, fil ouvert et lu le 2026-10-01 ; droits : **inspiration seule**. ShinraJosh1991 cultive Apache F1 depuis plusieurs années et le préfère sur la pizza ; jugement favorable, sans arôme décrit ni avis sur le fruit cru. Observation `obs-taste-apache-f1-reddit-shinrajosh1991`.
+
 ## Tops et flops des forums allemands (2026-09-20)
 
 Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).

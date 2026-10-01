@@ -797,30 +797,33 @@
     {
       "estimated": false,
       "cultivarId": "apache-f1",
-      "grade": "D",
-      "score": 2,
-      "label": "Correct",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
       "signals": [
+        "G",
         "V"
       ],
-      "why": "2 — Correct · semencier (Growseed)",
-      "caveat": "seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine",
+      "why": "3 — Bon · cultivateur (Reddit r/HotPeppers) · semencier (Growseed)",
+      "caveat": "une seule source indépendante (Reddit r/HotPeppers) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru",
       "descriptors": [],
       "freeDescriptors": [],
-      "reputedForm": null,
+      "reputedForm": "cooked",
       "variants": [],
       "precisePublishers": 0,
-      "vaguePublishers": 0,
-      "independentPublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-apache-rhs",
-        "obs-taste-apache-growseed"
+        "obs-taste-apache-growseed",
+        "obs-taste-apache-f1-reddit-shinrajosh1991"
       ],
       "missing": [
         "signal O ou S",
-        "3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
-        "descripteurs aromatiques"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ]
     },
     {
@@ -1382,30 +1385,33 @@
     {
       "estimated": false,
       "cultivarId": "cumari-do-para",
-      "grade": "D",
-      "score": 2,
-      "label": "Correct",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
       "signals": [
+        "G",
         "V"
       ],
-      "why": "2 — Correct · semencier (Fatalii Seeds)",
-      "caveat": "seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine",
-      "descriptors": [],
+      "why": "3 — Bon · cultivateur (Reddit r/HotPeppers) · semencier (Fatalii Seeds)",
+      "caveat": "une seule source indépendante (Reddit r/HotPeppers) ; pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet"
+      ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 0,
+      "precisePublishers": 1,
       "vaguePublishers": 0,
-      "independentPublishers": 0,
+      "independentPublishers": 1,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-cumari-fatalii",
-        "obs-taste-cumari-ark"
+        "obs-taste-cumari-ark",
+        "obs-taste-cumari-do-para-reddit-redwheiler"
       ],
       "missing": [
         "signal O ou S",
-        "3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
-        "descripteurs aromatiques"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {
@@ -1761,24 +1767,27 @@
         "E",
         "G"
       ],
-      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (Pepper Geek) · cultivateur (Chili-Pepper.de (forum))",
-      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (Pepper Geek) · cultivateur (Chili-Pepper.de (forum), Reddit r/HotPeppers)",
+      "caveat": "4 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Reddit r/HotPeppers",
       "descriptors": [
         "floral",
         "fruity",
-        "sweet"
+        "sweet",
+        "vegetal"
       ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 2,
-      "vaguePublishers": 1,
-      "independentPublishers": 3,
-      "negativePublishers": 0,
+      "vaguePublishers": 2,
+      "independentPublishers": 4,
+      "negativePublishers": 1,
       "observations": [
         "obs-taste-habanada-wiki",
         "obs-taste-habanada-peppergeek",
-        "obs-taste-habanada-cpde2019"
+        "obs-taste-habanada-cpde2019",
+        "obs-taste-habanada-reddit-zeyn1",
+        "obs-taste-habanada-reddit-lohdunlaulamalla"
       ],
       "missing": [
         "signal O ou S",
