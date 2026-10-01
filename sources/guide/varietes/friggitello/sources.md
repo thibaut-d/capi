@@ -20,6 +20,7 @@ Ce qu'on retient : Le piment à frire italien (Toscane, Campanie), aussi vendu �
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - Wikipédia « Friggitello » (déjà citée ci-dessus) entrée comme observation, polarité neutre : « mild with a slight heat and a hint of bitterness » — non noté tant qu'une source ne dit pas que le goût est un motif de culture.
 - [Friggitello](https://chiliforum.hot-pain.de/threads/friggitello.28888/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : mph « ähnlich Paprika » — description, pas de jugement : toujours non noté.
+- [My Friggitello are ripening](https://www.reddit.com/r/HotPeppers/comments/er8qqk/my_friggitello_are_ripening_from_green_to_dark/) — Reddit r/HotPeppers, internationalfish, fil lu le 2026-10-01 ; droits : **inspiration seule**. Auteur montrant ses fruits cultivés et les jugeant très bons, sans décrire leur saveur ni préciser comment ils ont été préparés.
 
 ## Fusionné depuis `friggitelli` (2026-09-22)
 Ce que disait la fiche `friggitelli` : **Friggitelli** (pluriel de friggitello), poivrons à frire italiens (*C. annuum*, 100–500 SHU — Wikipédia ; alias Golden Greek / Tuscan pepper / « pepperoncini » aux États-Unis) : fruits effilés cueillis verts, parois fines, frits à l'huile d'olive (Red Dragon). **À fusionner dans `friggitello`** (avec `pepperoncini`, `golden-greek-peperoncini`).

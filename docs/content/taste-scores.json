@@ -104,28 +104,33 @@
     {
       "estimated": false,
       "cultivarId": "aji-ayuyo",
-      "grade": "E",
-      "score": null,
-      "label": null,
-      "signals": [],
-      "why": "non noté",
-      "caveat": "1 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Reddit r/HotPeppers)",
+      "caveat": "une seule source indépendante (Reddit r/HotPeppers) ; pas de panel ni d'appellation",
       "descriptors": [
         "sweet",
-        "vegetal"
+        "vegetal",
+        "fruity"
       ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 0,
+      "precisePublishers": 1,
       "vaguePublishers": 0,
-      "independentPublishers": 0,
+      "independentPublishers": 1,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-aji-ayuyo-inia"
+        "obs-taste-aji-ayuyo-inia",
+        "obs-taste-aji-ayuyo-reddit-blackmesabeanfarm"
       ],
       "missing": [
-        "signal O ou S"
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {
@@ -1655,12 +1660,14 @@
     {
       "estimated": false,
       "cultivarId": "friggitello",
-      "grade": "E",
-      "score": null,
-      "label": null,
-      "signals": [],
-      "why": "non noté",
-      "caveat": "2 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Reddit r/HotPeppers)",
+      "caveat": "une seule source indépendante (Reddit r/HotPeppers) ; pas de panel ni d'appellation",
       "descriptors": [
         "vegetal"
       ],
@@ -1668,15 +1675,18 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 0,
-      "vaguePublishers": 0,
-      "independentPublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-friggitello-wiki",
-        "obs-taste-friggitello-hotpain"
+        "obs-taste-friggitello-hotpain",
+        "obs-taste-friggitello-reddit-internationalfish"
       ],
       "missing": [
-        "signal O ou S"
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ]
     },
     {

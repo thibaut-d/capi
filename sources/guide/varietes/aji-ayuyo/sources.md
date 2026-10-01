@@ -15,3 +15,4 @@ Ce qu'on retient : Petit baccatum péruvien aux couleurs changeantes, fruité, 1
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Ajíes Nativos Peruanos (INIA/UPCH 2016)](https://repositorio.inia.gob.pe/handle/20.500.12955/1039) — CC BY 4.0, fichier `../quispe-2016-ajies-nativos-peruanos.pdf` : accession 97-PER 007038 (Huaral), *C. chinense*, 4 800 SHU frais ; radar p. 33 : dulce ≈ 5, hierba ≈ 5, le reste 4-4,5 — doux-herbacé, plat.
+- [Today's crop](https://www.reddit.com/r/HotPeppers/comments/1w06pfd/todays_crop/) — Reddit r/HotPeppers, BlackMesaBeanFarm, fil et commentaire lus le 2026-10-01 ; droits : **inspiration seule**. Récolte personnelle ; préfère l'Ají Ayuyo au Zebrange et décrit les deux comme fruités, légèrement piquants. Mode de dégustation non précisé.
