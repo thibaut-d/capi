@@ -381,3 +381,27 @@ _Le socle n'a pas encore été implémenté ; les entrées apparaîtront avec la
 - Taille : 960 × 1200, vertical 4:5
 - Style : photo réaliste premium générée, fond crème
 - Prompt : Buisson compact de Black Pearl en pot de terre cuite, feuillage violet-noir brillant et grappes dressées de petites billes noires avec quelques fruits rouge cerise. Vue entière, lumière douce, sans texte ni logo. Illustration générée de la variété, pas une photographie documentaire.
+
+### barkers-hot/hero.webp
+- Statut : done
+- Taille : 960 × 1200, vertical 4:5
+- Style : photo réaliste premium générée, fond crème
+- Prompt : Plant dressé de Barker's Hot tuteuré en pot de terre cuite, portant de longs piments de type Anaheim à peau fine, verts et rouges, pendants. Vue entière, lumière douce, sans texte ni logo. Illustration générée de la variété, pas une photographie documentaire.
+
+### psychedelic-black-pearl/hero.webp
+- Statut : done
+- Taille : 960 × 1200, vertical 4:5
+- Style : photo réaliste premium générée, fond crème
+- Prompt : Buisson compact de Psychedelic Black Pearl en pot de terre cuite, feuilles irrégulièrement panachées de blanc, vert et violet, et petites perles dressées violet-noir, orange et rouges. Vue entière, lumière douce, sans texte ni logo. Illustration générée de la variété, pas une photographie documentaire.
+
+### rawit/hero.webp
+- Statut : done
+- Taille : 960 × 1200, vertical 4:5
+- Style : photo réaliste premium générée, fond crème
+- Prompt : Plant buissonnant de Rawit en pot de terre cuite, portant de nombreux petits piments étroits et pointus dressés ou obliques, rouges, orange et verts. Plant et pot entièrement visibles, lumière douce, sans texte ni logo. Illustration générée de la variété, pas une photographie documentaire.
+
+### rocoto-turbo-pube/hero.webp
+- Statut : done
+- Taille : 960 × 1200, vertical 4:5
+- Style : photo réaliste premium générée, fond crème
+- Prompt : Plant buissonnant de Rocoto Turbo Pube en pot de terre cuite, portant de gros fruits charnus ronds à cordiformes, surtout orange avec quelques verts foncés. Plant et pot entièrement visibles, lumière douce, sans texte ni logo. Illustration générée de la variété, pas une photographie documentaire.
