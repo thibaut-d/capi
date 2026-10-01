@@ -152,6 +152,19 @@ Mini Red, Montúfar), Aji Habanero, Aji Jobito, Aji Delight, Habanada, Peach Bhu
 pepper you've grown », « most flavorful chinense / baccatum », « overrated peppers », « peppers
 not worth growing again », « superhots that actually taste good ».
 
+### Passe du 2026-10-02
+
+Trois fils Reddit retenus et cinq observations ajoutées : Prairie Fire (premier avis positif,
+grade E → C, score 3), NuMex Twilight (description neutre, score 1 inchangé), Cayenne (grade C → B,
+score 3), Bulgarian Carrot (grade C → B, score 3) et Bishop's Crown (avis fruité supplémentaire,
+score 2 inchangé). Sources consignées dans les `sources.md`, scores et références régénérés.
+
+Black Pearl : le fil [My black pearls](https://www.reddit.com/r/HotPeppers/comments/1ml4vgd/) contient
+un avis positif et un avis négatif de cultivateurs. Leur ajout ferait dériver le score de 2 à 1,
+contre l'ancre confirmée par le propriétaire ; les avis sont consignés dans son `sources.md` mais
+restent hors du JSON de preuves jusqu'à décision. Habanero Mellow, Quickfire et Pot-a-Peño : aucune
+dégustation vérifiable trouvée dans cette passe.
+
 ### Ce qu'on ne fait pas
 
 - Pas de note écrite à la main, nulle part : la note sort du script.

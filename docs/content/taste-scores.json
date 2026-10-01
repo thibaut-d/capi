@@ -981,8 +981,8 @@
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 1,
-      "vaguePublishers": 1,
+      "precisePublishers": 2,
+      "vaguePublishers": 0,
       "independentPublishers": 2,
       "negativePublishers": 1,
       "observations": [
@@ -993,7 +993,8 @@
         "obs-taste-bishops-crown-hotpain-liga",
         "obs-taste-bishops-crown-hp2019",
         "obs-taste-bishops-crown-reddit-ltbiggdiggs",
-        "obs-taste-bishops-crown-reddit-danielazariah"
+        "obs-taste-bishops-crown-reddit-danielazariah",
+        "obs-taste-bishops-crown-reddit-babyrhino"
       ],
       "missing": [
         "signal O ou S",
@@ -1035,28 +1036,29 @@
     {
       "estimated": false,
       "cultivarId": "bulgarian-carrot",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
         "G"
       ],
-      "why": "3 — Bon · cultivateur (Chili-Pepper.de (forum))",
-      "caveat": "une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation",
+      "why": "3 — Bon · cultivateur (Chili-Pepper.de (forum), Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 0,
-      "vaguePublishers": 1,
-      "independentPublishers": 1,
+      "vaguePublishers": 2,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-bulgarian-carrot-cpde2019"
+        "obs-taste-bulgarian-carrot-cpde2019",
+        "obs-taste-bulgarian-carrot-reddit-choppedgoat"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ]
@@ -1149,14 +1151,14 @@
     {
       "estimated": false,
       "cultivarId": "cayenne",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
         "G"
       ],
-      "why": "3 — Bon · cultivateur (Chili-Pepper.de (forum))",
-      "caveat": "une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation",
+      "why": "3 — Bon · cultivateur (Chili-Pepper.de (forum), Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "sweet"
       ],
@@ -1164,17 +1166,18 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 0,
-      "vaguePublishers": 1,
-      "independentPublishers": 1,
+      "vaguePublishers": 2,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-cayenne-wiki",
         "obs-taste-cayenne-pepperscale",
-        "obs-taste-cayenne-cpde2018"
+        "obs-taste-cayenne-cpde2018",
+        "obs-taste-cayenne-reddit-dudebeard86"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ]
     },
@@ -2315,7 +2318,9 @@
       "signals": [],
       "why": "1 — Pour le piquant · avis négatif seulement (Spicy Exchange)",
       "caveat": "un seul avis indépendant, négatif (Spicy Exchange)",
-      "descriptors": [],
+      "descriptors": [
+        "sweet"
+      ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
@@ -2325,11 +2330,11 @@
       "negativePublishers": 1,
       "observations": [
         "obs-taste-numex-twilight-spicyexchange",
-        "obs-taste-numex-twilight-texassuperstar"
+        "obs-taste-numex-twilight-texassuperstar",
+        "obs-taste-numex-twilight-reddit-entity"
       ],
       "missing": [
-        "signal O ou S",
-        "descripteurs aromatiques"
+        "signal O ou S"
       ]
     },
     {
@@ -2525,27 +2530,32 @@
     {
       "estimated": false,
       "cultivarId": "prairie-fire",
-      "grade": "E",
-      "score": null,
-      "label": null,
-      "signals": [],
-      "why": "non noté",
-      "caveat": "2 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "G"
+      ],
+      "why": "3 — Bon · cultivateur (Reddit r/HotPeppers)",
+      "caveat": "une seule source indépendante (Reddit r/HotPeppers) ; pas de panel ni d'appellation",
       "descriptors": [],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 0,
-      "vaguePublishers": 0,
-      "independentPublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-prairie-fire-realseeds",
-        "obs-taste-prairie-fire-hotpain"
+        "obs-taste-prairie-fire-hotpain",
+        "obs-taste-prairie-fire-reddit-dave100"
       ],
       "missing": [
         "signal O ou S",
-        "descripteurs aromatiques"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ]
     },
     {

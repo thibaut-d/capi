@@ -40,6 +40,7 @@ Règles : jamais « produit en hiver » à partir d'une recommandation de vendeu
 Entrée dans `docs/content/taste-reputation-evidence.json` comme **signal négatif** : la seule source indépendante lue dit que le goût est secondaire (score dérivé 1 C, ancre proposée).
 
 ### Guides et articles
+- [Dwarf Tracer and NuMex Twilight harvest](https://www.reddit.com/r/HotPeppers/comments/eqgc52/) — Reddit r/HotPeppers, -_entity_-, 2020 ; **inspiration seule**, lu le 2026-10-02. Récolte personnelle : goût jugé correct, un peu sucré ; les fruits sont habituellement séchés en flocons. La forme de la dégustation citée n'est pas précisée.
 - [Numex Twilight Peppers: A beautiful ornamental with a salty taste](https://spicyexchange.com/peppers/numex-twilight/) — Spicy Exchange, anglais, fiche variété (2023)
   · Droits : **inspiration seule** (© Spicy Exchange, Singer Consulting LLC)
   · Pages : « Goût et arômes (fiche variété) », « Les piments increvables : goût des ornementales »

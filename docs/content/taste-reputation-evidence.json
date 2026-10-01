@@ -4,7 +4,7 @@
     "fr": "Intérêt gustatif : ce que des sources indépendantes disent du goût d'une variété"
   },
   "version": 1,
-  "updated": "2026-10-01",
+  "updated": "2026-10-02",
   "status": "exploratory",
   "notes": "docs/content/taste-reputation-notes.md",
   "sourceSheets": "sources/guide/varietes/<slug>/sources.md",
@@ -1478,6 +1478,30 @@
     {
       "id": "reddit-hotpeppers-serrano-harvest-2026",
       "url": "https://www.reddit.com/r/HotPeppers/comments/1rsfd9a/serrano_peppers_super_hot/",
+      "type": "forum",
+      "publisher": "Reddit r/HotPeppers",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "reddit-hotpeppers-prairie-fire-2019",
+      "url": "https://www.reddit.com/r/HotPeppers/comments/ebmwtl/",
+      "type": "forum",
+      "publisher": "Reddit r/HotPeppers",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "reddit-hotpeppers-numex-twilight-2020",
+      "url": "https://www.reddit.com/r/HotPeppers/comments/eqgc52/",
+      "type": "forum",
+      "publisher": "Reddit r/HotPeppers",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "reddit-hotpeppers-favorite-grow-eat-2026",
+      "url": "https://www.reddit.com/r/HotPeppers/comments/1s0ygb3/your_favorite_chili_to_grow_eat/",
       "type": "forum",
       "publisher": "Reddit r/HotPeppers",
       "rights": "inspiration seule",
@@ -4890,8 +4914,13 @@
       "polarity": "+",
       "independent": true,
       "form": "fresh",
-      "descriptors": ["sweet", "melon"],
-      "freeDescriptors": ["grape"],
+      "descriptors": [
+        "sweet",
+        "melon"
+      ],
+      "freeDescriptors": [
+        "grape"
+      ],
       "quote": "they have sort of a fresh taste, a little sweet, and they remind of honeydew melon and grapes.",
       "limits": "L'auteur cultive la forme blanche et n'a pas goûté la forme jaune ; il dit que sa saveur discrète se perd dans les plats cuits.",
       "verified": true,
@@ -4919,7 +4948,9 @@
       "polarity": "+",
       "independent": true,
       "form": "unspecified",
-      "descriptors": ["sweet"],
+      "descriptors": [
+        "sweet"
+      ],
       "quote": "But they are like some small candy for me.",
       "limits": "Le cultivateur les compare à de petits bonbons ; il regrette leur petite taille et le temps de récolte. Aucun arôme précis décrit.",
       "verified": true,
@@ -4961,7 +4992,9 @@
       "polarity": "-",
       "independent": true,
       "form": "unspecified",
-      "descriptors": ["vegetal"],
+      "descriptors": [
+        "vegetal"
+      ],
       "quote": "Habanada, but the first and only fruit mine produced so far tasted like generic bell peppers.",
       "limits": "Un seul fruit dégusté, comparaison à un poivron ordinaire ; résultat possiblement lié au stade de maturité.",
       "verified": true,
@@ -5004,7 +5037,10 @@
       "polarity": "+",
       "independent": true,
       "form": "fresh",
-      "descriptors": ["sweet", "fruity"],
+      "descriptors": [
+        "sweet",
+        "fruity"
+      ],
       "quote": "I actually like the aji mango flavor a tiny bit more than the sugar rush",
       "limits": "Deux années de culture ; saveur douce et fruitée décrite avec Sugar Rush Peach dans le même message. L'auteur juge Ají Mango trop piquant pour en grignoter autant.",
       "verified": true,
@@ -5018,7 +5054,9 @@
       "polarity": "+",
       "independent": true,
       "form": "fresh",
-      "descriptors": ["fruity"],
+      "descriptors": [
+        "fruity"
+      ],
       "quote": "I haven’t cooked with them yet, but I did taste one. Nice heat and some fruity notes!",
       "limits": "Première récolte ; un seul fruit goûté, aucun essai culinaire encore réalisé.",
       "verified": true,
@@ -5060,7 +5098,9 @@
       "polarity": "+",
       "independent": true,
       "form": "unspecified",
-      "descriptors": ["fruity"],
+      "descriptors": [
+        "fruity"
+      ],
       "quote": "Fish peppers are my favorite all around pepper. Medium heat, similar to a cayenne but the flavor is more fruity.",
       "limits": "Cultive cette lignée depuis plusieurs années à partir de graines Sow True ; la plupart des fruits mûrissent en rouge, usages cuits, sauce et flocons.",
       "verified": true,
@@ -5074,7 +5114,9 @@
       "polarity": "+",
       "independent": true,
       "form": "unspecified",
-      "descriptors": ["fruity"],
+      "descriptors": [
+        "fruity"
+      ],
       "quote": "They are my second favorite pepper this year, behind the Aji Ayuyo. Both have really great expressions of fruity flavor with just a slight touch of heat to keep it interesting.",
       "limits": "Récolte et préférence personnelles ; la phrase compare aussi Zebrange. Stade de maturité et dégustation non précisés.",
       "verified": true,
@@ -5102,7 +5144,9 @@
       "polarity": "+",
       "independent": true,
       "form": "unspecified",
-      "descriptors": ["fruity"],
+      "descriptors": [
+        "fruity"
+      ],
       "quote": "Definitely has that super hot feel, with no bitterness. Fruity and deep flavor! I’m obsessed.",
       "limits": "Première récolte personnelle ; la dégustation et le stade de maturité exact ne sont pas détaillés dans le fil.",
       "verified": true,
@@ -5121,6 +5165,81 @@
       "limits": "Appréciation exprimée dans le contexte d'un relish ; goût du fruit seul non décrit.",
       "verified": true,
       "reviewedOn": "2026-10-01"
+    },
+    {
+      "id": "obs-taste-prairie-fire-reddit-dave100",
+      "cultivarId": "prairie-fire",
+      "sourceId": "reddit-hotpeppers-prairie-fire-2019",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "Prairie fire, I grew them this year and they were great",
+      "limits": "Avis personnel positif mais vague ; la phrase fruitée qui suit dans le fil est copiée de PepperScale et ne constitue pas une dégustation indépendante.",
+      "verified": true,
+      "reviewedOn": "2026-10-02"
+    },
+    {
+      "id": "obs-taste-numex-twilight-reddit-entity",
+      "cultivarId": "numex-twilight",
+      "sourceId": "reddit-hotpeppers-numex-twilight-2020",
+      "signal": "G",
+      "polarity": "0",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [
+        "sweet"
+      ],
+      "quote": "The NuMex flavour is okay (somewhat sweet and has a bit of heat to it - a bit more than a Jalapeño).",
+      "limits": "Récolte personnelle ; le fil dit que les fruits sont habituellement séchés en flocons, mais ne précise pas sous quelle forme la dégustation citée a eu lieu.",
+      "verified": true,
+      "reviewedOn": "2026-10-02"
+    },
+    {
+      "id": "obs-taste-cayenne-reddit-dudebeard86",
+      "cultivarId": "cayenne",
+      "sourceId": "reddit-hotpeppers-favorite-grow-eat-2026",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "fresh",
+      "variant": "long thin cayenne / red ember cayenne",
+      "descriptors": [],
+      "quote": "I actually love snacking on cayenne fresh",
+      "limits": "Cultive deux formes de Cayenne ; ne distingue pas laquelle il mange fraîche. Appréciation sans descripteur aromatique.",
+      "verified": true,
+      "reviewedOn": "2026-10-02"
+    },
+    {
+      "id": "obs-taste-bulgarian-carrot-reddit-choppedgoat",
+      "cultivarId": "bulgarian-carrot",
+      "sourceId": "reddit-hotpeppers-favorite-grow-eat-2026",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "it tastes great",
+      "limits": "Plant personnel décrit comme mutant ; arôme non nommé et forme de dégustation non précisée.",
+      "verified": true,
+      "reviewedOn": "2026-10-02"
+    },
+    {
+      "id": "obs-taste-bishops-crown-reddit-babyrhino",
+      "cultivarId": "bishops-crown",
+      "sourceId": "reddit-hotpeppers-favorite-grow-eat-2026",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [
+        "fruity"
+      ],
+      "quote": "the fruits are so delicious and fruity",
+      "limits": "Identification par le cultivateur après erreur de sachet initiale ; lignée exacte et forme de dégustation non précisées.",
+      "verified": true,
+      "reviewedOn": "2026-10-02"
     }
   ],
   "lineageFallbacks": [

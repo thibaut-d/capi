@@ -34,4 +34,5 @@ aux nuits fraîches » non documenté.
 ## Axe « réputation gustative » (2026-09-19)
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+- [Your favorite chili to grow & eat?](https://www.reddit.com/r/HotPeppers/comments/1s0ygb3/your_favorite_chili_to_grow_eat/) — Reddit r/HotPeppers, ChoppedGoat, 2026 ; **inspiration seule**, lu le 2026-10-02. Cultive un Bulgarian Carrot qu'il dit un peu mutant et apprécie son goût et son odeur marquée ; aucun arôme nommé.
 - [2019: Welche Sorten waren Top und welche ein Flop?](https://chili-pepper.de/threads/2019-welche-sorten-waren-top-und-welche-ein-flop.1237/) — Chili-Pepper.de, allemand, fil de forum (inspiration seule) : TDD3 (top) « Lecker, knackig, mittlere Schärfe ».

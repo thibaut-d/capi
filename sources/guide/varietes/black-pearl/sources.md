@@ -81,6 +81,7 @@ catégorie négatif qui la nomme, une encyclopédie neutre → score dérivé **
 proposée (la note du propriétaire « goût correct » dans le plan v1.8 n'est pas une source).
 
 ### Guides et articles
+- [My black pearls](https://www.reddit.com/r/HotPeppers/comments/1ml4vgd/) — Reddit r/HotPeppers, 2025 ; **inspiration seule**, lu le 2026-10-02. Le cultivateur arcsreddit décrit une douceur amère ; OldTree6356 juge la saveur fade et végétale. Ces avis restent hors du fichier de preuves : leur ajout ferait dériver la note à 1, contre l'ancre 2 fixée par le propriétaire. Décision produit requise avant intégration.
 - [Black Pearl Pepper](https://www.pepperscale.com/black-pearl-pepper/) — PepperScale, anglais, fiche variété
   · Droits : **inspiration seule** (© PepperScale)
   · Pages : « Goût et arômes (fiche variété) », « Les piments increvables : goût des ornementales »

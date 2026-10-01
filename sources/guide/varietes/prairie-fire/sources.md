@@ -46,8 +46,9 @@ Règles : jamais « produit en hiver » à partir d'une recommandation de vendeu
 
 ## Axe « réputation gustative » (2026-09-19)
 
-**Non noté** (grade E) : aucune source indépendante lue ne décrit le goût — la fiche RHS et l'AGM ne jugent pas la saveur, Real Seeds (vendeur) dit « extremely hot, good in pots » sans parler du goût. À chercher : un cultivateur qui l'a goûté.
-- [Prairie Fire (Capsicum annuum)](https://chiliforum.hot-pain.de/threads/prairie-fire-capsicum-annuum.1957/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Schnobster « Allerdings schmecken sie auch nicht übel. Sind aber verdammt scharf. » — « pas mauvais » : polarité neutre, toujours non noté.
+**3 C « Bon »** (score dérivé le 2026-10-02) : un cultivateur apprécie la variété, sans décrire d'arôme personnel. La fiche RHS et l'AGM ne jugent pas la saveur ; Real Seeds (vendeur) dit « extremely hot, good in pots » sans parler du goût. Un second témoignage précis reste à chercher.
+- [Prairie Fire (Capsicum annuum)](https://chiliforum.hot-pain.de/threads/prairie-fire-capsicum-annuum.1957/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Schnobster « Allerdings schmecken sie auch nicht übel. Sind aber verdammt scharf. » — « pas mauvais » : polarité neutre.
+- [Chilli with an instant, quickly disappearing burn?](https://www.reddit.com/r/HotPeppers/comments/ebmwtl/) — Reddit r/HotPeppers, dave_100, 2019 ; **inspiration seule**, lu le 2026-10-02. Dit avoir cultivé Prairie Fire et l'avoir trouvé très bon ; jugement positif vague. La description fruitée qu'il ajoute est attribuée à PepperScale, pas à sa propre dégustation. Le score est désormais dérivé du fichier de preuves.
 
 ## Fusionné depuis `praire-fire` (2026-09-22)
 Ce que disait la fiche `praire-fire` : **Faux identifiant** (graphie « Praire Fire ») = **Prairie Fire** (`prairie-fire`) : *C. annuum* ornemental à centaines de fruits en goutte dressés vert/jaune → orange → rouge, 70 000 SHU annoncés, force 8 (Bjarne's). **À fusionner dans `prairie-fire`.**
