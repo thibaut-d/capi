@@ -345,3 +345,15 @@ chiffre, aucune lettre dans l'image**, pas de mascotte, pas de décor de fond ; 
 
 _Le socle n'a pas encore été implémenté ; les entrées apparaîtront avec la première fiche
 (Carolina Reaper) : héros, fruit, coupe du fruit, et les coups de pinceau du design system._
+
+### quickfire/hero.webp
+- Statut : done
+- Taille : 960 × 1200, vertical 4:5
+- Style : photo réaliste premium générée, fond crème
+- Prompt : Plant de Quickfire F1 compact et buissonnant en pot de terre cuite, portant de nombreux petits piments coniques pointus dressés, surtout rouges avec quelques verts. Vue entière, lumière douce, sans texte ni logo. Illustration générée de la variété, pas une photographie documentaire.
+
+### jalapeno-pot-a-peno/hero.webp
+- Statut : done
+- Taille : 960 × 1200, vertical 4:5
+- Style : photo réaliste premium générée, fond crème
+- Prompt : Plant de Pot-a-Peño F1 nain, en dôme compact dans un pot de terre cuite, portant des jalapeños épais et lisses, pendants, verts et rouges. Vue entière, lumière douce, sans texte ni logo. Illustration générée de la variété, pas une photographie documentaire.
