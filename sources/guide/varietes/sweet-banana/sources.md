@@ -59,3 +59,4 @@ Règles : jamais « produit en hiver » à partir d'une recommandation de vendeu
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - Wikipédia « Banana pepper » (déjà citée ci-dessus) entrée comme observation : « a mild, tangy taste ».
+- [https://www.reddit.com/r/HotPeppers/comments/16zzyos/](https://www.reddit.com/r/HotPeppers/comments/16zzyos/) — Reddit r/HotPeppers : Contrariwise2 a cultivé et apprécié des Sweet Banana issus de graines étiquetées jalapeño ; identité probable mais incertaine. Droits : **inspiration seule** ; lu le 2026-10-02.

@@ -36,6 +36,8 @@ Espèce annoncée : *C. baccatum* (4) — à confirmer. SHU annoncés : 5,000 to
 ## Axe « réputation gustative » (2026-10-01)
 
 - [Aji White Fantasy](https://www.reddit.com/r/HotPeppers/comments/x3zcbt/aji_white_fantasy/) — Reddit r/HotPeppers, fil ouvert et lu le 2026-10-01 ; droits : **inspiration seule**. Dans l'axe « réputation gustative », Obi_Vayne_Kenobi décrit ses fruits blancs crus comme doux, rappelant le melon et le raisin frais ; ObeyTheChief, qui en a cultivé deux plants, les juge fades. Le premier distingue explicitement la forme blanche de la jaune ; le second préfère presque les fruits avant jaunissement. Avis contradictoires conservés séparément.
+- [https://www.reddit.com/r/HotPeppers/comments/1alxrtj/](https://www.reddit.com/r/HotPeppers/comments/1alxrtj/) — Reddit r/HotPeppers : thetimavery les a cultivés plusieurs années, les apprécie frais et les juge citronnés ; l’avis négatif déjà documenté demeure. Droits : **inspiration seule** ; lu le 2026-10-02.
+
 
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.

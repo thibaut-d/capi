@@ -31,6 +31,9 @@ Ce qu'on retient : Le piment vert de Californie et du Nouveau-Mexique : 15-20 cm
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Anaheim pepper (New Mexico chile)](https://en.wikipedia.org/wiki/Anaheim_pepper) — Wikipédia, anglais (CC BY-SA 4.0) : « lightly pungent, similar to an onion, or like garlic with a subtly sweet, spicy, crisp, and smoky taste » ; Ortega 1894, NM No. 9 (García, 1913) ; Anaheim 500-2 500 SHU.
+- [https://www.reddit.com/r/HotPeppers/comments/oo9pfn/](https://www.reddit.com/r/HotPeppers/comments/oo9pfn/) — Reddit r/HotPeppers : regaphysics cultive Anaheim mais le trouve un peu fade par rapport au Poblano ; rendement meilleur. Droits : **inspiration seule** ; lu le 2026-10-02.
+- [https://www.reddit.com/r/HotPeppers/comments/j96yx8/](https://www.reddit.com/r/HotPeppers/comments/j96yx8/) — Reddit r/HotPeppers : janisthorn2 a cultivé Anaheim et trouvé bons même les fruits cueillis trop tôt ; avis contraire au précédent. Droits : **inspiration seule** ; lu le 2026-10-02.
+
 
 ## Tops et flops des forums allemands (2026-09-20)
 

@@ -144,12 +144,12 @@ r/gardening, r/Chilli) en est plein ; Claude Code ne peut pas y aller.
 **Une seule source indépendante ou un seul éditeur positif** (grade C ; priorité aux fiches
 commerciales peu documentées) : `7-pot-bubblegum` · `aji-ayuyo` ·
 `aji-fantasy-stripey` · `aji-finlandia` · `aji-minas-gerais` ·
-`aji-omnicolor` · `aji-white-fantasy` · `anaheim` · `apache-f1` · `black-pearl` (ancre 2) ·
+`aji-omnicolor` · `aji-white-fantasy` · `apache-f1` · `black-pearl` (ancre 2) ·
 `cascabel` · `cayennetta-f1` · `chilaca` · `cumari-do-para` · `dedo-de-mocha` ·
 `friggitello` · `gernika` · `guindilla-de-ibarra` ·
 `jalapeno-pot-a-peno` · `malagueta` · `mulato` · `numex-twilight` (ancre 1) ·
-`peperone-di-senise` · `piri-piri` · `prairie-fire` · `quickfire` · `rocoto-mini-red` ·
-`sweet-banana` · `trepadeira-werner`.
+`peperone-di-senise` · `prairie-fire` · `quickfire` · `rocoto-mini-red` ·
+`trepadeira-werner`.
 
 Cette liste reprend les grades du fichier généré `docs/content/taste-scores.json`. Les fiches
 déjà passées à B n'y figurent plus. Pour `black-pearl` et `numex-twilight`, conserver les ancres
@@ -220,6 +220,13 @@ Six fils Reddit ouverts et lus, six observations de dégustation ajoutées. Les 
 passent de C à B. Aji Dulce passe de 3 à 4 ; les cinq autres scores restent à 3, sauf
 Aji Delight à 2, dont l’avis négatif antérieur demeure. Les réserves sur la préparation
 (jerky, fruit sauté), la chair et les avis vagues sont conservées dans les preuves.
+
+Onzième passe : Anaheim, Sweet Banana, Piri Piri et Aji White Fantasy. Six fils
+Reddit ouverts et lus pour cinq observations supplémentaires. Anaheim, Sweet Banana et
+Piri Piri passent de C à B, score 3 inchangé ; Anaheim garde un avis négatif contradictoire.
+Aji White Fantasy reste C, score 2 : le nouvel avis favorable vient encore du même
+éditeur Reddit que les avis précédents, et l’avis négatif demeure. La provenance des
+Sweet Banana étiquetés jalapeño est signalée comme incertaine.
 
 ### Ce qu'on ne fait pas
 

@@ -18,6 +18,9 @@ Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/cont
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Piri piri](https://en.wikipedia.org/wiki/Piri_piri) — Wikipédia, anglais (CC BY-SA 4.0) : *C. frutescens*, 50 000-175 000 SHU ; sauce portugaise et sud-africaine (Angola, Mozambique, Nando's) — rôle culinaire, pas de descripteur.
+- [https://www.reddit.com/r/HotPeppers/comments/cs1347/](https://www.reddit.com/r/HotPeppers/comments/cs1347/) — Reddit r/HotPeppers : ChefChopNSlice dit avoir cultivé les Piri Piri et les avoir appréciés ; aucun arôme précis. Droits : **inspiration seule** ; lu le 2026-10-02.
+- [https://www.reddit.com/r/HotPeppers/comments/1268e9k/](https://www.reddit.com/r/HotPeppers/comments/1268e9k/) — Reddit r/HotPeppers : le même cultivateur précise ailleurs ne pas y percevoir de fruité, surtout du piquant ; précision non comptée comme nouvel avis indépendant. Droits : **inspiration seule** ; lu le 2026-10-02.
+
 
 ## Fusionné depuis `pili-pili-l-authentique-africain-ardent` (2026-09-22)
 Ce que disait la fiche `pili-pili-l-authentique-africain-ardent` : **Pili Pili** = **Piri-piri** (`piri-piri` ; « pili pili » = graphie congolaise, Wikipédia) : cultivar de *C. frutescens* dérivé du malagueta, développé dans les anciennes colonies portugaises d'Afrique australe, 50 000–175 000 SHU (Wikipédia, mêmes chiffres qu'Inferno Peppers) ; petits cônes dressés de 2–4 cm vert → rouge vif, plant de 80–120 cm, base de la sauce piri-piri. **À fusionner dans `piri-piri`** (avec `african-birds-eye`).
