@@ -136,7 +136,7 @@ r/gardening, r/Chilli) en est plein ; Claude Code ne peut pas y aller.
 - Ne jamais compter un post qui rapporte l'avis de quelqu'un d'autre (« my friend says ») —
   le signaler dans `limits` ou l'ignorer.
 
-### Liste de travail (état au 2026-10-02)
+### Liste de travail (état au 2026-10-03)
 
 **Non notés ou vendeurs seuls** (grades E/D) : `aji-largo` · `canoncito-new-mexico` ·
 `habanero-mellow`.
@@ -146,7 +146,7 @@ commerciales peu documentées) : `7-pot-bubblegum` · `aji-ayuyo` ·
 `aji-finlandia` · `aji-minas-gerais` ·
 `aji-omnicolor` · `aji-white-fantasy` · `apache-f1` · `black-pearl` (ancre 2) ·
 `cascabel` · `cayennetta-f1` · `chilaca` · `cumari-do-para` · `dedo-de-mocha` ·
-`friggitello` · `gernika` · `guindilla-de-ibarra` ·
+`friggitello` · `gernika` ·
 `jalapeno-pot-a-peno` · `malagueta` · `mulato` · `numex-twilight` (ancre 1) ·
 `peperone-di-senise` · `prairie-fire` · `quickfire` · `rocoto-mini-red` ·
 `trepadeira-werner`.
@@ -241,6 +241,12 @@ Bubblegum le juge délicieux, malgré sa force. Trois fils Reddit ouverts et lus
 observations ajoutées ; Apache reste C 3 et 7 Pot Bubblegum C 2, car les avis positifs
 proviennent toujours du seul éditeur Reddit. Les fils à identification incertaine et les
 recommandations sans dégustation personnelle restent hors du calcul.
+
+Quatorzième passe : un cultivateur de piparra d’Ibarra juge cette guindilla excellente en
+pickles au vinaigre et précise la provenance de ses graines. Un fil Reddit ouvert et lu,
+une observation ajoutée ; Guindilla de Ibarra passe de C à B, score 3 inchangé. Le
+témoignage ne décrit pas le goût du fruit cru. Les autres recherches n’ont pas livré
+de couple culture et dégustation assez sûr pour entrer au calcul.
 
 ### Ce qu'on ne fait pas
 

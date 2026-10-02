@@ -19,3 +19,4 @@ Ce qu'on retient : La piparra basque du Gilda : cueillie verte, fine, 1 500 SHU 
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - Wikipédia ES « Guindilla de Ibarra » (déjà citée ci-dessus) entrée comme observation : « producto de reconocida fama entre los consumidores por su sabor y ternura ».
+- [If you could only grow 3 types of Peppers for the rest of your life?](https://www.reddit.com/r/HotPeppers/comments/1jd2b5d/if_you_could_only_grow_3_types_of_peppers_for_the/) — Reddit r/HotPeppers, anglais, fil de forum (inspiration seule) : -Dansplaining- cite la guindilla dans sa liste de culture annuelle et la juge excellente pour les pickles au vinaigre. Il précise acheter des graines vendues comme « piparra Ibarra vascas blanca ». Avis sur l'usage en pickle, sans arôme ni jugement sur le fruit cru.
