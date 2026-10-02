@@ -27,3 +27,4 @@ Ce qu'on retient : L'étoile de mer brésilienne : bords non piquants au goût d
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Die Baccatum Liga (p. 3)](https://chiliforum.hot-pain.de/threads/die-baccatum-liga.24744/page-3) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Bluesman « Apfelgeschmack ».
+- [https://www.reddit.com/r/HotPeppers/comments/iliubf/](https://www.reddit.com/r/HotPeppers/comments/iliubf/) — Reddit r/HotPeppers : MeatHead1313 apprécie personnellement le goût sucré rappelant la pomme ; la discussion distingue les couleurs. Droits : **inspiration seule** ; lu le 2026-10-02.

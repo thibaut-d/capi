@@ -15,6 +15,8 @@
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Aji Norteno](https://chiliforum.hot-pain.de/threads/aji-norteno.32331/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : sebastianblei « grüner Apfel, ohne Bitterkeit ».
+- [https://www.reddit.com/r/SalsaSnobs/comments/18777vp/](https://www.reddit.com/r/SalsaSnobs/comments/18777vp/) — Reddit r/SalsaSnobs : HaggisHunter69 l’a appréciée cette saison pour son bon goût, sans arôme précis. Droits : **inspiration seule** ; lu le 2026-10-02.
+
 
 ## Fusionné depuis `aji-norte-o` (2026-09-22)
 Ce que disait la fiche `aji-norte-o` : **Faux identifiant** (« Aji Norte-o » = **Ají Norteño**, ñ perdu dans l'URL) : ají péruvien du nord. Page Pepperworld refusée. **À fusionner dans `aji-norteno`.**

@@ -31,6 +31,8 @@ Ce qu'on retient : Baccatum « genuinely heatless » : sucré, aromatique, point
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Aji Delight](https://chiliforum.hot-pain.de/threads/aji-delight.37822/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Bhut-Head « sehr süßes und fruchtiges Baccatum-Aroma, nicht seifig » ; Patrick83 « eine Süße entwickelt, die ich so noch von keiner Capsicum kenne » ; balkonpepper, négatif cru (« völlig nichtssagend ») mais « süß und fast karamellartig » séché.
+- [https://www.reddit.com/r/HotPeppers/comments/1alxrtj/](https://www.reddit.com/r/HotPeppers/comments/1alxrtj/) — Reddit r/HotPeppers : janisthorn2 la cite parmi ses baccatum doux appréciés à grignoter au jardin ; aucun arôme propre à la variété. Droits : **inspiration seule** ; lu le 2026-10-02.
+
 
 ## Tops et flops des forums allemands (2026-09-20)
 

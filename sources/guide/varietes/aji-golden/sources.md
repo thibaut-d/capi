@@ -20,3 +20,4 @@
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Suche Hilfe bei baccatum Sortenauswahl](https://chiliforum.hot-pain.de/threads/suche-hilfe-bei-baccatum-sortenauswahl.39594/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Andi_Reas « Mein absoluter Liebling unter den Baccaten war die Aji Golden ».
+- [https://www.reddit.com/r/Peppers/comments/1dc9gtd/](https://www.reddit.com/r/Peppers/comments/1dc9gtd/) — Reddit r/Peppers : FuckingFuriousFire évoque une note de noisette après cuisson sautée ; ce jugement ne décrit pas le fruit cru. Droits : **inspiration seule** ; lu le 2026-10-02.

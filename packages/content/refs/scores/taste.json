@@ -245,14 +245,14 @@
     {
       "estimated": false,
       "cultivarId": "aji-delight",
-      "grade": "C",
+      "grade": "B",
       "score": 2,
       "label": "Correct",
       "signals": [
         "G"
       ],
-      "why": "2 — Correct · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
+      "why": "2 — Correct · cultivateur (Hot-Pain.de (forum), Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
       "descriptors": [
         "sweet",
         "fruity"
@@ -261,29 +261,31 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 1,
-      "vaguePublishers": 0,
-      "independentPublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 1,
       "observations": [
         "obs-taste-aji-delight-hotpain-pos",
-        "obs-taste-aji-delight-hotpain-neg"
+        "obs-taste-aji-delight-hotpain-neg",
+        "obs-taste-aji-delight-reddit-janisthorn2"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {
       "estimated": false,
       "cultivarId": "aji-dulce",
-      "grade": "C",
-      "score": 3,
-      "label": "Bon",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
       "signals": [
-        "P"
+        "P",
+        "G"
       ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
-      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "smoky"
       ],
@@ -291,15 +293,16 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 1,
-      "vaguePublishers": 0,
-      "independentPublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-aji-dulce-wiki"
+        "obs-taste-aji-dulce-wiki",
+        "obs-taste-aji-dulce-reddit-goldfinch82"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {
@@ -369,30 +372,31 @@
     {
       "estimated": false,
       "cultivarId": "aji-golden",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
         "G"
       ],
-      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
-      "descriptors": [],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum), Reddit r/Peppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "nutty"
+      ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 0,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-aji-golden-hotpain"
+        "obs-taste-aji-golden-hotpain",
+        "obs-taste-aji-golden-reddit-fuckingfuriousfire"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
-        "descripteurs aromatiques",
-        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {
@@ -564,14 +568,14 @@
     {
       "estimated": false,
       "cultivarId": "aji-norteno",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
         "G"
       ],
-      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum), Reddit r/SalsaSnobs)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "apple"
       ],
@@ -579,15 +583,16 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 1,
-      "vaguePublishers": 0,
-      "independentPublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-aji-norteno-hotpain"
+        "obs-taste-aji-norteno-hotpain",
+        "obs-taste-aji-norteno-reddit-haggishunter69"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {
@@ -1395,28 +1400,29 @@
     {
       "estimated": false,
       "cultivarId": "criolla-sella",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
         "G"
       ],
-      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum), Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 0,
-      "vaguePublishers": 1,
-      "independentPublishers": 1,
+      "vaguePublishers": 2,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-criolla-sella-hotpain-top10"
+        "obs-taste-criolla-sella-hotpain-top10",
+        "obs-taste-criolla-sella-reddit-little-cat-bird"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ]
@@ -3138,30 +3144,32 @@
     {
       "estimated": false,
       "cultivarId": "starfish",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
         "G"
       ],
-      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum), Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
-        "apple"
+        "apple",
+        "sweet"
       ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 1,
+      "precisePublishers": 2,
       "vaguePublishers": 0,
-      "independentPublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-starfish-hotpain-liga"
+        "obs-taste-starfish-hotpain-liga",
+        "obs-taste-starfish-reddit-meathead1313"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {

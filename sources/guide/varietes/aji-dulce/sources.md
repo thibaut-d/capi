@@ -15,3 +15,4 @@ Ce qu'on retient : Le piment doux des cuisines vénézuélienne, cubaine et port
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - Wikipédia « Ají dulce » (déjà citée ci-dessus par la campagne piments doux) entrée comme observation : « related to the habanero but with a much milder, smoky flavor ».
+- [https://www.reddit.com/r/HotPeppers/comments/k181om/](https://www.reddit.com/r/HotPeppers/comments/k181om/) — Reddit r/HotPeppers : goldfinch82 a cultivé la variété et apprécié une préparation au jerky ; goût du fruit seul non décrit. Droits : **inspiration seule** ; lu le 2026-10-02.
