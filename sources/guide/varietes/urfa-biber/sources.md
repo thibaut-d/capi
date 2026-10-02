@@ -4,6 +4,10 @@ Réputation gustative : gastronomique (épice turque, notes fumées / raisin / c
 « sweating » nocturne) ; a pris de l'ampleur à l'international dans les années 2010 quand l'Aleppo s'est
 raréfié. *Capsicum annuum*, ~7 500 SHU.
 
+## Axe « réputation gustative » (2026-10-02)
+
+- [Has anyone grown this pepper or prepared their chilis like this?](https://www.reddit.com/r/HotPeppers/comments/c9ux4n/) — Reddit r/HotPeppers, ManInTheIronPailMask, 2019 ; **inspiration seule**, lu le 2026-10-02. Cultive Urfa biber et consomme habituellement les fruits frais, qu'il décrit comme fruités, rappelant le raisin et fumés. Il n'a pas pratiqué le séchage traditionnel dans ce témoignage. Cet avis contredit l'affirmation du vendeur ci-dessous selon laquelle le profil caractéristique vient uniquement du procédé ; les deux sont conservés comme tels.
+
 ## Guides et articles
 - [Urfa biber](https://en.wikipedia.org/wiki/Urfa_biber) — Wikipédia, anglais, encyclopédie
   · Droits : **réutilisable** (CC BY-SA 4.0, attribution « Wikipedia contributors »)

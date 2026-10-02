@@ -160,7 +160,7 @@ describe('refs semenciers et notes (structure v4 § 4.7)', () => {
   it('les notes des fiches du catalogue viennent bien de ces fichiers', () => {
     const scores = loadRefs().scores;
     const reaper = scores.taste.scores.find((s) => s.cultivarId === 'carolina-reaper');
-    expect(reaper).toMatchObject({ score: 3, grade: 'C' });
+    expect(reaper).toMatchObject({ score: 3, grade: 'B' });
     // La précocité n'a pas d'observation pour cette variété : la note est absente, c'est permis.
     expect(scores.earliness.scores.some((s) => s.cultivarId === 'carolina-reaper')).toBe(false);
   });

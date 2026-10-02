@@ -113,7 +113,7 @@ describe('contenu', () => {
     // Tolérances : filtres « froid », « chaleur », « saison courte ».
     expect(reaper.tolerances).toMatchObject({ cold: 'low', heat: 'medium', shortSeason: 'low' });
     // Grade et estimée, par note, pour l'honnêteté des classements (§ 5).
-    expect(reaper.scoreMeta!.taste).toEqual({ grade: 'C', estimated: false });
+    expect(reaper.scoreMeta!.taste).toEqual({ grade: 'B', estimated: false });
     // Pas de famille sur cette fiche : le champ est absent, pas `undefined` sérialisé.
     expect(reaper.family).toBeUndefined();
     expect(JSON.stringify(reaper)).not.toContain('"family"');

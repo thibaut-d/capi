@@ -162,7 +162,7 @@ du plafond.
 
 <!-- taste-scores:start -->
 
-_Généré par `scripts/build-taste-scores.mjs` le 2026-10-01 — ne pas éditer._
+_Généré par `scripts/build-taste-scores.mjs` le 2026-10-02 — ne pas éditer._
 
 | Fiche | Grade | Score | Label | Éditeurs indép. (précis / vagues) | Forme | Descripteurs | Réserve | Il manque |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -200,7 +200,7 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-10-01 — ne pas éditer
 | black-pearl | C | 2 | Correct | 1 (1 / 0) (−1) | — | sweet, citrus | une seule source indépendante (PepperScale) ; pas de panel ni d'appellation ; avis négatif : Illinois Country Living (L. A. Jackson, 2014) | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | bulgarian-carrot | B | 3 | Bon | 2 (0 / 2) | — | — | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | canoncito-new-mexico | E | — | non noté | 0 (0 / 0) | — | — | 1 source(s) lue(s), aucune ne juge le goût (descriptif seulement) : non noté | signal O ou S ; descripteurs aromatiques |
-| carolina-reaper | C | 3 | Bon | 1 (1 / 0) | — | fruity, sweet | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
+| carolina-reaper | B | 3 | Bon | 2 (1 / 1) (−1) | — | fruity, sweet | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Reddit r/HotPeppers | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | cascabel | C | 3 | Bon | 1 (1 / 0) | dried | nutty, smoky | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | cayenne | B | 3 | Bon | 2 (0 / 2) | — | sweet | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | cayennetta-f1 | C | 3 | Bon | 1 (0 / 1) | — | — | une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
@@ -265,14 +265,14 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-10-01 — ne pas éditer
 | shishito | B | 3 | Bon | 2 (1 / 1) | — | sweet, smoky, vegetal, citrus | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | starfish | C | 3 | Bon | 1 (1 / 0) | — | apple | une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | sugar-rush-peach | B | 4 | Très bon | 3 (3 / 0) | — | sweet, fruity, vegetal, tropical | 3 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; un signal O ou S pour 5 |
-| sugar-rush-stripey | C | 3 | Bon | 1 (0 / 1) | — | — | une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
+| sugar-rush-stripey | B | 3 | Bon | 2 (1 / 1) | — | sweet | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | sweet-banana | C | 3 | Bon | 1 (0 / 1) | — | — | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | tabasco | B | 4 | Très bon | 2 (1 / 1) | — | sweet, smoky, fruity | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | thai-hot | B | 4 | Très bon | 2 (2 / 0) | — | fruity, earthy | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | trepadeira-werner | C | 2 | Correct | 1 (0 / 1) (−1) | — | — | une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | trinidad-moruga-scorpion | C | 3 | Bon | 1 (1 / 0) | — | fruity, sweet | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | trinidad-perfume | B | 3 | Bon | 2 (2 / 0) | — | citrus, smoky, tropical, melon, fruity | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
-| urfa-biber | C | 3 | Bon | 1 (1 / 0) | dried | smoky, raisin, chocolate, sweet | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
+| urfa-biber | B | 4 | Très bon | 2 (2 / 0) | — | smoky, raisin, chocolate, sweet, fruity | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 
 <!-- taste-scores:end -->
 

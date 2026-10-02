@@ -1,7 +1,7 @@
 {
   "axis": "TASTE_REPUTATION",
   "generatedFrom": "docs/content/taste-reputation-evidence.json",
-  "generatedOn": "2026-10-01",
+  "generatedOn": "2026-10-02",
   "generator": "scripts/build-taste-scores.mjs",
   "rule": "scores.taste = ce fichier ; ne jamais éditer à la main",
   "scores": [
@@ -1091,14 +1091,15 @@
     {
       "estimated": false,
       "cultivarId": "carolina-reaper",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
-        "P"
+        "P",
+        "G"
       ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
-      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Reddit r/HotPeppers",
       "descriptors": [
         "fruity",
         "sweet"
@@ -1107,15 +1108,17 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 1,
-      "vaguePublishers": 0,
-      "independentPublishers": 1,
-      "negativePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 1,
       "observations": [
-        "obs-taste-carolina-reaper-wiki"
+        "obs-taste-carolina-reaper-wiki",
+        "obs-taste-carolina-reaper-reddit-rockclimber510",
+        "obs-taste-carolina-reaper-reddit-wrwmarks"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {
@@ -3161,30 +3164,33 @@
     {
       "estimated": false,
       "cultivarId": "sugar-rush-stripey",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
         "G"
       ],
-      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation",
-      "descriptors": [],
-      "freeDescriptors": [],
+      "why": "3 — Bon · cultivateur (Hot-Pain.de (forum), Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "descriptors": [
+        "sweet"
+      ],
+      "freeDescriptors": [
+        "grape"
+      ],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 0,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-sugar-rush-stripey-hp2025"
+        "obs-taste-sugar-rush-stripey-hp2025",
+        "obs-taste-sugar-rush-stripey-reddit-thewildhamburger"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
-        "descripteurs aromatiques",
-        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {
@@ -3381,36 +3387,39 @@
     {
       "estimated": false,
       "cultivarId": "urfa-biber",
-      "grade": "C",
-      "score": 3,
-      "label": "Bon",
+      "grade": "B",
+      "score": 4,
+      "label": "Très bon",
       "signals": [
         "P",
+        "G",
         "V"
       ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · semencier (Tradewinds Fruit, Red Dragon Seeds)",
-      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Reddit r/HotPeppers) · semencier (Tradewinds Fruit, Red Dragon Seeds)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "smoky",
         "raisin",
         "chocolate",
-        "sweet"
+        "sweet",
+        "fruity"
       ],
       "freeDescriptors": [],
-      "reputedForm": "dried",
+      "reputedForm": null,
       "variants": [],
-      "precisePublishers": 1,
+      "precisePublishers": 2,
       "vaguePublishers": 0,
-      "independentPublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-urfa-wiki",
         "obs-taste-urfa-tradewinds",
-        "obs-taste-urfa-reddragon"
+        "obs-taste-urfa-reddragon",
+        "obs-taste-urfa-biber-reddit-manintheironpailmask"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     }
   ]

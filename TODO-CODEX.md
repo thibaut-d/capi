@@ -165,6 +165,11 @@ contre l'ancre confirmée par le propriétaire ; les avis sont consignés dans s
 restent hors du JSON de preuves jusqu'à décision. Habanero Mellow, Quickfire et Pot-a-Peño : aucune
 dégustation vérifiable trouvée dans cette passe.
 
+Passe suivante du même jour : Urfa biber frais (grade C → B, score 3 → 4), Carolina Reaper (un avis
+positif et un négatif, grade C → B, score 3 inchangé), Sugar Rush Stripey (grade C → B, score 3
+inchangé). Quatre observations de plus, trois fils ouverts et lus. Le fil sur Peperone di Senise
+parle de culture et de préparations prévues, sans dégustation achevée : aucune observation ajoutée.
+
 ### Ce qu'on ne fait pas
 
 - Pas de note écrite à la main, nulle part : la note sort du script.

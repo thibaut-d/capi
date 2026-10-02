@@ -10,7 +10,8 @@
 
 ## Axe « réputation gustative » (2026-09-19)
 
-Score dérivé **3 C**. [Carolina Reaper](https://en.wikipedia.org/wiki/Carolina_Reaper) — Wikipédia, anglais (CC BY-SA 4.0) : « described as having a fruity taste, with the initial bite being sweet and then immediately turning to molten lava » ; record Guinness 2017 (1 641 183 SHU en moyenne de lot) jusqu'à Pepper X en 2023. Pepper Geek (carolina-reaper) : page renvoyée en image, illisible pour l'agent.
+Score dérivé par `scripts/build-taste-scores.mjs`. [Carolina Reaper](https://en.wikipedia.org/wiki/Carolina_Reaper) — Wikipédia, anglais (CC BY-SA 4.0) : « described as having a fruity taste, with the initial bite being sweet and then immediately turning to molten lava » ; record Guinness 2017 (1 641 183 SHU en moyenne de lot) jusqu'à Pepper X en 2023. Pepper Geek (carolina-reaper) : page renvoyée en image, illisible pour l'agent.
+- [(unpopular?) opinion: Carolina Reapers have a bad flavor](https://www.reddit.com/r/HotPeppers/comments/182cx3q/) — Reddit r/HotPeppers, 2023 ; **inspiration seule**, lu le 2026-10-02. rockclimber510 trouve son propre Reaper exceptionnel ; wrwmarks a cultivé des Reapers et rejette le goût du fruit frais tout en appréciant certaines sauces. Deux avis indépendants de polarité opposée dans le même fil, conservés séparément dans les preuves.
 
 ## Tops et flops des forums allemands (2026-09-20)
 

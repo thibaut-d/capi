@@ -1,5 +1,9 @@
 # Sources — sugar-rush-stripey
 
+## Axe « réputation gustative » (2026-10-02)
+
+- [Sugar Rush Stripey](https://www.reddit.com/r/HotPeppers/comments/1ufsj3x/sugar_rush_stripey/) — Reddit r/HotPeppers, TheWildHamburger, 2026 ; **inspiration seule**, lu le 2026-10-02. Cultive et mange ses fruits striés ; douceur très marquée, arrière-goût de raisin. La comparaison à la pomme verte concerne le degré de douceur, pas un arôme de pomme. Il propose un partage de graines entre membres, sans vente commerciale constatée.
+
 ## Images
 - [File:Sugar Rush Stripey pepper (Capsicum baccatum).jpg](https://commons.wikimedia.org/wiki/File:Sugar_Rush_Stripey_pepper_(Capsicum_baccatum).jpg) — LlewellynTheLast (2026)
   · **Licence : CC BY-SA 4.0** (réutilisable avec attribution)

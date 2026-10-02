@@ -23,7 +23,7 @@
   "related": ["7-pot-primo", "trinidad-moruga-scorpion", "pepper-x"],
 
   "scores": {
-    "taste": { "score": 3, "label": { "fr": "Bon" }, "why": { "fr": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)" }, "grade": "C", "caveat": { "fr": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation" }, "estimated": false },
+    "taste": { "score": 3, "label": { "fr": "Bon" }, "why": { "fr": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Reddit r/HotPeppers)" }, "grade": "B", "caveat": { "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Reddit r/HotPeppers" }, "estimated": false },
     "heat": { "score": 5, "label": { "fr": "Superhot" }, "why": { "fr": "1,4–2,2 M SHU mesurés (Winthrop 2013)" }, "grade": "A", "caveat": null, "estimated": false },
     "ease": { "score": 2, "label": { "fr": "Délicat" }, "why": { "fr": "2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Chili-Pepper.de (forum), Hot-Pain.de (forum)) −1" }, "grade": "B", "caveat": { "fr": "ce qui peut mal tourner : Mark (flop 2019) : Ertrag dieses Jahr ziemlich schlecht / torky (flop) : mieser Ertrag … sehr viel Platzbedarf" }, "estimated": false },
     "productivity": { "score": 2, "label": { "fr": "Peu productif" }, "why": { "fr": "2 — Peu productif · tendance « peu productif » (Chili-Pepper.de (forum), Hot-Pain.de (forum))" }, "grade": "C", "caveat": { "fr": "aucun comptage, seulement une tendance" }, "estimated": false },
@@ -62,15 +62,15 @@
 
   "evidence": {
     "tasteReputation": {
-      "grade": "C",
-      "signals": ["P"],
-      "independentPublishers": 1,
+      "grade": "B",
+      "signals": ["P", "G"],
+      "independentPublishers": 2,
       "descriptors": ["fruity", "sweet"],
       "reputedForm": null,
       "variants": [],
       "estimated": false,
-      "observations": ["obs-taste-carolina-reaper-wiki"],
-      "caveat": { "fr": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation" }
+      "observations": ["obs-taste-carolina-reaper-wiki", "obs-taste-carolina-reaper-reddit-rockclimber510", "obs-taste-carolina-reaper-reddit-wrwmarks"],
+      "caveat": { "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Reddit r/HotPeppers" }
     }
   },
 
