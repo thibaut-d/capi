@@ -149,27 +149,28 @@ ul { margin: 0; padding: 0; list-style: none; }
 .icon[data-icon='magnifier']::before { content: '🔍'; }
 .icon[data-icon='dna']::before { content: '🧬'; }
 .icon[data-icon='glossary']::before { content: '🔤'; }
-/* Arômes de la carte (§ 3) : un glyphe par étiquette de `taste.aromas.tags`, le mot reste à côté. */
-.icon[data-icon='aroma-fruity']::before { content: '🍑'; }
-.icon[data-icon='aroma-floral']::before { content: '🌸'; }
-.icon[data-icon='aroma-sweet']::before { content: '🍬'; }
-.icon[data-icon='aroma-citrus']::before { content: '🍋'; }
-.icon[data-icon='aroma-tropical']::before { content: '🍍'; }
-.icon[data-icon='aroma-smoky']::before { content: '🔥'; }
-.icon[data-icon='aroma-vegetal']::before { content: '🌿'; }
-.icon[data-icon='aroma-earthy']::before { content: '🍄'; }
-.icon[data-icon='aroma-herbal']::before { content: '🌱'; }
-.icon[data-icon='aroma-chocolate']::before { content: '🍫'; }
-.icon[data-icon='aroma-cinnamon']::before { content: '🥧'; }
-.icon[data-icon='aroma-nutty']::before { content: '🌰'; }
-.icon[data-icon='aroma-berry']::before { content: '🫐'; }
-.icon[data-icon='aroma-apple']::before { content: '🍎'; }
-.icon[data-icon='aroma-melon']::before { content: '🍈'; }
-.icon[data-icon='aroma-cucumber']::before { content: '🥒'; }
-.icon[data-icon='aroma-raisin']::before { content: '🍇'; }
-.icon[data-icon='aroma-tomato']::before { content: '🍅'; }
-.icon[data-icon='aroma-cumin']::before { content: '🫘'; }
-.icon[data-icon='aroma-hay']::before { content: '🌾'; }
+/* Arômes : même silhouette SVG en couleur ou en monochrome recolorable. */
+.icon[data-icon^='aroma-']::before { content: ''; display: block; width: 1.75rem; height: 1.75rem; background: center / contain no-repeat var(--aroma-icon); }
+.icon[data-icon='aroma-fruity'] { --aroma-icon: url('../assets/aromas/fruity-color.svg'); }
+.icon[data-icon='aroma-floral'] { --aroma-icon: url('../assets/aromas/floral-color.svg'); }
+.icon[data-icon='aroma-sweet'] { --aroma-icon: url('../assets/aromas/sweet-color.svg'); }
+.icon[data-icon='aroma-citrus'] { --aroma-icon: url('../assets/aromas/citrus-color.svg'); }
+.icon[data-icon='aroma-tropical'] { --aroma-icon: url('../assets/aromas/tropical-color.svg'); }
+.icon[data-icon='aroma-smoky'] { --aroma-icon: url('../assets/aromas/smoky-color.svg'); }
+.icon[data-icon='aroma-vegetal'] { --aroma-icon: url('../assets/aromas/vegetal-color.svg'); }
+.icon[data-icon='aroma-earthy'] { --aroma-icon: url('../assets/aromas/earthy-color.svg'); }
+.icon[data-icon='aroma-herbal'] { --aroma-icon: url('../assets/aromas/herbal-color.svg'); }
+.icon[data-icon='aroma-chocolate'] { --aroma-icon: url('../assets/aromas/chocolate-color.svg'); }
+.icon[data-icon='aroma-cinnamon'] { --aroma-icon: url('../assets/aromas/cinnamon-color.svg'); }
+.icon[data-icon='aroma-nutty'] { --aroma-icon: url('../assets/aromas/nutty-color.svg'); }
+.icon[data-icon='aroma-berry'] { --aroma-icon: url('../assets/aromas/berry-color.svg'); }
+.icon[data-icon='aroma-apple'] { --aroma-icon: url('../assets/aromas/apple-color.svg'); }
+.icon[data-icon='aroma-melon'] { --aroma-icon: url('../assets/aromas/melon-color.svg'); }
+.icon[data-icon='aroma-cucumber'] { --aroma-icon: url('../assets/aromas/cucumber-color.svg'); }
+.icon[data-icon='aroma-raisin'] { --aroma-icon: url('../assets/aromas/raisin-color.svg'); }
+.icon[data-icon='aroma-tomato'] { --aroma-icon: url('../assets/aromas/tomato-color.svg'); }
+.icon[data-icon='aroma-cumin'] { --aroma-icon: url('../assets/aromas/cumin-color.svg'); }
+.icon[data-icon='aroma-hay'] { --aroma-icon: url('../assets/aromas/hay-color.svg'); }
 
 /* ————————————————————————————————————————————————————————————————————————
    Fiche variété (maquette `docs/design/mockups/variete-fiche-longue.html`)
