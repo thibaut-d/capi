@@ -19,3 +19,9 @@ Ce qu'on retient : Piment doux ukrainien en cœur pointu de 8-10 cm, chair très
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Best Tasting Pepper Varieties](https://peppergeek.com/best-tasting-peppers/) — Pepper Geek, anglais, liste éditoriale (inspiration seule) : « Lesya — Sweet and juicy ».
+
+### Dégustation de cultivateur Reddit (lue le 2026-10-02)
+
+- [Ultimate Sweet Pepper Showdown](https://www.reddit.com/r/vegetablegardening/comments/1wqp66q/ultimate_sweet_pepper_showdown/) — Reddit r/vegetablegardening, anglais, retour de culture personnelle
+  · Droits : **inspiration seule** (© auteurs Reddit)
+  · Ce qu'on y prend : `ShipDit1000` juge la saveur de sa Lesya supérieure à celle des autres piments doux qu'il a goûtés. Il n'a récolté que trois fruits en une saison à Salt Lake City ; constat sur son plant, sans généralisation de productivité. Il ne décrit ni arôme précis ni mode de dégustation. Dans le même fil, d'autres personnes décrivent des formes orange, pourpre ou rouge : ces avis ne sont pas attribués à la récolte de `ShipDit1000`.

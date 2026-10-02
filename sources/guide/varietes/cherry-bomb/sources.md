@@ -16,3 +16,12 @@ Aucune observation derrière une fenêtre dans le corpus : la variété est ici 
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [PepperScale — cherry-bomb-pepper](https://www.pepperscale.com/cherry-bomb-pepper/) — PepperScale, anglais (inspiration seule) : « There's a sweetness to Cherry Bomb peppers that's quite delectable » ; 2 500-5 000 SHU ; à farcir, à mariner.
+
+### Avis de cultivateurs Reddit (lus le 2026-10-02)
+
+- [Ok so these came out of a pack of red bell peppers](https://www.reddit.com/r/HotPeppers/comments/1gzwfm5/) — Reddit r/HotPeppers, anglais, forum
+  · Droits : **inspiration seule** (© auteurs Reddit)
+  · Ce qu'on y prend : `Unresentful_Cynic`, qui cultive plusieurs Cherry Bomb chaque année, dit que la première bouchée est plus sucrée qu'un jalapeño, avec moins de piquant. Le plant de l'auteur du fil vient d'un sachet mal étiqueté ; il n'est pas pris comme preuve de l'identité de Cherry Bomb.
+- [Peppers you wouldn’t grow again](https://www.reddit.com/r/HotPeppers/comments/1t2dl31/) — Reddit r/HotPeppers, anglais, forum
+  · Droits : **inspiration seule** (© auteurs Reddit)
+  · Ce qu'on y prend : `DignansOut` ne recommanderait pas sa Cherry Bomb : saveur jugée médiocre, trop de graines. Culture personnelle implicite dans ce fil, stade et préparation non précisés. Les deux fils appartiennent au même forum et comptent comme un éditeur dans le calcul.

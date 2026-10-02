@@ -190,6 +190,12 @@ décrits comme fruités, sucrés ou citronnés ; le stade jaune à demi mûr est
 Grade C → B, score 2 inchangé car l'avis négatif indépendant de Hot-Pain.de demeure. Les trois
 fils Reddit comptent pour un seul éditeur dans le calcul ; références recalculées.
 
+Sixième passe : Lesya, un cultivateur juge le goût exceptionnel pour un piment doux, sans arôme
+nommé ; grade C → B, score 3 inchangé. Cherry Bomb, deux cultivateurs aux avis divergents
+(première bouchée sucrée contre saveur médiocre et beaucoup de graines) ; grade C → B, score
+3 → 2 selon la règle des avis négatifs. Trois fils Reddit ouverts et lus, sans extrapoler le
+faible rendement du plant de Lesya à la variété entière.
+
 ### Ce qu'on ne fait pas
 
 - Pas de note écrite à la main, nulle part : la note sort du script.

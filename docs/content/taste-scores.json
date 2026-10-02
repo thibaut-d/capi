@@ -1229,30 +1229,33 @@
     {
       "estimated": false,
       "cultivarId": "cherry-bomb",
-      "grade": "C",
-      "score": 3,
-      "label": "Bon",
+      "grade": "B",
+      "score": 2,
+      "label": "Correct",
       "signals": [
-        "E"
+        "E",
+        "G"
       ],
-      "why": "3 — Bon · site spécialisé (PepperScale)",
-      "caveat": "une seule source indépendante (PepperScale) ; pas de panel ni d'appellation",
+      "why": "2 — Correct · site spécialisé (PepperScale) · cultivateur (Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Reddit r/HotPeppers",
       "descriptors": [
         "sweet"
       ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 1,
+      "precisePublishers": 2,
       "vaguePublishers": 0,
-      "independentPublishers": 1,
-      "negativePublishers": 0,
+      "independentPublishers": 2,
+      "negativePublishers": 1,
       "observations": [
-        "obs-taste-cherry-bomb-pepperscale"
+        "obs-taste-cherry-bomb-pepperscale",
+        "obs-taste-cherry-bomb-reddit-unresentfulcynic",
+        "obs-taste-cherry-bomb-reddit-dignansout"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {
@@ -2150,14 +2153,15 @@
     {
       "estimated": false,
       "cultivarId": "lesya",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
-        "E"
+        "E",
+        "G"
       ],
-      "why": "3 — Bon · site spécialisé (Pepper Geek)",
-      "caveat": "une seule source indépendante (Pepper Geek) ; pas de panel ni d'appellation",
+      "why": "3 — Bon · site spécialisé (Pepper Geek) · cultivateur (Reddit r/vegetablegardening)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "sweet"
       ],
@@ -2165,15 +2169,16 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 1,
-      "vaguePublishers": 0,
-      "independentPublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-lesya-peppergeek"
+        "obs-taste-lesya-peppergeek",
+        "obs-taste-lesya-reddit-shipdit1000"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {
