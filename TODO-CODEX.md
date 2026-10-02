@@ -136,24 +136,25 @@ r/gardening, r/Chilli) en est plein ; Claude Code ne peut pas y aller.
 - Ne jamais compter un post qui rapporte l'avis de quelqu'un d'autre (« my friend says ») —
   le signaler dans `limits` ou l'ignorer.
 
-### Liste de travail (état au 2026-09-19, du plus urgent au moins urgent)
+### Liste de travail (état au 2026-10-02)
 
-**Non notés ou vendeurs seuls** (grade E/D — une seule vraie source suffit à les débloquer) :
-`prairie-fire` · `cayenne` · `habanero-mellow` (Fatalii) · `apache-f1` · `bishops-crown`
-(« Bishop's Crown », « Christmas Bell ») · `corno-di-toro` · `cumari-do-para`.
+**Non notés ou vendeurs seuls** (grades E/D) : `aji-largo` · `canoncito-new-mexico` ·
+`habanero-mellow`.
 
-**Une seule source indépendante** (grade C — la deuxième fait passer à B, la troisième donne +1) :
-`aji-mango` (avis partagés en Allemagne : la sélection est-elle stable ?) · `bahamian-goat` ·
-`sugar-rush-peach` · `trinidad-perfume` · `habanero-chocolate` · `fatalii` · `scotch-bonnet` (MoA en
-particulier) · `lemon-drop-aji-limon` · `jalapeno-pot-a-peno` · `quickfire` · `carolina-reaper` ·
-`bhut-jolokia` · `serrano` · `poblano-ancho` · `peperone-di-senise` · `urfa-biber` · `malagueta` ·
-`fish-pepper` · `biquinho-yellow` · `black-pearl` (ancre 2 : chercher aussi les avis négatifs) ·
-`numex-twilight` (ancre 1 : idem).
+**Une seule source indépendante ou un seul éditeur positif** (grade C ; priorité aux fiches
+commerciales peu documentées) : `7-pot-bubblegum` · `aji-ayuyo` · `aji-delight` · `aji-dulce` ·
+`aji-fantasy-stripey` · `aji-finlandia` · `aji-golden` · `aji-minas-gerais` · `aji-norteno` ·
+`aji-omnicolor` · `aji-white-fantasy` · `anaheim` · `apache-f1` · `black-pearl` (ancre 2) ·
+`cascabel` · `cayennetta-f1` · `chilaca` · `criolla-sella` · `cumari-do-para` · `dedo-de-mocha` ·
+`dorset-naga` · `friggitello` · `gernika` · `guajillo` · `guindilla-de-ibarra` ·
+`jalapeno-pot-a-peno` · `madame-jeanette` · `malagueta` · `mulato` · `numex-twilight` (ancre 1) ·
+`peperone-di-senise` · `piri-piri` · `prairie-fire` · `quickfire` · `rocoto-mini-red` ·
+`santa-fe-grande` · `starfish` · `sweet-banana` · `trepadeira-werner` ·
+`trinidad-moruga-scorpion`.
 
-**Classiques du backlog sans aucune observation** (créer le dossier si besoin) : Aji Cristal,
-Aji Fantasy, Aji Pineapple, Sugar Rush Amarillo / Stripey, 7 Pot Yellow, Trinidad Moruga Scorpion,
-Naga Morich, Hungarian Hot Wax, Bulgarian Carrot, Thai Hot, Shishito, Peppadew, Rocotos (Canario,
-Mini Red, Montúfar), Aji Habanero, Aji Jobito, Aji Delight, Habanada, Peach Bhut, 7 Pot Brain Strain.
+Cette liste reprend les grades du fichier généré `docs/content/taste-scores.json`. Les fiches
+déjà passées à B n'y figurent plus. Pour `black-pearl` et `numex-twilight`, conserver les ancres
+validées et consigner les témoignages contradictoires sans forcer leur note.
 
 **Fils généraux à dépouiller** (chaque avis va sur la variété qu'il concerne) : « best tasting
 pepper you've grown », « most flavorful chinense / baccatum », « overrated peppers », « peppers
@@ -202,6 +203,11 @@ Septième passe : Aji Jobito goûté cru par un cultivateur et Aji Rico F1 dégu
 personnelle. Deux fils Reddit ouverts et lus ; les deux grades passent de C à B, notes 3 inchangées.
 La description « charnue » de l'Aji Rico par le cultivateur diffère de « paroi fine » chez AAS ;
 la divergence reste visible dans le `sources.md`.
+
+Huitième passe : 7 Pot Yellow, note citronnée décrite par un cultivateur avec une réserve sur la
+maturité ; Naga Morich, appréciation favorable d'un cultivateur sans arôme nommé. Deux fils Reddit
+ouverts et lus ; les deux grades passent de C à B, notes 3 inchangées. La liste de travail ci-dessus
+a été alignée sur les grades recalculés.
 
 ### Ce qu'on ne fait pas
 
