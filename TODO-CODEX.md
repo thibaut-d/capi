@@ -143,7 +143,7 @@ r/gardening, r/Chilli) en est plein ; Claude Code ne peut pas y aller.
 
 **Une seule source indépendante ou un seul éditeur positif** (grade C ; priorité aux fiches
 commerciales peu documentées) : `7-pot-bubblegum` · `aji-ayuyo` ·
-`aji-fantasy-stripey` · `aji-finlandia` · `aji-minas-gerais` ·
+`aji-finlandia` · `aji-minas-gerais` ·
 `aji-omnicolor` · `aji-white-fantasy` · `apache-f1` · `black-pearl` (ancre 2) ·
 `cascabel` · `cayennetta-f1` · `chilaca` · `cumari-do-para` · `dedo-de-mocha` ·
 `friggitello` · `gernika` · `guindilla-de-ibarra` ·
@@ -227,6 +227,13 @@ Piri Piri passent de C à B, score 3 inchangé ; Anaheim garde un avis négatif 
 Aji White Fantasy reste C, score 2 : le nouvel avis favorable vient encore du même
 éditeur Reddit que les avis précédents, et l’avis négatif demeure. La provenance des
 Sweet Banana étiquetés jalapeño est signalée comme incertaine.
+
+Douzième passe : Aji Fantasy Stripey et 7 Pot Bubblegum, deux dégustations après culture
+dans deux fils Reddit ouverts et lus. La forme rayée d’Aji Fantasy passe de C à B, score 2
+inchangé ; les avis sur les formes blanche et crème restent distingués. 7 Pot Bubblegum
+reste C mais passe de 1 à 2 : un avis favorable sur des fruits cultivés contredit l’avis
+négatif antérieur sur les « Bubblegumsorten ». Les autres recherches de cette passe
+n’ont pas donné de témoignage de culture et dégustation suffisamment attribuable à une lignée.
 
 ### Ce qu'on ne fait pas
 

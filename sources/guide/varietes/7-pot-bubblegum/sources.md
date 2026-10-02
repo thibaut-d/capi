@@ -5,6 +5,7 @@
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 
 Superhot du backlog (7 Pot Bubblegum). - [2019: Welche Sorten waren Top und welche ein Flop?](https://chili-pepper.de/threads/2019-welche-sorten-waren-top-und-welche-ein-flop.1237/) — Chili-Pepper.de, allemand, fil de forum (inspiration seule) : Lemon Dropper (flop) « Bubblegumsorten — total bitter und hatten fast nichts an Aroma » — premier signal négatif sur un superhot ; score dérivé 1 C.
+- [Do 7pots hit differently for anyone else?](https://www.reddit.com/r/HotPeppers/comments/1mszghb/do_7pots_hit_differently_for_anyone_else/) — Reddit r/HotPeppers, anglais, fil de forum (inspiration seule) : Official11thFret a cultivé et dégusté son premier 7 Pot Bubblegum, jugé délicieux. La couleur ou sous-lignée n'est pas précisée. Son expérience personnelle de la force du piment ne décrit pas une propriété gustative générale de la lignée.
 
 ## Fusionné depuis `7-pot-bbg` (2026-09-22)
 Ce que disait la fiche `7-pot-bbg` : **7 Pot BBG White** = forme blanche du **7 Pot Bubblegum** (calice « saignant » de la lignée BBG) : *C. chinense* aux fruits trapus bosselés blanc-crème (rosissant parfois) à calice et pédoncule rougis, agrumes-fruité, 800 000–1 000 000+ SHU annoncés ; sauces blanches. **À fusionner dans `7-pot-bubblegum`** (forme white).

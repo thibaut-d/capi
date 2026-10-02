@@ -9,25 +9,30 @@
       "estimated": false,
       "cultivarId": "7-pot-bubblegum",
       "grade": "C",
-      "score": 1,
-      "label": "Pour le piquant",
-      "signals": [],
-      "why": "1 — Pour le piquant · avis négatif seulement (Chili-Pepper.de (forum))",
-      "caveat": "un seul avis indépendant, négatif (Chili-Pepper.de (forum))",
+      "score": 2,
+      "label": "Correct",
+      "signals": [
+        "G"
+      ],
+      "why": "2 — Correct · cultivateur (Reddit r/HotPeppers)",
+      "caveat": "une seule source indépendante (Reddit r/HotPeppers) ; pas de panel ni d'appellation ; avis négatif : Chili-Pepper.de (forum)",
       "descriptors": [],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 0,
-      "vaguePublishers": 0,
-      "independentPublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
       "negativePublishers": 1,
       "observations": [
-        "obs-taste-7-pot-bubblegum-cpde2019"
+        "obs-taste-7-pot-bubblegum-cpde2019",
+        "obs-taste-7-pot-bubblegum-reddit-official11thfret"
       ],
       "missing": [
         "signal O ou S",
-        "descripteurs aromatiques"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ]
     },
     {
@@ -308,35 +313,38 @@
     {
       "estimated": false,
       "cultivarId": "aji-fantasy-stripey",
-      "grade": "C",
+      "grade": "B",
       "score": 2,
       "label": "Correct",
       "signals": [
         "G"
       ],
-      "why": "2 — Correct · cultivateur (Chili-Pepper.de (forum))",
-      "caveat": "une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; profil différent selon la forme (forme crème / blanche / forme blanche)",
-      "descriptors": [],
+      "why": "2 — Correct · cultivateur (Chili-Pepper.de (forum), Reddit r/PepperLovers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; profil différent selon la forme (forme crème / blanche / forme blanche / Stripey)",
+      "descriptors": [
+        "sweet",
+        "fruity"
+      ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [
         "forme crème / blanche",
-        "forme blanche"
+        "forme blanche",
+        "Stripey"
       ],
-      "precisePublishers": 0,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 1,
       "observations": [
         "obs-taste-aji-fantasy-cpde2019",
         "obs-taste-aji-fantasy-hotpain-2020",
-        "obs-taste-aji-fantasy-hotpain-auswahl"
+        "obs-taste-aji-fantasy-hotpain-auswahl",
+        "obs-taste-aji-fantasy-stripey-reddit-dakoko"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
-        "descripteurs aromatiques",
-        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {
