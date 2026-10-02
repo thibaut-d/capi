@@ -32,9 +32,11 @@ seront rédigées.
 
 ### Pictogrammes des arômes (vocabulaire `aromaTag`, décision 2026-09-19)
 
-Vingt pictos pleins, même famille graphique que le design system, un par tag, avec le mot d'enfant
-qui s'affiche dessous. Format : SVG monochrome + variante colorée ; chemin `src/assets/aromas/<tag>.svg`
-(à confirmer quand le socle existera). Le mot d'enfant est le libellé français, jamais le tag.
+**Terminé le 2026-10-02.** Vingt pictos pleins, un par tag, avec le mot d'enfant affiché à côté.
+Chaque picto a un SVG monochrome et une variante colorée dans
+`apps/web/src/assets/aromas/<tag>.svg` et `<tag>-color.svg`. Les variantes colorées remplacent
+les emoji sur les cartes de variétés ; contrôle visuel effectué sur une page mobile à 28 px.
+Le mot d'enfant est le libellé français, jamais le tag.
 
 | Tag | Mot d'enfant | Picto (idée) |
 | --- | --- | --- |
