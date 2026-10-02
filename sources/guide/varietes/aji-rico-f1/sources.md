@@ -18,6 +18,10 @@ SHU mesuré ; parentage ; photo libre.
 ## Axes précocité et goût (2026-09-19)
 - [Pepper Aji Rico F1](https://all-americaselections.org/product/pepper-aji-rico/) — All-America Selections, anglais, fiche de lauréat (inspiration seule) : 50-55 j vert / 70-75 j rouge depuis la plantation ; 75-90 cm ; « The first of its kind: a hybrid hot pepper from the Capsicum baccatum species that matures early for short-season production » ; juges « Crispy and thin-walled with a warm level of heat ».
 
+- [Which variety of hot peppers that you grew this year will you definitely grow again?](https://www.reddit.com/r/HotPeppers/comments/17ci5e6/) — Reddit r/HotPeppers, anglais, retour de culture de `esobofh`, lu le 2026-10-02
+  · Droits : **inspiration seule** (© auteur Reddit)
+  · Ce qu'on y prend : récolte personnelle 2023 à Vancouver ; goût jugé remarquable et envie d'en recultiver. Il décrit une chair croquante et charnue, sans arôme précis ni mode de dégustation. Cette impression de chair charnue contraste avec la paroi fine décrite par AAS : les deux formulations sont conservées sans en déduire une épaisseur. Son comptage de fruits appartient à son seul jardin et n'est pas généralisé.
+
 ## Fusionné depuis `aji-rico-bulk-min-500` (2026-09-22)
 Ce que disait la fiche `aji-rico-bulk-min-500` : **Faux identifiant** : sachet vrac (≥ 500 graines) de l'**Aji Rico F1** (hybride AAS 2017, Seeds by Design). **À fusionner dans `aji-rico-f1`.**
 - [Aji Rico (Bulk Seeds, min. 500 seeds)](https://fataliiseeds.net/product/aji-rico-bulk-seeds-min-500-seeds/) — Fatalii Seeds (Jukka Kilpinen, Finlande), fiche de conditionnement vrac (niveau D)

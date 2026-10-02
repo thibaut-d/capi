@@ -198,6 +198,11 @@ nommé ; grade C → B, score 3 inchangé. Cherry Bomb, deux cultivateurs aux av
 3 → 2 selon la règle des avis négatifs. Trois fils Reddit ouverts et lus, sans extrapoler le
 faible rendement du plant de Lesya à la variété entière.
 
+Septième passe : Aji Jobito goûté cru par un cultivateur et Aji Rico F1 dégusté après une récolte
+personnelle. Deux fils Reddit ouverts et lus ; les deux grades passent de C à B, notes 3 inchangées.
+La description « charnue » de l'Aji Rico par le cultivateur diffère de « paroi fine » chez AAS ;
+la divergence reste visible dans le `sources.md`.
+
 ### Ce qu'on ne fait pas
 
 - Pas de note écrite à la main, nulle part : la note sort du script.

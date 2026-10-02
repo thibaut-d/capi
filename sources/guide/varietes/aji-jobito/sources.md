@@ -32,3 +32,7 @@ Ce qu'on retient : Chinense vénézuélien sans piquant (≈ 500 SHU), tout l'ar
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Aji Jobito](https://chili-pepper.de/threads/aji-jobito.2218/) — Chili-Pepper.de, allemand, fil de forum (inspiration seule) : Bernd « süß und fruchtig, leicht nach chinense ».
+
+- [Tasty peppers without being too spicy](https://www.reddit.com/r/HotPeppers/comments/j1jb96/) — Reddit r/HotPeppers, anglais, cultivateur `L_Flay`, lu le 2026-10-02
+  · Droits : **inspiration seule** (© auteur Reddit)
+  · Ce qu'on y prend : Aji Jobito cultivé et goûté cru ; jugé très bon, avec une odeur rappelant les piments très forts. La sauce prévue n'avait pas été faite et ne constitue pas une dégustation.
