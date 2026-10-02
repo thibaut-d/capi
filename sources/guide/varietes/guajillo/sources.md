@@ -15,3 +15,4 @@ Ce qu'on retient : Le second piment séché du Mexique après l'ancho : mirasol 
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Guajillo chili](https://en.wikipedia.org/wiki/Guajillo_chili) — Wikipédia, anglais (CC BY-SA 4.0) : « generally defined as sweet and somewhat fruity » ; carne adobada, pambazos, mole ; 2 500-5 000 SHU (forme séchée).
+- [What essential variety do you grow every year?](https://www.reddit.com/r/HotPeppers/comments/1j4dyn3/) — Reddit r/HotPeppers, anglais (inspiration seule), lu le 2026-10-02 : Fast_Hands_Lou recommande Guajillo pour sa saveur fruitée et ses usages au séchage, rôtissage ou fumage. La question porte sur les variétés cultivées régulièrement, mais sa réponse ne détaille ni récolte propre ni préparation précise ; à lire comme un avis personnel de culture, pas comme une mesure.

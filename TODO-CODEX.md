@@ -146,11 +146,10 @@ commerciales peu documentées) : `7-pot-bubblegum` · `aji-ayuyo` · `aji-deligh
 `aji-fantasy-stripey` · `aji-finlandia` · `aji-golden` · `aji-minas-gerais` · `aji-norteno` ·
 `aji-omnicolor` · `aji-white-fantasy` · `anaheim` · `apache-f1` · `black-pearl` (ancre 2) ·
 `cascabel` · `cayennetta-f1` · `chilaca` · `criolla-sella` · `cumari-do-para` · `dedo-de-mocha` ·
-`dorset-naga` · `friggitello` · `gernika` · `guajillo` · `guindilla-de-ibarra` ·
-`jalapeno-pot-a-peno` · `madame-jeanette` · `malagueta` · `mulato` · `numex-twilight` (ancre 1) ·
+`friggitello` · `gernika` · `guindilla-de-ibarra` ·
+`jalapeno-pot-a-peno` · `malagueta` · `mulato` · `numex-twilight` (ancre 1) ·
 `peperone-di-senise` · `piri-piri` · `prairie-fire` · `quickfire` · `rocoto-mini-red` ·
-`santa-fe-grande` · `starfish` · `sweet-banana` · `trepadeira-werner` ·
-`trinidad-moruga-scorpion`.
+`starfish` · `sweet-banana` · `trepadeira-werner`.
 
 Cette liste reprend les grades du fichier généré `docs/content/taste-scores.json`. Les fiches
 déjà passées à B n'y figurent plus. Pour `black-pearl` et `numex-twilight`, conserver les ancres
@@ -208,6 +207,13 @@ Huitième passe : 7 Pot Yellow, note citronnée décrite par un cultivateur avec
 maturité ; Naga Morich, appréciation favorable d'un cultivateur sans arôme nommé. Deux fils Reddit
 ouverts et lus ; les deux grades passent de C à B, notes 3 inchangées. La liste de travail ci-dessus
 a été alignée sur les grades recalculés.
+
+Neuvième passe : cinq fiches traitées ensemble, Dorset Naga, Trinidad Moruga Scorpion,
+Santa Fe Grande, Madame Jeanette et Guajillo. Cinq fils Reddit ouverts et lus, six observations de
+cultivateurs ajoutées. Les cinq grades passent de C à B ; Madame Jeanette et Moruga passent de
+3 à 4, ainsi que Guajillo ; Dorset Naga et Santa Fe Grande restent à 3. Un témoignage de consommateur sur Malagueta est documenté
+dans son `sources.md`, mais exclu du signal G faute de culture personnelle. Les avis sur des
+« Trinidad Scorpion » sans mention Moruga et le vendeur de plants d'Aji Omnicolor sont aussi exclus.
 
 ### Ce qu'on ne fait pas
 

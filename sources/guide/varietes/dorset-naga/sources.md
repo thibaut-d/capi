@@ -27,3 +27,4 @@ Règles : jamais « produit en hiver » à partir d'une recommandation de vendeu
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [PepperScale — dorset-naga](https://www.pepperscale.com/dorset-naga/) — PepperScale, anglais (inspiration seule) : « It's a sweet pepper (like the ghost pepper) with a floral fruitiness » ; 1 000 000-1 598 227 SHU ; sélection des Michaud (Sea Spring) à partir du Naga Morich.
+- [Dorset Nagas picked](https://www.reddit.com/r/HotPeppers/comments/j7a2jj/) — Reddit r/HotPeppers, anglais (inspiration seule), lu le 2026-10-02 : Fysh3ster récolte ses Dorset Naga et décrit une note citronnée ; il les juge favorables au goût. Le séchage est prévu, sans dégustation du produit séché rapportée.

@@ -1,5 +1,9 @@
 # Sources — Santa Fe Grande (Güero)
 
+## Axe « réputation gustative » (2026-10-02)
+
+- [Taste test of terror](https://www.reddit.com/r/HotPeppers/comments/wwvljk/) — Reddit r/HotPeppers, anglais (inspiration seule), lu le 2026-10-02 : chilledcoyote2021 goûte le Santa Fe Grande mûr dans un test familial de la récolte et le juge agréable, sans arôme précisé. Observation dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Piments doux à rôtir et à farcir** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 500 – 700 (jusqu'à 2 000 selon les sources) SHU. Espèce : *Capsicum annuum*.

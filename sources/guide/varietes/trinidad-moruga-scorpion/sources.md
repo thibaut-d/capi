@@ -12,6 +12,7 @@
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Trinidad Moruga scorpion](https://en.wikipedia.org/wiki/Trinidad_Moruga_scorpion) — Wikipédia, anglais (CC BY-SA 4.0) : « Aside from the heat, the Trinidad Moruga scorpion has a tender fruit-like flavor, which makes it a sweet-hot combination ».
+- [What is your favorite superhot?](https://www.reddit.com/r/HotPeppers/comments/1nzxgbb/) — Reddit r/HotPeppers, anglais (inspiration seule), lu le 2026-10-02 : Large_slug_overlord apprécie les Trinidad Moruga Scorpion en sauce, sans nommer d'arôme. L'avis de LazerSlide sur « Trinidad Scorpion » sans précision Moruga n'est pas attribué à cette fiche.
 
 ## Fusionné depuis `morouga` (2026-09-22)
 Ce que disait la fiche `morouga` : **Morouga Red** (graphie de **Moruga**) : *C. chinense* de 80–90 cm très productif, fruits vert clair → rouge, arôme tropical, brûlure « bien au-delà d'une Red Savina » (Bjarne's, sans SHU). **À fusionner dans `trinidad-moruga-scorpion`** (forme red).

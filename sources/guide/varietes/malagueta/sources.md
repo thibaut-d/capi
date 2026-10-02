@@ -1,5 +1,9 @@
 # Sources — malagueta
 
+## Axe « réputation gustative » (2026-10-02)
+
+- [Malagueta plant starts](https://www.reddit.com/r/HotPeppers/comments/1kzbx4y/) — Reddit r/HotPeppers, anglais (inspiration seule), lu le 2026-10-02 : Big-Grab-6489 dit apprécier fortement le goût du Malagueta et cherche ensuite des plants. Témoignage de consommateur, sans culture personnelle ni arôme nommé : non retenu comme signal G, score inchangé.
+
 Réputation gustative : gastronomique et patrimoniale — le piment du monde lusophone (Brésil, Portugal,
 Angola, Mozambique), base du piri-piri ; fiche Arche du goût Slow Food. *Capsicum frutescens*,
 60 000-100 000 SHU. Voir aussi « Variétés du Brésil et du cône Sud » dans `../sources.md` (déjà

@@ -18,3 +18,4 @@ Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/cont
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Madame Jeanette](https://en.wikipedia.org/wiki/Madame_Jeanette) — Wikipédia, anglais (CC BY-SA 4.0) : « Its flavour is described as fruity, with hints of mango and pineapple » ; « used in almost all facets of Surinamese cuisine » ; 125 000-325 000 SHU.
+- [Madame Jeanette, dégustation de la forme jaune](https://www.reddit.com/r/HotPeppers/comments/1masa1i/) — Reddit r/HotPeppers, anglais (inspiration seule), lu le 2026-10-02 : Much_Guava_1396 décrit un fruité citronné sur une plante issue d'un fruit acheté (lignée possiblement non fidèle) ; ApprehensivePin4854 décrit son premier fruit du plant, frais dans un burger, floral, citronné et doux. Deux cultivateurs, un seul éditeur Reddit pour le score.
