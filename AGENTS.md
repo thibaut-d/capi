@@ -37,9 +37,13 @@ moteur, honnêteté sur la provenance), il n'entre pas dans le modèle.
 | [docs/content/guide-plan.md](docs/content/guide-plan.md) | **Le plan du guide** et, en annexe A, le backlog des variétés. |
 | [docs/content/sources-catalogue.md](docs/content/sources-catalogue.md) et [sources/readme.md](sources/readme.md) | **Les sources** : quels sites, quelle fiabilité, quel format, quels droits. |
 | [TODO.md](TODO.md) | **Les chantiers** : but, décisions prises (on ne les rediscute pas), étapes, questions ouvertes. |
-| [TODO-CODEX.md](TODO-CODEX.md) | **Ce qui est sous-traité à Codex** : images ([TODO-IMAGES.md](TODO-IMAGES.md), la liste) et lecture de Reddit pour l'axe goût. |
+| [TODO-CODEX.md](TODO-CODEX.md) | **Les travaux propres aux capacités de Codex** : images ([TODO-IMAGES.md](TODO-IMAGES.md), la liste) et lecture de Reddit pour l'axe goût. Le développement général reste piloté par `TODO.md` et les plans. |
 | `docs/content/*-notes.md` + `*-evidence.json` | **Les preuves** par axe (fenêtre sans LED, taille compacte, gel, climats, meilleures ventes…) ; les six scores de la fiche (goût, précocité, taillé court, petit pot, productivité, facilité) en sont **dérivés** par `scripts/build-<axe>-scores.mjs` sur le moteur `scripts/lib/evidence-engine.mjs`, jamais saisis. |
 | [docs/content/variety-ids.json](docs/content/variety-ids.json) | **Les identifiants de fiches** : un slug par dossier `sources/guide/varietes/`, alias déclarés ; `scripts/check-variety-ids.mjs` avant tout commit qui cite une variété. |
+| [SPEC.md](SPEC.md) | **Le résumé de l'état du produit** : il ne crée pas de décision et renvoie aux specs d'autorité. |
+| [CLAUDE.md](CLAUDE.md) | **Les contraintes propres à Claude Code** : elles complètent cette méthode sans la remplacer. |
+| [README.md](README.md) | **La porte d'entrée du dépôt** : installation, commandes et liens ; aucun arbitrage produit. |
+| [docs/decisions/](docs/decisions/) | **Les décisions structurantes acceptées** : contexte, décision et conséquences ; une nouvelle ADR remplace une ancienne sans la réécrire. |
 
 En cas de conflit : vision > spec > structure de fiche > plan > notes. Une décision du propriétaire
 prise en conversation est reportée dans le document concerné le jour même, datée.
@@ -170,10 +174,22 @@ Chaque décision structurante a un fichier court dans [docs/decisions/](docs/dec
 Contexte / Décision / Conséquences, daté, numéroté. On n'édite pas un ADR accepté : on en écrit un
 nouveau qui le remplace et on le dit dans les deux. Les six premiers couvrent la stack (spec § 8).
 
-## 12. Deux agents
+## 12. Agents et répartition
 
-- **Claude Code** : code, contenu, données, documents — tout ce qui est dans ce dépôt.
-- **Codex** : les images ([TODO-IMAGES.md](TODO-IMAGES.md), une entrée par image : chemin,
-  taille, style, prompt, statut) et la lecture de Reddit pour l'axe goût ([TODO-CODEX.md](TODO-CODEX.md)).
-  Codex ne touche pas aux données ni aux schémas ; chaque image livrée reçoit son entrée dans
-  `packages/content/images.json`, validée en CI.
+**Décision du propriétaire du 2026-10-02, reportée le 2026-10-03.** Les crédits Codex ne sont plus
+rares : Codex peut désormais exécuter les chantiers de **développement logiciel** décrits dans
+`TODO.md`, les specs et les plans, avec les mêmes règles de conception, de tests, de commit et de
+push que tout autre agent. La répartition se fait selon la tâche et le risque, pas selon une
+exclusivité générale d'outil.
+
+- **Claude Code et Codex** : code applicatif, logique de domaine, outils, tests et documentation
+  d'implémentation. Les mentions historiques « pour Sonnet » ou « pour un modèle moins cher » dans
+  les plans signifient désormais « pour un agent d'exécution ».
+- **Contenu éditorial, données validées et schémas de contenu** : restent confiés à Claude Code
+  tant qu'une décision explicite n'élargit pas ce périmètre. Un schéma interne au domaine ou à
+  l'application fait partie du développement logiciel.
+- **Codex en particulier** : génération des images listées dans [TODO-IMAGES.md](TODO-IMAGES.md) et
+  lecture de Reddit pour l'axe goût ([TODO-CODEX.md](TODO-CODEX.md)). Chaque image livrée reçoit son
+  entrée dans `packages/content/images.json`, validée en CI.
+- **DevOps sensible** : la restriction de `TODO.md` reste en vigueur pour le VPS, Caddy, Docker,
+  les DNS, secrets, clés SSH et déploiements ; l'ouverture du développement à Codex ne l'annule pas.

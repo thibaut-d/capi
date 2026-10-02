@@ -8,13 +8,19 @@ et les questions encore ouvertes. Décisions du propriétaire du 2026-09-19, rep
 
 ---
 
-## Priorités — où un modèle avancé est vraiment nécessaire (2026-09-27)
+## Priorités d'exécution
 
 **Décision du propriétaire du 2026-09-27.** Le temps de modèle avancé (Opus) est limité. Il sert
 d'abord aux **décisions de conception** qui mettent en cohérence plusieurs documents. Chaque
 priorité se termine par **une spec validée et un plan découpé en petites tâches**, chacune avec son
 gate et ses fichiers nommés, pour qu'un modèle moins cher l'exécute sans rouvrir les décisions. La
 collecte, les relevés et la rédaction en série ne passent pas par Opus.
+
+**Décision du propriétaire du 2026-10-02, reportée le 2026-10-03.** Les crédits Codex ne sont plus
+rares : Codex peut exécuter les chantiers de développement logiciel ci-dessous. Les mentions
+historiques « pour Sonnet » et « pour un modèle moins cher » signifient désormais « pour un agent
+d'exécution ». Les restrictions sur le contenu validé et le DevOps sensible restent celles
+d'[AGENTS.md](AGENTS.md) § 12 et de la section DevOps ci-dessous.
 
 **État au 2026-10-02.** Le site est **en ligne en préversion** sur https://brindilo.com (noindex),
 déployé automatiquement à chaque push vert sur `main` (ADR 0008). **Toutes les décisions de
@@ -29,6 +35,20 @@ goût. Les 62 entrées de [TODO-IMAGES.md](TODO-IMAGES.md) sont terminées ; de 
 ajoutées à la liste au fil des prochaines fiches.
 **Opus ne sert plus qu'à** : la revue finale de chaque plan exécuté, le DevOps (section dédiée), et
 la conception d'une nouvelle feature.
+
+### File active — source de vérité au 2026-10-03
+
+Cette liste pilote l'exécution ; les sections historiques plus bas gardent le détail et les preuves.
+
+1. [x] Mettre à jour la répartition des agents et nettoyer les contradictions du backlog
+   (`AGENTS.md`, `TODO.md`, `TODO-CODEX.md`).
+2. [ ] Fermer les deux reliquats visibles déjà décidés : afficher **Brindilo** partout et intégrer
+   **Luciole**, licences et captures comprises.
+3. [ ] Exécuter le catalogue avancé : P3, tâches 3 à 5 et 7 à 11 du plan.
+4. [ ] Exécuter le parcours du jardinier : P4, les dix tâches du plan.
+5. [ ] Appliquer les huit décisions de P2, puis lancer l'usine à fiches par lots de 20.
+6. [ ] Poursuivre les preuves et le catalogue : seuils du moteur, Reddit, autres axes, vieux
+   dossiers et exclusions. ERA5 et HadUK-Grid restent dépendants des accès indiqués plus bas.
 
 ### P1 — Moteur de recommandation + setups (features 6 et 4)
 
@@ -58,7 +78,7 @@ et les setups.
    si bien qu'une espèce sans estimation de saison (flexuosum…) avec un seul trait de froid sourcé
    aurait ✅ partout, Nuuk compris ; aucune des 13 fiches actuelles n'est concernée — faut-il que
    « saison inconnue » plafonne à ❔ dehors ?
-7. [ ] **Sourcer les trois seuils estimés du moteur — pour un modèle moins cher** : semis tôt
+7. [ ] **Sourcer les trois seuils estimés du moteur — pour un agent d'exécution** : semis tôt
    (`earlyStart.gddSaved`), abri (`shelter.extendDays`, `tempGainC`), niveaux de lumière
    (`lightLevels`) — chercher une étude ou une fiche d'extension, remplacer la valeur et sa raison
    dans `crops/chili.json`, relancer `tools/refs/test/engine-calibration.test.ts`.
@@ -101,7 +121,7 @@ et répétable, puis confier la série à un modèle moins cher.
       confirme, sinon renommée vers l'entrée existante ; plus aucun semencier écarté pour une clé.
    7. `related` : **un seul lien accepté** (0, 1 à 4).
    8. variety-data-design.md § 6.3 : obtenteur de Psychedelic Black Pearl corrigé en **Semi Strani**.
-5. [ ] **Appliquer ces huit décisions — pour Sonnet**, avant ou pendant le premier lot de la série :
+5. [ ] **Appliquer ces huit décisions — pour un agent d'exécution**, avant ou pendant le premier lot de la série :
    schéma `packages/content/schemas/variety.ts` + `variety-card-structure.md` dans le même commit
    (3, 4, 7), validateur et rendu de la fiche (4, 5), `suppliers.json` (6), scripts d'axes (1), fiches
    Bishop's Crown, Carolina Reaper, Rawit, Aji Charapita (1, 2, 3), variety-data-design § 6.3 (8) ;
@@ -118,8 +138,8 @@ commence à la tâche 3.)*
    avec les plus proches, fiches « connue, introuvable dans le commerce ».
 2. [x] Filtres, tris, classements et comparaison, qui lisent seulement la carte et l'index léger.
 3. [x] Place des familles (chantier 6) dans la recherche et la navigation.
-4. [x] *(2026-09-27)* Plan d'exécution : [2026-09-27-catalogue.md](docs/superpowers/plans/2026-09-27-catalogue.md) (onze tâches) — exécution pour Sonnet, **à partir de la tâche 3**.
-5. [ ] **Exécuter le catalogue avancé — pour Sonnet** : tâches 3 à 5 et 7 à 11 du plan (filtres,
+4. [x] *(2026-09-27)* Plan d'exécution : [2026-09-27-catalogue.md](docs/superpowers/plans/2026-09-27-catalogue.md) (onze tâches) — exécution par un agent, **à partir de la tâche 3**.
+5. [ ] **Exécuter le catalogue avancé** : tâches 3 à 5 et 7 à 11 du plan (filtres,
    classements, badges, liste filtrable, pages de classement, panier de comparaison, familles et
    mise à jour des documents). La recherche, l'index léger et le champ généraliste sont déjà livrés.
 
@@ -127,8 +147,8 @@ commence à la tâche 3.)*
 
 1. [x] *(2026-09-27 : design validé, spec [2026-09-27-grower-journey-design.md](docs/superpowers/specs/2026-09-27-grower-journey-design.md) — deux portes pour un plant, semis groupé puis plants individuels, un seul cœur, accueil « Mes plantes », rien n'est jamais demandé, un jardin par appareil)* Mes graines (❤️ / 📦), emplacements (libre → planté) et suivi des plants (phases, photos,
    timeline), conçus ensemble comme un seul parcours, de Découvrir à Suivre (vision § 1).
-2. [x] *(2026-09-27)* Plan d'exécution : [2026-09-27-grower-journey.md](docs/superpowers/plans/2026-09-27-grower-journey.md) (dix tâches) — exécution pour Sonnet.
-3. [ ] **Exécuter le parcours du jardinier — pour Sonnet** : les dix tâches du plan (modèle du
+2. [x] *(2026-09-27)* Plan d'exécution : [2026-09-27-grower-journey.md](docs/superpowers/plans/2026-09-27-grower-journey.md) (dix tâches) — exécution par un agent.
+3. [ ] **Exécuter le parcours du jardinier** : les dix tâches du plan (modèle du
    jardin, logique pure, Dexie v3, photos, Mes graines, semis et repiquage, mur « Mes plantes »,
    fiche d'un plant, emplacements et documentation).
 
@@ -150,12 +170,12 @@ lecture et d'ergonomie ; faisons-le correctement avec Opus ».
 4. [ ] Plus tard : les autres parcours et les pages approfondies du guide, au même format
    (`screens`) quand ils seront écrits.
 
-### Réponses attendues du propriétaire (courtes, hors Opus)
+### Décisions prises et reliquats d'exécution
 
 - [x] Nom « famille » pour le chantier 6 — **retenu le 2026-09-27** (variety-card-structure § 0.3).
 - [x] Police de lecture : **Luciole, retenue le 2026-09-27** (conçue et testée en français pour la
   basse vision, plus grande et aérée ; comparaison sur la même fiche vue par le propriétaire).
-  **À faire — pour Sonnet** : télécharger `Luciole_webfonts.zip` sur luciole-vision.com (Regular et
+- [ ] **Intégrer Luciole** : télécharger `Luciole_webfonts.zip` sur luciole-vision.com (Regular et
   Bold en woff2) vers `apps/web/public/fonts/luciole-400.woff2` et `luciole-700.woff2` ;
   `--font-body` dans `packages/tokens/src/index.ts` → `"Luciole", "Atkinson Hyperlegible", sans-serif`
   puis `pnpm build:tokens` ; `@font-face` de `apps/web/src/styles/global.css` et préchargement de
@@ -166,8 +186,9 @@ lecture et d'ergonomie ; faisons-le correctement avec Opus ».
   domaines .com .fr .app .garden libres ce jour-là, aucune marque « Brindilo » dans TMview).
   **Seul brindilo.com est réservé** (OVH, 2026-09-27) ; .fr, .app et .garden restent libres.
   **Action du propriétaire, facultative** : réserver brindilo.fr ; conseil en propriété industrielle
-  avant tout dépôt de marque (marques voisines « Brindille »). **Pour Sonnet** : nom affiché dans le
-  site et le manifeste PWA (ADR 0007, « Conséquences ») — le site affiche encore « Capi ».
+  avant tout dépôt de marque (marques voisines « Brindille »).
+- [ ] **Afficher Brindilo** dans le site et le manifeste PWA (ADR 0007, « Conséquences ») — le site
+  affiche encore « Capi ».
 - [x] Hébergement : **VPS OVH du propriétaire, retenu le 2026-09-27** ([ADR 0008](docs/decisions/0008-hebergement-vps-ovh.md),
   remplace Cloudflare) ; **fait** : DNS pointés et vérifiés, Caddy de hyphagraph qui importe les
   sites (fusionné dans `main` de hyphagraph), `deploy/brindilo.caddy`, utilisateur `brindilo-deploy`
@@ -193,10 +214,10 @@ peut préparer du code applicatif qui en dépend, jamais le pousser sur le serve
   2026-09-27** : ne bloque rien ; en attendant, le moteur rattache un lecteur de ces régions à la
   ville à normales la plus proche, parfois lointaine (à signaler dans l'écran par la distance). À reproposer quand la couverture hors Europe deviendra une priorité.
 
-### Exécution — un modèle moins cher suffit
+### Exécution courante
 
-Les méthodes sont écrites. Les chantiers ci-dessous restent ouverts, mais ils ne passent pas avant
-P1-P4 sur le modèle avancé.
+Les méthodes sont écrites. Les chantiers ci-dessous restent ouverts ; la file active ci-dessus
+tranche leur ordre. Ils ne rouvrent pas les décisions déjà prises dans P1-P4.
 
 **Fait le 2026-09-28** (P1 étape 5 ; reste la relecture des captures, étape 6) : « Exécute le plan
 docs/superpowers/plans/2026-09-27-recommendation-engine.md avec superpowers:executing-plans ». Le plan
@@ -221,7 +242,8 @@ Ensuite :
 - chantiers 3 et 4 : collectes de preuves par axe ;
 - chantier 5 : ERA5 et HadUK-Grid, dès que les comptes existent ;
 - reliquats du socle (chantier 0) ;
-- **fabrication des fiches en série** (P2 fini le 2026-09-27) — dans une session Sonnet : « Exécute
+- **fabrication des fiches en série** (méthode P2 prête depuis le 2026-09-27, huit décisions restent
+  à appliquer) — dans une session d'exécution : « Exécute
   le plan docs/superpowers/plans/2026-09-27-variety-factory.md, lot par lot, jusqu'à son critère
   d'arrêt ou à la fin de la priorité 1 ». Règles : lots de 20 donnés par
   `node scripts/variety-batches.mjs 20` ; gate vert et contrôle de deux fiches par un second agent
@@ -274,8 +296,8 @@ détails sont des projections.
 technique. Le schéma Zod vient en dernier et exécute un design de données validé.
 
 **Étapes.**
-1. [ ] Relire [variety-card-structure.md](docs/content/variety-card-structure.md) v3 avec le
-   propriétaire.
+1. [x] La relecture de `variety-card-structure.md` v3 a été remplacée par le design des données
+   validé le 2026-09-19, puis par le modèle v4 livré le 2026-09-20 ; aucune relecture v3 ne reste à faire.
 2. [x] **Design des données utiles à l'utilisateur** — rédigé et **validé le 2026-09-19**
    ([docs/content/variety-data-design.md](docs/content/variety-data-design.md), décisions § 8) — un document court,
    `docs/content/variety-data-design.md`, avant tout schéma :
@@ -337,10 +359,9 @@ technique. Le schéma Zod vient en dernier et exécute un design de données val
    ([variety-research-v2.md](docs/content/prompts/variety-research-v2.md)) : analyse sourcée,
    observations par axe pour les fichiers de preuves, JSON v4 des champs saisis, jamais de note.
    Le prompt de fiche visuelle reste archivé (l'app rend en code ; les maquettes font foi).
-10. [ ] Cinq fiches pilotes de familles différentes (Carolina Reaper, Aji Charapita, Rocoto Turbo
-    Pube, Black Pearl + Psychedelic Black Pearl, Rawit), `npm run validate:content` qui passe, rendu
-    vérifié par capture.
-11. [ ] Recherche : index sur `name`, `aliases`, `forms[].name`, tolérant aux accents et aux
+10. [~] Six fiches pilotes livrées et validées le 2026-09-27 (Aji Charapita, Rocoto Turbo Pube,
+    Black Pearl, Psychedelic Black Pearl, Rawit, Barker's Hot) ; le rendu reste à vérifier par capture.
+11. [x] Recherche : index sur `name`, `aliases`, `forms[].name`, tolérant aux accents et aux
     fautes ; réponse « pas dans le catalogue » avec les plus proches ; tests sur vingt requêtes
     réelles (noms vendeurs, fautes, synonymes).
 
@@ -697,7 +718,7 @@ qu'un « 4 » veuille dire la même chose sur toutes les fiches. Premier axe : `
    dossiers sans avis, surtout les variétés propres de semenciers (Fatalii, Tummelsta, CoqHot) et
    les rares — pour celles-là, Reddit (Codex) est la seule piste hors vendeurs.
 7. [ ] Schéma Zod : `scores.taste` refusé s'il diffère de `taste-scores.json` ; `aromaTag` fermé.
-7 bis. [ ] Pictos des vingt arômes + mots d'enfant : [TODO-CODEX.md](TODO-CODEX.md) § 1.
+7 bis. [x] Pictos des vingt arômes + mots d'enfant livrés le 2026-10-02 : [TODO-CODEX.md](TODO-CODEX.md) § 1.
 8. [ ] Même traitement pour `heat` (SHU mesuré HPLC vs annoncé), `earliness`, `ease`,
    `productivity`, `smallContainer` — un fichier de preuves par axe.
 
@@ -725,7 +746,8 @@ revus une fois après la première passe Reddit.
 - Rien n'est refusé pour imprécision : le script classe précis / vague, le vague compte pour la
   présence, pas pour l'excellence.
 - Force : pas d'axe de preuves, la fourchette SHU affichée suffit (décision 2026-09-19).
-- Codex n'intervient que pour Reddit et les images ; la collecte est faite par Claude Code.
+- Codex intervient sur Reddit, les images et le développement logiciel ; la collecte éditoriale
+  hors Reddit reste faite par Claude Code (décision du 2026-10-02, reportée le 2026-10-03).
 
 **Axes à traiter, et ce qui existe déjà.**
 1. [~] **Précocité** (`earliness`) — axe ouvert le 2026-09-19 : `earliness-evidence.json` (39
@@ -822,7 +844,7 @@ compte Cloudflare, `wrangler login`, `pnpm run deploy`, secret `CLOUDFLARE_API_T
 - [ ] Outils : `classify.ts` porté mais inutilisé (les normales sont générées dans `tools/refs` depuis le 2026-09-22 ; brancher le classement des villes sur `refs/climate/*.json` reste à faire) ; capture Playwright sans référence Linux (`ignoreSnapshots` en CI).
 - [ ] Déploiement : `CLOUDFLARE_ACCOUNT_ID` si le jeton voit plusieurs comptes ; pas de `_headers` (CSP) ; le job deploy reconstruit au lieu de réutiliser l'artefact du gate ; `@vite-pwa/astro` déclare astro ≤ 5 (fonctionne avec 7 — revérifier à la prochaine montée).
 - [x] Spec socle : « quinze features » en § 8 ; plus de budget « PWA » (§§ 2.2, 8.1, 9.4) ; composants `Page`/`ModeCard`/`FactCard` et `schemas/collection.ts` notés non construits dans SPEC.md — révision 5, 2026-09-22.
-- [ ] AGENTS.md § 2 : ajouter les lignes SPEC.md / CLAUDE.md / README.md / `docs/decisions/` (texte du propriétaire, §§ 1–5 gelés).
+- [x] AGENTS.md § 2 : lignes SPEC.md / CLAUDE.md / README.md / `docs/decisions/` ajoutées le 2026-10-03.
 
 ## Chantier 5 — Pipelines de données (`tools/refs`)
 

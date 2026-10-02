@@ -1,11 +1,15 @@
-# TODO — Travaux sous-traités à ChatGPT Codex
+# TODO — Travaux propres à ChatGPT Codex
 
-Point d'entrée unique pour Codex. Deux chantiers, parce que Codex a deux capacités que Claude Code
-n'a pas ici : **générer des images** et **lire Reddit** (Reddit bloque les robots d'Anthropic, pas
-ceux d'OpenAI — vérifié par le propriétaire le 2026-09-19 ; reconfirmé le soir même avec le Chrome
-installé piloté par CDP : « blocked by network security » sur www, connexion exigée sur old.reddit). **Rien d'autre** : les crédits Codex sont
-rares, toute lecture hors Reddit (Wikipédia, sites spécialisés, forums ouverts) est faite par Claude
-Code (décision du propriétaire, 2026-09-19).
+Ce fichier est le point d'entrée des deux chantiers qui dépendent d'une capacité particulière de
+Codex : **générer des images** et **lire Reddit** (Reddit bloque les robots d'Anthropic, pas ceux
+d'OpenAI — vérifié par le propriétaire le 2026-09-19 ; reconfirmé le soir même avec le Chrome
+installé piloté par CDP : « blocked by network security » sur www, connexion exigée sur old.reddit).
+
+**Décision du propriétaire du 2026-10-02, reportée le 2026-10-03.** Les crédits Codex ne sont plus
+rares et Codex peut aussi exécuter le **développement logiciel** prévu par [TODO.md](TODO.md), les
+specs et les plans. Ce travail général n'est pas dupliqué ici. Le contenu éditorial, les données
+validées et les schémas de contenu restent hors de ce périmètre jusqu'à décision explicite ; voir
+[AGENTS.md](AGENTS.md) § 12.
 
 Règles communes ([AGENTS.md](AGENTS.md)) : `git status` avant de commiter, `git add` explicite de ses
 fichiers, jamais `git add -A` ; les décisions vont dans le document d'autorité concerné ; on ne
