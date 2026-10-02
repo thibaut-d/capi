@@ -205,32 +205,38 @@
     {
       "estimated": false,
       "cultivarId": "aji-cristal",
-      "grade": "C",
+      "grade": "B",
       "score": 2,
       "label": "Correct",
       "signals": [
         "G"
       ],
-      "why": "2 — Correct · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
-      "descriptors": [],
+      "why": "2 — Correct · cultivateur (Hot-Pain.de (forum), Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
+      "descriptors": [
+        "fruity",
+        "sweet",
+        "tropical",
+        "citrus"
+      ],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 0,
+      "precisePublishers": 1,
       "vaguePublishers": 1,
-      "independentPublishers": 1,
+      "independentPublishers": 2,
       "negativePublishers": 1,
       "observations": [
         "obs-taste-aji-cristal-hotpain-2020",
         "obs-taste-aji-cristal-hotpain-auswahl-pos",
-        "obs-taste-aji-cristal-hotpain-auswahl-neg"
+        "obs-taste-aji-cristal-hotpain-auswahl-neg",
+        "obs-taste-aji-cristal-reddit-thepisces2k",
+        "obs-taste-aji-cristal-reddit-bobrussrelick",
+        "obs-taste-aji-cristal-reddit-littlecatbird"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
-        "descripteurs aromatiques",
-        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {

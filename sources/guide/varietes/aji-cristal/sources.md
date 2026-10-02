@@ -29,3 +29,17 @@ Aucune observation derrière une fenêtre dans le corpus : la variété est ici 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Sortenbewertung: Eure Tops und Flops der Saison 2020](https://chiliforum.hot-pain.de/threads/sortenbewertung-eure-tops-und-flops-der-saison-2020.39157/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Chiliricky (top) « unterschiedliche Geschmäcker und Schärfe » — vague ; première observation de la fiche.
 - [Suche Hilfe bei baccatum Sortenauswahl](https://chiliforum.hot-pain.de/threads/suche-hilfe-bei-baccatum-sortenauswahl.39594/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Chiliricky « im zwischenreifen Stadium … am leckersten » ; timmey « Ich kann dir davon abraten, mochte sie gar nicht » — avis partagés.
+
+### Dégustations de cultivateurs Reddit (lues le 2026-10-02)
+
+- [Tell me about your favorite peppers from this year!](https://www.reddit.com/r/HotPeppers/comments/17vmi27/) — Reddit r/HotPeppers, anglais, forum
+  · Droits : **inspiration seule** (© auteurs Reddit)
+  · Ce qu'on y prend : `ThePisces2k` choisit l'Aji Cristal comme favori de sa récolte, décrit un goût fruité et sucré, et confirme l'avoir aussi mangé frais et en saumure. Son estimation de piquant n'est pas une mesure.
+- [Pepper Rec Requests and Pepper Reviews](https://www.reddit.com/r/HotPeppers/comments/yn9nn6/) — Reddit r/HotPeppers, anglais, forum
+  · Droits : **inspiration seule** (© auteurs Reddit)
+  · Ce qu'on y prend : `BobRussRelick` a mangé toute sa récolte directement sur le plant ; goût de fruits tropicaux, préféré de sa saison.
+- [Sugar Rush: red vs peach?](https://www.reddit.com/r/HotPeppers/comments/104yjxx/) — Reddit r/HotPeppers, anglais, forum
+  · Droits : **inspiration seule** (© auteurs Reddit)
+  · Ce qu'on y prend : `little_cat_bird` préfère sa récolte à demi mûre, jaune doré ; comparé au Sugar Rush, goût moins sucré et plus citronné. L'avis de son mari est indirect et n'ajoute pas un dégustateur indépendant.
+
+Ces trois témoignages viennent du même forum : ils ajoutent des nuances mais ne valent qu'un éditeur Reddit dans le calcul. L'avis négatif sur Hot-Pain.de reste conservé.

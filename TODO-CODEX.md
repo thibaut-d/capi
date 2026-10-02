@@ -180,6 +180,11 @@ Le goût devient sucré à maturité selon un auteur ; un autre le décrit sucr�
 L'identité des graines du premier reste incertaine. Grade C → B, score 3 inchangé ; fiche publiée
 et références recalculées.
 
+Cinquième passe : Aji Cristal, trois dégustateurs Reddit dans trois fils ouverts et lus. Fruits
+décrits comme fruités, sucrés ou citronnés ; le stade jaune à demi mûr est préféré par un auteur.
+Grade C → B, score 2 inchangé car l'avis négatif indépendant de Hot-Pain.de demeure. Les trois
+fils Reddit comptent pour un seul éditeur dans le calcul ; références recalculées.
+
 ### Ce qu'on ne fait pas
 
 - Pas de note écrite à la main, nulle part : la note sort du script.
