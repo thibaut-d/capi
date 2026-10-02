@@ -842,6 +842,9 @@ compte Cloudflare, `wrangler login`, `pnpm run deploy`, secret `CLOUDFLARE_API_T
 - [ ] `/app` : `autoUpdate` recharge sans prévenir (ajouter `onNeedRefresh`).
 - [x] Outils : `pnpm build:tokens` (`--check` sur `dist/tokens.css`) dans le gate et la CI ; `playwright.config.ts`/`e2e/**` typés par `tsconfig.e2e.json` — 2026-09-22.
 - [ ] Outils : `classify.ts` porté mais inutilisé (les normales sont générées dans `tools/refs` depuis le 2026-09-22 ; brancher le classement des villes sur `refs/climate/*.json` reste à faire) ; capture Playwright sans référence Linux (`ignoreSnapshots` en CI).
+- [ ] Lighthouse : `/app` obtient 0,63 en SEO au gate du 2026-10-03, sous le budget documenté
+  de 0,90, mais l'assertion n'est qu'un avertissement et la commande sort à 0 ; rendre le budget
+  cohérent (corriger le SEO de l'app ou documenter une exception, puis rendre l'assertion bloquante).
 - [ ] Déploiement : `CLOUDFLARE_ACCOUNT_ID` si le jeton voit plusieurs comptes ; pas de `_headers` (CSP) ; le job deploy reconstruit au lieu de réutiliser l'artefact du gate ; `@vite-pwa/astro` déclare astro ≤ 5 (fonctionne avec 7 — revérifier à la prochaine montée).
 - [x] Spec socle : « quinze features » en § 8 ; plus de budget « PWA » (§§ 2.2, 8.1, 9.4) ; composants `Page`/`ModeCard`/`FactCard` et `schemas/collection.ts` notés non construits dans SPEC.md — révision 5, 2026-09-22.
 - [x] AGENTS.md § 2 : lignes SPEC.md / CLAUDE.md / README.md / `docs/decisions/` ajoutées le 2026-10-03.
