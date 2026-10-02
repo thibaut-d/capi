@@ -235,6 +235,13 @@ reste C mais passe de 1 à 2 : un avis favorable sur des fruits cultivés contre
 négatif antérieur sur les « Bubblegumsorten ». Les autres recherches de cette passe
 n’ont pas donné de témoignage de culture et dégustation suffisamment attribuable à une lignée.
 
+Treizième passe : deux cultivateurs supplémentaires décrivent l’Apache (proche du goût d’un
+piment thaï, ou sucré), sans certitude sur la mention F1 des graines. Un cultivateur de 7 Pot
+Bubblegum le juge délicieux, malgré sa force. Trois fils Reddit ouverts et lus, trois
+observations ajoutées ; Apache reste C 3 et 7 Pot Bubblegum C 2, car les avis positifs
+proviennent toujours du seul éditeur Reddit. Les fils à identification incertaine et les
+recommandations sans dégustation personnelle restent hors du calcul.
+
 ### Ce qu'on ne fait pas
 
 - Pas de note écrite à la main, nulle part : la note sort du script.

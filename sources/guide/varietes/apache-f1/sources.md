@@ -122,6 +122,8 @@ Apache F1, *Capsicum annuum*, hybride compact britannique (RHS AGM 2006, reconfi
 ## Axe « réputation gustative » (2026-10-01)
 
 - [Whatever pepper varieties are recommended and get the most upvotes I will buy](https://www.reddit.com/r/HotPeppers/comments/1tono6v/whatever_pepper_varieties_are_recommended_and_get/) — Reddit r/HotPeppers, fil ouvert et lu le 2026-10-01 ; droits : **inspiration seule**. ShinraJosh1991 cultive Apache F1 depuis plusieurs années et le préfère sur la pizza ; jugement favorable, sans arôme décrit ni avis sur le fruit cru. Observation `obs-taste-apache-f1-reddit-shinrajosh1991`.
+- [Apache erupted over the last two days with the weather!](https://www.reddit.com/r/HotPeppers/comments/fuwhm2/apache_erupted_over_the_last_two_days_with_the/) — Reddit r/HotPeppers, anglais, fil de forum (inspiration seule) : bombay_the_hard_way a cultivé un Apache, comparé au goût d'un piment thaï avec une saveur moins vive ; la mention F1 des graines n'est pas vérifiée.
+- [Need help identifying](https://www.reddit.com/r/HotPeppers/comments/kr4x5y/need_help_identifying/) — Reddit r/HotPeppers, anglais, fil de forum (inspiration seule) : eithercraigorjohn décrit ses propres Apache cultivés l'année précédente comme sucrés et très piquants. Il ne s'agit pas d'une identification des fruits inconnus présentés par l'auteur du fil ; mention F1 non vérifiée.
 
 ## Tops et flops des forums allemands (2026-09-20)
 
