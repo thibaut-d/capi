@@ -28,3 +28,14 @@ piquant ».
     pas de différence de couleur, brillance, arôme sucré, goût sucré ni fermeté, mais les lignées plus
     croquantes et préférées ; BRS Moema plus riche en solides solubles (9,25 °Brix) et vitamine C ; fruits
     BRS Moema ~1,5 × 2,6 cm — la préférence semble liée à la taille et au croquant.
+
+### Témoignages Reddit lus le 2026-10-02
+
+- [What is your favorite pepper to eat straight off the plant?](https://www.reddit.com/r/HotPeppers/comments/1alxrtj/) — Reddit r/HotPeppers, anglais, forum de cultivateurs
+  · Droits : **inspiration seule** (© auteurs Reddit)
+  · Ce qu'on y prend : `doctorinfinite` nomme le Biquinho jaune parmi ses fruits favoris consommés sur le plant ; goût bon, légèrement fruité et acidulé selon lui. Description hésitante ; aucune mesure sensorielle.
+- [I ate at a Brazilian restaurant last night and loved this sweet pepper](https://www.reddit.com/r/HotPeppers/comments/1omsdob/) — Reddit r/HotPeppers, anglais, forum de cultivateurs
+  · Droits : **inspiration seule** (© auteurs Reddit)
+  · Ce qu'on y prend : `NapalmCandy` a cultivé une forme jaune achetée chez Botanical Interests et l'a trouvée sans saveur, tout en soupçonnant un plant atypique. `thenordicfrost` cultive normalement les jaunes et les décrit comme très floraux ; son appréciation des fruits frits et en poudre ne vaut pas jugement positif sur le fruit frais. L'avis de sa mère (« savon ») est indirect et non compté.
+
+Ces avis concernent des lots de semences possiblement différents ; ils ne prouvent pas que toute la lignée jaune a le même goût.

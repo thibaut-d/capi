@@ -170,6 +170,11 @@ positif et un négatif, grade C → B, score 3 inchangé), Sugar Rush Stripey (g
 inchangé). Quatre observations de plus, trois fils ouverts et lus. Le fil sur Peperone di Senise
 parle de culture et de préparations prévues, sans dégustation achevée : aucune observation ajoutée.
 
+Troisième passe : Biquinho Yellow, trois cultivateurs dans deux fils Reddit. Un avis fruité positif,
+un avis négatif sur un lot jaune possiblement atypique et un descriptif floral neutre ; grade C → B,
+score 3 inchangé. Le goût de savon rapporté par un tiers n'est pas compté. Les fiches Quickfire,
+Pot-a-Peño et Malagueta n'ont pas livré de dégustation personnelle assez précise dans cette passe.
+
 ### Ce qu'on ne fait pas
 
 - Pas de note écrite à la main, nulle part : la note sort du script.
