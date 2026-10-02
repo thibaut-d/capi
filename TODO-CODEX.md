@@ -15,9 +15,14 @@ demande jamais au propriétaire de lire ou mesurer quelque chose à notre place.
 
 ## 1. Images à produire
 
-Liste, format des entrées et pipeline : [TODO-IMAGES.md](TODO-IMAGES.md) (inchangé, c'est la
-liste de travail). Charte : [docs/content/prompts/visual-charter.md](docs/content/prompts/visual-charter.md).
-Statut `todo` → `done` dans ce fichier-là, manifeste `src/content/images.json` quand le socle existera.
+Liste, format des entrées et pipeline : [TODO-IMAGES.md](TODO-IMAGES.md), la liste de travail.
+Charte : [docs/content/prompts/visual-charter.md](docs/content/prompts/visual-charter.md). Statut
+`todo` → `done` dans ce fichier-là ; manifeste : `packages/content/images.json`.
+
+**État au 2026-10-02.** Les **62 entrées** de la liste sont terminées : 48 illustrations du parcours
+« Commencer » et 14 images de variétés. Le manifeste contient 69 images au total. Il n'y a donc plus
+d'image planifiée à produire ; les besoins apparaissant avec de nouvelles fiches seront ajoutés à
+`TODO-IMAGES.md` avant génération.
 
 Photos manquantes signalées par la campagne « réputation gustative » (2026-09-19, aucune image libre
 sur Wikimedia Commons) : Jimmy Nardello (fruit sur pied), Aleppo et Urfa biber (fruit frais, pas les

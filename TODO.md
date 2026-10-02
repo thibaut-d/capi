@@ -16,13 +16,17 @@ priorité se termine par **une spec validée et un plan découpé en petites tâ
 gate et ses fichiers nommés, pour qu'un modèle moins cher l'exécute sans rouvrir les décisions. La
 collecte, les relevés et la rédaction en série ne passent pas par Opus.
 
-**État au 2026-09-28.** Le site est **en ligne en préversion** sur https://brindilo.com (noindex),
+**État au 2026-10-02.** Le site est **en ligne en préversion** sur https://brindilo.com (noindex),
 déployé automatiquement à chaque push vert sur `main` (ADR 0008). **Toutes les décisions de
 conception prévues sont prises** : moteur (P1), usine à fiches (P2), catalogue (P3), parcours du
 jardinier (P4), guide en écrans (P5), nom, police, hébergement. **13 fiches de variété** sont
-publiées (1 555 identifiants, 1 551 dossiers de sources) ; le **parcours « Commencer »** est complet
-(7 pages en écrans) ; la **barre de recherche** est en place. Le reste est de l'**exécution** : les
-plans pour Sonnet (section « Exécution »), les illustrations pour Codex, la série de fiches.
+publiées (1 588 identifiants, 1 585 dossiers de sources) ; le **parcours « Commencer »** est complet
+(7 pages en écrans, 48 illustrations livrées) ; la **barre de recherche** est en place. Le moteur v1
+est livré. Le catalogue avancé (filtres, classements, comparaison) et le parcours du jardinier
+(graines, plants, photos, emplacements) restent à exécuter depuis leurs plans. Le reste est de
+l'**exécution** : ces deux plans, la série de fiches et les collectes de preuves, dont Reddit pour le
+goût. Les 62 entrées de [TODO-IMAGES.md](TODO-IMAGES.md) sont terminées ; de nouvelles images seront
+ajoutées à la liste au fil des prochaines fiches.
 **Opus ne sert plus qu'à** : la revue finale de chaque plan exécuté, le DevOps (section dédiée), et
 la conception d'une nouvelle feature.
 
@@ -115,12 +119,18 @@ commence à la tâche 3.)*
 2. [x] Filtres, tris, classements et comparaison, qui lisent seulement la carte et l'index léger.
 3. [x] Place des familles (chantier 6) dans la recherche et la navigation.
 4. [x] *(2026-09-27)* Plan d'exécution : [2026-09-27-catalogue.md](docs/superpowers/plans/2026-09-27-catalogue.md) (onze tâches) — exécution pour Sonnet, **à partir de la tâche 3**.
+5. [ ] **Exécuter le catalogue avancé — pour Sonnet** : tâches 3 à 5 et 7 à 11 du plan (filtres,
+   classements, badges, liste filtrable, pages de classement, panier de comparaison, familles et
+   mise à jour des documents). La recherche, l'index léger et le champ généraliste sont déjà livrés.
 
 ### P4 — Spec « parcours utilisateur » (features 3, 5 et 8)
 
 1. [x] *(2026-09-27 : design validé, spec [2026-09-27-grower-journey-design.md](docs/superpowers/specs/2026-09-27-grower-journey-design.md) — deux portes pour un plant, semis groupé puis plants individuels, un seul cœur, accueil « Mes plantes », rien n'est jamais demandé, un jardin par appareil)* Mes graines (❤️ / 📦), emplacements (libre → planté) et suivi des plants (phases, photos,
    timeline), conçus ensemble comme un seul parcours, de Découvrir à Suivre (vision § 1).
 2. [x] *(2026-09-27)* Plan d'exécution : [2026-09-27-grower-journey.md](docs/superpowers/plans/2026-09-27-grower-journey.md) (dix tâches) — exécution pour Sonnet.
+3. [ ] **Exécuter le parcours du jardinier — pour Sonnet** : les dix tâches du plan (modèle du
+   jardin, logique pure, Dexie v3, photos, Mes graines, semis et repiquage, mur « Mes plantes »,
+   fiche d'un plant, emplacements et documentation).
 
 ### P5 — Le guide en écrans (parcours « Commencer »)
 
@@ -134,9 +144,9 @@ lecture et d'ergonomie ; faisons-le correctement avec Opus ».
    six autres pages) **en ligne le 2026-09-28**. « Choisir son premier piment » revu à la demande du
    propriétaire : une proposition par situation (QuickFire, Pot-a-Peño, Siberian Indoor, Hungarian
    Hot Wax), plus d'Apache ; les quatre fiches sont publiées et reliées.
-3. [ ] **Illustrations — pour Codex** : 36 fiches « todo » dans [TODO-IMAGES.md](TODO-IMAGES.md),
-   section « Parcours Commencer » (les six de « Semer » sont livrées) ; ajouter `image` à l'écran
-   quand le fichier est livré.
+3. [x] *(2026-10-02 : 48 illustrations livrées et reliées aux écrans ; les 62 entrées de la liste
+   d'images sont toutes terminées)* **Illustrations — pour Codex** : parcours « Commencer » complet,
+   six images pour « Semer » et sept pour chacune des six autres pages.
 4. [ ] Plus tard : les autres parcours et les pages approfondies du guide, au même format
    (`screens`) quand ils seront écrits.
 
@@ -218,8 +228,9 @@ Ensuite :
   avant chaque commit ; plus de 2 fiches sur 20 avec une valeur non sourcée présentée comme un fait
   ⇒ arrêt et compte rendu (c'est la notice qu'on corrige) ; journal
   `docs/content/variety-factory-log.md` ; revue finale par un modèle avancé sur 30 fiches ;
-- Reddit et images : Codex ([TODO-CODEX.md](TODO-CODEX.md)) ; en priorité les 36 illustrations du
-  parcours « Commencer » (P5).
+- Reddit : Codex ([TODO-CODEX.md](TODO-CODEX.md)) poursuit les témoignages de goût. La liste d'images
+  actuelle est terminée ; les besoins des prochaines fiches seront ajoutés à [TODO-IMAGES.md](TODO-IMAGES.md)
+  lorsqu'elles seront rédigées.
 - **Choisir le modèle d'exécution sur mesure, pas sur intuition** (demande du propriétaire,
   2026-09-28) : `node scripts/usage-report.mjs --since <date>` donne, par session et par sous-agent,
   le modèle, l'effort, les tokens (sortie, réflexion, cache) et un coût équivalent API
