@@ -67,6 +67,12 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 - [PepperScale — hungarian-wax-pepper](https://www.pepperscale.com/hungarian-wax-pepper/) — PepperScale, anglais, fiche variété (inspiration seule) : « The dominant notes are a bright tang and a crisp, fresh vegetal snap, rounded out by a light sweetness and just a whisper of bitterness » ; 5 000-10 000 SHU.
 - [Hungarian wax pepper](https://en.wikipedia.org/wiki/Hungarian_wax_pepper) — Wikipédia, anglais (CC BY-SA 4.0) : « many home gardeners pickle these whole or sliced in rings ».
 
+### Cultivateurs Reddit (lu le 2026-10-02)
+
+- [I don’t see a ton of love for Hungarian Hot Wax](https://www.reddit.com/r/HotPeppers/comments/1fgsxz3/) — Reddit r/HotPeppers, anglais, témoignages de cultivateurs
+  · Droits : **inspiration seule** (© auteurs Reddit)
+  · Ce qu'on y prend : `InstructionOne633` consomme les fruits frais et distingue les stades : légèrement amers encore verts, meilleurs jaune brillant, très sucrés une fois mûrs. Ses graines, vendues comme Carolina Reaper, se sont révélées être des Hungarian Hot Wax selon lui : identité à prendre avec réserve. `diluxxen` vient de récolter les siens et les décrit comme sucrés et savoureux, à chair épaisse utile en saumure ; stade et forme goûtée non précisés. Deux personnes dans un même forum, donc un seul éditeur indépendant pour le calcul.
+
 ## Fusionné depuis `hot-banana` (2026-09-22)
 Ce que disait la fiche `hot-banana` : **Hot Banana = Hungarian Hot Wax** (ChiliLovers : « som även kallas Hungarian Hot Wax ») : *C. annuum* doux à moyen, gros fruits de 15–20 cm jaune → orange. **À fusionner dans `hungarian-hot-wax`** (déjà sourcé, Wikipédia CC BY-SA au lot 16).
 - [Hot banana](https://chililovers.nu/produkt/hot-banana-2-2/) — ChiliLovers.nu (Suède), fiche semence (niveau D)

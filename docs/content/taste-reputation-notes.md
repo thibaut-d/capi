@@ -226,7 +226,7 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-10-02 — ne pas éditer
 | habanero-chocolate | B | 3 | Bon | 2 (2 / 0) | — | fruity, sweet, earthy, smoky | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | habanero-mellow | D | 2 | Correct | 0 (0 / 0) | — | — | seuls des semenciers en parlent : à confirmer par une source qui ne vend pas la graine | signal O ou S ; 3 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques |
 | habanero-orange | A | 5 | Exceptionnel | 5 (5 / 0) | — | floral, fruity, citrus, tropical, sweet, smoky | — | — |
-| hungarian-hot-wax | C | 3 | Bon | 1 (1 / 0) | — | vegetal, sweet | une seule source indépendante (PepperScale) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
+| hungarian-hot-wax | B | 3 | Bon | 2 (2 / 0) | — | vegetal, sweet | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | jalapeno | B | 4 | Très bon | 3 (1 / 2) | — | vegetal, sweet | 3 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; un signal O ou S pour 5 |
 | jalapeno-pot-a-peno | C | 3 | Bon | 1 (1 / 0) | — | sweet | une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | jimmy-nardello | B | 4 | Très bon | 5 (3 / 2) | — | sweet, fruity, smoky | 5 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; un signal O ou S pour 5 |

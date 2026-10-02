@@ -175,6 +175,11 @@ un avis négatif sur un lot jaune possiblement atypique et un descriptif floral 
 score 3 inchangé. Le goût de savon rapporté par un tiers n'est pas compté. Les fiches Quickfire,
 Pot-a-Peño et Malagueta n'ont pas livré de dégustation personnelle assez précise dans cette passe.
 
+Quatrième passe : Hungarian Hot Wax, deux descriptions après culture dans un même fil Reddit.
+Le goût devient sucré à maturité selon un auteur ; un autre le décrit sucré et savoureux.
+L'identité des graines du premier reste incertaine. Grade C → B, score 3 inchangé ; fiche publiée
+et références recalculées.
+
 ### Ce qu'on ne fait pas
 
 - Pas de note écrite à la main, nulle part : la note sort du script.
