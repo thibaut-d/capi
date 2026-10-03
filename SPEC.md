@@ -66,7 +66,7 @@ Numéros et noms de la [spec socle](docs/superpowers/specs/2026-09-16-capi-found
 - Référence visuelle : les fiches du propriétaire dans `docs/design/reference/` (papier crème,
   bandeaux rouges au pinceau, titres condensés, annotations manuscrites, cartes blanches).
 - Jetons dans `packages/tokens` (couleurs, typo, espacements, rayons, ombres) → `dist/tokens.css` ;
-  polices locales dans `apps/web/public/fonts/` (Atkinson Hyperlegible pour le corps, Anton,
+  polices locales dans `apps/web/public/fonts/` (Luciole pour le corps, Atkinson Hyperlegible en repli, Anton,
   Permanent Marker, Caveat, Oswald — [licences](apps/web/public/fonts/LICENSES.md)).
 - Règle d'écriture : **PICTO + MOT-CLÉ + VALEUR** (`InfoRow` est la forme canonique), 3 à 5
   informations par section, jamais un bloc de trois lignes, une seule colonne, textes

@@ -6,7 +6,7 @@ import type { Lang } from '@capi/content';
 export const ui = {
   fr: {
     // — Navigation et pages communes —
-    siteName: 'Capi', varieties: 'Variétés', guide: 'Guide', app: 'Mon jardin', paths: 'Parcours',
+    siteName: 'Brindilo', varieties: 'Variétés', guide: 'Guide', app: 'Mon jardin', paths: 'Parcours',
     search: 'Recherche', searchPlaceholder: 'Chercher une variété ou une page',
     searchPlaceholderVarieties: 'Chercher une variété', searchPlaceholderGuide: 'Chercher dans le guide',
     notFound: 'Page introuvable', backHome: "Retour à l'accueil", soon: 'Bientôt', loading: 'Chargement…',
@@ -126,14 +126,14 @@ export const ui = {
 
     // — Clôture —
     brandLine: 'CULTIVER · GOÛTER · EXPLORER', contactInvite: 'Tu la cultives ? Dis-nous ce que tu as vu',
-    contactInviteInfoOnly: 'Tu as une information ?', contactEmail: 'bonjour@capi.app',
+    contactInviteInfoOnly: 'Tu as une information ?', contactEmail: 'bonjour@brindilo.com',
 
     // — Rails d'ordinateur, images —
     toc: 'Sommaire',
     imageCredit: 'Image', licensePublicDomain: 'Domaine public', licenseGenerated: 'Image générée',
   },
   en: {
-    siteName: 'Capi', varieties: 'Varieties', guide: 'Guide', app: 'My garden', paths: 'Paths',
+    siteName: 'Brindilo', varieties: 'Varieties', guide: 'Guide', app: 'My garden', paths: 'Paths',
     search: 'Search', searchPlaceholder: 'Search a variety or a page',
     searchPlaceholderVarieties: 'Search a variety', searchPlaceholderGuide: 'Search the guide',
     notFound: 'Page not found', backHome: 'Back to home', soon: 'Coming soon', loading: 'Loading…',
@@ -236,7 +236,7 @@ export const ui = {
     tierRuleText: 'Common = at least {n} counted seed sellers (growers and resellers with their own catalogue); marketplaces never count.',
 
     brandLine: 'GROW · TASTE · EXPLORE', contactInvite: 'Growing it? Tell us what you saw',
-    contactInviteInfoOnly: 'Do you know something we don’t?', contactEmail: 'bonjour@capi.app',
+    contactInviteInfoOnly: 'Do you know something we don’t?', contactEmail: 'bonjour@brindilo.com',
 
     toc: 'Contents',
     imageCredit: 'Image', licensePublicDomain: 'Public domain', licenseGenerated: 'Generated image',

@@ -42,8 +42,9 @@ Cette liste pilote l'exécution ; les sections historiques plus bas gardent le d
 
 1. [x] Mettre à jour la répartition des agents et nettoyer les contradictions du backlog
    (`AGENTS.md`, `TODO.md`, `TODO-CODEX.md`).
-2. [ ] Fermer les deux reliquats visibles déjà décidés : afficher **Brindilo** partout et intégrer
-   **Luciole**, licences et captures comprises.
+2. [~] **Brindilo est affiché** et **Luciole est intégrée** le 2026-10-03, licences et captures
+   comprises. Reste l'attribution visible dans la page « À propos » lorsqu'elle sera publiée ; ne
+   pas créer cette page hors de son chantier de contenu.
 3. [ ] Exécuter le catalogue avancé : P3, tâches 3 à 5 et 7 à 11 du plan.
 4. [ ] Exécuter le parcours du jardinier : P4, les dix tâches du plan.
 5. [ ] Appliquer les huit décisions de P2, puis lancer l'usine à fiches par lots de 20.
@@ -175,20 +176,18 @@ lecture et d'ergonomie ; faisons-le correctement avec Opus ».
 - [x] Nom « famille » pour le chantier 6 — **retenu le 2026-09-27** (variety-card-structure § 0.3).
 - [x] Police de lecture : **Luciole, retenue le 2026-09-27** (conçue et testée en français pour la
   basse vision, plus grande et aérée ; comparaison sur la même fiche vue par le propriétaire).
-- [ ] **Intégrer Luciole** : télécharger `Luciole_webfonts.zip` sur luciole-vision.com (Regular et
-  Bold en woff2) vers `apps/web/public/fonts/luciole-400.woff2` et `luciole-700.woff2` ;
-  `--font-body` dans `packages/tokens/src/index.ts` → `"Luciole", "Atkinson Hyperlegible", sans-serif`
-  puis `pnpm build:tokens` ; `@font-face` de `apps/web/src/styles/global.css` et préchargement de
-  `Base.astro` ; ligne et **attribution CC BY 4.0** dans `apps/web/public/fonts/LICENSES.md` et sur la
-  page « À propos » ; retirer Atkinson s'il n'est plus utilisé ; captures Playwright régénérées et
-  montrées au propriétaire (la largeur de Luciole peut couper des valeurs sur les cartes à 390 px).
+- [~] **Luciole intégrée le 2026-10-03** : Regular et Bold officielles en WOFF2, jeton, `@font-face`,
+  préchargement, attribution CC BY 4.0 dans `apps/web/public/fonts/LICENSES.md` et captures Playwright
+  régénérées. Les cartes à 390 px replient les valeurs sans les couper. Atkinson reste le repli
+  déclaré. Reste l'attribution visible dans la page « À propos », non publiée à ce jour.
 - [x] Nom public : **Brindilo, retenu le 2026-09-27** ([ADR 0007](docs/decisions/0007-nom-public-brindilo.md) :
   domaines .com .fr .app .garden libres ce jour-là, aucune marque « Brindilo » dans TMview).
   **Seul brindilo.com est réservé** (OVH, 2026-09-27) ; .fr, .app et .garden restent libres.
   **Action du propriétaire, facultative** : réserver brindilo.fr ; conseil en propriété industrielle
   avant tout dépôt de marque (marques voisines « Brindille »).
-- [ ] **Afficher Brindilo** dans le site et le manifeste PWA (ADR 0007, « Conséquences ») — le site
-  affiche encore « Capi ».
+- [x] **Brindilo affiché le 2026-10-03** dans l'interface française et anglaise, les titres HTML,
+  les métadonnées Open Graph et le manifeste PWA ; les identifiants techniques gardent « capi »
+  conformément à l'ADR 0007.
 - [x] Hébergement : **VPS OVH du propriétaire, retenu le 2026-09-27** ([ADR 0008](docs/decisions/0008-hebergement-vps-ovh.md),
   remplace Cloudflare) ; **fait** : DNS pointés et vérifiés, Caddy de hyphagraph qui importe les
   sites (fusionné dans `main` de hyphagraph), `deploy/brindilo.caddy`, utilisateur `brindilo-deploy`

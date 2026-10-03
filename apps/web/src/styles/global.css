@@ -2,7 +2,9 @@
    grille) reste affiché malgré l'attribut — le filtrage en place de la recherche ne cachait rien. */
 [hidden] { display: none !important; }
 
-/* Polices locales (WOFF2, latin ; OFL 1.1 sauf Permanent Marker en Apache 2.0 — voir public/fonts/LICENSES.md). Familles = jetons @capi/tokens. */
+/* Polices locales WOFF2 ; Luciole est sous CC BY 4.0, les autres licences sont dans public/fonts/LICENSES.md. Familles = jetons @capi/tokens. */
+@font-face { font-family: 'Luciole'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/luciole-400.woff2') format('woff2'); }
+@font-face { font-family: 'Luciole'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/luciole-700.woff2') format('woff2'); }
 @font-face { font-family: 'Atkinson Hyperlegible'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/atkinson-hyperlegible-400.woff2') format('woff2'); }
 @font-face { font-family: 'Atkinson Hyperlegible'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/atkinson-hyperlegible-700.woff2') format('woff2'); }
 @font-face { font-family: 'Anton'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/anton-400.woff2') format('woff2'); }

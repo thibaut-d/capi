@@ -1,9 +1,14 @@
 # Polices embarquées — licences
 
-Fichiers WOFF2 (sous-ensemble latin) téléchargés le 2026-09-20 depuis le CDN Google Fonts (`fonts.gstatic.com`) via l’API CSS `https://fonts.googleapis.com/css2`. Chaque police est servie en local (`/fonts/*.woff2`, `font-display: swap`) ; les familles CSS correspondent aux jetons `@capi/tokens` (`--font-body`, `--font-display`, `--font-brush`, `--font-hand`, `--font-kicker`).
+Chaque police est servie en local (`/fonts/*.woff2`, `font-display: swap`) ; les familles CSS
+correspondent aux jetons `@capi/tokens` (`--font-body`, `--font-display`, `--font-brush`,
+`--font-hand`, `--font-kicker`). Luciole Regular et Bold ont été téléchargées le 2026-10-03 depuis
+le paquet webfont officiel de luciole-vision.com. Les autres fichiers sont des sous-ensembles latins
+téléchargés le 2026-09-20 depuis le CDN Google Fonts (`fonts.gstatic.com`) via son API CSS.
 
 | Police | Fichiers | Jeton | Auteurs | Licence | Spécimen | Texte de licence |
 |---|---|---|---|---|---|---|
+| Luciole | `luciole-400.woff2, luciole-700.woff2` | `--font-body` | Laurent Bourcellier et Jonathan Perez | Creative Commons Attribution 4.0 International | https://luciole-vision.com/ | https://creativecommons.org/licenses/by/4.0/legalcode.en |
 | Atkinson Hyperlegible | `atkinson-hyperlegible-400.woff2, atkinson-hyperlegible-700.woff2` | `--font-body` | Braille Institute, Applied Design Works, Elliott Scott, Megan Eiswerth, Linus Boman, Theodore Petrosky | SIL Open Font License 1.1 | https://fonts.google.com/specimen/Atkinson+Hyperlegible | https://github.com/google/fonts/blob/main/ofl/atkinsonhyperlegible/OFL.txt |
 | Anton | `anton-400.woff2` | `--font-display` | Vernon Adams | SIL Open Font License 1.1 | https://fonts.google.com/specimen/Anton | https://github.com/google/fonts/blob/main/ofl/anton/OFL.txt |
 | Permanent Marker | `permanent-marker-400.woff2` | `--font-brush` | Font Diner | Apache License 2.0 | https://fonts.google.com/specimen/Permanent+Marker | https://github.com/google/fonts/blob/main/apache/permanentmarker/LICENSE.txt |
@@ -14,6 +19,8 @@ Remarque : Permanent Marker est publiée sous Apache 2.0 (et non OFL) — vérif
 
 ## Mentions de copyright
 
+- Luciole : © Laurent Bourcellier & Jonathan Perez, 2019. Utilisée sous licence CC BY 4.0 ; aucune
+  modification du dessin de caractères, fichiers renommés pour le chargement web du projet.
 - Atkinson Hyperlegible : Copyright 2020 Braille Institute of America, Inc.
 - Anton : Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
 - Caveat : Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)

@@ -43,8 +43,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       manifest: {
         id: '/app',
-        name: 'Capi',
-        short_name: 'Capi',
+        name: 'Brindilo',
+        short_name: 'Brindilo',
         description: 'Le compagnon du piment : fiches, guide, ton jardin.',
         lang: 'fr',
         start_url: '/app',

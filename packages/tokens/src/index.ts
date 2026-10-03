@@ -9,7 +9,7 @@ export const theme = {
   space: { xs: '4px', sm: '8px', md: '16px', lg: '24px', xl: '32px' },
   font: {
     display: '"Anton", sans-serif', brush: '"Permanent Marker", cursive', hand: '"Caveat", cursive',
-    kicker: '"Oswald", sans-serif', body: '"Atkinson Hyperlegible", "Inter", sans-serif',
+    kicker: '"Oswald", sans-serif', body: '"Luciole", "Atkinson Hyperlegible", sans-serif',
   },
   fontSize: { xs: '0.875rem', sm: '1rem', md: '1.25rem', lg: '1.5rem', xl: '2rem', display: '3rem', value: '2.5rem' },
   shadow: { card: '0 6px 20px rgba(17, 17, 17, 0.08)' },

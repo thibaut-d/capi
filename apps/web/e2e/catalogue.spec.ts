@@ -60,7 +60,11 @@ test('sur ordinateur, la grille de cartes pleines a au moins deux colonnes', asy
 // L'accueil est une vitrine : les entrées et les variétés sont des cartes, plus une liste de liens.
 test('l’accueil montre ses entrées et une carte de variété', async ({ page }) => {
   await page.goto('/fr/');
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Capi');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Brindilo');
+  await expect(page).toHaveTitle('Brindilo');
+  await expect(page.locator('meta[property="og:site_name"]')).toHaveAttribute('content', 'Brindilo');
+  const manifest = await page.request.get('/manifest.webmanifest');
+  expect(await manifest.json()).toMatchObject({ name: 'Brindilo', short_name: 'Brindilo' });
   for (const entry of ['Catalogue', 'Guide', 'Glossaire', 'Recherche']) {
     await expect(page.locator('.entry-card').filter({ hasText: entry })).toHaveCount(1);
   }
