@@ -313,21 +313,21 @@ export function filtersToQuery(f: CatalogueFilters, sort: SortKey): string;   //
 export function queryToFilters(q: string): { filters: CatalogueFilters; sort: SortKey };
 ```
 
-- [ ] **Étape 1 : tests qui échouent** — au moins : plage de force (réutiliser `heatBandOf` du
+- [x] **Étape 1 : tests qui échouent** — au moins : plage de force (réutiliser `heatBandOf` du
   moteur) ; plage de goût ; donnée absente pour un filtre réglé ⇒ `unknown`, pas `shown`, pas
   compté dans `hiddenCount` ; hors plage ⇒ `hiddenCount` ; couleurs = au moins une en commun ; taille
   par le haut de la fourchette ; note minimale ; tri par goût décroissant avec les absents en dernier ;
   tri par nom localisé ; aller-retour `filtersToQuery` → `queryToFilters` identique pour un filtre
   complet ; une requête inconnue (`?zzz=1`) donne des filtres vides sans erreur. Écrire chaque test
   avec des données explicites (trois à cinq `CatalogueItem`).
-- [ ] **Étape 2 : lancer** — ÉCHEC.
-- [ ] **Étape 3 : implémenter** en suivant exactement la même logique « réglé ? donnée présente ?
+- [x] **Étape 2 : lancer** — ÉCHEC.
+- [x] **Étape 3 : implémenter** en suivant exactement la même logique « réglé ? donnée présente ?
   dans la plage ? » que `rankForProfile` du moteur (`packages/domain/src/recommend/rank.ts`) : un
   axe réglé et une donnée absente ⇒ `unknown` ; un axe réglé hors plage ⇒ `hiddenCount++` ;
   sinon `shown`. Mots de l'adresse : force `doux|moyen|fort|superhot` (↔ `mild|medium|hot|superhot`),
   goût `1-5`, taille `petite|moyenne|grande`, tri `gout|force|precocite|facilite|productivite|nom`.
-- [ ] **Étape 4 : lancer** — VERT ; exporter.
-- [ ] **Étape 5 : gate + commit** (`git add` des deux fichiers et de `index.ts`) :
+- [x] **Étape 4 : lancer** — VERT ; exporter.
+- [x] **Étape 5 : gate + commit** (`git add` des deux fichiers et de `index.ts`) :
   « Catalogue : filtres en plages, section « pas encore connu », tris, état des filtres dans l'adresse ».
 
 ---
