@@ -379,11 +379,11 @@ autres d'au moins un palier** (1 point de note, ou 1 cran de `heatBandOf` pour l
 la taille) ; aucun badge si une variété n'a pas la donnée ; `estimated` recopié de `scoreMeta` ;
 `identical` = axes où toutes les valeurs présentes arrondies sont égales.
 
-- [ ] **Étape 1 : tests** — trois variétés goût 5 / 4 / 4 ⇒ badge `tastiest` ; 5 / 4,5 / 4 ⇒ aucun
+- [x] **Étape 1 : tests** — trois variétés goût 5 / 4 / 4 ⇒ badge `tastiest` ; 5 / 4,5 / 4 ⇒ aucun
   (écart < 1 avec la 2ᵉ) ; une variété sans goût ⇒ aucun badge goût ; force 1 (doux) / 5 (superhot) ⇒
   `hottest` ; taille 30-45 / 60-100 ⇒ `smallest` ; goûts 4 / 4 ⇒ `identical` contient `taste`.
-- [ ] **Étapes 2-4** : ÉCHEC, implémenter, VERT.
-- [ ] **Étape 5 : commit** — « Catalogue : badges de différence de la comparaison (un palier d'écart, jamais sur donnée absente) ».
+- [x] **Étapes 2-4** : ÉCHEC, implémenter, VERT.
+- [x] **Étape 5 : commit** — « Catalogue : badges de différence de la comparaison (un palier d'écart, jamais sur donnée absente) ».
 
 ---
 

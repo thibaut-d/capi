@@ -43,3 +43,5 @@ export { filterCatalogue, filtersToQuery, queryToFilters, sizeOf, sortCatalogue 
 export type { CatalogueFilters, CatalogueItem, Level, SortKey } from './catalogue/filter';
 export { rankCatalogue } from './catalogue/rankings';
 export type { RankedRow, Ranking, RankingItem } from './catalogue/rankings';
+export { compareBadges } from './catalogue/compare';
+export type { Badge, BadgeKind } from './catalogue/compare';
