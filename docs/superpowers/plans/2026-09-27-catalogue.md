@@ -351,11 +351,11 @@ Règles (spec § 5) : valeur = `scores[axis]` (ou `decorative` pour `trait: 'pla
 `where` filtre sur d'autres notes (bornes incluses) ; absents exclus ; tri par **valeur arrondie**
 décroissante, puis **prouvées avant estimées**, puis valeur exacte, puis grade (A avant E), puis id.
 
-- [ ] **Étape 1 : tests** — un 5 estimé passe **après** un 5 prouvé et **avant** un 4 prouvé ; un 4,5
+- [x] **Étape 1 : tests** — un 5 estimé passe **après** un 5 prouvé et **avant** un 4 prouvé ; un 4,5
   estimé et un 4,5 prouvé : arrondis à 5 tous deux (`Math.round`), le prouvé d'abord ; `where`
   (meilleurs doux : `heat.max = 2`) exclut un 2,5 ; décoratif lu dans `decorative`.
-- [ ] **Étapes 2-4** : lancer (ÉCHEC), implémenter, lancer (VERT).
-- [ ] **Étape 5 : commit** — « Catalogue : classements, estimées après prouvées à note arrondie égale ».
+- [x] **Étapes 2-4** : lancer (ÉCHEC), implémenter, lancer (VERT).
+- [x] **Étape 5 : commit** — « Catalogue : classements, estimées après prouvées à note arrondie égale ».
 
 ---
 

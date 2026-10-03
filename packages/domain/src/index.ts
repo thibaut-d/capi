@@ -41,3 +41,5 @@ export { normalizeName, editDistance, searchVarieties } from './catalogue/search
 export type { SearchEntry, SearchHit } from './catalogue/search';
 export { filterCatalogue, filtersToQuery, queryToFilters, sizeOf, sortCatalogue } from './catalogue/filter';
 export type { CatalogueFilters, CatalogueItem, Level, SortKey } from './catalogue/filter';
+export { rankCatalogue } from './catalogue/rankings';
+export type { RankedRow, Ranking, RankingItem } from './catalogue/rankings';
