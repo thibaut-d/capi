@@ -158,26 +158,13 @@ export function SearchBox({
     };
   }, [query, scope, loadPagefind]);
 
-  // Barre en place des Variétés (spec § 3, décision du 2026-09-27) : cache les cartes statiques qui
-  // ne correspondent pas, via `data-id` (VarietyCard.astro, VarietyCardCompact.astro) ; le store
-  // partagé est ce que la tâche 7 (filtres) lira et écrira à son tour.
+  // Barre en place des Variétés (spec § 3, décision du 2026-09-27) : publie le texte dans le store
+  // partagé. `CatalogueFilters` combine ensuite recherche, filtres et tris avant de toucher aux
+  // cartes statiques : une seule autorité décide donc de leur visibilité.
   useEffect(() => {
     if (!inline || scopeProp !== 'varieties') return;
     setSharedQuery(query);
-    if (typeof document === 'undefined') return;
-    const cards = document.querySelectorAll<HTMLElement>('[data-id]');
-    const q = query.trim();
-    const shown = new Set(varietyResult.hits.map((h) => h.id));
-    cards.forEach((el) => {
-      el.hidden = q.length >= 2 && !shown.has(el.dataset.id ?? '');
-    });
-    // Un groupe (intertitre + cartes, `data-search-group`) dont toutes les cartes sont cachées se
-    // cache avec elles : sinon l'intertitre reste seul au-dessus du vide.
-    document.querySelectorAll<HTMLElement>('[data-search-group]').forEach((group) => {
-      const own = group.querySelectorAll<HTMLElement>('[data-id]');
-      group.hidden = own.length > 0 && [...own].every((el) => el.hidden);
-    });
-  }, [inline, scopeProp, query, varietyResult, setSharedQuery]);
+  }, [inline, scopeProp, query, setSharedQuery]);
 
   const rootRef = useRef<HTMLDivElement | null>(null);
   // Progressive enhancement : `client:only` ne rend rien côté serveur (Astro) — la page sert donc

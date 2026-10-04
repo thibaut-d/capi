@@ -35,12 +35,34 @@ test('le catalogue liste les variétés en cartes, la fiche introuvable en compa
   await expect(page).toHaveURL(/\/fr\/varietes\/carolina-reaper\/$/);
 });
 
-// Les features à venir ne sont pas dessinées : ni filtre, ni tri, ni « Mes graines », ni verdict.
-test('le catalogue ne dessine aucun bouton mort', async ({ page }) => {
+test('les filtres goût 4-5 gardent les cartes statiques et isolent les données inconnues', async ({ page }) => {
   await page.goto('/fr/varietes/');
-  await expect(page.getByRole('button')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Goût' }).click();
+  await page.getByRole('checkbox', { name: 'Très bon' }).check();
+  await page.getByRole('checkbox', { name: 'Exceptionnel' }).check();
+
+  await expect(page).toHaveURL(/gout=4-5/);
+  await expect(page.locator('[data-catalogue-source] [data-id="aji-charapita"]')).toBeVisible();
+  await expect(page.locator('[data-catalogue-source] [data-id="carolina-reaper"]')).toBeHidden();
+  const unknown = page.locator('.catalogue-filters__unknown');
+  await expect(unknown.getByText(/Pas encore connu/)).toBeVisible();
+  await unknown.getByText(/Pas encore connu/).click();
+  expect(await unknown.locator('[data-id]').count()).toBeGreaterThanOrEqual(1);
+});
+
+test('le tri par force réordonne les cartes et les filtres avancés sont accessibles', async ({ page }) => {
+  await page.goto('/fr/varietes/');
+  await page.getByRole('combobox', { name: 'Trier' }).selectOption('heat');
+  await expect(page).toHaveURL(/tri=force/);
+  await expect(page.locator('[data-id="carolina-reaper"]')).toHaveCSS('order', '0');
+  await page.getByRole('button', { name: 'Plus de filtres' }).click();
+  await expect(page.getByRole('group', { name: 'Le piment' })).toBeVisible();
+  await expect(page.getByRole('group', { name: 'La culture' })).toBeVisible();
+});
+
+test('le catalogue ne dessine pas les fonctions encore absentes', async ({ page }) => {
+  await page.goto('/fr/varietes/');
   await expect(page.getByText('Mes graines')).toHaveCount(0);
-  await expect(page.getByText('Dehors chez toi')).toHaveCount(0);
 });
 
 // Design § 4.3 : la grille passe à 2 colonnes dès 700 px, à 3 dès 1 100 px. Avec une seule carte

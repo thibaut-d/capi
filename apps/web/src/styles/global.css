@@ -527,6 +527,56 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 }
 .search-box__seeAll, .search-box__seeElsewhere { font-weight: 700; }
 
+/* Catalogue avancé (spec catalogue § 4) : quatre filtres immédiatement lisibles, détails à la demande. */
+.catalogue-filters { display: grid; gap: var(--space-sm); margin: var(--space-lg) 0; }
+.catalogue-filters__primary, .catalogue-filters__actions { display: flex; flex-wrap: wrap; gap: var(--space-xs); align-items: center; }
+.catalogue-filters__trigger {
+  font: inherit; font-weight: 700; color: var(--color-ink); cursor: pointer; min-height: 2.75rem;
+  padding: 4px 14px; border-radius: 999px; border: 2px solid color-mix(in srgb, var(--color-ink) 25%, var(--color-surface));
+  background: var(--color-surface);
+}
+.catalogue-filters__trigger[aria-expanded='true'] { border-color: var(--color-brush-red); background: color-mix(in srgb, var(--color-brush-red) 10%, var(--color-surface)); }
+.catalogue-filters__trigger:focus-visible, .catalogue-filters select:focus-visible, .catalogue-filters summary:focus-visible { outline: 3px solid var(--color-accent-sun); outline-offset: 2px; }
+.catalogue-filters__panel, .catalogue-filters__more fieldset {
+  display: grid; grid-template-columns: 1fr; gap: var(--space-sm); margin: 0; padding: var(--space-md);
+  border: 1px solid var(--color-rule); border-radius: var(--radius-md); background: var(--color-surface);
+}
+.catalogue-filters legend { font-weight: 700; padding: 0 var(--space-xs); }
+.catalogue-filters label { display: inline-flex; align-items: center; gap: var(--space-xs); font-weight: 700; }
+.catalogue-filters__panel .choice, .catalogue-filters__panel > .button { font-size: var(--font-size-md); }
+.catalogue-filters input[type='checkbox'] { width: 1.35rem; height: 1.35rem; accent-color: var(--color-brush-red); }
+.catalogue-filters__colors label { cursor: pointer; }
+.catalogue-filters__colors { display: flex; flex-wrap: wrap; }
+.catalogue-filters__swatch { width: 2rem; height: 2rem; border-radius: 999px; border: 2px solid var(--color-rule); background: var(--swatch, var(--color-ink-muted)); }
+.catalogue-filters__swatch[data-color='red'] { --swatch: #c8302f; }
+.catalogue-filters__swatch[data-color='orange'] { --swatch: #e77817; }
+.catalogue-filters__swatch[data-color='yellow'] { --swatch: #e7bd20; }
+.catalogue-filters__swatch[data-color='green'] { --swatch: #3f7f42; }
+.catalogue-filters__swatch[data-color='purple'] { --swatch: #6d3e80; }
+.catalogue-filters__swatch[data-color='chocolate'] { --swatch: #70452f; }
+.catalogue-filters__swatch[data-color='white'] { --swatch: #fff; }
+.catalogue-filters__swatch[data-color='peach'] { --swatch: #f1a47d; }
+.catalogue-filters__swatch[data-color='black'] { --swatch: #242424; }
+.catalogue-filters__actions { justify-content: space-between; }
+.catalogue-filters__actions > .button { background: var(--color-surface); color: var(--color-ink); border: 2px solid var(--color-brush-red); border-radius: 999px; font-size: var(--font-size-md); }
+.catalogue-filters__sort { margin-left: auto; }
+.catalogue-filters select { font: inherit; min-height: 2.75rem; padding: 4px var(--space-sm); color: var(--color-ink); background: var(--color-surface); border: 1px solid var(--color-rule); border-radius: var(--radius-sm); }
+.catalogue-filters__more { display: grid; gap: var(--space-sm); }
+.catalogue-filters__more fieldset { display: grid; align-content: start; }
+.catalogue-filters__choices { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-md); }
+.catalogue-filters__field-label { font-weight: 700; }
+.catalogue-filters__count { margin: 0; color: var(--color-ink-muted); font-weight: 700; }
+.catalogue-filters__empty { display: grid; justify-items: start; gap: var(--space-sm); padding: var(--space-md); border-radius: var(--radius-md); background: color-mix(in srgb, var(--color-brush-red) 8%, var(--color-surface)); }
+.catalogue-filters__empty p { margin: 0; font-weight: 700; }
+.catalogue-filters__unknown { margin: var(--space-md) 0; }
+.catalogue-filters__unknown > summary { cursor: pointer; min-height: 2.75rem; padding: var(--space-xs) 0; font-weight: 700; }
+.catalogue-filters__unknown > .card-grid { margin-top: var(--space-sm); }
+.vcard__home:not(:empty) { display: inline-flex; align-items: center; font-size: var(--font-size-xs); font-weight: 700; color: var(--color-ink-muted); }
+@media (min-width: 43.75rem) {
+  .catalogue-filters__panel { grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); }
+  .catalogue-filters__more { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 /* Écran « Chez moi » (spec moteur § 7.1) : pastilles de réglage touchables, panneaux, ligne du moteur. */
 .chez-moi__from { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-sm); font-size: var(--font-size-lg); font-weight: 700; }
 .link-button { font: inherit; font-size: var(--font-size-sm); font-weight: 400; color: var(--color-ink); background: none; border: 0; padding: var(--space-xs); text-decoration: underline; cursor: pointer; min-height: 2.75rem; }

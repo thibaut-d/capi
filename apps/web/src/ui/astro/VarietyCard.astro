@@ -4,9 +4,8 @@
 // espèce, pastille de niveau, puis goût / force / arômes / hauteur · port · jours / particularité.
 //
 // Props seulement (AGENTS.md § 6, règle 5) : aucun accès au contenu, aucune chaîne visible écrite
-// ici. Ce que la maquette montre et qu'on ne dessine pas : les verdicts du moteur (« Dehors chez
-// toi », « Étagère LED ») et « Mes graines » — ces features n'existent pas, on ne dessine pas un
-// bouton mort.
+// ici. L'emplacement « chez toi » reste vide côté serveur ; l'îlot du catalogue le remplit seulement
+// quand un profil avec ville existe. « Mes graines » n'existe pas encore : aucun bouton mort.
 import RatingRow from './RatingRow.astro';
 
 type Icon = { icon: string; text: string };
@@ -62,6 +61,7 @@ const Title = level === 3 ? 'h3' : 'h2';
       </Title>
       {kicker && <p class="vcard__kicker">{kicker}</p>}
       {tier && <p><span class={tierTag ? `status status--${tierTag}` : 'status'}>{tier}</span></p>}
+      <span class="vcard__home" data-slot="home"></span>
     </div>
   </div>
 

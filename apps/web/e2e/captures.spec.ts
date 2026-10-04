@@ -53,9 +53,15 @@ test('accueil, fiche, guide, recherche, 404', async ({ page }) => {
   await page.goto('/fr/varietes/');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Variétés');
   await shot(page, '18-catalogue-fr');
+  await page.getByRole('button', { name: 'Goût' }).click();
+  await page.getByRole('checkbox', { name: 'Très bon' }).check();
+  await page.getByRole('checkbox', { name: 'Exceptionnel' }).check();
+  await shot(page, '18a-catalogue-filtre');
+  await page.getByRole('button', { name: 'Plus de filtres' }).click();
+  await shot(page, '18b-catalogue-filtres-avances');
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto('/fr/varietes/');
-  await shot(page, '18b-catalogue-ordinateur');
+  await shot(page, '18c-catalogue-ordinateur');
   await page.setViewportSize({ width: 390, height: 844 });
 });
 

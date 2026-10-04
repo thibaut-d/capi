@@ -1,6 +1,7 @@
 import { useId } from 'react';
 import { useTranslation } from 'react-i18next';
 import { HEAT_BANDS, MEANS, type HeatBand, type Mean, type Profile } from '@capi/domain';
+import { RangeChips } from '../../components/RangeChips';
 
 export type ChipPanel = 'heat' | 'taste';
 type Props = {
@@ -11,19 +12,6 @@ type Props = {
 };
 
 const TASTES = [1, 2, 3, 4, 5] as const;
-
-/** Nouvelle plage de force après un toucher sur le cran `b` : les crans restent contigus. */
-function toggleBand(range: Profile['heat'], b: HeatBand): Profile['heat'] {
-  const i = HEAT_BANDS.indexOf(b);
-  if (!range) return [b, b];
-  const [lo, hi] = range.map((x) => HEAT_BANDS.indexOf(x)) as [number, number];
-  if (i < lo) return [b, range[1]];
-  if (i > hi) return [range[0], b];
-  if (lo === hi) return undefined;
-  if (i === lo) return [HEAT_BANDS[lo + 1]!, range[1]];
-  if (i === hi) return [range[0], HEAT_BANDS[hi - 1]!];
-  return [b, b];
-}
 
 /** Ôte une clé optionnelle plutôt que d'y écrire `undefined` (profil propre dans la base). */
 function without<K extends keyof Profile>(p: Profile, key: K): Profile {
@@ -47,11 +35,10 @@ export function ProfileChips({ profile, open, setOpen, onChange }: Props) {
   const tasteValue = profile.taste
     ? profile.taste[0] === 5 ? t('chezMoi.taste.5') : t('chezMoi.range', { from: t(`chezMoi.taste.${profile.taste[0]}`), to: t('chezMoi.taste.5') })
     : t('chezMoi.any');
-  const setHeat = (b: HeatBand) => {
-    const heat = toggleBand(profile.heat, b);
+  const setHeat = (heat: [HeatBand, HeatBand] | undefined) => {
     onChange(heat ? { ...profile, heat } : without(profile, 'heat'));
   };
-  const setTaste = (min: number | null) => onChange({ ...profile, taste: min === null ? null : [min, 5] });
+  const setTaste = (taste: [number, number] | undefined) => onChange({ ...profile, taste: taste ?? null });
   const toggleMean = (m: Mean) => onChange({ ...profile, means: { ...profile.means, [m]: !profile.means[m] } });
 
   return (
@@ -81,39 +68,15 @@ export function ProfileChips({ profile, open, setOpen, onChange }: Props) {
       </div>
 
       {open === 'heat' ? (
-        <fieldset id={`${id}-heat`} className="choice-group card profile-panel">
-          <legend className="field__label">{t('chezMoi.heat.label')}</legend>
-          {HEAT_BANDS.map((b) => {
-            const on = !!profile.heat && HEAT_BANDS.indexOf(b) >= HEAT_BANDS.indexOf(profile.heat[0]) && HEAT_BANDS.indexOf(b) <= HEAT_BANDS.indexOf(profile.heat[1]);
-            return (
-              <label key={b} className="choice profile-panel__choice">
-                <input type="checkbox" checked={on} onChange={() => setHeat(b)} />
-                <span>
-                  <span className="profile-panel__word">{t(`chezMoi.heat.${b}`)}</span>
-                  <span className="profile-panel__use text-muted">{t(`chezMoi.heat.use.${b}`)}</span>
-                </span>
-              </label>
-            );
-          })}
-          <button type="button" className="button" onClick={() => setOpen(null)}>{t('chezMoi.close')}</button>
-        </fieldset>
+        <RangeChips id={`${id}-heat`} legend={t('chezMoi.heat.label')} value={profile.heat}
+          options={HEAT_BANDS.map((b) => ({ value: b, label: t(`chezMoi.heat.${b}`), detail: t(`chezMoi.heat.use.${b}`) }))}
+          onChange={setHeat} closeLabel={t('chezMoi.close')} onClose={() => setOpen(null)} className="choice-group card profile-panel" />
       ) : null}
 
       {open === 'taste' ? (
-        <fieldset id={`${id}-taste`} className="choice-group card profile-panel">
-          <legend className="field__label">{t('chezMoi.taste.label')}</legend>
-          <label className="choice">
-            <input type="radio" name={`${id}-taste-r`} checked={profile.taste === null || profile.taste === undefined} onChange={() => setTaste(null)} />
-            <span>{t('chezMoi.taste.any')}</span>
-          </label>
-          {TASTES.map((n) => (
-            <label key={n} className="choice">
-              <input type="radio" name={`${id}-taste-r`} checked={profile.taste?.[0] === n} onChange={() => setTaste(n)} />
-              <span>{t(`chezMoi.taste.${n}`)}</span>
-            </label>
-          ))}
-          <button type="button" className="button" onClick={() => setOpen(null)}>{t('chezMoi.close')}</button>
-        </fieldset>
+        <RangeChips id={`${id}-taste`} legend={t('chezMoi.taste.label')} value={profile.taste ?? undefined}
+          options={TASTES.map((n) => ({ value: n, label: t(`chezMoi.taste.${n}`) }))} mode="minimum" anyLabel={t('chezMoi.taste.any')}
+          onChange={setTaste} closeLabel={t('chezMoi.close')} onClose={() => setOpen(null)} className="choice-group card profile-panel" />
       ) : null}
     </div>
   );

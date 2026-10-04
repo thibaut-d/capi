@@ -448,10 +448,10 @@ dans un emplacement prévu de la carte (`<span data-slot="home">` à ajouter à 
 vide côté serveur) ; filtre « pousse chez moi » (décoché). L'état vit dans l'adresse
 (`filtersToQuery`, `history.replaceState`).
 
-- [ ] **Étape 1 : test** : filtre goût 4-5 masque les cartes hors plage ; une variété sans goût va dans
+- [x] **Étape 1 : test** : filtre goût 4-5 masque les cartes hors plage ; une variété sans goût va dans
   « Pas encore connu » ; tri par force réordonne ; liste vide ⇒ message + bouton ; l'adresse change.
-- [ ] **Étapes 2-4** : ÉCHEC, implémenter, VERT.
-- [ ] **Étape 5 : captures** (`apps/web/e2e/catalogue.spec.ts`) : liste filtrée, panneau ouvert ; axe ;
+- [x] **Étapes 2-4** : ÉCHEC, implémenter, VERT.
+- [x] **Étape 5 : captures** (`apps/web/e2e/catalogue.spec.ts`) : liste filtrée, panneau ouvert ; axe ;
   gate complet ; commit : « Catalogue : liste filtrable et triable sur les cartes statiques, pastille chez toi, adresse partageable ».
 
 ---
