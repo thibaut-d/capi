@@ -45,3 +45,17 @@ export { rankCatalogue } from './catalogue/rankings';
 export type { RankedRow, Ranking, RankingItem } from './catalogue/rankings';
 export { compareBadges } from './catalogue/compare';
 export type { Badge, BadgeKind } from './catalogue/compare';
+
+export {
+  seedSchema,
+  plantSchema,
+  phaseSchema,
+  eventSchema,
+  photoSchema,
+  slotSchema,
+  candidateSchema,
+  PLANT_END_REASONS,
+  PHASE_KINDS,
+  EVENT_KINDS,
+} from './garden/schema';
+export type { Seed, Plant, Phase, GardenEvent, Photo, Slot, Candidate } from './garden/schema';

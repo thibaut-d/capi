@@ -92,12 +92,12 @@ export type Photo = z.infer<typeof photoSchema>; export type Slot = z.infer<type
 export type Candidate = z.infer<typeof candidateSchema>;
 ```
 
-- [ ] **Étape 1 : tests** — un plant sans `varietyId` ni `customVariety` est refusé ; un plant avec
+- [x] **Étape 1 : tests** — un plant sans `varietyId` ni `customVariety` est refusé ; un plant avec
   `customVariety` seul passe ; `startedAt` dans une semaine refusé ; un événement `harvest` avec
   `data: { count: 3 }` passe ; un `kind` inconnu (`'rain'`) passe (énumération ouverte) ; `count: 0`
   refusé.
-- [ ] **Étapes 2-4** : ÉCHEC, écrire le fichier ci-dessus, VERT ; exporter tout.
-- [ ] **Étape 5 : commit** — « Jardin : schémas des graines, plants, phases, moments, photos, emplacements et candidats ».
+- [x] **Étapes 2-4** : ÉCHEC, écrire le fichier ci-dessus, VERT ; exporter tout.
+- [x] **Étape 5 : commit** — « Jardin : schémas des graines, plants, phases, moments, photos, emplacements et candidats ».
 
 ---
 
