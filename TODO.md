@@ -143,9 +143,9 @@ commence à la tâche 3.)*
 5. [ ] **Exécuter le catalogue avancé** : tâches 3 à 5 et 7 à 11 du plan (filtres,
    classements, badges, liste filtrable, pages de classement, panier de comparaison, familles et
    mise à jour des documents). La recherche, l'index léger et le champ généraliste sont déjà livrés.
-   *(2026-10-04 : tâches 3 à 5 et 7 à 9 livrées — filtres, tris, adresse partageable, classements,
+   *(2026-10-04 : tâches 3 à 5 et 7 à 10 livrées — filtres, tris, adresse partageable, classements,
    badges, liste interactive, sept pages de classement par langue et comparaison de quatre variétés
-   sur l’appareil ; restent 10 et 11.)*
+   sur l’appareil, familles branchées dans la recherche et les fiches sans contenu anticipé ; reste 11.)*
 
 ### P4 — Spec « parcours utilisateur » (features 3, 5 et 8)
 

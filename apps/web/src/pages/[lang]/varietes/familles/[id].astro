@@ -1,0 +1,45 @@
+---
+import { getCollection } from 'astro:content';
+import type { GetStaticPaths } from 'astro';
+import { pick, type Crop, type Family, type ImageEntry, type Lang, type Variety } from '@capi/content';
+import Base from '../../../../layouts/Base.astro';
+import CardGrid from '../../../../ui/astro/CardGrid.astro';
+import Text from '../../../../ui/astro/Text.astro';
+import VarietyCard from '../../../../ui/astro/VarietyCard.astro';
+import { t } from '../../../../i18n/ui';
+import { fill } from '../../../../lib/fiche';
+import { varietyCardProps, type CardContext } from '../../../../lib/variety-card';
+import { families } from '../../../../lib/families';
+
+export const getStaticPaths = (async () => {
+  return (['fr', 'en'] as const).flatMap((lang) => families.map((family) => ({
+    params: { lang, id: family.id },
+    props: { family },
+  })));
+}) satisfies GetStaticPaths;
+
+const { lang } = Astro.params as { lang: Lang };
+const { family } = Astro.props as { family: Family };
+const T = t(lang);
+const name = pick(family.name, lang);
+const varieties = (await getCollection('varieties')).map((entry) => entry.data as Variety);
+const members = family.members.flatMap((id) => {
+  const variety = varieties.find((entry) => entry.id === id);
+  return variety ? [variety] : [];
+});
+const crops = (await getCollection('crops')).map((entry) => entry.data as Crop);
+const images = (await getCollection('images')).map((entry) => entry.data as ImageEntry);
+const ctx = (variety: Variety): CardContext => ({ lang, T, crop: crops.find((crop) => crop.id === variety.crop)!, images, level: 2 });
+---
+
+<Base lang={lang} title={fill(T('familyTitle'), { name })} description={T('familyLead')} indexable wide>
+  <header class="page-header">
+    <Text variant="display" as="h1">{fill(T('familyTitle'), { name })}</Text>
+    <Text variant="body">{T('familyLead')}</Text>
+  </header>
+  <div data-catalogue-source>
+    <CardGrid>
+      {members.map((variety) => <VarietyCard {...varietyCardProps(variety, ctx(variety))} />)}
+    </CardGrid>
+  </div>
+</Base>

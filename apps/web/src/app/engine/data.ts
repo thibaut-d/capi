@@ -12,7 +12,8 @@ const get = async <T,>(url: string): Promise<T> => {
 /** Trois fichiers figés au build et pré-cachés : fonctionne hors ligne. */
 export function loadEngineData(): Promise<EngineData> {
   cache ??= Promise.all([get<VarietyIndexEntry[]>('/varieties.index.json'), get<ClimateCity[]>('/climate.index.json'), get<EngineConfig>('/engine.config.json')])
-    .then(([varieties, cities, engine]) => ({ varieties, cities, engine }))
+    // Les entrées `family` ne sont que des portes de recherche : jamais des candidates du moteur.
+    .then(([varieties, cities, engine]) => ({ varieties: varieties.filter((entry) => entry.kind !== 'family'), cities, engine }))
     .catch((e: unknown) => { cache = undefined; throw e; });
   return cache;
 }

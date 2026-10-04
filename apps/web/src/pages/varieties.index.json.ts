@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { buildVarietyIndex } from '@capi/content';
+import { families } from '../lib/families';
 
 // Index léger des variétés, figé au build : le service worker le pré-cache et l'app hors ligne
 // s'appuie dessus pour lister les variétés sans le reste du contenu éditorial.
@@ -9,7 +10,11 @@ import { buildVarietyIndex } from '@capi/content';
 export const GET: APIRoute = async () => {
   const varieties = await getCollection('varieties');
   const crops = await getCollection('crops');
-  return new Response(JSON.stringify(buildVarietyIndex(varieties.map((v) => v.data), crops.map((c) => c.data))), {
+  return new Response(JSON.stringify(buildVarietyIndex(
+    varieties.map((v) => v.data),
+    crops.map((c) => c.data),
+    families,
+  )), {
     headers: { 'content-type': 'application/json' },
   });
 };

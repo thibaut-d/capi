@@ -40,10 +40,14 @@ export type VarietyIndexEntry = {
   needs: Needs;
   /** `plant.decorative.score` (préférence « décoratif » du profil, spec moteur § 4.1). */
   decorative?: number;
+  /** Membres d'une entrée de recherche `family` ; absent sur une variété. */
+  members?: string[];
 };
 
-export function buildVarietyIndex(varieties: Variety[], crops: Crop[]): VarietyIndexEntry[] {
-  return varieties.map((v) => {
+export type Family = { id: string; name: LocalizedText; members: string[] };
+
+export function buildVarietyIndex(varieties: Variety[], crops: Crop[], families: Family[] = []): VarietyIndexEntry[] {
+  const entries = varieties.map((v) => {
     const engine = crops.find((c) => c.id === v.crop)?.engine;
     const card = toVarietyCard(v);
     const tolerances: VarietyIndexEntry['tolerances'] = {
@@ -73,4 +77,17 @@ export function buildVarietyIndex(varieties: Variety[], crops: Crop[]): VarietyI
       ...(v.plant?.decorative ? { decorative: v.plant.decorative.score } : {}),
     };
   });
+  return [
+    ...entries,
+    ...families.map((family): VarietyIndexEntry => ({
+      id: family.id,
+      crop: '',
+      kind: 'family',
+      name: family.name,
+      access: 'family',
+      scores: {},
+      needs: {},
+      members: family.members,
+    })),
+  ];
 }

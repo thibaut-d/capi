@@ -71,7 +71,7 @@ const defaultLoadPagefind = (): Promise<PagefindModule> => import(/* @vite-ignor
 const toEntries = (idx: VarietyIndexEntry[]): SearchEntry[] =>
   idx.map((v) => ({
     id: v.id,
-    kind: v.kind === 'infoOnly' ? 'infoOnly' : 'variety',
+    kind: v.kind === 'family' ? 'family' : v.kind === 'infoOnly' ? 'infoOnly' : 'variety',
     names: [v.name.fr, ...(v.name.en && v.name.en !== v.name.fr ? [v.name.en] : [])],
     aliases: v.aliases ?? [],
     forms: v.forms ?? [],
@@ -237,7 +237,7 @@ export function SearchBox({
                     return (
                       <span key={id}>
                         {i > 0 && ', '}
-                        <a href={`/${lang}/varietes/${id}/`}>{v.name.fr}</a>
+                        <a href={v.kind === 'family' ? `/${lang}/varietes/familles/${id}/` : `/${lang}/varietes/${id}/`}>{v.name[lang as 'fr' | 'en'] ?? v.name.fr}</a>
                       </span>
                     );
                   })}
@@ -251,7 +251,7 @@ export function SearchBox({
                 if (!v) return null;
                 return (
                   <li key={h.id}>
-                    <a href={`/${lang}/varietes/${h.id}/`}>{v.name.fr}</a>
+                    <a href={h.kind === 'family' ? `/${lang}/varietes/familles/${h.id}/` : `/${lang}/varietes/${h.id}/`}>{v.name[lang as 'fr' | 'en'] ?? v.name.fr}</a>
                     {h.kind === 'infoOnly' && <span className="search-box__tag">{labels.infoOnly}</span>}
                   </li>
                 );

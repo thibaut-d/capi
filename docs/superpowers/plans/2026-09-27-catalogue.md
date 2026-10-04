@@ -521,7 +521,7 @@ n'existe, cette tâche ajoute seulement le code qui les lira (tester avec une fi
 et la route `/[lang]/varietes/familles/[id].astro` ne génère aucune page. Test : avec la fixture,
 `searchVarieties` sur l'index renvoie la famille en premier pour « rocoto ».
 
-- [ ] Étapes : test (ÉCHEC) → implémentation → VERT → gate → commit « Catalogue : les familles branchées dans la recherche et sur la fiche (contenu au chantier 6) ».
+- [x] Étapes : test (ÉCHEC) → implémentation → VERT → gate → commit « Catalogue : les familles branchées dans la recherche et sur la fiche (contenu au chantier 6) ».
 
 ---
 

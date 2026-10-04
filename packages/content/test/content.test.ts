@@ -7,7 +7,8 @@ import { glossarySchema } from '../schemas/glossary';
 import { varietySchema } from '../schemas/variety';
 import { pick, buildVarietyIndex } from '../src/index';
 import { loadContent, getVariety, loadDir } from '../src/node';
-import type { EngineConfig } from '@capi/domain';
+import { searchVarieties, type EngineConfig, type SearchEntry } from '@capi/domain';
+import type { Family } from '../src/index-light';
 
 describe('index léger et moteur', () => {
   const c = loadContent();
@@ -121,6 +122,19 @@ describe('contenu', () => {
     const info = idx.find((v) => v.id === 'pepper-x')!;
     expect(info.colors).toBeUndefined();
     expect(info.tolerances).toBeUndefined();
+  });
+  it('ajoute une famille à la recherche et la place avant ses membres pour son nom exact', () => {
+    const family = JSON.parse(readFileSync(new URL('../__fixtures__/families/rocoto.json', import.meta.url), 'utf8')) as Family;
+    const idx = buildVarietyIndex(loadContent().varieties, loadContent().crops, [family]);
+    const entries: SearchEntry[] = idx.map((entry) => ({
+      id: entry.id,
+      kind: entry.kind === 'family' ? 'family' : entry.kind === 'infoOnly' ? 'infoOnly' : 'variety',
+      names: [entry.name.fr],
+      aliases: entry.aliases ?? [],
+      forms: entry.forms ?? [],
+      taste: entry.scores.taste,
+    }));
+    expect(searchVarieties(entries, 'rocoto').hits[0]).toEqual({ id: 'rocoto', kind: 'family', match: 'family' });
   });
 });
 

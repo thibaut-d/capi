@@ -14,4 +14,4 @@ export type Content = { crops: Crop[]; varieties: Variety[]; pages: Page[]; path
 export const pick = (text: LocalizedText, lang: Lang): string => text[lang] ?? text.fr;
 export type { Lang, LocalizedText, Variety, Page, Path, GlossaryTerm, Crop, ImageEntry, SetupModel };
 export { LANGS, localizedText } from '../schemas/common';
-export { buildVarietyIndex, type VarietyIndexEntry } from './index-light';
+export { buildVarietyIndex, type Family, type VarietyIndexEntry } from './index-light';

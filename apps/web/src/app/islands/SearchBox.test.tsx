@@ -25,6 +25,7 @@ const index: VarietyIndexEntry[] = [
   { id: 'aji-charapita', crop: 'chili', kind: 'variety', name: { fr: 'Ají Charapita' }, access: 'free', needs: {}, scores: { taste: 5 } },
   { id: 'rawit', crop: 'chili', kind: 'variety', name: { fr: 'Rawit' }, access: 'free', needs: {}, scores: { taste: 3 } },
   { id: 'pepper-x', crop: 'chili', kind: 'infoOnly', name: { fr: 'Pepper X' }, access: 'free', needs: {}, scores: {} },
+  { id: 'rocoto', crop: '', kind: 'family', name: { fr: 'Rocoto' }, access: 'family', needs: {}, scores: {}, members: ['rocoto-turbo-pube'] },
 ];
 
 const fetchIndex = async () => index;
@@ -49,5 +50,12 @@ describe('SearchBox', () => {
     fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'carolina' } });
     await waitFor(() => expect(screen.queryByText(labels.loading)).toBeNull());
     expect(screen.queryByText('Carolina Reaper')).toBeNull();
+  });
+
+  it('un nom de famille ouvre la page de famille', async () => {
+    render(<SearchBox lang="fr" labels={labels} scope="varieties" inline={false} fetchIndex={fetchIndex} loadPagefind={loadPagefind} />);
+    fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'rocoto' } });
+    const link = await screen.findByRole('link', { name: 'Rocoto' });
+    expect(link).toHaveAttribute('href', '/fr/varietes/familles/rocoto/');
   });
 });
