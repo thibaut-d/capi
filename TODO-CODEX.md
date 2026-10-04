@@ -165,6 +165,8 @@ not worth growing again », « superhots that actually taste good ».
 
 ### Passe du 2026-10-04
 
+Deux dégustations d'Aji White Fantasy dans r/Peppers sont maintenant consignées : fruit à pointe encore verte jugé peu goûteux par un cultivateur, et fruits de même maturité jugés moins sucrés par un autre. Les deux restent neutres car la maturité est incertaine. Le score calculé reste 2, grade C. Deux fils r/PepperLovers repérés par la recherche étaient bloqués à la lecture et n'ont pas été intégrés. Les autres résultats examinés (Friggitello, Peperone di Senise, Cascabel, Cayennetta, Chilaca et Dedo de Moça) ne réunissaient pas une identification sûre de la variété et une dégustation attribuable à son cultivateur.
+
 Un témoignage de cultivateur ajouté pour Aji Omnicolor dans un fil Reddit sur les ajis : grade C → B, score 3 inchangé. L'avis reste vague sur la saveur propre à cette variété ; la comparaison avec le serrano n'est pas codée comme arôme. Les autres mentions examinées dans cette passe ne réunissaient pas à la fois une culture personnelle, une dégustation attribuable à la bonne variété et un auteur indépendant identifiable.
 
 Un témoignage direct supplémentaire trouvé pour Gernika : semis, récolte et dégustation par le même auteur ; grade C → B, score 3 inchangé. Les mentions de Cumari do Pará déjà présentes et les identifications incertaines de Cascabel, Chilaca, Prairie Fire et Dedo de Moça n'ajoutent pas de preuve indépendante exploitable.

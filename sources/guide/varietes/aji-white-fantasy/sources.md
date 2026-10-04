@@ -37,6 +37,9 @@ Espèce annoncée : *C. baccatum* (4) — à confirmer. SHU annoncés : 5,000 to
 
 - [Aji White Fantasy](https://www.reddit.com/r/HotPeppers/comments/x3zcbt/aji_white_fantasy/) — Reddit r/HotPeppers, fil ouvert et lu le 2026-10-01 ; droits : **inspiration seule**. Dans l'axe « réputation gustative », Obi_Vayne_Kenobi décrit ses fruits blancs crus comme doux, rappelant le melon et le raisin frais ; ObeyTheChief, qui en a cultivé deux plants, les juge fades. Le premier distingue explicitement la forme blanche de la jaune ; le second préfère presque les fruits avant jaunissement. Avis contradictoires conservés séparément.
 - [https://www.reddit.com/r/HotPeppers/comments/1alxrtj/](https://www.reddit.com/r/HotPeppers/comments/1alxrtj/) — Reddit r/HotPeppers : thetimavery les a cultivés plusieurs années, les apprécie frais et les juge citronnés ; l’avis négatif déjà documenté demeure. Droits : **inspiration seule** ; lu le 2026-10-02.
+- [Aji White Fantasy Peppers Confuse Me](https://www.reddit.com/r/Peppers/comments/15cbnmu/aji_white_fantasy_peppers_confuse_me/) — Reddit r/Peppers, fil ouvert et lu le 2026-10-04 ; droits : **inspiration seule**. Fishthatwalks_7959 trouve peu de saveur à ses fruits encore verts à la pointe, mais ne sait pas s'ils sont assez mûrs. semaj356, qui cultive aussi la variété, trouve les fruits cueillis à ce stade moins sucrés que ceux entièrement mûrs. Deux descriptions conservées comme neutres : le stade de maturité empêche de conclure sur l'intérêt gustatif du cultivar.
+
+Le 2026-10-04, deux autres fils r/PepperLovers apparus dans la recherche n'étaient pas lisibles : Reddit affichait un contrôle d'accès. Leurs extraits ne sont pas intégrés aux preuves ni au score.
 
 
 ## À compléter
