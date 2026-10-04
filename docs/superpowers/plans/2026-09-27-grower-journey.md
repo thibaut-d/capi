@@ -117,7 +117,7 @@ export function splitSowing(sowing: Plant, keep: number, now: Date, newId: () =>
 export function timelineOf(plant: Plant, all: Plant[], events: GardenEvent[], photos: Photo[]): ({ type: 'event'; item: GardenEvent } | { type: 'photo'; item: Photo })[];
 ```
 
-- [ ] **Étape 1 : tests qui échouent**
+- [x] **Étape 1 : tests qui échouent**
 
 ```ts
 import { describe, expect, it } from 'vitest';
@@ -172,8 +172,8 @@ describe('âge et timeline', () => {
 });
 ```
 
-- [ ] **Étape 2 : lancer** — ÉCHEC.
-- [ ] **Étape 3 : implémenter** `logic.ts` :
+- [x] **Étape 2 : lancer** — ÉCHEC.
+- [x] **Étape 3 : implémenter** `logic.ts` :
 
 ```ts
 import type { Candidate, GardenEvent, Phase, Photo, Plant } from './schema';
@@ -225,8 +225,8 @@ export function timelineOf(plant: Plant, all: Plant[], events: GardenEvent[], ph
 (Le paramètre `all` de `timelineOf` est gardé pour un futur parent de parent ; s'il gêne le lint
 « unused », le préfixer `_all`.) Vérifier le test d'âge : semis le 1ᵉʳ mars, 17 avril ⇒ 47 jours ✓.
 
-- [ ] **Étape 4 : lancer** — VERT ; exporter.
-- [ ] **Étape 5 : commit** — « Jardin : état dérivé d'un emplacement, âge depuis le semis, repiquage d'un semis en plants, timeline héritée ».
+- [x] **Étape 4 : lancer** — VERT ; exporter.
+- [x] **Étape 5 : commit** — « Jardin : état dérivé d'un emplacement, âge depuis le semis, repiquage d'un semis en plants, timeline héritée ».
 
 ---
 
