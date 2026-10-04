@@ -4,7 +4,7 @@
     "fr": "Intérêt gustatif : ce que des sources indépendantes disent du goût d'une variété"
   },
   "version": 1,
-  "updated": "2026-10-02",
+  "updated": "2026-10-04",
   "status": "exploratory",
   "notes": "docs/content/taste-reputation-notes.md",
   "sourceSheets": "sources/guide/varietes/<slug>/sources.md",
@@ -1798,6 +1798,14 @@
     {
       "id": "reddit-hotpeppers-guindilla-ibarra-2025",
       "url": "https://www.reddit.com/r/HotPeppers/comments/1jd2b5d/if_you_could_only_grow_3_types_of_peppers_for_the/",
+      "type": "forum",
+      "publisher": "Reddit r/HotPeppers",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "reddit-hotpeppers-aji-omnicolor-2026",
+      "url": "https://www.reddit.com/r/HotPeppers/comments/1sme8tk/aj%C3%AD_lemon_drop/",
       "type": "forum",
       "publisher": "Reddit r/HotPeppers",
       "rights": "inspiration seule",
@@ -6138,6 +6146,20 @@
       "limits": "L'auteur la cite dans sa liste de culture annuelle et précise plus bas acheter les graines sous le nom « piparra Ibarra vascas blanca ». Jugement culinaire sur la forme au vinaigre, sans arôme décrit ni appréciation du fruit cru.",
       "verified": true,
       "reviewedOn": "2026-10-03"
+    },
+    {
+      "id": "obs-taste-aji-omnicolor-reddit-farmerkev420710",
+      "cultivarId": "aji-omnicolor",
+      "sourceId": "reddit-hotpeppers-aji-omnicolor-2026",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "My aji omnicolor, aji fantasy and aji pineapple plants get huge too. Tons of flowers [...] The omnicolor is almost ornamental but the peppers are like a serrano. I haven't found an Aji I didnt like so far",
+      "limits": "Deux messages du même cultivateur dans le fil ; il apprécie ses ajis, mais ne décrit pas l'arôme propre à l'Omnicolor. La comparaison au serrano peut viser le piquant ; aucun descripteur attribué.",
+      "verified": true,
+      "reviewedOn": "2026-10-04"
     }
   ],
   "lineageFallbacks": [

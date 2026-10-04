@@ -13,6 +13,10 @@
 Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
 - [Eure Tops und Flops der Chili-Saison 2025](https://chiliforum.hot-pain.de/threads/eure-tops-und-flops-der-chili-saison-2025.44995/) — Hot-Pain.de (inspiration seule) : KölnKräuter (top) « diese genial fruchtig-saftigen Naschchilis … optisch ist es auch ein Traum ».
 
+## Axe « réputation gustative » (2026-10-04)
+
+- [Ají Lemon Drop — discussion incluant Aji Omnicolor](https://www.reddit.com/r/HotPeppers/comments/1sme8tk/aj%C3%AD_lemon_drop/) — Reddit r/HotPeppers, fil ouvert et lu le 2026-10-04 ; droits : **inspiration seule**. `farmerKev420710` dit cultiver Aji Omnicolor et n'avoir trouvé aucun aji qui lui déplaise. Il compare ses fruits à ceux d'un serrano sans préciser s'il parle du goût ou du piquant. Avis favorable mais vague, sans descripteur aromatique propre à cette variété.
+
 ## Fusionné depuis `aj-iacute-omnicolor` (2026-09-22)
 Ce que disait la fiche `aj-iacute-omnicolor` : **Faux identifiant** (entité HTML « Aj&iacute; Omnicolor ») : c'est l'**Ají Omnicolor**, *C. baccatum* nain multicolore (jaune pâle → jaune → orange → rouge → violet), ~50 000 SHU chez Victoriana. **À fusionner dans `aji-omnicolor`.**
 - [Chilli Pepper Seed Ají Omnicolor](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Aj-Omnicolor/) — Victoriana Nursery Gardens (Royaume-Uni), fiche semence (niveau D)

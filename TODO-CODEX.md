@@ -148,7 +148,7 @@ r/gardening, r/Chilli) en est plein ; Claude Code ne peut pas y aller.
 **Une seule source indépendante ou un seul éditeur positif** (grade C ; priorité aux fiches
 commerciales peu documentées) : `7-pot-bubblegum` · `aji-ayuyo` ·
 `aji-finlandia` · `aji-minas-gerais` ·
-`aji-omnicolor` · `aji-white-fantasy` · `apache-f1` · `black-pearl` (ancre 2) ·
+`aji-white-fantasy` · `apache-f1` · `black-pearl` (ancre 2) ·
 `cascabel` · `cayennetta-f1` · `chilaca` · `cumari-do-para` · `dedo-de-mocha` ·
 `friggitello` · `gernika` ·
 `jalapeno-pot-a-peno` · `malagueta` · `mulato` · `numex-twilight` (ancre 1) ·
@@ -162,6 +162,10 @@ validées et consigner les témoignages contradictoires sans forcer leur note.
 **Fils généraux à dépouiller** (chaque avis va sur la variété qu'il concerne) : « best tasting
 pepper you've grown », « most flavorful chinense / baccatum », « overrated peppers », « peppers
 not worth growing again », « superhots that actually taste good ».
+
+### Passe du 2026-10-04
+
+Un témoignage de cultivateur ajouté pour Aji Omnicolor dans un fil Reddit sur les ajis : grade C → B, score 3 inchangé. L'avis reste vague sur la saveur propre à cette variété ; la comparaison avec le serrano n'est pas codée comme arôme. Les autres mentions examinées dans cette passe ne réunissaient pas à la fois une culture personnelle, une dégustation attribuable à la bonne variété et un auteur indépendant identifiable.
 
 ### Passe du 2026-10-02
 
