@@ -7,7 +7,15 @@ import '../styles/global.css';
 
 // `wide` : la page gère elle-même sa largeur (fiche variété, rails collants d'ordinateur). Partout
 // ailleurs le corps reste la colonne de lecture de 40 rem.
-type Props = { lang: Lang; title: string; description: string; indexable?: boolean; noindex?: boolean; wide?: boolean };
+type Props = {
+  lang: Lang;
+  title: string;
+  description: string;
+  indexable?: boolean;
+  noindex?: boolean;
+  wide?: boolean;
+  alternatePaths?: Partial<Record<Lang, string>>;
+};
 const props = Astro.props;
 const { lang, title, description, indexable = false, wide = false } = props;
 // Préversion (STAGE ≠ production, voir astro.config.mjs) : tout le site est noindex, sans alternates.
@@ -15,6 +23,7 @@ const noindex = props.noindex === true || import.meta.env.STAGE !== 'production'
 const locales = ['fr', 'en'] as const;
 // Chemin courant sans le préfixe de langue, pour pointer vers la même page dans chaque locale.
 const path = Astro.url.pathname.replace(new RegExp(`^/${lang}(?=/|$)`), '');
+const alternatePath = (locale: Lang) => props.alternatePaths?.[locale] ?? path;
 const preloaded = ['luciole-400', 'anton-400', 'permanent-marker-400'];
 
 // Barre de navigation commune : aucune page du site n'est une impasse — une page de guide, la
@@ -47,8 +56,8 @@ const current = (href: string) => (href.replace(/\/+$/, '') === here ? 'page' : 
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     {noindex && <meta name="robots" content="noindex" />}
-    {!noindex && locales.map((l) => <link rel="alternate" hreflang={l} href={new URL(getRelativeLocaleUrl(l, path), Astro.site).href} />)}
-    {!noindex && <link rel="alternate" hreflang="x-default" href={new URL(getRelativeLocaleUrl('fr', path), Astro.site).href} />}
+    {!noindex && locales.map((l) => <link rel="alternate" hreflang={l} href={new URL(getRelativeLocaleUrl(l, alternatePath(l)), Astro.site).href} />)}
+    {!noindex && <link rel="alternate" hreflang="x-default" href={new URL(getRelativeLocaleUrl('fr', alternatePath('fr')), Astro.site).href} />}
     <link rel="manifest" href="/manifest.webmanifest" />
     {/* Sans icône déclarée, le navigateur demande /favicon.ico (404 dans la console, relevé par Lighthouse). */}
     <link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192" />

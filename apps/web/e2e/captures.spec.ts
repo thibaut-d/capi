@@ -59,6 +59,9 @@ test('accueil, fiche, guide, recherche, 404', async ({ page }) => {
   await shot(page, '18a-catalogue-filtre');
   await page.getByRole('button', { name: 'Plus de filtres' }).click();
   await shot(page, '18b-catalogue-filtres-avances');
+  await page.goto('/fr/varietes/classements/meilleurs-gouts/');
+  await expect(page.getByRole('heading', { level: 1, name: 'Les meilleurs goûts' })).toBeVisible();
+  await shot(page, '18d-classement-meilleurs-gouts');
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto('/fr/varietes/');
   await shot(page, '18c-catalogue-ordinateur');

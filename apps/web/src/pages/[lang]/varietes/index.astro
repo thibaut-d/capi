@@ -54,6 +54,7 @@ const notSold = all.filter((v) => v.kind === 'infoOnly');
   </div>
 
   <CatalogueFilters client:only="react" lang={lang} labels={catalogueFilterLabels(T)} />
+  <p class="catalogue-rankings-link"><a href={`/${lang}/varietes/classements/`}>{T('rankingsSeeAll')}</a></p>
 
   <div data-catalogue-source>
     <CardGrid>

@@ -473,11 +473,11 @@ l'« estimé » ; sinon en ajouter un, `pnpm build:tokens`). Moins de 3 lignes :
 variétés notées pour l'instant » + lien vers le catalogue. Page indexable, dans le sitemap. Index des
 classements : les sept en cartes d'entrée (`EntryCard`).
 
-- [ ] **Étape 1 : test** (`apps/web/src/lib/rankings.test.ts` sur la fonction de préparation des
+- [x] **Étape 1 : test** (`apps/web/src/lib/rankings.test.ts` sur la fonction de préparation des
   lignes, extraite dans `apps/web/src/lib/rankings.ts`) : estimées après prouvées à égalité, tag
   présent ; moins de 3 lignes ⇒ `sparse: true`.
-- [ ] **Étapes 2-4** : ÉCHEC, implémenter, VERT.
-- [ ] **Étape 5** : capture d'un classement ; gate complet (Lighthouse compris : pages publiques) ;
+- [x] **Étapes 2-4** : ÉCHEC, implémenter, VERT.
+- [x] **Étape 5** : capture d'un classement ; gate complet (Lighthouse compris : pages publiques) ;
   commit : « Catalogue : sept classements publics par langue, notes estimées après les prouvées, en couleur et tag « estimé » ».
 
 ---

@@ -1,0 +1,74 @@
+---
+import { getCollection } from 'astro:content';
+import type { GetStaticPaths } from 'astro';
+import { buildVarietyIndex, type Crop, type Lang } from '@capi/content';
+import type { Ranking } from '@capi/domain';
+import Base from '../../../../layouts/Base.astro';
+import Text from '../../../../ui/astro/Text.astro';
+import VarietyCard from '../../../../ui/astro/VarietyCard.astro';
+import { t } from '../../../../i18n/ui';
+import { fill } from '../../../../lib/fiche';
+import { prepareRanking } from '../../../../lib/rankings';
+import { RANKING_ROUTES, type RankingRouteId } from '../../../../lib/ranking-routes';
+import { varietyCardProps, type CardContext } from '../../../../lib/variety-card';
+
+export const getStaticPaths = (async () => {
+  const crops = (await getCollection('crops')).map((entry) => entry.data);
+  return (['fr', 'en'] as const).flatMap((lang) => crops.flatMap((crop) => crop.rankings.flatMap((ranking) => {
+    const route = RANKING_ROUTES[ranking.id as RankingRouteId];
+    return route ? [{ params: { lang, id: route[lang] }, props: { cropId: crop.id, rankingId: ranking.id } }] : [];
+  })));
+}) satisfies GetStaticPaths;
+
+const { lang } = Astro.params as { lang: Lang };
+const { cropId, rankingId } = Astro.props as { cropId: string; rankingId: RankingRouteId };
+const T = t(lang);
+const route = RANKING_ROUTES[rankingId];
+const crops = (await getCollection('crops')).map((entry) => entry.data);
+const crop = crops.find((entry) => entry.id === cropId) as Crop;
+const ranking = crop.rankings.find((entry) => entry.id === rankingId) as Ranking;
+const varieties = (await getCollection('varieties')).map((entry) => entry.data);
+const images = (await getCollection('images')).map((entry) => entry.data);
+const byId = new Map(varieties.map((variety) => [variety.id, variety]));
+const prepared = prepareRanking(buildVarietyIndex(varieties, crops).filter((entry) => entry.crop === cropId), ranking);
+const ctx = (): CardContext => ({ lang, T, crop, images, level: 2 });
+const number = new Intl.NumberFormat(lang, { maximumFractionDigits: 1 });
+---
+
+<Base
+  lang={lang}
+  title={T(route.title)}
+  description={T(route.lead)}
+  indexable
+  wide
+  alternatePaths={{
+    fr: `/varietes/classements/${route.fr}/`,
+    en: `/varietes/classements/${route.en}/`,
+  }}
+>
+  <header class="page-header">
+    <Text variant="display" as="h1">{T(route.title)}</Text>
+    <Text variant="body">{T(route.lead)}</Text>
+  </header>
+
+  {prepared.sparse && (
+    <p class="ranking-sparse">{T('rankingSparse')} <a href={`/${lang}/varietes/`}>{T('rankingBackCatalogue')}</a></p>
+  )}
+
+  <ol class="ranking-list">
+    {prepared.rows.map((row, index) => {
+      const variety = byId.get(row.item.id)!;
+      return (
+        <li class:list={['ranking-row', { 'ranking-row--estimated': row.estimated }]}>
+          <p class="ranking-row__meta">
+            <span class="ranking-row__position">{fill(T('rankingPosition'), { rank: index + 1 })}</span>
+            <strong class="ranking-row__value">{number.format(row.value)}{T('outOf')}</strong>
+            {row.tag && <span class="ranking-row__estimated">{T('rankingEstimated')}</span>}
+            {!row.estimated && row.grade && <span class="ranking-row__grade">{fill(T('rankingGrade'), { grade: row.grade })}</span>}
+          </p>
+          <VarietyCard {...varietyCardProps(variety, ctx())} />
+        </li>
+      );
+    })}
+  </ol>
+</Base>

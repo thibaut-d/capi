@@ -36,6 +36,19 @@ export const ui = {
     filterHomeGreat: 'Très adaptée', filterHomeGood: 'Adaptée', filterHomeLimited: 'Possible avec réserves',
     filterHomeNo: 'Pas ici', filterHomeUnknown: 'On ne sait pas',
 
+    // — Classements publics (catalogue § 5) —
+    rankingsTitle: 'Classements', rankingsLead: 'Les variétés qui ressortent, critère par critère.',
+    rankingsSeeAll: 'Voir les classements ›', rankingSparse: 'Peu de variétés notées pour l’instant.',
+    rankingBackCatalogue: 'Voir tout le catalogue ›', rankingEstimated: 'estimé', rankingGrade: 'grade {grade}',
+    rankingPosition: 'N° {rank}',
+    rankingBestTaste: 'Les meilleurs goûts', rankingBestTasteLead: 'Le plaisir en bouche avant la force.',
+    rankingEarliest: 'Les plus précoces', rankingEarliestLead: 'Celles qui donnent leurs premiers fruits le plus vite.',
+    rankingEasiest: 'Les plus faciles', rankingEasiestLead: 'Les plus simples pour commencer et réussir.',
+    rankingBestSmallPot: 'Les meilleures en petit pot', rankingBestSmallPotLead: 'Celles qui tolèrent le mieux un volume contenu.',
+    rankingMostDecorative: 'Les plus décoratives', rankingMostDecorativeLead: 'Feuillage, port et fruits qui attirent le regard.',
+    rankingBestMild: 'Les meilleurs piments doux', rankingBestMildLead: 'Du goût parmi les forces douces.',
+    rankingBestSuperhot: 'Les meilleurs superhots', rankingBestSuperhotLead: 'Du goût même au sommet de l’échelle de force.',
+
     // — Guide : corps de page, parcours, pages hors parcours —
     doTitle: 'À faire', dontTitle: 'À éviter', seeAlso: 'À lire aussi',
     otherPages: 'Pages hors parcours', inThisPath: 'Dans ce parcours',
@@ -179,6 +192,18 @@ export const ui = {
     filterSortEase: 'Ease', filterSortProductivity: 'Productivity', filterSortName: 'Name',
     filterHomeGreat: 'Very suitable', filterHomeGood: 'Suitable', filterHomeLimited: 'Possible, with caveats',
     filterHomeNo: 'Not here', filterHomeUnknown: 'We do not know',
+
+    rankingsTitle: 'Rankings', rankingsLead: 'Standout varieties, one criterion at a time.',
+    rankingsSeeAll: 'See the rankings ›', rankingSparse: 'Only a few varieties are rated for now.',
+    rankingBackCatalogue: 'See the full catalogue ›', rankingEstimated: 'estimated', rankingGrade: 'grade {grade}',
+    rankingPosition: 'No. {rank}',
+    rankingBestTaste: 'Best taste', rankingBestTasteLead: 'Flavour first, ahead of heat.',
+    rankingEarliest: 'Earliest varieties', rankingEarliestLead: 'The quickest to produce their first fruit.',
+    rankingEasiest: 'Easiest varieties', rankingEasiestLead: 'The simplest varieties to start and succeed with.',
+    rankingBestSmallPot: 'Best in small pots', rankingBestSmallPotLead: 'The varieties that cope best with limited volume.',
+    rankingMostDecorative: 'Most ornamental', rankingMostDecorativeLead: 'Foliage, habit and fruit that catch the eye.',
+    rankingBestMild: 'Best mild peppers', rankingBestMildLead: 'The tastiest among the milder heat levels.',
+    rankingBestSuperhot: 'Best superhots', rankingBestSuperhotLead: 'Flavour even at the top of the heat scale.',
 
     doTitle: 'Do', dontTitle: 'Avoid', seeAlso: 'Read next',
     otherPages: 'Pages outside a path', inThisPath: 'In this path',

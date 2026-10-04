@@ -571,11 +571,24 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .catalogue-filters__unknown { margin: var(--space-md) 0; }
 .catalogue-filters__unknown > summary { cursor: pointer; min-height: 2.75rem; padding: var(--space-xs) 0; font-weight: 700; }
 .catalogue-filters__unknown > .card-grid { margin-top: var(--space-sm); }
+.catalogue-rankings-link { margin: 0 0 var(--space-lg); font-weight: 700; }
 .vcard__home:not(:empty) { display: inline-flex; align-items: center; font-size: var(--font-size-xs); font-weight: 700; color: var(--color-ink-muted); }
 @media (min-width: 43.75rem) {
   .catalogue-filters__panel { grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); }
   .catalogue-filters__more { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Classements publics (spec catalogue § 5) : le rang et l'honnêteté de la note avant la carte. */
+.ranking-list { list-style: none; display: grid; gap: var(--space-lg); max-width: 52.5rem; margin: var(--space-lg) 0; padding: 0; }
+.ranking-row { display: grid; gap: var(--space-xs); }
+.ranking-row__meta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-xs) var(--space-sm); margin: 0 var(--space-sm); }
+.ranking-row__position { font-family: var(--font-display); font-size: var(--font-size-xl); }
+.ranking-row__value { font-size: var(--font-size-lg); }
+.ranking-row__grade, .ranking-row__estimated { font-size: var(--font-size-sm); font-weight: 700; border-radius: 999px; padding: 2px 10px; }
+.ranking-row__grade { background: color-mix(in srgb, var(--color-leaf-green) 14%, var(--color-surface)); }
+.ranking-row__estimated { color: var(--color-accent-estimated); border: 2px solid var(--color-accent-estimated); }
+.ranking-row--estimated .vcard { border: 3px solid var(--color-accent-estimated); background: color-mix(in srgb, var(--color-accent-estimated) 5%, var(--color-surface)); }
+.ranking-sparse { max-width: 52.5rem; padding: var(--space-md); border-radius: var(--radius-md); background: color-mix(in srgb, var(--color-accent-sun) 18%, var(--color-surface)); }
 
 /* Écran « Chez moi » (spec moteur § 7.1) : pastilles de réglage touchables, panneaux, ligne du moteur. */
 .chez-moi__from { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-sm); font-size: var(--font-size-lg); font-weight: 700; }

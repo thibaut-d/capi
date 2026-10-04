@@ -65,6 +65,42 @@ test('le catalogue ne dessine pas les fonctions encore absentes', async ({ page 
   await expect(page.getByText('Mes graines')).toHaveCount(0);
 });
 
+test('l’index des classements présente les sept questions publiques', async ({ page }) => {
+  await page.goto('/fr/varietes/classements/');
+  await expect(page.getByRole('heading', { level: 1, name: 'Classements' })).toBeVisible();
+  await expect(page.locator('.entry-card')).toHaveCount(7);
+  await expect(page.getByRole('link', { name: 'Les meilleurs goûts' })).toHaveAttribute(
+    'href',
+    '/fr/varietes/classements/meilleurs-gouts/',
+  );
+});
+
+test('un classement distingue les preuves des estimations sans les faire gagner à égalité', async ({ page }) => {
+  await page.goto('/fr/varietes/classements/meilleurs-gouts/');
+  await expect(page.getByRole('heading', { level: 1, name: 'Les meilleurs goûts' })).toBeVisible();
+  expect(await page.locator('.ranking-row').count()).toBeGreaterThanOrEqual(3);
+
+  const estimated = page.locator('.ranking-row--estimated').first();
+  await expect(estimated.getByText('estimé', { exact: true })).toBeVisible();
+  expect(await estimated.evaluate((estimate) => {
+    const value = estimate.querySelector('.ranking-row__value')?.textContent;
+    let previous = estimate.previousElementSibling;
+    while (previous) {
+      if (!previous.classList.contains('ranking-row--estimated')
+        && previous.querySelector('.ranking-row__value')?.textContent === value) return true;
+      previous = previous.previousElementSibling;
+    }
+    return false;
+  })).toBe(true);
+});
+
+test('un classement encore court le dit et ramène au catalogue', async ({ page }) => {
+  await page.goto('/fr/varietes/classements/meilleurs-superhots/');
+  await expect(page.getByText(/Peu de variétés notées/)).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Voir tout le catalogue ›' })).toHaveAttribute('href', '/fr/varietes/');
+  expect(await page.locator('.ranking-row').count()).toBeLessThan(3);
+});
+
 // Design § 4.3 : la grille passe à 2 colonnes dès 700 px, à 3 dès 1 100 px. Avec une seule carte
 // pleine au catalogue, on lit la grille elle-même plutôt que la position de deux cartes.
 test('sur ordinateur, la grille de cartes pleines a au moins deux colonnes', async ({ page }) => {
