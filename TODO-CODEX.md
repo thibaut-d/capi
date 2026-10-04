@@ -165,6 +165,8 @@ not worth growing again », « superhots that actually taste good ».
 
 ### Passe du 2026-10-04
 
+Cumari do Pará : un cultivateur de r/spicy préfère le goût de Capezzoli di Scimmia après avoir cultivé les deux, et ne reconduit que cette dernière. Cet avis comparatif défavorable est conservé avec l'avis favorable de r/HotPeppers ; le score dérivé passe de 3 à 2, grade C inchangé. Attention à `aji-largo` : le témoignage Reddit « rocoto aji Largo » désigne un rocoto, alors que la fiche `aji-largo` actuelle est le *C. baccatum* de l'INIA ; ne pas les fusionner.
+
 Deux dégustations d'Aji White Fantasy dans r/Peppers sont maintenant consignées : fruit à pointe encore verte jugé peu goûteux par un cultivateur, et fruits de même maturité jugés moins sucrés par un autre. Les deux restent neutres car la maturité est incertaine. Le score calculé reste 2, grade C. Deux fils r/PepperLovers repérés par la recherche étaient bloqués à la lecture et n'ont pas été intégrés. Les autres résultats examinés (Friggitello, Peperone di Senise, Cascabel, Cayennetta, Chilaca et Dedo de Moça) ne réunissaient pas une identification sûre de la variété et une dégustation attribuable à son cultivateur.
 
 Un témoignage de cultivateur ajouté pour Aji Omnicolor dans un fil Reddit sur les ajis : grade C → B, score 3 inchangé. L'avis reste vague sur la saveur propre à cette variété ; la comparaison avec le serrano n'est pas codée comme arôme. Les autres mentions examinées dans cette passe ne réunissaient pas à la fois une culture personnelle, une dégustation attribuable à la bonne variété et un auteur indépendant identifiable.

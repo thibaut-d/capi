@@ -23,6 +23,7 @@ dans `../sources.md`. *Capsicum chinense*, fort.
 
 ## Axe « réputation gustative » (2026-10-01)
 - [What are your favorite peppers to grow?](https://www.reddit.com/r/HotPeppers/comments/1lqvt69/what_are_your_favorite_peppers_to_grow/) — Reddit r/HotPeppers, fil ouvert et lu le 2026-10-01 ; droits : **inspiration seule**. RedWheiler dit cultiver et aimer Cumari do Pará, qu'il compare à un petit bonbon ; limite pratique : récolte lente à cause de la petite taille des fruits. Axe « réputation gustative », observation `obs-taste-cumari-do-para-reddit-redwheiler`.
+- [Quels piments aimez-vous pour leur goût ?](https://www.reddit.com/r/spicy/comments/12rci4i/we_talk_all_the_time_about_what_is_hottest_but/) — Reddit r/spicy, fil ouvert et lu le 2026-10-04 ; droits : **inspiration seule**. Caramel_Chicken_65 a cultivé Cumari do Pará et Capezzoli di Scimmia la même année. Il juge la seconde plus savoureuse et choisit de la reconduire, mais ne dit pas que la Cumari a mauvais goût. Avis comparatif défavorable conservé séparément de l'avis favorable de RedWheiler.
 
 ## Images
 - [File:Cumaris.jpg](https://commons.wikimedia.org/wiki/File:Cumaris.jpg) — Divinomar Severino (2016)
