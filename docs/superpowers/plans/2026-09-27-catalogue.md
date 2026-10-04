@@ -527,7 +527,7 @@ et la route `/[lang]/varietes/familles/[id].astro` ne génère aucune page. Test
 
 ### Tâche 11 : documents
 
-- [ ] `SPEC.md` feature 2 → **socle** : liste, recherche, classements, comparaison ; `TODO.md` P3
+- [x] `SPEC.md` feature 2 → **socle** : liste, recherche, classements, comparaison ; `TODO.md` P3
   étape 4 cochée, chantier 1 étape 11 (recherche) cochée ; `docs/content/REDACTION.md` : une ligne
   « les `aliases` et `forms` d'une fiche nourrissent la recherche — y mettre toutes les graphies
   vendeurs rencontrées ». Commit : « Catalogue livré : SPEC.md, TODO, notice du rédacteur ».

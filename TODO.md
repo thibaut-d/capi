@@ -45,7 +45,7 @@ Cette liste pilote l'exécution ; les sections historiques plus bas gardent le d
 2. [~] **Brindilo est affiché** et **Luciole est intégrée** le 2026-10-03, licences et captures
    comprises. Reste l'attribution visible dans la page « À propos » lorsqu'elle sera publiée ; ne
    pas créer cette page hors de son chantier de contenu.
-3. [ ] Exécuter le catalogue avancé : P3, tâches 3 à 5 et 7 à 11 du plan.
+3. [x] *(2026-10-04)* Exécuter le catalogue avancé : P3, tâches 3 à 5 et 7 à 11 du plan.
 4. [ ] Exécuter le parcours du jardinier : P4, les dix tâches du plan.
 5. [ ] Appliquer les huit décisions de P2, puis lancer l'usine à fiches par lots de 20.
 6. [ ] Poursuivre les preuves et le catalogue : seuils du moteur, Reddit, autres axes, vieux
@@ -140,12 +140,12 @@ commence à la tâche 3.)*
 2. [x] Filtres, tris, classements et comparaison, qui lisent seulement la carte et l'index léger.
 3. [x] Place des familles (chantier 6) dans la recherche et la navigation.
 4. [x] *(2026-09-27)* Plan d'exécution : [2026-09-27-catalogue.md](docs/superpowers/plans/2026-09-27-catalogue.md) (onze tâches) — exécution par un agent, **à partir de la tâche 3**.
-5. [ ] **Exécuter le catalogue avancé** : tâches 3 à 5 et 7 à 11 du plan (filtres,
+5. [x] *(2026-10-04)* **Exécuter le catalogue avancé** : tâches 3 à 5 et 7 à 11 du plan (filtres,
    classements, badges, liste filtrable, pages de classement, panier de comparaison, familles et
    mise à jour des documents). La recherche, l'index léger et le champ généraliste sont déjà livrés.
-   *(2026-10-04 : tâches 3 à 5 et 7 à 10 livrées — filtres, tris, adresse partageable, classements,
+   *(2026-10-04 : tâches 3 à 5 et 7 à 11 livrées — filtres, tris, adresse partageable, classements,
    badges, liste interactive, sept pages de classement par langue et comparaison de quatre variétés
-   sur l’appareil, familles branchées dans la recherche et les fiches sans contenu anticipé ; reste 11.)*
+   sur l’appareil, familles branchées dans la recherche et les fiches sans contenu anticipé, documents alignés.)*
 
 ### P4 — Spec « parcours utilisateur » (features 3, 5 et 8)
 

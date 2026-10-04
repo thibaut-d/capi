@@ -376,6 +376,8 @@ lignée, jamais un nom qui a son propre dossier. Un préfixe trompeur (« NuMex 
 s'explique dans `identity.nameOrigin`. `highlights` = le fait sourcé le plus distinctif (prix,
 patrimoine, usage), jamais la note ni la taille. `related` = 2 à 4 fiches que les sources relient,
 sinon aucune. `plant.decorative` : 5 = prix d'ornement, 4 = trait ornemental décrit, sinon absent.
+Les `aliases` et `forms` d'une fiche nourrissent la recherche : y mettre toutes les graphies vendeurs
+rencontrées.
 **Fiche courte** : `closing` dit pourquoi (« un seul semencier, aucune source indépendante ») et
 invite à écrire.
 
