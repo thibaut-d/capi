@@ -292,13 +292,13 @@ dans une transaction ; **n'enregistre jamais le fichier d'origine**. Erreurs : i
 `Error('photo.unreadable')` ; quota (`QuotaExceededError`) ⇒ `Error('photo.storageFull')` — clés i18n
 affichées par l'écran.
 
-- [ ] **Étape 1 : tests** — `resize.test.ts` avec `createImageBitmap` et le canvas simulés (`vi.stubGlobal`) :
+- [x] **Étape 1 : tests** — `resize.test.ts` avec `createImageBitmap` et le canvas simulés (`vi.stubGlobal`) :
   une image 4 000 × 3 000 ⇒ appel du canvas en 1 600 × 1 200 ; une image plus petite que `maxPx` n'est
   pas agrandie. `DexiePhotoRepo.test.ts` : `add` écrit une ligne `photos` et une `photoBlobs` dont la
   taille est celle du blob réduit ; un `put` qui lève `QuotaExceededError` ⇒ rejet `photo.storageFull`,
   aucune ligne orpheline.
-- [ ] **Étapes 2-4** : ÉCHEC, implémenter, VERT.
-- [ ] **Étape 5 : commit** — « Photos : réduction WebP 1 600 px et vignette 300 px, jamais l'original, erreurs de stockage lisibles ».
+- [x] **Étapes 2-4** : ÉCHEC, implémenter, VERT.
+- [x] **Étape 5 : commit** — « Photos : réduction WebP 1 600 px et vignette 300 px, jamais l'original, erreurs de stockage lisibles ».
 
 ---
 

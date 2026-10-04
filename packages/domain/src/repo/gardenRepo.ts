@@ -1,4 +1,4 @@
-import type { Candidate, GardenEvent, Phase, Plant, Seed, Slot } from '../garden/schema';
+import type { Candidate, GardenEvent, Phase, Photo, Plant, Seed, Slot } from '../garden/schema';
 
 export interface SeedRepo {
   list(): Promise<Seed[]>;
@@ -25,4 +25,12 @@ export interface SlotRepo {
   removeCandidate(id: string): Promise<void>;
   plan(slotId: string, varietyId: string): Promise<Plant>;
   plant(slotId: string, plantId: string, at: string): Promise<void>;
+}
+
+export interface PhotoRepo {
+  add(plantId: string, file: Blob, at?: string): Promise<Photo>;
+  list(plantId: string): Promise<Photo[]>;
+  thumbUrl(id: string): Promise<string>;
+  fullUrl(id: string): Promise<string>;
+  remove(id: string): Promise<void>;
 }

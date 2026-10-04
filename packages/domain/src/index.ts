@@ -61,4 +61,4 @@ export {
 export type { Seed, Plant, Phase, GardenEvent, Photo, Slot, Candidate } from './garden/schema';
 export { plantAgeDays, slotState, splitSowing, timelineOf } from './garden/logic';
 export type { SlotState } from './garden/logic';
-export type { SeedRepo, PlantRepo, SlotRepo } from './repo/gardenRepo';
+export type { PhotoRepo, SeedRepo, PlantRepo, SlotRepo } from './repo/gardenRepo';
