@@ -1,4 +1,5 @@
-import type { Candidate, GardenEvent, Phase, Photo, Plant } from './schema';
+import type { Calendar, Fortnight } from '../recommend/calendar';
+import type { Candidate, GardenEvent, Phase, Photo, Plant, Seed } from './schema';
 
 export type SlotState = 'free' | 'considering' | 'planned' | 'planted';
 
@@ -19,6 +20,42 @@ export function slotState(
 }
 
 const DAY_MS = 86_400_000;
+
+export type GardenCalendar = { varietyId: string; calendar: Calendar };
+export type Reminder = {
+  key: 'wall.reminderBringIn' | 'wall.reminderPlantOut' | 'wall.reminderSow';
+  params: { varietyId: string };
+};
+
+const fortnightDate = (fortnight: Fortnight, year: number) => new Date(Date.UTC(year, fortnight.month - 1, fortnight.half === 1 ? 1 : 16));
+const dueSoon = (fortnight: Fortnight, today: Date) => {
+  const start = Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate());
+  const target = fortnightDate(fortnight, today.getUTCFullYear()).getTime();
+  const days = Math.floor((target - start) / DAY_MS);
+  return days >= 0 && days <= 15;
+};
+
+/** Une seule ligne sur l'accueil : protéger un plant passe avant le sortir, puis vient le prochain semis. */
+export function reminderLine(seeds: Seed[], plants: Plant[], calendars: GardenCalendar[], today: Date): Reminder | null {
+  const byVariety = new Map(calendars.map((entry) => [entry.varietyId, entry.calendar]));
+  const active = plants.filter((plant) => plant.status !== 'ended' && plant.varietyId);
+  const bringIn = active.find((plant) => {
+    const fortnight = byVariety.get(plant.varietyId!)?.bringIn;
+    return fortnight ? dueSoon(fortnight, today) : false;
+  });
+  if (bringIn?.varietyId) return { key: 'wall.reminderBringIn', params: { varietyId: bringIn.varietyId } };
+  const plantOut = active.find((plant) => {
+    const fortnight = byVariety.get(plant.varietyId!)?.plantOut;
+    return fortnight ? dueSoon(fortnight, today) : false;
+  });
+  if (plantOut?.varietyId) return { key: 'wall.reminderPlantOut', params: { varietyId: plantOut.varietyId } };
+  const growing = new Set(active.map((plant) => plant.varietyId));
+  const sow = seeds.find((seed) => seed.status === 'owned' && !growing.has(seed.varietyId) && (() => {
+    const fortnight = byVariety.get(seed.varietyId)?.sow;
+    return fortnight ? dueSoon(fortnight, today) : false;
+  })());
+  return sow ? { key: 'wall.reminderSow', params: { varietyId: sow.varietyId } } : null;
+}
 
 export function plantAgeDays(plant: Plant, all: Plant[], now: Date): number | null {
   const parent = plant.parentId ? all.find((candidate) => candidate.id === plant.parentId) : undefined;

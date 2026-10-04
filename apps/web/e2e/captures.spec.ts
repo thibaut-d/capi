@@ -102,4 +102,16 @@ test('application : liste vide, formulaire, erreurs, modÃ¨le, enregistrement, rÃ
   await shot(page, '16-app-reglages-en');
   await page.goto('/app/');
   await shot(page, '17-app-liste-en');
+  await page.evaluate(async () => {
+    const db = await new Promise<IDBDatabase>((resolve, reject) => { const request = indexedDB.open('capi'); request.onsuccess = () => resolve(request.result); request.onerror = () => reject(request.error); });
+    await new Promise<void>((resolve, reject) => {
+      const tx = db.transaction('plants', 'readwrite');
+      tx.objectStore('plants').put({ id: crypto.randomUUID(), crop: 'chili', customVariety: 'Piment du balcon', count: 1, origin: 'seed', status: 'active', startedAt: new Date(Date.now() - 7 * 86_400_000).toISOString() });
+      tx.oncomplete = () => resolve(); tx.onerror = () => reject(tx.error);
+    });
+    db.close();
+  });
+  await page.reload();
+  await expect(page.getByRole('heading', { name: 'My plants' })).toBeVisible();
+  await shot(page, '18-app-mes-plantes');
 });

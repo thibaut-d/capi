@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { plantAgeDays, slotState, splitSowing, timelineOf } from '../src/garden/logic';
+import { plantAgeDays, reminderLine, slotState, splitSowing, timelineOf } from '../src/garden/logic';
 import type { GardenEvent, Plant } from '../src/garden/schema';
 
 const T0 = '2026-03-01T10:00:00.000Z';
@@ -62,5 +62,31 @@ describe('âge et timeline', () => {
     const event = (plantId: string, at: string): GardenEvent => ({ id: newId(), plantId, at, kind: 'note', data: {} });
     const timeline = timelineOf(child, [sowing, child], [event(child.id, '2026-05-01T00:00:00.000Z'), event(sowing.id, '2026-03-01T00:00:00.000Z')], []);
     expect(timeline.map((item) => item.item.at)).toEqual(['2026-03-01T00:00:00.000Z', '2026-05-01T00:00:00.000Z']);
+  });
+});
+
+describe('reminderLine', () => {
+  const calendar = (varietyId: string, sow: [number, 1 | 2], plantOut?: [number, 1 | 2], bringIn?: [number, 1 | 2]) => ({
+    varietyId,
+    calendar: {
+      sow: { month: sow[0], half: sow[1] },
+      plantOut: plantOut ? { month: plantOut[0], half: plantOut[1] } : null,
+      firstFruit: null,
+      bringIn: bringIn ? { month: bringIn[0], half: bringIn[1] } : null,
+      estimated: false,
+    },
+  });
+
+  it('ne renvoie rien quand aucune échéance ne tombe dans les quinze jours', () => {
+    expect(reminderLine([], [], [calendar('rawit', [5, 1])], new Date('2026-03-01T10:00:00Z'))).toBeNull();
+  });
+
+  it('préfère la rentrée, puis la sortie, puis le semis possédé', () => {
+    const plants = [{ ...sowing, varietyId: 'rawit' }, { ...sowing, id: newId(), varietyId: 'rocoto' }];
+    const seeds = [{ varietyId: 'aji', crop: 'chili', status: 'owned' as const, updatedAt: T0 }];
+    const calendars = [calendar('rawit', [3, 1], [3, 1]), calendar('rocoto', [3, 1], undefined, [3, 1]), calendar('aji', [3, 1])];
+    expect(reminderLine(seeds, plants, calendars, new Date('2026-03-01T10:00:00Z'))?.key).toBe('wall.reminderBringIn');
+    expect(reminderLine(seeds, plants.slice(0, 1), calendars, new Date('2026-03-01T10:00:00Z'))?.key).toBe('wall.reminderPlantOut');
+    expect(reminderLine(seeds, [], calendars, new Date('2026-03-01T10:00:00Z'))?.key).toBe('wall.reminderSow');
   });
 });

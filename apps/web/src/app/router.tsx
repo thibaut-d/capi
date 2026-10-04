@@ -7,6 +7,7 @@ import { ChezMoiScreen } from './screens/ChezMoiScreen';
 import { SeedsScreen } from './screens/SeedsScreen';
 import { SowScreen } from './screens/SowScreen';
 import { SplitSheet } from './screens/SplitSheet';
+import { HomeScreen } from './screens/HomeScreen';
 
 function SowRoute() {
   const navigate = useNavigate();
@@ -24,10 +25,11 @@ function Shell() {
   return (
     <div className="app stack">
       <nav className="app-nav" aria-label={t('app.title')}>
+        <Link to="/app" activeOptions={{ exact: true }}>{t('wall.title')}</Link>
         <Link to="/app/chez-moi">{t('chezMoi.title')}</Link>
-        <Link to="/app" activeOptions={{ exact: true }}>{t('app.setups')}</Link>
+        <a href="/fr/varietes/">{t('wall.catalogue')}</a>
         <Link to="/app/graines">{t('seeds.title')}</Link>
-        <Link to="/app/semer">{t('sow.title')}</Link>
+        <Link to="/app/lieux">{t('app.setups')}</Link>
         <Link to="/app/reglages">{t('app.settings')}</Link>
       </nav>
       <Outlet />
@@ -36,7 +38,8 @@ function Shell() {
 }
 
 const root = createRootRoute({ component: Shell });
-const setups = createRoute({ getParentRoute: () => root, path: '/app', component: SetupsScreen });
+const home = createRoute({ getParentRoute: () => root, path: '/app', component: HomeScreen });
+const setups = createRoute({ getParentRoute: () => root, path: '/app/lieux', component: SetupsScreen });
 const newSetup = createRoute({ getParentRoute: () => root, path: '/app/setups/nouveau', component: NewSetupScreen });
 const chezMoi = createRoute({ getParentRoute: () => root, path: '/app/chez-moi', component: ChezMoiScreen });
 const settings = createRoute({ getParentRoute: () => root, path: '/app/reglages', component: SettingsScreen });
@@ -45,5 +48,5 @@ const sow = createRoute({ getParentRoute: () => root, path: '/app/semer', compon
 const sowing = createRoute({ getParentRoute: () => root, path: '/app/plantes/$plantId', component: SowingRoute });
 
 // Astro sert `/app/` (app/index.html) : sans barre finale côté routeur, `/app` et `/app/` mènent au même écran.
-export const router = createRouter({ routeTree: root.addChildren([setups, newSetup, chezMoi, settings, seeds, sow, sowing]), trailingSlash: 'never' });
+export const router = createRouter({ routeTree: root.addChildren([home, setups, newSetup, chezMoi, settings, seeds, sow, sowing]), trailingSlash: 'never' });
 declare module '@tanstack/react-router' { interface Register { router: typeof router } }

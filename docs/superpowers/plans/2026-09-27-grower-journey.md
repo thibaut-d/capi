@@ -348,6 +348,9 @@ Tests : aucun plant ⇒ « Chez moi » ; après un semis ⇒ le mur ; `reminderL
 n'est dû et la plus urgente sinon.
 Capture Playwright du mur. Commit : « Accueil selon l'étape : « Chez moi » puis le mur « Mes plantes », une ligne de rappel ».
 
+- [x] **Livré le 2026-10-04** — accueil « Chez moi » avant le premier plant, mur ensuite, âge et
+  dernière vignette, navigation complète, capture mobile et rappel unique priorisé par le domaine.
+
 ---
 
 ### Tâche 8 : la page d'un plant et la photo sans question

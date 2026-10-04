@@ -43,7 +43,7 @@ export function NewSetupScreen() {
       <h1 id="new-setup-title" className="text-display">{t('app.newSetup')}</h1>
       {models.length > 0 ? <Select label={t('setupForm.fromModel')} options={options} value={modelId} onChange={(e) => setModelId(e.target.value)} /> : null}
       {model ? <p className="text-muted">{pick(model.description, lang)}</p> : null}
-      <SetupForm initial={model?.blocks} onSubmit={async (r) => { await repo.put(r); await navigate({ to: '/app' }); }} />
+      <SetupForm initial={model?.blocks} onSubmit={async (r) => { await repo.put(r); await navigate({ to: '/app/lieux' }); }} />
     </section>
   );
 }

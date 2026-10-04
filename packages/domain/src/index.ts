@@ -59,6 +59,6 @@ export {
   EVENT_KINDS,
 } from './garden/schema';
 export type { Seed, Plant, Phase, GardenEvent, Photo, Slot, Candidate } from './garden/schema';
-export { plantAgeDays, slotState, splitSowing, timelineOf } from './garden/logic';
-export type { SlotState } from './garden/logic';
+export { plantAgeDays, reminderLine, slotState, splitSowing, timelineOf } from './garden/logic';
+export type { GardenCalendar, Reminder, SlotState } from './garden/logic';
 export type { PhotoRepo, SeedRepo, PlantRepo, SlotRepo } from './repo/gardenRepo';
