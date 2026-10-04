@@ -500,11 +500,11 @@ défilement horizontal (`scroll-snap`, une carte et demie visible à 390 px) ; b
 `compareBadges` en tête de carte ; « N points identiques » replié ; `<details>` expert : tableau
 complet (SHU, notes, grades, besoins du moteur) ; ligne « chez toi » si ville connue.
 
-- [ ] **Étape 1 : tests** — `basket.test.ts` : 5 ajouts ⇒ 4 gardés, `replaced` = le plus ancien ;
+- [x] **Étape 1 : tests** — `basket.test.ts` : 5 ajouts ⇒ 4 gardés, `replaced` = le plus ancien ;
   `localStorage` qui lève ⇒ panier vide, pas d'exception. `CompareView.test.tsx` : ids `a,zzz,b` ⇒
   deux cartes ; badge `tastiest` affiché sur la bonne carte.
-- [ ] **Étapes 2-4** : ÉCHEC, implémenter, VERT.
-- [ ] **Étape 5** : capture de trois cartes comparées ; gate complet ; commit :
+- [x] **Étapes 2-4** : ÉCHEC, implémenter, VERT.
+- [x] **Étape 5** : capture de trois cartes comparées ; gate complet ; commit :
   « Comparaison : panier de 4 sur l'appareil, cartes côte à côte avec badges de différence, détail expert, adresse partageable ».
 
 ---

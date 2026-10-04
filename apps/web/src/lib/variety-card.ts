@@ -29,11 +29,12 @@ export type CardContext = {
 
 export type VarietyCardProps = Partial<Picture> & Partial<Credit> & {
   href: string; dataId: string; name: string; f1?: string; kicker: string; tier?: string; tierTag?: string; level?: 2 | 3;
-  scores: Score[]; aromas: Icon[]; facts: Icon[]; highlights: Icon[];
+  compareLabel: string; scores: Score[]; aromas: Icon[]; facts: Icon[]; highlights: Icon[];
 };
 
 export type VarietyCardCompactProps = Partial<Picture> & {
   href: string; dataId: string; name: string; f1?: string; level?: 2 | 3;
+  compareLabel: string;
   tier?: string; tierTag?: string; scores?: Score[]; facts?: Icon[];
   unavailable?: string; unavailableNote?: string;
 };
@@ -110,6 +111,7 @@ const common = (v: Variety, ctx: CardContext) => {
       // montre/masque les cartes statiques par cet identifiant, jamais en les reconstruisant.
       dataId: card.id,
       name: card.name,
+      compareLabel: T('compareAdd'),
       ...(card.f1 ? { f1: T('f1Label') } : {}),
       ...(ctx.level ? { level: ctx.level } : {}),
     },

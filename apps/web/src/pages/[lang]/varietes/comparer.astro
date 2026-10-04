@@ -1,0 +1,24 @@
+---
+import type { Lang } from '@capi/content';
+import Base from '../../../layouts/Base.astro';
+import Text from '../../../ui/astro/Text.astro';
+import { CompareView } from '../../../app/islands/CompareView';
+import { t } from '../../../i18n/ui';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
+}
+
+const { lang } = Astro.params as { lang: Lang };
+const T = t(lang);
+---
+
+<Base lang={lang} title={T('compareTitle')} description={T('compareLead')} noindex wide>
+  <header class="page-header">
+    <Text variant="display" as="h1">{T('compareTitle')}</Text>
+    <Text variant="body">{T('compareLead')}</Text>
+  </header>
+  <CompareView client:only="react" lang={lang === 'en' ? 'en' : 'fr'}>
+    <p slot="fallback">{T('loading')}</p>
+  </CompareView>
+</Base>

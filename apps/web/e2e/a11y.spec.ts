@@ -1,12 +1,13 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
-// Dix pages représentatives : accueil (vitrine), catalogue, fiche variété (fr et en), fiche
-// « information seulement », entrée du guide, parcours, glossaire, app (liste) et formulaire.
+// Pages représentatives : accueil (vitrine), catalogue, comparaison, fiche variété (fr et en),
+// fiche « information seulement », entrée du guide, parcours, glossaire, app (liste) et formulaire.
 // `/app` est une île client:only : on attend le premier titre pour analyser l'écran rendu, pas la page vide.
-const PAGES: { url: string; ready: 'heading' | 'button' }[] = [
+const PAGES: { url: string; ready: 'heading' | 'button' | 'comparison' }[] = [
   { url: '/fr/', ready: 'heading' },
   { url: '/fr/varietes/', ready: 'heading' },
+  { url: '/fr/varietes/comparer/?ids=aji-charapita,carolina-reaper,quickfire', ready: 'comparison' },
   { url: '/fr/varietes/carolina-reaper/', ready: 'heading' },
   { url: '/en/varietes/carolina-reaper/', ready: 'heading' },
   { url: '/fr/varietes/pepper-x/', ready: 'heading' },
@@ -20,7 +21,8 @@ const PAGES: { url: string; ready: 'heading' | 'button' }[] = [
 for (const { url, ready } of PAGES) {
   test(`axe : ${url}`, async ({ page }) => {
     await page.goto(url);
-    await expect(page.getByRole(ready).first()).toBeVisible();
+    if (ready === 'comparison') await expect(page.locator('.compare-card').first()).toBeVisible();
+    else await expect(page.getByRole(ready).first()).toBeVisible();
     const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
     expect(results.violations).toEqual([]);
   });

@@ -30,7 +30,10 @@ export default defineConfig({
     ...(stage === 'production'
       ? [
           sitemap({
-            filter: (page) => page !== `${site}/` && !page.startsWith(`${site}/app/`) && !isGuidePageUrl(page, unpublished),
+            filter: (page) => page !== `${site}/`
+              && !page.startsWith(`${site}/app/`)
+              && !/^\/(fr|en)\/varietes\/comparer\/?$/.test(new URL(page).pathname)
+              && !isGuidePageUrl(page, unpublished),
             i18n: { defaultLocale: 'fr', locales: { fr: 'fr-FR', en: 'en-GB' } },
           }),
         ]

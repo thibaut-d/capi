@@ -17,6 +17,7 @@ type Props = {
   name: string;
   /** Le « F1 » d'un hybride, déjà traduit ; absent sinon. */
   f1?: string;
+  compareLabel?: string;
   /** « Capsicum chinense » : l'espèce en petit sous le nom. */
   kicker?: string;
   tier?: string;
@@ -38,7 +39,7 @@ type Props = {
   highlights?: Icon[];
 };
 const {
-  href, dataId, name, f1, kicker, tier, tierTag, level = 2, image, imageAlt, imageWidth, imageHeight,
+  href, dataId, name, f1, compareLabel, kicker, tier, tierTag, level = 2, image, imageAlt, imageWidth, imageHeight,
   creditLabel, creditHref, creditTitle, scores = [], aromas = [], facts = [], highlights = [],
 } = Astro.props;
 const Title = level === 3 ? 'h3' : 'h2';
@@ -61,6 +62,7 @@ const Title = level === 3 ? 'h3' : 'h2';
       </Title>
       {kicker && <p class="vcard__kicker">{kicker}</p>}
       {tier && <p><span class={tierTag ? `status status--${tierTag}` : 'status'}>{tier}</span></p>}
+      {compareLabel && dataId && <button class="vcard__compare" type="button" data-compare={dataId} data-compare-name={name}>{compareLabel}</button>}
       <span class="vcard__home" data-slot="home"></span>
     </div>
   </div>

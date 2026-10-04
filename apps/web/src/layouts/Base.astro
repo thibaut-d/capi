@@ -2,6 +2,7 @@
 import { getRelativeLocaleUrl } from 'astro:i18n';
 import type { Lang } from '@capi/content';
 import { t } from '../i18n/ui';
+import { CompareBar } from '../app/islands/CompareBar';
 import '@capi/tokens/tokens.css';
 import '../styles/global.css';
 
@@ -73,5 +74,10 @@ const current = (href: string) => (href.replace(/\/+$/, '') === here ? 'page' : 
     <main id="contenu" data-pagefind-body={indexable ? true : undefined}>
       <slot />
     </main>
+    <CompareBar
+      client:only="react"
+      lang={lang === 'en' ? 'en' : 'fr'}
+      labels={{ add: T('compareAdd'), added: T('compareAdded'), bar: T('compareBar'), replace: T('compareReplace') }}
+    />
   </body>
 </html>

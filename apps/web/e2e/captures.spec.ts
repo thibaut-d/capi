@@ -62,6 +62,9 @@ test('accueil, fiche, guide, recherche, 404', async ({ page }) => {
   await page.goto('/fr/varietes/classements/meilleurs-gouts/');
   await expect(page.getByRole('heading', { level: 1, name: 'Les meilleurs goûts' })).toBeVisible();
   await shot(page, '18d-classement-meilleurs-gouts');
+  await page.goto('/fr/varietes/comparer/?ids=aji-charapita,carolina-reaper,quickfire');
+  await expect(page.locator('.compare-card')).toHaveCount(3);
+  await shot(page, '18e-comparaison-trois-cartes');
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto('/fr/varietes/');
   await shot(page, '18c-catalogue-ordinateur');

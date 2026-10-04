@@ -16,6 +16,7 @@ type Props = {
   dataId?: string;
   name: string;
   f1?: string;
+  compareLabel?: string;
   level?: 2 | 3;
   image?: string;
   imageAlt?: string;
@@ -30,7 +31,7 @@ type Props = {
   unavailableNote?: string;
 };
 const {
-  href, dataId, name, f1, level = 2, image, imageAlt, imageWidth, imageHeight, tier, tierTag,
+  href, dataId, name, f1, compareLabel, level = 2, image, imageAlt, imageWidth, imageHeight, tier, tierTag,
   scores = [], facts = [], unavailable, unavailableNote,
 } = Astro.props;
 const Title = level === 3 ? 'h3' : 'h2';
@@ -48,6 +49,7 @@ const Title = level === 3 ? 'h3' : 'h2';
         <a class="vcard__link" href={href}>{name}</a>
         {f1 && <span class="vcard__f1">{f1}</span>}
       </Title>
+      {compareLabel && dataId && <button class="vcard__compare" type="button" data-compare={dataId} data-compare-name={name}>{compareLabel}</button>}
 
       {unavailable
         ? (

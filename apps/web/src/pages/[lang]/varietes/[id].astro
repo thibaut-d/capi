@@ -404,6 +404,7 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
         {...(badge?.value ? { badgeValue: badge.value, badgeText: p(badge.text) } : {})}
         {...(heroCredit ? { creditLabel: heroCredit.label, creditHref: heroCredit.href, creditTitle: heroCredit.title } : {})}
       />
+      <p class="fiche__compare"><button class="vcard__compare" type="button" data-compare={v.id} data-compare-name={name}>{T('compareAdd')}</button></p>
 
       {/* 2 · Identité */}
       <section id="identite" class="section">

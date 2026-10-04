@@ -38,6 +38,8 @@ export const ui = {
 
     // — Classements publics (catalogue § 5) —
     rankingsTitle: 'Classements', rankingsLead: 'Les variétés qui ressortent, critère par critère.',
+    compareAdd: 'Comparer', compareAdded: 'Ajoutée', compareBar: 'Comparer ({count}) ›', compareReplace: 'Remplacer {name} ?',
+    compareTitle: 'Comparer les variétés', compareLead: 'Les différences qui comptent, carte contre carte.',
     rankingsSeeAll: 'Voir les classements ›', rankingSparse: 'Peu de variétés notées pour l’instant.',
     rankingBackCatalogue: 'Voir tout le catalogue ›', rankingEstimated: 'estimé', rankingGrade: 'grade {grade}',
     rankingPosition: 'N° {rank}',
@@ -194,6 +196,8 @@ export const ui = {
     filterHomeNo: 'Not here', filterHomeUnknown: 'We do not know',
 
     rankingsTitle: 'Rankings', rankingsLead: 'Standout varieties, one criterion at a time.',
+    compareAdd: 'Compare', compareAdded: 'Added', compareBar: 'Compare ({count}) ›', compareReplace: 'Replace {name}?',
+    compareTitle: 'Compare varieties', compareLead: 'The differences that matter, card by card.',
     rankingsSeeAll: 'See the rankings ›', rankingSparse: 'Only a few varieties are rated for now.',
     rankingBackCatalogue: 'See the full catalogue ›', rankingEstimated: 'estimated', rankingGrade: 'grade {grade}',
     rankingPosition: 'No. {rank}',

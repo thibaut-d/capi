@@ -33,6 +33,7 @@ test('le catalogue liste les variétés en cartes, la fiche introuvable en compa
 
   await reaper.getByRole('link', { name: 'Carolina Reaper' }).click();
   await expect(page).toHaveURL(/\/fr\/varietes\/carolina-reaper\/$/);
+  await expect(page.getByRole('button', { name: 'Comparer' })).toBeVisible();
 });
 
 test('les filtres goût 4-5 gardent les cartes statiques et isolent les données inconnues', async ({ page }) => {
@@ -99,6 +100,34 @@ test('un classement encore court le dit et ramène au catalogue', async ({ page 
   await expect(page.getByText(/Peu de variétés notées/)).toBeVisible();
   await expect(page.getByRole('link', { name: 'Voir tout le catalogue ›' })).toHaveAttribute('href', '/fr/varietes/');
   expect(await page.locator('.ranking-row').count()).toBeLessThan(3);
+});
+
+test('deux boutons Comparer ouvrent une adresse partageable et ignorent un ancien id inconnu', async ({ page }) => {
+  await page.goto('/fr/varietes/');
+  await page.locator('[data-id="aji-charapita"]').getByRole('button', { name: 'Comparer' }).click();
+  await page.locator('[data-id="carolina-reaper"]').getByRole('button', { name: 'Comparer' }).click();
+  const bar = page.locator('.compare-bar');
+  await expect(bar.getByRole('link', { name: 'Comparer (2) ›' })).toBeVisible();
+  await bar.getByRole('link').click();
+  await expect(page).toHaveURL(/comparer\/\?ids=aji-charapita,carolina-reaper$/);
+  await expect(page.locator('.compare-card')).toHaveCount(2);
+  await expect(page.getByRole('article', { name: 'Aji Charapita' })).toContainText('La plus goûteuse');
+
+  await page.goto('/fr/varietes/comparer/?ids=aji-charapita,ancien-id,carolina-reaper');
+  await expect(page.locator('.compare-card')).toHaveCount(2);
+});
+
+test('le cinquième ajout demande avant de remplacer la plus ancienne', async ({ page }) => {
+  await page.goto('/fr/varietes/');
+  const ids = ['aji-charapita', 'carolina-reaper', 'hungarian-hot-wax', 'quickfire'];
+  for (const id of ids) await page.locator(`[data-id="${id}"]`).getByRole('button', { name: 'Comparer' }).click();
+  page.once('dialog', async (dialog) => {
+    expect(dialog.message()).toContain('Aji Charapita');
+    await dialog.accept();
+  });
+  await page.locator('[data-id="black-pearl"]').getByRole('button', { name: 'Comparer' }).click();
+  await expect.poll(() => page.evaluate(() => localStorage.getItem('capi.compare'))).toContain('black-pearl');
+  expect(await page.evaluate(() => localStorage.getItem('capi.compare'))).not.toContain('aji-charapita');
 });
 
 // Design § 4.3 : la grille passe à 2 colonnes dès 700 px, à 3 dès 1 100 px. Avec une seule carte

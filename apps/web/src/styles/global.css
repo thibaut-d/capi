@@ -590,6 +590,30 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .ranking-row--estimated .vcard { border: 3px solid var(--color-accent-estimated); background: color-mix(in srgb, var(--color-accent-estimated) 5%, var(--color-surface)); }
 .ranking-sparse { max-width: 52.5rem; padding: var(--space-md); border-radius: var(--radius-md); background: color-mix(in srgb, var(--color-accent-sun) 18%, var(--color-surface)); }
 
+/* Comparaison : une carte et demie au téléphone, jusqu'à quatre côte à côte sur grand écran. */
+.vcard__compare { position: relative; z-index: 2; min-height: 2.25rem; border: 2px solid var(--color-ink); border-radius: 999px; padding: 2px var(--space-sm); background: var(--color-surface); color: var(--color-ink); font: inherit; font-size: var(--font-size-sm); font-weight: 700; cursor: pointer; }
+.vcard__compare[aria-pressed="true"] { background: var(--color-leaf-green); color: var(--color-surface); border-color: var(--color-leaf-green); }
+.fiche__compare { margin: calc(-1 * var(--space-md)) 0 var(--space-lg); text-align: right; }
+.compare-bar { position: fixed; z-index: 20; left: 50%; bottom: var(--space-md); transform: translateX(-50%); width: min(22rem, calc(100% - 2 * var(--space-md))); padding: var(--space-sm) var(--space-md); border: 3px solid var(--color-ink); border-radius: 999px; background: var(--color-ink); text-align: center; box-shadow: var(--shadow-card); }
+.compare-bar a { color: var(--color-surface); font-weight: 700; }
+.compare-cards { display: grid; grid-auto-flow: column; grid-auto-columns: min(62vw, 22rem); gap: var(--space-md); overflow-x: auto; scroll-snap-type: x mandatory; padding: var(--space-xs) var(--space-xs) var(--space-lg); }
+.compare-card { position: relative; scroll-snap-align: start; border: 3px solid var(--color-ink); border-radius: var(--radius-md); padding: var(--space-md); background: var(--color-surface); box-shadow: var(--shadow-card); }
+.compare-card > img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-sm); }
+.compare-card h2 { margin: var(--space-sm) 0 0; font-family: var(--font-display); font-size: var(--font-size-xl); text-transform: uppercase; }
+.compare-card__remove { position: absolute; z-index: 1; top: var(--space-sm); right: var(--space-sm); width: 2.75rem; height: 2.75rem; border: 2px solid var(--color-ink); border-radius: 50%; background: var(--color-surface); font-size: var(--font-size-xl); cursor: pointer; }
+.compare-card__badges { display: grid; gap: var(--space-xs); margin: var(--space-sm) 0; }
+.compare-badge { border-radius: 999px; padding: var(--space-xs) var(--space-sm); background: color-mix(in srgb, var(--color-accent-sun) 22%, var(--color-surface)); font-size: var(--font-size-sm); font-weight: 700; }
+.compare-card__scores { display: grid; gap: var(--space-xs); margin: var(--space-md) 0 0; }
+.compare-card__scores > div { display: flex; justify-content: space-between; gap: var(--space-sm); border-top: 1px solid var(--color-icon-off); padding-top: var(--space-xs); }
+.compare-card__scores dt { font-weight: 700; }
+.compare-card__scores dd { margin: 0; }
+.compare-identical, .compare-expert, .compare-home { max-width: 70rem; margin: var(--space-lg) 0; }
+.compare-table-wrap { overflow-x: auto; }
+.compare-expert table { min-width: 45rem; border-collapse: collapse; }
+.compare-expert th, .compare-expert td { min-width: 11rem; padding: var(--space-sm); border: 1px solid var(--color-icon-off); vertical-align: top; text-align: left; }
+.compare-expert td a { display: block; margin-bottom: var(--space-xs); }
+@media (min-width: 68.75rem) { .compare-cards { grid-auto-columns: minmax(0, 1fr); overflow: visible; } }
+
 /* Écran « Chez moi » (spec moteur § 7.1) : pastilles de réglage touchables, panneaux, ligne du moteur. */
 .chez-moi__from { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-sm); font-size: var(--font-size-lg); font-weight: 700; }
 .link-button { font: inherit; font-size: var(--font-size-sm); font-weight: 400; color: var(--color-ink); background: none; border: 0; padding: var(--space-xs); text-decoration: underline; cursor: pointer; min-height: 2.75rem; }
