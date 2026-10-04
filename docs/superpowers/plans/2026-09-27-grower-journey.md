@@ -328,6 +328,9 @@ Tests : semis en deux gestes (variété, Enregistrer) ; repiquage de 2 sur 6 cr�
 compteur ne dépasse pas 6.
 Commit : « J'ai semé en deux gestes, repiquage d'un semis en plants individuels ».
 
+- [x] **Livré le 2026-10-04** — choix 📦 / ❤️ / catalogue ou nom libre, compteur et date de semis,
+  page du semis, puis séparation en plants individuels avec emplacement immédiat ou « plus tard ».
+
 ---
 
 ### Tâche 7 : le mur « Mes plantes » et l'accueil

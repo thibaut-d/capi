@@ -599,6 +599,14 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .seed-buttons { display: inline-flex; gap: var(--space-xs); }
 .seed-buttons button { min-width: 2.5rem; min-height: 2.5rem; border: 2px solid var(--color-ink); border-radius: 999px; background: var(--color-surface); font: inherit; cursor: pointer; }
 .seed-buttons button[aria-pressed="true"] { background: var(--color-sun-yellow); }
+.sow, .split { max-width: 42rem; }
+.sow__tabs, .sow__varieties, .counter { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-xs); }
+.sow__tabs button, .sow__varieties button, .counter button { min-height: 2.75rem; border: 2px solid var(--color-ink); border-radius: 999px; padding: var(--space-xs) var(--space-sm); background: var(--color-surface); color: var(--color-ink); font: inherit; font-weight: 700; cursor: pointer; }
+.sow__tabs button[aria-selected="true"], .sow__varieties button[aria-pressed="true"] { background: var(--color-sun-yellow); }
+.counter { margin: 0; padding: var(--space-sm); border: 1px solid var(--color-rule); border-radius: var(--radius-sm); }
+.counter output { min-width: 2ch; text-align: center; font-family: var(--font-display); font-size: var(--font-size-xl); }
+.sow label, .split label { display: grid; gap: var(--space-xs); font-weight: 700; }
+.sow input, .split select { min-height: 2.75rem; border: 1px solid var(--color-rule); border-radius: var(--radius-sm); padding: var(--space-xs); font: inherit; }
 .compare-bar { position: fixed; z-index: 20; left: 50%; bottom: var(--space-md); transform: translateX(-50%); width: min(22rem, calc(100% - 2 * var(--space-md))); padding: var(--space-sm) var(--space-md); border: 3px solid var(--color-ink); border-radius: 999px; background: var(--color-ink); text-align: center; box-shadow: var(--shadow-card); }
 .compare-bar a { color: var(--color-surface); font-weight: 700; }
 .compare-cards { display: grid; grid-auto-flow: column; grid-auto-columns: min(62vw, 22rem); gap: var(--space-md); overflow-x: auto; scroll-snap-type: x mandatory; padding: var(--space-xs) var(--space-xs) var(--space-lg); }
