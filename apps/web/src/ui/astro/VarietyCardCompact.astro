@@ -14,6 +14,7 @@ type Props = {
   href: string;
   /** Identifiant de la fiche : le crochet de la barre de recherche des Variétés (spec catalogue § 3). */
   dataId?: string;
+  crop?: string;
   name: string;
   f1?: string;
   compareLabel?: string;
@@ -31,7 +32,7 @@ type Props = {
   unavailableNote?: string;
 };
 const {
-  href, dataId, name, f1, compareLabel, level = 2, image, imageAlt, imageWidth, imageHeight, tier, tierTag,
+  href, dataId, crop, name, f1, compareLabel, level = 2, image, imageAlt, imageWidth, imageHeight, tier, tierTag,
   scores = [], facts = [], unavailable, unavailableNote,
 } = Astro.props;
 const Title = level === 3 ? 'h3' : 'h2';
@@ -50,6 +51,7 @@ const Title = level === 3 ? 'h3' : 'h2';
         {f1 && <span class="vcard__f1">{f1}</span>}
       </Title>
       {compareLabel && dataId && <button class="vcard__compare" type="button" data-compare={dataId} data-compare-name={name}>{compareLabel}</button>}
+      {dataId && crop && <span class="vcard__seeds" data-slot="seeds" data-variety-id={dataId} data-crop={crop}></span>}
 
       {unavailable
         ? (

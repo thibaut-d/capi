@@ -28,12 +28,12 @@ export type CardContext = {
 };
 
 export type VarietyCardProps = Partial<Picture> & Partial<Credit> & {
-  href: string; dataId: string; name: string; f1?: string; kicker: string; tier?: string; tierTag?: string; level?: 2 | 3;
+  href: string; dataId: string; crop: string; name: string; f1?: string; kicker: string; tier?: string; tierTag?: string; level?: 2 | 3;
   compareLabel: string; scores: Score[]; aromas: Icon[]; facts: Icon[]; highlights: Icon[];
 };
 
 export type VarietyCardCompactProps = Partial<Picture> & {
-  href: string; dataId: string; name: string; f1?: string; level?: 2 | 3;
+  href: string; dataId: string; crop: string; name: string; f1?: string; level?: 2 | 3;
   compareLabel: string;
   tier?: string; tierTag?: string; scores?: Score[]; facts?: Icon[];
   unavailable?: string; unavailableNote?: string;
@@ -110,6 +110,7 @@ const common = (v: Variety, ctx: CardContext) => {
       // Le crochet de la barre de recherche des Variétés (tâche 6, spec catalogue § 3) : elle
       // montre/masque les cartes statiques par cet identifiant, jamais en les reconstruisant.
       dataId: card.id,
+      crop: v.crop,
       name: card.name,
       compareLabel: T('compareAdd'),
       ...(card.f1 ? { f1: T('f1Label') } : {}),

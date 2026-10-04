@@ -311,6 +311,9 @@ geste ❤️ → 📦 ; sur carte et fiche, deux boutons bascule (❤️, 📦) 
 Test : basculer ❤️ puis 📦 ⇒ `seeds` contient `owned` ; la liste 📦 l'affiche.
 Commit : « Mes graines : envies et graines possédées, boutons sur les cartes et les fiches ».
 
+- [x] **Livré le 2026-10-04** — listes ❤️ / 📦, passage direct d'une envie aux graines possédées,
+  actions persistées sur les cartes et les fiches, route `/app/graines` et tests d'interaction.
+
 ---
 
 ### Tâche 6 : « J'ai semé » et le repiquage

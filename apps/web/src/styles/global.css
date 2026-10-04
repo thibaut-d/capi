@@ -595,6 +595,10 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .vcard__compare[aria-pressed="true"] { background: var(--color-leaf-green); color: var(--color-surface); border-color: var(--color-leaf-green); }
 .fiche__compare { margin: calc(-1 * var(--space-md)) 0 var(--space-lg); text-align: right; }
 .family-link { margin: var(--space-sm) 0; font-weight: 700; }
+.vcard__seeds, .fiche__seeds { display: block; margin-top: var(--space-xs); }
+.seed-buttons { display: inline-flex; gap: var(--space-xs); }
+.seed-buttons button { min-width: 2.5rem; min-height: 2.5rem; border: 2px solid var(--color-ink); border-radius: 999px; background: var(--color-surface); font: inherit; cursor: pointer; }
+.seed-buttons button[aria-pressed="true"] { background: var(--color-sun-yellow); }
 .compare-bar { position: fixed; z-index: 20; left: 50%; bottom: var(--space-md); transform: translateX(-50%); width: min(22rem, calc(100% - 2 * var(--space-md))); padding: var(--space-sm) var(--space-md); border: 3px solid var(--color-ink); border-radius: 999px; background: var(--color-ink); text-align: center; box-shadow: var(--shadow-card); }
 .compare-bar a { color: var(--color-surface); font-weight: 700; }
 .compare-cards { display: grid; grid-auto-flow: column; grid-auto-columns: min(62vw, 22rem); gap: var(--space-md); overflow-x: auto; scroll-snap-type: x mandatory; padding: var(--space-xs) var(--space-xs) var(--space-lg); }
