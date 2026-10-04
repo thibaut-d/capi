@@ -269,12 +269,12 @@ le schéma Zod (`safeParse`, erreur lisible comme `DexieSetupRepo`).
 Suppression d'un setup (dépôt existant) : refusée si une phase ouverte y pointe — ajouter ce contrôle
 à `DexieSetupRepo.remove` avec le message « des plants y vivent : archive-le plutôt ».
 
-- [ ] **Étape 1 : tests** (fake-indexeddb) : `sow` puis `split(…, 2)` ⇒ 2 plants actifs, semis clos,
+- [x] **Étape 1 : tests** (fake-indexeddb) : `sow` puis `split(…, 2)` ⇒ 2 plants actifs, semis clos,
   3 phases ; `set('x', 'chili', 'interested')` puis `sow` de `x` ⇒ `owned` ; `move` ⇒ ancienne phase
   close + événement ; suppression d'un setup avec un plant actif ⇒ rejet ; migration v2 → v3 : une base
   v2 avec un setup et un profil rouverte en v3 garde les deux.
-- [ ] **Étapes 2-4** : ÉCHEC, implémenter, VERT.
-- [ ] **Étape 5 : gate + commit** — « Jardin : dépôts Dexie v3 (graines, semis et repiquage atomique, phases, moments, déplacements, emplacements et candidats), migration testée ».
+- [x] **Étapes 2-4** : ÉCHEC, implémenter, VERT.
+- [x] **Étape 5 : gate + commit** — « Jardin : dépôts Dexie v3 (graines, semis et repiquage atomique, phases, moments, déplacements, emplacements et candidats), migration testée ».
 
 ---
 
