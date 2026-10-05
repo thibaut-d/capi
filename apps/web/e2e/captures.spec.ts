@@ -114,4 +114,7 @@ test('application : liste vide, formulaire, erreurs, mod√®le, enregistrement, r√
   await page.reload();
   await expect(page.getByRole('heading', { name: 'My plants' })).toBeVisible();
   await shot(page, '18-app-mes-plantes');
+  await page.getByRole('link', { name: /Piment du balcon/ }).click();
+  await expect(page.getByRole('heading', { name: 'Piment du balcon' })).toBeVisible();
+  await shot(page, '19-app-page-plant');
 });

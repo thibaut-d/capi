@@ -369,6 +369,10 @@ Tests : un toucher sur 🌸 crée un événement `flower` sans dialogue ; une ph
 aucun formulaire ; `photo.storageFull` s'affiche.
 Captures Playwright de la page d'un plant. Commit : « Page d'un plant : timeline en photos, moments en un geste, déplacer, terminer ; photo sans question ».
 
+- [x] **Livré le 2026-10-05** — page mobile du plant avec âge, verdict du lieu, timeline héritée du
+  semis, photos, six moments directs, déplacement et fin repliés ; capture photo sans question et
+  erreurs de stockage traduites.
+
 ---
 
 ### Tâche 9 : lieux et emplacements

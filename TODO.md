@@ -155,10 +155,11 @@ commence à la tâche 3.)*
 3. [ ] **Exécuter le parcours du jardinier** : les dix tâches du plan (modèle du
    jardin, logique pure, Dexie v3, photos, Mes graines, semis et repiquage, mur « Mes plantes »,
    fiche d'un plant, emplacements et documentation).
-   *(2026-10-04 : tâches 1 à 7 livrées — schémas, logique pure, Dexie v3, photos WebP réduites,
+   *(2026-10-05 : tâches 1 à 8 livrées — schémas, logique pure, Dexie v3, photos WebP réduites,
    sans original conservé, et « Mes graines » avec envies, graines possédées et actions sur les
    cartes comme sur les fiches ; semis en deux gestes, repiquage borné avec emplacement facultatif,
-   puis accueil contextuel et mur « Mes plantes » avec rappel unique.)*
+   accueil contextuel et mur « Mes plantes » avec rappel unique, puis page plant, timeline, moments,
+   déplacement, fin de culture et photo sans questionnaire.)*
 
 ### P5 — Le guide en écrans (parcours « Commencer »)
 

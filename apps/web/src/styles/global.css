@@ -615,6 +615,21 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .wall__fallback { display: grid; place-items: center; background: color-mix(in srgb, var(--color-leaf-green) 12%, var(--color-surface)); font-size: 4rem; }
 .wall__plant strong { font-family: var(--font-display); font-size: var(--font-size-lg); text-transform: uppercase; }
 .wall__reminder { margin: 0; font-weight: 700; }
+.wall__plant > a { display: grid; gap: var(--space-xs); color: inherit; text-decoration: none; }
+.photo-capture__plants, .plant-screen__moments { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.photo-capture__plants button, .plant-screen__moments button { min-height: 2.75rem; border: 2px solid var(--color-ink); border-radius: 999px; padding: var(--space-xs) var(--space-sm); background: var(--color-surface); color: var(--color-ink); font: inherit; font-weight: 700; cursor: pointer; }
+.photo-capture__plants button[aria-pressed="true"] { background: var(--color-sun-yellow); }
+.photo-capture__pick { position: relative; overflow: hidden; }
+.photo-capture__pick input { position: absolute; inline-size: 1px; block-size: 1px; opacity: 0; }
+.plant-screen { max-width: 48rem; }
+.plant-screen__harvest { display: inline-flex; gap: 2px; }
+.plant-screen__timeline { list-style: none; display: grid; gap: var(--space-md); margin: 0; padding: 0; }
+.plant-screen__timeline li { display: grid; gap: var(--space-xs); }
+.plant-screen__timeline img { width: 100%; max-height: 34rem; object-fit: cover; border-radius: var(--radius-md); }
+.plant-screen__timeline time { color: var(--color-ink-muted); }
+.plant-screen details { border-top: 1px solid var(--color-rule); padding-top: var(--space-sm); }
+.plant-screen summary { min-height: 2.75rem; cursor: pointer; font-weight: 700; }
+.plant-screen select { min-height: 2.75rem; padding: var(--space-xs); font: inherit; }
 .compare-bar { position: fixed; z-index: 20; left: 50%; bottom: var(--space-md); transform: translateX(-50%); width: min(22rem, calc(100% - 2 * var(--space-md))); padding: var(--space-sm) var(--space-md); border: 3px solid var(--color-ink); border-radius: 999px; background: var(--color-ink); text-align: center; box-shadow: var(--shadow-card); }
 .compare-bar a { color: var(--color-surface); font-weight: 700; }
 .compare-cards { display: grid; grid-auto-flow: column; grid-auto-columns: min(62vw, 22rem); gap: var(--space-md); overflow-x: auto; scroll-snap-type: x mandatory; padding: var(--space-xs) var(--space-xs) var(--space-lg); }
