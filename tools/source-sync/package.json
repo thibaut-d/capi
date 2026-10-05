@@ -1,0 +1,20 @@
+{
+  "name": "@capi/source-sync",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "configure": "tsx src/cli.ts configure",
+    "status": "tsx src/cli.ts status",
+    "backup": "tsx src/cli.ts backup",
+    "restore": "tsx src/cli.ts restore",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.4",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}

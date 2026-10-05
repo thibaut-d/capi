@@ -3,6 +3,10 @@
 Matière première pour rédiger le contenu de Capi. Rien ici n'est du contenu final ; le contenu
 final vit dans `src/content/` (JSON validé par Zod) et sa planification dans `docs/content/`.
 
+Les fichiers lourds hors Git se sauvegardent et se récupèrent avec `pnpm sources:backup` et
+`pnpm sources:restore` ; configuration et garde-fous sont décrits dans le
+[README du dépôt](../README.md#sauvegarder-les-sources-hors-git).
+
 - `guide/` — arborescence du [plan du guide](../docs/content/guide-plan.md) : un dossier par
   domaine, par page, par collection, par variété ; chaque dossier a un `readme.md` (ce que la page
   doit contenir, fiches brouillon présentes). Généré par `scripts/build-guide-tree.mjs` ; les fiches

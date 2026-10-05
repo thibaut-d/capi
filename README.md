@@ -19,6 +19,25 @@ pnpm --filter web dev        # http://localhost:4321/fr/
 
 Site construit : `pnpm --filter web build` puis `pnpm --filter web preview`.
 
+### Sauvegarder les sources hors Git
+
+Les images brutes, fiches illustrées et documents de référence lourds placés sous `sources/` sont
+ignorés par Git. Ils peuvent être sauvegardés dans un dossier local synchronisé par Google Drive
+pour ordinateur. La configuration est propre au clone et reste dans `.git/` :
+
+```powershell
+pnpm sources:configure -- "G:\Mon Drive\Capi-sources"
+pnpm sources:status                          # montre les ajouts, conflits et fichiers récupérables
+pnpm sources:backup                          # envoie seulement les ajouts et changements
+pnpm sources:restore                         # récupère les absents, sans écraser les conflits
+pnpm sources:restore -- --overwrite          # Drive remplace les conflits, après vérification
+```
+
+La sauvegarde ne supprime jamais un fichier parce qu'il a disparu du dépôt. Avant chaque
+remplacement, l'ancienne version est conservée dans `history/` sur Drive. Sur une nouvelle machine,
+il suffit de cloner le dépôt, de relancer `sources:configure` vers le même dossier Drive, puis
+`sources:restore`. La variable `CAPI_SOURCES_DRIVE_DIR` peut remplacer la configuration locale.
+
 ## Quality gate
 
 Chaque commande séparément, chaque code de sortie lu ; la même séquence tourne en CI
