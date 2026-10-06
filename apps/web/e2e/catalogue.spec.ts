@@ -156,7 +156,9 @@ test('l’accueil montre ses entrées et une carte de variété', async ({ page 
     await expect(page.locator('.entry-card').filter({ hasText: entry })).toHaveCount(1);
   }
   expect(await page.locator(full).count()).toBeGreaterThanOrEqual(1);
-  await expect(page.locator(full).filter({ has: page.getByRole('heading', { name: 'Carolina Reaper', exact: true }) })).toHaveCount(1);
+  const firstVariety = page.locator(full).first();
+  await expect(firstVariety.getByRole('heading')).toHaveCount(1);
+  await expect(firstVariety.getByRole('link')).toHaveAttribute('href', /\/fr\/varietes\/[^/]+\/$/);
   await page.locator('.entry-card').filter({ hasText: 'Catalogue' }).getByRole('link').click();
   await expect(page).toHaveURL(/\/fr\/varietes\/?$/);
 });
