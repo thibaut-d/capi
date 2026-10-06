@@ -10,7 +10,7 @@ const min = Number(process.argv[process.argv.indexOf('--min') + 1]) || 1;   // d
 const L = JSON.parse(fs.readFileSync('docs/content/seed-catalogues-lineages.json', 'utf8'));
 const cat = JSON.parse(fs.readFileSync('docs/content/seed-catalogues.json', 'utf8'));
 const SUP = Object.fromEntries(JSON.parse(fs.readFileSync('docs/content/suppliers.json', 'utf8')).suppliers.map((s) => [s.id, s]));
-SUP.diavolo = SUP.diavolopiccante; SUP.pepperworld = SUP.pepperworld;
+SUP.pepperworld = SUP.pepperworld;
 const COUNTRY = { FI: 'Finlande', SE: 'Suède', UK: 'Royaume-Uni', IE: 'Irlande', FR: 'France', ES: 'Espagne', DE: 'Allemagne', CH: 'Suisse', IT: 'Italie', BE: 'Belgique', NL: 'Pays-Bas', DK: 'Danemark', CZ: 'Tchéquie', PL: 'Pologne' };
 const STAB = { f1: 'hybride F1', selection: 'sélection en cours', unstable: 'instable', landrace: 'type traditionnel / heirloom', stable: 'population fixée' };
 const slugify = (k) => k.replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');

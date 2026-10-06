@@ -68,18 +68,19 @@ Pour chaque `<slug>` du lot :
    Puis **supprimer la clé `_a-relire`**.
 4. **Compléter depuis le gabarit** (`packages/content/__templates__/variety.json`) avec ce que disent
    les sources : `subtitle`, `tagline`, `highlights` (1, le fait sourcé le plus distinctif),
-   `plant` (`heightCm` obligatoire, `habit`), `fruit` (couleur, taille, forme), `taste` (arômes,
+   `plant` (`heightCm`, `habit`), `fruit` (couleur, taille, forme), `taste` (arômes,
    sensation, usages), `traits` (seulement sourcés ou estimés `vendor` / `derived` / `lineage` —
    **jamais une estimation d'espèce seule**), `strengths` / `weaknesses` / `tips` (0 ou 3 à 5,
    chacun tiré d'une source), `identity` (`origin` obligatoire ; `selectedAt` recopié de
    `packages/content/refs/variety-selected-at.json` si `confidence` vaut `breeder` ou `terroir`),
    `closing`, `sources` (chaque URL avec ses `supports`). Supprimer toutes les clés `_…` du gabarit.
-   - Une valeur **obligatoire** introuvable dans le `sources.md` (hauteur, taille du fruit, couleur,
-     forme, goût) : ouvrir **une** page produit de semencier de `market.suppliers` avec WebFetch, en
-     tirer la valeur en `basis: "vendor"`, ajouter la page à `sources`. Si toujours rien : REDACTION
-     § 3.10 (« Arômes non décrits par les sources », `tags: []`), et une ligne au journal.
-   - **Fiche courte** (un ou deux semenciers, aucune source indépendante) : `closing` dit pourquoi,
-     puis « Tu la cultives ? Dis-nous ce que tu as vu. ».
+   - Une valeur introuvable dans le `sources.md` (hauteur, taille du fruit, couleur, forme, goût)
+     reste **absente** : le rendu omet sa ligne et une section vide disparaît. Une page produit d'un
+     semencier de `market.suppliers` peut être ouverte si elle est utile ; sa valeur est alors
+     marquée `basis: "vendor"` et la page ajoutée à `sources`. Aucun texte de remplissage.
+   - **Fiche courte** : la section Sources calcule et affiche elle-même les raisons (un seul
+     semencier compté, aucune source indépendante, sélection récente) et l'invitation à contribuer.
+     Ne pas les recopier dans `closing`.
    - **Variante** d'une lignée (`lineage.role: "variant"`) : seulement si la fiche parente existe
      déjà dans `packages/content/varieties/`. Sinon, pas de `lineage` et une ligne « à relier » au
      journal (§ 5) ; la passe de liaison se fait à la fin (§ 7).

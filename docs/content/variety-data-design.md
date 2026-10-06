@@ -327,7 +327,8 @@ de Tummelsta · ❤️ 2,5/5 Correct, sans plus · 🌶 3/5 Fort · 🌿 végét
 après repiquage · 🎨 Feuillage panaché noir, violet et blanc
 
 **Fiche longue** — Héros « Black Pearl en habit de fête », badge « Spécialité Tummelsta » ·
-Identité : annuum · Suède, sélection Tummelsta (à sourcer : date) à partir de Black Pearl (AAS
+Identité : annuum · Italie, sélection Semi Strani (Weird Seeds), distribuée par Tummelsta, à
+partir de Black Pearl (AAS
 2006, PanAmerican Seed) · particularité : feuillage panaché · **Spécialité — 1 producteur** ·
 Le piment : goût 2,5 « on la plante pour la regarder », force 3 · La culture : précocité 3,
 facilité 3 « la panachure demande de la lumière », productivité 3, petit pot 4,5, taillé court 4
@@ -339,11 +340,11 @@ ne ressort pas sur tous les plants (à sourcer : ce que dit Tummelsta)** · Ça 
 chaleur et humidité ✓ observé (lignée Black Pearl) · sécheresse : estimé · Points forts : la plus
 belle des ornementales · compacte · Faiblesses : goût quelconque · panachure instable · exige la
 lumière · Formes : — · **Lignée : Black Pearl (fiche parente) → « voir Black Pearl »** · À comparer :
-Purple Flash, NuMex Twilight, Bolivian Rainbow · Où trouver : Tummelsta (obtenteur-producteur, SE,
+Purple Flash, NuMex Twilight, Bolivian Rainbow · Où trouver : Tummelsta (producteur-distributeur, SE,
 n° 30 de ses ventes, expédie UE)
 
 **Détails** — Stabilité : sélection en cours, génération annoncée (à sourcer) ; variété propre ✓
-Tummelsta ; famille `black-pearl`, rôle variant, différence « feuillage panaché » · Où trouver —
+Semi Strani ; famille `black-pearl`, rôle variant, différence « feuillage panaché » · Où trouver —
 tout : Tummelsta seul ; Black Pearl (la parente) chez 6 semenciers · Sources : Tummelsta, AAS
 (pour Black Pearl), notes « piments increvables ».
 

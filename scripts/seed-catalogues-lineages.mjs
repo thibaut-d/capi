@@ -14,6 +14,7 @@ const ids = JSON.parse(fs.readFileSync('docs/content/variety-ids.json', 'utf8'))
 const EXCLUDED = new Set(JSON.parse(fs.readFileSync('docs/content/seed-catalogues-exclusions.json', 'utf8')).names.map((n) => n.name));
 const plan = fs.readFileSync('docs/content/guide-plan.md', 'utf8');
 const annex = plan.slice(plan.indexOf('## Annexe A'));
+const SUPPLIER_ID = { diavolo: 'diavolopiccante' };
 
 const fold = (s) => s.replace(/&apos;|&#039;/g, "'").replace(/[‘’´`]/g, "'").normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/ß/g, 'ss').replace(/ø/g, 'o').replace(/æ/g, 'ae')
   .replace(/'s\b/g, 's').replace(/\bd'/g, '').replace(/[^a-z0-9]+/g, ' ').replace(/\b([a-z]{3,}) s (?=[a-z])/g, '$1s ').trim();   // Bishop's → bishops, Devils/Devil's → devils, d'Espelette → espelette, « Lucifer S Dream » → lucifers dream
@@ -32,7 +33,8 @@ const GENERIC = new Set(['purple', 'royal', 'peruvian', 'jamaican', 'hungarian',
 // identifiants déjà connus, forme brute (pour autoriser un nom court existant)
 const idKeysRaw = new Set(Object.keys(ids).map((k) => k.replace(/-/g, ' ')));
 const nonSeed = []; const groups = new Map();
-for (const [sid, sup] of Object.entries(cat.suppliers)) {
+for (const [rawSid, sup] of Object.entries(cat.suppliers)) {
+  const sid = SUPPLIER_ID[rawSid] || rawSid;
   for (const it of sup.items) {
     let f = fold(it.name);
     if (EXCLUDED.has(it.name) || NON_SEED.test(f)) { nonSeed.push(it.name); continue; }

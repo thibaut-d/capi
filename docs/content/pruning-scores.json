@@ -1,7 +1,7 @@
 {
   "axis": "PRUNING",
   "generatedFrom": "docs/content/pruning-evidence.json + docs/content/compact-pruning-evidence.json",
-  "generatedOn": "2026-09-20",
+  "generatedOn": "2026-10-06",
   "generator": "scripts/build-pruning-scores.mjs",
   "rule": "scores.pruning = ce fichier ; ne jamais éditer à la main",
   "scores": [
@@ -42,7 +42,7 @@
       "score": 3,
       "tilde": true,
       "label": "Tolère la coupe ~",
-      "why": "3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits small)",
+      "why": "3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (frutescens, fruits small)",
       "caveat": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété ; hauteur observée obtenue par le pot (50 cm), pas par la taille",
       "observations": [
         "obs-hotpain-charapita-5l-50cm@aji-charapita",

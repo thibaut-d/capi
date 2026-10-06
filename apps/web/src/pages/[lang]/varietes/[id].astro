@@ -109,7 +109,7 @@ const heroImage = picture(heroPath);
 const heroCredit = credit(heroPath);
 const heroAnnotation = v.annotations.find((a) => a.image === 'hero');
 // `accent` n'est plus saisi : il se dérive de fruit.color.tags[0] (§ 4.1) ; sans fruit, neutre.
-const accent = v.fruit ? accentFrom(v.fruit.color.tags) : 'neutral';
+const accent = v.fruit?.color ? accentFrom(v.fruit.color.tags) : 'neutral';
 const badge = v.highlights[0];
 
 type ScoreKey = keyof NonNullable<typeof v.scores>;
@@ -156,7 +156,7 @@ type Fact = { label: string; value: string };
 const identityFacts: Fact[] = [];
 if (v.market) identityFacts.push({ label: T('stability'), value: T(STABILITY_KEY[v.market.stability]) });
 if (v.market?.generation) identityFacts.push({ label: T('generation'), value: v.market.generation });
-if (v.market) identityFacts.push({ label: T('proprietary'), value: v.market.proprietary ? `${T('yes')}${v.market.breeder ? ` — ${v.market.breeder.name}` : ''}` : T('no') });
+if (v.market?.proprietary !== undefined) identityFacts.push({ label: T('proprietary'), value: v.market.proprietary ? `${T('yes')}${v.market.breeder ? ` — ${v.market.breeder.name}` : ''}` : T('no') });
 if (v.identity.nameOrigin) identityFacts.push({ label: T('nameOrigin'), value: p(v.identity.nameOrigin) });
 if (v.lineage) identityFacts.push({ label: T('family'), value: v.lineage.differs ? `${familyName ?? v.lineage.family} — ${p(v.lineage.differs)}` : familyName ?? v.lineage.family });
 if (v.forms.length > 0) identityFacts.push({ label: T('formsLabel'), value: v.forms.map((f) => f.name).join(' · ') });
@@ -183,7 +183,7 @@ const whyOf = (mark: { estimated?: boolean | undefined; why?: Parameters<typeof 
   (mark?.estimated === true && mark.why ? p(mark.why) : undefined);
 type Stat = { icon: string; label: string; value: string; note: string | undefined };
 const stats: Stat[] = [];
-if (v.plant) {
+if (v.plant?.heightCm) {
   const ref = scaleReference(crop.scaleReferences.plantHeightCm, v.plant.heightCm.range[1]);
   stats.push({ icon: 'herb', label: T('height'), ...shown(`${range(v.plant.heightCm.range)} cm`, v.plant.heightCm, whyOf(v.plant.heightCm), ref ? p(ref) : undefined) });
 }
@@ -209,9 +209,13 @@ const fruitPictures = fruitSlots.map((path) => ({ image: picture(path), credit: 
 const flowerPath = claim(v.images?.flower);
 const flowerPicture = picture(flowerPath);
 const flowerCredit = credit(flowerPath);
-const colorSequence = v.fruit && v.fruit.color.sequence.length > 1 ? v.fruit.color.sequence.map((c) => T(COLOR_KEY[c])).join(' → ') : undefined;
-const fruitSizeRef = v.fruit ? scaleReference(crop.scaleReferences.fruitSizeCm, v.fruit.sizeCm.range[1]) : undefined;
+const colorSequence = v.fruit?.color && v.fruit.color.sequence.length > 1
+  ? v.fruit.color.sequence.map((c) => COLOR_KEY[c] ? T(COLOR_KEY[c]!) : c).join(' → ')
+  : undefined;
+const fruitSizeRef = v.fruit?.sizeCm ? scaleReference(crop.scaleReferences.fruitSizeCm, v.fruit.sizeCm.range[1]) : undefined;
 const burn = v.chili?.burn ? `${T(BURN_ONSET_KEY[v.chili.burn.onset])} • ${T(BURN_DURATION_KEY[v.chili.burn.duration])}` : undefined;
+const sensation = v.taste?.sensation ? p(v.taste.sensation.text) : undefined;
+const hasFruitRows = !!(v.fruit?.color || v.fruit?.sizeCm || v.fruit?.shape || v.taste?.aromas || burn || sensation || v.taste?.uses);
 
 // — Culture (traits universels) —
 const tr = v.traits;
@@ -251,7 +255,7 @@ if (v.market) {
 type Row = { icon: string; label: string; value: string; verdict: Verdict | undefined; valueNote: string | undefined };
 const plantRows: Row[] = [];
 if (v.plant?.widthCm) plantRows.push({ icon: 'width', label: T('width'), value: range(v.plant.widthCm.range) + ' cm', verdict: undefined, valueNote: undefined });
-if (v.plant) plantRows.push({ icon: 'tree', label: T('habit'), value: p(v.plant.habit.text), verdict: undefined, valueNote: undefined });
+if (v.plant?.habit) plantRows.push({ icon: 'tree', label: T('habit'), value: p(v.plant.habit.text), verdict: undefined, valueNote: undefined });
 // Chaque trait est facultatif depuis le 2026-09-23 (un trait sans source ne s'écrit pas) : une
 // ligne n'existe que si la donnée existe, et une section vide ne s'affiche pas du tout.
 if (tr?.perennial) {
@@ -342,6 +346,27 @@ const supplierLine = (s: (typeof ordered)[number]) => {
 const shownSuppliers = ordered.slice(0, 3);
 const restSuppliers = ordered.slice(3);
 
+// Une fiche courte dit elle-même pourquoi, sans demander au rédacteur de répéter une phrase dans
+// `closing`. Les raisons viennent uniquement de données déjà visibles : diffusion, indépendance
+// des sources et année de sélection.
+const host = (url: string) => {
+  try { return new URL(url).hostname.replace(/^www\./, ''); } catch { return ''; }
+};
+const commercialHosts = new Set((v.market?.suppliers ?? []).flatMap((s) => {
+  const ref = suppliersRef.get(s.id);
+  return [host(s.url), ...(ref?.catalogUrl ? [host(ref.catalogUrl)] : [])].filter(Boolean);
+}));
+const independentSources = v.sources.filter((s) => {
+  const onlyImages = s.supports.length > 0 && s.supports.every((support) => support === 'images' || support.startsWith('images.'));
+  return !onlyImages && !commercialHosts.has(host(s.url));
+});
+const recentSelection = v.identity.breederYear !== undefined && v.identity.breederYear >= new Date().getUTCFullYear() - 10;
+const shortCardReasons = v.kind === 'variety' ? [
+  ...(supplierCount === 1 ? [T('shortCardOneSupplier')] : []),
+  ...(independentSources.length === 0 ? [T('shortCardNoIndependentSource')] : []),
+  ...(recentSelection ? [T('shortCardRecentSelection')] : []),
+] : [];
+
 // — Ce qu'on sait (fiche « information seulement ») —
 const shu = v.chili?.scovilleShu;
 const shuText = shu ? `${range(shu.range)} SHU` : undefined;
@@ -353,7 +378,7 @@ const has = {
   growing: growingScores.length > 0,
   numbers: stats.length > 0,
   plant: plantRows.length > 0,
-  fruit: !!v.fruit,
+  fruit: fruitPictures.length > 0 || hasFruitRows,
   culture: cultureRows > 0,
   resistance: resistances.length > 0,
   tested: tested.length > 0,
@@ -526,7 +551,7 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
       )}
 
       {/* 6 · Le fruit */}
-      {v.fruit && (
+      {has.fruit && (
         <section id="le-fruit" class="section">
           <BrushBanner tone="red">{T('fruit')}</BrushBanner>
           {/* Deux photos côte à côte, une seule en pleine largeur : jamais une demi-colonne vide. */}
@@ -538,14 +563,14 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
               </figure>
             ))}
           </div>
-          <Card>
-            <InfoRow icon="palette" label={T('color')} value={p(v.fruit.color.text)} {...(colorSequence ? { valueNote: colorSequence } : {})} />
-            <InfoRow icon="ruler" label={T('size')} value={p(v.fruit.sizeCm.text)} {...(fruitSizeRef ? { valueNote: p(fruitSizeRef) } : {})} />
-            <InfoRow icon="shape" label={T('shape')} value={p(v.fruit.shape.text)} />
-            {v.taste && <InfoRow icon="nose" label={T('aromas')} value={p(v.taste.aromas.text)} />}
-            {burn && <InfoRow icon="fire" label={T('burn')} value={burn} {...(v.taste ? { valueNote: p(v.taste.sensation.text) } : {})} />}
-            {v.taste && <InfoRow icon="chef" label={T('uses')} value={p(v.taste.uses.text)} />}
-          </Card>
+          {hasFruitRows && <Card>
+            {v.fruit?.color && <InfoRow icon="palette" label={T('color')} value={p(v.fruit.color.text)} {...(colorSequence ? { valueNote: colorSequence } : {})} />}
+            {v.fruit?.sizeCm && <InfoRow icon="ruler" label={T('size')} value={p(v.fruit.sizeCm.text)} {...(fruitSizeRef ? { valueNote: p(fruitSizeRef) } : {})} />}
+            {v.fruit?.shape && <InfoRow icon="shape" label={T('shape')} value={p(v.fruit.shape.text)} />}
+            {v.taste?.aromas && <InfoRow icon="nose" label={T('aromas')} value={p(v.taste.aromas.text)} />}
+            {(burn || sensation) && <InfoRow icon="fire" label={T('burn')} value={burn ?? sensation!} {...(burn && sensation ? { valueNote: sensation } : {})} />}
+            {v.taste?.uses && <InfoRow icon="chef" label={T('uses')} value={p(v.taste.uses.text)} />}
+          </Card>}
         </section>
       )}
 
@@ -664,6 +689,7 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
         {v.closing && <p class="text-hand closing__phrase">{p(v.closing)}</p>}
         <p class="closing__brand">{T('brandLine')}</p>
         <Details label={T('sourcesLink')}>
+          {shortCardReasons.length > 0 && <p class="details__note"><b>{T('shortCardWhy')}</b> {shortCardReasons.join(' · ')}</p>}
           <SourceList title={T('sources')} items={v.sources.map((s) => ({ title: s.title, url: s.url, note: `${T('supports')} : ${s.supports.join(', ')}` }))} />
           <SourceList
             title={T('imageCredit')}

@@ -8,7 +8,7 @@ type Level = 'low' | 'medium' | 'high';
 /** Ce que `deriveNeeds` lit d'une fiche — structurel, compatible avec le schéma v4. */
 export type NeedsInput = {
   chili?: { species: string } | undefined;
-  plant?: { heightCm: { range: readonly [number, number] } & Estimable } | undefined;
+  plant?: { heightCm?: ({ range: readonly [number, number] } & Estimable) | undefined } | undefined;
   scores?: { smallContainer?: { score: number } | undefined } | undefined;
   traits?: {
     maturationDays?: ({ range: readonly [number, number]; from: string } & Estimable) | undefined;
@@ -54,7 +54,7 @@ export function deriveNeeds(v: NeedsInput, cfg: EngineConfig): Needs {
   const over = t.perennial ? fromTrait(t.perennial.value, t.perennial) : fromEst(est?.overwinter);
   if (over) out.overwinter = over;
 
-  if (v.plant) {
+  if (v.plant?.heightCm) {
     const cm = [...v.plant.heightCm.range] as [number, number];
     out.height = fromTrait({ cm, ...(t.pruningTolerance ? { pruning: t.pruningTolerance.level } : {}) }, v.plant.heightCm);
   } else if (est?.heightCm) {

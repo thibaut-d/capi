@@ -172,8 +172,10 @@ un raisonnement.**
 
 **Obligatoires sur une fiche `kind: "variety"`** : `id`, `crop`, `name`, `highlights` (1 ou 2),
 `identity.origin`, `sources` (au moins une), `plant`, `fruit`, `taste`, `traits`, `market` (avec au
-moins un fournisseur et son `tier`), `chili`. **Aucun trait n'est obligatoire**, `maturationDays`
-compris : une fiche peut se passer du nombre de jours à maturité si on ne le connaît pas.
+moins un fournisseur et son `tier`), `chili`. Les blocs `plant`, `fruit` et `taste` peuvent être
+vides : hauteur, port, couleur, taille, forme, arômes, sensation et usages sont chacun facultatifs.
+Une ligne inconnue ne s'affiche pas. **Aucun trait n'est obligatoire**, `maturationDays` compris :
+une fiche peut se passer du nombre de jours à maturité si on ne le connaît pas.
 
 **Qu'on laisse vides sans honte** : `images` (une fiche se publie sans photo), `subtitle`,
 `tagline`, `related`, `aliases`, `strengths`, `weaknesses`, `tips`, `closing`, `forms`, `evidence`,
@@ -181,7 +183,7 @@ compris : une fiche peut se passer du nombre de jours à maturité si on ne le c
 trait**, n'importe quelle note, et `chili.scovilleShu` lui-même.
 
 Attention aux bornes : `highlights` = 1 ou 2 · `strengths` et `weaknesses` = 0, ou 3 à 5 · `tips` =
-3 à 5 quand la section existe · `related` = 0, ou 2 à 4.
+3 à 5 quand la section existe · `related` = 0 à 4.
 
 Exemples réels, à ouvrir : `packages/content/varieties/bishops-crown.json` (jours à maturité
 **sourcés**, six traits **estimés** avec leur raison, le reste **absent**) et
@@ -271,10 +273,9 @@ annoncées) ne prend **qu'une** entrée.
 
 Deux pièges réels :
 
-1. **Certaines clés de `seed-catalogues-lineages.json` n'existent pas dans `refs/suppliers.json`**
-   (aujourd'hui : `diavolo`, qui s'appelle `diavolopiccante` dans le référentiel). Le validateur
-   refuse la fiche. **Écarte le fournisseur** et signale l'écart dans ton rapport — ne renomme
-   jamais un référentiel.
+1. Les identifiants de `seed-catalogues-lineages.json` sont normalisés vers ceux de
+   `refs/suppliers.json` (`diavolo` est devenu `diavolopiccante` le 2026-10-06). Si une nouvelle
+   clé manque malgré tout, écarte-la et signale-la : ne crée jamais un fournisseur au jugé.
 2. `seen` est la date où l'URL a été lue, au format `AAAA-MM-JJ`. Prends la date `updated` de
    `docs/content/seed-catalogues-lineages.json` si tu n'as pas mieux.
 
@@ -321,9 +322,8 @@ restantes sont dans [variety-factory-notes.md](variety-factory-notes.md). Si ton
 - **Pas** le paragraphe « Ce qu'on sait » ni l'intro (un résumé : remonte à l'entrée qui le dit), **jamais**
   les fiches brouillon du `readme.md`.
 - La page produit d'un semencier de la lignée (`seed-catalogues-lineages.json`) : tu peux l'ouvrir
-  **seulement** si une valeur obligatoire manque (hauteur, taille, couleur, forme, goût). Ce que tu
-  en prends est `basis: "vendor"`, la page entre dans `sources`, et tu l'ajoutes au `sources.md` si
-  personne d'autre ne l'a modifié (`git status`).
+  si elle apporte une valeur utile. Ce que tu en prends est `basis: "vendor"`, la page entre dans
+  `sources`, et tu l'ajoutes au `sources.md` si personne d'autre ne l'a modifié (`git status`).
 
 **Les valeurs.**
 - Institution, étude, encyclopédie, cultivateur → **sourcée** (nue). Vendeur tel quel →
@@ -334,8 +334,8 @@ restantes sont dans [variety-factory-notes.md](variety-factory-notes.md). Si ton
 - Deux vendeurs se contredisent sur un niveau, rien d'indépendant → trait **absent**, la contradiction
   en faiblesse ou en conseil. Un trait à deux faces sourcées → une valeur **estimée `derived`** dont
   le `why` dit les deux.
-- Un champ obligatoire sans source : dis-le dans le texte (« Arômes non décrits par les sources »,
-  `tags: []`) et signale-le.
+- Une hauteur, un port, une couleur, une taille, une forme ou un élément de goût sans source reste
+  absent. N'écris plus de valeur de remplissage ni de texte « non décrit » : le rendu omet la ligne.
 
 **Les jours à maturité.** « Après repiquage » → `transplant` ; « après semis » → `sowing`, jamais
 converti à la main ; **base non dite** → `transplant`, estimé `vendor`, `why` « base non dite ; les
@@ -366,7 +366,8 @@ vient du pot (`heightLever: "pot"`) : mets-la dans `plant.heightCm.note`.
 **Le marché.** Une entrée par semencier (URL de la forme de base) ; `bestsellerRank` = rang du nom de
 la lignée dans `seed-bestsellers.json`, producteurs seulement ; `stability` seulement si une source la
 dit (le `stabilityHint` du relevé n'est qu'un indice) ; `proprietary: true` seulement si une source
-nomme l'obtenteur-semencier ; un obtenteur public va dans `identity.breeder`. F1 : fiche complète,
+nomme l'obtenteur-semencier, `false` seulement si une source documente que la variété n'est pas
+propre, champ absent sinon ; un obtenteur public va dans `identity.breeder`. F1 : fiche complète,
 `stability: "f1"`. `selectedAt` : recopié de `refs/variety-selected-at.json` si `confidence` vaut
 `breeder` ou `terroir`.
 
@@ -374,12 +375,13 @@ nomme l'obtenteur-semencier ; un obtenteur public va dans `identity.breeder`. F1
 de `variety-ids.json` ; `name.en` = le même nom. Alias = noms sous lesquels un semencier vend cette
 lignée, jamais un nom qui a son propre dossier. Un préfixe trompeur (« NuMex ») reste en alias et
 s'explique dans `identity.nameOrigin`. `highlights` = le fait sourcé le plus distinctif (prix,
-patrimoine, usage), jamais la note ni la taille. `related` = 2 à 4 fiches que les sources relient,
+patrimoine, usage), jamais la note ni la taille. `related` = 1 à 4 fiches que les sources relient,
 sinon aucune. `plant.decorative` : 5 = prix d'ornement, 4 = trait ornemental décrit, sinon absent.
 Les `aliases` et `forms` d'une fiche nourrissent la recherche : y mettre toutes les graphies vendeurs
 rencontrées.
-**Fiche courte** : `closing` dit pourquoi (« un seul semencier, aucune source indépendante ») et
-invite à écrire.
+**Fiche courte** : l'écran calcule et affiche lui-même les raisons (« un seul semencier », « aucune
+source indépendante », « sélection récente »). Ne les répète pas dans `closing` ; l'invitation à
+écrire est déjà dans le pied de fiche.
 
 ### 3.11 Ce que le moteur lit d'une fiche
 
@@ -642,7 +644,7 @@ validateur t'avertit). Autant n'en déclarer qu'un.
 | `variété V : market.tier « … » alors que les fournisseurs donnent « … »` | Recopie la valeur donnée |
 | `variété V : highlights = 1 ou 2 (3)` | Coupe |
 | `variété V : strengths = 3 à 5 quand la section existe (2)` | Complète ou supprime la section |
-| `variété V : related : 2 à 4 ids, ou aucun` | Zéro, ou au moins deux |
+| `variété V : related — tableau trop grand` | Garde au plus quatre comparaisons ; une seule est acceptée |
 | `variété V : une fiche variety porte market` | Un des cinq blocs obligatoires manque : `plant`, `fruit`, `taste`, `traits`, `market` |
 | `variété V : une fiche variety publiée cite au moins un fournisseur daté` | `market.suppliers` ne peut pas être vide |
 | `variété V : fiche infoOnly avec des notes` (ou des conseils, ou des fournisseurs) | Une fiche `infoOnly` ne dit que ce qu'on sait : retire |

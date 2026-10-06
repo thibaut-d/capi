@@ -17,7 +17,7 @@ test('la fiche longue rend les sections de la maquette, dans l’ordre', async (
   await page.goto('/fr/varietes/carolina-reaper/');
   expect(await page.locator('h2').allTextContents()).toEqual([
     'Identité', 'Le piment', 'La culture', 'En chiffres', 'La plante', 'Le fruit', 'Culture',
-    'Ça résiste à quoi ?', 'Points forts', 'Faiblesses', 'Conseils', 'Formes et proches', 'Où trouver des graines',
+    'Points forts', 'Faiblesses', 'Conseils', 'Formes et proches', 'Où trouver des graines',
   ]);
   // Un seul h1 : le nom de la variété.
   await expect(page.locator('h1')).toHaveCount(1);

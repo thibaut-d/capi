@@ -21,6 +21,9 @@ describe('deriveNeeds', () => {
     expect(n.lateSeason?.value).toBe(true);
     expect(n.heat?.value).toBe('low');
   });
+  it("une plante sans hauteur laisse l'estimation d'espèce décider", () => {
+    expect(deriveNeeds({ chili: { species: 'pubescens' }, plant: {} }, cfg).height?.basis).toBe('estimated');
+  });
   it('coldTolerance de la fiche donne l’exigence en chaleur, inversée', () => {
     expect(deriveNeeds({ chili: { species: 'annuum' }, traits: { coldTolerance: { level: 'high' } } }, cfg).heat?.value).toBe('low');
   });

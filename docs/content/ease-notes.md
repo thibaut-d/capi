@@ -38,13 +38,13 @@ l'espèce).
 
 <!-- ease-scores:start -->
 
-_Généré par `scripts/build-ease-scores.mjs` le 2026-09-20 — ne pas éditer._
+_Généré par `scripts/build-ease-scores.mjs` le 2026-10-06 — ne pas éditer._
 
 | Fiche | Grade | Score | Label | Pourquoi | Réserve |
 | --- | --- | --- | --- | --- | --- |
 | 7-pot-yellow | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
 | aji-amarillo | B | 4 | Facile | 4 — Facile · espèce baccatum (4) · témoignages partagés (±0) | avis partagés (1 pour, 1 contre) ; ce qui peut mal tourner : OnkelBob (flop 2020) : Aji Amarillo Yellow — Dauert zu lange bis sie reif werden |
-| aji-charapita | C | 2 | Délicat | 2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Pepper Geek) −1 | un seul témoignage indépendant (Pepper Geek) ; ce qui peut mal tourner : tiny pod size and labor-intensive cultivation |
+| aji-charapita | C | 2 | Délicat | 2 — Délicat · espèce frutescens (3) · témoignages indépendants défavorables (Pepper Geek) −1 | un seul témoignage indépendant (Pepper Geek) ; ce qui peut mal tourner : tiny pod size and labor-intensive cultivation |
 | aji-cristal | E | 4 ~ | Facile ~ | 4~ — Facile · espèce baccatum (4) | note d'espèce (~) |
 | aji-delight | B | 4 | Facile | 4 — Facile · espèce baccatum (4) · témoignages partagés (±0) | avis partagés (1 pour, 1 contre) ; ce qui peut mal tourner : Patrick83 : eine Süße entwickelt … bei längerer Reife (il faut attendre) |
 | aji-dulce | C | 2 | Délicat | 2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Hot-Pain.de (forum)) −1 | un seul témoignage indépendant (Hot-Pain.de (forum)) ; ce qui peut mal tourner : napoli (flop 2020) : Aji Dulce Rojo — super langsames Wachstum |

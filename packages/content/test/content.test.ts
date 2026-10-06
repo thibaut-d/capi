@@ -112,7 +112,8 @@ describe('contenu', () => {
     expect(reaper.colors).toEqual((reaperRaw.fruit as { color: { tags: string[] } }).color.tags);
     expect(reaper.aromas).toEqual((reaperRaw.taste as { aromas: { tags: string[] } }).aromas.tags);
     // Tolérances : filtres « froid », « chaleur », « saison courte ».
-    expect(reaper.tolerances).toMatchObject({ cold: 'low', heat: 'medium', shortSeason: 'low' });
+    expect(reaper.tolerances).toMatchObject({ cold: 'low', shortSeason: 'low' });
+    expect(reaper.tolerances?.heat).toBeUndefined();
     // Grade et estimée, par note, pour l'honnêteté des classements (§ 5).
     expect(reaper.scoreMeta!.taste).toEqual({ grade: 'B', estimated: false });
     // Pas de famille sur cette fiche : le champ est absent, pas `undefined` sérialisé.
@@ -157,15 +158,27 @@ describe('schéma v4 d’une fiche', () => {
     expect(varietySchema.safeParse({ ...reaper(), images: undefined, annotations: [] }).success).toBe(true);
     expect(varietySchema.safeParse({ ...reaper(), images: { fruit: 'carolina-reaper/fruit.webp' }, annotations: [] }).success).toBe(true);
   });
-  it('exige 1 à 2 highlights et 2 à 4 related', () => {
+  it('exige 1 à 2 highlights et accepte 0 à 4 related', () => {
     refuse({ highlights: [] }, 'highlights');
-    refuse({ related: ['a'] }, 'related');
+    expect(varietySchema.safeParse({ ...reaper(), related: ['a'] }).success).toBe(true);
     refuse({ related: ['a', 'b', 'c', 'd', 'e'] }, 'related');
+  });
+  it('accepte les informations inconnues sans valeur de remplissage', () => {
+    const market = reaper()['market'] as Record<string, unknown>;
+    expect(varietySchema.safeParse({
+      ...reaper(),
+      plant: {}, fruit: {}, taste: {},
+      market: { ...market, proprietary: undefined },
+    }).success).toBe(true);
   });
   it('exige un obtenteur nommé quand la variété est « maison », une génération quand elle est en sélection', () => {
     const market = reaper()['market'] as Record<string, unknown>;
     refuse({ market: { ...market, proprietary: true, breeder: undefined } }, 'market.breeder');
     refuse({ market: { ...market, stability: 'selection' } }, 'market.generation');
+  });
+  it('exige une source explicite pour affirmer qu’une variété n’est pas propriétaire', () => {
+    const market = reaper()['market'] as Record<string, unknown>;
+    refuse({ market: { ...market, proprietary: false } }, 'market.proprietary');
   });
   it('refuse une annotation sur un emplacement d’image inexistant ou nul, et un related sur soi-même', () => {
     refuse({ annotations: [{ image: 'poster', text: { fr: 'Là' } }] }, 'annotations');

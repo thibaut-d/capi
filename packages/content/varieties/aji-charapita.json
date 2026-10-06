@@ -18,10 +18,10 @@
     "taste": { "score": 5, "label": { "fr": "Exceptionnel" }, "why": { "fr": "5 — Exceptionnel · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Ciencia Amazónica (Iquitos), Universidad Científica del Perú) · site spécialisé (Pepper Geek) · cultivateur (Hot-Pain.de (forum))" }, "grade": "A", "caveat": null, "estimated": false },
     "heat": { "score": 2, "label": { "fr": "Piquant léger" }, "why": { "fr": "5 100 SHU mesurés sur fruit frais, 22 700 sur fruit sec (INIA 2016, accession Charapita amarillo de Pucallpa)" }, "grade": "B", "caveat": { "fr": "une seule accession péruvienne mesurée ; les vendeurs européens annoncent 30 000 à 100 000 SHU, jamais mesurés" }, "estimated": false },
     "earliness": { "score": 3, "label": { "fr": "Mi-saison" }, "why": { "fr": "3 — Mi-saison · ≈ 90 j plantation → mûr (médiane de 1 chiffre)" }, "grade": "C", "caveat": { "fr": "une seule source indépendante (Slow Food Foundation (Ark of Taste)) ; base non dite" }, "estimated": false },
-    "ease": { "score": 2, "label": { "fr": "Délicat" }, "why": { "fr": "2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Pepper Geek) −1" }, "grade": "C", "caveat": { "fr": "un seul témoignage indépendant (Pepper Geek) ; ce qui peut mal tourner : tiny pod size and labor-intensive cultivation" }, "estimated": false },
+    "ease": { "score": 2, "label": { "fr": "Délicat" }, "why": { "fr": "2 — Délicat · espèce frutescens (3) · témoignages indépendants défavorables (Pepper Geek) −1" }, "grade": "C", "caveat": { "fr": "un seul témoignage indépendant (Pepper Geek) ; ce qui peut mal tourner : tiny pod size and labor-intensive cultivation" }, "estimated": false },
     "productivity": { "score": 5, "label": { "fr": "Très productif" }, "why": { "fr": "5 — Très productif · ≈ 127 fruits par plant (INIA / Universidad Peruana Cayetano Heredia), fruits small" }, "grade": "A", "caveat": { "fr": "plein champ (INIA) : un plant en pot fera moins" }, "estimated": false },
-    "smallContainer": { "score": 3, "label": { "fr": "Pot moyen ~" }, "why": { "fr": "3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (chinense, fruits small)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété" }, "estimated": false },
-    "pruning": { "score": 3, "label": { "fr": "Tolère la coupe ~" }, "why": { "fr": "3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits small)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété ; hauteur observée obtenue par le pot (50 cm), pas par la taille" }, "estimated": false }
+    "smallContainer": { "score": 4, "label": { "fr": "Petit pot ~" }, "why": { "fr": "4~ — Petit pot · estimé d'après l'espèce et la taille du fruit (frutescens, fruits small)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété" }, "estimated": false },
+    "pruning": { "score": 3, "label": { "fr": "Tolère la coupe ~" }, "why": { "fr": "3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (frutescens, fruits small)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété ; hauteur observée obtenue par le pot (50 cm), pas par la taille" }, "estimated": false }
   },
 
   "plant": {
@@ -63,7 +63,7 @@
   ],
 
   "identity": {
-    "origin": { "fr": "Amazonie péruvienne (Loreto, Ucayali, Madre de Dios)" },
+    "origin": { "fr": "Amazonie péruvienne (Loreto, Ucayali, Madre de Dios). Les études la classent frutescens ; plusieurs vendeurs l'annoncent encore chinense." },
     "originPoint": { "lat": -3.75, "lon": -73.25 },
     "nameOrigin": { "fr": "« Charapita » : le surnom familier des habitants de Loreto" },
     "selectedAt": { "place": { "fr": "Amazonie péruvienne" }, "refCity": "Iquitos", "zone": 11, "environment": "field" }
@@ -72,7 +72,6 @@
 
   "market": {
     "stability": "landrace",
-    "proprietary": false,
     "suppliers": [
       { "id": "fatalii", "role": "producer", "url": "https://fataliiseeds.net/product/charapita/", "seen": "2026-09-22", "bestsellerRank": 1 },
       { "id": "tummelsta", "role": "producer", "url": "https://tummelstachili.com/capsicum-chinense/aji-charapita/", "seen": "2026-09-22" },

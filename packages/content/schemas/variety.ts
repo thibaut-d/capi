@@ -127,7 +127,8 @@ const marketSchema = z.object({
   stability,
   // La génération annoncée par le vendeur (« F4 ») quand stability = selection.
   generation: z.string().nullable().optional(),
-  proprietary: z.boolean().default(false),
+  // Trois états : true / false documenté / absent quand personne ne l'établit.
+  proprietary: z.boolean().optional(),
   breeder: z.object({ name: z.string(), supplierId: id.optional() }).optional(),
   suppliers: z.array(marketSupplier).default([]),
   // Calculé par le validateur (§ 0.2) : une valeur écrite à la main qui ne correspond pas échoue.
@@ -229,8 +230,8 @@ const base = z.object({
   highlights: z.array(z.object({ icon: z.string(), text: localizedText, value: z.string().optional() })).min(1).max(2),
   // Autres noms du commerce et orthographes, repris de variety-ids.json ; indexés, jamais un titre.
   aliases: z.array(z.string()).default([]),
-  // 2 à 4 fiches « à comparer avec », saisies.
-  related: z.array(id).max(4).default([]).refine((r) => r.length === 0 || r.length >= 2, 'related : 2 à 4 ids, ou aucun'),
+  // 1 à 4 fiches « à comparer avec », saisies.
+  related: z.array(id).max(4).default([]),
 
   // 3 · Notes — clés = axes de crops/<crop>.json ; une note absente vaut « non noté » (§ 4.1).
   scores: z.object({
@@ -242,24 +243,24 @@ const base = z.object({
   // 4 · La plante — `heightCm` est la hauteur naturelle ; la hauteur atteignable par la taille est
   // une dérivation du moteur, jamais un champ.
   plant: z.object({
-    heightCm: estimable({ range, note: localizedText.optional() }),
+    heightCm: estimable({ range, note: localizedText.optional() }).optional(),
     widthCm: estimable({ range }).optional(),
-    habit: z.object({ text: localizedText, tag: habitTag }),
+    habit: z.object({ text: localizedText, tag: habitTag }).optional(),
     decorative: z.object({ score, label: localizedText }).optional(),
   }).optional(),
 
   // 5 · Les fruits — `sequence` : couleurs dans l'ordre (« vert → orange → rouge »).
   fruit: z.object({
-    color: textTags(colorTag).extend({ sequence: z.array(colorTag).default([]) }),
-    sizeCm: estimable({ text: localizedText, range }),
-    shape: textTags(shapeTag),
+    color: textTags(colorTag).extend({ sequence: z.array(colorTag).default([]) }).optional(),
+    sizeCm: estimable({ text: localizedText, range }).optional(),
+    shape: textTags(shapeTag).optional(),
   }).optional(),
 
   // 6 · Goût et arômes
   taste: z.object({
-    aromas: textTags(aromaTag),
-    sensation: z.object({ text: localizedText }),
-    uses: textTags(useTag),
+    aromas: textTags(aromaTag).optional(),
+    sensation: z.object({ text: localizedText }).optional(),
+    uses: textTags(useTag).optional(),
   }).optional(),
 
   // 7 · Culture
@@ -330,6 +331,10 @@ export const varietySchema = base.superRefine((v, ctx) => {
   }
   // `proprietary` dit qu'un semencier l'a sélectionnée et nommée : il faut pouvoir le nommer.
   if (v.market?.proprietary && !v.market.breeder) err('market.proprietary exige market.breeder', ['market', 'breeder']);
+  if (v.market?.proprietary === false && !v.sources.some((source) =>
+    source.supports.includes('market') || source.supports.includes('market.proprietary'))) {
+    err('market.proprietary = false exige une source qui documente ce statut', ['market', 'proprietary']);
+  }
   if (v.market?.stability === 'selection' && !v.market.generation) {
     err('stability = selection : dire la génération annoncée (« F4 »)', ['market', 'generation']);
   }

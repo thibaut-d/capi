@@ -53,16 +53,16 @@ listées dans REDACTION § 1. Le gabarit n'a **pas** de bloc `images` : une fich
 | `annotations` | non | `{ image, text }` ; `image` est un **nom d'emplacement** rempli (`"hero"`), pas un chemin |
 | `highlights` | oui | **1 ou 2** : `icon` + `text` + `value` optionnel. `highlights[0]` est le badge du héros |
 | `aliases` | non | les autres **noms du commerce** (lisibles, pas des slugs), relevés dans `docs/content/variety-ids.json` et `docs/content/seed-catalogues-lineages.json` |
-| `related` | non | **0, ou 2 à 4** ids de fiches à comparer ; jamais elle-même |
+| `related` | non | **0 à 4** ids de fiches à comparer ; jamais elle-même |
 | `scores.<axe>` | non | **recopié au caractère près** de `packages/content/refs/scores/<axe>.json` (voir REDACTION.md § 3). `scores.heat` est la seule note **écrite** : son `score` et son `label` viennent de la table `heatScale` de `crops/chili.json` |
-| `plant.heightCm.range` | oui sur `variety` | hauteur **naturelle** en cm, `[min, max]` |
-| `plant.habit` | oui sur `variety` | `upright`, `bushy`, `spreading`, `compact`, `trailing` |
+| `plant.heightCm.range` | non | hauteur **naturelle** en cm, `[min, max]` ; absent si inconnue |
+| `plant.habit` | non | `upright`, `bushy`, `spreading`, `compact`, `trailing` ; absent si inconnu |
 | `plant.widthCm`, `plant.decorative` | non | |
-| `fruit.color` | oui sur `variety` | `tags` ⊆ `red, orange, yellow, green, purple, chocolate, white, peach, black` ; `sequence` = les couleurs dans l'ordre (vert → rouge) |
-| `fruit.sizeCm` | oui sur `variety` | `text` affiché, `range` pour les filtres |
-| `fruit.shape` | oui sur `variety` | `tags` ⊆ `elongated, round, wrinkled, scorpionTail, lantern, cone, bell, cherry, pod` |
-| `taste.aromas` | oui sur `variety` | `tags` ⊆ la liste `aromaTag` de `crops/chili.json` |
-| `taste.sensation`, `taste.uses` | oui sur `variety` | `uses.tags` ⊆ `fresh, cooked, sauce, powder, flakes, oil, pickles, drying, ornamental` |
+| `fruit.color` | non | `tags` ⊆ `red, orange, yellow, green, purple, chocolate, white, peach, black` ; `sequence` = les couleurs dans l'ordre (vert → rouge) |
+| `fruit.sizeCm` | non | `text` affiché, `range` pour les filtres |
+| `fruit.shape` | non | `tags` ⊆ `elongated, round, wrinkled, scorpionTail, lantern, cone, bell, cherry, pod` |
+| `taste.aromas` | non | `tags` ⊆ la liste `aromaTag` de `crops/chili.json` |
+| `taste.sensation`, `taste.uses` | non | `uses.tags` ⊆ `fresh, cooked, sauce, powder, flakes, oil, pickles, drying, ornamental` |
 | `traits.maturationDays` | non | `range` en jours + `from` : `sowing` ou `transplant`. **Aucun trait n'est obligatoire** depuis le 2026-09-23 : une fiche peut se passer des jours à maturité |
 | `traits.lightNeed` | non | `low`, `medium`, `high`, `veryHigh` (`veryHigh` n'existe que pour la lumière) |
 | `traits.coldTolerance`, `heatTolerance`, `shortSeason`, `pruningTolerance` | non | `low`, `medium`, `high` |
@@ -80,7 +80,7 @@ listées dans REDACTION § 1. Le gabarit n'a **pas** de bloc `images` : une fich
 | `closing` | non | la phrase de fin |
 | `sources` | oui | **au moins une** `{ title, url, supports[] }` ; `supports` nomme les champs que la source soutient |
 | `market.stability` | oui sur `variety` | `stable`, `f1`, `selection` (alors `generation` obligatoire), `unstable`, `landrace`, `unknown` |
-| `market.proprietary` | non (`false`) | `true` exige `market.breeder` |
+| `market.proprietary` | non | `true` exige `market.breeder` ; `false` seulement si documenté ; absent = non documenté |
 | `market.suppliers` | **au moins un** sur `variety` | `id` ∈ `refs/suppliers.json` · `role` ∈ `breeder, producer, reseller` · `url` de la fiche produit · `seen` au format `AAAA-MM-JJ` |
 | `market.tier` | oui quand `market` existe | `common`, `specialty` ou `rare` — **calculé** par le validateur, qui te dit la bonne valeur si tu te trompes |
 | `forms` | non | formes mineures regroupées : `{ name, color, suppliers[], image? }` |

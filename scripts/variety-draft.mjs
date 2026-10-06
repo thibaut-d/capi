@@ -137,7 +137,7 @@ const draft = {
   aliases: [],
   related: [],
   scores,
-  market: { stability: 'unknown', proprietary: false, suppliers, tier: 'specialty' },
+  market: { stability: 'unknown', suppliers, tier: 'specialty' },
   chili: { species: Object.entries(species).sort((a, b) => b[1] - a[1])[0]?.[0] ?? '<espèce>', ...(chiliShu ? { scovilleShu: chiliShu } : {}), bellPepper: false },
 };
 const text = `${JSON.stringify(draft, null, 2)}\n`;

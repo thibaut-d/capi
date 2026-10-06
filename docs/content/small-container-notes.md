@@ -41,13 +41,13 @@ Le volume, rien d'autre : la hauteur est « taillé court », la lumière est «
 
 <!-- small-container-scores:start -->
 
-_Généré par `scripts/build-small-container-scores.mjs` le 2026-09-20 — ne pas éditer._
+_Généré par `scripts/build-small-container-scores.mjs` le 2026-10-06 — ne pas éditer._
 
 | Fiche | Grade | Score | Label | Plus petit pot (fruits mûrs) | Pourquoi | Réserve |
 | --- | --- | --- | --- | --- | --- | --- |
 | 7-pot-yellow | D | 3 ~ | Pot moyen ~ | — | 3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (chinense, fruits medium) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | aji-amarillo | D | 2 ~ | Gros pot ~ | — | 2~ — Gros pot · estimé d'après l'espèce et la taille du fruit (baccatum, fruits large) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
-| aji-charapita | D | 3 ~ | Pot moyen ~ | — | 3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (chinense, fruits small) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
+| aji-charapita | D | 4 ~ | Petit pot ~ | — | 4~ — Petit pot · estimé d'après l'espèce et la taille du fruit (frutescens, fruits small) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | aji-cristal | D | 2 ~ | Gros pot ~ | — | 2~ — Gros pot · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | aji-delight | D | 2 ~ | Gros pot ~ | — | 2~ — Gros pot · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | aji-dulce | D | 3 ~ | Pot moyen ~ | — | 3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (chinense, fruits small) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |

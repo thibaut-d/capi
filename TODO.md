@@ -122,7 +122,8 @@ et répétable, puis confier la série à un modèle moins cher.
       confirme, sinon renommée vers l'entrée existante ; plus aucun semencier écarté pour une clé.
    7. `related` : **un seul lien accepté** (0, 1 à 4).
    8. variety-data-design.md § 6.3 : obtenteur de Psychedelic Black Pearl corrigé en **Semi Strani**.
-5. [ ] **Appliquer ces huit décisions — pour un agent d'exécution**, avant ou pendant le premier lot de la série :
+5. [x] *(2026-10-06 : huit décisions appliquées, références et capture régénérées, gate complet à
+   0)* **Appliquer ces huit décisions — pour un agent d'exécution**, avant ou pendant le premier lot de la série :
    schéma `packages/content/schemas/variety.ts` + `variety-card-structure.md` dans le même commit
    (3, 4, 7), validateur et rendu de la fiche (4, 5), `suppliers.json` (6), scripts d'axes (1), fiches
    Bishop's Crown, Carolina Reaper, Rawit, Aji Charapita (1, 2, 3), variety-data-design § 6.3 (8) ;

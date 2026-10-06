@@ -9,8 +9,8 @@ import type { Crop, LocalizedText, Supplier, Traits, Variety } from '@capi/conte
 import type { UiKey } from '../i18n/ui';
 
 // Les unions d'énumérations sont dérivées des types du schéma plutôt que redéclarées.
-type ColorTag = NonNullable<Variety['fruit']>['color']['tags'][number];
-type AromaTag = NonNullable<Variety['taste']>['aromas']['tags'][number];
+type ColorTag = NonNullable<NonNullable<Variety['fruit']>['color']>['tags'][number];
+type AromaTag = NonNullable<NonNullable<Variety['taste']>['aromas']>['tags'][number];
 type AccentTag = 'red' | 'orange' | 'yellow' | 'green' | 'purple' | 'brown' | 'white';
 type LevelTag = NonNullable<Traits['heatTolerance']>['level'];
 type LightLevel = NonNullable<Traits['lightNeed']>['level'];
@@ -37,7 +37,7 @@ const ACCENT_BY_COLOR: Record<ColorTag, AccentTag> = {
   red: 'red', orange: 'orange', yellow: 'yellow', green: 'green', purple: 'purple',
   chocolate: 'brown', white: 'white', peach: 'orange', black: 'purple',
 };
-export const accentFrom = (tags: readonly ColorTag[]): AccentTag => ACCENT_BY_COLOR[tags[0] ?? 'red'];
+export const accentFrom = (tags: readonly ColorTag[]): AccentTag => ACCENT_BY_COLOR[tags[0] ?? 'red'] ?? 'red';
 
 /** Repère d'échelle (§ 9 du design) : le premier palier qui contient la valeur haute. */
 export const scaleReference = (steps: readonly ScaleReference[], cm: number): LocalizedText | undefined =>

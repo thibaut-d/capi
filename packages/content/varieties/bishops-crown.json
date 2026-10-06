@@ -52,13 +52,7 @@
 
   "traits": {
     "maturationDays": { "range": [90, 100], "from": "sowing" },
-    "lightNeed": { "level": "high", "estimated": true, "basis": "species", "why": { "fr": "estimé d'après l'espèce baccatum : plein soleil comme tous les piments ; aucune mesure sur cette variété" } },
-    "coldTolerance": { "level": "medium", "estimated": true, "basis": "species", "why": { "fr": "estimé d'après l'espèce baccatum : dégâts sous 10-12 °C, plus tolérante qu'un chinense (frost-tolerance-notes.md)" } },
-    "frostTolerance": { "level": "none", "estimated": true, "basis": "species", "why": { "fr": "estimé d'après l'espèce : tout baccatum meurt dès 0 °C (frost-tolerance-notes.md)" } },
-    "heatTolerance": { "level": "medium", "estimated": true, "basis": "species", "why": { "fr": "estimé d'après l'espèce baccatum ; aucune observation de canicule sur cette variété" } },
-    "shortSeason": { "level": "medium", "estimated": true, "basis": "derived", "why": { "fr": "estimé d'après les 90 à 100 jours après la levée : un cycle moyen, ni précoce ni tardif" } },
-    "pruningTolerance": { "level": "low", "estimated": true, "basis": "species", "why": { "fr": "estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium) : difficile à tenir bas, aucune observation de taille sur cette variété" } },
-    "perennial": { "value": true, "estimated": true, "basis": "species", "why": { "fr": "estimé d'après l'espèce : les Capsicum sont des vivaces gélives ; non observé sur cette variété" } }
+    "shortSeason": { "level": "medium", "estimated": true, "basis": "derived", "why": { "fr": "estimé d'après les 90 à 100 jours après la levée : un cycle moyen, ni précoce ni tardif" } }
   },
 
   "strengths": [
@@ -79,7 +73,6 @@
 
   "market": {
     "stability": "unknown",
-    "proprietary": false,
     "suppliers": [
       { "id": "fatalii", "role": "producer", "url": "https://fataliiseeds.net/product/bishops-hat/", "seen": "2026-09-22" },
       { "id": "tummelsta", "role": "producer", "url": "https://tummelstachili.com/capsicum-baccatum/bishops-crown/", "seen": "2026-09-22" },

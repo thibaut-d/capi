@@ -19,6 +19,13 @@ palier 5 de `heatScale` s'appelle **« Superhot »** (« Extrême » reste le pa
 cette version que le schéma Zod exécutera. Peut évoluer ; le schéma
 Zod est la version exécutable et les deux se mettent à jour dans le même commit.
 
+**v4.3 le 2026-10-06** : les champs descriptifs `plant.heightCm`, `plant.habit`,
+`fruit.color`, `fruit.sizeCm`, `fruit.shape`, `taste.aromas`, `taste.sensation` et `taste.uses`
+sont facultatifs ; une ligne absente ne se rend pas. `related` accepte une à quatre fiches.
+`market.proprietary` a trois états : `true` sourcé, `false` sourcé, ou champ absent quand le statut
+est inconnu. Les raisons d'une fiche courte sont calculées par l'interface à partir des sources et
+du marché, jamais rédigées dans `closing`.
+
 **Révision du 2026-09-23** — mise en accord avec le code après les décisions du 2026-09-22 et
 l'audit des mécanismes :
 
@@ -292,7 +299,7 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   "annotations": [{ "image": "hero", "text": { "fr": "Une forme unique !" } }],
   "highlights": [{ "icon": "trophy", "text": { "fr": "Ancien record du monde" }, "value": "1,6 M SHU" }],   // 1 à 2 particularités ; highlights[0] est aussi le badge du héros (value optionnel) ; à défaut, strengths[0]
   "aliases": ["HP22B", "Reaper"],               // autres noms du commerce et orthographes, indexés par la recherche, jamais affichés comme titre ; repris de variety-ids.json
-  "related": ["7-pot-primo", "trinidad-moruga-scorpion", "pepper-x"],   // 2 à 4 fiches « à comparer avec » (ids), saisies
+  "related": ["7-pot-primo", "trinidad-moruga-scorpion", "pepper-x"],   // 1 à 4 fiches « à comparer avec » (ids), saisies
 
   // 3 — Notes (axes de packages/content/crops/chili.json : sept pour le piment, affichées en deux écrans « Le piment » / « La culture »)
   // Chaque note est DÉRIVÉE d'un fichier de preuves (§ 3.1) : score, label fermé, why assemblé, grade, caveat, estimated — jamais saisie.
@@ -474,7 +481,7 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   jamais additionné comme un bonus ; il est la tranche de `chili.scovilleShu` par `heatScale`
   (borne basse de la fourchette), et son ancre de comparaison vient de `heatAnchors` (§ 4.3).
 - **`subtitle`**, **`tagline`** : une ligne chacune ; **`highlights`** : 1 à 2, `highlights[0]`
-  sert de badge au héros ; **`related`** : 2 à 4 ids existants.
+  sert de badge au héros ; **`related`** : 1 à 4 ids existants.
 - **`traits`** : chaque trait a un `level` (énumération) *et/ou* une valeur précise ; le niveau
   suffit au visuel, la valeur sert au moteur et au mode expert. `maturationDays.from` vaut
   `sowing` ou `transplant`. `potMinL` et `potRecommendedL` sont absents pour une culture qu'on ne
@@ -505,6 +512,8 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   ni citée par une source, et compte « N sourcées, M estimées, K sans provenance ».
 
   Conséquences dans le schéma : **tous les traits sont facultatifs**, `maturationDays` compris ;
+  `plant.heightCm`, `plant.habit`, `fruit.color`, `fruit.sizeCm`, `fruit.shape`, `taste.aromas`,
+  `taste.sensation` et `taste.uses` le sont aussi, et leur ligne disparaît quand ils manquent ;
   chaque valeur estimable (`plant.heightCm`, `plant.widthCm`, `fruit.sizeCm` et tous les traits)
   accepte l'enveloppe `estimated` / `basis` / `why`. Une **fourchette large** est une façon honnête
   de dire l'incertitude : elle s'affiche entière, on n'en fait jamais une moyenne. Le moteur, lui,
@@ -537,7 +546,9 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
 - **`market`** (§ 4.6) : `suppliers` non vide pour toute fiche `variety` publiée (au moins une
   source commerciale ouverte et datée) ; `stability` obligatoire, `unknown` autorisé et affiché tel
   quel ; `stability = f1` affiche « F1 » après le nom sur la carte et « ne se ressème pas conforme »
-  dans Culture ; `proprietary = true` exige `breeder`. **`tier` est calculé** par le validateur :
+  dans Culture ; `proprietary = true` exige `breeder`. `proprietary = false` n'est écrit que si
+  une source soutient explicitement ce statut ; si on ne sait pas, le champ est absent.
+  **`tier` est calculé** par le validateur :
   on compte les fournisseurs de type `producer` ou `reseller` du référentiel (jamais `marketplace`),
   dédoublonnés par `groupId`, `plantsOnly` compris ; ≥ 3, ou présence dans les meilleures ventes
   d'au moins deux producteurs → `common` ; 1-2 → `specialty` ; 1 seul avec `availability =
@@ -559,8 +570,9 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   déclarée sans entrée, sans fichier ou sans auteur, l'écran affiche la pastille CC cliquable.
 - **`accent`** n'est plus saisi : dérivé de `fruit.color.tags[0]` par le design system.
 - **Fiche courte** : rien n'est exigé au-delà des obligatoires ci-dessus ; une section sans donnée
-  ne s'affiche pas, et la section Sources dit pourquoi la fiche est courte (`market.tier`,
-  nombre de sources) avec le mail de contact.
+  ne s'affiche pas. La section Sources calcule ses raisons depuis les données (un seul semencier
+  compté, aucune source indépendante, sélection récente) et affiche l'invitation à contribuer ;
+  `closing` ne les répète pas.
 - **`access`** : `free` ou `premium` ; le validateur vérifie qu'au moins N fiches sont `free`
   (N fixé par la feature « accès »). **`level`** : 1, 2 ou 3.
 - **Bloc de culture** : obligatoire, sa clé est la valeur de `crop` ; son schéma vient de la
@@ -721,9 +733,11 @@ communes, puis propres à chaque scénario :
   génération annoncée (`generation`, ex. « F4 ») ; `unstable` : variabilité reconnue par les vendeurs
   eux-mêmes (Big Black Mama) ; `landrace` : population locale variable par nature (Rawit, Kashmiri,
   gochu coréen) ; `unknown` : rien de fiable — affiché « stabilité inconnue », jamais deviné.
-- **`proprietary`** et **`breeder`** — vrai pour une sélection maison nommée par un semencier
-  (Sugar Rush Peach → Welsh Dragon Chilli ; Psychedelic Black Pearl → Tummelsta ; CC Piri Piri →
-  ChilliChump). N'implique **pas** l'exclusivité : la liste `suppliers` fait foi.
+- **`proprietary`** et **`breeder`** — trois états : `true` pour une sélection maison nommée par
+  un semencier (Sugar Rush Peach → Welsh Dragon Chilli ; Psychedelic Black Pearl → Semi Strani ;
+  CC Piri Piri → ChilliChump), `false` seulement si une source documente que la variété n'est pas
+  propriétaire, champ absent si on ne sait pas. `true` n'implique **pas** l'exclusivité : la liste
+  `suppliers` fait foi.
 - **`suppliers[]`** — chaque entrée est une URL ouverte et datée (`seen`), avec le rôle
   (`breeder`, `producer` = cultive ses graines, `reseller`) et, si connu, le rang dans le tri
   « meilleures ventes » du vendeur. C'est la matière du niveau « courant / spécialité / rare » et de
@@ -763,8 +777,8 @@ communes, puis propres à chaque scénario :
   par `pnpm build:refs` ; c'est **cette dernière copie** que le validateur compare à la fiche.
 - **[seed-catalogues-lineages.json](seed-catalogues-lineages.json)** — la liste pratique des
   semenciers par lignée, d'où se recopie `market.suppliers`. Attention : ses clés de semencier ne
-  sont pas toutes celles de `refs/suppliers.json` (au 2026-09-23 : `diavolo` y est
-  `diavolopiccante`).
+  utilisent les mêmes identifiants que `refs/suppliers.json` ; le nom brut `diavolo` est normalisé
+  en `diavolopiccante` à la génération.
 - **Données utilisateur, jamais dans le contenu** : `profile.location` (position, altitude,
   confiance, zone corrigée, pays — [design § 4.2](variety-data-design.md)), setups, Mes graines.
   La fiche ne les connaît pas ; le moteur les croise à l'affichage (« Dehors chez toi », « Chez

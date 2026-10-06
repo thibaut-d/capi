@@ -161,6 +161,8 @@ export const ui = {
     tierRuleText: 'Courante = au moins {n} semenciers comptés (producteurs et revendeurs à catalogue propre) ; les places de marché ne comptent jamais.',
 
     // — Clôture —
+    shortCardWhy: 'Pourquoi cette fiche est courte :', shortCardOneSupplier: 'un seul semencier trouvé',
+    shortCardNoIndependentSource: 'aucune source indépendante trouvée', shortCardRecentSelection: 'sélection récente',
     brandLine: 'CULTIVER · GOÛTER · EXPLORER', contactInvite: 'Tu la cultives ? Dis-nous ce que tu as vu',
     contactInviteInfoOnly: 'Tu as une information ?', contactEmail: 'bonjour@brindilo.com',
 
@@ -305,6 +307,8 @@ export const ui = {
     moreSuppliers: 'and {n} more ›', allSuppliers: 'All seed sellers', seenOn: 'read on',
     tierRuleText: 'Common = at least {n} counted seed sellers (growers and resellers with their own catalogue); marketplaces never count.',
 
+    shortCardWhy: 'Why this record is short:', shortCardOneSupplier: 'only one seed seller found',
+    shortCardNoIndependentSource: 'no independent source found', shortCardRecentSelection: 'recent selection',
     brandLine: 'GROW · TASTE · EXPLORE', contactInvite: 'Growing it? Tell us what you saw',
     contactInviteInfoOnly: 'Do you know something we don’t?', contactEmail: 'bonjour@brindilo.com',
 

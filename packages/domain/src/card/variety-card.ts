@@ -34,11 +34,14 @@ export type VarietyCardInput = {
   images?: { hero?: string | null | undefined } | undefined;
   highlights: readonly { icon: string; text: CardText; value?: string | undefined }[];
   scores?: { taste?: CardScoreInput | undefined; heat?: CardScoreInput | undefined } | undefined;
-  taste?: { aromas: { tags: readonly string[] } } | undefined;
+  taste?: { aromas?: { tags: readonly string[] } | undefined } | undefined;
   // `estimated` : la valeur est un raisonnement, pas une mesure (décision du propriétaire,
   // 2026-09-23). La carte n'a pas la place d'en dire la raison — elle porte donc le « ~ », qui
   // tient en un caractère. Sans marqueur possible, on n'afficherait pas la valeur du tout.
-  plant?: { heightCm: { range: readonly [number, number]; estimated?: boolean | undefined }; habit: { text: CardText } } | undefined;
+  plant?: {
+    heightCm?: { range: readonly [number, number]; estimated?: boolean | undefined } | undefined;
+    habit?: { text: CardText } | undefined;
+  } | undefined;
   traits?: { maturationDays?: { range: readonly [number, number]; from: string; estimated?: boolean | undefined } | undefined } | undefined;
   market?: { tier: string; stability: string; breeder?: { name: string } | undefined } | undefined;
   unavailable?: { reason: string } | undefined;
@@ -112,7 +115,7 @@ export function toVarietyCard<V extends VarietyCardInput>(v: V, opts: VarietyCar
     id: v.id,
     kind: v.kind as V['kind'],
     name: pickText(v.name, lang),
-    aromaTags: (v.taste?.aromas.tags ?? []).slice(0, MAX_AROMAS),
+    aromaTags: (v.taste?.aromas?.tags ?? []).slice(0, MAX_AROMAS),
     highlights: v.highlights.map((h) => ({
       icon: h.icon, text: pickText(h.text, lang), ...(h.value === undefined ? {} : { value: h.value }),
     })),
@@ -124,11 +127,11 @@ export function toVarietyCard<V extends VarietyCardInput>(v: V, opts: VarietyCar
   if (taste) card.taste = taste;
   const heatScore = toScore(heat, lang, heat ? heatAnchors?.[String(heat.score)] : undefined);
   if (heatScore) card.heat = heatScore;
-  if (v.plant) {
+  if (v.plant?.heightCm) {
     card.heightCm = v.plant.heightCm.range;
     if (v.plant.heightCm.estimated === true) card.heightEstimated = true;
-    card.habit = pickText(v.plant.habit.text, lang);
   }
+  if (v.plant?.habit) card.habit = pickText(v.plant.habit.text, lang);
   // Les jours à maturité sont facultatifs (décision du propriétaire, 2026-09-23) : une fiche peut
   // s'en passer, la carte n'en invente pas.
   const maturation = v.traits?.maturationDays;
