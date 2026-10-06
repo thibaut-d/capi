@@ -1,0 +1,289 @@
+{
+  "id": "buena-mulata",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Buena Mulata"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "20 000 – 50 000 SHU annoncés"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "earliness": {
+      "score": 4,
+      "label": {
+        "fr": "Précoce (annoncé)"
+      },
+      "why": {
+        "fr": "4 — Précoce · ≈ 78 j plantation → mûr (médiane de 1 chiffre, vendeurs)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeur seulement (Fatalii Seeds), souvent optimiste ; base non dite"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "20 000 – 50 000 SHU annoncés (Tummelsta Chili, ChilliChump Seeds, ChiliLovers.nu (Heat & Smoke AB), Gorol Chilli)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "États-Unis ; lignée conservée en Pennsylvanie par Horace Pippin."
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/buena_mulata/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 6
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/buena-mulata/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chillichump",
+        "role": "producer",
+        "url": "https://chillichumpseeds.com/s/buena-mulata/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/buena-mulata/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 69
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/buena-mulata-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/buena-mulata/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/buena-mulata/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/buena-mulata-chilli-seeds/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 19
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/buena-mulata-c-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "kweek",
+        "role": "producer",
+        "url": "https://kwekerijkweek.be/products/peper-buena-mulata-zaden",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/buena-mulata",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/buena-mulata",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "forms": [],
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "chillichump",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            20000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Fatalii Seeds — fiche semence",
+      "url": "https://fataliiseeds.net/product/buena_mulata/",
+      "supports": [
+        "market.suppliers",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Tummelsta Chili — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-annuum/buena-mulata/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "highlights"
+      ]
+    },
+    {
+      "title": "ChilliChump Seeds — fiche semence",
+      "url": "https://chillichumpseeds.com/s/buena-mulata/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "highlights"
+      ]
+    },
+    {
+      "title": "CoqHot — fiche semence",
+      "url": "https://www.coqhot.com/shop/buena-mulata/",
+      "supports": [
+        "market.suppliers",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Chilibaron — fiche semence",
+      "url": "https://chilibaron.ch/produkt/buena-mulata-chilisamen-2/",
+      "supports": [
+        "market.suppliers",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "ChiliLovers.nu (Heat & Smoke AB) — fiche semence",
+      "url": "https://chililovers.nu/produkt/buena-mulata/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "highlights"
+      ]
+    },
+    {
+      "title": "Svenskafrön.se — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/buena-mulata/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Red Dragon Seeds — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/buena-mulata-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Bjarne's frø og planter — fiche semence",
+      "url": "https://www.barney.dk/products/buena-mulata-c-annuum",
+      "supports": [
+        "market.suppliers",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Kwekerij KWEEK — fiche semence",
+      "url": "https://kwekerijkweek.be/products/peper-buena-mulata-zaden",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Passion Piment — La Maison du Piment — fiche semence",
+      "url": "https://www.passionpiment.com/product-page/buena-mulata",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Gorol Chilli — fiche semence",
+      "url": "https://www.gorolchilli.cz/eshop/buena-mulata",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "highlights"
+      ]
+    }
+  ]
+}

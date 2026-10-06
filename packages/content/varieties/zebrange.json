@@ -1,0 +1,314 @@
+{
+  "id": "zebrange",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Zebrange"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "5 000 – 10 000 SHU annoncés"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 10 000 SHU annoncés (Tummelsta Chili, CoqHot, ChiliLovers.nu (Heat & Smoke AB), Graines Baumaux)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Belgique, sélection de Laurent Minet."
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/zebrange/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/zebrange/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chillichump",
+        "role": "producer",
+        "url": "https://chillichumpseeds.com/s/zebrange/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/zebrange/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 41
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/zebrange-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-zebrange/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/zebrange/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/zebrange/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/zebrange-chilli-seeds/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 11
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/zebrange-c-baccatum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/zebrange",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainesdefolie",
+        "role": "reseller",
+        "url": "https://grainesdefolie.com/piments/4105-5627-piment-zebrange.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/16497211/piment-zebrange-graines",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/306979-piment-zebrange-c-baccatum.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "sowdiverse",
+        "role": "producer",
+        "url": "https://sowdiverse.ie/products/zebrange-chilli-pepper",
+        "seen": "2026-09-22",
+        "bestsellerRank": 28
+      }
+    ],
+    "tier": "common"
+  },
+  "forms": [],
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            5000,
+            10000
+          ]
+        },
+        {
+          "supplierId": "coqhot",
+          "range": [
+            5000,
+            10000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            5000,
+            10000
+          ]
+        },
+        {
+          "supplierId": "baumaux",
+          "range": [
+            5000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Fatalii Seeds — fiche semence",
+      "url": "https://fataliiseeds.net/product/zebrange/",
+      "supports": [
+        "market.suppliers",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Tummelsta Chili — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-baccatum/zebrange/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "highlights"
+      ]
+    },
+    {
+      "title": "ChilliChump Seeds — fiche semence",
+      "url": "https://chillichumpseeds.com/s/zebrange/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "CoqHot — fiche semence",
+      "url": "https://www.coqhot.com/shop/zebrange/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "highlights"
+      ]
+    },
+    {
+      "title": "Chilibaron — fiche semence",
+      "url": "https://chilibaron.ch/produkt/zebrange-chilisamen-2/",
+      "supports": [
+        "market.suppliers",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Peperhof — fiche semence",
+      "url": "https://peperhof.be/product/zaden-zebrange/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "ChiliLovers.nu (Heat & Smoke AB) — fiche semence",
+      "url": "https://chililovers.nu/produkt/zebrange/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "highlights"
+      ]
+    },
+    {
+      "title": "Svenskafrön.se — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/zebrange/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Red Dragon Seeds — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/zebrange-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Bjarne's frø og planter — fiche semence",
+      "url": "https://www.barney.dk/products/zebrange-c-baccatum",
+      "supports": [
+        "market.suppliers",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Gorol Chilli — fiche semence",
+      "url": "https://www.gorolchilli.cz/eshop/zebrange",
+      "supports": [
+        "market.suppliers",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Graines de Folie — fiche semence",
+      "url": "https://grainesdefolie.com/piments/4105-5627-piment-zebrange.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Ferme du Bois Taillis — fiche semence",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/16497211/piment-zebrange-graines",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Graines Baumaux — fiche semence",
+      "url": "https://www.graines-baumaux.fr/306979-piment-zebrange-c-baccatum.html",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat",
+        "highlights"
+      ]
+    },
+    {
+      "title": "Sow Diverse — fiche semence",
+      "url": "https://sowdiverse.ie/products/zebrange-chilli-pepper",
+      "supports": [
+        "market.suppliers",
+        "chili.species"
+      ]
+    }
+  ]
+}

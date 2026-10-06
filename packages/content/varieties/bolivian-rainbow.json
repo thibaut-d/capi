@@ -1,0 +1,312 @@
+{
+  "id": "bolivian-rainbow",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bolivian Rainbow"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "10 000 – 62 000 SHU annoncés"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 62 000 SHU annoncés (Tummelsta Chili, Sea Spring Seeds, ChiliLovers.nu (Heat & Smoke AB), Victoriana Nursery Gardens, Gorol Chilli, Ferme du Bois Taillis)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Bolivie."
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/bolivian-rainbow/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/bolivian-rainbow/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/bolivian-rainbow-chilli-seed/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 16
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/bolivian-rainbow/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 96
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/bolivian-rainbow-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/bolivian-rainbow/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 6
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/bolivian-rainbow/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/bolivian-rainbow",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Bolivian-Rainbow/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/bolivian-rainbow",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boutiquevegetale",
+        "role": "reseller",
+        "url": "https://www.boutique-vegetale.com/p/capsicum-annuum-piment-arc-en-ciel",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/16497183/piment-bolivian-rainbow-graines",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "alsagarden",
+        "role": "reseller",
+        "url": "https://www.alsagarden.com/boutique/piment-arc-en-ciel-bolivian-rainbow-capsicum-annuum-graines/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "forms": [],
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        62000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            10000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "seaspring",
+          "range": [
+            62000,
+            62000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            20000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "victoriana",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "boistaillis",
+          "range": [
+            30000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Fatalii Seeds — fiche semence",
+      "url": "https://fataliiseeds.net/product/bolivian-rainbow/",
+      "supports": [
+        "market.suppliers",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Tummelsta Chili — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-annuum/bolivian-rainbow/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "highlights"
+      ]
+    },
+    {
+      "title": "Sea Spring Seeds — fiche semence",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/bolivian-rainbow-chilli-seed/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "highlights"
+      ]
+    },
+    {
+      "title": "CoqHot — fiche semence",
+      "url": "https://www.coqhot.com/shop/bolivian-rainbow/",
+      "supports": [
+        "market.suppliers",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Chilibaron — fiche semence",
+      "url": "https://chilibaron.ch/produkt/bolivian-rainbow-chilisamen-2/",
+      "supports": [
+        "market.suppliers",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "ChiliLovers.nu (Heat & Smoke AB) — fiche semence",
+      "url": "https://chililovers.nu/produkt/bolivian-rainbow/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "highlights"
+      ]
+    },
+    {
+      "title": "Svenskafrön.se — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/bolivian-rainbow/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Bjarne's frø og planter — fiche semence",
+      "url": "https://www.barney.dk/products/bolivian-rainbow",
+      "supports": [
+        "market.suppliers",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Victoriana Nursery Gardens — fiche semence",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Bolivian-Rainbow/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "highlights"
+      ]
+    },
+    {
+      "title": "Gorol Chilli — fiche semence",
+      "url": "https://www.gorolchilli.cz/eshop/bolivian-rainbow",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "highlights"
+      ]
+    },
+    {
+      "title": "Boutique Végétale — fiche semence",
+      "url": "https://www.boutique-vegetale.com/p/capsicum-annuum-piment-arc-en-ciel",
+      "supports": [
+        "market.suppliers",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Ferme du Bois Taillis — fiche semence",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/16497183/piment-bolivian-rainbow-graines",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "highlights"
+      ]
+    },
+    {
+      "title": "Alsagarden — fiche semence",
+      "url": "https://www.alsagarden.com/boutique/piment-arc-en-ciel-bolivian-rainbow-capsicum-annuum-graines/",
+      "supports": [
+        "market.suppliers",
+        "chili.species"
+      ]
+    }
+  ]
+}
