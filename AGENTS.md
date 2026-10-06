@@ -71,10 +71,11 @@ prise en conversation est reportée dans le document concerné le jour même, da
 
 ## 5. Travail et dépôt
 
-- **Capi est un projet à côté, fait par les agents.** Règle du 2026-09-19, posée par le
-  propriétaire : il ne passe pas de temps à relire des sources, à chercher des URL, à copier-coller,
-  à visionner des vidéos, à tenir un journal de culture ni à mesurer quoi que ce soit pour
-  alimenter le guide. **On fait avec ce qu'on a et ce qu'on peut atteindre**, on le dit
+- **Capi est un projet à côté, entièrement réalisé et administré par les agents.** Règle du
+  2026-09-19, élargie par le propriétaire le 2026-10-06 : il ne code pas, n'administre pas le
+  serveur et ne réalise aucune étape opérationnelle ou collecte manuelle pour ce projet. Cela couvre
+  notamment les sources, URL, copier-coller, vidéos, journaux de culture, mesures, comptes techniques,
+  CI/CD, DNS, VPS, Caddy, Docker, secrets et déploiements. **On fait avec ce qu'on a et ce qu'on peut atteindre**, on le dit
   honnêtement (grade, statut « non relue », « à confirmer »), et on avance. On ne propose jamais
   une étape qui dépend du temps du propriétaire (« à visionner à la main », « à lire à la main »,
   « journal à tenir », « mesure à produire », « attendre une saison ») ; on ne conçoit pas non plus
@@ -84,8 +85,9 @@ prise en conversation est reportée dans le document concerné le jour même, da
   d'action pour un humain.
 
 - Après validation d'une décision par le propriétaire : plan → réalisation → commit → push sans
-  redemander à chaque étape ; on rend compte à la fin. On ne demande que ce qui exige son téléphone
-  ou une vraie décision produit.
+  redemander à chaque étape ; on rend compte à la fin. On ne lui délègue aucune manipulation. On ne
+  demande que les vraies décisions produit ou l'autorisation indispensable d'un service externe ;
+  l'agent effectue ensuite lui-même l'opération avec les outils disponibles.
 - **Plusieurs sessions travaillent souvent en parallèle sur `main`** : on ne commite que ses
   propres fichiers (`git add` explicite), on ne touche pas aux fichiers modifiés par une autre
   session, on ne regénère pas un index (`build-guide-tree.mjs`) pendant qu'une autre session y
@@ -176,20 +178,23 @@ nouveau qui le remplace et on le dit dans les deux. Les six premiers couvrent la
 
 ## 12. Agents et répartition
 
-**Décision du propriétaire du 2026-10-02, reportée le 2026-10-03.** Les crédits Codex ne sont plus
-rares : Codex peut désormais exécuter les chantiers de **développement logiciel** décrits dans
-`TODO.md`, les specs et les plans, avec les mêmes règles de conception, de tests, de commit et de
-push que tout autre agent. La répartition se fait selon la tâche et le risque, pas selon une
-exclusivité générale d'outil.
+**Décision du propriétaire du 2026-10-06, qui remplace la répartition restrictive du 2026-10-02.**
+Tout le travail de Capi est du ressort des agents : conception, développement, contenu, données,
+images, recherche, contrôle visuel, comptes techniques et DevOps. Le propriétaire prend les
+décisions produit et donne, si nécessaire, une autorisation ou une authentification ; il n'exécute
+aucune procédure manuelle pour le projet.
 
-- **Claude Code et Codex** : code applicatif, logique de domaine, outils, tests et documentation
-  d'implémentation. Les mentions historiques « pour Sonnet » ou « pour un modèle moins cher » dans
-  les plans signifient désormais « pour un agent d'exécution ».
-- **Contenu éditorial, données validées et schémas de contenu** : restent confiés à Claude Code
-  tant qu'une décision explicite n'élargit pas ce périmètre. Un schéma interne au domaine ou à
-  l'application fait partie du développement logiciel.
-- **Codex en particulier** : génération des images listées dans [TODO-IMAGES.md](TODO-IMAGES.md) et
-  lecture de Reddit pour l'axe goût ([TODO-CODEX.md](TODO-CODEX.md)). Chaque image livrée reçoit son
-  entrée dans `packages/content/images.json`, validée en CI.
-- **DevOps sensible** : la restriction de `TODO.md` reste en vigueur pour le VPS, Caddy, Docker,
-  les DNS, secrets, clés SSH et déploiements ; l'ouverture du développement à Codex ne l'annule pas.
+- **Claude Code, Codex et les autres agents** peuvent exécuter tout chantier décrit dans `TODO.md`,
+  les specs et les plans. La répartition se fait selon les capacités disponibles, le contexte et le
+  risque, jamais selon une exclusivité générale d'outil. Les mentions historiques « pour Opus »,
+  « pour Sonnet », « pour Codex » ou « pour un modèle moins cher » décrivent l'origine du travail,
+  pas une restriction actuelle.
+- **Contenu éditorial, données validées et schémas de contenu** : l'agent qui les modifie suit
+  `docs/content/REDACTION.md`, les documents d'autorité, les règles de provenance et le gate complet.
+- **Images et Reddit** : [TODO-IMAGES.md](TODO-IMAGES.md) et [TODO-CODEX.md](TODO-CODEX.md) restent
+  les listes spécialisées, sans réserver ces tâches à un outil particulier. Chaque image livrée
+  reçoit son entrée dans `packages/content/images.json`, validée en CI.
+- **DevOps sensible** : les agents prennent aussi en charge le VPS, Caddy, Docker, DNS, secrets,
+  clés SSH, comptes techniques et déploiements. Avant toute action destructive ou susceptible
+  d'affecter un autre service du VPS, l'agent inspecte l'état, borne exactement la cible, prévoit le
+  retour arrière, applique le changement minimal et vérifie Brindilo ainsi que les services partagés.

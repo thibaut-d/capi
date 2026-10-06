@@ -6,21 +6,22 @@ et les questions encore ouvertes. Décisions du propriétaire du 2026-09-19, rep
 [variety-card-structure.md](docs/content/variety-card-structure.md) v3 et dans la
 [spec socle](docs/superpowers/specs/2026-09-16-capi-foundation-design.md) § 4.2 (révision 3).
 
+> Décision du 2026-10-06 : toute mention historique d'une « action propriétaire » dans ce chantier, notamment la création ou l'usage d'un compte CDS, est remplacée par une action d'agent. Le propriétaire n'a aucune manipulation à effectuer.
+
 ---
 
 ## Priorités d'exécution
 
-**Décision du propriétaire du 2026-09-27.** Le temps de modèle avancé (Opus) est limité. Il sert
-d'abord aux **décisions de conception** qui mettent en cohérence plusieurs documents. Chaque
+**Décision historique du propriétaire du 2026-09-27.** Le temps de modèle avancé était limité et
+servait d'abord aux **décisions de conception** qui mettent en cohérence plusieurs documents. Chaque
 priorité se termine par **une spec validée et un plan découpé en petites tâches**, chacune avec son
 gate et ses fichiers nommés, pour qu'un modèle moins cher l'exécute sans rouvrir les décisions. La
 collecte, les relevés et la rédaction en série ne passent pas par Opus.
 
-**Décision du propriétaire du 2026-10-02, reportée le 2026-10-03.** Les crédits Codex ne sont plus
-rares : Codex peut exécuter les chantiers de développement logiciel ci-dessous. Les mentions
-historiques « pour Sonnet » et « pour un modèle moins cher » signifient désormais « pour un agent
-d'exécution ». Les restrictions sur le contenu validé et le DevOps sensible restent celles
-d'[AGENTS.md](AGENTS.md) § 12 et de la section DevOps ci-dessous.
+**Décision du propriétaire du 2026-10-06.** Tout le travail, y compris contenu, comptes techniques
+et DevOps sensible, est exécuté par les agents. Le propriétaire ne code, n'administre et ne réalise
+aucune procédure manuelle sur ce projet ; il prend seulement les décisions produit et autorise les
+accès externes indispensables. Les mentions historiques de modèles ne sont plus des restrictions.
 
 **État au 2026-10-06.** Le site est **en ligne en préversion** sur https://brindilo.com (noindex),
 déployé automatiquement à chaque push vert sur `main` (ADR 0008). **Toutes les décisions de
@@ -33,8 +34,7 @@ est livré. Le catalogue avancé (filtres, classements, comparaison) et le parco
 l'**exécution** : la série de fiches et les collectes de preuves, dont Reddit pour le
 goût. Les 62 entrées de [TODO-IMAGES.md](TODO-IMAGES.md) sont terminées ; de nouvelles images seront
 ajoutées à la liste au fil des prochaines fiches.
-**Opus ne sert plus qu'à** : la revue finale de chaque plan exécuté, le DevOps (section dédiée), et
-la conception d'une nouvelle feature.
+Le modèle d'exécution est choisi selon la tâche et le risque, sans périmètre réservé à un outil.
 
 ### File active — source de vérité au 2026-10-06
 
@@ -71,7 +71,7 @@ et les setups.
    [2026-09-27-recommendation-engine.md](docs/superpowers/plans/2026-09-27-recommendation-engine.md).
 5. [x] *(2026-09-28 : quinze tâches, gate vert à chaque commit ; calage sur les villes passé sans
    retouche ; seuil de gel estimé calé à 5 °C sur 438 villes)* Exécution du plan.
-6. [ ] **Relecture des captures par le propriétaire** : `apps/web/e2e/chez-moi.spec.ts-snapshots/`
+6. [ ] **Relecture des captures par un agent** : `apps/web/e2e/chez-moi.spec.ts-snapshots/`
    (écran ville, Lyon réglé) et `apps/web/e2e/variety.spec.ts-snapshots/variety-chez-toi-lyon-*.png`.
    Écrans « écrits, non vérifiés » jusque-là. Point à trancher sur capture : à effort égal, le goût
    passe avant le verdict (spec § 6.3) — un ⚠️ très bon est classé devant un ✅ moyen. Second point
@@ -192,7 +192,7 @@ lecture et d'ergonomie ; faisons-le correctement avec Opus ».
 - [x] Nom public : **Brindilo, retenu le 2026-09-27** ([ADR 0007](docs/decisions/0007-nom-public-brindilo.md) :
   domaines .com .fr .app .garden libres ce jour-là, aucune marque « Brindilo » dans TMview).
   **Seul brindilo.com est réservé** (OVH, 2026-09-27) ; .fr, .app et .garden restent libres.
-  **Action du propriétaire, facultative** : réserver brindilo.fr ; conseil en propriété industrielle
+  **Action facultative d'un agent après décision d'achat** : réserver brindilo.fr ; conseil en propriété industrielle
   avant tout dépôt de marque (marques voisines « Brindille »).
 - [x] **Brindilo affiché le 2026-10-03** dans l'interface française et anglaise, les titres HTML,
   les métadonnées Open Graph et le manifeste PWA ; les identifiants techniques gardent « capi »
@@ -202,12 +202,12 @@ lecture et d'ergonomie ; faisons-le correctement avec Opus ».
   sites (fusionné dans `main` de hyphagraph), `deploy/brindilo.caddy`, utilisateur `brindilo-deploy`
   bridé par rrsync, déploiement rsync par la CI. Suite : section « DevOps et serveurs ».
 
-### DevOps et serveurs — Opus seulement
+### DevOps et serveurs — agents
 
-**Décision du propriétaire du 2026-09-27.** Tout ce qui touche au VPS OVH, à Caddy, à Docker, aux
-DNS, aux secrets, aux clés SSH et aux jobs de déploiement de la CI est fait par une session Opus,
-jamais par Sonnet — une erreur y coupe aussi le site hyphagraph qui partage le serveur. Sonnet
-peut préparer du code applicatif qui en dépend, jamais le pousser sur le serveur.
+**Décision du propriétaire du 2026-10-06, qui remplace la restriction du 2026-09-27.** Le VPS OVH,
+Caddy, Docker, les DNS, secrets, clés SSH, comptes techniques et jobs de déploiement sont pris en
+charge par les agents. Le VPS héberge aussi hyphagraph : avant une opération destructive, l'agent
+mesure l'état, borne la cible, prévoit le retour arrière et vérifie les deux services.
 - [x] Déploiement de Brindilo sur le VPS (ADR 0008, étapes 2 et 3) — **fait le 2026-09-27** :
   https://brindilo.com en ligne en préversion (noindex) ; secrets GitHub posés par `gh secret set` ;
   **déploiement automatique vérifié de bout en bout** (run 36340151195 : gate puis deploy verts,
@@ -220,7 +220,9 @@ peut préparer du code applicatif qui en dépend, jamais le pousser sur le serve
   `/srv/hyphagraph` (fichiers identiques depuis la fusion du 2026-09-27).
 - [ ] Compte Copernicus CDS (ERA5 pour les 441 villes sans station) — **reporté par le propriétaire le
   2026-09-27** : ne bloque rien ; en attendant, le moteur rattache un lecteur de ces régions à la
-  ville à normales la plus proche, parfois lointaine (à signaler dans l'écran par la distance). À reproposer quand la couverture hors Europe deviendra une priorité.
+  ville à normales la plus proche, parfois lointaine (à signaler dans l'écran par la distance).
+  Lorsqu'il devient prioritaire, un agent crée et configure le compte avec l'autorisation externe
+  nécessaire, sans déléguer la procédure au propriétaire.
 
 ### Exécution courante
 
@@ -234,8 +236,8 @@ cette exécution :
 - une tâche à la fois, gate vert avant chaque commit, push après chaque tâche ;
 - la tâche 11 (calage sur les villes) échoue ⇒ on revoit **un** seuil estimé de `crops/chili.json`
   en réécrivant sa raison, jamais le test, jamais un seuil sourcé ;
-- les tâches 13 et 14 (écrans) restent « écrites, non vérifiées » jusqu'à ce que le propriétaire ait
-  vu les captures ;
+- les tâches 13 et 14 (écrans) restent « écrites, non vérifiées » jusqu'à la relecture des captures
+  par un agent ;
 - à la fin, une revue de l'ensemble par un modèle avancé (`superpowers:requesting-code-review`).
 
 Puis, **dans cet ordre** (chaque plan suppose le précédent exécuté), mêmes règles, même consigne :
@@ -837,10 +839,10 @@ statiques) + R2 ; `de` avant `es`. Plan d'implémentation :
 **Questions ouvertes.** ~~Nom public et domaine~~ Brindilo (ADR 0007, 2026-09-27) ; police de lecture : Luciole (2026-09-27) ;
 position → zone hors ligne (feature 6).
 
-**Livré le 2026-09-21** (commits 8350e29..052c3a5, revue finale propre). Actions du propriétaire :
-compte Cloudflare, `wrangler login`, `pnpm run deploy`, secret `CLOUDFLARE_API_TOKEN` et variable
-`SITE` dans GitHub ; choisir la police de lecture sur
-`apps/web/e2e/variety.spec.ts-snapshots/variety-fr-chromium-win32.png`.
+**Livré le 2026-09-21** (commits 8350e29..052c3a5, revue finale propre). Les anciennes actions
+Cloudflare listées ici ont été remplacées par l'hébergement VPS (ADR 0008). Toute opération de
+compte, secret ou déploiement restante est exécutée par un agent ; la police de lecture est déjà
+tranchée (Luciole).
 
 **Reliquats du socle** (relevés en revue, reportés — à prendre dans le chantier concerné) :
 - [ ] Schéma des pages : `doDont` sans polarité (une seule liste verte) — scinder `do`/`dont` avant la première page publiée ; résumés des pages planifiées = notes de planification affichées telles quelles (rendu une seule fois depuis le 2026-09-22).
