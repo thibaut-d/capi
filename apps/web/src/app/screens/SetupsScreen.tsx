@@ -17,7 +17,7 @@ export function SetupsScreen() {
       {setups && setups.length > 0 ? (
         <ul className="card link-list">
           {setups.map((s) => (
-            <li key={s.id}>{s.name}</li>
+            <li key={s.id}><Link to="/app/lieux/$setupId" params={{ setupId: s.id }}>{s.name}</Link></li>
           ))}
         </ul>
       ) : null}

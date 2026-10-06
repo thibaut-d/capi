@@ -118,3 +118,40 @@ test('application : liste vide, formulaire, erreurs, modèle, enregistrement, r�
   await expect(page.getByRole('heading', { name: 'Piment du balcon' })).toBeVisible();
   await shot(page, '19-app-page-plant');
 });
+
+test('application : lieu et emplacements', async ({ page }) => {
+  await page.goto('/app/setups/nouveau');
+  await page.getByLabel('Nom').fill('Mes quatre pots');
+  await page.getByLabel('Contenant').selectOption('pot');
+  await page.getByLabel('Volume (L)').fill('12');
+  await page.getByRole('button', { name: 'Enregistrer' }).click();
+  await expect(page.getByRole('link', { name: 'Mes quatre pots' })).toBeVisible();
+  const setupId = await page.evaluate(async () => {
+    const db = await new Promise<IDBDatabase>((resolve, reject) => { const request = indexedDB.open('capi'); request.onsuccess = () => resolve(request.result); request.onerror = () => reject(request.error); });
+    const setup = await new Promise<{ id: string; name: string; blocks: { container: { count?: number } } }>((resolve, reject) => {
+      const tx = db.transaction('setups', 'readwrite');
+      const store = tx.objectStore('setups');
+      const request = store.getAll();
+      let found: { id: string; name: string; blocks: { container: { count?: number } } } | undefined;
+      request.onsuccess = () => {
+        const entry = request.result.find((item) => item.name === 'Mes quatre pots') as typeof found;
+        if (!entry) throw new Error('lieu de capture introuvable');
+        entry.blocks.container.count = 4;
+        found = entry;
+        store.put(entry);
+      };
+      request.onerror = () => reject(request.error);
+      tx.oncomplete = () => resolve(found!);
+      tx.onerror = () => reject(tx.error);
+    });
+    db.close();
+    return setup.id;
+  });
+  await page.getByRole('link', { name: 'Mes quatre pots' }).click();
+  await expect(page).toHaveURL(new RegExp(`/app/lieux/${setupId}$`));
+  await expect(page.getByText('Libre')).toHaveCount(4);
+  await page.getByRole('button', { name: 'Ouvrir l’emplacement 1' }).click();
+  await page.getByRole('tab', { name: '🔎 Catalogue' }).click();
+  await expect(page.getByRole('button', { name: 'QuickFire' })).toBeVisible();
+  await shot(page, '20-app-lieu-emplacements');
+});

@@ -630,6 +630,17 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .plant-screen details { border-top: 1px solid var(--color-rule); padding-top: var(--space-sm); }
 .plant-screen summary { min-height: 2.75rem; cursor: pointer; font-weight: 700; }
 .plant-screen select { min-height: 2.75rem; padding: var(--space-xs); font: inherit; }
+.setup-screen { max-width: 54rem; }
+.slots-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: var(--space-sm); margin: 0; padding: 0; }
+.slot-card button, .slot-sheet__varieties button { width: 100%; min-height: 5rem; display: grid; gap: var(--space-xs); text-align: left; border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.slot-card strong { font-size: var(--font-size-md); }
+.slot-sheet__varieties strong { font-size: var(--font-size-lg); }
+.slot-sheet { padding: var(--space-md); border: 2px solid var(--color-ink); border-radius: var(--radius-md); background: var(--color-surface); }
+.slot-sheet__head, .slot-sheet__actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-xs); }
+.slot-sheet__head button, .slot-sheet__actions button, .slot-sheet > button { min-height: 2.75rem; padding: var(--space-xs) var(--space-sm); border: 2px solid var(--color-ink); border-radius: 999px; background: var(--color-surface); color: var(--color-ink); font: inherit; font-weight: 700; cursor: pointer; }
+.slot-sheet__varieties { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: var(--space-xs); }
+.slot-sheet__varieties button { padding: var(--space-sm); border: 1px solid var(--color-rule); border-radius: var(--radius-sm); }
+.slot-sheet__varieties button[aria-pressed='true'] { border-color: var(--color-brush-red); background: color-mix(in srgb, var(--color-accent-sun) 20%, var(--color-surface)); }
 .compare-bar { position: fixed; z-index: 20; left: 50%; bottom: var(--space-md); transform: translateX(-50%); width: min(22rem, calc(100% - 2 * var(--space-md))); padding: var(--space-sm) var(--space-md); border: 3px solid var(--color-ink); border-radius: 999px; background: var(--color-ink); text-align: center; box-shadow: var(--shadow-card); }
 .compare-bar a { color: var(--color-surface); font-weight: 700; }
 .compare-cards { display: grid; grid-auto-flow: column; grid-auto-columns: min(62vw, 22rem); gap: var(--space-md); overflow-x: auto; scroll-snap-type: x mandatory; padding: var(--space-xs) var(--space-xs) var(--space-lg); }

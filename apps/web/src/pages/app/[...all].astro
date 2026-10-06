@@ -5,7 +5,16 @@ import { t } from '../../i18n/ui';
 
 // Une page HTML par route du routeur client, pour qu'un rechargement direct trouve son fichier.
 export function getStaticPaths() {
-  return [{ params: { all: undefined } }, { params: { all: 'setups/nouveau' } }, { params: { all: 'reglages' } }, { params: { all: 'chez-moi' } }];
+  return [
+    { params: { all: undefined } },
+    { params: { all: 'setups/nouveau' } },
+    { params: { all: 'reglages' } },
+    { params: { all: 'chez-moi' } },
+    { params: { all: 'lieux' } },
+    { params: { all: 'graines' } },
+    { params: { all: 'semer' } },
+    { params: { all: 'photo' } },
+  ];
 }
 const T = t('fr');
 ---

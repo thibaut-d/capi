@@ -16,6 +16,7 @@ const PAGES: { url: string; ready: 'heading' | 'button' | 'comparison' }[] = [
   { url: '/fr/glossaire/', ready: 'heading' },
   { url: '/app', ready: 'heading' },
   { url: '/app/setups/nouveau', ready: 'button' },
+  { url: '/app/lieux', ready: 'heading' },
 ];
 
 for (const { url, ready } of PAGES) {

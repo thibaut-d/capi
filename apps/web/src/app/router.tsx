@@ -9,6 +9,7 @@ import { SowScreen } from './screens/SowScreen';
 import { HomeScreen } from './screens/HomeScreen';
 import { PlantScreen } from './screens/PlantScreen';
 import { PhotoCapture } from './screens/PhotoCapture';
+import { SetupScreen } from './screens/SetupScreen';
 
 function SowRoute() {
   const navigate = useNavigate();
@@ -25,6 +26,11 @@ function PhotoRoute() {
   const navigate = useNavigate();
   const preferredPlantId = typeof window === 'undefined' ? undefined : new URLSearchParams(window.location.search).get('plant') ?? undefined;
   return <PhotoCapture preferredPlantId={preferredPlantId} onSaved={(plantId) => void navigate({ to: '/app/plantes/$plantId', params: { plantId } })} />;
+}
+
+function SetupRoute() {
+  const { setupId } = useParams({ from: '/app/lieux/$setupId' });
+  return <SetupScreen setupId={setupId} />;
 }
 
 function Shell() {
@@ -47,6 +53,7 @@ function Shell() {
 const root = createRootRoute({ component: Shell });
 const home = createRoute({ getParentRoute: () => root, path: '/app', component: HomeScreen });
 const setups = createRoute({ getParentRoute: () => root, path: '/app/lieux', component: SetupsScreen });
+const setup = createRoute({ getParentRoute: () => root, path: '/app/lieux/$setupId', component: SetupRoute });
 const newSetup = createRoute({ getParentRoute: () => root, path: '/app/setups/nouveau', component: NewSetupScreen });
 const chezMoi = createRoute({ getParentRoute: () => root, path: '/app/chez-moi', component: ChezMoiScreen });
 const settings = createRoute({ getParentRoute: () => root, path: '/app/reglages', component: SettingsScreen });
@@ -56,5 +63,5 @@ const sowing = createRoute({ getParentRoute: () => root, path: '/app/plantes/$pl
 const photo = createRoute({ getParentRoute: () => root, path: '/app/photo', component: PhotoRoute });
 
 // Astro sert `/app/` (app/index.html) : sans barre finale côté routeur, `/app` et `/app/` mènent au même écran.
-export const router = createRouter({ routeTree: root.addChildren([home, setups, newSetup, chezMoi, settings, seeds, sow, sowing, photo]), trailingSlash: 'never' });
+export const router = createRouter({ routeTree: root.addChildren([home, setups, setup, newSetup, chezMoi, settings, seeds, sow, sowing, photo]), trailingSlash: 'never' });
 declare module '@tanstack/react-router' { interface Register { router: typeof router } }
