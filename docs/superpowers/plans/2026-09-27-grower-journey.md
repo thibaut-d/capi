@@ -388,9 +388,13 @@ Tests : un lieu de 4 pots montre 4 emplacements libres ; ajouter un candidat ⇒
 ⇒ « prévu » ; Planté ⇒ « planté » et le plant apparaît sur le mur.
 Capture Playwright. Commit : « Lieux : emplacements et leur état, candidats classés par le moteur, prévu puis planté ».
 
+- [x] **Livré le 2026-10-06** — quatre états dérivés, trois listes de choix classées par
+  `judgeSetup`, candidats, comparaison, planification, plantation, repiquage d'un plant sans place,
+  capture mobile et contrôle axe.
+
 ---
 
 ### Tâche 10 : documents
 
-- [ ] `SPEC.md` features 3, 5, 8 → **socle** ; `TODO.md` P4 étape 2 cochée ; la spec du parcours § 3
+- [x] `SPEC.md` features 3, 5, 8 → **socle** ; `TODO.md` P4 étape 3 cochée ; la spec du parcours § 3
   alignée sur le code s'il a bougé (noms de tables, clés). Commit : « Parcours du jardinier livré : SPEC.md, TODO, spec alignée ».

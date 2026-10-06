@@ -22,21 +22,21 @@ historiques « pour Sonnet » et « pour un modèle moins cher » signifient dé
 d'exécution ». Les restrictions sur le contenu validé et le DevOps sensible restent celles
 d'[AGENTS.md](AGENTS.md) § 12 et de la section DevOps ci-dessous.
 
-**État au 2026-10-02.** Le site est **en ligne en préversion** sur https://brindilo.com (noindex),
+**État au 2026-10-06.** Le site est **en ligne en préversion** sur https://brindilo.com (noindex),
 déployé automatiquement à chaque push vert sur `main` (ADR 0008). **Toutes les décisions de
 conception prévues sont prises** : moteur (P1), usine à fiches (P2), catalogue (P3), parcours du
 jardinier (P4), guide en écrans (P5), nom, police, hébergement. **13 fiches de variété** sont
 publiées (1 588 identifiants, 1 585 dossiers de sources) ; le **parcours « Commencer »** est complet
 (7 pages en écrans, 48 illustrations livrées) ; la **barre de recherche** est en place. Le moteur v1
 est livré. Le catalogue avancé (filtres, classements, comparaison) et le parcours du jardinier
-(graines, plants, photos, emplacements) restent à exécuter depuis leurs plans. Le reste est de
-l'**exécution** : ces deux plans, la série de fiches et les collectes de preuves, dont Reddit pour le
+(graines, plants, photos, emplacements) sont livrés. Le reste est de
+l'**exécution** : la série de fiches et les collectes de preuves, dont Reddit pour le
 goût. Les 62 entrées de [TODO-IMAGES.md](TODO-IMAGES.md) sont terminées ; de nouvelles images seront
 ajoutées à la liste au fil des prochaines fiches.
 **Opus ne sert plus qu'à** : la revue finale de chaque plan exécuté, le DevOps (section dédiée), et
 la conception d'une nouvelle feature.
 
-### File active — source de vérité au 2026-10-03
+### File active — source de vérité au 2026-10-06
 
 Cette liste pilote l'exécution ; les sections historiques plus bas gardent le détail et les preuves.
 
@@ -46,7 +46,7 @@ Cette liste pilote l'exécution ; les sections historiques plus bas gardent le d
    comprises. Reste l'attribution visible dans la page « À propos » lorsqu'elle sera publiée ; ne
    pas créer cette page hors de son chantier de contenu.
 3. [x] *(2026-10-04)* Exécuter le catalogue avancé : P3, tâches 3 à 5 et 7 à 11 du plan.
-4. [ ] Exécuter le parcours du jardinier : P4, les dix tâches du plan.
+4. [x] *(2026-10-06)* Exécuter le parcours du jardinier : P4, les dix tâches du plan.
 5. [ ] Appliquer les huit décisions de P2, puis lancer l'usine à fiches par lots de 20.
 6. [ ] Poursuivre les preuves et le catalogue : seuils du moteur, Reddit, autres axes, vieux
    dossiers et exclusions. ERA5 et HadUK-Grid restent dépendants des accès indiqués plus bas.
@@ -152,14 +152,15 @@ commence à la tâche 3.)*
 1. [x] *(2026-09-27 : design validé, spec [2026-09-27-grower-journey-design.md](docs/superpowers/specs/2026-09-27-grower-journey-design.md) — deux portes pour un plant, semis groupé puis plants individuels, un seul cœur, accueil « Mes plantes », rien n'est jamais demandé, un jardin par appareil)* Mes graines (❤️ / 📦), emplacements (libre → planté) et suivi des plants (phases, photos,
    timeline), conçus ensemble comme un seul parcours, de Découvrir à Suivre (vision § 1).
 2. [x] *(2026-09-27)* Plan d'exécution : [2026-09-27-grower-journey.md](docs/superpowers/plans/2026-09-27-grower-journey.md) (dix tâches) — exécution par un agent.
-3. [ ] **Exécuter le parcours du jardinier** : les dix tâches du plan (modèle du
+3. [x] *(2026-10-06)* **Exécuter le parcours du jardinier** : les dix tâches du plan (modèle du
    jardin, logique pure, Dexie v3, photos, Mes graines, semis et repiquage, mur « Mes plantes »,
    fiche d'un plant, emplacements et documentation).
-   *(2026-10-05 : tâches 1 à 8 livrées — schémas, logique pure, Dexie v3, photos WebP réduites,
+   *(2026-10-06 : tâches 1 à 10 livrées — schémas, logique pure, Dexie v3, photos WebP réduites,
    sans original conservé, et « Mes graines » avec envies, graines possédées et actions sur les
    cartes comme sur les fiches ; semis en deux gestes, repiquage borné avec emplacement facultatif,
    accueil contextuel et mur « Mes plantes » avec rappel unique, puis page plant, timeline, moments,
-   déplacement, fin de culture et photo sans questionnaire.)*
+   déplacement, fin de culture et photo sans questionnaire ; lieux à places dérivées, candidats
+   classés par le moteur, comparaison, planification, plantation et documentation alignée.)*
 
 ### P5 — Le guide en écrans (parcours « Commencer »)
 
@@ -238,8 +239,10 @@ cette exécution :
 - à la fin, une revue de l'ensemble par un modèle avancé (`superpowers:requesting-code-review`).
 
 Puis, **dans cet ordre** (chaque plan suppose le précédent exécuté), mêmes règles, même consigne :
-2. [docs/superpowers/plans/2026-09-27-catalogue.md](docs/superpowers/plans/2026-09-27-catalogue.md) — filtres, classements, comparaison, **à partir de la tâche 3** (1, 2 et 6 déjà faites) ; la tâche 2 a gardé la signature `buildVarietyIndex(varieties)` : l'adapter à celle du moteur (`buildVarietyIndex(varieties, crops)`) ;
-3. [docs/superpowers/plans/2026-09-27-grower-journey.md](docs/superpowers/plans/2026-09-27-grower-journey.md) — Mes graines, semis, mur « Mes plantes », photos, emplacements.
+2. [x] *(2026-10-04)* [Catalogue](docs/superpowers/plans/2026-09-27-catalogue.md) — filtres,
+   classements et comparaison livrés.
+3. [x] *(2026-10-06)* [Parcours du jardinier](docs/superpowers/plans/2026-09-27-grower-journey.md)
+   — Mes graines, semis, mur « Mes plantes », photos et emplacements livrés.
 
 Ensuite :
 - les trois seuils estimés du moteur à sourcer (semis tôt, abri, niveaux de lumière) : chercher une

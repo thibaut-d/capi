@@ -1,6 +1,6 @@
 # SPEC.md — le produit
 
-État au 2026-09-20, à la livraison du socle. Ce fichier résume ; l'autorité reste dans les
+État au 2026-10-06, après livraison du parcours du jardinier. Ce fichier résume ; l'autorité reste dans les
 documents qu'il cite (AGENTS.md § 2). Une feature non spécifiée ne se construit pas par inférence :
 brainstorming → spec dans `docs/superpowers/specs/` → plan → réalisation, pour chacune.
 
@@ -19,19 +19,20 @@ colonne, des microphrases, PICTO + MOT-CLÉ + VALEUR, le détail derrière un ge
 ## Les quinze features et leur état
 
 Numéros et noms de la [spec socle](docs/superpowers/specs/2026-09-16-capi-foundation-design.md)
-§ 1 (ordre de priorité du MVP, vision § 22). États : **socle** (livré par la tranche verticale),
-**spécifiée** (une spec existe, rien de construit), **awaiting specification**.
+§ 1 (ordre de priorité du MVP, vision § 22). États : **socle** (livré), **socle partiel**
+(une tranche utile est livrée), **spécifiée** (une spec existe, rien de construit),
+**awaiting specification**.
 
 | # | Feature | État | Ce qui existe |
 | --- | --- | --- | --- |
 | 1 | UX très visuelle et lisible (design system) | **socle** | `packages/tokens`, cinq polices locales, composants de la fiche dans `apps/web/src/ui` ; `Page`, `ModeCard`, `FactCard` et `schemas/collection.ts` (spec § 9) ne sont pas construits — inutiles à la tranche, ils viendront avec la feature qui les affiche |
 | 2 | Catalogue : recherche, filtres, tris, classements, comparaison | **socle** — [spec](docs/superpowers/specs/2026-09-27-catalogue-design.md) | liste filtrable et triable ; recherche tolérante sur noms, alias et formes ; sept classements publics par langue ; comparaison locale de quatre variétés avec adresse partageable ; familles branchées sans contenu éditorial anticipé |
-| 3 | Mes graines : ❤️ ça m'intéresse / 📦 j'ai les graines | **spécifiée** ([parcours](docs/superpowers/specs/2026-09-27-grower-journey-design.md), 2026-09-27) | — |
-| 4 | Setups de culture composables (lieux) | **socle partiel** + spécifiée | tables `setups` et `profile` (Dexie v2 depuis le 2026-09-28, profil du moteur), schéma `Setup` (`packages/domain/src/setup`), formulaire minimal, liste, un modèle (`packages/content/setups/`) ; specs [modèle](docs/superpowers/specs/2026-09-17-growing-setup-model-design.md) et [saisie / dérivation](docs/superpowers/specs/2026-09-17-setup-input-and-derivation-design.md) |
-| 5 | Emplacements : libre / en réflexion / planifié / planté ; candidats | **spécifiée** ([parcours](docs/superpowers/specs/2026-09-27-grower-journey-design.md), 2026-09-27) | — |
+| 3 | Mes graines : ❤️ ça m'intéresse / 📦 j'ai les graines | **socle** — [parcours](docs/superpowers/specs/2026-09-27-grower-journey-design.md) | deux listes locales, passage d'une envie aux graines possédées, boutons sur les cartes et les fiches, choix direct au semis |
+| 4 | Setups de culture composables (lieux) | **socle** | tables du jardin et profil dans Dexie v3, schéma `Setup` (`packages/domain/src/setup`), formulaire, modèles, liste et page d'un lieu ; specs [modèle](docs/superpowers/specs/2026-09-17-growing-setup-model-design.md) et [saisie / dérivation](docs/superpowers/specs/2026-09-17-setup-input-and-derivation-design.md) |
+| 5 | Emplacements : libre / en réflexion / planifié / planté ; candidats | **socle** — [parcours](docs/superpowers/specs/2026-09-27-grower-journey-design.md) | état dérivé, candidats triés par le moteur avec volume propre à la place, comparaison, planification, plantation et repiquage |
 | 6 | Recommandations quoi / où / quand, expliquées | **socle** : moteur v1, portes A et B (2026-09-28 ; écrans écrits, non vérifiés) — [spec](docs/superpowers/specs/2026-09-27-recommendation-engine-design.md) | `packages/domain/src/recommend` : besoins (`deriveNeeds`), climat et repère nord, saison et chaleur dehors, pot et lumière dedans, verdict, combinaison de moyens, calendrier en quinzaines, classement ; seuils dans `crops/chili.json` (bloc `engine`) ; `refs/climate/engine.json` (669 villes) ; écran `/app/chez-moi` et îlot `FicheChezToi` sur la fiche |
 | 7 | Fiches variétés (dix sections, mode expert) | **socle** | la fiche Carolina Reaper, `/fr/varietes/carolina-reaper` et `/en/…`, depuis `packages/content/varieties/` |
-| 8 | Plants, phases, suivi photo, timeline | **spécifiée** ([parcours](docs/superpowers/specs/2026-09-27-grower-journey-design.md), 2026-09-27) | — |
+| 8 | Plants, phases, suivi photo, timeline | **socle** — [parcours](docs/superpowers/specs/2026-09-27-grower-journey-design.md) | semis groupé puis plants individuels, mur « Mes plantes », page d'un plant, phases et moments, déplacement, fin de culture, timeline héritée et photos réduites sans questionnaire |
 | 9 | Sauvegarde fiable : export/import, jamais derrière le paywall | awaiting specification | `navigator.storage.persist()` demandé |
 | 10 | Plant doctor | awaiting specification (secondaire) | — |
 | 11 | Guides : mini-guides visuels, puis le livre | **socle partiel** | parcours « Commencer » et ses pages `planned` (`/fr/guide`, `/fr/guide/commencer`), plan complet dans [guide-plan.md](docs/content/guide-plan.md) |

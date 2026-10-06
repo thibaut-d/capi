@@ -1,7 +1,7 @@
 # Parcours du jardinier : Mes graines, emplacements, suivi des plants — design
 
-Date : 2026-09-27. Statut : **design validé en conversation par le propriétaire le 2026-09-27** ; spec
-écrite en attente de relecture. Features 3 (Mes graines), 5 (emplacements) et 8 (plants, phases,
+Date : 2026-09-27. Statut : **design validé en conversation par le propriétaire le 2026-09-27,
+mis en œuvre et vérifié le 2026-10-06**. Features 3 (Mes graines), 5 (emplacements) et 8 (plants, phases,
 suivi photo) de la [spec socle](2026-09-16-capi-foundation-design.md), conçues ensemble comme un
 seul parcours (Découvrir → Planifier → Planter → Suivre, vision § 1). Sources : [vision](../../product/vision.md)
 §§ 8, 13, 16 ; modèle de données : [spec des setups](2026-09-17-growing-setup-model-design.md) § 4 ;
@@ -98,6 +98,9 @@ Précisions de cette spec :
   `PhotoRepo`), implémentations Dexie dans `apps/web/src/app/repos/` (règle 4 d'AGENTS.md § 6).
   Logique pure (état d'un emplacement, âge, séparation d'un semis, ligne de rappel) dans
   `packages/domain/src/garden/`.
+- Écrans : `/app/graines`, `/app/semer`, `/app/plantes/$plantId`, `/app/photo`, `/app/lieux` et
+  `/app/lieux/$setupId` ; les routes fixes ont chacune une entrée statique pour le rechargement et
+  les routes à identifiant se parcourent dans l'application.
 
 ## 4. Tests
 
