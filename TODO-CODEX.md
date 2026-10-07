@@ -149,7 +149,7 @@ r/gardening, r/Chilli) en est plein ; Claude Code ne peut pas y aller.
 commerciales peu documentées) : `7-pot-bubblegum` · `aji-ayuyo` ·
 `aji-finlandia` · `aji-minas-gerais` ·
 `aji-white-fantasy` · `apache-f1` · `black-pearl` (ancre 2) ·
-`cascabel` · `cayennetta-f1` · `chilaca` · `cumari-do-para` · `dedo-de-mocha` ·
+`cascabel` · `chilaca` · `cumari-do-para` · `dedo-de-mocha` ·
 `friggitello` ·
 `jalapeno-pot-a-peno` · `malagueta` · `mulato` · `numex-twilight` (ancre 1) ·
 `peperone-di-senise` · `prairie-fire` · `quickfire` · `rocoto-mini-red`.
@@ -271,6 +271,13 @@ ajoutée. Le score reste 2 C : le moteur regroupe les témoignages du même foru
 seul éditeur indépendant. Les recherches dans d’autres communautés n’ont pas produit de
 dégustation attribuable avec certitude à cette lignée ; une identification contestée et
 un hybride ont été écartés.
+
+Seizième passe : deux fils Reddit ouverts et lus, deux observations ajoutées. Cayennetta F1
+reçoit l'avis favorable d'un cultivateur et passe de C à B, score 3 inchangé. Prairie Fire
+reçoit un avis comparatif défavorable après culture : son score passe de 3 à 2, grade C.
+La double appellation « Prairie Fire / Christmas Light » limite la précision de ce dernier
+témoignage. Les autres résultats parcourus ne reliaient pas assez sûrement culture,
+dégustation et identité de la lignée.
 
 ### Ce qu'on ne fait pas
 

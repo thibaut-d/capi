@@ -21,3 +21,4 @@ SHU mesuré ; la fiche Thompson & Morgan (403 pour les robots) ; photo libre.
 
 ## Axes précocité et goût (2026-09-19)
 - [Pepper Cayennetta F1](https://all-americaselections.org/product/pepper-cayennetta/) — All-America Selections, anglais, fiche de lauréat (inspiration seule) : 69 j depuis la plantation (97 depuis le semis) ; 60 cm ; juges « Excellent pepper flavor that outshone all the comparison varieties ».
+- [Advice please! Looking for a few chilli varieties suitable for growing in hanging baskets](https://www.reddit.com/r/HotPeppers/comments/1pfxvjo/advice_please_looking_for_a_few_chilli_varieties/) — Reddit r/HotPeppers, anglais, fil de forum (inspiration seule), lu le 2026-10-07 : acathode cultive deux Cayennetta F1 et les juge parmi ses cayennes les plus savoureuses ; arôme et préparation non précisés.

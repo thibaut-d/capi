@@ -1231,28 +1231,30 @@
     {
       "estimated": false,
       "cultivarId": "cayennetta-f1",
-      "grade": "C",
+      "grade": "B",
       "score": 3,
       "label": "Bon",
       "signals": [
-        "P"
+        "P",
+        "G"
       ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (All-America Selections (jury d'essais indépendants))",
-      "caveat": "une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation",
+      "why": "3 — Bon · patrimoine ou cuisine de référence (All-America Selections (jury d'essais indépendants)) · cultivateur (Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 0,
-      "vaguePublishers": 1,
-      "independentPublishers": 1,
+      "vaguePublishers": 2,
+      "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
-        "obs-taste-cayennetta-aas"
+        "obs-taste-cayennetta-aas",
+        "obs-taste-cayennetta-f1-reddit-acathode"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ]
@@ -2608,13 +2610,13 @@
       "estimated": false,
       "cultivarId": "prairie-fire",
       "grade": "C",
-      "score": 3,
-      "label": "Bon",
+      "score": 2,
+      "label": "Correct",
       "signals": [
         "G"
       ],
-      "why": "3 — Bon · cultivateur (Reddit r/HotPeppers)",
-      "caveat": "une seule source indépendante (Reddit r/HotPeppers) ; pas de panel ni d'appellation",
+      "why": "2 — Correct · cultivateur (Reddit r/HotPeppers)",
+      "caveat": "une seule source indépendante (Reddit r/HotPeppers) ; pas de panel ni d'appellation ; avis négatif : Reddit r/Peppers",
       "descriptors": [],
       "freeDescriptors": [],
       "reputedForm": null,
@@ -2622,11 +2624,12 @@
       "precisePublishers": 0,
       "vaguePublishers": 1,
       "independentPublishers": 1,
-      "negativePublishers": 0,
+      "negativePublishers": 1,
       "observations": [
         "obs-taste-prairie-fire-realseeds",
         "obs-taste-prairie-fire-hotpain",
-        "obs-taste-prairie-fire-reddit-dave100"
+        "obs-taste-prairie-fire-reddit-dave100",
+        "obs-taste-prairie-fire-reddit-bbprivateer"
       ],
       "missing": [
         "signal O ou S",
