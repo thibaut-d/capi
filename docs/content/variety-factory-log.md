@@ -60,3 +60,15 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   typecheck, 545 tests et build web verts ; contrôle des identifiants vert
 - Progression validée : priorité 1, 65 / 382 fiches (47 avant le lot + 18 livrées)
 - Arrêt : oui — aucun lot suivant avant reprise et correction séparée des deux fiches retenues
+
+### Reprise du lot 3 — 2026-10-07
+
+- Fiches corrigées et livrées séparément : lemon-starrburst, bhut-orange-copenhagen
+- Corrections : priorité aux plages SHU des sources non commerciales ; descriptions de forme
+  resserrées ; origine Texas et alias BOC retirés ; fourchettes vendeurs Gorol et Svenskafrön
+  ajoutées ; provenance des jours et supports des sources complétés
+- Contre-contrôle : 0 FAIT NON SOURCÉ, 0 ERREUR
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance), lint, typecheck, 545 tests et
+  build web verts
+- Progression validée : priorité 1, 67 / 382 fiches
+- Arrêt levé : oui ; le lot 3 est complet

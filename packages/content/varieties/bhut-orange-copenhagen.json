@@ -1,0 +1,350 @@
+{
+  "id": "bhut-orange-copenhagen",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bhut Orange Copenhagen",
+    "en": "Bhut Orange Copenhagen"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "La BOC sélectionnée à Copenhague"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "800 000 – 1 000 000 SHU donnés par The Peppers Database"
+      },
+      "grade": "E",
+      "caveat": {
+        "fr": "fourchette horticole non mesurée ; Gorol annonce jusqu'à 1 200 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "stable",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/bhut-orange-copenhagen/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/bhut-orange-copenhagen/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 41
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/bhut-orange-copenhagen/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/bhut-orange-copenhagen-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/bhut-orange-copenhagen-chilli-seeds",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/bhut-orange-copenhagen-froe-c-chinense",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1313-semi-bhut-orange-copenhagen.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/boc",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-bhut-orange-copenhagen/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1000000
+      ],
+      "basis": "estimated",
+      "why": {
+        "fr": "Fourchette non mesurée publiée par The Peppers Database, source qui ne vend pas la graine."
+      },
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            800000,
+            800000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            900000,
+            1000000
+          ]
+        },
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            850000,
+            850000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "subtitle": {
+    "fr": "Une mutation orange du Bhut Jolokia"
+  },
+  "tagline": {
+    "fr": "Un superhot danois aux notes d’agrumes."
+  },
+  "plant": {
+    "heightCm": {
+      "text": {
+        "fr": "90 – 120 cm"
+      },
+      "range": [
+        90,
+        120
+      ]
+    },
+    "habit": {
+      "text": {
+        "fr": "Port ramifié"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → orange"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 – 8 cm"
+      },
+      "range": [
+        5,
+        8
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Ridé, presque aussi large que long"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Agrume • fruité"
+      },
+      "tags": [
+        "citrus",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Brûlure extrême"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces extrêmes"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        100,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Base non dite ; les catalogues comptent d'ordinaire depuis le repiquage."
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Copenhague, Danemark."
+    },
+    "originPoint": {
+      "lat": 55.68,
+      "lon": 12.57
+    }
+  },
+  "forms": [],
+  "sources": [
+    {
+      "title": "Tummelsta Chili — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-chinense/bhut-orange-copenhagen/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "ChiliLovers — fiche semence",
+      "url": "https://chililovers.nu/produkt/bhut-orange-copenhagen/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Svenskafrön — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/bhut-orange-copenhagen/",
+      "supports": [
+        "market.suppliers",
+        "fruit",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Red Dragon Seeds — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/bhut-orange-copenhagen-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "South Devon Chilli Farm — fiche semence",
+      "url": "https://southdevonchillifarm.co.uk/products/bhut-orange-copenhagen-chilli-seeds",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Bjarne's — fiche semence",
+      "url": "https://www.barney.dk/products/bhut-orange-copenhagen-froe-c-chinense",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "DiavoloPiccante — fiche semence",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1313-semi-bhut-orange-copenhagen.html",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Gorol Chilli — fiche semence",
+      "url": "https://www.gorolchilli.cz/eshop/boc",
+      "supports": [
+        "market.suppliers",
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Peperhof — fiche semence",
+      "url": "https://peperhof.be/product/zaden-bhut-orange-copenhagen/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Bhut Orange Copenhagen — The Peppers Database",
+      "url": "https://the.peppers-database.com/peppers/bhut-orange-copenhagen",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "market.stability",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}
