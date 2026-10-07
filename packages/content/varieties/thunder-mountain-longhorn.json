@@ -1,0 +1,348 @@
+{
+  "id": "thunder-mountain-longhorn",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Thunder Mountain Longhorn",
+    "en": "Thunder Mountain Longhorn"
+  },
+  "subtitle": {
+    "fr": "La très longue gousse traditionnelle du Guizhou"
+  },
+  "tagline": {
+    "fr": "Fine, tordue, modérément piquante, faite pour sécher."
+  },
+  "highlights": [
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Des gousses de 30 à 38 cm"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "2 000 – 40 000 SHU annoncés (Tummelsta Chili, Bjarne's frø og planter, DiavoloPiccante, Inferno Peppers)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "sizeCm": {
+      "text": {
+        "fr": "30 – 38 cm"
+      },
+      "range": [
+        30,
+        38
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "annoncé par Trade Winds Fruit ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Très longue, fine et tordue"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Piquant faible à modéré selon les vendeurs"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Séchage, fumage"
+      },
+      "tags": [
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Type traditionnel annoncé du Guizhou, en Chine ; le lien précis aux monts Leigong reste à confirmer."
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/thunder-mountain-longhorn/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/thunder-mountain-longhorn/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/thunder-cacho-brown-chilisamen/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-thunder-mountain-longhorn-chocolate/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/thunder-mountain-longhorn/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/thunder-mountain-longhorn-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "semillas",
+        "role": "producer",
+        "url": "https://www.semillas.de/products/thunder-cacho-brown-chili-samen",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/thunder-mountain-longhorn-c-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/985-semi-thunder-mountain-longhorn.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/thunder-mountain-longhorn",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "inferno",
+        "role": "producer",
+        "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-thunder-mountain-longhorn",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/thunder-mountain-long-horn",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "forms": [
+    {
+      "name": "Thunder Mountain Longhorn Chocolate",
+      "color": "chocolate",
+      "suppliers": [
+        "tummelsta",
+        "peperhof",
+        "svenskafron"
+      ]
+    },
+    {
+      "name": "Thunder Cacho Brown",
+      "color": "chocolate",
+      "suppliers": [
+        "coqhot",
+        "chilibaron",
+        "reddragon",
+        "semillas",
+        "gorol"
+      ]
+    }
+  ],
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        2000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            2000,
+          50000
+          ]
+        },
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            30000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            15000,
+            15000
+          ]
+        },
+        {
+          "supplierId": "inferno",
+          "range": [
+            40000,
+            40000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Tummelsta Chili — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-annuum/thunder-mountain-longhorn/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "CoqHot — fiche semence",
+      "url": "https://www.coqhot.com/shop/thunder-mountain-longhorn/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chilibaron — fiche semence",
+      "url": "https://chilibaron.ch/produkt/thunder-cacho-brown-chilisamen/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Peperhof — fiche semence",
+      "url": "https://peperhof.be/product/zaden-thunder-mountain-longhorn-chocolate/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Svenskafrön.se — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/thunder-mountain-longhorn/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Red Dragon Seeds — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/thunder-mountain-longhorn-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Semillas.de (ex-Semillas La Palma) — fiche semence",
+      "url": "https://www.semillas.de/products/thunder-cacho-brown-chili-samen",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Bjarne's frø og planter — fiche semence",
+      "url": "https://www.barney.dk/products/thunder-mountain-longhorn-c-annuum",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "DiavoloPiccante — fiche semence",
+      "url": "https://diavolopiccante.it/semi-peperoncino/985-semi-thunder-mountain-longhorn.html",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Gorol Chilli — fiche semence",
+      "url": "https://www.gorolchilli.cz/eshop/thunder-mountain-longhorn",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Inferno Peppers — fiche semence",
+      "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-thunder-mountain-longhorn",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Passion Piment — La Maison du Piment — fiche semence",
+      "url": "https://www.passionpiment.com/product-page/thunder-mountain-long-horn",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Thunder Mountain Longhorn Pepper Seeds (Trade Winds Fruit)",
+      "url": "https://www.tradewindsfruit.com/capsicum-annuum-thunder-mountain-longhorn-pepper-seeds",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "highlights",
+        "fruit",
+        "taste.sensation",
+        "identity.origin",
+        "market.stability",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Thunder Mountain Longhorn Chocolate (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/thunder-mountain-longhorn-chocolate/",
+      "supports": [
+        "forms",
+        "chili.scovilleShu"
+      ]
+    }
+  ]
+}

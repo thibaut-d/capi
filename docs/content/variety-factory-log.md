@@ -16,3 +16,20 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   chaque URL est celle d'une entrée `market.suppliers`
 - Cas non tranchés : aucun
 - Arrêt : non
+
+## Lot 2 — 2026-10-07 — priorité 1
+
+- Fiches : habanada, madame-jeanette, naga-morich, piment-vegetarien,
+  thunder-mountain-longhorn, big-black-mama, chupetinho, corno-di-toro, large-red-cherry,
+  pimenta-da-neyde, pink-tiger, piri-piri, primotalii, aji-amarillo, aji-pineapple,
+  aji-white-fantasy, apocalypse-scorpion, aribibi-gusano, bhutlah, california-wonder
+- Contrôle : thunder-mountain-longhorn (0 FAIT NON SOURCÉ, 0 ERREUR après 4 corrections),
+  aji-pineapple (0 FAIT NON SOURCÉ, 0 ERREUR après 2 corrections)
+- Semenciers écartés : aucun
+- À relier (variante sans fiche parente) : aji-white-fantasy → aji-fantasy
+- Pages produit ouvertes : Thunder Mountain Longhorn Chocolate (Tummelsta Chili), Aji Pineapple
+  (Graines Baumaux)
+- Cas non tranchés : thunder-mountain-longhorn — la note de force dérivée conserve une borne haute
+  de 40 000 SHU, tandis que la forme Chocolate élargit la plage technique à 50 000 SHU ; à corriger
+  dans la génération des notes, pas à la main dans la fiche
+- Arrêt : non

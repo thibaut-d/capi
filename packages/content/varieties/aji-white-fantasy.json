@@ -1,0 +1,309 @@
+{
+  "id": "aji-white-fantasy",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji White Fantasy",
+    "en": "Aji White Fantasy"
+  },
+  "subtitle": {
+    "fr": "La forme blanc crème de la sélection finlandaise Aji Fantasy"
+  },
+  "tagline": {
+    "fr": "Douce, citronnée ou fade : les dégustations se contredisent."
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Plus de 100 fruits observés sur un plant"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 2,
+      "label": {
+        "fr": "Correct"
+      },
+      "why": {
+        "fr": "2 — Correct · cultivateur (Reddit r/HotPeppers)"
+      },
+      "grade": "C",
+      "caveat": {
+        "fr": "une seule source indépendante (Reddit r/HotPeppers) ; pas de panel ni d'appellation ; avis négatif : Reddit r/HotPeppers"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 15 000 SHU annoncés (Tummelsta Chili, CoqHot)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Blanc crème à maturité"
+      },
+      "tags": [
+        "white"
+      ],
+      "sequence": [
+        "white"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Melon • raisin frais • citron, avec des avis fades"
+      },
+      "tags": [
+        "melon",
+        "raisin",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Piquant bas à moyen"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais"
+      },
+      "tags": [
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Finlande, sélection Aji Fantasy de Jukka Fatalii."
+    },
+    "breeder": {
+      "fr": "Jukka Fatalii"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "breeder": {
+      "name": "Jukka Fatalii",
+      "supplierId": "fatalii"
+    },
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/aji-white-fantasy/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/aji-white-fantasy/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/aji-white-fantasy/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/aji-fantasy-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/aji-white-fantasy-c-baccatum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/aji-fantasy-orange",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/16497159/piment-aji-fantasy-striped-graines",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/aji-white-fantasy-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainesdefolie",
+        "role": "reseller",
+        "url": "https://grainesdefolie.com/piments/4099-5631-piment-aji-white-fantasy.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/aji-fantasy-sparkly-white/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "forms": [],
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        15000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            5000,
+            10000
+          ]
+        },
+        {
+          "supplierId": "coqhot",
+          "range": [
+            15000,
+            15000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Tummelsta Chili — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-baccatum/aji-white-fantasy/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "CoqHot — fiche semence",
+      "url": "https://www.coqhot.com/shop/aji-white-fantasy/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Svenskafrön.se — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aji-white-fantasy/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Red Dragon Seeds — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/aji-fantasy-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Bjarne's frø og planter — fiche semence",
+      "url": "https://www.barney.dk/products/aji-white-fantasy-c-baccatum",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Gorol Chilli — fiche semence",
+      "url": "https://www.gorolchilli.cz/eshop/aji-fantasy-orange",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Ferme du Bois Taillis — fiche semence",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/16497159/piment-aji-fantasy-striped-graines",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chilibaron — fiche semence",
+      "url": "https://chilibaron.ch/produkt/aji-white-fantasy-chilisamen-2/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Graines de Folie — fiche semence",
+      "url": "https://grainesdefolie.com/piments/4099-5631-piment-aji-white-fantasy.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Fatalii Seeds — fiche semence",
+      "url": "https://fataliiseeds.net/product/aji-fantasy-sparkly-white/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Fantasy Peppers (Pepper Geek)",
+      "url": "https://peppergeek.com/aji-fantasy-peppers/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "fruit.color",
+        "identity",
+        "market.breeder",
+        "chili.species",
+        "chili.scovilleShu"
+      ]
+    },
+    {
+      "title": "Aji White Fantasy (Reddit r/HotPeppers)",
+      "url": "https://www.reddit.com/r/HotPeppers/comments/x3zcbt/aji_white_fantasy/",
+      "supports": [
+        "tagline",
+        "taste"
+      ]
+    },
+    {
+      "title": "Aji White Fantasy Peppers Confuse Me (Reddit r/Peppers)",
+      "url": "https://www.reddit.com/r/Peppers/comments/15cbnmu/aji_white_fantasy_peppers_confuse_me/",
+      "supports": [
+        "taste"
+      ]
+    }
+  ]
+}

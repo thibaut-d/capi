@@ -1,0 +1,313 @@
+{
+  "id": "piment-vegetarien",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Piment végétarien",
+    "en": "Piment végétarien"
+  },
+  "subtitle": {
+    "fr": "Le parfum du chinense sans la grande brûlure"
+  },
+  "tagline": {
+    "fr": "Un classique antillais pour courts-bouillons et colombos."
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Un ingrédient important des recettes antillaises"
+      }
+    }
+  ],
+  "aliases": [
+    "Piment végétal",
+    "Piment doux des Antilles"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "2 000 – 2 000 SHU annoncés (Graines Baumaux)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "annoncé par CoqHot ; aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {},
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Arôme intense de piment antillais"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Doux à légèrement piquant"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Courts-bouillons, colombos, cuisine antillaise"
+      },
+      "tags": [
+        "cooked",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Antilles françaises."
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Antilles françaises"
+      },
+      "refCity": "Bridgetown",
+      "zone": 11,
+      "environment": "field"
+    }
+  },
+  "market": {
+    "stability": "landrace",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/vegetarien/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/piment-vegetarien-chilisamen/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/piment-vegetarien",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boutiquevegetale",
+        "role": "reseller",
+        "url": "https://www.boutique-vegetale.com/p/piment-vegetarien-piment-vegetal-capsicum-chinense-vegetarien",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "laboiteagraines",
+        "role": "producer",
+        "url": "https://www.laboiteagraines.com/boutique/legumes/piments/piment-vegetarien-bio/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainelibre",
+        "role": "producer",
+        "url": "https://www.graine-libre.com/piment-vegetarien/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainesdefolie",
+        "role": "reseller",
+        "url": "https://grainesdefolie.com/piments/3656-4582-piment-vegetarien-bio.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainesetbio",
+        "role": "reseller",
+        "url": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment/piment-doux-vegetarien",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/16497140/piment-vegetarien-graines",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/169919-piment-vegetarien-c-chinense.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "saintemarthe",
+        "role": "producer",
+        "url": "https://www.fermedesaintemarthe.com/products/piment-vegetarien-ab",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "alsagarden",
+        "role": "reseller",
+        "url": "https://www.alsagarden.com/boutique/piment-vegetarien-variete-douce-antillaise-graines/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "forms": [],
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1500,
+        3000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            1500,
+            3000
+          ]
+        },
+        {
+          "supplierId": "baumaux",
+          "range": [
+            2000,
+            2000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "CoqHot — fiche semence",
+      "url": "https://www.coqhot.com/shop/vegetarien/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "tagline",
+        "aliases",
+        "plant.heightCm",
+        "taste",
+        "identity",
+        "chili.scovilleShu",
+        "market.stability"
+      ]
+    },
+    {
+      "title": "Chilibaron — fiche semence",
+      "url": "https://chilibaron.ch/produkt/piment-vegetarien-chilisamen/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Passion Piment — La Maison du Piment — fiche semence",
+      "url": "https://www.passionpiment.com/product-page/piment-vegetarien",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Boutique Végétale — fiche semence",
+      "url": "https://www.boutique-vegetale.com/p/piment-vegetarien-piment-vegetal-capsicum-chinense-vegetarien",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "La Boîte à Graines — fiche semence",
+      "url": "https://www.laboiteagraines.com/boutique/legumes/piments/piment-vegetarien-bio/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "La Graine Libre — fiche semence",
+      "url": "https://www.graine-libre.com/piment-vegetarien/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Graines de Folie — fiche semence",
+      "url": "https://grainesdefolie.com/piments/3656-4582-piment-vegetarien-bio.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Graines et Bio — fiche semence",
+      "url": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment/piment-doux-vegetarien",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Ferme du Bois Taillis — fiche semence",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/16497140/piment-vegetarien-graines",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Graines Baumaux — fiche semence",
+      "url": "https://www.graines-baumaux.fr/169919-piment-vegetarien-c-chinense.html",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "La Ferme de Sainte Marthe — fiche semence",
+      "url": "https://www.fermedesaintemarthe.com/products/piment-vegetarien-ab",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Alsagarden — fiche semence",
+      "url": "https://www.alsagarden.com/boutique/piment-vegetarien-variete-douce-antillaise-graines/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment végétarien (Wikipédia, français)",
+      "url": "https://fr.wikipedia.org/wiki/Piment_v%C3%A9g%C3%A9tarien",
+      "supports": [
+        "highlights",
+        "aliases",
+        "taste",
+        "identity.origin",
+        "chili.species"
+      ]
+    }
+  ]
+}

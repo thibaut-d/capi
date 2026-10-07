@@ -1,0 +1,294 @@
+{
+  "id": "pink-tiger",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pink Tiger",
+    "en": "Pink Tiger"
+  },
+  "subtitle": {
+    "fr": "Un chinense très fort et encore peu documenté"
+  },
+  "tagline": {
+    "fr": "Beau et très piquant ; le rendement peut être faible."
+  },
+  "highlights": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "La documentation disponible reste limitée"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "productivity": {
+      "score": 1,
+      "label": {
+        "fr": "Avare"
+      },
+      "why": {
+        "fr": "1 — Avare · ≈ 4 fruits par plant (Chili-Pepper.de (forum)), fruits unknown"
+      },
+      "grade": "B",
+      "caveat": null,
+      "estimated": false
+    },
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "200 000 – 900 000 SHU annoncés (Tummelsta Chili, CoqHot, ChiliLovers.nu (Heat & Smoke AB), Graines Baumaux, DiavoloPiccante)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/pink-tiger/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/pink-tiger/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 55
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/pink-tiger-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-pink-tiger/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/pink-tiger-2-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/pink-tiger/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/pink-tiger-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1095-semi-pink-tiger-salmon.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/pink-tiger-iso",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/chimera-x-pink-tiger-c-chinense",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/306980-piment-hot-pink-tiger-c-chinense.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "forms": [
+    {
+      "name": "Pink Tiger Yellow",
+      "color": "yellow",
+      "suppliers": [
+        "diavolopiccante"
+      ]
+    }
+  ],
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        200000,
+        900000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            200000,
+            350000
+          ]
+        },
+        {
+          "supplierId": "coqhot",
+          "range": [
+            200000,
+            350000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            600000,
+            900000
+          ]
+        },
+        {
+          "supplierId": "baumaux",
+          "range": [
+            250000,
+            250000
+          ]
+        },
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            500000,
+            500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Tummelsta Chili — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-chinense/pink-tiger/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "CoqHot — fiche semence",
+      "url": "https://www.coqhot.com/shop/pink-tiger/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Chilibaron — fiche semence",
+      "url": "https://chilibaron.ch/produkt/pink-tiger-chilisamen-2/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Peperhof — fiche semence",
+      "url": "https://peperhof.be/product/zaden-pink-tiger/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "ChiliLovers.nu (Heat & Smoke AB) — fiche semence",
+      "url": "https://chililovers.nu/produkt/pink-tiger-2-2/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Svenskafrön.se — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/pink-tiger/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Red Dragon Seeds — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/pink-tiger-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "DiavoloPiccante — fiche semence",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1095-semi-pink-tiger-salmon.html",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Gorol Chilli — fiche semence",
+      "url": "https://www.gorolchilli.cz/eshop/pink-tiger-iso",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Bjarne's frø og planter — fiche semence",
+      "url": "https://www.barney.dk/products/chimera-x-pink-tiger-c-chinense",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Graines Baumaux — fiche semence",
+      "url": "https://www.graines-baumaux.fr/306980-piment-hot-pink-tiger-c-chinense.html",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Tops et flops 2023 (Chili-Pepper.de)",
+      "url": "https://chili-pepper.de/threads/gibt-es-schon-tops-und-flops-2023.3753/",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "highlights"
+      ]
+    }
+  ]
+}
