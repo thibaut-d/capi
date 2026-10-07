@@ -1,7 +1,7 @@
 {
   "axis": "TASTE_REPUTATION",
   "generatedFrom": "docs/content/taste-reputation-evidence.json",
-  "generatedOn": "2026-10-04",
+  "generatedOn": "2026-10-07",
   "generator": "scripts/build-taste-scores.mjs",
   "rule": "scores.taste = ce fichier ; ne jamais éditer à la main",
   "scores": [
@@ -3368,30 +3368,31 @@
     {
       "estimated": false,
       "cultivarId": "trepadeira-werner",
-      "grade": "C",
-      "score": 2,
-      "label": "Correct",
+      "grade": "B",
+      "score": 3,
+      "label": "Bon",
       "signals": [
         "G"
       ],
-      "why": "2 — Correct · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "une seule source indépendante (Hot-Pain.de (forum)) ; pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
+      "why": "3 — Bon · cultivateur (Reddit r/HotPeppers, Reddit r/Bonchi, Hot-Pain.de (forum))",
+      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)",
       "descriptors": [],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 0,
-      "vaguePublishers": 1,
-      "independentPublishers": 1,
+      "vaguePublishers": 3,
+      "independentPublishers": 3,
       "negativePublishers": 1,
       "observations": [
+        "obs-taste-trepadeira-reddit-stereoprologic",
+        "obs-taste-trepadeira-reddit-advanced-food744",
         "obs-taste-trepadeira-hotpain-auswahl",
         "obs-taste-trepadeira-hotpain-2014",
         "obs-taste-trepadeira-hotpain-liga"
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
         "descripteurs aromatiques",
         "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ]

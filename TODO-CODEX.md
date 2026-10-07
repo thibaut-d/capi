@@ -152,8 +152,7 @@ commerciales peu documentées) : `7-pot-bubblegum` · `aji-ayuyo` ·
 `cascabel` · `cayennetta-f1` · `chilaca` · `cumari-do-para` · `dedo-de-mocha` ·
 `friggitello` ·
 `jalapeno-pot-a-peno` · `malagueta` · `mulato` · `numex-twilight` (ancre 1) ·
-`peperone-di-senise` · `prairie-fire` · `quickfire` · `rocoto-mini-red` ·
-`trepadeira-werner`.
+`peperone-di-senise` · `prairie-fire` · `quickfire` · `rocoto-mini-red`.
 
 Cette liste reprend les grades du fichier généré `docs/content/taste-scores.json`. Les fiches
 déjà passées à B n'y figurent plus. Pour `black-pearl` et `numex-twilight`, conserver les ancres
@@ -162,6 +161,10 @@ validées et consigner les témoignages contradictoires sans forcer leur note.
 **Fils généraux à dépouiller** (chaque avis va sur la variété qu'il concerne) : « best tasting
 pepper you've grown », « most flavorful chinense / baccatum », « overrated peppers », « peppers
 not worth growing again », « superhots that actually taste good ».
+
+### Passe du 2026-10-07
+
+Trepadeira Werner : deux cultivateurs Reddit indépendants ajoutés, l'un dans r/HotPeppers pour les fruits de son plant au goût singulier, l'autre dans r/Bonchi pour des fruits fermentés placés parmi ses favoris. Grade C → B, score 2 → 3 ; l'avis négatif de Hot-Pain reste visible. Les recherches croisées sur Friggitello, Cayennetta, Quickfire Thai, Pot-a-Peño, Aji Finlandia et Rocoto Mini Red n'ont pas fourni de dégustation Reddit attribuable avec certitude à un cultivar cultivé par l'auteur. Le fil « rocoto Aji Largo » reste exclu de l'Ají Largo *baccatum* du catalogue.
 
 ### Passe du 2026-10-04
 
