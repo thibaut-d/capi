@@ -21,9 +21,9 @@ const labels: CatalogueFilterLabels = {
 };
 
 const varieties: VarietyIndexEntry[] = [
-  { id: 'doux', crop: 'chili', kind: 'variety', name: { fr: 'Doux' }, access: 'free', needs: {}, scores: { taste: 4, heat: 1 }, colors: ['red'] },
-  { id: 'fort', crop: 'chili', kind: 'variety', name: { fr: 'Fort' }, access: 'free', needs: {}, scores: { taste: 5, heat: 4 }, colors: ['purple'] },
-  { id: 'inconnu', crop: 'chili', kind: 'variety', name: { fr: 'Inconnu' }, access: 'free', needs: {}, scores: { heat: 2 }, colors: ['yellow'] },
+  { id: 'doux', crop: 'chili', kind: 'variety', name: { fr: 'Doux' }, access: 'free', needs: {}, scores: { taste: 4, heat: 1 }, heatMaxShu: 0, colors: ['red'] },
+  { id: 'fort', crop: 'chili', kind: 'variety', name: { fr: 'Fort' }, access: 'free', needs: {}, scores: { taste: 5, heat: 4 }, heatMaxShu: 50_000, colors: ['purple'] },
+  { id: 'inconnu', crop: 'chili', kind: 'variety', name: { fr: 'Inconnu' }, access: 'free', needs: {}, scores: { heat: 2 }, heatMaxShu: 5_000, colors: ['yellow'] },
 ];
 
 const loadData = async () => ({ varieties });

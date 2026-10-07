@@ -84,6 +84,19 @@ describe('sortCatalogue', () => {
     expect(entries.map((x) => x.id)).toEqual(['sans-note', 'bon', 'excellent']);
   });
 
+  it('trie la force par maximum SHU observé, pas par la note ni par le nom', () => {
+    const peppers = [
+      item('carolina-reaper', { heat: 5 }, { name: 'Carolina Reaper', heatMaxShu: 2_200_000 }),
+      item('pepper-x', {}, { name: 'Pepper X', heatMaxShu: 2_693_000 }),
+      item('primotalii', { heat: 5 }, { name: 'Primotalii', heatMaxShu: 2_200_000 }),
+      item('sans-mesure', { heat: 5 }, { name: 'Aardvark' }),
+    ];
+
+    expect(sortCatalogue(peppers, 'heat', (x) => x.name, 'fr').map((x) => x.id)).toEqual([
+      'pepper-x', 'carolina-reaper', 'primotalii', 'sans-mesure',
+    ]);
+  });
+
   it('trie le nom avec la locale demandée', () => {
     expect(sortCatalogue(entries, 'name', (x) => x.name, 'fr').map((x) => x.id)).toEqual(['excellent', 'bon', 'sans-note']);
   });

@@ -24,6 +24,8 @@ export type VarietyIndexEntry = {
   // budget de 150 Ko gzip pour 1 500 variétés.
   /** Autres noms du commerce (recherche § 3). */
   aliases?: string[];
+  /** Borne haute SHU retenue par la fiche, utilisée par le tri de force du catalogue. */
+  heatMaxShu?: number;
   /** Noms des formes mineures (recherche § 3). */
   forms?: string[];
   /** `fruit.color.tags` (filtre couleur § 4). */
@@ -67,6 +69,7 @@ export function buildVarietyIndex(varieties: Variety[], crops: Crop[], families:
       ...(card.tier ? { tier: card.tier } : {}),
       ...(v.level !== undefined ? { level: v.level } : {}),
       ...(v.aliases.length > 0 ? { aliases: v.aliases } : {}),
+      ...(v.chili?.scovilleShu ? { heatMaxShu: v.chili.scovilleShu.range[1] } : {}),
       ...(v.forms.length > 0 ? { forms: v.forms.map((f) => f.name) } : {}),
       ...(v.fruit?.color?.tags.length ? { colors: v.fruit.color.tags } : {}),
       ...(v.taste?.aromas?.tags.length ? { aromas: v.taste.aromas.tags } : {}),

@@ -93,11 +93,11 @@ describe('contenu', () => {
   it('construit un index léger sans les textes longs', () => {
     const idx = buildVarietyIndex(loadContent().varieties, loadContent().crops);
     const reaper = idx.find((v) => v.id === 'carolina-reaper')!;
-    expect(reaper).toMatchObject({ crop: 'chili', kind: 'variety', species: 'chinense', heightCm: [60, 100], tier: 'common' });
+    expect(reaper).toMatchObject({ crop: 'chili', kind: 'variety', species: 'chinense', heightCm: [60, 100], tier: 'common', heatMaxShu: 2_200_000 });
     expect(JSON.stringify(reaper)).not.toContain('tagline');
     // Une fiche « information seulement » n'a ni plante, ni traits, ni notes : l'index le montre.
     const info = idx.find((v) => v.id === 'pepper-x')!;
-    expect(info).toMatchObject({ kind: 'infoOnly', scores: {} });
+    expect(info).toMatchObject({ kind: 'infoOnly', scores: {}, heatMaxShu: 2_693_000 });
     expect(info.heightCm).toBeUndefined();
   });
   it('index léger : champs de filtre et de recherche (catalogue § 8)', () => {

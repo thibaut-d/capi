@@ -235,7 +235,10 @@ preuves par un script, avec un **grade** (état de la documentation, A-E) et une
   `estimated: true` et « estimé d'après X » (`lineageFallbacks`) — oui pour les rocotos, non pour
   un profil d'espèce hétérogène (baccatum). Disparaît dès qu'une observation propre existe.
 - **Force (`heat`)** : pas de fichier de preuves — le score est une tranche de `chili.scovilleShu`
-  et la fourchette SHU s'affiche à côté ; mesuré vs annoncé se dit dans les détails.
+  et la fourchette SHU s'affiche à côté ; mesuré vs annoncé se dit dans les détails. Pour le
+  **tri par force du catalogue**, on compare la borne haute SHU retenue par chaque fiche — le
+  maximum observé — et non la note dérivée de la borne basse. Le recordman n'est jamais codé en
+  dur : au 2026-10-07, Pepper X précède ainsi l'ancien record Carolina Reaper.
 - **Note personnelle** de l'utilisateur, séparée de la note catalogue : hors MVP.
 - **Précocité** (`scores.earliness`, 2026-09-19) : même mécanique, deuxième axe — définition
   « jours entre la plantation et le premier fruit mûr », chaque source garde son chiffre et sa base

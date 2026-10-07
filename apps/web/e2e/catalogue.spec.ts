@@ -51,11 +51,28 @@ test('les filtres goût 4-5 gardent les cartes statiques et isolent les données
   expect(await unknown.locator('[data-id]').count()).toBeGreaterThanOrEqual(1);
 });
 
-test('le tri par force réordonne les cartes et les filtres avancés sont accessibles', async ({ page }) => {
+test('le tri par force suit les maxima SHU observés et les filtres avancés sont accessibles', async ({ page, request }) => {
   await page.goto('/fr/varietes/');
   await page.getByRole('combobox', { name: 'Trier' }).selectOption('heat');
   await expect(page).toHaveURL(/tri=force/);
-  await expect(page.locator('[data-id="carolina-reaper"]')).toHaveCSS('order', '0');
+
+  const response = await request.get('/varieties.index.json');
+  expect(response.ok()).toBe(true);
+  const index = await response.json() as { id: string; kind: string; name: { fr: string }; heatMaxShu?: number }[];
+  const collator = new Intl.Collator('fr', { sensitivity: 'base', numeric: true });
+  const expected = index
+    .filter((entry) => entry.kind === 'variety' && entry.heatMaxShu !== undefined)
+    .sort((a, b) => b.heatMaxShu! - a.heatMaxShu! || collator.compare(a.name.fr, b.name.fr))
+    .map((entry) => entry.id);
+  const actual = await page.locator(`${full}[style*="order"]`).evaluateAll((cards) => cards
+    .map((card) => ({ id: (card as HTMLElement).dataset.id!, order: Number((card as HTMLElement).style.order) }))
+    .sort((a, b) => a.order - b.order)
+    .map((entry) => entry.id));
+  expect(actual.slice(0, expected.length)).toEqual(expected);
+
+  const pepperX = index.find((entry) => entry.id === 'pepper-x')!;
+  const reaper = index.find((entry) => entry.id === 'carolina-reaper')!;
+  expect(pepperX.heatMaxShu).toBeGreaterThan(reaper.heatMaxShu!);
   await page.getByRole('button', { name: 'Plus de filtres' }).click();
   await expect(page.getByRole('group', { name: 'Le piment' })).toBeVisible();
   await expect(page.getByRole('group', { name: 'La culture' })).toBeVisible();

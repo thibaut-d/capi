@@ -5,6 +5,8 @@ export type Level = 'low' | 'medium' | 'high';
 export type CatalogueItem = {
   id: string;
   scores: Record<string, number>;
+  /** Maximum SHU retenu par la fiche ; le tri de force ne départage pas les superhots par leur nom. */
+  heatMaxShu?: number;
   heightCm?: [number, number];
   colors?: string[];
   aromas?: string[];
@@ -88,8 +90,10 @@ export function sortCatalogue<T extends CatalogueItem>(items: T[], key: SortKey,
   const collator = new Intl.Collator(lang, { sensitivity: 'base', numeric: true });
   return [...items].sort((a, b) => {
     if (key !== 'name') {
-      const left = a.scores[key];
-      const right = b.scores[key];
+      // La note de force est une tranche calculée depuis la borne basse. Pour le tri, l'utilisateur
+      // attend au contraire le maximum observé retenu dans la fiche (décision du 2026-10-07).
+      const left = key === 'heat' ? a.heatMaxShu : a.scores[key];
+      const right = key === 'heat' ? b.heatMaxShu : b.scores[key];
       if (left === undefined && right !== undefined) return 1;
       if (left !== undefined && right === undefined) return -1;
       if (left !== undefined && right !== undefined && left !== right) return right - left;
