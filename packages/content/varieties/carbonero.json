@@ -1,0 +1,313 @@
+{
+  "id": "carbonero",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Carbonero",
+    "en": "Carbonero"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Un croisement complexe créé en Floride"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "200 000 – 400 000 SHU annoncés (Tummelsta Chili, ChiliLovers.nu (Heat & Smoke AB), Ferme du Bois Taillis)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/carbonero/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-carbonero-orange/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/carbonero-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/carbonero/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/carbonero",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/16497749/piment-carbonero-graines",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/orange-carbonero-chilliseeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/sherwoods-carbonero-c-chinense",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/white-carbonero-chilli-seeds/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        200000,
+        400000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            350000,
+            400000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            200000,
+            350000
+          ]
+        },
+        {
+          "supplierId": "boistaillis",
+          "range": [
+            350000,
+            350000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "subtitle": {
+    "fr": "Le superhot orange de Tony Sherwood"
+  },
+  "tagline": {
+    "fr": "Fruité, doux et citronné malgré sa forte chaleur."
+  },
+  "plant": {
+    "heightCm": {
+      "text": {
+        "fr": "Environ 1 m"
+      },
+      "range": [
+        90,
+        110
+      ]
+    },
+    "habit": {
+      "text": {
+        "fr": "Port ramifié, précoce et productif"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → orange"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Ridé et allongé"
+      },
+      "tags": [
+        "wrinkled",
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité • doux • agrume"
+      },
+      "tags": [
+        "fruity",
+        "sweet",
+        "citrus"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Floride, États-Unis."
+    },
+    "originPoint": {
+      "lat": 28,
+      "lon": -82
+    },
+    "breeder": {
+      "fr": "Tony Sherwood"
+    }
+  },
+  "forms": [
+    {
+      "name": "Carbonero Red",
+      "color": "red",
+      "suppliers": [
+        "svenskafron"
+      ]
+    },
+    {
+      "name": "Carbonero Yellow",
+      "color": "yellow",
+      "suppliers": [
+        "peperhof"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tummelsta Chili — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-chinense/carbonero/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Peperhof — fiche semence",
+      "url": "https://peperhof.be/product/zaden-carbonero-orange/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "ChiliLovers — fiche semence",
+      "url": "https://chililovers.nu/produkt/carbonero-2/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Svenskafrön — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/carbonero/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Gorol Chilli — fiche semence",
+      "url": "https://www.gorolchilli.cz/eshop/carbonero",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Ferme du Bois Taillis — fiche semence",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/16497749/piment-carbonero-graines",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Pepperworld — fiche semence",
+      "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/orange-carbonero-chilliseeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Bjarne's — fiche semence",
+      "url": "https://www.barney.dk/products/sherwoods-carbonero-c-chinense",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Red Dragon Seeds — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/white-carbonero-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Carbonero — Pepperseeds.eu",
+      "url": "https://www.pepperseeds.eu/carbonero/",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "id": "chiltepin",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Chiltepin",
+    "en": "Chiltepin"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Ancêtre sauvage des piments domestiqués"
+      }
+    }
+  ],
+  "aliases": [
+    "Tepin"
+  ],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 4,
+      "label": {
+        "fr": "Très bon"
+      },
+      "why": {
+        "fr": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia, Slow Food Foundation (Ark of Taste))"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation"
+      },
+      "estimated": false
+    },
+    "ease": {
+      "score": 4,
+      "label": {
+        "fr": "Facile ~"
+      },
+      "why": {
+        "fr": "4~ — Facile · espèce annuum (4)"
+      },
+      "grade": "E",
+      "caveat": {
+        "fr": "note d'espèce (~)"
+      },
+      "estimated": false
+    },
+    "smallContainer": {
+      "score": 4,
+      "label": {
+        "fr": "Petit pot ~"
+      },
+      "why": {
+        "fr": "4~ — Petit pot · estimé d'après l'espèce et la taille du fruit (annuum, fruits small)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété"
+      },
+      "estimated": false
+    },
+    "pruning": {
+      "score": 4,
+      "label": {
+        "fr": "Tient bas ~"
+      },
+      "why": {
+        "fr": "4~ — Tient bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits small)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU annoncés (Tummelsta Chili, ChiliLovers.nu (Heat & Smoke AB), Chilibaron, Graines Baumaux)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/chiltepin/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/chiltepin-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/chiltepin-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/chiltepin/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/chiltepin-cappuccino-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/tepin",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/tepin-chiltepin-chilli",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/chiltepin-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/chiltepin",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/306522-piment-tepin-c-annum.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            50000,
+            100000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            50000,
+            100000
+          ]
+        },
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            50000,
+            100000
+          ]
+        },
+        {
+          "supplierId": "baumaux",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "subtitle": {
+    "fr": "Le minuscule piment sauvage du Mexique"
+  },
+  "tagline": {
+    "fr": "Une chaleur très vive, brève, dans un fruit gros comme un pois."
+  },
+  "plant": {
+    "heightCm": {
+      "text": {
+        "fr": "Environ 1 m, jusqu’à 3 m en conditions favorables"
+      },
+      "range": [
+        100,
+        300
+      ]
+    },
+    "habit": {
+      "text": {
+        "fr": "Arbuste ramifié"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Petit fruit rond"
+      },
+      "range": [
+        0.6,
+        1
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Rond et dressé"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fumé"
+      },
+      "tags": [
+        "smoky"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur intense qui arrive et disparaît vite"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsas et condiments"
+      },
+      "tags": [
+        "sauce",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "frostTolerance": {
+      "level": "light",
+      "minC": -4
+    },
+    "perennial": {
+      "value": true
+    }
+  },
+  "evidence": {
+    "frostSurvival": {
+      "grade": "B",
+      "minObservedC": -7,
+      "reliableRangeC": [
+        -4,
+        0
+      ],
+      "regrowthFromBase": true,
+      "observations": [
+        "obs-chiltepin-stevens-arizona",
+        "obs-tepin-hotpain-harald13",
+        "obs-chiltepin-nss-not-frost-tolerant",
+        "obs-chiltepin-barboza-habitat",
+        "obs-chiltepin-kraft-2014-niche",
+        "obs-chiltepin-martinez-2023-niche",
+        "obs-chiltepin-usda-fs"
+      ],
+      "caveat": {
+        "fr": "Le feuillage gèle dès le premier gel ; la souche ne repart que si le gel reste bref et que le sol ne gèle pas."
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Mexique et sud des États-Unis ; forme sauvage présente jusqu’en Amérique du Sud."
+    },
+    "originPoint": {
+      "lat": 24,
+      "lon": -102
+    }
+  },
+  "forms": [
+    {
+      "name": "Chiltepin Amarillo",
+      "color": "yellow",
+      "suppliers": [
+        "chilibaron",
+        "svenskafron",
+        "reddragon"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tummelsta Chili — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-annuum/chiltepin/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Chilibaron — fiche semence",
+      "url": "https://chilibaron.ch/produkt/chiltepin-chilisamen-2/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "ChiliLovers — fiche semence",
+      "url": "https://chililovers.nu/produkt/chiltepin-2/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Svenskafrön — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/chiltepin/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Red Dragon Seeds — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/chiltepin-cappuccino-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "South Devon Chilli Farm — fiche semence",
+      "url": "https://southdevonchillifarm.co.uk/products/tepin",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Bjarne's — fiche semence",
+      "url": "https://www.barney.dk/products/tepin-chiltepin-chilli",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Pepperworld — fiche semence",
+      "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/chiltepin-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Passion Piment — fiche semence",
+      "url": "https://www.passionpiment.com/product-page/chiltepin",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Graines Baumaux — fiche semence",
+      "url": "https://www.graines-baumaux.fr/306522-piment-tepin-c-annum.html",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Barboza et al. 2022 — Capsicum annuum var. glabriusculum",
+      "url": "https://tb.plazi.org/GgServer/html/CB90C56DE0B72D576A574508828F1411",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit.sizeCm",
+        "identity",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Capsicum annuum var. glabriusculum — Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Capsicum_annuum_var._glabriusculum",
+      "supports": [
+        "plant",
+        "traits.perennial",
+        "taste"
+      ]
+    },
+    {
+      "title": "Chiltepin — Slow Food Ark of Taste",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/chiltepin/",
+      "supports": [
+        "taste"
+      ]
+    },
+    {
+      "title": "Del Rio Chiltepin — Native Seeds/SEARCH",
+      "url": "https://www.nativeseeds.org/pages/del-rio-chiltepin",
+      "supports": [
+        "traits.frostTolerance",
+        "evidence.frostSurvival"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "id": "diavolicchio-calabrese",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Diavolicchio Calabrese",
+    "en": "Diavolicchio Calabrese"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un pilier de la cuisine calabraise"
+      }
+    }
+  ],
+  "aliases": [
+    "Diavolicchio di Diamante"
+  ],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 3,
+      "label": {
+        "fr": "Bon"
+      },
+      "why": {
+        "fr": "3 — Bon · site spécialisé (Chili Pepper Madness, My Chilli Garden)"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation"
+      },
+      "estimated": false
+    },
+    "ease": {
+      "score": 4,
+      "label": {
+        "fr": "Facile"
+      },
+      "why": {
+        "fr": "4 — Facile · espèce annuum (4) · témoignages indépendants favorables (My Chilli Garden) +1"
+      },
+      "grade": "C",
+      "caveat": {
+        "fr": "un seul témoignage indépendant (My Chilli Garden)"
+      },
+      "estimated": false
+    },
+    "productivity": {
+      "score": 4,
+      "label": {
+        "fr": "Productif"
+      },
+      "why": {
+        "fr": "4 — Productif · tendance « productif » (My Chilli Garden)"
+      },
+      "grade": "C",
+      "caveat": {
+        "fr": "aucun comptage, seulement une tendance"
+      },
+      "estimated": false
+    },
+    "smallContainer": {
+      "score": 4,
+      "label": {
+        "fr": "Petit pot ~"
+      },
+      "why": {
+        "fr": "4~ — Petit pot · estimé d'après l'espèce et la taille du fruit (annuum, fruits small)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété"
+      },
+      "estimated": false
+    },
+    "pruning": {
+      "score": 4,
+      "label": {
+        "fr": "Tient bas ~"
+      },
+      "why": {
+        "fr": "4~ — Tient bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits small)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 50 000 SHU annoncés (Inferno Peppers, Ferme du Bois Taillis, CoqHot, Bjarne's frø og planter, Graines Baumaux)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "landrace",
+    "suppliers": [
+      {
+        "id": "inferno",
+        "role": "producer",
+        "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-calabrese",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "laboiteagraines",
+        "role": "producer",
+        "url": "https://www.laboiteagraines.com/boutique/legumes/piments/piment-de-calabrese-bio/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "engrainetoi",
+        "role": "reseller",
+        "url": "https://www.engrainetoi.com/piment/1089-1928-graines-piment-diavolicchio-calabrese-seeds.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/16497169/piment-calabrese-graines",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/diavolicchio-calabrese/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/diavolicchio-calabrese-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/diavolicchio-calabrese-c-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/305995-piment-diavolicchio-calabrese-ou-petit-diable-calabrais.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "ruhlemanns",
+        "role": "producer",
+        "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/peperoncino-diavolicchio-calabrese-saatgut",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "inferno",
+          "range": [
+            40000,
+            40000
+          ]
+        },
+        {
+          "supplierId": "boistaillis",
+          "range": [
+            5000,
+            5000
+          ]
+        },
+        {
+          "supplierId": "coqhot",
+          "range": [
+            15000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            30000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "baumaux",
+          "range": [
+            50000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "subtitle": {
+    "fr": "Le petit piment dressé de Calabre"
+  },
+  "tagline": {
+    "fr": "Fruité et fumé pour huile, flocons et ’nduja."
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Port compact et buissonnant"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petit cône dressé"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité • fumé"
+      },
+      "tags": [
+        "fruity",
+        "smoky"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Huile, flocons, ’nduja, pâtes et sauces"
+      },
+      "tags": [
+        "oil",
+        "flakes",
+        "cooked",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Calabre, Italie."
+    },
+    "originPoint": {
+      "lat": 39,
+      "lon": 16.5
+    }
+  },
+  "forms": [],
+  "sources": [
+    {
+      "title": "Inferno Peppers — fiche semence",
+      "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-calabrese",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "laboiteagraines — fiche semence",
+      "url": "https://www.laboiteagraines.com/boutique/legumes/piments/piment-de-calabrese-bio/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "engrainetoi — fiche semence",
+      "url": "https://www.engrainetoi.com/piment/1089-1928-graines-piment-diavolicchio-calabrese-seeds.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Ferme du Bois Taillis — fiche semence",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/16497169/piment-calabrese-graines",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "CoqHot — fiche semence",
+      "url": "https://www.coqhot.com/shop/diavolicchio-calabrese/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Red Dragon Seeds — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/diavolicchio-calabrese-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Bjarne's — fiche semence",
+      "url": "https://www.barney.dk/products/diavolicchio-calabrese-c-annuum",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Graines Baumaux — fiche semence",
+      "url": "https://www.graines-baumaux.fr/305995-piment-diavolicchio-calabrese-ou-petit-diable-calabrais.html",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "ruhlemanns — fiche semence",
+      "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/peperoncino-diavolicchio-calabrese-saatgut",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Calabrian Chili — Chili Pepper Madness",
+      "url": "https://www.chilipeppermadness.com/chili-pepper-types/calabrian-chili/",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "highlights",
+        "aliases",
+        "fruit",
+        "taste",
+        "identity",
+        "market.stability",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Diavolicchio Calabrese — My Chilli Garden",
+      "url": "https://mychilligarden.com/diavolicchio-calabrese/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "chili.species"
+      ]
+    }
+  ]
+}

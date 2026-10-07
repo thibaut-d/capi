@@ -33,3 +33,30 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   de 40 000 SHU, tandis que la forme Chocolate élargit la plage technique à 50 000 SHU ; à corriger
   dans la génération des notes, pas à la main dans la fiche
 - Arrêt : non
+
+## Lot 3 — 2026-10-07 — priorité 1 — arrêté au contrôle
+
+- Fiches saines livrées : chiltepin, death-spiral, fidalgo-roxa, jamaican-hot, pasilla-bajio,
+  peppapeach, pepperoncini, purple-ufo, ring-of-fire, sweet-banana, 7-pot-primo,
+  aji-challuaruro, basket-of-fire, borg-9, carbonero, devils-tongue,
+  diavolicchio-calabrese, dorset-naga
+- Fiches retenues hors commit : lemon-starrburst, bhut-orange-copenhagen
+- Contrôle : lemon-starrburst (2 FAIT NON SOURCÉ, 3 ERREURS), bhut-orange-copenhagen
+  (1 FAIT NON SOURCÉ, 3 ERREURS) ; les deux fiches de l'échantillon portent au moins une anomalie,
+  donc le critère d'arrêt du § 3.3 s'applique
+- Lemon Starrburst : plage indépendante 100 000–200 000 SHU et provenance à préférer aux valeurs
+  vendeurs ; « ridée » absent des sources ; Texas non établi par une URL source
+- Bhut Orange Copenhagen : provenance SHU indépendante à distinguer des vendeurs, plage Gorol
+  900 000–1 200 000 SHU absente, forme non allongée selon Gorol, justification de la convention
+  `transplant` incomplète, alias BOC non établi par une source
+- Semenciers écartés : Sea Spring Seeds sur basket-of-fire — sa page « Fire » décrit un habanero
+  distinct et ne documente pas Basket of Fire
+- À relier (variante sans fiche parente) : aucune
+- Pages produit ouvertes pendant le contrôle : Tummelsta Lemon Starrburst, Gorol Bhut Orange
+  Copenhagen
+- Cas non tranchés : aucun ; les règles existent dans REDACTION § 3.10, mais leur application a
+  échoué sur les deux fiches échantillonnées
+- Gate avant contrôle : validation de contenu (0 erreur, 0 valeur sans provenance), lint,
+  typecheck, 545 tests et build web verts ; contrôle des identifiants vert
+- Progression validée : priorité 1, 65 / 382 fiches (47 avant le lot + 18 livrées)
+- Arrêt : oui — aucun lot suivant avant reprise et correction séparée des deux fiches retenues

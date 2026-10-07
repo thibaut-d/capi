@@ -1,0 +1,386 @@
+{
+  "id": "ring-of-fire",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ring Of Fire",
+    "en": "Ring Of Fire"
+  },
+  "highlights": [
+    {
+      "icon": "early",
+      "text": {
+        "fr": "Un cayenne sélectionné pour sa précocité"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "ease": {
+      "score": 4,
+      "label": {
+        "fr": "Facile ~"
+      },
+      "why": {
+        "fr": "4~ — Facile · espèce annuum (4)"
+      },
+      "grade": "E",
+      "caveat": {
+        "fr": "note d'espèce (~)"
+      },
+      "estimated": false
+    },
+    "smallContainer": {
+      "score": 4,
+      "label": {
+        "fr": "Petit pot"
+      },
+      "why": {
+        "fr": "4 — Petit pot · fruits mûrs en 5 L (Spicemad)"
+      },
+      "grade": "B",
+      "caveat": null,
+      "estimated": false
+    },
+    "pruning": {
+      "score": 2,
+      "label": {
+        "fr": "Difficile à tenir bas ~"
+      },
+      "why": {
+        "fr": "2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "40 000 – 90 000 SHU annoncés (Tummelsta Chili, ChilliChump Seeds, ChiliLovers.nu (Heat & Smoke AB), South Devon Chilli Farm, Gorol Chilli, Victoriana Nursery Gardens)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/ring-of-fire/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chillichump",
+        "role": "producer",
+        "url": "https://chillichumpseeds.com/s/ring-of-fire/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 9
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/ring-of-fire-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/ring-of-fire/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/ring-of-fire-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/ring-of-fire",
+        "seen": "2026-09-22",
+        "bestsellerRank": 4
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/ring-of-fire",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "kweek",
+        "role": "producer",
+        "url": "https://kwekerijkweek.be/products/peper-ring-of-fire-zaden",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/rings-of-fire",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Ring-Of-Fire/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        40000,
+        90000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            50000,
+            90000
+          ]
+        },
+        {
+          "supplierId": "chillichump",
+          "range": [
+            90000,
+            90000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            50000,
+            60000
+          ]
+        },
+        {
+          "supplierId": "southdevon",
+          "range": [
+            70000,
+            80000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            40000,
+            70000
+          ]
+        },
+        {
+          "supplierId": "victoriana",
+          "range": [
+            70000,
+            80000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "subtitle": {
+    "fr": "Un cayenne précoce et très fort"
+  },
+  "tagline": {
+    "fr": "De longues gousses rouges pour sécher et cuisiner."
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Port dressé et productif"
+      },
+      "tag": "upright"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Long et fin"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Végétal"
+      },
+      "tags": [
+        "vegetal"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Séchage, poudre et cuisine"
+      },
+      "tags": [
+        "drying",
+        "powder",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "evidence": {
+    "windowProduction": {
+      "grade": "B",
+      "events": [
+        "F",
+        "N",
+        "G",
+        "M"
+      ],
+      "winterEvidence": "none",
+      "observations": [
+        "obs-ring-of-fire-spicemad-2022-2025"
+      ],
+      "caveat": {
+        "fr": "Trois saisons documentées par un même cultivateur sur une fenêtre du nord du pays de Galles."
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Sélection horticole britannique."
+    }
+  },
+  "forms": [],
+  "sources": [
+    {
+      "title": "Tummelsta Chili — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-annuum/ring-of-fire/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "ChilliChump Seeds — fiche semence",
+      "url": "https://chillichumpseeds.com/s/ring-of-fire/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "ChiliLovers — fiche semence",
+      "url": "https://chililovers.nu/produkt/ring-of-fire-2/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Svenskafrön — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/ring-of-fire/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Red Dragon Seeds — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/ring-of-fire-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "South Devon Chilli Farm — fiche semence",
+      "url": "https://southdevonchillifarm.co.uk/products/ring-of-fire",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Bjarne's — fiche semence",
+      "url": "https://www.barney.dk/products/ring-of-fire",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "kweek — fiche semence",
+      "url": "https://kwekerijkweek.be/products/peper-ring-of-fire-zaden",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Gorol Chilli — fiche semence",
+      "url": "https://www.gorolchilli.cz/eshop/rings-of-fire",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Victoriana Nursery — fiche semence",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Ring-Of-Fire/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Ring of Fire — South Devon Chilli Farm",
+      "url": "https://southdevonchillifarm.co.uk/products/ring-of-fire",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "highlights",
+        "fruit",
+        "taste"
+      ]
+    },
+    {
+      "title": "Ring of Fire — ChilliChump Seeds",
+      "url": "https://chillichumpseeds.com/product/ring-of-fire/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste"
+      ]
+    }
+  ]
+}
