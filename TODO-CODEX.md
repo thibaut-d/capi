@@ -265,6 +265,13 @@ une observation ajoutée ; Guindilla de Ibarra passe de C à B, score 3 inchang�
 témoignage ne décrit pas le goût du fruit cru. Les autres recherches n’ont pas livré
 de couple culture et dégustation assez sûr pour entrer au calcul.
 
+Quinzième passe : un nouveau cultivateur de 7 Pot Bubblegum apprécie ses fruits rouges et
+chocolat ainsi que leur arrière-goût. Le fil Reddit a été ouvert et lu ; une observation
+ajoutée. Le score reste 2 C : le moteur regroupe les témoignages du même forum sous un
+seul éditeur indépendant. Les recherches dans d’autres communautés n’ont pas produit de
+dégustation attribuable avec certitude à cette lignée ; une identification contestée et
+un hybride ont été écartés.
+
 ### Ce qu'on ne fait pas
 
 - Pas de note écrite à la main, nulle part : la note sort du script.
