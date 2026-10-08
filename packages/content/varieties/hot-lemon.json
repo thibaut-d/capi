@@ -1,0 +1,265 @@
+{
+  "id": "hot-lemon",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Hot Lemon",
+    "en": "Hot Lemon"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Un goût nettement citronné"
+      }
+    }
+  ],
+  "aliases": [
+    "Semi Hot Lemon"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU donnés par Wikipédia"
+      },
+      "grade": "E",
+      "caveat": {
+        "fr": "fourchette horticole non mesurée ; Tummelsta annonce dès 15 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "landrace",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/hot-lemon/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/hot-lemon/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 9
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/hot-lemon/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/81-semi-hot-lemon-drop.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "labonnegraine",
+        "role": "reseller",
+        "url": "https://www.labonnegraine.com/graines-piments/1863-piment-hot-lemon.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/16497200/piment-hot-lemon-graines",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "estimated",
+      "why": {
+        "fr": "Fourchette non mesurée publiée par Wikipédia à partir de références horticoles."
+      },
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            15000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "boistaillis",
+          "range": [
+            15000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "subtitle": {
+    "fr": "Le nom commercial du Lemon Drop"
+  },
+  "tagline": {
+    "fr": "Un long baccatum jaune au parfum citronné."
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        200
+      ]
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → jaune vif"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "6 – 8 cm"
+      },
+      "range": [
+        6,
+        8
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Conique, légèrement ridé"
+      },
+      "tags": [
+        "cone",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Citron • fruité"
+      },
+      "tags": [
+        "citrus",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Piquant soutenu"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais • sauces"
+      },
+      "tags": [
+        "fresh",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Pérou."
+    }
+  },
+  "forms": [],
+  "sources": [
+    {
+      "title": "tummelsta — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-baccatum/hot-lemon/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "chililovers — fiche semence",
+      "url": "https://chililovers.nu/produkt/hot-lemon/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "svenskafron — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/hot-lemon/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "diavolopiccante — fiche semence",
+      "url": "https://diavolopiccante.it/semi-peperoncino/81-semi-hot-lemon-drop.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "labonnegraine — fiche semence",
+      "url": "https://www.labonnegraine.com/graines-piments/1863-piment-hot-lemon.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "boistaillis — fiche semence",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/16497200/piment-hot-lemon-graines",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Lemon drop pepper — Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Lemon_drop_pepper",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.stability"
+      ]
+    }
+  ]
+}

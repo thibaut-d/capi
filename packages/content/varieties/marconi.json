@@ -1,0 +1,366 @@
+{
+  "id": "marconi",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Marconi",
+    "en": "Marconi"
+  },
+  "highlights": [
+    {
+      "icon": "award",
+      "text": {
+        "fr": "Giant Marconi primé en 2001"
+      }
+    }
+  ],
+  "aliases": [
+    "Marconi Red",
+    "Marconi Golden"
+  ],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 4,
+      "label": {
+        "fr": "Très bon"
+      },
+      "why": {
+        "fr": "4 — Très bon · patrimoine ou cuisine de référence (All-America Selections (jury d'essais indépendants)) · site spécialisé (Pepper Geek)"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation"
+      },
+      "estimated": false
+    },
+    "earliness": {
+      "score": 4,
+      "label": {
+        "fr": "Précoce"
+      },
+      "why": {
+        "fr": "4 — Précoce · ≈ 72 j plantation → mûr (médiane de 1 chiffre)"
+      },
+      "grade": "A",
+      "caveat": {
+        "fr": "base non dite"
+      },
+      "estimated": false
+    },
+    "ease": {
+      "score": 4,
+      "label": {
+        "fr": "Facile"
+      },
+      "why": {
+        "fr": "4 — Facile · espèce annuum (4) · témoignages indépendants favorables (All-America Selections (jury d'essais indépendants)) +1"
+      },
+      "grade": "C",
+      "caveat": {
+        "fr": "un seul témoignage indépendant (All-America Selections (jury d'essais indépendants))"
+      },
+      "estimated": false
+    },
+    "smallContainer": {
+      "score": 2,
+      "label": {
+        "fr": "Gros pot ~"
+      },
+      "why": {
+        "fr": "2~ — Gros pot · estimé d'après l'espèce et la taille du fruit (annuum, fruits large)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété"
+      },
+      "estimated": false
+    },
+    "pruning": {
+      "score": 1,
+      "label": {
+        "fr": "Pas fait pour ça ~"
+      },
+      "why": {
+        "fr": "1~ — Pas fait pour ça · estimé d'après l'espèce et la taille du fruit (annuum, fruits large)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 100 SHU annoncés par Tummelsta pour les formes Golden et Red"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres d’un vendeur, jamais mesurés"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/marconi-golden/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/marconi-red/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/marconi-golden/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/marconi-red-sweet-pepper-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "kweek",
+        "role": "producer",
+        "url": "https://kwekerijkweek.be/products/paprika-marconi-red-zaden",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Sweet-Pepper-Seed-Marconi/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/f4-salanga-marconi-purple-c-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "sowdiverse",
+        "role": "producer",
+        "url": "https://sowdiverse.ie/products/red-marconi-pepper",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false,
+    "scovilleShu": {
+      "range": [
+        0,
+        100
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            0,
+            100
+          ]
+        }
+      ]
+    }
+  },
+  "subtitle": {
+    "fr": "Le grand piment doux italien"
+  },
+  "tagline": {
+    "fr": "Jusqu’à 30 cm pour griller et farcir."
+  },
+  "plant": {},
+  "fruit": {
+    "sizeCm": {
+      "text": {
+        "fr": "Jusqu’à 30 cm"
+      },
+      "range": [
+        1,
+        30
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Longueur maximale annoncée par Tummelsta."
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Très long, à paroi moyenne"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucré"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Doux"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Grillé • farci"
+      },
+      "tags": [
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Italie."
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Italie"
+      },
+      "refCity": "Naples",
+      "zone": 1
+    }
+  },
+  "forms": [
+    {
+      "name": "Marconi Golden",
+      "color": "yellow",
+      "suppliers": [
+        "tummelsta",
+        "chililovers",
+        "svenskafron"
+      ]
+    },
+    {
+      "name": "Marconi Red",
+      "color": "red",
+      "suppliers": [
+        "tummelsta",
+        "chililovers",
+        "svenskafron",
+        "reddragon",
+        "kweek"
+      ]
+    },
+    {
+      "name": "Marconi Purple",
+      "color": "purple",
+      "suppliers": [
+        "chililovers",
+        "bjarnes"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "tummelsta — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-annuum/marconi-golden/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "chililovers — fiche semence",
+      "url": "https://chililovers.nu/produkt/marconi-red/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "svenskafron — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/marconi-golden/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "reddragon — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/marconi-red-sweet-pepper-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "kweek — fiche semence",
+      "url": "https://kwekerijkweek.be/products/paprika-marconi-red-zaden",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "victoriana — fiche semence",
+      "url": "https://victoriananursery.co.uk/Sweet-Pepper-Seed-Marconi/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "bjarnes — fiche semence",
+      "url": "https://www.barney.dk/products/f4-salanga-marconi-purple-c-annuum",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "sowdiverse — fiche semence",
+      "url": "https://sowdiverse.ie/products/red-marconi-pepper",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Marconi Red — Tummelsta Chili",
+      "url": "https://tummelstachili.com/capsicum-annuum/marconi-red/",
+      "supports": [
+        "market.suppliers",
+        "subtitle",
+        "tagline",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Pepper Giant Marconi F1 — All-America Selections",
+      "url": "https://all-americaselections.org/product/pepper-giant-marconi/",
+      "supports": [
+        "highlights",
+        "plant",
+        "taste"
+      ]
+    }
+  ]
+}

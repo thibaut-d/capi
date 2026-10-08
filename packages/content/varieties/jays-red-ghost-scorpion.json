@@ -1,0 +1,293 @@
+{
+  "id": "jays-red-ghost-scorpion",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Jay's Red Ghost Scorpion",
+    "en": "Jay's Red Ghost Scorpion"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Le croisement stabilisé de Jay Weaver"
+      }
+    }
+  ],
+  "aliases": [
+    "Jays Red Ghost Scorpion"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "950 000 – 1 200 000 SHU annoncés par les vendeurs de la forme rouge"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Tyler Farms annonce 800 000 à 1 100 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "stable",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/jays-red-ghost-scorpion-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/jays-red-ghost-scorpion-2-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/jays-red-ghost-scorpion-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/jays-red-ghost-scorpion-c-chinense",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/jays-red-ghost-scorpion",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/jays-ghost-scorpion-red/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/jays-ghost-scorpion-red/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-jays-orange-ghost-scorpion/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        950000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            950000,
+            950000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1000000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "subtitle": {
+    "fr": "Ghost et Trinidad Scorpion réunis"
+  },
+  "tagline": {
+    "fr": "Un superhot rouge aux formes tourmentées."
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge vif"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Bosselé, parfois à queue"
+      },
+      "tags": [
+        "wrinkled",
+        "scorpionTail"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, type Ghost"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Brûlure extrême"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces extrêmes"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Pennsylvanie, États-Unis."
+    },
+    "breeder": {
+      "fr": "Jay Weaver"
+    }
+  },
+  "forms": [
+    {
+      "name": "Jay's Ghost Scorpion Chocolate",
+      "color": "chocolate",
+      "suppliers": [
+        "chililovers"
+      ]
+    },
+    {
+      "name": "Jay's Orange Ghost Scorpion",
+      "color": "orange",
+      "suppliers": [
+        "peperhof",
+        "reddragon"
+      ]
+    },
+    {
+      "name": "Jay's White Ghost Scorpion",
+      "color": "white",
+      "suppliers": [
+        "tummelsta",
+        "svenskafron",
+        "reddragon"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "chilibaron — fiche semence",
+      "url": "https://chilibaron.ch/produkt/jays-red-ghost-scorpion-chilisamen-2/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "chililovers — fiche semence",
+      "url": "https://chililovers.nu/produkt/jays-red-ghost-scorpion-2-2/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "reddragon — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/jays-red-ghost-scorpion-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "bjarnes — fiche semence",
+      "url": "https://www.barney.dk/products/jays-red-ghost-scorpion-c-chinense",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "gorol — fiche semence",
+      "url": "https://www.gorolchilli.cz/eshop/jays-red-ghost-scorpion",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "tummelsta — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-chinense/jays-ghost-scorpion-red/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "svenskafron — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/jays-ghost-scorpion-red/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "peperhof — fiche semence",
+      "url": "https://peperhof.be/product/zaden-jays-orange-ghost-scorpion/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Jay's Red Ghost Scorpion Pepper Seeds — Tyler Farms",
+      "url": "https://tyler-farms.com/jays-red-ghost-scorpion-pepper-seeds/",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "highlights",
+        "fruit",
+        "taste",
+        "identity"
+      ]
+    },
+    {
+      "title": "Jay's Peach Ghost Scorpion Pepper — Pepper Geek",
+      "url": "https://peppergeek.com/jays-peach-ghost-scorpion-pepper/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "identity",
+        "market.stability"
+      ]
+    }
+  ]
+}

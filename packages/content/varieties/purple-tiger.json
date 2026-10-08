@@ -1,0 +1,306 @@
+{
+  "id": "purple-tiger",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Purple Tiger",
+    "en": "Purple Tiger"
+  },
+  "highlights": [
+    {
+      "icon": "window",
+      "text": {
+        "fr": "Nouaison hivernale observée en fenêtre"
+      }
+    }
+  ],
+  "aliases": [
+    "Trifetti",
+    "Variegata Purple Tiger"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 500 – 50 000 SHU annoncés (South Devon Chilli Farm, Tummelsta Chili, Ferme du Bois Taillis, ChiliLovers.nu (Heat & Smoke AB))"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/purple-tiger-chilisamen/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/purple-tiger",
+        "seen": "2026-09-22",
+        "bestsellerRank": 36
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/purple-tiger",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainesdefolie",
+        "role": "reseller",
+        "url": "https://grainesdefolie.com/piments/3655-4579-piment-purple-tiger-bio.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/purple-tiger-x-candy-cane/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/purple-tiger-x-candy-cane/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/purple-tiger-trifetti-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/20556683/piment-purple-tiger-feuillage-panache",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/variegata-2/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        1500,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            5000,
+            5000
+          ]
+        },
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            1500,
+            1500
+          ]
+        },
+        {
+          "supplierId": "boistaillis",
+          "range": [
+            5000,
+            10000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            40000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "subtitle": {
+    "fr": "Le piment panaché de rebord de fenêtre"
+  },
+  "tagline": {
+    "fr": "Un feuillage spectaculaire et des fruits violets."
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        30
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Hauteur annoncée par South Devon Chilli Farm."
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Feuillage panaché"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet → rouge"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 2 cm"
+      },
+      "range": [
+        2,
+        2
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Taille annoncée par South Devon Chilli Farm."
+      }
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine non établie par les sources."
+    }
+  },
+  "forms": [],
+  "evidence": {
+    "windowProduction": {
+      "grade": "B",
+      "events": [
+        "F",
+        "N"
+      ],
+      "winterEvidence": "newFruitSet",
+      "observations": [
+        "obs-purple-tiger-clef-winter",
+        "obs-purple-tiger-southdevon-claim"
+      ],
+      "caveat": {
+        "fr": "La meilleure preuve hivernale repose sur un cultivateur."
+      }
+    }
+  },
+  "sources": [
+    {
+      "title": "chilibaron — fiche semence",
+      "url": "https://chilibaron.ch/produkt/purple-tiger-chilisamen/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Purple Tiger — South Devon Chilli Farm",
+      "url": "https://southdevonchillifarm.co.uk/products/purple-tiger",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "evidence.windowProduction"
+      ]
+    },
+    {
+      "title": "bjarnes — fiche semence",
+      "url": "https://www.barney.dk/products/purple-tiger",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "grainesdefolie — fiche semence",
+      "url": "https://grainesdefolie.com/piments/3655-4579-piment-purple-tiger-bio.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "tummelsta — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-annuum/purple-tiger-x-candy-cane/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "svenskafron — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/purple-tiger-x-candy-cane/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "reddragon — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/purple-tiger-trifetti-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "boistaillis — fiche semence",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/20556683/piment-purple-tiger-feuillage-panache",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "chililovers — fiche semence",
+      "url": "https://chililovers.nu/produkt/variegata-2/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Clef — forum Hot-Pain",
+      "url": "https://chiliforum.hot-pain.de/threads/welche-sorte-ist-besonders-gut-fuer-die-fensterbank.16466/",
+      "supports": [
+        "highlights",
+        "evidence.windowProduction"
+      ]
+    }
+  ]
+}

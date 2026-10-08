@@ -72,3 +72,35 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   build web verts
 - Progression validée : priorité 1, 67 / 382 fiches
 - Arrêt levé : oui ; le lot 3 est complet
+
+## Lot 4 — 2026-10-08 — priorité 1 — arrêté au contrôle
+
+- Fiches saines livrées : explosive-ember, golden-nugget, hot-lemon,
+  jays-red-ghost-scorpion, numex-suave-orange, pequin, purple-tiger, santa-fe-grande,
+  7-pot-chaguanas, aji-omnicolor, bahamian-goat, big-yellow-mama, candlelight-mutant, etna,
+  goronong, guajillo, jimmy-nardello, marconi
+- Fiches retenues hors commit : numex-big-jim, erotica
+- Contrôle : numex-big-jim (1 FAIT NON SOURCÉ signalé, 2 ERREURS), erotica
+  (1 FAIT NON SOURCÉ signalé, 1 ERREUR) ; les deux fiches de l’échantillon portent au moins une
+  erreur, donc le critère d’arrêt du § 3.3 s’applique. Les deux signalements sur
+  `market.stability: "unknown"` ne sont pas retenus comme faits : ce champ obligatoire exprime
+  précisément l’absence de stabilité documentée.
+- NuMex Big Jim : Tummelsta annonce 500–3 500 SHU, pas une valeur ponctuelle de 3 500 SHU ; la
+  fiche South Devon citée décrit NuMex 6-4, une autre variété, et doit être écartée.
+- Erotica : Pepper Guru attribue la découverte à Massimo Biagi, pas l’obtention ; le champ
+  `identity.breeder` doit rester absent.
+- Corrections préparées mais retenues hors commit : plage Tummelsta corrigée, NuMex 6-4 écarté,
+  attribution d’obtenteur retirée.
+- Semenciers écartés : Red Dragon Seeds, Bjarne’s et Gorol sur hot-lemon (Habanero Hot Lemon,
+  *C. chinense*, distinct) ; Ferme du Bois Taillis sur jays-red-ghost-scorpion (Red Ghost non
+  attribué à Jay Weaver) ; Tummelsta sur pequin (Duke Pequin distinct) ; Kweek, Red Dragon Seeds et
+  Passion Piment sur candlelight-mutant (Candlelight, Mutant X ou « Mutant » non attribué à cette
+  lignée) ; EngraineToi sur etna (Etna F1 distinct) ; South Devon sur numex-big-jim (NuMex 6-4).
+- À relier (variante sans fiche parente) : aucune
+- Pages produit ouvertes pendant le contrôle : Tummelsta NuMex Big Jim, ChiliLovers Big Jim,
+  South Devon NuMex 6-4, Peperhof NuMex Big Jim Orange
+- Cas non tranchés : aucun
+- Gate avant contrôle : validation de contenu (0 erreur, 0 valeur sans provenance), lint,
+  typecheck, 545 tests et build web verts ; contrôle des identifiants vert
+- Progression validée : priorité 1, 85 / 382 fiches (67 avant le lot + 18 livrées)
+- Arrêt : oui — aucun lot suivant avant reprise et contre-contrôle séparé des deux fiches retenues

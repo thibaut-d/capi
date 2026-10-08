@@ -1,0 +1,260 @@
+{
+  "id": "etna",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Etna",
+    "en": "Etna"
+  },
+  "highlights": [
+    {
+      "icon": "award",
+      "text": {
+        "fr": "Award of Garden Merit de la RHS"
+      }
+    }
+  ],
+  "aliases": [
+    "Peperoncino Etna a Mazzetti"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "25 000 – 40 000 SHU annoncés (Tummelsta Chili, DiavoloPiccante)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "landrace",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/etna/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/etna/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/etna/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/etna-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/etna-chilli",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/977-semi-etna.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "ruhlemanns",
+        "role": "producer",
+        "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/chili-etna-saatgut",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        25000,
+        40000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            25000,
+            40000
+          ]
+        },
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            40000,
+            40000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "subtitle": {
+    "fr": "Le piment ornemental des pentes de l’Etna"
+  },
+  "tagline": {
+    "fr": "Un petit buisson couvert de bouquets rouges."
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        10,
+        50
+      ]
+    },
+    "habit": {
+      "text": {
+        "fr": "Nain et touffu"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 5,
+      "label": {
+        "fr": "Primé par la RHS"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits fruits dressés en bouquets"
+      },
+      "tags": [
+        "pod"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Très piquant"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Ornement • cuisine"
+      },
+      "tags": [
+        "ornamental",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Italie, diffusé en Sicile."
+    }
+  },
+  "forms": [],
+  "sources": [
+    {
+      "title": "tummelsta — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-annuum/etna/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "coqhot — fiche semence",
+      "url": "https://www.coqhot.com/shop/etna/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "svenskafron — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/etna/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "reddragon — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/etna-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "bjarnes — fiche semence",
+      "url": "https://www.barney.dk/products/etna-chilli",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Semi Etna — Diavolo Piccante",
+      "url": "https://diavolopiccante.it/semi-peperoncino/977-semi-etna.html",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat",
+        "aliases",
+        "plant",
+        "fruit",
+        "identity",
+        "market.stability"
+      ]
+    },
+    {
+      "title": "ruhlemanns — fiche semence",
+      "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/chili-etna-saatgut",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Capsicum annuum 'Etna' — RHS",
+      "url": "https://www.rhs.org.uk/plants/251801/capsicum-annuum-etna/details",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species"
+      ]
+    }
+  ]
+}

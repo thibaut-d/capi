@@ -1,0 +1,266 @@
+{
+  "id": "big-yellow-mama",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Big Yellow Mama",
+    "en": "Big Yellow Mama"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "La Big Mama jaune de Troy Primeaux"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 500 000 SHU annoncés (CoqHot, DiavoloPiccante)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/big-yellow-mama/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 53
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-big-yellow-mama/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/big-yellow-mama/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/big-yellow-mama-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/big-yellow-mama-c-chinense-2",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1016-semi-di-big-yellow-mama.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/big-yellow-mama",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/306459-piment-big-mama-mustard-c-chinense.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            1000000,
+            1500000
+          ]
+        },
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "subtitle": {
+    "fr": "Naga Morich et 7 Pot Douglah"
+  },
+  "tagline": {
+    "fr": "Un superhot jaune, fruité et citronné."
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → jaune"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Rugueux, à paroi fine"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité • agrume"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Brûlure extrême"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces • poudre"
+      },
+      "tags": [
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine non établie par les sources."
+    },
+    "breeder": {
+      "fr": "Troy Primeaux"
+    }
+  },
+  "forms": [
+    {
+      "name": "Big Mama Mustard",
+      "suppliers": [
+        "reddragon",
+        "baumaux"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "coqhot — fiche semence",
+      "url": "https://www.coqhot.com/shop/big-yellow-mama/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "peperhof — fiche semence",
+      "url": "https://peperhof.be/product/zaden-big-yellow-mama/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "chililovers — fiche semence",
+      "url": "https://chililovers.nu/produkt/big-yellow-mama/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "reddragon — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/big-yellow-mama-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "bjarnes — fiche semence",
+      "url": "https://www.barney.dk/products/big-yellow-mama-c-chinense-2",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "diavolopiccante — fiche semence",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1016-semi-di-big-yellow-mama.html",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "gorol — fiche semence",
+      "url": "https://www.gorolchilli.cz/eshop/big-yellow-mama",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "baumaux — fiche semence",
+      "url": "https://www.graines-baumaux.fr/306459-piment-big-mama-mustard-c-chinense.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Big Yellow Mama Pepper Seeds — Tyler Farms",
+      "url": "https://www.tyler-farms.com/big-yellow-mama-pepper-seeds/",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "highlights",
+        "fruit",
+        "taste",
+        "identity"
+      ]
+    }
+  ]
+}

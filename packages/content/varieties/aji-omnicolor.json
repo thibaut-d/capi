@@ -1,0 +1,268 @@
+{
+  "id": "aji-omnicolor",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ají Omnicolor",
+    "en": "Ají Omnicolor"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Cinq couleurs sur le même plant"
+      }
+    }
+  ],
+  "aliases": [
+    "Aji Omnicolor"
+  ],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 3,
+      "label": {
+        "fr": "Bon"
+      },
+      "why": {
+        "fr": "3 — Bon · cultivateur (Hot-Pain.de (forum), Reddit r/HotPeppers)"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 50 000 SHU annoncés (Tummelsta Chili, CoqHot, ChiliLovers.nu (Heat & Smoke AB), Victoriana Nursery Gardens)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/aji-omnicolor/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/aji-omnicolor/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 59
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/aji-omnicolor-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/aji-omnicolor/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 32
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/aji-omnicolor/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/aji-omnicolor-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Aj-Omnicolor/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/aji-omnicolor-c-baccatuum",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "coqhot",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            10000,
+            20000
+          ]
+        },
+        {
+          "supplierId": "victoriana",
+          "range": [
+            50000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "subtitle": {
+    "fr": "Le baccatum nain multicolore"
+  },
+  "tagline": {
+    "fr": "Des fruits clairs qui finissent violets."
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Port nain"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fruits multicolores"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune pâle → jaune → orange → rouge → violet"
+      },
+      "tags": [
+        "yellow",
+        "orange",
+        "red",
+        "purple"
+      ],
+      "sequence": [
+        "yellow",
+        "orange",
+        "red",
+        "purple"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine non établie par les sources."
+    }
+  },
+  "forms": [],
+  "sources": [
+    {
+      "title": "tummelsta — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-baccatum/aji-omnicolor/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "coqhot — fiche semence",
+      "url": "https://www.coqhot.com/shop/aji-omnicolor/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "chilibaron — fiche semence",
+      "url": "https://chilibaron.ch/produkt/aji-omnicolor-chilisamen-2/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "chililovers — fiche semence",
+      "url": "https://chililovers.nu/produkt/aji-omnicolor/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "svenskafron — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aji-omnicolor/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "reddragon — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/aji-omnicolor-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Ají Omnicolor — Victoriana Nursery Gardens",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Aj-Omnicolor/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat",
+        "highlights",
+        "plant",
+        "fruit",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "bjarnes — fiche semence",
+      "url": "https://www.barney.dk/products/aji-omnicolor-c-baccatuum",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "id": "santa-fe-grande",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Santa Fe Grande",
+    "en": "Santa Fe Grande"
+  },
+  "highlights": [
+    {
+      "icon": "kitchen",
+      "text": {
+        "fr": "Le güero des cuisines du Sud-Ouest"
+      }
+    }
+  ],
+  "aliases": [
+    "Güero",
+    "Yellow hot chili pepper",
+    "Sante Fe Grande"
+  ],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 3,
+      "label": {
+        "fr": "Bon"
+      },
+      "why": {
+        "fr": "3 — Bon · cultivateur (Hot-Pain.de (forum), Reddit r/HotPeppers)"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation"
+      },
+      "estimated": false
+    },
+    "productivity": {
+      "score": 4,
+      "label": {
+        "fr": "Productif"
+      },
+      "why": {
+        "fr": "4 — Productif · tendance « productif » (Hot-Pain.de (forum))"
+      },
+      "grade": "C",
+      "caveat": {
+        "fr": "aucun comptage, seulement une tendance"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 999 SHU donnés par Wikipédia"
+      },
+      "grade": "E",
+      "caveat": {
+        "fr": "fourchette horticole non mesurée ; les vendeurs annoncent 500 à 1 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/santa-fe-grande/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/santa-fe-grande-chilli-seed/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/sante-fe-grande-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/santa-fe-grande/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/santa-fe-grande-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/santa-fe-grande",
+        "seen": "2026-09-22",
+        "bestsellerRank": 32
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/santa-fe-grande-voglia",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/santa-fe-grande-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainesdefolie",
+        "role": "reseller",
+        "url": "https://grainesdefolie.com/piments/3835-5033-piment-santa-fe-grande-bio.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        999
+      ],
+      "basis": "estimated",
+      "why": {
+        "fr": "Fourchette non mesurée publiée par Wikipédia à partir de références horticoles."
+      },
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            5500,
+            5500
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1000,
+            1000
+          ]
+        },
+        {
+          "supplierId": "southdevon",
+          "range": [
+            5000,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "subtitle": {
+    "fr": "Le piment jaune du Nouveau-Mexique"
+  },
+  "tagline": {
+    "fr": "Doux, charnu et fait pour rôtir."
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Hauteur annoncée par ChiliLovers."
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune pâle → orange → rouge"
+      },
+      "tags": [
+        "yellow",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 – 7 cm"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Taille annoncée par ChiliLovers."
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Conique et obtus"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Très peu piquant"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Rôti • salsa fraîche"
+      },
+      "tags": [
+        "cooked",
+        "sauce",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "diseaseResistance": {
+      "tags": [
+        "tmv"
+      ],
+      "note": {
+        "fr": "Résistant au virus de la mosaïque du tabac"
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Nouveau-Mexique, États-Unis."
+    }
+  },
+  "forms": [],
+  "sources": [
+    {
+      "title": "Santa Fe Grande — Tummelsta Chili",
+      "url": "https://tummelstachili.com/capsicum-annuum/santa-fe-grande/",
+      "supports": [
+        "market.suppliers",
+        "taste",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "seaspring — fiche semence",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/santa-fe-grande-chilli-seed/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Sante Fe Grande — ChiliLovers",
+      "url": "https://chililovers.nu/produkt/sante-fe-grande-2/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat",
+        "plant",
+        "fruit"
+      ]
+    },
+    {
+      "title": "svenskafron — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/santa-fe-grande/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "reddragon — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/santa-fe-grande-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "southdevon — fiche semence",
+      "url": "https://southdevonchillifarm.co.uk/products/santa-fe-grande",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "bjarnes — fiche semence",
+      "url": "https://www.barney.dk/products/santa-fe-grande-voglia",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "pepperworld — fiche semence",
+      "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/santa-fe-grande-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "grainesdefolie — fiche semence",
+      "url": "https://grainesdefolie.com/piments/3835-5033-piment-santa-fe-grande-bio.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Santa Fe Grande pepper — Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Santa_Fe_Grande_pepper",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "highlights",
+        "aliases",
+        "fruit",
+        "traits.diseaseResistance",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

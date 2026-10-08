@@ -1,0 +1,267 @@
+{
+  "id": "guajillo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Guajillo",
+    "en": "Guajillo"
+  },
+  "highlights": [
+    {
+      "icon": "kitchen",
+      "text": {
+        "fr": "Le deuxième piment séché du Mexique"
+      }
+    }
+  ],
+  "aliases": [
+    "Mirasol",
+    "Chile guaco"
+  ],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 4,
+      "label": {
+        "fr": "Très bon"
+      },
+      "why": {
+        "fr": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Reddit r/HotPeppers)"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "2 500 – 5 000 SHU donnés par Wikipédia"
+      },
+      "grade": "E",
+      "caveat": {
+        "fr": "fourchette horticole non mesurée"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "landrace",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/guajillo-chilisamen-2/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 10
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/guajillo-chilli-seeds/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 16
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/guajillo",
+        "seen": "2026-09-22",
+        "bestsellerRank": 9
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/guajillo-organic-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/mirasol/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chillichump",
+        "role": "producer",
+        "url": "https://chillichumpseeds.com/s/mirasol/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/mirasol/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/guajillo",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        2500,
+        5000
+      ],
+      "basis": "estimated",
+      "why": {
+        "fr": "Fourchette non mesurée publiée par Wikipédia à partir de références horticoles."
+      },
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            2500,
+            5000
+          ]
+        },
+        {
+          "supplierId": "chillichump",
+          "range": [
+            2500,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "subtitle": {
+    "fr": "Le mirasol une fois séché"
+  },
+  "tagline": {
+    "fr": "Doux, fruité et essentiel aux adobos."
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux • fruité"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Piquant léger"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces • adobos • séchage"
+      },
+      "tags": [
+        "sauce",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Mexique, notamment Zacatecas."
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Zacatecas"
+      },
+      "refCity": "Zacatecas",
+      "zone": 14
+    }
+  },
+  "forms": [],
+  "sources": [
+    {
+      "title": "chilibaron — fiche semence",
+      "url": "https://chilibaron.ch/produkt/guajillo-chilisamen-2/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "reddragon — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/guajillo-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "southdevon — fiche semence",
+      "url": "https://southdevonchillifarm.co.uk/products/guajillo",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "pepperworld — fiche semence",
+      "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/guajillo-organic-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "tummelsta — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-annuum/mirasol/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "chillichump — fiche semence",
+      "url": "https://chillichumpseeds.com/s/mirasol/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "svenskafron — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/mirasol/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "bjarnes — fiche semence",
+      "url": "https://www.barney.dk/products/guajillo",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Guajillo chili — Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Guajillo_chili",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "highlights",
+        "aliases",
+        "taste",
+        "identity",
+        "market.stability",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

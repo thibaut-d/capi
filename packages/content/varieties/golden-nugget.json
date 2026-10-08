@@ -1,0 +1,289 @@
+{
+  "id": "golden-nugget",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Golden Nugget",
+    "en": "Golden Nugget"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variété locale de Pontiac"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "20 000 – 50 000 SHU annoncés (Tummelsta Chili, South Devon Chilli Farm, ChilliChump Seeds)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "landrace",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/golden-nugget-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/golden-nugget/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/golden-nugget/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 91
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/golden-nugget-chilisamen/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/golden-nugget/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/golden-nugget-variegated-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/golden-nugget-chilli-seeds",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/golden-nugget-c-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chillichump",
+        "role": "producer",
+        "url": "https://chillichumpseeds.com/s/cc-golden-nugget/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            20000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "southdevon",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "chillichump",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "subtitle": {
+    "fr": "La pépite ornementale du Michigan"
+  },
+  "tagline": {
+    "fr": "Feuillage panaché et petits fruits dorés."
+  },
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Feuillage violet panaché"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet → doré-orange"
+      },
+      "tags": [
+        "purple",
+        "orange"
+      ],
+      "sequence": [
+        "purple",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petit fruit froissé"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        85
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Base non dite ; les catalogues comptent d’ordinaire depuis le repiquage."
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Pontiac, Michigan, États-Unis."
+    }
+  },
+  "forms": [
+    {
+      "name": "Golden Nugget Variegated",
+      "suppliers": [
+        "reddragon"
+      ]
+    },
+    {
+      "name": "CC Golden Nugget",
+      "suppliers": [
+        "chillichump"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "fatalii — fiche semence",
+      "url": "https://fataliiseeds.net/product/golden-nugget-2/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "tummelsta — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-annuum/golden-nugget/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "coqhot — fiche semence",
+      "url": "https://www.coqhot.com/shop/golden-nugget/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "chilibaron — fiche semence",
+      "url": "https://chilibaron.ch/produkt/golden-nugget-chilisamen/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "svenskafron — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/golden-nugget/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "reddragon — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/golden-nugget-variegated-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "southdevon — fiche semence",
+      "url": "https://southdevonchillifarm.co.uk/products/golden-nugget-chilli-seeds",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "bjarnes — fiche semence",
+      "url": "https://www.barney.dk/products/golden-nugget-c-annuum",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "chillichump — fiche semence",
+      "url": "https://chillichumpseeds.com/s/cc-golden-nugget/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Golden Nugget Pepper — Trade Winds Fruit",
+      "url": "https://www.tradewindsfruit.com/content/golden-nugget-pepper.html",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "highlights",
+        "plant",
+        "fruit",
+        "traits.maturationDays",
+        "identity",
+        "market.stability"
+      ]
+    }
+  ]
+}
