@@ -104,3 +104,16 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   typecheck, 545 tests et build web verts ; contrôle des identifiants vert
 - Progression validée : priorité 1, 85 / 382 fiches (67 avant le lot + 18 livrées)
 - Arrêt : oui — aucun lot suivant avant reprise et contre-contrôle séparé des deux fiches retenues
+
+### Reprise du lot 4 — 2026-10-08
+
+- Fiches corrigées et livrées séparément : numex-big-jim, erotica
+- Corrections : plage Tummelsta Big Jim corrigée à 500–3 500 SHU ; fiche NuMex 6-4 de South
+  Devon retirée des fournisseurs, des plages et des sources ; attribution de Massimo Biagi comme
+  obtenteur d’Erotica retirée
+- Contre-contrôle : numex-big-jim (0 FAIT NON SOURCÉ, 0 ERREUR), erotica
+  (0 FAIT NON SOURCÉ, 0 ERREUR)
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance), lint, typecheck, 545 tests et
+  build web verts
+- Progression validée : priorité 1, 87 / 382 fiches
+- Arrêt levé : oui ; le lot 4 est complet
