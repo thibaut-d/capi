@@ -47,8 +47,11 @@ Cette liste pilote l'exécution ; les sections historiques plus bas gardent le d
    pas créer cette page hors de son chantier de contenu.
 3. [x] *(2026-10-04)* Exécuter le catalogue avancé : P3, tâches 3 à 5 et 7 à 11 du plan.
 4. [x] *(2026-10-06)* Exécuter le parcours du jardinier : P4, les dix tâches du plan.
-5. [ ] Appliquer les huit décisions de P2, puis lancer l'usine à fiches par lots de 20.
-6. [ ] Poursuivre les preuves et le catalogue : seuils du moteur, Reddit, autres axes, vieux
+5. [ ] **Verser et classer les 2 433 nouvelles fiches A4 de Téléchargements** selon P6 : une
+   description par image, un dossier par sujet, variantes concurrentes conservées ensemble, sans
+   transformer automatiquement chaque fiche en page du guide.
+6. [ ] Appliquer les huit décisions de P2, puis lancer l'usine à fiches par lots de 20.
+7. [ ] Poursuivre les preuves et le catalogue : seuils du moteur, Reddit, autres axes, vieux
    dossiers et exclusions. ERA5 et HadUK-Grid restent dépendants des accès indiqués plus bas.
 
 ### P1 — Moteur de recommandation + setups (features 6 et 4)
@@ -180,6 +183,92 @@ lecture et d'ergonomie ; faisons-le correctement avec Opus ».
    six images pour « Semer » et sept pour chacune des six autres pages.
 4. [ ] Plus tard : les autres parcours et les pages approfondies du guide, au même format
    (`screens`) quand ils seront écrits.
+
+### P6 — Versement du nouveau corpus de fiches A4 dans les sources
+
+**Demande du propriétaire du 2026-10-10.** Un nouveau lot de fiches ChatGPT doit rejoindre la
+matière première de `sources/guide/`. Le but immédiat est de rendre le corpus comparable : toutes
+les variantes d'un même sujet dans le même dossier, y compris quand elles viennent de conversations
+différentes. Ce classement prépare une sélection ultérieure par le propriétaire ; il ne choisit pas
+encore la « meilleure » fiche et ne transforme pas le texte des images en contenu publié.
+
+**Décisions de classement.**
+
+- L'unité de rangement est le **sujet utilisateur**, pas le nom du fichier, la conversation
+  d'origine ni la future longueur d'une page. « Équilibre air/eau dans le substrat » reçoit un seul
+  dossier avec toutes ses formulations.
+- Une fiche très évidente ou pauvre est **conservée** et signalée comme telle. Elle ne suffit jamais,
+  seule, à proposer une nouvelle page ou un nouveau chapitre.
+- Une extension réelle du domaine peut créer un **dossier de sujet hors plan** dans le domaine le
+  plus proche. Le dossier est un candidat documentaire, pas une décision de produit ; le plan du
+  guide ne change qu'après revue de l'ensemble du groupe.
+- Plusieurs sujets A4 peuvent alimenter une seule page de l'application : le classement garde les
+  sous-sujets distincts quand ils sont utiles à la comparaison, puis note leur candidat de
+  regroupement. Inversement, une grande fiche composite peut être rattachée à plusieurs sujets sans
+  dupliquer son fichier : un emplacement principal et des renvois dans sa description.
+- Les séries de matières premières (amendements, composants de substrat, ingrédients, matériels…)
+  sont des **catalogues thématiques candidats**. Elles ne vont pas dans `collections/` par défaut :
+  ce dossier désigne aujourd'hui les vues calculées sur les variétés. Leur forme produit sera
+  décidée après inventaire des séries complètes.
+- Les images restent des brouillons d'inspiration, jamais des sources factuelles ni des images de
+  production. Leur texte, leurs chiffres et leurs diagnostics devront être vérifiés ailleurs avant
+  publication.
+
+**État initial vérifié le 2026-10-10.**
+
+- [x] Dédupliquer bit à bit le dossier Téléchargements : 5 322 images au départ, 2 748 doublons
+  internes anciens supprimés, 2 574 uniques restantes.
+- [x] Comparer par SHA-256 avec tout `sources/` : 141 copies déjà versées supprimées de
+  Téléchargements (302,8 Mo) ; second contrôle à **0 correspondance**.
+- [x] Ouvrir un échantillon aléatoire : maladie racinaire, geste d'arrosage, alcalinité, variété,
+  cuisine et bioponie confirment que le lot traverse plusieurs domaines et contient à la fois des
+  sujets existants et des extensions légitimes.
+- Corpus à traiter : **2 433 images nouvelles** ; corpus déjà classé : **727 images + 727
+  descriptions JSON** dans `sources/guide/` et `docs/content/draft-cards/`.
+
+**Étapes.** Chaque étape produit un manifeste daté dans `tmp/` afin de pouvoir reprendre le lot sans
+recommencer ni déplacer deux fois la même image.
+
+1. [ ] **Figer l'entrée** : manifeste relatif avec nom, dimensions, format et SHA-256 des 2 433
+   images ; signaler les fichiers illisibles et les images qui ne sont pas des fiches, sans les
+   supprimer au jugé.
+2. [ ] **Adapter le contrat de description avant la série** : conserver le schéma de
+   `docs/content/draft-cards/README.md`, et ajouter les informations de tri nécessaires : sujet
+   canonique, valeur éditoriale (`utile`, `évidente`, `hors sujet`, sans effet automatique sur le
+   plan), groupe de variantes, emplacement principal, sujets liés, proposition de regroupement et
+   éventuel catalogue thématique. Mettre à jour `scripts/check-draft-cards.mjs` et ses tests/fixtures
+   avant de produire les descriptions.
+3. [ ] **Décrire les fiches par lots contrôlables** : lecture visuelle de chaque image, JSON dans
+   `docs/content/draft-cards/`, texte vu et non connaissances ajoutées ; identifiant stable dérivé
+   du titre avec suffixe court d'empreinte seulement en cas de collision. Valider chaque lot avec
+   `node scripts/check-draft-cards.mjs`, sans régénérer encore l'index global.
+4. [ ] **Construire la taxonomie du lot** : rapprocher chaque sujet des pages et dossiers existants,
+   puis produire quatre listes relisibles avant déplacement : sujets existants, nouveaux dossiers
+   hors plan, candidats à fusion dans une même page d'application, catalogues thématiques candidats.
+   Les fiches marquées `évidente` apparaissent dans l'inventaire mais sont exclues de la liste des
+   propositions de nouvelles pages.
+5. [ ] **Auditer les regroupements sémantiques** : pour chaque groupe, comparer titres, résumés et
+   messages clés ; contrôler visuellement au moins une fiche par groupe, toutes les fiches des
+   groupes ambigus et toutes les propositions de nouveau dossier. Un même thème formulé autrement
+   ne doit pas créer deux dossiers.
+6. [ ] **Faire évoluer le script de tri** : `scripts/sort-draft-cards.mjs` doit accepter un manifeste
+   ou un répertoire de descriptions de lot, ranger seulement les nouvelles images et refuser tout
+   écrasement. Essai à blanc obligatoire avec totaux par domaine, sujet, hors-plan et non classé.
+7. [ ] **Verser le lot** dans `sources/guide/` avec `--apply` : image et copie de sa description dans
+   le dossier de sujet ; créer les dossiers hors plan validés, garder les indécis dans
+   `_a-classer/`, et ne modifier ni `guide-plan.md` ni les pages publiées pendant ce versement.
+8. [ ] **Régénérer une seule fois les fichiers dérivés**, après `git status` et seulement si aucune
+   autre session ne travaille sur l'arbre : `node scripts/check-draft-cards.mjs --index`, puis
+   `node scripts/build-guide-tree.mjs sources/guide`. Les `readme.md` générés ne sont jamais édités
+   à la main.
+9. [ ] **Contrôle final** : chaque empreinte du manifeste a exactement un emplacement principal,
+   chaque image versée a son JSON valide, aucun doublon bit à bit n'existe entre Téléchargements et
+   `sources/`, aucun fichier préexistant n'a été écrasé, et les totaux entrée / écartés / classés /
+   à classer se réconcilient.
+10. [ ] **Remettre au propriétaire l'inventaire de sélection** par sujet : nombre de variantes,
+    mini-résumé des différences, signalement des fiches évidentes, regroupements proposés et
+    nouveaux sujets. La sélection des meilleures fiches vient ensuite ; elle n'est pas faite au
+    moment du rangement.
 
 ### Décisions prises et reliquats d'exécution
 
