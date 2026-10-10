@@ -5,16 +5,11 @@
 
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
+import { validateDraftCard } from './lib/draft-card-schema.mjs';
 
-const dir = path.resolve('docs/content/draft-cards');
+const dirArg = process.argv.indexOf('--dir');
+const dir = path.resolve(dirArg >= 0 ? process.argv[dirArg + 1] : 'docs/content/draft-cards');
 const writeIndex = process.argv.includes('--index');
-
-const FORMATS = new Set(['Mobile', 'A4', 'paysage', 'carré']);
-const CHARTERS = new Set(['creme-pinceau', 'enfant-cadres', 'autre']);
-const FAMILIES = new Set(['germination', 'jeunes-plants', 'racines', 'contenants', 'lumiere', 'climat', 'eau', 'ph-ec', 'nutrition', 'terreau', 'coco', 'living-soil', 'hydroponie', 'pleine-terre', 'environnements', 'taille-conduite', 'fleurs-pollinisation', 'fructification', 'recolte-conservation', 'cuisine', 'securite', 'diagnostic', 'maladies-ravageurs', 'materiel', 'reproduction', 'science-piquant', 'biologie', 'botanique', 'histoire', 'variete', 'collection', 'autre']);
-const BLOCKS = new Set(['definition', 'steps', 'stepGrid', 'stageTable', 'dosageTable', 'doDont', 'keyPoints', 'materials', 'formula', 'examples', 'important', 'progression', 'scale', 'monthCalendar', 'rankingTable', 'map', 'crossSection', 'comparison', 'story', 'hero', 'infoRows', 'ratingRows', 'tintedPanel', 'tagline', 'autre']);
-const VERDICTS = new Set(['très faible', 'faible', 'moyenne', 'élevée']);
-const REQUIRED = ['source_file', 'format', 'title', 'subtitle', 'charter', 'family', 'plan_page_guess', 'summary', 'sections', 'images', 'text_density', 'key_messages', 'keep', 'avoid', 'issues', 'language'];
 
 const files = (await fs.readdir(dir)).filter(f => f.endsWith('.json')).sort();
 const problems = [];
@@ -23,13 +18,7 @@ for (const f of files) {
   let d;
   try { d = JSON.parse(await fs.readFile(path.join(dir, f), 'utf8')); }
   catch (e) { problems.push(`${f}: JSON invalide (${e.message})`); continue; }
-  for (const k of REQUIRED) if (!(k in d)) problems.push(`${f}: champ manquant ${k}`);
-  if (!FORMATS.has(d.format)) problems.push(`${f}: format inconnu « ${d.format} »`);
-  if (!CHARTERS.has(d.charter)) problems.push(`${f}: charter inconnu « ${d.charter} »`);
-  if (!FAMILIES.has(d.family)) problems.push(`${f}: family inconnue « ${d.family} »`);
-  if (!Array.isArray(d.sections) || d.sections.length === 0) problems.push(`${f}: sections vide`);
-  for (const s of d.sections ?? []) if (!BLOCKS.has(s.block_type)) problems.push(`${f}: block_type inconnu « ${s.block_type} » (${s.heading})`);
-  if (!d.text_density || !VERDICTS.has(d.text_density.verdict)) problems.push(`${f}: verdict de densité inconnu`);
+  problems.push(...validateDraftCard(d, f));
   rows.push({ f, d });
 }
 

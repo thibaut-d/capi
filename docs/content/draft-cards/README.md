@@ -58,9 +58,47 @@ Nom du fichier : le nom de l'image sans préfixe de format ni extension, en slug
 }
 ```
 
+### Champs de tri des nouveaux lots
+
+Les 727 descriptions du corpus 2026-09-18 restent valides sans changement. Toute description d'un
+lot ultérieur ajoute les trois champs suivants. Ils lient le fichier au manifeste d'entrée et
+séparent le rangement documentaire des décisions sur le futur guide.
+
+```jsonc
+{
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "<64 caractères hexadécimaux minuscules>",
+  "sorting": {
+    "visual_reviewed": true,                // l'image a réellement été ouverte ; le nom seul ne suffit pas
+    "canonical_subject": "equilibre-air-eau-substrat",
+    "editorial_value": "utile",            // utile | évidente | hors sujet
+    "variant_group": "equilibre-air-eau-substrat",
+    "primary_target": {
+      "kind": "existing-page",             // existing-page | new-subject | variety | computed-collection | unclassified
+      "domain": "11-terreau",               // dossier de domaine, varietes, collections ou _a-classer
+      "subject": "equilibre-air-eau-substrat"
+    },
+    "related_subjects": ["porosite-du-substrat"],
+    "merge_candidate": {
+      "subject": "structure-et-porosite-du-substrat",
+      "reason": "Ces deux sous-sujets pourraient former un seul écran dans l'application."
+    },
+    "thematic_catalogue": null              // ou { "id": "matieres-premieres-substrat", "label": "Matières premières du substrat" }
+  }
+}
+```
+
+`canonical_subject`, `variant_group`, `primary_target.subject`, les sujets liés et les identifiants
+de catalogue sont des slugs stables. Une fiche `évidente` est conservée dans son sujet, mais ne peut
+pas créer seule une page du plan. `new-subject` crée un dossier documentaire hors plan ; ce n'est
+pas encore une décision de modifier `guide-plan.md`. Une fiche composite a un seul
+`primary_target` et cite ses autres sujets dans `related_subjects`, sans copie de l'image.
+
 ## Règles pour l'agent qui décrit
 
 - Décrire ce qui est **vu**, pas ce qu'on sait du sujet. Ne pas inventer de sections.
+- Ouvrir chaque image : `sorting.visual_reviewed` ne vaut `true` qu'après lecture visuelle, jamais
+  après une classification fondée uniquement sur le nom du fichier ou un OCR.
 - Les `items` reprennent le texte de la fiche en mots-clés courts, dans l'ordre d'affichage ;
   `icon` décrit le picto en un mot.
 - `block_type` : choisir le type le plus proche dans la liste ; `autre` si rien ne colle, avec

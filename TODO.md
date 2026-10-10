@@ -229,16 +229,19 @@ encore la « meilleure » fiche et ne transforme pas le texte des images en cont
 **Étapes.** Chaque étape produit un manifeste daté dans `tmp/` afin de pouvoir reprendre le lot sans
 recommencer ni déplacer deux fois la même image.
 
-1. [ ] **Figer l'entrée** : manifeste relatif avec nom, dimensions, format et SHA-256 des 2 433
-   images ; signaler les fichiers illisibles et les images qui ne sont pas des fiches, sans les
-   supprimer au jugé.
-2. [ ] **Adapter le contrat de description avant la série** : conserver le schéma de
+1. [x] *(2026-10-10 : `scripts/draft-card-manifest.py`, 2 433 lisibles, 0 illisible, 0 doublon)*
+   **Figer l'entrée** : manifeste relatif avec nom, dimensions, format et SHA-256 des 2 433 images ;
+   signaler les fichiers illisibles et les images qui ne sont pas des fiches, sans les supprimer au
+   jugé.
+2. [x] *(2026-10-10 : contrat rétrocompatible, validateur et trois tests)* **Adapter le contrat de description avant la série** : conserver le schéma de
    `docs/content/draft-cards/README.md`, et ajouter les informations de tri nécessaires : sujet
    canonique, valeur éditoriale (`utile`, `évidente`, `hors sujet`, sans effet automatique sur le
    plan), groupe de variantes, emplacement principal, sujets liés, proposition de regroupement et
    éventuel catalogue thématique. Mettre à jour `scripts/check-draft-cards.mjs` et ses tests/fixtures
    avant de produire les descriptions.
-3. [ ] **Décrire les fiches par lots contrôlables** : lecture visuelle de chaque image, JSON dans
+3. [~] *(2026-10-10 : première planche de 12 relue, premier lot de 6 descriptions valide ; OCR
+   local reprenable lancé comme aide à la transcription, jamais comme substitut à la lecture)*
+   **Décrire les fiches par lots contrôlables** : lecture visuelle de chaque image, JSON dans
    `docs/content/draft-cards/`, texte vu et non connaissances ajoutées ; identifiant stable dérivé
    du titre avec suffixe court d'empreinte seulement en cas de collision. Valider chaque lot avec
    `node scripts/check-draft-cards.mjs`, sans régénérer encore l'index global.

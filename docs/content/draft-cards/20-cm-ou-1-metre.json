@@ -1,0 +1,39 @@
+{
+  "source_file": "20 cm ou 1 mètre _ (1).png",
+  "format": "A4",
+  "title": "20 cm ou 1 mètre ?",
+  "subtitle": "Plus tu t'éloignes de la fenêtre, moins la plante reçoit de lumière",
+  "charter": "creme-pinceau",
+  "family": "lumiere",
+  "plan_page_guess": "Lumière derrière une vitre",
+  "summary": "Compare un piment placé tout près d'une fenêtre, à un mètre et au fond d'une pièce ; rappelle que la distance, la taille de la fenêtre, son orientation et les obstacles changent la lumière reçue.",
+  "sections": [
+    { "heading": "Trois distances", "block_type": "comparison", "items": [
+      { "icon": "soleil", "keyword": "Tout près", "value": "beaucoup de lumière" },
+      { "icon": "nuage", "keyword": "Un mètre", "value": "la lumière chute" },
+      { "icon": "ombre", "keyword": "Au fond", "value": "trop peu pour bien produire" }
+    ], "notes": "trois plantes dans la même pièce, de la fenêtre vers le fond" },
+    { "heading": "À retenir", "block_type": "important", "items": [
+      { "icon": "fenêtre", "keyword": "Place le piment", "value": "au plus près de la lumière" }
+    ], "notes": "pas de distance magique ; laisser un petit espace avec la vitre" }
+  ],
+  "images": [{ "subject": "trois plants de piment à différentes distances d'une fenêtre", "style": "photo réaliste annotée", "placement": "comparaison centrale" }],
+  "text_density": { "word_count_estimate": 135, "longest_text_block_words": 12, "verdict": "faible" },
+  "key_messages": ["La lumière chute vite quand on s'éloigne d'une fenêtre", "La distance n'est pas le seul facteur", "Observer la plante et la fenêtre réelle"],
+  "keep": ["la comparaison immédiate des trois distances", "les quatre facteurs taille, orientation, obstacles et distance"],
+  "avoid": ["faire de 20 cm ou 1 mètre une règle universelle"],
+  "issues": [],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "20ddc5c4177f1f1309de1c110defe3f9e937c456a520b805346999e7966290f6",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "distance-fenetre-lumiere",
+    "editorial_value": "utile",
+    "variant_group": "distance-fenetre-lumiere",
+    "primary_target": { "kind": "existing-page", "domain": "06-lumiere", "subject": "lumiere-derriere-une-vitre" },
+    "related_subjects": ["orientation-d-une-fenetre", "survivre-ou-produire-ce-que-la-lumiere-permet"],
+    "merge_candidate": null,
+    "thematic_catalogue": null
+  }
+}
