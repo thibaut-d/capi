@@ -239,7 +239,7 @@ recommencer ni déplacer deux fois la même image.
    plan), groupe de variantes, emplacement principal, sujets liés, proposition de regroupement et
    éventuel catalogue thématique. Mettre à jour `scripts/check-draft-cards.mjs` et ses tests/fixtures
    avant de produire les descriptions.
-3. [~] *(2026-10-10 : deux planches, soit 24 fiches, relues et décrites ; 751 descriptions valides
+3. [~] *(2026-10-10 : trois planches, soit 36 fiches, relues et décrites ; 763 descriptions valides
    au total ; OCR local reprenable lancé comme aide à la transcription, jamais comme substitut à la
    lecture)*
    **Décrire les fiches par lots contrôlables** : lecture visuelle de chaque image, JSON dans

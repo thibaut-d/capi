@@ -1,0 +1,41 @@
+{
+  "source_file": "Affiche pédagogique sur la propagation des maladies végétales (1).png",
+  "format": "A4",
+  "title": "Maladies : ça se propage ?",
+  "subtitle": "Regarde ce qui change",
+  "charter": "creme-pinceau",
+  "family": "diagnostic",
+  "plan_page_guess": "Reconnaître une maladie",
+  "summary": "Propose de suivre un symptôme de feuille en feuille puis de plante en plante, avec photos datées, afin de distinguer une marque stable d'un problème qui progresse.",
+  "sections": [
+    { "heading": "Suivre la propagation", "block_type": "progression", "items": [
+      { "icon": "feuille", "keyword": "Une feuille", "value": "un seul endroit" },
+      { "icon": "feuilles", "keyword": "Plusieurs feuilles", "value": "le même signe ailleurs" },
+      { "icon": "plante", "keyword": "Autre plante", "value": "sur un autre sujet" }
+    ], "notes": "trois plants photographiés avec zones entourées" },
+    { "heading": "Comparer", "block_type": "steps", "items": [
+      { "icon": "oeil", "keyword": "Repère", "value": "forme, couleur et endroit" },
+      { "icon": "appareil", "keyword": "Photo", "value": "garder un point de comparaison" },
+      { "icon": "courbe", "keyword": "Évolution", "value": "maintenant puis plus tard" }
+    ], "notes": "un nouveau signe est présenté comme un indice, pas comme un diagnostic" }
+  ],
+  "images": [{ "subject": "plants de piment avec taches foliaires entourées", "style": "photos annotées", "placement": "haut et centre" }],
+  "text_density": { "word_count_estimate": 105, "longest_text_block_words": 10, "verdict": "faible" },
+  "key_messages": ["Observer si le signe progresse", "Comparer toujours le même endroit", "Une évolution est un indice"],
+  "keep": ["la séquence spatiale feuille-plante", "la photographie de suivi"],
+  "avoid": ["conclure qu'une propagation prouve à elle seule une maladie infectieuse"],
+  "issues": ["la vitesse et le motif de propagation ne suffisent pas à établir une cause"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "e1dd4f6bb2df9e1c708c4dc9d87b86195844d982b6bf209b8670fdfe4215a24b",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "suivre-la-propagation-des-symptomes",
+    "editorial_value": "utile",
+    "variant_group": "suivre-la-propagation-des-symptomes",
+    "primary_target": { "kind": "existing-page", "domain": "24-maladies-ravageurs-lutte", "subject": "reconnaitre-une-maladie" },
+    "related_subjects": ["journal-de-symptomes", "diagnostic-differentiel"],
+    "merge_candidate": { "subject": "reconnaitre-une-maladie", "reason": "Le suivi de propagation est une étape du diagnostic, pas nécessairement une page autonome." },
+    "thematic_catalogue": null
+  }
+}

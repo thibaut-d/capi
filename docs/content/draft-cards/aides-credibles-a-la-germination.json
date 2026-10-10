@@ -1,0 +1,40 @@
+{
+  "source_file": "Aides crédibles à la germination (1).png",
+  "format": "A4",
+  "title": "Aides à la germination crédibles",
+  "subtitle": "Quatre produits utiles selon le besoin",
+  "charter": "creme-pinceau",
+  "family": "germination",
+  "plan_page_guess": "GA3 et germination",
+  "summary": "Compare GA3, KNO3, eau oxygénée et L-proline selon le problème visé, puis donne pour chacun une concentration, une durée, une température et une condition finale.",
+  "sections": [
+    { "heading": "Quel produit pour quoi ?", "block_type": "comparison", "items": [
+      { "icon": "graine", "keyword": "GA3", "value": "dormance et graines difficiles" },
+      { "icon": "éclair", "keyword": "KNO3", "value": "levée plus régulière" },
+      { "icon": "bulle", "keyword": "H2O2", "value": "levée plus rapide" },
+      { "icon": "flocon", "keyword": "L-proline", "value": "froid ou stress" }
+    ], "notes": "quatre flacons et quatre usages annoncés" },
+    { "heading": "Les quatre produits", "block_type": "dosageTable", "items": [
+      { "icon": "tableau", "keyword": "Paramètres", "value": "cible, dose, plage, volume, temps, température et condition finale" }
+    ], "notes": "tableau très dense de protocoles" }
+  ],
+  "images": [{ "subject": "flacons GA3, KNO3, H2O2 et L-proline devant des piments", "style": "photo de laboratoire stylisée", "placement": "haut" }],
+  "text_density": { "word_count_estimate": 260, "longest_text_block_words": 20, "verdict": "élevée" },
+  "key_messages": ["Choisir une aide selon le problème", "Chaque produit a son propre protocole", "Le bon produit pour le bon besoin"],
+  "keep": ["la matrice besoin / produit", "la comparaison structurée des protocoles"],
+  "avoid": ["publier les dosages de l'affiche sans vérification primaire", "présenter ces traitements comme nécessaires"],
+  "issues": ["toutes les concentrations, durées et affirmations d'efficacité exigent une vérification source par source", "la L-proline est un sujet spécialisé qui ne doit pas être généralisé"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "1576f1e520ad8e772865ec9d7e320f0ab2ebb89f1013721ca8326b12be268221",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "comparatif-aides-chimiques-germination",
+    "editorial_value": "utile",
+    "variant_group": "comparatif-aides-chimiques-germination",
+    "primary_target": { "kind": "new-subject", "domain": "02-graines-et-germination", "subject": "comparatif-aides-chimiques-germination" },
+    "related_subjects": ["ga3-et-germination", "kno3-et-germination", "eau-oxygenee-h2o2-et-germination", "l-proline-et-germination"],
+    "merge_candidate": { "subject": "aides-a-la-germination", "reason": "Un comparateur pourrait orienter vers les pages détaillées sans répéter leurs protocoles." },
+    "thematic_catalogue": { "id": "traitements-de-germination", "label": "Traitements de germination" }
+  }
+}

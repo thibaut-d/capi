@@ -1,0 +1,44 @@
+{
+  "source_file": "Affiche recette _ Chicken Vindaloo de Goa (1).png",
+  "format": "A4",
+  "title": "Chicken Vindaloo",
+  "subtitle": "Poulet, piments, vinaigre et ail",
+  "charter": "creme-pinceau",
+  "family": "cuisine",
+  "plan_page_guess": "Recettes par niveau de piquant",
+  "summary": "Recette illustrée d'un vindaloo de Goa pour quatre personnes, fondée sur une pâte épicée, une marinade puis une cuisson mijotée du poulet.",
+  "sections": [
+    { "heading": "Il te faut", "block_type": "materials", "items": [
+      { "icon": "poulet", "keyword": "Poulet", "value": "600 g" },
+      { "icon": "piment", "keyword": "Piments", "value": "4 à 6 rouges secs" },
+      { "icon": "ail", "keyword": "Aromates", "value": "ail, gingembre et oignon" },
+      { "icon": "épices", "keyword": "Épices", "value": "cumin, coriandre et cannelle" },
+      { "icon": "vinaigre", "keyword": "Acidité", "value": "vinaigre" }
+    ], "notes": "liste illustrée pour quatre personnes" },
+    { "heading": "Quatre étapes", "block_type": "steps", "items": [
+      { "icon": "mortier", "keyword": "Pâte", "value": "moudre piments, ail, gingembre et épices" },
+      { "icon": "bol", "keyword": "Marine", "value": "enrober le poulet" },
+      { "icon": "poêle", "keyword": "Fais revenir", "value": "oignon puis poulet" },
+      { "icon": "casserole", "keyword": "Mijote", "value": "avec eau jusqu'à cuisson" }
+    ], "notes": "quatre photos de préparation" }
+  ],
+  "images": [{ "subject": "chicken vindaloo servi avec riz", "style": "photo culinaire", "placement": "héros en haut" }],
+  "text_density": { "word_count_estimate": 210, "longest_text_block_words": 16, "verdict": "moyenne" },
+  "key_messages": ["Une pâte épicée structure le plat", "Le vinaigre apporte l'acidité", "Le poulet marine puis mijote"],
+  "keep": ["l'enchaînement pâte-marinade-cuisson", "les réglages de piquant"],
+  "avoid": ["publier les quantités sans recette de référence ouverte"],
+  "issues": ["recette et temps de cuisson à vérifier avant publication"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "f8ea49ba57f199f58d054128f8c15a6df62f5b25c42af6d5a0629a5c969929cf",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "chicken-vindaloo",
+    "editorial_value": "utile",
+    "variant_group": "chicken-vindaloo",
+    "primary_target": { "kind": "new-subject", "domain": "21-cuisine", "subject": "chicken-vindaloo" },
+    "related_subjects": ["recettes-par-niveau-de-piquant", "doser-le-piment-dans-un-plat"],
+    "merge_candidate": { "subject": "recettes-par-niveau-de-piquant", "reason": "La recette peut vivre dans la collection de recettes plutôt que devenir un chapitre." },
+    "thematic_catalogue": { "id": "recettes-au-piment", "label": "Recettes au piment" }
+  }
+}

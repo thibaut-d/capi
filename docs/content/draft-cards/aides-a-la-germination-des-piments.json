@@ -1,0 +1,44 @@
+{
+  "source_file": "Aides à la germination des piments (1).png",
+  "format": "A4",
+  "title": "Aides à la germination des piments",
+  "subtitle": "Quatre produits crédibles pour graines lentes et semis difficiles",
+  "charter": "creme-pinceau",
+  "family": "germination",
+  "plan_page_guess": "GA3 et germination",
+  "summary": "Tableau comparatif de GA3, KNO3, H2O2 et L-proline, complété par des étapes communes de rinçage et semis et par un résumé de résultats d'études sur piments.",
+  "sections": [
+    { "heading": "Les quatre produits", "block_type": "dosageTable", "items": [
+      { "icon": "graine", "keyword": "GA3", "value": "dormance et graines difficiles" },
+      { "icon": "éclair", "keyword": "KNO3", "value": "germination plus régulière" },
+      { "icon": "bulle", "keyword": "H2O2", "value": "vitesse et homogénéité" },
+      { "icon": "flocon", "keyword": "L-proline", "value": "froid et stress" }
+    ], "notes": "tableau avec dose cible, plage étudiée, préparation, trempage et température" },
+    { "heading": "Après tous les trempages", "block_type": "steps", "items": [
+      { "icon": "passoire", "keyword": "Rincer", "value": "rincer les graines à l'eau propre" },
+      { "icon": "semis", "keyword": "Semer", "value": "dans le substrat habituel" }
+    ], "notes": "exception annoncée pour la L-proline" },
+    { "heading": "Résultats d'études", "block_type": "keyPoints", "items": [
+      { "icon": "document", "keyword": "Piments", "value": "résultats résumés produit par produit" }
+    ], "notes": "petits encarts d'études sans bibliographie complète visible" }
+  ],
+  "images": [{ "subject": "quatre flacons de produits de germination avec graines et piments", "style": "photo de laboratoire stylisée", "placement": "haut" }],
+  "text_density": { "word_count_estimate": 340, "longest_text_block_words": 28, "verdict": "élevée" },
+  "key_messages": ["Les produits répondent à des problèmes distincts", "Rinçage et semis suivent les trempages", "Des études sur piments sont invoquées"],
+  "keep": ["la structure protocole commun + différences", "la tentative de rattacher les conseils à des études"],
+  "avoid": ["conserver des dosages sans retrouver chaque étude", "faire de la fiche une prescription universelle"],
+  "issues": ["les références sont abrégées et doivent être retrouvées puis lues", "toutes les doses, durées et températures sont à contrôler", "le protocole particulier de L-proline nécessite une expertise dédiée"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "dc61f95b720d4d8272dd0d2117402eecfa7c5862ebf3ef14b368332f603f4ee4",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "comparatif-aides-chimiques-germination",
+    "editorial_value": "utile",
+    "variant_group": "comparatif-aides-chimiques-germination",
+    "primary_target": { "kind": "new-subject", "domain": "02-graines-et-germination", "subject": "comparatif-aides-chimiques-germination" },
+    "related_subjects": ["ga3-et-germination", "kno3-et-germination", "eau-oxygenee-h2o2-et-germination", "l-proline-et-germination"],
+    "merge_candidate": { "subject": "aides-a-la-germination", "reason": "Cette variante plus dense et la fiche synthétique doivent être comparées dans un seul groupe avant rédaction." },
+    "thematic_catalogue": { "id": "traitements-de-germination", "label": "Traitements de germination" }
+  }
+}

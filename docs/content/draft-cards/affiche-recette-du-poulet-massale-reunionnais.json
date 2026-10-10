@@ -1,0 +1,43 @@
+{
+  "source_file": "Affiche recette du poulet massalé réunionnais (1).png",
+  "format": "A4",
+  "title": "Poulet massalé réunionnais",
+  "subtitle": "Parfumé, épicé, soleil réunionnais",
+  "charter": "creme-pinceau",
+  "family": "cuisine",
+  "plan_page_guess": "Recettes par niveau de piquant",
+  "summary": "Recette illustrée de poulet massalé pour quatre personnes : dorer le poulet, faire revenir épices et aromates, mijoter, puis préparer un rougail piment à part.",
+  "sections": [
+    { "heading": "Il te faut", "block_type": "materials", "items": [
+      { "icon": "poulet", "keyword": "Poulet", "value": "4 cuisses" },
+      { "icon": "épices", "keyword": "Massalé", "value": "mélange d'épices" },
+      { "icon": "tomate", "keyword": "Base", "value": "tomates, oignon, ail et gingembre" },
+      { "icon": "herbe", "keyword": "Parfum", "value": "caloupilé" }
+    ], "notes": "ingrédients principaux pour quatre personnes" },
+    { "heading": "Quatre étapes", "block_type": "steps", "items": [
+      { "icon": "poêle", "keyword": "Dore", "value": "le poulet" },
+      { "icon": "épices", "keyword": "Épices", "value": "faire revenir" },
+      { "icon": "casserole", "keyword": "Mijote", "value": "avec le poulet" },
+      { "icon": "mortier", "keyword": "Rougail", "value": "écraser le piment à part" }
+    ], "notes": "le rougail permet de séparer le feu du plat principal" }
+  ],
+  "images": [{ "subject": "poulet massalé servi avec riz et rougail", "style": "photo culinaire", "placement": "héros en haut" }],
+  "text_density": { "word_count_estimate": 210, "longest_text_block_words": 16, "verdict": "moyenne" },
+  "key_messages": ["Le massalé parfume le poulet", "Le rougail piment se prépare à part", "Le piquant peut rester modulable au service"],
+  "keep": ["la séparation plat / rougail", "le rôle du caloupilé"],
+  "avoid": ["confondre massalé et piment", "publier les temps sans vérification"],
+  "issues": ["recette et terminologie réunionnaise à vérifier auprès de sources culinaires"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "462ecc28f34302f872e36745d44e52bfb357200faf35dbe91f6ffafd8aa81347",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "poulet-massale-reunionnais",
+    "editorial_value": "utile",
+    "variant_group": "poulet-massale-reunionnais",
+    "primary_target": { "kind": "new-subject", "domain": "21-cuisine", "subject": "poulet-massale-reunionnais" },
+    "related_subjects": ["recettes-par-niveau-de-piquant", "rougail-piment"],
+    "merge_candidate": { "subject": "recettes-par-niveau-de-piquant", "reason": "La recette relève du catalogue culinaire plutôt que d'un chapitre autonome." },
+    "thematic_catalogue": { "id": "recettes-au-piment", "label": "Recettes au piment" }
+  }
+}

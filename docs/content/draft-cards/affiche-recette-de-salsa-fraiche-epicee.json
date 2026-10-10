@@ -1,0 +1,43 @@
+{
+  "source_file": "Affiche recette de salsa fraîche épicée (1).png",
+  "format": "A4",
+  "title": "Salsa fraîche",
+  "subtitle": "Du piment, des légumes, du citron",
+  "charter": "creme-pinceau",
+  "family": "cuisine",
+  "plan_page_guess": "Sauce pimentée simple",
+  "summary": "Recette très simple de salsa crue : couper tomate, piment et oignon, mélanger avec coriandre, puis ajouter du citron vert et ajuster le piquant.",
+  "sections": [
+    { "heading": "Il faut", "block_type": "materials", "items": [
+      { "icon": "tomate", "keyword": "Tomate", "value": "base fraîche" },
+      { "icon": "piment", "keyword": "Piment", "value": "à ajuster" },
+      { "icon": "oignon", "keyword": "Oignon", "value": "haché" },
+      { "icon": "citron", "keyword": "Citron vert", "value": "jus" },
+      { "icon": "herbe", "keyword": "Coriandre", "value": "fraîche" }
+    ], "notes": "cinq ingrédients illustrés" },
+    { "heading": "Trois gestes", "block_type": "steps", "items": [
+      { "icon": "couteau", "keyword": "Coupe", "value": "tout en petits morceaux" },
+      { "icon": "bol", "keyword": "Mélange", "value": "dans un bol" },
+      { "icon": "citron", "keyword": "Ajoute", "value": "le citron" }
+    ], "notes": "couper, mélanger, goûter" }
+  ],
+  "images": [{ "subject": "bol de salsa de tomate, oignon, coriandre et piment", "style": "photo culinaire", "placement": "héros en haut" }],
+  "text_density": { "word_count_estimate": 80, "longest_text_block_words": 8, "verdict": "faible" },
+  "key_messages": ["La salsa est crue et immédiate", "Le piment s'ajuste en goûtant", "Citron et coriandre complètent les légumes"],
+  "keep": ["les trois gestes", "le réglage simple du piquant"],
+  "avoid": ["présenter une recette sans quantités ni conservation comme protocole complet"],
+  "issues": ["aucune quantité et aucune durée de conservation ne sont indiquées"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "9a8039883120a21fb0fecf62b3758880518aafd68e1db705baea67b66b7938da",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "salsa-fraiche",
+    "editorial_value": "utile",
+    "variant_group": "salsa-fraiche",
+    "primary_target": { "kind": "existing-page", "domain": "21-cuisine", "subject": "sauce-pimentee-simple" },
+    "related_subjects": ["doser-le-piment-dans-un-plat", "condiments"],
+    "merge_candidate": { "subject": "sauce-pimentee-simple", "reason": "La salsa est une variante fraîche de la sauce simple existante." },
+    "thematic_catalogue": { "id": "recettes-au-piment", "label": "Recettes au piment" }
+  }
+}

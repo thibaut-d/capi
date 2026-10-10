@@ -1,0 +1,43 @@
+{
+  "source_file": "Affiche recette du Doro Wat éthiopien (1).png",
+  "format": "A4",
+  "title": "Doro Wat",
+  "subtitle": "Poulet éthiopien intense, épicé, fondant",
+  "charter": "creme-pinceau",
+  "family": "cuisine",
+  "plan_page_guess": "Recettes par niveau de piquant",
+  "summary": "Recette illustrée pour quatre personnes : oignons longuement fondus, berbéré et aromates, poulet mijoté puis œufs ajoutés en fin de cuisson.",
+  "sections": [
+    { "heading": "Base", "block_type": "materials", "items": [
+      { "icon": "poulet", "keyword": "Poulet", "value": "4 cuisses" },
+      { "icon": "oignon", "keyword": "Oignons", "value": "base abondante" },
+      { "icon": "épices", "keyword": "Berbéré", "value": "mélange épicé" },
+      { "icon": "oeuf", "keyword": "Œufs", "value": "ajoutés entiers" }
+    ], "notes": "ingrédients principaux pour quatre personnes" },
+    { "heading": "Quatre étapes", "block_type": "steps", "items": [
+      { "icon": "poêle", "keyword": "Oignons", "value": "faire fondre" },
+      { "icon": "épices", "keyword": "Berbéré", "value": "ajouter avec les aromates" },
+      { "icon": "poulet", "keyword": "Poulet", "value": "laisser mijoter" },
+      { "icon": "oeuf", "keyword": "Œufs", "value": "ajouter en dernier" }
+    ], "notes": "quatre vignettes de cuisson" }
+  ],
+  "images": [{ "subject": "doro wat au poulet et œufs dans une sauce rouge", "style": "photo culinaire", "placement": "héros en haut" }],
+  "text_density": { "word_count_estimate": 210, "longest_text_block_words": 16, "verdict": "moyenne" },
+  "key_messages": ["Le berbéré porte le piquant", "Les oignons fondus construisent la sauce", "Les œufs rejoignent le mijoté"],
+  "keep": ["la place centrale du berbéré", "la chronologie en quatre étapes"],
+  "avoid": ["réduire le berbéré à du piment seul", "publier les durées sans vérification"],
+  "issues": ["recette, proportions et authenticité culturelle à vérifier auprès de sources culinaires"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "0845f9618b0db2bdffca15e18926e5042c8824e84bfdc06c2bc4a069eaecb120",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "doro-wat",
+    "editorial_value": "utile",
+    "variant_group": "doro-wat",
+    "primary_target": { "kind": "new-subject", "domain": "21-cuisine", "subject": "doro-wat" },
+    "related_subjects": ["recettes-par-niveau-de-piquant", "melanges-d-epices"],
+    "merge_candidate": { "subject": "recettes-par-niveau-de-piquant", "reason": "La recette relève du catalogue culinaire, sans imposer une page autonome du guide." },
+    "thematic_catalogue": { "id": "recettes-au-piment", "label": "Recettes au piment" }
+  }
+}
