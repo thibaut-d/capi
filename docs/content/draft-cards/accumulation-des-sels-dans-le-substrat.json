@@ -1,0 +1,40 @@
+{
+  "source_file": "Accumulation des sels dans le substrat (1).png",
+  "format": "A4",
+  "title": "L'accumulation des sels",
+  "subtitle": "L'eau part, mais tous les sels ne partent pas",
+  "charter": "creme-pinceau",
+  "family": "ph-ec",
+  "plan_page_guess": "Accumulation de sels",
+  "summary": "Schématise la concentration progressive des sels et le rôle du drainage, puis propose de suivre l'évolution de l'EC plutôt qu'une mesure isolée.",
+  "sections": [
+    { "heading": "Arrosage après arrosage", "block_type": "progression", "items": [
+      { "icon": "goutte", "keyword": "Eau", "value": "absorbée ou évaporée" },
+      { "icon": "cristaux", "keyword": "Sels", "value": "peuvent rester" },
+      { "icon": "jauge", "keyword": "EC", "value": "peut monter" }
+    ], "notes": "trois pots successifs" },
+    { "heading": "Avec ou sans drainage", "block_type": "comparison", "items": [
+      { "icon": "coche", "keyword": "Avec drainage", "value": "une partie des sels est évacuée" },
+      { "icon": "croix", "keyword": "Drainage insuffisant", "value": "les sels peuvent s'accumuler" }
+    ], "notes": "deux coupes de pot" }
+  ],
+  "images": [{ "subject": "racines en coupe, ions et trois pots arrosés successivement", "style": "schéma photoréaliste", "placement": "centre" }],
+  "text_density": { "word_count_estimate": 170, "longest_text_block_words": 13, "verdict": "moyenne" },
+  "key_messages": ["L'eau peut partir sans tous les sels", "Le drainage aide à évacuer", "La tendance de l'EC compte"],
+  "keep": ["la progression en trois arrosages", "le comparatif avec / sans drainage"],
+  "avoid": ["présenter l'EC comme une preuve suffisante hors contexte"],
+  "issues": ["mécanisme à contextualiser selon terreau, coco et système fermé"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "8fbcf46df0eb0bada818cdeb5d00adbc1c3e508f5dfb2584a75ff0e37416ddd0",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "accumulation-sels-substrat",
+    "editorial_value": "utile",
+    "variant_group": "accumulation-sels-substrat",
+    "primary_target": { "kind": "existing-page", "domain": "09-ph-et-ec", "subject": "accumulation-de-sels" },
+    "related_subjects": ["drainage", "ec-entree-drainage"],
+    "merge_candidate": null,
+    "thematic_catalogue": null
+  }
+}

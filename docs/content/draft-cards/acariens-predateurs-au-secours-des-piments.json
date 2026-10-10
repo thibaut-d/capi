@@ -1,0 +1,37 @@
+{
+  "source_file": "Acariens prédateurs au secours des piments (1).png",
+  "format": "A4",
+  "title": "Les acariens prédateurs",
+  "subtitle": "Chaque espèce a ses proies préférées",
+  "charter": "creme-pinceau",
+  "family": "maladies-ravageurs",
+  "plan_page_guess": "Auxiliaires : acariens prédateurs et parasitoïdes",
+  "summary": "Comparatif visuel de quatre auxiliaires selon leurs proies : tétranyques, thrips, aleurodes et tarsonèmes.",
+  "sections": [
+    { "heading": "Choisir selon la proie", "block_type": "comparison", "items": [
+      { "icon": "acarien", "keyword": "Persimilis", "value": "tétranyques" },
+      { "icon": "acarien", "keyword": "Californicus", "value": "tétranyques, plus tolérant" },
+      { "icon": "acarien", "keyword": "Swirskii", "value": "thrips et aleurodes" },
+      { "icon": "acarien", "keyword": "Cucumeris", "value": "jeunes thrips" }
+    ], "notes": "quatre groupes avec macrophotographies des prédateurs et proies" }
+  ],
+  "images": [{ "subject": "acariens prédateurs et proies vus en macro", "style": "photo macro annotée", "placement": "grille centrale" }],
+  "text_density": { "word_count_estimate": 150, "longest_text_block_words": 12, "verdict": "faible" },
+  "key_messages": ["Un acarien prédateur n'en remplace pas un autre", "La proie détermine le choix", "Les auxiliaires chassent sur les feuilles"],
+  "keep": ["le tableau espèce → proie", "les silhouettes et échelles comparées"],
+  "avoid": ["présenter une espèce comme polyvalente sans préciser les stades ciblés"],
+  "issues": ["taxonomie et spectres de proies à vérifier avant publication"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "86ab9b3cf3d35728ee273e4665a560b7324cb5b8ab76f0ae2a7db3eb18c153d6",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "acariens-predateurs-auxiliaires",
+    "editorial_value": "utile",
+    "variant_group": "acariens-predateurs-auxiliaires",
+    "primary_target": { "kind": "existing-page", "domain": "24-maladies-ravageurs-lutte", "subject": "auxiliaires-acariens-predateurs-et-parasitoides" },
+    "related_subjects": ["tetranyques", "thrips", "aleurodes"],
+    "merge_candidate": null,
+    "thematic_catalogue": null
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "source_file": "Affiche pédagogique sur la germination (1).png",
+  "format": "A4",
+  "title": "Germination",
+  "subtitle": "Réveiller la graine",
+  "charter": "creme-pinceau",
+  "family": "germination",
+  "plan_page_guess": "Comment germe une graine",
+  "summary": "Affiche d'ouverture très visuelle montrant les étapes de la graine à la plantule et posant trois questions sur les besoins, les délais et le moment d'intervenir.",
+  "sections": [
+    {
+      "heading": "De la graine à la plantule",
+      "block_type": "progression",
+      "items": [
+        { "icon": "graine", "keyword": "Graine", "value": "dans le substrat" },
+        { "icon": "racine", "keyword": "Radicule", "value": "sortie de la première racine" },
+        { "icon": "plantule", "keyword": "Levée", "value": "premières feuilles" }
+      ],
+      "notes": "grande coupe photographique sur fond clair"
+    },
+    {
+      "heading": "Questions",
+      "block_type": "keyPoints",
+      "items": [
+        { "icon": "thermomètre", "keyword": "Besoins", "value": "de quoi la graine a-t-elle besoin ?" },
+        { "icon": "horloge", "keyword": "Temps", "value": "pourquoi certaines sont-elles plus lentes ?" },
+        { "icon": "main", "keyword": "Intervenir", "value": "quand faut-il agir ?" }
+      ],
+      "notes": "trois questions, sans réponses sur cette affiche"
+    }
+  ],
+  "images": [
+    { "subject": "progression photographique d'une graine germant jusqu'à la plantule", "style": "photo détourée et coupe de substrat", "placement": "centre" }
+  ],
+  "text_density": { "word_count_estimate": 35, "longest_text_block_words": 8, "verdict": "très faible" },
+  "key_messages": ["La germination est une progression", "Température, eau et air sont suggérés par des pictogrammes", "L'affiche sert d'introduction"],
+  "keep": ["la progression visuelle graine-racine-plantule", "les trois questions d'entrée"],
+  "avoid": ["traiter cette couverture comme une source de réponses", "créer une nouvelle page à partir de questions déjà couvertes"],
+  "issues": ["affiche introductive sans explication ni valeur vérifiable"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "61726176d8a57cc75200f3bdecf001c4a3728667899fa4591f43db15c3b1c9ef",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "introduction-germination",
+    "editorial_value": "évidente",
+    "variant_group": "introduction-germination",
+    "primary_target": { "kind": "existing-page", "domain": "02-graines-et-germination", "subject": "comment-germe-une-graine" },
+    "related_subjects": ["temperature-de-germination", "humidite-et-germination", "oxygene-et-germination", "germination-trop-lente"],
+    "merge_candidate": { "subject": "comment-germe-une-graine", "reason": "Cette couverture peut devenir l'entrée visuelle d'une page existante plutôt qu'une fiche autonome." },
+    "thematic_catalogue": null
+  }
+}

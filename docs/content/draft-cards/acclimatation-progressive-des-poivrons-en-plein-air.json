@@ -1,0 +1,42 @@
+{
+  "source_file": "Acclimatation progressive des poivrons en plein air (1).png",
+  "format": "A4",
+  "title": "Sortir au grand air",
+  "subtitle": "Habituer la plante progressivement",
+  "charter": "creme-pinceau",
+  "family": "jeunes-plants",
+  "plan_page_guess": "Endurcir un plant",
+  "summary": "Frise en quatre étapes : dedans, ombre claire, soleil doux puis extérieur, avec rappel des trois facteurs soleil, vent et fraîcheur.",
+  "sections": [
+    { "heading": "Quatre étapes", "block_type": "progression", "items": [
+      { "icon": "maison", "keyword": "Dedans", "value": "protégée" },
+      { "icon": "ombre", "keyword": "Ombre claire", "value": "premières sorties" },
+      { "icon": "soleil", "keyword": "Soleil doux", "value": "petit à petit" },
+      { "icon": "plante", "keyword": "Prête", "value": "dehors" }
+    ], "notes": "le même plant progresse de gauche à droite" },
+    { "heading": "Trois changements", "block_type": "keyPoints", "items": [
+      { "icon": "soleil", "keyword": "Soleil", "value": "habituer" },
+      { "icon": "vent", "keyword": "Vent", "value": "habituer" },
+      { "icon": "thermomètre", "keyword": "Fraîcheur", "value": "attendre si la nuit est froide" }
+    ], "notes": "bandeau final" }
+  ],
+  "images": [{ "subject": "même plant de piment dans quatre expositions successives", "style": "photo réaliste", "placement": "frise centrale" }],
+  "text_density": { "word_count_estimate": 115, "longest_text_block_words": 9, "verdict": "faible" },
+  "key_messages": ["Passer de l'ombre au soleil doux puis dehors", "Soleil, vent et fraîcheur changent ensemble", "Attendre si la nuit est froide"],
+  "keep": ["la progression en quatre images", "les trois facteurs réunis"],
+  "avoid": ["transformer les étapes en calendrier fixe"],
+  "issues": [],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "3333f70da5c1a7ee66a38da36650da20973658f51f4fe055e5cd3de24cce6783",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "endurcissement-progressif-exterieur",
+    "editorial_value": "utile",
+    "variant_group": "endurcissement-progressif-exterieur",
+    "primary_target": { "kind": "existing-page", "domain": "03-jeunes-plants", "subject": "endurcir-un-plant" },
+    "related_subjects": ["acclimater-au-soleil", "acclimater-au-vent"],
+    "merge_candidate": null,
+    "thematic_catalogue": null
+  }
+}

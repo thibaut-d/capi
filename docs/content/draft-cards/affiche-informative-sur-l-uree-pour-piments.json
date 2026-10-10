@@ -1,0 +1,70 @@
+{
+  "source_file": "Affiche informative sur l’urée pour piments (1).png",
+  "format": "A4",
+  "title": "Urée",
+  "subtitle": "Engrais minéral azoté très concentré",
+  "charter": "creme-pinceau",
+  "family": "nutrition",
+  "plan_page_guess": "Azote",
+  "summary": "Fiche matière première décrivant l'urée comme une source d'azote très concentrée, rapide et courte, avec ses usages possibles et ses risques de brûlure ou de pertes.",
+  "sections": [
+    {
+      "heading": "Informations",
+      "block_type": "infoRows",
+      "items": [
+        { "icon": "éclair", "keyword": "Vitesse", "value": "rapide" },
+        { "icon": "horloge", "keyword": "Durée", "value": "courte à moyenne" },
+        { "icon": "microbes", "keyword": "Rôle", "value": "transformation par les micro-organismes" },
+        { "icon": "goutte", "keyword": "Hydro", "value": "prudence" },
+        { "icon": "pot", "keyword": "Terreau", "value": "annoncé idéal" }
+      ],
+      "notes": "formule CO(NH2)2 et analyse N 46-P 0-K 0-Ca 0-Mg 0 affichées en haut"
+    },
+    {
+      "heading": "Pour le piment",
+      "block_type": "stageTable",
+      "items": [
+        { "icon": "plantule", "keyword": "Jeunes plants", "value": "prudence" },
+        { "icon": "feuille", "keyword": "Croissance", "value": "annoncé excellent" },
+        { "icon": "fleur", "keyword": "Floraison", "value": "si besoin" },
+        { "icon": "piment", "keyword": "Fructification", "value": "complément" },
+        { "icon": "carence", "keyword": "Carence N", "value": "très efficace" }
+      ],
+      "notes": "barre d'usage par stade"
+    },
+    {
+      "heading": "Forces et faiblesses",
+      "block_type": "doDont",
+      "items": [
+        { "icon": "coche", "keyword": "Concentration", "value": "très élevée" },
+        { "icon": "coche", "keyword": "Coût", "value": "peu de produit suffit" },
+        { "icon": "croix", "keyword": "Complet", "value": "non, apporte surtout de l'azote" },
+        { "icon": "croix", "keyword": "Brûlure", "value": "risque de surdosage" },
+        { "icon": "croix", "keyword": "Pertes", "value": "possibles en surface" }
+      ],
+      "notes": "deux colonnes à coches vertes et croix rouges"
+    }
+  ],
+  "images": [
+    { "subject": "granulés blancs d'urée au pied d'un plant de piment", "style": "photomontage pédagogique", "placement": "centre" },
+    { "subject": "racines et cycle de l'azote", "style": "schéma simplifié", "placement": "centre à droite" }
+  ],
+  "text_density": { "word_count_estimate": 170, "longest_text_block_words": 12, "verdict": "moyenne" },
+  "key_messages": ["L'urée est très concentrée en azote", "Elle n'est pas un engrais complet", "Le dosage et le mode d'application exigent de la prudence"],
+  "keep": ["le statut de matière première concentrée", "la confrontation forces / risques", "le repère par stade"],
+  "avoid": ["transformer les appréciations de l'affiche en recommandations de dosage", "recommander l'urée en hydroponie sans source"],
+  "issues": ["les usages par stade et la mention 'terreau idéal' sont des affirmations à sourcer", "aucun dosage exploitable ne doit être déduit de cette fiche"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "03e92065752e4d98b70d6ac6b7c09291aa907f514597589f011737fe0a1dc9f9",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "uree",
+    "editorial_value": "utile",
+    "variant_group": "uree",
+    "primary_target": { "kind": "new-subject", "domain": "10-nutrition", "subject": "uree" },
+    "related_subjects": ["azote", "engrais-mineraux", "risque-de-surdosage"],
+    "merge_candidate": { "subject": "azote", "reason": "L'urée peut devenir une matière première détaillée dans une page plus large sur les sources d'azote." },
+    "thematic_catalogue": { "id": "matieres-premieres-fertilisantes", "label": "Matières premières fertilisantes" }
+  }
+}

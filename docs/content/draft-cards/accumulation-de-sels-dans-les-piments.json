@@ -1,0 +1,42 @@
+{
+  "source_file": "Accumulation de sels dans les piments (1).png",
+  "format": "A4",
+  "title": "Accumulation de sels",
+  "subtitle": "Quand l'engrais reste dans le pot",
+  "charter": "creme-pinceau",
+  "family": "ph-ec",
+  "plan_page_guess": "Accumulation de sels",
+  "summary": "Relie fertilisations répétées, sels restant dans le substrat et hausse de l'EC ; propose de comparer EC d'entrée et de drainage avant toute correction.",
+  "sections": [
+    { "heading": "Comment ça s'accumule ?", "block_type": "progression", "items": [
+      { "icon": "engrais", "keyword": "Apport", "value": "eau, engrais et minéraux" },
+      { "icon": "substrat", "keyword": "Reste", "value": "une partie des sels" },
+      { "icon": "jauge", "keyword": "Monte", "value": "EC du substrat" }
+    ], "notes": "schéma vertical du cumul" },
+    { "heading": "Vérifier et agir", "block_type": "steps", "items": [
+      { "icon": "jauge", "keyword": "Comparer", "value": "EC d'entrée et du drainage" },
+      { "icon": "moins", "keyword": "Réduire", "value": "temporairement si l'accumulation est confirmée" },
+      { "icon": "goutte", "keyword": "Évacuer", "value": "avec un drainage contrôlé" },
+      { "icon": "jauge", "keyword": "Recontrôler", "value": "avant de reprendre" }
+    ], "notes": "les chiffres d'exemple ne sont pas des seuils universels" }
+  ],
+  "images": [{ "subject": "pot en coupe montrant sels et eau de drainage", "style": "schéma photoréaliste annoté", "placement": "centre" }],
+  "text_density": { "word_count_estimate": 300, "longest_text_block_words": 20, "verdict": "élevée" },
+  "key_messages": ["Les sels peuvent rester après absorption de l'eau", "Comparer les EC avant de corriger", "Le rinçage n'est pas présenté comme systématique"],
+  "keep": ["le schéma apport → cumul → EC", "la mise en garde contre la correction sans mesure"],
+  "avoid": ["reprendre 1,2 et 2,6 mS/cm comme seuils généraux", "assimiler toute pointe brune à un excès d'engrais"],
+  "issues": ["procédure et valeurs d'EC à sourcer selon le substrat avant publication"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "140144821b01374f39503a2b9c9f608bc7e6ac98fe0360e5e91c8277ded9c2f0",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "accumulation-sels-substrat",
+    "editorial_value": "utile",
+    "variant_group": "accumulation-sels-substrat",
+    "primary_target": { "kind": "existing-page", "domain": "09-ph-et-ec", "subject": "accumulation-de-sels" },
+    "related_subjects": ["ec-entree-drainage", "drainage"],
+    "merge_candidate": null,
+    "thematic_catalogue": null
+  }
+}

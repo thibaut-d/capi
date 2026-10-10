@@ -1,0 +1,41 @@
+{
+  "source_file": "Accélérer les générations de piments (1).png",
+  "format": "A4",
+  "title": "Accélérer les générations",
+  "subtitle": "Plus de cycles, moins d'années",
+  "charter": "creme-pinceau",
+  "family": "reproduction",
+  "plan_page_guess": "Accélérer les générations",
+  "summary": "Présente le speed breeding sous LED pour avancer une génération en hiver, tout en réservant la sélection des caractères extérieurs aux essais dehors.",
+  "sections": [
+    { "heading": "Cycle accéléré", "block_type": "progression", "items": [
+      { "icon": "pousse", "keyword": "Jeune plant", "value": "0–3 semaines annoncé" },
+      { "icon": "fleur", "keyword": "Floraison", "value": "≈ 21 jours annoncé" },
+      { "icon": "fruit", "keyword": "Fruit", "value": "≈ 50 jours annoncé" },
+      { "icon": "graines", "keyword": "Graines", "value": "≈ 70 jours annoncé" }
+    ], "notes": "résultats expérimentaux C. annuum à vérifier" },
+    { "heading": "Bon rythme", "block_type": "comparison", "items": [
+      { "icon": "led", "keyword": "Hiver", "value": "faire la génération suivante" },
+      { "icon": "soleil", "keyword": "Été", "value": "tester et sélectionner dehors" }
+    ], "notes": "ne pas confondre accélération et adaptation extérieure" }
+  ],
+  "images": [{ "subject": "cycle plant, fleur, fruit et graines sous LED", "style": "photo réaliste en frise", "placement": "haut" }],
+  "text_density": { "word_count_estimate": 150, "longest_text_block_words": 12, "verdict": "faible" },
+  "key_messages": ["La LED peut raccourcir un cycle expérimental", "La rusticité doit être testée dehors", "Les chiffres dépendent du protocole et de la variété"],
+  "keep": ["la séparation accélérer sous LED / sélectionner dehors", "la frise du cycle"],
+  "avoid": ["généraliser les durées expérimentales à toutes les variétés"],
+  "issues": ["les valeurs 51→21 et 128→71 jours exigent leur étude primaire"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "add1fb6fac51773290acf54b8bad2359f6c4c0327cd7f19187fa57601514f2a7",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "accelerer-generations-selection",
+    "editorial_value": "utile",
+    "variant_group": "accelerer-generations-selection",
+    "primary_target": { "kind": "new-subject", "domain": "26-reproduction-bouturage-hybridation", "subject": "accelerer-les-generations" },
+    "related_subjects": ["selectionner-un-caractere"],
+    "merge_candidate": null,
+    "thematic_catalogue": null
+  }
+}
