@@ -109,3 +109,9 @@ pas encore une décision de modifier `guide-plan.md`. Une fiche composite a un s
 - `issues` : signaler les caractères parasites de génération, les textes tronqués, les valeurs
   manifestement fausses.
 - Un JSON valide par fiche, rien d'autre dans le fichier.
+
+Pour les gros lots déjà figés par manifeste, `scripts/build-reviewed-draft-card-batch.py` transforme
+un registre TSV de revue visuelle en descriptions compactes. Le registre porte les décisions
+humaines de sujet, famille, destination, valeur éditoriale et groupe de variantes ; le script ne
+les infère pas de l'OCR. Il résout les collisions de noms par un suffixe d'empreinte et le contrôle
+`scripts/check-draft-cards.mjs` reste obligatoire après chaque lot.
