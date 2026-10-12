@@ -246,7 +246,10 @@ recommencer ni déplacer deux fois la même image.
    `docs/content/draft-cards/`, texte vu et non connaissances ajoutées ; identifiant stable dérivé
    du titre avec suffixe court d'empreinte seulement en cas de collision. Valider chaque lot avec
    `node scripts/check-draft-cards.mjs`, sans régénérer encore l'index global.
-4. [ ] **Construire la taxonomie du lot** : rapprocher chaque sujet des pages et dossiers existants,
+4. [~] *(2026-10-12 : 2 433 fiches et 1 617 sujets inventoriés dans
+   [draft-card-taxonomy.md](docs/content/draft-card-taxonomy.md) ; générateur relançable avec contrôle ;
+   gate à reprendre après les travaux variété parallèles qui modifient les captures E2E)*
+   **Construire la taxonomie du lot** : rapprocher chaque sujet des pages et dossiers existants,
    puis produire quatre listes relisibles avant déplacement : sujets existants, nouveaux dossiers
    hors plan, candidats à fusion dans une même page d'application, catalogues thématiques candidats.
    Les fiches marquées `évidente` apparaissent dans l'inventaire mais sont exclues de la liste des
