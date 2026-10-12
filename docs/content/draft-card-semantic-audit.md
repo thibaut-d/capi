@@ -37,6 +37,26 @@ La file historique est donc vide de ces 27 paires image/JSON. Les assertions des
 validées par ce classement : les images restent de la matière première concurrente et non des
 sources factuelles.
 
+### Contrôle final massif du 2026-10-13
+
+Le lot a été réconcilié en lecture binaire depuis le manifeste jusqu'à son emplacement final :
+
+- **2 433 empreintes uniques** dans le manifeste = **2 429 fiches classées** + **3 hors sujet**
+  conservées comme écartées + **1 fiche encore indécise** (« Piment Oiseau ») ;
+- **2 433 descriptions maîtres**, **2 433 descriptions classées** et **2 433 images appariées**,
+  sans contenu JSON divergent, empreinte multiple, image manquante, taille ni dimensions modifiées ;
+- **3 160 images** examinées dans `sources/` : aucun doublon exact, y compris hors du nouveau lot ;
+- **3 160 descriptions** validées par `scripts/check-draft-cards.mjs`, sans problème ;
+- huit copies présentes dans Téléchargements, correspondant à quatre empreintes déjà versées, ont
+  été supprimées après une seconde vérification SHA-256 ; les dix images restantes dans
+  Téléchargements ne correspondent à aucune image de `sources/`.
+
+La réconciliation est donc équilibrée et aucun fichier du manifeste ne subsiste dans
+Téléchargements. Les fichiers classés et leur sauvegarde hors Git restent les copies de référence.
+La sauvegarde compte 3 288 fichiers synchronisés ; elle conserve volontairement 36 anciens chemins
+distants, récupérables mais absents localement, correspondant aux fiches déplacées lors des deux
+revues. Le mécanisme de sauvegarde est append-only et ne propose pas de purge automatique.
+
 ## Décisions sur les groupes de variantes
 
 | Groupe | Décision | Cible | Fiches | Sujets | Motif |

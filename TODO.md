@@ -281,7 +281,12 @@ recommencer ni déplacer deux fois la même image.
    autre session ne travaille sur l'arbre : `node scripts/check-draft-cards.mjs --index`, puis
    `node scripts/build-guide-tree.mjs sources/guide`. Les `readme.md` générés ne sont jamais édités
    à la main.
-9. [ ] **Contrôle final** : chaque empreinte du manifeste a exactement un emplacement principal,
+9. [~] *(2026-10-13 : contrôle binaire massif vert — 2 433 empreintes uniques = 2 429 classées +
+   3 hors sujet + 1 indécise ; 2 433 descriptions maîtres, descriptions classées et images appariées ;
+   3 160 images de `sources/` sans doublon exact ; 8 copies de Téléchargements supprimées après
+   double contrôle SHA-256 ; 0 image du manifeste et 0 doublon avec `sources/` y subsistent ;
+   `check-draft-cards` : 3 160 descriptions, 0 problème. Reste uniquement le gate complet, différé
+   pendant les travaux parallèles.)* **Contrôle final** : chaque empreinte du manifeste a exactement un emplacement principal,
    chaque image versée a son JSON valide, aucun doublon bit à bit n'existe entre Téléchargements et
    `sources/`, aucun fichier préexistant n'a été écrasé, et les totaux entrée / écartés / classés /
    à classer se réconcilient.
