@@ -57,6 +57,11 @@ La sauvegarde compte 3 288 fichiers synchronisés ; elle conserve volontairement
 distants, récupérables mais absents localement, correspondant aux fiches déplacées lors des deux
 revues. Le mécanisme de sauvegarde est append-only et ne propose pas de purge automatique.
 
+L'inventaire de présélection qui en découle est
+[draft-card-selection-inventory.md](draft-card-selection-inventory.md), avec sa version JSON
+exhaustive. Il conserve les 2 433 fiches individuellement et résume leurs différences dans 1 267
+sujets, sans choisir de gagnante ni transformer les 971 nouveaux sujets candidats en chapitres.
+
 ## Décisions sur les groupes de variantes
 
 | Groupe | Décision | Cible | Fiches | Sujets | Motif |

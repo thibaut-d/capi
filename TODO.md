@@ -290,7 +290,12 @@ recommencer ni déplacer deux fois la même image.
    chaque image versée a son JSON valide, aucun doublon bit à bit n'existe entre Téléchargements et
    `sources/`, aucun fichier préexistant n'a été écrasé, et les totaux entrée / écartés / classés /
    à classer se réconcilient.
-10. [ ] **Remettre au propriétaire l'inventaire de sélection** par sujet : nombre de variantes,
+10. [~] *(2026-10-13 : inventaire exhaustif généré dans
+    [draft-card-selection-inventory.md](docs/content/draft-card-selection-inventory.md) et sa version
+    JSON — 2 433 fiches, 1 267 sujets, 296 dossiers existants, 971 nouveaux sujets candidats,
+    427 sujets à variantes, 73 fiches évidentes, 3 hors sujet et 215 regroupements audités ;
+    réconciliation de 2 433 empreintes et génération reproductible vertes. Reste le gate complet,
+    différé pendant les travaux parallèles.)* **Remettre au propriétaire l'inventaire de sélection** par sujet : nombre de variantes,
     mini-résumé des différences, signalement des fiches évidentes, regroupements proposés et
     nouveaux sujets. La sélection des meilleures fiches vient ensuite ; elle n'est pas faite au
     moment du rangement.
