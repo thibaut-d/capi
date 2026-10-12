@@ -254,7 +254,10 @@ recommencer ni déplacer deux fois la même image.
    hors plan, candidats à fusion dans une même page d'application, catalogues thématiques candidats.
    Les fiches marquées `évidente` apparaissent dans l'inventaire mais sont exclues de la liste des
    propositions de nouvelles pages.
-5. [ ] **Auditer les regroupements sémantiques** : pour chaque groupe, comparer titres, résumés et
+5. [~] *(2026-10-12 : 1 617 destinations rapprochées en 1 267 cibles finales, 215 groupes revus sur
+   18 planches, 0 ambiguïté restante ; table relançable dans
+   [draft-card-routing.json](docs/content/draft-card-routing.json) ; gate complet à reprendre après
+   les travaux variété parallèles)* **Auditer les regroupements sémantiques** : pour chaque groupe, comparer titres, résumés et
    messages clés ; contrôler visuellement au moins une fiche par groupe, toutes les fiches des
    groupes ambigus et toutes les propositions de nouveau dossier. Un même thème formulé autrement
    ne doit pas créer deux dossiers.
