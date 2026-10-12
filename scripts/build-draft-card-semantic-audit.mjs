@@ -291,9 +291,23 @@ const ROUTE_OVERRIDES = new Map(Object.entries({
   '31-a-propos-de-ce-guide/notes-varietes': ['31-a-propos-de-ce-guide', 'comment-sont-calculees-les-notes-des-varietes'],
   '31-a-propos-de-ce-guide/reperes-annexes': ['31-a-propos-de-ce-guide', 'unites-et-conversions'],
   '32-glossaire/lexique-piment': ['32-glossaire', 'lexique-piment'],
+  '01-bases/besoins-essentiels': ['01-bases', 'les-besoins-essentiels-d-une-plante'],
+  '02-graines-et-germination/graine-a-plante': ['02-graines-et-germination', 'comment-germe-une-graine'],
+  '02-graines-et-germination/patience-germination': ['02-graines-et-germination', 'germination-invisible'],
+  '07-temperature-humidite-et-climat/chaleur-piment': ['07-temperature-humidite-et-climat', 'temperature-culture'],
+  '27-science-du-piquant/gout-piment': ['27-science-du-piquant', 'arome-et-piquant'],
   'varietes/capsicum-coccineum': ['29-botanique', 'especes-sauvages-de-capsicum'],
   'varietes/habanero-mix': ['collections', 'habaneros'],
   'varietes/piment-oiseau': ['_a-classer', 'piment-oiseau'],
+}));
+
+const ROUTE_REASONS = new Map(Object.entries({
+  '01-bases/besoins-essentiels': 'revue visuelle du 2026-10-13 : variantes élémentaires conservées avec la page existante sans créer de nouveau chapitre',
+  '02-graines-et-germination/graine-a-plante': 'revue visuelle du 2026-10-13 : couverture simple du mécanisme de germination déjà traité',
+  '02-graines-et-germination/patience-germination': 'revue visuelle du 2026-10-13 : même message que la fiche existante sur la germination invisible',
+  '07-temperature-humidite-et-climat/chaleur-piment': 'revue visuelle du 2026-10-13 : introduction élémentaire aux températures de culture déjà traitées',
+  '27-science-du-piquant/gout-piment': "revue visuelle du 2026-10-13 : couvertures introductives du dossier existant sur l'arôme et le piquant",
+  'varietes/piment-oiseau': "revue visuelle du 2026-10-13 : nom vernaculaire ambigu couvrant plusieurs lignées, fusion refusée sans preuve d'identité",
 }));
 
 const VARIETY_OVERRIDES = new Map(Object.entries({
@@ -502,7 +516,7 @@ for (const group of targetGroups.values()) {
     [targetDomain, targetSubject] = override;
     status = folderKeys.has(`${targetDomain}/${targetSubject}`) ? 'manual-existing' : 'manual-merge';
     confidence = 'reviewed';
-    reason = 'arbitrage de l’audit global sur un conflit de regroupement ou une couverture introductive';
+    reason = ROUTE_REASONS.get(key) ?? 'arbitrage de l’audit global sur un conflit de regroupement ou une couverture introductive';
   } else if (editorial.size === 1 && editorial.has('hors sujet')) {
     targetDomain = '_a-classer';
     targetSubject = 'hors-sujet';
@@ -645,6 +659,16 @@ const lines = [
   `- **${decisions.size.toLocaleString('fr-FR')} groupes examinés** : ${[...decisions.values()].filter((item) => item.action === 'merge-page').length} fusions de page, ${[...decisions.values()].filter((item) => item.action === 'catalogue').length} catalogues, ${[...decisions.values()].filter((item) => item.action === 'keep-separate').length} faux regroupements séparés.`,
   `- **${routes.filter((route) => route.confidence === 'ambiguous').length} destinations ambiguës** restent dans la file de contrôle avant versement.`,
   `- **${visuallyReviewedCards.toLocaleString('fr-FR')} descriptions sur ${cards.length.toLocaleString('fr-FR')}** portent le contrôle visuel individuel ; les ${decisions.size.toLocaleString('fr-FR')} échantillons de groupes ont été revus sur ${Math.ceil(decisions.size / 12)} planches le 2026-10-12.`,
+  '',
+  '### Revue post-versement du 2026-10-13',
+  '',
+  'Les 13 fiches placées dans `_a-classer` ont été rouvertes individuellement. Neuf fiches évidentes',
+  'ont rejoint cinq dossiers existants sans créer de chapitre : besoins essentiels, germination',
+  'invisible, mécanisme de germination, température de culture, arôme et piquant. Trois fichiers restent',
+  'explicitement hors sujet (une photographie sans contenu pédagogique et deux planches-contact',
+  'historiques). La fiche « Piment Oiseau » reste isolée : ce nom vernaculaire peut désigner plusieurs',
+  'lignées et l’image ne permet pas une fusion fiable avec `piri-piri`, `malagueta`, `rawit` ou',
+  '`thai-hot`.',
   '',
   '## Décisions sur les groupes de variantes',
   '',

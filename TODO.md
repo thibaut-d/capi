@@ -268,7 +268,8 @@ recommencer ni déplacer deux fois la même image.
    ou un répertoire de descriptions de lot, ranger seulement les nouvelles images et refuser tout
    écrasement. Essai à blanc obligatoire avec totaux par domaine, sujet, hors-plan et non classé.
 7. [~] *(2026-10-12 : 2 433 images et leurs 2 433 descriptions versées dans 1 267 dossiers de sujet ;
-   13 fiches intentionnellement conservées dans `_a-classer` ; contrôle indépendant des présences,
+   revue du 2026-10-13 : 9 des 13 fiches de `_a-classer` replacées dans 5 dossiers existants,
+   3 hors sujet conservées et 1 nom vernaculaire « Piment Oiseau » laissé isolé faute d'identité fiable ; contrôle indépendant des présences,
    absences des originaux et SHA-256 : 0 erreur ; sauvegarde hors Git : 3 288 fichiers copiés ; gate
    complet à reprendre après les travaux variété parallèles)* **Verser le lot** dans
    `sources/guide/` avec `--apply` : image et copie de sa description dans

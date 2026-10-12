@@ -8,6 +8,16 @@ Audit généré par `node scripts/build-draft-card-semantic-audit.mjs`. La table
 - **0 destinations ambiguës** restent dans la file de contrôle avant versement.
 - **2 433 descriptions sur 2 433** portent le contrôle visuel individuel ; les 215 échantillons de groupes ont été revus sur 18 planches le 2026-10-12.
 
+### Revue post-versement du 2026-10-13
+
+Les 13 fiches placées dans `_a-classer` ont été rouvertes individuellement. Neuf fiches évidentes
+ont rejoint cinq dossiers existants sans créer de chapitre : besoins essentiels, germination
+invisible, mécanisme de germination, température de culture, arôme et piquant. Trois fichiers restent
+explicitement hors sujet (une photographie sans contenu pédagogique et deux planches-contact
+historiques). La fiche « Piment Oiseau » reste isolée : ce nom vernaculaire peut désigner plusieurs
+lignées et l'image ne permet pas une fusion fiable avec `piri-piri`, `malagueta`, `rawit` ou
+`thai-hot`.
+
 ## Décisions sur les groupes de variantes
 
 | Groupe | Décision | Cible | Fiches | Sujets | Motif |
@@ -241,12 +251,12 @@ Audit généré par `node scripts/build-draft-card-semantic-audit.mjs`. La table
 | collection | 45 |
 | existing-exact | 138 |
 | existing-probable | 17 |
-| manual-existing | 228 |
+| manual-existing | 233 |
 | manual-merge | 32 |
 | merge-existing | 18 |
 | merge-new | 351 |
 | new-subject | 626 |
-| obvious-only | 5 |
+| obvious-only | 0 |
 | off-topic | 3 |
 | variety-alias | 37 |
 | variety-new | 17 |

@@ -15,12 +15,11 @@
     "collection": 45,
     "existing-exact": 138,
     "existing-probable": 17,
-    "manual-existing": 228,
+    "manual-existing": 233,
     "manual-merge": 32,
     "merge-existing": 18,
     "merge-new": 351,
     "new-subject": 626,
-    "obvious-only": 5,
     "off-topic": 3,
     "variety-alias": 37,
     "variety-new": 17
@@ -3113,11 +3112,11 @@
     {
       "source_domain": "01-bases",
       "source_subject": "besoins-essentiels",
-      "target_domain": "_a-classer",
-      "target_subject": "evidentes",
-      "status": "obvious-only",
-      "confidence": "certain",
-      "reason": "conservée sans créer une proposition de page",
+      "target_domain": "01-bases",
+      "target_subject": "les-besoins-essentiels-d-une-plante",
+      "status": "manual-existing",
+      "confidence": "reviewed",
+      "reason": "revue visuelle du 2026-10-13 : variantes élémentaires conservées avec la page existante sans créer de nouveau chapitre",
       "catalogue": null,
       "kinds": [
         "existing-page",
@@ -3946,11 +3945,11 @@
     {
       "source_domain": "02-graines-et-germination",
       "source_subject": "graine-a-plante",
-      "target_domain": "_a-classer",
-      "target_subject": "evidentes",
-      "status": "obvious-only",
-      "confidence": "certain",
-      "reason": "conservée sans créer une proposition de page",
+      "target_domain": "02-graines-et-germination",
+      "target_subject": "comment-germe-une-graine",
+      "status": "manual-existing",
+      "confidence": "reviewed",
+      "reason": "revue visuelle du 2026-10-13 : couverture simple du mécanisme de germination déjà traité",
       "catalogue": null,
       "kinds": [
         "new-subject"
@@ -4345,11 +4344,11 @@
     {
       "source_domain": "02-graines-et-germination",
       "source_subject": "patience-germination",
-      "target_domain": "_a-classer",
-      "target_subject": "evidentes",
-      "status": "obvious-only",
-      "confidence": "certain",
-      "reason": "conservée sans créer une proposition de page",
+      "target_domain": "02-graines-et-germination",
+      "target_subject": "germination-invisible",
+      "status": "manual-existing",
+      "confidence": "reviewed",
+      "reason": "revue visuelle du 2026-10-13 : même message que la fiche existante sur la germination invisible",
       "catalogue": null,
       "kinds": [
         "new-subject"
@@ -7833,11 +7832,11 @@
     {
       "source_domain": "07-temperature-humidite-et-climat",
       "source_subject": "chaleur-piment",
-      "target_domain": "_a-classer",
-      "target_subject": "evidentes",
-      "status": "obvious-only",
-      "confidence": "certain",
-      "reason": "conservée sans créer une proposition de page",
+      "target_domain": "07-temperature-humidite-et-climat",
+      "target_subject": "temperature-culture",
+      "status": "manual-existing",
+      "confidence": "reviewed",
+      "reason": "revue visuelle du 2026-10-13 : introduction élémentaire aux températures de culture déjà traitées",
       "catalogue": null,
       "kinds": [
         "new-subject"
@@ -35665,11 +35664,11 @@
     {
       "source_domain": "27-science-du-piquant",
       "source_subject": "gout-piment",
-      "target_domain": "_a-classer",
-      "target_subject": "evidentes",
-      "status": "obvious-only",
-      "confidence": "certain",
-      "reason": "conservée sans créer une proposition de page",
+      "target_domain": "27-science-du-piquant",
+      "target_subject": "arome-et-piquant",
+      "status": "manual-existing",
+      "confidence": "reviewed",
+      "reason": "revue visuelle du 2026-10-13 : couvertures introductives du dossier existant sur l'arôme et le piquant",
       "catalogue": null,
       "kinds": [
         "new-subject"
@@ -41933,7 +41932,7 @@
       "target_subject": "piment-oiseau",
       "status": "manual-merge",
       "confidence": "reviewed",
-      "reason": "arbitrage de l’audit global sur un conflit de regroupement ou une couverture introductive",
+      "reason": "revue visuelle du 2026-10-13 : nom vernaculaire ambigu couvrant plusieurs lignées, fusion refusée sans preuve d'identité",
       "catalogue": null,
       "kinds": [
         "variety"
