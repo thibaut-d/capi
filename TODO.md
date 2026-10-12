@@ -269,7 +269,9 @@ recommencer ni déplacer deux fois la même image.
    écrasement. Essai à blanc obligatoire avec totaux par domaine, sujet, hors-plan et non classé.
 7. [~] *(2026-10-12 : 2 433 images et leurs 2 433 descriptions versées dans 1 267 dossiers de sujet ;
    revue du 2026-10-13 : 9 des 13 fiches de `_a-classer` replacées dans 5 dossiers existants,
-   3 hors sujet conservées et 1 nom vernaculaire « Piment Oiseau » laissé isolé faute d'identité fiable ; contrôle indépendant des présences,
+   3 hors sujet conservées et 1 nom vernaculaire « Piment Oiseau » laissé isolé faute d'identité fiable ;
+   les 27 anciennes fiches en attente ont aussi été relues et réparties dans 6 dossiers existants,
+   sans nouveau chapitre ni reliquat ; contrôle indépendant des présences,
    absences des originaux et SHA-256 : 0 erreur ; sauvegarde hors Git : 3 288 fichiers copiés ; gate
    complet à reprendre après les travaux variété parallèles)* **Verser le lot** dans
    `sources/guide/` avec `--apply` : image et copie de sa description dans

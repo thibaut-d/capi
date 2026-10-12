@@ -18,6 +18,25 @@ historiques). La fiche « Piment Oiseau » reste isolée : ce nom vernaculaire p
 lignées et l'image ne permet pas une fusion fiable avec `piri-piri`, `malagueta`, `rawit` ou
 `thai-hot`.
 
+### Audit des 27 fiches anciennes du 2026-10-13
+
+Les 27 fiches antérieures au nouveau lot, encore rangées dans `_a-classer`, ont toutes été relues
+visuellement avec leur description JSON. Elles rejoignent six dossiers existants, sans créer de
+page ni de chapitre :
+
+| Destination | Fiches | Décision |
+| --- | ---: | --- |
+| `01-bases/choisir-son-mode-de-culture` | 2 | comparatifs de substrats |
+| `01-bases/de-la-graine-au-fruit-en-images` | 6 | cinq variantes illustrées et une couverture décorative |
+| `01-bases/le-cycle-complet-du-piment` | 14 | variantes du parcours semis → récolte |
+| `26-reproduction-bouturage-hybridation/creer-sa-propre-variete` | 2 | couvertures sur la sélection et les croisements |
+| `30-histoire/anecdotes-et-records-du-piment` | 1 | cinq anecdotes hétérogènes à vérifier avant rédaction |
+| `31-a-propos-de-ce-guide/architecture-guide` | 2 | planche-contact et bilan de fin de parcours, utiles comme gabarits plutôt que comme contenu |
+
+La file historique est donc vide de ces 27 paires image/JSON. Les assertions des fiches ne sont pas
+validées par ce classement : les images restent de la matière première concurrente et non des
+sources factuelles.
+
 ## Décisions sur les groupes de variantes
 
 | Groupe | Décision | Cible | Fiches | Sujets | Motif |
