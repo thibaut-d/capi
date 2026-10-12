@@ -1,0 +1,41 @@
+{
+  "source_file": "Affiche pédagogique sur les gibbérellines du piment (1).png",
+  "format": "A4",
+  "title": "Gibbérellines",
+  "subtitle": "Germer et grandir",
+  "charter": "creme-pinceau",
+  "family": "biologie",
+  "plan_page_guess": "GA3 et germination",
+  "summary": "Explique visuellement deux effets attribués aux gibbérellines : lever la dormance de graines et allonger les tiges, tout en opposant une croissance équilibrée à un étiolement excessif.",
+  "sections": [
+    { "heading": "Germer", "block_type": "progression", "items": [
+      { "icon": "graine", "keyword": "Dormance", "value": "graine au repos" },
+      { "icon": "goutte", "keyword": "Signal", "value": "réserves mobilisées" },
+      { "icon": "germe", "keyword": "Germination", "value": "la racine sort" }
+    ], "notes": "suite de trois dessins de graine" },
+    { "heading": "S'allonger", "block_type": "comparison", "items": [
+      { "icon": "tige", "keyword": "Cellules", "value": "grandissent et s'allongent" },
+      { "icon": "soleil", "keyword": "Équilibre", "value": "lumière, température, eau et substrat" },
+      { "icon": "croix", "keyword": "Excès", "value": "plante trop haute et fragile" }
+    ], "notes": "comparaison avant-après et plantules équilibrée / filée" }
+  ],
+  "images": [{ "subject": "graine germant, racines et plantules de hauteurs différentes", "style": "schéma botanique photoréaliste", "placement": "toute la page" }],
+  "text_density": { "word_count_estimate": 180, "longest_text_block_words": 16, "verdict": "moyenne" },
+  "key_messages": ["Les gibbérellines participent à la germination", "Elles favorisent aussi l'allongement", "Plus n'est pas toujours mieux"],
+  "keep": ["les deux fonctions germer / s'allonger", "l'avertissement contre l'allongement excessif"],
+  "avoid": ["laisser entendre qu'une application de GA3 est nécessaire à toute germination"],
+  "issues": ["les mécanismes et l'effet d'une application externe demandent des sources primaires"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "e25d34f101b610e16a8c31a499799b7dea12f081becf7742925f5d5fe6581f5c",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "gibberellines-germination-et-allongement",
+    "editorial_value": "utile",
+    "variant_group": "gibberellines-germination-et-allongement",
+    "primary_target": { "kind": "existing-page", "domain": "02-graines-et-germination", "subject": "ga3-et-germination" },
+    "related_subjects": ["quand-utiliser-le-ga3", "etiolement"],
+    "merge_candidate": { "subject": "ga3-et-germination", "reason": "La biologie générale peut introduire la page pratique sur le GA3 sans créer un doublon." },
+    "thematic_catalogue": { "id": "regulateurs-de-croissance", "label": "Régulateurs de croissance" }
+  }
+}

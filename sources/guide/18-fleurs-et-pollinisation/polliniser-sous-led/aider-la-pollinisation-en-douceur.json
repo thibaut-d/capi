@@ -1,0 +1,41 @@
+{
+  "source_file": "Aider la pollinisation en douceur (1).png",
+  "format": "A4",
+  "title": "Aider la pollinisation",
+  "subtitle": "En intérieur, un petit mouvement peut suffire",
+  "charter": "creme-pinceau",
+  "family": "fleurs-pollinisation",
+  "plan_page_guess": "Polliniser sous LED",
+  "summary": "Montre trois gestes légers pour déplacer le pollen en intérieur — vibration, air doux ou contact délicat — et met en garde contre les gestes brusques.",
+  "sections": [
+    { "heading": "Trois gestes doux", "block_type": "steps", "items": [
+      { "icon": "doigt", "keyword": "Vibration", "value": "faire bouger légèrement la fleur" },
+      { "icon": "vent", "keyword": "Air doux", "value": "faire circuler un peu d'air" },
+      { "icon": "pinceau", "keyword": "Contact", "value": "transférer le pollen délicatement" }
+    ], "notes": "fleurs et outils photographiés" },
+    { "heading": "Pas comme ça", "block_type": "doDont", "items": [
+      { "icon": "croix", "keyword": "Secouer", "value": "pas fortement" },
+      { "icon": "croix", "keyword": "Ventiler", "value": "pas puissamment" },
+      { "icon": "croix", "keyword": "Forcer", "value": "ne pas tirer sur les fleurs" }
+    ], "notes": "trois gestes barrés en rouge" }
+  ],
+  "images": [{ "subject": "fleurs de piment, pollen, petit ventilateur et pinceau", "style": "photos annotées", "placement": "toute la page" }],
+  "text_density": { "word_count_estimate": 125, "longest_text_block_words": 12, "verdict": "faible" },
+  "key_messages": ["Un mouvement léger peut déplacer le pollen", "Plusieurs méthodes douces existent", "Le geste doit rester délicat"],
+  "keep": ["les trois options côte à côte", "le contraste doux / brutal"],
+  "avoid": ["présenter l'intervention comme toujours nécessaire"],
+  "issues": ["les conditions dans lesquelles une aide améliore réellement la nouaison doivent être sourcées"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "b1c46443c3596973c07aaa6802c783a14497bf0cfc0f8bcc8d23b70aff3585ec",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "pollinisation-assistee-douce",
+    "editorial_value": "utile",
+    "variant_group": "pollinisation-assistee-douce",
+    "primary_target": { "kind": "existing-page", "domain": "18-fleurs-et-pollinisation", "subject": "polliniser-sous-led" },
+    "related_subjects": ["vibrer-les-fleurs", "polliniser-a-la-main", "autopollinisation"],
+    "merge_candidate": { "subject": "polliniser-sous-led", "reason": "Les trois gestes sont des variantes d'une même aide à la pollinisation en intérieur." },
+    "thematic_catalogue": null
+  }
+}

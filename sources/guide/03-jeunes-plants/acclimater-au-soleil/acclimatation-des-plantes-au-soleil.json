@@ -1,0 +1,39 @@
+{
+  "source_file": "Acclimatation des plantes au soleil (1).png",
+  "format": "A4",
+  "title": "Le soleil peut brûler",
+  "subtitle": "Une plante doit s'habituer au soleil direct",
+  "charter": "creme-pinceau",
+  "family": "jeunes-plants",
+  "plan_page_guess": "Acclimater au soleil",
+  "summary": "Oppose exposition brutale et soleil progressif, aide à reconnaître une brûlure localisée sur les parties exposées et conseille d'observer les nouvelles feuilles.",
+  "sections": [
+    { "heading": "Brutal ou progressif", "block_type": "comparison", "items": [
+      { "icon": "croix", "keyword": "Plein soleil d'un coup", "value": "feuilles non habituées abîmées" },
+      { "icon": "coche", "keyword": "Soleil progressif", "value": "le feuillage s'habitue" }
+    ], "notes": "deux plants comparés" },
+    { "heading": "Reconnaître", "block_type": "doDont", "items": [
+      { "icon": "feuille", "keyword": "Brûlure", "value": "zones pâles sur les feuilles exposées" },
+      { "icon": "goutte", "keyword": "Soif", "value": "feuilles molles sur toute la plante" }
+    ], "notes": "ne pas confondre les deux symptômes" }
+  ],
+  "images": [{ "subject": "plants avant et après exposition brutale ou progressive", "style": "photo réaliste annotée", "placement": "comparatif principal" }],
+  "text_density": { "word_count_estimate": 180, "longest_text_block_words": 13, "verdict": "moyenne" },
+  "key_messages": ["Le changement brutal cause le dommage", "Augmenter l'exposition progressivement", "Une feuille brûlée ne reverdit pas"],
+  "keep": ["la comparaison visuelle exposition brutale / progressive", "la distinction brûlure / soif"],
+  "avoid": ["faire croire que le soleil est toujours sans risque une fois la plante acclimatée"],
+  "issues": [],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "0ca50d6d8b429f54074027594343f57a46ef724a6761e9838fd1c273c2646843",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "acclimatation-soleil",
+    "editorial_value": "utile",
+    "variant_group": "acclimatation-soleil",
+    "primary_target": { "kind": "existing-page", "domain": "03-jeunes-plants", "subject": "acclimater-au-soleil" },
+    "related_subjects": ["endurcir-un-plant", "acclimater-au-vent"],
+    "merge_candidate": { "subject": "endurcir-un-plant", "reason": "L'application pourrait réunir soleil, vent et température dans une même séquence progressive." },
+    "thematic_catalogue": null
+  }
+}

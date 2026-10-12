@@ -267,7 +267,11 @@ recommencer ni déplacer deux fois la même image.
    reprendre après les travaux variété parallèles)* **Faire évoluer le script de tri** : `scripts/sort-draft-cards.mjs` doit accepter un manifeste
    ou un répertoire de descriptions de lot, ranger seulement les nouvelles images et refuser tout
    écrasement. Essai à blanc obligatoire avec totaux par domaine, sujet, hors-plan et non classé.
-7. [ ] **Verser le lot** dans `sources/guide/` avec `--apply` : image et copie de sa description dans
+7. [~] *(2026-10-12 : 2 433 images et leurs 2 433 descriptions versées dans 1 267 dossiers de sujet ;
+   13 fiches intentionnellement conservées dans `_a-classer` ; contrôle indépendant des présences,
+   absences des originaux et SHA-256 : 0 erreur ; sauvegarde hors Git : 3 288 fichiers copiés ; gate
+   complet à reprendre après les travaux variété parallèles)* **Verser le lot** dans
+   `sources/guide/` avec `--apply` : image et copie de sa description dans
    le dossier de sujet ; créer les dossiers hors plan validés, garder les indécis dans
    `_a-classer/`, et ne modifier ni `guide-plan.md` ni les pages publiées pendant ce versement.
 8. [ ] **Régénérer une seule fois les fichiers dérivés**, après `git status` et seulement si aucune

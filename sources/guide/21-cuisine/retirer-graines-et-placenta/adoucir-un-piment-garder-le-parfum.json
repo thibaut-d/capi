@@ -1,0 +1,40 @@
+{
+  "source_file": "Adoucir un piment, garder le parfum (1).png",
+  "format": "A4",
+  "title": "Adoucir un piment",
+  "subtitle": "Retire l'intérieur, garde la chair",
+  "charter": "creme-pinceau",
+  "family": "cuisine",
+  "plan_page_guess": "Retirer graines et placenta",
+  "summary": "Montre en trois gestes l'ouverture du fruit, le retrait des tissus blancs et des graines, puis la cuisson, avec la promesse d'un piquant réduit et d'un parfum conservé.",
+  "sections": [
+    { "heading": "Comment faire ?", "block_type": "steps", "items": [
+      { "icon": "couteau", "keyword": "Ouvre", "value": "le fruit" },
+      { "icon": "main", "keyword": "Retire", "value": "le blanc et les graines" },
+      { "icon": "casserole", "keyword": "Cuisine", "value": "la chair" }
+    ], "notes": "fruit ouvert montré avant et après" },
+    { "heading": "Résultat annoncé", "block_type": "comparison", "items": [
+      { "icon": "arôme", "keyword": "Parfum", "value": "reste présent" },
+      { "icon": "flamme", "keyword": "Feu", "value": "diminue" }
+    ], "notes": "bandeau final" }
+  ],
+  "images": [{ "subject": "piment rouge ouvert, placenta retiré", "style": "photo culinaire réaliste", "placement": "héros et trois gestes" }],
+  "text_density": { "word_count_estimate": 55, "longest_text_block_words": 7, "verdict": "très faible" },
+  "key_messages": ["Le placenta concentre une grande part de la capsaïcine", "Retirer l'intérieur peut réduire le piquant", "La chair aromatique est conservée"],
+  "keep": ["les trois gestes très lisibles", "l'opposition parfum / feu"],
+  "avoid": ["promettre une suppression complète du piquant", "attribuer le piquant aux seules graines"],
+  "issues": ["le texte associe blanc et graines ; préciser le rôle principal du placenta après vérification"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "a10462821d97574e1c0c601b96ecd46bbc9fb35abdd335a98aae5cdd6a9547cf",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "retirer-placenta-reduire-piquant",
+    "editorial_value": "utile",
+    "variant_group": "retirer-placenta-reduire-piquant",
+    "primary_target": { "kind": "existing-page", "domain": "21-cuisine", "subject": "retirer-graines-et-placenta" },
+    "related_subjects": ["doser-le-piment-dans-un-plat"],
+    "merge_candidate": null,
+    "thematic_catalogue": null
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "source_file": "Accélérer les générations végétales (1).png",
+  "format": "A4",
+  "title": "Accélérer les générations végétales",
+  "subtitle": "La LED fait gagner du temps",
+  "charter": "creme-pinceau",
+  "family": "reproduction",
+  "plan_page_guess": "Accélérer les générations",
+  "summary": "Variante centrée sur la boucle croître, fleurir, fructifier et récolter les graines sous LED, avec validation des sélections en extérieur.",
+  "sections": [
+    { "heading": "Cycle sous LED", "block_type": "steps", "items": [
+      { "icon": "pousse", "keyword": "Croître", "value": "jeune plant" },
+      { "icon": "fleur", "keyword": "Fleurir", "value": "≈ 21 jours annoncé" },
+      { "icon": "fruit", "keyword": "Fructifier", "value": "≈ 71 jours jusqu'au premier fruit annoncé" },
+      { "icon": "graines", "keyword": "Récolter", "value": "puis recommencer" }
+    ], "notes": "boucle circulaire" },
+    { "heading": "Ne pas confondre", "block_type": "important", "items": [
+      { "icon": "extérieur", "keyword": "Adaptation dehors", "value": "doit être testée dehors" }
+    ], "notes": "contrepoint au protocole sous LED" }
+  ],
+  "images": [{ "subject": "piments à quatre stades sous éclairage horticole", "style": "photo réaliste", "placement": "frise et cycle" }],
+  "text_density": { "word_count_estimate": 140, "longest_text_block_words": 12, "verdict": "faible" },
+  "key_messages": ["Le cycle se répète sous LED", "La performance sous LED ne prouve pas l'adaptation dehors", "Les tests extérieurs restent décisifs"],
+  "keep": ["la boucle de quatre étapes", "le contrepoint sous LED / dehors"],
+  "avoid": ["présenter les délais comme garantis"],
+  "issues": ["chiffres expérimentaux à rattacher à leur source et à leur protocole"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "7c95a9d589e40c770e390ea07cc6a2ca6831627fe3fa99afa826a9d684b94249",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "accelerer-generations-selection",
+    "editorial_value": "utile",
+    "variant_group": "accelerer-generations-selection",
+    "primary_target": { "kind": "new-subject", "domain": "26-reproduction-bouturage-hybridation", "subject": "accelerer-les-generations" },
+    "related_subjects": ["selectionner-un-caractere"],
+    "merge_candidate": null,
+    "thematic_catalogue": null
+  }
+}

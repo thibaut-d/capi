@@ -1,0 +1,44 @@
+{
+  "source_file": "Affiche recette du poulet yassa sénégalais (1).png",
+  "format": "A4",
+  "title": "Poulet yassa sénégalais",
+  "subtitle": "Oignons, citron, moutarde et piment",
+  "charter": "creme-pinceau",
+  "family": "cuisine",
+  "plan_page_guess": "Recettes par niveau de piquant",
+  "summary": "Recette illustrée pour quatre personnes : mariner le poulet au citron, le dorer, fondre beaucoup d'oignons puis réunir le tout, avec piment entier ou coupé selon le feu recherché.",
+  "sections": [
+    { "heading": "Il te faut", "block_type": "materials", "items": [
+      { "icon": "poulet", "keyword": "Poulet", "value": "4 cuisses" },
+      { "icon": "oignon", "keyword": "Oignons", "value": "base généreuse" },
+      { "icon": "citron", "keyword": "Citrons", "value": "acidité et marinade" },
+      { "icon": "moutarde", "keyword": "Moutarde", "value": "dans la sauce" },
+      { "icon": "piment", "keyword": "Piment", "value": "entier ou coupé" }
+    ], "notes": "ingrédients pour quatre personnes" },
+    { "heading": "Quatre étapes", "block_type": "steps", "items": [
+      { "icon": "bol", "keyword": "Marine", "value": "poulet, citron et aromates" },
+      { "icon": "poêle", "keyword": "Dore", "value": "le poulet" },
+      { "icon": "oignon", "keyword": "Fonds", "value": "les oignons" },
+      { "icon": "casserole", "keyword": "Réunis", "value": "et laisse mijoter" }
+    ], "notes": "quatre photos de préparation" }
+  ],
+  "images": [{ "subject": "poulet yassa avec oignons et citron servi avec riz", "style": "photo culinaire", "placement": "héros en haut" }],
+  "text_density": { "word_count_estimate": 210, "longest_text_block_words": 16, "verdict": "moyenne" },
+  "key_messages": ["Citron et oignons définissent le plat", "Le poulet marine avant cuisson", "Le piment entier ou coupé module la diffusion"],
+  "keep": ["la chronologie marinade-cuisson", "le choix piment entier / coupé"],
+  "avoid": ["affirmer un niveau de piquant fixe", "publier les durées sans vérification"],
+  "issues": ["recette et authenticité culturelle à vérifier auprès de sources culinaires"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "9c5e72995ec2f1aa79009178ec4088c4725a206f4955377470ed6632a51da641",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "poulet-yassa-senegalais",
+    "editorial_value": "utile",
+    "variant_group": "poulet-yassa-senegalais",
+    "primary_target": { "kind": "new-subject", "domain": "21-cuisine", "subject": "poulet-yassa-senegalais" },
+    "related_subjects": ["recettes-par-niveau-de-piquant", "doser-le-piment-dans-un-plat"],
+    "merge_candidate": { "subject": "recettes-par-niveau-de-piquant", "reason": "La recette relève du catalogue culinaire plutôt que d'un chapitre autonome." },
+    "thematic_catalogue": { "id": "recettes-au-piment", "label": "Recettes au piment" }
+  }
+}

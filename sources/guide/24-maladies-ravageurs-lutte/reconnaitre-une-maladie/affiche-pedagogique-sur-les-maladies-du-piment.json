@@ -1,0 +1,42 @@
+{
+  "source_file": "Affiche pédagogique sur les maladies du piment (1).png",
+  "format": "A4",
+  "title": "Maladies",
+  "subtitle": "Reconnaître les signes",
+  "charter": "creme-pinceau",
+  "family": "diagnostic",
+  "plan_page_guess": "Reconnaître une maladie",
+  "summary": "Affiche d'ouverture montrant qu'un problème peut toucher feuilles, tige, collet, fruits ou racines et proposant trois questions d'observation.",
+  "sections": [
+    { "heading": "Où ça commence ?", "block_type": "examples", "items": [
+      { "icon": "feuille", "keyword": "Feuilles", "value": "taches et jaunissement" },
+      { "icon": "tige", "keyword": "Tige ou collet", "value": "lésion localisée" },
+      { "icon": "fruit", "keyword": "Fruits", "value": "zone altérée" },
+      { "icon": "racines", "keyword": "Racines", "value": "état sous le substrat" }
+    ], "notes": "un plant central relié à quatre gros plans" },
+    { "heading": "Questions", "block_type": "keyPoints", "items": [
+      { "icon": "loupe", "keyword": "Partie", "value": "quelle partie est touchée ?" },
+      { "icon": "flèche", "keyword": "Propagation", "value": "le problème progresse-t-il ?" },
+      { "icon": "bouclier", "keyword": "Protection", "value": "comment protéger le reste ?" }
+    ], "notes": "questions sans réponse détaillée" }
+  ],
+  "images": [{ "subject": "plant de piment et gros plans de symptômes sur plusieurs organes", "style": "photomontage annoté", "placement": "centre" }],
+  "text_density": { "word_count_estimate": 45, "longest_text_block_words": 8, "verdict": "très faible" },
+  "key_messages": ["Localiser d'abord le symptôme", "Observer sa progression", "Protéger les parties ou plantes saines"],
+  "keep": ["la lecture par organe", "les trois questions d'entrée"],
+  "avoid": ["en faire une fiche de diagnostic suffisante", "créer un chapitre supplémentaire à partir de cette couverture"],
+  "issues": ["affiche introductive sans critères permettant d'identifier une maladie"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "c50c8cc994f291ec5b07f4c4af64b50ca8da2633a69c96d5b3243c711d9bfba0",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "introduction-diagnostic-maladies",
+    "editorial_value": "évidente",
+    "variant_group": "introduction-diagnostic-maladies",
+    "primary_target": { "kind": "existing-page", "domain": "24-maladies-ravageurs-lutte", "subject": "reconnaitre-une-maladie" },
+    "related_subjects": ["suivre-la-propagation-des-symptomes", "diagnostic-par-organe"],
+    "merge_candidate": { "subject": "reconnaitre-une-maladie", "reason": "Cette couverture est une entrée visuelle de la page existante." },
+    "thematic_catalogue": null
+  }
+}

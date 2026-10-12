@@ -1,0 +1,40 @@
+{
+  "source_file": "Agir au bon moment _ lutte biologique (1).png",
+  "format": "A4",
+  "title": "Agir au bon moment",
+  "subtitle": "Avant l'invasion",
+  "charter": "creme-pinceau",
+  "family": "maladies-ravageurs",
+  "plan_page_guess": "Lutte biologique",
+  "summary": "Explique que les auxiliaires sont plus efficaces sur un foyer limité : surveiller, identifier puis intervenir tôt, en distinguant prévention et action sur un foyer présent.",
+  "sections": [
+    { "heading": "Trois moments", "block_type": "progression", "items": [
+      { "icon": "loupe", "keyword": "Surveiller", "value": "quelques ravageurs" },
+      { "icon": "cible", "keyword": "Intervenir", "value": "un foyer apparaît" },
+      { "icon": "alerte", "keyword": "Infestation forte", "value": "les ravageurs pullulent" }
+    ], "notes": "trois plants montrant une infestation croissante" },
+    { "heading": "Deux stratégies", "block_type": "comparison", "items": [
+      { "icon": "bouclier", "keyword": "Prévention", "value": "auxiliaires préventifs et surveillance" },
+      { "icon": "cible", "keyword": "Foyer présent", "value": "auxiliaires curatifs et action rapide" }
+    ], "notes": "prévention à gauche, contrôle d'un foyer à droite" }
+  ],
+  "images": [{ "subject": "trois plants avec densité croissante de ravageurs et auxiliaires", "style": "photomontage pédagogique", "placement": "haut" }],
+  "text_density": { "word_count_estimate": 170, "longest_text_block_words": 16, "verdict": "moyenne" },
+  "key_messages": ["Inspecter régulièrement", "Identifier avant d'agir", "Les auxiliaires ne rattrapent pas toujours une forte invasion"],
+  "keep": ["la chronologie surveiller-identifier-agir", "la distinction prévention / curatif"],
+  "avoid": ["faire croire qu'un auxiliaire convient à tous les ravageurs"],
+  "issues": ["les seuils et délais d'intervention dépendent du ravageur et de l'auxiliaire"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "42a35d205ade2618461fee20ded3783acf62bc93765f87bb30490aa37fb5f183",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "moment-d-intervention-en-lutte-biologique",
+    "editorial_value": "utile",
+    "variant_group": "moment-d-intervention-en-lutte-biologique",
+    "primary_target": { "kind": "new-subject", "domain": "24-maladies-ravageurs-lutte", "subject": "moment-d-intervention-en-lutte-biologique" },
+    "related_subjects": ["auxiliaires-de-culture", "identifier-un-ravageur", "surveillance-des-ravageurs"],
+    "merge_candidate": { "subject": "strategie-de-lutte-biologique", "reason": "Le bon moment, le choix de l'auxiliaire et le suivi du foyer pourraient former une seule page opérationnelle." },
+    "thematic_catalogue": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "source_file": "Adapter l’arrosage au sol (1).png",
+  "format": "A4",
+  "title": "Adapter l'arrosage au sol",
+  "subtitle": "La même eau ne voyage pas pareil partout",
+  "charter": "creme-pinceau",
+  "family": "eau",
+  "plan_page_guess": "Arroser en pleine terre",
+  "summary": "Compare la forme du bulbe humide en sol sableux, limoneux et argileux, puis introduit l'arrosage fractionné avec pause et contrôle de la zone humide.",
+  "sections": [
+    { "heading": "Trois textures", "block_type": "comparison", "items": [
+      { "icon": "sable", "keyword": "Sableux", "value": "étroit, profond, petit et fréquent" },
+      { "icon": "sol", "keyword": "Limoneux", "value": "diffusion et stockage équilibrés" },
+      { "icon": "argile", "keyword": "Argileux", "value": "large, plus superficiel, lent et espacé" }
+    ], "notes": "trois coupes du bulbe humide" },
+    { "heading": "Cycle et pause", "block_type": "steps", "items": [
+      { "icon": "goutte", "keyword": "Arroser", "value": "quelques minutes" },
+      { "icon": "pause", "keyword": "Attendre", "value": "laisser pénétrer" },
+      { "icon": "goutte", "keyword": "Reprendre", "value": "limiter le ruissellement" },
+      { "icon": "pelle", "keyword": "Observer", "value": "la zone humide" }
+    ], "notes": "procédure surtout présentée pour l'argile" }
+  ],
+  "images": [{ "subject": "coupes de trois sols avec bulbes humides", "style": "schéma réaliste", "placement": "haut" }],
+  "text_density": { "word_count_estimate": 220, "longest_text_block_words": 14, "verdict": "moyenne" },
+  "key_messages": ["La texture change la diffusion de l'eau", "Fractionner peut limiter le ruissellement", "Observer le sol réel"],
+  "keep": ["les trois coupes comparables", "le contrôle du bulbe humide"],
+  "avoid": ["transformer petit/fréquent ou lent/espacé en fréquence universelle"],
+  "issues": ["stratégies à sourcer et à adapter au climat, à la profondeur et au débit"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "61273bd36e926372770b17cf45ce659a67e2ece01304169cb1add5c5441aae44",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "adapter-arrosage-texture-sol",
+    "editorial_value": "utile",
+    "variant_group": "adapter-arrosage-texture-sol",
+    "primary_target": { "kind": "existing-page", "domain": "08-eau-et-arrosage", "subject": "arroser-en-pleine-terre" },
+    "related_subjects": ["goutte-a-goutte", "combien-arroser"],
+    "merge_candidate": null,
+    "thematic_catalogue": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "source_file": "Adapter son engrais à son eau (1).png",
+  "format": "A4",
+  "title": "Adapter son engrais à son eau",
+  "subtitle": "L'eau fait déjà partie de la recette nutritive",
+  "charter": "creme-pinceau",
+  "family": "nutrition",
+  "plan_page_guess": "CalMag",
+  "summary": "Invite à additionner les minéraux de l'eau et ceux de l'engrais, notamment calcium et magnésium, avant d'ajouter automatiquement un supplément CalMag.",
+  "sections": [
+    { "heading": "Eau et engrais", "block_type": "formula", "items": [
+      { "icon": "goutte", "keyword": "Eau", "value": "apporte déjà des minéraux" },
+      { "icon": "engrais", "keyword": "Engrais", "value": "apporte les nutriments formulés" },
+      { "icon": "plante", "keyword": "Total", "value": "ce que reçoit la plante" }
+    ], "notes": "schéma racines avec Ca, Mg, N, P, K et oligoéléments" },
+    { "heading": "Démarche", "block_type": "steps", "items": [
+      { "icon": "analyse", "keyword": "Lire l'eau", "value": "Ca, Mg et EC" },
+      { "icon": "étiquette", "keyword": "Lire l'engrais", "value": "ce qu'il apporte" },
+      { "icon": "plus", "keyword": "Additionner", "value": "eau et engrais" },
+      { "icon": "réglage", "keyword": "Ajuster", "value": "seulement ce qui manque" }
+    ], "notes": "pas de CalMag automatique" }
+  ],
+  "images": [{ "subject": "racines entourées des minéraux de l'eau et de l'engrais", "style": "schéma photoréaliste", "placement": "centre" }],
+  "text_density": { "word_count_estimate": 190, "longest_text_block_words": 13, "verdict": "moyenne" },
+  "key_messages": ["L'eau peut déjà fournir Ca et Mg", "Additionner eau et engrais", "Compléter seulement un besoin identifié"],
+  "keep": ["la formule eau + engrais", "la démarche en quatre étapes"],
+  "avoid": ["déduire un besoin de CalMag de la seule dureté totale"],
+  "issues": ["la composition utile dépend de l'analyse réelle et de la forme des ions"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "b48e558323c4df96b0665eb1fe11b71f47b67e0fce6369994fe2ab529eb2a3d5",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "adapter-nutrition-a-l-eau",
+    "editorial_value": "utile",
+    "variant_group": "adapter-nutrition-a-l-eau",
+    "primary_target": { "kind": "existing-page", "domain": "10-nutrition", "subject": "calmag" },
+    "related_subjects": ["eau-douce-eau-dure", "lire-une-etiquette-d-engrais"],
+    "merge_candidate": null,
+    "thematic_catalogue": null
+  }
+}

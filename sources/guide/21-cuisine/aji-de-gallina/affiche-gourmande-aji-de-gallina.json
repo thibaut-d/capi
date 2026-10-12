@@ -1,0 +1,66 @@
+{
+  "source_file": "Affiche gourmande _ Ají de Gallina (1).png",
+  "format": "A4",
+  "title": "Ají de Gallina",
+  "subtitle": "Crémeux, fruité, réconfortant",
+  "charter": "creme-pinceau",
+  "family": "cuisine",
+  "plan_page_guess": "Recettes par niveau de piquant",
+  "summary": "Recette péruvienne illustrée pour quatre personnes : poulet effiloché dans une sauce crémeuse à l'ají amarillo, servi avec pommes de terre, riz, œufs et olives.",
+  "sections": [
+    {
+      "heading": "Il te faut",
+      "block_type": "materials",
+      "items": [
+        { "icon": "poulet", "keyword": "Poulet", "value": "500 g" },
+        { "icon": "piment", "keyword": "Ají amarillo", "value": "2 à 3 piments ou pâte" },
+        { "icon": "pain", "keyword": "Base", "value": "pain, lait et noix" },
+        { "icon": "oignon", "keyword": "Aromates", "value": "oignon, ail et parmesan" },
+        { "icon": "assiette", "keyword": "Service", "value": "pommes de terre, riz, œufs et olives" }
+      ],
+      "notes": "ingrédients illustrés par petites photos"
+    },
+    {
+      "heading": "Quatre étapes",
+      "block_type": "steps",
+      "items": [
+        { "icon": "casserole", "keyword": "Effiloche", "value": "cuire le poulet puis l'effilocher" },
+        { "icon": "mixeur", "keyword": "Prépare la base", "value": "faire revenir puis mixer la sauce" },
+        { "icon": "cuillère", "keyword": "Rends-la crémeuse", "value": "ajouter lait, pain et parmesan" },
+        { "icon": "poulet", "keyword": "Ajoute le poulet", "value": "mélanger et servir" }
+      ],
+      "notes": "suite de quatre vignettes culinaires"
+    },
+    {
+      "heading": "Doux ou crémeux",
+      "block_type": "comparison",
+      "items": [
+        { "icon": "piment", "keyword": "Plus doux", "value": "moins de piment" },
+        { "icon": "fromage", "keyword": "Plus crémeux", "value": "davantage de pain et parmesan" }
+      ],
+      "notes": "variantes simplifiées en bas de fiche"
+    }
+  ],
+  "images": [
+    { "subject": "assiette d'ají de gallina avec riz, œuf et olives", "style": "photo culinaire", "placement": "héros en haut" },
+    { "subject": "préparation en quatre étapes", "style": "photos rapprochées", "placement": "centre" }
+  ],
+  "text_density": { "word_count_estimate": 210, "longest_text_block_words": 20, "verdict": "moyenne" },
+  "key_messages": ["Recette pour quatre personnes", "L'ají amarillo apporte fruité et piquant", "La texture repose sur une base crémeuse"],
+  "keep": ["les ingrédients regroupés par fonction", "les quatre étapes illustrées", "les variantes d'intensité"],
+  "avoid": ["présenter les quantités lues sur l'affiche comme recette testée"],
+  "issues": ["les quantités et le déroulé doivent être vérifiés auprès d'une source culinaire avant publication"],
+  "language": "fr",
+  "batch": "2026-10-10-downloads",
+  "source_sha256": "99dff0b26477d1ec02e7046041cbc827dab053e82a98ed19e66b2fa5582e859b",
+  "sorting": {
+    "visual_reviewed": true,
+    "canonical_subject": "aji-de-gallina",
+    "editorial_value": "utile",
+    "variant_group": "aji-de-gallina",
+    "primary_target": { "kind": "new-subject", "domain": "21-cuisine", "subject": "aji-de-gallina" },
+    "related_subjects": ["aji-amarillo", "recettes-par-niveau-de-piquant"],
+    "merge_candidate": { "subject": "recettes-par-niveau-de-piquant", "reason": "La recette peut être proposée dans une collection navigable plutôt que comme chapitre autonome." },
+    "thematic_catalogue": { "id": "recettes-au-piment", "label": "Recettes au piment" }
+  }
+}
