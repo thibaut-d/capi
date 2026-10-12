@@ -115,3 +115,23 @@ un registre TSV de revue visuelle en descriptions compactes. Le registre porte l
 humaines de sujet, famille, destination, valeur éditoriale et groupe de variantes ; le script ne
 les infère pas de l'OCR. Il résout les collisions de noms par un suffixe d'empreinte et le contrôle
 `scripts/check-draft-cards.mjs` reste obligatoire après chaque lot.
+
+## Simuler puis verser un lot
+
+Le trieur consomme le manifeste figé et la table de routage auditée. Sans `--apply`, il vérifie
+toutes les empreintes, descriptions, routes et destinations sans déplacer de fichier. Le rapport
+JSON contient les totaux par domaine et par sujet ainsi que chaque opération prévue.
+
+```powershell
+node scripts/sort-draft-cards.mjs `
+  --manifest tmp/draft-cards-2026-10-10-manifest.json `
+  --routing docs/content/draft-card-routing.json `
+  --target sources/guide `
+  --report tmp/draft-card-sort-plan.json
+```
+
+Le mode `--descriptions <dossier> --source <dossier>` accepte aussi un répertoire qui ne contient
+qu'un lot moderne (`batch`, `source_sha256`, `sorting`). Le script refuse une route ambiguë, une
+empreinte différente, une description ou image absente, deux destinations identiques et tout
+écrasement. `--apply` copie d'abord toutes les images et descriptions sans écraser, vérifie les
+copies, puis retire les images du dossier source.

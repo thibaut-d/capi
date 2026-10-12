@@ -261,7 +261,10 @@ recommencer ni déplacer deux fois la même image.
    messages clés ; contrôler visuellement au moins une fiche par groupe, toutes les fiches des
    groupes ambigus et toutes les propositions de nouveau dossier. Un même thème formulé autrement
    ne doit pas créer deux dossiers.
-6. [ ] **Faire évoluer le script de tri** : `scripts/sort-draft-cards.mjs` doit accepter un manifeste
+6. [~] *(2026-10-12 : manifeste et répertoire de lot acceptés, routage audité obligatoire, SHA-256
+   et collisions prévalidés, quatre tests ; essai à blanc réel : 2 433/2 433 images, 1 267 sujets,
+   295 dossiers existants, 972 nouveaux, 13 fiches dans `_a-classer`, 0 erreur ; gate complet à
+   reprendre après les travaux variété parallèles)* **Faire évoluer le script de tri** : `scripts/sort-draft-cards.mjs` doit accepter un manifeste
    ou un répertoire de descriptions de lot, ranger seulement les nouvelles images et refuser tout
    écrasement. Essai à blanc obligatoire avec totaux par domaine, sujet, hors-plan et non classé.
 7. [ ] **Verser le lot** dans `sources/guide/` avec `--apply` : image et copie de sa description dans
