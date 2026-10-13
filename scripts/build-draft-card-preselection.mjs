@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const inventoryPath = path.join(root, 'docs', 'content', 'draft-card-selection-inventory.json');
 const routingPath = path.join(root, 'docs', 'content', 'draft-card-routing.json');
+const reviewPath = path.join(root, 'docs', 'content', 'draft-card-preselection-review.json');
 const jsonOutput = path.join(root, 'docs', 'content', 'draft-card-preselection.json');
 const markdownOutput = path.join(root, 'docs', 'content', 'draft-card-preselection.md');
 const check = process.argv.slice(2).includes('--check');
@@ -99,6 +100,14 @@ function scoreCard(card) {
 
 const inventory = JSON.parse(fs.readFileSync(inventoryPath, 'utf8'));
 const routing = JSON.parse(fs.readFileSync(routingPath, 'utf8'));
+const review = JSON.parse(fs.readFileSync(reviewPath, 'utf8'));
+const reviewKey = (subject, angle) => `${subject}\0${angle}`;
+const reviewOverrides = new Map();
+for (const override of review.overrides) {
+  const key = reviewKey(override.subject, override.angle);
+  if (reviewOverrides.has(key)) throw new Error(`Override de revue dupliqué : ${override.subject} / ${override.angle}`);
+  reviewOverrides.set(key, override);
+}
 const routeByHash = new Map();
 for (const route of routing.routes) {
   for (const hash of route.source_sha256 ?? []) {
@@ -113,6 +122,7 @@ const eligible = inventory.subjects.filter(
 if (eligible.length !== 417) throw new Error(`417 sujets attendus, ${eligible.length} trouvés`);
 
 const selections = [];
+const reviewedAngles = [];
 for (const subject of eligible) {
   const reviewedCards = subject.cards.map((card) => {
     const route = routeByHash.get(card.source_sha256);
@@ -136,18 +146,45 @@ for (const subject of eligible) {
   const angleSelections = [];
   for (const [angle, cards] of [...byAngle.entries()].sort(([left], [right]) => compare(left, right))) {
     cards.sort((left, right) => right.score - left.score || compare(left.title, right.title));
-    const winner = cards[0];
-    const alternatives = cards.slice(1).filter((card) => winner.score - card.score <= 2);
-    const margin = cards.length > 1 ? round(winner.score - cards[1].score) : null;
+    const automaticWinner = cards[0];
+    const margin = cards.length > 1 ? round(automaticWinner.score - cards[1].score) : null;
+    const automaticConfidence = cards.length === 1 ? 'unique' : margin > 5 ? 'high' : margin > 2 ? 'medium' : 'low';
+    const finalists = cards.filter((card) => automaticWinner.score - card.score <= 2);
+    const override = reviewOverrides.get(reviewKey(subject.subject, angle));
+    if (override && automaticConfidence !== 'low') {
+      throw new Error(`Override hors confiance basse : ${subject.subject} / ${angle}`);
+    }
+    const winner = override
+      ? finalists.find((card) => card.source_sha256 === override.selected_sha256)
+      : automaticWinner;
+    if (!winner) throw new Error(`Sélection revue absente des finalistes : ${subject.subject} / ${angle}`);
+    const alternatives = finalists.filter((card) => card.source_sha256 !== winner.source_sha256);
+    const confidence = automaticConfidence === 'low' && review.all_low_confidence_angles_reviewed
+      ? 'reviewed'
+      : automaticConfidence;
+    if (automaticConfidence === 'low') {
+      reviewedAngles.push({
+        path: subject.path,
+        subject: subject.subject,
+        angle,
+        finalists: finalists.length,
+        changed: winner.source_sha256 !== automaticWinner.source_sha256,
+      });
+    }
     angleSelections.push({
       angle,
       label: winner.source_label,
       compared_cards: cards.length,
       winner,
       alternatives,
-      reserve: cards.slice(1).filter((card) => winner.score - card.score > 2),
-      confidence: cards.length === 1 ? 'unique' : margin > 5 ? 'high' : margin > 2 ? 'medium' : 'low',
+      reserve: cards.filter((card) => !finalists.includes(card)),
+      confidence,
       margin,
+      ...(automaticConfidence === 'low' ? {
+        automatic_winner_sha256: automaticWinner.source_sha256,
+        review_changed: winner.source_sha256 !== automaticWinner.source_sha256,
+        review_rationale: override?.rationale ?? null,
+      } : {}),
     });
   }
 
@@ -163,8 +200,9 @@ for (const subject of eligible) {
   ];
   const confidences = angleSelections.map((angle) => angle.confidence);
   const confidence = confidences.includes('low') ? 'low'
-    : confidences.includes('medium') || confidences.includes('unique') ? 'medium'
-      : 'high';
+    : confidences.includes('reviewed') ? 'reviewed'
+      : confidences.includes('medium') || confidences.includes('unique') ? 'medium'
+        : 'high';
 
   selections.push({
     path: subject.path,
@@ -181,6 +219,23 @@ for (const subject of eligible) {
     reserve: reserveCards,
     angle_selections: angleSelections,
   });
+}
+
+const reviewedSubjects = new Set(reviewedAngles.map((angle) => angle.path));
+const reviewedFinalists = reviewedAngles.reduce((sum, angle) => sum + angle.finalists, 0);
+const changedAngles = reviewedAngles.filter((angle) => angle.changed).length;
+if (reviewedSubjects.size !== review.scope.subjects
+  || reviewedAngles.length !== review.scope.angles
+  || reviewedFinalists !== review.scope.finalists) {
+  throw new Error(`Périmètre de revue incohérent : ${reviewedSubjects.size} sujets, ${reviewedAngles.length} angles, ${reviewedFinalists} finalistes`);
+}
+if (changedAngles !== review.overrides.length) {
+  throw new Error(`${review.overrides.length} overrides attendus, ${changedAngles} changements appliqués`);
+}
+for (const key of reviewOverrides.keys()) {
+  if (!reviewedAngles.some((item) => reviewKey(item.subject, item.angle) === key)) {
+    throw new Error(`Override non appliqué : ${key.replace('\0', ' / ')}`);
+  }
 }
 
 const allSelectedHashes = new Set();
@@ -200,7 +255,12 @@ const counts = {
   reserve_cards: selections.reduce((sum, selection) => sum + selection.reserve.length, 0),
   high_confidence_subjects: selections.filter((selection) => selection.confidence === 'high').length,
   medium_confidence_subjects: selections.filter((selection) => selection.confidence === 'medium').length,
+  reviewed_confidence_subjects: selections.filter((selection) => selection.confidence === 'reviewed').length,
   low_confidence_subjects: selections.filter((selection) => selection.confidence === 'low').length,
+  reviewed_angles: reviewedAngles.length,
+  reviewed_finalists: reviewedFinalists,
+  changed_after_review: changedAngles,
+  confirmed_after_review: reviewedAngles.length - changedAngles,
 };
 
 const visualSpotChecks = [
@@ -258,6 +318,7 @@ const domains = unique(selections.map((selection) => selection.domain)).map((dom
     subjects: items.length,
     cards: items.reduce((sum, item) => sum + item.compared_cards, 0),
     shortlist: new Set(items.flatMap((item) => [item.primary, ...item.complements, ...item.alternatives]).map((card) => card.source_sha256)).size,
+    reviewed_confidence: items.filter((item) => item.confidence === 'reviewed').length,
     low_confidence: items.filter((item) => item.confidence === 'low').length,
   };
 });
@@ -271,6 +332,16 @@ const output = {
     rule: 'Une principale par sujet, un complément par angle sémantique distinct et conservation des quasi-égalités à deux points ou moins.',
     score: 'Richesse et clarté de la description issue de la revue visuelle ; bonus aux comparaisons, étapes, schémas, relations et synthèses ; pénalités aux couvertures, redondances, densité et défauts signalés.',
     limit: 'Le score ne valide ni les faits ni la qualité scientifique et ne supprime aucun fichier.',
+  },
+  low_confidence_review: {
+    source: path.relative(root, reviewPath).replaceAll('\\', '/'),
+    contact_sheets: review.scope.contact_sheets,
+    subjects: reviewedSubjects.size,
+    angles: reviewedAngles.length,
+    finalists: reviewedFinalists,
+    confirmed: reviewedAngles.length - changedAngles,
+    changed: changedAngles,
+    factual_validation: false,
   },
   visual_spot_checks: visualSpotChecks,
   totals: counts,
@@ -296,11 +367,16 @@ const markdown = [
   '- bonus aux comparaisons, étapes, schémas, relations et synthèses ; pénalités aux couvertures,',
   '  redondances, densité excessive et défauts explicitement signalés.',
   '',
-  '## Contrôle visuel ciblé',
+  '## Revue visuelle des faibles confiances',
   '',
-  'Dix-neuf fiches de huit groupes volumineux ou à faible confiance ont été rouvertes après le',
-  'classement automatique. Le contrôle confirme la principale dans chaque groupe et le rôle des',
-  'compléments, alternatives ou réserves ; il ne constitue pas une validation factuelle.',
+  `${reviewedSubjects.size} sujets à faible confiance ont été revus sur ${review.scope.contact_sheets} planches :`,
+  `${reviewedAngles.length} sous-angles et ${reviewedFinalists} finalistes comparés côte à côte.`,
+  `${reviewedAngles.length - changedAngles} choix automatiques ont été confirmés et ${changedAngles} corrigés.`,
+  'Cette passe juge la lisibilité et l’utilité éditoriale ; elle ne constitue pas une validation factuelle.',
+  '',
+  'Le fichier `docs/content/draft-card-preselection-review.json` conserve les arbitrages et leurs motifs.',
+  '',
+  '### Contrôles visuels initiaux',
   '',
   '| Sujet | Fiches rouvertes | Conclusion |',
   '| --- | ---: | --- |',
@@ -317,13 +393,14 @@ const markdown = [
   `| Alternatives quasi ex æquo | ${counts.near_tie_alternatives} |`,
   `| Liste courte unique | ${counts.shortlist_unique_cards} |`,
   `| Réserve | ${counts.reserve_cards} |`,
-  `| Confiance haute / moyenne / basse | ${counts.high_confidence_subjects} / ${counts.medium_confidence_subjects} / ${counts.low_confidence_subjects} |`,
+  `| Confiance haute / moyenne / revue / basse | ${counts.high_confidence_subjects} / ${counts.medium_confidence_subjects} / ${counts.reviewed_confidence_subjects} / ${counts.low_confidence_subjects} |`,
+  `| Sous-angles confirmés / corrigés après revue | ${counts.confirmed_after_review} / ${counts.changed_after_review} |`,
   '',
   '## Répartition par domaine',
   '',
-  '| Domaine | Sujets | Fiches | Liste courte | Confiance basse |',
-  '| --- | ---: | ---: | ---: | ---: |',
-  ...domains.map((domain) => `| \`${domain.domain}\` | ${domain.subjects} | ${domain.cards} | ${domain.shortlist} | ${domain.low_confidence} |`),
+  '| Domaine | Sujets | Fiches | Liste courte | Revue | Confiance basse |',
+  '| --- | ---: | ---: | ---: | ---: | ---: |',
+  ...domains.map((domain) => `| \`${domain.domain}\` | ${domain.subjects} | ${domain.cards} | ${domain.shortlist} | ${domain.reviewed_confidence} | ${domain.low_confidence} |`),
   '',
   '## Présélection exhaustive',
   '',

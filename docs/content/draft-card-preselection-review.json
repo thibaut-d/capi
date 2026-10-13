@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "reviewed": "2026-10-13",
+  "scope": {
+    "subjects": 167,
+    "angles": 181,
+    "finalists": 420,
+    "contact_sheets": 38
+  },
+  "method": "Comparaison visuelle de chaque angle automatiquement classé en confiance basse. Tous les finalistes situés à deux points ou moins du meilleur score ont été revus côte à côte. En l'absence d'override, le choix automatique est explicitement confirmé.",
+  "limit": "Cette revue juge la lisibilité, la hiérarchie visuelle et l'utilité éditoriale. Elle ne valide pas les faits scientifiques contenus dans les fiches.",
+  "all_low_confidence_angles_reviewed": true,
+  "overrides": [
+    {
+      "subject": "ga3-et-germination",
+      "angle": "ga3-germination",
+      "selected_sha256": "4cbf2bda2efe4f478dad5b90b29bbd09600a2e7c37f8315925c2d67ab059c91d",
+      "rationale": "Procédure plus directement exploitable et hiérarchie visuelle plus nette."
+    },
+    {
+      "subject": "apres-levee",
+      "angle": "apres-levee",
+      "selected_sha256": "4e0c99caf1dc64ef6ccd7f141a6d6d3a42a3204c8416e94ddede40d4f4873bb5",
+      "rationale": "Meilleure synthèse des gestes utiles juste après la levée."
+    },
+    {
+      "subject": "dli",
+      "angle": "lumiere-saison",
+      "selected_sha256": "07a2cb90e1b58b6391ef008995cf42e2b7847aa6868e435ed2ee60c886478bfa",
+      "rationale": "Lecture saisonnière plus immédiate et progression visuelle plus claire."
+    },
+    {
+      "subject": "survivre-ou-produire-ce-que-la-lumiere-permet",
+      "angle": "besoins-lumiere",
+      "selected_sha256": "8a44372e337a564d920878229f2301f67671f751f13a60a9c318fcb7cef7d865",
+      "rationale": "Relie plus clairement la quantité de lumière à l'objectif de récolte."
+    },
+    {
+      "subject": "arrosage-grand-pot",
+      "angle": "arrosage-grand-pot",
+      "selected_sha256": "16da571a38af4e0699d8fe9f37abd66f993063cac0c9076b0a5d8dbcf152c889",
+      "rationale": "Le geste des points d'eau multiples est compris en quelques secondes."
+    },
+    {
+      "subject": "quand-arroser",
+      "angle": "quand-arroser",
+      "selected_sha256": "2acfb728c85927fc992a4a8c97d317125a088adf18e8f43c1aaef7ebf2082f71",
+      "rationale": "Le besoin du pot prime sur une heure fixe, message plus universel et actionnable."
+    },
+    {
+      "subject": "mesure-ph-eau",
+      "angle": "mesurer-ph-hydro",
+      "selected_sha256": "4d2597ae5d25d33610bf5369c8168b2b6f0b141fc1cf0af863fa1da6a614ecd0",
+      "rationale": "Protocole de mesure mieux séquencé et plus facile à suivre."
+    },
+    {
+      "subject": "lecture-engrais",
+      "angle": "lire-etiquette-engrais",
+      "selected_sha256": "d02e6245660f082eaa56ca6faf83e71b97c49ce695efcd36561920fdebafc43c",
+      "rationale": "Décomposition de l'étiquette plus lisible et directement réutilisable."
+    },
+    {
+      "subject": "macro-micronutriments",
+      "angle": "macro-micronutriments",
+      "selected_sha256": "8d652a45a6ed694fa7c2f8827953636abf901dff6247c41a427a531fe792fdc2",
+      "rationale": "Vue d'ensemble plus équilibrée des macro- et micronutriments."
+    },
+    {
+      "subject": "biochar",
+      "angle": "biochar",
+      "selected_sha256": "3437124ead337dfe81ea7be047011d78fe533286c5d8fc66d6ca3fe30ab5694e",
+      "rationale": "Explique mieux le rôle du biochar dans la durée et dans le sol vivant."
+    },
+    {
+      "subject": "composer-sol-vivant",
+      "angle": "composer-sol-vivant",
+      "selected_sha256": "60285a54ee8b7eac5d23f115776cdf42356d3078c320eecad82b26a6d38d68f4",
+      "rationale": "Les trois briques sont plus faciles à identifier et à mémoriser."
+    },
+    {
+      "subject": "reconnaitre-un-sol-en-bonne-sante",
+      "angle": "structure-sol-vivant",
+      "selected_sha256": "c8b76b659fa4c1d822c6ac4140161640f3c5468f543bcbd3a76d60ed117c52e3",
+      "rationale": "La relation matière-eau-air est plus claire et plus générale."
+    },
+    {
+      "subject": "vermicompost",
+      "angle": "vermicompost",
+      "selected_sha256": "b19ba7facef4023141cbc07a15644ca6bc486d04566e09de8052b71e2f31d482",
+      "rationale": "Le rôle des vers et le résultat obtenu sont mieux reliés."
+    },
+    {
+      "subject": "aquaponie-cultiver-avec-des-poissons",
+      "angle": "aquaponie-cycle-azote",
+      "selected_sha256": "77228aa81556f9c64bce9e8a12d1a18e42289b56089065af58f70ba223beec9d",
+      "rationale": "Le cycle de l'azote devient le fil conducteur visible de la fiche."
+    },
+    {
+      "subject": "taille-d-hivernage",
+      "angle": "taille-hiver",
+      "selected_sha256": "965325444d60fd6300ce6578bf5c87ee65fdaa4d9e526303b28dd671d3917209",
+      "rationale": "Comparaison des niveaux de taille plus utile qu'une consigne unique."
+    },
+    {
+      "subject": "secher-des-piments",
+      "angle": "secher-conserver",
+      "selected_sha256": "4149edbbaa2133479557e1bc5ed414035eaf1f34da6534c6bb47ea910fd21e5f",
+      "rationale": "Contenu pratique complet à la place d'une variante trop proche d'une couverture."
+    },
+    {
+      "subject": "sauce-fermentee",
+      "angle": "sauces-fermentation",
+      "selected_sha256": "5d001f6caaeccc770361e23a0fd64cef91de31fdb43710e474ac737cdb9a8e15",
+      "rationale": "Déroulé de fermentation plus informatif et mieux structuré."
+    },
+    {
+      "subject": "carence-bore",
+      "angle": "carence-bore",
+      "selected_sha256": "675fe72b397a457afc84dd36fe10a5ed5d42f3b70fc89fddcb5f96b5a233a3b6",
+      "rationale": "Diagnostic visuel plus complet que la fiche minimale initiale."
+    },
+    {
+      "subject": "carence-cuivre",
+      "angle": "carence-cuivre",
+      "selected_sha256": "39a0d263cbfe84c55035ee38b1152f5139c06ab519c395be2a01505c8b3d9f82",
+      "rationale": "Signes et diagnostic sont mieux détaillés sans perdre la lisibilité."
+    },
+    {
+      "subject": "xyleme-et-phloeme",
+      "angle": "xyleme-et-phloeme",
+      "selected_sha256": "42b161c83589b7a62e6077d2039c7a413f691f1ae5ffe0e08056a70bfeaa67ba",
+      "rationale": "Montre les deux réseaux, leurs directions et leurs fonctions dans une même vue."
+    },
+    {
+      "subject": "rocoto-brown",
+      "angle": "rocoto-brown",
+      "selected_sha256": "2711e76ef45971e9dce173a0c9e11172261d6354242033f5bddfb18f9f91824a",
+      "rationale": "Présentation plus riche et titre propre, sans défaut de rendu parasite."
+    }
+  ]
+}

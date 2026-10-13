@@ -297,8 +297,10 @@ recommencer ni déplacer deux fois la même image.
     réconciliation de 2 433 empreintes et génération reproductible vertes. Présélection ajoutée dans
     [draft-card-preselection.md](docs/content/draft-card-preselection.md) et sa version JSON : 417
     sujets à variantes, 1 570 fiches comparées, 976 références en liste courte et 594 en réserve ;
-    19 fiches de 8 groupes volumineux ou à faible confiance rouvertes pour contrôle visuel. Aucun
-    fichier déplacé ou supprimé. Reste le gate complet, différé pendant les travaux parallèles.)*
+    seconde passe massive des 167 sujets à faible confiance sur 38 planches, soit 181 sous-angles
+    et 420 finalistes comparés : 160 choix confirmés, 21 corrigés et 0 faible confiance résiduelle.
+    Arbitrages consignés dans `draft-card-preselection-review.json`. Aucun fichier déplacé ou
+    supprimé. Reste le gate complet, différé pendant les travaux parallèles.)*
     **Remettre au propriétaire l'inventaire de sélection** par sujet : nombre de variantes,
     mini-résumé des différences, signalement des fiches évidentes, regroupements proposés et
     nouveaux sujets. La sélection des meilleures fiches vient ensuite ; elle n'est pas faite au
