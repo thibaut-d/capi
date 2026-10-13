@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "reviewed": "2026-10-13",
+  "scope": {
+    "subjects": 198,
+    "complements": 320,
+    "contact_sheets": 48
+  },
+  "method": "Comparaison visuelle de chaque compl?ment avec la fiche principale du m?me sujet. Un compl?ment reste en liste courte seulement s?il apporte un sous-angle, un protocole, une repr?sentation ou un cas d?usage distinct. Les reformulations redondantes, couvertures interrogatives pauvres et doublons de fiches vari?tales passent en r?serve.",
+  "limit": "Cette revue porte sur l?utilit? ?ditoriale et la redondance visuelle. Elle ne valide pas les faits scientifiques.",
+  "all_complements_reviewed": true,
+  "kept": 277,
+  "moved_to_reserve": 43,
+  "primary_overrides": [
+    {
+      "subject": "quand-arroser",
+      "path": "08-eau-et-arrosage/quand-arroser",
+      "selected_sha256": "2acfb728c85927fc992a4a8c97d317125a088adf18e8f43c1aaef7ebf2082f71",
+      "keep_replaced_primary": true,
+      "rationale": "La question utilisateur porte d?abord sur le moment d?arroser ; le pilotage connect? reste un approfondissement distinct."
+    },
+    {
+      "subject": "eau-douce-eau-dure",
+      "path": "08-eau-et-arrosage/eau-douce-eau-dure",
+      "selected_sha256": "45db8d8d7484b794ea84d49184f47168d75c3d6ae76a98d548d15e91a39f8869",
+      "keep_replaced_primary": false,
+      "rationale": "La fiche retenue compare r?ellement les qualit?s d?eau ; l?ancienne principale ?tait surtout une couverture interrogative."
+    },
+    {
+      "subject": "formes-engrais",
+      "path": "10-nutrition/formes-engrais",
+      "selected_sha256": "3c66a0d3493c26bbc858a21b6e624da178d9df4e1b300b1bbdf990ef80835012",
+      "keep_replaced_primary": false,
+      "rationale": "La fiche retenue couvre liquide, poudre et granul?s au lieu de limiter la comparaison ? deux formes."
+    },
+    {
+      "subject": "faune-sol",
+      "path": "24-maladies-ravageurs-lutte/faune-sol",
+      "selected_sha256": "19c4491f007905513af79731cc39409c2e97291297faa60c7ccf5c0b8f325ae3",
+      "keep_replaced_primary": true,
+      "rationale": "Le diagnostic d?composeur ou ravageur r?pond mieux au sujet g?n?ral ; la fiche sur les enchytr?ides reste un compl?ment sp?cifique."
+    }
+  ],
+  "moved_to_reserve_sha256": [
+    "0759f5f075adcf7823a37df4cdd0138214b674e4b22587d3ab1764b700a338ef",
+    "31ada29633cac080ca890d0e380c3044d4ca275aa67721d826c38052657544b1",
+    "6016d20f3819e91a9fad29bf3d6ff74f8f57008454124811677856d0b0136143",
+    "261c682dd2ba3c56ee1f250f5d707cf05523a8844ea7b8dd3e77cb137650de5c",
+    "5b1b22c59058534232a508dba81e01357a4231c528932ae641a9c375b180a85b",
+    "e4e6b4484fa8468b709a03f0f935ea50e17f5a84497bf797970ce6986d2ebf9c",
+    "17c21b61ce96639cc15206e23e9c984dc6d19237630b3dc8bdb0b7b2cbc6fec0",
+    "6580792802255ce3697e7b966ba7f1ae437e7d089a83ecf01765fca5cf704469",
+    "44add191667bc1c6ed29b7204fc5b8ddc0ac1c7285d16c3d29ba5e03a2cb52d2",
+    "27ecb0e2b01f17a600bd3891e31be0089c9023e95c1e201bd0af7043857987fc",
+    "8bc03f1c6234fe757f0bbd5241f369ba90f5db8aa225b810a39fca5cef6382d5",
+    "a8f30e3a70f8d8c47119230c24962a1104ddc4a54d40e244e4b626897fd04230",
+    "205c6a8c81b084500f1d79e659256244090aafb964b044348b75553fc7677416",
+    "e8b972a5fc5691b06b78b820ec22c0b5493c96b8640f46f3295ebaab1e639039",
+    "41b91ffaed3e11f5d25c7a5296286292d061725d4a8f4bf441bb870fab1fcd18",
+    "7564fd752b927e3d596b2e5d8be513ee29d1896296602ab176f1841c23e73397",
+    "2beb0ca2abeb18e5c95ae8bee6c1b6e2d83372c711eadb1c12820389a42c100e",
+    "c5763807bb44f5adcae4813d13f6ac89fc30a149b86a9cfe4ea8b8a18348999f",
+    "80a4ab5d7a32a2bc23c1618df71d6816fcd7208707b3d8f9f62def6d677d4ff2",
+    "625730c995dae38a033aae02b4d0b41e3b13f17abafa1ebf9c82f14d42530e19",
+    "f531ba8307bd34c5ae59d7c84fd8d8f090132980f762a60dac5f083a5fe3b32f",
+    "449ae068e9c4d51c57f8af458d65df5a61db3b69ed2970093d65b4becd7084c4",
+    "5cd3e1a058168e670037934837da8d39c416c132bec8a574f4658e2114cf8f1b",
+    "4149edbbaa2133479557e1bc5ed414035eaf1f34da6534c6bb47ea910fd21e5f",
+    "5d001f6caaeccc770361e23a0fd64cef91de31fdb43710e474ac737cdb9a8e15",
+    "33990e5f8b4cc7309308be48ce7bedf95fb7a98aca8229fd40c25bd22b641e17",
+    "3fa2d84214492f802511c51925b4a782b56ef8121bec912b5ad865c750a72b9a",
+    "4ee0ea24d201511f0c96a558093669ef4e82adc0ee11fe4640c4cdb83b7dc1a5",
+    "d922ba515dffc1780a6e418bd3ba0a17cef2039d47422e57ff10f4af9cb08ff6",
+    "ff4c89a4458d2659aa6330af9c9854af8ed16c1ef80abaf37609ccb638b9b9a0",
+    "2a9e679a11d4caa09cc52c11f4eb7288c5290bd8dee11ec0a75f600a5b8d5ff0",
+    "eaee35be09d3f4f09ac466431884c00fc73f17b0ea341d84c2449c51c0fd9569",
+    "949656faf44f9ccce66048f1d6a2cce466fe88e57efc4ba5f3e187e6f3843f10",
+    "f16e552c0c71850ca127dab4bcf337022de58bf3fb6bab85cf76285755d61bfa",
+    "fc630248ebb39c21eff4d54ffeb8e88e9d1581dee840b020c869f386948f324e",
+    "5124047dbf66b14690f6f9a9f0b8afab0a6f870ae3f66b6cb68d3becc72e4ad0",
+    "4467c11fc83a9d334c3464de0916bf1a4f7dfc3ea271bf4f090ea78fdf4d3374",
+    "223e234936ef5fad8b7b77c778304162642a04a5413161674dcb8620061cc861",
+    "61417da85200a19ba3830c6a1c8ef5671e4abb2b4aace286e4c732ec0b842cc4",
+    "7c8a0cbb8ca34fc5133dd9f7d31212e78e78ab9d4e8139015c5bb655d924b0ca",
+    "e167883ecf9f987c0c14040549ae4c0d6ecd2d4a3307665104b444c1958f6427",
+    "0cbd2d540def406972fd65ac66f4713ada4e642facaa64566d6994c1ba320d47",
+    "fa1ffdc3d88982324429a4e7881e1f5357b254f0f442038e99cb1db142d595e1"
+  ]
+}

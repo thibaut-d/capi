@@ -301,9 +301,12 @@ recommencer ni déplacer deux fois la même image.
     et 420 finalistes comparés : 159 choix confirmés, 22 corrigés et 0 faible confiance résiduelle.
     Audit exhaustif des 239 alternatives quasi ex æquo : 100 variantes gardées pour leur apport
     propre, 139 passées en réserve et 1 choix principal supplémentaire corrigé ; liste courte réduite
-    à 837 références, réserve portée à 733. Arbitrages consignés dans les fichiers de revue et
-    d’audit dédiés. Aucun fichier déplacé ou supprimé. Reste le gate complet, différé pendant les
-    travaux parallèles.)*
+    à 837 références, réserve portée à 733. Audit exhaustif des 320 compléments sur 48 planches :
+    277 sous-angles gardés, 43 répétitions ou fiches pauvres passées en réserve et 4 principales
+    corrigées ; 2 anciennes principales restent comme compléments. Liste courte finale ramenée à
+    792 références, réserve portée à 778. Arbitrages consignés dans les fichiers de revue et d’audit
+    dédiés. Aucun fichier déplacé ou supprimé. Reste le gate complet, différé pendant les travaux
+    parallèles.)*
     **Remettre au propriétaire l'inventaire de sélection** par sujet : nombre de variantes,
     mini-résumé des différences, signalement des fiches évidentes, regroupements proposés et
     nouveaux sujets. La sélection des meilleures fiches vient ensuite ; elle n'est pas faite au

@@ -12,6 +12,7 @@ const inventoryPath = path.join(root, 'docs', 'content', 'draft-card-selection-i
 const routingPath = path.join(root, 'docs', 'content', 'draft-card-routing.json');
 const reviewPath = path.join(root, 'docs', 'content', 'draft-card-preselection-review.json');
 const alternativeAuditPath = path.join(root, 'docs', 'content', 'draft-card-alternative-audit.json');
+const complementAuditPath = path.join(root, 'docs', 'content', 'draft-card-complement-audit.json');
 const jsonOutput = path.join(root, 'docs', 'content', 'draft-card-preselection.json');
 const markdownOutput = path.join(root, 'docs', 'content', 'draft-card-preselection.md');
 const check = process.argv.slice(2).includes('--check');
@@ -103,9 +104,21 @@ const inventory = JSON.parse(fs.readFileSync(inventoryPath, 'utf8'));
 const routing = JSON.parse(fs.readFileSync(routingPath, 'utf8'));
 const review = JSON.parse(fs.readFileSync(reviewPath, 'utf8'));
 const alternativeAudit = JSON.parse(fs.readFileSync(alternativeAuditPath, 'utf8'));
+const complementAudit = JSON.parse(fs.readFileSync(complementAuditPath, 'utf8'));
 const keptAlternativeHashes = new Set(alternativeAudit.kept_alternative_sha256);
 if (keptAlternativeHashes.size !== alternativeAudit.kept_alternative_sha256.length) {
   throw new Error('Empreinte dupliquée dans l’audit des alternatives');
+}
+const removedComplementHashes = new Set(complementAudit.moved_to_reserve_sha256);
+if (removedComplementHashes.size !== complementAudit.moved_to_reserve_sha256.length) {
+  throw new Error('Empreinte dupliquée dans l’audit des compléments');
+}
+const complementPrimaryOverrides = new Map();
+for (const override of complementAudit.primary_overrides) {
+  if (complementPrimaryOverrides.has(override.path)) {
+    throw new Error(`Correction principale dupliquée : ${override.path}`);
+  }
+  complementPrimaryOverrides.set(override.path, override);
 }
 const reviewKey = (subject, angle) => `${subject}\0${angle}`;
 const reviewOverrides = new Map();
@@ -131,6 +144,10 @@ const selections = [];
 const reviewedAngles = [];
 let auditedAlternatives = 0;
 let keptAlternatives = 0;
+let auditedComplements = 0;
+let movedComplements = 0;
+let appliedPrimaryCorrections = 0;
+let keptReplacedPrimaries = 0;
 for (const subject of eligible) {
   const reviewedCards = subject.cards.map((card) => {
     const route = routeByHash.get(card.source_sha256);
@@ -205,13 +222,40 @@ for (const subject of eligible) {
 
   const rankedWinners = angleSelections.map((angle) => angle.winner)
     .sort((left, right) => right.score - left.score || compare(left.title, right.title));
-  const primary = rankedWinners[0];
+  const automaticPrimary = rankedWinners[0];
+  const originalComplements = rankedWinners.slice(1);
+  auditedComplements += originalComplements.length;
+  movedComplements += originalComplements.filter((card) => removedComplementHashes.has(card.source_sha256)).length;
+  const primaryOverride = complementPrimaryOverrides.get(subject.path);
+  const primary = primaryOverride
+    ? rankedWinners.find((card) => card.source_sha256 === primaryOverride.selected_sha256)
+    : automaticPrimary;
+  if (!primary) throw new Error(`Correction principale absente : ${subject.subject}`);
+  if (primaryOverride) {
+    if (!originalComplements.some((card) => card.source_sha256 === primary.source_sha256)) {
+      throw new Error(`La correction principale n’était pas un complément : ${subject.subject}`);
+    }
+    if (removedComplementHashes.has(primary.source_sha256)) {
+      throw new Error(`Correction principale aussi placée en réserve : ${subject.subject}`);
+    }
+    appliedPrimaryCorrections += 1;
+    if (primaryOverride.keep_replaced_primary) keptReplacedPrimaries += 1;
+  }
   const primaryAngle = angleSelections.find((angle) => angle.winner.source_sha256 === primary.source_sha256);
-  const complements = rankedWinners.slice(1);
+  const complements = rankedWinners.filter((card) => card.source_sha256 !== primary.source_sha256)
+    .filter((card) => {
+      if (primaryOverride && card.source_sha256 === automaticPrimary.source_sha256) {
+        return primaryOverride.keep_replaced_primary;
+      }
+      return !removedComplementHashes.has(card.source_sha256);
+    });
+  const rejectedSemanticWinners = rankedWinners.filter((card) => card.source_sha256 !== primary.source_sha256
+    && !complements.some((complement) => complement.source_sha256 === card.source_sha256));
   const alternativeCards = angleSelections.flatMap((angle) => angle.alternatives);
   const reserveCards = [
     ...angleSelections.flatMap((angle) => angle.reserve),
     ...reviewedCards.filter((card) => card.editorial_value !== 'utile'),
+    ...rejectedSemanticWinners,
   ];
   const confidences = angleSelections.map((angle) => angle.confidence);
   const confidence = confidences.includes('low') ? 'low'
@@ -258,6 +302,17 @@ if (auditedAlternatives !== alternativeAudit.scope.alternatives) {
 if (keptAlternatives !== keptAlternativeHashes.size) {
   throw new Error(`${keptAlternativeHashes.size} alternatives conservées attendues, ${keptAlternatives} appliquées`);
 }
+const complementSubjects = selections.filter((selection) => selection.angle_selections.length > 1).length;
+if (complementSubjects !== complementAudit.scope.subjects
+  || auditedComplements !== complementAudit.scope.complements) {
+  throw new Error(`Périmètre de l’audit des compléments incohérent : ${complementSubjects} sujets, ${auditedComplements} compléments`);
+}
+if (movedComplements !== removedComplementHashes.size) {
+  throw new Error(`${removedComplementHashes.size} compléments à réserver attendus, ${movedComplements} appliqués`);
+}
+if (appliedPrimaryCorrections !== complementAudit.primary_overrides.length) {
+  throw new Error(`${complementAudit.primary_overrides.length} corrections principales attendues, ${appliedPrimaryCorrections} appliquées`);
+}
 for (const key of reviewOverrides.keys()) {
   if (!reviewedAngles.some((item) => reviewKey(item.subject, item.angle) === key)) {
     throw new Error(`Override non appliqué : ${key.replace('\0', ' / ')}`);
@@ -290,6 +345,11 @@ const counts = {
   audited_alternatives: auditedAlternatives,
   kept_after_alternative_audit: keptAlternatives,
   moved_to_reserve_after_alternative_audit: auditedAlternatives - keptAlternatives,
+  audited_complements: auditedComplements,
+  kept_after_complement_audit: auditedComplements - movedComplements,
+  moved_to_reserve_after_complement_audit: movedComplements,
+  primary_corrections_after_complement_audit: appliedPrimaryCorrections,
+  replaced_primaries_kept_as_complements: keptReplacedPrimaries,
 };
 
 const visualSpotChecks = [
@@ -381,6 +441,16 @@ const output = {
     additional_winner_corrections: alternativeAudit.additional_winner_corrections,
     factual_validation: false,
   },
+  complement_audit: {
+    source: path.relative(root, complementAuditPath).replaceAll('\\', '/'),
+    contact_sheets: complementAudit.scope.contact_sheets,
+    complements_reviewed: auditedComplements,
+    kept: auditedComplements - movedComplements,
+    moved_to_reserve: movedComplements,
+    primary_corrections: appliedPrimaryCorrections,
+    replaced_primaries_kept_as_complements: keptReplacedPrimaries,
+    factual_validation: false,
+  },
   visual_spot_checks: visualSpotChecks,
   totals: counts,
   domains,
@@ -423,6 +493,14 @@ const markdown = [
   '',
   'Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisions par empreinte.',
   '',
+  '## Audit des compléments sémantiques',
+  '',
+  `${auditedComplements} compléments ont été comparés à leur fiche principale sur ${complementAudit.scope.contact_sheets} planches.`,
+  `${auditedComplements - movedComplements} apportent un sous-angle, un protocole ou un cas d’usage distinct ; ${movedComplements} répétitions ou fiches trop pauvres passent en réserve.`,
+  `${appliedPrimaryCorrections} fiches complémentaires deviennent principales ; ${keptReplacedPrimaries} anciennes principales restent utiles comme compléments.`,
+  '',
+  'Le fichier `docs/content/draft-card-complement-audit.json` conserve les décisions par empreinte.',
+  '',
   '### Contrôles visuels initiaux',
   '',
   '| Sujet | Fiches rouvertes | Conclusion |',
@@ -443,6 +521,8 @@ const markdown = [
   `| Confiance haute / moyenne / revue / basse | ${counts.high_confidence_subjects} / ${counts.medium_confidence_subjects} / ${counts.reviewed_confidence_subjects} / ${counts.low_confidence_subjects} |`,
   `| Sous-angles confirmés / corrigés après revue | ${counts.confirmed_after_review} / ${counts.changed_after_review} |`,
   `| Alternatives conservées / passées en réserve | ${counts.kept_after_alternative_audit} / ${counts.moved_to_reserve_after_alternative_audit} |`,
+  `| Compléments audités / conservés / passés en réserve | ${counts.audited_complements} / ${counts.kept_after_complement_audit} / ${counts.moved_to_reserve_after_complement_audit} |`,
+  `| Principales corrigées pendant l’audit des compléments | ${counts.primary_corrections_after_complement_audit} |`,
   '',
   '## Répartition par domaine',
   '',

@@ -33,6 +33,14 @@ Aucune image n’est déplacée ni supprimée.
 
 Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisions par empreinte.
 
+## Audit des compléments sémantiques
+
+320 compléments ont été comparés à leur fiche principale sur 48 planches.
+277 apportent un sous-angle, un protocole ou un cas d’usage distinct ; 43 répétitions ou fiches trop pauvres passent en réserve.
+4 fiches complémentaires deviennent principales ; 2 anciennes principales restent utiles comme compléments.
+
+Le fichier `docs/content/draft-card-complement-audit.json` conserve les décisions par empreinte.
+
 ### Contrôles visuels initiaux
 
 | Sujet | Fiches rouvertes | Conclusion |
@@ -53,52 +61,54 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | Sujets présélectionnés | 417 |
 | Fiches comparées | 1 570 |
 | Fiches principales | 417 |
-| Compléments sémantiques | 320 |
+| Compléments sémantiques | 275 |
 | Alternatives quasi ex æquo | 100 |
-| Liste courte unique | 837 |
-| Réserve | 733 |
+| Liste courte unique | 792 |
+| Réserve | 778 |
 | Confiance haute / moyenne / revue / basse | 40 / 210 / 167 / 0 |
 | Sous-angles confirmés / corrigés après revue | 159 / 22 |
 | Alternatives conservées / passées en réserve | 100 / 139 |
+| Compléments audités / conservés / passés en réserve | 320 / 277 / 43 |
+| Principales corrigées pendant l’audit des compléments | 4 |
 
 ## Répartition par domaine
 
 | Domaine | Sujets | Fiches | Liste courte | Revue | Confiance basse |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | `01-bases` | 5 | 17 | 11 | 1 | 0 |
-| `02-graines-et-germination` | 19 | 62 | 34 | 9 | 0 |
-| `03-jeunes-plants` | 8 | 20 | 13 | 2 | 0 |
+| `02-graines-et-germination` | 19 | 62 | 33 | 9 | 0 |
+| `03-jeunes-plants` | 8 | 20 | 12 | 2 | 0 |
 | `04-racines` | 8 | 47 | 16 | 4 | 0 |
-| `05-contenants-et-rempotage` | 8 | 27 | 18 | 4 | 0 |
+| `05-contenants-et-rempotage` | 8 | 27 | 17 | 4 | 0 |
 | `06-lumiere` | 17 | 62 | 36 | 7 | 0 |
-| `07-temperature-humidite-et-climat` | 9 | 48 | 25 | 5 | 0 |
-| `08-eau-et-arrosage` | 32 | 111 | 68 | 9 | 0 |
-| `09-ph-et-ec` | 16 | 91 | 42 | 7 | 0 |
-| `10-nutrition` | 34 | 130 | 72 | 17 | 0 |
-| `11-terreau` | 8 | 45 | 27 | 3 | 0 |
+| `07-temperature-humidite-et-climat` | 9 | 48 | 23 | 5 | 0 |
+| `08-eau-et-arrosage` | 32 | 111 | 65 | 9 | 0 |
+| `09-ph-et-ec` | 16 | 91 | 37 | 7 | 0 |
+| `10-nutrition` | 34 | 130 | 68 | 17 | 0 |
+| `11-terreau` | 8 | 45 | 24 | 3 | 0 |
 | `12-coco` | 5 | 14 | 9 | 2 | 0 |
-| `13-living-soil-et-no-till` | 20 | 105 | 50 | 9 | 0 |
+| `13-living-soil-et-no-till` | 20 | 105 | 48 | 9 | 0 |
 | `14-hydroponie` | 18 | 71 | 39 | 7 | 0 |
 | `15-pleine-terre-et-sol` | 6 | 15 | 11 | 1 | 0 |
-| `16-environnements` | 7 | 20 | 14 | 3 | 0 |
+| `16-environnements` | 7 | 20 | 13 | 3 | 0 |
 | `17-taille-et-conduite` | 3 | 10 | 5 | 1 | 0 |
 | `18-fleurs-et-pollinisation` | 3 | 11 | 4 | 2 | 0 |
-| `19-fructification-et-maturation` | 4 | 26 | 14 | 2 | 0 |
-| `20-recolte-et-conservation` | 3 | 13 | 7 | 2 | 0 |
-| `21-cuisine` | 9 | 25 | 18 | 1 | 0 |
+| `19-fructification-et-maturation` | 4 | 26 | 13 | 2 | 0 |
+| `20-recolte-et-conservation` | 3 | 13 | 5 | 2 | 0 |
+| `21-cuisine` | 9 | 25 | 17 | 1 | 0 |
 | `22-securite` | 4 | 12 | 6 | 1 | 0 |
-| `23-diagnostic-lire-la-plante` | 30 | 126 | 52 | 14 | 0 |
-| `24-maladies-ravageurs-lutte` | 21 | 79 | 52 | 9 | 0 |
+| `23-diagnostic-lire-la-plante` | 30 | 126 | 49 | 14 | 0 |
+| `24-maladies-ravageurs-lutte` | 21 | 79 | 50 | 9 | 0 |
 | `25-materiel-et-equipement` | 10 | 27 | 20 | 1 | 0 |
-| `26-reproduction-bouturage-hybridation` | 18 | 50 | 35 | 4 | 0 |
-| `27-science-du-piquant` | 15 | 87 | 30 | 7 | 0 |
+| `26-reproduction-bouturage-hybridation` | 18 | 50 | 34 | 4 | 0 |
+| `27-science-du-piquant` | 15 | 87 | 27 | 7 | 0 |
 | `28-biologie-de-la-plante` | 6 | 32 | 13 | 4 | 0 |
-| `29-botanique` | 13 | 34 | 22 | 1 | 0 |
+| `29-botanique` | 13 | 34 | 19 | 1 | 0 |
 | `30-histoire` | 1 | 3 | 1 | 1 | 0 |
-| `31-a-propos-de-ce-guide` | 5 | 14 | 12 | 1 | 0 |
+| `31-a-propos-de-ce-guide` | 5 | 14 | 11 | 1 | 0 |
 | `32-glossaire` | 1 | 11 | 2 | 1 | 0 |
 | `collections` | 7 | 16 | 8 | 1 | 0 |
-| `varietes` | 44 | 109 | 51 | 24 | 0 |
+| `varietes` | 44 | 109 | 46 | 24 | 0 |
 
 ## Présélection exhaustive
 
@@ -118,7 +128,7 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | --- | ---: | --- | --- | --- | --- | --- |
 | `aider-germination` | 2 | Guide visuel de germination des piments | Guide progressif de la germination | — | medium | comparaison lisible · geste ou procédure explicite |
 | `aloe-vera-germination` | 2 | Guide illustré du gel d’aloe vera pour les graines | — | — | medium | comparaison lisible |
-| `bases-germination` | 5 | Les secrets de la germination d’une graine | Guide de germination des graines de piment ; Infographie pédagogique sur la germination | — | medium | niveau de détail équilibré |
+| `bases-germination` | 5 | Les secrets de la germination d’une graine | Guide de germination des graines de piment | — | medium | niveau de détail équilibré |
 | `comment-germe-une-graine` | 4 | Le réveil de la graine | — | La graine de poivron se réveille | reviewed | meilleur équilibre relatif du groupe |
 | `comparatif-aides-chimiques-germination` | 2 | Aides à la germination des piments | — | — | medium | niveau de détail équilibré · progression structurée · structure visuelle exploitable |
 | `conditions-germination` | 4 | La chaleur guide la germination | — | Germination des piments — la bonne chaleur | reviewed | niveau de détail équilibré |
@@ -141,7 +151,7 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | Sujet | Fiches | Principale | Compléments | Alternatives | Confiance | Motif principal |
 | --- | ---: | --- | --- | --- | --- | --- |
 | `apres-levee` | 2 | Réussir la jeune plantule après la levée | — | — | reviewed | meilleur équilibre relatif du groupe |
-| `bases-jeunes-plants` | 2 | Un bon départ pour les piments | Jeunes plants — bien démarrer leur croissance | — | medium | meilleur équilibre relatif du groupe |
+| `bases-jeunes-plants` | 2 | Un bon départ pour les piments | — | — | medium | meilleur équilibre relatif du groupe |
 | `developpement-jeune-plant` | 2 | Du semis au jeune plant | — | — | medium | meilleur équilibre relatif du groupe |
 | `endurcir-un-plant` | 5 | Sortir au grand air | Prêt à sortir — guide d’acclimatation des plants | Retour des piments dehors, progressivement | reviewed | progression structurée |
 | `eviter-les-plantules-qui-filent` | 2 | Premières pousses — la lumière fait la différence | — | — | medium | comparaison lisible |
@@ -172,7 +182,7 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | `espace-plants` | 3 | Infographie jardinage — donne-leur de la place | De la graine à l’emplacement final ; Combien de place pour les poivrons — | — | medium | comparaison lisible |
 | `forme-contenant` | 3 | La hauteur du pot change tout | Le pot change l’arrosage des piments | Le pot change tout — équilibre eau-air | reviewed | comparaison lisible · niveau de détail équilibré |
 | `rempotage` | 6 | Quand rempoter — Guide des racines saines | Infographie — Faut-il rempoter — | Bien rempoter — guide pratique | reviewed | comparaison lisible |
-| `taille-pot` | 4 | Le bon pot pour chaque plante | Choisir le bon pot pour les racines ; Choisir le pot adapté aux racines | — | medium | comparaison lisible · niveau de détail équilibré |
+| `taille-pot` | 4 | Le bon pot pour chaque plante | Choisir le bon pot pour les racines | — | medium | comparaison lisible · niveau de détail équilibré |
 | `terre-cuite-plastique-bois-quel-contenant` | 2 | Pots et substrats — racines saines | — | — | medium | geste ou procédure explicite · réserve : couverture peu informative |
 
 ### 06-lumiere
@@ -207,9 +217,9 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | `hivernage-piment` | 7 | Hiverner un poivron en intérieur | Hiverner un piment pour récolter plus tôt | — | reviewed | niveau de détail équilibré |
 | `hivernage-rocoto` | 3 | Guide d’hivernage du rocoto tamakker | — | Guide d’hivernage du rocoto en pot | reviewed | synthèse couvrante |
 | `reprise-printemps` | 2 | Infographie printanière — faire grandir la plante | Réveiller son piment au printemps | — | medium | meilleur équilibre relatif du groupe |
-| `saison-courte` | 5 | Guide du piment au centre de la France | Du semis au piment mûr(1) ; Guide des piments à saison courte ; Cultiver les poivrons en saison courte(1) | — | medium | meilleur équilibre relatif du groupe |
+| `saison-courte` | 5 | Guide du piment au centre de la France | Du semis au piment mûr(1) ; Guide des piments à saison courte | — | medium | meilleur équilibre relatif du groupe |
 | `temperature-culture` | 6 | Infographie des températures du piment | — | — | reviewed | niveau de détail équilibré |
-| `vpd` | 12 | Infographie VPD — la soif de l’air | Infographie sur la transpiration et le VPD ; Transpiration et demande de l’air ; Guide illustré pour calculer le VPD des piments ; Équilibre d’humidité pour les plantes | — | medium | niveau de détail équilibré · relations ou diagnostic explicites |
+| `vpd` | 12 | Infographie VPD — la soif de l’air | Infographie sur la transpiration et le VPD ; Guide illustré pour calculer le VPD des piments ; Équilibre d’humidité pour les plantes | — | medium | niveau de détail équilibré · relations ou diagnostic explicites |
 
 ### 08-eau-et-arrosage
 
@@ -221,15 +231,15 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | `arrosage-profond` | 4 | Arroser en profondeur — guide pratique | — | — | reviewed | comparaison lisible |
 | `arrosage-sous-led` | 2 | Arroser les piments sous LED | — | — | reviewed | relations ou diagnostic explicites |
 | `arrosage-uniforme` | 2 | Arrosez uniformément, cultivez mieux | Arroser doucement, partout, en profondeur | — | medium | synthèse couvrante |
-| `automatisation-arrosage` | 4 | Automatiser l’arrosage, sans négliger la plante | Automatiser l’arrosage, cultiver mieux ; Arrosage automatique — le bon équilibre ; Aspersion automatique — arrosage uniforme | — | medium | comparaison lisible |
+| `automatisation-arrosage` | 4 | Automatiser l’arrosage, sans négliger la plante | Arrosage automatique — le bon équilibre ; Aspersion automatique — arrosage uniforme | — | medium | comparaison lisible |
 | `autopot` | 2 | Infographie AutoPot — l’eau par le bas | — | — | high | geste ou procédure explicite · structure visuelle exploitable |
 | `autopot-et-sub-irrigation` | 2 | Subirrigation à niveau contrôlé | — | — | medium | progression structurée |
 | `bac-a-reserve` | 2 | Bac à réserve — l’eau remonte | — | — | high | meilleur équilibre relatif du groupe |
 | `calcul-duree-arrosage` | 2 | Calculer la durée d’arrosage efficacement | — | — | medium | relations ou diagnostic explicites |
 | `comment-la-plante-utilise-l-eau` | 4 | Toute l’eau n’est pas disponible | Le voyage de l’eau dans le pot | — | reviewed | niveau de détail équilibré |
-| `decision-arrosage` | 6 | Le poids du pot — bien arroser | Infographie jardinage — vérifier avant d’arroser ; La pluie et l’arrosage des plantes ; Arrose selon le pot, pas le calendrier ; Avant d’arroser — regarde, soulève, touche | — | medium | comparaison lisible · niveau de détail équilibré |
+| `decision-arrosage` | 6 | Le poids du pot — bien arroser | La pluie et l’arrosage des plantes ; Arrose selon le pot, pas le calendrier ; Avant d’arroser — regarde, soulève, touche | — | medium | comparaison lisible · niveau de détail équilibré |
 | `drainage-pot` | 7 | Infographie sur le drainage des plantes | Le drainage ne dit pas tout | Le drainage des plantes expliqué visuellement | reviewed | comparaison lisible · niveau de détail équilibré |
-| `eau-douce-eau-dure` | 4 | L’eau, bien plus que H₂O | Qualité de l’eau au jardin | — | medium | niveau de détail équilibré |
+| `eau-douce-eau-dure` | 4 | Qualité de l’eau au jardin | — | — | medium | meilleur équilibre relatif du groupe |
 | `eau-osmosee-et-filtree` | 2 | Mélanger les eaux pour des piments équilibrés | — | — | medium | comparaison lisible · niveau de détail équilibré · synthèse couvrante |
 | `equilibre-air-eau-racines` | 4 | Infographie de l’arrosage équilibré des plantes | Trop d’eau, racines étouffées(1) | Trop d’eau, moins d’air — racines en difficulté | reviewed | comparaison lisible |
 | `goutte-a-goutte` | 10 | Infographie du goutte-à-goutte alignée | Le goutte-à-goutte gravitaire expliquée ; Infographie des goutteurs d’irrigation ; Infographie — réservoir et goutte-à-goutte ; Arrosage goutte à goutte — racines bien hydratées | — | medium | geste ou procédure explicite · structure visuelle exploitable |
@@ -241,7 +251,7 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | `mouiller-toute-la-motte` | 2 | Arrosez toute la motte ! | — | Arroser toute la motte, simplement | reviewed | comparaison lisible |
 | `olla` | 3 | Infographie pédagogique — l’olla au jardin | — | — | medium | niveau de détail équilibré |
 | `qualite-eau` | 3 | Choisir l’eau d’arrosage des piments | Comprendre la dureté de l’eau pour les plantes | Eau douce ou eau dure — guide pratique | reviewed | comparaison lisible |
-| `quand-arroser` | 8 | Pilotage connecté de l’arrosage intelligent | Quand arroser — Le pot décide | Pilotage météorologique de l’arrosage ; Quand arroser les plantes — Guide pratique | reviewed | meilleur équilibre relatif du groupe |
+| `quand-arroser` | 8 | Quand arroser — Le pot décide | Pilotage connecté de l’arrosage intelligent | Pilotage météorologique de l’arrosage ; Quand arroser les plantes — Guide pratique | reviewed | meilleur équilibre relatif du groupe |
 | `rehumidification-progressive` | 2 | Arrosage progressif d’un terreau trop sec | Trop sec — réhydrater progressivement la motte | — | medium | synthèse couvrante |
 | `reserve-d-eau-meches-et-ollas` | 4 | Membrane microporeuse enterrée — guide pratique | Réseau d’Ollas — Irrigation Intelligente | — | medium | comparaison lisible · niveau de détail équilibré |
 | `strategie-arrosage` | 2 | Infographie — une humidité régulière | Infographie — fréquence ou quantité d’arrosage — | — | medium | comparaison lisible |
@@ -255,8 +265,8 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | `accumulation-de-sels` | 9 | Accumulation de sels | L’eau part, les sels restent ; Trop d’engrais, trop de sels(1) ; Trop de sel, racines assoiffées | Les sels s’accumulent dans le pot | reviewed | comparaison lisible · niveau de détail équilibré · relations ou diagnostic explicites |
 | `alcalinite-eau` | 9 | Mesurer l’alcalinité pour des plantes en santé | Guide de l’alcalinité pour piments | — | medium | comparaison lisible · niveau de détail équilibré |
 | `analyse-eau-de-drainage` | 2 | Analyser le drainage hydro — coco | Analyser l’eau de drainage des plantes | — | medium | comparaison lisible · synthèse couvrante |
-| `comprendre-l-ec` | 22 | Infographie sur la conductivité de l’eau | Infographie L’EC et nutrition des plantes ; Comprendre l’EC du sol ; Guide de l’EC pour piments ; Comprendre le pH et l’EC des plantes ; Comprendre l’EC pour cultiver les poivrons ; Comprendre l’EC de l’eau ; Comprendre l’EC et les sels dissous | Comprendre l’EC pour des piments nourris | reviewed | comparaison lisible · niveau de détail équilibré |
-| `comprendre-le-ph` | 7 | Guide visuel du pH pour plantes | Comprendre le pH du sol et des plantes ; Comprendre le pH des piments ; Infographie — Comprendre le pH des plantes ; Comprendre le pH et les nutriments | Quel pH pour le piment — | reviewed | comparaison lisible |
+| `comprendre-l-ec` | 22 | Infographie sur la conductivité de l’eau | Infographie L’EC et nutrition des plantes ; Comprendre l’EC du sol ; Comprendre le pH et l’EC des plantes ; Comprendre l’EC de l’eau | Comprendre l’EC pour des piments nourris | reviewed | comparaison lisible · niveau de détail équilibré |
+| `comprendre-le-ph` | 7 | Guide visuel du pH pour plantes | Comprendre le pH du sol et des plantes ; Comprendre le pH et les nutriments | Quel pH pour le piment — | reviewed | comparaison lisible |
 | `derive-ec` | 2 | Comprendre la dérive de l’EC en hydroponie | Quand rincer son substrat — | — | medium | meilleur équilibre relatif du groupe |
 | `durete-eau` | 5 | Infographie — comprendre la dureté de l’eau | — | Mesurer la dureté de l’eau pour les plantes | reviewed | comparaison lisible · niveau de détail équilibré |
 | `ec-fertilisation` | 2 | EC et engrais — comprendre la différence | Eau et engrais — tout change | — | medium | niveau de détail équilibré · relations ou diagnostic explicites |
@@ -274,8 +284,8 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | Sujet | Fiches | Principale | Compléments | Alternatives | Confiance | Motif principal |
 | --- | ---: | --- | --- | --- | --- | --- |
 | `calcium-magnesium-soufre` | 2 | Au-delà du NPK — nutriments essentiels | — | — | medium | relations ou diagnostic explicites |
-| `calmag` | 4 | Adapter son engrais à son eau | Nutrition du piment — Ca — Mg équilibrés ; Guide Cal-Mag pour plantes équilibrées | Nutrition du piment — Ca — Mg explicado | reviewed | meilleur équilibre relatif du groupe |
-| `choisir-engrais` | 7 | Engrais tomate pour piments heureux | Guide pratique pour choisir son engrais à piments ; Choisir le bon engrais pour piments ; Guide des engrais pour piments | — | reviewed | niveau de détail équilibré |
+| `calmag` | 4 | Adapter son engrais à son eau | Nutrition du piment — Ca — Mg équilibrés | Nutrition du piment — Ca — Mg explicado | reviewed | meilleur équilibre relatif du groupe |
+| `choisir-engrais` | 7 | Engrais tomate pour piments heureux | Guide pratique pour choisir son engrais à piments ; Choisir le bon engrais pour piments | — | reviewed | niveau de détail équilibré |
 | `comment-la-plante-absorbe-les-nutriments` | 3 | Le voyage du potassium dans la plante | Nutriments disponibles pour les piments | Présent ≠ Disponible — nutrition végétale | reviewed | relations ou diagnostic explicites · synthèse couvrante |
 | `comprendre-les-engrais` | 8 | La plante fabrique ses sucres | Infographie sur la fertigation des poivrons ; Nourrir la plante — guide NPK | Infographie pédagogique sur les engrais et nutriments ; Infographie pédagogique sur la fertigation | reviewed | niveau de détail équilibré · relations ou diagnostic explicites |
 | `comprendre-npk` | 4 | Nutrition du piment — ratio et dose | Nutrition du piment — le rôle des NPK | — | reviewed | comparaison lisible · niveau de détail équilibré |
@@ -284,7 +294,7 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | `engrais-amendement` | 2 | Engrais ou amendement — | — | — | medium | comparaison lisible · relations ou diagnostic explicites · réserve : titre incomplet |
 | `exces-d-engrais` | 2 | Plus d’engrais, pas plus de fruits | — | — | reviewed | comparaison lisible · niveau de détail équilibré |
 | `formes-azote` | 3 | Guide naturel de l’azote du piment | — | — | medium | niveau de détail équilibré · progression structurée · relations ou diagnostic explicites |
-| `formes-engrais` | 2 | Guide des engrais pour piments(2) | Guide des engrais — liquide, poudre ou granulés — | — | medium | comparaison lisible · réserve : variante de titre non nettoyée |
+| `formes-engrais` | 2 | Guide des engrais — liquide, poudre ou granulés — | — | — | medium | comparaison lisible · réserve : titre incomplet |
 | `interactions-nutriments` | 5 | Le triangle de l’équilibre minéral | — | — | medium | niveau de détail équilibré |
 | `lecture-engrais` | 8 | Guide visuel pour comprendre les engrais NPK | Comprendre une étiquette d’engrais ; Comprendre les ratios N-P-K | Guide pratique pour lire une étiquette d’engrais ; Guide NPK pour fertiliser les piments | reviewed | comparaison lisible · relations ou diagnostic explicites |
 | `macro-micronutriments` | 4 | Macronutriments et micronutriments essentiels | Infographie des nutriments essentiels des plantes | Nutrition des piments — macro et micronutriments ; image-gen-2(20261002-205858) | reviewed | relations ou diagnostic explicites |
@@ -296,7 +306,7 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | `nutrition-floraison` | 4 | Floraison du piment — équilibre nutritif | — | — | high | comparaison lisible · niveau de détail équilibré |
 | `nutrition-fructification` | 5 | Guide du piment — fruits et nutrition | Guide de fructification du piment(1) | — | medium | niveau de détail équilibré |
 | `nutrition-par-stade` | 10 | Infographie sur la nutrition du jeune plant de piment | Les besoins des piments évoluent ; Infographie sur la nutrition du piment | — | reviewed | comparaison lisible · niveau de détail équilibré |
-| `oligoelements` | 3 | Microéléments — petits mais essentiels ! | Guide visuel des oligoéléments végétaux | — | medium | niveau de détail équilibré · synthèse couvrante |
+| `oligoelements` | 3 | Microéléments — petits mais essentiels ! | — | — | medium | niveau de détail équilibré · synthèse couvrante |
 | `photosynthese` | 3 | Infographie sur le magnésium et les piments | — | Magnésium au cœur de la chlorophylle | reviewed | relations ou diagnostic explicites · synthèse couvrante |
 | `rincage-substrat` | 3 | Le rinçage selon le système de culture | Infographie — après un rinçage, que faire — | — | medium | comparaison lisible · niveau de détail équilibré |
 | `role-calcium` | 4 | Infographie sur le calcium et le piment | — | Le calcium, bâtisseur des jeunes tissus ; Le calcium, bâtisseur des piments sains | reviewed | niveau de détail équilibré |
@@ -313,11 +323,11 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | Sujet | Fiches | Principale | Compléments | Alternatives | Confiance | Motif principal |
 | --- | ---: | --- | --- | --- | --- | --- |
 | `ameliorer-un-terreau` | 9 | Terre du jardin en pot — le bon mélange | Un bon substrat — eau et air | Équilibre entre eau et air végétal | reviewed | niveau de détail équilibré |
-| `choisir-son-terreau` | 5 | Un substrat aux quatre fonctions | Terre ≠ Terreau — comprendre la structure ; Terre, terreau et coco — comprendre les substrats ; Quel terreau acheter — | — | medium | meilleur équilibre relatif du groupe |
-| `composition-substrat` | 8 | Les briques du substrat pour piments | Comprendre le substrat — l’équilibre parfait ; Chaque matériau a un rôle ; Choisir la base du substrat au jardin ; Guide des ingrédients du substrat végétal ; Dans le terreau — mélange gagnant ; Guide des amendements pour substrat | — | medium | niveau de détail équilibré · relations ou diagnostic explicites |
+| `choisir-son-terreau` | 5 | Un substrat aux quatre fonctions | Terre ≠ Terreau — comprendre la structure ; Terre, terreau et coco — comprendre les substrats | — | medium | meilleur équilibre relatif du groupe |
+| `composition-substrat` | 8 | Les briques du substrat pour piments | Comprendre le substrat — l’équilibre parfait ; Chaque matériau a un rôle ; Choisir la base du substrat au jardin ; Guide des ingrédients du substrat végétal ; Dans le terreau — mélange gagnant | — | medium | niveau de détail équilibré · relations ou diagnostic explicites |
 | `faire-son-melange` | 4 | Vermiculite — la réserve d’eau du sol | Écorces idéales pour un substrat aéré ; Un substrat pour chaque âge | — | medium | meilleur équilibre relatif du groupe |
 | `perlite` | 2 | Infographie perlite — légère et aérée | — | — | medium | niveau de détail équilibré |
-| `porosite-substrat` | 12 | Infographie sur la granulométrie des substrats | Le bon substrat — eau et air aux racines ; Infographie — aérer le terreau naturellement ; Infographie — substrat aéré pour racines saines ; image-gen-1(20261006-223006) ; Le bon terreau — léger et aéré ; Infographie — alléger un terreau compact | — | reviewed | comparaison lisible · niveau de détail équilibré |
+| `porosite-substrat` | 12 | Infographie sur la granulométrie des substrats | Le bon substrat — eau et air aux racines ; Infographie — aérer le terreau naturellement ; image-gen-1(20261006-223006) ; Le bon terreau — léger et aéré ; Infographie — alléger un terreau compact | — | reviewed | comparaison lisible · niveau de détail équilibré |
 | `reserve-terreau` | 3 | Comprendre la réserve du terreau | — | — | reviewed | comparaison lisible |
 | `reutiliser-le-terreau` | 2 | Le substrat vieillît — comprendre son évolution | — | — | medium | niveau de détail équilibré |
 
@@ -347,9 +357,9 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | `lombricompost` | 2 | Guide du lombricompost pour piments | — | — | medium | comparaison lisible |
 | `lombricompostage` | 7 | Guide pratique du lombricompostage | Bien démarrer le lombricompostage ; Guide du lombricompostage idéal ; Guide visuel du lombricompostage ; Guide illustré du lombricompostage | Du déchet à la terre — le lombricompostage | reviewed | niveau de détail équilibré |
 | `mycorhizes` | 4 | Ce qui freine les mycorhizes | Guide pour choisir un inoculant végétal ; Guide illustré pour mycorhizer un piment ; Favoriser les mycorhizes du piment | — | medium | meilleur équilibre relatif du groupe |
-| `no-till` | 10 | No-till — le sol vivant continue | Sol vivant, piments heureux(1) ; Un bac no-till, couche par couche | — | reviewed | niveau de détail équilibré · progression structurée |
+| `no-till` | 10 | No-till — le sol vivant continue | Un bac no-till, couche par couche | — | reviewed | niveau de détail équilibré · progression structurée |
 | `nourrir-le-sol-plutot-que-la-plante` | 4 | Nourrir le sol — le cycle vivant | — | Nourrir le sol vivant(1) ; Infographie du sol vivant sous paillage | reviewed | progression structurée |
-| `qu-est-ce-que-le-living-soil` | 8 | Infographie pédagogique sur le sol vivant | Un sol vivant au travail ; Un sol vivant — l’écosystème sous nos pieds | — | medium | niveau de détail équilibré · progression structurée · relations ou diagnostic explicites |
+| `qu-est-ce-que-le-living-soil` | 8 | Infographie pédagogique sur le sol vivant | Un sol vivant — l’écosystème sous nos pieds | — | medium | niveau de détail équilibré · progression structurée · relations ou diagnostic explicites |
 | `rapport-carbone-azote` | 3 | Infographie sur le rapport C — N du sol | Nourris le sol, fais vivre la terre | — | medium | comparaison lisible · niveau de détail équilibré |
 | `reconnaitre-un-sol-en-bonne-sante` | 6 | Le sol vivant — matière, eau et air | — | Infographie du sol vivant en no-till | reviewed | niveau de détail équilibré |
 | `types-fertilisation` | 3 | Infographie sur les engrais organiques | — | — | high | niveau de détail équilibré · relations ou diagnostic explicites |
@@ -396,7 +406,7 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | --- | ---: | --- | --- | --- | --- | --- |
 | `abri-microclimat` | 2 | Infographie jardin — le rôle d’un abri | — | Infographie jardinage — commencer plus tôt | reviewed | comparaison lisible · niveau de détail équilibré |
 | `brassage-air` | 2 | Faire bouger l’air autour des plantes | Guide du vent doux pour plants solides | — | medium | relations ou diagnostic explicites |
-| `choisir-environnement` | 5 | Choisir le lieu, réussir ses piments | Choisir le bon environnement pour son piment ; Choisir son setup pour piments ; image-gen-5(20261004-212748) | — | medium | comparaison lisible · relations ou diagnostic explicites |
+| `choisir-environnement` | 5 | Choisir le lieu, réussir ses piments | Choisir le bon environnement pour son piment ; Choisir son setup pour piments | — | medium | comparaison lisible · relations ou diagnostic explicites |
 | `cultiver-sous-led` | 2 | Culture sous LED et sol vivant | Guide de culture intérieure sous LED | — | medium | meilleur équilibre relatif du groupe |
 | `culture-fenetre` | 4 | Guide des quatre étapes du piment à la fenêtre | Derrière une fenêtre — piments florissants | — | medium | comparaison lisible · progression structurée |
 | `culture-sous-tunnel` | 3 | Guide de culture des piments sous tunnel | — | — | reviewed | meilleur équilibre relatif du groupe |
@@ -422,7 +432,7 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 
 | Sujet | Fiches | Principale | Compléments | Alternatives | Confiance | Motif principal |
 | --- | ---: | --- | --- | --- | --- | --- |
-| `changement-de-couleur` | 7 | Infographie colorée des piments mûrs | Toutes les couleurs du piment ; Toutes les couleurs du piment(1) ; Du vert au rouge — maturité du piment ; Comprendre la maturité des poivrons ; Capsicum frutescens — une plante multicolore | — | medium | niveau de détail équilibré |
+| `changement-de-couleur` | 7 | Infographie colorée des piments mûrs | Toutes les couleurs du piment ; Du vert au rouge — maturité du piment ; Comprendre la maturité des poivrons ; Capsicum frutescens — une plante multicolore | — | medium | niveau de détail équilibré |
 | `croissance-du-fruit` | 2 | Infographie du piment en croissance | — | Comment un fruit grandit — du bourgeon au piment | reviewed | comparaison lisible · relations ou diagnostic explicites |
 | `de-la-fleur-au-fruit` | 12 | De la fleur au fruit — le cycle du piment | Illustration du cycle du piment en 4 étapes | De la fleur au piment mûr | reviewed | niveau de détail équilibré · progression structurée |
 | `maturation` | 5 | Infographie — la maturité des piments | Récolter plus tôt les piments ; Infographie du mûrissement des piments | — | medium | niveau de détail équilibré |
@@ -431,9 +441,9 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 
 | Sujet | Fiches | Principale | Compléments | Alternatives | Confiance | Motif principal |
 | --- | ---: | --- | --- | --- | --- | --- |
-| `moment-recolte` | 3 | Guide de récolte des piments | Guide illustré — récolter les piments mûrs | Récolter les piments au bon moment | reviewed | comparaison lisible |
+| `moment-recolte` | 3 | Guide de récolte des piments | — | Récolter les piments au bon moment | reviewed | comparaison lisible |
 | `que-faire-de-ma-recolte-vue-d-ensemble` | 3 | Conserver les piments du jardin | — | — | medium | meilleur équilibre relatif du groupe |
-| `secher-des-piments` | 7 | Du piment frais au piment sec | Guide illustré pour sécher les piments ; Sécher et conserver les piments (1) | — | reviewed | relations ou diagnostic explicites |
+| `secher-des-piments` | 7 | Du piment frais au piment sec | Guide illustré pour sécher les piments | — | reviewed | relations ou diagnostic explicites |
 
 ### 21-cuisine
 
@@ -444,7 +454,7 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | `piment-roti` | 2 | Un piment, trois textures délicieux | Piment rôti au four — guide fondant | — | medium | comparaison lisible |
 | `quel-piment-pour-quel-usage` | 3 | Un piment, cinq expériences gustatives | — | — | medium | meilleur équilibre relatif du groupe |
 | `retirer-graines-et-placenta` | 2 | Adoucir un piment | Trop fort — Adoucis ton piment | — | medium | geste ou procédure explicite · niveau de détail équilibré |
-| `sauce-fermentee` | 7 | Guide de la sauce piment fermentée | Sauce fraîche ou fermentée — (1) ; Sauces et fermentation du piment | Infographie sauce fermentée maison | reviewed | geste ou procédure explicite |
+| `sauce-fermentee` | 7 | Guide de la sauce piment fermentée | Sauce fraîche ou fermentée — (1) | Infographie sauce fermentée maison | reviewed | geste ou procédure explicite |
 | `sauce-pimentee` | 2 | Infographie de sauce pimentée maison | Construire une sauce pimentée soi-même | — | medium | geste ou procédure explicite |
 | `sauce-pimentee-simple` | 2 | Salsa fraîche | Équilibrer les goûts d’une sauce | — | medium | niveau de détail équilibré |
 | `techniques-cuisson` | 2 | Le piment au wok — méthode express | Le piment cru en salade | — | medium | meilleur équilibre relatif du groupe |
@@ -478,7 +488,7 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | `croissance-bloquee` | 4 | Plante stressée — reconnaître les signes | — | — | reviewed | synthèse couvrante |
 | `diagnostic-arrosage` | 3 | Manque d’eau ou trop d’eau — | Guide d’arrosage des piments — trop ou pas assez — ; Feuilles molles — deux causes opposées | — | medium | niveau de détail équilibré · relations ou diagnostic explicites · réserve : titre incomplet |
 | `diagnostic-differentiel` | 2 | Diagnostic des problèmes du piment | Diagnostic des plantes — symptôme ou cause — | — | medium | comparaison lisible · relations ou diagnostic explicites |
-| `diagnostic-nutritif` | 12 | Guide des carences en nutriments des piments | Infographie sur la nutrition des poivriers ; Manque ou blocage — comprendre les feuilles jaunes ; Infographie — doser l’engrais des piments ; image-gen-5(20261005-192253) ; Carence, blocage ou excès — ; Trop ou pas assez — ; Diagnostic des carences — haut ou bas — ; Guide des carences du poivron | — | medium | comparaison lisible · niveau de détail équilibré · structure visuelle exploitable |
+| `diagnostic-nutritif` | 12 | Guide des carences en nutriments des piments | Infographie sur la nutrition des poivriers ; Manque ou blocage — comprendre les feuilles jaunes ; Infographie — doser l’engrais des piments ; Carence, blocage ou excès — ; Diagnostic des carences — haut ou bas — | — | medium | comparaison lisible · niveau de détail équilibré · structure visuelle exploitable |
 | `diagnostic-par-milieu` | 2 | Diagnostic des carences du piment en hydroponie | Diagnostic des carences du piment en sol vivant | — | medium | relations ou diagnostic explicites |
 | `diagnostic-systeme-pot` | 2 | Diagnostic du pot — eau, racines et substrat | — | — | medium | comparaison lisible · niveau de détail équilibré · relations ou diagnostic explicites |
 | `exces-azote` | 6 | Excès d’azote chez le poivron | — | — | reviewed | comparaison lisible |
@@ -502,18 +512,18 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | `auxiliaires-acariens-predateurs-et-parasitoides` | 4 | Acariens prédateurs contre les thrips | — | Acariens prédateurs — alliés naturels | reviewed | niveau de détail équilibré |
 | `auxiliaires-coccinelles-chrysopes` | 3 | Les alliés du piment | — | Les auxiliaires du piment — alliés du jardin ; Les chasseurs du feuillage | reviewed | comparaison lisible |
 | `efficacite-auxiliaires` | 2 | Les auxiliaires au secours des plantes | — | — | medium | niveau de détail équilibré |
-| `faune-sol` | 2 | Guide des enchytréides au potager | Décomposeur ou ravageur — | — | medium | relations ou diagnostic explicites |
+| `faune-sol` | 2 | Décomposeur ou ravageur — | Guide des enchytréides au potager | — | medium | relations ou diagnostic explicites · réserve : titre incomplet |
 | `fonte-semis` | 2 | La fonte des semis de piment | — | — | medium | niveau de détail équilibré |
 | `index-ravageurs` | 2 | Guide visuel des ravageurs du piment | Index des ravageurs du piment | — | medium | meilleur équilibre relatif du groupe |
 | `mettre-un-nouveau-plant-en-quarantaine` | 3 | Quarantaine — installer un nouveau piment | — | — | medium | geste ou procédure explicite |
 | `moucherons-du-terreau-sciarides` | 2 | Mouches du terreau — le danger sous terre | — | — | high | niveau de détail équilibré · progression structurée · relations ou diagnostic explicites |
-| `nematodes-auxiliaires` | 11 | Multiplier ses nématodes SF naturellement | Infographie des nématodes au jardin ; Guide naturel — multiplier les nématodes SF ; Guide visuel des nématodes au jardin | Nématodes — le bon moment pour agir | reviewed | geste ou procédure explicite · niveau de détail équilibré |
+| `nematodes-auxiliaires` | 11 | Multiplier ses nématodes SF naturellement | Infographie des nématodes au jardin ; Guide visuel des nématodes au jardin | Nématodes — le bon moment pour agir | reviewed | geste ou procédure explicite · niveau de détail équilibré |
 | `nematodes-galles` | 2 | Nématodes à galles du piment | — | Guide des nématodes à galles | reviewed | meilleur équilibre relatif du groupe |
 | `prevenir-plutot-que-guerir` | 4 | Prévention biologique au jardin | — | Alliés naturels pour protéger les piments | reviewed | geste ou procédure explicite |
 | `prevention-ravageurs` | 2 | La meilleure défense contre les ravageurs | — | Prévenir les ravageurs des piments | reviewed | meilleur équilibre relatif du groupe |
 | `pucerons` | 2 | Guide pratique des pucerons sur piments | — | — | reviewed | meilleur équilibre relatif du groupe |
 | `quarantaine-plantes` | 7 | Inspecter le piment sous tous les angles | Guide de quarantaine des plantes ; Inspection hivernale des plants de piment | Inspecte avant d’entrer — ravageurs des plantes | reviewed | meilleur équilibre relatif du groupe |
-| `quel-ravageur-reconnaitre-en-un-coup-d-il` | 7 | Les indices des ravageurs du poivron | Les ravageurs du piment en gros plan ; Regarde dessous — les secrets des feuilles ; Guide des ravageurs du piment | — | medium | comparaison lisible · niveau de détail équilibré · relations ou diagnostic explicites |
+| `quel-ravageur-reconnaitre-en-un-coup-d-il` | 7 | Les indices des ravageurs du poivron | Les ravageurs du piment en gros plan ; Regarde dessous — les secrets des feuilles | — | medium | comparaison lisible · niveau de détail équilibré · relations ou diagnostic explicites |
 | `reconnaitre-une-maladie` | 2 | Maladies : ça se propage ? | — | — | medium | niveau de détail équilibré · relations ou diagnostic explicites |
 | `surveillance-ravageurs` | 4 | Les pièges colorés au jardin | Le climat change, la surveillance aussi | — | medium | comparaison lisible · niveau de détail équilibré |
 | `thrips` | 11 | Guide visuel — identifier les thrips sur poivriers | Guide visuel — reconnaître les thrips ; Comment le thrips vide les cellules ; Guide visuel — identifier les thrips du piment ; Thrips et TSWV — le danger invisible | Guide des dégâts de thrips sur feuilles ; Quand les thrips affaiblissent le piment ; Guide visuel — identifier les thrips du piment(1) ; Le cycle du thrips sur le piment ; Le cycle explosif des thrips | reviewed | niveau de détail équilibré |
@@ -554,7 +564,7 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | `selection-froid` | 2 | Créer des piments résistants au froid | — | — | high | comparaison lisible |
 | `selection-genetique` | 6 | La sélection héréditaire des piments | Le piment, une diversité en évolution ; Le rétrocroisement des piments expliqué ; Infographie sur la diversité génétique des piments | — | medium | comparaison lisible · synthèse couvrante |
 | `selection-hybrides` | 2 | Infographie sur la sélection végétale et les F1 | Infographie sur la fertilité des hybrides de piments | — | medium | niveau de détail équilibré · relations ou diagnostic explicites |
-| `selection-varietale` | 5 | De la diversité à la variété stable | Créer sa propre variété de piments ; Guide pour fixer une variété de piments ; Croiser et sélectionner — les nouvelles lignées | — | medium | comparaison lisible |
+| `selection-varietale` | 5 | De la diversité à la variété stable | Créer sa propre variété de piments ; Guide pour fixer une variété de piments | — | medium | comparaison lisible |
 | `selectionner-un-caractere` | 2 | Sélectionner les bons caractères du piment | — | — | medium | synthèse couvrante · réserve : description visuelle courte |
 
 ### 27-science-du-piquant
@@ -565,14 +575,14 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | `aromes-piment` | 3 | Infographie des arômes du piment | Le parfum des chinense — bien plus que du piquant | — | medium | niveau de détail équilibré |
 | `capsaicine-definition` | 2 | Capsaïcine — chaleur, piquant et arômes | — | — | medium | relations ou diagnostic explicites |
 | `comment-mesure-t-on-le-piquant` | 4 | Mesurer le piquant avec Scoville | — | — | medium | niveau de détail équilibré · relations ou diagnostic explicites |
-| `comparer-piments` | 4 | Comparer les piments autrement | Comparer le piquant, au-delà des SHU ; Comparer deux piments — jalapeño et habanero | Comparer deux piments | reviewed | comparaison lisible · progression structurée |
+| `comparer-piments` | 4 | Comparer les piments autrement | Comparer le piquant, au-delà des SHU | Comparer deux piments | reviewed | comparaison lisible · progression structurée |
 | `echelle-de-scoville` | 27 | L’échelle de Scoville — du doux au volcan | Même SHU, sensations différentes — ; Comprendre le piquant du Scoville | — | medium | niveau de détail équilibré · relations ou diagnostic explicites · synthèse couvrante |
-| `echelle-piquant` | 3 | Du doux à l’extrême — échelle des piments | Du doux au superhot — échelle des piments | — | reviewed | comparaison lisible |
+| `echelle-piquant` | 3 | Du doux à l’extrême — échelle des piments | — | — | reviewed | comparaison lisible |
 | `le-recepteur-trpv1` | 8 | Pourquoi le piment pique sans chaleur | S’habituer au piquant — même piment, nouvelle tolérance | Pourquoi le piment brûle sans chaleur | reviewed | relations ou diagnostic explicites |
 | `localisation-du-piquant` | 2 | Demi-piment débarrassé de ses graines | Anatomie du piquant — le placenta révélé | — | medium | comparaison lisible |
 | `mesure-scoville` | 2 | Comprendre les unités Scoville 马会 | — | — | high | relations ou diagnostic explicites |
 | `ou-se-trouve-la-capsaicine` | 6 | Les graines ne font pas piquer le piment | — | — | high | niveau de détail équilibré |
-| `perception-piquant` | 6 | Infographie Piquant ≠ Goût — Arômes et Saveurs | Le piquant expliqué simplement | Le piquant n’est pas un goût | reviewed | comparaison lisible · niveau de détail équilibré · relations ou diagnostic explicites |
+| `perception-piquant` | 6 | Infographie Piquant ≠ Goût — Arômes et Saveurs | — | Le piquant n’est pas un goût | reviewed | comparaison lisible · niveau de détail équilibré · relations ou diagnostic explicites |
 | `pourquoi-deux-fruits-de-la-meme-variete-piquent-differemment` | 6 | Même plant, piquants différents | — | — | reviewed | niveau de détail équilibré |
 | `pourquoi-un-piment-pique` | 7 | Pourquoi les piments piquent-ils — | Le piment pique sans chaleur | — | reviewed | niveau de détail équilibré · réserve : titre incomplet |
 | `stress-et-piquant` | 2 | Les sensations du piquant | — | — | high | comparaison lisible · niveau de détail équilibré · relations ou diagnostic explicites |
@@ -593,10 +603,10 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | Sujet | Fiches | Principale | Compléments | Alternatives | Confiance | Motif principal |
 | --- | ---: | --- | --- | --- | --- | --- |
 | `anatomie-fleur` | 2 | Infographie botanique — la fleur de piment | Biologie de la fleur du piment | — | medium | meilleur équilibre relatif du groupe |
-| `anatomie-plante` | 5 | La Tige et les Branches — Tout s’Accroche | Infographie botanique du piment éducative ; Infographie botanique du plant de piment | — | medium | meilleur équilibre relatif du groupe |
+| `anatomie-plante` | 5 | La Tige et les Branches — Tout s’Accroche | Infographie botanique du piment éducative | — | medium | meilleur équilibre relatif du groupe |
 | `capsicum-annuum` | 3 | Une espèce, mille formes de piments | — | — | high | niveau de détail équilibré |
-| `capsicum-chinense` | 3 | Guide visuel pour reconnaître un chinense | Capsicum chinense — du doux à l’extrême | — | medium | synthèse couvrante |
-| `capsicum-frutescens` | 2 | Guide visuel du piment dressé | Capsicum frutescens — petits piments, grand caractère | — | medium | meilleur équilibre relatif du groupe |
+| `capsicum-chinense` | 3 | Guide visuel pour reconnaître un chinense | — | — | medium | synthèse couvrante |
+| `capsicum-frutescens` | 2 | Guide visuel du piment dressé | — | — | medium | meilleur équilibre relatif du groupe |
 | `capsicum-sauvages` | 2 | Capsicum sauvages — la diversité en image | — | — | medium | comparaison lisible · réserve : description visuelle courte |
 | `diversite-fruits` | 3 | Guide des piments Capsicum frutescens | Du mini au géant — les poivrons expliqués ; La diversité fascinante des piments | — | medium | comparaison lisible |
 | `espece-ou-variete` | 2 | Espèce et variétés de piments | — | — | high | relations ou diagnostic explicites · synthèse couvrante |
@@ -616,7 +626,7 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 
 | Sujet | Fiches | Principale | Compléments | Alternatives | Confiance | Motif principal |
 | --- | ---: | --- | --- | --- | --- | --- |
-| `comment-sont-calculees-les-notes-des-varietes` | 4 | Guide des notes de piments | Guide visuel pour noter les variétés de piments ; Évaluer les variétés de piments | — | medium | niveau de détail équilibré |
+| `comment-sont-calculees-les-notes-des-varietes` | 4 | Guide des notes de piments | Guide visuel pour noter les variétés de piments | — | medium | niveau de détail équilibré |
 | `croiser-sources` | 3 | Croiser les sources — info confirmée | — | Copies et preuves — vérifier les origines ; Croiser les sources pour mieux comprendre | reviewed | comparaison lisible |
 | `d-ou-viennent-nos-donnees` | 3 | Infographie jardin — l’incertitude des piments | Évaluer la fiabilité des sources horticoles | — | medium | niveau de détail équilibré · relations ou diagnostic explicites |
 | `donnees-evaluations` | 2 | Donnée ou évaluation — les piments expliqués | Donnée ou interprétation — guide des piments | — | medium | relations ou diagnostic explicites · synthèse couvrante |
@@ -647,18 +657,18 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | `aji-cristal` | 2 | Guide visuel de l’Ají Cristal gourmand | — | — | medium | meilleur équilibre relatif du groupe |
 | `aji-dulce` | 4 | Guide du piment Ají Dulce Cachucha | Guide illustré de l’ají dulce, cœur du sofrito | — | reviewed | meilleur équilibre relatif du groupe |
 | `aji-fantasy-stripey` | 2 | Guide Aji Fantasy Stripey pour fenêtre | — | — | high | meilleur équilibre relatif du groupe |
-| `aji-largo` | 3 | Guide du Rocoto Aji Largo en intérieur | Aji Largo, le rocoto des fenêtres | — | reviewed | meilleur équilibre relatif du groupe |
+| `aji-largo` | 3 | Guide du Rocoto Aji Largo en intérieur | — | — | reviewed | meilleur équilibre relatif du groupe |
 | `aji-mango` | 2 | Aji Mango — le piment exotique | — | — | reviewed | meilleur équilibre relatif du groupe |
 | `aji-mochero` | 3 | Aji Mochero, le piment péruvien incontournable | — | — | reviewed | meilleur équilibre relatif du groupe |
 | `aji-norteno` | 2 | Aji Norteño, géant fruité du Pérou | — | — | medium | meilleur équilibre relatif du groupe |
 | `aribibi-gusano` | 2 | Guide du piment Aribibi Gusano en fenêtre | — | — | medium | meilleur équilibre relatif du groupe |
-| `biquinho` | 4 | Biquinho, le piment-bonbon de fenêtre | Guide du Biquinho rouge brésilien ; Guide du piment Biquinho Vermelho | — | reviewed | meilleur équilibre relatif du groupe |
+| `biquinho` | 4 | Biquinho, le piment-bonbon de fenêtre | — | — | reviewed | meilleur équilibre relatif du groupe |
 | `capsicum-eximium` | 2 | Guide du piment sauvage des Andes | — | — | medium | meilleur équilibre relatif du groupe |
 | `carolina-reaper` | 2 | Infographie du Carolina Reaper | — | — | reviewed | relations ou diagnostic explicites |
 | `fatalii` | 2 | Guide du piment Fatalii Yellow | — | — | reviewed | meilleur équilibre relatif du groupe |
 | `habanada` | 4 | Habanada — zéro feu, plein d’arômes ! | — | — | reviewed | meilleur équilibre relatif du groupe |
 | `habanero-mellow` | 2 | Infographie du piment Habanero Mellow(1) | — | — | reviewed | réserve : description visuelle courte · réserve : variante de titre non nettoyée |
-| `habanero-orange` | 2 | Guide de culture de l’Orange Habanero | Habanero — guide complet du piment légendaire | — | medium | meilleur équilibre relatif du groupe |
+| `habanero-orange` | 2 | Guide de culture de l’Orange Habanero | — | — | medium | meilleur équilibre relatif du groupe |
 | `hungarian-sweet-wax` | 2 | Guide du piment Hungarian Wax | — | — | high | meilleur équilibre relatif du groupe |
 | `jalapeno` | 3 | Jalapeño — guide botanique mexicain | — | — | medium | relations ou diagnostic explicites |
 | `jalapeno-pot-a-peno` | 2 | Guide du Jalapeño en Pot | — | — | high | meilleur équilibre relatif du groupe |
@@ -671,7 +681,7 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 | `peruvian-white-habanero` | 3 | Fiche PepperLab du Habanero blanc péruvien | — | — | high | comparaison lisible · niveau de détail équilibré |
 | `pimiento-de-padron` | 3 | Guide des Piments de Padrón | — | — | reviewed | meilleur équilibre relatif du groupe |
 | `prairie-fire` | 5 | Prairie Fire — mini piment flamboyant | — | — | reviewed | meilleur équilibre relatif du groupe |
-| `quickfire` | 2 | Fiche variétale du piment Quickfire F1 | Guide QuickFire — piment facile en pot | — | medium | meilleur équilibre relatif du groupe |
+| `quickfire` | 2 | Fiche variétale du piment Quickfire F1 | — | — | medium | meilleur équilibre relatif du groupe |
 | `rocotillo` | 2 | Guide du Rocotillo, petit piment fruité | — | — | reviewed | meilleur équilibre relatif du groupe |
 | `rocoto-arequipa` | 2 | Guide du Rocoto Arequipa Giant aux Fruits XXL | — | — | medium | meilleur équilibre relatif du groupe |
 | `rocoto-brown` | 2 | Guide du Rocoto Brown des Andes | — | — | reviewed | meilleur équilibre relatif du groupe |
