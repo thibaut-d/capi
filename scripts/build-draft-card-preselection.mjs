@@ -1,0 +1,363 @@
+// Usage : node scripts/build-draft-card-preselection.mjs [--check]
+// Présélectionne, sans déplacer ni supprimer, les fiches utiles des sujets à plusieurs variantes.
+// Le score porte sur la clarté éditoriale décrite pendant la revue visuelle, jamais sur la vérité
+// factuelle du contenu. Un gagnant est retenu par sous-angle et les quasi-égalités restent visibles.
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const inventoryPath = path.join(root, 'docs', 'content', 'draft-card-selection-inventory.json');
+const routingPath = path.join(root, 'docs', 'content', 'draft-card-routing.json');
+const jsonOutput = path.join(root, 'docs', 'content', 'draft-card-preselection.json');
+const markdownOutput = path.join(root, 'docs', 'content', 'draft-card-preselection.md');
+const check = process.argv.slice(2).includes('--check');
+
+if (process.argv.slice(2).some((argument) => argument !== '--check')) {
+  throw new Error('Usage : node scripts/build-draft-card-preselection.mjs [--check]');
+}
+
+const compare = (left, right) => left.localeCompare(right, 'fr', { numeric: true });
+const compact = (value) => String(value ?? '').replace(/\s+/g, ' ').trim();
+const unique = (values) => [...new Set(values.filter(Boolean))].sort(compare);
+const round = (value) => Math.round(value * 10) / 10;
+const markdownCell = (value) => String(value ?? '—').replaceAll('|', '\\|').replaceAll('\n', ' ');
+
+function scoreCard(card) {
+  const title = compact(card.title);
+  const summary = compact(card.summary);
+  const lower = `${title} ${summary}`.toLocaleLowerCase('fr');
+  const words = summary.split(/\s+/u).filter(Boolean);
+  const distinctWords = new Set(words.map((word) => word.toLocaleLowerCase('fr').replace(/[^\p{L}\p{N}]/gu, ''))).size;
+  let score = 50;
+  const strengths = [];
+  const weaknesses = [];
+
+  if (card.editorial_value === 'évidente') {
+    score -= 18;
+    weaknesses.push('fiche évidente, non prioritaire');
+  }
+
+  const richness = Math.min(12, Math.max(0, distinctWords - 16) * 0.6);
+  score += richness;
+  if (richness >= 7) strengths.push('angle bien détaillé');
+
+  const positiveSignals = [
+    [/compar(?:e|er|aison)|oppose/u, 'comparaison lisible'],
+    [/étape|progression|cycle|séquence/u, 'progression structurée'],
+    [/procédure|protocole|geste|installer|préparer/u, 'geste ou procédure explicite'],
+    [/tableau|grille|carte|schématise|schéma/u, 'structure visuelle exploitable'],
+    [/relie|distingue|décode|diagnostic|repère/u, 'relations ou diagnostic explicites'],
+    [/synthèse|regroupe|plusieurs|critères/u, 'synthèse couvrante'],
+  ];
+  for (const [pattern, reason] of positiveSignals) {
+    if (!pattern.test(lower)) continue;
+    score += 2.5;
+    strengths.push(reason);
+  }
+
+  const negativeSignals = [
+    [/couverture/u, 7, 'couverture peu informative'],
+    [/presque identique|seconde variante|variante presque/u, 5, 'variante redondante'],
+    [/très dense|fiche dense|surcharge|chargée/u, 4, 'densité élevée'],
+    [/sans contenu|quasi aucun|titre seul|décorative/u, 10, 'contenu trop pauvre'],
+    [/illisible|confus|erreur visible|texte tronqué/u, 10, 'défaut de lisibilité signalé'],
+    [/promesse automatique|miracle|garanti/u, 4, 'promesse à écarter'],
+  ];
+  for (const [pattern, penalty, reason] of negativeSignals) {
+    if (!pattern.test(lower)) continue;
+    score -= penalty;
+    weaknesses.push(reason);
+  }
+
+  if (/[-—:]$/u.test(title)) {
+    score -= 3;
+    weaknesses.push('titre incomplet');
+  }
+  if (/\(\d+\)$/u.test(title)) {
+    score -= 1.5;
+    weaknesses.push('variante de titre non nettoyée');
+  }
+  if (words.length < 16) {
+    score -= 4;
+    weaknesses.push('description visuelle courte');
+  } else if (words.length >= 22 && words.length <= 42) {
+    score += 3;
+    strengths.push('niveau de détail équilibré');
+  } else if (words.length > 55) {
+    score -= 2;
+    weaknesses.push('description très longue');
+  }
+
+  return {
+    score: round(score),
+    strengths: unique(strengths).slice(0, 4),
+    weaknesses: unique(weaknesses).slice(0, 3),
+  };
+}
+
+const inventory = JSON.parse(fs.readFileSync(inventoryPath, 'utf8'));
+const routing = JSON.parse(fs.readFileSync(routingPath, 'utf8'));
+const routeByHash = new Map();
+for (const route of routing.routes) {
+  for (const hash of route.source_sha256 ?? []) {
+    if (routeByHash.has(hash)) throw new Error(`Empreinte présente dans plusieurs routes : ${hash}`);
+    routeByHash.set(hash, route);
+  }
+}
+
+const eligible = inventory.subjects.filter(
+  (subject) => subject.card_count > 1 && (subject.editorial_values.utile ?? 0) > 0,
+);
+if (eligible.length !== 417) throw new Error(`417 sujets attendus, ${eligible.length} trouvés`);
+
+const selections = [];
+for (const subject of eligible) {
+  const reviewedCards = subject.cards.map((card) => {
+    const route = routeByHash.get(card.source_sha256);
+    if (!route) throw new Error(`${card.source_sha256} : route absente`);
+    return {
+      ...card,
+      source_subject: route.source_subject,
+      source_label: route.label,
+      route_status: route.status,
+      ...scoreCard(card),
+    };
+  });
+  const usefulCards = reviewedCards.filter((card) => card.editorial_value === 'utile');
+
+  const byAngle = new Map();
+  for (const card of usefulCards) {
+    if (!byAngle.has(card.source_subject)) byAngle.set(card.source_subject, []);
+    byAngle.get(card.source_subject).push(card);
+  }
+
+  const angleSelections = [];
+  for (const [angle, cards] of [...byAngle.entries()].sort(([left], [right]) => compare(left, right))) {
+    cards.sort((left, right) => right.score - left.score || compare(left.title, right.title));
+    const winner = cards[0];
+    const alternatives = cards.slice(1).filter((card) => winner.score - card.score <= 2);
+    const margin = cards.length > 1 ? round(winner.score - cards[1].score) : null;
+    angleSelections.push({
+      angle,
+      label: winner.source_label,
+      compared_cards: cards.length,
+      winner,
+      alternatives,
+      reserve: cards.slice(1).filter((card) => winner.score - card.score > 2),
+      confidence: cards.length === 1 ? 'unique' : margin > 5 ? 'high' : margin > 2 ? 'medium' : 'low',
+      margin,
+    });
+  }
+
+  const rankedWinners = angleSelections.map((angle) => angle.winner)
+    .sort((left, right) => right.score - left.score || compare(left.title, right.title));
+  const primary = rankedWinners[0];
+  const primaryAngle = angleSelections.find((angle) => angle.winner.source_sha256 === primary.source_sha256);
+  const complements = rankedWinners.slice(1);
+  const alternativeCards = angleSelections.flatMap((angle) => angle.alternatives);
+  const reserveCards = [
+    ...angleSelections.flatMap((angle) => angle.reserve),
+    ...reviewedCards.filter((card) => card.editorial_value !== 'utile'),
+  ];
+  const confidences = angleSelections.map((angle) => angle.confidence);
+  const confidence = confidences.includes('low') ? 'low'
+    : confidences.includes('medium') || confidences.includes('unique') ? 'medium'
+      : 'high';
+
+  selections.push({
+    path: subject.path,
+    domain: subject.domain,
+    subject: subject.subject,
+    status: subject.status,
+    compared_cards: reviewedCards.length,
+    semantic_angles: angleSelections.length,
+    confidence,
+    primary,
+    primary_angle: primaryAngle.angle,
+    complements,
+    alternatives: alternativeCards,
+    reserve: reserveCards,
+    angle_selections: angleSelections,
+  });
+}
+
+const allSelectedHashes = new Set();
+for (const selection of selections) {
+  for (const card of [selection.primary, ...selection.complements, ...selection.alternatives]) {
+    allSelectedHashes.add(card.source_sha256);
+  }
+}
+
+const counts = {
+  subjects: selections.length,
+  compared_cards: selections.reduce((sum, selection) => sum + selection.compared_cards, 0),
+  primary_cards: selections.length,
+  complement_cards: selections.reduce((sum, selection) => sum + selection.complements.length, 0),
+  near_tie_alternatives: selections.reduce((sum, selection) => sum + selection.alternatives.length, 0),
+  shortlist_unique_cards: allSelectedHashes.size,
+  reserve_cards: selections.reduce((sum, selection) => sum + selection.reserve.length, 0),
+  high_confidence_subjects: selections.filter((selection) => selection.confidence === 'high').length,
+  medium_confidence_subjects: selections.filter((selection) => selection.confidence === 'medium').length,
+  low_confidence_subjects: selections.filter((selection) => selection.confidence === 'low').length,
+};
+
+const visualSpotChecks = [
+  {
+    subject: 'comprendre-l-ec',
+    compared: 3,
+    conclusion: 'La principale, plus simple, expose immédiatement la notion ; les versions plus denses restent disponibles pour approfondir.',
+  },
+  {
+    subject: 'stomates',
+    compared: 3,
+    conclusion: 'La principale rend le mécanisme lisible en trois étapes ; les variantes détaillées sont correctement conservées hors premier choix.',
+  },
+  {
+    subject: 'ga3-et-germination',
+    compared: 3,
+    conclusion: 'La principale couvre la biologie générale ; les protocoles chiffrés restent des variantes à vérifier factuellement.',
+  },
+  {
+    subject: 'terreau-coco-hydro',
+    compared: 2,
+    conclusion: 'La principale montre clairement le déséquilibre air-eau ; la comparaison explicite des trois systèmes reste une alternative proche.',
+  },
+  {
+    subject: 'vpd',
+    compared: 2,
+    conclusion: 'La principale définit immédiatement le VPD ; la transpiration forme bien un complément distinct.',
+  },
+  {
+    subject: 'porosite-substrat',
+    compared: 2,
+    conclusion: 'La granulométrie est une principale nette ; l’équilibre eau-air est correctement gardé comme complément.',
+  },
+  {
+    subject: 'de-la-fleur-au-fruit',
+    compared: 2,
+    conclusion: 'La principale privilégie le cycle immédiatement lisible ; la coupe anatomique reste une alternative utile.',
+  },
+  {
+    subject: 'echelle-de-scoville',
+    compared: 2,
+    conclusion: 'La principale explique les ordres de grandeur ; la version à quatre piments demeure en réserve pour contrôle factuel ultérieur.',
+  },
+];
+
+if (counts.compared_cards !== 1570) throw new Error(`1 570 fiches attendues, ${counts.compared_cards} trouvées`);
+if (counts.shortlist_unique_cards + counts.reserve_cards !== counts.compared_cards) {
+  throw new Error('La présélection ne réconcilie pas la liste courte et la réserve.');
+}
+
+const domains = unique(selections.map((selection) => selection.domain)).map((domain) => {
+  const items = selections.filter((selection) => selection.domain === domain);
+  return {
+    domain,
+    subjects: items.length,
+    cards: items.reduce((sum, item) => sum + item.compared_cards, 0),
+    shortlist: new Set(items.flatMap((item) => [item.primary, ...item.complements, ...item.alternatives]).map((card) => card.source_sha256)).size,
+    low_confidence: items.filter((item) => item.confidence === 'low').length,
+  };
+});
+
+const output = {
+  version: 1,
+  generated: '2026-10-13',
+  batch: inventory.batch,
+  method: {
+    scope: 'Sujets à plusieurs variantes contenant au moins une fiche utile.',
+    rule: 'Une principale par sujet, un complément par angle sémantique distinct et conservation des quasi-égalités à deux points ou moins.',
+    score: 'Richesse et clarté de la description issue de la revue visuelle ; bonus aux comparaisons, étapes, schémas, relations et synthèses ; pénalités aux couvertures, redondances, densité et défauts signalés.',
+    limit: 'Le score ne valide ni les faits ni la qualité scientifique et ne supprime aucun fichier.',
+  },
+  visual_spot_checks: visualSpotChecks,
+  totals: counts,
+  domains,
+  subjects: selections,
+};
+
+const markdown = [
+  '# Présélection des fiches A4 concurrentes',
+  '',
+  '> Généré par `node scripts/build-draft-card-preselection.mjs`. Ne pas modifier à la main.',
+  '',
+  'Cette présélection réduit les sujets à plusieurs variantes sans supprimer de brouillon. Elle juge',
+  'la clarté éditoriale décrite pendant la revue visuelle, pas la vérité des affirmations. Chaque',
+  'future rédaction doit encore revenir aux sources factuelles.',
+  '',
+  '## Méthode',
+  '',
+  '- une fiche **principale** par sujet ;',
+  '- un **complément** quand un sous-angle sémantique distinct doit être conservé ;',
+  '- une **alternative** quand deux fiches du même angle sont séparées de deux points ou moins ;',
+  '- toutes les autres fiches restent en **réserve**, à leur emplacement actuel ;',
+  '- bonus aux comparaisons, étapes, schémas, relations et synthèses ; pénalités aux couvertures,',
+  '  redondances, densité excessive et défauts explicitement signalés.',
+  '',
+  '## Contrôle visuel ciblé',
+  '',
+  'Dix-neuf fiches de huit groupes volumineux ou à faible confiance ont été rouvertes après le',
+  'classement automatique. Le contrôle confirme la principale dans chaque groupe et le rôle des',
+  'compléments, alternatives ou réserves ; il ne constitue pas une validation factuelle.',
+  '',
+  '| Sujet | Fiches rouvertes | Conclusion |',
+  '| --- | ---: | --- |',
+  ...visualSpotChecks.map((item) => `| \`${item.subject}\` | ${item.compared} | ${item.conclusion} |`),
+  '',
+  '## Résultat',
+  '',
+  '| Mesure | Total |',
+  '| --- | ---: |',
+  `| Sujets présélectionnés | ${counts.subjects} |`,
+  `| Fiches comparées | ${counts.compared_cards.toLocaleString('fr-FR')} |`,
+  `| Fiches principales | ${counts.primary_cards} |`,
+  `| Compléments sémantiques | ${counts.complement_cards} |`,
+  `| Alternatives quasi ex æquo | ${counts.near_tie_alternatives} |`,
+  `| Liste courte unique | ${counts.shortlist_unique_cards} |`,
+  `| Réserve | ${counts.reserve_cards} |`,
+  `| Confiance haute / moyenne / basse | ${counts.high_confidence_subjects} / ${counts.medium_confidence_subjects} / ${counts.low_confidence_subjects} |`,
+  '',
+  '## Répartition par domaine',
+  '',
+  '| Domaine | Sujets | Fiches | Liste courte | Confiance basse |',
+  '| --- | ---: | ---: | ---: | ---: |',
+  ...domains.map((domain) => `| \`${domain.domain}\` | ${domain.subjects} | ${domain.cards} | ${domain.shortlist} | ${domain.low_confidence} |`),
+  '',
+  '## Présélection exhaustive',
+  '',
+];
+
+for (const domain of domains) {
+  markdown.push(`### ${domain.domain}`, '');
+  markdown.push('| Sujet | Fiches | Principale | Compléments | Alternatives | Confiance | Motif principal |');
+  markdown.push('| --- | ---: | --- | --- | --- | --- | --- |');
+  for (const selection of selections.filter((item) => item.domain === domain.domain)) {
+    const complements = selection.complements.map((card) => card.title).join(' ; ') || '—';
+    const alternatives = selection.alternatives.map((card) => card.title).join(' ; ') || '—';
+    const reasons = [
+      ...selection.primary.strengths,
+      ...selection.primary.weaknesses.map((reason) => `réserve : ${reason}`),
+    ].slice(0, 3).join(' · ') || 'meilleur équilibre relatif du groupe';
+    markdown.push(`| \`${markdownCell(selection.subject)}\` | ${selection.compared_cards} | ${markdownCell(selection.primary.title)} | ${markdownCell(complements)} | ${markdownCell(alternatives)} | ${selection.confidence} | ${markdownCell(reasons)} |`);
+  }
+  markdown.push('');
+}
+
+const jsonText = `${JSON.stringify(output, null, 2)}\n`;
+const markdownText = `${markdown.join('\n').trimEnd()}\n`;
+
+function writeOrCheck(filePath, expected) {
+  if (check) {
+    if (!fs.existsSync(filePath) || fs.readFileSync(filePath, 'utf8') !== expected) {
+      throw new Error(`${path.relative(root, filePath)} est absent ou périmé`);
+    }
+    return;
+  }
+  fs.writeFileSync(filePath, expected, 'utf8');
+}
+
+writeOrCheck(jsonOutput, jsonText);
+writeOrCheck(markdownOutput, markdownText);
+console.log(`${check ? 'Vérifié' : 'Généré'} : ${counts.compared_cards} fiches → ${counts.shortlist_unique_cards} en liste courte, ${counts.reserve_cards} en réserve.`);

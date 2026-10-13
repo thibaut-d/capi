@@ -294,8 +294,12 @@ recommencer ni déplacer deux fois la même image.
     [draft-card-selection-inventory.md](docs/content/draft-card-selection-inventory.md) et sa version
     JSON — 2 433 fiches, 1 267 sujets, 296 dossiers existants, 971 nouveaux sujets candidats,
     427 sujets à variantes, 73 fiches évidentes, 3 hors sujet et 215 regroupements audités ;
-    réconciliation de 2 433 empreintes et génération reproductible vertes. Reste le gate complet,
-    différé pendant les travaux parallèles.)* **Remettre au propriétaire l'inventaire de sélection** par sujet : nombre de variantes,
+    réconciliation de 2 433 empreintes et génération reproductible vertes. Présélection ajoutée dans
+    [draft-card-preselection.md](docs/content/draft-card-preselection.md) et sa version JSON : 417
+    sujets à variantes, 1 570 fiches comparées, 976 références en liste courte et 594 en réserve ;
+    19 fiches de 8 groupes volumineux ou à faible confiance rouvertes pour contrôle visuel. Aucun
+    fichier déplacé ou supprimé. Reste le gate complet, différé pendant les travaux parallèles.)*
+    **Remettre au propriétaire l'inventaire de sélection** par sujet : nombre de variantes,
     mini-résumé des différences, signalement des fiches évidentes, regroupements proposés et
     nouveaux sujets. La sélection des meilleures fiches vient ensuite ; elle n'est pas faite au
     moment du rangement.
