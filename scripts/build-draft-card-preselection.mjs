@@ -11,6 +11,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const inventoryPath = path.join(root, 'docs', 'content', 'draft-card-selection-inventory.json');
 const routingPath = path.join(root, 'docs', 'content', 'draft-card-routing.json');
 const reviewPath = path.join(root, 'docs', 'content', 'draft-card-preselection-review.json');
+const alternativeAuditPath = path.join(root, 'docs', 'content', 'draft-card-alternative-audit.json');
 const jsonOutput = path.join(root, 'docs', 'content', 'draft-card-preselection.json');
 const markdownOutput = path.join(root, 'docs', 'content', 'draft-card-preselection.md');
 const check = process.argv.slice(2).includes('--check');
@@ -101,6 +102,11 @@ function scoreCard(card) {
 const inventory = JSON.parse(fs.readFileSync(inventoryPath, 'utf8'));
 const routing = JSON.parse(fs.readFileSync(routingPath, 'utf8'));
 const review = JSON.parse(fs.readFileSync(reviewPath, 'utf8'));
+const alternativeAudit = JSON.parse(fs.readFileSync(alternativeAuditPath, 'utf8'));
+const keptAlternativeHashes = new Set(alternativeAudit.kept_alternative_sha256);
+if (keptAlternativeHashes.size !== alternativeAudit.kept_alternative_sha256.length) {
+  throw new Error('Empreinte dupliquée dans l’audit des alternatives');
+}
 const reviewKey = (subject, angle) => `${subject}\0${angle}`;
 const reviewOverrides = new Map();
 for (const override of review.overrides) {
@@ -123,6 +129,8 @@ if (eligible.length !== 417) throw new Error(`417 sujets attendus, ${eligible.le
 
 const selections = [];
 const reviewedAngles = [];
+let auditedAlternatives = 0;
+let keptAlternatives = 0;
 for (const subject of eligible) {
   const reviewedCards = subject.cards.map((card) => {
     const route = routeByHash.get(card.source_sha256);
@@ -158,7 +166,13 @@ for (const subject of eligible) {
       ? finalists.find((card) => card.source_sha256 === override.selected_sha256)
       : automaticWinner;
     if (!winner) throw new Error(`Sélection revue absente des finalistes : ${subject.subject} / ${angle}`);
-    const alternatives = finalists.filter((card) => card.source_sha256 !== winner.source_sha256);
+    const candidateAlternatives = finalists.filter((card) => card.source_sha256 !== winner.source_sha256);
+    const alternatives = candidateAlternatives.filter((card) => keptAlternativeHashes.has(card.source_sha256));
+    const auditedHere = automaticConfidence === 'low' && alternativeAudit.all_alternatives_reviewed;
+    if (auditedHere) {
+      auditedAlternatives += candidateAlternatives.length;
+      keptAlternatives += alternatives.length;
+    }
     const confidence = automaticConfidence === 'low' && review.all_low_confidence_angles_reviewed
       ? 'reviewed'
       : automaticConfidence;
@@ -177,7 +191,8 @@ for (const subject of eligible) {
       compared_cards: cards.length,
       winner,
       alternatives,
-      reserve: cards.filter((card) => !finalists.includes(card)),
+      reserve: cards.filter((card) => card.source_sha256 !== winner.source_sha256
+        && !alternatives.some((alternative) => alternative.source_sha256 === card.source_sha256)),
       confidence,
       margin,
       ...(automaticConfidence === 'low' ? {
@@ -229,8 +244,19 @@ if (reviewedSubjects.size !== review.scope.subjects
   || reviewedFinalists !== review.scope.finalists) {
   throw new Error(`Périmètre de revue incohérent : ${reviewedSubjects.size} sujets, ${reviewedAngles.length} angles, ${reviewedFinalists} finalistes`);
 }
+if (reviewedSubjects.size !== alternativeAudit.scope.subject_entries
+  || new Set(reviewedAngles.map((angle) => angle.subject)).size !== alternativeAudit.scope.unique_subject_slugs
+  || reviewedAngles.length !== alternativeAudit.scope.angles) {
+  throw new Error('Périmètre de l’audit des alternatives incohérent');
+}
 if (changedAngles !== review.overrides.length) {
   throw new Error(`${review.overrides.length} overrides attendus, ${changedAngles} changements appliqués`);
+}
+if (auditedAlternatives !== alternativeAudit.scope.alternatives) {
+  throw new Error(`${alternativeAudit.scope.alternatives} alternatives attendues dans l’audit, ${auditedAlternatives} trouvées`);
+}
+if (keptAlternatives !== keptAlternativeHashes.size) {
+  throw new Error(`${keptAlternativeHashes.size} alternatives conservées attendues, ${keptAlternatives} appliquées`);
 }
 for (const key of reviewOverrides.keys()) {
   if (!reviewedAngles.some((item) => reviewKey(item.subject, item.angle) === key)) {
@@ -261,6 +287,9 @@ const counts = {
   reviewed_finalists: reviewedFinalists,
   changed_after_review: changedAngles,
   confirmed_after_review: reviewedAngles.length - changedAngles,
+  audited_alternatives: auditedAlternatives,
+  kept_after_alternative_audit: keptAlternatives,
+  moved_to_reserve_after_alternative_audit: auditedAlternatives - keptAlternatives,
 };
 
 const visualSpotChecks = [
@@ -343,6 +372,15 @@ const output = {
     changed: changedAngles,
     factual_validation: false,
   },
+  alternative_audit: {
+    source: path.relative(root, alternativeAuditPath).replaceAll('\\', '/'),
+    contact_sheets: alternativeAudit.scope.contact_sheets,
+    alternatives_reviewed: auditedAlternatives,
+    kept: keptAlternatives,
+    moved_to_reserve: auditedAlternatives - keptAlternatives,
+    additional_winner_corrections: alternativeAudit.additional_winner_corrections,
+    factual_validation: false,
+  },
   visual_spot_checks: visualSpotChecks,
   totals: counts,
   domains,
@@ -376,6 +414,15 @@ const markdown = [
   '',
   'Le fichier `docs/content/draft-card-preselection-review.json` conserve les arbitrages et leurs motifs.',
   '',
+  '## Audit des alternatives quasi ex æquo',
+  '',
+  `${auditedAlternatives} alternatives ont été comparées à leur gagnante sur les mêmes ${alternativeAudit.scope.contact_sheets} planches.`,
+  `${keptAlternatives} restent en liste courte pour leur apport propre ; ${auditedAlternatives - keptAlternatives} passent en réserve car elles sont surtout redondantes.`,
+  `${alternativeAudit.additional_winner_corrections} choix principal supplémentaire a été corrigé pendant cette passe.`,
+  'Aucune image n’est déplacée ni supprimée.',
+  '',
+  'Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisions par empreinte.',
+  '',
   '### Contrôles visuels initiaux',
   '',
   '| Sujet | Fiches rouvertes | Conclusion |',
@@ -395,6 +442,7 @@ const markdown = [
   `| Réserve | ${counts.reserve_cards} |`,
   `| Confiance haute / moyenne / revue / basse | ${counts.high_confidence_subjects} / ${counts.medium_confidence_subjects} / ${counts.reviewed_confidence_subjects} / ${counts.low_confidence_subjects} |`,
   `| Sous-angles confirmés / corrigés après revue | ${counts.confirmed_after_review} / ${counts.changed_after_review} |`,
+  `| Alternatives conservées / passées en réserve | ${counts.kept_after_alternative_audit} / ${counts.moved_to_reserve_after_alternative_audit} |`,
   '',
   '## Répartition par domaine',
   '',

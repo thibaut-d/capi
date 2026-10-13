@@ -298,9 +298,12 @@ recommencer ni déplacer deux fois la même image.
     [draft-card-preselection.md](docs/content/draft-card-preselection.md) et sa version JSON : 417
     sujets à variantes, 1 570 fiches comparées, 976 références en liste courte et 594 en réserve ;
     seconde passe massive des 167 sujets à faible confiance sur 38 planches, soit 181 sous-angles
-    et 420 finalistes comparés : 160 choix confirmés, 21 corrigés et 0 faible confiance résiduelle.
-    Arbitrages consignés dans `draft-card-preselection-review.json`. Aucun fichier déplacé ou
-    supprimé. Reste le gate complet, différé pendant les travaux parallèles.)*
+    et 420 finalistes comparés : 159 choix confirmés, 22 corrigés et 0 faible confiance résiduelle.
+    Audit exhaustif des 239 alternatives quasi ex æquo : 100 variantes gardées pour leur apport
+    propre, 139 passées en réserve et 1 choix principal supplémentaire corrigé ; liste courte réduite
+    à 837 références, réserve portée à 733. Arbitrages consignés dans les fichiers de revue et
+    d’audit dédiés. Aucun fichier déplacé ou supprimé. Reste le gate complet, différé pendant les
+    travaux parallèles.)*
     **Remettre au propriétaire l'inventaire de sélection** par sujet : nombre de variantes,
     mini-résumé des différences, signalement des fiches évidentes, regroupements proposés et
     nouveaux sujets. La sélection des meilleures fiches vient ensuite ; elle n'est pas faite au
