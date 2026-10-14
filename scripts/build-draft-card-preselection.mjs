@@ -13,6 +13,7 @@ const routingPath = path.join(root, 'docs', 'content', 'draft-card-routing.json'
 const reviewPath = path.join(root, 'docs', 'content', 'draft-card-preselection-review.json');
 const alternativeAuditPath = path.join(root, 'docs', 'content', 'draft-card-alternative-audit.json');
 const complementAuditPath = path.join(root, 'docs', 'content', 'draft-card-complement-audit.json');
+const primaryAuditPath = path.join(root, 'docs', 'content', 'draft-card-primary-audit.json');
 const jsonOutput = path.join(root, 'docs', 'content', 'draft-card-preselection.json');
 const markdownOutput = path.join(root, 'docs', 'content', 'draft-card-preselection.md');
 const check = process.argv.slice(2).includes('--check');
@@ -105,6 +106,7 @@ const routing = JSON.parse(fs.readFileSync(routingPath, 'utf8'));
 const review = JSON.parse(fs.readFileSync(reviewPath, 'utf8'));
 const alternativeAudit = JSON.parse(fs.readFileSync(alternativeAuditPath, 'utf8'));
 const complementAudit = JSON.parse(fs.readFileSync(complementAuditPath, 'utf8'));
+const primaryAudit = JSON.parse(fs.readFileSync(primaryAuditPath, 'utf8'));
 const keptAlternativeHashes = new Set(alternativeAudit.kept_alternative_sha256);
 if (keptAlternativeHashes.size !== alternativeAudit.kept_alternative_sha256.length) {
   throw new Error('Empreinte dupliquée dans l’audit des alternatives');
@@ -119,6 +121,16 @@ for (const override of complementAudit.primary_overrides) {
     throw new Error(`Correction principale dupliquée : ${override.path}`);
   }
   complementPrimaryOverrides.set(override.path, override);
+}
+const primaryAuditOverrides = new Map();
+for (const override of primaryAudit.primary_overrides) {
+  if (primaryAuditOverrides.has(override.path)) {
+    throw new Error(`Correction principale dupliquée dans l’audit final : ${override.path}`);
+  }
+  if (complementPrimaryOverrides.has(override.path)) {
+    throw new Error(`Correction principale présente dans deux audits : ${override.path}`);
+  }
+  primaryAuditOverrides.set(override.path, override);
 }
 const reviewKey = (subject, angle) => `${subject}\0${angle}`;
 const reviewOverrides = new Map();
@@ -148,6 +160,7 @@ let auditedComplements = 0;
 let movedComplements = 0;
 let appliedPrimaryCorrections = 0;
 let keptReplacedPrimaries = 0;
+let appliedFinalPrimaryCorrections = 0;
 for (const subject of eligible) {
   const reviewedCards = subject.cards.map((card) => {
     const route = routeByHash.get(card.source_sha256);
@@ -220,6 +233,30 @@ for (const subject of eligible) {
     });
   }
 
+  const finalPrimaryOverride = primaryAuditOverrides.get(subject.path);
+  if (finalPrimaryOverride) {
+    const auditedAngle = angleSelections.find((angle) => [
+      angle.winner,
+      ...angle.alternatives,
+      ...angle.reserve,
+    ].some((card) => card.source_sha256 === finalPrimaryOverride.selected_sha256));
+    if (!auditedAngle) throw new Error(`Correction de l’audit final absente : ${subject.subject}`);
+    const selected = [auditedAngle.winner, ...auditedAngle.alternatives, ...auditedAngle.reserve]
+      .find((card) => card.source_sha256 === finalPrimaryOverride.selected_sha256);
+    if (selected.source_sha256 !== auditedAngle.winner.source_sha256) {
+      const replaced = auditedAngle.winner;
+      auditedAngle.winner = selected;
+      auditedAngle.label = selected.source_label;
+      auditedAngle.alternatives = auditedAngle.alternatives
+        .filter((card) => card.source_sha256 !== selected.source_sha256);
+      auditedAngle.reserve = [
+        ...auditedAngle.reserve.filter((card) => card.source_sha256 !== selected.source_sha256),
+        replaced,
+      ];
+      appliedFinalPrimaryCorrections += 1;
+    }
+  }
+
   const rankedWinners = angleSelections.map((angle) => angle.winner)
     .sort((left, right) => right.score - left.score || compare(left.title, right.title));
   const automaticPrimary = rankedWinners[0];
@@ -231,6 +268,9 @@ for (const subject of eligible) {
     ? rankedWinners.find((card) => card.source_sha256 === primaryOverride.selected_sha256)
     : automaticPrimary;
   if (!primary) throw new Error(`Correction principale absente : ${subject.subject}`);
+  if (finalPrimaryOverride && primary.source_sha256 !== finalPrimaryOverride.selected_sha256) {
+    throw new Error(`Correction de l’audit final non retenue comme principale : ${subject.subject}`);
+  }
   if (primaryOverride) {
     if (!originalComplements.some((card) => card.source_sha256 === primary.source_sha256)) {
       throw new Error(`La correction principale n’était pas un complément : ${subject.subject}`);
@@ -313,6 +353,30 @@ if (movedComplements !== removedComplementHashes.size) {
 if (appliedPrimaryCorrections !== complementAudit.primary_overrides.length) {
   throw new Error(`${complementAudit.primary_overrides.length} corrections principales attendues, ${appliedPrimaryCorrections} appliquées`);
 }
+if (appliedFinalPrimaryCorrections !== primaryAudit.primary_overrides.length) {
+  throw new Error(`${primaryAudit.primary_overrides.length} corrections finales attendues, ${appliedFinalPrimaryCorrections} appliquées`);
+}
+if (primaryAudit.scope.subjects !== eligible.length
+  || primaryAudit.scope.primary_cards !== eligible.length
+  || primaryAudit.confirmed + primaryAudit.corrected !== eligible.length
+  || primaryAudit.corrected !== primaryAudit.primary_overrides.length
+  || !primaryAudit.all_primary_cards_reviewed) {
+  throw new Error('Périmètre de l’audit final des principales incohérent');
+}
+for (const override of primaryAudit.primary_overrides) {
+  const selection = selections.find((item) => item.path === override.path);
+  if (!selection || selection.subject !== override.subject
+    || selection.primary.source_sha256 !== override.selected_sha256) {
+    throw new Error(`Correction finale non réconciliée : ${override.subject}`);
+  }
+}
+for (const caveat of primaryAudit.retained_with_caveats) {
+  const selection = selections.find((item) => item.path === caveat.path);
+  if (!selection || selection.subject !== caveat.subject
+    || selection.primary.source_sha256 !== caveat.sha256) {
+    throw new Error(`Réserve finale non réconciliée : ${caveat.subject}`);
+  }
+}
 for (const key of reviewOverrides.keys()) {
   if (!reviewedAngles.some((item) => reviewKey(item.subject, item.angle) === key)) {
     throw new Error(`Override non appliqué : ${key.replace('\0', ' / ')}`);
@@ -350,6 +414,9 @@ const counts = {
   moved_to_reserve_after_complement_audit: movedComplements,
   primary_corrections_after_complement_audit: appliedPrimaryCorrections,
   replaced_primaries_kept_as_complements: keptReplacedPrimaries,
+  audited_primary_cards: primaryAudit.scope.primary_cards,
+  confirmed_after_primary_audit: primaryAudit.confirmed,
+  corrected_after_primary_audit: appliedFinalPrimaryCorrections,
 };
 
 const visualSpotChecks = [
@@ -414,7 +481,7 @@ const domains = unique(selections.map((selection) => selection.domain)).map((dom
 
 const output = {
   version: 1,
-  generated: '2026-10-13',
+  generated: '2026-10-14',
   batch: inventory.batch,
   method: {
     scope: 'Sujets à plusieurs variantes contenant au moins une fiche utile.',
@@ -449,6 +516,15 @@ const output = {
     moved_to_reserve: movedComplements,
     primary_corrections: appliedPrimaryCorrections,
     replaced_primaries_kept_as_complements: keptReplacedPrimaries,
+    factual_validation: false,
+  },
+  primary_audit: {
+    source: path.relative(root, primaryAuditPath).replaceAll('\\', '/'),
+    contact_sheets: primaryAudit.scope.contact_sheets,
+    primary_cards_reviewed: primaryAudit.scope.primary_cards,
+    confirmed: primaryAudit.confirmed,
+    corrected: appliedFinalPrimaryCorrections,
+    retained_with_caveats: primaryAudit.retained_with_caveats.length,
     factual_validation: false,
   },
   visual_spot_checks: visualSpotChecks,
@@ -501,6 +577,15 @@ const markdown = [
   '',
   'Le fichier `docs/content/draft-card-complement-audit.json` conserve les décisions par empreinte.',
   '',
+  '## Audit final des fiches principales',
+  '',
+  `${primaryAudit.scope.primary_cards} fiches principales ont été relues sur ${primaryAudit.scope.contact_sheets} planches.`,
+  `${primaryAudit.confirmed} choix sont confirmés et ${appliedFinalPrimaryCorrections} principales faibles ont été remplacées par une variante plus informative.`,
+  `${primaryAudit.retained_with_caveats.length} meilleure option relative reste signalée comme faible et ne doit pas inspirer un nouveau chapitre.`,
+  'Aucune image n’est déplacée ni supprimée ; les anciennes principales corrigées passent en réserve.',
+  '',
+  'Le fichier `docs/content/draft-card-primary-audit.json` conserve les corrections et réserves par empreinte.',
+  '',
   '### Contrôles visuels initiaux',
   '',
   '| Sujet | Fiches rouvertes | Conclusion |',
@@ -523,6 +608,7 @@ const markdown = [
   `| Alternatives conservées / passées en réserve | ${counts.kept_after_alternative_audit} / ${counts.moved_to_reserve_after_alternative_audit} |`,
   `| Compléments audités / conservés / passés en réserve | ${counts.audited_complements} / ${counts.kept_after_complement_audit} / ${counts.moved_to_reserve_after_complement_audit} |`,
   `| Principales corrigées pendant l’audit des compléments | ${counts.primary_corrections_after_complement_audit} |`,
+  `| Principales auditées / confirmées / corrigées | ${counts.audited_primary_cards} / ${counts.confirmed_after_primary_audit} / ${counts.corrected_after_primary_audit} |`,
   '',
   '## Répartition par domaine',
   '',

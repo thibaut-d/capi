@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-10-13",
+  "generated": "2026-10-14",
   "batch": "2026-10-10-downloads",
   "method": {
     "scope": "Sujets à plusieurs variantes contenant au moins une fiche utile.",
@@ -35,6 +35,15 @@
     "moved_to_reserve": 43,
     "primary_corrections": 4,
     "replaced_primaries_kept_as_complements": 2,
+    "factual_validation": false
+  },
+  "primary_audit": {
+    "source": "docs/content/draft-card-primary-audit.json",
+    "contact_sheets": 35,
+    "primary_cards_reviewed": 417,
+    "confirmed": 414,
+    "corrected": 3,
+    "retained_with_caveats": 1,
     "factual_validation": false
   },
   "visual_spot_checks": [
@@ -102,7 +111,10 @@
     "kept_after_complement_audit": 277,
     "moved_to_reserve_after_complement_audit": 43,
     "primary_corrections_after_complement_audit": 4,
-    "replaced_primaries_kept_as_complements": 2
+    "replaced_primaries_kept_as_complements": 2,
+    "audited_primary_cards": 417,
+    "confirmed_after_primary_audit": 414,
+    "corrected_after_primary_audit": 3
   },
   "domains": [
     {
@@ -45863,43 +45875,27 @@
       "semantic_angles": 1,
       "confidence": "medium",
       "primary": {
-        "description": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/image-gen-8-20261005-191341.json",
-        "image": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/image-gen-8(20261005-191341) (1).png",
-        "source_sha256": "c50f8bcb4b08023da56fa22235cdac28af2e2c5b45e529f956812cb1a9f3c5ae",
-        "title": "image-gen-8(20261005-191341)",
-        "summary": "Fiche visuelle sur Reconnaître une carence en soufre; montre jeunes feuilles pâles, plante claire et croissance réduite.",
+        "description": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/carence-en-soufre-du-piment.json",
+        "image": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/Carence en soufre du piment (1).png",
+        "source_sha256": "ed6c036b9b7bcb6d67d24cc3d5ccdaef78060be2462ebd2000b088432cb00b89",
+        "title": "Carence en soufre du piment",
+        "summary": "Fiche visuelle sur Carence en soufre; fiche de définition comparant soufre, azote et fer.",
         "editorial_value": "utile",
         "canonical_subject": "carence-soufre",
         "variant_group": "carence-soufre",
         "source_subject": "carence-soufre",
         "source_label": "Carence en soufre",
         "route_status": "new-subject",
-        "score": 50.6,
+        "score": 46,
         "strengths": [],
-        "weaknesses": []
+        "weaknesses": [
+          "description visuelle courte"
+        ]
       },
       "primary_angle": "carence-soufre",
       "complements": [],
       "alternatives": [],
       "reserve": [
-        {
-          "description": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/carence-en-soufre-du-piment.json",
-          "image": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/Carence en soufre du piment (1).png",
-          "source_sha256": "ed6c036b9b7bcb6d67d24cc3d5ccdaef78060be2462ebd2000b088432cb00b89",
-          "title": "Carence en soufre du piment",
-          "summary": "Fiche visuelle sur Carence en soufre; fiche de définition comparant soufre, azote et fer.",
-          "editorial_value": "utile",
-          "canonical_subject": "carence-soufre",
-          "variant_group": "carence-soufre",
-          "source_subject": "carence-soufre",
-          "source_label": "Carence en soufre",
-          "route_status": "new-subject",
-          "score": 46,
-          "strengths": [],
-          "weaknesses": [
-            "description visuelle courte"
-          ]
-        },
         {
           "description": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/carence-en-soufre-chez-le-poivron-1.json",
           "image": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/Carence en soufre chez le poivron(1) (1).png",
@@ -45918,6 +45914,22 @@
             "description visuelle courte",
             "variante de titre non nettoyée"
           ]
+        },
+        {
+          "description": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/image-gen-8-20261005-191341.json",
+          "image": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/image-gen-8(20261005-191341) (1).png",
+          "source_sha256": "c50f8bcb4b08023da56fa22235cdac28af2e2c5b45e529f956812cb1a9f3c5ae",
+          "title": "image-gen-8(20261005-191341)",
+          "summary": "Fiche visuelle sur Reconnaître une carence en soufre; montre jeunes feuilles pâles, plante claire et croissance réduite.",
+          "editorial_value": "utile",
+          "canonical_subject": "carence-soufre",
+          "variant_group": "carence-soufre",
+          "source_subject": "carence-soufre",
+          "source_label": "Carence en soufre",
+          "route_status": "new-subject",
+          "score": 50.6,
+          "strengths": [],
+          "weaknesses": []
         }
       ],
       "angle_selections": [
@@ -45926,41 +45938,25 @@
           "label": "Carence en soufre",
           "compared_cards": 3,
           "winner": {
-            "description": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/image-gen-8-20261005-191341.json",
-            "image": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/image-gen-8(20261005-191341) (1).png",
-            "source_sha256": "c50f8bcb4b08023da56fa22235cdac28af2e2c5b45e529f956812cb1a9f3c5ae",
-            "title": "image-gen-8(20261005-191341)",
-            "summary": "Fiche visuelle sur Reconnaître une carence en soufre; montre jeunes feuilles pâles, plante claire et croissance réduite.",
+            "description": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/carence-en-soufre-du-piment.json",
+            "image": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/Carence en soufre du piment (1).png",
+            "source_sha256": "ed6c036b9b7bcb6d67d24cc3d5ccdaef78060be2462ebd2000b088432cb00b89",
+            "title": "Carence en soufre du piment",
+            "summary": "Fiche visuelle sur Carence en soufre; fiche de définition comparant soufre, azote et fer.",
             "editorial_value": "utile",
             "canonical_subject": "carence-soufre",
             "variant_group": "carence-soufre",
             "source_subject": "carence-soufre",
             "source_label": "Carence en soufre",
             "route_status": "new-subject",
-            "score": 50.6,
+            "score": 46,
             "strengths": [],
-            "weaknesses": []
+            "weaknesses": [
+              "description visuelle courte"
+            ]
           },
           "alternatives": [],
           "reserve": [
-            {
-              "description": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/carence-en-soufre-du-piment.json",
-              "image": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/Carence en soufre du piment (1).png",
-              "source_sha256": "ed6c036b9b7bcb6d67d24cc3d5ccdaef78060be2462ebd2000b088432cb00b89",
-              "title": "Carence en soufre du piment",
-              "summary": "Fiche visuelle sur Carence en soufre; fiche de définition comparant soufre, azote et fer.",
-              "editorial_value": "utile",
-              "canonical_subject": "carence-soufre",
-              "variant_group": "carence-soufre",
-              "source_subject": "carence-soufre",
-              "source_label": "Carence en soufre",
-              "route_status": "new-subject",
-              "score": 46,
-              "strengths": [],
-              "weaknesses": [
-                "description visuelle courte"
-              ]
-            },
             {
               "description": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/carence-en-soufre-chez-le-poivron-1.json",
               "image": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/Carence en soufre chez le poivron(1) (1).png",
@@ -45979,6 +45975,22 @@
                 "description visuelle courte",
                 "variante de titre non nettoyée"
               ]
+            },
+            {
+              "description": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/image-gen-8-20261005-191341.json",
+              "image": "sources/guide/23-diagnostic-lire-la-plante/carence-soufre/image-gen-8(20261005-191341) (1).png",
+              "source_sha256": "c50f8bcb4b08023da56fa22235cdac28af2e2c5b45e529f956812cb1a9f3c5ae",
+              "title": "image-gen-8(20261005-191341)",
+              "summary": "Fiche visuelle sur Reconnaître une carence en soufre; montre jeunes feuilles pâles, plante claire et croissance réduite.",
+              "editorial_value": "utile",
+              "canonical_subject": "carence-soufre",
+              "variant_group": "carence-soufre",
+              "source_subject": "carence-soufre",
+              "source_label": "Carence en soufre",
+              "route_status": "new-subject",
+              "score": 50.6,
+              "strengths": [],
+              "weaknesses": []
             }
           ],
           "confidence": "medium",
@@ -47657,45 +47669,29 @@
       "semantic_angles": 1,
       "confidence": "medium",
       "primary": {
-        "description": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/image-gen-5-20261005-194913.json",
-        "image": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/image-gen-5(20261005-194913) (1).png",
-        "source_sha256": "2063e3ead1ea3197fa94c1b0cfee191f665b45836ee312ae31df61e907f1878a",
-        "title": "image-gen-5(20261005-194913)",
-        "summary": "Fiche visuelle sur Reconnaître un excès de bore; montre vieilles feuilles touchées d'abord, bords secs et pointes brûlées.",
+        "description": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/diagnostic-de-lexces-de-bore-chez-le-piment.json",
+        "image": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/Diagnostic de l’excès de bore chez le piment (1).png",
+        "source_sha256": "5d56fa06976c2b55d583b78b0a57390f1700cf6923c6defa1653a9a6b6cdd830",
+        "title": "Diagnostic de l’excès de bore chez le piment",
+        "summary": "Fiche visuelle sur Excès de bore; montre pointes jaunes, marges brunes puis nécrose et chute.",
         "editorial_value": "utile",
         "canonical_subject": "exces-bore",
         "variant_group": "exces-bore",
         "source_subject": "exces-bore",
         "source_label": "Excès de bore",
         "route_status": "new-subject",
-        "score": 51.2,
-        "strengths": [],
-        "weaknesses": []
+        "score": 48.5,
+        "strengths": [
+          "relations ou diagnostic explicites"
+        ],
+        "weaknesses": [
+          "description visuelle courte"
+        ]
       },
       "primary_angle": "exces-bore",
       "complements": [],
       "alternatives": [],
       "reserve": [
-        {
-          "description": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/diagnostic-de-lexces-de-bore-chez-le-piment.json",
-          "image": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/Diagnostic de l’excès de bore chez le piment (1).png",
-          "source_sha256": "5d56fa06976c2b55d583b78b0a57390f1700cf6923c6defa1653a9a6b6cdd830",
-          "title": "Diagnostic de l’excès de bore chez le piment",
-          "summary": "Fiche visuelle sur Excès de bore; montre pointes jaunes, marges brunes puis nécrose et chute.",
-          "editorial_value": "utile",
-          "canonical_subject": "exces-bore",
-          "variant_group": "exces-bore",
-          "source_subject": "exces-bore",
-          "source_label": "Excès de bore",
-          "route_status": "new-subject",
-          "score": 48.5,
-          "strengths": [
-            "relations ou diagnostic explicites"
-          ],
-          "weaknesses": [
-            "description visuelle courte"
-          ]
-        },
         {
           "description": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/diagnostic-de-lexces-de-bore-du-piment.json",
           "image": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/Diagnostic de l’excès de bore du piment (1).png",
@@ -47715,6 +47711,22 @@
           "weaknesses": [
             "description visuelle courte"
           ]
+        },
+        {
+          "description": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/image-gen-5-20261005-194913.json",
+          "image": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/image-gen-5(20261005-194913) (1).png",
+          "source_sha256": "2063e3ead1ea3197fa94c1b0cfee191f665b45836ee312ae31df61e907f1878a",
+          "title": "image-gen-5(20261005-194913)",
+          "summary": "Fiche visuelle sur Reconnaître un excès de bore; montre vieilles feuilles touchées d'abord, bords secs et pointes brûlées.",
+          "editorial_value": "utile",
+          "canonical_subject": "exces-bore",
+          "variant_group": "exces-bore",
+          "source_subject": "exces-bore",
+          "source_label": "Excès de bore",
+          "route_status": "new-subject",
+          "score": 51.2,
+          "strengths": [],
+          "weaknesses": []
         }
       ],
       "angle_selections": [
@@ -47723,43 +47735,27 @@
           "label": "Excès de bore",
           "compared_cards": 3,
           "winner": {
-            "description": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/image-gen-5-20261005-194913.json",
-            "image": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/image-gen-5(20261005-194913) (1).png",
-            "source_sha256": "2063e3ead1ea3197fa94c1b0cfee191f665b45836ee312ae31df61e907f1878a",
-            "title": "image-gen-5(20261005-194913)",
-            "summary": "Fiche visuelle sur Reconnaître un excès de bore; montre vieilles feuilles touchées d'abord, bords secs et pointes brûlées.",
+            "description": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/diagnostic-de-lexces-de-bore-chez-le-piment.json",
+            "image": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/Diagnostic de l’excès de bore chez le piment (1).png",
+            "source_sha256": "5d56fa06976c2b55d583b78b0a57390f1700cf6923c6defa1653a9a6b6cdd830",
+            "title": "Diagnostic de l’excès de bore chez le piment",
+            "summary": "Fiche visuelle sur Excès de bore; montre pointes jaunes, marges brunes puis nécrose et chute.",
             "editorial_value": "utile",
             "canonical_subject": "exces-bore",
             "variant_group": "exces-bore",
             "source_subject": "exces-bore",
             "source_label": "Excès de bore",
             "route_status": "new-subject",
-            "score": 51.2,
-            "strengths": [],
-            "weaknesses": []
+            "score": 48.5,
+            "strengths": [
+              "relations ou diagnostic explicites"
+            ],
+            "weaknesses": [
+              "description visuelle courte"
+            ]
           },
           "alternatives": [],
           "reserve": [
-            {
-              "description": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/diagnostic-de-lexces-de-bore-chez-le-piment.json",
-              "image": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/Diagnostic de l’excès de bore chez le piment (1).png",
-              "source_sha256": "5d56fa06976c2b55d583b78b0a57390f1700cf6923c6defa1653a9a6b6cdd830",
-              "title": "Diagnostic de l’excès de bore chez le piment",
-              "summary": "Fiche visuelle sur Excès de bore; montre pointes jaunes, marges brunes puis nécrose et chute.",
-              "editorial_value": "utile",
-              "canonical_subject": "exces-bore",
-              "variant_group": "exces-bore",
-              "source_subject": "exces-bore",
-              "source_label": "Excès de bore",
-              "route_status": "new-subject",
-              "score": 48.5,
-              "strengths": [
-                "relations ou diagnostic explicites"
-              ],
-              "weaknesses": [
-                "description visuelle courte"
-              ]
-            },
             {
               "description": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/diagnostic-de-lexces-de-bore-du-piment.json",
               "image": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/Diagnostic de l’excès de bore du piment (1).png",
@@ -47779,6 +47775,22 @@
               "weaknesses": [
                 "description visuelle courte"
               ]
+            },
+            {
+              "description": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/image-gen-5-20261005-194913.json",
+              "image": "sources/guide/23-diagnostic-lire-la-plante/exces-bore/image-gen-5(20261005-194913) (1).png",
+              "source_sha256": "2063e3ead1ea3197fa94c1b0cfee191f665b45836ee312ae31df61e907f1878a",
+              "title": "image-gen-5(20261005-194913)",
+              "summary": "Fiche visuelle sur Reconnaître un excès de bore; montre vieilles feuilles touchées d'abord, bords secs et pointes brûlées.",
+              "editorial_value": "utile",
+              "canonical_subject": "exces-bore",
+              "variant_group": "exces-bore",
+              "source_subject": "exces-bore",
+              "source_label": "Excès de bore",
+              "route_status": "new-subject",
+              "score": 51.2,
+              "strengths": [],
+              "weaknesses": []
             }
           ],
           "confidence": "medium",
@@ -64601,43 +64613,27 @@
       "semantic_angles": 1,
       "confidence": "high",
       "primary": {
-        "description": "sources/guide/collections/varietes-adaptees-setup/varietes-adaptees-aux-conditions-difficiles.json",
-        "image": "sources/guide/collections/varietes-adaptees-setup/Variétés adaptées aux conditions difficiles (1).png",
-        "source_sha256": "8fe7116960a6400812f8354c4fbab4b291d221d4e419b632bdbfbd4c597cd54b",
-        "title": "Variétés adaptées aux conditions difficiles",
-        "summary": "Fiche visuelle sur Choisir des variétés adaptées à son installation; croiser place lumière climat et durée de saison.",
+        "description": "sources/guide/collections/varietes-adaptees-setup/varietes-de-poivrons-adaptees-aux-defis.json",
+        "image": "sources/guide/collections/varietes-adaptees-setup/Variétés de poivrons adaptées aux défis กรุงเทพมหานครฯ (2).png",
+        "source_sha256": "511238051d87351bf036ac5c9a96add6470f6aa31fd6bfcc7ac74368af11088b",
+        "title": "Variétés de poivrons adaptées aux défis กรุงเทพมหานครฯ",
+        "summary": "Fiche visuelle sur Choisir des variétés adaptées à son installation; variante par environnement et objectif.",
         "editorial_value": "utile",
         "canonical_subject": "varietes-adaptees-setup",
         "variant_group": "adaptation-au-setup",
         "source_subject": "varietes-adaptees-setup",
         "source_label": "Choisir des variétés adaptées à son installation",
         "route_status": "collection",
-        "score": 51.2,
+        "score": 46,
         "strengths": [],
-        "weaknesses": []
+        "weaknesses": [
+          "description visuelle courte"
+        ]
       },
       "primary_angle": "varietes-adaptees-setup",
       "complements": [],
       "alternatives": [],
       "reserve": [
-        {
-          "description": "sources/guide/collections/varietes-adaptees-setup/varietes-de-poivrons-adaptees-aux-defis.json",
-          "image": "sources/guide/collections/varietes-adaptees-setup/Variétés de poivrons adaptées aux défis กรุงเทพมหานครฯ (2).png",
-          "source_sha256": "511238051d87351bf036ac5c9a96add6470f6aa31fd6bfcc7ac74368af11088b",
-          "title": "Variétés de poivrons adaptées aux défis กรุงเทพมหานครฯ",
-          "summary": "Fiche visuelle sur Choisir des variétés adaptées à son installation; variante par environnement et objectif.",
-          "editorial_value": "utile",
-          "canonical_subject": "varietes-adaptees-setup",
-          "variant_group": "adaptation-au-setup",
-          "source_subject": "varietes-adaptees-setup",
-          "source_label": "Choisir des variétés adaptées à son installation",
-          "route_status": "collection",
-          "score": 46,
-          "strengths": [],
-          "weaknesses": [
-            "description visuelle courte"
-          ]
-        },
         {
           "description": "sources/guide/collections/varietes-adaptees-setup/varietes-de-poivrons-adaptees-aux-defis-1.json",
           "image": "sources/guide/collections/varietes-adaptees-setup/Variétés de poivrons adaptées aux défis กรุงเทพมหานครฯ (1) (1).png",
@@ -64656,6 +64652,22 @@
             "description visuelle courte",
             "variante de titre non nettoyée"
           ]
+        },
+        {
+          "description": "sources/guide/collections/varietes-adaptees-setup/varietes-adaptees-aux-conditions-difficiles.json",
+          "image": "sources/guide/collections/varietes-adaptees-setup/Variétés adaptées aux conditions difficiles (1).png",
+          "source_sha256": "8fe7116960a6400812f8354c4fbab4b291d221d4e419b632bdbfbd4c597cd54b",
+          "title": "Variétés adaptées aux conditions difficiles",
+          "summary": "Fiche visuelle sur Choisir des variétés adaptées à son installation; croiser place lumière climat et durée de saison.",
+          "editorial_value": "utile",
+          "canonical_subject": "varietes-adaptees-setup",
+          "variant_group": "adaptation-au-setup",
+          "source_subject": "varietes-adaptees-setup",
+          "source_label": "Choisir des variétés adaptées à son installation",
+          "route_status": "collection",
+          "score": 51.2,
+          "strengths": [],
+          "weaknesses": []
         }
       ],
       "angle_selections": [
@@ -64664,41 +64676,25 @@
           "label": "Choisir des variétés adaptées à son installation",
           "compared_cards": 3,
           "winner": {
-            "description": "sources/guide/collections/varietes-adaptees-setup/varietes-adaptees-aux-conditions-difficiles.json",
-            "image": "sources/guide/collections/varietes-adaptees-setup/Variétés adaptées aux conditions difficiles (1).png",
-            "source_sha256": "8fe7116960a6400812f8354c4fbab4b291d221d4e419b632bdbfbd4c597cd54b",
-            "title": "Variétés adaptées aux conditions difficiles",
-            "summary": "Fiche visuelle sur Choisir des variétés adaptées à son installation; croiser place lumière climat et durée de saison.",
+            "description": "sources/guide/collections/varietes-adaptees-setup/varietes-de-poivrons-adaptees-aux-defis.json",
+            "image": "sources/guide/collections/varietes-adaptees-setup/Variétés de poivrons adaptées aux défis กรุงเทพมหานครฯ (2).png",
+            "source_sha256": "511238051d87351bf036ac5c9a96add6470f6aa31fd6bfcc7ac74368af11088b",
+            "title": "Variétés de poivrons adaptées aux défis กรุงเทพมหานครฯ",
+            "summary": "Fiche visuelle sur Choisir des variétés adaptées à son installation; variante par environnement et objectif.",
             "editorial_value": "utile",
             "canonical_subject": "varietes-adaptees-setup",
             "variant_group": "adaptation-au-setup",
             "source_subject": "varietes-adaptees-setup",
             "source_label": "Choisir des variétés adaptées à son installation",
             "route_status": "collection",
-            "score": 51.2,
+            "score": 46,
             "strengths": [],
-            "weaknesses": []
+            "weaknesses": [
+              "description visuelle courte"
+            ]
           },
           "alternatives": [],
           "reserve": [
-            {
-              "description": "sources/guide/collections/varietes-adaptees-setup/varietes-de-poivrons-adaptees-aux-defis.json",
-              "image": "sources/guide/collections/varietes-adaptees-setup/Variétés de poivrons adaptées aux défis กรุงเทพมหานครฯ (2).png",
-              "source_sha256": "511238051d87351bf036ac5c9a96add6470f6aa31fd6bfcc7ac74368af11088b",
-              "title": "Variétés de poivrons adaptées aux défis กรุงเทพมหานครฯ",
-              "summary": "Fiche visuelle sur Choisir des variétés adaptées à son installation; variante par environnement et objectif.",
-              "editorial_value": "utile",
-              "canonical_subject": "varietes-adaptees-setup",
-              "variant_group": "adaptation-au-setup",
-              "source_subject": "varietes-adaptees-setup",
-              "source_label": "Choisir des variétés adaptées à son installation",
-              "route_status": "collection",
-              "score": 46,
-              "strengths": [],
-              "weaknesses": [
-                "description visuelle courte"
-              ]
-            },
             {
               "description": "sources/guide/collections/varietes-adaptees-setup/varietes-de-poivrons-adaptees-aux-defis-1.json",
               "image": "sources/guide/collections/varietes-adaptees-setup/Variétés de poivrons adaptées aux défis กรุงเทพมหานครฯ (1) (1).png",
@@ -64717,6 +64713,22 @@
                 "description visuelle courte",
                 "variante de titre non nettoyée"
               ]
+            },
+            {
+              "description": "sources/guide/collections/varietes-adaptees-setup/varietes-adaptees-aux-conditions-difficiles.json",
+              "image": "sources/guide/collections/varietes-adaptees-setup/Variétés adaptées aux conditions difficiles (1).png",
+              "source_sha256": "8fe7116960a6400812f8354c4fbab4b291d221d4e419b632bdbfbd4c597cd54b",
+              "title": "Variétés adaptées aux conditions difficiles",
+              "summary": "Fiche visuelle sur Choisir des variétés adaptées à son installation; croiser place lumière climat et durée de saison.",
+              "editorial_value": "utile",
+              "canonical_subject": "varietes-adaptees-setup",
+              "variant_group": "adaptation-au-setup",
+              "source_subject": "varietes-adaptees-setup",
+              "source_label": "Choisir des variétés adaptées à son installation",
+              "route_status": "collection",
+              "score": 51.2,
+              "strengths": [],
+              "weaknesses": []
             }
           ],
           "confidence": "high",

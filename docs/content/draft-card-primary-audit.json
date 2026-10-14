@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviewed": "2026-10-14",
+  "scope": {
+    "subjects": 417,
+    "primary_cards": 417,
+    "contact_sheets": 35
+  },
+  "method": "Revue visuelle exhaustive de chaque fiche principale : réponse utile en trois secondes, lisibilité, densité, caractère informatif et adéquation au sujet. Les cas faibles ont été comparés à toutes leurs variantes avant correction.",
+  "limit": "Cette revue juge la qualité éditoriale et visuelle relative. Elle ne valide pas les affirmations scientifiques ni les notes variétales.",
+  "all_primary_cards_reviewed": true,
+  "confirmed": 414,
+  "corrected": 3,
+  "primary_overrides": [
+    {
+      "subject": "carence-soufre",
+      "path": "23-diagnostic-lire-la-plante/carence-soufre",
+      "selected_sha256": "ed6c036b9b7bcb6d67d24cc3d5ccdaef78060be2462ebd2000b088432cb00b89",
+      "rationale": "La fiche retenue montre la localisation, les signes, les confusions possibles, les causes et la conduite à tenir ; l’ancienne principale était presque vide."
+    },
+    {
+      "subject": "exces-bore",
+      "path": "23-diagnostic-lire-la-plante/exces-bore",
+      "selected_sha256": "5d56fa06976c2b55d583b78b0a57390f1700cf6923c6defa1653a9a6b6cdd830",
+      "rationale": "La fiche retenue explique les symptômes, le mécanisme, les confusions et les gestes correctifs ; l’ancienne principale ne donnait qu’un aperçu très pauvre."
+    },
+    {
+      "subject": "varietes-adaptees-setup",
+      "path": "collections/varietes-adaptees-setup",
+      "selected_sha256": "511238051d87351bf036ac5c9a96add6470f6aa31fd6bfcc7ac74368af11088b",
+      "rationale": "La fiche retenue nomme les cinq contraintes utilisateur et leur principe de choix ; l’ancienne principale était une couverture interrogative sans réponse."
+    }
+  ],
+  "retained_with_caveats": [
+    {
+      "subject": "terre-cuite-plastique-bois-quel-contenant",
+      "path": "05-contenants-et-rempotage/terre-cuite-plastique-bois-quel-contenant",
+      "sha256": "d83fc172b3ac501632d15f95ae1b0097bbc840d1ea76ec99d1285ed2b3f63a4b",
+      "caveat": "La fiche reste une couverture générale et répond peu au choix des matériaux, mais sa seule variante est encore moins informative. À ne pas prendre comme modèle de futur chapitre."
+    }
+  ]
+}

@@ -304,9 +304,11 @@ recommencer ni déplacer deux fois la même image.
     à 837 références, réserve portée à 733. Audit exhaustif des 320 compléments sur 48 planches :
     277 sous-angles gardés, 43 répétitions ou fiches pauvres passées en réserve et 4 principales
     corrigées ; 2 anciennes principales restent comme compléments. Liste courte finale ramenée à
-    792 références, réserve portée à 778. Arbitrages consignés dans les fichiers de revue et d’audit
-    dédiés. Aucun fichier déplacé ou supprimé. Reste le gate complet, différé pendant les travaux
-    parallèles.)*
+    792 références, réserve portée à 778. Audit exhaustif des 417 principales sur 35 planches :
+    414 choix confirmés, 3 fiches faibles remplacées par une variante plus informative et 1 meilleure
+    option relative conservée avec réserve explicite. Arbitrages consignés dans les fichiers de revue
+    et d’audit dédiés. Aucun fichier déplacé ou supprimé. Reste le gate complet, différé pendant les
+    travaux parallèles.)*
     **Remettre au propriétaire l'inventaire de sélection** par sujet : nombre de variantes,
     mini-résumé des différences, signalement des fiches évidentes, regroupements proposés et
     nouveaux sujets. La sélection des meilleures fiches vient ensuite ; elle n'est pas faite au

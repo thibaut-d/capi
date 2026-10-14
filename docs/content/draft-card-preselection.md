@@ -41,6 +41,15 @@ Le fichier `docs/content/draft-card-alternative-audit.json` conserve les décisi
 
 Le fichier `docs/content/draft-card-complement-audit.json` conserve les décisions par empreinte.
 
+## Audit final des fiches principales
+
+417 fiches principales ont été relues sur 35 planches.
+414 choix sont confirmés et 3 principales faibles ont été remplacées par une variante plus informative.
+1 meilleure option relative reste signalée comme faible et ne doit pas inspirer un nouveau chapitre.
+Aucune image n’est déplacée ni supprimée ; les anciennes principales corrigées passent en réserve.
+
+Le fichier `docs/content/draft-card-primary-audit.json` conserve les corrections et réserves par empreinte.
+
 ### Contrôles visuels initiaux
 
 | Sujet | Fiches rouvertes | Conclusion |
@@ -70,6 +79,7 @@ Le fichier `docs/content/draft-card-complement-audit.json` conserve les décisio
 | Alternatives conservées / passées en réserve | 100 / 139 |
 | Compléments audités / conservés / passés en réserve | 320 / 277 / 43 |
 | Principales corrigées pendant l’audit des compléments | 4 |
+| Principales auditées / confirmées / corrigées | 417 / 414 / 3 |
 
 ## Répartition par domaine
 
@@ -483,7 +493,7 @@ Le fichier `docs/content/draft-card-complement-audit.json` conserve les décisio
 | `carence-molybdene` | 2 | Diagnostic de carence en molybdène du piment | — | — | reviewed | relations ou diagnostic explicites |
 | `carence-phosphore` | 5 | Diagnostic du phosphore chez le piment | — | — | reviewed | relations ou diagnostic explicites |
 | `carence-potassium` | 6 | Reconnaître la carence en potassium | — | — | reviewed | meilleur équilibre relatif du groupe |
-| `carence-soufre` | 3 | image-gen-8(20261005-191341) | — | — | medium | meilleur équilibre relatif du groupe |
+| `carence-soufre` | 3 | Carence en soufre du piment | — | — | medium | réserve : description visuelle courte |
 | `carence-zinc` | 5 | Diagnostic du zinc chez le piment | — | — | reviewed | relations ou diagnostic explicites |
 | `croissance-bloquee` | 4 | Plante stressée — reconnaître les signes | — | — | reviewed | synthèse couvrante |
 | `diagnostic-arrosage` | 3 | Manque d’eau ou trop d’eau — | Guide d’arrosage des piments — trop ou pas assez — ; Feuilles molles — deux causes opposées | — | medium | niveau de détail équilibré · relations ou diagnostic explicites · réserve : titre incomplet |
@@ -492,7 +502,7 @@ Le fichier `docs/content/draft-card-complement-audit.json` conserve les décisio
 | `diagnostic-par-milieu` | 2 | Diagnostic des carences du piment en hydroponie | Diagnostic des carences du piment en sol vivant | — | medium | relations ou diagnostic explicites |
 | `diagnostic-systeme-pot` | 2 | Diagnostic du pot — eau, racines et substrat | — | — | medium | comparaison lisible · niveau de détail équilibré · relations ou diagnostic explicites |
 | `exces-azote` | 6 | Excès d’azote chez le poivron | — | — | reviewed | comparaison lisible |
-| `exces-bore` | 3 | image-gen-5(20261005-194913) | — | — | medium | meilleur équilibre relatif du groupe |
+| `exces-bore` | 3 | Diagnostic de l’excès de bore chez le piment | — | — | medium | relations ou diagnostic explicites · réserve : description visuelle courte |
 | `exces-calcium` | 2 | Diagnostic — excès de calcium du piment | — | — | reviewed | relations ou diagnostic explicites |
 | `exces-magnesium` | 2 | Excès de magnésium chez le piment(1) | — | — | reviewed | relations ou diagnostic explicites · réserve : variante de titre non nettoyée |
 | `exces-manganese` | 2 | Infographie — excès de manganèse du piment | — | — | medium | meilleur équilibre relatif du groupe |
@@ -648,7 +658,7 @@ Le fichier `docs/content/draft-card-complement-audit.json` conserve les décisio
 | `habaneros` | 2 | Guide du Habanero Mix coloré | — | — | reviewed | meilleur équilibre relatif du groupe |
 | `piments-ete-court` | 2 | Guide des piments pour été court | — | — | medium | comparaison lisible |
 | `piments-qui-produisent-derriere-une-fenetre-sans-led` | 2 | Guide des 12 piments de fenêtre | Top 12 piments pour fenêtre | — | medium | niveau de détail équilibré |
-| `varietes-adaptees-setup` | 3 | Variétés adaptées aux conditions difficiles | — | — | high | meilleur équilibre relatif du groupe |
+| `varietes-adaptees-setup` | 3 | Variétés de poivrons adaptées aux défis กรุงเทพมหานครฯ | — | — | high | réserve : description visuelle courte |
 
 ### varietes
 
