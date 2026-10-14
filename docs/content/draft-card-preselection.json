@@ -44,11 +44,19 @@
     "source": "docs/content/draft-card-primary-audit.json",
     "contact_sheets": 35,
     "historical_primary_cards_reviewed": 417,
-    "current_primary_cards_reviewed": 404,
-    "pending": 17,
+    "current_primary_cards_reviewed": 421,
+    "pending": 0,
     "confirmed": 414,
     "corrected": 3,
     "retained_with_caveats": 1,
+    "factual_validation": false
+  },
+  "post_merge_primary_audit": {
+    "source": "docs/content/draft-card-post-merge-primary-audit.json",
+    "contact_sheets": 17,
+    "subjects_reviewed": 17,
+    "confirmed": 12,
+    "corrected": 5,
     "factual_validation": false
   },
   "visual_spot_checks": [
@@ -120,10 +128,11 @@
     "moved_to_reserve_after_complement_audit": 43,
     "primary_corrections_after_complement_audit": 4,
     "replaced_primaries_kept_as_complements": 2,
-    "audited_primary_cards": 404,
-    "pending_primary_cards": 17,
+    "audited_primary_cards": 421,
+    "pending_primary_cards": 0,
     "confirmed_after_primary_audit": 414,
-    "corrected_after_primary_audit": 3
+    "corrected_after_primary_audit": 3,
+    "corrected_after_post_merge_primary_audit": 5
   },
   "domains": [
     {
@@ -13312,38 +13321,38 @@
       "semantic_angles": 3,
       "confidence": "medium",
       "primary": {
-        "description": "sources/guide/08-eau-et-arrosage/arroser-sans-noyer/arroser-sans-noyer-guide-des-jeunes-plants.json",
-        "image": "sources/guide/08-eau-et-arrosage/arroser-sans-noyer/Arroser sans noyer _ guide des jeunes plants (1).png",
-        "source_sha256": "053d6710207fce78e4b05ac880105f958d28b7b2880adfcf79341db901d0c826",
-        "title": "Arroser sans noyer — guide des jeunes plants",
-        "summary": "Fiche visuelle sur Arroser les jeunes plants sans noyer; oppose trop sec, bon équilibre et trop mouillé autour de jeunes racines.",
+        "description": "sources/guide/08-eau-et-arrosage/arroser-sans-noyer/arroser-sans-noyer-guide-pratique.json",
+        "image": "sources/guide/08-eau-et-arrosage/arroser-sans-noyer/Arroser sans noyer _ guide pratique (1).png",
+        "source_sha256": "6b83170e268b7dfe1e8facf89749ca870ae4dd0a6f057124e22865f0aa5725e9",
+        "title": "Arroser sans noyer — guide pratique",
+        "summary": "Fiche visuelle sur Arroser sans noyer; compare trois états de motte et propose toucher, soulever, observer.",
         "editorial_value": "utile",
-        "canonical_subject": "arroser-jeunes-plants-sans-noyer",
+        "canonical_subject": "arroser-sans-noyer",
         "variant_group": "arroser-sans-noyer",
-        "source_subject": "arroser-jeunes-plants-sans-noyer",
-        "source_label": "Arroser les jeunes plants sans noyer",
+        "source_subject": "arroser-sans-noyer",
+        "source_label": "Arroser sans noyer",
         "route_status": "merge-new",
-        "score": 54.3,
+        "score": 52.5,
         "strengths": [
           "comparaison lisible"
         ],
         "weaknesses": []
       },
-      "primary_angle": "arroser-jeunes-plants-sans-noyer",
+      "primary_angle": "arroser-sans-noyer",
       "complements": [
         {
-          "description": "sources/guide/08-eau-et-arrosage/arroser-sans-noyer/arroser-sans-noyer-guide-pratique.json",
-          "image": "sources/guide/08-eau-et-arrosage/arroser-sans-noyer/Arroser sans noyer _ guide pratique (1).png",
-          "source_sha256": "6b83170e268b7dfe1e8facf89749ca870ae4dd0a6f057124e22865f0aa5725e9",
-          "title": "Arroser sans noyer — guide pratique",
-          "summary": "Fiche visuelle sur Arroser sans noyer; compare trois états de motte et propose toucher, soulever, observer.",
+          "description": "sources/guide/08-eau-et-arrosage/arroser-sans-noyer/arroser-sans-noyer-guide-des-jeunes-plants.json",
+          "image": "sources/guide/08-eau-et-arrosage/arroser-sans-noyer/Arroser sans noyer _ guide des jeunes plants (1).png",
+          "source_sha256": "053d6710207fce78e4b05ac880105f958d28b7b2880adfcf79341db901d0c826",
+          "title": "Arroser sans noyer — guide des jeunes plants",
+          "summary": "Fiche visuelle sur Arroser les jeunes plants sans noyer; oppose trop sec, bon équilibre et trop mouillé autour de jeunes racines.",
           "editorial_value": "utile",
-          "canonical_subject": "arroser-sans-noyer",
+          "canonical_subject": "arroser-jeunes-plants-sans-noyer",
           "variant_group": "arroser-sans-noyer",
-          "source_subject": "arroser-sans-noyer",
-          "source_label": "Arroser sans noyer",
+          "source_subject": "arroser-jeunes-plants-sans-noyer",
+          "source_label": "Arroser les jeunes plants sans noyer",
           "route_status": "merge-new",
-          "score": 52.5,
+          "score": 54.3,
           "strengths": [
             "comparaison lisible"
           ],
@@ -13449,7 +13458,7 @@
           "margin": null
         }
       ],
-      "primary_review": "pending"
+      "primary_review": "reviewed"
     },
     {
       "path": "08-eau-et-arrosage/automatisation-arrosage",
@@ -17928,7 +17937,7 @@
           "margin": 2.3
         }
       ],
-      "primary_review": "pending"
+      "primary_review": "reviewed"
     },
     {
       "path": "09-ph-et-ec/accumulation-de-sels",
@@ -21901,7 +21910,7 @@
           "margin": null
         }
       ],
-      "primary_review": "pending"
+      "primary_review": "reviewed"
     },
     {
       "path": "10-nutrition/bases-npk",
@@ -24346,7 +24355,7 @@
           "margin": null
         }
       ],
-      "primary_review": "pending"
+      "primary_review": "reviewed"
     },
     {
       "path": "10-nutrition/lecture-engrais",
@@ -42312,40 +42321,40 @@
       "semantic_angles": 3,
       "confidence": "reviewed",
       "primary": {
-        "description": "sources/guide/20-recolte-et-conservation/fin-saison/derniere-recolte-de-piments.json",
-        "image": "sources/guide/20-recolte-et-conservation/fin-saison/Dernière récolte de piments (1).png",
-        "source_sha256": "2b187b6d7640a529d9356b532cf3dee5a7053d844447391025caa56c524bae65",
-        "title": "Dernière récolte de piments",
-        "summary": "Fiche visuelle sur Sauver la récolte en fin de saison; récolte avant gel, cuisine les fruits verts et congèle pour plus tard.",
+        "description": "sources/guide/20-recolte-et-conservation/fin-saison/la-course-contre-lautomne-des-piments.json",
+        "image": "sources/guide/20-recolte-et-conservation/fin-saison/La course contre l’automne des piments (1).png",
+        "source_sha256": "abab4ef800f208b0c84115306d40ae297b90452eeee09c6f2a816f7392df07b4",
+        "title": "La course contre l’automne des piments",
+        "summary": "Fiche visuelle sur Obtenir des fruits mûrs avant l'automne; relie calendrier croissance floraison maturation nuits fraîches et premières gelées.",
         "editorial_value": "utile",
-        "canonical_subject": "fin-saison-recolte",
+        "canonical_subject": "fin-saison",
         "variant_group": "fin-saison",
-        "source_subject": "fin-saison-recolte",
-        "source_label": "Sauver la récolte en fin de saison",
-        "route_status": "merge-new",
-        "score": 56,
+        "source_subject": "fin-saison",
+        "source_label": "Obtenir des fruits mûrs avant l'automne",
+        "route_status": "manual-merge",
+        "score": 54.3,
         "strengths": [
-          "niveau de détail équilibré"
+          "relations ou diagnostic explicites"
         ],
         "weaknesses": []
       },
-      "primary_angle": "fin-saison-recolte",
+      "primary_angle": "fin-saison",
       "complements": [
         {
-          "description": "sources/guide/20-recolte-et-conservation/fin-saison/la-course-contre-lautomne-des-piments.json",
-          "image": "sources/guide/20-recolte-et-conservation/fin-saison/La course contre l’automne des piments (1).png",
-          "source_sha256": "abab4ef800f208b0c84115306d40ae297b90452eeee09c6f2a816f7392df07b4",
-          "title": "La course contre l’automne des piments",
-          "summary": "Fiche visuelle sur Obtenir des fruits mûrs avant l'automne; relie calendrier croissance floraison maturation nuits fraîches et premières gelées.",
+          "description": "sources/guide/20-recolte-et-conservation/fin-saison/derniere-recolte-de-piments.json",
+          "image": "sources/guide/20-recolte-et-conservation/fin-saison/Dernière récolte de piments (1).png",
+          "source_sha256": "2b187b6d7640a529d9356b532cf3dee5a7053d844447391025caa56c524bae65",
+          "title": "Dernière récolte de piments",
+          "summary": "Fiche visuelle sur Sauver la récolte en fin de saison; récolte avant gel, cuisine les fruits verts et congèle pour plus tard.",
           "editorial_value": "utile",
-          "canonical_subject": "fin-saison",
+          "canonical_subject": "fin-saison-recolte",
           "variant_group": "fin-saison",
-          "source_subject": "fin-saison",
-          "source_label": "Obtenir des fruits mûrs avant l'automne",
-          "route_status": "manual-merge",
-          "score": 54.3,
+          "source_subject": "fin-saison-recolte",
+          "source_label": "Sauver la récolte en fin de saison",
+          "route_status": "merge-new",
+          "score": 56,
           "strengths": [
-            "relations ou diagnostic explicites"
+            "niveau de détail équilibré"
           ],
           "weaknesses": []
         },
@@ -42531,7 +42540,7 @@
           "review_rationale": null
         }
       ],
-      "primary_review": "pending"
+      "primary_review": "reviewed"
     },
     {
       "path": "20-recolte-et-conservation/moment-recolte",
@@ -44934,7 +44943,7 @@
           "margin": null
         }
       ],
-      "primary_review": "pending"
+      "primary_review": "reviewed"
     },
     {
       "path": "23-diagnostic-lire-la-plante/atlas-carences",
@@ -48170,7 +48179,7 @@
           "margin": null
         }
       ],
-      "primary_review": "pending"
+      "primary_review": "reviewed"
     },
     {
       "path": "23-diagnostic-lire-la-plante/diagnostic-nutritif",
@@ -54640,41 +54649,41 @@
       "semantic_angles": 2,
       "confidence": "medium",
       "primary": {
-        "description": "sources/guide/25-materiel-et-equipement/reseau-irrigation/infographie-sur-les-pertes-de-charge-dirrigation.json",
-        "image": "sources/guide/25-materiel-et-equipement/reseau-irrigation/Infographie sur les pertes de charge d’irrigation (1).png",
-        "source_sha256": "216e61feec6d7afb40427ff48bb53c18e3c94fe4257355752020541baa9573e7",
-        "title": "Infographie sur les pertes de charge d’irrigation",
-        "summary": "Fiche visuelle sur Comprendre les pertes de charge en irrigation; relie longueur diamètre accessoires et pente à la baisse de pression puis propose des moyens de la limiter.",
+        "description": "sources/guide/25-materiel-et-equipement/reseau-irrigation/infographie-des-tuyaux-dirrigation.json",
+        "image": "sources/guide/25-materiel-et-equipement/reseau-irrigation/Infographie des tuyaux d’irrigation (1).png",
+        "source_sha256": "a182820a5a5c25027d5434cadb428261d97f7465e156dcebb55475582ec37542",
+        "title": "Infographie des tuyaux d’irrigation",
+        "summary": "Fiche visuelle sur Composer un réseau d'irrigation; montre conduite principale, dérivations et distribution vers plusieurs plantes.",
         "editorial_value": "utile",
-        "canonical_subject": "pertes-charge",
+        "canonical_subject": "reseau-irrigation",
         "variant_group": "reseau-irrigation",
-        "source_subject": "pertes-charge",
-        "source_label": "Comprendre les pertes de charge en irrigation",
+        "source_subject": "reseau-irrigation",
+        "source_label": "Composer un réseau d'irrigation",
         "route_status": "merge-new",
-        "score": 60.9,
+        "score": 52.5,
         "strengths": [
-          "niveau de détail équilibré",
-          "relations ou diagnostic explicites"
+          "synthèse couvrante"
         ],
         "weaknesses": []
       },
-      "primary_angle": "pertes-charge",
+      "primary_angle": "reseau-irrigation",
       "complements": [
         {
-          "description": "sources/guide/25-materiel-et-equipement/reseau-irrigation/infographie-des-tuyaux-dirrigation.json",
-          "image": "sources/guide/25-materiel-et-equipement/reseau-irrigation/Infographie des tuyaux d’irrigation (1).png",
-          "source_sha256": "a182820a5a5c25027d5434cadb428261d97f7465e156dcebb55475582ec37542",
-          "title": "Infographie des tuyaux d’irrigation",
-          "summary": "Fiche visuelle sur Composer un réseau d'irrigation; montre conduite principale, dérivations et distribution vers plusieurs plantes.",
+          "description": "sources/guide/25-materiel-et-equipement/reseau-irrigation/infographie-sur-les-pertes-de-charge-dirrigation.json",
+          "image": "sources/guide/25-materiel-et-equipement/reseau-irrigation/Infographie sur les pertes de charge d’irrigation (1).png",
+          "source_sha256": "216e61feec6d7afb40427ff48bb53c18e3c94fe4257355752020541baa9573e7",
+          "title": "Infographie sur les pertes de charge d’irrigation",
+          "summary": "Fiche visuelle sur Comprendre les pertes de charge en irrigation; relie longueur diamètre accessoires et pente à la baisse de pression puis propose des moyens de la limiter.",
           "editorial_value": "utile",
-          "canonical_subject": "reseau-irrigation",
+          "canonical_subject": "pertes-charge",
           "variant_group": "reseau-irrigation",
-          "source_subject": "reseau-irrigation",
-          "source_label": "Composer un réseau d'irrigation",
+          "source_subject": "pertes-charge",
+          "source_label": "Comprendre les pertes de charge en irrigation",
           "route_status": "merge-new",
-          "score": 52.5,
+          "score": 60.9,
           "strengths": [
-            "synthèse couvrante"
+            "niveau de détail équilibré",
+            "relations ou diagnostic explicites"
           ],
           "weaknesses": []
         }
@@ -54738,7 +54747,7 @@
           "margin": null
         }
       ],
-      "primary_review": "pending"
+      "primary_review": "reviewed"
     },
     {
       "path": "25-materiel-et-equipement/reservoir-ecoulement-lent",
@@ -54944,7 +54953,7 @@
           "margin": null
         }
       ],
-      "primary_review": "pending"
+      "primary_review": "reviewed"
     },
     {
       "path": "25-materiel-et-equipement/subirrigation",
@@ -55092,7 +55101,7 @@
           "margin": null
         }
       ],
-      "primary_review": "pending"
+      "primary_review": "reviewed"
     },
     {
       "path": "25-materiel-et-equipement/tapis-capillaire",
@@ -62121,7 +62130,7 @@
           "margin": null
         }
       ],
-      "primary_review": "pending"
+      "primary_review": "reviewed"
     },
     {
       "path": "28-biologie-de-la-plante/stomates",
@@ -62744,7 +62753,7 @@
           "margin": null
         }
       ],
-      "primary_review": "pending"
+      "primary_review": "reviewed"
     },
     {
       "path": "28-biologie-de-la-plante/xyleme-et-phloeme",
@@ -63674,40 +63683,40 @@
       "semantic_angles": 2,
       "confidence": "medium",
       "primary": {
-        "description": "sources/guide/29-botanique/capsicum-pubescens/capsicum-pubescens-le-frais-pas-le-gel.json",
-        "image": "sources/guide/29-botanique/capsicum-pubescens/Capsicum pubescens _ le frais, pas le gel ! (1).png",
-        "source_sha256": "507aa93364ee500f2c21e9189ff7d271167c11ec391e08f66ff7de5c8bacd305",
-        "title": "Capsicum pubescens — le frais, pas le gel !",
-        "summary": "Fiche visuelle sur Capsicum pubescens face au froid et au gel; oppose tolérance au frais et dégâts du gel sur feuilles velues.",
+        "description": "sources/guide/29-botanique/capsicum-pubescens/capsicum-pubescens-le-rocoto-hors-du-commun.json",
+        "image": "sources/guide/29-botanique/capsicum-pubescens/Capsicum pubescens _ le rocoto hors du commun (1).png",
+        "source_sha256": "7c6c610bd9dfc978730d41dfc38508c02ad5f0ed8a76ee3773b3a9e6e1681b79",
+        "title": "Capsicum pubescens — le rocoto hors du commun",
+        "summary": "Fiche visuelle sur Traits de Capsicum pubescens; met en avant fleurs violettes, feuillage velu et graines sombres.",
         "editorial_value": "utile",
-        "canonical_subject": "pubescens-froid-gel",
+        "canonical_subject": "traits-capsicum-pubescens",
         "variant_group": "capsicum-pubescens",
-        "source_subject": "pubescens-froid-gel",
-        "source_label": "Capsicum pubescens face au froid et au gel",
-        "route_status": "merge-new",
-        "score": 56.1,
-        "strengths": [
-          "comparaison lisible",
-          "niveau de détail équilibré"
-        ],
+        "source_subject": "traits-capsicum-pubescens",
+        "source_label": "Traits de Capsicum pubescens",
+        "route_status": "merge-existing",
+        "score": 50.6,
+        "strengths": [],
         "weaknesses": []
       },
-      "primary_angle": "pubescens-froid-gel",
+      "primary_angle": "traits-capsicum-pubescens",
       "complements": [
         {
-          "description": "sources/guide/29-botanique/capsicum-pubescens/capsicum-pubescens-le-rocoto-hors-du-commun.json",
-          "image": "sources/guide/29-botanique/capsicum-pubescens/Capsicum pubescens _ le rocoto hors du commun (1).png",
-          "source_sha256": "7c6c610bd9dfc978730d41dfc38508c02ad5f0ed8a76ee3773b3a9e6e1681b79",
-          "title": "Capsicum pubescens — le rocoto hors du commun",
-          "summary": "Fiche visuelle sur Traits de Capsicum pubescens; met en avant fleurs violettes, feuillage velu et graines sombres.",
+          "description": "sources/guide/29-botanique/capsicum-pubescens/capsicum-pubescens-le-frais-pas-le-gel.json",
+          "image": "sources/guide/29-botanique/capsicum-pubescens/Capsicum pubescens _ le frais, pas le gel ! (1).png",
+          "source_sha256": "507aa93364ee500f2c21e9189ff7d271167c11ec391e08f66ff7de5c8bacd305",
+          "title": "Capsicum pubescens — le frais, pas le gel !",
+          "summary": "Fiche visuelle sur Capsicum pubescens face au froid et au gel; oppose tolérance au frais et dégâts du gel sur feuilles velues.",
           "editorial_value": "utile",
-          "canonical_subject": "traits-capsicum-pubescens",
+          "canonical_subject": "pubescens-froid-gel",
           "variant_group": "capsicum-pubescens",
-          "source_subject": "traits-capsicum-pubescens",
-          "source_label": "Traits de Capsicum pubescens",
-          "route_status": "merge-existing",
-          "score": 50.6,
-          "strengths": [],
+          "source_subject": "pubescens-froid-gel",
+          "source_label": "Capsicum pubescens face au froid et au gel",
+          "route_status": "merge-new",
+          "score": 56.1,
+          "strengths": [
+            "comparaison lisible",
+            "niveau de détail équilibré"
+          ],
           "weaknesses": []
         }
       ],
@@ -63768,7 +63777,7 @@
           "margin": null
         }
       ],
-      "primary_review": "pending"
+      "primary_review": "reviewed"
     },
     {
       "path": "29-botanique/capsicum-sauvages",
@@ -63946,7 +63955,7 @@
           "margin": null
         }
       ],
-      "primary_review": "pending"
+      "primary_review": "reviewed"
     },
     {
       "path": "29-botanique/diversite-fruits",
@@ -66152,25 +66161,41 @@
       "semantic_angles": 5,
       "confidence": "medium",
       "primary": {
-        "description": "sources/guide/collections/choix-varietes/choisir-le-bon-piment-selon-son-climat.json",
-        "image": "sources/guide/collections/choix-varietes/Choisir le bon piment selon son climat (1).png",
-        "source_sha256": "47c3a39367e5a02d5feeaf2b834e6565d56b8572bad213d56ceba32202ded91a",
-        "title": "Choisir le bon piment selon son climat",
-        "summary": "Fiche visuelle sur Choisir une variété selon la longueur d'été; croise climat et temps de maturation avec plusieurs exemples de variétés.",
+        "description": "sources/guide/collections/choix-varietes/bien-choisir-ses-piments-trouver-lequilibre.json",
+        "image": "sources/guide/collections/choix-varietes/Bien choisir ses piments _ trouver l’équilibre (1).png",
+        "source_sha256": "80ea2ec2697d5c255fcf752d5e04dd636e7ce0d97a4cd8aa948105ca309e0e78",
+        "title": "Bien choisir ses piments — trouver l’équilibre",
+        "summary": "Fiche visuelle sur Compromis pour choisir ses piments; met en balance goûts, force, précocité, espace, saison et conditions.",
         "editorial_value": "utile",
-        "canonical_subject": "choisir-variete-climat",
+        "canonical_subject": "compromis-choix-variete",
         "variant_group": "choix-varietes",
-        "source_subject": "choisir-variete-climat",
-        "source_label": "Choisir une variété selon la longueur d'été",
+        "source_subject": "compromis-choix-variete",
+        "source_label": "Compromis pour choisir ses piments",
         "route_status": "collection",
-        "score": 54.9,
-        "strengths": [
-          "synthèse couvrante"
-        ],
+        "score": 51.2,
+        "strengths": [],
         "weaknesses": []
       },
-      "primary_angle": "choisir-variete-climat",
+      "primary_angle": "compromis-choix-variete",
       "complements": [
+        {
+          "description": "sources/guide/collections/choix-varietes/choisir-le-bon-piment-selon-son-climat.json",
+          "image": "sources/guide/collections/choix-varietes/Choisir le bon piment selon son climat (1).png",
+          "source_sha256": "47c3a39367e5a02d5feeaf2b834e6565d56b8572bad213d56ceba32202ded91a",
+          "title": "Choisir le bon piment selon son climat",
+          "summary": "Fiche visuelle sur Choisir une variété selon la longueur d'été; croise climat et temps de maturation avec plusieurs exemples de variétés.",
+          "editorial_value": "utile",
+          "canonical_subject": "choisir-variete-climat",
+          "variant_group": "choix-varietes",
+          "source_subject": "choisir-variete-climat",
+          "source_label": "Choisir une variété selon la longueur d'été",
+          "route_status": "collection",
+          "score": 54.9,
+          "strengths": [
+            "synthèse couvrante"
+          ],
+          "weaknesses": []
+        },
         {
           "description": "sources/guide/collections/choix-varietes/choisir-le-piment-selon-lespace.json",
           "image": "sources/guide/collections/choix-varietes/Choisir le piment selon l’espace (1).png",
@@ -66202,22 +66227,6 @@
           "source_label": "Choisir une variété selon ses contraintes",
           "route_status": "collection",
           "score": 52.4,
-          "strengths": [],
-          "weaknesses": []
-        },
-        {
-          "description": "sources/guide/collections/choix-varietes/bien-choisir-ses-piments-trouver-lequilibre.json",
-          "image": "sources/guide/collections/choix-varietes/Bien choisir ses piments _ trouver l’équilibre (1).png",
-          "source_sha256": "80ea2ec2697d5c255fcf752d5e04dd636e7ce0d97a4cd8aa948105ca309e0e78",
-          "title": "Bien choisir ses piments — trouver l’équilibre",
-          "summary": "Fiche visuelle sur Compromis pour choisir ses piments; met en balance goûts, force, précocité, espace, saison et conditions.",
-          "editorial_value": "utile",
-          "canonical_subject": "compromis-choix-variete",
-          "variant_group": "choix-varietes",
-          "source_subject": "compromis-choix-variete",
-          "source_label": "Compromis pour choisir ses piments",
-          "route_status": "collection",
-          "score": 51.2,
           "strengths": [],
           "weaknesses": []
         },
@@ -66371,7 +66380,7 @@
           "margin": null
         }
       ],
-      "primary_review": "pending"
+      "primary_review": "reviewed"
     },
     {
       "path": "collections/collection-faible-lumiere",
@@ -66480,7 +66489,7 @@
           "margin": null
         }
       ],
-      "primary_review": "pending"
+      "primary_review": "reviewed"
     },
     {
       "path": "collections/collection-fenetre",
@@ -66690,7 +66699,7 @@
           "margin": null
         }
       ],
-      "primary_review": "pending"
+      "primary_review": "reviewed"
     },
     {
       "path": "collections/collection-precocite",

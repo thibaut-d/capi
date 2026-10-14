@@ -48,11 +48,17 @@ Le fichier `docs/content/draft-card-complement-audit.json` conserve les décisio
 
 417 fiches principales ont été relues sur 35 planches.
 414 choix sont confirmés et 3 principales faibles ont été remplacées par une variante plus informative.
-Après fusion, 404 principales actuelles héritent directement de cette revue et 17 restent à revoir.
+Au total, en incluant la revue post-fusion ci-dessous, 421 principales actuelles sont revues et 0 restent à revoir.
 1 meilleure option relative reste signalée comme faible et ne doit pas inspirer un nouveau chapitre.
 Aucune image n’est déplacée ni supprimée ; les anciennes principales corrigées passent en réserve.
 
 Le fichier `docs/content/draft-card-primary-audit.json` conserve les corrections et réserves par empreinte.
+
+## Revue des principales après fusion
+
+17 principales provisoires ont été comparées à toutes les fiches de leur dossier fusionné sur 17 planches.
+12 sont confirmées et 5 sont remplacées par une meilleure porte d’entrée générale.
+Le fichier `docs/content/draft-card-post-merge-primary-audit.json` conserve chaque décision et son motif.
 
 ### Contrôles visuels initiaux
 
@@ -85,7 +91,8 @@ Le fichier `docs/content/draft-card-primary-audit.json` conserve les corrections
 | Compléments audités / conservés / passés en réserve | 319 / 276 / 43 |
 | Alternatives / compléments à revoir après fusion | 1 / 42 |
 | Principales corrigées pendant l’audit des compléments | 4 |
-| Principales actuelles revues / à revoir | 404 / 17 |
+| Principales actuelles revues / à revoir | 421 / 0 |
+| Principales corrigées après fusion | 5 |
 
 ## Répartition par domaine
 
@@ -243,7 +250,7 @@ Le fichier `docs/content/draft-card-primary-audit.json` conserve les corrections
 | `arrosage-profond` | 4 | Arroser en profondeur — guide pratique | — | — | reviewed | comparaison lisible |
 | `arrosage-sous-led` | 2 | Arroser les piments sous LED | — | — | reviewed | relations ou diagnostic explicites |
 | `arrosage-uniforme` | 2 | Arrosez uniformément, cultivez mieux | Arroser doucement, partout, en profondeur | — | medium | synthèse couvrante |
-| `arroser-sans-noyer` | 3 | Arroser sans noyer — guide des jeunes plants | Arroser sans noyer — guide pratique ; Arroser sans noyer — guide du sol vivant | — | medium | comparaison lisible |
+| `arroser-sans-noyer` | 3 | Arroser sans noyer — guide pratique | Arroser sans noyer — guide des jeunes plants ; Arroser sans noyer — guide du sol vivant | — | medium | comparaison lisible |
 | `automatisation-arrosage` | 4 | Automatiser l’arrosage, sans négliger la plante | Arrosage automatique — le bon équilibre ; Aspersion automatique — arrosage uniforme | — | medium | comparaison lisible |
 | `autopot` | 2 | Infographie AutoPot — l’eau par le bas | — | — | high | geste ou procédure explicite · structure visuelle exploitable |
 | `autopot-et-sub-irrigation` | 2 | Subirrigation à niveau contrôlé | — | — | medium | progression structurée |
@@ -453,7 +460,7 @@ Le fichier `docs/content/draft-card-primary-audit.json` conserve les corrections
 
 | Sujet | Fiches | Principale | Compléments | Alternatives | Confiance | Motif principal |
 | --- | ---: | --- | --- | --- | --- | --- |
-| `fin-saison` | 5 | Dernière récolte de piments | La course contre l’automne des piments ; Prolonger la saison des poivrons cet automne | — | reviewed | niveau de détail équilibré |
+| `fin-saison` | 5 | La course contre l’automne des piments | Dernière récolte de piments ; Prolonger la saison des poivrons cet automne | — | reviewed | relations ou diagnostic explicites |
 | `moment-recolte` | 3 | Guide de récolte des piments | — | Récolter les piments au bon moment | reviewed | comparaison lisible |
 | `que-faire-de-ma-recolte-vue-d-ensemble` | 3 | Conserver les piments du jardin | — | — | medium | meilleur équilibre relatif du groupe |
 | `secher-des-piments` | 7 | Du piment frais au piment sec | Guide illustré pour sécher les piments | — | reviewed | relations ou diagnostic explicites |
@@ -552,7 +559,7 @@ Le fichier `docs/content/draft-card-primary-audit.json` conserve les corrections
 | `choix-irrigation` | 3 | Guide des systèmes d’irrigation pour potagers | Guide d’irrigation pour gros pots | — | medium | comparaison lisible · niveau de détail équilibré |
 | `irrigation-automatique` | 2 | Guide d’irrigation automatique des piments | — | — | medium | réserve : description visuelle courte |
 | `materiel-germination` | 3 | Guide essentiel du matériel de germination | — | — | medium | geste ou procédure explicite · synthèse couvrante |
-| `reseau-irrigation` | 2 | Infographie sur les pertes de charge d’irrigation | Infographie des tuyaux d’irrigation | — | medium | niveau de détail équilibré · relations ou diagnostic explicites |
+| `reseau-irrigation` | 2 | Infographie des tuyaux d’irrigation | Infographie sur les pertes de charge d’irrigation | — | medium | synthèse couvrante |
 | `reservoir-ecoulement-lent` | 2 | Guide du réservoir à écoulement lent | Guide du sac d’irrigation pour arbre | — | medium | comparaison lisible |
 | `reservoir-irrigation` | 2 | Le réservoir, cœur de l’irrigation | Dimensionner un réservoir pour le jardin | — | medium | geste ou procédure explicite |
 | `subirrigation` | 3 | Infographie SIP — l’eau monte par capillarité | Guide de la gouttière de subirrigation ; Guide illustré de la subirrigation automatique | — | medium | niveau de détail équilibré |
@@ -623,7 +630,7 @@ Le fichier `docs/content/draft-card-primary-audit.json` conserve les corrections
 | `capsicum-annuum` | 3 | Une espèce, mille formes de piments | — | — | high | niveau de détail équilibré |
 | `capsicum-chinense` | 3 | Guide visuel pour reconnaître un chinense | — | — | medium | synthèse couvrante |
 | `capsicum-frutescens` | 2 | Guide visuel du piment dressé | — | — | medium | meilleur équilibre relatif du groupe |
-| `capsicum-pubescens` | 2 | Capsicum pubescens — le frais, pas le gel ! | Capsicum pubescens — le rocoto hors du commun | — | medium | comparaison lisible · niveau de détail équilibré |
+| `capsicum-pubescens` | 2 | Capsicum pubescens — le rocoto hors du commun | Capsicum pubescens — le frais, pas le gel ! | — | medium | meilleur équilibre relatif du groupe |
 | `capsicum-sauvages` | 4 | Capsicum sauvages — petits mais efficaces | Capsicum sauvages — le cœur des Andes ; Capsicum sauvages — la diversité en image | — | medium | comparaison lisible · niveau de détail équilibré |
 | `diversite-fruits` | 3 | Guide des piments Capsicum frutescens | Du mini au géant — les poivrons expliqués ; La diversité fascinante des piments | — | medium | comparaison lisible |
 | `espece-ou-variete` | 2 | Espèce et variétés de piments | — | — | high | relations ou diagnostic explicites · synthèse couvrante |
@@ -660,7 +667,7 @@ Le fichier `docs/content/draft-card-primary-audit.json` conserve les corrections
 | Sujet | Fiches | Principale | Compléments | Alternatives | Confiance | Motif principal |
 | --- | ---: | --- | --- | --- | --- | --- |
 | `choisir-variete` | 2 | Guide ultime pour choisir vos piments | — | — | medium | comparaison lisible · niveau de détail équilibré · synthèse couvrante |
-| `choix-varietes` | 5 | Choisir le bon piment selon son climat | Choisir le piment selon l’espace ; Choisir la bonne variété de piment ; Bien choisir ses piments — trouver l’équilibre ; Bien choisir ses variétés de piments | — | medium | synthèse couvrante |
+| `choix-varietes` | 5 | Bien choisir ses piments — trouver l’équilibre | Choisir le bon piment selon son climat ; Choisir le piment selon l’espace ; Choisir la bonne variété de piment ; Bien choisir ses variétés de piments | — | medium | meilleur équilibre relatif du groupe |
 | `collection-faible-lumiere` | 2 | Guide des piments pour faible lumière | Guide des piments tolérants à la lumière | — | medium | comparaison lisible · niveau de détail équilibré |
 | `collection-fenetre` | 2 | Les 12 champions de la fenêtre | — | — | medium | comparaison lisible · niveau de détail équilibré |
 | `collection-lampes-horticoles` | 2 | Les grandes marques de lampes horticoles | Guide des grandes marques de lampes horticoles | — | medium | comparaison lisible · niveau de détail équilibré |

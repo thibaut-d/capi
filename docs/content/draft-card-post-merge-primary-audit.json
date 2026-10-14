@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "reviewed": "2026-10-14",
+  "scope": {
+    "subjects": 17,
+    "contact_sheets": 17
+  },
+  "method": "Comparaison visuelle de la principale provisoire avec toutes les fiches du dossier fusionné. Le choix privilégie la réponse générale visible en trois secondes, puis la couverture utile du dossier ; les angles spécialisés restent des compléments.",
+  "limit": "Cette revue juge la hiérarchie éditoriale et visuelle. Elle ne valide pas les affirmations scientifiques, les chiffres ni les listes de variétés ou de marques.",
+  "confirmed": 12,
+  "corrected": 5,
+  "decisions": [
+    {
+      "path": "08-eau-et-arrosage/arroser-sans-noyer",
+      "verdict": "corrected",
+      "selected_sha256": "6b83170e268b7dfe1e8facf89749ca870ae4dd0a6f057124e22865f0aa5725e9",
+      "rationale": "Le guide pratique répond au besoin général avec le diagnostic du pot, le bon geste et les trois états d’humidité ; la fiche initiale reste utile mais se limite aux jeunes plants."
+    },
+    {
+      "path": "08-eau-et-arrosage/trop-plein-reservoir",
+      "verdict": "confirmed",
+      "selected_sha256": "3b9ea5702b88a6a5cc19f6634126ca7354edcd3546881a945cd2d0058354fa93",
+      "rationale": "La principale explique immédiatement le niveau maximal, l’évacuation et le danger d’un trop-plein bouché ; les autres fiches sont des variantes presque identiques."
+    },
+    {
+      "path": "10-nutrition/augmentation-progressive",
+      "verdict": "confirmed",
+      "selected_sha256": "3e819c4f55b8fc64695139e99562d837139e831f0986388f300621e07ce7d687",
+      "rationale": "La principale expose la règle universelle d’augmentation graduelle et la boucle observer-ajuster ; l’autre fiche traite plus étroitement du démarrage des jeunes plants."
+    },
+    {
+      "path": "10-nutrition/interactions-nutriments",
+      "verdict": "confirmed",
+      "selected_sha256": "2e42691616886f9b8873e25bffca3a22cf9d810c2bba2c60465bc16210baa0f5",
+      "rationale": "La principale couvre les interactions K-Ca-Mg, les autres antagonismes, le diagnostic et les gestes à vérifier ; les variantes se concentrent surtout sur le triangle minéral."
+    },
+    {
+      "path": "20-recolte-et-conservation/fin-saison",
+      "verdict": "corrected",
+      "selected_sha256": "abab4ef800f208b0c84115306d40ae297b90452eeee09c6f2a816f7392df07b4",
+      "rationale": "La course contre l’automne donne le cadre du dossier — temps de maturation, nuits fraîches et gel — alors que l’ancienne principale ne traite que de la dernière récolte."
+    },
+    {
+      "path": "22-securite/tri-fruits",
+      "verdict": "confirmed",
+      "selected_sha256": "774a96832d77802c1541efe3640fb83b73a80ab9cd0c1df6e3f971e742901a2c",
+      "rationale": "La principale distingue clairement fruit mûr, très mûr, abîmé et moisi ; la variante approfondit utilement les fissures et marques sans constituer une meilleure entrée."
+    },
+    {
+      "path": "23-diagnostic-lire-la-plante/diagnostic-lumiere",
+      "verdict": "confirmed",
+      "selected_sha256": "f4079e5a45d489ec8858a56f13cc84375ea1df630a66e5400311f55891796ff9",
+      "rationale": "La principale permet de reconnaître d’un coup le manque, l’équilibre et l’excès de lumière ; la variante ajoute la mesure PPFD et les corrections comme approfondissement."
+    },
+    {
+      "path": "25-materiel-et-equipement/reseau-irrigation",
+      "verdict": "corrected",
+      "selected_sha256": "a182820a5a5c25027d5434cadb428261d97f7465e156dcebb55475582ec37542",
+      "rationale": "La fiche sur les tuyaux explique d’abord l’architecture d’un réseau et le rôle des conduites ; les pertes de charge deviennent un complément technique."
+    },
+    {
+      "path": "25-materiel-et-equipement/reservoir-irrigation",
+      "verdict": "confirmed",
+      "selected_sha256": "5e6c96547cf4b379dfc08459cca1ab2054d783b0db070bc4d671a4b6cf089060",
+      "rationale": "La principale présente les fonctions, le niveau d’eau et les précautions du réservoir ; son dimensionnement est un second niveau logique."
+    },
+    {
+      "path": "25-materiel-et-equipement/subirrigation",
+      "verdict": "confirmed",
+      "selected_sha256": "495a32324ceac9b78145303b6bbab48f6f9eac80a451136188b895a134431437",
+      "rationale": "La principale explique le principe commun de la subirrigation et son point de vigilance ; la gouttière et la vanne automatique sont deux mises en œuvre spécialisées."
+    },
+    {
+      "path": "28-biologie-de-la-plante/reponses-plante",
+      "verdict": "confirmed",
+      "selected_sha256": "92ceddfda0e34af6fb9d6e1bee437086ea9d7157dde1f669717b572a0c293c88",
+      "rationale": "La principale relie clairement lumière, eau, gravité, contact et signal cellulaire ; la seconde fiche est une variante visuelle très proche."
+    },
+    {
+      "path": "28-biologie-de-la-plante/transport-eau-plante",
+      "verdict": "confirmed",
+      "selected_sha256": "aa977dab832c4a5f606db33f0c31a90908544d1c9251eb8c6aff72b468b5826c",
+      "rationale": "La principale couvre tout le trajet racines-xylème-feuilles-air ; l’entrée de l’eau dans la racine reste un complément ciblé."
+    },
+    {
+      "path": "29-botanique/capsicum-pubescens",
+      "verdict": "corrected",
+      "selected_sha256": "7c6c610bd9dfc978730d41dfc38508c02ad5f0ed8a76ee3773b3a9e6e1681b79",
+      "rationale": "La fiche du rocoto donne les signes d’identification de l’espèce ; la tolérance au frais, plus spécifique et facile à surinterpréter, reste un complément."
+    },
+    {
+      "path": "29-botanique/capsicum-sauvages",
+      "verdict": "confirmed",
+      "selected_sha256": "ff18b71801f51dfd0682ced0ece2cf8e8a4ab22b5f6ed44600b77f9c5ce0aa8b",
+      "rationale": "La principale explique la petite taille des fruits, leur dispersion et le passage du sauvage au cultivé ; origine et diversité restent des compléments distincts."
+    },
+    {
+      "path": "collections/choix-varietes",
+      "verdict": "corrected",
+      "selected_sha256": "80ea2ec2697d5c255fcf752d5e04dd636e7ce0d97a4cd8aa948105ca309e0e78",
+      "rationale": "La fiche des compromis relie envies, contraintes et priorités dans une même méthode ; les fiches climat, espace, fenêtre et shortlist deviennent ses approfondissements."
+    },
+    {
+      "path": "collections/collection-faible-lumiere",
+      "verdict": "confirmed",
+      "selected_sha256": "f275c1594dc857d73a9367c67924bbdfdd1b31632d1dc1c7429081a8da510a07",
+      "rationale": "La principale compare trois profils avec goût, atout et limite, tout en rappelant qu’une fenêtre lumineuse reste nécessaire ; la variante apporte trois autres candidats."
+    },
+    {
+      "path": "collections/collection-lampes-horticoles",
+      "verdict": "confirmed",
+      "selected_sha256": "8cd19ded11468e8b94afc880438cf64c93a8b9ea006959d2fefb89f4c54e6fa2",
+      "rationale": "La principale classe les marques par usage avec moins de densité et une lecture plus rapide ; la variante détaillée reste utile pour approfondir."
+    }
+  ]
+}

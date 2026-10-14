@@ -319,8 +319,10 @@ recommencer ni déplacer deux fois la même image.
     réunis dans un dossier ; les 35 autres groupes ont été fusionnés le 2026-10-14, avec
     47 anciens chemins retirés, 178 fichiers déplacés, 59 routes réécrites et 2 nouvelles
     cibles de collection créées. Les jugements historiques sont désormais rattachés aux
-    empreintes : 1 sous-angle, 2 alternatives, 42 compléments et 17 principales issus des fusions
-    restent explicitement à revoir, sans validation héritée artificiellement.
+    empreintes : 1 sous-angle, 2 alternatives et 42 compléments issus des fusions restent
+    explicitement à revoir, sans validation héritée artificiellement. Les 17 principales ont été
+    comparées sur 17 planches le 2026-10-14 : 12 confirmées et 5 remplacées par une meilleure
+    entrée générale (arrosage, fin de saison, réseau d’irrigation, *C. pubescens* et choix variétal).
     Cibles complètes et arbitrages consignés dans
     [draft-card-merge-consolidation.md](docs/content/draft-card-merge-consolidation.md) et sa version
     JSON, avec le journal d’application dans
