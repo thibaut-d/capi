@@ -35,7 +35,7 @@
     "complements_reviewed": 319,
     "kept": 276,
     "moved_to_reserve": 43,
-    "pending": 42,
+    "pending": 0,
     "primary_corrections": 4,
     "replaced_primaries_kept_as_complements": 2,
     "factual_validation": false
@@ -57,6 +57,17 @@
     "subjects_reviewed": 17,
     "confirmed": 12,
     "corrected": 5,
+    "factual_validation": false
+  },
+  "post_merge_complement_audit": {
+    "source": "docs/content/draft-card-post-merge-complement-audit.json",
+    "contact_sheets": 32,
+    "subjects_reviewed": 32,
+    "complements_reviewed": 42,
+    "kept": 26,
+    "moved_to_reserve": 11,
+    "promoted_to_primary": 5,
+    "pending": 0,
     "factual_validation": false
   },
   "visual_spot_checks": [
@@ -105,10 +116,10 @@
     "subjects": 421,
     "compared_cards": 1618,
     "primary_cards": 421,
-    "complement_cards": 316,
+    "complement_cards": 305,
     "near_tie_alternatives": 101,
-    "shortlist_unique_cards": 838,
-    "reserve_cards": 780,
+    "shortlist_unique_cards": 827,
+    "reserve_cards": 791,
     "high_confidence_subjects": 38,
     "medium_confidence_subjects": 217,
     "reviewed_confidence_subjects": 165,
@@ -123,9 +134,13 @@
     "pending_alternatives": 1,
     "moved_to_reserve_after_alternative_audit": 139,
     "audited_complements": 319,
-    "pending_complements": 42,
+    "pending_complements": 0,
     "kept_after_complement_audit": 276,
     "moved_to_reserve_after_complement_audit": 43,
+    "audited_post_merge_complements": 42,
+    "kept_after_post_merge_complement_audit": 26,
+    "moved_to_reserve_after_post_merge_complement_audit": 11,
+    "promoted_after_post_merge_complement_audit": 5,
     "primary_corrections_after_complement_audit": 4,
     "replaced_primaries_kept_as_complements": 2,
     "audited_primary_cards": 421,
@@ -163,7 +178,7 @@
       "domain": "04-racines",
       "subjects": 7,
       "cards": 44,
-      "shortlist": 21,
+      "shortlist": 20,
       "reviewed_confidence": 3,
       "low_confidence": 0
     },
@@ -195,7 +210,7 @@
       "domain": "08-eau-et-arrosage",
       "subjects": 32,
       "cards": 117,
-      "shortlist": 71,
+      "shortlist": 70,
       "reviewed_confidence": 8,
       "low_confidence": 1
     },
@@ -211,7 +226,7 @@
       "domain": "10-nutrition",
       "subjects": 35,
       "cards": 137,
-      "shortlist": 73,
+      "shortlist": 72,
       "reviewed_confidence": 17,
       "low_confidence": 0
     },
@@ -219,7 +234,7 @@
       "domain": "11-terreau",
       "subjects": 9,
       "cards": 60,
-      "shortlist": 29,
+      "shortlist": 28,
       "reviewed_confidence": 4,
       "low_confidence": 0
     },
@@ -251,7 +266,7 @@
       "domain": "15-pleine-terre-et-sol",
       "subjects": 6,
       "cards": 17,
-      "shortlist": 13,
+      "shortlist": 12,
       "reviewed_confidence": 1,
       "low_confidence": 0
     },
@@ -299,7 +314,7 @@
       "domain": "21-cuisine",
       "subjects": 9,
       "cards": 26,
-      "shortlist": 18,
+      "shortlist": 17,
       "reviewed_confidence": 1,
       "low_confidence": 0
     },
@@ -347,7 +362,7 @@
       "domain": "27-science-du-piquant",
       "subjects": 14,
       "cards": 87,
-      "shortlist": 27,
+      "shortlist": 26,
       "reviewed_confidence": 7,
       "low_confidence": 0
     },
@@ -355,7 +370,7 @@
       "domain": "28-biologie-de-la-plante",
       "subjects": 8,
       "cards": 36,
-      "shortlist": 17,
+      "shortlist": 16,
       "reviewed_confidence": 4,
       "low_confidence": 0
     },
@@ -363,7 +378,7 @@
       "domain": "29-botanique",
       "subjects": 14,
       "cards": 42,
-      "shortlist": 24,
+      "shortlist": 23,
       "reviewed_confidence": 1,
       "low_confidence": 0
     },
@@ -395,7 +410,7 @@
       "domain": "collections",
       "subjects": 10,
       "cards": 26,
-      "shortlist": 18,
+      "shortlist": 16,
       "reviewed_confidence": 1,
       "low_confidence": 0
     },
@@ -5613,24 +5628,6 @@
       "primary_angle": "equilibre-air-eau-racines",
       "complements": [
         {
-          "description": "sources/guide/04-racines/equilibre-air-eau-racines/infographie-de-larrosage-equilibre-des-plantes.json",
-          "image": "sources/guide/04-racines/equilibre-air-eau-racines/Infographie de l’arrosage équilibré des plantes (1).png",
-          "source_sha256": "e318b6c8bc1e5a3f9696e8922a03949b4ebd0e2a4515a18ae09c1cf09b0b68ab",
-          "title": "Infographie de l’arrosage équilibré des plantes",
-          "summary": "Fiche visuelle sur Maintenir l'équilibre entre eau et air aux racines; compare trop sec, humide-aéré et saturé avec motte et racines.",
-          "editorial_value": "utile",
-          "canonical_subject": "equilibre-eau-air",
-          "variant_group": "equilibre-eau-air",
-          "source_subject": "equilibre-eau-air",
-          "source_label": "Maintenir l'équilibre entre eau et air aux racines",
-          "route_status": "manual-merge",
-          "score": 53.7,
-          "strengths": [
-            "comparaison lisible"
-          ],
-          "weaknesses": []
-        },
-        {
           "description": "sources/guide/04-racines/equilibre-air-eau-racines/trop-deau-racines-etouffees-1.json",
           "image": "sources/guide/04-racines/equilibre-air-eau-racines/Trop d’eau, racines étouffées(1) (1).png",
           "source_sha256": "6ddffbf82e8265219cc32afbf956cb02ccfda33008c20b4944d3cb0e9f46bbc9",
@@ -5741,6 +5738,24 @@
           "score": 52.5,
           "strengths": [
             "relations ou diagnostic explicites"
+          ],
+          "weaknesses": []
+        },
+        {
+          "description": "sources/guide/04-racines/equilibre-air-eau-racines/infographie-de-larrosage-equilibre-des-plantes.json",
+          "image": "sources/guide/04-racines/equilibre-air-eau-racines/Infographie de l’arrosage équilibré des plantes (1).png",
+          "source_sha256": "e318b6c8bc1e5a3f9696e8922a03949b4ebd0e2a4515a18ae09c1cf09b0b68ab",
+          "title": "Infographie de l’arrosage équilibré des plantes",
+          "summary": "Fiche visuelle sur Maintenir l'équilibre entre eau et air aux racines; compare trop sec, humide-aéré et saturé avec motte et racines.",
+          "editorial_value": "utile",
+          "canonical_subject": "equilibre-eau-air",
+          "variant_group": "equilibre-eau-air",
+          "source_subject": "equilibre-eau-air",
+          "source_label": "Maintenir l'équilibre entre eau et air aux racines",
+          "route_status": "manual-merge",
+          "score": 53.7,
+          "strengths": [
+            "comparaison lisible"
           ],
           "weaknesses": []
         }
@@ -17725,26 +17740,7 @@
         "weaknesses": []
       },
       "primary_angle": "niveau-maximal-reservoir",
-      "complements": [
-        {
-          "description": "sources/guide/08-eau-et-arrosage/trop-plein-reservoir/infographie-du-trop-plein-pour-jardinieres-auto-arrosantes.json",
-          "image": "sources/guide/08-eau-et-arrosage/trop-plein-reservoir/Infographie du trop-plein pour jardinières auto-arrosantes (1).png",
-          "source_sha256": "b5b2c930f54edb8e9df31eba1888880cc7781bf85b413216e2674dbb0cff8f1e",
-          "title": "Infographie du trop-plein pour jardinières auto-arrosantes",
-          "summary": "Fiche visuelle sur Garder une zone d'air au-dessus de la réserve; montre comment le trop-plein empêche la réserve de noyer tout le substrat.",
-          "editorial_value": "utile",
-          "canonical_subject": "trop-plein-reservoir",
-          "variant_group": "trop-plein-reservoir",
-          "source_subject": "trop-plein-reservoir",
-          "source_label": "Comprendre le niveau du trop-plein",
-          "route_status": "merge-new",
-          "score": 54.8,
-          "strengths": [
-            "niveau de détail équilibré"
-          ],
-          "weaknesses": []
-        }
-      ],
+      "complements": [],
       "alternatives": [],
       "reserve": [
         {
@@ -17811,6 +17807,24 @@
           "route_status": "merge-new",
           "score": 50.6,
           "strengths": [],
+          "weaknesses": []
+        },
+        {
+          "description": "sources/guide/08-eau-et-arrosage/trop-plein-reservoir/infographie-du-trop-plein-pour-jardinieres-auto-arrosantes.json",
+          "image": "sources/guide/08-eau-et-arrosage/trop-plein-reservoir/Infographie du trop-plein pour jardinières auto-arrosantes (1).png",
+          "source_sha256": "b5b2c930f54edb8e9df31eba1888880cc7781bf85b413216e2674dbb0cff8f1e",
+          "title": "Infographie du trop-plein pour jardinières auto-arrosantes",
+          "summary": "Fiche visuelle sur Garder une zone d'air au-dessus de la réserve; montre comment le trop-plein empêche la réserve de noyer tout le substrat.",
+          "editorial_value": "utile",
+          "canonical_subject": "trop-plein-reservoir",
+          "variant_group": "trop-plein-reservoir",
+          "source_subject": "trop-plein-reservoir",
+          "source_label": "Comprendre le niveau du trop-plein",
+          "route_status": "merge-new",
+          "score": 54.8,
+          "strengths": [
+            "niveau de détail équilibré"
+          ],
           "weaknesses": []
         }
       ],
@@ -21940,24 +21954,7 @@
         "weaknesses": []
       },
       "primary_angle": "roles-npk",
-      "complements": [
-        {
-          "description": "sources/guide/10-nutrition/bases-npk/guide-nutritionnel-du-piment.json",
-          "image": "sources/guide/10-nutrition/bases-npk/Guide nutritionnel du piment (1).png",
-          "source_sha256": "09ef62a27202c48261b457011f7ae531835c49896f6b3c5468513779f2fc011f",
-          "title": "Guide nutritionnel du piment",
-          "summary": "Fiche visuelle sur Comprendre l'équilibre NPK du piment; affiche un ratio général indicatif en insistant sur potassium et complémentarité des nutriments.",
-          "editorial_value": "utile",
-          "canonical_subject": "equilibre-npk",
-          "variant_group": "bases-npk",
-          "source_subject": "equilibre-npk",
-          "source_label": "Comprendre l'équilibre NPK du piment",
-          "route_status": "merge-new",
-          "score": 52.4,
-          "strengths": [],
-          "weaknesses": []
-        }
-      ],
+      "complements": [],
       "alternatives": [],
       "reserve": [
         {
@@ -22034,6 +22031,22 @@
             "description visuelle courte",
             "fiche évidente, non prioritaire"
           ]
+        },
+        {
+          "description": "sources/guide/10-nutrition/bases-npk/guide-nutritionnel-du-piment.json",
+          "image": "sources/guide/10-nutrition/bases-npk/Guide nutritionnel du piment (1).png",
+          "source_sha256": "09ef62a27202c48261b457011f7ae531835c49896f6b3c5468513779f2fc011f",
+          "title": "Guide nutritionnel du piment",
+          "summary": "Fiche visuelle sur Comprendre l'équilibre NPK du piment; affiche un ratio général indicatif en insistant sur potassium et complémentarité des nutriments.",
+          "editorial_value": "utile",
+          "canonical_subject": "equilibre-npk",
+          "variant_group": "bases-npk",
+          "source_subject": "equilibre-npk",
+          "source_label": "Comprendre l'équilibre NPK du piment",
+          "route_status": "merge-new",
+          "score": 52.4,
+          "strengths": [],
+          "weaknesses": []
         }
       ],
       "angle_selections": [
@@ -29884,24 +29897,6 @@
             "comparaison lisible"
           ],
           "weaknesses": []
-        },
-        {
-          "description": "sources/guide/11-terreau/terreau-coco-hydro/systemes-de-culture-des-piments.json",
-          "image": "sources/guide/11-terreau/terreau-coco-hydro/Systèmes de culture des piments (1).png",
-          "source_sha256": "6000d0ddc4248f8a980ba2d8419d49d4fda1fb31ca79302fc97662ac1e363a2e",
-          "title": "Systèmes de culture des piments",
-          "summary": "Fiche visuelle sur Comparer les systèmes de culture; mêmes besoins racinaires mais façons de les fournir différentes.",
-          "editorial_value": "utile",
-          "canonical_subject": "systemes-culture",
-          "variant_group": "terreau-coco-hydro",
-          "source_subject": "systemes-culture",
-          "source_label": "Comparer les systèmes de culture",
-          "route_status": "merge-new",
-          "score": 52.5,
-          "strengths": [
-            "comparaison lisible"
-          ],
-          "weaknesses": []
         }
       ],
       "alternatives": [
@@ -30107,6 +30102,24 @@
           "weaknesses": [
             "variante de titre non nettoyée"
           ]
+        },
+        {
+          "description": "sources/guide/11-terreau/terreau-coco-hydro/systemes-de-culture-des-piments.json",
+          "image": "sources/guide/11-terreau/terreau-coco-hydro/Systèmes de culture des piments (1).png",
+          "source_sha256": "6000d0ddc4248f8a980ba2d8419d49d4fda1fb31ca79302fc97662ac1e363a2e",
+          "title": "Systèmes de culture des piments",
+          "summary": "Fiche visuelle sur Comparer les systèmes de culture; mêmes besoins racinaires mais façons de les fournir différentes.",
+          "editorial_value": "utile",
+          "canonical_subject": "systemes-culture",
+          "variant_group": "terreau-coco-hydro",
+          "source_subject": "systemes-culture",
+          "source_label": "Comparer les systèmes de culture",
+          "route_status": "merge-new",
+          "score": 52.5,
+          "strengths": [
+            "comparaison lisible"
+          ],
+          "weaknesses": []
         }
       ],
       "angle_selections": [
@@ -38478,24 +38491,6 @@
           "weaknesses": []
         },
         {
-          "description": "sources/guide/15-pleine-terre-et-sol/amendements-du-sol/image-gen-2-20261005-214239.json",
-          "image": "sources/guide/15-pleine-terre-et-sol/amendements-du-sol/image-gen-2(20261005-214239) (1).png",
-          "source_sha256": "8c987c44f348487d0eb9db515fa3506b984a058050dba63cf7f76d109c2a832f",
-          "title": "image-gen-2(20261005-214239)",
-          "summary": "Fiche visuelle sur Utiliser des amendements de surface; couverture sur matières posées sous le paillage pour nourrir le sol vivant.",
-          "editorial_value": "utile",
-          "canonical_subject": "amendements-surface",
-          "variant_group": "top-dressing",
-          "source_subject": "amendements-surface",
-          "source_label": "Utiliser des amendements de surface",
-          "route_status": "new-subject",
-          "score": 44.2,
-          "strengths": [],
-          "weaknesses": [
-            "couverture peu informative"
-          ]
-        },
-        {
           "description": "sources/guide/15-pleine-terre-et-sol/amendements-du-sol/amendements-de-surface-nourrir-le-sol-vivant.json",
           "image": "sources/guide/15-pleine-terre-et-sol/amendements-du-sol/Amendements de surface _ nourrir le sol vivant (1).png",
           "source_sha256": "6d668c8f84f92bea79a144e430d7058d3f702a0f837525443f523461bcddc06f",
@@ -38515,7 +38510,26 @@
         }
       ],
       "alternatives": [],
-      "reserve": [],
+      "reserve": [
+        {
+          "description": "sources/guide/15-pleine-terre-et-sol/amendements-du-sol/image-gen-2-20261005-214239.json",
+          "image": "sources/guide/15-pleine-terre-et-sol/amendements-du-sol/image-gen-2(20261005-214239) (1).png",
+          "source_sha256": "8c987c44f348487d0eb9db515fa3506b984a058050dba63cf7f76d109c2a832f",
+          "title": "image-gen-2(20261005-214239)",
+          "summary": "Fiche visuelle sur Utiliser des amendements de surface; couverture sur matières posées sous le paillage pour nourrir le sol vivant.",
+          "editorial_value": "utile",
+          "canonical_subject": "amendements-surface",
+          "variant_group": "top-dressing",
+          "source_subject": "amendements-surface",
+          "source_label": "Utiliser des amendements de surface",
+          "route_status": "new-subject",
+          "score": 44.2,
+          "strengths": [],
+          "weaknesses": [
+            "couverture peu informative"
+          ]
+        }
+      ],
       "angle_selections": [
         {
           "angle": "amendements-de-surface",
@@ -43247,26 +43261,7 @@
         ]
       },
       "primary_angle": "fermentation-piments",
-      "complements": [
-        {
-          "description": "sources/guide/21-cuisine/fermentation-piments/schema-des-bacteries-lactiques.json",
-          "image": "sources/guide/21-cuisine/fermentation-piments/Schéma des bactéries lactiques (1).png",
-          "source_sha256": "bc45c33d18b9ec5dc6dea1ed7744079555bbb01d8836c3b69a90b35e9f4854b6",
-          "title": "Schéma des bactéries lactiques",
-          "summary": "Fiche visuelle sur Comprendre la fermentation lactique; bactéries transforment sucres et acidifient sans que les bulles suffisent à prouver la sécurité.",
-          "editorial_value": "utile",
-          "canonical_subject": "fermentation-lactique",
-          "variant_group": "sucres-acide",
-          "source_subject": "fermentation-lactique",
-          "source_label": "Comprendre la fermentation lactique",
-          "route_status": "new-subject",
-          "score": 54.9,
-          "strengths": [
-            "structure visuelle exploitable"
-          ],
-          "weaknesses": []
-        }
-      ],
+      "complements": [],
       "alternatives": [],
       "reserve": [
         {
@@ -43301,6 +43296,24 @@
           "route_status": "new-subject",
           "score": 50.6,
           "strengths": [],
+          "weaknesses": []
+        },
+        {
+          "description": "sources/guide/21-cuisine/fermentation-piments/schema-des-bacteries-lactiques.json",
+          "image": "sources/guide/21-cuisine/fermentation-piments/Schéma des bactéries lactiques (1).png",
+          "source_sha256": "bc45c33d18b9ec5dc6dea1ed7744079555bbb01d8836c3b69a90b35e9f4854b6",
+          "title": "Schéma des bactéries lactiques",
+          "summary": "Fiche visuelle sur Comprendre la fermentation lactique; bactéries transforment sucres et acidifient sans que les bulles suffisent à prouver la sécurité.",
+          "editorial_value": "utile",
+          "canonical_subject": "fermentation-lactique",
+          "variant_group": "sucres-acide",
+          "source_subject": "fermentation-lactique",
+          "source_label": "Comprendre la fermentation lactique",
+          "route_status": "new-subject",
+          "score": 54.9,
+          "strengths": [
+            "structure visuelle exploitable"
+          ],
           "weaknesses": []
         }
       ],
@@ -57731,24 +57744,6 @@
       "primary_angle": "capsaicine-definition",
       "complements": [
         {
-          "description": "sources/guide/27-science-du-piquant/arome-et-piquant/capsaicine-piquant-et-aromes.json",
-          "image": "sources/guide/27-science-du-piquant/arome-et-piquant/Capsaïcine _ piquant et arômes (1).png",
-          "source_sha256": "8dc2ff9f92d1ea440c3358b91bba078ff4eb29bf2d4906ef5489399c4b58bf8b",
-          "title": "Capsaïcine — piquant et arômes",
-          "summary": "Fiche visuelle sur Capsaïcine, piquant et arômes; oppose brûlure activée par la capsaïcine et odeurs perçues par le nez.",
-          "editorial_value": "utile",
-          "canonical_subject": "arome-et-piquant",
-          "variant_group": "arome-et-piquant",
-          "source_subject": "arome-et-piquant",
-          "source_label": "Capsaïcine, piquant et arômes",
-          "route_status": "merge-new",
-          "score": 52.5,
-          "strengths": [
-            "comparaison lisible"
-          ],
-          "weaknesses": []
-        },
-        {
           "description": "sources/guide/27-science-du-piquant/arome-et-piquant/aromes-et-piquant-du-piment.json",
           "image": "sources/guide/27-science-du-piquant/arome-et-piquant/Arômes et piquant du piment (1).png",
           "source_sha256": "a676159e9486f301c2a12358c3792cc5cad49bab4476edd1b5dc8cd9109502bc",
@@ -57842,6 +57837,24 @@
             "fiche évidente, non prioritaire",
             "variante de titre non nettoyée"
           ]
+        },
+        {
+          "description": "sources/guide/27-science-du-piquant/arome-et-piquant/capsaicine-piquant-et-aromes.json",
+          "image": "sources/guide/27-science-du-piquant/arome-et-piquant/Capsaïcine _ piquant et arômes (1).png",
+          "source_sha256": "8dc2ff9f92d1ea440c3358b91bba078ff4eb29bf2d4906ef5489399c4b58bf8b",
+          "title": "Capsaïcine — piquant et arômes",
+          "summary": "Fiche visuelle sur Capsaïcine, piquant et arômes; oppose brûlure activée par la capsaïcine et odeurs perçues par le nez.",
+          "editorial_value": "utile",
+          "canonical_subject": "arome-et-piquant",
+          "variant_group": "arome-et-piquant",
+          "source_subject": "arome-et-piquant",
+          "source_label": "Capsaïcine, piquant et arômes",
+          "route_status": "merge-new",
+          "score": 52.5,
+          "strengths": [
+            "comparaison lisible"
+          ],
+          "weaknesses": []
         }
       ],
       "angle_selections": [
@@ -62058,7 +62071,9 @@
         "weaknesses": []
       },
       "primary_angle": "reponses-plante",
-      "complements": [
+      "complements": [],
+      "alternatives": [],
+      "reserve": [
         {
           "description": "sources/guide/28-biologie-de-la-plante/reponses-plante/le-piment-reagit-a-son-environnement.json",
           "image": "sources/guide/28-biologie-de-la-plante/reponses-plante/Le piment réagit à son environnement (1).png",
@@ -62076,8 +62091,6 @@
           "weaknesses": []
         }
       ],
-      "alternatives": [],
-      "reserve": [],
       "angle_selections": [
         {
           "angle": "reponses-environnement",
@@ -64694,26 +64707,7 @@
         "weaknesses": []
       },
       "primary_angle": "taille-plants",
-      "complements": [
-        {
-          "description": "sources/guide/29-botanique/taille-plants/comparatif-des-tailles-de-plants-de-piment.json",
-          "image": "sources/guide/29-botanique/taille-plants/Comparatif des tailles de plants de piment (1).png",
-          "source_sha256": "9837d044f1da4a0084663c612d761af4b837343e3ce4641ba5e9f37f1ff7c0ca",
-          "title": "Comparatif des tailles de plants de piment",
-          "summary": "Fiche visuelle sur Comparer les tailles de plants; échelle de nain à arbustif avec exemples et hauteurs.",
-          "editorial_value": "utile",
-          "canonical_subject": "taille-plants-piment",
-          "variant_group": "taille-plants",
-          "source_subject": "taille-plants-piment",
-          "source_label": "Comparer les tailles de plants",
-          "route_status": "collection",
-          "score": 52.5,
-          "strengths": [
-            "comparaison lisible"
-          ],
-          "weaknesses": []
-        }
-      ],
+      "complements": [],
       "alternatives": [],
       "reserve": [
         {
@@ -64735,6 +64729,24 @@
           "weaknesses": [
             "variante de titre non nettoyée"
           ]
+        },
+        {
+          "description": "sources/guide/29-botanique/taille-plants/comparatif-des-tailles-de-plants-de-piment.json",
+          "image": "sources/guide/29-botanique/taille-plants/Comparatif des tailles de plants de piment (1).png",
+          "source_sha256": "9837d044f1da4a0084663c612d761af4b837343e3ce4641ba5e9f37f1ff7c0ca",
+          "title": "Comparatif des tailles de plants de piment",
+          "summary": "Fiche visuelle sur Comparer les tailles de plants; échelle de nain à arbustif avec exemples et hauteurs.",
+          "editorial_value": "utile",
+          "canonical_subject": "taille-plants-piment",
+          "variant_group": "taille-plants",
+          "source_subject": "taille-plants-piment",
+          "source_label": "Comparer les tailles de plants",
+          "route_status": "collection",
+          "score": 52.5,
+          "strengths": [
+            "comparaison lisible"
+          ],
+          "weaknesses": []
         }
       ],
       "angle_selections": [
@@ -66624,7 +66636,9 @@
         "weaknesses": []
       },
       "primary_angle": "collection-lampes-horticoles",
-      "complements": [
+      "complements": [],
+      "alternatives": [],
+      "reserve": [
         {
           "description": "sources/guide/collections/collection-lampes-horticoles/guide-des-grandes-marques-de-lampes-horticoles.json",
           "image": "sources/guide/collections/collection-lampes-horticoles/Guide des grandes marques de lampes horticoles (1).png",
@@ -66642,8 +66656,6 @@
           "weaknesses": []
         }
       ],
-      "alternatives": [],
-      "reserve": [],
       "angle_selections": [
         {
           "angle": "catalogue-lampes-horticoles",
@@ -66729,28 +66741,7 @@
         "weaknesses": []
       },
       "primary_angle": "duree-cycle-varietes",
-      "complements": [
-        {
-          "description": "sources/guide/collections/collection-precocite/infographie-des-temps-de-croissance-des-piments.json",
-          "image": "sources/guide/collections/collection-precocite/Infographie des temps de croissance des piments (1).png",
-          "source_sha256": "e6bf69ef8412fe2d27c527189457ae39337ca1b9c7fb22d7d15cb60da74fe888",
-          "title": "Infographie des temps de croissance des piments",
-          "summary": "Fiche visuelle sur Comparer les variétés par durée de culture; compare la durée de la germination au fruit mûr entre plusieurs variétés.",
-          "editorial_value": "utile",
-          "canonical_subject": "collection-precocite",
-          "variant_group": "precocite",
-          "source_subject": "collection-precocite",
-          "source_label": "Comparer les variétés par durée de culture",
-          "route_status": "collection",
-          "score": 59.2,
-          "strengths": [
-            "comparaison lisible",
-            "niveau de détail équilibré",
-            "synthèse couvrante"
-          ],
-          "weaknesses": []
-        }
-      ],
+      "complements": [],
       "alternatives": [],
       "reserve": [
         {
@@ -66790,6 +66781,26 @@
           "weaknesses": [
             "variante de titre non nettoyée"
           ]
+        },
+        {
+          "description": "sources/guide/collections/collection-precocite/infographie-des-temps-de-croissance-des-piments.json",
+          "image": "sources/guide/collections/collection-precocite/Infographie des temps de croissance des piments (1).png",
+          "source_sha256": "e6bf69ef8412fe2d27c527189457ae39337ca1b9c7fb22d7d15cb60da74fe888",
+          "title": "Infographie des temps de croissance des piments",
+          "summary": "Fiche visuelle sur Comparer les variétés par durée de culture; compare la durée de la germination au fruit mûr entre plusieurs variétés.",
+          "editorial_value": "utile",
+          "canonical_subject": "collection-precocite",
+          "variant_group": "precocite",
+          "source_subject": "collection-precocite",
+          "source_label": "Comparer les variétés par durée de culture",
+          "route_status": "collection",
+          "score": 59.2,
+          "strengths": [
+            "comparaison lisible",
+            "niveau de détail équilibré",
+            "synthèse couvrante"
+          ],
+          "weaknesses": []
         }
       ],
       "angle_selections": [

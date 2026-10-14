@@ -1,0 +1,268 @@
+{
+  "version": 1,
+  "reviewed": "2026-10-14",
+  "scope": {
+    "subjects": 32,
+    "complements": 42,
+    "contact_sheets": 32
+  },
+  "method": "Comparaison visuelle de chaque complément apparu après les fusions avec la fiche principale et les autres angles du même dossier. Une fiche reste en liste courte si elle répond à une question distincte ou apporte un protocole, un mécanisme ou un cas d’usage exploitable dans l’application.",
+  "limit": "Cette revue juge l’utilité éditoriale et la redondance visuelle. Elle ne valide pas les affirmations scientifiques, les chiffres, les listes de variétés ni les marques.",
+  "kept": 26,
+  "moved_to_reserve": 11,
+  "promoted_to_primary": 5,
+  "decisions": [
+    {
+      "path": "01-bases/comparaison-milieux",
+      "source_sha256": "84baa5964d25cc26ab4b01a3ea300d6c041ef6f00b2f243a41283c746203058f",
+      "action": "keep",
+      "rationale": "Le rôle tampon répond à une question distincte de la comparaison générale des systèmes et explique pourquoi les écarts atteignent différemment les racines."
+    },
+    {
+      "path": "01-bases/comparaison-milieux",
+      "source_sha256": "4eb9d2bb4e81ec0bd225151588d92c365a39bf38af80edfb0c7c6f90362b3fe4",
+      "action": "keep",
+      "rationale": "La comparaison ciblée coco-sol vivant approfondit deux milieux que la principale ne fait que situer parmi quatre systèmes."
+    },
+    {
+      "path": "02-graines-et-germination/conditions-germination",
+      "source_sha256": "37d7c3520060c14e6717cb020cd5900aab72f685413a04632f4514fae00bbc21",
+      "action": "keep",
+      "rationale": "La température est un levier distinct de l’humidité couverte par la principale ; sa valeur chiffrée restera à vérifier avant rédaction."
+    },
+    {
+      "path": "04-racines/equilibre-air-eau-racines",
+      "source_sha256": "e318b6c8bc1e5a3f9696e8922a03949b4ebd0e2a4515a18ae09c1cf09b0b68ab",
+      "action": "reserve",
+      "rationale": "La fiche répète l’équilibre air-eau et le diagnostic d’arrosage déjà mieux couverts par la principale."
+    },
+    {
+      "path": "04-racines/equilibre-air-eau-racines",
+      "source_sha256": "fa671712d4e6b6a12cea3b699693b10d1bc71390f5ce2151668867c00390d532",
+      "action": "keep",
+      "rationale": "Le contexte du sol vivant et de sa porosité forme un approfondissement identifiable malgré un socle commun avec la principale."
+    },
+    {
+      "path": "04-racines/mycorhizes",
+      "source_sha256": "06109279e212a3c6db270701dec81f8cf1c9b5b477e79a47a1ac3e09af75b02a",
+      "action": "keep",
+      "rationale": "Les facteurs qui freinent les mycorhizes complètent directement la fiche de définition sans la reformuler."
+    },
+    {
+      "path": "08-eau-et-arrosage/arroser-sans-noyer",
+      "source_sha256": "6b83170e268b7dfe1e8facf89749ca870ae4dd0a6f057124e22865f0aa5725e9",
+      "action": "promoted-to-primary",
+      "rationale": "La revue des principales post-fusion l’a déjà promue : elle donne le diagnostic du pot, le bon geste et les trois états d’humidité."
+    },
+    {
+      "path": "08-eau-et-arrosage/arroser-sans-noyer",
+      "source_sha256": "3a069ab4de28382cc618c98e60fb0f997d34ecac1ef6b84799492c623bdb2040",
+      "action": "keep",
+      "rationale": "L’arrosage en sol vivant constitue un cas d’usage spécialisé à conserver sous la réponse générale."
+    },
+    {
+      "path": "08-eau-et-arrosage/trop-plein-reservoir",
+      "source_sha256": "b5b2c930f54edb8e9df31eba1888880cc7781bf85b413216e2674dbb0cff8f1e",
+      "action": "reserve",
+      "rationale": "Cette variante reprend presque exactement le niveau maximal, l’évacuation et le risque déjà montrés par la principale."
+    },
+    {
+      "path": "10-nutrition/augmentation-progressive",
+      "source_sha256": "31ca2b1c46a1f185d82be55f60ce5b526d3dbd4e81d61d89b53dc7afc9692549",
+      "action": "keep",
+      "rationale": "Le démarrage nutritionnel des jeunes plants est un cas pratique plus étroit que la règle générale d’augmentation graduelle."
+    },
+    {
+      "path": "10-nutrition/bases-npk",
+      "source_sha256": "09ef62a27202c48261b457011f7ae531835c49896f6b3c5468513779f2fc011f",
+      "action": "reserve",
+      "rationale": "La fiche recouvre les bases NPK et avance un ratio présenté comme idéal ; elle n’apporte pas assez d’usage distinct pour justifier ce risque prescriptif."
+    },
+    {
+      "path": "10-nutrition/interactions-nutriments",
+      "source_sha256": "244da737eb37684dd9f79675cc01e478accaebfb5ce90ca80ddddc3e5c2a60db",
+      "action": "keep",
+      "rationale": "Le triangle K-Ca-Mg constitue un zoom lisible sur un mécanisme inclus dans la synthèse plus large des interactions."
+    },
+    {
+      "path": "10-nutrition/types-fertilisation",
+      "source_sha256": "cdd3fec900b919817deead7651aa0ad7a0db43018a9dd2c136ba90ac4ba00e6b",
+      "action": "keep",
+      "rationale": "Le fonctionnement d’un engrais minéral soluble complète l’angle organique et permet une comparaison de mécanismes."
+    },
+    {
+      "path": "11-terreau/terreau-coco-hydro",
+      "source_sha256": "305060cdbae8b69f9fc8ecaa7ce7cc37fb6a89c3a46404428d1f7968275812fd",
+      "action": "keep",
+      "rationale": "Les trois rôles de l’eau expliquent les différences de conduite d’arrosage entre milieux, absentes de la principale."
+    },
+    {
+      "path": "11-terreau/terreau-coco-hydro",
+      "source_sha256": "b72a9bea39763ffbd9eec27cea8fee50291f7f5a15517d2c0b93967e6235e07a",
+      "action": "keep",
+      "rationale": "La comparaison détaillée des substrats nourris apporte un niveau de décision supplémentaire."
+    },
+    {
+      "path": "11-terreau/terreau-coco-hydro",
+      "source_sha256": "6000d0ddc4248f8a980ba2d8419d49d4fda1fb31ca79302fc97662ac1e363a2e",
+      "action": "reserve",
+      "rationale": "Ce survol des systèmes est trop pauvre et redondant avec la comparaison générale déjà retenue."
+    },
+    {
+      "path": "13-living-soil-et-no-till/faune-sol",
+      "source_sha256": "4f862081eba513792573d31449d8b83da1533f5461b006af30bafec87efd9e32",
+      "action": "keep",
+      "rationale": "L’identification des enchytréides est un cas précis sous le diagnostic général décomposeur ou ravageur."
+    },
+    {
+      "path": "15-pleine-terre-et-sol/amendements-du-sol",
+      "source_sha256": "8c987c44f348487d0eb9db515fa3506b984a058050dba63cf7f76d109c2a832f",
+      "action": "reserve",
+      "rationale": "Cette variante d’amendements de surface est presque identique à l’autre fiche et porte un nom de génération non éditorial."
+    },
+    {
+      "path": "15-pleine-terre-et-sol/amendements-du-sol",
+      "source_sha256": "6d668c8f84f92bea79a144e430d7058d3f702a0f837525443f523461bcddc06f",
+      "action": "keep",
+      "rationale": "Les amendements de surface sous paillage répondent à une question distincte de l’analyse préalable du sol."
+    },
+    {
+      "path": "16-environnements/lumiere-fenetre",
+      "source_sha256": "61588048ebe804a82e718dd0e9425bd04f871e33723ae68447d1b59e3edad3c4",
+      "action": "keep",
+      "rationale": "La variation thermique jour-nuit près de la vitre complète la distance lumineuse traitée par la principale."
+    },
+    {
+      "path": "20-recolte-et-conservation/fin-saison",
+      "source_sha256": "abab4ef800f208b0c84115306d40ae297b90452eeee09c6f2a816f7392df07b4",
+      "action": "promoted-to-primary",
+      "rationale": "La revue des principales post-fusion l’a déjà promue parce qu’elle cadre maturation, nuits fraîches et gel."
+    },
+    {
+      "path": "21-cuisine/fermentation-piments",
+      "source_sha256": "bc45c33d18b9ec5dc6dea1ed7744079555bbb01d8836c3b69a90b35e9f4854b6",
+      "action": "reserve",
+      "rationale": "Le schéma et le texte répètent presque à l’identique le mécanisme expliqué par la principale."
+    },
+    {
+      "path": "22-securite/tri-fruits",
+      "source_sha256": "a98dcdf7a4b876cc098964e43c41d5c386341c22f59524ba2ee559720940871e",
+      "action": "keep",
+      "rationale": "Les fissures et marques des fruits abîmés approfondissent utilement le tri général mûr, abîmé ou moisi."
+    },
+    {
+      "path": "23-diagnostic-lire-la-plante/diagnostic-lumiere",
+      "source_sha256": "d0ad8633ee001f3368c670edbc831831944c5c375c09442b340fe98bbb9b5ffa",
+      "action": "keep",
+      "rationale": "La mesure PPFD et les corrections pratiques complètent le diagnostic visuel de la principale."
+    },
+    {
+      "path": "25-materiel-et-equipement/automatisation-irrigation",
+      "source_sha256": "0c1c534eb6d330fe5ff3058105f334e3b23165d0495f9aff813cd96358fdfb8d",
+      "action": "keep",
+      "rationale": "La chaîne stocker-déclencher-distribuer décrit l’automatisation complète, distincte du seul flotteur de niveau."
+    },
+    {
+      "path": "25-materiel-et-equipement/reseau-irrigation",
+      "source_sha256": "a182820a5a5c25027d5434cadb428261d97f7465e156dcebb55475582ec37542",
+      "action": "promoted-to-primary",
+      "rationale": "La revue des principales post-fusion l’a déjà promue comme porte d’entrée sur l’architecture et le rôle des conduites."
+    },
+    {
+      "path": "25-materiel-et-equipement/reservoir-irrigation",
+      "source_sha256": "8062fc22359c28e8556e6e6f9bc7388c0b31165d28d9b5911c08d6205dd46b3f",
+      "action": "keep",
+      "rationale": "Le dimensionnement répond à une décision utilisateur distincte des fonctions et précautions générales du réservoir."
+    },
+    {
+      "path": "25-materiel-et-equipement/subirrigation",
+      "source_sha256": "d64650cf6d1987467efe71f6deabd36a41d801984027d1839865c856a412b8e0",
+      "action": "keep",
+      "rationale": "La gouttière est une mise en œuvre précise du principe général de subirrigation."
+    },
+    {
+      "path": "27-science-du-piquant/arome-et-piquant",
+      "source_sha256": "8dc2ff9f92d1ea440c3358b91bba078ff4eb29bf2d4906ef5489399c4b58bf8b",
+      "action": "reserve",
+      "rationale": "La fiche reformule presque exactement la distinction entre capsaïcine, sensation de chaleur et arômes."
+    },
+    {
+      "path": "28-biologie-de-la-plante/reponses-plante",
+      "source_sha256": "da33346391580b79395c76fa9fb48c5262a962cf6f21013d84696e7ada06ce8c",
+      "action": "reserve",
+      "rationale": "Cette variante reprend les mêmes stimuli et la même boucle de réponse que la principale sans nouvel usage."
+    },
+    {
+      "path": "28-biologie-de-la-plante/transport-eau-plante",
+      "source_sha256": "adebcc2f51c94eda221f5f590b6de815eff44a7455ddb764bc0204bd94bb72c4",
+      "action": "keep",
+      "rationale": "L’entrée de l’eau dans la racine est un mécanisme ciblé sous le trajet complet racines-xylème-feuilles-air."
+    },
+    {
+      "path": "29-botanique/capsicum-pubescens",
+      "source_sha256": "7c6c610bd9dfc978730d41dfc38508c02ad5f0ed8a76ee3773b3a9e6e1681b79",
+      "action": "promoted-to-primary",
+      "rationale": "La revue des principales post-fusion l’a déjà promue parce qu’elle permet d’identifier l’espèce avant d’aborder ses tolérances."
+    },
+    {
+      "path": "29-botanique/capsicum-sauvages",
+      "source_sha256": "e2027f35aa8f5420959052e78825f2ed9117b588eb59742c4763f6891454e509",
+      "action": "keep",
+      "rationale": "L’origine andine forme un angle géographique distinct du passage du sauvage au cultivé."
+    },
+    {
+      "path": "29-botanique/capsicum-sauvages",
+      "source_sha256": "5d3640d239f505f4c97b4ca56f43846e755495799b45b463ecd08dc817d51701",
+      "action": "keep",
+      "rationale": "La diversité visuelle des espèces complète l’origine et les mécanismes de dispersion."
+    },
+    {
+      "path": "29-botanique/taille-plants",
+      "source_sha256": "9837d044f1da4a0084663c612d761af4b837343e3ce4641ba5e9f37f1ff7c0ca",
+      "action": "reserve",
+      "rationale": "Le comparatif reprend les mêmes cinq catégories, exemples et hauteurs que la principale avec moins de contexte."
+    },
+    {
+      "path": "collections/choix-varietes",
+      "source_sha256": "e1bd03d69f4b1c03d2fa4d3e81444cd6777ecd6cb7780ba9de0200bf297a301c",
+      "action": "keep",
+      "rationale": "Le choix selon l’espace répond à une contrainte précise sous la méthode générale des compromis."
+    },
+    {
+      "path": "collections/choix-varietes",
+      "source_sha256": "3916818c8d7e6de551bf8561438344d38184aebc00d2ed774bd2fd517cd5359a",
+      "action": "keep",
+      "rationale": "Le choix selon le setup apporte une entrée opérationnelle distincte de l’espace seul et de la méthode générale."
+    },
+    {
+      "path": "collections/choix-varietes",
+      "source_sha256": "80ea2ec2697d5c255fcf752d5e04dd636e7ce0d97a4cd8aa948105ca309e0e78",
+      "action": "promoted-to-primary",
+      "rationale": "La revue des principales post-fusion l’a déjà promue car elle relie envies, contraintes et priorités dans une méthode unique."
+    },
+    {
+      "path": "collections/choix-varietes",
+      "source_sha256": "91db9793993f92faaf09f53175f6961a2e2eb0c57b947ba4ea9e7a91145a3b80",
+      "action": "keep",
+      "rationale": "La construction d’une shortlist est une étape pratique après l’identification des compromis."
+    },
+    {
+      "path": "collections/collection-faible-lumiere",
+      "source_sha256": "46444f00d46e0d531b83cbdae02082ba6183a5b813164d0bfccd576db00abe4f",
+      "action": "keep",
+      "rationale": "La variante propose d’autres candidats variétaux ; elle reste une source de collection à confronter aux preuves avant publication."
+    },
+    {
+      "path": "collections/collection-lampes-horticoles",
+      "source_sha256": "4a62963807498f443a035a576c56e5fc0b70891a81c192e5193cb2c29a6e6936",
+      "action": "reserve",
+      "rationale": "La fiche reprend la même taxonomie de marques que la principale avec davantage de densité mais sans décision utilisateur supplémentaire."
+    },
+    {
+      "path": "collections/collection-precocite",
+      "source_sha256": "e6bf69ef8412fe2d27c527189457ae39337ca1b9c7fb22d7d15cb60da74fe888",
+      "action": "reserve",
+      "rationale": "La variante reprend les mêmes six exemples et les mêmes durées avec moins d’explications que la principale."
+    }
+  ]
+}

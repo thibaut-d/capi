@@ -16,6 +16,7 @@ const alternativeAuditPath = path.join(root, 'docs', 'content', 'draft-card-alte
 const complementAuditPath = path.join(root, 'docs', 'content', 'draft-card-complement-audit.json');
 const primaryAuditPath = path.join(root, 'docs', 'content', 'draft-card-primary-audit.json');
 const postMergePrimaryAuditPath = path.join(root, 'docs', 'content', 'draft-card-post-merge-primary-audit.json');
+const postMergeComplementAuditPath = path.join(root, 'docs', 'content', 'draft-card-post-merge-complement-audit.json');
 const jsonOutput = path.join(root, 'docs', 'content', 'draft-card-preselection.json');
 const markdownOutput = path.join(root, 'docs', 'content', 'draft-card-preselection.md');
 const check = process.argv.slice(2).includes('--check');
@@ -111,6 +112,7 @@ const alternativeAudit = JSON.parse(fs.readFileSync(alternativeAuditPath, 'utf8'
 const complementAudit = JSON.parse(fs.readFileSync(complementAuditPath, 'utf8'));
 const primaryAudit = JSON.parse(fs.readFileSync(primaryAuditPath, 'utf8'));
 const postMergePrimaryAudit = JSON.parse(fs.readFileSync(postMergePrimaryAuditPath, 'utf8'));
+const postMergeComplementAudit = JSON.parse(fs.readFileSync(postMergeComplementAuditPath, 'utf8'));
 const canonicalPathByMember = new Map();
 for (const group of consolidation.groups.filter((item) => item.consolidation === 'merge-folders-later')) {
   for (const member of group.member_paths) canonicalPathByMember.set(member, group.canonical_path);
@@ -123,7 +125,18 @@ for (const item of review.reviewed_angles) {
   reviewedAngleRecords.get(key).push(item);
 }
 const reviewedAlternativeHashes = new Set(alternativeAudit.reviewed_alternative_sha256);
-const reviewedComplementHashes = new Set(complementAudit.reviewed_complement_sha256);
+const historicalReviewedComplementHashes = new Set(complementAudit.reviewed_complement_sha256);
+const postMergeComplementDecisions = new Map();
+for (const decision of postMergeComplementAudit.decisions) {
+  if (postMergeComplementDecisions.has(decision.source_sha256)) {
+    throw new Error(`Décision de complément post-fusion dupliquée : ${decision.source_sha256}`);
+  }
+  postMergeComplementDecisions.set(decision.source_sha256, decision);
+}
+const reviewedComplementHashes = new Set([
+  ...historicalReviewedComplementHashes,
+  ...postMergeComplementDecisions.keys(),
+]);
 const reviewedPrimaryHashes = new Set(primaryAudit.reviewed_primary_sha256);
 for (const decision of postMergePrimaryAudit.decisions) reviewedPrimaryHashes.add(decision.selected_sha256);
 const postMergePrimaryDecisions = new Map();
@@ -148,10 +161,17 @@ const keptAlternativeHashes = new Set(alternativeAudit.kept_alternative_sha256);
 if (keptAlternativeHashes.size !== alternativeAudit.kept_alternative_sha256.length) {
   throw new Error('Empreinte dupliquée dans l’audit des alternatives');
 }
-const removedComplementHashes = new Set(complementAudit.moved_to_reserve_sha256);
-if (removedComplementHashes.size !== complementAudit.moved_to_reserve_sha256.length) {
+const historicalRemovedComplementHashes = new Set(complementAudit.moved_to_reserve_sha256);
+if (historicalRemovedComplementHashes.size !== complementAudit.moved_to_reserve_sha256.length) {
   throw new Error('Empreinte dupliquée dans l’audit des compléments');
 }
+const postMergeRemovedComplementHashes = new Set(postMergeComplementAudit.decisions
+  .filter((decision) => decision.action === 'reserve')
+  .map((decision) => decision.source_sha256));
+const removedComplementHashes = new Set([
+  ...historicalRemovedComplementHashes,
+  ...postMergeRemovedComplementHashes,
+]);
 const complementPrimaryOverrides = new Map();
 for (const override of complementAudit.primary_overrides) {
   if (complementPrimaryOverrides.has(override.path)) {
@@ -202,6 +222,7 @@ let appliedPrimaryCorrections = 0;
 let keptReplacedPrimaries = 0;
 let appliedFinalPrimaryCorrections = 0;
 let appliedPostMergePrimaryCorrections = 0;
+const appliedPostMergeComplementHashes = new Set();
 for (const subject of eligible) {
   const reviewedCards = subject.cards.map((card) => {
     const route = routeByHash.get(card.source_sha256);
@@ -311,9 +332,17 @@ for (const subject of eligible) {
     .sort((left, right) => right.score - left.score || compare(left.title, right.title));
   const automaticPrimary = rankedWinners[0];
   const originalComplements = rankedWinners.slice(1);
-  auditedComplements += originalComplements.filter((card) => reviewedComplementHashes.has(card.source_sha256)).length;
+  for (const card of originalComplements) {
+    const decision = postMergeComplementDecisions.get(card.source_sha256);
+    if (!decision) continue;
+    if (decision.path !== subject.path) {
+      throw new Error(`Complément post-fusion rattaché au mauvais sujet : ${card.source_sha256}`);
+    }
+    appliedPostMergeComplementHashes.add(card.source_sha256);
+  }
+  auditedComplements += originalComplements.filter((card) => historicalReviewedComplementHashes.has(card.source_sha256)).length;
   pendingComplements += originalComplements.filter((card) => !reviewedComplementHashes.has(card.source_sha256)).length;
-  movedComplements += originalComplements.filter((card) => removedComplementHashes.has(card.source_sha256)).length;
+  movedComplements += originalComplements.filter((card) => historicalRemovedComplementHashes.has(card.source_sha256)).length;
   const primaryOverride = complementPrimaryOverrides.get(subject.path);
   const postMergePrimaryDecision = postMergePrimaryDecisions.get(subject.path);
   const primary = postMergePrimaryDecision
@@ -404,12 +433,12 @@ if (auditedAlternatives > alternativeAudit.scope.alternatives
   || keptAlternatives > keptAlternativeHashes.size) {
   throw new Error('L’audit historique des alternatives a été surcompté');
 }
-if (reviewedComplementHashes.size !== complementAudit.scope.complements
+if (historicalReviewedComplementHashes.size !== complementAudit.scope.complements
   || auditedComplements > complementAudit.scope.complements) {
   throw new Error(`Périmètre de l’audit des compléments incohérent : ${auditedComplements} compléments retrouvés`);
 }
-if (movedComplements > removedComplementHashes.size) {
-  throw new Error(`${removedComplementHashes.size} compléments à réserver au maximum, ${movedComplements} appliqués`);
+if (movedComplements > historicalRemovedComplementHashes.size) {
+  throw new Error(`${historicalRemovedComplementHashes.size} compléments à réserver au maximum, ${movedComplements} appliqués`);
 }
 if (appliedPrimaryCorrections !== complementAudit.primary_overrides.length) {
   throw new Error(`${complementAudit.primary_overrides.length} corrections principales attendues, ${appliedPrimaryCorrections} appliquées`);
@@ -450,6 +479,30 @@ for (const decision of postMergePrimaryAudit.decisions) {
     throw new Error(`Décision principale post-fusion non appliquée : ${decision.path}`);
   }
 }
+const postMergeComplementActionCounts = Object.fromEntries(
+  ['keep', 'reserve', 'promoted-to-primary'].map((action) => [
+    action,
+    postMergeComplementAudit.decisions.filter((decision) => decision.action === action).length,
+  ]),
+);
+if (postMergeComplementAudit.decisions.length !== postMergeComplementAudit.scope.complements
+  || appliedPostMergeComplementHashes.size !== postMergeComplementAudit.scope.complements
+  || new Set(postMergeComplementAudit.decisions.map((decision) => decision.path)).size !== postMergeComplementAudit.scope.subjects
+  || postMergeComplementActionCounts.keep !== postMergeComplementAudit.kept
+  || postMergeComplementActionCounts.reserve !== postMergeComplementAudit.moved_to_reserve
+  || postMergeComplementActionCounts['promoted-to-primary'] !== postMergeComplementAudit.promoted_to_primary) {
+  throw new Error('Périmètre de l’audit post-fusion des compléments incohérent');
+}
+for (const decision of postMergeComplementAudit.decisions) {
+  const selection = selections.find((item) => item.path === decision.path);
+  const expectedCards = decision.action === 'keep' ? selection?.complements
+    : decision.action === 'reserve' ? selection?.reserve
+      : decision.action === 'promoted-to-primary' ? [selection?.primary]
+        : null;
+  if (!expectedCards?.some((card) => card?.source_sha256 === decision.source_sha256)) {
+    throw new Error(`Décision de complément post-fusion non appliquée : ${decision.source_sha256}`);
+  }
+}
 for (const key of reviewOverrides.keys()) {
   if (!reviewedAngles.some((item) => reviewKey(item.subject, item.angle) === key)) {
     throw new Error(`Override non appliqué : ${key.replace('\0', ' / ')}`);
@@ -488,6 +541,10 @@ const counts = {
   pending_complements: pendingComplements,
   kept_after_complement_audit: auditedComplements - movedComplements,
   moved_to_reserve_after_complement_audit: movedComplements,
+  audited_post_merge_complements: appliedPostMergeComplementHashes.size,
+  kept_after_post_merge_complement_audit: postMergeComplementActionCounts.keep,
+  moved_to_reserve_after_post_merge_complement_audit: postMergeComplementActionCounts.reserve,
+  promoted_after_post_merge_complement_audit: postMergeComplementActionCounts['promoted-to-primary'],
   primary_corrections_after_complement_audit: appliedPrimaryCorrections,
   replaced_primaries_kept_as_complements: keptReplacedPrimaries,
   audited_primary_cards: selections.filter((selection) => selection.primary_review === 'reviewed').length,
@@ -618,6 +675,17 @@ const output = {
     corrected: appliedPostMergePrimaryCorrections,
     factual_validation: false,
   },
+  post_merge_complement_audit: {
+    source: path.relative(root, postMergeComplementAuditPath).replaceAll('\\', '/'),
+    contact_sheets: postMergeComplementAudit.scope.contact_sheets,
+    subjects_reviewed: postMergeComplementAudit.scope.subjects,
+    complements_reviewed: appliedPostMergeComplementHashes.size,
+    kept: postMergeComplementActionCounts.keep,
+    moved_to_reserve: postMergeComplementActionCounts.reserve,
+    promoted_to_primary: postMergeComplementActionCounts['promoted-to-primary'],
+    pending: pendingComplements,
+    factual_validation: false,
+  },
   visual_spot_checks: visualSpotChecks,
   totals: counts,
   domains,
@@ -687,6 +755,13 @@ const markdown = [
   `${postMergePrimaryAudit.confirmed} sont confirmées et ${appliedPostMergePrimaryCorrections} sont remplacées par une meilleure porte d’entrée générale.`,
   'Le fichier `docs/content/draft-card-post-merge-primary-audit.json` conserve chaque décision et son motif.',
   '',
+  '## Revue des compléments après fusion',
+  '',
+  `${appliedPostMergeComplementHashes.size} compléments apparus après les fusions ont été comparés à leur principale sur ${postMergeComplementAudit.scope.contact_sheets} planches.`,
+  `${postMergeComplementActionCounts.keep} restent comme angles distincts, ${postMergeComplementActionCounts.reserve} passent en réserve et ${postMergeComplementActionCounts['promoted-to-primary']} avaient déjà été promus pendant la revue des principales.`,
+  `${pendingComplements} complément reste à comparer. Cette passe ne valide pas les faits scientifiques ni les chiffres.`,
+  'Le fichier `docs/content/draft-card-post-merge-complement-audit.json` conserve chaque décision par empreinte.',
+  '',
   '### Contrôles visuels initiaux',
   '',
   '| Sujet | Fiches rouvertes | Conclusion |',
@@ -709,6 +784,7 @@ const markdown = [
   `| Sous-angles à revoir après fusion | ${counts.pending_review_angles} |`,
   `| Alternatives conservées / passées en réserve | ${counts.kept_after_alternative_audit} / ${counts.moved_to_reserve_after_alternative_audit} |`,
   `| Compléments audités / conservés / passés en réserve | ${counts.audited_complements} / ${counts.kept_after_complement_audit} / ${counts.moved_to_reserve_after_complement_audit} |`,
+  `| Compléments post-fusion conservés / passés en réserve / promus | ${counts.kept_after_post_merge_complement_audit} / ${counts.moved_to_reserve_after_post_merge_complement_audit} / ${counts.promoted_after_post_merge_complement_audit} |`,
   `| Alternatives / compléments à revoir après fusion | ${counts.pending_alternatives} / ${counts.pending_complements} |`,
   `| Principales corrigées pendant l’audit des compléments | ${counts.primary_corrections_after_complement_audit} |`,
   `| Principales actuelles revues / à revoir | ${counts.audited_primary_cards} / ${counts.pending_primary_cards} |`,
