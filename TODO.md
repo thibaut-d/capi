@@ -292,11 +292,13 @@ recommencer ni déplacer deux fois la même image.
    à classer se réconcilient.
 10. [~] *(2026-10-13 : inventaire exhaustif généré dans
     [draft-card-selection-inventory.md](docs/content/draft-card-selection-inventory.md) et sa version
-    JSON — 2 433 fiches, 1 267 sujets, 296 dossiers existants, 971 nouveaux sujets candidats,
-    427 sujets à variantes, 73 fiches évidentes, 3 hors sujet et 215 regroupements audités ;
+    JSON — après consolidation : 2 433 fiches, 1 222 sujets, 296 dossiers existants, 926 nouveaux
+    sujets candidats, 432 sujets à variantes, 73 fiches évidentes, 3 hors sujet et 215
+    regroupements audités ;
     réconciliation de 2 433 empreintes et génération reproductible vertes. Présélection ajoutée dans
-    [draft-card-preselection.md](docs/content/draft-card-preselection.md) et sa version JSON : 417
-    sujets à variantes, 1 570 fiches comparées, 976 références en liste courte et 594 en réserve ;
+    [draft-card-preselection.md](docs/content/draft-card-preselection.md) et sa version JSON : après
+    consolidation, 421 sujets à variantes, 1 618 fiches comparées, 838 références en liste
+    courte et 780 en réserve ;
     seconde passe massive des 167 sujets à faible confiance sur 38 planches, soit 181 sous-angles
     et 420 finalistes comparés : 159 choix confirmés, 22 corrigés et 0 faible confiance résiduelle.
     Audit exhaustif des 239 alternatives quasi ex æquo : 100 variantes gardées pour leur apport
@@ -314,11 +316,16 @@ recommencer ni déplacer deux fois la même image.
     [draft-card-new-subject-audit.md](docs/content/draft-card-new-subject-audit.md) et sa version JSON.
     Consolidation des 194 rattachements : 186 confirmés vers 148 groupes canoniques, 8 propositions
     rejetées car elles confondaient quatre questions utilisateur distinctes ; 113 groupes sont déjà
-    réunis dans un dossier, 35 demanderont une fusion de dossiers et 2 nouvelles cibles de collection.
+    réunis dans un dossier ; les 35 autres groupes ont été fusionnés le 2026-10-14, avec
+    47 anciens chemins retirés, 178 fichiers déplacés, 59 routes réécrites et 2 nouvelles
+    cibles de collection créées. Les jugements historiques sont désormais rattachés aux
+    empreintes : 1 sous-angle, 2 alternatives, 42 compléments et 17 principales issus des fusions
+    restent explicitement à revoir, sans validation héritée artificiellement.
     Cibles complètes et arbitrages consignés dans
     [draft-card-merge-consolidation.md](docs/content/draft-card-merge-consolidation.md) et sa version
-    JSON. Aucun fichier déplacé ou supprimé pendant les travaux parallèles sur `sources/guide`.
-    Reste le gate complet, différé pendant les travaux parallèles.)*
+    JSON, avec le journal d’application dans
+    [draft-card-folder-merges.json](docs/content/draft-card-folder-merges.json). Reste le gate complet,
+    différé pendant les travaux parallèles.)*
     **Remettre au propriétaire l'inventaire de sélection** par sujet : nombre de variantes,
     mini-résumé des différences, signalement des fiches évidentes, regroupements proposés et
     nouveaux sujets. La sélection des meilleures fiches vient ensuite ; elle n'est pas faite au

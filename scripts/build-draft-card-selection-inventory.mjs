@@ -202,7 +202,7 @@ const queues = {
 const groupingCounts = counter(routing.group_decisions.map((decision) => decision.action));
 const inventory = {
   version: 1,
-  generated: '2026-10-13',
+  generated: '2026-10-14',
   batch,
   note: 'Inventaire de présélection : il compare les brouillons mais ne valide ni leurs faits ni une fiche gagnante.',
   totals: {
@@ -226,7 +226,7 @@ const inventory = {
   subjects,
 };
 
-if (inventory.totals.cards !== 2433 || inventory.totals.subjects !== 1267) {
+if (inventory.totals.cards !== 2433 || inventory.totals.subjects !== routing.final_targets) {
   throw new Error(`Réconciliation invalide : ${inventory.totals.cards} fiches, ${inventory.totals.subjects} sujets`);
 }
 

@@ -1,14 +1,14 @@
 # Consolidation des 194 regroupements
 
-Décision d’architecture du 2026-10-14. Aucun fichier source n’est déplacé pendant les travaux parallèles sur `sources/guide`.
+Décision d’architecture du 2026-10-14. Les 35 fusions de dossiers ont été appliquées le même jour ; le détail est conservé dans `docs/content/draft-card-folder-merges.json`.
 
 ## Résultat
 
 - 194 propositions examinées : 186 confirmées et 8 rejetées ;
 - 148 groupes canoniques ;
 - 113 groupes déjà réunis dans un seul dossier ;
-- 35 groupes demanderont une fusion de dossiers ;
-- 2 nouvelles cibles devront être créées.
+- 35 groupes ont été fusionnés ;
+- 2 nouvelles cibles ont été créées.
 
 ## Faux rapprochements écartés
 
@@ -171,7 +171,7 @@ Décision d’architecture du 2026-10-14. Aucun fichier source n’est déplacé
 | 29-botanique/taille-plants | 2 | 3 | new-folder | merge-folders-later | 29-botanique/taille-plants · collections/taille-plants-piment |
 | 31-a-propos-de-ce-guide/donnees-evaluations | 1 | 2 | new-folder | already-in-one-folder | 31-a-propos-de-ce-guide/donnees-evaluations |
 | 31-a-propos-de-ce-guide/provenance-information | 1 | 2 | new-folder | already-in-one-folder | 31-a-propos-de-ce-guide/provenance-information |
-| collections/choix-varietes | 5 | 5 | create-page | merge-folders-later | collections/choisir-piment-espace · collections/choisir-variete-climat · collections/choisir-variete-setup · collections/compromis-choix-variete · collections/shortlist-varietes |
-| collections/collection-faible-lumiere | 2 | 2 | create-page | merge-folders-later | collections/piments-faible-lumiere · collections/piments-tolerants-ombre |
+| collections/choix-varietes | 6 | 5 | created-by-merge | merge-folders-later | collections/choisir-piment-espace · collections/choisir-variete-climat · collections/choisir-variete-setup · collections/choix-varietes · collections/compromis-choix-variete · collections/shortlist-varietes |
+| collections/collection-faible-lumiere | 3 | 2 | created-by-merge | merge-folders-later | collections/collection-faible-lumiere · collections/piments-faible-lumiere · collections/piments-tolerants-ombre |
 | collections/collection-lampes-horticoles | 2 | 2 | new-folder | merge-folders-later | collections/catalogue-lampes-horticoles · collections/collection-lampes-horticoles |
 | collections/collection-precocite | 2 | 4 | new-folder | merge-folders-later | collections/collection-precocite · collections/duree-cycle-varietes |

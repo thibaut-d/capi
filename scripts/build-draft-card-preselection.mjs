@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const inventoryPath = path.join(root, 'docs', 'content', 'draft-card-selection-inventory.json');
 const routingPath = path.join(root, 'docs', 'content', 'draft-card-routing.json');
+const consolidationPath = path.join(root, 'docs', 'content', 'draft-card-merge-consolidation.json');
 const reviewPath = path.join(root, 'docs', 'content', 'draft-card-preselection-review.json');
 const alternativeAuditPath = path.join(root, 'docs', 'content', 'draft-card-alternative-audit.json');
 const complementAuditPath = path.join(root, 'docs', 'content', 'draft-card-complement-audit.json');
@@ -103,10 +104,36 @@ function scoreCard(card) {
 
 const inventory = JSON.parse(fs.readFileSync(inventoryPath, 'utf8'));
 const routing = JSON.parse(fs.readFileSync(routingPath, 'utf8'));
+const consolidation = JSON.parse(fs.readFileSync(consolidationPath, 'utf8'));
 const review = JSON.parse(fs.readFileSync(reviewPath, 'utf8'));
 const alternativeAudit = JSON.parse(fs.readFileSync(alternativeAuditPath, 'utf8'));
 const complementAudit = JSON.parse(fs.readFileSync(complementAuditPath, 'utf8'));
 const primaryAudit = JSON.parse(fs.readFileSync(primaryAuditPath, 'utf8'));
+const canonicalPathByMember = new Map();
+for (const group of consolidation.groups.filter((item) => item.consolidation === 'merge-folders-later')) {
+  for (const member of group.member_paths) canonicalPathByMember.set(member, group.canonical_path);
+}
+const reviewAngleKey = (subjectPath, angle) => `${subjectPath}\0${angle}`;
+const reviewedAngleRecords = new Map();
+for (const item of review.reviewed_angles) {
+  const key = reviewAngleKey(canonicalPathByMember.get(item.path) ?? item.path, item.angle);
+  if (!reviewedAngleRecords.has(key)) reviewedAngleRecords.set(key, []);
+  reviewedAngleRecords.get(key).push(item);
+}
+const reviewedAlternativeHashes = new Set(alternativeAudit.reviewed_alternative_sha256);
+const reviewedComplementHashes = new Set(complementAudit.reviewed_complement_sha256);
+const reviewedPrimaryHashes = new Set(primaryAudit.reviewed_primary_sha256);
+const inventoryHashes = new Set(inventory.subjects.flatMap((subject) =>
+  subject.cards.map((card) => card.source_sha256)));
+for (const [label, hashes] of [
+  ['alternative revue', reviewedAlternativeHashes],
+  ['complément revu', reviewedComplementHashes],
+  ['principale revue', reviewedPrimaryHashes],
+]) {
+  for (const hash of hashes) {
+    if (!inventoryHashes.has(hash)) throw new Error(`${label} absente de l’inventaire : ${hash}`);
+  }
+}
 const keptAlternativeHashes = new Set(alternativeAudit.kept_alternative_sha256);
 if (keptAlternativeHashes.size !== alternativeAudit.kept_alternative_sha256.length) {
   throw new Error('Empreinte dupliquée dans l’audit des alternatives');
@@ -150,13 +177,16 @@ for (const route of routing.routes) {
 const eligible = inventory.subjects.filter(
   (subject) => subject.card_count > 1 && (subject.editorial_values.utile ?? 0) > 0,
 );
-if (eligible.length !== 417) throw new Error(`417 sujets attendus, ${eligible.length} trouvés`);
+if (eligible.length !== 421) throw new Error(`421 sujets attendus, ${eligible.length} trouvés`);
 
 const selections = [];
 const reviewedAngles = [];
+const pendingReviewAngles = [];
 let auditedAlternatives = 0;
 let keptAlternatives = 0;
+let pendingAlternatives = 0;
 let auditedComplements = 0;
+let pendingComplements = 0;
 let movedComplements = 0;
 let appliedPrimaryCorrections = 0;
 let keptReplacedPrimaries = 0;
@@ -188,6 +218,10 @@ for (const subject of eligible) {
     const margin = cards.length > 1 ? round(automaticWinner.score - cards[1].score) : null;
     const automaticConfidence = cards.length === 1 ? 'unique' : margin > 5 ? 'high' : margin > 2 ? 'medium' : 'low';
     const finalists = cards.filter((card) => automaticWinner.score - card.score <= 2);
+    const angleReviewRecords = reviewedAngleRecords.get(reviewAngleKey(subject.path, angle)) ?? [];
+    const reviewedFinalistHashes = new Set(angleReviewRecords.flatMap((item) => item.reviewed_finalist_sha256));
+    const reviewComplete = angleReviewRecords.length === 1
+      && finalists.every((card) => reviewedFinalistHashes.has(card.source_sha256));
     const override = reviewOverrides.get(reviewKey(subject.subject, angle));
     if (override && automaticConfidence !== 'low') {
       throw new Error(`Override hors confiance basse : ${subject.subject} / ${angle}`);
@@ -197,23 +231,28 @@ for (const subject of eligible) {
       : automaticWinner;
     if (!winner) throw new Error(`Sélection revue absente des finalistes : ${subject.subject} / ${angle}`);
     const candidateAlternatives = finalists.filter((card) => card.source_sha256 !== winner.source_sha256);
-    const alternatives = candidateAlternatives.filter((card) => keptAlternativeHashes.has(card.source_sha256));
-    const auditedHere = automaticConfidence === 'low' && alternativeAudit.all_alternatives_reviewed;
+    const alternatives = candidateAlternatives.filter((card) => keptAlternativeHashes.has(card.source_sha256)
+      || !reviewedAlternativeHashes.has(card.source_sha256));
+    const auditedHere = automaticConfidence === 'low' && reviewComplete
+      && alternativeAudit.all_alternatives_reviewed;
     if (auditedHere) {
-      auditedAlternatives += candidateAlternatives.length;
-      keptAlternatives += alternatives.length;
+      auditedAlternatives += candidateAlternatives.filter((card) => reviewedAlternativeHashes.has(card.source_sha256)).length;
+      keptAlternatives += alternatives.filter((card) => keptAlternativeHashes.has(card.source_sha256)).length;
     }
-    const confidence = automaticConfidence === 'low' && review.all_low_confidence_angles_reviewed
+    pendingAlternatives += candidateAlternatives
+      .filter((card) => !reviewedAlternativeHashes.has(card.source_sha256)).length;
+    const confidence = automaticConfidence === 'low' && reviewComplete && review.all_low_confidence_angles_reviewed
       ? 'reviewed'
       : automaticConfidence;
     if (automaticConfidence === 'low') {
-      reviewedAngles.push({
+      const reviewItem = {
         path: subject.path,
         subject: subject.subject,
         angle,
         finalists: finalists.length,
         changed: winner.source_sha256 !== automaticWinner.source_sha256,
-      });
+      };
+      (reviewComplete ? reviewedAngles : pendingReviewAngles).push(reviewItem);
     }
     angleSelections.push({
       angle,
@@ -261,7 +300,8 @@ for (const subject of eligible) {
     .sort((left, right) => right.score - left.score || compare(left.title, right.title));
   const automaticPrimary = rankedWinners[0];
   const originalComplements = rankedWinners.slice(1);
-  auditedComplements += originalComplements.length;
+  auditedComplements += originalComplements.filter((card) => reviewedComplementHashes.has(card.source_sha256)).length;
+  pendingComplements += originalComplements.filter((card) => !reviewedComplementHashes.has(card.source_sha256)).length;
   movedComplements += originalComplements.filter((card) => removedComplementHashes.has(card.source_sha256)).length;
   const primaryOverride = complementPrimaryOverrides.get(subject.path);
   const primary = primaryOverride
@@ -317,38 +357,35 @@ for (const subject of eligible) {
     alternatives: alternativeCards,
     reserve: reserveCards,
     angle_selections: angleSelections,
+    primary_review: reviewedPrimaryHashes.has(primary.source_sha256) ? 'reviewed' : 'pending',
   });
 }
 
 const reviewedSubjects = new Set(reviewedAngles.map((angle) => angle.path));
 const reviewedFinalists = reviewedAngles.reduce((sum, angle) => sum + angle.finalists, 0);
 const changedAngles = reviewedAngles.filter((angle) => angle.changed).length;
-if (reviewedSubjects.size !== review.scope.subjects
-  || reviewedAngles.length !== review.scope.angles
-  || reviewedFinalists !== review.scope.finalists) {
-  throw new Error(`Périmètre de revue incohérent : ${reviewedSubjects.size} sujets, ${reviewedAngles.length} angles, ${reviewedFinalists} finalistes`);
+const historicalReviewedFinalists = review.reviewed_angles
+  .reduce((sum, item) => sum + item.reviewed_finalist_sha256.length, 0);
+if (review.reviewed_angles.length !== review.scope.angles
+  || historicalReviewedFinalists !== review.scope.finalists) {
+  throw new Error('Manifeste historique de la revue à faible confiance incohérent');
 }
-if (reviewedSubjects.size !== alternativeAudit.scope.subject_entries
-  || new Set(reviewedAngles.map((angle) => angle.subject)).size !== alternativeAudit.scope.unique_subject_slugs
-  || reviewedAngles.length !== alternativeAudit.scope.angles) {
-  throw new Error('Périmètre de l’audit des alternatives incohérent');
+if (reviewedAlternativeHashes.size !== alternativeAudit.scope.alternatives) {
+  throw new Error('Manifeste historique de l’audit des alternatives incohérent');
 }
 if (changedAngles !== review.overrides.length) {
   throw new Error(`${review.overrides.length} overrides attendus, ${changedAngles} changements appliqués`);
 }
-if (auditedAlternatives !== alternativeAudit.scope.alternatives) {
-  throw new Error(`${alternativeAudit.scope.alternatives} alternatives attendues dans l’audit, ${auditedAlternatives} trouvées`);
+if (auditedAlternatives > alternativeAudit.scope.alternatives
+  || keptAlternatives > keptAlternativeHashes.size) {
+  throw new Error('L’audit historique des alternatives a été surcompté');
 }
-if (keptAlternatives !== keptAlternativeHashes.size) {
-  throw new Error(`${keptAlternativeHashes.size} alternatives conservées attendues, ${keptAlternatives} appliquées`);
+if (reviewedComplementHashes.size !== complementAudit.scope.complements
+  || auditedComplements > complementAudit.scope.complements) {
+  throw new Error(`Périmètre de l’audit des compléments incohérent : ${auditedComplements} compléments retrouvés`);
 }
-const complementSubjects = selections.filter((selection) => selection.angle_selections.length > 1).length;
-if (complementSubjects !== complementAudit.scope.subjects
-  || auditedComplements !== complementAudit.scope.complements) {
-  throw new Error(`Périmètre de l’audit des compléments incohérent : ${complementSubjects} sujets, ${auditedComplements} compléments`);
-}
-if (movedComplements !== removedComplementHashes.size) {
-  throw new Error(`${removedComplementHashes.size} compléments à réserver attendus, ${movedComplements} appliqués`);
+if (movedComplements > removedComplementHashes.size) {
+  throw new Error(`${removedComplementHashes.size} compléments à réserver au maximum, ${movedComplements} appliqués`);
 }
 if (appliedPrimaryCorrections !== complementAudit.primary_overrides.length) {
   throw new Error(`${complementAudit.primary_overrides.length} corrections principales attendues, ${appliedPrimaryCorrections} appliquées`);
@@ -356,9 +393,8 @@ if (appliedPrimaryCorrections !== complementAudit.primary_overrides.length) {
 if (appliedFinalPrimaryCorrections !== primaryAudit.primary_overrides.length) {
   throw new Error(`${primaryAudit.primary_overrides.length} corrections finales attendues, ${appliedFinalPrimaryCorrections} appliquées`);
 }
-if (primaryAudit.scope.subjects !== eligible.length
-  || primaryAudit.scope.primary_cards !== eligible.length
-  || primaryAudit.confirmed + primaryAudit.corrected !== eligible.length
+if (reviewedPrimaryHashes.size !== primaryAudit.scope.primary_cards
+  || primaryAudit.confirmed + primaryAudit.corrected !== primaryAudit.scope.primary_cards
   || primaryAudit.corrected !== primaryAudit.primary_overrides.length
   || !primaryAudit.all_primary_cards_reviewed) {
   throw new Error('Périmètre de l’audit final des principales incohérent');
@@ -404,17 +440,21 @@ const counts = {
   low_confidence_subjects: selections.filter((selection) => selection.confidence === 'low').length,
   reviewed_angles: reviewedAngles.length,
   reviewed_finalists: reviewedFinalists,
+  pending_review_angles: pendingReviewAngles.length,
   changed_after_review: changedAngles,
   confirmed_after_review: reviewedAngles.length - changedAngles,
   audited_alternatives: auditedAlternatives,
   kept_after_alternative_audit: keptAlternatives,
+  pending_alternatives: pendingAlternatives,
   moved_to_reserve_after_alternative_audit: auditedAlternatives - keptAlternatives,
   audited_complements: auditedComplements,
+  pending_complements: pendingComplements,
   kept_after_complement_audit: auditedComplements - movedComplements,
   moved_to_reserve_after_complement_audit: movedComplements,
   primary_corrections_after_complement_audit: appliedPrimaryCorrections,
   replaced_primaries_kept_as_complements: keptReplacedPrimaries,
-  audited_primary_cards: primaryAudit.scope.primary_cards,
+  audited_primary_cards: selections.filter((selection) => selection.primary_review === 'reviewed').length,
+  pending_primary_cards: selections.filter((selection) => selection.primary_review === 'pending').length,
   confirmed_after_primary_audit: primaryAudit.confirmed,
   corrected_after_primary_audit: appliedFinalPrimaryCorrections,
 };
@@ -462,7 +502,7 @@ const visualSpotChecks = [
   },
 ];
 
-if (counts.compared_cards !== 1570) throw new Error(`1 570 fiches attendues, ${counts.compared_cards} trouvées`);
+if (counts.compared_cards !== 1618) throw new Error(`1 618 fiches attendues, ${counts.compared_cards} trouvées`);
 if (counts.shortlist_unique_cards + counts.reserve_cards !== counts.compared_cards) {
   throw new Error('La présélection ne réconcilie pas la liste courte et la réserve.');
 }
@@ -497,6 +537,7 @@ const output = {
     finalists: reviewedFinalists,
     confirmed: reviewedAngles.length - changedAngles,
     changed: changedAngles,
+    pending_angles: pendingReviewAngles.length,
     factual_validation: false,
   },
   alternative_audit: {
@@ -505,6 +546,7 @@ const output = {
     alternatives_reviewed: auditedAlternatives,
     kept: keptAlternatives,
     moved_to_reserve: auditedAlternatives - keptAlternatives,
+    pending: pendingAlternatives,
     additional_winner_corrections: alternativeAudit.additional_winner_corrections,
     factual_validation: false,
   },
@@ -514,6 +556,7 @@ const output = {
     complements_reviewed: auditedComplements,
     kept: auditedComplements - movedComplements,
     moved_to_reserve: movedComplements,
+    pending: pendingComplements,
     primary_corrections: appliedPrimaryCorrections,
     replaced_primaries_kept_as_complements: keptReplacedPrimaries,
     factual_validation: false,
@@ -521,7 +564,9 @@ const output = {
   primary_audit: {
     source: path.relative(root, primaryAuditPath).replaceAll('\\', '/'),
     contact_sheets: primaryAudit.scope.contact_sheets,
-    primary_cards_reviewed: primaryAudit.scope.primary_cards,
+    historical_primary_cards_reviewed: primaryAudit.scope.primary_cards,
+    current_primary_cards_reviewed: counts.audited_primary_cards,
+    pending: counts.pending_primary_cards,
     confirmed: primaryAudit.confirmed,
     corrected: appliedFinalPrimaryCorrections,
     retained_with_caveats: primaryAudit.retained_with_caveats.length,
@@ -556,6 +601,7 @@ const markdown = [
   `${reviewedSubjects.size} sujets à faible confiance ont été revus sur ${review.scope.contact_sheets} planches :`,
   `${reviewedAngles.length} sous-angles et ${reviewedFinalists} finalistes comparés côte à côte.`,
   `${reviewedAngles.length - changedAngles} choix automatiques ont été confirmés et ${changedAngles} corrigés.`,
+  `${pendingReviewAngles.length} sous-angle issu des fusions reste à comparer visuellement.`,
   'Cette passe juge la lisibilité et l’utilité éditoriale ; elle ne constitue pas une validation factuelle.',
   '',
   'Le fichier `docs/content/draft-card-preselection-review.json` conserve les arbitrages et leurs motifs.',
@@ -564,6 +610,7 @@ const markdown = [
   '',
   `${auditedAlternatives} alternatives ont été comparées à leur gagnante sur les mêmes ${alternativeAudit.scope.contact_sheets} planches.`,
   `${keptAlternatives} restent en liste courte pour leur apport propre ; ${auditedAlternatives - keptAlternatives} passent en réserve car elles sont surtout redondantes.`,
+  `${pendingAlternatives} alternatives nouvelles restent en liste courte dans l’attente de cette comparaison.`,
   `${alternativeAudit.additional_winner_corrections} choix principal supplémentaire a été corrigé pendant cette passe.`,
   'Aucune image n’est déplacée ni supprimée.',
   '',
@@ -574,6 +621,7 @@ const markdown = [
   `${auditedComplements} compléments ont été comparés à leur fiche principale sur ${complementAudit.scope.contact_sheets} planches.`,
   `${auditedComplements - movedComplements} apportent un sous-angle, un protocole ou un cas d’usage distinct ; ${movedComplements} répétitions ou fiches trop pauvres passent en réserve.`,
   `${appliedPrimaryCorrections} fiches complémentaires deviennent principales ; ${keptReplacedPrimaries} anciennes principales restent utiles comme compléments.`,
+  `${pendingComplements} compléments créés par les fusions restent à comparer.`,
   '',
   'Le fichier `docs/content/draft-card-complement-audit.json` conserve les décisions par empreinte.',
   '',
@@ -581,6 +629,7 @@ const markdown = [
   '',
   `${primaryAudit.scope.primary_cards} fiches principales ont été relues sur ${primaryAudit.scope.contact_sheets} planches.`,
   `${primaryAudit.confirmed} choix sont confirmés et ${appliedFinalPrimaryCorrections} principales faibles ont été remplacées par une variante plus informative.`,
+  `Après fusion, ${counts.audited_primary_cards} principales actuelles héritent directement de cette revue et ${counts.pending_primary_cards} restent à revoir.`,
   `${primaryAudit.retained_with_caveats.length} meilleure option relative reste signalée comme faible et ne doit pas inspirer un nouveau chapitre.`,
   'Aucune image n’est déplacée ni supprimée ; les anciennes principales corrigées passent en réserve.',
   '',
@@ -605,10 +654,12 @@ const markdown = [
   `| Réserve | ${counts.reserve_cards} |`,
   `| Confiance haute / moyenne / revue / basse | ${counts.high_confidence_subjects} / ${counts.medium_confidence_subjects} / ${counts.reviewed_confidence_subjects} / ${counts.low_confidence_subjects} |`,
   `| Sous-angles confirmés / corrigés après revue | ${counts.confirmed_after_review} / ${counts.changed_after_review} |`,
+  `| Sous-angles à revoir après fusion | ${counts.pending_review_angles} |`,
   `| Alternatives conservées / passées en réserve | ${counts.kept_after_alternative_audit} / ${counts.moved_to_reserve_after_alternative_audit} |`,
   `| Compléments audités / conservés / passés en réserve | ${counts.audited_complements} / ${counts.kept_after_complement_audit} / ${counts.moved_to_reserve_after_complement_audit} |`,
+  `| Alternatives / compléments à revoir après fusion | ${counts.pending_alternatives} / ${counts.pending_complements} |`,
   `| Principales corrigées pendant l’audit des compléments | ${counts.primary_corrections_after_complement_audit} |`,
-  `| Principales auditées / confirmées / corrigées | ${counts.audited_primary_cards} / ${counts.confirmed_after_primary_audit} / ${counts.corrected_after_primary_audit} |`,
+  `| Principales actuelles revues / à revoir | ${counts.audited_primary_cards} / ${counts.pending_primary_cards} |`,
   '',
   '## Répartition par domaine',
   '',

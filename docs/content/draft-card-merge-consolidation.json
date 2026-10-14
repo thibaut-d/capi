@@ -8,7 +8,7 @@
     "visual_review": 6
   },
   "method": "Chaque rattachement est résolu vers un chemin canonique complet. Les collisions de slug sont arbitrées par la question utilisateur ; quatre ressemblances lexicales sans réponse commune sont rejetées.",
-  "application": "Décision d’architecture seulement. Aucun dossier source n’est déplacé tant que les travaux parallèles sur sources/guide sont actifs.",
+  "application": "Appliquée le 2026-10-14 : 35 groupes fusionnés, 47 anciens chemins retirés et table de routage ramenée à 1 222 cibles.",
   "totals": {
     "consolidated_proposals": 186,
     "rejected_proposals": 8,
@@ -17,7 +17,8 @@
     "groups_requiring_folder_merge": 35,
     "existing_targets": 2,
     "new_targets": 144,
-    "pages_to_create": 2
+    "pages_to_create": 0,
+    "pages_created": 2
   },
   "rejected_groups": [
     {
@@ -795,7 +796,7 @@
     },
     {
       "canonical_path": "10-nutrition/interactions-nutriments",
-      "canonical_label": "Équilibrer potassium calcium et magnésium",
+      "canonical_label": "Diagnostiquer les interactions entre nutriments",
       "target_state": "new-folder",
       "proposal_count": 2,
       "member_paths": [
@@ -1179,7 +1180,7 @@
     },
     {
       "canonical_path": "15-pleine-terre-et-sol/amendements-du-sol",
-      "canonical_label": "Amendements pour améliorer le sol",
+      "canonical_label": "Amendements de surface sous paillage",
       "target_state": "new-folder",
       "proposal_count": 3,
       "member_paths": [
@@ -1238,7 +1239,7 @@
     },
     {
       "canonical_path": "16-environnements/lumiere-fenetre",
-      "canonical_label": "Comprendre le climat près d'une vitre",
+      "canonical_label": "Choisir d'abord l'endroit le plus lumineux",
       "target_state": "new-folder",
       "proposal_count": 2,
       "member_paths": [
@@ -1253,7 +1254,7 @@
     },
     {
       "canonical_path": "20-recolte-et-conservation/fin-saison",
-      "canonical_label": "Sauver la récolte en fin de saison",
+      "canonical_label": "Obtenir des fruits mûrs avant l'automne",
       "target_state": "new-folder",
       "proposal_count": 2,
       "member_paths": [
@@ -1367,7 +1368,7 @@
     },
     {
       "canonical_path": "22-securite/tri-fruits",
-      "canonical_label": "Trier un piment fendu, marqué ou moisi",
+      "canonical_label": "Distinguer fruit très mûr et moisi",
       "target_state": "new-folder",
       "proposal_count": 2,
       "member_paths": [
@@ -1665,7 +1666,7 @@
     },
     {
       "canonical_path": "25-materiel-et-equipement/reservoir-irrigation",
-      "canonical_label": "Dimensionner un réservoir d'irrigation",
+      "canonical_label": "Préparer le réservoir d'irrigation",
       "target_state": "new-folder",
       "proposal_count": 2,
       "member_paths": [
@@ -1965,7 +1966,7 @@
     },
     {
       "canonical_path": "29-botanique/anatomie-fleur",
-      "canonical_label": "Comprendre l'anatomie de la fleur de piment",
+      "canonical_label": "Anatomie de la fleur du piment",
       "target_state": "new-folder",
       "proposal_count": 2,
       "member_paths": [
@@ -1994,7 +1995,7 @@
     },
     {
       "canonical_path": "29-botanique/capsicum-pubescens",
-      "canonical_label": "Traits de Capsicum pubescens",
+      "canonical_label": "Capsicum pubescens face au froid et au gel",
       "target_state": "existing-folder",
       "proposal_count": 1,
       "member_paths": [
@@ -2096,13 +2097,14 @@
     },
     {
       "canonical_path": "collections/choix-varietes",
-      "canonical_label": "choix varietes",
-      "target_state": "create-page",
+      "canonical_label": "Choisir un piment selon l'espace",
+      "target_state": "created-by-merge",
       "proposal_count": 5,
       "member_paths": [
         "collections/choisir-piment-espace",
         "collections/choisir-variete-climat",
         "collections/choisir-variete-setup",
+        "collections/choix-varietes",
         "collections/compromis-choix-variete",
         "collections/shortlist-varietes"
       ],
@@ -2114,10 +2116,11 @@
     },
     {
       "canonical_path": "collections/collection-faible-lumiere",
-      "canonical_label": "collection faible lumiere",
-      "target_state": "create-page",
+      "canonical_label": "Collection de piments pour faible lumière",
+      "target_state": "created-by-merge",
       "proposal_count": 2,
       "member_paths": [
+        "collections/collection-faible-lumiere",
         "collections/piments-faible-lumiere",
         "collections/piments-tolerants-ombre"
       ],

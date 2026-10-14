@@ -1,0 +1,1164 @@
+{
+  "version": 1,
+  "applied": "2026-10-14",
+  "batch": "2026-10-10-downloads",
+  "source": "docs/content/draft-card-merge-consolidation.json",
+  "totals": {
+    "groups": 35,
+    "retired_paths": 47,
+    "moved_files": 178,
+    "changed_routes": 59,
+    "final_targets": 1222
+  },
+  "groups": [
+    {
+      "canonical_path": "01-bases/comparaison-milieux",
+      "retired_paths": [
+        "09-ph-et-ec/comparaison-milieux",
+        "13-living-soil-et-no-till/comparaison-milieux"
+      ],
+      "source_cards": 4
+    },
+    {
+      "canonical_path": "01-bases/conditions-culture",
+      "retired_paths": [
+        "16-environnements/conditions-culture"
+      ],
+      "source_cards": 2
+    },
+    {
+      "canonical_path": "02-graines-et-germination/conditions-germination",
+      "retired_paths": [
+        "02-graines-et-germination/humidite-germination"
+      ],
+      "source_cards": 8
+    },
+    {
+      "canonical_path": "04-racines/equilibre-air-eau-racines",
+      "retired_paths": [
+        "08-eau-et-arrosage/equilibre-air-eau-racines",
+        "13-living-soil-et-no-till/equilibre-air-eau-racines"
+      ],
+      "source_cards": 8
+    },
+    {
+      "canonical_path": "04-racines/mycorhizes",
+      "retired_paths": [
+        "13-living-soil-et-no-till/mycorhizes"
+      ],
+      "source_cards": 9
+    },
+    {
+      "canonical_path": "08-eau-et-arrosage/arroser-sans-noyer",
+      "retired_paths": [
+        "03-jeunes-plants/arroser-sans-noyer",
+        "13-living-soil-et-no-till/arroser-sans-noyer"
+      ],
+      "source_cards": 3
+    },
+    {
+      "canonical_path": "08-eau-et-arrosage/goutte-a-goutte",
+      "retired_paths": [
+        "25-materiel-et-equipement/goutte-a-goutte"
+      ],
+      "source_cards": 16
+    },
+    {
+      "canonical_path": "08-eau-et-arrosage/trop-plein-reservoir",
+      "retired_paths": [
+        "14-hydroponie/trop-plein-reservoir"
+      ],
+      "source_cards": 6
+    },
+    {
+      "canonical_path": "10-nutrition/augmentation-progressive",
+      "retired_paths": [
+        "03-jeunes-plants/augmentation-progressive"
+      ],
+      "source_cards": 2
+    },
+    {
+      "canonical_path": "10-nutrition/bases-npk",
+      "retired_paths": [
+        "10-nutrition/nutriments-majeurs"
+      ],
+      "source_cards": 6
+    },
+    {
+      "canonical_path": "10-nutrition/interactions-nutriments",
+      "retired_paths": [
+        "23-diagnostic-lire-la-plante/interactions-nutriments"
+      ],
+      "source_cards": 6
+    },
+    {
+      "canonical_path": "10-nutrition/types-fertilisation",
+      "retired_paths": [
+        "13-living-soil-et-no-till/types-fertilisation"
+      ],
+      "source_cards": 8
+    },
+    {
+      "canonical_path": "11-terreau/terreau-coco-hydro",
+      "retired_paths": [
+        "04-racines/terreau-coco-hydro",
+        "08-eau-et-arrosage/terreau-coco-hydro",
+        "16-environnements/terreau-coco-hydro"
+      ],
+      "source_cards": 15
+    },
+    {
+      "canonical_path": "13-living-soil-et-no-till/faune-sol",
+      "retired_paths": [
+        "24-maladies-ravageurs-lutte/faune-sol"
+      ],
+      "source_cards": 5
+    },
+    {
+      "canonical_path": "15-pleine-terre-et-sol/amendements-du-sol",
+      "retired_paths": [
+        "13-living-soil-et-no-till/amendements-du-sol",
+        "13-living-soil-et-no-till/amendements-surface"
+      ],
+      "source_cards": 4
+    },
+    {
+      "canonical_path": "16-environnements/lumiere-fenetre",
+      "retired_paths": [
+        "06-lumiere/lumiere-fenetre"
+      ],
+      "source_cards": 4
+    },
+    {
+      "canonical_path": "20-recolte-et-conservation/fin-saison",
+      "retired_paths": [
+        "07-temperature-humidite-et-climat/fin-saison"
+      ],
+      "source_cards": 5
+    },
+    {
+      "canonical_path": "21-cuisine/fermentation-piments",
+      "retired_paths": [
+        "21-cuisine/fermentation-lactique"
+      ],
+      "source_cards": 4
+    },
+    {
+      "canonical_path": "22-securite/tri-fruits",
+      "retired_paths": [
+        "20-recolte-et-conservation/tri-fruits"
+      ],
+      "source_cards": 2
+    },
+    {
+      "canonical_path": "23-diagnostic-lire-la-plante/diagnostic-lumiere",
+      "retired_paths": [
+        "06-lumiere/diagnostic-lumiere"
+      ],
+      "source_cards": 2
+    },
+    {
+      "canonical_path": "25-materiel-et-equipement/automatisation-irrigation",
+      "retired_paths": [
+        "08-eau-et-arrosage/automatisation-irrigation"
+      ],
+      "source_cards": 4
+    },
+    {
+      "canonical_path": "25-materiel-et-equipement/reseau-irrigation",
+      "retired_paths": [
+        "08-eau-et-arrosage/reseau-irrigation"
+      ],
+      "source_cards": 2
+    },
+    {
+      "canonical_path": "25-materiel-et-equipement/reservoir-irrigation",
+      "retired_paths": [
+        "08-eau-et-arrosage/reservoir-irrigation"
+      ],
+      "source_cards": 2
+    },
+    {
+      "canonical_path": "25-materiel-et-equipement/subirrigation",
+      "retired_paths": [
+        "08-eau-et-arrosage/subirrigation"
+      ],
+      "source_cards": 3
+    },
+    {
+      "canonical_path": "27-science-du-piquant/arome-et-piquant",
+      "retired_paths": [
+        "27-science-du-piquant/capsaicine-definition"
+      ],
+      "source_cards": 7
+    },
+    {
+      "canonical_path": "28-biologie-de-la-plante/reponses-plante",
+      "retired_paths": [
+        "28-biologie-de-la-plante/reponses-environnement"
+      ],
+      "source_cards": 2
+    },
+    {
+      "canonical_path": "28-biologie-de-la-plante/transport-eau-plante",
+      "retired_paths": [
+        "04-racines/transport-eau-plante"
+      ],
+      "source_cards": 2
+    },
+    {
+      "canonical_path": "29-botanique/anatomie-fleur",
+      "retired_paths": [
+        "18-fleurs-et-pollinisation/anatomie-fleur-piment"
+      ],
+      "source_cards": 5
+    },
+    {
+      "canonical_path": "29-botanique/capsicum-pubescens",
+      "retired_paths": [
+        "07-temperature-humidite-et-climat/capsicum-pubescens"
+      ],
+      "source_cards": 2
+    },
+    {
+      "canonical_path": "29-botanique/capsicum-sauvages",
+      "retired_paths": [
+        "28-biologie-de-la-plante/capsicum-sauvages",
+        "30-histoire/capsicum-sauvages"
+      ],
+      "source_cards": 4
+    },
+    {
+      "canonical_path": "29-botanique/taille-plants",
+      "retired_paths": [
+        "collections/taille-plants-piment"
+      ],
+      "source_cards": 3
+    },
+    {
+      "canonical_path": "collections/choix-varietes",
+      "retired_paths": [
+        "collections/choisir-piment-espace",
+        "collections/choisir-variete-climat",
+        "collections/choisir-variete-setup",
+        "collections/compromis-choix-variete",
+        "collections/shortlist-varietes"
+      ],
+      "source_cards": 5
+    },
+    {
+      "canonical_path": "collections/collection-faible-lumiere",
+      "retired_paths": [
+        "collections/piments-faible-lumiere",
+        "collections/piments-tolerants-ombre"
+      ],
+      "source_cards": 2
+    },
+    {
+      "canonical_path": "collections/collection-lampes-horticoles",
+      "retired_paths": [
+        "collections/catalogue-lampes-horticoles"
+      ],
+      "source_cards": 2
+    },
+    {
+      "canonical_path": "collections/collection-precocite",
+      "retired_paths": [
+        "collections/duree-cycle-varietes"
+      ],
+      "source_cards": 4
+    }
+  ],
+  "moves": [
+    {
+      "group": "01-bases/comparaison-milieux",
+      "from": "09-ph-et-ec/comparaison-milieux/Le tampon _ amortir les écarts aux racines (1).png",
+      "to": "01-bases/comparaison-milieux/Le tampon _ amortir les écarts aux racines (1).png"
+    },
+    {
+      "group": "01-bases/comparaison-milieux",
+      "from": "09-ph-et-ec/comparaison-milieux/le-tampon-amortir-les-ecarts-aux-racines.json",
+      "to": "01-bases/comparaison-milieux/le-tampon-amortir-les-ecarts-aux-racines.json"
+    },
+    {
+      "group": "01-bases/comparaison-milieux",
+      "from": "13-living-soil-et-no-till/comparaison-milieux/Comparatif Coco et sol vivant (1).png",
+      "to": "01-bases/comparaison-milieux/Comparatif Coco et sol vivant (1).png"
+    },
+    {
+      "group": "01-bases/comparaison-milieux",
+      "from": "13-living-soil-et-no-till/comparaison-milieux/comparatif-coco-et-sol-vivant.json",
+      "to": "01-bases/comparaison-milieux/comparatif-coco-et-sol-vivant.json"
+    },
+    {
+      "group": "01-bases/conditions-culture",
+      "from": "16-environnements/conditions-culture/image-gen-3-20261004-212739.json",
+      "to": "01-bases/conditions-culture/image-gen-3-20261004-212739.json"
+    },
+    {
+      "group": "01-bases/conditions-culture",
+      "from": "16-environnements/conditions-culture/image-gen-3(20261004-212739) (1).png",
+      "to": "01-bases/conditions-culture/image-gen-3(20261004-212739) (1).png"
+    },
+    {
+      "group": "02-graines-et-germination/conditions-germination",
+      "from": "02-graines-et-germination/humidite-germination/Germination des piments _ l’humidité idéale (1).png",
+      "to": "02-graines-et-germination/conditions-germination/Germination des piments _ l’humidité idéale (1).png"
+    },
+    {
+      "group": "02-graines-et-germination/conditions-germination",
+      "from": "02-graines-et-germination/humidite-germination/germination-des-piments-lhumidite-ideale.json",
+      "to": "02-graines-et-germination/conditions-germination/germination-des-piments-lhumidite-ideale.json"
+    },
+    {
+      "group": "02-graines-et-germination/conditions-germination",
+      "from": "02-graines-et-germination/humidite-germination/Guide visuel de la mini-serre humide (1).png",
+      "to": "02-graines-et-germination/conditions-germination/Guide visuel de la mini-serre humide (1).png"
+    },
+    {
+      "group": "02-graines-et-germination/conditions-germination",
+      "from": "02-graines-et-germination/humidite-germination/guide-visuel-de-la-mini-serre-humide.json",
+      "to": "02-graines-et-germination/conditions-germination/guide-visuel-de-la-mini-serre-humide.json"
+    },
+    {
+      "group": "02-graines-et-germination/conditions-germination",
+      "from": "02-graines-et-germination/humidite-germination/humide-pas-detrempe-le-bon-equilibre.json",
+      "to": "02-graines-et-germination/conditions-germination/humide-pas-detrempe-le-bon-equilibre.json"
+    },
+    {
+      "group": "02-graines-et-germination/conditions-germination",
+      "from": "02-graines-et-germination/humidite-germination/Humide, pas détrempé _ le bon équilibre (1).png",
+      "to": "02-graines-et-germination/conditions-germination/Humide, pas détrempé _ le bon équilibre (1).png"
+    },
+    {
+      "group": "02-graines-et-germination/conditions-germination",
+      "from": "02-graines-et-germination/humidite-germination/L’eau réveille la graine (1).png",
+      "to": "02-graines-et-germination/conditions-germination/L’eau réveille la graine (1).png"
+    },
+    {
+      "group": "02-graines-et-germination/conditions-germination",
+      "from": "02-graines-et-germination/humidite-germination/leau-reveille-la-graine.json",
+      "to": "02-graines-et-germination/conditions-germination/leau-reveille-la-graine.json"
+    },
+    {
+      "group": "04-racines/equilibre-air-eau-racines",
+      "from": "08-eau-et-arrosage/equilibre-air-eau-racines/Infographie de l’arrosage équilibré des plantes (1).png",
+      "to": "04-racines/equilibre-air-eau-racines/Infographie de l’arrosage équilibré des plantes (1).png"
+    },
+    {
+      "group": "04-racines/equilibre-air-eau-racines",
+      "from": "08-eau-et-arrosage/equilibre-air-eau-racines/infographie-de-larrosage-equilibre-des-plantes.json",
+      "to": "04-racines/equilibre-air-eau-racines/infographie-de-larrosage-equilibre-des-plantes.json"
+    },
+    {
+      "group": "04-racines/equilibre-air-eau-racines",
+      "from": "08-eau-et-arrosage/equilibre-air-eau-racines/Trop d’eau, moins d’air _ racines en difficulté (1).png",
+      "to": "04-racines/equilibre-air-eau-racines/Trop d’eau, moins d’air _ racines en difficulté (1).png"
+    },
+    {
+      "group": "04-racines/equilibre-air-eau-racines",
+      "from": "08-eau-et-arrosage/equilibre-air-eau-racines/Trop d’eau, racines étouffées (1).png",
+      "to": "04-racines/equilibre-air-eau-racines/Trop d’eau, racines étouffées (1).png"
+    },
+    {
+      "group": "04-racines/equilibre-air-eau-racines",
+      "from": "08-eau-et-arrosage/equilibre-air-eau-racines/Trop d’eau, racines étouffées(1) (1).png",
+      "to": "04-racines/equilibre-air-eau-racines/Trop d’eau, racines étouffées(1) (1).png"
+    },
+    {
+      "group": "04-racines/equilibre-air-eau-racines",
+      "from": "08-eau-et-arrosage/equilibre-air-eau-racines/trop-deau-moins-dair-racines-en-difficulte.json",
+      "to": "04-racines/equilibre-air-eau-racines/trop-deau-moins-dair-racines-en-difficulte.json"
+    },
+    {
+      "group": "04-racines/equilibre-air-eau-racines",
+      "from": "08-eau-et-arrosage/equilibre-air-eau-racines/trop-deau-racines-etouffees-1.json",
+      "to": "04-racines/equilibre-air-eau-racines/trop-deau-racines-etouffees-1.json"
+    },
+    {
+      "group": "04-racines/equilibre-air-eau-racines",
+      "from": "08-eau-et-arrosage/equilibre-air-eau-racines/trop-deau-racines-etouffees.json",
+      "to": "04-racines/equilibre-air-eau-racines/trop-deau-racines-etouffees.json"
+    },
+    {
+      "group": "04-racines/equilibre-air-eau-racines",
+      "from": "13-living-soil-et-no-till/equilibre-air-eau-racines/Air et eau _ un sol vivant (1).png",
+      "to": "04-racines/equilibre-air-eau-racines/Air et eau _ un sol vivant (1).png"
+    },
+    {
+      "group": "04-racines/equilibre-air-eau-racines",
+      "from": "13-living-soil-et-no-till/equilibre-air-eau-racines/air-et-eau-un-sol-vivant.json",
+      "to": "04-racines/equilibre-air-eau-racines/air-et-eau-un-sol-vivant.json"
+    },
+    {
+      "group": "04-racines/mycorhizes",
+      "from": "13-living-soil-et-no-till/mycorhizes/Ce qui freine les mycorhizes (1).png",
+      "to": "04-racines/mycorhizes/Ce qui freine les mycorhizes (1).png"
+    },
+    {
+      "group": "04-racines/mycorhizes",
+      "from": "13-living-soil-et-no-till/mycorhizes/ce-qui-freine-les-mycorhizes.json",
+      "to": "04-racines/mycorhizes/ce-qui-freine-les-mycorhizes.json"
+    },
+    {
+      "group": "04-racines/mycorhizes",
+      "from": "13-living-soil-et-no-till/mycorhizes/Favoriser les mycorhizes du piment (1).png",
+      "to": "04-racines/mycorhizes/Favoriser les mycorhizes du piment (1).png"
+    },
+    {
+      "group": "04-racines/mycorhizes",
+      "from": "13-living-soil-et-no-till/mycorhizes/favoriser-les-mycorhizes-du-piment.json",
+      "to": "04-racines/mycorhizes/favoriser-les-mycorhizes-du-piment.json"
+    },
+    {
+      "group": "04-racines/mycorhizes",
+      "from": "13-living-soil-et-no-till/mycorhizes/Guide illustré pour mycorhizer un piment (1).png",
+      "to": "04-racines/mycorhizes/Guide illustré pour mycorhizer un piment (1).png"
+    },
+    {
+      "group": "04-racines/mycorhizes",
+      "from": "13-living-soil-et-no-till/mycorhizes/Guide pour choisir un inoculant végétal (1).png",
+      "to": "04-racines/mycorhizes/Guide pour choisir un inoculant végétal (1).png"
+    },
+    {
+      "group": "04-racines/mycorhizes",
+      "from": "13-living-soil-et-no-till/mycorhizes/guide-illustre-pour-mycorhizer-un-piment.json",
+      "to": "04-racines/mycorhizes/guide-illustre-pour-mycorhizer-un-piment.json"
+    },
+    {
+      "group": "04-racines/mycorhizes",
+      "from": "13-living-soil-et-no-till/mycorhizes/guide-pour-choisir-un-inoculant-vegetal.json",
+      "to": "04-racines/mycorhizes/guide-pour-choisir-un-inoculant-vegetal.json"
+    },
+    {
+      "group": "08-eau-et-arrosage/arroser-sans-noyer",
+      "from": "03-jeunes-plants/arroser-sans-noyer/Arroser sans noyer _ guide des jeunes plants (1).png",
+      "to": "08-eau-et-arrosage/arroser-sans-noyer/Arroser sans noyer _ guide des jeunes plants (1).png"
+    },
+    {
+      "group": "08-eau-et-arrosage/arroser-sans-noyer",
+      "from": "03-jeunes-plants/arroser-sans-noyer/arroser-sans-noyer-guide-des-jeunes-plants.json",
+      "to": "08-eau-et-arrosage/arroser-sans-noyer/arroser-sans-noyer-guide-des-jeunes-plants.json"
+    },
+    {
+      "group": "08-eau-et-arrosage/arroser-sans-noyer",
+      "from": "13-living-soil-et-no-till/arroser-sans-noyer/Arroser sans noyer _ guide du sol vivant (1).png",
+      "to": "08-eau-et-arrosage/arroser-sans-noyer/Arroser sans noyer _ guide du sol vivant (1).png"
+    },
+    {
+      "group": "08-eau-et-arrosage/arroser-sans-noyer",
+      "from": "13-living-soil-et-no-till/arroser-sans-noyer/arroser-sans-noyer-guide-du-sol-vivant.json",
+      "to": "08-eau-et-arrosage/arroser-sans-noyer/arroser-sans-noyer-guide-du-sol-vivant.json"
+    },
+    {
+      "group": "08-eau-et-arrosage/goutte-a-goutte",
+      "from": "25-materiel-et-equipement/goutte-a-goutte/Goutte-à-goutte enterré _ guide illustré (1).png",
+      "to": "08-eau-et-arrosage/goutte-a-goutte/Goutte-à-goutte enterré _ guide illustré (1).png"
+    },
+    {
+      "group": "08-eau-et-arrosage/goutte-a-goutte",
+      "from": "25-materiel-et-equipement/goutte-a-goutte/Goutte-à-goutte sur substrat (1).png",
+      "to": "08-eau-et-arrosage/goutte-a-goutte/Goutte-à-goutte sur substrat (1).png"
+    },
+    {
+      "group": "08-eau-et-arrosage/goutte-a-goutte",
+      "from": "25-materiel-et-equipement/goutte-a-goutte/goutte-a-goutte-enterre-guide-illustre.json",
+      "to": "08-eau-et-arrosage/goutte-a-goutte/goutte-a-goutte-enterre-guide-illustre.json"
+    },
+    {
+      "group": "08-eau-et-arrosage/goutte-a-goutte",
+      "from": "25-materiel-et-equipement/goutte-a-goutte/goutte-a-goutte-sur-substrat.json",
+      "to": "08-eau-et-arrosage/goutte-a-goutte/goutte-a-goutte-sur-substrat.json"
+    },
+    {
+      "group": "08-eau-et-arrosage/goutte-a-goutte",
+      "from": "25-materiel-et-equipement/goutte-a-goutte/Guide du goutte-à-goutte au potager (1).png",
+      "to": "08-eau-et-arrosage/goutte-a-goutte/Guide du goutte-à-goutte au potager (1).png"
+    },
+    {
+      "group": "08-eau-et-arrosage/goutte-a-goutte",
+      "from": "25-materiel-et-equipement/goutte-a-goutte/Guide du goutte-à-goutte avec pompe (1).png",
+      "to": "08-eau-et-arrosage/goutte-a-goutte/Guide du goutte-à-goutte avec pompe (1).png"
+    },
+    {
+      "group": "08-eau-et-arrosage/goutte-a-goutte",
+      "from": "25-materiel-et-equipement/goutte-a-goutte/Guide goutte-à-goutte au jardin (1).png",
+      "to": "08-eau-et-arrosage/goutte-a-goutte/Guide goutte-à-goutte au jardin (1).png"
+    },
+    {
+      "group": "08-eau-et-arrosage/goutte-a-goutte",
+      "from": "25-materiel-et-equipement/goutte-a-goutte/Guide illustré de l’irrigation goutte-à-goutte (1).png",
+      "to": "08-eau-et-arrosage/goutte-a-goutte/Guide illustré de l’irrigation goutte-à-goutte (1).png"
+    },
+    {
+      "group": "08-eau-et-arrosage/goutte-a-goutte",
+      "from": "25-materiel-et-equipement/goutte-a-goutte/guide-du-goutte-a-goutte-au-potager.json",
+      "to": "08-eau-et-arrosage/goutte-a-goutte/guide-du-goutte-a-goutte-au-potager.json"
+    },
+    {
+      "group": "08-eau-et-arrosage/goutte-a-goutte",
+      "from": "25-materiel-et-equipement/goutte-a-goutte/guide-du-goutte-a-goutte-avec-pompe.json",
+      "to": "08-eau-et-arrosage/goutte-a-goutte/guide-du-goutte-a-goutte-avec-pompe.json"
+    },
+    {
+      "group": "08-eau-et-arrosage/goutte-a-goutte",
+      "from": "25-materiel-et-equipement/goutte-a-goutte/guide-goutte-a-goutte-au-jardin.json",
+      "to": "08-eau-et-arrosage/goutte-a-goutte/guide-goutte-a-goutte-au-jardin.json"
+    },
+    {
+      "group": "08-eau-et-arrosage/goutte-a-goutte",
+      "from": "25-materiel-et-equipement/goutte-a-goutte/guide-illustre-de-lirrigation-goutte-a-goutte.json",
+      "to": "08-eau-et-arrosage/goutte-a-goutte/guide-illustre-de-lirrigation-goutte-a-goutte.json"
+    },
+    {
+      "group": "08-eau-et-arrosage/trop-plein-reservoir",
+      "from": "14-hydroponie/trop-plein-reservoir/Trop-plein _ niveau d’eau maîtrisé (1).png",
+      "to": "08-eau-et-arrosage/trop-plein-reservoir/Trop-plein _ niveau d’eau maîtrisé (1).png"
+    },
+    {
+      "group": "08-eau-et-arrosage/trop-plein-reservoir",
+      "from": "14-hydroponie/trop-plein-reservoir/trop-plein-niveau-deau-maitrise.json",
+      "to": "08-eau-et-arrosage/trop-plein-reservoir/trop-plein-niveau-deau-maitrise.json"
+    },
+    {
+      "group": "10-nutrition/augmentation-progressive",
+      "from": "03-jeunes-plants/augmentation-progressive/Quand nourrir les jeunes plants _ (1).png",
+      "to": "10-nutrition/augmentation-progressive/Quand nourrir les jeunes plants _ (1).png"
+    },
+    {
+      "group": "10-nutrition/augmentation-progressive",
+      "from": "03-jeunes-plants/augmentation-progressive/quand-nourrir-les-jeunes-plants.json",
+      "to": "10-nutrition/augmentation-progressive/quand-nourrir-les-jeunes-plants.json"
+    },
+    {
+      "group": "10-nutrition/bases-npk",
+      "from": "10-nutrition/nutriments-majeurs/comprendre_les_nutriments_A4_corrige (1).png",
+      "to": "10-nutrition/bases-npk/comprendre_les_nutriments_A4_corrige (1).png"
+    },
+    {
+      "group": "10-nutrition/bases-npk",
+      "from": "10-nutrition/nutriments-majeurs/comprendre_les_nutriments_apercu (1).jpg",
+      "to": "10-nutrition/bases-npk/comprendre_les_nutriments_apercu (1).jpg"
+    },
+    {
+      "group": "10-nutrition/bases-npk",
+      "from": "10-nutrition/nutriments-majeurs/comprendre-les-nutriments-a4-corrige.json",
+      "to": "10-nutrition/bases-npk/comprendre-les-nutriments-a4-corrige.json"
+    },
+    {
+      "group": "10-nutrition/bases-npk",
+      "from": "10-nutrition/nutriments-majeurs/comprendre-les-nutriments-apercu.json",
+      "to": "10-nutrition/bases-npk/comprendre-les-nutriments-apercu.json"
+    },
+    {
+      "group": "10-nutrition/bases-npk",
+      "from": "10-nutrition/nutriments-majeurs/Guide des macronutriments NPK des piments (1).png",
+      "to": "10-nutrition/bases-npk/Guide des macronutriments NPK des piments (1).png"
+    },
+    {
+      "group": "10-nutrition/bases-npk",
+      "from": "10-nutrition/nutriments-majeurs/Guide NPK pour cultiver les piments (1).png",
+      "to": "10-nutrition/bases-npk/Guide NPK pour cultiver les piments (1).png"
+    },
+    {
+      "group": "10-nutrition/bases-npk",
+      "from": "10-nutrition/nutriments-majeurs/guide-des-macronutriments-npk-des-piments.json",
+      "to": "10-nutrition/bases-npk/guide-des-macronutriments-npk-des-piments.json"
+    },
+    {
+      "group": "10-nutrition/bases-npk",
+      "from": "10-nutrition/nutriments-majeurs/guide-npk-pour-cultiver-les-piments.json",
+      "to": "10-nutrition/bases-npk/guide-npk-pour-cultiver-les-piments.json"
+    },
+    {
+      "group": "10-nutrition/bases-npk",
+      "from": "10-nutrition/nutriments-majeurs/Infographie NPK _ trois rôles, un équilibre (1).png",
+      "to": "10-nutrition/bases-npk/Infographie NPK _ trois rôles, un équilibre (1).png"
+    },
+    {
+      "group": "10-nutrition/bases-npk",
+      "from": "10-nutrition/nutriments-majeurs/infographie-npk-trois-roles-un-equilibre.json",
+      "to": "10-nutrition/bases-npk/infographie-npk-trois-roles-un-equilibre.json"
+    },
+    {
+      "group": "10-nutrition/interactions-nutriments",
+      "from": "23-diagnostic-lire-la-plante/interactions-nutriments/Interactions nutritives du piment (1).png",
+      "to": "10-nutrition/interactions-nutriments/Interactions nutritives du piment (1).png"
+    },
+    {
+      "group": "10-nutrition/interactions-nutriments",
+      "from": "23-diagnostic-lire-la-plante/interactions-nutriments/interactions-nutritives-du-piment.json",
+      "to": "10-nutrition/interactions-nutriments/interactions-nutritives-du-piment.json"
+    },
+    {
+      "group": "10-nutrition/types-fertilisation",
+      "from": "13-living-soil-et-no-till/types-fertilisation/Fertilisation organique _ nourrir le sol naturellement (1).png",
+      "to": "10-nutrition/types-fertilisation/Fertilisation organique _ nourrir le sol naturellement (1).png"
+    },
+    {
+      "group": "10-nutrition/types-fertilisation",
+      "from": "13-living-soil-et-no-till/types-fertilisation/fertilisation-organique-nourrir-le-sol-naturellement.json",
+      "to": "10-nutrition/types-fertilisation/fertilisation-organique-nourrir-le-sol-naturellement.json"
+    },
+    {
+      "group": "10-nutrition/types-fertilisation",
+      "from": "13-living-soil-et-no-till/types-fertilisation/Infographie sur la fertilisation organique (1).png",
+      "to": "10-nutrition/types-fertilisation/Infographie sur la fertilisation organique (1).png"
+    },
+    {
+      "group": "10-nutrition/types-fertilisation",
+      "from": "13-living-soil-et-no-till/types-fertilisation/Infographie sur les engrais organiques (1).png",
+      "to": "10-nutrition/types-fertilisation/Infographie sur les engrais organiques (1).png"
+    },
+    {
+      "group": "10-nutrition/types-fertilisation",
+      "from": "13-living-soil-et-no-till/types-fertilisation/infographie-sur-la-fertilisation-organique.json",
+      "to": "10-nutrition/types-fertilisation/infographie-sur-la-fertilisation-organique.json"
+    },
+    {
+      "group": "10-nutrition/types-fertilisation",
+      "from": "13-living-soil-et-no-till/types-fertilisation/infographie-sur-les-engrais-organiques.json",
+      "to": "10-nutrition/types-fertilisation/infographie-sur-les-engrais-organiques.json"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/Les racines _ eau et air essentiels (1).png",
+      "to": "11-terreau/terreau-coco-hydro/Les racines _ eau et air essentiels (1).png"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/Les racines _ eau, minéraux et air (1).png",
+      "to": "11-terreau/terreau-coco-hydro/Les racines _ eau, minéraux et air (1).png"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/Les racines _ un monde essentiel sous terre (1).png",
+      "to": "11-terreau/terreau-coco-hydro/Les racines _ un monde essentiel sous terre (1).png"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/Les racines ont besoin d’air (1).png",
+      "to": "11-terreau/terreau-coco-hydro/Les racines ont besoin d’air (1).png"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/Les racines ont besoin d’air(1) (1).png",
+      "to": "11-terreau/terreau-coco-hydro/Les racines ont besoin d’air(1) (1).png"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/Les racines ont besoin d’air(2) (1).png",
+      "to": "11-terreau/terreau-coco-hydro/Les racines ont besoin d’air(2) (1).png"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/Les racines ont besoin d’air(3) (1).png",
+      "to": "11-terreau/terreau-coco-hydro/Les racines ont besoin d’air(3) (1).png"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/Les racines respirent _ eau et air (1).png",
+      "to": "11-terreau/terreau-coco-hydro/Les racines respirent _ eau et air (1).png"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/Les racines respirent sous terre (1).png",
+      "to": "11-terreau/terreau-coco-hydro/Les racines respirent sous terre (1).png"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/Les racines veulent de l’air (1).png",
+      "to": "11-terreau/terreau-coco-hydro/Les racines veulent de l’air (1).png"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/Les racines veulent de l’air(1) (1).png",
+      "to": "11-terreau/terreau-coco-hydro/Les racines veulent de l’air(1) (1).png"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/Les racines veulent trois choses (1).png",
+      "to": "11-terreau/terreau-coco-hydro/Les racines veulent trois choses (1).png"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/les-racines-eau-et-air-essentiels.json",
+      "to": "11-terreau/terreau-coco-hydro/les-racines-eau-et-air-essentiels.json"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/les-racines-eau-mineraux-et-air.json",
+      "to": "11-terreau/terreau-coco-hydro/les-racines-eau-mineraux-et-air.json"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/les-racines-ont-besoin-dair-1.json",
+      "to": "11-terreau/terreau-coco-hydro/les-racines-ont-besoin-dair-1.json"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/les-racines-ont-besoin-dair-2.json",
+      "to": "11-terreau/terreau-coco-hydro/les-racines-ont-besoin-dair-2.json"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/les-racines-ont-besoin-dair-3.json",
+      "to": "11-terreau/terreau-coco-hydro/les-racines-ont-besoin-dair-3.json"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/les-racines-ont-besoin-dair.json",
+      "to": "11-terreau/terreau-coco-hydro/les-racines-ont-besoin-dair.json"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/les-racines-respirent-eau-et-air.json",
+      "to": "11-terreau/terreau-coco-hydro/les-racines-respirent-eau-et-air.json"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/les-racines-respirent-sous-terre.json",
+      "to": "11-terreau/terreau-coco-hydro/les-racines-respirent-sous-terre.json"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/les-racines-un-monde-essentiel-sous-terre.json",
+      "to": "11-terreau/terreau-coco-hydro/les-racines-un-monde-essentiel-sous-terre.json"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/les-racines-veulent-de-lair-1.json",
+      "to": "11-terreau/terreau-coco-hydro/les-racines-veulent-de-lair-1.json"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/les-racines-veulent-de-lair.json",
+      "to": "11-terreau/terreau-coco-hydro/les-racines-veulent-de-lair.json"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "04-racines/terreau-coco-hydro/les-racines-veulent-trois-choses.json",
+      "to": "11-terreau/terreau-coco-hydro/les-racines-veulent-trois-choses.json"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "08-eau-et-arrosage/terreau-coco-hydro/Même eau, trois rôles pour arroser (1).png",
+      "to": "11-terreau/terreau-coco-hydro/Même eau, trois rôles pour arroser (1).png"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "08-eau-et-arrosage/terreau-coco-hydro/meme-eau-trois-roles-pour-arroser.json",
+      "to": "11-terreau/terreau-coco-hydro/meme-eau-trois-roles-pour-arroser.json"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "16-environnements/terreau-coco-hydro/Systèmes de culture des piments (1).png",
+      "to": "11-terreau/terreau-coco-hydro/Systèmes de culture des piments (1).png"
+    },
+    {
+      "group": "11-terreau/terreau-coco-hydro",
+      "from": "16-environnements/terreau-coco-hydro/systemes-de-culture-des-piments.json",
+      "to": "11-terreau/terreau-coco-hydro/systemes-de-culture-des-piments.json"
+    },
+    {
+      "group": "13-living-soil-et-no-till/faune-sol",
+      "from": "24-maladies-ravageurs-lutte/faune-sol/Décomposeur ou ravageur _ (1).png",
+      "to": "13-living-soil-et-no-till/faune-sol/Décomposeur ou ravageur _ (1).png"
+    },
+    {
+      "group": "13-living-soil-et-no-till/faune-sol",
+      "from": "24-maladies-ravageurs-lutte/faune-sol/decomposeur-ou-ravageur.json",
+      "to": "13-living-soil-et-no-till/faune-sol/decomposeur-ou-ravageur.json"
+    },
+    {
+      "group": "13-living-soil-et-no-till/faune-sol",
+      "from": "24-maladies-ravageurs-lutte/faune-sol/Guide des enchytréides au potager (1).png",
+      "to": "13-living-soil-et-no-till/faune-sol/Guide des enchytréides au potager (1).png"
+    },
+    {
+      "group": "13-living-soil-et-no-till/faune-sol",
+      "from": "24-maladies-ravageurs-lutte/faune-sol/guide-des-enchytreides-au-potager.json",
+      "to": "13-living-soil-et-no-till/faune-sol/guide-des-enchytreides-au-potager.json"
+    },
+    {
+      "group": "15-pleine-terre-et-sol/amendements-du-sol",
+      "from": "13-living-soil-et-no-till/amendements-du-sol/Amendements de surface _ nourrir le sol vivant (1).png",
+      "to": "15-pleine-terre-et-sol/amendements-du-sol/Amendements de surface _ nourrir le sol vivant (1).png"
+    },
+    {
+      "group": "15-pleine-terre-et-sol/amendements-du-sol",
+      "from": "13-living-soil-et-no-till/amendements-du-sol/amendements-de-surface-nourrir-le-sol-vivant.json",
+      "to": "15-pleine-terre-et-sol/amendements-du-sol/amendements-de-surface-nourrir-le-sol-vivant.json"
+    },
+    {
+      "group": "15-pleine-terre-et-sol/amendements-du-sol",
+      "from": "13-living-soil-et-no-till/amendements-surface/image-gen-2-20261005-214239.json",
+      "to": "15-pleine-terre-et-sol/amendements-du-sol/image-gen-2-20261005-214239.json"
+    },
+    {
+      "group": "15-pleine-terre-et-sol/amendements-du-sol",
+      "from": "13-living-soil-et-no-till/amendements-surface/image-gen-2(20261005-214239) (1).png",
+      "to": "15-pleine-terre-et-sol/amendements-du-sol/image-gen-2(20261005-214239) (1).png"
+    },
+    {
+      "group": "16-environnements/lumiere-fenetre",
+      "from": "06-lumiere/lumiere-fenetre/La bonne fenêtre pour les piments (1).png",
+      "to": "16-environnements/lumiere-fenetre/La bonne fenêtre pour les piments (1).png"
+    },
+    {
+      "group": "16-environnements/lumiere-fenetre",
+      "from": "06-lumiere/lumiere-fenetre/La lumière près de la vitre (1).png",
+      "to": "16-environnements/lumiere-fenetre/La lumière près de la vitre (1).png"
+    },
+    {
+      "group": "16-environnements/lumiere-fenetre",
+      "from": "06-lumiere/lumiere-fenetre/La lumière, clé d’un bon emplacement (1).png",
+      "to": "16-environnements/lumiere-fenetre/La lumière, clé d’un bon emplacement (1).png"
+    },
+    {
+      "group": "16-environnements/lumiere-fenetre",
+      "from": "06-lumiere/lumiere-fenetre/la-bonne-fenetre-pour-les-piments.json",
+      "to": "16-environnements/lumiere-fenetre/la-bonne-fenetre-pour-les-piments.json"
+    },
+    {
+      "group": "16-environnements/lumiere-fenetre",
+      "from": "06-lumiere/lumiere-fenetre/la-lumiere-cle-dun-bon-emplacement.json",
+      "to": "16-environnements/lumiere-fenetre/la-lumiere-cle-dun-bon-emplacement.json"
+    },
+    {
+      "group": "16-environnements/lumiere-fenetre",
+      "from": "06-lumiere/lumiere-fenetre/la-lumiere-pres-de-la-vitre.json",
+      "to": "16-environnements/lumiere-fenetre/la-lumiere-pres-de-la-vitre.json"
+    },
+    {
+      "group": "20-recolte-et-conservation/fin-saison",
+      "from": "07-temperature-humidite-et-climat/fin-saison/Guide d’hivernage du piment (1).png",
+      "to": "20-recolte-et-conservation/fin-saison/Guide d’hivernage du piment (1).png"
+    },
+    {
+      "group": "20-recolte-et-conservation/fin-saison",
+      "from": "07-temperature-humidite-et-climat/fin-saison/guide-dhivernage-du-piment.json",
+      "to": "20-recolte-et-conservation/fin-saison/guide-dhivernage-du-piment.json"
+    },
+    {
+      "group": "20-recolte-et-conservation/fin-saison",
+      "from": "07-temperature-humidite-et-climat/fin-saison/La course contre l’automne des piments (1).png",
+      "to": "20-recolte-et-conservation/fin-saison/La course contre l’automne des piments (1).png"
+    },
+    {
+      "group": "20-recolte-et-conservation/fin-saison",
+      "from": "07-temperature-humidite-et-climat/fin-saison/la-course-contre-lautomne-des-piments.json",
+      "to": "20-recolte-et-conservation/fin-saison/la-course-contre-lautomne-des-piments.json"
+    },
+    {
+      "group": "20-recolte-et-conservation/fin-saison",
+      "from": "07-temperature-humidite-et-climat/fin-saison/Prolonger la saison des piments (1).png",
+      "to": "20-recolte-et-conservation/fin-saison/Prolonger la saison des piments (1).png"
+    },
+    {
+      "group": "20-recolte-et-conservation/fin-saison",
+      "from": "07-temperature-humidite-et-climat/fin-saison/Prolonger la saison des poivrons cet automne (1).png",
+      "to": "20-recolte-et-conservation/fin-saison/Prolonger la saison des poivrons cet automne (1).png"
+    },
+    {
+      "group": "20-recolte-et-conservation/fin-saison",
+      "from": "07-temperature-humidite-et-climat/fin-saison/prolonger-la-saison-des-piments.json",
+      "to": "20-recolte-et-conservation/fin-saison/prolonger-la-saison-des-piments.json"
+    },
+    {
+      "group": "20-recolte-et-conservation/fin-saison",
+      "from": "07-temperature-humidite-et-climat/fin-saison/prolonger-la-saison-des-poivrons-cet-automne.json",
+      "to": "20-recolte-et-conservation/fin-saison/prolonger-la-saison-des-poivrons-cet-automne.json"
+    },
+    {
+      "group": "21-cuisine/fermentation-piments",
+      "from": "21-cuisine/fermentation-lactique/Schéma des bactéries lactiques (1).png",
+      "to": "21-cuisine/fermentation-piments/Schéma des bactéries lactiques (1).png"
+    },
+    {
+      "group": "21-cuisine/fermentation-piments",
+      "from": "21-cuisine/fermentation-lactique/schema-des-bacteries-lactiques.json",
+      "to": "21-cuisine/fermentation-piments/schema-des-bacteries-lactiques.json"
+    },
+    {
+      "group": "22-securite/tri-fruits",
+      "from": "20-recolte-et-conservation/tri-fruits/Infographie des piments _ mûr ou moisi _ (1).png",
+      "to": "22-securite/tri-fruits/Infographie des piments _ mûr ou moisi _ (1).png"
+    },
+    {
+      "group": "22-securite/tri-fruits",
+      "from": "20-recolte-et-conservation/tri-fruits/infographie-des-piments-mur-ou-moisi.json",
+      "to": "22-securite/tri-fruits/infographie-des-piments-mur-ou-moisi.json"
+    },
+    {
+      "group": "23-diagnostic-lire-la-plante/diagnostic-lumiere",
+      "from": "06-lumiere/diagnostic-lumiere/Infographie sur la lumière des piments (1).png",
+      "to": "23-diagnostic-lire-la-plante/diagnostic-lumiere/Infographie sur la lumière des piments (1).png"
+    },
+    {
+      "group": "23-diagnostic-lire-la-plante/diagnostic-lumiere",
+      "from": "06-lumiere/diagnostic-lumiere/infographie-sur-la-lumiere-des-piments.json",
+      "to": "23-diagnostic-lire-la-plante/diagnostic-lumiere/infographie-sur-la-lumiere-des-piments.json"
+    },
+    {
+      "group": "25-materiel-et-equipement/automatisation-irrigation",
+      "from": "08-eau-et-arrosage/automatisation-irrigation/Irrigation automatique des piments (1).png",
+      "to": "25-materiel-et-equipement/automatisation-irrigation/Irrigation automatique des piments (1).png"
+    },
+    {
+      "group": "25-materiel-et-equipement/automatisation-irrigation",
+      "from": "08-eau-et-arrosage/automatisation-irrigation/irrigation-automatique-des-piments.json",
+      "to": "25-materiel-et-equipement/automatisation-irrigation/irrigation-automatique-des-piments.json"
+    },
+    {
+      "group": "25-materiel-et-equipement/reseau-irrigation",
+      "from": "08-eau-et-arrosage/reseau-irrigation/Infographie sur les pertes de charge d’irrigation (1).png",
+      "to": "25-materiel-et-equipement/reseau-irrigation/Infographie sur les pertes de charge d’irrigation (1).png"
+    },
+    {
+      "group": "25-materiel-et-equipement/reseau-irrigation",
+      "from": "08-eau-et-arrosage/reseau-irrigation/infographie-sur-les-pertes-de-charge-dirrigation.json",
+      "to": "25-materiel-et-equipement/reseau-irrigation/infographie-sur-les-pertes-de-charge-dirrigation.json"
+    },
+    {
+      "group": "25-materiel-et-equipement/reservoir-irrigation",
+      "from": "08-eau-et-arrosage/reservoir-irrigation/Le réservoir, cœur de l’irrigation (1).png",
+      "to": "25-materiel-et-equipement/reservoir-irrigation/Le réservoir, cœur de l’irrigation (1).png"
+    },
+    {
+      "group": "25-materiel-et-equipement/reservoir-irrigation",
+      "from": "08-eau-et-arrosage/reservoir-irrigation/le-reservoir-cur-de-lirrigation.json",
+      "to": "25-materiel-et-equipement/reservoir-irrigation/le-reservoir-cur-de-lirrigation.json"
+    },
+    {
+      "group": "25-materiel-et-equipement/subirrigation",
+      "from": "08-eau-et-arrosage/subirrigation/Infographie SIP _ l’eau monte par capillarité (1).png",
+      "to": "25-materiel-et-equipement/subirrigation/Infographie SIP _ l’eau monte par capillarité (1).png"
+    },
+    {
+      "group": "25-materiel-et-equipement/subirrigation",
+      "from": "08-eau-et-arrosage/subirrigation/infographie-sip-leau-monte-par-capillarite.json",
+      "to": "25-materiel-et-equipement/subirrigation/infographie-sip-leau-monte-par-capillarite.json"
+    },
+    {
+      "group": "27-science-du-piquant/arome-et-piquant",
+      "from": "27-science-du-piquant/capsaicine-definition/Capsaïcine _ chaleur, piquant et arômes (1).png",
+      "to": "27-science-du-piquant/arome-et-piquant/Capsaïcine _ chaleur, piquant et arômes (1).png"
+    },
+    {
+      "group": "27-science-du-piquant/arome-et-piquant",
+      "from": "27-science-du-piquant/capsaicine-definition/Capsaïcine _ le secret du piquant (1).png",
+      "to": "27-science-du-piquant/arome-et-piquant/Capsaïcine _ le secret du piquant (1).png"
+    },
+    {
+      "group": "27-science-du-piquant/arome-et-piquant",
+      "from": "27-science-du-piquant/capsaicine-definition/capsaicine-chaleur-piquant-et-aromes.json",
+      "to": "27-science-du-piquant/arome-et-piquant/capsaicine-chaleur-piquant-et-aromes.json"
+    },
+    {
+      "group": "27-science-du-piquant/arome-et-piquant",
+      "from": "27-science-du-piquant/capsaicine-definition/capsaicine-le-secret-du-piquant.json",
+      "to": "27-science-du-piquant/arome-et-piquant/capsaicine-le-secret-du-piquant.json"
+    },
+    {
+      "group": "28-biologie-de-la-plante/reponses-plante",
+      "from": "28-biologie-de-la-plante/reponses-environnement/Le piment réagit à son environnement (1).png",
+      "to": "28-biologie-de-la-plante/reponses-plante/Le piment réagit à son environnement (1).png"
+    },
+    {
+      "group": "28-biologie-de-la-plante/reponses-plante",
+      "from": "28-biologie-de-la-plante/reponses-environnement/le-piment-reagit-a-son-environnement.json",
+      "to": "28-biologie-de-la-plante/reponses-plante/le-piment-reagit-a-son-environnement.json"
+    },
+    {
+      "group": "28-biologie-de-la-plante/transport-eau-plante",
+      "from": "04-racines/transport-eau-plante/Comment l’eau entre dans la racine _ (1).png",
+      "to": "28-biologie-de-la-plante/transport-eau-plante/Comment l’eau entre dans la racine _ (1).png"
+    },
+    {
+      "group": "28-biologie-de-la-plante/transport-eau-plante",
+      "from": "04-racines/transport-eau-plante/comment-leau-entre-dans-la-racine.json",
+      "to": "28-biologie-de-la-plante/transport-eau-plante/comment-leau-entre-dans-la-racine.json"
+    },
+    {
+      "group": "29-botanique/anatomie-fleur",
+      "from": "18-fleurs-et-pollinisation/anatomie-fleur-piment/Dans la fleur _ naissance du piment (1).png",
+      "to": "29-botanique/anatomie-fleur/Dans la fleur _ naissance du piment (1).png"
+    },
+    {
+      "group": "29-botanique/anatomie-fleur",
+      "from": "18-fleurs-et-pollinisation/anatomie-fleur-piment/Dans la fleur du piment (1).png",
+      "to": "29-botanique/anatomie-fleur/Dans la fleur du piment (1).png"
+    },
+    {
+      "group": "29-botanique/anatomie-fleur",
+      "from": "18-fleurs-et-pollinisation/anatomie-fleur-piment/dans-la-fleur-du-piment.json",
+      "to": "29-botanique/anatomie-fleur/dans-la-fleur-du-piment.json"
+    },
+    {
+      "group": "29-botanique/anatomie-fleur",
+      "from": "18-fleurs-et-pollinisation/anatomie-fleur-piment/dans-la-fleur-naissance-du-piment.json",
+      "to": "29-botanique/anatomie-fleur/dans-la-fleur-naissance-du-piment.json"
+    },
+    {
+      "group": "29-botanique/anatomie-fleur",
+      "from": "18-fleurs-et-pollinisation/anatomie-fleur-piment/La fleur du piment expliquée (1).png",
+      "to": "29-botanique/anatomie-fleur/La fleur du piment expliquée (1).png"
+    },
+    {
+      "group": "29-botanique/anatomie-fleur",
+      "from": "18-fleurs-et-pollinisation/anatomie-fleur-piment/la-fleur-du-piment-expliquee.json",
+      "to": "29-botanique/anatomie-fleur/la-fleur-du-piment-expliquee.json"
+    },
+    {
+      "group": "29-botanique/capsicum-pubescens",
+      "from": "07-temperature-humidite-et-climat/capsicum-pubescens/Capsicum pubescens _ le frais, pas le gel ! (1).png",
+      "to": "29-botanique/capsicum-pubescens/Capsicum pubescens _ le frais, pas le gel ! (1).png"
+    },
+    {
+      "group": "29-botanique/capsicum-pubescens",
+      "from": "07-temperature-humidite-et-climat/capsicum-pubescens/capsicum-pubescens-le-frais-pas-le-gel.json",
+      "to": "29-botanique/capsicum-pubescens/capsicum-pubescens-le-frais-pas-le-gel.json"
+    },
+    {
+      "group": "29-botanique/capsicum-sauvages",
+      "from": "28-biologie-de-la-plante/capsicum-sauvages/Capsicum sauvages _ petits mais efficaces (1).png",
+      "to": "29-botanique/capsicum-sauvages/Capsicum sauvages _ petits mais efficaces (1).png"
+    },
+    {
+      "group": "29-botanique/capsicum-sauvages",
+      "from": "28-biologie-de-la-plante/capsicum-sauvages/capsicum-sauvages-petits-mais-efficaces.json",
+      "to": "29-botanique/capsicum-sauvages/capsicum-sauvages-petits-mais-efficaces.json"
+    },
+    {
+      "group": "29-botanique/capsicum-sauvages",
+      "from": "30-histoire/capsicum-sauvages/Capsicum sauvages _ le cœur des Andes (1).png",
+      "to": "29-botanique/capsicum-sauvages/Capsicum sauvages _ le cœur des Andes (1).png"
+    },
+    {
+      "group": "29-botanique/capsicum-sauvages",
+      "from": "30-histoire/capsicum-sauvages/capsicum-sauvages-le-cur-des-andes.json",
+      "to": "29-botanique/capsicum-sauvages/capsicum-sauvages-le-cur-des-andes.json"
+    },
+    {
+      "group": "29-botanique/taille-plants",
+      "from": "collections/taille-plants-piment/Comparatif des tailles de plants de piment (1).png",
+      "to": "29-botanique/taille-plants/Comparatif des tailles de plants de piment (1).png"
+    },
+    {
+      "group": "29-botanique/taille-plants",
+      "from": "collections/taille-plants-piment/comparatif-des-tailles-de-plants-de-piment.json",
+      "to": "29-botanique/taille-plants/comparatif-des-tailles-de-plants-de-piment.json"
+    },
+    {
+      "group": "collections/choix-varietes",
+      "from": "collections/choisir-piment-espace/Choisir le piment selon l’espace (1).png",
+      "to": "collections/choix-varietes/Choisir le piment selon l’espace (1).png"
+    },
+    {
+      "group": "collections/choix-varietes",
+      "from": "collections/choisir-piment-espace/choisir-le-piment-selon-lespace.json",
+      "to": "collections/choix-varietes/choisir-le-piment-selon-lespace.json"
+    },
+    {
+      "group": "collections/choix-varietes",
+      "from": "collections/choisir-variete-climat/Choisir le bon piment selon son climat (1).png",
+      "to": "collections/choix-varietes/Choisir le bon piment selon son climat (1).png"
+    },
+    {
+      "group": "collections/choix-varietes",
+      "from": "collections/choisir-variete-climat/choisir-le-bon-piment-selon-son-climat.json",
+      "to": "collections/choix-varietes/choisir-le-bon-piment-selon-son-climat.json"
+    },
+    {
+      "group": "collections/choix-varietes",
+      "from": "collections/choisir-variete-setup/Choisir la bonne variété de piment (1).png",
+      "to": "collections/choix-varietes/Choisir la bonne variété de piment (1).png"
+    },
+    {
+      "group": "collections/choix-varietes",
+      "from": "collections/choisir-variete-setup/choisir-la-bonne-variete-de-piment.json",
+      "to": "collections/choix-varietes/choisir-la-bonne-variete-de-piment.json"
+    },
+    {
+      "group": "collections/choix-varietes",
+      "from": "collections/compromis-choix-variete/Bien choisir ses piments _ trouver l’équilibre (1).png",
+      "to": "collections/choix-varietes/Bien choisir ses piments _ trouver l’équilibre (1).png"
+    },
+    {
+      "group": "collections/choix-varietes",
+      "from": "collections/compromis-choix-variete/bien-choisir-ses-piments-trouver-lequilibre.json",
+      "to": "collections/choix-varietes/bien-choisir-ses-piments-trouver-lequilibre.json"
+    },
+    {
+      "group": "collections/choix-varietes",
+      "from": "collections/shortlist-varietes/Bien choisir ses variétés de piments (1).png",
+      "to": "collections/choix-varietes/Bien choisir ses variétés de piments (1).png"
+    },
+    {
+      "group": "collections/choix-varietes",
+      "from": "collections/shortlist-varietes/bien-choisir-ses-varietes-de-piments.json",
+      "to": "collections/choix-varietes/bien-choisir-ses-varietes-de-piments.json"
+    },
+    {
+      "group": "collections/collection-faible-lumiere",
+      "from": "collections/piments-faible-lumiere/Guide des piments pour faible lumière (1).png",
+      "to": "collections/collection-faible-lumiere/Guide des piments pour faible lumière (1).png"
+    },
+    {
+      "group": "collections/collection-faible-lumiere",
+      "from": "collections/piments-faible-lumiere/guide-des-piments-pour-faible-lumiere.json",
+      "to": "collections/collection-faible-lumiere/guide-des-piments-pour-faible-lumiere.json"
+    },
+    {
+      "group": "collections/collection-faible-lumiere",
+      "from": "collections/piments-tolerants-ombre/Guide des piments tolérants à la lumière (1).png",
+      "to": "collections/collection-faible-lumiere/Guide des piments tolérants à la lumière (1).png"
+    },
+    {
+      "group": "collections/collection-faible-lumiere",
+      "from": "collections/piments-tolerants-ombre/guide-des-piments-tolerants-a-la-lumiere.json",
+      "to": "collections/collection-faible-lumiere/guide-des-piments-tolerants-a-la-lumiere.json"
+    },
+    {
+      "group": "collections/collection-lampes-horticoles",
+      "from": "collections/catalogue-lampes-horticoles/Guide des grandes marques de lampes horticoles (1).png",
+      "to": "collections/collection-lampes-horticoles/Guide des grandes marques de lampes horticoles (1).png"
+    },
+    {
+      "group": "collections/collection-lampes-horticoles",
+      "from": "collections/catalogue-lampes-horticoles/guide-des-grandes-marques-de-lampes-horticoles.json",
+      "to": "collections/collection-lampes-horticoles/guide-des-grandes-marques-de-lampes-horticoles.json"
+    },
+    {
+      "group": "collections/collection-precocite",
+      "from": "collections/duree-cycle-varietes/Guide des temps de croissance des piments (1).png",
+      "to": "collections/collection-precocite/Guide des temps de croissance des piments (1).png"
+    },
+    {
+      "group": "collections/collection-precocite",
+      "from": "collections/duree-cycle-varietes/Guide des temps de croissance des piments(1) (1).png",
+      "to": "collections/collection-precocite/Guide des temps de croissance des piments(1) (1).png"
+    },
+    {
+      "group": "collections/collection-precocite",
+      "from": "collections/duree-cycle-varietes/Guide illustré des délais de culture des piments (1).png",
+      "to": "collections/collection-precocite/Guide illustré des délais de culture des piments (1).png"
+    },
+    {
+      "group": "collections/collection-precocite",
+      "from": "collections/duree-cycle-varietes/guide-des-temps-de-croissance-des-piments-1.json",
+      "to": "collections/collection-precocite/guide-des-temps-de-croissance-des-piments-1.json"
+    },
+    {
+      "group": "collections/collection-precocite",
+      "from": "collections/duree-cycle-varietes/guide-des-temps-de-croissance-des-piments.json",
+      "to": "collections/collection-precocite/guide-des-temps-de-croissance-des-piments.json"
+    },
+    {
+      "group": "collections/collection-precocite",
+      "from": "collections/duree-cycle-varietes/guide-illustre-des-delais-de-culture-des-piments.json",
+      "to": "collections/collection-precocite/guide-illustre-des-delais-de-culture-des-piments.json"
+    }
+  ]
+}

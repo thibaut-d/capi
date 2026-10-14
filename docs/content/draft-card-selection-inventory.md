@@ -11,11 +11,11 @@ devient une page du guide qu’après validation de son utilité pour le lecteur
 | Mesure | Total |
 | --- | ---: |
 | Fiches | 2 433 |
-| Sujets | 1 267 |
+| Sujets | 1 222 |
 | Sujets existants | 296 |
-| Nouveaux sujets candidats | 971 |
-| Sujets à plusieurs variantes | 427 |
-| Sujets à une seule fiche | 840 |
+| Nouveaux sujets candidats | 926 |
+| Sujets à plusieurs variantes | 432 |
+| Sujets à une seule fiche | 790 |
 | Fiches utiles | 2 357 |
 | Fiches évidentes | 73 |
 | Fiches hors sujet | 3 |
@@ -25,9 +25,9 @@ devient une page du guide qu’après validation de son utilité pour le lecteur
 
 | File | Sujets | Fiches | Usage |
 | --- | ---: | ---: | --- |
-| Comparer des variantes | 417 | 1570 | choisir plus tard la meilleure structure ou combiner des angles |
-| Fiche utile unique | 826 | 826 | contrôler les faits avant réutilisation |
-| Évidentes seulement | 23 | 34 | conserver, faible priorité, ne pas créer de chapitre |
+| Comparer des variantes | 421 | 1618 | choisir plus tard la meilleure structure ou combiner des angles |
+| Fiche utile unique | 778 | 778 | contrôler les faits avant réutilisation |
+| Évidentes seulement | 22 | 34 | conserver, faible priorité, ne pas créer de chapitre |
 | Hors sujet | 1 | 3 | traçabilité seulement |
 | Identité indécise | 1 | 1 | résoudre avant rapprochement |
 
@@ -36,39 +36,39 @@ devient une page du guide qu’après validation de son utilité pour le lecteur
 | Domaine | Sujets | Fiches | Existants | Nouveaux | Avec variantes | Évidentes | Maximum |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `_a-classer` | 2 | 4 | 0 | 2 | 1 | 0 | 3 |
-| `01-bases` | 9 | 25 | 7 | 2 | 7 | 9 | 7 |
-| `02-graines-et-germination` | 43 | 86 | 8 | 35 | 19 | 6 | 12 |
-| `03-jeunes-plants` | 18 | 30 | 4 | 14 | 8 | 2 | 5 |
-| `04-racines` | 17 | 56 | 3 | 14 | 8 | 0 | 12 |
+| `01-bases` | 9 | 28 | 7 | 2 | 8 | 10 | 7 |
+| `02-graines-et-germination` | 42 | 86 | 8 | 34 | 18 | 6 | 12 |
+| `03-jeunes-plants` | 16 | 28 | 4 | 12 | 8 | 2 | 5 |
+| `04-racines` | 15 | 52 | 3 | 12 | 7 | 0 | 11 |
 | `05-contenants-et-rempotage` | 21 | 40 | 5 | 16 | 8 | 1 | 6 |
-| `06-lumiere` | 32 | 77 | 8 | 24 | 17 | 0 | 10 |
-| `07-temperature-humidite-et-climat` | 39 | 78 | 3 | 36 | 9 | 1 | 12 |
-| `08-eau-et-arrosage` | 78 | 157 | 11 | 67 | 32 | 2 | 10 |
-| `09-ph-et-ec` | 35 | 110 | 5 | 30 | 16 | 0 | 22 |
-| `10-nutrition` | 90 | 186 | 10 | 80 | 34 | 4 | 10 |
-| `11-terreau` | 43 | 80 | 5 | 38 | 8 | 2 | 12 |
+| `06-lumiere` | 30 | 73 | 8 | 22 | 16 | 0 | 10 |
+| `07-temperature-humidite-et-climat` | 37 | 73 | 3 | 34 | 8 | 1 | 12 |
+| `08-eau-et-arrosage` | 72 | 157 | 11 | 61 | 32 | 2 | 16 |
+| `09-ph-et-ec` | 34 | 109 | 5 | 29 | 16 | 0 | 22 |
+| `10-nutrition` | 89 | 191 | 10 | 79 | 35 | 4 | 10 |
+| `11-terreau` | 43 | 94 | 5 | 38 | 9 | 2 | 15 |
 | `12-coco` | 13 | 22 | 0 | 13 | 5 | 1 | 5 |
-| `13-living-soil-et-no-till` | 87 | 172 | 14 | 73 | 20 | 1 | 11 |
-| `14-hydroponie` | 46 | 99 | 12 | 34 | 18 | 2 | 9 |
-| `15-pleine-terre-et-sol` | 26 | 35 | 7 | 19 | 6 | 0 | 4 |
-| `16-environnements` | 28 | 41 | 4 | 24 | 7 | 1 | 5 |
+| `13-living-soil-et-no-till` | 80 | 162 | 14 | 66 | 18 | 1 | 11 |
+| `14-hydroponie` | 45 | 98 | 12 | 33 | 18 | 2 | 9 |
+| `15-pleine-terre-et-sol` | 26 | 37 | 7 | 19 | 6 | 0 | 4 |
+| `16-environnements` | 26 | 42 | 4 | 22 | 8 | 0 | 5 |
 | `17-taille-et-conduite` | 17 | 24 | 5 | 12 | 3 | 1 | 5 |
-| `18-fleurs-et-pollinisation` | 15 | 23 | 3 | 12 | 3 | 0 | 6 |
+| `18-fleurs-et-pollinisation` | 14 | 20 | 3 | 11 | 2 | 0 | 6 |
 | `19-fructification-et-maturation` | 9 | 31 | 5 | 4 | 4 | 0 | 12 |
-| `20-recolte-et-conservation` | 17 | 27 | 3 | 14 | 3 | 1 | 7 |
-| `21-cuisine` | 60 | 78 | 9 | 51 | 11 | 9 | 7 |
-| `22-securite` | 8 | 16 | 2 | 6 | 4 | 4 | 6 |
-| `23-diagnostic-lire-la-plante` | 58 | 154 | 4 | 54 | 30 | 1 | 12 |
-| `24-maladies-ravageurs-lutte` | 100 | 158 | 18 | 82 | 21 | 1 | 11 |
-| `25-materiel-et-equipement` | 28 | 45 | 1 | 27 | 10 | 0 | 6 |
+| `20-recolte-et-conservation` | 16 | 30 | 3 | 13 | 4 | 1 | 7 |
+| `21-cuisine` | 59 | 78 | 9 | 50 | 11 | 9 | 7 |
+| `22-securite` | 8 | 17 | 2 | 6 | 5 | 4 | 6 |
+| `23-diagnostic-lire-la-plante` | 57 | 154 | 4 | 53 | 31 | 1 | 12 |
+| `24-maladies-ravageurs-lutte` | 99 | 156 | 18 | 81 | 20 | 1 | 11 |
+| `25-materiel-et-equipement` | 27 | 43 | 1 | 26 | 11 | 0 | 4 |
 | `26-reproduction-bouturage-hybridation` | 53 | 85 | 7 | 46 | 18 | 0 | 6 |
-| `27-science-du-piquant` | 28 | 101 | 7 | 21 | 16 | 6 | 27 |
-| `28-biologie-de-la-plante` | 27 | 55 | 4 | 23 | 8 | 4 | 13 |
-| `29-botanique` | 26 | 47 | 10 | 16 | 13 | 5 | 5 |
-| `30-histoire` | 9 | 11 | 1 | 8 | 1 | 1 | 3 |
+| `27-science-du-piquant` | 27 | 101 | 7 | 20 | 15 | 6 | 27 |
+| `28-biologie-de-la-plante` | 25 | 55 | 4 | 21 | 10 | 4 | 13 |
+| `29-botanique` | 26 | 54 | 10 | 16 | 14 | 5 | 5 |
+| `30-histoire` | 8 | 10 | 1 | 7 | 1 | 1 | 3 |
 | `31-a-propos-de-ce-guide` | 12 | 21 | 4 | 8 | 5 | 2 | 4 |
 | `32-glossaire` | 3 | 13 | 0 | 3 | 1 | 0 | 11 |
-| `collections` | 47 | 58 | 1 | 46 | 9 | 6 | 3 |
+| `collections` | 39 | 57 | 1 | 38 | 12 | 6 | 5 |
 | `varietes` | 123 | 188 | 106 | 17 | 44 | 0 | 5 |
 
 ## Regroupements proposés
@@ -92,8 +92,8 @@ future page, sans supprimer leurs brouillons.
 | Sujet | Statut | Fiches | Valeur | Différences | Regroupement / suite |
 | --- | --- | ---: | --- | --- | --- |
 | `choisir-son-mode-de-culture` | existant | 3 | 3 utile | Angles réunis : Comparer sol vivant coco et hydroponie ; Comparer terreau, coco et living soil en pot. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
-| `comparaison-milieux` | nouveau candidat | 2 | 2 utile | Angles réunis : Adapter les règles au milieu de culture ; Cultiver le même piment dans quatre systèmes. | merge-page → comparaison-milieux |
-| `conditions-culture` | nouveau candidat | 1 | 1 évidente | Affiche introductive sur Comprendre les besoins du piment; couverture générale lumière, eau, chaleur et racines pour grandir. | merge-page → conditions-culture |
+| `comparaison-milieux` | nouveau candidat | 4 | 4 utile | Angles réunis : Adapter les règles au milieu de culture ; Comparer coco et sol vivant ; Comparer le pouvoir tampon des milieux ; Cultiver le même piment dans quatre systèmes. | merge-page → comparaison-milieux |
+| `conditions-culture` | nouveau candidat | 2 | 2 évidente | Angles réunis : Comprendre les besoins du piment ; Maîtriser le milieu de culture. | merge-page → conditions-culture |
 | `de-la-graine-au-fruit-en-images` | existant | 2 | 2 évidente | Variantes : Guide illustré pour découvrir le piment ; image-gen-1(20261004-212731). | Évidente : faible priorité, à conserver sans en déduire un nouveau chapitre. |
 | `la-routine-que-regarder-chaque-jour-chaque-semaine` | existant | 2 | 2 utile | Variantes : Observer avant de réunir ; Observer son piment — guide visuel. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `le-cycle-complet-du-piment` | existant | 7 | 1 évidente · 6 utile | Angles réunis : Comprendre le cycle complet du piment ; Cultiver des piments pour récolter ; Cycle du piment de la graine au fruit mûr ; Du semis au fruit mûr ; Suivre le piment au fil de l'année. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
@@ -115,7 +115,7 @@ future page, sans supprimer leurs brouillons.
 | `chitosane-semis` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Évaluer le chitosane pour les semis; propose trempage expérimental, comparaison témoin et vérification de concentration. | catalogue (biostimulants-germination) |
 | `comment-germe-une-graine` | existant | 4 | 2 évidente · 2 utile | Angles réunis : Comprendre le réveil d'une graine ; Réveiller la graine ; Une graine devient une plante. | merge-page → comment-germe-une-graine |
 | `comparatif-aides-chimiques-germination` | nouveau candidat | 2 | 2 utile | Variantes : Aides à la germination crédibles ; Aides à la germination des piments. | catalogue (comparatif-aides-chimiques-germination) |
-| `conditions-germination` | nouveau candidat | 4 | 1 évidente · 3 utile | Angles réunis : Comprendre comment la chaleur réveille la graine ; Réunir eau, chaleur et air pour germer. | merge-page → conditions-germination |
+| `conditions-germination` | nouveau candidat | 8 | 1 évidente · 7 utile | Angles réunis : Comprendre comment la chaleur réveille la graine ; Garder le semis humide sans le noyer ; Gérer l'humidité d'une mini-serre ; Réunir eau, chaleur et air pour germer. | merge-page → conditions-germination ; merge-page → humidite-germination |
 | `diagnostic-non-germination` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Diagnostiquer une graine qui ne germe pas; parcourt chaleur, humidité, air, profondeur et viabilité avant de corriger une seule cause. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `duree-germination` | nouveau candidat | 2 | 2 utile | Variantes : Germination des piments — patience et conditions idéales ; Pourquoi les graines prennent leur temps. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `eau-coco-germination` | nouveau candidat | 3 | 3 utile | Variantes : Eau de coco — réveiller les graines ; Eau de coco — réveiller les graines de piment ; Eau de coco pour graines pimentées. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
@@ -127,7 +127,6 @@ future page, sans supprimer leurs brouillons.
 | `germination-rocoto` | nouveau candidat | 2 | 2 utile | Variantes : Guide de germination du rocoto ; Infographie colorée — patience pour le rocoto. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `graines-difficiles` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre pourquoi certaines graines germent lentement; distingue enveloppe dormance génétique et graine dégradée avant toute tentative de traitement. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `h2o2-germination` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Tester le peroxyde d'hydrogène pour la germination; protocole expérimental H2O2 à 3 pour cent dont concentration bénéfices et risques doivent être vérifiés. | catalogue (traitements-germination) |
-| `humidite-germination` | nouveau candidat | 4 | 4 utile | Angles réunis : Garder le semis humide sans le noyer ; Gérer l'humidité d'une mini-serre. | merge-page → conditions-germination ; merge-page → humidite-germination |
 | `hydropriming` | existant | 2 | 2 utile | Variantes : Guide d’hydropriming des piments ; Guide hydropriming des piments. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `kno3-ga3-germination` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Distinguer KNO3 et GA3 pour la germination; compare sel minéral et hormone végétale comme outils expérimentaux dont protocoles et risques sont à vérifier. | catalogue (traitements-germination) |
 | `kno3-germination` | nouveau candidat | 4 | 4 utile | Variantes : Guide illustré de germination au KNO₃ ; Guide KNO₃ — trempage et semis réussis ; Guide simple de germination au KNO3 ; Infographie KNO₃ pour une germination régulière. | catalogue (traitements-germination) |
@@ -157,8 +156,6 @@ future page, sans supprimer leurs brouillons.
 | `acclimater-au-soleil` | existant | 1 | 1 utile | Oppose exposition brutale et soleil progressif, aide à reconnaître une brûlure localisée sur les parties exposées et conseille d'observer les nouvelles feuilles. | merge-page → endurcir-un-plant |
 | `accompagner-croissance` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Accompagner la croissance plutôt que forcer; relie hausse des feuilles, racines et besoins à une progression graduelle. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `apres-levee` | nouveau candidat | 2 | 2 utile | Variantes : Guide de la plantule après levée ; Réussir la jeune plantule après la levée. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
-| `arroser-sans-noyer` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Arroser les jeunes plants sans noyer; oppose trop sec, bon équilibre et trop mouillé autour de jeunes racines. | merge-page → arroser-sans-noyer |
-| `augmentation-progressive` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Commencer à nourrir les jeunes plants; besoins augmentent après vraies feuilles selon réserve du substrat. | merge-page → augmentation-progressive |
 | `bases-jeunes-plants` | nouveau candidat | 2 | 2 utile | Angles réunis : Bien démarrer la croissance d'un jeune plant ; Donner un bon départ aux semis. | merge-page → bases-jeunes-plants |
 | `cotyledons-vraies-feuilles` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Distinguer cotylédons et vraies feuilles; montre deux feuilles initiales puis nouvelles feuilles découpées. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `croissance-lente-jeune-plant` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Évaluer une croissance lente des jeunes piments; distingue démarrage naturellement lent, progrès réguliers et signes de blocage. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
@@ -181,18 +178,16 @@ future page, sans supprimer leurs brouillons.
 | `bacteries-racines` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Découvrir les bactéries utiles des racines; présente les bactéries promotrices de croissance et leurs effets possibles à confirmer selon souche et contexte. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `comment-les-racines-absorbent-l-eau` | existant | 2 | 2 utile | Variantes : Infographie des poils absorbants du piment ; Les poils absorbants — plus d’échanges. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `comprendre-les-racines` | existant | 11 | 11 utile | Angles réunis : Comprendre le cœur souterrain de la plante ; Comprendre le réseau ramifié des racines ; Comprendre les échanges plante microbes ; Comprendre les microorganismes utiles aux racines. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
-| `equilibre-air-eau-racines` | nouveau candidat | 3 | 3 utile | Angles réunis : De l'air pour les racines ; Équilibre entre air et eau autour des racines. | merge-page → equilibre-air-eau-racines |
+| `equilibre-air-eau-racines` | nouveau candidat | 8 | 8 utile | Angles réunis : De l'air pour les racines ; Équilibre air-eau dans un sol vivant ; Équilibre entre air et eau autour des racines ; Maintenir l'équilibre entre eau et air aux racines ; Relier excès d'eau et manque d'air aux racines. | merge-page → equilibre-air-eau-racines |
 | `exploration-racinaire` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Voir les racines explorer l'humidité; illustre ramification et croissance vers des zones favorables sans attribuer une intention à la plante. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `exsudats-racinaires` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre comment les racines nourrissent des microbes; explique la libération de composés carbonés et les échanges possibles dans la rhizosphère. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `les-racines-ont-besoin-d-oxygene` | existant | 2 | 2 utile | Angles réunis : Comprendre l'oxygène dissous autour des racines ; Comprendre la respiration des racines. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `microbes-protecteurs` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre les microbes protecteurs des racines; présente compétition antibiose et induction de défenses comme mécanismes possibles à vérifier par souche et… | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `mycorhizes` | nouveau candidat | 5 | 5 utile | Variantes : Infographie sur les mycorhizes du piment ; Les mycorhizes — l’alliance invisible ; Mycorhizes — des racines plus loin ; Mycorhizes — le réseau souterrain des plantes ; +1. | merge-page → mycorhizes |
+| `mycorhizes` | nouveau candidat | 9 | 9 utile | Angles réunis : Ce qui freine les mycorhizes ; Choisir un inoculant mycorhizien ; Comprendre comment les mycorhizes prolongent les racines ; Favoriser les mycorhizes du piment ; Mycorhizer un plant de piment. | merge-page → mycorhizes |
 | `mycorhizes-trichoderma` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Distinguer mycorhizes et Trichoderma; compare partenaire d'échange et champignon compétiteur protecteur puis signale compatibilités dépendantes des souches. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `pseudomonas-racines` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre certaines Pseudomonas racinaires; colonisation exsudats compétition du fer et effets dépendants des souches. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `rhizosphere` | nouveau candidat | 8 | 8 utile | Variantes : La Rhizosphère en pleine activité ; La rhizosphère, cœur vivant du sol ; La vie secrète de la rhizosphère ; La vie secrète de la rhizosphère(1) ; +4. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `support-racinaire` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer terre, coco et hydroponie pour les racines; compare trois supports qui apportent différemment eau, air et nutriments. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `terreau-coco-hydro` | nouveau candidat | 12 | 12 utile | Variantes : Les racines — eau et air essentiels ; Les racines — eau, minéraux et air ; Les racines — un monde essentiel sous terre ; Les racines ont besoin d’air ; +8. | merge-page → terreau-coco-hydro |
-| `transport-eau-plante` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comment l'eau entre dans la racine; suit eau du sol, contact avec poils absorbants, tissus et vaisseaux. | merge-page → transport-eau-plante |
 
 ### 05-contenants-et-rempotage
 
@@ -229,7 +224,6 @@ future page, sans supprimer leurs brouillons.
 | `cout-lampe` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Calculer le coût d'une lampe horticole; formule puissance, heures, jours et prix du kWh avec exemples annuels. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `culture-led` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre la culture sous LED; couverture sur intensité, distance et durée d'éclairage contrôlées. | merge-page → culture-led |
 | `culture-peu-lumiere` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Cultiver avec peu de lumière; montre plantes compactes et limites de production derrière fenêtre. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `diagnostic-lumiere` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Lire la réponse du piment à la lumière; compare manque lumière adaptée et excès ou lampe trop proche à partir de la forme du plant. | merge-page → diagnostic-lumiere |
 | `dimensionner-lampe` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Dimensionner une lampe selon la surface; relie stade, PPFD cible, dimensions de culture, couverture et puissance indicative. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `distance-entre-lampe-et-plante` | existant | 3 | 3 utile | Angles réunis : Ajuster la distance de la lampe ; Régler la distance d'une lampe avec le PPFD. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `dli` | existant | 7 | 7 utile | Angles réunis : Adapter la lumière aux saisons ; Calculer le DLI des piments. | merge-page → photoperiode-dli |
@@ -241,7 +235,6 @@ future page, sans supprimer leurs brouillons.
 | `lumiere-chaleur` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Distinguer lumière et surchauffe; montre que le soleil apporte des photons mais peut aussi échauffer feuilles pot et racines. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `lumiere-croissance` | nouveau candidat | 2 | 2 utile | Variantes : La lumière, moteur des plantes ; La lumière, moteur des plantes(1). | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `lumiere-derriere-une-vitre` | existant | 2 | 2 utile | Angles réunis : Comprendre qu'une fenêtre n'éclaire pas comme le plein air ; Plus tu t'éloignes de la fenêtre, moins la plante reçoit de lumière. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
-| `lumiere-fenetre` | nouveau candidat | 3 | 3 utile | Angles réunis : Choisir d'abord l'endroit le plus lumineux ; Choisir la bonne fenêtre pour les piments. | merge-page → lumiere-fenetre |
 | `lumiere-hiver` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Adapter la lumière pendant l'hivernage; lie besoin lumineux activité et température pour distinguer repos frais et croissance au chaud. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `lumiere-par-stade` | nouveau candidat | 2 | 2 utile | Variantes : Guide lumineux pour cultiver les piments(1) ; Infographie de lumière pour piments. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `mesures-lumiere` | nouveau candidat | 6 | 6 utile | Angles réunis : Comprendre le PPFD ; Distinguer lux, lumen, PPFD, DLI, PAR et DPI ; Distinguer PPF, PPE et watts ; Mesurer la lumière reçue par les plantes. | merge-page → mesures-lumiere |
@@ -262,13 +255,11 @@ future page, sans supprimer leurs brouillons.
 | Sujet | Statut | Fiches | Valeur | Différences | Regroupement / suite |
 | --- | --- | ---: | --- | --- | --- |
 | `automne-piment` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Adapter la culture des piments en automne; relie jours courts et températures basses à croissance ralentie et moindre besoin d'eau. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `capsicum-pubescens` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Capsicum pubescens face au froid et au gel; oppose tolérance au frais et dégâts du gel sur feuilles velues. | merge-page → capsicum-pubescens |
 | `chaleur-serre-nuit` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Conserver la chaleur nocturne sous serre; combine couverture, isolation et stockage de chaleur tout en rappelant la baisse nocturne. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `climat-oceanique-frais` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Cultiver en climat océanique frais; associe été doux, vent, humidité et nuits fraîches à choix et calendrier. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `climat-par-stade` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Adapter température, humidité et VPD au stade; tableau semis, croissance, floraison et fructification avec zones à éviter. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `climat-piment` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre le climat du piment; couverture introductive sur température humidité et circulation d'air. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `cycle-jour-nuit` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre la différence entre jour et nuit; relie lumière température activité croissance et refroidissement nocturne progressif. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `fin-saison` | nouveau candidat | 4 | 4 utile | Angles réunis : Gagner quelques semaines en automne ; Obtenir des fruits mûrs avant l'automne. | merge-page → fin-saison ; merge-page → hivernage |
 | `froid-et-gel` | nouveau candidat | 3 | 3 utile | Angles réunis : Distinguer froid et gel ; Distinguer tolérance au froid et au gel. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `froid-piment` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre les seuils de froid du piment; présente croissance ralentie stress et gel avec différences entre espèces. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `hivernage` | nouveau candidat | 6 | 6 utile | Angles réunis : Choisir entre rentrer, protéger ou finir la saison ; Choisir la température d'hivernage ; Choisir où hiverner son piment ; Distinguer piment dormant et mort. | merge-page → hivernage |
@@ -318,10 +309,9 @@ future page, sans supprimer leurs brouillons.
 | `arrosage-sous-led` | nouveau candidat | 2 | 2 utile | Variantes : Arroser les piments sous LED ; Arroser les piments sous LED(1). | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `arrosage-uniforme` | nouveau candidat | 2 | 2 utile | Angles réunis : Arroser à la main uniformément ; Éviter les zones sèches dans le pot. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `arroser-en-pleine-terre` | existant | 1 | 1 utile | Compare la forme du bulbe humide en sol sableux, limoneux et argileux, puis introduit l'arrosage fractionné avec pause et contrôle de la zone humide. | Une seule proposition : contrôler les faits avant toute réutilisation. |
-| `arroser-sans-noyer` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Arroser sans noyer; compare trois états de motte et propose toucher, soulever, observer. | merge-page → arroser-sans-noyer |
+| `arroser-sans-noyer` | nouveau candidat | 3 | 3 utile | Angles réunis : Arroser les jeunes plants sans noyer ; Arroser sans noyer ; Arroser un sol vivant sans noyer. | merge-page → arroser-sans-noyer |
 | `arroser-un-piment-adulte` | existant | 1 | 1 utile | Fiche visuelle sur Bien arroser les piments en pot; arroser toute la motte, observer le drainage, adapter à la plante et laisser respirer. | Une seule proposition : contrôler les faits avant toute réutilisation. |
 | `automatisation-arrosage` | nouveau candidat | 4 | 4 utile | Angles réunis : Arrosage automatique avec surveillance ; Aspersion automatique uniforme ; Automatiser sans négliger la plante ; Pourquoi automatiser l'arrosage. | merge-page → automatisation-arrosage |
-| `automatisation-irrigation` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Automatiser l'irrigation des piments; décompose stockage déclenchement distribution et contrôle du résultat selon le stade. | merge-page → automatisation-irrigation |
 | `autopot` | nouveau candidat | 2 | 2 utile | Variantes : Infographie Autopot — irrigation autonome des piments ; Infographie AutoPot — l’eau par le bas. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `autopot-et-sub-irrigation` | existant | 2 | 2 utile | Variantes : Subirrigation à la demande — guide visuel ; Subirrigation à niveau contrôlé. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `bac-a-reserve` | nouveau candidat | 2 | 2 utile | Variantes : Bac à réserve — l’eau remonte ; Bac à réserve — l’eau remonte aux racines. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
@@ -342,8 +332,7 @@ future page, sans supprimer leurs brouillons.
 | `eau-disponible` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Distinguer eau présente et eau accessible aux racines; compare eau libre retenue et difficilement extractible selon la structure et l'état du substrat. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `eau-douce-eau-dure` | existant | 4 | 4 utile | Angles réunis : Comprendre que deux eaux diffèrent ; Connaître son eau avant d'arroser. | keep-separate (couverture) |
 | `eau-osmosee-et-filtree` | existant | 2 | 2 utile | Variantes : Mélanger deux eaux pour les plantes ; Mélanger les eaux pour des piments équilibrés. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
-| `equilibre-air-eau-racines` | nouveau candidat | 4 | 4 utile | Angles réunis : Maintenir l'équilibre entre eau et air aux racines ; Relier excès d'eau et manque d'air aux racines. | merge-page → equilibre-air-eau-racines |
-| `goutte-a-goutte` | existant | 10 | 10 utile | Angles réunis : Alimenter un goutte à goutte par gravité ; Arrosage goutte à goutte ; Choisir et régler des goutteurs d'irrigation ; Comprendre l'arrosage goutte à goutte ; Installer un réservoir et goutte-à-goutte. | merge-page → goutte-a-goutte |
+| `goutte-a-goutte` | existant | 16 | 16 utile | Angles réunis : Alimenter un goutte à goutte par gravité ; Arrosage goutte à goutte ; Choisir et régler des goutteurs d'irrigation ; Comprendre l'arrosage goutte à goutte ; Comprendre l'irrigation goutte-à-goutte ; +4. | merge-page → goutte-a-goutte |
 | `goutte-a-goutte-pression` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Distribuer le goutte à goutte sous pression; présente réservoir pompe filtre conduite et goutteurs avec pression distincte du dosage. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `hivernage-irrigation` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Hiverner un réseau d'irrigation; coupe l'eau, vide les lignes, protège et range les éléments sensibles au gel. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `irrigation-capillaire` | nouveau candidat | 6 | 6 utile | Angles réunis : Comprendre l'arrosage par mèche ; Comprendre l'arrosage Tropf-Blumat ; Comprendre les mèches capillaires. | merge-page → irrigation-capillaire |
@@ -367,18 +356,14 @@ future page, sans supprimer leurs brouillons.
 | `quantite-arrosage` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Arroser toute la motte plutôt qu'un volume fixe; invite à observer drainage, poids du pot, humidité et profondeur plutôt que millilitres constants. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `regularite-arrosage` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Arroser sans à-coups; recommande une zone régulière fraîche et aérée plutôt que l'alternance sec extrême et saturation. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `rehumidification-progressive` | nouveau candidat | 2 | 2 utile | Angles réunis : Réhumidifier un terreau très sec ; Réhydrater une motte devenue hydrophobe. | merge-page → rehumidification-progressive |
-| `reseau-irrigation` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre les pertes de charge en irrigation; relie longueur diamètre accessoires et pente à la baisse de pression puis propose des moyens de la limiter. | merge-page → reseau-irrigation |
 | `reserve-d-eau-meches-et-ollas` | existant | 4 | 4 utile | Angles réunis : Comprendre un réseau d'ollas interconnectées ; Comprendre une irrigation microporeuse enterrée. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
-| `reservoir-irrigation` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Préparer le réservoir d'irrigation; détaille stockage solution niveau suffisant opacité propreté et alimentation de la pompe. | merge-page → reservoir-irrigation |
 | `retention-drainage` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Équilibrer rétention et évacuation dans le sol; montre entrée répartition et sortie du surplus en opposant disponibilité et stagnation. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `retour-air-eau-apres-arrosage` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Retour de l'air après arrosage; montre arrivée de l'eau, drainage puis retour de l'air dans les pores. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `strategie-arrosage` | nouveau candidat | 2 | 2 utile | Angles réunis : Choisir fréquence et quantité d'arrosage ; Maintenir une humidité régulière. | merge-page → strategie-arrosage |
-| `subirrigation` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre un bac SIP à réserve basse; montre réserve sous le substrat remontée capillaire zone d'air trop-plein et remplissage. | merge-page → subirrigation |
 | `substrat-trop-humide` | existant | 2 | 2 utile | Variantes : Trop humide — comprendre et agir ; Trop humide — guide des racines à l’air. | merge-page → equilibre-air-eau-racines |
 | `substrat-trop-sec` | existant | 1 | 1 utile | Fiche visuelle sur Reconnaître un substrat devenu trop sec; observer poids du pot état des feuilles et humidité en profondeur. | Une seule proposition : contrôler les faits avant toute réutilisation. |
 | `temperature-eau` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Éviter les chocs thermiques aux racines; compare eau très froide tempérée et trop chaude. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `terreau-coco-hydro` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Adapter le rôle de l'arrosage au milieu; compare recharge d'une réserve renouvellement fréquent et maintien d'une solution en terreau coco et hydroponie. | merge-page → terreau-coco-hydro |
-| `trop-plein-reservoir` | nouveau candidat | 5 | 5 utile | Variantes : Infographie du trop-plein d’un bac autonome ; Infographie du trop-plein de jardinière ; Infographie du trop-plein des jardinières ; Infographie du trop-plein pour jardinière maîtrisée ; +1. | merge-page → trop-plein-reservoir |
+| `trop-plein-reservoir` | nouveau candidat | 6 | 6 utile | Angles réunis : Comprendre le niveau du trop-plein ; Repérer le niveau maximal d'un réservoir à trop-plein. | merge-page → trop-plein-reservoir |
 | `tuyau-poreux-enterre` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Irriguer avec un tuyau poreux enterré; montre diffusion continue sous la surface forces limites besoin de pression et risque de colmatage. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `types-eau-arrosage` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer eau du robinet, pluie, puits et osmose; compare minéraux, composition, variabilité et besoin d'analyse selon la source. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `uniformite-irrigation` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Calculer l'uniformité de distribution d'une irrigation; méthode par volumes recueillis et moyenne du quart inférieur avec interprétation. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
@@ -393,7 +378,6 @@ future page, sans supprimer leurs brouillons.
 | `analyse-eau-de-drainage` | nouveau candidat | 2 | 2 utile | Angles réunis : Analyser l'eau de drainage ; Analyser le drainage en hydro et coco. | merge-page → analyse-eau-de-drainage |
 | `choisir-acide` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Choisir un acide pour corriger l'eau; corrige alcalinité mais apporte aussi un élément nutritif et exige sécurité. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `choix-acide-eau` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Choisir un acide pour corriger l'eau; compare acides phosphorique, nitrique et sulfurique selon ions ajoutés et sécurité. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `comparaison-milieux` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer le pouvoir tampon des milieux; compare la stabilité offerte par terreau coco et hydroponie face aux variations de pH et de nutrition. | merge-page → comparaison-milieux |
 | `composition-ec` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre qu'une même EC peut cacher des ions différents; compare deux eaux de conductivité identique mais compositions minérales et effets nutritifs… | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `comprendre-l-ec` | existant | 22 | 22 utile | Angles réunis : Ajuster la solution hydroponique avec l'EC ; Comprendre ce que mesure l'EC ; Comprendre l'EC comme concentration globale ; Comprendre l'EC de l'eau ; Comprendre l'EC du sol ; +3. | merge-page → comprendre-ec |
 | `comprendre-le-ph` | existant | 7 | 7 utile | Angles réunis : Comparer les repères de pH selon le milieu ; Comprendre le pH ; Comprendre le pH du sol ; Comprendre le pH pour les piments ; pH et disponibilité des nutriments. | merge-page → comprendre-ph ; merge-page → ph-disponibilite ; merge-page → terreau-coco-hydro |
@@ -430,9 +414,9 @@ future page, sans supprimer leurs brouillons.
 | --- | --- | ---: | --- | --- | --- |
 | `adapter-engrais-eau` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Adapter l'engrais à l'eau de départ; combine minéraux de l'eau, engrais, EC finale et risque de doublon Cal-Mag. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `antagonismes-k-ca-mg` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre la concurrence entre K, Ca et Mg; montre équilibre ou blocages relatifs quand un élément domine. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `augmentation-progressive` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Augmenter les apports progressivement; propose ajuster, observer et continuer ou arrêter selon la réaction. | merge-page → augmentation-progressive |
+| `augmentation-progressive` | nouveau candidat | 2 | 2 utile | Angles réunis : Augmenter les apports progressivement ; Commencer à nourrir les jeunes plants. | merge-page → augmentation-progressive |
 | `azote` | existant | 1 | 1 utile | Fiche visuelle sur Rôle de l'azote dans le feuillage; compare manque, équilibre et excès et relie azote, chlorophylle et protéines. | Une seule proposition : contrôler les faits avant toute réutilisation. |
-| `bases-npk` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre l'équilibre NPK du piment; affiche un ratio général indicatif en insistant sur potassium et complémentarité des nutriments. | merge-page → bases-npk |
+| `bases-npk` | nouveau candidat | 6 | 2 évidente · 4 utile | Angles réunis : Comprendre l'équilibre NPK du piment ; Comprendre les nutriments ; Comprendre les rôles de N, P et K. | catalogue (nutriments-majeurs) ; merge-page → bases-npk ; merge-page → roles-nutriments |
 | `blocages-nutritifs` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Blocages et déséquilibres nutritifs; oppose nutriment présent dans le sol et réellement disponible pour la plante. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `calcium-magnesium-eau` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Calcium et magnésium dans l'eau d'arrosage; compare eaux peu ou très minéralisées, analyse et complément éventuel. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `calcium-magnesium-soufre` | nouveau candidat | 2 | 2 utile | Variantes : Au-delà du NPK — nutriments essentiels ; image-gen-1(20261007-175529). | catalogue (nutriments-secondaires) |
@@ -462,7 +446,7 @@ future page, sans supprimer leurs brouillons.
 | `formes-engrais` | nouveau candidat | 2 | 2 utile | Angles réunis : Choisir entre engrais liquide et granulés ; Choisir entre engrais liquide, poudre et granulés. | merge-page → formes-engrais |
 | `gypse` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Employer le gypse comme amendement; présente sulfate de calcium hydraté comme source de calcium et soufre avec effet limité sur le pH. | catalogue (matieres-premieres-amendements) |
 | `hydrolysat-poisson` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Évaluer l'hydrolysat de poisson comme engrais; fiche de matière première riche en azote avec vitesse, milieux et précautions. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `interactions-nutriments` | nouveau candidat | 5 | 5 utile | Variantes : Infographie française sur l’équilibre K-Ca-Mg ; Infographie végétale sur l’équilibre nutritif ; K, calcium et magnésium — l’équilibre compte ; Le triangle de l’équilibre minéral ; +1. | merge-page → interactions-nutriments |
+| `interactions-nutriments` | nouveau candidat | 6 | 6 utile | Angles réunis : Diagnostiquer les interactions entre nutriments ; Équilibrer potassium calcium et magnésium. | merge-page → interactions-nutriments |
 | `kieserite` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Employer la kiesérite; présente sulfate de magnésium monohydraté comme source concentrée de magnésium et soufre. | catalogue (matieres-premieres-engrais-mineral) |
 | `langbeinite` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Employer la langbeinite; présente un sulfate naturel apportant potassium magnésium et soufre à libération progressive. | catalogue (matieres-premieres-amendements) |
 | `lecture-engrais` | nouveau candidat | 8 | 8 utile | Angles réunis : Comprendre ce que signifie NPK 10-10-10 ; Lire les ratios NPK ; Lire une étiquette d'engrais. | merge-page → lecture-engrais |
@@ -477,7 +461,6 @@ future page, sans supprimer leurs brouillons.
 | `nitrate-potassium` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Connaître le nitrate de potassium; présente une source soluble de potassium et d'azote nitrique. | catalogue (matieres-premieres-engrais-mineral) |
 | `npk-par-stade` | nouveau candidat | 2 | 2 utile | Variantes : Guide NPK du piment, étape par étape ; Guide nutrition du piment, stade par stade. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `nutriments-dissous` | nouveau candidat | 2 | 2 utile | Variantes : Les nutriments dissous nourrissent les racines ; Les nutriments dissous nourrissent les racines(1). | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
-| `nutriments-majeurs` | nouveau candidat | 5 | 2 évidente · 3 utile | Angles réunis : Comprendre les nutriments ; Comprendre les rôles de N, P et K. | catalogue (nutriments-majeurs) ; merge-page → bases-npk ; merge-page → roles-nutriments |
 | `nutrition-adaptee` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Éviter le ratio nutritif magique; montre que lumière climat substrat stade et charge en fruits changent les besoins. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `nutrition-floraison` | nouveau candidat | 4 | 4 utile | Variantes : Floraison du piment — équilibre nutritif ; Floraison du poivron — garder l’équilibre ; Guide floraison du piment naturel ; Nutrition du piment en floraison. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `nutrition-fructification` | nouveau candidat | 5 | 5 utile | Angles réunis : Adapter la nutrition pendant la fructification ; Adapter les soins à la charge en fruits. | merge-page → nutrition-fructification |
@@ -515,7 +498,7 @@ future page, sans supprimer leurs brouillons.
 | `tourteau-karanja` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Employer le tourteau de karanja comme amendement; matière organique végétale aux usages et précautions à vérifier. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `tourteau-soja` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Employer le tourteau de soja comme amendement; source organique azotée dont le dosage doit être vérifié. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `trajet-nutriments` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Suivre les nutriments jusqu'aux racines; suit la solution nutritive depuis l'arrosage jusqu'à la zone racinaire et au drainage. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `types-fertilisation` | nouveau candidat | 5 | 5 utile | Variantes : Fertilisation minérale — l’équilibre essentiel ; Fertilisation minérale — l’équilibre nutritif ; Fertilisation minérale du piment ; Infographie sur l’engrais minéral soluble ; +1. | merge-page → types-fertilisation |
+| `types-fertilisation` | nouveau candidat | 8 | 8 utile | Angles réunis : Comprendre la fertilisation minérale ; Comprendre la fertilisation organique. | merge-page → types-fertilisation |
 | `uree` | nouveau candidat | 2 | 2 utile | Variantes : Fiche produit — l’urée au jardin ; Urée. | catalogue (matieres-premieres-engrais) ; catalogue (uree) |
 | `vitesse-nutriments` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer apports solides et liquides; solide généralement progressif liquide plus immédiatement disponible. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 
@@ -560,7 +543,7 @@ future page, sans supprimer leurs brouillons.
 | `substrat-pur-melange` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer matériau pur et mélange; aucune recette magique le mélange répond au besoin. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `substrat-semis` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Composer un substrat pour semis; compare mélange fin, humide et aéré aux substrats trop compacts ou trop riches. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `terre-jardin-pot` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Éviter la terre de jardin seule en pot; compare sol compact pauvre en air et mélange structuré avec matières aérantes. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `terreau-coco-hydro` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer terreau, coco et hydroponie; oppose réserve du terreau, arrosages réguliers du coco et solution contrôlée en hydro. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
+| `terreau-coco-hydro` | nouveau candidat | 15 | 15 utile | Angles réunis : Adapter le rôle de l'arrosage au milieu ; Aérer la zone racinaire ; Comparer les systèmes de culture ; Comparer terreau, coco et hydroponie. | merge-page → terreau-coco-hydro |
 | `terreau-prefertilise` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Gérer un terreau préfertilisé; montre réserve initiale, croissance puis relais nutritionnel sans doublon précoce. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `tourbe` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre les propriétés de la tourbe; présente rétention d'eau légèreté effet tampon mélange nécessaire et impact environnemental. | catalogue (matieres-premieres-substrat) |
 | `tourbe-sphaigne` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Employer la tourbe blonde de sphaigne; présente réserve d'eau légère acide et peu nutritive avec usages en mélange et précautions environnementales. | catalogue (matieres-premieres-substrat) |
@@ -590,10 +573,7 @@ future page, sans supprimer leurs brouillons.
 | Sujet | Statut | Fiches | Valeur | Différences | Regroupement / suite |
 | --- | --- | ---: | --- | --- | --- |
 | `acariens-sol` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Reconnaître les acariens du sol; rappelle que de nombreux acariens participent au réseau du sol et que tous ne sont pas ravageurs. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `amendements-du-sol` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Amendements de surface sous paillage; couverture de sol et matières ajoutées en surface autour des racines. | merge-page → amendements-du-sol |
-| `amendements-surface` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Utiliser des amendements de surface; couverture sur matières posées sous le paillage pour nourrir le sol vivant. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `arrosage-sol-vivant` | nouveau candidat | 2 | 2 utile | Angles réunis : Choisir l'arrosage d'un sol vivant ; Utiliser cinq à dix pour cent d'eau en sol vivant. | merge-page → arrosage-sol-vivant |
-| `arroser-sans-noyer` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Arroser un sol vivant sans noyer; associe humidité partout, paillage et stabilité sans saturation. | merge-page → arroser-sans-noyer |
 | `azomite` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Azomite comme matière première; fiche minérale dense avec composition, effet sur pH, usages et précautions. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `bacteries-sol` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Voir les bactéries recycler la matière du sol; montre décomposition minéralisation immobilisation et échanges dans le réseau trophique. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `basalte-volcanique` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Utiliser le basalte volcanique; présente une matière première minérale à libération lente pour les mélanges de sol. | catalogue (matieres-premieres-amendements) |
@@ -606,7 +586,6 @@ future page, sans supprimer leurs brouillons.
 | `choisir-le-volume-du-bac` | existant | 1 | 1 utile | Fiche visuelle sur Comprendre la stabilité d'un grand volume de sol; plus de réserve moins de variations et davantage d'espace vivant. | Une seule proposition : contrôler les faits avant toute réutilisation. |
 | `choisir-son-paillage` | existant | 11 | 11 utile | Angles réunis : Comprendre le rôle du paillage ; Comprendre le toit du sol vivant ; Créer un abri pour la vie du sol. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `collemboles` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Reconnaître les collemboles du substrat; explique leur rôle de décomposeurs leur présence en milieu humide et la différence avec un ravageur foliaire. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `comparaison-milieux` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer coco et sol vivant; oppose nutrition par solution contrôlée et entretien d'un sol vivant. | merge-page → comparaison-milieux |
 | `composer-sol-vivant` | nouveau candidat | 8 | 8 utile | Angles réunis : Composer un mélange de sol vivant ; Comprendre le super soil ; Construire un sol vivant équilibré. | merge-page → composer-sol-vivant ; merge-page → composition-sol-vivant |
 | `compost` | existant | 3 | 3 utile | Variantes : Le compost nourrit les piments ; Le compost, un cycle vivant ; Le cycle vivant du compost. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `compost-mur` | nouveau candidat | 3 | 3 utile | Angles réunis : Compost mûr comme matière première ; Nourrir le sol avec du compost mûr. | merge-page → compost-mur |
@@ -622,7 +601,6 @@ future page, sans supprimer leurs brouillons.
 | `diversite-racinaire` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Diversifier les racines dans un écosystème vivant; oppose plante seule et couvert végétal pour montrer des fonctions racinaires complémentaires. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `dolomie` | nouveau candidat | 3 | 3 utile | Variantes : Guide complet de la dolomie au jardin ; Guide illustré de la dolomie au jardin ; Guide pratique de la dolomie pour le sol. | catalogue (matieres-premieres-sol) |
 | `eau-sol-vivant` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Maintenir un sol vivant humide mais aéré; relie paillage racines organismes eau air et stabilité avec risques du trop sec et du trop humide. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `equilibre-air-eau-racines` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Équilibre air-eau dans un sol vivant; montre porosité, eau, air et trois états d'humidité du sol. | merge-page → equilibre-air-eau-racines |
 | `farine-algues` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Employer la farine d'algues marines; présente un complément riche en potassium et oligoéléments dont composition varie selon l'origine. | catalogue (matieres-premieres-engrais-organique) |
 | `farine-aretes-poisson` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Utiliser la farine d'arêtes de poisson; présente phosphore et calcium progressifs, usages, associations et précautions. | catalogue (matieres-premieres-sol) |
 | `farine-coton` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Employer la farine de graines de coton; présente une matière organique azotée dont composition et origine doivent être vérifiées. | catalogue (matieres-premieres-engrais-organique) |
@@ -631,7 +609,7 @@ future page, sans supprimer leurs brouillons.
 | `farine-os` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Employer la farine d'os; présente une source lente de phosphore et calcium dépendante du pH et de l'activité biologique. | catalogue (matieres-premieres-engrais-organique) |
 | `farine-plumes` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Employer la farine de plumes; présente une source organique d'azote à minéralisation lente. | catalogue (matieres-premieres-engrais-organique) |
 | `farine-poisson` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Employer la farine de poisson; présente une source organique azotée et phosphorée à minéralisation progressive et odeur possible. | catalogue (matieres-premieres-engrais-organique) |
-| `faune-sol` | nouveau candidat | 3 | 3 utile | Variantes : La brigade du sol vivant ; Le sol est vivant — petites bêtes, grandes aides ; Les recycleurs invisibles du sol vivant. | merge-page → faune-sol |
+| `faune-sol` | nouveau candidat | 5 | 5 utile | Angles réunis : Connaître l'équipe de nettoyage du sol ; Distinguer décomposeur et ravageur ; Identifier les enchytréides dans le sol. | merge-page → faune-sol |
 | `fientes-volailles` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Utiliser les fientes de volailles compostées; présente richesse nutritive, compostage préalable, dosage faible et risques de brûlure. | catalogue (matieres-premieres-engrais-organique) |
 | `frass-insectes` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Utiliser du frass d'insectes; présente nutriments, chitine, action progressive, usages et précautions. | catalogue (matieres-premieres-sol) |
 | `fumier-bovin-composte` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Employer du fumier bovin composté; présente un amendement organique mûr et ses précautions d'emploi. | catalogue (matieres-premieres-engrais-organique) |
@@ -653,7 +631,6 @@ future page, sans supprimer leurs brouillons.
 | `lombricompost` | existant | 2 | 2 utile | Variantes : Guide du lombricompost pour piments ; Lombicompost — l’or noir du sol vivant. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `lombricompostage` | nouveau candidat | 7 | 7 utile | Angles réunis : Bien démarrer le lombricompostage ; Choisir les déchets d'un lombricomposteur ; Comprendre le lombricompostage ; Doser le lombricompostage sans balance ; Maintenir un lombricomposteur ni trop chaud ni trop froid. | merge-page → lombricompostage |
 | `matiere-sol-plante` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Du sol à la plante; montre apport, transformation, libération puis absorption des nutriments. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `mycorhizes` | nouveau candidat | 4 | 4 utile | Angles réunis : Ce qui freine les mycorhizes ; Choisir un inoculant mycorhizien ; Favoriser les mycorhizes du piment ; Mycorhizer un plant de piment. | merge-page → mycorhizes |
 | `no-till` | existant | 10 | 10 utile | Angles réunis : Comprendre la culture sans travail du sol ; Comprendre un jardin durable en sol vivant ; Organiser les couches d'un bac no-till. | merge-page → no-till |
 | `nourrir-le-sol-plutot-que-la-plante` | existant | 4 | 4 utile | Variantes : Infographie du sol vivant sous paillage ; Nourrir le sol — le cycle vivant ; Nourrir le sol vivant(1) ; Nourrir le sol, récolter les piments. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `paillage-nutritif` | existant | 1 | 1 utile | Fiche visuelle sur Voir le paillage devenir ressource; matière en surface décomposeurs puis alimentation progressive du sol. | Une seule proposition : contrôler les faits avant toute réutilisation. |
@@ -672,7 +649,6 @@ future page, sans supprimer leurs brouillons.
 | `tourteau-neem` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Utiliser du tourteau de neem; présente matière organique progressive, effets allégués et précautions. | catalogue (tourteaux) |
 | `tourteau-ricin` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Utiliser du tourteau de ricin avec prudence; souligne toxicité, dosage non standardisé et interdiction d'accès aux animaux. | catalogue (tourteaux) |
 | `tourteau-soja` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Utiliser du tourteau de soja; présente source végétale azotée progressive pour sol vivant. | catalogue (tourteaux) |
-| `types-fertilisation` | nouveau candidat | 3 | 3 utile | Variantes : Fertilisation organique — nourrir le sol naturellement ; Infographie sur la fertilisation organique ; Infographie sur les engrais organiques. | merge-page → types-fertilisation |
 | `vermicompost` | existant | 10 | 10 utile | Angles réunis : Composer le repas des lombrics ; Comprendre comment les vers transforment la matière. | merge-page → vermicompost |
 | `vie-biologique-du-sol` | existant | 7 | 1 évidente · 6 utile | Angles réunis : Comprendre comment la matière se transforme ; Comprendre la minéralisation de la matière organique ; Découvrir la petite faune du sol ; Favoriser la diversité du sol vivant. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `vie-sol` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre le travail sous nos pieds; recycle libère structure et aide les racines. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
@@ -724,7 +700,6 @@ future page, sans supprimer leurs brouillons.
 | `table-a-maree` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre une table à marée; cycle ebb and flow pompe remplissage puis retour. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `temperature-eau` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Maintenir une eau hydroponique tempérée; eau trop chaude contient moins d'oxygène et stresse les racines. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `temperature-eau-oxygene` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Relier température de l'eau et oxygène dissous; oppose eau fraîche riche en oxygène et eau chaude défavorable aux racines. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `trop-plein-reservoir` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Repérer le niveau maximal d'un réservoir à trop-plein; le trop-plein fixe la hauteur d'eau et préserve une zone d'air. | merge-page → trop-plein-reservoir |
 | `volume-dwc` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Choisir le volume d'un réservoir DWC; grand volume change lentement mais reste à protéger et surveiller. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `volume-reservoir` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Choisir le volume d'un réservoir; compare autonomie stabilité thermique et fréquence d'entretien. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 
@@ -732,7 +707,7 @@ future page, sans supprimer leurs brouillons.
 
 | Sujet | Statut | Fiches | Valeur | Différences | Regroupement / suite |
 | --- | --- | ---: | --- | --- | --- |
-| `amendements-du-sol` | nouveau candidat | 2 | 2 utile | Angles réunis : Amendements pour améliorer le sol ; Analyser avant d'amender. | merge-page → amendements-du-sol |
+| `amendements-du-sol` | nouveau candidat | 4 | 4 utile | Angles réunis : Amendements de surface sous paillage ; Amendements pour améliorer le sol ; Analyser avant d'amender ; Utiliser des amendements de surface. | merge-page → amendements-du-sol |
 | `analyse-sol` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Lire une analyse de sol; propose un ordre de lecture du pH de la matière organique des nutriments et de la CEC. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `bac-sureleve` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Cultiver des piments en bac surélevé; présente volume partagé accès facile paillage et gestion de l'eau. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `battance` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre comment la pluie ferme la surface du sol; agrégats cassés pores bouchés ruissellement et croûte. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
@@ -770,7 +745,6 @@ future page, sans supprimer leurs brouillons.
 | `choisir-environnement` | nouveau candidat | 5 | 5 utile | Angles réunis : Choisir l'environnement de culture ; Choisir le lieu avant la variété ; Choisir son mode de culture ; Choisir son setup de culture. | merge-page → choisir-environnement |
 | `choisir-systeme-culture` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer terreau coco et hydroponie; oppose tolérance pilotage et réactivité sans meilleur système absolu. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `condensation-serre` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Condensation en serre; relie air humide, paroi froide, gouttes et besoin de circulation d'air. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `conditions-culture` | nouveau candidat | 1 | 1 évidente | Affiche introductive sur Maîtriser le milieu de culture; couverture très générale lumière, climat, eau et sol. | merge-page → conditions-culture |
 | `cultiver-en-pot-exterieur` | existant | 1 | 1 utile | Fiche visuelle sur Cultiver les piments dehors; résume saison limitée, choix variétal, course contre le temps et différence avec serre. | Une seule proposition : contrôler les faits avant toute réutilisation. |
 | `cultiver-sous-led` | existant | 2 | 2 utile | Angles réunis : Cultiver les piments sous LED ; Culture sous LED avec sol vivant. | merge-page → culture-led ; merge-page → culture-sous-led |
 | `cultiver-sous-serre` | existant | 1 | 1 utile | Fiche visuelle sur Prolonger la saison sous serre; couverture montrant chaleur accrue, air à réguler et saison plus longue. | Une seule proposition : contrôler les faits avant toute réutilisation. |
@@ -782,7 +756,7 @@ future page, sans supprimer leurs brouillons.
 | `culture-sous-tunnel` | nouveau candidat | 3 | 3 utile | Variantes : Guide de culture des piments sous tunnel ; Guide pratique — culture des piments sous tunnel ; Sous tunnel, des piments protégés. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `culture-tente` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Cultiver des piments en tente; présente contrôle lumière, air, climat et candidats variétaux. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `espacement-plants` | nouveau candidat | 2 | 2 utile | Variantes : Donne-leur de la place ! ; Donnez de l’espace à vos plants. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
-| `lumiere-fenetre` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre le climat près d'une vitre; montre écarts jour-nuit soleil froid local et compromis lumière température. | merge-page → lumiere-fenetre |
+| `lumiere-fenetre` | nouveau candidat | 4 | 4 utile | Angles réunis : Choisir d'abord l'endroit le plus lumineux ; Choisir la bonne fenêtre pour les piments ; Comprendre le climat près d'une vitre. | merge-page → lumiere-fenetre |
 | `mini-serre` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Utiliser une mini-serre au potager; présente petit abri contre froid et vent avec ouverture au soleil pour éviter la surchauffe. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `planifier-destination` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Choisir la destination avant de semer; relie intérieur terrasse jardin serre calendrier espace et variété. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `pot-ou-pleine-terre` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer culture en pot et en pleine terre; oppose mobilité et réactivité du pot à volume et stabilité du sol. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
@@ -790,7 +764,6 @@ future page, sans supprimer leurs brouillons.
 | `rythme-dehors-dedans` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Rythme de culture dehors ou dedans; oppose saisons naturelles et conditions pilotées en intérieur. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `serre-jour-nuit` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre l'écart jour-nuit sous serre; montre accumulation solaire le jour et chute rapide après le coucher du soleil. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `tente-led` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Créer un climat intérieur sous tente LED; montre interactions lumière air chaleur et contrôle accru dans une enceinte fermée. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `terreau-coco-hydro` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer les systèmes de culture; mêmes besoins racinaires mais façons de les fournir différentes. | merge-page → terreau-coco-hydro |
 
 ### 17-taille-et-conduite
 
@@ -818,7 +791,6 @@ future page, sans supprimer leurs brouillons.
 
 | Sujet | Statut | Fiches | Valeur | Différences | Regroupement / suite |
 | --- | --- | ---: | --- | --- | --- |
-| `anatomie-fleur-piment` | nouveau candidat | 3 | 3 utile | Variantes : Dans la fleur — naissance du piment ; Dans la fleur du piment ; La fleur du piment expliquée. | merge-page → anatomie-fleur-piment |
 | `autofecondation-et-croisement` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Autofécondation ou croisement; compare pollen de la même plante et pollen d'une autre plante. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `fleur-fecondee-ou-fleur-perdue` | existant | 6 | 6 utile | Variantes : Infographie — pourquoi les fleurs tombent — ; Pourquoi la fleur tombe-t-elle — ; Pourquoi les fleurs de piment tombent — ; Pourquoi les fleurs de piment tombent-elles — ; +2. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `floraison-progressive` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre la transition vers la floraison; montre que feuilles racines croissance et floraison continuent ensemble pendant la transition. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
@@ -855,7 +827,7 @@ future page, sans supprimer leurs brouillons.
 | `choisir-fruit-consommation` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Choisir un fruit mûr à manger; vérifie plant sain, couleur finale, état du fruit et variété identifiée. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `congeler-piment` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Congeler les piments; montre séchage, congélation entière ou coupée, changement de texture et usages cuisinés. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `derniere-recolte` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Récolter avant le froid; trier mûrs fruits en coloration et fruits encore verts. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `fin-saison` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Sauver la récolte en fin de saison; récolte avant gel, cuisine les fruits verts et congèle pour plus tard. | merge-page → fin-saison |
+| `fin-saison` | nouveau candidat | 5 | 5 utile | Angles réunis : Gagner quelques semaines en automne ; Obtenir des fruits mûrs avant l'automne ; Sauver la récolte en fin de saison. | merge-page → fin-saison ; merge-page → hivernage |
 | `gout-maturite` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre l'évolution du goût en mûrissant; compare notes végétales, douceur, arômes et texture du fruit vert au fruit mûr. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `maturation-apres-recolte` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Savoir si un poivron peut mûrir après récolte; compare fruit trop jeune, bien développé, en couleur et à couleur finale. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `moment-recolte` | nouveau candidat | 3 | 3 utile | Angles réunis : Choisir quand récolter un piment ; Reconnaître le bon moment de récolte. | merge-page → moment-recolte |
@@ -867,7 +839,6 @@ future page, sans supprimer leurs brouillons.
 | `recolte-progressive` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Récolter fruit après fruit; cueillir les fruits prêts sans vider la plante. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `sechage-deshydrateur` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Sécher les piments au déshydrateur; étaler régler selon appareil et vérifier texture après refroidissement. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `secher-des-piments` | existant | 7 | 7 utile | Angles réunis : Comprendre le séchage des piments ; Comprendre le séchage et la conservation ; Sécher les piments. | keep-separate (couverture-variante) ; keep-separate (couverture) ; merge-page → sechage-piments |
-| `tri-fruits` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Distinguer fruit très mûr et moisi; compare fruit mûr, très mûr, abîmé et moisi puis recommande d'écarter les fruits moisis. | merge-page → tri-fruits |
 | `vert-ou-mur` | existant | 1 | 1 utile | Fiche visuelle sur Choisir de récolter un piment vert ou mûr; goût texture rendement et graines diffèrent selon le stade. | Une seule proposition : contrôler les faits avant toute réutilisation. |
 
 ### 21-cuisine
@@ -890,8 +861,7 @@ future page, sans supprimer leurs brouillons.
 | `doro-wat` | nouveau candidat | 1 | 1 utile | Recette illustrée pour quatre personnes : oignons longuement fondus, berbéré et aromates, poulet mijoté puis œufs ajoutés en fin de cuisson. | catalogue (doro-wat) |
 | `dosage-saumure` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Calculer le sel d'une saumure; le calcul dépend de la masse de référence et de la recette éprouvée. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `doser-le-piment-dans-un-plat` | existant | 2 | 2 évidente | Variantes : Doser le piment, petit à petit ; Doser le piquant, petit à petit. | Évidente : faible priorité, à conserver sans en déduire un nouveau chapitre. |
-| `fermentation-lactique` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre la fermentation lactique; bactéries transforment sucres et acidifient sans que les bulles suffisent à prouver la sécurité. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `fermentation-piments` | nouveau candidat | 3 | 3 utile | Variantes : Infographie colorée sur la fermentation des piments ; La fermentation des piments expliquée ; La fermentation des piments expliquée(1). | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
+| `fermentation-piments` | nouveau candidat | 4 | 4 utile | Angles réunis : Comment fonctionne la fermentation des piments ; Comprendre la fermentation lactique. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `fermentation-saumatree` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Préparer le bocal de piments en saumure; immerger sous saumure et laisser évacuer les gaz avec matériel adapté. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `flocons-piment` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Faire des flocons de piment; décrit casser le piment sec, retirer la queue et conserver des morceaux plutôt que pulvériser. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `jerk-chicken` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Préparer un jerk chicken jamaïcain; recette au Scotch Bonnet thym épices et grillade avec marinade. | catalogue (recettes-pimentees) |
@@ -945,7 +915,7 @@ future page, sans supprimer leurs brouillons.
 | `manipuler-un-superhot` | existant | 2 | 2 utile | Variantes : Guide pratique — manipuler les piments forts en sécurité ; Guide sécurité des piments superhot. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `que-faire-apres-avoir-mange-trop-fort` | existant | 2 | 2 utile | Variantes : Ça brûle — Le guide anti-piquant ; Ça brûle ! Les bons réflexes. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `securite-piment` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Manipuler les piments forts en sécurité; évite visage aérez et nettoyez après préparation. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `tri-fruits` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Trier un piment fendu, marqué ou moisi; compare marque sèche, fissure, zone abîmée et moisissure avec conduite prudente. | merge-page → tri-fruits |
+| `tri-fruits` | nouveau candidat | 2 | 2 utile | Angles réunis : Distinguer fruit très mûr et moisi ; Trier un piment fendu, marqué ou moisi. | merge-page → tri-fruits |
 | `trop-piquant` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Réagir quand ça pique trop; arrêter manger un produit laitier si possible et demander aide en cas de détresse. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 
 ### 23-diagnostic-lire-la-plante
@@ -976,7 +946,7 @@ future page, sans supprimer leurs brouillons.
 | `diagnostic-differentiel` | nouveau candidat | 2 | 2 utile | Angles réunis : Distinguer ravageur, maladie, carence et stress ; Maladie ou pas. | merge-page → diagnostic-differentiel |
 | `diagnostic-disponibilite-nutriments` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Distinguer manque, excès et blocage; montre qu'une même feuille jaune peut venir d'un apport faible, excessif ou indisponible. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `diagnostic-hivernage` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Diagnostiquer un piment qui va mal en hiver; cherche température, lumière, substrat, racines et ravageurs avant correction. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `diagnostic-lumiere` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Reconnaître trop ou pas assez de lumière; compare feuilles pâles et sommet chaud aux tiges allongées et plante penchée. | merge-page → diagnostic-lumiere |
+| `diagnostic-lumiere` | nouveau candidat | 2 | 2 utile | Angles réunis : Lire la réponse du piment à la lumière ; Reconnaître trop ou pas assez de lumière. | merge-page → diagnostic-lumiere |
 | `diagnostic-nutritif` | nouveau candidat | 12 | 12 utile | Angles réunis : Chercher le motif d'une carence ; Comparer carences et excès de N, P, K et Ca ; Distinguer carence et blocage ; Distinguer carence excès et absorption bloquée ; Distinguer carence, blocage et excès ; +4. | merge-page → diagnostic-nutritif ; merge-page → diagnostic-nutrition |
 | `diagnostic-par-milieu` | nouveau candidat | 2 | 2 utile | Angles réunis : Risque de carences en hydro et coco ; Risque de carences en sol vivant. | merge-page → diagnostic-par-milieu |
 | `diagnostic-systematique` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Vérifier une plante avant de multiplier les soins; inspecte plusieurs zones et changements récents avant intervention. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
@@ -995,7 +965,6 @@ future page, sans supprimer leurs brouillons.
 | `fletrissement-vasculaire` | nouveau candidat | 2 | 2 utile | Angles réunis : Reconnaître un flétrissement bactérien ; Reconnaître une fusariose possible. | merge-page → fletrissement-vasculaire |
 | `inspection-piment` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Savoir où chercher sur un piment; inspecte pousses dessous des feuilles fleurs tiges et terreau. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `inspection-quotidienne` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Inspecter un piment en soixante secondes; propose regarder sommet, dessous, intérieur et pied avant toute décision. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `interactions-nutriments` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Diagnostiquer les interactions entre nutriments; montre compétitions K Ca Mg et autres blocages sans confondre symptôme et carence certaine. | merge-page → interactions-nutriments |
 | `intervenir-plante` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Savoir quand intervenir sur un piment; graduation du suivi à l'action rapide selon progression. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `lecture-feuilles` | nouveau candidat | 2 | 2 utile | Angles réunis : Lire couleur, forme et position des feuilles ; Lire la forme d'un symptôme foliaire. | merge-page → lecture-feuilles |
 | `lire-les-feuilles-d-un-piment` | existant | 7 | 1 évidente · 6 utile | Angles réunis : Commencer un diagnostic par les premiers signes ; Décrire un symptôme avant de diagnostiquer ; Diagnostiquer et protéger un piment ; Lire une plante avant de corriger. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
@@ -1046,7 +1015,6 @@ future page, sans supprimer leurs brouillons.
 | `efficacite-auxiliaires` | nouveau candidat | 2 | 2 utile | Variantes : Guide pratique de lutte biologique ; Les auxiliaires au secours des plantes. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `familles-maladies` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Distinguer quatre familles de maladies; oppose champignons, oomycètes, bactéries et virus avant toute intervention. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `faune-piment` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Distinguer ravageurs et auxiliaires autour du piment; classe petits animaux selon dégâts, prédation, décomposition et contexte. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `faune-sol` | nouveau candidat | 2 | 2 utile | Angles réunis : Distinguer décomposeur et ravageur ; Identifier les enchytréides dans le sol. | merge-page → faune-sol |
 | `fin-infestation` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Savoir si une infestation est maîtrisée; observe nouvelles feuilles, ravageurs, auxiliaires et tendance avant d'arrêter la surveillance. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `fonte-semis` | nouveau candidat | 2 | 2 utile | Variantes : Infographie — la fonte des semis ; La fonte des semis de piment. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `forficules` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Interpréter la présence de forficules; présente rôle d'auxiliaire ou dégâts selon contexte, abris et population. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
@@ -1121,7 +1089,7 @@ future page, sans supprimer leurs brouillons.
 | Sujet | Statut | Fiches | Valeur | Différences | Regroupement / suite |
 | --- | --- | ---: | --- | --- | --- |
 | `aspersion-automatique` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Installer une aspersion automatique; compare couverture des jets, chevauchement, vent, pression et réglage du réseau. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `automatisation-irrigation` | nouveau candidat | 3 | 3 utile | Angles réunis : Automatiser avec un détecteur de pluie ; Maintenir un niveau d'eau avec une vanne à flotteur ; Programmer un arrosage automatique. | merge-page → automatisation-irrigation |
+| `automatisation-irrigation` | nouveau candidat | 4 | 4 utile | Angles réunis : Automatiser avec un détecteur de pluie ; Automatiser l'irrigation des piments ; Maintenir un niveau d'eau avec une vanne à flotteur ; Programmer un arrosage automatique. | merge-page → automatisation-irrigation |
 | `autopot` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre l'irrigation AutoPot; explique vanne à flotteur, remontée capillaire, autonomie et contrôles en coco. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `capteur-humidite` | nouveau candidat | 2 | 2 utile | Angles réunis : Mesurer l'humidité du substrat ; Utiliser un capteur d'humidité du substrat. | merge-page → capteur-humidite |
 | `choisir-lampe` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Lire les caractéristiques d'une lampe horticole; distingue puissance consommée spectre couverture intensité distance et données commerciales à vérifier. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
@@ -1132,7 +1100,6 @@ future page, sans supprimer leurs brouillons.
 | `etiqueter-ses-plants` | existant | 1 | 1 utile | Fiche visuelle sur Étiqueter les semis sans perdre leur identité; nom date lot et croisements restent associés à chaque plant. | Une seule proposition : contrôler les faits avant toute réutilisation. |
 | `fertigation-automatique` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Automatiser une fertigation; décrit eau, dosage, contrôle EC-pH, filtration et irrigation par zones. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `filtre-irrigation` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Choisir et entretenir un filtre d'irrigation; compare qualité d'eau, types de filtres, finesse, entretien et pression. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `goutte-a-goutte` | nouveau candidat | 6 | 6 utile | Angles réunis : Comprendre l'irrigation goutte-à-goutte ; Comprendre le goutte-à-goutte enterré ; Installer un goutte-à-goutte avec pompe ; Installer un goutte-à-goutte sur substrat. | merge-page → goutte-a-goutte |
 | `goutte-a-goutte-gravite` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Installer un goutte-à-goutte par gravité; décrit réservoir surélevé, tuyau principal, dérivations et goutteurs réglables. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `irrigation-automatique` | nouveau candidat | 2 | 2 utile | Variantes : Guide d’irrigation automatique des piments ; Guide d’irrigation automatique des piments(1). | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `materiel-germination` | nouveau candidat | 3 | 3 utile | Variantes : Guide de germination des piments ; Guide essentiel du matériel de germination ; Kit de germination des piments. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
@@ -1140,10 +1107,10 @@ future page, sans supprimer leurs brouillons.
 | `plateau-capillaire` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Utiliser un plateau capillaire à réserve intégrée; décrit réserve basse, tapis humide, absorption par les pots et limites sanitaires. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `pompe-irrigation` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Dimensionner une pompe d'irrigation; distingue débit, hauteur et pression avec pertes de charge et risques de pompe faible. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `preparer-espace-calendrier` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Préparer son espace et son calendrier; couverture posant place disponible, date de départ et destination finale des plants. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `reseau-irrigation` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Composer un réseau d'irrigation; montre conduite principale, dérivations et distribution vers plusieurs plantes. | merge-page → reseau-irrigation |
+| `reseau-irrigation` | nouveau candidat | 2 | 2 utile | Angles réunis : Composer un réseau d'irrigation ; Comprendre les pertes de charge en irrigation. | merge-page → reseau-irrigation |
 | `reservoir-ecoulement-lent` | nouveau candidat | 2 | 2 utile | Angles réunis : Irriguer avec un réservoir à écoulement lent ; Utiliser un sac d'irrigation pour arbre. | merge-page → reservoir-ecoulement-lent |
-| `reservoir-irrigation` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Dimensionner un réservoir d'irrigation; calcule volume quotidien, autonomie et marge puis rappelle opacité et couvercle. | merge-page → reservoir-irrigation |
-| `subirrigation` | nouveau candidat | 2 | 2 utile | Angles réunis : Comprendre la subirrigation à la demande ; Installer une gouttière de subirrigation. | merge-page → subirrigation |
+| `reservoir-irrigation` | nouveau candidat | 2 | 2 utile | Angles réunis : Dimensionner un réservoir d'irrigation ; Préparer le réservoir d'irrigation. | merge-page → reservoir-irrigation |
+| `subirrigation` | nouveau candidat | 3 | 3 utile | Angles réunis : Comprendre la subirrigation à la demande ; Comprendre un bac SIP à réserve basse ; Installer une gouttière de subirrigation. | merge-page → subirrigation |
 | `tapis-capillaire` | nouveau candidat | 2 | 2 utile | Variantes : Guide du tapis capillaire pour plantes ; Guide du tapis capillaire pour plantes(1). | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `tensiometre` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Arroser avec un tensiomètre; explique mesure de tension du sol, lecture en kPa et déclenchement selon seuil. | merge-page → tensiometre |
 | `tuyau-suintant` | nouveau candidat | 2 | 2 utile | Variantes : Guide du tuyau suintant au potager ; Guide du tuyau suintant au potager(1). | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
@@ -1211,9 +1178,8 @@ future page, sans supprimer leurs brouillons.
 
 | Sujet | Statut | Fiches | Valeur | Différences | Regroupement / suite |
 | --- | --- | ---: | --- | --- | --- |
-| `arome-et-piquant` | nouveau candidat | 5 | 2 évidente · 3 utile | Angles réunis : Arôme et brûlure du piment ; Arômes et puissance du piment ; Capsaïcine, piquant et arômes. | merge-page → arome-et-piquant |
+| `arome-et-piquant` | nouveau candidat | 7 | 2 évidente · 5 utile | Angles réunis : Arôme et brûlure du piment ; Arômes et puissance du piment ; Capsaïcine, chaleur, piquant et arômes ; Capsaïcine, piquant et arômes. | merge-page → arome-et-piquant |
 | `aromes-piment` | nouveau candidat | 3 | 3 utile | Angles réunis : Décrire la palette aromatique d'un piment ; Décrire le parfum des Capsicum chinense. | merge-page → aromes-piment |
-| `capsaicine-definition` | nouveau candidat | 2 | 2 utile | Variantes : Capsaïcine — chaleur, piquant et arômes ; Capsaïcine — le secret du piquant. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `capsaicine-et-brulure` | nouveau candidat | 2 | 2 évidente | 2 traitements concurrents du même angle ; comparer structure, densité et illustration. | Évidente : faible priorité, à conserver sans en déduire un nouveau chapitre. |
 | `capsaicine-oiseaux` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre pourquoi les oiseaux sentent peu le piquant; compare réponse TRPV1 des mammifères et faible sensibilité des oiseaux avec dispersion des graines. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `choisir-force` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Choisir une force de piment adaptée; utilise Scoville comme repère sans confondre puissance et plaisir. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
@@ -1249,7 +1215,6 @@ future page, sans supprimer leurs brouillons.
 | `auxines-dominance-apicale` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Auxines et dominance apicale; montre production au sommet, bourgeons latéraux et effet d'une taille apicale. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `bacillus-racines` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Bacillus et vie des racines; distingue cellules actives et spores et propose plusieurs rôles autour des racines. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `biologie-feuille-piment` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Biologie de la feuille du piment; relie lumière, CO2, eau, chlorophylle, stomates et production de sucres. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `capsicum-sauvages` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Pourquoi les piments sauvages ont de petits fruits; oppose sélection humaine et dispersion de petites baies par les oiseaux. | merge-page → capsicum-sauvages |
 | `cellule-vegetale` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre la cellule végétale; présente paroi, membrane, noyau, vacuole et chloroplastes puis niveaux d'organisation. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `chlorophylle-lumiere` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Chlorophylle et lumière; montre absorption rouge et bleue et réflexion du vert par la feuille. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `croissance-plante` | nouveau candidat | 2 | 2 utile | Angles réunis : Comprendre comment grandit un piment ; Comprendre les besoins de croissance. | merge-page → croissance-plante |
@@ -1262,12 +1227,11 @@ future page, sans supprimer leurs brouillons.
 | `la-seve` | existant | 3 | 3 utile | Variantes : Infographie du transport des sucres chez le piment ; Le voyage des sucres dans la plante ; Le voyage du sucre dans la plante. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `photosynthese` | nouveau candidat | 9 | 9 utile | Angles réunis : Comment une feuille fabrique du sucre ; Comprendre la photosynthèse du piment ; Comprendre le rôle des chloroplastes. | merge-page → photosynthese |
 | `priorites` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Distinguer survivre et produire sous stress; la plante suspend fleurs et fruits avant de mourir. | merge-page → priorites |
-| `reponses-environnement` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre comment le piment réagit au milieu; présente phototropisme gravitropisme hydrotropisme et réponse au contact. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `reponses-plante` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre comment le piment réagit à son environnement; illustre phototropisme, gravitropisme, économie d'eau et contact des racines. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
+| `reponses-plante` | nouveau candidat | 2 | 2 utile | Angles réunis : Comprendre comment le piment réagit à son environnement ; Comprendre comment le piment réagit au milieu. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `respiration-plante` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre que la plante respire jour et nuit; relie sucres oxygène énergie et rejet de CO2 même dans l'obscurité. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `stades-culture` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Reconnaître les grands stades de culture; enchaîne germination plantule croissance floraison fructification maturation et fin de cycle. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `stomates` | existant | 13 | 13 utile | Angles réunis : Comprendre l'ouverture des stomates ; L'air change la transpiration végétale. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
-| `transport-eau-plante` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comment l'eau monte dans la plante; relie absorption racinaire, xylème et transpiration foliaire. | merge-page → transport-eau-plante |
+| `transport-eau-plante` | nouveau candidat | 2 | 2 utile | Angles réunis : Comment l'eau entre dans la racine ; Comment l'eau monte dans la plante. | merge-page → transport-eau-plante |
 | `transport-nutriments` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre le transport dans xylème et phloème; distingue montée d'eau et minéraux par le xylème et distribution des sucres par le phloème. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `xyleme` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre la montée de l'eau dans le xylème; relie absorption ions vaisseaux du xylème transpiration stomatique et maintien du flux. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `xyleme-et-phloeme` | existant | 3 | 3 utile | Angles réunis : Comprendre le transport dans le xylème et le phloème ; Suivre l'eau des racines aux feuilles. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
@@ -1278,14 +1242,14 @@ future page, sans supprimer leurs brouillons.
 | --- | --- | ---: | --- | --- | --- |
 | `anatomie-du-fruit` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Anatomie du fruit de piment; distingue paroi, placenta et graines sur un fruit ouvert. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `anatomie-feuille` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre l'anatomie d'une feuille; identifie pétiole, limbe et réseau de nervures reliant feuille à tige. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `anatomie-fleur` | nouveau candidat | 2 | 2 utile | Angles réunis : Anatomie de la fleur du piment ; Comprendre l'anatomie de la fleur de piment. | merge-page → anatomie-fleur-piment |
+| `anatomie-fleur` | nouveau candidat | 5 | 5 utile | Angles réunis : Anatomie de la fleur du piment ; Comprendre l'anatomie de la fleur de piment. | merge-page → anatomie-fleur-piment |
 | `anatomie-plante` | nouveau candidat | 5 | 1 évidente · 4 utile | Angles réunis : Comprendre les parties du piment ; Comprendre tige nœuds et branches ; Distinguer plant, fleur et piment ; Observer un plant de piment des racines aux fruits. | merge-page → anatomie-plante |
 | `capsicum-annuum` | existant | 3 | 3 utile | Variantes : Capsicum annuum — diversité des piments ; Capsicum annuum — mille formes, une espèce ; Une espèce, mille formes de piments. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `capsicum-baccatum` | existant | 1 | 1 évidente | Affiche introductive sur Découvrir Capsicum baccatum; couverture introductive sur couleurs, fraîcheur, arômes et diversité de formes. | catalogue (especes-capsicum) |
 | `capsicum-chinense` | existant | 3 | 3 utile | Angles réunis : Découvrir la diversité de Capsicum chinense ; Diversité de Capsicum chinense. | catalogue (diversite-especes-capsicum) ; catalogue (especes-capsicum) ; merge-page → identification-especes |
 | `capsicum-frutescens` | existant | 2 | 2 utile | Angles réunis : Diversité de Capsicum frutescens ; Reconnaître Capsicum frutescens. | catalogue (diversite-especes-capsicum) ; merge-page → identification-especes |
-| `capsicum-pubescens` | existant | 1 | 1 utile | Fiche visuelle sur Traits de Capsicum pubescens; met en avant fleurs violettes, feuillage velu et graines sombres. | merge-page → capsicum-pubescens |
-| `capsicum-sauvages` | nouveau candidat | 2 | 1 évidente · 1 utile | Angles réunis : Découvrir les Capsicum sauvages ; Diversité des Capsicum sauvages. | merge-page → capsicum-sauvages |
+| `capsicum-pubescens` | existant | 2 | 2 utile | Angles réunis : Capsicum pubescens face au froid et au gel ; Traits de Capsicum pubescens. | merge-page → capsicum-pubescens |
+| `capsicum-sauvages` | nouveau candidat | 4 | 1 évidente · 3 utile | Angles réunis : Découvrir les Capsicum sauvages ; Diversité des Capsicum sauvages ; Origine américaine des Capsicum sauvages ; Pourquoi les piments sauvages ont de petits fruits. | merge-page → capsicum-sauvages |
 | `differences-entre-especes` | existant | 1 | 1 utile | Fiche visuelle sur Signature des espèces de Capsicum; associe annuum, baccatum, chinense, pubescens et frutescens à des tendances. | catalogue (diversite-especes-capsicum) |
 | `diversite-fruits` | nouveau candidat | 3 | 3 utile | Angles réunis : Comprendre la diversité des formes de piments ; Diversité de taille des fruits de C. annuum ; Diversité des fruits de Capsicum frutescens. | merge-page → diversite-fruits |
 | `domestication` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Distinguer piment sauvage et cultivé; compare petits fruits dispersés et caractères sélectionnés. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
@@ -1301,13 +1265,12 @@ future page, sans supprimer leurs brouillons.
 | `le-monde-des-capsicum` | existant | 4 | 2 évidente · 2 utile | Angles réunis : Découvrir la diversité des piments ; Diversité du genre Capsicum. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `les-especes-cultivees` | existant | 2 | 2 utile | Variantes : Guide illustré des cinq espèces de piments ; Infographie botanique des cinq espèces de piments. | catalogue (especes-capsicum) |
 | `pedicelle-frutescens` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Reconnaître le pédicelle dressé de C. frutescens; suit fleur, fruit grandissant et fruit mûr porté vers le haut. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `taille-plants` | nouveau candidat | 2 | 2 utile | Variantes : Guide des tailles des plants de piment ; Guide des tailles des plants de piment(1). | merge-page → taille-plants |
+| `taille-plants` | nouveau candidat | 3 | 3 utile | Angles réunis : Comparer la taille adulte des plants de piment ; Comparer les tailles de plants. | merge-page → taille-plants |
 
 ### 30-histoire
 
 | Sujet | Statut | Fiches | Valeur | Différences | Regroupement / suite |
 | --- | --- | ---: | --- | --- | --- |
-| `capsicum-sauvages` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Origine américaine des Capsicum sauvages; carte des Amériques reliant Andes, forêts tropicales, montagnes et zones sèches. | merge-page → capsicum-sauvages |
 | `diffusion-mondiale-du-piment` | existant | 3 | 3 utile | Variantes : Le grand voyage du piment ; Le voyage mondial du piment ; Pourquoi le piment a conquis le monde —. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `dispersion-sauvage-piments` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Dispersion des piments sauvages; illustre fruit mangé par un oiseau, transport, déjection et nouvelle plante. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `domestication-piment` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comprendre la domestication des piments; montre choix conservation des graines et sélection répétée sur de nombreuses générations. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
@@ -1347,30 +1310,26 @@ future page, sans supprimer leurs brouillons.
 | Sujet | Statut | Fiches | Valeur | Différences | Regroupement / suite |
 | --- | --- | ---: | --- | --- | --- |
 | `catalogue-biochar` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Planche de fiches sur le biochar; montage de nombreuses fiches françaises sur propriétés, usages, dosages et précautions du biochar. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `catalogue-lampes-horticoles` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Panorama des marques de lampes horticoles; classe marques et gammes par usage domestique, production, serre et recherche. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `catalogue-varietes` | nouveau candidat | 1 | 1 évidente | Affiche introductive sur Explorer le catalogue des variétés; couverture générale pour explorer, comparer et choisir des piments. | Évidente : faible priorité, à conserver sans en déduire un nouveau chapitre. |
 | `chinense-doux` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Collection de Capsicum chinense doux et parfumés; compare Habanada, Biquinho et Trinidad Perfume par arômes et faible piquant. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `choisir-piment-espace` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Choisir un piment selon l'espace; compare plantes compacte, buissonnante, grande et très grande. | merge-page → choix-varietes |
 | `choisir-piment-selon-envie` | nouveau candidat | 2 | 2 évidente | Variantes : Trouvez votre piment idéal ; Un piment pour chaque envie. | Évidente : faible priorité, à conserver sans en déduire un nouveau chapitre. |
 | `choisir-premier-piment` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Choisir son premier piment; croise force, saveur, place disponible, lumière et durée de saison. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `choisir-variete` | nouveau candidat | 2 | 2 utile | Variantes : Guide ultime pour choisir vos piments ; Le bon piment pour mon projet. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
-| `choisir-variete-climat` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Choisir une variété selon la longueur d'été; croise climat et temps de maturation avec plusieurs exemples de variétés. | merge-page → choix-varietes |
-| `choisir-variete-setup` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Choisir une variété selon ses contraintes; met en relation fenêtre, précocité, port, charge et taille de fruit. | merge-page → choix-varietes |
+| `choix-varietes` | nouveau candidat | 5 | 5 utile | Angles réunis : Choisir un piment selon l'espace ; Choisir une variété selon la longueur d'été ; Choisir une variété selon ses contraintes ; Compromis pour choisir ses piments ; Construire une shortlist de variétés. | merge-page → choix-varietes |
 | `climat-france` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Choisir des piments selon le climat français; carte indicative chaleur gel et durée sans garantir une récolte locale. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `collection-chaleur-secheresse` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer trois piments pour chaleur et manque d'eau; compare Cayennetta Black Pearl et Black Olive avec réserves sur récolte. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `collection-climat-frais` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer trois piments pour été frais; compare Hungarian Hot Wax Cayennetta et Rocoto Canario sans garantie de maturité. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
+| `collection-faible-lumiere` | nouveau candidat | 2 | 2 utile | Angles réunis : Collection de piments pour faible lumière ; Collection de piments tolérant moins de soleil. | merge-page → collection-faible-lumiere |
 | `collection-fenetre` | nouveau candidat | 2 | 2 utile | Variantes : Les 12 champions de la fenêtre ; Les 12 champions de la fenêtre(1). | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
-| `collection-lampes-horticoles` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer des marques de lampes horticoles; classe des offres commerciales par gamme mais exige une vérification datée des modèles prix et disponibilités. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
+| `collection-lampes-horticoles` | nouveau candidat | 2 | 2 utile | Angles réunis : Comparer des marques de lampes horticoles ; Panorama des marques de lampes horticoles. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `collection-petit-espace` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer trois piments compacts; compare Quickfire Pot-a-Peño et Apache avec encombrement du pot. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `collection-precocite` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer les variétés par durée de culture; compare la durée de la germination au fruit mûr entre plusieurs variétés. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
+| `collection-precocite` | nouveau candidat | 4 | 4 utile | Angles réunis : Comparer le temps du semis au fruit selon la variété ; Comparer les variétés par durée de culture. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `collection-profils-annuum` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer de grands profils de Capsicum annuum; regroupe formes usages couleurs et niveaux de force pour faciliter une exploration comparative. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `collection-superhots` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Explorer les piments superhots; regroupe des variétés extrêmement fortes pour comparaison de lignée forme précocité et réputation. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `collection-taille-fruits` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer les variétés par taille de fruit; classe des variétés de fruits miniatures à géants avec plusieurs exemples. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `collections-selection` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Choisir un piment selon son usage; compact précoce aromatique goût et force selon contexte. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `comparer-varietes` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer deux variétés selon ses priorités; met en balance goût, force, précocité, espace et productivité. | merge-page → comparer-piments |
-| `compromis-choix-variete` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Compromis pour choisir ses piments; met en balance goûts, force, précocité, espace, saison et conditions. | merge-page → choix-varietes |
 | `decouvrir-les-varietes-par-envie` | nouveau candidat | 1 | 1 évidente | Affiche promotionnelle invitant à choisir un piment selon des qualificatifs très généraux comme rare, surprenant, puissant, gourmand ou compact. | Évidente : faible priorité, à conserver sans en déduire un nouveau chapitre. |
-| `duree-cycle-varietes` | nouveau candidat | 3 | 3 utile | Variantes : Guide des temps de croissance des piments ; Guide des temps de croissance des piments(1) ; Guide illustré des délais de culture des piments. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `especes-temperaments` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer les tempéraments des cinq espèces; associe annuum polyvalent, baccatum fruité, chinense intense, pubescens à part et frutescens vif. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `exigence-variete` | nouveau candidat | 1 | 1 utile | Fiche variété illustrée sur Comparer des variétés faciles ou exigeantes; propose de regarder lumière, chaleur, temps, tolérance et taille plutôt que rareté ou force. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `habanero-scotch-bonnet` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer Habanero et Scotch Bonnet; compare forme, parfum, force et origines sans réduire chaque groupe à une seule variété. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
@@ -1381,13 +1340,9 @@ future page, sans supprimer leurs brouillons.
 | `piments-climat-frais` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Collection de piments pour climat frais; compare rocoto, Hungarian Hot Wax et Aji Finlandia selon fraîcheur et gel. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `piments-en-pot` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Collection de piments compacts en pot; compare Prairie Fire, Biquinho et Aji Fantasy Stripey avec volumes indicatifs. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `piments-ete-court` | nouveau candidat | 2 | 2 utile | Variantes : Guide des piments pour été court ; Trois piments précoces pour l’été court. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
-| `piments-faible-lumiere` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Collection de piments pour faible lumière; compare Siberian Indoor, Thai Hot et Biquinho sans promettre une fructification sans soleil. | merge-page → collection-faible-lumiere |
 | `piments-fenetre-peu-lumineuse` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Choisir des piments pour une fenêtre peu lumineuse; collection à dériver de preuves de production en lumière limitée. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `piments-qui-produisent-derriere-une-fenetre-sans-led` | existant | 2 | 2 utile | Angles réunis : Choisir des piments pour une fenêtre ; Collection de piments adaptés à la fenêtre. | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `piments-sous-led` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Collection de piments compacts sous LED; compare QuickFire, Siberian Indoor et Prairie Fire selon hauteur et largeur. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
-| `piments-tolerants-ombre` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Collection de piments tolérant moins de soleil; compare Siberian Indoor, Prairie Fire et Filius Blue avec limites explicites. | merge-page → collection-faible-lumiere |
-| `shortlist-varietes` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Construire une shortlist de variétés; part de nombreux choix, filtre puis conserve trois à cinq candidats. | merge-page → choix-varietes |
-| `taille-plants-piment` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Comparer les tailles de plants; échelle de nain à arbustif avec exemples et hauteurs. | merge-page → taille-plants |
 | `usages-piments` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Choisir un piment selon l'usage culinaire; regroupe manger frais, cuisiner, mettre en sauce, sécher, réduire en poudre ou conserver. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |
 | `varietes-adaptees-setup` | nouveau candidat | 3 | 3 utile | Variantes : Variétés adaptées aux conditions difficiles ; Variétés de poivrons adaptées aux défis กรุงเทพมหานครฯ ; Variétés de poivrons adaptées aux défis กรุงเทพมหานครฯ (1). | Comparer les variantes avant rédaction ; aucune gagnante n’est choisie ici. |
 | `varietes-chaleur-secheresse` | nouveau candidat | 1 | 1 utile | Fiche visuelle sur Variétés face à la chaleur et à la sécheresse; compare Black Pearl et NuMex Easter selon chaleur, eau et reprise. | Nouveau sujet candidat : valider son utilité UX avant d’en faire une page. |

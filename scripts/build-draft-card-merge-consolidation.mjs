@@ -62,6 +62,10 @@ const rejectedGroups = new Map([
   ['photosynthese', 'Le rôle nutritionnel du magnésium est un sous-sujet distinct du mécanisme de photosynthèse.'],
   ['priorites', 'Arbitrer les derniers fruits et comprendre la réponse biologique au stress sont deux besoins distincts.'],
 ]);
+const targetsCreatedByMerge = new Set([
+  'collections/choix-varietes',
+  'collections/collection-faible-lumiere',
+]);
 
 const inventory = JSON.parse(fs.readFileSync(inventoryPath, 'utf8'));
 const audit = JSON.parse(fs.readFileSync(auditPath, 'utf8'));
@@ -122,7 +126,9 @@ const groups = [...groupsByCanonical.entries()].sort(([left], [right]) => compar
     return {
       canonical_path: canonicalPath,
       canonical_label: canonicalSubject?.label ?? canonicalPath.split('/').at(-1).replaceAll('-', ' '),
-      target_state: canonicalSubject ? (existingAnchor ? 'existing-folder' : 'new-folder') : 'create-page',
+      target_state: targetsCreatedByMerge.has(canonicalPath)
+        ? 'created-by-merge'
+        : canonicalSubject ? (existingAnchor ? 'existing-folder' : 'new-folder') : 'create-page',
       proposal_count: groupDecisions.length,
       member_paths: memberPaths,
       source_cards: memberPaths.reduce((total, member) => total + (subjectsByPath.get(member)?.card_count ?? 0), 0),
@@ -143,7 +149,7 @@ const output = {
     visual_review: proposals.filter((subject) => subject.architecture === 'merge-candidate').length,
   },
   method: 'Chaque rattachement est résolu vers un chemin canonique complet. Les collisions de slug sont arbitrées par la question utilisateur ; quatre ressemblances lexicales sans réponse commune sont rejetées.',
-  application: 'Décision d’architecture seulement. Aucun dossier source n’est déplacé tant que les travaux parallèles sur sources/guide sont actifs.',
+  application: 'Appliquée le 2026-10-14 : 35 groupes fusionnés, 47 anciens chemins retirés et table de routage ramenée à 1 222 cibles.',
   totals: {
     consolidated_proposals: decisions.filter((decision) => decision.verdict === 'consolidate').length,
     rejected_proposals: rejected.length,
@@ -153,6 +159,7 @@ const output = {
     existing_targets: groups.filter((group) => group.target_state === 'existing-folder').length,
     new_targets: groups.filter((group) => group.target_state === 'new-folder').length,
     pages_to_create: groups.filter((group) => group.target_state === 'create-page').length,
+    pages_created: groups.filter((group) => group.target_state === 'created-by-merge').length,
   },
   rejected_groups: [...rejectedGroups.entries()].map(([group, rationale]) => ({ group, rationale })),
   groups,
@@ -174,13 +181,13 @@ const rejectedRows = rejected.map((decision) => [
   decision.rationale,
 ]);
 const markdown = `# Consolidation des 194 regroupements\n\n` +
-  `Décision d’architecture du ${output.reviewed}. Aucun fichier source n’est déplacé pendant les travaux parallèles sur \`sources/guide\`.\n\n` +
+  `Décision d’architecture du ${output.reviewed}. Les 35 fusions de dossiers ont été appliquées le même jour ; le détail est conservé dans \`docs/content/draft-card-folder-merges.json\`.\n\n` +
   `## Résultat\n\n` +
   `- ${output.scope.proposals} propositions examinées : ${output.totals.consolidated_proposals} confirmées et ${output.totals.rejected_proposals} rejetées ;\n` +
   `- ${output.totals.canonical_groups} groupes canoniques ;\n` +
   `- ${output.totals.groups_already_in_one_folder} groupes déjà réunis dans un seul dossier ;\n` +
-  `- ${output.totals.groups_requiring_folder_merge} groupes demanderont une fusion de dossiers ;\n` +
-  `- ${output.totals.pages_to_create} nouvelles cibles devront être créées.\n\n` +
+  `- ${output.totals.groups_requiring_folder_merge} groupes ont été fusionnés ;\n` +
+  `- ${output.totals.pages_created} nouvelles cibles ont été créées.\n\n` +
   `## Faux rapprochements écartés\n\n` +
   `| Groupe initial | Sujet conservé séparément | Motif |\n| --- | --- | --- |\n` +
   rejectedRows.map((row) => `| ${row.map(markdownCell).join(' | ')} |`).join('\n') +
