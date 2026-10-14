@@ -11,7 +11,10 @@ Les fichiers lourds hors Git se sauvegardent et se récupèrent avec `pnpm sourc
   domaine, par page, par collection, par variété ; chaque dossier a un `readme.md` (ce que la page
   doit contenir, fiches brouillon présentes). Généré par `scripts/build-guide-tree.mjs` ; les fiches
   brouillon ChatGPT y ont été rangées par `scripts/sort-draft-cards.mjs`. Les images (1,5 Go) restent
-  hors git, seuls les readmes et les descriptions JSON sont versionnés.
+  hors git, seuls les readmes et les descriptions JSON sont versionnés. Les 826 références retenues
+  et leur usage sûr sont indexés dans
+  [draft-card-exploitation.md](../docs/content/draft-card-exploitation.md) : structure visuelle,
+  couverture ou comparaison, jamais preuve factuelle ni image publiable par défaut.
 - `guide/**/sources.md` — sources web par domaine et par page. Deux campagnes le 2026-09-18 :
   **498 fichiers, 585 URL distinctes** toutes ouvertes et lues avant citation, 30 PDF enregistrés
   hors git, droits notés pour chaque entrée ; 66 variétés sur 78 avec au moins une source ; ~120

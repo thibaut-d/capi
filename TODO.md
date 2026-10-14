@@ -330,6 +330,14 @@ recommencer ni déplacer deux fois la même image.
     est confirmée, la variante jardin déjà retenue reste utile et la nouvelle variante redondante
     passe en réserve. Il ne reste plus aucun sous-angle, alternative ou complément post-fusion à
     revoir ; la liste courte compte désormais 826 références et la réserve 792.
+    L’exploitation éditoriale de ces 826 références est préparée le 2026-10-15 dans
+    [draft-card-exploitation.md](docs/content/draft-card-exploitation.md) et sa version JSON : chaque
+    fiche porte désormais un rôle sûr (421 principales de structure, 305 compléments de couverture,
+    100 alternatives de comparaison), sans être traitée comme preuve factuelle ni comme image
+    publiable. La file distingue 2 pages publiées à comparer, 144 sujets avec sources documentées,
+    25 sujets existants à sourcer et 250 candidats d’architecture auditée à matérialiser ; un premier
+    lot autonome de 24 sujets sourcés est explicitement ordonné. L’inventaire de sélection demandé
+    au propriétaire est ainsi remis sous une forme générée et reproductible.
     Cibles complètes et arbitrages consignés dans
     [draft-card-merge-consolidation.md](docs/content/draft-card-merge-consolidation.md) et sa version
     JSON, avec le journal d’application dans
