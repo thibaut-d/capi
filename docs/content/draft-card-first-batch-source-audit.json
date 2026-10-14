@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "audited": "2026-10-15",
+  "scope": "Premier lot de 24 sujets sourcés du manifeste d’exploitation des fiches A4.",
+  "policy": {
+    "a4_role": "Les fiches A4 orientent la structure et les questions utilisateur, jamais les faits.",
+    "ready_to_draft": "Les sources déclarées couvrent le cœur de la réponse utile.",
+    "ready_with_limits": "Une page peut être rédigée si les exclusions et incertitudes indiquées restent visibles.",
+    "product_comparison_only": "Les sources décrivent surtout des produits ou fabricants ; elles permettent une comparaison attribuée, pas une règle agronomique générale.",
+    "needs_more_sources": "Le dossier ne permet pas encore de répondre honnêtement à la question principale.",
+    "url_policy": "Les URL devront être rouvertes et lues au moment de la rédaction finale. Cet audit qualifie le dossier existant sans transformer son inventaire en preuve nouvelle."
+  },
+  "subjects": [
+    {
+      "path": "01-bases/quand-semer",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Répondre à « combien de semaines avant ma date locale de plantation ? », sans calendrier français universel.",
+      "supported": ["repères pratiques français déjà documentés"],
+      "exclude": ["mois fixes valables partout", "règle universelle de huit à dix semaines"],
+      "rationale": "Deux sources pratiques seulement, centrées sur un calendrier français et insuffisantes pour une règle relative au gel et au setup."
+    },
+    {
+      "path": "02-graines-et-germination/ga3-et-germination",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Expliquer quand l’acide gibbérellique est une expérimentation, quels effets sont observés et pourquoi il ne remplace pas les bases de germination.",
+      "supported": ["effets expérimentaux de gibbérellines", "résultats propres à certaines espèces et conditions", "comparaison prudente avec d’autres prétraitements"],
+      "exclude": ["dose universelle", "protocole garanti", "assimilation de GA4+7 à GA3"],
+      "rationale": "Le dossier contient des études primaires, dont une sur Capsicum chinense, mais les molécules, doses et résultats ne sont pas interchangeables."
+    },
+    {
+      "path": "02-graines-et-germination/hydropriming",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Dire si un trempage contrôlé à l’eau aide réellement une graine de piment et fournir un protocole sûr si les preuves le permettent.",
+      "supported": ["principe général d’amorçage des graines"],
+      "exclude": ["durée de trempage pour le piment", "gain de germination garanti", "confusion avec un amorçage à la proline"],
+      "rationale": "Les sources sont générales ou portent sur un traitement différent ; elles ne suffisent pas pour un protocole d’hydropriming du piment."
+    },
+    {
+      "path": "03-jeunes-plants/endurcir-un-plant",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Donner une transition progressive et observable entre intérieur et extérieur.",
+      "supported": ["acclimatation sur une à deux semaines", "exposition progressive", "arrosage réduit sans flétrissement", "absence d’engrais pendant l’endurcissement"],
+      "exclude": ["planning quotidien rigide", "seuil présenté comme universel à tous les plants"],
+      "rationale": "Une source universitaire couvre directement le geste, sa progression et ses principaux garde-fous."
+    },
+    {
+      "path": "03-jeunes-plants/eviter-les-plantules-qui-filent",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Aider à reconnaître une plantule qui file, corriger la cause et savoir ce qui est récupérable.",
+      "supported": ["pistes pratiques à vérifier"],
+      "exclude": ["diagnostic certain à partir d’un seul symptôme", "distance de lampe universelle"],
+      "rationale": "Le dossier repose sur un seul article horticole non institutionnel."
+    },
+    {
+      "path": "03-jeunes-plants/les-premieres-vraies-feuilles",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Permettre de distinguer cotylédons et premières vraies feuilles et d’expliquer ce que ce jalon change.",
+      "supported": ["définition des cotylédons et vraies feuilles", "usage du jalon dans le suivi d’un semis"],
+      "exclude": ["délai précis propre au piment", "rempotage automatique dès une feuille"],
+      "rationale": "La source universitaire est solide mais prend la tomate pour exemple ; la définition est transférable, pas un calendrier Capsicum."
+    },
+    {
+      "path": "04-racines/comment-les-racines-absorbent-l-eau",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Montrer le trajet de l’eau depuis le substrat jusqu’au xylème sans réduire tout le mécanisme à un slogan.",
+      "supported": ["gradient hydrique", "poils absorbants", "voies apoplastique et symplastique", "entrée dans le xylème"],
+      "exclude": ["« les racines boivent » comme explication complète"],
+      "rationale": "Un manuel universitaire ouvert couvre le mécanisme et le vocabulaire nécessaires."
+    },
+    {
+      "path": "04-racines/comprendre-les-racines",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Donner en trois secondes les fonctions majeures des racines, puis leur organisation essentielle.",
+      "supported": ["ancrage", "absorption", "stockage", "zones et tissus principaux de la racine"],
+      "exclude": ["diagnostic de santé par couleur", "propriétés particulières de la fibre de coco", "règles de taille racinaire"],
+      "rationale": "Le manuel ouvert et l’illustration libre couvrent une fiche de base ; les extrapolations de l’A4 sont explicitement écartées."
+    },
+    {
+      "path": "04-racines/les-racines-ont-besoin-d-oxygene",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Relier manque d’air, excès d’eau et perte de fonction racinaire, puis donner les signes et leviers utiles.",
+      "supported": ["respiration racinaire", "effets de l’engorgement", "baisse de l’oxygène dans le sol", "conséquences physiologiques"],
+      "exclude": ["seuil unique d’oxygène pour tous les substrats"],
+      "rationale": "Une source technique universitaire et une étude ouverte sur l’engorgement soutiennent directement le cœur de la page."
+    },
+    {
+      "path": "05-contenants-et-rempotage/bac-auto-irrigant-sip-earthbox",
+      "verdict": "product-comparison-only",
+      "ux_goal": "Expliquer le mécanisme d’un bac à réserve par capillarité et distinguer le principe générique de l’exemple EarthBox.",
+      "supported": ["construction et usage déclarés du produit", "principe général d’un bac à réserve"],
+      "exclude": ["supériorité agronomique générale", "économie d’eau non attribuée", "avertissements universels"],
+      "rationale": "Le dossier est dominé par le fabricant et une source encyclopédique ; il documente un produit, pas une recommandation indépendante."
+    },
+    {
+      "path": "05-contenants-et-rempotage/choisir-son-pot",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Faire choisir selon drainage, stabilité, chaleur, poids et fréquence d’arrosage plutôt que par une taille magique.",
+      "supported": ["effets pratiques des matériaux", "importance du drainage", "compromis des pots en tissu"],
+      "exclude": ["volume universel de dix à quinze litres", "taille de pot indépendante de la variété et du setup"],
+      "rationale": "Les matériaux sont documentés, mais le volume recommandé par l’A4 ne l’est pas dans ce dossier."
+    },
+    {
+      "path": "05-contenants-et-rempotage/terre-cuite-plastique-bois-quel-contenant",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Comparer les matériaux par conséquences concrètes : eau, chaleur, poids, durée et entretien.",
+      "supported": ["porosité de la terre cuite", "rétention et légèreté du plastique", "compromis d’usage des matériaux"],
+      "exclude": ["traitement du bois supposé sans source", "résistance au gel affirmée pour tout produit"],
+      "rationale": "Une source universitaire couvre directement les compromis entre matériaux de contenants."
+    },
+    {
+      "path": "06-lumiere/distance-entre-lampe-et-plante",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Faire régler une lampe à partir d’une mesure ou de sa carte PPFD, puis des réactions du plant, sans centimètres universels.",
+      "supported": ["exemple de recommandations fabricant"],
+      "exclude": ["distance fixe par stade", "transposition d’une culture de cannabis au piment"],
+      "rationale": "Les deux sources sont un site orienté cannabis et un fabricant ; elles ne fondent pas une règle générale."
+    },
+    {
+      "path": "06-lumiere/dli",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Expliquer la quantité totale de lumière reçue par jour et comment durée et PPFD se combinent.",
+      "supported": ["définition du DLI", "formule de calcul", "lecture de catégories horticoles générales", "réponse du poivron doux à différents régimes lumineux"],
+      "exclude": ["cible Capsicum universelle tirée d’une table générique", "seuil de rendement valable pour tous les setups"],
+      "rationale": "Le dossier combine documentation instrumentale, vulgarisation universitaire et étude sur poivron, mais ne justifie pas une valeur cible unique."
+    },
+    {
+      "path": "06-lumiere/lire-une-carte-ppfd",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Apprendre à lire hauteur, surface, moyenne, minimum et uniformité d’une carte PPFD sans prendre la publicité pour une mesure indépendante.",
+      "supported": ["exemple concret de carte fabricant"],
+      "exclude": ["valeurs fabricant généralisées", "distance par stade présentée comme norme"],
+      "rationale": "Une seule documentation fabricant est présente ; une source indépendante sur la mesure et l’uniformité manque."
+    },
+    {
+      "path": "06-lumiere/photoperiode",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Distinguer durée d’éclairage, quantité totale de lumière et réponse de floraison du piment.",
+      "supported": ["caractère généralement neutre au jour dans les conditions étudiées", "effets expérimentaux de cycles inhabituels", "interaction avec lumière nocturne et far-red"],
+      "exclude": ["recette domestique directement déduite d’un protocole expérimental", "neutralité absolue de toutes les lignées"],
+      "rationale": "Trois études primaires récentes permettent une page solide si les conditions expérimentales restent visibles."
+    },
+    {
+      "path": "06-lumiere/ppf-et-efficacite-d-une-lampe-mol-j",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Comparer ce qu’une lampe émet, ce qui atteint la plante et l’électricité nécessaire.",
+      "supported": ["définitions pratiques à confirmer"],
+      "exclude": ["seuil actuel de bonne efficacité", "classement de lampes à partir d’une seule source praticienne"],
+      "rationale": "Les deux articles viennent du même site praticien ; une référence institutionnelle ou normative est nécessaire."
+    },
+    {
+      "path": "06-lumiere/ppfd",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Expliquer la densité instantanée de photons et ce que la mesure dit — ou ne dit pas — à l’utilisateur.",
+      "supported": ["définition pratique à confirmer"],
+      "exclude": ["cibles par stade du piment", "valeurs universelles"],
+      "rationale": "Une seule source praticienne est documentée et ne suffit pas pour les valeurs proposées par l’A4."
+    },
+    {
+      "path": "06-lumiere/survivre-ou-produire-ce-que-la-lumiere-permet",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Faire comprendre qu’une plante vivante n’est pas nécessairement assez éclairée pour produire, sans inventer de paliers chiffrés.",
+      "supported": ["relation entre supplément lumineux et rendement en faible lumière naturelle", "différence conceptuelle entre maintien et production"],
+      "exclude": ["seuils chiffrés survivre/croître/produire", "promesse de rendement"],
+      "rationale": "Une étude sur poivron soutient le message central, mais pas une échelle simple de seuils."
+    },
+    {
+      "path": "07-temperature-humidite-et-climat/saison-courte",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Aider à gagner du temps utile avant et pendant un été court, tout en montrant que la date dépend du climat et de la variété.",
+      "supported": ["démarrage intérieur avant transplantation", "choix variétal", "degrés-jours", "protection et gestion de fin de saison"],
+      "exclude": ["nombre unique de semaines avant plantation", "valeurs vendeur présentées comme indépendantes"],
+      "rationale": "Le dossier est riche et diversifié, mais les extensions donnent six, huit ou dix semaines selon leurs contextes ; cette contradiction doit rester explicite."
+    },
+    {
+      "path": "07-temperature-humidite-et-climat/vpd",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Expliquer ce que mesure le déficit de pression de vapeur et comment l’utiliser sans fausse précision.",
+      "supported": ["définition générale", "lecture indicative d’un graphique"],
+      "exclude": ["plages cibles Capsicum par stade", "diagnostic fondé sur le VPD seul"],
+      "rationale": "La vulgarisation est utilisable, mais la source primaire n’est pas suffisamment exploitée et les cibles spécifiques au piment ne sont pas étayées."
+    },
+    {
+      "path": "08-eau-et-arrosage/autopot-et-sub-irrigation",
+      "verdict": "product-comparison-only",
+      "ux_goal": "Comparer des mécanismes de sous-irrigation et leurs contraintes, en séparant données constructeur, retours communautaires et règles générales.",
+      "supported": ["fonctionnement déclaré de systèmes nommés", "différences de réservoir, vanne et capillarité", "retours d’usage attribués"],
+      "exclude": ["supériorité agronomique universelle", "ratios communautaires incohérents", "promesses fabricant non attribuées"],
+      "rationale": "Le corpus est abondant mais dominé par manuels produits, fabricants et forums ; il convient à une comparaison attribuée, pas à une règle générale."
+    },
+    {
+      "path": "08-eau-et-arrosage/eau-osmosee-et-filtree",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Dire quand filtrer l’eau change réellement la culture et quels coûts, mesures et corrections cela impose.",
+      "supported": ["principe général de l’osmose inverse"],
+      "exclude": ["effets horticoles sur EC et pH", "cas d’usage du piment", "reminéralisation et coûts sans source spécialisée"],
+      "rationale": "Une page encyclopédique générale ne couvre pas les conséquences horticoles promises par la fiche."
+    },
+    {
+      "path": "08-eau-et-arrosage/goutte-a-goutte",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Montrer comment placer, dimensionner, contrôler et entretenir un goutte-à-goutte pour des piments en contenant ou au jardin.",
+      "supported": ["illustration réutilisable sous licence"],
+      "exclude": ["débit", "durée", "espacement", "économie d’eau", "placement agronomique non sourcé"],
+      "rationale": "Le dossier ne contient qu’une image Wikimedia Commons et aucune source factuelle."
+    }
+  ]
+}
