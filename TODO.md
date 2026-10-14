@@ -312,7 +312,13 @@ recommencer ni déplacer deux fois la même image.
     et 6 rapprochements visuels supplémentaires proposés. Arbitrages consignés dans les fichiers de
     revue et d’audit dédiés, dont
     [draft-card-new-subject-audit.md](docs/content/draft-card-new-subject-audit.md) et sa version JSON.
-    Aucun fichier déplacé ou supprimé. Reste le gate complet, différé pendant les travaux parallèles.)*
+    Consolidation des 194 rattachements : 186 confirmés vers 148 groupes canoniques, 8 propositions
+    rejetées car elles confondaient quatre questions utilisateur distinctes ; 113 groupes sont déjà
+    réunis dans un dossier, 35 demanderont une fusion de dossiers et 2 nouvelles cibles de collection.
+    Cibles complètes et arbitrages consignés dans
+    [draft-card-merge-consolidation.md](docs/content/draft-card-merge-consolidation.md) et sa version
+    JSON. Aucun fichier déplacé ou supprimé pendant les travaux parallèles sur `sources/guide`.
+    Reste le gate complet, différé pendant les travaux parallèles.)*
     **Remettre au propriétaire l'inventaire de sélection** par sujet : nombre de variantes,
     mini-résumé des différences, signalement des fiches évidentes, regroupements proposés et
     nouveaux sujets. La sélection des meilleures fiches vient ensuite ; elle n'est pas faite au

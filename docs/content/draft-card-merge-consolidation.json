@@ -1,0 +1,3715 @@
+{
+  "version": 1,
+  "reviewed": "2026-10-14",
+  "batch": "2026-10-10-downloads",
+  "scope": {
+    "proposals": 194,
+    "routing": 188,
+    "visual_review": 6
+  },
+  "method": "Chaque rattachement est résolu vers un chemin canonique complet. Les collisions de slug sont arbitrées par la question utilisateur ; quatre ressemblances lexicales sans réponse commune sont rejetées.",
+  "application": "Décision d’architecture seulement. Aucun dossier source n’est déplacé tant que les travaux parallèles sur sources/guide sont actifs.",
+  "totals": {
+    "consolidated_proposals": 186,
+    "rejected_proposals": 8,
+    "canonical_groups": 148,
+    "groups_already_in_one_folder": 113,
+    "groups_requiring_folder_merge": 35,
+    "existing_targets": 2,
+    "new_targets": 144,
+    "pages_to_create": 2
+  },
+  "rejected_groups": [
+    {
+      "group": "comparer-piments",
+      "rationale": "Comparer la force et les sensations ne répond pas à la même question que choisir entre deux variétés."
+    },
+    {
+      "group": "culture-fenetre",
+      "rationale": "La méthode de culture à la fenêtre et la collection de variétés adaptées restent deux pages liées."
+    },
+    {
+      "group": "photosynthese",
+      "rationale": "Le rôle nutritionnel du magnésium est un sous-sujet distinct du mécanisme de photosynthèse."
+    },
+    {
+      "group": "priorites",
+      "rationale": "Arbitrer les derniers fruits et comprendre la réponse biologique au stress sont deux besoins distincts."
+    }
+  ],
+  "groups": [
+    {
+      "canonical_path": "01-bases/comparaison-milieux",
+      "canonical_label": "Cultiver le même piment dans quatre systèmes",
+      "target_state": "new-folder",
+      "proposal_count": 3,
+      "member_paths": [
+        "01-bases/comparaison-milieux",
+        "09-ph-et-ec/comparaison-milieux",
+        "13-living-soil-et-no-till/comparaison-milieux"
+      ],
+      "source_cards": 4,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "01-bases/conditions-culture",
+      "canonical_label": "Comprendre les besoins du piment",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "01-bases/conditions-culture",
+        "16-environnements/conditions-culture"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "02-graines-et-germination/bases-germination",
+      "canonical_label": "Faire germer une graine",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "02-graines-et-germination/bases-germination"
+      ],
+      "source_cards": 5,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "02-graines-et-germination/conditions-germination",
+      "canonical_label": "Réunir eau, chaleur et air pour germer",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "02-graines-et-germination/conditions-germination",
+        "02-graines-et-germination/humidite-germination"
+      ],
+      "source_cards": 8,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "02-graines-et-germination/procedure-germination",
+      "canonical_label": "Conduire une germination de piments",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "02-graines-et-germination/procedure-germination"
+      ],
+      "source_cards": 4,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "03-jeunes-plants/bases-jeunes-plants",
+      "canonical_label": "Bien démarrer la croissance d'un jeune plant",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "03-jeunes-plants/bases-jeunes-plants"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "03-jeunes-plants/developpement-jeune-plant",
+      "canonical_label": "Du semis au jeune plant",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "03-jeunes-plants/developpement-jeune-plant"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "03-jeunes-plants/reprise-plantation",
+      "canonical_label": "Attendre la reprise avant de nourrir",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "03-jeunes-plants/reprise-plantation"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "04-racines/absorption-racinaire",
+      "canonical_label": "Absorption sélective par les racines",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "04-racines/absorption-racinaire"
+      ],
+      "source_cards": 4,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "04-racines/equilibre-air-eau-racines",
+      "canonical_label": "Équilibre entre air et eau autour des racines",
+      "target_state": "new-folder",
+      "proposal_count": 3,
+      "member_paths": [
+        "04-racines/equilibre-air-eau-racines",
+        "08-eau-et-arrosage/equilibre-air-eau-racines",
+        "13-living-soil-et-no-till/equilibre-air-eau-racines"
+      ],
+      "source_cards": 8,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "04-racines/mycorhizes",
+      "canonical_label": "Comprendre comment les mycorhizes prolongent les racines",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "04-racines/mycorhizes",
+        "13-living-soil-et-no-till/mycorhizes"
+      ],
+      "source_cards": 9,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "05-contenants-et-rempotage/culture-pot",
+      "canonical_label": "Culture en pot et équilibre air-eau",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "05-contenants-et-rempotage/culture-pot"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "05-contenants-et-rempotage/espace-plants",
+      "canonical_label": "Calculer la place nécessaire aux plants",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "05-contenants-et-rempotage/espace-plants"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "05-contenants-et-rempotage/forme-contenant",
+      "canonical_label": "Choisir la profondeur du pot",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "05-contenants-et-rempotage/forme-contenant"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "05-contenants-et-rempotage/rempotage",
+      "canonical_label": "Bien rempoter",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "05-contenants-et-rempotage/rempotage"
+      ],
+      "source_cards": 6,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "05-contenants-et-rempotage/taille-pot",
+      "canonical_label": "Adapter le pot à la taille de la plante",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "05-contenants-et-rempotage/taille-pot"
+      ],
+      "source_cards": 4,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "06-lumiere/besoins-lumiere",
+      "canonical_label": "Combiner intensité durée et spectre",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "06-lumiere/besoins-lumiere"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "06-lumiere/culture-led",
+      "canonical_label": "Comprendre la culture sous LED",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "06-lumiere/culture-led"
+      ],
+      "source_cards": 1,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "06-lumiere/etiolation",
+      "canonical_label": "Comprendre pourquoi la lumière fait le plant",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "06-lumiere/etiolation"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "06-lumiere/lampes-horticoles",
+      "canonical_label": "Éclairer avec des lampes horticoles",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "06-lumiere/lampes-horticoles"
+      ],
+      "source_cards": 10,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "06-lumiere/mesures-lumiere",
+      "canonical_label": "Distinguer lux, lumen, PPFD, DLI, PAR et DPI",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "06-lumiere/mesures-lumiere"
+      ],
+      "source_cards": 6,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "06-lumiere/photoperiode-dli",
+      "canonical_label": "Choisir photopériode et DLI",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "06-lumiere/photoperiode-dli"
+      ],
+      "source_cards": 1,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "06-lumiere/reglage-lampe",
+      "canonical_label": "Régler distance et variateur d'une lampe",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "06-lumiere/reglage-lampe"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "07-temperature-humidite-et-climat/hivernage",
+      "canonical_label": "Distinguer piment dormant et mort",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "07-temperature-humidite-et-climat/hivernage"
+      ],
+      "source_cards": 6,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "07-temperature-humidite-et-climat/hivernage-piment",
+      "canonical_label": "Garder un piment pour le printemps",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "07-temperature-humidite-et-climat/hivernage-piment"
+      ],
+      "source_cards": 7,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "07-temperature-humidite-et-climat/temperature-culture",
+      "canonical_label": "Comprendre que le piment aime la chaleur",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "07-temperature-humidite-et-climat/temperature-culture"
+      ],
+      "source_cards": 6,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "08-eau-et-arrosage/arrosage-capillarite",
+      "canonical_label": "Arrosage par capillarité",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "08-eau-et-arrosage/arrosage-capillarite"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "08-eau-et-arrosage/arroser-sans-noyer",
+      "canonical_label": "Arroser sans noyer",
+      "target_state": "new-folder",
+      "proposal_count": 3,
+      "member_paths": [
+        "03-jeunes-plants/arroser-sans-noyer",
+        "08-eau-et-arrosage/arroser-sans-noyer",
+        "13-living-soil-et-no-till/arroser-sans-noyer"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "08-eau-et-arrosage/automatisation-arrosage",
+      "canonical_label": "Arrosage automatique avec surveillance",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "08-eau-et-arrosage/automatisation-arrosage"
+      ],
+      "source_cards": 4,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "08-eau-et-arrosage/decision-arrosage",
+      "canonical_label": "Vérifier avant d'arroser",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "08-eau-et-arrosage/decision-arrosage"
+      ],
+      "source_cards": 6,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "08-eau-et-arrosage/drainage-pot",
+      "canonical_label": "Associer trous et substrat drainant",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "08-eau-et-arrosage/drainage-pot"
+      ],
+      "source_cards": 7,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "08-eau-et-arrosage/goutte-a-goutte",
+      "canonical_label": "Comprendre l'arrosage goutte à goutte",
+      "target_state": "existing-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "08-eau-et-arrosage/goutte-a-goutte",
+        "25-materiel-et-equipement/goutte-a-goutte"
+      ],
+      "source_cards": 16,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "08-eau-et-arrosage/irrigation-capillaire",
+      "canonical_label": "Comprendre l'arrosage par mèche",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "08-eau-et-arrosage/irrigation-capillaire"
+      ],
+      "source_cards": 6,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "08-eau-et-arrosage/irrigation-poreuse",
+      "canonical_label": "Capsules poreuses interconnectées",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "08-eau-et-arrosage/irrigation-poreuse"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "08-eau-et-arrosage/irrigation-technique",
+      "canonical_label": "De la cuve aux racines",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "08-eau-et-arrosage/irrigation-technique"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "08-eau-et-arrosage/mesure-humidite",
+      "canonical_label": "Mesurer l'humidité du substrat",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "08-eau-et-arrosage/mesure-humidite"
+      ],
+      "source_cards": 4,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "08-eau-et-arrosage/qualite-eau",
+      "canonical_label": "Choisir son eau d'arrosage",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "08-eau-et-arrosage/qualite-eau"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "08-eau-et-arrosage/rehumidification-progressive",
+      "canonical_label": "Réhumidifier un terreau très sec",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "08-eau-et-arrosage/rehumidification-progressive"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "08-eau-et-arrosage/strategie-arrosage",
+      "canonical_label": "Choisir fréquence et quantité d'arrosage",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "08-eau-et-arrosage/strategie-arrosage"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "08-eau-et-arrosage/trop-plein-reservoir",
+      "canonical_label": "Comprendre le niveau du trop-plein",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "08-eau-et-arrosage/trop-plein-reservoir",
+        "14-hydroponie/trop-plein-reservoir"
+      ],
+      "source_cards": 6,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "09-ph-et-ec/alcalinite-eau",
+      "canonical_label": "Alcalinité, dureté et pH",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "09-ph-et-ec/alcalinite-eau"
+      ],
+      "source_cards": 9,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "09-ph-et-ec/analyse-eau-de-drainage",
+      "canonical_label": "Analyser l'eau de drainage",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "09-ph-et-ec/analyse-eau-de-drainage"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "09-ph-et-ec/derive-ec",
+      "canonical_label": "Comprendre la dérive de l'EC",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "09-ph-et-ec/derive-ec"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "09-ph-et-ec/ec-fertilisation",
+      "canonical_label": "Distinguer EC et quantité d'engrais",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "09-ph-et-ec/ec-fertilisation"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "09-ph-et-ec/mesure-ph-eau",
+      "canonical_label": "Mesurer le pH de l'eau d'arrosage",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "09-ph-et-ec/mesure-ph-eau"
+      ],
+      "source_cards": 6,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "09-ph-et-ec/mesure-ph-sol",
+      "canonical_label": "Mesurer le pH du sol",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "09-ph-et-ec/mesure-ph-sol"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "09-ph-et-ec/ph-disponibilite",
+      "canonical_label": "Relier pH et disponibilité des nutriments",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "09-ph-et-ec/ph-disponibilite"
+      ],
+      "source_cards": 11,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "10-nutrition/augmentation-progressive",
+      "canonical_label": "Augmenter les apports progressivement",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "03-jeunes-plants/augmentation-progressive",
+        "10-nutrition/augmentation-progressive"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "10-nutrition/bases-npk",
+      "canonical_label": "Comprendre l'équilibre NPK du piment",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "10-nutrition/bases-npk",
+        "10-nutrition/nutriments-majeurs"
+      ],
+      "source_cards": 6,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "10-nutrition/choisir-engrais",
+      "canonical_label": "Choisir un engrais par sa composition",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "10-nutrition/choisir-engrais"
+      ],
+      "source_cards": 7,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "10-nutrition/dosage-engrais",
+      "canonical_label": "Doser un engrais comme point de départ",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "10-nutrition/dosage-engrais"
+      ],
+      "source_cards": 4,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "10-nutrition/engrais-amendement",
+      "canonical_label": "Distinguer engrais et amendements",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "10-nutrition/engrais-amendement"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "10-nutrition/formes-engrais",
+      "canonical_label": "Choisir entre engrais liquide, poudre et granulés",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "10-nutrition/formes-engrais"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "10-nutrition/interactions-nutriments",
+      "canonical_label": "Équilibrer potassium calcium et magnésium",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "10-nutrition/interactions-nutriments",
+        "23-diagnostic-lire-la-plante/interactions-nutriments"
+      ],
+      "source_cards": 6,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "10-nutrition/lecture-engrais",
+      "canonical_label": "Lire une étiquette d'engrais",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "10-nutrition/lecture-engrais"
+      ],
+      "source_cards": 8,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "10-nutrition/nutrition-fructification",
+      "canonical_label": "Adapter la nutrition pendant la fructification",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "10-nutrition/nutrition-fructification"
+      ],
+      "source_cards": 5,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "10-nutrition/nutrition-par-stade",
+      "canonical_label": "Adapter la nutrition au fil des stades",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "10-nutrition/nutrition-par-stade"
+      ],
+      "source_cards": 10,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "10-nutrition/rincage-substrat",
+      "canonical_label": "Adapter le rinçage au système de culture",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "10-nutrition/rincage-substrat"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "10-nutrition/roles-nutriments",
+      "canonical_label": "Comprendre le rôle de l'azote",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "10-nutrition/roles-nutriments"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "10-nutrition/strategie-fertilisation",
+      "canonical_label": "Base, complément et booster d'engrais",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "10-nutrition/strategie-fertilisation"
+      ],
+      "source_cards": 4,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "10-nutrition/types-fertilisation",
+      "canonical_label": "Comprendre la fertilisation minérale",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "10-nutrition/types-fertilisation",
+        "13-living-soil-et-no-till/types-fertilisation"
+      ],
+      "source_cards": 8,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "11-terreau/composition-substrat",
+      "canonical_label": "Choisir des ajouts et amendements pour un substrat",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "11-terreau/composition-substrat"
+      ],
+      "source_cards": 8,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "11-terreau/porosite-substrat",
+      "canonical_label": "Comprendre les pores d'un substrat",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "11-terreau/porosite-substrat"
+      ],
+      "source_cards": 12,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "11-terreau/terreau-coco-hydro",
+      "canonical_label": "Comparer terreau, coco et hydroponie",
+      "target_state": "new-folder",
+      "proposal_count": 3,
+      "member_paths": [
+        "04-racines/terreau-coco-hydro",
+        "08-eau-et-arrosage/terreau-coco-hydro",
+        "11-terreau/terreau-coco-hydro",
+        "16-environnements/terreau-coco-hydro"
+      ],
+      "source_cards": 15,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "12-coco/coco-perlite",
+      "canonical_label": "Ajuster la proportion de perlite dans le coco",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "12-coco/coco-perlite"
+      ],
+      "source_cards": 5,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "12-coco/substrat-coco",
+      "canonical_label": "Choisir un coco horticole",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "12-coco/substrat-coco"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "13-living-soil-et-no-till/arrosage-sol-vivant",
+      "canonical_label": "Choisir l'arrosage d'un sol vivant",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "13-living-soil-et-no-till/arrosage-sol-vivant"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "13-living-soil-et-no-till/biochar",
+      "canonical_label": "Biochar dans le sol vivant",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "13-living-soil-et-no-till/biochar"
+      ],
+      "source_cards": 6,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "13-living-soil-et-no-till/composer-sol-vivant",
+      "canonical_label": "Composer un mélange de sol vivant",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "13-living-soil-et-no-till/composer-sol-vivant"
+      ],
+      "source_cards": 8,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "13-living-soil-et-no-till/compost-mur",
+      "canonical_label": "Compost mûr comme matière première",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "13-living-soil-et-no-till/compost-mur"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "13-living-soil-et-no-till/faune-sol",
+      "canonical_label": "Connaître l'équipe de nettoyage du sol",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "13-living-soil-et-no-till/faune-sol",
+        "24-maladies-ravageurs-lutte/faune-sol"
+      ],
+      "source_cards": 5,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "13-living-soil-et-no-till/lombricompostage",
+      "canonical_label": "Comprendre le lombricompostage",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "13-living-soil-et-no-till/lombricompostage"
+      ],
+      "source_cards": 7,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "14-hydroponie/aquaponie",
+      "canonical_label": "Comment les poissons nourrissent les plantes",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "14-hydroponie/aquaponie"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "14-hydroponie/bioponie",
+      "canonical_label": "Comprendre la bioponie",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "14-hydroponie/bioponie"
+      ],
+      "source_cards": 5,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "14-hydroponie/circuit-ouvert-ferme",
+      "canonical_label": "Circuit hydroponique ouvert ou fermé",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "14-hydroponie/circuit-ouvert-ferme"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "14-hydroponie/circuit-recirculant",
+      "canonical_label": "Comprendre la boucle hydroponique",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "14-hydroponie/circuit-recirculant"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "14-hydroponie/culture-sous-led",
+      "canonical_label": "Culture sous LED hydroponique",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "14-hydroponie/culture-sous-led"
+      ],
+      "source_cards": 1,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "14-hydroponie/dwc-reservoir",
+      "canonical_label": "Oxygéner les racines en DWC",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "14-hydroponie/dwc-reservoir"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "14-hydroponie/hydroponie-substrat",
+      "canonical_label": "Cultiver en hydroponie sur pain de substrat",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "14-hydroponie/hydroponie-substrat"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "14-hydroponie/principes-hydroponie",
+      "canonical_label": "Piloter une culture hydroponique",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "14-hydroponie/principes-hydroponie"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "15-pleine-terre-et-sol/amendements-du-sol",
+      "canonical_label": "Amendements pour améliorer le sol",
+      "target_state": "new-folder",
+      "proposal_count": 3,
+      "member_paths": [
+        "13-living-soil-et-no-till/amendements-du-sol",
+        "13-living-soil-et-no-till/amendements-surface",
+        "15-pleine-terre-et-sol/amendements-du-sol"
+      ],
+      "source_cards": 4,
+      "origins": [
+        "routing",
+        "visual-review"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "15-pleine-terre-et-sol/correction-ph-sol",
+      "canonical_label": "Corriger progressivement un sol trop acide",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "15-pleine-terre-et-sol/correction-ph-sol"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "16-environnements/brassage-air",
+      "canonical_label": "Faire circuler l'air autour des plantes",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "16-environnements/brassage-air"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "16-environnements/choisir-environnement",
+      "canonical_label": "Choisir l'environnement de culture",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "16-environnements/choisir-environnement"
+      ],
+      "source_cards": 5,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "16-environnements/lumiere-fenetre",
+      "canonical_label": "Comprendre le climat près d'une vitre",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "06-lumiere/lumiere-fenetre",
+        "16-environnements/lumiere-fenetre"
+      ],
+      "source_cards": 4,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "20-recolte-et-conservation/fin-saison",
+      "canonical_label": "Sauver la récolte en fin de saison",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "07-temperature-humidite-et-climat/fin-saison",
+        "20-recolte-et-conservation/fin-saison"
+      ],
+      "source_cards": 5,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "20-recolte-et-conservation/moment-recolte",
+      "canonical_label": "Choisir quand récolter un piment",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "20-recolte-et-conservation/moment-recolte"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "21-cuisine/cuisson-piment",
+      "canonical_label": "Faire revenir du piment à la cuisson",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "21-cuisine/cuisson-piment"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "21-cuisine/fermentation-piments",
+      "canonical_label": "Comment fonctionne la fermentation des piments",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "21-cuisine/fermentation-lactique",
+        "21-cuisine/fermentation-piments"
+      ],
+      "source_cards": 4,
+      "origins": [
+        "visual-review"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "21-cuisine/sauce-pimentee",
+      "canonical_label": "Préparer une sauce pimentée maison",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "21-cuisine/sauce-pimentee"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "21-cuisine/techniques-cuisson",
+      "canonical_label": "Employer le piment cru en salade",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "21-cuisine/techniques-cuisson"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "22-securite/calmer-brulure",
+      "canonical_label": "Calmer la brûlure du piment",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "22-securite/calmer-brulure"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "22-securite/degustation-prudente",
+      "canonical_label": "Goûter un piment prudemment",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "22-securite/degustation-prudente"
+      ],
+      "source_cards": 6,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "22-securite/tri-fruits",
+      "canonical_label": "Trier un piment fendu, marqué ou moisi",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "20-recolte-et-conservation/tri-fruits",
+        "22-securite/tri-fruits"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "23-diagnostic-lire-la-plante/atlas-carences",
+      "canonical_label": "Comparer les carences N, P, K, Ca, Mg et S",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "23-diagnostic-lire-la-plante/atlas-carences"
+      ],
+      "source_cards": 5,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "23-diagnostic-lire-la-plante/diagnostic-arrosage",
+      "canonical_label": "Distinguer manque et excès d'eau",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "23-diagnostic-lire-la-plante/diagnostic-arrosage"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "23-diagnostic-lire-la-plante/diagnostic-differentiel",
+      "canonical_label": "Distinguer ravageur, maladie, carence et stress",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "23-diagnostic-lire-la-plante/diagnostic-differentiel"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "23-diagnostic-lire-la-plante/diagnostic-lumiere",
+      "canonical_label": "Reconnaître trop ou pas assez de lumière",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "06-lumiere/diagnostic-lumiere",
+        "23-diagnostic-lire-la-plante/diagnostic-lumiere"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "23-diagnostic-lire-la-plante/diagnostic-nutritif",
+      "canonical_label": "Distinguer carence, blocage et excès",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "23-diagnostic-lire-la-plante/diagnostic-nutritif"
+      ],
+      "source_cards": 12,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "23-diagnostic-lire-la-plante/diagnostic-par-milieu",
+      "canonical_label": "Risque de carences en hydro et coco",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "23-diagnostic-lire-la-plante/diagnostic-par-milieu"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "23-diagnostic-lire-la-plante/fletrissement-vasculaire",
+      "canonical_label": "Reconnaître un flétrissement bactérien",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "23-diagnostic-lire-la-plante/fletrissement-vasculaire"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "23-diagnostic-lire-la-plante/lecture-feuilles",
+      "canonical_label": "Lire la forme d'un symptôme foliaire",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "23-diagnostic-lire-la-plante/lecture-feuilles"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "23-diagnostic-lire-la-plante/localisation-carences",
+      "canonical_label": "Repérer où commence une carence",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "23-diagnostic-lire-la-plante/localisation-carences"
+      ],
+      "source_cards": 4,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "24-maladies-ravageurs-lutte/auxiliaires",
+      "canonical_label": "Installer des auxiliaires vivants",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "24-maladies-ravageurs-lutte/auxiliaires"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "24-maladies-ravageurs-lutte/index-ravageurs",
+      "canonical_label": "Consulter un index des ravageurs",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "24-maladies-ravageurs-lutte/index-ravageurs"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "24-maladies-ravageurs-lutte/quarantaine-plantes",
+      "canonical_label": "Inspecter avant d'installer une plante",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "24-maladies-ravageurs-lutte/quarantaine-plantes"
+      ],
+      "source_cards": 7,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "24-maladies-ravageurs-lutte/strategie-de-lutte-biologique",
+      "canonical_label": "Avant l'invasion",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "24-maladies-ravageurs-lutte/strategie-de-lutte-biologique"
+      ],
+      "source_cards": 1,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "24-maladies-ravageurs-lutte/surveillance-ravageurs",
+      "canonical_label": "Adapter la surveillance des ravageurs au climat",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "24-maladies-ravageurs-lutte/surveillance-ravageurs"
+      ],
+      "source_cards": 4,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "24-maladies-ravageurs-lutte/thrips-especes",
+      "canonical_label": "Distinguer les principaux thrips du piment",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "24-maladies-ravageurs-lutte/thrips-especes"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "25-materiel-et-equipement/automatisation-irrigation",
+      "canonical_label": "Automatiser avec un détecteur de pluie",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "08-eau-et-arrosage/automatisation-irrigation",
+        "25-materiel-et-equipement/automatisation-irrigation"
+      ],
+      "source_cards": 4,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "25-materiel-et-equipement/capteur-humidite",
+      "canonical_label": "Utiliser un capteur d'humidité du substrat",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "25-materiel-et-equipement/capteur-humidite"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "25-materiel-et-equipement/choix-irrigation",
+      "canonical_label": "Adapter l'irrigation au nombre de pots et aux absences",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "25-materiel-et-equipement/choix-irrigation"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "25-materiel-et-equipement/reseau-irrigation",
+      "canonical_label": "Composer un réseau d'irrigation",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "08-eau-et-arrosage/reseau-irrigation",
+        "25-materiel-et-equipement/reseau-irrigation"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "25-materiel-et-equipement/reservoir-ecoulement-lent",
+      "canonical_label": "Irriguer avec un réservoir à écoulement lent",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "25-materiel-et-equipement/reservoir-ecoulement-lent"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "25-materiel-et-equipement/reservoir-irrigation",
+      "canonical_label": "Dimensionner un réservoir d'irrigation",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "08-eau-et-arrosage/reservoir-irrigation",
+        "25-materiel-et-equipement/reservoir-irrigation"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "25-materiel-et-equipement/subirrigation",
+      "canonical_label": "Installer une gouttière de subirrigation",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "08-eau-et-arrosage/subirrigation",
+        "25-materiel-et-equipement/subirrigation"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "25-materiel-et-equipement/tensiometre",
+      "canonical_label": "Arroser avec un tensiomètre",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "25-materiel-et-equipement/tensiometre"
+      ],
+      "source_cards": 1,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "26-reproduction-bouturage-hybridation/croisement-manuel",
+      "canonical_label": "Croiser deux piments manuellement",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "26-reproduction-bouturage-hybridation/croisement-manuel"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "26-reproduction-bouturage-hybridation/diversite-genetique",
+      "canonical_label": "Comprendre la dépression de consanguinité",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "26-reproduction-bouturage-hybridation/diversite-genetique"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "26-reproduction-bouturage-hybridation/formation-graine",
+      "canonical_label": "Comment se forme une graine",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "26-reproduction-bouturage-hybridation/formation-graine"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "26-reproduction-bouturage-hybridation/genetique",
+      "canonical_label": "Lire un carré de Punnett",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "26-reproduction-bouturage-hybridation/genetique"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "26-reproduction-bouturage-hybridation/hybridation-interespecifique",
+      "canonical_label": "Comprendre la compatibilité entre espèces de Capsicum",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "26-reproduction-bouturage-hybridation/hybridation-interespecifique"
+      ],
+      "source_cards": 4,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "26-reproduction-bouturage-hybridation/pollinisation-croisement",
+      "canonical_label": "Comprendre autopollinisation et pollinisation croisée",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "26-reproduction-bouturage-hybridation/pollinisation-croisement"
+      ],
+      "source_cards": 4,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "26-reproduction-bouturage-hybridation/selection-genetique",
+      "canonical_label": "Éviter une sélection trop apparentée",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "26-reproduction-bouturage-hybridation/selection-genetique"
+      ],
+      "source_cards": 6,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "26-reproduction-bouturage-hybridation/selection-hybrides",
+      "canonical_label": "Vérifier la fertilité d'un hybride F1",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "26-reproduction-bouturage-hybridation/selection-hybrides"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "26-reproduction-bouturage-hybridation/selection-varietale",
+      "canonical_label": "Créer sa propre variété de piments",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "26-reproduction-bouturage-hybridation/selection-varietale"
+      ],
+      "source_cards": 5,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "27-science-du-piquant/arome-et-piquant",
+      "canonical_label": "Capsaïcine, piquant et arômes",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "27-science-du-piquant/arome-et-piquant",
+        "27-science-du-piquant/capsaicine-definition"
+      ],
+      "source_cards": 7,
+      "origins": [
+        "routing",
+        "visual-review"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "27-science-du-piquant/aromes-piment",
+      "canonical_label": "Décrire la palette aromatique d'un piment",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "27-science-du-piquant/aromes-piment"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "27-science-du-piquant/echelle-piquant",
+      "canonical_label": "Du doux au superhot",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "27-science-du-piquant/echelle-piquant"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "27-science-du-piquant/localisation-du-piquant",
+      "canonical_label": "Localisation du piquant dans le fruit",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "27-science-du-piquant/localisation-du-piquant"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "27-science-du-piquant/mesure-scoville",
+      "canonical_label": "Comprendre les unités Scoville",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "27-science-du-piquant/mesure-scoville"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "27-science-du-piquant/perception-piquant",
+      "canonical_label": "Comprendre l'essentiel du piquant",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "27-science-du-piquant/perception-piquant"
+      ],
+      "source_cards": 6,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "28-biologie-de-la-plante/croissance-plante",
+      "canonical_label": "Comprendre les besoins de croissance",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "28-biologie-de-la-plante/croissance-plante"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "28-biologie-de-la-plante/reponses-plante",
+      "canonical_label": "Comprendre comment le piment réagit à son environnement",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "28-biologie-de-la-plante/reponses-environnement",
+        "28-biologie-de-la-plante/reponses-plante"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "visual-review"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "28-biologie-de-la-plante/transport-eau-plante",
+      "canonical_label": "Comment l'eau monte dans la plante",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "04-racines/transport-eau-plante",
+        "28-biologie-de-la-plante/transport-eau-plante"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "29-botanique/anatomie-fleur",
+      "canonical_label": "Comprendre l'anatomie de la fleur de piment",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "18-fleurs-et-pollinisation/anatomie-fleur-piment",
+        "29-botanique/anatomie-fleur"
+      ],
+      "source_cards": 5,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "29-botanique/anatomie-plante",
+      "canonical_label": "Observer un plant de piment des racines aux fruits",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "29-botanique/anatomie-plante"
+      ],
+      "source_cards": 5,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "29-botanique/capsicum-pubescens",
+      "canonical_label": "Traits de Capsicum pubescens",
+      "target_state": "existing-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "07-temperature-humidite-et-climat/capsicum-pubescens",
+        "29-botanique/capsicum-pubescens"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "29-botanique/capsicum-sauvages",
+      "canonical_label": "Diversité des Capsicum sauvages",
+      "target_state": "new-folder",
+      "proposal_count": 3,
+      "member_paths": [
+        "28-biologie-de-la-plante/capsicum-sauvages",
+        "29-botanique/capsicum-sauvages",
+        "30-histoire/capsicum-sauvages"
+      ],
+      "source_cards": 4,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "29-botanique/diversite-fruits",
+      "canonical_label": "Diversité de taille des fruits de C. annuum",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "29-botanique/diversite-fruits"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "29-botanique/identification-fleurs",
+      "canonical_label": "Reconnaître les Capsicum par leurs fleurs",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "29-botanique/identification-fleurs"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "29-botanique/taille-plants",
+      "canonical_label": "Comparer la taille adulte des plants de piment",
+      "target_state": "new-folder",
+      "proposal_count": 2,
+      "member_paths": [
+        "29-botanique/taille-plants",
+        "collections/taille-plants-piment"
+      ],
+      "source_cards": 3,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "31-a-propos-de-ce-guide/donnees-evaluations",
+      "canonical_label": "Distinguer donnée sourcée et évaluation",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "31-a-propos-de-ce-guide/donnees-evaluations"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "31-a-propos-de-ce-guide/provenance-information",
+      "canonical_label": "Évaluer la fiabilité des sources sur les piments",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "31-a-propos-de-ce-guide/provenance-information"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "already-in-one-folder"
+    },
+    {
+      "canonical_path": "collections/choix-varietes",
+      "canonical_label": "choix varietes",
+      "target_state": "create-page",
+      "proposal_count": 5,
+      "member_paths": [
+        "collections/choisir-piment-espace",
+        "collections/choisir-variete-climat",
+        "collections/choisir-variete-setup",
+        "collections/compromis-choix-variete",
+        "collections/shortlist-varietes"
+      ],
+      "source_cards": 5,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "collections/collection-faible-lumiere",
+      "canonical_label": "collection faible lumiere",
+      "target_state": "create-page",
+      "proposal_count": 2,
+      "member_paths": [
+        "collections/piments-faible-lumiere",
+        "collections/piments-tolerants-ombre"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "routing"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "collections/collection-lampes-horticoles",
+      "canonical_label": "Comparer des marques de lampes horticoles",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "collections/catalogue-lampes-horticoles",
+        "collections/collection-lampes-horticoles"
+      ],
+      "source_cards": 2,
+      "origins": [
+        "visual-review"
+      ],
+      "consolidation": "merge-folders-later"
+    },
+    {
+      "canonical_path": "collections/collection-precocite",
+      "canonical_label": "Comparer les variétés par durée de culture",
+      "target_state": "new-folder",
+      "proposal_count": 1,
+      "member_paths": [
+        "collections/collection-precocite",
+        "collections/duree-cycle-varietes"
+      ],
+      "source_cards": 4,
+      "origins": [
+        "visual-review"
+      ],
+      "consolidation": "merge-folders-later"
+    }
+  ],
+  "decisions": [
+    {
+      "source": "01-bases/comparaison-milieux",
+      "original_group": "comparaison-milieux",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "01-bases/comparaison-milieux",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "01-bases/conditions-culture",
+      "original_group": "conditions-culture",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "01-bases/conditions-culture",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "02-graines-et-germination/bases-germination",
+      "original_group": "bases-germination",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "02-graines-et-germination/bases-germination",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "02-graines-et-germination/conditions-germination",
+      "original_group": "conditions-germination",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "02-graines-et-germination/conditions-germination",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "02-graines-et-germination/humidite-germination",
+      "original_group": "conditions-germination",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "02-graines-et-germination/conditions-germination",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "02-graines-et-germination/procedure-germination",
+      "original_group": "procedure-germination",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "02-graines-et-germination/procedure-germination",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "03-jeunes-plants/arroser-sans-noyer",
+      "original_group": "arroser-sans-noyer",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "08-eau-et-arrosage/arroser-sans-noyer",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "03-jeunes-plants/augmentation-progressive",
+      "original_group": "augmentation-progressive",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "10-nutrition/augmentation-progressive",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "03-jeunes-plants/bases-jeunes-plants",
+      "original_group": "bases-jeunes-plants",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "03-jeunes-plants/bases-jeunes-plants",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "03-jeunes-plants/developpement-jeune-plant",
+      "original_group": "developpement-jeune-plant",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "03-jeunes-plants/developpement-jeune-plant",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "03-jeunes-plants/reprise-plantation",
+      "original_group": "reprise-plantation",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "03-jeunes-plants/reprise-plantation",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "04-racines/absorption-racinaire",
+      "original_group": "absorption-racinaire",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "04-racines/absorption-racinaire",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "04-racines/equilibre-air-eau-racines",
+      "original_group": "equilibre-air-eau-racines",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "04-racines/equilibre-air-eau-racines",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "04-racines/mycorhizes",
+      "original_group": "mycorhizes",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "04-racines/mycorhizes",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "04-racines/terreau-coco-hydro",
+      "original_group": "terreau-coco-hydro",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "11-terreau/terreau-coco-hydro",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "04-racines/transport-eau-plante",
+      "original_group": "transport-eau-plante",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "28-biologie-de-la-plante/transport-eau-plante",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "05-contenants-et-rempotage/culture-pot",
+      "original_group": "culture-pot",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "05-contenants-et-rempotage/culture-pot",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "05-contenants-et-rempotage/espace-plants",
+      "original_group": "espace-plants",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "05-contenants-et-rempotage/espace-plants",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "05-contenants-et-rempotage/forme-contenant",
+      "original_group": "forme-contenant",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "05-contenants-et-rempotage/forme-contenant",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "05-contenants-et-rempotage/rempotage",
+      "original_group": "rempotage",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "05-contenants-et-rempotage/rempotage",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "05-contenants-et-rempotage/taille-pot",
+      "original_group": "taille-pot",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "05-contenants-et-rempotage/taille-pot",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "06-lumiere/besoins-lumiere",
+      "original_group": "besoins-lumiere",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "06-lumiere/besoins-lumiere",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "06-lumiere/culture-led",
+      "original_group": "culture-led",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "06-lumiere/culture-led",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "06-lumiere/diagnostic-lumiere",
+      "original_group": "diagnostic-lumiere",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "23-diagnostic-lire-la-plante/diagnostic-lumiere",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "06-lumiere/etiolation",
+      "original_group": "etiolation",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "06-lumiere/etiolation",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "06-lumiere/lampes-horticoles",
+      "original_group": "lampes-horticoles",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "06-lumiere/lampes-horticoles",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "06-lumiere/lumiere-fenetre",
+      "original_group": "lumiere-fenetre",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "16-environnements/lumiere-fenetre",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "06-lumiere/mesures-lumiere",
+      "original_group": "mesures-lumiere",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "06-lumiere/mesures-lumiere",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "06-lumiere/photoperiode-dli",
+      "original_group": "photoperiode-dli",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "06-lumiere/photoperiode-dli",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "06-lumiere/reglage-lampe",
+      "original_group": "reglage-lampe",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "06-lumiere/reglage-lampe",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "07-temperature-humidite-et-climat/capsicum-pubescens",
+      "original_group": "capsicum-pubescens",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "29-botanique/capsicum-pubescens",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "07-temperature-humidite-et-climat/fin-saison",
+      "original_group": "fin-saison",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "20-recolte-et-conservation/fin-saison",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "07-temperature-humidite-et-climat/hivernage",
+      "original_group": "hivernage",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "07-temperature-humidite-et-climat/hivernage",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "07-temperature-humidite-et-climat/hivernage-piment",
+      "original_group": "hivernage-piment",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "07-temperature-humidite-et-climat/hivernage-piment",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "07-temperature-humidite-et-climat/temperature-culture",
+      "original_group": "temperature-culture",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "07-temperature-humidite-et-climat/temperature-culture",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/arrosage-capillarite",
+      "original_group": "arrosage-capillarite",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "08-eau-et-arrosage/arrosage-capillarite",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/arroser-sans-noyer",
+      "original_group": "arroser-sans-noyer",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "08-eau-et-arrosage/arroser-sans-noyer",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/automatisation-arrosage",
+      "original_group": "automatisation-arrosage",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "08-eau-et-arrosage/automatisation-arrosage",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/automatisation-irrigation",
+      "original_group": "automatisation-irrigation",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "25-materiel-et-equipement/automatisation-irrigation",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/decision-arrosage",
+      "original_group": "decision-arrosage",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "08-eau-et-arrosage/decision-arrosage",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/drainage-pot",
+      "original_group": "drainage-pot",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "08-eau-et-arrosage/drainage-pot",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/equilibre-air-eau-racines",
+      "original_group": "equilibre-air-eau-racines",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "04-racines/equilibre-air-eau-racines",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/irrigation-capillaire",
+      "original_group": "irrigation-capillaire",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "08-eau-et-arrosage/irrigation-capillaire",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/irrigation-poreuse",
+      "original_group": "irrigation-poreuse",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "08-eau-et-arrosage/irrigation-poreuse",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/irrigation-technique",
+      "original_group": "irrigation-technique",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "08-eau-et-arrosage/irrigation-technique",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/mesure-humidite",
+      "original_group": "mesure-humidite",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "08-eau-et-arrosage/mesure-humidite",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/qualite-eau",
+      "original_group": "qualite-eau",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "08-eau-et-arrosage/qualite-eau",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/rehumidification-progressive",
+      "original_group": "rehumidification-progressive",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "08-eau-et-arrosage/rehumidification-progressive",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/reseau-irrigation",
+      "original_group": "reseau-irrigation",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "25-materiel-et-equipement/reseau-irrigation",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/reservoir-irrigation",
+      "original_group": "reservoir-irrigation",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "25-materiel-et-equipement/reservoir-irrigation",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/strategie-arrosage",
+      "original_group": "strategie-arrosage",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "08-eau-et-arrosage/strategie-arrosage",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/subirrigation",
+      "original_group": "subirrigation",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "25-materiel-et-equipement/subirrigation",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/terreau-coco-hydro",
+      "original_group": "terreau-coco-hydro",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "11-terreau/terreau-coco-hydro",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "08-eau-et-arrosage/trop-plein-reservoir",
+      "original_group": "trop-plein-reservoir",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "08-eau-et-arrosage/trop-plein-reservoir",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "09-ph-et-ec/alcalinite-eau",
+      "original_group": "alcalinite-eau",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "09-ph-et-ec/alcalinite-eau",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "09-ph-et-ec/analyse-eau-de-drainage",
+      "original_group": "analyse-eau-de-drainage",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "09-ph-et-ec/analyse-eau-de-drainage",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "09-ph-et-ec/comparaison-milieux",
+      "original_group": "comparaison-milieux",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "01-bases/comparaison-milieux",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "09-ph-et-ec/derive-ec",
+      "original_group": "derive-ec",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "09-ph-et-ec/derive-ec",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "09-ph-et-ec/ec-fertilisation",
+      "original_group": "ec-fertilisation",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "09-ph-et-ec/ec-fertilisation",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "09-ph-et-ec/mesure-ph-eau",
+      "original_group": "mesure-ph-eau",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "09-ph-et-ec/mesure-ph-eau",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "09-ph-et-ec/mesure-ph-sol",
+      "original_group": "mesure-ph-sol",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "09-ph-et-ec/mesure-ph-sol",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "09-ph-et-ec/ph-disponibilite",
+      "original_group": "ph-disponibilite",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "09-ph-et-ec/ph-disponibilite",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "10-nutrition/augmentation-progressive",
+      "original_group": "augmentation-progressive",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "10-nutrition/augmentation-progressive",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "10-nutrition/bases-npk",
+      "original_group": "bases-npk",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "10-nutrition/bases-npk",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "10-nutrition/choisir-engrais",
+      "original_group": "choisir-engrais",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "10-nutrition/choisir-engrais",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "10-nutrition/dosage-engrais",
+      "original_group": "dosage-engrais",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "10-nutrition/dosage-engrais",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "10-nutrition/engrais-amendement",
+      "original_group": "engrais-amendement",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "10-nutrition/engrais-amendement",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "10-nutrition/formes-engrais",
+      "original_group": "formes-engrais",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "10-nutrition/formes-engrais",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "10-nutrition/interactions-nutriments",
+      "original_group": "interactions-nutriments",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "10-nutrition/interactions-nutriments",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "10-nutrition/lecture-engrais",
+      "original_group": "lecture-engrais",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "10-nutrition/lecture-engrais",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "10-nutrition/nutriments-majeurs",
+      "original_group": "bases-npk",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "10-nutrition/bases-npk",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "10-nutrition/nutrition-fructification",
+      "original_group": "nutrition-fructification",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "10-nutrition/nutrition-fructification",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "10-nutrition/nutrition-par-stade",
+      "original_group": "nutrition-par-stade",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "10-nutrition/nutrition-par-stade",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "10-nutrition/photosynthese",
+      "original_group": "photosynthese",
+      "proposal_origin": "routing",
+      "verdict": "keep-separate",
+      "canonical_path": "10-nutrition/photosynthese",
+      "rationale": "Le rôle nutritionnel du magnésium est un sous-sujet distinct du mécanisme de photosynthèse."
+    },
+    {
+      "source": "10-nutrition/rincage-substrat",
+      "original_group": "rincage-substrat",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "10-nutrition/rincage-substrat",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "10-nutrition/roles-nutriments",
+      "original_group": "roles-nutriments",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "10-nutrition/roles-nutriments",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "10-nutrition/strategie-fertilisation",
+      "original_group": "strategie-fertilisation",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "10-nutrition/strategie-fertilisation",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "10-nutrition/types-fertilisation",
+      "original_group": "types-fertilisation",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "10-nutrition/types-fertilisation",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "11-terreau/composition-substrat",
+      "original_group": "composition-substrat",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "11-terreau/composition-substrat",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "11-terreau/porosite-substrat",
+      "original_group": "porosite-substrat",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "11-terreau/porosite-substrat",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "12-coco/coco-perlite",
+      "original_group": "coco-perlite",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "12-coco/coco-perlite",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "12-coco/substrat-coco",
+      "original_group": "substrat-coco",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "12-coco/substrat-coco",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "13-living-soil-et-no-till/amendements-du-sol",
+      "original_group": "amendements-du-sol",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "15-pleine-terre-et-sol/amendements-du-sol",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "13-living-soil-et-no-till/amendements-surface",
+      "original_group": "amendements-du-sol",
+      "proposal_origin": "visual-review",
+      "verdict": "consolidate",
+      "canonical_path": "15-pleine-terre-et-sol/amendements-du-sol",
+      "rationale": "Même promesse utilisateur et même couverture sur les amendements déposés en surface."
+    },
+    {
+      "source": "13-living-soil-et-no-till/arrosage-sol-vivant",
+      "original_group": "arrosage-sol-vivant",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "13-living-soil-et-no-till/arrosage-sol-vivant",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "13-living-soil-et-no-till/arroser-sans-noyer",
+      "original_group": "arroser-sans-noyer",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "08-eau-et-arrosage/arroser-sans-noyer",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "13-living-soil-et-no-till/biochar",
+      "original_group": "biochar",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "13-living-soil-et-no-till/biochar",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "13-living-soil-et-no-till/comparaison-milieux",
+      "original_group": "comparaison-milieux",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "01-bases/comparaison-milieux",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "13-living-soil-et-no-till/composer-sol-vivant",
+      "original_group": "composer-sol-vivant",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "13-living-soil-et-no-till/composer-sol-vivant",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "13-living-soil-et-no-till/compost-mur",
+      "original_group": "compost-mur",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "13-living-soil-et-no-till/compost-mur",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "13-living-soil-et-no-till/equilibre-air-eau-racines",
+      "original_group": "equilibre-air-eau-racines",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "04-racines/equilibre-air-eau-racines",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "13-living-soil-et-no-till/faune-sol",
+      "original_group": "faune-sol",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "13-living-soil-et-no-till/faune-sol",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "13-living-soil-et-no-till/lombricompostage",
+      "original_group": "lombricompostage",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "13-living-soil-et-no-till/lombricompostage",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "13-living-soil-et-no-till/mycorhizes",
+      "original_group": "mycorhizes",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "04-racines/mycorhizes",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "13-living-soil-et-no-till/types-fertilisation",
+      "original_group": "types-fertilisation",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "10-nutrition/types-fertilisation",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "14-hydroponie/aquaponie",
+      "original_group": "aquaponie",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "14-hydroponie/aquaponie",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "14-hydroponie/bioponie",
+      "original_group": "bioponie",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "14-hydroponie/bioponie",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "14-hydroponie/circuit-ouvert-ferme",
+      "original_group": "circuit-ouvert-ferme",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "14-hydroponie/circuit-ouvert-ferme",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "14-hydroponie/circuit-recirculant",
+      "original_group": "circuit-recirculant",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "14-hydroponie/circuit-recirculant",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "14-hydroponie/culture-sous-led",
+      "original_group": "culture-sous-led",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "14-hydroponie/culture-sous-led",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "14-hydroponie/dwc-reservoir",
+      "original_group": "dwc-reservoir",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "14-hydroponie/dwc-reservoir",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "14-hydroponie/hydroponie-substrat",
+      "original_group": "hydroponie-substrat",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "14-hydroponie/hydroponie-substrat",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "14-hydroponie/principes-hydroponie",
+      "original_group": "principes-hydroponie",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "14-hydroponie/principes-hydroponie",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "14-hydroponie/trop-plein-reservoir",
+      "original_group": "trop-plein-reservoir",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "08-eau-et-arrosage/trop-plein-reservoir",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "15-pleine-terre-et-sol/amendements-du-sol",
+      "original_group": "amendements-du-sol",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "15-pleine-terre-et-sol/amendements-du-sol",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "15-pleine-terre-et-sol/correction-ph-sol",
+      "original_group": "correction-ph-sol",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "15-pleine-terre-et-sol/correction-ph-sol",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "16-environnements/brassage-air",
+      "original_group": "brassage-air",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "16-environnements/brassage-air",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "16-environnements/choisir-environnement",
+      "original_group": "choisir-environnement",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "16-environnements/choisir-environnement",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "16-environnements/conditions-culture",
+      "original_group": "conditions-culture",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "01-bases/conditions-culture",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "16-environnements/culture-fenetre",
+      "original_group": "culture-fenetre",
+      "proposal_origin": "routing",
+      "verdict": "keep-separate",
+      "canonical_path": "16-environnements/culture-fenetre",
+      "rationale": "La méthode de culture à la fenêtre et la collection de variétés adaptées restent deux pages liées."
+    },
+    {
+      "source": "16-environnements/lumiere-fenetre",
+      "original_group": "lumiere-fenetre",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "16-environnements/lumiere-fenetre",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "16-environnements/terreau-coco-hydro",
+      "original_group": "terreau-coco-hydro",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "11-terreau/terreau-coco-hydro",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "18-fleurs-et-pollinisation/anatomie-fleur-piment",
+      "original_group": "anatomie-fleur-piment",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "29-botanique/anatomie-fleur",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "20-recolte-et-conservation/fin-saison",
+      "original_group": "fin-saison",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "20-recolte-et-conservation/fin-saison",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "20-recolte-et-conservation/moment-recolte",
+      "original_group": "moment-recolte",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "20-recolte-et-conservation/moment-recolte",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "20-recolte-et-conservation/priorites",
+      "original_group": "priorites",
+      "proposal_origin": "routing",
+      "verdict": "keep-separate",
+      "canonical_path": "20-recolte-et-conservation/priorites",
+      "rationale": "Arbitrer les derniers fruits et comprendre la réponse biologique au stress sont deux besoins distincts."
+    },
+    {
+      "source": "20-recolte-et-conservation/tri-fruits",
+      "original_group": "tri-fruits",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "22-securite/tri-fruits",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "21-cuisine/cuisson-piment",
+      "original_group": "cuisson-piment",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "21-cuisine/cuisson-piment",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "21-cuisine/fermentation-lactique",
+      "original_group": "fermentation-piments",
+      "proposal_origin": "visual-review",
+      "verdict": "consolidate",
+      "canonical_path": "21-cuisine/fermentation-piments",
+      "rationale": "Le mécanisme lactique est le cœur explicatif de la page générale sur la fermentation des piments."
+    },
+    {
+      "source": "21-cuisine/sauce-pimentee",
+      "original_group": "sauce-pimentee",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "21-cuisine/sauce-pimentee",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "21-cuisine/techniques-cuisson",
+      "original_group": "techniques-cuisson",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "21-cuisine/techniques-cuisson",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "22-securite/calmer-brulure",
+      "original_group": "calmer-brulure",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "22-securite/calmer-brulure",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "22-securite/degustation-prudente",
+      "original_group": "degustation-prudente",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "22-securite/degustation-prudente",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "22-securite/tri-fruits",
+      "original_group": "tri-fruits",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "22-securite/tri-fruits",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "23-diagnostic-lire-la-plante/atlas-carences",
+      "original_group": "atlas-carences",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "23-diagnostic-lire-la-plante/atlas-carences",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "23-diagnostic-lire-la-plante/diagnostic-arrosage",
+      "original_group": "diagnostic-arrosage",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "23-diagnostic-lire-la-plante/diagnostic-arrosage",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "23-diagnostic-lire-la-plante/diagnostic-differentiel",
+      "original_group": "diagnostic-differentiel",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "23-diagnostic-lire-la-plante/diagnostic-differentiel",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "23-diagnostic-lire-la-plante/diagnostic-lumiere",
+      "original_group": "diagnostic-lumiere",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "23-diagnostic-lire-la-plante/diagnostic-lumiere",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "23-diagnostic-lire-la-plante/diagnostic-nutritif",
+      "original_group": "diagnostic-nutritif",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "23-diagnostic-lire-la-plante/diagnostic-nutritif",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "23-diagnostic-lire-la-plante/diagnostic-par-milieu",
+      "original_group": "diagnostic-par-milieu",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "23-diagnostic-lire-la-plante/diagnostic-par-milieu",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "23-diagnostic-lire-la-plante/fletrissement-vasculaire",
+      "original_group": "fletrissement-vasculaire",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "23-diagnostic-lire-la-plante/fletrissement-vasculaire",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "23-diagnostic-lire-la-plante/interactions-nutriments",
+      "original_group": "interactions-nutriments",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "10-nutrition/interactions-nutriments",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "23-diagnostic-lire-la-plante/lecture-feuilles",
+      "original_group": "lecture-feuilles",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "23-diagnostic-lire-la-plante/lecture-feuilles",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "23-diagnostic-lire-la-plante/localisation-carences",
+      "original_group": "localisation-carences",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "23-diagnostic-lire-la-plante/localisation-carences",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "24-maladies-ravageurs-lutte/auxiliaires",
+      "original_group": "auxiliaires",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "24-maladies-ravageurs-lutte/auxiliaires",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "24-maladies-ravageurs-lutte/faune-sol",
+      "original_group": "faune-sol",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "13-living-soil-et-no-till/faune-sol",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "24-maladies-ravageurs-lutte/index-ravageurs",
+      "original_group": "index-ravageurs",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "24-maladies-ravageurs-lutte/index-ravageurs",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "24-maladies-ravageurs-lutte/quarantaine-plantes",
+      "original_group": "quarantaine-plantes",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "24-maladies-ravageurs-lutte/quarantaine-plantes",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "24-maladies-ravageurs-lutte/strategie-de-lutte-biologique",
+      "original_group": "strategie-de-lutte-biologique",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "24-maladies-ravageurs-lutte/strategie-de-lutte-biologique",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "24-maladies-ravageurs-lutte/surveillance-ravageurs",
+      "original_group": "surveillance-ravageurs",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "24-maladies-ravageurs-lutte/surveillance-ravageurs",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "24-maladies-ravageurs-lutte/thrips-especes",
+      "original_group": "thrips-especes",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "24-maladies-ravageurs-lutte/thrips-especes",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "25-materiel-et-equipement/automatisation-irrigation",
+      "original_group": "automatisation-irrigation",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "25-materiel-et-equipement/automatisation-irrigation",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "25-materiel-et-equipement/capteur-humidite",
+      "original_group": "capteur-humidite",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "25-materiel-et-equipement/capteur-humidite",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "25-materiel-et-equipement/choix-irrigation",
+      "original_group": "choix-irrigation",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "25-materiel-et-equipement/choix-irrigation",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "25-materiel-et-equipement/goutte-a-goutte",
+      "original_group": "goutte-a-goutte",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "08-eau-et-arrosage/goutte-a-goutte",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "25-materiel-et-equipement/reseau-irrigation",
+      "original_group": "reseau-irrigation",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "25-materiel-et-equipement/reseau-irrigation",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "25-materiel-et-equipement/reservoir-ecoulement-lent",
+      "original_group": "reservoir-ecoulement-lent",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "25-materiel-et-equipement/reservoir-ecoulement-lent",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "25-materiel-et-equipement/reservoir-irrigation",
+      "original_group": "reservoir-irrigation",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "25-materiel-et-equipement/reservoir-irrigation",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "25-materiel-et-equipement/subirrigation",
+      "original_group": "subirrigation",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "25-materiel-et-equipement/subirrigation",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "25-materiel-et-equipement/tensiometre",
+      "original_group": "tensiometre",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "25-materiel-et-equipement/tensiometre",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "26-reproduction-bouturage-hybridation/croisement-manuel",
+      "original_group": "croisement-manuel",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "26-reproduction-bouturage-hybridation/croisement-manuel",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "26-reproduction-bouturage-hybridation/diversite-genetique",
+      "original_group": "diversite-genetique",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "26-reproduction-bouturage-hybridation/diversite-genetique",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "26-reproduction-bouturage-hybridation/formation-graine",
+      "original_group": "formation-graine",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "26-reproduction-bouturage-hybridation/formation-graine",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "26-reproduction-bouturage-hybridation/genetique",
+      "original_group": "genetique",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "26-reproduction-bouturage-hybridation/genetique",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "26-reproduction-bouturage-hybridation/hybridation-interespecifique",
+      "original_group": "hybridation-interespecifique",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "26-reproduction-bouturage-hybridation/hybridation-interespecifique",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "26-reproduction-bouturage-hybridation/pollinisation-croisement",
+      "original_group": "pollinisation-croisement",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "26-reproduction-bouturage-hybridation/pollinisation-croisement",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "26-reproduction-bouturage-hybridation/selection-genetique",
+      "original_group": "selection-genetique",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "26-reproduction-bouturage-hybridation/selection-genetique",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "26-reproduction-bouturage-hybridation/selection-hybrides",
+      "original_group": "selection-hybrides",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "26-reproduction-bouturage-hybridation/selection-hybrides",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "26-reproduction-bouturage-hybridation/selection-varietale",
+      "original_group": "selection-varietale",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "26-reproduction-bouturage-hybridation/selection-varietale",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "27-science-du-piquant/arome-et-piquant",
+      "original_group": "arome-et-piquant",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "27-science-du-piquant/arome-et-piquant",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "27-science-du-piquant/aromes-piment",
+      "original_group": "aromes-piment",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "27-science-du-piquant/aromes-piment",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "27-science-du-piquant/capsaicine-definition",
+      "original_group": "arome-et-piquant",
+      "proposal_origin": "visual-review",
+      "verdict": "consolidate",
+      "canonical_path": "27-science-du-piquant/arome-et-piquant",
+      "rationale": "Les deux sujets distinguent la capsaïcine, la sensation de chaleur et les arômes."
+    },
+    {
+      "source": "27-science-du-piquant/comparer-piments",
+      "original_group": "comparer-piments",
+      "proposal_origin": "routing",
+      "verdict": "keep-separate",
+      "canonical_path": "27-science-du-piquant/comparer-piments",
+      "rationale": "Comparer la force et les sensations ne répond pas à la même question que choisir entre deux variétés."
+    },
+    {
+      "source": "27-science-du-piquant/echelle-piquant",
+      "original_group": "echelle-piquant",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "27-science-du-piquant/echelle-piquant",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "27-science-du-piquant/localisation-du-piquant",
+      "original_group": "localisation-du-piquant",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "27-science-du-piquant/localisation-du-piquant",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "27-science-du-piquant/mesure-scoville",
+      "original_group": "mesure-scoville",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "27-science-du-piquant/mesure-scoville",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "27-science-du-piquant/perception-piquant",
+      "original_group": "perception-piquant",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "27-science-du-piquant/perception-piquant",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "28-biologie-de-la-plante/capsicum-sauvages",
+      "original_group": "capsicum-sauvages",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "29-botanique/capsicum-sauvages",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "28-biologie-de-la-plante/croissance-plante",
+      "original_group": "croissance-plante",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "28-biologie-de-la-plante/croissance-plante",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "28-biologie-de-la-plante/photosynthese",
+      "original_group": "photosynthese",
+      "proposal_origin": "routing",
+      "verdict": "keep-separate",
+      "canonical_path": "28-biologie-de-la-plante/photosynthese",
+      "rationale": "Le rôle nutritionnel du magnésium est un sous-sujet distinct du mécanisme de photosynthèse."
+    },
+    {
+      "source": "28-biologie-de-la-plante/priorites",
+      "original_group": "priorites",
+      "proposal_origin": "routing",
+      "verdict": "keep-separate",
+      "canonical_path": "28-biologie-de-la-plante/priorites",
+      "rationale": "Arbitrer les derniers fruits et comprendre la réponse biologique au stress sont deux besoins distincts."
+    },
+    {
+      "source": "28-biologie-de-la-plante/reponses-environnement",
+      "original_group": "reponses-plante",
+      "proposal_origin": "visual-review",
+      "verdict": "consolidate",
+      "canonical_path": "28-biologie-de-la-plante/reponses-plante",
+      "rationale": "Même réponse utilisateur et composition visuelle presque identique sur les réactions au milieu."
+    },
+    {
+      "source": "28-biologie-de-la-plante/transport-eau-plante",
+      "original_group": "transport-eau-plante",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "28-biologie-de-la-plante/transport-eau-plante",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "29-botanique/anatomie-fleur",
+      "original_group": "anatomie-fleur-piment",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "29-botanique/anatomie-fleur",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "29-botanique/anatomie-plante",
+      "original_group": "anatomie-plante",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "29-botanique/anatomie-plante",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "29-botanique/capsicum-sauvages",
+      "original_group": "capsicum-sauvages",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "29-botanique/capsicum-sauvages",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "29-botanique/diversite-fruits",
+      "original_group": "diversite-fruits",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "29-botanique/diversite-fruits",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "29-botanique/identification-fleurs",
+      "original_group": "identification-fleurs",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "29-botanique/identification-fleurs",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "29-botanique/taille-plants",
+      "original_group": "taille-plants",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "29-botanique/taille-plants",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "30-histoire/capsicum-sauvages",
+      "original_group": "capsicum-sauvages",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "29-botanique/capsicum-sauvages",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "31-a-propos-de-ce-guide/donnees-evaluations",
+      "original_group": "donnees-evaluations",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "31-a-propos-de-ce-guide/donnees-evaluations",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "31-a-propos-de-ce-guide/provenance-information",
+      "original_group": "provenance-information",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "31-a-propos-de-ce-guide/provenance-information",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "collections/catalogue-lampes-horticoles",
+      "original_group": "collection-lampes-horticoles",
+      "proposal_origin": "visual-review",
+      "verdict": "consolidate",
+      "canonical_path": "collections/collection-lampes-horticoles",
+      "rationale": "Même collection de marques et de gammes de lampes horticoles."
+    },
+    {
+      "source": "collections/choisir-piment-espace",
+      "original_group": "choix-varietes",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "collections/choix-varietes",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "collections/choisir-variete-climat",
+      "original_group": "choix-varietes",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "collections/choix-varietes",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "collections/choisir-variete-setup",
+      "original_group": "choix-varietes",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "collections/choix-varietes",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "collections/comparer-varietes",
+      "original_group": "comparer-piments",
+      "proposal_origin": "routing",
+      "verdict": "keep-separate",
+      "canonical_path": "collections/comparer-varietes",
+      "rationale": "Comparer la force et les sensations ne répond pas à la même question que choisir entre deux variétés."
+    },
+    {
+      "source": "collections/compromis-choix-variete",
+      "original_group": "choix-varietes",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "collections/choix-varietes",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "collections/duree-cycle-varietes",
+      "original_group": "collection-precocite",
+      "proposal_origin": "visual-review",
+      "verdict": "consolidate",
+      "canonical_path": "collections/collection-precocite",
+      "rationale": "Même comparaison des durées de cycle ; une seule collection de précocité suffit."
+    },
+    {
+      "source": "collections/piments-faible-lumiere",
+      "original_group": "collection-faible-lumiere",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "collections/collection-faible-lumiere",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "collections/piments-tolerants-ombre",
+      "original_group": "collection-faible-lumiere",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "collections/collection-faible-lumiere",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "collections/shortlist-varietes",
+      "original_group": "choix-varietes",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "collections/choix-varietes",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "collections/taille-plants-piment",
+      "original_group": "taille-plants",
+      "proposal_origin": "routing",
+      "verdict": "consolidate",
+      "canonical_path": "29-botanique/taille-plants",
+      "rationale": "plusieurs formulations ou sous-angles d’un même sujet peuvent partager une page d’application"
+    },
+    {
+      "source": "collections/varietes-derriere-vitre",
+      "original_group": "culture-fenetre",
+      "proposal_origin": "routing",
+      "verdict": "keep-separate",
+      "canonical_path": "collections/varietes-derriere-vitre",
+      "rationale": "La méthode de culture à la fenêtre et la collection de variétés adaptées restent deux pages liées."
+    }
+  ]
+}
