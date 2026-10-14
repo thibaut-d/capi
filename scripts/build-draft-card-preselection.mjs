@@ -17,6 +17,7 @@ const complementAuditPath = path.join(root, 'docs', 'content', 'draft-card-compl
 const primaryAuditPath = path.join(root, 'docs', 'content', 'draft-card-primary-audit.json');
 const postMergePrimaryAuditPath = path.join(root, 'docs', 'content', 'draft-card-post-merge-primary-audit.json');
 const postMergeComplementAuditPath = path.join(root, 'docs', 'content', 'draft-card-post-merge-complement-audit.json');
+const postMergeFinalistAuditPath = path.join(root, 'docs', 'content', 'draft-card-post-merge-finalist-audit.json');
 const jsonOutput = path.join(root, 'docs', 'content', 'draft-card-preselection.json');
 const markdownOutput = path.join(root, 'docs', 'content', 'draft-card-preselection.md');
 const check = process.argv.slice(2).includes('--check');
@@ -113,6 +114,7 @@ const complementAudit = JSON.parse(fs.readFileSync(complementAuditPath, 'utf8'))
 const primaryAudit = JSON.parse(fs.readFileSync(primaryAuditPath, 'utf8'));
 const postMergePrimaryAudit = JSON.parse(fs.readFileSync(postMergePrimaryAuditPath, 'utf8'));
 const postMergeComplementAudit = JSON.parse(fs.readFileSync(postMergeComplementAuditPath, 'utf8'));
+const postMergeFinalistAudit = JSON.parse(fs.readFileSync(postMergeFinalistAuditPath, 'utf8'));
 const canonicalPathByMember = new Map();
 for (const group of consolidation.groups.filter((item) => item.consolidation === 'merge-folders-later')) {
   for (const member of group.member_paths) canonicalPathByMember.set(member, group.canonical_path);
@@ -124,7 +126,26 @@ for (const item of review.reviewed_angles) {
   if (!reviewedAngleRecords.has(key)) reviewedAngleRecords.set(key, []);
   reviewedAngleRecords.get(key).push(item);
 }
-const reviewedAlternativeHashes = new Set(alternativeAudit.reviewed_alternative_sha256);
+const postMergeAngleReviews = new Map();
+for (const decision of postMergeFinalistAudit.decisions) {
+  const key = reviewAngleKey(decision.path, decision.angle);
+  if (postMergeAngleReviews.has(key)) {
+    throw new Error(`Revue de finalistes post-fusion dupliquée : ${decision.path} / ${decision.angle}`);
+  }
+  postMergeAngleReviews.set(key, decision);
+}
+const historicalReviewedAlternativeHashes = new Set(alternativeAudit.reviewed_alternative_sha256);
+const postMergeAlternativeDecisions = new Map();
+for (const decision of postMergeFinalistAudit.new_alternative_decisions) {
+  if (postMergeAlternativeDecisions.has(decision.source_sha256)) {
+    throw new Error(`Décision d’alternative post-fusion dupliquée : ${decision.source_sha256}`);
+  }
+  postMergeAlternativeDecisions.set(decision.source_sha256, decision);
+}
+const reviewedAlternativeHashes = new Set([
+  ...historicalReviewedAlternativeHashes,
+  ...postMergeAlternativeDecisions.keys(),
+]);
 const historicalReviewedComplementHashes = new Set(complementAudit.reviewed_complement_sha256);
 const postMergeComplementDecisions = new Map();
 for (const decision of postMergeComplementAudit.decisions) {
@@ -157,10 +178,17 @@ for (const [label, hashes] of [
     if (!inventoryHashes.has(hash)) throw new Error(`${label} absente de l’inventaire : ${hash}`);
   }
 }
-const keptAlternativeHashes = new Set(alternativeAudit.kept_alternative_sha256);
-if (keptAlternativeHashes.size !== alternativeAudit.kept_alternative_sha256.length) {
+const historicalKeptAlternativeHashes = new Set(alternativeAudit.kept_alternative_sha256);
+if (historicalKeptAlternativeHashes.size !== alternativeAudit.kept_alternative_sha256.length) {
   throw new Error('Empreinte dupliquée dans l’audit des alternatives');
 }
+const postMergeKeptAlternativeHashes = new Set(postMergeFinalistAudit.new_alternative_decisions
+  .filter((decision) => decision.action === 'keep')
+  .map((decision) => decision.source_sha256));
+const keptAlternativeHashes = new Set([
+  ...historicalKeptAlternativeHashes,
+  ...postMergeKeptAlternativeHashes,
+]);
 const historicalRemovedComplementHashes = new Set(complementAudit.moved_to_reserve_sha256);
 if (historicalRemovedComplementHashes.size !== complementAudit.moved_to_reserve_sha256.length) {
   throw new Error('Empreinte dupliquée dans l’audit des compléments');
@@ -250,17 +278,24 @@ for (const subject of eligible) {
     const margin = cards.length > 1 ? round(automaticWinner.score - cards[1].score) : null;
     const automaticConfidence = cards.length === 1 ? 'unique' : margin > 5 ? 'high' : margin > 2 ? 'medium' : 'low';
     const finalists = cards.filter((card) => automaticWinner.score - card.score <= 2);
-    const angleReviewRecords = reviewedAngleRecords.get(reviewAngleKey(subject.path, angle)) ?? [];
-    const reviewedFinalistHashes = new Set(angleReviewRecords.flatMap((item) => item.reviewed_finalist_sha256));
-    const reviewComplete = angleReviewRecords.length === 1
+    const angleKey = reviewAngleKey(subject.path, angle);
+    const angleReviewRecords = reviewedAngleRecords.get(angleKey) ?? [];
+    const postMergeAngleReview = postMergeAngleReviews.get(angleKey);
+    const reviewedFinalistHashes = new Set([
+      ...angleReviewRecords.flatMap((item) => item.reviewed_finalist_sha256),
+      ...(postMergeAngleReview?.reviewed_finalist_sha256 ?? []),
+    ]);
+    const reviewComplete = (angleReviewRecords.length === 1 || postMergeAngleReview)
       && finalists.every((card) => reviewedFinalistHashes.has(card.source_sha256));
     const override = reviewOverrides.get(reviewKey(subject.subject, angle));
     if (override && automaticConfidence !== 'low') {
       throw new Error(`Override hors confiance basse : ${subject.subject} / ${angle}`);
     }
-    const winner = override
-      ? finalists.find((card) => card.source_sha256 === override.selected_sha256)
-      : automaticWinner;
+    const winner = postMergeAngleReview
+      ? finalists.find((card) => card.source_sha256 === postMergeAngleReview.selected_sha256)
+      : override
+        ? finalists.find((card) => card.source_sha256 === override.selected_sha256)
+        : automaticWinner;
     if (!winner) throw new Error(`Sélection revue absente des finalistes : ${subject.subject} / ${angle}`);
     const candidateAlternatives = finalists.filter((card) => card.source_sha256 !== winner.source_sha256);
     const alternatives = candidateAlternatives.filter((card) => keptAlternativeHashes.has(card.source_sha256)
@@ -268,8 +303,8 @@ for (const subject of eligible) {
     const auditedHere = automaticConfidence === 'low' && reviewComplete
       && alternativeAudit.all_alternatives_reviewed;
     if (auditedHere) {
-      auditedAlternatives += candidateAlternatives.filter((card) => reviewedAlternativeHashes.has(card.source_sha256)).length;
-      keptAlternatives += alternatives.filter((card) => keptAlternativeHashes.has(card.source_sha256)).length;
+      auditedAlternatives += candidateAlternatives.filter((card) => historicalReviewedAlternativeHashes.has(card.source_sha256)).length;
+      keptAlternatives += alternatives.filter((card) => historicalKeptAlternativeHashes.has(card.source_sha256)).length;
     }
     pendingAlternatives += candidateAlternatives
       .filter((card) => !reviewedAlternativeHashes.has(card.source_sha256)).length;
@@ -299,7 +334,7 @@ for (const subject of eligible) {
       ...(automaticConfidence === 'low' ? {
         automatic_winner_sha256: automaticWinner.source_sha256,
         review_changed: winner.source_sha256 !== automaticWinner.source_sha256,
-        review_rationale: override?.rationale ?? null,
+        review_rationale: postMergeAngleReview?.rationale ?? override?.rationale ?? null,
       } : {}),
     });
   }
@@ -423,14 +458,14 @@ if (review.reviewed_angles.length !== review.scope.angles
   || historicalReviewedFinalists !== review.scope.finalists) {
   throw new Error('Manifeste historique de la revue à faible confiance incohérent');
 }
-if (reviewedAlternativeHashes.size !== alternativeAudit.scope.alternatives) {
+if (historicalReviewedAlternativeHashes.size !== alternativeAudit.scope.alternatives) {
   throw new Error('Manifeste historique de l’audit des alternatives incohérent');
 }
 if (changedAngles !== review.overrides.length) {
   throw new Error(`${review.overrides.length} overrides attendus, ${changedAngles} changements appliqués`);
 }
 if (auditedAlternatives > alternativeAudit.scope.alternatives
-  || keptAlternatives > keptAlternativeHashes.size) {
+  || keptAlternatives > historicalKeptAlternativeHashes.size) {
   throw new Error('L’audit historique des alternatives a été surcompté');
 }
 if (historicalReviewedComplementHashes.size !== complementAudit.scope.complements
@@ -503,6 +538,36 @@ for (const decision of postMergeComplementAudit.decisions) {
     throw new Error(`Décision de complément post-fusion non appliquée : ${decision.source_sha256}`);
   }
 }
+if (postMergeFinalistAudit.decisions.length !== postMergeFinalistAudit.scope.angles
+  || new Set(postMergeFinalistAudit.decisions.map((decision) => decision.path)).size !== postMergeFinalistAudit.scope.subjects
+  || postMergeFinalistAudit.decisions.reduce(
+    (sum, decision) => sum + decision.reviewed_finalist_sha256.length, 0,
+  ) !== postMergeFinalistAudit.scope.finalists
+  || postMergeFinalistAudit.new_alternative_decisions.length !== postMergeFinalistAudit.scope.new_alternatives) {
+  throw new Error('Périmètre de l’audit post-fusion des finalistes incohérent');
+}
+for (const decision of postMergeFinalistAudit.decisions) {
+  const selection = selections.find((item) => item.path === decision.path);
+  const angle = selection?.angle_selections.find((item) => item.angle === decision.angle);
+  const finalistHashes = new Set([
+    angle?.winner,
+    ...(angle?.alternatives ?? []),
+    ...(angle?.reserve ?? []),
+  ].filter(Boolean).map((card) => card.source_sha256));
+  if (!angle || angle.winner.source_sha256 !== decision.selected_sha256
+    || decision.reviewed_finalist_sha256.some((hash) => !finalistHashes.has(hash))) {
+    throw new Error(`Revue de finalistes post-fusion non appliquée : ${decision.path} / ${decision.angle}`);
+  }
+}
+for (const decision of postMergeFinalistAudit.new_alternative_decisions) {
+  const selection = selections.find((item) => item.path === decision.path);
+  const expectedCards = decision.action === 'keep' ? selection?.alternatives
+    : decision.action === 'reserve' ? selection?.reserve
+      : null;
+  if (!expectedCards?.some((card) => card.source_sha256 === decision.source_sha256)) {
+    throw new Error(`Décision d’alternative post-fusion non appliquée : ${decision.source_sha256}`);
+  }
+}
 for (const key of reviewOverrides.keys()) {
   if (!reviewedAngles.some((item) => reviewKey(item.subject, item.angle) === key)) {
     throw new Error(`Override non appliqué : ${key.replace('\0', ' / ')}`);
@@ -552,6 +617,11 @@ const counts = {
   confirmed_after_primary_audit: primaryAudit.confirmed,
   corrected_after_primary_audit: appliedFinalPrimaryCorrections,
   corrected_after_post_merge_primary_audit: appliedPostMergePrimaryCorrections,
+  audited_post_merge_angles: postMergeFinalistAudit.scope.angles,
+  audited_post_merge_finalists: postMergeFinalistAudit.scope.finalists,
+  kept_post_merge_alternatives: postMergeKeptAlternativeHashes.size,
+  reserved_post_merge_alternatives: postMergeFinalistAudit.new_alternative_decisions.length
+    - postMergeKeptAlternativeHashes.size,
 };
 
 const visualSpotChecks = [
@@ -686,6 +756,20 @@ const output = {
     pending: pendingComplements,
     factual_validation: false,
   },
+  post_merge_finalist_audit: {
+    source: path.relative(root, postMergeFinalistAuditPath).replaceAll('\\', '/'),
+    contact_sheets: postMergeFinalistAudit.scope.contact_sheets,
+    subjects_reviewed: postMergeFinalistAudit.scope.subjects,
+    angles_reviewed: postMergeFinalistAudit.scope.angles,
+    finalists_reviewed: postMergeFinalistAudit.scope.finalists,
+    new_alternatives_reviewed: postMergeFinalistAudit.scope.new_alternatives,
+    kept_alternatives: postMergeKeptAlternativeHashes.size,
+    moved_to_reserve: postMergeFinalistAudit.new_alternative_decisions.length
+      - postMergeKeptAlternativeHashes.size,
+    pending_angles: pendingReviewAngles.length,
+    pending_alternatives: pendingAlternatives,
+    factual_validation: false,
+  },
   visual_spot_checks: visualSpotChecks,
   totals: counts,
   domains,
@@ -762,6 +846,13 @@ const markdown = [
   `${pendingComplements} complément reste à comparer. Cette passe ne valide pas les faits scientifiques ni les chiffres.`,
   'Le fichier `docs/content/draft-card-post-merge-complement-audit.json` conserve chaque décision par empreinte.',
   '',
+  '## Revue finale des concurrents après fusion',
+  '',
+  `${postMergeFinalistAudit.scope.finalists} fiches finalistes du sujet goutte-à-goutte ont été comparées sur une planche.`,
+  'La principale centrée sur le placement et la diffusion au niveau des racines est confirmée ; la variante jardin déjà retenue reste utile et la nouvelle variante redondante passe en réserve.',
+  `${pendingReviewAngles.length} sous-angle et ${pendingAlternatives} alternative restent à comparer après fusion.`,
+  'Le fichier `docs/content/draft-card-post-merge-finalist-audit.json` conserve les arbitrages et leur motif.',
+  '',
   '### Contrôles visuels initiaux',
   '',
   '| Sujet | Fiches rouvertes | Conclusion |',
@@ -786,6 +877,7 @@ const markdown = [
   `| Compléments audités / conservés / passés en réserve | ${counts.audited_complements} / ${counts.kept_after_complement_audit} / ${counts.moved_to_reserve_after_complement_audit} |`,
   `| Compléments post-fusion conservés / passés en réserve / promus | ${counts.kept_after_post_merge_complement_audit} / ${counts.moved_to_reserve_after_post_merge_complement_audit} / ${counts.promoted_after_post_merge_complement_audit} |`,
   `| Alternatives / compléments à revoir après fusion | ${counts.pending_alternatives} / ${counts.pending_complements} |`,
+  `| Sous-angles / alternatives encore à revoir après fusion | ${counts.pending_review_angles} / ${counts.pending_alternatives} |`,
   `| Principales corrigées pendant l’audit des compléments | ${counts.primary_corrections_after_complement_audit} |`,
   `| Principales actuelles revues / à revoir | ${counts.audited_primary_cards} / ${counts.pending_primary_cards} |`,
   `| Principales corrigées après fusion | ${counts.corrected_after_post_merge_primary_audit} |`,

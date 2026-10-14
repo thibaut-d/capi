@@ -325,8 +325,11 @@ recommencer ni déplacer deux fois la même image.
     entrée générale (arrosage, fin de saison, réseau d’irrigation, *C. pubescens* et choix variétal).
     Les 42 compléments apparus après fusion ont ensuite été comparés sur 32 planches : 26 angles
     distincts conservés, 11 variantes redondantes passées en réserve et 5 fiches déjà promues comme
-    principales ; la liste courte compte désormais 827 références et la réserve 791. Restent
-    explicitement à revoir 1 sous-angle et 2 alternatives issus des fusions.
+    principales. La dernière concurrence post-fusion, sur le goutte-à-goutte, a été tranchée le
+    2026-10-14 en comparant ses 3 finalistes : la principale centrée sur le placement aux racines
+    est confirmée, la variante jardin déjà retenue reste utile et la nouvelle variante redondante
+    passe en réserve. Il ne reste plus aucun sous-angle, alternative ou complément post-fusion à
+    revoir ; la liste courte compte désormais 826 références et la réserve 792.
     Cibles complètes et arbitrages consignés dans
     [draft-card-merge-consolidation.md](docs/content/draft-card-merge-consolidation.md) et sa version
     JSON, avec le journal d’application dans

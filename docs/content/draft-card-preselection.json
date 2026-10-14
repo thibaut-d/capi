@@ -11,21 +11,21 @@
   "low_confidence_review": {
     "source": "docs/content/draft-card-preselection-review.json",
     "contact_sheets": 38,
-    "subjects": 165,
-    "angles": 180,
-    "finalists": 418,
-    "confirmed": 158,
+    "subjects": 166,
+    "angles": 181,
+    "finalists": 421,
+    "confirmed": 159,
     "changed": 22,
-    "pending_angles": 1,
+    "pending_angles": 0,
     "factual_validation": false
   },
   "alternative_audit": {
     "source": "docs/content/draft-card-alternative-audit.json",
     "contact_sheets": 38,
-    "alternatives_reviewed": 238,
-    "kept": 99,
+    "alternatives_reviewed": 239,
+    "kept": 100,
     "moved_to_reserve": 139,
-    "pending": 1,
+    "pending": 0,
     "additional_winner_corrections": 1,
     "factual_validation": false
   },
@@ -68,6 +68,19 @@
     "moved_to_reserve": 11,
     "promoted_to_primary": 5,
     "pending": 0,
+    "factual_validation": false
+  },
+  "post_merge_finalist_audit": {
+    "source": "docs/content/draft-card-post-merge-finalist-audit.json",
+    "contact_sheets": 1,
+    "subjects_reviewed": 1,
+    "angles_reviewed": 1,
+    "finalists_reviewed": 3,
+    "new_alternatives_reviewed": 1,
+    "kept_alternatives": 0,
+    "moved_to_reserve": 1,
+    "pending_angles": 0,
+    "pending_alternatives": 0,
     "factual_validation": false
   },
   "visual_spot_checks": [
@@ -117,21 +130,21 @@
     "compared_cards": 1618,
     "primary_cards": 421,
     "complement_cards": 305,
-    "near_tie_alternatives": 101,
-    "shortlist_unique_cards": 827,
-    "reserve_cards": 791,
+    "near_tie_alternatives": 100,
+    "shortlist_unique_cards": 826,
+    "reserve_cards": 792,
     "high_confidence_subjects": 38,
     "medium_confidence_subjects": 217,
-    "reviewed_confidence_subjects": 165,
-    "low_confidence_subjects": 1,
-    "reviewed_angles": 180,
-    "reviewed_finalists": 418,
-    "pending_review_angles": 1,
+    "reviewed_confidence_subjects": 166,
+    "low_confidence_subjects": 0,
+    "reviewed_angles": 181,
+    "reviewed_finalists": 421,
+    "pending_review_angles": 0,
     "changed_after_review": 22,
-    "confirmed_after_review": 158,
-    "audited_alternatives": 238,
-    "kept_after_alternative_audit": 99,
-    "pending_alternatives": 1,
+    "confirmed_after_review": 159,
+    "audited_alternatives": 239,
+    "kept_after_alternative_audit": 100,
+    "pending_alternatives": 0,
     "moved_to_reserve_after_alternative_audit": 139,
     "audited_complements": 319,
     "pending_complements": 0,
@@ -147,7 +160,11 @@
     "pending_primary_cards": 0,
     "confirmed_after_primary_audit": 414,
     "corrected_after_primary_audit": 3,
-    "corrected_after_post_merge_primary_audit": 5
+    "corrected_after_post_merge_primary_audit": 5,
+    "audited_post_merge_angles": 1,
+    "audited_post_merge_finalists": 3,
+    "kept_post_merge_alternatives": 0,
+    "reserved_post_merge_alternatives": 1
   },
   "domains": [
     {
@@ -210,9 +227,9 @@
       "domain": "08-eau-et-arrosage",
       "subjects": 32,
       "cards": 117,
-      "shortlist": 70,
-      "reviewed_confidence": 8,
-      "low_confidence": 1
+      "shortlist": 69,
+      "reviewed_confidence": 9,
+      "low_confidence": 0
     },
     {
       "domain": "09-ph-et-ec",
@@ -15066,7 +15083,7 @@
       "status": "existing",
       "compared_cards": 16,
       "semantic_angles": 8,
-      "confidence": "low",
+      "confidence": "reviewed",
       "primary": {
         "description": "sources/guide/08-eau-et-arrosage/goutte-a-goutte/guide-du-goutte-a-goutte-au-potager.json",
         "image": "sources/guide/08-eau-et-arrosage/goutte-a-goutte/Guide du goutte-à-goutte au potager (1).png",
@@ -15230,7 +15247,9 @@
             "synthèse couvrante"
           ],
           "weaknesses": []
-        },
+        }
+      ],
+      "reserve": [
         {
           "description": "sources/guide/08-eau-et-arrosage/goutte-a-goutte/infographie-du-goutte-a-goutte-alignee.json",
           "image": "sources/guide/08-eau-et-arrosage/goutte-a-goutte/Infographie du goutte-à-goutte alignée (1).png",
@@ -15249,9 +15268,7 @@
             "structure visuelle exploitable"
           ],
           "weaknesses": []
-        }
-      ],
-      "reserve": [
+        },
         {
           "description": "sources/guide/08-eau-et-arrosage/goutte-a-goutte/infographie-du-goutte-a-goutte-au-jardin.json",
           "image": "sources/guide/08-eau-et-arrosage/goutte-a-goutte/Infographie du goutte-à-goutte au jardin (1).png",
@@ -15422,7 +15439,9 @@
                 "synthèse couvrante"
               ],
               "weaknesses": []
-            },
+            }
+          ],
+          "reserve": [
             {
               "description": "sources/guide/08-eau-et-arrosage/goutte-a-goutte/infographie-du-goutte-a-goutte-alignee.json",
               "image": "sources/guide/08-eau-et-arrosage/goutte-a-goutte/Infographie du goutte-à-goutte alignée (1).png",
@@ -15441,9 +15460,7 @@
                 "structure visuelle exploitable"
               ],
               "weaknesses": []
-            }
-          ],
-          "reserve": [
+            },
             {
               "description": "sources/guide/08-eau-et-arrosage/goutte-a-goutte/infographie-du-goutte-a-goutte-au-jardin.json",
               "image": "sources/guide/08-eau-et-arrosage/goutte-a-goutte/Infographie du goutte-à-goutte au jardin (1).png",
@@ -15531,11 +15548,11 @@
               ]
             }
           ],
-          "confidence": "low",
+          "confidence": "reviewed",
           "margin": 0.4,
           "automatic_winner_sha256": "1448ef5872736530bd7156d54affc4f49c550ddeaec225e163145737bcde28b1",
           "review_changed": false,
-          "review_rationale": null
+          "review_rationale": "La principale actuelle montre immédiatement où placer le goutteur, comment l’eau diffuse et comment déplacer le point d’apport avec la croissance. La variante jardin déjà conservée apporte l’architecture générale, les forces et les limites."
         },
         {
           "angle": "goutte-a-goutte-enterre",

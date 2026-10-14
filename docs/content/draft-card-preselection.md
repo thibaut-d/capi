@@ -17,19 +17,19 @@ future rédaction doit encore revenir aux sources factuelles.
 
 ## Revue visuelle des faibles confiances
 
-165 sujets à faible confiance ont été revus sur 38 planches :
-180 sous-angles et 418 finalistes comparés côte à côte.
-158 choix automatiques ont été confirmés et 22 corrigés.
-1 sous-angle issu des fusions reste à comparer visuellement.
+166 sujets à faible confiance ont été revus sur 38 planches :
+181 sous-angles et 421 finalistes comparés côte à côte.
+159 choix automatiques ont été confirmés et 22 corrigés.
+0 sous-angle issu des fusions reste à comparer visuellement.
 Cette passe juge la lisibilité et l’utilité éditoriale ; elle ne constitue pas une validation factuelle.
 
 Le fichier `docs/content/draft-card-preselection-review.json` conserve les arbitrages et leurs motifs.
 
 ## Audit des alternatives quasi ex æquo
 
-238 alternatives ont été comparées à leur gagnante sur les mêmes 38 planches.
-99 restent en liste courte pour leur apport propre ; 139 passent en réserve car elles sont surtout redondantes.
-1 alternatives nouvelles restent en liste courte dans l’attente de cette comparaison.
+239 alternatives ont été comparées à leur gagnante sur les mêmes 38 planches.
+100 restent en liste courte pour leur apport propre ; 139 passent en réserve car elles sont surtout redondantes.
+0 alternatives nouvelles restent en liste courte dans l’attente de cette comparaison.
 1 choix principal supplémentaire a été corrigé pendant cette passe.
 Aucune image n’est déplacée ni supprimée.
 
@@ -67,6 +67,13 @@ Le fichier `docs/content/draft-card-post-merge-primary-audit.json` conserve chaq
 0 complément reste à comparer. Cette passe ne valide pas les faits scientifiques ni les chiffres.
 Le fichier `docs/content/draft-card-post-merge-complement-audit.json` conserve chaque décision par empreinte.
 
+## Revue finale des concurrents après fusion
+
+3 fiches finalistes du sujet goutte-à-goutte ont été comparées sur une planche.
+La principale centrée sur le placement et la diffusion au niveau des racines est confirmée ; la variante jardin déjà retenue reste utile et la nouvelle variante redondante passe en réserve.
+0 sous-angle et 0 alternative restent à comparer après fusion.
+Le fichier `docs/content/draft-card-post-merge-finalist-audit.json` conserve les arbitrages et leur motif.
+
 ### Contrôles visuels initiaux
 
 | Sujet | Fiches rouvertes | Conclusion |
@@ -88,16 +95,17 @@ Le fichier `docs/content/draft-card-post-merge-complement-audit.json` conserve c
 | Fiches comparées | 1 618 |
 | Fiches principales | 421 |
 | Compléments sémantiques | 305 |
-| Alternatives quasi ex æquo | 101 |
-| Liste courte unique | 827 |
-| Réserve | 791 |
-| Confiance haute / moyenne / revue / basse | 38 / 217 / 165 / 1 |
-| Sous-angles confirmés / corrigés après revue | 158 / 22 |
-| Sous-angles à revoir après fusion | 1 |
-| Alternatives conservées / passées en réserve | 99 / 139 |
+| Alternatives quasi ex æquo | 100 |
+| Liste courte unique | 826 |
+| Réserve | 792 |
+| Confiance haute / moyenne / revue / basse | 38 / 217 / 166 / 0 |
+| Sous-angles confirmés / corrigés après revue | 159 / 22 |
+| Sous-angles à revoir après fusion | 0 |
+| Alternatives conservées / passées en réserve | 100 / 139 |
 | Compléments audités / conservés / passés en réserve | 319 / 276 / 43 |
 | Compléments post-fusion conservés / passés en réserve / promus | 26 / 11 / 5 |
-| Alternatives / compléments à revoir après fusion | 1 / 0 |
+| Alternatives / compléments à revoir après fusion | 0 / 0 |
+| Sous-angles / alternatives encore à revoir après fusion | 0 / 0 |
 | Principales corrigées pendant l’audit des compléments | 4 |
 | Principales actuelles revues / à revoir | 421 / 0 |
 | Principales corrigées après fusion | 5 |
@@ -113,7 +121,7 @@ Le fichier `docs/content/draft-card-post-merge-complement-audit.json` conserve c
 | `05-contenants-et-rempotage` | 8 | 27 | 17 | 4 | 0 |
 | `06-lumiere` | 16 | 59 | 33 | 6 | 0 |
 | `07-temperature-humidite-et-climat` | 8 | 44 | 21 | 4 | 0 |
-| `08-eau-et-arrosage` | 32 | 117 | 70 | 8 | 1 |
+| `08-eau-et-arrosage` | 32 | 117 | 69 | 9 | 0 |
 | `09-ph-et-ec` | 16 | 91 | 37 | 7 | 0 |
 | `10-nutrition` | 35 | 137 | 72 | 17 | 0 |
 | `11-terreau` | 9 | 60 | 28 | 4 | 0 |
@@ -269,7 +277,7 @@ Le fichier `docs/content/draft-card-post-merge-complement-audit.json` conserve c
 | `drainage-pot` | 7 | Infographie sur le drainage des plantes | Le drainage ne dit pas tout | Le drainage des plantes expliqué visuellement | reviewed | comparaison lisible · niveau de détail équilibré |
 | `eau-douce-eau-dure` | 4 | Qualité de l’eau au jardin | — | — | medium | meilleur équilibre relatif du groupe |
 | `eau-osmosee-et-filtree` | 2 | Mélanger les eaux pour des piments équilibrés | — | — | medium | comparaison lisible · niveau de détail équilibré · synthèse couvrante |
-| `goutte-a-goutte` | 16 | Guide du goutte-à-goutte au potager | Guide du goutte-à-goutte avec pompe ; Le goutte-à-goutte gravitaire expliquée ; Infographie des goutteurs d’irrigation ; Goutte-à-goutte sur substrat ; Infographie — réservoir et goutte-à-goutte ; Goutte-à-goutte enterré — guide illustré ; Arrosage goutte à goutte — racines bien hydratées | Guide goutte-à-goutte au jardin ; Infographie du goutte-à-goutte alignée | low | niveau de détail équilibré |
+| `goutte-a-goutte` | 16 | Guide du goutte-à-goutte au potager | Guide du goutte-à-goutte avec pompe ; Le goutte-à-goutte gravitaire expliquée ; Infographie des goutteurs d’irrigation ; Goutte-à-goutte sur substrat ; Infographie — réservoir et goutte-à-goutte ; Goutte-à-goutte enterré — guide illustré ; Arrosage goutte à goutte — racines bien hydratées | Guide goutte-à-goutte au jardin | reviewed | niveau de détail équilibré |
 | `irrigation-capillaire` | 6 | Le cycle naturel du Blumat | L’irrigation par mèches expliquée ; Infographie des mèches capillaires | — | medium | niveau de détail équilibré · progression structurée |
 | `irrigation-poreuse` | 3 | Irrigation poreuse à pression négative | Capsules poreuses interconnectées ; Cône céramique sur bouteille | — | medium | meilleur équilibre relatif du groupe |
 | `irrigation-technique` | 2 | Comprendre pression et débit d’irrigation | De la cuve aux racines | — | medium | relations ou diagnostic explicites |
