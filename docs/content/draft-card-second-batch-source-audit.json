@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "audited": "2026-10-15",
+  "scope": "Deuxième lot de 48 sujets sourcés du manifeste d’exploitation des fiches A4.",
+  "policy": {
+    "a4_role": "Les fiches A4 orientent la structure et les questions utilisateur, jamais les faits.",
+    "ready_to_draft": "Les sources déclarées couvrent le cœur de la réponse utile.",
+    "ready_with_limits": "Une page peut être rédigée si les exclusions et incertitudes indiquées restent visibles.",
+    "product_comparison_only": "Les sources décrivent surtout des produits ou fabricants ; elles permettent une comparaison attribuée, pas une règle agronomique générale.",
+    "needs_more_sources": "Le dossier ne permet pas encore de répondre honnêtement à la question principale.",
+    "url_policy": "Les URL devront être rouvertes et lues au moment de la rédaction finale. Cet audit qualifie le dossier existant sans transformer son inventaire en preuve nouvelle."
+  },
+  "subjects": [
+    {
+      "path": "08-eau-et-arrosage/reserve-d-eau-meches-et-ollas",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Comparer mèche, bac à réserve et olla par fonctionnement, autonomie, limites et entretien.",
+      "supported": ["capillarité", "dimensionnement et trop-plein d’un bac à mèche", "zone arrosée par une olla", "limites et entretien"],
+      "exclude": ["« la plante prend seulement ce dont elle a besoin »", "autonomie garantie", "chiffres commerciaux non attribués"],
+      "rationale": "Plusieurs extensions universitaires couvrent directement les mécanismes et la construction ; les sources commerciales restent cantonnées aux exemples."
+    },
+    {
+      "path": "09-ph-et-ec/accumulation-de-sels",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Faire reconnaître une accumulation saline, la mesurer et corriger sa cause avant les dégâts visibles.",
+      "supported": ["suivi de l’EC", "rinçage périodique", "sensibilité du piment à la salinité", "effets physiologiques"],
+      "exclude": ["seuil unique indépendant de la méthode de mesure", "diagnostic visuel certain"],
+      "rationale": "Une extension, une référence classique et une étude directe sur piment couvrent le phénomène et sa gestion."
+    },
+    {
+      "path": "09-ph-et-ec/comprendre-l-ec",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Expliquer que l’EC mesure la conductivité totale des ions dissous, pas leur identité ni l’état nutritionnel à elle seule.",
+      "supported": ["définition pratique de l’EC", "distinction concentration totale et composition", "comparaison entrée-sortie comme indicateur"],
+      "exclude": ["cible universelle", "conversion automatique EC-ppm sans échelle", "diagnostic de carence par EC seule"],
+      "rationale": "Le cœur conceptuel est couvert, mais les sources sont un fabricant d’instruments et un praticien spécialisé."
+    },
+    {
+      "path": "09-ph-et-ec/comprendre-le-ph",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Expliquer l’échelle du pH et pourquoi la zone utile dépend du milieu de culture.",
+      "supported": ["échelle acide-neutre-basique", "plage institutionnelle documentée pour le poivron", "illustration libre"],
+      "exclude": ["« la plante boit bien » comme mécanisme", "cibles cannabis transposées au piment", "plage identique en sol, coco et hydroponie"],
+      "rationale": "INRAE apporte une plage poivron solide, mais la vulgarisation du mécanisme et les cibles par substrat demandent une meilleure source."
+    },
+    {
+      "path": "09-ph-et-ec/mesurer-l-ec",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Montrer quoi mesurer, avec quel échantillon, et pourquoi eau, solution entrante et substrat ne donnent pas la même information.",
+      "supported": ["procédure pour-through", "mesure d’un substrat en pot", "distinction avec une mesure directe de solution"],
+      "exclude": ["interprétation d’un nombre sans méthode", "seuil universel"],
+      "rationale": "La procédure normalisée de NC State couvre directement le geste central."
+    },
+    {
+      "path": "10-nutrition/calmag",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Aider à décider si un apport calcium-magnésium est nécessaire à partir de l’eau, du substrat et de l’engrais déjà utilisé.",
+      "supported": ["usages déclarés en eau douce ou osmosée et coco", "antagonismes entre calcium, magnésium et potassium", "risque d’accumulation en circuit fermé"],
+      "exclude": ["CalMag obligatoire dans toute eau osmosée", "dosage universel", "ratio fabricant présenté comme optimum biologique"],
+      "rationale": "Les études sur poivron fournissent les garde-fous, tandis que les dosages restent propres aux produits."
+    },
+    {
+      "path": "10-nutrition/comment-la-plante-absorbe-les-nutriments",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Expliquer sous quelle forme les ions atteignent la racine et franchissent ses tissus avant leur transport dans la plante.",
+      "supported": ["fertilisation progressive des jeunes plants", "rôle général des organismes du sol"],
+      "exclude": ["trajet physiologique complet", "« sans eau, aucune absorption » sans nuance", "rôle universel des mycorhizes"],
+      "rationale": "Les deux sources ne décrivent pas réellement les mécanismes d’absorption racinaire annoncés par la page."
+    },
+    {
+      "path": "10-nutrition/comprendre-les-engrais",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Distinguer ce qu’un engrais apporte de ce que la plante fabrique avec lumière, eau et carbone, puis apprendre à lire son usage.",
+      "supported": ["exemple de calendrier fabricant", "fractionnement de certains apports sur piment"],
+      "exclude": ["engrais décrit comme nourriture", "ratio NPK idéal", "rôles simplifiés non sourcés"],
+      "rationale": "Le fabricant et la fiche NMSU ne couvrent pas ensemble l’introduction générale promise."
+    },
+    {
+      "path": "10-nutrition/comprendre-npk",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Décoder les trois nombres d’une étiquette et comprendre qu’ils décrivent une composition, pas une dose.",
+      "supported": ["ordre N-P-K", "pourcentages massiques", "expression réglementaire en N, phosphate et potasse", "rôles généraux"],
+      "exclude": ["N égale seulement feuilles, P seulement racines, K seulement fruits", "rapport idéal pour le piment"],
+      "rationale": "Clemson couvre précisément la lecture d’étiquette ; la source industrielle complète la liste des nutriments."
+    },
+    {
+      "path": "10-nutrition/exces-d-engrais",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Distinguer excès d’engrais, salinité et autres causes de pointes brûlées, puis proposer une correction sûre.",
+      "supported": ["piste diagnostique à vérifier"],
+      "exclude": ["pâle égale manque et brûlé égale excès", "rinçage systématique", "diagnostic à partir d’une photo"],
+      "rationale": "Un seul site cannabis soutient le dossier et ne suffit pas pour un arbre de diagnostic."
+    },
+    {
+      "path": "10-nutrition/macroelements",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Présenter les macroéléments essentiels, leurs fonctions réelles et la mobilité de leurs symptômes sans transformer la fiche en diagnostic simpliste.",
+      "supported": ["exemples photographiques sur une Solanacée proche"],
+      "exclude": ["tableau complet des six éléments", "symptôme unique par élément", "ratio calcium-magnésium universel"],
+      "rationale": "Une seule source fabricant sur tomate, incomplète pour la liste annoncée, ne suffit pas."
+    },
+    {
+      "path": "10-nutrition/oligoelements",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Nommer les micronutriments essentiels et expliquer leurs fonctions et risques d’excès sans encourager la supplémentation à l’aveugle.",
+      "supported": ["liste des huit micronutriments"],
+      "exclude": ["rôle et symptôme précis pour chacun", "diagnostic visuel", "supplémentation automatique"],
+      "rationale": "La liste repose sur un fabricant d’engrais ; le tableau fonctionnel prévu exige des références institutionnelles."
+    },
+    {
+      "path": "11-terreau/ameliorer-un-terreau",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Identifier le défaut d’un terreau — air, eau, structure ou réserve nutritive — avant de choisir un amendement.",
+      "supported": ["top-dressing comme pratique commerciale"],
+      "exclude": ["proportions de perlite, pouzzolane, compost ou guano", "correction identique de tout terreau"],
+      "rationale": "La seule source commerciale ne couvre ni le diagnostic ni les amendements annoncés."
+    },
+    {
+      "path": "11-terreau/choisir-son-terreau",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Faire choisir un terreau par propriétés mesurables plutôt que par marque : aération, rétention, drainage, salinité et fertilisation initiale.",
+      "supported": ["comparaison de deux produits d’une même marque", "retour d’usage d’un producteur"],
+      "exclude": ["recommandation de marque", "Light-Mix présenté comme référence générale", "critères universels non documentés"],
+      "rationale": "Le dossier ne contient que des fiches Biobizz et un témoignage commercial."
+    },
+    {
+      "path": "11-terreau/faire-son-melange",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Construire un mélange reproductible à partir de fonctions — support, air, eau, nutrition — et l’adapter au contenant.",
+      "supported": ["exemple commercial de superposition living soil"],
+      "exclude": ["proportions pour petit pot", "recette universelle", "superposition présentée comme meilleure qu’un mélange"],
+      "rationale": "Une seule source commerciale, portant sur un autre système, ne soutient pas la recette attendue."
+    },
+    {
+      "path": "11-terreau/reutiliser-le-terreau",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Décider quand réutiliser, assainir, réamender ou écarter un terreau selon l’historique sanitaire et sa structure.",
+      "supported": ["réutilisation possible après culture saine"],
+      "exclude": ["retrait systématique des racines", "réutilisation plusieurs années sans analyse", "méthode sanitaire complète"],
+      "rationale": "Un seul article horticole ne couvre pas les risques de pathogènes, sels et déséquilibres."
+    },
+    {
+      "path": "13-living-soil-et-no-till/choisir-son-paillage",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Choisir un paillage selon l’objectif — eau, température, adventices — puis l’éloigner du collet.",
+      "supported": ["familles de paillis", "épaisseur et distance au collet", "effets sur eau et température", "essais directs sur Capsicum annuum"],
+      "exclude": ["un matériau meilleur partout", "épaisseur unique pour tous les climats"],
+      "rationale": "Une extension et deux études sur poivron couvrent les choix et leurs effets."
+    },
+    {
+      "path": "13-living-soil-et-no-till/compost",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Expliquer comment obtenir et reconnaître un compost mûr, résoudre odeur ou absence de chauffe, puis l’utiliser sans promesses magiques.",
+      "supported": ["équilibre bruns-verts", "air et humidité", "maturité", "dépannage", "effets variables sur les maladies"],
+      "exclude": ["thé de compost comme traitement fiable", "tout compost bénéfique", "compost à moitié mûr recommandé sans contexte"],
+      "rationale": "Cornell, NC State, WSU et des études primaires apportent un socle riche et contradictoire."
+    },
+    {
+      "path": "13-living-soil-et-no-till/lombricompost",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Expliquer ce qu’est le lombricompost, comment l’utiliser et pourquoi sa composition dépend des matières et du procédé.",
+      "supported": ["production et usages généraux", "exemple de composition commerciale"],
+      "exclude": ["cinq à onze fois plus riche comme règle universelle", "thé de vers présenté comme nécessaire", "équivalence fixe avec un fumier"],
+      "rationale": "Deux extensions couvrent la pratique, mais les chiffres de richesse et certains usages doivent rester attribués et nuancés."
+    },
+    {
+      "path": "13-living-soil-et-no-till/no-till",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Présenter le non-travail du sol comme un système, puis montrer pourquoi il ne se transpose pas strictement à tout petit pot.",
+      "supported": ["sol peu perturbé", "apports en surface", "temps d’adaptation", "réutilisation sur plusieurs cycles", "différence champ-grand bac-petit pot"],
+      "exclude": ["gain de rendement universel", "zéro perturbation comme dogme", "règles commerciales BuildASoil généralisées"],
+      "rationale": "Le corpus croise extension, étude en conteneur et retours contradictoires ; la page doit garder les différences d’échelle."
+    },
+    {
+      "path": "13-living-soil-et-no-till/nourrir-le-sol-plutot-que-la-plante",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Comparer réserve organique lente et apport rapidement disponible, sans prétendre que la plante n’absorbe jamais directement des ions.",
+      "supported": ["vitesses de minéralisation contrastées", "boucle microbienne", "effets du vermicompost non réduits à l’azote minéral"],
+      "exclude": ["opposition absolue sol-plante", "eau seule comme règle", "microbiome automatiquement bénéfique"],
+      "rationale": "Des études et une revue soutiennent le concept, à condition de corriger son slogan trop binaire."
+    },
+    {
+      "path": "13-living-soil-et-no-till/qu-est-ce-que-le-living-soil",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Définir un sol vivant par ses organismes, sa structure et ses flux, puis distinguer cette idée d’une marque ou d’une recette de super soil.",
+      "supported": ["réseau trophique du sol", "fonctions de structure, rétention et biologie", "distinction commerciale living soil-super soil"],
+      "exclude": ["écosystème autoentretenu sans apports", "promesse de santé ou rendement", "recette de marque"],
+      "rationale": "Le socle institutionnel existe, mais une grande partie du vocabulaire et des recettes vient de vendeurs et praticiens."
+    },
+    {
+      "path": "13-living-soil-et-no-till/rapport-carbone-azote",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Relier le rapport C/N et la vitesse de décomposition à la disponibilité temporaire de l’azote, avec des exemples concrets.",
+      "supported": ["valeurs C/N de matières", "minéralisation", "effet de la température", "différence matière fraîche-compost mûr"],
+      "exclude": ["C/N seul comme prédicteur parfait", "paillage de surface assimilé à un enfouissement"],
+      "rationale": "Cornell, NC State et plusieurs études couvrent directement les mécanismes et les ordres de grandeur."
+    },
+    {
+      "path": "13-living-soil-et-no-till/reconnaitre-un-sol-en-bonne-sante",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Donner des indices observables de fonctionnement du sol tout en séparant présence de vie, équilibre et santé de la plante.",
+      "supported": ["organismes décomposeurs visibles", "signes de compost stabilisé", "mesures de fatigue sous monoculture", "limites des ratios microbiens simplistes"],
+      "exclude": ["odeur ou vers comme preuve suffisante", "filaments blancs toujours bénéfiques", "diagnostic au microscope amateur"],
+      "rationale": "Les sources sont variées et utiles, mais aucun signe macroscopique isolé ne prouve à lui seul un sol sain."
+    },
+    {
+      "path": "13-living-soil-et-no-till/vermicompost",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Présenter les effets mesurés du vermicompost sur le piment et expliquer pourquoi le résultat ne se résume pas à plus de NPK.",
+      "supported": ["essais en serre et plein champ sur piment", "comparaison avec compost et biochar", "effets sur rendement et structure"],
+      "exclude": ["super-aliment", "hormones naturelles comme mécanisme établi", "dose universelle de quarante pour cent"],
+      "rationale": "Trois études directes sur poivron ou piment soutiennent le sujet et permettent de nuancer le mécanisme."
+    },
+    {
+      "path": "13-living-soil-et-no-till/vie-biologique-du-sol",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Nommer les principaux acteurs du réseau du sol, ce qu’ils font et pourquoi plus de complexité n’est pas automatiquement mieux.",
+      "supported": ["réseau trophique", "boucle bactéries-protozoaires-azote", "rôles des décomposeurs", "effets d’inoculants étudiés sur piment"],
+      "exclude": ["ratio champignons-bactéries universel", "tous microbes bénéfiques", "inoculant toujours efficace"],
+      "rationale": "Le primer USDA et plusieurs études soutiennent la page, avec des contrepoints indispensables sur densité, contexte et inoculants."
+    },
+    {
+      "path": "14-hydroponie/aquaponie-cultiver-avec-des-poissons",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Montrer les trois boucles — poissons, bactéries, plantes — et les paramètres qu’un système aquaponique doit équilibrer.",
+      "supported": ["définition", "conception à petite échelle", "fonctionnement et paramètres", "différence entre démonstrateur et installation de recherche"],
+      "exclude": ["système autonome sans contrôle", "taille ou espèce de poisson universelle", "simplicité équivalente à l’hydroponie passive"],
+      "rationale": "Cornell, Arizona, UVI et la FAO fournissent un socle institutionnel complet."
+    },
+    {
+      "path": "14-hydroponie/dwc",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Expliquer comment des racines immergées reçoivent eau, nutriments et oxygène, et ce qui arrive si l’aération s’arrête.",
+      "supported": ["illustration réutilisable"],
+      "exclude": ["mécanisme", "dimensionnement de l’aération", "température et entretien", "aptitude au piment"],
+      "rationale": "Le dossier ne contient qu’une image Wikimedia Commons."
+    },
+    {
+      "path": "14-hydroponie/kratky",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Expliquer le réservoir non circulant, la poche d’air qui grandit et les limites d’un système sans pompe.",
+      "supported": ["méthode originale", "racines d’eau et racines d’air", "baisse progressive du niveau", "absence de circulation"],
+      "exclude": ["zéro entretien", "volume universel", "adaptation automatique aux gros piments"],
+      "rationale": "La publication de l’Université d’Hawaï décrit directement la méthode originale."
+    },
+    {
+      "path": "14-hydroponie/nft",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Expliquer le film nutritif circulant et dire clairement pourquoi le poivron est moins adapté que les légumes-feuilles.",
+      "supported": ["principe général", "comparaison de cultures", "limites pour les plantes à fruits lourds", "illustrations libres"],
+      "exclude": ["NFT recommandé par défaut pour le piment", "pente et débit universels"],
+      "rationale": "Virginia Tech couvre directement le choix du système selon la culture."
+    },
+    {
+      "path": "14-hydroponie/solution-nutritive",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Montrer qu’une solution nutritive est un équilibre d’ions, d’eau, de pH et d’EC qui évolue avec le stade et le système.",
+      "supported": ["recettes de référence construites par bilan", "absorption mesurée sur poivron", "risque d’excès de calcium en circuit fermé"],
+      "exclude": ["recette universelle prête à copier", "pH ou EC unique pour toute la culture", "concentration absorbée confondue avec concentration du bac"],
+      "rationale": "Les sources sont solides et spécifiques, mais leur transposition directe en recette domestique serait incorrecte."
+    },
+    {
+      "path": "15-pleine-terre-et-sol/connaitre-son-sol-le-test-du-trou-d-eau",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Faire réaliser correctement un test d’infiltration, lire son résultat et observer les traces d’engorgement durable.",
+      "supported": ["protocole en deux remplissages", "seuils d’infiltration", "signes d’hydromorphie", "risque racinaire pour le piment"],
+      "exclude": ["test sur sol détrempé", "conclusion sur toute une parcelle à partir d’un seul trou"],
+      "rationale": "Iowa State, INRAE et Cornell couvrent le geste, l’interprétation et son intérêt pour le piment."
+    },
+    {
+      "path": "15-pleine-terre-et-sol/cultiver-en-pleine-terre",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Comparer pleine terre, pot et bac sur eau, température, mobilité, enracinement et rendement dans un même contexte.",
+      "supported": ["ordres de grandeur de rendement au champ en climats documentés"],
+      "exclude": ["moins d’arrosage comme règle", "six à huit heures universelles", "comparaison directe pot-sol", "distance de plantation"],
+      "rationale": "Les deux guides donnent des rendements au champ mais ne soutiennent pas la comparaison utilisateur prévue."
+    },
+    {
+      "path": "15-pleine-terre-et-sol/preparer-le-sol",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Préparer une zone de plantation selon son état réel : humidité, compaction, drainage, adventices et température.",
+      "supported": ["ne pas travailler un sol détrempé", "option no-dig", "buttes et pleine terre", "paillages et réchauffement", "risque de battance"],
+      "exclude": ["une seule méthode de préparation", "butte toujours plus précoce", "carton ou plastique recommandé sans contexte"],
+      "rationale": "Le corpus institutionnel couvre plusieurs leviers, mais leurs effets dépendent fortement du sol, du climat et du calendrier."
+    },
+    {
+      "path": "16-environnements/cultiver-sous-led",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Construire un setup LED à partir du DLI, de la surface éclairée, de la ventilation et de la chaleur plutôt que de valeurs décoratives.",
+      "supported": ["exemple pratique de matériel", "effet expérimental du rouge lointain"],
+      "exclude": ["douze à seize heures comme prescription", "distance universelle", "spectre idéal", "consommation dite modérée"],
+      "rationale": "Un guide amateur et une étude très spécifique ne couvrent pas la conception générale annoncée."
+    },
+    {
+      "path": "17-taille-et-conduite/cultiver-un-piment-plusieurs-annees",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Présenter l’hivernage comme une option avec bénéfices, coûts, risques sanitaires et variabilité selon le setup.",
+      "supported": ["caractère pluriannuel", "technique de culture en repousse", "retours de plusieurs hivernages", "redémarrage printanier"],
+      "exclude": ["deux à cinq ans comme durée garantie", "rendement toujours meilleur avec l’âge", "nombre de fruits transposable"],
+      "rationale": "Une étude de ratooning apporte une base, complétée par plusieurs guides ; les promesses de durée et rendement restent surtout anecdotiques."
+    },
+    {
+      "path": "17-taille-et-conduite/taille-d-hivernage",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Montrer quand et pourquoi réduire un plant à hiverner, sans faire du rabattage sévère une obligation.",
+      "supported": ["réduction de l’encombrement", "repousse après taille", "coupe propre au-dessus d’un bourgeon", "exemples de rabattage"],
+      "exclude": ["deux tiers comme règle", "taille toutes les deux semaines obligatoire", "relance vigoureuse garantie"],
+      "rationale": "Les guides convergent sur le geste, mais son intensité varie et l’étude pluriannuelle ne valide pas chaque protocole domestique."
+    },
+    {
+      "path": "17-taille-et-conduite/tuteurage",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Faire décider si le plant a besoin d’un support selon sa hauteur, son exposition et sa charge, puis montrer une attache sûre.",
+      "supported": ["prévention de la casse", "support des variétés hautes en serre", "tuteurage parfois inutile", "attache souple"],
+      "exclude": ["tuteur obligatoire pour tout piment", "pose tardive sans risque racinaire", "méthode unique"],
+      "rationale": "Les sources pratiques se contredisent utilement selon le type de plant et permettent une recommandation conditionnelle."
+    },
+    {
+      "path": "18-fleurs-et-pollinisation/fleur-fecondee-ou-fleur-perdue",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Montrer les signes visuels fiables d’une nouaison réussie et les distinguer d’une fleur en abscission.",
+      "supported": ["mécanisme hormonal de l’abscission", "forte variabilité de la chute en culture protégée"],
+      "exclude": ["diagnostic visuel détaillé", "fleur perdue assimilée automatiquement à une mauvaise pollinisation"],
+      "rationale": "La revue explique la chute mais ne documente pas la comparaison visuelle promise par la page."
+    },
+    {
+      "path": "19-fructification-et-maturation/changement-de-couleur",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Expliquer les pigments et signaux de maturation, puis montrer que la couleur finale dépend de la variété.",
+      "supported": ["disparition de chlorophylle", "montée des caroténoïdes", "rôle temporel de l’éthylène et de l’ABA", "diversité visuelle"],
+      "exclude": ["changement commençant toujours par la pointe", "face au soleil comme règle", "même séquence pour toutes les espèces"],
+      "rationale": "L’étude soutient le mécanisme sur C. frutescens, pas les motifs visuels universels annoncés."
+    },
+    {
+      "path": "19-fructification-et-maturation/croissance-du-fruit",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Montrer qu’un fruit atteint d’abord sa longueur et son stade vert mûr avant la coloration finale.",
+      "supported": ["longueur acquise en quatre à cinq semaines", "stade vert mûr trente-cinq à cinquante jours après floraison", "coloration ultérieure"],
+      "exclude": ["calendrier identique pour toutes les variétés", "taille finale expliquée seulement par l’eau"],
+      "rationale": "Le Chile Pepper Institute couvre directement la chronologie utile."
+    },
+    {
+      "path": "19-fructification-et-maturation/de-la-fleur-au-fruit",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Donner les jalons observables de la floraison à la nouaison, au fruit vert mûr puis à la couleur finale.",
+      "supported": ["chronologie de référence", "effet des températures sur la nouaison", "repères de maturité visuels"],
+      "exclude": ["durée fixe pour toutes les variétés", "couleur seule comme preuve de qualité"],
+      "rationale": "La fiche NMSU soutient directement la séquence, complétée par un guide de récolte."
+    },
+    {
+      "path": "19-fructification-et-maturation/maturation",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Distinguer fruit vert mûr et fruit coloré, et expliquer les principaux changements de pigments et de sucres.",
+      "supported": ["stades de maturation", "baisse de chlorophylle", "augmentation de caroténoïdes et sucres"],
+      "exclude": ["plus fort une fois mûr comme règle", "plus parfumé pour toute variété", "couleur finale comme seul critère de récolte"],
+      "rationale": "Une étude sur C. frutescens couvre la physiologie, mais pas toutes les promesses sensorielles du brief."
+    },
+    {
+      "path": "20-recolte-et-conservation/que-faire-de-ma-recolte-vue-d-ensemble",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Orienter rapidement une récolte vers consommation, congélation, séchage, marinade ou conserve selon le temps et le niveau de sécurité requis.",
+      "supported": ["grandes familles de conservation", "structure de décision initiale"],
+      "exclude": ["procédure détaillée de mise en conserve", "durée de conservation non sourcée"],
+      "rationale": "Oregon State couvre directement les principales destinations ; les procédures doivent rester dans leurs pages spécialisées."
+    },
+    {
+      "path": "20-recolte-et-conservation/secher-des-piments",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Choisir une méthode de séchage selon climat et matériel, puis reconnaître une dessiccation suffisante sans moisissure.",
+      "supported": ["déshydrateur", "séchage solaire", "chapelet", "fiabilité relative contre la moisissure"],
+      "exclude": ["four présenté comme équivalent sans protocole", "durée universelle", "stockage d’un produit encore souple"],
+      "rationale": "Le National Center for Home Food Preservation est une source d’autorité directement adaptée au sujet."
+    },
+    {
+      "path": "21-cuisine/piment-roti",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Donner une technique simple de rôtissage et de pelage, avec des repères visuels plus importants qu’un temps rigide.",
+      "supported": ["température et durée d’une recette", "cloquage de la peau", "repos couvert pour faciliter le pelage"],
+      "exclude": ["temps universel pour toute taille de piment", "méthode présentée comme règle de sécurité", "superhots manipulés sans précautions"],
+      "rationale": "Une recette française suffit comme exemple culinaire attribué, mais pas comme norme universelle."
+    },
+    {
+      "path": "21-cuisine/sauce-fermentee",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Séparer fermentation, acidité mesurée, conservation au froid et mise en conserve afin d’éviter une fausse promesse de stabilité.",
+      "supported": ["légumes immergés", "plages de sel et température", "fermentation longue", "seuil de pH de sécurité"],
+      "exclude": ["recette maison déclarée stable à température ambiante", "pH visé sans mesure", "moisissure récupérable", "dégazage comme unique contrôle"],
+      "rationale": "Les extensions couvrent les principes de sécurité, mais une recette personnalisée ne devient pas pour autant un procédé de conserve validé."
+    },
+    {
+      "path": "22-securite/manipuler-un-superhot",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Donner les protections, gestes à éviter, ventilation et conduite immédiate en cas de contact lors de la manipulation de piments extrêmes.",
+      "supported": ["protection des yeux et muqueuses", "gants", "ventilation", "caractère irritant de la capsaïcine"],
+      "exclude": ["toxicité de capsaïcine pure transposée sans nuance au fruit", "masque précis sans norme", "conseil médical détaillé non sourcé"],
+      "rationale": "Une fiche officielle sur la capsaïcine et deux guides pratiques soutiennent les précautions, avec une nécessaire distinction substance pure-fruit."
+    }
+  ]
+}

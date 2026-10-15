@@ -15,8 +15,9 @@ Les fichiers lourds hors Git se sauvegardent et se récupèrent avec `pnpm sourc
   et leur usage sûr sont indexés dans
   [draft-card-exploitation.md](../docs/content/draft-card-exploitation.md) : structure visuelle,
   couverture ou comparaison, jamais preuve factuelle ni image publiable par défaut. Son premier lot
-  de 24 sujets est qualifié dans
-  [draft-card-first-batch-source-audit.json](../docs/content/draft-card-first-batch-source-audit.json) :
+  de 72 sujets est qualifié dans
+  [draft-card-first-batch-source-audit.json](../docs/content/draft-card-first-batch-source-audit.json)
+  et [draft-card-second-batch-source-audit.json](../docs/content/draft-card-second-batch-source-audit.json) :
   prêt à rédiger, prêt avec limites, comparaison de produits seulement ou sources à renforcer.
 - `guide/**/sources.md` — sources web par domaine et par page. Deux campagnes le 2026-09-18 :
   **498 fichiers, 585 URL distinctes** toutes ouvertes et lues avant citation, 30 PDF enregistrés

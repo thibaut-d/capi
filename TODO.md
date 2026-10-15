@@ -336,12 +336,13 @@ recommencer ni déplacer deux fois la même image.
     100 alternatives de comparaison), sans être traitée comme preuve factuelle ni comme image
     publiable. La file distingue 2 pages publiées à comparer, 144 sujets avec sources documentées,
     25 sujets existants à sourcer et 250 candidats d’architecture auditée à matérialiser. Le premier
-    lot autonome de 24 sujets a été traité le 2026-10-15 : 5 sont prêts à rédiger, 7 prêts avec des
-    limites explicites, 2 ne permettent encore qu’une comparaison attribuée de produits et 10 exigent
-    des sources supplémentaires. Les questions utilisateur, périmètres soutenus et affirmations A4 à
-    exclure sont consignés dans
-    [draft-card-first-batch-source-audit.json](docs/content/draft-card-first-batch-source-audit.json)
-    et réinjectés dans le manifeste généré. Il reste 120 sujets documentés à auditer. L’inventaire de
+    lot autonome de 24 sujets a été traité le 2026-10-15, puis les 48 suivants le même jour. Sur les
+    72 sujets désormais qualifiés, 21 sont prêts à rédiger, 26 prêts avec des limites explicites,
+    2 ne permettent encore qu’une comparaison attribuée de produits et 23 exigent des sources
+    supplémentaires. Les questions utilisateur, périmètres soutenus et affirmations A4 à exclure sont
+    consignés dans [draft-card-first-batch-source-audit.json](docs/content/draft-card-first-batch-source-audit.json)
+    et [draft-card-second-batch-source-audit.json](docs/content/draft-card-second-batch-source-audit.json),
+    puis réinjectés dans le manifeste généré. Il reste 72 sujets documentés à auditer. L’inventaire de
     sélection demandé au propriétaire est ainsi remis sous une forme générée et reproductible.
     Cibles complètes et arbitrages consignés dans
     [draft-card-merge-consolidation.md](docs/content/draft-card-merge-consolidation.md) et sa version
