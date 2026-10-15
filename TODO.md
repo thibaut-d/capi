@@ -337,8 +337,10 @@ recommencer ni déplacer deux fois la même image.
     publiable. La file distingue 2 pages publiées à comparer, 144 sujets avec sources documentées,
     25 sujets existants à sourcer et 250 candidats d’architecture auditée à matérialiser. Le premier
     lot autonome de 24 sujets a été traité le 2026-10-15, puis les 48 suivants et les 72 derniers le
-    même jour. Les 144 sujets documentés sont désormais tous qualifiés : 43 sont prêts à rédiger,
-    48 prêts avec des limites explicites, 2 ne permettent encore qu’une comparaison attribuée de
+    même jour. Les 144 sujets documentés sont désormais tous qualifiés. Le 2026-10-16, les 43 sujets
+    prêts ont été publiés en contenu validé : 35 pages de guide et 8 fiches variété (dont cinq
+    achevées en parallèle par une autre session). La file active conserve 48 sujets prêts avec des
+    limites explicites, 2 qui ne permettent encore qu’une comparaison attribuée de
     produits et 51 exigent des sources supplémentaires. Les questions utilisateur, périmètres soutenus
     et affirmations A4 à exclure sont consignés dans
     [draft-card-first-batch-source-audit.json](docs/content/draft-card-first-batch-source-audit.json),

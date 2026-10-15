@@ -1,0 +1,311 @@
+{
+  "id": "capsicum-eximium",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Capsicum eximium"
+  },
+  "highlights": [
+    {
+      "icon": "flower",
+      "text": {
+        "fr": "Fleur étoilée variable"
+      },
+      "value": "≈ 1 cm"
+    },
+    {
+      "icon": "mountain",
+      "text": {
+        "fr": "Espèce des vallées andines"
+      },
+      "value": "1 000–3 000 m"
+    }
+  ],
+  "aliases": [
+    "ulupica",
+    "ulapuca",
+    "ají cobincho"
+  ],
+  "related": [
+    "rocoto-manazano"
+  ],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 10 000 SHU annoncés (Tummelsta Chili)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/chili-seeds/capsicum-eximium-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/capsicum-eximium-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/capsicum-eximium/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/white-flower-eximium",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "eximium",
+    "scovilleShu": {
+      "range": [
+        5000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            5000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "subtitle": {
+    "fr": "L’ulupica sauvage aux fleurs changeantes"
+  },
+  "tagline": {
+    "fr": "Une espèce andine : petit fruit, grand arbuste."
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        300
+      ],
+      "note": {
+        "fr": "Jusqu’à 4 m dans les cas extrêmes décrits par la monographie."
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Arbuste dressé, très ramifié, aux rameaux en zigzag."
+      },
+      "tag": "upright"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fleurs très variables"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, parfois taché de sombre, puis rouge vif."
+      },
+      "tags": [
+        "red",
+        "green"
+      ],
+      "sequence": [
+        "green",
+        "chocolate",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "7 à 10 mm"
+      },
+      "range": [
+        0.7,
+        1
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petite baie globuleuse."
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Arômes peu documentés."
+      },
+      "tags": []
+    },
+    "sensation": {
+      "text": {
+        "fr": "Piquant très variable : certains plants ne piquent pas."
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Épice, pickles et sauce andine llaswa."
+      },
+      "tags": [
+        "sauce",
+        "powder",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {
+    "frostTolerance": {
+      "level": "none",
+      "why": {
+        "fr": "Aucune survie au gel documentée malgré son habitat d’altitude."
+      }
+    },
+    "perennial": {
+      "value": true,
+      "basis": "species",
+      "estimated": true,
+      "why": {
+        "fr": "La monographie décrit l’espèce comme un arbuste."
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "flower",
+      "text": {
+        "fr": "Fleurs lilas, pourpres ou blanches selon le plant."
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Fruit traditionnel de la sauce llaswa."
+      }
+    },
+    {
+      "icon": "science",
+      "text": {
+        "fr": "Peut s’hybrider naturellement avec le rocoto."
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Arbuste naturellement haut : souvent 0,5 à 3 m."
+      }
+    },
+    {
+      "icon": "snowflake",
+      "text": {
+        "fr": "Aucune tolérance au gel démontrée."
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Piquant imprévisible d’un plant à l’autre."
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "space",
+      "text": {
+        "fr": "Prévois de la place : les rameaux sont nombreux et fragiles."
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Récolte les baies rouges pour la sauce, la poudre ou les pickles."
+      }
+    },
+    {
+      "icon": "label",
+      "text": {
+        "fr": "Garde le nom du semencier : les populations sont variables."
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Bolivie et nord-ouest de l’Argentine."
+    },
+    "originPoint": {
+      "lat": -20.5,
+      "lon": -65.5
+    },
+    "nameOrigin": {
+      "fr": "Eximius signifie « hors du commun » en latin ; le motif choisi par Hunziker n’est pas documenté."
+    }
+  },
+  "closing": {
+    "fr": "À choisir pour sa botanique et ses usages andins, pas pour une rusticité supposée."
+  },
+  "sources": [
+    {
+      "title": "Barboza et al. 2022 — Capsicum eximium, PhytoKeys",
+      "url": "https://tb.plazi.org/GgServer/xhtml/07CA9BDE2F00F855A8BD20B01E1B6E6A",
+      "supports": [
+        "name",
+        "aliases",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "strengths",
+        "weaknesses",
+        "tips"
+      ]
+    },
+    {
+      "title": "Palombo, Weiss-Schneeweiss & Carrizo García 2024 — hybridation du clade Pubescens",
+      "url": "https://www.frontiersin.org/articles/10.3389/fpls.2024.1353991/full",
+      "supports": [
+        "identity",
+        "strengths"
+      ]
+    },
+    {
+      "title": "Capsicum eximium — Tummelsta Chili",
+      "url": "https://tummelstachili.com/chili-seeds/capsicum-eximium-2/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

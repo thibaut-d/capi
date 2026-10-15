@@ -19,7 +19,8 @@ Les fichiers lourds hors Git se sauvegardent et se récupèrent avec `pnpm sourc
   [draft-card-first-batch-source-audit.json](../docs/content/draft-card-first-batch-source-audit.json),
   [draft-card-second-batch-source-audit.json](../docs/content/draft-card-second-batch-source-audit.json)
   et [draft-card-third-batch-source-audit.json](../docs/content/draft-card-third-batch-source-audit.json) :
-  prêt à rédiger, prêt avec limites, comparaison de produits seulement ou sources à renforcer.
+  les 43 sujets prêts sont publiés depuis le 2026-10-16 ; restent les sujets prêts avec limites,
+  les comparaisons de produits seulement et les dossiers à renforcer.
 - `guide/**/sources.md` — sources web par domaine et par page. Deux campagnes le 2026-09-18 :
   **498 fichiers, 585 URL distinctes** toutes ouvertes et lues avant citation, 30 PDF enregistrés
   hors git, droits notés pour chaque entrée ; 66 variétés sur 78 avec au moins une source ; ~120
