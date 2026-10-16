@@ -21,3 +21,23 @@ Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices
 - [Bakker 1989 — The effects of air humidity on flowering, fruit set, seed set and fruit growth of glasshouse sweet pepper](https://doi.org/10.1016/0304-4238(89)90002-2) — *Scientia Horticulturae* 37, Pays-Bas, anglais ★★★ (classique) · Niveau A (preuve primaire)
   · Droits : © Elsevier — **inspiration seule** (résumé non lu : l'éditeur ne l'expose pas aux robots ; titre, auteurs et année confirmés via CrossRef)
   · Ce qu'on y prend : la référence sur l'humidité de l'air (VPD) et la nouaison / le nombre de graines du poivron en serre — chiffres à relire avant citation.
+
+<!-- source-reinforcement-2026-10-16:start -->
+
+## Renforcement documentaire — 2026-10-16
+
+- [University of Arizona Cooperative Extension — Understanding Vapor Pressure Deficit](https://extension.arizona.edu/publication/what-air-telling-you-understanding-vapor-pressure-deficit-and-why-it-matters-yuma) — niveau **B**
+  · Droits : **inspiration seule**
+  · Lu le 2026-10-16
+  · Ce qu’on y prend : définition du VPD, dépendance conjointe à la température et à l’humidité, effets des extrêmes.
+
+- [USDA ARS — Review of optimum temperature, humidity, and vapour pressure deficit for greenhouse tomato](https://www.ars.usda.gov/research/publications/publication/?seqNo115=353118) — niveau **A**
+  · Droits : **inspiration seule**
+  · Lu le 2026-10-16
+  · Ce qu’on y prend : revue évaluée par les pairs et limites d’extrapolation des plages selon culture et stade.
+
+**Conclusion d’audit :** Une extension et une revue évaluée par les pairs permettent une explication physiologique utile.
+
+**Limite conservée :** Ne pas publier une zone verte universelle propre au piment sans essai Capsicum par stade.
+
+<!-- source-reinforcement-2026-10-16:end -->

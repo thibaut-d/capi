@@ -53,3 +53,18 @@ Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../
 Règles : jamais « produit en hiver » à partir d'une recommandation de vendeur ; « fruits mûrs en décembre » ≠ nouaison hivernale ; une fenêtre est un budget lumineux (orientation, heures de soleil direct, latitude, saison) — le verdict est celui du moteur pour le setup de l'utilisateur, la preuve ci-dessus est ce qu'il a le droit d'afficher comme « observé ».
 
 <!-- window-production:end -->
+
+<!-- source-reinforcement-2026-10-16:start -->
+
+## Renforcement documentaire — 2026-10-16
+
+- [Malawi Ministry of Agriculture — Guide to Agricultural Production: Spices](https://docs.dcafs-tipdep-donors-mw.org/dt_docs/DOC20230307082517.pdf) — niveau **B**
+  · Droits : **inspiration seule**
+  · Lu le 2026-10-16
+  · Ce qu’on y prend : catégorie locale Bird’s Eye/Mphiripiri, fruit petit et effilé, très piquant, et conduite nationale.
+
+**Conclusion d’audit :** Une source publique malawite stabilise le type régional au-delà d’un seul cultivateur.
+
+**Limite conservée :** Le nom reste un type local pouvant couvrir plusieurs lignées ; ne pas imposer une espèce ou un SHU unique.
+
+<!-- source-reinforcement-2026-10-16:end -->

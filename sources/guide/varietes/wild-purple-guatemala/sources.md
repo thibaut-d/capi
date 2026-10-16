@@ -20,3 +20,15 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+<!-- source-reinforcement-2026-10-16:start -->
+
+## Renforcement documentaire — 2026-10-16
+
+- **Recherche nominative multi-source, 2026-10-16** — aucune nouvelle source indépendante suffisamment précise n’a été retenue ; ce résultat négatif borne l’identité au lieu de la compléter par analogie.
+
+**Conclusion d’audit :** L’inscription variétale européenne trouvée confirme le nom, mais la page officielle n’était pas lisible automatiquement et ne fournit pas encore les caractères de la lignée.
+
+**Limite conservée :** Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial.
+
+<!-- source-reinforcement-2026-10-16:end -->

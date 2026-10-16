@@ -40,3 +40,18 @@ Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../
 Règles : jamais « produit en hiver » à partir d'une recommandation de vendeur ; « fruits mûrs en décembre » ≠ nouaison hivernale ; une fenêtre est un budget lumineux (orientation, heures de soleil direct, latitude, saison) — le verdict est celui du moteur pour le setup de l'utilisateur, la preuve ci-dessus est ce qu'il a le droit d'afficher comme « observé ».
 
 <!-- window-production:end -->
+
+<!-- source-reinforcement-2026-10-16:start -->
+
+## Renforcement documentaire — 2026-10-16
+
+- [PepperScale — Peruvian White Habanero](https://pepperscale.com/peruvian-white-habanero/) — niveau **C**
+  · Droits : **inspiration seule**
+  · Lu le 2026-10-16
+  · Ce qu’on y prend : identité d’usage, synonymes, morphologie et fourchette secondaire à ne pas promouvoir en mesure primaire.
+
+**Conclusion d’audit :** Une référence spécialisée nominative complète l’observation de culture déjà présente.
+
+**Limite conservée :** La fourchette SHU reste secondaire et ne vaut pas mesure de la lignée détenue.
+
+<!-- source-reinforcement-2026-10-16:end -->

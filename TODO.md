@@ -339,9 +339,13 @@ recommencer ni déplacer deux fois la même image.
     lot autonome de 24 sujets a été traité le 2026-10-15, puis les 48 suivants et les 72 derniers le
     même jour. Les 144 sujets documentés sont désormais tous qualifiés. Le 2026-10-16, les 43 sujets
     prêts ont été publiés en contenu validé : 35 pages de guide et 8 fiches variété (dont cinq
-    achevées en parallèle par une autre session). La file active conserve 48 sujets prêts avec des
-    limites explicites, 2 qui ne permettent encore qu’une comparaison attribuée de
-    produits et 51 exigent des sources supplémentaires. Les questions utilisateur, périmètres soutenus
+    achevées en parallèle par une autre session). Le 2026-10-16, les 51 sujets faibles ont tous été
+    repris : ajout de sources institutionnelles ou primaires quand elles existaient et consignation
+    explicite des ambiguïtés de lignée dans les autres cas. Cette passe rend 38 sujets supplémentaires
+    exploitables (13 prêts à rédiger et 25 prêts avec limites). La file qualifiée compte donc 56 sujets
+    prêts à rédiger au total, 73 prêts avec limites, 2 qui ne permettent encore qu’une comparaison
+    attribuée de produits et seulement 13 qui exigent toujours des sources nominatives. Les questions
+    utilisateur, périmètres soutenus
     et affirmations A4 à exclure sont consignés dans
     [draft-card-first-batch-source-audit.json](docs/content/draft-card-first-batch-source-audit.json),
     [draft-card-second-batch-source-audit.json](docs/content/draft-card-second-batch-source-audit.json)

@@ -12,77 +12,1207 @@
     "url_policy": "Les URL devront être rouvertes et lues au moment de la rédaction finale."
   },
   "subjects": [
-    {"path":"22-securite/que-faire-apres-avoir-mange-trop-fort","verdict":"ready-to-draft","ux_goal":"Soulager la brûlure et reconnaître les signes qui imposent une aide médicale.","supported":["lait et matières grasses","inefficacité de l’eau","signes d’urgence"],"exclude":["remède garanti","retard d’appel en cas de gêne respiratoire"],"rationale":"ANSES, Penn State et Cleveland Clinic couvrent directement le conseil et ses limites."},
-    {"path":"23-diagnostic-lire-la-plante/lire-les-feuilles-d-un-piment","verdict":"ready-with-limits","ux_goal":"Observer localisation, forme et progression avant de proposer plusieurs causes possibles.","supported":["diagnostic en entonnoir","vocabulaire des symptômes","causes multiples d’un jaunissement"],"exclude":["diagnostic certain par photo","symptôme égal carence"],"rationale":"UC IPM et INRAE soutiennent la méthode, pas une table exhaustive de verdicts."},
-    {"path":"24-maladies-ravageurs-lutte/auxiliaires-acariens-predateurs-et-parasitoides","verdict":"ready-with-limits","ux_goal":"Choisir un auxiliaire selon la proie, le lieu et la pression, puis éviter le surdosage.","supported":["espèces et cibles commerciales","compatibilités","effets dépendants de la densité"],"exclude":["catalogue copié","dose universelle","prédateur toujours bénéfique"],"rationale":"Les usages professionnels sont documentés, mais surtout par des vendeurs et une étude de contexte."},
-    {"path":"24-maladies-ravageurs-lutte/auxiliaires-coccinelles-chrysopes","verdict":"ready-with-limits","ux_goal":"Attirer ou introduire des auxiliaires en sachant quel stade se nourrit de quelle proie.","supported":["aménagements d’accueil","plantes insectaires","compatibilité avec certaines plantes compagnes"],"exclude":["hôtel à insectes comme garantie","lâcher sans proie","toute plante aromatique efficace"],"rationale":"SNHF, UC IPM et une étude sur poivron couvrent les leviers, avec une portée locale."},
-    {"path":"24-maladies-ravageurs-lutte/moucherons-du-terreau-sciarides","verdict":"ready-to-draft","ux_goal":"Reconnaître adultes et larves, assécher correctement la surface et choisir un contrôle ciblé.","supported":["cycle","excès d’eau comme facteur","Bti, nématodes et prédateurs","pièges pour le suivi"],"exclude":["piège jaune comme traitement unique","présence égale infestation"],"rationale":"La fiche UC IPM fournit un socle complet, enrichi de sources sur les auxiliaires."},
-    {"path":"24-maladies-ravageurs-lutte/nematodes-auxiliaires","verdict":"needs-more-sources","ux_goal":"Associer espèce de nématode, ravageur cible, température, humidité et mode d’application.","supported":["usage praticien de Steinernema feltiae contre les sciarides"],"exclude":["compatibilité et dose universelles","efficacité sans conditions"],"rationale":"Le dossier repose sur un magazine et des vendeurs d’auxiliaires, sans référence technique directe sur les nématodes."},
-    {"path":"24-maladies-ravageurs-lutte/pucerons","verdict":"ready-to-draft","ux_goal":"Identifier les pucerons, commencer par les gestes mécaniques et intégrer virus, auxiliaires et prévention.","supported":["hiérarchie IPM","risque viral","jet d’eau et auxiliaires","plantes compagnes testées sur poivron"],"exclude":["liste folklorique de plantes compagnes","arrachage automatique"],"rationale":"UC IPM, SNHF et plusieurs études directes sur poivron permettent une page robuste."},
-    {"path":"24-maladies-ravageurs-lutte/quel-ravageur-reconnaitre-en-un-coup-d-il","verdict":"ready-with-limits","ux_goal":"Orienter par type de dégât et partie touchée vers les fiches détaillées, sans diagnostic définitif.","supported":["liste de ravageurs du piment","banque d’images publique"],"exclude":["identification certaine sur une seule photo","traitement depuis la planche"],"rationale":"UC IPM couvre la checklist, mais chaque comparaison visuelle devra être rattachée à sa fiche spécialisée."},
-    {"path":"24-maladies-ravageurs-lutte/reconnaitre-une-maladie","verdict":"ready-with-limits","ux_goal":"Séparer maladie probable, ravageur et problème abiotique avant d’ouvrir une fiche ciblée.","supported":["index INRAE par symptômes","liste UC IPM des maladies du piment"],"exclude":["diagnostic à distance","sommaire présenté comme preuve de symptôme"],"rationale":"Deux portails institutionnels structurent l’orientation, sans fournir encore toutes les preuves détaillées."},
-    {"path":"24-maladies-ravageurs-lutte/thrips","verdict":"ready-to-draft","ux_goal":"Reconnaître dégâts et insectes, surveiller avec le bon piège et agir tôt contre les larves vectrices de virus.","supported":["dégâts sur piment","panneau bleu","TSWV","voiles, auxiliaires et paillage réfléchissant"],"exclude":["plante compagne universelle","piège comme éradication"],"rationale":"UC IPM, SNHF et une étude directe sur poivron couvrent diagnostic et lutte intégrée."},
-    {"path":"26-reproduction-bouturage-hybridation/generation-f1","verdict":"needs-more-sources","ux_goal":"Expliquer ce que garantit réellement une F1 issue de lignées définies et ce que ses graines ne garantissent plus.","supported":["définition encyclopédique","hétérosis et dominance"],"exclude":["toute F1 plus vigoureuse","uniformité sans parents fixés","graines forcément stériles"],"rationale":"Deux pages Wikipédia ne suffisent pas pour les nuances de sélection végétale."},
-    {"path":"26-reproduction-bouturage-hybridation/segregation-genetique","verdict":"needs-more-sources","ux_goal":"Relier méiose, séparation des allèles et diversité observée en F2 et générations suivantes.","supported":["principe mendélien et carré de Punnett"],"exclude":["ratio 3:1 universel","un seul gène pour tout caractère"],"rationale":"Une unique page encyclopédique ne couvre pas la complexité variétale annoncée."},
-    {"path":"27-science-du-piquant/comment-mesure-t-on-le-piquant","verdict":"ready-to-draft","ux_goal":"Comparer test de Scoville, dégustation informelle et analyse HPLC.","supported":["méthode historique","subjectivité","mesure moderne en laboratoire"],"exclude":["mesure maison précise","conversion simplifiée sans méthode"],"rationale":"Le Chile Pepper Institute couvre directement les méthodes et leurs différences."},
-    {"path":"27-science-du-piquant/echelle-de-scoville","verdict":"ready-to-draft","ux_goal":"Lire une valeur SHU comme un ordre de grandeur mesuré, pas comme une intensité identique pour chaque fruit.","supported":["histoire et principe","repères mesurés","portrait public"],"exclude":["classement figé","valeur unique par variété"],"rationale":"NMSU fournit l’autorité méthodologique et des repères concrets."},
-    {"path":"27-science-du-piquant/le-recepteur-trpv1","verdict":"ready-to-draft","ux_goal":"Montrer comment chaleur et capsaïcine ouvrent le même canal sensoriel puis comment survient la désensibilisation.","supported":["seuil thermique","site de liaison","nociception","désensibilisation"],"exclude":["absence totale de dommage dans toute exposition","usage thérapeutique domestique"],"rationale":"Une revue mécanistique et une méta-analyse couvrent le niveau expert."},
-    {"path":"27-science-du-piquant/ou-se-trouve-la-capsaicine","verdict":"needs-more-sources","ux_goal":"Localiser précisément les capsaïcinoïdes dans placenta, septa, graines et paroi selon le fruit.","supported":["affirmation encyclopédique sur le placenta"],"exclude":["absence totale dans chair ou graines","schéma quantitatif"],"rationale":"Une seule page Wikipédia ne suffit pas pour corriger une idée reçue avec précision anatomique."},
-    {"path":"27-science-du-piquant/pourquoi-deux-fruits-de-la-meme-variete-piquent-differemment","verdict":"ready-to-draft","ux_goal":"Expliquer les effets combinés du génotype, de l’environnement, du stade du fruit et de leur interaction.","supported":["G×E","stress hydrique","maturation","variabilité entre plants"],"exclude":["pourcentage fixe de variance","stress comme unique cause"],"rationale":"Plusieurs études primaires sur Capsicum couvrent directement la variabilité."},
-    {"path":"27-science-du-piquant/pourquoi-un-piment-pique","verdict":"ready-with-limits","ux_goal":"Relier capsaïcine, TRPV1 et fonctions évolutives possibles sans transformer une hypothèse en cause unique.","supported":["activation sensorielle","dissuasion des mammifères","défense antifongique"],"exclude":["cerveau simplement trompé sans douleur réelle","une seule explication évolutive"],"rationale":"Les études Nature et PNAS soutiennent l’évolution ; le mécanisme sensoriel repose ici surtout sur des sources encyclopédiques."},
-    {"path":"27-science-du-piquant/stress-et-piquant","verdict":"ready-to-draft","ux_goal":"Montrer pourquoi le stress hydrique peut augmenter ou diminuer le piquant selon cultivar, stade et mesure utilisée.","supported":["réponses dépendantes du cultivar","concentration contre rendement total","perte de rendement"],"exclude":["moins d’eau égale plus fort","stress conseillé pour toute variété"],"rationale":"Plusieurs études primaires convergent sur une réponse conditionnelle et contredisent le slogan de l’A4."},
-    {"path":"28-biologie-de-la-plante/la-seve","verdict":"ready-to-draft","ux_goal":"Distinguer eau-minéraux du xylème et sucres du phloème, avec des flux source-puits variables.","supported":["composition générale","tissus conducteurs","sens des flux"],"exclude":["sève élaborée qui descend toujours","deux liquides totalement séparés"],"rationale":"Le manuel universitaire OpenStax couvre directement le mécanisme."},
-    {"path":"28-biologie-de-la-plante/stomates","verdict":"ready-to-draft","ux_goal":"Expliquer le compromis entre entrée de CO2 et perte d’eau, et les signaux qui modulent l’ouverture.","supported":["cellules de garde","lumière, eau et CO2","transpiration"],"exclude":["stomates ouverts ou fermés selon une règle unique","potassium comme explication complète"],"rationale":"OpenStax apporte le socle universitaire, complété par une référence encyclopédique."},
-    {"path":"28-biologie-de-la-plante/xyleme-et-phloeme","verdict":"ready-to-draft","ux_goal":"Comparer structure, cargaison et direction des deux tissus conducteurs.","supported":["faisceaux vasculaires","eau et minéraux","transport source-puits des sucres"],"exclude":["phloème simplement descendant","coupe de tige propre au piment non sourcée"],"rationale":"OpenStax couvre l’organisation et les pages encyclopédiques les détails de transport."},
-    {"path":"29-botanique/capsicum-annuum","verdict":"needs-more-sources","ux_goal":"Identifier l’espèce, ses caractères discriminants, son aire domestique et sa diversité cultivée.","supported":["résumé encyclopédique"],"exclude":["six à sept pétales comme critère absolu","histoire de domestication détaillée"],"rationale":"Une seule page Wikipédia ne suffit pas pour une fiche botanique d’espèce."},
-    {"path":"29-botanique/capsicum-chinense","verdict":"needs-more-sources","ux_goal":"Distinguer C. chinense des espèces proches et expliquer son origine et sa diversité.","supported":["résumé encyclopédique"],"exclude":["origine amazonienne précise","pérennité ou traits universels"],"rationale":"Une seule page Wikipédia ne permet pas une fiche botanique fiable."},
-    {"path":"29-botanique/capsicum-frutescens","verdict":"needs-more-sources","ux_goal":"Présenter les caractères utiles et les limites de séparation avec C. chinense.","supported":["résumé encyclopédique"],"exclude":["fruit dressé comme identification certaine","dimensions universelles"],"rationale":"Une seule page Wikipédia masque notamment les difficultés taxonomiques du complexe chinense-frutescens."},
-    {"path":"29-botanique/capsicum-pubescens","verdict":"ready-to-draft","ux_goal":"Présenter les caractères distinctifs, l’origine andine, la diversité et les contraintes thermiques de l’espèce.","supported":["taxonomie et phylogénie","froid non gélif","sensibilité à la chaleur","diversité et culture","iconographie libre"],"exclude":["résistance au gel","cycle ou SHU unique","altitude seule comme cause"],"rationale":"Le dossier combine institutions, monographie et nombreuses études primaires."},
-    {"path":"29-botanique/le-monde-des-capsicum","verdict":"ready-to-draft","ux_goal":"Situer le genre, ses espèces, ses clades et les cinq taxons domestiqués.","supported":["43 espèces et cinq variétés","cinq taxons cultivés","distribution, clés et phylogénie"],"exclude":["ancienne estimation d’une trentaine comme chiffre actuel","toutes espèces cultivables pareil"],"rationale":"La monographie PhytoKeys 2022 est l’autorité taxonomique directe."},
-    {"path":"29-botanique/les-especes-cultivees","verdict":"needs-more-sources","ux_goal":"Comparer les cinq espèces domestiquées par signes visibles, usages et limites d’identification.","supported":["liste encyclopédique des cinq espèces"],"exclude":["tableau comparatif non sourcé","identification certaine par un seul caractère"],"rationale":"Une unique page Wikipédia ne couvre pas la comparaison attendue."},
-    {"path":"30-histoire/diffusion-mondiale-du-piment","verdict":"needs-more-sources","ux_goal":"Retracer les routes, dates et acteurs de la diffusion après les échanges colombiens.","supported":["synthèse encyclopédique","fond de carte public"],"exclude":["dates nationales précises","intégration dans 64 cuisines","causalité commerciale détaillée"],"rationale":"Les deux textes sont Wikipédia ; une histoire mondiale exige des travaux historiques ou archéobotaniques."},
-    {"path":"31-a-propos-de-ce-guide/d-ou-viennent-nos-donnees","verdict":"ready-with-limits","ux_goal":"Expliquer quelles institutions alimentent chaque type de donnée et comment Capi distingue source, observation et score dérivé.","supported":["banques de germoplasme","taxonomie","bibliographie scientifique","réseaux de recherche"],"exclude":["prestige d’une base comme validation automatique","résumé de congrès comme preuve revue"],"rationale":"Le catalogue institutionnel est solide ; la page doit aussi dériver sa méthode des documents d’autorité internes."},
-    {"path":"varietes/aji-cristal","verdict":"ready-with-limits","ux_goal":"Présenter l’identité commerciale et la variation de goût selon maturité, en séparant vendeur et dégustations.","supported":["espèce et origine déclarées","usages et goût communautaire","désaccords de dégustation"],"exclude":["SHU précis","goût universel","origine comme accession certifiée"],"rationale":"Un semencier, une source d’espèce et plusieurs témoignages permettent une fiche attribuée, pas une vérité variétale complète."},
-    {"path":"varietes/aji-dulce","verdict":"needs-more-sources","ux_goal":"Distinguer la famille de noms ají dulce des lignées locales et documenter précisément la forme retenue.","supported":["définition encyclopédique large","un usage communautaire"],"exclude":["Aji Dulce traité comme une lignée unique","profil sensoriel ou performance"],"rationale":"Le nom recouvre plusieurs variétés et le dossier ne fixe pas l’identité de la fiche."},
-    {"path":"varietes/aji-fantasy-stripey","verdict":"ready-with-limits","ux_goal":"Documenter la sélection Stripey sans mélanger les avis sur les formes blanche, crème et rayée.","supported":["sélectionneur et espèce déclarés","description de la forme rayée","témoignages distingués par forme"],"exclude":["avis White Fantasy attribué à Stripey","stabilité non démontrée","performance universelle"],"rationale":"La source du sélectionneur et les avis séparés permettent un brouillon prudent."},
-    {"path":"varietes/aji-largo","verdict":"ready-with-limits","ux_goal":"Présenter l’accession péruvienne documentée et éviter de généraliser ses mesures à tous les Aji Largo.","supported":["accession, origine, espèce","SHU mesuré et radar sensoriel"],"exclude":["toute lignée commerciale identique à l’accession","traits de culture non mesurés"],"rationale":"Une source institutionnelle forte existe, mais pour une accession précise seulement."},
-    {"path":"varietes/aji-mango","verdict":"ready-with-limits","ux_goal":"Montrer une lignée commercialement instable dont forme, force et goût varient selon la source.","supported":["espèce et obtention déclarées","témoignages contradictoires","instabilité rapportée"],"exclude":["forme ou SHU canonique","profil mangue garanti"],"rationale":"Le corpus est faible mais documente honnêtement l’absence de stabilité et les contradictions."},
-    {"path":"varietes/aji-mochero","verdict":"needs-more-sources","ux_goal":"Construire une fiche complète sans confondre Aji Mochero chinense et Aji Limón baccatum.","supported":["observations répétées de production sur fenêtre","limites du setup"],"exclude":["identité, goût et culture générale","production hivernale garantie"],"rationale":"Le dossier couvre uniquement l’axe fenêtre, avec deux cultivateurs, et annonce explicitement les autres angles manquants."},
-    {"path":"varietes/aji-norteno","verdict":"ready-with-limits","ux_goal":"Présenter l’identité commerciale et les descriptions de goût en signalant la faiblesse de la traçabilité.","supported":["espèce et origine déclarées","quelques avis de culture et goût"],"exclude":["origine certifiée","profil pomme verte universel","données de performance"],"rationale":"Un semencier et quelques retours permettent seulement une fiche attribuée."},
-    {"path":"varietes/aribibi-gusano","verdict":"needs-more-sources","ux_goal":"Documenter identité, origine, fruit et goût avant d’ajouter l’observation de fenêtre.","supported":["une saison complète sur fenêtre chez un cultivateur"],"exclude":["identité et traits généraux","performance généralisée"],"rationale":"Le dossier couvre un seul axe chez un seul cultivateur."},
-    {"path":"varietes/biquinho","verdict":"ready-with-limits","ux_goal":"Présenter le type Biquinho et ses couleurs sans supposer que tous les vendeurs distribuent la même lignée.","supported":["espèce, forme, origine commerciale","faible piquant et usages déclarés"],"exclude":["couleurs regroupées comme une lignée","SHU exact","histoire rurale non indépendante"],"rationale":"Plusieurs producteurs convergent, mais aucune source institutionnelle ne fixe la lignée."},
-    {"path":"varietes/capsicum-eximium","verdict":"ready-to-draft","ux_goal":"Présenter l’espèce sauvage par sa monographie, son aire, son habitat et ses liens avec C. pubescens.","supported":["taxonomie","distribution et altitude","morphologie","usages","hybridation et statut"],"exclude":["tolérance au gel","conseils de culture issus de blogs"],"rationale":"La monographie PhytoKeys et des études phylogénétiques couvrent directement l’espèce."},
-    {"path":"varietes/carolina-reaper","verdict":"ready-with-limits","ux_goal":"Présenter la lignée commerciale, sa morphologie et sa réputation sans figer rendement, goût ou puissance.","supported":["identité courante","aspect","fourchettes commerciales","avis contradictoires"],"exclude":["record ou SHU sans source officielle","rendement universel","goût consensuel"],"rationale":"Le dossier est riche en communauté et vendeurs mais manque de source primaire officielle pour les affirmations fortes."},
-    {"path":"varietes/fatalii","verdict":"ready-with-limits","ux_goal":"Présenter le type Fatalii, son origine rapportée et son profil sensoriel comme données attribuées.","supported":["espèce et origine courante","photos","fourchettes vendeurs","avis de goût"],"exclude":["300 000 SHU comme valeur fixe","origine historique certaine","compact universel"],"rationale":"Les sources sont surtout encyclopédiques, commerciales et communautaires."},
-    {"path":"varietes/habanada","verdict":"ready-with-limits","ux_goal":"Raconter l’obtention sans piquant et séparer l’intention du sélectionneur des performances et goûts observés.","supported":["obtenteur Cornell","sélection sans piquant","identité chinense","avis sensoriels contradictoires"],"exclude":["zéro SHU absolu","goût habanero garanti","année de sortie contradictoire"],"rationale":"La source de l’obtenteur est directe, mais plusieurs traits restent commerciaux ou subjectifs."},
-    {"path":"varietes/habanero-mellow","verdict":"needs-more-sources","ux_goal":"Identifier la lignée Mellow et distinguer sa photo, ses traits et son histoire du Habanero orange générique.","supported":["description du sélectionneur-vendeur"],"exclude":["photo générique comme preuve","origine, stabilité et performance","profil sensoriel indépendant"],"rationale":"Une fiche vendeur et une photo d’un autre habanero ne suffisent pas."},
-    {"path":"varietes/habanero-orange","verdict":"ready-to-draft","ux_goal":"Présenter le type Habanero orange, son ancrage yucatèque, sa forme, ses usages et la variabilité de ses lignées.","supported":["dénomination officielle","espèce et zone","fourchette de piquant","usages et descriptions croisées","photos"],"exclude":["tous Habanero orange assimilés à l’AOP","performance unique"],"rationale":"Le texte officiel mexicain, des sources de conservation et plusieurs observations couvrent le cœur."},
-    {"path":"varietes/hungarian-sweet-wax","verdict":"needs-more-sources","ux_goal":"Distinguer précisément la forme douce des nombreuses lignées Hungarian Wax piquantes.","supported":["deux descriptions de vendeurs convergentes"],"exclude":["identité variétale fixée","500 à 1 000 SHU comme mesure","origine historique"],"rationale":"Deux fiches commerciales ne suffisent pas pour lever l’ambiguïté du nom."},
-    {"path":"varietes/jalapeno","verdict":"ready-to-draft","ux_goal":"Présenter le type Jalapeño et ses stades vert et rouge, tout en distinguant le type des cultivars particuliers.","supported":["production et récolte institutionnelles","usage et transformation","fourchette de piquant","observations communautaires"],"exclude":["tous Jalapeños identiques","une date ou un rendement universel"],"rationale":"Texas A&M apporte une base technique complétée par des sources culinaires et commerciales."},
-    {"path":"varietes/jalapeno-pot-a-peno","verdict":"ready-to-draft","ux_goal":"Présenter ce F1 compact à partir de l’essai AAS et signaler les contradictions commerciales.","supported":["obtenteur et prix AAS","hauteur","précocité","forme et goût évalués"],"exclude":["dimensions du vendeur contraires à AAS","semis toute l’année sans setup","photo générique comme cultivar"],"rationale":"All-America Selections fournit un essai indépendant directement propre au cultivar."},
-    {"path":"varietes/lemon-drop-aji-limon","verdict":"ready-with-limits","ux_goal":"Distinguer Ají Limón baccatum d’Ají Limo et rendre visibles les fortes divergences de goût et de SHU.","supported":["alias et espèce courants","photos","descriptions de goût","avis contradictoires"],"exclude":["fourchette SHU unique","citron garanti","rendement généralisé"],"rationale":"Le corpus est abondant mais surtout commercial et communautaire, avec des contradictions importantes."},
-    {"path":"varietes/mako-akokosrade","verdict":"needs-more-sources","ux_goal":"Documenter identité, origine et traits avant d’intégrer les observations de fenêtre.","supported":["trois saisons sur fenêtre chez un cultivateur","fructification en petits pots"],"exclude":["performance généralisée","identité, goût et histoire"],"rationale":"Le dossier ne couvre que l’axe fenêtre et essentiellement un seul cultivateur."},
-    {"path":"varietes/malawi-birds-eye","verdict":"needs-more-sources","ux_goal":"Fixer l’identité du type Malawi Bird’s Eye et ses traits avant d’exploiter les journaux de fenêtre.","supported":["plusieurs saisons sur fenêtre chez un cultivateur","petits pots et vagues de récolte"],"exclude":["origine, espèce, goût et piquant","preuve indépendante"],"rationale":"La répétition longitudinale est utile mais ne remplace pas l’identité et une seconde source."},
-    {"path":"varietes/naga-morich","verdict":"needs-more-sources","ux_goal":"Établir l’identité, l’origine et la puissance de la lignée avec des sources de sélection ou de mesure.","supported":["photo","résumé encyclopédique","quelques avis de goût"],"exclude":["800 000 SHU comme valeur canonique","origine et stabilité","profil fumé universel"],"rationale":"Le dossier ne contient ni source institutionnelle ni source primaire de la lignée."},
-    {"path":"varietes/numex-suave-orange","verdict":"ready-to-draft","ux_goal":"Présenter l’obtention NMSU peu piquante et séparer les données de l’obtenteur des arômes vendeurs.","supported":["origine du lot","obtenteur","année de sortie","335 SHU dans la circulaire","espèce commerciale"],"exclude":["900 SHU comme vérité unique","abricot-agrumes comme résultat scientifique"],"rationale":"La circulaire institutionnelle de NMSU documente directement le cultivar."},
-    {"path":"varietes/peruvian-white-habanero","verdict":"needs-more-sources","ux_goal":"Documenter identité, provenance, fruit et goût avant l’axe production sur fenêtre.","supported":["trois saisons de fenêtre et un contre-exemple de faible lumière"],"exclude":["identité et traits généraux","aptitude garantie à la fenêtre"],"rationale":"Le dossier couvre un seul axe chez un cultivateur et dit explicitement que les autres manquent."},
-    {"path":"varietes/pimiento-de-padron","verdict":"ready-to-draft","ux_goal":"Distinguer le type Padrón de l’AOP Pemento de Herbón et expliquer récolte verte, usage et variabilité du piquant.","supported":["cahier des charges officiel","zone et écotypes","forme et récolte","usages et diversité commerciale"],"exclude":["tout Padrón appelé Herbón","un fruit sur dix comme loi","SHU fixe"],"rationale":"EUR-Lex et le ministère espagnol fournissent l’identité officielle, complétée par les producteurs."},
-    {"path":"varietes/prairie-fire","verdict":"ready-to-draft","ux_goal":"Présenter le cultivar compact et ornemental, sa distinction RHS et ses limites de goût et rendement.","supported":["Award of Garden Merit","code de rusticité","port compact","aspect et piquant commerciaux","avis de culture"],"exclude":["centaines de fruits garanties","70 000 SHU fixe","identification des ornementaux similaires"],"rationale":"La RHS apporte une validation institutionnelle propre au cultivar."},
-    {"path":"varietes/quickfire","verdict":"ready-to-draft","ux_goal":"Présenter le F1 compact à partir du concours AAS et arbitrer les contradictions des vendeurs.","supported":["obtenteur","statut AAS 2022","hauteur, cycle, fruits et usage","absence de tuteur"],"exclude":["espèce frutescens du vendeur","récolte toute l’année sans conditions","durée fixe"],"rationale":"La fiche AAS et l’obtenteur documentent directement ce cultivar récent."},
-    {"path":"varietes/rocotillo","verdict":"needs-more-sources","ux_goal":"Identifier la lignée Rocotillo sans la confondre avec Rocoto ou un type générique.","supported":["photo générique de C. pubescens"],"exclude":["photo attribuée au cultivar","espèce, origine, goût et performance"],"rationale":"Le dossier ne possède aucune source factuelle propre à Rocotillo."},
-    {"path":"varietes/rocoto-arequipa","verdict":"ready-with-limits","ux_goal":"Présenter l’Arequipa Giant comme lignée commerciale dans la diversité mesurée des rocotos péruviens.","supported":["espèce et origine commerciales","étendue morphologique régionale","fourchettes vendeurs"],"exclude":["mesures des 78 accessions attribuées au cultivar","tolérance au froid ou taille géante garanties"],"rationale":"L’étude régionale est forte mais ne caractérise pas explicitement la lignée commerciale Arequipa Giant."},
-    {"path":"varietes/rocoto-canario","verdict":"needs-more-sources","ux_goal":"Documenter le cultivar Canario lui-même, pas seulement l’espèce C. pubescens.","supported":["fort corpus sur l’espèce et le froid non gélif","un témoignage de goût propre au cultivar"],"exclude":["traits d’espèce attribués à Canario","rusticité au gel","précocité ou fruit non sourcés"],"rationale":"La plupart des 21 liens concernent l’espèce ; presque aucune preuve ne décrit le cultivar."},
-    {"path":"varietes/rocoto-mini-red","verdict":"needs-more-sources","ux_goal":"Fixer l’identité et les traits de Mini Red avec une source propre au cultivar.","supported":["fiche vendeur","contexte d’espèce","un avis négatif"],"exclude":["photo générique","traits de froid comme propres au cultivar","goût universel"],"rationale":"Le corpus est principalement générique à C. pubescens."},
-    {"path":"varietes/rocoto-peru","verdict":"needs-more-sources","ux_goal":"Identifier précisément Rocoto Peru avant d’exploiter son observation exceptionnelle en lumière naturelle.","supported":["une série détaillée en cellier vitré","nouaison et maturation observées","réserves sur éclairage"],"exclude":["identité, origine et traits généraux","production hivernale dans une pièce ordinaire"],"rationale":"Une observation riche sur un axe ne suffit pas à une fiche variétale complète."},
-    {"path":"varietes/rocoto-turbo-pube","verdict":"needs-more-sources","ux_goal":"Trouver une source propre à Turbo Pube et distinguer cette lignée des autres rocotos.","supported":["contexte général C. pubescens"],"exclude":["photo générique","traits de l’espèce attribués au cultivar","identité commerciale"],"rationale":"Aucune source déclarée ne décrit réellement Turbo Pube."},
-    {"path":"varietes/serrano","verdict":"needs-more-sources","ux_goal":"Documenter le type Serrano par une source agronomique ou patrimoniale et distinguer ses cultivars.","supported":["photo","fourchette secondaire","quelques avis communautaires"],"exclude":["identité historique","rendement et goût généralisés","SHU fixe"],"rationale":"Les sources actuelles sont secondaires ou communautaires et ne suffisent pas pour le type variétal."},
-    {"path":"varietes/siberian-indoor-pepper","verdict":"ready-with-limits","ux_goal":"Présenter les descriptions commerciales convergentes et leurs contradictions, sans valider la légende de fructification hivernale.","supported":["alias commercial","espèce, port et forme déclarés","recommandation intérieure par trois vendeurs"],"exclude":["tolérance à faible lumière prouvée","récolte en soixante jours","aptitude au séchage contradictoire"],"rationale":"Le dossier permet une fiche commerciale attribuée, mais aucune preuve indépendante de performance."},
-    {"path":"varietes/starfish","verdict":"ready-with-limits","ux_goal":"Présenter le type brésilien en étoile en gardant visibles les contradictions de piquant et de taille.","supported":["espèce et forme","origine commerciale","goût pomme rapporté par plusieurs cultivateurs"],"exclude":["non-piquant et 20 000 SHU simultanément","trois à quatre mètres comme règle","photo Bishop’s Crown comme cultivar exact"],"rationale":"Plusieurs sources convergent sur la forme et le goût mais divergent fortement sur les traits mesurables."},
-    {"path":"varietes/starfish-yellow","verdict":"needs-more-sources","ux_goal":"Établir l’identité de la forme Yellow séparément du type Bishop’s Crown générique.","supported":["une image d’un type proche"],"exclude":["image comme preuve variétale","espèce, origine, piquant et goût"],"rationale":"Aucune source factuelle propre à Starfish Yellow n’est présente."},
-    {"path":"varietes/sugar-rush-peach","verdict":"ready-with-limits","ux_goal":"Présenter l’obtention ouverte et le profil sensoriel réputé sans figer une population encore variable.","supported":["sélectionneur rapporté","espèce et origine commerciale","photos","avis sensoriels convergents"],"exclude":["profil pêche garanti","stabilité et performance universelles","SHU fixe"],"rationale":"Le corpus commercial et communautaire est cohérent mais sans source institutionnelle de caractérisation."},
-    {"path":"varietes/t-rex","verdict":"needs-more-sources","ux_goal":"Établir obtenteur, parenté et stabilité de chaque couleur avant de les regrouper en lignée.","supported":["présence commerciale de plusieurs formes","parenté répétée par des vendeurs"],"exclude":["1,2 à 1,5 million SHU non mesuré","obtenteur non confirmé","toutes couleurs comme une même population fixée"],"rationale":"Seize liens commerciaux ne remplacent pas une source primaire et plusieurs affirmations restent circulaires."},
-    {"path":"varietes/thai-hot","verdict":"needs-more-sources","ux_goal":"Définir la lignée Thai Hot plutôt qu’un ensemble générique de piments thaïs ou bird’s eye.","supported":["photo de type","descriptions secondaires de goût"],"exclude":["bird’s eye assimilé à Thai Hot","espèce et performance","profil unique"],"rationale":"Le nom est ambigu et aucune source propre à la lignée ne le stabilise."},
-    {"path":"varietes/trinidad-perfume","verdict":"ready-with-limits","ux_goal":"Présenter la lignée douce de Trinidad et séparer descriptions vendeurs et dégustations indépendantes.","supported":["espèce, origine et faible piquant déclarés","photo propre au cultivar","avis sensoriels"],"exclude":["zéro SHU absolu","notes melon-concombre-fumée comme consensus","performance"],"rationale":"Plusieurs producteurs et une photo propre convergent, mais l’identité n’est pas institutionnellement documentée."},
-    {"path":"varietes/wild-purple-guatemala","verdict":"needs-more-sources","ux_goal":"Confirmer la collecte, l’identité taxonomique et la stabilité de cette lignée sauvage commercialisée.","supported":["description d’un seul sélectionneur-vendeur"],"exclude":["origine de collecte comme vérifiée","heirloom ou espèce comme établies","traits de culture"],"rationale":"Les deux références sont la même page commerciale."}
-  ]
+    {
+      "path": "22-securite/que-faire-apres-avoir-mange-trop-fort",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Soulager la brûlure et reconnaître les signes qui imposent une aide médicale.",
+      "supported": [
+        "lait et matières grasses",
+        "inefficacité de l’eau",
+        "signes d’urgence"
+      ],
+      "exclude": [
+        "remède garanti",
+        "retard d’appel en cas de gêne respiratoire"
+      ],
+      "rationale": "ANSES, Penn State et Cleveland Clinic couvrent directement le conseil et ses limites."
+    },
+    {
+      "path": "23-diagnostic-lire-la-plante/lire-les-feuilles-d-un-piment",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Observer localisation, forme et progression avant de proposer plusieurs causes possibles.",
+      "supported": [
+        "diagnostic en entonnoir",
+        "vocabulaire des symptômes",
+        "causes multiples d’un jaunissement"
+      ],
+      "exclude": [
+        "diagnostic certain par photo",
+        "symptôme égal carence"
+      ],
+      "rationale": "UC IPM et INRAE soutiennent la méthode, pas une table exhaustive de verdicts."
+    },
+    {
+      "path": "24-maladies-ravageurs-lutte/auxiliaires-acariens-predateurs-et-parasitoides",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Choisir un auxiliaire selon la proie, le lieu et la pression, puis éviter le surdosage.",
+      "supported": [
+        "espèces et cibles commerciales",
+        "compatibilités",
+        "effets dépendants de la densité"
+      ],
+      "exclude": [
+        "catalogue copié",
+        "dose universelle",
+        "prédateur toujours bénéfique"
+      ],
+      "rationale": "Les usages professionnels sont documentés, mais surtout par des vendeurs et une étude de contexte."
+    },
+    {
+      "path": "24-maladies-ravageurs-lutte/auxiliaires-coccinelles-chrysopes",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Attirer ou introduire des auxiliaires en sachant quel stade se nourrit de quelle proie.",
+      "supported": [
+        "aménagements d’accueil",
+        "plantes insectaires",
+        "compatibilité avec certaines plantes compagnes"
+      ],
+      "exclude": [
+        "hôtel à insectes comme garantie",
+        "lâcher sans proie",
+        "toute plante aromatique efficace"
+      ],
+      "rationale": "SNHF, UC IPM et une étude sur poivron couvrent les leviers, avec une portée locale."
+    },
+    {
+      "path": "24-maladies-ravageurs-lutte/moucherons-du-terreau-sciarides",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Reconnaître adultes et larves, assécher correctement la surface et choisir un contrôle ciblé.",
+      "supported": [
+        "cycle",
+        "excès d’eau comme facteur",
+        "Bti, nématodes et prédateurs",
+        "pièges pour le suivi"
+      ],
+      "exclude": [
+        "piège jaune comme traitement unique",
+        "présence égale infestation"
+      ],
+      "rationale": "La fiche UC IPM fournit un socle complet, enrichi de sources sur les auxiliaires."
+    },
+    {
+      "path": "24-maladies-ravageurs-lutte/nematodes-auxiliaires",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Associer espèce de nématode, ravageur cible, température, humidité et mode d’application.",
+      "supported": [
+        "usage praticien de Steinernema feltiae contre les sciarides",
+        "Steinernema feltiae cible surtout les stades immatures",
+        "application au substrat humide",
+        "organismes vivants sensibles aux conditions et à la manipulation"
+      ],
+      "exclude": [
+        "compatibilité et dose universelles",
+        "efficacité sans conditions",
+        "Respecter l’étiquette du produit vivant disponible ; ne pas généraliser S. feltiae à tous les ravageurs."
+      ],
+      "rationale": "Deux références IPM indépendantes remplacent les seuls vendeurs et bornent clairement la cible.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "24-maladies-ravageurs-lutte/pucerons",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Identifier les pucerons, commencer par les gestes mécaniques et intégrer virus, auxiliaires et prévention.",
+      "supported": [
+        "hiérarchie IPM",
+        "risque viral",
+        "jet d’eau et auxiliaires",
+        "plantes compagnes testées sur poivron"
+      ],
+      "exclude": [
+        "liste folklorique de plantes compagnes",
+        "arrachage automatique"
+      ],
+      "rationale": "UC IPM, SNHF et plusieurs études directes sur poivron permettent une page robuste."
+    },
+    {
+      "path": "24-maladies-ravageurs-lutte/quel-ravageur-reconnaitre-en-un-coup-d-il",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Orienter par type de dégât et partie touchée vers les fiches détaillées, sans diagnostic définitif.",
+      "supported": [
+        "liste de ravageurs du piment",
+        "banque d’images publique"
+      ],
+      "exclude": [
+        "identification certaine sur une seule photo",
+        "traitement depuis la planche"
+      ],
+      "rationale": "UC IPM couvre la checklist, mais chaque comparaison visuelle devra être rattachée à sa fiche spécialisée."
+    },
+    {
+      "path": "24-maladies-ravageurs-lutte/reconnaitre-une-maladie",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Séparer maladie probable, ravageur et problème abiotique avant d’ouvrir une fiche ciblée.",
+      "supported": [
+        "index INRAE par symptômes",
+        "liste UC IPM des maladies du piment"
+      ],
+      "exclude": [
+        "diagnostic à distance",
+        "sommaire présenté comme preuve de symptôme"
+      ],
+      "rationale": "Deux portails institutionnels structurent l’orientation, sans fournir encore toutes les preuves détaillées."
+    },
+    {
+      "path": "24-maladies-ravageurs-lutte/thrips",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Reconnaître dégâts et insectes, surveiller avec le bon piège et agir tôt contre les larves vectrices de virus.",
+      "supported": [
+        "dégâts sur piment",
+        "panneau bleu",
+        "TSWV",
+        "voiles, auxiliaires et paillage réfléchissant"
+      ],
+      "exclude": [
+        "plante compagne universelle",
+        "piège comme éradication"
+      ],
+      "rationale": "UC IPM, SNHF et une étude directe sur poivron couvrent diagnostic et lutte intégrée."
+    },
+    {
+      "path": "26-reproduction-bouturage-hybridation/generation-f1",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Expliquer ce que garantit réellement une F1 issue de lignées définies et ce que ses graines ne garantissent plus.",
+      "supported": [
+        "définition encyclopédique",
+        "hétérosis et dominance",
+        "définition d’une génération F1",
+        "rôle de parents sélectionnés"
+      ],
+      "exclude": [
+        "toute F1 plus vigoureuse",
+        "uniformité sans parents fixés",
+        "graines forcément stériles",
+        "F1 ne signifie ni OGM, ni stérile, ni stable à la génération suivante."
+      ],
+      "rationale": "Une ressource universitaire de propagation végétale couvre la notion sans dépendre de Wikipédia.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "26-reproduction-bouturage-hybridation/segregation-genetique",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Relier méiose, séparation des allèles et diversité observée en F2 et générations suivantes.",
+      "supported": [
+        "principe mendélien et carré de Punnett",
+        "formation d’une population F2",
+        "recombinaison et variabilité selon les loci parentaux"
+      ],
+      "exclude": [
+        "ratio 3:1 universel",
+        "un seul gène pour tout caractère",
+        "Ne pas annoncer de ratio simple quand plusieurs loci, dominance ou sélection interviennent."
+      ],
+      "rationale": "La source universitaire permet d’expliquer pourquoi les descendants ne recopient pas tous la F1.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "27-science-du-piquant/comment-mesure-t-on-le-piquant",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Comparer test de Scoville, dégustation informelle et analyse HPLC.",
+      "supported": [
+        "méthode historique",
+        "subjectivité",
+        "mesure moderne en laboratoire"
+      ],
+      "exclude": [
+        "mesure maison précise",
+        "conversion simplifiée sans méthode"
+      ],
+      "rationale": "Le Chile Pepper Institute couvre directement les méthodes et leurs différences."
+    },
+    {
+      "path": "27-science-du-piquant/echelle-de-scoville",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Lire une valeur SHU comme un ordre de grandeur mesuré, pas comme une intensité identique pour chaque fruit.",
+      "supported": [
+        "histoire et principe",
+        "repères mesurés",
+        "portrait public"
+      ],
+      "exclude": [
+        "classement figé",
+        "valeur unique par variété"
+      ],
+      "rationale": "NMSU fournit l’autorité méthodologique et des repères concrets."
+    },
+    {
+      "path": "27-science-du-piquant/le-recepteur-trpv1",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Montrer comment chaleur et capsaïcine ouvrent le même canal sensoriel puis comment survient la désensibilisation.",
+      "supported": [
+        "seuil thermique",
+        "site de liaison",
+        "nociception",
+        "désensibilisation"
+      ],
+      "exclude": [
+        "absence totale de dommage dans toute exposition",
+        "usage thérapeutique domestique"
+      ],
+      "rationale": "Une revue mécanistique et une méta-analyse couvrent le niveau expert."
+    },
+    {
+      "path": "27-science-du-piquant/ou-se-trouve-la-capsaicine",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Localiser précisément les capsaïcinoïdes dans placenta, septa, graines et paroi selon le fruit.",
+      "supported": [
+        "affirmation encyclopédique sur le placenta",
+        "rôle majeur du placenta",
+        "graines au contact mais non siège principal",
+        "cas de synthèse documentée dans le péricarpe"
+      ],
+      "exclude": [
+        "absence totale dans chair ou graines",
+        "schéma quantitatif",
+        "Dire « principalement » et conserver les exceptions tissulaires et variétales."
+      ],
+      "rationale": "Une étude primaire et un ouvrage institutionnel permettent de corriger précisément le raccourci « dans les graines ».",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "27-science-du-piquant/pourquoi-deux-fruits-de-la-meme-variete-piquent-differemment",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Expliquer les effets combinés du génotype, de l’environnement, du stade du fruit et de leur interaction.",
+      "supported": [
+        "G×E",
+        "stress hydrique",
+        "maturation",
+        "variabilité entre plants"
+      ],
+      "exclude": [
+        "pourcentage fixe de variance",
+        "stress comme unique cause"
+      ],
+      "rationale": "Plusieurs études primaires sur Capsicum couvrent directement la variabilité."
+    },
+    {
+      "path": "27-science-du-piquant/pourquoi-un-piment-pique",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Relier capsaïcine, TRPV1 et fonctions évolutives possibles sans transformer une hypothèse en cause unique.",
+      "supported": [
+        "activation sensorielle",
+        "dissuasion des mammifères",
+        "défense antifongique"
+      ],
+      "exclude": [
+        "cerveau simplement trompé sans douleur réelle",
+        "une seule explication évolutive"
+      ],
+      "rationale": "Les études Nature et PNAS soutiennent l’évolution ; le mécanisme sensoriel repose ici surtout sur des sources encyclopédiques."
+    },
+    {
+      "path": "27-science-du-piquant/stress-et-piquant",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Montrer pourquoi le stress hydrique peut augmenter ou diminuer le piquant selon cultivar, stade et mesure utilisée.",
+      "supported": [
+        "réponses dépendantes du cultivar",
+        "concentration contre rendement total",
+        "perte de rendement"
+      ],
+      "exclude": [
+        "moins d’eau égale plus fort",
+        "stress conseillé pour toute variété"
+      ],
+      "rationale": "Plusieurs études primaires convergent sur une réponse conditionnelle et contredisent le slogan de l’A4."
+    },
+    {
+      "path": "28-biologie-de-la-plante/la-seve",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Distinguer eau-minéraux du xylème et sucres du phloème, avec des flux source-puits variables.",
+      "supported": [
+        "composition générale",
+        "tissus conducteurs",
+        "sens des flux"
+      ],
+      "exclude": [
+        "sève élaborée qui descend toujours",
+        "deux liquides totalement séparés"
+      ],
+      "rationale": "Le manuel universitaire OpenStax couvre directement le mécanisme."
+    },
+    {
+      "path": "28-biologie-de-la-plante/stomates",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Expliquer le compromis entre entrée de CO2 et perte d’eau, et les signaux qui modulent l’ouverture.",
+      "supported": [
+        "cellules de garde",
+        "lumière, eau et CO2",
+        "transpiration"
+      ],
+      "exclude": [
+        "stomates ouverts ou fermés selon une règle unique",
+        "potassium comme explication complète"
+      ],
+      "rationale": "OpenStax apporte le socle universitaire, complété par une référence encyclopédique."
+    },
+    {
+      "path": "28-biologie-de-la-plante/xyleme-et-phloeme",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Comparer structure, cargaison et direction des deux tissus conducteurs.",
+      "supported": [
+        "faisceaux vasculaires",
+        "eau et minéraux",
+        "transport source-puits des sucres"
+      ],
+      "exclude": [
+        "phloème simplement descendant",
+        "coupe de tige propre au piment non sourcée"
+      ],
+      "rationale": "OpenStax couvre l’organisation et les pages encyclopédiques les détails de transport."
+    },
+    {
+      "path": "29-botanique/capsicum-annuum",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Identifier l’espèce, ses caractères discriminants, son aire domestique et sa diversité cultivée.",
+      "supported": [
+        "résumé encyclopédique",
+        "nom accepté, description et aire",
+        "complexe annuum–chinense–frutescens et chevauchement morphologique"
+      ],
+      "exclude": [
+        "six à sept pétales comme critère absolu",
+        "histoire de domestication détaillée",
+        "Ne pas identifier l’espèce d’un cultivar sur la seule orientation du fruit."
+      ],
+      "rationale": "La fiche botanique repose désormais sur Kew et peut rendre l’identification prudente.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "29-botanique/capsicum-chinense",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Distinguer C. chinense des espèces proches et expliquer son origine et sa diversité.",
+      "supported": [
+        "résumé encyclopédique",
+        "nom accepté et aire selon Kew",
+        "difficulté de séparation morphologique dans le complexe cultivé"
+      ],
+      "exclude": [
+        "origine amazonienne précise",
+        "pérennité ou traits universels",
+        "Éviter les clés simplistes et les promesses sensorielles valables pour toute l’espèce."
+      ],
+      "rationale": "Kew fournit le cadre taxonomique et la réserve nécessaire face aux fiches commerciales.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "29-botanique/capsicum-frutescens",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Présenter les caractères utiles et les limites de séparation avec C. chinense.",
+      "supported": [
+        "résumé encyclopédique",
+        "nom accepté, aire native et diffusion",
+        "proximité taxonomique du complexe cultivé"
+      ],
+      "exclude": [
+        "fruit dressé comme identification certaine",
+        "dimensions universelles",
+        "Ne pas transformer port dressé ou bouquet floral en preuve unique."
+      ],
+      "rationale": "Deux notices Kew permettent d’expliquer l’espèce tout en gardant les frontières contestées.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "29-botanique/capsicum-pubescens",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Présenter les caractères distinctifs, l’origine andine, la diversité et les contraintes thermiques de l’espèce.",
+      "supported": [
+        "taxonomie et phylogénie",
+        "froid non gélif",
+        "sensibilité à la chaleur",
+        "diversité et culture",
+        "iconographie libre"
+      ],
+      "exclude": [
+        "résistance au gel",
+        "cycle ou SHU unique",
+        "altitude seule comme cause"
+      ],
+      "rationale": "Le dossier combine institutions, monographie et nombreuses études primaires."
+    },
+    {
+      "path": "29-botanique/le-monde-des-capsicum",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Situer le genre, ses espèces, ses clades et les cinq taxons domestiqués.",
+      "supported": [
+        "43 espèces et cinq variétés",
+        "cinq taxons cultivés",
+        "distribution, clés et phylogénie"
+      ],
+      "exclude": [
+        "ancienne estimation d’une trentaine comme chiffre actuel",
+        "toutes espèces cultivables pareil"
+      ],
+      "rationale": "La monographie PhytoKeys 2022 est l’autorité taxonomique directe."
+    },
+    {
+      "path": "29-botanique/les-especes-cultivees",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Comparer les cinq espèces domestiquées par signes visibles, usages et limites d’identification.",
+      "supported": [
+        "liste encyclopédique des cinq espèces",
+        "comparaison documentée de trois espèces majeures",
+        "présence de C. pubescens dans le corpus institutionnel péruvien",
+        "limites des critères morphologiques"
+      ],
+      "exclude": [
+        "tableau comparatif non sourcé",
+        "identification certaine par un seul caractère",
+        "Garder C. baccatum et C. pubescens au niveau prudent tant qu’une monographie directement exploitable n’est pas jointe."
+      ],
+      "rationale": "Le socle couvre désormais les espèces demandées avec des autorités botaniques et une référence institutionnelle régionale.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "30-histoire/diffusion-mondiale-du-piment",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Retracer les routes, dates et acteurs de la diffusion après les échanges colombiens.",
+      "supported": [
+        "synthèse encyclopédique",
+        "fond de carte public",
+        "origine américaine et ancienneté archéologique",
+        "passage en Europe puis diffusion dans les réseaux portugais vers Afrique et Asie"
+      ],
+      "exclude": [
+        "dates nationales précises",
+        "intégration dans 64 cuisines",
+        "causalité commerciale détaillée",
+        "Ne pas réduire la diffusion à un seul voyage ni donner une chronologie fine sans sources historiques régionales."
+      ],
+      "rationale": "Kew et PROMPERÚ permettent une trame mondiale sobre sans reprendre les raccourcis des A4.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "31-a-propos-de-ce-guide/d-ou-viennent-nos-donnees",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Expliquer quelles institutions alimentent chaque type de donnée et comment Capi distingue source, observation et score dérivé.",
+      "supported": [
+        "banques de germoplasme",
+        "taxonomie",
+        "bibliographie scientifique",
+        "réseaux de recherche"
+      ],
+      "exclude": [
+        "prestige d’une base comme validation automatique",
+        "résumé de congrès comme preuve revue"
+      ],
+      "rationale": "Le catalogue institutionnel est solide ; la page doit aussi dériver sa méthode des documents d’autorité internes."
+    },
+    {
+      "path": "varietes/aji-cristal",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Présenter l’identité commerciale et la variation de goût selon maturité, en séparant vendeur et dégustations.",
+      "supported": [
+        "espèce et origine déclarées",
+        "usages et goût communautaire",
+        "désaccords de dégustation"
+      ],
+      "exclude": [
+        "SHU précis",
+        "goût universel",
+        "origine comme accession certifiée"
+      ],
+      "rationale": "Un semencier, une source d’espèce et plusieurs témoignages permettent une fiche attribuée, pas une vérité variétale complète."
+    },
+    {
+      "path": "varietes/aji-dulce",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Distinguer la famille de noms ají dulce des lignées locales et documenter précisément la forme retenue.",
+      "supported": [
+        "définition encyclopédique large",
+        "un usage communautaire",
+        "ambiguïté d’identité désormais explicitement bornée"
+      ],
+      "exclude": [
+        "Aji Dulce traité comme une lignée unique",
+        "profil sensoriel ou performance",
+        "Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial."
+      ],
+      "rationale": "Le nom ají dulce reste un groupe de lignées caribéennes ; aucune accession ne relie encore sans ambiguïté les deux A4 au même cultivar.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "varietes/aji-fantasy-stripey",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Documenter la sélection Stripey sans mélanger les avis sur les formes blanche, crème et rayée.",
+      "supported": [
+        "sélectionneur et espèce déclarés",
+        "description de la forme rayée",
+        "témoignages distingués par forme"
+      ],
+      "exclude": [
+        "avis White Fantasy attribué à Stripey",
+        "stabilité non démontrée",
+        "performance universelle"
+      ],
+      "rationale": "La source du sélectionneur et les avis séparés permettent un brouillon prudent."
+    },
+    {
+      "path": "varietes/aji-largo",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Présenter l’accession péruvienne documentée et éviter de généraliser ses mesures à tous les Aji Largo.",
+      "supported": [
+        "accession, origine, espèce",
+        "SHU mesuré et radar sensoriel"
+      ],
+      "exclude": [
+        "toute lignée commerciale identique à l’accession",
+        "traits de culture non mesurés"
+      ],
+      "rationale": "Une source institutionnelle forte existe, mais pour une accession précise seulement."
+    },
+    {
+      "path": "varietes/aji-mango",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Montrer une lignée commercialement instable dont forme, force et goût varient selon la source.",
+      "supported": [
+        "espèce et obtention déclarées",
+        "témoignages contradictoires",
+        "instabilité rapportée"
+      ],
+      "exclude": [
+        "forme ou SHU canonique",
+        "profil mangue garanti"
+      ],
+      "rationale": "Le corpus est faible mais documente honnêtement l’absence de stabilité et les contradictions."
+    },
+    {
+      "path": "varietes/aji-mochero",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Construire une fiche complète sans confondre Aji Mochero chinense et Aji Limón baccatum.",
+      "supported": [
+        "observations répétées de production sur fenêtre",
+        "limites du setup",
+        "identité nominative, C. chinense, vallée de Moche et régions",
+        "fruit jaune à parfum citronné",
+        "port petit et productif annoncé"
+      ],
+      "exclude": [
+        "identité, goût et culture générale",
+        "production hivernale garantie",
+        "Les chiffres de force, hauteur et délai non mesurés restent absents."
+      ],
+      "rationale": "La source institutionnelle péruvienne complète les observations de culture déjà présentes et couvre enfin l’identité du cultivar.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "varietes/aji-norteno",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Présenter l’identité commerciale et les descriptions de goût en signalant la faiblesse de la traçabilité.",
+      "supported": [
+        "espèce et origine déclarées",
+        "quelques avis de culture et goût"
+      ],
+      "exclude": [
+        "origine certifiée",
+        "profil pomme verte universel",
+        "données de performance"
+      ],
+      "rationale": "Un semencier et quelques retours permettent seulement une fiche attribuée."
+    },
+    {
+      "path": "varietes/aribibi-gusano",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Documenter identité, origine, fruit et goût avant d’ajouter l’observation de fenêtre.",
+      "supported": [
+        "une saison complète sur fenêtre chez un cultivateur",
+        "observation nominative supplémentaire",
+        "doute taxonomique documenté"
+      ],
+      "exclude": [
+        "identité et traits généraux",
+        "performance généralisée",
+        "Conserver une fiche d’identité prudente tant qu’une accession ou une source primaire ne fixe pas la lignée."
+      ],
+      "rationale": "Le sujet est renforcé par une seconde description nominative, mais celle-ci confirme que l’espèce et l’identité restent incertaines.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "varietes/biquinho",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Présenter le type Biquinho et ses couleurs sans supposer que tous les vendeurs distribuent la même lignée.",
+      "supported": [
+        "espèce, forme, origine commerciale",
+        "faible piquant et usages déclarés"
+      ],
+      "exclude": [
+        "couleurs regroupées comme une lignée",
+        "SHU exact",
+        "histoire rurale non indépendante"
+      ],
+      "rationale": "Plusieurs producteurs convergent, mais aucune source institutionnelle ne fixe la lignée."
+    },
+    {
+      "path": "varietes/capsicum-eximium",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Présenter l’espèce sauvage par sa monographie, son aire, son habitat et ses liens avec C. pubescens.",
+      "supported": [
+        "taxonomie",
+        "distribution et altitude",
+        "morphologie",
+        "usages",
+        "hybridation et statut"
+      ],
+      "exclude": [
+        "tolérance au gel",
+        "conseils de culture issus de blogs"
+      ],
+      "rationale": "La monographie PhytoKeys et des études phylogénétiques couvrent directement l’espèce."
+    },
+    {
+      "path": "varietes/carolina-reaper",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Présenter la lignée commerciale, sa morphologie et sa réputation sans figer rendement, goût ou puissance.",
+      "supported": [
+        "identité courante",
+        "aspect",
+        "fourchettes commerciales",
+        "avis contradictoires"
+      ],
+      "exclude": [
+        "record ou SHU sans source officielle",
+        "rendement universel",
+        "goût consensuel"
+      ],
+      "rationale": "Le dossier est riche en communauté et vendeurs mais manque de source primaire officielle pour les affirmations fortes."
+    },
+    {
+      "path": "varietes/fatalii",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Présenter le type Fatalii, son origine rapportée et son profil sensoriel comme données attribuées.",
+      "supported": [
+        "espèce et origine courante",
+        "photos",
+        "fourchettes vendeurs",
+        "avis de goût"
+      ],
+      "exclude": [
+        "300 000 SHU comme valeur fixe",
+        "origine historique certaine",
+        "compact universel"
+      ],
+      "rationale": "Les sources sont surtout encyclopédiques, commerciales et communautaires."
+    },
+    {
+      "path": "varietes/habanada",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Raconter l’obtention sans piquant et séparer l’intention du sélectionneur des performances et goûts observés.",
+      "supported": [
+        "obtenteur Cornell",
+        "sélection sans piquant",
+        "identité chinense",
+        "avis sensoriels contradictoires"
+      ],
+      "exclude": [
+        "zéro SHU absolu",
+        "goût habanero garanti",
+        "année de sortie contradictoire"
+      ],
+      "rationale": "La source de l’obtenteur est directe, mais plusieurs traits restent commerciaux ou subjectifs."
+    },
+    {
+      "path": "varietes/habanero-mellow",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Identifier la lignée Mellow et distinguer sa photo, ses traits et son histoire du Habanero orange générique.",
+      "supported": [
+        "description du sélectionneur-vendeur",
+        "ambiguïté d’identité désormais explicitement bornée"
+      ],
+      "exclude": [
+        "photo générique comme preuve",
+        "origine, stabilité et performance",
+        "profil sensoriel indépendant",
+        "Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial."
+      ],
+      "rationale": "La recherche nominative reste dominée par le sélectionneur-vendeur ; aucune observation indépendante exploitable ne confirme encore cette lignée en développement.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "varietes/habanero-orange",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Présenter le type Habanero orange, son ancrage yucatèque, sa forme, ses usages et la variabilité de ses lignées.",
+      "supported": [
+        "dénomination officielle",
+        "espèce et zone",
+        "fourchette de piquant",
+        "usages et descriptions croisées",
+        "photos"
+      ],
+      "exclude": [
+        "tous Habanero orange assimilés à l’AOP",
+        "performance unique"
+      ],
+      "rationale": "Le texte officiel mexicain, des sources de conservation et plusieurs observations couvrent le cœur."
+    },
+    {
+      "path": "varietes/hungarian-sweet-wax",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Distinguer précisément la forme douce des nombreuses lignées Hungarian Wax piquantes.",
+      "supported": [
+        "deux descriptions de vendeurs convergentes",
+        "ambiguïté d’identité désormais explicitement bornée"
+      ],
+      "exclude": [
+        "identité variétale fixée",
+        "500 à 1 000 SHU comme mesure",
+        "origine historique",
+        "Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial."
+      ],
+      "rationale": "Les deux appellations commerciales Sweet Wax et Yellow Wax Sweet restent compatibles mais leur synonymie n’est pas établie par une autorité variétale.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "varietes/jalapeno",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Présenter le type Jalapeño et ses stades vert et rouge, tout en distinguant le type des cultivars particuliers.",
+      "supported": [
+        "production et récolte institutionnelles",
+        "usage et transformation",
+        "fourchette de piquant",
+        "observations communautaires"
+      ],
+      "exclude": [
+        "tous Jalapeños identiques",
+        "une date ou un rendement universel"
+      ],
+      "rationale": "Texas A&M apporte une base technique complétée par des sources culinaires et commerciales."
+    },
+    {
+      "path": "varietes/jalapeno-pot-a-peno",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Présenter ce F1 compact à partir de l’essai AAS et signaler les contradictions commerciales.",
+      "supported": [
+        "obtenteur et prix AAS",
+        "hauteur",
+        "précocité",
+        "forme et goût évalués"
+      ],
+      "exclude": [
+        "dimensions du vendeur contraires à AAS",
+        "semis toute l’année sans setup",
+        "photo générique comme cultivar"
+      ],
+      "rationale": "All-America Selections fournit un essai indépendant directement propre au cultivar."
+    },
+    {
+      "path": "varietes/lemon-drop-aji-limon",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Distinguer Ají Limón baccatum d’Ají Limo et rendre visibles les fortes divergences de goût et de SHU.",
+      "supported": [
+        "alias et espèce courants",
+        "photos",
+        "descriptions de goût",
+        "avis contradictoires"
+      ],
+      "exclude": [
+        "fourchette SHU unique",
+        "citron garanti",
+        "rendement généralisé"
+      ],
+      "rationale": "Le corpus est abondant mais surtout commercial et communautaire, avec des contradictions importantes."
+    },
+    {
+      "path": "varietes/mako-akokosrade",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Documenter identité, origine et traits avant d’intégrer les observations de fenêtre.",
+      "supported": [
+        "trois saisons sur fenêtre chez un cultivateur",
+        "fructification en petits pots",
+        "deux descriptions nominatives du fruit et du goût",
+        "origine ghanéenne et historique de collecte annoncé",
+        "observation indépendante du port"
+      ],
+      "exclude": [
+        "performance généralisée",
+        "identité, goût et histoire",
+        "Historique de collecte et espèce restent de grade communautaire ; aucun SHU précis."
+      ],
+      "rationale": "Une seconde voix indépendante complète le cultivateur longitudinal déjà présent.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "varietes/malawi-birds-eye",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Fixer l’identité du type Malawi Bird’s Eye et ses traits avant d’exploiter les journaux de fenêtre.",
+      "supported": [
+        "plusieurs saisons sur fenêtre chez un cultivateur",
+        "petits pots et vagues de récolte",
+        "catégorie locale Bird’s Eye/Mphiripiri reconnue au Malawi",
+        "morphologie petite, fine et pointue",
+        "usage agronomique national"
+      ],
+      "exclude": [
+        "origine, espèce, goût et piquant",
+        "preuve indépendante",
+        "Le nom reste un type local pouvant couvrir plusieurs lignées ; ne pas imposer une espèce ou un SHU unique."
+      ],
+      "rationale": "Une source publique malawite stabilise le type régional au-delà d’un seul cultivateur.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "varietes/naga-morich",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Établir l’identité, l’origine et la puissance de la lignée avec des sources de sélection ou de mesure.",
+      "supported": [
+        "photo",
+        "résumé encyclopédique",
+        "quelques avis de goût",
+        "existence et aire de l’indication géographique Naga Mircha",
+        "ancrage officiel au Nagaland"
+      ],
+      "exclude": [
+        "800 000 SHU comme valeur canonique",
+        "origine et stabilité",
+        "profil fumé universel",
+        "Ne pas confondre automatiquement Naga Morich, Naga Mircha, Bhut Jolokia et chaque sélection commerciale."
+      ],
+      "rationale": "Le registre GI fournit une source primaire pour le nom régional et son aire.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "varietes/numex-suave-orange",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Présenter l’obtention NMSU peu piquante et séparer les données de l’obtenteur des arômes vendeurs.",
+      "supported": [
+        "origine du lot",
+        "obtenteur",
+        "année de sortie",
+        "335 SHU dans la circulaire",
+        "espèce commerciale"
+      ],
+      "exclude": [
+        "900 SHU comme vérité unique",
+        "abricot-agrumes comme résultat scientifique"
+      ],
+      "rationale": "La circulaire institutionnelle de NMSU documente directement le cultivar."
+    },
+    {
+      "path": "varietes/peruvian-white-habanero",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Documenter identité, provenance, fruit et goût avant l’axe production sur fenêtre.",
+      "supported": [
+        "trois saisons de fenêtre et un contre-exemple de faible lumière",
+        "synonymes d’usage et morphologie nominative",
+        "origine péruvienne annoncée",
+        "profil secondaire à confronter au cultivateur existant"
+      ],
+      "exclude": [
+        "identité et traits généraux",
+        "aptitude garantie à la fenêtre",
+        "La fourchette SHU reste secondaire et ne vaut pas mesure de la lignée détenue."
+      ],
+      "rationale": "Une référence spécialisée nominative complète l’observation de culture déjà présente.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "varietes/pimiento-de-padron",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Distinguer le type Padrón de l’AOP Pemento de Herbón et expliquer récolte verte, usage et variabilité du piquant.",
+      "supported": [
+        "cahier des charges officiel",
+        "zone et écotypes",
+        "forme et récolte",
+        "usages et diversité commerciale"
+      ],
+      "exclude": [
+        "tout Padrón appelé Herbón",
+        "un fruit sur dix comme loi",
+        "SHU fixe"
+      ],
+      "rationale": "EUR-Lex et le ministère espagnol fournissent l’identité officielle, complétée par les producteurs."
+    },
+    {
+      "path": "varietes/prairie-fire",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Présenter le cultivar compact et ornemental, sa distinction RHS et ses limites de goût et rendement.",
+      "supported": [
+        "Award of Garden Merit",
+        "code de rusticité",
+        "port compact",
+        "aspect et piquant commerciaux",
+        "avis de culture"
+      ],
+      "exclude": [
+        "centaines de fruits garanties",
+        "70 000 SHU fixe",
+        "identification des ornementaux similaires"
+      ],
+      "rationale": "La RHS apporte une validation institutionnelle propre au cultivar."
+    },
+    {
+      "path": "varietes/quickfire",
+      "verdict": "ready-to-draft",
+      "ux_goal": "Présenter le F1 compact à partir du concours AAS et arbitrer les contradictions des vendeurs.",
+      "supported": [
+        "obtenteur",
+        "statut AAS 2022",
+        "hauteur, cycle, fruits et usage",
+        "absence de tuteur"
+      ],
+      "exclude": [
+        "espèce frutescens du vendeur",
+        "récolte toute l’année sans conditions",
+        "durée fixe"
+      ],
+      "rationale": "La fiche AAS et l’obtenteur documentent directement ce cultivar récent."
+    },
+    {
+      "path": "varietes/rocotillo",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Identifier la lignée Rocotillo sans la confondre avec Rocoto ou un type générique.",
+      "supported": [
+        "photo générique de C. pubescens",
+        "ambiguïté d’identité désormais explicitement bornée"
+      ],
+      "exclude": [
+        "photo attribuée au cultivar",
+        "espèce, origine, goût et performance",
+        "Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial."
+      ],
+      "rationale": "Rocotillo désigne au moins un type caribéen chinense et un type baccatum sud-américain ; le dossier ne fixe pas lequel illustre la fiche A4.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "varietes/rocoto-arequipa",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Présenter l’Arequipa Giant comme lignée commerciale dans la diversité mesurée des rocotos péruviens.",
+      "supported": [
+        "espèce et origine commerciales",
+        "étendue morphologique régionale",
+        "fourchettes vendeurs"
+      ],
+      "exclude": [
+        "mesures des 78 accessions attribuées au cultivar",
+        "tolérance au froid ou taille géante garanties"
+      ],
+      "rationale": "L’étude régionale est forte mais ne caractérise pas explicitement la lignée commerciale Arequipa Giant."
+    },
+    {
+      "path": "varietes/rocoto-canario",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Documenter le cultivar Canario lui-même, pas seulement l’espèce C. pubescens.",
+      "supported": [
+        "fort corpus sur l’espèce et le froid non gélif",
+        "un témoignage de goût propre au cultivar",
+        "ambiguïté d’identité désormais explicitement bornée"
+      ],
+      "exclude": [
+        "traits d’espèce attribués à Canario",
+        "rusticité au gel",
+        "précocité ou fruit non sourcés",
+        "Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial."
+      ],
+      "rationale": "Canario décrit couramment un rocoto jaune ; la documentation trouvée ne fixe pas une lignée unique au-delà de ce type.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "varietes/rocoto-mini-red",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Fixer l’identité et les traits de Mini Red avec une source propre au cultivar.",
+      "supported": [
+        "fiche vendeur",
+        "contexte d’espèce",
+        "un avis négatif",
+        "ambiguïté d’identité désormais explicitement bornée"
+      ],
+      "exclude": [
+        "photo générique",
+        "traits de froid comme propres au cultivar",
+        "goût universel",
+        "Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial."
+      ],
+      "rationale": "Mini Red demeure un nom descriptif de commerce sans accession ni mainteneur identifié.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "varietes/rocoto-peru",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Identifier précisément Rocoto Peru avant d’exploiter son observation exceptionnelle en lumière naturelle.",
+      "supported": [
+        "une série détaillée en cellier vitré",
+        "nouaison et maturation observées",
+        "réserves sur éclairage",
+        "ambiguïté d’identité désormais explicitement bornée"
+      ],
+      "exclude": [
+        "identité, origine et traits généraux",
+        "production hivernale dans une pièce ordinaire",
+        "Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial."
+      ],
+      "rationale": "Rocoto Peru est un nom géographique générique et non une identité de cultivar suffisamment stable.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "varietes/rocoto-turbo-pube",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Trouver une source propre à Turbo Pube et distinguer cette lignée des autres rocotos.",
+      "supported": [
+        "contexte général C. pubescens",
+        "description nominative, espèce, couleur et origine annoncées",
+        "morphologie du fruit et du plant selon le semencier"
+      ],
+      "exclude": [
+        "photo générique",
+        "traits de l’espèce attribués au cultivar",
+        "identité commerciale",
+        "Tous les chiffres vendeurs restent niveau D et doivent être attribués comme tels."
+      ],
+      "rationale": "Une fiche nominative décrit enfin Turbo Pube ; elle suffit à une fiche courte attribuée, pas à des performances universelles.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "varietes/serrano",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Documenter le type Serrano par une source agronomique ou patrimoniale et distinguer ses cultivars.",
+      "supported": [
+        "photo",
+        "fourchette secondaire",
+        "quelques avis communautaires",
+        "ambiguïté d’identité désormais explicitement bornée"
+      ],
+      "exclude": [
+        "identité historique",
+        "rendement et goût généralisés",
+        "SHU fixe",
+        "Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial."
+      ],
+      "rationale": "Le type serrano est bien documenté, mais le dossier ne fixe pas la sélection précise montrée par l’A4 ; une fiche de type reste possible, pas une lignée unique.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "varietes/siberian-indoor-pepper",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Présenter les descriptions commerciales convergentes et leurs contradictions, sans valider la légende de fructification hivernale.",
+      "supported": [
+        "alias commercial",
+        "espèce, port et forme déclarés",
+        "recommandation intérieure par trois vendeurs"
+      ],
+      "exclude": [
+        "tolérance à faible lumière prouvée",
+        "récolte en soixante jours",
+        "aptitude au séchage contradictoire"
+      ],
+      "rationale": "Le dossier permet une fiche commerciale attribuée, mais aucune preuve indépendante de performance."
+    },
+    {
+      "path": "varietes/starfish",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Présenter le type brésilien en étoile en gardant visibles les contradictions de piquant et de taille.",
+      "supported": [
+        "espèce et forme",
+        "origine commerciale",
+        "goût pomme rapporté par plusieurs cultivateurs"
+      ],
+      "exclude": [
+        "non-piquant et 20 000 SHU simultanément",
+        "trois à quatre mètres comme règle",
+        "photo Bishop’s Crown comme cultivar exact"
+      ],
+      "rationale": "Plusieurs sources convergent sur la forme et le goût mais divergent fortement sur les traits mesurables."
+    },
+    {
+      "path": "varietes/starfish-yellow",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Établir l’identité de la forme Yellow séparément du type Bishop’s Crown générique.",
+      "supported": [
+        "une image d’un type proche",
+        "observation nominative et caractères candidats",
+        "preuve explicite du risque d’étiquetage ou de phénotype erroné"
+      ],
+      "exclude": [
+        "image comme preuve variétale",
+        "espèce, origine, piquant et goût",
+        "Ne pas rédiger une identité stable depuis cette seule observation."
+      ],
+      "rationale": "La source communautaire renforce surtout l’honnêteté : son auteur reconnaît que le matériel illustré pourrait ne pas être la vraie Yellow.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "varietes/sugar-rush-peach",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Présenter l’obtention ouverte et le profil sensoriel réputé sans figer une population encore variable.",
+      "supported": [
+        "sélectionneur rapporté",
+        "espèce et origine commerciale",
+        "photos",
+        "avis sensoriels convergents"
+      ],
+      "exclude": [
+        "profil pêche garanti",
+        "stabilité et performance universelles",
+        "SHU fixe"
+      ],
+      "rationale": "Le corpus commercial et communautaire est cohérent mais sans source institutionnelle de caractérisation."
+    },
+    {
+      "path": "varietes/t-rex",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Établir obtenteur, parenté et stabilité de chaque couleur avant de les regrouper en lignée.",
+      "supported": [
+        "présence commerciale de plusieurs formes",
+        "parenté répétée par des vendeurs",
+        "ambiguïté d’identité désormais explicitement bornée"
+      ],
+      "exclude": [
+        "1,2 à 1,5 million SHU non mesuré",
+        "obtenteur non confirmé",
+        "toutes couleurs comme une même population fixée",
+        "Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial."
+      ],
+      "rationale": "T-Rex recouvre plusieurs couleurs et sélections commerciales ; aucun obtenteur primaire ni pedigree stabilisé n’a été retrouvé.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "varietes/thai-hot",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Définir la lignée Thai Hot plutôt qu’un ensemble générique de piments thaïs ou bird’s eye.",
+      "supported": [
+        "photo de type",
+        "descriptions secondaires de goût",
+        "ambiguïté d’identité désormais explicitement bornée"
+      ],
+      "exclude": [
+        "bird’s eye assimilé à Thai Hot",
+        "espèce et performance",
+        "profil unique",
+        "Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial."
+      ],
+      "rationale": "Thai Hot reste une appellation de groupe utilisée pour plusieurs piments annuum asiatiques distincts.",
+      "reinforced": "2026-10-16"
+    },
+    {
+      "path": "varietes/trinidad-perfume",
+      "verdict": "ready-with-limits",
+      "ux_goal": "Présenter la lignée douce de Trinidad et séparer descriptions vendeurs et dégustations indépendantes.",
+      "supported": [
+        "espèce, origine et faible piquant déclarés",
+        "photo propre au cultivar",
+        "avis sensoriels"
+      ],
+      "exclude": [
+        "zéro SHU absolu",
+        "notes melon-concombre-fumée comme consensus",
+        "performance"
+      ],
+      "rationale": "Plusieurs producteurs et une photo propre convergent, mais l’identité n’est pas institutionnellement documentée."
+    },
+    {
+      "path": "varietes/wild-purple-guatemala",
+      "verdict": "needs-more-sources",
+      "ux_goal": "Confirmer la collecte, l’identité taxonomique et la stabilité de cette lignée sauvage commercialisée.",
+      "supported": [
+        "description d’un seul sélectionneur-vendeur",
+        "ambiguïté d’identité désormais explicitement bornée"
+      ],
+      "exclude": [
+        "origine de collecte comme vérifiée",
+        "heirloom ou espèce comme établies",
+        "traits de culture",
+        "Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial."
+      ],
+      "rationale": "L’inscription variétale européenne trouvée confirme le nom, mais la page officielle n’était pas lisible automatiquement et ne fournit pas encore les caractères de la lignée.",
+      "reinforced": "2026-10-16"
+    }
+  ],
+  "reinforced": "2026-10-16",
+  "reinforcement_scope": "Réouverture des 51 sujets needs-more-sources : sources institutionnelles/primaires ajoutées quand disponibles ; ambiguïtés variétales conservées comme limites explicites."
 }

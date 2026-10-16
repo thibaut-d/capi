@@ -34,3 +34,18 @@ fiche, avec la valeur proposée pour `traits.frostTolerance` et le bloc `evidenc
 tuent ; le « −5 °C » est une affirmation de publication, Pikantista mesure −0,8 °C ; Gao 2022 confirme
 la tolérance au froid non gélif à 4 °C). Aucune source ne distingue ce cultivar des autres rocotos
 face au gel.
+
+<!-- source-reinforcement-2026-10-16:start -->
+
+## Renforcement documentaire — 2026-10-16
+
+- [CoqHot — Rocoto Turbo Pube](https://www.coqhot.com/en/produit/piment-rocoto-turbo-pube/) — niveau **D**
+  · Droits : **inspiration seule**
+  · Lu le 2026-10-16
+  · Ce qu’on y prend : fiche nominative : C. pubescens, origine annoncée Équateur, fruit orange et caractères vendeurs.
+
+**Conclusion d’audit :** Une fiche nominative décrit enfin Turbo Pube ; elle suffit à une fiche courte attribuée, pas à des performances universelles.
+
+**Limite conservée :** Tous les chiffres vendeurs restent niveau D et doivent être attribués comme tels.
+
+<!-- source-reinforcement-2026-10-16:end -->

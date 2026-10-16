@@ -21,3 +21,15 @@ dossier gel de la lignée dans [rocoto-canario/sources.md](../rocoto-canario/sou
 (`frostTolerance = light`, grade B) ; si c'est un *C. chinense* ou *baccatum* (plusieurs vendeurs
 appellent « Rocotillo » un petit piment en forme de chapeau), `frostTolerance = none`. Aucune source
 propre à Rocotillo sur le gel.
+
+<!-- source-reinforcement-2026-10-16:start -->
+
+## Renforcement documentaire — 2026-10-16
+
+- **Recherche nominative multi-source, 2026-10-16** — aucune nouvelle source indépendante suffisamment précise n’a été retenue ; ce résultat négatif borne l’identité au lieu de la compléter par analogie.
+
+**Conclusion d’audit :** Rocotillo désigne au moins un type caribéen chinense et un type baccatum sud-américain ; le dossier ne fixe pas lequel illustre la fiche A4.
+
+**Limite conservée :** Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial.
+
+<!-- source-reinforcement-2026-10-16:end -->

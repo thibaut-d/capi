@@ -63,3 +63,18 @@ Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../
 Règles : jamais « produit en hiver » à partir d'une recommandation de vendeur ; « fruits mûrs en décembre » ≠ nouaison hivernale ; une fenêtre est un budget lumineux (orientation, heures de soleil direct, latitude, saison) — le verdict est celui du moteur pour le setup de l'utilisateur, la preuve ci-dessus est ce qu'il a le droit d'afficher comme « observé ».
 
 <!-- window-production:end -->
+
+<!-- source-reinforcement-2026-10-16:start -->
+
+## Renforcement documentaire — 2026-10-16
+
+- [PROMPERÚ — Peruvian Capsicum](https://repositorio.promperu.gob.pe/bitstream/handle/20.500.14152/1503/Pimientos%20y%20ajies%20ingles%20Julio%2016.pdf?isAllowed=y&sequence=1) — niveau **B**
+  · Droits : **inspiration seule**
+  · Lu le 2026-10-16
+  · Ce qu’on y prend : anatomie placenta/graines/péricarpe, diversité péruvienne, rocoto et ají mochero.
+
+**Conclusion d’audit :** La source institutionnelle péruvienne complète les observations de culture déjà présentes et couvre enfin l’identité du cultivar.
+
+**Limite conservée :** Les chiffres de force, hauteur et délai non mesurés restent absents.
+
+<!-- source-reinforcement-2026-10-16:end -->

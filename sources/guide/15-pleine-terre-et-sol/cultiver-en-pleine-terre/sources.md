@@ -21,3 +21,23 @@ tableau avantages/inconvénients avec des vrais chiffres de rendement plutôt qu
 Cette page reste la moins bien couverte de la campagne : la comparaison directe « même variété, même
 saison, pot vs pleine terre » n'a pas été trouvée en climat tempéré à été court — piste à approfondir
 dans une prochaine recherche ciblée sur les contenants.
+
+<!-- source-reinforcement-2026-10-16:start -->
+
+## Renforcement documentaire — 2026-10-16
+
+- [University of Nebraska–Lincoln Extension — Growing Peppers in Home Gardens](https://extensionpubs.unl.edu/publication/g1879/2008/pdf/view/g1879-2008.pdf) — niveau **B**
+  · Droits : **inspiration seule**
+  · Lu le 2026-10-16
+  · Ce qu’on y prend : calendrier relatif au repiquage, lumière des semis, sol et conduite générale.
+
+- [Utah State University Extension — How to Grow Peppers in Your Garden](https://extension.usu.edu/yardandgarden/research/peppers-in-the-garden) — niveau **B**
+  · Droits : **inspiration seule**
+  · Lu le 2026-10-16
+  · Ce qu’on y prend : implantation, sol, fertilisation, irrigation et conduite du piment au jardin.
+
+**Conclusion d’audit :** Deux guides universitaires permettent une comparaison centrée sur les décisions utilisateur.
+
+**Limite conservée :** Écarter les rendements transposés et les dates fixes hors climat des sources.
+
+<!-- source-reinforcement-2026-10-16:end -->

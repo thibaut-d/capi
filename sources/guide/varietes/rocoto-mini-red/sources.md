@@ -39,3 +39,15 @@ face au gel.
 
 Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
 - [2018: Welche Sorten waren top und welche ein Flop?](https://chili-pepper.de/threads/2018-welche-sorten-waren-top-und-welche-ein-flop.783/) — Chili-Pepper.de (inspiration seule) : Christopher84 (flop) « Mini Rocoto — Mies säuerlicher Geschmack » (« Mini Rocoto » du commerce).
+
+<!-- source-reinforcement-2026-10-16:start -->
+
+## Renforcement documentaire — 2026-10-16
+
+- **Recherche nominative multi-source, 2026-10-16** — aucune nouvelle source indépendante suffisamment précise n’a été retenue ; ce résultat négatif borne l’identité au lieu de la compléter par analogie.
+
+**Conclusion d’audit :** Mini Red demeure un nom descriptif de commerce sans accession ni mainteneur identifié.
+
+**Limite conservée :** Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial.
+
+<!-- source-reinforcement-2026-10-16:end -->

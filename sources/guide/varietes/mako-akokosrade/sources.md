@@ -47,3 +47,23 @@ Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../
 Règles : jamais « produit en hiver » à partir d'une recommandation de vendeur ; « fruits mûrs en décembre » ≠ nouaison hivernale ; une fenêtre est un budget lumineux (orientation, heures de soleil direct, latitude, saison) — le verdict est celui du moteur pour le setup de l'utilisateur, la preuve ci-dessus est ce qu'il a le droit d'afficher comme « observé ».
 
 <!-- window-production:end -->
+
+<!-- source-reinforcement-2026-10-16:start -->
+
+## Renforcement documentaire — 2026-10-16
+
+- [Pepper Diaries — Mako Akokosrade Pepper Review](https://pepperdiaries.com/mako-akokosrade-pepper-review/) — niveau **E**
+  · Droits : **inspiration seule**
+  · Lu le 2026-10-16
+  · Ce qu’on y prend : observation indépendante du fruit, du port et du profil sensoriel.
+
+- [Spicemad — Mako Akokosrade](https://www.spicemad.com/p/mako-akokosrade.html) — niveau **E**
+  · Droits : **inspiration seule**
+  · Lu le 2026-10-16
+  · Ce qu’on y prend : historique de collecte annoncé, origine ghanéenne, morphologie et usage.
+
+**Conclusion d’audit :** Une seconde voix indépendante complète le cultivateur longitudinal déjà présent.
+
+**Limite conservée :** Historique de collecte et espèce restent de grade communautaire ; aucun SHU précis.
+
+<!-- source-reinforcement-2026-10-16:end -->
