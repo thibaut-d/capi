@@ -1,0 +1,32 @@
+{
+  "id": "dwc",
+  "domain": "14-hydroponie",
+  "title": { "fr": "DWC : racines dans l’eau oxygénée" },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu comprendras le DWC et les contrôles qui gardent des racines immergées en vie." },
+  "body": [
+    { "kind": "stepFlow", "items": [
+      { "fr": "Le plant tient dans un panier au-dessus du réservoir." },
+      { "fr": "Les racines plongent dans la solution nutritive." },
+      { "fr": "Une pompe envoie de l’air dans un diffuseur." },
+      { "fr": "Les bulles renouvellent l’oxygène autour des racines." }
+    ] },
+    { "kind": "keyPoints", "items": [
+      { "fr": "RÉSERVOIR · Opaque pour limiter la lumière dans l’eau" },
+      { "fr": "AIR · Pompe et diffuseur en fonctionnement" },
+      { "fr": "SUIVI · Niveau d’eau et solution nutritive contrôlés" }
+    ] },
+    { "kind": "doDont", "do": [
+      { "fr": "Prévois l’accès au réservoir pour le surveiller." },
+      { "fr": "Dimensionne l’aération et le volume pour la plante adulte." }
+    ], "dont": [
+      { "fr": "Ne laisse pas la lumière atteindre la solution." },
+      { "fr": "Ne suppose pas qu’un petit montage pour laitue convient sans adaptation à un piment chargé." }
+    ] },
+    { "kind": "callout", "text": { "fr": "En DWC, une panne d’aération touche directement les racines immergées. La continuité de l’air est une fonction vitale du système." } }
+  ],
+  "related": [],
+  "tags": ["hydroponie", "dwc", "oxygenation"]
+}

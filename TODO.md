@@ -342,9 +342,11 @@ recommencer ni déplacer deux fois la même image.
     achevées en parallèle par une autre session). Le 2026-10-16, les 51 sujets faibles ont tous été
     repris : ajout de sources institutionnelles ou primaires quand elles existaient et consignation
     explicite des ambiguïtés de lignée dans les autres cas. Cette passe rend 38 sujets supplémentaires
-    exploitables (13 prêts à rédiger et 25 prêts avec limites). La file qualifiée compte donc 56 sujets
-    prêts à rédiger au total, 73 prêts avec limites, 2 qui ne permettent encore qu’une comparaison
-    attribuée de produits et seulement 13 qui exigent toujours des sources nominatives. Les questions
+    exploitables (13 prêts à rédiger et 25 prêts avec limites). Les 13 sujets prêts issus de ce
+    renforcement ont été publiés le 2026-10-16 : 12 pages de guide et la fiche Aji Mochero. La file
+    actuelle compte donc 58 pages publiées à comparer, aucun sujet prêt à rédiger, 73 prêts avec
+    limites, 2 qui ne permettent encore qu’une comparaison attribuée de produits et seulement 13 qui
+    exigent toujours des sources nominatives. Les questions
     utilisateur, périmètres soutenus
     et affirmations A4 à exclure sont consignés dans
     [draft-card-first-batch-source-audit.json](docs/content/draft-card-first-batch-source-audit.json),

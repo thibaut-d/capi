@@ -1,0 +1,33 @@
+{
+  "id": "goutte-a-goutte",
+  "domain": "08-eau-et-arrosage",
+  "title": { "fr": "Goutte-à-goutte" },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu installeras un goutte-à-goutte et vérifieras l’eau réellement reçue par chaque racine." },
+  "body": [
+    { "kind": "stepFlow", "items": [
+      { "fr": "Une réserve ou une arrivée d’eau alimente le tuyau principal." },
+      { "fr": "Chaque goutteur apporte l’eau près de la zone racinaire." },
+      { "fr": "Le substrat répartit l’eau autour des racines." },
+      { "fr": "Le drainage évacue l’excédent." }
+    ] },
+    { "kind": "keyPoints", "items": [
+      { "fr": "EAU CIBLÉE · Au pied de chaque plante" },
+      { "fr": "RÉGULARITÉ · Apports fractionnables" },
+      { "fr": "AUTOMATISATION · Programmateur possible" }
+    ] },
+    { "kind": "doDont", "do": [
+      { "fr": "Mesure le débit réel de plusieurs goutteurs." },
+      { "fr": "Vérifie jusqu’où le substrat est humide." },
+      { "fr": "Adapte la durée à la météo, au pot et à la plante." }
+    ], "dont": [
+      { "fr": "Ne suppose pas que tous les goutteurs donnent le même volume." },
+      { "fr": "Ne garde pas une durée fixe toute la saison." }
+    ] },
+    { "kind": "callout", "text": { "fr": "Un système automatique distribue l’eau ; il ne mesure pas seul les besoins de la plante." } }
+  ],
+  "related": [],
+  "tags": ["arrosage", "irrigation", "goutte-a-goutte"]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "quand-semer",
+  "domain": "01-bases",
+  "title": { "fr": "Quand semer ?" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu calculeras ton semis à rebours depuis la plantation, sans dépendre d’un mois fixe." },
+  "body": [
+    { "kind": "text", "text": { "fr": "Pars de la date où ton plant pourra rester dehors sans risque de gel. Compte environ huit semaines en arrière : c’est un repère, pas une date universelle." } },
+    { "kind": "stepFlow", "items": [
+      { "fr": "Repère la fin habituelle des gelées chez toi." },
+      { "fr": "Prévois la plantation quand le sol et les nuits se sont réchauffés." },
+      { "fr": "Compte environ huit semaines en arrière pour le semis." },
+      { "fr": "Ajuste selon la vitesse de la variété et ton installation intérieure." }
+    ] },
+    { "kind": "doDont", "do": [
+      { "fr": "Garde assez de lumière et de place pour les plants en attente." }
+    ], "dont": [
+      { "fr": "Ne copie pas un mois de semis prévu pour une autre région." },
+      { "fr": "Ne sème pas très tôt si tu ne peux pas garder les plants en bonnes conditions." }
+    ] },
+    { "kind": "callout", "text": { "fr": "Huit semaines est un point de départ. Le gel, la température du sol, la variété et ton setup décident de la vraie date." } }
+  ],
+  "related": [],
+  "tags": ["semis", "calendrier", "gel"]
+}

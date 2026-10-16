@@ -1,0 +1,161 @@
+{
+  "id": "aji-mochero",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": { "fr": "Aji Mochero" },
+  "subtitle": { "fr": "Un piment traditionnel de la région de Moche, au nord du Pérou" },
+  "tagline": { "fr": "Des fruits mûrs ont été observés derrière une fenêtre, même en pot de 5 litres." },
+  "highlights": [
+    { "icon": "window", "text": { "fr": "Floraison, nouaison et fruits mûrs observés sans LED" } }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "ease": {
+      "score": 3,
+      "label": { "fr": "Demande de l'attention ~" },
+      "why": { "fr": "3~ — Demande de l'attention · espèce chinense (3)" },
+      "grade": "E",
+      "caveat": { "fr": "note d'espèce (~)" },
+      "estimated": false
+    },
+    "smallContainer": {
+      "score": 4,
+      "label": { "fr": "Petit pot" },
+      "why": { "fr": "4 — Petit pot · fruits mûrs en 5 L (Spicemad)" },
+      "grade": "B",
+      "caveat": { "fr": "plus petit pot vu (4 L) sans fruits mûrs documentés" },
+      "estimated": false
+    },
+    "pruning": {
+      "score": 3,
+      "label": { "fr": "Tolère la coupe ~" },
+      "why": { "fr": "3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits small)" },
+      "grade": "D",
+      "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété" },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": { "fr": "Vert → jaune" },
+      "tags": ["yellow"],
+      "sequence": ["green", "yellow"]
+    },
+    "sizeCm": {
+      "text": { "fr": "2 à 3 cm" },
+      "range": [2, 3]
+    },
+    "shape": {
+      "text": { "fr": "Rond à forme de goutte" },
+      "tags": ["round"]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "evidence": {
+    "windowProduction": {
+      "grade": "B",
+      "events": ["F", "N", "G", "M"],
+      "winterEvidence": "newFruitSet",
+      "observations": [
+        "obs-aji-mochero-spicemad-2019",
+        "obs-aji-mochero-spicemad-2020",
+        "obs-aji-mochero-spicemad-2020-aug",
+        "obs-aji-mochero-spicemad-2021",
+        "obs-aji-mochero-spicemad-2023",
+        "obs-limon-chinense-mph"
+      ],
+      "caveat": { "fr": "Cinq saisons chez un cultivateur et une plante hivernée chez un second ; la nouaison hivernale repose sur une déclaration générale." }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": { "fr": "Moche, région de La Libertad, Pérou." }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      { "id": "tummelsta", "role": "producer", "url": "https://tummelstachili.com/capsicum-chinense/aji-mochero/", "seen": "2026-09-22" },
+      { "id": "chilibaron", "role": "producer", "url": "https://chilibaron.ch/produkt/aji-mochero-chilisamen-2/", "seen": "2026-09-22" },
+      { "id": "svenskafron", "role": "producer", "url": "https://xn--svenskafrn-mcb.se/produkt/aji-mochero/", "seen": "2026-09-22" },
+      { "id": "gorol", "role": "producer", "url": "https://www.gorolchilli.cz/eshop/aji-mochero-iso", "seen": "2026-09-22" }
+    ],
+    "tier": "common"
+  },
+  "forms": [],
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "PROMPERÚ — Peruvian Capsicum",
+      "url": "https://repositorio.promperu.gob.pe/bitstream/handle/20.500.14152/1503/Pimientos%20y%20ajies%20ingles%20Julio%2016.pdf?isAllowed=y&sequence=1",
+      "supports": ["subtitle", "identity", "chili.species"]
+    },
+    {
+      "title": "Tummelsta Chili — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-chinense/aji-mochero/",
+      "supports": ["market.suppliers", "fruit", "chili.species"]
+    },
+    {
+      "title": "Chilibaron — fiche semence",
+      "url": "https://chilibaron.ch/produkt/aji-mochero-chilisamen-2/",
+      "supports": ["market.suppliers"]
+    },
+    {
+      "title": "Svenska Frön — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aji-mochero/",
+      "supports": ["market.suppliers"]
+    },
+    {
+      "title": "Gorol Chilli — fiche semence",
+      "url": "https://www.gorolchilli.cz/eshop/aji-mochero-iso",
+      "supports": ["market.suppliers"]
+    },
+    {
+      "title": "Spicemad — growLog, juillet 2019",
+      "url": "https://www.spicemad.com/2019/07/chilli-plant-update-25th-july-2019.html",
+      "supports": ["tagline", "highlights", "evidence.windowProduction"]
+    },
+    {
+      "title": "Spicemad — growLog, mai 2020",
+      "url": "https://www.spicemad.com/2020/05/",
+      "supports": ["tagline", "highlights", "evidence.windowProduction"]
+    },
+    {
+      "title": "Spicemad — growLog, août 2020",
+      "url": "https://www.spicemad.com/2020/08/chilli-plant-update-15th-august-2020.html",
+      "supports": ["tagline", "highlights", "evidence.windowProduction"]
+    },
+    {
+      "title": "Spicemad — growLog, août 2021",
+      "url": "https://www.spicemad.com/2021/08/chilli-plant-update-4th-august-2021.html",
+      "supports": ["evidence.windowProduction"]
+    },
+    {
+      "title": "Spicemad — growLog, septembre 2023",
+      "url": "https://www.spicemad.com/2023/09/",
+      "supports": ["evidence.windowProduction"]
+    },
+    {
+      "title": "mph — culture sur fenêtre, 2015",
+      "url": "https://www.chiliforum.hot-pain.de/threads/neulingshilfe-tageslichtanbau-2015.24276/page-10",
+      "supports": ["evidence.windowProduction"]
+    },
+    {
+      "title": "mph et D.B. — Limón chinense en intérieur",
+      "url": "https://chili-pepper.de/threads/aromatische-chili-fuer-das-zimmer.1066/",
+      "supports": ["evidence.windowProduction"]
+    },
+    {
+      "title": "Clef, BioJolokia, mph et Germon — variété de fenêtre",
+      "url": "https://chiliforum.hot-pain.de/threads/welche-sorte-ist-besonders-gut-fuer-die-fensterbank.16466/",
+      "supports": ["evidence.windowProduction"]
+    }
+  ]
+}

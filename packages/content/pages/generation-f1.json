@@ -1,0 +1,29 @@
+{
+  "id": "generation-f1",
+  "domain": "26-reproduction-bouturage-hybridation",
+  "title": { "fr": "Génération F1" },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu comprendras ce que signifie F1 et pourquoi ses graines ne reproduisent pas fidèlement l’hybride." },
+  "body": [
+    { "kind": "stepFlow", "items": [
+      { "fr": "Deux parents sélectionnés sont croisés." },
+      { "fr": "Leurs graines donnent la première génération : F1." },
+      { "fr": "Les plantes F1 sont généralement homogènes pour les caractères sélectionnés." },
+      { "fr": "Leurs graines donnent une F2 où les caractères se recombinent." }
+    ] },
+    { "kind": "text", "text": { "fr": "Un hybride F1 peut montrer une vigueur hybride, mais ce n’est pas automatique pour chaque caractère. Son intérêt vient surtout d’une combinaison précise de deux parents." } },
+    { "kind": "doDont", "do": [
+      { "fr": "Achète de nouvelles graines F1 si tu veux retrouver la même combinaison." },
+      { "fr": "Sème la descendance si tu veux observer et sélectionner sa diversité." }
+    ], "dont": [
+      { "fr": "Ne confonds pas hybride F1 et OGM." },
+      { "fr": "Ne suppose pas qu’un F1 est stérile." },
+      { "fr": "N’attends pas une copie fidèle en F2." }
+    ] },
+    { "kind": "callout", "text": { "fr": "F1 décrit une génération issue d’un croisement contrôlé. Il ne décrit ni une espèce, ni une méthode de modification génétique." } }
+  ],
+  "related": [],
+  "tags": ["reproduction", "hybride", "f1"]
+}
