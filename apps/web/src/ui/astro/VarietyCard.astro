@@ -63,11 +63,16 @@ const Title = level === 3 ? 'h3' : 'h2';
       </Title>
       {kicker && <p class="vcard__kicker">{kicker}</p>}
       {tier && <p><span class={tierTag ? `status status--${tierTag}` : 'status'}>{tier}</span></p>}
-      {compareLabel && dataId && <button class="vcard__compare" type="button" data-compare={dataId} data-compare-name={name}>{compareLabel}</button>}
-      {dataId && crop && <span class="vcard__seeds" data-slot="seeds" data-variety-id={dataId} data-crop={crop}></span>}
       <span class="vcard__home" data-slot="home"></span>
     </div>
   </div>
+
+  {((compareLabel && dataId) || (dataId && crop)) && (
+    <div class="vcard__actions">
+      {compareLabel && dataId && <button class="vcard__compare" type="button" data-compare={dataId} data-compare-name={name}>{compareLabel}</button>}
+      {dataId && crop && <span class="vcard__seeds" data-slot="seeds" data-variety-id={dataId} data-crop={crop}></span>}
+    </div>
+  )}
 
   {scores.map((s) => (
     <RatingRow
