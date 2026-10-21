@@ -15,7 +15,7 @@ type Translate = (key: UiKey) => string;
 type Icon = { icon: string; text: string };
 type Score = { icon: string; label: string; value: number; outOf: string; locale: string; note?: string; tilde?: boolean };
 type Credit = { creditLabel: string; creditHref: string; creditTitle: string };
-type Picture = { image: string; imageAlt: string; imageWidth: number; imageHeight: number };
+type Picture = { image: string; imageAlt: string; imageWidth: number; imageHeight: number; imageKindLabel?: string };
 
 /** Ce qu'il faut pour habiller une carte : la langue, les libellés, la culture, les images. */
 export type CardContext = {
@@ -48,7 +48,8 @@ const common = (v: Variety, ctx: CardContext) => {
 
   const entry = card.heroImage ? images.find((i) => i.path === card.heroImage) : undefined;
   const picture: Partial<Picture> = entry
-    ? { image: `/images/varieties/${entry.path}`, imageAlt: pick(entry.alt, lang), imageWidth: entry.width, imageHeight: entry.height }
+    ? { image: `/images/varieties/${entry.path}`, imageAlt: pick(entry.alt, lang), imageWidth: entry.width, imageHeight: entry.height,
+        ...(entry.license === 'generated' ? { imageKindLabel: T('licenseGenerated') } : {}) }
     : {};
   // Pastille CC : un lien vers la page du fichier, son nom accessible dit l'auteur et la licence.
   const licenseKey = entry ? LICENSE_KEY[entry.license] : undefined;

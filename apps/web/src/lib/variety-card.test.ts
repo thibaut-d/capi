@@ -76,6 +76,18 @@ const pepperX = {
 const ctx: CardContext = { lang: 'fr', T: t('fr'), crop, images };
 const texts = (facts: { text: string }[]) => facts.map((f) => f.text);
 
+it('identifie les illustrations générées dans les trois densités, sans attribuer ce statut aux photos', () => {
+  const generated: ImageEntry = { path: images[0]!.path, alt: { fr: 'Illustration botanique' },
+    license: 'generated', author: 'Brindilo', prompt: 'Rameau botanique', width: 960, height: 1200 };
+  for (const project of [varietyCardProps, varietyCardCompactProps, varietySummaryProps]) {
+    const props = project(reaper, { ...ctx, images: [generated] });
+    expect(props.imageKindLabel).toBe('Image générée');
+    expect(project(reaper, ctx).imageKindLabel).toBeUndefined();
+    expect(project(reaper, { ...ctx, lang: 'en', T: t('en'), images: [generated] }).imageKindLabel).toBe('Generated image');
+  }
+  expect(varietyCardProps(reaper, { ...ctx, images: [generated] }).creditHref).toBeUndefined();
+});
+
 describe('varietyCardProps (carte pleine)', () => {
   const props = varietyCardProps(reaper, ctx);
 

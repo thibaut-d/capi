@@ -87,6 +87,7 @@ export function CompareView({ lang, ids: idsProp, entries: entriesProp }: Props)
             <article className="compare-card" aria-label={name} key={entry.id}>
               <button className="compare-card__remove" type="button" aria-label={t('compare.remove', { name })} onClick={() => updateAddress(ids.filter((id) => id !== entry.id))}>{t('compare.close')}</button>
               {entry.image ? <img src={entry.image.src} alt={pick(entry.image.alt, lang)} width={entry.image.width} height={entry.image.height} /> : null}
+              {entry.image?.kindLabel ? <p className="image-kind">{pick(entry.image.kindLabel, lang)}</p> : null}
               <h2>{name}</h2>
               {entry.species ? <p className="text-muted">{entry.species}</p> : null}
               <div className="compare-card__badges">

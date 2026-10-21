@@ -12,10 +12,11 @@ type Props = {
   imageAlt?: string;
   imageWidth?: number;
   imageHeight?: number;
+  imageKindLabel?: string;
   scores: { icon: string; label: string; value: number; outOf: string; locale: string }[];
   facts: { icon: string; text: string }[];
 };
-const { name, kicker, tier, image, imageAlt, imageWidth, imageHeight, scores, facts } = Astro.props;
+const { name, kicker, tier, image, imageAlt, imageWidth, imageHeight, imageKindLabel, scores, facts } = Astro.props;
 ---
 
 <aside class="rail rail--right" aria-hidden="true">
@@ -28,6 +29,7 @@ const { name, kicker, tier, image, imageAlt, imageWidth, imageHeight, scores, fa
         {tier && <p class="status">{tier}</p>}
       </div>
     </div>
+    {imageKindLabel && <p class="image-kind">{imageKindLabel}</p>}
     {scores.map((s) => <RatingRow label={s.label} value={s.value} icon={s.icon} outOf={s.outOf} locale={s.locale} />)}
     {facts.length > 0 && (
       <p class="summary-card__facts">

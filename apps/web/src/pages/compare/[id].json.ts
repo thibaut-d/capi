@@ -2,6 +2,7 @@ import { getCollection } from 'astro:content';
 import type { APIRoute, GetStaticPaths } from 'astro';
 import { buildVarietyIndex } from '@capi/content';
 import type { CompareData } from '../../app/compare/types';
+import { t } from '../../i18n/ui';
 
 export const getStaticPaths = (async () => {
   const varieties = (await getCollection('varieties')).map((entry) => entry.data);
@@ -13,7 +14,8 @@ export const getStaticPaths = (async () => {
     const hero = variety.images?.hero ? images.find((image) => image.path === variety.images?.hero) : undefined;
     const data: CompareData = {
       ...index.get(variety.id)!,
-      ...(hero ? { image: { src: `/images/varieties/${hero.path}`, alt: hero.alt, width: hero.width, height: hero.height } } : {}),
+      ...(hero ? { image: { src: `/images/varieties/${hero.path}`, alt: hero.alt, width: hero.width, height: hero.height,
+        ...(hero.license === 'generated' ? { kindLabel: { fr: t('fr')('licenseGenerated'), en: t('en')('licenseGenerated') } } : {}) } } : {}),
       ...(variety.chili?.scovilleShu
         ? { scovilleShu: { range: [...variety.chili.scovilleShu.range] as [number, number], basis: variety.chili.scovilleShu.basis } }
         : {}),

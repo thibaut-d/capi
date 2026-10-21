@@ -23,6 +23,7 @@ type Props = {
   imageAlt?: string;
   imageWidth?: number;
   imageHeight?: number;
+  imageKindLabel?: string;
   tier?: string;
   tierTag?: string;
   scores?: Score[];
@@ -32,7 +33,7 @@ type Props = {
   unavailableNote?: string;
 };
 const {
-  href, dataId, crop, name, f1, compareLabel, level = 2, image, imageAlt, imageWidth, imageHeight, tier, tierTag,
+  href, dataId, crop, name, f1, compareLabel, level = 2, image, imageAlt, imageWidth, imageHeight, imageKindLabel, tier, tierTag,
   scores = [], facts = [], unavailable, unavailableNote,
 } = Astro.props;
 const Title = level === 3 ? 'h3' : 'h2';
@@ -44,6 +45,7 @@ const Title = level === 3 ? 'h3' : 'h2';
       {image
         ? <img class="vcard__thumb" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} loading="lazy" />
         : <span class="vcard__thumb vcard__thumb--empty"></span>}
+      {imageKindLabel && <span class="image-kind vcard__image-kind">{imageKindLabel}</span>}
     </div>
     <div class="vcard__id">
       <Title class="vcard__name">

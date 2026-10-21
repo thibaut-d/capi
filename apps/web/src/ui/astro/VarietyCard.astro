@@ -29,6 +29,7 @@ type Props = {
   imageAlt?: string;
   imageWidth?: number;
   imageHeight?: number;
+  imageKindLabel?: string;
   creditLabel?: string;
   creditHref?: string;
   creditTitle?: string;
@@ -40,7 +41,7 @@ type Props = {
   highlights?: Icon[];
 };
 const {
-  href, dataId, crop, name, f1, compareLabel, kicker, tier, tierTag, level = 2, image, imageAlt, imageWidth, imageHeight,
+  href, dataId, crop, name, f1, compareLabel, kicker, tier, tierTag, level = 2, image, imageAlt, imageWidth, imageHeight, imageKindLabel,
   creditLabel, creditHref, creditTitle, scores = [], aromas = [], facts = [], highlights = [],
 } = Astro.props;
 const Title = level === 3 ? 'h3' : 'h2';
@@ -55,6 +56,7 @@ const Title = level === 3 ? 'h3' : 'h2';
       {creditLabel && creditHref && (
         <a class="vcard__credit" href={creditHref} aria-label={creditTitle}>{creditLabel}</a>
       )}
+      {imageKindLabel && <span class="image-kind vcard__image-kind">{imageKindLabel}</span>}
     </div>
     <div class="vcard__id">
       <Title class="vcard__name">

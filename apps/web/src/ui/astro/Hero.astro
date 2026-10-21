@@ -18,6 +18,7 @@ type Props = {
   imageAlt?: string;
   imageWidth?: number;
   imageHeight?: number;
+  imageKindLabel?: string;
   annotation?: string;
   badgeValue?: string; // « 1,6 M SHU » — la valeur énorme du badge rond
   badgeText?: string; // « Ancien record du monde »
@@ -25,14 +26,14 @@ type Props = {
   creditHref?: string; // page du fichier (manifeste d'images)
   creditTitle?: string; // nom lisible du lien : auteur · licence
 };
-const { kicker, title, titleAccent, subtitle, tagline, accent, image, imageAlt, imageWidth, imageHeight, annotation, badgeValue, badgeText, creditLabel, creditHref, creditTitle } = Astro.props;
+const { kicker, title, titleAccent, subtitle, tagline, accent, image, imageAlt, imageWidth, imageHeight, imageKindLabel, annotation, badgeValue, badgeText, creditLabel, creditHref, creditTitle } = Astro.props;
 // Le badge est un disque de taille fixe : au-delà d'une dizaine de signes, le texte doit rétrécir
 // plutôt que déborder (Pepper X : « 2,69 M SHU · Record du monde depuis 2023 »).
 const longBadge = (badgeValue?.length ?? 0) > 8 || (badgeText?.length ?? 0) > 20;
 ---
 
-<header class="hero" data-accent={accent}>
-  {image && <img class="hero__image" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} fetchpriority="high" />}
+<header class:list={['hero', { 'hero--illustrated': !!imageKindLabel }]} data-accent={accent}>
+  {image && !imageKindLabel && <img class="hero__image" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} fetchpriority="high" />}
   <div class="hero__scrim"></div>
   <div class="hero__text">
     <Text variant="kicker" as="p">{kicker}</Text>
@@ -47,5 +48,7 @@ const longBadge = (badgeValue?.length ?? 0) > 8 || (badgeText?.length ?? 0) > 20
     </p>
   )}
   {annotation && <p class="hero__annotation">{annotation}</p>}
+  {image && imageKindLabel && <img class="hero__image" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} fetchpriority="high" />}
   {creditLabel && creditHref && <a class="hero__credit" href={creditHref} aria-label={creditTitle ?? creditLabel}>{creditLabel}</a>}
+  {imageKindLabel && <span class="hero__credit">{imageKindLabel}</span>}
 </header>

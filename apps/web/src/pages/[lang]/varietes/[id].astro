@@ -428,6 +428,7 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
         {...(subtitle ? { subtitle } : {})}
         {...(v.tagline ? { tagline: p(v.tagline) } : {})}
         {...(heroImage ? { image: heroImage.src, imageAlt: heroImage.alt, imageWidth: heroImage.width, imageHeight: heroImage.height } : {})}
+        {...(heroPath && entry(heroPath)?.license === 'generated' ? { imageKindLabel: T('licenseGenerated') } : {})}
         {...(heroAnnotation ? { annotation: p(heroAnnotation.text) } : {})}
         {...(badge?.value ? { badgeValue: badge.value, badgeText: p(badge.text) } : {})}
         {...(heroCredit ? { creditLabel: heroCredit.label, creditHref: heroCredit.href, creditTitle: heroCredit.title } : {})}
