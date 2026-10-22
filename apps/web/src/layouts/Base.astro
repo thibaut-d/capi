@@ -28,8 +28,8 @@ const path = Astro.url.pathname.replace(new RegExp(`^/${lang}(?=/|$)`), '');
 const alternatePath = (locale: Lang) => props.alternatePaths?.[locale] ?? path;
 const preloaded = ['luciole-400', 'anton-400', 'permanent-marker-400'];
 
-// Barre de navigation commune : aucune page du site n'est une impasse — une page de guide, la
-// recherche, le glossaire et la 404 ramènent toutes au catalogue et au guide (audit du 2026-09-22,
+// Barre de navigation commune : le jardin personnel reste accessible depuis chaque page.
+// Le guide, la recherche, le glossaire et la 404 ramènent aussi au catalogue et au guide (audit du 2026-09-22,
 // C3/C4). Hors de `<main data-pagefind-body>` : ces liens ne doivent pas entrer dans l'index de
 // recherche de chaque page. Les libellés viennent de `i18n/ui.ts`, jamais du gabarit.
 const T = t(lang);
@@ -38,12 +38,15 @@ const fullTitle = title === siteName ? siteName : `${title} — ${siteName}`;
 const here = Astro.url.pathname.replace(/\/+$/, '');
 const links: { href: string; label: string }[] = [
   { href: getRelativeLocaleUrl(lang, ''), label: T('siteName') },
+  { href: '/app/', label: T('app') },
   { href: getRelativeLocaleUrl(lang, 'varietes'), label: T('catalogue') },
   { href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide') },
   { href: getRelativeLocaleUrl(lang, 'glossaire'), label: T('glossary') },
   { href: getRelativeLocaleUrl(lang, 'recherche'), label: T('search') },
 ];
-const current = (href: string) => (href.replace(/\/+$/, '') === here ? 'page' : undefined);
+const current = (href: string) => (
+  href === '/app/' ? here === '/app' || here.startsWith('/app/') : href.replace(/\/+$/, '') === here
+) ? 'page' : undefined;
 ---
 
 <!doctype html>
@@ -67,10 +70,10 @@ const current = (href: string) => (href.replace(/\/+$/, '') === here ? 'page' : 
     <script>import '../pwa';</script>
   </head>
   <body class={wide ? 'is-wide' : undefined}>
-    {/* La barre commune met cinq tabulations avant le contenu : un lien d'évitement les saute. */}
+    {/* Un lien d'évitement permet de sauter la navigation commune. */}
     <a class="skip-link" href="#contenu">{T('skipToContent')}</a>
     <nav class="site-nav" aria-label={T('mainNav')}>
-      {links.map((l) => <a href={l.href} aria-current={current(l.href)}>{l.label}</a>)}
+      {links.map((l) => <a href={l.href} class:list={{ 'site-nav__garden': l.href === '/app/' }} aria-current={current(l.href)}>{l.label}</a>)}
     </nav>
     <main id="contenu" data-pagefind-body={indexable ? true : undefined}>
       <slot />

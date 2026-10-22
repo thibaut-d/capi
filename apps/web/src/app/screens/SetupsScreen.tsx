@@ -15,7 +15,7 @@ export function SetupsScreen() {
       <h1 id="setups-title" className="text-display">{t('app.setups')}</h1>
       {setups && setups.length === 0 ? <p className="text-muted">{t('app.empty')}</p> : null}
       {setups && setups.length > 0 ? (
-        <ul className="card link-list">
+        <ul className="card link-list setups-list">
           {setups.map((s) => (
             <li key={s.id}><Link to="/app/lieux/$setupId" params={{ setupId: s.id }}>{s.name}</Link></li>
           ))}
