@@ -3,7 +3,8 @@ import { createPortal } from 'react-dom';
 import type { Seed, SeedRepo } from '@capi/domain';
 import { gardenRepo } from '../repos';
 
-type Labels = { interested: string; owned: string; interestedIcon: string; ownedIcon: string };
+type Labels = { interested: string; owned: string; interestedIcon: string; ownedIcon: string;
+  addedInterested: string; addedOwned: string; removed: string; savedHere: string; viewList: string; error: string };
 type Slot = { element: HTMLElement; varietyId: string; crop: string };
 
 export function SeedButtons({
@@ -15,6 +16,8 @@ export function SeedButtons({
 }) {
   const [slots, setSlots] = useState<Slot[]>([]);
   const [seeds, setSeeds] = useState<Seed[]>([]);
+  const [saving, setSaving] = useState(false);
+  const [messages, setMessages] = useState<Record<string, string>>({});
   const refresh = useCallback(async () => setSeeds(await repo.list()), [repo]);
 
   useEffect(() => {
@@ -28,17 +31,30 @@ export function SeedButtons({
   }, [refresh]);
 
   const choose = async (slot: Slot, status: Seed['status']) => {
+    if (saving) return;
     const current = seeds.find((seed) => seed.varietyId === slot.varietyId)?.status;
-    await repo.set(slot.varietyId, slot.crop, current === status ? null : status);
-    await refresh();
+    const next = current === status ? null : status;
+    setSaving(true);
+    try {
+      await repo.set(slot.varietyId, slot.crop, next);
+      await refresh();
+      setMessages((previous) => ({ ...previous, [slot.varietyId]: next === null ? labels.removed : next === 'interested' ? labels.addedInterested : labels.addedOwned }));
+    } catch {
+      setMessages((previous) => ({ ...previous, [slot.varietyId]: labels.error }));
+    } finally { setSaving(false); }
   };
 
   return slots.map((slot) => {
     const status = seeds.find((seed) => seed.varietyId === slot.varietyId)?.status;
     return createPortal(
-      <span className="seed-buttons">
-        <button type="button" aria-label={labels.interested} aria-pressed={status === 'interested'} onClick={() => void choose(slot, 'interested')}>{labels.interestedIcon}</button>
-        <button type="button" aria-label={labels.owned} aria-pressed={status === 'owned'} onClick={() => void choose(slot, 'owned')}>{labels.ownedIcon}</button>
+      <span className="seed-controls">
+        <span className="seed-buttons">
+          <button type="button" disabled={saving} aria-pressed={status === 'interested'} onClick={() => void choose(slot, 'interested')}><span aria-hidden="true">{labels.interestedIcon}</span>{labels.interested}</button>
+          <button type="button" disabled={saving} aria-pressed={status === 'owned'} onClick={() => void choose(slot, 'owned')}><span aria-hidden="true">{labels.ownedIcon}</span>{labels.owned}</button>
+        </span>
+        {slot.element.hasAttribute('data-seeds-detail') && <span className="seed-controls__hint">{labels.savedHere}</span>}
+        <span className="seed-controls__feedback" role="status">{messages[slot.varietyId]}</span>
+        {(status || slot.element.hasAttribute('data-seeds-detail')) && <a className="seed-controls__link" href="/app/graines">{labels.viewList}</a>}
       </span>,
       slot.element,
       slot.varietyId + slot.element.className,

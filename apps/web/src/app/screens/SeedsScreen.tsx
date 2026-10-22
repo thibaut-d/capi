@@ -38,7 +38,7 @@ export function SeedsScreen({
   const list = (items: Seed[], status: Seed['status']) => items.length === 0
     ? <p className="text-muted">{t('seeds.empty')}</p>
     : (
-      <ul className="card link-list">
+      <ul className="card link-list seeds-list">
         {items.map((seed) => (
           <li key={seed.varietyId}>
             <a href={`/${i18n.resolvedLanguage === 'en' ? 'en' : 'fr'}/varietes/${seed.varietyId}/`}>{name(seed)}</a>

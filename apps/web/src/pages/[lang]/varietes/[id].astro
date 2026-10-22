@@ -434,7 +434,7 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
         {...(heroCredit ? { creditLabel: heroCredit.label, creditHref: heroCredit.href, creditTitle: heroCredit.title } : {})}
       />
       <p class="fiche__compare"><button class="vcard__compare" type="button" data-compare={v.id} data-compare-name={name}>{T('compareAdd')}</button></p>
-      <p class="fiche__seeds"><span data-slot="seeds" data-variety-id={v.id} data-crop={v.crop}></span></p>
+      <p class="fiche__seeds"><span data-slot="seeds" data-seeds-detail data-variety-id={v.id} data-crop={v.crop}></span></p>
 
       {/* 2 · Identité */}
       <section id="identite" class="section">

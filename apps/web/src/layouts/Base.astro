@@ -80,6 +80,6 @@ const current = (href: string) => (href.replace(/\/+$/, '') === here ? 'page' : 
       lang={lang === 'en' ? 'en' : 'fr'}
       labels={{ add: T('compareAdd'), added: T('compareAdded'), bar: T('compareBar'), replace: T('compareReplace') }}
     />
-    <SeedButtons client:only="react" labels={{ interested: T('seedInterested'), owned: T('seedOwned'), interestedIcon: T('seedInterestedIcon'), ownedIcon: T('seedOwnedIcon') }} />
+    <SeedButtons client:only="react" labels={{ interested: T('seedInterested'), owned: T('seedOwned'), interestedIcon: T('seedInterestedIcon'), ownedIcon: T('seedOwnedIcon'), addedInterested: T('seedAddedInterested'), addedOwned: T('seedAddedOwned'), removed: T('seedRemoved'), savedHere: T('seedSavedHere'), viewList: T('seedViewList'), error: T('seedSaveError') }} />
   </body>
 </html>
