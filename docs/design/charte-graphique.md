@@ -104,16 +104,14 @@ mention « Image générée », contrôles de contraste et d'accessibilité : ce
 Les **contenus** des exemples (doses, valeurs de biochar, seuils) ne sont pas vérifiés : ils ne servent
 jamais de source.
 
-## 7. État et chantier
+## 7. État
 
-Écart relevé le 2026-11-05 entre le site et cette charte, dans l'ordre de réalisation :
+Réalisé le 2026-11-05 : jetons et polices, héros de fiche, pictogrammes SVG et notes, filets à la place des cartes,
+carte de catalogue, accueil, guide. Les images suivent par lots :
 
-1. **Images existantes** : sur 153, **132 sont à remplacer** (85 planches botaniques peintes, 46 dessins à plat,
-   1 corrigée à la main) ; 21 restent (7 photos libres, 14 photoréalistes). Liste et lots dans
-   [TODO-IMAGES.md](../../TODO-IMAGES.md).
-2. **Héros de fiche** : une photo sous un voile opaque à environ 90 %, ou une image générée réduite dans un
-   panneau rouge sombre. À remplacer par la composition de la maquette.
-3. **Jetons et polices** : tailles, couleurs et polices de la § 3 et de la § 4.
-4. **Pictogrammes SVG et notes** : suppression des emoji, notes en pictogrammes.
-5. **Cartes vers filets** : fiche, puis catalogue, guide, accueil, application.
-6. **Accueil** : retirer les piments dessinés ajoutés le 2026-11-05, en contradiction avec cette charte.
+- **Vraies photos libres** posées sur 28 emplacements de fiches et 8 écrans du guide, retenues image par image.
+- **102 images à produire** en photoréaliste, avec des proportions réalistes : 62 fiches et 40 écrans du guide,
+  prompts prêts dans [TODO-IMAGES.md](../../TODO-IMAGES.md), régénérés par `scripts/build-photoreal-prompts.mjs`.
+- **En attendant** : 39 dessins à plat du guide sont retirés de l'affichage (clé `retired` du manifeste) et l'écran garde
+  son chiffre ou son pictogramme ; les planches peintes restent visibles (62 fiches, 1 écran du guide), car une fiche
+  sans aucune image serait pire.

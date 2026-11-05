@@ -22,12 +22,7 @@ abandonnés.** Les entrées `done` ci-dessous gardent la trace de ce qui a été
 « mains d'enfant » sont **obsolètes** : on ne les réutilise pas. Un prompt repris d'ici garde son sujet et prend
 le style commun de la charte.
 
-132 images sont à remplacer, par lots, chacun validé sur capture avant le suivant. Avant de générer, chercher une
-vraie photo libre.
-
-1. **Pilote** : Quickfire, Carolina Reaper et une étape du guide, pour régler le prompt commun.
-2. **Parcours Commencer** : les 46 dessins à plat et la vignette corrigée à la main (`guide/*`).
-3. **Fiches du catalogue** : les 85 planches peintes (`*/hero-illustration.webp` et `guide/*` botaniques).
+Les vraies photos libres ont été posées le 2026-11-05 ; le reste est dans le lot ci-dessous, à produire dans l'ordre indiqué.
 
 ## Format d'une entrée
 
@@ -40,6 +35,738 @@ vraie photo libre.
 - Prompt : …
 - Commentaire : … (si rejected)
 ```
+
+<!-- prompts-photoreal:debut -->
+## Lot photoréaliste du 2026-11-05 (généré par `scripts/build-photoreal-prompts.mjs`)
+
+**102 images à produire : 40 pour le guide, 62 fiches de variétés.** Une vraie photo libre a déjà été cherchée sur Wikimedia Commons, sans résultat retenu. Toutes les images sont **photoréalistes, avec des proportions réalistes** : on les relit à l'œil avant livraison et on refuse un fruit géant, une main déformée, un piment qui ne ressemble pas à sa fiche, ou le moindre texte.
+
+Fiches sans donnée complète sur le fruit, où l'image ne pourra pas être vérifiée : relire avec prudence. 7-pot-bubblegum (couleur, forme, taille) ; 7-pot-chaguanas (taille) ; aji-omnicolor (forme, taille) ; aji-pineapple (couleur, forme, taille) ; aji-white-fantasy (forme, taille) ; anaheim (couleur, forme, taille) ; aribibi-gusano (couleur, forme, taille) ; bahamian-goat (taille) ; basket-of-fire (taille) ; big-yellow-mama (taille) ; biquinho (couleur, forme, taille) ; borg-9 (taille) ; buena-mulata (couleur, forme, taille) ; bulgarian-carrot (couleur, forme, taille) ; carbonero (taille) ; chupetinho (couleur, taille) ; death-spiral (taille) ; diavolicchio-calabrese (taille) ; explosive-ember (taille) ; fidalgo-roxa (taille) ; fish-pepper (couleur, forme, taille) ; golden-nugget (taille) ; goronong (taille) ; jalapeno-m (couleur, forme, taille) ; jamaican-hot (taille) ; jays-red-ghost-scorpion (taille) ; lemon-starrburst (taille) ; marconi (couleur) ; naga-morich (couleur, forme, taille) ; piment-vegetarien (couleur, forme, taille) ; pimiento-de-padron (couleur, forme, taille) ; pink-tiger (couleur, forme, taille) ; primotalii (couleur) ; purple-tiger (forme) ; purple-ufo (taille) ; ring-of-fire (taille) ; sweet-banana (taille) ; zebrange (couleur, forme, taille).
+
+Dépôt : variétés dans `apps/web/public/images/varieties/<chemin>`, guide dans `packages/content/images/<chemin>`. Manifeste : `"license": "generated"` avec le prompt réellement utilisé. Puis `pnpm validate:content` et `pnpm --filter web build`.
+
+### Commencer par ce pilote
+
+Livrer d'abord les trois premières images de chaque liste, les comparer à `docs/design/reference/charte-2026-11/`, et régler le prompt avant de lancer le reste.
+
+## Guide : 40 images
+
+### guide/semer-une-graine-de-piment/le-materiel.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Sur une table, posés côte à côte et bien séparés : un sac ouvert de terreau fin et sombre, trois petits godets carrés vides de 7 cm, un tapis chauffant plat rectangulaire noir avec son fil, un brumisateur transparent à gâchette. Vue de trois quarts, tout est reconnaissable d'un coup d'œil. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/semer-une-graine-de-piment/humidifie.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Une main d'adulte presse une poignée de terreau humide au-dessus d'un godet : le terreau tient en boule, quelques gouttes perlent, aucune flaque. Le terreau est sombre et brillant d'humidité, pas boueux. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/semer-une-graine-de-piment/une-graine.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Vue de dessus d'un godet carré rempli de terreau lisse ; au centre, une seule graine de piment plate, beige, en forme de petite virgule, posée à plat ; deux doigts d'adulte viennent de la lâcher. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/semer-une-graine-de-piment/recouvre.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Coupe transversale d'un godet de 7 cm de haut, en coupe réaliste comme une photo de pot scié : le terreau remplit le godet, la graine est couchée à plat **à 0,5 cm sous la surface** (la couche au-dessus de la graine fait environ un quinzième de la hauteur du godet), un doigt tasse doucement la surface. Pas de règle, pas de chiffre : la profondeur se voit à la proportion. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/semer-une-graine-de-piment/au-chaud.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Des godets posés sur un tapis chauffant noir, sous un couvercle transparent légèrement embué ; un brumisateur envoie un nuage de fines gouttelettes (pas un jet) ; une petite sonde de thermomètre est plantée **dans le terreau** d'un godet, pas posée sur le tapis. Ambiance chaude, légère lueur orangée. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/le-cycle-complet-du-piment/le-voyage.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Une frise horizontale de cinq petites scènes alignées de gauche à droite sur une même ligne de sol, sans flèche ni séparation : une graine beige en forme de virgule posée sur la terre ; une plantule avec deux feuilles rondes ; un jeune plant en pot avec quelques vraies feuilles pointues ; une plante plus haute portant une petite fleur blanche à cinq pétales ; la même plante portant un piment vert allongé et un piment rouge vif. Chaque étape est un peu plus grande que la précédente. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/le-cycle-complet-du-piment/le-jeune-plant.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Un godet carré de 7 cm posé près d'une fenêtre lumineuse suggérée par un rectangle de lumière douce ; dedans, un jeune plant de piment d'environ trois fois la hauteur du godet : en bas, deux petites feuilles rondes et lisses ; au-dessus, deux ou trois paires de vraies feuilles plus grandes, ovales et pointues, bien vertes. Tige droite et trapue. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/le-cycle-complet-du-piment/la-plante-grandit.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Un plant de piment touffu dans un grand pot en terre cuite : la tige principale monte puis se sépare en deux branches en forme de Y ; exactement à cet endroit, à la fourche, une seule petite fleur blanche en bouton. Beaucoup de feuilles vertes ovales et pointues, aucune autre fleur, aucun fruit. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/un-premier-piment-facile/un-piment-qui-pardonne.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Un petit plant de piment touffu, en pot, bien vert et couvert de petits piments rouges, posé sur un rebord de fenêtre ; à côté, un petit arrosoir d'enfant couché sur le côté, comme oublié. La plante a l'air en pleine forme malgré l'oubli. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/un-premier-piment-facile/precoce.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Deux plants de piment côte à côte dans un jardin de fin d'été, sous un ciel pâle avec quelques feuilles d'arbre qui tombent : celui de gauche porte déjà des piments rouges mûrs ; celui de droite, de même taille, ne porte encore que des piments verts. Aucune horloge, aucun calendrier. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/un-premier-piment-facile/compact.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Un rebord de fenêtre intérieur : un pot rond d'environ 17 cm de diamètre, soit un pot de 3 litres ; dedans, un plant de piment compact et arrondi, aussi large que haut, sans tuteur, à peu près trois fois la hauteur du pot, couvert de petits piments coniques dressés ou pendants, verts et rouges. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/un-premier-piment-facile/productif.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Deux mains d'adulte tiennent un petit panier en osier rempli à ras bord de petits piments rouges et verts d'environ 5 cm, fraîchement cueillis ; derrière le panier, le petit plant en pot d'où ils viennent, encore chargé de fruits. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/un-premier-piment-facile/des-feuilles-saines.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Gros plan sur une branche de piment après la pluie : feuilles vert franc, lisses et brillantes, sans tache ni trou, quelques gouttes d'eau posées dessus ; un piment vert pend sous les feuilles. Lumière douce qui revient. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/un-premier-piment-facile/selon-ta-situation.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Quatre petits plants en pot alignés sur une étagère, chacun dans un décor minimal qui dit sa situation : (1) un tout petit plant d'environ 15 cm, couvert de petits piments coniques rouges dressés vers le haut (type QuickFire) ; (2) un plant nain en pot, environ deux fois plus haut, portant des jalapeños verts et rouges épais et lisses (type Pot-a-Peño) ; (3) un plant buissonnant sur un rebord de fenêtre, lumière du jour qui entre, sans lampe, petits piments coniques dressés (type Siberian Indoor) ; (4) un plant plus haut portant de gros piments allongés, lisses et cireux, jaune pâle à orange (type Hungarian Hot Wax). Aucune étiquette, aucun texte. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/un-premier-piment-facile/le-catalogue.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Une main d'adulte tient un téléphone vu de face ; l'écran montre trois cartes empilées, chacune avec la silhouette colorée d'un piment différent (rouge, jaune, violet foncé) et, à côté, une rangée de pastilles rondes dont certaines sont pleines et d'autres vides, comme une note en points. Aucun texte, aucun chiffre à l'écran. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/les-premieres-semaines/la-lumiere.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Trois godets carrés de 7 cm alignés, chacun avec une plantule droite et trapue à deux feuilles rondes ; juste au-dessus, une réglette lumineuse plate blanche suspendue par deux chaînettes, **à environ 5 cm du haut des feuilles**, soit moins que la hauteur d'un godet ; une lumière blanche douce descend sur les plants. Un petit minuteur de prise branché sur le côté, sans cadran chiffré. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/les-premieres-semaines/le-plant-file.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Deux godets identiques côte à côte, comparaison avant/après sans flèche : à gauche, une plantule trapue, tige courte et épaisse, bien droite, sous une lampe proche ; à droite, une plantule filante, tige trois fois plus longue, fine comme un fil, pâle, couchée et penchée vers une fenêtre lointaine suggérée par un rayon jaune pâle venant du côté, sans lampe au-dessus. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/les-premieres-semaines/moins-chaud.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Une main d'adulte soulève un plateau de godets où des plantules viennent de lever, et le déplace d'un tapis chauffant noir avec son fil, qui brille d'une lueur orangée, vers une étagère voisine sous une lampe blanche. Ambiance plus fraîche du côté de l'étagère, tons légèrement bleutés. Pas de thermomètre chiffré. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/les-premieres-semaines/arrose-par-le-bas.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Vue en coupe de côté : un plateau plat contenant un fond d'eau bleue d'environ 1 cm ; dedans, deux godets percés au fond, remplis de terreau ; l'eau monte dans le terreau par les trous, montrée par un dégradé plus sombre qui remonte du bas vers le haut du godet ; une petite plantule droite dans chaque godet. Une main d'adulte verse l'eau avec un petit arrosoir **dans le plateau, à côté des godets**, jamais sur les plantes. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/les-premieres-semaines/pas-trop-d-eau.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Deux godets côte à côte : à gauche, terreau mat, légèrement plus clair en surface, plantule droite et verte ; à droite, terreau noir et luisant, une flaque dans la soucoupe, et une plantule effondrée dont la tige est **pincée, brune et amincie juste au ras du terreau**, la tête verte couchée sur la surface. Le contraste doit se lire en vignette. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/les-premieres-semaines/rempote.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Deux mains d'adulte rempotent un jeune plant à quatre vraies feuilles : une main tient le plant **par une feuille**, l'autre soulève la motte entière, racines blanches visibles et intactes, avec une cuillère ; à côté, le petit godet de 5 cm vide et le nouveau pot rond de 10 cm à moitié rempli de terreau, percé au fond. Le nouveau pot est à peine plus grand que l'ancien : environ deux fois sa largeur. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/quand-planter/apres-le-gel.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Un jeune plant de piment en pot posé à l'intérieur, derrière une vitre ; de l'autre côté de la vitre, au petit matin, de l'herbe et un carré de potager couverts de givre blanc et de petits cristaux. Le plant est au chaud et bien vert ; le contraste chaud dedans / froid dehors se lit d'un coup d'œil. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/quand-planter/nuits-douces.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Un potager de nuit sous un ciel bleu nuit doux avec une lune et quelques étoiles ; un jeune plant de piment planté en terre, bien droit et vert, sans givre ; à côté, un thermomètre à aiguille planté dans un piquet, dont l'aiguille est dans une zone colorée vert tendre, **sans aucun chiffre ni graduation lisible**. Ambiance calme et tiède, pas de froid. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/quand-planter/sol-chaud.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Vue en coupe du sol, comme une tranche : en haut la surface avec un peu d'herbe, dessous la terre brune ; Une main d'adulte enfonce un thermomètre de sol à tige métallique dont la pointe est **à 10 cm sous la surface, soit la longueur de la paume d'Une main d'adulte** ; le cadran rond est au-dessus du sol, sans chiffre, l'aiguille dans une zone verte. Un jeune plant de piment attend dans son pot à côté. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/quand-planter/endurcis.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Trois scènes en frise de gauche à droite, séparées par un simple espace, montrant le même jeune plant en pot : d'abord posé dehors à l'ombre d'un mur, à l'abri ; puis au bord de l'ombre, à moitié au soleil ; enfin en plein soleil, feuilles bien vertes et droites. Pas de flèche, pas de calendrier, pas de chiffre. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/quand-planter/plante.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Sous un ciel gris et doux, sans soleil visible, Deux mains d'adulte posent dans un trou de terre un jeune plant de piment avec sa motte intacte ; le haut de la motte est **exactement au niveau de la surface du sol**, ni enterré plus profond ni surélevé ; un petit arrosoir attend à côté. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/quand-planter/garde-la-chaleur.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Un jeune plant de piment planté dans un trou découpé d'une bâche plastique noire tendue sur le sol ; par-dessus, une cloche transparente en forme de dôme, légèrement embuée à l'intérieur ; quelques ondes de chaleur orangées très discrètes montent de la bâche noire sous la cloche. Fond crème uni, pas de paysage. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/quand-planter/ou-dedans.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Un rebord de fenêtre très ensoleillé, vu de l'intérieur : un seul plant de piment compact et buissonnant, haut comme son pot, dans un pot rond d'environ 22 cm de diamètre, portant quelques petits piments rouges dressés ; le soleil entre franchement par la vitre. Aucun rideau, aucun objet décoratif. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/la-routine-que-regarder-chaque-jour-chaque-semaine/touche-la-terre.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Coupe transversale d'un pot de piment rempli de terreau, vue en tranche : l'index d'Une main d'adulte est enfoncé dans la terre jusqu'à la deuxième phalange, soit **5 cm sous la surface** (la phalange enfoncée fait environ un quart de la hauteur d'un pot de 20 cm). La couche du haut, sur la profondeur du doigt, est claire et sèche ; plus bas, la terre est sombre et humide. Un jeune plant de piment vert au centre du pot. Pas de règle, pas de chiffre : la profondeur se voit au doigt. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/la-routine-que-regarder-chaque-jour-chaque-semaine/arrose-au-pied.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Un petit arrosoir tenu par Une main d'adulte verse un filet d'eau doux directement sur la terre, au pied d'un plant de piment en pot, bec de l'arrosoir sous les feuilles. Les feuilles restent sèches, aucune goutte dessus ; la terre au pied est juste assombrie, sans flaque. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/la-routine-que-regarder-chaque-jour-chaque-semaine/feuilles-molles.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Deux pots de piment côte à côte, même plant aux feuilles molles et pendantes. À gauche, la terre du pot est claire, craquelée et sèche ; à droite, la terre est très sombre et luisante, avec un peu d'eau qui reste dans la soucoupe. Même forme de plante dans les deux pots, seule la terre change. Pas de flèche, pas de symbole. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/la-routine-que-regarder-chaque-jour-chaque-semaine/jet-d-eau.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Une main d'adulte tient un pulvérisateur ou un petit tuyau et envoie un jet d'eau net sous les feuilles d'un plant de piment en pot ; quelques pucerons verts minuscules tombent avec les gouttes. Le plant est penché sur le côté pour que le jet atteigne le dessous des feuilles. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/la-routine-que-regarder-chaque-jour-chaque-semaine/engrais.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Une main d'adulte verse quelques gouttes d'engrais liquide brun, depuis un petit bouchon doseur, dans un arrosoir rempli d'eau ; l'eau prend une teinte à peine dorée. À côté, un plant de piment en pot, vert et en bonne santé. Flacon sans étiquette lisible, aucune lettre. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/la-routine-que-regarder-chaque-jour-chaque-semaine/croissance.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Trois pots de piment côte à côte. À gauche, un plant petit aux feuilles vert pâle, un peu jaunes. Au centre, un plant de taille moyenne, vert franc, avec quelques fleurs blanches. À droite, un plant très grand, touffu, aux feuilles vert foncé, sans aucune fleur. Pots identiques, seule la plante change. Pas de flèche, pas de signe. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/recolter/couleur-finale.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Cinq piments mûrs posés côte à côte sur la table, chacun d'une couleur finale différente : rouge, jaune, orange, violet foncé, brun chocolat. Formes variées mais simples (allongé, lanterne, petit rond), tous brillants et fermes. Aucun fruit vert. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/recolter/ferme.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Gros plan : le pouce et l'index d'Une main d'adulte serrent très doucement un piment rouge brillant encore accroché à la plante ; le fruit ne se déforme pas, sa peau reste lisse et tendue. Geste délicat, pas de pincement fort. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/recolter/coupe.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Gros plan : Une main d'adulte tient une petite paire de ciseaux à bouts ronds et coupe la queue verte d'un piment rouge, juste au-dessus du fruit, en laissant un petit bout de queue sur le piment ; l'autre main tient le fruit par en dessous. La branche reste intacte. Ciseaux adaptés à un enfant. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/recolter/cueille-souvent.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Un plant de piment en pot, à côté d'un petit panier contenant quelques piments rouges fraîchement cueillis. Sur le plant, plusieurs fleurs blanches ouvertes et de tout petits fruits verts qui commencent à pousser là où l'on a cueilli. Pas de flèche. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/recolter/gants.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Deux mains d'adulte portant des gants jetables bleus en nitrile tiennent un petit piment orange très fort, type habanero, en forme de lanterne. À côté, un lavabo avec un savon et un filet d'eau qui coule. Aucun visage, aucun œil dans l'image. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+### guide/recolter/avant-le-gel.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste, proportions réalistes
+- Après livraison : au manifeste, écrire le nouveau prompt et retirer la clé `retired` si elle est présente
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : Un plant de piment au jardin, un soir de fin de saison : un peu de givre blanc sur l'herbe au premier plan, ciel froid bleu pâle. Une main d'adulte dépose dans un panier des piments rouges et des piments encore verts, cueillis ensemble. Le plant porte encore des feuilles vertes, pas encore gelées. Proportions réalistes, à l'échelle d'une main d'adulte : un godet de 7 cm tient dans la paume, une graine de piment fait 3 à 4 mm, une plantule 3 à 8 cm, une feuille de piment 5 à 12 cm. Aucun objet géant ni miniature.
+
+## Fiches de variétés : 62 images
+
+### 7-pot-bubblegum/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `7-pot-bubblegum/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « 7 Pot Bubblegum » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image.  Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### 7-pot-chaguanas/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `7-pot-chaguanas/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « 7 Pot Chaguanas » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → rouge vif. Forme du fruit : Très bosselé et irrégulier. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### 7-pot-primo/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `7-pot-primo/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « 7 Pot Primo » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → rouge. Forme du fruit : Très ridé avec une longue pointe. Taille du fruit : 2,5 – 5 cm. Port de la plante : Port ramifié et productif. Proportions réalistes : chaque fruit mesure bien 2,5 – 5 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### aji-amarillo/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `aji-amarillo/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Aji Amarillo » (Capsicum baccatum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → orange doré. Forme du fruit : Gousse épaisse et allongée. Taille du fruit : 10 – 12 cm. Proportions réalistes : chaque fruit mesure bien 10 – 12 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### aji-challuaruro/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `aji-challuaruro/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Aji Challuaruro » (Capsicum baccatum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Blanc ivoire taché de violet → jaune. Forme du fruit : Long et lisse. Taille du fruit : Environ 10 cm. Port de la plante : Grand port ramifié. Hauteur de la plante : 150 à 200 cm. Proportions réalistes : chaque fruit mesure bien Environ 10 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### aji-mochero/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `aji-mochero/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Aji Mochero » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → jaune. Forme du fruit : Rond à forme de goutte. Taille du fruit : 2 à 3 cm. Proportions réalistes : chaque fruit mesure bien 2 à 3 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### aji-omnicolor/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `aji-omnicolor/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Ají Omnicolor » (Capsicum baccatum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Jaune pâle → jaune → orange → rouge → violet. Port de la plante : Port nain. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### aji-pineapple/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `aji-pineapple/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Aji Pineapple » (Capsicum baccatum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image.  Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### aji-white-fantasy/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `aji-white-fantasy/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Aji White Fantasy » (Capsicum baccatum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Blanc crème à maturité. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### anaheim/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `anaheim/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Anaheim (NuMex Joe E. Parker) » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image.  Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### apocalypse-scorpion/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `apocalypse-scorpion/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Apocalypse Scorpion » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → rouge. Forme du fruit : Bosselée avec un dard. Taille du fruit : 5 – 8 cm. Proportions réalistes : chaque fruit mesure bien 5 – 8 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### aribibi-gusano/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `aribibi-gusano/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Aribibi Gusano » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image.  Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### bahamian-goat/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `bahamian-goat/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Bahamian Goat » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → orange vif. Forme du fruit : Froissé, en petite citrouille. Port de la plante : Vigoureux et dense. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### basket-of-fire/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `basket-of-fire/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Basket of Fire » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Violet → crème → orange → rouge. Forme du fruit : Petit fruit conique et dressé. Port de la plante : Port compact et retombant. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### bhut-orange-copenhagen/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `bhut-orange-copenhagen/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Bhut Orange Copenhagen » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → orange. Forme du fruit : Ridé, presque aussi large que long. Taille du fruit : 5 – 8 cm. Port de la plante : Port ramifié. Hauteur de la plante : 90 à 120 cm. Proportions réalistes : chaque fruit mesure bien 5 – 8 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### bhutlah/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `bhutlah/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Bhutlah » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → brun chocolat pour la forme historique. Forme du fruit : Larme ridée. Taille du fruit : 5 – 8 cm. Hauteur de la plante : 120 à 160 cm. Proportions réalistes : chaque fruit mesure bien 5 – 8 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### big-black-mama/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `big-black-mama/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Big Black Mama » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → brun chocolat presque noir. Forme du fruit : Très bosselée, variable. Taille du fruit : 5 – 7 cm. Hauteur de la plante : 90 à 110 cm. Proportions réalistes : chaque fruit mesure bien 5 – 7 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### big-yellow-mama/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `big-yellow-mama/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Big Yellow Mama » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → jaune. Forme du fruit : Rugueux, à paroi fine. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### biquinho/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `biquinho/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Biquinho » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image.  Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### borg-9/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `borg-9/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Borg 9 » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → rouge. Forme du fruit : Très ridé et irrégulier. Port de la plante : Port ramifié. Hauteur de la plante : 110 à 130 cm. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### buena-mulata/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `buena-mulata/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Buena Mulata » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image.  Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### bulgarian-carrot/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `bulgarian-carrot/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Bulgarian Carrot » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image.  Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### california-wonder/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `california-wonder/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « California Wonder » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → rouge. Forme du fruit : Bloc carré à quatre lobes. Taille du fruit : Environ 10 cm. Proportions réalistes : chaque fruit mesure bien Environ 10 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### candlelight-mutant/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `candlelight-mutant/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Candlelight Mutant » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → orange-rouge. Forme du fruit : Fin, dressé, en flamme. Taille du fruit : Environ 5 cm. Port de la plante : Port nain. Hauteur de la plante : 15 à 15 cm. Proportions réalistes : chaque fruit mesure bien Environ 5 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### capsicum-eximium/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `capsicum-eximium/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Capsicum eximium » (Capsicum eximium) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert, parfois taché de sombre, puis rouge vif.. Forme du fruit : Petite baie globuleuse.. Taille du fruit : 7 à 10 mm. Port de la plante : Arbuste dressé, très ramifié, aux rameaux en zigzag.. Hauteur de la plante : 50 à 300 cm. Proportions réalistes : chaque fruit mesure bien 7 à 10 mm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### carbonero/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `carbonero/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Carbonero » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → orange. Forme du fruit : Ridé et allongé. Port de la plante : Port ramifié, précoce et productif. Hauteur de la plante : 90 à 110 cm. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### chiltepin/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `chiltepin/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Chiltepin » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → rouge. Forme du fruit : Rond et dressé. Taille du fruit : Petit fruit rond. Port de la plante : Arbuste ramifié. Hauteur de la plante : 100 à 300 cm. Proportions réalistes : chaque fruit mesure bien Petit fruit rond, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### chupetinho/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `chupetinho/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Chupetinho » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Forme du fruit : Petite tétine arrondie. Port de la plante : Nain. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### corno-di-toro/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `corno-di-toro/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Corno di Toro » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → rouge, jaune ou chocolat selon la forme. Forme du fruit : Longue corne pointue. Taille du fruit : 20 – 25 cm. Hauteur de la plante : 40 à 80 cm. Proportions réalistes : chaque fruit mesure bien 20 – 25 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### death-spiral/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `death-spiral/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Death Spiral » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → pêche → orange → rouge. Forme du fruit : Très ridé, parfois en spirale. Port de la plante : Port ramifié et productif. Hauteur de la plante : 120 à 140 cm. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### devils-tongue/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `devils-tongue/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Devil's Tongue » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → jaune orangé. Forme du fruit : Allongé, ridé et pointu. Taille du fruit : 5 – 8 cm. Port de la plante : Port arbustif. Proportions réalistes : chaque fruit mesure bien 5 – 8 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### diavolicchio-calabrese/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `diavolicchio-calabrese/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Diavolicchio Calabrese » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → rouge. Forme du fruit : Petit cône dressé. Port de la plante : Port compact et buissonnant. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### erotica/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `erotica/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Erotica » (Capsicum baccatum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert clair → orange doré. Forme du fruit : Base renflée et longue pointe. Taille du fruit : 7 – 9 cm. Port de la plante : Haut et étalé. Hauteur de la plante : 100 à 120 cm. Proportions réalistes : chaque fruit mesure bien 7 – 9 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### explosive-ember/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `explosive-ember/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Explosive Ember » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Violet → orange → rouge. Forme du fruit : Petits fruits dressés. Port de la plante : Port nain. Hauteur de la plante : 25 à 35 cm. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### fidalgo-roxa/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `fidalgo-roxa/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Fidalgo Roxa » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Pêche strié de pourpre. Forme du fruit : Petit fruit en lanterne. Port de la plante : Port arbustif aux tiges et feuilles pourpres. Hauteur de la plante : 90 à 110 cm. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### fish-pepper/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `fish-pepper/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Fish Pepper » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image.  Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### golden-nugget/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `golden-nugget/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Golden Nugget » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Violet → doré-orange. Forme du fruit : Petit fruit froissé. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### goronong/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `goronong/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Goronong » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → jaune-orange. Forme du fruit : Tordu, bosselé et froissé. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### habanada/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `habanada/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Habanada » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → orange vif. Forme du fruit : Allongée et effilée. Taille du fruit : 5 – 7,5 cm. Hauteur de la plante : 50 à 70 cm. Proportions réalistes : chaque fruit mesure bien 5 – 7,5 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### hot-lemon/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `hot-lemon/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Hot Lemon » (Capsicum baccatum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → jaune vif. Forme du fruit : Conique, légèrement ridé. Taille du fruit : 6 – 8 cm. Hauteur de la plante : 150 à 200 cm. Proportions réalistes : chaque fruit mesure bien 6 – 8 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### jalapeno-m/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `jalapeno-m/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Jalapeño M » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image.  Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### jamaican-hot/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `jamaican-hot/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Jamaican Hot » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → rouge, jaune ou chocolat selon la forme. Forme du fruit : Aplati, en bonnet ou champignon. Port de la plante : Port arbustif. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### jays-red-ghost-scorpion/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `jays-red-ghost-scorpion/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Jay's Red Ghost Scorpion » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → rouge vif. Forme du fruit : Bosselé, parfois à queue. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### jimmy-nardello/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `jimmy-nardello/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Jimmy Nardello » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → bordeaux → rouge. Forme du fruit : Long, fin et effilé. Taille du fruit : 15 – 23 cm. Hauteur de la plante : 60 à 60 cm. Proportions réalistes : chaque fruit mesure bien 15 – 23 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### large-red-cherry/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `large-red-cherry/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Large Red Cherry » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → rouge intense. Forme du fruit : Rond comme une cerise. Taille du fruit : 2 – 4 cm. Port de la plante : Compact. Hauteur de la plante : 30 à 90 cm. Proportions réalistes : chaque fruit mesure bien 2 – 4 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### lemon-starrburst/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `lemon-starrburst/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Lemon Starrburst » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → jaune citron. Forme du fruit : Soucoupe avec une petite pointe. Port de la plante : Port ramifié. Hauteur de la plante : 90 à 120 cm. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### marconi/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `marconi/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Marconi » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Forme du fruit : Très long, à paroi moyenne. Taille du fruit : Jusqu’à 30 cm. Proportions réalistes : chaque fruit mesure bien Jusqu’à 30 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### naga-morich/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `naga-morich/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Naga Morich » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image.  Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### pasilla-bajio/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `pasilla-bajio/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Pasilla Bajio » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert foncé → brun presque noir. Forme du fruit : Long, étroit et souvent torsadé. Taille du fruit : 15 – 25 cm. Port de la plante : Port dressé. Proportions réalistes : chaque fruit mesure bien 15 – 25 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### peppapeach/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `peppapeach/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Peppapeach » (Capsicum baccatum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → pêche. Forme du fruit : Rond. Taille du fruit : 2 – 3 cm. Port de la plante : Port ramifié. Hauteur de la plante : 110 à 130 cm. Proportions réalistes : chaque fruit mesure bien 2 – 3 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### pepperoncini/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `pepperoncini/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Pepperoncini (Golden Greek) » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert clair → jaune → rouge. Forme du fruit : Allongé et courbé. Taille du fruit : 7 – 10 cm. Port de la plante : Port compact et dressé. Proportions réalistes : chaque fruit mesure bien 7 – 10 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### piment-vegetarien/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `piment-vegetarien/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Piment végétarien » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Hauteur de la plante : 80 à 100 cm. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### pimiento-de-padron/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `pimiento-de-padron/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Pimiento De Padron » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image.  Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### pink-tiger/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `pink-tiger/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Pink Tiger » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image.  Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### piri-piri/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `piri-piri/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Piri-piri » (Capsicum frutescens) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → rouge vif. Forme du fruit : Petit cône dressé. Taille du fruit : 2 – 4 cm. Hauteur de la plante : 80 à 120 cm. Proportions réalistes : chaque fruit mesure bien 2 – 4 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### primotalii/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `primotalii/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Primotalii » (Capsicum chinense) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Forme du fruit : Fine, ridée, avec un long dard. Taille du fruit : 5 – 8 cm. Proportions réalistes : chaque fruit mesure bien 5 – 8 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### purple-tiger/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `purple-tiger/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Purple Tiger » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Violet → rouge. Taille du fruit : Environ 2 cm. Hauteur de la plante : 30 à 30 cm. Proportions réalistes : chaque fruit mesure bien Environ 2 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### purple-ufo/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `purple-ufo/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Purple UFO » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Violet-noir → rouge. Forme du fruit : Soucoupe aplatie. Port de la plante : Port dressé et productif. Hauteur de la plante : 65 à 85 cm. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### ring-of-fire/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `ring-of-fire/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Ring Of Fire » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Vert → rouge. Forme du fruit : Long et fin. Port de la plante : Port dressé et productif. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### santa-fe-grande/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `santa-fe-grande/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Santa Fe Grande » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Jaune pâle → orange → rouge. Forme du fruit : Conique et obtus. Taille du fruit : 5 – 7 cm. Hauteur de la plante : 50 à 70 cm. Proportions réalistes : chaque fruit mesure bien 5 – 7 cm, à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### sweet-banana/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `sweet-banana/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Sweet Banana » (Capsicum annuum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image. Couleur du fruit : Jaune → orange → rouge. Forme du fruit : Long et courbé comme une banane. Port de la plante : Port dressé et productif. Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+
+### zebrange/hero.webp
+- Statut : todo
+- Taille : 960 × 1200, vertical 4:5
+- Style : photoréaliste, proportions réalistes
+- Après livraison : mettre `images.hero` à `zebrange/hero.webp` dans la fiche, remplacer son entrée au manifeste, supprimer l'ancienne image
+- Prompt : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas d'aquarelle, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Sujet : des fruits du piment « Zebrange » (Capsicum baccatum) encore sur la plante, en gros plan, sur fond de feuillage flou, les fruits occupent le centre et le haut de l'image.  Proportions réalistes : fruits à l'échelle des feuilles de piment voisines (5 à 12 cm) et d'un pédoncule fin ; aucun fruit géant, aucune feuille miniature.
+<!-- prompts-photoreal:fin -->
 
 ## Parcours « Commencer » (guide en écrans, spec 2026-09-27)
 

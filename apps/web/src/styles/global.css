@@ -381,7 +381,7 @@ body:has(.compare-bar) .toc-sheet { bottom: calc(var(--dock-bottom) + 3.5rem); }
 .vcard__credit { position: absolute; right: 4px; bottom: 4px; z-index: 1; line-height: 1.2; font-size: var(--font-size-xs); font-weight: 700; color: var(--color-ink); background: color-mix(in srgb, var(--color-surface) 82%, transparent); border-radius: var(--radius-sm); padding: 1px 4px; text-decoration: none; }
 .vcard__id { min-width: 0; }
 .vcard__name { font-family: var(--font-display); font-weight: 900; font-size: 1.625rem; letter-spacing: -0.025em; line-height: 1.05; text-transform: uppercase; margin: 0; overflow-wrap: break-word; }
-.vcard__link { color: var(--color-ink); text-decoration: none; }
+.vcard__link { display: inline-block; min-height: 1.5rem; color: var(--color-ink); text-decoration: none; }
 /* Toute la carte mène à la fiche, sans jamais imbriquer un lien dans un autre : le titre s'étire. */
 .vcard__link::after { content: ''; position: absolute; inset: 0; border-radius: var(--radius-md); }
 .vcard__link:focus-visible { outline: 3px solid var(--color-accent-sun); outline-offset: 2px; }
