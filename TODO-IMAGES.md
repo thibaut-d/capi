@@ -4,7 +4,7 @@ Point d'entrée Codex : [TODO-CODEX.md](TODO-CODEX.md) (images + Reddit). Ce fic
 
 Liste des images à générer ou à trouver. Le pipeline, les formats et le manifeste sont décrits dans
 [docs/content/images.md](docs/content/images.md) ; la charte visuelle dans
-[docs/content/prompts/visual-charter.md](docs/content/prompts/visual-charter.md) ; les fiches de
+[docs/design/charte-graphique.md](docs/design/charte-graphique.md) ; les fiches de
 référence dans [docs/design/reference/](docs/design/reference/).
 
 Règles (chemins et commandes corrigés le 2026-09-23) : une entrée par image ; le prompt est complet
@@ -14,14 +14,29 @@ et se suffit ; **jamais de texte dans l'image** ; format WebP, déposé dans
 `pnpm validate:content` puis `pnpm --filter web build` doivent passer ; statut `todo` → `done`
 (ou `rejected` avec le motif, puis nouveau prompt).
 
+## Priorité du 2026-11-05 : tout passer en photoréaliste
+
+Décision du propriétaire ([charte graphique](docs/design/charte-graphique.md) § 2,
+[ADR 0009](docs/decisions/0009-charte-premium-photorealiste.md)) : **le dessin à plat et la planche peinte sont
+abandonnés.** Les entrées `done` ci-dessous gardent la trace de ce qui a été fait, mais leur style et leurs
+« mains d'enfant » sont **obsolètes** : on ne les réutilise pas. Un prompt repris d'ici garde son sujet et prend
+le style commun de la charte.
+
+132 images sont à remplacer, par lots, chacun validé sur capture avant le suivant. Avant de générer, chercher une
+vraie photo libre.
+
+1. **Pilote** : Quickfire, Carolina Reaper et une étape du guide, pour régler le prompt commun.
+2. **Parcours Commencer** : les 46 dessins à plat et la vignette corrigée à la main (`guide/*`).
+3. **Fiches du catalogue** : les 85 planches peintes (`*/hero-illustration.webp` et `guide/*` botaniques).
+
 ## Format d'une entrée
 
 ```
 ### <chemin cible>
 - Statut : todo | done | rejected
 - Taille : 1600 px de large, vertical 4:5 | carré | bandeau 3:1
-- Style : photo réaliste premium | illustration simple et colorée | pictogramme plein
-- Référence : docs/design/reference/<fichier>.png (pour l'ambiance, jamais pour le contenu)
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/<fichier>.png (pour l'ambiance, jamais pour le contenu)
 - Prompt : …
 - Commentaire : … (si rejected)
 ```
@@ -34,7 +49,7 @@ plus lisible pour l'enfant. Dépôt : `apps/web/public/images/guide/<page>/<écr
 `"path": "guide/<page>/<écran>.webp"` ; puis ajouter `"image": "guide/<page>/<écran>.webp"` à l'écran
 dans `packages/content/pages/<page>.json` (le validateur refuse une image absente du manifeste).
 
-**Style commun à tout le parcours** (à recopier en tête de chaque prompt) : illustration simple et
+**Ancien style, obsolète depuis le 2026-11-05, conservé pour mémoire :** illustration simple et
 colorée, à plat, contours épais et arrondis, fond crème uni (#F3EEE6), une seule scène centrée, gros
 plan sur le geste ou l'objet, mains d'enfant (9-11 ans) quand il y a un geste, couleurs vives mais
 douces (rouge piment #D2261C, vert feuille #2E8B3A, jaune soleil #F5B800), **aucun texte, aucun

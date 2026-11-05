@@ -693,7 +693,7 @@ validateur t'avertit). Autant n'en déclarer qu'un.
    (« Ailes sucrées, goût de pomme »). Une étape tient en une phrase.
 6. **Jamais deux fois la même information.** Si le fruit fait 4 cm dans `fruit.sizeCm`, ne le
    réécris ni dans `highlights`, ni dans `strengths`, ni dans `closing`.
-7. **Deux lecteurs à la fois** : un enfant dyslexique de neuf ans et un adulte expert. Phrases
+7. **Deux lecteurs à la fois** : un enfant dyslexique de 11 ans et un adulte expert. Phrases
    courtes, jamais infantilisantes, détail en `related` et dans les notes.
 8. Identifiants, clés et énumérations ne se traduisent jamais.
 

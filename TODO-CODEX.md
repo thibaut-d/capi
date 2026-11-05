@@ -20,7 +20,7 @@ demande jamais au propriétaire de lire ou mesurer quelque chose à notre place.
 ## 1. Images à produire
 
 Liste, format des entrées et pipeline : [TODO-IMAGES.md](TODO-IMAGES.md), la liste de travail.
-Charte : [docs/content/prompts/visual-charter.md](docs/content/prompts/visual-charter.md). Statut
+Charte : [docs/design/charte-graphique.md](docs/design/charte-graphique.md), photoréaliste seulement depuis le 2026-11-05. Statut
 `todo` → `done` dans ce fichier-là ; manifeste : `packages/content/images.json`.
 
 **État au 2026-10-02.** Les **62 entrées** de la liste sont terminées : 48 illustrations du parcours

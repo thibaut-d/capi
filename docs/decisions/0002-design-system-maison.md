@@ -1,6 +1,6 @@
 # 0002 — Design system maison plutôt que Material
 
-Date : 2026-09-16. Statut : accepté.
+Date : 2026-09-16. Statut : accepté ; rendu de référence précisé par l'[ADR 0009](0009-charte-premium-photorealiste.md).
 
 **Contexte.** Le rendu de référence est celui des fiches fournies par le propriétaire
 (`docs/design/reference/`) : papier crème, bandeaux au pinceau, titres condensés, annotations

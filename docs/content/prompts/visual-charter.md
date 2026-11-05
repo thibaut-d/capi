@@ -5,7 +5,8 @@ diagnostic) : il fixe la **charte** et les **règles de lisibilité** que l'app 
 system ([spec du socle §6](../../superpowers/specs/2026-09-16-capi-foundation-design.md)). ChatGPT
 produit des images entières ; l'app rend les fiches en code, avec des images individuelles.
 
-Archivé le 2026-09-17, verbatim.
+Archivé le 2026-09-17, verbatim. **Archive** : le rendu est désormais fixé par la
+[charte graphique](../../design/charte-graphique.md) ; ses règles de lisibilité restent valables.
 
 ---
 

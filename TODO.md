@@ -12,6 +12,10 @@ et les questions encore ouvertes. Décisions du propriétaire du 2026-09-19, rep
 
 ## Priorités d'exécution
 
+**Première priorité depuis le 2026-11-05 : le graphisme et les images.** Le site est jugé enfantin ; la cible est
+un catalogue haut de gamme, avec photos ou photoréaliste. Autorité et ordre de réalisation :
+[charte graphique](docs/design/charte-graphique.md) § 7 ; images : [TODO-IMAGES.md](TODO-IMAGES.md).
+
 **Décision historique du propriétaire du 2026-09-27.** Le temps de modèle avancé était limité et
 servait d'abord aux **décisions de conception** qui mettent en cohérence plusieurs documents. Chaque
 priorité se termine par **une spec validée et un plan découpé en petites tâches**, chacune avec son

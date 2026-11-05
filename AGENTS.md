@@ -10,13 +10,14 @@ on travaille ; *quoi* construire est dans les documents d'autorité ci-dessous.
 toute API : on conçoit d'abord ce qui est **utile à l'utilisateur** — quelle question il se pose,
 quelle réponse il attend, dans quel ordre, avec quels mots, sur quel écran. L'ordre est toujours :
 
-1. **UX** — qui lit (les deux lecteurs : l'enfant dyslexique de 9 ans et l'adulte expert), dans
+1. **UX** — qui lit (les deux lecteurs : l'enfant dyslexique de 11 ans et l'adulte expert), dans
    quelle situation, ce qu'il veut savoir en trois secondes, ce qu'il veut vérifier ensuite.
 2. **Architecture de l'information** — quelles informations existent, lesquelles comptent, comment
    elles se regroupent, se hiérarchisent, se nomment ; ce qui est visible, ce qui est replié, ce
    qui est calculé, ce qui est cité.
 3. **Design** — la forme : carte, fiche longue, détails ; PICTO + MOT-CLÉ + VALEUR ; maquette ou
-   capture avant tout code.
+   capture avant tout code, conforme à la [charte graphique](docs/design/charte-graphique.md) : un rendu
+   premium, qui simplifie sans jamais être enfantin.
 4. **Technique** — seulement ensuite : schéma Zod, modèle de données, moteur, composants. Le
    schéma **exécute** un design de données déjà validé ; il ne le remplace jamais.
 
@@ -32,6 +33,7 @@ moteur, honnêteté sur la provenance), il n'entre pas dans le modèle.
 | --- | --- |
 | [docs/product/vision.md](docs/product/vision.md) | **Le produit.** Texte du propriétaire, verbatim ; on ne le modifie pas, on le cite. |
 | [docs/superpowers/specs/](docs/superpowers/specs/) | **Les décisions de conception**, par sujet (socle, setups, moteur). Une feature non spécifiée ne se construit pas par inférence. |
+| [docs/design/charte-graphique.md](docs/design/charte-graphique.md) | **Le rendu** : images, typographie, couleurs, composition. Toute page et toute image s'y conforment ; références dans `docs/design/reference/charte-2026-11/`. |
 | [docs/content/REDACTION.md](docs/content/REDACTION.md) | **La notice du rédacteur** : ce qu'on peut écrire, où, avec quelles commandes, quelles valeurs et quels messages d'erreur. Tout agent qui ajoute du contenu (fiche, page, parcours, terme, modèle, image) la suit ; les gabarits sont dans `packages/content/__templates__/`. |
 | [docs/content/variety-card-structure.md](docs/content/variety-card-structure.md) | **La fiche variété** : périmètre du catalogue, trois niveaux, modèle, règles. Le schéma Zod en est la version exécutable ; les deux changent dans le même commit. |
 | [docs/content/guide-plan.md](docs/content/guide-plan.md) | **Le plan du guide** et, en annexe A, le backlog des variétés. |
@@ -45,7 +47,7 @@ moteur, honnêteté sur la provenance), il n'entre pas dans le modèle.
 | [README.md](README.md) | **La porte d'entrée du dépôt** : installation, commandes et liens ; aucun arbitrage produit. |
 | [docs/decisions/](docs/decisions/) | **Les décisions structurantes acceptées** : contexte, décision et conséquences ; une nouvelle ADR remplace une ancienne sans la réécrire. |
 
-En cas de conflit : vision > spec > structure de fiche > plan > notes. Une décision du propriétaire
+En cas de conflit : vision > spec et charte graphique > structure de fiche > plan > notes. Une décision du propriétaire
 prise en conversation est reportée dans le document concerné le jour même, datée.
 
 ## 3. Contenu et sources
@@ -63,7 +65,7 @@ prise en conversation est reportée dans le document concerné le jour même, da
 ## 4. Rédaction
 
 - Deux lecteurs à la fois : microphrases, PICTO + MOT-CLÉ + VALEUR, jamais infantilisant, détail à
-  la demande.
+  la demande. Simple ne veut pas dire enfantin : ni le ton ni l'image ne s'adressent à un petit enfant.
 - Français d'abord (`fr` obligatoire), puis en, de, es, it ; identifiants et énumérations jamais
   localisés.
 - On n'écrit jamais « adapté à 30 cm » ni « adapté à l'Auvergne » : des traits universels, et le
@@ -193,7 +195,9 @@ aucune procédure manuelle pour le projet.
   `docs/content/REDACTION.md`, les documents d'autorité, les règles de provenance et le gate complet.
 - **Images et Reddit** : [TODO-IMAGES.md](TODO-IMAGES.md) et [TODO-CODEX.md](TODO-CODEX.md) restent
   les listes spécialisées, sans réserver ces tâches à un outil particulier. Chaque image livrée
-  reçoit son entrée dans `packages/content/images.json`, validée en CI.
+  reçoit son entrée dans `packages/content/images.json`, validée en CI, et suit la
+  [charte graphique](docs/design/charte-graphique.md) § 2 : photo réelle libre, sinon photoréaliste généré
+  et signalé ; plus aucun dessin à plat ni planche peinte.
 - **DevOps sensible** : les agents prennent aussi en charge le VPS, Caddy, Docker, DNS, secrets,
   clés SSH, comptes techniques et déploiements. Avant toute action destructive ou susceptible
   d'affecter un autre service du VPS, l'agent inspecte l'état, borne exactement la cible, prévoit le

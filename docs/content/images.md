@@ -1,6 +1,7 @@
 # Images de contenu : provenance, format, pipeline
 
-Établi le 2026-09-17. **Révisé le 2026-09-23** : dossier réel (§ 2), format réel du manifeste et
+Établi le 2026-09-17. **Style révisé le 2026-11-05** : photo réelle libre, sinon photoréaliste généré
+([charte graphique](../design/charte-graphique.md) § 2). **Révisé le 2026-09-23** : dossier réel (§ 2), format réel du manifeste et
 commande réelle (§ 3, § 3.1), pipeline Codex sans Expo (§ 4). Les fiches sont **très visuelles et
 peu textuelles** ; les images en sont la moitié. Ce document dit d'où elles viennent, comment elles
 sont nommées, validées et produites.
@@ -17,7 +18,7 @@ fiche ne l'affiche alors qu'une fois.
 | Source | Quand | Obligations |
 | --- | --- | --- |
 | **Libre de droits** : Wikimedia Commons, Creative Commons (CC0, CC BY, CC BY-SA), domaine public, banques libres (Unsplash, Pexels…) | photos réelles de variétés, de symptômes, de matériel | licence compatible avec une app distribuée ; auteur, URL et licence enregistrés ; attribution affichée **sur l'image même**, par la pastille CC cliquable de la fiche (il n'y a pas d'écran « Crédits ») ; **pas de NC ni de ND** |
-| **Générée** par ChatGPT / Codex à partir d'un prompt écrit par un agent | héros de fiche, illustrations pédagogiques, coups de pinceau, décors végétaux, tout ce que Commons n'a pas | prompt conservé dans le manifeste pour pouvoir régénérer ; style conforme à la [charte](prompts/visual-charter.md) |
+| **Générée photoréaliste** à partir d'un prompt écrit par un agent | ce que les sources libres n'ont pas : héros de fiche, gestes du guide ; toujours après avoir cherché une vraie photo | prompt conservé dans le manifeste pour pouvoir régénérer ; style conforme à la [charte](prompts/visual-charter.md) |
 
 Jamais : image sous copyright sans licence, capture d'un site marchand, logo de marque (Plagron,
 Root Riot…) autrement que par une photo libre ou une illustration générique « flacon A / flacon B ».
@@ -107,9 +108,9 @@ Le cycle :
 3. Le rendu se regarde sur le site construit (`pnpm --filter web dev`, `http://localhost:4321/fr/`).
    Une image qui ne convient pas repasse à `todo` avec le motif, et le prompt est corrigé.
 
-Un prompt d'image dit toujours : le sujet précis, « photo réaliste premium » ou « illustration
-simple et colorée » ou « pictogramme plein », la lumière et le fond, **« sans texte »**, et le format
-(vertical / carré / bandeau). Il ne demande jamais une fiche entière.
+Un prompt d'image commence par le style commun de la
+[charte graphique](../design/charte-graphique.md) § 2, puis dit le sujet précis, les traits exacts tirés de
+la fiche, la lumière et le fond, **« sans texte »**, et le format (vertical / carré / bandeau). Il ne demande jamais une fiche entière.
 
 ## 5. Les pictogrammes
 

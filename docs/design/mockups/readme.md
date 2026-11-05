@@ -1,5 +1,9 @@
 # Maquettes — fiche variété (étape 4 du chantier 1)
 
+**Depuis le 2026-11-05, la maquette de référence du rendu est `charte-premium-fiche.html`** (données réelles de
+Quickfire, [charte graphique](../charte-graphique.md)). Les maquettes ci-dessous valent pour l'ordre et la densité
+des sections, plus pour leur style « crème-pinceau ».
+
 Maquettes HTML statiques, mobile 390 px, rendues en PNG par `node scripts/render-mockups.mjs`
 (Playwright installé dans `tmp/pw`, hors git). Elles mettent en forme
 [variety-data-design.md](../../content/variety-data-design.md) avec la charte « crème-pinceau »

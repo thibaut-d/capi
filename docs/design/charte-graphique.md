@@ -1,0 +1,119 @@
+# Charte graphique de Brindilo
+
+**Document d'autorité sur le rendu**, posé le 2026-11-05 après la remarque du propriétaire : « J'étais
+parti sur un catalogue haut de gamme et le résultat est enfantin ; les illustrations semblent sorties
+d'un livre pour enfants alors que je voulais des photos ou du photoréaliste généré. » Il applique la
+[vision](../product/vision.md) § 3 : *premium, jeune, naturel, moderne, collectionnable, jamais
+infantilisant.* Décision : [ADR 0009](../decisions/0009-charte-premium-photorealiste.md).
+
+Référence à regarder avant toute page ou toute image :
+[reference/charte-2026-11/](reference/charte-2026-11/). Maquette de la traduction sur téléphone :
+[mockups/charte-premium-fiche.html](mockups/charte-premium-fiche.html).
+
+## 1. L'idée
+
+Une revue d'horticulture qu'on a envie de garder, lisible par un lecteur dyslexique de 11 ans. C'est
+**l'image et la typographie** qui parlent au jeune lecteur, jamais un style enfantin. Le fruit est la
+vedette : une grande image réaliste, un nom immense, le reste en retrait.
+
+**Test avant de livrer une page ou une image :** posée sur la table d'un adulte passionné, cette page
+ressemble-t-elle à un beau catalogue ou à un cahier d'activités ? Au moindre doute, c'est refusé.
+
+## 2. Images
+
+| Rang | Source | Règle |
+| --- | --- | --- |
+| 1 | **Photo réelle sous licence libre** | toujours cherchée d'abord pour une variété, un symptôme, un ravageur |
+| 2 | **Photoréaliste généré** | quand aucune photo libre n'existe ; marqué « Image générée » à l'écran |
+
+**Interdit dans le contenu publié :** dessin à plat, contours épais, aquarelle, planche botanique,
+rendu 3D de jouet, mascotte, et toute main d'enfant mise en scène. Les mains, quand il en faut, sont
+des mains d'adulte ou gantées, cadrées serré. Le schéma reste permis quand une photo ne peut pas
+montrer la chose (coupe de godet, cycle) : réaliste de matière, comme la coupe de pot de la référence
+Stratiolaelaps, jamais un dessin d'enfant.
+
+**Style commun des prompts** (à recopier en tête de chaque prompt, jamais en le raccourcissant) :
+
+> Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible
+> profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures
+> des feuilles, terreau granuleux), couleurs riches et naturelles, fond de feuillage flou ou papier ivoire
+> uni #F8F3E8 selon l'entrée, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la
+> page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de
+> dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant.
+
+**Exactitude.** Une image générée d'une variété nommée suit les données de sa fiche : couleur, forme,
+taille, port, fruit dressé ou pendant. Elle est relue contre `fruit` et `plant` avant livraison, et refusée
+si elle montre un autre piment. Pour un **symptôme ou un ravageur**, où l'image sert à reconnaître, la
+photo réelle est exigée dès qu'elle existe ; une image générée y est marquée, et un organisme grossi porte
+« Vue très agrandie », comme dans la référence.
+
+**Traitement à l'écran.** L'image n'est jamais recouverte d'un voile ni enfermée dans un panneau de
+couleur. Elle touche les bords de l'écran et se fond dans le papier. Peu d'images, mais grandes.
+
+## 3. Typographie
+
+| Rôle | Police | Usage |
+| --- | --- | --- |
+| Nom et grands titres | **Montserrat** 900, capitales, très serré | le nom remplit la largeur de l'écran |
+| Une ligne forte par page | **Kaushan Script**, rouge piment, légèrement inclinée | l'accroche ; les mots Forces et Faiblesses |
+| Annotation sur une image | **Caveat** 600 | une ou deux par page, reliée au sujet par une flèche fine |
+| Titres de section | **Montserrat** 800, capitales espacées, trait de pinceau rouge dessous | jamais de bandeau rempli |
+| Lecture | **Luciole** | inchangée, choisie pour la dyslexie |
+
+Sortent du site : Anton, Permanent Marker, Oswald. La marque Brindilo n'est pas écrite au pinceau : elle
+reste discrète, le nom de la variété est la vedette. Le pinceau ne vaut que si on s'en prive : **une seule
+ligne au pinceau par écran**.
+
+Le corps ne descend jamais sous 16 px, et 14 px pour la seule mention de provenance. Les exemples du
+propriétaire sont des affiches A4 très denses : on en reprend le **langage**, jamais la densité. Sur
+téléphone, la vision fait foi : une colonne, très grandes polices, une idée à la fois.
+
+## 4. Couleurs
+
+| Jeton proposé | Valeur | Rôle |
+| --- | --- | --- |
+| Ivoire | `#F8F3E8` | le papier, la seule surface des pages |
+| Encre | `#0D0D0D` | titres et texte |
+| Gris chaud | `#5A564E` | précisions |
+| Filet | `#D9D1BF` | séparations |
+| Piment | `#C5161D` | accent principal, plus profond que le rouge actuel |
+| Feuille | `#1E6B2E` | forces, réussite |
+| Soleil | `#E9A400` | précocité, repères |
+
+Pas de grands aplats de couleur, pas de dégradés décoratifs. La couleur vient des images.
+
+## 5. Composition
+
+- **Filets plutôt que cartes.** Les infos sont posées sur le papier, séparées par un filet. La carte blanche
+  arrondie est réservée à ce qui se manipule : un résultat, une action.
+- **Notes en pictogrammes** : cinq cœurs, piments, éclairs, pousses ou paniers, puis la valeur en grand.
+  Plus de pastilles jaunes identiques pour toutes les notes.
+- **Pictogrammes SVG dessinés, unis et recolorables.** Plus aucun emoji dans l'interface : les emoji changent
+  d'un téléphone à l'autre et donnent à eux seuls l'air enfantin. L'[ADR 0002](../decisions/0002-design-system-maison.md)
+  prévoyait déjà ces SVG et [images.md](../content/images.md) § 5 les laissait en cible non réalisée.
+- **Annotations et vignettes rondes** : une flèche fine et quelques mots à la main ; une vignette ronde pour
+  un détail ou une vue agrandie.
+- **Motif végétal gravé**, très pâle, à la manière des feuilles en marge des exemples : seulement s'il est
+  fin. Une forme grossière est pire que rien.
+- **Pas de bouton jaune criard ni de pastille en sucre d'orge** : un seul accent par écran.
+
+## 6. Ce qui reste
+
+PICTO + MOT-CLÉ + VALEUR, 3 à 5 informations par section, une colonne au téléphone, détail à la demande,
+mention « Image générée », contrôles de contraste et d'accessibilité : ces règles ne changent pas.
+Les **contenus** des exemples (doses, valeurs de biochar, seuils) ne sont pas vérifiés : ils ne servent
+jamais de source.
+
+## 7. État et chantier
+
+Écart relevé le 2026-11-05 entre le site et cette charte, dans l'ordre de réalisation :
+
+1. **Images existantes** : sur 153, **132 sont à remplacer** (85 planches botaniques peintes, 46 dessins à plat,
+   1 corrigée à la main) ; 21 restent (7 photos libres, 14 photoréalistes). Liste et lots dans
+   [TODO-IMAGES.md](../../TODO-IMAGES.md).
+2. **Héros de fiche** : une photo sous un voile opaque à environ 90 %, ou une image générée réduite dans un
+   panneau rouge sombre. À remplacer par la composition de la maquette.
+3. **Jetons et polices** : tailles, couleurs et polices de la § 3 et de la § 4.
+4. **Pictogrammes SVG et notes** : suppression des emoji, notes en pictogrammes.
+5. **Cartes vers filets** : fiche, puis catalogue, guide, accueil, application.
+6. **Accueil** : retirer les piments dessinés ajoutés le 2026-11-05, en contradiction avec cette charte.

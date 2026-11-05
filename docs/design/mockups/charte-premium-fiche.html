@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maquette charte premium</title>
+<!-- Maquette de la charte du 2026-11-05 : données réelles de quickfire.json, images déjà au manifeste.
+     Polices chargées de Google Fonts pour la maquette seulement ; le site les servira en local. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Kaushan+Script&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+@font-face { font-family: 'Luciole'; font-weight: 400; src: url('../../../apps/web/public/fonts/luciole-400.woff2') format('woff2'); }
+@font-face { font-family: 'Luciole'; font-weight: 700; src: url('../../../apps/web/public/fonts/luciole-700.woff2') format('woff2'); }
+:root {
+  --ivoire: #F8F3E8; --encre: #0D0D0D; --gris: #5A564E; --filet: #D9D1BF; --eteint: #D8D3C8;
+  --piment: #C5161D; --feuille: #1E6B2E; --soleil: #E9A400;
+  --titre: 'Montserrat', sans-serif; --pinceau: 'Kaushan Script', cursive; --main: 'Caveat', cursive; --texte: 'Luciole', sans-serif;
+}
+* { box-sizing: border-box; }
+html { background: var(--ivoire); }
+body { margin: 0 auto; max-width: 390px; background: var(--ivoire); color: var(--encre); font-family: var(--texte); font-size: 18px; line-height: 1.4; overflow-x: hidden; position: relative; }
+.marge { padding: 0 20px; }
+
+/* En-tête : le nom d'abord, en très grand ; le pinceau pour une seule ligne. */
+.espece { margin: 0; padding-top: 22px; font: 600 13px var(--titre); letter-spacing: .26em; text-transform: uppercase; }
+h1 { margin: 6px 0 0; font: 900 57px/0.98 var(--titre); letter-spacing: -.035em; text-transform: uppercase; }
+.accroche { margin: 2px 0 0; font: 400 31px/1.1 var(--pinceau); color: var(--piment); text-wrap: balance; transform: rotate(-1.5deg); transform-origin: left; }
+
+/* La photo sans voile : elle se fond dans le papier par le bas et par le haut. */
+.hero { position: relative; margin-top: -6px; height: 470px; }
+.hero img { width: 100%; height: 100%; object-fit: cover; object-position: center 40%; display: block;
+  -webkit-mask-image: linear-gradient(transparent 0, #000 9%, #000 86%, transparent 100%); mask-image: linear-gradient(transparent 0, #000 9%, #000 86%, transparent 100%); }
+.badge { position: absolute; right: 14px; top: 26px; width: 104px; height: 104px; border-radius: 50%; display: grid; place-content: center; text-align: center; background: var(--piment); color: #fff; font: 900 26px/1 var(--titre); box-shadow: 0 6px 18px rgba(90, 10, 10, .28); }
+.badge small { display: block; margin-top: 4px; font: 800 10.5px/1.15 var(--titre); letter-spacing: .03em; text-transform: uppercase; }
+.note-main { position: absolute; left: 14px; top: 340px; margin: 0; width: 86px; font: 600 27px/1 var(--main); transform: rotate(-5deg); }
+.note-fleche { position: absolute; left: 62px; top: 292px; width: 44px; height: 46px; transform: scaleY(-1); }
+.provenance { position: absolute; right: 20px; bottom: 16px; margin: 0; font-size: 14px; color: var(--gris); }
+
+/* Titres de section : capitales espacées et trait de pinceau, sans bandeau. */
+.section { margin-top: 38px; }
+h2 { margin: 0 0 4px; font: 800 17px var(--titre); letter-spacing: .2em; text-transform: uppercase; }
+.trait { display: block; width: 170px; height: 8px; margin-bottom: 12px; fill: var(--piment); }
+
+/* Lignes séparées d'un filet : plus de carte blanche autour de chaque groupe. */
+.note { display: grid; grid-template-columns: 34px 1fr auto; column-gap: 12px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--filet); }
+.note:last-child { border-bottom: 0; }
+.picto { width: 30px; height: 30px; }
+.note__mot { font-weight: 700; font-size: 19px; line-height: 1.15; }
+.note__mot span { display: block; font-weight: 400; font-size: 16px; color: var(--gris); }
+.note__val { font: 900 24px var(--titre); letter-spacing: -.02em; }
+.note__icones { grid-column: 2 / -1; display: flex; gap: 6px; margin-top: 6px; }
+.note__icones svg { width: 26px; height: 26px; }
+.off { fill: var(--eteint); }
+
+.fait { display: grid; grid-template-columns: 34px 1fr; column-gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--filet); align-items: start; }
+.fait:last-child { border-bottom: 0; }
+.fait__mot { display: block; font-size: 16px; color: var(--gris); }
+.fait__val { display: block; font: 800 25px/1.15 var(--titre); letter-spacing: -.02em; }
+.fait__val small { display: block; font: 400 16px var(--texte); letter-spacing: 0; color: var(--gris); margin-top: 3px; }
+
+/* Grande image au bord de l'écran, légende écrite à la main. */
+.pleine { position: relative; margin: 6px 0 4px; }
+.pleine img { display: block; width: 100%; height: 340px; object-fit: cover; -webkit-mask-image: linear-gradient(#000 88%, transparent); mask-image: linear-gradient(#000 88%, transparent); }
+
+.bilan { position: relative; }
+.bilan h3 { margin: 0 0 6px; font: 400 36px/1 var(--pinceau); transform: rotate(-1.5deg); transform-origin: left; }
+.vert { color: var(--feuille); } .rouge { color: var(--piment); }
+.bilan ul { margin: 0; padding: 0; list-style: none; }
+.bilan li { display: grid; grid-template-columns: 28px 1fr; gap: 12px; padding: 8px 0; font-size: 19px; line-height: 1.25; align-items: start; }
+.rond { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; color: #fff; }
+.rond svg { width: 15px; height: 15px; }
+
+.fin { margin: 42px 0 26px; text-align: center; }
+.fin p { margin: 0; font: 600 34px/1 var(--main); transform: rotate(-2deg); }
+.fin small { display: block; margin-top: 14px; font: 600 12px var(--titre); letter-spacing: .3em; text-transform: uppercase; color: var(--gris); }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="coeur" viewBox="0 0 24 24"><path d="M12 21C5.5 15.8 2 12.4 2 8.3 2 5.2 4.4 3 7.2 3c1.9 0 3.7 1 4.8 2.7C13.1 4 14.9 3 16.800 3 19.600 3 22 5.200 22 8.300c0 4.100-3.500 7.500-10 12.700z"/></symbol>
+  <symbol id="piment" viewBox="0 0 24 24"><path d="M15.300 2.400c-.5 1.200-.2 2.400.6 3.200 1.700.2 3.300 1.700 3.500 3.700.3 3.500-2.300 7.600-6.300 10.200-3 2-6.700 2.800-10.300 2.300 3.400-1.200 5.700-3.300 7.200-6.400.9-2 1.300-4.300 1.900-6.200.5-1.600 1.700-2.800 3.300-3.300-.4-1.300-.2-2.700.6-3.800z"/></symbol>
+  <symbol id="eclair" viewBox="0 0 24 24"><path d="M13.500 1.500 4 13.800h6.300L8.700 22.500 20 9.500h-6.700z"/></symbol>
+  <symbol id="pousse" viewBox="0 0 24 24"><path d="M11 22v-7.200C10.600 10.800 7.300 8.200 2.500 8c0 4.700 3.200 7.700 7.200 7.900H11zm2 0v-5.100c4.200-.2 8.500-3.600 8.500-10.400-5.200.1-9.100 3-9.500 7.700l1 .1z"/></symbol>
+  <symbol id="panier" viewBox="0 0 24 24"><path d="M9.300 2.600 5.700 9H2v2.300h1.100L5 21h14l1.900-9.700H22V9h-3.700l-3.600-6.400-1.900 1.100L15.700 9H8.300l2.900-5.300zM8.500 13.500h1.800v5H8.500zm3 0h1.800v5h-1.800zm3 0h1.800v5h-1.800z"/></symbol>
+  <symbol id="regle" viewBox="0 0 24 24"><path d="M2 17 17 2l5 5L7 22zm4-1 1.200 1.200 1.400-1.400L7.400 14.600zm3-3 2 2 1.400-1.400-2-2zm3-3 1.200 1.200 1.400-1.400-1.200-1.200zm3-3 2 2 1.400-1.400-2-2z"/></symbol>
+  <symbol id="point" viewBox="0 0 24 24"><path d="M12 1.500A7.800 7.800 0 0 0 4.200 9.300C4.200 15 12 22.500 12 22.500s7.800-7.500 7.800-13.200A7.800 7.800 0 0 0 12 1.500zm0 11a3.200 3.200 0 1 1 0-6.400 3.200 3.200 0 0 1 0 6.400z"/></symbol>
+  <symbol id="ok" viewBox="0 0 16 16"><path d="M2.500 8.500 6.500 12.500 13.500 4" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="non" viewBox="0 0 16 16"><path d="M3.500 3.500 12.500 12.500M12.500 3.500 3.500 12.500" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"/></symbol>
+  <symbol id="trait" viewBox="0 0 170 8" preserveAspectRatio="none"><path d="M1 4.200C30 1.800 60 1.400 92 2c28 .5 54 .8 77 2.400-26 1.800-48 2.200-76 2.400-32 .3-62 0-92-2.600z"/></symbol>
+</svg>
+
+<header class="marge">
+  <p class="espece">Capsicum annuum</p>
+  <h1>Quickfire</h1>
+  <p class="accroche">Le petit piment thaï qui va vite</p>
+</header>
+
+<div class="hero">
+  <img src="../../../apps/web/public/images/varieties/quickfire/hero.webp" alt="Plant de Quickfire couvert de petits fruits rouges dressés, en pot de terre cuite">
+  <div class="badge">2022<small>Prix All-America Selections</small></div>
+  <p class="note-main">Un plant de 15&nbsp;cm&nbsp;!</p>
+  <svg class="note-fleche" viewBox="0 0 62 62" fill="none" stroke="#0D0D0D" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4c1 22 16 39 46 46"/><path d="M38 52l15-1-8-13"/></svg>
+  <p class="provenance">Image générée</p>
+</div>
+
+<section class="section marge">
+  <h2>Évaluations sur 5</h2>
+  <svg class="trait"><use href="#trait"/></svg>
+  <div class="note"><svg class="picto" style="fill:var(--piment)"><use href="#coeur"/></svg><div class="note__mot">Goût<span>Bon</span></div><div class="note__val">3/5</div>
+    <div class="note__icones" style="fill:var(--piment)"><svg><use href="#coeur"/></svg><svg><use href="#coeur"/></svg><svg><use href="#coeur"/></svg><svg class="off"><use href="#coeur"/></svg><svg class="off"><use href="#coeur"/></svg></div></div>
+  <div class="note"><svg class="picto" style="fill:var(--piment)"><use href="#piment"/></svg><div class="note__mot">Force<span>Fort</span></div><div class="note__val">3/5</div>
+    <div class="note__icones" style="fill:var(--piment)"><svg><use href="#piment"/></svg><svg><use href="#piment"/></svg><svg><use href="#piment"/></svg><svg class="off"><use href="#piment"/></svg><svg class="off"><use href="#piment"/></svg></div></div>
+  <div class="note"><svg class="picto" style="fill:var(--soleil)"><use href="#eclair"/></svg><div class="note__mot">Rapidité<span>Très précoce</span></div><div class="note__val">5/5</div>
+    <div class="note__icones" style="fill:var(--soleil)"><svg><use href="#eclair"/></svg><svg><use href="#eclair"/></svg><svg><use href="#eclair"/></svg><svg><use href="#eclair"/></svg><svg><use href="#eclair"/></svg></div></div>
+  <div class="note"><svg class="picto" style="fill:var(--feuille)"><use href="#pousse"/></svg><div class="note__mot">Facilité<span>Facile</span></div><div class="note__val">4/5</div>
+    <div class="note__icones" style="fill:var(--feuille)"><svg><use href="#pousse"/></svg><svg><use href="#pousse"/></svg><svg><use href="#pousse"/></svg><svg><use href="#pousse"/></svg><svg class="off"><use href="#pousse"/></svg></div></div>
+  <div class="note"><svg class="picto" style="fill:#A8481C"><use href="#panier"/></svg><div class="note__mot">Productivité<span>Productif</span></div><div class="note__val">4/5</div>
+    <div class="note__icones" style="fill:#A8481C"><svg><use href="#panier"/></svg><svg><use href="#panier"/></svg><svg><use href="#panier"/></svg><svg><use href="#panier"/></svg><svg class="off"><use href="#panier"/></svg></div></div>
+</section>
+
+<section class="section">
+  <div class="marge">
+    <h2>Le fruit</h2>
+    <svg class="trait"><use href="#trait"/></svg>
+  </div>
+  <div class="pleine"><img src="../../../apps/web/public/images/varieties/quickfire/fruit.webp" alt="Fruits de Quickfire"></div>
+  <div class="marge">
+    <div class="fait"><svg class="picto" style="fill:var(--piment)"><use href="#piment"/></svg><div><span class="fait__mot">Couleur</span><span class="fait__val">Rouge vif à maturité</span></div></div>
+    <div class="fait"><svg class="picto"><use href="#regle"/></svg><div><span class="fait__mot">Taille</span><span class="fait__val">≈ 4,3 cm</span></div></div>
+  </div>
+</section>
+
+<section class="section marge">
+  <h2>La plante</h2>
+  <svg class="trait"><use href="#trait"/></svg>
+  <div class="fait"><svg class="picto"><use href="#regle"/></svg><div><span class="fait__mot">Hauteur</span><span class="fait__val">15 cm<small>15 à 30 cm annoncés par Tummelsta Chili</small></span></div></div>
+  <div class="fait"><svg class="picto" style="fill:var(--feuille)"><use href="#pousse"/></svg><div><span class="fait__mot">Port</span><span class="fait__val">Buisson compact, trapu</span></div></div>
+  <div class="fait"><svg class="picto" style="fill:var(--piment)"><use href="#point"/></svg><div><span class="fait__mot">Origine</span><span class="fait__val">Royaume-Uni<small>Tozer Seeds, Surrey</small></span></div></div>
+</section>
+
+<section class="section marge bilan">
+  <h3 class="vert">Forces</h3>
+  <ul>
+    <li><span class="rond" style="background:var(--feuille)"><svg><use href="#ok"/></svg></span>Récolte énorme selon le jury</li>
+    <li><span class="rond" style="background:var(--feuille)"><svg><use href="#ok"/></svg></span>Tient sur un rebord de fenêtre</li>
+    <li><span class="rond" style="background:var(--feuille)"><svg><use href="#ok"/></svg></span>Plant trapu, sans tuteur</li>
+    <li><span class="rond" style="background:var(--feuille)"><svg><use href="#ok"/></svg></span>Au moins trois mois de récolte</li>
+  </ul>
+</section>
+
+<section class="section marge bilan">
+  <h3 class="rouge">Faiblesses</h3>
+  <ul>
+    <li><span class="rond" style="background:var(--piment)"><svg><use href="#non"/></svg></span>Pique fort : « darn hot »</li>
+    <li><span class="rond" style="background:var(--piment)"><svg><use href="#non"/></svg></span>Arômes peu décrits</li>
+    <li><span class="rond" style="background:var(--piment)"><svg><use href="#non"/></svg></span>Un seul essai indépendant</li>
+  </ul>
+</section>
+
+<div class="fin marge">
+  <p>Un plant de 15 cm, des fruits qui piquent fort.</p>
+  <small>Brindilo</small>
+</div>
+</body>
+</html>

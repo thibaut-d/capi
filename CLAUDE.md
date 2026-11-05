@@ -23,7 +23,8 @@ que ce qui est propre à Claude Code sur ce dépôt.
   (un `display` en CSS l'annule).
 - L'agent ne voit pas l'écran : toute page se vérifie par capture Playwright
   (`apps/web/e2e/*.spec.ts`, `toHaveScreenshot`, références dans `e2e/*-snapshots/`) comparée à
-  `docs/design/reference/`, puis par le propriétaire. Une tâche UI est « écrite, non vérifiée »
+  `docs/design/reference/charte-2026-11/` selon [la charte](docs/design/charte-graphique.md), puis par le
+  propriétaire. Une tâche UI est « écrite, non vérifiée »
   tant que la capture n'est pas validée.
 - Python 3 pour les manipulations de texte de `sources/` et `docs/` ; `scripts/*.mjs` pour les
   pipelines hérités (climat, scores) en cours de migration vers `tools/refs`.

@@ -64,8 +64,9 @@ Numéros et noms de la [spec socle](docs/superpowers/specs/2026-09-16-capi-found
 
 ## Le design system
 
-- Référence visuelle : les fiches du propriétaire dans `docs/design/reference/` (papier crème,
-  bandeaux rouges au pinceau, titres condensés, annotations manuscrites, cartes blanches).
+- Rendu : [charte graphique](docs/design/charte-graphique.md) et exemples du propriétaire dans
+  `docs/design/reference/charte-2026-11/` : photos ou photoréaliste, très grands titres, papier ivoire, une
+  touche de pinceau et d'annotation. Le site en cours diffère encore (charte § 7).
 - Jetons dans `packages/tokens` (couleurs, typo, espacements, rayons, ombres) → `dist/tokens.css` ;
   polices locales dans `apps/web/public/fonts/` (Luciole pour le corps, Atkinson Hyperlegible en repli, Anton,
   Permanent Marker, Caveat, Oswald — [licences](apps/web/public/fonts/LICENSES.md)).
