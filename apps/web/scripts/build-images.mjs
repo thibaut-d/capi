@@ -16,7 +16,7 @@ const userAgent = 'capi-build-images/0.1 (https://github.com/thibautdeveraux/cap
 const MAX_SIDE = 1200;
 const QUALITY = 80;
 
-const licenseOf = { 'cc-by-sa-4.0': 'CC-BY-SA-4.0', 'cc-by-sa-3.0': 'CC-BY-SA-3.0', 'cc-by-4.0': 'CC-BY-4.0', 'cc-by-3.0': 'CC-BY-3.0', cc0: 'CC0', pd: 'public-domain' };
+const licenseOf = { 'cc-by-sa-4.0': 'CC-BY-SA-4.0', 'cc-by-sa-3.0': 'CC-BY-SA-3.0', 'cc-by-4.0': 'CC-BY-4.0', 'cc-by-3.0': 'CC-BY-3.0', 'cc-by-2.5': 'CC-BY-2.5', 'cc-by-2.0': 'CC-BY-2.0', cc0: 'CC0', pd: 'public-domain' };
 const stripHtml = (s) => s.replace(/<[^>]+>/g, '').trim();
 
 async function commonsInfo(sourceUrl) {

@@ -151,6 +151,6 @@ sauf `schemaVersion: 1`. Valeurs connues :
 }
 ```
 
-Licences acceptées : `CC0`, `CC-BY-4.0`, `CC-BY-SA-4.0`, `CC-BY-3.0`, `CC-BY-SA-3.0`,
+Licences acceptées : `CC0`, `CC-BY-4.0`, `CC-BY-SA-4.0`, `CC-BY-2.0`, `CC-BY-2.5`, `CC-BY-3.0`, `CC-BY-SA-3.0`,
 `public-domain`, `generated`. Une image `generated` porte `prompt` au lieu de `sourceUrl` ; toutes
 les autres portent `sourceUrl`. Procédure complète : REDACTION.md § 5.

@@ -60,7 +60,7 @@ Exemple copié du fichier :
 | --- | --- | --- |
 | `path` | oui | chemin relatif à `apps/web/public/images/varieties/` ; c'est la valeur écrite dans `images.hero`, `images.fruit`… d'une fiche. Unique dans le manifeste |
 | `alt` | oui | `{ fr, en? }` — ce qu'on voit, une phrase |
-| `license` | oui | **exactement** une de `CC0`, `CC-BY-4.0`, `CC-BY-SA-4.0`, `CC-BY-3.0`, `CC-BY-SA-3.0`, `public-domain`, `generated` (pas « CC BY-SA 4.0 » avec des espaces) |
+| `license` | oui | **exactement** une de `CC0`, `CC-BY-4.0`, `CC-BY-SA-4.0`, `CC-BY-2.0`, `CC-BY-2.5`, `CC-BY-3.0`, `CC-BY-SA-3.0`, `public-domain`, `generated` (autorisées par le propriétaire le 2026-11-06 pour CC BY 2.0 et 2.5 ; pas « CC BY-SA 4.0 » avec des espaces) |
 | `author` | oui | le nom affiché par la source, non vide : c'est ce que montre la pastille CC |
 | `sourceUrl` | oui sauf `generated` | l'URL de la page du fichier (pas celle du binaire) |
 | `prompt` | oui si `generated` | le prompt réellement utilisé |

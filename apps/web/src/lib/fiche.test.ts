@@ -185,6 +185,8 @@ describe('petites dérivations', () => {
   it('ccLabel raccourcit une licence Creative Commons et se tait sur les autres', () => {
     expect(ccLabel('CC-BY-SA-3.0')).toBe('CC BY-SA');
     expect(ccLabel('CC-BY-4.0')).toBe('CC BY');
+    expect(ccLabel('CC-BY-2.0')).toBe('CC BY');
+    expect(ccLabel('CC-BY-2.5')).toBe('CC BY');
     expect(ccLabel('CC0')).toBe('CC0');
     expect(ccLabel('public-domain')).toBe('');
   });

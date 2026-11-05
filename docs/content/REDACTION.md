@@ -567,7 +567,7 @@ attribution. Format réel, à copier :
   reprend l'emplacement en minuscules-tirets : `hero.webp`, `plant.webp`, `fruit.webp`,
   `fruit-cut.webp`, `flower.webp`, `pot-scale.webp`, `seedling.webp`.
 - `alt` : `fr` obligatoire, `en` facultatif — et **rien d'autre** (pas de `de`, `es`, `it` ici).
-- `license` : une de `CC0`, `CC-BY-4.0`, `CC-BY-SA-4.0`, `CC-BY-3.0`, `CC-BY-SA-3.0`,
+- `license` : une de `CC0`, `CC-BY-4.0`, `CC-BY-SA-4.0`, `CC-BY-2.0`, `CC-BY-2.5`, `CC-BY-3.0`, `CC-BY-SA-3.0`,
   `public-domain`, `generated`. **Jamais NC, jamais ND, jamais « tous droits réservés ».**
 - `author` : exactement le nom affiché par la source. La pastille CC l'affiche.
 - `sourceUrl` : obligatoire sauf pour `generated`, qui porte un `prompt` à la place.

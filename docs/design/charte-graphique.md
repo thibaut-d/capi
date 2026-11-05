@@ -23,7 +23,7 @@ ressemble-t-elle à un beau catalogue ou à un cahier d'activités ? Au moindre 
 
 | Rang | Source | Règle |
 | --- | --- | --- |
-| 1 | **Photo réelle sous licence libre** | toujours cherchée d'abord pour une variété, un symptôme, un ravageur |
+| 1 | **Photo réelle sous licence libre** | toujours cherchée d'abord pour une variété, un symptôme, un ravageur ; licences acceptées, CC BY 2.0 et 2.5 comprises depuis le 2026-11-06, dans [images.md](../content/images.md) § 3 |
 | 2 | **Photoréaliste généré** | quand aucune photo libre n'existe ; marqué « Image générée » à l'écran |
 
 **Interdit dans le contenu publié :** dessin à plat, contours épais, aquarelle, planche botanique,
@@ -109,9 +109,9 @@ jamais de source.
 Réalisé le 2026-11-05 : jetons et polices, héros de fiche, pictogrammes SVG et notes, filets à la place des cartes,
 carte de catalogue, accueil, guide. Les images suivent par lots :
 
-- **Vraies photos libres** posées sur 28 emplacements de fiches et 8 écrans du guide, retenues image par image.
-- **102 images à produire** en photoréaliste, avec des proportions réalistes : 62 fiches et 40 écrans du guide,
+- **Vraies photos libres** posées sur 30 emplacements de fiches et 14 écrans du guide, retenues image par image.
+- **94 images à produire** en photoréaliste, avec des proportions réalistes : 60 fiches et 34 écrans du guide,
   prompts prêts dans [TODO-IMAGES.md](../../TODO-IMAGES.md), régénérés par `scripts/build-photoreal-prompts.mjs`.
-- **En attendant** : 39 dessins à plat du guide sont retirés de l'affichage (clé `retired` du manifeste) et l'écran garde
-  son chiffre ou son pictogramme ; les planches peintes restent visibles (62 fiches, 1 écran du guide), car une fiche
+- **En attendant** : 34 dessins à plat du guide sont retirés de l'affichage (clé `retired` du manifeste) et l'écran garde
+  son chiffre ou son pictogramme ; les planches peintes restent visibles sur 60 fiches, car une fiche
   sans aucune image serait pire.
