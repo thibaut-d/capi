@@ -17,6 +17,9 @@ import VarietyCardCompact from '../../../ui/astro/VarietyCardCompact.astro';
 import { SearchBox } from '../../../app/islands/SearchBox';
 import { CatalogueFilters } from '../../../app/islands/CatalogueFilters';
 import { t } from '../../../i18n/ui';
+import { buildVarietyIndex } from '@capi/content';
+import { sortCatalogue } from '@capi/domain';
+import { families } from '../../../lib/families';
 import { catalogueFilterLabels } from '../../../lib/catalogue-filter-labels';
 import { searchLabels, searchPlaceholderKey } from '../../../lib/search-labels';
 import { varietyCardCompactProps, varietyCardProps, type CardContext } from '../../../lib/variety-card';
@@ -35,7 +38,11 @@ const all = (await getCollection('varieties'))
 // Chaque fiche est habillée avec la culture dont elle relève : les axes et les ancres en viennent.
 const ctx = (v: Variety, level: 2 | 3): CardContext => ({ lang, T, crop: crops.get(v.crop)!, images, level });
 
-const varieties = all.filter((v) => v.kind === 'variety');
+// Les cartes partent du serveur dans l'ordre du tri par défaut, avec la même règle que l'îlot de filtres :
+// sinon elles sautent toutes à son arrivée, et l'ordre sans JavaScript serait différent.
+const byId = new Map(all.map((v) => [v.id, v]));
+const index = buildVarietyIndex(all, [...crops.values()], families).filter((entry) => byId.get(entry.id)?.kind === 'variety');
+const varieties = sortCatalogue(index, 'taste', (entry) => pick(entry.name, lang), lang).map((entry) => byId.get(entry.id)!);
 const notSold = all.filter((v) => v.kind === 'infoOnly');
 ---
 
@@ -53,7 +60,7 @@ const notSold = all.filter((v) => v.kind === 'infoOnly');
     <SearchBox client:only="react" lang={lang} labels={searchLabels(T, 'varieties')} scope="varieties" inline />
   </div>
 
-  <CatalogueFilters client:only="react" lang={lang} labels={catalogueFilterLabels(T)} />
+  <div class="catalogue-filters-slot"><CatalogueFilters client:only="react" lang={lang} labels={catalogueFilterLabels(T)} /></div>
   <p class="catalogue-rankings-link"><a href={`/${lang}/varietes/classements/`}>{T('rankingsSeeAll')}</a></p>
 
   <div data-catalogue-source>

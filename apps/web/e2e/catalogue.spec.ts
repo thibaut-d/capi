@@ -161,6 +161,21 @@ test('sur ordinateur, la grille de cartes pleines a au moins deux colonnes', asy
   expect(compact).toBe(1);
 });
 
+test('le chargement du catalogue ne fait ni disparaître ni sauter les cartes', async ({ page }) => {
+  await page.addInitScript(() => {
+    (window as unknown as { cls: number }).cls = 0;
+    new PerformanceObserver((list) => {
+      for (const entry of list.getEntries()) (window as unknown as { cls: number }).cls += (entry as PerformanceEntry & { value: number }).value;
+    }).observe({ type: 'layout-shift', buffered: true });
+  });
+  await page.goto('/fr/varietes/', { waitUntil: 'networkidle' });
+  await expect(page.locator('.catalogue-filters__count')).toBeVisible();
+  const served = await (await page.request.get('/fr/varietes/')).text();
+  const first = /data-id="([^"]+)"/.exec(served)![1];
+  await expect(page.locator(full).first()).toHaveAttribute('data-id', first!);
+  expect(await page.evaluate(() => (window as unknown as { cls: number }).cls)).toBeLessThan(0.1);
+});
+
 // L'accueil est une vitrine : les entrées et les variétés sont des cartes, plus une liste de liens.
 test('l’accueil montre ses entrées et une carte de variété', async ({ page }) => {
   await page.goto('/fr/');

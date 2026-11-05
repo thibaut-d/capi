@@ -36,5 +36,7 @@ test('Lyon, force doux → fort, goût à partir de « Bon » : la liste se rang
   await expect(page.getByRole('button', { name: /Force/ })).toContainText('Doux → Fort');
   await expect(page.getByRole('button', { name: /Goût/ })).toContainText('Bon → Exceptionnel');
   await axe(page);
+  // Les onglets et le sommaire sont fixes : ils tomberaient au milieu d'une capture du contenu.
+  await page.addStyleTag({ content: '.site-nav, .toc-sheet { visibility: hidden; }' });
   await expect(page).toHaveScreenshot('chez-moi-lyon.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
 });

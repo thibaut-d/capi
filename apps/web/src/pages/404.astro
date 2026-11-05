@@ -1,8 +1,8 @@
 ---
 // Page servie par Cloudflare Workers pour toute URL inconnue (`not_found_handling = "404-page"`
 // dans wrangler.toml) → `dist/404.html`. Une URL absente n'a pas de langue : la page reste en
-// français, hors du routage `[lang]`. La barre de navigation de `Base.astro` y met déjà le
-// catalogue, le guide, le glossaire et la recherche ; la page ajoute l'invitation à chercher.
+// français, hors du routage `[lang]`. La navigation de `Base.astro` y met déjà le catalogue, le guide
+// et la recherche, le glossaire en pied de page ; la page ajoute l'invitation à chercher.
 import Base from '../layouts/Base.astro';
 import Card from '../ui/astro/Card.astro';
 import LinkList from '../ui/astro/LinkList.astro';

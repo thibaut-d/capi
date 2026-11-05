@@ -43,8 +43,12 @@ const notSold = all.filter((v) => v.kind === 'infoOnly').slice(0, HOME_MAX);
 
 <Base lang={lang} title={T('siteName')} description={T('homeTagline')} wide>
   <header class="home__hero">
-    <Text variant="display" as="h1">{T('siteName')}</Text>
-    <p class="home__tagline">{T('homeTagline')}</p>
+    <div class="home__intro">
+      <Text variant="display" as="h1">{T('siteName')}</Text>
+      <p class="home__tagline">{T('homeTagline')}</p>
+    </div>
+    {/* Décorative : la phrase d'accroche dit déjà tout, d'où l'alt vide. */}
+    <img class="home__picture" src="/images/guide/recolter/couleur-finale.webp" alt="" width="1200" height="900" fetchpriority="high" />
   </header>
 
   <div class="home__entries">

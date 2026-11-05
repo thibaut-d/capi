@@ -1,0 +1,25 @@
+---
+// Sommaire du téléphone et de la tablette : le rail de gauche (TocNav) n'existe qu'à partir de 1 024 px,
+// or une fiche fait plusieurs écrans. Un élément natif : sans JavaScript il s'ouvre et ses liens marchent ;
+// le script ne fait que le refermer après un choix ou un toucher à côté.
+type Props = { title: string; items: { id: string; label: string }[] };
+const { title, items } = Astro.props;
+---
+
+<details class="toc-sheet">
+  <summary>{title}</summary>
+  <nav class="toc-sheet__list" aria-label={title}>
+    <ul>
+      {items.map((item) => <li><a href={`#${item.id}`}>{item.label}</a></li>)}
+    </ul>
+  </nav>
+</details>
+
+<script>
+  document.addEventListener('click', (event) => {
+    const sheet = document.querySelector<HTMLDetailsElement>('.toc-sheet[open]');
+    const target = event.target as Element | null;
+    if (!sheet || !target) return;
+    if (target.closest('.toc-sheet__list a') || !sheet.contains(target)) sheet.open = false;
+  });
+</script>

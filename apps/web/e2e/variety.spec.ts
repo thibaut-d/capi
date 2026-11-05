@@ -8,6 +8,8 @@ test("la fiche Carolina Reaper s'affiche en fr et en en", async ({ page }) => {
   await expect(page.getByRole('group', { name: /Taste/ })).toBeVisible();
   // Capture de la version française (celle du brief) : on revient sur /fr/ avant de comparer.
   await page.goto('/fr/varietes/carolina-reaper/');
+  // Les onglets et le sommaire sont fixes : ils tomberaient au milieu d'une capture du contenu.
+  await page.addStyleTag({ content: '.site-nav, .toc-sheet { visibility: hidden; }' });
   await expect(page).toHaveScreenshot('variety-fr.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
 });
 
@@ -59,6 +61,8 @@ test('avec un profil Lyon et une étagère, la fiche dit ce que ça donne chez t
   await expect(island.getByText('🏡 Dehors chez toi (Lyon)')).toBeVisible();
   await expect(island.getByRole('heading', { name: 'Calendrier chez toi' })).toBeVisible();
   await expect(island.getByText('Étagère du salon')).toBeVisible();
+  // Les onglets et le sommaire sont fixes : ils tomberaient au milieu d'une capture du contenu.
+  await page.addStyleTag({ content: '.site-nav, .toc-sheet { visibility: hidden; }' });
   await expect(island).toHaveScreenshot('variety-chez-toi-lyon.png', { maxDiffPixelRatio: 0.02 });
 });
 

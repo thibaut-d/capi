@@ -151,6 +151,9 @@ export function CatalogueFilters({ lang, labels, loadData = defaultLoadData }: P
   }, [data, query, filters, sort, lang, homeOnly, judgements]);
 
   useEffect(() => {
+    // Tant que l'index n'est pas là, aucune carte n'est « hors filtres » : les cartes du serveur restent
+    // affichées, sinon le catalogue entier disparaît puis revient à chaque chargement.
+    if (!data) return;
     const cards = [...document.querySelectorAll<HTMLElement>('[data-catalogue-source] [data-id]')];
     const shownOrder = new Map(result.shown.map((item, index) => [item.id, index]));
     const unknownIds = new Set(result.unknown.map((item) => item.id));
@@ -179,7 +182,7 @@ export function CatalogueFilters({ lang, labels, loadData = defaultLoadData }: P
       const own = [...group.querySelectorAll<HTMLElement>('[data-id]')];
       group.hidden = own.length > 0 && own.every((card) => card.hidden);
     });
-  }, [result, judgements, labels.home]);
+  }, [data, result, judgements, labels.home]);
 
   const setFilter = <K extends keyof FilterState>(key: K, value: FilterState[K]) =>
     setFilters((current) => {

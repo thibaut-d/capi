@@ -40,10 +40,8 @@ function Shell() {
       <nav className="app-nav" aria-label={t('app.title')}>
         <Link to="/app" activeOptions={{ exact: true }}>{t('wall.title')}</Link>
         <Link to="/app/chez-moi">{t('chezMoi.title')}</Link>
-        <a href="/fr/varietes/">{t('wall.catalogue')}</a>
         <Link to="/app/graines">{t('seeds.title')}</Link>
         <Link to="/app/lieux">{t('app.setups')}</Link>
-        <Link to="/app/reglages">{t('app.settings')}</Link>
       </nav>
       <Outlet />
     </div>

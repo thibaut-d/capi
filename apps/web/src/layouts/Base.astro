@@ -28,32 +28,44 @@ const path = Astro.url.pathname.replace(new RegExp(`^/${lang}(?=/|$)`), '');
 const alternatePath = (locale: Lang) => props.alternatePaths?.[locale] ?? path;
 const preloaded = ['luciole-400', 'anton-400', 'permanent-marker-400'];
 
-// Barre de navigation commune : le jardin personnel reste accessible depuis chaque page.
-// Le guide, la recherche, le glossaire et la 404 ramènent aussi au catalogue et au guide (audit du 2026-09-22,
-// C3/C4). Hors de `<main data-pagefind-body>` : ces liens ne doivent pas entrer dans l'index de
-// recherche de chaque page. Les libellés viennent de `i18n/ui.ts`, jamais du gabarit.
+// Navigation commune : barre d'onglets en bas de l'écran au téléphone, à portée de pouce et toujours
+// visible, même au milieu d'une longue fiche ; barre en haut de page à partir de 700 px. Quatre entrées
+// seulement ; le glossaire et la langue sont en pied de page. Hors de `<main data-pagefind-body>` : ces
+// liens ne doivent pas entrer dans l'index de recherche de chaque page. Les libellés viennent de
+// `i18n/ui.ts`, jamais du gabarit.
 const T = t(lang);
 const siteName = T('siteName');
 const fullTitle = title === siteName ? siteName : `${title} — ${siteName}`;
 const here = Astro.url.pathname.replace(/\/+$/, '');
-const links: { href: string; label: string }[] = [
-  { href: getRelativeLocaleUrl(lang, ''), label: T('siteName') },
-  { href: '/app/', label: T('app') },
-  { href: getRelativeLocaleUrl(lang, 'varietes'), label: T('catalogue') },
-  { href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide') },
-  { href: getRelativeLocaleUrl(lang, 'glossaire'), label: T('glossary') },
-  { href: getRelativeLocaleUrl(lang, 'recherche'), label: T('search') },
+const home = getRelativeLocaleUrl(lang, '');
+const links: { href: string; label: string; icon: string }[] = [
+  { href: getRelativeLocaleUrl(lang, 'varietes'), label: T('catalogue'), icon: 'pepper' },
+  { href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide'), icon: 'book' },
+  { href: getRelativeLocaleUrl(lang, 'recherche'), label: T('search'), icon: 'search' },
+  { href: '/app/', label: T('app'), icon: 'leaf' },
 ];
-const current = (href: string) => (
-  href === '/app/' ? here === '/app' || here.startsWith('/app/') : href.replace(/\/+$/, '') === here
-) ? 'page' : undefined;
+// `page` sur la page même (et partout dans l'application, qui a son propre menu) ; `true` dans une
+// sous-page : une fiche reste dans l'onglet Catalogue, une page de guide dans l'onglet Guide.
+const current = (href: string) => {
+  const target = href.replace(/\/+$/, '');
+  if (href === '/app/') return here === '/app' || here.startsWith('/app/') ? 'page' : undefined;
+  if (target === here) return 'page';
+  return here.startsWith(`${target}/`) ? 'true' : undefined;
+};
+const glossary = getRelativeLocaleUrl(lang, 'glossaire');
+// Le changement de langue n'a de sens que sur une page publique traduite. L'application le propose dans
+// ses réglages, d'où leur lien à cette place ; une 404 n'a pas d'équivalent.
+const otherLang: Lang = lang === 'fr' ? 'en' : 'fr';
+const inApp = here === '/app' || here.startsWith('/app/');
+const hasTranslation = !inApp && here !== '/404';
 ---
 
 <!doctype html>
 <html lang={lang}>
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#F4EFE6" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <meta property="og:type" content="website" />
@@ -72,12 +84,25 @@ const current = (href: string) => (
   <body class={wide ? 'is-wide' : undefined}>
     {/* Un lien d'évitement permet de sauter la navigation commune. */}
     <a class="skip-link" href="#contenu">{T('skipToContent')}</a>
-    <nav class="site-nav" aria-label={T('mainNav')}>
-      {links.map((l) => <a href={l.href} class:list={{ 'site-nav__garden': l.href === '/app/' }} aria-current={current(l.href)}>{l.label}</a>)}
-    </nav>
+    <header class="site-header">
+      <a class="site-brand" href={home} aria-current={home.replace(/\/+$/, '') === here ? 'page' : undefined}>{siteName}</a>
+      <nav class="site-nav" aria-label={T('mainNav')}>
+        {links.map((l) => (
+          <a href={l.href} class:list={{ 'site-nav__garden': l.href === '/app/' }} aria-current={current(l.href)}>
+            <span class="site-nav__icon" aria-hidden="true"><span class="icon" data-icon={l.icon}></span></span>
+            <span>{l.label}</span>
+          </a>
+        ))}
+      </nav>
+    </header>
     <main id="contenu" data-pagefind-body={indexable ? true : undefined}>
       <slot />
     </main>
+    <footer class="site-footer">
+      <a href={glossary} aria-current={glossary.replace(/\/+$/, '') === here ? 'page' : undefined}>{T('glossary')}</a>
+      {inApp && <a href="/app/reglages" aria-current={here === '/app/reglages' ? 'page' : undefined}>{T('settings')}</a>}
+      {hasTranslation && <a href={getRelativeLocaleUrl(otherLang, alternatePath(otherLang))} hreflang={otherLang} lang={otherLang}>{T('otherLanguage')}</a>}
+    </footer>
     <CompareBar
       client:only="react"
       lang={lang === 'en' ? 'en' : 'fr'}

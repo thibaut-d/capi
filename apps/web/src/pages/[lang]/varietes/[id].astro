@@ -27,6 +27,7 @@ import SummaryCard from '../../../ui/astro/SummaryCard.astro';
 import SupplierRow from '../../../ui/astro/SupplierRow.astro';
 import TintedPanel from '../../../ui/astro/TintedPanel.astro';
 import TocNav from '../../../ui/astro/TocNav.astro';
+import TocSheet from '../../../ui/astro/TocSheet.astro';
 import { FicheChezToi } from '../../../app/islands/FicheChezToi';
 import { t } from '../../../i18n/ui';
 import {
@@ -417,6 +418,7 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
 <Base lang={lang} title={name} description={subtitle ?? p(v.identity.origin)} indexable wide>
   <div class="fiche">
     {sections.length > 1 && <TocNav title={T('toc')} items={sections} />}
+    {sections.length > 1 && <TocSheet title={T('toc')} items={sections} />}
 
     <div class="fiche__column">
       {/* 1 · Héros */}
@@ -433,8 +435,10 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
         {...(badge?.value ? { badgeValue: badge.value, badgeText: p(badge.text) } : {})}
         {...(heroCredit ? { creditLabel: heroCredit.label, creditHref: heroCredit.href, creditTitle: heroCredit.title } : {})}
       />
-      <p class="fiche__compare"><button class="vcard__compare" type="button" data-compare={v.id} data-compare-name={name}>{T('compareAdd')}</button></p>
-      <p class="fiche__seeds"><span data-slot="seeds" data-seeds-detail data-variety-id={v.id} data-crop={v.crop}></span></p>
+      <div class="fiche__actions">
+        <div class="fiche__seeds"><span data-slot="seeds" data-seeds-detail data-variety-id={v.id} data-crop={v.crop}></span></div>
+        <button class="vcard__compare" type="button" data-compare={v.id} data-compare-name={name}>{T('compareAdd')}</button>
+      </div>
 
       {/* 2 · Identité */}
       <section id="identite" class="section">

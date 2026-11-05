@@ -46,6 +46,17 @@ beforeEach(() => {
 });
 
 describe('CatalogueFilters', () => {
+  it('laisse les cartes du serveur affichées tant que l’index n’est pas chargé', async () => {
+    let finish: (data: { varieties: VarietyIndexEntry[] }) => void = () => {};
+    const pending = () => new Promise<{ varieties: VarietyIndexEntry[] }>((resolve) => { finish = resolve; });
+    const { container } = render(<><CatalogueFilters lang="fr" labels={labels} loadData={pending} /><StaticCards /></>);
+    const cards = () => [...container.querySelectorAll<HTMLElement>('[data-id]')];
+    expect(cards().length).toBeGreaterThan(0);
+    expect(cards().every((card) => !card.hidden)).toBe(true);
+    finish({ varieties });
+    await waitFor(() => expect(cards().find((card) => card.dataset.id === 'fort')?.style.order).not.toBe(''));
+  });
+
   it('filtre le goût 4-5 et range une note absente dans « Pas encore connu »', async () => {
     renderCatalogue();
     await screen.findByText('3 variétés · 0 hors de tes filtres');
