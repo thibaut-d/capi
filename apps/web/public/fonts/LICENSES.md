@@ -10,12 +10,11 @@ téléchargés le 2026-09-20 depuis le CDN Google Fonts (`fonts.gstatic.com`) vi
 |---|---|---|---|---|---|---|
 | Luciole | `luciole-400.woff2, luciole-700.woff2` | `--font-body` | Laurent Bourcellier et Jonathan Perez | Creative Commons Attribution 4.0 International | https://luciole-vision.com/ | https://creativecommons.org/licenses/by/4.0/legalcode.en |
 | Atkinson Hyperlegible | `atkinson-hyperlegible-400.woff2, atkinson-hyperlegible-700.woff2` | `--font-body` | Braille Institute, Applied Design Works, Elliott Scott, Megan Eiswerth, Linus Boman, Theodore Petrosky | SIL Open Font License 1.1 | https://fonts.google.com/specimen/Atkinson+Hyperlegible | https://github.com/google/fonts/blob/main/ofl/atkinsonhyperlegible/OFL.txt |
-| Anton | `anton-400.woff2` | `--font-display` | Vernon Adams | SIL Open Font License 1.1 | https://fonts.google.com/specimen/Anton | https://github.com/google/fonts/blob/main/ofl/anton/OFL.txt |
-| Permanent Marker | `permanent-marker-400.woff2` | `--font-brush` | Font Diner | Apache License 2.0 | https://fonts.google.com/specimen/Permanent+Marker | https://github.com/google/fonts/blob/main/apache/permanentmarker/LICENSE.txt |
 | Caveat | `caveat-400-700.woff2` | `--font-hand` | Impallari Type | SIL Open Font License 1.1 | https://fonts.google.com/specimen/Caveat | https://github.com/google/fonts/blob/main/ofl/caveat/OFL.txt |
-| Oswald | `oswald-400-700.woff2` | `--font-kicker` | Vernon Adams, Kalapi Gajjar, Cyreal | SIL Open Font License 1.1 | https://fonts.google.com/specimen/Oswald | https://github.com/google/fonts/blob/main/ofl/oswald/OFL.txt |
+| Montserrat | `montserrat-600-900.woff2` | `--font-display`, `--font-kicker` | The Montserrat Project Authors | SIL Open Font License 1.1 | https://fonts.google.com/specimen/Montserrat | https://openfontlicense.org/open-font-license-official-text/ |
+| Kaushan Script | `kaushan-script-400.woff2` | `--font-brush` | Impallari Type | SIL Open Font License 1.1 | https://fonts.google.com/specimen/Kaushan+Script | https://openfontlicense.org/open-font-license-official-text/ |
 
-Remarque : Permanent Marker est publiée sous Apache 2.0 (et non OFL) — vérifié dans `METADATA.pb` du dépôt google/fonts.
+Montserrat et Kaushan Script : sous-ensembles latins téléchargés le 2026-11-05 par la même voie.
 
 ## Mentions de copyright
 

@@ -46,7 +46,7 @@ export function PlantsWall({ plants, photos = photoRepo, seedsRepo = gardenRepo,
       <ul className="wall__grid">
         {active.map((plant) => {
           const age = plantAgeDays(plant, plants, now);
-          return <li key={plant.id} className="card wall__plant"><a href={`/app/plantes/${plant.id}`}>{thumbs[plant.id] ? <img src={thumbs[plant.id]} alt="" /> : <span className="wall__fallback" aria-hidden="true">{t('wall.plantIcon')}</span>}<strong>{nameOf(plant)}</strong>{age === null ? null : <span>{t('wall.age', { count: age })}</span>}</a></li>;
+          return <li key={plant.id} className="card wall__plant"><a href={`/app/plantes/${plant.id}`}>{thumbs[plant.id] ? <img src={thumbs[plant.id]} alt="" /> : <span className="wall__fallback" aria-hidden="true"><span className="icon" data-icon="leaf" /></span>}<strong>{nameOf(plant)}</strong>{age === null ? null : <span>{t('wall.age', { count: age })}</span>}</a></li>;
         })}
       </ul>
     </section>

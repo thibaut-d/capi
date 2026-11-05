@@ -1,9 +1,8 @@
 ---
-// Héros de la fiche longue (maquette `variete-fiche-longue.html`, section 1) : photo pleine largeur
-// teintée par l'accent, kicker d'espèce, nom en très grand (dernier mot en accent), sous-titre,
-// accroche manuscrite, badge rond de particularité, annotation manuscrite et pastille CC cliquable.
-// Props seulement : ni contenu, ni i18n. La photo est optionnelle — une fiche sans image libre
-// (Pepper X) garde son héros, teinté à plat.
+// Héros de la fiche longue (charte graphique, maquette `charte-premium-fiche.html`) : espèce, nom immense,
+// une ligne au pinceau, puis l'image au bord de l'écran, sans voile, fondue dans le papier, avec son badge,
+// son annotation et sa provenance. Props seulement : ni contenu, ni i18n. L'image est optionnelle : une fiche
+// sans image (Pepper X) garde son nom et son badge.
 import AccentTitle from './AccentTitle.astro';
 import Text from './Text.astro';
 
@@ -13,7 +12,8 @@ type Props = {
   titleAccent?: string; // dernier mot du nom, rendu en accent
   subtitle?: string;
   tagline?: string;
-  accent: 'red' | 'orange' | 'yellow' | 'green' | 'purple' | 'brown' | 'white' | 'neutral';
+  /** Planche peinte en attente de remplacement : montrée entière plutôt que recadrée. */
+  plate?: boolean;
   image?: string;
   imageAlt?: string;
   imageWidth?: number;
@@ -26,29 +26,31 @@ type Props = {
   creditHref?: string; // page du fichier (manifeste d'images)
   creditTitle?: string; // nom lisible du lien : auteur · licence
 };
-const { kicker, title, titleAccent, subtitle, tagline, accent, image, imageAlt, imageWidth, imageHeight, imageKindLabel, annotation, badgeValue, badgeText, creditLabel, creditHref, creditTitle } = Astro.props;
+const { kicker, title, titleAccent, subtitle, tagline, plate = false, image, imageAlt, imageWidth, imageHeight, imageKindLabel, annotation, badgeValue, badgeText, creditLabel, creditHref, creditTitle } = Astro.props;
 // Le badge est un disque de taille fixe : au-delà d'une dizaine de signes, le texte doit rétrécir
 // plutôt que déborder (Pepper X : « 2,69 M SHU · Record du monde depuis 2023 »).
+// Le plus long mot règle la taille du nom : il remplit l'écran sans jamais être coupé.
+const longest = Math.max(...title.split(/\s+/).map((word) => word.length), 6);
 const longBadge = (badgeValue?.length ?? 0) > 8 || (badgeText?.length ?? 0) > 20;
 ---
 
-<header class:list={['hero', { 'hero--illustrated': !!imageKindLabel }]} data-accent={accent}>
-  {image && !imageKindLabel && <img class="hero__image" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} fetchpriority="high" />}
-  <div class="hero__scrim"></div>
-  <div class="hero__text">
+<header class="hero">
+  <div class="hero__text" style={`--longest: ${longest}`}>
     <Text variant="kicker" as="p">{kicker}</Text>
     <AccentTitle title={title} class="text-display hero__title" {...(titleAccent ? { accent: titleAccent } : {})} />
     {subtitle && <p class="hero__subtitle">{subtitle}</p>}
     {tagline && <p class="hero__tagline">{tagline}</p>}
   </div>
-  {badgeValue && (
-    <p class="hero__badge" data-long={longBadge ? 'true' : undefined}>
-      <b>{badgeValue}</b>
-      {badgeText && <small>{badgeText}</small>}
-    </p>
-  )}
-  {annotation && <p class="hero__annotation">{annotation}</p>}
-  {image && imageKindLabel && <img class="hero__image" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} fetchpriority="high" />}
-  {creditLabel && creditHref && <a class="hero__credit" href={creditHref} aria-label={creditTitle ?? creditLabel}>{creditLabel}</a>}
-  {imageKindLabel && <span class="hero__credit">{imageKindLabel}</span>}
+  <div class:list={['hero__media', { 'hero__media--empty': !image, 'hero__media--plate': !!imageKindLabel && plate }]}>
+    {image && <img class="hero__image" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} fetchpriority="high" />}
+    {badgeValue && (
+      <p class="hero__badge" data-long={longBadge ? 'true' : undefined}>
+        <b>{badgeValue}</b>
+        {badgeText && <small>{badgeText}</small>}
+      </p>
+    )}
+    {annotation && <p class="hero__annotation">{annotation}</p>}
+    {creditLabel && creditHref && <a class="hero__credit" href={creditHref} aria-label={creditTitle ?? creditLabel}>{creditLabel}</a>}
+    {imageKindLabel && <span class="hero__credit">{imageKindLabel}</span>}
+  </div>
 </header>

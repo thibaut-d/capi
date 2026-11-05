@@ -48,7 +48,10 @@ const notSold = all.filter((v) => v.kind === 'infoOnly').slice(0, HOME_MAX);
       <p class="home__tagline">{T('homeTagline')}</p>
     </div>
     {/* Décorative : la phrase d'accroche dit déjà tout, d'où l'alt vide. */}
-    <img class="home__picture" src="/images/guide/recolter/couleur-finale.webp" alt="" width="1200" height="900" fetchpriority="high" />
+    <figure class="home__figure">
+      <img class="home__picture" src="/images/varieties/quickfire/fruit.webp" alt="" width="960" height="1200" fetchpriority="high" />
+      <figcaption class="hero__credit">{T('licenseGenerated')}</figcaption>
+    </figure>
   </header>
 
   <div class="home__entries">

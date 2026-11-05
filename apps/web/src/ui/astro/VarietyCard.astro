@@ -69,13 +69,6 @@ const Title = level === 3 ? 'h3' : 'h2';
     </div>
   </div>
 
-  {((compareLabel && dataId) || (dataId && crop)) && (
-    <div class="vcard__actions">
-      {compareLabel && dataId && <button class="vcard__compare" type="button" data-compare={dataId} data-compare-name={name}>{compareLabel}</button>}
-      {dataId && crop && <span class="vcard__seeds" data-slot="seeds" data-variety-id={dataId} data-crop={crop}></span>}
-    </div>
-  )}
-
   {scores.map((s) => (
     <RatingRow
       label={s.label} value={s.value} icon={s.icon} outOf={s.outOf} locale={s.locale}
@@ -111,4 +104,11 @@ const Title = level === 3 ? 'h3' : 'h2';
       </span>
     </p>
   ))}
+
+  {((compareLabel && dataId) || (dataId && crop)) && (
+    <div class="vcard__actions">
+      {compareLabel && dataId && <button class="vcard__compare" type="button" data-compare={dataId} data-compare-name={name}>{compareLabel}</button>}
+      {dataId && crop && <span class="vcard__seeds" data-slot="seeds" data-variety-id={dataId} data-crop={crop}></span>}
+    </div>
+  )}
 </article>

@@ -6,8 +6,8 @@ import { calendarFor, type Check, type ClimateCity, type EngineConfig, type Fort
 export type AppLang = 'fr' | 'en';
 export const appLang = (language: string | undefined): AppLang => (language?.startsWith('en') ? 'en' : 'fr');
 
-/** ✅✅ · ✅ · ⚠️ · ❌ · ❔ — des pictos, pas du texte : le mot du verdict les accompagne toujours. */
-export const VERDICT_ICON: Record<Verdict, string> = { great: '✅✅', good: '✅', limited: '⚠️', no: '❌', unknown: '❔' };
+/** ✓✓ · ✓ · ! · ✕ · ? — des pictos, pas du texte : le mot du verdict les accompagne toujours. */
+export const VERDICT_ICON: Record<Verdict, string> = { great: '✓✓', good: '✓', limited: '!', no: '✕', unknown: '?' };
 
 export function fortnightText(t: TFunction, lang: AppLang, f: Fortnight): string {
   const month = new Intl.DateTimeFormat(lang, { month: 'long' }).format(new Date(2021, f.month - 1, 15));
@@ -18,7 +18,7 @@ export function meansText(t: TFunction, lang: AppLang, means: readonly Mean[]): 
   return new Intl.ListFormat(lang, { type: 'conjunction' }).format(means.map((m) => t(`chezMoi.means.${m}`)));
 }
 
-/** « ✅ Adaptée ~ » : picto, mot, et le tilde quand le verdict repose sur une estimation. */
+/** « ✓ Adaptée ~ » : picto, mot, et le tilde quand le verdict repose sur une estimation. */
 export function verdictText(t: TFunction, verdict: Verdict, estimated: boolean): string {
   const word = `${VERDICT_ICON[verdict]} ${t(`chezMoi.verdict.${verdict}`)}`;
   return estimated ? `${word} ${t('chezMoi.tilde')}` : word;
@@ -41,13 +41,13 @@ export function worstReason(t: TFunction, checks: readonly Check[]): string | un
 
 export function verdictLine(t: TFunction, lang: AppLang, j: OutdoorJudgement, needs: Needs, city: ClimateCity, cfg: EngineConfig): string {
   const verdict = verdictText(t, j.verdict, j.estimated);
-  // ❌ : la raison, jamais de dates — « sème début mars » sous un ❌ se lit comme une consigne.
+  // ✕ : la raison, jamais de dates — « sème début mars » sous un ✕ se lit comme une consigne.
   if (j.verdict === 'no') {
     const why = worstReason(t, j.checks);
     return why ? t('chezMoi.line', { verdict, effort: why }) : verdict;
   }
   const effort = effortText(t, lang, j, needs, city, cfg);
-  // ⚠️ dit toujours pourquoi : un verdict réservé sans sa raison ne sert à rien (spec § 1).
+  // ! dit toujours pourquoi : un verdict réservé sans sa raison ne sert à rien (spec § 1).
   const why = j.verdict === 'limited' ? worstReason(t, j.checks) : undefined;
   if (why && effort) return t('chezMoi.lineWhy', { verdict, why, effort });
   if (why) return t('chezMoi.line', { verdict, effort: why });

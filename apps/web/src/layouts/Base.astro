@@ -26,7 +26,7 @@ const locales = ['fr', 'en'] as const;
 // Chemin courant sans le préfixe de langue, pour pointer vers la même page dans chaque locale.
 const path = Astro.url.pathname.replace(new RegExp(`^/${lang}(?=/|$)`), '');
 const alternatePath = (locale: Lang) => props.alternatePaths?.[locale] ?? path;
-const preloaded = ['luciole-400', 'anton-400', 'permanent-marker-400'];
+const preloaded = ['luciole-400', 'montserrat-600-900'];
 
 // Navigation commune : barre d'onglets en bas de l'écran au téléphone, à portée de pouce et toujours
 // visible, même au milieu d'une longue fiche ; barre en haut de page à partir de 700 px. Quatre entrées

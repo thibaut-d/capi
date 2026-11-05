@@ -571,7 +571,7 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   le validateur le dit. Chemins relatifs à `apps/web/public/images/varieties/`, chaque image
   inscrite au [manifeste](images.md) **avec auteur et licence** — le validateur refuse une image
   déclarée sans entrée, sans fichier ou sans auteur, l'écran affiche la pastille CC cliquable.
-- **`accent`** n'est plus saisi : dérivé de `fruit.color.tags[0]` par le design system.
+- **`accent`** n'existe plus : la fiche ne se teinte plus selon la couleur du fruit depuis le 2026-11-05 ([charte graphique](../design/charte-graphique.md)).
 - **Fiche courte** : rien n'est exigé au-delà des obligatoires ci-dessus ; une section sans donnée
   ne s'affiche pas. La section Sources calcule ses raisons depuis les données (un seul semencier
   compté, aucune source indépendante, sélection récente) et affiche l'invitation à contribuer ;
@@ -592,7 +592,6 @@ renommage.
 | `habit` | `upright`, `bushy`, `spreading`, `compact`, `trailing` | commune |
 | `colorTag` | `red`, `orange`, `yellow`, `green`, `purple`, `chocolate`, `white`, `peach`, `black` | commune |
 | `useTag` | `fresh`, `cooked`, `sauce`, `powder`, `flakes`, `oil`, `pickles`, `drying`, `ornamental` | commune |
-| `accent` | `red`, `orange`, `yellow`, `green`, `purple`, `brown`, `white` | commune |
 | `aromaTag` (piment) | `fruity`, `floral`, `sweet`, `citrus`, `tropical`, `smoky`, `vegetal`, `earthy`, `herbal`, `chocolate`, `cinnamon`, `nutty`, `berry`, `apple`, `melon`, `cucumber`, `raisin`, `tomato`, `cumin`, `hay` (ajouts 2026-09-19, table de traduction dans [taste-reputation-notes.md](taste-reputation-notes.md) § 3 ; le script `build-taste-scores.mjs` lit cette ligne comme vocabulaire de référence) | `chili` |
 | `shapeTag` (piment) | `elongated`, `round`, `wrinkled`, `scorpionTail`, `lantern`, `cone`, `bell`, `cherry`, `pod` | `chili` |
 | `species` (piment) | `annuum`, `chinense`, `baccatum`, `frutescens`, `pubescens`, `flexuosum`, `eximium`, `cardenasii`, `chacoense`, `praetermissum`, `other` | `chili` |

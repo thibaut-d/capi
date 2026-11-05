@@ -55,7 +55,7 @@ describe('FicheChezToi', () => {
     expect(screen.getByRole('heading', { name: 'Calendrier chez toi' })).toBeInTheDocument();
   });
 
-  it('❌ dehors : pas de calendrier, la raison à la place des dates', async () => {
+  it('✕ dehors : pas de calendrier, la raison à la place des dates', async () => {
     files['/varieties.index.json'] = [{ ...varieties[0], id: 'lente', needs: { ...needs, season: { value: [400, 420], basis: 'sourced', reason: 'needs.fromVariety' } } }];
     await profileRepo.put({ schemaVersion: 1, city: { name: 'Lyon', country: 'FR' }, means: {}, updatedAt: now() });
     render(<FicheChezToi id="lente" lang="fr" />);

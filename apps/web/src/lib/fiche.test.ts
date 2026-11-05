@@ -4,7 +4,7 @@
 import type { Supplier } from '@capi/content/schemas';
 import { describe, expect, it } from 'vitest';
 import {
-  accentFrom, ccLabel, countedSuppliers, fill, initials, joinNames, orderSuppliers, readLabel, shown,
+  ccLabel, countedSuppliers, fill, initials, joinNames, orderSuppliers, readLabel, shown,
   regionName, scaleReference, shipping, slugTitle,
 } from './fiche';
 
@@ -117,21 +117,6 @@ describe('readLabel (ornements des fichiers de scores, § 3.1)', () => {
   });
   it('respecte le drapeau `estimated` de la note même sans ornement', () => {
     expect(readLabel('Bon', true)).toEqual({ text: 'Bon', tilde: true });
-  });
-});
-
-describe('accentFrom (§ 4.1 : dérivé de fruit.color.tags[0], jamais saisi)', () => {
-  it('prend la première couleur du fruit', () => {
-    expect(accentFrom(['red'])).toBe('red');
-    expect(accentFrom(['green', 'red'])).toBe('green');
-  });
-  it('ramène les couleurs sans accent propre sur le plus proche', () => {
-    expect(accentFrom(['chocolate'])).toBe('brown');
-    expect(accentFrom(['peach'])).toBe('orange');
-    expect(accentFrom(['black'])).toBe('purple');
-  });
-  it('a un repli quand la fiche ne donne aucune couleur', () => {
-    expect(accentFrom([])).toBe('red');
   });
 });
 

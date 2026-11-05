@@ -1,11 +1,11 @@
 :root {
-  --color-paper: #F4EFE6;
+  --color-paper: #F8F3E8;
   --color-surface: #FFFFFF;
-  --color-ink: #111111;
-  --color-ink-muted: #6B6B6B;
-  --color-brush-red: #D2261C;
-  --color-leaf-green: #2E8B3A;
-  --color-icon-off: #C9C9C9;
+  --color-ink: #0D0D0D;
+  --color-ink-muted: #5A564E;
+  --color-brush-red: #C5161D;
+  --color-leaf-green: #1E6B2E;
+  --color-icon-off: #D8D3C8;
   --color-sticky-note: #FFF3B0;
   --color-stage-seedling: #4FA3E0;
   --color-stage-growth: #7CC24A;
@@ -13,21 +13,21 @@
   --color-stage-fruiting: #F28C28;
   --color-stage-production: #D2261C;
   --color-accent-purple: #7B3FA0;
-  --color-accent-sun: #F5B800;
+  --color-accent-sun: #E9A400;
   --color-accent-basket: #B23A1E;
   --color-accent-estimated: #7B3FA0;
-  --radius-sm: 8px;
-  --radius-md: 16px;
-  --radius-lg: 24px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
   --space-xs: 4px;
   --space-sm: 8px;
   --space-md: 16px;
   --space-lg: 24px;
   --space-xl: 32px;
-  --font-display: "Anton", sans-serif;
-  --font-brush: "Permanent Marker", cursive;
+  --font-display: "Montserrat", sans-serif;
+  --font-brush: "Kaushan Script", cursive;
   --font-hand: "Caveat", cursive;
-  --font-kicker: "Oswald", sans-serif;
+  --font-kicker: "Montserrat", sans-serif;
   --font-body: "Luciole", "Atkinson Hyperlegible", sans-serif;
   --font-size-xs: 0.875rem;
   --font-size-sm: 1rem;
@@ -36,5 +36,5 @@
   --font-size-xl: 2rem;
   --font-size-display: 3rem;
   --font-size-value: 2.5rem;
-  --shadow-card: 0 6px 20px rgba(17, 17, 17, 0.08);
+  --shadow-card: 0 6px 18px rgba(40, 30, 10, 0.14);
 }

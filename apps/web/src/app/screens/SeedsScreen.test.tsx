@@ -19,8 +19,8 @@ describe('SeedsScreen', () => {
     render(<I18nextProvider i18n={i18n}><SeedsScreen repo={repo} loadIndex={async () => index} /></I18nextProvider>);
 
     expect(await screen.findByRole('link', { name: 'Rawit' })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: '📦 Je les ai' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Je les ai' }));
     await waitFor(() => expect(seeds[0]?.status).toBe('owned'));
-    expect(screen.getByRole('heading', { name: '📦 J’ai les graines' }).parentElement).toHaveTextContent('Rawit');
+    expect(screen.getByRole('heading', { name: 'J’ai les graines' }).parentElement).toHaveTextContent('Rawit');
   });
 });

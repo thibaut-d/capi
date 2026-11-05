@@ -17,7 +17,7 @@ describe('PlantScreen', () => {
     const slots = { listSlots: async () => [] } as unknown as SlotRepo;
     const setups = { list: async () => [] } as unknown as SetupRepo;
     render(<I18nextProvider i18n={i18n}><PlantScreen plantId={plant.id} plants={plants} photos={photos} slots={slots} setups={setups} /></I18nextProvider>);
-    fireEvent.click(await screen.findByRole('button', { name: '🌸 Fleurs' }));
+    fireEvent.click(await screen.findByRole('button', { name: 'Fleurs' }));
     await waitFor(() => expect(addEvent).toHaveBeenCalledWith(expect.objectContaining({ kind: 'flower' })));
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
   });

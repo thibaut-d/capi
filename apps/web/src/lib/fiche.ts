@@ -11,7 +11,6 @@ import type { UiKey } from '../i18n/ui';
 // Les unions d'énumérations sont dérivées des types du schéma plutôt que redéclarées.
 type ColorTag = NonNullable<NonNullable<Variety['fruit']>['color']>['tags'][number];
 type AromaTag = NonNullable<NonNullable<Variety['taste']>['aromas']>['tags'][number];
-type AccentTag = 'red' | 'orange' | 'yellow' | 'green' | 'purple' | 'brown' | 'white';
 type LevelTag = NonNullable<Traits['heatTolerance']>['level'];
 type LightLevel = NonNullable<Traits['lightNeed']>['level'];
 type FrostLevel = NonNullable<Traits['frostTolerance']>['level'];
@@ -31,13 +30,6 @@ type ScaleReference = Crop['scaleReferences']['fruitSizeCm'][number];
 /** Remplit les emplacements `{n}` d'un libellé traduit. */
 export const fill = (template: string, vars: Record<string, string | number>): string =>
   template.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? ''));
-
-/** `accent` n'est plus saisi (§ 4.1) : il se dérive de `fruit.color.tags[0]`. */
-const ACCENT_BY_COLOR: Record<ColorTag, AccentTag> = {
-  red: 'red', orange: 'orange', yellow: 'yellow', green: 'green', purple: 'purple',
-  chocolate: 'brown', white: 'white', peach: 'orange', black: 'purple',
-};
-export const accentFrom = (tags: readonly ColorTag[]): AccentTag => ACCENT_BY_COLOR[tags[0] ?? 'red'] ?? 'red';
 
 /** Repère d'échelle (§ 9 du design) : le premier palier qui contient la valeur haute. */
 export const scaleReference = (steps: readonly ScaleReference[], cm: number): LocalizedText | undefined =>

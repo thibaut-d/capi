@@ -49,8 +49,8 @@ export function SeedButtons({
     return createPortal(
       <span className="seed-controls">
         <span className="seed-buttons">
-          <button type="button" disabled={saving} aria-pressed={status === 'interested'} onClick={() => void choose(slot, 'interested')}><span aria-hidden="true">{labels.interestedIcon}</span>{labels.interested}</button>
-          <button type="button" disabled={saving} aria-pressed={status === 'owned'} onClick={() => void choose(slot, 'owned')}><span aria-hidden="true">{labels.ownedIcon}</span>{labels.owned}</button>
+          <button type="button" disabled={saving} aria-pressed={status === 'interested'} onClick={() => void choose(slot, 'interested')}><span className="icon" aria-hidden="true" data-icon={labels.interestedIcon} />{labels.interested}</button>
+          <button type="button" disabled={saving} aria-pressed={status === 'owned'} onClick={() => void choose(slot, 'owned')}><span className="icon" aria-hidden="true" data-icon={labels.ownedIcon} />{labels.owned}</button>
         </span>
         {slot.element.hasAttribute('data-seeds-detail') && <span className="seed-controls__hint">{labels.savedHere}</span>}
         <span className="seed-controls__feedback" role="status">{messages[slot.varietyId]}</span>

@@ -34,7 +34,7 @@ import {
   BASIS_KEY, BURN_DURATION_KEY, BURN_ONSET_KEY, COLD_KEY, COLOR_KEY, DROUGHT_KEY, FROM_KEY, FROST_KEY,
   HEAT_KEY, LICENSE_KEY, LIGHT_KEY, PRUNING_KEY, REASON_KEY, RESIST_KEY, ROLE_KEY, SEEDS_KEY,
   SHORT_SEASON_KEY, STABILITY_KEY, TIER_KEY, VERDICT_BY_HEAT, VERDICT_BY_LEVEL, VERDICT_BY_SEEDS,
-  accentFrom, ccLabel, countedSuppliers, fill, initials, joinNames, orderSuppliers, readLabel,
+  ccLabel, countedSuppliers, fill, initials, joinNames, orderSuppliers, readLabel,
   regionName, scaleReference, shipping, shown, slugTitle, speciesKicker, type Verdict,
 } from '../../../lib/fiche';
 import { varietySummaryProps } from '../../../lib/variety-card';
@@ -110,7 +110,6 @@ const heroImage = picture(heroPath);
 const heroCredit = credit(heroPath);
 const heroAnnotation = v.annotations.find((a) => a.image === 'hero');
 // `accent` n'est plus saisi : il se dérive de fruit.color.tags[0] (§ 4.1) ; sans fruit, neutre.
-const accent = v.fruit?.color ? accentFrom(v.fruit.color.tags) : 'neutral';
 const badge = v.highlights[0];
 
 type ScoreKey = keyof NonNullable<typeof v.scores>;
@@ -425,7 +424,7 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
       <Hero
         kicker={kicker}
         title={name}
-        accent={accent}
+        plate={heroPath?.endsWith('hero-illustration.webp') ?? false}
         {...(titleAccent ? { titleAccent } : {})}
         {...(subtitle ? { subtitle } : {})}
         {...(v.tagline ? { tagline: p(v.tagline) } : {})}

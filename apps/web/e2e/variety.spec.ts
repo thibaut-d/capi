@@ -58,7 +58,7 @@ test('avec un profil Lyon et une étagère, la fiche dit ce que ça donne chez t
   });
   await page.reload();
   const island = page.locator('#chez-toi');
-  await expect(island.getByText('🏡 Dehors chez toi (Lyon)')).toBeVisible();
+  await expect(island.getByText('Dehors chez toi (Lyon)')).toBeVisible();
   await expect(island.getByRole('heading', { name: 'Calendrier chez toi' })).toBeVisible();
   await expect(island.getByText('Étagère du salon')).toBeVisible();
   // Les onglets et le sommaire sont fixes : ils tomberaient au milieu d'une capture du contenu.

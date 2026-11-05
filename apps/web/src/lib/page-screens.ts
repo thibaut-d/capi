@@ -20,21 +20,22 @@ export type ScreenView = {
 };
 
 /** Les illustrations du guide vivent sous /images/guide/ ; le manifeste les nomme `guide/<page>/<écran>.webp`.
- * Une image générée pour le site (`license: generated`) n'a pas de ligne de crédit : la pastille
- * d'attribution est due aux photos de tiers, pas à nos propres illustrations. */
+ * Une photo de tiers porte son attribution ; une image générée (`license: generated`) est signalée comme telle
+ * (charte graphique § 2). Une image `retired` n'est pas affichée : l'écran garde son chiffre ou son pictogramme. */
 const imageSrc = (path: string) => `/images/${path}`;
 
 export function pageScreenViews(page: Page, lang: Lang, T: Translate, images: ImageEntry[]): ScreenView[] {
   const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
   const manifest = new Map(images.map((i) => [i.path, i]));
   return page.screens.map((s): ScreenView => {
-    const entry = s.image ? manifest.get(s.image) : undefined;
+    const found = s.image ? manifest.get(s.image) : undefined;
+    const entry = found?.retired ? undefined : found;
     return {
       id: s.id,
       title: p(s.title),
       text: p(s.text),
       ...(s.figure ? { figure: { value: s.figure.value, ...(s.figure.unit ? { unit: s.figure.unit } : {}), label: p(s.figure.label) } } : {}),
-      ...(entry ? { image: { src: imageSrc(entry.path), alt: p(entry.alt), width: entry.width, height: entry.height, ...(entry.license === 'generated' ? {} : { credit: `${entry.author} · ${entry.license}` }), ...(entry.sourceUrl ? { creditUrl: entry.sourceUrl } : {}) } } : {}),
+      ...(entry ? { image: { src: imageSrc(entry.path), alt: p(entry.alt), width: entry.width, height: entry.height, ...(entry.license === 'generated' ? { credit: T('licenseGenerated') } : { credit: `${entry.author} · ${entry.license}` }), ...(entry.sourceUrl ? { creditUrl: entry.sourceUrl } : {}) } } : {}),
       ...(s.icon ? { icon: s.icon } : {}),
       ...(s.block ? { block: pageBlockViews([s.block], lang, T)[0]! } : {}),
       ...(s.details ? {

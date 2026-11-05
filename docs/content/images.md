@@ -64,6 +64,7 @@ Exemple copié du fichier :
 | `author` | oui | le nom affiché par la source, non vide : c'est ce que montre la pastille CC |
 | `sourceUrl` | oui sauf `generated` | l'URL de la page du fichier (pas celle du binaire) |
 | `prompt` | oui si `generated` | le prompt réellement utilisé |
+| `retired` | non | `true` : image hors charte en attente de remplacement, gardée au manifeste mais jamais affichée par le guide ; on retire la clé quand l'image photoréaliste arrive |
 | `width`, `height` | oui | les dimensions du **WebP produit**, pas celles de l'original |
 
 `pnpm validate:content` (jamais `npm run`) vérifie : chaque image citée par une fiche a son entrée

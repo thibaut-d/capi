@@ -1,12 +1,12 @@
 ---
 // PICTO + MOT-CLÉ + VALEUR sur une ligne (charte : une information, trois blocs). Une seule ligne
 // pour toute la fiche : `note` précise le mot-clé, `valueNote` précise la valeur (repère d'échelle,
-// provenance « observé · B » / « estimé »), `verdict` ajoute le ✅ / ⚠️ / ❌ de la maquette.
-// Le glyphe de verdict est décoratif : la valeur porte toujours le mot (« ❌ non », « ✅ aime »),
+// provenance « observé · B » / « estimé »), `verdict` ajoute le ✓ / ! / ✕ de la maquette.
+// Le glyphe de verdict est décoratif : la valeur porte toujours le mot (« ✕ non », « ✓ aime »),
 // pour qu'un lecteur d'écran ne perde rien. Le slot reçoit un lien discret (« carte »).
 type Props = { icon: string; label: string; value: string; note?: string; valueNote?: string; verdict?: 'yes' | 'warn' | 'no' };
 const { icon, label, value, note, valueNote, verdict } = Astro.props;
-const glyph = verdict === 'yes' ? '✅' : verdict === 'warn' ? '⚠️' : verdict === 'no' ? '❌' : '';
+const glyph = verdict === 'yes' ? '✓' : verdict === 'warn' ? '!' : verdict === 'no' ? '✕' : '';
 ---
 
 <div class="info-row">

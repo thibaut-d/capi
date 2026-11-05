@@ -79,7 +79,7 @@ const activeFilterKeys = (filters: FilterState): (keyof FilterState)[] =>
     return Array.isArray(value) ? value.length > 0 : value !== undefined && value !== false;
   });
 
-const HOME_SYMBOL: Record<Verdict, string> = { great: '✅✅', good: '✅', limited: '⚠️', no: '❌', unknown: '❔' };
+const HOME_SYMBOL: Record<Verdict, string> = { great: '✓✓', good: '✓', limited: '!', no: '✕', unknown: '?' };
 
 export function CatalogueFilters({ lang, labels, loadData = defaultLoadData }: Props) {
   const initial = typeof window === 'undefined' ? { filters: {}, sort: 'taste' as SortKey } : queryToFilters(window.location.search);
