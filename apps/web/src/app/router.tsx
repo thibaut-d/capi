@@ -1,4 +1,4 @@
-import { createRootRoute, createRoute, createRouter, Link, Outlet, useNavigate, useParams } from '@tanstack/react-router';
+import { createRootRoute, createRoute, createRouter, Link, Outlet, useNavigate, useParams, useRouterState } from '@tanstack/react-router';
 import { useTranslation } from 'react-i18next';
 import { SetupsScreen } from './screens/SetupsScreen';
 import { NewSetupScreen } from './screens/NewSetupScreen';
@@ -33,15 +33,23 @@ function SetupRoute() {
   return <SetupScreen setupId={setupId} />;
 }
 
+/** Les écrans sans entrée propre restent rattachés à leur rubrique : on sait toujours où l'on est. */
+export function appSection(pathname: string): 'plants' | 'setups' | null {
+  if (/^\/app\/(semer|photo|plantes)(\/|$)/.test(pathname)) return 'plants';
+  if (/^\/app\/setups(\/|$)/.test(pathname)) return 'setups';
+  return null;
+}
+
 function Shell() {
   const { t } = useTranslation();
+  const section = appSection(useRouterState({ select: (state) => state.location.pathname }));
   return (
     <div className="app stack">
       <nav className="app-nav" aria-label={t('app.title')}>
-        <Link to="/app" activeOptions={{ exact: true }}>{t('wall.title')}</Link>
+        <Link to="/app" activeOptions={{ exact: true }} {...(section === 'plants' ? { 'aria-current': 'true' as const } : {})}>{t('wall.title')}</Link>
         <Link to="/app/chez-moi">{t('chezMoi.title')}</Link>
         <Link to="/app/graines">{t('seeds.title')}</Link>
-        <Link to="/app/lieux">{t('app.setups')}</Link>
+        <Link to="/app/lieux" {...(section === 'setups' ? { 'aria-current': 'true' as const } : {})}>{t('app.setups')}</Link>
       </nav>
       <Outlet />
     </div>

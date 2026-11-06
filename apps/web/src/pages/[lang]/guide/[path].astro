@@ -1,4 +1,5 @@
 ---
+import { getRelativeLocaleUrl } from 'astro:i18n';
 // La page d'un parcours (spec « guide en écrans », § 3.2) : les étapes en cartes, un bouton
 // « Commencer » que l'îlot d'avancement change en « Reprendre à l'étape N ».
 import { getCollection } from 'astro:content';
@@ -42,7 +43,7 @@ const steps = path.pages
 const firstPublished = steps.find((s) => !s.planned);
 ---
 
-<Base lang={lang} title={p(path.title)} description={p(path.intro)} indexable>
+<Base lang={lang} title={p(path.title)} description={p(path.intro)} indexable back={{ href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide') }}>
   <PageHeader kicker={T('guide')} title={p(path.title)} subtitle={p(path.intro)} />
   {firstPublished && (
     <a class="button path-cta" href={firstPublished.href} data-path-cta data-href-template={`/${lang}/guide/page/{id}/`} data-resume-label={T('resumePath')}>{T('startPath')}</a>

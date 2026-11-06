@@ -1,4 +1,5 @@
 ---
+import { getRelativeLocaleUrl } from 'astro:i18n';
 // Une page de guide. Deux rendus :
 // - **page de parcours en écrans** (`screens`, spec « guide en écrans », § 3.1) : repère « Étape N sur
 //   M », écrans empilés (image ou chiffre clé, titre, une ou deux phrases, un bloc, « En savoir plus »),
@@ -68,7 +69,7 @@ const related = relatedLinks(page.related, { pages, varieties, glossary }, lang)
 const asScreens = !unpublished && screens.length > 0;
 ---
 
-<Base lang={lang} title={p(page.title)} description={p(page.summary)} indexable={!unpublished} noindex={unpublished}>
+<Base lang={lang} title={p(page.title)} description={p(page.summary)} indexable={!unpublished} noindex={unpublished} back={neighbours ? { href: getRelativeLocaleUrl(lang, `guide/${neighbours.path.id}`), label: p(neighbours.path.title) } : { href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide') }}>
   {asScreens && neighbours ? (
     <div class="path-progress" aria-label={stepLabel}>
       <p class="path-progress__label">{stepLabel}</p>

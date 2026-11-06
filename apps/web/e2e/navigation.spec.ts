@@ -93,3 +93,76 @@ test('la barre de comparaison ne passe ni sous les onglets ni sous le sommaire',
   const footer = (await page.locator('.site-footer').boundingBox())!;
   expect(footer.y + footer.height).toBeLessThanOrEqual((await page.locator('.toc-sheet').boundingBox())!.y);
 });
+
+test('Mon jardin en anglais : tout le menu suit la langue et mène au site anglais, sans rechargement', async ({ page }) => {
+  await page.goto('/app/reglages');
+  const nav = page.locator('.site-nav');
+  await expect(nav.getByRole('link', { name: 'Recherche' })).toHaveAttribute('href', '/fr/recherche/');
+  await page.getByRole('radio', { name: 'English' }).check();
+  await expect(nav.getByRole('link', { name: 'Search' })).toHaveAttribute('href', '/en/recherche/');
+  await expect(nav.getByRole('link', { name: 'Catalogue' })).toHaveAttribute('href', '/en/varietes/');
+  await expect(nav.getByRole('link', { name: 'My garden' })).toHaveAttribute('href', '/app/');
+  const footer = page.getByRole('contentinfo');
+  await expect(footer.getByRole('link', { name: 'Settings' })).toBeVisible();
+  await expect(footer.getByRole('link', { name: 'Glossary' })).toHaveAttribute('href', '/en/glossaire/');
+  await expect(page.locator('.site-brand')).toHaveAttribute('href', '/en/');
+  await expect(page.getByRole('navigation', { name: 'Main navigation' })).toBeVisible();
+
+  await page.reload();
+  await expect(nav.getByRole('link', { name: 'Search' })).toHaveAttribute('href', '/en/recherche/');
+  await page.getByRole('radio', { name: 'Français' }).check();
+  await expect(nav.getByRole('link', { name: 'Recherche' })).toHaveAttribute('href', '/fr/recherche/');
+});
+
+test('le lien de retour mène au niveau au-dessus, sans ajouter de ligne au téléphone', async ({ page }) => {
+  for (const [url, name, target] of [
+    ['/fr/varietes/quickfire/', 'Retour : Catalogue', /\/fr\/varietes\/$/],
+    ['/fr/varietes/classements/', 'Retour : Catalogue', /\/fr\/varietes\/$/],
+    ['/fr/varietes/classements/meilleurs-gouts/', 'Retour : Classements', /\/fr\/varietes\/classements\/$/],
+    ['/fr/varietes/comparer/?ids=quickfire,rawit', 'Retour : Catalogue', /\/fr\/varietes\/$/],
+    ['/fr/guide/commencer/', 'Retour : Guide', /\/fr\/guide\/$/],
+    ['/fr/guide/page/semer-une-graine-de-piment/', 'Retour : Commencer', /\/fr\/guide\/commencer\/$/],
+  ] as const) {
+    await page.goto(url);
+    const back = page.getByRole('link', { name, exact: true });
+    expect((await back.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+    expect((await back.boundingBox())!.y).toBeLessThan(60);
+    await back.click();
+    await expect(page).toHaveURL(target);
+  }
+  await page.goto('/en/varietes/quickfire/');
+  await expect(page.getByRole('link', { name: 'Back: Catalogue', exact: true })).toHaveAttribute('href', '/en/varietes/');
+  await page.goto('/fr/guide/');
+  await expect(page.locator('.site-back')).toHaveCount(0);
+  await page.goto('/fr/');
+  await expect(page.locator('.site-back')).toHaveCount(0);
+});
+
+test('revenir d’une fiche retrouve les filtres et la position dans le catalogue', async ({ page }) => {
+  await page.goto('/fr/varietes/', { waitUntil: 'networkidle' });
+  await page.locator('.catalogue-filters__trigger').first().click();
+  await page.locator('.catalogue-filters__panel').getByLabel('Doux').check();
+  await expect(page).toHaveURL(/\?.+/);
+  const url = page.url();
+  const card = page.locator('[data-catalogue-source] [data-id]:visible').nth(4);
+  await card.scrollIntoViewIfNeeded();
+  const scrolled = await page.evaluate(() => window.scrollY);
+  expect(scrolled).toBeGreaterThan(300);
+  await card.locator('.vcard__link').click();
+  await expect(page.locator('.site-back')).toBeVisible();
+  await page.locator('.site-back').click();
+  await expect(page).toHaveURL(url);
+  await expect(page.locator('.catalogue-filters__count')).toBeVisible();
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBeGreaterThan(300);
+});
+
+test('dans Mon jardin, le sous-menu garde un repère sur les écrans sans entrée propre', async ({ page }) => {
+  const nav = page.locator('.app-nav');
+  for (const [url, name] of [['/app/semer', 'Mes plantes'], ['/app/photo', 'Mes plantes'], ['/app/setups/nouveau', 'Mes lieux de culture']] as const) {
+    await page.goto(url);
+    await expect(nav.locator('[aria-current]')).toHaveCount(1);
+    await expect(nav.locator('[aria-current]')).toHaveText(name);
+  }
+  await page.goto('/app/graines');
+  await expect(nav.locator('[aria-current]')).toHaveText('Mes graines');
+});

@@ -1,6 +1,7 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { i18n } from '../i18n';
+import { applyChromeLang } from '../../lib/site-chrome';
 
 export type Lang = 'fr' | 'en';
 export const LANGS: readonly Lang[] = ['fr', 'en'];
@@ -10,7 +11,10 @@ type LangState = { lang: Lang; setLang: (lang: Lang) => void };
 // absent dans les tests Node purs et au rendu serveur.
 function applyLang(lang: Lang): void {
   void i18n.changeLanguage(lang);
-  if (typeof document !== 'undefined') document.documentElement.lang = lang;
+  if (typeof document !== 'undefined') {
+    document.documentElement.lang = lang;
+    applyChromeLang(lang);
+  }
 }
 
 /**

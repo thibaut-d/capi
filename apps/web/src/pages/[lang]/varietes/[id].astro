@@ -1,4 +1,5 @@
 ---
+import { getRelativeLocaleUrl } from 'astro:i18n';
 // La fiche longue v4 (docs/content/variety-card-structure.md § 1-3, variety-data-design.md § 4-5)
 // rendue comme la maquette validée `docs/design/mockups/variete-fiche-longue.html` : quatorze
 // sections empilées sur une colonne, les détails derrière un petit lien gris, sommaire et carte
@@ -414,7 +415,7 @@ const summary = varietySummaryProps(v, { lang, T, crop, images: images.map((i) =
 const hasSummary = !!summary.image || summary.scores.length > 0;
 ---
 
-<Base lang={lang} title={name} description={subtitle ?? p(v.identity.origin)} indexable wide>
+<Base lang={lang} title={name} description={subtitle ?? p(v.identity.origin)} indexable wide back={{ href: getRelativeLocaleUrl(lang, 'varietes'), label: T('catalogue') }}>
   <div class="fiche">
     {sections.length > 1 && <TocNav title={T('toc')} items={sections} />}
     {sections.length > 1 && <TocSheet title={T('toc')} items={sections} />}

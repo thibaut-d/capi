@@ -1,4 +1,5 @@
 ---
+import { getRelativeLocaleUrl } from 'astro:i18n';
 import type { Lang } from '@capi/content';
 import Base from '../../../layouts/Base.astro';
 import Text from '../../../ui/astro/Text.astro';
@@ -13,7 +14,7 @@ const { lang } = Astro.params as { lang: Lang };
 const T = t(lang);
 ---
 
-<Base lang={lang} title={T('compareTitle')} description={T('compareLead')} noindex wide>
+<Base lang={lang} title={T('compareTitle')} description={T('compareLead')} noindex wide back={{ href: getRelativeLocaleUrl(lang, 'varietes'), label: T('catalogue') }}>
   <header class="page-header">
     <Text variant="display" as="h1">{T('compareTitle')}</Text>
     <Text variant="body">{T('compareLead')}</Text>

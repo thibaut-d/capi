@@ -10,7 +10,7 @@ export const ui = {
     search: 'Recherche', searchPlaceholder: 'Chercher une variété ou une page',
     searchPlaceholderVarieties: 'Chercher une variété', searchPlaceholderGuide: 'Chercher dans le guide',
     notFound: 'Page introuvable', backHome: "Retour à l'accueil", soon: 'Bientôt', loading: 'Chargement…',
-    catalogue: 'Catalogue', mainNav: 'Navigation principale', skipToContent: 'Aller au contenu', otherLanguage: 'English', settings: 'Réglages',
+    catalogue: 'Catalogue', mainNav: 'Navigation principale', skipToContent: 'Aller au contenu', otherLanguage: 'English', back: 'Retour : ', settings: 'Réglages',
 
     // — Recherche généraliste (catalogue § 3) : trois portées, un seul champ —
     searchScopeAll: 'Tout', searchNotInCatalogue: 'Pas encore dans le catalogue',
@@ -177,7 +177,7 @@ export const ui = {
     search: 'Search', searchPlaceholder: 'Search a variety or a page',
     searchPlaceholderVarieties: 'Search a variety', searchPlaceholderGuide: 'Search the guide',
     notFound: 'Page not found', backHome: 'Back to home', soon: 'Coming soon', loading: 'Loading…',
-    catalogue: 'Catalogue', mainNav: 'Main navigation', skipToContent: 'Skip to content', otherLanguage: 'Français', settings: 'Settings',
+    catalogue: 'Catalogue', mainNav: 'Main navigation', skipToContent: 'Skip to content', otherLanguage: 'Français', back: 'Back: ', settings: 'Settings',
 
     searchScopeAll: 'All', searchNotInCatalogue: 'Not in the catalogue yet',
     searchClosestIntro: 'Maybe:', searchNoGuideResults: 'No page found', searchSeeAll: 'See all ›',

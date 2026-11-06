@@ -41,9 +41,19 @@ les cartes faute d'index, puis les retriait, l'ordre du serveur étant alphabét
 désormais affichées, partent du serveur dans l'ordre par défaut (goût, avec `sortCatalogue`) et la
 place des filtres est réservée.
 
+## Complété le 2026-11-06
+
+Le point sur la navigation a relevé trois manques, corrigés avec l'accord du propriétaire :
+
+- **Anglais dans Mon jardin** : le menu commun restait en français et renvoyait au site français. Le gabarit porte
+  les deux versions, appliquées par `lib/site-chrome.ts`, y compris quand on change de langue dans les réglages.
+- **Lien de retour** vers le niveau au-dessus, à droite de la marque au téléphone : fiches, classements, comparaison,
+  parcours et pages de guide. Si l'on vient de cette page, il remonte l'historique : le catalogue retrouve ses filtres
+  et sa position.
+- **Repère du sous-menu de Mon jardin** : J'ai semé, Photo et un plant restent rattachés à Mes plantes, Nouveau lieu à
+  Mes lieux de culture.
+
 ## Hors de ce chantier
 
-- Le menu commun reste en français dans `/app` quand l'application est réglée en anglais : la langue
-  de l'application n'est connue que du navigateur, le gabarit est figé au build.
 - Une carte du catalogue reste haute au téléphone : le choix d'une carte compacte par défaut change le
   catalogue, c'est une décision à part.

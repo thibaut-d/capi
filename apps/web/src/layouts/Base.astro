@@ -17,9 +17,11 @@ type Props = {
   noindex?: boolean;
   wide?: boolean;
   alternatePaths?: Partial<Record<Lang, string>>;
+  /** Le niveau au-dessus de cette page : un lien discret en haut, à côté de la marque. */
+  back?: { href: string; label: string };
 };
 const props = Astro.props;
-const { lang, title, description, indexable = false, wide = false } = props;
+const { lang, title, description, indexable = false, wide = false, back } = props;
 // Préversion (STAGE ≠ production, voir astro.config.mjs) : tout le site est noindex, sans alternates.
 const noindex = props.noindex === true || import.meta.env.STAGE !== 'production';
 const locales = ['fr', 'en'] as const;
@@ -38,12 +40,20 @@ const siteName = T('siteName');
 const fullTitle = title === siteName ? siteName : `${title} — ${siteName}`;
 const here = Astro.url.pathname.replace(/\/+$/, '');
 const home = getRelativeLocaleUrl(lang, '');
-const links: { href: string; label: string; icon: string }[] = [
-  { href: getRelativeLocaleUrl(lang, 'varietes'), label: T('catalogue'), icon: 'pepper' },
-  { href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide'), icon: 'book' },
-  { href: getRelativeLocaleUrl(lang, 'recherche'), label: T('search'), icon: 'search' },
-  { href: '/app/', label: T('app'), icon: 'leaf' },
+const inApp = here === '/app' || here.startsWith('/app/');
+const links: { href: string; label: string; icon: string; path?: string; key: 'catalogue' | 'guide' | 'search' | 'app' }[] = [
+  { href: getRelativeLocaleUrl(lang, 'varietes'), label: T('catalogue'), icon: 'pepper', path: 'varietes', key: 'catalogue' },
+  { href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide'), icon: 'book', path: 'guide', key: 'guide' },
+  { href: getRelativeLocaleUrl(lang, 'recherche'), label: T('search'), icon: 'search', path: 'recherche', key: 'search' },
+  { href: '/app/', label: T('app'), icon: 'leaf', key: 'app' },
 ];
+// L'application est figée en français au build et sa langue n'est connue que du navigateur : le menu y porte les
+// deux versions, appliquées par `lib/site-chrome.ts`. Ailleurs, la langue de la page décide et rien n'est ajouté.
+const both = <K extends string>(attribute: K, read: (language: Lang) => string) => (inApp
+  ? { [`data-${attribute}-fr`]: read('fr'), [`data-${attribute}-en`]: read('en') }
+  : {});
+const homeOf = (language: Lang) => getRelativeLocaleUrl(language, '');
+const glossaryOf = (language: Lang) => getRelativeLocaleUrl(language, 'glossaire');
 // `page` sur la page même (et partout dans l'application, qui a son propre menu) ; `true` dans une
 // sous-page : une fiche reste dans l'onglet Catalogue, une page de guide dans l'onglet Guide.
 const current = (href: string) => {
@@ -56,7 +66,6 @@ const glossary = getRelativeLocaleUrl(lang, 'glossaire');
 // Le changement de langue n'a de sens que sur une page publique traduite. L'application le propose dans
 // ses réglages, d'où leur lien à cette place ; une 404 n'a pas d'équivalent.
 const otherLang: Lang = lang === 'fr' ? 'en' : 'fr';
-const inApp = here === '/app' || here.startsWith('/app/');
 const hasTranslation = !inApp && here !== '/404';
 ---
 
@@ -80,17 +89,24 @@ const hasTranslation = !inApp && here !== '/404';
     <link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192" />
     {preloaded.map((f) => <link rel="preload" as="font" type="font/woff2" crossorigin href={`/fonts/${f}.woff2`} />)}
     <script>import '../pwa';</script>
+    <script>
+      import { setupSiteChrome } from '../lib/site-chrome';
+      setupSiteChrome();
+    </script>
   </head>
   <body class={wide ? 'is-wide' : undefined}>
     {/* Un lien d'évitement permet de sauter la navigation commune. */}
-    <a class="skip-link" href="#contenu">{T('skipToContent')}</a>
+    <a class="skip-link" href="#contenu" {...both('label', (language) => t(language)('skipToContent'))}>{T('skipToContent')}</a>
     <header class="site-header">
-      <a class="site-brand" href={home} aria-current={home.replace(/\/+$/, '') === here ? 'page' : undefined}>{siteName}</a>
-      <nav class="site-nav" aria-label={T('mainNav')}>
+      <a class="site-brand" href={home} aria-current={home.replace(/\/+$/, '') === here ? 'page' : undefined} {...both('href', homeOf)}>{siteName}</a>
+      {back && (
+        <a class="site-back" href={back.href} data-back aria-label={`${T('back')}${back.label}`}><span aria-hidden="true">‹</span>{back.label}</a>
+      )}
+      <nav class="site-nav" aria-label={T('mainNav')} {...both('aria', (language) => t(language)('mainNav'))}>
         {links.map((l) => (
-          <a href={l.href} class:list={{ 'site-nav__garden': l.href === '/app/' }} aria-current={current(l.href)}>
+          <a href={l.href} class:list={{ 'site-nav__garden': l.href === '/app/' }} aria-current={current(l.href)} {...(l.path ? both('href', (language) => getRelativeLocaleUrl(language, l.path!)) : {})}>
             <span class="site-nav__icon" aria-hidden="true"><span class="icon" data-icon={l.icon}></span></span>
-            <span>{l.label}</span>
+            <span {...both('label', (language) => t(language)(l.key))}>{l.label}</span>
           </a>
         ))}
       </nav>
@@ -99,8 +115,8 @@ const hasTranslation = !inApp && here !== '/404';
       <slot />
     </main>
     <footer class="site-footer">
-      <a href={glossary} aria-current={glossary.replace(/\/+$/, '') === here ? 'page' : undefined}>{T('glossary')}</a>
-      {inApp && <a href="/app/reglages" aria-current={here === '/app/reglages' ? 'page' : undefined}>{T('settings')}</a>}
+      <a href={glossary} aria-current={glossary.replace(/\/+$/, '') === here ? 'page' : undefined} {...both('href', glossaryOf)} {...both('label', (language) => t(language)('glossary'))}>{T('glossary')}</a>
+      {inApp && <a href="/app/reglages" aria-current={here === '/app/reglages' ? 'page' : undefined} {...both('label', (language) => t(language)('settings'))}>{T('settings')}</a>}
       {hasTranslation && <a href={getRelativeLocaleUrl(otherLang, alternatePath(otherLang))} hreflang={otherLang} lang={otherLang}>{T('otherLanguage')}</a>}
     </footer>
     <CompareBar

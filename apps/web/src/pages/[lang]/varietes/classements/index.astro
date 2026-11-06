@@ -1,4 +1,5 @@
 ---
+import { getRelativeLocaleUrl } from 'astro:i18n';
 import Base from '../../../../layouts/Base.astro';
 import CardGrid from '../../../../ui/astro/CardGrid.astro';
 import EntryCard from '../../../../ui/astro/EntryCard.astro';
@@ -14,7 +15,7 @@ const { lang } = Astro.params as { lang: 'fr' | 'en' };
 const T = t(lang);
 ---
 
-<Base lang={lang} title={T('rankingsTitle')} description={T('rankingsLead')} indexable wide>
+<Base lang={lang} title={T('rankingsTitle')} description={T('rankingsLead')} indexable wide back={{ href: getRelativeLocaleUrl(lang, 'varietes'), label: T('catalogue') }}>
   <header class="page-header">
     <Text variant="display" as="h1">{T('rankingsTitle')}</Text>
     <Text variant="body">{T('rankingsLead')}</Text>
