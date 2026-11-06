@@ -110,8 +110,6 @@ Réalisé le 2026-11-05 : jetons et polices, héros de fiche, pictogrammes SVG e
 carte de catalogue, accueil, guide. Les images suivent par lots :
 
 - **Vraies photos libres** posées sur 30 emplacements de fiches et 14 écrans du guide, retenues image par image.
-- **88 images restent à produire** au 2026-11-06, après livraison du pilote de six images : 57 fiches et 31 écrans du guide,
-  prompts prêts dans [TODO-IMAGES.md](../../TODO-IMAGES.md), régénérés par `scripts/build-photoreal-prompts.mjs`.
-- **En attendant** : 31 dessins à plat du guide sont retirés de l'affichage (clé `retired` du manifeste) et l'écran garde
-  son chiffre ou son pictogramme ; les planches peintes restent visibles sur 57 fiches, car une fiche
-  sans aucune image serait pire.
+- **94 images photoréalistes générées livrées le 2026-11-06** : le pilote de six images, puis les 88 restantes
+  (31 pour le guide et 57 fiches). Les 34 images du guide sont actives ; les 60 portraits remplacent leurs planches peintes.
+  Prompts réellement utilisés et statuts dans [TODO-IMAGES.md](../../TODO-IMAGES.md), provenance et dimensions dans le manifeste.

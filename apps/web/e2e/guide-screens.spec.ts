@@ -17,8 +17,10 @@ test('la page Semer : repère d’étape, écrans, « En savoir plus » replié'
   await expect(page.locator('[data-screen]')).toHaveCount(6);
   await expect(page.getByRole('heading', { level: 2, name: 'Garde le godet au chaud' })).toBeVisible();
   const chaud = page.locator('#au-chaud');
-  // Le dessin à plat est retiré du manifeste (charte § 2) : l'écran garde son pictogramme en attendant le photoréaliste.
-  await expect(chaud.locator('img')).toHaveCount(0);
+  // Le photoréaliste remplace le dessin retiré ; sa provenance reste lisible.
+  await expect(chaud.locator('img')).toHaveCount(1);
+  await expect(chaud.getByText('Image générée', { exact: true })).toBeVisible();
+  expect(await chaud.locator('img').evaluate((image) => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
   const detail = chaud.getByText(/germe en 8 jours/);
   await expect(detail).toBeHidden();
   await chaud.getByText('En savoir plus').click();

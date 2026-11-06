@@ -1,5 +1,11 @@
 # Sources — aji-white-fantasy
 
+
+## Contrôle du héros photoréaliste — 2026-11-06
+
+- [Bjarne’s](https://www.barney.dk/products/aji-white-fantasy-c-baccatum) — page ouverte et lue le 2026-11-06 ; niveau D, droits : **inspiration seule**. Décrit des fruits allongés à légèrement coniques : cette description ne concorde pas avec la cloche décrite chez Tummelsta. Divergence conservée ; le héros suit la forme de cloche, pas ce texte générique.
+- [Tummelsta Chili](https://tummelstachili.com/capsicum-baccatum/aji-white-fantasy/) — page ouverte et lue le 2026-11-06 ; niveau D, droits : **inspiration seule**. Fruits pendants blancs, petits et compacts, profil rond en cloche, 4–6 cm de diamètre annoncés. Cette forme guide le héros ; divergence avec la description conique de Bjarne’s conservée.
+
 **Aji White Fantasy** — lignée relevée le 2026-09-20 dans les catalogues de **7 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs).
 Espèce annoncée : *C. baccatum* (4) — à confirmer. SHU annoncés : 5,000 to 10,000 Scoville · 15 000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 

@@ -23,8 +23,9 @@ Liste, format des entrées et pipeline : [TODO-IMAGES.md](TODO-IMAGES.md), la li
 Charte : [docs/design/charte-graphique.md](docs/design/charte-graphique.md), photoréaliste seulement depuis le 2026-11-05. Statut
 `todo` → `done` dans ce fichier-là ; manifeste : `packages/content/images.json`.
 
-**Au 2026-11-06 : pilote de six images livré ; 88 images restent dans le lot photoréaliste de [TODO-IMAGES.md](TODO-IMAGES.md).** Toutes
-photoréalistes, avec des proportions réalistes ; poursuivre après le pilote livré et conserver son rendu.
+**Au 2026-11-06 : les 94 images du lot photoréaliste de [TODO-IMAGES.md](TODO-IMAGES.md) sont livrées.** Le pilote de six images
+est complété par 31 images du guide et 57 portraits de variétés. Prompts, textes alternatifs et provenance sont enregistrés ;
+les anciennes planches des 60 portraits sont remplacées et les 34 images du guide réactivées.
 
 **État au 2026-10-02 (avant la nouvelle charte).** Les **62 entrées** de la liste sont terminées : 48 illustrations du parcours
 « Commencer » et 14 images de variétés. Le manifeste contient 69 images au total. Il n'y a donc plus

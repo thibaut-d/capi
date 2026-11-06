@@ -1,5 +1,9 @@
 # Sources — Purple Tiger / Trifetti
 
+## Repère morphologique pour l'image — 2026-11-06
+
+- [South Devon Chilli Farm](https://southdevonchillifarm.co.uk/products/purple-tiger) · grade D, semencier · page ouverte et lue : feuilles panachées vert, blanc et violet ; petits fruits violets puis rouges. Utilisé pour cadrer le portrait généré. Droits : **inspiration seule**, aucune photographie reprise.
+
 Dossier ouvert le 2026-09-19 par l'axe « fenêtre sans LED » ; les autres angles (identité, goût, culture générale) restent à documenter.
 
 <!-- window-production:start -->

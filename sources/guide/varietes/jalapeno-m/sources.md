@@ -1,5 +1,9 @@
 # Sources — Jalapeño M
 
+## Repère morphologique pour l'image — 2026-11-06
+
+- [Holmes Seed Company — Jalapeño M](https://www.holmesseed.com/jalape-o-m/) · grade D, semencier · page ouverte et lue : fruits épais de 3 à 3½ pouces de long, environ 1 pouce de large, verts puis rouges ; plant dressé. Utilisé pour cadrer le portrait généré. Droits : **inspiration seule**, aucune photographie reprise.
+
 Dossier ouvert le 2026-09-19 par l'axe « fenêtre sans LED » ; les autres angles (identité, goût, culture générale) restent à documenter.
 
 <!-- window-production:start -->

@@ -1,5 +1,10 @@
 # Sources — aji-omnicolor
 
+
+## Contrôle du héros photoréaliste — 2026-11-06
+
+- [The Hippy Seed Company](https://thehippyseedcompany.com/product/aji-omnicolour/) — page ouverte et lue le 2026-11-06 ; niveau D, droits : **inspiration seule**. Fruits de 5–6 cm, ivoire puis violet puis rouges ; le violet est intermédiaire, contrairement à l’ordre ancien de la fiche. Contrôle du prompt et du héros généré, sans modification des scores.
+
 ## Images
 - [File:Capsicum baccatum Aji Omnicolor.jpg](https://commons.wikimedia.org/wiki/File:Capsicum_baccatum_Aji_Omnicolor.jpg) — Schubbay (2016, Jardin éco-botanique de l'université de Bayreuth, Allemagne)
   · **Licence : CC BY-SA 4.0** (réutilisable avec attribution)

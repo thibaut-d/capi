@@ -1,5 +1,11 @@
 # Sources — Aribibi Gusano
 
+
+## Contrôle du héros photoréaliste — 2026-11-06
+
+- [Victoriana Nursery](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Aribibi-Gusano/) — page ouverte et lue le 2026-11-06 ; niveau D, droits : **inspiration seule**. Fruits étroits ridés en chenille, vert pâle puis crème/blanc.
+- [Trade Winds Fruit](https://www.tradewindsfruit.com/aribibi-gusano-pepper-seeds) — page ouverte et lue le 2026-11-06 ; niveau D, droits : **inspiration seule**. Fruits petits, ridés, environ 1¼ × ¼ pouce annoncé ; vert clair puis blanc crème. Dimensions utilisées seulement pour l’échelle du héros généré.
+
 Dossier ouvert le 2026-09-19 par l'axe « fenêtre sans LED » ; les autres angles (identité, goût, culture générale) restent à documenter.
 
 <!-- window-production:start -->

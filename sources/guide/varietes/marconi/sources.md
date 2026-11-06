@@ -1,5 +1,9 @@
 # Sources — Marconi (Red, Golden)
 
+## Repère morphologique pour l'image — 2026-11-06
+
+- [Wildrose Heritage Seed](https://wildroseheritageseed.com/collections/vegetables/products/pepper-marconi-red) · grade D, semencier · page ouverte et lue : forme rouge, fruits pendants à trois lobes de 25–30 cm, verts puis rouges. Utilisé pour cadrer le portrait généré. Droits : **inspiration seule**, aucune photographie reprise.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Piments doux à rôtir et à farcir** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 0 – 100 SHU. Espèce : *Capsicum annuum*.

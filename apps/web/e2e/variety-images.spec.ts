@@ -1,9 +1,10 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
-test('les illustrations chargent et leur provenance reste visible sur les fiches et la comparaison', async ({ page, request }) => {
+test('les portraits générés chargent et leur provenance reste visible sur les fiches et la comparaison', async ({ page, request }) => {
   await page.goto('/fr/varietes/');
-  const sources = await page.locator('[data-catalogue-source] img[src$="hero-illustration.webp"]').evaluateAll((images) =>
+  await expect(page.locator('[data-catalogue-source] img[src$="hero-illustration.webp"]')).toHaveCount(0);
+  const sources = await page.locator('[data-catalogue-source] .vcard').filter({ has: page.locator('.image-kind') }).locator('img').evaluateAll((images) =>
     [...new Set(images.map((image) => (image as HTMLImageElement).src))]);
   expect(sources.length).toBeGreaterThan(0);
   for (const source of sources) {

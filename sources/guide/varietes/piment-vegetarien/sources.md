@@ -1,5 +1,9 @@
 # Sources — Piment végétarien (Antilles)
 
+## Repère morphologique pour l'image — 2026-11-06
+
+- [La Graine Libre](https://www.graine-libre.com/piment-vegetarien/) · grade D, semencier · page ouverte et lue : fruits rouges cornus de 4–7 cm. Utilisé pour cadrer le portrait généré. Droits : **inspiration seule**, aucune photographie reprise.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Chinense et baccatum sans piquant** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 1 500 – 3 000 SHU. Espèce : *Capsicum chinense*.

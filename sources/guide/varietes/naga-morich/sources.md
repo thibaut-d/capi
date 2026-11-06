@@ -1,5 +1,9 @@
 # Sources — naga-morich
 
+## Repère morphologique pour l'image — 2026-11-06
+
+- [SAIS](https://professionale.saissementi.it/en/prodotti/peperoncini/tutte-le-tipologie-peperoncini/naga-morich/) · grade D, semencier · page ouverte et lue : fruits irréguliers ridés de 30–40 × 10–15 mm, vert pâle puis rouge vif. Utilisé pour cadrer le portrait généré. Droits : **inspiration seule**, aucune photographie reprise.
+
 ## Images
 - [File:Capsicum chinese Naga-Morich Košice-BotGar 20210904.jpg](https://commons.wikimedia.org/wiki/File:Capsicum_chinese_Naga-Morich_Ko%C5%A1ice-BotGar_20210904.jpg) — Zenwort
   · **Licence : CC BY-SA 4.0** (réutilisable avec attribution ; l'auteur propose aussi CC BY-SA 3.0/2.5/2.0/1.0 et GFDL)
