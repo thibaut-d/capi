@@ -83,7 +83,7 @@ const block = `${START}
 
 **${guideEntries.length + varietyEntries.length} images à produire : ${guideEntries.length} pour le guide, ${varietyEntries.length} fiches de variétés.** Une vraie photo libre a déjà été cherchée sur Wikimedia Commons, sans résultat retenu. Toutes les images sont **photoréalistes, avec des proportions réalistes** : on les relit à l'œil avant livraison et on refuse un fruit géant, une main déformée, un piment qui ne ressemble pas à sa fiche, ou le moindre texte.
 
-${undocumented.length ? `Fiches sans donnée complète sur le fruit, où l'image ne pourra pas être vérifiée : relire avec prudence. ${undocumented.join(' ; ')}.\n\n` : ''}Dépôt : variétés dans \`apps/web/public/images/varieties/<chemin>\`, guide dans \`packages/content/images/<chemin>\`. Manifeste : \`"license": "generated"\` avec le prompt réellement utilisé. Puis \`pnpm validate:content\` et \`pnpm --filter web build\`.
+${undocumented.length ? `Fiches sans donnée complète sur le fruit, où l'image ne pourra pas être vérifiée : relire avec prudence. ${undocumented.join(' ; ')}.\n\n` : ''}Dépôt : variétés dans \`apps/web/public/images/varieties/<chemin>\`, guide dans \`apps/web/public/images/<chemin>\`. Manifeste : \`"license": "generated"\` avec le prompt réellement utilisé. Puis \`pnpm validate:content\` et \`pnpm --filter web build\`.
 
 ### Commencer par ce pilote
 

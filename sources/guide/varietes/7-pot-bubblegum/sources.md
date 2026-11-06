@@ -1,5 +1,11 @@
 # Sources — 7-pot-bubblegum
 
+## Contrôle de l’image photoréaliste (2026-11-06)
+
+- [Semi Bubble Gum 7PoT](https://diavolopiccante.it/semi-peperoncino/222-semi-bubble-gum-7pod.html) — Diavolo Piccante, italien, fiche semence (niveau D), ouverte et relue. Droits : **inspiration seule (© Diavolo Piccante)**. Fruits pendants, verts puis orange puis rouges ; calice rouge à maturité. Ces caractères guident le héros généré, représentant la forme rouge, sans reprendre la photo commerciale.
+- [7 Pot Bubblegum — Seeds](https://bohicapepperhut.com/products/7-pot-bubblegum-seeds) — Bohica Pepper Hut, anglais, fiche semence (niveau D), ouverte et lue. Droits : **inspiration seule (© Bohica Pepper Hut)**. Calice épais, élargi et rouge à maturité ; stabilité incomplète annoncée.
+- [7 Pot Bubblegum Red](https://towns-endchiliandspice.com/products/7-pot-bubblegum-pepper-seedschoose-option) — Towns-End Chili & Spice, anglais, fiche semence (niveau D), ouverte et lue. Droits : **inspiration seule (© Towns-End Chili & Spice)**. Forme rouge arrondie, feuillage vert, phénotypes variables et calice parfois non coloré. La taille « 2–4 mm » affichée est incohérente : elle n’est utilisée ni dans la fiche ni dans le prompt. Le héros est une représentation générée de la forme rouge à calice coloré, pas une preuve de taille ou d’uniformité de toute la lignée.
+
 ## Axe « réputation gustative » (2026-09-19)
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.

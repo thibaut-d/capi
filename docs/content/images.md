@@ -1,5 +1,9 @@
 # Images de contenu : provenance, format, pipeline
 
+**Pilote photoréaliste livré le 2026-11-06.** Six images générées avec l’outil intégré, relues contre la charte et les sources : matériel de semis, humidification du terreau, dépôt d’une graine ; héros rouges de 7 Pot Bubblegum, 7 Pot Chaguanas et 7 Pot Primo. WebP : guide 1 200 × 900, variétés 960 × 1 200. Les prompts réellement utilisés et les textes alternatifs français et anglais sont dans `packages/content/images.json`. Les trois images du guide sont réactivées ; les trois héros remplacent leurs anciennes planches peintes. Sur le lot initial de 94, **88 restent à produire** (31 guide, 57 variétés).
+
+Contrôles du pilote : rendu mobile des quatre pages et axe sans violation ; lint, types, 553 tests unitaires, contenu, références, jetons et build validés. Les 105 scénarios navigateur présents dans le dépôt passent après relance du scénario 404, dont le premier échec venait du serveur temporaire. Les builds de vérification ont été isolés sous `tmp/` après collision avec une reconstruction concurrente de `dist/`. Lighthouse : performance ≥ 94, accessibilité 100 et SEO 100 sur les pages publiques auditées ; `/app` conserve son avertissement SEO prévu par la configuration. Le contrôle global des identifiants signale 17 dossiers de sources préexistants absents du référentiel ; aucun des trois identifiants du pilote n’est concerné.
+
 Établi le 2026-09-17. **Style révisé le 2026-11-05** : photo réelle libre, sinon photoréaliste généré
 ([charte graphique](../design/charte-graphique.md) § 2). **Révisé le 2026-09-23** : dossier réel (§ 2), format réel du manifeste et
 commande réelle (§ 3, § 3.1), pipeline Codex sans Expo (§ 4). Les fiches sont **très visuelles et
