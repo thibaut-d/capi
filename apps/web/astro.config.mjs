@@ -53,8 +53,8 @@ export default defineConfig({
         start_url: '/app',
         scope: '/',
         display: 'standalone',
-        background_color: '#F4EFE6',
-        theme_color: '#D2261C',
+        background_color: '#F8F3E8',
+        theme_color: '#F8F3E8',
         icons: [
           { src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
           { src: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' },
@@ -85,8 +85,10 @@ export default defineConfig({
         ],
         // Caches bornés : 60 entrées / 30 jours, sinon images et fiches s'accumulent sans limite.
         runtimeCaching: [
-          { urlPattern: ({ url }) => url.pathname.startsWith('/images/'), handler: 'StaleWhileRevalidate', options: { cacheName: 'images', expiration: { maxEntries: 60, maxAgeSeconds: 30 * 24 * 3600 } } },
-          { urlPattern: ({ url }) => /^\/(fr|en)\/varietes\//.test(url.pathname), handler: 'StaleWhileRevalidate', options: { cacheName: 'varieties', expiration: { maxEntries: 60, maxAgeSeconds: 30 * 24 * 3600 } } },
+          { urlPattern: ({ url }) => url.pathname.startsWith('/images/'), handler: 'StaleWhileRevalidate', options: { cacheName: 'images-v2', expiration: { maxEntries: 60, maxAgeSeconds: 30 * 24 * 3600 } } },
+          // Le réseau d'abord : en cache d'abord, une fiche déjà vue ressortait dans son ancienne version après un
+          // déploiement. Le cache ne sert plus qu'hors ligne ou sur un réseau trop lent. Nouveau nom : l'ancien cache n'est plus lu.
+          { urlPattern: ({ url }) => /^\/(fr|en)\/varietes\//.test(url.pathname), handler: 'NetworkFirst', options: { networkTimeoutSeconds: 3, cacheName: 'varieties-v2', expiration: { maxEntries: 60, maxAgeSeconds: 30 * 24 * 3600 } } },
           { urlPattern: ({ url }) => url.pathname.startsWith('/pagefind/'), handler: 'StaleWhileRevalidate', options: { cacheName: 'pagefind', expiration: { maxEntries: 60, maxAgeSeconds: 30 * 24 * 3600 } } },
         ],
       },
