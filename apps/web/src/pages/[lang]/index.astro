@@ -50,7 +50,7 @@ const notSold = all.filter((v) => v.kind === 'infoOnly').slice(0, HOME_MAX);
     {/* Décorative : la phrase d'accroche dit déjà tout, d'où l'alt vide. */}
     <figure class="home__figure">
       <img class="home__picture" src="/images/varieties/quickfire/fruit.webp" alt="" width="960" height="1200" fetchpriority="high" />
-      <figcaption class="hero__credit">{T('licenseGenerated')}</figcaption>
+      <figcaption><span class="image-credit">{T('licenseGenerated')}</span></figcaption>
     </figure>
   </header>
 

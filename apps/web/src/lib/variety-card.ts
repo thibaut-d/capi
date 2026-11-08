@@ -9,13 +9,13 @@
 import { pick, type Crop, type ImageEntry, type Lang, type Variety } from '@capi/content';
 import { toVarietyCard } from '@capi/domain';
 import type { UiKey } from '../i18n/ui';
-import { AROMA_KEY, FROM_KEY, LICENSE_KEY, REASON_KEY, TIER_KEY, ccLabel, fill, readLabel, shown, speciesKicker } from './fiche';
+import { AROMA_KEY, FROM_KEY, REASON_KEY, TIER_KEY, fill, imageCreditOf, readLabel, shown, speciesKicker } from './fiche';
 
 type Translate = (key: UiKey) => string;
 type Icon = { icon: string; text: string };
 type Score = { icon: string; label: string; value: number; outOf: string; locale: string; note?: string; tilde?: boolean };
-type Credit = { creditLabel: string; creditHref: string; creditTitle: string };
-type Picture = { image: string; imageAlt: string; imageWidth: number; imageHeight: number; imageKindLabel?: string };
+type Credit = { creditLabel: string; creditHref?: string; creditTitle?: string };
+type Picture = { image: string; imageAlt: string; imageWidth: number; imageHeight: number };
 
 /** Ce qu'il faut pour habiller une carte : la langue, les libellés, la culture, les images. */
 export type CardContext = {
@@ -48,14 +48,12 @@ const common = (v: Variety, ctx: CardContext) => {
 
   const entry = card.heroImage ? images.find((i) => i.path === card.heroImage) : undefined;
   const picture: Partial<Picture> = entry
-    ? { image: `/images/varieties/${entry.path}`, imageAlt: pick(entry.alt, lang), imageWidth: entry.width, imageHeight: entry.height,
-        ...(entry.license === 'generated' ? { imageKindLabel: T('licenseGenerated') } : {}) }
+    ? { image: `/images/varieties/${entry.path}`, imageAlt: pick(entry.alt, lang), imageWidth: entry.width, imageHeight: entry.height }
     : {};
-  // Pastille CC : un lien vers la page du fichier, son nom accessible dit l'auteur et la licence.
-  const licenseKey = entry ? LICENSE_KEY[entry.license] : undefined;
-  const label = entry ? ccLabel(entry.license) || (licenseKey ? T(licenseKey) : entry.license) : '';
-  const credit: Partial<Credit> = entry?.sourceUrl
-    ? { creditLabel: label, creditHref: entry.sourceUrl, creditTitle: `${T('imageCredit')} : ${entry.author} · ${label}` }
+  // Provenance : la même pour toutes les images, en bas à droite (charte § 2).
+  const source = entry ? imageCreditOf(entry, T) : undefined;
+  const credit: Partial<Credit> = source
+    ? { creditLabel: source.label, ...(source.href ? { creditHref: source.href, creditTitle: source.title! } : {}) }
     : {};
 
   /** Une note de la carte : picto et mot-clé de l'axe, valeur, microphrase et ancre de comparaison. */
@@ -167,11 +165,11 @@ export const varietySummaryProps = (v: Variety, ctx: CardContext): VarietySummar
 
 /** La carte compacte : une ligne et demie ; une fiche `infoOnly` y dit son absence, sans notes. */
 export const varietyCardCompactProps = (v: Variety, ctx: CardContext): VarietyCardCompactProps => {
-  const { card, identity, picture, tier, scores, facts } = common(v, ctx);
+  const { card, identity, picture, credit, tier, scores, facts } = common(v, ctx);
   const { T } = ctx;
   // Fiche « information seulement » : ni notes, ni chiffres — on ne les a pas, on dit pourquoi.
   if (card.unavailableReason) {
-    return { ...identity, ...picture, unavailable: T('notSold'), unavailableNote: T(REASON_KEY[card.unavailableReason]) };
+    return { ...identity, ...picture, ...credit, unavailable: T('notSold'), unavailableNote: T(REASON_KEY[card.unavailableReason]) };
   }
-  return { ...identity, ...picture, ...tier, scores, facts: facts(false) };
+  return { ...identity, ...picture, ...credit, ...tier, scores, facts: facts(false) };
 };

@@ -76,16 +76,16 @@ const pepperX = {
 const ctx: CardContext = { lang: 'fr', T: t('fr'), crop, images };
 const texts = (facts: { text: string }[]) => facts.map((f) => f.text);
 
-it('identifie les illustrations générées dans les trois densités, sans attribuer ce statut aux photos', () => {
-  const generated: ImageEntry = { path: images[0]!.path, alt: { fr: 'Illustration botanique' },
-    license: 'generated', author: 'Brindilo', prompt: 'Rameau botanique', width: 960, height: 1200 };
-  for (const project of [varietyCardProps, varietyCardCompactProps, varietySummaryProps]) {
+it('donne la provenance des images au même endroit dans les deux densités : « Générée » sans lien, sinon la licence et son lien', () => {
+  const generated: ImageEntry = { path: images[0]!.path, alt: { fr: 'Portrait photoréaliste' },
+    license: 'generated', author: 'Brindilo', prompt: 'Portrait du fruit', width: 960, height: 1200 };
+  for (const project of [varietyCardProps, varietyCardCompactProps]) {
     const props = project(reaper, { ...ctx, images: [generated] });
-    expect(props.imageKindLabel).toBe('Image générée');
-    expect(project(reaper, ctx).imageKindLabel).toBeUndefined();
-    expect(project(reaper, { ...ctx, lang: 'en', T: t('en'), images: [generated] }).imageKindLabel).toBe('Generated image');
+    expect(props).toMatchObject({ creditLabel: 'Générée' });
+    expect('creditHref' in props).toBe(false);
+    expect(project(reaper, { ...ctx, lang: 'en', T: t('en'), images: [generated] })).toMatchObject({ creditLabel: 'Generated' });
+    expect(project(reaper, ctx)).toMatchObject({ creditLabel: 'CC BY-SA', creditHref: 'https://commons.wikimedia.org/wiki/File:Reaper.jpg' });
   }
-  expect(varietyCardProps(reaper, { ...ctx, images: [generated] }).creditHref).toBeUndefined();
 });
 
 describe('varietyCardProps (carte pleine)', () => {

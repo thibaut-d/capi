@@ -4,6 +4,7 @@
 // son annotation et sa provenance. Props seulement : ni contenu, ni i18n. L'image est optionnelle : une fiche
 // sans image (Pepper X) garde son nom et son badge.
 import AccentTitle from './AccentTitle.astro';
+import ImageCredit from './ImageCredit.astro';
 import Text from './Text.astro';
 
 type Props = {
@@ -18,15 +19,14 @@ type Props = {
   imageAlt?: string;
   imageWidth?: number;
   imageHeight?: number;
-  imageKindLabel?: string;
   annotation?: string;
   badgeValue?: string; // « 1,6 M SHU » — la valeur énorme du badge rond
   badgeText?: string; // « Ancien record du monde »
-  creditLabel?: string; // « CC BY-SA »
-  creditHref?: string; // page du fichier (manifeste d'images)
-  creditTitle?: string; // nom lisible du lien : auteur · licence
+  creditLabel?: string; // « CC BY-SA », « Domaine public », « Générée »
+  creditHref?: string | undefined; // page du fichier, pour une photo de tiers
+  creditTitle?: string | undefined; // nom lisible du lien : auteur · licence
 };
-const { kicker, title, titleAccent, subtitle, tagline, plate = false, image, imageAlt, imageWidth, imageHeight, imageKindLabel, annotation, badgeValue, badgeText, creditLabel, creditHref, creditTitle } = Astro.props;
+const { kicker, title, titleAccent, subtitle, tagline, plate = false, image, imageAlt, imageWidth, imageHeight, annotation, badgeValue, badgeText, creditLabel, creditHref, creditTitle } = Astro.props;
 // Le badge est un disque de taille fixe : au-delà d'une dizaine de signes, le texte doit rétrécir
 // plutôt que déborder (Pepper X : « 2,69 M SHU · Record du monde depuis 2023 »).
 // Le plus long mot règle la taille du nom : il remplit l'écran sans jamais être coupé.
@@ -41,7 +41,7 @@ const longBadge = (badgeValue?.length ?? 0) > 8 || (badgeText?.length ?? 0) > 20
     {subtitle && <p class="hero__subtitle">{subtitle}</p>}
     {tagline && <p class="hero__tagline">{tagline}</p>}
   </div>
-  <div class:list={['hero__media', { 'hero__media--empty': !image, 'hero__media--plate': !!imageKindLabel && plate }]}>
+  <div class:list={['hero__media', { 'hero__media--empty': !image, 'hero__media--plate': plate }]}>
     {image && <img class="hero__image" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} fetchpriority="high" />}
     {badgeValue && (
       <p class="hero__badge" data-long={longBadge ? 'true' : undefined}>
@@ -50,7 +50,6 @@ const longBadge = (badgeValue?.length ?? 0) > 8 || (badgeText?.length ?? 0) > 20
       </p>
     )}
     {annotation && <p class="hero__annotation">{annotation}</p>}
-    {creditLabel && creditHref && <a class="hero__credit" href={creditHref} aria-label={creditTitle ?? creditLabel}>{creditLabel}</a>}
-    {imageKindLabel && <span class="hero__credit">{imageKindLabel}</span>}
+    {image && creditLabel && <ImageCredit label={creditLabel} href={creditHref} title={creditTitle} />}
   </div>
 </header>

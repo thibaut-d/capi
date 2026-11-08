@@ -24,7 +24,7 @@ ressemble-t-elle à un beau catalogue ou à un cahier d'activités ? Au moindre 
 | Rang | Source | Règle |
 | --- | --- | --- |
 | 1 | **Photo réelle sous licence libre** | toujours cherchée d'abord pour une variété, un symptôme, un ravageur ; licences acceptées, CC BY 2.0 et 2.5 comprises depuis le 2026-11-06, dans [images.md](../content/images.md) § 3 |
-| 2 | **Photoréaliste généré** | quand aucune photo libre n'existe ; marqué « Image générée » à l'écran |
+| 2 | **Photoréaliste généré** | quand aucune photo libre n'existe ; marqué « Générée » à l'écran, au même endroit que la licence d'une photo : en bas à droite de l'image |
 
 **Interdit dans le contenu publié :** dessin à plat, contours épais, aquarelle, planche botanique,
 rendu 3D de jouet, mascotte, et toute main d'enfant mise en scène. Les mains, quand il en faut, sont
@@ -100,7 +100,7 @@ Pas de grands aplats de couleur, pas de dégradés décoratifs. La couleur vient
 ## 6. Ce qui reste
 
 PICTO + MOT-CLÉ + VALEUR, 3 à 5 informations par section, une colonne au téléphone, détail à la demande,
-mention « Image générée », contrôles de contraste et d'accessibilité : ces règles ne changent pas.
+mention « Générée », contrôles de contraste et d'accessibilité : ces règles ne changent pas.
 Les **contenus** des exemples (doses, valeurs de biochar, seuils) ne sont pas vérifiés : ils ne servent
 jamais de source.
 

@@ -99,7 +99,7 @@ test('une même photo n’est jamais rendue deux fois dans la colonne de lecture
   expect(new Set(sources).size).toBe(sources.length);
   // Les pastilles CC pointent chacune une page de fichier distincte : deux chemins qui citent la
   // même source ne peuvent donc pas se glisser dans la page.
-  const credits = await page.locator('.fiche__column .figure__credit, .fiche__column .hero__credit').evaluateAll((els) => els.map((el) => el.getAttribute('href') ?? ''));
+  const credits = await page.locator('.fiche__column a.image-credit').evaluateAll((els) => els.map((el) => el.getAttribute('href') ?? ''));
   expect(new Set(credits).size).toBe(credits.length);
 });
 

@@ -19,7 +19,7 @@ test('la page Semer : repère d’étape, écrans, « En savoir plus » replié'
   const chaud = page.locator('#au-chaud');
   // Le photoréaliste remplace le dessin retiré ; sa provenance reste lisible.
   await expect(chaud.locator('img')).toHaveCount(1);
-  await expect(chaud.getByText('Image générée', { exact: true })).toBeVisible();
+  await expect(chaud.locator('.image-credit')).toHaveText('Générée');
   expect(await chaud.locator('img').evaluate((image) => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
   const detail = chaud.getByText(/germe en 8 jours/);
   await expect(detail).toBeHidden();

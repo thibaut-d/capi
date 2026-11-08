@@ -1,7 +1,8 @@
 ---
 // Sommaire du téléphone et de la tablette : le rail de gauche (TocNav) n'existe qu'à partir de 1 024 px,
 // or une fiche fait plusieurs écrans. Un élément natif : sans JavaScript il s'ouvre et ses liens marchent ;
-// le script ne fait que le refermer après un choix ou un toucher à côté.
+// le script le referme après un choix ou un toucher à côté, et ne le montre qu'une fois le héros dépassé : en haut de
+// page, il ne sert à rien et cacherait la provenance de l'image.
 type Props = { title: string; items: { id: string; label: string }[] };
 const { title, items } = Astro.props;
 ---
@@ -16,6 +17,15 @@ const { title, items } = Astro.props;
 </details>
 
 <script>
+  const sheet = document.querySelector<HTMLDetailsElement>('.toc-sheet');
+  const hero = document.querySelector('.hero');
+  if (sheet && hero && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      const atTop = !!entry?.isIntersecting;
+      sheet.toggleAttribute('data-waiting', atTop);
+      if (atTop) sheet.open = false;
+    }).observe(hero);
+  }
   document.addEventListener('click', (event) => {
     const sheet = document.querySelector<HTMLDetailsElement>('.toc-sheet[open]');
     const target = event.target as Element | null;

@@ -61,6 +61,10 @@ test('à l’accueil du téléphone, la marque ne double pas le grand titre', as
 test('le sommaire de la fiche s’ouvre au-dessus des onglets et se referme après un choix', async ({ page }) => {
   await page.goto('/fr/varietes/carolina-reaper/');
   const sheet = page.locator('.toc-sheet');
+  // En haut de page, le bouton attend : il cacherait la provenance de l'image du héros.
+  await expect(sheet).toBeHidden();
+  await page.evaluate(() => window.scrollTo(0, 1200));
+  await expect(sheet).toBeVisible();
   await sheet.locator('summary').click();
   const list = sheet.getByRole('navigation', { name: 'Sommaire' });
   await expect(list).toBeVisible();
@@ -70,8 +74,9 @@ test('le sommaire de la fiche s’ouvre au-dessus des onglets et se referme apr�
   await expect(list).toBeHidden();
   await expect(page.locator('#identite')).toBeInViewport();
 
+  await page.evaluate(() => window.scrollTo(0, 1200));
   await sheet.locator('summary').click();
-  await page.locator('h1').click();
+  await page.locator('#identite h2').click();
   await expect(list).toBeHidden();
 
   await page.setViewportSize({ width: 1280, height: 800 });
@@ -82,6 +87,8 @@ test('la barre de comparaison ne passe ni sous les onglets ni sous le sommaire',
   await page.goto('/fr/varietes/');
   for (const id of ['aji-charapita', 'quickfire']) await page.locator(`[data-id="${id}"]`).getByRole('button', { name: 'Comparer' }).click();
   await page.goto('/fr/varietes/carolina-reaper/');
+  await page.evaluate(() => window.scrollTo(0, 1200));
+  await expect(page.locator('.toc-sheet')).toBeVisible();
   const bar = (await page.locator('.compare-bar').boundingBox())!;
   const nav = (await page.locator('.site-nav').boundingBox())!;
   const toc = (await page.locator('.toc-sheet').boundingBox())!;

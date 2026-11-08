@@ -3,6 +3,14 @@ import type { APIRoute, GetStaticPaths } from 'astro';
 import { buildVarietyIndex } from '@capi/content';
 import type { CompareData } from '../../app/compare/types';
 import { t } from '../../i18n/ui';
+import { imageCreditOf } from '../../lib/fiche';
+
+// La provenance dans les deux langues : l'île de comparaison choisit au rendu.
+const creditIn = (image: Parameters<typeof imageCreditOf>[0]) => {
+  const fr = imageCreditOf(image, t('fr'));
+  const en = imageCreditOf(image, t('en'));
+  return { label: { fr: fr.label, en: en.label }, ...(fr.href ? { href: fr.href, title: { fr: fr.title!, en: en.title! } } : {}) };
+};
 
 export const getStaticPaths = (async () => {
   const varieties = (await getCollection('varieties')).map((entry) => entry.data);
@@ -15,7 +23,7 @@ export const getStaticPaths = (async () => {
     const data: CompareData = {
       ...index.get(variety.id)!,
       ...(hero ? { image: { src: `/images/varieties/${hero.path}`, alt: hero.alt, width: hero.width, height: hero.height,
-        ...(hero.license === 'generated' ? { kindLabel: { fr: t('fr')('licenseGenerated'), en: t('en')('licenseGenerated') } } : {}) } } : {}),
+        credit: creditIn(hero) } } : {}),
       ...(variety.chili?.scovilleShu
         ? { scovilleShu: { range: [...variety.chili.scovilleShu.range] as [number, number], basis: variety.chili.scovilleShu.basis } }
         : {}),

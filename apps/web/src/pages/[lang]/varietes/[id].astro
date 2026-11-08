@@ -29,13 +29,14 @@ import SupplierRow from '../../../ui/astro/SupplierRow.astro';
 import TintedPanel from '../../../ui/astro/TintedPanel.astro';
 import TocNav from '../../../ui/astro/TocNav.astro';
 import TocSheet from '../../../ui/astro/TocSheet.astro';
+import ImageCredit from '../../../ui/astro/ImageCredit.astro';
 import { FicheChezToi } from '../../../app/islands/FicheChezToi';
 import { t } from '../../../i18n/ui';
 import {
   BASIS_KEY, BURN_DURATION_KEY, BURN_ONSET_KEY, COLD_KEY, COLOR_KEY, DROUGHT_KEY, FROM_KEY, FROST_KEY,
-  HEAT_KEY, LICENSE_KEY, LIGHT_KEY, PRUNING_KEY, REASON_KEY, RESIST_KEY, ROLE_KEY, SEEDS_KEY,
+  HEAT_KEY, LIGHT_KEY, PRUNING_KEY, REASON_KEY, RESIST_KEY, ROLE_KEY, SEEDS_KEY,
   SHORT_SEASON_KEY, STABILITY_KEY, TIER_KEY, VERDICT_BY_HEAT, VERDICT_BY_LEVEL, VERDICT_BY_SEEDS,
-  ccLabel, countedSuppliers, fill, initials, joinNames, orderSuppliers, readLabel,
+  countedSuppliers, imageCreditOf, fill, initials, joinNames, orderSuppliers, readLabel,
   regionName, scaleReference, shipping, shown, slugTitle, speciesKicker, type Verdict,
 } from '../../../lib/fiche';
 import { varietySummaryProps } from '../../../lib/variety-card';
@@ -67,14 +68,11 @@ const picture = (path: string | null | undefined) => {
   const e = entry(path);
   return e ? { src: `/images/varieties/${path}`, alt: p(e.alt), width: e.width, height: e.height } : undefined;
 };
-/** Pastille CC : toujours un lien vers la page du fichier, son nom accessible dit auteur et licence. */
+/** Provenance d'une image, la même partout (charte § 2) : lien et auteur pour une photo de tiers, « Générée » sinon. */
 const credit = (path: string | null | undefined) => {
   if (!path) return undefined;
   const e = entry(path);
-  if (!e?.sourceUrl) return undefined;
-  const key = LICENSE_KEY[e.license];
-  const label = ccLabel(e.license) || (key ? T(key) : e.license);
-  return { label, href: e.sourceUrl, title: `${T('imageCredit')} : ${e.author} · ${label}` };
+  return e ? imageCreditOf(e, T) : undefined;
 };
 
 const name = p(v.name);
@@ -430,7 +428,6 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
         {...(subtitle ? { subtitle } : {})}
         {...(v.tagline ? { tagline: p(v.tagline) } : {})}
         {...(heroImage ? { image: heroImage.src, imageAlt: heroImage.alt, imageWidth: heroImage.width, imageHeight: heroImage.height } : {})}
-        {...(heroPath && entry(heroPath)?.license === 'generated' ? { imageKindLabel: T('licenseGenerated') } : {})}
         {...(heroAnnotation ? { annotation: p(heroAnnotation.text) } : {})}
         {...(badge?.value ? { badgeValue: badge.value, badgeText: p(badge.text) } : {})}
         {...(heroCredit ? { creditLabel: heroCredit.label, creditHref: heroCredit.href, creditTitle: heroCredit.title } : {})}
@@ -544,7 +541,7 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
           {plantPicture && (
             <figure class="figure">
               <img src={plantPicture.src} alt={plantPicture.alt} width={plantPicture.width} height={plantPicture.height} loading="lazy" />
-              {plantCredit && <figcaption><a class="figure__credit" href={plantCredit.href} aria-label={plantCredit.title}>{plantCredit.label}</a></figcaption>}
+              {plantCredit && <figcaption><ImageCredit label={plantCredit.label} href={plantCredit.href} title={plantCredit.title} /></figcaption>}
             </figure>
           )}
           <Card>
@@ -564,7 +561,7 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
             {fruitPictures.map(({ image, credit: cr }) => image && (
               <figure class="figure">
                 <img src={image.src} alt={image.alt} width={image.width} height={image.height} loading="lazy" />
-                {cr && <figcaption><a class="figure__credit" href={cr.href} aria-label={cr.title}>{cr.label}</a></figcaption>}
+                {cr && <figcaption><ImageCredit label={cr.label} href={cr.href} title={cr.title} /></figcaption>}
               </figure>
             ))}
           </div>
@@ -688,7 +685,7 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
         {flowerPicture && (
           <figure class="figure closing__figure">
             <img src={flowerPicture.src} alt={flowerPicture.alt} width={flowerPicture.width} height={flowerPicture.height} loading="lazy" />
-            {flowerCredit && <figcaption><a class="figure__credit" href={flowerCredit.href} aria-label={flowerCredit.title}>{flowerCredit.label}</a></figcaption>}
+            {flowerCredit && <figcaption><ImageCredit label={flowerCredit.label} href={flowerCredit.href} title={flowerCredit.title} /></figcaption>}
           </figure>
         )}
         {v.closing && <p class="text-hand closing__phrase">{p(v.closing)}</p>}

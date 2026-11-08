@@ -255,9 +255,16 @@ mark { background: color-mix(in srgb, var(--color-accent-sun) 35%, transparent);
 .hero__badge[data-long] small { font-size: 0.5625rem; }
 .hero__annotation { position: absolute; left: var(--space-md); bottom: var(--space-xl); margin: 0; font-family: var(--font-hand); font-weight: 600; font-size: var(--font-size-lg); line-height: 1.05; max-width: 10rem; transform: rotate(-4deg); }
 .hero__media--empty .hero__annotation { position: static; }
-.hero__credit { position: absolute; right: var(--space-md); bottom: var(--space-sm); color: var(--color-ink-muted); font-size: var(--font-size-xs); }
-a.hero__credit { color: var(--color-ink-muted); }
-.hero__media--empty .hero__credit { position: static; }
+
+/* Provenance d'une image, la même partout (charte § 2) : un cartouche en bas à droite de l'image. Au-dessus du lien
+   étiré d'une carte, sinon il ne serait plus cliquable. */
+.image-credit { position: absolute; right: var(--space-sm); bottom: var(--space-sm); z-index: 2; max-width: calc(100% - 2 * var(--space-sm)); padding: 1px 6px; border-radius: var(--radius-sm); background: color-mix(in srgb, var(--color-paper) 88%, transparent); color: var(--color-ink); font-size: 0.75rem; font-weight: 700; line-height: 1.5; text-decoration: none; }
+a.image-credit:hover, a.image-credit:focus-visible { text-decoration: underline; }
+/* Les images qui se fondent dans le papier : le cartouche remonte sur la partie nette. */
+.hero__media .image-credit { right: var(--space-md); bottom: 3.5rem; }
+.home__figure .image-credit { right: var(--space-md); bottom: 3rem; }
+.screen__media, .compare-card__media { position: relative; }
+.compare-card__media { line-height: 0; }
 
 /* Pastille de niveau (courante / spécialité / rare) */
 .tier { display: flex; align-items: center; gap: var(--space-sm); flex-wrap: wrap; padding: var(--space-sm) 0; border-block: 1px solid var(--color-rule); }
@@ -278,7 +285,6 @@ a.hero__credit { color: var(--color-ink-muted); }
 .figure img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .figure-pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-sm); }
 .figure-pair .figure img { aspect-ratio: 1 / 1; }
-.figure__credit { position: absolute; right: var(--space-sm); bottom: var(--space-sm); padding: 1px var(--space-xs); border-radius: var(--radius-sm); background: color-mix(in srgb, var(--color-paper) 85%, transparent); color: var(--color-ink-muted); font-size: var(--font-size-xs); text-decoration: none; }
 
 /* Pastilles : formes, variétés proches */
 .chips-row { display: grid; gap: var(--space-xs); padding: var(--space-xs) 0; }
@@ -340,6 +346,7 @@ a.hero__credit { color: var(--color-ink-muted); }
 body:has(.compare-bar) .toc-sheet { bottom: calc(var(--dock-bottom) + 3.5rem); }
 .toc-sheet > summary { display: flex; align-items: center; gap: var(--space-xs); min-height: 2.75rem; padding: 0 var(--space-md); border-radius: var(--radius-sm); background: var(--color-ink); color: var(--color-surface); font-size: var(--font-size-sm); font-weight: 700; list-style: none; cursor: pointer; box-shadow: var(--shadow-card); }
 .toc-sheet > summary::-webkit-details-marker { display: none; }
+.toc-sheet[data-waiting] { visibility: hidden; }
 .toc-sheet > summary::after { content: '▴'; }
 .toc-sheet[open] > summary::after { content: '▾'; }
 .toc-sheet__list { position: absolute; right: 0; bottom: calc(100% + var(--space-sm)); width: min(18rem, calc(100vw - 2 * var(--space-md))); max-height: 60vh; overflow-y: auto; padding: var(--space-xs); background: var(--color-surface); border: 1px solid var(--color-rule); border-radius: var(--radius-md); box-shadow: var(--shadow-card); }
@@ -374,15 +381,10 @@ body:has(.compare-bar) .toc-sheet { bottom: calc(var(--dock-bottom) + 3.5rem); }
 .vcard__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-xs); }
 .vcard__actions .vcard__seeds { display: flex; margin: 0; }
 .vcard__media { position: relative; line-height: 0; min-width: 0; }
-.image-kind { font-size: var(--font-size-xs); line-height: 1.4; color: var(--color-ink-muted); font-weight: 400; }
-.vcard__image-kind { display: block; margin-top: var(--space-xs); }
-.vcard--compact .vcard__image-kind { max-width: 4.5rem; }
 /* Photo héros carrée, comme la maquette : la hauteur est imposée, le cadrage fait le reste. */
 /* Grande image cadrée, comme dans un catalogue : la hauteur vient du format. */
 .vcard__thumb { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 35%; border-radius: var(--radius-md); }
 .vcard__thumb--empty { display: none; }
-/* Pastille CC de la photo : au-dessus du lien étiré, sinon elle ne serait plus cliquable. */
-.vcard__credit { position: absolute; right: 4px; bottom: 4px; z-index: 1; line-height: 1.2; font-size: var(--font-size-xs); font-weight: 700; color: var(--color-ink); background: color-mix(in srgb, var(--color-surface) 82%, transparent); border-radius: var(--radius-sm); padding: 1px 4px; text-decoration: none; }
 .vcard__id { min-width: 0; }
 .vcard__name { font-family: var(--font-display); font-weight: 900; font-size: 1.625rem; letter-spacing: -0.025em; line-height: 1.05; text-transform: uppercase; margin: 0; overflow-wrap: break-word; }
 .vcard__link { display: inline-block; min-height: 1.5rem; color: var(--color-ink); text-decoration: none; }
@@ -484,7 +486,6 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .screen:last-child { border-bottom: 0; }
 .screen__media { margin: 0; display: grid; gap: var(--space-xs); }
 .screen__media img { width: 100%; height: auto; border-radius: var(--radius-md); background: var(--color-surface); }
-.screen__credit { font-size: var(--font-size-xs); color: var(--color-ink-muted); }
 .screen__figure { display: grid; justify-items: center; gap: var(--space-xs); padding: var(--space-lg) var(--space-md); border-block: 1px solid var(--color-rule); text-align: center; }
 .screen__figure--icon { padding: var(--space-md); }
 .icon.screen__figure-icon { width: 4rem; height: 4rem; }

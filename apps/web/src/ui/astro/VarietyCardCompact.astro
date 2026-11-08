@@ -1,4 +1,5 @@
 ---
+import ImageCredit from './ImageCredit.astro';
 // Carte compacte de variété — niveau 1, densité « listes longues et recherche »
 // (docs/content/variety-data-design.md § 3) : photo, nom (+ F1), goût et force en pictos avec leur
 // valeur, hauteur, jours, pastille de niveau. Une ligne et demie.
@@ -23,7 +24,9 @@ type Props = {
   imageAlt?: string;
   imageWidth?: number;
   imageHeight?: number;
-  imageKindLabel?: string;
+  creditLabel?: string;
+  creditHref?: string;
+  creditTitle?: string;
   tier?: string;
   tierTag?: string;
   scores?: Score[];
@@ -33,7 +36,7 @@ type Props = {
   unavailableNote?: string;
 };
 const {
-  href, dataId, crop, name, f1, compareLabel, level = 2, image, imageAlt, imageWidth, imageHeight, imageKindLabel, tier, tierTag,
+  href, dataId, crop, name, f1, compareLabel, level = 2, image, imageAlt, imageWidth, imageHeight, creditLabel, creditHref, creditTitle, tier, tierTag,
   scores = [], facts = [], unavailable, unavailableNote,
 } = Astro.props;
 const Title = level === 3 ? 'h3' : 'h2';
@@ -45,7 +48,7 @@ const Title = level === 3 ? 'h3' : 'h2';
       {image
         ? <img class="vcard__thumb" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} loading="lazy" />
         : <span class="vcard__thumb vcard__thumb--empty"></span>}
-      {imageKindLabel && <span class="image-kind vcard__image-kind">{imageKindLabel}</span>}
+      {image && creditLabel && <ImageCredit label={creditLabel} href={creditHref} title={creditTitle} />}
     </div>
     <div class="vcard__id">
       <Title class="vcard__name">

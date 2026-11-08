@@ -1,0 +1,11 @@
+---
+// La provenance d'une image, toujours au même endroit : un cartouche en bas à droite de l'image (charte § 2).
+// Photo de tiers : un lien vers la page du fichier, dont le nom accessible dit l'auteur et la licence.
+// Image générée : le seul mot, sans lien. Le parent doit être positionné (`position: relative`).
+type Props = { label: string; href?: string | undefined; title?: string | undefined };
+const { label, href, title } = Astro.props;
+---
+
+{href
+  ? <a class="image-credit" href={href} aria-label={title ?? label}>{label}</a>
+  : <span class="image-credit">{label}</span>}

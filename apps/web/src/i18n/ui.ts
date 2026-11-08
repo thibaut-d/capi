@@ -170,7 +170,7 @@ export const ui = {
 
     // — Rails d'ordinateur, images —
     toc: 'Sommaire',
-    imageCredit: 'Image', licensePublicDomain: 'Domaine public', licenseGenerated: 'Image générée',
+    imageCredit: 'Image', licensePublicDomain: 'Domaine public', licenseGenerated: 'Générée',
   },
   en: {
     siteName: 'Brindilo', varieties: 'Varieties', guide: 'Guide', app: 'My garden', paths: 'Paths',
@@ -317,7 +317,7 @@ export const ui = {
     contactInviteInfoOnly: 'Do you know something we don’t?', contactEmail: 'bonjour@brindilo.com',
 
     toc: 'Contents',
-    imageCredit: 'Image', licensePublicDomain: 'Public domain', licenseGenerated: 'Generated image',
+    imageCredit: 'Image', licensePublicDomain: 'Public domain', licenseGenerated: 'Generated',
   },
 } as const satisfies Record<'fr' | 'en', Record<string, string>>;
 

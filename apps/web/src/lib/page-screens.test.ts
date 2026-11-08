@@ -24,7 +24,7 @@ describe('pageScreenViews', () => {
     expect(views[0]!.image).toBeUndefined();
   });
   it('une image du manifeste devient une image avec son crédit', () => {
-    expect(views[1]!.image).toMatchObject({ src: '/images/guide/essai/image.webp', alt: 'Une graine posée', credit: 'Codex · CC0' });
+    expect(views[1]!.image).toMatchObject({ src: '/images/guide/essai/image.webp', alt: 'Une graine posée', credit: 'CC0', creditTitle: 'imageCredit : Codex · CC0' });
   });
   it('une image générée pour le site est signalée', () => {
     const gen = pageScreenViews(page, 'fr', T, [{ ...images[0]!, license: 'generated', prompt: 'une graine' }]);
