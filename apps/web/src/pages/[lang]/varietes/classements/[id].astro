@@ -63,9 +63,9 @@ const number = new Intl.NumberFormat(lang, { maximumFractionDigits: 1 });
       return (
         <li class:list={['ranking-row', { 'ranking-row--estimated': row.estimated }]}>
           <p class="ranking-row__meta">
-            <span class="ranking-row__position">{fill(T('rankingPosition'), { rank: index + 1 })}</span>
-            <strong class="ranking-row__value">{number.format(row.value)}{T('outOf')}</strong>
-            {row.tag && <span class="ranking-row__estimated">{T('rankingEstimated')}</span>}
+            <span class="ranking-row__position">{fill(T('rankingPosition'), { rank: index + 1 })}</span>{' '}
+            <strong class="ranking-row__value">{number.format(row.value)}{T('outOf')}</strong>{' '}
+            {row.tag && <span class="ranking-row__estimated">{T('rankingEstimated')}</span>}{' '}
             {!row.estimated && row.grade && <span class="ranking-row__grade">{fill(T('rankingGrade'), { grade: row.grade })}</span>}
           </p>
           <VarietyCard {...varietyCardProps(variety, ctx())} />

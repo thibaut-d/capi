@@ -14,7 +14,7 @@ const glyph = verdict === 'yes' ? '✓' : verdict === 'warn' ? '!' : verdict ===
   <span class="info-row__label">
     {label}
     {note && <small class="info-row__note">{note}</small>}
-  </span>
+  </span>{' '}
   <span class="info-row__value">
     {glyph && <span class="verdict" aria-hidden="true">{glyph}</span>}
     {value}

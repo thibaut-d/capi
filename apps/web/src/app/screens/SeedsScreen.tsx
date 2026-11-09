@@ -36,7 +36,7 @@ export function SeedsScreen({
   const owned = seeds.filter((seed) => seed.status === 'owned');
 
   const list = (items: Seed[], status: Seed['status']) => items.length === 0
-    ? <p className="text-muted">{t('seeds.empty')}</p>
+    ? <p className="empty-state">{t('seeds.empty')} <a href={`/${i18n.resolvedLanguage === 'en' ? 'en' : 'fr'}/varietes/`}>{t('seeds.browse')}</a></p>
     : (
       <ul className="card link-list seeds-list">
         {items.map((seed) => (

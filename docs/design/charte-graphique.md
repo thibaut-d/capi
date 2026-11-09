@@ -64,7 +64,9 @@ Sortent du site : Anton, Permanent Marker, Oswald. La marque Brindilo n'est pas 
 reste discrète, le nom de la variété est la vedette. Le pinceau ne vaut que si on s'en prive : **une seule
 ligne au pinceau par écran**.
 
-Le corps ne descend jamais sous 16 px, et 14 px pour la seule mention de provenance. Les exemples du
+Le corps ne descend jamais sous 16 px. Seuls passent à 14 px : la provenance d'une image, l'espèce au-dessus du nom,
+les libellés des onglets, sous leur pictogramme ; le texte d'un badge rond, à 12 px au plus serré. Toute commande
+fait au moins 44 px de haut. Les exemples du
 propriétaire sont des affiches A4 très denses : on en reprend le **langage**, jamais la densité. Sur
 téléphone, la vision fait foi : une colonne, très grandes polices, une idée à la fois.
 

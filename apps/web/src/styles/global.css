@@ -39,7 +39,7 @@ img { max-width: 100%; height: auto; display: block; border-radius: var(--radius
 .site-back { margin-left: auto; display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 2.75rem; min-width: 0; padding-left: var(--space-md); font-size: var(--font-size-sm); font-weight: 700; line-height: 1.2; text-align: right; color: var(--color-ink); text-decoration: none; }
 .site-back:hover { text-decoration: underline; }
 .site-nav { position: fixed; z-index: 30; inset: auto 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: var(--space-xs) var(--space-xs) calc(var(--space-xs) + env(safe-area-inset-bottom)); background: var(--color-surface); border-top: 1px solid var(--color-rule); box-shadow: 0 -4px 16px rgba(17, 17, 17, 0.06); }
-.site-nav a { display: grid; justify-items: center; align-content: center; gap: 2px; min-width: 0; min-height: 3.25rem; border-radius: var(--radius-sm); color: var(--color-ink); font-size: 0.8125rem; font-weight: 700; line-height: 1.2; text-align: center; text-decoration: none; overflow-wrap: normal; -webkit-tap-highlight-color: transparent; }
+.site-nav a { display: grid; justify-items: center; align-content: center; gap: 2px; min-width: 0; min-height: 3.25rem; border-radius: var(--radius-sm); color: var(--color-ink); font-size: var(--font-size-xs); font-weight: 700; line-height: 1.2; text-align: center; text-decoration: none; overflow-wrap: normal; -webkit-tap-highlight-color: transparent; }
 .site-nav__icon { display: grid; place-items: center; width: 3rem; height: 1.75rem; border-radius: 999px; }
 .site-nav .icon { width: 1.5rem; height: 1.5rem; font-size: 1.125rem; }
 .site-nav a:active .site-nav__icon { background: color-mix(in srgb, var(--color-ink) 10%, var(--color-surface)); }
@@ -47,7 +47,7 @@ img { max-width: 100%; height: auto; display: block; border-radius: var(--radius
 .site-nav a[aria-current] .site-nav__icon { background: color-mix(in srgb, var(--color-brush-red) 12%, var(--color-surface)); }
 .site-nav .icon { --icon-color: currentColor; }
 /* Pied de page : ce qui ne mérite pas un onglet, mais qu'on doit pouvoir retrouver. */
-@media (max-width: 21rem) { .site-nav a { font-size: 0.75rem; } }
+@media (max-width: 21rem) { .site-nav a { font-size: 0.8125rem; } }
 .site-footer { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 var(--space-lg); margin-top: var(--space-xl); padding-top: var(--space-sm); border-top: 1px solid var(--color-rule); font-size: var(--font-size-sm); font-weight: 700; }
 .site-footer a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--color-ink); }
 .site-footer a[aria-current] { color: var(--color-brush-red); }
@@ -83,7 +83,7 @@ mark { background: color-mix(in srgb, var(--color-accent-sun) 35%, transparent);
 .text-display { font-family: var(--font-display); font-weight: 900; font-size: clamp(1.75rem, 9.5vw, var(--font-size-display)); line-height: 1.02; letter-spacing: -0.03em; text-transform: uppercase; margin: 0; text-wrap: balance; overflow-wrap: break-word; hyphens: auto; }
 .text-brush { font-family: var(--font-brush); font-size: var(--font-size-xl); line-height: 1.1; color: var(--color-brush-red); }
 .text-hand { font-family: var(--font-hand); font-size: var(--font-size-xl); line-height: 1.1; color: var(--color-ink); margin: var(--space-md) 0; }
-.text-kicker { font-family: var(--font-kicker); font-weight: 600; font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.24em; color: var(--color-ink); }
+.text-kicker { font-family: var(--font-kicker); font-weight: 600; font-size: var(--font-size-xs); text-transform: uppercase; letter-spacing: 0.2em; color: var(--color-ink); }
 .text-title { font-family: var(--font-display); font-weight: 800; font-size: var(--font-size-md); letter-spacing: -0.015em; line-height: 1.15; }
 .text-body { font-family: var(--font-body); font-size: var(--font-size-md); }
 .text-muted { font-family: var(--font-body); font-size: var(--font-size-xs); color: var(--color-ink-muted); }
@@ -118,7 +118,7 @@ mark { background: color-mix(in srgb, var(--color-accent-sun) 35%, transparent);
 /* La précision d'une valeur (repère, provenance, raison d'une estimation) occupe la largeur de la
    ligne sous la valeur : dans la colonne de droite, une phrase se hacherait à un mot par ligne. */
 .info-row__valuenote { grid-column: 2 / -1; text-align: right; font-weight: 400; font-size: var(--font-size-xs); color: var(--color-ink-muted); min-width: 0; overflow-wrap: break-word; }
-.info-row__link { display: block; font-size: var(--font-size-xs); font-weight: 400; }
+.info-row__link { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: var(--font-size-sm); font-weight: 400; }
 /* Verdict ✅ / ⚠️ / ❌ : toujours doublé du mot, jamais seul (voir VerdictRow.astro) */
 .verdict { margin-right: var(--space-xs); }
 
@@ -244,22 +244,31 @@ mark { background: color-mix(in srgb, var(--color-accent-sun) 35%, transparent);
 .hero__media--plate .hero__image { object-fit: contain; }
 .hero__media--empty { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md); margin: var(--space-md) 0 0; }
 .hero__badge {
-  position: absolute; right: var(--space-md); top: var(--space-lg); width: 6.5rem; height: 6.5rem; margin: 0; border-radius: 50%;
+  position: absolute; right: var(--space-md); top: var(--space-lg); width: 7.5rem; height: 7.5rem; margin: 0; border-radius: 50%;
   background: var(--color-brush-red); color: var(--color-surface); display: grid; place-content: center; text-align: center; padding: var(--space-xs); line-height: 1.05; box-shadow: var(--shadow-card);
 }
 .hero__media--empty .hero__badge { position: static; }
 .hero__badge b { display: block; font-family: var(--font-display); font-weight: 900; font-size: var(--font-size-lg); letter-spacing: -0.02em; }
-.hero__badge small { display: block; font-family: var(--font-display); font-size: 0.6875rem; font-weight: 800; text-transform: uppercase; margin-top: 3px; }
+.hero__badge small { display: block; font-family: var(--font-display); font-size: var(--font-size-xs); font-weight: 700; line-height: 1.1; margin-top: 3px; }
 /* Le disque garde sa taille : c'est le texte long qui rétrécit, jamais le badge qui déborde. */
 .hero__badge[data-long] b { font-size: var(--font-size-sm); }
-.hero__badge[data-long] small { font-size: 0.5625rem; }
+.hero__badge[data-long] small { font-size: 0.75rem; }
 .hero__annotation { position: absolute; left: var(--space-md); bottom: var(--space-xl); margin: 0; font-family: var(--font-hand); font-weight: 600; font-size: var(--font-size-lg); line-height: 1.05; max-width: 10rem; transform: rotate(-4deg); }
 .hero__media--empty .hero__annotation { position: static; }
 
+/* Toute commande isolée fait au moins 44 px de haut (cible tactile), même un lien ou un repli de texte. */
+summary, .fiche-engine a, .compare-identical summary, .compare-expert summary { min-height: 2.75rem; display: flex; align-items: center; cursor: pointer; }
+.empty-state { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin: 0; color: var(--color-ink-muted); }
+.empty-state a:not(.button) { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; }
+
 /* Provenance d'une image, la même partout (charte § 2) : un cartouche en bas à droite de l'image. Au-dessus du lien
    étiré d'une carte, sinon il ne serait plus cliquable. */
-.image-credit { position: absolute; right: var(--space-sm); bottom: var(--space-sm); z-index: 2; max-width: calc(100% - 2 * var(--space-sm)); padding: 1px 6px; border-radius: var(--radius-sm); background: color-mix(in srgb, var(--color-paper) 88%, transparent); color: var(--color-ink); font-size: 0.75rem; font-weight: 700; line-height: 1.5; text-decoration: none; }
+.image-credit { position: absolute; right: var(--space-sm); bottom: var(--space-sm); z-index: 2; max-width: calc(100% - 2 * var(--space-sm)); padding: 1px 6px; border-radius: var(--radius-sm); background: color-mix(in srgb, var(--color-paper) 88%, transparent); color: var(--color-ink); font-size: var(--font-size-xs); font-weight: 700; line-height: 1.4; text-decoration: none; }
 a.image-credit:hover, a.image-credit:focus-visible { text-decoration: underline; }
+/* Sans lien, le cartouche laisse passer le toucher : sur une carte, la photo mène à la fiche. */
+span.image-credit { pointer-events: none; }
+/* Sur la fiche, le crédit est un lien : sa zone de toucher dépasse le cartouche. */
+a.image-credit::after { content: ''; position: absolute; inset: -12px -8px; }
 /* Les images qui se fondent dans le papier : le cartouche remonte sur la partie nette. */
 .hero__media .image-credit { right: var(--space-md); bottom: 3.5rem; }
 .home__figure .image-credit { right: var(--space-md); bottom: 3rem; }
@@ -301,7 +310,7 @@ a.image-credit:hover, a.image-credit:focus-visible { text-decoration: underline;
 .supplier { display: flex; align-items: center; gap: var(--space-md); padding: var(--space-sm) 0; border-bottom: 1px solid var(--color-rule); }
 .supplier__badge { flex: none; width: 3rem; height: 3rem; border: 1px solid var(--color-rule); border-radius: 50%; display: grid; place-items: center; font-family: var(--font-display); font-weight: 800; font-size: var(--font-size-sm); }
 .supplier__who { display: grid; min-width: 0; }
-.supplier__name { font-weight: 700; font-size: var(--font-size-lg); text-decoration: none; }
+.supplier__name { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; font-size: var(--font-size-lg); text-decoration: none; }
 .supplier__detail { font-size: var(--font-size-xs); color: var(--color-ink-muted); }
 
 /* Détails (§ 5) : un petit lien gris, jamais un bouton */
@@ -577,7 +586,7 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
   margin-left: var(--space-xs); font-size: var(--font-size-xs); color: var(--color-ink-muted);
   background: color-mix(in srgb, var(--color-ink) 8%, var(--color-surface)); border-radius: var(--radius-sm); padding: 2px var(--space-xs);
 }
-.search-box__seeAll, .search-box__seeElsewhere { font-weight: 700; }
+.search-box__seeAll, .search-box__seeElsewhere { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; }
 
 /* Catalogue avancé (spec catalogue § 4) : quatre filtres immédiatement lisibles, détails à la demande. */
 /* L'îlot n'a pas de rendu serveur : sa place est réservée, son arrivée ne pousse pas les cartes. Hauteurs
@@ -742,7 +751,7 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .compare-table-wrap { overflow-x: auto; }
 .compare-expert table { min-width: 45rem; border-collapse: collapse; }
 .compare-expert th, .compare-expert td { min-width: 11rem; padding: var(--space-sm); border: 1px solid var(--color-icon-off); vertical-align: top; text-align: left; }
-.compare-expert td a { display: block; margin-bottom: var(--space-xs); }
+.compare-expert td a { display: flex; align-items: center; min-height: 2.75rem; }
 @media (min-width: 68.75rem) { .compare-cards { grid-auto-columns: minmax(0, 1fr); overflow: visible; } }
 
 /* Écran « Chez moi » (spec moteur § 7.1) : pastilles de réglage touchables, panneaux, ligne du moteur. */
@@ -769,7 +778,7 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .fiche-engine__card { margin: 0; }
 .fiche-engine__outdoor { display: grid; gap: var(--space-xs); margin: 0; font-size: var(--font-size-lg); font-weight: 700; }
 .fiche-engine__label { font-weight: 700; }
-.fiche-engine__where { font-weight: 700; font-size: var(--font-size-lg); }
+.fiche-engine__where { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; font-size: var(--font-size-lg); }
 .fiche-engine__calendar, .fiche-engine__setups { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-xs); font-size: var(--font-size-lg); }
 .fiche-engine__setup { display: grid; gap: 2px; }
 

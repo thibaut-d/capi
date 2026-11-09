@@ -173,3 +173,52 @@ test('dans Mon jardin, le sous-menu garde un repère sur les écrans sans entré
   await page.goto('/app/graines');
   await expect(nav.locator('[aria-current]')).toHaveText('Mes graines');
 });
+
+test('ergonomie : commandes d’au moins 44 px, texte d’au moins 14 px, aucun écran vide sans action', async ({ page }) => {
+  for (const url of ['/fr/varietes/quickfire/', '/fr/varietes/pepper-x/', '/fr/varietes/comparer/?ids=quickfire,rawit', '/fr/recherche/?q=reaper', '/app/graines', '/app/photo', '/app/reglages']) {
+    await page.goto(url, { waitUntil: 'networkidle' });
+    const problems = await page.evaluate(() => {
+      const found: string[] = [];
+      const visible = (el: Element) => { const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(el).visibility !== 'hidden'; };
+      for (const el of document.querySelectorAll('button, summary, select, a')) {
+        if (!visible(el)) continue;
+        const style = getComputedStyle(el);
+        // Un lien dans une phrase se lit avec elle ; une carte entière cliquable porte son lien étiré.
+        if (el.tagName === 'A' && (style.display === 'inline' || el.matches('.vcard__link, .entry-card__title a, .step-card__title, .image-credit'))) continue;
+        if (el.getBoundingClientRect().height < 43.5) found.push(`cible ${el.tagName} « ${el.textContent?.trim().slice(0, 30)} »`);
+      }
+      const texts = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      while (texts.nextNode()) {
+        const el = texts.currentNode.parentElement!;
+        if (!texts.currentNode.textContent?.trim() || !visible(el) || el.closest('.hero__badge')) continue;
+        if (parseFloat(getComputedStyle(el).fontSize) < 13.9) found.push(`texte « ${texts.currentNode.textContent.trim().slice(0, 30)} »`);
+      }
+      return [...new Set(found)];
+    });
+    expect(problems, url).toEqual([]);
+  }
+  await page.goto('/app/graines');
+  await expect(page.getByRole('link', { name: 'Choisir dans le catalogue' }).first()).toHaveAttribute('href', '/fr/varietes/');
+  await page.goto('/app/photo');
+  await expect(page.getByRole('link', { name: 'J’ai semé' })).toHaveAttribute('href', '/app/semer');
+  await page.goto('/app/semer');
+  await expect(page.getByRole('tab', { name: 'Catalogue' })).toHaveAttribute('aria-selected', 'true');
+  await expect(page.locator('.sow__varieties button').first()).toBeVisible();
+});
+
+test('sur une carte du catalogue, toucher la photo ouvre la fiche, jamais la source de l’image', async ({ page }) => {
+  await page.goto('/fr/varietes/');
+  const card = page.locator('[data-catalogue-source] .vcard').first();
+  await expect(card.locator('a.image-credit')).toHaveCount(0);
+  // Le cartouche laisse passer le toucher : on touche à sa place exacte, comme un doigt.
+  await card.locator('.image-credit').evaluate((el) => el.scrollIntoView({ block: 'center' }));
+  const box = (await card.locator('.image-credit').boundingBox())!;
+  await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+  await expect(page).toHaveURL(/\/fr\/varietes\/[^/]+\/$/);
+});
+
+test('les extraits de recherche ne reprennent ni les boutons ni les crédits', async ({ page }) => {
+  await page.goto('/fr/recherche/?q=reaper', { waitUntil: 'networkidle' });
+  const text = await page.locator('main').innerText();
+  expect(text).not.toMatch(/CC BY|Comparer\.|Ça m’intéresse/);
+});

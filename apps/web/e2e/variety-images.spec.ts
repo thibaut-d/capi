@@ -44,9 +44,13 @@ test('la provenance est au même endroit sur toutes les images : en bas à droit
     const holder = page.locator(selector).first();
     const credit = holder.locator('.image-credit');
     await expect(credit).toHaveCount(1);
-    // Visible et non recouvert : rien de flottant ne se pose dessus.
-    await holder.scrollIntoViewIfNeeded();
-    await credit.click({ trial: true });
+    // Visible et non recouvert : à sa place, on touche l'image ou le cartouche, jamais un élément flottant.
+    await credit.evaluate((el) => el.scrollIntoView({ block: 'center' }));
+    expect(await credit.evaluate((el) => {
+      const r = el.getBoundingClientRect();
+      const hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+      return !!hit && !hit.closest('.site-nav, .toc-sheet, .compare-bar');
+    }), url).toBe(true);
     const image = (await holder.locator('img').boundingBox())!;
     const box = (await credit.boundingBox())!;
     expect(box.x + box.width, url).toBeLessThanOrEqual(image.x + image.width + 1);

@@ -44,7 +44,14 @@ export function SowScreen({
   const [count, setCount] = useState(6);
   const [date, setDate] = useState(() => new Date().toISOString().slice(0, 10));
 
-  useEffect(() => { void Promise.all([seedRepo.list(), loadIndex()]).then(([s, v]) => { setSeeds(s); setVarieties(v); }); }, [loadIndex, seedRepo]);
+  useEffect(() => {
+    void Promise.all([seedRepo.list(), loadIndex()]).then(([s, v]) => {
+      setSeeds(s);
+      setVarieties(v);
+      // Un onglet vide en premier écran laisse sans piste : on ouvre celui qui a des variétés à montrer.
+      if (!s.some((seed) => seed.status === 'owned')) setTab(s.some((seed) => seed.status === 'interested') ? 'interested' : 'catalogue');
+    });
+  }, [loadIndex, seedRepo]);
 
   const byId = useMemo(() => new Map(varieties.map((variety) => [variety.id, variety])), [varieties]);
   const visible = useMemo(() => {

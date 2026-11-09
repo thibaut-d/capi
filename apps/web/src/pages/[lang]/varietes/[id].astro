@@ -432,7 +432,7 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
         {...(badge?.value ? { badgeValue: badge.value, badgeText: p(badge.text) } : {})}
         {...(heroCredit ? { creditLabel: heroCredit.label, creditHref: heroCredit.href, creditTitle: heroCredit.title } : {})}
       />
-      <div class="fiche__actions">
+      <div class="fiche__actions" data-pagefind-ignore>
         <div class="fiche__seeds"><span data-slot="seeds" data-seeds-detail data-variety-id={v.id} data-crop={v.crop}></span></div>
         <button class="vcard__compare" type="button" data-compare={v.id} data-compare-name={name}>{T('compareAdd')}</button>
       </div>

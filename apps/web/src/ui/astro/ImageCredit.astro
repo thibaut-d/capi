@@ -7,5 +7,5 @@ const { label, href, title } = Astro.props;
 ---
 
 {href
-  ? <a class="image-credit" href={href} aria-label={title ?? label}>{label}</a>
-  : <span class="image-credit">{label}</span>}
+  ? <a class="image-credit" href={href} aria-label={title ?? label} data-pagefind-ignore>{label}</a>
+  : <span class="image-credit" data-pagefind-ignore>{label}</span>}

@@ -45,7 +45,7 @@ const longBadge = (badgeValue?.length ?? 0) > 8 || (badgeText?.length ?? 0) > 20
     {image && <img class="hero__image" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} fetchpriority="high" />}
     {badgeValue && (
       <p class="hero__badge" data-long={longBadge ? 'true' : undefined}>
-        <b>{badgeValue}</b>
+        <b>{badgeValue}</b>{' '}
         {badgeText && <small>{badgeText}</small>}
       </p>
     )}

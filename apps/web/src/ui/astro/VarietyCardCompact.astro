@@ -25,6 +25,7 @@ type Props = {
   imageWidth?: number;
   imageHeight?: number;
   creditLabel?: string;
+  /** Fournis par la projection ; la carte ne fait pas de lien sur sa photo, toute la carte mène déjà à la fiche. */
   creditHref?: string;
   creditTitle?: string;
   tier?: string;
@@ -36,7 +37,7 @@ type Props = {
   unavailableNote?: string;
 };
 const {
-  href, dataId, crop, name, f1, compareLabel, level = 2, image, imageAlt, imageWidth, imageHeight, creditLabel, creditHref, creditTitle, tier, tierTag,
+  href, dataId, crop, name, f1, compareLabel, level = 2, image, imageAlt, imageWidth, imageHeight, creditLabel, tier, tierTag,
   scores = [], facts = [], unavailable, unavailableNote,
 } = Astro.props;
 const Title = level === 3 ? 'h3' : 'h2';
@@ -48,7 +49,7 @@ const Title = level === 3 ? 'h3' : 'h2';
       {image
         ? <img class="vcard__thumb" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} loading="lazy" />
         : <span class="vcard__thumb vcard__thumb--empty"></span>}
-      {image && creditLabel && <ImageCredit label={creditLabel} href={creditHref} title={creditTitle} />}
+      {image && creditLabel && <ImageCredit label={creditLabel} />}
     </div>
     <div class="vcard__id">
       <Title class="vcard__name">

@@ -31,6 +31,7 @@ type Props = {
   imageWidth?: number;
   imageHeight?: number;
   creditLabel?: string;
+  /** Fournis par la projection ; la carte ne fait pas de lien sur sa photo, toute la carte mène déjà à la fiche. */
   creditHref?: string;
   creditTitle?: string;
   scores?: Score[];
@@ -42,7 +43,7 @@ type Props = {
 };
 const {
   href, dataId, crop, name, f1, compareLabel, kicker, tier, tierTag, level = 2, image, imageAlt, imageWidth, imageHeight,
-  creditLabel, creditHref, creditTitle, scores = [], aromas = [], facts = [], highlights = [],
+  creditLabel, scores = [], aromas = [], facts = [], highlights = [],
 } = Astro.props;
 const Title = level === 3 ? 'h3' : 'h2';
 ---
@@ -53,7 +54,7 @@ const Title = level === 3 ? 'h3' : 'h2';
       {image
         ? <img class="vcard__thumb" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} loading="lazy" />
         : <span class="vcard__thumb vcard__thumb--empty"></span>}
-      {image && creditLabel && <ImageCredit label={creditLabel} href={creditHref} title={creditTitle} />}
+      {image && creditLabel && <ImageCredit label={creditLabel} />}
     </div>
     <div class="vcard__id">
       <Title class="vcard__name">
@@ -103,7 +104,7 @@ const Title = level === 3 ? 'h3' : 'h2';
   ))}
 
   {((compareLabel && dataId) || (dataId && crop)) && (
-    <div class="vcard__actions">
+    <div class="vcard__actions" data-pagefind-ignore>
       {compareLabel && dataId && <button class="vcard__compare" type="button" data-compare={dataId} data-compare-name={name}>{compareLabel}</button>}
       {dataId && crop && <span class="vcard__seeds" data-slot="seeds" data-variety-id={dataId} data-crop={crop}></span>}
     </div>
