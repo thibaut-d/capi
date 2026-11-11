@@ -1,0 +1,57 @@
+import { expect, test } from '@playwright/test';
+
+const visibleCards = '[data-catalogue-source] .vcard:not(.vcard--compact):visible';
+
+test('le catalogue montre 24 variétés, puis 24 de plus à la demande', async ({ page }) => {
+  await page.goto('/fr/varietes/', { waitUntil: 'networkidle' });
+  await expect(page.locator(visibleCards)).toHaveCount(24);
+  // Les fiches « information seulement » ne viennent qu'une fois toute la liste montrée.
+  await expect(page.locator('[data-catalogue-source] .vcard--compact:visible')).toHaveCount(0);
+  const more = page.getByRole('button', { name: /^Voir 24 de plus/ });
+  await expect(more).toBeVisible();
+  await more.click();
+  await expect(page.locator(visibleCards)).toHaveCount(48);
+  await expect(page).toHaveURL(/[?&]voir=48/);
+  // Au clavier, on reprend à la première nouvelle carte.
+  await expect(page.locator(`${visibleCards} >> nth=24`).locator('a').first()).toBeFocused();
+
+  const height = await page.evaluate(() => document.documentElement.scrollHeight);
+  expect(height).toBeLessThan(40_000);
+});
+
+test('filtres et recherche portent sur tout le catalogue, puis repartent du premier lot', async ({ page }) => {
+  await page.goto('/fr/varietes/?voir=48', { waitUntil: 'networkidle' });
+  await expect(page.locator(visibleCards)).toHaveCount(48);
+  await page.locator('.search-box input[type=search]').fill('reaper');
+  await expect(page.locator(visibleCards)).toHaveCount(1);
+  await expect(page.locator('[data-catalogue-source] [data-id="carolina-reaper"]')).toBeVisible();
+  await expect(page.getByRole('button', { name: /de plus/ })).toHaveCount(0);
+  await page.locator('.search-box input[type=search]').fill('');
+  await expect(page.locator(visibleCards)).toHaveCount(24);
+  await expect(page).not.toHaveURL(/voir=/);
+});
+
+test('revenir d’une fiche retrouve la même longueur de liste et la même position', async ({ page }) => {
+  await page.goto('/fr/varietes/', { waitUntil: 'networkidle' });
+  await page.getByRole('button', { name: /^Voir 24 de plus/ }).click();
+  const card = page.locator(visibleCards).nth(30);
+  await card.scrollIntoViewIfNeeded();
+  const id = await card.getAttribute('data-id');
+  await card.locator('.vcard__link').click();
+  await expect(page).toHaveURL(new RegExp(`/fr/varietes/${id}/$`));
+  await page.locator('.site-back').click();
+  await expect(page).toHaveURL(/voir=48/);
+  await expect(page.locator(visibleCards)).toHaveCount(48);
+  await expect(page.locator(`[data-catalogue-source] [data-id="${id}"]`)).toBeInViewport();
+});
+
+test('un classement montre 24 variétés, puis la suite', async ({ page }) => {
+  await page.goto('/fr/varietes/classements/meilleurs-gouts/');
+  const rows = page.locator('.ranking-row:visible');
+  const total = await page.locator('.ranking-row').count();
+  test.skip(total <= 24, 'classement trop court pour un second lot');
+  await expect(rows).toHaveCount(24);
+  await page.getByRole('button', { name: /de plus/ }).click();
+  await expect(rows).toHaveCount(Math.min(48, total));
+  await expect(page).toHaveURL(/voir=48/);
+});

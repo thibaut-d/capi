@@ -57,7 +57,7 @@ const number = new Intl.NumberFormat(lang, { maximumFractionDigits: 1 });
     <p class="ranking-sparse">{T('rankingSparse')} <a href={`/${lang}/varietes/`}>{T('rankingBackCatalogue')}</a></p>
   )}
 
-  <ol class="ranking-list">
+  <ol class="ranking-list" data-show-more-list>
     {prepared.rows.map((row, index) => {
       const variety = byId.get(row.item.id)!;
       return (
@@ -73,4 +73,20 @@ const number = new Intl.NumberFormat(lang, { maximumFractionDigits: 1 });
       );
     })}
   </ol>
+  <div class="show-more-slot"><button type="button" class="button button--secondary show-more" data-show-more data-template={T('showMore')} hidden></button></div>
 </Base>
+
+<script>
+  import { rememberCard, restoreCard, setupStaticShowMore } from '../../../../lib/show-more';
+  const list = document.querySelector<HTMLElement>('[data-show-more-list]');
+  const button = document.querySelector<HTMLButtonElement>('[data-show-more]');
+  if (list && button) {
+    setupStaticShowMore(list, button, button.dataset.template ?? '{{n}}');
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    list.addEventListener('click', (event) => {
+      const card = (event.target as Element).closest<HTMLElement>('[data-id]');
+      if (card && (event.target as Element).closest('a')) rememberCard(card);
+    }, true);
+    requestAnimationFrame(() => { restoreCard(); });
+  }
+</script>

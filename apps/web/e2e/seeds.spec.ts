@@ -2,11 +2,12 @@ import { expect, test } from '@playwright/test';
 
 test('les actions du catalogue restent cliquables au-dessus du lien de la carte', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 844 });
-  await page.goto('/fr/varietes/');
+  await page.goto('/fr/varietes/?voir=200');
   const card = page.locator('[data-catalogue-source] [data-id="rawit"]');
   await card.getByRole('button', { name: 'Ça m’intéresse' }).click();
   await expect(card.getByRole('status')).toHaveText('Ajouté aux envies.');
-  await expect(page).toHaveURL(/\/fr\/varietes\/$/);
+  // Le bouton ne mène pas à la fiche : on reste sur la liste.
+  await expect(page).toHaveURL(/\/fr\/varietes\/(\?.*)?$/);
   await card.getByRole('link', { name: 'Voir Mes graines' }).click();
   await expect(page.getByRole('link', { name: 'Rawit', exact: true })).toBeVisible();
 });

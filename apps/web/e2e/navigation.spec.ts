@@ -84,7 +84,7 @@ test('le sommaire de la fiche sâ€™ouvre au-dessus des onglets et se referme aprÃ
 });
 
 test('la barre de comparaison ne passe ni sous les onglets ni sous le sommaire', async ({ page }) => {
-  await page.goto('/fr/varietes/');
+  await page.goto('/fr/varietes/?voir=200');
   for (const id of ['aji-charapita', 'quickfire']) await page.locator(`[data-id="${id}"]`).getByRole('button', { name: 'Comparer' }).click();
   await page.goto('/fr/varietes/carolina-reaper/');
   await page.evaluate(() => window.scrollTo(0, 1200));

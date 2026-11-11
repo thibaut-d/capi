@@ -10,7 +10,7 @@ const labels: CatalogueFilterLabels = {
   earliness: 'Précocité', ease: 'Facilité', productivity: 'Productivité', smallContainer: 'Petit pot',
   cold: 'Froid', heatTolerance: 'Chaleur', shortSeason: 'Saison courte', homeOnly: 'Pousse chez moi',
   sort: 'Trier', results: '{{shown}} variétés · {{hidden}} hors de tes filtres', unknown: 'Pas encore connu ({{count}})',
-  empty: 'Aucune variété', relax: 'Retirer le filtre le plus restrictif', close: 'Fermer', minimum: 'au moins {{value}}',
+  empty: 'Aucune variété', relax: 'Retirer le filtre le plus restrictif', showMore: 'Voir {{n}} de plus ({{left}} restantes)', close: 'Fermer', minimum: 'au moins {{value}}',
   heatBands: { mild: 'Doux', medium: 'Moyen', hot: 'Fort', superhot: 'Superhot' },
   tastes: { 1: 'Pour le piquant', 2: 'Correct', 3: 'Bon', 4: 'Très bon', 5: 'Exceptionnel' },
   sizes: { small: 'Petite', medium: 'Moyenne', large: 'Grande' },
@@ -46,6 +46,24 @@ beforeEach(() => {
 });
 
 describe('CatalogueFilters', () => {
+  it('montre un lot de cartes, puis le suivant, et repart du premier lot quand le tri change', async () => {
+    const { container } = render(<>
+      <CatalogueFilters lang="fr" labels={labels} loadData={loadData} pageSize={2} />
+      <StaticCards />
+      <div data-catalogue-more />
+    </>);
+    const visible = () => [...container.querySelectorAll<HTMLElement>('[data-catalogue-source] [data-id]')].filter((card) => !card.hidden).length;
+    const more = await screen.findByRole('button', { name: 'Voir 1 de plus (1 restantes)' });
+    expect(visible()).toBe(2);
+    fireEvent.click(more);
+    await waitFor(() => expect(visible()).toBe(3));
+    expect(window.location.search).toBe('?voir=4');
+    expect(screen.queryByRole('button', { name: /de plus/ })).toBeNull();
+    fireEvent.change(screen.getByRole('combobox', { name: 'Trier' }), { target: { value: 'heat' } });
+    await waitFor(() => expect(visible()).toBe(2));
+    expect(window.location.search).not.toContain('voir');
+  });
+
   it('laisse les cartes du serveur affichées tant que l’index n’est pas chargé', async () => {
     let finish: (data: { varieties: VarietyIndexEntry[] }) => void = () => {};
     const pending = () => new Promise<{ varieties: VarietyIndexEntry[] }>((resolve) => { finish = resolve; });

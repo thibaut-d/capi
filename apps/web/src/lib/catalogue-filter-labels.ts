@@ -11,7 +11,7 @@ export const catalogueFilterLabels = (T: Translate): CatalogueFilterLabels => ({
   productivity: T('filterProductivity'), smallContainer: T('filterSmallContainer'), cold: T('filterCold'),
   heatTolerance: T('filterHeatTolerance'), shortSeason: T('filterShortSeason'), homeOnly: T('filterHomeOnly'),
   sort: T('filterSort'), results: T('filterResults'), unknown: T('filterUnknown'), empty: T('filterEmpty'),
-  relax: T('filterRelax'), close: T('filterClose'), minimum: T('filterMinimum'),
+  relax: T('filterRelax'), showMore: T('showMore'), close: T('filterClose'), minimum: T('filterMinimum'),
   heatBands: {
     mild: T('filterHeatMild'), medium: T('filterHeatMedium'), hot: T('filterHeatHot'), superhot: T('filterHeatSuperhot'),
   },

@@ -67,6 +67,8 @@ const notSold = all.filter((v) => v.kind === 'infoOnly');
     <CardGrid>
       {varieties.map((v) => <VarietyCard {...varietyCardProps(v, ctx(v, 2))} />)}
     </CardGrid>
+    {/* Le bouton « Voir plus » de l'îlot de filtres vient ici, sous les cartes. */}
+    <div class="show-more-slot" data-catalogue-more></div>
 
     {notSold.length > 0 && (
       <section class="section" data-search-group>

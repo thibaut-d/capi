@@ -33,8 +33,9 @@ test('vider le champ rend toutes les cartes visibles', async ({ page }) => {
   await input.fill('reaper');
   await expect(page.locator('.vcard:not([hidden])')).toHaveCount(1);
   await input.fill('');
-  await expect(page.locator('.vcard[hidden]')).toHaveCount(0);
-  await expect(page.locator('[data-search-group]')).toBeVisible();
+  // La liste revient à son premier lot ; les autres viennent avec « Voir plus ».
+  await expect(page.locator('[data-catalogue-source] .vcard:not(.vcard--compact):visible')).toHaveCount(24);
+  await expect(page.getByRole('button', { name: /de plus/ })).toBeVisible();
 });
 
 test('une recherche sans résultat sur les Variétés dit « pas encore dans le catalogue »', async ({ page }) => {

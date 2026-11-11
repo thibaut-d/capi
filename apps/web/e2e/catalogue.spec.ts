@@ -9,7 +9,7 @@ import { expect, test } from '@playwright/test';
 const full = '.vcard:not(.vcard--compact)';
 
 test('le catalogue liste les variétés en cartes, la fiche introuvable en compacte', async ({ page }) => {
-  await page.goto('/fr/varietes/');
+  await page.goto('/fr/varietes/?voir=200');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Variétés');
   expect(await page.locator(full).count()).toBeGreaterThanOrEqual(1);
 
@@ -37,7 +37,7 @@ test('le catalogue liste les variétés en cartes, la fiche introuvable en compa
 });
 
 test('les filtres goût 4-5 gardent les cartes statiques et isolent les données inconnues', async ({ page }) => {
-  await page.goto('/fr/varietes/');
+  await page.goto('/fr/varietes/?voir=200');
   await page.getByRole('button', { name: 'Goût' }).click();
   await page.getByRole('checkbox', { name: 'Très bon' }).check();
   await page.getByRole('checkbox', { name: 'Exceptionnel' }).check();
@@ -52,7 +52,7 @@ test('les filtres goût 4-5 gardent les cartes statiques et isolent les données
 });
 
 test('le tri par force suit les maxima SHU observés et les filtres avancés sont accessibles', async ({ page, request }) => {
-  await page.goto('/fr/varietes/');
+  await page.goto('/fr/varietes/?voir=200');
   await page.getByRole('combobox', { name: 'Trier' }).selectOption('heat');
   await expect(page).toHaveURL(/tri=force/);
 
@@ -79,7 +79,7 @@ test('le tri par force suit les maxima SHU observés et les filtres avancés son
 });
 
 test('le catalogue ne dessine pas les fonctions encore absentes', async ({ page }) => {
-  await page.goto('/fr/varietes/');
+  await page.goto('/fr/varietes/?voir=200');
   await expect(page.getByText('Mes graines')).toHaveCount(0);
 });
 
@@ -94,7 +94,7 @@ test('l’index des classements présente les sept questions publiques', async (
 });
 
 test('un classement distingue les preuves des estimations sans les faire gagner à égalité', async ({ page }) => {
-  await page.goto('/fr/varietes/classements/meilleurs-gouts/');
+  await page.goto('/fr/varietes/classements/meilleurs-gouts/?voir=200');
   await expect(page.getByRole('heading', { level: 1, name: 'Les meilleurs goûts' })).toBeVisible();
   expect(await page.locator('.ranking-row').count()).toBeGreaterThanOrEqual(3);
 
@@ -113,14 +113,14 @@ test('un classement distingue les preuves des estimations sans les faire gagner 
 });
 
 test('un classement encore court le dit et ramène au catalogue', async ({ page }) => {
-  await page.goto('/fr/varietes/classements/meilleurs-superhots/');
+  await page.goto('/fr/varietes/classements/meilleurs-superhots/?voir=200');
   await expect(page.getByText(/Peu de variétés notées/)).toBeVisible();
   await expect(page.getByRole('link', { name: 'Voir tout le catalogue ›' })).toHaveAttribute('href', '/fr/varietes/');
   expect(await page.locator('.ranking-row').count()).toBeLessThan(3);
 });
 
 test('deux boutons Comparer ouvrent une adresse partageable et ignorent un ancien id inconnu', async ({ page }) => {
-  await page.goto('/fr/varietes/');
+  await page.goto('/fr/varietes/?voir=200');
   await page.locator('[data-id="aji-charapita"]').getByRole('button', { name: 'Comparer' }).click();
   await page.locator('[data-id="carolina-reaper"]').getByRole('button', { name: 'Comparer' }).click();
   const bar = page.locator('.compare-bar');
@@ -135,7 +135,7 @@ test('deux boutons Comparer ouvrent une adresse partageable et ignorent un ancie
 });
 
 test('le cinquième ajout demande avant de remplacer la plus ancienne', async ({ page }) => {
-  await page.goto('/fr/varietes/');
+  await page.goto('/fr/varietes/?voir=200');
   const ids = ['aji-charapita', 'carolina-reaper', 'hungarian-hot-wax', 'quickfire'];
   for (const id of ids) await page.locator(`[data-id="${id}"]`).getByRole('button', { name: 'Comparer' }).click();
   page.once('dialog', async (dialog) => {
@@ -151,7 +151,7 @@ test('le cinquième ajout demande avant de remplacer la plus ancienne', async ({
 // pleine au catalogue, on lit la grille elle-même plutôt que la position de deux cartes.
 test('sur ordinateur, la grille de cartes pleines a au moins deux colonnes', async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 900 });
-  await page.goto('/fr/varietes/');
+  await page.goto('/fr/varietes/?voir=200');
   const columns = await page.locator('.card-grid').first()
     .evaluate((el) => getComputedStyle(el).gridTemplateColumns.split(' ').length);
   expect(columns).toBeGreaterThanOrEqual(2);

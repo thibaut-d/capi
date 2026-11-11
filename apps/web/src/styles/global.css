@@ -646,6 +646,11 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
   .catalogue-filters__more { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
+/* « Voir plus » sous une liste longue : pleine largeur au téléphone, centré ailleurs. */
+.show-more-slot { display: flex; justify-content: center; margin: var(--space-lg) 0; }
+.show-more-slot:empty { display: none; }
+.button--secondary.show-more { width: min(100%, 26rem); justify-self: center; background: transparent; color: var(--color-ink); border: 1px solid var(--color-ink); }
+
 /* Classements publics (spec catalogue § 5) : le rang et l'honnêteté de la note avant la carte. */
 .ranking-list { list-style: none; display: grid; gap: var(--space-lg); max-width: 52.5rem; margin: var(--space-lg) 0; padding: 0; }
 .ranking-row { display: grid; gap: var(--space-xs); }

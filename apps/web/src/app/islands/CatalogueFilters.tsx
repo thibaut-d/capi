@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import type { VarietyIndexEntry } from '@capi/content';
 import {
   HEAT_BANDS,
@@ -21,6 +22,7 @@ import { loadEngineData } from '../engine/data';
 import { profileRepo } from '../repos';
 import { useCatalogueSearchStore } from '../store/catalogueSearch';
 import { RangeChips } from '../components/RangeChips';
+import { PAGE_SIZE, rememberCard, restoreCard, shownFromQuery, withShown } from '../../lib/show-more';
 
 type Size = 'small' | 'medium' | 'large';
 type CatalogueData = {
@@ -35,7 +37,7 @@ export type CatalogueFilterLabels = {
   pepper: string; culture: string; aromas: string; decorative: string;
   earliness: string; ease: string; productivity: string; smallContainer: string;
   cold: string; heatTolerance: string; shortSeason: string; homeOnly: string;
-  sort: string; results: string; unknown: string; empty: string; relax: string; close: string; minimum: string;
+  sort: string; results: string; unknown: string; empty: string; relax: string; showMore: string; close: string; minimum: string;
   heatBands: Record<HeatBand, string>;
   tastes: Record<number, string>;
   sizes: Record<Size, string>;
@@ -49,6 +51,8 @@ type Props = {
   lang: string;
   labels: CatalogueFilterLabels;
   loadData?: () => Promise<CatalogueData>;
+  /** Taille d'un lot de cartes ; un test la réduit. */
+  pageSize?: number;
 };
 
 const defaultLoadData = async (): Promise<CatalogueData> => {
@@ -81,7 +85,7 @@ const activeFilterKeys = (filters: FilterState): (keyof FilterState)[] =>
 
 const HOME_SYMBOL: Record<Verdict, string> = { great: '✓✓', good: '✓', limited: '!', no: '✕', unknown: '?' };
 
-export function CatalogueFilters({ lang, labels, loadData = defaultLoadData }: Props) {
+export function CatalogueFilters({ lang, labels, loadData = defaultLoadData, pageSize = PAGE_SIZE }: Props) {
   const initial = typeof window === 'undefined' ? { filters: {}, sort: 'taste' as SortKey } : queryToFilters(window.location.search);
   const [filters, setFilters] = useState<FilterState>(initial.filters);
   const [sort, setSort] = useState<SortKey>(initial.sort);
@@ -91,6 +95,31 @@ export function CatalogueFilters({ lang, labels, loadData = defaultLoadData }: P
   const [moreOpen, setMoreOpen] = useState(false);
   const unknownRef = useRef<HTMLDivElement | null>(null);
   const query = useCatalogueSearchStore((state) => state.query);
+  // Un lot de cartes, puis « Voir plus » : la liste entière faisait près de cent écrans au téléphone.
+  const [shownCount, setShownCount] = useState(() => (typeof window === 'undefined' ? pageSize : shownFromQuery(window.location.search, pageSize)));
+  const [moreSlot, setMoreSlot] = useState<HTMLElement | null>(null);
+  useEffect(() => { setMoreSlot(document.querySelector<HTMLElement>('[data-catalogue-more]')); }, []);
+  // La position au retour d'une fiche : c'est le catalogue qui la remet, d'après la carte ouverte.
+  const restored = useRef(false);
+  useEffect(() => {
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    const remember = (event: MouseEvent) => {
+      const card = (event.target as Element | null)?.closest<HTMLElement>('[data-catalogue-source] [data-id]');
+      if (card && (event.target as Element).closest('a')) rememberCard(card);
+    };
+    document.addEventListener('click', remember, true);
+    return () => {
+      document.removeEventListener('click', remember, true);
+      if ('scrollRestoration' in history) history.scrollRestoration = 'auto';
+    };
+  }, []);
+  // Une nouvelle recherche, un nouveau filtre ou un nouveau tri repart du premier lot ; pas au premier rendu, qui
+  // reprend la longueur gardée dans l'adresse.
+  const firstSelection = useRef(true);
+  useEffect(() => {
+    if (firstSelection.current) { firstSelection.current = false; return; }
+    setShownCount(pageSize);
+  }, [filters, sort, homeOnly, query, pageSize]);
 
   useEffect(() => {
     let live = true;
@@ -110,14 +139,13 @@ export function CatalogueFilters({ lang, labels, loadData = defaultLoadData }: P
   }, []);
 
   useEffect(() => {
-    if (activeFilterKeys(filters).length === 0 && sort === 'taste' && !homeOnly) {
-      window.history.replaceState({}, '', `${window.location.pathname}${window.location.hash}`);
-      return;
-    }
-    const params = new URLSearchParams(filtersToQuery(filters, sort));
-    if (homeOnly) params.set('chez-moi', '1');
-    window.history.replaceState({}, '', `${window.location.pathname}?${params.toString()}${window.location.hash}`);
-  }, [filters, sort, homeOnly]);
+    const base = activeFilterKeys(filters).length === 0 && sort === 'taste' && !homeOnly
+      ? new URLSearchParams()
+      : new URLSearchParams(filtersToQuery(filters, sort));
+    if (homeOnly) base.set('chez-moi', '1');
+    const params = withShown(base, shownCount, pageSize).toString();
+    window.history.replaceState(window.history.state, '', `${window.location.pathname}${params ? `?${params}` : ''}${window.location.hash}`);
+  }, [filters, sort, homeOnly, shownCount, pageSize]);
 
   const city = useMemo(() => {
     if (!data?.profile?.city || !data.cities) return undefined;
@@ -156,11 +184,17 @@ export function CatalogueFilters({ lang, labels, loadData = defaultLoadData }: P
     if (!data) return;
     const cards = [...document.querySelectorAll<HTMLElement>('[data-catalogue-source] [data-id]')];
     const shownOrder = new Map(result.shown.map((item, index) => [item.id, index]));
+    // Le lot porte sur les cartes pleines, dans l'ordre affiché ; les fiches « information seulement » suivent la
+    // liste entière et n'apparaissent qu'une fois tout montré.
+    const fullShown = result.shown.filter((item) => item.kind !== 'infoOnly');
+    const withinLot = new Set(fullShown.slice(0, shownCount).map((item) => item.id));
+    const allShown = shownCount >= fullShown.length;
     const unknownIds = new Set(result.unknown.map((item) => item.id));
     for (const card of cards) {
       const id = card.dataset.id ?? '';
       const order = shownOrder.get(id);
-      card.hidden = order === undefined;
+      const infoOnly = card.classList.contains('vcard--compact');
+      card.hidden = order === undefined || (infoOnly ? !allShown : !withinLot.has(id));
       card.style.order = order === undefined ? '' : String(order);
       const slot = card.querySelector<HTMLElement>('[data-slot="home"]');
       const verdict = judgements.get(id);
@@ -182,7 +216,20 @@ export function CatalogueFilters({ lang, labels, loadData = defaultLoadData }: P
       const own = [...group.querySelectorAll<HTMLElement>('[data-id]')];
       group.hidden = own.length > 0 && own.every((card) => card.hidden);
     });
-  }, [data, result, judgements, labels.home]);
+    if (!restored.current) {
+      restored.current = true;
+      requestAnimationFrame(() => { restoreCard(); });
+    }
+  }, [data, result, judgements, labels.home, shownCount]);
+
+  const fullCount = result.shown.filter((item) => item.kind !== 'infoOnly').length;
+  const left = Math.max(0, fullCount - shownCount);
+  const showMore = () => {
+    const firstNew = result.shown.filter((item) => item.kind !== 'infoOnly')[shownCount]?.id;
+    setShownCount((count) => count + pageSize);
+    // Le premier nouvel élément prend le focus : au clavier comme au lecteur d'écran, on reprend là où on en était.
+    if (firstNew) requestAnimationFrame(() => document.querySelector<HTMLElement>(`[data-catalogue-source] [data-id="${CSS.escape(firstNew)}"] a`)?.focus({ preventScroll: true }));
+  };
 
   const setFilter = <K extends keyof FilterState>(key: K, value: FilterState[K]) =>
     setFilters((current) => {
@@ -277,6 +324,12 @@ export function CatalogueFilters({ lang, labels, loadData = defaultLoadData }: P
       <p className="catalogue-filters__count" aria-live="polite">{interpolate(labels.results, { shown: result.shown.length, hidden: result.hiddenCount })}</p>
       {result.shown.length === 0 && result.unknown.length === 0 && data && (activeFilterKeys(filters).length > 0 || homeOnly) && (
         <div className="catalogue-filters__empty"><p>{labels.empty}</p><button type="button" className="button" onClick={removeMostRestrictive}>{labels.relax}</button></div>
+      )}
+      {data && moreSlot && left > 0 && createPortal(
+        <button type="button" className="button button--secondary show-more" onClick={showMore}>
+          {interpolate(labels.showMore, { n: Math.min(pageSize, left), left })}
+        </button>,
+        moreSlot,
       )}
       {result.unknown.length > 0 && (
         <details className="catalogue-filters__unknown"><summary>{interpolate(labels.unknown, { count: result.unknown.length })}</summary><div ref={unknownRef} className="card-grid" /></details>

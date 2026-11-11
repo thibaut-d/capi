@@ -74,7 +74,8 @@ test('navigation et actions principales : cibles tactiles et lien d’évitement
   await expect(page).toHaveURL(/#contenu$/);
 
   for (const selector of ['.site-nav a', '.catalogue-filters__trigger', '.vcard__compare', '.seed-buttons button']) {
-    const heights = await page.locator(selector).evaluateAll((elements) => elements.map((element) => element.getBoundingClientRect().height));
+    // Les cartes au-delà du premier lot sont masquées : on mesure ce qui se voit.
+    const heights = await page.locator(`${selector}:visible`).evaluateAll((elements) => elements.map((element) => element.getBoundingClientRect().height));
     expect(heights.length).toBeGreaterThan(0);
     expect(heights.every((height) => height >= 44)).toBe(true);
   }
