@@ -1,5 +1,5 @@
-// Génère les icônes PWA (public/icons/) à partir des jetons de marque : carré pinceau rouge sur
-// fond papier, lettre « C » blanche. La version maskable est en plein cadre avec ≥ 20 % de marge
+// Génère les icônes Brindilo (public/icons/) : monogramme « B » ivoire sur rouge piment.
+// Le tracé vectoriel rend la génération indépendante des polices installées. La version maskable garde ≥ 20 % de marge
 // de sécurité (spec des icônes maskable). Usage ponctuel : node scripts/build-icons.mjs
 import { mkdir, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
@@ -8,18 +8,16 @@ import sharp from 'sharp';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const outDir = resolve(here, '../public/icons');
-const paper = '#F4EFE6';
-const brushRed = '#D2261C';
+const paper = '#F8F3E8';
+const brushRed = '#C5161D';
 
 const icon = (size, { maskable = false } = {}) => {
   const inset = maskable ? 0 : size * 0.06;
   const radius = maskable ? 0 : size * 0.22;
-  const safe = maskable ? size * 0.2 : inset; // marge de sécurité maskable : ≥ 20 % du côté
-  const fontSize = (size - safe * 2) * 0.6;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}">
     <rect width="${size}" height="${size}" fill="${maskable ? brushRed : paper}"/>
     ${maskable ? '' : `<rect x="${inset}" y="${inset}" width="${size - inset * 2}" height="${size - inset * 2}" rx="${radius}" fill="${brushRed}"/>`}
-    <text x="${size / 2}" y="${size / 2}" font-family="Georgia, serif" font-weight="700" font-size="${fontSize}" fill="${paper}" text-anchor="middle" dominant-baseline="central">C</text>
+    <path transform="scale(${size / 100})" fill="${paper}" fill-rule="evenodd" d="M32 23H51C65 23 71 29 71 37C71 43 68 47 63 49C70 51 74 55 74 62C74 72 66 77 52 77H32ZM44 34V44H51C56 44 59 42 59 39C59 36 56 34 51 34ZM44 55V66H52C59 66 62 64 62 60C62 57 59 55 52 55Z"/>
   </svg>`;
 };
 
