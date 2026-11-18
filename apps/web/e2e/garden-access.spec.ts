@@ -1,6 +1,9 @@
 import { expect, test } from '@playwright/test';
 
 test('Mon jardin est accessible depuis les pages publiques, en français et en anglais', async ({ page }) => {
+  // Soixante pages chargées (5 largeurs × 2 langues × 6 pages) : les 30 s par défaut ne suffisent
+  // pas quand la suite tourne en parallèle sur une machine chargée.
+  test.setTimeout(120_000);
   for (const width of [320, 375, 390, 768, 1280]) {
     await page.setViewportSize({ width, height: 844 });
     for (const lang of ['fr', 'en']) {

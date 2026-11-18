@@ -5,6 +5,9 @@ import type { PhotoRepo, Plant, SeedRepo } from '@capi/domain';
 import { i18n } from '../i18n';
 import { PlantsWall } from './PlantsWall';
 
+vi.mock('@tanstack/react-router', () => ({
+  Link: ({ params, children, ...rest }: { to: string; params: { plantId: string }; children: React.ReactNode }) => <a href={rest.to.replace('$plantId', params.plantId)}>{children}</a>,
+}));
 vi.mock('../engine/useEngine', () => ({ useEngine: () => ({ status: 'ready', data: { varieties: [], engine: {} }, profile: undefined, city: undefined }) }));
 
 describe('PlantsWall', () => {
@@ -16,5 +19,6 @@ describe('PlantsWall', () => {
     expect(screen.getByRole('heading', { name: 'Mes plantes' })).toBeInTheDocument();
     expect(screen.getByText('Mon piment')).toBeInTheDocument();
     expect(screen.getByText('7 jours')).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /Mon piment/ })).toHaveAttribute('href', `/app/plantes/${plant.id}`);
   });
 });

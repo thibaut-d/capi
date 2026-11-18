@@ -1,5 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+// Le lien vers une plante passe par le routeur client : `/app/plantes/<id>` n'a pas de page sur le
+// serveur et donnait « Page introuvable » tant que le service worker ne contrôlait pas la page.
+import { Link } from '@tanstack/react-router';
 import { calendarFor, plantAgeDays, reminderLine, type GardenCalendar, type PhotoRepo, type Plant, type Seed, type SeedRepo } from '@capi/domain';
 import { gardenRepo, photoRepo } from '../repos';
 import { useEngine } from '../engine/useEngine';
@@ -46,7 +49,7 @@ export function PlantsWall({ plants, photos = photoRepo, seedsRepo = gardenRepo,
       <ul className="wall__grid">
         {active.map((plant) => {
           const age = plantAgeDays(plant, plants, now);
-          return <li key={plant.id} className="card wall__plant"><a href={`/app/plantes/${plant.id}`}>{thumbs[plant.id] ? <img src={thumbs[plant.id]} alt="" /> : <span className="wall__fallback" aria-hidden="true"><span className="icon" data-icon="leaf" /></span>}<strong>{nameOf(plant)}</strong>{age === null ? null : <span>{t('wall.age', { count: age })}</span>}</a></li>;
+          return <li key={plant.id} className="card wall__plant"><Link to="/app/plantes/$plantId" params={{ plantId: plant.id }}>{thumbs[plant.id] ? <img src={thumbs[plant.id]} alt="" /> : <span className="wall__fallback" aria-hidden="true"><span className="icon" data-icon="leaf" /></span>}<strong>{nameOf(plant)}</strong>{age === null ? null : <span>{t('wall.age', { count: age })}</span>}</Link></li>;
         })}
       </ul>
     </section>

@@ -42,19 +42,21 @@ export function CompareBar({ lang, labels }: { lang: Lang; labels: Labels }) {
       const button = (event.target as Element | null)?.closest<HTMLButtonElement>('[data-compare]');
       const id = button?.dataset.compare;
       if (!id) return;
-      if (ids.includes(id)) {
+      // Relire le panier au clic : deux ajouts rapides ne doivent pas lire un état d'avant le rendu.
+      const current = getBasket();
+      if (current.includes(id)) {
         removeFromBasket(id);
         return;
       }
-      if (ids.length >= 4) {
-        const oldest = ids[0]!;
+      if (current.length >= 4) {
+        const oldest = current[0]!;
         if (!window.confirm(labels.replace.replace('{name}', await nameOf(oldest, lang)))) return;
       }
       addToBasket(id);
     };
     document.addEventListener('click', click);
     return () => document.removeEventListener('click', click);
-  }, [ids, labels, lang]);
+  }, [labels, lang]);
 
   if (ids.length < 2) return null;
   return (

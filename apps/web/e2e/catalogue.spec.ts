@@ -121,6 +121,9 @@ test('un classement encore court le dit et ramène au catalogue', async ({ page 
 
 test('deux boutons Comparer ouvrent une adresse partageable et ignorent un ancien id inconnu', async ({ page }) => {
   await page.goto('/fr/varietes/?voir=200');
+  // Les boutons sont statiques ; la barre (île React) pose aria-pressed au moment où elle écoute
+  // les clics. Cliquer avant, c'est perdre le clic sur une machine chargée.
+  await expect(page.locator('[data-id="aji-charapita"] [data-compare]')).toHaveAttribute('aria-pressed', 'false');
   await page.locator('[data-id="aji-charapita"]').getByRole('button', { name: 'Comparer' }).click();
   await page.locator('[data-id="carolina-reaper"]').getByRole('button', { name: 'Comparer' }).click();
   const bar = page.locator('.compare-bar');
@@ -137,6 +140,7 @@ test('deux boutons Comparer ouvrent une adresse partageable et ignorent un ancie
 test('le cinquième ajout demande avant de remplacer la plus ancienne', async ({ page }) => {
   await page.goto('/fr/varietes/?voir=200');
   const ids = ['aji-charapita', 'carolina-reaper', 'hungarian-hot-wax', 'quickfire'];
+  await expect(page.locator('[data-id="aji-charapita"] [data-compare]')).toHaveAttribute('aria-pressed', 'false');
   for (const id of ids) await page.locator(`[data-id="${id}"]`).getByRole('button', { name: 'Comparer' }).click();
   page.once('dialog', async (dialog) => {
     expect(dialog.message()).toContain('Aji Charapita');
