@@ -1,0 +1,312 @@
+{
+  "id": "count-dracula",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Count Dracula",
+    "en": "Count Dracula"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Tiges, feuilles et fruits noirs"
+      }
+    }
+  ],
+  "aliases": [
+    "Hrabě Dracula"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 30 000 SHU annoncés (PepperScale) ; Tummelsta Chili : 25 000 – 50 000"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        100
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Deux annonces : 50-70 cm chez Gorol Chilli, 80-100 cm chez Tummelsta Chili ; fourchette combinée."
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnant, feuillage noir"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Tiges, feuilles et fruits noirs, fleurs violettes"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Noir de jais → rouge sang"
+      },
+      "tags": [
+        "black",
+        "red"
+      ],
+      "sequence": [
+        "black",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 – 5 cm"
+      },
+      "range": [
+        4,
+        5
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Annonces concordantes : 4-5 cm chez Gorol Chilli, environ 5 cm chez Tummelsta Chili, jusqu'à 2 pouces selon PepperScale ; arrondi sur leur recoupement."
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Conique, chair épaisse"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, sucré • poivré"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur directe, immédiate"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Déco, salsa, sauce, poudre"
+      },
+      "tags": [
+        "ornamental",
+        "fresh",
+        "sauce",
+        "powder",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "ornamental",
+      "text": {
+        "fr": "Très décorative, comestible"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement élevé"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Dehors sans serre, au chaud"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Force de 5 000 à 50 000 SHU selon les pages"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Goût neutre selon PepperScale, fruité selon Tummelsta"
+      }
+    },
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Origine inconnue"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "timer",
+      "text": {
+        "fr": "Sème 8 à 10 semaines avant la dernière gelée"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Plein soleil : ses feuilles sombres captent bien la chaleur"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Germination à 21-27 °C, 7 à 14 jours"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Origine inconnue (États-Unis selon Tummelsta Chili)"
+    }
+  },
+  "closing": {
+    "fr": "Une plante gothique, comestible et faite pour le jardin sombre."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/count-dracula/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/count-dracula/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/countdracula/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/hrabe-dracula",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            25000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Count Dracula Pepper Guide (PepperScale)",
+      "url": "https://pepperscale.com/count-dracula-pepper/",
+      "supports": [
+        "identity",
+        "plant",
+        "fruit",
+        "taste",
+        "weaknesses",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Count Dracula (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/count-dracula/",
+      "supports": [
+        "identity",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "tips",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Hrabě Dracula (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/hrabe-dracula",
+      "supports": [
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Count Dracula (svenskafron)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/count-dracula/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Count Dracula (reddragon)",
+      "url": "https://www.reddragonseeds.co.uk/shop/countdracula/",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

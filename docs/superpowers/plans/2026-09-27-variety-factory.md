@@ -144,6 +144,13 @@ consigne mot pour mot :
 *(Liste étendue le 2026-11-19 à `plant.habit`, `taste.sensation` et au mot à mot des textes, après
 les contrôles des lots 6 et 7.)*
 
+**Depuis le lot 7 (2026-11-19) : contrôle de toutes les fiches du lot, pas de deux.** Le contrôle
+complet du lot 7 a trouvé 46 faits non sourcés sur 18 fiches que l'échantillon n'avait pas vues.
+Quatre contrôleurs neufs se partagent les vingt fiches avec la consigne ci-dessus ; leurs rapports
+donnent pour chaque faute le champ, la citation et la correction, qu'un correcteur applique telle
+quelle. On reviendra à l'échantillon quand deux lots de suite sortiront avec au plus deux fiches
+fautives sur vingt.
+
 Le rédacteur corrige toute ERREUR et tout FAIT NON SOURCÉ signalés **avant** le commit.
 
 ### 3.3 Critère d'arrêt

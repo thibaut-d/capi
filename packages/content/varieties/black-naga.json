@@ -1,0 +1,323 @@
+{
+  "id": "black-naga",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Black Naga",
+    "en": "Black Naga"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "La version chocolat du King Naga"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "naga-morich",
+    "bhut-jolokia"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "700 000 – 1 100 000 SHU annoncés (Refining Fire Chiles, Tummelsta Chili, ChiliLovers.nu)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        130
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 100-130 cm » annoncé par Tummelsta Chili ; Refining Fire Chiles dit « jusqu'à 4 pieds » (≈ 1,2 m)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → brun chocolat foncé"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Long, fin, bosselé"
+      },
+      "tags": [
+        "wrinkled",
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, fumé • baies sombres, agrume"
+      },
+      "tags": [
+        "fruity",
+        "smoky",
+        "berry",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur extrême, qui dure"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauce, poudre, flocons"
+      },
+      "tags": [
+        "sauce",
+        "powder",
+        "flakes",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (« 90-120 days », Refining Fire Chiles ; « 100-120 days », Tummelsta Chili)"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Plante très productive"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits brun foncé"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Fumé et fruité, avec du fond"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "recycle",
+      "text": {
+        "fr": "Stabilité inconnue : des King Naga rouges possibles"
+      }
+    },
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Taille du fruit contradictoire : « énorme » ou 7 cm"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Exigeante : serre en climat frais"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Couleur mûre discutée : brun chocolat ou rouge-noir selon les vendeurs"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Serre en climat frais, 100 à 120 jours"
+      }
+    },
+    {
+      "icon": "kitchen",
+      "text": {
+        "fr": "Gants et aération pour la sécher"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Nuits au-dessus de 15 °C : ne supporte pas le froid"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Bangladesh, origine supposée par le sélectionneur ; famille des Nagas du nord-est de l'Inde"
+    }
+  },
+  "closing": {
+    "fr": "Un Naga brun foncé, fumé et très fort, dont la stabilité reste à confirmer."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/black-naga/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/black-naga/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/black-naga/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/black-naga-c-chinense",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/black-naga",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        700000,
+        1100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            850000,
+            1000000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            800000,
+            1100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Black Naga Seeds (Refining Fire Chiles, SeedWise)",
+      "url": "https://www.seedwise.com/listing/375/black-naga",
+      "supports": [
+        "identity",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "weaknesses",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.stability"
+      ]
+    },
+    {
+      "title": "Black Naga (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/black-naga/",
+      "supports": [
+        "identity",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "related",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Black Naga (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/black-naga/",
+      "supports": [
+        "taste",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Black Naga (svenskafron)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/black-naga/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Black Naga (bjarnes)",
+      "url": "https://www.barney.dk/products/black-naga-c-chinense",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Black Naga (gorol)",
+      "url": "https://www.gorolchilli.cz/eshop/black-naga",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "id": "apricot-apple",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Apricot Apple",
+    "en": "Apricot Apple"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Un baccatum rond comme une pomme"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "500 – 1 500 SHU annoncés (Tummelsta Chili, ChiliLovers.nu)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        150
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "50-100 cm chez Tummelsta, 100-150 cm chez ChiliLovers"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnant, très ramifié"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → jaune-orangé abricot"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 – 4 cm"
+      },
+      "range": [
+        3,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 3-4 cm de diamètre » annoncé par Tummelsta Chili ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Rond, en pomme"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité • abricot et pomme"
+      },
+      "tags": [
+        "fruity",
+        "apple"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur douce, équilibrée"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salade, sauce douce, pickles, séché"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "pickles",
+        "drying",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        60,
+        100
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "base non dite ; Tummelsta Chili annonce 60-90 jours dans le texte et 80-100 dans sa fiche rapide, ChiliLovers.nu 80-90 ; les catalogues comptent d'ordinaire depuis le repiquage."
+      }
+    }
+  },
+  "tips": [
+    {
+      "icon": "timer",
+      "text": {
+        "fr": "Sème 10 à 12 semaines avant la dernière gelée"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Germination à 25-30 °C, 10 à 20 jours"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Serre facultative : elle allonge la saison"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Andes (Pérou, Bolivie) ; sélection par des cultivateurs allemands"
+    }
+  },
+  "closing": {
+    "fr": "Un baccatum doux, rond et orangé, fruité comme son nom."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/apricot-apple/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/apricot-apple/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/apricot-apple/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/apricot-apple-chilliseeds/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        500,
+        1500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            500,
+            1500
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            500,
+            1500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Apricot Apple (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/apricot-apple/",
+      "supports": [
+        "identity",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "tips",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Apricot Apple (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/apricot-apple/",
+      "supports": [
+        "fruit",
+        "taste",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Apricot Apple (svenskafron)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/apricot-apple/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Apricot Apple (pepperworld)",
+      "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/apricot-apple-chilliseeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

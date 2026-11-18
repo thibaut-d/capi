@@ -1,0 +1,371 @@
+{
+  "id": "beaver-dam",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Beaver Dam",
+    "en": "Beaver Dam"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Inscrit à l'Arche du goût Slow Food"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 3,
+      "label": {
+        "fr": "Bon"
+      },
+      "why": {
+        "fr": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia, Slow Food Foundation (Ark of Taste)) · cultivateur (Hot-Pain.de (forum))"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "3 sources indépendantes concordantes, pas de panel ni d'appellation"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "500 – 1 000 SHU annoncés (Tummelsta Chili)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 60-90 cm » annoncé par Tummelsta Chili ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact, buissonnant"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "13,5 – 23 cm"
+      },
+      "range": [
+        13.5,
+        23
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Deux chiffres combinés : 15 à 23 cm de long chez Tummelsta Chili, 13,5 cm de long chez Sea Spring Seeds."
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Conique allongé, chair épaisse"
+      },
+      "tags": [
+        "cone",
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux, croquant"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "À peine piquant"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Farci, grillé, pickles, paprika"
+      },
+      "tags": [
+        "cooked",
+        "pickles",
+        "powder",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        80
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (« 70-80 days », Tummelsta Chili)"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productive, précoce"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Chair épaisse, croquante, juteuse"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Réussit dehors en climat tempéré, été chaud"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Très douce : pas un piment fort"
+      }
+    },
+    {
+      "icon": "hourglass",
+      "text": {
+        "fr": "Date d'arrivée floue : 1912 ou 1929"
+      }
+    },
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Force jamais mesurée"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Farcis-la ou grille-la entière"
+      }
+    },
+    {
+      "icon": "droplet",
+      "text": {
+        "fr": "Farcis-la, mets-la en pickles ou sèche-la en paprika"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Serre facultative, elle allonge la saison"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Hongrie (région d'Apatin) ; arrivée à Beaver Dam, Wisconsin, avec Joe Hussli"
+    },
+    "nameOrigin": {
+      "fr": "Du nom de la ville de Beaver Dam, Wisconsin, où elle est arrivée en 1912 selon Tummelsta, 1929 selon Slow Food."
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Hongrie → Beaver Dam, Wisconsin (1912)"
+      },
+      "refCity": "Madison",
+      "zone": 7,
+      "environment": "unknown"
+    }
+  },
+  "closing": {
+    "fr": "Un patrimoine hongrois devenu fête annuelle dans le Wisconsin."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/beaver-dam/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/beaver-dam-chilli-seed/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 38
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/beaver-dam/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/beaver-dam-sweet-pepper-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/beaver-dam-capsicum-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainesdefolie",
+        "role": "reseller",
+        "url": "https://grainesdefolie.com/piments/3768-4891-piment-beaver-dam-bio.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        500,
+        1000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            500,
+            1000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Beaver Dam pepper (Wikipédia, anglais)",
+      "url": "https://en.wikipedia.org/wiki/Beaver_Dam_pepper",
+      "supports": [
+        "identity",
+        "highlights",
+        "scores.taste"
+      ]
+    },
+    {
+      "title": "Beaver Dam Pepper (Slow Food Foundation, Ark of Taste)",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/beaver-dam-pepper/",
+      "supports": [
+        "identity",
+        "highlights",
+        "taste",
+        "scores.taste"
+      ]
+    },
+    {
+      "title": "Beaver Dam (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/beaver-dam/",
+      "supports": [
+        "identity",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Beaver Dam (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/beaver-dam-chilli-seed/",
+      "supports": [
+        "fruit",
+        "strengths",
+        "market"
+      ]
+    },
+    {
+      "title": "Top 10 (Hot-Pain.de, forum)",
+      "url": "https://chiliforum.hot-pain.de/threads/top-10.27330/",
+      "supports": [
+        "scores.taste"
+      ]
+    },
+    {
+      "title": "Beaver Dam (svenskafron)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/beaver-dam/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Beaver Dam (reddragon)",
+      "url": "https://www.reddragonseeds.co.uk/shop/beaver-dam-sweet-pepper-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Beaver Dam (bjarnes)",
+      "url": "https://www.barney.dk/products/beaver-dam-capsicum-annuum",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Beaver Dam (grainesdefolie)",
+      "url": "https://grainesdefolie.com/piments/3768-4891-piment-beaver-dam-bio.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -328,3 +328,29 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   aux comptes exacts et à la capture) ; suite complète 118 / 118 avec et sans le lot
 - Progression validée inchangée : priorité 1, 127 / 382 fiches
 - Arrêt : oui
+
+### Reprise du lot 7 — 2026-11-19 — livré après contrôle complet
+
+- Notice corrigée (REDACTION § 3.10 : textes descriptifs non enjolivés, conseils sans cause
+  ajoutée) et liste du § 3.2 étendue à `plant.habit`, `taste.sensation`, au mot à mot des textes
+  et aux valeurs hors liste (commit cb8ec84f)
+- Contrôle de **toutes** les fiches du lot, pas d'un échantillon, par quatre contrôleurs neufs avec
+  la liste étendue : 46 FAITS NON SOURCÉS et 6 ERREURS sur les 18 fiches restantes, aucune fiche
+  propre (en plus des deux de l'échantillon). Même famille de défauts partout : port « dressé »
+  (6 fiches), adjectifs ajoutés (« rare », « créole », « parfaite », « franche », « élégant »,
+  « brève »), conseils à cause inventée (« reste croquante en pickles », « une pointe suffit »),
+  alias non sourcés (black-scorpion-tongue), obtenteur supposé (CARDI pour bonda-ma-jacques),
+  second vendeur oublié dans une plage (hauteurs de jays-pink-reaper-lemon, brazilian-pumpkin,
+  apricot-apple ; SHU de kashmiri chez ChilliChump), hauteur et largeur mélangées
+  (brazilian-pumpkin), `selectedAt` terroir non recopié (6 fiches)
+- Corrections appliquées d'après les citations des contrôleurs ; `plant.habit` exige un tag : retiré
+  sur aji-norteno, california-reaper, corbaci, ganzo, kashmiri, black-naga faute de port sourcé ;
+  `bushy` sourcé sur aji-guyana et goats-weed
+- Non appliqué : plage SeedWise 700 000–800 000 de black-naga (fournisseur absent de
+  `refs/suppliers.json`) ; South Devon sur kashmiri (page en 429, non relue)
+- Leçon : sur ce lot, le contrôle de 2 fiches sur 20 aurait laissé passer environ 45 faits non
+  sourcés. Tant que la rédaction produit ce taux, chaque lot est contrôlé en entier avant commit
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance), lint, typecheck, tests, refs,
+  jetons, build web et E2E (118 / 118) verts
+- Progression validée : priorité 1, 147 / 382 fiches
+- Arrêt levé : oui ; le lot 7 est complet
