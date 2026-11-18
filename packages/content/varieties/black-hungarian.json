@@ -1,0 +1,216 @@
+{
+  "id": "black-hungarian",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Black Hungarian",
+    "en": "Black Hungarian"
+  },
+  "subtitle": {
+    "fr": "Le piment noir aux fleurs pourpres"
+  },
+  "tagline": {
+    "fr": "Ornemental, comestible et moyennement fort."
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Noir brillant → rouge vif"
+      }
+    }
+  ],
+  "aliases": [
+    "Noir de Hongrie",
+    "Piment noir de Hongrie"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "2 500 – 20 000 SHU annoncés (Tummelsta Chili, Sow Diverse)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/black-hungarian/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/black-hungarian/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 97
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/black-hungarian/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/black-hungarian-c-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/piment-noir-de-hongrie",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "engrainetoi",
+        "role": "reseller",
+        "url": "https://www.engrainetoi.com/piment/973-1776-graines-piment-black-hungarian-piment-fort-seeds.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "sowdiverse",
+        "role": "producer",
+        "url": "https://sowdiverse.ie/products/hungarian-black-chilli-pepper",
+        "seen": "2026-09-22",
+        "bestsellerRank": 17
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        2500,
+        20000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            5000,
+            20000
+          ]
+        },
+        {
+          "supplierId": "sowdiverse",
+          "range": [
+            2500,
+            2500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fleurs pourpres"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Noir brillant → rouge vif"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Moyennement fort"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Hongrie."
+    }
+  },
+  "forms": [],
+  "sources": [
+    {
+      "title": "tummelsta — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-annuum/black-hungarian/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "coqhot — fiche semence",
+      "url": "https://www.coqhot.com/shop/black-hungarian/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "svenskafron — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/black-hungarian/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "bjarnes — fiche semence",
+      "url": "https://www.barney.dk/products/black-hungarian-c-annuum",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "passionpiment — fiche semence",
+      "url": "https://www.passionpiment.com/product-page/piment-noir-de-hongrie",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "engrainetoi — fiche semence",
+      "url": "https://www.engrainetoi.com/piment/973-1776-graines-piment-black-hungarian-piment-fort-seeds.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "sowdiverse — fiche semence",
+      "url": "https://sowdiverse.ie/products/hungarian-black-chilli-pepper",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

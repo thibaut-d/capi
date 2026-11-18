@@ -1,0 +1,258 @@
+{
+  "id": "trinidad-scorpion-butch-t",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Trinidad Scorpion Butch T",
+    "en": "Trinidad Scorpion Butch T"
+  },
+  "subtitle": {
+    "fr": "Le record mondial de 2011"
+  },
+  "tagline": {
+    "fr": "Un Scorpion sélectionné par Butch Taylor."
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "1 463 700 SHU mesurés"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 463 700 SHU mesurés"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "Une valeur record ; elle ne décrit pas tous les fruits."
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-trinidad-scorpion-butch-t/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/trinidad-scorpion-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/graines-de-trinidad-scorpion",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/831-semi-trinidad-scorpion-butch-t.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/trinidad-scorpion-butch-t-yellow-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/trinidad-scorpion-butch-taylor-red/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/trinidad-scorpion-butch-taylor-red/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/trinidad-scorpion-butch-t",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1463700,
+        1463700
+      ],
+      "basis": "measured",
+      "why": {
+        "fr": "Valeur mesurée sur un spécimen en 2011 et homologuée par Guinness."
+      },
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1400000,
+            1800000
+          ]
+        },
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            1400000,
+            1400000
+          ]
+        },
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            1463700,
+            1463700
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Ridé, avec une pointe de scorpion"
+      },
+      "tags": [
+        "wrinkled",
+        "scorpionTail"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Mississippi, États-Unis."
+    },
+    "breeder": {
+      "fr": "Butch Taylor"
+    }
+  },
+  "forms": [
+    {
+      "name": "Trinidad Scorpion Butch T Yellow",
+      "color": "yellow",
+      "suppliers": [
+        "peperhof",
+        "chililovers",
+        "pepperworld"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "peperhof — fiche semence",
+      "url": "https://peperhof.be/product/zaden-trinidad-scorpion-butch-t/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "chililovers — fiche semence",
+      "url": "https://chililovers.nu/produkt/trinidad-scorpion-2/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "passionpiment — fiche semence",
+      "url": "https://www.passionpiment.com/product-page/graines-de-trinidad-scorpion",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "diavolopiccante — fiche semence",
+      "url": "https://diavolopiccante.it/semi-peperoncino/831-semi-trinidad-scorpion-butch-t.html",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "pepperworld — fiche semence",
+      "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/trinidad-scorpion-butch-t-yellow-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "tummelsta — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-chinense/trinidad-scorpion-butch-taylor-red/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "svenskafron — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/trinidad-scorpion-butch-taylor-red/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "bjarnes — fiche semence",
+      "url": "https://www.barney.dk/products/trinidad-scorpion-butch-t",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Trinidad Scorpion Butch T pepper — Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Trinidad_Scorpion_Butch_T_pepper",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "highlights",
+        "fruit",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

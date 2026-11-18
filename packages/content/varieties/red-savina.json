@@ -1,0 +1,257 @@
+{
+  "id": "red-savina",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Red Savina",
+    "en": "Red Savina"
+  },
+  "subtitle": {
+    "fr": "L’ancien record mondial des habaneros"
+  },
+  "tagline": {
+    "fr": "Sélection rouge célèbre pour son record de 1994."
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Record Guinness : 577 000 SHU"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "248 556 – 500 000 SHU mesurés"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "Une moyenne et un maximum de laboratoire publiés ; les conditions et effectifs ne sont pas détaillés."
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "stable",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/habanero-red-savina/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/habanero-red-savina/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/habanero-red-savina-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/habanero-red-savina-habanero-c-chinense",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/13-semi-habanero-red-savina.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/haba-red-savina",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/red-savina/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/red-savina/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        248556,
+        500000
+      ],
+      "basis": "measured",
+      "why": {
+        "fr": "Mesures rapportées : moyenne de 248 556 SHU et maximum de laboratoire d’environ 500 000 SHU."
+      },
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            400000,
+            575000
+          ]
+        },
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            350000,
+            400000
+          ]
+        },
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            577000,
+            577000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge sombre"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 × 4 cm"
+      },
+      "tags": [],
+      "range": [
+        4,
+        5
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Habanero ridé"
+      },
+      "tags": [
+        "lantern"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Walnut, Californie, États-Unis."
+    },
+    "breeder": {
+      "fr": "Frank Garcia, GNS Spices"
+    }
+  },
+  "forms": [],
+  "sources": [
+    {
+      "title": "coqhot — fiche semence",
+      "url": "https://www.coqhot.com/shop/habanero-red-savina/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "chililovers — fiche semence",
+      "url": "https://chililovers.nu/produkt/habanero-red-savina/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "reddragon — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/habanero-red-savina-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "bjarnes — fiche semence",
+      "url": "https://www.barney.dk/products/habanero-red-savina-habanero-c-chinense",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "diavolopiccante — fiche semence",
+      "url": "https://diavolopiccante.it/semi-peperoncino/13-semi-habanero-red-savina.html",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "gorol — fiche semence",
+      "url": "https://www.gorolchilli.cz/eshop/haba-red-savina",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "tummelsta — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-chinense/red-savina/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "svenskafron — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/red-savina/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Red Savina pepper — Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Red_Savina_pepper",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "highlights",
+        "fruit",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "id": "takanotsume",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Takanotsume",
+    "en": "Takanotsume"
+  },
+  "subtitle": {
+    "fr": "Le « bec de faucon » japonais"
+  },
+  "tagline": {
+    "fr": "Un piment dressé, surtout utilisé séché."
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Variété locale japonaise"
+      }
+    }
+  ],
+  "aliases": [
+    "Taka no Tsume",
+    "Hawk Claw"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 300 000 SHU annoncés (Tummelsta Chili, ChiliLovers.nu (Heat & Smoke AB), Sow Diverse)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/takanotsume/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/takanotsume-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-takanotsume/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/takanotsume-3/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/takanotsume/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/takanotsume-chilli/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/taka-notsume-chilli",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "sowdiverse",
+        "role": "producer",
+        "url": "https://sowdiverse.ie/products/takanotsume-pepper",
+        "seen": "2026-09-22",
+        "bestsellerRank": 24
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        300000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            10000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "sowdiverse",
+          "range": [
+            10000,
+            300000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Hauteur annoncée par True Leaf Market."
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Dressé"
+      },
+      "tag": "upright"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 – 6 cm"
+      },
+      "tags": [],
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Taille annoncée par True Leaf Market."
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Fin et dressé"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Séché • moulu • shichimi"
+      },
+      "tags": [
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        60,
+        70
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Délai après repiquage annoncé par True Leaf Market."
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Japon."
+    }
+  },
+  "forms": [],
+  "sources": [
+    {
+      "title": "tummelsta — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-annuum/takanotsume/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "chilibaron — fiche semence",
+      "url": "https://chilibaron.ch/produkt/takanotsume-chilisamen-2/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "peperhof — fiche semence",
+      "url": "https://peperhof.be/product/zaden-takanotsume/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "chililovers — fiche semence",
+      "url": "https://chililovers.nu/produkt/takanotsume-3/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "svenskafron — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/takanotsume/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "reddragon — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/takanotsume-chilli/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "bjarnes — fiche semence",
+      "url": "https://www.barney.dk/products/taka-notsume-chilli",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "sowdiverse — fiche semence",
+      "url": "https://sowdiverse.ie/products/takanotsume-pepper",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Takanotsume — True Leaf Market",
+      "url": "https://trueleafmarket.com/products/pepper-seeds-hot-japanese-takanotsume",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Genome assembly of Takanotsume — bioRxiv",
+      "url": "https://www.biorxiv.org/content/10.1101/2022.09.30.510245.full.pdf",
+      "supports": [
+        "highlights",
+        "identity",
+        "chili.species"
+      ]
+    }
+  ]
+}

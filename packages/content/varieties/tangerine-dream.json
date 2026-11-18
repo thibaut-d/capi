@@ -1,0 +1,257 @@
+{
+  "id": "tangerine-dream",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Tangerine Dream",
+    "en": "Tangerine Dream"
+  },
+  "subtitle": {
+    "fr": "Le petit poivron orange pour pot"
+  },
+  "tagline": {
+    "fr": "Très doux, charnu et décoratif."
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Orange mandarine à maturité"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "2 000 – 2 100 SHU annoncés (Sea Spring Seeds, South Devon Chilli Farm)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/tangerine-dream/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/tangerine-dream-chilli-seed/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/tangerine-dream/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/tangerine-dream-chilli-seeds",
+        "seen": "2026-09-22",
+        "bestsellerRank": 35
+      },
+      {
+        "id": "grainesgrelin",
+        "role": "reseller",
+        "url": "https://graines-grelin-grelinette.fr/tout-notre-jardin/poivron-tangerine/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainesetbio",
+        "role": "reseller",
+        "url": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment/poivron-mandarine",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/peber-tangerine-dream",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "willemse",
+        "role": "reseller",
+        "url": "https://www.willemsefrance.fr/products/graines-poivron-pour-pot-tangerine-dream-f1",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        2000,
+        2100
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            2100,
+            2100
+          ]
+        },
+        {
+          "supplierId": "southdevon",
+          "range": [
+            2000,
+            2000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → orange"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 3,8 cm"
+      },
+      "tags": [],
+      "range": [
+        3.8,
+        3.8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Diamètre annoncé par Sea Spring Seeds."
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Rond et dressé"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Presque sans piquant"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais • farci"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "États-Unis ; variété diffusée par Burpee en 2004."
+    }
+  },
+  "forms": [],
+  "sources": [
+    {
+      "title": "tummelsta — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-annuum/tangerine-dream/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "seaspring — fiche semence",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/tangerine-dream-chilli-seed/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "svenskafron — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/tangerine-dream/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "southdevon — fiche semence",
+      "url": "https://southdevonchillifarm.co.uk/products/tangerine-dream-chilli-seeds",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "grainesgrelin — fiche semence",
+      "url": "https://graines-grelin-grelinette.fr/tout-notre-jardin/poivron-tangerine/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "grainesetbio — fiche semence",
+      "url": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment/poivron-mandarine",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "bjarnes — fiche semence",
+      "url": "https://www.barney.dk/products/peber-tangerine-dream",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "willemse — fiche semence",
+      "url": "https://www.willemsefrance.fr/products/graines-poivron-pour-pot-tangerine-dream-f1",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "id": "apache-f1",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Apache F1",
+    "en": "Apache F1"
+  },
+  "subtitle": {
+    "fr": "Le compact britannique pour pots"
+  },
+  "tagline": {
+    "fr": "Petit plant, beaucoup de fruits et vraie chaleur."
+  },
+  "highlights": [
+    {
+      "icon": "award",
+      "text": {
+        "fr": "RHS Award of Garden Merit"
+      }
+    }
+  ],
+  "aliases": [
+    "Apache"
+  ],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 3,
+      "label": {
+        "fr": "Bon"
+      },
+      "why": {
+        "fr": "3 — Bon · cultivateur (Reddit r/HotPeppers) · semencier (Growseed)"
+      },
+      "grade": "C",
+      "caveat": {
+        "fr": "une seule source indépendante (Reddit r/HotPeppers) ; pas de panel ni d'appellation"
+      },
+      "estimated": false
+    },
+    "ease": {
+      "score": 4,
+      "label": {
+        "fr": "Facile"
+      },
+      "why": {
+        "fr": "4 — Facile · espèce annuum (4) · témoignages partagés (±0)"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "avis partagés (1 pour, 1 contre) ; ce qui peut mal tourner : BeefTikkaMasala (flop) : zu unpraktisch (épépinage)"
+      },
+      "estimated": false
+    },
+    "productivity": {
+      "score": 4,
+      "label": {
+        "fr": "Productif"
+      },
+      "why": {
+        "fr": "4 — Productif · ≈ 71 fruits par plant (Werner (HatchChileFestival)), fruits small"
+      },
+      "grade": "B",
+      "caveat": null,
+      "estimated": false
+    },
+    "smallContainer": {
+      "score": 4,
+      "label": {
+        "fr": "Petit pot"
+      },
+      "why": {
+        "fr": "4 — Petit pot · fruits mûrs en 4 L (Werner (HatchChileFestival), 71 fruits)"
+      },
+      "grade": "B",
+      "caveat": null,
+      "estimated": false
+    },
+    "pruning": {
+      "score": 4,
+      "label": {
+        "fr": "Tient bas ~"
+      },
+      "why": {
+        "fr": "4~ — Tient bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits small)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété ; hauteur observée obtenue par le pot (27 cm), pas par la taille"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "65 000 – 100 000 SHU annoncés (Tummelsta Chili, Sea Spring Seeds, ChilliChump Seeds, ChiliLovers.nu (Heat & Smoke AB))"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/apache/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/apache-chilli-seed/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 30
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/apache-f1-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/apache/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/apache-f1-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/apache-c-annuum",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        65000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            80000,
+            100000
+          ]
+        },
+        {
+          "supplierId": "seaspring",
+          "range": [
+            65000,
+            65000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            70000,
+            80000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        27,
+        45
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Une culture documentée atteint 27 cm en pot ; les vendeurs annoncent jusqu’à 45 cm."
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact et buissonnant"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petit et conique"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Sucré puis très piquant"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Pizza • cuisine au curry"
+      },
+      "tags": [
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "evidence": {
+    "windowProduction": {
+      "grade": "B",
+      "events": [
+        "F",
+        "N",
+        "G",
+        "M"
+      ],
+      "winterEvidence": "fruitMaturation",
+      "observations": [
+        "obs-apache-rhs",
+        "obs-apache-clef-winter",
+        "obs-apache-hatch-munich-window",
+        "obs-apache-werner-glazed-balcony",
+        "obs-apache-north-window-munich",
+        "obs-apache-dowding-winter-2013",
+        "obs-apache-imacari-friend"
+      ],
+      "caveat": {
+        "fr": "Plusieurs observations concordent, mais les fenêtres, saisons et soins diffèrent."
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Royaume-Uni."
+    }
+  },
+  "forms": [],
+  "sources": [
+    {
+      "title": "tummelsta — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-annuum/apache/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "seaspring — fiche semence",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/apache-chilli-seed/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "chililovers — fiche semence",
+      "url": "https://chililovers.nu/produkt/apache-f1-2/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "svenskafron — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/apache/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "reddragon — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/apache-f1-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "bjarnes — fiche semence",
+      "url": "https://www.barney.dk/products/apache-c-annuum",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chilli pepper Trial Results — RHS",
+      "url": "https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/chilli-peppers",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "identity",
+        "evidence.windowProduction",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Apache F1 — Growseed",
+      "url": "https://www.growseed.co.uk/vegetables/chilli-and-pepper-seeds/apache-f1.html",
+      "supports": [
+        "tagline",
+        "plant",
+        "fruit",
+        "taste",
+        "identity"
+      ]
+    },
+    {
+      "title": "Apache — Spicemad",
+      "url": "http://www.spicemad.com/p/apache.html",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "evidence.windowProduction"
+      ]
+    }
+  ]
+}

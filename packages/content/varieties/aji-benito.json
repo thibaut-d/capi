@@ -1,0 +1,269 @@
+{
+  "id": "aji-benito",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ají Benito",
+    "en": "Ají Benito"
+  },
+  "subtitle": {
+    "fr": "Le baccatum bolivien fruité"
+  },
+  "tagline": {
+    "fr": "Chair épaisse, douceur fruitée et chaleur nette."
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Variété locale de Bolivie"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 37 000 SHU annoncés (Fatalii Seeds, Tummelsta Chili, Sea Spring Seeds, ChiliLovers.nu (Heat & Smoke AB))"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/aji-benito/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/aji-benito/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/aji-benito-chilli-seed/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 40
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/aji-benito-chilisamen/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/aji-benito/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/aji-benito/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/aji-benito-c-baccatum",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        37000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "fatalii",
+          "range": [
+            37000,
+            37000
+          ]
+        },
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            1000,
+            5000
+          ]
+        },
+        {
+          "supplierId": "seaspring",
+          "range": [
+            37000,
+            37000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            15000,
+            25000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "plant": {},
+  "fruit": {
+    "sizeCm": {
+      "text": {
+        "fr": "Quelques centimètres"
+      },
+      "tags": [],
+      "range": [
+        5,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Trade Winds Fruit décrit des fruits longs de quelques pouces ; plage convertie approximativement."
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et sucré"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Piquant"
+      }
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Délai vendeur ; le point de départ est harmonisé avec l’usage des catalogues."
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Bolivie."
+    }
+  },
+  "forms": [],
+  "sources": [
+    {
+      "title": "fatalii — fiche semence",
+      "url": "https://fataliiseeds.net/product/aji-benito/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "tummelsta — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-baccatum/aji-benito/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "seaspring — fiche semence",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/aji-benito-chilli-seed/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "chilibaron — fiche semence",
+      "url": "https://chilibaron.ch/produkt/aji-benito-chilisamen/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "chililovers — fiche semence",
+      "url": "https://chililovers.nu/produkt/aji-benito/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "svenskafron — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aji-benito/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "bjarnes — fiche semence",
+      "url": "https://www.barney.dk/products/aji-benito-c-baccatum",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Benito — Trade Winds Fruit",
+      "url": "https://www.tradewindsfruit.com/capsicum-baccatum-aji-benito-pepper-seeds",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "highlights",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.species"
+      ]
+    }
+  ]
+}

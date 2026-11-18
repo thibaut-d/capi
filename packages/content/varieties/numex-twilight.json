@@ -1,0 +1,404 @@
+{
+  "id": "numex-twilight",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "NuMex Twilight",
+    "en": "NuMex Twilight"
+  },
+  "subtitle": {
+    "fr": "L’ornemental multicolore du Nouveau-Mexique"
+  },
+  "tagline": {
+    "fr": "Compact, décoratif, mais peu réputé pour son goût."
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Pourpre → jaune → orange → rouge"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 1,
+      "label": {
+        "fr": "Pour le piquant"
+      },
+      "why": {
+        "fr": "1 — Pour le piquant · avis négatif seulement (Spicy Exchange)"
+      },
+      "grade": "C",
+      "caveat": {
+        "fr": "un seul avis indépendant, négatif (Spicy Exchange)"
+      },
+      "estimated": false
+    },
+    "ease": {
+      "score": 4,
+      "label": {
+        "fr": "Facile ~"
+      },
+      "why": {
+        "fr": "4~ — Facile · espèce annuum (4)"
+      },
+      "grade": "E",
+      "caveat": {
+        "fr": "note d'espèce (~)"
+      },
+      "estimated": false
+    },
+    "smallContainer": {
+      "score": 3,
+      "label": {
+        "fr": "Pot moyen (annoncé)"
+      },
+      "why": {
+        "fr": "3 — Pot moyen · recommandé en 0.35 L (Bosland, Iglesias & Gonzalez)"
+      },
+      "grade": "C",
+      "caveat": {
+        "fr": "recommandation, pas une observation : « annoncé »"
+      },
+      "estimated": false
+    },
+    "pruning": {
+      "score": 4,
+      "label": {
+        "fr": "Tient bas"
+      },
+      "why": {
+        "fr": "4 — Tient bas · tient 27 cm sans taille (Bosland, Iglesias & Gonzalez)"
+      },
+      "grade": "C",
+      "caveat": {
+        "fr": "tient bas sans taille : aucune preuve de production après coupe ; Hauteur sans taille : génétique + pot. Ornementaux, piquant non évalué"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU annoncés (Tummelsta Chili, Sea Spring Seeds, ChiliLovers.nu (Heat & Smoke AB), Victoriana Nursery Gardens)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/numex-twilight/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/numex-twilight-chilli-seed/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 5
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/numex-twilight-chilisamen-2/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 13
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/numex-twilight-2/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 47
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/numex-twilight/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/numex-twilight-capsicum-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Numex-Twilight/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/numex-twilight-chilli-seeds/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "seaspring",
+          "range": [
+            30000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "victoriana",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Hauteur annoncée par les fiches de culture."
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact et dressé"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 5,
+      "label": {
+        "fr": "Très décoratif"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Pourpre → jaune → orange → rouge"
+      },
+      "tags": [
+        "purple",
+        "yellow",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2 – 3 cm"
+      },
+      "tags": [],
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Taille annoncée par les fiches de culture."
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petit cône dressé"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Salé et amer selon un essai"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Séchage • flocons"
+      },
+      "tags": [
+        "drying",
+        "flakes"
+      ]
+    }
+  },
+  "traits": {},
+  "evidence": {
+    "windowProduction": {
+      "grade": "C",
+      "events": [
+        "F",
+        "N",
+        "G",
+        "M"
+      ],
+      "winterEvidence": "fruitMaturation",
+      "observations": [
+        "obs-numex-twilight-stumpy-seaspring-claim"
+      ],
+      "caveat": {
+        "fr": "Une affirmation de semencier, sans observation datée complète derrière une fenêtre."
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Nouveau-Mexique, États-Unis."
+    }
+  },
+  "forms": [],
+  "sources": [
+    {
+      "title": "tummelsta — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-annuum/numex-twilight/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "seaspring — fiche semence",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/numex-twilight-chilli-seed/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "chilibaron — fiche semence",
+      "url": "https://chilibaron.ch/produkt/numex-twilight-chilisamen-2/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "chililovers — fiche semence",
+      "url": "https://chililovers.nu/produkt/numex-twilight-2/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "svenskafron — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/numex-twilight/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "bjarnes — fiche semence",
+      "url": "https://www.barney.dk/products/numex-twilight-capsicum-annuum",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "victoriana — fiche semence",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Numex-Twilight/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "pepperworld — fiche semence",
+      "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/numex-twilight-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "NuMex Twilight — Sea Spring Seeds",
+      "url": "https://seaspringseeds.co.uk/growing-information/numex-twilight/",
+      "supports": [
+        "subtitle",
+        "plant",
+        "fruit",
+        "taste.uses",
+        "identity",
+        "evidence.windowProduction",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "NuMex Twilight — Spicy Exchange",
+      "url": "https://spicyexchange.com/peppers/numex-twilight/",
+      "supports": [
+        "tagline",
+        "taste",
+        "scores.taste"
+      ]
+    },
+    {
+      "title": "NuMex Twilight — Texas Superstar",
+      "url": "https://texassuperstar.com/numex-twilight-ornamental-pepper/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "identity"
+      ]
+    }
+  ]
+}

@@ -117,3 +117,46 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   build web verts
 - Progression validée : priorité 1, 87 / 382 fiches
 - Arrêt levé : oui ; le lot 4 est complet
+
+## Lot 5 — 2026-10-08 — priorité 1 — arrêté au contrôle
+
+- Fiches prêtes mais non livrées : monkey-face, numex-twilight, purple-pumpkin, quadrato-asti,
+  t-rex, takanotsume, tangerine-dream, trinidad-scorpion-butch-t, 7-pot-douglah,
+  7-pot-infinity, aji-benito, aji-mango, aji-panca, bengal-naga, big-mustard-mama,
+  black-hungarian, blue-christmas, brain-collapse
+- Fiches retenues hors commit : red-savina, apache-f1
+- Contrôle initial : red-savina (0 FAIT NON SOURCÉ, 5 ERREURS), apache-f1
+  (0 FAIT NON SOURCÉ, 2 ERREURS) ; les deux fiches de l’échantillon portaient au moins une erreur,
+  donc le critère d’arrêt du § 3.3 s’applique
+- Red Savina : le chiffre historique de 577 000 SHU n’est pas une mesure de laboratoire vérifiée ;
+  la plage mesurée est corrigée à 248 556–500 000 SHU ; les plages vendeurs ChiliLovers et
+  DiavoloPiccante sont corrigées ; la population fixée est maintenant déclarée stable
+- Apache F1 : ChilliChump vend actuellement une déshybridation F4 distincte et a été écarté ;
+  l’alias « Apache » a été ajouté
+- Contre-contrôle après correction : red-savina (0 FAIT NON SOURCÉ, 0 ERREUR), apache-f1
+  (0 FAIT NON SOURCÉ, 0 ERREUR)
+- Semenciers écartés : ChilliChump sur apache-f1 (Apache F4 déshybridé, pas le F1 d’origine)
+- À relier (variante sans fiche parente) : aucune
+- Pages produit ouvertes pendant le contrôle : ChiliLovers Red Savina, DiavoloPiccante Red Savina,
+  Tummelsta Red Savina, ChilliChump Apache F4, Tummelsta Apache, Sea Spring Apache,
+  ChiliLovers Apache F1
+- Cas non tranché : le gate E2E obligatoire du cinquième lot échoue sur trois captures de référence
+  devenues obsolètes lorsque le catalogue s’allonge (`varietes-barre.png`, `chez-moi-lyon.png`,
+  `variety-fr.png`) ; le plan interdit à l’usine de modifier les tests ou leurs références
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance), identifiants, lint, typecheck,
+  tests unitaires et build web verts ; E2E en échec sur 3 captures, 15 scénarios ciblés passent
+- Progression validée inchangée : priorité 1, 87 / 382 fiches
+- Arrêt : oui — aucun commit du lot et aucun lot suivant avant décision sur les captures E2E
+
+### Reprise du lot 5 — 2026-11-18 — livré
+
+- Les trois captures obsolètes ont été régénérées entre-temps par la charte premium : elles passent
+- Gate relancé avec les 20 fiches : validation de contenu (0 erreur, 0 valeur sans provenance),
+  lint, typecheck, 563 tests, refs, jetons et build web verts ; notes de goût recalculées,
+  identiques à celles du 2026-10-07
+- E2E : 115 / 117 ; deux scénarios échouent dans la suite complète et passent seuls
+  (`captures.spec.ts:74` page d'une plante, `catalogue.spec.ts:122` barre de comparaison). Sans
+  les 20 fiches, la même suite en fait échouer quatre : défaut intermittent déjà présent sur
+  `main`, masqué en CI par `retries: 1`, sans lien avec le lot ; traité à part
+- Progression validée : priorité 1, 107 / 382 fiches
+- Arrêt levé : oui ; le lot 5 est complet

@@ -1,0 +1,292 @@
+{
+  "id": "t-rex",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "T-Rex",
+    "en": "T-Rex"
+  },
+  "subtitle": {
+    "fr": "Le superhot aux multiples couleurs"
+  },
+  "tagline": {
+    "fr": "Très ridé, fruité et destiné aux poudres."
+  },
+  "highlights": [
+    {
+      "icon": "heat",
+      "text": {
+        "fr": "Jusqu’à 1,5 million SHU estimés"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 500 000 SHU estimés"
+      },
+      "grade": "E",
+      "caveat": {
+        "fr": "Estimation éditoriale sans mesure publiée."
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/t-rex-chocolate/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/t-rex-yellow/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-t-rex/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/t-rex-yellow/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/t-rex-yellow-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/t-rex-red-c-chinense",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/t-rex-yellow",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/306452-piment-t-rex-yellow-c-chinense.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false,
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1500000
+      ],
+      "basis": "estimated",
+      "why": {
+        "fr": "Estimation publiée par Spicy Exchange, sans mesure de laboratoire citée."
+      },
+      "vendorRanges": []
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Hauteur annoncée pour la forme Chocolate par Bohica Pepper Hut."
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnant"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Très ridé"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, sans note d’agrume"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Poudre • sauces"
+      },
+      "tags": [
+        "powder",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine non établie par les sources."
+    }
+  },
+  "forms": [
+    {
+      "name": "T-Rex Chocolate",
+      "color": "chocolate",
+      "suppliers": [
+        "fatalii",
+        "peperhof",
+        "reddragon"
+      ]
+    },
+    {
+      "name": "T-Rex Yellow",
+      "color": "yellow",
+      "suppliers": [
+        "tummelsta",
+        "peperhof",
+        "svenskafron",
+        "reddragon",
+        "gorol",
+        "baumaux"
+      ]
+    },
+    {
+      "name": "T-Rex Mustard",
+      "color": "yellow",
+      "suppliers": [
+        "reddragon"
+      ]
+    },
+    {
+      "name": "T-Rex Red",
+      "color": "red",
+      "suppliers": [
+        "reddragon",
+        "bjarnes"
+      ]
+    },
+    {
+      "name": "T-Rex Orange",
+      "color": "orange",
+      "suppliers": [
+        "bjarnes"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "fatalii — fiche semence",
+      "url": "https://fataliiseeds.net/product/t-rex-chocolate/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "tummelsta — fiche semence",
+      "url": "https://tummelstachili.com/capsicum-chinense/t-rex-yellow/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "peperhof — fiche semence",
+      "url": "https://peperhof.be/product/zaden-t-rex/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "svenskafron — fiche semence",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/t-rex-yellow/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "reddragon — fiche semence",
+      "url": "https://www.reddragonseeds.co.uk/shop/t-rex-yellow-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "bjarnes — fiche semence",
+      "url": "https://www.barney.dk/products/t-rex-red-c-chinense",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "gorol — fiche semence",
+      "url": "https://www.gorolchilli.cz/eshop/t-rex-yellow",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "baumaux — fiche semence",
+      "url": "https://www.graines-baumaux.fr/306452-piment-t-rex-yellow-c-chinense.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "T-Rex Peppers — Spicy Exchange",
+      "url": "https://spicyexchange.com/peppers/t-rex-peppers/",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "T-Rex Chocolate — Bohica Pepper Hut",
+      "url": "https://bohicapepperhut.com/products/t-rex-chocolate-seeds",
+      "supports": [
+        "plant"
+      ]
+    }
+  ]
+}

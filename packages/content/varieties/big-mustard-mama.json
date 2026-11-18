@@ -1,0 +1,240 @@
+{
+  "id": "big-mustard-mama",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Big Mustard Mama",
+    "en": "Big Mustard Mama"
+  },
+  "subtitle": {
+    "fr": "La forme moutarde de Big Mama"
+  },
+  "tagline": {
+    "fr": "Un superhot citronné aux parois fines."
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Naga Morich × 7 Pot Douglah"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 800 000 SHU annoncés (ChiliLovers.nu (Heat & Smoke AB), DiavoloPiccante)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/big-mustard-mama/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/big-mustard-mama-chilisamen/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-big-mustard-mama/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/big-mustard-mama/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/big-mustard-mama-1",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/253-semi-big-mustard-mama.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/big-mustard-mama",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1800000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1200000,
+            1800000
+          ]
+        },
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → moutarde"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Rugueux et ridé"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité • agrume"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces • poudre"
+      },
+      "tags": [
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Louisiane, États-Unis."
+    },
+    "breeder": {
+      "fr": "Troy Primeaux"
+    }
+  },
+  "forms": [],
+  "sources": [
+    {
+      "title": "coqhot — fiche semence",
+      "url": "https://www.coqhot.com/shop/big-mustard-mama/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "chilibaron — fiche semence",
+      "url": "https://chilibaron.ch/produkt/big-mustard-mama-chilisamen/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "peperhof — fiche semence",
+      "url": "https://peperhof.be/product/zaden-big-mustard-mama/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "chililovers — fiche semence",
+      "url": "https://chililovers.nu/produkt/big-mustard-mama/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "passionpiment — fiche semence",
+      "url": "https://www.passionpiment.com/product-page/big-mustard-mama-1",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "diavolopiccante — fiche semence",
+      "url": "https://diavolopiccante.it/semi-peperoncino/253-semi-big-mustard-mama.html",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "gorol — fiche semence",
+      "url": "https://www.gorolchilli.cz/eshop/big-mustard-mama",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Big Yellow Mama — Tyler Farms",
+      "url": "https://www.tyler-farms.com/big-yellow-mama-pepper-seeds/",
+      "supports": [
+        "subtitle",
+        "tagline",
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species"
+      ]
+    }
+  ]
+}
