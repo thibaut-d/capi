@@ -41,8 +41,11 @@ function matches(q: string, name: string): 'exact' | 'near' | null {
   // (garder tous les mots plutôt que descendre sous deux caractères, cas « Pepper X ») : un tel mot
   // n'est jamais un candidat à l'approché mot à mot, sous peine de faire correspondre « reaper » à
   // « pepper » (deux substitutions, dans la tolérance d'un mot de six lettres) sans rapport avec la requête.
+  // Même raison pour la première lettre : une faute de frappe la garde presque toujours, alors que
+  // deux fautes sur un mot court rapprochent des mots sans lien (« reaper » et « paper » de Hot
+  // Paper Lantern). Le nom entier, lui, reste comparé sans cette condition plus haut.
   const meaningfulWords = nw.filter((w) => !STOP.has(w));
-  if (qw.length === 1 && q.length >= 3 && meaningfulWords.some((w) => w.startsWith(q) || (q.length >= 4 && editDistance(q, w) <= tolerance(q)))) return 'near';
+  if (qw.length === 1 && q.length >= 3 && meaningfulWords.some((w) => w.startsWith(q) || (q.length >= 4 && w[0] === q[0] && editDistance(q, w) <= tolerance(q)))) return 'near';
   return null;
 }
 

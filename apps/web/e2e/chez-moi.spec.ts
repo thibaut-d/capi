@@ -38,5 +38,8 @@ test('Lyon, force doux → fort, goût à partir de « Bon » : la liste se rang
   await axe(page);
   // Les onglets et le sommaire sont fixes : ils tomberaient au milieu d'une capture du contenu.
   await page.addStyleTag({ content: '.site-nav, .toc-sheet { visibility: hidden; }' });
-  await expect(page).toHaveScreenshot('chez-moi-lyon.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
+  // Écran visible seulement : la page entière s'allonge à chaque lot de fiches et cassait la
+  // capture sans que la mise en page ait changé (lots 5 et 6 de l'usine).
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await expect(page).toHaveScreenshot('chez-moi-lyon.png', { maxDiffPixelRatio: 0.02 });
 });

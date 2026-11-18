@@ -67,6 +67,12 @@ describe('searchVarieties', () => {
     expect(r.closest).toHaveLength(3);
     expect(r.closest[0]).toBe('carolina-reaper');
   });
+  it('un mot du nom à deux fautes ne correspond que s’il commence par la même lettre', () => {
+    const withLantern: SearchEntry[] = [...E, { id: 'hot-paper-lantern', kind: 'variety', names: ['Hot Paper Lantern'], aliases: [], forms: [], taste: 3 }];
+    expect(searchVarieties(withLantern, 'reaper').hits.map((h) => h.id)).toEqual(['carolina-reaper']);
+    expect(searchVarieties(withLantern, 'lanterm').hits.map((h) => h.id)).toEqual(['hot-paper-lantern']);
+    expect(ids('charapitta')).toContain('aji-charapita');
+  });
   it('requête vide ou d’une lettre : rien, sans erreur', () => {
     expect(searchVarieties(E, '').hits).toEqual([]);
     expect(searchVarieties(E, 'c').closest).toEqual([]);
