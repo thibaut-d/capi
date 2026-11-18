@@ -22,9 +22,10 @@ test('le catalogue montre 24 variétés, puis 24 de plus à la demande', async (
 test('filtres et recherche portent sur tout le catalogue, puis repartent du premier lot', async ({ page }) => {
   await page.goto('/fr/varietes/?voir=48', { waitUntil: 'networkidle' });
   await expect(page.locator(visibleCards)).toHaveCount(48);
-  await page.locator('.search-box input[type=search]').fill('reaper');
+  // « charapita » : une seule variété, quel que soit le nombre de fiches (voir search.spec.ts).
+  await page.locator('.search-box input[type=search]').fill('charapita');
   await expect(page.locator(visibleCards)).toHaveCount(1);
-  await expect(page.locator('[data-catalogue-source] [data-id="carolina-reaper"]')).toBeVisible();
+  await expect(page.locator('[data-catalogue-source] [data-id="aji-charapita"]')).toBeVisible();
   await expect(page.getByRole('button', { name: /de plus/ })).toHaveCount(0);
   await page.locator('.search-box input[type=search]').fill('');
   await expect(page.locator(visibleCards)).toHaveCount(24);

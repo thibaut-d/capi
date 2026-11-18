@@ -15,22 +15,35 @@ test('la barre de recherche est visible en haut de la page Variétés, sans déf
   await expect(page).toHaveScreenshot('varietes-barre.png', { maxDiffPixelRatio: 0.02 });
 });
 
-test('taper « reaper » sur la page Variétés ne laisse visible que Carolina Reaper, sans changer de page', async ({ page }) => {
+// Le catalogue grandit à chaque lot de fiches : un test ne compte jamais les résultats d'un mot
+// que plusieurs variétés partagent (« reaper » : Carolina, California, Jay's Pink…). « charapita »
+// ne désigne qu'une variété ; c'est elle qui sert aux comptes exacts et à la capture.
+test('taper « reaper » sur la page Variétés ne laisse visibles que des Reaper, sans changer de page', async ({ page }) => {
   await page.goto('/fr/varietes/');
   await page.getByTestId('search-input').fill('reaper');
   // Frappe temporisée (150 ms, spec § 3) : la grille se stabilise juste après.
-  await expect(page.locator('.vcard:not([hidden])')).toHaveCount(1);
-  await expect(page.locator('.vcard:not([hidden])').getByRole('heading', { name: 'Carolina Reaper', exact: true })).toBeVisible();
   // L'attribut ne suffit pas : une carte marquée hidden mais affichée par son CSS passait ce test.
-  await expect(page.locator('.vcard').filter({ hasText: 'Aji Charapita' })).toBeHidden();
+  // Attendre d'abord qu'une carte sans rapport disparaisse : la grille est alors filtrée.
+  await expect(page.locator('.vcard[data-id="aji-charapita"]')).toBeHidden();
+  const visible = page.locator('.vcard:not([hidden])');
+  await expect(page.locator('.vcard[data-id="carolina-reaper"]')).toBeVisible();
+  for (const name of await visible.getByRole('heading').allTextContents()) expect(name).toMatch(/reaper/i);
   await expect(page).toHaveURL(/\/fr\/varietes\/?$/);
-  await expect(page).toHaveScreenshot('varietes-reaper.png', { maxDiffPixelRatio: 0.02 });
+});
+
+test('taper « charapita » ne laisse visible qu’Aji Charapita', async ({ page }) => {
+  await page.goto('/fr/varietes/');
+  await page.getByTestId('search-input').fill('charapita');
+  await expect(page.locator('.vcard:not([hidden])')).toHaveCount(1);
+  await expect(page.locator('.vcard:not([hidden])').getByRole('heading', { name: 'Aji Charapita', exact: true })).toBeVisible();
+  await expect(page.locator('.vcard[data-id="carolina-reaper"]')).toBeHidden();
+  await expect(page).toHaveScreenshot('varietes-une-carte.png', { maxDiffPixelRatio: 0.02 });
 });
 
 test('vider le champ rend toutes les cartes visibles', async ({ page }) => {
   await page.goto('/fr/varietes/');
   const input = page.getByTestId('search-input');
-  await input.fill('reaper');
+  await input.fill('charapita');
   await expect(page.locator('.vcard:not([hidden])')).toHaveCount(1);
   await input.fill('');
   // La liste revient à son premier lot ; les autres viennent avec « Voir plus ».

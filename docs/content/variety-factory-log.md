@@ -228,3 +228,103 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   refs, jetons, build web et E2E verts
 - Progression validée : priorité 1, 127 / 382 fiches
 - Arrêt : non ; le lot 6 est complet
+
+## Lot 7 — 2026-11-18 — priorité 1
+
+- Fiches : aji-guyana, aji-norteno, antillais-caribbean, apricot-apple, bangalore-whippet-s-tail,
+  beaver-dam, big-red-mama, black-naga, black-scorpion-tongue, bonda-ma-jacques, brazilian-pumpkin,
+  california-reaper, chocolate-cherry, corbaci, count-dracula, criolla-sella, ganzo, goats-weed,
+  jays-pink-reaper-lemon, kashmiri (liste identique à `node scripts/variety-batches.mjs 20`)
+- Contrôle : à faire par la session principale (5ᵉ : bangalore-whippet-s-tail ; 15ᵉ : count-dracula).
+  Points à surveiller, déjà traités par la rédaction : toute plage qui combine deux sources est
+  marquée estimée `derived` avec sa raison (hauteurs, tailles de fruit, jours) ; chaque arôme est
+  repris d'une page lue
+- Semenciers écartés (page ouverte, autre variété) : seaspring « Pumpkin Habanero » (brazilian-pumpkin,
+  *C. chinense*, 73 000 SHU) ; seaspring et bjarnes « Apricot » (apricot-apple, habanero / *C. chinense*) ;
+  reddragon « Black Bhut x Naga Python » (black-naga) ; coqhot et reddragon « Candy Cane Chocolate
+  Cherry » (chocolate-cherry, autre dossier de priorité 2) ; baumaux « Piment Dracula » (count-dracula :
+  fruits de 18-22 cm, 3 000 SHU, autre variété) ; peperhof « Lemon Reaper Orange » et passionpiment
+  « Pink Reaper » (jays-pink-reaper-lemon, noms de parents ou de formes, non établis). Écartés faute
+  de pouvoir les vérifier (page sans description lisible) : bjarnes « Black Scorpion » (black-scorpion-tongue)
+  et bjarnes « Dracula » (count-dracula)
+- À relier (variante sans fiche parente) : aucune
+- Pages produit ouvertes : Tummelsta (aji-guyana, antillais-caribbean, apricot-apple, beaver-dam,
+  black-naga, black-scorpion-tongue, bonda-ma-jacques, brazilian-pumpkin, california-reaper,
+  chocolate-cherry, corbaci, count-dracula, criolla-sella, ganzo-peach, goats-weed, jays-x-pink-x-reaper-lemon,
+  kashmiri) ; Fatalii Seeds (aji-norteno, bangalore-whippets-tail, criolla-sella, ganzo-peach-f8) ;
+  The Hippy Seed Company (aji-guyana, criolla-sella ; antillais-caribbean : page introuvable, 404) ;
+  ChiliLovers (apricot-apple, black-naga, brazilian-pumpkin, black-cobra) ; Semi Strani, Red Dragon,
+  Peperhof, Gorol (big-red-mama ; gorol aussi chocolate-cherry et hrabe-dracula) ; Gorol non rouvert pour
+  les autres ; ChilliChump (brazilian-pumpkin, kashmiri-mirch) ; Reimer Seeds (chocolate-cherry,
+  lecture partielle) ; SeedWise Refining Fire Chiles (black-naga) ; Tyler Farms (california-reaper,
+  ganzo-peach, jays-pink-reaper-lemon) ; RHS, PepperScale (black-scorpion-tongue, count-dracula,
+  goats-weed/black-cobra), Chileplanet, Slow Food (non rouverte) ; Sea Spring et South Devon
+  (kashmiri), CoqHot (jays-pink-reaper-lemon). Ajoutées au sources.md : non (ce lot n'a pas touché
+  à `sources/` ; à reporter par une session qui tient ces fichiers). Non ouvertes : garden.org
+  (brazilian-pumpkin, 403 Cloudflare), Reddit (aji-norteno, criolla-sella ; contenu repris du
+  `sources.md`), Pepperworld (403), Wikipédia « List of Capsicum cultivars » (criolla-sella : pas
+  de ligne retrouvée, non citée)
+- Corrections apportées au brouillon mécanique après lecture des pages : apricot-apple (le brouillon
+  disait 1 500 SHU ; Tummelsta et ChiliLovers 500–1 500 → force 1 « Doux ») ; beaver-dam (Tummelsta
+  500–1 000, pas 1 000 → force 1) ; corbaci (Tummelsta 500–1 500, pas 1 500 → force 1) ; big-red-mama
+  (Peperhof 850 000–1 250 000, Gorol 1,2–1,5 million, DiavoloPiccante 1 million → force 4,5, pas 5) ;
+  black-naga (SeedWise 700 000–800 000 ajouté → force 4,5) ; bonda-ma-jacques (Chileplanet 200 000–300 000,
+  non vendeur, retenu comme plage ; Tummelsta 250 000–400 000 en réserve) ; brazilian-pumpkin
+  (le brouillon disait 5 000–73 000 : le 73 000 venait de la page « Pumpkin Habanero », retirée →
+  5 000–50 000) ; count-dracula (le brouillon disait 3 000–50 000 : le 3 000 venait d'une autre
+  variété, retiré → 5 000–30 000 selon PepperScale) ; ganzo (aucune force au brouillon ; 250 000–800 000
+  ajoutée, force 4) ; kashmiri et criolla-sella : force du brouillon conservée ; marché `common`
+  pour les vingt (le validateur)
+- Cas non tranchés : aji-guyana — hauteur (80-100 contre « plus d'un mètre ») et taille du fruit
+  (5-7 contre 12 cm) combinées en `derived` · antillais-caribbean — la page Hippy Seed du
+  `sources.md` renvoie 404 : « Antilles néerlandaises » non repris ; origine « Antilles, supposée
+  Yucatán » (Tummelsta) · big-red-mama — Gorol : le texte dit 1–1,3 million, l'en-tête 1,2–1,5 million ;
+  parenté « Naga Morich × Douglah » (Semi Strani, Red Dragon) contre « variante naturelle ou croisement »
+  (Gorol), stabilité retenue `unstable` · black-naga — taille du fruit contradictoire (énorme chez
+  SeedWise, 7 cm chez Tummelsta) : taille laissée absente, couleur « brun chocolat » · bonda-ma-jacques —
+  couleur mûre jaune doré (Chileplanet) contre orange (Tummelsta), taille du fruit absente ·
+  california-reaper — pêche (Tyler Farms) contre orange (Tummelsta) ; forme « red » reprise de
+  DiavoloPiccante (page non rouverte) ; année 2017 vendeur (Tummelsta) · ganzo — génération F5
+  (Tummelsta) contre F8 (Fatalii), SHU 250 000–400 000 (Tyler Farms) contre 500 000–800 000, difficulté
+  facile contre difficile · jays-pink-reaper-lemon — couleur mûre blanc crème (Tyler Farms, CoqHot) contre
+  violet profond (Tummelsta) · count-dracula — goût neutre (PepperScale) contre fruité-cerise (Tummelsta) ;
+  alias « Comte Dracula » non repris (dossier comte-dracula, priorité 3) · goats-weed — alias
+  « Acrata » non repris (dossier acrata) · big-red-mama — alias « Big Mama » non repris (partagé avec
+  big-mustard-mama) · criolla-sella et aji-norteno — des affirmations d'avis Reddit et Hot-Pain.de
+  reprises du `sources.md`, pages non rouvertes · aji-norteno — aucune force chiffrée (Fatalii :
+  échelle maison « medium »), pas de note de force
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 759 avertissements), lint,
+  typecheck, 564 tests, refs, jetons et build web verts ; E2E : 114 / 117, trois scénarios échouent
+  de façon déterministe (relancés seuls : même échec, pas intermittent) — `search.spec.ts:18`,
+  `search.spec.ts:30` et `show-more.spec.ts:22` attendent une seule carte pour « reaper » et en trouvent
+  trois (Carolina Reaper, California Reaper, Jay's Pink Reaper Lemon : deux nouvelles fiches du lot
+  contiennent légitimement le mot) ; aucun test ni référence modifié, à régler par la session
+  principale
+- Arrêt : non (aucun critère du § 3.3 déclenché avant contrôle)
+
+### Contrôle du lot 7 — 2026-11-18 — arrêté au contrôle
+
+- Contrôle initial : count-dracula (2 FAITS NON SOURCÉS, 0 ERREUR) — `fruit.shape` « cône
+  **dressé** » (aucune page ne dit que le fruit pousse dressé ; Gorol le dit « largement ovoïde ») et
+  `tips` « Plein soleil : le feuillage noircit mieux » (Tummelsta dit seulement « dark leaves absorb
+  heat efficiently, making the variety suitable for sunny locations » : causalité inversée) ;
+  bangalore-whippet-s-tail (0 sur la liste du § 3.2, mais 2 valeurs hors liste sans source :
+  `taste.sensation` « Chaleur franche, sans lutte », `plant.habit` « Dressé » ; et deux écarts de
+  règle du § 3.10 : `highlights` donne une taille, `selectedAt` manquant alors que
+  `refs/variety-selected-at.json` a Bangalore / zone 14 ; `stability: "unknown"` et deux faiblesses
+  « obtenteur non identifié », « aucune source indépendante » que l'écran calcule déjà)
+- Lecture retenue : les **deux** fiches de l'échantillon portent une valeur non sourcée présentée
+  comme un fait ; la liste du § 3.2 ne couvre ni `taste.sensation` ni `plant.habit`, mais la règle
+  « un trait sans source ne s'écrit pas » vaut pour tout champ. Le critère d'arrêt du § 3.3 s'applique
+- Cas récurrent (lot 6 de-arbol « herbacé », lot 7 « dressé » ×2, « sans lutte », « noircit
+  mieux ») : **les champs de texte descriptifs** (forme, port, sensation, arômes, conseils) sont
+  enjolivés au-delà de la source — un mot plausible ajouté à une description vraie. La notice ne
+  suffit pas sur ce cas : c'est elle qu'il faut corriger, et la liste du § 3.2 doit couvrir
+  `plant.habit` et `taste.sensation`
+- Fiches du lot non commitées, laissées dans l'arbre de travail ; aucun lot suivant avant
+  correction de la notice et nouveau contrôle
+- E2E : les trois scénarios « reaper » sont réécrits par la session principale pour ne plus compter
+  les résultats d'un mot que plusieurs variétés partagent (« charapita », une seule variété, sert
+  aux comptes exacts et à la capture) ; suite complète 118 / 118 avec et sans le lot
+- Progression validée inchangée : priorité 1, 127 / 382 fiches
+- Arrêt : oui
