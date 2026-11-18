@@ -126,8 +126,8 @@ consigne mot pour mot :
 > source de la fiche ne dit), ou « ERREUR » (la source dit autre chose), avec la citation. Ne corrige
 > rien.
 > 1. `chili.species` ; 2. `chili.scovilleShu` (range, basis, chaque `vendorRanges`) et `scores.heat`
-> (score, label = borne basse, grade D si vendor) ; 3. `plant.heightCm` ; 4. `fruit.sizeCm`,
-> `fruit.color`, `fruit.shape` ; 5. `taste.aromas`, `taste.uses` ; 6. chaque entrée de `traits`
+> (score, label = borne basse, grade D si vendor) ; 3. `plant.heightCm`, `plant.habit` ; 4. `fruit.sizeCm`,
+> `fruit.color`, `fruit.shape` ; 5. `taste.aromas`, `taste.sensation`, `taste.uses` ; 6. chaque entrée de `traits`
 > (valeur, `from` des jours, `basis` et `why` si estimée ; **aucune estimation d'espèce seule**) ;
 > 7. `market.stability`, `market.proprietary`, `market.breeder` ; 8. `aliases` et `forms` (aucun nom
 > qui a son propre dossier dans `docs/content/variety-ids.json`) ; 9. `lineage` (la fiche parente
@@ -135,7 +135,14 @@ consigne mot pour mot :
 > de mois) ; 11. `identity.origin`, `nameOrigin`, `breeder`, `selectedAt` ; 12. chaque `sources[].url`
 > figure dans le `sources.md`, dans une feuille « Relue : oui » qu'il cite, ou est une page produit de
 > `market.suppliers` ; 13. les six notes sont identiques à `packages/content/refs/scores/*.json`
-> (le validateur le vérifie aussi). Termine par : nombre de FAIT NON SOURCÉ, nombre d'ERREUR.
+> (le validateur le vérifie aussi). Pour les textes (points 3 à 5 et 10), **chaque mot qui porte une
+> information** doit se lire dans une source : une description vraie à laquelle s'ajoute un mot
+> plausible (« dressé », « herbacé ») est un FAIT NON SOURCÉ, comme un conseil qui tire une cause
+> que la source ne donne pas (REDACTION § 3.10). Signale aussi toute autre valeur de la fiche, hors
+> de cette liste, qu'aucune source ne dit. Termine par : nombre de FAIT NON SOURCÉ, nombre d'ERREUR.
+
+*(Liste étendue le 2026-11-19 à `plant.habit`, `taste.sensation` et au mot à mot des textes, après
+les contrôles des lots 6 et 7.)*
 
 Le rédacteur corrige toute ERREUR et tout FAIT NON SOURCÉ signalés **avant** le commit.
 

@@ -336,6 +336,18 @@ restantes sont dans [variety-factory-notes.md](variety-factory-notes.md). Si ton
   le `why` dit les deux.
 - Une hauteur, un port, une couleur, une taille, une forme ou un élément de goût sans source reste
   absent. N'écris plus de valeur de remplissage ni de texte « non décrit » : le rendu omet la ligne.
+- **Les textes descriptifs ne s'enjolivent pas** (`fruit.shape`, `plant.habit`, `taste.aromas`,
+  `taste.sensation`, `highlights`, `strengths`, `weaknesses`, `tips` ; règle du 2026-11-19, après
+  les contrôles des lots 6 et 7). **Chaque mot qui porte une information** se retrouve dans une
+  source de la fiche : la source dit « conique », tu écris « conique », pas « cône dressé » ; elle
+  dit « fruity with nutty undertones », tu n'ajoutes pas « herbacé ». Une description vraie à
+  laquelle s'ajoute un mot plausible est un **fait non sourcé**. Rien sur le port ou la sensation →
+  champ absent ; une plante haute qu'il faut tuteurer n'est pas pour autant « dressée ».
+- **Un conseil ne tire pas de cause que la source ne donne pas.** « Les feuilles sombres captent la
+  chaleur, variété pour endroit ensoleillé » ne devient pas « plein soleil : le feuillage noircit
+  mieux ». Reprends la consigne et sa raison telles qu'écrites, ou ne garde que la consigne.
+- **Vérification avant d'écrire la fiche :** pour chaque texte de la liste ci-dessus, garde la
+  citation d'où il vient (dans le brouillon, pas dans le JSON). Un mot sans citation, tu l'enlèves.
 
 **Les jours à maturité.** « Après repiquage » → `transplant` ; « après semis » → `sowing`, jamais
 converti à la main ; **base non dite** → `transplant`, estimé `vendor`, `why` « base non dite ; les
