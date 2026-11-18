@@ -1,0 +1,194 @@
+{
+  "id": "zimbabwe",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Zimbabwe Black",
+    "en": "Zimbabwe Black"
+  },
+  "highlights": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Feuillage, tiges et fleurs pourpre foncé"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "19 400 SHU annoncés (Sea Spring Seeds)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Touffu, abondant"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Feuillage, tiges et fleurs pourpre foncé"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet → rouge"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "≈ 2,5 cm de long, 7 mm de large"
+      },
+      "range": [
+        2.5,
+        2.5
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Minuscule, pointu"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Épice fraîche ou séchée"
+      },
+      "tags": [
+        "fresh",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "potMinL": {
+      "value": 1,
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« pots de 1 à 7,5 L » annoncé par Sea Spring Seeds ; aucune observation de culture en pot"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources (le nom évoque le Zimbabwe)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/zimbabwe-black-chilli-seed/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/zimbabwe-black-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/zimbabwe-black-chilli",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainesdefolie",
+        "role": "reseller",
+        "url": "https://grainesdefolie.com/piments/3694-4712-piment-zimbabwe-black-bio.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        19400,
+        19400
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            19400,
+            19400
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Zimbabwe Black (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/zimbabwe-black-chilli-seed/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste.uses",
+        "traits.potMinL",
+        "plant.decorative",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Zimbabwe Black (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/zimbabwe-black-chilli",
+      "supports": [
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Zimbabwe Black (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/zimbabwe-black-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Zimbabwe Black (Graines de Folie)",
+      "url": "https://grainesdefolie.com/piments/3694-4712-piment-zimbabwe-black-bio.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

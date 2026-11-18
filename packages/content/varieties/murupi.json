@@ -1,0 +1,303 @@
+{
+  "id": "murupi",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Murupi",
+    "en": "Murupi"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Le piment du tucupi et du tacacá amazoniens"
+      }
+    }
+  ],
+  "aliases": [
+    "Murupi Amarela"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "60 000 – 350 000 SHU annoncés (Tummelsta Chili, CoqHot)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "jamais mesurés ; Tummelsta affiche 150 000 en titre et dit que la force varie d'un fruit à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        120
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili annonce ≈ 60 cm et CoqHot 60-120 cm : fourchette réunie, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair → blanc-jaune"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Irrégulier, ridé, pendant"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Agrumes • lime • pamplemousse • tropical"
+      },
+      "tags": [
+        "citrus",
+        "tropical"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur qui monte peu à peu"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, en sauce (tucupi), poudre, ceviche"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        100,
+        150
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (« 100-150 jours », Tummelsta Chili)"
+      }
+    }
+  },
+  "tips": [
+    {
+      "icon": "droplet",
+      "text": {
+        "fr": "Garde l'air humide : brumise les feuilles"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Goûte chaque fruit à la cueillette : la force varie"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Étête à 15-20 cm pour ramifier"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Amazonie brésilienne (Pará, Amazonas)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/murupi/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/murupi-amarela/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/murupi-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/murupi/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainesdefolie",
+        "role": "reseller",
+        "url": "https://grainesdefolie.com/piments/3804-4964-piment-murupi-amarela-bio.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/murupi-boa-vista",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/purple-murupi-chilli-seeds/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "forms": [
+    {
+      "name": "Murupi Purple",
+      "color": "purple",
+      "suppliers": [
+        "tummelsta",
+        "svenskafron"
+      ]
+    },
+    {
+      "name": "Murupi Amarela",
+      "color": "yellow",
+      "suppliers": [
+        "coqhot"
+      ]
+    }
+  ],
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        60000,
+        350000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            60000,
+            350000
+          ]
+        },
+        {
+          "supplierId": "coqhot",
+          "range": [
+            100000,
+            150000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Ardosa, picante ou suave : saiba a diferença entre sete pimentas populares na região (Portal Amazônia)",
+      "url": "https://portalamazonia.com/gastronomia/ardosa-picante-ou-suave-saiba-a-diferenca-entre-sete-pimentas-populares-na-regiao/",
+      "supports": [
+        "identity",
+        "highlights",
+        "taste.uses"
+      ]
+    },
+    {
+      "title": "Murupi (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/murupi/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "tips",
+        "identity",
+        "forms",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Murupi (CoqHot)",
+      "url": "https://www.coqhot.com/shop/murupi-amarela/",
+      "supports": [
+        "plant",
+        "forms",
+        "chili.scovilleShu",
+        "market"
+      ]
+    },
+    {
+      "title": "Murupi (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/murupi-chilisamen-2/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Murupi (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/murupi/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Murupi (Graines de Folie)",
+      "url": "https://grainesdefolie.com/piments/3804-4964-piment-murupi-amarela-bio.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Murupi (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/murupi-boa-vista",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Murupi (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/purple-murupi-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

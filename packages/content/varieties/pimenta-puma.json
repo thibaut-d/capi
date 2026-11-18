@@ -1,0 +1,313 @@
+{
+  "id": "pimenta-puma",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pimenta Puma",
+    "en": "Pimenta Puma"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Croisement italien : Pimenta da Neyde × Golden Habanero"
+      }
+    }
+  ],
+  "aliases": [
+    "Puma",
+    "Pimenta Puma Gold",
+    "Pimenta Puma Yellow"
+  ],
+  "related": [
+    "pimenta-da-neyde"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "150 000 – 400 000 SHU annoncés (Tummelsta Chili, DiavoloPiccante, Ferme du Bois Taillis, Pepper Johnny's)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "jamais mesurés ; ils divergent d'un vendeur à l'autre (Tummelsta affiche 250 000 en titre)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 60-80 cm » annoncé par Tummelsta Chili ; Pepper Johnny's parle d'un plant « grand et touffu » ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Touffu, feuillage sombre"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet → bronze → jaune-orangé"
+      },
+      "tags": [
+        "yellow",
+        "orange"
+      ],
+      "sequence": [
+        "purple",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "6 – 7 cm"
+      },
+      "range": [
+        6,
+        7
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé, dressé"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité • tropical, esprit habanero"
+      },
+      "tags": [
+        "fruity",
+        "tropical"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur qui monte en 15 à 30 secondes"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsa, sauces, frais ou cuit"
+      },
+      "tags": [
+        "sauce",
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (« 90-120 jours », Tummelsta Chili)"
+      }
+    }
+  },
+  "tips": [
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Serre conseillée en climat tempéré : nuits au-dessus de 15 °C"
+      }
+    },
+    {
+      "icon": "droplet",
+      "text": {
+        "fr": "Arrose régulièrement, sans excès : les racines pourrissent"
+      }
+    },
+    {
+      "icon": "timer",
+      "text": {
+        "fr": "Sème à 25-30 °C sur tapis chauffant, levée en 7 à 14 jours"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Italie : croisement présumé de Pimenta da Neyde et de Golden Habanero"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/pimenta-puma/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/pimenta-puma-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-pimenta-puma/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 22
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/pimenta-puma/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/pimenta-puma-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1719-semi-pimenta-puma.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/16497648/piment-puma-graines",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        150000,
+        400000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            150000,
+            400000
+          ]
+        },
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            400000,
+            400000
+          ]
+        },
+        {
+          "supplierId": "boistaillis",
+          "range": [
+            250000,
+            250000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pimenta Puma (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/pimenta-puma/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "tips",
+        "identity",
+        "aliases",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Pimenta Puma (Pepper Johnny's)",
+      "url": "https://pepperjohnny.com/product/pimenta-puma",
+      "supports": [
+        "identity",
+        "related",
+        "highlights",
+        "chili.species",
+        "chili.scovilleShu"
+      ]
+    },
+    {
+      "title": "Pimenta Puma (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/pimenta-puma-chilisamen-2/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Pimenta Puma (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-pimenta-puma/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Pimenta Puma (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/pimenta-puma/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Pimenta Puma (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/pimenta-puma-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Pimenta Puma (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1719-semi-pimenta-puma.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Pimenta Puma (Ferme du Bois Taillis)",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/16497648/piment-puma-graines",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -160,3 +160,71 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   `main`, masqué en CI par `retries: 1`, sans lien avec le lot ; traité à part
 - Progression validée : priorité 1, 107 / 382 fiches
 - Arrêt levé : oui ; le lot 5 est complet
+
+## Lot 6 — 2026-11-18 — priorité 1
+
+- Fiches : cheiro-roxa, cherry-bomb, citron, coyote-zan, de-arbol, dragons-breath, filius-blue,
+  hot-paper-lantern, jays-peach-ghost-scorpion, lombardo, mattapeno, murupi, numex-primavera,
+  pimenta-puma, satans-kiss, trinidad-perfume, zimbabwe, 7-pot-jonah, aji-crystal, aji-dulce
+- Contrôle initial : de-arbol (2 FAITS NON SOURCÉS, 0 ERREUR), satans-kiss (0 FAIT NON SOURCÉ,
+  0 ERREUR) ; une seule fiche de l'échantillon fautive, le critère d'arrêt du § 3.3 ne s'applique pas
+- De-arbol : « herbacé » (tag `vegetal`) n'est dans aucune source → arômes « fruité, pointe de
+  noisette, légèrement fumé » (Tummelsta « fruity with light nutty undertones », ChiliLovers « smoky
+  and dry undertones ») ; taille 5–10 cm combinant Wikipédia (5–7,5) et Tummelsta (8–10) → marquée
+  estimée `derived` avec sa raison. Le contrôleur note aussi que la feuille Wikipédia du `sources.md`
+  prête à l'article des phrases qu'il ne contient plus (goût, Jalisco, usages) : à corriger par une
+  session qui tient `sources/`
+- Réserves sans faute relevées sur satans-kiss : hauteur 40 cm chez Rühlemann's contre 90–120 cm
+  retenus ; taille 2,7–5 cm combinant trois vendeurs, non marquée (même cas que de-arbol, et
+  aji-crystal porte aussi une taille nue) — la notice gagnerait un rappel sur `fruit.sizeCm`
+- Contre-contrôle : de-arbol corrigée selon les citations du contrôleur, validation de contenu
+  relancée (0 erreur, 0 valeur sans provenance)
+- Semenciers écartés : bjarnes (citron : « Aji Lemon », *C. baccatum*, autre lignée) ;
+  boutiquevegetale (citron : « Citrus sudachi ») ; boistaillis (coyote-zan : « Coyote Purple cream »,
+  nom différent, non ouvert) ; bjarnes (de-arbol : « De Arbol Blood », même lignée non établie) ;
+  gorol (dragons-breath : « Dragon's Breath Stinger », non établi) ; gorol (jays-peach-ghost-scorpion :
+  « Peach Ghost Jammi », non établi) ; reddragon (lombardo : « Pepperoni Lombardo », autre dossier
+  peperoni-lombardo) ; engrainetoi (lombardo : « Sigaretta biondo », non établi) ; bjarnes
+  (satans-kiss : « Peber - Tondo Piccante », page sans description, rattachement « sous réserve ») ;
+  tummelsta et svenskafron (zimbabwe : pages « Zimbabwe Bird », *C. frutescens*, autre dossier) et
+  chililovers (zimbabwe : page « Zimbabwe Red Devil », 50 000–75 000 SHU, autre dossier)
+- À relier (variante sans fiche parente) : aucune
+- Pages produit ouvertes : Tummelsta (cheiro-roxa, cherry-bomb, citron, coyote-teeth, de-arbol,
+  filius-blue, hot-paper-lantern, lombardo, mattapeno, murupi, aji-dulce-amarillo, 7-pot-jonah,
+  pimenta-puma) ; ChiliLovers (lombardo, numex-primavera, zimbabwe-red-devil) ; Fatalii Seeds
+  (numex-primavera) ; CoqHot (murupi-amarela, trinidad-perfume-2) ; Ferme du Bois Taillis
+  (aji-crystal, pimenta-puma) ; Victoriana (satans-kiss) — ajoutées au sources.md : non (ce lot n'a
+  pas touché à `sources/` ; les lectures sont à reporter par une session qui tient ces fichiers).
+  Non ouvertes, HTTP 429 du proxy local : South Devon (cherry-bomb), Bjarne's (numex-primavera)
+- Corrections apportées au brouillon mécanique après lecture des pages : lombardo (le brouillon
+  disait 1 000 SHU ; Tummelsta 500–1 000, ChiliLovers 100–1 000 → force 1 « Doux ») ;
+  hot-paper-lantern (Tummelsta 150 000–450 000, pas 250 000) ; numex-primavera (ChiliLovers ne donne
+  aucun chiffre, retiré ; plage d'obtenteur NMSU 8 500 → force 2) ; 7-pot-jonah (plage KnowThePepper
+  800 000–1 200 000 → force 4,5, pas 5) ; de-arbol (URL Tummelsta de la page « De Arbol », pas
+  « Cola de Rata » à 10 000–50 000) ; cherry-bomb (valeur South Devon 6 000 non vérifiée, retirée) ;
+  force ajoutée pour trinidad-perfume (0–500) et aji-dulce (0–1 000) ; marché `common` pour les
+  vingt (le validateur)
+- Cas non tranchés : aji-dulce — le dossier s'intitule « rouge, Venezuela » mais les vendeurs vendent
+  Amarillo / Puerto Rico / Sol ; les dossiers aji-dulce-amarillo et aji-cachucha existent, donc non
+  repris en alias ; la couleur du fruit reste absente ; la force vient de la page Amarillo de
+  Tummelsta · aji-crystal — le dossier aji-cristal (priorité 1) est probablement la même variété
+  (fusion à trancher) ; alias « Aji Cristal » non repris · satans-kiss — Sea Spring (« Hot Cherry »)
+  annonce 6 000 SHU contre 40 000–50 000 ailleurs ; le dossier bacio-di-satana (priorité 3) existe
+  · hot-paper-lantern — alias « Paper Lantern » (Sea Spring) non vérifié ; Tummelsta dit Pérou,
+  Johnny's dit États-Unis (origine retenue : Johnny's) · dragons-breath — 2 480 000 SHU est un test
+  non officiel, jamais reconnu par Guinness ; fiche pauvre (aucune source ne décrit la plante) ·
+  numex-primavera — NMSU 8 500 SHU contre Gorol ≈ 1 000 SHU · pimenta-puma — la fiche Ferme du Bois
+  Taillis se contredit sur la couleur du fruit (jaune/doré/brun contre violet → rouge) ; la page
+  Tummelsta « Gold » (100 000–200 000) n'est pas reprise · zimbabwe — espèce *annuum* retenue (Bjarne's),
+  origine non documentée
+- E2E : 113 / 117 ; quatre scénarios échouent à cause de l'allongement du catalogue, aucun test ni
+  référence modifié : `chez-moi.spec.ts:21` (capture `chez-moi-lyon`, 7 915 → 8 397 px de haut) ;
+  `search.spec.ts:18` et `search.spec.ts:30` et `show-more.spec.ts:22` (« reaper » ressort vraisemblablement aussi Hot
+  Paper Lantern : « paper » est à une faute de « reaper » dans la recherche approchée)
+- E2E réglé par la session principale, sans toucher aux fiches : la recherche approchée mot à mot
+  exige désormais la même première lettre (« reaper » ne trouve plus « paper ») ; la capture
+  `chez-moi-lyon` se limite à l'écran visible au lieu de la page entière. Suite complète 117 / 117
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance), lint, typecheck, tests,
+  refs, jetons, build web et E2E verts
+- Progression validée : priorité 1, 127 / 382 fiches
+- Arrêt : non ; le lot 6 est complet

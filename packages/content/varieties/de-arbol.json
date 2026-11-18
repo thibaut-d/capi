@@ -1,0 +1,301 @@
+{
+  "id": "de-arbol",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Chile de árbol",
+    "en": "Chile de árbol"
+  },
+  "highlights": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Séché, il garde sa couleur rouge vif"
+      }
+    }
+  ],
+  "aliases": [
+    "De Arbol",
+    "Chile de Arbol",
+    "Cola de Rata"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "15 000 – 30 000 SHU annoncés (Wikipédia, Tummelsta Chili)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "jamais mesurés ; ChiliLovers annonce 50 000 – 65 000, chiffre isolé"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 80-120 cm » annoncé par Tummelsta Chili ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Dressé, presque en arbre"
+      },
+      "tag": "upright"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge vif"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 – 10 cm"
+      },
+      "range": [
+        5,
+        10
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Deux chiffres combinés : 5 à 7,5 cm selon Wikipédia, 8 à 10 cm chez Tummelsta."
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Long, fin, pointu"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, pointe de noisette • légèrement fumé"
+      },
+      "tags": [
+        "fruity",
+        "nutty",
+        "smoky"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur franche et directe"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsa rôtie, huile, poudre, séché"
+      },
+      "tags": [
+        "sauce",
+        "oil",
+        "powder",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (« 90-120 jours », Tummelsta Chili)"
+      }
+    }
+  },
+  "tips": [
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Étête à 15-20 cm pour ramifier"
+      }
+    },
+    {
+      "icon": "droplet",
+      "text": {
+        "fr": "Garde le sol humide, jamais détrempé"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Plante dehors quand les nuits dépassent 10 °C"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Mexique (Jalisco)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/de-arbol/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/chile-de-arbol-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/de-arbol/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/chile-de-arbol-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/250-semi-chile-de-arbol.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "ruhlemanns",
+        "role": "producer",
+        "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/chili-de-arbol-saatgut",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        15000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            15000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            50000,
+            65000
+          ]
+        },
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            25000,
+            25000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chile de árbol (Wikipédia, anglais)",
+      "url": "https://en.wikipedia.org/wiki/Chile_de_%C3%A1rbol",
+      "supports": [
+        "identity",
+        "fruit",
+        "taste",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Chile de árbol (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/de-arbol/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "tips",
+        "identity",
+        "chili.scovilleShu",
+        "market"
+      ]
+    },
+    {
+      "title": "Chile de árbol (ChiliLovers.nu (Heat & Smoke AB))",
+      "url": "https://chililovers.nu/produkt/chile-de-arbol-2/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chile de árbol (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/de-arbol/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chile de árbol (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/chile-de-arbol-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chile de árbol (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/250-semi-chile-de-arbol.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chile de árbol (Rühlemann's)",
+      "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/chili-de-arbol-saatgut",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "id": "coyote-zan",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Coyote Zan",
+    "en": "Coyote Zan"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Des petits fruits blancs en « dents de coyote »"
+      }
+    }
+  ],
+  "aliases": [
+    "Coyote Teeth",
+    "Cojote Zan",
+    "Coyote Zan White",
+    "Cojote Zan White"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "60 000 – 100 000 SHU annoncés (Tummelsta Chili, The Hippy Seed Company)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "jamais mesurés ; DiavoloPiccante annonce 200 000, chiffre isolé"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        70
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili annonce ≈ 60 cm et The Hippy Seed Company ≈ 70 cm : fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact, en parasol"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair → blanc crème"
+      },
+      "tags": [
+        "white"
+      ],
+      "sequence": [
+        "green",
+        "white"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2 – 4 cm"
+      },
+      "range": [
+        2,
+        4
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "En larme, dressé"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Chinense léger • agrumes"
+      },
+      "tags": [
+        "citrus",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur qui s'attarde"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsa, flocons, poudre, sautés"
+      },
+      "tags": [
+        "sauce",
+        "flakes",
+        "powder",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        90
+      ],
+      "from": "sowing",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« au moins 90 jours depuis le semis » annoncé par Tummelsta Chili"
+      }
+    }
+  },
+  "tips": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Cultive-le en pot, sur un rebord ou un balcon"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Étête à 15-20 cm pour ramifier"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Garde-le au-dessus de 15 °C, sorti quand les nuits dépassent 10 °C"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Brésil"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/coyote-teeth/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/coyote-zan-white/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/coyote-zan-white-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/coyote-teeth/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/coyote-zan-white-c-chinense",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1083-semi-cojote-zan-white.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "forms": [
+    {
+      "name": "Cojote Zan Yellow",
+      "color": "yellow",
+      "suppliers": [
+        "diavolopiccante"
+      ]
+    }
+  ],
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        60000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            60000,
+            100000
+          ]
+        },
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            200000,
+            200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Coyote Zan (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/coyote-teeth/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "tips",
+        "identity",
+        "aliases",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Coyote Zan (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1083-semi-cojote-zan-white.html",
+      "supports": [
+        "forms",
+        "chili.scovilleShu",
+        "market"
+      ]
+    },
+    {
+      "title": "Coyote Zan White Pepper (The Hippy Seed Company)",
+      "url": "https://thehippyseedcompany.com/product/coyote-zan-white-pepper/",
+      "supports": [
+        "identity",
+        "plant",
+        "fruit",
+        "taste.aromas",
+        "chili.species",
+        "chili.scovilleShu"
+      ]
+    },
+    {
+      "title": "Coyote Zan (CoqHot)",
+      "url": "https://www.coqhot.com/shop/coyote-zan-white/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Coyote Zan (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/coyote-zan-white-chilisamen-2/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Coyote Zan (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/coyote-teeth/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Coyote Zan (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/coyote-zan-white-c-chinense",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

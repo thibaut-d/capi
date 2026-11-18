@@ -1,0 +1,309 @@
+{
+  "id": "filius-blue",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Filius Blue",
+    "en": "Filius Blue"
+  },
+  "highlights": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Un plant ornemental qui se mange"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU annoncés (Tummelsta Chili, ChiliLovers.nu)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "jamais mesurés ; Baker Creek juge le piquant proche du cayenne et dit qu'il peut croître avec la maturité"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        20,
+        45
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "FloraFinder dit « jusqu'à 45 cm » et Tummelsta Chili 20-45 cm : fourchette de ces deux sources, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact, très ramifié"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fruits bleu-violet qui rougissent"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Bleu-violet → orange → rouge"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "1,3 – 2,5 cm"
+      },
+      "range": [
+        1.3,
+        2.5
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Ovale à conique, brillant"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur sentie tout de suite sur la langue"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Ornemental ; salsa, garniture, poudre colorée"
+      },
+      "tags": [
+        "ornamental",
+        "fresh",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        120
+      ],
+      "from": "sowing",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 90-120 jours depuis le semis » annoncé par Tummelsta Chili ; Baker Creek annonce 80-90 jours, base non dite"
+      }
+    }
+  },
+  "tips": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Garde-le sur un rebord ensoleillé, sans serre"
+      }
+    },
+    {
+      "icon": "droplet",
+      "text": {
+        "fr": "Évite le sol détrempé"
+      }
+    },
+    {
+      "icon": "timer",
+      "text": {
+        "fr": "Sème à 21-27 °C, levée en 7 à 14 jours"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Mexique (origine supposée)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/filius-blue/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/filius-blue/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/filius-blue-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/filius-blue-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/filius-blue/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/filius-blue-c-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/filius-blue-chili-seeds/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            40000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Capsicum annuum 'Filius Blue' (FloraFinder)",
+      "url": "https://florafinder.org/Species/Capsicum_annuum_Filius_Blue.php",
+      "supports": [
+        "identity",
+        "highlights",
+        "plant",
+        "fruit"
+      ]
+    },
+    {
+      "title": "Filius Blue Hot Pepper Seeds (Baker Creek)",
+      "url": "https://www.rareseeds.com/pepper-hot-filius-blue",
+      "supports": [
+        "chili.species",
+        "chili.scovilleShu",
+        "plant.decorative"
+      ]
+    },
+    {
+      "title": "Filius Blue (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/filius-blue/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "tips",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Filius Blue (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/filius-blue/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Filius Blue (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/filius-blue-chilisamen-2/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Filius Blue (ChiliLovers.nu (Heat & Smoke AB))",
+      "url": "https://chililovers.nu/produkt/filius-blue-2/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Filius Blue (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/filius-blue/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Filius Blue (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/filius-blue-c-annuum",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Filius Blue (Pepperworld Hot Shop)",
+      "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/filius-blue-chili-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

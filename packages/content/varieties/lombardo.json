@@ -1,0 +1,272 @@
+{
+  "id": "lombardo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Lombardo",
+    "en": "Lombardo"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Le piment doux des antipasti lombards"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "100 – 1 000 SHU annoncés (Tummelsta Chili, ChiliLovers.nu)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "jamais mesurés ; Tummelsta affiche 750 en titre et 500 – 1 000 dans le texte, ChiliLovers « environ 100 – 1 000 »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili annonce 60-80 cm et ChiliLovers.nu 70-90 cm : fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Semi-déterminé, branches solides"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "12 – 15 cm"
+      },
+      "range": [
+        12,
+        15
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Long, fin, un peu courbe"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucré • fruité • herbacé"
+      },
+      "tags": [
+        "sweet",
+        "fruity",
+        "herbal"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Piquant discret, en retrait"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Grillé, salade, antipasti, soupe"
+      },
+      "tags": [
+        "cooked",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        70
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (« 70 jours », Tummelsta Chili)"
+      }
+    }
+  },
+  "tips": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Cultive-le dehors, au soleil abrité : pas de serre"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Il supporte le frais mieux que beaucoup de piments"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Donne un engrais toutes les deux semaines"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Lombardie, Italie (variété traditionnelle)"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Italie du Nord"
+      },
+      "refCity": "Milan",
+      "zone": 2
+    }
+  },
+  "market": {
+    "stability": "landrace",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/lombardo/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/lombardo-chilisamen/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/lombardo/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/lombardo/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/lombardo-c-annuum",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        100,
+        1000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            500,
+            1000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            100,
+            1000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Lombardo (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/lombardo/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "tips",
+        "identity",
+        "market.stability",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Lombardo (ChiliLovers.nu (Heat & Smoke AB))",
+      "url": "https://chililovers.nu/produkt/lombardo/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste.aromas",
+        "chili.scovilleShu",
+        "market"
+      ]
+    },
+    {
+      "title": "Lombardo (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/lombardo-chilisamen/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Lombardo (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/lombardo/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Lombardo (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/lombardo-c-annuum",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

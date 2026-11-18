@@ -1,0 +1,249 @@
+{
+  "id": "aji-dulce",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ají dulce",
+    "en": "Aji Dulce"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Le piment doux du sofrito"
+      }
+    }
+  ],
+  "aliases": [
+    "Aji Dulce",
+    "Aji Dulce Yellow",
+    "Aji Dulce Puerto Rico",
+    "Aji Dulce Sol",
+    "Ajicito",
+    "Ají gustoso"
+  ],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 4,
+      "label": {
+        "fr": "Très bon"
+      },
+      "why": {
+        "fr": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Reddit r/HotPeppers)"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 1 000 SHU annoncés (Tummelsta Chili)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Wikipédia dit seulement « beaucoup plus doux » qu'un habanero"
+      },
+      "estimated": false
+    },
+    "ease": {
+      "score": 2,
+      "label": {
+        "fr": "Délicat"
+      },
+      "why": {
+        "fr": "2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Hot-Pain.de (forum)) −1"
+      },
+      "grade": "C",
+      "caveat": {
+        "fr": "un seul témoignage indépendant (Hot-Pain.de (forum)) ; ce qui peut mal tourner : napoli (flop 2020) : Aji Dulce Rojo — super langsames Wachstum"
+      },
+      "estimated": false
+    },
+    "smallContainer": {
+      "score": 3,
+      "label": {
+        "fr": "Pot moyen ~"
+      },
+      "why": {
+        "fr": "3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (chinense, fruits small)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété"
+      },
+      "estimated": false
+    },
+    "pruning": {
+      "score": 3,
+      "label": {
+        "fr": "Tolère la coupe ~"
+      },
+      "why": {
+        "fr": "3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits small)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fumé, bien plus doux qu'un habanero"
+      },
+      "tags": [
+        "smoky"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Peu ou pas de piquant"
+      }
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Caraïbes et Amérique latine (Cuba, Jamaïque, Porto Rico, République dominicaine, Venezuela)"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Venezuela"
+      },
+      "refCity": "Caracas",
+      "zone": 14
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/aji-dulce-amarillo/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/aji-dulce-puerto-rico/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/aji-dulce-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/aji-dulce-c-chinense",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/aji-dulce-amarillo",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-aji-dulce-sol/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        0,
+        1000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            0,
+            1000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Ají dulce (Wikipédia, anglais)",
+      "url": "https://en.wikipedia.org/wiki/Aj%C3%AD_dulce",
+      "supports": [
+        "identity",
+        "aliases",
+        "taste",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Ají dulce (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/aji-dulce-amarillo/",
+      "supports": [
+        "plant",
+        "highlights",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Ají dulce (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aji-dulce-puerto-rico/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Ají dulce (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/aji-dulce-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Ají dulce (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/aji-dulce-c-chinense",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Ají dulce (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/aji-dulce-amarillo",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Ají dulce (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-aji-dulce-sol/",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

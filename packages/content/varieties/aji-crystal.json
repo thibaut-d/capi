@@ -1,0 +1,244 @@
+{
+  "id": "aji-crystal",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ají Crystal",
+    "en": "Aji Crystal"
+  },
+  "highlights": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Un des premiers ajís à fructifier, saison longue"
+      }
+    }
+  ],
+  "aliases": [
+    "Aji Crystal"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "23 000 – 50 000 SHU annoncés (Sea Spring Seeds, South Devon Chilli Farm, Ferme du Bois Taillis, The Hippy Seed Company)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        120
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "The Hippy Seed Company annonce 60-90 cm et la Ferme du Bois Taillis 80 cm à 1,20 m : fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnant, ramifié"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair → jaune pâle → rouge vif"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "≈ 10 cm"
+      },
+      "range": [
+        10,
+        10
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Pendant, allongé"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Agrumes"
+      },
+      "tags": [
+        "citrus"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Curicó, Chili"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/aji-crystal-chilli-seed/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 48
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/aji-crystal-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/aji-crystal-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/aji-crystal-chilli-seeds-copy",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainesdefolie",
+        "role": "reseller",
+        "url": "https://grainesdefolie.com/piments/3280-3348-piment-aji-crystal-bio.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/20556743/piment-aji-crystal",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        23000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            23000,
+            23000
+          ]
+        },
+        {
+          "supplierId": "southdevon",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "boistaillis",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Ají Crystal (Ferme du Bois Taillis)",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/20556743/piment-aji-crystal",
+      "supports": [
+        "plant",
+        "fruit",
+        "chili.species",
+        "chili.scovilleShu",
+        "market"
+      ]
+    },
+    {
+      "title": "Aji Crystal Chilli (The Hippy Seed Company)",
+      "url": "https://thehippyseedcompany.com/product/aji-crystal-chilli/",
+      "supports": [
+        "identity",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Ají Crystal (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/aji-crystal-chilli-seed/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Ají Crystal (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/aji-crystal-chilisamen-2/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Ají Crystal (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/aji-crystal-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Ají Crystal (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/aji-crystal-chilli-seeds-copy",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Ají Crystal (Graines de Folie)",
+      "url": "https://grainesdefolie.com/piments/3280-3348-piment-aji-crystal-bio.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

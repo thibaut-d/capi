@@ -1,0 +1,227 @@
+{
+  "id": "jays-peach-ghost-scorpion",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Jay's Peach Ghost Scorpion",
+    "en": "Jay's Peach Ghost Scorpion"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un croisement accidentel : ghost pepper × Trinidad Scorpion"
+      }
+    }
+  ],
+  "aliases": [
+    "Jays Peach Ghost Scorpion"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "≈ 1 000 000 SHU (Pepper Geek) ; vendeurs de 800 000 à 1 200 000"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "jamais mesurés : Pepper Geek donne « environ 1 000 000 », les vendeurs de 800 000 à 1 200 000"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Grand, touffu, très productif"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair → pêche"
+      },
+      "tags": [
+        "peach"
+      ],
+      "sequence": [
+        "green",
+        "peach"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 – 9 cm"
+      },
+      "range": [
+        5,
+        9
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Ridé, à dard"
+      },
+      "tags": [
+        "wrinkled",
+        "scorpionTail"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité • légèrement floral"
+      },
+      "tags": [
+        "fruity",
+        "floral"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "La brûlure suit vite"
+      }
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Pennsylvanie, États-Unis : croisement accidentel repéré vers 2010 par Jay Weaver, Meadow View Farm (Bowers), puis stabilisé par sélection de graines"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/jays-peach-ghost-scorpion-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-jays-peach-ghost-scorpion/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/jays-peach-ghost-scorpion/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/jays-peach-ghost-scorpion-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/jays-peach-ghost-scorpion-chilli-seeds",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/jays-peach-ghost-scorpion-c-chinense",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1000000,
+            1200000
+          ]
+        },
+        {
+          "supplierId": "southdevon",
+          "range": [
+            800000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Jay's Peach Ghost Scorpion Pepper — Who Is Jay, Anyway? (Pepper Geek)",
+      "url": "https://peppergeek.com/jays-peach-ghost-scorpion-pepper/",
+      "supports": [
+        "identity",
+        "highlights",
+        "plant.habit",
+        "fruit",
+        "taste",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Jay's Peach Ghost Scorpion (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/jays-peach-ghost-scorpion-chilisamen-2/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Jay's Peach Ghost Scorpion (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-jays-peach-ghost-scorpion/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Jay's Peach Ghost Scorpion (ChiliLovers.nu (Heat & Smoke AB))",
+      "url": "https://chililovers.nu/produkt/jays-peach-ghost-scorpion/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Jay's Peach Ghost Scorpion (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/jays-peach-ghost-scorpion-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Jay's Peach Ghost Scorpion (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/jays-peach-ghost-scorpion-chilli-seeds",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Jay's Peach Ghost Scorpion (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/jays-peach-ghost-scorpion-c-chinense",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "numex-primavera",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "NuMex Primavera",
+    "en": "NuMex Primavera"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Un jalapeño doux, obtenu par l'université du Nouveau-Mexique"
+      }
+    }
+  ],
+  "aliases": [
+    "Jalapeño NuMex Primavera"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "8 500 SHU annoncés par l'obtenteur (NMSU, circulaire 706), sans méthode précisée"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "jamais mesurés ici : les vendeurs vont de 1 000 (Gorol) à 8 594 (Fatalii Seeds)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        42,
+        80
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Fatalii Seeds annonce ≈ 42 cm, ChiliLovers.nu ≈ 70 cm et Gorol 50-80 cm : fourchette réunie, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 – 10 cm"
+      },
+      "range": [
+        5,
+        10
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Jalapeño lisse"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur de jalapeño, douce et fruitée"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Très doux"
+      }
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        65,
+        65
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (« environ 65 jours », Fatalii Seeds)"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Nouveau-Mexique, États-Unis : obtention de l'université d'État du Nouveau-Mexique"
+    },
+    "breeder": {
+      "fr": "Chile Pepper Institute, New Mexico State University (Bosland et Votava)"
+    },
+    "breederYear": 1998
+  },
+  "market": {
+    "stability": "unknown",
+    "proprietary": false,
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/jalapeno-numex-primavera/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 23
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/jalapeno-numex-primavera/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/jalapeno-numex-primavera-capsicum-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Jalapeo-Numex-Primavera/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/jalapeno-numex-primavera-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/numex-primavera",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/numex-primavera-jalapeno-chilli-seeds/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        8500,
+        8500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "fatalii",
+          "range": [
+            8594,
+            8594
+          ]
+        },
+        {
+          "supplierId": "victoriana",
+          "range": [
+            7500,
+            8500
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            1000,
+            1000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "The Chile Cultivars of New Mexico State University, 1913–2022 (NMSU, Circular 706)",
+      "url": "https://pubs.nmsu.edu/_circulars/CR706/index.html",
+      "supports": [
+        "identity",
+        "fruit.sizeCm",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.proprietary"
+      ]
+    },
+    {
+      "title": "NuMex Primavera (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/numex-primavera",
+      "supports": [
+        "plant",
+        "fruit",
+        "chili.scovilleShu"
+      ]
+    },
+    {
+      "title": "NuMex Primavera (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/jalapeno-numex-primavera/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "chili.species",
+        "chili.scovilleShu",
+        "market"
+      ]
+    },
+    {
+      "title": "NuMex Primavera (ChiliLovers.nu (Heat & Smoke AB))",
+      "url": "https://chililovers.nu/produkt/jalapeno-numex-primavera/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "market"
+      ]
+    },
+    {
+      "title": "NuMex Primavera (Victoriana Nursery Gardens)",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Jalapeo-Numex-Primavera/",
+      "supports": [
+        "identity",
+        "chili.scovilleShu",
+        "market"
+      ]
+    },
+    {
+      "title": "NuMex Primavera (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/jalapeno-numex-primavera-capsicum-annuum",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "NuMex Primavera (Pepperworld Hot Shop)",
+      "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/jalapeno-numex-primavera-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "NuMex Primavera (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/numex-primavera-jalapeno-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

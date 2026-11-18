@@ -1,0 +1,310 @@
+{
+  "id": "cherry-bomb",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cherry Bomb",
+    "en": "Cherry Bomb"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Un piment cerise à farcir"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 2,
+      "label": {
+        "fr": "Correct"
+      },
+      "why": {
+        "fr": "2 — Correct · site spécialisé (PepperScale) · cultivateur (Reddit r/HotPeppers)"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Reddit r/HotPeppers"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "2 500 – 5 000 SHU annoncés (PepperScale, Tummelsta Chili)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "jamais mesurés"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 60-90 cm » annoncé par Tummelsta Chili ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnant, compact"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge vif"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2 – 4 cm"
+      },
+      "range": [
+        2,
+        4
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Rond, à chair épaisse"
+      },
+      "tags": [
+        "round",
+        "cherry"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucré • fruité"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur douce qui monte peu à peu"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Farci, mariné, frais en salade"
+      },
+      "tags": [
+        "cooked",
+        "pickles",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        75
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« environ 75 jours depuis le repiquage jusqu'à la première récolte » annoncé par Tummelsta Chili"
+      }
+    }
+  },
+  "tips": [
+    {
+      "icon": "timer",
+      "text": {
+        "fr": "Sème à 27-30 °C, levée en 10 à 20 jours"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Étête à 15-20 cm pour ramifier"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Plante dehors quand les nuits restent au-dessus de 10 °C"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Origine non précisée par les sources"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/cherry-bomb/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/cherry-bomb/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/cherry-bomb/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/cherry-bomb-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/cherry-bomb",
+        "seen": "2026-09-22",
+        "bestsellerRank": 10
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/cherry-bomb-c-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/cherry-bomb-xl-iso",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "forms": [
+    {
+      "name": "Cherry Bomb XL",
+      "suppliers": [
+        "gorol"
+      ]
+    }
+  ],
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        2500,
+        5000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            2500,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cherry Bomb Pepper (PepperScale)",
+      "url": "https://www.pepperscale.com/cherry-bomb-pepper/",
+      "supports": [
+        "taste",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Cherry Bomb (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/cherry-bomb/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "tips",
+        "chili.species",
+        "chili.scovilleShu",
+        "market"
+      ]
+    },
+    {
+      "title": "Cherry Bomb (CoqHot)",
+      "url": "https://www.coqhot.com/shop/cherry-bomb/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cherry Bomb (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/cherry-bomb/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cherry Bomb (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/cherry-bomb-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cherry Bomb (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/cherry-bomb",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cherry Bomb (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/cherry-bomb-c-annuum",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cherry Bomb (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/cherry-bomb-xl-iso",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "dragons-breath",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Dragon's Breath",
+    "en": "Dragon's Breath"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Finaliste de la plante de l'année, Chelsea 2017"
+      }
+    }
+  ],
+  "aliases": [
+    "Dragons Breath",
+    "Dragon Breath",
+    "Dragoon Breath"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "2 480 000 SHU : test non officiel de 2017 (Wikipédia), repris par ChilliChump Seeds"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "test non officiel, jamais reconnu par le Guinness World Records ; aucune mesure publiée"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {},
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Pays de Galles (Denbighshire), Royaume-Uni : issu d'un essai d'engrais mené avec NPK Technology et l'université de Nottingham Trent, puis cultivé par Mike Smith à St Asaph"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chillichump",
+        "role": "producer",
+        "url": "https://chillichumpseeds.com/s/dragons-breath/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/dragons-breath-fro/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/dragons-breath-chilli-seeds/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 2
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/dragoon-breath-c-chinense",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/dragon-breath",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/306472-piment-dragon-s-breath-c-chinense.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        2480000,
+        2480000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chillichump",
+          "range": [
+            2480000,
+            2480000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Dragon's Breath (chili pepper) (Wikipédia, anglais)",
+      "url": "https://en.wikipedia.org/wiki/Dragon%27s_Breath_(chili_pepper)",
+      "supports": [
+        "identity",
+        "highlights",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Dragon's Breath (ChilliChump Seeds)",
+      "url": "https://chillichumpseeds.com/s/dragons-breath/",
+      "supports": [
+        "chili.species",
+        "chili.scovilleShu",
+        "market"
+      ]
+    },
+    {
+      "title": "Dragon's Breath (ChiliLovers.nu (Heat & Smoke AB))",
+      "url": "https://chililovers.nu/produkt/dragons-breath-fro/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Dragon's Breath (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/dragons-breath-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Dragon's Breath (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/dragoon-breath-c-chinense",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Dragon's Breath (Passion Piment — La Maison du Piment)",
+      "url": "https://www.passionpiment.com/product-page/dragon-breath",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Dragon's Breath (Graines Baumaux)",
+      "url": "https://www.graines-baumaux.fr/306472-piment-dragon-s-breath-c-chinense.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

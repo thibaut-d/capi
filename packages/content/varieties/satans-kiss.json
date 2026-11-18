@@ -1,0 +1,243 @@
+{
+  "id": "satans-kiss",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Satan's Kiss",
+    "en": "Satan's Kiss"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un très vieux piment cerise italien"
+      }
+    }
+  ],
+  "aliases": [
+    "Satans Kiss",
+    "Baccio Ciliegia Piccante",
+    "Ciliegia Piccante",
+    "Hot Cherry",
+    "Baiser de Satan"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "6 000 – 50 000 SHU annoncés (Sea Spring Seeds, Red Dragon Seeds, Victoriana Nursery Gardens)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "jamais mesurés ; ils divergent beaucoup : Sea Spring (vendu « Hot Cherry ») annonce 6 000, Red Dragon 40 000 – 50 000"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 90-120 cm » annoncé par Victoriana Nursery Gardens ; aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2,7 – 5 cm"
+      },
+      "range": [
+        2.7,
+        5
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Rond à ovale, chair épaisse"
+      },
+      "tags": [
+        "round",
+        "cherry"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Farci de mozzarella et d'anchois, grillé"
+      },
+      "tags": [
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Italie (sud)"
+    },
+    "nameOrigin": {
+      "fr": "« Baccio ciliegia piccante » veut dire « piment cerise piquant » ; « Satan's Kiss » est le nom pris au Royaume-Uni"
+    }
+  },
+  "market": {
+    "stability": "landrace",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/hot-cherry-chilli-seed/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/satans-kiss-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Satans-Kiss/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "ruhlemanns",
+        "role": "producer",
+        "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/peperoncino-ciliegia-piccante-saatgut",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boutiquevegetale",
+        "role": "reseller",
+        "url": "https://www.boutique-vegetale.com/p/piment-baiser-de-satan-capsicum-annuum-baccio-ciliegia-piccante",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainesdefolie",
+        "role": "reseller",
+        "url": "https://grainesdefolie.com/piments/3249-3214-piment-baiser-de-satan-bio.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        6000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            6000,
+            6000
+          ]
+        },
+        {
+          "supplierId": "reddragon",
+          "range": [
+            40000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "victoriana",
+          "range": [
+            40000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Satan's Kiss (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/satans-kiss-chilli-seeds/",
+      "supports": [
+        "identity",
+        "fruit",
+        "taste.uses",
+        "market.stability",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Satan's Kiss (Victoriana Nursery Gardens)",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Satans-Kiss/",
+      "supports": [
+        "identity",
+        "aliases",
+        "plant",
+        "chili.scovilleShu",
+        "market"
+      ]
+    },
+    {
+      "title": "Satan's Kiss (Rühlemann's)",
+      "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/peperoncino-ciliegia-piccante-saatgut",
+      "supports": [
+        "identity",
+        "aliases",
+        "fruit",
+        "market"
+      ]
+    },
+    {
+      "title": "Satan's Kiss (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/hot-cherry-chilli-seed/",
+      "supports": [
+        "aliases",
+        "fruit",
+        "taste.uses",
+        "chili.species",
+        "chili.scovilleShu",
+        "market"
+      ]
+    },
+    {
+      "title": "Satan's Kiss (Boutique Végétale)",
+      "url": "https://www.boutique-vegetale.com/p/piment-baiser-de-satan-capsicum-annuum-baccio-ciliegia-piccante",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Satan's Kiss (Graines de Folie)",
+      "url": "https://grainesdefolie.com/piments/3249-3214-piment-baiser-de-satan-bio.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

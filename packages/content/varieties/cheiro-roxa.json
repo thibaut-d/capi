@@ -1,0 +1,294 @@
+{
+  "id": "cheiro-roxa",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cheiro Roxa",
+    "en": "Cheiro Roxa"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Le « parfum violet » du Brésil"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "60 000 – 80 000 SHU annoncés (PepperScale) ; vendeurs de 60 000 à 100 000"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "jamais mesurés ; Tummelsta annonce 60 000 – 100 000 (80 000 en titre)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        90
+      ],
+      "note": {
+        "fr": "90 cm et plus"
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« plus de 90 cm » annoncé par Tummelsta Chili ; aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet foncé → violet crème, presque rose"
+      },
+      "tags": [
+        "purple"
+      ],
+      "sequence": [
+        "purple"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "≈ 2,5 cm"
+      },
+      "range": [
+        2.5,
+        2.5
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Trapu, effilé"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Agrumes • fruité • sucré"
+      },
+      "tags": [
+        "citrus",
+        "fruity",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur qui monte peu à peu, pic après quelques secondes"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, séché, congelé ; ornemental"
+      },
+      "tags": [
+        "fresh",
+        "drying",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (« 90-120 jours », Tummelsta Chili)"
+      }
+    }
+  },
+  "tips": [
+    {
+      "icon": "timer",
+      "text": {
+        "fr": "Sème à 21-28 °C, levée en 8 à 21 jours"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Sors-le quand les nuits dépassent 10 °C"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Prévois de la place : plus de 90 cm"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Brésil"
+    },
+    "nameOrigin": {
+      "fr": "« Cheiro roxa » veut dire « arôme violet » en portugais (Tummelsta)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/cheiro-roxa/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/cheiro-roxa/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/cheiro-roxa-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/cheiro-roxa/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/cheiro-roxa-c-chinense",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainesdefolie",
+        "role": "reseller",
+        "url": "https://grainesdefolie.com/piments/3807-4967-piment-cheiro-roxa-bio.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Cheiro-Roxa/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        60000,
+        80000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            60000,
+            100000
+          ]
+        },
+        {
+          "supplierId": "victoriana",
+          "range": [
+            60000,
+            60000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cheiro Roxa Guide: Heat, Flavor, Uses (PepperScale)",
+      "url": "https://pepperscale.com/cheiro-roxa/",
+      "supports": [
+        "identity",
+        "fruit",
+        "taste.aromas",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Cheiro Roxa (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/cheiro-roxa/",
+      "supports": [
+        "plant",
+        "fruit.shape",
+        "taste",
+        "traits.maturationDays",
+        "tips",
+        "identity.nameOrigin",
+        "chili.scovilleShu",
+        "market"
+      ]
+    },
+    {
+      "title": "Cheiro Roxa (CoqHot)",
+      "url": "https://www.coqhot.com/shop/cheiro-roxa/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cheiro Roxa (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/cheiro-roxa-chilisamen-2/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cheiro Roxa (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/cheiro-roxa/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cheiro Roxa (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/cheiro-roxa-c-chinense",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cheiro Roxa (Graines de Folie)",
+      "url": "https://grainesdefolie.com/piments/3807-4967-piment-cheiro-roxa-bio.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cheiro Roxa (Victoriana Nursery Gardens)",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Cheiro-Roxa/",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

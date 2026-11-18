@@ -1,0 +1,298 @@
+{
+  "id": "mattapeno",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Mattapeno",
+    "en": "Mattapeno"
+  },
+  "highlights": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Un jalapeño panaché, né d'une mutation"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 10 000 SHU annoncés (Tummelsta Chili)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; HR Seeds annonce 5 000 – 11 000"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 80-120 cm » annoncé par Tummelsta Chili ; HR Seeds dit environ 90 cm ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Vigoureux, feuillage panaché"
+      },
+      "tag": "upright"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Feuillage et fruits panachés"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Blanc rayé de vert → rouge taché"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "white",
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Jusqu'à 6 cm"
+      },
+      "range": [
+        6,
+        6
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé, type jalapeño"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Terreux, comme un jalapeño"
+      },
+      "tags": [
+        "earthy"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Tacos, guacamole, salsa, grillé, fumé"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (« 90-120 jours », Tummelsta Chili)"
+      }
+    }
+  },
+  "tips": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Abrite les feuilles panachées du plein soleil de midi"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Étête à 15-20 cm pour ramifier"
+      }
+    },
+    {
+      "icon": "timer",
+      "text": {
+        "fr": "Sème à 21-27 °C, levée en 7 à 14 jours"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "États-Unis : mutation naturelle apparue dans une serre commerciale"
+    },
+    "nameOrigin": {
+      "fr": "« Matt » (Matt Ohlendorf, qui l'a découvert) + « jalapeño » (Tummelsta)"
+    }
+  },
+  "market": {
+    "stability": "unstable",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/mattapeno/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/mattapeno/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/mattapeno/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/mattapeno/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/mattapeno-chilli-seeds/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 15
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/matapeno-iso",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/21373817/piment-mattapeno-feuillage-panache",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            5000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Mattapeno (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/mattapeno/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "tips",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Mattapeno Pepper (HR Seeds)",
+      "url": "https://www.hrseeds.com/product-page/mattapeno-pepper",
+      "supports": [
+        "identity",
+        "market.stability",
+        "chili.scovilleShu"
+      ]
+    },
+    {
+      "title": "Mattapeno (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/mattapeno/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Mattapeno (CoqHot)",
+      "url": "https://www.coqhot.com/shop/mattapeno/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Mattapeno (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/mattapeno/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Mattapeno (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/mattapeno-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Mattapeno (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/matapeno-iso",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Mattapeno (Ferme du Bois Taillis)",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/21373817/piment-mattapeno-feuillage-panache",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}
