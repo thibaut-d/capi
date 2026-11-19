@@ -53,14 +53,17 @@ describe('CatalogueFilters', () => {
       <div data-catalogue-more />
     </>);
     const visible = () => [...container.querySelectorAll<HTMLElement>('[data-catalogue-source] [data-id]')].filter((card) => !card.hidden).length;
-    const more = await screen.findByRole('button', { name: 'Voir 1 de plus (1 restantes)' });
-    expect(visible()).toBe(2);
+    // Délais de 5 s : la valeur par défaut (1 s) échouait par intermittence quand toute la suite
+    // tourne en parallèle (« expected 3 to be 2 » au retour du premier lot).
+    const settle = { timeout: 5000 };
+    const more = await screen.findByRole('button', { name: 'Voir 1 de plus (1 restantes)' }, settle);
+    await waitFor(() => expect(visible()).toBe(2), settle);
     fireEvent.click(more);
-    await waitFor(() => expect(visible()).toBe(3));
+    await waitFor(() => expect(visible()).toBe(3), settle);
     expect(window.location.search).toBe('?voir=4');
     expect(screen.queryByRole('button', { name: /de plus/ })).toBeNull();
     fireEvent.change(screen.getByRole('combobox', { name: 'Trier' }), { target: { value: 'heat' } });
-    await waitFor(() => expect(visible()).toBe(2));
+    await waitFor(() => expect(visible()).toBe(2), settle);
     expect(window.location.search).not.toContain('voir');
   });
 
