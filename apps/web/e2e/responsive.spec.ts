@@ -75,9 +75,12 @@ test('navigation et actions principales : cibles tactiles et lien d’évitement
 
   for (const selector of ['.site-nav a', '.catalogue-filters__trigger', '.vcard__compare', '.seed-buttons button']) {
     // Les cartes au-delà du premier lot sont masquées : on mesure ce qui se voit.
-    const heights = await page.locator(`${selector}:visible`).evaluateAll((elements) => elements.map((element) => element.getBoundingClientRect().height));
-    expect(heights.length).toBeGreaterThan(0);
-    expect(heights.every((height) => height >= 44)).toBe(true);
+    // Mesure répétée jusqu'à stabilité : les îles (graines, comparaison) finissent de se monter après
+    // la page, et une mesure prise pendant ce montage échouait par intermittence.
+    await expect.poll(async () => {
+      const heights = await page.locator(`${selector}:visible`).evaluateAll((elements) => elements.map((element) => element.getBoundingClientRect().height));
+      return heights.length > 0 && heights.every((height) => height >= 44);
+    }, { message: `${selector} : au moins une cible, toutes de 44 px ou plus` }).toBe(true);
   }
 });
 

@@ -21,6 +21,9 @@ const PAGES: { url: string; ready: 'heading' | 'button' | 'comparison' }[] = [
 
 for (const { url, ready } of PAGES) {
   test(`axe : ${url}`, async ({ page }) => {
+    // Le catalogue porte toutes les fiches dans sa page (≈ 540 Ko à 207 fiches) : axe dépasse les
+    // 30 s par défaut quand la suite tourne en parallèle. Le poids de la page est suivi à part.
+    if (url === '/fr/varietes/') test.setTimeout(90_000);
     await page.goto(url);
     if (ready === 'comparison') await expect(page.locator('.compare-card').first()).toBeVisible();
     else await expect(page.getByRole(ready).first()).toBeVisible();

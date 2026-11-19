@@ -42,6 +42,9 @@ test('revenir d’une fiche retrouve la même longueur de liste et la même posi
   const id = await card.getAttribute('data-id');
   await card.locator('.vcard__link').click();
   await expect(page).toHaveURL(new RegExp(`/fr/varietes/${id}/$`));
+  // Le lien « retour » ne devient un retour arrière (qui garde voir=48) qu'une fois le script de la
+  // page exécuté, au plus tard au DOMContentLoaded ; cliquer avant suit le simple href.
+  await page.waitForLoadState('domcontentloaded');
   await page.locator('.site-back').click();
   await expect(page).toHaveURL(/voir=48/);
   await expect(page.locator(visibleCards)).toHaveCount(48);
