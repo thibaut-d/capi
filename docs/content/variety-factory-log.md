@@ -1024,3 +1024,206 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   jetons, build web et E2E (118 / 118) verts
 - Progression validée : priorité 1, 224 / 382 fiches
 - Arrêt : non ; le lot 11 est complet (19 fiches)
+
+## Lot 12 — 2026-11-19 — priorité 1
+
+- Fiches (19) : black-stinger, bleeding-heart, bolivian-bumpy, bryans-blood, cabri, caloro, cedrino,
+  cheiro-do-norte, chocolate-beauty, douglah-inception, ferenc-tender, fushimi-amanaga, gasoline,
+  genghis-khan-brain, georgia-flame, goat-brains, habalokia, hallows-eve, hellboy
+- **Non écrite : chilaca.** Doublon évident de pasilla-bajio, déjà publiée : la fiche pasilla-bajio porte
+  « Chilaca » en alias et pour sous-titre « Le chilaca séché de la cuisine mexicaine » ; Wikipédia (Pasilla) dit
+  que la pasilla est la forme séchée du chilaca ; le dossier chilaca s'intitule « Chilaca (Pasilla séché ·
+  Pasilla Bajío) ». Pages du dossier chilaca lues, à reporter lors de la fusion : Fatalii (« Mexico's long, dark
+  chile », gousses de 15-25 cm, plantes de 75-90 cm, « challenge 1 (easy to grow, but slow to mature) »,
+  parois minces), Tummelsta (75 cm, 85 jours, 1 000 – 5 000 SHU, 8-10 cm, origine précolombienne, nom nahuatl),
+  Svenskafrön (75 cm en en-tête, 1 000 – 5 000 SHU, 2 500 en en-tête), South Devon (1 000 – 2 500 SHU), Wikipédia
+  « Pasilla » (15-20 cm séché, jusqu'à 23 cm frais, brun foncé à maturité). Le brouillon `chilaca.json` a été
+  retiré avant la validation
+- **Non écrites (consigne) : aji-cristal, macarena-penis et acrata**, en attente de fusion. `hot-portugal`,
+  vingt-quatrième ligne de `node scripts/variety-batches.mjs 24`, reste pour le lot suivant
+- Méthode : chaque texte descriptif (port, forme, arômes, sensation, usages, points forts, faiblesses,
+  conseils, identité) a sa citation en commentaire dans `tmp/lot12-data-*.mjs` (hors git) ; un mot sans
+  citation a été retiré. Attribution : chaque page citée a été lue pour ce qu'on lui attribue ;
+  Svenskafrön.se n'est cité que pour ce que sa page dit (hauteur lue dans l'en-tête, sans jours ni difficulté,
+  et phrases de sa description : voir les commentaires `cite:` des fichiers de données). Port (`plant.habit`)
+  écrit seulement quand une page donne un mot de la liste : « buissonnant » (black-stinger : Chilibaron ;
+  bolivian-bumpy : HR Seeds ; bryans-blood : Gorol et HR Seeds ; cabri : CoqHot et Boutique Végétale ;
+  douglah-inception, genghis-khan-brain, hellboy : Gorol ; goat-brains : Tummelsta, Gorol), « compact »
+  (caloro : Bjarne's ; cedrino : Chilibaron et Inferno ; cheiro-do-norte : The Hippy Seed Company ;
+  chocolate-beauty : Tummelsta ; ferenc-tender : Tummelsta, Chilibaron, Runåbergs), « dressé »
+  (fushimi-amanaga : Fatalii) ; aucun port sur bleeding-heart, gasoline (Fatalii : « almost tree-like frame »,
+  hors liste), georgia-flame, habalokia, hallows-eve. Aucune taille dans `highlights`. Plages qui combinent deux sources :
+  estimées `derived` avec les chiffres de chaque page. Chaque chiffre de SHU d'une page lue est dans
+  `vendorRanges` (semencier de `market.suppliers`) ou cité au `caveat`. Les en-têtes de Tummelsta, de
+  Svenskafrön.se et de Gorol sont cités au `caveat` quand le texte donne une fourchette
+- Contrôle : à faire par la session principale, lot entier (quatre contrôleurs neufs, liste étendue du
+  § 3.2). À regarder en premier : bleeding-heart (la fiche décrit la forme Chocolate, la forme Peach de
+  ChiliLovers est en `forms`, Bjarne's retiré), habalokia (cinq formes, pages de formes différentes, SHU de
+  400 000 à 1 000 000), hellboy (texte long de Peperhof, pot de 15 à 20 L en `potMinL` / `potRecommendedL`,
+  forme Chocolate décrite par Bjarne's seulement), bolivian-bumpy (page CoqHot = forme Carmen), cedrino (force
+  3 lue sur un site d'information qui ne vend pas la graine : 50 000, contre 15 000 – 70 000 chez les
+  vendeurs), cabri (force 4, grade E, lue sur Saveur Tradition Réunion), douglah-inception et goat-brains
+  (origine et SHU contradictoires entre quatre pages), georgia-flame (page Chilibaron écartée)
+- Semenciers écartés (page ouverte, autre variété) : bleeding-heart — bjarnes (page « Bleeding White » : blanc
+  accidentel d'un croisement Bubblegum 7 de Stefan van Gelder, autre lignée que la Bleeding Heart d'APS) ;
+  georgia-flame — chilibaron (page « Georgia Black » : annuum brun foncé de 30 000 – 50 000 SHU, autre variété
+  que la Georgia Flame douce et rouge ; le brouillon en faisait une forme « black »). Ajoutés (page ouverte,
+  hors relevé, rôle du référentiel) : hippyseed à cheiro-do-norte, runabergs à ferenc-tender. Gardés mais page
+  sans description : Peperhof (cedrino : tableau de caractéristiques, 15 000 – 30 000 SHU, moins de 50 cm),
+  bjarnes (gasoline : deux phrases ; caloro : une page sans chiffre de SHU)
+- Pages ouvertes (aucune ajoutée au `sources.md` : ce lot n'a pas touché à `sources/`) :
+  - black-stinger : Tummelsta, Svenskafrön, Chilibaron, Bjarne's ; The Hippy Seed Company (404)
+  - bleeding-heart : Tummelsta, Svenskafrön, ChiliLovers, Pepper Geek (7 Pot Bubblegum, citée au caveat), Bjarne's
+    (Bleeding White, non reprise)
+  - bolivian-bumpy : Chilibaron, ChiliLovers, Svenskafrön, CoqHot (forme Carmen), HR Seeds ; The Hippy Seed
+    Company (404)
+  - bryans-blood : Tummelsta, Svenskafrön, Red Dragon, HR Seeds ; Gorol (« Large Rainbow », par Chrome, HTTP 466
+    en fetch)
+  - cabri : CoqHot, Passion Piment, Ferme du Bois Taillis, Boutique Végétale (par Chrome, HTTP 403 en fetch),
+    Saveur Tradition Réunion, Wikipédia (français)
+  - caloro : Chilibaron, ChiliLovers, Svenskafrön, Bjarne's (deux pages : « caloro-c-annuum-1 », jalapeño doux, et
+    « caloro-c-annuum », fruits de 5 × 2,5 cm, 50 cm, « Styrke 5 »), Fiery Foods Central, Wikipédia (Santa Fe
+    Grande, ne cite pas Caloro) ; Hilgardia (403, aussi par Chrome)
+  - cedrino : Chilibaron, Inferno Peppers, Bjarne's, Peperhof, Peperoncini per hobby ; Accademia Italiana del
+    Peperoncino (page protégée par mot de passe, non lisible)
+  - cheiro-do-norte : Tummelsta, Svenskafrön, Red Dragon, Bjarne's, The Hippy Seed Company, Instituto Brasil a
+    Gosto
+  - chilaca : Fatalii, Tummelsta, Svenskafrön, South Devon, Tummelsta (Pasilla Bajio), Wikipédia (Pasilla) (non écrite)
+  - chocolate-beauty : Tummelsta, ChiliLovers, Svenskafrön, Red Dragon, John Scheepers Kitchen Garden Seeds
+  - douglah-inception : Tummelsta, Svenskafrön, Red Dragon (V2), Gorol (par Chrome) ; Atlantic Pepper Seeds
+    (pepperseeds.ca : le nom du produit seulement)
+  - ferenc-tender : Tummelsta, Chilibaron, Svenskafrön, Bjarne's, Runåbergs fröer
+  - fushimi-amanaga : Fatalii, Chilibaron, Red Dragon, Graines et Bio
+  - gasoline : Fatalii, ChilliChump, Red Dragon (« gasonline »), Bjarne's
+  - genghis-khan-brain : Peperhof, Bjarne's, Diavolo Piccante, Gorol (par Chrome), Tyler Farms
+  - georgia-flame : Tummelsta, Svenskafrön, Bjarne's, Reimer Seeds ; Chilibaron (« Georgia Black », non reprise)
+  - goat-brains : Tummelsta, CoqHot, Svenskafrön, Gorol (par Chrome), Rebec Valley Farm
+  - habalokia : ChiliLovers, Peperhof (White), Red Dragon (White), Bjarne's (Red, Chocolate, Peach, Yellow : même
+    texte), Semi Strani (Red), Reimer Seeds (Chocolate)
+  - hallows-eve : Tummelsta, Svenskafrön, CoqHot, Red Dragon, HR Seeds
+  - hellboy : Peperhof, Red Dragon, Bjarne's (Chocolate), Gorol (« hellboy-iso » et « hellboy » Red, par Chrome) ;
+    White Hot Peppers (boutique fermée, non lisible)
+  - Non ouvertes sans Chrome : Gorol (466) et Boutique Végétale (403), rouvertes par
+    scripts/fetch-with-chrome.mjs ; sans succès : The Hippy Seed Company (black-stinger, bolivian-bumpy : 404),
+    Hilgardia (403, aussi par Chrome), Accademia Italiana del Peperoncino (mot de passe), White Hot Peppers
+    (fermée)
+- Écarts entre les `sources.md` et les pages relues, à corriger par une session qui tient `sources/` :
+  black-stinger (The Hippy Seed Company : 404 ; Chilibaron : 300 000 – 400 000 SHU, 70-100 cm, 4-6 cm) ;
+  bolivian-bumpy (HR Seeds : 90 000 – 100 000+ SHU, croisement Bolivian Rainbow × Yellow Bumpy, origine inconnue ;
+  Hippy Seed : 404 ; CoqHot décrit la forme Carmen) ; bryans-blood (HR Seeds : 500 – 2 000+ SHU ; Gorol décrit la
+  forme Large Rainbow, 10 000 – 20 000 SHU) ; cabri (Wikipédia et Boutique Végétale : « degré 10 » de l'échelle
+  simplifiée, sans SHU ; Saveur Tradition Réunion : 100 000 – 250 000 ; Boutique Végétale : 70-85 cm, « non
+  rustique ») ; caloro (Hilgardia : 403 ; Bjarne's a deux pages au contenu différent ; Wikipédia Santa Fe Grande ne
+  parle pas de Caloro, c'est Fiery Foods Central qui donne le croisement de 1966) ; cedrino (Peperoncini per hobby :
+  50 000 SHU, origine Panama, jusqu'à 8 cm ; Accademia : page protégée) ; cheiro-do-norte (Hippy Seed : 15 000 –
+  45 000 SHU, 60 cm) ; chocolate-beauty (aucun écart) ; douglah-inception (Atlantic Pepper Seeds : le nom seul ;
+  Gorol attribue l'origine à un hybride Mustard Douglah, Tummelsta à une sélection de plants hivernés) ;
+  georgia-flame (la page Chilibaron est un « Georgia Black ») ; goat-brains (Rebec Valley Farm : environ 400 000 SHU,
+  plus de 4 pieds, 90+ jours) ; habalokia (Semi Strani : environ 500 000 SHU, forme Red ; Reimer : forme Chocolate,
+  100+ jours, 3 × 1 pouce) ; hallows-eve (HR Seeds : 300 000 – 500 700 SHU, origine Royaume-Uni) ; hellboy (White
+  Hot Peppers : boutique fermée)
+- Corrections apportées au brouillon mécanique : black-stinger (Svenskafrön et Chilibaron ajoutés, plage
+  300 000 – 450 000, force 4 ; le brouillon ne prenait que Tummelsta) ; bleeding-heart (aucune force au brouillon :
+  Tummelsta et Svenskafrön 100 000 – 200 000, ChiliLovers 800 000 – 1 200 000, force 4 ; bjarnes retiré) ;
+  bolivian-bumpy (Chilibaron 700 000 – 900 000 et Svenskafrön 100 000 – 200 000 ajoutés, plage 100 000 – 900 000,
+  force 4) ; bryans-blood (Svenskafrön, Red Dragon 2 000 – 5 000 et Gorol 10 000 – 20 000 ajoutés, plage
+  2 000 – 20 000, force 1,5) ; cabri (plage 100 000 – 250 000 lue sur Saveur Tradition Réunion, estimée E, force 4 ;
+  le brouillon prenait 100 000 – 350 000 chez les seuls vendeurs) ; caloro (le brouillon donnait 2 000 chez
+  ChiliLovers : ChiliLovers 500 – 2 000, Chilibaron 2 500 – 5 000, Svenskafrön 1 000 – 5 000, plage 500 – 5 000,
+  force 1) ; cedrino (aucune force au brouillon : 50 000 lus sur Peperoncini per hobby, estimés E, force 3 ;
+  vendeurs 15 000 – 70 000) ; cheiro-do-norte (Svenskafrön 10 000 – 50 000 et Hippy Seed 15 000 – 45 000 ajoutés, force
+  2,5) ; chocolate-beauty (aucune force au brouillon : 0 – 500, force 1) ; douglah-inception (aucune force au
+  brouillon : Svenskafrön 900 000 – 1 800 000, Gorol 1 000 000 – 1 500 000, force 4,5 ; Tummelsta « jusqu'à 1,8 million »
+  au caveat) ; ferenc-tender (aucune force au brouillon : 0 – 500, force 1) ; fushimi-amanaga (aucune force :
+  Chilibaron 500 – 1 000, force 1) ; gasoline (aucun SHU nulle part, donc ni `scovilleShu` ni force ; Fatalii : « nobody
+  has put a laboratory figure on it ») ; genghis-khan-brain (Gorol et Peperhof ajoutés, plage 1 200 000 – 1 700 000,
+  force 5) ; georgia-flame (Svenskafrön ajouté, force 1,5 ; Chilibaron retiré) ; goat-brains (Svenskafrön, CoqHot
+  400 000 – 700 000 et Gorol 1 200 000 – 1 500 000 ajoutés, plage 250 000 – 1 500 000, force 4) ; habalokia (Peperhof
+  400 000 – 700 000 et Red Dragon environ 500 000 ajoutés, plage 400 000 – 1 000 000, force 4,5) ; hallows-eve
+  (Svenskafrön ajouté, plage 600 000 – 1 000 000, force 4,5) ; hellboy (aucune force au brouillon : Peperhof
+  1 000 000 – 1 500 000, Gorol 1 200 000 – 1 500 000, force 5). Marché `common` pour dix-neuf fiches
+- Forces lues sur une fourchette non mesurée (`basis: "estimated"`, grade E, source qui ne vend pas la graine) :
+  cabri (Saveur Tradition Réunion, producteur de sauces), cedrino (Peperoncini per hobby, site d'information)
+- Fiches pauvres : gasoline (aucune hauteur, taille, force ni jour), genghis-khan-brain (pas de conseil de
+  culture), cedrino et caloro (aucun jour à maturité)
+- À relier (variante sans fiche parente) : aucune. `related` : bolivian-bumpy → bolivian-rainbow, caloro →
+  santa-fe-grande, douglah-inception → 7-pot-douglah, hallows-eve → bhut-jolokia et pimenta-da-neyde (toutes
+  existantes)
+- Doublons possibles, non fusionnés : **chilaca / pasilla-bajio** (voir plus haut, non écrite) ; **fushimi-amanaga /
+  fushimi** (le relevé range « Fushimi » comme forme de priorité 1 ; aucun dossier « fushimi » écrit) ; **georgia-flame /
+  georgia** (« georgia », priorité 2, forme dans le relevé : les pages Chilibaron décrivent un autre piment, « Georgia
+  Black ») ; **bleeding-heart / bleeding-white** (page Bjarne's : autre lignée, Stefan van Gelder) ; **bryans-blood**
+  (six formes de priorité 3 dans le relevé — Large Rainbow, Rainbow, Rift, Stubby Rainbow, The U, Klingon —, seule la
+  Large Rainbow a été lue) ; **douglah-inception / douglah-inception-v2** (Red Dragon « V2 » en `forms`) ;
+  **habalokia** (cinq formes de couleur écrites en `forms`)
+- Cas non tranchés : black-stinger — origine Trinidad (Tummelsta) contre « caribéenne » (Svenskafrön) ; chaleur
+  lente (Tummelsta) contre immédiate (Svenskafrön) ; hauteur 70 à 120 cm ; couleur finale brun foncé, presque noir ;
+  origine du nom (dard ou couleur) · bleeding-heart — SHU de 100 000 – 200 000 (Chocolate) à 800 000 – 1 200 000
+  (Peach) ; hauteur 60-90 contre 100-130 cm ; fiche écrite sur la forme Chocolate · bolivian-bumpy — SHU de 90 000 à
+  900 000 ; origine Bolivie contre inconnue (HR Seeds) ; chaleur progressive (ChiliLovers) contre immédiate
+  (Svenskafrön) ; taille 4-6 cm contre 1,9-3,2 cm ; jaune franc contre jaune-orange · bryans-blood — pays d'origine
+  non dit par Red Dragon ; nom : ami Bryan (Tummelsta), sélectionneur (Svenskafrön), deux cultivateurs (Gorol) ;
+  forme Large Rainbow (Gorol) à 10 000 – 20 000 SHU, sans fiche à part · cabri — origine La Réunion contre
+  Amérique du Sud (Boutique Végétale) ; forme globuleuse, ovale, conique ou ronde selon les pages ; « rustique et
+  facile » (Bois Taillis) contre « non rustique, 0 °C » (Boutique Végétale) ; force « moyenne » (Passion Piment)
+  contre « degré 10 » ; jours : 4 à 5 mois après semis (Boutique Végétale), non convertis, donc aucun
+  `maturationDays` · caloro — couleur mûre jaune citron, orange ou rouge selon les pages ; forme ronde contre
+  oblongue-ovale ; seconde page Bjarne's au contenu différent (fruits « stærke », 50 cm) ; Hilgardia illisible ·
+  cedrino — origine Italie (Inferno, Chilibaron) contre Panama (Peperoncini per hobby) ; fruits de 2-3 cm contre
+  6-8 cm ; SHU de 15 000 à 70 000 ; « 100 à 120 jours après germination » (Inferno) : base ni semis ni repiquage,
+  donc aucun `maturationDays` · cheiro-do-norte — hauteur 60 à 150 cm ; « cheiro » désigne plusieurs piments
+  (Instituto Brasil a Gosto) ; la page Hippy Seed range la variété dans la catégorie « Capsicum Praetermissum »
+  mais le texte dit C. chinense · chocolate-beauty — poivron doux écrit `bellPepper: true` ; heirloom (Tummelsta)
+  contre « förädlats för sin ovanliga färg » (ChiliLovers) ; brun puis rouge selon John Scheepers · douglah-
+  inception — sélection de plants hivernés de 7 Pot Douglah (Tummelsta, Svenskafrön) contre hybride involontaire
+  Mustard Douglah × inconnue (Gorol) ; SHU 900 000 – 1 800 000 contre 1 – 1,5 million ; rendement faible (Tummelsta)
+  contre solide (Gorol) · ferenc-tender — sens de « Ferenc » : Francis (Tummelsta) ou Frans / Fredrik (Svenskafrön) ;
+  « stable » (Runåbergs) non traduit en `stability` · fushimi-amanaga — 65 jours jusqu'aux premières gousses
+  vertes (Fatalii) non écrits comme jours à maturité ; plante dressée (Fatalii) contre compacte (Red Dragon) ;
+  `selectedAt` recopié (Fushimi, Kyoto, zone 2) · gasoline — aucun SHU, aucune hauteur ; « Bhutlah Brown »
+  (Fatalii) contre « Brown Bhutlah » ; « Time to Fruit 90-100 jours » (ChilliChump) non écrit comme maturité ·
+  genghis-khan-brain — F1 (Diavolo Piccante) contre génération inconnue (Gorol) : `stability: f1` d'après la seule
+  page qui le dit ; parents 7 Pot Brain Strain / Trinidad Scorpion supposés (Bjarne's) ; hauteur de 100 à 250 cm ;
+  SHU de 1 200 000 à 1 700 000 · georgia-flame — jours 70-85 (Tummelsta) contre 90 et « tardive » (Reimer) ; longueur
+  8-10 cm contre 20 cm ; page Chilibaron écartée · goat-brains — SHU de 250 000 à 1 500 000 (quatre pages) ; chaleur
+  lente (Tummelsta, Svenskafrön) contre immédiate (Gorol) ; `stability: selection`, génération F3 (Tummelsta,
+  Svenskafrön), « stable » (Gorol, Tummelsta) · habalokia — couleur mûre blanche, rouge, chocolat, pêche, jaune ;
+  surface bosselée ou ridée contre lisse (Red Dragon, Semi Strani) ; `stability: unstable` d'après Bjarne's (« pas
+  100 % stable ») ; SHU de 400 000 à 1 000 000 · hallows-eve — origine Croatie (CoqHot) contre Royaume-Uni (HR
+  Seeds) ; taille 2,5-3 cm contre 4-5 cm ; SHU 300 000 – 500 700 (HR Seeds) contre 800 000 – 1 000 000 (CoqHot) ;
+  aucun `maturationDays` (« 100+ jours », sans borne haute, Tummelsta) · hellboy — couleur brun foncé ou rouge selon
+  la forme ; forme tonneau, ridée ou knobbly ; potMinL 15 L et potRecommendedL 20 L d'après un seul vendeur
+  (Peperhof) ; stabilité : « pas entièrement stable » (Peperhof), génération inconnue (Gorol)
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 1 236 avertissements), lint, typecheck,
+  564 tests, refs, jetons et build web (654 pages) verts ; **E2E : 117 / 118 sur deux lancements, un scénario en
+  échec**, `seeds.spec.ts:3` (« les actions du catalogue restent cliquables au-dessus du lien de la carte »), relancé
+  seul une fois, même échec (« element is not visible », puis « Pequin intercepts pointer events »). Cause trouvée :
+  le test ouvre `/fr/varietes/?voir=200` (216 cartes affichées, `shownFromQuery` arrondit au lot de 24) et clique la
+  carte Rawit ; avec 253 fiches publiées, Rawit est la 230ᵉ carte de la liste, donc masquée après hydratation (le
+  dernier lot à 234 fiches la gardait dans les 216). Ce n'est pas une fiche fautive : le test demande une valeur de
+  `voir` plus grande (240 ou plus) ou un autre exemple, décision de la session principale ; aucun test ni référence
+  modifié (port 4321 libre avant chaque lancement)
+- Progression validée : inchangée (priorité 1, 224 / 382 fiches) tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 12 — 2026-11-19 — lot entier, livré
+
+- **4 FAITS NON SOURCÉS et 18 ERREURS sur 19 fiches** (lot 11 : 8 et 10) ; 3 fiches sans faute
+  (ferenc-tender, fushimi-amanaga, cabri, aux écarts de règle près) ; le contrôle complet reste la règle
+- Les mots ajoutés ont quasi disparu (« carrée » pour « blokové », « reconnaissable »,
+  « conseillé ») ; les erreurs sont presque toutes des **attributions trop larges** : un détail vrai
+  rattaché à deux sources alors qu'une seule le dit (« 30 à 60 secondes », « reste plusieurs
+  minutes », « notes profondes », « ivoire », « poudre », « pendante », « Italie, Space Chilli »),
+  surtout le couple Tummelsta / Svenskafrön malgré la règle du lot 11
+- Chiffres lus oubliés : HR Seeds (page lue, hors fournisseurs) sur trois fiches, ce qui baisse trois
+  notes de force : bolivian-bumpy 4 → 3,5, bryans-blood 1,5 → 1, hallows-eve 4,5 → 4 ; hauteur
+  Reimer (georgia-flame, habalokia) ; jours de Svenskafrön qui disent la base (chocolate-beauty,
+  douglah-inception) ou manquaient (caloro) ; 50 jours de Runåbergs (ferenc-tender)
+- `market.stability` « unstable » pour « pas stable à 100 % » (habalokia) ramené à « unknown »
+- chilaca non écrite : doublon de pasilla-bajio (qui porte l'alias « Chilaca ») ; fusion à faire
+- Tests : onze scénarios passent à `voir=2000` (commit 5318b7f2) ; un test unitaire des filtres du
+  catalogue, intermittent sous charge, reçoit des délais de 5 s
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance), lint, typecheck, tests (deux
+  passes), refs, jetons, build web et E2E (118 / 118) verts
+- Progression validée : priorité 1, 243 / 382 fiches
+- Arrêt : non ; le lot 12 est complet (19 fiches)

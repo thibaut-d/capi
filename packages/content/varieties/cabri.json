@@ -1,0 +1,366 @@
+{
+  "id": "cabri",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cabri",
+    "en": "Cabri"
+  },
+  "subtitle": {
+    "fr": "Un piment de La Réunion, de type habanero, à la saveur sauvage"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Le roi de la cuisine réunionnaise, ingrédient du rougail (CoqHot)"
+      }
+    }
+  ],
+  "aliases": [
+    "Piment Cabri",
+    "Piment réunionnais"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "100 000 – 250 000 SHU donnés par Saveur Tradition Réunion"
+      },
+      "grade": "E",
+      "caveat": {
+        "fr": "fourchette non mesurée ; CoqHot annonce 150 000 – 350 000 et Ferme du Bois Taillis 100 000 ; Passion Piment parle d'une force « moyenne » sans chiffre ; Wikipédia et Boutique Végétale la classent au degré 10 de l'échelle simplifiée, sans SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        90
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Ferme du Bois Taillis : 50-80 cm ; Boutique Végétale : 70-85 cm ; CoqHot : 60-90 cm ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Petit buisson dense et vigoureux (CoqHot) ; port buissonnant (Boutique Végétale)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert pomme, puis orange, puis rouge vif (Passion Piment, Boutique Végétale)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 à 5 cm (Ferme du Bois Taillis, Boutique Végétale)"
+      },
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Ferme du Bois Taillis et Boutique Végétale : 3-5 cm ; chiffres de vendeurs, jamais mesurés"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Globuleuse, légèrement aplatie et très plissée, en petites lanternes bosselées (CoqHot) ; ovale, comme une fraise (Wikipédia) ; petite, conique, dressée (Ferme du Bois Taillis) ; ronde (Boutique Végétale) ; galbée (Passion Piment)"
+      },
+      "tags": [
+        "lantern",
+        "wrinkled",
+        "cone",
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Floral et fruité, presque citronné (CoqHot) ; notes fruitées de type habanero et notes de « chèvre », comme le Bahamian Goat (Passion Piment, Ferme du Bois Taillis) ; senteur sauvage (Wikipédia)"
+      },
+      "tags": [
+        "floral",
+        "fruity",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur foudroyante, qui relève un plat sans masquer les arômes si on la dose bien (CoqHot)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Rougail et pâte de piment pour les carris ; sauces ; séchée ou en poudre ; mangée verte ; entière, écrasée ou confite dans l'huile (CoqHot, Ferme du Bois Taillis, Passion Piment, Saveur Tradition Réunion)"
+      },
+      "tags": [
+        "sauce",
+        "cooked",
+        "drying",
+        "powder",
+        "fresh",
+        "oil"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productive (Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile, avec une bonne tolérance à la chaleur (Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Saveur sauvage très appréciée à La Réunion (Passion Piment)"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Déjà savoureuse mangée verte (Passion Piment)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Très forte : à doser avec soin (CoqHot)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Rouge définitif, la saveur devient agressive (Boutique Végétale)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Non rustique, rusticité 0 °C selon Boutique Végétale ; Ferme du Bois Taillis la dit « rustique et facile »"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Sensible à l'anthracnose et au mildiou (Boutique Végétale)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Sème en godets chauffés et recouvre les graines de 0,5 cm (Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Sème à 22 °C : la levée prend 10 à 21 jours (Boutique Végétale)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Rempote à 4 ou 5 feuilles, en pots individuels (Boutique Végétale)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Espace les plants de 40-50 cm sur 60 cm (Ferme du Bois Taillis) ; 50 cm en pleine terre (Boutique Végétale)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "La récolte vient 4 à 5 mois après le semis (Boutique Végétale)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "La Réunion selon CoqHot, Saveur Tradition Réunion, Ferme du Bois Taillis et Wikipédia ; CoqHot ajoute des régions tropicales d'Amérique centrale et des Caraïbes avant l'île ; Amérique du Sud selon Boutique Végétale"
+    },
+    "nameOrigin": {
+      "fr": "Du créole réunionnais : le cabri, petit bouc. Son odeur musquée selon CoqHot ; sa forme légèrement recourbée et sa vivacité en bouche, probablement, selon Saveur Tradition Réunion"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/cabri/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/piment-cabri",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boutiquevegetale",
+        "role": "reseller",
+        "url": "https://www.boutique-vegetale.com/p/piment-cabri-capsicum-chinense",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/21374680/piment-cabri",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        100000,
+        250000
+      ],
+      "basis": "estimated",
+      "why": {
+        "fr": "Fourchette non mesurée publiée par Saveur Tradition Réunion (« généralement entre 100 000 et 250 000 »), producteur de sauces qui ne vend pas la graine."
+      },
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            150000,
+            350000
+          ]
+        },
+        {
+          "supplierId": "boistaillis",
+          "range": [
+            100000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Piment cabri (Wikipédia, français)",
+      "url": "https://fr.wikipedia.org/wiki/Piment_cabri",
+      "supports": [
+        "subtitle",
+        "fruit.shape",
+        "taste.aromas",
+        "weaknesses",
+        "identity"
+      ]
+    },
+    {
+      "title": "Piment cabri de La Réunion : Scoville, saveur et recettes créoles (Saveur Tradition Réunion)",
+      "url": "https://saveurtraditionreunion.fr/content/28-piment-cabri",
+      "supports": [
+        "fruit.color",
+        "taste",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Cabri (CoqHot)",
+      "url": "https://www.coqhot.com/shop/cabri/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit.shape",
+        "taste",
+        "weaknesses",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Graines de Piment Cabri (Passion Piment)",
+      "url": "https://www.passionpiment.com/product-page/piment-cabri",
+      "supports": [
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment Cabri (Ferme du Bois Taillis)",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/21374680/piment-cabri",
+      "supports": [
+        "subtitle",
+        "plant.heightCm",
+        "fruit",
+        "taste.aromas",
+        "strengths",
+        "tips",
+        "identity",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Piment Cabri, Capsicum chinense (Boutique Végétale)",
+      "url": "https://www.boutique-vegetale.com/p/piment-cabri-capsicum-chinense",
+      "supports": [
+        "aliases",
+        "plant",
+        "fruit",
+        "weaknesses",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

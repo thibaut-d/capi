@@ -1,0 +1,228 @@
+{
+  "id": "gasoline",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Gasoline",
+    "en": "Gasoline"
+  },
+  "subtitle": {
+    "fr": "Un hybride superhot italien, aux gousses à longue queue"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un hybride de Space Chilli Peppers, né de la pollinisation à la main de Bhutlah Brown et d'Euforia (Fatalii Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge profond aux reflets rubis (Fatalii Seeds) ; rouge profond selon ChilliChump"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Gousses grandes, qui finissent en une longue queue bien marquée, chargée de placenta et d'huile (Fatalii Seeds) ; allongées, avec souvent des queues pointues selon ChilliChump"
+      },
+      "tags": [
+        "scorpionTail",
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Arôme intense et fruité, le plus proche de la Jay's Red Ghost Scorpion (Fatalii Seeds) ; fond très fruité selon ChilliChump"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur féroce et durable (ChilliChump)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces et poudre (Fatalii Seeds, ChilliChump)"
+      },
+      "tags": [
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Une récolte abondante (Fatalii Seeds) ; plantes vigoureuses et très productives (ChilliChump)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile à cultiver selon Fatalii Seeds"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Arôme intense et fruité (Fatalii Seeds)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Hybride instable : la forme des gousses, parfois la couleur, varient d'une plante à l'autre (Fatalii Seeds)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Plante plus grande qu'un chinense habituel, presque en arbre (Fatalii Seeds)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "A besoin d'une longue saison chaude pour mûrir (ChilliChump)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Donne-lui de la place (Fatalii Seeds)"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Prévois une longue saison chaude pour la mûrir (ChilliChump)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Compte 90 à 100 jours jusqu'aux fruits (ChilliChump)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Italie : hybride de Space Chilli Peppers, à Monteprandone, entre Bhutlah Brown et leur lignée Euforia selon Fatalii Seeds (Space Chilli aussi selon Bjarne's) ; croisement Brown Bhutlah × Euforia aussi selon ChilliChump et Red Dragon Seeds"
+    },
+    "breeder": {
+      "fr": "Space Chilli Peppers (Monteprandone, Italie), selon Fatalii Seeds"
+    }
+  },
+  "market": {
+    "stability": "unstable",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/gasoline/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 8
+      },
+      {
+        "id": "chillichump",
+        "role": "producer",
+        "url": "https://chillichumpseeds.com/s/gasoline/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/gasonline-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/gasoline-c-chinense",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Gasoline (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/gasoline/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "fruit",
+        "taste",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Gasoline (ChilliChump)",
+      "url": "https://chillichumpseeds.com/s/gasoline/",
+      "supports": [
+        "fruit",
+        "taste",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Gasoline Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/gasonline-chilli-seeds/",
+      "supports": [
+        "fruit.shape",
+        "identity",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Gasoline - C.chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/gasoline-c-chinense",
+      "supports": [
+        "highlights",
+        "fruit.color",
+        "identity",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}
